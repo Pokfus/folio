@@ -47,12 +47,7 @@
    ],
    [
     426,
-    629,
-    "Hunnic Empire"
-   ],
-   [
-    633,
-    673,
+    468,
     "Hunnic Empire"
    ]
   ],
@@ -66,6 +61,18 @@
     1385,
     1894,
     "Bornu Empire"
+   ]
+  ],
+  "pol:lombards": [
+   [
+    480,
+    586,
+    "Lombards"
+   ],
+   [
+    587,
+    774,
+    "Kingdom of Italy"
    ]
   ],
   "pol:macedon": [

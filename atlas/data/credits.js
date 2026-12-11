@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-10T16:57:57.426Z",
+ "generated": "2026-12-10T23:49:53.119Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 693,
  "sources": [
@@ -207,6 +207,12 @@ window.ATLAS_CREDITS = {
        "series": "rome",
        "date": "2026-12-10",
        "what": "Roman Empire, 197–206 CE: Severus's province of Mesopotamia — the land both AWMC extents (117 and 200 CE) draw as Roman between Osroene and the Tigris, round Nisibis and Singara, less Cliopatria's own Osroene, Armenia and Gordyene rows — is added to the Empire's row; where it overlaps Cliopatria's 'Adiabene' and Parthian rows it is the Empire's.",
+       "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "sasanian",
+       "date": "2026-12-10",
+       "what": "Sasanian Empire, 577–601 CE: the part of Cliopatria's own Sasanian row of 602–611 that lies in South Arabia — Yemen, from the Red Sea coast to Hadramawt — is added to the Sasanian rows of 577–601; where it overlaps Cliopatria's Kingdom of Axum (534–601) and Himyarite Kingdom (577–601) rows it is the Empire's.",
        "doc": "docs/atlas-v2-border-audit.md §8"
       }
      ],

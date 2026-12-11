@@ -5280,6 +5280,929 @@
    ],
    "state": true,
    "people": true
+  },
+  "Q28057": {
+   "label": "Tamna",
+   "desc": "historical kingdom in today’s Jeju, South Korea",
+   "enwiki": "Tamna",
+   "classes": [
+    "historical country",
+    "realm"
+   ],
+   "start": [
+    "-2336-01-01"
+   ],
+   "end": [
+    "1404-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q28456": {
+   "label": "Silla",
+   "desc": "kingdom on the Korean Peninsula (c.57 BCE-935 CE)",
+   "enwiki": "Silla",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "-0056-01-01"
+   ],
+   "end": [
+    "0892-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q83142": {
+   "label": "Yenisei Kirghiz",
+   "desc": "Turkic people who dwelled along the upper Yenisei River in the southern portion of the Minusinsk Depression from the 3rd century BCE to the 13th century CE",
+   "enwiki": "Yenisei Kyrgyz",
+   "classes": [
+    "ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q87791": {
+   "label": "Frisian Kingdom",
+   "desc": "early medieval chiefdom in Holland",
+   "enwiki": "Frisian Kingdom",
+   "classes": [
+    "barbarian kingdom",
+    "historical country"
+   ],
+   "start": [
+    "0500-01-01"
+   ],
+   "end": [
+    "0734-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q101985": {
+   "label": "Saxons",
+   "desc": "confederation of Germanic tribes on the North German Plain",
+   "enwiki": "Saxons",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [
+    "0500-01-01"
+   ],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q105092": {
+   "label": "Kingdom of Mercia",
+   "desc": "one of the kingdoms of the Anglo-Saxon Heptarchy",
+   "enwiki": "Mercia",
+   "classes": [
+    "client state",
+    "historical country"
+   ],
+   "start": [
+    "0527-01-01"
+   ],
+   "end": [
+    "0918-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q105313": {
+   "label": "Kingdom of Wessex",
+   "desc": "Anglo-Saxon kingdom in the south of Great Britain",
+   "enwiki": "Wessex",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0519-01-01"
+   ],
+   "end": [
+    "0927-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q110888": {
+   "label": "Kingdom of Essex",
+   "desc": "former kingdom on the island of Britain (527–825 CE)",
+   "enwiki": "Kingdom of Essex",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0527-01-01"
+   ],
+   "end": [
+    "0825-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q111471": {
+   "label": "Dál Riata",
+   "desc": "Gaelic overkingdom that included parts of western Scotland and northeastern Ulster in Ireland",
+   "enwiki": "Dál Riata",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0498-01-01"
+   ],
+   "end": [
+    "0843-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q126936": {
+   "label": "Visigothic Kingdom",
+   "desc": "Period of Germanic rule on the Iberian Peninsula (418–720) as a successor state to the Western Roman Empire.",
+   "enwiki": "Visigothic Kingdom",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0476-01-01"
+   ],
+   "end": [
+    "0718-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q130900": {
+   "label": "Lombards",
+   "desc": "historical ethnical group",
+   "enwiki": "Lombards",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q146246": {
+   "label": "Francia",
+   "desc": "Frankish Kingdom from 481 to 843",
+   "enwiki": "Francia",
+   "classes": [
+    "barbarian kingdom",
+    "historical country"
+   ],
+   "start": [
+    "0481-01-01"
+   ],
+   "end": [
+    "0843-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q150412": {
+   "label": "Burgundians",
+   "desc": "historical ethnical group",
+   "enwiki": "Burgundians",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q205466": {
+   "label": "Göktürks",
+   "desc": "Turkic people organized as a state in medieval Inner Asia",
+   "enwiki": "Göktürks",
+   "classes": [
+    "historical country",
+    "khanate"
+   ],
+   "start": [
+    "0552-01-01"
+   ],
+   "end": [
+    "0657-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q210688": {
+   "label": "Asuka period",
+   "desc": "historical period of Japan",
+   "enwiki": "Asuka period",
+   "classes": [
+    "historical period"
+   ],
+   "start": [
+    "0538-01-01"
+   ],
+   "end": [
+    "0710-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q213649": {
+   "label": "Viking Age",
+   "desc": "the period of European history characterised by Viking raids and trading",
+   "enwiki": "Viking Age",
+   "classes": [
+    "archaeological period",
+    "historical period"
+   ],
+   "start": [
+    "0793-01-01"
+   ],
+   "end": [
+    "1066-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q216786": {
+   "label": "Champa",
+   "desc": "Cham polities on the coast of central and southern Vietnam (2nd century–1832)",
+   "enwiki": "Champa",
+   "classes": [
+    "historical region"
+   ],
+   "start": [
+    "0192-01-01"
+   ],
+   "end": [
+    "1832-01-01"
+   ],
+   "state": false,
+   "people": true
+  },
+  "Q309197": {
+   "label": "Bretons",
+   "desc": "Celtic ethnic group",
+   "enwiki": "Bretons",
+   "classes": [
+    "ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q313136": {
+   "label": "Kingdom of Dumnonia",
+   "desc": "kingdom in southwestern Britain",
+   "enwiki": "Dumnonia",
+   "classes": [
+    "Wikimedia duplicated page",
+    "historical country"
+   ],
+   "start": [
+    "0400-01-01"
+   ],
+   "end": [
+    "0927-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q328818": {
+   "label": "Kingdom of Kent",
+   "desc": "Early medieval kingdom in England (c.455-871)",
+   "enwiki": "Kingdom of Kent",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0450-01-01"
+   ],
+   "end": [
+    "0871-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q449639": {
+   "label": "Alodia",
+   "desc": "medieval Nubian kingdom",
+   "enwiki": "Alodia",
+   "classes": [
+    "archaeological site",
+    "historical country"
+   ],
+   "start": [
+    "0600-01-01"
+   ],
+   "end": [
+    "1504-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q466803": {
+   "label": "Pallava dynasty",
+   "desc": "Indian dynasty between the 3rd and 9th centuries CE",
+   "enwiki": "Pallava dynasty",
+   "classes": [
+    "dynasty",
+    "historical country",
+    "historical period"
+   ],
+   "start": [
+    "0275-01-01"
+   ],
+   "end": [
+    "0897-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q506008": {
+   "label": "Kingdom of Deira",
+   "desc": "kingdom in the north of early Anglo-Saxon Britain",
+   "enwiki": "Deira",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0450-01-01"
+   ],
+   "end": [
+    "0655-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q568523": {
+   "label": "Nobatia",
+   "desc": "former country in modern-day Sudan",
+   "enwiki": "Nobatia",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0400-01-01"
+   ],
+   "end": [
+    "0650-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q623751": {
+   "label": "Kingdom of Bernicia",
+   "desc": "Anglo-Saxon kingdom in northern Britain",
+   "enwiki": "Bernicia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0420-01-01"
+   ],
+   "end": [
+    "0634-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q633573": {
+   "label": "Kingdom of Rheged",
+   "desc": "former Celtic kingdom in Great Britain",
+   "enwiki": "Rheged",
+   "classes": [
+    "historical country",
+    "petty kingdom"
+   ],
+   "start": [
+    "0500-01-01"
+   ],
+   "end": [
+    "0650-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q654380": {
+   "label": "Kabul Shahi",
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "Kabul Shahi",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q676184": {
+   "label": "Kingdom of Sussex",
+   "desc": "former Saxon kingdom on the island of Britain",
+   "enwiki": "Kingdom of Sussex",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0477-01-01"
+   ],
+   "end": [
+    "0825-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q733668": {
+   "label": "Ghassanids",
+   "desc": "Arab kingdom",
+   "enwiki": "Ghassanids",
+   "classes": [
+    "dynasty",
+    "kingdom"
+   ],
+   "start": [
+    "0220-01-01"
+   ],
+   "end": [
+    "0638-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q733799": {
+   "label": "Kingdom of the Hwicce",
+   "desc": "Anglo-Saxon kingdom in south west Britain",
+   "enwiki": "Hwicce",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0577-01-01"
+   ],
+   "end": [
+    "0780-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q769782": {
+   "label": "Kingdom of Powys",
+   "desc": "medieval kingdom in mid-Wales",
+   "enwiki": "Kingdom of Powys",
+   "classes": [
+    "historical country",
+    "petty kingdom"
+   ],
+   "start": [
+    "0500-01-01"
+   ],
+   "end": [
+    "1160-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q816814": {
+   "label": "Kingdom of Gwynedd",
+   "desc": "kingdom in northwest Wales, 401–1283",
+   "enwiki": "Kingdom of Gwynedd",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0401-01-01"
+   ],
+   "end": [
+    "1216-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q837998": {
+   "label": "Kingdom of East Anglia",
+   "desc": "Anglo-Saxon kingdom in southeast Britain",
+   "enwiki": "Kingdom of East Anglia",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0501-01-01"
+   ],
+   "end": [
+    "0917-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q844910": {
+   "label": "Pandya dynasty",
+   "desc": "ancient Tamil dynasty of south India",
+   "enwiki": "Pandya dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "-0299-01-01"
+   ],
+   "end": [
+    "1650-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q849967": {
+   "label": "Celtic Britons",
+   "desc": "ancient Celtic people who lived in Great Britain from the Iron Age through the Roman and Sub-Roman periods",
+   "enwiki": "Celtic Britons",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [
+    "-1200-01-01"
+   ],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q854415": {
+   "label": "Kingdom of the Lombards",
+   "desc": "Germanic successor state to the Western Roman Empire established by the Lombards, a Germanic people, on the Italian Peninsula (568–774)",
+   "enwiki": "Kingdom of the Lombards",
+   "classes": [
+    "barbarian kingdom",
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0568-01-01"
+   ],
+   "end": [
+    "0774-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q886986": {
+   "label": "Kingdom of Lindsey",
+   "desc": "minor Anglo-Saxon kingdom in present-day Lincolnshire, England, later absorbed by Northumbria and Mercia",
+   "enwiki": "Kingdom of Lindsey",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [],
+   "end": [
+    "0700-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q943191": {
+   "label": "Lakhmids",
+   "desc": "ancient Arab monarchy",
+   "enwiki": "Lakhmid kingdom",
+   "classes": [
+    "historical ethnic group",
+    "noble family"
+   ],
+   "start": [
+    "0268-01-01"
+   ],
+   "end": [
+    "0602-01-01"
+   ],
+   "state": false,
+   "people": true
+  },
+  "Q954585": {
+   "label": "Kingdom of Brycheiniog",
+   "desc": "small kingdom in mid Wales",
+   "enwiki": "Brycheiniog",
+   "classes": [
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "0450-01-01"
+   ],
+   "end": [
+    "1045-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1057118": {
+   "label": "Zhenla",
+   "desc": "former country",
+   "enwiki": "Chenla",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0550-01-01"
+   ],
+   "end": [
+    "0706-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1194765": {
+   "label": "Kamarupa",
+   "desc": "kingdom based around Assam (350-1140)",
+   "enwiki": "Kamarupa",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0350-01-01"
+   ],
+   "end": [
+    "1140-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1196201": {
+   "label": "Tuyuhun",
+   "desc": "Xianbei country after Western Jin (313-663)",
+   "enwiki": "Tuyuhun",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0285-01-01"
+   ],
+   "end": [
+    "0672-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1211290": {
+   "label": "Norsemen",
+   "desc": "historical ethnolinguistic group of people originating in Scandinavia",
+   "enwiki": "Norsemen",
+   "classes": [
+    "historical ethnic group"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q1275225": {
+   "label": "Vendel era",
+   "desc": "period of Swedish prehistory (540–790 CE)",
+   "enwiki": "Vendel Period",
+   "classes": [
+    "archaeological period"
+   ],
+   "start": [
+    "0550-01-01"
+   ],
+   "end": [
+    "0800-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q1395011": {
+   "label": "Chalukya dynasty",
+   "desc": "classical Indian dynasty (543–753)",
+   "enwiki": "Chalukya dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "0543-01-01"
+   ],
+   "end": [
+    "0753-01-01",
+    "1200-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2247225": {
+   "label": "Tarumanagara",
+   "desc": "former kingdom in Indonesia",
+   "enwiki": "Tarumanagara",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0450-01-01"
+   ],
+   "end": [
+    "0669-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2264840": {
+   "label": "Dunoding",
+   "desc": "early sub-kingdom within the Kingdom of Gwynedd",
+   "enwiki": "Dunoding",
+   "classes": [
+    "cantref",
+    "historical country",
+    "realm",
+    "vassal state"
+   ],
+   "start": [
+    "0460-01-01"
+   ],
+   "end": [
+    "0900-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2379418": {
+   "label": "Classic Veracruz culture",
+   "desc": "cultural area of the present-day Mexican state of Veracruz",
+   "enwiki": "Classic Veracruz culture",
+   "classes": [
+    "archaeological culture"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q2441129": {
+   "label": "Early Lý dynasty",
+   "desc": "Vietnam dynasty (AD 544 – 602)",
+   "enwiki": "Early Lý dynasty",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "0544-01-01"
+   ],
+   "end": [
+    "0602-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q2572901": {
+   "label": "Kalabhra",
+   "desc": "ancient Hindu dynasty of South India",
+   "enwiki": "Kalabhra dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "0250-01-01"
+   ],
+   "end": [
+    "0600-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q2594661": {
+   "label": "Kingdom of Gwent",
+   "desc": "kingdom in South Wales",
+   "enwiki": "Kingdom of Gwent",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0430-01-01"
+   ],
+   "end": [
+    "0950-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3568009": {
+   "label": "Kings of the Isle of Wight",
+   "desc": "Jutish kingdom within Anglo-Saxon Britain on the Isle of Wight",
+   "enwiki": "Wihtwara",
+   "classes": [
+    "historical country"
+   ],
+   "start": [],
+   "end": [
+    "0686-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q5311389": {
+   "label": "Duchy of Thuringia",
+   "desc": "eastern borderland of the Merovingian kingdom of Austrasia",
+   "enwiki": "Duchy of Thuringia",
+   "classes": [
+    "duchy",
+    "landgraviate"
+   ],
+   "start": [
+    "0631-01-01"
+   ],
+   "end": [
+    "1440-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q6737189": {
+   "label": "Maitraka dynasty",
+   "desc": "government of Gujarat in western India from c. 475 to 767",
+   "enwiki": "Maitraka dynasty",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "0475-01-01"
+   ],
+   "end": [
+    "0767-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q12448145": {
+   "label": "Maukhari",
+   "desc": "early medieval dynasty in the Gangetic plains",
+   "enwiki": "Maukharis of Kannauj",
+   "classes": [
+    "dynasty",
+    "historical country"
+   ],
+   "start": [
+    "0510-01-01"
+   ],
+   "end": [
+    "0606-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q13048507": {
+   "label": "Bavarians",
+   "desc": "people of Bavaria",
+   "enwiki": "Bavarians",
+   "classes": [
+    "ethnic group",
+    "human population"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q13131807": {
+   "label": "Kingdom of Morgannwg",
+   "desc": "kingdom in south Wales",
+   "enwiki": "Kingdom of Morgannwg",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "0580-01-01"
+   ],
+   "end": [
+    "1093-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q17076645": {
+   "label": "Gauḍa Kingdom",
+   "desc": "classical period Indian subcontinent kingdom",
+   "enwiki": "Kingdom of Gauda",
+   "classes": [
+    "kingdom"
+   ],
+   "start": [
+    "0400-01-01"
+   ],
+   "end": [
+    "0626-01-01"
+   ],
+   "state": true,
+   "people": false
   }
  }
 }
