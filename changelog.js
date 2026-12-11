@@ -35,15 +35,16 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1645", released: "2026-12-11T00:51Z" };
+window.FOLIO_VERSION = { v: "1.1660", released: "2026-12-11T04:42Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-11",
-    t: "The Atlas in 600 CE",
+    t: "The Atlas in 600 CE, and Think it through on five more cards",
     items: [
       "The <b>Atlas</b> around 600 CE now draws 51 more states, among them the Anglo-Saxon and Welsh kingdoms, the Franks, the Göktürks and Silla.",
       "On the Atlas, <b>Yemen</b> is now Persian from 577, and the Huns end with 468.",
+      "Five more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
     ],
   },
   {
@@ -51,7 +52,7 @@ window.CHANGELOG = [
     t: "Country graphs, the Atlas by year, two games retired, 25 books",
     items: [
       "1,028 more cards across 16 collections now quote the <b>Library</b> book they cite, with a button that opens the passage.",
-      "Nineteen more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
+      "Thirty-four more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "A new <b>Japan</b> geography collection opens with its first 48 cards, and the Atlas now draws Japan's 47 <b>prefectures</b> when States and provinces is on.",
       "A card or glossary map that shades a state, a country or an area now opens zoomed so the whole of it <b>just fits the window</b>.",
       "28 new books in the Library, among them the <b>Tale of Genji</b>, Nitobe's <b>Bushido</b>, Jung's <b>Psychology of the Unconscious</b> and Wundt's <b>Physiological Psychology</b>.",
