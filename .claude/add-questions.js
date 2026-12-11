@@ -15,6 +15,11 @@
 // Rules enforced (same as add-card.js): each English extra is 20–34 words with a mid-sentence
 // <span class="blank">_____</span>; every language carries the SAME number of extras as English
 // (all 9 required unless --partial); total phrasings per card ≤ 10 (official cards carry 3).
+/* RETIRED 2026-12-11 (on request: "only preserve all the first questions for all cards and delete all the
+   second and third questions"). A card asks ONE question; the `questions` extras were deleted from every card
+   and add-card.js refuses them. This tool wrote nothing else, so it refuses to run. */
+console.error("add-questions.js is retired: a card asks ONE question since 2026-12-11 (docs/card-authoring.md \"Questions\"). To change a card's question use fix-field.js or add-card.js --replace.");
+process.exit(1);
 const fs = require("fs");
 const I18N_LANGS = ["es", "fr", "de", "it", "nl", "ru", "ar", "zh", "ja"];
 /* ENGLISH ONLY, like add-card.js and add-glossary.js (Aug 2026, on request — see the MULTILANG bullet in

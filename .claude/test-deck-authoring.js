@@ -101,13 +101,13 @@ const SHEET_ARM = 650;   // a sheet ignores presses for its first half second (D
   // ---- 4. the long form is folded, and nothing in it is lost ----
   check("the long form starts folded", await page.evaluate(() => {
     const vis = (s) => { const e = document.querySelector(".studio-editor " + s); return !!e && e.offsetParent !== null; };
-    return !vis("#cesAnswerText") && !vis("#cesSrcAdd") && !vis("#cesQAdd") && !vis('[data-field="answerDate"]') && vis("#cesMore");
+    return !vis("#cesAnswerText") && !vis("#cesSrcAdd") && !vis('[data-field="answerDate"]') && vis("#cesMore");
   }));
   await page.click("#cesMore");
   await page.waitForTimeout(120);
   check("\"More options\" shows it", await page.evaluate(() => {
     const vis = (s) => { const e = document.querySelector(".studio-editor " + s); return !!e && e.offsetParent !== null; };
-    return vis("#cesAnswerText") && vis("#cesSrcAdd") && vis("#cesQAdd") && vis('[data-field="answerDate"]');
+    return vis("#cesAnswerText") && vis("#cesSrcAdd") && vis('[data-field="answerDate"]');
   }));
   await page.click("#cesMore");
   await page.waitForTimeout(120);
