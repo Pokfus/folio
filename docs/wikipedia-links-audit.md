@@ -26,17 +26,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9749 | the title is the article |
+| `ok` | 9760 | the title is the article |
 | `redirect-variant` | 531 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
+| `disambig-resolved` | 121 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 924 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
+| `disambiguation` | 160 | only a disambiguation page; no link could be chosen |
 | `none` | 1037 | nothing matched; no link |
 
-**11339 of 12744 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11353 of 12759 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -969,7 +969,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (118)
+## Settled from a disambiguation page (121)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1002,7 +1002,10 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `gjp-033` **Ishikawa** → [Ishikawa Prefecture](https://en.wikipedia.org/wiki/Ishikawa_Prefecture) (via the disambiguation page `Ishikawa`)
 - `gjp-039` **Kagawa** → [Kagawa Prefecture](https://en.wikipedia.org/wiki/Kagawa_Prefecture) (via the disambiguation page `Kagawa`)
 - `gjp-042` **Yamanashi** → [Yamanashi Prefecture](https://en.wikipedia.org/wiki/Yamanashi_Prefecture) (via the disambiguation page `Yamanashi`)
-- `gjp-505` **Saitama** → [Saitama Prefecture](https://en.wikipedia.org/wiki/Saitama_Prefecture) (via the disambiguation page `Saitama`)
+- `gjp-510` **Shizuoka** → [Shizuoka Prefecture](https://en.wikipedia.org/wiki/Shizuoka_Prefecture) (via the disambiguation page `Shizuoka`)
+- `gjp-515` **Niigata** → [Niigata Prefecture](https://en.wikipedia.org/wiki/Niigata_Prefecture) (via the disambiguation page `Niigata`)
+- `gjp-516` **Nagano** → [Nagano Prefecture](https://en.wikipedia.org/wiki/Nagano_Prefecture) (via the disambiguation page `Nagano`)
+- `gjp-521` **Fukushima** → [Fukushima Prefecture](https://en.wikipedia.org/wiki/Fukushima_Prefecture) (via the disambiguation page `Fukushima`)
 - `gr-012` **Malia** → [Malia, Crete](https://en.wikipedia.org/wiki/Malia,_Crete) (via the disambiguation page `Malia`)
 - `gr-042` **Akrotiri** → [Akrotiri, Crete](https://en.wikipedia.org/wiki/Akrotiri,_Crete) (via the disambiguation page `Akrotiri`)
 - `gr-070` **Midea** → [Midea, Greece](https://en.wikipedia.org/wiki/Midea,_Greece) (via the disambiguation page `Midea`)
@@ -1107,7 +1110,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (159)
+## Disambiguation pages that could not be settled (160)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1150,6 +1153,7 @@ Pick the right article by hand, or leave the card without a link.
 - `geo-739` **Wilmington** — `Wilmington` is a disambiguation page; its links: `District Council of Wilmington`, `Wilmington, Devon`, `Wilmington, Kent`, `Wilmington, Somerset`, `Lordship of Wilmington`, `Wilmington, Delaware`
 - `geo-746` **Wichita** — `Wichita` is a disambiguation page; its links: `Wichita people`, `Wichita language`, `Wichita, Kansas`, `Wichita County, Kansas`, `Wichita County, Texas`, `Wichita Mountains`
 - `geo-749` **Fargo** — `Fargo` is a disambiguation page; its links: `Wells Fargo`, `Fargo, Arkansas`, `Fargo, Georgia`, `Fargo, Indiana`, `Fargo, Ohio`, `Fargo, Oklahoma`
+- `gjp-511` **Mito** — `Mito` is a disambiguation page; its links: `Mito (district)`, `Mito District`, `Anji Mito`, `Cagiva Mito`, `Mito, Aichi`, `Mito, Ibaraki`
 - `gr-081` **damos** — `Damo` is a disambiguation page; its links: `Big Damo`, `Damo, Somalia`, `Damo (Korea)`, `Damo (philosopher)`, `Damo Johnson`, `Damo Suzuki`
 - `gr-147` **Nestor's Cup** — `Nestor's Cup` is a disambiguation page; its links: `Nestor's Cup (Mycenae)`, `Nestor's Cup (Pithekoussai)`, `Nestor's Cup (mythology)`
 - `gr-162` **ethnos** — `Ethnos` is a disambiguation page; its links: `Ethnos (game)`, `Ethnos (newspaper)`

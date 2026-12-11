@@ -24,8 +24,8 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: 53** — all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below; the deck is complete) and the
-capitals `gjp-501`–`gjp-506` (Tokyo, then batch 7). The next card is the lowest `gjp-NNN` not in `data.js` — `gjp-507` Kobe:
+**Written so far: 68** — all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below; the deck is complete) and the
+capitals `gjp-501`–`gjp-521` (Tokyo, then batches 7–8). The next card is the lowest `gjp-NNN` not in `data.js` — `gjp-522` Tsu:
 
     node .claude/next-cards.js gjp- 5
 
@@ -292,6 +292,28 @@ Shimane, Tottori Prefecture — the last 22 (asked as 25; only 22 were left), wh
   own pamphlet, over the cap), Kasori's size and the 1945 casualties (Chiba, Japanese pages over the cap), the Hikawa Shrine
   that gave Ōmiya its name, Urawa as prefectural seat and the hiragana city name (Saitama), the Naniwa palace's later history
   and Expo 2025 (Osaka), the castle fire's exact day and the 2005 Expo, held outside the city (Nagoya).
+
+**Batch 8 (2026-12-11), `gjp-507`–`gjp-521`**: Kobe, Sapporo, Fukuoka, Shizuoka, Mito, Hiroshima, Kyoto, Sendai, Niigata,
+Nagano, Gifu, Maebashi, Utsunomiya, Okayama, Fukushima — batch 7's rules throughout.
+- **Ranks**: Shizuoka (after Hamamatsu) and Maebashi (after Takasaki) are their prefecture's second city, Fukushima its third
+  (after Iwaki and Kōriyama); the rest are the largest. Hiroshima and Kyoto, the cities' own cards, carry the 1945 bombing and
+  Heian-kyō; Fukushima mentions the 2011 accident only as the sources tie it to the city (65 km from the plant, not evacuated).
+- **Hedged on the card**: Zenkōji's founding in 642 CE ("said to have been"), Maebashi's renaming under the Sakai ("said to
+  have been"), Utsunomiya's founder and name (tradition); Kobe's 1891 and 1903 populations are the 1911 Britannica's joint
+  figure for Kobe and Hyōgo, and the card says so. Fukuoka's date line has three rows (no opened source dated its castle).
+- **Wikipedia links set by hand** (`manual`): `gjp-510` Shizuoka (city), `gjp-511` Mito, Ibaraki, `gjp-515` Niigata (city),
+  `gjp-516` Nagano (city), `gjp-521` Fukushima (city) — the resolver chose the prefecture or a disambiguation page.
+- **Glossary**: 13 new — `Kobe`, `Sapporo`, `Shizuoka_(city)`, `Mito,_Ibaraki`, `Hiroshima`, `Sendai`, `Niigata_(city)`,
+  `Nagano_(city)`, `Gifu`, `Maebashi`, `Utsunomiya`, `Okayama`, `Fukushima_(city)` (a city whose bare name is a disambiguation
+  page takes the bare name as an alias); `Kyoto` and `Fukuoka` existed.
+- **The glossary popup's map**: `build-glossary-places.js` joins a term to the place on the card it answers, and a capital
+  card's place is the PREFECTURE, so a city term would shade the whole prefecture. Each city term with a gazetteer row is pinned
+  to it in `glossary-places-input.json` `reviewed` (the 13 above with Fukuoka; Osaka, Nagoya, Yokohama, Kyoto and Hiroshima
+  already resolved to their city). **`Saitama_(city)` and `Chiba_(city)` still shade their prefecture**: the registry has no row
+  for either city, and `add-place.js` refuses their Wikidata items (classed as a polity) — open.
+- **Dropped** (no opened source, or over the caps): the Boshin War at Utsunomiya and its 1945 toll, Okayama's 1945 raid date and
+  burnt share, Niigata's gas-extraction subsidence, Kawanakajima (Nagano), Hagiwara Sakutarō (Maebashi), Fukuoka Castle's 1601
+  and the Kōrokan's dates, Hiroshima's World Heritage year, Shizuoka's 1940 fire named as such.
 
 # The list
 

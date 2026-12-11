@@ -15461,7 +15461,20 @@ window.GLOSSARY = {
 "Osaka": "",
 "Nagoya": "",
 "Saitama_(city)": "",
-"Chiba_(city)": ""
+"Chiba_(city)": "",
+"Kobe": "",
+"Sapporo": "",
+"Shizuoka_(city)": "",
+"Mito,_Ibaraki": "",
+"Hiroshima": "",
+"Sendai": "",
+"Niigata_(city)": "",
+"Nagano_(city)": "",
+"Gifu": "",
+"Maebashi": "",
+"Utsunomiya": "",
+"Okayama": "",
+"Fukushima_(city)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33262,7 +33275,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Yamanashi_Prefecture": ["Yamanashi","Yamanashi Prefecture"],
 "Ōita_Prefecture": ["Ōita Prefecture","Oita Prefecture"],
 "Saitama_(city)": ["Saitama"],
-"Chiba_(city)": ["Chiba"]
+"Chiba_(city)": ["Chiba"],
+"Shizuoka_(city)": ["Shizuoka"],
+"Mito,_Ibaraki": ["Mito"],
+"Niigata_(city)": ["Niigata"],
+"Nagano_(city)": ["Nagano"],
+"Fukushima_(city)": ["Fukushima"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49070,7 +49088,20 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Osaka": ["place","city","geography","capital","japan","kansai"],
 "Nagoya": ["place","city","geography","capital","japan","chubu"],
 "Saitama_(city)": ["place","city","geography","capital","japan","kanto"],
-"Chiba_(city)": ["place","city","geography","capital","japan","kanto"]
+"Chiba_(city)": ["place","city","geography","capital","japan","kanto"],
+"Kobe": ["place","city","geography","capital","japan","kansai"],
+"Sapporo": ["place","city","geography","capital","japan","hokkaido"],
+"Shizuoka_(city)": ["place","city","geography","capital","japan","chubu"],
+"Mito,_Ibaraki": ["place","city","geography","capital","japan","kanto"],
+"Hiroshima": ["place","city","geography","capital","japan","chugoku"],
+"Sendai": ["place","city","geography","capital","japan","tohoku"],
+"Niigata_(city)": ["place","city","geography","capital","japan","chubu"],
+"Nagano_(city)": ["place","city","geography","capital","japan","chubu"],
+"Gifu": ["place","city","geography","capital","japan","chubu"],
+"Maebashi": ["place","city","geography","capital","japan","kanto"],
+"Utsunomiya": ["place","city","geography","capital","japan","kanto"],
+"Okayama": ["place","city","geography","capital","japan","chugoku"],
+"Fukushima_(city)": ["place","city","geography","capital","japan","tohoku"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
