@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-10T22:45Z",
+ "generated": "2026-12-10T23:25Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9730,
+  "ok": 9745,
   "redirect-broader": 924,
-  "redirect-variant": 528,
+  "redirect-variant": 531,
   "section-redirect": 203,
   "disambiguation": 159,
   "none": 1037,
-  "disambig-resolved": 113,
+  "disambig-resolved": 117,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -99092,6 +99092,167 @@
    "answer": "Okinawa Prefecture",
    "title": "Okinawa Prefecture",
    "url": "https://en.wikipedia.org/wiki/Okinawa_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-026": {
+   "answer": "Shiga",
+   "title": "Shiga Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Shiga_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Shiga"
+  },
+  "gjp-027": {
+   "answer": "Yamaguchi Prefecture",
+   "title": "Yamaguchi Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Yamaguchi_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-028": {
+   "answer": "Ehime",
+   "title": "Ehime Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Ehime_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Ehime"
+  },
+  "gjp-029": {
+   "answer": "Nara Prefecture",
+   "title": "Nara Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Nara_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-030": {
+   "answer": "Nagasaki Prefecture",
+   "title": "Nagasaki Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Nagasaki_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-031": {
+   "answer": "Aomori Prefecture",
+   "title": "Aomori Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Aomori_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-032": {
+   "answer": "Iwate",
+   "title": "Iwate Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Iwate_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Iwate"
+  },
+  "gjp-033": {
+   "answer": "Ishikawa",
+   "title": "Ishikawa Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Ishikawa_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Ishikawa"
+  },
+  "gjp-034": {
+   "answer": "Ōita Prefecture",
+   "title": "Ōita Prefecture",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Cita_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-035": {
+   "answer": "Miyazaki Prefecture",
+   "title": "Miyazaki Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Miyazaki_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-036": {
+   "answer": "Yamagata Prefecture",
+   "title": "Yamagata Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Yamagata_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-037": {
+   "answer": "Toyama Prefecture",
+   "title": "Toyama Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Toyama_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-038": {
+   "answer": "Akita Prefecture",
+   "title": "Akita Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Akita_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-039": {
+   "answer": "Kagawa",
+   "title": "Kagawa Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Kagawa_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Kagawa"
+  },
+  "gjp-040": {
+   "answer": "Wakayama Prefecture",
+   "title": "Wakayama Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Wakayama_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-041": {
+   "answer": "Saga Prefecture",
+   "title": "Saga Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Saga_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-042": {
+   "answer": "Yamanashi",
+   "title": "Yamanashi Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Yamanashi_Prefecture",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Yamanashi"
+  },
+  "gjp-043": {
+   "answer": "Fukui Prefecture",
+   "title": "Fukui Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Fukui_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-044": {
+   "answer": "Tokushima Prefecture",
+   "title": "Tokushima Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Tokushima_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-045": {
+   "answer": "Kōchi Prefecture",
+   "title": "Kōchi Prefecture",
+   "url": "https://en.wikipedia.org/wiki/K%C5%8Dchi_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-046": {
+   "answer": "Shimane",
+   "title": "Shimane Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Shimane_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Shimane"
+  },
+  "gjp-047": {
+   "answer": "Tottori Prefecture",
+   "title": "Tottori Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Tottori_Prefecture",
    "via": "glossary",
    "status": "ok"
   }

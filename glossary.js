@@ -15439,7 +15439,25 @@ window.GLOSSARY = {
 "Siege_of_Busanjin": "",
 "Yi_Sun-sin": "",
 "Kirishitan_daimyō": "",
-"Nanbanjin": ""
+"Nanbanjin": "",
+"Ehime_Prefecture": "",
+"Fukui_Prefecture": "",
+"Ishikawa_Prefecture": "",
+"Iwate_Prefecture": "",
+"Kagawa_Prefecture": "",
+"Kōchi_Prefecture": "",
+"Miyazaki_Prefecture": "",
+"Nagasaki_Prefecture": "",
+"Nara_Prefecture": "",
+"Shiga_Prefecture": "",
+"Tokushima_Prefecture": "",
+"Tottori_Prefecture": "",
+"Toyama_Prefecture": "",
+"Wakayama_Prefecture": "",
+"Yamagata_Prefecture": "",
+"Yamaguchi_Prefecture": "",
+"Yamanashi_Prefecture": "",
+"Ōita_Prefecture": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33220,7 +33238,25 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Siege_of_Busanjin": ["Siege of Busanjin","Siege of Busan","Busanjin","Siege of Pusan"],
 "Yi_Sun-sin": ["Yi Sun-sin","Yi Sunsin","Admiral Yi"],
 "Kirishitan_daimyō": ["Kirishitan daimyo","Christian daimyō","Christian daimyo"],
-"Nanbanjin": ["Namban-jin","southern barbarians"]
+"Nanbanjin": ["Namban-jin","southern barbarians"],
+"Ehime_Prefecture": ["Ehime","Ehime Prefecture"],
+"Fukui_Prefecture": ["Fukui Prefecture"],
+"Ishikawa_Prefecture": ["Ishikawa","Ishikawa Prefecture"],
+"Iwate_Prefecture": ["Iwate","Iwate Prefecture"],
+"Kagawa_Prefecture": ["Kagawa","Kagawa Prefecture"],
+"Kōchi_Prefecture": ["Kōchi Prefecture","Kochi Prefecture"],
+"Miyazaki_Prefecture": ["Miyazaki Prefecture"],
+"Nagasaki_Prefecture": ["Nagasaki Prefecture"],
+"Nara_Prefecture": ["Nara Prefecture"],
+"Shiga_Prefecture": ["Shiga","Shiga Prefecture"],
+"Tokushima_Prefecture": ["Tokushima Prefecture"],
+"Tottori_Prefecture": ["Tottori Prefecture"],
+"Toyama_Prefecture": ["Toyama Prefecture"],
+"Wakayama_Prefecture": ["Wakayama Prefecture"],
+"Yamagata_Prefecture": ["Yamagata Prefecture"],
+"Yamaguchi_Prefecture": ["Yamaguchi Prefecture"],
+"Yamanashi_Prefecture": ["Yamanashi","Yamanashi Prefecture"],
+"Ōita_Prefecture": ["Ōita Prefecture","Oita Prefecture"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49006,7 +49042,25 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Siege_of_Busanjin": ["battle","history","korea","japan"],
 "Yi_Sun-sin": ["person","history","korea","warfare"],
 "Kirishitan_daimyō": ["people","history","japan","christianity","sengoku"],
-"Nanbanjin": ["concept","history","japan","trade","christianity"]
+"Nanbanjin": ["concept","history","japan","trade","christianity"],
+"Ehime_Prefecture": ["place","japan","prefecture","shikoku"],
+"Fukui_Prefecture": ["place","japan","prefecture","chubu"],
+"Ishikawa_Prefecture": ["place","japan","prefecture","chubu"],
+"Iwate_Prefecture": ["place","japan","prefecture","tohoku"],
+"Kagawa_Prefecture": ["place","japan","prefecture","shikoku"],
+"Kōchi_Prefecture": ["place","japan","prefecture","shikoku"],
+"Miyazaki_Prefecture": ["place","japan","prefecture","kyushu"],
+"Nagasaki_Prefecture": ["place","japan","prefecture","kyushu"],
+"Nara_Prefecture": ["place","japan","prefecture","kansai"],
+"Shiga_Prefecture": ["place","japan","prefecture","kansai"],
+"Tokushima_Prefecture": ["place","japan","prefecture","shikoku"],
+"Tottori_Prefecture": ["place","japan","prefecture","chugoku"],
+"Toyama_Prefecture": ["place","japan","prefecture","chubu"],
+"Wakayama_Prefecture": ["place","japan","prefecture","kansai"],
+"Yamagata_Prefecture": ["place","japan","prefecture","tohoku"],
+"Yamaguchi_Prefecture": ["place","japan","prefecture","chugoku"],
+"Yamanashi_Prefecture": ["place","japan","prefecture","chubu"],
+"Ōita_Prefecture": ["place","japan","prefecture","kyushu"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
