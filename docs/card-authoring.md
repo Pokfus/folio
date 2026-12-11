@@ -68,7 +68,7 @@ exists).
 | `num` | the number as a string, e.g. `"501"` |
 | `category` | the collection's name, e.g. `"Ancient Rome"` |
 | `question` | the clue — see **Questions** |
-| `questions` | an array of EXACTLY 2 more phrasings of the clue, same rules |
+| `questions` | **leave it out** — a card asks ONE question since 2026-12-11; `add-card.js` refuses any extra phrasing |
 | `answer` | the answer term, plain, **no leading "the", "a" or "an"** — the plan line's plain, most famous term; unique within the collection, but it MAY repeat a card of another collection (never steer away from the famous term for that) |
 | `answerText` | the same term again as plain text |
 | `answerDate` | the date line — see **Date line** — or `""` if the term has no date |
@@ -83,8 +83,13 @@ exists).
 | `notes` | optional — a list of strings: anything you were unsure of or left out |
 | `traditional`, `hanzi`, `pinyin`, `translations`, `citation` | always `""` (except Chinese terms: `hanzi`/`traditional`/`pinyin` may be filled; `translations` stays `""`) |
 
-### Questions (`question` and both `questions`)
+### Questions (`question` — one per card)
 
+- **ONE question per card** (2026-12-11, on request). There are no second or third phrasings and no
+  question variety; never write a `questions` array.
+- **The question covers the answer term IN GENERAL**: what it is, its main significance within the
+  collection's subject, and its chief achievements or features. **Never focus on one specific part,
+  episode, anecdote or detail of it** — a reader who knows the term in outline must be able to answer.
 - ONE sentence of **20–34 words** (aim ~28). The blank counts as one word.
 - The answer term is replaced by exactly `<span class=\"blank\">_____</span>` (in JSON the quotes are
   escaped as shown).
@@ -94,9 +99,8 @@ exists).
   are fine. (Exception: Psychology `ps-` and Philosophy `ph-` cards may name researchers.)
 - **No date in a question**: no year, century, millennium, decade, "BCE"/"CE" or figure of years ago.
   Period names ("the Bronze Age", "the Tang") are fine. Siblings are told apart by who, where and what.
-- The three phrasings must approach the term from **genuinely different angles** (a place, a person, a
-  consequence, a function), each answerable from the background.
-- Read each phrasing back with the answer put in the blank. The answer never carries "the", so put
+- The question must be answerable from the background.
+- Read the question back with the answer put in the blank. The answer never carries "the", so put
   "the" before the blank wherever the term needs one ("the founding of the _____").
 - Use `<i>…</i>` for titles of works. No other markup.
 
@@ -366,10 +370,6 @@ with no single country attached. Same style rules as cards.
       "num": "990",
       "category": "Ancient Greece",
       "question": "Open to any Greek who wished, women and slaves included, the <span class=\"blank\">_____</span> promised the initiate a better lot after death.",
-      "questions": [
-        "A dust cloud and the cry of Iacchus rose from an empty Eleusis before Salamis, a sign of the <span class=\"blank\">_____</span> that Herodotus reports.",
-        "Men accused in 415 of performing the <span class=\"blank\">_____</span> in mockery in private houses helped bring down Alcibiades on the eve of the Sicilian expedition."
-      ],
       "answer": "Eleusinian Mysteries",
       "answerText": "Eleusinian Mysteries",
       "answerDate": "<div class=\"dt\"><span class=\"dt-k\">In Herodotus</span><span class=\"dt-v\">c. 430 BCE</span><span class=\"dt-k\">Profaned</span><span class=\"dt-v\">415 BCE</span></div>",
@@ -407,7 +407,7 @@ with no single country attached. Same style rules as cards.
 
 - [ ] Valid JSON, nothing outside it; every `"` inside an HTML string escaped as `\"`.
 - [ ] Each question: one sentence, 20–34 words, blank mid-sentence, no modern scholar named, no date.
-- [ ] Exactly 2 extra `questions`, each from a different angle.
+- [ ] ONE question, no `questions` array; it covers the term in general (its significance and chief features), never one narrow part.
 - [ ] `answer` has no leading article and no other card of the SAME collection answers it (other collections may); bold in the background is the term only, article outside.
 - [ ] Background: 10 sentences, 5 + ` <br><br> ` + 5, 270–330 words, mean ≤25 words a sentence, a
       marker on every sentence.

@@ -13,7 +13,7 @@
  * picture shows the WHOLE term, whether a background covers what the term's own article covers. Those are
  * the ledger's "read by eye" column, and nothing here pretends to them. What it CAN see is counted:
  *
- *   Q  questions      3 phrasings; one sentence, 20–34 words, blank mid-sentence (the check-questions.js
+ *   Q  questions      ONE question (the extras retired 2026-12-11); one sentence, 20–34 words, blank mid-sentence (the check-questions.js
  *                     rules, re-measured here so a batch report is one file); NO DATE (a year, a century,
  *                     a millennium, a decade, BCE/CE); the most similar phrasing on another gr- card
  *   D  date line      isDateList shape, ≤4 rows, labels ≤16 chars; a year under 1000 carries its era; no
@@ -151,7 +151,7 @@ function audit(c) {
   const out = [];
   /* Q */
   const qs = [c.question, ...(c.questions || [])].filter((q) => typeof q === "string" && q.trim());
-  if (qs.length !== 3) finding(out, "Q.count", qs.length + " phrasings, not 3");
+  if (qs.length !== 1 || (c.questions || []).length) finding(out, "Q.count", qs.length + " phrasings — a card asks ONE question since 2026-12-11");   // the extras were retired on request
   qs.forEach((q, i) => {
     const w = qWords(q), p = plain(q);
     if (w < 20 || w > 34) finding(out, "Q.length", "phrasing " + (i + 1) + " is " + w + " words (20–34)");

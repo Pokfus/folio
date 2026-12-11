@@ -10,7 +10,7 @@
       them all from whichever deck came first, so a second deck was never seen)
     · a deck's row shows ITS OWN remaining allowance, not its share of the pooled review
     · a study session survives a reload — same card, same phrasing, same reveal
-    · a card's three phrasings can be stepped through, and the step sticks
+    · a card asks ONE question, with no phrasing chevrons (the extras were retired 2026-12-11)
     · holding a deck's row opens Custom study / Daily limits / Skip today / Remove, the bin having gone
     · there is NO cap on how many decks may sit in the review (the Folio level used to be one)
 
@@ -228,6 +228,9 @@ const SETTINGS = {
        the seed by the very reload meant to pick it up. */
     // …on the DECK the row opens, since the banner starts no pooled session (Oct 2026): the cycler reads the
     // scope's own entry (deckVariety(scopeEntryId)), and the first row of this list is deckA's
+    /* ONE QUESTION PER CARD since 2026-12-11 (on request): the extras and question variety are retired, so a
+       stored `variety: true` — seeded here exactly as a reader who once threw the old switch would have it —
+       must draw NO chevrons; the rest of the section (reload, reveal, leave) is unchanged. */
     const page = await newPage(Object.assign({}, seeded, { deckOpts: { [deckA]: { variety: true } } }));
     await page.goto(base + "#home", { waitUntil: "load" });
     await page.reload({ waitUntil: "load" });
@@ -243,12 +246,9 @@ const SETTINGS = {
       n: (document.querySelector("#qcN") || {}).textContent || "",
       q: (document.querySelector(".question") || {}).textContent || "",
     }));
-    check("the Question label carries a phrasing counter and chevrons",
-      q1.cycler && /^\d+ \/ \d+$/.test(q1.n), JSON.stringify(q1.n));
-    await page.evaluate(() => document.querySelector('.qc-btn[data-qc="1"]').click());
-    await page.waitForTimeout(250);
-    const q2 = await page.evaluate(() => ({ n: document.querySelector("#qcN").textContent, q: document.querySelector(".question").textContent }));
-    check("...and a chevron actually changes the question", q2.q !== q1.q && q2.n !== q1.n, JSON.stringify([q1.n, q2.n]));
+    check("the Question label carries NO phrasing counter or chevrons, even with an old variety switch stored",
+      !q1.cycler && !q1.n && !!q1.q.trim(), JSON.stringify(q1));
+    const q2 = q1;
 
     await page.reload({ waitUntil: "load" });
     await page.waitForTimeout(1400);
@@ -291,8 +291,8 @@ const SETTINGS = {
       open: !!document.querySelector(".deck-menu"),
       items: [...document.querySelectorAll(".dm-item b")].map((b) => b.textContent.trim()),
     }));
-    /* Question variety joined the deck's own sheet as well as the review's (Aug 2026, on request) — it is
-       stored per entry, so it has to be settable on the entry it applies to. The ORDER switch joined it a
+    /* Question variety joined the deck's own sheet as well as the review's (Aug 2026, on request) and LEFT both
+       on 2026-12-11, when every card was cut to one question (on request). The ORDER switch joined it a
        day later, on request, for the same reason: it was on the review banner's sheet alone, so a deck held
        on its own row had no way to ask for a shuffled session. SCHEDULING joined it in Aug 2026 and is the
        one row here that a DECK has and the pooled review does not — the review schedules nothing of its own,
@@ -304,7 +304,7 @@ const SETTINGS = {
        ANSWER BEFORE REVEALING, RECALL IN FULL and SCHEDULING went to the Settings page as one choice for every
        deck (same request) — so the list is the session rows, the browser, the allowance rows and Remove. */
     check("holding a deck's row opens its options",
-      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Question variety", "Browse your cards", "Custom study", "Cram", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
+      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Browse your cards", "Custom study", "Cram", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
       JSON.stringify(menu.items));
 
     /* THE ORDER IS PER DECK, AND THE REVIEW'S IS THE GLOBAL. Asserted on both entries because they are
@@ -753,7 +753,8 @@ const SETTINGS = {
     global.window = global.window || {};
     const shipped = new Map(require("./card-io.js").loadCards().cards.map((c) => [c.id, c]));
     const withExtras = q.map((r) => ({ id: r.id, extras: r.id && shipped.get(r.id) ? (shipped.get(r.id).questions || []).length : -1 }));
-    check("...on cards that genuinely carry other phrasings", withExtras.some((r) => r.extras > 0), JSON.stringify(withExtras));
+    // since 2026-12-11 no card carries extras, so the round can only ever ask the one question
+    check("...and no card drawn carries extras (retired 2026-12-11)", withExtras.every((r) => r.extras === 0), JSON.stringify(withExtras));
     await page.close();
   }
 

@@ -67,6 +67,10 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
   "about 18", "13 letters" — never "forty"; `quote.cite` is "Histories 1.32", never "…, trans. A. D. Godley". Enforced by
   `.claude/house-numbers.js` in `add-card.js`'s gate and in CI (`--check`, a ledger of the old backlog that only goes down);
   fix the words on any card you touch. Its header says why the rule kept slipping (check-style.js exits 0; the old rule allowed round words).
+- **One question per card, about the whole term** (2026-12-11, on request): no second or third phrasings, no
+  question variety — the `questions` extras were deleted from every card, `CARD_MAX_QUESTIONS` is 1 and `add-card.js`
+  refuses any (`add-questions.js` is retired). The one question covers the answer term in general — its main
+  significance within the collection's subject and its chief achievements or features — never one specific part of it.
 - **Never fabricate content.** No invented dates, names, figures, citations, authors, DOIs or page
   numbers. If a claim cannot be sourced, soften it or drop it, and say so.
 - **Be honest about scope and tradeoffs.** Flag limitations plainly.
