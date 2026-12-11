@@ -13,13 +13,13 @@
 //   does, and resolves its whole batch in one go); a --replace re-resolves only when the ANSWER changed.
 //   Never put a `wiki` field in the card file: apply-wiki-links.js is its only writer.
 //
-// <card.json>  a file holding ONE card object (all 13 fields), PLUS a `questions` array of 2 extra
-//              question phrasings (3 in all — the site asks one at random), PLUS a `sources` array of
+// <card.json>  a file holding ONE card object (all 13 fields) with ONE question and NO `questions` extras
+//              (retired 2026-12-11 — a card carrying any is refused), PLUS a `sources` array of
 //              Chicago note-form citations referenced from the abstract, PLUS an `i18n` block with
 //              OPTIONAL while the site is English-only (see REQUIRE_TRANSLATIONS below) —
 //              the card translated into all 9 site languages (see CLAUDE.md):
 //                "sources": ["Chris Stringer, <i>Lone Survivors</i> (New York: Times Books, 2012), 84–86.", …]
-//                "i18n": { "es": { "question": …, "questions": [q2, q3], "answer": …, "answerDate": …, "abstract": …, "answerText": … },
+//                "i18n": { "es": { "question": …, "answer": …, "answerDate": …, "abstract": …, "answerText": … },
 //                          "fr": …, "de": …, "it": …, "nl": …, "ru": …, "ar": …, "zh": … }
 //              ("skipSources": true only for a maintenance edit of a card written before citations existed).
 //              deckId defaults to the first leaf deck.
@@ -128,11 +128,12 @@ function loadWindow(file) { const win = {}; new Function("window", fs.readFileSy
 function leafDecks(node, acc) { for (const ch of node.children || []) { if (ch.cardIds) acc.push(ch); if (ch.children) leafDecks(ch, acc); } return acc; }
 function countIds(node) { const s = new Set(); (function w(n){ (n.cardIds||[]).forEach(i=>s.add(i)); (n.children||[]).forEach(w); })(node); return s.size; }
 
-// Every official card asks its question 3 ways: `question` plus a `questions` array of exactly
-// N_EXTRA further phrasings (each a full standalone clue under the same rules — mid-sentence blank,
-// ~28 words). The site shows one of the three at random each time the card comes up. The data model
-// allows up to 10 in all (community decks may experiment); official cards carry exactly 3.
-const N_EXTRA = 2;
+// ONE QUESTION PER CARD (2026-12-11, on request): the `questions` extras and question variety are retired
+// and every shipped card's extras were deleted. A card file may leave `questions` out or give `[]`; anything
+// else is refused, and the field is never written. The one question covers the answer term IN GENERAL — its
+// main significance in the collection's subject and its chief achievements or features — never one narrow
+// part of it (docs/card-authoring.md "Questions").
+const N_EXTRA = 0;
 // mirrors SRC_MAX in app.js — more citations than this on one study card is a bibliography, not footnotes
 const SRC_MAX = 24;
 // the editorial floor, read out of app.js (SRC_TARGET) so the two can never disagree about what it is
@@ -546,10 +547,11 @@ if (isLocAsk && Array.isArray(card.questions) && card.questions.length) {
   process.exit(1);
 }
 if (isLocAsk && !Array.isArray(card.questions)) card.questions = [];
-if (!isMap && !isLocAsk && !isArt && !isFlag && !isDraw && (!Array.isArray(card.questions) || card.questions.length !== N_EXTRA || card.questions.some(q => typeof q !== "string" || !q.trim()))) {
-  console.error("ERROR: card needs a `questions` array of exactly " + N_EXTRA + " EXTRA phrasings (3 questions in all — see CLAUDE.md). Each is a full standalone clue with its own mid-sentence blank.");
+if (card.questions !== undefined && (!Array.isArray(card.questions) || card.questions.some(q => String(q == null ? "" : q).trim()))) {
+  console.error("ERROR: a card asks ONE question since 2026-12-11 — leave `questions` out (no second or third phrasings; see docs/card-authoring.md \"Questions\"). Put the one general clue in `question`.");
   process.exit(1);
 }
+card.questions = [];
 /* An ARTWORK card has no question prose at all (checked above: `question` is "" and `questions` is
    empty), so there is nothing here to hold to a length or to a blank. */
 for (const [qi, q] of (isArt ? [] : [card.question, ...card.questions]).entries()) {
@@ -1003,8 +1005,8 @@ if (REQUIRE_TRANSLATIONS && !card.skipTranslations) {   // a new card ships in a
   for (const l of I18N_LANGS) {
     const tr = (card.i18n || {})[l] || {};
     for (const f of I18N_FIELDS) if (!(typeof tr[f] === "string" && tr[f].trim())) missing.push(l + "." + f);
-    // the phrasing pool translates as a set: every language carries the same number of extras
-    if (!Array.isArray(tr.questions) || tr.questions.length !== N_EXTRA || tr.questions.some(q => typeof q !== "string" || !q.trim())) missing.push(l + ".questions[" + N_EXTRA + "]");
+    // one question per card since 2026-12-11: a translation carries no `questions` extras either
+    if (Array.isArray(tr.questions) && tr.questions.length) missing.push(l + ".questions (must be absent)");
   }
   if (missing.length) { console.error("ERROR: card needs `i18n` translations for all 9 languages × 5 fields + the `questions` extras (missing: " + missing.slice(0, 10).join(", ") + (missing.length > 10 ? " … +" + (missing.length - 10) : "") + ") — or set skipTranslations:true for a deliberate English-only maintenance edit"); process.exit(1); }
 }
@@ -1097,6 +1099,8 @@ if (!deck) { console.error("ERROR: deck not found:", deckId, "| available:", lea
 
 /* --dry-run (Oct 2026, the World History audit): every guard above, and no write. Research agents
    drafting patches in parallel check a draft against the real rules without touching data.js. */
+delete card.questions;   // one question per card since 2026-12-11 — the extras field is never written
+if (card.i18n) for (const l of Object.keys(card.i18n)) if (card.i18n[l]) delete card.i18n[l].questions;
 if (process.argv.includes("--dry-run")) { console.log("dry run: " + card.id + " passes every guard (nothing written)"); process.exit(0); }
 /* A MAP CARD IS WRITTEN IN THE NEW SHAPE (2026-11-15, the old fields' later phase; docs/map-cards.md "The key is the card's places"). The key it was authored
    with is validated above and then becomes the card's registry id(s) in `places`, through atlas/data/card-faces.js; `map.key` is dropped where those places say

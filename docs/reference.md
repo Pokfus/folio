@@ -4648,6 +4648,13 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     invented — and the repaint that follows the metadata request is **`renderInPlace` on the HOME page
     only**: the daily-study list is the one page these rows appear on, and a repaint of `#decks` raced the
     reports queue into failing a suite that had nothing to do with this.
+  · **QUESTION VARIETY IS GONE, AND SO ARE THE EXTRA PHRASINGS** (2026-12-11, on request: the owner still met
+    second and third questions with variety off — a deck's own stored `variety` switch could still turn it on —
+    and did not want the system at all). Every card's `questions` array was deleted (21,809 phrasings on 10,902
+    cards), `CARD_MAX_QUESTIONS` is 1 so `cardQuestions` returns the one question whatever a stored admin edit,
+    save or community deck carries, the sheet's switch and the study page's chevrons are gone, and the editor has
+    no "+ Add another question". `add-card.js` refuses extras; `add-questions.js` is retired. The setting key
+    below is kept only because it is synced; nothing reads it. Guarded by `test-review-decks.js` §3–4.
   · **QUESTION VARIETY IS OFF BY DEFAULT** (`defaultState().settings.questionVariety`), with a back-fill
     beside `themeAuto`'s that pins an existing save to `false` as well. ⚠ **That back-fill has to go the
     day a control writes the key**, or it will overwrite the reader's own choice on every boot; it is

@@ -255,9 +255,12 @@
   /* ---------- admin edits: a localStorage override layer applied over the shipped data ---------- */
   const ADMIN_KEY = "folio_admin_v1";
   const CARD_FIELDS = ["num", "category", "question", "answer", "answerDate", "traditional", "hanzi", "pinyin", "translations", "abstract", "citation", "answerText"];
-  // A card may carry up to this many question phrasings in all: `question` plus at most 9 in the optional
-  // `questions` extras array (curated cards carry 3; the higher cap is room for community decks to experiment).
-  const CARD_MAX_QUESTIONS = 10;
+  /* ONE QUESTION PER CARD (2026-12-11, on request: "only preserve all the first questions … delete all the
+     second and third questions"). The `questions` extras array and question variety are retired: every
+     shipped card's extras were deleted, and this cap of ONE makes every reader of the pool — the study
+     page, the editor, a community deck's ingest — keep `question` and drop any extra a stored admin edit,
+     an older save or a community deck still carries. Never raise it again. */
+  const CARD_MAX_QUESTIONS = 1;
   /* ---------- HOW OBSCURE THE ANSWER TERM IS (Aug 2026, on request) ----------
      `card.difficulty` is an integer 1–5 rating HOW WELL KNOWN THE TERM IS to the general population —
      1 a household name, 5 a word met in the scholarship and almost nowhere else. It rates the WORD, not
@@ -4056,16 +4059,10 @@
     o.questions = Array.isArray(tr.questions) && tr.questions.length ? tr.questions : undefined;
     return o;
   }
-  // A card can ask the same thing several ways: `question` (the first phrasing) plus the optional `questions`
-  // array of extra phrasings — CARD_MAX_QUESTIONS in all. This returns every non-blank phrasing (always ≥ 0,
-  // and length 1 for the ordinary single-question card).
+  // A card asks ONE question (see CARD_MAX_QUESTIONS): this returns it as a list of one, or none when blank.
+  // Any `questions` extras a card still carries (a stored edit, a community deck) are ignored.
   function cardQuestions(c) {
-    const out = [];
-    if (c) {
-      if (String(c.question || "").trim()) out.push(c.question);
-      (Array.isArray(c.questions) ? c.questions : []).forEach((q) => { if (String(q || "").trim()) out.push(q); });
-    }
-    return out;
+    return c && String(c.question || "").trim() ? [c.question] : [];
   }
   // the ‹ 1 / 3 › phrasing chevrons beside the study card's Question label. One function because the study
   // page draws them twice: in the card's template, and again when a pool lands after the deal (growPool).
@@ -7720,7 +7717,7 @@
      site-wide settings now (on request: "those on the settings page should apply to all cards on the website
      ... need not be deck-specific settings"), read from S.settings alone, so a value an older save left
      under a deck is neither read nor counted as an override here. */
-  const DECK_OPT_INHERIT = ["order", "random", "variety", "autoSpeak", "burySiblings", "pairNew"];
+  const DECK_OPT_INHERIT = ["order", "random", "autoSpeak", "burySiblings", "pairNew"];   // "variety" left with question variety, 2026-12-11
   function entryChain(id) {
     const out = [], seen = new Set();
     const push = (e) => { if (e && typeof e === "string" && !seen.has(e)) { seen.add(e); out.push(e); } };
@@ -7781,26 +7778,8 @@
     DECK_OPT_INHERIT.forEach((k) => { delete o[k]; });
     save();
   }
-  /* QUESTION VARIETY (Aug 2026, on request) — whether a card asks one of its three phrasings at random,
-     or always asks the first. Every curated card carries a pool of three, which is what makes a reader
-     learn the concept rather than the shape of one sentence; a reader who would rather meet the same
-     wording every time can now say so.
-
-     It is PER ENTRY with a global default, exactly like the daily limits and for the same reason: the
-     sheet is opened on a deck's own row as well as on the pooled review, and a setting that silently
-     answered for every deck when thrown from one of them would be the one thing a reader could not
-     predict. `S.deckOpts[id].variety` is written only where the reader has actually thrown the switch;
-     everything else follows `S.settings.questionVariety`, WHICH IS NOW FALSE — the switch shipped on and
-     was turned off for every reader in Sep 2026 on request (see the coercion beside `themeAuto`'s
-     back-fill), so an untouched deck asks its first phrasing every time and a reader who wants the three
-     turns the deck's own switch on. The REVIEW's own flag governs the pooled session, which is what
-     `scopeEntryId` resolves a study scope to. */
-  function deckVariety(id) {
-    const v = deckOpt(id, "variety");            // …and it cascades — see entryChain
-    if (v && typeof v.value === "boolean") return v.value;
-    return S.settings.questionVariety !== false;
-  }
-  function setDeckVariety(id, on) { setDeckLimits(id, { variety: !!on }); }
+  /* QUESTION VARIETY (Aug 2026 – 2026-12-11) — `deckVariety` / `setDeckVariety` are gone with it: every card
+     asks ONE question now (see CARD_MAX_QUESTIONS). */
   /* IS THIS ENTRY SHUFFLED? — the boolean the two shuffles in `buildSession` read. It is DERIVED from
      `deckOrderMode` since Aug 2026, when a third order arrived and the sheet's switch became a cycler:
      one function decides which of the three is in force, so the shuffle and the control it is set by
@@ -24424,7 +24403,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         '<span class="dm-cyval">' + esc(value) + "</span>" +
       "</button>";
     const order = deckOrderMode(id);
-    const variety = deckVariety(id);
     // shown only where something in this entry can actually speak — see entryHasSpeech
     const canSpeak = entryHasSpeech(id), autoSpeak = deckAutoSpeak(id);
     /* How far through the deck the reader is, on the title's own line (Aug 2026, on request). It used to
@@ -24456,9 +24434,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (total ? '<span class="dm-studied">' + studied + "/" + total + " studied</span>" : "") + "</div>" +
       cyRow("order", "Review order", DECK_ORDER_NOTE[order], DECK_ORDER_LABEL[order],
         fromMark(["order", "random"])) +
-      swRow("variety", "Question variety",
-        "Each card asks a different question about its answer each time, picked at random",
-        "Every card always asks the same question", variety, false, fromMark(["variety"])) +
+      /* QUESTION VARIETY stood here from Aug 2026 until 2026-12-11, when every card was cut to ONE question
+         on request (see CARD_MAX_QUESTIONS); a stored `deckOpts[id].variety` is ignored. */
       /* ANSWER BEFORE REVEALING and RECALL IN FULL stood here as per-entry switches from Sep 2026 until Oct
          2026 (on request: "those on the settings page should apply to all cards on the website ... need not
          be deck-specific settings") — they are the Settings page's two switches alone now, see deckAttempt. */
@@ -24617,10 +24594,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             setDeckAutoSpeak(id, on);
             note.textContent = on ? "The answer is spoken as soon as it is revealed" : "Press the speaker on a card to hear it";
             toast(on ? "Reading answers aloud" : "Automatic reading off");
-          } else {
-            setDeckVariety(id, on);
-            note.textContent = on ? "Each card asks one of its phrasings at random" : "Every card always asks its first phrasing";
-            toast(on ? "Question variety on" : "Question variety off");
           }
         };
         rowEl.addEventListener("click", flip);
@@ -43527,12 +43500,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     const sd = params.scope.type === "deck" ? NODE_BY_ID[params.scope.id] : null;
     const ud = params.scope.type === "udeck" ? UDECKS[params.scope.id] : null;   // one of the user's own decks
-    // whether this scope's cards ask one of their phrasings at random — see deckVariety. Read ONCE for the
-    // session rather than per card: the setting is changed from the home page, so it cannot move mid-session,
-    // and a card requeued ten minutes later must not suddenly be asked a different way.
-    const varietyOn = deckVariety(scopeEntryId(params.scope));
-    // …and whether revealing an answer should speak it. Read once for the session for the same reason:
-    // it is changed from the home page, so it cannot move mid-session.
+    // whether revealing an answer should speak it. Read ONCE for the session: it is changed from the home
+    // page, so it cannot move mid-session.
     const autoSpeakOn = deckAutoSpeak(scopeEntryId(params.scope));
 
     // placeholder / coming-soon deck — or a deck whose cards are all inside coming-soon collections (e.g. China set aside)
@@ -43955,25 +43924,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          random sibling of it. */
       const codPick = params.scope.addTo === "cotd" ? (n) => (hashStr("codq-" + todayStr()) >>> 0) % n : undefined;
       const base = cardLocalized(cardById(id));
-      // a card of one of a deck's own types asks its FRONT TEMPLATE and has no phrasing pool — the chevrons
-      // and the "1 / 3" counter are about the Basic format's `questions` array, which such a card doesn't carry
-      // …and a reader who has turned QUESTION VARIETY off for this scope gets a pool of one, which is the
-      // card's first phrasing. Cutting the pool rather than fixing qIdx is what makes the rest fall out:
-      // the ‹ › chevrons and the "1 / 3" counter are drawn from `pool.length`, so they simply do not
-      // appear, and there is no second state in which the counter says 1 / 3 and the arrows do nothing.
-      let pool = cardTypeOf(base) ? [] : (varietyOn ? cardQuestions(base) : cardQuestions(base).slice(0, 1));
-      /* THE POOL MAY STILL BE ON ITS WAY (Oct 2026). `questions` lives in the collection's lazy file
-         (see CARD_EXTRA_FIELDS), so a card dealt before that file lands has a pool of one: its first
-         phrasing, which is pool[0] whenever the pool is whole. The front is drawn from that at once
-         rather than held for the fetch, and `growPool` below adds the chevrons when the file arrives.
-         `c` is a COPY in that case for the reason it is a copy when the pool is already there: the
-         chevrons write `c.question`, and writing it on the live card would rename the card itself. */
-      const poolPending = !cardTypeOf(base) && varietyOn && !isCommunityCard(id) && !cardExtraLoaded(id);
-      const wantQi = qIdx;   // a resumed session's saved phrasing, which the pool may not yet be long enough to honour
+      // a card of one of a deck's own types asks its FRONT TEMPLATE and has no phrasing pool; every other card
+      // asks its one question (CARD_MAX_QUESTIONS, 2026-12-11), so the pool is one and no chevrons are drawn
+      let pool = cardTypeOf(base) ? [] : cardQuestions(base);
       if (!Number.isInteger(qIdx) || qIdx < 0 || qIdx >= pool.length) {
         qIdx = pool.length <= 1 ? 0 : (codPick ? codPick(pool.length) : Math.floor(Math.random() * pool.length));
       }
-      const c = (pool.length > 1 || poolPending) ? Object.assign({}, base, { question: pool[qIdx] || base.question }) : base;
+      const c = pool.length > 1 ? Object.assign({}, base, { question: pool[qIdx] || base.question }) : base;
       const rc = remainingCounts();
       /* WHERE THE SUCCESSIVE-RELEARNING ROW GOES (Sep 2026, on request: "on mobile, put the three days
          dots and label instead on the same line as the three colored dots and numbers above the card").
@@ -44081,34 +44038,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const n = cardRoot.querySelector("#qcN"); if (n) n.textContent = (qIdx + 1) + " / " + pool.length;
         persistStudy();
       };
-      // wired by a flag on the button rather than once, because growPool adds the chevrons after the fact
       const wireQCycle = () => cardRoot.querySelectorAll(".qc-btn").forEach((b) => {
         if (b.dataset.wired) return;
         b.dataset.wired = "1";
         b.addEventListener("click", (e) => { e.stopPropagation(); stepQ(+b.dataset.qc); });
       });
       wireQCycle();
-      /* The pool arriving after the deal (see `poolPending` above). The question on screen is pool[0]
-         already, so nothing the reader is looking at changes: the chevrons and the "1 / 3" counter are
-         slotted into the label, and a resumed session steps to the phrasing it saved. A random pick of
-         its own is NOT made here — swapping the words a moment after they appeared would read as a
-         different card — so a cold first card asks its first phrasing and the next card draws its own. */
-      const growPool = () => {
-        if (queue[0] !== id || !cardRoot.isConnected) return;   // the reader has moved on
-        const grown = cardQuestions(base);
-        if (grown.length <= pool.length) return;
-        pool = grown;
-        const label = cardRoot.querySelector(".q-lead .label");
-        if (label && !label.querySelector(".q-cycle")) {
-          const tpl = document.createElement("template");
-          tpl.innerHTML = qCycleHTML(qIdx, pool.length);
-          const txt = Array.from(label.childNodes).find((n) => n.nodeType === 3);
-          if (txt) txt.after(tpl.content); else label.appendChild(tpl.content);
-        }
-        wireQCycle();
-        if (Number.isInteger(wantQi) && wantQi > 0 && wantQi < pool.length && !revealed) stepQ(wantQi - qIdx);
-      };
-      if (poolPending) ensureCardExtra(id).then(growPool);
       cardInkMount();   // the vector backend first, as the book does (see CARD INK)
       setupWhiteboard({ fixed: true });
       showWBTools();
@@ -58271,15 +58206,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         rtRibbonHtml({ footnote: !!o.sourcesPanel, blank: !!o.blank }) +   // OUTSIDE .ces-top: position:sticky can't escape its parent, and .ces-top ends just below the ribbon — as a direct child of the full-height column it stays pinned while the whole card scrolls
         '<div class="ces-top">' + (o.metaHtml || "") + '</div>' +
         '<div class="study-card admin-pv-card admin-live-card">' +
-          // a card can carry up to CARD_MAX_QUESTIONS phrasings of its question; the chevrons cycle through
-          // them (the study page asks one at random). One live field — the pool lives in the wiring's qList.
+          // ONE question per card since 2026-12-11 (CARD_MAX_QUESTIONS): the chevrons and "+ Add another
+          // question" are gone; the wiring's qList is a pool of one.
           '<span class="label">Question <span class="ces-qpos" id="cesQPos" hidden></span></span>' +
-          '<div class="ces-qrow">' +
-            '<button type="button" class="ces-qchev" id="cesQPrev" aria-label="Previous question" title="Previous question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>' +
-            '<div class="ces-qcol">' + live("question", "question") + '</div>' +
-            '<button type="button" class="ces-qchev" id="cesQNext" aria-label="Next question" title="Next question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>' +
-          '</div>' +
-          '<div class="ces-qtools"><button type="button" class="ces-qtool" id="cesQAdd" title="A card asks one of its questions at random each time it is shown">+ Add another question</button><button type="button" class="ces-qtool ces-qtool-del" id="cesQDel" hidden>Remove this question</button></div>' +
+          '<div class="ces-qrow"><div class="ces-qcol">' + live("question", "question") + '</div></div>' +
           '<div class="reveal show"><div class="reveal-inner">' +
             '<div class="answer"><div class="answer-main"><span class="label">Answer</span>' +
               '<div class="answer-av">' + live("answer", "val") + '<div class="av-row">' + live("answerDate", "ces-date") + '</div>' +
