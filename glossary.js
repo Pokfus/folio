@@ -15496,7 +15496,13 @@ window.GLOSSARY = {
 "Hand_stencil": "",
 "Hematite": "",
 "Steppe_bison": "",
-"Totemism": ""
+"Totemism": "",
+"Fa-Hien_Lena": "",
+"Grotte_Mandrin": "",
+"Stellmoor": "",
+"Arrowhead": "",
+"Sub-Saharan_Africa": "",
+"Yew": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33325,7 +33331,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hand_stencil": ["hand stencils"],
 "Hematite": ["haematite","hematites","haematites"],
 "Steppe_bison": ["Bison priscus"],
-"Totemism": ["totemic"]
+"Totemism": ["totemic"],
+"Fa-Hien_Lena": ["Fa-Hien Lena cave","Fa Hien Lena"],
+"Grotte_Mandrin": ["Mandrin","Mandrin cave"],
+"Arrowhead": ["arrowheads","arrow point","arrow points"],
+"Sub-Saharan_Africa": ["sub-Saharan Africa","sub-Saharan"],
+"Yew": ["yew","yews","Taxus baccata","yew tree"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49168,7 +49179,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Hand_stencil": ["art","archaeology","prehistory","practice"],
 "Hematite": ["mineral","geology","science","art"],
 "Steppe_bison": ["animal","prehistory","nature","science"],
-"Totemism": ["religion","anthropology","society","practice"]
+"Totemism": ["religion","anthropology","society","practice"],
+"Fa-Hien_Lena": ["place","archaeology","prehistory","site"],
+"Grotte_Mandrin": ["place","archaeology","prehistory","site"],
+"Stellmoor": ["place","archaeology","prehistory","site"],
+"Arrowhead": ["object","archaeology","prehistory","technology"],
+"Sub-Saharan_Africa": ["place","region","geography"],
+"Yew": ["plant","nature","botany"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

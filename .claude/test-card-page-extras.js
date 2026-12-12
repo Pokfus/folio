@@ -200,6 +200,22 @@ const srv = http.createServer((rq, rs) => {
   check("wh-075 quotes Pliny on tracing the human shadow", /tracing lines round the human shadow/.test(cv.quote), cv.quote.slice(0, 60));
   check("wh-075 has a map window", cv.map);
   check("wh-075 links Steppe_bison, Sulawesi_warty_pig, Shamanism, Hand_stencil and Hematite, not Somatosensory_system, American_bison or Water", ["Steppe_bison", "Sulawesi_warty_pig", "Shamanism", "Hand_stencil", "Hematite"].every((k) => cv.all.includes(k)) && !["Somatosensory_system", "American_bison", "Water"].some((k) => cv.all.includes(k)), JSON.stringify(cv.all));
+  /* 13. wh-082 (2026-12-12): the evidence for early archery, Odysseus strings the bow, the sites' map, the caves' own terms, not the monk */
+  await open("wh-082");
+  const bw = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+    };
+  });
+  check("wh-082's table: the evidence for early archery, eight rows, every footnote one of its 14 sources", bw.label === "The evidence for early archery" && bw.rows === 8 && bw.fns.length >= 8 && bw.fns.every((x) => x >= 1 && x <= 14), JSON.stringify(bw).slice(0, 200));
+  check("wh-082 quotes the Odyssey: Odysseus strings the great bow", /without effort did Odysseus string the great bow/.test(bw.quote), bw.quote.slice(0, 60));
+  check("wh-082 has a map window", bw.map);
+  check("wh-082 links Fa-Hien_Lena, Grotte_Mandrin, Stellmoor, Sub-Saharan_Africa, Arrowhead and Yew, not Faxian or Sahara", ["Fa-Hien_Lena", "Grotte_Mandrin", "Stellmoor", "Sub-Saharan_Africa", "Arrowhead", "Yew"].every((k) => bw.all.includes(k)) && !["Faxian", "Sahara"].some((k) => bw.all.includes(k)), JSON.stringify(bw.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");
