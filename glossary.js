@@ -15514,7 +15514,11 @@ window.GLOSSARY = {
 "Tower_of_Jericho": "",
 "Plastered_human_skulls": "",
 "Kfar_HaHoresh": "",
-"Tell_Aswad": ""
+"Tell_Aswad": "",
+"Tell_Sabi_Abyad": "",
+"Yuchanyan_Cave": "",
+"Boncuklu_Höyük": "",
+"Pavlov_(Břeclav_District)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33358,7 +33362,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Legume": ["legumes","leguminous"],
 "Tower_of_Jericho": ["tower of Jericho"],
 "Plastered_human_skulls": ["plastered skull","plastered skulls","plastered human skull"],
-"Kfar_HaHoresh": ["Kfar Hahoresh"]
+"Kfar_HaHoresh": ["Kfar Hahoresh"],
+"Tell_Sabi_Abyad": ["Sabi Abyad"],
+"Yuchanyan_Cave": ["Yuchanyan"],
+"Boncuklu_Höyük": ["Boncuklu"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49219,7 +49226,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tower_of_Jericho": ["building","archaeology","prehistory","neolithic"],
 "Plastered_human_skulls": ["object","archaeology","prehistory","neolithic","religion"],
 "Kfar_HaHoresh": ["place","archaeology","prehistory","neolithic","site"],
-"Tell_Aswad": ["place","archaeology","prehistory","neolithic","site"]
+"Tell_Aswad": ["place","archaeology","prehistory","neolithic","site"],
+"Tell_Sabi_Abyad": ["place","archaeology","prehistory","neolithic","site"],
+"Yuchanyan_Cave": ["place","archaeology","prehistory","china","site"],
+"Boncuklu_Höyük": ["place","archaeology","prehistory","neolithic","site"],
+"Pavlov_(Břeclav_District)": ["place","archaeology","prehistory","palaeolithic","site"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

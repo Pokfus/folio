@@ -263,6 +263,24 @@ const srv = http.createServer((rq, rs) => {
   check("wh-124 quotes Joshua 6:20: the wall fell down flat", /the wall fell down flat/.test(jr.quote), jr.quote.slice(0, 60));
   check("wh-124's map shows Jericho alone: no other place, no legend line", jr.map && !jr.note && jr.also === 0, JSON.stringify([jr.note.slice(0, 60), jr.also]));
   check("wh-124 links Tower_of_Jericho and Plastered_human_skulls, not Water", ["Tower_of_Jericho", "Plastered_human_skulls"].every((k) => jr.all.includes(k)) && !jr.all.includes("Water"), JSON.stringify(jr.all));
+  /* 17. wh-128 (2026-12-12): the first pots region by region, Jeremiah at the potter's house, the sites as gold dots, the new terms, not Ivan Pavlov or Korea's Sabi */
+  await open("wh-128");
+  const pt = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const loc = (((window.CARD_DATA || []).find((c) => c.id === "wh-128") || {}).locator || {});
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+      sites: (loc.also || []).filter((a) => a.role === "site").length,
+    };
+  });
+  check("wh-128's table: the first pots region by region, nine rows, every footnote one of its 15 sources", pt.label === "The first pots, region by region" && pt.rows === 9 && pt.fns.length >= 9 && pt.fns.every((x) => x >= 1 && x <= 15), JSON.stringify(pt).slice(0, 200));
+  check("wh-128 quotes Jeremiah at the potter's house", /went down to the potter.s house/.test(pt.quote), pt.quote.slice(0, 60));
+  check("wh-128's map marks its sites in gold: Xianrendong and seven more", pt.map && pt.sites === 7, String(pt.sites));
+  check("wh-128 links Tell_Sabi_Abyad, Yuchanyan_Cave, Boncuklu_Höyük, Pavlov's site, Potter's_wheel and Baltic_Sea, not Ivan_Pavlov, Sabi_(Korea), Baltic_states or Water", ["Tell_Sabi_Abyad", "Yuchanyan_Cave", "Boncuklu_Höyük", "Pavlov_(Břeclav_District)", "Potter's_wheel", "Baltic_Sea"].every((k) => pt.all.includes(k)) && !["Ivan_Pavlov", "Sabi_(Korea)", "Baltic_states", "Water"].some((k) => pt.all.includes(k)), JSON.stringify(pt.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

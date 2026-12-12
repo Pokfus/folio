@@ -500,6 +500,7 @@ window.GLOSSARY_WIKI = {
 "World_Bank": "World Bank Group",
 "Xiling_Seal_Society": "Xiling Seal Engravers' Society",
 "Xinhai_Revolution": "1911 Revolution",
+"Yuchanyan_Cave": "Yuchanyan",
 "Zero": "0",
 "Zhanguo_Ce": "Zhan Guo Ce",
 "Ziying": "Ziying of Qin",
