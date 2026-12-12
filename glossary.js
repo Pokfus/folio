@@ -15523,7 +15523,13 @@ window.GLOSSARY = {
 "Preseli_Hills": "",
 "Sarsen": "",
 "Salisbury_Plain": "",
-"Altar_Stone_(Stonehenge)": ""
+"Altar_Stone_(Stonehenge)": "",
+"Sion,_Switzerland": "",
+"Arbon": "",
+"Ox": "",
+"Yoke": "",
+"Ridge_and_furrow": "",
+"The_Farmer's_Instructions": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33373,7 +33379,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Boncuklu_Höyük": ["Boncuklu"],
 "Preseli_Hills": ["Mynydd Preseli","Preseli"],
 "Sarsen": ["sarsens","sarsen stone","sarsen stones"],
-"Altar_Stone_(Stonehenge)": ["Altar Stone"]
+"Altar_Stone_(Stonehenge)": ["Altar Stone"],
+"Sion,_Switzerland": ["Sion"],
+"Ox": ["oxen"],
+"Yoke": ["yokes"],
+"Ridge_and_furrow": ["ridge-and-furrow"],
+"The_Farmer's_Instructions": ["Farmer's Instructions","Instructions to a Farmer"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49243,7 +49254,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Preseli_Hills": ["place","geography","prehistory","wales","archaeology"],
 "Sarsen": ["geology","stone","prehistory","archaeology","britain"],
 "Salisbury_Plain": ["place","geography","britain","england","prehistory"],
-"Altar_Stone_(Stonehenge)": ["archaeology","prehistory","stone","britain","monument"]
+"Altar_Stone_(Stonehenge)": ["archaeology","prehistory","stone","britain","monument"],
+"Sion,_Switzerland": ["place","switzerland","archaeology","prehistory","neolithic"],
+"Arbon": ["place","switzerland","archaeology","prehistory","neolithic"],
+"Ox": ["animal","agriculture","technology","prehistory","history"],
+"Yoke": ["object","technology","agriculture","prehistory","history"],
+"Ridge_and_furrow": ["agriculture","history","landscape","archaeology","medieval"],
+"The_Farmer's_Instructions": ["literature","mesopotamia","agriculture","history","text"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

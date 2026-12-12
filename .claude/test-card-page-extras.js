@@ -299,6 +299,25 @@ const srv = http.createServer((rq, rs) => {
   check("wh-139 quotes Franklin stopping to view Stonehenge", /to view Stonehenge on Salisbury Plain/.test(sh.quote), sh.quote.slice(0, 60));
   check("wh-139's map: Stonehenge alone in gold, its two other places red dots (no role)", sh.map && sh.roles === 0 && sh.dots === 2, JSON.stringify([sh.roles, sh.dots]));
   check("wh-139 links Durrington_Walls, Preseli_Hills, Sarsen, Salisbury_Plain and the Altar Stone, not Rus'_people or Greek_altar", ["Durrington_Walls", "Preseli_Hills", "Sarsen", "Salisbury_Plain", "Altar_Stone_(Stonehenge)"].every((k) => sh.all.includes(k)) && !["Rus'_people", "Greek_altar"].some((k) => sh.all.includes(k)), JSON.stringify(sh.all));
+  /* 19. wh-165 (2026-12-12): early ploughing region by region, the Iliad's ploughmen, every dot red (on request), the new terms */
+  await open("wh-165");
+  const pl = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const loc = (((window.CARD_DATA || []).find((c) => c.id === "wh-165") || {}).locator || {});
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+      kind: (document.querySelector("#cpgBack .card-loc .map-card") || { getAttribute: () => "" }).getAttribute("data-map-kind"),
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).length,
+    };
+  });
+  check("wh-165's table: early ploughing region by region, nine rows, every footnote one of its nine sources", pl.label === "Early ploughing, region by region" && pl.rows === 9 && pl.fns.length >= 9 && pl.fns.every((x) => x >= 1 && x <= 9), JSON.stringify(pl).slice(0, 200));
+  check("wh-165 quotes the Iliad's ploughers wheeling their yokes", /wheeling their yokes/.test(pl.quote), pl.quote.slice(0, 60));
+  check("wh-165's map: no gold dot (a region with no area) and ten red sibling dots", pl.map && pl.kind === "region" && pl.roles === 0 && pl.dots === 10, JSON.stringify([pl.kind, pl.roles, pl.dots]));
+  check("wh-165 links Sion, Arbon, Ox, Yoke, Ridge_and_furrow and The Farmer's Instructions", ["Sion,_Switzerland", "Arbon", "Ox", "Yoke", "Ridge_and_furrow", "The_Farmer's_Instructions"].every((k) => pl.all.includes(k)), JSON.stringify(pl.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");
