@@ -15481,7 +15481,10 @@ window.GLOSSARY = {
 "Great_ape": "",
 "Gorilla": "",
 "Brow_ridge": "",
-"Arthritis": ""
+"Arthritis": "",
+"Carl_Linnaeus": "",
+"Misliya_Cave": "",
+"Melanesia": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22804,7 +22807,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Daitoku-ji": "1315",
 "Siege_of_Busanjin": "1592",
 "Yi_Sun-sin": "1545–1598",
-"Kirishitan_daimyō": "1563–1614"
+"Kirishitan_daimyō": "1563–1614",
+"Carl_Linnaeus": "1707–1778"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33294,7 +33298,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Great_ape": ["great apes"],
 "Gorilla": ["gorilla","gorillas"],
 "Brow_ridge": ["brow ridge","brow ridges","browridge","browridges","supraorbital torus"],
-"Arthritis": ["arthritis","arthritic","osteoarthritis"]
+"Arthritis": ["arthritis","arthritic","osteoarthritis"],
+"Carl_Linnaeus": ["Linnaeus","Carolus Linnaeus"],
+"Misliya_Cave": ["Misliya"],
+"Melanesia": ["Melanesians","Melanesian"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49122,7 +49129,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Great_ape": ["animal","primate","evolution","biology"],
 "Gorilla": ["animal","primate","great ape","africa"],
 "Brow_ridge": ["anatomy","human evolution","palaeontology","prehistory"],
-"Arthritis": ["medicine","disease","anatomy"]
+"Arthritis": ["medicine","disease","anatomy"],
+"Carl_Linnaeus": ["person","scientist","biology","natural history"],
+"Misliya_Cave": ["place","archaeology","prehistory","israel"],
+"Melanesia": ["place","region","oceania","pacific"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

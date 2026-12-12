@@ -903,6 +903,19 @@ source names, their coordinates the gazetteer's (or Wikidata's), never typed. `c
 dashes say — with no dot (a route is drawn as a wall is: `isWall`), frames the window on them, keeps names off them, and
 writes the card's own name at `at` (or `label`). The `at` point only places the name.
 
+### Arrows and date boxes on a route (`arrows`, `tags`, 2026-12-12, on request)
+
+> wh-042 (*Homo sapiens*): "Instead of a table and a map of dots, create a map which displays the routes with arrows through which Homo sapiens are theorized to have settled different parts of the world. To these routes, in the atlas window, attach small boxes saying the approximate years in which they reached those locations."
+
+- **`arrows: true`** — each route ends in a gold arrowhead at its LAST point, pointing along its last leg (`paintRouteArrows`
+  in `atlas-windows.js`, written as `data-map-arrows`). A route that ends on the antimeridian (split there to cross it) gets
+  no head at the split. Order every route from its start to its end.
+- **`tags: [{ at: [lon, lat], text, dx, dy }]`** — small boxes the window draws LAST, over every name (`paintRouteTags`,
+  written as `data-map-tags`): plain text of at most 40 characters, no markup; centred `dx`, `dy` CSS pixels from the point
+  (default 0, at most 160 / 120), with a leader line and a dot back to it. Use the offsets to keep a box off an arrowhead.
+  Each date in a tag is a claim: the locator's `note` carries the footnote markers for every one.
+- Both are read only on a route locator (`cardLocator`); a tag on the far side of the globe is not drawn.
+
 ### A group's `minus`, `overWar`, and a pack state's `rowYears` (2026-11-26, on request)
 
 > "In the atlas window, highlight the Roman Republic borders at the time of his death, with a secondary shade for the areas that he added to it." (`rm-343`)

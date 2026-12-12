@@ -191,6 +191,11 @@
     const locLand = host.getAttribute("data-map-land") === "1";
     // a ROUTE's lines (2026-11-20, the Silk Road): polylines separated by ";", points by a space (app.js cardLocatorWindowHTML)
     const locRoutes = (() => { const a = host.getAttribute("data-map-routes"); if (!a) return null; const out = a.split(";").map((r) => readPts(r)).filter((r) => r && r.length >= 2); return out.length ? out : null; })();
+    /* …its ARROWS and DATE TAGS (2026-12-12, on request, wh-042: the routes by which Homo sapiens settled the world, "with arrows", and "small boxes
+       saying the approximate years in which they reached those locations"): `data-map-arrows` ends each route in an arrowhead at its last point,
+       `data-map-tags` is [[lon, lat, text], …] (app.js cardLocator), each drawn as a small boxed label over everything else (paintRouteTags). */
+    const locArrows = !!locRoutes && host.getAttribute("data-map-arrows") === "1";
+    const locTags = (() => { if (!locRoutes) return null; try { const v = JSON.parse(host.getAttribute("data-map-tags") || "null"); return Array.isArray(v) ? v.filter((g) => Array.isArray(g) && g.length >= 3 && isFinite(g[0]) && isFinite(g[1]) && typeof g[2] === "string") : null; } catch (e) { return null; } })();
     const locWithin = String(host.getAttribute("data-map-within") || "").trim().toLowerCase(), locLabelPt = readPts(host.getAttribute("data-map-label"));
     const zoomAttr = Number(host.getAttribute("data-map-zoom")) || 0;
     const root0 = sibCard ? cardCollectionRoot(sibCard) : null;
@@ -999,6 +1004,7 @@
         ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of locRoutes) addPath(ctx, api, r, false);
         ctx.setLineDash([7, 5]); ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.lineWidth = 4.6; ctx.stroke();
         ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.4; ctx.stroke(); ctx.restore();
+        if (locArrows) paintRouteArrows(ctx, api);
       }
       if (locSpine && isWall) {   // a wall: one thick line, gold on a dark casing, so it reads over land and relief at any zoom
         ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); addPath(ctx, api, locSpine, false);
@@ -1033,6 +1039,39 @@
         if (ctlR) taken.push(ctlR); if (sbR) taken.push(sbR); if (scopeR) taken.push(scopeR);
         if (memHist && memHasPaint) packStateNames(api, ctx, taken);   // a border pack's state is named as the Poster, before the other states give way to it
         otherStateNames(st, api, ctx, taken, pastOK ? pastYear : memHist ? (tlStep() ? tlStep().year : memYear) : tlStep() ? tlStep().year : Number(host.getAttribute("data-map-year")));
+      }
+      if (locTags && locTags.length) paintRouteTags(ctx, api);
+      ctx.restore();
+    }
+    /* A route's arrowhead: a gold triangle on the dark casing at the route's last point, pointing along its last stretch (taken a little way back
+       along the great-circle-free straight line in degrees, as addPath draws it), so short final legs still point the right way. */
+    function paintRouteArrows(ctx, api) {
+      for (const r of locRoutes) {
+        const q = r[r.length - 1], o = r[r.length - 2]; if (Math.abs(q[0] - o[0]) >= 180 || Math.abs(q[0]) >= 179.5) continue;   // a route split at the antimeridian (Beringia) ends there without an arrow: its other half goes on
+        const t = 0.15, back = [q[0] + (o[0] - q[0]) * t, q[1] + (o[1] - q[1]) * t];
+        const p = api.project(q[0], q[1]), b = api.project(back[0], back[1]); if (p[2] < 0 || b[2] < 0) continue;
+        let dx = p[0] - b[0], dy = p[1] - b[1]; const L = Math.hypot(dx, dy); if (L < 0.5) continue; dx /= L; dy /= L;
+        const len = 13, half = 6.5, bx = p[0] - dx * len, by = p[1] - dy * len;
+        ctx.save(); ctx.setLineDash([]); ctx.lineJoin = "round"; ctx.beginPath(); ctx.moveTo(p[0] + dx * 2, p[1] + dy * 2); ctx.lineTo(bx - dy * half, by + dx * half); ctx.lineTo(bx + dy * half, by - dx * half); ctx.closePath();
+        ctx.lineWidth = 2.2; ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.stroke(); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fill(); ctx.restore();
+      }
+    }
+    /* A route's date tags: a small rounded box, light by day and dark at night, centred on its point or `dx`, `dy` pixels from it with a leader line; drawn last, so a name never covers one. */
+    function paintRouteTags(ctx, api) {
+      ctx.save(); ctx.setLineDash([]); ctx.font = "600 11px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      for (const g of locTags) {
+        const p = api.project(g[0], g[1]); if (p[2] < 0) continue;
+        const dx = Number(g[3]) || 0, dy = Number(g[4]) || 0, cx = p[0] + dx, cy = p[1] + dy;
+        const w = ctx.measureText(g[2]).width + 10, h = 17, x = cx - w / 2, y = cy - h / 2;
+        if (dx || dy) {   // the leader: from the route's point to the box's nearest edge, with a small dot on the route
+          const ex = Math.max(x, Math.min(x + w, p[0])), ey = Math.max(y, Math.min(y + h, p[1]));
+          ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(ex, ey); ctx.lineWidth = 1.4; ctx.strokeStyle = winDark ? "rgba(255,210,122,.85)" : "rgba(60,40,0,.75)"; ctx.stroke();
+          ctx.beginPath(); ctx.arc(p[0], p[1], 2.6, 0, Math.PI * 2); ctx.fillStyle = winDark ? "#ffd27a" : "#3c2800"; ctx.fill();
+        }
+        ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(x, y, w, h, 4); else ctx.rect(x, y, w, h);
+        ctx.fillStyle = winDark ? "rgba(34,28,18,.94)" : "rgba(255,250,240,.96)"; ctx.fill();
+        ctx.lineWidth = 1.2; ctx.strokeStyle = winDark ? "rgba(255,210,122,.85)" : "rgba(60,40,0,.7)"; ctx.stroke();
+        ctx.fillStyle = winDark ? "#ffd27a" : "#221808"; ctx.fillText(g[2], cx, cy + 0.5);
       }
       ctx.restore();
     }

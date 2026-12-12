@@ -97,7 +97,7 @@ const srv = http.createServer((rq, rs) => {
   check("…with no markup shown as text", !t.escaped);
   check("wh-003 quotes Darwin from the Library", /grinding chipped flints/.test(t.quote), t.quote.slice(0, 60));
   check("wh-003's Bronze Age row cites source 13 only (dateCites)", /3300 BCE\s*13$/.test(t.bronze.trim()), t.bronze);
-  /* 6. wh-004: the family table, Skull switched off, the hand links, the Chimpanzee term, the number section's pinned citation */
+  /* 6. wh-004: the family table, the Skull link, the hand links, the Chimpanzee term, the number section's pinned citation */
   await open("wh-004");
   const h = await page.evaluate(() => {
     const ex = document.querySelector("#cpgBack .card-example");
@@ -111,7 +111,7 @@ const srv = http.createServer((rq, rs) => {
   });
   check("wh-004's table: the human family, eight rows", h.label === "The human family, oldest first" && h.rows === 8, JSON.stringify(h).slice(0, 200));
   check("…every footnote in it resolves to one of the card's 26 sources (more than 24 since SRC_MAX is 50)", h.fns.length > 20 && h.fns.includes(25) && h.fns.includes(26) && h.fns.every((n) => n >= 1 && n <= 26), JSON.stringify(h.fns));
-  check("wh-004 links no Skull (the archosaur entry), but Omo_remains, Lactase_persistence, Hominini and Chimpanzee", !h.all.includes("Skull") && ["Omo_remains", "Lactase_persistence", "Hominini", "Chimpanzee"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
+  check("wh-004 links Skull (now a general entry, 2026-12-12), Omo_remains, Lactase_persistence, Hominini and Chimpanzee", ["Skull", "Omo_remains", "Lactase_persistence", "Hominini", "Chimpanzee"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
   check("wh-004's 'Our species' row cites source 2 only", /years ago\s*2$/.test(h.sp.trim()), h.sp);
   /* 7. A TABLE'S CELLS ARE GLOSSARY-LINKED, one pass each (2026-12-12): every hominin of wh-004's table, even those the Background linked */
   const cells = await page.evaluate(() => [...document.querySelectorAll("#cpgBack .card-example td .ttip")].map((s) => s.dataset.k));
@@ -133,6 +133,21 @@ const srv = http.createServer((rq, rs) => {
   check("…its footnotes resolve to the card's 22 sources", nd.fns.length >= 12 && nd.fns.every((x) => x >= 1 && x <= 22), JSON.stringify(nd.fns));
   check("wh-035 quotes Jung on the time since the Neanderthals", /eighty generations[\s\S]*Neandertalensis/.test(nd.quote), nd.quote.slice(0, 60));
   check("wh-035 links Mousterian, Archaic_human_admixture, Homo_sapiens (alias 'modern humans'), Brow_ridge and Denisovan", ["Mousterian", "Archaic_human_admixture", "Homo_sapiens", "Brow_ridge", "Denisovan", "Arthritis"].every((k) => nd.all.includes(k)), JSON.stringify(nd.all));
+  /* 9. wh-042 (2026-12-12): the routes window with arrows and date boxes, Darwin on one species, the hand links, no Skull switch-off left */
+  await open("wh-042");
+  const hs = await page.evaluate(() => {
+    const host = document.querySelector("#cpgBack [data-map-routes]");
+    let tags = []; try { tags = JSON.parse(host.getAttribute("data-map-tags") || "[]"); } catch (e) {}
+    return {
+      routes: host ? host.getAttribute("data-map-routes").split(";").length : 0, arrows: host ? host.getAttribute("data-map-arrows") : null, tags,
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+    };
+  });
+  check("wh-042's window: six routes with arrows", hs.routes === 6 && hs.arrows === "1", JSON.stringify(hs).slice(0, 200));
+  check("…and seven date boxes, each a short text with its offset", hs.tags.length === 7 && hs.tags.every((g) => g.length === 5 && typeof g[2] === "string" && g[2].length <= 40), JSON.stringify(hs.tags).slice(0, 200));
+  check("wh-042 quotes Darwin on man spreading step by step", /step by step over the face of the earth/.test(hs.quote), hs.quote.slice(0, 60));
+  check("wh-042 links Omo_remains, Recent_African_origin, Neolithic_Revolution, Carl_Linnaeus, Misliya_Cave and Melanesia", ["Omo_remains", "Recent_African_origin_of_modern_humans", "Neolithic_Revolution", "Carl_Linnaeus", "Misliya_Cave", "Melanesia"].every((k) => hs.all.includes(k)), JSON.stringify(hs.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");
