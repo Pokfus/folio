@@ -35,14 +35,23 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1670", released: "2026-12-12T03:00Z" };
+window.FOLIO_VERSION = { v: "1.1671", released: "2026-12-12T03:19Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-12",
-    t: "New questions for Ancient Egypt",
+    t: "New questions for 10 history and science collections",
     items: [
       "673 Ancient Egypt cards have a new question that asks about the term as a whole rather than one detail of it.",
+      "845 Second World War cards have a new question that asks about the term as a whole rather than one detail of it.",
+      "262 Japan cards have a new question that asks about the term as a whole rather than one detail of it.",
+      "205 Korea cards have a new question that asks about the term as a whole rather than one detail of it.",
+      "345 Psychology cards have a new question that asks about the term as a whole rather than one detail of it.",
+      "104 Biology cards have a new question that asks about the term as a whole rather than one detail of it.",
+      "121 Astronomy cards have a new question that asks about the term as a whole rather than one detail of it.",
+      "85 Philosophy cards have a new question that asks about the term as a whole rather than one detail of it.",
+      "62 Economics cards have a new question that asks about the term as a whole rather than one detail of it.",
+      "70 Palaeontology cards have a new question that asks about the term as a whole rather than one detail of it.",
     ],
   },
   {
