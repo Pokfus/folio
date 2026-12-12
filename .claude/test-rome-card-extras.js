@@ -10,6 +10,9 @@
      3. rm-055 (Aeneas): a table of Livy's line from Aeneas to Romulus and Remus; Ovid's Aeneas made a god at the Numicus (Metamorphoses 14, a passage that names
         him) from the Library; Caesar's denarius (CC BY-SA 4.0) as the picture; Troy, Laurentum and Alba Longa as gold sites beside Lavinium, with a legend line; "Macedonia"
         and "Italy" (the ancient kingdom and Roman Italy, both anachronistic in a legend of the fall of Troy) link nothing.
+     4. rm-060 (Romulus): a table of the institutions tradition credited to him; Rome in the card's gold with the towns he fought —
+        Antemnae, Crustumerium, Fidenae, Veii — as plain red dots; "Senate" opens the Roman Senate, not the generic entry; a 960px picture;
+        its family tree's sources in the card's own list.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -86,6 +89,19 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const nm = await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); return h && h._folioMap ? h._folioMap.boxes().names.map((n) => n.text) : []; });
   check("…and names Troy, Lavinium, Laurentum and Alba Longa", ["Troy", "Lavinium", "Laurentum", "Alba Longa"].every((n) => nm.includes(n)), JSON.stringify(nm));
+
+  await open("rm-060");
+  const h = await facts();
+  check("rm-060 has its table of Romulus's Rome, the asylum first and the first triumph last", h.label === "Romulus's Rome, as tradition built it" && h.rows.length === 7 && /^The asylum/.test(h.rows[0][0]) && /^The first triumph/.test(h.rows[6][0]), JSON.stringify(h.rows.map((r) => r[0])));
+  check("rm-060's Senate opens the Roman Senate", h.links.includes("Senate=Roman_Senate") && !h.links.includes("Senate=Senate"), JSON.stringify(h.links.filter((x) => /Senate/.test(x))));
+  check("…and its table links no everyday birds or horses", !h.cellLinks.some((x) => /=(Bird|Horse)$/.test(x)), JSON.stringify(h.cellLinks));
+  check("rm-060's picture is the 960px thumbnail", /\/960px-/.test(h.img), h.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const r6 = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((n) => n.text) : []; });
+  check("rm-060's map names Rome and the four towns", ["Rome", "Antemnae", "Fidenae", "Crustumerium", "Veii"].every((n) => r6.includes(n)), JSON.stringify(r6));
+  const loc6 = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "rm-060"); return c && c.locator; });
+  check("…the towns are plain dots, not the card's gold (no role)", loc6 && loc6.also.length === 4 && loc6.also.every((a) => !a.role && !a.label), JSON.stringify(loc6 && loc6.also));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
