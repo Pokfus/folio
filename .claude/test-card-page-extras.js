@@ -341,6 +341,26 @@ const srv = http.createServer((rq, rs) => {
   await open("wh-165");
   const pe = await page.evaluate(() => document.querySelectorAll("#cpgBack .elab .elab-a").length);
   check("wh-165 has three Think-it-through answers", pe === 3, String(pe));
+  /* 21. wh-167 (2026-12-12): ways to water a field, Herodotus on the Nile, every dot red, a number section, the new terms, not Water or the weapon */
+  await open("wh-167");
+  const ir = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-167") || {}, loc = c.locator || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      kind: (document.querySelector("#cpgBack .card-loc .map-card") || { getAttribute: () => "" }).getAttribute("data-map-kind"),
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
+      dated: !c.undatable && /Scorpion King/.test(c.answerDate || ""),
+    };
+  });
+  check("wh-167's table: ways to water a field, eight rows, every footnote one of its nine sources", ir.label === "Ways to water a field" && ir.rows === 8 && ir.fns.length >= 8 && ir.fns.every((x) => x >= 1 && x <= 9), JSON.stringify(ir).slice(0, 200));
+  check("wh-167 quotes Herodotus: the river rises of itself", /the river rises of itself/.test(ir.quote), ir.quote.slice(0, 60));
+  check("wh-167's map: no gold dot and five red sibling dots", ir.kind === "region" && ir.roles === 0 && ir.dots === 5, JSON.stringify([ir.kind, ir.roles, ir.dots]));
+  check("wh-167 has a number section and is no longer undatable", ir.dated, String(ir.dated));
+  check("wh-167 links Choga_Mami, Hydraulic_empire, Shivta and Scorpion_Macehead, not Water or Mace_(bludgeon)", ["Choga_Mami", "Hydraulic_empire", "Shivta", "Scorpion_Macehead"].every((k) => ir.all.includes(k)) && !["Water", "Mace_(bludgeon)"].some((k) => ir.all.includes(k)), JSON.stringify(ir.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");
