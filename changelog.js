@@ -40,8 +40,9 @@ window.FOLIO_VERSION = { v: "1.1695", released: "2026-12-12T20:30Z" };
 window.CHANGELOG = [
   {
     d: "2026-12-12",
-    t: "New questions for 10 history and science collections",
+    t: "New questions for 10 collections, and an introduction to each one",
     items: [
+      "Studying a collection for the first time now opens on an <b>introduction</b>: its cards by difficulty, decks, period and kinds, then the daily load and the order.",
       "673 Ancient Egypt cards have a new question that asks about the term as a whole rather than one detail of it.",
       "845 Second World War cards have a new question that asks about the term as a whole rather than one detail of it.",
       "262 Japan cards have a new question that asks about the term as a whole rather than one detail of it.",
@@ -64,6 +65,7 @@ window.CHANGELOG = [
       "A quotation with short lines, such as verse, now sits in the middle of its box, its lines still flush left.",
       "33 new glossary terms, and the <b>Skull</b> entry now covers the human skull too.",
       "On a card about the ancient world, <b>Egypt</b>, <b>Greece</b> and <b>Rome</b> now open the glossary's ancient entries rather than today's countries.",
+      "A card's <b>Timeline</b> too crowded for a phone is now laid out wider and can be dragged sideways to see the rest.",
     ],
   },
   {

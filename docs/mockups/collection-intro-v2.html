@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folio — first-session intro page, round 2: three combined designs</title>
+<style>
+:root{
+  --paper:#F7F6FB; --paper-2:#EBE9F5; --card:#FDFDFF;
+  --ink:#1D1B29; --ink-soft:#514D68; --ink-quiet:#69657E; --ink-faint:#918CA8; --rule:#DEDAEE;
+  --indigo:#45549C; --indigo-wash:#E9ECFA;
+  --d1:#BCC4EE; --d2:#8D9ADB; --d3:#6070C0; --d4:#3F4EA0; --d5:#232D66;
+  --c1:#45549C; --c2:#1E9AA0; --c3:#C08A2E; --c4:#AE3350; --c5:#2E9E62; --c6:#8E5FC4; --c7:#B9B5C9;
+  --sans:"Nunito Sans", ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif:"Lora", Georgia, "Times New Roman", serif;
+}
+*{box-sizing:border-box}
+body{margin:0; background:#E4E2EE; font-family:var(--sans); color:var(--ink);}
+.intro{max-width:1080px; margin:0 auto; padding:32px 20px 8px}
+.intro h1{font-size:26px; margin:0 0 6px}
+.intro p{color:var(--ink-soft); line-height:1.55; margin:0 0 8px; max-width:80ch}
+.design-label{max-width:1080px; margin:44px auto 12px; padding:0 20px; display:flex; gap:12px; align-items:baseline; flex-wrap:wrap}
+.design-label b{font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--indigo)}
+.design-label span{font-size:20px; font-weight:700}
+.design-label em{font-style:normal; color:var(--ink-soft); font-size:14px; flex-basis:100%; line-height:1.5}
+.frame{background:var(--paper); border-radius:14px; box-shadow:0 6px 30px rgba(29,27,41,.12); overflow:hidden; margin:0 auto}
+.eyebrow{font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--indigo); font-weight:700}
+.panel{background:var(--card); border:1px solid var(--rule); border-radius:14px; padding:18px 20px}
+.panel h3,.h3{margin:0 0 2px; font-size:17px; font-weight:800}
+.cap{color:var(--ink-quiet); font-size:13px; margin:0 0 12px; line-height:1.45}
+.serif-h{font-family:var(--serif); font-weight:700; font-size:22px; margin:0 0 2px}
+.btn{font:inherit; font-weight:800; border-radius:12px; border:1px solid var(--indigo); background:var(--indigo); color:#fff; padding:13px 18px; cursor:pointer; font-size:15px}
+.link{color:var(--indigo); font-weight:700; font-size:14px; background:none; border:0; padding:0; cursor:pointer; font-family:inherit}
+.tag{font-size:10px; letter-spacing:.06em; text-transform:uppercase; background:var(--indigo-wash); color:var(--indigo); border-radius:99px; padding:2px 8px; font-weight:800; vertical-align:middle; margin-left:6px}
+.legend{display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; color:var(--ink-soft)}
+.legend i{display:inline-block; width:12px; height:12px; border-radius:4px; margin-right:6px; vertical-align:-1px}
+svg text{font-family:var(--sans)}
+.tip{position:fixed; pointer-events:none; background:var(--ink); color:#fff; font-size:12.5px; padding:6px 9px; border-radius:7px; opacity:0; transition:opacity .1s; z-index:9; max-width:260px; line-height:1.4}
+
+/* shared pieces */
+.chips{display:flex; gap:8px; flex-wrap:wrap}
+.chip{background:var(--card); border:1px solid var(--rule); border-radius:99px; padding:7px 13px; font-size:13.5px; color:var(--ink-soft)}
+.chip b{color:var(--ink)}
+.decks .d-deck{display:grid; grid-template-columns:1fr auto; gap:5px 10px; padding:11px 0; border-bottom:1px solid var(--rule); font-size:15px}
+.decks .d-deck:last-child{border-bottom:0; padding-bottom:2px}
+.decks .n{color:var(--ink-quiet); font-size:14px; text-align:right}
+.d-bar{grid-column:1/-1; display:flex; gap:3px; height:10px}
+.d-bar i{border-radius:3px}
+.kinds{display:flex; gap:18px; align-items:center}
+.kinds .kl{display:flex; flex-direction:column; gap:7px; font-size:14px; color:var(--ink-soft); flex:1}
+.kinds .kl div{display:flex; justify-content:space-between; gap:10px; white-space:nowrap}
+.kinds .kl b{color:var(--ink)}
+.kinds .kl i{display:inline-block; width:12px; height:12px; border-radius:4px; margin-right:8px; vertical-align:-1px}
+
+/* the daily load controls */
+.stepper{display:flex; align-items:center; background:var(--paper-2); border-radius:12px; padding:3px}
+.stepper button{width:40px; height:40px; border:0; border-radius:10px; background:var(--card); color:var(--indigo); font-size:20px; font-weight:800; cursor:pointer; box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.stepper output{min-width:52px; text-align:center; font-size:20px; font-weight:800}
+.lim-row{display:flex; justify-content:space-between; align-items:center; gap:12px; padding:12px 0; border-bottom:1px solid var(--rule)}
+.lim-row:last-of-type{border-bottom:0}
+.lim-row .l b{display:block; font-size:15px}
+.lim-row .l small{display:block; color:var(--ink-quiet); font-size:12.5px; line-height:1.4; margin-top:2px}
+.presets{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:4px 0 6px}
+.preset{font:inherit; text-align:left; border:1px solid var(--rule); background:var(--card); border-radius:12px; padding:10px 12px; cursor:pointer; color:inherit}
+.preset b{display:block; font-size:14px}
+.preset span{font-size:12px; color:var(--ink-quiet)}
+.preset.on{border:2px solid var(--indigo); padding:9px 11px; background:var(--indigo-wash)}
+.finish{background:var(--indigo-wash); border-radius:12px; padding:12px 14px; font-size:14px; line-height:1.5; color:var(--ink-soft); margin-top:10px}
+.finish b{color:var(--ink)}
+.scope{display:grid; grid-template-columns:1fr 1fr; background:var(--paper-2); border-radius:10px; padding:3px; gap:3px; margin-bottom:6px}
+.scope button,.seg button{font:inherit; font-size:13px; font-weight:800; border:0; border-radius:8px; padding:8px 4px; background:transparent; color:var(--ink-soft); cursor:pointer}
+.scope button.on,.seg button.on{background:var(--card); color:var(--indigo); box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.seg{display:grid; grid-template-columns:repeat(3,1fr); background:var(--paper-2); border-radius:10px; padding:3px; gap:3px}
+.seg-note{font-size:13px; color:var(--ink-soft); line-height:1.45; margin:8px 2px 0; min-height:38px}
+.switch{width:44px; height:26px; border-radius:99px; background:var(--ink-faint); position:relative; flex:none; cursor:pointer}
+.switch:after{content:""; position:absolute; top:3px; left:3px; width:20px; height:20px; border-radius:50%; background:#fff; transition:left .15s}
+.switch.on{background:var(--indigo)} .switch.on:after{left:21px}
+
+/* ---------- 1: phone, one long scroll ---------- */
+.phones{display:flex; gap:28px; justify-content:center; flex-wrap:wrap; align-items:flex-start}
+.phone{width:400px; background:var(--paper); border-radius:36px; border:10px solid #1D1B29; box-shadow:0 6px 30px rgba(29,27,41,.16); overflow:hidden; display:flex; flex-direction:column}
+.phone.clip{height:860px}
+.phone .scroll{padding:22px 20px 24px; overflow:auto; flex:1}
+.phone .scroll > * + *{margin-top:16px}
+.p1-hero{display:flex; gap:14px; align-items:center}
+.p1-hero h2{font-size:27px; margin:2px 0 4px; line-height:1.12}
+.p1-hero p{margin:0; font-size:14px; color:var(--ink-soft); line-height:1.4}
+.sticky{background:var(--card); border-top:1px solid var(--rule); padding:12px 18px 16px; box-shadow:0 -6px 20px rgba(29,27,41,.07)}
+.sticky .btn{width:100%}
+.sticky .sum{font-size:13px; color:var(--ink-soft); text-align:center; margin-bottom:8px}
+.sticky .sum b{color:var(--ink)}
+
+/* ---------- 2: desktop, content + plan rail ---------- */
+.f2{max-width:1080px; padding:30px 32px}
+.f2-grid{display:grid; grid-template-columns:1fr 330px; gap:22px; align-items:start}
+.f2 h2{font-size:34px; margin:4px 0 6px; letter-spacing:-.01em}
+.f2 .lead{color:var(--ink-soft); font-size:15.5px; margin:0 0 14px; line-height:1.5}
+.f2-two{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:16px}
+.rail{position:sticky; top:16px; background:var(--card); border:1px solid var(--rule); border-radius:16px; padding:20px; box-shadow:0 8px 28px rgba(29,27,41,.08)}
+.rail h3{font-size:19px; margin:0 0 2px}
+.rail .sect{font-size:11.5px; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-quiet); font-weight:800; margin:18px 0 8px}
+.radio-row{display:flex; gap:12px; padding:10px 10px; border-radius:10px; cursor:pointer; align-items:flex-start}
+.radio-row.sel{background:var(--indigo-wash)}
+.radio{width:20px; height:20px; border-radius:50%; border:2px solid var(--ink-faint); flex:none; margin-top:1px; position:relative}
+.sel .radio{border-color:var(--indigo)}
+.sel .radio:after{content:""; position:absolute; inset:3px; border-radius:50%; background:var(--indigo)}
+.radio-row b{font-size:14.5px}
+.radio-row p{margin:2px 0 0; font-size:12.5px; color:var(--ink-soft); line-height:1.4}
+.rail .btn{width:100%; margin-top:16px}
+.rail .skip{display:block; width:100%; text-align:center; margin-top:10px; font-size:13.5px}
+
+/* ---------- 3: the sentence ---------- */
+.f3{max-width:820px; padding:0 0 30px}
+.f3-band{background:linear-gradient(180deg,var(--indigo-wash),var(--paper)); padding:34px 34px 10px; text-align:center}
+.f3-band h2{font-family:var(--serif); font-size:44px; margin:6px 0 6px; font-weight:700}
+.f3-band p{color:var(--ink-soft); margin:0 auto 16px; max-width:52ch; font-size:16px; line-height:1.5}
+.f3-band .chips{justify-content:center}
+.f3-body{padding:10px 34px 0}
+.f3-body > * + *{margin-top:16px}
+.f3-two{display:grid; grid-template-columns:1.15fr 1fr; gap:16px}
+.plan{background:var(--card); border:2px solid var(--indigo); border-radius:18px; padding:24px 26px; margin-top:26px !important}
+.plan h3{font-family:var(--serif); font-size:24px; margin:0 0 14px}
+.sentence{font-size:21px; line-height:2.1; color:var(--ink)}
+.pick{position:relative; display:inline-block}
+.pick select{appearance:none; -webkit-appearance:none; font:inherit; font-weight:800; color:var(--indigo); background:var(--indigo-wash); border:0; border-bottom:2px solid var(--indigo); border-radius:8px 8px 2px 2px; padding:0 26px 0 10px; cursor:pointer; line-height:1.5}
+.pick:after{content:"▾"; position:absolute; right:8px; top:50%; transform:translateY(-50%); color:var(--indigo); font-size:14px; pointer-events:none}
+.plan .why{font-size:13.5px; color:var(--ink-soft); line-height:1.5; margin:10px 0 0}
+.plan-foot{display:flex; justify-content:space-between; align-items:center; gap:14px; margin-top:18px; flex-wrap:wrap}
+
+.notes{max-width:1080px; margin:0 auto; padding:0 20px; font-size:14px; color:var(--ink-soft); line-height:1.55}
+.notes ul{margin:6px 0 0; padding-left:18px}
+@media (max-width:900px){ .f2-grid,.f2-two,.f3-two{grid-template-columns:1fr} .rail{position:static} .f2{padding:22px 18px} .f3-band,.f3-body{padding-left:18px; padding-right:18px} }
+</style>
+</head>
+<body>
+<div class="tip" id="tip"></div>
+
+<div class="intro">
+  <h1>The first-session page, round 2 — three combined designs</h1>
+  <p>Each design uses only the parts you picked — the <b>figure chips</b>, the <b>deck list with difficulty bars</b>, <b>where the cards fall in time</b> and the <b>kinds-of-card ring</b> — plus a new <b>daily load</b> section and the order choice. The three differ in layout and in how the settings are presented.</p>
+  <p>The figures are Ancient Greece's, read from the data today. The daily-load controls start at the real defaults for a curated collection (<b>2 new cards a day</b>, at most <b>20 reviews</b>; the first day deals 4) and the finishing date updates as you change them. The controls work, but save nothing.</p>
+</div>
+
+<!-- ========================================================= 1 -->
+<div class="design-label"><b>Design 1</b><span>One scroll, the plan at the foot</span>
+<em>Phone first: the collection is introduced top to bottom in the order you liked it, and the two choices — daily load and order — are the last two panels. A bar stays fixed at the bottom with a one-line summary of the plan and the Start button, so a reader who scrolls nothing can still start with the defaults in one tap. Shown at the top and scrolled to the end.</em></div>
+<div class="phones">
+  <div class="phone clip"><div class="scroll" id="p1a"></div><div class="sticky"><div class="sum" data-sum></div><button class="btn">Start studying</button></div></div>
+  <div class="phone clip"><div class="scroll" id="p1b"></div><div class="sticky"><div class="sum" data-sum></div><button class="btn">Start studying</button></div></div>
+</div>
+
+<!-- ========================================================= 2 -->
+<div class="design-label"><b>Design 2</b><span>The collection on the left, your plan on the right</span>
+<em>Desktop and tablet: the introduction fills the wide column — the time chart full width, the decks and the ring side by side — and a "Your plan" panel stays in view on the right as you scroll, holding the daily load (with "This collection / All decks", as the existing Daily limits sheet has), the order and Start. On a phone the panel simply drops below the introduction.</em></div>
+<div class="frame f2">
+  <div class="f2-grid">
+    <div>
+      <div class="eyebrow">Collection · first session</div>
+      <h2>Ancient Greece</h2>
+      <p class="lead">From Minoan Crete to the Roman conquest — six decks and 1,000 cards.</p>
+      <div class="chips" data-chips></div>
+      <div class="panel" style="margin-top:16px"><div class="serif-h">Where the cards fall in time</div><p class="cap">849 cards whose number section gives a year, by century — the fifth century BCE is the busiest</p><div data-era></div></div>
+      <div class="f2-two">
+        <div class="panel"><h3>Decks</h3><p class="cap">Each deck's cards by difficulty</p><div data-dleg class="legend" style="margin-bottom:6px"></div><div class="decks" data-decks></div></div>
+        <div class="panel"><h3>What kinds of thing</h3><p class="cap">By the card's tags</p><div class="kinds" data-kinds="150"></div></div>
+      </div>
+    </div>
+    <aside class="rail" id="rail2">
+      <h3>Your plan</h3><p class="cap" style="margin:0">Both can be changed at any time from the deck's row.</p>
+      <div class="sect">Daily load</div>
+      <div class="scope"><button class="on">This collection</button><button>All decks</button></div>
+      <div data-limits="compact"></div>
+      <div class="lim-row" style="border-top:1px solid var(--rule)"><div class="l"><b style="font-size:14px">New cards ignore the review limit</b><small>Keep learning on a heavy review day</small></div><div class="switch on" onclick="this.classList.toggle('on')"></div></div>
+      <div class="finish" data-finish></div>
+      <div class="sect">Order</div>
+      <div data-radios></div>
+      <button class="btn">Start studying</button>
+      <button class="link skip">Not now — use the defaults</button>
+    </aside>
+  </div>
+</div>
+
+<!-- ========================================================= 3 -->
+<div class="design-label"><b>Design 3</b><span>The plan as a sentence</span>
+<em>A softer, book-like page: a large serif title over the chips, the time chart, then the decks beside the ring. The settings are a single sentence with three drop-downs — "Deal me <u>2</u> new cards a day, review at most <u>20</u>, and start <u>with the best-known cards</u>" — and below it the date you'd finish and one line on what the chosen order means. Three presets (Gentle, Steady, Intensive) sit above it for readers who'd rather not pick numbers.</em></div>
+<div class="frame f3">
+  <div class="f3-band">
+    <div class="eyebrow">You are about to begin</div>
+    <h2>Ancient Greece</h2>
+    <p>A thousand cards on the Aegean world, from Minoan Crete to the Roman conquest.</p>
+    <div class="chips" data-chips></div>
+  </div>
+  <div class="f3-body">
+    <div class="panel"><div class="serif-h">Where the cards fall in time</div><p class="cap">849 cards whose number section gives a year, by century</p><div data-era></div></div>
+    <div class="f3-two">
+      <div class="panel"><h3>Decks</h3><p class="cap">Each deck's cards by difficulty</p><div data-dleg class="legend" style="margin-bottom:6px"></div><div class="decks" data-decks></div></div>
+      <div class="panel"><h3>What kinds of thing</h3><p class="cap">By the card's tags</p><div class="kinds" data-kinds="140" style="flex-direction:column;align-items:stretch"></div></div>
+    </div>
+    <div class="plan" id="plan3">
+      <h3>How you'd like to study it</h3>
+      <div class="presets" id="pre3"></div>
+      <div class="sentence">Deal me <span class="pick"><select id="s3n"></select></span> new cards a day, review at most <span class="pick"><select id="s3r"></select></span>, and start <span class="pick"><select id="s3o"><option value="difficulty">with the best-known cards</option><option value="ordered">at the beginning, in order</option><option value="random">anywhere — shuffled</option></select></span>.</div>
+      <p class="why" id="s3why"></p>
+      <div class="finish" id="s3fin"></div>
+      <div class="plan-foot"><button class="link">Not now — use the defaults</button><button class="btn" style="padding:13px 26px">Start studying</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="design-label"><b>Notes</b><span>Shared by all three</span></div>
+<div class="notes"><ul>
+  <li><b>The daily load writes the same settings the Daily limits sheet writes</b> (new cards a day, maximum reviews a day, and in Design 2 "New cards ignore the review limit" and This collection / All decks). Nothing new is stored, and the sheet stays where it is for later changes.</li>
+  <li><b>The finishing date is plain arithmetic</b>: 4 new cards on the first day, then the daily number, until all 1,000 have been seen. It ignores days skipped and the review cap, and says "about".</li>
+  <li><b>The review cap only limits; it does not predict.</b> No design forecasts how many reviews a day will come, because that would mean inventing a reader's answers. The help line says what the cap does instead.</li>
+  <li>The presets in Designs 1 and 3 are suggestions to argue with: Gentle 2 / 20 (the current default), Steady 5 / 50, Intensive 10 / 100.</li>
+  <li>For a single deck the page is the same with that deck's cards (the deck list then shows its subdecks, or is left out for a deck with none).</li>
+</ul></div>
+<div style="height:60px"></div>
+
+<script>
+const DIFF=[86,144,319,297,154];
+const DC=['var(--d1)','var(--d2)','var(--d3)','var(--d4)','var(--d5)'];
+const DLAB=['1 · household name','2 · well known','3 · familiar','4 · specialised','5 · specialist'];
+const DECKS=[["Bronze Age Aegean",110,[1,6,16,32,55]],["Early Iron Age",60,[4,4,11,17,24]],["Archaic Greece",210,[5,26,57,80,42]],["Classical Greece",320,[24,46,122,103,25]],["Alexander and the Hellenistic World",180,[11,24,85,53,7]],["Myth and Religion",120,[41,38,28,12,1]]];
+const KINDS=[["People",205,'var(--c1)'],["Events",152,'var(--c2)'],["Concepts",142,'var(--c3)'],["Places",91,'var(--c4)'],["Buildings",46,'var(--c5)'],["Battles",40,'var(--c6)'],["Other",324,'var(--c7)']];
+const ERA=[["before 2000 BCE",12],["2000s",0],["1900s",8],["1800s",7],["1700s",7],["1600s",6],["1500s",20],["1400s",11],["1300s",7],["1200s",36],["1100s",8],["1000s",8],["900s",5],["800s",29],["700s",114],["600s",113],["500s",249],["400s",124],["300s",45],["200s",22],["100s",17],["CE",1]]; // "500s" = 500–401 BCE
+const ORD={difficulty:["By difficulty","Best-known first, obscure last — the gentlest start for a new subject."],ordered:["Ordered","In the deck's own order, broadly oldest first: Bronze Age Crete before Classical Athens."],random:["Random","Shuffled once a day. Harder today, better next month — best once you know the collection."]};
+const TOTAL=1000, FIRST=4, TODAY=new Date(Date.UTC(2026,11,12));
+const PRESETS=[["Gentle",2,20,"the default"],["Steady",5,50,""],["Intensive",10,100,""]];
+const state={n:2,r:20,o:'difficulty'};
+const subs=[];const set=(k,v)=>{state[k]=v;subs.forEach(f=>f())};
+
+const tip=document.getElementById('tip');
+function hov(el,t){el.addEventListener('mousemove',e=>{tip.textContent=t;tip.style.opacity=1;tip.style.left=(e.clientX+12)+'px';tip.style.top=(e.clientY+12)+'px'});el.addEventListener('mouseleave',()=>tip.style.opacity=0)}
+const NS='http://www.w3.org/2000/svg';
+function S(tag,a,p){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function txt(p,x,y,s,a){const t=S('text',Object.assign({x,y,'font-size':12,fill:'#514D68'},a||{}),p);t.textContent=s;return t}
+function barPath(x,y,w,h,r){r=Math.min(r,h,w/2);return `M${x},${y+h}V${y+r}Q${x},${y} ${x+r},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h}Z`}
+function days(n){return 1+Math.ceil(Math.max(0,TOTAL-FIRST)/n)}
+function fmtDate(d){return d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}
+function finishText(){const d=days(state.n);const end=new Date(TODAY.getTime()+(d-1)*864e5);const m=d>60?` (about ${Math.round(d/30.4)} months)`:'';return `At <b>${state.n} new card${state.n>1?'s':''} a day</b> you'd have met all 1,000 cards in about <b>${d} days</b>${m} — around <b>${fmtDate(end)}</b>.`}
+
+// chips
+document.querySelectorAll('[data-chips]').forEach(el=>el.innerHTML=['<b>6</b> decks','<b>798</b> pictures','<b>504</b> maps','<b>205</b> people','<b>6600 BCE – 363 CE</b>'].map(s=>`<span class="chip">${s}</span>`).join(''));
+// difficulty legend
+document.querySelectorAll('[data-dleg]').forEach(el=>el.innerHTML='<span>Difficulty:</span>'+DC.map((c,i)=>`<span><i style="background:${c}"></i>${i+1}</span>`).join(''));
+// decks
+document.querySelectorAll('[data-decks]').forEach(el=>DECKS.forEach(d=>{const r=document.createElement('div');r.className='d-deck';r.innerHTML=`<span>${d[0]}</span><span class="n">${d[1]}</span><div class="d-bar" style="width:${d[1]/320*100}%"></div>`;
+  const bar=r.querySelector('.d-bar');d[2].forEach((v,i)=>{if(!v)return;const s=document.createElement('i');s.style.cssText=`flex:${v};background:${DC[i]}`;hov(s,d[0]+' · difficulty '+(i+1)+': '+v+' cards');bar.appendChild(s)});el.appendChild(r)}));
+// era chart
+function era(el){const W=900,H=200,svg=S('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%'},el);const n=ERA.length,max=260,b=150,top=14,bw=(W-20)/n-4;
+ ERA.forEach((d,i)=>{const h=Math.max(1.5,(d[1]/max)*(b-top)),x=10+i*(bw+4);const p=S('path',{d:barPath(x,b-h,bw,h,3),fill:i>=14&&i<=17?'var(--c1)':'#A8AEDA'},svg);hov(p,d[0]+(d[0].includes('BCE')||d[0]==='CE'?'':' BCE')+': '+d[1]+' cards');
+  if(d[1]>=36)txt(svg,x+bw/2,b-h-5,d[1],{'text-anchor':'middle','font-size':13,'font-weight':700,fill:'#1D1B29'})});
+ const lab=(i,s)=>txt(svg,10+i*(bw+4)+bw/2,b+17,s,{'text-anchor':'middle','font-size':12.5});
+ lab(0,'<2000');lab(6,'1500');lab(11,'1000');lab(16,'500');lab(20,'100');lab(21,'CE');
+ const span=(i0,i1,s)=>{const x0=10+i0*(bw+4),x1=10+i1*(bw+4)+bw;S('line',{x1:x0,x2:x1,y1:b+29,y2:b+29,stroke:'#918CA8'},svg);txt(svg,(x0+x1)/2,b+44,s,{'text-anchor':'middle','font-size':13,'font-style':'italic',fill:'#514D68'})};
+ span(0,10,'Bronze Age');span(11,13,'Early Iron Age');span(14,17,'Archaic and Classical');span(18,21,'Hellenistic and Roman');}
+document.querySelectorAll('[data-era]').forEach(era);
+// kinds ring
+function donut(el,data,size,inner,centre,sub){const svg=S('svg',{viewBox:`0 0 ${size} ${size}`,width:size,height:size,style:'flex:none;align-self:center'},el);const c=size/2,R=c-2,r=inner;const tot=data.reduce((a,d)=>a+d[1],0);let a0=-Math.PI/2;
+ data.forEach(d=>{const a1=a0+d[1]/tot*Math.PI*2;const g=0.012;const s=a0+g,e=a1-g;const L=e-s>Math.PI?1:0;const P=(rr,a)=>[c+rr*Math.cos(a),c+rr*Math.sin(a)];const [x1,y1]=P(R,s),[x2,y2]=P(R,e),[x3,y3]=P(r,e),[x4,y4]=P(r,s);
+  const p=S('path',{d:`M${x1},${y1}A${R},${R} 0 ${L} 1 ${x2},${y2}L${x3},${y3}A${r},${r} 0 ${L} 0 ${x4},${y4}Z`,fill:d[2]},svg);hov(p,d[0]+': '+d[1]+' cards');a0=a1});
+ if(centre){txt(svg,c,c+size*.06,centre,{'text-anchor':'middle','font-size':size*.17,'font-weight':800,fill:'#1D1B29'});txt(svg,c,c+size*.17,sub,{'text-anchor':'middle','font-size':size*.08,fill:'#69657E'})}}
+document.querySelectorAll('[data-kinds]').forEach(el=>{const sz=+el.dataset.kinds;donut(el,KINDS,sz,sz*.31,'1,000','cards');const l=document.createElement('div');l.className='kl';l.innerHTML=KINDS.map(k=>`<div><span><i style="background:${k[2]}"></i>${k[0]}</span><b>${k[1]}</b></div>`).join('');el.appendChild(l)});
+
+// limits block (steppers)
+function stepper(key,stepList){const w=document.createElement('div');w.className='stepper';w.innerHTML='<button aria-label="fewer">−</button><output></output><button aria-label="more">+</button>';const o=w.querySelector('output');
+ const idx=()=>{let i=stepList.indexOf(state[key]);return i<0?0:i};w.children[0].onclick=()=>set(key,stepList[Math.max(0,idx()-1)]);w.children[2].onclick=()=>set(key,stepList[Math.min(stepList.length-1,idx()+1)]);subs.push(()=>o.textContent=state[key]);return w}
+const NSTEPS=[1,2,3,4,5,6,8,10,12,15,20,25,30,40,50],RSTEPS=[10,20,30,40,50,75,100,150,200,300,500,9999];
+function limits(el,compact){const rows=[["n","New cards a day","Cards you have not seen before. 4 on your first day.",NSTEPS],["r","Most reviews a day","Cards coming back to be recalled. Any over the limit wait for tomorrow.",RSTEPS]];
+ rows.forEach(([k,b,s,st])=>{const r=document.createElement('div');r.className='lim-row';r.innerHTML=`<div class="l"><b>${b}</b>${compact?'':`<small>${s}</small>`}</div>`;r.appendChild(stepper(k,st));el.appendChild(r)})}
+function presets(el){PRESETS.forEach(p=>{const b=document.createElement('button');b.className='preset';b.innerHTML=`<b>${p[0]}${p[3]?' <span class="tag" style="margin-left:2px;font-size:9px">default</span>':''}</b><span>${p[1]} new · ${p[2]} reviews</span>`;b.onclick=()=>{state.n=p[1];state.r=p[2];subs.forEach(f=>f())};subs.push(()=>b.classList.toggle('on',state.n===p[1]&&state.r===p[2]));el.appendChild(b)})}
+function seg(el){const s=document.createElement('div');s.className='seg';const note=document.createElement('p');note.className='seg-note';
+ Object.keys(ORD).forEach(k=>{const b=document.createElement('button');b.textContent=ORD[k][0];b.onclick=()=>set('o',k);subs.push(()=>b.classList.toggle('on',state.o===k));s.appendChild(b)});subs.push(()=>note.textContent=ORD[state.o][1]);el.appendChild(s);el.appendChild(note)}
+const rv=v=>v>=9999?'no limit':v;
+
+// ---- Design 1 content
+function p1(el){el.innerHTML=`
+ <div class="eyebrow">First session</div>
+ <div class="p1-hero"><div data-ring></div><div><h2>Ancient Greece</h2><p>Minoan Crete to the Roman conquest</p></div></div>
+ <div class="legend" data-dleg2></div>
+ <div class="chips" data-chips2></div>
+ <div class="panel" style="padding:14px 16px"><h3>Decks</h3><div class="decks" data-decks2></div></div>
+ <div class="panel" style="padding:14px 12px 10px"><div class="serif-h" style="font-size:19px;padding:0 4px">Where the cards fall in time</div><p class="cap" style="padding:0 4px">849 dated cards, by century — the fifth century BCE is the busiest</p><div data-era2></div></div>
+ <div class="panel" style="padding:14px 16px"><h3>What kinds of thing</h3><p class="cap">By the card's tags</p><div class="kinds" data-kinds2></div></div>
+ <div class="panel" style="padding:14px 16px"><h3>Daily load</h3><p class="cap">How much of this collection a day. Change it later from the deck's row.</p><div class="presets" data-pre></div><div data-lim></div><div class="finish" data-fin></div></div>
+ <div class="panel" style="padding:14px 16px"><h3>Order</h3><p class="cap">How the new cards are dealt</p><div data-seg></div></div>
+ <button class="link" style="display:block;margin:6px auto 0">Not now — use the defaults</button>`;
+ el.querySelector('[data-dleg2]').innerHTML='<span>Difficulty:</span>'+DC.map((c,i)=>`<span><i style="background:${c}"></i>${i+1}</span>`).join('');
+ el.querySelector('[data-chips2]').innerHTML=document.querySelector('[data-chips]').innerHTML;
+ const dk=el.querySelector('[data-decks2]');dk.innerHTML=document.querySelector('[data-decks]').innerHTML;
+ era(el.querySelector('[data-era2]'));
+ const kd=el.querySelector('[data-kinds2]');donut(kd,KINDS,128,40,'1,000','cards');const l=document.createElement('div');l.className='kl';l.style.fontSize='13.5px';l.innerHTML=KINDS.map(k=>`<div><span><i style="background:${k[2]}"></i>${k[0]}</span><b>${k[1]}</b></div>`).join('');kd.appendChild(l);
+ donut(el.querySelector('[data-ring]'),DIFF.map((v,i)=>[DLAB[i],v,DC[i]]),116,40,'1,000','cards');
+ presets(el.querySelector('[data-pre]'));limits(el.querySelector('[data-lim]'),false);const f=el.querySelector('[data-fin]');subs.push(()=>f.innerHTML=finishText());seg(el.querySelector('[data-seg]'));}
+p1(document.getElementById('p1a'));p1(document.getElementById('p1b'));
+document.querySelectorAll('[data-sum]').forEach(el=>subs.push(()=>el.innerHTML=`<b>${state.n}</b> new a day · at most <b>${rv(state.r)}</b> reviews · <b>${ORD[state.o][0]}</b>`));
+
+// ---- Design 2 rail
+limits(document.querySelector('[data-limits]'),true);
+{const f=document.querySelector('[data-finish]');subs.push(()=>f.innerHTML=finishText());
+ const rr=document.querySelector('[data-radios]');Object.keys(ORD).forEach(k=>{const d=document.createElement('div');d.className='radio-row';d.innerHTML=`<div class="radio"></div><div><b>${ORD[k][0]}</b>${k==='difficulty'?'<span class="tag">default</span>':''}<p>${ORD[k][1]}</p></div>`;d.onclick=()=>set('o',k);subs.push(()=>d.classList.toggle('sel',state.o===k));rr.appendChild(d)});
+ document.querySelectorAll('#rail2 .scope button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#rail2 .scope button').forEach(x=>x.classList.remove('on'));b.classList.add('on')});}
+
+// ---- Design 3 sentence
+{presets(document.getElementById('pre3'));const sn=document.getElementById('s3n'),sr=document.getElementById('s3r'),so=document.getElementById('s3o');
+ sn.innerHTML=NSTEPS.map(v=>`<option>${v}</option>`).join('');sr.innerHTML=RSTEPS.map(v=>`<option value="${v}">${rv(v)}</option>`).join('');
+ sn.onchange=()=>set('n',+sn.value);sr.onchange=()=>set('r',+sr.value);so.onchange=()=>set('o',so.value);
+ const why=document.getElementById('s3why'),fin=document.getElementById('s3fin');
+ subs.push(()=>{sn.value=state.n;sr.value=state.r;so.value=state.o;why.textContent=ORD[state.o][1]+' Reviews beyond the limit wait for the next day.';fin.innerHTML=finishText()});}
+
+subs.forEach(f=>f());
+requestAnimationFrame(()=>{const s=document.getElementById('p1b');s.scrollTop=s.scrollHeight});
+</script>
+</body>
+</html>
