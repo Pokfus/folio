@@ -9832,6 +9832,8 @@ lists or the `.card-example` rules: `node .claude/test-card-example.js`.
 **2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 40 characters), and a head or body cell may carry `<b>`, `<i>`, `<br>`
 and the card's empty footnote markers — restored after escaping, so nothing else in a cell is markup; the refinement audits count those markers
 (`greece-audit.js` `exMarks`). wh-003's "Two ways to divide it" pairs Europe's divisions of the Stone Age with Africa's; `test-card-page-extras.js` §5.
+Every head and body cell, the intro and the note are glossary-linked, ONE PASS EACH (`processAbstract`, after `linkOverviewGloss`), so a term the
+Background already linked is linked again in its row (wh-004's hominins); `test-card-page-extras.js` §7.
 
 ### Date line citations (2026-12-03)
 

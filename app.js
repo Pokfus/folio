@@ -44736,6 +44736,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       autoLinkGlossary(p, card && card.answer, off, scope, card && card.id);
     });
     linkOverviewGloss(container, card, off, scope);   // the Overview's cells, one pass each (2026-12-03)
+    /* …AND THE EXAMPLE TABLE'S CELLS, ITS INTRO AND ITS NOTE, one pass EACH (2026-12-12, on request: "ensure that terms appearing in the
+       tables can also gloss link … all the species of hominins", wh-004). Each cell is read on its own, so a term the Background has
+       already linked is linked again in its row; a truth table's T and F match no term. */
+    container.querySelectorAll(".card-example .ex-table th, .card-example .ex-table td, .card-example .ex-text").forEach((el) => {
+      try { autoLinkGlossary(el, card && card.answer, off, scope, card && card.id); } catch (err) {}
+    });
   }
 
   /* Turn each cloze blank in a question into a typed-answer field. Focuses the first one.
