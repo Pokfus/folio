@@ -195,6 +195,28 @@
        saying the approximate years in which they reached those locations"): `data-map-arrows` ends each route in an arrowhead at its last point,
        `data-map-tags` is [[lon, lat, text], …] (app.js cardLocator), each drawn as a small boxed label over everything else (paintRouteTags). */
     const locArrows = !!locRoutes && host.getAttribute("data-map-arrows") === "1";
+    /* A route's style and curve (2026-12-12, wh-042): `data-map-route-styles` is one token per route (w a sea crossing, drawn blue; s a small arrowhead;
+       n no arrowhead), `data-map-curve` draws each route as a centripetal Catmull-Rom curve through its stops (in lon/lat, so it never overshoots a short leg). */
+    const ROUTE_SEA = { fill: "#2f8cf0", casing: "rgba(6,28,72,.85)" };
+    const locStyles = locRoutes ? (host.getAttribute("data-map-route-styles") || "").split(",") : [];
+    const locDraw = locRoutes && host.getAttribute("data-map-curve") === "1" ? locRoutes.map(curveThrough) : locRoutes;
+    function curveThrough(pts) {
+      if (pts.length < 3) return pts;
+      const out = [pts[0]], P = (i) => pts[Math.max(0, Math.min(pts.length - 1, i))];
+      for (let i = 0; i < pts.length - 1; i++) {
+        let p0 = P(i - 1), p1 = P(i), p2 = P(i + 1), p3 = P(i + 2);
+        if (i === 0) p0 = [2 * p1[0] - p2[0], 2 * p1[1] - p2[1]];
+        if (i === pts.length - 2) p3 = [2 * p2[0] - p1[0], 2 * p2[1] - p1[1]];
+        const tj = (a, b) => Math.pow(Math.hypot(b[0] - a[0], b[1] - a[1]), 0.5) || 1e-6;
+        const t1 = tj(p0, p1), t2 = t1 + tj(p1, p2), t3 = t2 + tj(p2, p3);
+        for (let k = 1; k <= 12; k++) {
+          const t = t1 + (t2 - t1) * k / 12, L = (a, b, ta, tb) => [(a[0] * (tb - t) + b[0] * (t - ta)) / (tb - ta), (a[1] * (tb - t) + b[1] * (t - ta)) / (tb - ta)];
+          const A1 = L(p0, p1, 0, t1), A2 = L(p1, p2, t1, t2), A3 = L(p2, p3, t2, t3), B1 = L(A1, A2, 0, t2), B2 = L(A2, A3, t1, t3);
+          out.push(k === 12 ? p2 : L(B1, B2, t1, t2));
+        }
+      }
+      return out;
+    }
     const locTags = (() => { if (!locRoutes) return null; try { const v = JSON.parse(host.getAttribute("data-map-tags") || "null"); return Array.isArray(v) ? v.filter((g) => Array.isArray(g) && g.length >= 3 && isFinite(g[0]) && isFinite(g[1]) && typeof g[2] === "string") : null; } catch (e) { return null; } })();
     const locWithin = String(host.getAttribute("data-map-within") || "").trim().toLowerCase(), locLabelPt = readPts(host.getAttribute("data-map-label"));
     const zoomAttr = Number(host.getAttribute("data-map-zoom")) || 0;
@@ -1001,9 +1023,12 @@
         ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.lineWidth = 6.5; ctx.stroke();
         ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 3.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 6; ctx.stroke(); ctx.restore();
       } else if (locRoutes) {   // a route: each line dashed, gold on a dark casing (the stops joined in order — schematic, which the dashes say)
-        ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of locRoutes) addPath(ctx, api, r, false);
-        ctx.setLineDash([7, 5]); ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.lineWidth = 4.6; ctx.stroke();
-        ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.4; ctx.stroke(); ctx.restore();
+        for (const sea of [false, true]) {   // land legs gold on a dark casing; sea crossings blue on a navy one
+          const rs = locDraw.filter((r, i) => (locStyles[i] || "").includes("w") === sea); if (!rs.length) continue;
+          ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of rs) addPath(ctx, api, r, false);
+          ctx.setLineDash([7, 5]); ctx.strokeStyle = sea ? ROUTE_SEA.casing : "rgba(60,40,0,.75)"; ctx.lineWidth = 4.6; ctx.stroke();
+          ctx.strokeStyle = sea ? ROUTE_SEA.fill : "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.4; ctx.stroke(); ctx.restore();
+        }
         if (locArrows) paintRouteArrows(ctx, api);
       }
       if (locSpine && isWall) {   // a wall: one thick line, gold on a dark casing, so it reads over land and relief at any zoom
@@ -1046,23 +1071,38 @@
     /* A route's arrowhead: a gold triangle on the dark casing at the route's last point, pointing along its last stretch (taken a little way back
        along the great-circle-free straight line in degrees, as addPath draws it), so short final legs still point the right way. */
     function paintRouteArrows(ctx, api) {
-      for (const r of locRoutes) {
-        const q = r[r.length - 1], o = r[r.length - 2]; if (Math.abs(q[0] - o[0]) >= 180 || Math.abs(q[0]) >= 179.5) continue;   // a route split at the antimeridian (Beringia) ends there without an arrow: its other half goes on
-        const t = 0.15, back = [q[0] + (o[0] - q[0]) * t, q[1] + (o[1] - q[1]) * t];
-        const p = api.project(q[0], q[1]), b = api.project(back[0], back[1]); if (p[2] < 0 || b[2] < 0) continue;
-        let dx = p[0] - b[0], dy = p[1] - b[1]; const L = Math.hypot(dx, dy); if (L < 0.5) continue; dx /= L; dy /= L;
-        const len = 13, half = 6.5, bx = p[0] - dx * len, by = p[1] - dy * len;
+      locDraw.forEach((r, ri) => {
+        const st = locStyles[ri] || ""; if (st.includes("n")) return;
+        const q = r[r.length - 1]; if (Math.abs(q[0]) >= 179.5) return;   // a route split at the antimeridian (Beringia) ends there without an arrow: its other half goes on
+        const p = api.project(q[0], q[1]); if (p[2] < 0) return;
+        let b = null;   // walk back along the drawn line to a point 10 px away: the head points along the line's last stretch, curved or straight
+        for (let k = r.length - 2; k >= 0; k--) { const o = api.project(r[k][0], r[k][1]); if (o[2] < 0) break; b = o; if (Math.hypot(p[0] - o[0], p[1] - o[1]) >= 10) break; }
+        if (!b) return;
+        let dx = p[0] - b[0], dy = p[1] - b[1]; const L = Math.hypot(dx, dy); if (L < 0.5) return; dx /= L; dy /= L;
+        const small = st.includes("s"), len = small ? 9 : 13, half = small ? 4.6 : 6.5, bx = p[0] - dx * len, by = p[1] - dy * len, sea = st.includes("w");
         ctx.save(); ctx.setLineDash([]); ctx.lineJoin = "round"; ctx.beginPath(); ctx.moveTo(p[0] + dx * 2, p[1] + dy * 2); ctx.lineTo(bx - dy * half, by + dx * half); ctx.lineTo(bx + dy * half, by - dx * half); ctx.closePath();
-        ctx.lineWidth = 2.2; ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.stroke(); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fill(); ctx.restore();
-      }
+        ctx.lineWidth = small ? 1.8 : 2.2; ctx.strokeStyle = sea ? ROUTE_SEA.casing : "rgba(60,40,0,.8)"; ctx.stroke(); ctx.fillStyle = sea ? ROUTE_SEA.fill : "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fill(); ctx.restore();
+      });
     }
     /* A route's date tags: a small rounded box, light by day and dark at night, centred on its point or `dx`, `dy` pixels from it with a leader line; drawn last, so a name never covers one. */
     function paintRouteTags(ctx, api) {
       ctx.save(); ctx.setLineDash([]); ctx.font = "600 11px " + areaFont; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      const CW = ctx.canvas.clientWidth || 1e4, CH = ctx.canvas.clientHeight || 1e4;
+      const placed = [[0, 0, 260, 64], [CW - 72, 0, CW, CH]];   // the window's own controls: the Collection / All switch top left, the buttons down the right
       for (const g of locTags) {
-        const p = api.project(g[0], g[1]); if (p[2] < 0) continue;
-        const dx = Number(g[3]) || 0, dy = Number(g[4]) || 0, cx = p[0] + dx, cy = p[1] + dy;
-        const w = ctx.measureText(g[2]).width + 10, h = 17, x = cx - w / 2, y = cy - h / 2;
+        const W = ctx.canvas.clientWidth || 1e4, H = ctx.canvas.clientHeight || 1e4;
+        const p = api.project(g[0], g[1]); if (p[2] < 0.2 || p[0] < 20 || p[1] < 20 || p[0] > W - 20 || p[1] > H - 20) continue;   // on the far side, near the rim or out of the window: a box there would float off its route
+        const w = ctx.measureText(g[2]).width + 10, h = 17, gx = Number(g[3]) || 0, gy = Number(g[4]) || 0;
+        /* the box stays inside the window and off every box already drawn: its own offset, then mirrored, then pushed out — else it waits for a closer zoom */
+        let box = null;
+        for (const [ox, oy] of [[gx, gy], [gx, -gy], [-gx, gy], [-gx, -gy], [gx, gy * 2 || 24], [gx, -(gy * 2 || 24)], [gx * 1.6, gy], [-gx * 1.6, gy]]) {
+          const cx = Math.max(w / 2 + 4, Math.min(W - w / 2 - 4, p[0] + ox)), cy = Math.max(h / 2 + 4, Math.min(H - h / 2 - 4, p[1] + oy));
+          const b = [cx - w / 2 - 3, cy - h / 2 - 3, cx + w / 2 + 3, cy + h / 2 + 3];
+          if (!placed.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) { box = { cx, cy, b }; break; }
+        }
+        if (!box) continue;
+        placed.push(box.b);
+        const cx = box.cx, cy = box.cy, dx = cx - p[0], dy = cy - p[1], x = cx - w / 2, y = cy - h / 2;
         if (dx || dy) {   // the leader: from the route's point to the box's nearest edge, with a small dot on the route
           const ex = Math.max(x, Math.min(x + w, p[0])), ey = Math.max(y, Math.min(y + h, p[1]));
           ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(ex, ey); ctx.lineWidth = 1.4; ctx.strokeStyle = winDark ? "rgba(255,210,122,.85)" : "rgba(60,40,0,.75)"; ctx.stroke();

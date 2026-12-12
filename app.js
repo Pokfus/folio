@@ -47486,7 +47486,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        polylines, each an ordered list of [lon, lat] stopping places a source names (their coordinates the gazetteer's), drawn as dashed lines with
        no dot — schematic, the stops joined in order, never a traced road. A route that does not validate is dropped. */
     /* …and a WALL of several stretches (2026-12-10, on request, cnh-722: "draw lines for the stretches of wall, similar to the atlas window we did for Hadrian's Wall") carries them as `routes`, drawn solid like a spine */
-    const routes = (kind === "route" || kind === "wall") && Array.isArray(l.routes) ? l.routes.map((r) => locPts(r)).filter(Boolean) : null;
+    /* …and per route a STYLE (2026-12-12, on request, wh-042: "for routes that have only been crossed by water, make the arrows and their lines blue";
+       "add more arrows or smaller arrows"): `routeStyles[i]` is letters — w a sea crossing (blue), s a small arrowhead, n no arrowhead (a land leg a sea
+       leg continues) — kept with its route when an invalid route is dropped; `curve: true` draws every route as a smooth curve through its stops. */
+    const routeSty = Array.isArray(l.routeStyles) ? l.routeStyles : [];
+    const routeAll = (kind === "route" || kind === "wall") && Array.isArray(l.routes) ? l.routes.map((r, i) => ({ r: locPts(r), st: /^[wsn]{0,3}$/.test(String(routeSty[i] || "")) ? String(routeSty[i] || "") : "" })).filter((x) => x.r) : null;
+    const routes = routeAll ? routeAll.map((x) => x.r) : null;
     /* `within` names the CITY a place stands inside — "Rome" on the Forum, the hills and the Cloaca — and
        is what lets a map fold the collection's places in one city into one mark (see the sibling pass in
        startCardGlobe). `label` is where a REGION's name is written when its bbox centre is out at sea. */
@@ -47524,7 +47529,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        arrives); `tags: [{ at: [lon, lat], text, dx, dy }]` are small date boxes the window draws on top of everything — plain text of at most
        40 characters, no markup — centred `dx`, `dy` CSS pixels from their point (default 0), with a short leader line back to it. */
     const tags = routes && Array.isArray(l.tags) ? l.tags.map((g) => g && Array.isArray(g.at) && g.at.length === 2 && Math.abs(Number(g.at[0])) <= 180 && Math.abs(Number(g.at[1])) <= 90 && typeof g.text === "string" && g.text.trim() ? { at: [Number(g.at[0]), Number(g.at[1])], text: g.text.trim().slice(0, 40), dx: Math.max(-160, Math.min(160, Number(g.dx) || 0)), dy: Math.max(-120, Math.min(120, Number(g.dy) || 0)) } : null).filter(Boolean) : [];
-    return { arrows: !!routes && l.arrows === true, tags: tags, note: note, frame: fr && fr[2] > fr[0] && fr[3] > fr[1] ? fr : null, name: String(l.name || "").trim(), at: [lon, lat], zoom: Number(l.zoom) || 0, kind: kind, area: area, spine: spine, routes: routes && routes.length ? routes : null, within: within, label: lab, hide: hide, also: also, ask: l.ask === true, alone: l.alone === true, land: l.land === true && !!area, modern: l.modern === true, role: /^(birth|death|capital)$/.test(String(l.role || "")) ? l.role : "" };   // `land` (2026-11-26): see LAND REGIONS in atlas-windows.js; `role` "capital": the card's own dot IS the ruler's capital, drawn as the square (2026-11-18)
+    return { arrows: !!routes && l.arrows === true, curve: !!routes && l.curve === true, routeStyles: routeAll && routeAll.some((x) => x.st) ? routeAll.map((x) => x.st) : null, tags: tags, note: note, frame: fr && fr[2] > fr[0] && fr[3] > fr[1] ? fr : null, name: String(l.name || "").trim(), at: [lon, lat], zoom: Number(l.zoom) || 0, kind: kind, area: area, spine: spine, routes: routes && routes.length ? routes : null, within: within, label: lab, hide: hide, also: also, ask: l.ask === true, alone: l.alone === true, land: l.land === true && !!area, modern: l.modern === true, role: /^(birth|death|capital)$/.test(String(l.role || "")) ? l.role : "" };   // `land` (2026-11-26): see LAND REGIONS in atlas-windows.js; `role` "capital": the card's own dot IS the ruler's capital, drawn as the square (2026-11-18)
   }
   /* ---------- WHO FOUGHT, AND WHO WON (`card.war`; Sep 2026, on request) ----------
      A war card's atlas window shades the two sides in two colours — the victors green, the defeated red
@@ -47925,6 +47930,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (l && l.spine ? ' data-map-spine="' + l.spine.map((q) => q[0] + "," + q[1]).join(" ") + '"' : "") +
       (l && l.routes ? ' data-map-routes="' + l.routes.map((r) => r.map((q) => q[0] + "," + q[1]).join(" ")).join(";") + '"' : "") +
       (l && l.routes && l.arrows ? ' data-map-arrows="1"' : "") +
+      (l && l.routes && l.curve ? ' data-map-curve="1"' : "") +
+      (l && l.routes && l.routeStyles ? ' data-map-route-styles="' + l.routeStyles.join(",") + '"' : "") +
       (l && l.routes && l.tags && l.tags.length ? ' data-map-tags="' + esc(JSON.stringify(l.tags.map((g) => [g.at[0], g.at[1], g.text, g.dx, g.dy]))) + '"' : "") +
       /* THE TWO SIDES, one pair of attributes each: the names the map may carry, `|`-joined exactly as
          `data-map-key` joins a card's several polygons, and the authored extent in the rings encoding

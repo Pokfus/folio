@@ -139,13 +139,13 @@ const srv = http.createServer((rq, rs) => {
     const host = document.querySelector("#cpgBack [data-map-routes]");
     let tags = []; try { tags = JSON.parse(host.getAttribute("data-map-tags") || "[]"); } catch (e) {}
     return {
-      routes: host ? host.getAttribute("data-map-routes").split(";").length : 0, arrows: host ? host.getAttribute("data-map-arrows") : null, tags,
+      routes: host ? host.getAttribute("data-map-routes").split(";").length : 0, arrows: host ? host.getAttribute("data-map-arrows") : null, curve: host ? host.getAttribute("data-map-curve") : null, styles: host ? host.getAttribute("data-map-route-styles") || "" : "", tags,
       all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
       quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
     };
   });
-  check("wh-042's window: six routes with arrows", hs.routes === 6 && hs.arrows === "1", JSON.stringify(hs).slice(0, 200));
-  check("…and seven date boxes, each a short text with its offset", hs.tags.length === 7 && hs.tags.every((g) => g.length === 5 && typeof g[2] === "string" && g[2].length <= 40), JSON.stringify(hs.tags).slice(0, 200));
+  check("wh-042's window: 19 curved routes with arrows, the sea legs styled", hs.routes === 19 && hs.arrows === "1" && hs.curve === "1" && hs.styles.split(",").length === 19 && hs.styles.split(",").filter((x) => x.includes("w")).length === 6, JSON.stringify(hs).slice(0, 200));
+  check("…and 15 date boxes, each a short text with its offset", hs.tags.length === 15 && hs.tags.every((g) => g.length === 5 && typeof g[2] === "string" && g[2].length <= 40), JSON.stringify(hs.tags).slice(0, 200));
   check("wh-042 quotes Darwin on man spreading step by step", /step by step over the face of the earth/.test(hs.quote), hs.quote.slice(0, 60));
   check("wh-042 links Omo_remains, Recent_African_origin, Neolithic_Revolution, Carl_Linnaeus, Misliya_Cave and Melanesia", ["Omo_remains", "Recent_African_origin_of_modern_humans", "Neolithic_Revolution", "Carl_Linnaeus", "Misliya_Cave", "Melanesia"].every((k) => hs.all.includes(k)), JSON.stringify(hs.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));

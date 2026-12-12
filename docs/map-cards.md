@@ -914,7 +914,16 @@ writes the card's own name at `at` (or `label`). The `at` point only places the 
   written as `data-map-tags`): plain text of at most 40 characters, no markup; centred `dx`, `dy` CSS pixels from the point
   (default 0, at most 160 / 120), with a leader line and a dot back to it. Use the offsets to keep a box off an arrowhead.
   Each date in a tag is a claim: the locator's `note` carries the footnote markers for every one.
-- Both are read only on a route locator (`cardLocator`); a tag on the far side of the globe is not drawn.
+- **`routeStyles: ["", "w", "ws", "n", …]`**, one entry per route (2026-12-12, on request: "for routes that have only been crossed by
+  water, make the arrows and their lines blue"; "more arrows or smaller arrows"): `w` a sea crossing, its line and head blue on a navy
+  casing (`ROUTE_SEA`); `s` a small arrowhead; `n` no arrowhead — a land leg a sea leg carries on (split a route where it takes to the
+  sea), or a trunk a branch continues. Written as `data-map-route-styles`.
+- **`curve: true`** (same request: "more smoothly curved instead of being blocky with straight lines") draws every route as a
+  centripetal Catmull-Rom curve through its stops (`curveThrough`, in lon/lat, so a short leg never overshoots); the arrowhead
+  follows the curve's last 10 px.
+- Both are read only on a route locator (`cardLocator`). A tag is not drawn when its point is on the far side, near the rim
+  (`p[2] < 0.2`) or out of the window; its box is kept inside the window, off the window's controls and off every box already
+  drawn — its own offset, then mirrored, then pushed out — else it waits for a closer zoom. List the tags most important first.
 
 ### A group's `minus`, `overWar`, and a pack state's `rowYears` (2026-11-26, on request)
 
