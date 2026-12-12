@@ -169,6 +169,16 @@ const srv = http.createServer((rq, rs) => {
   check("…and on a phone the button stays inside the section with nothing overflowing", fit.inside && !fit.overflow, JSON.stringify(fit));
   await page.setViewportSize({ width: 900, height: 1000 });
 
+  await open("rm-181");
+  const Ca = await facts();
+  check("rm-181 has the three wars with Rome", Ca.label === "Three wars with Rome" && Ca.rows.map((r) => r[0]).join() === "First,Second,Third", JSON.stringify(Ca.rows.map((r) => r[0])));
+  check("…its cells open the battle of Mylae and link no emperor Claudius", Ca.cellLinks.includes("battle of Mylae=Battle_of_Mylae") && !Ca.cellLinks.some((x) => /=Claudius$/.test(x)), JSON.stringify(Ca.cellLinks));
+  check("rm-181 quotes Livy 21.1 on the most memorable of wars", /most memorable of all wars/.test(Ca.quote), Ca.quote.slice(0, 80));
+  check("rm-181's number section gives the destruction, 146 BCE", await page.evaluate(() => /Destroyed\s*146 BCE/.test(document.querySelector("#cpgBack .dt").textContent)));
+  check("rm-181's picture is the 960px thumbnail", /\/960px-/.test(Ca.img), Ca.img);
+  const cw = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-groups]"); return h ? { g: h.getAttribute("data-map-groups"), span: h.getAttribute("data-map-span"), year: h.getAttribute("data-map-year") } : null; });
+  check("rm-181's map is Carthage's borders with a timeline from 650 to 146 BCE, opening in 218", cw && cw.g === "pol:carthage" && cw.span === "-650,-146" && cw.year === "-218", JSON.stringify(cw));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
