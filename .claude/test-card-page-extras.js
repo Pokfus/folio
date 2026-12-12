@@ -184,6 +184,22 @@ const srv = http.createServer((rq, rs) => {
   check("wh-054 quotes Lucretius on men before the plough", /roving habit of wild beasts/.test(hg.quote), hg.quote.slice(0, 60));
   check("wh-054 has a map window", hg.map);
   check("wh-054 links Neolithic_Revolution, Pacific_Northwest_Coast, Ethnographic_analogy and Central_African_foragers, not Pacific_Ocean", ["Neolithic_Revolution", "Pacific_Northwest_Coast", "Ethnographic_analogy", "Central_African_foragers"].every((k) => hg.all.includes(k)) && !hg.all.includes("Pacific_Ocean"), JSON.stringify(hg.all));
+  /* 12. wh-075 (2026-12-12): the oldest cave paintings, Pliny on the shadow, the caves' map, the new terms, no wrong senses */
+  await open("wh-075");
+  const cv = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+    };
+  });
+  check("wh-075's table: the oldest cave paintings, eight rows, every footnote one of its 17 sources", cv.label === "The oldest cave paintings" && cv.rows === 8 && cv.fns.length >= 8 && cv.fns.every((x) => x >= 1 && x <= 17), JSON.stringify(cv).slice(0, 200));
+  check("wh-075 quotes Pliny on tracing the human shadow", /tracing lines round the human shadow/.test(cv.quote), cv.quote.slice(0, 60));
+  check("wh-075 has a map window", cv.map);
+  check("wh-075 links Steppe_bison, Sulawesi_warty_pig, Shamanism, Hand_stencil and Hematite, not Somatosensory_system, American_bison or Water", ["Steppe_bison", "Sulawesi_warty_pig", "Shamanism", "Hand_stencil", "Hematite"].every((k) => cv.all.includes(k)) && !["Somatosensory_system", "American_bison", "Water"].some((k) => cv.all.includes(k)), JSON.stringify(cv.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

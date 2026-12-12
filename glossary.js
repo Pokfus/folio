@@ -15490,7 +15490,13 @@ window.GLOSSARY = {
 "Late_Paleozoic_icehouse": "",
 "Gondwana": "",
 "Ethnographic_analogy": "",
-"Central_African_foragers": ""
+"Central_African_foragers": "",
+"Aurochs": "",
+"Goethite": "",
+"Hand_stencil": "",
+"Hematite": "",
+"Steppe_bison": "",
+"Totemism": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33313,7 +33319,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Late_Paleozoic_icehouse": ["Late Palaeozoic ice age","Late Paleozoic ice age","Late Paleozoic Ice Age"],
 "Gondwana": ["Gondwanaland"],
 "Ethnographic_analogy": ["ethnographic analogies"],
-"Central_African_foragers": ["Central African hunter-gatherers"]
+"Central_African_foragers": ["Central African hunter-gatherers"],
+"Aurochs": ["aurochsen","Bos primigenius"],
+"Goethite": ["goethites"],
+"Hand_stencil": ["hand stencils"],
+"Hematite": ["haematite","hematites","haematites"],
+"Steppe_bison": ["Bison priscus"],
+"Totemism": ["totemic"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49150,7 +49162,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Late_Paleozoic_icehouse": ["era","geology","science","climate"],
 "Gondwana": ["place","geology","science","nature"],
 "Ethnographic_analogy": ["method","archaeology","science","prehistory"],
-"Central_African_foragers": ["people","africa","prehistory","anthropology"]
+"Central_African_foragers": ["people","africa","prehistory","anthropology"],
+"Aurochs": ["animal","prehistory","nature","science"],
+"Goethite": ["mineral","geology","science","art"],
+"Hand_stencil": ["art","archaeology","prehistory","practice"],
+"Hematite": ["mineral","geology","science","art"],
+"Steppe_bison": ["animal","prehistory","nature","science"],
+"Totemism": ["religion","anthropology","society","practice"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
