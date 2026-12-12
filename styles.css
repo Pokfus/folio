@@ -2563,8 +2563,10 @@ body.night .gloss-book{background:linear-gradient(105deg, color-mix(in srgb, var
   border-inline-start:2px solid color-mix(in srgb, var(--indigo) 42%, transparent);
   background:linear-gradient(90deg, color-mix(in srgb, var(--indigo) 5%, transparent), transparent 70%);
 }
+/* the block CENTRED, its lines left (2026-12-12, on request, wh-001's verse): a short-lined passage sat against the rule, far from
+   its attribution at the right; fit-content leaves a prose passage, which fills the measure, exactly where it was */
 .card-quote blockquote{
-  margin:0; font-family:var(--display); font-size:calc(15px * var(--fs)); line-height:1.6;
+  width:fit-content; max-width:100%; margin:0 auto; text-align:left; font-family:var(--display); font-size:calc(15px * var(--fs)); line-height:1.6;
   color:var(--ink-soft); font-style:italic;
 }
 .card-quote blockquote p{margin:0 0 .5em;}
