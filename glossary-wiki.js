@@ -155,6 +155,7 @@ window.GLOSSARY_WIKI = {
 "Grave_Circle_B": "Grave Circle B, Mycenae",
 "Great_Anti-Buddhist_Persecution": "Huichang persecution of Buddhism",
 "Great_Bath,_Mohenjo-daro": "Great Bath",
+"Great_ape": "Hominidae",
 "Greek_Resistance": "Greek resistance",
 "Hadrians_Wall": "Hadrian's Wall",
 "Hagåtña": "Hagåtña, Guam",
