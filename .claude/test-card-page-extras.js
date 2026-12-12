@@ -130,7 +130,7 @@ const srv = http.createServer((rq, rs) => {
     };
   });
   check("wh-035's table: Neanderthals beside us, six rows", nd.label === "Neanderthals beside us" && nd.rows === 6, JSON.stringify(nd).slice(0, 200));
-  check("…its footnotes resolve to the card's 19 sources", nd.fns.length >= 12 && nd.fns.every((x) => x >= 1 && x <= 19), JSON.stringify(nd.fns));
+  check("…its footnotes resolve to the card's 22 sources", nd.fns.length >= 12 && nd.fns.every((x) => x >= 1 && x <= 22), JSON.stringify(nd.fns));
   check("wh-035 quotes Jung on the time since the Neanderthals", /eighty generations[\s\S]*Neandertalensis/.test(nd.quote), nd.quote.slice(0, 60));
   check("wh-035 links Mousterian, Archaic_human_admixture, Homo_sapiens (alias 'modern humans'), Brow_ridge and Denisovan", ["Mousterian", "Archaic_human_admixture", "Homo_sapiens", "Brow_ridge", "Denisovan", "Arthritis"].every((k) => nd.all.includes(k)), JSON.stringify(nd.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
