@@ -8,7 +8,7 @@
         points at Romulus in the Roman gods' family tree, so the explorer shows the twins with Mars and Rhea Silvia; a 960px picture
         whose caption names no photographer.
      3. rm-055 (Aeneas): a table of Livy's line from Aeneas to Romulus and Remus; Virgil's Aeneas carrying Anchises (Aeneid 2) from the
-        Library; Caesar's denarius (CC BY-SA 4.0) as the picture; Laurentum and Alba Longa as gold sites beside Lavinium, with a legend line; "Macedonia"
+        Library; Caesar's denarius (CC BY-SA 4.0) as the picture; Troy, Laurentum and Alba Longa as gold sites beside Lavinium, with a legend line; "Macedonia"
         and "Italy" (the ancient kingdom and Roman Italy, both anachronistic in a legend of the fall of Troy) link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
@@ -81,11 +81,11 @@ const srv = http.createServer((rq, rs) => {
   check("rm-055's picture is Caesar's denarius", /A\._1400_Rv/.test(g.img), g.img);
   check("rm-055 links neither the ancient kingdom of Macedonia nor Roman Italy", !g.links.some((x) => /=(Macedonia_\(ancient_kingdom\)|Roman_Italy)$/.test(x)), JSON.stringify(g.links));
   const note = await page.evaluate(() => (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "");
-  check("rm-055's map has its legend line", /Laurentum, King Latinus/.test(note), note.slice(0, 80));
+  check("rm-055's map has its legend line", /Where Aeneas set out, Troy/.test(note), note.slice(0, 80));
   await page.waitForFunction(() => { const h = document.querySelector(".card-loc .map-card"); return h && h._folioMap && h._folioMap.ready && h._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const nm = await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); return h && h._folioMap ? h._folioMap.boxes().names.map((n) => n.text) : []; });
-  check("…and names Lavinium, Laurentum and Alba Longa", ["Lavinium", "Laurentum", "Alba Longa"].every((n) => nm.includes(n)), JSON.stringify(nm));
+  check("…and names Troy, Lavinium, Laurentum and Alba Longa", ["Troy", "Lavinium", "Laurentum", "Alba Longa"].every((n) => nm.includes(n)), JSON.stringify(nm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
