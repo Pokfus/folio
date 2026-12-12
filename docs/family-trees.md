@@ -1,31 +1,74 @@
-# Family trees on cards (2026-12-10, on request)
+# Family trees on cards
 
-> "For all cards about gods/goddesses, mythical heroes, or dynastic rulers, add a family tree section, up to 2 generations up and
-> down. Names in these sections should be clickable gloss links."
+> 2026-12-10: "For all cards about gods/goddesses, mythical heroes, or dynastic rulers, add a family tree section, up to 2 generations up
+> and down. Names in these sections should be clickable gloss links."
+>
+> 2026-12-12: "Implement 5. Explorer for all. Ensure family trees for card subjects in the same family are linked so that behind the
+> scenes they refer to the same family tree rather than duplicating the trees for each card (e.g. Jupiter and Mars cards)."
 
-## The field
+## One graph per family — `families.js`
 
-`family` is a HEAVY field (`EXTRA_FIELDS` in `.claude/card-io.js`, `CARD_EXTRA_FIELDS` in `app.js`), drawn by `cardFamilyHTML` between the
-Overview and the Background:
+Every family tree lives ONCE, in `families.js` (root, lazy bundle `families`, authored by hand, no generator). A card carries only the
+LIGHT field `family: "<family id>:<person id>"` — Jupiter's card `"roman-gods:jupiter"`, Mars's `"roman-gods:mars"` — and both draw the
+SAME graph, each centred on its own subject. Before 2026-12-12 `family` was a HEAVY field holding a whole tree per card (grandparents …
+grandchildren as lists, relations only in notes such as "by Coronis"); that form is gone and `check-families.js` refuses it.
 
 ```js
-"family": {
-  "grandparents": [{ "n": "Cronus" }, { "n": "Rhea", "k": "Rhea_(mythology)" }],
-  "parents": [ … ], "siblings": [ … ], "spouses": [ … ],
-  "children": [{ "n": "Asclepius", "note": "by Coronis" }], "grandchildren": [ … ],
-  "note": "One plain sentence on a major variant.",
-  "cite": [2, 11]
+window.FAMILIES = {
+  "roman-gods": {
+    "title": "The Roman gods",
+    "people": {
+      "jupiter": { "n": "Jupiter", "k": "Jupiter_(god)", "parents": ["saturn", "ops"], "full": true },
+      "minerva": { "n": "Minerva", "k": "Minerva", "parents": ["jupiter"], "note": "born from Jupiter's head" },
+      "orpheus": { "n": "Orpheus", "parents": ["apollo", "calliope"], "doubt": true, "note": "in some accounts" },
+      "nero":    { "n": "Nero", "parents": ["agrippina"], "adopted": ["claudius"] },
+      "drusilla": { "n": "Drusilla", "grandparents": ["cleopatra-vii"], "note": "…parents unnamed" }
+    },
+    "unions":  [{ "a": "jupiter", "b": "juno", "kind": "married", "note": "brother and sister" }],
+    "notes":   [{ "about": ["jupiter", "mars"], "text": "One plain sentence on where the sources disagree." }],
+    "sources": ["Cicero, <i>On the Nature of the Gods</i> 2.63–64, …"]
+  }
 }
 ```
 
-Every list is optional; an entry is a string or `{ n, k, note }`. A name links to its glossary term: `k` where given (and present), else
-the name itself where it is a glossary key; otherwise it is plain text. Write `k` for every name with a term, and add a term
-(`add-glossary.js`) before writing a name that should link and has none. `cite` numbers the card's own `sources` (append the
-genealogy's sources to the card first); `note` records where the ancient sources disagree. The card's subject is drawn in the middle
-row between its siblings and its spouses. Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not
-spouses, and an adoption says so in its `note`.
+- A relation is written once, **on the child**: `parents` (one where the sources name only one), `adopted` (drawn dashed),
+  `grandparents` (a grandchild whose parent is unnamed; drawn dotted). `doubt: true` marks a variant parentage ("in some accounts",
+  "by report"); its lines are dashed. Siblings, children and grandchildren are never written — they follow from the parents.
+- `unions` record marriages (`married`) and named partnerships (`partner`). Parents who share a child need no row; a row is what makes
+  the parents' line double and labels a group of children "= Juno" rather than "with Maia".
+- `k` is the glossary term the name opens — only an explicit `k` links (two people may share a name: Thebes's Adrastus is not the king
+  of Argos). Add the term with `add-glossary.js` first.
+- `full: true` marks a person whose OWN tree (two generations up and down) has been researched. Anyone else shows only what other trees
+  recorded, and the section says so in a line under the tree.
+- `sources` are the family's own citations, listed in a fold at the foot of the section (the card's footnotes number the card's sources,
+  not these). Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
+  `adopted` — researched against the sources, never from memory. Never name a modern scholar in a note.
+- **One family is one connected group.** If a new tree shares a person with an existing family, it goes INTO that family (Claudius's
+  grandfather Mark Antony is Cleopatra's partner, so the Ptolemies and the Julio-Claudians are one family). Never copy a person into a
+  second family; never give a card a tree of its own.
 
-## Rollout
+## Adding a tree (the rollout)
 
-Started on gr-897 (Apollo), gr-938 (Oedipus) and rm-904 (Jupiter). The other god, hero and dynastic-ruler cards are filled in batches,
-each tree researched against its sources, never from memory.
+1. Find the family: `node .claude/check-families.js --list` prints each family's people and the cards pointing at them.
+2. Add the people and relations to that family (or a new family, if no one in it is in any other), with the sources; mark the subject `full`.
+3. Point the card at its person: `node .claude/set-family.js <card id>… <family>:<person>`. Point every other card whose subject is
+   the same person too, in the same call (several collections may have one — Cleopatra VII is `rm-384` and `gr-876`).
+4. `node .claude/check-families.js` (CI runs it).
+
+The first trees (2026-12-10) were gr-897 Apollo, gr-938 Oedipus, rm-904 Jupiter, rm-384 Cleopatra VII and rm-430 Claudius; on
+2026-12-12 they became four families (`greek-gods`, `thebes`, `roman-gods`, `ptolemies-julio-claudians`) and 31 more cards whose
+subject was already a person in one of them were pointed in (Zeus, Hera, Mars, Juno, Mark Antony, Nero …). Those 31 subjects are not
+`full`: their own trees are still to be researched.
+
+## The explorer (`cardFamilyHTML`, `mountCardFamily`, `famMount` in app.js)
+
+`cardFamilyHTML` writes a placeholder between the Overview and the Background; `mountCardFamily` (called from `mountCardMaps`, so every
+surface that mounts a card back gets it) loads `families` and `famMount` draws one generation up and one down around the focus:
+parents (joined by a double line only where a union says they married; an adoptive parent dashed to the side), the focus with its
+siblings to its left and any spouse with no child together to its right, and the children grouped under the other parent, each child
+showing how many children it has. The lines are an SVG measured after layout (`famLines`), redrawn on resize. A click on any person
+moves the focus; a breadcrumb leads back. The line above names the focus, its note, how it is related to the card's subject in neutral
+words (`famRelation`: "Apollo's grandchild, through Asclepius" — the data records no one's sex), its glossary term and, where the person
+has a card of their own, an "Open card" peek. A family wider than the card scrolls inside the section, opening with the focus centred.
+
+Re-run after touching any of it: `node .claude/test-family-explorer.js` (and `node .claude/check-families.js` after editing families.js).
