@@ -361,6 +361,26 @@ const srv = http.createServer((rq, rs) => {
   check("wh-167's map: no gold dot and five red sibling dots", ir.kind === "region" && ir.roles === 0 && ir.dots === 5, JSON.stringify([ir.kind, ir.roles, ir.dots]));
   check("wh-167 has a number section and is no longer undatable", ir.dated, String(ir.dated));
   check("wh-167 links Choga_Mami, Hydraulic_empire, Shivta and Scorpion_Macehead, not Water or Mace_(bludgeon)", ["Choga_Mami", "Hydraulic_empire", "Shivta", "Scorpion_Macehead"].every((k) => ir.all.includes(k)) && !["Water", "Mace_(bludgeon)"].some((k) => ir.all.includes(k)), JSON.stringify(ir.all));
+  /* 22. wh-171 (2026-12-12): the five parts of the land, Herodotus on Assyria's rain, red city dots on the shaded region, four number rows, the new terms, not the battle at Arbela */
+  await open("wh-171");
+  const me = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-171") || {}, loc = c.locator || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      area: Array.isArray(loc.area) && loc.area.length > 10, roles: (loc.also || []).filter((a) => a.role).length,
+      dots: (loc.also || []).filter((a) => !a.label).length, labels: (loc.also || []).filter((a) => a.label).map((a) => a.name),
+      rowsDate: ((c.answerDate || "").match(/dt-k/g) || []).length,
+    };
+  });
+  check("wh-171's table: the five parts of the land, every footnote Livius (9)", me.label === "The five parts of the land" && me.rows === 5 && me.fns.length >= 5 && me.fns.every((x) => x === 9), JSON.stringify(me).slice(0, 200));
+  check("wh-171 quotes Herodotus: little rain in Assyria", /There is little rain in Assyria/.test(me.quote), me.quote.slice(0, 60));
+  check("wh-171's map keeps its shaded region and adds seven red city dots, the rivers as labels", me.area && me.roles === 0 && me.dots === 7 && me.labels.join() === "Euphrates,Tigris", JSON.stringify([me.area, me.roles, me.dots, me.labels]));
+  check("wh-171 has four number rows", me.rowsDate === 4, String(me.rowsDate));
+  check("wh-171 links Assur, Harran, Arameans and Middle_chronology, not Battle_of_Gaugamela, Water or Mediterranean", ["Assur", "Harran", "Arameans", "Middle_chronology"].every((k) => me.all.includes(k)) && !["Battle_of_Gaugamela", "Water", "Mediterranean"].some((k) => me.all.includes(k)), JSON.stringify(me.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

@@ -15537,7 +15537,11 @@ window.GLOSSARY = {
 "Boleráz_culture": "",
 "Choga_Mami": "",
 "Hydraulic_empire": "",
-"Shivta": ""
+"Shivta": "",
+"Assur": "",
+"Harran": "",
+"Arameans": "",
+"Middle_chronology": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33398,7 +33402,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Spoke": ["spokes","spoked wheel","spoked wheels"],
 "Kunga": ["kungas"],
 "Boleráz_culture": ["Boleráz"],
-"Hydraulic_empire": ["hydraulic society","hydraulic hypothesis","hydraulic despotism"]
+"Hydraulic_empire": ["hydraulic society","hydraulic hypothesis","hydraulic despotism"],
+"Assur": ["Aššur","Ashur"],
+"Harran": ["Carrhae"],
+"Arameans": ["Aramaeans"],
+"Middle_chronology": ["middle chronology"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49282,7 +49290,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Boleráz_culture": ["culture","prehistory","archaeology","europe","copper-age"],
 "Choga_Mami": ["place","mesopotamia","archaeology","prehistory","neolithic"],
 "Hydraulic_empire": ["concept","politics","history","agriculture","water"],
-"Shivta": ["place","archaeology","history","israel","byzantine"]
+"Shivta": ["place","archaeology","history","israel","byzantine"],
+"Assur": ["place","city","mesopotamia","assyria"],
+"Harran": ["place","city","mesopotamia","assyria"],
+"Arameans": ["people","syria","iron age","mesopotamia"],
+"Middle_chronology": ["concept","chronology","mesopotamia","archaeology"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
