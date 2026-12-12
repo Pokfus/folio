@@ -1,0 +1,62 @@
+#!/usr/bin/env node
+/* test-rome-card-extras.js — things added from 2026-12-12 while going through the difficulty-1 Ancient Rome (rm-) cards as a
+   first-time reader; this thread's own file, so the World History thread's edits to test-card-page-extras.js never conflict.
+     1. rm-052 (founding of Rome): an example table of the founding years by whose count — Timaeus, Varro, Cato, Polybius,
+        Fabius Pictor, Cincius and modern archaeology — with footnotes and glossary links in its cells; Plutarch's "Tuscany"
+        hand-linked to the Etruscans, not today's region; the Plutarch quotation kept; the picture a 960px thumbnail.
+   Uses playwright (NODE_PATH, as CI). */
+"use strict";
+const fs = require("fs"), path = require("path"), http = require("http");
+const ROOT = path.join(__dirname, "..");
+let pass = 0, fail = 0;
+const check = (name, ok, info) => { if (ok) { pass++; console.log("  ok    " + name); } else { fail++; console.log("  FAIL  " + name + (info ? "  " + info : "")); } };
+const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".bin": "application/octet-stream" };
+const srv = http.createServer((rq, rs) => {
+  let p = decodeURIComponent(rq.url.split("?")[0]); if (p === "/") p = "/index.html";
+  const f = path.join(ROOT, p);
+  fs.readFile(f, (e, d) => { if (e) { rs.writeHead(404); rs.end(); return; } rs.writeHead(200, { "Content-Type": MIME[path.extname(f)] || "application/octet-stream" }); rs.end(d); });
+});
+(async () => {
+  let chromium;
+  try { chromium = require("playwright").chromium; }
+  catch (e) { console.log("(playwright not on NODE_PATH — skipped)\n0 passed, 0 failed"); process.exit(0); }
+  await new Promise((r) => srv.listen(8825, r));
+  const b = await chromium.launch(process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {});
+  const page = await b.newPage({ viewport: { width: 900, height: 1000 } });
+  const errs = []; page.on("pageerror", (e) => errs.push(e.message));
+  const open = async (id) => {
+    await page.goto("http://127.0.0.1:8825/#card/" + id); await page.reload();
+    await page.waitForFunction(() => document.querySelector("#cpgBack .abstract .ttip"), null, { timeout: 60000 });
+    await page.waitForTimeout(600);
+  };
+  const facts = () => page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const q = document.querySelector("#cpgBack .card-quote");
+    const img = document.querySelector("#cpgBack img");
+    return {
+      label: ex ? (ex.querySelector(".label") || {}).textContent : "",
+      rows: ex ? [...ex.querySelectorAll("tbody tr")].map((r) => [...r.cells].map((td) => td.textContent.trim())) : [],
+      cellFn: ex ? ex.querySelectorAll("td sup.fn").length : 0,
+      cellLinks: ex ? [...ex.querySelectorAll("td .ttip")].map((s) => s.textContent + "=" + s.dataset.k) : [],
+      links: [...document.querySelectorAll("#cpgBack .abstract .ttip")].map((s) => s.textContent + "=" + s.dataset.k),
+      quote: q ? q.querySelector("blockquote").textContent : "",
+      img: img ? img.getAttribute("src") : "",
+    };
+  });
+
+  await open("rm-052");
+  const d = await facts();
+  check("rm-052 has its table, labelled by whose count", d.label === "The founding, by whose count", d.label);
+  check("…seven rows, Timaeus first and modern archaeology last", d.rows.length === 7 && /^Timaeus/.test(d.rows[0][0]) && /^Modern archaeology/.test(d.rows[6][0]), JSON.stringify(d.rows.map((r) => r[0])));
+  check("…with the years 813, 753, 751, 750, 747 and 728 BCE", ["813 BCE", "753 BCE", "751 BCE", "750 BCE", "747 BCE", "728 BCE"].every((y, i) => d.rows[i][2].startsWith(y)), JSON.stringify(d.rows.map((r) => r[2])));
+  check("…footnotes in its cells", d.cellFn >= 14, String(d.cellFn));
+  check("…and glossary links in its cells (Carthage, the Trojan War)", d.cellLinks.some((x) => /=Carthage$/.test(x)) && d.cellLinks.some((x) => /=Trojan_War$/.test(x)), JSON.stringify(d.cellLinks));
+  check("rm-052's Tuscany opens the Etruscans, not today's region", d.links.includes("Tuscany=Etruscan_civilisation") && !d.links.includes("Tuscany=Tuscany"), JSON.stringify(d.links.filter((x) => /Tuscany/.test(x))));
+  check("rm-052 keeps Plutarch's quotation on the Parilia", /called it Parilia/.test(d.quote), d.quote.slice(0, 60));
+  check("rm-052's picture is the 960px thumbnail", /\/960px-/.test(d.img), d.img);
+
+  check("no page errors", errs.length === 0, errs.join(" | "));
+  await b.close(); srv.close();
+  console.log(`\n${pass} passed, ${fail} failed`);
+  process.exit(fail ? 1 : 0);
+})();
