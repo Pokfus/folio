@@ -285,10 +285,15 @@ if (!process.env.FOLIO_SKIP_BROWSER) {
     check("a deck row is on the home page to study", await studyDeck());
     check("the first study of a deck asks how to study it", (await page.evaluate(() => location.hash)) === "#order");
     check("all three orders are offered (Eased in was removed, Oct 2026)", (await page.$$(".op-card")).length === 3);
-    check("each carries a real explanation, not a label",
-      (await page.$$eval(".op-card .op-p", (n) => n.map((x) => x.textContent.length))).every((l) => l > 120));
-    check("the current default is marked", (await page.$$(".op-card.op-cur")).length === 1);
-    check("it says how to change it later", /press and hold/i.test(await page.$eval(".op-foot p", (e) => e.textContent)));
+    /* Dec 2026 (on request): the page introduces the collection first — difficulty ring, chips, decks, time,
+       kinds — then the daily load and the order, a segmented control explained underneath, and Start. */
+    check("the chosen order is explained in a real sentence, not a label",
+      (await page.$eval("#oiOrderNote", (e) => e.textContent.length)) > 80);
+    check("the current default is selected", (await page.$$(".op-card.on")).length === 1);
+    check("it says how to change it later", /press(ing)? and hold/i.test(await page.$eval(".oi", (e) => e.textContent)));
+    check("every section title is the one style (on request)", await page.$$eval(".oi-panel > h3", (hs) => hs.length >= 2 && hs.every((h) => h.classList.contains("oi-h")) &&
+      new Set(hs.map((h) => { const c = getComputedStyle(h); return c.fontFamily + c.fontSize + c.fontWeight; })).size === 1));
+    check("the introduction shows the cards by difficulty, and a daily load", !!(await page.$(".oi-ring")) && !!(await page.$("#oiN")) && !!(await page.$("#oiR")));
     check("and offers a way past it in one press", !!(await page.$("#opSkip")));
     await page.click("#opSkip"); await page.waitForTimeout(700);
     check("skipping goes straight to studying", (await page.evaluate(() => location.hash)) === "#study");
@@ -307,7 +312,7 @@ if (!process.env.FOLIO_SKIP_BROWSER) {
     head("7) the difficulty order opens on the deck's easiest card, with no pretest first");
     await seed({ active: ["wh-evolution"], cards: {}, orderPicked: {} });
     await studyDeck();
-    await page.click('.op-card[data-order="difficulty"]'); await page.waitForTimeout(900);
+    await page.click('.op-card[data-order="difficulty"]'); await page.click("#opGo"); await page.waitForTimeout(900);
     check("choosing the difficulty order starts studying at once — no twelve questions", (await page.evaluate(() => location.hash)) === "#study" && !!(await page.$(".question")));
     const first = await page.evaluate(() => {
       const node = (function find(list) { for (const n of list || []) { if (n.id === "wh-evolution") return n; const c = find(n.children); if (c) return c; } return null; })(window.COLLECTION_TREE.collections);

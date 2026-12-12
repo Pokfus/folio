@@ -9538,38 +9538,81 @@ body[data-theme="carnelian"].night .collection-deco{
     color-mix(in srgb,var(--coll-bg) 18%, var(--card)) 14px 30px);
 }
 
-/* ==========================================================================================
-   THE FIRST-SESSION ORDER PICKER (Sep 2026, on request; its deck pretest was removed Oct 2026)
-   ==========================================================================================
-   Two pages that stand between pressing Study and studying. Both are read ONCE per deck and then
-   never again, which decides how they are set: long lines, generous leading, nothing clever. A page
-   somebody reads once has to be legible on the first pass or it is not read at all.
-
-   The option cards are BUTTONS, so everything in them is a <span> — a <p> inside a <button> is invalid
-   and gets hoisted out by the parser, exactly as a <button> inside the review banner is. */
-.op-grid{display:grid; gap:14px; grid-template-columns:1fr;}
-@media (min-width:900px){ .op-grid{grid-template-columns:1fr 1fr;} }
-.op-card{display:flex; flex-direction:column; gap:9px; text-align:left; width:100%;
-  background:var(--paper-2); border:1px solid var(--rule); border-radius:14px;
-  padding:18px 18px 16px; cursor:pointer; color:inherit; font:inherit;
-  transition:border-color .22s var(--ease), transform .22s var(--ease);}
-.op-card:hover{border-color:var(--indigo); transform:translateY(-2px);}
-.op-card:focus-visible{outline:2px solid var(--indigo); outline-offset:2px;}
-.op-name{font-family:var(--display); font-size:calc(19px * var(--fs)); font-weight:600; color:var(--ink);
-  display:flex; align-items:baseline; gap:9px; flex-wrap:wrap;}
-.op-tag{font-family:var(--sans); font-size:calc(10px * var(--fs)); letter-spacing:.05em; text-transform:uppercase;
-  color:var(--ink-faint); border:1px solid var(--rule); border-radius:999px; padding:1px 7px;}
-.op-lead{font-size:calc(14.5px * var(--fs)); color:var(--ink); line-height:1.5;}
-.op-p{font-size:calc(13.5px * var(--fs)); color:var(--ink-soft); line-height:1.62;}
-.op-who{font-size:calc(13px * var(--fs)); color:var(--ink); line-height:1.5; font-style:italic;
-  border-top:1px solid var(--rule); padding-top:9px; margin-top:2px;}
-.op-go{align-self:flex-start; font-size:calc(12.5px * var(--fs)); font-weight:600; letter-spacing:.02em;
-  color:var(--indigo);}
-.op-card:hover .op-go{text-decoration:underline;}
-.op-foot{margin-top:20px; border-top:1px solid var(--rule); padding-top:16px;
-  display:flex; flex-direction:column; gap:12px; align-items:flex-start;}
-.op-foot p{font-size:calc(13.5px * var(--fs)); color:var(--ink-soft); line-height:1.62; margin:0; max-width:70ch;}
-.op-footacts{display:flex; gap:10px; flex-wrap:wrap;}
+/* THE FIRST-SESSION PAGE AS AN INTRODUCTION (Dec 2026, on request — see PAGES.order). One column, phone
+   first; every section title is `.oi-h`, one font and size, on request. The difficulty scale is one hue,
+   light to dark; the kinds of card are six hues checked for colour-blind separation (the dataviz
+   validator), with grey for Other. Night has its own steps rather than an automatic flip. */
+.oi{max-width:680px; margin:0 auto; display:flex; flex-direction:column; gap:16px;
+  --oi-d1:#BCC4EE; --oi-d2:#8D9ADB; --oi-d3:#6070C0; --oi-d4:#3F4EA0; --oi-d5:#232D66;
+  --oi-k1:#45549C; --oi-k2:#1E9AA0; --oi-k3:#C08A2E; --oi-k4:#AE3350; --oi-k5:#2E9E62; --oi-k6:#8E5FC4; --oi-k7:#B9B5C9;
+  --oi-lo:#A8AEDA; --oi-hi:#45549C;}
+body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1EC; --oi-d5:#D3D9FF;
+  --oi-k1:#8D9CF0; --oi-k2:#4FC3C8; --oi-k3:#E0AE52; --oi-k4:#EC7F95; --oi-k5:#5CCB8D; --oi-k6:#B993F0; --oi-k7:#6E6A86;
+  --oi-lo:#4A5180; --oi-hi:#A6B4F0;}
+.oi-d1{background:var(--oi-d1); fill:var(--oi-d1);} .oi-d2{background:var(--oi-d2); fill:var(--oi-d2);}
+.oi-d3{background:var(--oi-d3); fill:var(--oi-d3);} .oi-d4{background:var(--oi-d4); fill:var(--oi-d4);}
+.oi-d5{background:var(--oi-d5); fill:var(--oi-d5);}
+.oi-k1{background:var(--oi-k1); fill:var(--oi-k1);} .oi-k2{background:var(--oi-k2); fill:var(--oi-k2);}
+.oi-k3{background:var(--oi-k3); fill:var(--oi-k3);} .oi-k4{background:var(--oi-k4); fill:var(--oi-k4);}
+.oi-k5{background:var(--oi-k5); fill:var(--oi-k5);} .oi-k6{background:var(--oi-k6); fill:var(--oi-k6);}
+.oi-k7{background:var(--oi-k7); fill:var(--oi-k7);}
+.oi-hero{display:flex; gap:16px; align-items:center;}
+.oi-ring{flex:none; display:block;}
+.oi-ring path{stroke:var(--card); stroke-width:1;}
+.oi-ring-n{font-family:var(--sans); font-weight:800; fill:var(--ink);}
+.oi-ring-s{font-family:var(--sans); fill:var(--ink-quiet);}
+.oi-eyebrow{font-family:var(--sans); font-size:calc(11.5px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--indigo); font-weight:700;}
+.oi-title{font-family:var(--display); font-size:calc(27px * var(--fs)); font-weight:700; line-height:1.15; margin:3px 0 4px; color:var(--ink);}
+.oi-blurb{margin:0; font-size:calc(14px * var(--fs)); color:var(--ink-soft); line-height:1.4;}
+.oi-legend{display:flex; flex-wrap:wrap; gap:6px 14px; font-size:calc(13px * var(--fs)); color:var(--ink-soft); align-items:center;}
+.oi-legend i,.oi-kl i{display:inline-block; width:12px; height:12px; border-radius:4px; margin-inline-end:6px; vertical-align:-1px;}
+.oi-chips{display:flex; gap:8px; flex-wrap:wrap;}
+.oi-chip{background:var(--card); border:1px solid var(--rule); border-radius:99px; padding:7px 13px; font-size:calc(13.5px * var(--fs)); color:var(--ink-soft);}
+.oi-chip b{color:var(--ink);}
+.oi-panel{background:var(--card); border:1px solid var(--rule); border-radius:14px; padding:16px 18px;}
+/* THE ONE SECTION-TITLE STYLE — Decks, Where the cards fall in time, What kinds of thing, Daily load, Order */
+.oi-h{font-family:var(--sans); font-size:calc(17px * var(--fs)); font-weight:800; line-height:1.3; margin:0 0 2px; color:var(--ink); letter-spacing:0;}
+.oi-cap{color:var(--ink-quiet); font-size:calc(13px * var(--fs)); line-height:1.45; margin:0 0 12px;}
+.oi-h + .oi-decks{margin-top:4px;}
+.oi-deck{display:grid; grid-template-columns:1fr auto; gap:5px 10px; padding:11px 0; border-bottom:1px solid var(--rule); font-size:calc(15px * var(--fs));}
+.oi-deck:last-child{border-bottom:0; padding-bottom:2px;}
+.oi-deck-n{color:var(--ink-quiet); font-size:calc(14px * var(--fs)); text-align:right;}
+.oi-dbar{grid-column:1/-1; display:flex; gap:3px; height:10px; min-width:8px;}
+.oi-dbar i{border-radius:3px;}
+.oi-era{display:block; overflow:visible;}
+.oi-era-lo{fill:var(--oi-lo);} .oi-era-hi{fill:var(--oi-hi);}
+.oi-era-v{font-family:var(--sans); font-size:12px; font-weight:700; fill:var(--ink);}
+.oi-era-t{font-family:var(--sans); font-size:11.5px; fill:var(--ink-soft);}
+.oi-kinds{display:flex; gap:16px; align-items:center;}
+.oi-kl{display:flex; flex-direction:column; gap:7px; font-size:calc(14px * var(--fs)); color:var(--ink-soft); flex:1;}
+.oi-kl div{display:flex; justify-content:space-between; gap:10px; white-space:nowrap;}
+.oi-kl b{color:var(--ink);}
+.oi-presets{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:4px;}
+.oi-preset{font:inherit; text-align:left; border:1px solid var(--rule); background:var(--card); border-radius:12px; padding:10px 12px; cursor:pointer; color:inherit;}
+.oi-preset b{display:block; font-size:calc(14px * var(--fs));}
+.oi-preset span{font-size:calc(12px * var(--fs)); color:var(--ink-quiet);}
+.oi-preset.on{border-color:var(--indigo); box-shadow:inset 0 0 0 1px var(--indigo); background:var(--indigo-wash);}
+.oi-preset:focus-visible,.oi-step button:focus-visible,.op-card:focus-visible{outline:2px solid var(--indigo); outline-offset:2px;}
+.oi-lim{display:flex; justify-content:space-between; align-items:center; gap:12px; padding:12px 0; border-bottom:1px solid var(--rule);}
+.oi-lim:last-of-type{border-bottom:0;}
+.oi-lim-l b{display:block; font-size:calc(15px * var(--fs));}
+.oi-lim-l small{display:block; color:var(--ink-quiet); font-size:calc(12.5px * var(--fs)); line-height:1.4; margin-top:2px;}
+.oi-step{display:flex; align-items:center; background:var(--paper-2); border-radius:12px; padding:3px; flex:none;}
+.oi-step button{width:40px; height:40px; border:0; border-radius:10px; background:var(--card); color:var(--indigo); font-size:20px; font-weight:800; cursor:pointer; box-shadow:0 1px 2px rgba(0,0,0,.08); font-family:var(--sans);}
+.oi-step output{min-width:56px; text-align:center; font-size:calc(19px * var(--fs)); font-weight:800; color:var(--ink);}
+.oi-finish{background:var(--indigo-wash); border-radius:12px; padding:12px 14px; font-size:calc(14px * var(--fs)); line-height:1.5; color:var(--ink-soft); margin:10px 0 0;}
+.oi-finish b{color:var(--ink);}
+.oi-seg{display:grid; grid-template-columns:repeat(3,1fr); background:var(--paper-2); border-radius:10px; padding:3px; gap:3px;}
+.op-card{font:inherit; font-size:calc(13.5px * var(--fs)); font-weight:800; border:0; border-radius:8px; padding:9px 4px; background:transparent; color:var(--ink-soft); cursor:pointer;}
+.op-card.on{background:var(--card); color:var(--indigo); box-shadow:0 1px 3px rgba(0,0,0,.12);}
+.oi-seg-note{font-size:calc(13.5px * var(--fs)); color:var(--ink-soft); line-height:1.5; margin:10px 2px 8px;}
+.oi-link{font:inherit; font-size:calc(14px * var(--fs)); font-weight:700; color:var(--indigo); background:none; border:0; padding:4px 0; cursor:pointer;}
+.oi-link:hover{text-decoration:underline;}
+.oi-skip{align-self:center;}
+.oi-bar{position:sticky; bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom)); z-index:5; background:var(--card); border:1px solid var(--rule); border-radius:16px; padding:12px 16px 14px; box-shadow:0 -6px 20px rgba(29,27,41,.08); margin-top:4px;}
+.oi-sum{font-size:calc(13px * var(--fs)); color:var(--ink-soft); text-align:center; margin-bottom:8px;}
+.oi-sum b{color:var(--ink);}
+.oi-go{width:100%; padding:13px 18px; font-size:calc(15px * var(--fs));}
 
 .pt-you{color:var(--ink-faint); font-style:italic;}
 

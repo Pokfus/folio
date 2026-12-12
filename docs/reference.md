@@ -5011,6 +5011,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     subdecks come first and come whole.** The round robin is `robinOrder`, lifted out of `studyOrder` so
     the hybrid can run it on a subset. **The review branch needs its own case**, the Ordered branch
     re-sorting the pooled queue into the tree's global sequence.
+  · **`PAGES.order` IS AN INTRODUCTION (Dec 2026, on request)** — design 1 of `docs/mockups/collection-intro-v2.html`: difficulty ring, chips, decks with difficulty bars, cards by period (`oiEraBins`), kinds by tag, then the DAILY LOAD (writes `setDeckLimits` only for a CHANGED figure, so the kind default and the first-day four survive) and the order as `.op-card[data-order]` segments with `#opGo`; every section title is `.oi-h` (one font, on request). Light data only — no picture count. Re-run after touching: `test-learning.js` §6–7.
   · **`PAGES.order` — THE FIRST SESSION ON A DECK ASKS HOW IT SHOULD BE DEALT.** Intercepted in `route()`,
     one choke point, with **`params.resume` exempt**. `S.orderPicked[entryId]` records that the QUESTION
     was put (`""` for "asked and left at the default"). **A reader who has already studied the deck is
