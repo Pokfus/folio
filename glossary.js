@@ -15479,7 +15479,8 @@ window.GLOSSARY = {
 "Chimpanzee": "",
 "Paleoanthropology": "",
 "Great_ape": "",
-"Gorilla": ""
+"Gorilla": "",
+"Brow_ridge": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22830,7 +22831,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Greece": ["Greek","Greeks"],
 "John_Lubbock,_1st_Baron_Avebury": ["John Lubbock","Lubbock","Lord Avebury"],
 "Neanderthal": ["Neanderthals","Neandertal","Homo neanderthalensis"],
-"Homo_sapiens": ["H. sapiens","anatomically modern human"],
+"Homo_sapiens": ["H. sapiens","anatomically modern human","modern humans","modern human"],
 "Homo_erectus": ["H. erectus"],
 "Oldowan": ["Oldowan industry"],
 "Acheulean": ["Acheulian","Acheulean industry"],
@@ -33290,7 +33291,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Chimpanzee": ["chimpanzees","chimp","chimps","Pan troglodytes"],
 "Paleoanthropology": ["palaeoanthropology","paleoanthropologist","paleoanthropologists","palaeoanthropologist","palaeoanthropologists"],
 "Great_ape": ["great apes"],
-"Gorilla": ["gorilla","gorillas"]
+"Gorilla": ["gorilla","gorillas"],
+"Brow_ridge": ["brow ridge","brow ridges","browridge","browridges","supraorbital torus"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49116,7 +49118,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Chimpanzee": ["animal","primate","great ape","evolution","africa"],
 "Paleoanthropology": ["science","anthropology","evolution","prehistory"],
 "Great_ape": ["animal","primate","evolution","biology"],
-"Gorilla": ["animal","primate","great ape","africa"]
+"Gorilla": ["animal","primate","great ape","africa"],
+"Brow_ridge": ["anatomy","human evolution","palaeontology","prehistory"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
