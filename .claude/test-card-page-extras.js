@@ -3,7 +3,7 @@
      1. AN ANCIENT CARD'S "EGYPT" OPENS ANCIENT EGYPT (`GLOSS_REDIRECT_ANCIENT`, `cardIsAncient` in app.js): Mitanni (wh-200, c. 1550–1350 BCE)
         links Ancient_Egypt; Nabta Playa (wh-154, from 8600 BCE, before the redirect's period) and the Scramble for Africa (wh-827, 1880–1914) links the present-day country.
      2. THINK IT THROUGH ON THE CARD PAGE (`mountCardBack`'s `opts.elab`): #card/wh-001 shows its three questions, folded.
-     3. A QUOTATION OFF THE SHELF (`cardQuote` without `book`): wh-001's Nyerup passage, attributed, with a footnote and no Library button.
+     3. wh-001 quotes a book on the Library's shelf (Lucretius) and links both words of "Shang China".
      4. A LOCATOR'S LEGEND LINE AND FRAME (`cardLocator` `note`, `frame`): the line stands above wh-001's window, which carries data-map-frame;
         its regions are equal italic labels and Lomekwi an `also` place with role "site".
    Uses playwright (NODE_PATH, as CI). */
@@ -52,8 +52,6 @@ const srv = http.createServer((rq, rs) => {
       elabOpen: document.querySelectorAll("#cpgBack .elab details[open]").length,
       elabBeforeBg: !!document.querySelector("#cpgBack .elab + .bg-head, #cpgBack .elab ~ .bg-head"),
       quote: q ? q.querySelector("blockquote").textContent : "",
-      quoteWho: q ? (q.querySelector(".cq-who") || {}).textContent : "",
-      quoteFn: q ? !!q.querySelector("figcaption sup.fn") : false,
       quoteBtn: q ? !!q.querySelector(".cq-go") : true,
       note: (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "",
       frame: !!document.querySelector("#cpgBack .card-loc [data-map-frame]"),
@@ -64,12 +62,11 @@ const srv = http.createServer((rq, rs) => {
   });
   check("the card page shows Think it through: three questions, all folded", d.elab === 3 && d.elabOpen === 0, JSON.stringify(d));
   check("…above the Background head", d.elabBeforeBg);
-  check("an off-shelf quotation renders its passage", /thick fog/.test(d.quote), d.quote.slice(0, 60));
-  check("…attributed to its author, with a footnote and no Library button", d.quoteWho === "Rasmus Nyerup" && d.quoteFn && !d.quoteBtn, JSON.stringify(d));
+  check("wh-001 quotes Lucretius from the Library, with its Library button", /Shows us a footprint/.test(d.quote) && d.quoteBtn, d.quote.slice(0, 60));
   check("the locator's legend line stands above the window", /Where writing was first invented/.test(d.note), d.note.slice(0, 60));
   check("the locator's frame reaches the window", d.frame);
   check("…and the legend line opens on the gold swatch, as the other legends do", d.swatch);
-  check("wh-001's Shang China links the Shang dynasty and not the present-day country", d.shang.join() === "Shang=Shang_dynasty", JSON.stringify(d.shang));
+  check("wh-001's Shang China links both words", d.shang.join() === "Shang=Shang_dynasty,China=China", JSON.stringify(d.shang));
   check("wh-001 links Zapotec glyphs and its hand-linked English", d.links.includes("Zapotec glyphs=Zapotec_script") && d.links.includes("English=English_language"), JSON.stringify(d.links));
   /* a locator's `also` place with role "site" is drawn in the card's gold (cardLocator, atlas-windows.js alsoAt), and the main name may be empty so every region is the same italic label */
   await page.waitForFunction(() => { const h = document.querySelector(".card-loc .map-card"); return h && h._folioMap && h._folioMap.ready && h._folioMap.ready(); }, null, { timeout: 120000 });

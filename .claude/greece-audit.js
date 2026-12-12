@@ -232,8 +232,7 @@ function audit(c) {
   const famMarks = c.family && Array.isArray(c.family.cite) ? c.family.cite.filter(Number.isInteger) : [];
   /* …and a locator's legend line and an off-shelf quotation cite by marker or number too (2026-12-12, wh-001's Cliopatria source and Nyerup's passage) */
   const locMarks = c.locator && typeof c.locator.note === "string" ? markers(c.locator.note) : [];
-  const quoteMarks = c.quote && !c.quote.book && Number(c.quote.fn) > 0 ? [Number(c.quote.fn)] : [];
-  const allMarks = markers(c.abstract).concat(whyMarks, famMarks, locMarks, quoteMarks);
+  const allMarks = markers(c.abstract).concat(whyMarks, famMarks, locMarks);
   src.forEach((_, i) => { if (allMarks.indexOf(i + 1) < 0) finding(out, "S.unreferenced", "source " + (i + 1) + " is pointed at by no marker"); });
   const subj = String(c.answerText || "").toLowerCase();
   const modern = {}, ancient = {};

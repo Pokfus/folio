@@ -9860,8 +9860,8 @@ On request: "Implement 5. Explorer for all. Ensure family trees for card subject
 ### A card read as a first-time reader: wh-001 (2026-12-12)
 
 On request ("one by one … read it as if you were a first-time reader … check all the gloss links"), starting with World History's first level-1 card.
-Four site-wide pieces came out of it; `.claude/test-card-page-extras.js` guards all four. Re-run after touching `glossRedirectsFor`,
-`cardAncientYear`, `mountCardBack`'s `opts.elab`, `cardQuote` / `cardQuoteHTML`, or `cardLocator`'s `note` / `frame`.
+Three site-wide pieces came out of it; `.claude/test-card-page-extras.js` guards all three. Re-run after touching `glossRedirectsFor`,
+`cardAncientYear`, `mountCardBack`'s `opts.elab`, or `cardLocator`'s `note` / `frame`.
 
 - **Ancient mentions open ancient entries** (`GLOSS_REDIRECT_ANCIENT`): on a card whose subject begins (its timeline's start, else `cardStartYear`)
   between a redirect's own year and 500 CE, "Egypt" opens Ancient_Egypt (from 3400 BCE), "Greece" Ancient_Greece (1500 BCE), "Rome" Ancient_Rome
@@ -9870,7 +9870,7 @@ Four site-wide pieces came out of it; `.claude/test-card-page-extras.js` guards 
   `GLOSS_REDIRECT_IN` wins. Known limit: a modern clause on an ancient card ("Napoleon's campaign in Egypt" on the Rosetta Stone) is redirected too —
   only the first mention links, and there an earlier "Egyptian" usually takes it.
 - **Think it through on the card page and Try ten cards** (`mountCardBack(inner, c, { elab: true })`), not only in a review session.
-- **A quotation off the Library's shelf** (`card.quote` with no `book`): `{ text, title, cite, who, when, fn }`, attributed, footnoted to source `fn`,
-  no Library button; refused without `who`. `check-cards.js` verifies only shelved quotations, so the passage is checked against its source by hand.
+- **A card quotes only a book on the Library's shelf** (2026-12-12, on request): an off-shelf quotation (Nyerup's "thick fog" of 1806) was tried
+  on wh-001 and withdrawn the same day; the card quotes Lucretius, Book 5 (letters came late, so "our age" sees back only "where reason shows us a footprint").
 - **A locator's `note` and `frame`** — docs/map-cards.md, last section.
 - The refinement audits' Think-it-through rules follow docs/card-authoring.md: answers 12–120 words, no "Why" opener required (`W.not-why` retired).

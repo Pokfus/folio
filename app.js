@@ -661,8 +661,7 @@
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
   /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
   /* …and bio-034 (2026-12-10, on request): where the lysosome and the mitochondria "touch" is contact, not the sense of touch */
-  /* …and wh-001 (2026-12-12, on request: ancient mentions open the ancient entries): its "Shang China" of the late 2nd millennium BCE links the Shang dynasty; the present-day country stays plain */
-  const GLOSS_OFF_CARD = {"wh-001": ["China"], "ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -47271,17 +47270,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!q || typeof q !== "object") return null;
     const book = String(q.book || "").trim();
     const text = String(q.text || "").trim();
-    if (!text) return null;
-    /* A QUOTATION FROM A CITED SOURCE OFF THE SHELF (2026-12-12, on request, wh-001: Rasmus Nyerup's "thick fog" of 1806, a book the
-       Library does not hold). No `book`: the card names the work itself — `title`, `cite` (where in it), `who`, `when` — and `fn`, the
-       number of the card's own source that prints the passage, so the attribution carries a footnote where a shelved quotation carries
-       the Library button. Without a `who` it is refused, as an unattributed quotation. check-cards.js checks only shelved ones. */
-    if (!book) {
-      const who = String(q.who || "").trim();
-      if (!who) return null;
-      return { book: "", n: "", text: text, cite: String(q.cite || "").trim(), title: String(q.title || "").trim(), who: who,
-        when: String(q.when || "").trim(), fn: Number(q.fn) > 0 ? Math.floor(Number(q.fn)) : 0 };
-    }
+    if (!book || !text) return null;
     const n = q.n == null ? "" : String(q.n).trim();
     return { book: book, n: n, text: text, cite: String(q.cite || "").trim() };
   }
@@ -47308,15 +47297,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function cardQuoteHTML(c) {
     const q = cardQuote(c);
     if (!q) return "";
-    if (!q.book) {   // off the shelf (see cardQuote): the same figure, its attribution footnoted, no Library button
-      return '<figure class="card-quote cq-off">' +
-        '<blockquote class="verbatim">' + q.text + "</blockquote>" +
-        '<figcaption><span class="cq-attr">' +
-        (q.title ? '<span class="cq-line"><cite>' + esc(q.title) + "</cite>" + (q.cite ? ', <span class="cq-where">' + esc(q.cite) + "</span>" : "") + "</span>" : "") +
-        '<span class="cq-line"><span class="cq-who">' + esc(q.who) + "</span>" + (q.when ? ' (<span class="cq-when">' + esc(q.when) + "</span>)" : "") +
-        (q.fn ? '<sup class="fn" data-fn="' + q.fn + '"></sup>' : "") + "</span></span>" +
-        "</figcaption></figure>";
-    }
     const b = BOOK_BY_ID[q.book];
     if (!b) return "";                                   // a book that has left the shelf takes its quotation with it
     const chs = bookChapters(b.id);
