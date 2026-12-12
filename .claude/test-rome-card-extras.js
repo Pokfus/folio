@@ -7,8 +7,8 @@
      2. rm-053 (Romulus and Remus): the everyday "water" and "birds" and the language "Greek" link nothing (GLOSS_OFF_CARD); the card
         points at Romulus in the Roman gods' family tree, so the explorer shows the twins with Mars and Rhea Silvia; a 960px picture
         whose caption names no photographer.
-     3. rm-055 (Aeneas): a table of Livy's line from Aeneas to Romulus and Remus; Virgil's Aeneas carrying Anchises (Aeneid 2) from the
-        Library; Caesar's denarius (CC BY-SA 4.0) as the picture; Troy, Laurentum and Alba Longa as gold sites beside Lavinium, with a legend line; "Macedonia"
+     3. rm-055 (Aeneas): a table of Livy's line from Aeneas to Romulus and Remus; Ovid's Aeneas made a god at the Numicus (Metamorphoses 14, a passage that names
+        him) from the Library; Caesar's denarius (CC BY-SA 4.0) as the picture; Troy, Laurentum and Alba Longa as gold sites beside Lavinium, with a legend line; "Macedonia"
         and "Italy" (the ancient kingdom and Roman Italy, both anachronistic in a legend of the fall of Troy) link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
@@ -77,7 +77,7 @@ const srv = http.createServer((rq, rs) => {
   check("…with glossary links in its cells (Alba Longa, Numitor)", g.cellLinks.some((x) => /=Alba_Longa$/.test(x)) && g.cellLinks.some((x) => /=Numitor$/.test(x)), JSON.stringify(g.cellLinks));
   check("…but never links Latinus Silvius or Romulus Silvius to the founders, nor an elder to the Russian starets", !g.cellLinks.some((x) => /=(Latinus|Romulus|Starets)$/.test(x)), JSON.stringify(g.cellLinks));
   check("…while the background keeps King Latinus linked", g.links.includes("King Latinus=Latinus"), JSON.stringify(g.links.filter((x) => /Latinus/.test(x))));
-  check("rm-055 quotes Virgil's Aeneas carrying his father", /bending shoulders climb/.test(g.quote) && /unequal step/.test(g.quote), g.quote.slice(0, 60));
+  check("rm-055 quotes Ovid's Aeneas made a god at the Numicus, naming him", /from her Aeneas every mortal part/.test(g.quote) && /Indiges/.test(g.quote), g.quote.slice(0, 60));
   check("rm-055's picture is Caesar's denarius", /A\._1400_Rv/.test(g.img), g.img);
   check("rm-055 links neither the ancient kingdom of Macedonia nor Roman Italy", !g.links.some((x) => /=(Macedonia_\(ancient_kingdom\)|Roman_Italy)$/.test(x)), JSON.stringify(g.links));
   const note = await page.evaluate(() => (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "");
