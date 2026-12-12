@@ -15488,7 +15488,9 @@ window.GLOSSARY = {
 "Glacial_erratic": "",
 "Huronian_glaciation": "",
 "Late_Paleozoic_icehouse": "",
-"Gondwana": ""
+"Gondwana": "",
+"Ethnographic_analogy": "",
+"Central_African_foragers": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33309,7 +33311,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Glacial_erratic": ["erratic boulders","erratic boulder","glacial erratics"],
 "Huronian_glaciation": ["Huronian ice age"],
 "Late_Paleozoic_icehouse": ["Late Palaeozoic ice age","Late Paleozoic ice age","Late Paleozoic Ice Age"],
-"Gondwana": ["Gondwanaland"]
+"Gondwana": ["Gondwanaland"],
+"Ethnographic_analogy": ["ethnographic analogies"],
+"Central_African_foragers": ["Central African hunter-gatherers"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49144,7 +49148,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Glacial_erratic": ["landform","geology","science","nature"],
 "Huronian_glaciation": ["era","geology","science","climate"],
 "Late_Paleozoic_icehouse": ["era","geology","science","climate"],
-"Gondwana": ["place","geology","science","nature"]
+"Gondwana": ["place","geology","science","nature"],
+"Ethnographic_analogy": ["method","archaeology","science","prehistory"],
+"Central_African_foragers": ["people","africa","prehistory","anthropology"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
