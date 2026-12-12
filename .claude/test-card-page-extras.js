@@ -318,6 +318,29 @@ const srv = http.createServer((rq, rs) => {
   check("wh-165 quotes the Iliad's ploughers wheeling their yokes", /wheeling their yokes/.test(pl.quote), pl.quote.slice(0, 60));
   check("wh-165's map: no gold dot (a region with no area) and ten red sibling dots", pl.map && pl.kind === "region" && pl.roles === 0 && pl.dots === 10, JSON.stringify([pl.kind, pl.roles, pl.dots]));
   check("wh-165 links Sion, Arbon, Ox, Yoke, Ridge_and_furrow and The Farmer's Instructions", ["Sion,_Switzerland", "Arbon", "Ox", "Yoke", "Ridge_and_furrow", "The_Farmer's_Instructions"].every((k) => pl.all.includes(k)), JSON.stringify(pl.all));
+  /* 20. wh-166 (2026-12-12): early wheels, Hebe's eight-spoked wheels, every dot red (on request), the new terms, and three Think-it-through answers on it and on wh-165 */
+  await open("wh-166");
+  const wl = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const loc = (((window.CARD_DATA || []).find((c) => c.id === "wh-166") || {}).locator || {});
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      kind: (document.querySelector("#cpgBack .card-loc .map-card") || { getAttribute: () => "" }).getAttribute("data-map-kind"),
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
+      elab: document.querySelectorAll("#cpgBack .elab .elab-a").length,
+    };
+  });
+  check("wh-166's table: early wheels, eight rows, every footnote one of its nine sources", wl.label === "Early wheels" && wl.rows === 8 && wl.fns.length >= 8 && wl.fns.every((x) => x >= 1 && x <= 9), JSON.stringify(wl).slice(0, 200));
+  check("wh-166 quotes the Iliad's eight-spoked wheels", /eight-spoked/.test(wl.quote), wl.quote.slice(0, 60));
+  check("wh-166's map: no gold dot and five red sibling dots", wl.kind === "region" && wl.roles === 0 && wl.dots === 5, JSON.stringify([wl.kind, wl.roles, wl.dots]));
+  check("wh-166 links Ljubljana_Marshes, Axle, Spoke, Kunga and Boleráz_culture", ["Ljubljana_Marshes", "Axle", "Spoke", "Kunga", "Boleráz_culture"].every((k) => wl.all.includes(k)), JSON.stringify(wl.all));
+  check("wh-166 has three Think-it-through answers", wl.elab === 3, String(wl.elab));
+  await open("wh-165");
+  const pe = await page.evaluate(() => document.querySelectorAll("#cpgBack .elab .elab-a").length);
+  check("wh-165 has three Think-it-through answers", pe === 3, String(pe));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

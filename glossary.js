@@ -15529,7 +15529,12 @@ window.GLOSSARY = {
 "Ox": "",
 "Yoke": "",
 "Ridge_and_furrow": "",
-"The_Farmer's_Instructions": ""
+"The_Farmer's_Instructions": "",
+"Ljubljana_Marshes": "",
+"Axle": "",
+"Spoke": "",
+"Kunga": "",
+"Boleráz_culture": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33384,7 +33389,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ox": ["oxen"],
 "Yoke": ["yokes"],
 "Ridge_and_furrow": ["ridge-and-furrow"],
-"The_Farmer's_Instructions": ["Farmer's Instructions","Instructions to a Farmer"]
+"The_Farmer's_Instructions": ["Farmer's Instructions","Instructions to a Farmer"],
+"Ljubljana_Marshes": ["Ljubljansko barje"],
+"Axle": ["axles","axle-tree"],
+"Spoke": ["spokes","spoked wheel","spoked wheels"],
+"Kunga": ["kungas"],
+"Boleráz_culture": ["Boleráz"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49260,7 +49270,12 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ox": ["animal","agriculture","technology","prehistory","history"],
 "Yoke": ["object","technology","agriculture","prehistory","history"],
 "Ridge_and_furrow": ["agriculture","history","landscape","archaeology","medieval"],
-"The_Farmer's_Instructions": ["literature","mesopotamia","agriculture","history","text"]
+"The_Farmer's_Instructions": ["literature","mesopotamia","agriculture","history","text"],
+"Ljubljana_Marshes": ["place","slovenia","archaeology","prehistory","neolithic"],
+"Axle": ["technology","object","engineering","prehistory","history"],
+"Spoke": ["technology","object","transport","history","bronze-age"],
+"Kunga": ["animal","mesopotamia","history","archaeology","bronze-age"],
+"Boleráz_culture": ["culture","prehistory","archaeology","europe","copper-age"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
