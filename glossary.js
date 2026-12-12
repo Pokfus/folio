@@ -15510,7 +15510,11 @@ window.GLOSSARY = {
 "African_bush_elephant": "",
 "Capture_myopathy": "",
 "Selective_breeding": "",
-"Legume": ""
+"Legume": "",
+"Tower_of_Jericho": "",
+"Plastered_human_skulls": "",
+"Kfar_HaHoresh": "",
+"Tell_Aswad": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33351,7 +33355,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Asian_elephant": ["Asian elephants","Elephas maximus"],
 "African_bush_elephant": ["African savanna elephant","African savanna elephants","African bush elephants","Loxodonta africana"],
 "Selective_breeding": ["artificial selection","unconscious selection","methodical selection"],
-"Legume": ["legumes","leguminous"]
+"Legume": ["legumes","leguminous"],
+"Tower_of_Jericho": ["tower of Jericho"],
+"Plastered_human_skulls": ["plastered skull","plastered skulls","plastered human skull"],
+"Kfar_HaHoresh": ["Kfar Hahoresh"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49208,7 +49215,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "African_bush_elephant": ["animal","mammal","nature"],
 "Capture_myopathy": ["condition","animal","biology","domestication"],
 "Selective_breeding": ["concept","agriculture","evolution","science"],
-"Legume": ["plant","agriculture","food","nature"]
+"Legume": ["plant","agriculture","food","nature"],
+"Tower_of_Jericho": ["building","archaeology","prehistory","neolithic"],
+"Plastered_human_skulls": ["object","archaeology","prehistory","neolithic","religion"],
+"Kfar_HaHoresh": ["place","archaeology","prehistory","neolithic","site"],
+"Tell_Aswad": ["place","archaeology","prehistory","neolithic","site"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
