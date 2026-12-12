@@ -397,6 +397,22 @@
       const r = Math.min(Math.max(20, aw) / (2 * hx), Math.max(20, ah) / (2 * hy));
       return { lon: wrapLon(lon), lat, zoom: Math.max(CMAP_ZMIN, Math.min(zmax || CMAP_ZMAX, r / (0.46 * Math.min(cw, ch)))) };
     }
+    /* A WINDOW ON ONE DOT OPENS AT 100 KM (2026-12-12, the owner: "for card atlas windows that only show one specific location or dot, the default zoom level that the card should open on
+       is to where the bottom left measure bar says there is 100 kilometers"). A card's locator whose subject is one point — a town, a site, a battle, a peak: no shaded face, no authored area,
+       range, route or river, no outline, no water, no desert, no person's places framed together, no members, no war — opens centred on its dot at the zoom where the scale bar (scaleBar)
+       picks 100 km: the bar's room is maxPx, so 150 km of ground in it sits midway in the 100–200 km band that rounds down to 100. This overrides the card's own `zoom` (which framed the dot
+       by hand); a glossary window keeps its row's zoom. An imperial reader sees the same view, its bar in miles. */
+    function oneDot(ext, lon, lat) {
+      if (isGloss || isWar || isMembers || pastLayer || targets.length || !dot || (ext && ext.length) || (areaSet && areaSet.frame) || memFrame) return false;
+      if (!/^(point|battle|peak|mountain)$/.test(locKind) || waterName() || ownOutlineWorth()) return false;
+      if (lon !== dot.c[0] || lat !== dot.c[1]) return false;   // moved: a person's places framed together
+      return !(window.AtlasStudy && window.AtlasStudy.areaOf && window.AtlasStudy.areaOf(locKind === "point" ? "" : locKind, dot.n) === "desert");
+    }
+    function dotZoom() {
+      const cr = cv.getBoundingClientRect(), cw = cr.width > 2 ? cr.width : (host.clientWidth || 360), ch = cr.height > 2 ? cr.height : Math.round(cw * 0.6);
+      const maxPx = Math.max(40, Math.min(110, cw * 0.3)), kmPerPx = 150 / maxPx;   // scaleBar's own room
+      return 6371.0088 / (kmPerPx * 0.46 * Math.min(cw, ch));   // the globe's radius is 0.46 × the short side × zoom, and a pixel at the centre is R / radius
+    }
     const boxPts = (b) => { const out = []; for (let i = 0; i <= 8; i++) { const t = i / 8, x = b[0] + (b[2] - b[0]) * t, y = b[1] + (b[3] - b[1]) * t; out.push([x, b[1]], [x, b[3]], [b[0], y], [b[2], y]); } return out; };   // a lon/lat box as points along its four edges
     const flat = (rings) => [].concat.apply([], rings.filter((r) => r && r.length));
     function fit() {
@@ -452,6 +468,7 @@
         const f = pts.length && !zoomAttr ? fitView(pts, isMembers && dot ? dot.c : null) : null; if (f) { lon = f.lon; lat = f.lat; z = f.zoom; }   // a card's own zoom keeps its own frame (Lakshadweep opens on one island)
       }
       if (memFrame && memFrame.length === 4 && memFrame.every(isFinite) && memFrame[2] - memFrame[0] < 180 && !zoomAttr) { const f = fitView(boxPts(memFrame)); if (f) { lon = f.lon; lat = f.lat; z = f.zoom; } }
+      if (oneDot(ext, lon, lat)) { home = { lon: dot.c[0], lat: dot.c[1], zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, dotZoom())) }; return; }
       home = { lon, lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || z)) };
     }
     // colours of the marks' labels, from the theme as V1 read them
