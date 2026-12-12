@@ -1,0 +1,236 @@
+/* families.js — THE FAMILY TREES, one shared graph per family (2026-12-12, on request: "ensure family trees for card subjects in the
+   same family are linked so that behind the scenes they refer to the same family tree rather than duplicating the trees for each card").
+   AUTHORED by hand (no generator); validated by `node .claude/check-families.js` (CI). Lazy bundle `families`, read by the card's
+   Family section (cardFamilyHTML / mountCardFamily in app.js), never at boot. 📖 docs/family-trees.md.
+
+   A card points into this file with its LIGHT field `family: "<family id>:<person id>"` — Jupiter's card is "roman-gods:jupiter", Mars's
+   "roman-gods:mars" — and both draw the SAME graph, centred on their own subject. A relation is written ONCE, on the child:
+     people:  { id: { n: "Name", k: "Glossary_key", parents: [ids], adopted: [ids], grandparents: [ids], doubt: true, full: true, note: "…" } }
+       parents       the parents the sources name (one where only one is named — Minerva from Jupiter's head)
+       adopted       adoptive parents (drawn dashed)
+       grandparents  a grandchild whose parent is not named (Drusilla); drawn dotted
+       doubt         the parentage is a variant ("in some accounts", "by report"); its lines are dashed
+       full          this person's own tree (two generations up and down) has been researched; any other person shows only what
+                     someone else's tree recorded, and the section says so
+       note          one short phrase about the person, shown under the name
+       k             the glossary term the name opens; only an explicit key links (two people may share a name)
+     unions:  [{ a, b, kind: "married" | "partner", note }] — a couple who did not marry and had children needs no row: the shared child joins them
+     notes:   [{ about: [ids], text }] — where the ancient sources disagree; shown when one of `about` is in focus
+     sources: the family's own citations (the cards' footnotes number the card's sources, not these) */
+window.FAMILIES = {
+"greek-gods": {
+  "title": "The Greek gods",
+  "people": {
+    "cronus": {"n":"Cronus","k":"Cronus"},
+    "rhea": {"n":"Rhea","k":"Rhea_(mythology)"},
+    "coeus": {"n":"Coeus","k":"Coeus"},
+    "phoebe": {"n":"Phoebe","k":"Phoebe_(Titaness)"},
+    "zeus": {"n":"Zeus","k":"Zeus","parents":["cronus","rhea"]},
+    "leto": {"n":"Leto","k":"Leto","parents":["coeus","phoebe"]},
+    "hera": {"n":"Hera","k":"Hera"},
+    "maia": {"n":"Maia"},
+    "semele": {"n":"Semele"},
+    "alcmene": {"n":"Alcmene"},
+    "apollo": {"n":"Apollo","k":"Apollo","parents":["zeus","leto"],"full":true},
+    "artemis": {"n":"Artemis","k":"Artemis","parents":["zeus","leto"],"note":"Apollo's twin"},
+    "athena": {"n":"Athena","k":"Athena","parents":["zeus"],"note":"born from Zeus's head"},
+    "ares": {"n":"Ares","k":"Ares","parents":["zeus","hera"]},
+    "hermes": {"n":"Hermes","k":"Hermes","parents":["zeus","maia"]},
+    "dionysus": {"n":"Dionysus","k":"Dionysus","parents":["zeus","semele"]},
+    "heracles": {"n":"Heracles","k":"Heracles","parents":["zeus","alcmene"]},
+    "coronis": {"n":"Coronis"},
+    "cyrene": {"n":"Cyrene"},
+    "creusa": {"n":"Creusa"},
+    "calliope": {"n":"Calliope"},
+    "hecuba": {"n":"Hecuba"},
+    "autonoe": {"n":"Autonoe"},
+    "asclepius": {"n":"Asclepius","k":"Asclepius","parents":["apollo","coronis"]},
+    "aristaeus": {"n":"Aristaeus","k":"Aristaeus","parents":["apollo","cyrene"]},
+    "ion": {"n":"Ion","k":"Ion_(mythology)","parents":["apollo","creusa"]},
+    "orpheus": {"n":"Orpheus","k":"Orpheus","parents":["apollo","calliope"],"doubt":true,"note":"in some accounts"},
+    "linus": {"n":"Linus","k":"Linus_of_Thrace","parents":["apollo","calliope"],"doubt":true,"note":"in some accounts"},
+    "troilus": {"n":"Troilus","k":"Troilus","parents":["apollo","hecuba"],"doubt":true,"note":"in some accounts"},
+    "machaon": {"n":"Machaon","k":"Machaon_(mythology)","parents":["asclepius"]},
+    "podalirius": {"n":"Podalirius","k":"Podalirius","parents":["asclepius"]},
+    "hygieia": {"n":"Hygieia","k":"Hygieia","parents":["asclepius"]},
+    "actaeon": {"n":"Actaeon","k":"Actaeon","parents":["aristaeus","autonoe"]},
+    "geleon": {"n":"Geleon","parents":["ion"]},
+    "aegicores": {"n":"Aegicores","parents":["ion"]}
+  },
+  "unions": [],
+  "notes": [
+    {"about":["apollo","orpheus","linus","asclepius","ion"],"text":"Apollo has no attested wife; Orpheus and Linus are usually sons of Oeagrus, Asclepius's mother is Arsinoe in a Messenian version, and Ion is the son of Xuthus outside Euripides."}
+  ],
+  "sources": [
+    "Hesiod, <i>Theogony</i> 404–408, 453–458, 918–929, 938–944, trans. Hugh G. Evelyn-White (1914), Theoi Classical Texts Library, https://www.theoi.com/Text/HesiodTheogony.html. [Open access]",
+    "<i>Homeric Hymn</i> 16, <i>To Asclepius</i> 1–4, trans. Hugh G. Evelyn-White (1914), Theoi Classical Texts Library, https://www.theoi.com/Text/HomericHymns3.html. [Open access]",
+    "Apollodorus, <i>Library</i> 3.10.3, trans. James G. Frazer (1921), Theoi Classical Texts Library, https://www.theoi.com/Text/Apollodorus3.html. [Open access]",
+    "Apollonius Rhodius, <i>Argonautica</i> 2.500–510, trans. R. C. Seaton (1912), Theoi Classical Texts Library, https://www.theoi.com/Text/ApolloniusRhodius2.html. [Open access]",
+    "Pindar, <i>Pythian</i> 9.59–65, trans. Diane Arnson Svarlien (1990), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0162:book=P.:poem=9. [Open access]",
+    "Euripides, <i>Ion</i> 1555–1568, trans. Robert Potter (1938), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0110:card=1553. [Open access]",
+    "Apollodorus, <i>Library</i> 1.3.2, trans. James G. Frazer (1921), Theoi Classical Texts Library, https://www.theoi.com/Text/Apollodorus1.html. [Open access]",
+    "Apollodorus, <i>Library</i> 3.12.5 and 3.4.4, trans. James G. Frazer (1921), Theoi Classical Texts Library, https://www.theoi.com/Text/Apollodorus3.html. [Open access]",
+    "Homer, <i>Iliad</i> 2.729–732, trans. A. T. Murray (1924), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=729. [Open access]",
+    "Pausanias, <i>Description of Greece</i> 1.23.4, trans. W. H. S. Jones (1918), Theoi Classical Texts Library, https://www.theoi.com/Text/Pausanias1B.html. [Open access]",
+    "Herodotus, <i>Histories</i> 5.66, trans. A. D. Godley (1920), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=5:chapter=66. [Open access]"
+  ]
+},
+"thebes": {
+  "title": "The royal house of Thebes",
+  "people": {
+    "labdacus": {"n":"Labdacus","k":"Labdacus"},
+    "menoeceus": {"n":"Menoeceus","k":"Menoeceus"},
+    "laius": {"n":"Laius","k":"Laius","parents":["labdacus"]},
+    "jocasta": {"n":"Jocasta","k":"Jocasta","parents":["menoeceus"],"note":"called Epicaste in Homer"},
+    "polybus": {"n":"Polybus","k":"Polybus_of_Corinth","note":"king of Corinth"},
+    "oedipus": {"n":"Oedipus","k":"Oedipus","parents":["laius","jocasta"],"adopted":["polybus"],"full":true},
+    "euryganeia": {"n":"Euryganeia","k":"Euryganeia","note":"daughter of Hyperphas, in the Oedipodea"},
+    "eteocles": {"n":"Eteocles","k":"Eteocles","parents":["oedipus","jocasta"]},
+    "polynices": {"n":"Polynices","k":"Polynices","parents":["oedipus","jocasta"]},
+    "antigone": {"n":"Antigone","k":"Antigone","parents":["oedipus","jocasta"]},
+    "ismene": {"n":"Ismene","k":"Ismene","parents":["oedipus","jocasta"]},
+    "thersander": {"n":"Thersander","k":"Thersander_(Epigoni)","parents":["polynices"]},
+    "adrastus": {"n":"Adrastus","parents":["polynices"]},
+    "timeas": {"n":"Timeas","parents":["polynices"]},
+    "laodamas": {"n":"Laodamas","parents":["eteocles"]}
+  },
+  "unions": [
+    {"a":"oedipus","b":"jocasta","kind":"married","note":"his mother"},
+    {"a":"oedipus","b":"euryganeia","kind":"married","note":"in the Oedipodea"}
+  ],
+  "notes": [
+    {"about":["oedipus","jocasta","euryganeia","eteocles","polynices","antigone","ismene"],"text":"Homer's Epicaste hangs herself as soon as the truth is known, so Pausanias, following the Oedipodea, makes Euryganeia the mother of the four children; tragedy and Apollodorus make it Jocasta."}
+  ],
+  "sources": [
+    "Apollodorus, <i>The Library</i> 3.5.7–9, trans. James George Frazer, Loeb Classical Library (London: William Heinemann, 1921), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Apollod.%203.5. [Open access]",
+    "Homer, <i>Odyssey</i> 11.271–280, trans. A. T. Murray, Loeb Classical Library (Cambridge, MA: Harvard University Press, 1919), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0136%3Abook%3D11. [Open access]",
+    "Apollodorus, <i>Library</i> 3.5.5, 3.6.1 and 3.7.2–3.7.3, trans. James G. Frazer (1921), Theoi Classical Texts Library, https://www.theoi.com/Text/Apollodorus3.html. [Open access]",
+    "Pausanias, <i>Description of Greece</i> 9.5.10–9.5.14, trans. W. H. S. Jones (1918), Theoi Classical Texts Library, https://www.theoi.com/Text/Pausanias9A.html. [Open access]",
+    "Pausanias, <i>Description of Greece</i> 2.20.5, trans. W. H. S. Jones (1918), Theoi Classical Texts Library, https://www.theoi.com/Text/Pausanias2B.html. [Open access]"
+  ]
+},
+"roman-gods": {
+  "title": "The Roman gods",
+  "people": {
+    "caelus": {"n":"Caelus","k":"Caelus"},
+    "terra": {"n":"Terra","k":"Terra_(mythology)"},
+    "saturn": {"n":"Saturn","k":"Saturn_(mythology)","parents":["caelus","terra"]},
+    "ops": {"n":"Ops","k":"Ops","parents":["caelus","terra"]},
+    "jupiter": {"n":"Jupiter","k":"Jupiter_(god)","parents":["saturn","ops"],"full":true},
+    "juno": {"n":"Juno","k":"Juno_(mythology)","parents":["saturn","ops"]},
+    "neptune": {"n":"Neptune","k":"Neptune_(mythology)","parents":["saturn","ops"]},
+    "pluto": {"n":"Pluto","k":"Pluto_(god)","parents":["saturn","ops"]},
+    "ceres": {"n":"Ceres","k":"Ceres_(mythology)","parents":["saturn","ops"]},
+    "vesta": {"n":"Vesta","k":"Vesta_(mythology)","parents":["saturn","ops"]},
+    "maia": {"n":"Maia"},
+    "latona": {"n":"Latona"},
+    "alcmena": {"n":"Alcmena"},
+    "semele": {"n":"Semele"},
+    "dione": {"n":"Dione","k":"Dione_(mythology)"},
+    "silvia": {"n":"Silvia","k":"Rhea_Silvia"},
+    "penelope": {"n":"Penelope"},
+    "mars": {"n":"Mars","k":"Mars_(mythology)","parents":["jupiter","juno"]},
+    "vulcan": {"n":"Vulcan","k":"Vulcan_(mythology)","parents":["jupiter","juno"]},
+    "minerva": {"n":"Minerva","k":"Minerva","parents":["jupiter"],"note":"born from Jupiter's head"},
+    "mercury": {"n":"Mercury","k":"Mercury_(mythology)","parents":["jupiter","maia"]},
+    "apollo": {"n":"Apollo","k":"Apollo","parents":["jupiter","latona"]},
+    "diana": {"n":"Diana","k":"Diana_(mythology)","parents":["jupiter","latona"]},
+    "hercules": {"n":"Hercules","k":"Hercules","parents":["jupiter","alcmena"]},
+    "liber": {"n":"Liber","k":"Liber","parents":["jupiter","semele"],"note":"the Greek Bacchus"},
+    "venus": {"n":"Venus","k":"Venus_(mythology)","parents":["jupiter","dione"]},
+    "romulus": {"n":"Romulus","k":"Romulus","parents":["mars","silvia"]},
+    "remus": {"n":"Remus","k":"Remus","parents":["mars","silvia"]},
+    "aeneas": {"n":"Aeneas","k":"Aeneas","parents":["venus"]},
+    "aesculapius": {"n":"Aesculapius","k":"Asclepius","parents":["apollo"]},
+    "anteros": {"n":"Anteros","k":"Anteros","parents":["mars","venus"],"note":"Cicero's third Cupid"},
+    "pan": {"n":"Pan","k":"Pan_(god)","parents":["mercury","penelope"]}
+  },
+  "unions": [
+    {"a":"jupiter","b":"juno","kind":"married","note":"brother and sister"}
+  ],
+  "notes": [
+    {"about":["jupiter","saturn","ops","caelus","terra","mars","vulcan","juno"],"text":"Hyginus makes Saturn and Ops children of Aether and Terra where Cicero names Caelus, and Ovid has Juno conceive Mars alone (Hyginus Vulcan) without Jupiter."}
+  ],
+  "sources": [
+    "Cicero, <i>On the Nature of the Gods</i> 2.63–64, trans. H. Rackham (1933), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Natura_Deorum/2A*.html. [Open access]",
+    "Hyginus, <i>Fabulae</i>, Preface, trans. Mary Grant (1960), Theoi Classical Texts Library, https://www.theoi.com/Text/HyginusFabulae1.html. [Open access]",
+    "Ovid, <i>Fasti</i> 6.285–288, trans. James G. Frazer (1931), Theoi Classical Texts Library, https://www.theoi.com/Text/OvidFasti6.html. [Open access]",
+    "Virgil, <i>Aeneid</i> 1.46–47 and 1.254–257, trans. H. Rushton Fairclough (1916), Theoi Classical Texts Library, https://www.theoi.com/Text/VirgilAeneid1.html. [Open access]",
+    "Cicero, <i>On the Nature of the Gods</i> 3.42, 3.53, 3.55–3.60, trans. H. Rackham (1933), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Natura_Deorum/3A*.html. [Open access]",
+    "Hyginus, <i>Fabulae</i> 155, Sons of Jove, trans. Mary Grant (1960), Theoi Classical Texts Library, https://www.theoi.com/Text/HyginusFabulae4.html. [Open access]",
+    "Ovid, <i>Fasti</i> 5.229–258, trans. James G. Frazer (1931), Theoi Classical Texts Library, https://www.theoi.com/Text/OvidFasti5.html. [Open access]",
+    "Ovid, <i>Fasti</i> 3.11–48, trans. James G. Frazer (1931), Theoi Classical Texts Library, https://www.theoi.com/Text/OvidFasti3.html. [Open access]"
+  ]
+},
+"ptolemies-julio-claudians": {
+  "title": "The last Ptolemies and the Julio-Claudians",
+  "people": {
+    "ptolemy-ix": {"n":"Ptolemy IX Soter","k":"Ptolemy_IX_Soter"},
+    "ptolemy-xii": {"n":"Ptolemy XII Auletes","k":"Ptolemy_XII_Auletes","parents":["ptolemy-ix"]},
+    "cleopatra-vii": {"n":"Cleopatra VII","k":"Cleopatra_VII","parents":["ptolemy-xii"],"full":true,"note":"mother uncertain"},
+    "berenice-iv": {"n":"Berenice IV","k":"Berenice_IV","parents":["ptolemy-xii"],"note":"Cleopatra's half-sister"},
+    "arsinoe-iv": {"n":"Arsinoe IV","k":"Arsinoe_IV","parents":["ptolemy-xii"]},
+    "ptolemy-xiii": {"n":"Ptolemy XIII","k":"Ptolemy_XIII_Theos_Philopator","parents":["ptolemy-xii"]},
+    "ptolemy-xiv": {"n":"Ptolemy XIV","k":"Ptolemy_XIV_Philopator","parents":["ptolemy-xii"]},
+    "julius-caesar": {"n":"Julius Caesar","k":"Julius_Caesar"},
+    "mark-antony": {"n":"Mark Antony","k":"Mark_Antony"},
+    "octavia": {"n":"Octavia","k":"Octavia_the_Younger"},
+    "caesarion": {"n":"Caesarion","k":"Caesarion","parents":["cleopatra-vii","julius-caesar"],"doubt":true,"note":"Caesar's son by report"},
+    "alexander-helios": {"n":"Alexander Helios","k":"Alexander_Helios","parents":["cleopatra-vii","mark-antony"],"note":"a twin"},
+    "cleopatra-selene-ii": {"n":"Cleopatra Selene II","k":"Cleopatra_Selene_II","parents":["cleopatra-vii","mark-antony"],"note":"a twin"},
+    "ptolemy-philadelphus": {"n":"Ptolemy Philadelphus","parents":["cleopatra-vii","mark-antony"]},
+    "juba-ii": {"n":"Juba II","k":"Juba_II"},
+    "ptolemy-of-mauretania": {"n":"Ptolemy of Mauretania","k":"Ptolemy_of_Mauretania","parents":["cleopatra-selene-ii","juba-ii"]},
+    "drusilla": {"n":"Drusilla","grandparents":["cleopatra-vii"],"note":"called Cleopatra's granddaughter by Tacitus, parents unnamed"},
+    "tiberius-claudius-nero": {"n":"Tiberius Claudius Nero","k":"Tiberius_Claudius_Nero_(father_of_Tiberius_Caesar)"},
+    "livia": {"n":"Livia","k":"Livia"},
+    "drusus": {"n":"Drusus the Elder","k":"Nero_Claudius_Drusus","parents":["tiberius-claudius-nero","livia"]},
+    "antonia-minor": {"n":"Antonia Minor","k":"Antonia_Minor","parents":["mark-antony","octavia"]},
+    "claudius": {"n":"Claudius","k":"Claudius","parents":["drusus","antonia-minor"],"full":true},
+    "germanicus": {"n":"Germanicus","k":"Germanicus","parents":["drusus","antonia-minor"],"note":"Claudius's elder brother"},
+    "livilla": {"n":"Livilla","k":"Livilla","parents":["drusus","antonia-minor"]},
+    "urgulanilla": {"n":"Plautia Urgulanilla","k":"Plautia_Urgulanilla"},
+    "aelia-paetina": {"n":"Aelia Paetina","k":"Aelia_Paetina"},
+    "messalina": {"n":"Messalina","k":"Messalina"},
+    "agrippina": {"n":"Agrippina the Younger","k":"Agrippina_the_Younger"},
+    "claudius-drusus": {"n":"Claudius Drusus","parents":["claudius","urgulanilla"],"note":"died a boy"},
+    "claudia": {"n":"Claudia","parents":["claudius","urgulanilla"],"note":"disowned"},
+    "claudia-antonia": {"n":"Claudia Antonia","k":"Claudia_Antonia","parents":["claudius","aelia-paetina"]},
+    "claudia-octavia": {"n":"Claudia Octavia","k":"Claudia_Octavia","parents":["claudius","messalina"]},
+    "britannicus": {"n":"Britannicus","k":"Britannicus","parents":["claudius","messalina"]},
+    "nero": {"n":"Nero","k":"Nero","parents":["agrippina"],"adopted":["claudius"]},
+    "poppaea": {"n":"Poppaea"},
+    "claudia-augusta": {"n":"Claudia Augusta","parents":["nero","poppaea"],"note":"died an infant"}
+  },
+  "unions": [
+    {"a":"cleopatra-vii","b":"ptolemy-xiii","kind":"married","note":"brother and sister, co-rulers under their father's will"},
+    {"a":"cleopatra-vii","b":"ptolemy-xiv","kind":"married","note":"brother and sister, married at Caesar's command"},
+    {"a":"cleopatra-vii","b":"julius-caesar","kind":"partner","note":"not her husband in Roman law"},
+    {"a":"cleopatra-vii","b":"mark-antony","kind":"partner","note":"called her husband by some writers"},
+    {"a":"claudius","b":"urgulanilla","kind":"married","note":"divorced"},
+    {"a":"claudius","b":"aelia-paetina","kind":"married","note":"divorced"},
+    {"a":"claudius","b":"messalina","kind":"married","note":"put to death after marrying Gaius Silius"},
+    {"a":"claudius","b":"agrippina","kind":"married","note":"Claudius's niece"},
+    {"a":"nero","b":"claudia-octavia","kind":"married","note":"childless"}
+  ],
+  "notes": [
+    {"about":["cleopatra-vii","caesarion","ptolemy-xii"],"text":"Her mother is uncertain — Strabo says only Auletes' eldest daughter was legitimate, and Livius takes the mother to be an Egyptian woman of a Memphite priestly family rather than Cleopatra VI Tryphaena — so her mother's side is unknown; Caesarion's father is Caesar only by report."},
+    {"about":["claudius","nero","claudia-octavia","claudia-antonia"],"text":"No child of his own blood is recorded as leaving children — Octavia's marriage to Nero was childless and Suetonius names none for Antonia's two husbands — so his one attested grandchild comes through the adoption of Nero."}
+  ],
+  "sources": [
+    "Plutarch, <i>Antony</i>, in <i>Plutarch's Lives</i>, vol. 9, trans. Bernadotte Perrin, Loeb Classical Library (London: William Heinemann; Cambridge, MA: Harvard University Press, 1920), https://archive.org/details/plutarchs-lives-in-11-volumes.-vol.-9-loeb-101. [Open access]",
+    "Jona Lendering, “Cleopatra VII Philopator,” Livius.org, last modified 10 August 2020, https://www.livius.org/articles/person/cleopatra-vii/. [Open access]",
+    "Cassius Dio, <i>Roman History</i> 42.35.4–5, 42.44.1–4, 49.41.1–3, 51.15.5–6 and 51.21.8, Loeb Classical Library, LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html. [Open access]",
+    "Strabo, <i>Geography</i> 17.1.11, Loeb Classical Library vol. 8 (1932), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A2*.html. [Open access]",
+    "Suetonius, <i>Caligula</i> 26.1, Loeb Classical Library (1914), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Caligula*.html. [Open access]",
+    "Tacitus, <i>Histories</i> 5.9, Loeb Classical Library vol. 3 (1931), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/5A*.html. [Open access]",
+    "Jona Lendering, “Ptolemy XII Auletes,” Livius.org, https://www.livius.org/articles/person/ptolemy-xii-auletes/. [Open access]",
+    "“Ptolemy XIV,” Livius.org, https://www.livius.org/articles/person/ptolemy-xiv/. [Open access]",
+    "“Berenice IV,” Livius.org, https://www.livius.org/articles/person/berenice-iv/. [Open access]",
+    "Jona Lendering, “Claudius,” Livius.org, accessed 30 October 2026, https://www.livius.org/articles/person/claudius/. [Open access]",
+    "Suetonius, <i>Claudius</i> 1.1, 1.6, 3.2, 11.3, 26.2–3, 27.1–2 and 39.2, <i>Tiberius</i> 4.3 and <i>Nero</i> 35.1–3, Loeb Classical Library (1914), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/home.html. [Open access]",
+    "Plutarch, <i>Life of Antony</i> 87.3, Loeb Classical Library vol. 9 (1920), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Antony*.html. [Open access]",
+    "Tacitus, <i>Annals</i> 12.25–26, Loeb Classical Library vol. 4 (1937), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/12A*.html. [Open access]"
+  ]
+}
+};
