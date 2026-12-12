@@ -9785,10 +9785,6 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 .fx-empty{font-size:.9em; font-style:italic; color:var(--ink-faint);}
 .fx-note, .fx-partial{margin:10px 0 0; font-size:.9em; color:var(--ink-quiet); text-align:center;}
 .fx-partial{font-style:italic;}
-.fx-src{margin-top:10px; font-size:.86em; color:var(--ink-quiet);}
-.fx-src summary{cursor:pointer; text-align:center;}
-.fx-src ol{margin:6px 0 0; padding-left:22px; line-height:1.4;}
-.fx-src li{margin:0 0 4px; overflow-wrap:anywhere;}
 @media (max-width: 640px){ .fx-l{max-width:150px;} .fx-mid{column-gap:10px;} .fx-row.fx-down{gap:12px;} .fx-n{min-width:64px;} }
 .ov-sides{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:18px;}
 .ov-name{font-family:var(--display); font-weight:600; font-size:calc(13px * var(--fs)); line-height:1.25; color:var(--ink); padding:0 0 7px 10px;}

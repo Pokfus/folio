@@ -39,7 +39,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       info: (sec.querySelector(".fx-info") || {}).textContent || "", paths: sec.querySelectorAll(".fx-lines path").length,
       dbl: sec.querySelectorAll(".fx-lines path.fx-dbl").length, wed: !!sec.querySelector(".fx-par .fx-link.fx-wed"),
       card: (sec.querySelector(".fx-card") || {}).dataset ? (sec.querySelector(".fx-card") || { dataset: {} }).dataset.kin : null,
-      partial: !!sec.querySelector(".fx-partial"), srcs: sec.querySelectorAll(".fx-src li").length,
+      partial: !!sec.querySelector(".fx-partial"), srcs: sec.querySelectorAll(".fx-src li").length, famMarks: sec.querySelectorAll(":scope > .label sup.fn").length, cardSrcs: document.querySelectorAll("#cpgBack .src-note .src-item").length, cardSrcText: [...document.querySelectorAll("#cpgBack .src-note .src-item")].map((li) => li.textContent).join(" | "),
       sw: sec.scrollWidth, cw: sec.clientWidth };
   });
   const go = async (page, name) => { await page.locator(".card-family .fx-n", { hasText: name }).first().click(); await page.waitForTimeout(450); };
@@ -53,7 +53,9 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   check("Mars shows how many children it has", r.more.includes("Mars:3 children"), JSON.stringify(r.more.filter((x) => /Mars/.test(x))));
   check("its siblings stand beside it", r.sibs.includes("Juno") && r.sibs.includes("Vesta"), JSON.stringify(r.sibs));
   check("lines are drawn between relatives", r.paths >= 15, r.paths + " paths");
-  check("the family's sources are listed", r.srcs === 8, r.srcs + "");
+  /* the family's sources sit in the card's own Sources section, not under the tree (2026-12-12, on request) */
+  check("the family's sources are in the card's Sources section, none under the tree", r.srcs === 0 && /Nature of the Gods/.test(r.cardSrcText) && /Hyginus/.test(r.cardSrcText), r.srcs + " / " + r.cardSrcs);
+  check("…and the Family label carries a marker for each of them", r.famMarks === 8 && r.famMarks <= r.cardSrcs, r.famMarks + "");
   check("Jupiter's own tree is researched (no partial notice)", !r.partial);
   await go(page, "Mars");
   r = await read(page);

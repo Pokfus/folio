@@ -7,6 +7,9 @@
      2. rm-053 (Romulus and Remus): the everyday "water" and "birds" and the language "Greek" link nothing (GLOSS_OFF_CARD); the card
         points at Romulus in the Roman gods' family tree, so the explorer shows the twins with Mars and Rhea Silvia; a 960px picture
         whose caption names no photographer.
+     3. rm-055 (Aeneas): a table of Livy's line from Aeneas to Romulus and Remus; Virgil's Aeneas carrying Anchises (Aeneid 2) from the
+        Library; Caesar's denarius (CC BY-SA 4.0) as the picture; Laurentum and Alba Longa as gold sites beside Lavinium, with a legend line; "Macedonia"
+        and "Italy" (the ancient kingdom and Roman Italy, both anachronistic in a legend of the fall of Troy) link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -67,6 +70,22 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => document.querySelector("#cpgBack .fam, #cpgBack [class*=fam]"), null, { timeout: 30000 }).catch(() => {});
   const fam = await page.evaluate(() => { const r = document.querySelector("#cpgBack [class*=fam]"); return r ? r.textContent : ""; });
   check("rm-053 shows the family explorer with Remus, Romulus, Mars and Silvia", /Remus/.test(fam) && /Romulus/.test(fam) && /Mars/.test(fam) && /Silvia/.test(fam), fam.slice(0, 120));
+
+  await open("rm-055");
+  const g = await facts();
+  check("rm-055 has Livy's line, Aeneas first and Rhea Silvia last", g.label === "From Troy to Rome, in Livy's line" && g.rows.length === 8 && /^Aeneas/.test(g.rows[0][0]) && /^Rhea Silvia/.test(g.rows[7][0]), JSON.stringify(g.rows.map((r) => r[0])));
+  check("…with glossary links in its cells (Alba Longa, Numitor)", g.cellLinks.some((x) => /=Alba_Longa$/.test(x)) && g.cellLinks.some((x) => /=Numitor$/.test(x)), JSON.stringify(g.cellLinks));
+  check("…but never links Latinus Silvius or Romulus Silvius to the founders, nor an elder to the Russian starets", !g.cellLinks.some((x) => /=(Latinus|Romulus|Starets)$/.test(x)), JSON.stringify(g.cellLinks));
+  check("…while the background keeps King Latinus linked", g.links.includes("King Latinus=Latinus"), JSON.stringify(g.links.filter((x) => /Latinus/.test(x))));
+  check("rm-055 quotes Virgil's Aeneas carrying his father", /bending shoulders climb/.test(g.quote) && /unequal step/.test(g.quote), g.quote.slice(0, 60));
+  check("rm-055's picture is Caesar's denarius", /A\._1400_Rv/.test(g.img), g.img);
+  check("rm-055 links neither the ancient kingdom of Macedonia nor Roman Italy", !g.links.some((x) => /=(Macedonia_\(ancient_kingdom\)|Roman_Italy)$/.test(x)), JSON.stringify(g.links));
+  const note = await page.evaluate(() => (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "");
+  check("rm-055's map has its legend line", /Laurentum, King Latinus/.test(note), note.slice(0, 80));
+  await page.waitForFunction(() => { const h = document.querySelector(".card-loc .map-card"); return h && h._folioMap && h._folioMap.ready && h._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const nm = await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); return h && h._folioMap ? h._folioMap.boxes().names.map((n) => n.text) : []; });
+  check("…and names Lavinium, Laurentum and Alba Longa", ["Lavinium", "Laurentum", "Alba Longa"].every((n) => nm.includes(n)), JSON.stringify(nm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();

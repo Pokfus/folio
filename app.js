@@ -661,7 +661,7 @@
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
   /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
   /* …and bio-034 (2026-12-10, on request): where the lysosome and the mitochondria "touch" is contact, not the sense of touch */
-  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-053": ["Water", "Bird", "Ancient_Greece"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-051": ["Water", "Ice"], "wh-075": ["Somatosensory_system", "Water", "American_bison", "Pig"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; wh-051: its "water" and "ice" are everyday words, not topics; wh-075: "touch" is a verb there, its bison are the steppe bison and its pigs Sulawesi warty pigs, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-053": ["Water", "Bird", "Ancient_Greece"], "rm-055": ["Macedonia_(ancient_kingdom)", "Roman_Italy", "Latinus", "Romulus"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-051": ["Water", "Ice"], "wh-075": ["Somatosensory_system", "Water", "American_bison", "Pig"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; wh-051: its "water" and "ice" are everyday words, not topics; wh-075: "touch" is a verb there, its bison are the steppe bison and its pigs Sulawesi warty pigs, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -45242,8 +45242,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if ((w && BORDER_FRONT_CARDS[c.id]) || (!w && m && m.front)) keys.push("ww2a", "ww2b");   // a members window's front timeline (`members.front`) draws the same plates
     return keys.map((k) => BORDER_SRC[k]);
   }
-  // the card's list as the back prints it: its own sources, then the borders' (cardBorderSources)
-  function cardSourcesShown(c) { return cardSources(c).concat(cardBorderSources(c)); }
+  // the card's list as the back prints it: its own sources, then the borders' (cardBorderSources), then its family tree's (cardFamilySources)
+  function cardSourcesShown(c) {
+    const out = cardSources(c).concat(cardBorderSources(c));
+    cardFamilySources(c).forEach((s) => { if (out.indexOf(s) < 0) out.push(s); });
+    return out;
+  }
+  /* A FAMILY TREE'S SOURCES ARE THE CARD'S SOURCES (2026-12-12, on request: "for all family trees on all cards, put the sources in the
+     actual sources section of the card rather than right below the family tree"). The family's own citations (families.js `sources`)
+     are appended after the card's own and the borders', at render time and never stored, so no stored marker moves; one the card already
+     cites is not listed twice, and the Family label carries the markers. families.js is lazy: a back drawn before it lands has the
+     card's list alone, and famMount redraws the Sources section in place once the family is known (`famCiteSources`). */
+  function cardFamilySources(c) {
+    const r = cardFamilyRef(c);
+    const F = r && !isCommunityCard(c.id) && window.FAMILIES && window.FAMILIES[r.fam];
+    return F && F.people[r.id] ? normSources(F.sources) : [];
+  }
   function cardBorderMarks(c) {
     const n = cardSources(c).length;
     return cardBorderSources(c).map((_, i) => '<sup class="fn" data-fn="' + (n + i + 1) + '"></sup>').join("");
@@ -49215,6 +49229,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const g = famGraph(fid);
     if (!g || !g.P[home]) { sec.remove(); return; }
     sec.classList.add("fx-ready");
+    try { famCiteSources(sec, cardId); } catch (err) {}
     const box = sec.querySelector(".fx");
     box.removeAttribute("aria-busy");
     const P = g.P;
@@ -49286,8 +49301,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             '<div class="fx-side fx-r">' + (wed.length ? '<span class="fx-k">Married</span>' + wed.map(([b, u]) => btn(b, "fx-small", u.note || "", { label: "= " + nm(b) })).join("") : "") + "</div></div>" +
           (kidsHTML ? '<div class="fx-row fx-down">' + kidsHTML + "</div>" : '<div class="fx-row fx-down"><span class="fx-empty">no children recorded</span></div>') +
         "</div></div>" +
-        notes + (p.full ? "" : '<p class="fx-partial">Only the relations recorded in this family so far are shown for ' + esc(p.n) + ".</p>") +
-        '<details class="fx-src"><summary>Sources for this family (' + (g.F.sources || []).length + ")</summary><ol>" + (g.F.sources || []).map((s) => "<li>" + famSourceHTML(s) + "</li>").join("") + "</ol></details>";
+        notes + (p.full ? "" : '<p class="fx-partial">Only the relations recorded in this family so far are shown for ' + esc(p.n) + ".</p>");   // the family's sources are in the card's own Sources section (famCiteSources)
       setupTooltips(box);
       box.querySelectorAll("[data-kin]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); openCardPeek(b.dataset.kin); }));
       lines = famLines(box);
@@ -49317,9 +49331,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (window.ResizeObserver) { const ro = new ResizeObserver(() => { if (!sec.isConnected) { ro.disconnect(); return; } if (lines) lines(); }); ro.observe(box); }
   }
   // a family source is a card-source string: the same markup the card's own list carries, its URL made a link
-  function famSourceHTML(s) {
-    const str = String(s || "");
-    return str.replace(/(https?:\/\/[^\s<]+?)([.,;)]?)(?=\s|$)/g, (m, u, tail) => '<a href="' + u.replace(/"/g, "%22") + '" target="_blank" rel="noopener">' + u + "</a>" + tail);
+  /* the family's sources into the card's own Sources section, and their markers on the Family label (cardFamilySources) */
+  function famCiteSources(sec, cardId) {
+    const c = cardById(cardId), fam = c ? cardFamilySources(c) : [];
+    if (!fam.length) return;
+    let root = sec.parentElement;
+    for (let i = 0; root && i < 6 && !root.querySelector(".src-note"); i++) root = root.parentElement;
+    const note = root && root.querySelector(".src-note");
+    if (!note || note.classList.contains("src-compact")) return;
+    const list = cardSourcesShown(c);
+    if (note.querySelectorAll(".src-item").length < list.length) {
+      const t = document.createElement("div"); t.innerHTML = sourcesHTML(list);
+      if (t.firstElementChild) note.replaceWith(t.firstElementChild);
+    }
+    const label = sec.querySelector(":scope > .label");
+    if (label && !label.querySelector("sup.fn")) label.insertAdjacentHTML("beforeend", fam.map((s) => '<sup class="fn" data-fn="' + (list.indexOf(s) + 1) + '"></sup>').join(""));
+    wireFootnotes(root);
   }
   /* the lines: measured after layout, an SVG under the names (redrawn on resize) */
   function famLines(box) {
