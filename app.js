@@ -47897,7 +47897,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* "DISCOVERED!" STANDS AFTER THE HEADING (2026-11-19, on request: the chip at the window's top left covered the Collection / All switch), inline, not over the map. */
     return '<div class="card-loc"><div class="loc-head"><span class="label">' + (w ? "Who fought" : m ? esc(m.label || "Members") : "Location") + "</span>" + mcNewHTML() + "</div>" +
       cardBorderKey(c, cardWarKeyHTML(w) + cardMembersKeyHTML(m)) + (!w && !m && l && l.modern ? '<div class="war-key members-key"><span class="wk-side wk-note wk-borders"><span class="wk-role">Present-day borders</span></span></div>' : "") +
-      (!w && !m && l && l.note ? '<div class="war-key members-key loc-key"><span class="wk-side wk-note"><span class="wk-role">' + sanitizeHTML(l.note) + "</span></span></div>" : "") +
+      (!w && !m && l && l.note ? '<div class="war-key members-key loc-key"><span class="wk-side wk-sel">' + (l.area ? cardWarSwatch(TINT_SEL) : "") + '<span class="wk-role">' + sanitizeHTML(l.note) + "</span></span></div>" : "") +   // a shaded locator's line opens on the gold swatch the other legends use (2026-12-12, on request)
       cardLocatorWindowHTML(c, l, w, m, "map-loc" + (w ? " map-war" : m ? " map-members" : ""), said, true) +
       "</div>";
   }

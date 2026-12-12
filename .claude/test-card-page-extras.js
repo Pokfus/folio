@@ -57,6 +57,7 @@ const srv = http.createServer((rq, rs) => {
       quoteBtn: q ? !!q.querySelector(".cq-go") : true,
       note: (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "",
       frame: !!document.querySelector("#cpgBack .card-loc [data-map-frame]"),
+      swatch: !!document.querySelector("#cpgBack .card-loc .loc-key .wk-sw"),
       shang: [...document.querySelectorAll("#cpgBack .abstract .ttip")].map((s) => s.textContent + "=" + s.dataset.k).filter((x) => /Shang|China/.test(x)),
       links: [...document.querySelectorAll("#cpgBack .abstract .ttip")].map((s) => s.textContent + "=" + s.dataset.k),
     };
@@ -65,8 +66,9 @@ const srv = http.createServer((rq, rs) => {
   check("…above the Background head", d.elabBeforeBg);
   check("an off-shelf quotation renders its passage", /thick fog/.test(d.quote), d.quote.slice(0, 60));
   check("…attributed to its author, with a footnote and no Library button", d.quoteWho === "Rasmus Nyerup" && d.quoteFn && !d.quoteBtn, JSON.stringify(d));
-  check("the locator's legend line stands above the window", /where writing was first invented/.test(d.note), d.note.slice(0, 60));
+  check("the locator's legend line stands above the window", /Where writing was first invented/.test(d.note), d.note.slice(0, 60));
   check("the locator's frame reaches the window", d.frame);
+  check("…and the legend line opens on the gold swatch, as the other legends do", d.swatch);
   check("wh-001's Shang China links the Shang dynasty and not the present-day country", d.shang.join() === "Shang=Shang_dynasty", JSON.stringify(d.shang));
   check("wh-001 links Zapotec glyphs and its hand-linked English", d.links.includes("Zapotec glyphs=Zapotec_script") && d.links.includes("English=English_language"), JSON.stringify(d.links));
   /* a locator's `also` place with role "site" is drawn in the card's gold (cardLocator, atlas-windows.js alsoAt), and the main name may be empty so every region is the same italic label */
