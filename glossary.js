@@ -15518,7 +15518,12 @@ window.GLOSSARY = {
 "Tell_Sabi_Abyad": "",
 "Yuchanyan_Cave": "",
 "Boncuklu_Höyük": "",
-"Pavlov_(Břeclav_District)": ""
+"Pavlov_(Břeclav_District)": "",
+"Durrington_Walls": "",
+"Preseli_Hills": "",
+"Sarsen": "",
+"Salisbury_Plain": "",
+"Altar_Stone_(Stonehenge)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33365,7 +33370,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kfar_HaHoresh": ["Kfar Hahoresh"],
 "Tell_Sabi_Abyad": ["Sabi Abyad"],
 "Yuchanyan_Cave": ["Yuchanyan"],
-"Boncuklu_Höyük": ["Boncuklu"]
+"Boncuklu_Höyük": ["Boncuklu"],
+"Preseli_Hills": ["Mynydd Preseli","Preseli"],
+"Sarsen": ["sarsens","sarsen stone","sarsen stones"],
+"Altar_Stone_(Stonehenge)": ["Altar Stone"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49230,7 +49238,12 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tell_Sabi_Abyad": ["place","archaeology","prehistory","neolithic","site"],
 "Yuchanyan_Cave": ["place","archaeology","prehistory","china","site"],
 "Boncuklu_Höyük": ["place","archaeology","prehistory","neolithic","site"],
-"Pavlov_(Břeclav_District)": ["place","archaeology","prehistory","palaeolithic","site"]
+"Pavlov_(Břeclav_District)": ["place","archaeology","prehistory","palaeolithic","site"],
+"Durrington_Walls": ["place","archaeology","prehistory","neolithic","site"],
+"Preseli_Hills": ["place","geography","prehistory","wales","archaeology"],
+"Sarsen": ["geology","stone","prehistory","archaeology","britain"],
+"Salisbury_Plain": ["place","geography","britain","england","prehistory"],
+"Altar_Stone_(Stonehenge)": ["archaeology","prehistory","stone","britain","monument"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

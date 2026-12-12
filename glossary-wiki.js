@@ -376,6 +376,7 @@ window.GLOSSARY_WIKI = {
 "Pott_disease": "Pott's disease",
 "Praisos": "Praesus",
 "Premiss": "Premise",
+"Preseli_Hills": "Preseli Mountains",
 "Presocratic_philosophy": "Pre-Socratic philosophy",
 "Preußenschlag": "1932 Prussian coup d'état",
 "Propylaea": "Propylon",
