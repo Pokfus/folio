@@ -48806,14 +48806,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!t && !ex.intro) return "";
     const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const prose = (s) => '<p class="ex-text">' + String(s).replace(/<(?!\/?(?:b|i|sup)\b)[^>]*>/g, "") + "</p>";
-    let h = '<div class="card-example"><span class="label">Example</span>';
+    /* …AND A LABEL OF ITS OWN AND FOOTNOTES IN ITS CELLS (2026-12-12, on request, wh-003: a table pairing Europe's divisions of the
+       Stone Age with Africa's). `label` replaces "Example" (plain text, 40 characters at most); a cell may carry b / i / br and the
+       card's empty footnote markers, restored after escaping, so nothing else in a cell is ever markup. */
+    const label = typeof ex.label === "string" && ex.label.trim() ? ex.label.trim().slice(0, 40) : "Example";
+    const cell = (x) => esc(x).replace(/&lt;(\/?)(b|i)&gt;/g, "<$1$2>").replace(/&lt;br ?\/?&gt;/g, "<br>")
+      .replace(/&lt;sup class="fn" data-fn="(\d+)"&gt;&lt;\/sup&gt;/g, '<sup class="fn" data-fn="$1"></sup>');
+    let h = '<div class="card-example"><span class="label">' + esc(label) + "</span>";
     if (ex.intro) h += prose(ex.intro);
     if (t) {
       h += '<div class="ex-scroll"><table class="ex-table">';
-      if (Array.isArray(t.head) && t.head.length) h += "<thead><tr>" + t.head.map((x) => '<th scope="col">' + esc(x) + "</th>").join("") + "</tr></thead>";
+      if (Array.isArray(t.head) && t.head.length) h += "<thead><tr>" + t.head.map((x) => '<th scope="col">' + cell(x) + "</th>").join("") + "</tr></thead>";
       /* a truth value's cell is coloured (2026-11-26, on request, phi-049: "T cells should have a green filling, F cells red") */
       const tv = (x) => { const v = String(x == null ? "" : x).trim(); return v === "T" ? ' class="ex-t"' : v === "F" ? ' class="ex-f"' : ""; };
-      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map((x) => "<td" + tv(x) + ">" + esc(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
+      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map((x) => "<td" + tv(x) + ">" + cell(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
     }
     if (ex.note) h += prose(ex.note);
     return h + "</div>";

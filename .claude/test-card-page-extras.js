@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* test-card-page-extras.js — four things added on 2026-12-12 while going through wh-001 (Prehistory) as a first-time reader:
+/* test-card-page-extras.js — things added on 2026-12-12 while going through wh-001 (Prehistory) and wh-003 (Stone Age) as a first-time reader:
      1. AN ANCIENT CARD'S "EGYPT" OPENS ANCIENT EGYPT (`GLOSS_REDIRECT_ANCIENT`, `cardIsAncient` in app.js): Mitanni (wh-200, c. 1550–1350 BCE)
         links Ancient_Egypt; Nabta Playa (wh-154, from 8600 BCE, before the redirect's period) and the Scramble for Africa (wh-827, 1880–1914) links the present-day country.
      2. THINK IT THROUGH ON THE CARD PAGE (`mountCardBack`'s `opts.elab`): #card/wh-001 shows its three questions, folded.
@@ -77,6 +77,26 @@ const srv = http.createServer((rq, rs) => {
     return { names: names.map((n) => n.text), poster: names.filter((n) => /MESOPOTAMIA/.test(n.text)).length, lk: !!lk };
   });
   check("the window names Lomekwi and the regions, none in capitals (no poster name)", px.lk && px.names.includes("Mesopotamia") && px.names.includes("Egypt") && !px.poster, JSON.stringify(px));
+  /* 5. AN EXAMPLE TABLE WITH ITS OWN LABEL AND FOOTNOTES IN ITS CELLS (cardExampleHTML `label`, wh-003), and a date-line row pinned to one source (dateCites) */
+  await open("wh-003");
+  const t = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "",
+      rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      bold: ex ? ex.querySelectorAll("td b").length : 0,
+      fns: ex ? [...ex.querySelectorAll("td sup.fn")].map((x) => x.textContent.trim()) : [],
+      escaped: ex ? /&lt;|<b>|<sup/.test(ex.textContent) : true,
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      bronze: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).find((x) => /3300/.test(x)) || "",
+    };
+  });
+  check("wh-003's table is labelled by its own label, not 'Example'", t.label === "Two ways to divide it", t.label);
+  check("…five rows, the division names bold", t.rows === 5 && t.bold === 8, JSON.stringify(t));
+  check("…and its cells' footnote markers are numbered with the card's sources", t.fns.length === 8 && t.fns.every((x) => /^\d+$/.test(x)) && t.fns.includes("17"), JSON.stringify(t.fns));
+  check("…with no markup shown as text", !t.escaped);
+  check("wh-003 quotes Darwin from the Library", /grinding chipped flints/.test(t.quote), t.quote.slice(0, 60));
+  check("wh-003's Bronze Age row cites source 14 only (dateCites)", /3300 BCE\s*14$/.test(t.bronze.trim()), t.bronze);
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

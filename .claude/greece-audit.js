@@ -232,7 +232,10 @@ function audit(c) {
   const famMarks = c.family && Array.isArray(c.family.cite) ? c.family.cite.filter(Number.isInteger) : [];
   /* …and a locator's legend line and an off-shelf quotation cite by marker or number too (2026-12-12, wh-001's Cliopatria source and Nyerup's passage) */
   const locMarks = c.locator && typeof c.locator.note === "string" ? markers(c.locator.note) : [];
-  const allMarks = markers(c.abstract).concat(whyMarks, famMarks, locMarks);
+  // an Example table's intro, note and cells carry markers too (cardExampleHTML, 2026-12-12)
+  const ex = c.example && typeof c.example === "object" ? c.example : null;
+  const exMarks = ex ? markers([ex.intro, ex.note].concat(ex.table && Array.isArray(ex.table.rows) ? [].concat(ex.table.head || [], ...ex.table.rows) : []).filter((x) => typeof x === "string").join(" ")) : [];
+  const allMarks = markers(c.abstract).concat(whyMarks, famMarks, locMarks, exMarks);
   src.forEach((_, i) => { if (allMarks.indexOf(i + 1) < 0) finding(out, "S.unreferenced", "source " + (i + 1) + " is pointed at by no marker"); });
   const subj = String(c.answerText || "").toLowerCase();
   const modern = {}, ancient = {};

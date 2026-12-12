@@ -9829,6 +9829,9 @@ equal. `cardExampleHTML` draws it as `.card-example` directly under the Backgrou
 cells are DATA and are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card
 file. `serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
 lists or the `.card-example` rules: `node .claude/test-card-example.js`.
+**2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 40 characters), and a head or body cell may carry `<b>`, `<i>`, `<br>`
+and the card's empty footnote markers — restored after escaping, so nothing else in a cell is markup; the refinement audits count those markers
+(`greece-audit.js` `exMarks`). wh-003's "Two ways to divide it" pairs Europe's divisions of the Stone Age with Africa's; `test-card-page-extras.js` §5.
 
 ### Date line citations (2026-12-03)
 
@@ -9873,4 +9876,7 @@ Three site-wide pieces came out of it; `.claude/test-card-page-extras.js` guards
 - **A card quotes only a book on the Library's shelf** (2026-12-12, on request): an off-shelf quotation (Nyerup's "thick fog" of 1806) was tried
   on wh-001 and withdrawn the same day; the card quotes Lucretius, Book 5 (letters came late, so "our age" sees back only "where reason shows us a footprint").
 - **A locator's `note` and `frame`** — docs/map-cards.md, last section.
+- **wh-003 (Stone Age), the next card**: the background put in time order, the Greek of Palaeolithic and Neolithic, Africa's Middle Stone Age told apart from
+  the Mesolithic; the Example table (above, `label`); Darwin's *Descent of Man* quoted; the number section's "Ended first c. 3300 BCE" (uncited) became
+  "Bronze Age c. 3300 BCE", pinned to Aşınmaz et al. by `dateCites`; a Cintegabelle handaxe as the picture.
 - The refinement audits' Think-it-through rules follow docs/card-authoring.md: answers 12–120 words, no "Why" opener required (`W.not-why` retired).
