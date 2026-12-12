@@ -179,6 +179,18 @@ const srv = http.createServer((rq, rs) => {
   const cw = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-groups]"); return h ? { g: h.getAttribute("data-map-groups"), span: h.getAttribute("data-map-span"), year: h.getAttribute("data-map-year") } : null; });
   check("rm-181's map is Carthage's borders with a timeline from 650 to 146 BCE, opening in 218", cw && cw.g === "pol:carthage" && cw.span === "-650,-146" && cw.year === "-218", JSON.stringify(cw));
 
+  await open("rm-210");
+  const Hn = await facts();
+  check("rm-210 has Hannibal's war in Italy, the Alps first and Zama last", Hn.label === "Hannibal's war in Italy" && Hn.rows.length === 6 && /^Crossing the Alps/.test(Hn.rows[0][0]) && /^Zama/.test(Hn.rows[5][0]), JSON.stringify(Hn.rows.map((r) => r[0])));
+  check("…its cells link no emperor Tiberius or the scholar Varro", !Hn.cellLinks.some((x) => /=(Tiberius|Marcus_Terentius_Varro)$/.test(x)), JSON.stringify(Hn.cellLinks));
+  check("rm-210's Spain and Syria open Hispania and the Seleucid Empire, and Armenia opens nothing", Hn.links.includes("Spain=Hispania") && Hn.links.includes("Syria=Seleucid_Empire") && !Hn.links.some((x) => /=(Armenia|Spain|Syria|Peninsula)$/.test(x)), JSON.stringify(Hn.links));
+  check("rm-210's picture is the 960px thumbnail", /\/960px-/.test(Hn.img), Hn.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card"); return { routes: h ? h.getAttribute("data-map-routes").split(";").length : 0, arrows: h ? h.getAttribute("data-map-arrows") : null, names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
+  check("rm-210's map draws the march as one route with an arrow", hm.routes === 1 && hm.arrows != null, JSON.stringify(hm));
+  check("…and names Carthage, Libyssa, Trebia, Lake Trasimene and Cannae", ["Carthage", "Libyssa", "Trebia", "Lake Trasimene", "Cannae"].every((x) => hm.names.includes(x)), JSON.stringify(hm.names));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
