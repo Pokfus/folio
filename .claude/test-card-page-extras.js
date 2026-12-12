@@ -233,6 +233,23 @@ const srv = http.createServer((rq, rs) => {
   check("wh-084 quotes Jefferson asking why he inserts the mammoth", /why I insert the mammoth/.test(wm.quote), wm.quote.slice(0, 60));
   check("wh-084's map shades the fossil range in two rings split at the date line", wm.area === 2, String(wm.area));
   check("wh-084 links Mammoth_steppe, Wrangel_Island, Mezhyrich, Asian_elephant and African_bush_elephant, not Asia or Savanna", ["Mammoth_steppe", "Wrangel_Island", "Mezhyrich", "Asian_elephant", "African_bush_elephant"].every((k) => wm.all.includes(k)) && !["Asia", "Savanna"].some((k) => wm.all.includes(k)), JSON.stringify(wm.all));
+  /* 15. wh-117 (2026-12-12): where domestication began, Darwin on unconscious selection, the centres on the map, the new terms, not the countries */
+  await open("wh-117");
+  const dm = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const host = document.querySelector("#cpgBack .card-loc .map-card");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!host,
+    };
+  });
+  check("wh-117's table: where domestication began, eleven rows, every footnote one of its 16 sources", dm.label === "Where domestication began" && dm.rows === 11 && dm.fns.length >= 11 && dm.fns.every((x) => x >= 1 && x <= 16), JSON.stringify(dm).slice(0, 200));
+  check("wh-117 quotes Darwin on unconscious selection", /which may be called Unconscious/.test(dm.quote), dm.quote.slice(0, 60));
+  check("wh-117 has a map window", dm.map);
+  check("wh-117 links Last_Glacial_Period, Selective_breeding, Capture_myopathy and Legume, not Netherlands, Germany, Ice_Age or the Ottoman millet", ["Last_Glacial_Period", "Selective_breeding", "Capture_myopathy", "Legume"].every((k) => dm.all.includes(k)) && !["Netherlands", "Germany", "Ice_Age", "Millet_(Ottoman_Empire)"].some((k) => dm.all.includes(k)), JSON.stringify(dm.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

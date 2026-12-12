@@ -15507,7 +15507,10 @@ window.GLOSSARY = {
 "Wrangel_Island": "",
 "Mezhyrich": "",
 "Asian_elephant": "",
-"African_bush_elephant": ""
+"African_bush_elephant": "",
+"Capture_myopathy": "",
+"Selective_breeding": "",
+"Legume": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33346,7 +33349,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Wrangel_Island": ["Wrangel"],
 "Mezhyrich": ["Mezhyrich site","Mezhirich"],
 "Asian_elephant": ["Asian elephants","Elephas maximus"],
-"African_bush_elephant": ["African savanna elephant","African savanna elephants","African bush elephants","Loxodonta africana"]
+"African_bush_elephant": ["African savanna elephant","African savanna elephants","African bush elephants","Loxodonta africana"],
+"Selective_breeding": ["artificial selection","unconscious selection","methodical selection"],
+"Legume": ["legumes","leguminous"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49200,7 +49205,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Wrangel_Island": ["place","island","geography","prehistory"],
 "Mezhyrich": ["place","archaeology","prehistory","site"],
 "Asian_elephant": ["animal","mammal","nature"],
-"African_bush_elephant": ["animal","mammal","nature"]
+"African_bush_elephant": ["animal","mammal","nature"],
+"Capture_myopathy": ["condition","animal","biology","domestication"],
+"Selective_breeding": ["concept","agriculture","evolution","science"],
+"Legume": ["plant","agriculture","food","nature"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
