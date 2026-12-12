@@ -56,7 +56,7 @@ before changing the thing it names.
 | `reliquary.md` | Artefact chests, collectible themes, the showcase, the collector's badges. |
 | `card-difficulty.md` | The 1–5 rating, the community rating, and `undatable`. |
 | `map-cards.md` | The geography format — a shape on a globe as the question. |
-| `family-trees.md` | `card.family` — the family tree section on god, hero and ruler cards (`cardFamilyHTML`). |
+| `family-trees.md` | `families.js` (one shared graph per family) and the card's `family` pointer — the Family explorer on god, hero and ruler cards (`cardFamilyHTML`, `famMount`). |
 | `war-cards.md` | `card.war` — the two sides of a war shaded on a card's globe and on the reader's own atlas. |
 | `library-books.md` | Per-book findings for all 91 — how each edition is set, what pairs, the licence ground. |
 | `library-importer.md` | `.claude/fetch-book.js` (and `.claude/ocr-vote.js`) — the 26 layouts, the extraction faults, the per-book options. |

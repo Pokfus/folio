@@ -1,0 +1,97 @@
+#!/usr/bin/env node
+/* THE FAMILY EXPLORER (2026-12-12, on request: "Implement 5. Explorer for all. Ensure family trees for card subjects in the same
+   family are linked so that behind the scenes they refer to the same family tree"). app.js cardFamilyHTML / mountCardFamily / famMount
+   over the lazy bundle `families` (families.js, one graph per family; a card's light `family` points into it):
+   · rm-904 (Jupiter) draws the explorer: its parents Saturn and Ops, its children grouped by the other parent ("= Juno" — married —,
+     "with Maia"), Mars showing a count of its children, and lines (the SVG) between them;
+   · a click on Mars moves the focus: its parents are Jupiter and Juno joined by the double (married) line, its children Romulus and
+     Remus, and the line above names it Jupiter's child; Back returns to Jupiter;
+   · rm-908 (Mars) points into the SAME graph: it opens on Mars with the same parents and children, offers Jupiter's card as a peek,
+     and says that only the recorded relations are shown (Mars's own tree is not researched);
+   · rm-430 (Claudius) and rm-384 (Cleopatra) are one family: from Claudius, Antonia Minor → Mark Antony reaches Cleopatra's twins;
+   · a card with no pointer (rm-001) has no section; on a phone the section is never wider than the card (it scrolls inside);
+   · no page error.
+       NODE_PATH=… node .claude/test-family-explorer.js
+   Re-run after touching cardFamilyHTML, mountCardFamily, famMount, famGraph, famRelation, famLines, families.js or the `.card-family`
+   / `.fx-` rules in styles.css. Not part of the site. */
+const { chromium } = require("playwright");
+const base = require("url").pathToFileURL(require("path").join(__dirname, "..", "index.html")).href;
+let pass = 0, fail = 0;
+const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? "  " + x : "")); } else { fail++; console.log("FAIL  " + n + "  " + (x || "")); } };
+(async () => {
+  const browser = await chromium.launch({ executablePath: process.env.FOLIO_CHROMIUM });
+  const errs = [];
+  const open = async (page, id) => {
+    await page.goto(base + "#card/" + id, { waitUntil: "load" });
+    await page.reload({ waitUntil: "load" });
+    await page.waitForFunction(() => document.querySelector(".abstract"), null, { timeout: 15000 }).catch(() => {});
+    await page.waitForFunction(() => !document.querySelector(".card-family:not(.fx-ready)"), null, { timeout: 15000 }).catch(() => {});
+    await page.waitForTimeout(400);
+  };
+  const read = (page) => page.evaluate(() => {
+    const sec = document.querySelector(".card-family");
+    if (!sec) return { has: false };
+    const names = (sel) => [...sec.querySelectorAll(sel)].map((b) => b.querySelector(".fx-nm").textContent);
+    return { has: true, ready: sec.classList.contains("fx-ready"),
+      focus: (sec.querySelector(".fx-focus .fx-nm") || {}).textContent,
+      parents: names(".fx-par .fx-n"), chips: names(".fx-g > .fx-chip"), kids: names(".fx-kids > .fx-n"), sibs: names(".fx-l .fx-n"),
+      more: [...sec.querySelectorAll(".fx-kids > .fx-n")].map((b) => b.querySelector(".fx-nm").textContent + ":" + ((b.querySelector(".fx-more") || {}).textContent || "")),
+      info: (sec.querySelector(".fx-info") || {}).textContent || "", paths: sec.querySelectorAll(".fx-lines path").length,
+      dbl: sec.querySelectorAll(".fx-lines path.fx-dbl").length, wed: !!sec.querySelector(".fx-par .fx-link.fx-wed"),
+      card: (sec.querySelector(".fx-card") || {}).dataset ? (sec.querySelector(".fx-card") || { dataset: {} }).dataset.kin : null,
+      partial: !!sec.querySelector(".fx-partial"), srcs: sec.querySelectorAll(".fx-src li").length,
+      sw: sec.scrollWidth, cw: sec.clientWidth };
+  });
+  const go = async (page, name) => { await page.locator(".card-family .fx-n", { hasText: name }).first().click(); await page.waitForTimeout(450); };
+  const page = await browser.newPage({ viewport: { width: 1100, height: 900 } });
+  page.on("pageerror", (e) => errs.push(String(e)));
+  await open(page, "rm-904");
+  let r = await read(page);
+  check("Jupiter (rm-904) has the Family explorer", r.has && r.ready && r.focus === "Jupiter", r.focus);
+  check("its parents are Saturn and Ops", JSON.stringify(r.parents) === '["Saturn","Ops"]', JSON.stringify(r.parents));
+  check("its children are grouped by the other parent", r.chips.includes("= Juno") && r.chips.includes("with Maia") && r.chips.includes("other parent not named"), JSON.stringify(r.chips));
+  check("Mars shows how many children it has", r.more.includes("Mars:3 children"), JSON.stringify(r.more.filter((x) => /Mars/.test(x))));
+  check("its siblings stand beside it", r.sibs.includes("Juno") && r.sibs.includes("Vesta"), JSON.stringify(r.sibs));
+  check("lines are drawn between relatives", r.paths >= 15, r.paths + " paths");
+  check("the family's sources are listed", r.srcs === 8, r.srcs + "");
+  check("Jupiter's own tree is researched (no partial notice)", !r.partial);
+  await go(page, "Mars");
+  r = await read(page);
+  check("a click on Mars moves the focus", r.focus === "Mars", r.focus);
+  check("Mars's parents are Jupiter and Juno, married (double line)", JSON.stringify(r.parents) === '["Jupiter","Juno"]' && r.wed && r.dbl === 2, JSON.stringify(r.parents) + " dbl=" + r.dbl);
+  check("Mars's children include Romulus and Remus", r.kids.includes("Romulus") && r.kids.includes("Remus"), JSON.stringify(r.kids));
+  check("the line above names Mars Jupiter's child", /Jupiter's child/.test(r.info), r.info);
+  check("Mars has a card of its own to open", r.card === "rm-908", r.card);
+  await page.locator(".card-family .fx-reset").click(); await page.waitForTimeout(450);
+  r = await read(page);
+  check("Back returns to Jupiter", r.focus === "Jupiter", r.focus);
+  // the SAME graph from Mars's own card
+  await open(page, "rm-908");
+  r = await read(page);
+  check("Mars's card (rm-908) opens the same family on Mars", r.focus === "Mars" && JSON.stringify(r.parents) === '["Jupiter","Juno"]' && r.kids.includes("Romulus"), r.focus + " " + JSON.stringify(r.parents));
+  check("…with Jupiter there to click", await page.evaluate(() => { const b = [...document.querySelectorAll(".card-family .fx-n")].find((x) => /Jupiter/.test(x.textContent)); return !!b; }));
+  check("…and says only the recorded relations are shown", r.partial);
+  const shared = await page.evaluate(() => { const a = window.cardById("rm-904"), b = window.cardById("rm-908"); return a && b ? [a.family, b.family] : null; }).catch(() => null);
+  if (shared) check("both cards point into one graph", /^roman-gods:/.test(shared[0]) && /^roman-gods:/.test(shared[1]), JSON.stringify(shared));
+  // Claudius and Cleopatra are one family
+  await open(page, "rm-430");
+  await go(page, "Antonia Minor"); await go(page, "Mark Antony");
+  r = await read(page);
+  check("Claudius's family reaches Mark Antony's children by Cleopatra", r.chips.some((c) => /Cleopatra VII/.test(c)) && r.kids.includes("Alexander Helios"), JSON.stringify(r.chips));
+  check("…and names him Claudius's grandparent", /Claudius's grandparent/.test(r.info), r.info);
+  await open(page, "rm-001");
+  r = await read(page);
+  check("a card with no family pointer has no section", !r.has);
+  const phone = await browser.newPage({ viewport: { width: 375, height: 800 }, deviceScaleFactor: 1 });
+  phone.on("pageerror", (e) => errs.push(String(e)));
+  await open(phone, "rm-904");
+  r = await read(phone);
+  check("phone: the section is never wider than the card", r.has && r.sw <= r.cw + 1, r.sw + " / " + r.cw);
+  const fv = await phone.evaluate(() => { const f = document.querySelector(".card-family .fx-focus").getBoundingClientRect(), s = document.querySelector(".card-family .fx-scroll").getBoundingClientRect(); return f.left >= s.left - 1 && f.right <= s.right + 1; });
+  check("phone: the focus is in view when the tree is wider than the card", fv);
+  if (process.env.SHOT) { await phone.locator(".card-family").screenshot({ path: process.env.SHOT + "-phone.png" }); await page.goto("about:blank"); await open(page, "gr-897"); await page.locator(".card-family").screenshot({ path: process.env.SHOT + "-desk.png" }); }
+  check("no page errors", !errs.length, errs.join(" | "));
+  await browser.close();
+  console.log("\n" + pass + " passed, " + fail + " failed");
+  process.exit(fail ? 1 : 0);
+})();
