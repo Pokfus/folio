@@ -190,12 +190,12 @@ function audit(c) {
       // a day of the month is not a year: "8 July 1851"
       // nor is an age or a war's duration in brackets: "(age 63)", "(116 years, 4 months)"
       const vy = v.replace(/\((?:age [^)]*|[^)]*\b(?:years?|months?|days?)\b[^)]*)\)/g, "").replace(/\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/g, "");
-      // a bare year under 1000 must carry its era somewhere in the same value
+      // a bare year under 1000 must carry its era somewhere in the same value ("million years ago" spelt out counts, 2026-12-12)
       const small = [...vy.matchAll(/(?<![\d,.])(\d{3})(?![\d,.])/g)].map((m) => +m[1]);
-      if (small.length && !/\b(BCE|CE|BP|Mya|kya)\b/.test(vy)) finding(out, "D.era", "\"" + v + "\" has a year under 1000 with no era");
+      if (small.length && !/\b(BCE|CE|BP|Mya|kya)\b|\b(?:million|billion) years ago\b/.test(vy)) finding(out, "D.era", "\"" + v + "\" has a year under 1000 with no era");
       // a row that states no date at all is a fact on the date line, not a date
       // a continuation line (the place under a birth or death) is not a date and need not state one
-      if (!r.sub && !/\d{3,4}|\b(?:BCE|CE|BP|Mya|kya)\b|centur|millenni|Minoan|Helladic|Cycladic|Geometric|Olympiad|palatial/i.test(vy))
+      if (!r.sub && !/\d{3,4}|\b(?:BCE|CE|BP|Mya|kya)\b|\b(?:million|billion) years ago\b|centur|millenni|Minoan|Helladic|Cycladic|Geometric|Olympiad|palatial/i.test(vy))
         finding(out, "D.not-a-date", "\"" + v + "\" states no date");
       if (/\d\s*[–-]\s*c\.\s*\d/.test(v)) finding(out, "D.c-in-range", "\"" + v + "\" puts c. inside a range");
       if (/(^|\s)(c\.\s*)?\d[\d,]*\s*[–-]\s*$|[–-]\s*$/.test(v)) finding(out, "D.dangling", "\"" + v + "\" ends on a dash");
@@ -230,7 +230,12 @@ function audit(c) {
   const whyMarks = (Array.isArray(c.why) ? c.why : []).flatMap((w) => markers(w && w.a));
   /* a family tree cites its sources by number in `family.cite` (docs/family-trees.md), not by a marker */
   const famMarks = c.family && Array.isArray(c.family.cite) ? c.family.cite.filter(Number.isInteger) : [];
-  const allMarks = markers(c.abstract).concat(whyMarks, famMarks);
+  /* …and a locator's legend line and an off-shelf quotation cite by marker or number too (2026-12-12, wh-001's Cliopatria source and Nyerup's passage) */
+  const locMarks = c.locator && typeof c.locator.note === "string" ? markers(c.locator.note) : [];
+  // an Example table's intro, note and cells carry markers too (cardExampleHTML, 2026-12-12)
+  const ex = c.example && typeof c.example === "object" ? c.example : null;
+  const exMarks = ex ? markers([ex.intro, ex.note].concat(ex.table && Array.isArray(ex.table.rows) ? [].concat(ex.table.head || [], ...ex.table.rows) : []).filter((x) => typeof x === "string").join(" ")) : [];
+  const allMarks = markers(c.abstract).concat(whyMarks, famMarks, locMarks, exMarks);
   src.forEach((_, i) => { if (allMarks.indexOf(i + 1) < 0) finding(out, "S.unreferenced", "source " + (i + 1) + " is pointed at by no marker"); });
   const subj = String(c.answerText || "").toLowerCase();
   const modern = {}, ancient = {};
@@ -275,8 +280,9 @@ function audit(c) {
   why.forEach((w, i) => {
     if (!w || typeof w.a !== "string") return;
     const n = qWords(w.a);
-    if (n < 12 || n > 60) finding(out, "W.length", "answer " + (i + 1) + " is " + n + " words (12–60)");
-    if (!/^why\b/i.test(String(w.q || ""))) finding(out, "W.not-why", "question " + (i + 1) + " does not open \"Why\" (usually should)");
+    /* 12–120 words, and no "Why" opener (2026-12-12, on request): the owner's newcomer rewrite answers at about 100–120 words and its
+       questions need not open "Why" (docs/card-authoring.md "Why"); the old 12–60 cap and the W.not-why lead flagged every rewritten set. */
+    if (n < 12 || n > 120) finding(out, "W.length", "answer " + (i + 1) + " is " + n + " words (12–120)");
     const mk = markers(w.a);
     if (!mk.length) finding(out, "W.no-marker", "answer " + (i + 1) + " carries no citation marker");
     if (mk.some((x) => !(x > 0))) finding(out, "W.bare-marker", "answer " + (i + 1) + " has a marker with no number");

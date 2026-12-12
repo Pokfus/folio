@@ -661,7 +661,7 @@
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
   /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
   /* …and bio-034 (2026-12-10, on request): where the lysosome and the mitochondria "touch" is contact, not the sense of touch */
-  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-051": ["Water", "Ice"], "wh-075": ["Somatosensory_system", "Water", "American_bison", "Pig"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; wh-051: its "water" and "ice" are everyday words, not topics; wh-075: "touch" is a verb there, its bison are the steppe bison and its pigs Sulawesi warty pigs, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -4488,9 +4488,32 @@
     if (hostKey !== undefined) { const t = ((window.GLOSSARY_TAGS || {})[hostKey]) || []; return t.some((x) => r.tags.includes(x)); }
     return !!(rootId && r.roots.includes(rootId));
   }
+  /* AN ANCIENT CARD'S "EGYPT" IS ANCIENT EGYPT (2026-12-12, on request, wh-001: "I do want ancient context mentions sent to the ancient
+     entries"). GLOSS_REDIRECT_IN binds a redirect to a whole collection, which cannot serve World History, where Egypt is the pharaohs' on one
+     card and the Suez Crisis's on another. So a card whose subject BEGINS by 500 CE — its timeline's start where it has one, else its earliest
+     date-line year (`cardStartYear`, the Timeline's own sort key, admin override included) — sends these present-day countries to their
+     ancient entries. The START, not the latest year: the Rosetta Stone's line also says "Found 1799", and it is still an ancient object. A
+     card with no year keeps the country; a collection's own redirect wins over this one. Italy is left out on purpose: a Roman-era Italy is Roman_Italy, a
+     pre-Roman one Ancient_Italy, and a date alone cannot tell them apart. test-card-page-extras.js guards it. */
+  /* EACH REDIRECT HAS ITS OWN PERIOD, a card's start year from `from` to 500 CE: a site of 8600 BCE "in southern Egypt" (wh-154, Nabta Playa)
+     means the land, not the pharaohs' state, so Egypt opens Ancient_Egypt only from about 3400 BCE (a little before its dynasties, for the
+     Naqada and Abydos cards), Greece Ancient_Greece from 1500 BCE (the Mycenaeans), Rome Ancient_Rome from 1000 BCE (the first villages). */
+  const GLOSS_REDIRECT_ANCIENT = { Egypt: ["Ancient_Egypt", -3400], Greece: ["Ancient_Greece", -1500], Rome: ["Ancient_Rome", -1000] };
+  const GLOSS_ANCIENT_LAST_YEAR = 500;
+  function cardAncientYear(c) {   // the year a card's subject begins, or null: its timeline's start, else cardStartYear
+    if (!c) return null;
+    const tl = c.timeline && typeof c.timeline === "object" ? Number(c.timeline.from != null ? c.timeline.from : c.timeline.at) : NaN;
+    const y = isFinite(tl) ? tl : cardStartYear(c);
+    return y !== 0 && y <= GLOSS_ANCIENT_LAST_YEAR ? y : null;
+  }
   function glossRedirectsFor(cardId) {
     const root = cardId ? cardCollectionRoot(cardId) : null;
-    return (root && GLOSS_REDIRECT_IN[root.id]) || null;
+    const own = (root && GLOSS_REDIRECT_IN[root.id]) || null;
+    const y = cardId ? cardAncientYear(cardById(cardId)) : null;
+    if (y == null) return own;
+    const anc = {};
+    Object.keys(GLOSS_REDIRECT_ANCIENT).forEach((k) => { const r = GLOSS_REDIRECT_ANCIENT[k]; if (y >= r[1]) anc[k] = r[0]; });
+    return Object.keys(anc).length ? Object.assign(anc, own || {}) : own;
   }
   function glossScopedOff(cardId, text) {
     const root = cardId ? cardCollectionRoot(cardId) : null, rid = root && root.id;
@@ -35387,7 +35410,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       </div>`;
     const inner = root.querySelector("#cpgBack");
     inner.innerHTML = buildBack(c);
-    mountCardBack(inner, c, { expand: true });
+    mountCardBack(inner, c, { expand: true, elab: true });
     /* AND THE QUESTION'S OWN GLOBE, which `mountCardBack` cannot reach: a map card's map is the QUESTION
        and so is emitted by `cardFrontHTML`, outside `#cpgBack` — so this page drew a geography card as a
        dead grey box for as long as it has existed. It is REVEALED at once, unlike a study card's: the
@@ -35491,7 +35514,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const inner = root.querySelector("#smpBack");
         if (!inner || inner.innerHTML) return;
         inner.innerHTML = buildBack(c);
-        mountCardBack(inner, c, { expand: true });
+        mountCardBack(inner, c, { expand: true, elab: true });
         cardMapReveal(root);   // the map may now name what it was shading — the shape and its name together
         root.querySelector("#smpReveal").classList.add("show");
         const sb = root.querySelector("#smpShow");
@@ -44914,6 +44937,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       autoLinkGlossary(p, card && card.answer, off, scope, card && card.id);
     });
     linkOverviewGloss(container, card, off, scope);   // the Overview's cells, one pass each (2026-12-03)
+    /* …AND THE EXAMPLE TABLE'S CELLS, ITS INTRO AND ITS NOTE, one pass EACH (2026-12-12, on request: "ensure that terms appearing in the
+       tables can also gloss link … all the species of hominins", wh-004). Each cell is read on its own, so a term the Background has
+       already linked is linked again in its row; a truth table's T and F match no term. */
+    container.querySelectorAll(".card-example .ex-table th, .card-example .ex-table td, .card-example .ex-text").forEach((el) => {
+      try { autoLinkGlossary(el, card && card.answer, off, scope, card && card.id); } catch (err) {}
+    });
   }
 
   /* Turn each cloze blank in a question into a typed-answer field. Focuses the first one.
@@ -45121,7 +45150,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
      Markers are optional. Where a claim is specific enough to pin to a page, mark it; where the list is
      simply the works a description was written from, the list alone is honest and the fold still shows. */
-  const SRC_MAX = 24;        // per surface — a study card citing more than this has a bibliography, not footnotes
+  const SRC_MAX = 50;        // per surface (24 until 2026-12-12, raised on request: wh-004 needed 26) — more than this is a bibliography, not footnotes
   const SRC_MAX_LEN = 600;   // one citation
   /* The editorial bar: a curated card carries at least this many citations. It is a TARGET the Edit page
      reports against (cardSourceState / the list's source chip), never a validity rule — a card below it
@@ -47659,7 +47688,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        polylines, each an ordered list of [lon, lat] stopping places a source names (their coordinates the gazetteer's), drawn as dashed lines with
        no dot — schematic, the stops joined in order, never a traced road. A route that does not validate is dropped. */
     /* …and a WALL of several stretches (2026-12-10, on request, cnh-722: "draw lines for the stretches of wall, similar to the atlas window we did for Hadrian's Wall") carries them as `routes`, drawn solid like a spine */
-    const routes = (kind === "route" || kind === "wall") && Array.isArray(l.routes) ? l.routes.map((r) => locPts(r)).filter(Boolean) : null;
+    /* …and per route a STYLE (2026-12-12, on request, wh-042: "for routes that have only been crossed by water, make the arrows and their lines blue";
+       "add more arrows or smaller arrows"): `routeStyles[i]` is letters — w a sea crossing (blue), s a small arrowhead, n no arrowhead (a land leg a sea
+       leg continues) — kept with its route when an invalid route is dropped; `curve: true` draws every route as a smooth curve through its stops. */
+    const routeSty = Array.isArray(l.routeStyles) ? l.routeStyles : [];
+    const routeAll = (kind === "route" || kind === "wall") && Array.isArray(l.routes) ? l.routes.map((r, i) => ({ r: locPts(r), st: /^[wsn]{0,3}$/.test(String(routeSty[i] || "")) ? String(routeSty[i] || "") : "" })).filter((x) => x.r) : null;
+    const routes = routeAll ? routeAll.map((x) => x.r) : null;
     /* `within` names the CITY a place stands inside — "Rome" on the Forum, the hills and the Cloaca — and
        is what lets a map fold the collection's places in one city into one mark (see the sibling pass in
        startCardGlobe). `label` is where a REGION's name is written when its bbox centre is out at sea. */
@@ -47676,14 +47710,28 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* `role` (2026-11-18, on request: "all cards about specific individuals should have at least two locations highlighted: their birth location and death location … the state they
          ruled … including its capital with a square icon"): "birth" | "death" | "capital" draws the place in the card's own gold — a capital as the square; an entry with no role keeps the
          red sibling dot it always had. `label: true` (eg-004's Two Lands) is a region's NAME alone, italic, with no mark. */
-      const role = /^(birth|death|capital)$/.test(String(a && a.role || "")) ? a.role : "";
+      /* …and "site" (2026-12-12, on request, wh-001: "ensure the Lomekwi dot is golden highlighted rather than just red"): a place of the card's own
+         subject that is neither a person's nor a ruler's — a find site — drawn as the gold dot a birth place is. */
+      const role = /^(birth|death|capital|site)$/.test(String(a && a.role || "")) ? a.role : "";
       return p && isFinite(p[0]) && isFinite(p[1]) && Math.abs(p[0]) <= 180 && Math.abs(p[1]) <= 90 && String(a.name || "").trim() ? { name: String(a.name).trim(), at: p, role: role, label: a.label === true } : null;
     }).filter(Boolean) : [];
     /* `ask` (Oct 2026, on request: the rivers-and-mountains decks "should work the same way as the state or country cards"): the window IS the card's question —
        drawn on the FRONT, unnamed until the answer is shown, and not again on the back (see cardLocatorFront). */
     /* `alone` (2026-11-18, on request: "the atlas tag 'Italian peninsula' should not be displayed in the atlas windows of other cards"): this card's
        place is drawn on its OWN window only — never as a sibling on another card's (locatorSiblings). `hide` is the viewing card's choice; this is the place's. */
-    return { name: String(l.name || "").trim(), at: [lon, lat], zoom: Number(l.zoom) || 0, kind: kind, area: area, spine: spine, routes: routes && routes.length ? routes : null, within: within, label: lab, hide: hide, also: also, ask: l.ask === true, alone: l.alone === true, land: l.land === true && !!area, modern: l.modern === true, role: /^(birth|death|capital)$/.test(String(l.role || "")) ? l.role : "" };   // `land` (2026-11-26): see LAND REGIONS in atlas-windows.js; `role` "capital": the card's own dot IS the ruler's capital, drawn as the square (2026-11-18)
+    /* `frame` (2026-12-12, on request, wh-001: four regions on three continents): [w, s, e, n], the box the window opens on, just fitting —
+       for a locator whose shapes are wider than half the globe and would otherwise open on the middle of their box (the Atlantic). The
+       members windows' own `members.frame`, written to the same `data-map-frame`; a card zoom still wins. */
+    const fr = Array.isArray(l.frame) && l.frame.length === 4 && l.frame.every((v) => isFinite(Number(v))) ? l.frame.map(Number) : null;
+    /* `note` (2026-12-12, on request, wh-001): one line of legend above the window saying what its shading is and where it comes from — a
+       sentence, `<i>` and an EMPTY footnote marker into the card's own sources allowed (sanitizeHTML; wireFootnotes numbers it). */
+    const note = typeof l.note === "string" && l.note.trim() ? l.note.trim() : "";
+    /* A ROUTE's `arrows` and `tags` (2026-12-12, on request, wh-042: "a map which displays the routes with arrows … attach small boxes saying the
+       approximate years in which they reached those locations"): `arrows: true` ends each route in an arrowhead (its last point is where it
+       arrives); `tags: [{ at: [lon, lat], text, dx, dy }]` are small date boxes the window draws on top of everything — plain text of at most
+       40 characters, no markup — centred `dx`, `dy` CSS pixels from their point (default 0), with a short leader line back to it. */
+    const tags = routes && Array.isArray(l.tags) ? l.tags.map((g) => g && Array.isArray(g.at) && g.at.length === 2 && Math.abs(Number(g.at[0])) <= 180 && Math.abs(Number(g.at[1])) <= 90 && typeof g.text === "string" && g.text.trim() ? { at: [Number(g.at[0]), Number(g.at[1])], text: g.text.trim().slice(0, 40), dx: Math.max(-160, Math.min(160, Number(g.dx) || 0)), dy: Math.max(-120, Math.min(120, Number(g.dy) || 0)) } : null).filter(Boolean) : [];
+    return { arrows: !!routes && l.arrows === true, curve: !!routes && l.curve === true, routeStyles: routeAll && routeAll.some((x) => x.st) ? routeAll.map((x) => x.st) : null, tags: tags, note: note, frame: fr && fr[2] > fr[0] && fr[3] > fr[1] ? fr : null, name: String(l.name || "").trim(), at: [lon, lat], zoom: Number(l.zoom) || 0, kind: kind, area: area, spine: spine, routes: routes && routes.length ? routes : null, within: within, label: lab, hide: hide, also: also, ask: l.ask === true, alone: l.alone === true, land: l.land === true && !!area, modern: l.modern === true, role: /^(birth|death|capital)$/.test(String(l.role || "")) ? l.role : "" };   // `land` (2026-11-26): see LAND REGIONS in atlas-windows.js; `role` "capital": the card's own dot IS the ruler's capital, drawn as the square (2026-11-18)
   }
   /* ---------- WHO FOUGHT, AND WHO WON (`card.war`; Sep 2026, on request) ----------
      A war card's atlas window shades the two sides in two colours — the victors green, the defeated red
@@ -48039,7 +48087,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       : m && m.groups.length ? m.name + " on an interactive globe of the borders of " + m.year + ": " + m.groups.map((g, i) => g.name + (i === 2 ? " in plum" : i ? " in blue" : " in gold")).join(", ") + (atName ? "; " + atName + " marked" : "") + "." + (m.span ? " A timeline under it steps through the years " + m.span[0] + " to " + m.span[1] + "." : "") + " "
       : m && m.areas ? m.name + " on an interactive globe: " + m.areas.shades.map((g, i) => g.name + (i ? " in light gold" : " in gold")).join(", ") + ". "
       : m ? m.name + " shaded in gold on an interactive globe of today's " + (m.layer === "world" ? "countries" : "borders") + (m.note ? ": " + m.note : "") + (atName ? "; " + atName + " marked" : "") + ". "
-      : l.name ? l.name + " marked on an interactive globe. " : "The place marked on an interactive globe. ") +
+      : l.note ? String(l.note).replace(/<[^>]*>/g, "") + " " : l.name ? l.name + " marked on an interactive globe. " : "The place marked on an interactive globe. ") +
       "Drag to turn it, or use the zoom buttons; the arrow keys turn it and + and − zoom.";
     /* THE LEGEND STANDS ABOVE THE WINDOW, under the section's heading (2026-11-18, on request: "in atlas windows depicting states with
        timelines and/or a legend, the legend should be above the atlas window (below the section header)"). It is inside `.card-loc` now;
@@ -48047,6 +48095,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* "DISCOVERED!" STANDS AFTER THE HEADING (2026-11-19, on request: the chip at the window's top left covered the Collection / All switch), inline, not over the map. */
     return '<div class="card-loc"><div class="loc-head"><span class="label">' + (w ? "Who fought" : m ? esc(m.label || "Members") : "Location") + "</span>" + mcNewHTML() + "</div>" +
       cardBorderKey(c, cardWarKeyHTML(w) + cardMembersKeyHTML(m)) + (!w && !m && l && l.modern ? '<div class="war-key members-key"><span class="wk-side wk-note wk-borders"><span class="wk-role">Present-day borders</span></span></div>' : "") +
+      (!w && !m && l && l.note ? '<div class="war-key members-key loc-key"><span class="wk-side wk-sel">' + (l.area ? cardWarSwatch(TINT_SEL) : "") + '<span class="wk-role">' + sanitizeHTML(l.note) + "</span></span></div>" : "") +   // a shaded locator's line opens on the gold swatch the other legends use (2026-12-12, on request)
       cardLocatorWindowHTML(c, l, w, m, "map-loc" + (w ? " map-war" : m ? " map-members" : ""), said, true) +
       "</div>";
   }
@@ -48071,7 +48120,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (m && m.areas ? ' data-map-areas="' + esc(m.areas.set) + '" data-map-areas-n="' + ((m.areas.shades || []).length || 2) + '"' : "") +
       // a present-day members window with no seat names its group, never its first key (Manchuria, not "Heilongjiang"; 2026-10-30)
       (m && !at && !m.groups.length && !m.areas ? ' data-map-name="' + esc(m.name) + '"' : "") +
-      (m && m.groups.length ? ' data-map-year="' + m.year + '" data-map-groups="' + esc(m.groups.map((g) => g.ids.concat((g.minus || []).map((x) => "-" + x)).join("|")).join(";")) + '"' + (m.span ? ' data-map-span="' + m.span[0] + "," + m.span[1] + '"' : "") + (m.front ? ' data-map-front="' + m.front[0] + "," + m.front[1] + '"' : "") : "") + (m && m.frame ? ' data-map-frame="' + m.frame.join(",") + '"' : "") +
+      (m && m.groups.length ? ' data-map-year="' + m.year + '" data-map-groups="' + esc(m.groups.map((g) => g.ids.concat((g.minus || []).map((x) => "-" + x)).join("|")).join(";")) + '"' + (m.span ? ' data-map-span="' + m.span[0] + "," + m.span[1] + '"' : "") + (m.front ? ' data-map-front="' + m.front[0] + "," + m.front[1] + '"' : "") : "") + (m && m.frame ? ' data-map-frame="' + m.frame.join(",") + '"' : l && l.frame ? ' data-map-frame="' + l.frame.join(",") + '"' : "") +
       (l && l.kind !== "point" ? ' data-map-kind="' + esc(l.kind) + '"' : "") +
       (l && l.within ? ' data-map-within="' + esc(l.within) + '"' : "") +
       (l && l.modern ? ' data-map-modern="1"' : "") +   // `modern` (2026-12-10, us-046): a History locator of a PRESENT-DAY place — today's borders, the states dotted, and a "Present-day borders" line
@@ -48082,6 +48131,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (l && l.area ? ' data-map-area="' + warRingsAttr(l.area) + '"' + (l.land ? ' data-map-land="1"' : "") : "") +
       (l && l.spine ? ' data-map-spine="' + l.spine.map((q) => q[0] + "," + q[1]).join(" ") + '"' : "") +
       (l && l.routes ? ' data-map-routes="' + l.routes.map((r) => r.map((q) => q[0] + "," + q[1]).join(" ")).join(";") + '"' : "") +
+      (l && l.routes && l.arrows ? ' data-map-arrows="1"' : "") +
+      (l && l.routes && l.curve ? ' data-map-curve="1"' : "") +
+      (l && l.routes && l.routeStyles ? ' data-map-route-styles="' + l.routeStyles.join(",") + '"' : "") +
+      (l && l.routes && l.tags && l.tags.length ? ' data-map-tags="' + esc(JSON.stringify(l.tags.map((g) => [g.at[0], g.at[1], g.text, g.dx, g.dy]))) + '"' : "") +
       /* THE TWO SIDES, one pair of attributes each: the names the map may carry, `|`-joined exactly as
          `data-map-key` joins a card's several polygons, and the authored extent in the rings encoding
          above. A side has one or the other and never both (see `cardWar`), so only one of each pair is
@@ -49017,14 +49070,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!t && !ex.intro) return "";
     const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const prose = (s) => '<p class="ex-text">' + String(s).replace(/<(?!\/?(?:b|i|sup)\b)[^>]*>/g, "") + "</p>";
-    let h = '<div class="card-example"><span class="label">Example</span>';
+    /* …AND A LABEL OF ITS OWN AND FOOTNOTES IN ITS CELLS (2026-12-12, on request, wh-003: a table pairing Europe's divisions of the
+       Stone Age with Africa's). `label` replaces "Example" (plain text, 40 characters at most); a cell may carry b / i / br and the
+       card's empty footnote markers, restored after escaping, so nothing else in a cell is ever markup. */
+    const label = typeof ex.label === "string" && ex.label.trim() ? ex.label.trim().slice(0, 40) : "Example";
+    const cell = (x) => esc(x).replace(/&lt;(\/?)(b|i)&gt;/g, "<$1$2>").replace(/&lt;br ?\/?&gt;/g, "<br>")
+      .replace(/&lt;sup class="fn" data-fn="(\d+)"&gt;&lt;\/sup&gt;/g, '<sup class="fn" data-fn="$1"></sup>');
+    let h = '<div class="card-example"><span class="label">' + esc(label) + "</span>";
     if (ex.intro) h += prose(ex.intro);
     if (t) {
       h += '<div class="ex-scroll"><table class="ex-table">';
-      if (Array.isArray(t.head) && t.head.length) h += "<thead><tr>" + t.head.map((x) => '<th scope="col">' + esc(x) + "</th>").join("") + "</tr></thead>";
+      if (Array.isArray(t.head) && t.head.length) h += "<thead><tr>" + t.head.map((x) => '<th scope="col">' + cell(x) + "</th>").join("") + "</tr></thead>";
       /* a truth value's cell is coloured (2026-11-26, on request, phi-049: "T cells should have a green filling, F cells red") */
       const tv = (x) => { const v = String(x == null ? "" : x).trim(); return v === "T" ? ' class="ex-t"' : v === "F" ? ' class="ex-f"' : ""; };
-      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map((x) => "<td" + tv(x) + ">" + esc(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
+      h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map((x) => "<td" + tv(x) + ">" + cell(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
     }
     if (ex.note) h += prose(ex.note);
     return h + "</div>";
@@ -49962,6 +50021,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        Atlas popup) and navigating away would end it. The card PAGE routes properly; it wires its own. */
     inner.querySelectorAll("[data-kin]").forEach((b) =>
       b.addEventListener("click", (e) => { e.stopPropagation(); openCardPeek(b.dataset.kin); }));
+    /* THINK IT THROUGH WHEN BROWSING TOO (2026-12-12, on request, wh-001: "make it so that thinking through sections are still shown
+       when just browsing cards, not only in review"). The study session injects the block itself (see `showAnswer`); a surface that only
+       shows a card — the card page and Try ten cards — asks for it with `opts.elab`. Same place, above the Background head, and built
+       before `processAbstract` so its answers get the glossary links and footnote numbers the rest of the back gets. */
+    if (opts.elab && !inner.querySelector(".elab")) {
+      const eh = elabPromptHTML(c), head = inner.querySelector(".bg-head");
+      if (eh && head) { head.insertAdjacentHTML("beforebegin", eh); wireElabPrompt(inner); }
+    }
     processAbstract(inner, c); setupTooltips(inner); wireFootnotes(inner);
     const bgHead = inner.querySelector(".bg-head"), bgToggle = inner.querySelector(".bg-toggle"), bgCollapse = inner.querySelector(".bg-collapse");
     if (opts.expand) {

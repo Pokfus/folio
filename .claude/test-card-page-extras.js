@@ -1,0 +1,240 @@
+#!/usr/bin/env node
+/* test-card-page-extras.js — things added on 2026-12-12 while going through wh-001 (Prehistory) and wh-003 (Stone Age) as a first-time reader:
+     1. AN ANCIENT CARD'S "EGYPT" OPENS ANCIENT EGYPT (`GLOSS_REDIRECT_ANCIENT`, `cardIsAncient` in app.js): Mitanni (wh-200, c. 1550–1350 BCE)
+        links Ancient_Egypt; Nabta Playa (wh-154, from 8600 BCE, before the redirect's period) and the Scramble for Africa (wh-827, 1880–1914) links the present-day country.
+     2. THINK IT THROUGH ON THE CARD PAGE (`mountCardBack`'s `opts.elab`): #card/wh-001 shows its three questions, folded.
+     3. wh-001 quotes a book on the Library's shelf (Lucretius) and links both words of "Shang China".
+     4. A LOCATOR'S LEGEND LINE AND FRAME (`cardLocator` `note`, `frame`): the line stands above wh-001's window, which carries data-map-frame;
+        its regions are equal italic labels and Lomekwi an `also` place with role "site".
+   Uses playwright (NODE_PATH, as CI). */
+"use strict";
+const fs = require("fs"), path = require("path"), http = require("http");
+const ROOT = path.join(__dirname, "..");
+let pass = 0, fail = 0;
+const check = (name, ok, info) => { if (ok) { pass++; console.log("  ok    " + name); } else { fail++; console.log("  FAIL  " + name + (info ? "  " + info : "")); } };
+const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".bin": "application/octet-stream" };
+const srv = http.createServer((rq, rs) => {
+  let p = decodeURIComponent(rq.url.split("?")[0]); if (p === "/") p = "/index.html";
+  const f = path.join(ROOT, p);
+  fs.readFile(f, (e, d) => { if (e) { rs.writeHead(404); rs.end(); return; } rs.writeHead(200, { "Content-Type": MIME[path.extname(f)] || "application/octet-stream" }); rs.end(d); });
+});
+(async () => {
+  let chromium;
+  try { chromium = require("playwright").chromium; }
+  catch (e) { console.log("(playwright not on NODE_PATH — skipped)\n0 passed, 0 failed"); process.exit(0); }
+  await new Promise((r) => srv.listen(8824, r));
+  const b = await chromium.launch(process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {});
+  const page = await b.newPage({ viewport: { width: 900, height: 1000 } });
+  const errs = []; page.on("pageerror", (e) => errs.push(e.message));
+  const open = async (id) => {
+    await page.goto("http://127.0.0.1:8824/#card/" + id); await page.reload();
+    await page.waitForFunction(() => document.querySelector("#cpgBack .abstract .ttip"), null, { timeout: 60000 });
+    await page.waitForTimeout(600);
+  };
+  const egypt = () => page.evaluate(() => [...document.querySelectorAll("#cpgBack .abstract .ttip")].filter((s) => s.textContent === "Egypt").map((s) => s.dataset.k));
+
+  await open("wh-200");
+  const a = await egypt();
+  check("an ancient card's Egypt opens Ancient_Egypt (wh-200)", a.length && a.every((k) => k === "Ancient_Egypt"), JSON.stringify(a));
+  await open("wh-154");
+  const n = await egypt();
+  check("a card older than the redirect's period keeps the country (wh-154, 8600 BCE)", n.length && n.every((k) => k === "Egypt"), JSON.stringify(n));
+  await open("wh-827");
+  const m = await egypt();
+  check("a modern card's Egypt keeps the country (wh-827)", m.length && m.every((k) => k === "Egypt"), JSON.stringify(m));
+
+  await open("wh-001");
+  const d = await page.evaluate(() => {
+    const q = document.querySelector("#cpgBack .card-quote");
+    const host = document.querySelector("#cpgBack .card-loc .map-card, #cpgBack .card-loc [data-map-frame]");
+    return {
+      elab: document.querySelectorAll("#cpgBack .elab details.elab-item").length,
+      elabOpen: document.querySelectorAll("#cpgBack .elab details[open]").length,
+      elabBeforeBg: !!document.querySelector("#cpgBack .elab + .bg-head, #cpgBack .elab ~ .bg-head"),
+      quote: q ? q.querySelector("blockquote").textContent : "",
+      quoteBtn: q ? !!q.querySelector(".cq-go") : true,
+      note: (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "",
+      frame: !!document.querySelector("#cpgBack .card-loc [data-map-frame]"),
+      swatch: !!document.querySelector("#cpgBack .card-loc .loc-key .wk-sw"),
+      shang: [...document.querySelectorAll("#cpgBack .abstract .ttip")].map((s) => s.textContent + "=" + s.dataset.k).filter((x) => /Shang|China/.test(x)),
+      links: [...document.querySelectorAll("#cpgBack .abstract .ttip")].map((s) => s.textContent + "=" + s.dataset.k),
+    };
+  });
+  check("the card page shows Think it through: three questions, all folded", d.elab === 3 && d.elabOpen === 0, JSON.stringify(d));
+  check("…above the Background head", d.elabBeforeBg);
+  check("wh-001 quotes Lucretius from the Library, with its Library button", /Shows us a footprint/.test(d.quote) && d.quoteBtn, d.quote.slice(0, 60));
+  check("the locator's legend line stands above the window", /Where writing was first invented/.test(d.note), d.note.slice(0, 60));
+  check("the locator's frame reaches the window", d.frame);
+  check("…and the legend line opens on the gold swatch, as the other legends do", d.swatch);
+  check("wh-001's Shang China links both words", d.shang.join() === "Shang=Shang_dynasty,China=China", JSON.stringify(d.shang));
+  check("wh-001 links Zapotec glyphs and its hand-linked English", d.links.includes("Zapotec glyphs=Zapotec_script") && d.links.includes("English=English_language"), JSON.stringify(d.links));
+  /* a locator's `also` place with role "site" is drawn in the card's gold (cardLocator, atlas-windows.js alsoAt), and the main name may be empty so every region is the same italic label */
+  await page.waitForFunction(() => { const h = document.querySelector(".card-loc .map-card"); return h && h._folioMap && h._folioMap.ready && h._folioMap.ready(); }, null, { timeout: 120000 });
+  await page.waitForTimeout(2500);
+  const px = await page.evaluate(() => {
+    const h = document.querySelector(".card-loc .map-card"), cv = h.querySelector("canvas"), names = h._folioMap.boxes().names;
+    const lk = names.find((n) => n.text === "Lomekwi");
+    return { names: names.map((n) => n.text), poster: names.filter((n) => /MESOPOTAMIA/.test(n.text)).length, lk: !!lk };
+  });
+  check("the window names Lomekwi and the regions, none in capitals (no poster name)", px.lk && px.names.includes("Mesopotamia") && px.names.includes("Egypt") && !px.poster, JSON.stringify(px));
+  /* 5. AN EXAMPLE TABLE WITH ITS OWN LABEL AND FOOTNOTES IN ITS CELLS (cardExampleHTML `label`, wh-003), and a date-line row pinned to one source (dateCites) */
+  await open("wh-003");
+  const t = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "",
+      rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      bold: ex ? ex.querySelectorAll("td b").length : 0,
+      fns: ex ? [...ex.querySelectorAll("td sup.fn")].map((x) => x.textContent.trim()) : [],
+      escaped: ex ? /&lt;|<b>|<sup/.test(ex.textContent) : true,
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      bronze: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).find((x) => /3300/.test(x)) || "",
+    };
+  });
+  check("wh-003's table is labelled by its own label, not 'Example'", t.label === "Two ways to divide it", t.label);
+  check("…five rows, the division names bold", t.rows === 5 && t.bold === 8, JSON.stringify(t));
+  check("…and its cells' footnote markers are numbered with the card's sources", t.fns.length === 8 && t.fns.every((x) => /^\d+$/.test(x)) && t.fns.includes("16"), JSON.stringify(t.fns));
+  check("…with no markup shown as text", !t.escaped);
+  check("wh-003 quotes Darwin from the Library", /grinding chipped flints/.test(t.quote), t.quote.slice(0, 60));
+  check("wh-003's Bronze Age row cites source 13 only (dateCites)", /3300 BCE\s*13$/.test(t.bronze.trim()), t.bronze);
+  /* 6. wh-004: the family table, the Skull link, the hand links, the Chimpanzee term, the number section's pinned citation */
+  await open("wh-004");
+  const h = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const all = [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k);
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      nsrc: document.querySelectorAll("#cpgBack .sources li, #cpgBack .src-list li").length,
+      all, sp: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).find((x) => /300,000/.test(x)) || "",
+    };
+  });
+  check("wh-004's table: the human family, eight rows", h.label === "The human family, oldest first" && h.rows === 8, JSON.stringify(h).slice(0, 200));
+  check("…every footnote in it resolves to one of the card's 26 sources (more than 24 since SRC_MAX is 50)", h.fns.length > 20 && h.fns.includes(25) && h.fns.includes(26) && h.fns.every((n) => n >= 1 && n <= 26), JSON.stringify(h.fns));
+  check("wh-004 links Skull (now a general entry, 2026-12-12), Omo_remains, Lactase_persistence, Hominini and Chimpanzee", ["Skull", "Omo_remains", "Lactase_persistence", "Hominini", "Chimpanzee"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
+  check("wh-004's 'Our species' row cites source 2 only", /years ago\s*2$/.test(h.sp.trim()), h.sp);
+  /* 7. A TABLE'S CELLS ARE GLOSSARY-LINKED, one pass each (2026-12-12): every hominin of wh-004's table, even those the Background linked */
+  const cells = await page.evaluate(() => [...document.querySelectorAll("#cpgBack .card-example td .ttip")].map((s) => s.dataset.k));
+  check("wh-004's table links each hominin in its own cell", ["Sahelanthropus", "Ardipithecus", "Australopithecus", "Paranthropus", "Homo_habilis", "Homo_erectus", "Neanderthal", "Homo_sapiens"].every((k) => cells.includes(k)), JSON.stringify(cells));
+  check("wh-004's Background links the new terms Paleoanthropology, Great_ape and Gorilla", ["Paleoanthropology", "Great_ape", "Gorilla"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
+  /* 8. wh-035 (2026-12-12): Neanderthals beside us, the Denisovans in the question, Darwin, the hand and alias links */
+  await open("wh-035");
+  const nd = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      q: (document.querySelector("#cpgFront, .card-front, #cpgBack") || {}).textContent || "",
+    };
+  });
+  check("wh-035's table: Neanderthals beside us, six rows", nd.label === "Neanderthals beside us" && nd.rows === 6, JSON.stringify(nd).slice(0, 200));
+  check("…its footnotes resolve to the card's 22 sources", nd.fns.length >= 12 && nd.fns.every((x) => x >= 1 && x <= 22), JSON.stringify(nd.fns));
+  check("wh-035 quotes Jung on the time since the Neanderthals", /eighty generations[\s\S]*Neandertalensis/.test(nd.quote), nd.quote.slice(0, 60));
+  check("wh-035 links Mousterian, Archaic_human_admixture, Homo_sapiens (alias 'modern humans'), Brow_ridge and Denisovan", ["Mousterian", "Archaic_human_admixture", "Homo_sapiens", "Brow_ridge", "Denisovan", "Arthritis"].every((k) => nd.all.includes(k)), JSON.stringify(nd.all));
+  /* 9. wh-042 (2026-12-12): the routes window with arrows and date boxes, Darwin on one species, the hand links, no Skull switch-off left */
+  await open("wh-042");
+  const hs = await page.evaluate(() => {
+    const host = document.querySelector("#cpgBack [data-map-routes]");
+    let tags = []; try { tags = JSON.parse(host.getAttribute("data-map-tags") || "[]"); } catch (e) {}
+    return {
+      routes: host ? host.getAttribute("data-map-routes").split(";").length : 0, arrows: host ? host.getAttribute("data-map-arrows") : null, curve: host ? host.getAttribute("data-map-curve") : null, styles: host ? host.getAttribute("data-map-route-styles") || "" : "", tags,
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+    };
+  });
+  check("wh-042's window: 19 curved routes with arrows, the sea legs styled", hs.routes === 19 && hs.arrows === "1" && hs.curve === "1" && hs.styles.split(",").length === 19 && hs.styles.split(",").filter((x) => x.includes("w")).length === 6, JSON.stringify(hs).slice(0, 200));
+  check("…and 15 date boxes, each a short text with its offset", hs.tags.length === 15 && hs.tags.every((g) => g.length === 5 && typeof g[2] === "string" && g[2].length <= 40), JSON.stringify(hs.tags).slice(0, 200));
+  check("wh-042 quotes Darwin on man spreading step by step", /step by step over the face of the earth/.test(hs.quote), hs.quote.slice(0, 60));
+  check("wh-042 links Omo_remains, Recent_African_origin, Neolithic_Revolution, Carl_Linnaeus, Misliya_Cave and Melanesia", ["Omo_remains", "Recent_African_origin_of_modern_humans", "Neolithic_Revolution", "Carl_Linnaeus", "Misliya_Cave", "Melanesia"].every((k) => hs.all.includes(k)), JSON.stringify(hs.all));
+  /* 10. wh-051 (2026-12-12): the ice sheets of the Last Glacial Maximum shaded across land and sea with no dot, Earth's ice ages, Darwin on the Glacial period, the new terms, Water and Ice off */
+  await open("wh-051");
+  const ia = await page.evaluate(() => {
+    const host = document.querySelector("#cpgBack [data-map-area]");
+    const ex = document.querySelector("#cpgBack .card-example");
+    return {
+      area: host ? (host.getAttribute("data-map-area") || "").split(";").length : 0, kind: host ? host.getAttribute("data-map-kind") : null,
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      dt: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).join(" | "),
+    };
+  });
+  check("wh-051's window: the ice sheets as shaded shelf rings", ia.area >= 8 && ia.kind === "shelf", JSON.stringify(ia).slice(0, 200));
+  check("wh-051's table: Earth's ice ages, six rows, every footnote one of its 18 sources", ia.label === "Earth's ice ages, oldest first" && ia.rows === 6 && ia.fns.length >= 12 && ia.fns.every((x) => x >= 1 && x <= 18), JSON.stringify(ia.fns));
+  check("wh-051 quotes Darwin on the ruins of a house burnt by fire", /ruins of a house burnt by fire/.test(ia.quote), ia.quote.slice(0, 60));
+  check("wh-051 links Glacial_erratic, Huronian_glaciation, Late_Paleozoic_icehouse, Gondwana and Last_Glacial_Maximum, not Water or Ice", ["Glacial_erratic", "Huronian_glaciation", "Late_Paleozoic_icehouse", "Gondwana", "Last_Glacial_Maximum"].every((k) => ia.all.includes(k)) && !ia.all.includes("Water") && !ia.all.includes("Ice"), JSON.stringify(ia.all));
+  check("wh-051's number section spells out 'million years ago'", /million years ago/.test(ia.dt) && !/Mya/.test(ia.dt), ia.dt);
+  /* 11. wh-054 (2026-12-12): how foragers lived, Lucretius on life before the plough, the foragers' map, the new terms, the Pacific coast's own link */
+  await open("wh-054");
+  const hg = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const host = document.querySelector("#cpgBack .card-loc .map-card");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!host,
+    };
+  });
+  check("wh-054's table: how foragers lived, five rows, every footnote one of its 13 sources", hg.label === "How foragers lived" && hg.rows === 5 && hg.fns.length >= 10 && hg.fns.every((x) => x >= 1 && x <= 13), JSON.stringify(hg).slice(0, 200));
+  check("wh-054 quotes Lucretius on men before the plough", /roving habit of wild beasts/.test(hg.quote), hg.quote.slice(0, 60));
+  check("wh-054 has a map window", hg.map);
+  check("wh-054 links Neolithic_Revolution, Pacific_Northwest_Coast, Ethnographic_analogy and Central_African_foragers, not Pacific_Ocean", ["Neolithic_Revolution", "Pacific_Northwest_Coast", "Ethnographic_analogy", "Central_African_foragers"].every((k) => hg.all.includes(k)) && !hg.all.includes("Pacific_Ocean"), JSON.stringify(hg.all));
+  /* 12. wh-075 (2026-12-12): the oldest cave paintings, Pliny on the shadow, the caves' map, the new terms, no wrong senses */
+  await open("wh-075");
+  const cv = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+    };
+  });
+  check("wh-075's table: the oldest cave paintings, eight rows, every footnote one of its 17 sources", cv.label === "The oldest cave paintings" && cv.rows === 8 && cv.fns.length >= 8 && cv.fns.every((x) => x >= 1 && x <= 17), JSON.stringify(cv).slice(0, 200));
+  check("wh-075 quotes Pliny on tracing the human shadow", /tracing lines round the human shadow/.test(cv.quote), cv.quote.slice(0, 60));
+  check("wh-075 has a map window", cv.map);
+  check("wh-075 links Steppe_bison, Sulawesi_warty_pig, Shamanism, Hand_stencil and Hematite, not Somatosensory_system, American_bison or Water", ["Steppe_bison", "Sulawesi_warty_pig", "Shamanism", "Hand_stencil", "Hematite"].every((k) => cv.all.includes(k)) && !["Somatosensory_system", "American_bison", "Water"].some((k) => cv.all.includes(k)), JSON.stringify(cv.all));
+  /* 13. wh-082 (2026-12-12): the evidence for early archery, Odysseus strings the bow, the sites' map, the caves' own terms, not the monk */
+  await open("wh-082");
+  const bw = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+    };
+  });
+  check("wh-082's table: the evidence for early archery, eight rows, every footnote one of its 14 sources", bw.label === "The evidence for early archery" && bw.rows === 8 && bw.fns.length >= 8 && bw.fns.every((x) => x >= 1 && x <= 14), JSON.stringify(bw).slice(0, 200));
+  check("wh-082 quotes the Odyssey: Odysseus strings the great bow", /without effort did Odysseus string the great bow/.test(bw.quote), bw.quote.slice(0, 60));
+  check("wh-082 has a map window", bw.map);
+  check("wh-082 links Fa-Hien_Lena, Grotte_Mandrin, Stellmoor, Sub-Saharan_Africa, Arrowhead and Yew, not Faxian or Sahara", ["Fa-Hien_Lena", "Grotte_Mandrin", "Stellmoor", "Sub-Saharan_Africa", "Arrowhead", "Yew"].every((k) => bw.all.includes(k)) && !["Faxian", "Sahara"].some((k) => bw.all.includes(k)), JSON.stringify(bw.all));
+  /* 14. wh-084 (2026-12-12): the mammoth's dated steps, Jefferson on the mammoth, the fossil range on the map, the new terms, not the continents */
+  await open("wh-084");
+  const wm = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const host = document.querySelector("#cpgBack .card-loc .map-card");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      area: host ? (host.getAttribute("data-map-area") || "").split(";").length : 0,
+    };
+  });
+  check("wh-084's table: from Beringia to Wrangel Island, eight rows, every footnote one of its 19 sources", wm.label === "From Beringia to Wrangel Island" && wm.rows === 8 && wm.fns.length >= 8 && wm.fns.every((x) => x >= 1 && x <= 19), JSON.stringify(wm).slice(0, 200));
+  check("wh-084 quotes Jefferson asking why he inserts the mammoth", /why I insert the mammoth/.test(wm.quote), wm.quote.slice(0, 60));
+  check("wh-084's map shades the fossil range in two rings split at the date line", wm.area === 2, String(wm.area));
+  check("wh-084 links Mammoth_steppe, Wrangel_Island, Mezhyrich, Asian_elephant and African_bush_elephant, not Asia or Savanna", ["Mammoth_steppe", "Wrangel_Island", "Mezhyrich", "Asian_elephant", "African_bush_elephant"].every((k) => wm.all.includes(k)) && !["Asia", "Savanna"].some((k) => wm.all.includes(k)), JSON.stringify(wm.all));
+  check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
+  await b.close(); srv.close();
+  console.log("\n" + pass + " passed, " + fail + " failed");
+  process.exit(fail ? 1 : 0);
+})();
