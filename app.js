@@ -48861,7 +48861,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const list = cardTimelineItems(c);
     if (!list) return "";
     const selfId = (cardTimelineAs(c) || c).id;   // the card whose place this section marks (cardTimelineAs)
-    return '<div class="tl" data-tl="' + esc(c.id) + '"><span class="label">Timeline</span><ol class="tl-list">' +
+    return '<div class="tl" data-tl="' + esc(c.id) + '"><span class="label">Timeline</span><div class="tl-scroll"><ol class="tl-list">' +
       list.map((x) => {
         const self = x.c.id === selfId, lo = cardLocalized(x.c);
         const title = lo.answerText || String(lo.answer || "").replace(/<[^>]*>/g, "");
@@ -48871,7 +48871,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<span class="tl-t">' + esc(title) + '</span><span class="tl-w">' + esc(x.s.label) + "</span>" +
           (self ? "</span>" : "</button>") + "</li>";
       }).join("") +
-      '</ol><p class="tl-key"><span><i class="tl-k-self"></i>this card</span><span><i class="tl-k-bar"></i>a period</span><span><i class="tl-k-dash"></i>a single event</span>' +
+      '</ol></div><p class="tl-key"><span><i class="tl-k-self"></i>this card</span><span><i class="tl-k-bar"></i>a period</span><span><i class="tl-k-dash"></i>a single event</span>' +
       (function () { const r = cardCollectionRoot(c.id); return r ? '<a class="tl-all" href="#timeline/' + encodeURIComponent(r.id) + '">' + esc(nodeTitle(r)) + "’s whole timeline →</a>" : ""; })() +   // the timeline page (Nov 2026)
       '</p></div>';
   }
@@ -48913,21 +48913,40 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       li, s: +li.dataset.s, e: li.dataset.e === "" ? null : +li.dataset.e, self: li.classList.contains("self"),
       mark: li.querySelector(".tl-mark"), lab: li.querySelector(".tl-lab") }));
     items.forEach((i) => { i.li.style.cssText = ""; i.lab.style.cssText = ""; i.mark.className = "tl-mark"; });
-    const W = ol.clientWidth;
-    if (!W || !items.length) return;
+    const sc = ol.parentNode && ol.parentNode.classList && ol.parentNode.classList.contains("tl-scroll") ? ol.parentNode : null;
+    ol.style.width = ""; if (sc) sc.classList.remove("can-scroll");
+    const VW = sc ? sc.clientWidth : ol.clientWidth;
+    if (!VW || !items.length) return;
     const win = tlWindow(items), clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
     /* THE RAIL ON EVERY WIDTH (2026-12-05, on request: "make Timeline sections on mobile format appear horizontal instead of
        vertical, like on other devices"): the phone's vertical ledger is gone; a phone lays the tablet's rail, two each side. */
     ol.classList.toggle("two", tablet || phone);   // on a tablet or a phone a name's date goes on the line below it (on request); a desktop keeps it behind
     {
       /* THE RAIL: labels measured first, then packed into lanes with their marks; lane 0 is nearest the axis */
-      const X = (t) => (t - win.a) / (win.b - win.a) * W, laneH = tablet || phone ? 50 : 34, axisH = 26;
-      items.forEach((i) => {
-        i.x0 = X(i.s); i.clip = i.e != null && X(i.e) > W + 1; i.x1 = i.e == null ? i.x0 : Math.min(X(i.e), W);
-        i.lw = Math.min(W, i.lab.scrollWidth + 2); i.lx = clamp(i.x0, 0, W - i.lw);   // scrollWidth: the name's full width even where its own ellipsis rule is clipping it
-        i.f0 = Math.min(i.lx, i.x0 - 1); i.f1 = Math.max(i.lx + i.lw, i.x1 + (i.clip ? 10 : 0));
-      });
-      const n = tlPack(items.slice().sort((a, b) => a.f0 - b.f0 || a.s - b.s), 10), H = n * laneH + axisH;
+      const laneH = tablet || phone ? 50 : 34, axisH = 26;
+      items.forEach((i) => { i.nw = i.lab.scrollWidth + 2; });   // scrollWidth: the name's full width even where its own ellipsis rule is clipping it
+      let W, X, n;
+      const fit = (w) => {
+        W = w; X = (t) => (t - win.a) / (win.b - win.a) * W;
+        items.forEach((i) => {
+          i.x0 = X(i.s); i.clip = i.e != null && X(i.e) > W + 1; i.x1 = i.e == null ? i.x0 : Math.min(X(i.e), W);
+          i.lw = Math.min(W, i.nw); i.lx = clamp(i.x0, 0, W - i.lw);
+          i.f0 = Math.min(i.lx, i.x0 - 1); i.f1 = Math.max(i.lx + i.lw, i.x1 + (i.clip ? 10 : 0));
+        });
+        n = tlPack(items.slice().sort((a, b) => a.f0 - b.f0 || a.s - b.s), 10);
+        return n <= 3 && items.every((i) => i.nw <= W);
+      };
+      /* SCROLLED SIDEWAYS WHEN IT DOES NOT FIT (2026-12-12, on request: "the timeline is too wide to be fully displayed …
+         enable horizontal scrolling … no scrolling bar … simply done through dragging"): where the box crowds the names
+         into more than three lanes or cuts one short, the rail is laid wider (up to 2.5 times the box) and the
+         `.tl-scroll` box scrolls it, its bar hidden, by a finger or a mouse drag (mountCardTimelines), opened on the card's own mark. */
+      if (sc && !fit(VW)) {
+        let best = null;
+        for (const f of [1.25, 1.5, 1.75, 2, 2.5]) { const ok = fit(Math.round(VW * f)); if (ok) { best = null; break; } if (!best || n < best.n) best = { w: W, n }; }
+        if (best) fit(best.w);
+      } else if (!sc) fit(VW);
+      const H = n * laneH + axisH;
+      if (sc && W > VW) { ol.style.width = W + "px"; sc.classList.add("can-scroll"); }
       ol.style.height = H + "px";
       items.forEach((i) => {
         const top = (n - 1 - i.lane) * laneH;
@@ -48948,8 +48967,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         axis.appendChild(tlDeco("tl-tick-l" + (x < 30 ? " first" : x > W - 30 ? " last" : ""), "left:" + x.toFixed(1) + "px", k.label));
       });
       ol.appendChild(axis);
+      if (sc) { const me = items.find((i) => i.self); sc.scrollLeft = W > VW && me ? clamp((me.x0 + me.x1) / 2 - VW / 2, 0, W - VW) : 0; }
       return;
     }
+  }
+  /* a mouse drags a wide rail sideways (a finger scrolls it natively); a drag past 4 px swallows the click that ends it */
+  function tlDrag(sc) {
+    if (!sc || sc._tlDrag) return;
+    sc._tlDrag = true;
+    let d = null, swallow = false;
+    sc.addEventListener("pointerdown", (e) => {
+      swallow = false;
+      if (e.pointerType !== "mouse" || e.button !== 0 || !sc.classList.contains("can-scroll")) return;
+      d = { x: e.clientX, left: sc.scrollLeft, id: e.pointerId, moved: false };
+    });
+    sc.addEventListener("pointermove", (e) => {
+      if (!d || e.pointerId !== d.id) return;
+      const dx = e.clientX - d.x;
+      if (!d.moved && Math.abs(dx) > 4) { d.moved = true; sc.classList.add("dragging"); try { sc.setPointerCapture(d.id); } catch (_) {} }
+      if (d.moved) { sc.scrollLeft = d.left - dx; e.preventDefault(); }
+    });
+    const end = (e) => { if (!d || e.pointerId !== d.id) return; swallow = d.moved; d = null; sc.classList.remove("dragging"); };
+    sc.addEventListener("pointerup", end); sc.addEventListener("pointercancel", end);
+    sc.addEventListener("click", (e) => { if (swallow) { swallow = false; e.preventDefault(); e.stopPropagation(); } }, true);
+    sc.addEventListener("dragstart", (e) => e.preventDefault());
   }
   /* Lay out every timeline inside `root` and keep it laid as the card's width changes. Called from the same
      four places as mountCardMaps: the card page, the study reveal, a card back and the editor preview. */
@@ -48958,6 +48999,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     root.querySelectorAll(".tl").forEach((el) => {
       if (!el._tlRO && typeof ResizeObserver === "function") { el._tlRO = new ResizeObserver(() => tlLayout(el)); el._tlRO.observe(el); }
       // a neighbour's name opens its glossary term, on every surface alike (a card without one is a data-kin button, wired by the surface)
+      tlDrag(el.querySelector(".tl-scroll"));
       el.querySelectorAll("[data-tlterm]").forEach((b) => { if (b._tlWired) return; b._tlWired = true;
         b.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); openGlossWin(b.dataset.tlterm, b); }); });
       tlLayout(el);

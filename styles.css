@@ -9964,6 +9964,12 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
   font-family:var(--mono); font-size:calc(10px * var(--fs)); font-weight:600;
   letter-spacing:.14em; text-transform:uppercase; color:var(--ink-quiet);
 }
+/* a rail too crowded for its box is laid wider and scrolled sideways, its bar hidden: a finger or a mouse drag (tlDrag) */
+.tl-scroll{min-width:0;}
+.tl-scroll.can-scroll{overflow-x:auto; overflow-y:hidden; scrollbar-width:none; -ms-overflow-style:none; overscroll-behavior-x:contain; cursor:grab; -webkit-user-select:none; user-select:none;}
+.tl-scroll.can-scroll::-webkit-scrollbar{display:none; width:0; height:0;}
+.tl-scroll.dragging{cursor:grabbing;}
+.tl-scroll.dragging .tl-lab{cursor:grabbing;}
 .tl-list{list-style:none; margin:0; padding:0; position:relative; display:flex; flex-direction:column; gap:4px; min-width:0;}
 .tl-list.laid{display:block;}
 .tl-it{margin:0; position:relative; min-width:0;}
