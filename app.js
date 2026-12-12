@@ -661,7 +661,7 @@
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
   /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
   /* …and bio-034 (2026-12-10, on request): where the lysosome and the mitochondria "touch" is contact, not the sense of touch */
-  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-053": ["Water", "Bird", "Ancient_Greece"], "rm-055": ["Macedonia_(ancient_kingdom)", "Roman_Italy", "Latinus", "Romulus"], "rm-060": ["Bird", "Horse"], "rm-119": ["Macedonia_(ancient_kingdom)", "Horse", "Republic"], "rm-175": ["Claudius", "Battle_of_Asculum", "Julia_(gens)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-051": ["Water", "Ice"], "wh-075": ["Somatosensory_system", "Water", "American_bison", "Pig"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; wh-051: its "water" and "ice" are everyday words, not topics; wh-075: "touch" is a verb there, its bison are the steppe bison and its pigs Sulawesi warty pigs, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-053": ["Water", "Bird", "Ancient_Greece"], "rm-055": ["Macedonia_(ancient_kingdom)", "Roman_Italy", "Latinus", "Romulus"], "rm-060": ["Bird", "Horse"], "rm-119": ["Macedonia_(ancient_kingdom)", "Horse", "Republic"], "rm-175": ["Claudius", "Battle_of_Asculum", "Julia_(gens)"], "rm-179": ["France", "Spain", "Portugal", "Romania", "Gold", "Peninsula", "Vatican_City", "Council", "Bronze"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age"], "wh-051": ["Water", "Ice"], "wh-075": ["Somatosensory_system", "Water", "American_bison", "Pig"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand; wh-051: its "water" and "ice" are everyday words, not topics; wh-075: "touch" is a verb there, its bison are the steppe bison and its pigs Sulawesi warty pigs, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -28120,6 +28120,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       b.innerHTML = addIcon(on);
       b.setAttribute("aria-label", on ? "Remove from review" : "Add to review");
     });
+    refreshLangPromo();   // the card's language promo states the same S.active (cardLangPromoHTML)
   }
 
   /* ---------- text-to-speech (Web Speech API — zero-dependency) ----------
@@ -48452,6 +48453,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       }
       html += "</div></div>";
     }
+    html += cardLangPromoHTML(c);   // a card about a language urges its language collection, right under the Background (cardLangPromoHTML)
     /* Where the place is, at the foot of the card and OUTSIDE the Background fold: it is not prose, so it
        does not belong under that heading, and a reader who has shut the fold to see only the answer has not
        asked to lose it. The citations still come last, being the one thing checked after everything else. */
@@ -49077,6 +49079,59 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        example: { intro?: "<sentence, b/i/sup allowed>", table: { head: ["p", "q", …], rows: [["T", "F", …], …] }, note?: "…" }
      so the cells are escaped here and the card file carries no table HTML for an editor to break. A card
      without the field renders exactly as before. Guarded by .claude/test-card-example.js. */
+  /* A CARD ABOUT A LANGUAGE URGES ITS LANGUAGE COLLECTION (2026-12-12, on request, rm-179 Latin: "right below the background
+     section, also add a unique section where we promote and urge users to study the language collection for Latin that we have
+     … one simple button they can click to add it to their home screen. And a brief paragraph explaining"). The LIGHT field
+     `langPromo` names a language of LANG_DECKS; the figures are read off the catalogue, never typed, and the button adds the
+     very entries the Collections page's language banner adds (`langRowSpecs`, the `data-langadd` list), so the two can never
+     disagree about what "the whole language" is. Pressed again it takes them off, as the banner's + does. A language the
+     catalogue does not carry, or a community card, draws nothing. Wired once, by delegation (`langPromoClick`). */
+  function cardLangPromoHTML(c) {
+    const lang = c && typeof c.langPromo === "string" ? c.langPromo.trim() : "";
+    if (!lang || isCommunityCard(c.id)) return "";
+    const rows = (window.LANG_DECKS || []).filter((r) => r && r.lang === lang);
+    if (!rows.length) return "";
+    const entries = langRowSpecs(rows).map((o) => o.entry).filter(Boolean);
+    if (!entries.length) return "";
+    const cards = rows.reduce((n, r) => n + (r.cards || 0), 0);
+    const th = COLL_THEME[langCollId(lang)];
+    const on = entries.every(isActive);
+    const n = rows.length;
+    return '<section class="card-langpromo" aria-label="' + esc("Study " + lang) + '"' + (th ? ' style="--lp-bg:' + th.bg + '"' : "") + ">" +
+      '<div class="lp-ic" aria-hidden="true">' + iconSvg("speech") + "</div>" +
+      '<div class="lp-main">' +
+        '<span class="label">Learn ' + esc(lang) + "</span>" +
+        '<p class="lp-text">Go further than the history and learn the language itself. Folio\'s <b>' + esc(lang) + "</b> collection holds " +
+          n + (n === 1 ? " deck" : " decks") + " and " + cards.toLocaleString("en-GB") + " cards, from its sounds and spelling to advanced reading. " +
+          "Add it to your home screen and a few new words join your daily review, studied with the same spaced repetition as this card.</p>" +
+        '<button class="btn lp-add' + (on ? " on" : "") + '" type="button" data-langpromo="' + esc(lang) + '" data-entries="' + esc(entries.join(",")) + '" aria-pressed="' + (on ? "true" : "false") + '">' +
+          langPromoLabel(lang, on) + "</button>" +
+      "</div></section>";
+  }
+  function langPromoLabel(lang, on) {
+    return on ? '<span aria-hidden="true">✓ </span>On your home screen' : "Add " + esc(lang) + " to my home screen";
+  }
+  function refreshLangPromo() {
+    document.querySelectorAll(".lp-add[data-entries]").forEach((b) => {
+      const ids = String(b.dataset.entries || "").split(",").filter(Boolean);
+      const on = ids.length > 0 && ids.every(isActive);
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.innerHTML = langPromoLabel(b.dataset.langpromo || "", on);
+    });
+  }
+  function langPromoClick(e) {
+    const b = e.target && e.target.closest ? e.target.closest(".lp-add[data-entries]") : null;
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    const ids = String(b.dataset.entries || "").split(",").filter(Boolean);
+    if (!ids.length) return;
+    const wantOn = !ids.every(isActive);
+    ids.forEach((id) => { if (wantOn) addActive(id); else removeActive(id); });
+    refreshAddButtons();
+    toast(wantOn ? (b.dataset.langpromo || "The language") + " is on your home screen" : "Removed from your home screen"); sfx(wantOn ? "add" : "remove");
+  }
+  document.addEventListener("click", langPromoClick);
   function cardExampleHTML(c) {
     const ex = c && c.example;
     if (!ex || typeof ex !== "object") return "";

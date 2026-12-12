@@ -135,6 +135,29 @@ const srv = http.createServer((rq, rs) => {
   check("…and its note names no dataset", await page.evaluate(() => { const n = document.querySelector("#cpgBack .card-loc"); return !!n && !/Itiner-e/.test(n.textContent); }));
   check("…and labels every road", ["Via Appia", "Via Latina", "Via Salaria", "Via Valeria", "Via Flaminia", "Via Aemilia", "Via Cassia", "Via Aurelia"].every((x) => rr.names.includes(x)), JSON.stringify(rr.names));
 
+  await open("rm-179");
+  const La = await facts();
+  check("rm-179 has Latin and its Italic neighbours: Latin, Oscan, Umbrian", La.label === "Latin and its Italic neighbours" && La.rows.map((r) => r[0]).join() === "Latin,Oscan,Umbrian", JSON.stringify(La.rows.map((r) => r[0])));
+  check("rm-179's languages open no countries, metals or a split council", !La.links.some((x) => /=(France|Spain|Portugal|Romania|Gold|Bronze|Vatican_City|Council|Peninsula)$/.test(x)) && La.links.includes("Etruscan=Etruscan_language") && La.links.includes("Second Vatican Council=Second_Vatican_Council"), JSON.stringify(La.links));
+  check("rm-179 quotes Gibbon on the Latin tongue", /use of the Latin tongue/.test(La.quote), La.quote.slice(0, 80));
+  check("rm-179's picture is the 960px thumbnail", /\/960px-/.test(La.img), La.img);
+  const lp = await page.evaluate(() => { const p = document.querySelector("#cpgBack .card-langpromo"); const b = p && p.querySelector(".lp-add"); return p ? { prev: p.previousElementSibling && p.previousElementSibling.className, text: p.textContent, btn: b.textContent, n: b.dataset.entries.split(",").length } : null; });
+  check("rm-179 urges the Latin collection right under the Background", lp && /bg-collapse/.test(lp.prev) && /Latin/.test(lp.text) && lp.btn === "Add Latin to my home screen", JSON.stringify(lp));
+  const decks = await page.evaluate(() => (window.LANG_DECKS || []).filter((r) => r.lang === "Latin").length);
+  check("…its button carries every deck of the Latin collection and its figures are the catalogue's", lp && lp.n === decks && lp.text.includes(decks + " decks"), JSON.stringify({ n: lp && lp.n, decks }));
+  await page.click("#cpgBack .lp-add");
+  await page.waitForTimeout(300);
+  const lpOn = await page.evaluate(() => { const b = document.querySelector("#cpgBack .lp-add"); return { pressed: b.getAttribute("aria-pressed"), text: b.textContent }; });
+  check("…pressing it puts Latin on the home screen", lpOn.pressed === "true" && /On your home screen/.test(lpOn.text), JSON.stringify(lpOn));
+  await page.click("#cpgBack .lp-add");
+  await page.waitForTimeout(300);
+  check("…and pressing it again takes it off", await page.evaluate(() => document.querySelector("#cpgBack .lp-add").getAttribute("aria-pressed") === "false"));
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.waitForTimeout(300);
+  const fit = await page.evaluate(() => { const p = document.querySelector("#cpgBack .card-langpromo"), b = p.querySelector(".lp-add"); const pr = p.getBoundingClientRect(), br = b.getBoundingClientRect(); return { inside: br.left >= pr.left && br.right <= pr.right + 0.5, overflow: p.scrollWidth > p.clientWidth + 1 }; });
+  check("…and on a phone the button stays inside the section with nothing overflowing", fit.inside && !fit.overflow, JSON.stringify(fit));
+  await page.setViewportSize({ width: 900, height: 1000 });
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

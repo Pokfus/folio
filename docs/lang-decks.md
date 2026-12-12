@@ -9754,3 +9754,14 @@ re-run, run it before `node .claude/build-lang-decks.js`, which refuses a deck t
 the block.** The catalogue `rev` now hashes the note types too, so readers who hold a deck are offered the
 layout as an update ("Card layout updated" in the popup).
 
+## A card that urges its language collection (`langPromo`, 2026-12-12, on request)
+
+> rm-179 (Latin): "Right below the background section, also add a unique section where we promote and urge users to study the language
+> collection for Latin that we have. That means one simple button they can click to add it to their home screen. And a brief paragraph explaining."
+
+A curated card may carry the LIGHT field `langPromo: "<language>"`, a `lang` of `LANG_DECKS`. `cardLangPromoHTML` (app.js) then draws a
+section directly under the Background: the language's banner colour (`COLL_THEME`), a short paragraph whose deck and card counts are read
+off the catalogue, and ONE button that adds or removes exactly the entries the Collections page's language banner adds (`langRowSpecs`,
+like `data-langadd`; nothing is downloaded until the reader studies). `refreshAddButtons` keeps it in step with every other + on the page.
+A language the catalogue does not carry draws nothing. Guarded by `.claude/test-rome-card-extras.js` (rm-179).
+

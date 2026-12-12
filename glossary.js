@@ -15507,7 +15507,8 @@ window.GLOSSARY = {
 "Wrangel_Island": "",
 "Mezhyrich": "",
 "Asian_elephant": "",
-"African_bush_elephant": ""
+"African_bush_elephant": "",
+"Second_Vatican_Council": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22831,7 +22832,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Siege_of_Busanjin": "1592",
 "Yi_Sun-sin": "1545–1598",
 "Kirishitan_daimyō": "1563–1614",
-"Carl_Linnaeus": "1707–1778"
+"Carl_Linnaeus": "1707–1778",
+"Second_Vatican_Council": "1962 – 1965"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33346,7 +33348,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Wrangel_Island": ["Wrangel"],
 "Mezhyrich": ["Mezhyrich site","Mezhirich"],
 "Asian_elephant": ["Asian elephants","Elephas maximus"],
-"African_bush_elephant": ["African savanna elephant","African savanna elephants","African bush elephants","Loxodonta africana"]
+"African_bush_elephant": ["African savanna elephant","African savanna elephants","African bush elephants","Loxodonta africana"],
+"Second_Vatican_Council": ["Vatican II"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49200,7 +49203,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Wrangel_Island": ["place","island","geography","prehistory"],
 "Mezhyrich": ["place","archaeology","prehistory","site"],
 "Asian_elephant": ["animal","mammal","nature"],
-"African_bush_elephant": ["animal","mammal","nature"]
+"African_bush_elephant": ["animal","mammal","nature"],
+"Second_Vatican_Council": ["event","religion","catholic church","council"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
