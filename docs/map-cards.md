@@ -903,6 +903,28 @@ source names, their coordinates the gazetteer's (or Wikidata's), never typed. `c
 dashes say — with no dot (a route is drawn as a wall is: `isWall`), frames the window on them, keeps names off them, and
 writes the card's own name at `at` (or `label`). The `at` point only places the name.
 
+### Arrows and date boxes on a route (`arrows`, `tags`, 2026-12-12, on request)
+
+> wh-042 (*Homo sapiens*): "Instead of a table and a map of dots, create a map which displays the routes with arrows through which Homo sapiens are theorized to have settled different parts of the world. To these routes, in the atlas window, attach small boxes saying the approximate years in which they reached those locations."
+
+- **`arrows: true`** — each route ends in a gold arrowhead at its LAST point, pointing along its last leg (`paintRouteArrows`
+  in `atlas-windows.js`, written as `data-map-arrows`). A route that ends on the antimeridian (split there to cross it) gets
+  no head at the split. Order every route from its start to its end.
+- **`tags: [{ at: [lon, lat], text, dx, dy }]`** — small boxes the window draws LAST, over every name (`paintRouteTags`,
+  written as `data-map-tags`): plain text of at most 40 characters, no markup; centred `dx`, `dy` CSS pixels from the point
+  (default 0, at most 160 / 120), with a leader line and a dot back to it. Use the offsets to keep a box off an arrowhead.
+  Each date in a tag is a claim: the locator's `note` carries the footnote markers for every one.
+- **`routeStyles: ["", "w", "ws", "n", …]`**, one entry per route (2026-12-12, on request: "for routes that have only been crossed by
+  water, make the arrows and their lines blue"; "more arrows or smaller arrows"): `w` a sea crossing, its line and head blue on a navy
+  casing (`ROUTE_SEA`); `s` a small arrowhead; `n` no arrowhead — a land leg a sea leg carries on (split a route where it takes to the
+  sea), or a trunk a branch continues. Written as `data-map-route-styles`.
+- **`curve: true`** (same request: "more smoothly curved instead of being blocky with straight lines") draws every route as a
+  centripetal Catmull-Rom curve through its stops (`curveThrough`, in lon/lat, so a short leg never overshoots); the arrowhead
+  follows the curve's last 10 px.
+- Both are read only on a route locator (`cardLocator`). A tag is not drawn when its point is on the far side, near the rim
+  (`p[2] < 0.2`) or out of the window; its box is kept inside the window, off the window's controls and off every box already
+  drawn — its own offset, then mirrored, then pushed out — else it waits for a closer zoom. List the tags most important first.
+
 ### A group's `minus`, `overWar`, and a pack state's `rowYears` (2026-11-26, on request)
 
 > "In the atlas window, highlight the Roman Republic borders at the time of his death, with a secondary shade for the areas that he added to it." (`rm-343`)
@@ -922,3 +944,32 @@ writes the card's own name at `at` (or `label`). The `at` point only places the 
   `atlas-windows.js`), so a sea ring laid over a coast draws no seam across land. Only a border that crosses LAND needs authoring. Give every ring
   the same winding (the fill is non-zero). wh-436 keeps its land rings and adds four sea rings (the Aegean and Crete, the eastern Mediterranean and
   Cyprus, the central Mediterranean with Sicily, Sardinia and Corsica, the Balearics).
+
+## A locator's legend line and frame (`locator.note`, `locator.frame`, 2026-12-12, on request)
+
+> wh-001 (Prehistory): "Add the map you suggested. Ensure that Mesopotamia, Egypt, China, and Mesoamerica are highlighted as regions and not as dots."
+
+- `frame: [w, s, e, n]` — the box the window opens on, just fitting, for a locator whose shapes are wider than half the globe (four regions on
+  three continents would otherwise open on the middle of their box, the Atlantic). `cardLocator` reads it and `cardLocatorWindowHTML` writes it
+  to the same `data-map-frame` as `members.frame`; `atlas-windows.js` fits any window's frame now, not only a members window's. A card zoom still wins.
+- `note` — one line of legend above the window (`.loc-key`), saying what the shading is and where it comes from; `<i>` and EMPTY footnote markers
+  into the card's own sources are allowed (`sanitizeHTML`, numbered by `wireFootnotes`). The refinement audits count its markers (`S.unreferenced`).
+- **wh-001's shapes are derived, not drawn**: five rings from Cliopatria v0.2.0 (CC BY 4.0, already pinned in `.claude/atlas-build/sources.json`),
+  each the row current when its region's first writing appears — Sumerian City-States 3200 BCE, Early Dynastic Egypt 3000 BCE, Shang 1240 BCE,
+  Olmec 650 BCE, Zapotec 500 BCE — simplified (Douglas–Peucker at 0.04°) and rounded to 0.01°; the card cites Cliopatria as source 13 and Woods,
+  *Visible Language* (source 1) for the four inventions. Lomekwi is an `also` place with `role: "site"` (2026-12-12: the card's gold dot, as a birth place is drawn; `cardLocator`); the locator's own `name` is empty, so all four regions are the same italic `also` labels rather than one region in the Poster. `test-card-page-extras.js`.
+
+## An area across the globe's edge, and wh-051's ice sheets (`kind: "shelf"`, 2026-12-12, on request)
+
+- **A `shelf` area fills over land AND sea** (a `region` is masked to land) and draws no dot, so it is the kind for a thing that lay on both,
+  such as the ice sheets of the Last Glacial Maximum. The owner asked for wh-051's map with no dots at all.
+- **A ring that passes behind the globe is closed along the rim** (`addAreaPath` in `atlas/atlas-windows.js`): the ring is densified and
+  projected, and where it goes round the back the fill follows the visible rim between the exit and entry angles (the shorter arc), with a
+  ring that encloses a pole handled too. The OUTLINE is still stroked by `addPath`, so the rim is never drawn as a border. Before this, a
+  ring as large as the Laurentide or Antarctic ice sheet was filled across the face of the globe from its clipped edge.
+- **wh-051's rings are derived, not drawn**: the Northern Hemisphere's best estimate for the Last Glacial Maximum from Batchelor et al. 2019
+  (OSF data of a CC BY 4.0 article; the data deposit names no licence of its own), Patagonia from PATICE at 20 ka (Davies et al. 2020,
+  CC BY) and Antarctica from RAISED's 20 ka scenario A (Bentley et al. 2014, CC BY): unioned, simplified (Douglas–Peucker at 0.25°, the ring
+  split at its farthest point first) and rings under 40,000 km² dropped. Batchelor maps ice sheets over 50,000 km² only, so the Alps' ice
+  is not drawn. The card cites the three as sources 7, 13 and 14 in the locator's note.
+- **wh-084's woolly mammoth range is derived the same way, from fossils** (2026-12-12): the union of 400 km circles round every dated find in Nogués-Bravo et al. 2008's Dataset S1 (Eurasia, 1,275 radiocarbon dates, CC BY), Neotoma (taxon 6178) and the Paleobiology Database (both CC BY 4.0), plus the two Ural caves with painted mammoths (Dublyansky et al. 2021, CC BY; added on request so the Urals are not a false gap), closed by 6° (the Volga–Ural neck was a gap of the records, not of the animal), simplified at 0.3°. The card's note says it sketches where mammoths lived at some time, not a range at one moment. **A ring must stay inside -180…180**: a ring with longitudes past 180 is not drawn at all, so the range is split into two rings at the date line (their shared edge is a dashed seam along 180°, seen only when the globe is turned there).

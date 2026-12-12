@@ -135,7 +135,7 @@ function countIds(node) { const s = new Set(); (function w(n){ (n.cardIds||[]).f
 // part of it (docs/card-authoring.md "Questions").
 const N_EXTRA = 0;
 // mirrors SRC_MAX in app.js — more citations than this on one study card is a bibliography, not footnotes
-const SRC_MAX = 24;
+const SRC_MAX = 50;
 // the editorial floor, read out of app.js (SRC_TARGET) so the two can never disagree about what it is
 // …and PER CARD since Sep 2026: tiered by the card's difficulty, 1 → 9 … 5 → 5 (src-target.js slices it)
 const { srcTargetFor, SRC_TARGET_BY_PREFIX } = require("./src-target.js");

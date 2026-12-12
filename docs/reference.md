@@ -9830,6 +9830,11 @@ equal. `cardExampleHTML` draws it as `.card-example` directly under the Backgrou
 cells are DATA and are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card
 file. `serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
 lists or the `.card-example` rules: `node .claude/test-card-example.js`.
+**2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 40 characters), and a head or body cell may carry `<b>`, `<i>`, `<br>`
+and the card's empty footnote markers — restored after escaping, so nothing else in a cell is markup; the refinement audits count those markers
+(`greece-audit.js` `exMarks`). wh-003's "Two ways to divide it" pairs Europe's divisions of the Stone Age with Africa's; `test-card-page-extras.js` §5.
+Every head and body cell, the intro and the note are glossary-linked, ONE PASS EACH (`processAbstract`, after `linkOverviewGloss`), so a term the
+Background already linked is linked again in its row (wh-004's hominins); `test-card-page-extras.js` §7.
 
 ### Date line citations (2026-12-03)
 
@@ -9857,3 +9862,30 @@ On request: "for every geography collection card that is about a country, add a 
 ### The family explorer and families.js (2026-12-12)
 
 On request: "Implement 5. Explorer for all. Ensure family trees for card subjects in the same family are linked so that behind the scenes they refer to the same family tree rather than duplicating the trees for each card." The heavy per-card `family` tree of 2026-12-10 became ONE graph per family in `families.js` (lazy bundle `families`) and a LIGHT card pointer `family: "<family>:<person>"` (`cardFamilyRef`); `cardFamilyHTML` writes a placeholder, `mountCardFamily` (from `mountCardMaps`) loads the bundle, `famGraph` builds the family's edges and the person → cards index from the light field, `famMount` draws the explorer, `famRelation` names the focus's relation to the card's subject in neutral words, `famLines` draws the SVG lines. `check-families.js` (CI) validates the file and every pointer, and refuses the old object form. Re-run after touching any of these: `node .claude/test-family-explorer.js`. 📖 docs/family-trees.md.
+
+### A card read as a first-time reader: wh-001 (2026-12-12)
+
+On request ("one by one … read it as if you were a first-time reader … check all the gloss links"), starting with World History's first level-1 card.
+Three site-wide pieces came out of it; `.claude/test-card-page-extras.js` guards all three. Re-run after touching `glossRedirectsFor`,
+`cardAncientYear`, `mountCardBack`'s `opts.elab`, or `cardLocator`'s `note` / `frame`.
+
+- **Ancient mentions open ancient entries** (`GLOSS_REDIRECT_ANCIENT`): on a card whose subject begins (its timeline's start, else `cardStartYear`)
+  between a redirect's own year and 500 CE, "Egypt" opens Ancient_Egypt (from 3400 BCE), "Greece" Ancient_Greece (1500 BCE), "Rome" Ancient_Rome
+  (1000 BCE). The start, not the latest year, because an ancient object's line also says when it was found; the per-redirect year, because a site of
+  8600 BCE "in southern Egypt" means the land. Italy is left out (Roman_Italy or Ancient_Italy cannot be told apart by a date). A collection's own
+  `GLOSS_REDIRECT_IN` wins. Known limit: a modern clause on an ancient card ("Napoleon's campaign in Egypt" on the Rosetta Stone) is redirected too —
+  only the first mention links, and there an earlier "Egyptian" usually takes it.
+- **Think it through on the card page and Try ten cards** (`mountCardBack(inner, c, { elab: true })`), not only in a review session.
+- **A card quotes only a book on the Library's shelf** (2026-12-12, on request): an off-shelf quotation (Nyerup's "thick fog" of 1806) was tried
+  on wh-001 and withdrawn the same day; the card quotes Lucretius, Book 5 (letters came late, so "our age" sees back only "where reason shows us a footprint").
+- **A locator's `note` and `frame`** — docs/map-cards.md, last section.
+- **wh-003 (Stone Age), the next card**: the background put in time order, the Greek of Palaeolithic and Neolithic, Africa's Middle Stone Age told apart from
+  the Mesolithic; the Example table (above, `label`); Darwin's *Descent of Man* quoted; the number section's "Ended first c. 3300 BCE" (uncited) became
+  "Bronze Age c. 3300 BCE", pinned to Aşınmaz et al. by `dateCites`; a Cintegabelle handaxe as the picture.
+  Its third Think-it-through question became "Why does Africa use a different periodisation system than Europe and Asia?" (Malan 1957, Villa et al. 2012).
+- **wh-004 (human evolution)**: an Example table of eight members of the human family (dates from each species card's sources, brain sizes from Tattersall
+  2023 table 1); a point locator of key African finds (gold, role "site") and two Eurasian sites; Skull switched off (`GLOSS_OFF_CARD`: the entry is
+  written for archosaurs); hand links to Hominini, Omo_remains and Lactase_persistence; a new glossary term Chimpanzee; "Chimp split"; a free
+  silhouette after the "march of progress" (Zallinger's 1965 original is in copyright) captioned as the misleading picture it is.
+  **A card shows at most 50 sources** (`SRC_MAX`, 24 until 2026-12-12, raised on request): markers past the limit render as nothing and no checker says so — keep a card's list within it; the add helpers refuse more.
+- The refinement audits' Think-it-through rules follow docs/card-authoring.md: answers 12–120 words, no "Why" opener required (`W.not-why` retired).

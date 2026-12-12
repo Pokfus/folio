@@ -41,7 +41,7 @@ passed a checker.
 - Written separately from the background, not paraphrased: answer-vs-abstract 4-gram overlap aims under
   25% and is a fault at 50% or more.
 - The three ask about different things, and none asks what the card's own question already answers.
-- Each answer 12–60 words.
+- Each answer 12–120 words (12–60 until 2026-12-12); a question need not open "Why".
 - Factual claims carry markers with an EXPLICIT number, `<sup class="fn" data-fn="N"></sup>` — never a bare
   marker, which `wireFootnotes` would number ahead of the abstract's (the block sits above the Background).
   A source added for an answer goes in the card's list like any other. `card-links.js` refuses a bare or

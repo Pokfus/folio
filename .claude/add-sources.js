@@ -30,7 +30,7 @@ const root = path.join(__dirname, "..");
 const dataPath = path.join(root, "data.js");
 const glossPath = path.join(root, "glossary.js");
 const I18N_LANGS = ["es", "fr", "de", "it", "nl", "ru", "ar", "zh", "ja"];
-const SRC_MAX = 24;   // mirrors SRC_MAX in app.js
+const SRC_MAX = 50;   // mirrors SRC_MAX in app.js
 // the editorial bar, read out of app.js so the two can never disagree about what it is
 const APP_SRC = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
 // PER CARD since Sep 2026: tiered by difficulty (1 → 9 … 5 → 5), SRC_TARGET the floor — see src-target.js
