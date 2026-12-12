@@ -49093,17 +49093,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!rows.length) return "";
     const entries = langRowSpecs(rows).map((o) => o.entry).filter(Boolean);
     if (!entries.length) return "";
-    const cards = rows.reduce((n, r) => n + (r.cards || 0), 0);
+    /* WHERE TO BEGIN, not the whole (2026-12-12, on request: "the 11,000 number can be a bit daunting, so mention the card numbers of the
+       alphabet deck and the first vocabulary deck instead"): the first script deck of the catalogue (an alphabet, kana or "Sounds and
+       spelling" — SCRIPT_DECK_RX) and the first deck after it that is not one, each with its own figures. */
+    const first = rows.find((r) => SCRIPT_DECK_RX.test(r.file || "")) || null;
+    const vocab = rows.find((r) => r !== first && !SCRIPT_DECK_RX.test(r.file || "")) || null;
+    const deckBit = (r) => "<b>" + esc(langShortTitle(r.title, r.lang)) + "</b>, " + (r.cards || 0).toLocaleString("en-GB") + " cards";
+    const start = first && vocab ? "Begin with " + deckBit(first) + " on how the language is written and said, then " + deckBit(vocab) + (vocab.notes && vocab.notes !== vocab.cards ? " for its first " + vocab.notes.toLocaleString("en-GB") + " words" : "") + "."
+      : (first || vocab) ? "Begin with " + deckBit(first || vocab) + "." : "";
     const th = COLL_THEME[langCollId(lang)];
     const on = entries.every(isActive);
-    const n = rows.length;
     return '<section class="card-langpromo" aria-label="' + esc("Study " + lang) + '"' + (th ? ' style="--lp-bg:' + th.bg + '"' : "") + ">" +
       '<div class="lp-ic" aria-hidden="true">' + iconSvg("speech") + "</div>" +
       '<div class="lp-main">' +
         '<span class="label">Learn ' + esc(lang) + "</span>" +
-        '<p class="lp-text">Go further than the history and learn the language itself. Folio\'s <b>' + esc(lang) + "</b> collection holds " +
-          n + (n === 1 ? " deck" : " decks") + " and " + cards.toLocaleString("en-GB") + " cards, from its sounds and spelling to advanced reading. " +
-          "Add it to your home screen and a few new words join your daily review, studied with the same spaced repetition as this card.</p>" +
+        '<p class="lp-text">Go further than the history and learn the language itself with Folio\'s ' + esc(lang) + " collection. " + start + " " +
+          "Add it to your home screen and a few new cards join your daily review, studied with the same spaced repetition as this card.</p>" +
         '<button class="btn lp-add' + (on ? " on" : "") + '" type="button" data-langpromo="' + esc(lang) + '" data-entries="' + esc(entries.join(",")) + '" aria-pressed="' + (on ? "true" : "false") + '">' +
           langPromoLabel(lang, on) + "</button>" +
       "</div></section>";

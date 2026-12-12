@@ -908,7 +908,8 @@ the eight great roads out of Rome are the Itiner-e dataset's segments (CC BY 4.0
 that its `Itinerary` field tags with each road, chained from Rome, reprojected from EPSG:3395 and simplified (Douglas–Peucker, 0.015°),
 never drawn by hand; each road is named by an `also` entry with `label: true` placed in clear ground, since a name that touches a line
 is dropped, and the towns where the roads end are plain `also` dots at the segments' own end points; the window's note names
-no dataset (the owner: the source belongs in the Sources, not above the map). The table's lengths are the same segments' `Shape_Leng` summed.
+no dataset (the owner: the source belongs in the Sources, not above the map). Every route and wall is painted BEFORE the marks (`atlas-windows.js`), so a town's dot
+lies on top of the road that reaches it. The table's lengths are the same segments' `Shape_Leng` summed.
 
 ### Arrows and date boxes on a route (`arrows`, `tags`, 2026-12-12, on request)
 

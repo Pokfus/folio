@@ -133,6 +133,16 @@ const srv = http.createServer((rq, rs) => {
   check("rm-175's map draws the eight roads as routes", rr.n === 8, JSON.stringify(rr.n));
   check("…names the towns where the roads end", ["Brundisium", "Capua", "Castrum Truentinum", "Aternum", "Ariminum", "Placentia", "Pisae"].every((x) => rr.names.includes(x)), JSON.stringify(rr.names));
   check("…and its note names no dataset", await page.evaluate(() => { const n = document.querySelector("#cpgBack .card-loc"); return !!n && !/Itiner-e/.test(n.textContent); }));
+  const onTop = await page.evaluate(() => {
+    const m = document.querySelector(".card-loc .map-card"), cv = m && m.querySelector("canvas");
+    if (!m || !cv || !m._folioMap) return null;
+    const k = cv.width / cv.getBoundingClientRect().width, g = cv.getContext("2d");
+    return m._folioMap.boxes().marks.filter((x) => x.kind === "dot" || x.kind === "sib" || /dot/.test(x.kind)).map((x) => {
+      const cx = (x.box[0] + x.box[2]) / 2, cy = (x.box[1] + x.box[3]) / 2, d = g.getImageData(Math.round(cx * k), Math.round(cy * k), 1, 1).data;
+      return [x.kind, d[0], d[1], d[2]];
+    });
+  });
+  check("…and the towns' red dots are drawn over the roads, not under them", onTop && onTop.length >= 7 && onTop.every((q) => q[1] > 150 && q[2] < 110 && q[3] < 110), JSON.stringify(onTop));
   check("…and labels every road", ["Via Appia", "Via Latina", "Via Salaria", "Via Valeria", "Via Flaminia", "Via Aemilia", "Via Cassia", "Via Aurelia"].every((x) => rr.names.includes(x)), JSON.stringify(rr.names));
 
   await open("rm-179");
@@ -143,8 +153,9 @@ const srv = http.createServer((rq, rs) => {
   check("rm-179's picture is the 960px thumbnail", /\/960px-/.test(La.img), La.img);
   const lp = await page.evaluate(() => { const p = document.querySelector("#cpgBack .card-langpromo"); const b = p && p.querySelector(".lp-add"); return p ? { prev: p.previousElementSibling && p.previousElementSibling.className, text: p.textContent, btn: b.textContent, n: b.dataset.entries.split(",").length } : null; });
   check("rm-179 urges the Latin collection right under the Background", lp && /bg-collapse/.test(lp.prev) && /Latin/.test(lp.text) && lp.btn === "Add Latin to my home screen", JSON.stringify(lp));
-  const decks = await page.evaluate(() => (window.LANG_DECKS || []).filter((r) => r.lang === "Latin").length);
-  check("…its button carries every deck of the Latin collection and its figures are the catalogue's", lp && lp.n === decks && lp.text.includes(decks + " decks"), JSON.stringify({ n: lp && lp.n, decks }));
+  const cat = await page.evaluate(() => { const r = (window.LANG_DECKS || []).filter((x) => x.lang === "Latin"); const s = r.find((x) => /Sounds-and-Spelling/.test(x.file)), a = r.find((x) => /Latin-A1\./.test(x.file)); return { decks: r.length, total: r.reduce((n, x) => n + x.cards, 0), s: s.cards, a: a.cards }; });
+  check("…its button carries every deck of the Latin collection", lp && lp.n === cat.decks, JSON.stringify({ n: lp && lp.n, cat }));
+  check("…and it names the first two decks' own card counts, not the daunting total", lp && lp.text.includes(cat.s + " cards") && lp.text.includes(cat.a.toLocaleString("en-GB") + " cards") && !lp.text.includes(cat.total.toLocaleString("en-GB")), lp && lp.text);
   await page.click("#cpgBack .lp-add");
   await page.waitForTimeout(300);
   const lpOn = await page.evaluate(() => { const b = document.querySelector("#cpgBack .lp-add"); return { pressed: b.getAttribute("aria-pressed"), text: b.textContent }; });

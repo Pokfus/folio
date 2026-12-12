@@ -9760,8 +9760,9 @@ layout as an update ("Card layout updated" in the popup).
 > collection for Latin that we have. That means one simple button they can click to add it to their home screen. And a brief paragraph explaining."
 
 A curated card may carry the LIGHT field `langPromo: "<language>"`, a `lang` of `LANG_DECKS`. `cardLangPromoHTML` (app.js) then draws a
-section directly under the Background: the language's banner colour (`COLL_THEME`), a short paragraph whose deck and card counts are read
-off the catalogue, and ONE button that adds or removes exactly the entries the Collections page's language banner adds (`langRowSpecs`,
+section directly under the Background: the language's banner colour (`COLL_THEME`), a short paragraph naming where to begin — the first script deck (an
+alphabet, kana or "Sounds and spelling", `SCRIPT_DECK_RX`) and the first word deck after it, each with its own card count read off the
+catalogue (never the whole collection's total, which the owner found daunting), and ONE button that adds or removes exactly the entries the Collections page's language banner adds (`langRowSpecs`,
 like `data-langadd`; nothing is downloaded until the reader studies). `refreshAddButtons` keeps it in step with every other + on the page.
 A language the catalogue does not carry draws nothing. Guarded by `.claude/test-rome-card-extras.js` (rm-179).
 

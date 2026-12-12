@@ -1032,6 +1032,21 @@
       for (const fa of faceAt) { const nm = gameCapFirst(fa[2]); if (nm) placeName(nm, (fa[3] ? "italic " : "") + "500 11px " + areaFont, (w) => [centred(fa[0], fa[1], w, 7), centred(fa[0], fa[1] - 14, w, 7), centred(fa[0], fa[1] + 14, w, 7)], {}); }
       lastBoxes = { names: nameBoxes.map((q) => ({ text: q.text, own: q.own, box: q.box.slice() })), marks: markBoxes.map((m) => ({ kind: m.kind, box: m.box.slice() })), dropped: droppedNames.slice(), ctl: ctlR ? ctlR.slice() : null, scale: sb ? { text: sb.text, px: sb.len, box: sb.box.slice() } : null };
       // ---- drawing: the marks, then the names ----
+      /* The routes and a wall's stretches come BEFORE the marks (2026-12-12, on request, rm-175: "ensure that the dots of the cities are displayed on top
+         of the roads rather than the other way around"), so a town at a road's end is never covered by the line that reaches it. */
+      if (locRoutes && locKind === "wall") {   // a wall of several stretches (cnh-722, the Great Wall): each stretch drawn as a spine is, solid gold on a dark casing
+        ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of locRoutes) addPath(ctx, api, r, false);
+        ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.lineWidth = 6.5; ctx.stroke();
+        ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 3.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 6; ctx.stroke(); ctx.restore();
+      } else if (locRoutes) {   // a route: each line dashed, gold on a dark casing (the stops joined in order — schematic, which the dashes say)
+        for (const sea of [false, true]) {   // land legs gold on a dark casing; sea crossings blue on a navy one
+          const rs = locDraw.filter((r, i) => (locStyles[i] || "").includes("w") === sea); if (!rs.length) continue;
+          ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of rs) addPath(ctx, api, r, false);
+          ctx.setLineDash([7, 5]); ctx.strokeStyle = sea ? ROUTE_SEA.casing : "rgba(60,40,0,.75)"; ctx.lineWidth = 4.6; ctx.stroke();
+          ctx.strokeStyle = sea ? ROUTE_SEA.fill : "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.4; ctx.stroke(); ctx.restore();
+        }
+        if (locArrows) paintRouteArrows(ctx, api);
+      }
       if (sibOf && !isWar) {
         for (const sa of sibAt) {
           if (sa[3] === "battle") paintSwords(ctx, sa[0], sa[1], 6.5);
@@ -1048,19 +1063,6 @@
         if (anchorAt) { const q = 4.4; ctx.fillStyle = "rgba(200,69,60,.92)"; ctx.fillRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.strokeRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); }
       }
       if (ownLines) { ctx.save(); ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); for (const ln of ownLines) addPath(ctx, api, ln, false); ctx.stroke(); ctx.restore(); }
-      if (locRoutes && locKind === "wall") {   // a wall of several stretches (cnh-722, the Great Wall): each stretch drawn as a spine is, solid gold on a dark casing
-        ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of locRoutes) addPath(ctx, api, r, false);
-        ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.lineWidth = 6.5; ctx.stroke();
-        ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 3.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 6; ctx.stroke(); ctx.restore();
-      } else if (locRoutes) {   // a route: each line dashed, gold on a dark casing (the stops joined in order — schematic, which the dashes say)
-        for (const sea of [false, true]) {   // land legs gold on a dark casing; sea crossings blue on a navy one
-          const rs = locDraw.filter((r, i) => (locStyles[i] || "").includes("w") === sea); if (!rs.length) continue;
-          ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of rs) addPath(ctx, api, r, false);
-          ctx.setLineDash([7, 5]); ctx.strokeStyle = sea ? ROUTE_SEA.casing : "rgba(60,40,0,.75)"; ctx.lineWidth = 4.6; ctx.stroke();
-          ctx.strokeStyle = sea ? ROUTE_SEA.fill : "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.4; ctx.stroke(); ctx.restore();
-        }
-        if (locArrows) paintRouteArrows(ctx, api);
-      }
       if (locSpine && isWall) {   // a wall: one thick line, gold on a dark casing, so it reads over land and relief at any zoom
         ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); addPath(ctx, api, locSpine, false);
         ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.lineWidth = 6.5; ctx.stroke();
