@@ -903,6 +903,12 @@ source names, their coordinates the gazetteer's (or Wikidata's), never typed. `c
 dashes say — with no dot (a route is drawn as a wall is: `isWall`), frames the window on them, keeps names off them, and
 writes the card's own name at `at` (or `label`). The `at` point only places the name.
 
+A route may also be a TRACED road (2026-12-12, on request, `rm-175`: "draw the main roads themselves and add labels to the roads"):
+the eight great roads out of Rome are the Itiner-e dataset's segments (CC BY 4.0, Zenodo 10.5281/zenodo.17122148; the card cites it)
+that its `Itinerary` field tags with each road, chained from Rome, reprojected from EPSG:3395 and simplified (Douglas–Peucker, 0.015°),
+never drawn by hand; each road is named by an `also` entry with `label: true` placed in clear ground, since a name that touches a line
+is dropped. The table's lengths are the same segments' `Shape_Leng` summed.
+
 ### Arrows and date boxes on a route (`arrows`, `tags`, 2026-12-12, on request)
 
 > wh-042 (*Homo sapiens*): "Instead of a table and a map of dots, create a map which displays the routes with arrows through which Homo sapiens are theorized to have settled different parts of the world. To these routes, in the atlas window, attach small boxes saying the approximate years in which they reached those locations."
