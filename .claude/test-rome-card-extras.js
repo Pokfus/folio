@@ -131,6 +131,8 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(3000);
   const rr = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"); const m = document.querySelector(".card-loc .map-card"); return { n: h ? h.getAttribute("data-map-routes").split(";").length : 0, names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
   check("rm-175's map draws the eight roads as routes", rr.n === 8, JSON.stringify(rr.n));
+  check("…names the towns where the roads end", ["Brundisium", "Capua", "Castrum Truentinum", "Aternum", "Ariminum", "Placentia", "Pisae"].every((x) => rr.names.includes(x)), JSON.stringify(rr.names));
+  check("…and its note names no dataset", await page.evaluate(() => { const n = document.querySelector("#cpgBack .card-loc"); return !!n && !/Itiner-e/.test(n.textContent); }));
   check("…and labels every road", ["Via Appia", "Via Latina", "Via Salaria", "Via Valeria", "Via Flaminia", "Via Aemilia", "Via Cassia", "Via Aurelia"].every((x) => rr.names.includes(x)), JSON.stringify(rr.names));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
