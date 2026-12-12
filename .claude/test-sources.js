@@ -104,6 +104,8 @@ function seedCards(page, src, abstract) {
         v = next;
         // a card that still carries its prose inline (a community card) is seeded here
         (next || []).forEach((c) => { if (c && c.abstract) { c.sources = s.slice(); c.abstract = a; } });
+        // a locator's legend line cites the card's REAL list by number (cardLocator `note`, wh-001): with the seeded list it would point at the wrong entry
+        (next || []).forEach((c) => { if (c && c.locator && c.locator.note) c.locator.note = ""; });
       },
     });
     // …and every curated card, whose prose arrives later, is seeded on the way in
