@@ -244,22 +244,24 @@ const srv = http.createServer((rq, rs) => {
       all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
       quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
       map: !!host,
+      area: host ? (host.getAttribute("data-map-area") || "").split(";").filter(Boolean).length : 0,
     };
   });
   check("wh-117's table: where domestication began, eleven rows, every footnote one of its 16 sources", dm.label === "Where domestication began" && dm.rows === 11 && dm.fns.length >= 11 && dm.fns.every((x) => x >= 1 && x <= 16), JSON.stringify(dm).slice(0, 200));
   check("wh-117 quotes Darwin on unconscious selection", /which may be called Unconscious/.test(dm.quote), dm.quote.slice(0, 60));
-  check("wh-117 has a map window", dm.map);
+  check("wh-117's map shades its ten centres as regions, not dots", dm.map && dm.area === 10, String(dm.area));
   check("wh-117 links Last_Glacial_Period, Selective_breeding, Capture_myopathy and Legume, not Netherlands, Germany, Ice_Age or the Ottoman millet", ["Last_Glacial_Period", "Selective_breeding", "Capture_myopathy", "Legume"].every((k) => dm.all.includes(k)) && !["Netherlands", "Germany", "Ice_Age", "Millet_(Ottoman_Empire)"].some((k) => dm.all.includes(k)), JSON.stringify(dm.all));
-  /* 16. wh-124 (2026-12-12): Joshua 6:20 from the King James Bible, the plastered-skull sites on the map, the tower and the skulls linked, not Water */
+  /* 16. wh-124 (2026-12-12): Joshua 6:20 from the King James Bible, Jericho alone on the map (on request), the tower and the skulls linked, not Water */
   await open("wh-124");
   const jr = await page.evaluate(() => ({
     all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
     quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
     note: (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "",
     map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+    also: ((((window.CARD_DATA || []).find((c) => c.id === "wh-124") || {}).locator || {}).also || []).length,
   }));
   check("wh-124 quotes Joshua 6:20: the wall fell down flat", /the wall fell down flat/.test(jr.quote), jr.quote.slice(0, 60));
-  check("wh-124's map names the plastered-skull sites", jr.map && /Kfar HaHoresh/.test(jr.note) && /Çatalhöyük/.test(jr.note), jr.note.slice(0, 80));
+  check("wh-124's map shows Jericho alone: no other place, no legend line", jr.map && !jr.note && jr.also === 0, JSON.stringify([jr.note.slice(0, 60), jr.also]));
   check("wh-124 links Tower_of_Jericho and Plastered_human_skulls, not Water", ["Tower_of_Jericho", "Plastered_human_skulls"].every((k) => jr.all.includes(k)) && !jr.all.includes("Water"), JSON.stringify(jr.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
