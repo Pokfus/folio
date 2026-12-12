@@ -13,6 +13,8 @@
      4. rm-060 (Romulus): a table of the institutions tradition credited to him; Rome in the card's gold with the towns he fought —
         Antemnae, Crustumerium, Fidenae, Veii — as plain red dots; "Senate" opens the Roman Senate, not the generic entry; a 960px picture;
         its family tree's sources in the card's own list.
+     5. rm-091 (Roman Republic): Polybius's three powers as a table; Rome's borders from Cliopatria in place of a hand-drawn outline that took
+        in Egypt, opening in 44 BCE with a timeline from 509 to 27 BCE; "senate" and "constitution" open the Roman entries; a linked credit.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -102,6 +104,15 @@ const srv = http.createServer((rq, rs) => {
   check("rm-060's map names Rome and the four towns", ["Rome", "Antemnae", "Fidenae", "Crustumerium", "Veii"].every((n) => r6.includes(n)), JSON.stringify(r6));
   const loc6 = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "rm-060"); return c && c.locator; });
   check("…the towns are plain dots, not the card's gold (no role)", loc6 && loc6.also.length === 4 && loc6.also.every((a) => !a.role && !a.label), JSON.stringify(loc6 && loc6.also));
+
+  await open("rm-091");
+  const k = await facts();
+  check("rm-091 has Polybius's three powers: consuls, Senate, people", k.label === "Three powers in one state" && k.rows.map((r) => r[0]).join() === "The consuls,The Senate,The people", JSON.stringify(k.rows.map((r) => r[0])));
+  check("rm-091's senate and constitution open the Roman entries", k.links.includes("senate=Roman_Senate") && k.links.includes("constitution=Constitution_of_the_Roman_Republic"), JSON.stringify(k.links));
+  check("rm-091's picture is the 960px thumbnail, its credit linked", /\/960px-/.test(k.img) && await page.evaluate(() => /commons\.wikimedia\.org\/wiki\/File:Anonymous_Rome/.test(document.querySelector("#cpgBack").innerHTML)), k.img);
+  const w9 = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "rm-091"); const h = document.querySelector("#cpgBack .card-loc [data-map-groups]"); return { area: !!(c.locator && c.locator.area), groups: h ? h.getAttribute("data-map-groups") : "", span: h ? h.getAttribute("data-map-span") : "", year: h ? h.getAttribute("data-map-year") : "" }; });
+  check("rm-091's map is Rome's Cliopatria borders with a timeline, no hand-drawn outline", !w9.area && w9.groups === "pol:rome" && w9.span === "-509,-27" && w9.year === "-44", JSON.stringify(w9));
+  check("…and Cliopatria is cited in the card's Sources", await page.evaluate(() => /Cliopatria/.test(document.querySelector("#cpgBack .src-note").textContent)));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
