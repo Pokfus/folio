@@ -114,6 +114,13 @@ const srv = http.createServer((rq, rs) => {
   check("rm-091's map is Rome's Cliopatria borders with a timeline, no hand-drawn outline", !w9.area && w9.groups === "pol:rome" && w9.span === "-509,-27" && w9.year === "-44", JSON.stringify(w9));
   check("…and Cliopatria is cited in the card's Sources", await page.evaluate(() => /Cliopatria/.test(document.querySelector("#cpgBack .src-note").textContent)));
 
+  await open("rm-119");
+  const L = await facts();
+  check("rm-119 has the legion over time, Romulus first and the Late Empire last", L.label === "The legion over time" && L.rows.length === 8 && /^Romulus/.test(L.rows[0][0]) && /^Late Empire/.test(L.rows[7][0]), JSON.stringify(L.rows.map((r) => r[0])));
+  check("…its cells link hastati, triarii, velites and pilum, and no horse, republic or Greece", ["hastati=Hastati", "triarii=Triarii", "velites=Velites", "pilum=Pilum"].every((x) => L.cellLinks.includes(x)) && !L.cellLinks.some((x) => /=(Horse|Republic|Ancient_Greece)$/.test(x)), JSON.stringify(L.cellLinks));
+  check("rm-119's number section gives the strength", await page.evaluate(() => /Strength given/.test(document.querySelector("#cpgBack").textContent)));
+  check("rm-119's 300 horse is not the animal", !L.links.includes("horse=Horse"), JSON.stringify(L.links));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
