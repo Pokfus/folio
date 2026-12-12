@@ -9879,4 +9879,10 @@ Three site-wide pieces came out of it; `.claude/test-card-page-extras.js` guards
 - **wh-003 (Stone Age), the next card**: the background put in time order, the Greek of Palaeolithic and Neolithic, Africa's Middle Stone Age told apart from
   the Mesolithic; the Example table (above, `label`); Darwin's *Descent of Man* quoted; the number section's "Ended first c. 3300 BCE" (uncited) became
   "Bronze Age c. 3300 BCE", pinned to Aşınmaz et al. by `dateCites`; a Cintegabelle handaxe as the picture.
+  Its third Think-it-through question became "Why does Africa use a different periodisation system than Europe and Asia?" (Malan 1957, Villa et al. 2012).
+- **wh-004 (human evolution)**: an Example table of eight members of the human family (dates from each species card's sources, brain sizes from Tattersall
+  2023 table 1); a point locator of key African finds (gold, role "site") and two Eurasian sites; Skull switched off (`GLOSS_OFF_CARD`: the entry is
+  written for archosaurs); hand links to Hominini, Omo_remains and Lactase_persistence; a new glossary term Chimpanzee; "Chimp split"; a free
+  silhouette after the "march of progress" (Zallinger's 1965 original is in copyright) captioned as the misleading picture it is.
+  **A card shows at most 24 sources** (`SRC_MAX`): markers 25 and 26 rendered as nothing and no checker said so — keep a card's list to 24.
 - The refinement audits' Think-it-through rules follow docs/card-authoring.md: answers 12–120 words, no "Why" opener required (`W.not-why` retired).

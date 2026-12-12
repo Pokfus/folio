@@ -93,10 +93,26 @@ const srv = http.createServer((rq, rs) => {
   });
   check("wh-003's table is labelled by its own label, not 'Example'", t.label === "Two ways to divide it", t.label);
   check("…five rows, the division names bold", t.rows === 5 && t.bold === 8, JSON.stringify(t));
-  check("…and its cells' footnote markers are numbered with the card's sources", t.fns.length === 8 && t.fns.every((x) => /^\d+$/.test(x)) && t.fns.includes("17"), JSON.stringify(t.fns));
+  check("…and its cells' footnote markers are numbered with the card's sources", t.fns.length === 8 && t.fns.every((x) => /^\d+$/.test(x)) && t.fns.includes("16"), JSON.stringify(t.fns));
   check("…with no markup shown as text", !t.escaped);
   check("wh-003 quotes Darwin from the Library", /grinding chipped flints/.test(t.quote), t.quote.slice(0, 60));
-  check("wh-003's Bronze Age row cites source 14 only (dateCites)", /3300 BCE\s*14$/.test(t.bronze.trim()), t.bronze);
+  check("wh-003's Bronze Age row cites source 13 only (dateCites)", /3300 BCE\s*13$/.test(t.bronze.trim()), t.bronze);
+  /* 6. wh-004: the family table, Skull switched off, the hand links, the Chimpanzee term, the number section's pinned citation */
+  await open("wh-004");
+  const h = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const all = [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k);
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      nsrc: document.querySelectorAll("#cpgBack .sources li, #cpgBack .src-list li").length,
+      all, sp: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).find((x) => /300,000/.test(x)) || "",
+    };
+  });
+  check("wh-004's table: the human family, eight rows", h.label === "The human family, oldest first" && h.rows === 8, JSON.stringify(h).slice(0, 200));
+  check("…every footnote in it resolves to one of the card's 24 sources", h.fns.length > 20 && h.fns.every((n) => n >= 1 && n <= 24), JSON.stringify(h.fns));
+  check("wh-004 links no Skull (the archosaur entry), but Omo_remains, Lactase_persistence, Hominini and Chimpanzee", !h.all.includes("Skull") && ["Omo_remains", "Lactase_persistence", "Hominini", "Chimpanzee"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
+  check("wh-004's 'Our species' row cites source 2 only", /years ago\s*2$/.test(h.sp.trim()), h.sp);
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

@@ -15475,7 +15475,8 @@ window.GLOSSARY = {
 "Utsunomiya": "",
 "Okayama": "",
 "Fukushima_(city)": "",
-"Zapotec_script": ""
+"Zapotec_script": "",
+"Chimpanzee": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33282,7 +33283,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Niigata_(city)": ["Niigata"],
 "Nagano_(city)": ["Nagano"],
 "Fukushima_(city)": ["Fukushima"],
-"Zapotec_script": ["Zapotec glyphs","Zapotec writing","Zapotec hieroglyphs"]
+"Zapotec_script": ["Zapotec glyphs","Zapotec writing","Zapotec hieroglyphs"],
+"Chimpanzee": ["chimpanzees","chimp","chimps","Pan troglodytes"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49104,7 +49106,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Utsunomiya": ["place","city","geography","capital","japan","kanto"],
 "Okayama": ["place","city","geography","capital","japan","chugoku"],
 "Fukushima_(city)": ["place","city","geography","capital","japan","tohoku"],
-"Zapotec_script": ["writing","script","mesoamerica","archaeology","language"]
+"Zapotec_script": ["writing","script","mesoamerica","archaeology","language"],
+"Chimpanzee": ["animal","primate","great ape","evolution","africa"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
