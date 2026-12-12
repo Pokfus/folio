@@ -229,7 +229,7 @@ const srv = http.createServer((rq, rs) => {
       area: host ? (host.getAttribute("data-map-area") || "").split(";").length : 0,
     };
   });
-  check("wh-084's table: from Beringia to Wrangel Island, eight rows, every footnote one of its 18 sources", wm.label === "From Beringia to Wrangel Island" && wm.rows === 8 && wm.fns.length >= 8 && wm.fns.every((x) => x >= 1 && x <= 18), JSON.stringify(wm).slice(0, 200));
+  check("wh-084's table: from Beringia to Wrangel Island, eight rows, every footnote one of its 19 sources", wm.label === "From Beringia to Wrangel Island" && wm.rows === 8 && wm.fns.length >= 8 && wm.fns.every((x) => x >= 1 && x <= 19), JSON.stringify(wm).slice(0, 200));
   check("wh-084 quotes Jefferson asking why he inserts the mammoth", /why I insert the mammoth/.test(wm.quote), wm.quote.slice(0, 60));
   check("wh-084's map shades the fossil range in two rings split at the date line", wm.area === 2, String(wm.area));
   check("wh-084 links Mammoth_steppe, Wrangel_Island, Mezhyrich, Asian_elephant and African_bush_elephant, not Asia or Savanna", ["Mammoth_steppe", "Wrangel_Island", "Mezhyrich", "Asian_elephant", "African_bush_elephant"].every((k) => wm.all.includes(k)) && !["Asia", "Savanna"].some((k) => wm.all.includes(k)), JSON.stringify(wm.all));
