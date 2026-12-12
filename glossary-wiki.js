@@ -285,6 +285,7 @@ window.GLOSSARY_WIKI = {
 "Mesopotamian_religion": "Ancient Mesopotamian religion",
 "Messana": "Messina",
 "Metacom": "Metacomet",
+"Mezhyrich": "Mezhyrich, Cherkasy Oblast",
 "Mid-20th_century_baby_boom": "Mid-20th-century baby boom",
 "Middle-income_trap": "Middle income trap",
 "Military_Administration_in_France_(Nazi_Germany)": "German military administration in occupied France during World War II",

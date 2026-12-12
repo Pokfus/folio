@@ -15502,7 +15502,12 @@ window.GLOSSARY = {
 "Stellmoor": "",
 "Arrowhead": "",
 "Sub-Saharan_Africa": "",
-"Yew": ""
+"Yew": "",
+"Mammoth_steppe": "",
+"Wrangel_Island": "",
+"Mezhyrich": "",
+"Asian_elephant": "",
+"African_bush_elephant": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33336,7 +33341,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Grotte_Mandrin": ["Mandrin","Mandrin cave"],
 "Arrowhead": ["arrowheads","arrow point","arrow points"],
 "Sub-Saharan_Africa": ["sub-Saharan Africa","sub-Saharan"],
-"Yew": ["yew","yews","Taxus baccata","yew tree"]
+"Yew": ["yew","yews","Taxus baccata","yew tree"],
+"Mammoth_steppe": ["steppe-tundra","steppe–tundra","mammoth-steppe"],
+"Wrangel_Island": ["Wrangel"],
+"Mezhyrich": ["Mezhyrich site","Mezhirich"],
+"Asian_elephant": ["Asian elephants","Elephas maximus"],
+"African_bush_elephant": ["African savanna elephant","African savanna elephants","African bush elephants","Loxodonta africana"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49185,7 +49195,12 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Stellmoor": ["place","archaeology","prehistory","site"],
 "Arrowhead": ["object","archaeology","prehistory","technology"],
 "Sub-Saharan_Africa": ["place","region","geography"],
-"Yew": ["plant","nature","botany"]
+"Yew": ["plant","nature","botany"],
+"Mammoth_steppe": ["place","ecology","prehistory","landscape"],
+"Wrangel_Island": ["place","island","geography","prehistory"],
+"Mezhyrich": ["place","archaeology","prehistory","site"],
+"Asian_elephant": ["animal","mammal","nature"],
+"African_bush_elephant": ["animal","mammal","nature"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

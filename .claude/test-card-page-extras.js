@@ -216,6 +216,23 @@ const srv = http.createServer((rq, rs) => {
   check("wh-082 quotes the Odyssey: Odysseus strings the great bow", /without effort did Odysseus string the great bow/.test(bw.quote), bw.quote.slice(0, 60));
   check("wh-082 has a map window", bw.map);
   check("wh-082 links Fa-Hien_Lena, Grotte_Mandrin, Stellmoor, Sub-Saharan_Africa, Arrowhead and Yew, not Faxian or Sahara", ["Fa-Hien_Lena", "Grotte_Mandrin", "Stellmoor", "Sub-Saharan_Africa", "Arrowhead", "Yew"].every((k) => bw.all.includes(k)) && !["Faxian", "Sahara"].some((k) => bw.all.includes(k)), JSON.stringify(bw.all));
+  /* 14. wh-084 (2026-12-12): the mammoth's dated steps, Jefferson on the mammoth, the fossil range on the map, the new terms, not the continents */
+  await open("wh-084");
+  const wm = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const host = document.querySelector("#cpgBack .card-loc .map-card");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      area: host ? (host.getAttribute("data-map-area") || "").split(";").length : 0,
+    };
+  });
+  check("wh-084's table: from Beringia to Wrangel Island, eight rows, every footnote one of its 18 sources", wm.label === "From Beringia to Wrangel Island" && wm.rows === 8 && wm.fns.length >= 8 && wm.fns.every((x) => x >= 1 && x <= 18), JSON.stringify(wm).slice(0, 200));
+  check("wh-084 quotes Jefferson asking why he inserts the mammoth", /why I insert the mammoth/.test(wm.quote), wm.quote.slice(0, 60));
+  check("wh-084's map shades the fossil range in two rings split at the date line", wm.area === 2, String(wm.area));
+  check("wh-084 links Mammoth_steppe, Wrangel_Island, Mezhyrich, Asian_elephant and African_bush_elephant, not Asia or Savanna", ["Mammoth_steppe", "Wrangel_Island", "Mezhyrich", "Asian_elephant", "African_bush_elephant"].every((k) => wm.all.includes(k)) && !["Asia", "Savanna"].some((k) => wm.all.includes(k)), JSON.stringify(wm.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");
