@@ -4,6 +4,9 @@
      1. rm-052 (founding of Rome): an example table of the founding years by whose count — Timaeus, Varro, Cato, Polybius,
         Fabius Pictor, Cincius and modern archaeology — with footnotes and glossary links in its cells; Plutarch's "Tuscany"
         hand-linked to the Etruscans, not today's region; the Plutarch quotation kept; the picture a 960px thumbnail.
+     2. rm-053 (Romulus and Remus): the everyday "water" and "birds" and the language "Greek" link nothing (GLOSS_OFF_CARD); the card
+        points at Romulus in the Roman gods' family tree, so the explorer shows the twins with Mars and Rhea Silvia; a 960px picture
+        whose caption names no photographer.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -54,6 +57,16 @@ const srv = http.createServer((rq, rs) => {
   check("rm-052's Tuscany opens the Etruscans, not today's region", d.links.includes("Tuscany=Etruscan_civilisation") && !d.links.includes("Tuscany=Tuscany"), JSON.stringify(d.links.filter((x) => /Tuscany/.test(x))));
   check("rm-052 keeps Plutarch's quotation on the Parilia", /called it Parilia/.test(d.quote), d.quote.slice(0, 60));
   check("rm-052's picture is the 960px thumbnail", /\/960px-/.test(d.img), d.img);
+
+  await open("rm-053");
+  const e = await facts();
+  check("rm-053 links no everyday water or birds, and no Greek for the language", !e.links.some((x) => /=(Water|Bird|Ancient_Greece)$/.test(x)), JSON.stringify(e.links));
+  check("…and keeps its real links (Vestal Virgin, Mars, Aventine)", ["Vestal Virgin=Vestal_Virgin", "Mars=Mars_(mythology)", "Aventine=Aventine_Hill"].every((x) => e.links.includes(x)), JSON.stringify(e.links));
+  check("rm-053's picture is the 960px thumbnail", /\/960px-/.test(e.img), e.img);
+  check("…and its caption names no photographer", await page.evaluate(() => !/Raddato/.test((document.querySelector("#cpgBack figcaption, #cpgBack .img-desc") || {}).textContent || "")));
+  await page.waitForFunction(() => document.querySelector("#cpgBack .fam, #cpgBack [class*=fam]"), null, { timeout: 30000 }).catch(() => {});
+  const fam = await page.evaluate(() => { const r = document.querySelector("#cpgBack [class*=fam]"); return r ? r.textContent : ""; });
+  check("rm-053 shows the family explorer with Remus, Romulus, Mars and Silvia", /Remus/.test(fam) && /Romulus/.test(fam) && /Mars/.test(fam) && /Silvia/.test(fam), fam.slice(0, 120));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
