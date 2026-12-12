@@ -230,7 +230,10 @@ function audit(c) {
   const whyMarks = (Array.isArray(c.why) ? c.why : []).flatMap((w) => markers(w && w.a));
   /* a family tree cites its sources by number in `family.cite` (docs/family-trees.md), not by a marker */
   const famMarks = c.family && Array.isArray(c.family.cite) ? c.family.cite.filter(Number.isInteger) : [];
-  const allMarks = markers(c.abstract).concat(whyMarks, famMarks);
+  /* …and a locator's legend line and an off-shelf quotation cite by marker or number too (2026-12-12, wh-001's Cliopatria source and Nyerup's passage) */
+  const locMarks = c.locator && typeof c.locator.note === "string" ? markers(c.locator.note) : [];
+  const quoteMarks = c.quote && !c.quote.book && Number(c.quote.fn) > 0 ? [Number(c.quote.fn)] : [];
+  const allMarks = markers(c.abstract).concat(whyMarks, famMarks, locMarks, quoteMarks);
   src.forEach((_, i) => { if (allMarks.indexOf(i + 1) < 0) finding(out, "S.unreferenced", "source " + (i + 1) + " is pointed at by no marker"); });
   const subj = String(c.answerText || "").toLowerCase();
   const modern = {}, ancient = {};
@@ -275,8 +278,9 @@ function audit(c) {
   why.forEach((w, i) => {
     if (!w || typeof w.a !== "string") return;
     const n = qWords(w.a);
-    if (n < 12 || n > 60) finding(out, "W.length", "answer " + (i + 1) + " is " + n + " words (12–60)");
-    if (!/^why\b/i.test(String(w.q || ""))) finding(out, "W.not-why", "question " + (i + 1) + " does not open \"Why\" (usually should)");
+    /* 12–120 words, and no "Why" opener (2026-12-12, on request): the owner's newcomer rewrite answers at about 100–120 words and its
+       questions need not open "Why" (docs/card-authoring.md "Why"); the old 12–60 cap and the W.not-why lead flagged every rewritten set. */
+    if (n < 12 || n > 120) finding(out, "W.length", "answer " + (i + 1) + " is " + n + " words (12–120)");
     const mk = markers(w.a);
     if (!mk.length) finding(out, "W.no-marker", "answer " + (i + 1) + " carries no citation marker");
     if (mk.some((x) => !(x > 0))) finding(out, "W.bare-marker", "answer " + (i + 1) + " has a marker with no number");

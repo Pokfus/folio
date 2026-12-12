@@ -176,7 +176,8 @@
     const memSpan = memYear != null && host.getAttribute("data-map-span") ? host.getAttribute("data-map-span").split(",").map(Number).filter((v) => isFinite(v)) : null;
     /* a members window's FRONT timeline (2026-12-10, app.js cardMembers `front`): the Second World War front's plates between two dates (YYYYMMDD), from the whole history */
     /* A MEMBERS WINDOW'S OWN FRAME (2026-12-10, us-239): `members.frame` [w, s, e, n] is the box it opens on, just fitting — for a group whose modern `keys` are far wider than its year's borders (the United States of 1796 against today's, Alaska included) */
-    const memFrame = isMembers && host.getAttribute("data-map-frame") ? host.getAttribute("data-map-frame").split(",").map(Number) : null;
+    /* a members window's frame, or a locator's (app.js cardLocator `frame`, 2026-12-12) */
+    const memFrame = host.getAttribute("data-map-frame") ? host.getAttribute("data-map-frame").split(",").map(Number) : null;
     const memFront = memYear != null && host.getAttribute("data-map-front") ? host.getAttribute("data-map-front").split(",").map(Number).filter((v) => isFinite(v)) : null;
     const readPts = (a) => (a ? a.trim().split(/\s+/).map((q) => q.split(",").map(Number)).filter((q) => q.length === 2 && isFinite(q[0]) && isFinite(q[1])) : null);
     const readRings = (a) => { if (!a) return null; const out = String(a).split(";").map((r) => readPts(r)).filter((r) => r && r.length >= 3); return out.length ? out : null; };

@@ -922,3 +922,17 @@ writes the card's own name at `at` (or `label`). The `at` point only places the 
   `atlas-windows.js`), so a sea ring laid over a coast draws no seam across land. Only a border that crosses LAND needs authoring. Give every ring
   the same winding (the fill is non-zero). wh-436 keeps its land rings and adds four sea rings (the Aegean and Crete, the eastern Mediterranean and
   Cyprus, the central Mediterranean with Sicily, Sardinia and Corsica, the Balearics).
+
+## A locator's legend line and frame (`locator.note`, `locator.frame`, 2026-12-12, on request)
+
+> wh-001 (Prehistory): "Add the map you suggested. Ensure that Mesopotamia, Egypt, China, and Mesoamerica are highlighted as regions and not as dots."
+
+- `frame: [w, s, e, n]` — the box the window opens on, just fitting, for a locator whose shapes are wider than half the globe (four regions on
+  three continents would otherwise open on the middle of their box, the Atlantic). `cardLocator` reads it and `cardLocatorWindowHTML` writes it
+  to the same `data-map-frame` as `members.frame`; `atlas-windows.js` fits any window's frame now, not only a members window's. A card zoom still wins.
+- `note` — one line of legend above the window (`.loc-key`), saying what the shading is and where it comes from; `<i>` and EMPTY footnote markers
+  into the card's own sources are allowed (`sanitizeHTML`, numbered by `wireFootnotes`). The refinement audits count its markers (`S.unreferenced`).
+- **wh-001's shapes are derived, not drawn**: five rings from Cliopatria v0.2.0 (CC BY 4.0, already pinned in `.claude/atlas-build/sources.json`),
+  each the row current when its region's first writing appears — Sumerian City-States 3200 BCE, Early Dynastic Egypt 3000 BCE, Shang 1240 BCE,
+  Olmec 650 BCE, Zapotec 500 BCE — simplified (Douglas–Peucker at 0.04°) and rounded to 0.01°; the card cites Cliopatria as source 13 and Woods,
+  *Visible Language* (source 1) for the four inventions. Lomekwi is an `also` dot; the four names are `also` labels. `test-card-page-extras.js`.

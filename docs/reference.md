@@ -9856,3 +9856,21 @@ On request: "for every geography collection card that is about a country, add a 
 ### The family explorer and families.js (2026-12-12)
 
 On request: "Implement 5. Explorer for all. Ensure family trees for card subjects in the same family are linked so that behind the scenes they refer to the same family tree rather than duplicating the trees for each card." The heavy per-card `family` tree of 2026-12-10 became ONE graph per family in `families.js` (lazy bundle `families`) and a LIGHT card pointer `family: "<family>:<person>"` (`cardFamilyRef`); `cardFamilyHTML` writes a placeholder, `mountCardFamily` (from `mountCardMaps`) loads the bundle, `famGraph` builds the family's edges and the person → cards index from the light field, `famMount` draws the explorer, `famRelation` names the focus's relation to the card's subject in neutral words, `famLines` draws the SVG lines. `check-families.js` (CI) validates the file and every pointer, and refuses the old object form. Re-run after touching any of these: `node .claude/test-family-explorer.js`. 📖 docs/family-trees.md.
+
+### A card read as a first-time reader: wh-001 (2026-12-12)
+
+On request ("one by one … read it as if you were a first-time reader … check all the gloss links"), starting with World History's first level-1 card.
+Four site-wide pieces came out of it; `.claude/test-card-page-extras.js` guards all four. Re-run after touching `glossRedirectsFor`,
+`cardAncientYear`, `mountCardBack`'s `opts.elab`, `cardQuote` / `cardQuoteHTML`, or `cardLocator`'s `note` / `frame`.
+
+- **Ancient mentions open ancient entries** (`GLOSS_REDIRECT_ANCIENT`): on a card whose subject begins (its timeline's start, else `cardStartYear`)
+  between a redirect's own year and 500 CE, "Egypt" opens Ancient_Egypt (from 3400 BCE), "Greece" Ancient_Greece (1500 BCE), "Rome" Ancient_Rome
+  (1000 BCE). The start, not the latest year, because an ancient object's line also says when it was found; the per-redirect year, because a site of
+  8600 BCE "in southern Egypt" means the land. Italy is left out (Roman_Italy or Ancient_Italy cannot be told apart by a date). A collection's own
+  `GLOSS_REDIRECT_IN` wins. Known limit: a modern clause on an ancient card ("Napoleon's campaign in Egypt" on the Rosetta Stone) is redirected too —
+  only the first mention links, and there an earlier "Egyptian" usually takes it.
+- **Think it through on the card page and Try ten cards** (`mountCardBack(inner, c, { elab: true })`), not only in a review session.
+- **A quotation off the Library's shelf** (`card.quote` with no `book`): `{ text, title, cite, who, when, fn }`, attributed, footnoted to source `fn`,
+  no Library button; refused without `who`. `check-cards.js` verifies only shelved quotations, so the passage is checked against its source by hand.
+- **A locator's `note` and `frame`** — docs/map-cards.md, last section.
+- The refinement audits' Think-it-through rules follow docs/card-authoring.md: answers 12–120 words, no "Why" opener required (`W.not-why` retired).

@@ -1,0 +1,73 @@
+#!/usr/bin/env node
+/* test-card-page-extras.js — four things added on 2026-12-12 while going through wh-001 (Prehistory) as a first-time reader:
+     1. AN ANCIENT CARD'S "EGYPT" OPENS ANCIENT EGYPT (`GLOSS_REDIRECT_ANCIENT`, `cardIsAncient` in app.js): Mitanni (wh-200, c. 1550–1350 BCE)
+        links Ancient_Egypt; Nabta Playa (wh-154, from 8600 BCE, before the redirect's period) and the Scramble for Africa (wh-827, 1880–1914) links the present-day country.
+     2. THINK IT THROUGH ON THE CARD PAGE (`mountCardBack`'s `opts.elab`): #card/wh-001 shows its three questions, folded.
+     3. A QUOTATION OFF THE SHELF (`cardQuote` without `book`): wh-001's Nyerup passage, attributed, with a footnote and no Library button.
+     4. A LOCATOR'S LEGEND LINE AND FRAME (`cardLocator` `note`, `frame`): the line stands above wh-001's window, which carries data-map-frame.
+   Uses playwright (NODE_PATH, as CI). */
+"use strict";
+const fs = require("fs"), path = require("path"), http = require("http");
+const ROOT = path.join(__dirname, "..");
+let pass = 0, fail = 0;
+const check = (name, ok, info) => { if (ok) { pass++; console.log("  ok    " + name); } else { fail++; console.log("  FAIL  " + name + (info ? "  " + info : "")); } };
+const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".bin": "application/octet-stream" };
+const srv = http.createServer((rq, rs) => {
+  let p = decodeURIComponent(rq.url.split("?")[0]); if (p === "/") p = "/index.html";
+  const f = path.join(ROOT, p);
+  fs.readFile(f, (e, d) => { if (e) { rs.writeHead(404); rs.end(); return; } rs.writeHead(200, { "Content-Type": MIME[path.extname(f)] || "application/octet-stream" }); rs.end(d); });
+});
+(async () => {
+  let chromium;
+  try { chromium = require("playwright").chromium; }
+  catch (e) { console.log("(playwright not on NODE_PATH — skipped)\n0 passed, 0 failed"); process.exit(0); }
+  await new Promise((r) => srv.listen(8824, r));
+  const b = await chromium.launch(process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {});
+  const page = await b.newPage({ viewport: { width: 900, height: 1000 } });
+  const errs = []; page.on("pageerror", (e) => errs.push(e.message));
+  const open = async (id) => {
+    await page.goto("http://127.0.0.1:8824/#card/" + id); await page.reload();
+    await page.waitForFunction(() => document.querySelector("#cpgBack .abstract .ttip"), null, { timeout: 60000 });
+    await page.waitForTimeout(600);
+  };
+  const egypt = () => page.evaluate(() => [...document.querySelectorAll("#cpgBack .abstract .ttip")].filter((s) => s.textContent === "Egypt").map((s) => s.dataset.k));
+
+  await open("wh-200");
+  const a = await egypt();
+  check("an ancient card's Egypt opens Ancient_Egypt (wh-200)", a.length && a.every((k) => k === "Ancient_Egypt"), JSON.stringify(a));
+  await open("wh-154");
+  const n = await egypt();
+  check("a card older than the redirect's period keeps the country (wh-154, 8600 BCE)", n.length && n.every((k) => k === "Egypt"), JSON.stringify(n));
+  await open("wh-827");
+  const m = await egypt();
+  check("a modern card's Egypt keeps the country (wh-827)", m.length && m.every((k) => k === "Egypt"), JSON.stringify(m));
+
+  await open("wh-001");
+  const d = await page.evaluate(() => {
+    const q = document.querySelector("#cpgBack .card-quote");
+    const host = document.querySelector("#cpgBack .card-loc .map-card, #cpgBack .card-loc [data-map-frame]");
+    return {
+      elab: document.querySelectorAll("#cpgBack .elab details.elab-item").length,
+      elabOpen: document.querySelectorAll("#cpgBack .elab details[open]").length,
+      elabBeforeBg: !!document.querySelector("#cpgBack .elab + .bg-head, #cpgBack .elab ~ .bg-head"),
+      quote: q ? q.querySelector("blockquote").textContent : "",
+      quoteWho: q ? (q.querySelector(".cq-who") || {}).textContent : "",
+      quoteFn: q ? !!q.querySelector("figcaption sup.fn") : false,
+      quoteBtn: q ? !!q.querySelector(".cq-go") : true,
+      note: (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "",
+      frame: !!document.querySelector("#cpgBack .card-loc [data-map-frame]"),
+      shang: [...document.querySelectorAll("#cpgBack .abstract .ttip")].map((s) => s.textContent + "=" + s.dataset.k).filter((x) => /Shang|China/.test(x)),
+    };
+  });
+  check("the card page shows Think it through: three questions, all folded", d.elab === 3 && d.elabOpen === 0, JSON.stringify(d));
+  check("…above the Background head", d.elabBeforeBg);
+  check("an off-shelf quotation renders its passage", /thick fog/.test(d.quote), d.quote.slice(0, 60));
+  check("…attributed to its author, with a footnote and no Library button", d.quoteWho === "Rasmus Nyerup" && d.quoteFn && !d.quoteBtn, JSON.stringify(d));
+  check("the locator's legend line stands above the window", /where writing was first invented/.test(d.note), d.note.slice(0, 60));
+  check("the locator's frame reaches the window", d.frame);
+  check("wh-001's Shang China links the Shang dynasty and not the present-day country", d.shang.join() === "Shang=Shang_dynasty", JSON.stringify(d.shang));
+  check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
+  await b.close(); srv.close();
+  console.log("\n" + pass + " passed, " + fail + " failed");
+  process.exit(fail ? 1 : 0);
+})();

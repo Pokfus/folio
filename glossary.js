@@ -23725,7 +23725,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Erlitou_culture": ["Erlitou"],
 "Xia_dynasty": ["Xia"],
 "Shang_dynasty": ["Shang"],
-"Oracle_bone_script": ["oracle bone inscription","oracle bone inscriptions","jiaguwen","oracle-bone inscription","oracle-bone inscriptions","oracle bone","oracle bones","oracle-bone","oracle-bones"],
+"Oracle_bone_script": ["oracle-bone script","oracle bone inscription","oracle bone inscriptions","jiaguwen","oracle-bone inscription","oracle-bone inscriptions","oracle bone","oracle bones","oracle-bone","oracle-bones"],
 "Yinxu": ["Yin Ruins","ruins of Yin"],
 "Chinese_ritual_bronzes": ["ritual bronze","ritual bronzes","bronze ritual vessel","bronze ritual vessels"],
 "Fu_Hao": ["Fuhao","Fu Zi"],
