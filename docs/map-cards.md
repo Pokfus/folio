@@ -958,3 +958,17 @@ writes the card's own name at `at` (or `label`). The `at` point only places the 
   each the row current when its region's first writing appears — Sumerian City-States 3200 BCE, Early Dynastic Egypt 3000 BCE, Shang 1240 BCE,
   Olmec 650 BCE, Zapotec 500 BCE — simplified (Douglas–Peucker at 0.04°) and rounded to 0.01°; the card cites Cliopatria as source 13 and Woods,
   *Visible Language* (source 1) for the four inventions. Lomekwi is an `also` place with `role: "site"` (2026-12-12: the card's gold dot, as a birth place is drawn; `cardLocator`); the locator's own `name` is empty, so all four regions are the same italic `also` labels rather than one region in the Poster. `test-card-page-extras.js`.
+
+## An area across the globe's edge, and wh-051's ice sheets (`kind: "shelf"`, 2026-12-12, on request)
+
+- **A `shelf` area fills over land AND sea** (a `region` is masked to land) and draws no dot, so it is the kind for a thing that lay on both,
+  such as the ice sheets of the Last Glacial Maximum. The owner asked for wh-051's map with no dots at all.
+- **A ring that passes behind the globe is closed along the rim** (`addAreaPath` in `atlas/atlas-windows.js`): the ring is densified and
+  projected, and where it goes round the back the fill follows the visible rim between the exit and entry angles (the shorter arc), with a
+  ring that encloses a pole handled too. The OUTLINE is still stroked by `addPath`, so the rim is never drawn as a border. Before this, a
+  ring as large as the Laurentide or Antarctic ice sheet was filled across the face of the globe from its clipped edge.
+- **wh-051's rings are derived, not drawn**: the Northern Hemisphere's best estimate for the Last Glacial Maximum from Batchelor et al. 2019
+  (OSF data of a CC BY 4.0 article; the data deposit names no licence of its own), Patagonia from PATICE at 20 ka (Davies et al. 2020,
+  CC BY) and Antarctica from RAISED's 20 ka scenario A (Bentley et al. 2014, CC BY): unioned, simplified (Douglas–Peucker at 0.25°, the ring
+  split at its farthest point first) and rings under 40,000 km² dropped. Batchelor maps ice sheets over 50,000 km² only, so the Alps' ice
+  is not drawn. The card cites the three as sources 7, 13 and 14 in the locator's note.

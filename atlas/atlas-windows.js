@@ -523,6 +523,35 @@
     const tintFill = "rgba(" + TINT_SEL.rgb + "," + TINT_SEL.fillA + ")";
     const SEG = CMAP_SEG;
     /* a ring or polyline as a path: each segment walked in steps of half a degree (a long straight segment is a lie on a sphere), broken where it passes behind the horizon */
+    /* A card's own AREA, filled across the rim (2026-12-12, wh-051: the ice sheets of the Last Glacial Maximum, Antarctica's round the pole): where a ring passes behind the
+       globe its fill is closed ALONG THE RIM, not by a chord across the face, and a ring round a pole fills its inside. Each hidden run is replaced by the shorter arc of the
+       rim from where the ring left the face to where it comes back; the outline is still stroked with addPath, so the rim itself is never drawn as an edge. */
+    function addAreaPath(c, api, ring) {
+      const dense = [];
+      for (let i = 0; i < ring.length; i++) {
+        const q = ring[i], prev = dense.length ? dense[dense.length - 1] : null;
+        if (prev) { let lon = q[0]; while (lon - prev[0] > 180) lon -= 360; while (lon - prev[0] < -180) lon += 360;
+          const n = Math.min(60, Math.ceil(Math.max(Math.abs(lon - prev[0]), Math.abs(q[1] - prev[1])) / SEG));
+          for (let s = 1; s <= n; s++) dense.push([prev[0] + (lon - prev[0]) * s / n, prev[1] + (q[1] - prev[1]) * s / n]);
+        } else dense.push([q[0], q[1]]);
+      }
+      const P = dense.map((q) => api.project(q[0], q[1])), n = P.length; if (!n) return;
+      const vis = P.map((p) => p[2] >= 0), cx = api.cx, cy = api.cy, R = api.radius;
+      if (vis.every(Boolean) || !isFinite(R) || !R) { P.forEach((p, i) => (i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); return; }
+      if (!vis.some(Boolean)) return;
+      const start = vis.indexOf(false), runs = []; let cur = null;
+      for (let k = 1; k <= n; k++) { const i = (start + k) % n; if (vis[i]) { if (!cur) { cur = []; runs.push(cur); } cur.push(P[i]); } else cur = null; }
+      const ang = (p) => Math.atan2(p[1] - cy, p[0] - cx);
+      let first = true, lastA = null;
+      for (const run of runs) {
+        const a0 = ang(run[0]), a1 = ang(run[run.length - 1]);
+        if (first) { c.moveTo(cx + R * Math.cos(a0), cy + R * Math.sin(a0)); first = false; }
+        else { let d = a0 - lastA; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; c.arc(cx, cy, R, lastA, lastA + d, d < 0); }
+        for (const p of run) c.lineTo(p[0], p[1]);
+        c.lineTo(cx + R * Math.cos(a1), cy + R * Math.sin(a1)); lastA = a1;
+      }
+      const a0 = ang(runs[0][0]); let d = a0 - lastA; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; c.arc(cx, cy, R, lastA, lastA + d, d < 0); c.closePath();
+    }
     function addPath(c, api, ring, close) {
       let pen = false, prev = null;
       for (let i = 0; i < ring.length + (close ? 1 : 0); i++) {
@@ -836,8 +865,9 @@
       if (areaRings) {
         const sea = seaLike;
         const paintArea = (m) => {
-          m.beginPath(); for (const ring of areaRings) addPath(m, api, ring, true);
+          m.beginPath(); for (const ring of areaRings) (locArea ? addAreaPath(m, api, ring) : addPath(m, api, ring, true));
           m.globalAlpha = sea ? 0.38 : 1; m.fillStyle = sea ? water : tintFill; m.fill(); m.globalAlpha = 1;
+          if (locArea) { m.beginPath(); for (const ring of areaRings) addPath(m, api, ring, true); }   // the outline is the rings' own edge, never the rim
           if (locArea && locLand) {   // the union's outer edge only (see LAND REGIONS)
             if (!landCv) landCv = document.createElement("canvas");
             if (landCv.width !== cv.width || landCv.height !== cv.height) { landCv.width = cv.width; landCv.height = cv.height; }

@@ -148,6 +148,25 @@ const srv = http.createServer((rq, rs) => {
   check("…and 15 date boxes, each a short text with its offset", hs.tags.length === 15 && hs.tags.every((g) => g.length === 5 && typeof g[2] === "string" && g[2].length <= 40), JSON.stringify(hs.tags).slice(0, 200));
   check("wh-042 quotes Darwin on man spreading step by step", /step by step over the face of the earth/.test(hs.quote), hs.quote.slice(0, 60));
   check("wh-042 links Omo_remains, Recent_African_origin, Neolithic_Revolution, Carl_Linnaeus, Misliya_Cave and Melanesia", ["Omo_remains", "Recent_African_origin_of_modern_humans", "Neolithic_Revolution", "Carl_Linnaeus", "Misliya_Cave", "Melanesia"].every((k) => hs.all.includes(k)), JSON.stringify(hs.all));
+  /* 10. wh-051 (2026-12-12): the ice sheets of the Last Glacial Maximum shaded across land and sea with no dot, Earth's ice ages, Darwin on the Glacial period, the new terms, Water and Ice off */
+  await open("wh-051");
+  const ia = await page.evaluate(() => {
+    const host = document.querySelector("#cpgBack [data-map-area]");
+    const ex = document.querySelector("#cpgBack .card-example");
+    return {
+      area: host ? (host.getAttribute("data-map-area") || "").split(";").length : 0, kind: host ? host.getAttribute("data-map-kind") : null,
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      dt: [...document.querySelectorAll("#cpgBack .dt-v")].map((v) => v.textContent).join(" | "),
+    };
+  });
+  check("wh-051's window: the ice sheets as shaded shelf rings", ia.area >= 8 && ia.kind === "shelf", JSON.stringify(ia).slice(0, 200));
+  check("wh-051's table: Earth's ice ages, six rows, every footnote one of its 18 sources", ia.label === "Earth's ice ages, oldest first" && ia.rows === 6 && ia.fns.length >= 12 && ia.fns.every((x) => x >= 1 && x <= 18), JSON.stringify(ia.fns));
+  check("wh-051 quotes Darwin on the ruins of a house burnt by fire", /ruins of a house burnt by fire/.test(ia.quote), ia.quote.slice(0, 60));
+  check("wh-051 links Glacial_erratic, Huronian_glaciation, Late_Paleozoic_icehouse, Gondwana and Last_Glacial_Maximum, not Water or Ice", ["Glacial_erratic", "Huronian_glaciation", "Late_Paleozoic_icehouse", "Gondwana", "Last_Glacial_Maximum"].every((k) => ia.all.includes(k)) && !ia.all.includes("Water") && !ia.all.includes("Ice"), JSON.stringify(ia.all));
+  check("wh-051's number section spells out 'million years ago'", /million years ago/.test(ia.dt) && !/Mya/.test(ia.dt), ia.dt);
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

@@ -15484,7 +15484,11 @@ window.GLOSSARY = {
 "Arthritis": "",
 "Carl_Linnaeus": "",
 "Misliya_Cave": "",
-"Melanesia": ""
+"Melanesia": "",
+"Glacial_erratic": "",
+"Huronian_glaciation": "",
+"Late_Paleozoic_icehouse": "",
+"Gondwana": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33301,7 +33305,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Arthritis": ["arthritis","arthritic","osteoarthritis"],
 "Carl_Linnaeus": ["Linnaeus","Carolus Linnaeus"],
 "Misliya_Cave": ["Misliya"],
-"Melanesia": ["Melanesians","Melanesian"]
+"Melanesia": ["Melanesians","Melanesian"],
+"Glacial_erratic": ["erratic boulders","erratic boulder","glacial erratics"],
+"Huronian_glaciation": ["Huronian ice age"],
+"Late_Paleozoic_icehouse": ["Late Palaeozoic ice age","Late Paleozoic ice age","Late Paleozoic Ice Age"],
+"Gondwana": ["Gondwanaland"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49132,7 +49140,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Arthritis": ["medicine","disease","anatomy"],
 "Carl_Linnaeus": ["person","scientist","biology","natural history"],
 "Misliya_Cave": ["place","archaeology","prehistory","israel"],
-"Melanesia": ["place","region","oceania","pacific"]
+"Melanesia": ["place","region","oceania","pacific"],
+"Glacial_erratic": ["landform","geology","science","nature"],
+"Huronian_glaciation": ["era","geology","science","climate"],
+"Late_Paleozoic_icehouse": ["era","geology","science","climate"],
+"Gondwana": ["place","geology","science","nature"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
