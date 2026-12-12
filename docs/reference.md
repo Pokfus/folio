@@ -9886,5 +9886,5 @@ Three site-wide pieces came out of it; `.claude/test-card-page-extras.js` guards
   2023 table 1); a point locator of key African finds (gold, role "site") and two Eurasian sites; Skull switched off (`GLOSS_OFF_CARD`: the entry is
   written for archosaurs); hand links to Hominini, Omo_remains and Lactase_persistence; a new glossary term Chimpanzee; "Chimp split"; a free
   silhouette after the "march of progress" (Zallinger's 1965 original is in copyright) captioned as the misleading picture it is.
-  **A card shows at most 24 sources** (`SRC_MAX`): markers 25 and 26 rendered as nothing and no checker said so — keep a card's list to 24.
+  **A card shows at most 50 sources** (`SRC_MAX`, 24 until 2026-12-12, raised on request): markers past the limit render as nothing and no checker says so — keep a card's list within it; the add helpers refuse more.
 - The refinement audits' Think-it-through rules follow docs/card-authoring.md: answers 12–120 words, no "Why" opener required (`W.not-why` retired).

@@ -110,7 +110,7 @@ const srv = http.createServer((rq, rs) => {
     };
   });
   check("wh-004's table: the human family, eight rows", h.label === "The human family, oldest first" && h.rows === 8, JSON.stringify(h).slice(0, 200));
-  check("…every footnote in it resolves to one of the card's 24 sources", h.fns.length > 20 && h.fns.every((n) => n >= 1 && n <= 24), JSON.stringify(h.fns));
+  check("…every footnote in it resolves to one of the card's 26 sources (more than 24 since SRC_MAX is 50)", h.fns.length > 20 && h.fns.includes(25) && h.fns.includes(26) && h.fns.every((n) => n >= 1 && n <= 26), JSON.stringify(h.fns));
   check("wh-004 links no Skull (the archosaur entry), but Omo_remains, Lactase_persistence, Hominini and Chimpanzee", !h.all.includes("Skull") && ["Omo_remains", "Lactase_persistence", "Hominini", "Chimpanzee"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
   check("wh-004's 'Our species' row cites source 2 only", /years ago\s*2$/.test(h.sp.trim()), h.sp);
   /* 7. A TABLE'S CELLS ARE GLOSSARY-LINKED, one pass each (2026-12-12): every hominin of wh-004's table, even those the Background linked */

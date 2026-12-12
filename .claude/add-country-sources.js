@@ -23,7 +23,7 @@
 const fs = require("fs"), path = require("path");
 const root = path.join(__dirname, "..");
 const outPath = path.join(root, "country-sources.js");
-const SRC_MAX = 24;   // mirrors SRC_MAX in app.js
+const SRC_MAX = 50;   // mirrors SRC_MAX in app.js
 const SRC_URL = /https?:\/\/[^\s<>"']+/;   // every citation carries a link the reader can follow
 
 function loadWindow(file) { const win = {}; new Function("window", fs.readFileSync(file, "utf8"))(win); return win; }

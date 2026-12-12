@@ -42,7 +42,7 @@ if (!e.slug) { console.error("ERROR: entry needs `slug`"); process.exit(1); }
 // alone yields EMPTY GLOSSARY_SOURCES/GLOSSARY_IMAGES, silently.
 const win = require("./gloss-io.js").loadGlossary();
 const GLOSS = win.GLOSSARY || {}, DATES = win.GLOSSARY_DATES || {}, ALIASES = win.GLOSSARY_ALIASES || {}, CASE = win.GLOSSARY_CASESENSITIVE || {}, TAGS = win.GLOSSARY_TAGS || {}, IMAGES = win.GLOSSARY_IMAGES || {}, VIDEOS = win.GLOSSARY_VIDEOS || {}, SOURCES = win.GLOSSARY_SOURCES || {};
-const SRC_MAX = 24;   // mirrors SRC_MAX in app.js
+const SRC_MAX = 50;   // mirrors SRC_MAX in app.js
 const SRC_URL = /https?:\/\/[^\s<>"']+/;   // every citation carries a link the reader can follow
 const { checkCitationLang } = require("./src-langs.js");
 

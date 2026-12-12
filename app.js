@@ -44949,7 +44949,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
      Markers are optional. Where a claim is specific enough to pin to a page, mark it; where the list is
      simply the works a description was written from, the list alone is honest and the fold still shows. */
-  const SRC_MAX = 24;        // per surface — a study card citing more than this has a bibliography, not footnotes
+  const SRC_MAX = 50;        // per surface (24 until 2026-12-12, raised on request: wh-004 needed 26) — more than this is a bibliography, not footnotes
   const SRC_MAX_LEN = 600;   // one citation
   /* The editorial bar: a curated card carries at least this many citations. It is a TARGET the Edit page
      reports against (cardSourceState / the list's source chip), never a validity rule — a card below it
