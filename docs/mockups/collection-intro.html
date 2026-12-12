@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folio — first-session intro page: four designs</title>
+<style>
+:root{
+  --paper:#F7F6FB; --paper-2:#EBE9F5; --card:#FDFDFF;
+  --ink:#1D1B29; --ink-soft:#514D68; --ink-quiet:#69657E; --ink-faint:#918CA8; --rule:#DEDAEE;
+  --indigo:#45549C; --indigo-wash:#E9ECFA; --ochre:#9A7C55; --zh:#AE3350; --good:#4E9B7E;
+  --d1:#BCC4EE; --d2:#8D9ADB; --d3:#6070C0; --d4:#3F4EA0; --d5:#232D66;
+  --c1:#45549C; --c2:#1E9AA0; --c3:#C08A2E; --c4:#AE3350; --c5:#2E9E62; --c6:#8E5FC4; --c7:#B9B5C9;
+  --sans:"Nunito Sans", ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif:"Lora", Georgia, "Times New Roman", serif;
+}
+*{box-sizing:border-box}
+body{margin:0; background:#E4E2EE; font-family:var(--sans); color:var(--ink);}
+.intro{max-width:1040px; margin:0 auto; padding:32px 20px 8px;}
+.intro h1{font-size:26px; margin:0 0 6px}
+.intro p{color:var(--ink-soft); line-height:1.55; margin:0 0 8px; max-width:78ch}
+.design-label{max-width:1040px; margin:40px auto 10px; padding:0 20px; display:flex; gap:12px; align-items:baseline; flex-wrap:wrap}
+.design-label b{font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--indigo)}
+.design-label span{font-size:20px; font-weight:700}
+.design-label em{font-style:normal; color:var(--ink-soft); font-size:14px; flex-basis:100%}
+.frame{max-width:1000px; margin:0 auto 12px; background:var(--paper); border-radius:14px; box-shadow:0 6px 30px rgba(29,27,41,.12); padding:34px 36px 30px; overflow:hidden}
+.eyebrow{font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--indigo); font-weight:700}
+.sub{color:var(--ink-soft); line-height:1.55; font-size:15px; margin:6px 0 0; max-width:70ch}
+.panel{background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:18px 20px}
+.panel h3{margin:0 0 2px; font-size:15px}
+.panel .cap{color:var(--ink-quiet); font-size:12.5px; margin:0 0 12px}
+.btn{font:inherit; font-weight:700; border-radius:10px; border:1px solid var(--indigo); background:var(--indigo); color:#fff; padding:11px 18px; cursor:pointer; font-size:14.5px}
+.btn.ghost{background:transparent; color:var(--indigo); border-color:var(--rule)}
+.link{color:var(--indigo); font-weight:600; font-size:14px; background:none; border:0; padding:0; cursor:pointer; font-family:inherit}
+.tag{font-size:10px; letter-spacing:.06em; text-transform:uppercase; background:var(--indigo-wash); color:var(--indigo); border-radius:99px; padding:2px 8px; font-weight:700; vertical-align:middle; margin-left:6px}
+.legend{display:flex; flex-wrap:wrap; gap:6px 14px; font-size:12.5px; color:var(--ink-soft); margin-top:10px}
+.legend i{display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:5px; vertical-align:-1px}
+svg text{font-family:var(--sans)}
+.tip{position:fixed; pointer-events:none; background:var(--ink); color:#fff; font-size:12.5px; padding:6px 9px; border-radius:7px; opacity:0; transition:opacity .1s; z-index:9; max-width:260px; line-height:1.4}
+.notes{max-width:1000px; margin:0 auto; padding:0 20px; font-size:13.5px; color:var(--ink-soft); line-height:1.55}
+.notes ul{margin:6px 0 0; padding-left:18px}
+
+/* ---------- A ---------- */
+.a-head{display:flex; justify-content:space-between; align-items:flex-end; gap:20px; flex-wrap:wrap; margin-bottom:22px}
+.a-head h2{font-size:30px; margin:4px 0 0}
+.kpis{display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin-bottom:16px}
+.kpi{background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:14px 16px}
+.kpi .n{font-size:26px; font-weight:800; letter-spacing:-.01em}
+.kpi .l{font-size:12.5px; color:var(--ink-quiet); margin-top:2px}
+.a-grid{display:grid; grid-template-columns:1.1fr 1fr; gap:16px; margin-bottom:16px}
+.a-orders{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:8px}
+.a-order{text-align:left; background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:16px; cursor:pointer; font:inherit; color:inherit; display:flex; flex-direction:column; gap:6px}
+.a-order:hover{border-color:var(--indigo)}
+.a-order.cur{border:2px solid var(--indigo); padding:15px}
+.a-order b{font-size:16px}
+.a-order span{font-size:13.5px; color:var(--ink-soft); line-height:1.5}
+.a-order .go{color:var(--indigo); font-weight:700; font-size:13px; margin-top:auto}
+.sect-h{display:flex; justify-content:space-between; align-items:baseline; margin:26px 0 4px; gap:12px; flex-wrap:wrap}
+.sect-h h3{margin:0; font-size:18px}
+
+/* ---------- B ---------- */
+.b{font-family:var(--serif)}
+.b-title{text-align:center; padding:6px 0 18px; border-bottom:1px solid var(--rule)}
+.b-title h2{font-size:46px; font-weight:600; margin:6px 0 4px; letter-spacing:-.01em}
+.b-title .sub{margin:0 auto; text-align:center; font-family:var(--serif); font-size:17px}
+.b-figs{display:flex; justify-content:center; gap:34px; flex-wrap:wrap; padding:16px 0 4px; font-family:var(--sans)}
+.b-figs div{text-align:center}
+.b-figs b{display:block; font-size:22px; font-family:var(--serif)}
+.b-figs span{font-size:12px; color:var(--ink-quiet); letter-spacing:.04em; text-transform:uppercase}
+.b-sect{margin-top:28px}
+.b-sect h3{font-size:21px; font-weight:600; margin:0 0 2px}
+.b-sect .cap{font-family:var(--sans); color:var(--ink-quiet); font-size:13px; margin:0 0 12px}
+.ladder{display:flex; gap:2px; height:38px; border-radius:6px; overflow:hidden; font-family:var(--sans)}
+.ladder div{display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700; font-size:13px}
+.ladder-ex{display:flex; gap:2px; font-family:var(--sans); font-size:12.5px; color:var(--ink-soft); margin-top:8px}
+.ladder-ex div{padding:0 4px; line-height:1.4}
+.ladder-ex b{display:block; color:var(--ink); font-size:12px}
+.b-orders{font-family:var(--sans); border:1px solid var(--rule); border-radius:12px; background:var(--card); overflow:hidden}
+.b-row{display:flex; gap:14px; padding:16px 18px; border-top:1px solid var(--rule); cursor:pointer; align-items:flex-start}
+.b-row:first-child{border-top:0}
+.b-row.sel{background:var(--indigo-wash)}
+.radio{width:20px; height:20px; border-radius:50%; border:2px solid var(--ink-faint); flex:none; margin-top:2px; position:relative}
+.sel .radio{border-color:var(--indigo)}
+.sel .radio:after{content:""; position:absolute; inset:3px; border-radius:50%; background:var(--indigo)}
+.b-row b{font-size:16px}
+.b-row p{margin:3px 0 0; font-size:13.5px; color:var(--ink-soft); line-height:1.5}
+.b-row .who{font-style:italic; color:var(--ink); font-size:13px}
+.b-act{display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:16px; font-family:var(--sans); flex-wrap:wrap}
+
+/* ---------- C ---------- */
+.c-top{display:grid; grid-template-columns:1fr 250px; gap:16px}
+.c-head h2{font-size:28px; margin:4px 0 4px}
+.treemap{position:relative; height:330px; margin-top:16px}
+.tm{position:absolute; border-radius:10px; padding:12px; color:#fff; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; border:2px solid var(--paper)}
+.tm b{font-size:14px; line-height:1.25}
+.tm .cnt{font-size:12px; opacity:.9}
+.spark{display:flex; gap:2px; align-items:flex-end; height:30px}
+.spark i{flex:1; background:rgba(255,255,255,.85); border-radius:2px 2px 0 0; min-height:2px}
+.c-side .row{display:flex; justify-content:space-between; padding:9px 0; border-bottom:1px solid var(--rule); font-size:14px}
+.c-side .row:last-child{border-bottom:0}
+.c-side .row b{font-size:15px}
+.c-orders{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+.c-order{background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:8px; cursor:pointer}
+.c-order.cur{border:2px solid var(--indigo); padding:15px}
+.c-order b{font-size:16px}
+.c-order p{margin:0; font-size:13px; color:var(--ink-soft); line-height:1.5}
+.dots{display:flex; gap:3px; flex-wrap:wrap; padding:10px; background:var(--paper); border-radius:8px}
+.dots i{width:13px; border-radius:2px}
+.dots-cap{font-size:11.5px; color:var(--ink-quiet)}
+
+/* ---------- D ---------- */
+.d-wrap{display:flex; gap:28px; justify-content:center; flex-wrap:wrap; background:transparent; box-shadow:none; padding:0}
+.phone{width:390px; background:var(--paper); border-radius:34px; box-shadow:0 6px 30px rgba(29,27,41,.16); border:10px solid #1D1B29; overflow:hidden; position:relative; height:844px; display:flex; flex-direction:column}
+.phone .scroll{overflow:auto; flex:1; padding:22px 20px 20px}
+.d-hero{display:flex; gap:14px; align-items:center}
+.d-hero h2{font-size:25px; margin:2px 0 4px; line-height:1.15}
+.chips{display:flex; gap:8px; flex-wrap:wrap; margin:16px 0}
+.chip{background:var(--card); border:1px solid var(--rule); border-radius:99px; padding:6px 11px; font-size:12.5px; color:var(--ink-soft)}
+.chip b{color:var(--ink)}
+.d-deck{display:grid; grid-template-columns:1fr auto; gap:3px 10px; padding:10px 0; border-bottom:1px solid var(--rule); font-size:14px}
+.d-deck:last-child{border-bottom:0}
+.d-deck .n{color:var(--ink-quiet); font-size:12.5px; text-align:right}
+.d-bar{grid-column:1/-1; display:flex; gap:2px; height:8px}
+.d-bar i{border-radius:2px}
+.sheet{background:var(--card); border-top:1px solid var(--rule); padding:14px 18px 18px; box-shadow:0 -6px 20px rgba(29,27,41,.07)}
+.seg{display:grid; grid-template-columns:repeat(3,1fr); background:var(--paper-2); border-radius:10px; padding:3px; gap:3px; margin-bottom:8px}
+.seg button{font:inherit; font-size:13px; font-weight:700; border:0; border-radius:8px; padding:8px 4px; background:transparent; color:var(--ink-soft); cursor:pointer}
+.seg button.on{background:var(--card); color:var(--indigo); box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.seg-note{font-size:12.5px; color:var(--ink-soft); line-height:1.45; min-height:36px; margin:0 2px 12px}
+.sheet .btn{width:100%; padding:14px}
+.sheet .skip{display:block; width:100%; text-align:center; margin-top:10px}
+
+@media (max-width:820px){
+  .kpis{grid-template-columns:repeat(2,1fr)} .a-grid,.c-top{grid-template-columns:1fr} .a-orders,.c-orders{grid-template-columns:1fr}
+  .frame{padding:22px 18px}
+}
+</style>
+</head>
+<body>
+<div class="tip" id="tip"></div>
+
+<div class="intro">
+  <h1>The first-session page, redesigned — four options</h1>
+  <p>Today a reader who opens a collection for the first time lands on <code>PAGES.order</code>: a heading and four long text-only cards. These four designs turn it into an <b>introduction to the collection</b> — what is in it, how hard it is, what it covers — with the order choice underneath.</p>
+  <p>Every number below is real: <b>Ancient Greece</b> (<code>col-13</code>) as of today, read from <code>data.js</code> and <code>data-extra/</code>. Hover any bar or segment for its value. Nothing here is wired into the site yet.</p>
+</div>
+
+<!-- =================================================================== A -->
+<div class="design-label"><b>Design A</b><span>The overview dashboard</span>
+<em>Figures first: five stat tiles, then two charts (difficulty and kinds of card) and every deck's difficulty mix. The orders are three equal cards in a row, the default outlined. Dense, good on desktop, scans in seconds.</em></div>
+<div class="frame">
+  <div class="a-head">
+    <div><div class="eyebrow">Collection · first session</div><h2>Ancient Greece</h2>
+      <p class="sub">From the palaces of Bronze Age Crete to Greece under Rome — six decks, 19 subdecks.</p></div>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><div class="n">1,000</div><div class="l">cards</div></div>
+    <div class="kpi"><div class="n">6</div><div class="l">decks · 19 subdecks</div></div>
+    <div class="kpi"><div class="n">798</div><div class="l">with a picture</div></div>
+    <div class="kpi"><div class="n">504</div><div class="l">with a map</div></div>
+    <div class="kpi"><div class="n">7.4</div><div class="l">sources per card</div></div>
+  </div>
+  <div class="a-grid">
+    <div class="panel"><h3>How hard are the cards?</h3><p class="cap">Cards at each difficulty, 1 (household name) to 5 (specialist)</p><div id="aDiff"></div></div>
+    <div class="panel"><h3>What kinds of thing</h3><p class="cap">By the card's tags</p><div id="aKinds" style="display:flex;gap:16px;align-items:center"></div></div>
+  </div>
+  <div class="panel"><h3>The decks</h3><p class="cap">Each deck's cards, split by difficulty</p><div id="aDecks"></div>
+    <div class="legend" id="aLeg"></div></div>
+
+  <div class="sect-h"><h3>How would you like to study it?</h3><span style="font-size:13px;color:var(--ink-quiet)">You can change this later from the deck's row.</span></div>
+  <div class="a-orders">
+    <button class="a-order cur"><b>By difficulty <span class="tag">default</span></b><span>Best-known terms first, working out to the obscure ones. The gentlest way into a new subject.</span><span class="go">Study this way →</span></button>
+    <button class="a-order"><b>Ordered</b><span>In the order the deck was written — broadly oldest first, so the chronology does some of the teaching.</span><span class="go">Study this way →</span></button>
+    <button class="a-order"><b>Random</b><span>Shuffled once a day. Harder today, better next month: nothing can be answered from its neighbours.</span><span class="go">Study this way →</span></button>
+  </div>
+  <div style="display:flex;gap:18px;margin-top:14px;flex-wrap:wrap"><button class="link">Not now — use the default</button><button class="link">Why does the order matter?</button></div>
+</div>
+
+<!-- =================================================================== B -->
+<div class="design-label"><b>Design B</b><span>The frontispiece</span>
+<em>Reads like the title page of a book: a large serif title, a line of figures, then the collection's span through time and a difficulty "ladder" with real example answers at each step. The orders are a radio list with one Start button — the choice is a form, not four competing buttons.</em></div>
+<div class="frame b">
+  <div class="b-title"><div class="eyebrow" style="font-family:var(--sans)">You are about to begin</div>
+    <h2>Ancient Greece</h2>
+    <p class="sub">A thousand cards on the Aegean world, from Minoan Crete to the Roman conquest.</p>
+    <div class="b-figs"><div><b>1,000</b><span>cards</span></div><div><b>6</b><span>decks</span></div><div><b>c. 6600 BCE – 363 CE</b><span>first date to last</span></div><div><b>798</b><span>pictures</span></div></div>
+  </div>
+  <div class="b-sect"><h3>Where the cards fall in time</h3><p class="cap">849 cards whose number section gives a year, by century — the fifth century BCE is the busiest</p><div id="bEra"></div></div>
+  <div class="b-sect"><h3>From easy to obscure</h3><p class="cap">Every card is rated by how widely known its answer is</p>
+    <div class="ladder" id="bLad"></div><div class="ladder-ex" id="bLadEx"></div></div>
+  <div class="b-sect"><h3>Choose how the cards are dealt</h3><p class="cap">The one setting that changes what you learn, not how it looks</p>
+    <div class="b-orders" id="bOrders">
+      <div class="b-row sel"><div class="radio"></div><div><b>By difficulty</b> <span class="tag">recommended</span><p>The best-known terms first — household names such as Troy and Homer — working outward to the specialist ones.</p><p class="who">Best for a subject you are new to.</p></div></div>
+      <div class="b-row"><div class="radio"></div><div><b>Ordered</b><p>In the order the deck was written, which here is broadly oldest first: the Bronze Age before the Iron Age.</p><p class="who">Best if you want the chronology to do some of the teaching.</p></div></div>
+      <div class="b-row"><div class="radio"></div><div><b>Random</b><p>Shuffled once a day, so every card has to be recognised on its own. It feels harder; that is the point.</p><p class="who">Best once you know the collection reasonably well.</p></div></div>
+    </div>
+    <div class="b-act"><button class="link">Not now — use the default</button><button class="btn">Start studying</button></div>
+  </div>
+</div>
+
+<!-- =================================================================== C -->
+<div class="design-label"><b>Design C</b><span>The deck map</span>
+<em>A treemap of the six decks — area is card count, shade is average difficulty, and each tile carries its own little difficulty chart. The order cards SHOW what each order does: a strip of the first 24 cards dealt, coloured by difficulty, so "easy first" and "shuffled" are visible rather than described.</em></div>
+<div class="frame">
+  <div class="c-top">
+    <div class="c-head"><div class="eyebrow">Ancient Greece · first session</div><h2>What's in this collection</h2>
+      <p class="sub" style="font-size:14px">Darker tiles hold harder cards. Myth and Religion is the gentlest place to start; the Bronze Age the steepest.</p>
+      <div class="treemap" id="cTree"></div>
+      <div class="legend"><span>Average difficulty:</span><span><i style="background:var(--d2)"></i>easier</span><span><i style="background:var(--d3)"></i></span><span><i style="background:var(--d4)"></i></span><span><i style="background:var(--d5)"></i>harder</span></div>
+    </div>
+    <div class="panel c-side" style="align-self:start">
+      <h3 style="margin-bottom:6px">At a glance</h3>
+      <div class="row"><span>Cards</span><b>1,000</b></div>
+      <div class="row"><span>Decks / subdecks</span><b>6 / 19</b></div>
+      <div class="row"><span>People</span><b>205</b></div>
+      <div class="row"><span>Events and battles</span><b>192</b></div>
+      <div class="row"><span>Places and buildings</span><b>137</b></div>
+      <div class="row"><span>With a picture</span><b>798</b></div>
+      <div class="row"><span>With a map</span><b>504</b></div>
+      <div class="row"><span>With a quotation</span><b>749</b></div>
+      <div class="row"><span>Sources cited</span><b>7,429</b></div>
+    </div>
+  </div>
+  <div class="sect-h"><h3>Pick an order — here is what each one deals first</h3></div>
+  <div class="c-orders" id="cOrders"></div>
+  <div class="legend" style="margin-top:12px"><span>Each square is one card, in the order you'd meet it:</span><span><i style="background:var(--d1)"></i>1</span><span><i style="background:var(--d2)"></i>2</span><span><i style="background:var(--d3)"></i>3</span><span><i style="background:var(--d4)"></i>4</span><span><i style="background:var(--d5)"></i>5</span></div>
+  <div style="display:flex;gap:18px;margin-top:16px;flex-wrap:wrap"><button class="link">Not now — use the default</button><button class="link">Why does the order matter?</button></div>
+</div>
+
+<!-- =================================================================== D -->
+<div class="design-label"><b>Design D</b><span>Phone-first, one big button</span>
+<em>Built for the phone, where most readers start. A difficulty ring with the card count in its centre, a row of figure chips, the decks as a list with thin difficulty bars, and an honest pace line. The order is a segmented control in a fixed bottom sheet above one full-width Start button — the default is already selected, so starting is one tap. Shown at two scroll positions.</em></div>
+<div class="frame d-wrap">
+  <div class="phone"><div class="scroll">
+    <div class="eyebrow">First session</div>
+    <div class="d-hero"><div id="dRing"></div><div><h2>Ancient Greece</h2><div style="font-size:13px;color:var(--ink-soft);line-height:1.45">Minoan Crete to the Roman conquest</div></div></div>
+    <div class="legend" id="dLeg" style="margin-top:12px"></div>
+    <div class="chips"><span class="chip"><b>6</b> decks</span><span class="chip"><b>798</b> pictures</span><span class="chip"><b>504</b> maps</span><span class="chip"><b>205</b> people</span><span class="chip"><b>6600 BCE – 363 CE</b></span></div>
+    <div class="panel" style="padding:12px 14px"><h3>Decks</h3><div id="dDecks"></div></div>
+    <p style="font-size:13px;color:var(--ink-soft);line-height:1.5;margin:14px 2px 0">At <b>10 new cards a day</b> you would meet every card in about <b>100 days</b>. You can change the daily number in the deck's options.</p>
+  </div>
+  <div class="sheet">
+    <div style="font-size:13px;font-weight:700;margin:0 2px 8px">Deal the cards</div>
+    <div class="seg" id="dSeg"><button class="on" data-k="difficulty">By difficulty</button><button data-k="ordered">Ordered</button><button data-k="random">Random</button></div>
+    <p class="seg-note" id="dNote"></p>
+    <button class="btn">Start studying</button>
+    <button class="link skip">Not now</button>
+  </div></div>
+
+  <div class="phone"><div class="scroll" id="dScroll2"></div>
+  <div class="sheet">
+    <div style="font-size:13px;font-weight:700;margin:0 2px 8px">Deal the cards</div>
+    <div class="seg"><button data-k="difficulty">By difficulty</button><button data-k="ordered">Ordered</button><button class="on" data-k="random">Random</button></div>
+    <p class="seg-note">Shuffled once a day. Harder today, better next month — best once you know the collection.</p>
+    <button class="btn">Start studying</button>
+    <button class="link skip">Not now</button>
+  </div></div>
+</div>
+
+<div class="design-label"><b>Notes</b><span>Shared by all four</span></div>
+<div class="notes">
+<ul>
+  <li><b>Three orders, not four.</b> The current page offers three orders (By difficulty, Ordered, Random) plus "Not now — use the default". Every design keeps all four choices, with "Not now" as a quiet link.</li>
+  <li>All figures can be worked out in the browser from data already loaded (difficulty, tags, decks, picture/locator fields), apart from the <b>span through time</b> (B), which reads the number section's year. The kinds of card come from tags, so they overlap: 324 cards carry none of the six kind tags and appear as "Other".</li>
+  <li>The page works for a single deck as well as a whole collection: the same charts, just for that deck's cards (C's treemap would show subdecks).</li>
+  <li>Charts are inline SVG in the site's own colours, so they follow the theme and night mode. Difficulty uses one indigo scale from light to dark, labelled on every bar; the kinds of card use six colours checked for colour-blind separation.</li>
+  <li>The long explanations of each order (today's page) would move behind "Why does the order matter?" (the existing <code>#how</code> page) instead of filling the page.</li>
+</ul>
+</div>
+<div style="height:60px"></div>
+
+<script>
+const DIFF=[86,144,319,297,154];
+const DC=['var(--d1)','var(--d2)','var(--d3)','var(--d4)','var(--d5)'];
+const DLAB=['1 · household name','2 · well known','3 · familiar','4 · specialised','5 · specialist'];
+const DECKS=[["Bronze Age Aegean",110,[1,6,16,32,55]],["Early Iron Age",60,[4,4,11,17,24]],["Archaic Greece",210,[5,26,57,80,42]],["Classical Greece",320,[24,46,122,103,25]],["Alexander and the Hellenistic World",180,[11,24,85,53,7]],["Myth and Religion",120,[41,38,28,12,1]]];
+const KINDS=[["People",205,'var(--c1)'],["Events",152,'var(--c2)'],["Concepts",142,'var(--c3)'],["Places",91,'var(--c4)'],["Buildings",46,'var(--c5)'],["Battles",40,'var(--c6)'],["Other",324,'var(--c7)']];
+const ERA_FIX=[["before 2000 BCE",12],["2000s",0],["1900s",8],["1800s",7],["1700s",7],["1600s",6],["1500s",20],["1400s",11],["1300s",7],["1200s",36],["1100s",8],["1000s",8],["900s",5],["800s",29],["700s",114],["600s",113],["500s",249],["400s",124],["300s",45],["200s",22],["100s",17],["CE",1]]; // "500s" = 500–401 BCE
+const tip=document.getElementById('tip');
+function hov(el,t){el.addEventListener('mousemove',e=>{tip.textContent=t;tip.style.opacity=1;tip.style.left=(e.clientX+12)+'px';tip.style.top=(e.clientY+12)+'px'});el.addEventListener('mouseleave',()=>tip.style.opacity=0)}
+const NS='http://www.w3.org/2000/svg';
+function S(tag,a,p){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function txt(p,x,y,s,a){const t=S('text',Object.assign({x,y,'font-size':12,fill:'#514D68'},a||{}),p);t.textContent=s;return t}
+// rounded-top bar path anchored to baseline
+function barPath(x,y,w,h,r){r=Math.min(r,h,w/2);return `M${x},${y+h}V${y+r}Q${x},${y} ${x+r},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h}Z`}
+
+// A: difficulty columns
+(function(){const W=440,H=200,svg=S('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%'},document.getElementById('aDiff'));
+ const max=350,b=170,top=20,bw=56,gap=(W-5*bw)/5;
+ [100,200,300].forEach(v=>{const y=b-(v/max)*(b-top);S('line',{x1:0,x2:W,y1:y,y2:y,stroke:'#DEDAEE'},svg);txt(svg,0,y-3,v,{'font-size':10,fill:'#918CA8'})});
+ DIFF.forEach((v,i)=>{const h=(v/max)*(b-top),x=gap/2+i*(bw+gap);const p=S('path',{d:barPath(x,b-h,bw,h,4),fill:DC[i]},svg);hov(p,DLAB[i]+': '+v+' cards ('+(v/10).toFixed(1)+'%)');
+  txt(svg,x+bw/2,b-h-6,v,{'text-anchor':'middle','font-weight':700,fill:'#1D1B29'});txt(svg,x+bw/2,b+16,i+1,{'text-anchor':'middle'});});
+ txt(svg,gap/2,H-2,'easier',{'font-size':11,fill:'#918CA8'});txt(svg,W-gap/2,H-2,'harder',{'font-size':11,fill:'#918CA8','text-anchor':'end'});
+})();
+// donut helper
+function donut(el,data,size,inner,centre,sub){const svg=S('svg',{viewBox:`0 0 ${size} ${size}`,width:size,height:size},el);const c=size/2,R=c-2,r=inner;const tot=data.reduce((a,d)=>a+d[1],0);let a0=-Math.PI/2;
+ data.forEach(d=>{const a1=a0+d[1]/tot*Math.PI*2;const g=0.012;const s=a0+g,e=a1-g;const L=e-s>Math.PI?1:0;
+  const P=(rr,a)=>[c+rr*Math.cos(a),c+rr*Math.sin(a)];const [x1,y1]=P(R,s),[x2,y2]=P(R,e),[x3,y3]=P(r,e),[x4,y4]=P(r,s);
+  const p=S('path',{d:`M${x1},${y1}A${R},${R} 0 ${L} 1 ${x2},${y2}L${x3},${y3}A${r},${r} 0 ${L} 0 ${x4},${y4}Z`,fill:d[2]},svg);hov(p,d[0]+': '+d[1]+' cards');a0=a1});
+ if(centre){txt(svg,c,c+4,centre,{'text-anchor':'middle','font-size':size*.17,'font-weight':800,fill:'#1D1B29'});txt(svg,c,c+size*.13,sub,{'text-anchor':'middle','font-size':size*.075,fill:'#69657E'})}
+ return svg}
+// A: kinds donut + legend
+(function(){const el=document.getElementById('aKinds');donut(el,KINDS,170,52,'1,000','cards');const lg=document.createElement('div');lg.style.cssText='display:flex;flex-direction:column;gap:6px;font-size:13px;color:#514D68;flex:1';
+ KINDS.forEach(k=>{lg.insertAdjacentHTML('beforeend',`<div style="display:flex;justify-content:space-between;gap:10px"><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${k[2]};margin-right:6px"></i>${k[0]}</span><b style="color:#1D1B29">${k[1]}</b></div>`)});el.appendChild(lg)})();
+// A: stacked deck bars
+(function(){const el=document.getElementById('aDecks');const max=320;
+ DECKS.forEach(d=>{const row=document.createElement('div');row.style.cssText='display:grid;grid-template-columns:230px 1fr 44px;gap:10px;align-items:center;margin:7px 0;font-size:13.5px';
+  row.innerHTML=`<span>${d[0]}</span><div style="display:flex;gap:2px;height:14px;width:${d[1]/max*100}%"></div><b style="text-align:right">${d[1]}</b>`;
+  const bar=row.children[1];d[2].forEach((v,i)=>{if(!v)return;const s=document.createElement('i');s.style.cssText=`flex:${v};background:${DC[i]};border-radius:3px`;hov(s,d[0]+' · difficulty '+(i+1)+': '+v);bar.appendChild(s)});el.appendChild(row)});
+ document.getElementById('aLeg').innerHTML=DC.map((c,i)=>`<span><i style="background:${c}"></i>${DLAB[i]}</span>`).join('')})();
+// B: era columns
+(function(){const W=900,H=200,svg=S('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%'},document.getElementById('bEra'));const n=ERA_FIX.length,max=260,b=150,top=14,bw=(W-20)/n-4;
+ ERA_FIX.forEach((d,i)=>{const h=Math.max(1.5,(d[1]/max)*(b-top)),x=10+i*(bw+4);const p=S('path',{d:barPath(x,b-h,bw,h,3),fill:i>=14&&i<=17?'var(--c1)':'#A8AEDA'},svg);hov(p,d[0]+(d[0].includes('BCE')||d[0]==='CE'?'':' BCE')+': '+d[1]+' cards');
+  if(d[1]>=36)txt(svg,x+bw/2,b-h-5,d[1],{'text-anchor':'middle','font-size':11,'font-weight':700,fill:'#1D1B29'})});
+ const lab=(i,s)=>txt(svg,10+i*(bw+4)+bw/2,b+16,s,{'text-anchor':'middle','font-size':11});
+ lab(0,'<2000');lab(6,'1500');lab(11,'1000');lab(16,'500');lab(20,'100');lab(21,'CE');
+ const span=(i0,i1,s)=>{const x0=10+i0*(bw+4),x1=10+i1*(bw+4)+bw;S('line',{x1:x0,x2:x1,y1:b+28,y2:b+28,stroke:'#918CA8'},svg);txt(svg,(x0+x1)/2,b+40,s,{'text-anchor':'middle','font-size':11.5,'font-style':'italic',fill:'#514D68'})};
+ span(0,10,'Bronze Age');span(11,13,'Early Iron Age');span(14,17,'Archaic and Classical');span(18,21,'Hellenistic and Roman');
+})();
+// B: ladder
+(function(){const L=document.getElementById('bLad'),E=document.getElementById('bLadEx');const ex=[["Troy, Homer"],["Knossos, Minoan civilisation"],["Aegean Bronze Age, Arthur Evans"],["Cycladic figurines"],["Keros, Malia"]];
+ DIFF.forEach((v,i)=>{const d=document.createElement('div');d.style.flex=v;d.style.background=DC[i];d.style.color=i<2?'#1D1B29':'#fff';d.textContent=v;hov(d,DLAB[i]+': '+v+' cards');L.appendChild(d);
+  const e=document.createElement('div');e.style.flex=v;e.innerHTML=`<b>${i+1} · ${['household','well known','familiar','specialised','specialist'][i]}</b>${ex[i]}`;E.appendChild(e)})})();
+document.querySelectorAll('#bOrders .b-row').forEach(r=>r.addEventListener('click',()=>{document.querySelectorAll('#bOrders .b-row').forEach(x=>x.classList.remove('sel'));r.classList.add('sel')}));
+// C: treemap (simple slice layout)
+(function(){const el=document.getElementById('cTree');const W=el.clientWidth||700,H=330;const avg=d=>d[2].reduce((a,v,i)=>a+v*(i+1),0)/d[1];
+ const col=a=>a<2.3?'var(--d2)':a<3.1?'var(--d3)':a<3.8?'var(--d4)':'var(--d5)';
+ const sorted=DECKS.slice().sort((a,b)=>b[1]-a[1]);// 320,210,180,120,110,60
+ const total=1000;const rects=[];
+ // column 1: Classical (320) + Archaic (210) => 530 of width
+ const w1=W*530/total;rects.push([sorted[0],0,0,w1,H*320/530],[sorted[1],0,H*320/530,w1,H*210/530]);
+ const w2=W-w1;const h2=H*(180+120)/470;rects.push([sorted[2],w1,0,w2*180/300,h2],[sorted[3],w1+w2*180/300,0,w2*120/300,h2]);
+ rects.push([sorted[4],w1,h2,w2*110/170,H-h2],[sorted[5],w1+w2*110/170,h2,w2*60/170,H-h2]);
+ rects.forEach(([d,x,y,w,h])=>{const a=avg(d);const t=document.createElement('div');t.className='tm';Object.assign(t.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px',background:col(a)});
+  t.innerHTML=`<div><b>${d[0]}</b><div class="cnt">${d[1]} cards · avg ${a.toFixed(1)}</div></div><div class="spark">${d[2].map(v=>`<i style="height:${v/Math.max(...d[2])*100}%"></i>`).join('')}</div>`;hov(t,d[0]+': '+d[1]+' cards; by difficulty 1–5: '+d[2].join(' / '));el.appendChild(t)})})();
+// C: orders with dot strips
+(function(){const ordered=[3,4,4,5,4,2,3,2,3,4,4,5,5,5,5,5,5,4,4,3,3,3,3,3];const byd=Array(24).fill(1);
+ const pool=[];DIFF.forEach((v,i)=>{for(let k=0;k<v;k++)pool.push(i+1)});let s=11;const rnd=()=>(s=s*16807%2147483647)/2147483647;for(let i=pool.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
+ const O=[["By difficulty",true,"Starts on ground you are likely to hold — names such as Troy and Homer — and works out to the specialist cards.",byd,"all 86 difficulty-1 cards come first"],
+  ["Ordered",false,"The deck's own sequence: Crete and the Cyclades first, so this collection opens on some of its hardest cards.",ordered,"the real first 24 cards of the deck"],
+  ["Random",false,"A fresh shuffle every day — every card must be recognised on its own.",pool.slice(0,24),"one day's shuffle (illustrative)"]];
+ const el=document.getElementById('cOrders');O.forEach(o=>{const c=document.createElement('div');c.className='c-order'+(o[1]?' cur':'');
+  c.innerHTML=`<b>${o[0]}${o[1]?' <span class="tag">default</span>':''}</b><div class="dots">${o[3].map(v=>`<i style="height:${8+v*4}px;background:${DC[v-1]};align-self:flex-end"></i>`).join('')}</div><span class="dots-cap">${o[4]}</span><p>${o[2]}</p><span style="color:var(--indigo);font-weight:700;font-size:13px;margin-top:auto">Study this way →</span>`;el.appendChild(c)})})();
+// D
+(function(){const ring=document.getElementById('dRing');donut(ring,DIFF.map((v,i)=>[DLAB[i],v,DC[i]]),112,38,'1,000','cards');
+ document.getElementById('dLeg').innerHTML='<span>Difficulty:</span>'+DC.map((c,i)=>`<span><i style="background:${c}"></i>${i+1}</span>`).join('');
+ const dd=document.getElementById('dDecks');DECKS.forEach(d=>{const r=document.createElement('div');r.className='d-deck';r.innerHTML=`<span>${d[0]}</span><span class="n">${d[1]}</span><div class="d-bar" style="width:${d[1]/320*100}%">${d[2].map((v,i)=>v?`<i style="flex:${v};background:${DC[i]}"></i>`:'').join('')}</div>`;dd.appendChild(r)});
+ const N={difficulty:"Best-known first, obscure last — the gentlest start for a new subject.",ordered:"In the deck's own order, broadly oldest first: Bronze Age Crete before Classical Athens.",random:"Shuffled once a day. Harder today, better next month — best once you know the collection."};
+ const note=document.getElementById('dNote');note.textContent=N.difficulty;document.querySelectorAll('#dSeg button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#dSeg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');note.textContent=N[b.dataset.k]}));
+ // second phone: scrolled view — copy the first and scroll it
+ const s2=document.getElementById('dScroll2');s2.innerHTML=document.querySelector('.phone .scroll').innerHTML;s2.querySelector('#dRing')&&s2.querySelector('#dRing').removeAttribute('id');requestAnimationFrame(()=>s2.scrollTop=300);
+})();
+</script>
+</body>
+</html>

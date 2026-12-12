@@ -43266,8 +43266,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        entry can take and reads each one's copy without checking, so an order in the list and not in this
        table is a blank screen rather than a missing card. */
   };
-  const ORDER_PICK_HOWTO =
-    "You can change this whenever you like, and nothing you have studied is affected: <b>press and hold the deck's row</b> in Daily study on the home page — or the Daily study banner itself, for your pooled review — and the sheet that opens has a <b>Review order</b> row that steps through these.";
   /* Which entry, if any, this session should be asked about — null for "don't ask". A one-card session
      and the Card-of-the-day list are deliberately never asked: they are not decks, and neither has a
      deck's order to set. */
@@ -43350,6 +43348,127 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return seen + (a.length - i) + (b.length - j) <= 1;
   }
 
+  /* THE FIRST-SESSION PAGE INTRODUCES THE COLLECTION (Dec 2026, on request: the four text cards "did not look
+     very well formatted or very professional"). Design 1 of docs/mockups/collection-intro-v2.html: the entry's
+     cards by difficulty (a ring), figure chips, its decks with a difficulty bar each, where the cards fall in
+     time, what kinds of thing they are, then the two choices — the DAILY LOAD and the ORDER — with a bar fixed
+     at the foot holding the plan in one line and Start. Every section title is the same `.oi-h` (on request:
+     "the fonts of the section titles all consistent").
+     EVERYTHING IS READ OFF THE LIGHT HALF (`data.js`): difficulty, tags, `locator` / `map`, the number section's
+     years. Pictures live in the heavy half and are not counted, so the page never waits on a bundle.
+     THE DAILY LOAD WRITES WHAT THE DAILY LIMITS SHEET WRITES (`setDeckLimits`), and only a figure the reader
+     CHANGED — leaving it alone keeps the deck on the kind default and the first-day four (see `deckLimits`).
+     Start keeps the old contract: `setOrderPicked` and straight to the cards. `#opSkip` is still the one-press
+     way past (the suites press it), and each order button is still `.op-card[data-order]`. */
+  const OI_PRESETS = [["Gentle", 2, 20], ["Steady", 5, 50], ["Intensive", 10, 100]];
+  const OI_NEW_STEPS = [0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 75, 100];
+  const OI_REV_STEPS = [0, 10, 20, 30, 40, 50, 75, 100, 150, 200, 300, 500, 1000, 9999];
+  const OI_KINDS = [["person", "People"], ["battle", "Battles"], ["event", "Events"], ["concept", "Concepts"], ["place", "Places"], ["building", "Buildings"]];
+  // the first year the number section states, signed (BCE negative); null when it states none
+  function oiYear(c) {
+    const m = /(\d{1,5})\s*(BCE|CE|BC|AD)\b/.exec(String(c.answerDate || "").replace(/<[^>]+>/g, " ").replace(/,(?=\d{3})/g, ""));
+    return m ? (m[2] === "BCE" || m[2] === "BC" ? -m[1] : +m[1]) : null;
+  }
+  // there is no year 0: a bin starting at 0 holds 1–99 CE
+  function oiYearLabel(y) { return y < 0 ? -y + " BCE" : (y || 1) + " CE"; }
+  function oiOrdinal(n) {
+    const w = ["", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"];
+    if (w[n]) return w[n];
+    const s = n % 100 >= 11 && n % 100 <= 13 ? "th" : ({ 1: "st", 2: "nd", 3: "rd" }[n % 10] || "th");
+    return n + s;
+  }
+  function oiStats(entry) {
+    const ids = entryCardIds(entry);
+    const cards = ids.map(cardById).filter(Boolean);
+    const diff = [0, 0, 0, 0, 0];
+    const kinds = {}; let other = 0, maps = 0;
+    const years = [];
+    cards.forEach((c) => {
+      const d = Math.round(+c.difficulty);
+      if (d >= 1 && d <= 5) diff[d - 1]++;
+      const t = c.tags || [];
+      const k = OI_KINDS.find((x) => t.indexOf(x[0]) >= 0);
+      if (k) kinds[k[0]] = (kinds[k[0]] || 0) + 1; else other++;
+      if (c.locator || c.map) maps++;
+      const y = oiYear(c);
+      if (y != null) years.push(y);
+    });
+    const node = NODE_BY_ID[entry];
+    const decks = nodeChildren(node).map((ch) => {
+      const dd = [0, 0, 0, 0, 0];
+      const cids = subtreeCardIds(ch);
+      cids.forEach((id) => { const c = cardById(id); const d = c && Math.round(+c.difficulty); if (d >= 1 && d <= 5) dd[d - 1]++; });
+      return { title: ch.title, n: cids.length, dd };
+    }).filter((d) => d.n > 0);
+    years.sort((a, b) => a - b);
+    return { ids, n: cards.length, diff, kinds, other, maps, years, decks };
+  }
+  /* WHERE THE CARDS FALL IN TIME — bins chosen so there are at most ~22 of them; the outer 2 % each side
+     are lumped into a "before" / "after" bar so one Neolithic card does not stretch a Classical chart. */
+  function oiEraBins(years) {
+    if (years.length < 12) return null;
+    const lo = years[Math.floor(years.length * 0.02)], hi = years[Math.min(years.length - 1, Math.ceil(years.length * 0.98) - 1)];
+    const size = [100, 200, 250, 500, 1000, 2500, 5000, 10000].find((s) => (Math.floor(hi / s) - Math.floor(lo / s) + 1) <= 22) || 10000;
+    const b0 = Math.floor(lo / size) * size, b1 = Math.floor(hi / size) * size;
+    const bins = [];
+    for (let b = b0; b <= b1; b += size) bins.push({ from: b, n: 0 });
+    let before = 0, after = 0;
+    years.forEach((y) => {
+      const b = Math.floor(y / size) * size;
+      if (b < b0) before++; else if (b > b1) after++; else bins[(b - b0) / size].n++;
+    });
+    if (before) bins.unshift({ before: true, from: b0, n: before });
+    if (after) bins.push({ after: true, from: b1 + size, n: after });
+    return { bins, size };
+  }
+  function oiBar(x, y, w, h, r) {
+    r = Math.min(r, h, w / 2);
+    return "M" + x + "," + (y + h) + "V" + (y + r) + "Q" + x + "," + y + " " + (x + r) + "," + y + "H" + (x + w - r) + "Q" + (x + w) + "," + y + " " + (x + w) + "," + (y + r) + "V" + (y + h) + "Z";
+  }
+  function oiEraSVG(era, W) {
+    const bins = era.bins, n = bins.length, H = 168, base = 136, top = 18, gap = 3;
+    const bw = (W - gap * (n - 1)) / n;
+    const max = Math.max.apply(null, bins.map((b) => b.n)) || 1;
+    const lab = (b) => b.before ? "before " + oiYearLabel(b.from) : b.after ? "after " + oiYearLabel(b.from) : oiYearLabel(b.from) + (era.size > 1 ? " – " + oiYearLabel(b.from + era.size - 1) : "");
+    let s = '<svg class="oi-era" viewBox="0 0 ' + W + " " + H + '" width="100%" role="img" aria-label="Cards by period">';
+    // a value is printed only over a bar wide enough to hold it, and the tallest bar always
+    const topIdx = bins.reduce((m, b, i) => b.n > bins[m].n ? i : m, 0);
+    bins.forEach((b, i) => {
+      const h = Math.max(1.5, (b.n / max) * (base - top)), x = i * (bw + gap);
+      s += '<path class="' + (b.n >= max * 0.4 ? "oi-era-hi" : "oi-era-lo") + '" d="' + oiBar(x, base - h, bw, h, 3) + '"><title>' + esc(lab(b)) + ": " + b.n + " cards</title></path>";
+      if (i === topIdx || (b.n >= max * 0.14 && bw >= 22)) s += '<text x="' + (x + bw / 2) + '" y="' + (base - h - 5) + '" text-anchor="middle" class="oi-era-v">' + b.n + "</text>";
+    });
+    /* the ticks: the start year of evenly spaced REGULAR bins (the lumped before / after bars keep their
+       range in the tooltip), four on a narrow chart, five on a wide one, the outer two anchored to the
+       chart's edges so neither runs off it nor into its neighbour */
+    const reg = bins.map((b, i) => (b.before || b.after) ? -1 : i).filter((i) => i >= 0);
+    const ticks = Math.min(W < 500 ? 4 : 5, reg.length);
+    for (let k = 0; k < ticks; k++) {
+      const i = reg[Math.round(k * (reg.length - 1) / Math.max(1, ticks - 1))], x = i * (bw + gap);
+      const first = k === 0, last = k === ticks - 1 && ticks > 1;
+      const tx = first ? Math.max(0, x) : last ? Math.min(W, x + bw) : x + bw / 2;
+      s += '<text x="' + tx.toFixed(1) + '" y="' + (base + 18) + '" text-anchor="' + (first ? "start" : last ? "end" : "middle") + '" class="oi-era-t">' + esc(oiYearLabel(last ? bins[i].from + era.size : bins[i].from)) + "</text>";
+    }
+    return s + "</svg>";
+  }
+  function oiRing(parts, size, inner, centre, sub) {
+    const c = size / 2, R = c - 2, r = inner, tot = parts.reduce((a, p) => a + p[1], 0) || 1;
+    let a0 = -Math.PI / 2, s = '<svg class="oi-ring" viewBox="0 0 ' + size + " " + size + '" width="' + size + '" height="' + size + '" role="img" aria-label="' + esc(centre + " " + sub) + '">';
+    const P = (rr, a) => (c + rr * Math.cos(a)).toFixed(2) + "," + (c + rr * Math.sin(a)).toFixed(2);
+    parts.forEach((p) => {
+      if (!p[1]) return;
+      const a1 = a0 + p[1] / tot * Math.PI * 2, g = parts.filter((q) => q[1]).length > 1 ? 0.012 : 0;
+      let st = a0 + g, en = a1 - g;
+      if (en - st >= Math.PI * 2 - 0.001) en = st + Math.PI * 2 - 0.001;
+      const L = en - st > Math.PI ? 1 : 0;
+      s += '<path class="' + p[2] + '" d="M' + P(R, st) + "A" + R + "," + R + " 0 " + L + " 1 " + P(R, en) + "L" + P(r, en) + "A" + r + "," + r + " 0 " + L + " 0 " + P(r, st) + 'Z"><title>' + esc(p[0] + ": " + p[1] + " cards") + "</title></path>";
+      a0 = a1;
+    });
+    s += '<text x="' + c + '" y="' + (c + size * 0.06) + '" text-anchor="middle" class="oi-ring-n" style="font-size:' + (size * 0.17).toFixed(1) + 'px">' + esc(centre) + "</text>" +
+      '<text x="' + c + '" y="' + (c + size * 0.17) + '" text-anchor="middle" class="oi-ring-s" style="font-size:' + (size * 0.08).toFixed(1) + 'px">' + esc(sub) + "</text>";
+    return s + "</svg>";
+  }
+
   PAGES.order = function (root, params) {
     const entry = params && params.entry;
     const scope = params && params.scope;
@@ -43361,32 +43480,115 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       setOrderPicked(entry, mode);
       route("study", { scope });   // straight to the cards: no second question stands between this one and studying
     };
+    const st = oiStats(entry);
+    const fmt = (n) => n.toLocaleString("en-GB");
+    const DLAB = ["household name", "well known", "familiar", "specialised", "specialist"];
+    const node = NODE_BY_ID[entry];
+    const blurb = node && node.parentTitle ? node.parentTitle : (info.parent || "");
+    /* the daily load: the figure the deck follows when nobody has touched it — its own, else the kind's
+       default (never the first-day four, which `deckLimits` adds on top and which a changed figure ends) */
+    const own = (S.deckOpts && S.deckOpts[entry]) || {}, G = globalLimits(entry);
+    const base = { n: Number.isFinite(own.newPerDay) ? own.newPerDay : G.newPerDay, r: Number.isFinite(own.maxReviews) ? own.maxReviews : G.maxReviews };
+    const firstDay = !S.settings.limitsCustom && !Number.isFinite(own.newPerDay) && collectionFirstDay(entry);
+    const plan = { n: base.n, r: base.r, o: cur };
+    const unseen = st.ids.filter((id) => !isSeen(id) && !isSuspended(id)).length;
+
+    const chips = [];
+    if (st.decks.length) chips.push("<b>" + st.decks.length + "</b> deck" + (st.decks.length === 1 ? "" : "s"));
+    if (st.maps) chips.push("<b>" + fmt(st.maps) + "</b> map" + (st.maps === 1 ? "" : "s"));
+    if (st.kinds.person) chips.push("<b>" + fmt(st.kinds.person) + "</b> " + (st.kinds.person === 1 ? "person" : "people"));
+    if (st.years.length >= 12) chips.push("<b>" + esc(oiYearLabel(st.years[0]) + " – " + oiYearLabel(st.years[st.years.length - 1])) + "</b>");
+    const diffParts = st.diff.map((v, i) => [(i + 1) + " · " + DLAB[i], v, "oi-d" + (i + 1)]);
+    const rated = st.diff.reduce((a, b) => a + b, 0);
+    const deckMax = Math.max.apply(null, st.decks.map((d) => d.n).concat([1]));
+    const kindRows = OI_KINDS.map((k, i) => [k[1], st.kinds[k[0]] || 0, "oi-k" + (i + 1)]).filter((k) => k[1]).sort((a, b) => b[1] - a[1]);
+    if (st.other) kindRows.push(["Other", st.other, "oi-k7"]);
+    const era = oiEraBins(st.years);
+    const eraW = Math.max(300, Math.min(680, (root.clientWidth || 600) - 40));
+    let eraCap = "";
+    if (era) {
+      const top = era.bins.filter((b) => !b.before && !b.after).sort((a, b) => b.n - a.n)[0];
+      eraCap = fmt(st.years.length) + " cards whose number section gives a year, " + (era.size === 100 ? "by century" : "in spans of " + era.size + " years") +
+        (era.size === 100 && top ? " — the " + oiOrdinal(top.from < 0 ? -top.from / 100 : top.from / 100 + 1) + " century " + (top.from < 0 ? "BCE" : "CE") + " is the busiest" : "");
+    }
+    const sect = (title, cap, body, cls) => '<section class="oi-panel' + (cls ? " " + cls : "") + '"><h3 class="oi-h">' + esc(title) + "</h3>" + (cap ? '<p class="oi-cap">' + cap + "</p>" : "") + body + "</section>";
+
     root.innerHTML =
-      '<div class="page-head"><h2>How would you like to study this?</h2>' +
-        '<p class="sub">' + esc(info.title) + " — first session. Pick the order the cards come in; it is the one setting that changes what you get out of a deck rather than how it looks.</p></div>" +
-      '<div class="op-grid">' +
-        /* `deckOrdersFor` and not `DECK_ORDERS`: an order this entry cannot act on must not be offered
-           here any more than on the sheet's cycler — a reader who picks one and sees nothing change
-           concludes the ordering is broken. */
-        /* …and the CURRENT DEFAULT FIRST (Oct 2026, on request: a new collection is dealt by difficulty, yet
-           Ordered stood at the top of the page and read as the default). The rest keep their cycle order. */
-        deckOrdersFor(entry).slice().sort((x, y) => (y === cur) - (x === cur)).map((m) => {
-          const c = ORDER_PICK_COPY[m];
-          return '<button type="button" class="op-card' + (m === cur ? " op-cur" : "") + '" data-order="' + esc(m) + '">' +
-            '<span class="op-name">' + esc(DECK_ORDER_LABEL[m]) + (m === cur ? '<span class="op-tag">current default</span>' : "") + "</span>" +
-            '<span class="op-lead">' + esc(c.lead) + "</span>" +
-            c.body.map((p) => '<span class="op-p">' + esc(p) + "</span>").join("") +
-            '<span class="op-who">' + esc(c.who) + "</span>" +
-            '<span class="op-go">Study this way</span></button>';
-        }).join("") +
-      "</div>" +
-      '<div class="op-foot"><p>' + ORDER_PICK_HOWTO + "</p>" +
-        '<div class="op-footacts">' +
-        '<button type="button" class="btn ghost" id="opSkip">Not now — use the default (' + esc(DECK_ORDER_LABEL[cur]) + ")</button>" +
-        '<button type="button" class="btn ghost" id="opHow">Why does this matter?</button></div></div>';
-    root.querySelectorAll(".op-card").forEach((b) => b.addEventListener("click", () => go(b.dataset.order)));
-    root.querySelector("#opSkip").addEventListener("click", () => go(""));
-    root.querySelector("#opHow").addEventListener("click", () => route("how"));
+      '<div class="oi">' +
+      '<div class="oi-hero">' + (rated ? oiRing(diffParts, 116, 40, fmt(st.n), st.n === 1 ? "card" : "cards") : "") +
+        '<div><div class="oi-eyebrow">First session</div><h2 class="oi-title">' + esc(info.title) + "</h2>" + (blurb ? '<p class="oi-blurb">' + esc(blurb) + "</p>" : "") + "</div></div>" +
+      (rated ? '<div class="oi-legend"><span>Difficulty:</span>' + DLAB.map((l, i) => '<span title="' + esc(l) + '"><i class="oi-d' + (i + 1) + '"></i>' + (i + 1) + "</span>").join("") + "</div>" : "") +
+      (chips.length ? '<div class="oi-chips">' + chips.map((c) => '<span class="oi-chip">' + c + "</span>").join("") + "</div>" : "") +
+      (st.decks.length > 1 ? sect("Decks", "", '<div class="oi-decks">' + st.decks.map((d) =>
+        '<div class="oi-deck"><span>' + esc(d.title) + '</span><span class="oi-deck-n">' + fmt(d.n) + "</span>" +
+        '<div class="oi-dbar" style="width:' + (d.n / deckMax * 100).toFixed(1) + '%">' + d.dd.map((v, i) => v ? '<i class="oi-d' + (i + 1) + '" style="flex:' + v + '" title="Difficulty ' + (i + 1) + ": " + v + ' cards"></i>' : "").join("") + "</div></div>").join("") + "</div>") : "") +
+      (era ? sect("Where the cards fall in time", esc(eraCap), oiEraSVG(era, eraW), "oi-panel-era") : "") +
+      (kindRows.length > 1 ? sect("What kinds of thing", "By the cards' tags", '<div class="oi-kinds">' + oiRing(kindRows, 112, 36, fmt(st.n), st.n === 1 ? "card" : "cards") +
+        '<div class="oi-kl">' + kindRows.map((k) => '<div><span><i class="' + k[2] + '"></i>' + esc(k[0]) + "</span><b>" + fmt(k[1]) + "</b></div>").join("") + "</div></div>") : "") +
+      sect("Daily load", "How much of this " + esc(entryNoun(entry)) + " a day. Change it later by pressing and holding the deck's row.",
+        '<div class="oi-presets">' + OI_PRESETS.map((p) => '<button type="button" class="oi-preset" data-n="' + p[1] + '" data-r="' + p[2] + '"><b>' + p[0] + "</b><span>" + p[1] + " new · " + p[2] + " reviews</span></button>").join("") + "</div>" +
+        '<div class="oi-lim"><div class="oi-lim-l"><b>New cards a day</b><small id="oiNewHint"></small></div>' +
+          '<div class="oi-step" data-k="n"><button type="button" aria-label="Fewer new cards a day">−</button><output id="oiN"></output><button type="button" aria-label="More new cards a day">+</button></div></div>' +
+        '<div class="oi-lim"><div class="oi-lim-l"><b>Most reviews a day</b><small>Cards coming back to be recalled. Any over the limit wait for tomorrow.</small></div>' +
+          '<div class="oi-step" data-k="r"><button type="button" aria-label="Fewer reviews a day">−</button><output id="oiR"></output><button type="button" aria-label="More reviews a day">+</button></div></div>' +
+        '<p class="oi-finish" id="oiFinish"></p>') +
+      sect("Order", "How the new cards are dealt",
+        '<div class="oi-seg" role="radiogroup" aria-label="Order">' + deckOrdersFor(entry).slice().sort((x, y) => (y === cur) - (x === cur)).map((m) =>
+          '<button type="button" role="radio" class="op-card" data-order="' + esc(m) + '">' + esc(DECK_ORDER_LABEL[m]) + "</button>").join("") + "</div>" +
+        '<p class="oi-seg-note" id="oiOrderNote"></p>' +
+        '<button type="button" class="oi-link" id="opHow">Why does the order matter?</button>') +
+      '<button type="button" class="oi-link oi-skip" id="opSkip">Not now — use the defaults</button>' +
+      '<div class="oi-bar"><div class="oi-sum" id="oiSum"></div><button type="button" class="btn oi-go" id="opGo">Start studying</button></div>' +
+      "</div>";
+
+    const $ = (s) => root.querySelector(s);
+    const rv = (v) => v >= 9999 ? "no limit" : fmt(v);
+    const paint = () => {
+      $("#oiN").textContent = fmt(plan.n);
+      $("#oiR").textContent = rv(plan.r);
+      const first = firstDay && plan.n === base.n ? Math.max(plan.n, FIRST_DAY_NEW) : plan.n;
+      $("#oiNewHint").textContent = "Cards you have not seen before." + (firstDay && plan.n === base.n && plan.n < FIRST_DAY_NEW ? " Your first day deals " + FIRST_DAY_NEW + "." : "");
+      let fin;
+      if (!unseen) fin = "You have already met every card here.";
+      else if (!plan.n) fin = "With no new cards a day, none of the " + fmt(unseen) + " cards you have not met will be dealt.";
+      else {
+        const days = 1 + Math.ceil(Math.max(0, unseen - first) / plan.n);
+        const end = new Date(todayStr() + "T12:00:00"); end.setDate(end.getDate() + days - 1);
+        fin = "At <b>" + fmt(plan.n) + " new card" + (plan.n === 1 ? "" : "s") + " a day</b> you would have met " + (unseen === st.n ? "all " : "the ") + fmt(unseen) + " cards in about <b>" + fmt(days) + " day" + (days === 1 ? "" : "s") + "</b>" +
+          (days > 60 ? " (about " + Math.round(days / 30.4) + " months)" : "") + " — around <b>" + esc(end.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })) + "</b>.";
+      }
+      $("#oiFinish").innerHTML = fin;
+      root.querySelectorAll(".oi-preset").forEach((b) => b.classList.toggle("on", +b.dataset.n === plan.n && +b.dataset.r === plan.r));
+      root.querySelectorAll(".op-card").forEach((b) => { const on = b.dataset.order === plan.o; b.classList.toggle("on", on); b.setAttribute("aria-checked", on ? "true" : "false"); });
+      const c = ORDER_PICK_COPY[plan.o];
+      $("#oiOrderNote").textContent = c ? c.lead + " " + c.who : (DECK_ORDER_NOTE[plan.o] || "");
+      $("#oiSum").innerHTML = "<b>" + fmt(plan.n) + "</b> new a day · at most <b>" + rv(plan.r) + "</b> reviews · <b>" + esc(DECK_ORDER_LABEL[plan.o]) + "</b>";
+    };
+    const stepTo = (k, dir) => {
+      const steps = k === "n" ? OI_NEW_STEPS : OI_REV_STEPS, v = plan[k];
+      let i = dir > 0 ? steps.findIndex((s) => s > v) : (() => { let j = -1; steps.forEach((s, x) => { if (s < v) j = x; }); return j; })();
+      if (i >= 0) plan[k] = steps[i];
+      paint();
+    };
+    root.querySelectorAll(".oi-step").forEach((w) => {
+      const b = w.querySelectorAll("button");
+      b[0].addEventListener("click", () => stepTo(w.dataset.k, -1));
+      b[1].addEventListener("click", () => stepTo(w.dataset.k, 1));
+    });
+    root.querySelectorAll(".oi-preset").forEach((b) => b.addEventListener("click", () => { plan.n = +b.dataset.n; plan.r = +b.dataset.r; paint(); }));
+    root.querySelectorAll(".op-card").forEach((b) => b.addEventListener("click", () => { plan.o = b.dataset.order; paint(); }));
+    $("#opGo").addEventListener("click", () => {
+      // only a figure the reader CHANGED is written, as in the Daily limits sheet
+      if (plan.n !== base.n || plan.r !== base.r) {
+        const patch = { newPerDay: plan.n, maxReviews: plan.r };
+        if (plan.n !== base.n) patch.deadline = null;
+        setDeckLimits(entry, patch);
+      }
+      go(plan.o === cur ? "" : plan.o);
+    });
+    $("#opSkip").addEventListener("click", () => go(""));
+    $("#opHow").addEventListener("click", () => route("how"));
+    paint();
   };
 
   /* ==========================================================================================
