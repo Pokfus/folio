@@ -935,4 +935,4 @@ writes the card's own name at `at` (or `label`). The `at` point only places the 
 - **wh-001's shapes are derived, not drawn**: five rings from Cliopatria v0.2.0 (CC BY 4.0, already pinned in `.claude/atlas-build/sources.json`),
   each the row current when its region's first writing appears — Sumerian City-States 3200 BCE, Early Dynastic Egypt 3000 BCE, Shang 1240 BCE,
   Olmec 650 BCE, Zapotec 500 BCE — simplified (Douglas–Peucker at 0.04°) and rounded to 0.01°; the card cites Cliopatria as source 13 and Woods,
-  *Visible Language* (source 1) for the four inventions. Lomekwi is an `also` dot; the four names are `also` labels. `test-card-page-extras.js`.
+  *Visible Language* (source 1) for the four inventions. Lomekwi is an `also` place with `role: "site"` (2026-12-12: the card's gold dot, as a birth place is drawn; `cardLocator`); the locator's own `name` is empty, so all four regions are the same italic `also` labels rather than one region in the Poster. `test-card-page-extras.js`.

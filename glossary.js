@@ -15474,7 +15474,8 @@ window.GLOSSARY = {
 "Maebashi": "",
 "Utsunomiya": "",
 "Okayama": "",
-"Fukushima_(city)": ""
+"Fukushima_(city)": "",
+"Zapotec_script": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33280,7 +33281,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mito,_Ibaraki": ["Mito"],
 "Niigata_(city)": ["Niigata"],
 "Nagano_(city)": ["Nagano"],
-"Fukushima_(city)": ["Fukushima"]
+"Fukushima_(city)": ["Fukushima"],
+"Zapotec_script": ["Zapotec glyphs","Zapotec writing","Zapotec hieroglyphs"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49101,7 +49103,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Maebashi": ["place","city","geography","capital","japan","kanto"],
 "Utsunomiya": ["place","city","geography","capital","japan","kanto"],
 "Okayama": ["place","city","geography","capital","japan","chugoku"],
-"Fukushima_(city)": ["place","city","geography","capital","japan","tohoku"]
+"Fukushima_(city)": ["place","city","geography","capital","japan","tohoku"],
+"Zapotec_script": ["writing","script","mesoamerica","archaeology","language"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

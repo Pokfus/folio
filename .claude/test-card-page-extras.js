@@ -4,7 +4,8 @@
         links Ancient_Egypt; Nabta Playa (wh-154, from 8600 BCE, before the redirect's period) and the Scramble for Africa (wh-827, 1880–1914) links the present-day country.
      2. THINK IT THROUGH ON THE CARD PAGE (`mountCardBack`'s `opts.elab`): #card/wh-001 shows its three questions, folded.
      3. A QUOTATION OFF THE SHELF (`cardQuote` without `book`): wh-001's Nyerup passage, attributed, with a footnote and no Library button.
-     4. A LOCATOR'S LEGEND LINE AND FRAME (`cardLocator` `note`, `frame`): the line stands above wh-001's window, which carries data-map-frame.
+     4. A LOCATOR'S LEGEND LINE AND FRAME (`cardLocator` `note`, `frame`): the line stands above wh-001's window, which carries data-map-frame;
+        its regions are equal italic labels and Lomekwi an `also` place with role "site".
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -57,6 +58,7 @@ const srv = http.createServer((rq, rs) => {
       note: (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "",
       frame: !!document.querySelector("#cpgBack .card-loc [data-map-frame]"),
       shang: [...document.querySelectorAll("#cpgBack .abstract .ttip")].map((s) => s.textContent + "=" + s.dataset.k).filter((x) => /Shang|China/.test(x)),
+      links: [...document.querySelectorAll("#cpgBack .abstract .ttip")].map((s) => s.textContent + "=" + s.dataset.k),
     };
   });
   check("the card page shows Think it through: three questions, all folded", d.elab === 3 && d.elabOpen === 0, JSON.stringify(d));
@@ -66,6 +68,16 @@ const srv = http.createServer((rq, rs) => {
   check("the locator's legend line stands above the window", /where writing was first invented/.test(d.note), d.note.slice(0, 60));
   check("the locator's frame reaches the window", d.frame);
   check("wh-001's Shang China links the Shang dynasty and not the present-day country", d.shang.join() === "Shang=Shang_dynasty", JSON.stringify(d.shang));
+  check("wh-001 links Zapotec glyphs and its hand-linked English", d.links.includes("Zapotec glyphs=Zapotec_script") && d.links.includes("English=English_language"), JSON.stringify(d.links));
+  /* a locator's `also` place with role "site" is drawn in the card's gold (cardLocator, atlas-windows.js alsoAt), and the main name may be empty so every region is the same italic label */
+  await page.waitForFunction(() => { const h = document.querySelector(".card-loc .map-card"); return h && h._folioMap && h._folioMap.ready && h._folioMap.ready(); }, null, { timeout: 120000 });
+  await page.waitForTimeout(2500);
+  const px = await page.evaluate(() => {
+    const h = document.querySelector(".card-loc .map-card"), cv = h.querySelector("canvas"), names = h._folioMap.boxes().names;
+    const lk = names.find((n) => n.text === "Lomekwi");
+    return { names: names.map((n) => n.text), poster: names.filter((n) => /MESOPOTAMIA/.test(n.text)).length, lk: !!lk };
+  });
+  check("the window names Lomekwi and the regions, none in capitals (no poster name)", px.lk && px.names.includes("Mesopotamia") && px.names.includes("Egypt") && !px.poster, JSON.stringify(px));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");
