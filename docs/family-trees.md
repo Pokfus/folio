@@ -64,7 +64,7 @@ subject was already a person in one of them were pointed in (Zeus, Hera, Mars, J
 
 ## The explorer (`cardFamilyHTML`, `mountCardFamily`, `famMount` in app.js)
 
-`cardFamilyHTML` writes a placeholder between the Overview and the Background; `mountCardFamily` (called from `mountCardMaps`, so every
+`cardFamilyHTML` writes a placeholder directly above the Sources (below the graphs; it sat between the Overview and the Background until 2026-12-13, moved on request); `mountCardFamily` (called from `mountCardMaps`, so every
 surface that mounts a card back gets it) loads `families` and `famMount` draws one generation up and one down around the focus:
 parents (joined by a double line only where a union says they married; an adoptive parent dashed to the side), the focus with its
 siblings to its left and any spouse with no child together to its right, and the children grouped under the other parent, each child

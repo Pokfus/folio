@@ -48407,7 +48407,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     html += cardTimelineHTML(c);
     html += cardNoteHTML(c);   // the reader's own line about this card, under the answer it is about
     html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
-    html += cardFamilyHTML(c);   // a god's, a hero's or a ruler's family: the explorer over the family's shared graph (families.js)
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
     // that carries both — and there the picture wins, so existing cards keep rendering as they always did.
@@ -48473,6 +48472,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // they can be checked without re-opening prose the reader has already read
     // the country's graphs, right above the Sources (2026-12-10, on request; see cardGraphsHTML)
     html += cardGraphsHTML(c);
+    /* a god's, a hero's or a ruler's family: the explorer over the family's shared graph (families.js) — directly above the Sources
+       (2026-12-13, on request: "for cards that have a Family section, move it to just above the Sources section"; it sat above the Background) */
+    html += cardFamilyHTML(c);
     html += sourcesHTML(cardSourcesShown(c));
     // …and, last of all, the way on: the answer's own Wikipedia article (see learnMoreHTML)
     html += learnMoreHTML(c);

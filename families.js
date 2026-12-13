@@ -253,5 +253,27 @@ window.FAMILIES = {
     "Samuel Noah Kramer, <i>The Sumerians: Their History, Culture, and Character</i> (Chicago: University of Chicago Press, 1963), 191, https://isac-assets.s3.amazonaws.com/isac-publications/sumerians.pdf?VersionId=uz4oGrMGRZ5wEhNBEr6TNUvfaMl8wQFo. [Open access]",
     "“Gilgamesh and Huwawa, Version A,” in J. A. Black et al., <i>The Electronic Text Corpus of Sumerian Literature</i>, c.1.8.1.5, lines 90–91 (Oxford, 1998–2006), https://etcsl.orinst.ox.ac.uk/section1/tr1815.htm. [Open access]"
   ]
+},
+"egyptian-gods": {
+  "title": "The Egyptian gods of Heliopolis",
+  "people": {
+    "shu": {"n":"Shu","k":"Shu_(Egyptian_god)","note":"god of air"},
+    "tefnut": {"n":"Tefnut","k":"Tefnut","note":"goddess of moisture"},
+    "geb": {"n":"Geb","k":"Geb","parents":["shu","tefnut"],"note":"god of the earth"},
+    "nut": {"n":"Nut","k":"Nut_(goddess)","parents":["shu","tefnut"],"note":"goddess of the sky"},
+    "osiris": {"n":"Osiris","k":"Osiris","parents":["geb","nut"],"note":"god of the dead"},
+    "isis": {"n":"Isis","k":"Isis","parents":["geb","nut"]},
+    "set": {"n":"Set","k":"Set_(deity)","parents":["geb","nut"]},
+    "nephthys": {"n":"Nephthys","k":"Nephthys","parents":["geb","nut"]},
+    "horus": {"n":"Horus","k":"Horus","parents":["osiris","isis"]},
+    "anubis": {"n":"Anubis","k":"Anubis","parents":["osiris","nephthys"],"full":true,"note":"in Plutarch's account"}
+  },
+  "unions": [{"a":"geb","b":"nut","kind":"married","note":"brother and sister"},{"a":"osiris","b":"isis","kind":"married"},{"a":"set","b":"nephthys","kind":"married"}],
+  "notes": [{"about":["anubis","osiris","nephthys"],"text":"Plutarch makes Anubis the son of Nephthys by Osiris, who took her for Isis; Nephthys, the wife of Set, exposed the child for fear of him, and Isis found him with the help of dogs. Plutarch also gives the five children of Rhea (Nut) different fathers, where the Heliopolitan genealogy makes Geb the father of all four."}],
+  "sources": [
+    "Plutarch, <i>Isis and Osiris</i> 12, 14, in <i>Moralia</i>, vol. 5, trans. Frank Cole Babbitt, Loeb Classical Library 306 (Cambridge, MA: Harvard University Press, 1936), 31–39, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/A.html. [Open access]",
+    "W. Max Müller, <i>Egyptian Mythology</i>, in <i>The Mythology of All Races</i>, vol. 12, ed. Louis Herbert Gray (Boston: Marshall Jones, 1918), 215–16, https://archive.org/details/mythologyofallra12gray. [Open access]",
+    "Jenny Hill, “The Ennead,” Ancient Egypt Online, accessed 19 November 2026, https://ancientegyptonline.co.uk/ennead/. [Open access]"
+  ]
 }
 };
