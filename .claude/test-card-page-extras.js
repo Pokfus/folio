@@ -233,6 +233,208 @@ const srv = http.createServer((rq, rs) => {
   check("wh-084 quotes Jefferson asking why he inserts the mammoth", /why I insert the mammoth/.test(wm.quote), wm.quote.slice(0, 60));
   check("wh-084's map shades the fossil range in two rings split at the date line", wm.area === 2, String(wm.area));
   check("wh-084 links Mammoth_steppe, Wrangel_Island, Mezhyrich, Asian_elephant and African_bush_elephant, not Asia or Savanna", ["Mammoth_steppe", "Wrangel_Island", "Mezhyrich", "Asian_elephant", "African_bush_elephant"].every((k) => wm.all.includes(k)) && !["Asia", "Savanna"].some((k) => wm.all.includes(k)), JSON.stringify(wm.all));
+  /* 15. wh-117 (2026-12-12): where domestication began, Darwin on unconscious selection, the centres on the map, the new terms, not the countries */
+  await open("wh-117");
+  const dm = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const host = document.querySelector("#cpgBack .card-loc .map-card");
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!host,
+      area: host ? (host.getAttribute("data-map-area") || "").split(";").filter(Boolean).length : 0,
+    };
+  });
+  check("wh-117's table: where domestication began, eleven rows, every footnote one of its 16 sources", dm.label === "Where domestication began" && dm.rows === 11 && dm.fns.length >= 11 && dm.fns.every((x) => x >= 1 && x <= 16), JSON.stringify(dm).slice(0, 200));
+  check("wh-117 quotes Darwin on unconscious selection", /which may be called Unconscious/.test(dm.quote), dm.quote.slice(0, 60));
+  check("wh-117's map shades its ten centres as regions, not dots", dm.map && dm.area === 10, String(dm.area));
+  check("wh-117 links Last_Glacial_Period, Selective_breeding, Capture_myopathy and Legume, not Netherlands, Germany, Ice_Age or the Ottoman millet", ["Last_Glacial_Period", "Selective_breeding", "Capture_myopathy", "Legume"].every((k) => dm.all.includes(k)) && !["Netherlands", "Germany", "Ice_Age", "Millet_(Ottoman_Empire)"].some((k) => dm.all.includes(k)), JSON.stringify(dm.all));
+  /* 16. wh-124 (2026-12-12): Joshua 6:20 from the King James Bible, Jericho alone on the map (on request), the tower and the skulls linked, not Water */
+  await open("wh-124");
+  const jr = await page.evaluate(() => ({
+    all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+    quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+    note: (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "",
+    map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+    also: ((((window.CARD_DATA || []).find((c) => c.id === "wh-124") || {}).locator || {}).also || []).length,
+  }));
+  check("wh-124 quotes Joshua 6:20: the wall fell down flat", /the wall fell down flat/.test(jr.quote), jr.quote.slice(0, 60));
+  check("wh-124's map shows Jericho alone: no other place, no legend line", jr.map && !jr.note && jr.also === 0, JSON.stringify([jr.note.slice(0, 60), jr.also]));
+  check("wh-124 links Tower_of_Jericho and Plastered_human_skulls, not Water", ["Tower_of_Jericho", "Plastered_human_skulls"].every((k) => jr.all.includes(k)) && !jr.all.includes("Water"), JSON.stringify(jr.all));
+  /* 17. wh-128 (2026-12-12): the first pots region by region, Jeremiah at the potter's house, the sites as gold dots, the new terms, not Ivan Pavlov or Korea's Sabi */
+  await open("wh-128");
+  const pt = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const loc = (((window.CARD_DATA || []).find((c) => c.id === "wh-128") || {}).locator || {});
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+      sites: (loc.also || []).filter((a) => a.role === "site").length,
+    };
+  });
+  check("wh-128's table: the first pots region by region, nine rows, every footnote one of its 15 sources", pt.label === "The first pots, region by region" && pt.rows === 9 && pt.fns.length >= 9 && pt.fns.every((x) => x >= 1 && x <= 15), JSON.stringify(pt).slice(0, 200));
+  check("wh-128 quotes Jeremiah at the potter's house", /went down to the potter.s house/.test(pt.quote), pt.quote.slice(0, 60));
+  check("wh-128's map marks its sites in gold: Xianrendong and seven more", pt.map && pt.sites === 7, String(pt.sites));
+  check("wh-128 links Tell_Sabi_Abyad, Yuchanyan_Cave, Boncuklu_Höyük, Pavlov's site, Potter's_wheel and Baltic_Sea, not Ivan_Pavlov, Sabi_(Korea), Baltic_states or Water", ["Tell_Sabi_Abyad", "Yuchanyan_Cave", "Boncuklu_Höyük", "Pavlov_(Břeclav_District)", "Potter's_wheel", "Baltic_Sea"].every((k) => pt.all.includes(k)) && !["Ivan_Pavlov", "Sabi_(Korea)", "Baltic_states", "Water"].some((k) => pt.all.includes(k)), JSON.stringify(pt.all));
+  /* 18. wh-139 (2026-12-12): what came to Stonehenge, Franklin's stop on Salisbury Plain, Stonehenge alone in gold (on request), the new terms, not the Rus' or a Greek altar */
+  await open("wh-139");
+  const sh = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const loc = (((window.CARD_DATA || []).find((c) => c.id === "wh-139") || {}).locator || {});
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
+    };
+  });
+  check("wh-139's table: what came to Stonehenge, five rows, every footnote one of its 13 sources", sh.label === "What came to Stonehenge" && sh.rows === 5 && sh.fns.length >= 5 && sh.fns.every((x) => x >= 1 && x <= 13), JSON.stringify(sh).slice(0, 200));
+  check("wh-139 quotes Franklin stopping to view Stonehenge", /to view Stonehenge on Salisbury Plain/.test(sh.quote), sh.quote.slice(0, 60));
+  check("wh-139's map: Stonehenge alone in gold, its two other places red dots (no role)", sh.map && sh.roles === 0 && sh.dots === 2, JSON.stringify([sh.roles, sh.dots]));
+  check("wh-139 links Durrington_Walls, Preseli_Hills, Sarsen, Salisbury_Plain and the Altar Stone, not Rus'_people or Greek_altar", ["Durrington_Walls", "Preseli_Hills", "Sarsen", "Salisbury_Plain", "Altar_Stone_(Stonehenge)"].every((k) => sh.all.includes(k)) && !["Rus'_people", "Greek_altar"].some((k) => sh.all.includes(k)), JSON.stringify(sh.all));
+  /* 19. wh-165 (2026-12-12): early ploughing region by region, the Iliad's ploughmen, every dot red (on request), the new terms */
+  await open("wh-165");
+  const pl = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const loc = (((window.CARD_DATA || []).find((c) => c.id === "wh-165") || {}).locator || {});
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      map: !!document.querySelector("#cpgBack .card-loc .map-card"),
+      kind: (document.querySelector("#cpgBack .card-loc .map-card") || { getAttribute: () => "" }).getAttribute("data-map-kind"),
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).length,
+    };
+  });
+  check("wh-165's table: early ploughing region by region, nine rows, every footnote one of its nine sources", pl.label === "Early ploughing, region by region" && pl.rows === 9 && pl.fns.length >= 9 && pl.fns.every((x) => x >= 1 && x <= 9), JSON.stringify(pl).slice(0, 200));
+  check("wh-165 quotes the Iliad's ploughers wheeling their yokes", /wheeling their yokes/.test(pl.quote), pl.quote.slice(0, 60));
+  check("wh-165's map: no gold dot (a region with no area) and ten red sibling dots", pl.map && pl.kind === "region" && pl.roles === 0 && pl.dots === 10, JSON.stringify([pl.kind, pl.roles, pl.dots]));
+  check("wh-165 links Sion, Arbon, Ox, Yoke, Ridge_and_furrow and The Farmer's Instructions", ["Sion,_Switzerland", "Arbon", "Ox", "Yoke", "Ridge_and_furrow", "The_Farmer's_Instructions"].every((k) => pl.all.includes(k)), JSON.stringify(pl.all));
+  /* 20. wh-166 (2026-12-12): early wheels, Hebe's eight-spoked wheels, every dot red (on request), the new terms, and three Think-it-through answers on it and on wh-165 */
+  await open("wh-166");
+  const wl = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const loc = (((window.CARD_DATA || []).find((c) => c.id === "wh-166") || {}).locator || {});
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      kind: (document.querySelector("#cpgBack .card-loc .map-card") || { getAttribute: () => "" }).getAttribute("data-map-kind"),
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
+      elab: document.querySelectorAll("#cpgBack .elab .elab-a").length,
+    };
+  });
+  check("wh-166's table: early wheels, eight rows, every footnote one of its nine sources", wl.label === "Early wheels" && wl.rows === 8 && wl.fns.length >= 8 && wl.fns.every((x) => x >= 1 && x <= 9), JSON.stringify(wl).slice(0, 200));
+  check("wh-166 quotes the Iliad's eight-spoked wheels", /eight-spoked/.test(wl.quote), wl.quote.slice(0, 60));
+  check("wh-166's map: no gold dot and five red sibling dots", wl.kind === "region" && wl.roles === 0 && wl.dots === 5, JSON.stringify([wl.kind, wl.roles, wl.dots]));
+  check("wh-166 links Ljubljana_Marshes, Axle, Spoke, Kunga and Boleráz_culture", ["Ljubljana_Marshes", "Axle", "Spoke", "Kunga", "Boleráz_culture"].every((k) => wl.all.includes(k)), JSON.stringify(wl.all));
+  check("wh-166 has three Think-it-through answers", wl.elab === 3, String(wl.elab));
+  await open("wh-165");
+  const pe = await page.evaluate(() => document.querySelectorAll("#cpgBack .elab .elab-a").length);
+  check("wh-165 has three Think-it-through answers", pe === 3, String(pe));
+  /* 21. wh-167 (2026-12-12): ways to water a field, Herodotus on the Nile, every dot red, a number section, the new terms, not Water or the weapon */
+  await open("wh-167");
+  const ir = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-167") || {}, loc = c.locator || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      kind: (document.querySelector("#cpgBack .card-loc .map-card") || { getAttribute: () => "" }).getAttribute("data-map-kind"),
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
+      dated: !c.undatable && /Scorpion King/.test(c.answerDate || ""),
+    };
+  });
+  check("wh-167's table: ways to water a field, eight rows, every footnote one of its nine sources", ir.label === "Ways to water a field" && ir.rows === 8 && ir.fns.length >= 8 && ir.fns.every((x) => x >= 1 && x <= 9), JSON.stringify(ir).slice(0, 200));
+  check("wh-167 quotes Herodotus: the river rises of itself", /the river rises of itself/.test(ir.quote), ir.quote.slice(0, 60));
+  check("wh-167's map: no gold dot and five red sibling dots", ir.kind === "region" && ir.roles === 0 && ir.dots === 5, JSON.stringify([ir.kind, ir.roles, ir.dots]));
+  check("wh-167 has a number section and is no longer undatable", ir.dated, String(ir.dated));
+  check("wh-167 links Choga_Mami, Hydraulic_empire, Shivta and Scorpion_Macehead, not Water or Mace_(bludgeon)", ["Choga_Mami", "Hydraulic_empire", "Shivta", "Scorpion_Macehead"].every((k) => ir.all.includes(k)) && !["Water", "Mace_(bludgeon)"].some((k) => ir.all.includes(k)), JSON.stringify(ir.all));
+  /* 22. wh-171 (2026-12-12): the five parts of the land, Herodotus on Assyria's rain, red city dots on the shaded region, four number rows, the new terms, not the battle at Arbela */
+  await open("wh-171");
+  const me = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-171") || {}, loc = c.locator || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      fns: ex ? [...ex.querySelectorAll("sup.fn")].map((x) => +x.textContent.trim()) : [],
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      area: Array.isArray(loc.area) && loc.area.length > 10, roles: (loc.also || []).filter((a) => a.role).length,
+      dots: (loc.also || []).filter((a) => !a.label).length, labels: (loc.also || []).filter((a) => a.label).map((a) => a.name),
+      rowsDate: ((c.answerDate || "").match(/dt-k/g) || []).length,
+    };
+  });
+  check("wh-171's table: the five parts of the land, every footnote Livius (9)", me.label === "The five parts of the land" && me.rows === 5 && me.fns.length >= 5 && me.fns.every((x) => x === 9), JSON.stringify(me).slice(0, 200));
+  check("wh-171 quotes Herodotus: little rain in Assyria", /There is little rain in Assyria/.test(me.quote), me.quote.slice(0, 60));
+  check("wh-171's map keeps its shaded region and adds seven red city dots, the rivers as labels", me.area && me.roles === 0 && me.dots === 7 && me.labels.join() === "Euphrates,Tigris", JSON.stringify([me.area, me.roles, me.dots, me.labels]));
+  check("wh-171 has four number rows", me.rowsDate === 4, String(me.rowsDate));
+  check("wh-171 links Assur, Harran, Arameans and Middle_chronology, not Battle_of_Gaugamela, Water or Mediterranean", ["Assur", "Harran", "Arameans", "Middle_chronology"].every((k) => me.all.includes(k)) && !["Battle_of_Gaugamela", "Water", "Mediterranean"].some((k) => me.all.includes(k)), JSON.stringify(me.all));
+  /* 23. wh-182 (2026-12-13): the five Sumerian poems, the epic on mortality, red city dots, a family tree, the new terms, not the Orthodox elder */
+  await open("wh-182");
+  const gi = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-182") || {}, loc = c.locator || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
+      family: c.family || "", fam: !!document.querySelector("#cpgBack .card-family"),
+      sources: (c.sources || []).filter((s) => /penn\.museum/.test(s)).every((s) => /web\.archive\.org/.test(s)),
+    };
+  });
+  check("wh-182's table: the five Sumerian poems, five rows", gi.label === "The five Sumerian poems" && gi.rows === 5, JSON.stringify([gi.label, gi.rows]));
+  check("wh-182 quotes the epic: the life which thou seekest", /the life which thou seekest/.test(gi.quote), gi.quote.slice(0, 60));
+  check("wh-182's map: no gold dot and four red city dots", gi.roles === 0 && gi.dots === 4, JSON.stringify([gi.roles, gi.dots]));
+  check("wh-182 points into the uruk-kings family and shows its tree", gi.family === "uruk-kings:gilgamesh" && gi.fam, JSON.stringify([gi.family, gi.fam]));
+  check("wh-182 links Kish_(Sumer), Gilgamesh_and_Aga and Humbaba, not Starets", ["Kish_(Sumer)", "Gilgamesh_and_Aga", "Humbaba"].every((k) => gi.all.includes(k)) && !gi.all.includes("Starets"), JSON.stringify(gi.all));
+  check("wh-182's Penn Museum sources go through the Wayback Machine", gi.sources, String(gi.sources));
+  /* 24. wh-183 (2026-12-13): the twelve tablets, the flood birds, red dots where copies were found, 1872 in the number section */
+  await open("wh-183");
+  const ep = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-183") || {}, loc = c.locator || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
+      pinned: /1872/.test(c.answerDate || ""), five: /five Sumerian poems/.test(c.abstract || ""),
+    };
+  });
+  check("wh-183's table: the twelve tablets, twelve rows", ep.label === "The twelve tablets" && ep.rows === 12, JSON.stringify([ep.label, ep.rows]));
+  check("wh-183 quotes the flood birds: I put forth a dove", /I put forth a dove/.test(ep.quote), ep.quote.slice(0, 60));
+  check("wh-183's map: no gold dot and four red dots", ep.roles === 0 && ep.dots === 4, JSON.stringify([ep.roles, ep.dots]));
+  check("wh-183 dates the flood tale's discovery and counts five Sumerian poems, as wh-182 does", ep.pinned && ep.five, JSON.stringify([ep.pinned, ep.five]));
+  /* 25. wh-191 (2026-12-13): Babylon's great buildings, Daniel 4:30, the capital's gold square on the empire's borders of 575 BCE, the pinned dates, the new terms, not Inanna */
+  await open("wh-191");
+  const bb = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-191") || {}, loc = c.locator || {}, m = c.members || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      role: loc.role || "", year: m.year, ids: ((m.groups || [])[0] || {}).ids || [],
+      dates: ["1595", "689", "605", "539"].every((y) => (c.answerDate || "").includes(y)),
+    };
+  });
+  check("wh-191's table: Babylon's great buildings, six rows", bb.label === "Babylon's great buildings" && bb.rows === 6, JSON.stringify([bb.label, bb.rows]));
+  check("wh-191 quotes Daniel: Is not this great Babylon", /Is not this great Babylon/.test(bb.quote), bb.quote.slice(0, 60));
+  check("wh-191's map: Babylon the capital's square on the Neo-Babylonian Empire of 575 BCE", bb.role === "capital" && bb.year === -575 && bb.ids.join() === "pol:neo_babylonia", JSON.stringify([bb.role, bb.year, bb.ids]));
+  check("wh-191's number section carries the four pinned dates", bb.dates, String(bb.dates));
+  check("wh-191 links Ishtar_Gate, Processional_Way, Marduk, Esagila, Etemenanki, Amorites and Code_of_Hammurabi, not Inanna", ["Ishtar_Gate", "Processional_Way", "Marduk", "Esagila", "Etemenanki", "Amorites", "Code_of_Hammurabi"].every((k) => bb.all.includes(k)) && !bb.all.includes("Inanna"), JSON.stringify(bb.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

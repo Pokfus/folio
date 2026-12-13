@@ -232,5 +232,26 @@ window.FAMILIES = {
     "Plutarch, <i>Life of Antony</i> 87.3, Loeb Classical Library vol. 9 (1920), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Antony*.html. [Open access]",
     "Tacitus, <i>Annals</i> 12.25–26, Loeb Classical Library vol. 4 (1937), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/12A*.html. [Open access]"
   ]
+},
+"uruk-kings": {
+  "title": "The early kings of Uruk",
+  "people": {
+    "lugalbanda": {"n":"Lugalbanda","k":"Lugalbanda","note":"divine hero, king of Uruk"},
+    "ninsun": {"n":"Ninsun","k":"Ninsun","note":"goddess"},
+    "gilgamesh": {"n":"Gilgamesh","k":"Gilgamesh","parents":["lugalbanda","ninsun"],"full":true,"note":"king of Uruk"},
+    "ur-nungal": {"n":"Ur-Nungal","parents":["gilgamesh"],"note":"king of Uruk, also read Ur-lugal"},
+    "utul-kalamma": {"n":"Utul-kalamma","parents":["ur-nungal"],"note":"king of Uruk"}
+  },
+  "unions": [
+    {"a":"lugalbanda","b":"ninsun","kind":"married"}
+  ],
+  "notes": [
+    {"about":["gilgamesh","lugalbanda"],"text":"The Sumerian poems make Gilgamesh the son of Ninsun and Lugalbanda, but the Sumerian king list names his father as a lillu-demon, a high priest of Kullab. The king list names Ur-Nungal as his son and Utul-kalamma as Ur-Nungal's son, with no mother for either."}
+  ],
+  "sources": [
+    "Thorkild Jacobsen, <i>The Sumerian King List</i>, Assyriological Studies 11 (Chicago: University of Chicago Press, 1939), 90–91, https://isac-assets.s3.amazonaws.com/isac-publications/as11.pdf?VersionId=FEqKER.nJakCKcK5diDmCxAfld5HjVsA. [Open access]",
+    "Samuel Noah Kramer, <i>The Sumerians: Their History, Culture, and Character</i> (Chicago: University of Chicago Press, 1963), 191, https://isac-assets.s3.amazonaws.com/isac-publications/sumerians.pdf?VersionId=uz4oGrMGRZ5wEhNBEr6TNUvfaMl8wQFo. [Open access]",
+    "“Gilgamesh and Huwawa, Version A,” in J. A. Black et al., <i>The Electronic Text Corpus of Sumerian Literature</i>, c.1.8.1.5, lines 90–91 (Oxford, 1998–2006), https://etcsl.orinst.ox.ac.uk/section1/tr1815.htm. [Open access]"
+  ]
 }
 };

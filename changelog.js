@@ -35,14 +35,17 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1719", released: "2026-12-13T01:08Z" };
+window.FOLIO_VERSION = { v: "1.1719", released: "2026-12-13T01:11Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-13",
-    t: "More World History cards to think through",
+    t: "Reworked World History cards, more to think through, new terms",
     items: [
       "Five more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
+      "4 World History cards have reworked content, tables, quotations, maps with their cities and fuller number sections.",
+      "14 new glossary terms.",
+      "1 more World History card shows a family tree.",
     ],
   },
   {
@@ -64,14 +67,14 @@ window.CHANGELOG = [
       "31 more Ancient Greece, Ancient Rome, Ancient Egypt and World History cards show a family tree, shared with their relatives' cards.",
       "40 more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "A card's map window that shows a single place now opens zoomed in so the scale bar reads 100 km.",
-      "10 World History cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
+      "17 World History cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
       "A card can now cite up to 50 sources, up from 24.",
       "A card's map can now draw smoothly curved routes with arrows, sea crossings in blue, and small boxes giving the dates people reached each place.",
       "A shaded area on a card's map, such as the ice sheets of the last ice age, now fills correctly where it curves round the back of the globe.",
       "A card's table can now carry its own heading, and footnotes and glossary links in its cells.",
       "<b>Think it through</b> now shows on a card's own page and in Try ten cards, not only during a review.",
       "A quotation with short lines, such as verse, now sits in the middle of its box, its lines still flush left.",
-      "33 new glossary terms, and the <b>Skull</b> entry now covers the human skull too.",
+      "63 new glossary terms, and the <b>Skull</b> entry now covers the human skull too.",
       "On a card about the ancient world, <b>Egypt</b>, <b>Greece</b> and <b>Rome</b> now open the glossary's ancient entries rather than today's countries.",
       "A card's <b>Timeline</b> too crowded for a phone is now laid out wider and can be dragged sideways to see the rest.",
     ],
