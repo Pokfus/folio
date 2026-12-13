@@ -31,6 +31,8 @@
         dot with Capri, Baiae, Lugdunum, the North Sea shore and Jerusalem; a 960px picture; the Roman Senate, Republic and Britain linked.
      rm-430 (Claudius): his wives and freedmen as a table; Suetonius's "tool to others" (Claudius 29); Britain 43 in the number section;
         Lugdunum a plain red dot with Ostia, Massilia, Gesoriacum and the Fucine Lake; a 960px picture; Roman Britain and Portus linked.
+     rm-439 (Nero): fourteen years as a table; Suetonius's "What an artist" (Nero 49); the Great Fire in the number section; Antium a
+        plain red dot with Baiae, Neapolis, Olympia and Corinth; a 960px picture; Greek, coins, gold, silver and Naples link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -379,6 +381,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const cdm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-430's map marks Lugdunum, Rome, Massilia and Gesoriacum", ["Lugdunum", "Rome", "Massilia", "Gesoriacum"].every((x) => cdm.includes(x)), JSON.stringify(cdm));
+
+  await open("rm-439");
+  const Ne = await facts();
+  check("rm-439 has fourteen years, 54 to 68 CE", Ne.label === "Fourteen years, from start to end" && Ne.rows.length === 9 && Ne.rows[0][0] === "54 CE" && Ne.rows[8][0] === "68 CE" && Ne.cellFn >= 9, JSON.stringify(Ne.rows.map((r) => r[0])));
+  check("rm-439's table links the Golden House, Piso's conspiracy, Vindex and the Roman Senate; Greek, coins, gold, silver and Naples link nothing", ["Golden House=Domus_Aurea", "Piso's conspiracy=Pisonian_conspiracy", "Vindex=Gaius_Julius_Vindex", "Senate=Roman_Senate"].every((x) => Ne.cellLinks.includes(x)) && !Ne.links.concat(Ne.cellLinks).some((x) => /=(Ancient_Greece|Coinage|Gold|Silver|Senate|Chronology|Naples)$/.test(x)), JSON.stringify(Ne.cellLinks));
+  check("rm-439 quotes Suetonius on his last hours (Nero 49)", /What an artist is now about to perish/.test(Ne.quote), Ne.quote.slice(0, 80));
+  check("rm-439's picture is the 960px thumbnail", /\/960px-/.test(Ne.img), Ne.img);
+  check("rm-439's number section has the Great Fire and four rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Great Fire\s*19 July 64 CE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 4; }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const nem = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-439's map marks Rome, Olympia and Corinth", ["Rome", "Olympia", "Corinth"].every((x) => nem.includes(x)), JSON.stringify(nem));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();

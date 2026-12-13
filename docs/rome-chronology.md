@@ -607,7 +607,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Aqua Claudia: begun / dedicated / restored | 38 CE / 1 August 52 CE (Frontinus's day; the year from the moderns) / 71 CE | `rm-436` |
 | Messalina: born / married Claudius / killed | c. 25 CE / c. 39 CE / 48 CE | `rm-437` |
 | Agrippina the Younger: born / married Claudius / Augusta / killed | 6 November 15 CE / 49 CE / 50 CE / March 59 CE | `rm-438` |
-| Nero: born / reigned / Britannicus died / died | 15 December 37 CE / 13 October 54 – 9 June 68 CE / February 55 CE / 9 June 68 CE | `rm-439` |
+| Nero: born / reigned / Britannicus died / Great Fire / died | 15 December 37 CE / 13 October 54 – 9 June 68 CE / February 55 CE / 19 July 64 CE (Tacitus) / 9 June 68 CE | `rm-439` |
 | Burrus: prefect / hailed Nero / died | 51 – 62 CE / 13 October 54 CE (Tacitus's day) / 62 CE | `rm-440` |
 | Anicetus: Agrippina killed / exiled | March 59 CE / 62 CE | `rm-441` |
 | the Boudican revolt | 60 or 61 CE (Tacitus's year 61; Henderson argues 60) | `rm-442`, `rm-443` |
@@ -1382,7 +1382,7 @@ rm-435: 48; 1528
 rm-436: 38; 52; 71
 rm-437: 25; 39; 48
 rm-438: 15; 49; 59
-rm-439: 37; 54; 68; 55
+rm-439: 37; 54; 68; 64
 rm-440: 51; 62; 54; 62
 rm-441: 59; 62
 rm-442: 60; 61
