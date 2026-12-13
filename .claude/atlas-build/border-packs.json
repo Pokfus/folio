@@ -22,6 +22,11 @@
         "egypt_early_dynastic": { "label": "Early Dynastic Period of Egypt", "cliopatria": ["Early Dynastic Period of Egypt"], "years": [-2650], "cards": ["eg-092"], "why": "eg-092 (3rd Dynasty): the state the dynasty ruled, on the owner's request 2026-12-06" }
       }
     },
+    "egypt-new-kingdom": {
+      "states": {
+        "egypt_new_kingdom": { "label": "New Kingdom of Egypt", "cliopatria": ["New Kingdom of Egypt"], "years": [-1360], "cards": ["wh-201"], "why": "wh-201 (Ancient Egypt): the New Kingdom at the largest extent the dataset maps, on the owner's request 2026-12-13 wh-201 (Ancient Egypt): the New Kingdom at the largest extent the dataset maps, on the owner's request 2026-12-13" }
+      }
+    },
     "france-fifth": {
       "states": {
         "france_fifth": { "label": "French Fifth Republic", "cliopatria": ["French Fifth Republic"], "years": [1959], "cards": ["ww2-197"], "why": "ww2-197: France and its territories at the height of de Gaulle's presidency" }

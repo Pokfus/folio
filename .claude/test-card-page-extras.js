@@ -435,6 +435,28 @@ const srv = http.createServer((rq, rs) => {
   check("wh-191's map: Babylon the capital's square on the Neo-Babylonian Empire of 575 BCE", bb.role === "capital" && bb.year === -575 && bb.ids.join() === "pol:neo_babylonia", JSON.stringify([bb.role, bb.year, bb.ids]));
   check("wh-191's number section carries the four pinned dates", bb.dates, String(bb.dates));
   check("wh-191 links Ishtar_Gate, Processional_Way, Marduk, Esagila, Etemenanki, Amorites and Code_of_Hammurabi, not Inanna", ["Ishtar_Gate", "Processional_Way", "Marduk", "Esagila", "Etemenanki", "Amorites", "Code_of_Hammurabi"].every((k) => bb.all.includes(k)) && !bb.all.includes("Inanna"), JSON.stringify(bb.all));
+  /* 26. wh-201 (2026-12-13): the periods of Egyptian history, Thebes the capital's gold square on the New Kingdom's borders of 1360 BCE (a border pack), the 2025 radiocarbon footnote, archived Penn Museum links */
+  await open("wh-201");
+  const ae = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-201") || {}, loc = c.locator || {}, m = c.members || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      links: ex ? [...ex.querySelectorAll(".ttip")].map((s) => s.dataset.k) : [],
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      role: loc.role || "", name: loc.name || "", dots: (loc.also || []).filter((a) => !a.role && !a.label).length, area: !!loc.area,
+      year: m.year, ids: ((m.groups || [])[0] || {}).ids || [],
+      fn3: /data-fn="3"/.test(c.abstract || ""),
+      dates: ["3100", "2686", "2055", "1550"].every((y) => (c.answerDate || "").includes(y)),
+      sources: [3, 4].every((i) => /web\.archive\.org\/web\/\d+\/https:\/\/www\.penn\.museum\//.test((c.sources || [])[i] || "")),
+    };
+  });
+  check("wh-201's table: the periods of Egyptian history, nine rows", ae.label === "The periods of Egyptian history" && ae.rows === 9, JSON.stringify([ae.label, ae.rows]));
+  check("wh-201's table links Hyksos, Mentuhotep_II and Valley_of_the_Kings", ["Hyksos", "Mentuhotep_II", "Valley_of_the_Kings"].every((k) => ae.links.includes(k)), JSON.stringify(ae.links));
+  check("wh-201 keeps Herodotus: the river's gift", /the river's gift/.test(ae.quote), ae.quote.slice(0, 60));
+  check("wh-201's map: Thebes the capital's square, four red dots, on the New Kingdom of 1360 BCE", ae.role === "capital" && ae.name === "Thebes" && ae.dots === 4 && !ae.area && ae.year === -1360 && ae.ids.join() === "pol:egypt_new_kingdom", JSON.stringify([ae.role, ae.name, ae.dots, ae.area, ae.year, ae.ids]));
+  check("wh-201 cites the 2025 radiocarbon study and keeps its number section", ae.fn3 && ae.dates, JSON.stringify([ae.fn3, ae.dates]));
+  check("wh-201's Penn Museum sources go through the Wayback Machine", ae.sources, String(ae.sources));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

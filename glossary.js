@@ -24960,7 +24960,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_Ipsus": ["battle of Ipsus","Ipsus"],
 "Colossus_of_Rhodes": ["Colossus"],
 "Demetrius_I_Poliorcetes": ["Demetrius Poliorcetes","Demetrius the Besieger","Demetrius I"],
-"Ptolemaic_Egypt": ["Ptolemaic kingdom","Ptolemaic dynasty","Ptolemies"],
+"Ptolemaic_Egypt": ["Ptolemaic kingdom","Ptolemaic dynasty","Ptolemies","Ptolemaic Period"],
 "Ptolemy_I_Soter": ["Ptolemy Soter","Ptolemy son of Lagus","Ptolemy I"],
 "Seleucid_Empire": ["Seleucid kingdom","Seleucids","Seleucid"],
 "Seleucus_I_Nicator": ["Seleucus Nicator","Seleucus I"],
