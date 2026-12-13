@@ -251,8 +251,10 @@ const srv = http.createServer((rq, rs) => {
   check("rm-350's picture is the 960px thumbnail", /\/960px-/.test(Gw.img), Gw.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
-  const gw = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return { war: !!(m && m.classList.contains("map-war")), names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
-  check("rm-350's war window names its five sites", gw.war && ["Alesia", "Bibracte", "Avaricum", "Gergovia", "Uxellodunum"].every((x) => gw.names.includes(x)), JSON.stringify(gw));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.packNames && m._folioMap.packNames().length >= 2; }, null, { timeout: 60000 }).catch(() => {});
+  const gw = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return { members: !!(m && m.classList.contains("map-members")), names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [], posters: m && m._folioMap && m._folioMap.packNames ? m._folioMap.packNames().map((x) => x.n) : [] }; });
+  check("rm-350's window shows the Republic and Gaul on the dataset's borders, named Roman Republic and Gaul", gw.members && gw.posters.includes("Roman Republic") && gw.posters.includes("Gaul"), JSON.stringify(gw));
+  check("…and names its five sites", ["Alesia", "Bibracte", "Avaricum", "Gergovia", "Uxellodunum"].every((x) => gw.names.includes(x)), JSON.stringify(gw.names));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();

@@ -629,9 +629,11 @@
         for (const pc of pieces.slice(0, 3)) {
           const path = new Path2D(); pc.pts.forEach((p, k) => (k ? path.lineTo(p[0], p[1]) : path.moveTo(p[0], p[1]))); path.closePath();
           let y0 = Infinity, y1 = -Infinity, x0 = Infinity, x1 = -Infinity; for (const p of pc.pts) { y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); }
-          const tries = [0.5, 0.4, 0.6, 0.3, 0.7].map((f) => y0 + (y1 - y0) * f);
+          // more rows and three points along each (2026-12-13, rm-350: Gaul's middle row was taken by its five site names)
+          const tries = [0.5, 0.4, 0.6, 0.3, 0.7, 0.2, 0.8].map((f) => y0 + (y1 - y0) * f);
           let at = null;
-          for (const y of tries) {
+          for (const strict of [true, false]) for (const y of tries) {   // first a place where the whole name is on the ground, then (narrow Italy) where its middle is
+            if (at) break;
             let best = null, run = null;
             for (let x = Math.max(x0, 0); x <= Math.min(x1, W); x += 2) {
               const inside = ctx.isPointInPath(path, x * api.dpr, y * api.dpr);   // the point in device px; the path under the window's dpr transform
@@ -639,9 +641,13 @@
             }
             if (run && (!best || run[1] - run[0] > best[1] - best[0])) best = run;
             if (!best) continue;
-            const x = (best[0] + best[1]) / 2, b = [x - bw, y - bh, x + bw, y + bh];
-            if (b[0] < 3 || b[2] > W - 3 || b[1] < 3 || b[3] > H - 3 || taken.some((o) => hit(b, o))) continue;
-            at = [x, y]; taken.push(b); break;
+            for (const fx of [0.5, 0.3, 0.7]) {
+              const x = best[0] + (best[1] - best[0]) * fx, b = [x - bw, y - bh, x + bw, y + bh];
+              if (b[0] < 3 || b[2] > W - 3 || b[1] < 3 || b[3] > H - 3 || taken.some((o) => hit(b, o))) continue;
+              if (strict && (!ctx.isPointInPath(path, (x - bw) * api.dpr, y * api.dpr) || !ctx.isPointInPath(path, (x + bw) * api.dpr, y * api.dpr))) continue;   // the whole name on the group's ground
+              at = [x, y]; break;
+            }
+            if (at) { taken.push([at[0] - bw, at[1] - bh, at[0] + bw, at[1] + bh]); break; }
           }
           if (at) { paintPoster(ctx, shown, at[0], at[1]); packNames.push({ id, n: text, x: at[0], y: at[1], poster: true }); break; }
         }
