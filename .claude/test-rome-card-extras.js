@@ -21,6 +21,8 @@
         number section; no map, on request; Largo Argentina and the Greek words link nothing.
      rm-371 (Augustus): Suetonius's five civil wars as a table; Res Gestae 34; Actium in the number section; Nola a plain red dot with the
         wars' sites and Velitrae over the Roman Empire of 6 BCE; a 960px picture; the battle, the Roman Senate and the Republic linked.
+     rm-383 (Mark Antony): his career, Gaul to Alexandria, as a table; triumvir and Actium in the number section; Alexandria a plain red
+        dot with Rome, Mutina, Pharsalus, Philippi, Actium and Tarsus; a 960px picture; the Roman Senate and both battles linked.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -309,6 +311,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const aum = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-371's map adds the five civil wars' sites and Velitrae as red dots to Nola and Rome, over the Roman Empire of 6 BCE", ["Mutina", "Perusia", "Philippi", "Naulochus", "Actium", "Nola", "Rome"].every((x) => aum.includes(x)), JSON.stringify(aum));
+
+  await open("rm-383");
+  const An = await facts();
+  check("rm-383 has Antony's career, Gaul to his death at Alexandria", An.label === "Antony's career, step by step" && An.rows.length === 13 && An.rows[0][0] === "54 BCE" && An.rows[12][0] === "30 BCE" && An.cellFn >= 13, JSON.stringify(An.rows.map((r) => r[0])));
+  check("rm-383's senate, Philippi and Actium open the Roman Senate and the battles; chronologies, horse, propaganda and Media link nothing", ["senate=Roman_Senate", "Philippi=Battle_of_Philippi", "Actium=Battle_of_Actium"].every((x) => An.links.includes(x)) && !An.links.some((x) => /=(Senate|Chronology|Horse|Propaganda|Medes|Spoke|Armenia)$/.test(x)) && ["Octavia=Octavia_the_Younger", "senate=Roman_Senate"].every((x) => An.cellLinks.includes(x)), JSON.stringify(An.links));
+  check("rm-383's picture is the 960px thumbnail", /\/960px-/.test(An.img), An.img);
+  check("rm-383's number section is birth, triumvir, Actium and death, four rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Triumvir\s*43 BCE/.test(t.textContent) && /Actium\s*2 September 31 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 4; }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const anm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-383's map marks his career's places as red dots, Alexandria plain, Rome the capital", ["Alexandria", "Rome", "Mutina", "Pharsalus", "Philippi", "Actium", "Tarsus"].every((x) => anm.includes(x)), JSON.stringify(anm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
