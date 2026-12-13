@@ -397,7 +397,7 @@
             </fieldset>
             <fieldset class="atlas2-group atlas2-marks"><legend>Marks</legend>
               <dl class="atlas2-marks-key" aria-label="What the marks mean"></dl>
-              <p class="atlas2-peoples-hint">Filled in the colour of your own names: a place of your own cards. Rivers, lakes, seas, regions, countries, states, peoples and cultures are names only.</p>
+              <p class="atlas2-peoples-hint">Red: a place of your own cards; on the Personal view, grey: a place you have still to discover. Rivers, lakes, seas, regions, countries, states, peoples and cultures are names only.</p>
               <p class="atlas2-peoples-hint atlas2-layer-map">Which switch hides which mark: <b>Cities</b> hides the city and town discs, the capital squares and the rings of several places; <b>Places</b> hides sites, battles and buildings; <b>Physical</b> hides peaks (mountains, hills and capes). A ring keeps only the places whose switch is on, and goes when none is. A hidden mark is not drawn, not tappable and its name is gone. Countries, Provinces and Peoples are names and borders, not marks.</p>
             </fieldset>
             <fieldset class="atlas2-group atlas2-peoples"><legend>Peoples</legend>
