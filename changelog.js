@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1733", released: "2026-12-13T03:58Z" };
+window.FOLIO_VERSION = { v: "1.1734", released: "2026-12-13T04:56Z" };
 
 window.CHANGELOG = [
   {
@@ -45,8 +45,11 @@ window.CHANGELOG = [
       "13 more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "4 World History cards have reworked content, tables, quotations, maps with their cities and fuller number sections.",
       "6 Ancient Rome cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
-      "14 new glossary terms.",
-      "1 more World History card shows a family tree.",
+      "84 new glossary terms.",
+      "2 more cards show a family tree, one of them in Ancient Egypt.",
+      "32 cards across 14 collections have new glossary links, pictures, corrected number sections or questions that cover the whole topic.",
+      "3 more card maps show a state's historical borders, 2 mountain maps mark the peak with a triangle, and 2 Rome maps place their labels better.",
+      "A card's <b>Family</b> section now sits just above its Sources.",
       "Every card's map now switches between <b>Card</b> (only that card's places) and <b>Collection</b> (the collection's studied places too).",
       "The Atlas has two views, <b>Standard</b> and <b>Personal</b>; the Legend's <b>Undiscovered places</b> adds places still to discover in faint grey.",
       "A card's <b>Timeline</b> now sits right under the answer, shows three events either side on every screen, opens on this card and drags sideways by finger or mouse.",

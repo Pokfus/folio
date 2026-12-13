@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"83a4ab2bb779e476","counts":{"terms":1774,"points":1538,"countries":236,"windows":2683,"faces":457,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"100e5c76ece8dddb","counts":{"terms":1775,"points":1539,"countries":236,"windows":2683,"faces":457,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1004,6 +1004,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"83a4ab2bb779e476","counts":
 "Mostagedda":"pl:q3866147",
 "Mount_Danxia":"pl:q1165197",
 "Mount_Elbert":"pl:q657225",
+"Mount_Elbrus":"pl:q43105",
 "Mount_Emei":"pl:q134927",
 "Mount_Everest":"pl:q513",
 "Mount_Gongga":"pl:q1537157",
@@ -3296,7 +3297,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"83a4ab2bb779e476","counts":
 "Mount_Ararat":[44.298,39.702,"coord",0,0,0],
 "Mount_Danxia":[113.746,25.032,"range",0,0,0],
 "Mount_Elbert":[-106.445,39.118,"mountain",0,0,0],
-"Mount_Elbrus":[42.439,43.355,"coord",0,0,0],
+"Mount_Elbrus":[42.438,43.353,"mountain",0,0,0],
 "Mount_Emei":[103.333,29.52,"mountain",0,0,0],
 "Mount_Everest":[86.925,27.988,"mountain",0,0,0],
 "Mount_Fuji":[138.728,35.361,"coord",0,0,0],
