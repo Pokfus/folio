@@ -17,6 +17,8 @@
         in Egypt, opening in 44 BCE with a timeline from 509 to 27 BCE; "senate" and "constitution" open the Roman entries; a linked credit.
      rm-360 (Caesar's civil war): the war campaign by campaign as a table (hand-made glossary links now allowed in cells); an overview;
         the battle sites as red dots over the Republic's borders of 44 BCE (the marches drawn at first were removed on request); Plutarch on Munda; the elephant denarius; Spain, Africa, the senate and Juba's namesakes switched off.
+     rm-369 (Ides of March): who did what on the Ides as a table; Suetonius on the death (Julius 82); the amnesty, the funeral and Philippi in the
+        number section; no map, on request; Largo Argentina and the Greek words link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -286,6 +288,14 @@ const srv = http.createServer((rq, rs) => {
   const cwm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card");
     return { routes: !!h, members: !!document.querySelector("#cpgBack .map-members"), names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
   check("rm-360's map shows the battle sites as dots over the Republic's borders of 44 BCE, with no marches drawn (2026-12-13, on request: the arrows removed)", !cwm.routes && cwm.members && ["Massilia", "Ilerda", "Pharsalus", "Alexandria", "Zela", "Thapsus", "Munda"].every((x) => cwm.names.includes(x)), JSON.stringify(cwm));
+  await open("rm-369");
+  const Im = await facts();
+  check("rm-369 has who did what on the Ides, from Cassius to the physician Antistius", Im.label === "Who did what on the Ides" && Im.rows.length === 8 && Im.rows[0][0] === "Gaius Cassius" && Im.rows[7][0] === "Antistius" && Im.cellFn >= 8, JSON.stringify(Im.rows.map((r) => r[0])));
+  check("rm-369's Marcus Brutus, senate and theatre open Brutus, the Roman Senate and Pompey's theatre; Largo Argentina and the Greek words link nothing", ["Marcus Brutus=Marcus_Junius_Brutus", "senate=Roman_Senate", "theatre=Theatre_of_Pompey"].every((x) => Im.links.includes(x)) && !Im.links.some((x) => /=(Argentina|Ancient_Greece|Senate)$/.test(x)) && Im.cellLinks.includes("Marcus Brutus=Marcus_Junius_Brutus"), JSON.stringify(Im.links));
+  check("rm-369 quotes Suetonius on the death itself (Julius 82)", /Thou, my son!/.test(Im.quote) && /three and twenty wounds/.test(Im.quote), Im.quote.slice(0, 80));
+  check("rm-369's picture is the 960px thumbnail", /\/960px-/.test(Im.img), Im.img);
+  check("rm-369's number section gives the killing, the amnesty, the funeral and Philippi, and the card has no map (2026-12-13, on request)", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Caesar killed\s*15 March 44 BCE/.test(t) && /Amnesty\s*17 March 44 BCE/.test(t) && /Funeral\s*20 March 44 BCE/.test(t) && /Philippi\s*October 42 BCE/.test(t) && !document.querySelector("#cpgBack .card-loc"); }));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
