@@ -49041,6 +49041,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       for (let j = 0; j < breaks.length; j++) breaks[j] = sx(breaks[j]);
       W = VW; kf = k * f;
     }
+    /* THE CARD'S OWN NAME IS ALWAYS CENTRED (2026-12-13, on request: "ensure that when a card opens, the timeline is always
+       centered on the main answer term"): where the card's own name lies nearer an end than half the box, the rail gains
+       blank room at that end, so the scroll can put the middle of the name in the middle of the box on every card. */
+    const me = items.find((i) => i.self);
+    let centre = null;
+    if (sc && me) {
+      const c = me.x0 + me.nw / 2, padL = Math.max(0, Math.ceil(VW / 2 - c)), padR = Math.max(0, Math.ceil(c + VW / 2 - W));
+      if (padL) {
+        items.forEach((i) => { i.x0 += padL; i.x1 += padL; });
+        for (let j = 0; j < X.length; j++) X[j] += padL;
+        for (let j = 0; j < breaks.length; j++) breaks[j] += padL;
+      }
+      W += padL + padR; centre = c + padL;
+    }
     const n = lanes.length, H = n * laneH + axisH;
     if (sc && W > VW) { ol.style.width = W + "px"; sc.classList.add("can-scroll"); }
     ol.style.height = H + "px";
@@ -49065,7 +49079,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
     breaks.forEach((x) => axis.appendChild(tlDeco("tl-break", "left:" + x.toFixed(1) + "px")));
     ol.appendChild(axis);
-    if (sc) { const me = items.find((i) => i.self); sc.scrollLeft = W > VW && me ? Math.max(0, Math.min(W - VW, (me.x0 + Math.min(me.x1, me.x0 + me.nw)) / 2 - VW / 2)) : 0; }
+    if (sc) {
+      const target = centre == null || W <= VW ? 0 : Math.max(0, Math.min(W - VW, Math.round(centre - VW / 2)));
+      sc.scrollLeft = target; sc._tlTarget = target;
+      // …and once more after the frame, in case the box was laid before it was in view (a study reveal, a card window)
+      requestAnimationFrame(() => { if (sc._tlTarget === target && !sc.classList.contains("dragging") && Math.abs(sc.scrollLeft - target) > 1) sc.scrollLeft = target; });
+    }
   }
   /* a mouse drags a wide rail sideways (a finger scrolls it natively); a drag past 4 px swallows the click that ends it */
   function tlDrag(sc) {
@@ -49099,6 +49118,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       el.querySelectorAll("[data-tlterm]").forEach((b) => { if (b._tlWired) return; b._tlWired = true;
         b.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); openGlossWin(b.dataset.tlterm, b); }); });
       tlLayout(el);
+      // the names are measured: lay it again once the web fonts are in, so the card's own name stays centred
+      try { if (document.fonts && document.fonts.status !== "loaded" && document.fonts.ready) document.fonts.ready.then(() => { if (el.isConnected) tlLayout(el); }); } catch (e) {}
     });
   }
   /* THE EXAMPLE SECTION (2026-11-20, on request). An optional HEAVY field (CARD_EXTRA_FIELDS) for a card whose

@@ -5745,7 +5745,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   name with no free lane pushes everything after it right; time maps to x piecewise-linearly through the marks, so bars and
   ticks (`tlTicks`, a step per segment) agree with the names; a bar that would run under the next name in its lane stops
   short with the `.clip` arrow. The rail scrolls sideways (`tlDrag`), opened on the card's own mark; a collection too small
-  to fill the box is spread across it. Re-run after touching: `test-card-timeline.js`. THE EDITOR'S SWITCH: the meta row's `timelines` select (`#adminTlMode`: not on timelines /
+  to fill the box is spread across it. **The card's own NAME opens centred in the box on every card (2026-12-13, on request)**: where it lies nearer an end than half the box, the rail gains blank room at that end; re-laid once `document.fonts.ready` (the names are measured). Re-run after touching: `test-card-timeline.js`. THE EDITOR'S SWITCH: the meta row's `timelines` select (`#adminTlMode`: not on timelines /
   an event / a period, with the date boxes that follow it) writes the delta `ADMIN_EDITS.cardTimeline[id]` —
   "none" takes a shipped card off every timeline, an object sets its dates, no key means as shipped — which
   `cardTimelineField` resolves ahead of the shipped field and `serializeCardData` bakes into `timeline` on the

@@ -53,6 +53,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
         order: { hasLoc: !!loc, prev: (tl.previousElementSibling || {}).className || "", aboveLoc: !loc || after(loc, tl), aboveLeads: !lt || after(lt, tl), aboveKin: !kin || after(kin, tl) },
         terms: [...ol.querySelectorAll("[data-tlterm]")].map((b) => b.dataset.tlterm),
         ticks: [...ol.querySelectorAll(".tl-tick-l, .tl-ytick")].map((t) => t.textContent), height: ol.getBoundingClientRect().height,
+        offCentre: (() => { const sc = tl.querySelector(".tl-scroll").getBoundingClientRect(), l = ol.querySelector(".tl-it.self .tl-lab").getBoundingClientRect(); return Math.round((l.left + l.width / 2) - (sc.left + sc.width / 2)); })(),
         scrolls: (() => { const sc = tl.querySelector(".tl-scroll"); return sc.classList.contains("can-scroll") && sc.scrollWidth > sc.clientWidth + 1; })(),
         selfInView: (() => { const sc = tl.querySelector(".tl-scroll").getBoundingClientRect(), m = ol.querySelector(".tl-it.self .tl-mark").getBoundingClientRect(); return m.left >= sc.left - 1 && m.left <= sc.right + 1; })(),
         pool: (() => { const ids = new Set(); (window.CARD_DATA || []).forEach((c) => { if (c.timeline && c.id.split("-")[0] === document.querySelector(".tl").dataset.tl.split("-")[0] && !c.timeline.alone) ids.add(c.id); }); return ids.size; })() };
@@ -83,6 +84,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...no two names overlap", v.overlaps === 0, String(v.overlaps));
     check("...the axis has year ticks", v.ticks.some((t) => /^\d{4}$/.test(t)), v.ticks.slice(0, 12).join(", "));
     check("...the rail is wider than the box and scrolls sideways, opened on the card's own mark", v.scrolls && v.selfInView);
+    check("...and opened with the card's own name in the middle of the box (2026-12-13)", Math.abs(v.offCentre) <= 2, v.offCentre + " px");
     check("...the section sits directly below the answer box, above the Atlas box, the causal strip and the Nearby rail", v.order.prev.split(" ")[0] === "answer" && v.order.aboveLoc && v.order.aboveLeads && v.order.aboveKin, JSON.stringify(v.order));
     check("...neighbours' names are their glossary terms", v.terms.length > 100 && v.terms.some((k) => /^Paris_Peace_Conference/.test(k)), String(v.terms.length));
     const gw = await page.evaluate(async () => {
@@ -135,6 +137,10 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   console.log("\n2) eligibility is the field, not the date");
   check("the Polish Corridor (a place) has no section", (await open(page, "ww2-007")) === null);
   check("Article 231 (a text) has no section", (await open(page, "ww2-005")) === null);
+  for (const id of ["ww2-084", "ww2-998", "astro-081"]) {   // the first and the last of a collection, and a collection of two: blank room lets each be centred
+    const e = await open(page, id);
+    check(id + "'s own name opens in the middle of the box", !!e && Math.abs(e.offCentre) <= 2, e ? e.offCentre + " px" : "no timeline");
+  }
   const w = await open(page, "ww2-001");
   check("the Second World War is a period: a bar",
     !!w && w.items.find((i) => i.self).period && w.items.find((i) => i.self).mark.w > 20, w && JSON.stringify(w.items.find((i) => i.self).mark));
@@ -149,6 +155,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...each name is two lines tall: the date sits under it", tv.items.every((i) => i.box.h >= 26 && i.box.h < 44), tv.items.map((i) => Math.round(i.box.h)).join(" "));
     check("...no two names overlap", tv.overlaps === 0, String(tv.overlaps));
     check("...it scrolls sideways, opened on the card's own mark", tv.scrolls && tv.selfInView);
+    check("...with the card's own name in the middle", Math.abs(tv.offCentre) <= 2, tv.offCentre + " px");
   }
 
   console.log("\n4) on a phone, the rail too (2026-12-05, on request: horizontal, like on other devices)");
@@ -164,6 +171,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...each name is two lines tall: the date sits under it", p.items.every((i) => i.box.h >= 26 && i.box.h < 44), p.items.map((i) => Math.round(i.box.h)).join(" "));
     check("...no two names overlap", p.overlaps === 0, String(p.overlaps));
     check("...it scrolls sideways, opened on the card's own mark", p.scrolls && p.selfInView);
+    check("...with the card's own name in the middle", Math.abs(p.offCentre) <= 2, p.offCentre + " px");
   }
 
   console.log("\n6) the whole timeline, and the way back to the card (2026-11-19)");
