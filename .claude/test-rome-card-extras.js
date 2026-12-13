@@ -19,6 +19,8 @@
         the battle sites as red dots over the Republic's borders of 44 BCE (the marches drawn at first were removed on request); Plutarch on Munda; the elephant denarius; Spain, Africa, the senate and Juba's namesakes switched off.
      rm-369 (Ides of March): who did what on the Ides as a table; Suetonius on the death (Julius 82); the amnesty, the funeral and Philippi in the
         number section; no map, on request; Largo Argentina and the Greek words link nothing.
+     rm-371 (Augustus): Suetonius's five civil wars as a table; Res Gestae 34; Actium in the number section; Nola a plain red dot with the
+        wars' sites and Velitrae over the Roman Empire of 6 BCE; a 960px picture; the battle, the Roman Senate and the Republic linked.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -295,6 +297,18 @@ const srv = http.createServer((rq, rs) => {
   check("rm-369 quotes Suetonius on the death itself (Julius 82)", /Thou, my son!/.test(Im.quote) && /three and twenty wounds/.test(Im.quote), Im.quote.slice(0, 80));
   check("rm-369's picture is the 960px thumbnail", /\/960px-/.test(Im.img), Im.img);
   check("rm-369's number section gives the killing, the amnesty, the funeral and Philippi, and the card has no map (2026-12-13, on request)", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Caesar killed\s*15 March 44 BCE/.test(t) && /Amnesty\s*17 March 44 BCE/.test(t) && /Funeral\s*20 March 44 BCE/.test(t) && /Philippi\s*October 42 BCE/.test(t) && !document.querySelector("#cpgBack .card-loc"); }));
+
+  await open("rm-371");
+  const Au = await facts();
+  check("rm-371 has Suetonius's five civil wars, Mutina to Actium", Au.label === "Five civil wars, by Suetonius's count" && Au.rows.map((r) => r[0]).join() === "Mutina,Philippi,Perusia,Sicily,Actium" && Au.cellFn >= 5, JSON.stringify(Au.rows.map((r) => r[0])));
+  check("rm-371's Actium, senate and republic open the battle, the Roman Senate and the Roman Republic; the table's wars open their battles", ["Actium=Battle_of_Actium", "senate=Roman_Senate", "republic=Roman_Republic"].every((x) => Au.links.includes(x)) && !Au.links.some((x) => /=(Actium|Senate|Republic|Chronology)$/.test(x)) && ["Philippi=Battle_of_Philippi", "Perusia=Perusine_War", "Naulochus=Battle_of_Naulochus"].every((x) => Au.cellLinks.includes(x)), JSON.stringify(Au.links));
+  check("rm-371 quotes Augustus's own Res Gestae 34 from the Library", /transferred the republic from my own control/.test(Au.quote), Au.quote.slice(0, 80));
+  check("rm-371's picture is the 960px thumbnail", /\/960px-/.test(Au.img), Au.img);
+  check("rm-371's number section adds Actium and keeps four rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Actium\s*2 September 31 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 4; }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const aum = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-371's map adds the five civil wars' sites and Velitrae as red dots to Nola and Rome, over the Roman Empire of 6 BCE", ["Mutina", "Perusia", "Philippi", "Naulochus", "Actium", "Nola", "Rome"].every((x) => aum.includes(x)), JSON.stringify(aum));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
