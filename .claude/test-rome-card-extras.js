@@ -243,6 +243,17 @@ const srv = http.createServer((rq, rs) => {
   check("rm-343's two shades are named Roman Republic and Gaul, not the packs' own names", jp && jp.includes("Roman Republic") && jp.includes("Gaul") && !jp.some((x) => /before Caesar/.test(x)), JSON.stringify(jp));
   check("rm-343's map names Rome, the Rubicon and the five battles", ["Rome", "Rubicon", "Alesia", "Pharsalus", "Zela", "Thapsus", "Munda"].every((x) => jn.includes(x)), JSON.stringify(jn));
 
+  await open("rm-350");
+  const Gw = await facts();
+  check("rm-350 has the war year by year, 58 to 51 BCE", Gw.label === "The war year by year" && Gw.rows.length === 8 && /^58 BCE/.test(Gw.rows[0][0]) && /^51 BCE/.test(Gw.rows[7][0]), JSON.stringify(Gw.rows.map((r) => r[0])));
+  check("rm-350's German and Britain open nothing modern, and Greek letters opens the alphabet", !Gw.links.some((x) => /=(Germany|Great_Britain)$/.test(x)) && Gw.links.includes("Greek letters=Greek_alphabet"), JSON.stringify(Gw.links));
+  check("rm-350 writes 15 cohorts in numerals", await page.evaluate(() => /15 cohorts/.test(document.querySelector("#cpgBack").textContent)));
+  check("rm-350's picture is the 960px thumbnail", /\/960px-/.test(Gw.img), Gw.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const gw = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return { war: !!(m && m.classList.contains("map-war")), names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
+  check("rm-350's war window names its five sites", gw.war && ["Alesia", "Bibracte", "Avaricum", "Gergovia", "Uxellodunum"].every((x) => gw.names.includes(x)), JSON.stringify(gw));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

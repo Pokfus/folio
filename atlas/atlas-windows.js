@@ -945,11 +945,12 @@
       const nm0 = gameCapFirst(dot ? dot.n : isMembers && host.getAttribute("data-map-name") ? host.getAttribute("data-map-name") : targets.length ? targets[0].n : "");   // a seatless members window: its group's name (app.js cardLocatorWindowHTML)
       // ---- the marks ----
       let sibAt = [], anchorAt = null, faceAt = [], alsoAt = [], areaAt = [];
-      if (sibOf && !isWar) {
+      /* a war window draws the card's OWN further places (`locator.also`, 2026-12-13, on request, rm-350: the battle sites of the Gallic Wars) but still no studied sibling and no home square */
+      if (sibOf) {
         const groups = new Map();
         const meLoc = cardLocator(CARD_BY_ID[sibOf]), hideSet = new Set((meLoc && meLoc.hide) || []);   // places this card's window leaves off (`locator.hide`)
         const myKeys = new Set(key ? key.split("|") : []);
-        for (let d of sib.dots) {
+        for (let d of isWar ? [] : sib.dots) {
           if (hideSet.size && (hideSet.has(String(d.n || "").trim().toLowerCase()) || hideSet.has(String(d.within || "").trim().toLowerCase()))) continue;
           if (!S.cards || !S.cards[d.id]) continue;
           if (d.map) {   // a geography map card (app.js locatorSiblings): resolved off the card-faces table
@@ -983,7 +984,7 @@
         for (const aa of alsoAt) addMark(aa[3] === "capital" ? "square" : "dot", aa[0], aa[1], 6, 6);
         // the collection's home square where one of the card's own `also` places stands (gr-328's Athens, the Greece collection's home): the card's own mark and name, drawn once
         const alsoIsHome = anchor && ((meLoc && meLoc.also) || []).some((a) => a && !a.label && Array.isArray(a.at) && (String(a.name || "").trim().toLowerCase() === anchor.n.toLowerCase() || (Math.abs(a.at[0] - anchor.c[0]) < 0.03 && Math.abs(a.at[1] - anchor.c[1]) < 0.03)));
-        if (anchor && !alsoIsHome) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
+        if (anchor && !alsoIsHome && !isWar) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
         for (const sa of sibAt) addMark(sa[3] === "battle" ? "swords" : sa[3] === "peak" ? "peak" : sa[3] === "capital" ? "square" : "dot", sa[0], sa[1], sa[3] === "battle" ? 8 : sa[3] === "peak" ? 5.6 : 4.6, sa[3] === "battle" ? 8 : sa[3] === "peak" ? 5.6 : 4.6);
         if (anchorAt) addMark("home", anchorAt[0], anchorAt[1], 5.6, 5.6);
       }
@@ -1050,8 +1051,8 @@
         }
         if (locArrows) paintRouteArrows(ctx, api);
       }
-      if (sibOf && !isWar) {
-        for (const sa of sibAt) {
+      if (sibOf) {   // on a war window only the card's own role'd places (`also` with a role, gold): a red dot there would read as the defeated side's mark
+        for (const sa of isWar ? [] : sibAt) {
           if (sa[3] === "battle") paintSwords(ctx, sa[0], sa[1], 6.5);
           else if (sa[3] === "peak") { ctx.beginPath(); ctx.moveTo(sa[0], sa[1] - 5); ctx.lineTo(sa[0] + 5, sa[1] + 3.6); ctx.lineTo(sa[0] - 5, sa[1] + 3.6); ctx.closePath(); ctx.lineJoin = "round"; ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }   // a studied mountain: the Atlas's peak triangle, in the siblings' red
           else if (sa[3] === "capital") { const q = 3.6; ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fillRect(sa[0] - q, sa[1] - q, q * 2, q * 2); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.strokeRect(sa[0] - q, sa[1] - q, q * 2, q * 2); }   // a capital among the siblings: the square (capitalName)
@@ -1366,6 +1367,8 @@
         if (isWar) {
           const cr = cv.getBoundingClientRect(), short = Math.max(1, Math.min(cr.width, cr.height)), f = hub.warView(sibCard, short, 0.45);   // 0.45: half of a face's bounding cap counts, so a polity with far islands does not frame the planet
           if (f) { const base0 = 0.46 * short; home = { lon: f.lon, lat: f.lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || 6371.0088 / (f.kmpp * base0))) }; }
+          // a war card's locator `frame` (2026-12-13, on request, rm-350: the battle sites of the Gallic Wars) wins over the sides' own fit, as on any locator; a war zoom still wins over both
+          if (memFrame && memFrame.length === 4 && memFrame.every(isFinite) && memFrame[2] - memFrame[0] < 180 && !zoomAttr) { const g = fitView(boxPts(memFrame)); if (g) home = { lon: g.lon, lat: g.lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, g.zoom)) }; }
         }
         win = window.AtlasEmbed.view(cv, {
           zmin: CMAP_ZMIN, zmax: CMAP_ZMAX,
