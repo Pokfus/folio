@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-/* test-atlas-scope.js — the card windows' scope switch, top-left (2026-11-18, on request: "a switch to depict either all the locations within the
-   collection (current system) or all unlocked locations in all history/science/philosophy collections"). Guards `mountScope` / `sibFor` in
-   atlas/atlas-windows.js and `locatorSiblingsAll` in app.js. Also checks a person's birth and death places (`locator.also` with a role) are drawn
+/* test-atlas-scope.js — the card windows' scope switch, top-left (2026-11-18; Card / Collection since 2026-12-13, on request: "Card should only show the
+   location or locations of that specific card. Collection should also show the other locations within the collection … the all option is removed").
+   Guards `mountScope` / `sibFor` in atlas/atlas-windows.js. Also checks a person's birth and death places (`locator.also` with a role) are drawn
    and named on wh-380. Since 2026-11-19 also: a studied sea (the Aegean, gr-001) is a name and never a dot, a studied mountain (Olympus, gr-905) is the peak triangle
    on every other Greek card's window, "Discovered!" stands after the section's heading (not over the switch), and at night the chosen half of the switch wears the
    relief button's pressed colours. Uses playwright (NODE_PATH, as CI). */
@@ -41,16 +41,30 @@ const srv = http.createServer((rq, rs) => {
   for (let i = 0; i < 3; i++) { await page.click('.card-loc [data-mc="out"]'); await page.waitForTimeout(400); }   // out to the whole of Italy and Greece
   await page.waitForTimeout(1500);
   const a = await state();
-  check("a card window carries the scope switch, Collection on", !!a.scope && a.scope.join() === "col*,all", JSON.stringify(a.scope));
-  await page.click(".card-loc .mc-scope [data-scope=all]"); await page.waitForTimeout(1500);
+  check("a card window carries the scope switch, Card and Collection, Collection on", !!a.scope && a.scope.join() === "card,col*", JSON.stringify(a.scope));
+  await up("gr-008"); await page.waitForTimeout(800);
+  const g0 = await state();
+  await page.click(".card-loc .mc-scope [data-scope=card]"); await page.waitForTimeout(1500);
   await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
   await page.waitForTimeout(1500);
-  const bAll = await state();
-  check("All shows more studied places than Collection (Greece's on a Roman card)", bAll.marks > a.marks, a.marks + " → " + bAll.marks);
-  check("…and the choice is remembered", await page.evaluate(() => localStorage.getItem("folio.atlasWinScope")) === "all");
+  const gCard = await state();
+  check("Card shows fewer places than Collection on a Greek card (the other studied Greek places gone)", gCard.marks < g0.marks && gCard.names.length < g0.names.length, g0.marks + " marks, " + g0.names.length + " names → " + gCard.marks + ", " + gCard.names.length);
+  await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(800);
+  await up("rm-008");
+  for (let i = 0; i < 3; i++) { await page.click('.card-loc [data-mc="out"]'); await page.waitForTimeout(400); }
+  await page.waitForTimeout(1500);
+  await page.click(".card-loc .mc-scope [data-scope=card]"); await page.waitForTimeout(1500);
+  await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
+  await page.waitForTimeout(1500);
+  const bCard = await state();
+  check("Card is chosen, and draws no more than Collection", bCard.marks <= a.marks && bCard.scope.join() === "card*,col", a.marks + " → " + bCard.marks);
+  check("…and the choice is remembered", await page.evaluate(() => localStorage.getItem("folio.atlasWinScope")) === "card");
   await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);
   const c = await state();
-  check("Collection again shows the collection's places only", c.marks === a.marks, a.marks + " vs " + c.marks);
+  check("Collection again shows the collection's places", c.marks === a.marks, a.marks + " vs " + c.marks);
+  await page.evaluate(() => localStorage.setItem("folio.atlasWinScope", "all"));
+  await up("rm-008"); await page.waitForTimeout(800);
+  check("a stored \"all\" of the old switch reads as Collection", (await state()).scope.join() === "card,col*");
   await up("wh-380");
   const d = await state();
   check("a person's window names the birth and the death places", d.names.indexOf("Lumbini") >= 0 && d.names.indexOf("Kushinagar") >= 0, d.names.join(", "));

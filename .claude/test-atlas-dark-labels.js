@@ -44,7 +44,11 @@ const READER = cards.filter((c) => /^(rm|gr)-/.test(c.id) && Array.isArray(c.pla
 const seed = (ids) => `try { if (!localStorage.getItem("folio_v1_seeded")) { localStorage.setItem("folio_v1", JSON.stringify({ cards: Object.fromEntries(${JSON.stringify(ids)}.map((id, i) => [id, { due: Date.now() + 9e8, ivl: 9, ease: 2.5, status: "review", reps: 2, first: "2026-08-01" }])), settings: { newPerDay: 5 } })); localStorage.setItem("folio_v1_seeded", "1"); } } catch (e) {}`;
 const A = (page, fn, arg) => page.evaluate(`(() => { const c = document.querySelector(".atlas2").__atlas2; return (${fn.toString()})(c, ${JSON.stringify(arg === undefined ? null : arg)}); })()`);
 const WATER = { sea: 1, ocean: 1, gulf: 1, strait: 1, lake: 1, river: 1 };
-const classOf = (p) => /^(polity|people|culture|extent)$/.test(p.kind) ? ((p.kind === "polity" || p.kind === "extent" ? "polity names" : "peoples") + (p.selected || p.st === 2 ? " (the reader's own)" : "")) : (p.selected || p.st === 2) ? "study names (the reader's own)" : p.kind === "river" ? "rivers" : WATER[p.kind] ? "seas and lakes" : /^(capital|city|town)$/.test(p.kind) ? "cities and towns" : /^(country|admin1)$/.test(p.kind) ? "countries and provinces" : "areas (regions, ranges, islands)";
+/* UNDISCOVERED, IN GREY (2026-12-13): on the Personal view with the undiscovered places (the effective mode "full" this suite reads) a name that is not the reader's own is
+   the grey ink (colours().greyInk), a class of its own held to 3:1 against the halo, the land and the sea — visibly grey, where a name of the reader's own keeps 7:1 */
+let GREY = false;
+const classOf = (p) => (GREY && !p.selected && p.st !== 2) ? "undiscovered names (grey)" : classOf0(p);
+const classOf0 = (p) => /^(polity|people|culture|extent)$/.test(p.kind) ? ((p.kind === "polity" || p.kind === "extent" ? "polity names" : "peoples") + (p.selected || p.st === 2 ? " (the reader's own)" : "")) : (p.selected || p.st === 2) ? "study names (the reader's own)" : p.kind === "river" ? "rivers" : WATER[p.kind] ? "seas and lakes" : /^(capital|city|town)$/.test(p.kind) ? "cities and towns" : /^(country|admin1)$/.test(p.kind) ? "countries and provinces" : "areas (regions, ranges, islands)";
 
 /* the layout, its paint and the read of the paint as one step (the labels suite's rule): the read checks the layout on the canvas is still
    the one returned, and classifies every pixel of each name's box by its nearest colour — the text's or the halo's */
@@ -60,7 +64,7 @@ async function readLabels(page) {
       const live = new Map(c.labelsLive().map((l) => [l.p.id, [l.dx, l.dy]]));
       const out = [];
       for (const p of placed.placed) {
-        const ink = p.selected ? col.selected : ({ sea: 1, ocean: 1, gulf: 1, strait: 1, lake: 1, river: 1 })[p.kind] ? col.water : (col.soft && (col.softStyles || []).includes(p.style)) ? col.soft : col.ink;   // a region's or a range's grey capitals (Spotlight, 2026-12-04)
+        const ink = p.selected ? col.selected : (col.grey && p.st !== 2) ? col.greyInk : ({ sea: 1, ocean: 1, gulf: 1, strait: 1, lake: 1, river: 1 })[p.kind] ? col.water : (col.soft && (col.softStyles || []).includes(p.style)) ? col.soft : col.ink;   // a region's or a range's grey capitals (Spotlight, 2026-12-04)
         if (!live.has(p.id) || p.alpha < 0.9) { out.push(Object.assign({}, p, { off: true })); continue; }   // laid out but not drawn: under a control, clipped by the page (the labels suite's `live`), or a study name fading at the limb (alpha = z / 0.2)
         const sh = live.get(p.id), b = [p.box[0] + sh[0] - 3, p.box[1] + sh[1] - 3, p.box[2] + sh[0] + 3, p.box[3] + sh[1] + 3];
         const x0 = Math.max(0, Math.floor(b[0] * dpr)), y0 = Math.max(0, Math.floor(b[1] * dpr)), x1 = Math.min(cv.width, Math.ceil(b[2] * dpr)), y1 = Math.min(cv.height, Math.ceil(b[3] * dpr));
@@ -97,7 +101,7 @@ async function view(page, lon, lat, k) {
   await page.evaluate(() => { document.body.classList.add("night"); document.querySelector(".atlas2").__atlas2.setLayers({ rivers: true, lakes: true, relief: true, countries: true, places: true, physical: true, cities: true, provinces: true, density: "dense" }); });
   await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.waterSettled() && c.labelsReady() && c.study.ready(); }, null, { timeout: 120000 });
   await sleep(300);   // the theme observer has re-read the tokens (the code before decision c reports no `dark`, and must reach the assertions below to fail on them)
-  await A(page, (c) => c.study.setMode("full")); await sleep(300);
+  await A(page, (c) => { c.study.setMode("full"); c.greyOpaque(true); }); await sleep(300);   // greyOpaque: the undiscovered names and marks whole (the page draws them at 50 %), so their colours read off the pixels
 
   console.log("\n\x1b[1m1) folio's night theme: the colours the page uses, per label class, against the halo, the land and the sea\x1b[0m\n");
   const byClass = new Map(), samples = new Map();
@@ -111,19 +115,20 @@ async function view(page, lon, lat, k) {
     // a past year's polity names need the meshes of the view's level, which arrive after the view: lay out until a polity is named (at most 30 s)
     for (let i = 0; i < 30; i++) { const ks = await page.evaluate(() => document.querySelector(".atlas2").__atlas2.layoutNow().then((p) => p.map((x) => x.kind))); if (y >= 2000 || ks.includes("polity")) break; await sleep(1000); }
     await sleep(300);
-    const r = await readLabels(page); col = r.colours; land = hexOf(r.land); sea = hexOf(r.sea);
+    const r = await readLabels(page); col = r.colours; GREY = !!r.colours.grey; land = hexOf(r.land); sea = hexOf(r.sea);
     const on = r.labels.filter((l) => !l.off), kinds = {}; for (const l of on) kinds[l.kind] = (kinds[l.kind] || 0) + 1;
     check(`${name}: names are drawn (${on.length} on the canvas)`, on.length >= 12, Object.entries(kinds).map(([k, n]) => k + " " + n).join(", "));
     for (const l of on) { const cls = classOf(l); if (!byClass.has(cls)) byClass.set(cls, []); byClass.get(cls).push(l); if (!samples.has(cls)) samples.set(cls, l.text); }
   }
   check("the reader's own study names are on the canvas (the class the owner saw brown)", (byClass.get("study names (the reader's own)") || []).length >= 3, (byClass.get("study names (the reader's own)") || []).slice(0, 6).map((l) => l.text).join(", "));
-  check("cities, polity names, seas and rivers are all on the canvas", ["cities and towns", "seas and lakes", "rivers"].every((c) => byClass.has(c)) && [...byClass.keys()].some((c) => c.startsWith("polity names")), [...byClass.keys()].join(" | "));
+  check("the undiscovered names are on the canvas, grey (cities, polities, seas and rivers no card of the reader's discovered)", byClass.has("undiscovered names (grey)") && (byClass.get("undiscovered names (grey)") || []).length >= 6, [...byClass.keys()].join(" | "));
   console.log(`\n  halo ${col.halo}  land ${land}  sea ${sea}  halo width ${col.haloWidth} px`);
   for (const [cls, ls] of byClass) {
     const ink = ls[0].ink, vsHalo = contrast(ink, col.halo), vsLand = contrast(ink, land), vsSea = contrast(ink, sea);
     const inked = ls.filter((l) => l.tpx >= 4), haloed = ls.filter((l) => l.hpx >= 8);   // a small italic name has few pixels of the pure text colour (its strokes are a pixel wide and anti-aliased); the halo is wide
     console.log(`  ${cls.padEnd(36)} text ${ink}  vs halo ${vsHalo.toFixed(1)}:1  vs land ${vsLand.toFixed(1)}:1  vs sea ${vsSea.toFixed(1)}:1  (${ls.length} names, e.g. ${samples.get(cls)})`);
-    check(`${cls}: light text on a dark halo — at least 7:1 against the halo, 4.5:1 against the land and the sea, and lighter than the halo`, vsHalo >= 7 && vsLand >= 4.5 && vsSea >= 4.5 && lum(ink) > lum(col.halo), `${ink} on ${col.halo}: ${vsHalo.toFixed(1)}:1`);
+    const grey = cls === "undiscovered names (grey)", hMin = grey ? 3 : 7, lMin = grey ? 3 : 4.5;
+    check(`${cls}: light text on a dark halo — at least ${hMin}:1 against the halo, ${lMin}:1 against the land and the sea, and lighter than the halo`, vsHalo >= hMin && vsLand >= lMin && vsSea >= lMin && lum(ink) > lum(col.halo), `${ink} on ${col.halo}: ${vsHalo.toFixed(1)}:1`);
     check(`${cls}: every name's box holds pixels of the text colour AND of the halo colour (the halo is drawn under the glyphs)`, inked.length === ls.length && haloed.length === ls.length, ls.filter((l) => l.tpx < 4 || l.hpx < 8).slice(0, 4).map((l) => `${l.text} (${l.kind}, ${l.id}): ${l.tpx}px text, ${l.hpx}px halo, ${l.epx}px edge of ${l.n} opaque; box ${l.box.map(Math.round)}`).join("; "));
   }
   check("the dark halo is wider than the light theme's 2.6 px", col.haloWidth > 2.6, `${col.haloWidth} px`);
@@ -164,7 +169,7 @@ async function view(page, lon, lat, k) {
   const good = mk.out.filter((r) => RUN.test(r.run)), bad = mk.out.filter((r) => !RUN.test(r.run));
   console.log(`  marks: fill ${fillD} (own ${ownD}), outline ${lineD} ${mk.col.markLineWidth} px; ${mk.out.length} lone marks of ${mk.n} read, e.g. ${mk.out.slice(0, 3).map((r) => r.name + " " + r.shape + " " + r.run).join(" | ")}`);
   // 2026-10-25 (the owner: "the location icons should be red"): the fill is the dark theme's light red (`colours().mark`), the reader's own marks too
-  check("a mark's fill is the light red (" + mk.col.mark + ") and its outline the names' halo (dark), the halo's width (" + mk.col.haloWidth + " px)", fillD === mk.col.mark && lineD === mk.col.halo && mk.col.markLineWidth === mk.col.haloWidth && lum(fillD) > lum(lineD), `fill ${fillD} outline ${lineD} ${mk.col.markLineWidth} px`);
+  check("a mark's fill is the light red (" + mk.col.mark + "), an undiscovered one's the light grey (" + mk.col.markGrey + ", 2026-12-13), and its outline the names' halo (dark), the halo's width (" + mk.col.haloWidth + " px)", fillD === (mk.col.grey ? mk.col.markGrey : mk.col.mark) && lineD === mk.col.halo && mk.col.markLineWidth === mk.col.haloWidth && lum(fillD) > lum(lineD), `fill ${fillD} outline ${lineD} ${mk.col.markLineWidth} px`);
   check("the reader's own marks are filled with the same red, lighter than the halo", ownD === mk.col.mark && lum(ownD) > lum(mk.col.halo), `own fill ${ownD}, selected ${mk.col.selected}`);
   check("the fill reads at least 3:1 against the land (the reader's own and the rest alike)", contrast(fillD, landD) >= 3 && contrast(ownD, landD) >= 3, `ink ${contrast(fillD, landD).toFixed(1)}:1, ochre ${contrast(ownD, landD).toFixed(1)}:1 on ${landD}`);
   check(`every lone mark on the canvas (${mk.out.length} of ${mk.n}; ${mk.out.filter((r) => r.st === 2).length} the reader's own) is a light fill at its centre with a run of the dark halo round it, then the land`, mk.out.length >= 6 && bad.length === 0, bad.slice(0, 4).map((r) => `${r.name} ${r.shape} st${r.st}: ${r.run}`).join("; "));
@@ -176,7 +181,7 @@ async function view(page, lon, lat, k) {
   const light = await A(page, (c) => c.colours());
   check("folio's light theme: the selected colour is the ochre darkened toward the ink (#625041), the halo the paper, the halo 2.6 px", light.selected === "#625041" && light.halo === "#f7f6fb" && light.haloWidth === 2.6 && !light.dark, JSON.stringify(light));
   // 2026-10-18 b (the owner's seventh look): by day a mark is the INK filled (the reader's own the dark ochre of their names) with the names' paper halo, 2.6 px, round it — test-atlas-mark-outline.js reads the pixels. Until then: "a mark is the paper filled with the ink outline (the reader's own the ochre)", asserted here.
-  check("…and a mark is the red with the names' halo round it (the reader's own too), the halo's width — the red at least 3:1 against the land", light.markFill === light.mark && light.markLine === light.halo && light.markOwnFill === light.mark && light.markLineWidth === light.haloWidth && contrast(light.mark, hexOf(await A(page, (c) => c.palette().land))) >= 3, JSON.stringify({ fill: light.markFill, line: light.markLine, own: light.markOwnFill, width: light.markLineWidth }));
+  check("…and a mark is the red with the names' halo round it (the reader's own too; an undiscovered one the grey, 2026-12-13), the halo's width — the red and the grey at least 3:1 against the land", light.markFill === (light.grey ? light.markGrey : light.mark) && contrast(light.markGrey, hexOf(await A(page, (c) => c.palette().land))) >= 3 && light.markLine === light.halo && light.markOwnFill === light.mark && light.markLineWidth === light.haloWidth && contrast(light.mark, hexOf(await A(page, (c) => c.palette().land))) >= 3, JSON.stringify({ fill: light.markFill, line: light.markLine, own: light.markOwnFill, width: light.markLineWidth }));
 
   const unexpected = errors.filter((e) => !/favicon/.test(e));
   check("no page errors", unexpected.length === 0, unexpected.slice(0, 3).join(" | "));

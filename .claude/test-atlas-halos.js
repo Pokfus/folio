@@ -52,7 +52,7 @@ async function open(browser, theme) {
   await page.waitForSelector(".atlas2[data-ready='1']", { timeout: 120000 });
   if (theme === "dark") { await page.evaluate(() => document.body.classList.add("night")); await sleep(300); }
   await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.waterSettled() && c.labelsReady() && c.study.ready(); }, null, { timeout: 120000 });
-  await A(page, (c) => c.study.setMode("full")); await sleep(300);
+  await A(page, (c) => { c.study.setMode("full"); c.greyOpaque(true); }); await sleep(300);   // greyOpaque: the undiscovered names and marks whole (the page draws them at 50 %), so their colours read off the pixels
   return { ctx, page, errors };
 }
 async function view(page, lon, lat, k, year) {
@@ -83,7 +83,7 @@ const measure = (page) => A(page, (c) => {
     const own = marks.find((m) => m.id === e.p.id && meets(g, m.box)), useL = !own || own.box[0] >= r[2], useR = !own || own.box[2] <= r[0];
     if (!useL && !useR) continue;
     if (g[0] < 0 || g[1] < 0 || g[2] * dpr > cv.width || g[3] * dpr > cv.height) continue;
-    const sn = e.p.selected && col.selectedName, ink = hex(sn ? sn.ink : e.p.selected || e.p.st === 2 ? col.selected : WATER[e.p.kind] ? col.water : col.ink), Hh = hex(sn ? sn.halo : col.halo);   // a selected name: black on the gold by day (2026-11-29)
+    const sn = e.p.selected && col.selectedName, ink = hex(sn ? sn.ink : e.p.selected || e.p.st === 2 ? col.selected : col.grey ? col.greyInk : WATER[e.p.kind] ? col.water : col.ink), Hh = hex(sn ? sn.halo : col.halo);   // a selected name: black on the gold by day (2026-11-29); an undiscovered one the grey ink (2026-12-13)
     const ax = [ink[0] - Hh[0], ink[1] - Hh[1], ink[2] - Hh[2]], len = ax[0] * ax[0] + ax[1] * ax[1] + ax[2] * ax[2] || 1;
     const x0 = Math.floor((r[0] - 4) * dpr), y0 = Math.floor((r[1] - 4) * dpr), w = Math.ceil((r[2] + 4) * dpr) - x0, h = Math.ceil((r[3] + 4) * dpr) - y0;
     const d = x.getImageData(x0, y0, w, h).data;

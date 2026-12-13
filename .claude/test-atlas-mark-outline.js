@@ -55,7 +55,7 @@ async function open(browser, theme) {
   await page.waitForSelector(".atlas2[data-ready='1']", { timeout: 120000 });
   if (theme === "dark") { await page.evaluate(() => document.body.classList.add("night")); await sleep(300); }
   await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.waterSettled() && c.labelsReady() && c.study.ready(); }, null, { timeout: 120000 });
-  await A(page, (c) => { c.setLayers({ rivers: false, lakes: false, countries: false, peoples: "off" }); c.study.setMode("full"); c.ensureHistory(); });
+  await A(page, (c) => { c.setLayers({ rivers: false, lakes: false, countries: false, peoples: "off" }); c.study.setMode("full"); c.greyOpaque(true); c.ensureHistory(); });
   await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.historyStarted() && c.historyReady(); }, null, { timeout: 180000 });
   return { ctx, page };
 }
@@ -122,7 +122,10 @@ const med = (a) => { const s = a.slice().sort((p, q) => p - q); return s.length 
       check(`${th}, ${gname}: every mark reads ground, then the outline's colour, then the fill (${r.out.length - bad.length} of ${r.out.length})`, bad.length === 0 && r.out.length >= 7, bad.slice(0, 4).map((o) => `${o.name} ${o.shape || "stack"} ${o.run}`).join("; "));
       const widths = r.out.filter((o) => !o.bad).map((o) => o.haloRun), half = (night ? 3.2 : 2.6) / 2;
       check(`${th}, ${gname}: the outline run is about half the halo's width (${half.toFixed(1)} px: ${(half * 0.5).toFixed(1)}–${(half * 2 + 1).toFixed(1)} px with anti-aliasing) on every mark`, widths.length > 0 && widths.every((w) => w >= half * 0.5 && w <= half * 2 + 1), widths.map((w) => w.toFixed(1)).join(", "));
-      const good = r.out.filter((o) => !o.bad), plain = gname !== "the darker land";
+      const good0 = r.out.filter((o) => !o.bad), plain = gname !== "the darker land";
+      /* an undiscovered mark (the Personal view's Undiscovered places, 2026-12-13) is the names' light grey on purpose — the owner's second look asked for it, and the page draws
+         it at 50 % — so it is held to the outline's structure above, not to the 3:1 floors below */
+      const good = good0.length && good0.some((o) => o.own || !r.col.grey) ? good0.filter((o) => o.own || !r.col.grey) : good0;
       check(`${th}, ${gname}: ${plain ? "the fill reads at least 3:1 against the ground behind it on every mark" : "the fill or the outline reads at least 3:1 against the ground on every mark"}`, good.length > 0 && good.every((o) => (plain ? o.fillGround : Math.max(o.fillGround, o.lineGround)) >= 3), good.filter((o) => (plain ? o.fillGround : Math.max(o.fillGround, o.lineGround)) < 3).slice(0, 4).map((o) => `${o.name}${o.own ? " (own)" : ""}: fill ${o.fillGround.toFixed(2)}, outline ${o.lineGround.toFixed(2)}`).join("; "));
       check(`${th}, ${gname}: the fill against its outline is at least 3:1 on every mark`, good.length > 0 && good.every((o) => o.fillLine >= 3), good.filter((o) => o.fillLine < 3).slice(0, 3).map((o) => `${o.name}: ${o.fillLine.toFixed(2)}`).join("; "));
       if (gname === "plain land") {   // the selected mark: open the first clear lone mark, draw it (a ring of the selection colour inside its fill, 1 px larger) and read it as the others
@@ -140,7 +143,7 @@ const med = (a) => { const s = a.slice().sort((p, q) => p - q); return s.length 
     const col = colours, fillL = lum(col.markFill), lineL = lum(col.markLine);
     check(`${th}: the outline is the labels' halo colour (${col.halo}) and its width the labels' halo width (${col.haloWidth} px)`, col.markLine === col.halo && col.markLineWidth === col.haloWidth, `outline ${col.markLine} ${col.markLineWidth} px, halo ${col.halo} ${col.haloWidth} px`);
     // 2026-10-25 (the owner: "the location icons should be red"): every mark, the reader's own included, is the theme's red (`colours().mark`), no longer the ink / the names' ochre
-    check(`${th}: the fill is the red (${col.mark}), the reader's own marks too; ${night ? "lighter" : "darker"} than the outline`, !!col.mark && col.markFill === col.mark && col.markOwnFill === col.mark && (night ? fillL > lineL : fillL < lineL), `fill ${col.markFill}, own ${col.markOwnFill}, outline ${col.markLine}`);
+    check(`${th}: the fill is the red (${col.mark}), the reader's own marks too — an undiscovered one the grey (${col.markGrey}, 2026-12-13); ${night ? "lighter" : "darker"} than the outline`, !!col.mark && col.markFill === (col.grey ? col.markGrey : col.mark) && col.markOwnFill === col.mark && (night ? fillL > lineL : fillL < lineL), `fill ${col.markFill}, own ${col.markOwnFill}, outline ${col.markLine}`);
     await ctx.close();
   }
   check("no console or page errors", errors.length === 0, errors.slice(0, 3).join(" | "));
