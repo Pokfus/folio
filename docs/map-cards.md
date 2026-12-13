@@ -947,6 +947,8 @@ lies on top of the road that reaches it. The table's lengths are the same segmen
   The poster is placed where the WHOLE name lies on the group's ground if it can be (seven rows, three points along each), else where its
   middle does (narrow Italy). rm-350 is a war card drawn this way (`overWar`): its hand-drawn Gallic extent had straight edges and stood apart
   from Rome ("how straight the borders … look"; "how far away the Gallic tribes are from Rome"), so it shows rm-343's two packs instead.
+- **`locator.plain: true`** (2026-12-13, on request, rm-350: "make the locations red dots instead of gold") — the card's own point is drawn as
+  an ordinary red dot like its `also` places (`data-map-plain`); its name keeps the own name's weight.
 - **`members.overWar: true`** — the card keeps its `war` block (wars.js, the war sides' pinned hash and history.bin's extents are built from it) but
   its window is the members window (`cardLocatorHTML`). gr-521 shows `pol:ext_athens_and_its_empire` and `pol:ext_sparta_and_its_allies` in 431 BCE.
 - **A pack state's `rowYears: { "<year>": <rowYear> }`** (`lib/border-packs.js`, build-history.js `rowsAt`'s third element) draws the state in a

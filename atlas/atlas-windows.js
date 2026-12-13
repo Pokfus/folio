@@ -1085,7 +1085,8 @@
       }
       if (ownDotAt) {
         const p = ownDotAt;
-        if (locKind === "battle") paintSwords(ctx, p[0], p[1], 7.5);
+        if (host.hasAttribute("data-map-plain")) { ctx.beginPath(); ctx.arc(p[0], p[1], 3.4, 0, Math.PI * 2); ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }   // `locator.plain`: the own point as a red sibling dot
+        else if (locKind === "battle") paintSwords(ctx, p[0], p[1], 7.5);
         else if (isPeak) {   // a mountain: the peak triangle, in the own mark's gold
           ctx.save(); ctx.beginPath(); ctx.moveTo(p[0], p[1] - 7); ctx.lineTo(p[0] + 7, p[1] + 5); ctx.lineTo(p[0] - 7, p[1] + 5); ctx.closePath(); ctx.lineJoin = "round";
           ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.stroke(); ctx.restore();

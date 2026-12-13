@@ -256,6 +256,17 @@ const srv = http.createServer((rq, rs) => {
   check("rm-350's window shows the Republic and Gaul on the dataset's borders, named Roman Republic and Gaul", gw.members && gw.posters.includes("Roman Republic") && gw.posters.includes("Gaul"), JSON.stringify(gw));
   check("…and names its five sites", ["Alesia", "Bibracte", "Avaricum", "Gergovia", "Uxellodunum"].every((x) => gw.names.includes(x)), JSON.stringify(gw.names));
 
+  await open("rm-359");
+  const Rb = await facts();
+  check("rm-359 compares the three accounts of the crossing", Rb.label === "Three accounts of the crossing" && Rb.rows.map((r) => r[0]).join() === "Suetonius,Plutarch,Caesar", JSON.stringify(Rb.rows.map((r) => r[0])));
+  check("rm-359's Sulla, senate and the senate's decree open the dictator, the Roman Senate and the final decree", ["Sulla=Lucius_Cornelius_Sulla", "senate=Roman_Senate", "the senate armed the magistrates against him=Senatus_consultum_ultimum"].every((x) => Rb.links.includes(x)) && !Rb.links.some((x) => /=(Marius_and_Sulla|Senate|Gaul|Ancient_Greece|Horse)$/.test(x)), JSON.stringify(Rb.links));
+  check("rm-359's number section gives the senate's decree and the 5,000 foot soldiers", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Senate decree\s*7 January 49 BCE/.test(t) && /Foot soldiers\s*5,000/.test(t); }));
+  check("rm-359's picture is the 960px thumbnail", /\/960px-/.test(Rb.img), Rb.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const rbm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card"); return { routes: h ? h.getAttribute("data-map-routes").split(";").length : 0, names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
+  check("rm-359's map draws the march from Ravenna across the Rubicon to Ariminum", rbm.routes === 1 && ["Rubicon", "Ravenna", "Ariminum"].every((x) => rbm.names.includes(x)), JSON.stringify(rbm));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
