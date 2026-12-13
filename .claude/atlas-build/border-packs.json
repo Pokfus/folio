@@ -17,6 +17,11 @@
         "byeonhan": { "label": "Byeonhan", "cliopatria": ["Byeonhan"], "years": [370], "cards": ["ko-136"], "why": "ko-136: the Byeonhan confederacy, the later Gaya lands, beside Baekje in 370" }
       }
     },
+    "egypt-dyn17": {
+      "states": {
+        "egypt_dyn17": { "label": "Seventeenth Dynasty", "cliopatria": ["Seventeenth Dynasty of Egypt"], "years": [-1580], "cards": ["eg-221"], "why": "eg-221's window: the Theban kingdom of the Seventeenth Dynasty" }
+      }
+    },
     "egypt-early-dynastic": {
       "states": {
         "egypt_early_dynastic": { "label": "Early Dynastic Period of Egypt", "cliopatria": ["Early Dynastic Period of Egypt"], "years": [-2650], "cards": ["eg-092"], "why": "eg-092 (3rd Dynasty): the state the dynasty ruled, on the owner's request 2026-12-06" }
@@ -30,6 +35,16 @@
     "goguryeo": {
       "states": {
         "goguryeo": { "label": "Goguryeo", "cliopatria": ["Goguryeo"], "years": [370,480], "cards": ["ko-106","ko-136"], "why": "ko-106: the kingdom at its greatest extent; Cliopatria's rows of 480–489 and 523–554 are its largest (408,926 km²), and 480 is the first year of them." }
+      }
+    },
+    "hunnic-empire": {
+      "states": {
+        "hunnic_empire": { "label": "Hunnic Empire", "cliopatria": ["Hunnic Empire"], "years": [450], "cards": ["wh-589"], "why": "wh-589's window: the empire of Attila in 450, before the invasion of Gaul" }
+      }
+    },
+    "hyksos": {
+      "states": {
+        "hyksos": { "label": "Hyksos", "cliopatria": ["Hyksos"], "years": [-1580], "cards": ["eg-221"], "why": "eg-221's window: the Hyksos realm ruled from Avaris in the Second Intermediate Period" }
       }
     },
     "jinhan": {

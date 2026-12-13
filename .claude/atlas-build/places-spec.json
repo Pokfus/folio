@@ -17111,6 +17111,27 @@
    },
    "cards": 1
   },
+  "pl:q43105": {
+   "name": "Mount Elbrus",
+   "kind": "mountain",
+   "sub": "",
+   "qid": "Q43105",
+   "at": [
+    42.4379,
+    43.3525
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Mount Elbrus",
+   "manual": true,
+   "reason": "Mount Elbrus: gru-902's peak",
+   "evidence": {
+    "classes": [
+     "Q8502"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q431280": {
    "name": "Marcianopolis",
    "kind": "site",
