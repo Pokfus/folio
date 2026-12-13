@@ -59,7 +59,7 @@
     },
     "roman-republic": {
       "states": {
-        "roman_republic": { "label": "Roman Republic", "cliopatria": ["Roman Republic"], "years": [-44], "cards": ["rm-343", "rm-350"], "why": "rm-343: the Republic at Caesar's death" }
+        "roman_republic": { "label": "Roman Republic", "cliopatria": ["Roman Republic"], "years": [-44], "cards": ["rm-343", "rm-350", "rm-360"], "why": "rm-343: the Republic at Caesar's death" }
       }
     },
     "russian-empire": {

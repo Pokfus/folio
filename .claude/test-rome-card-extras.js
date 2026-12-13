@@ -15,6 +15,9 @@
         its family tree's sources in the card's own list.
      5. rm-091 (Roman Republic): Polybius's three powers as a table; Rome's borders from Cliopatria in place of a hand-drawn outline that took
         in Egypt, opening in 44 BCE with a timeline from 509 to 27 BCE; "senate" and "constitution" open the Roman entries; a linked credit.
+     rm-360 (Caesar's civil war): the war campaign by campaign as a table (hand-made glossary links now allowed in cells); an overview;
+        Caesar's marches on Itiner-e's roads and his sea crossings over the Republic's borders of 44 BCE, the route's note under the
+        members window; Plutarch on Munda; the elephant denarius; Spain, Africa, the senate and Juba's namesakes switched off.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -267,6 +270,23 @@ const srv = http.createServer((rq, rs) => {
   const rbm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card"); return { routes: h ? h.getAttribute("data-map-routes").split(";").length : 0, roadPts: h ? h.getAttribute("data-map-routes").trim().split(/\s+/).length : 0, coursePts: h && h.getAttribute("data-map-course") ? h.getAttribute("data-map-course").trim().split(/\s+/).length : 0, ownRiver: m && m._folioMap ? m._folioMap.boxes().names.some((x) => x.text === "Rubicon" && x.own) : false, names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
   check("rm-359's map draws the march from Ravenna across the Rubicon to Ariminum, and on by Corfinium and Brundisium to Rome (2026-12-13, on request)", rbm.routes === 3 && ["Rubicon", "Ravenna", "Ariminum", "Corfinium", "Brundisium", "Rome"].every((x) => rbm.names.includes(x)), JSON.stringify(rbm));
   check("rm-359's Rubicon is a traced line named as the card's own river, and the road follows the Via Popillia's bends (2026-12-13, on request)", rbm.coursePts >= 40 && rbm.ownRiver && rbm.roadPts >= 20, JSON.stringify(rbm));
+
+  await open("rm-360");
+  const Cw = await facts();
+  check("rm-360 has the war campaign by campaign, eight rows from Corfinium to Munda", Cw.label === "The war, campaign by campaign" && Cw.rows.length === 8 && /Munda/.test(Cw.rows[7][3]) && Cw.cellFn >= 8, JSON.stringify(Cw.rows.map((r) => r[0] + " " + r[1])));
+  check("rm-360's table cells may carry a hand-made glossary link (Spain = Hispania, Egypt = Ptolemaic Egypt; 2026-12-13)", ["Spain=Hispania", "Egypt=Ptolemaic_Egypt"].every((x) => Cw.cellLinks.includes(x)) && !Cw.cellLinks.some((x) => /=(Spain|Juba|Starets)$/.test(x)) && !Cw.rows.some((r) => r.some((t) => /class=/.test(t))), JSON.stringify(Cw.cellLinks));
+  check("rm-360's background opens Hispania, the Roman Senate, Ptolemaic Egypt, the Alexandrian War and Sextus Pompey", ["Spain=Hispania", "senate=Roman_Senate", "Egypt=Ptolemaic_Egypt", "Alexandrian=Alexandrian_War", "Sextus=Sextus_Pompey"].every((x) => Cw.links.includes(x)) && !Cw.links.some((x) => /=(Spain|Africa|Senate|Ancient_Greece|Ancient_Egypt)$/.test(x)), JSON.stringify(Cw.links));
+  check("rm-360 quotes Plutarch on Munda from the Library", /now first for his life/.test(Cw.quote), Cw.quote.slice(0, 80));
+  check("rm-360's picture is Caesar's elephant denarius", /CaesarElephant\.jpg$/.test(Cw.img), Cw.img);
+  const cwo = await page.evaluate(() => { const o = document.querySelector("#cpgBack .card-overview"), t = document.querySelector("#cpgBack .dt").textContent, tl = document.querySelector("#cpgBack .tl-key");
+    return { ov: !!o, after: !!(o && tl && (tl.compareDocumentPosition(o) & Node.DOCUMENT_POSITION_FOLLOWING)), text: o ? o.textContent : "", links: o ? [...o.querySelectorAll(".ttip")].map((s) => s.dataset.k) : [], dt: t }; });
+  check("rm-360 has an overview below its timeline: Caesarians against Pompeians, ended at Munda (2026-12-13, on request)", cwo.ov && cwo.after && /Caesarians/.test(cwo.text) && /Pompeians/.test(cwo.text) && /No treaty/.test(cwo.text) && !cwo.links.some((k) => /^(Juba|Starets|Horse|Treaty|Republic)$/.test(k)), JSON.stringify(cwo.links));
+  check("rm-360's number section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row", /Start\s*January 49 BCE/.test(cwo.dt) && /Pharsalus\s*9 August 48 BCE/.test(cwo.dt) && /Thapsus\s*6 April 46 BCE/.test(cwo.dt) && !/10 January/.test(cwo.dt) && !/Result/.test(cwo.dt), cwo.dt);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cwm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card"), n = document.querySelector("#cpgBack .card-loc .loc-key");
+    return { routes: h ? h.getAttribute("data-map-routes").split(";").length : 0, sea: h ? (h.getAttribute("data-map-route-styles") || "").split(/[;,]/).filter((x) => x === "w").length : 0, members: !!document.querySelector("#cpgBack .map-members"), note: n ? n.textContent : "", names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
+  check("rm-360's map draws Caesar's marches on the roads and his crossings by sea over the Republic's borders of 44 BCE, with the route's note (2026-12-13, on request)", cwm.routes === 15 && cwm.sea === 4 && cwm.members && /Itiner-e/.test(cwm.note) && ["Massilia", "Ilerda", "Pharsalus", "Alexandria", "Zela", "Thapsus", "Munda"].every((x) => cwm.names.includes(x)), JSON.stringify(cwm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
