@@ -941,6 +941,9 @@ lies on top of the road that reaches it. The table's lengths are the same segmen
 - **`members.groups[].minus: ["pol:…"]`** — ids whose ground the group's shade and outline leave out (`app.js` passes them as `-pol:…` in
   `data-map-groups`; `atlas-windows.js` `memMinus`, clipped even-odd in `paintExtents`). The ids must be painted ones (a border pack's state or an
   extent). rm-343: gold = the Republic as in 59 BCE (`pol:roman_republic_pre_caesar`), blue = the Republic of 44 BCE minus it, i.e. Caesar's gains.
+- **`members.groups[].label`** (2026-12-13, on request, rm-343: "it should just say Roman Republic. And Gaul should say Gaul") — the poster name
+  drawn on the group's ground, in place of the border pack's own name (`data-map-group-labels`, `memLabels` in `atlas-windows.js` `packStateNames`).
+  The key's rows keep the group's `name`.
 - **`members.overWar: true`** — the card keeps its `war` block (wars.js, the war sides' pinned hash and history.bin's extents are built from it) but
   its window is the members window (`cardLocatorHTML`). gr-521 shows `pol:ext_athens_and_its_empire` and `pol:ext_sparta_and_its_allies` in 431 BCE.
 - **A pack state's `rowYears: { "<year>": <rowYear> }`** (`lib/border-packs.js`, build-history.js `rowsAt`'s third element) draws the state in a

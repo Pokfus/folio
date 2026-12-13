@@ -154,6 +154,9 @@
     /* a group's id written "-pol:…" is SUBTRACTED from its shade (`members.groups[].minus`, 2026-11-26, rm-343: "a secondary shade for the
        areas that he added"): memGroups keeps the ids drawn, memMinus beside it the ids cut out (pack states or extents, painted by paintExtents) */
     const memRaw = memYear != null ? String(host.getAttribute("data-map-groups") || "").split(";").map((g) => g.split("|").filter(Boolean)).filter((g) => g.some((x) => x[0] !== "-")) : [];
+    /* a group's own poster name (`members.groups[].label`, 2026-12-13, on request, rm-343: "it should just say Roman Republic. And Gaul should say Gaul"):
+       `data-map-group-labels`, one per group in the same order, replaces the pack index's name in packStateNames */
+    const memLabels = (() => { const raw = String(host.getAttribute("data-map-groups") || "").split(";").map((g) => g.split("|").filter(Boolean)), L = String(host.getAttribute("data-map-group-labels") || "").split(";"); return raw.map((g, i) => (g.some((x) => x[0] !== "-") ? String(L[i] || "").trim() : null)).filter((x) => x !== null); })();
     const memGroups = memRaw.map((g) => g.filter((x) => x[0] !== "-")), memMinus = memRaw.map((g) => g.filter((x) => x[0] === "-").map((x) => x.slice(1)));
     let memHist = false;
     /* AN EXTENT AS A MEMBERS GROUP (2026-11-19, on request: gr-231's window "must show the borders of the whole Spartan state"; docs/atlas-v2-card-windows.md "An extent as a members
@@ -615,7 +618,7 @@
       ctx.save(); ctx.font = posterFont(W); ctx.textAlign = "center"; ctx.textBaseline = "middle";
       extR.groups.forEach((g, i) => {
         const id = (memPaint[i] || []).find((x) => packOf(x)); if (!id || !g.rings.length) return;
-        const text = String((X.ids[id] || {}).name || "").trim(); if (!text) return;
+        const text = String(memLabels[i] || (X.ids[id] || {}).name || "").trim(); if (!text) return;
         // each ring on screen: its projected points (front side only) and its area
         const pieces = g.rings.map((ring) => {
           const pts = []; for (let j = 0; j < ring.length; j += 3) { const p = api.projectV(ring[j], ring[j + 1], ring[j + 2]); if (p[2] > 0.002) pts.push(p); }

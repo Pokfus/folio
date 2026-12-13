@@ -238,6 +238,9 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const jn = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.packNames && m._folioMap.packNames().length >= 2; }, null, { timeout: 60000 }).catch(() => {});
+  const jp = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.packNames ? m._folioMap.packNames().map((x) => x.n) : null; });
+  check("rm-343's two shades are named Roman Republic and Gaul, not the packs' own names", jp && jp.includes("Roman Republic") && jp.includes("Gaul") && !jp.some((x) => /before Caesar/.test(x)), JSON.stringify(jp));
   check("rm-343's map names Rome, the Rubicon and the five battles", ["Rome", "Rubicon", "Alesia", "Pharsalus", "Zela", "Thapsus", "Munda"].every((x) => jn.includes(x)), JSON.stringify(jn));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
