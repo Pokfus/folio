@@ -401,6 +401,22 @@ const srv = http.createServer((rq, rs) => {
   check("wh-182 points into the uruk-kings family and shows its tree", gi.family === "uruk-kings:gilgamesh" && gi.fam, JSON.stringify([gi.family, gi.fam]));
   check("wh-182 links Kish_(Sumer), Gilgamesh_and_Aga and Humbaba, not Starets", ["Kish_(Sumer)", "Gilgamesh_and_Aga", "Humbaba"].every((k) => gi.all.includes(k)) && !gi.all.includes("Starets"), JSON.stringify(gi.all));
   check("wh-182's Penn Museum sources go through the Wayback Machine", gi.sources, String(gi.sources));
+  /* 24. wh-183 (2026-12-13): the twelve tablets, the flood birds, red dots where copies were found, 1872 in the number section */
+  await open("wh-183");
+  const ep = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-183") || {}, loc = c.locator || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
+      pinned: /1872/.test(c.answerDate || ""), five: /five Sumerian poems/.test(c.abstract || ""),
+    };
+  });
+  check("wh-183's table: the twelve tablets, twelve rows", ep.label === "The twelve tablets" && ep.rows === 12, JSON.stringify([ep.label, ep.rows]));
+  check("wh-183 quotes the flood birds: I put forth a dove", /I put forth a dove/.test(ep.quote), ep.quote.slice(0, 60));
+  check("wh-183's map: no gold dot and four red dots", ep.roles === 0 && ep.dots === 4, JSON.stringify([ep.roles, ep.dots]));
+  check("wh-183 dates the flood tale's discovery and counts five Sumerian poems, as wh-182 does", ep.pinned && ep.five, JSON.stringify([ep.pinned, ep.five]));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");
