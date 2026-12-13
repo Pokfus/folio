@@ -101,7 +101,7 @@ async function view(page, lon, lat, k) {
   await page.evaluate(() => { document.body.classList.add("night"); document.querySelector(".atlas2").__atlas2.setLayers({ rivers: true, lakes: true, relief: true, countries: true, places: true, physical: true, cities: true, provinces: true, density: "dense" }); });
   await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.waterSettled() && c.labelsReady() && c.study.ready(); }, null, { timeout: 120000 });
   await sleep(300);   // the theme observer has re-read the tokens (the code before decision c reports no `dark`, and must reach the assertions below to fail on them)
-  await A(page, (c) => c.study.setMode("full")); await sleep(300);
+  await A(page, (c) => { c.study.setMode("full"); c.greyOpaque(true); }); await sleep(300);   // greyOpaque: the undiscovered names and marks whole (the page draws them at 50 %), so their colours read off the pixels
 
   console.log("\n\x1b[1m1) folio's night theme: the colours the page uses, per label class, against the halo, the land and the sea\x1b[0m\n");
   const byClass = new Map(), samples = new Map();

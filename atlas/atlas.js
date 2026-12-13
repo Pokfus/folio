@@ -297,7 +297,7 @@
   }
   // the legend (Phase 1c): borders, provinces, the three name groups, cities, rivers, lakes, relief with its
   // strength, graticule, label density — remembered per reader, behind try/catch like every localStorage read
-  const DEFAULT_LAYERS = { borders: true, provinces: true, countries: true, places: true, physical: true, cities: true, rivers: true, lakes: true, relief: false, strength: 0.7, graticule: false, density: "normal", peoples: "linked", biomes: true, undiscovered: true };   // undiscovered (2026-12-13): the Personal view greys the places not yet discovered, or (off) hides them
+  const DEFAULT_LAYERS = { borders: true, provinces: true, countries: true, places: true, physical: true, cities: true, rivers: true, lakes: true, relief: false, strength: 0.7, graticule: false, density: "normal", peoples: "linked", biomes: true, undiscovered: false };   // undiscovered (2026-12-13): on, the Personal view shows the places not yet discovered in grey at half opacity; off (the default since the owner's second look) it hides them
   function loadLayers() {
     try { const v = JSON.parse(localStorage.getItem(LAYERS_KEY) || "null"); if (v && typeof v === "object") { const o = Object.assign({}, DEFAULT_LAYERS, v); if (!/^(sparse|normal|dense)$/.test(o.density)) o.density = "normal"; if (!/^(off|linked|all)$/.test(o.peoples)) o.peoples = "linked"; delete o.wars; delete o.fronts; return o; } } catch (e) {}   /* 2026-10-19: wars left the Atlas page: a saved Wars or front-line choice is dropped */
     return Object.assign({}, DEFAULT_LAYERS);
@@ -334,7 +334,7 @@
           <div class="atlas2-study-top">
             <div class="atlas2-study-modes" role="radiogroup" aria-label="Atlas view">
               <button type="button" role="radio" aria-checked="true" data-mode="map" title="The standard map" disabled>Standard</button>
-              <button type="button" role="radio" aria-checked="false" data-mode="personal" title="Your Atlas: the places of the cards you have studied, and the places still to discover in grey" disabled>Personal</button>
+              <button type="button" role="radio" aria-checked="false" data-mode="personal" title="Your Atlas: the places of the cards you have studied (the Legend's Undiscovered places adds the rest, in faint grey)" disabled>Personal</button>
             </div>
             <button type="button" class="atlas2-study-play" hidden aria-label="Play your cards in order" title="Play your cards in order: the cards you have studied, oldest first, a few seconds each"><i aria-hidden="true">▶</i><span class="atlas2-study-play-t">Play your cards in order</span></button>
             <button type="button" class="atlas2-study-toggle" aria-expanded="false" aria-controls="atlas2-study-details" aria-label="Show the collections" title="Show the collections" hidden><i aria-hidden="true"></i></button>
@@ -412,14 +412,14 @@
         </div>
         <div class="atlas2-sheet atlas2-intro" role="dialog" aria-labelledby="atlas2-intro-title" hidden>
           <div class="atlas2-sheet-head"><strong id="atlas2-intro-title">Your Personal Atlas</strong><button type="button" class="atlas2-sheet-close atlas2-intro-close" aria-label="Close">×</button></div>
-          <p class="atlas2-about-p">The Atlas opens on your <b>Personal Atlas</b>, which fills in as you study: every place a geography or history card teaches is marked in colour once you have reviewed that card, and the places still to discover are grey (the Legend's <b>Undiscovered places</b> hides them). <b>Standard</b> is the plain globe.</p>
+          <p class="atlas2-about-p">The Atlas opens on your <b>Personal Atlas</b>, which fills in as you study: every place a geography or history card teaches is marked in colour once you have reviewed that card, and the Legend's <b>Undiscovered places</b> adds, in faint grey, the places you have still to discover. <b>Standard</b> is the plain globe.</p>
           <button type="button" class="atlas2-btn atlas2-intro-ok">Got it</button>
         </div>
         <div class="atlas2-help">
           <button type="button" class="atlas2-btn atlas2-about-btn" aria-expanded="false" aria-controls="atlas2-about" aria-label="About this map" title="About this map">?</button>
           <div class="atlas2-sheet atlas2-about" id="atlas2-about" role="dialog" aria-labelledby="atlas2-about-title" hidden>
             <div class="atlas2-sheet-head"><strong id="atlas2-about-title">About this map</strong><button type="button" class="atlas2-sheet-close atlas2-about-close" aria-label="Close">×</button></div>
-            <p class="atlas2-about-p atlas2-about-use"><b>Folio’s Atlas.</b> Drag the globe, scroll or pinch to zoom, and tap any place for its card — a country’s story, a battle, a city, a people. The <b>year rail</b> along the bottom takes you back through the states the cards teach, as they stood. The switch at the top left — on a phone, under the menu button at the top right — chooses between the plain <b>Standard</b> map and <b>Personal</b>, your atlas: the places on the cards you have studied, with every other place any card is about in grey until you discover it (the Legend's <b>Undiscovered places</b> hides those); a place card lists its cards. Search (the magnifier on a phone) finds places, rivers, battles and states of any age. The same globe draws the maps on the cards and plays Find it.</p>
+            <p class="atlas2-about-p atlas2-about-use"><b>Folio’s Atlas.</b> Drag the globe, scroll or pinch to zoom, and tap any place for its card — a country’s story, a battle, a city, a people. The <b>year rail</b> along the bottom takes you back through the states the cards teach, as they stood. The switch at the top left — on a phone, under the menu button at the top right — chooses between the plain <b>Standard</b> map and <b>Personal</b>, your atlas: the places on the cards you have studied, and, with the Legend's <b>Undiscovered places</b> on, every other place any card is about in faint grey until you discover it; a place card lists its cards. Search (the magnifier on a phone) finds places, rivers, battles and states of any age. The same globe draws the maps on the cards and plays Find it.</p>
             <p class="atlas2-about-p">The present-day earth from open data: coastlines from OpenStreetMap, borders and places from Natural Earth, lakes from HydroLAKES, relief from ETOPO 2022, names checked against Wikidata. <a class="atlas2-about-credits" href="#credits">Sources and credits</a> lists every source with its licence.</p>
             <p class="atlas2-about-p atlas2-about-history">The years before today draw <b>the states Folio’s cards teach</b> and some others of their time that no card covers yet — their borders from Cliopatria (Seshat), conflated onto today’s coast — not every state of the period: plain land in a past year is a state not drawn yet, or one the source does not draw. A year shows the borders as they stood on <b>31 December</b> of that year.</p>
             <p class="atlas2-about-p atlas2-about-caution">Every border and coastline here is a reconstruction from those sources, drawn at the resolution each allows and as it stood on the day it was retrieved; a border is a guide to where a boundary runs, not a judgement on where it lies.</p>
@@ -2297,10 +2297,11 @@
     const haloWidthFor = (p) => (p.id === sel.id ? HALO_W_MAX : haloDark ? HALO_W_DARK : HALO_W);   // CSS px at Medium: the stroke's width, half of it showing round the glyph
     const markSprites = new Map(), MARK_SPRITE_MAX = 400;
     /* UNDISCOVERED, IN GREY (2026-12-13, on request: "all locations that the user has yet to discover … shall be grayed out"): on the Personal view with the Legend's
-       Undiscovered places on (the effective mode "full", set in applyStudy) every mark and name that is not the reader's own (flag 2) is grey — a mark's fill
-       `greyMarkCss`, as dark as the red by day and as light at night so it keeps the marks' 3:1 against the ground (test-atlas-mark-outline.js), a name `greyInkCss`,
+       Undiscovered places on (the effective mode "full", set in applyStudy; off by default) every mark and name that is not the reader's own (flag 2) is grey and drawn
+       at GREY_ALPHA (50 %) — a mark's fill `greyMarkCss`, the same light grey as its name (the owner's second look), a name `greyInkCss`,
        the ink moved toward the paper as far as it still reads 3:1 against the halo, the land and the sea (visibly grey; a name of the reader's own keeps 7:1). Standard and the Personal view without them are unchanged. */
-    let greyNow = false, greyMarkCss = "#595959", greyInkCss = "#6b6b6b";   // the study marks' glyph bitmaps (markSprite, below); cleared with the colours
+    let greyNow = false, greyMarkCss = "#7b7b7d", greyInkCss = "#7b7b7d";
+    let GREY_ALPHA = 0.5;   // the owner's second look (2026-12-13): an undiscovered mark and name are drawn at 50 % opacity (`greyOpaque(true)`, the suites only, draws them whole so a colour suite reads their pixels)   // the study marks' glyph bitmaps (markSprite, below); cleared with the colours
     function labelColours() {
       const { ink, paper, paper2, indigo, ochre, dark } = themeTokens();
       const hex = (c) => "#" + c.map((v) => Math.round(Math.max(0, Math.min(1, v)) * 255).toString(16).padStart(2, "0")).join("");
@@ -2334,7 +2335,6 @@
         for (let t = 0.05; t <= 0.6; t += 0.05) { const c = mix(base, paper, t); if (cr(c, paper) < 7.2 || cr(c, pal.land) < 4.7 || cr(c, pal.ocean) < 4.7) break; soft = c; }
         softCss = hex(soft);
       }
-      greyMarkCss = dark ? "#adadad" : "#595959";   // the red's luminance (#b22a20 ≈ 0.10, #ec9e97 ≈ 0.44), without its hue
       {
         const pal = readPalette(), lum = (c) => { const f = (v) => (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)); return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]); };
         const cr = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
@@ -2342,6 +2342,7 @@
         for (let t = 0.05; t <= 0.7; t += 0.05) { const c = mix(base, paper, t); if (cr(c, paper) < 3.1 || cr(c, pal.land) < 3.1 || cr(c, pal.ocean) < 3.1) break; g = c; }
         greyInkCss = hex(g);
       }
+      greyMarkCss = greyInkCss;   // the owner's second look (2026-12-13): a mark's grey is its name's light grey
       accentCss = hex(ochre);   // the fill of the reader's own marks (Phase 3b)
       markSprites.clear();   // the glyph sprites carry these colours (the frame gate, 2026-10-17)
       void paper2; void indigo;
@@ -2515,6 +2516,7 @@
       for (const g of L.markGroups) {
         const shape = g.shape, stack = g.stack, h = stack ? (shape === "square" ? A.squareHalf(half, LS) : A.ringHalf(half, LS)) : shape === "cross" ? A.battleHalf(PHONE, LS) : half * g.scale, lw = markLine(h), e = h + 1, idx = g.idx;   // the saltire is a battle in its own year: the large mark (2026-12-05)   // the drawn size (decision a, 2026-10-18): half for every class but the capital; a stack the ring's size, or the capital square's when its city is a capital (decision d); the outline follows it
         const sp = stack ? null : markSprite(shape, h, lw, g.mine, 0);   // a stack's sprite carries its count: fetched per mark
+        ctx.globalAlpha = greyNow && !g.mine ? GREY_ALPHA : 1;   // an undiscovered mark at half opacity (2026-12-13)
         for (let k = 0; k < idx.length; k++) {
           const i = idx[k], j = 3 * i, a0 = ax[j], a1 = ax[j + 1], a2 = ax[j + 2];
           const z = r6 * a0 + r7 * a1 + r8 * a2;
@@ -2533,6 +2535,7 @@
           ctx.drawImage(s.c, snap(x - s.half), snap(y - s.half), s.w, s.w);
         }
       }
+      ctx.globalAlpha = 1;
       L.ln = ln;
       if (hair.length) {   // drawn after the rings' blits in frame order, but a hairline is 1 px and ends at the ring's edge, so it never crosses a ring
         ctx.lineCap = "round";
@@ -2550,7 +2553,7 @@
         for (const k of faint) {
           const m = marks[li[k]], s = markSprite(m.shape, lh[k], markLine(lh[k]), m.st === 2, m.count || (m.members ? m.members.length : 0));
           const z = rot[6] * m.a[0] + rot[7] * m.a[1] + rot[8] * m.a[2];
-          ctx.globalAlpha = Math.max(0.05, Math.min(1, z / 0.2)); ctx.drawImage(s.c, snap(lx[k] - s.half), snap(ly[k] - s.half), s.w, s.w);
+          ctx.globalAlpha = Math.max(0.05, Math.min(1, z / 0.2)) * (greyNow && m.st !== 2 ? GREY_ALPHA : 1); ctx.drawImage(s.c, snap(lx[k] - s.half), snap(ly[k] - s.half), s.w, s.w);
         }
         ctx.globalAlpha = 1;
       }
@@ -2741,7 +2744,7 @@
         /* NOTHING IS MUTED (2026-10-29, the owner's phone: Rome "still displayed half-transparently on the personal atlas"). Phase 3b drew whatever was not the
            reader's at 0.4 in Personal; since decision a of 2026-10-18 Personal draws only what a studied card discovered, and the one thing left under the mute was
            a discovered state's period capital (Rome under the Roman Republic, no Rome card studied) — its square and name at 0.4. It is drawn like any other name */
-        ctx.globalAlpha = Math.min(1, z / 0.2);
+        ctx.globalAlpha = Math.min(1, z / 0.2) * (greyNow && p.st !== 2 && p.id !== sel.id ? GREY_ALPHA : 1);   // an undiscovered name (and its dot) at half opacity (2026-12-13)
         if (p.marker) drawMarker(ctx, p.marker[0] + dx, p.marker[1] + dy, p.marker[2], p.marker[3], p.id === sel.id, p);
         if (p.sprite) ctx.drawImage(p.sprite.c, p.sprite.x0 + dx, p.sprite.y0 + dy, p.sprite.w, p.sprite.h);
         const hit = [p.hit[0] + dx, p.hit[1] + dy, p.hit[2] + dx, p.hit[3] + dy];
@@ -3808,7 +3811,7 @@
       frame: () => [cssW, cssH],
       drawSamples: () => ({ labels: stats.labelDraw.slice(), marks: (stats.markDraw || []).slice() }),
       labels: () => L.placed, labelScale: () => LS, labelsLive: () => L.live, layoutSeq: () => L.seq, layoutNow: () => new Promise((res) => { layoutWaiters.push(res); requestLayout("test", true); }), labelsReady: () => gazInWorker && metricsSent > 0,
-      gazetteer: () => G, styles: STYLES, palette: () => palette, colours: () => ({ halo: haloCss, ink: inkCss, soft: softCss, softStyles: STYLES.filter((t) => t.soft).map((t) => t.id), water: waterCss, selected: selCss, selectedName: { ink: haloDark ? selCss : "#000000", halo: haloDark ? haloCss : SEL_HALO_DAY }, accent: accentCss, dark: haloDark, haloWidth: haloDark ? HALO_W_DARK : HALO_W, mark: markCss, markFill: greyNow ? greyMarkCss : markCss, markOwnFill: markCss, markGrey: greyMarkCss, greyInk: greyInkCss, grey: greyNow, markLine: haloCss, markLineWidth: haloDark ? HALO_W_DARK : HALO_W }),
+      gazetteer: () => G, styles: STYLES, palette: () => palette, greyOpaque: (on) => { GREY_ALPHA = on ? 1 : 0.5; invalidateLabels(); invalidate(); }, colours: () => ({ halo: haloCss, ink: inkCss, soft: softCss, softStyles: STYLES.filter((t) => t.soft).map((t) => t.id), water: waterCss, selected: selCss, selectedName: { ink: haloDark ? selCss : "#000000", halo: haloDark ? haloCss : SEL_HALO_DAY }, accent: accentCss, dark: haloDark, haloWidth: haloDark ? HALO_W_DARK : HALO_W, mark: markCss, markFill: greyNow ? greyMarkCss : markCss, markOwnFill: markCss, markGrey: greyMarkCss, greyInk: greyInkCss, grey: greyNow, greyAlpha: GREY_ALPHA, markLine: haloCss, markLineWidth: haloDark ? HALO_W_DARK : HALO_W }),
       select: selectById, selectedId: () => sel.id, stack: () => sel.stack.map((r) => r.id), selection: () => ({ id: sel.id, ent: time.selected, faces: selectedFaces(), rings: selRings && selRings.faces.every((f) => selectedFaces().indexOf(f) >= 0) ? selRings.rings.length : 0, points: selRings ? selRings.rings.reduce((n, r) => n + r.length / 3, 0) : 0, level: selRings ? selRings.level : null, gold: SEL_GOLD }), stackAt: (x, y) => stackAt(x, y).map((r) => r.id), pickAt, hitAt: (x, y) => hitAt(x, y).map((h) => h.p.id), clearSelection,
       card: () => ({ open: cardOpen, id: cardRow ? cardRow.id : null, title: cardTitle.textContent, snap: PHONE && cardOpen ? sheetSnap : null }), sheetSnap: (k) => setSnap(k), sheetHeights: () => (PHONE ? sheetHeights() : null),
       search: (q) => runSearch(q).map((r) => r.id), chooseResult, flyTo, flyToRow: (id, open) => { const r = G.byId.get(id); if (r) flyToRow(r, open); return !!r; }, flying: () => !!flying,

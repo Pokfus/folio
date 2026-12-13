@@ -103,13 +103,13 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     const { ctx, page, errors } = await open(browser, []);
     const s0 = await study(page);
     check("the panel is there, with two radios named Standard and Personal (2026-12-13: Map renamed, Full folded into Personal)", JSON.stringify(await page.$$eval(".atlas2-study [role=radio]", (b) => b.map((x) => x.textContent.trim()))) === '["Standard","Personal"]');
-    check("a reader with no cards opens on the Personal view with the undiscovered places (effective mode full), every place grey", s0.mode === "full" && (await A(page, (c) => c.study.view())) === "personal" && s0.flags.length > 0 && s0.flags.every(([, f]) => f === 1) && (await A(page, (c) => c.colours().grey)) === true, JSON.stringify(s0.mode));
-    check("the Legend carries the Undiscovered places switch, on", await page.$eval('.atlas2-sheet [data-layer="undiscovered"]', (i) => i.checked && !i.disabled));
+    check("a reader with no cards opens on the Personal view without the undiscovered places (off by default, the owner's second look of 2026-12-13): empty, no study mark", s0.mode === "personal" && (await A(page, (c) => c.study.view())) === "personal" && s0.flags.length === 0 && (await marks(page)).length === 0 && (await A(page, (c) => c.colours().grey)) === false, JSON.stringify(s0.mode));
+    check("the Legend carries the Undiscovered places switch, off", await page.$eval('.atlas2-sheet [data-layer="undiscovered"]', (i) => !i.checked && !i.disabled));
     await page.$eval('.atlas2-sheet [data-layer="undiscovered"]', (i) => i.click()); await sleep(250);   // the checkbox itself (a click fires its change)
-    const s0b = await study(page);
-    check("…and turning it off leaves the Personal Atlas of the studied places only: empty, no study mark", s0b.mode === "personal" && s0b.flags.length === 0 && (await marks(page)).length === 0 && (await A(page, (c) => c.colours().grey)) === false, s0b.mode);
+    const s0b = await study(page), cg = await A(page, (c) => c.colours());
+    check("…turning it on draws every place any card is about, grey (the mark's grey the name's) at 50 % opacity", s0b.mode === "full" && s0b.flags.length > 0 && s0b.flags.every(([, f]) => f === 1) && cg.grey === true && cg.markGrey === cg.greyInk && cg.greyAlpha === 0.5, JSON.stringify({ mode: s0b.mode, grey: cg.grey, mark: cg.markGrey, ink: cg.greyInk, a: cg.greyAlpha }));
     await page.$eval('.atlas2-sheet [data-layer="undiscovered"]', (i) => i.click()); await sleep(250);
-    check("…and on again, the grey places are back", (await study(page)).mode === "full");
+    check("…and off again, they are gone", (await study(page)).mode === "personal" && (await marks(page)).length === 0);
     // the first visit's note (showIntro): shown once, under the study panel, saying the Personal Atlas fills in as the reader studies
     const intro = await page.evaluate(() => { const n = document.querySelector(".atlas2-intro"); if (!n || n.hidden) return null; const r = n.getBoundingClientRect(), p = document.querySelector(".atlas2-study").getBoundingClientRect(); return { text: n.textContent.replace(/\s+/g, " ").trim(), under: r.top >= p.bottom && Math.abs(r.left - p.left) < 2, remembered: localStorage.getItem("folio.atlas2.intro") }; });
     check("…and a note explains that the Personal Atlas fills in as the reader studies geography and history cards", !!intro && /Personal Atlas/.test(intro.text) && /fills in as you study/.test(intro.text) && /geography or history card/.test(intro.text), intro && intro.text);
@@ -148,10 +148,8 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
   {
     const { ctx, page, errors } = await open(browser, READER_ALL);
     infoMap = await A(page, (c) => { const o = {}; for (const cid of c.study.index().cardIds) o[cid] = c.study.info(cid); return o; });
-    check("a reader with cards opens on their Personal view, the undiscovered places in grey", (await study(page)).mode === "full" && (await A(page, (c) => c.study.view())) === "personal");
-    await A(page, (c) => c.study.setMode("personal")); await sleep(250);
     const s = await study(page);
-    check("…and with the Legend's switch off it is the Personal Atlas of their places only", s.mode === "personal", s.mode);
+    check("a reader with cards opens on their Personal Atlas of their places only (Undiscovered places off by default)", s.mode === "personal" && (await A(page, (c) => c.study.view())) === "personal", s.mode);
     const want = AS.summary(st, "personal", expectFlags("personal", [], infoMap));
     check("the count line is exactly the sentence the data gives: \"" + want.text + "\"", (await panelText(page, ".atlas2-study-sum")) === want.text, await panelText(page, ".atlas2-study-sum"));
     check("the honest note says how many of their cards have no place on the map yet: \"" + want.note + "\"", (await panelText(page, ".atlas2-study-note")) === want.note, await panelText(page, ".atlas2-study-note"));

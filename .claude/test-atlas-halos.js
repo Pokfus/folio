@@ -52,7 +52,7 @@ async function open(browser, theme) {
   await page.waitForSelector(".atlas2[data-ready='1']", { timeout: 120000 });
   if (theme === "dark") { await page.evaluate(() => document.body.classList.add("night")); await sleep(300); }
   await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.waterSettled() && c.labelsReady() && c.study.ready(); }, null, { timeout: 120000 });
-  await A(page, (c) => c.study.setMode("full")); await sleep(300);
+  await A(page, (c) => { c.study.setMode("full"); c.greyOpaque(true); }); await sleep(300);   // greyOpaque: the undiscovered names and marks whole (the page draws them at 50 %), so their colours read off the pixels
   return { ctx, page, errors };
 }
 async function view(page, lon, lat, k, year) {
