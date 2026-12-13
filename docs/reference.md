@@ -5737,7 +5737,15 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   like every game's card → term question; `data-tlterm`, wired in `mountCardTimelines`), and only a card with no
   term of its own falls back to a `data-kin` button that opens the card. The card's own name is never a control.
   THE SECTION SITS BELOW THE ATLAS BOX (Oct 2026, on request), between the locator and the Nearby rail, which
-  moved down with it. THE EDITOR'S SWITCH: the meta row's `timelines` select (`#adminTlMode`: not on timelines /
+  moved down with it. **SUPERSEDED 2026-12-13, on request ("move it to just below the main answer box … ensure that on all cards with a
+  timeline, all timeline items within the entire collection are always displayed")**: the section is emitted directly after
+  the answer box (before the reader's note), and `cardTimelineItems` returns the WHOLE pool — no three-and-three, no
+  `.outer`. `tlLayout` lays it left to right in date order: a base scale from the median gap between starts, every gap
+  capped at `TL_GAP_MAX` px (a gap shortened to under half shows a `.tl-break` on the axis), `TL_LANES` (4) lanes, and a
+  name with no free lane pushes everything after it right; time maps to x piecewise-linearly through the marks, so bars and
+  ticks (`tlTicks`, a step per segment) agree with the names; a bar that would run under the next name in its lane stops
+  short with the `.clip` arrow. The rail scrolls sideways (`tlDrag`), opened on the card's own mark; a collection too small
+  to fill the box is spread across it. Re-run after touching: `test-card-timeline.js`. THE EDITOR'S SWITCH: the meta row's `timelines` select (`#adminTlMode`: not on timelines /
   an event / a period, with the date boxes that follow it) writes the delta `ADMIN_EDITS.cardTimeline[id]` —
   "none" takes a shipped card off every timeline, an object sets its dates, no key means as shipped — which
   `cardTimelineField` resolves ahead of the shipped field and `serializeCardData` bakes into `timeline` on the
