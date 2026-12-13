@@ -10,6 +10,8 @@
      and says that only the recorded relations are shown (Mars's own tree is not researched);
    · rm-430 (Claudius) and rm-384 (Cleopatra) are one family: from Claudius, Antonia Minor → Mark Antony reaches Cleopatra's twins;
    · a card with no pointer (rm-001) has no section; on a phone the section is never wider than the card (it scrolls inside);
+   · the focus's name is not repeated above the tree: the centre name is its glossary link;
+   · on a desktop a mouse drags a wide tree sideways (famMount's drag, `.fx-wide`), and the drag is not a click;
    · no page error.
        NODE_PATH=… node .claude/test-family-explorer.js
    Re-run after touching cardFamilyHTML, mountCardFamily, famMount, famGraph, famRelation, famLines, families.js or the `.card-family`
@@ -63,6 +65,14 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   check("Mars's parents are Jupiter and Juno, married (double line)", JSON.stringify(r.parents) === '["Jupiter","Juno"]' && r.wed && r.dbl === 2, JSON.stringify(r.parents) + " dbl=" + r.dbl);
   check("Mars's children include Romulus and Remus", r.kids.includes("Romulus") && r.kids.includes("Remus"), JSON.stringify(r.kids));
   check("the line above names Mars Jupiter's child", /Jupiter's child/.test(r.info), r.info);
+  /* the focus's name is not repeated above the tree; the centre name is the glossary link (2026-12-13) */
+  const fl = await page.evaluate(() => { const sec = document.querySelector(".card-family"), f = sec.querySelector(".fx-focus");
+    return { infoTip: !!sec.querySelector(".fx-info .ttip"), infoName: /^\s*Mars\b/.test((sec.querySelector(".fx-info") || {}).textContent || ""), tag: f.tagName, tip: (f.querySelector(".ttip") || { dataset: {} }).dataset.k || "" }; });
+  check("the line above no longer carries the focus's name or a glossary link", !fl.infoTip && !fl.infoName, JSON.stringify(fl));
+  check("the centre name is the glossary link, not a button", fl.tag === "DIV" && !!fl.tip, fl.tag + " " + fl.tip);
+  await page.locator(".card-family .fx-focus .ttip").click(); await page.waitForTimeout(400);
+  check("…and a click on it opens the glossary window", await page.evaluate(() => !!document.querySelector(".gloss-win")));
+  await page.keyboard.press("Escape"); await page.waitForTimeout(300);
   check("Mars has a card of its own to open", r.card === "rm-908", r.card);
   await page.locator(".card-family .fx-reset").click(); await page.waitForTimeout(450);
   r = await read(page);
@@ -92,6 +102,20 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   const fv = await phone.evaluate(() => { const f = document.querySelector(".card-family .fx-focus").getBoundingClientRect(), s = document.querySelector(".card-family .fx-scroll").getBoundingClientRect(); return f.left >= s.left - 1 && f.right <= s.right + 1; });
   check("phone: the focus is in view when the tree is wider than the card", fv);
   if (process.env.SHOT) { await phone.locator(".card-family").screenshot({ path: process.env.SHOT + "-phone.png" }); await page.goto("about:blank"); await open(page, "gr-897"); await page.locator(".card-family").screenshot({ path: process.env.SHOT + "-desk.png" }); }
+  /* a MOUSE drags a wide tree sideways, and the drag is not also a click on the name it began on (2026-12-13) */
+  const desk = await browser.newPage({ viewport: { width: 1100, height: 900 } });
+  desk.on("pageerror", (e) => errs.push(String(e)));
+  await open(desk, "rm-904");
+  await desk.evaluate(() => document.querySelector(".fx-scroll").scrollIntoView({ block: "center" }));
+  const wide = await desk.evaluate(() => { const s = document.querySelector(".fx-scroll"); return { wide: s.classList.contains("fx-wide"), left: s.scrollLeft }; });
+  const fb = await desk.locator(".card-family .fx-focus").boundingBox();
+  await desk.mouse.move(fb.x + fb.width / 2, fb.y + fb.height / 2); await desk.mouse.down();
+  for (let i = 1; i <= 8; i++) await desk.mouse.move(fb.x + fb.width / 2 - i * 15, fb.y + fb.height / 2);
+  await desk.mouse.up(); await desk.waitForTimeout(300);
+  const dr = await desk.evaluate(() => ({ left: document.querySelector(".fx-scroll").scrollLeft, focus: document.querySelector(".fx-focus .fx-nm").textContent }));
+  check("desktop: a wide tree is marked scrollable (visible bar, grab cursor)", wide.wide);
+  check("desktop: a mouse drag scrolls the tree sideways", dr.left >= wide.left + 100, wide.left + " → " + dr.left);
+  check("desktop: the drag does not click the name it began on", dr.focus === "Jupiter", dr.focus);
   check("no page errors", !errs.length, errs.join(" | "));
   await browser.close();
   console.log("\n" + pass + " passed, " + fail + " failed");

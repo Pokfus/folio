@@ -49358,9 +49358,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const rel = x === home ? "" : famRelation(g, home, x);
       const own = (g.cards[x] || []).filter((cid) => cid !== cardId);
       const ownCard = own.find((cid) => cid.split("-")[0] === cardId.split("-")[0]) || own[0];
-      head += '<p class="fx-info"><b>' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + "</b>" +
-        (p.note ? '<span class="fx-pnote"> · ' + esc(p.note) + "</span>" : "") + (rel ? " — " + esc(rel) : "") +
-        (ownCard ? ' <button type="button" class="fx-card" data-kin="' + esc(ownCard) + '">Open card</button>' : "") + "</p>";
+      /* the focus's NAME is not repeated here: the name in the centre of the tree is the glossary link (2026-12-13, on request) */
+      const said = [p.note ? '<span class="fx-pnote">' + esc(p.note) + "</span>" : "", rel ? esc(rel) : ""].filter(Boolean).join(" · ");
+      if (said || ownCard) head += '<p class="fx-info">' + said +
+        (ownCard ? (said ? " " : "") + '<button type="button" class="fx-card" data-kin="' + esc(ownCard) + '">Open card</button>' : "") + "</p>";
       // parents
       const ps = parentsOf(x);
       let pr = "";
@@ -49405,7 +49406,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         '<div class="fx-scroll"><div class="fx-stage' + (anim ? " fx-in" : "") + '">' +
           '<div class="fx-row fx-par">' + pr + "</div>" +
           '<div class="fx-row fx-mid"><div class="fx-side fx-l">' + (sib.length ? '<span class="fx-k">Siblings</span>' + sib.map((s) => btn(s, "fx-small")).join("") : "") + "</div>" +
-            btn(x, "fx-focus") +
+            /* the focus is not a button (a click on it went nowhere); its name is the glossary link where the person has a term */
+            '<div class="fx-n fx-focus" tabindex="-1"><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + "</span></div>" +
             '<div class="fx-side fx-r">' + (wed.length ? '<span class="fx-k">Married</span>' + wed.map(([b, u]) => btn(b, "fx-small", u.note || "", { label: "= " + nm(b) })).join("") : "") + "</div></div>" +
           (kidsHTML ? '<div class="fx-row fx-down">' + kidsHTML + "</div>" : '<div class="fx-row fx-down"><span class="fx-empty">no children recorded</span></div>') +
         "</div></div>" +
@@ -49417,6 +49419,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          children of Jupiter's first partner and none of Jupiter) */
       const sc = box.querySelector(".fx-scroll"), fo = box.querySelector(".fx-focus");
       if (sc && fo && sc.scrollWidth > sc.clientWidth) sc.scrollLeft = Math.max(0, fo.offsetLeft + fo.offsetWidth / 2 - sc.clientWidth / 2);
+      markWide();
       if (anim) requestAnimationFrame(() => { const st = box.querySelector(".fx-stage"); if (st) st.classList.remove("fx-in"); });
     };
     box.addEventListener("click", (e) => {
@@ -49435,8 +49438,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         draw(true);
       }
     });
+    /* a wide family scrolls sideways under a finger or a trackpad, but a MOUSE had no way to (2026-12-13, on request: "horizontal
+       scrolling is not enabled within the family tree panel") — its wheel scrolls the page and an overlay scrollbar is invisible. So a
+       mouse drags the tree sideways (`fx-drag`), and a drag of more than a few pixels is not also a click on the name it ended on. */
+    let drag = null, dragged = false;
+    function markWide() { const sc = box.querySelector(".fx-scroll"); if (sc) sc.classList.toggle("fx-wide", sc.scrollWidth > sc.clientWidth + 1); }
+    box.addEventListener("pointerdown", (e) => {
+      if (e.pointerType !== "mouse" || e.button !== 0) return;
+      const sc = e.target.closest(".fx-scroll");
+      if (!sc || sc.scrollWidth <= sc.clientWidth) return;
+      drag = { sc, x: e.clientX, left: sc.scrollLeft, id: e.pointerId, moved: false }; dragged = false;
+    });
+    box.addEventListener("pointermove", (e) => {
+      if (!drag || e.pointerId !== drag.id) return;
+      const dx = e.clientX - drag.x;
+      if (!drag.moved && Math.abs(dx) < 5) return;
+      if (!drag.moved) { drag.moved = true; drag.sc.classList.add("fx-dragging"); try { drag.sc.setPointerCapture(e.pointerId); } catch (_) {} }
+      drag.sc.scrollLeft = drag.left - dx;
+      e.preventDefault();
+    });
+    const endDrag = (e) => {
+      if (!drag || (e && e.pointerId !== drag.id)) return;
+      dragged = drag.moved; drag.sc.classList.remove("fx-dragging"); drag = null;
+      if (dragged) setTimeout(() => { dragged = false; }, 0);
+    };
+    box.addEventListener("pointerup", endDrag); box.addEventListener("pointercancel", endDrag);
+    box.addEventListener("click", (e) => { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);
     draw(false);
-    if (window.ResizeObserver) { const ro = new ResizeObserver(() => { if (!sec.isConnected) { ro.disconnect(); return; } if (lines) lines(); }); ro.observe(box); }
+    if (window.ResizeObserver) { const ro = new ResizeObserver(() => { if (!sec.isConnected) { ro.disconnect(); return; } if (lines) lines(); markWide(); }); ro.observe(box); }
   }
   // a family source is a card-source string: the same markup the card's own list carries, its URL made a link
   /* the family's sources into the card's own Sources section, and their markers on the Family label (cardFamilySources) */
