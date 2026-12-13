@@ -265,7 +265,7 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const rbm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card"); return { routes: h ? h.getAttribute("data-map-routes").split(";").length : 0, roadPts: h ? h.getAttribute("data-map-routes").trim().split(/\s+/).length : 0, coursePts: h && h.getAttribute("data-map-course") ? h.getAttribute("data-map-course").trim().split(/\s+/).length : 0, ownRiver: m && m._folioMap ? m._folioMap.boxes().names.some((x) => x.text === "Rubicon" && x.own) : false, names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
-  check("rm-359's map draws the march from Ravenna across the Rubicon to Ariminum", rbm.routes === 1 && ["Rubicon", "Ravenna", "Ariminum"].every((x) => rbm.names.includes(x)), JSON.stringify(rbm));
+  check("rm-359's map draws the march from Ravenna across the Rubicon to Ariminum, and on by Corfinium and Brundisium to Rome (2026-12-13, on request)", rbm.routes === 3 && ["Rubicon", "Ravenna", "Ariminum", "Corfinium", "Brundisium", "Rome"].every((x) => rbm.names.includes(x)), JSON.stringify(rbm));
   check("rm-359's Rubicon is a traced line named as the card's own river, and the road follows the Via Popillia's bends (2026-12-13, on request)", rbm.coursePts >= 40 && rbm.ownRiver && rbm.roadPts >= 20, JSON.stringify(rbm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
