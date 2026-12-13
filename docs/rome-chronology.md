@@ -596,7 +596,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Macro: prefect / died | 31 – 38 CE / 38 CE | `rm-424` |
 | Tiberius on Capreae | 27 – 37 CE | `rm-425` |
 | maiestas: the lex Appuleia / revived / revived by Gaius | 100 BCE / 15 CE / 39 CE (the Loeb translator's margin) | `rm-426` |
-| Caligula: born / reigned / killed | 31 August 12 CE / 37 – 41 CE / 24 January 41 CE | `rm-427` |
+| Caligula: born / reigned / killed | 31 August 12 CE / 18 March 37 – 41 CE / 24 January 41 CE | `rm-427` |
 | Cassius Chaerea: the Rhine mutiny / executed | 14 CE (Tacitus's mention) / 41 CE | `rm-429` |
 | Claudius: born / reigned / died | 1 August 10 BCE / 41 – 54 CE / 13 October 54 CE | `rm-430` |
 | the donativum: first promised / Nero's | 41 CE / 54 CE | `rm-431` |

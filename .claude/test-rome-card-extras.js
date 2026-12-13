@@ -27,6 +27,8 @@
         section; Pelusium, Rome, Tarsus and Actium as red dots round Alexandria; a 960px picture; truth, chronology and Ethiopia link nothing.
      rm-387 (Battle of Actium): an Overview from Plutarch; the battle line as a table; Plutarch's Antony 66; the campaign's places as red
         dots; Ships and Result rows gone from the number section; a 960px picture; horse, treaty and water link nothing.
+     rm-427 (Caligula): four years in power as a table; Suetonius's "monster" (Caligula 22); the reign from 18 March 37; Antium a plain red
+        dot with Capri, Baiae, Lugdunum, the North Sea shore and Jerusalem; a 960px picture; the Roman Senate, Republic and Britain linked.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -351,6 +353,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const acm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-387's map adds the campaign's places as red dots round Actium", ["Actium", "Patrae", "Corinth", "Brundisium", "Taenarum"].every((x) => acm.includes(x)), JSON.stringify(acm));
+
+  await open("rm-427");
+  const Cg = await facts();
+  check("rm-427 has four years in power, 37 to 41 CE", Cg.label === "Four years in power" && Cg.rows.map((r) => r[0]).join() === "37 CE,38 CE,39 CE,40 CE,41 CE" && Cg.cellFn >= 5, JSON.stringify(Cg.rows.map((r) => r[0])));
+  check("rm-427's Senate, Republic and Britain open the Roman ones; chronology, autocrat and Naples link nothing", ["Senate=Roman_Senate", "Republic=Roman_Republic", "Britain=Roman_Britain"].every((x) => Cg.links.includes(x)) && !Cg.links.concat(Cg.cellLinks).some((x) => /=(Senate|Republic|Great_Britain|Chronology|Autocracy|Naples)$/.test(x)) && Cg.cellLinks.includes("Cassius Chaerea=Cassius_Chaerea"), JSON.stringify(Cg.links));
+  check("rm-427 quotes Suetonius's monster (Caligula 22)", /rather a monster than a man/.test(Cg.quote), Cg.quote.slice(0, 80));
+  check("rm-427's picture is the 960px thumbnail", /\/960px-/.test(Cg.img), Cg.img);
+  check("rm-427's reign starts on 18 March 37 CE", await page.evaluate(() => /18 March 37 – 24 January 41 CE/.test(document.querySelector("#cpgBack .dt").textContent)));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cgm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-427's map marks the places of his reign round Rome", ["Rome", "Lugdunum", "Jerusalem"].every((x) => cgm.includes(x)), JSON.stringify(cgm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
