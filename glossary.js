@@ -15541,7 +15541,11 @@ window.GLOSSARY = {
 "Assur": "",
 "Harran": "",
 "Arameans": "",
-"Middle_chronology": ""
+"Middle_chronology": "",
+"Weld-Blundell_Prism": "",
+"Kish_(Sumer)": "",
+"Gilgamesh_and_Aga": "",
+"Ninsun": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33406,7 +33410,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Assur": ["Aššur","Ashur"],
 "Harran": ["Carrhae"],
 "Arameans": ["Aramaeans"],
-"Middle_chronology": ["middle chronology"]
+"Middle_chronology": ["middle chronology"],
+"Weld-Blundell_Prism": ["Weld-Blundell prism"],
+"Kish_(Sumer)": ["Kish"],
+"Gilgamesh_and_Aga": ["Gilgamesh and Agga","Gilgamesh and Aga of Kish"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -33749,7 +33756,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Zero": true,
 "Yari": true,
 "Tanegashima_(gun)": true,
-"Nanbanjin": true
+"Nanbanjin": true,
+"Kish_(Sumer)": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -49294,7 +49302,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Assur": ["place","city","mesopotamia","assyria"],
 "Harran": ["place","city","mesopotamia","assyria"],
 "Arameans": ["people","syria","iron age","mesopotamia"],
-"Middle_chronology": ["concept","chronology","mesopotamia","archaeology"]
+"Middle_chronology": ["concept","chronology","mesopotamia","archaeology"],
+"Weld-Blundell_Prism": ["artefact","mesopotamia","writing","museum"],
+"Kish_(Sumer)": ["place","city","mesopotamia","sumer"],
+"Gilgamesh_and_Aga": ["literature","sumer","poem","mythology"],
+"Ninsun": ["deity","goddess","mesopotamia","sumer"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

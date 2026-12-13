@@ -381,6 +381,26 @@ const srv = http.createServer((rq, rs) => {
   check("wh-171's map keeps its shaded region and adds seven red city dots, the rivers as labels", me.area && me.roles === 0 && me.dots === 7 && me.labels.join() === "Euphrates,Tigris", JSON.stringify([me.area, me.roles, me.dots, me.labels]));
   check("wh-171 has four number rows", me.rowsDate === 4, String(me.rowsDate));
   check("wh-171 links Assur, Harran, Arameans and Middle_chronology, not Battle_of_Gaugamela, Water or Mediterranean", ["Assur", "Harran", "Arameans", "Middle_chronology"].every((k) => me.all.includes(k)) && !["Battle_of_Gaugamela", "Water", "Mediterranean"].some((k) => me.all.includes(k)), JSON.stringify(me.all));
+  /* 23. wh-182 (2026-12-13): the five Sumerian poems, the epic on mortality, red city dots, a family tree, the new terms, not the Orthodox elder */
+  await open("wh-182");
+  const gi = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-182") || {}, loc = c.locator || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
+      family: c.family || "", fam: !!document.querySelector("#cpgBack .card-family"),
+      sources: (c.sources || []).filter((s) => /penn\.museum/.test(s)).every((s) => /web\.archive\.org/.test(s)),
+    };
+  });
+  check("wh-182's table: the five Sumerian poems, five rows", gi.label === "The five Sumerian poems" && gi.rows === 5, JSON.stringify([gi.label, gi.rows]));
+  check("wh-182 quotes the epic: the life which thou seekest", /the life which thou seekest/.test(gi.quote), gi.quote.slice(0, 60));
+  check("wh-182's map: no gold dot and four red city dots", gi.roles === 0 && gi.dots === 4, JSON.stringify([gi.roles, gi.dots]));
+  check("wh-182 points into the uruk-kings family and shows its tree", gi.family === "uruk-kings:gilgamesh" && gi.fam, JSON.stringify([gi.family, gi.fam]));
+  check("wh-182 links Kish_(Sumer), Gilgamesh_and_Aga and Humbaba, not Starets", ["Kish_(Sumer)", "Gilgamesh_and_Aga", "Humbaba"].every((k) => gi.all.includes(k)) && !gi.all.includes("Starets"), JSON.stringify(gi.all));
+  check("wh-182's Penn Museum sources go through the Wayback Machine", gi.sources, String(gi.sources));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");
