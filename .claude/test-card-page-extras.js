@@ -449,6 +449,7 @@ const srv = http.createServer((rq, rs) => {
       fn3: /data-fn="3"/.test(c.abstract || ""),
       dates: ["3100", "2686", "2055", "1550"].every((y) => (c.answerDate || "").includes(y)),
       sources: [3, 4].every((i) => /web\.archive\.org\/web\/\d+\/https:\/\/www\.penn\.museum\//.test((c.sources || [])[i] || "")),
+      img: (c.image || {}).src || "",
     };
   });
   check("wh-201's table: the periods of Egyptian history, nine rows", ae.label === "The periods of Egyptian history" && ae.rows === 9, JSON.stringify([ae.label, ae.rows]));
@@ -457,6 +458,28 @@ const srv = http.createServer((rq, rs) => {
   check("wh-201's map: Thebes the capital's square, four red dots, on the New Kingdom of 1360 BCE", ae.role === "capital" && ae.name === "Thebes" && ae.dots === 4 && !ae.area && ae.year === -1360 && ae.ids.join() === "pol:egypt_new_kingdom", JSON.stringify([ae.role, ae.name, ae.dots, ae.area, ae.year, ae.ids]));
   check("wh-201 cites the 2025 radiocarbon study and keeps its number section", ae.fn3 && ae.dates, JSON.stringify([ae.fn3, ae.dates]));
   check("wh-201's Penn Museum sources go through the Wayback Machine", ae.sources, String(ae.sources));
+  check("wh-201's picture is Luxor Temple at Thebes, not the Giza photo eg-091 carries", /Templo_de_Luxor/.test(ae.img), ae.img.slice(-80));
+  /* 27. wh-206 (2026-12-13): Egypt's four scripts, Herodotus 2.36 on the two kinds of writing, red dots at Abydos, Philae and Rosetta, the earliest and last dates, the glossary links */
+  await open("wh-206");
+  const eh = await page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const c = (window.CARD_DATA || []).find((x) => x.id === "wh-206") || {}, loc = c.locator || {};
+    return {
+      label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
+      all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
+      quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
+      roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).map((a) => a.name).join(),
+      win: !!document.querySelector("#cpgBack .card-loc"),
+      dates: ["3320 BCE", "394 CE", "1822"].every((y) => (c.answerDate || "").includes(y)),
+      nsrc: (c.sources || []).length,
+    };
+  });
+  check("wh-206's table: Egypt's four scripts, four rows", eh.label === "Egypt's four scripts" && eh.rows === 4, JSON.stringify([eh.label, eh.rows]));
+  check("wh-206 quotes Herodotus: one is called sacred, the other demotic", /one is called sacred, the other demotic/.test(eh.quote), eh.quote.slice(0, 60));
+  check("wh-206's map: red dots at Abydos, Philae and Rosetta, no gold dot", eh.win && eh.roles === 0 && eh.dots === "Abydos,Philae,Rosetta", JSON.stringify([eh.win, eh.roles, eh.dots]));
+  check("wh-206's number section: earliest signs, last inscription, deciphered", eh.dates, String(eh.dates));
+  check("wh-206 links Tomb_U-j, Philae, Champollion, Hieratic, Demotic, Determinative and Ptolemaic_hieroglyphs", ["Tomb_U-j", "Philae", "Jean-François_Champollion", "Hieratic", "Demotic", "Determinative", "Ptolemaic_hieroglyphs"].every((k) => eh.all.includes(k)), JSON.stringify(eh.all));
+  check("wh-206 has 11 sources (Campagno and Díaz-Iglesias dropped; Bandy, Johnson, Wilfong and JSTOR Daily added)", eh.nsrc === 11, String(eh.nsrc));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed");
