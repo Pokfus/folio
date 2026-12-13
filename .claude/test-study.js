@@ -102,7 +102,7 @@ check("a reader with several, none of which has a place, is told so", /^None of 
 check("a reader with no cards gets the honest empty state and no count line", (() => { const s0 = AS.summary(AS.studied(idx, []), "personal", new Map()); return /haven’t studied any cards yet/.test(s0.empty) && !s0.text && !s0.note; })());
 check("a reader who has switched every collection off is told why the globe is empty", /switched off/.test(AS.summary(st, "personal", new Map()).empty));
 sm = AS.summary(st, "full", AS.flags(idx, st, "full", none, info));
-check("the Full Atlas line counts every place and how many are the reader's", /places/.test(sm.text) && /· \d+ yours$/.test(sm.text), sm.text);
+check("the Personal view with the undiscovered places counts every place and how many the reader discovered", /places/.test(sm.text) && / in all · \d+ discovered$/.test(sm.text), sm.text);
 check("the plain Map says nothing", (() => { const s1 = AS.summary(st, "map", new Map()); return !s1.text && !s1.note && !s1.empty; })());
 
 console.log("\n4) the place card's list\n");

@@ -81,6 +81,8 @@ async function open(browser, hash) {
   const { ctx, page, errors } = await open(browser);
   const stored0 = await page.evaluate(() => localStorage.getItem("folio_atlas2_layers_v2"));
   console.log("\n\x1b[1m1) the reader: two war cards studied, Wars \"On everywhere\" and the front line saved on\x1b[0m\n");
+  check("the Personal view is on", (await A(page, (c) => c.study.view())) === "personal");
+  await A(page, (c) => c.study.setMode("personal")); await sleep(500);   // the Personal Atlas of the studied places only: the Legend's Undiscovered places off (2026-12-13)
   check("the Personal Atlas is on, with the war cards studied", (await A(page, (c) => c.study.mode())) === "personal" && (await A(page, (c) => c.study.flags().length)) > 0, "saved layers: " + stored0.replace(/.*"(wars":"?\w+"?).*/, "$1"));
 
   console.log("\n\x1b[1m2) the pixels: Cannae in the Personal, Map and Full Atlas, and the Eastern Front in 1942\x1b[0m\n");

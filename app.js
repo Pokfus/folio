@@ -46360,7 +46360,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* the one object the lazy file reaches app.js through */
   function atlas2Ctx() {
     return { get S() { return S; }, study: atlas2StudyHost(), sanitizeHTML, PAGES, CARDS, CARD_BY_ID, CARD_MAP_LAYERS, CMAP_ANCHOR, CMAP_DEG, CMAP_HIRES, CMAP_LAYER_HIRES, CMAP_SEG, CMAP_SUBDIV, CMAP_ZLOC, CMAP_ZMAX, CMAP_ZMIN, DATA_BUNDLES, TINT_SEL, TINT_LATE, TINT_THIRD, TINT_AREA1, TINT_AREA2, GAME_MAX_DIFFICULTY,
-      cardCollectionRoot, cardLocator, cardMapSpec, cardMapKeys, cardSpanYears, cardWar, cardWarYears, ensureData, gameCapFirst, locatorSiblings, locatorSiblingsAll, paintSwords, ringsBBox, sectionOf, wrapLon,
+      cardCollectionRoot, cardLocator, cardMapSpec, cardMapKeys, cardSpanYears, cardWar, cardWarYears, ensureData, gameCapFirst, locatorSiblings, paintSwords, ringsBBox, sectionOf, wrapLon,
       availableCardIdSet, cardDifficulty, cardDifficultyRank, checkAchievements, esc, hashStr, markGamePlayed, mulberry32, prefersReducedMotion, route, save, seededShuffle, sfx, unitSystem, gameProgress, setGameProgress,
       todayStr: gameDayStr, gameArchiveOn, gameShareHTML, gameNextLine };   // the games' draws seed on the archive's day while one is played (THE GAMES ARCHIVE); nothing else in the lazy file reads the date
   }
@@ -47962,19 +47962,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      'Korean Peninsula' should not be shown (except on their own cards)"). ko-001 and ko-091 are regions spanning the whole peninsula, so their
      names lay over every Korean window once studied; lowercased region-sibling names listed here are left off every other card's window. */
   const LOC_SIB_OWN_ONLY = new Set(["korea", "korean peninsula"]);
-  /* EVERY UNLOCKED PLACE, NOT ONLY THE COLLECTION'S (2026-11-18, on request: "in the top left of every atlas window should be a switch to depict
-     either all the locations within the collection (current system) or all unlocked locations in all history/science/philosophy collections").
-     The union of every History, Science and Philosophy collection's sibling list (`COLLECTION_SECTION` / `sectionOf`), the viewing card left out;
-     the window keeps only the ones the reader has studied, exactly as it does for its own collection. Built on locatorSiblings' per-root cache. */
-  const LOC_ALL_SECTIONS = new Set(["History", "Science", "Philosophy"]);
-  function locatorSiblingsAll(id) {
-    const own = locatorSiblings(id), dots = [];
-    ((window.COLLECTION_TREE || {}).collections || []).forEach((r) => {
-      if (!LOC_ALL_SECTIONS.has(sectionOf(r.id)) || NODE_BY_ID[r.id] == null) return;
-      locatorSiblings(id, NODE_BY_ID[r.id]).dots.forEach((d) => dots.push(d));
-    });
-    return { dots: dots, termName: own.termName, own: own.own };
-  }
   function locatorSiblings(id, rootOver) {
     const root = rootOver || cardCollectionRoot(id);
     if (!root) return { dots: [], termName: new Map(), own: new Set() };

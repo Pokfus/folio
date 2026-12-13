@@ -397,9 +397,10 @@ all history/science/philosophy collections".
   faces first, drawn LAST so it yields to every mark, every own name, a war side's label, the zoom column, the scale bar and the scope switch;
   a war side's principal keeps its own label. `host._folioMap.stateNames()` lists them.
 - **The scope switch** (`mountScope`, `.mc-scope`): every card window that draws siblings (not a war window, not a glossary window, not Find it).
-  "Collection" is `locatorSiblings` as before; "All" is `locatorSiblingsAll` in `app.js` — the union of the sibling lists of every collection
-  whose `sectionOf` is History, Science or Philosophy — and the window still keeps only the studied ones. Remembered per viewer in localStorage
-  (`folio.atlasWinScope`); a change repaints every window on the page (`folio:winscope`). Its box is ground no name may cover.
+  Since 2026-12-13 it is **Card | Collection** (on request: "Card should only show the location or locations of that specific card … the all option
+  is removed"): "Card" draws the card's own place(s) and no sibling (`sibFor` returns no dots, the card's own river terms kept); "Collection" is
+  `locatorSiblings` as before. The old "All" (`locatorSiblingsAll`, every History, Science and Philosophy collection) is deleted; a stored `all`
+  reads as Collection. Remembered per viewer in localStorage (`folio.atlasWinScope`); a change repaints every window on the page (`folio:winscope`). Its box is ground no name may cover.
   `test-atlas-scope.js` guards it, and a person's role'd `also` places (`docs/map-cards.md`).
 
 ## The chip after the heading, areas never a dot, the areas' serif (2026-11-19)

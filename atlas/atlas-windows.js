@@ -319,12 +319,13 @@
     const histPlain = !locModern && !!sibCard && !isWar && !isMembers && !!root0 && (secNow === "History" || (diedCard && secNow !== "Geography"));
     /* a map card's window draws the collection's studied places too (app.js cardMapHTML `data-map-sib`, 2026-11-07); it stays a map card in everything else */
     const sibOf = sibCard || (!isGloss && !isWar && !pastLayer ? host.getAttribute("data-map-sib") || "" : "");
-    /* THE SCOPE SWITCH (2026-11-18, on request: "in the top left of every atlas window should be a switch to depict either all the locations within the collection (current system) or all
-       unlocked locations in all history/science/philosophy collections"): "col" draws this collection's studied places (locatorSiblings), "all" every studied place of every History, Science and
-       Philosophy collection (app.js locatorSiblingsAll). A per-viewer convenience in localStorage (`folio.atlasWinScope`), shared by every window on the page through `folio:winscope`. */
+    /* THE SCOPE SWITCH (2026-11-18; Card / Collection since 2026-12-13, on request: "Card should only show the location or locations of that specific card. Collection should also
+       show the other locations within the collection … the all option is removed"): "card" draws the card's own place(s) and no sibling (the empty sibling list, the card's own
+       river terms kept), "col" this collection's studied places too (locatorSiblings). A per-viewer convenience in localStorage (`folio.atlasWinScope`; a stored "all" of the old
+       switch reads as "col"), shared by every window on the page through `folio:winscope`. */
     const SCOPE_KEY = "folio.atlasWinScope";
-    const scopeNow = () => { try { return localStorage.getItem(SCOPE_KEY) === "all" ? "all" : "col"; } catch (e) { return "col"; } };
-    const sibFor = () => (!sibOf ? { dots: [], termName: new Map(), own: new Set() } : scopeNow() === "all" && X.locatorSiblingsAll ? X.locatorSiblingsAll(sibOf) : locatorSiblings(sibOf));
+    const scopeNow = () => { try { return localStorage.getItem(SCOPE_KEY) === "card" ? "card" : "col"; } catch (e) { return "col"; } };
+    const sibFor = () => { if (!sibOf) return { dots: [], termName: new Map(), own: new Set() }; const s = locatorSiblings(sibOf); return scopeNow() === "card" ? { dots: [], termName: s.termName, own: s.own } : s; };
     let sib = sibFor();
     /* A MAP CARD WHOSE KEY IS ITS PLACES (2026-11-15, docs/map-cards.md "The key is the card's places"): no `data-map-key`, so the shaded shape is the card's places read through card-faces.js
        (cardMapKeys) once `atlas2cards` and the light card → places index `atlas2places` are in; a sibling map card drawn on this window is resolved the same way */
@@ -1354,7 +1355,7 @@
     function mountScope() {
       if (!sibOf || isWar || isGloss || host.querySelector(".mc-scope")) return;
       const el = document.createElement("div"); el.className = "mc-scope"; el.setAttribute("role", "group"); el.setAttribute("aria-label", "Places shown on this map");
-      el.innerHTML = '<button type="button" data-scope="col" title="The places you have studied in this collection">Collection</button><button type="button" data-scope="all" title="Every place you have studied in the History, Science and Philosophy collections">All</button>';
+      el.innerHTML = '<button type="button" data-scope="card" title="Only this card\'s own place">Card</button><button type="button" data-scope="col" title="This card\'s place and the places you have studied in this collection">Collection</button>';
       const paint = () => el.querySelectorAll("button").forEach((b) => { const on = b.dataset.scope === scopeNow(); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
       el.addEventListener("click", (e) => {
         const b = e.target.closest("[data-scope]"); if (!b) return; e.stopPropagation();

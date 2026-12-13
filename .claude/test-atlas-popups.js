@@ -112,6 +112,9 @@ async function open(browser, ids, o) {
   const ctx = await browser.newContext(o.phone ? { viewport: { width: o.w || 390, height: o.h || 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : { viewport: { width: 1280, height: 800 }, deviceScaleFactor: o.dsf || 1 });
   await ctx.addInitScript(seed(ids, o.fontSize));
   await ctx.addInitScript(`localStorage.setItem("folio_tour_v1","1");localStorage.setItem("folio_atlas_tour_v1","1");`);
+  // the Personal view opens with the undiscovered places in grey since 2026-12-13 (effective mode "full"): this suite's sections were written for the Personal Atlas of the studied places
+  // only, so a fresh page has the Legend's Undiscovered places off; a section that wants the Full Atlas still asks for it (setMode("full"))
+  await ctx.addInitScript(`if (!localStorage.getItem("folio_atlas2_layers_v2")) localStorage.setItem("folio_atlas2_layers_v2", JSON.stringify({ undiscovered: false }));`);
   if (o.cardPlaces) await ctx.route("**/atlas/data/card-places.js*", (r) => r.fulfill({ status: 200, contentType: "text/javascript", body: o.cardPlaces }));   // §8's fixture: the card → places index, with more places of Rome linked
   const page = await ctx.newPage();
   const errors = [];
@@ -169,6 +172,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
   console.log("\n\x1b[1m1) Personal membership: only the polities a studied card links\x1b[0m\n");
   if (want(1)) {
     const { ctx, page, errors } = await open(browser, READER);
+    await A(page, (c) => c.study.setMode("personal")); await sleep(300);   // the Legend's Undiscovered places off: the Personal Atlas of the studied places only (2026-12-13)
     const s0 = await study(page);
     const flagged2 = new Set(s0.flags.filter(([, f]) => f === 2).map(([id]) => id));
     const nodePol = [...flagsPersonal].filter(([id, f]) => f === 2 && /^pol:/.test(id)).length;
