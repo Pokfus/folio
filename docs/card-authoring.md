@@ -102,7 +102,7 @@ exists).
 - The question must be answerable from the background.
 - Read the question back with the answer put in the blank. The answer never carries "the", so put
   "the" before the blank wherever the term needs one ("the founding of the _____").
-- Use `<i>…</i>` for titles of works. No other markup.
+- Use `<i>…</i>` for titles of works and for foreign (non-English) words that are not names. No other markup.
 
 ### Background (`abstract`)
 
@@ -184,7 +184,8 @@ exists).
   "about 2,400 kilometres (1,500 miles)". Temperatures as `−4 °C (25 °F)` (use the − sign, not
   "minus"). A temperature DIFFERENCE converts ×1.8 with no +32. This is the ONLY allowed use of
   parentheses — **no other parenthetical asides**.
-- Titles of works in `<i>…</i>`. A word mentioned as a word, or the English translation of a foreign
+- Titles of works in `<i>…</i>`, always — so is every foreign (non-English) word that is not a name: <i>shinobi</i>,
+  <i>khadar</i>, <i>sinan</i> (2026-12-13, on request); a name (Iga, Kōka) stays roman. A word mentioned as a word, or the English translation of a foreign
   word, name or phrase, goes in CURLY single quotes ‘…’ (U+2018 / U+2019), never straight `'` and never
   “…”: "its name means ‘hollow rock’", "<i>senex</i>, Latin for ‘old man’". Drop an article the gloss
   does not need ("Latin for ‘old man’", not "for an old man"); a sentence's comma or full stop stays

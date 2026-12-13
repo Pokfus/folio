@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-10",
+ "retrieved": "2026-12-13",
  "titles": {
   "Lomekwi 3": null,
   "Olduvai Gorge": {
@@ -97757,6 +97757,17 @@
    ],
    "label": "Mount Kilimanjaro",
    "title": "Mount Kilimanjaro"
+  },
+  "Q43105": {
+   "coord": [
+    42.4379,
+    43.3525
+   ],
+   "classes": [
+    "Q8502"
+   ],
+   "label": "Mount Elbrus",
+   "title": "Mount Elbrus"
   }
  },
  "links": {
