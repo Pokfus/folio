@@ -49304,9 +49304,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const rel = x === home ? "" : famRelation(g, home, x);
       const own = (g.cards[x] || []).filter((cid) => cid !== cardId);
       const ownCard = own.find((cid) => cid.split("-")[0] === cardId.split("-")[0]) || own[0];
-      head += '<p class="fx-info"><b>' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + "</b>" +
-        (p.note ? '<span class="fx-pnote"> · ' + esc(p.note) + "</span>" : "") + (rel ? " — " + esc(rel) : "") +
-        (ownCard ? ' <button type="button" class="fx-card" data-kin="' + esc(ownCard) + '">Open card</button>' : "") + "</p>";
+      /* the focus's NAME is not repeated here: the name in the centre of the tree is the glossary link (2026-12-13, on request) */
+      const said = [p.note ? '<span class="fx-pnote">' + esc(p.note) + "</span>" : "", rel ? esc(rel) : ""].filter(Boolean).join(" · ");
+      if (said || ownCard) head += '<p class="fx-info">' + said +
+        (ownCard ? (said ? " " : "") + '<button type="button" class="fx-card" data-kin="' + esc(ownCard) + '">Open card</button>' : "") + "</p>";
       // parents
       const ps = parentsOf(x);
       let pr = "";
@@ -49351,7 +49352,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         '<div class="fx-scroll"><div class="fx-stage' + (anim ? " fx-in" : "") + '">' +
           '<div class="fx-row fx-par">' + pr + "</div>" +
           '<div class="fx-row fx-mid"><div class="fx-side fx-l">' + (sib.length ? '<span class="fx-k">Siblings</span>' + sib.map((s) => btn(s, "fx-small")).join("") : "") + "</div>" +
-            btn(x, "fx-focus") +
+            /* the focus is not a button (a click on it went nowhere); its name is the glossary link where the person has a term */
+            '<div class="fx-n fx-focus" tabindex="-1"><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + "</span></div>" +
             '<div class="fx-side fx-r">' + (wed.length ? '<span class="fx-k">Married</span>' + wed.map(([b, u]) => btn(b, "fx-small", u.note || "", { label: "= " + nm(b) })).join("") : "") + "</div></div>" +
           (kidsHTML ? '<div class="fx-row fx-down">' + kidsHTML + "</div>" : '<div class="fx-row fx-down"><span class="fx-empty">no children recorded</span></div>') +
         "</div></div>" +

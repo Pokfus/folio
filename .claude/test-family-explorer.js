@@ -10,6 +10,7 @@
      and says that only the recorded relations are shown (Mars's own tree is not researched);
    · rm-430 (Claudius) and rm-384 (Cleopatra) are one family: from Claudius, Antonia Minor → Mark Antony reaches Cleopatra's twins;
    · a card with no pointer (rm-001) has no section; on a phone the section is never wider than the card (it scrolls inside);
+   · the focus's name is not repeated above the tree: the centre name is its glossary link;
    · on a desktop a mouse drags a wide tree sideways (famMount's drag, `.fx-wide`), and the drag is not a click;
    · no page error.
        NODE_PATH=… node .claude/test-family-explorer.js
@@ -64,6 +65,14 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   check("Mars's parents are Jupiter and Juno, married (double line)", JSON.stringify(r.parents) === '["Jupiter","Juno"]' && r.wed && r.dbl === 2, JSON.stringify(r.parents) + " dbl=" + r.dbl);
   check("Mars's children include Romulus and Remus", r.kids.includes("Romulus") && r.kids.includes("Remus"), JSON.stringify(r.kids));
   check("the line above names Mars Jupiter's child", /Jupiter's child/.test(r.info), r.info);
+  /* the focus's name is not repeated above the tree; the centre name is the glossary link (2026-12-13) */
+  const fl = await page.evaluate(() => { const sec = document.querySelector(".card-family"), f = sec.querySelector(".fx-focus");
+    return { infoTip: !!sec.querySelector(".fx-info .ttip"), infoName: /^\s*Mars\b/.test((sec.querySelector(".fx-info") || {}).textContent || ""), tag: f.tagName, tip: (f.querySelector(".ttip") || { dataset: {} }).dataset.k || "" }; });
+  check("the line above no longer carries the focus's name or a glossary link", !fl.infoTip && !fl.infoName, JSON.stringify(fl));
+  check("the centre name is the glossary link, not a button", fl.tag === "DIV" && !!fl.tip, fl.tag + " " + fl.tip);
+  await page.locator(".card-family .fx-focus .ttip").click(); await page.waitForTimeout(400);
+  check("…and a click on it opens the glossary window", await page.evaluate(() => !!document.querySelector(".gloss-win")));
+  await page.keyboard.press("Escape"); await page.waitForTimeout(300);
   check("Mars has a card of its own to open", r.card === "rm-908", r.card);
   await page.locator(".card-family .fx-reset").click(); await page.waitForTimeout(450);
   r = await read(page);
