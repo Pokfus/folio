@@ -33,6 +33,8 @@
         Lugdunum a plain red dot with Ostia, Massilia, Gesoriacum and the Fucine Lake; a 960px picture; Roman Britain and Portus linked.
      rm-439 (Nero): fourteen years as a table; Suetonius's "What an artist" (Nero 49); the Great Fire in the number section; Antium a
         plain red dot with Baiae, Neapolis, Olympia and Corinth; a 960px picture; Greek, coins, gold, silver and Naples link nothing.
+     rm-443 (Boudica): the rising as Tacitus tells it, as a table; Tacitus's 70,000 in the number section; Camulodunum, Londinium,
+        Verulamium and Mona as red dots by the Iceni; a 960px picture; Roman Britain linked; Suetonius Paulinus never opens the biographer.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -393,6 +395,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const nem = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-439's map marks Rome, Olympia and Corinth", ["Rome", "Olympia", "Corinth"].every((x) => nem.includes(x)), JSON.stringify(nem));
+
+  await open("rm-443");
+  const Bo = await facts();
+  check("rm-443 has the rising as Tacitus tells it, the spark to her end", Bo.label === "The rising, as Tacitus tells it" && Bo.rows.length === 7 && Bo.rows[0][0] === "The spark" && Bo.rows[6][0] === "Her end" && Bo.cellFn >= 7, JSON.stringify(Bo.rows.map((r) => r[0])));
+  check("rm-443's Britain opens Roman Britain; Suetonius Paulinus, coins, Greek and colony link nothing", Bo.links.includes("Britain=Roman_Britain") && !Bo.links.concat(Bo.cellLinks).some((x) => /=(Great_Britain|Coinage|Ancient_Greece|Suetonius|Colony)$/.test(x)) && ["Camulodunum=Camulodunum", "Londinium=Londinium"].every((x) => Bo.cellLinks.includes(x)), JSON.stringify(Bo.cellLinks));
+  check("rm-443 keeps her speech (Annals 14.35)", /avenging lost freedom/.test(Bo.quote), Bo.quote.slice(0, 80));
+  check("rm-443's picture is the 960px thumbnail", /\/960px-/.test(Bo.img), Bo.img);
+  check("rm-443's number section gives the rising, Tacitus's 70,000 and her death", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Rising\s*60 or 61 CE/.test(t) && /70,000/.test(t) && /Death/.test(t); }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const bom = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-443's map marks Camulodunum, Londinium and Mona", ["Camulodunum", "Londinium", "Mona"].every((x) => bom.includes(x)), JSON.stringify(bom));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
