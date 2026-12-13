@@ -15545,7 +15545,13 @@ window.GLOSSARY = {
 "Weld-Blundell_Prism": "",
 "Kish_(Sumer)": "",
 "Gilgamesh_and_Aga": "",
-"Ninsun": ""
+"Ninsun": "",
+"Ishtar_Gate": "",
+"Processional_Way": "",
+"Marduk": "",
+"Esagila": "",
+"Etemenanki": "",
+"Amorites": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33413,7 +33419,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Middle_chronology": ["middle chronology"],
 "Weld-Blundell_Prism": ["Weld-Blundell prism"],
 "Kish_(Sumer)": ["Kish"],
-"Gilgamesh_and_Aga": ["Gilgamesh and Agga","Gilgamesh and Aga of Kish"]
+"Gilgamesh_and_Aga": ["Gilgamesh and Agga","Gilgamesh and Aga of Kish"],
+"Ishtar_Gate": ["Ištar Gate"],
+"Processional_Way": ["Procession Street"],
+"Esagila": ["Esagil"],
+"Amorites": ["Amorite"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49306,7 +49316,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Weld-Blundell_Prism": ["artefact","mesopotamia","writing","museum"],
 "Kish_(Sumer)": ["place","city","mesopotamia","sumer"],
 "Gilgamesh_and_Aga": ["literature","sumer","poem","mythology"],
-"Ninsun": ["deity","goddess","mesopotamia","sumer"]
+"Ninsun": ["deity","goddess","mesopotamia","sumer"],
+"Ishtar_Gate": ["building","babylon","mesopotamia","architecture"],
+"Processional_Way": ["building","babylon","mesopotamia","architecture"],
+"Marduk": ["deity","god","babylon","mesopotamia"],
+"Esagila": ["building","temple","babylon","mesopotamia"],
+"Etemenanki": ["building","ziggurat","babylon","mesopotamia"],
+"Amorites": ["people","mesopotamia","syria","bronze age"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
