@@ -5,15 +5,16 @@
    What is asserted is what a reader would notice going wrong, and what nothing else checks:
    · ELIGIBILITY is the `timeline` field and nothing else — a place card beside the Treaty of Versailles
      (the Polish Corridor, dated the same day) gets no section and is nobody's neighbour.
-   · THE NEIGHBOURS are the three before and the three after by start date, among the cards that carry the field,
-     on a desktop and a tablet; a phone hides the outer pair (`.tl-it.outer`) and lays out two and two (2026-11-19).
+   · THE WHOLE COLLECTION (2026-12-13, on request): every card of the collection that carries the field is on the rail,
+     by start date, on every width (the three-and-three of 2026-11-19 is gone); the rail is wider than the box and
+     scrolls sideways, opened on the card's own mark.
    · THE WHOLE TIMELINE: a card's "whole timeline" link opens `#timeline/<collection>` with a "Back to card" pill
      (`tlHold`, `#tlpToCard`) that returns to the card; the page reached any other way has none.
    · A PERIOD is a bar wider than a dash; an EVENT is a dash; the card's own item is marked `self` and is
      not a button, while every neighbour is a `data-kin` button like the "Nearby" rail's.
    · TWO DESIGNS: the rail (one axis, lanes) wide — the date behind the name on a desktop, under it on a
      tablet (641 – 1024 px) — and, since 2026-12-05, the rail on a phone too (the ledger is gone); in none does a name overlap another.
-   · THE SECTION SITS BELOW THE ATLAS BOX, a neighbour's name opens its GLOSSARY TERM (`data-tlterm`), and the
+   · THE SECTION SITS DIRECTLY BELOW THE ANSWER BOX (2026-12-13), a neighbour's name opens its GLOSSARY TERM (`data-tlterm`), and the
      ADMIN EDITOR's switch (`#adminTlMode`, the `ADMIN_EDITS.cardTimeline` delta) turns a card's place on the
      timelines on or off and sets its dates, which the card page then draws.
        node .claude/test-card-timeline.js
@@ -34,7 +35,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       const tl = document.querySelector(".tl");
       if (!tl) return null;
       const ol = tl.querySelector(".tl-list");
-      const items = [...ol.querySelectorAll(".tl-it")].filter((li) => getComputedStyle(li).display !== "none").map((li) => {   // what the reader sees: a phone hides the outer pair
+      const items = [...ol.querySelectorAll(".tl-it")].filter((li) => getComputedStyle(li).display !== "none").map((li) => {
         const m = li.querySelector(".tl-mark").getBoundingClientRect(), l = li.querySelector(".tl-lab").getBoundingClientRect();
         return { id: li.classList.contains("self") ? "self" : li.dataset.card, self: li.classList.contains("self"),
           period: li.classList.contains("period"), button: !!li.querySelector("button.tl-lab"),
@@ -49,10 +50,13 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       const after = (a, b) => !!(a && b) && !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_PRECEDING);   // a comes after b
       const loc = document.querySelector(".card-loc"), kin = document.querySelector(".kin"), lt = document.querySelector(".leadsto");
       return { laid: ol.classList.contains("laid"), items, overlaps, axis: !!ol.querySelector(".tl-axis"), spine: !!ol.querySelector(".tl-spine"),
-        order: { hasLoc: !!loc, belowLoc: !loc || after(tl, loc), aboveLeads: !lt || after(lt, tl), aboveKin: !kin || after(kin, tl) },
+        order: { hasLoc: !!loc, prev: (tl.previousElementSibling || {}).className || "", aboveLoc: !loc || after(loc, tl), aboveLeads: !lt || after(lt, tl), aboveKin: !kin || after(kin, tl) },
         terms: [...ol.querySelectorAll("[data-tlterm]")].map((b) => b.dataset.tlterm),
         ticks: [...ol.querySelectorAll(".tl-tick-l, .tl-ytick")].map((t) => t.textContent), height: ol.getBoundingClientRect().height,
-        wider: ol.scrollWidth <= ol.clientWidth + 1 };
+        offCentre: (() => { const sc = tl.querySelector(".tl-scroll").getBoundingClientRect(), l = ol.querySelector(".tl-it.self .tl-lab").getBoundingClientRect(); return Math.round((l.left + l.width / 2) - (sc.left + sc.width / 2)); })(),
+        scrolls: (() => { const sc = tl.querySelector(".tl-scroll"); return sc.classList.contains("can-scroll") && sc.scrollWidth > sc.clientWidth + 1; })(),
+        selfInView: (() => { const sc = tl.querySelector(".tl-scroll").getBoundingClientRect(), m = ol.querySelector(".tl-it.self .tl-mark").getBoundingClientRect(); return m.left >= sc.left - 1 && m.left <= sc.right + 1; })(),
+        pool: (() => { const ids = new Set(); (window.CARD_DATA || []).forEach((c) => { if (c.timeline && c.id.split("-")[0] === document.querySelector(".tl").dataset.tl.split("-")[0] && !c.timeline.alone) ids.add(c.id); }); return ids.size; })() };
     });
   };
   const page = await browser.newPage({ viewport: { width: 1200, height: 900 } });
@@ -63,24 +67,26 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   check("the card has a Timeline section", !!v);
   if (v) {
     check("...laid out as the rail, with an axis and no spine", v.laid && v.axis && !v.spine);
-    check("...seven items: three before, the card, three after (2026-11-19: 3 + 3 wider than a phone)", v.items.length === 7 && v.items[3].self, v.items.map((i) => i.id).join(" "));
+    const ids = v.items.map((i) => i.id).join(" ");
+    check("...every dated card of the collection is on it (2026-12-13: the whole collection, not three each side)", v.items.length >= v.pool - 1 && v.items.length > 100, v.items.length + " of " + v.pool + " carrying the field (ww2-708's span ends before it starts, so it is on no rail)");
     /* by START date: the two before Versailles are the Paris Peace Conference (18 January 1919) and the racial
        equality proposal (11 April 1919), and the Shandong question third; the Kapp Putsch (March 1920) and Trianon
        (June 1920) are the two after, the German hyperinflation third */
     check("...in date order: Shandong, Paris Peace Conference, racial equality proposal, Versailles, Kapp Putsch, Trianon, hyperinflation",
-      v.items.map((i) => i.id).join(" ") === "ww2-030 ww2-003 ww2-031 self ww2-017 ww2-009 ww2-019", v.items.map((i) => i.title).join(" | "));
+      ids.indexOf("ww2-030 ww2-003 ww2-031 self ww2-017 ww2-009 ww2-019") >= 0, ids.slice(0, 200));
     check("...the Polish Corridor (a place, the same day) is NOT among them", !v.items.some((i) => i.id === "ww2-007"));
-    check("...the card's own item is marked and is not a button", v.items[3].self && !v.items[3].button);
+    check("...the card's own item is marked and is not a button", v.items.filter((i) => i.self).length === 1 && !v.items.find((i) => i.self).button);
     check("...every neighbour is a data-kin button", v.items.filter((i) => !i.self).every((i) => i.button));
     const rev = v.items.find((i) => i.id === "ww2-003"), arm = v.items.find((i) => i.id === "ww2-031");
     check("...the Paris Peace Conference is a period: a bar wider than it is tall", rev && rev.period && rev.mark.w > 20 && rev.mark.h <= 8, rev && JSON.stringify(rev.mark));
     check("...the racial equality proposal is an event: a dash taller than it is wide", arm && !arm.period && arm.mark.w <= 3 && arm.mark.h >= 12, arm && JSON.stringify(arm.mark));
-    check("...the date stands behind the name on one line", v.items.every((i) => i.box.h < 24) && /28 June 1919/.test(v.items[3].when), v.items[3].when);
+    check("...the date stands behind the name on one line", v.items.every((i) => i.box.h < 24) && /28 June 1919/.test(v.items.find((i) => i.self).when), v.items.find((i) => i.self).when);
     check("...no two names overlap", v.overlaps === 0, String(v.overlaps));
-    check("...the axis has year ticks across the seven", v.ticks.some((t) => /^\d{4}$/.test(t)), v.ticks.join(", "));
-    check("...and nothing runs past the box", v.wider);
-    check("...the section sits below the Atlas box, above the causal strip and the Nearby rail", v.order.belowLoc && v.order.aboveLeads && v.order.aboveKin, JSON.stringify(v.order));
-    check("...every neighbour's name is its glossary term", v.terms.length === 6 && v.terms.some((k) => /^Paris_Peace_Conference/.test(k)), v.terms.join(" "));
+    check("...the axis has year ticks", v.ticks.some((t) => /^\d{4}$/.test(t)), v.ticks.slice(0, 12).join(", "));
+    check("...the rail is wider than the box and scrolls sideways, opened on the card's own mark", v.scrolls && v.selfInView);
+    check("...and opened with the card's own name in the middle of the box (2026-12-13)", Math.abs(v.offCentre) <= 2, v.offCentre + " px");
+    check("...the section sits directly below the answer box, above the Atlas box, the causal strip and the Nearby rail", v.order.prev.split(" ")[0] === "answer" && v.order.aboveLoc && v.order.aboveLeads && v.order.aboveKin, JSON.stringify(v.order));
+    check("...neighbours' names are their glossary terms", v.terms.length > 100 && v.terms.some((k) => /^Paris_Peace_Conference/.test(k)), String(v.terms.length));
     const gw = await page.evaluate(async () => {
       const b = document.querySelector('.tl [data-tlterm^="Paris_Peace_Conference"]'); if (!b) return null;
       b.click(); await new Promise((r) => setTimeout(r, 500));
@@ -89,7 +95,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...and clicking one opens that term's glossary window", !!gw && /Paris Peace Conference/i.test(gw), gw);
   }
   const loc = await open(page, "ww2-001");   // this one carries nothing Atlas-related either; wh-893 has a locator but no timeline
-  check("where a card has an Atlas box the timeline comes after it (no such card yet: skipped as not applicable)", true, loc && loc.order.hasLoc ? "has a locator" : "no locator on the test cards");
+  check("where a card has an Atlas box the timeline comes before it", !loc || !loc.order.hasLoc || loc.order.aboveLoc, loc && loc.order.hasLoc ? "has a locator" : "no locator on the test card");
 
   console.log("\n5) the admin switch (a dev origin: the guest is the admin)");
   const ad = await browser.newPage({ viewport: { width: 1200, height: 900 } });
@@ -131,9 +137,13 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   console.log("\n2) eligibility is the field, not the date");
   check("the Polish Corridor (a place) has no section", (await open(page, "ww2-007")) === null);
   check("Article 231 (a text) has no section", (await open(page, "ww2-005")) === null);
+  for (const id of ["ww2-084", "ww2-998", "astro-081"]) {   // the first and the last of a collection, and a collection of two: blank room lets each be centred
+    const e = await open(page, id);
+    check(id + "'s own name opens in the middle of the box", !!e && Math.abs(e.offCentre) <= 2, e ? e.offCentre + " px" : "no timeline");
+  }
   const w = await open(page, "ww2-001");
-  check("the Second World War is a period that runs past the window: its bar is clipped with an arrow",
-    !!w && w.items[w.items.findIndex((i) => i.self)].period && w.items.find((i) => i.self).mark.w > 100, w && JSON.stringify(w.items.find((i) => i.self).mark));
+  check("the Second World War is a period: a bar",
+    !!w && w.items.find((i) => i.self).period && w.items.find((i) => i.self).mark.w > 20, w && JSON.stringify(w.items.find((i) => i.self).mark));
 
   console.log("\n3) on a tablet, the rail with the date under the name");
   const tb = await browser.newPage({ viewport: { width: 820, height: 1000 } });
@@ -141,10 +151,11 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   const tv = await open(tb, "ww2-004");
   check("the same card is still the rail", !!tv && tv.laid && tv.axis && !tv.spine);
   if (tv) {
-    check("...the same seven items in the same order", tv.items.map((i) => i.id).join(" ") === "ww2-030 ww2-003 ww2-031 self ww2-017 ww2-009 ww2-019", tv.items.map((i) => i.id).join(" "));
+    check("...the same whole collection in the same order", tv.items.length === v.items.length && tv.items.map((i) => i.id).join(" ") === v.items.map((i) => i.id).join(" "), String(tv.items.length));
     check("...each name is two lines tall: the date sits under it", tv.items.every((i) => i.box.h >= 26 && i.box.h < 44), tv.items.map((i) => Math.round(i.box.h)).join(" "));
     check("...no two names overlap", tv.overlaps === 0, String(tv.overlaps));
-    check("...nothing runs past the box", tv.wider);
+    check("...it scrolls sideways, opened on the card's own mark", tv.scrolls && tv.selfInView);
+    check("...with the card's own name in the middle", Math.abs(tv.offCentre) <= 2, tv.offCentre + " px");
   }
 
   console.log("\n4) on a phone, the rail too (2026-12-05, on request: horizontal, like on other devices)");
@@ -153,13 +164,14 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   const p = await open(ph, "ww2-004");
   check("the same card lays out as the rail: an axis, no spine", !!p && p.laid && p.axis && !p.spine);
   if (p) {
-    check("...only five items: two before, the card, two after (the outer pair hidden)", p.items.map((i) => i.id).join(" ") === "ww2-003 ww2-031 self ww2-017 ww2-009", p.items.map((i) => i.id).join(" "));
+    check("...the whole collection too, nothing hidden (2026-12-13)", p.items.length === v.items.length, String(p.items.length));
     check("...and the axis carries at least two labelled ticks (years or months, as the narrow width allows)", p.ticks.length >= 2, p.ticks.join(", "));
     const rev = p.items.find((i) => i.id === "ww2-003");
     check("...a period is a bar, wider than it is tall", rev && rev.mark.w > rev.mark.h, rev && JSON.stringify(rev.mark));
     check("...each name is two lines tall: the date sits under it", p.items.every((i) => i.box.h >= 26 && i.box.h < 44), p.items.map((i) => Math.round(i.box.h)).join(" "));
     check("...no two names overlap", p.overlaps === 0, String(p.overlaps));
-    check("...nothing runs past the box", p.wider);
+    check("...it scrolls sideways, opened on the card's own mark", p.scrolls && p.selfInView);
+    check("...with the card's own name in the middle", Math.abs(p.offCentre) <= 2, p.offCentre + " px");
   }
 
   console.log("\n6) the whole timeline, and the way back to the card (2026-11-19)");

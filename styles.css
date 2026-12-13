@@ -9974,7 +9974,7 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 .kin-row:hover{border-color:var(--indigo); color:var(--ink);}
 
 /* ---------- CARD TIMELINE (Oct 2026, on request) ----------
-   The card beside the two cards before it and the two after it in its collection (see cardTimelineHTML
+   The card among every dated card of its collection, on one sideways-scrolled rail (2026-12-13; see cardTimelineHTML
    in app.js). A PERIOD is a continuous bar, an EVENT a dash, the card's own mark the answer term's red.
    The markup is a plain `<ol>` until `mountCardTimelines` lays it out, when every item is positioned
    absolutely and the axis, guides and leaders (`.tl-deco`) are added; `.laid` marks the switch, so a
@@ -10026,6 +10026,8 @@ button.tl-lab:focus-visible{outline:2px solid var(--indigo); outline-offset:2px;
 .tl-tick-l{top:7px; transform:translateX(-50%); font-family:var(--mono); font-size:calc(10px * var(--fs)); color:var(--ink-faint); white-space:nowrap; font-variant-numeric:tabular-nums;}
 .tl-tick-l.first{transform:none;} .tl-tick-l.last{transform:translateX(-100%);}
 .tl-guide{width:0; border-left:1px dotted var(--rule);}
+/* a long empty stretch shortened on the rail (tlLayout, 2026-12-13): two slanted strokes across the axis on the card's own ground */
+.tl-break{top:-6px; width:7px; height:11px; margin-left:-4px; background:var(--card); border-left:1px solid var(--ink-faint); border-right:1px solid var(--ink-faint); transform:skewX(-24deg);}
 .tl-hair{border-top:1px solid var(--rule);}
 .tl-ytick{left:0; text-align:right; font-family:var(--mono); font-size:calc(10px * var(--fs)); color:var(--ink-faint); white-space:nowrap; font-variant-numeric:tabular-nums;}
 .tl-spine{top:0; border-left:1.5px solid var(--ink-faint);}
@@ -10045,7 +10047,6 @@ button.tl-lab:focus-visible{outline:2px solid var(--indigo); outline-offset:2px;
   .tl-list.laid .tl-lab{line-height:1.25;}
   .tl-list.laid .tl-t{display:block; overflow:hidden; text-overflow:ellipsis;}
   .tl-list.laid .tl-w{display:block; margin:1px 0 0;}
-  .tl-it.outer{display:none;}   /* a phone keeps two each side; a desktop and a tablet show three (cardTimelineItems) */
 }
 .kin-row:focus-visible{outline:none; border-color:var(--indigo); box-shadow:0 0 0 3px var(--indigo-wash);}
 
