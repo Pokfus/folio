@@ -35,15 +35,18 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1717", released: "2026-12-13T01:31Z" };
+window.FOLIO_VERSION = { v: "1.1718", released: "2026-12-13T01:32Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-13",
-    t: "Reworked Ancient Rome cards",
+    t: "Reworked World History and Ancient Rome cards, a family tree, new terms",
     items: [
-      "6 Ancient Rome cards have reworked content, new pictures, quotations, tables, maps and better glossary links."
-    ]
+      "4 World History cards have reworked content, tables, quotations, maps with their cities and fuller number sections.",
+      "6 Ancient Rome cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
+      "14 new glossary terms.",
+      "1 more World History card shows a family tree.",
+    ],
   },
   {
     d: "2026-12-12",
@@ -62,8 +65,9 @@ window.CHANGELOG = [
       "70 Palaeontology cards have a new question that asks about the term as a whole rather than one detail of it.",
       "A card's family tree is now an explorer: lines join relatives, and a click on anyone re-centres the tree on them.",
       "31 more Ancient Greece, Ancient Rome, Ancient Egypt and World History cards show a family tree, shared with their relatives' cards.",
+      "39 more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "A card's map window that shows a single place now opens zoomed in so the scale bar reads 100 km.",
-      "10 World History cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
+      "17 World History cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
       "10 Ancient Rome cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
       "A card about a language now invites you to study that language, with one button that adds its whole collection to your home screen.",
       "On a card's map, the dots of towns now sit on top of the routes drawn through them.",
@@ -74,7 +78,7 @@ window.CHANGELOG = [
       "A card's table can now carry its own heading, and footnotes and glossary links in its cells.",
       "<b>Think it through</b> now shows on a card's own page and in Try ten cards, not only during a review.",
       "A quotation with short lines, such as verse, now sits in the middle of its box, its lines still flush left.",
-      "34 new glossary terms, and the <b>Skull</b> entry now covers the human skull too.",
+      "64 new glossary terms, and the <b>Skull</b> entry now covers the human skull too.",
       "On a card about the ancient world, <b>Egypt</b>, <b>Greece</b> and <b>Rome</b> now open the glossary's ancient entries rather than today's countries.",
       "A card's <b>Timeline</b> too crowded for a phone is now laid out wider and can be dragged sideways to see the rest.",
     ],
@@ -85,7 +89,7 @@ window.CHANGELOG = [
     items: [
       "The <b>Atlas</b> around 600 CE now draws 51 more states, among them the Anglo-Saxon and Welsh kingdoms, the Franks, the Göktürks and Silla.",
       "On the Atlas, <b>Yemen</b> is now Persian from 577, and the Huns end with 468.",
-      "Five more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
+      "Ten more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "20 new cards in <b>Japan (Geography)</b>: 20 more prefectural capitals, each a dot inside its shaded prefecture.",
       "Every card now asks <b>one question</b>: the second and third phrasings and the <b>Question variety</b> switch are gone.",
       "561 World History cards have a new question that asks about the term as a whole rather than one detail of it.",
