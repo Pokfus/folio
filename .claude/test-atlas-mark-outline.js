@@ -140,7 +140,7 @@ const med = (a) => { const s = a.slice().sort((p, q) => p - q); return s.length 
     const col = colours, fillL = lum(col.markFill), lineL = lum(col.markLine);
     check(`${th}: the outline is the labels' halo colour (${col.halo}) and its width the labels' halo width (${col.haloWidth} px)`, col.markLine === col.halo && col.markLineWidth === col.haloWidth, `outline ${col.markLine} ${col.markLineWidth} px, halo ${col.halo} ${col.haloWidth} px`);
     // 2026-10-25 (the owner: "the location icons should be red"): every mark, the reader's own included, is the theme's red (`colours().mark`), no longer the ink / the names' ochre
-    check(`${th}: the fill is the red (${col.mark}), the reader's own marks too; ${night ? "lighter" : "darker"} than the outline`, !!col.mark && col.markFill === col.mark && col.markOwnFill === col.mark && (night ? fillL > lineL : fillL < lineL), `fill ${col.markFill}, own ${col.markOwnFill}, outline ${col.markLine}`);
+    check(`${th}: the fill is the red (${col.mark}), the reader's own marks too — an undiscovered one the grey (${col.markGrey}, 2026-12-13); ${night ? "lighter" : "darker"} than the outline`, !!col.mark && col.markFill === (col.grey ? col.markGrey : col.mark) && col.markOwnFill === col.mark && (night ? fillL > lineL : fillL < lineL), `fill ${col.markFill}, own ${col.markOwnFill}, outline ${col.markLine}`);
     await ctx.close();
   }
   check("no console or page errors", errors.length === 0, errors.slice(0, 3).join(" | "));

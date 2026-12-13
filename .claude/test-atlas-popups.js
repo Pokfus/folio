@@ -169,6 +169,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
   console.log("\n\x1b[1m1) Personal membership: only the polities a studied card links\x1b[0m\n");
   if (want(1)) {
     const { ctx, page, errors } = await open(browser, READER);
+    await A(page, (c) => c.study.setMode("personal")); await sleep(300);   // the Legend's Undiscovered places off: the Personal Atlas of the studied places only (2026-12-13)
     const s0 = await study(page);
     const flagged2 = new Set(s0.flags.filter(([, f]) => f === 2).map(([id]) => id));
     const nodePol = [...flagsPersonal].filter(([id, f]) => f === 2 && /^pol:/.test(id)).length;

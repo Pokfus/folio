@@ -155,14 +155,15 @@
     let text = "", note = "", empty = "";
     if (mode === "personal") {
       const n = count(2, false), q = count(2, true);
-      if (!st.total) empty = "You haven’t studied any cards yet. The places in the cards you review will appear here — or switch to the Full Atlas to see every place.";
-      else if (!st.cards.length) empty = (st.total === 1 ? "The card you have studied has no place on the map yet." : "None of your " + st.total + " studied cards has a place on the map yet.") + " The Full Atlas shows every place that does.";
+      if (!st.total) empty = "You haven’t studied any cards yet. The places in the cards you review will appear here — or turn on Undiscovered places in the Legend to see every place in grey.";
+      else if (!st.cards.length) empty = (st.total === 1 ? "The card you have studied has no place on the map yet." : "None of your " + st.total + " studied cards has a place on the map yet.") + " Undiscovered places, in the Legend, shows every place that does.";
       else if (!n && !q) empty = "Every collection with a place of yours is switched off. Switch one back on to see its places.";
       else text = both(n, q) + " from " + plural(st.cards.length, "card", "cards");
       if (st.cards.length && st.noPlace) note = st.noPlace + " of your cards " + (st.noPlace === 1 ? "has" : "have") + " no place on the map yet";
     } else if (mode === "full") {
-      text = both(count(0, false), count(0, true)) + " on the Full Atlas";
-      const mine = count(2, false) + count(2, true); if (mine) text += " · " + mine.toLocaleString("en-GB") + " yours";
+      /* the Personal view with the undiscovered places in grey (2026-12-13; the Full Atlas until then) */
+      text = both(count(0, false), count(0, true)) + " in all";
+      const mine = count(2, false) + count(2, true); text += " · " + mine.toLocaleString("en-GB") + " discovered";
       if (st.total && st.noPlace) note = st.noPlace + " of your cards " + (st.noPlace === 1 ? "has" : "have") + " no place on the map yet";
     }
     return { text, note, empty };

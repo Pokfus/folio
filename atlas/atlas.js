@@ -297,7 +297,7 @@
   }
   // the legend (Phase 1c): borders, provinces, the three name groups, cities, rivers, lakes, relief with its
   // strength, graticule, label density — remembered per reader, behind try/catch like every localStorage read
-  const DEFAULT_LAYERS = { borders: true, provinces: true, countries: true, places: true, physical: true, cities: true, rivers: true, lakes: true, relief: false, strength: 0.7, graticule: false, density: "normal", peoples: "linked", biomes: true };
+  const DEFAULT_LAYERS = { borders: true, provinces: true, countries: true, places: true, physical: true, cities: true, rivers: true, lakes: true, relief: false, strength: 0.7, graticule: false, density: "normal", peoples: "linked", biomes: true, undiscovered: true };   // undiscovered (2026-12-13): the Personal view greys the places not yet discovered, or (off) hides them
   function loadLayers() {
     try { const v = JSON.parse(localStorage.getItem(LAYERS_KEY) || "null"); if (v && typeof v === "object") { const o = Object.assign({}, DEFAULT_LAYERS, v); if (!/^(sparse|normal|dense)$/.test(o.density)) o.density = "normal"; if (!/^(off|linked|all)$/.test(o.peoples)) o.peoples = "linked"; delete o.wars; delete o.fronts; return o; } } catch (e) {}   /* 2026-10-19: wars left the Atlas page: a saved Wars or front-line choice is dropped */
     return Object.assign({}, DEFAULT_LAYERS);
@@ -333,9 +333,8 @@
         <div class="atlas2-study" role="group" aria-label="What the map shows from your cards" data-mode="map" data-ready="0">
           <div class="atlas2-study-top">
             <div class="atlas2-study-modes" role="radiogroup" aria-label="Atlas view">
-              <button type="button" role="radio" aria-checked="true" data-mode="map" title="The plain map" disabled>Map</button>
-              <button type="button" role="radio" aria-checked="false" data-mode="personal" title="Your Atlas: the places in the cards you have studied" disabled>Personal</button>
-              <button type="button" role="radio" aria-checked="false" data-mode="full" title="The Full Atlas: every place any card is about" disabled>Full</button>
+              <button type="button" role="radio" aria-checked="true" data-mode="map" title="The standard map" disabled>Standard</button>
+              <button type="button" role="radio" aria-checked="false" data-mode="personal" title="Your Atlas: the places of the cards you have studied, and the places still to discover in grey" disabled>Personal</button>
             </div>
             <button type="button" class="atlas2-study-play" hidden aria-label="Play your cards in order" title="Play your cards in order: the cards you have studied, oldest first, a few seconds each"><i aria-hidden="true">▶</i><span class="atlas2-study-play-t">Play your cards in order</span></button>
             <button type="button" class="atlas2-study-toggle" aria-expanded="false" aria-controls="atlas2-study-details" aria-label="Show the collections" title="Show the collections" hidden><i aria-hidden="true"></i></button>
@@ -376,7 +375,7 @@
         <div class="atlas2-layers">
           <button type="button" class="atlas2-btn atlas2-layers-btn" aria-expanded="false" aria-controls="atlas2-sheet" title="Legend">${PHONE ? "Legend" : "≡"}</button>
           <div class="atlas2-sheet" id="atlas2-sheet" hidden>
-            <div class="atlas2-sheet-head"><strong>Legend</strong><button type="button" class="atlas2-sheet-close" aria-label="Close the legend">×</button></div>
+            <div class="atlas2-sheet-head"><strong>Legend</strong><button type="button" class="atlas2-sheet-close" aria-label="Close the legend">×</button></div>${studyPanel ? '<label class="atlas2-undisc" title="On the Personal view: the places you have not yet discovered, in grey"><input type="checkbox" data-layer="undiscovered"> Undiscovered places</label>' : ""}
             <label><input type="checkbox" data-layer="borders"> Borders</label>
             <label><input type="checkbox" data-layer="provinces"> States and provinces</label>
             <fieldset class="atlas2-group"><legend>Names</legend>
@@ -413,14 +412,14 @@
         </div>
         <div class="atlas2-sheet atlas2-intro" role="dialog" aria-labelledby="atlas2-intro-title" hidden>
           <div class="atlas2-sheet-head"><strong id="atlas2-intro-title">Your Personal Atlas</strong><button type="button" class="atlas2-sheet-close atlas2-intro-close" aria-label="Close">×</button></div>
-          <p class="atlas2-about-p">The Atlas opens on your <b>Personal Atlas</b>. It starts almost empty and fills in as you study: every place a geography or history card teaches is marked here once you have reviewed that card. <b>Full</b> shows every place the cards cover; <b>Map</b> is the plain globe.</p>
+          <p class="atlas2-about-p">The Atlas opens on your <b>Personal Atlas</b>, which fills in as you study: every place a geography or history card teaches is marked in colour once you have reviewed that card, and the places still to discover are grey (the Legend's <b>Undiscovered places</b> hides them). <b>Standard</b> is the plain globe.</p>
           <button type="button" class="atlas2-btn atlas2-intro-ok">Got it</button>
         </div>
         <div class="atlas2-help">
           <button type="button" class="atlas2-btn atlas2-about-btn" aria-expanded="false" aria-controls="atlas2-about" aria-label="About this map" title="About this map">?</button>
           <div class="atlas2-sheet atlas2-about" id="atlas2-about" role="dialog" aria-labelledby="atlas2-about-title" hidden>
             <div class="atlas2-sheet-head"><strong id="atlas2-about-title">About this map</strong><button type="button" class="atlas2-sheet-close atlas2-about-close" aria-label="Close">×</button></div>
-            <p class="atlas2-about-p atlas2-about-use"><b>Folio’s Atlas.</b> Drag the globe, scroll or pinch to zoom, and tap any place for its card — a country’s story, a battle, a city, a people. The <b>year rail</b> along the bottom takes you back through the states the cards teach, as they stood. The switch at the top left — on a phone, under the menu button at the top right — chooses between the plain <b>Map</b>, <b>your atlas</b> (the places on the cards you have studied) and the <b>full atlas</b> (every place any card is about); a place card lists its cards. Search (the magnifier on a phone) finds places, rivers, battles and states of any age. The same globe draws the maps on the cards and plays Find it.</p>
+            <p class="atlas2-about-p atlas2-about-use"><b>Folio’s Atlas.</b> Drag the globe, scroll or pinch to zoom, and tap any place for its card — a country’s story, a battle, a city, a people. The <b>year rail</b> along the bottom takes you back through the states the cards teach, as they stood. The switch at the top left — on a phone, under the menu button at the top right — chooses between the plain <b>Standard</b> map and <b>Personal</b>, your atlas: the places on the cards you have studied, with every other place any card is about in grey until you discover it (the Legend's <b>Undiscovered places</b> hides those); a place card lists its cards. Search (the magnifier on a phone) finds places, rivers, battles and states of any age. The same globe draws the maps on the cards and plays Find it.</p>
             <p class="atlas2-about-p">The present-day earth from open data: coastlines from OpenStreetMap, borders and places from Natural Earth, lakes from HydroLAKES, relief from ETOPO 2022, names checked against Wikidata. <a class="atlas2-about-credits" href="#credits">Sources and credits</a> lists every source with its licence.</p>
             <p class="atlas2-about-p atlas2-about-history">The years before today draw <b>the states Folio’s cards teach</b> and some others of their time that no card covers yet — their borders from Cliopatria (Seshat), conflated onto today’s coast — not every state of the period: plain land in a past year is a state not drawn yet, or one the source does not draw. A year shows the borders as they stood on <b>31 December</b> of that year.</p>
             <p class="atlas2-about-p atlas2-about-caution">Every border and coastline here is a reconstruction from those sources, drawn at the resolution each allows and as it stood on the day it was retrieved; a border is a guide to where a boundary runs, not a judgement on where it lies.</p>
@@ -985,6 +984,7 @@
       inputs.relief.disabled = STATIC2D || FILE;   // the still view and a file:// page have no relief (the note in the sheet says why)
       for (const r of inputs.density) r.checked = r.value === layers.density;
       for (const r of inputs.peoples) r.checked = r.value === layers.peoples;
+      if (inputs.undiscovered) inputs.undiscovered.checked = layers.undiscovered !== false;
       reflectPeoplesNote();
     }
     function setLayers(patch) {
@@ -996,7 +996,7 @@
       view.graticule = layers.graticule;
       if (!EMBED) { saveLayers(layers); try { window.dispatchEvent(new CustomEvent("atlas2:layers", { detail: { relief: layers.relief, strength: layers.strength } })); } catch (e) {} }   // 2026-10-18: the card windows follow the relief switch and its strength (atlas-embed.js reliefSetting)
       reflectLayers(); invalidate();
-      if (JSON.stringify(layers) !== before) { if (before.indexOf('"peoples":"' + layers.peoples + '"') < 0) refreshPresence(true); requestLayout("legend", true); }
+      if (JSON.stringify(layers) !== before) { if (before.indexOf('"peoples":"' + layers.peoples + '"') < 0) refreshPresence(true); if (timeReady && typeof studyLayersMoved === "function") studyLayersMoved(); requestLayout("legend", true); }
     }
     reflectLayers();
     const sheetOpenClass = () => el.classList.toggle("atlas2-sheet-open", !sheet.hidden || !el.querySelector(".atlas2-about").hidden);
@@ -2295,7 +2295,12 @@
        theme, and the selected name, which had 3.4 (4 in a dark theme), the cap. `test-atlas-halos.js` measures the halo each style paints, per theme. */
     const HALO_W_MAX = 3.2;
     const haloWidthFor = (p) => (p.id === sel.id ? HALO_W_MAX : haloDark ? HALO_W_DARK : HALO_W);   // CSS px at Medium: the stroke's width, half of it showing round the glyph
-    const markSprites = new Map(), MARK_SPRITE_MAX = 400;   // the study marks' glyph bitmaps (markSprite, below); cleared with the colours
+    const markSprites = new Map(), MARK_SPRITE_MAX = 400;
+    /* UNDISCOVERED, IN GREY (2026-12-13, on request: "all locations that the user has yet to discover … shall be grayed out"): on the Personal view with the Legend's
+       Undiscovered places on (the effective mode "full", set in applyStudy) every mark and name that is not the reader's own (flag 2) is grey — a mark's fill
+       `greyMarkCss`, as dark as the red by day and as light at night so it keeps the marks' 3:1 against the ground (test-atlas-mark-outline.js), a name `greyInkCss`,
+       the ink moved toward the paper as far as it still reads 3:1 against the halo, the land and the sea (visibly grey; a name of the reader's own keeps 7:1). Standard and the Personal view without them are unchanged. */
+    let greyNow = false, greyMarkCss = "#595959", greyInkCss = "#6b6b6b";   // the study marks' glyph bitmaps (markSprite, below); cleared with the colours
     function labelColours() {
       const { ink, paper, paper2, indigo, ochre, dark } = themeTokens();
       const hex = (c) => "#" + c.map((v) => Math.round(Math.max(0, Math.min(1, v)) * 255).toString(16).padStart(2, "0")).join("");
@@ -2329,6 +2334,14 @@
         for (let t = 0.05; t <= 0.6; t += 0.05) { const c = mix(base, paper, t); if (cr(c, paper) < 7.2 || cr(c, pal.land) < 4.7 || cr(c, pal.ocean) < 4.7) break; soft = c; }
         softCss = hex(soft);
       }
+      greyMarkCss = dark ? "#adadad" : "#595959";   // the red's luminance (#b22a20 ≈ 0.10, #ec9e97 ≈ 0.44), without its hue
+      {
+        const pal = readPalette(), lum = (c) => { const f = (v) => (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)); return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]); };
+        const cr = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+        const base = dark ? ink : [0, 0, 0]; let g = base;
+        for (let t = 0.05; t <= 0.7; t += 0.05) { const c = mix(base, paper, t); if (cr(c, paper) < 3.1 || cr(c, pal.land) < 3.1 || cr(c, pal.ocean) < 3.1) break; g = c; }
+        greyInkCss = hex(g);
+      }
       accentCss = hex(ochre);   // the fill of the reader's own marks (Phase 3b)
       markSprites.clear();   // the glyph sprites carry these colours (the frame gate, 2026-10-17)
       void paper2; void indigo;
@@ -2340,14 +2353,14 @@
        (SEL_GOLD.line), a highlighter stroke round the letters; in a dark theme it keeps the lightened ochre on the dark halo, which already stood out. */
     const SEL_HALO_DAY = "#ffc04a";   // = SEL_GOLD.line, rgba(255,192,74)
     const haloFor = (p) => (p.id === sel.id && !haloDark ? SEL_HALO_DAY : haloCss);
-    const inkFor = (p) => (p.id === sel.id ? (haloDark ? selCss : "#000000") : WATER_KINDS[p.kind] ? waterCss : (STYLE_BY_ID[p.style] && STYLE_BY_ID[p.style].soft) ? softCss : inkCss);
+    const inkFor = (p) => (p.id === sel.id ? (haloDark ? selCss : "#000000") : greyNow && p.st !== 2 ? greyInkCss : WATER_KINDS[p.kind] ? waterCss : (STYLE_BY_ID[p.style] && STYLE_BY_ID[p.style].soft) ? softCss : inkCss);
     /* the Poster's colours: the selected state's own slot (`slotOf`) — its deep shade for the outline and the shadow by day, cream letters; at night black outline and shadow,
        letters in a pale tint of the slot. A selection that is not a past state (a present-day country) takes the ochre slot (0). */
     function posterSlot(p) { const row = G.byId && G.byId.get(p.id); const s = row && row.hist && row.ent != null ? slotOf(row.ent) : -1; return s >= 0 ? s : 0; }
     function posterColours(p) { const k = posterSlot(p); return haloDark ? { shadow: "#000000", line: "#000000", fill: SLOT_TINT_NIGHT[k] } : { shadow: SLOT_DEEP[k], line: SLOT_DEEP[k], fill: "#fffaf0" }; }   // the reader's own places took the selection's accent (Phase 3b) until 2026-10-25: every name is the ink now (the owner: "the text black")
     const SPRITE_PAD = 4;   // CSS px of margin round a sprite's box (the halo's reach)
     const spriteCache = new Map(); let spriteGen = 0;   // key → sprite; spriteGen bumps on a theme or font change
-    function spriteKey(p) { if (!p.glyphs || !p.glyphs.length) return null; const x0 = Math.floor(p.box[0]), y0 = Math.floor(p.box[1]); let g = ""; for (const q of p.glyphs) g += (Math.round((q[0] - x0) * 4) + "," + Math.round((q[1] - y0) * 4) + "," + (q[2] ? Math.round(q[2] * 100) : 0) + "," + (q[3] ? 1 : 0) + ";"); return p.id + "|" + p.style + "|" + p.text + "|" + (p.id === sel.id ? 1 + ":" + posterSlot(p) : 0) + (p.st === 2 ? "m" : "") + "|" + dprNow + "|" + spriteGen + "|" + g; }
+    function spriteKey(p) { if (!p.glyphs || !p.glyphs.length) return null; const x0 = Math.floor(p.box[0]), y0 = Math.floor(p.box[1]); let g = ""; for (const q of p.glyphs) g += (Math.round((q[0] - x0) * 4) + "," + Math.round((q[1] - y0) * 4) + "," + (q[2] ? Math.round(q[2] * 100) : 0) + "," + (q[3] ? 1 : 0) + ";"); return p.id + "|" + p.style + "|" + p.text + "|" + (p.id === sel.id ? 1 + ":" + posterSlot(p) : 0) + (p.st === 2 ? "m" : greyNow ? "g" : "") + "|" + dprNow + "|" + spriteGen + "|" + g; }
     /* A CACHED SPRITE IS THE PICTURE, NOT THE PLACE (2026-10-16; the Songhai flake, CI runs 3564, 3627, 3628, 3630). The key above holds the glyphs RELATIVE to the box's floor, so the same name laid out again at another
        position with the same quarter-pixel offsets (about one in sixteen, and any label that moves between two layouts can do it) is a hit — and the cached sprite carries the x0/y0 of the layout that first drew it, so the
        name was painted where it used to be and nothing at all where the layout now puts it. CI's log of run 3630 showed it: "drawn from 288,467, expected 117,539". A hit now returns the same canvas with THIS label's own corner. */
@@ -2384,7 +2397,7 @@
       return { c, x0, y0, w, h, pad };
     }
     function drawMarker(ctx, x, y, r, kind, hot, p) {
-      ctx.fillStyle = hot ? selCss : markCss; ctx.strokeStyle = haloCss;
+      ctx.fillStyle = hot ? selCss : greyNow && p && p.st !== 2 ? greyMarkCss : markCss; ctx.strokeStyle = haloCss;
       ctx.beginPath();
       if (kind === "capital") ctx.rect(x - r, y - r, 2 * r, 2 * r); else ctx.arc(x, y, r, 0, Math.PI * 2);
       ctx.lineWidth = (haloDark ? HALO_W_DARK : HALO_W) * LS; ctx.stroke(); ctx.fill();   // the names' halo under the dot in every theme, as under a glyph (dark: decision a, 2026-10-18 b; day: 2026-10-18 b of the seventh look)
@@ -2401,7 +2414,7 @@
     function paintMark(x, path, mine, hot) {
       const op = (m) => (path ? x[m](path) : x[m]());
       x.lineWidth = (haloDark ? HALO_W_DARK : HALO_W) * LS; x.strokeStyle = haloCss; op("stroke");   // the names' halo, stroked first, in either theme
-      x.fillStyle = markCss; op("fill");   // red, the reader's own and the rest alike (2026-10-25)
+      x.fillStyle = !mine && greyNow ? greyMarkCss : markCss; op("fill");   // red, the reader's own and the rest alike (2026-10-25) — but grey for an undiscovered place on the Personal view (greyNow, 2026-12-13)
       if (hot) { x.lineWidth = 1.5; x.strokeStyle = haloDark ? selCss : accentCss; op("stroke"); }   // the selected mark: a ring inside its fill's edge — the lightened ochre on a dark theme's light fill, the ochre on a day's dark one
     }
     const countInk = () => haloCss;   // a ring's or a square's count is the halo's colour: dark on a dark theme's light fill, the paper on a day's dark one
@@ -2472,7 +2485,7 @@
        (labelColours) and when it grows past MARK_SPRITE_MAX. The selected mark and the fan keep drawing paths: one each. The geometry is
        markInto's, the same as the Legend's. City stack membership is computed once per layout in the worker (stackGroups), never per frame. */
     function markSprite(shape, h, lw, mine, count) {
-      const hq = Math.round(h * 4) / 4, dpr = labelRes(), key = shape + "|" + hq + "|" + lw + "|" + (mine ? 1 : 0) + "|" + (count || 0) + "|" + dpr;
+      const hq = Math.round(h * 4) / 4, dpr = labelRes(), key = shape + "|" + hq + "|" + lw + "|" + (mine ? 1 : greyNow ? 2 : 0) + "|" + (count || 0) + "|" + dpr;
       let s = markSprites.get(key); if (s) return s;
       if (markSprites.size >= MARK_SPRITE_MAX) markSprites.clear();
       const pad = 2, half = hq + pad, size = Math.max(1, Math.ceil(2 * half * dpr));
@@ -3391,7 +3404,13 @@
     const AS = root.AtlasStudy;
     const SU = H.study || null;
     const MODE_KEY = "folio.atlas2.study", COLL_KEY = "folio.atlas2.studyOff", OPEN_KEY = "folio.atlas2.studyOpen";
-    const ST = { ready: false, loading: false, failed: false, open: !PHONE, mode: "map", hidden: new Set(), idx: null, st: null, flags: new Map(), tappable: null, colls: [], rev: 0 };
+    /* THE TWO VIEWS (2026-12-13, on request: "rename map to standard … combine all and personal"): the switch is Standard | Personal (`ST.view`, stored under MODE_KEY as
+       "map" | "personal"; a stored "full" reads as Personal). `ST.mode` stays the EFFECTIVE mode every rule below reads: "map" on Standard; on Personal "full" while the
+       Legend's Undiscovered places is on (the default) — every place any card is about, the reader's own as before and the rest GREY (`greyUndisc`, paintMark, inkFor) —
+       and "personal" when it is off (only what a studied card discovered, the Personal Atlas of 2026-10-18). */
+    const effMode = () => (ST.view === "map" ? "map" : layers.undiscovered === false ? "personal" : "full");
+    function studyLayersMoved() { try { if (!ST.ready) return; } catch (e) { return; } const m = effMode(); if (m !== ST.mode) { ST.mode = m; applyStudy(); } }
+    const ST = { ready: false, loading: false, failed: false, open: !PHONE, view: "map", mode: "map", hidden: new Set(), idx: null, st: null, flags: new Map(), tappable: null, colls: [], rev: 0 };
     const stRead = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
     { const v = stRead(OPEN_KEY); if (v === "1" || v === "0") ST.open = v === "1"; }   // a stored choice wins over the phone default (collapsed)
     const stWrite = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
@@ -3504,7 +3523,7 @@
         const known = new Set(ST.colls.map((c) => c.id));
         ST.hidden = new Set((Array.isArray(hidden) ? hidden : []).filter((h) => typeof h === "string" && known.has(h)));
         const m = stRead(MODE_KEY);
-        ST.mode = m === "personal" || m === "full" || m === "map" ? m : "personal";   // a reader who has not chosen opens on Personal (Oct 2026; was Map with nothing studied)
+        ST.view = m === "map" ? "map" : "personal"; ST.mode = effMode();   // a reader who has not chosen opens on Personal (Oct 2026; was Map with nothing studied); a stored "full" is Personal (2026-12-13)
         if (!m) showIntro();
       }
       applyStudy();
@@ -3512,6 +3531,7 @@
     function applyStudy() {
       ST.flags = ST.ready ? AS.flags(ST.idx, ST.st, ST.mode, ST.hidden, info) : new Map();
       ST.tappable = AS.tappableSet(ST.ready ? ST.idx : null, ST.mode, ST.flags, time.unlinkedIds);   // what a tap may open (the tap rules, 2026-10-17; an unlinked state on Map and Full, 2026-12-05)
+      greyNow = !EMBED && ST.ready && ST.mode === "full";   // the undiscovered places in grey (2026-12-13)
       PI.mode = ST.ready ? ST.mode : "map"; PI.flags = ST.flags; refreshPresence();   // 2c: the Personal and Full Atlas decide which peoples a reader sees
       ST.rev++; refreshPersonalPresent();
       ST.battles = ST.ready && AS.battleMarks ? AS.battleMarks(ST.idx, ST.st, ST.mode, ST.hidden, info) : [];   // the battles the page may mark in their own year (2026-12-05)
@@ -3520,10 +3540,18 @@
       if (cardOpen && cardRow) appendStudyCards(cardRow);
       invalidateLabels(); requestLayout("study", true);
     }
-    function setStudyMode(m) {
+    /* the switch's two buttons: Standard ("map") and Personal ("personal"), the Legend's Undiscovered places deciding the effective mode */
+    function setStudyView(v) {
       closeIntro(false);   // a press on any view, the current one included, is the note read
-      if (!ST.ready || !/^(map|personal|full)$/.test(m) || m === ST.mode) return;
-      ST.mode = m; stWrite(MODE_KEY, m); applyStudy();
+      if (!ST.ready || !/^(map|personal)$/.test(v) || v === ST.view) return;
+      ST.view = v; stWrite(MODE_KEY, v); ST.mode = effMode(); applyStudy();
+    }
+    /* the suites' handle, by EFFECTIVE mode: "map" is Standard, "full" Personal with the undiscovered places, "personal" Personal without them */
+    function setStudyMode(m) {
+      if (!ST.ready || !/^(map|personal|full)$/.test(m)) { closeIntro(false); return; }
+      if (m !== "map" && (layers.undiscovered !== false) !== (m === "full")) setLayers({ undiscovered: m === "full" });
+      if (ST.view !== (m === "map" ? "map" : "personal")) setStudyView(m === "map" ? "map" : "personal");
+      else { closeIntro(false); if (ST.mode !== effMode()) { ST.mode = effMode(); applyStudy(); } }
     }
     /* THE DEFAULT VIEW (Phase 3c): a reader who opens on the Personal Atlas with studied places is shown THEM — centred on where they lie,
        zoomed to hold nine in ten of them (study.js `framing`, clamped to 3–24 km/px and never wider than the whole earth) — rather than
@@ -3531,7 +3559,7 @@
        Personal (a stored Map or Full keeps today's default); with no places, or places spread right round the globe, nothing changes. */
     let framed = false, userMoved = false, deepView = false, lastFrame = null;
     function maybeFrame() {
-      if (framed || userMoved || deepView || !AS || !ST.ready || !G.ready || !stats.ready || !ST.st || ST.mode !== "personal") return;
+      if (framed || userMoved || deepView || !AS || !ST.ready || !G.ready || !stats.ready || !ST.st || ST.view !== "personal") return;
       framed = true;
       const pts = []; for (const [id, f] of ST.flags) { if (f !== 2) continue; const r = G.byId.get(id); if (r && r.at && !r.hist) pts.push(r.at); }
       const fr = AS.framing(pts, { shortPx: Math.min(cssW, cssH), minKmpp: Math.max(3, kmFloor()), maxKmpp: R_KM / base });
@@ -3558,7 +3586,8 @@
       const moreEl = studyEl.querySelector(".atlas2-study-details"), toggleEl = studyEl.querySelector(".atlas2-study-toggle");
       const sumEl = studyEl.querySelector(".atlas2-study-sum"), noteEl = studyEl.querySelector(".atlas2-study-note"), emptyEl = studyEl.querySelector(".atlas2-study-empty"), collsEl = studyEl.querySelector(".atlas2-study-colls");
       studyEl.setAttribute("data-mode", ST.mode); studyEl.setAttribute("data-ready", ST.ready ? "1" : "0");
-      for (const b of studyEl.querySelectorAll("button[data-mode]")) { const on = b.getAttribute("data-mode") === ST.mode; b.setAttribute("aria-checked", String(on)); b.classList.toggle("on", on); b.disabled = !ST.ready; }
+      if (inputs.undiscovered) { inputs.undiscovered.disabled = !ST.ready || ST.view === "map"; inputs.undiscovered.closest("label").title = ST.view === "map" ? "On the Personal view only: the Standard map draws no study marks" : "On the Personal view: the places you have not yet discovered, in grey"; }   // the switch belongs to the Personal view (2026-12-13)
+      for (const b of studyEl.querySelectorAll("button[data-mode]")) { const on = b.getAttribute("data-mode") === ST.view; b.setAttribute("aria-checked", String(on)); b.classList.toggle("on", on); b.disabled = !ST.ready; }
       const playEl = el.querySelector(".atlas2-study-play"), meterEl = el.querySelector(".atlas2-study-meter");   // on a phone both stand in the menu, beside the panel
       if (!ST.ready) { sumEl.textContent = "Reading your cards…"; noteEl.hidden = true; emptyEl.hidden = true; collsEl.hidden = true; moreEl.hidden = true; toggleEl.hidden = true; playEl.hidden = true; meterEl.hidden = true; return; }
       // the playback (2026-11): offered once a studied card has a place and the host can date a card
@@ -3574,7 +3603,7 @@
       /* THE PROGRESS METER (2026-11): in the Personal Atlas, "X of Y places discovered" per collection — Y the places (and polities) any of the collection's
          cards is about in card-places.js, X those the reader has discovered, which is what the Personal Atlas draws: a place of a studied card
          (AtlasStudy.collections' `mine`, the figure the chips' titles already gave). Computed, never stored; a switched-off collection keeps its row. */
-      const meter = ST.mode === "personal" ? ST.colls.filter((c) => c.mine > 0) : [];
+      const meter = ST.view === "personal" ? ST.colls.filter((c) => c.mine > 0) : [];
       meterEl.hidden = !meter.length;
       meterEl.innerHTML = meter.map((c) => { const pc = c.places ? Math.round(100 * c.mine / c.places) : 0; return `<li data-coll="${escText(c.id)}"><span class="atlas2-meter-name">${escText(c.name)}</span><span class="atlas2-meter-n">${c.mine.toLocaleString("en-GB")} of ${c.places.toLocaleString("en-GB")} places discovered</span><span class="atlas2-meter-bar" aria-hidden="true"><i style="width:${pc}%"></i></span></li>`; }).join("");
       // the collection chips and the note sit under a disclosure (collapsed by default on a phone, where the panel is 120 px of a 700 px frame):
@@ -3588,7 +3617,7 @@
     }
     if (studyEl) {
       studyEl.addEventListener("click", (e) => {
-        const m = e.target.closest("button[data-mode]"); if (m) { setStudyMode(m.getAttribute("data-mode")); return; }
+        const m = e.target.closest("button[data-mode]"); if (m) { setStudyView(m.getAttribute("data-mode")); return; }
         if (e.target.closest(".atlas2-study-toggle")) { setStudyOpen(!ST.open); return; }
         const c = e.target.closest("button[data-coll]"); if (c) { toggleColl(c.getAttribute("data-coll")); const again = studyEl.querySelector(`[data-coll="${c.getAttribute("data-coll").replace(/"/g, '\\"')}"]`); if (again) again.focus({ preventScroll: true }); }
       });
@@ -3596,7 +3625,7 @@
       studyEl.querySelector(".atlas2-study-modes").addEventListener("keydown", (e) => {
         if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
         const bs = [...studyEl.querySelectorAll("button[data-mode]")].filter((b) => !b.disabled), i = bs.findIndex((b) => b === document.activeElement); if (i < 0) return;
-        e.preventDefault(); const n = bs[(i + (e.key === "ArrowRight" ? 1 : bs.length - 1)) % bs.length]; n.focus(); setStudyMode(n.getAttribute("data-mode"));
+        e.preventDefault(); const n = bs[(i + (e.key === "ArrowRight" ? 1 : bs.length - 1)) % bs.length]; n.focus(); setStudyView(n.getAttribute("data-mode"));
       });
     }
     /* PLAYING YOUR CARDS IN ORDER (2026-11, on request): the "Play your cards in order" button under the count line (in the menu on a phone) steps
@@ -3762,7 +3791,7 @@
       statsNow: () => Object.assign(R.stats(), { landChanges: { started: lcStarted, failed: lcFailed, rows: lcTable ? lcTable.rows.length : 0, ready: lcReady.size, alive: view.landChanges.slice(), year: time.year, meshes: Object.fromEntries(lcStats) }, frameTrace: stats.frameTrace ? stats.frameTrace.slice() : null, taskMs: stats.taskMs ? Object.fromEntries(Object.entries(stats.taskMs).map(([k, v]) => [k, Math.round(v)])) : null, frameMsP95: pct95(stats.frames), frameMsMean: stats.frames.length ? Math.round(stats.frames.reduce((p, q) => p + q, 0) / stats.frames.length) : 0, kmPerPx: kmPerPx(), wanted: view.tiles.length, resScale, stage, lodBias: lodBias(), mode: STATIC2D ? "canvas2d" : "webgl2", pending: landTiles.pending.size, resident: landTiles.stats.resident, fetched: landTiles.stats.fetched, tileBytes: landTiles.stats.bytes, evicted: landTiles.stats.evicted, waterWanted: view.waterTiles.length, waterPending: waterTiles.pending.size, reliefWanted: view.relief.tiles.length, reliefPending: reliefTiles.pending.size, reliefBytes: reliefTiles.stats.bytes, detailWanted: view.relief.detail.length, detailPending: detailTiles.pending.size, detailBytes: detailTiles.stats.bytes, detailMix: view.relief.detailMix, detailIndex: !!detailIndex, reliefFade: view.relief.fade, riversOn: view.rivers, lakesOn: view.lakes, reliefOn: view.relief.on, phone: PHONE,
         year: time.year, historyFaces: time.alive.length, labelsPlaced: L.placed.length, labelCandidates: L.candidates, labelCap: L.cap, labelLayoutMs: L.lastLayoutMs, labelLayoutP95: pct95(stats.labelLayout), labelSpriteMs: L.lastSpriteMs || 0, labelSpriteP95: pct95(stats.labelSprite), labelDrawMs: L.lastDrawMs, labelDrawP95: pct95(stats.labelDraw), markDrawMs: L.lastMarkMs, markDrawP95: pct95(stats.markDraw), marksDrawn: L.ln,  marksLaid: L.marks.length, labelBudgets: { drawMs: LABEL_DRAW_BUDGET_MS, layoutMs: LABEL_LAYOUT_BUDGET_MS }, heapMB: heapMB(), density: layers.density, zoomLevel: zoomLevel() }),
       // Phase 1c, for the suites and the console
-      study: { enabled: () => !!(SU && AS), ready: () => ST.ready, mode: () => ST.mode, setMode: setStudyMode, open: () => ST.open, setOpen: setStudyOpen, summary: () => (ST.ready ? Object.assign(AS.summary(ST.st, ST.mode, ST.flags), { studiedCards: ST.st.cards.length, studiedPlaces: ST.st.all.size, noPlace: ST.st.noPlace, total: ST.st.total }) : null),
+      study: { enabled: () => !!(SU && AS), ready: () => ST.ready, mode: () => ST.mode, setMode: setStudyMode, view: () => ST.view, setView: setStudyView, open: () => ST.open, setOpen: setStudyOpen, summary: () => (ST.ready ? Object.assign(AS.summary(ST.st, ST.mode, ST.flags), { studiedCards: ST.st.cards.length, studiedPlaces: ST.st.all.size, noPlace: ST.st.noPlace, total: ST.st.total }) : null),
         flags: () => [...ST.flags], collections: () => ST.colls.map((c) => Object.assign({ off: ST.hidden.has(c.id) }, c)), hidden: () => [...ST.hidden], toggleColl,
         /* the layout's marks (every flagged place or polity within the view and its margin, with whether its ground was clear at layout), the marks drawn in the last frame, the fan, the hidden list */
         marks: () => { const names = new Map(L.placed.filter((p) => p.st && p.text).map((p) => [p.id, p.text])); return L.marks.map((m) => ({ id: m.id, kind: m.kind, cls: m.cls || "", st: m.st, marker: m.shape, layer: m.layer, h: m.h, n: m.n, score: m.score, clear: !!m.clear, sx: m.sx, sy: m.sy, text: names.get(m.id) || "", members: m.members ? m.members.slice() : null, count: m.count || 0, city: m.city || "", name: m.name || "", ox: m.ox || 0, oy: m.oy || 0, cap: !!m.cap })); },
@@ -3779,7 +3808,7 @@
       frame: () => [cssW, cssH],
       drawSamples: () => ({ labels: stats.labelDraw.slice(), marks: (stats.markDraw || []).slice() }),
       labels: () => L.placed, labelScale: () => LS, labelsLive: () => L.live, layoutSeq: () => L.seq, layoutNow: () => new Promise((res) => { layoutWaiters.push(res); requestLayout("test", true); }), labelsReady: () => gazInWorker && metricsSent > 0,
-      gazetteer: () => G, styles: STYLES, palette: () => palette, colours: () => ({ halo: haloCss, ink: inkCss, soft: softCss, softStyles: STYLES.filter((t) => t.soft).map((t) => t.id), water: waterCss, selected: selCss, selectedName: { ink: haloDark ? selCss : "#000000", halo: haloDark ? haloCss : SEL_HALO_DAY }, accent: accentCss, dark: haloDark, haloWidth: haloDark ? HALO_W_DARK : HALO_W, mark: markCss, markFill: markCss, markOwnFill: markCss, markLine: haloCss, markLineWidth: haloDark ? HALO_W_DARK : HALO_W }),
+      gazetteer: () => G, styles: STYLES, palette: () => palette, colours: () => ({ halo: haloCss, ink: inkCss, soft: softCss, softStyles: STYLES.filter((t) => t.soft).map((t) => t.id), water: waterCss, selected: selCss, selectedName: { ink: haloDark ? selCss : "#000000", halo: haloDark ? haloCss : SEL_HALO_DAY }, accent: accentCss, dark: haloDark, haloWidth: haloDark ? HALO_W_DARK : HALO_W, mark: markCss, markFill: greyNow ? greyMarkCss : markCss, markOwnFill: markCss, markGrey: greyMarkCss, greyInk: greyInkCss, grey: greyNow, markLine: haloCss, markLineWidth: haloDark ? HALO_W_DARK : HALO_W }),
       select: selectById, selectedId: () => sel.id, stack: () => sel.stack.map((r) => r.id), selection: () => ({ id: sel.id, ent: time.selected, faces: selectedFaces(), rings: selRings && selRings.faces.every((f) => selectedFaces().indexOf(f) >= 0) ? selRings.rings.length : 0, points: selRings ? selRings.rings.reduce((n, r) => n + r.length / 3, 0) : 0, level: selRings ? selRings.level : null, gold: SEL_GOLD }), stackAt: (x, y) => stackAt(x, y).map((r) => r.id), pickAt, hitAt: (x, y) => hitAt(x, y).map((h) => h.p.id), clearSelection,
       card: () => ({ open: cardOpen, id: cardRow ? cardRow.id : null, title: cardTitle.textContent, snap: PHONE && cardOpen ? sheetSnap : null }), sheetSnap: (k) => setSnap(k), sheetHeights: () => (PHONE ? sheetHeights() : null),
       search: (q) => runSearch(q).map((r) => r.id), chooseResult, flyTo, flyToRow: (id, open) => { const r = G.byId.get(id); if (r) flyToRow(r, open); return !!r; }, flying: () => !!flying,

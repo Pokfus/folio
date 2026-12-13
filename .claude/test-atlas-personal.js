@@ -108,6 +108,7 @@ const YEARS = [-483, 2025];
   {
     console.log("\n\x1b[1m1–3) the seeded reader: Personal draws only what their cards discovered; Full still names the rest; an undiscovered state's ground is the darker empty land\x1b[0m\n");
     const { ctx, page, errors } = await open(browser, READER);
+    await mode(page, "personal");   // the Personal view opens with the undiscovered places in grey (2026-12-13): the Legend's switch off is the Personal Atlas this suite reads
     const isMine = owned(mine);
     check("the seeded reader opens on their Personal Atlas with " + mine.size + " flagged ids (the Node computation)", (await A(page, (c) => c.study.mode())) === "personal" && (await A(page, (c) => c.study.flags().filter(([, f]) => f === 2).length)) === mine.size);
     for (const y of YEARS) for (const [name, lon, lat, k] of VIEWS) {

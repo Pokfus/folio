@@ -102,8 +102,14 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
   {
     const { ctx, page, errors } = await open(browser, []);
     const s0 = await study(page);
-    check("the panel is there, with three radios named Map, Personal and Full", JSON.stringify(await page.$$eval(".atlas2-study [role=radio]", (b) => b.map((x) => x.textContent.trim()))) === '["Map","Personal","Full"]');
-    check("a reader with no cards opens on the Personal Atlas (Oct 2026, on request; it was the plain Map), empty — the globe carries no study mark", s0.mode === "personal" && s0.flags.length === 0 && (await marks(page)).length === 0, JSON.stringify(s0.mode));
+    check("the panel is there, with two radios named Standard and Personal (2026-12-13: Map renamed, Full folded into Personal)", JSON.stringify(await page.$$eval(".atlas2-study [role=radio]", (b) => b.map((x) => x.textContent.trim()))) === '["Standard","Personal"]');
+    check("a reader with no cards opens on the Personal view with the undiscovered places (effective mode full), every place grey", s0.mode === "full" && (await A(page, (c) => c.study.view())) === "personal" && s0.flags.length > 0 && s0.flags.every(([, f]) => f === 1) && (await A(page, (c) => c.colours().grey)) === true, JSON.stringify(s0.mode));
+    check("the Legend carries the Undiscovered places switch, on", await page.$eval('.atlas2-sheet [data-layer="undiscovered"]', (i) => i.checked && !i.disabled));
+    await page.$eval('.atlas2-sheet [data-layer="undiscovered"]', (i) => i.click()); await sleep(250);   // the checkbox itself (a click fires its change)
+    const s0b = await study(page);
+    check("…and turning it off leaves the Personal Atlas of the studied places only: empty, no study mark", s0b.mode === "personal" && s0b.flags.length === 0 && (await marks(page)).length === 0 && (await A(page, (c) => c.colours().grey)) === false, s0b.mode);
+    await page.$eval('.atlas2-sheet [data-layer="undiscovered"]', (i) => i.click()); await sleep(250);
+    check("…and on again, the grey places are back", (await study(page)).mode === "full");
     // the first visit's note (showIntro): shown once, under the study panel, saying the Personal Atlas fills in as the reader studies
     const intro = await page.evaluate(() => { const n = document.querySelector(".atlas2-intro"); if (!n || n.hidden) return null; const r = n.getBoundingClientRect(), p = document.querySelector(".atlas2-study").getBoundingClientRect(); return { text: n.textContent.replace(/\s+/g, " ").trim(), under: r.top >= p.bottom && Math.abs(r.left - p.left) < 2, remembered: localStorage.getItem("folio.atlas2.intro") }; });
     check("…and a note explains that the Personal Atlas fills in as the reader studies geography and history cards", !!intro && /Personal Atlas/.test(intro.text) && /fills in as you study/.test(intro.text) && /geography or history card/.test(intro.text), intro && intro.text);
@@ -111,25 +117,26 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     await page.click(".atlas2-intro-ok"); await sleep(150);
     check("\"Got it\" closes the note", await page.$eval(".atlas2-intro", (n) => n.hidden));
     await page.reload({ waitUntil: "load" }); await ready(page);
-    check("…and a reload does not show it again, the view still Personal", (await page.$eval(".atlas2-intro", (n) => n.hidden)) && (await study(page)).mode === "personal");
-    await page.click('.atlas2-study [data-mode="personal"]'); await sleep(200);
+    check("…and a reload does not show it again, the view still Personal", (await page.$eval(".atlas2-intro", (n) => n.hidden)) && (await A(page, (c) => c.study.view())) === "personal");
+    await A(page, (c) => c.study.setMode("personal")); await sleep(200);
     const e1 = await panelText(page, ".atlas2-study-empty");
-    check("Personal says, honestly, that nothing is theirs yet — and the Full Atlas is one tap away", /haven’t studied any cards yet/.test(e1 || "") && /Full Atlas/.test(e1 || ""), e1);
+    check("Personal without the undiscovered places says, honestly, that nothing is theirs yet — and that the Legend's switch shows every place", /haven’t studied any cards yet/.test(e1 || "") && /Undiscovered places/.test(e1 || ""), e1);
     check("…with no count line and no collection row to switch", (await panelText(page, ".atlas2-study-sum")) === null && (await page.$eval(".atlas2-study-colls", (e) => e.hidden)));
-    await page.click('.atlas2-study [data-mode="full"]'); await sleep(250);
+    await A(page, (c) => c.study.setMode("full")); await sleep(250);
     const s1 = await study(page);
     const places = IDX.ids.filter((id) => !id.startsWith("pol:")).length, pols = IDX.ids.length - places;
     check("Full flags every place any card is about (" + IDX.ids.length + " ids), none of them the reader's", s1.mode === "full" && s1.flags.length === IDX.ids.length && s1.flags.every(([, f]) => f === 1), s1.flags.length + " flagged");
-    check("…and says how many: " + places.toLocaleString("en-GB") + " places and " + pols + " polities", (await panelText(page, ".atlas2-study-sum")) === `${places.toLocaleString("en-GB")} places and ${pols} polities on the Full Atlas`, await panelText(page, ".atlas2-study-sum"));
+    check("…and says how many: " + places.toLocaleString("en-GB") + " places and " + pols + " polities", (await panelText(page, ".atlas2-study-sum")) === `${places.toLocaleString("en-GB")} places and ${pols} polities in all · 0 discovered`, await panelText(page, ".atlas2-study-sum"));
     await view(page, 23, 38, 6);
     const m1 = await marks(page);
     check("the Aegean in the Full Atlas carries marks of the site, settlement and peak shapes (seven glyphs since 2026-10-18, no star; a city stack carries its count), all of them unstudied", m1.some((m) => m.marker === "diamond") && m1.some((m) => m.marker === "triangle") && m1.every((m) => ["diamond", "triangle", "disc", "square", "cross", "stack", "house"].includes(m.marker) && m.st === 1), m1.length + " marks");
-    check("the choice is remembered per viewer (localStorage)", (await page.evaluate(() => localStorage.getItem("folio.atlas2.study"))) === "full");
+    check("the choice is remembered per viewer (localStorage: the view, and the Legend's switch)", ["personal", null].includes(await page.evaluate(() => localStorage.getItem("folio.atlas2.study"))) && JSON.parse(await page.evaluate(() => localStorage.getItem("folio_atlas2_layers_v2") || "{}")).undiscovered === true);
     await page.reload({ waitUntil: "load" }); await ready(page);
     check("…and a reload keeps it", (await study(page)).mode === "full");
     await page.click('.atlas2-study [data-mode="map"]'); await sleep(200);
     check("the plain Map draws nothing again", (await study(page)).flags.length === 0 && (await marks(page)).length === 0);
-    check("the radios follow the arrow keys, as the legend's density stops do", await (async () => { await page.focus('.atlas2-study [data-mode="map"]'); await page.keyboard.press("ArrowRight"); await sleep(150); return (await study(page)).mode === "personal"; })());
+    check("the radios follow the arrow keys, as the legend's density stops do", await (async () => { await page.focus('.atlas2-study [data-mode="map"]'); await page.keyboard.press("ArrowRight"); await sleep(150); return (await A(page, (c) => c.study.view())) === "personal"; })());
+    check("the Standard view disables the Legend's switch (it belongs to the Personal view)", await (async () => { await A(page, (c) => c.study.setView("map")); await sleep(150); const d = await page.$eval('.atlas2-sheet [data-layer="undiscovered"]', (i) => i.disabled); await A(page, (c) => c.study.setView("personal")); return d; })());
     allErrors.push(...errors); await ctx.close();
   }
 
@@ -141,8 +148,10 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
   {
     const { ctx, page, errors } = await open(browser, READER_ALL);
     infoMap = await A(page, (c) => { const o = {}; for (const cid of c.study.index().cardIds) o[cid] = c.study.info(cid); return o; });
+    check("a reader with cards opens on their Personal view, the undiscovered places in grey", (await study(page)).mode === "full" && (await A(page, (c) => c.study.view())) === "personal");
+    await A(page, (c) => c.study.setMode("personal")); await sleep(250);
     const s = await study(page);
-    check("a reader with cards opens on their Personal Atlas", s.mode === "personal", s.mode);
+    check("…and with the Legend's switch off it is the Personal Atlas of their places only", s.mode === "personal", s.mode);
     const want = AS.summary(st, "personal", expectFlags("personal", [], infoMap));
     check("the count line is exactly the sentence the data gives: \"" + want.text + "\"", (await panelText(page, ".atlas2-study-sum")) === want.text, await panelText(page, ".atlas2-study-sum"));
     check("the honest note says how many of their cards have no place on the map yet: \"" + want.note + "\"", (await panelText(page, ".atlas2-study-note")) === want.note, await panelText(page, ".atlas2-study-note"));
@@ -158,7 +167,7 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     const inMarks = (id) => m.some((x) => x.id === id);
     check("a studied " + pr.kind + " (" + pr.name + ") is drawn at its own place, as a mark of its own", inMarks(pointId), m.map((x) => x.id).slice(0, 6).join(", "));
     check("…and every mark on the Personal globe is the reader's (flag 2): none of the unstudied places is drawn", m.length > 0 && m.every((x) => x.st === 2));
-    await page.click('.atlas2-study [data-mode="full"]'); await sleep(250);
+    await A(page, (c) => c.study.setMode("full")); await sleep(250);
     const sf = await study(page);
     const wantFull = expectFlags("full", [], infoMap);
     check("Full flags every place, the reader's apart (" + [...wantFull.values()].filter((v) => v === 2).length + " of them)", sf.flags.length === wantFull.size && sf.flags.every(([id, v]) => wantFull.get(id) === v) && sf.muted === false, sf.flags.length + " flagged");
@@ -180,7 +189,7 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     await page.reload({ waitUntil: "load" }); await ready(page);
     const s3b = await study(page);
     check("a reload keeps it off", s3b.hidden.join() === greek.id && s3b.flags.length === want3.size);
-    await page.click('.atlas2-study [data-mode="personal"]'); await sleep(250);
+    await A(page, (c) => c.study.setMode("personal")); await sleep(250);
     const s3c = await study(page);
     const want3c = expectFlags("personal", [greek.id], infoMap);
     check("the same switch removes Greece's places from the Personal Atlas too (" + want3c.size + " left)", s3c.flags.length === want3c.size && s3c.flags.every(([id, v]) => want3c.get(id) === v), s3c.flags.length + " flagged");
@@ -191,7 +200,7 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
 
     /* ------------------------------------------------------------------ 4  no stacks */
     console.log("\n\x1b[1m4) every place its own mark; a tap on marks that overlap fans them out\x1b[0m\n");
-    await page.click('.atlas2-study [data-mode="full"]'); await sleep(250);
+    await A(page, (c) => c.study.setMode("full")); await sleep(250);
     const box = await page.$eval(".atlas2-canvas", (e) => { const r = e.getBoundingClientRect(); return { x: r.left, y: r.top }; });
     const live = () => A(page, (c) => c.study.liveMarks());
     const chromeOf = () => A(page, (c) => c.chromeRects());
@@ -397,7 +406,7 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     check("the disclosure opens the collection chips and the panel grows", po.open === "1" && po.exp === "true" && po.chips > 0 && po.h > pc.h, `${pc.h | 0} → ${po.h | 0} px, ${po.chips} chips`);
     await page.click(".atlas2-study-toggle"); await sleep(250);
     check("…and collapses them again", (await page.evaluate(() => document.querySelector(".atlas2-study").getAttribute("data-open"))) === "0");
-    await page.click('.atlas2-study [data-mode="full"]'); await sleep(250);
+    await A(page, (c) => c.study.setMode("full")); await sleep(250);
     await view(page, 23, 38, 12); await view(page, 22.5, 38.5, 10);
     const placed = await A(page, (c) => ({ labels: c.labels().map((p) => ({ id: p.id, rects: p.rects })), chrome: c.chromeRects() }));
     const panelRect = await page.evaluate(() => { const e = document.querySelector(".atlas2-study").getBoundingClientRect(), f = document.querySelector(".atlas2").getBoundingClientRect(); return [e.left - f.left, e.top - f.top, e.right - f.left, e.bottom - f.top]; });
@@ -486,7 +495,7 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     await page.click(".atlas2-study-toggle"); await sleep(200);
     check("with the chips shown a click on a chip still switches its collection (toggle state has no effect on them)", await page.evaluate(() => { const b = document.querySelector(".atlas2-study [data-coll]"); const was = b.getAttribute("aria-checked"); b.click(); const now = document.querySelector(".atlas2-study [data-coll]").getAttribute("aria-checked"); document.querySelector(".atlas2-study [data-coll]").click(); return was !== now; }));
     const e0 = await open(browser, []);
-    await e0.page.click('.atlas2-study [data-mode="personal"]'); await sleep(250);
+    await A(e0.page, (c) => c.study.setMode("personal")); await sleep(250);
     const ne = await e0.page.evaluate(() => { const P = document.querySelector(".atlas2-study"); return { toggle: !P.querySelector(".atlas2-study-toggle").hidden, empty: P.querySelector(".atlas2-study-empty").textContent }; });
     check("with nothing to hide (no cards) there is no disclosure and the empty-state sentence stays", !ne.toggle && /studied any cards/.test(ne.empty), JSON.stringify(ne).slice(0, 120));
     allErrors.push(...errors, ...e0.errors); await ctx.close(); await e0.ctx.close();
@@ -708,7 +717,7 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     const shownNow = (await P()).shown;
     check("a reader who studied the Scythians' and Galatia's cards sees exactly those two peoples on their Personal Atlas, not the other ten", (await P()).mode === "personal" && shownNow.join() === "pol:galatia,pol:scythia", shownNow.join() + " in " + (await P()).mode);
     check("the year -400 draws only Scythia of them (Galatia is mapped 279–26 BCE)", (await P()).drawn === 1, String((await P()).drawn));
-    await page.click('.atlas2-study [data-mode="full"]'); await sleep(300);
+    await A(page, (c) => c.study.setMode("full")); await sleep(300);
     p = await P();
     check("the Full Atlas shows every people a card links (all twelve, each on its dates)", p.mode === "full" && p.shown.length === 12, p.shown.length + " shown");
     // collections off: the cards of a collection leave 'linked' but not 'all'
