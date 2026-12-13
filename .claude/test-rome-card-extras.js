@@ -191,6 +191,19 @@ const srv = http.createServer((rq, rs) => {
   check("rm-210's map draws the march as one route with an arrow", hm.routes === 1 && hm.arrows != null, JSON.stringify(hm));
   check("…and names Carthage, Libyssa, Trebia, Lake Trasimene and Cannae", ["Carthage", "Libyssa", "Trebia", "Lake Trasimene", "Cannae"].every((x) => hm.names.includes(x)), JSON.stringify(hm.names));
 
+  await open("rm-325");
+  const Po = await facts();
+  check("rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last", Po.label === "Pompey's extraordinary career" && Po.rows.length === 8 && /^83 BCE/.test(Po.rows[0][0]) && /Civil war/.test(Po.rows[7][1]), JSON.stringify(Po.rows.map((r) => r[0])));
+  check("…its cells link no generic Senate and no horse", !Po.cellLinks.some((x) => /=(Senate|Horse|Marius_and_Sulla)$/.test(x)), JSON.stringify(Po.cellLinks));
+  check("rm-325's Sulla, Spain, Senate and Africa open the dictator, Hispania, the Roman Senate and the Roman province", ["Sulla=Lucius_Cornelius_Sulla", "Spain=Hispania", "Senate=Roman_Senate", "Africa=Africa_(Roman_province)"].every((x) => Po.links.includes(x)) && !Po.links.some((x) => /=(Marius_and_Sulla|Spain|Senate|Africa|Horse)$/.test(x)), JSON.stringify(Po.links));
+  check("rm-325's picture is the 960px thumbnail", /\/960px-/.test(Po.img), Po.img);
+  const pw = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-groups]"); return h ? { span: h.getAttribute("data-map-span"), year: h.getAttribute("data-map-year") } : null; });
+  check("rm-325's map is Rome's borders with a timeline from 83 to 48 BCE, opening in 52", pw && pw.span === "-83,-48" && pw.year === "-52", JSON.stringify(pw));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const pn = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("…and names Pharsalus beside Rome, Picenum and Pelusium", ["Pharsalus", "Picenum", "Pelusium"].every((x) => pn.includes(x)), JSON.stringify(pn));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
