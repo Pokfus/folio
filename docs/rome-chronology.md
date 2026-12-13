@@ -598,7 +598,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | maiestas: the lex Appuleia / revived / revived by Gaius | 100 BCE / 15 CE / 39 CE (the Loeb translator's margin) | `rm-426` |
 | Caligula: born / reigned / killed | 31 August 12 CE / 18 March 37 – 41 CE / 24 January 41 CE | `rm-427` |
 | Cassius Chaerea: the Rhine mutiny / executed | 14 CE (Tacitus's mention) / 41 CE | `rm-429` |
-| Claudius: born / reigned / died | 1 August 10 BCE / 41 – 54 CE / 13 October 54 CE | `rm-430` |
+| Claudius: born / reigned / Britain / died | 1 August 10 BCE / 41 – 54 CE / 43 CE / 13 October 54 CE | `rm-430` |
 | the donativum: first promised / Nero's | 41 CE / 54 CE | `rm-431` |
 | Camulodunum: royal seat / taken / colony / destroyed | c. 10 – 43 CE / 43 CE / c. 49 CE (a modern inference) / 61 CE | `rm-432` |
 | Caratacus: resisted / handed over | 43 – 51 CE / 51 CE | `rm-433` |
@@ -1373,7 +1373,7 @@ rm-426: 100; 15; 39
 rm-427: 12; 37; 41
 rm-428: 37; 41
 rm-429: 14; 41
-rm-430: 10; 41; 54
+rm-430: 10; 41; 43; 54
 rm-431: 41; 54
 rm-432: 10; 61
 rm-433: 43; 51; 51

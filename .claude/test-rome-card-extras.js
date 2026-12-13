@@ -29,6 +29,8 @@
         dots; Ships and Result rows gone from the number section; a 960px picture; horse, treaty and water link nothing.
      rm-427 (Caligula): four years in power as a table; Suetonius's "monster" (Caligula 22); the reign from 18 March 37; Antium a plain red
         dot with Capri, Baiae, Lugdunum, the North Sea shore and Jerusalem; a 960px picture; the Roman Senate, Republic and Britain linked.
+     rm-430 (Claudius): his wives and freedmen as a table; Suetonius's "tool to others" (Claudius 29); Britain 43 in the number section;
+        Lugdunum a plain red dot with Ostia, Massilia, Gesoriacum and the Fucine Lake; a 960px picture; Roman Britain and Portus linked.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -365,6 +367,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const cgm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-427's map marks the places of his reign round Rome", ["Rome", "Lugdunum", "Jerusalem"].every((x) => cgm.includes(x)), JSON.stringify(cgm));
+
+  await open("rm-430");
+  const Cd = await facts();
+  check("rm-430 has his wives and freedmen, Urgulanilla to Felix", Cd.label === "His wives and freedmen" && Cd.rows.length === 7 && Cd.rows[0][0] === "Plautia Urgulanilla" && Cd.rows[6][0] === "Felix" && Cd.cellFn >= 7, JSON.stringify(Cd.rows.map((r) => r[0])));
+  check("rm-430's Britain and harbour open Roman Britain and Portus; Greek and altar link nothing", ["Britain=Roman_Britain", "harbour at Ostia=Portus"].every((x) => Cd.links.includes(x)) && !Cd.links.concat(Cd.cellLinks).some((x) => /=(Great_Britain|Ancient_Greece|Greek_altar)$/.test(x)) && Cd.cellLinks.includes("Messalina=Messalina"), JSON.stringify(Cd.links));
+  check("rm-430 quotes Suetonius's tool to others (Claudius 29)", /a tool to others, rather than a prince/.test(Cd.quote), Cd.quote.slice(0, 80));
+  check("rm-430's picture is the 960px thumbnail", /\/960px-/.test(Cd.img), Cd.img);
+  check("rm-430's number section has Britain 43 CE and four rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Britain\s*43 CE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 4; }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cdm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-430's map marks Lugdunum, Rome, Massilia and Gesoriacum", ["Lugdunum", "Rome", "Massilia", "Gesoriacum"].every((x) => cdm.includes(x)), JSON.stringify(cdm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
