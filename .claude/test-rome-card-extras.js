@@ -228,6 +228,18 @@ const srv = http.createServer((rq, rs) => {
   const cn = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-336's map names Rome, Arpinum, Formiae, Lilybaeum, his exile's three stops and Cilicia", ["Rome", "Arpinum", "Formiae", "Lilybaeum", "Brundisium", "Thessalonica", "Dyrrachium", "Cilicia"].every((x) => cn.includes(x)), JSON.stringify(cn));
 
+  await open("rm-343");
+  const Ju = await facts();
+  check("rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last", Ju.label === "The road to sole power" && Ju.rows.length === 12 && /^63 BCE/.test(Ju.rows[0][0]) && /^44 BCE/.test(Ju.rows[11][0]), JSON.stringify(Ju.rows.map((r) => r[0])));
+  check("…its cells link no modern Britain, no continent of Africa and no college for the chief priest", !Ju.cellLinks.some((x) => /=(Great_Britain|Africa|College_of_Pontiffs|Marius_and_Sulla|Senate)$/.test(x)), JSON.stringify(Ju.cellLinks));
+  check("rm-343's Sulla and senate open the dictator and the Roman Senate", Ju.links.includes("Sulla=Lucius_Cornelius_Sulla") && Ju.links.includes("senate=Roman_Senate") && !Ju.links.some((x) => /=(Marius_and_Sulla|Senate)$/.test(x)), JSON.stringify(Ju.links));
+  check("rm-343 quotes the Gallic War's opening, All Gaul is divided into three parts", /All Gaul is divided into three parts/.test(Ju.quote), Ju.quote.slice(0, 80));
+  check("rm-343's picture is the 960px thumbnail", /\/960px-/.test(Ju.img), Ju.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const jn = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-343's map names Rome, the Rubicon and the five battles", ["Rome", "Rubicon", "Alesia", "Pharsalus", "Zela", "Thapsus", "Munda"].every((x) => jn.includes(x)), JSON.stringify(jn));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
