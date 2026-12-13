@@ -385,6 +385,9 @@
            `Yangtze`, `Chang Jiang` and `Jinsha`), and a card naming three draws three (Oct 2026) */
         for (let i = 0; i < RIV.length; i++) { const nm = String(RIV[i].n || "").toLowerCase(); if (sib.own.has(nm)) { ownLines = (ownLines || []).concat(RIV[i].p); if (!ownName) ownName = sib.termName.get(nm) || RIV[i].n; } }
       }
+      /* a river of the card's own subject that rivers.js does not carry, traced from a source (`locator.course`, app.js cardLocator; rm-359's Rubicon): drawn as the card's own river */
+      const course = isWar ? null : (() => { const a = host.getAttribute("data-map-course"); if (!a) return null; const out = a.split(";").map((r) => readPts(r)).filter((r) => r && r.length >= 2); return out.length ? out : null; })();
+      if (course) { ownLines = (ownLines || []).concat(course); if (!ownName) ownName = String(host.getAttribute("data-map-course-name") || "").trim(); }
       return true;
     }
     // the opening view: the V1 fit, off the card-faces bounding boxes (the rings near the label point) or the card's own extent

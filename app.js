@@ -47747,7 +47747,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        40 characters, no markup — centred `dx`, `dy` CSS pixels from their point (default 0), with a short leader line back to it. */
     const tags = routes && Array.isArray(l.tags) ? l.tags.map((g) => g && Array.isArray(g.at) && g.at.length === 2 && Math.abs(Number(g.at[0])) <= 180 && Math.abs(Number(g.at[1])) <= 90 && typeof g.text === "string" && g.text.trim() ? { at: [Number(g.at[0]), Number(g.at[1])], text: g.text.trim().slice(0, 40), dx: Math.max(-160, Math.min(160, Number(g.dx) || 0)), dy: Math.max(-120, Math.min(120, Number(g.dy) || 0)) } : null).filter(Boolean) : [];
     /* `plain: true` (2026-12-13, on request, rm-350: "make the locations red dots instead of gold"): the card's own point is an ordinary red dot like its `also` places */
-    return { plain: l.plain === true, arrows: !!routes && l.arrows === true, curve: !!routes && l.curve === true, routeStyles: routeAll && routeAll.some((x) => x.st) ? routeAll.map((x) => x.st) : null, tags: tags, note: note, frame: fr && fr[2] > fr[0] && fr[3] > fr[1] ? fr : null, name: String(l.name || "").trim(), at: [lon, lat], zoom: Number(l.zoom) || 0, kind: kind, area: area, spine: spine, routes: routes && routes.length ? routes : null, within: within, label: lab, hide: hide, also: also, ask: l.ask === true, alone: l.alone === true, land: l.land === true && !!area, modern: l.modern === true, role: /^(birth|death|capital)$/.test(String(l.role || "")) ? l.role : "" };   // `land` (2026-11-26): see LAND REGIONS in atlas-windows.js; `role` "capital": the card's own dot IS the ruler's capital, drawn as the square (2026-11-18)
+    /* `course: { name, lines }` (2026-12-13, on request, rm-359: "the Rubicon should be displayed on the map as a drawn line, rather than just a dot"): a river of the
+       card's own subject that rivers.js does not carry, traced from a source (each line [[lon, lat], …]) — drawn as a card's own river is, the gold line with its name on it in water ink */
+    const courseLines = l.course && Array.isArray(l.course.lines) ? l.course.lines.map(locPts).filter(Boolean) : [];
+    const course = courseLines.length && String(l.course.name || "").trim() ? { name: String(l.course.name).trim(), lines: courseLines } : null;
+    return { course: course, plain: l.plain === true, arrows: !!routes && l.arrows === true, curve: !!routes && l.curve === true, routeStyles: routeAll && routeAll.some((x) => x.st) ? routeAll.map((x) => x.st) : null, tags: tags, note: note, frame: fr && fr[2] > fr[0] && fr[3] > fr[1] ? fr : null, name: String(l.name || "").trim(), at: [lon, lat], zoom: Number(l.zoom) || 0, kind: kind, area: area, spine: spine, routes: routes && routes.length ? routes : null, within: within, label: lab, hide: hide, also: also, ask: l.ask === true, alone: l.alone === true, land: l.land === true && !!area, modern: l.modern === true, role: /^(birth|death|capital)$/.test(String(l.role || "")) ? l.role : "" };   // `land` (2026-11-26): see LAND REGIONS in atlas-windows.js; `role` "capital": the card's own dot IS the ruler's capital, drawn as the square (2026-11-18)
   }
   /* ---------- WHO FOUGHT, AND WHO WON (`card.war`; Sep 2026, on request) ----------
      A war card's atlas window shades the two sides in two colours — the victors green, the defeated red
@@ -48140,7 +48144,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (l && l.kind !== "point" ? ' data-map-kind="' + esc(l.kind) + '"' : "") +
       (l && l.within ? ' data-map-within="' + esc(l.within) + '"' : "") +
       (l && l.modern ? ' data-map-modern="1"' : "") +
-      (l && l.plain ? ' data-map-plain="1"' : "") +   // `modern` (2026-12-10, us-046): a History locator of a PRESENT-DAY place — today's borders, the states dotted, and a "Present-day borders" line
+      (l && l.plain ? ' data-map-plain="1"' : "") +
+      (l && l.course ? ' data-map-course="' + l.course.lines.map((r) => r.map((q) => q[0] + "," + q[1]).join(" ")).join(";") + '" data-map-course-name="' + esc(l.course.name) + '"' : "") +   // `modern` (2026-12-10, us-046): a History locator of a PRESENT-DAY place — today's borders, the states dotted, and a "Present-day borders" line
       (l && l.label ? ' data-map-label="' + l.label[0] + "," + l.label[1] + '"' : "") +
       // "lon,lat lon,lat …" — a compact attribute rather than JSON, which would have to be escaped into
       // the markup and parsed back out again for a list of numbers

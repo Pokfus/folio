@@ -949,6 +949,12 @@ lies on top of the road that reaches it. The table's lengths are the same segmen
   from Rome ("how straight the borders … look"; "how far away the Gallic tribes are from Rome"), so it shows rm-343's two packs instead.
 - **`locator.plain: true`** (2026-12-13, on request, rm-350: "make the locations red dots instead of gold") — the card's own point is drawn as
   an ordinary red dot like its `also` places (`data-map-plain`); its name keeps the own name's weight.
+- **`locator.course: { name, lines: [[[lon, lat], …]] }`** (2026-12-13, on request, rm-359: "the Rubicon should be displayed on the map as a drawn
+  line, rather than just a dot") — a river of the card's own subject that `rivers.js` does not carry (the Rubicone is in no Natural Earth set), traced
+  from a source and simplified to about 60 m (rm-359: OpenStreetMap relation 2498212, cited on the card). It is drawn as a card's own river is, the
+  gold line with its name on it in water ink (`data-map-course`, `ownLines` in `atlas-windows.js`); not on a war window. The same request ("ensure the
+  road itself is not so unrealistically straight") made rm-359's route the Via Popillia as Itiner-e traces it, with `curve: true` — trace a road from
+  Itiner-e rather than joining its two towns.
 - **`members.overWar: true`** — the card keeps its `war` block (wars.js, the war sides' pinned hash and history.bin's extents are built from it) but
   its window is the members window (`cardLocatorHTML`). gr-521 shows `pol:ext_athens_and_its_empire` and `pol:ext_sparta_and_its_allies` in 431 BCE.
 - **A pack state's `rowYears: { "<year>": <rowYear> }`** (`lib/border-packs.js`, build-history.js `rowsAt`'s third element) draws the state in a
