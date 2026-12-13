@@ -217,6 +217,17 @@ const srv = http.createServer((rq, rs) => {
   check("rm-327's map draws the march and the Appian Way, the road without an arrowhead", sm.routes === 2 && /n/.test(sm.styles || ""), JSON.stringify(sm));
   check("…and names Capua, Vesuvius, Thurii, Rhegium, Petelia, Silarus and Rome", ["Capua", "Vesuvius", "Thurii", "Rhegium", "Petelia", "Silarus", "Rome"].every((x) => sm.names.includes(x)), JSON.stringify(sm.names));
 
+  await open("rm-336");
+  const Ci = await facts();
+  check("rm-336 has a new man's career, the quaestorship first and his death last", Ci.label === "A new man's career" && Ci.rows.length === 9 && /^75 BCE/.test(Ci.rows[0][0]) && /^43 BCE/.test(Ci.rows[8][0]), JSON.stringify(Ci.rows.map((r) => r[0])));
+  check("…its Dyrrachium is the town, not the battle", !Ci.cellLinks.some((x) => /=Battle_of_Dyrrhachium$/.test(x)), JSON.stringify(Ci.cellLinks));
+  check("rm-336 links Catiline's conspiracy, the Second Triumvirate and the proscription", ["Catiline's conspiracy=Catilinarian_conspiracy", "partners shared power=Second_Triumvirate", "list of their enemies=Proscription"].every((x) => Ci.links.includes(x)), JSON.stringify(Ci.links));
+  check("rm-336's picture is the 960px thumbnail", /\/960px-/.test(Ci.img), Ci.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cn = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-336's map names Rome, Arpinum, Formiae, Lilybaeum, his exile's three stops and Cilicia", ["Rome", "Arpinum", "Formiae", "Lilybaeum", "Brundisium", "Thessalonica", "Dyrrachium", "Cilicia"].every((x) => cn.includes(x)), JSON.stringify(cn));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
