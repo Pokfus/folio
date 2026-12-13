@@ -37,6 +37,8 @@
         Verulamium and Mona as red dots by the Iceni; a 960px picture; Roman Britain linked; Suetonius Paulinus never opens the biographer.
      rm-446 (Great Fire of Rome): the 14 regions after the fire as a table; Tacitus on accident or crime as the quotation; Antium as a
         red dot by Rome; a 960px picture; the Gauls' burning opens the sack of 390 BCE; truth and Gaul link nothing.
+     rm-475 (Colosseum): the building's life from start to ruin as a table; Dio's 9,000 animals as the quotation; begun, dedicated,
+        last hunts and seating in the number section; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -421,6 +423,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const gfm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-446's map marks Rome and Antium", ["Rome", "Antium"].every((x) => gfm.includes(x)), JSON.stringify(gfm));
+
+  await open("rm-475");
+  const Co = await facts();
+  check("rm-475 has the building's life, Vespasian to the earthquake of 847", Co.label === "The building's life, from start to ruin" && Co.rows.length === 9 && /70/.test(Co.rows[0][0]) && /847/.test(Co.rows[8][0]) && Co.cellFn >= 9, JSON.stringify(Co.rows.map((r) => r[0])));
+  check("rm-475's table links Elagabalus, Severus Alexander and the venationes", ["Elagabalus=Elagabalus", "Severus Alexander=Severus_Alexander", "venationes=Venatio"].every((x) => Co.cellLinks.includes(x)), JSON.stringify(Co.cellLinks));
+  check("rm-475 quotes Dio on the opening games (66.25)", /nine thousand/.test(Co.quote), Co.quote.slice(0, 80));
+  check("rm-475's picture is the 960px thumbnail", /\/960px-/.test(Co.img), Co.img);
+  check("rm-475's number section gives begun, dedicated, last hunts and seating", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Begun\s*c\. 70 CE/.test(t) && /Dedicated\s*80 CE/.test(t) && /Last hunts\s*523 CE/.test(t) && /45,000/.test(t) && !/Height/.test(t); }));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
