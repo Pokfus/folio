@@ -25,6 +25,8 @@
         dot with Rome, Mutina, Pharsalus, Philippi, Actium and Tarsus; a 960px picture; the Roman Senate and both battles linked.
      rm-384 (Cleopatra VII): who shared her throne as a table; her line after her; Plutarch's Antony 27 on her charm; Met Antony in the number
         section; Pelusium, Rome, Tarsus and Actium as red dots round Alexandria; a 960px picture; truth, chronology and Ethiopia link nothing.
+     rm-387 (Battle of Actium): an Overview from Plutarch; the battle line as a table; Plutarch's Antony 66; the campaign's places as red
+        dots; Ships and Result rows gone from the number section; a 960px picture; horse, treaty and water link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -336,6 +338,19 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const clm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-384's map adds Pelusium, Rome, Tarsus and Actium to Alexandria", ["Alexandria", "Pelusium", "Rome", "Tarsus", "Actium"].every((x) => clm.includes(x)), JSON.stringify(clm));
+
+  await open("rm-387");
+  const Ac = await facts();
+  check("rm-387 has the battle line, Antony's right to the armies on land", Ac.label === "The battle line" && Ac.rows.map((r) => r[0]).join() === "Antony's right,Centre,Antony's left,The rear,On land" && Ac.cellFn >= 5, JSON.stringify(Ac.rows.map((r) => r[0])));
+  check("rm-387 has an Overview below the Timeline, Octavian against Antony and Cleopatra", await page.evaluate(() => { const o = document.querySelector("#cpgBack .card-overview"); return !!o && /Octavian/.test(o.textContent) && /Antony and Cleopatra/.test(o.textContent) && /5,000/.test(o.textContent); }));
+  check("rm-387's horse, treaty and water link nothing", !Ac.links.concat(Ac.cellLinks).some((x) => /=(Horse|Treaty|Water)$/.test(x)) && Ac.cellLinks.includes("Agrippa=Marcus_Agrippa"), JSON.stringify(Ac.links));
+  check("rm-387 quotes Plutarch on the walled town and Cleopatra's flight (Antony 66)", /storming of a walled town/.test(Ac.quote) && /hoisting their sails for flight/.test(Ac.quote), Ac.quote.slice(0, 80));
+  check("rm-387's picture is the 960px thumbnail", /\/960px-/.test(Ac.img), Ac.img);
+  check("rm-387's number section keeps the date and the place, no Ships or Result row", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /2 September 31 BCE/.test(t.textContent) && !/Ships|Result/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 2; }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const acm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-387's map adds the campaign's places as red dots round Actium", ["Actium", "Patrae", "Corinth", "Brundisium", "Taenarum"].every((x) => acm.includes(x)), JSON.stringify(acm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
