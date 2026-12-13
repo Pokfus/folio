@@ -23,6 +23,8 @@
         wars' sites and Velitrae over the Roman Empire of 6 BCE; a 960px picture; the battle, the Roman Senate and the Republic linked.
      rm-383 (Mark Antony): his career, Gaul to Alexandria, as a table; triumvir and Actium in the number section; Alexandria a plain red
         dot with Rome, Mutina, Pharsalus, Philippi, Actium and Tarsus; a 960px picture; the Roman Senate and both battles linked.
+     rm-384 (Cleopatra VII): who shared her throne as a table; her line after her; Plutarch's Antony 27 on her charm; Met Antony in the number
+        section; Pelusium, Rome, Tarsus and Actium as red dots round Alexandria; a 960px picture; truth, chronology and Ethiopia link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -322,6 +324,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const anm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-383's map marks his career's places as red dots, Alexandria plain, Rome the capital", ["Alexandria", "Rome", "Mutina", "Pharsalus", "Philippi", "Actium", "Tarsus"].every((x) => anm.includes(x)), JSON.stringify(anm));
+
+  await open("rm-384");
+  const Cl = await facts();
+  check("rm-384 has who shared her throne, Ptolemy XII to Caesarion, and Berenice IV", Cl.label === "Who shared her throne, and their fates" && Cl.rows.map((r) => r[0]).join() === "Ptolemy XII,Ptolemy XIII,Ptolemy XIV,Caesarion,Berenice IV" && Cl.cellFn >= 5, JSON.stringify(Cl.rows.map((r) => r[0])));
+  check("rm-384's rulers open their own terms; truth, chronology, propaganda, coins, Greek and Ethiopia link nothing", ["Ptolemy XIV=Ptolemy_XIV_Philopator", "Berenice IV=Berenice_IV", "Caesarion=Caesarion"].every((x) => Cl.cellLinks.includes(x)) && ["Juba II=Juba_II", "Caligula=Caligula"].every((x) => Cl.links.includes(x)) && !Cl.links.concat(Cl.cellLinks).some((x) => /=(Truth|Chronology|Propaganda|Coinage|Ancient_Greece|Ethiopia)$/.test(x)), JSON.stringify(Cl.links));
+  check("rm-384 quotes Plutarch on her charm and her languages (Antony 27)", /instrument of many strings/.test(Cl.quote), Cl.quote.slice(0, 80));
+  check("rm-384's picture is the 960px thumbnail", /\/960px-/.test(Cl.img), Cl.img);
+  check("rm-384's number section is birth, reign, Met Antony and death, four rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Met Antony\s*41 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 4; }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const clm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-384's map adds Pelusium, Rome, Tarsus and Actium to Alexandria", ["Alexandria", "Pelusium", "Rome", "Tarsus", "Actium"].every((x) => clm.includes(x)), JSON.stringify(clm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();

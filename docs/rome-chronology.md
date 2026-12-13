@@ -553,7 +553,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of Naulochus | 3 September 36 BCE (the Fasti Amiternini) | `rm-381` |
 | Agrippa: born / aedile / married Julia / died | c. 64 – 63 BCE / 33 BCE / 21 BCE / 12 BCE | `rm-382` |
 | Mark Antony: born / consul / triumvir / Actium / died | 83 BCE / 44 BCE / 43 BCE / 2 September 31 BCE / 1 August 30 BCE | `rm-383` |
-| Cleopatra VII: born / reigned / died | 69 BCE / 51 – 30 BCE / 30 BCE (12 August in one modern chronology) | `rm-384` |
+| Cleopatra VII: born / reigned / met Antony at Tarsus / died | 69 BCE / 51 – 30 BCE / 41 BCE / 30 BCE (12 August in one modern chronology) | `rm-384` |
 | the Donations of Alexandria / the despatch shelved | 34 BCE / 32 BCE | `rm-385` |
 | Antony's will seized and read / war declared | 32 BCE | `rm-386` |
 | the Battle of Actium | 2 September 31 BCE (Dio) | `rm-387` |
@@ -1327,7 +1327,7 @@ rm-380: 43; 39; 35
 rm-381: 36
 rm-382: 64; 63; 33; 12
 rm-383: 83; 43; 31; 30
-rm-384: 69; 51; 30
+rm-384: 69; 51; 41; 30
 rm-385: 34; 32
 rm-386: 32
 rm-387: 31
