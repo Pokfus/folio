@@ -955,7 +955,6 @@ lies on top of the road that reaches it. The table's lengths are the same segmen
   gold line with its name on it in water ink (`data-map-course`, `ownLines` in `atlas-windows.js`); not on a war window. The same request ("ensure the
   road itself is not so unrealistically straight") made rm-359's route the Via Popillia as Itiner-e traces it, with `curve: true` — trace a road from
   Itiner-e rather than joining its two towns.
-- **A route locator's `note` under a members window** (2026-12-13, rm-360): a members window hides the locator's own note line, except when the locator is a route (`kind: "route"`); then the note — and the footnotes that cite the roads and the gazetteer — stands under the members key, so Caesar's marches over the Republic's borders of 44 BCE keep their explanation.
 - **`members.overWar: true`** — the card keeps its `war` block (wars.js, the war sides' pinned hash and history.bin's extents are built from it) but
   its window is the members window (`cardLocatorHTML`). gr-521 shows `pol:ext_athens_and_its_empire` and `pol:ext_sparta_and_its_allies` in 431 BCE.
 - **A pack state's `rowYears: { "<year>": <rowYear> }`** (`lib/border-packs.js`, build-history.js `rowsAt`'s third element) draws the state in a

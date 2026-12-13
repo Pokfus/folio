@@ -16,8 +16,7 @@
      5. rm-091 (Roman Republic): Polybius's three powers as a table; Rome's borders from Cliopatria in place of a hand-drawn outline that took
         in Egypt, opening in 44 BCE with a timeline from 509 to 27 BCE; "senate" and "constitution" open the Roman entries; a linked credit.
      rm-360 (Caesar's civil war): the war campaign by campaign as a table (hand-made glossary links now allowed in cells); an overview;
-        Caesar's marches on Itiner-e's roads and his sea crossings over the Republic's borders of 44 BCE, the route's note under the
-        members window; Plutarch on Munda; the elephant denarius; Spain, Africa, the senate and Juba's namesakes switched off.
+        the battle sites as red dots over the Republic's borders of 44 BCE (the marches drawn at first were removed on request); Plutarch on Munda; the elephant denarius; Spain, Africa, the senate and Juba's namesakes switched off.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -284,10 +283,9 @@ const srv = http.createServer((rq, rs) => {
   check("rm-360's number section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row", /Start\s*January 49 BCE/.test(cwo.dt) && /Pharsalus\s*9 August 48 BCE/.test(cwo.dt) && /Thapsus\s*6 April 46 BCE/.test(cwo.dt) && !/10 January/.test(cwo.dt) && !/Result/.test(cwo.dt), cwo.dt);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
-  const cwm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card"), n = document.querySelector("#cpgBack .card-loc .loc-key");
-    return { routes: h ? h.getAttribute("data-map-routes").split(";").length : 0, sea: h ? (h.getAttribute("data-map-route-styles") || "").split(/[;,]/).filter((x) => x === "w").length : 0, members: !!document.querySelector("#cpgBack .map-members"), note: n ? n.textContent : "", names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
-  check("rm-360's map draws Caesar's marches on the roads and his crossings by sea over the Republic's borders of 44 BCE, with the route's note (2026-12-13, on request)", cwm.routes === 15 && cwm.sea === 4 && cwm.members && /Itiner-e/.test(cwm.note) && ["Massilia", "Ilerda", "Pharsalus", "Alexandria", "Zela", "Thapsus", "Munda"].every((x) => cwm.names.includes(x)), JSON.stringify(cwm));
-
+  const cwm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card");
+    return { routes: !!h, members: !!document.querySelector("#cpgBack .map-members"), names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
+  check("rm-360's map shows the battle sites as dots over the Republic's borders of 44 BCE, with no marches drawn (2026-12-13, on request: the arrows removed)", !cwm.routes && cwm.members && ["Massilia", "Ilerda", "Pharsalus", "Alexandria", "Zela", "Thapsus", "Munda"].every((x) => cwm.names.includes(x)), JSON.stringify(cwm));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
