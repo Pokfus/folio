@@ -48757,11 +48757,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       .sort((a, b) => a.s.start - b.s.start || (a.c.id < b.c.id ? -1 : a.c.id > b.c.id ? 1 : 0));
     const i = pool.findIndex((x) => x.c.id === c.id);
     if (i < 0) return null;
-    /* THE WHOLE COLLECTION (2026-12-13, on request: "now that we've added horizontal scrolling, ensure that on all cards
-       with a timeline, all timeline items within the entire collection are always displayed"): every field-carrying card of
-       the collection goes into the markup on every width — the three-and-three (2026-11-19) and the phone's outer pair are
-       gone — and tlLayout lays them on one wide rail, scrolled sideways and opened on the card's own mark. */
-    const list = pool;
+    /* THREE BEFORE AND THREE AFTER (2026-11-19, on request: "on desktop and tablet the nearest 3 dates before and 3 after;
+       on a phone keep 2 and 2"). Seven go into the markup; the third on each side is `outer`, which the phone's ledger
+       hides (`.tl-it.outer` in styles.css) and `tlLayout` leaves out of its window and lanes, so one card back serves
+       every width and a resize across 640 px re-lays it with no re-render. */
+    /* …ON EVERY WIDTH (2026-12-13, on request: "go back to only showing the 3 events previous and 3 events after"): the
+       phone's outer pair is no longer hidden — a rail too crowded for its box scrolls sideways instead (tlLayout). */
+    const list = pool.slice(Math.max(0, i - 3), i + 4);
     return list.length > 1 ? list : null;
   }
   /* THE GRAPHS SECTION (2026-12-10, on request: "for every geography collection card that is about a country, add a Graphs
@@ -48927,7 +48929,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       list.map((x) => {
         const self = x.c.id === selfId, lo = cardLocalized(x.c);
         const title = lo.answerText || String(lo.answer || "").replace(/<[^>]*>/g, "");
-        return '<li class="tl-it' + (self ? " self" : "") + (x.s.period ? " period" : " event") + '" data-card="' + esc(x.c.id) + '" data-s="' + x.s.start + '" data-e="' + (x.s.end == null ? "" : x.s.end) + '">' +
+        return '<li class="tl-it' + (self ? " self" : "") + (x.outer ? " outer" : "") + (x.s.period ? " period" : " event") + '" data-card="' + esc(x.c.id) + '" data-s="' + x.s.start + '" data-e="' + (x.s.end == null ? "" : x.s.end) + '">' +
           '<i class="tl-mark" aria-hidden="true"></i>' +
           (self ? '<span class="tl-lab" aria-current="true">' : (() => { const k = cardTimelineTermKey(x.c); return k ? '<button type="button" class="tl-lab" data-tlterm="' + esc(k) + '" title="' + esc(title) + ' in the glossary">' : '<button type="button" class="tl-lab" data-kin="' + esc(x.c.id) + '">'; })()) +
           '<span class="tl-t">' + esc(title) + '</span><span class="tl-w">' + esc(x.s.label) + "</span>" +
@@ -48937,46 +48939,41 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (function () { const r = cardCollectionRoot(c.id); return r ? '<a class="tl-all" href="#timeline/' + encodeURIComponent(r.id) + '">' + esc(nodeTitle(r)) + "’s whole timeline →</a>" : ""; })() +   // the timeline page (Nov 2026)
       '</p></div>';
   }
-  /* THE AXIS'S TICKS, segment by segment (2026-12-13): the rail is a piecewise-linear map from time to pixels (see tlLayout),
-     so each stretch between two marks picks its own step — one tick per ~90 px at its own scale — from a month to 2,500,000
-     years (World History's Stone Age spans 3.3 million), and a tick too close to the last one is dropped. */
-  const TL_STEPS = [1 / 12, 2 / 12, 3 / 12, 4 / 12, 6 / 12, 1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 25000, 50000, 100000, 200000, 250000, 500000, 1000000, 2000000, 2500000];
-  function tlTickLabel(v, step) {
-    if (step < 1) { const k = Math.round(v * 12), y = Math.floor(k / 12), mo = k - y * 12, yl = y < 0 ? (-y) + " BCE" : String(y); return mo === 0 ? yl : TL_MON3[mo] + " " + yl; }
-    const r = Math.round(v);
-    return r < 0 ? (-r).toLocaleString("en-GB") + " BCE" : String(r);
-  }
-  function tlTicks(T, X, W) {   // T, X: the map's anchors (time ascending, x ascending), extended to the rail's two ends
-    const out = []; let last = -1e9;
-    for (let j = 0; j + 1 < T.length; j++) {
-      const ta = T[j], tb = T[j + 1], xa = X[j], xb = X[j + 1];
-      if (!(tb > ta) || !(xb > xa)) continue;
-      const s = (xb - xa) / (tb - ta), step = TL_STEPS.find((st) => st * s >= 90) || 2500000;
-      for (let v = Math.ceil(ta / step - 1e-9) * step; v < tb - 1e-9; v += step) {
-        const x = xa + (v - ta) * s, label = tlTickLabel(v, step), half = label.length * 3.4 + 8;
-        if (x < 0 || x > W || x - half < last) continue;
-        out.push({ x, label }); last = x + half;
-      }
+  // the axis: ~one tick per 95 px, from 1, 2, 5 … 2,500,000 years (World History's Stone Age spans 3.3 million, so a year may have 7 digits, 2026-12-10), or 1 – 12 months when the window is under three years
+  function tlTicks(a, b, px) {
+    const span = b - a, max = Math.max(3, Math.floor(px / 95)), out = [];
+    if (span <= 3) {
+      const m = [1, 2, 3, 4, 6, 12].find((s) => span * 12 / s <= max) || 12;
+      let k = Math.ceil(a * 12 - 1e-6); while (((k % m) + m) % m) k++;
+      for (; k / 12 <= b; k += m) { const y = Math.floor(k / 12 + 1e-9), mo = k - y * 12; const yl = y < 0 ? (-y) + " BCE" : String(y); out.push({ t: k / 12, label: mo === 0 ? yl : TL_MON3[mo] + " " + yl }); }
+      return out;
     }
+    const st = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 25000, 50000, 100000, 200000, 250000, 500000, 1000000, 2000000, 2500000].find((s) => span / s <= max) || 2500000;
+    for (let v = Math.ceil(a / st) * st; v <= b + 1e-9; v += st) out.push({ t: v, label: v < 0 ? (-v).toLocaleString("en-GB") + " BCE" : String(v) });
     return out;
   }
+  function tlWindow(items) {
+    const starts = items.map((i) => i.s), self = items.find((i) => i.self);
+    let a = Math.min.apply(null, starts), b = Math.max.apply(null, starts.concat(self && self.e != null ? [self.e] : []));
+    const hull = (Math.max.apply(null, starts) - a) || (b - a) * 0.1 || 1 / 12;
+    items.filter((i) => !i.self && i.e != null).sort((x, y) => x.e - y.e).forEach((i) => { const ext = i.e - b; if (ext > 0 && ext <= hull) b = i.e; });
+    const pad = (b - a) * 0.045 || 0.05;
+    return { a: a - pad, b: b + pad };
+  }
   const tlDeco = (cls, style, text) => { const d = document.createElement("div"); d.className = "tl-deco " + cls; d.setAttribute("aria-hidden", "true"); if (style) d.style.cssText = style; if (text != null) d.textContent = text; return d; };
-  /* THE RAIL OF THE WHOLE COLLECTION (2026-12-13, on request; see cardTimelineItems). A collection's dated cards run from a
-     handful to 400, over six years (the Second World War) or 3.3 million (World History), so one linear scale can neither
-     show them nor fit them. The rail is laid left to right in date order instead: each mark goes where a base scale puts it
-     after the previous one, but a gap is never wider than TL_GAP_MAX px (a long empty stretch is shortened, and the axis
-     shows a break there), and a name that finds no free lane among the TL_LANES pushes itself, and everything after it,
-     right until it does. Time then maps to x through those marks, piecewise-linearly, so a period's bar, a tick and the
-     card's own place all agree with the names. A bar that would run under a later name in its lane stops short of it with
-     an arrowhead (`.clip`); its dates stay in its label. The box scrolls sideways (tlDrag), opened on the card's own mark. */
-  const TL_LANES = 4, TL_GAP_MAX = 140, TL_LAB_MAX = 340;
+  function tlPack(list, gap) {   // greedy lanes by footprint [f0, f1]; returns the lane count
+    const ends = [];
+    list.forEach((it) => { let k = ends.findIndex((e) => e + gap <= it.f0); if (k < 0) { k = ends.length; ends.push(0); } ends[k] = it.f1; it.lane = k; });
+    return ends.length;
+  }
   function tlLayout(el) {
     const ol = el.querySelector(".tl-list");
     if (!ol) return;
     ol.classList.add("laid");
     ol.querySelectorAll(".tl-deco").forEach((d) => d.remove());
     const phone = matchMedia("(max-width:640px)").matches, tablet = !phone && matchMedia("(max-width:1024px)").matches;
-    const items = Array.from(ol.querySelectorAll(".tl-it")).map((li) => ({
+    // a phone shows two each side: the third (`.outer`, hidden there by CSS) takes no part in the window or the lanes
+    const items = Array.from(ol.querySelectorAll(".tl-it")).filter((li) => !(phone && li.classList.contains("outer"))).map((li) => ({
       li, s: +li.dataset.s, e: li.dataset.e === "" ? null : +li.dataset.e, self: li.classList.contains("self"),
       mark: li.querySelector(".tl-mark"), lab: li.querySelector(".tl-lab") }));
     items.forEach((i) => { i.li.style.cssText = ""; i.lab.style.cssText = ""; i.mark.className = "tl-mark"; });
@@ -48984,126 +48981,125 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ol.style.width = ""; if (sc) sc.classList.remove("can-scroll");
     const VW = sc ? sc.clientWidth : ol.clientWidth;
     if (!VW || !items.length) return;
+    const win = tlWindow(items), clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+    /* THE RAIL ON EVERY WIDTH (2026-12-05, on request: "make Timeline sections on mobile format appear horizontal instead of
+       vertical, like on other devices"): the phone's vertical ledger is gone; a phone lays the tablet's rail, two each side. */
     ol.classList.toggle("two", tablet || phone);   // on a tablet or a phone a name's date goes on the line below it (on request); a desktop keeps it behind
-    const laneH = tablet || phone ? 50 : 34, axisH = 26, GAP = 10, PAD = 4;
-    items.forEach((i) => { i.nw = Math.min(TL_LAB_MAX, i.lab.scrollWidth + 2); });   // scrollWidth: the name's full width even where its own ellipsis rule is clipping it
-    items.sort((a, b) => a.s - b.s);
-    const t0 = items[0].s, tN = Math.max.apply(null, items.map((i) => i.e != null ? Math.max(i.s, i.e) : i.s));
-    const avg = items.reduce((a, i) => a + i.nw, 0) / items.length;
-    /* px per year before any gap is shortened or widened: from the MEDIAN gap between two starts, so a typical gap is about
-       the room a name needs in one of the lanes — a collection's dense centuries set the scale, its sparse ages are shortened */
-    const dts = []; for (let j = 1; j < items.length; j++) if (items[j].s > items[j - 1].s) dts.push(items[j].s - items[j - 1].s);
-    dts.sort((a, b) => a - b);
-    const med = dts.length ? dts[dts.length >> 1] : Math.max(tN - t0, 1 / 12);
-    const k = Math.max((avg + GAP) / TL_LANES / med / 2, (VW - 2 * PAD) / Math.max(tN - t0, 1 / 12));   // half that room: the lanes absorb the rest
-    /* pass 1: the marks' x and the names' lanes */
-    const lanes = [], breaks = [];   // a lane: { end: its last name's right edge, it: its last item }
-    let px = PAD, pt = t0;
-    items.forEach((i, n) => {
-      let nat = px;
-      if (n) { const d = k * (i.s - pt); if (d > TL_GAP_MAX) { if (d > TL_GAP_MAX * 2) breaks.push(px + TL_GAP_MAX / 2); nat = px + TL_GAP_MAX; } else nat = px + d; }
-      // a free lane, the lowest whose last bar (as far as the base scale can tell) has also ended; else the lowest free; else a new one; else the earliest to free
-      const est = (L) => L.it.e == null ? L.end : Math.max(L.end, L.it.x0 + k * (L.it.e - L.it.s));
-      let L = lanes.findIndex((l) => est(l) + GAP <= nat);
-      if (L < 0) L = lanes.findIndex((l) => l.end + GAP <= nat);
-      if (L < 0 && lanes.length < TL_LANES) { L = lanes.length; lanes.push({ end: -1e9, it: null }); }
-      if (L < 0) { L = 0; lanes.forEach((l, j) => { if (l.end < lanes[L].end) L = j; }); nat = lanes[L].end + GAP; }
-      i.x0 = nat; i.lane = L; lanes[L].end = nat + i.nw; lanes[L].it = i;
-      px = nat; pt = i.s;
-    });
-    /* the map: one anchor per distinct start (the first x of that date), extended at the base scale past the last */
-    const T = [], X = [];
-    items.forEach((i) => { if (!T.length || i.s > T[T.length - 1]) { T.push(i.s); X.push(i.x0); } });
-    const mapT = (t) => {
-      if (t <= T[0]) return X[0] - (T[0] - t) * k;
-      if (t >= T[T.length - 1]) return X[X.length - 1] + Math.min(TL_GAP_MAX, (t - T[T.length - 1]) * k);
-      let lo = 0, hi = T.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (T[m] <= t) lo = m; else hi = m; }
-      return X[lo] + (t - T[lo]) / (T[hi] - T[lo]) * (X[hi] - X[lo]);
-    };
-    /* pass 2: each bar's end, stopped short of the next name in its own lane */
-    const next = new Map();
-    for (let L = 0; L < lanes.length; L++) { let prev = null; items.forEach((i) => { if (i.lane !== L) return; if (prev) next.set(prev, i); prev = i; }); }
-    items.forEach((i) => {
-      i.clip = false;
-      if (i.e == null) { i.x1 = i.x0; return; }
-      let x1 = mapT(i.e); const tailCut = i.e > T[T.length - 1] && (i.e - T[T.length - 1]) * k > TL_GAP_MAX;
-      const nx = next.get(i);
-      if (nx && x1 > nx.x0 - 12) { x1 = nx.x0 - 12; i.clip = true; }
-      if (tailCut) i.clip = true;
-      i.x1 = Math.max(i.x0 + 6, x1);
-    });
-    let W = Math.max.apply(null, items.map((i) => Math.max(i.x0 + i.nw, i.x1 + (i.clip ? 10 : 0)))) + PAD, kf = k;
-    if (W < VW) {   // a short collection is spread over the whole box: the marks move apart, the names keep their width
-      const f = (VW - 2 * PAD) / (W - 2 * PAD);
-      const sx = (x) => PAD + (x - PAD) * f;
-      items.forEach((i) => { i.x0 = sx(i.x0); i.x1 = sx(i.x1); });
-      for (let j = 0; j < X.length; j++) X[j] = sx(X[j]);
-      for (let j = 0; j < breaks.length; j++) breaks[j] = sx(breaks[j]);
-      W = VW; kf = k * f;
-    }
-    /* THE CARD'S OWN NAME IS ALWAYS CENTRED (2026-12-13, on request: "ensure that when a card opens, the timeline is always
-       centered on the main answer term"): where the card's own name lies nearer an end than half the box, the rail gains
-       blank room at that end, so the scroll can put the middle of the name in the middle of the box on every card. */
-    const me = items.find((i) => i.self);
-    let centre = null;
-    if (sc && me) {
-      const c = me.x0 + me.nw / 2, padL = Math.max(0, Math.ceil(VW / 2 - c)), padR = Math.max(0, Math.ceil(c + VW / 2 - W));
-      if (padL) {
-        items.forEach((i) => { i.x0 += padL; i.x1 += padL; });
-        for (let j = 0; j < X.length; j++) X[j] += padL;
-        for (let j = 0; j < breaks.length; j++) breaks[j] += padL;
+    {
+      /* THE RAIL: labels measured first, then packed into lanes with their marks; lane 0 is nearest the axis */
+      const laneH = tablet || phone ? 50 : 34, axisH = 26;
+      items.forEach((i) => { i.nw = i.lab.scrollWidth + 2; });   // scrollWidth: the name's full width even where its own ellipsis rule is clipping it
+      let W, X, n;
+      const fit = (w) => {
+        W = w; X = (t) => (t - win.a) / (win.b - win.a) * W;
+        items.forEach((i) => {
+          i.x0 = X(i.s); i.clip = i.e != null && X(i.e) > W + 1; i.x1 = i.e == null ? i.x0 : Math.min(X(i.e), W);
+          i.lw = Math.min(W, i.nw); i.lx = clamp(i.x0, 0, W - i.lw);
+          i.f0 = Math.min(i.lx, i.x0 - 1); i.f1 = Math.max(i.lx + i.lw, i.x1 + (i.clip ? 10 : 0));
+        });
+        n = tlPack(items.slice().sort((a, b) => a.f0 - b.f0 || a.s - b.s), 10);
+        return n <= 3 && items.every((i) => i.nw <= W);
+      };
+      /* SCROLLED SIDEWAYS WHEN IT DOES NOT FIT (2026-12-12, on request: "the timeline is too wide to be fully displayed …
+         enable horizontal scrolling … no scrolling bar … simply done through dragging"): where the box crowds the names
+         into more than three lanes or cuts one short, the rail is laid wider (up to 2.5 times the box) and the
+         `.tl-scroll` box scrolls it, its bar hidden, by a finger or a mouse drag (mountCardTimelines), opened on the card's own mark. */
+      if (sc && !fit(VW)) {
+        let best = null;
+        for (const f of [1.25, 1.5, 1.75, 2, 2.5]) { const ok = fit(Math.round(VW * f)); if (ok) { best = null; break; } if (!best || n < best.n) best = { w: W, n }; }
+        if (best) fit(best.w);
+      } else if (!sc) fit(VW);
+      /* THE CARD'S OWN NAME OPENS CENTRED (2026-12-13, on request: "ensure that when a card opens, the timeline is always
+         centered on the main answer term"): a rail wider than its box gains blank room at an end where the name lies nearer
+         that end than half the box, so the scroll can put the middle of the name in the middle of the box — a rail that would
+         fit its box too, which then scrolls to its far ends. */
+      const Wt = W, me = items.find((i) => i.self);
+      let centre = null;
+      if (sc && me) {
+        const c = me.lx + me.lw / 2, padL = Math.max(0, Math.ceil(VW / 2 - c)), padR = Math.max(0, Math.ceil(c + VW / 2 - W));
+        if (padL) items.forEach((i) => { i.x0 += padL; i.x1 += padL; i.lx += padL; });
+        X = (t) => (t - win.a) / (win.b - win.a) * Wt + padL;   // fit's X reads W, which grows below
+        W += padL + padR; centre = c + padL;
       }
-      W += padL + padR; centre = c + padL;
-    }
-    const n = lanes.length, H = n * laneH + axisH;
-    if (sc && W > VW) { ol.style.width = W + "px"; sc.classList.add("can-scroll"); }
-    ol.style.height = H + "px";
-    items.forEach((i) => {
-      const top = (n - 1 - i.lane) * laneH, lw = i.nw;
-      i.li.style.cssText = "left:" + i.x0.toFixed(1) + "px;top:" + top + "px;width:" + lw.toFixed(1) + "px";
-      i.lab.style.maxWidth = lw.toFixed(1) + "px";
-      if (i.e == null) {
-        i.mark.style.cssText = "left:-1px;top:" + (laneH - 18) + "px;width:" + (i.self ? 3 : 2) + "px;height:16px";
-        if (i.lane > 0) ol.appendChild(tlDeco("tl-guide", "left:" + i.x0.toFixed(1) + "px;top:" + (top + laneH - 2) + "px;height:" + (H - axisH - top - laneH + 2) + "px"));
-      } else {
-        i.mark.className = "tl-mark" + (i.clip ? " clip" : "");
-        i.mark.style.cssText = "left:0;top:" + (laneH - 8) + "px;width:" + Math.max(6, i.x1 - i.x0).toFixed(1) + "px;height:6px";   // a four-day period is still a bar, never a dot
+      const H = n * laneH + axisH;
+      if (sc && W > VW) { ol.style.width = W + "px"; sc.classList.add("can-scroll"); }
+      ol.style.height = H + "px";
+      items.forEach((i) => {
+        const top = (n - 1 - i.lane) * laneH;
+        i.li.style.cssText = "left:" + i.lx.toFixed(1) + "px;top:" + top + "px;width:" + i.lw.toFixed(1) + "px";
+        i.lab.style.maxWidth = i.lw.toFixed(1) + "px";
+        if (i.e == null) {
+          i.mark.style.cssText = "left:" + (i.x0 - i.lx - 1).toFixed(1) + "px;top:" + (laneH - 18) + "px;width:" + (i.self ? 3 : 2) + "px;height:16px";
+          if (i.lane > 0) ol.appendChild(tlDeco("tl-guide", "left:" + i.x0.toFixed(1) + "px;top:" + (top + laneH - 2) + "px;height:" + (H - axisH - top - laneH + 2) + "px"));
+        } else {
+          i.mark.className = "tl-mark" + (i.clip ? " clip" : "");
+          i.mark.style.cssText = "left:" + (i.x0 - i.lx).toFixed(1) + "px;top:" + (laneH - 8) + "px;width:" + Math.max(6, i.x1 - i.x0).toFixed(1) + "px;height:6px";   // a four-day period is still a bar, never a dot
+        }
+      });
+      const axis = tlDeco("tl-axis", "top:" + (H - axisH) + "px");
+      tlTicks(win.a, win.b, Wt).forEach((k) => {
+        const x = X(k.t);
+        axis.appendChild(tlDeco("tl-tick", "left:" + x.toFixed(1) + "px"));
+        axis.appendChild(tlDeco("tl-tick-l" + (x < 30 ? " first" : x > W - 30 ? " last" : ""), "left:" + x.toFixed(1) + "px", k.label));
+      });
+      ol.appendChild(axis);
+      if (sc) {
+        const target = centre == null || W <= VW ? 0 : clamp(Math.round(centre - VW / 2), 0, W - VW);
+        sc.scrollLeft = target; sc._tlTarget = target;
+        // …and once more after the frame, in case the box was laid before it was in view (a study reveal)
+        requestAnimationFrame(() => { if (sc._tlTarget === target && !sc.classList.contains("dragging") && Math.abs(sc.scrollLeft - target) > 1) sc.scrollLeft = target; });
       }
-    });
-    const axis = tlDeco("tl-axis", "top:" + (H - axisH) + "px");
-    const Tx = [T[0] - Math.max(0, X[0]) / kf].concat(T), Xx = [0].concat(X);   // the axis runs from the rail's left edge…
-    const xr = W - Xx[Xx.length - 1]; if (xr > 0) { Tx.push(Tx[Tx.length - 1] + xr / kf); Xx.push(W); }   // …to its right edge, at the base scale
-    tlTicks(Tx, Xx, W).forEach((t) => {
-      axis.appendChild(tlDeco("tl-tick", "left:" + t.x.toFixed(1) + "px"));
-      axis.appendChild(tlDeco("tl-tick-l" + (t.x < 30 ? " first" : t.x > W - 30 ? " last" : ""), "left:" + t.x.toFixed(1) + "px", t.label));
-    });
-    breaks.forEach((x) => axis.appendChild(tlDeco("tl-break", "left:" + x.toFixed(1) + "px")));
-    ol.appendChild(axis);
-    if (sc) {
-      const target = centre == null || W <= VW ? 0 : Math.max(0, Math.min(W - VW, Math.round(centre - VW / 2)));
-      sc.scrollLeft = target; sc._tlTarget = target;
-      // …and once more after the frame, in case the box was laid before it was in view (a study reveal, a card window)
-      requestAnimationFrame(() => { if (sc._tlTarget === target && !sc.classList.contains("dragging") && Math.abs(sc.scrollLeft - target) > 1) sc.scrollLeft = target; });
+      return;
     }
   }
-  /* a mouse drags a wide rail sideways (a finger scrolls it natively); a drag past 4 px swallows the click that ends it */
+  /* THE RAIL IS DRAGGED BY SCRIPT, FOR EVERY POINTER (2026-12-13, on a report that "horizontal scrolling still doesn't work").
+     It used to leave a finger to the browser's own sideways pan — but that pan lives inside a page whose ancestors all say
+     `touch-action:pan-y` (the page swipe needs it), and whether a nested scroller is exempt from that is the browser's call,
+     so on a real phone the drag could simply do nothing. Now `.tl-scroll.can-scroll` says `pan-y pinch-zoom` itself: the
+     browser keeps the vertical scroll and the zoom, a sideways drag is never its gesture, and the pointer stream reaches this
+     handler on every browser, which moves the rail and lets it glide on after a flick. A drag that starts vertical is left to
+     the page; a drag past 5 px swallows the click that ends it, so a name is not opened by mistake. A sideways wheel or
+     trackpad still scrolls the box natively (it keeps `overflow-x:auto`, which is also what swipeScrollerUnder reads). */
   function tlDrag(sc) {
     if (!sc || sc._tlDrag) return;
     sc._tlDrag = true;
-    let d = null, swallow = false;
+    let d = null, swallow = false, glide = 0;
+    const stopGlide = () => { if (glide) cancelAnimationFrame(glide); glide = 0; };
+    const finish = () => { if (d && d.moved) sc.classList.remove("dragging"); d = null; };
     sc.addEventListener("pointerdown", (e) => {
-      swallow = false;
-      if (e.pointerType !== "mouse" || e.button !== 0 || !sc.classList.contains("can-scroll")) return;
-      d = { x: e.clientX, left: sc.scrollLeft, id: e.pointerId, moved: false };
+      swallow = false; stopGlide();
+      if (!sc.classList.contains("can-scroll") || (e.pointerType === "mouse" && e.button !== 0)) { d = null; return; }
+      d = { x: e.clientX, y: e.clientY, left: sc.scrollLeft, id: e.pointerId, moved: false, mouse: e.pointerType === "mouse", trail: [[e.timeStamp, e.clientX]] };
     });
     sc.addEventListener("pointermove", (e) => {
       if (!d || e.pointerId !== d.id) return;
-      const dx = e.clientX - d.x;
-      if (!d.moved && Math.abs(dx) > 4) { d.moved = true; sc.classList.add("dragging"); try { sc.setPointerCapture(d.id); } catch (_) {} }
-      if (d.moved) { sc.scrollLeft = d.left - dx; e.preventDefault(); }
+      const dx = e.clientX - d.x, dy = e.clientY - d.y;
+      if (!d.moved) {
+        if (Math.abs(dx) <= 5 && Math.abs(dy) <= 5) return;
+        if (!d.mouse && Math.abs(dy) > Math.abs(dx)) { d = null; return; }   // a vertical drag is the page's scroll
+        d.moved = true; sc.classList.add("dragging"); try { sc.setPointerCapture(d.id); } catch (_) {}
+      }
+      sc.scrollLeft = d.left - dx;
+      d.trail.push([e.timeStamp, e.clientX]); if (d.trail.length > 6) d.trail.shift();
+      if (e.cancelable) e.preventDefault();
     });
-    const end = (e) => { if (!d || e.pointerId !== d.id) return; swallow = d.moved; d = null; sc.classList.remove("dragging"); };
-    sc.addEventListener("pointerup", end); sc.addEventListener("pointercancel", end);
+    sc.addEventListener("pointerup", (e) => {
+      if (!d || e.pointerId !== d.id) return;
+      swallow = d.moved;
+      const t = d.trail, a = t[0], b = t[t.length - 1], dt = b[0] - a[0];
+      let v = d.moved && !d.mouse && dt > 0 && e.timeStamp - b[0] < 80 ? (b[1] - a[1]) / dt : 0;   // px per ms, a finger's flick only
+      finish();
+      if (Math.abs(v) > 0.2) {
+        let last = performance.now();
+        const step = (now) => {
+          const ms = Math.min(32, now - last); last = now;
+          const before = sc.scrollLeft; sc.scrollLeft = before - v * ms; v *= Math.pow(0.995, ms);
+          glide = Math.abs(v) > 0.02 && sc.scrollLeft !== before ? requestAnimationFrame(step) : 0;
+        };
+        glide = requestAnimationFrame(step);
+      }
+    });
+    sc.addEventListener("pointercancel", (e) => { if (d && e.pointerId === d.id) finish(); });
     sc.addEventListener("click", (e) => { if (swallow) { swallow = false; e.preventDefault(); e.stopPropagation(); } }, true);
     sc.addEventListener("dragstart", (e) => e.preventDefault());
   }
