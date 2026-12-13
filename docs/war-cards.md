@@ -353,6 +353,11 @@ the same shape would have been gold and red at once. A locator's area wash now s
 window, for the reason the red marks do: the two sides are already saying what the card is about, in two
 colours. Its dot and its name are untouched, and "Gaul" still sits over the red.
 
+**A war window draws the card's own places, and opens on its locator's `frame`** (2026-12-13, on request, `rm-350`: the Gallic Wars'
+battle sites). `locator.also` entries with a `role` (`site` for a battle) are the card's gold dots, named; entries without a role and studied
+siblings stay off a war window (red is the defeated side's colour). `locator.frame` wins over the sides' own fit; `war.zoom` wins over both.
+A war window shows no `locator.note` (its key is "Who fought"), so say anything the dots need — a doubtful site — in the card's table or prose.
+
 ### An extent is dated as well as drawn
 
 **`gr-448` is the case that made this a rule rather than an observation.** The Carthaginian invasion of

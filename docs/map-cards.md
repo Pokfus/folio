@@ -903,6 +903,14 @@ source names, their coordinates the gazetteer's (or Wikidata's), never typed. `c
 dashes say — with no dot (a route is drawn as a wall is: `isWall`), frames the window on them, keeps names off them, and
 writes the card's own name at `at` (or `label`). The `at` point only places the name.
 
+A route may also be a TRACED road (2026-12-12, on request, `rm-175`: "draw the main roads themselves and add labels to the roads"):
+the eight great roads out of Rome are the Itiner-e dataset's segments (CC BY 4.0, Zenodo 10.5281/zenodo.17122148; the card cites it)
+that its `Itinerary` field tags with each road, chained from Rome, reprojected from EPSG:3395 and simplified (Douglas–Peucker, 0.015°),
+never drawn by hand; each road is named by an `also` entry with `label: true` placed in clear ground, since a name that touches a line
+is dropped, and the towns where the roads end are plain `also` dots at the segments' own end points; the window's note names
+no dataset (the owner: the source belongs in the Sources, not above the map). Every route and wall is painted BEFORE the marks (`atlas-windows.js`), so a town's dot
+lies on top of the road that reaches it. The table's lengths are the same segments' `Shape_Leng` summed.
+
 ### Arrows and date boxes on a route (`arrows`, `tags`, 2026-12-12, on request)
 
 > wh-042 (*Homo sapiens*): "Instead of a table and a map of dots, create a map which displays the routes with arrows through which Homo sapiens are theorized to have settled different parts of the world. To these routes, in the atlas window, attach small boxes saying the approximate years in which they reached those locations."
@@ -933,6 +941,20 @@ writes the card's own name at `at` (or `label`). The `at` point only places the 
 - **`members.groups[].minus: ["pol:…"]`** — ids whose ground the group's shade and outline leave out (`app.js` passes them as `-pol:…` in
   `data-map-groups`; `atlas-windows.js` `memMinus`, clipped even-odd in `paintExtents`). The ids must be painted ones (a border pack's state or an
   extent). rm-343: gold = the Republic as in 59 BCE (`pol:roman_republic_pre_caesar`), blue = the Republic of 44 BCE minus it, i.e. Caesar's gains.
+- **`members.groups[].label`** (2026-12-13, on request, rm-343: "it should just say Roman Republic. And Gaul should say Gaul") — the poster name
+  drawn on the group's ground, in place of the border pack's own name (`data-map-group-labels`, `memLabels` in `atlas-windows.js` `packStateNames`).
+  The key's rows keep the group's `name`.
+  The poster is placed where the WHOLE name lies on the group's ground if it can be (seven rows, three points along each), else where its
+  middle does (narrow Italy). rm-350 is a war card drawn this way (`overWar`): its hand-drawn Gallic extent had straight edges and stood apart
+  from Rome ("how straight the borders … look"; "how far away the Gallic tribes are from Rome"), so it shows rm-343's two packs instead.
+- **`locator.plain: true`** (2026-12-13, on request, rm-350: "make the locations red dots instead of gold") — the card's own point is drawn as
+  an ordinary red dot like its `also` places (`data-map-plain`); its name keeps the own name's weight.
+- **`locator.course: { name, lines: [[[lon, lat], …]] }`** (2026-12-13, on request, rm-359: "the Rubicon should be displayed on the map as a drawn
+  line, rather than just a dot") — a river of the card's own subject that `rivers.js` does not carry (the Rubicone is in no Natural Earth set), traced
+  from a source and simplified to about 60 m (rm-359: OpenStreetMap relation 2498212, cited on the card). It is drawn as a card's own river is, the
+  gold line with its name on it in water ink (`data-map-course`, `ownLines` in `atlas-windows.js`); not on a war window. The same request ("ensure the
+  road itself is not so unrealistically straight") made rm-359's route the Via Popillia as Itiner-e traces it, with `curve: true` — trace a road from
+  Itiner-e rather than joining its two towns.
 - **`members.overWar: true`** — the card keeps its `war` block (wars.js, the war sides' pinned hash and history.bin's extents are built from it) but
   its window is the members window (`cardLocatorHTML`). gr-521 shows `pol:ext_athens_and_its_empire` and `pol:ext_sparta_and_its_allies` in 431 BCE.
 - **A pack state's `rowYears: { "<year>": <rowYear> }`** (`lib/border-packs.js`, build-history.js `rowsAt`'s third element) draws the state in a

@@ -15551,7 +15551,8 @@ window.GLOSSARY = {
 "Marduk": "",
 "Esagila": "",
 "Etemenanki": "",
-"Amorites": ""
+"Amorites": "",
+"Second_Vatican_Council": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22875,7 +22876,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Siege_of_Busanjin": "1592",
 "Yi_Sun-sin": "1545–1598",
 "Kirishitan_daimyō": "1563–1614",
-"Carl_Linnaeus": "1707–1778"
+"Carl_Linnaeus": "1707–1778",
+"Second_Vatican_Council": "1962 – 1965"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33423,7 +33425,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ishtar_Gate": ["Ištar Gate"],
 "Processional_Way": ["Procession Street"],
 "Esagila": ["Esagil"],
-"Amorites": ["Amorite"]
+"Amorites": ["Amorite"],
+"Second_Vatican_Council": ["Vatican II"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49322,7 +49325,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Marduk": ["deity","god","babylon","mesopotamia"],
 "Esagila": ["building","temple","babylon","mesopotamia"],
 "Etemenanki": ["building","ziggurat","babylon","mesopotamia"],
-"Amorites": ["people","mesopotamia","syria","bronze age"]
+"Amorites": ["people","mesopotamia","syria","bronze age"],
+"Second_Vatican_Council": ["event","religion","catholic church","council"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
