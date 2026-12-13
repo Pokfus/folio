@@ -40,8 +40,10 @@ window.FAMILIES = {
   of Argos). Add the term with `add-glossary.js` first.
 - `full: true` marks a person whose OWN tree (two generations up and down) has been researched. Anyone else shows only what other trees
   recorded, and the section says so in a line under the tree.
-- `sources` are the family's own citations, listed in a fold at the foot of the section (the card's footnotes number the card's sources,
-  not these). Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
+- `sources` are the family's own citations. Since 2026-12-12 (on request) they are listed in the CARD'S OWN Sources section, after the
+  card's sources and the borders', never under the tree: `cardFamilySources` → `cardSourcesShown`, a source the card already cites listed
+  once, and the Family label carries their markers (`famCiteSources`, which redraws the Sources section in place when `families.js` lands
+  after the back). Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
   `adopted` — researched against the sources, never from memory. Never name a modern scholar in a note.
 - **One family is one connected group.** If a new tree shares a person with an existing family, it goes INTO that family (Claudius's
   grandfather Mark Antony is Cleopatra's partner, so the Ptolemies and the Julio-Claudians are one family). Never copy a person into a

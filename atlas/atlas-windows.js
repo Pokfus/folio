@@ -154,6 +154,9 @@
     /* a group's id written "-pol:…" is SUBTRACTED from its shade (`members.groups[].minus`, 2026-11-26, rm-343: "a secondary shade for the
        areas that he added"): memGroups keeps the ids drawn, memMinus beside it the ids cut out (pack states or extents, painted by paintExtents) */
     const memRaw = memYear != null ? String(host.getAttribute("data-map-groups") || "").split(";").map((g) => g.split("|").filter(Boolean)).filter((g) => g.some((x) => x[0] !== "-")) : [];
+    /* a group's own poster name (`members.groups[].label`, 2026-12-13, on request, rm-343: "it should just say Roman Republic. And Gaul should say Gaul"):
+       `data-map-group-labels`, one per group in the same order, replaces the pack index's name in packStateNames */
+    const memLabels = (() => { const raw = String(host.getAttribute("data-map-groups") || "").split(";").map((g) => g.split("|").filter(Boolean)), L = String(host.getAttribute("data-map-group-labels") || "").split(";"); return raw.map((g, i) => (g.some((x) => x[0] !== "-") ? String(L[i] || "").trim() : null)).filter((x) => x !== null); })();
     const memGroups = memRaw.map((g) => g.filter((x) => x[0] !== "-")), memMinus = memRaw.map((g) => g.filter((x) => x[0] === "-").map((x) => x.slice(1)));
     let memHist = false;
     /* AN EXTENT AS A MEMBERS GROUP (2026-11-19, on request: gr-231's window "must show the borders of the whole Spartan state"; docs/atlas-v2-card-windows.md "An extent as a members
@@ -383,6 +386,9 @@
            `Yangtze`, `Chang Jiang` and `Jinsha`), and a card naming three draws three (Oct 2026) */
         for (let i = 0; i < RIV.length; i++) { const nm = String(RIV[i].n || "").toLowerCase(); if (sib.own.has(nm)) { ownLines = (ownLines || []).concat(RIV[i].p); if (!ownName) ownName = sib.termName.get(nm) || RIV[i].n; } }
       }
+      /* a river of the card's own subject that rivers.js does not carry, traced from a source (`locator.course`, app.js cardLocator; rm-359's Rubicon): drawn as the card's own river */
+      const course = isWar ? null : (() => { const a = host.getAttribute("data-map-course"); if (!a) return null; const out = a.split(";").map((r) => readPts(r)).filter((r) => r && r.length >= 2); return out.length ? out : null; })();
+      if (course) { ownLines = (ownLines || []).concat(course); if (!ownName) ownName = String(host.getAttribute("data-map-course-name") || "").trim(); }
       return true;
     }
     // the opening view: the V1 fit, off the card-faces bounding boxes (the rings near the label point) or the card's own extent
@@ -616,7 +622,7 @@
       ctx.save(); ctx.font = posterFont(W); ctx.textAlign = "center"; ctx.textBaseline = "middle";
       extR.groups.forEach((g, i) => {
         const id = (memPaint[i] || []).find((x) => packOf(x)); if (!id || !g.rings.length) return;
-        const text = String((X.ids[id] || {}).name || "").trim(); if (!text) return;
+        const text = String(memLabels[i] || (X.ids[id] || {}).name || "").trim(); if (!text) return;
         // each ring on screen: its projected points (front side only) and its area
         const pieces = g.rings.map((ring) => {
           const pts = []; for (let j = 0; j < ring.length; j += 3) { const p = api.projectV(ring[j], ring[j + 1], ring[j + 2]); if (p[2] > 0.002) pts.push(p); }
@@ -627,9 +633,11 @@
         for (const pc of pieces.slice(0, 3)) {
           const path = new Path2D(); pc.pts.forEach((p, k) => (k ? path.lineTo(p[0], p[1]) : path.moveTo(p[0], p[1]))); path.closePath();
           let y0 = Infinity, y1 = -Infinity, x0 = Infinity, x1 = -Infinity; for (const p of pc.pts) { y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); }
-          const tries = [0.5, 0.4, 0.6, 0.3, 0.7].map((f) => y0 + (y1 - y0) * f);
+          // more rows and three points along each (2026-12-13, rm-350: Gaul's middle row was taken by its five site names)
+          const tries = [0.5, 0.4, 0.6, 0.3, 0.7, 0.2, 0.8].map((f) => y0 + (y1 - y0) * f);
           let at = null;
-          for (const y of tries) {
+          for (const strict of [true, false]) for (const y of tries) {   // first a place where the whole name is on the ground, then (narrow Italy) where its middle is
+            if (at) break;
             let best = null, run = null;
             for (let x = Math.max(x0, 0); x <= Math.min(x1, W); x += 2) {
               const inside = ctx.isPointInPath(path, x * api.dpr, y * api.dpr);   // the point in device px; the path under the window's dpr transform
@@ -637,9 +645,13 @@
             }
             if (run && (!best || run[1] - run[0] > best[1] - best[0])) best = run;
             if (!best) continue;
-            const x = (best[0] + best[1]) / 2, b = [x - bw, y - bh, x + bw, y + bh];
-            if (b[0] < 3 || b[2] > W - 3 || b[1] < 3 || b[3] > H - 3 || taken.some((o) => hit(b, o))) continue;
-            at = [x, y]; taken.push(b); break;
+            for (const fx of [0.5, 0.3, 0.7]) {
+              const x = best[0] + (best[1] - best[0]) * fx, b = [x - bw, y - bh, x + bw, y + bh];
+              if (b[0] < 3 || b[2] > W - 3 || b[1] < 3 || b[3] > H - 3 || taken.some((o) => hit(b, o))) continue;
+              if (strict && (!ctx.isPointInPath(path, (x - bw) * api.dpr, y * api.dpr) || !ctx.isPointInPath(path, (x + bw) * api.dpr, y * api.dpr))) continue;   // the whole name on the group's ground
+              at = [x, y]; break;
+            }
+            if (at) { taken.push([at[0] - bw, at[1] - bh, at[0] + bw, at[1] + bh]); break; }
           }
           if (at) { paintPoster(ctx, shown, at[0], at[1]); packNames.push({ id, n: text, x: at[0], y: at[1], poster: true }); break; }
         }
@@ -943,11 +955,12 @@
       const nm0 = gameCapFirst(dot ? dot.n : isMembers && host.getAttribute("data-map-name") ? host.getAttribute("data-map-name") : targets.length ? targets[0].n : "");   // a seatless members window: its group's name (app.js cardLocatorWindowHTML)
       // ---- the marks ----
       let sibAt = [], anchorAt = null, faceAt = [], alsoAt = [], areaAt = [];
-      if (sibOf && !isWar) {
+      /* a war window draws the card's OWN further places (`locator.also`, 2026-12-13, on request, rm-350: the battle sites of the Gallic Wars) but still no studied sibling and no home square */
+      if (sibOf) {
         const groups = new Map();
         const meLoc = cardLocator(CARD_BY_ID[sibOf]), hideSet = new Set((meLoc && meLoc.hide) || []);   // places this card's window leaves off (`locator.hide`)
         const myKeys = new Set(key ? key.split("|") : []);
-        for (let d of sib.dots) {
+        for (let d of isWar ? [] : sib.dots) {
           if (hideSet.size && (hideSet.has(String(d.n || "").trim().toLowerCase()) || hideSet.has(String(d.within || "").trim().toLowerCase()))) continue;
           if (!S.cards || !S.cards[d.id]) continue;
           if (d.map) {   // a geography map card (app.js locatorSiblings): resolved off the card-faces table
@@ -981,7 +994,7 @@
         for (const aa of alsoAt) addMark(aa[3] === "capital" ? "square" : "dot", aa[0], aa[1], 6, 6);
         // the collection's home square where one of the card's own `also` places stands (gr-328's Athens, the Greece collection's home): the card's own mark and name, drawn once
         const alsoIsHome = anchor && ((meLoc && meLoc.also) || []).some((a) => a && !a.label && Array.isArray(a.at) && (String(a.name || "").trim().toLowerCase() === anchor.n.toLowerCase() || (Math.abs(a.at[0] - anchor.c[0]) < 0.03 && Math.abs(a.at[1] - anchor.c[1]) < 0.03)));
-        if (anchor && !alsoIsHome) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
+        if (anchor && !alsoIsHome && !isWar) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
         for (const sa of sibAt) addMark(sa[3] === "battle" ? "swords" : sa[3] === "peak" ? "peak" : sa[3] === "capital" ? "square" : "dot", sa[0], sa[1], sa[3] === "battle" ? 8 : sa[3] === "peak" ? 5.6 : 4.6, sa[3] === "battle" ? 8 : sa[3] === "peak" ? 5.6 : 4.6);
         if (anchorAt) addMark("home", anchorAt[0], anchorAt[1], 5.6, 5.6);
       }
@@ -1033,8 +1046,23 @@
       for (const fa of faceAt) { const nm = gameCapFirst(fa[2]); if (nm) placeName(nm, (fa[3] ? "italic " : "") + "500 11px " + areaFont, (w) => [centred(fa[0], fa[1], w, 7), centred(fa[0], fa[1] - 14, w, 7), centred(fa[0], fa[1] + 14, w, 7)], {}); }
       lastBoxes = { names: nameBoxes.map((q) => ({ text: q.text, own: q.own, box: q.box.slice() })), marks: markBoxes.map((m) => ({ kind: m.kind, box: m.box.slice() })), dropped: droppedNames.slice(), ctl: ctlR ? ctlR.slice() : null, scale: sb ? { text: sb.text, px: sb.len, box: sb.box.slice() } : null };
       // ---- drawing: the marks, then the names ----
-      if (sibOf && !isWar) {
-        for (const sa of sibAt) {
+      /* The routes and a wall's stretches come BEFORE the marks (2026-12-12, on request, rm-175: "ensure that the dots of the cities are displayed on top
+         of the roads rather than the other way around"), so a town at a road's end is never covered by the line that reaches it. */
+      if (locRoutes && locKind === "wall") {   // a wall of several stretches (cnh-722, the Great Wall): each stretch drawn as a spine is, solid gold on a dark casing
+        ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of locRoutes) addPath(ctx, api, r, false);
+        ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.lineWidth = 6.5; ctx.stroke();
+        ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 3.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 6; ctx.stroke(); ctx.restore();
+      } else if (locRoutes) {   // a route: each line dashed, gold on a dark casing (the stops joined in order — schematic, which the dashes say)
+        for (const sea of [false, true]) {   // land legs gold on a dark casing; sea crossings blue on a navy one
+          const rs = locDraw.filter((r, i) => (locStyles[i] || "").includes("w") === sea); if (!rs.length) continue;
+          ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of rs) addPath(ctx, api, r, false);
+          ctx.setLineDash([7, 5]); ctx.strokeStyle = sea ? ROUTE_SEA.casing : "rgba(60,40,0,.75)"; ctx.lineWidth = 4.6; ctx.stroke();
+          ctx.strokeStyle = sea ? ROUTE_SEA.fill : "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.4; ctx.stroke(); ctx.restore();
+        }
+        if (locArrows) paintRouteArrows(ctx, api);
+      }
+      if (sibOf) {   // on a war window only the card's own role'd places (`also` with a role, gold): a red dot there would read as the defeated side's mark
+        for (const sa of isWar ? [] : sibAt) {
           if (sa[3] === "battle") paintSwords(ctx, sa[0], sa[1], 6.5);
           else if (sa[3] === "peak") { ctx.beginPath(); ctx.moveTo(sa[0], sa[1] - 5); ctx.lineTo(sa[0] + 5, sa[1] + 3.6); ctx.lineTo(sa[0] - 5, sa[1] + 3.6); ctx.closePath(); ctx.lineJoin = "round"; ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }   // a studied mountain: the Atlas's peak triangle, in the siblings' red
           else if (sa[3] === "capital") { const q = 3.6; ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fillRect(sa[0] - q, sa[1] - q, q * 2, q * 2); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.strokeRect(sa[0] - q, sa[1] - q, q * 2, q * 2); }   // a capital among the siblings: the square (capitalName)
@@ -1049,19 +1077,6 @@
         if (anchorAt) { const q = 4.4; ctx.fillStyle = "rgba(200,69,60,.92)"; ctx.fillRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.strokeRect(anchorAt[0] - q, anchorAt[1] - q, q * 2, q * 2); }
       }
       if (ownLines) { ctx.save(); ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 9; ctx.beginPath(); for (const ln of ownLines) addPath(ctx, api, ln, false); ctx.stroke(); ctx.restore(); }
-      if (locRoutes && locKind === "wall") {   // a wall of several stretches (cnh-722, the Great Wall): each stretch drawn as a spine is, solid gold on a dark casing
-        ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of locRoutes) addPath(ctx, api, r, false);
-        ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.lineWidth = 6.5; ctx.stroke();
-        ctx.strokeStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 3.6; ctx.shadowColor = TINT_SEL.glow; ctx.shadowBlur = 6; ctx.stroke(); ctx.restore();
-      } else if (locRoutes) {   // a route: each line dashed, gold on a dark casing (the stops joined in order — schematic, which the dashes say)
-        for (const sea of [false, true]) {   // land legs gold on a dark casing; sea crossings blue on a navy one
-          const rs = locDraw.filter((r, i) => (locStyles[i] || "").includes("w") === sea); if (!rs.length) continue;
-          ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); for (const r of rs) addPath(ctx, api, r, false);
-          ctx.setLineDash([7, 5]); ctx.strokeStyle = sea ? ROUTE_SEA.casing : "rgba(60,40,0,.75)"; ctx.lineWidth = 4.6; ctx.stroke();
-          ctx.strokeStyle = sea ? ROUTE_SEA.fill : "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 2.4; ctx.stroke(); ctx.restore();
-        }
-        if (locArrows) paintRouteArrows(ctx, api);
-      }
       if (locSpine && isWall) {   // a wall: one thick line, gold on a dark casing, so it reads over land and relief at any zoom
         ctx.save(); ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.beginPath(); addPath(ctx, api, locSpine, false);
         ctx.strokeStyle = "rgba(60,40,0,.8)"; ctx.lineWidth = 6.5; ctx.stroke();
@@ -1074,7 +1089,8 @@
       }
       if (ownDotAt) {
         const p = ownDotAt;
-        if (locKind === "battle") paintSwords(ctx, p[0], p[1], 7.5);
+        if (host.hasAttribute("data-map-plain")) { ctx.beginPath(); ctx.arc(p[0], p[1], 3.4, 0, Math.PI * 2); ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }   // `locator.plain`: the own point as a red sibling dot
+        else if (locKind === "battle") paintSwords(ctx, p[0], p[1], 7.5);
         else if (isPeak) {   // a mountain: the peak triangle, in the own mark's gold
           ctx.save(); ctx.beginPath(); ctx.moveTo(p[0], p[1] - 7); ctx.lineTo(p[0] + 7, p[1] + 5); ctx.lineTo(p[0] - 7, p[1] + 5); ctx.closePath(); ctx.lineJoin = "round";
           ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = "rgba(60,40,0,.75)"; ctx.stroke(); ctx.restore();
@@ -1362,6 +1378,8 @@
         if (isWar) {
           const cr = cv.getBoundingClientRect(), short = Math.max(1, Math.min(cr.width, cr.height)), f = hub.warView(sibCard, short, 0.45);   // 0.45: half of a face's bounding cap counts, so a polity with far islands does not frame the planet
           if (f) { const base0 = 0.46 * short; home = { lon: f.lon, lat: f.lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, zoomAttr || 6371.0088 / (f.kmpp * base0))) }; }
+          // a war card's locator `frame` (2026-12-13, on request, rm-350: the battle sites of the Gallic Wars) wins over the sides' own fit, as on any locator; a war zoom still wins over both
+          if (memFrame && memFrame.length === 4 && memFrame.every(isFinite) && memFrame[2] - memFrame[0] < 180 && !zoomAttr) { const g = fitView(boxPts(memFrame)); if (g) home = { lon: g.lon, lat: g.lat, zoom: Math.max(CMAP_ZMIN, Math.min(CMAP_ZMAX, g.zoom)) }; }
         }
         win = window.AtlasEmbed.view(cv, {
           zmin: CMAP_ZMIN, zmax: CMAP_ZMAX,

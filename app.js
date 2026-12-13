@@ -661,7 +661,7 @@
      Northern Zhou who abdicated to Yang Jian in 581, and cnh-381's "Lu Zhi" the Tang minister of the 790s — not the Han men of those names */
   /* …and ru-754 (2026-12-05, on request): "the tide of migration" is a figure of speech, not the sea's Tide */
   /* …and bio-034 (2026-12-10, on request): where the lysosome and the mitochondria "touch" is contact, not the sense of touch */
-  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)"], "rm-325": ["Republic"], "rm-327": ["Great_power"], "rm-343": ["Rome", "Dictatorship", "Spain"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age", "Ivan_Pavlov", "Sabi_(Korea)", "Water"], "wh-051": ["Water", "Ice"], "wh-075": ["Somatosensory_system", "Water", "American_bison", "Pig"], "wh-117": ["Netherlands", "Germany", "Ice_Age", "Millet_(Ottoman_Empire)"], "wh-124": ["Water"], "wh-167": ["Water", "Mace_(bludgeon)"], "wh-139": ["Rus'_people", "Greek_altar"], "wh-171": ["Water", "Battle_of_Gaugamela", "Mediterranean"], "wh-182": ["Starets", "Water"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand, its Pavlov the Moravian site, its Sabi Tell Sabi Abyad and its water the everyday word; wh-051: its "water" and "ice" are everyday words, not topics; wh-124: "Water decided it" is the everyday word; wh-167: its water is the everyday word and its mace head the Scorpion Macehead, linked by hand; wh-182: its "elders" are the elders of Uruk, not Orthodox monks, and its waters the everyday word; wh-171: its "Arbela" is the Assyrian city, now Erbil, not the battle that took its name, its "Mediterranean" a climate, and its water the everyday word; wh-139: its "Rhos" is part of Craig Rhos-y-felin, a Welsh quarry, and its Altar Stone a Stonehenge megalith, linked by hand; wh-117: its zebra-taming "Dutch" and "German" were colonists in Africa, not the countries, its millets are the grain, and its "Ice Age" is the Last Glacial Period, linked by hand; wh-075: "touch" is a verb there, its bison are the steppe bison and its pigs Sulawesi warty pigs, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
+  const GLOSS_OFF_CARD = {"ww2-111": ["Republic"], "us-144": ["Boston"], "us-515": ["Augustus"], "gw-801": ["First_settlement_of_27_BCE"], "gr-694": ["Ctesiphon"], "rm-569": ["Honorius"], "wh-321": ["Mali"], "rm-384": ["Ptolemy_II_Philadelphus"], "wh-394": ["Liber"], "wh-494": ["Liber"], "rm-508": ["Liber"], "rm-592": ["Liber"], "rm-593": ["Liber"], "rm-619": ["Liber"], "astro-071": ["Hercules"], "astro-108": ["Hercules"], "eg-795": ["Hekat"], "in-721": ["Presidencies_and_provinces_of_British_India"], "bio-034": ["Somatosensory_system"], "wh-209": ["God"], "gr-826": ["Helios"], "wh-410": ["Talent_(measurement)"], "wh-525": ["Talent_(measurement)"], "wh-985": ["Talent_(measurement)"], "rm-215": ["Talent_(measurement)"], "rm-937": ["Talent_(measurement)"], "gr-879": ["Talent_(measurement)"], "ru-754": ["Tide"], "eg-260": ["Greek_altar"], "cnh-339": ["Emperor_Jing_of_Han"], "cnh-344": ["Emperor_Jing_of_Han"], "cnh-381": ["Lu_Zhi_(Han_dynasty)"], "ww2-899": ["Wheel"], "us-375": ["United_States_Declaration_of_Independence"], "jp-234": ["Taira_clan"], "jp-237": ["Taira_clan"], "jp-239": ["Taira_clan"], "gw-907": ["Izu_Province"], "Jens_Jacob_Worsaae": ["Bronze", "Iron"], "cnh-273": ["China"], "eg-002": ["Africa"], "eg-391": ["Thebes,_Egypt"], "gr-522": ["Sparta"], "gr-595": ["Oedipus"], "gr-892": ["Earth"], "gr-895": ["Ides_(calendar)"], "gr-929": ["Apollodorus_of_Athens", "Apollodorus_the_Sicilian"], "ko-013": ["Republic"], "rm-119": ["Macedonia_(ancient_kingdom)", "Horse", "Republic"], "rm-325": ["Republic", "Marius_and_Sulla", "Spain", "Africa", "Senate", "Horse"], "rm-327": ["Great_power", "Peninsula", "Gaul"], "rm-343": ["Rome", "Dictatorship", "Spain", "Marius_and_Sulla", "Senate", "Great_Britain", "Africa", "College_of_Pontiffs"], "rm-427": ["Julius_Caesar"], "rm-478": ["Colonia_(Roman)"], "ru-100": ["Ulus"], "ru-341": ["Augusta"], "wh-002": ["Paleolithic"], "wh-007": ["Iron_Age"], "wh-012": ["Ice_Age"], "wh-128": ["Ice_Age", "Ivan_Pavlov", "Sabi_(Korea)", "Water"], "wh-051": ["Water", "Ice"], "wh-075": ["Somatosensory_system", "Water", "American_bison", "Pig"], "wh-117": ["Netherlands", "Germany", "Ice_Age", "Millet_(Ottoman_Empire)"], "wh-124": ["Water"], "wh-167": ["Water", "Mace_(bludgeon)"], "wh-139": ["Rus'_people", "Greek_altar"], "wh-171": ["Water", "Battle_of_Gaugamela", "Mediterranean"], "wh-182": ["Starets", "Water"], "wh-014": ["Australopithecus"], "wh-261": ["Chariot_racing"], "wh-281": ["Bronze_Age"], "wh-318": ["Allotment"], "gc-917": ["African_sacred_ibis"], "geo-516": ["Jesus"], "us-394": ["Jesus"], "us-395": ["Jesus"], "us-396": ["Jesus"], "us-484": ["Jesus"], "us-486": ["Jesus"], "Salt_Lake_City": ["Jesus"], "Mormon_pioneers": ["Jesus"], "Joseph_Smith": ["Jesus"], "Brigham_Young": ["Jesus"], "rm-053": ["Water", "Bird", "Ancient_Greece"], "rm-055": ["Macedonia_(ancient_kingdom)", "Roman_Italy", "Latinus", "Romulus"], "rm-060": ["Bird", "Horse"], "rm-175": ["Claudius", "Battle_of_Asculum", "Julia_(gens)"], "rm-179": ["France", "Spain", "Portugal", "Romania", "Gold", "Peninsula", "Vatican_City", "Council", "Bronze"], "rm-181": ["Peninsula", "Claudius"], "rm-210": ["Armenia", "Peninsula", "Spain", "Syria", "Tiberius", "Marcus_Terentius_Varro"], "rm-336": ["Battle_of_Dyrrhachium"], "rm-350": ["Germany", "Great_Britain"], "rm-359": ["Marius_and_Sulla", "Senate", "Gaul", "Ancient_Greece", "Horse"]};   // eg-260: its altar is the solar altar of an Egyptian temple, not a Greek one; gw-907: "Fuji-Hakone-Izu National Park" is the park's name, not the old province; wh-128: its "Ice Age" is the Last Glacial Period, linked by hand, its Pavlov the Moravian site, its Sabi Tell Sabi Abyad and its water the everyday word; wh-051: its "water" and "ice" are everyday words, not topics; wh-124: "Water decided it" is the everyday word; wh-167: its water is the everyday word and its mace head the Scorpion Macehead, linked by hand; wh-182: its "elders" are the elders of Uruk, not Orthodox monks, and its waters the everyday word; wh-171: its "Arbela" is the Assyrian city, now Erbil, not the battle that took its name, its "Mediterranean" a climate, and its water the everyday word; wh-139: its "Rhos" is part of Craig Rhos-y-felin, a Welsh quarry, and its Altar Stone a Stonehenge megalith, linked by hand; wh-117: its zebra-taming "Dutch" and "German" were colonists in Africa, not the countries, its millets are the grain, and its "Ice Age" is the Last Glacial Period, linked by hand; wh-075: "touch" is a verb there, its bison are the steppe bison and its pigs Sulawesi warty pigs, linked by hand; "Jesus" off where it is inside "the Church of Jesus Christ of Latter-day Saints" or a song title; gc-917: its "crested ibises" are another bird
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [], sh = (id && GLOSS_OFF_CARD[id]) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
@@ -28120,6 +28120,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       b.innerHTML = addIcon(on);
       b.setAttribute("aria-label", on ? "Remove from review" : "Add to review");
     });
+    refreshLangPromo();   // the card's language promo states the same S.active (cardLangPromoHTML)
   }
 
   /* ---------- text-to-speech (Web Speech API — zero-dependency) ----------
@@ -45242,8 +45243,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if ((w && BORDER_FRONT_CARDS[c.id]) || (!w && m && m.front)) keys.push("ww2a", "ww2b");   // a members window's front timeline (`members.front`) draws the same plates
     return keys.map((k) => BORDER_SRC[k]);
   }
-  // the card's list as the back prints it: its own sources, then the borders' (cardBorderSources)
-  function cardSourcesShown(c) { return cardSources(c).concat(cardBorderSources(c)); }
+  // the card's list as the back prints it: its own sources, then the borders' (cardBorderSources), then its family tree's (cardFamilySources)
+  function cardSourcesShown(c) {
+    const out = cardSources(c).concat(cardBorderSources(c));
+    cardFamilySources(c).forEach((s) => { if (out.indexOf(s) < 0) out.push(s); });
+    return out;
+  }
+  /* A FAMILY TREE'S SOURCES ARE THE CARD'S SOURCES (2026-12-12, on request: "for all family trees on all cards, put the sources in the
+     actual sources section of the card rather than right below the family tree"). The family's own citations (families.js `sources`)
+     are appended after the card's own and the borders', at render time and never stored, so no stored marker moves; one the card already
+     cites is not listed twice, and the Family label carries the markers. families.js is lazy: a back drawn before it lands has the
+     card's list alone, and famMount redraws the Sources section in place once the family is known (`famCiteSources`). */
+  function cardFamilySources(c) {
+    const r = cardFamilyRef(c);
+    const F = r && !isCommunityCard(c.id) && window.FAMILIES && window.FAMILIES[r.fam];
+    return F && F.people[r.id] ? normSources(F.sources) : [];
+  }
   function cardBorderMarks(c) {
     const n = cardSources(c).length;
     return cardBorderSources(c).map((_, i) => '<sup class="fn" data-fn="' + (n + i + 1) + '"></sup>').join("");
@@ -47731,7 +47746,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        arrives); `tags: [{ at: [lon, lat], text, dx, dy }]` are small date boxes the window draws on top of everything — plain text of at most
        40 characters, no markup — centred `dx`, `dy` CSS pixels from their point (default 0), with a short leader line back to it. */
     const tags = routes && Array.isArray(l.tags) ? l.tags.map((g) => g && Array.isArray(g.at) && g.at.length === 2 && Math.abs(Number(g.at[0])) <= 180 && Math.abs(Number(g.at[1])) <= 90 && typeof g.text === "string" && g.text.trim() ? { at: [Number(g.at[0]), Number(g.at[1])], text: g.text.trim().slice(0, 40), dx: Math.max(-160, Math.min(160, Number(g.dx) || 0)), dy: Math.max(-120, Math.min(120, Number(g.dy) || 0)) } : null).filter(Boolean) : [];
-    return { arrows: !!routes && l.arrows === true, curve: !!routes && l.curve === true, routeStyles: routeAll && routeAll.some((x) => x.st) ? routeAll.map((x) => x.st) : null, tags: tags, note: note, frame: fr && fr[2] > fr[0] && fr[3] > fr[1] ? fr : null, name: String(l.name || "").trim(), at: [lon, lat], zoom: Number(l.zoom) || 0, kind: kind, area: area, spine: spine, routes: routes && routes.length ? routes : null, within: within, label: lab, hide: hide, also: also, ask: l.ask === true, alone: l.alone === true, land: l.land === true && !!area, modern: l.modern === true, role: /^(birth|death|capital)$/.test(String(l.role || "")) ? l.role : "" };   // `land` (2026-11-26): see LAND REGIONS in atlas-windows.js; `role` "capital": the card's own dot IS the ruler's capital, drawn as the square (2026-11-18)
+    /* `plain: true` (2026-12-13, on request, rm-350: "make the locations red dots instead of gold"): the card's own point is an ordinary red dot like its `also` places */
+    /* `course: { name, lines }` (2026-12-13, on request, rm-359: "the Rubicon should be displayed on the map as a drawn line, rather than just a dot"): a river of the
+       card's own subject that rivers.js does not carry, traced from a source (each line [[lon, lat], …]) — drawn as a card's own river is, the gold line with its name on it in water ink */
+    const courseLines = l.course && Array.isArray(l.course.lines) ? l.course.lines.map(locPts).filter(Boolean) : [];
+    const course = courseLines.length && String(l.course.name || "").trim() ? { name: String(l.course.name).trim(), lines: courseLines } : null;
+    return { course: course, plain: l.plain === true, arrows: !!routes && l.arrows === true, curve: !!routes && l.curve === true, routeStyles: routeAll && routeAll.some((x) => x.st) ? routeAll.map((x) => x.st) : null, tags: tags, note: note, frame: fr && fr[2] > fr[0] && fr[3] > fr[1] ? fr : null, name: String(l.name || "").trim(), at: [lon, lat], zoom: Number(l.zoom) || 0, kind: kind, area: area, spine: spine, routes: routes && routes.length ? routes : null, within: within, label: lab, hide: hide, also: also, ask: l.ask === true, alone: l.alone === true, land: l.land === true && !!area, modern: l.modern === true, role: /^(birth|death|capital)$/.test(String(l.role || "")) ? l.role : "" };   // `land` (2026-11-26): see LAND REGIONS in atlas-windows.js; `role` "capital": the card's own dot IS the ruler's capital, drawn as the square (2026-11-18)
   }
   /* ---------- WHO FOUGHT, AND WHO WON (`card.war`; Sep 2026, on request) ----------
      A war card's atlas window shades the two sides in two colours — the victors green, the defeated red
@@ -47816,7 +47836,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        window draws that year's states (history.bin entities, `ids`) and tints the first group gold and the second blue (TINT_LATE); `keys` stay as the present-day
        fallback for a browser that cannot draw a past year, and frame the window. Each group is a row of the key with its own swatch. */
     const year = Number.isInteger(m.year) ? m.year : null;
-    const groups = year == null || !Array.isArray(m.groups) ? [] : m.groups.map((g) => ({ name: String((g && g.name) || "").trim(), note: String((g && g.note) || "").trim(), ids: Array.isArray(g && g.ids) ? g.ids.map((x) => String(x || "").trim()).filter(Boolean) : [], minus: Array.isArray(g && g.minus) ? g.minus.map((x) => String(x || "").trim()).filter(Boolean) : [] })).filter((g) => g.name && g.ids.length).slice(0, 3);   // `minus` (2026-11-26, rm-343): ids whose ground the group's shade leaves out — Caesar's additions are the Republic of 44 BCE minus that of 59   // three since 2026-10-29 (TINT_THIRD)
+    const groups = year == null || !Array.isArray(m.groups) ? [] : m.groups.map((g) => ({ name: String((g && g.name) || "").trim(), note: String((g && g.note) || "").trim(), label: String((g && g.label) || "").trim(), ids: Array.isArray(g && g.ids) ? g.ids.map((x) => String(x || "").trim()).filter(Boolean) : [], minus: Array.isArray(g && g.minus) ? g.minus.map((x) => String(x || "").trim()).filter(Boolean) : [] })).filter((g) => g.name && g.ids.length).slice(0, 3);   // `minus` (2026-11-26, rm-343): ids whose ground the group's shade leaves out — Caesar's additions are the Republic of 44 BCE minus that of 59   // three since 2026-10-29 (TINT_THIRD)
     /* `span: [y0, y1]` (2026-10-29, on request: the Three Kingdoms card's "atlas window with a timeline for the whole period"): a members window on a past
        year carries the war windows' timeline over those years, stepping where its states change (`entsTimeline` in atlas.js); `year` is where the pin opens. */
     const span = groups.length && Array.isArray(m.span) && m.span.length === 2 && Number.isInteger(m.span[0]) && Number.isInteger(m.span[1]) && m.span[0] < m.span[1] ? [m.span[0], m.span[1]] : null;
@@ -48107,10 +48127,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (m && m.areas ? ' data-map-areas="' + esc(m.areas.set) + '" data-map-areas-n="' + ((m.areas.shades || []).length || 2) + '"' : "") +
       // a present-day members window with no seat names its group, never its first key (Manchuria, not "Heilongjiang"; 2026-10-30)
       (m && !at && !m.groups.length && !m.areas ? ' data-map-name="' + esc(m.name) + '"' : "") +
-      (m && m.groups.length ? ' data-map-year="' + m.year + '" data-map-groups="' + esc(m.groups.map((g) => g.ids.concat((g.minus || []).map((x) => "-" + x)).join("|")).join(";")) + '"' + (m.span ? ' data-map-span="' + m.span[0] + "," + m.span[1] + '"' : "") + (m.front ? ' data-map-front="' + m.front[0] + "," + m.front[1] + '"' : "") : "") + (m && m.frame ? ' data-map-frame="' + m.frame.join(",") + '"' : l && l.frame ? ' data-map-frame="' + l.frame.join(",") + '"' : "") +
+      (m && m.groups.length ? ' data-map-year="' + m.year + '" data-map-groups="' + esc(m.groups.map((g) => g.ids.concat((g.minus || []).map((x) => "-" + x)).join("|")).join(";")) + '"' + (m.groups.some((g) => g.label) ? ' data-map-group-labels="' + esc(m.groups.map((g) => g.label.replace(/;/g, ",")).join(";")) + '"' : "") + (m.span ? ' data-map-span="' + m.span[0] + "," + m.span[1] + '"' : "") + (m.front ? ' data-map-front="' + m.front[0] + "," + m.front[1] + '"' : "") : "") + (m && m.frame ? ' data-map-frame="' + m.frame.join(",") + '"' : l && l.frame ? ' data-map-frame="' + l.frame.join(",") + '"' : "") +
       (l && l.kind !== "point" ? ' data-map-kind="' + esc(l.kind) + '"' : "") +
       (l && l.within ? ' data-map-within="' + esc(l.within) + '"' : "") +
-      (l && l.modern ? ' data-map-modern="1"' : "") +   // `modern` (2026-12-10, us-046): a History locator of a PRESENT-DAY place — today's borders, the states dotted, and a "Present-day borders" line
+      (l && l.modern ? ' data-map-modern="1"' : "") +
+      (l && l.plain ? ' data-map-plain="1"' : "") +
+      (l && l.course ? ' data-map-course="' + l.course.lines.map((r) => r.map((q) => q[0] + "," + q[1]).join(" ")).join(";") + '" data-map-course-name="' + esc(l.course.name) + '"' : "") +   // `modern` (2026-12-10, us-046): a History locator of a PRESENT-DAY place — today's borders, the states dotted, and a "Present-day borders" line
       (l && l.label ? ' data-map-label="' + l.label[0] + "," + l.label[1] + '"' : "") +
       // "lon,lat lon,lat …" — a compact attribute rather than JSON, which would have to be escaped into
       // the markup and parsed back out again for a list of numbers
@@ -48425,6 +48447,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       }
       html += "</div></div>";
     }
+    html += cardLangPromoHTML(c);   // a card about a language urges its language collection, right under the Background (cardLangPromoHTML)
     /* Where the place is, at the foot of the card and OUTSIDE the Background fold: it is not prose, so it
        does not belong under that heading, and a reader who has shut the fold to see only the answer has not
        asked to lose it. The citations still come last, being the one thing checked after everything else. */
@@ -49050,6 +49073,64 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        example: { intro?: "<sentence, b/i/sup allowed>", table: { head: ["p", "q", …], rows: [["T", "F", …], …] }, note?: "…" }
      so the cells are escaped here and the card file carries no table HTML for an editor to break. A card
      without the field renders exactly as before. Guarded by .claude/test-card-example.js. */
+  /* A CARD ABOUT A LANGUAGE URGES ITS LANGUAGE COLLECTION (2026-12-12, on request, rm-179 Latin: "right below the background
+     section, also add a unique section where we promote and urge users to study the language collection for Latin that we have
+     … one simple button they can click to add it to their home screen. And a brief paragraph explaining"). The LIGHT field
+     `langPromo` names a language of LANG_DECKS; the figures are read off the catalogue, never typed, and the button adds the
+     very entries the Collections page's language banner adds (`langRowSpecs`, the `data-langadd` list), so the two can never
+     disagree about what "the whole language" is. Pressed again it takes them off, as the banner's + does. A language the
+     catalogue does not carry, or a community card, draws nothing. Wired once, by delegation (`langPromoClick`). */
+  function cardLangPromoHTML(c) {
+    const lang = c && typeof c.langPromo === "string" ? c.langPromo.trim() : "";
+    if (!lang || isCommunityCard(c.id)) return "";
+    const rows = (window.LANG_DECKS || []).filter((r) => r && r.lang === lang);
+    if (!rows.length) return "";
+    const entries = langRowSpecs(rows).map((o) => o.entry).filter(Boolean);
+    if (!entries.length) return "";
+    /* WHERE TO BEGIN, not the whole (2026-12-12, on request: "the 11,000 number can be a bit daunting, so mention the card numbers of the
+       alphabet deck and the first vocabulary deck instead"): the first script deck of the catalogue (an alphabet, kana or "Sounds and
+       spelling" — SCRIPT_DECK_RX) and the first deck after it that is not one, each with its own figures. */
+    const first = rows.find((r) => SCRIPT_DECK_RX.test(r.file || "")) || null;
+    const vocab = rows.find((r) => r !== first && !SCRIPT_DECK_RX.test(r.file || "")) || null;
+    const deckBit = (r) => "<b>" + esc(langShortTitle(r.title, r.lang)) + "</b>, " + (r.cards || 0).toLocaleString("en-GB") + " cards";
+    const start = first && vocab ? "Begin with " + deckBit(first) + " on how the language is written and said, then " + deckBit(vocab) + (vocab.notes && vocab.notes !== vocab.cards ? " for its first " + vocab.notes.toLocaleString("en-GB") + " words" : "") + "."
+      : (first || vocab) ? "Begin with " + deckBit(first || vocab) + "." : "";
+    const th = COLL_THEME[langCollId(lang)];
+    const on = entries.every(isActive);
+    return '<section class="card-langpromo" aria-label="' + esc("Study " + lang) + '"' + (th ? ' style="--lp-bg:' + th.bg + '"' : "") + ">" +
+      '<div class="lp-ic" aria-hidden="true">' + iconSvg("speech") + "</div>" +
+      '<div class="lp-main">' +
+        '<span class="label">Learn ' + esc(lang) + "</span>" +
+        '<p class="lp-text">Go further than the history and learn the language itself with Folio\'s ' + esc(lang) + " collection. " + start + " " +
+          "Add it to your home screen and a few new cards join your daily review, studied with the same spaced repetition as this card.</p>" +
+        '<button class="btn lp-add' + (on ? " on" : "") + '" type="button" data-langpromo="' + esc(lang) + '" data-entries="' + esc(entries.join(",")) + '" aria-pressed="' + (on ? "true" : "false") + '">' +
+          langPromoLabel(lang, on) + "</button>" +
+      "</div></section>";
+  }
+  function langPromoLabel(lang, on) {
+    return on ? '<span aria-hidden="true">✓ </span>On your home screen' : "Add " + esc(lang) + " to my home screen";
+  }
+  function refreshLangPromo() {
+    document.querySelectorAll(".lp-add[data-entries]").forEach((b) => {
+      const ids = String(b.dataset.entries || "").split(",").filter(Boolean);
+      const on = ids.length > 0 && ids.every(isActive);
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.innerHTML = langPromoLabel(b.dataset.langpromo || "", on);
+    });
+  }
+  function langPromoClick(e) {
+    const b = e.target && e.target.closest ? e.target.closest(".lp-add[data-entries]") : null;
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    const ids = String(b.dataset.entries || "").split(",").filter(Boolean);
+    if (!ids.length) return;
+    const wantOn = !ids.every(isActive);
+    ids.forEach((id) => { if (wantOn) addActive(id); else removeActive(id); });
+    refreshAddButtons();
+    toast(wantOn ? (b.dataset.langpromo || "The language") + " is on your home screen" : "Removed from your home screen"); sfx(wantOn ? "add" : "remove");
+  }
+  document.addEventListener("click", langPromoClick);
   function cardExampleHTML(c) {
     const ex = c && c.example;
     if (!ex || typeof ex !== "object") return "";
@@ -49202,6 +49283,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const g = famGraph(fid);
     if (!g || !g.P[home]) { sec.remove(); return; }
     sec.classList.add("fx-ready");
+    try { famCiteSources(sec, cardId); } catch (err) {}
     const box = sec.querySelector(".fx");
     box.removeAttribute("aria-busy");
     const P = g.P;
@@ -49273,8 +49355,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             '<div class="fx-side fx-r">' + (wed.length ? '<span class="fx-k">Married</span>' + wed.map(([b, u]) => btn(b, "fx-small", u.note || "", { label: "= " + nm(b) })).join("") : "") + "</div></div>" +
           (kidsHTML ? '<div class="fx-row fx-down">' + kidsHTML + "</div>" : '<div class="fx-row fx-down"><span class="fx-empty">no children recorded</span></div>') +
         "</div></div>" +
-        notes + (p.full ? "" : '<p class="fx-partial">Only the relations recorded in this family so far are shown for ' + esc(p.n) + ".</p>") +
-        '<details class="fx-src"><summary>Sources for this family (' + (g.F.sources || []).length + ")</summary><ol>" + (g.F.sources || []).map((s) => "<li>" + famSourceHTML(s) + "</li>").join("") + "</ol></details>";
+        notes + (p.full ? "" : '<p class="fx-partial">Only the relations recorded in this family so far are shown for ' + esc(p.n) + ".</p>");   // the family's sources are in the card's own Sources section (famCiteSources)
       setupTooltips(box);
       box.querySelectorAll("[data-kin]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); openCardPeek(b.dataset.kin); }));
       lines = famLines(box);
@@ -49304,9 +49385,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (window.ResizeObserver) { const ro = new ResizeObserver(() => { if (!sec.isConnected) { ro.disconnect(); return; } if (lines) lines(); }); ro.observe(box); }
   }
   // a family source is a card-source string: the same markup the card's own list carries, its URL made a link
-  function famSourceHTML(s) {
-    const str = String(s || "");
-    return str.replace(/(https?:\/\/[^\s<]+?)([.,;)]?)(?=\s|$)/g, (m, u, tail) => '<a href="' + u.replace(/"/g, "%22") + '" target="_blank" rel="noopener">' + u + "</a>" + tail);
+  /* the family's sources into the card's own Sources section, and their markers on the Family label (cardFamilySources) */
+  function famCiteSources(sec, cardId) {
+    const c = cardById(cardId), fam = c ? cardFamilySources(c) : [];
+    if (!fam.length) return;
+    let root = sec.parentElement;
+    for (let i = 0; root && i < 6 && !root.querySelector(".src-note"); i++) root = root.parentElement;
+    const note = root && root.querySelector(".src-note");
+    if (!note || note.classList.contains("src-compact")) return;
+    const list = cardSourcesShown(c);
+    if (note.querySelectorAll(".src-item").length < list.length) {
+      const t = document.createElement("div"); t.innerHTML = sourcesHTML(list);
+      if (t.firstElementChild) note.replaceWith(t.firstElementChild);
+    }
+    const label = sec.querySelector(":scope > .label");
+    if (label && !label.querySelector("sup.fn")) label.insertAdjacentHTML("beforeend", fam.map((s) => '<sup class="fn" data-fn="' + (list.indexOf(s) + 1) + '"></sup>').join(""));
+    wireFootnotes(root);
   }
   /* the lines: measured after layout, an SVG under the names (redrawn on resize) */
   function famLines(box) {

@@ -9720,6 +9720,21 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
    a small ruled table that scrolls sideways on its own rather than widening a phone's page. */
 /* THE EXAMPLE IS A PANEL (2026-11-26, on request, phi-049: "ensure the table is centered, the text is smaller, the entire
    section has a colored background, and in the table: T cells should have a green filling, F cells red") */
+/* A card about a language urges its language collection (cardLangPromoHTML, 2026-12-12): the language's own banner colour as the accent */
+.card-langpromo{margin-top:18px; display:flex; gap:16px; align-items:flex-start; padding:16px 18px; border-radius:12px; background:var(--card); border:1px solid var(--rule); border-left:5px solid var(--lp-bg, var(--indigo)); box-shadow:var(--shadow-sm);}
+.card-langpromo .lp-ic{flex:none; width:calc(46px * var(--fs)); height:calc(46px * var(--fs)); border-radius:50%; display:flex; align-items:center; justify-content:center; background:var(--lp-bg, var(--indigo)); color:#fff;}
+.card-langpromo .lp-ic svg{width:58%; height:58%; display:block; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round;}
+.card-langpromo .lp-main{flex:1; min-width:0;}
+.card-langpromo .label{display:block; margin-bottom:6px;}
+.card-langpromo .lp-text{margin:0 0 14px; line-height:1.55; font-size:calc(15px * var(--fs)); color:var(--ink);}
+.card-langpromo .lp-add{background:var(--lp-bg, var(--indigo)); border-color:var(--lp-bg, var(--indigo)); color:#fff; padding:12px 18px; line-height:1.25; white-space:normal; text-align:center;}
+.card-langpromo .lp-add.on{background:transparent; color:var(--ink); border-color:var(--rule);}
+.card-langpromo .lp-add.on:hover{border-color:var(--lp-bg, var(--indigo));}
+@media (max-width:560px){
+  .card-langpromo{gap:12px; padding:14px 14px 14px 12px;}
+  .card-langpromo .lp-ic{width:calc(34px * var(--fs)); height:calc(34px * var(--fs));}
+  .card-langpromo .lp-add{display:block; width:100%; padding:12px 10px; letter-spacing:.04em; font-size:calc(11.5px * var(--fs));}
+}
 .card-example{margin-top:18px; padding:14px 16px 6px; border-radius:10px; background:var(--indigo-wash); font-size:calc(15px * var(--fs));}
 .card-example .ex-text{margin:0 0 10px; line-height:1.55;}
 .card-example .ex-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 0 10px; display:flex; justify-content:center;}
@@ -9785,10 +9800,6 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 .fx-empty{font-size:.9em; font-style:italic; color:var(--ink-faint);}
 .fx-note, .fx-partial{margin:10px 0 0; font-size:.9em; color:var(--ink-quiet); text-align:center;}
 .fx-partial{font-style:italic;}
-.fx-src{margin-top:10px; font-size:.86em; color:var(--ink-quiet);}
-.fx-src summary{cursor:pointer; text-align:center;}
-.fx-src ol{margin:6px 0 0; padding-left:22px; line-height:1.4;}
-.fx-src li{margin:0 0 4px; overflow-wrap:anywhere;}
 @media (max-width: 640px){ .fx-l{max-width:150px;} .fx-mid{column-gap:10px;} .fx-row.fx-down{gap:12px;} .fx-n{min-width:64px;} }
 .ov-sides{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:18px;}
 .ov-name{font-family:var(--display); font-weight:600; font-size:calc(13px * var(--fs)); line-height:1.25; color:var(--ink); padding:0 0 7px 10px;}
