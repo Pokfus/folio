@@ -15608,7 +15608,21 @@ window.GLOSSARY = {
 "Shuto_Expressway": "",
 "Tokugawa_Ieyasu": "",
 "Tokyo_Bay": "",
-"Tokyo_Metropolitan_Government": ""
+"Tokyo_Metropolitan_Government": "",
+"Al-Shirqat": "",
+"Anangpal_Tomar": "",
+"Ashurnasirpal_II": "",
+"Bangar_(alluvium)": "",
+"Cyaxares": "",
+"Erbil": "",
+"Gerard_Lake,_1st_Viscount_Lake": "",
+"Indraprastha": "",
+"Mosul": "",
+"Nimrud": "",
+"Pandava": "",
+"Sixty-ninth_Amendment_of_the_Constitution_of_India": "",
+"Tomaras_of_Delhi": "",
+"Yudhishthira": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22948,7 +22962,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "1923_Great_Kantō_earthquake": "1 September 1923",
 "Shuto_Expressway": "1962–",
 "Tokugawa_Ieyasu": "1542–1616",
-"Tokyo_Metropolitan_Government": "1943–"
+"Tokyo_Metropolitan_Government": "1943–",
+"Anangpal_Tomar": "fl. mid-11th century CE",
+"Ashurnasirpal_II": "r. 883–859 BCE",
+"Cyaxares": "r. c. 624–584 BCE",
+"Gerard_Lake,_1st_Viscount_Lake": "1744–1808",
+"Sixty-ninth_Amendment_of_the_Constitution_of_India": "1991"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33533,7 +33552,19 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Shuto_Expressway": ["Metropolitan Expressway","Shutoko"],
 "Tokugawa_Ieyasu": ["Ieyasu"],
 "Tokyo_Bay": ["Edo Bay"],
-"Tokyo_Metropolitan_Government": ["TMG"]
+"Tokyo_Metropolitan_Government": ["TMG"],
+"Al-Shirqat": ["Qal’at Sherqat","Qal'at Sherqat","Shirqat","Kaleh Sherghat"],
+"Anangpal_Tomar": ["Anang Pal","Anang Pal II","Anangpal"],
+"Ashurnasirpal_II": ["Assurnasirpal II","Ashur-nasir-pal II"],
+"Bangar_(alluvium)": ["Bhangar"],
+"Cyaxares": ["Uvakhshatra","Umakishtar"],
+"Erbil": ["Arbil"],
+"Gerard_Lake,_1st_Viscount_Lake": ["Lord Lake","Viscount Lake"],
+"Indraprastha": ["Indrapat"],
+"Nimrud": ["Kalhu","Calah"],
+"Pandava": ["Pandavas"],
+"Sixty-ninth_Amendment_of_the_Constitution_of_India": ["Sixty-ninth Amendment","69th Amendment","Constitution (Sixty-ninth Amendment) Act, 1991"],
+"Tomaras_of_Delhi": ["Tomar","Tomara dynasty","Tomaras"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49489,7 +49520,21 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Shuto_Expressway": ["road","infrastructure","tokyo","japan"],
 "Tokugawa_Ieyasu": ["person","ruler","shogun","japan","edo period"],
 "Tokyo_Bay": ["bay","geography","tokyo","kanto","japan"],
-"Tokyo_Metropolitan_Government": ["institution","government","tokyo","japan"]
+"Tokyo_Metropolitan_Government": ["institution","government","tokyo","japan"],
+"Al-Shirqat": ["place","town","iraq","assyria","mesopotamia"],
+"Anangpal_Tomar": ["person","ruler","rajput","delhi","india"],
+"Ashurnasirpal_II": ["person","ruler","assyria","mesopotamia"],
+"Bangar_(alluvium)": ["landform","soil","geography","india"],
+"Cyaxares": ["person","ruler","media","iran","mesopotamia"],
+"Erbil": ["city","iraq","assyria","mesopotamia","kurdistan"],
+"Gerard_Lake,_1st_Viscount_Lake": ["person","general","military","british india","india"],
+"Indraprastha": ["place","city","mythology","mahabharata","india"],
+"Mosul": ["city","iraq","mesopotamia","history"],
+"Nimrud": ["place","city","assyria","mesopotamia","iraq"],
+"Pandava": ["people","mythology","mahabharata","india"],
+"Sixty-ninth_Amendment_of_the_Constitution_of_India": ["law","constitution","government","delhi","india"],
+"Tomaras_of_Delhi": ["dynasty","rajput","history","delhi","india"],
+"Yudhishthira": ["person","mythology","mahabharata","india"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
