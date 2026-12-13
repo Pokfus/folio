@@ -35,6 +35,8 @@
         plain red dot with Baiae, Neapolis, Olympia and Corinth; a 960px picture; Greek, coins, gold, silver and Naples link nothing.
      rm-443 (Boudica): the rising as Tacitus tells it, as a table; Tacitus's 70,000 in the number section; Camulodunum, Londinium,
         Verulamium and Mona as red dots by the Iceni; a 960px picture; Roman Britain linked; Suetonius Paulinus never opens the biographer.
+     rm-446 (Great Fire of Rome): the 14 regions after the fire as a table; Tacitus on accident or crime as the quotation; Antium as a
+        red dot by Rome; a 960px picture; the Gauls' burning opens the sack of 390 BCE; truth and Gaul link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -407,6 +409,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const bom = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-443's map marks Camulodunum, Londinium and Mona", ["Camulodunum", "Londinium", "Mona"].every((x) => bom.includes(x)), JSON.stringify(bom));
+
+  await open("rm-446");
+  const Gf = await facts();
+  check("rm-446 has the 14 regions after the fire, levelled, untouched and half-burned", Gf.label === "The 14 regions after the fire" && Gf.rows.length === 3 && /Levelled/.test(Gf.rows[0][0]) && Gf.cellFn >= 1, JSON.stringify(Gf.rows.map((r) => r[0])));
+  check("rm-446's Gauls open the sack of 390 BCE; truth and Gaul link nothing", Gf.links.includes("Gauls once burned Rome=Sack_of_Rome_(390_BC)") && !Gf.links.concat(Gf.cellLinks).some((x) => /=(Truth|Gaul)$/.test(x)), JSON.stringify(Gf.links));
+  check("rm-446 quotes Annals 15.38, accident or crime", /accidental or treacherously contrived/.test(Gf.quote), Gf.quote.slice(0, 80));
+  check("rm-446's picture is the 960px thumbnail", /\/960px-/.test(Gf.img), Gf.img);
+  check("rm-446's number section gives the outbreak, 19 July 64 CE", await page.evaluate(() => /Broke out\s*19 July 64 CE/.test(document.querySelector("#cpgBack .dt").textContent)));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const gfm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-446's map marks Rome and Antium", ["Rome", "Antium"].every((x) => gfm.includes(x)), JSON.stringify(gfm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
