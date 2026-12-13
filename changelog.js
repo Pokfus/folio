@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1721", released: "2026-12-13T02:22Z" };
+window.FOLIO_VERSION = { v: "1.1729", released: "2026-12-13T03:02Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-13",
-    t: "Reworked World History and Rome cards, a family tree, two Atlas views",
+    t: "Reworked World History and Rome cards, more to ponder, two Atlas views",
     items: [
+      "13 more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "4 World History cards have reworked content, tables, quotations, maps with their cities and fuller number sections.",
       "6 Ancient Rome cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
       "14 new glossary terms.",
@@ -67,7 +68,7 @@ window.CHANGELOG = [
       "70 Palaeontology cards have a new question that asks about the term as a whole rather than one detail of it.",
       "A card's family tree is now an explorer: lines join relatives, and a click on anyone re-centres the tree on them.",
       "31 more Ancient Greece, Ancient Rome, Ancient Egypt and World History cards show a family tree, shared with their relatives' cards.",
-      "39 more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
+      "40 more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "A card's map window that shows a single place now opens zoomed in so the scale bar reads 100 km.",
       "17 World History cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
       "10 Ancient Rome cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
