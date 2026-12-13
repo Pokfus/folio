@@ -204,6 +204,19 @@ const srv = http.createServer((rq, rs) => {
   const pn = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("…and names Pharsalus beside Rome, Picenum and Pelusium", ["Pharsalus", "Picenum", "Pelusium"].every((x) => pn.includes(x)), JSON.stringify(pn));
 
+  await open("rm-327");
+  const Sp = await facts();
+  check("rm-327 has the rising stage by stage, the breakout first and the Appian Way last", Sp.label === "The rising, stage by stage" && Sp.rows.length === 9 && /breakout/.test(Sp.rows[0][0]) && /Appian Way/.test(Sp.rows[8][0]), JSON.stringify(Sp.rows.map((r) => r[0])));
+  check("…its cells link no generic peninsula and no Gaul for Cisalpine Gaul", !Sp.cellLinks.some((x) => /=(Peninsula|Gaul)$/.test(x)), JSON.stringify(Sp.cellLinks));
+  check("rm-327's rising opens the Third Servile War", Sp.links.includes("the rising=Third_Servile_War"), JSON.stringify(Sp.links));
+  check("rm-327's picture is Vogel's Death of Spartacus at 960px", /960px-Tod_des_Spartacus/.test(Sp.img), Sp.img);
+  check("rm-327's number section gives the 6,000 crucified", await page.evaluate(() => /Crucified\s*6,000 captives/.test(document.querySelector("#cpgBack .dt").textContent)));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const sm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card"); return { routes: h ? h.getAttribute("data-map-routes").split(";").length : 0, styles: h ? h.getAttribute("data-map-route-styles") : null, names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
+  check("rm-327's map draws the march and the Appian Way, the road without an arrowhead", sm.routes === 2 && /n/.test(sm.styles || ""), JSON.stringify(sm));
+  check("…and names Capua, Vesuvius, Thurii, Rhegium, Petelia, Silarus and Rome", ["Capua", "Vesuvius", "Thurii", "Rhegium", "Petelia", "Silarus", "Rome"].every((x) => sm.names.includes(x)), JSON.stringify(sm.names));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
