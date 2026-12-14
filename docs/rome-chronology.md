@@ -212,6 +212,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Second Samnite War / the Caudine Forks | 326 – 304 BCE / 321 BCE (conventional) | `rm-153`, `rm-154` |
 | the maniple: in use / Livy's setting | c. 350 – 100 BCE (Taylor, 2020) / 340 BCE (the Latin War) | `rm-155` |
 | the Battle of Sentinum | 295 BCE (conventional) | `rm-157`, `rm-156` |
+| Jupiter's temples: the Capitol dedicated / Stator vowed and built / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
+| Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | c. 500 BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
+| Venus's temples: Erycina vowed / dedicated; the Colline Erycina vowed / dedicated; Verticordia; Victrix with Pompey's theatre; Genetrix dedicated at Caesar's triumph | 217 / 215 BCE; 184 / 181 BCE; 114 BCE; 55 BCE; 46 BCE (Obsequens: Livy's page prints no year, so none is given) | `rm-909` |
+| Saturn's temple: dedicated / portico to the Capitol / rebuilt by Plancus / restored after a fire; a shrine of Saturn at Thugga (ILAfr 558) | 498 BCE (Dionysius, Hülsen) or 497 BCE (Livy; the card's date) / 174 BCE / 42 BCE / the 4th century CE; 36 – 37 CE | `rm-912` |
 | the conquest of Etruria: Veii / the Ciminian forest / Volsinii | 396 BCE (tradition) / 310 BCE / 264 BCE | `rm-158` |
 | Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Firmum | 308 BCE (tradition) / 299 BCE (one modern account) / 268 BCE / 264 BCE | `rm-159` |
 | the Senones: Arretium / final defeat / the land shared | 284 BCE / 283 BCE (one recent study) / 232 BCE; Sena Gallica between 290 and 284 BCE in the sources | `rm-160` |
@@ -481,7 +485,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Lugdunum founded | 43 BCE | `rm-760` |
 | Hispania: two provinces | 197 BCE | `rm-761` |
 | Africa: the province formed | 146 BCE | `rm-762` |
-| Roman Carthage: the colony attempted / planned | 122 BCE / 44 BCE | `rm-763` |
+| Carthage: founded (tradition) / destroyed / the Roman colony attempted / planned | 814 – 813 BCE / 146 BCE / 122 BCE / 44 BCE | `rm-763` |
 | the cura annonae: Pompey's grain command | 57 BCE | `rm-767` |
 | Roman Syria annexed | 64 BCE | `rm-768` |
 | Palmyra: the cavalry raid | 41 BCE | `rm-769` |
@@ -535,6 +539,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Pompeian styles (Mau): the first / the second begins / the fourth / the scheme published | c. 200 – 90 BCE / c. 80 BCE / c. 50 – 79 CE / 1882 | `rm-977` |
 | the Basilica Aemilia: contracted / rebuilt by Paullus / burned | 179 BCE / 55 – 34 BCE / 14 BCE | `rm-984` |
 | Roman aqueducts: the first at Rome (Aqua Appia) / Agrippa's water board / the last at Rome (Aqua Alexandrina) / cut by the Goths | 312 BCE / 11 BCE / 226 CE / 537 CE | `rm-988` |
+| Rome's 11 aqueducts (the table of `rm-988`): Appia / Old Anio / Marcia / Tepula / Julia / Virgo / Alsietina / Claudia and Anio Novus / Traiana / Alexandrina | 312 BCE / 273 BCE (Bennett's note to Frontinus 1.6) / 144 – 140 BCE / 125 BCE / 33 BCE / 19 BCE / 2 BCE (Deming) / 38 – 52 CE / 109 CE / 226 CE | `rm-988` |
 | the Pons Fabricius: built / the consuls' inscription (read as a restoration or as an approval) | 62 BCE / 21 BCE | `rm-993` |
 
 ## The Principate
@@ -778,6 +783,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Africa: given to the senate / enlarged | 27 BCE / 25 BCE | `rm-762` |
 | Leptis Magna made a colony | c. 109 – 110 CE | `rm-764` |
 | Roman Egypt and Roman Alexandria: Roman rule begins | 30 BCE | `rm-765`, `rm-766` |
+| Alexandria: founded / the riots / Claudius's letter to the Alexandrians | 331 BCE (as `gr-801`) / 38 CE / 41 CE | `rm-766` |
 | the cura annonae: taken up / the prefect created | 22 BCE / 8 – 14 CE | `rm-767` |
 | Roman Syria divided | c. 198 CE | `rm-768` |
 | Palmyra: the tax law / sacked | 137 CE / 273 CE | `rm-769` |
@@ -907,7 +913,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Council of Chalcedon: met / the Ephesus synod it undid | 8 October – 1 November 451 CE / 449 CE | `rm-618` |
 | the papacy in late antiquity: the Serdica appeals canon / the rival elections of Damasus and Ursinus / the first surviving decretal (Siricius) / Gelasius's two powers | 343 CE / 366 CE / 385 CE / 494 CE | `rm-619` |
 | Leo I, bishop of Rome: consecrated / died | 29 September 440 CE / 10 November 461 CE | `rm-620` |
-| the fall of the Western Roman Empire (a modern label): the provinces lost / Carthage taken / the usual end | 395 – 476 CE (one recent outline) / 439 CE / 476 CE (a convention) | `rm-621` |
+| the fall of the Western Roman Empire (a modern label): the provinces lost / Rome sacked / Carthage taken / the usual end | 395 – 476 CE (one recent outline) / 410 CE / 439 CE / 476 CE (a convention) | `rm-621` |
 | Stilicho: in power / executed | 395 – 408 CE / 22 August 408 CE | `rm-622` |
 | Alaric I: led the Goths / Pollentia / besieged Rome / died | 395 – 410 CE / 402 CE / 408 – 410 CE / 410 CE | `rm-623` |
 | the Gothic sack of Rome: the Goths entered | 24 August 410 CE (one manuscript of Prosper) | `rm-624` |
@@ -916,7 +922,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Vandal Kingdom: the crossing / first treaty / Carthage taken / second treaty | May 429 CE / 435 CE / 19 October 439 CE / 442 CE | `rm-627` |
 | Genseric: reigned / the eastern armada burned / died | 428 – 477 CE / 468 CE / January 477 CE | `rm-628` |
 | Flavius Aetius: first consulship / patrician / third consulship / killed | 432 CE / 434 CE / 446 CE / 21 September 454 CE | `rm-629` |
-| Attila: joint rule / Gaul / Italy / died | c. 434 – 445 CE / 451 CE / 452 CE / 453 CE | `rm-630` |
+| Attila: born / joint rule / Gaul / Italy / died | by c. 400 CE (a grey beard in 449) / c. 434 – 445 CE / 451 CE / 452 CE / 453 CE | `rm-630` |
 | the Battle of the Catalaunian Plains | 451 CE (no day in any source read; the site disputed) | `rm-631` |
 | the Vandal sack of Rome | 455 CE (fourteen days, Prosper) | `rm-632` |
 | Ricimer: led the army / consul / died | 456 – 472 CE / 459 CE / 18 August 472 CE | `rm-633` |
@@ -1560,7 +1566,7 @@ rm-617: 311; 313; 314; 411
 rm-618: 451; 449
 rm-619: 343; 366; 385; 494
 rm-620: 440; 461
-rm-621: 395; 476; 439
+rm-621: 395; 476; 410; 439
 rm-622: 395; 408
 rm-623: 395; 410
 rm-624: 410
@@ -1569,7 +1575,7 @@ rm-626: 418; 507; 711
 rm-627: 429; 435; 439; 442
 rm-628: 428; 477; 468
 rm-629: 434; 454
-rm-630: 434; 445; 451; 453
+rm-630: 400; 434; 445; 451; 453
 rm-631: 451
 rm-632: 455
 rm-633: 456; 472
@@ -1663,7 +1669,9 @@ rm-759: 121; 118; 22
 rm-760: 43
 rm-761: 197; 27; 19
 rm-762: 146; 27; 25
+rm-763: 814; 146; 44; 439
 rm-765: 30; 641
+rm-766: 331; 30; 41; 641
 rm-767: 57; 22; 8; 14
 rm-768: 64; 198
 rm-770: 63; 6; 44
@@ -1726,7 +1734,11 @@ rm-897: 300; 81
 rm-898: 300
 rm-900: 44
 rm-903: 21; 304
+rm-904: 509; 294; 22
 rm-907: 509
+rm-908: 500
+rm-909: 217; 114; 80; 46
+rm-912: 497; 42; 36
 rm-917: 497; 217
 rm-918: 44; 494
 rm-921: 291; 292
