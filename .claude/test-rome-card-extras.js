@@ -645,6 +645,19 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const vnm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-909's map marks Mount Eryx, Rome, Pompeii, Lake Trasimene and Pharsalus", ["Mount Eryx", "Rome", "Pompeii", "Lake Trasimene", "Pharsalus"].every((x) => vnm.includes(x)), JSON.stringify(vnm));
+
+  await open("rm-912");
+  const Sa = await facts();
+  check("rm-912 has Saturn's temple in the Forum, the legend to 1440", Sa.label === "Saturn's temple in the Forum" && Sa.rows.length === 7 && Sa.rows[0][0] === "Legend" && Sa.rows[6][0] === "1440" && Sa.cellFn >= 9, JSON.stringify(Sa.rows.map((r) => r[0])));
+  check("rm-912's table links Hercules, the Capitol, the Alps and the senate", ["Hercules", "Capitoline_Hill", "Alps", "Roman_Senate"].every((k) => Sa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Sa.cellLinks));
+  check("rm-912's Greek is ancient Greece and the temple and treasury are linked; modern Greece, the Greek altar, Truth and the emperor Titus link nothing", Sa.links.includes("Greek=Ancient_Greece") && Sa.links.includes("his temple=Temple_of_Saturn") && Sa.links.includes("state treasury=Aerarium") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Greece|Greek_altar|Truth|Titus)$/.test(s.dataset.k))), JSON.stringify(Sa.links));
+  check("rm-912's number section is the temple, its rebuilding and Thugga's shrine", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Temple dedicated|Rebuilt|Thugga shrine"));
+  check("rm-912 keeps Virgil on Saturn's golden age (Aeneid 8)", /an exiled King/.test(Sa.quote), Sa.quote.slice(0, 60));
+  check("rm-912's picture is the 960px Pompeii fresco", /\/960px-Saturn_with_head_protected/.test(Sa.img), Sa.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const sam = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-912's map marks Thugga, Rome, Carthage and Pompeii", ["Thugga", "Rome", "Carthage", "Pompeii"].every((x) => sam.includes(x)), JSON.stringify(sam));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
