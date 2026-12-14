@@ -191,7 +191,7 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Geometric pottery | c. 900 – 700 BCE | as the Geometric row (`gr-125`) |
 | Hero cult at Bronze Age tombs | mainly c. 900 – 700 BCE; at Menidi into c. 500 – 400 BCE | the Geometric row; the West Attica ephorate for Menidi (`gr-126`) |
 | The Homeric poems composed | c. 700 BCE ("not much before 700") | Pisano's review of Graziosi; the convention of every card that dates the poems (`gr-127`, `gr-128`, `gr-130` – `gr-133`, `gr-135`). Pre-eminent over the rest of epic by c. 500 BCE (Holmberg, `gr-128`) |
-| The *Iliad*'s poet at work, one modern view | c. 680 – 640 BCE, revising a written text | Ford's review of West, *The Making of the Iliad* (2011); given as one reconstruction, not the convention (`gr-128`) |
+| The *Iliad*'s poet at work, one modern view | c. 680 – 640 BCE, revising a written text | Ford's review of West, *The Making of the Iliad* (2011); given as one reconstruction, not the convention (`gr-128`, `gr-130`) |
 | Nestor's Cup buried | c. 750 – 700 BCE | Gigante et al. 2021 (`gr-132`) |
 | Homeric Question, modern | Wolf's *Prolegomena* 1795; Parry's fieldwork 1933 – 1935; *The Singer of Tales* 1960; Parry's thesis 1928 | the reviews on `gr-129`; the Milman Parry Collection's own page (`gr-129`, `gr-133`) |
 | Rhapsodes at Athens and Syracuse | the Panathenaic rule c. 560 – 510 BCE; Cynaethus at Syracuse 504 – 501 BCE; Lycurgus's speech 330 BCE | Lycurgus, *Against Leocrates* 102, and Nagy for the rule; Collins for Cynaethus (`gr-134`) |

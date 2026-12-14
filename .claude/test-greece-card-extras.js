@@ -9,6 +9,9 @@
      gr-128 (Homer): the Trojan epics in story order as a table, poet by poet; the hymn's blind man of Chios from Thucydides 3.104 as
         the quotation; Chios a plain red dot with Delos, Troy and the cycle poets' cities; "hymn" opens the Homeric Hymns, "formulae"
         oral-formulaic composition, the Little Iliad the Epic Cycle; Proclus links nothing; one modern view dates the Iliad's poet (Ford's review of West, now cited); a 960px picture.
+     gr-130 (Iliad): the story book by book as a table, from the Kypria before it to the Aethiopis after; Priam's plea (Iliad 24.503–506)
+        as the quotation; Troy a plain red dot with Tenedos, Mount Ida, Imbros and Samothrace; Alexandria's scholars open the Library of
+        Alexandria; Paris (the French capital), the envoys and armour link nothing; Ford's and Holmberg's reviews, uncited before, now cited; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -80,6 +83,21 @@ const srv = http.createServer((rq, rs) => {
   check("gr-128's map names Chios, Delos, Troy, Miletus, Mytilene, Troezen and Cyrene", ["Chios", "Delos", "Troy", "Miletus", "Mytilene", "Troezen", "Cyrene"].every((x) => homMap.includes(x)), JSON.stringify(homMap));
   const homLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-128"); return c && c.locator; });
   check("…all plain red dots: no subject in gold", homLoc && homLoc.plain === true && homLoc.also.every((a) => !a.role), JSON.stringify(homLoc));
+
+  await open("gr-130");
+  const ili = await facts();
+  check("gr-130 has the story book by book, the Kypria before and the Aethiopis after", ili.label === "The story, book by book" && ili.rows.length === 10 && ili.rows[0][0] === "Before it" && ili.rows[9][0] === "After it" && ili.rows[1][0] === "Book 1" && ili.rows[8][0] === "Book 24" && ili.cellFn >= 10, JSON.stringify(ili.rows.map((r) => r[0])));
+  check("…with Hector, Patroclus and Agamemnon linked in its cells", ["Hector", "Patroclus", "Agamemnon"].every((k) => ili.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ili.cellLinks));
+  check("gr-130's Paris is not the French capital, and its envoys and armour link nothing", !ili.cellLinks.some((x) => /=(Paris|Envoy|Armour)$/.test(x)), JSON.stringify(ili.cellLinks));
+  check("gr-130's Alexandria opens the Library of Alexandria", ili.links.includes("Alexandria=Library_of_Alexandria"), JSON.stringify(ili.links));
+  check("gr-130 quotes Priam's plea to Achilles (Iliad 24)", /hath slain my sons/.test(ili.quote), ili.quote.slice(0, 60));
+  check("gr-130's picture is the 960px thumbnail", /\/960px-Achilles_weapons_MNA_Naples/.test(ili.img), ili.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const iliMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-130's map names Troy, Tenedos, Mount Ida, Imbros and Samothrace", ["Troy", "Tenedos", "Mount Ida", "Imbros", "Samothrace"].every((x) => iliMap.includes(x)), JSON.stringify(iliMap));
+  const iliLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-130"); return c && c.locator; });
+  check("…all plain red dots: a poem has no place in gold", iliLoc && iliLoc.plain === true && iliLoc.also.every((a) => !a.role), JSON.stringify(iliLoc));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
