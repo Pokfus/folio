@@ -436,7 +436,7 @@ const srv = http.createServer((rq, rs) => {
 
   await open("rm-478");
   const Pm = await facts();
-  check("rm-478 has six periods of building, the Doric temple to the repairs", Pm.label === "Six periods of building" && Pm.rows.length === 6 && Pm.rows[0][0] === "The first" && Pm.rows[5][0] === "After the earthquake" && Pm.cellFn >= 6, JSON.stringify(Pm.rows.map((r) => r[0])));
+  check("rm-478 has six periods of building, the Doric temple to the repairs", !Pm.rows.some((r) => r.join(" ").includes("<span")) && Pm.label === "Six periods of building" && Pm.rows.length === 6 && Pm.rows[0][0] === "The first" && Pm.rows[5][0] === "After the earthquake" && Pm.cellFn >= 6, JSON.stringify(Pm.rows.map((r) => r[0])));
   check("rm-478 links Sulla and the Roman colony by hand; Regulus and tastes link nothing", Pm.links.includes("Sulla=Lucius_Cornelius_Sulla") && Pm.links.includes("colony=Colonia_(Roman)") && !Pm.links.some((x) => /=(Marcus_Atilius_Regulus|Taste|Marius_and_Sulla)$/.test(x)), JSON.stringify(Pm.links));
   check("rm-478 keeps Dio on the two cities buried (Roman History 66.23)", /Herculaneum and Pompeii/.test(Pm.quote), Pm.quote.slice(0, 80));
   check("rm-478's picture is the 960px thumbnail", /\/960px-/.test(Pm.img), Pm.img);
