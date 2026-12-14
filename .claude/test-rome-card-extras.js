@@ -544,6 +544,17 @@ const srv = http.createServer((rq, rs) => {
   const lgm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text.toLowerCase()) : []; });
   check("rm-642's map marks Kaiseraugst and el-Lejjun", ["kaiseraugst", "el-lejjun"].every((x) => lgm.includes(x)), JSON.stringify(lgm));
 
+  await open("rm-716");
+  const Cz = await facts();
+  check("rm-716 has who had which rights, citizens to peregrines", Cz.label === "Who had which rights" && Cz.rows.length === 4 && Cz.rows[0][0] === "Full citizens" && Cz.rows[3][0] === "Peregrines" && /188 BCE/.test(Cz.rows[1][3]) && Cz.cellFn >= 12, JSON.stringify(Cz.rows.map((r) => r[0])));
+  check("rm-716 links the Latin right and the peregrines; Heraclea's battle, treaties, citizenship and Republic link nothing", ["Latins=Latin_rights", "Peregrines=Peregrinus_(Roman)"].every((x) => Cz.cellLinks.includes(x)) && Cz.links.includes("Republic=Roman_Republic") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Battle_of_Heraclea|Treaty|Citizenship|Republic)$/.test(s.dataset.k))), JSON.stringify(Cz.links));
+  check("rm-716 quotes Suetonius from Tiberius's Greek client to Livia's Gaul (Augustus 40)", /^When Tiberius interceded/.test(Cz.quote.trim()) && /rendered too common/.test(Cz.quote) && !/untainted/.test(Cz.quote), Cz.quote.slice(0, 80));
+  check("rm-716 cites source 8 in its background", await page.evaluate(() => !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="8"]')));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const czm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-716's map marks Formiae, Fundi, Arpinum, Neapolis and Heraclea", ["Formiae", "Fundi", "Arpinum", "Neapolis", "Heraclea"].every((x) => czm.includes(x)), JSON.stringify(czm));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

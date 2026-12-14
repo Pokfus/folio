@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"100e5c76ece8dddb","counts":{"terms":1775,"points":1539,"countries":236,"windows":2683,"faces":457,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"1c88d2519cd64bba","counts":{"terms":1775,"points":1539,"countries":236,"windows":2684,"faces":457,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1929,6 +1929,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"100e5c76ece8dddb","counts":
 "Arkhangelsk":[40.545,64.575,"town",0,0,0],
 "Arkhangelsk_Oblast":[41.994,63.313,"admin1","adm1:rus:ru-ark",0,3.23,35.857,60.646,69.034,81.859],
 "Armenia":[44.8,40.46,"country","adm0:arm",0,28.19,43.44,38.86,46.6,41.29],
+"Arpino":[13.611,41.647,"coord",0,0,0],
 "Arsinoite_nome":[30.581,29.454,"coord",0,0,0],
 "Artemision_at_Ephesus":[27.341,37.94,"coord",0,0,0],
 "Aruba":[-69.97,12.52,"country","adm0:abw",0,40,-70.06,12.42,-69.89,12.63],
