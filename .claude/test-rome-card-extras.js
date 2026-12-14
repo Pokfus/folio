@@ -531,6 +531,19 @@ const srv = http.createServer((rq, rs) => {
   const ram = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-641's map marks the fleets at Misenum, Ravenna and Forum Julii", ["Misenum", "Ravenna", "Forum Julii"].every((x) => ram.includes(x)), JSON.stringify(ram));
 
+  await open("rm-642");
+  const Lg = await facts();
+  check("rm-642 has who raised the legions, Augustus to Severus", Lg.label === "Who raised the legions, by Dio" && Lg.rows.length === 8 && Lg.rows[0][0] === "Augustus" && Lg.rows[7][0] === "Septimius Severus" && Lg.cellFn >= 16 && !Lg.rows.some((r) => r.join(" ").includes("<span")), JSON.stringify(Lg.rows.map((r) => r[0])));
+  check("rm-642's table links the First Italica, the Parthian legions and Arabia Petraea", ["First Italica=Legio_I_Italica", "three Parthian legions=Legio_II_Parthica", "Arabia=Arabia_Petraea"].every((x) => Lg.cellLinks.includes(x)), JSON.stringify(Lg.cellLinks));
+  check("rm-642's Spain, Syria, Africa and Egypt open the Roman provinces; Augusta, the modern countries and the peninsula link nothing", ["Spain=Hispania", "Syria=Roman_Syria", "Africa=Africa_(Roman_province)", "Egypt=Roman_Egypt"].every((x) => Lg.links.includes(x)) && !Lg.links.concat(Lg.cellLinks).some((x) => /=(Spain|Syria|Africa|Egypt|Germany|Augusta|Arabian_Peninsula)$/.test(x)), JSON.stringify(Lg.links));
+  check("rm-642 keeps Dio on the legions called Gemina (55.23)", /bear the name/.test(Lg.quote), Lg.quote.slice(0, 80));
+  check("rm-642's picture is Musius's tombstone, the 960px thumbnail", /\/960px-Tombstone_of_Gnaeus_Musius/.test(Lg.img), Lg.img);
+  check("rm-642 has no counts in a number section", await page.evaluate(() => { const t = (document.querySelector("#cpgBack .dt") || {}).textContent || ""; return !/infantry|cohorts/.test(t); }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const lgm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text.toLowerCase()) : []; });
+  check("rm-642's map marks Kaiseraugst and el-Lejjun", ["kaiseraugst", "el-lejjun"].every((x) => lgm.includes(x)), JSON.stringify(lgm));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
