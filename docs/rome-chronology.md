@@ -437,7 +437,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of Munda | 17 March 45 BCE (after the Julian reform of 1 January 45) | `rm-366` |
 | Caesar's dictatorship: held / named again / for ten years / for life | 49 – 44 BCE / 48 BCE / 46 BCE / 44 BCE | `rm-367` |
 | the Julian calendar: the reform year / in force / the Gregorian reform | 46 BCE / 1 January 45 BCE / 1582 | `rm-368` |
-| the Ides of March | 15 March 44 BCE | `rm-369` |
+| the Ides of March / the amnesty / Caesar's funeral / Philippi | 15 March 44 BCE / 17 March 44 BCE / 20 March 44 BCE / October 42 BCE | `rm-369` (Lendering, Livius.org) |
 | Brutus: born / urban praetor / died | c. 85 BCE (disputed) / 44 BCE / 42 BCE | `rm-370` |
 | the cohort in use (Polybius at Ilipa) | 206 BCE | `rm-643` |
 | the cohortal legion (a modern name): cohorts in use | 206 BCE | `rm-645` |
@@ -552,8 +552,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Sextus Pompey: fleet command / the Misenum pact / died | 43 BCE / 39 BCE / 35 BCE | `rm-380` |
 | the Battle of Naulochus | 3 September 36 BCE (the Fasti Amiternini) | `rm-381` |
 | Agrippa: born / aedile / married Julia / died | c. 64 – 63 BCE / 33 BCE / 21 BCE / 12 BCE | `rm-382` |
-| Mark Antony: born / consul / triumvir / died | 83 BCE / 44 BCE / 43 BCE / 1 August 30 BCE | `rm-383` |
-| Cleopatra VII: born / reigned / died | 69 BCE / 51 – 30 BCE / 30 BCE (12 August in one modern chronology) | `rm-384` |
+| Mark Antony: born / consul / triumvir / Actium / died | 83 BCE / 44 BCE / 43 BCE / 2 September 31 BCE / 1 August 30 BCE | `rm-383` |
+| Cleopatra VII: born / reigned / met Antony at Tarsus / died | 69 BCE / 51 – 30 BCE / 41 BCE / 30 BCE (12 August in one modern chronology) | `rm-384` |
 | the Donations of Alexandria / the despatch shelved | 34 BCE / 32 BCE | `rm-385` |
 | Antony's will seized and read / war declared | 32 BCE | `rm-386` |
 | the Battle of Actium | 2 September 31 BCE (Dio) | `rm-387` |
@@ -596,9 +596,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Macro: prefect / died | 31 – 38 CE / 38 CE | `rm-424` |
 | Tiberius on Capreae | 27 – 37 CE | `rm-425` |
 | maiestas: the lex Appuleia / revived / revived by Gaius | 100 BCE / 15 CE / 39 CE (the Loeb translator's margin) | `rm-426` |
-| Caligula: born / reigned / killed | 31 August 12 CE / 37 – 41 CE / 24 January 41 CE | `rm-427` |
+| Caligula: born / reigned / killed | 31 August 12 CE / 18 March 37 – 41 CE / 24 January 41 CE | `rm-427` |
 | Cassius Chaerea: the Rhine mutiny / executed | 14 CE (Tacitus's mention) / 41 CE | `rm-429` |
-| Claudius: born / reigned / died | 1 August 10 BCE / 41 – 54 CE / 13 October 54 CE | `rm-430` |
+| Claudius: born / reigned / Britain / died | 1 August 10 BCE / 41 – 54 CE / 43 CE / 13 October 54 CE | `rm-430` |
 | the donativum: first promised / Nero's | 41 CE / 54 CE | `rm-431` |
 | Camulodunum: royal seat / taken / colony / destroyed | c. 10 – 43 CE / 43 CE / c. 49 CE (a modern inference) / 61 CE | `rm-432` |
 | Caratacus: resisted / handed over | 43 – 51 CE / 51 CE | `rm-433` |
@@ -607,7 +607,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Aqua Claudia: begun / dedicated / restored | 38 CE / 1 August 52 CE (Frontinus's day; the year from the moderns) / 71 CE | `rm-436` |
 | Messalina: born / married Claudius / killed | c. 25 CE / c. 39 CE / 48 CE | `rm-437` |
 | Agrippina the Younger: born / married Claudius / Augusta / killed | 6 November 15 CE / 49 CE / 50 CE / March 59 CE | `rm-438` |
-| Nero: born / reigned / Britannicus died / died | 15 December 37 CE / 13 October 54 – 9 June 68 CE / February 55 CE / 9 June 68 CE | `rm-439` |
+| Nero: born / reigned / Britannicus died / Great Fire / died | 15 December 37 CE / 13 October 54 – 9 June 68 CE / February 55 CE / 19 July 64 CE (Tacitus) / 9 June 68 CE | `rm-439` |
 | Burrus: prefect / hailed Nero / died | 51 – 62 CE / 13 October 54 CE (Tacitus's day) / 62 CE | `rm-440` |
 | Anicetus: Agrippina killed / exiled | March 59 CE / 62 CE | `rm-441` |
 | the Boudican revolt | 60 or 61 CE (Tacitus's year 61; Henderson argues 60) | `rm-442`, `rm-443` |
@@ -1326,8 +1326,8 @@ rm-379: 40
 rm-380: 43; 39; 35
 rm-381: 36
 rm-382: 64; 63; 33; 12
-rm-383: 83; 44; 30
-rm-384: 69; 51; 30
+rm-383: 83; 43; 31; 30
+rm-384: 69; 51; 41; 30
 rm-385: 34; 32
 rm-386: 32
 rm-387: 31
@@ -1373,7 +1373,7 @@ rm-426: 100; 15; 39
 rm-427: 12; 37; 41
 rm-428: 37; 41
 rm-429: 14; 41
-rm-430: 10; 41; 54
+rm-430: 10; 41; 43; 54
 rm-431: 41; 54
 rm-432: 10; 61
 rm-433: 43; 51; 51
@@ -1382,7 +1382,7 @@ rm-435: 48; 1528
 rm-436: 38; 52; 71
 rm-437: 25; 39; 48
 rm-438: 15; 49; 59
-rm-439: 37; 54; 68; 55
+rm-439: 37; 54; 68; 64
 rm-440: 51; 62; 54; 62
 rm-441: 59; 62
 rm-442: 60; 61

@@ -9845,6 +9845,7 @@ table"), a card may carry the optional HEAVY field `example` — `{ intro?, tabl
 listed in `CARD_EXTRA_FIELDS` (app.js) and `EXTRA_FIELDS` (`.claude/card-io.js`), which `split-cards.js --check` keeps
 equal. `cardExampleHTML` draws it as `.card-example` directly under the Background fold and above the Atlas box; the
 cells are DATA and are escaped (the intro and note keep only `<b>`, `<i>`, `<sup>`), so no table markup lives in a card
+A cell may also carry a hand-made glossary link, `<span class="ttip" data-k="Key">text</span>`, restored after escaping like the footnote markers (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state).
 file. `serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
 lists or the `.card-example` rules: `node .claude/test-card-example.js`.
 **2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 40 characters), and a head or body cell may carry `<b>`, `<i>`, `<br>`

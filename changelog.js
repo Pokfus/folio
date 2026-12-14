@@ -35,15 +35,18 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1736", released: "2026-12-14T03:32Z" };
+window.FOLIO_VERSION = { v: "1.1753", released: "2026-12-14T03:42Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-14",
-    t: "Your note under the answer, and a two-column answer box",
+    t: "Reworked Rome cards, your note under a two-column answer box",
     items: [
       "On every card, <b>Add a note</b> now sits directly below the answer box, above the timeline and everything else.",
       "The <b>answer box</b> now has two columns: the answer and what kind of thing it is on the left, the number section in its own panel on the right.",
+      "4 Ancient Rome cards have reworked content, tables, quotations, maps with their neighbouring places and better glossary links.",
+      "On a card's map, the places marked along a wall now sit on top of its line instead of under it.",
+      "7 Ancient Rome cards about a person now open their life table with the birth.",
     ],
   },
   {
@@ -52,7 +55,7 @@ window.CHANGELOG = [
     items: [
       "13 more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "4 World History cards have reworked content, tables, quotations, maps with their cities and fuller number sections.",
-      "6 Ancient Rome cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
+      "18 Ancient Rome cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
       "84 new glossary terms.",
       "2 more cards show a family tree, one of them in Ancient Egypt.",
       "32 cards across 14 collections have new glossary links, pictures, corrected number sections or questions that cover the whole topic.",
