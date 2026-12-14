@@ -47,6 +47,8 @@
         Meditations 6.30 as the quotation; Carnuntum, Vindobona, Sirmium, Antioch and Seleucia as red dots on the realm; gold and iron link nothing.
      rm-577 (Constantine the Great): the road to sole rule as a table; Gibbon on the dream as the quotation; York, Trier, Cibalae,
         Thessalonica and Constantinople as red dots on the realm; horses link nothing.
+     2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
+        rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -225,7 +227,7 @@ const srv = http.createServer((rq, rs) => {
 
   await open("rm-325");
   const Po = await facts();
-  check("rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last", Po.label === "Pompey's extraordinary career" && Po.rows.length === 8 && /^83 BCE/.test(Po.rows[0][0]) && /Civil war/.test(Po.rows[7][1]), JSON.stringify(Po.rows.map((r) => r[0])));
+  check("rm-325 has Pompey's extraordinary career, 83 BCE first and the civil war last", Po.label === "Pompey's extraordinary career" && Po.rows.length === 9 && /^106 BCE/.test(Po.rows[0][0]) && /^Born/.test(Po.rows[0][1]) && /Civil war/.test(Po.rows[8][1]), JSON.stringify(Po.rows.map((r) => r[0])));
   check("…its cells link no generic Senate and no horse", !Po.cellLinks.some((x) => /=(Senate|Horse|Marius_and_Sulla)$/.test(x)), JSON.stringify(Po.cellLinks));
   check("rm-325's Sulla, Spain, Senate and Africa open the dictator, Hispania, the Roman Senate and the Roman province", ["Sulla=Lucius_Cornelius_Sulla", "Spain=Hispania", "Senate=Roman_Senate", "Africa=Africa_(Roman_province)"].every((x) => Po.links.includes(x)) && !Po.links.some((x) => /=(Marius_and_Sulla|Spain|Senate|Africa|Horse)$/.test(x)), JSON.stringify(Po.links));
   check("rm-325's picture is the 960px thumbnail", /\/960px-/.test(Po.img), Po.img);
@@ -251,7 +253,7 @@ const srv = http.createServer((rq, rs) => {
 
   await open("rm-336");
   const Ci = await facts();
-  check("rm-336 has a new man's career, the quaestorship first and his death last", Ci.label === "A new man's career" && Ci.rows.length === 9 && /^75 BCE/.test(Ci.rows[0][0]) && /^43 BCE/.test(Ci.rows[8][0]), JSON.stringify(Ci.rows.map((r) => r[0])));
+  check("rm-336 has a new man's career, the quaestorship first and his death last", Ci.label === "A new man's career" && Ci.rows.length === 10 && /^106 BCE/.test(Ci.rows[0][0]) && /^Born/.test(Ci.rows[0][1]) && /^43 BCE/.test(Ci.rows[9][0]), JSON.stringify(Ci.rows.map((r) => r[0])));
   check("…its Dyrrachium is the town, not the battle", !Ci.cellLinks.some((x) => /=Battle_of_Dyrrhachium$/.test(x)), JSON.stringify(Ci.cellLinks));
   check("rm-336 links Catiline's conspiracy, the Second Triumvirate and the proscription", ["Catiline's conspiracy=Catilinarian_conspiracy", "partners shared power=Second_Triumvirate", "list of their enemies=Proscription"].every((x) => Ci.links.includes(x)), JSON.stringify(Ci.links));
   check("rm-336's picture is the 960px thumbnail", /\/960px-/.test(Ci.img), Ci.img);
@@ -262,7 +264,7 @@ const srv = http.createServer((rq, rs) => {
 
   await open("rm-343");
   const Ju = await facts();
-  check("rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last", Ju.label === "The road to sole power" && Ju.rows.length === 12 && /^63 BCE/.test(Ju.rows[0][0]) && /^44 BCE/.test(Ju.rows[11][0]), JSON.stringify(Ju.rows.map((r) => r[0])));
+  check("rm-343 has the road to sole power, the chief priesthood first and the dictatorship for life last", Ju.label === "The road to sole power" && Ju.rows.length === 13 && /^100 BCE/.test(Ju.rows[0][0]) && /^Born/.test(Ju.rows[0][1]) && /^44 BCE/.test(Ju.rows[12][0]), JSON.stringify(Ju.rows.map((r) => r[0])));
   check("…its cells link no modern Britain, no continent of Africa and no college for the chief priest", !Ju.cellLinks.some((x) => /=(Great_Britain|Africa|College_of_Pontiffs|Marius_and_Sulla|Senate)$/.test(x)), JSON.stringify(Ju.cellLinks));
   check("rm-343's Sulla and senate open the dictator and the Roman Senate", Ju.links.includes("Sulla=Lucius_Cornelius_Sulla") && Ju.links.includes("senate=Roman_Senate") && !Ju.links.some((x) => /=(Marius_and_Sulla|Senate)$/.test(x)), JSON.stringify(Ju.links));
   check("rm-343 quotes the Gallic War's opening, All Gaul is divided into three parts", /All Gaul is divided into three parts/.test(Ju.quote), Ju.quote.slice(0, 80));
@@ -338,7 +340,7 @@ const srv = http.createServer((rq, rs) => {
 
   await open("rm-383");
   const An = await facts();
-  check("rm-383 has Antony's career, Gaul to his death at Alexandria", An.label === "Antony's career, step by step" && An.rows.length === 13 && An.rows[0][0] === "54 BCE" && An.rows[12][0] === "30 BCE" && An.cellFn >= 13, JSON.stringify(An.rows.map((r) => r[0])));
+  check("rm-383 has Antony's career, Gaul to his death at Alexandria", An.label === "Antony's career, step by step" && An.rows.length === 14 && An.rows[0][0] === "83 BCE" && An.rows[0][1] === "Born" && An.rows[13][0] === "30 BCE" && An.cellFn >= 14, JSON.stringify(An.rows.map((r) => r[0])));
   check("rm-383's senate, Philippi and Actium open the Roman Senate and the battles; chronologies, horse, propaganda and Media link nothing", ["senate=Roman_Senate", "Philippi=Battle_of_Philippi", "Actium=Battle_of_Actium"].every((x) => An.links.includes(x)) && !An.links.some((x) => /=(Senate|Chronology|Horse|Propaganda|Medes|Spoke|Armenia)$/.test(x)) && ["Octavia=Octavia_the_Younger", "senate=Roman_Senate"].every((x) => An.cellLinks.includes(x)), JSON.stringify(An.links));
   check("rm-383's picture is the 960px thumbnail", /\/960px-/.test(An.img), An.img);
   check("rm-383's number section is birth, triumvir, Actium and death, four rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Triumvir\s*43 BCE/.test(t.textContent) && /Actium\s*2 September 31 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 4; }));
@@ -374,7 +376,7 @@ const srv = http.createServer((rq, rs) => {
 
   await open("rm-427");
   const Cg = await facts();
-  check("rm-427 has four years in power, 37 to 41 CE", Cg.label === "Four years in power" && Cg.rows.map((r) => r[0]).join() === "37 CE,38 CE,39 CE,40 CE,41 CE" && Cg.cellFn >= 5, JSON.stringify(Cg.rows.map((r) => r[0])));
+  check("rm-427 has four years in power, 37 to 41 CE", Cg.label === "His life and four years in power" && Cg.rows.map((r) => r[0]).join() === "12 CE,37 CE,38 CE,39 CE,40 CE,41 CE" && /^Born/.test(Cg.rows[0][1]) && Cg.cellFn >= 6, JSON.stringify(Cg.rows.map((r) => r[0])));
   check("rm-427's Senate, Republic and Britain open the Roman ones; chronology, autocrat and Naples link nothing", ["Senate=Roman_Senate", "Republic=Roman_Republic", "Britain=Roman_Britain"].every((x) => Cg.links.includes(x)) && !Cg.links.concat(Cg.cellLinks).some((x) => /=(Senate|Republic|Great_Britain|Chronology|Autocracy|Naples)$/.test(x)) && Cg.cellLinks.includes("Cassius Chaerea=Cassius_Chaerea"), JSON.stringify(Cg.links));
   check("rm-427 quotes Suetonius's monster (Caligula 22)", /rather a monster than a man/.test(Cg.quote), Cg.quote.slice(0, 80));
   check("rm-427's picture is the 960px thumbnail", /\/960px-/.test(Cg.img), Cg.img);
@@ -398,7 +400,7 @@ const srv = http.createServer((rq, rs) => {
 
   await open("rm-439");
   const Ne = await facts();
-  check("rm-439 has fourteen years, 54 to 68 CE", Ne.label === "Fourteen years, from start to end" && Ne.rows.length === 9 && Ne.rows[0][0] === "54 CE" && Ne.rows[8][0] === "68 CE" && Ne.cellFn >= 9, JSON.stringify(Ne.rows.map((r) => r[0])));
+  check("rm-439 has fourteen years, 54 to 68 CE", Ne.label === "His life and 14 years in power" && Ne.rows.length === 10 && Ne.rows[0][0] === "37 CE" && /^Born/.test(Ne.rows[0][1]) && Ne.rows[9][0] === "68 CE" && Ne.cellFn >= 10, JSON.stringify(Ne.rows.map((r) => r[0])));
   check("rm-439's table links the Golden House, Piso's conspiracy, Vindex and the Roman Senate; Greek, coins, gold, silver and Naples link nothing", ["Golden House=Domus_Aurea", "Piso's conspiracy=Pisonian_conspiracy", "Vindex=Gaius_Julius_Vindex", "Senate=Roman_Senate"].every((x) => Ne.cellLinks.includes(x)) && !Ne.links.concat(Ne.cellLinks).some((x) => /=(Ancient_Greece|Coinage|Gold|Silver|Senate|Chronology|Naples)$/.test(x)), JSON.stringify(Ne.cellLinks));
   check("rm-439 quotes Suetonius on his last hours (Nero 49)", /What an artist is now about to perish/.test(Ne.quote), Ne.quote.slice(0, 80));
   check("rm-439's picture is the 960px thumbnail", /\/960px-/.test(Ne.img), Ne.img);
@@ -469,7 +471,7 @@ const srv = http.createServer((rq, rs) => {
 
   await open("rm-515");
   const Ma = await facts();
-  check("rm-515 has a reign of wars and plague, the Parthian War to his death", Ma.label === "A reign of wars and plague" && Ma.rows.length === 7 && /Parthian War/.test(Ma.rows[0][0]) && /Death/.test(Ma.rows[6][0]) && Ma.cellFn >= 7 && !Ma.rows.some((r) => r.join(" ").includes("<span")), JSON.stringify(Ma.rows.map((r) => r[0])));
+  check("rm-515 has a reign of wars and plague, the Parthian War to his death", Ma.label === "A life of wars and plague" && Ma.rows.length === 8 && /^Birth/.test(Ma.rows[0][0]) && /Parthian War/.test(Ma.rows[1][0]) && /Death/.test(Ma.rows[7][0]) && Ma.cellFn >= 8 && !Ma.rows.some((r) => r.join(" ").includes("<span")), JSON.stringify(Ma.rows.map((r) => r[0])));
   check("rm-515's table links the Parthian War (an en dash in its key), the plague and the Marcomannic Wars", ["The Parthian War=Roman–Parthian_War_of_161–166", "The plague=Antonine_Plague", "The Marcomannic War=Marcomannic_Wars"].every((x) => Ma.cellLinks.includes(x)), JSON.stringify(Ma.cellLinks));
   check("rm-515's gold and iron link nothing", !Ma.links.concat(Ma.cellLinks).some((x) => /=(Gold|Iron)$/.test(x)), JSON.stringify(Ma.links));
   check("rm-515 quotes the Meditations (6.30)", /Caesarified/.test(Ma.quote), Ma.quote.slice(0, 80));
@@ -488,7 +490,7 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const cnm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
-  check("rm-577's map marks York, Trier and Cibalae", ["York", "Trier", "Cibalae"].every((x) => cnm.includes(x)), JSON.stringify(cnm));
+  check("rm-577's map marks York, Trier, Cibalae, Naissus and Nicomedia", ["York", "Trier", "Cibalae", "Naissus", "Nicomedia"].every((x) => cnm.includes(x)), JSON.stringify(cnm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
