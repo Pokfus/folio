@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1751", released: "2026-12-14T03:34Z" };
+window.FOLIO_VERSION = { v: "1.1752", released: "2026-12-14T03:35Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-14",
-    t: "Reworked Ancient Rome cards",
+    t: "Reworked Rome cards, and your note comes first under the answer",
     items: [
+      "On every card, <b>Add a note</b> now sits directly below the answer box, above the timeline and everything else.",
       "4 Ancient Rome cards have reworked content, tables, quotations, maps with their neighbouring places and better glossary links.",
       "On a card's map, the places marked along a wall now sit on top of its line instead of under it.",
       "7 Ancient Rome cards about a person now open their life table with the birth.",
@@ -54,8 +55,11 @@ window.CHANGELOG = [
       "13 more World History cards now have <b>Think it through</b> questions a newcomer would ask, with longer, fully sourced answers.",
       "4 World History cards have reworked content, tables, quotations, maps with their cities and fuller number sections.",
       "18 Ancient Rome cards have reworked content, new pictures, quotations, tables, maps and better glossary links.",
-      "14 new glossary terms.",
-      "1 more World History card shows a family tree.",
+      "84 new glossary terms.",
+      "2 more cards show a family tree, one of them in Ancient Egypt.",
+      "32 cards across 14 collections have new glossary links, pictures, corrected number sections or questions that cover the whole topic.",
+      "3 more card maps show a state's historical borders, 2 mountain maps mark the peak with a triangle, and 2 Rome maps place their labels better.",
+      "A card's <b>Family</b> section now sits just above its Sources.",
       "Every card's map now switches between <b>Card</b> (only that card's places) and <b>Collection</b> (the collection's studied places too).",
       "The Atlas has two views, <b>Standard</b> and <b>Personal</b>; the Legend's <b>Undiscovered places</b> adds places still to discover in faint grey.",
       "A card's <b>Timeline</b> now sits right under the answer, shows three events either side on every screen, opens on this card and drags sideways by finger or mouse.",

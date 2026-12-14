@@ -159,7 +159,7 @@ const srv = http.createServer((rq, rs) => {
   const V = await facts();
   check("rm-175 has the great roads out of Rome with a length column", V.label === "The great roads out of Rome" && V.rows.length === 8 && /^576 km/.test(V.rows[0][3]), JSON.stringify(V.rows.map((r) => r[3])));
   check("…its cells link no emperor Claudius, battle of Asculum or Julian gens", !V.cellLinks.some((x) => /=(Claudius|Battle_of_Asculum|Julia_\(gens\))$/.test(x)), JSON.stringify(V.cellLinks));
-  check("rm-175's quotation is Procopius on the Appian Way", /a journey of five days for an unencumbered traveller/.test(V.quote), V.quote.slice(0, 80));
+  check("rm-175's quotation is Procopius on the Appian Way", /working these stones until they were smooth and flat/.test(V.quote), V.quote.slice(0, 80));
   check("rm-175's picture is the Appian Way at 960px", /Appian_Way\.jpg\/960px-/.test(V.img), V.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(3000);
