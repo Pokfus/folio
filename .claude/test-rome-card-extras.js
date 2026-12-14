@@ -603,6 +603,17 @@ const srv = http.createServer((rq, rs) => {
   const axm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-766's map marks Rome, Taposiris, Canopus and Pelusium", ["Rome", "Taposiris", "Canopus", "Pelusium"].every((x) => axm.includes(x)), JSON.stringify(axm));
 
+  await open("rm-868");
+  const Gl = await facts();
+  check("rm-868 has a gladiator's life at Pompeii, recruits to retirement", Gl.label === "A gladiator's life at Pompeii" && Gl.rows.length === 7 && Gl.rows[0][0] === "Recruits" && Gl.rows[6][0] === "Retirement" && /70 times/.test(Gl.rows[5][1]) && Gl.cellFn >= 7, JSON.stringify(Gl.rows.map((r) => r[0])));
+  check("rm-868's table links Capua, the secutor and the retiarius; the Thracian, a cemetery and chemistry link nothing", ["Capua=Capua", "secutor=Secutor", "retiarius=Retiarius"].every((x) => Gl.cellLinks.includes(x)) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Thrace|Cemetery|Chemistry)$/.test(s.dataset.k))), JSON.stringify(Gl.cellLinks));
+  check("rm-868 keeps Suetonius on Caesar's gladiators (Julius 10)", /fight of gladiators/.test(Gl.quote), Gl.quote.slice(0, 60));
+  check("rm-868's picture is the 960px Nennig mosaic", /\/960px-The_gladiator_mosaic_at_the_Roman_villa_in_Nennig/.test(Gl.img), Gl.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const glm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-868's map marks Capua, Pompeii, Paestum and Ephesus", ["Capua", "Pompeii", "Paestum", "Ephesus"].every((x) => glm.includes(x)), JSON.stringify(glm));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
