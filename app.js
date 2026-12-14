@@ -48362,6 +48362,31 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     });
   }
   /* ---------- END DATE LINE CITATIONS ---------- */
+  /* The card's KIND for the answer box's ledger: the first tag where it is a kind, or the second where it narrows
+     the first (`person, ruler` → Ruler; `event, battle` → Battle) — the rule THREAD_KINDS / THREAD_NARROWS already
+     apply to the daily grid. Null for a card whose first tag is a subject, and for a community card with no tags. */
+  function answerKindOf(c) {
+    const t = Array.isArray(c && c.tags) ? c.tags.map((x) => String(x).toLowerCase()) : [];
+    try {
+      if (!t.length || !THREAD_KINDS.has(t[0])) return null;
+      const k = t[1] && THREAD_NARROWS[t[1]] === t[0] ? t[1] : t[0];
+      return { key: k, base: t[0], label: k.charAt(0).toUpperCase() + k.slice(1) };
+    } catch (e) { return null; }   // the tables are declared further down the IIFE
+  }
+  const ANS_KIND_ICONS = {
+    person: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+    war: '<path d="M4 4l16 16M20 4L4 20M4 4h4M4 4v4M20 4h-4M20 4v4"/>',
+    event: '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+    text: '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',
+    place: '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+    concept: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+  };
+  function answerKindIcon(kind) {
+    const k = kind.key === "battle" || kind.key === "war" ? "war"
+      : ANS_KIND_ICONS[kind.key] ? kind.key : ANS_KIND_ICONS[kind.base] ? kind.base
+      : /^(building|city|mountain|river|state|empire)$/.test(kind.key) ? "place" : "concept";
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ANS_KIND_ICONS[k] + "</svg>";
+  }
   function buildBack(c) {
     c = cardFillExtra(c);   // the lazy half may have landed after this card was drawn — see cardFillExtra
     // a custom type owns the whole of the back — but keeps the site's own source apparatus below it, since
@@ -48374,7 +48399,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (typed != null) return typed + sourcesHTML(cardSourcesShown(c)) + cardReportHTML(c);
     let html = "";
     if (c.answer) {
-      html += '<div class="answer"><div class="answer-main"><span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
+      /* THE LEDGER (2026-12-14, on request: design 1 of the answer box redesigns, without the deck name or a
+         header over the figures). The right of the box was empty on most cards, so it becomes the number
+         section's own panel behind a hairline, and under the term the card's KIND (read off its tags, see
+         answerKindOf). A card with no number section fills the panel with Kind and Sources instead, so every
+         box has the same shape. A card with a figures grid (map, artwork) keeps the old row: the grid already
+         owns the right, and the date line stays under its term. */
+      const factsHTML = cardFactsHTML(c);
+      const kind = answerKindOf(c), nSrc = cardSourcesShown(c).length;
+      const dated = !!String(c.answerDate || "").trim();
+      const ledger = !factsHTML && (dated || kind || nSrc);
+      html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main"><span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
       /* The flag, where the card has one, sits BESIDE the term inside `.answer-av` — so the wrapper is
          emitted only when there is one, and every card without a flag keeps byte-identical markup. */
       const flagHTML = answerFlagHTML(c);
@@ -48390,7 +48425,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += '<div class="answer-av">' +
         (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>" + cnHTML + flagHTML + "</div>"
                             : '<span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>");
-      html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
+      if (!ledger) html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
+      else {
+        html += "</div>";
+        // the kind under the term — not on a card whose panel already names it (no number section)
+        if (dated && kind) html += '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>";
+      }
       // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
       // the study card's header row now — see critPipsHTML)
       html += "</div>";
@@ -48399,7 +48439,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          what lets them be a GRID: given the whole right-hand side they pair up two to a row, where under
          the date line they were a wrapping strip whose rows broke wherever the widths happened to fall.
          They cannot be inside .answer-av and be on the right of it. */
-      html += cardFactsHTML(c);
+      if (ledger) {
+        html += '<div class="ans-side">' + (dated
+          ? '<div class="av-row">' + dateLineCitedHTML(c) + "</div>"
+          : '<div class="dt">' + (kind ? '<span class="dt-k">Kind</span><span class="dt-v">' + esc(kind.label) + "</span>" : "") +
+            (nSrc ? '<span class="dt-k">Sources</span><span class="dt-v">' + nSrc + " cited</span>" : "") + "</div>") + "</div>";
+      }
+      html += factsHTML;
       html += "</div>";
     }
     /* WHEN this was, among every dated card of its collection (see cardTimelineHTML): directly below the answer box
