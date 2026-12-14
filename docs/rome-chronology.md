@@ -916,7 +916,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Vandal Kingdom: the crossing / first treaty / Carthage taken / second treaty | May 429 CE / 435 CE / 19 October 439 CE / 442 CE | `rm-627` |
 | Genseric: reigned / the eastern armada burned / died | 428 – 477 CE / 468 CE / January 477 CE | `rm-628` |
 | Flavius Aetius: first consulship / patrician / third consulship / killed | 432 CE / 434 CE / 446 CE / 21 September 454 CE | `rm-629` |
-| Attila: joint rule / Gaul / Italy / died | c. 434 – 445 CE / 451 CE / 452 CE / 453 CE | `rm-630` |
+| Attila: born / joint rule / Gaul / Italy / died | by c. 400 CE (a grey beard in 449) / c. 434 – 445 CE / 451 CE / 452 CE / 453 CE | `rm-630` |
 | the Battle of the Catalaunian Plains | 451 CE (no day in any source read; the site disputed) | `rm-631` |
 | the Vandal sack of Rome | 455 CE (fourteen days, Prosper) | `rm-632` |
 | Ricimer: led the army / consul / died | 456 – 472 CE / 459 CE / 18 August 472 CE | `rm-633` |
@@ -1569,7 +1569,7 @@ rm-626: 418; 507; 711
 rm-627: 429; 435; 439; 442
 rm-628: 428; 477; 468
 rm-629: 434; 454
-rm-630: 434; 445; 451; 453
+rm-630: 400; 434; 445; 451; 453
 rm-631: 451
 rm-632: 455
 rm-633: 456; 472

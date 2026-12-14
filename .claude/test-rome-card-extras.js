@@ -506,6 +506,19 @@ const srv = http.createServer((rq, rs) => {
   const fwm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-621's map marks Carthage, Rome, Ravenna, the Lucullanum and Constantinople", ["Carthage", "Rome", "Ravenna", "Lucullanum", "Constantinople"].every((x) => fwm.includes(x)), JSON.stringify(fwm));
 
+  await open("rm-630");
+  const At = await facts();
+  check("rm-630 has Attila's life, the birth first and the death last", At.label === "Attila's life, from the sources" && At.rows.length === 11 && At.rows[0][0] === "By c. 400 CE" && /^Born/.test(At.rows[0][1]) && /^Death/.test(At.rows[10][1]) && At.cellFn >= 11, JSON.stringify(At.rows.map((r) => r[0])));
+  check("rm-630's table links Rugila, the treaty of Margus, Margum and Honoria", ["Rugila=Rugila", "The treaty of Margus=Treaty_of_Margus", "Margus=Margum", "Honoria=Justa_Grata_Honoria"].every((x) => At.cellLinks.includes(x)), JSON.stringify(At.cellLinks));
+  check("rm-630's gold, silver, iron and embassy link nothing", !At.links.concat(At.cellLinks).some((x) => /=(Gold|Silver|Iron|Embassy)$/.test(x)), JSON.stringify(At.links));
+  check("rm-630 quotes Gibbon on his haughty step (Decline and Fall, ch. 34), not Procopius's slip on Aetius", /haughty step/.test(At.quote) && !/death of Aetius/.test(At.quote) && await page.evaluate(() => /Decline and Fall, ch\. 34/.test(document.querySelector("#cpgBack .card-quote").textContent)), At.quote.slice(0, 80));
+  check("rm-630's picture is Than's Feast of Attila, the 960px thumbnail", /\/960px-Than_M/.test(At.img), At.img);
+  check("rm-630's number section gives birth by c. 400, joint rule, Gaul and death, no ages", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Birth\s*by c\. 400 CE/.test(t) && /c\. 434 – 445 CE/.test(t) && /Invaded Gaul\s*451 CE/.test(t) && /Death\s*453 CE/.test(t) && !/406|age/.test(t); }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const atm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-630's map marks Viminacium, Naissus, Aquileia and Constantinople", ["Viminacium", "Naissus", "Aquileia", "Constantinople"].every((x) => atm.includes(x)), JSON.stringify(atm));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
