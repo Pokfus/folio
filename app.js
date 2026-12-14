@@ -27817,17 +27817,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       }
       return doc;
     };
+    /* …AND SIDEWAYS WHERE THE BOX UNDER THE FINGER SCROLLS SIDEWAYS (2026-12-14, on a report that a card's
+       timeline could not be dragged with a finger in stylus mode). The "nothing under a card scrolls
+       sideways" above stopped being true with the timeline rail (`.tl-scroll`), and any other box that
+       says `overflow-x:auto` and is wider than it shows. So the nearest such box is found at the press;
+       when there is one, the gesture's axis waits for the slop and a sideways drag moves that box (and
+       flings it) while a vertical one scrolls the page exactly as before. With no such box nothing changes. */
+    const xScrollerUnder = (e) => {
+      const prev = canvas.style.pointerEvents;
+      canvas.style.pointerEvents = "none";
+      let el = document.elementFromPoint(e.clientX, e.clientY);
+      canvas.style.pointerEvents = prev;
+      while (el && el !== document.body && el !== document.documentElement) {
+        const ox = getComputedStyle(el).overflowX;
+        if ((ox === "auto" || ox === "scroll" || ox === "overlay") && el.scrollWidth > el.clientWidth + 1) return el;
+        el = el.parentElement;
+      }
+      return null;
+    };
     let panEl = null, panLast = 0, panX = 0, panAt = 0, panV = 0, panRAF = 0, passMap = null;
+    let panXEl = null, panAxis = null;   // the sideways box under the finger, and the axis once decided ("x" | "y")
     const panStop = () => { if (panRAF) cancelAnimationFrame(panRAF); panRAF = 0; };
     WB._panStop = () => { panStop(); panEl = null; };   // so a rebuild (the next card) can kill a fling still running
     const panFling = () => {
       panStop();
-      const el = panEl; panEl = null;
+      const sideways = panAxis === "x";
+      const el = sideways ? panXEl : panEl; panEl = null; panXEl = null; panAxis = null;
       if (!el || prefersReducedMotion() || Math.abs(panV) < 0.08) return;   // px/ms — below this it was a hold, not a throw
       let v = Math.max(-6, Math.min(6, panV));   // a wild velocity from one stray sample must not launch the page
       const step = () => {
         v *= 0.94;
-        el.scrollTop -= v * 16;
+        if (sideways) el.scrollLeft -= v * 16; else el.scrollTop -= v * 16;
         if (Math.abs(v) < 0.02) { panRAF = 0; return; }
         panRAF = requestAnimationFrame(step);
       };
@@ -27861,7 +27881,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const dropGesture = () => {
       if (gid !== null) { try { canvas.releasePointerCapture(gid); } catch (x) {} }
       gid = null; gpen = false;
-      panStop(); panEl = null;
+      panStop(); panEl = null; panXEl = null; panAxis = null;
       if (passPad) { passPad.up({ pointerId: passPad._pid }); passPad = null; }
       passCtl = null; passScroll = false; pendTip = null; passMap = null;
       end();   // commits a finger's stroke rather than losing it; a no-op when nothing was drawn
@@ -27928,6 +27948,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // …and a map window turns under it rather than the page scrolling beneath it (see mapUnder)
         passMap = passCtl ? null : mapUnder(e);
         panEl = passMap ? null : scrollerUnder(e);
+        panXEl = passMap ? null : xScrollerUnder(e); panAxis = panXEl ? null : "y";
         panLast = e.clientY; panX = e.clientX; panAt = e.timeStamp || performance.now(); panV = 0;
         try { canvas.setPointerCapture(e.pointerId); } catch (x) {}
         e.preventDefault();                           // no compatibility click — pointerup activates the control itself
@@ -27949,6 +27970,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (passMap) {   // …unless it began on a map window, which turns instead (see mapUnder)
           passMap.pan(e.clientX - panX, e.clientY - panLast);
           panX = e.clientX; panLast = e.clientY;
+          return;
+        }
+        if (!panAxis) {   // a sideways box is under the finger: wait for the slop, then the larger movement decides
+          const tx = e.clientX - sx, ty = e.clientY - sy;
+          if (Math.abs(tx) <= 5 && Math.abs(ty) <= 5) return;
+          panAxis = Math.abs(tx) > Math.abs(ty) ? "x" : "y";
+          panX = e.clientX; panLast = e.clientY; panAt = e.timeStamp || performance.now(); panV = 0;
+          return;
+        }
+        if (panAxis === "x") {
+          const now = e.timeStamp || performance.now(), dx = e.clientX - panX, dt = now - panAt;
+          panXEl.scrollLeft -= dx;
+          if (dt > 0) panV = dx / dt;
+          panX = e.clientX; panAt = now;
           return;
         }
         if (!panEl) return;
@@ -48401,15 +48436,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (c.answer) {
       /* THE LEDGER (2026-12-14, on request: design 1 of the answer box redesigns, without the deck name or a
          header over the figures). The right of the box was empty on most cards, so it becomes the number
-         section's own panel behind a hairline, and under the term the card's KIND (read off its tags, see
-         answerKindOf). A card with no number section fills the panel with Kind and Sources instead, so every
-         box has the same shape. A card with a figures grid (map, artwork) keeps the old row: the grid already
+         section's own panel behind a hairline, and beside the ANSWER label the card's KIND (read off its tags,
+         see answerKindOf). A card with no number section has no panel. A card with a figures grid (map, artwork) keeps the old row: the grid already
          owns the right, and the date line stays under its term. */
       const factsHTML = cardFactsHTML(c);
-      const kind = answerKindOf(c), nSrc = cardSourcesShown(c).length;
+      const kind = answerKindOf(c);
       const dated = !!String(c.answerDate || "").trim();
-      const ledger = !factsHTML && (dated || kind || nSrc);
-      html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main"><span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
+      /* The number section never names the kind or counts the sources (2026-12-14, on request): the panel is
+         the date line's alone, so a card with none has no panel and its term takes the whole box. */
+      const ledger = !factsHTML && dated;
+      /* The kind stands at the top right of the term's half, on the ANSWER label's line (2026-12-14, on
+         request), whether or not the card has a number section. */
+      const kindHTML = !factsHTML && kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
+      const labelHTML = '<span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
+      html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
       /* The flag, where the card has one, sits BESIDE the term inside `.answer-av` — so the wrapper is
          emitted only when there is one, and every card without a flag keeps byte-identical markup. */
       const flagHTML = answerFlagHTML(c);
@@ -48426,11 +48466,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>" + cnHTML + flagHTML + "</div>"
                             : '<span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>");
       if (!ledger) html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
-      else {
-        html += "</div>";
-        // the kind under the term — not on a card whose panel already names it (no number section)
-        if (dated && kind) html += '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>";
-      }
+      else html += "</div>";
       // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
       // the study card's header row now — see critPipsHTML)
       html += "</div>";
@@ -48440,10 +48476,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          the date line they were a wrapping strip whose rows broke wherever the widths happened to fall.
          They cannot be inside .answer-av and be on the right of it. */
       if (ledger) {
-        html += '<div class="ans-side">' + (dated
-          ? '<div class="av-row">' + dateLineCitedHTML(c) + "</div>"
-          : '<div class="dt">' + (kind ? '<span class="dt-k">Kind</span><span class="dt-v">' + esc(kind.label) + "</span>" : "") +
-            (nSrc ? '<span class="dt-k">Sources</span><span class="dt-v">' + nSrc + " cited</span>" : "") + "</div>") + "</div>";
+        html += '<div class="ans-side"><div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";
       }
       html += factsHTML;
       html += "</div>";

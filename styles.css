@@ -1861,7 +1861,12 @@ body.wb-down .study-card .scratch{display:block; height:9em; margin:0 0 20px; bo
 .answer.ans-ledger{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:0; padding:0; align-items:stretch;}
 .ans-ledger .answer-main{padding:15px 20px 16px; gap:6px;}
 .ans-ledger .answer-av{width:100%;}
-.ans-kind{display:flex; align-items:center; gap:7px; margin-top:auto; padding-top:8px; font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);}
+/* the ANSWER label and, at the right, the kind — one line, vertically centred on each other (2026-12-14) */
+.ans-head{display:flex; align-items:center; justify-content:space-between; gap:10px; align-self:stretch; min-width:0;}
+.ans-head .label{flex:0 1 auto; min-width:0;}
+/* a card with no number section has no panel: its term takes the whole box, so the kind reaches the right edge */
+.answer-main:has(> .ans-head){flex:1 1 auto;}
+.ans-kind{display:flex; align-items:center; gap:7px; flex:none; line-height:1.5; font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);}
 .ans-kind svg{width:calc(12px * var(--fs)); height:calc(12px * var(--fs)); flex:none;}
 .ans-side{display:flex; flex-direction:column; justify-content:center; min-width:0; padding:15px 18px 16px;
   border-left:1px solid color-mix(in srgb, var(--indigo) 18%, transparent); background:color-mix(in srgb, var(--card) 45%, transparent); border-radius:0 8px 8px 0;}
