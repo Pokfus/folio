@@ -41,6 +41,8 @@
         last hunts and seating in the number section; a 960px picture.
      rm-478 (Pompeii): six periods of building as a table; colony, earthquake, burial and excavation in the number section; Vesuvius,
         Herculaneum, Nola, Nuceria and Acerrae as red dots; Sulla and the colony linked by hand, Regulus and tastes link nothing.
+     rm-506 (Hadrian's Wall): who built which wall as a table; begun, complete and garrisons left in the number section; Segedunum,
+        Maia, Vercovicium, Vindolanda and Arbeia as red dots along the line; Britain opens Roman Britain, never Great Britain.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -445,6 +447,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const pom = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-478's map marks Pompeii, Vesuvius and Herculaneum", ["Pompeii", "Vesuvius", "Herculaneum"].every((x) => pom.includes(x)), JSON.stringify(pom));
+
+  await open("rm-506");
+  const Hw = await facts();
+  check("rm-506 has who built which wall, Hadrian to Severus", Hw.label === "Who built which wall" && Hw.rows.length === 5 && /^Hadrian/.test(Hw.rows[0][0]) && /Severus/.test(Hw.rows[4][0]) && Hw.cellFn >= 5 && !Hw.rows.some((r) => r.join(" ").includes("<span")), JSON.stringify(Hw.rows.map((r) => r[0])));
+  check("rm-506's Britain opens Roman Britain, never Great Britain; the table links the Antonine Wall and Severus", Hw.links.includes("Britain=Roman_Britain") && !Hw.links.concat(Hw.cellLinks).some((x) => /=Great_Britain$/.test(x)) && ["Antonine Wall=Antonine_Wall", "Septimius Severus=Septimius_Severus"].every((x) => Hw.cellLinks.includes(x)), JSON.stringify(Hw.cellLinks));
+  check("rm-506 keeps Dio on the crossing (Roman History 73.8)", /crossing the wall/.test(Hw.quote), Hw.quote.slice(0, 80));
+  check("rm-506's picture is the 960px thumbnail", /\/960px-/.test(Hw.img), Hw.img);
+  check("rm-506's number section gives begun, complete by and garrisons left, no length", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Begun\s*c\. 122 CE/.test(t) && /138 CE/.test(t) && /407/.test(t) && !/Length/.test(t); }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hwm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-506's map marks Segedunum and Maia at the two ends", ["Segedunum", "Maia"].every((x) => hwm.includes(x)), JSON.stringify(hwm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
