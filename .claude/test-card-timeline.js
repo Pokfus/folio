@@ -52,7 +52,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       const after = (a, b) => !!(a && b) && !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_PRECEDING);   // a comes after b
       const loc = document.querySelector(".card-loc"), kin = document.querySelector(".kin"), lt = document.querySelector(".leadsto");
       return { laid: ol.classList.contains("laid"), items, overlaps, axis: !!ol.querySelector(".tl-axis"), spine: !!ol.querySelector(".tl-spine"),
-        order: { hasLoc: !!loc, prev: (tl.previousElementSibling || {}).className || "", aboveLoc: !loc || after(loc, tl), aboveLeads: !lt || after(lt, tl), aboveKin: !kin || after(kin, tl) },
+        order: { hasLoc: !!loc, prev: (tl.previousElementSibling || {}).className || "", prev2: ((tl.previousElementSibling || {}).previousElementSibling || {}).className || "", aboveLoc: !loc || after(loc, tl), aboveLeads: !lt || after(lt, tl), aboveKin: !kin || after(kin, tl) },
         terms: [...ol.querySelectorAll("[data-tlterm]")].map((b) => b.dataset.tlterm),
         ticks: [...ol.querySelectorAll(".tl-tick-l, .tl-ytick")].map((t) => t.textContent), height: ol.getBoundingClientRect().height,
         wider: ol.scrollWidth <= ol.clientWidth + 1,
@@ -84,7 +84,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...the axis has year ticks across the seven", v.ticks.some((t) => /^\d{4}$/.test(t)), v.ticks.join(", "));
     check("...and nothing runs past the box", v.wider);
     check("...it opens with the card's own name in the middle of the box (2026-12-13)", Math.abs(v.offCentre) <= 2, v.offCentre + " px");
-    check("...the section sits directly below the answer box, above the Atlas box, the causal strip and the Nearby rail", v.order.prev.split(" ")[0] === "answer" && v.order.aboveLoc && v.order.aboveLeads && v.order.aboveKin, JSON.stringify(v.order));
+    check("...the section sits directly below the note, which is directly below the answer box, above the Atlas box, the causal strip and the Nearby rail", v.order.prev.split(" ")[0] === "cardnote" && v.order.prev2.split(" ")[0] === "answer" && v.order.aboveLoc && v.order.aboveLeads && v.order.aboveKin, JSON.stringify(v.order));
     check("...every neighbour's name is its glossary term", v.terms.length === 6 && v.terms.some((k) => /^Paris_Peace_Conference/.test(k)), v.terms.join(" "));
     const gw = await page.evaluate(async () => {
       const b = document.querySelector('.tl [data-tlterm^="Paris_Peace_Conference"]'); if (!b) return null;
