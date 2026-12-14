@@ -519,6 +519,18 @@ const srv = http.createServer((rq, rs) => {
   const atm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-630's map marks Viminacium, Naissus, Aquileia and Constantinople", ["Viminacium", "Naissus", "Aquileia", "Constantinople"].every((x) => atm.includes(x)), JSON.stringify(atm));
 
+  await open("rm-641");
+  const Ra = await facts();
+  check("rm-641 has Tacitus's legions of 23 CE, Italy's fleets to the praetorians", Ra.label === "The legions in 23 CE, by Tacitus" && Ra.rows.length === 10 && Ra.rows[0][0] === "Italy" && /8 legions/.test(Ra.rows[2][1]) && /praetorian/.test(Ra.rows[9][1]) && Ra.cellFn >= 10, JSON.stringify(Ra.rows.map((r) => r[0])));
+  check("rm-641's regions open the Roman provinces, never the modern countries, the Julian family or Wuxing", ["Spain=Hispania", "Africa=Africa_(Roman_province)", "Egypt=Roman_Egypt", "Syria=Roman_Syria", "Juba=Juba_II", "Misenum=Classis_Misenensis", "praetorian=Praetorian_Guard"].every((x) => Ra.cellLinks.includes(x)) && !Ra.links.concat(Ra.cellLinks).some((x) => /=(Julia_\(gens\)|Germany|Spain|Africa|Egypt|Syria|Iberia|Albania|Wuxing_\(Chinese_philosophy\)|Republic)$/.test(x)) && Ra.links.includes("Republic=Roman_Republic"), JSON.stringify(Ra.cellLinks));
+  check("rm-641 quotes Josephus on drill (Jewish War 3.5)", /unbloody battles, and their battles bloody exercises/.test(Ra.quote), Ra.quote.slice(0, 80));
+  check("rm-641's picture is the 960px thumbnail", /\/960px-Legion_in_Marsch/.test(Ra.img), Ra.img);
+  check("rm-641 keeps no dated number section, only the fallback kind and sources", await page.evaluate(() => { const t = (document.querySelector("#cpgBack .dt") || {}).textContent || ""; return !/\b(BCE|CE)\b/.test(t) && /Institution/.test(t); }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const ram = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-641's map marks the fleets at Misenum, Ravenna and Forum Julii", ["Misenum", "Ravenna", "Forum Julii"].every((x) => ram.includes(x)), JSON.stringify(ram));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
