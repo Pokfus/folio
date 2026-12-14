@@ -563,6 +563,18 @@ const srv = http.createServer((rq, rs) => {
   check("rm-720 keeps Livy on Gnaeus Flavius (9.46)", /closets of the pontiffs/.test(Lw.quote), Lw.quote.slice(0, 80));
   check("rm-720's picture is the 960px thumbnail", /\/960px-Florence/.test(Lw.img), Lw.img);
 
+  await open("rm-737");
+  const Cx = await facts();
+  check("rm-737 has crucifixions in the sources, Messana to Constantine", Cx.label === "Crucifixions in the sources" && Cx.rows.length === 9 && Cx.rows[0][1] === "Messana" && /Constantine/.test(Cx.rows[8][0]) && Cx.cellFn >= 10, JSON.stringify(Cx.rows.map((r) => r[1])));
+  check("rm-737's table links Spartacus, Nero and Constantine", ["Spartacus=Spartacus", "Nero=Nero", "Constantine=Constantine_the_Great"].every((x) => Cx.cellLinks.includes(x)), JSON.stringify(Cx.cellLinks));
+  check("rm-737 cites source 7 in its background", await page.evaluate(() => !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="7"]')));
+  check("rm-737 keeps Livy on the Etrurian slaves (33.36)", /Etruria/.test(Cx.quote), Cx.quote.slice(0, 80));
+  check("rm-737's picture is the Alexamenos graffito at 960px", /\/960px-Alexamenos_graffito/.test(Cx.img), Cx.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cxm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-737's map marks Messana, Capua, Puteoli, Jerusalem and Fenstanton", ["Messana", "Capua", "Puteoli", "Jerusalem", "Fenstanton"].every((x) => cxm.includes(x)), JSON.stringify(cxm));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
