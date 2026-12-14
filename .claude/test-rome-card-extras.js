@@ -555,6 +555,14 @@ const srv = http.createServer((rq, rs) => {
   const czm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-716's map marks Formiae, Fundi, Arpinum, Neapolis and Heraclea", ["Formiae", "Fundi", "Arpinum", "Neapolis", "Heraclea"].every((x) => czm.includes(x)), JSON.stringify(czm));
 
+  await open("rm-720");
+  const Lw = await facts();
+  check("rm-720 has Justinian's sources of law, statutes to custom", Lw.label === "Where Roman law came from, by Justinian" && Lw.rows.length === 7 && Lw.rows[0][0] === "Statutes" && Lw.rows[6][0] === "Custom" && Lw.cellFn >= 14, JSON.stringify(Lw.rows.map((r) => r[0])));
+  check("rm-720's table links the tribune, the lex Hortensia, the Roman Senate and the jurists' answers", ["tribune=Tribune_of_the_plebs", "lex Hortensia=Lex_Hortensia", "senate=Roman_Senate", "Answers of the jurists=Ius_respondendi"].every((x) => Lw.cellLinks.includes(x)), JSON.stringify(Lw.cellLinks));
+  check("rm-720's Republic is Rome's; referendum, constitution, the Regia and the generic Senate link nothing", Lw.links.includes("Republic=Roman_Republic") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Republic|Referendum|Senate|Constitution|Regia)$/.test(s.dataset.k))), JSON.stringify(Lw.links));
+  check("rm-720 keeps Livy on Gnaeus Flavius (9.46)", /closets of the pontiffs/.test(Lw.quote), Lw.quote.slice(0, 80));
+  check("rm-720's picture is the 960px thumbnail", /\/960px-Florence/.test(Lw.img), Lw.img);
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
