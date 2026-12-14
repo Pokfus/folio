@@ -575,6 +575,20 @@ const srv = http.createServer((rq, rs) => {
   const cxm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-737's map marks Messana, Capua, Puteoli, Jerusalem and Fenstanton", ["Messana", "Capua", "Puteoli", "Jerusalem", "Fenstanton"].every((x) => cxm.includes(x)), JSON.stringify(cxm));
 
+  await open("rm-763");
+  const Ct = await facts();
+  check("rm-763 has Carthage, Punic and Roman, founded to end", Ct.label === "Carthage, Punic and Roman" && Ct.rows.length === 6 && Ct.rows[0][0] === "Founded" && Ct.rows[5][0] === "End" && /439 CE/.test(Ct.rows[5][2]) && Ct.cellFn >= 12, JSON.stringify(Ct.rows.map((r) => r[0])));
+  check("rm-763's table links the suffetes, the Byrsa, the Tophet, Augustine and Gaiseric", ["suffetes=Suffete", "Byrsa=Byrsa", "Tophet=Tophet", "Augustine=Augustine_of_Hippo", "Gaiseric=Gaiseric"].every((x) => Ct.cellLinks.includes(x)), JSON.stringify(Ct.cellLinks));
+  check("rm-763 links the treaties, Hispania, Roman Africa, the Vandal kingdom and the Carthaginian empire; no Great Britain, no Hamilcar Barca at Himera", ["treaty=Treaties_between_Rome_and_Carthage", "Spain=Hispania", "Roman Africa=Africa_(Roman_province)", "Vandals=Vandal_Kingdom", "empire=Carthaginian_empire"].every((x) => Ct.links.includes(x)) && !Ct.links.some((x) => /=Great_Britain$/.test(x)) && Ct.links.filter((x) => /=Hamilcar_Barca$/.test(x)).length === 1, JSON.stringify(Ct.links));
+  check("rm-763's number section is four dates, founding to the Vandals", await page.evaluate(() => { const k = [...document.querySelectorAll(".dt .dt-k")].map((e) => e.textContent.trim()); return k.join("|") === "Founded|Destroyed|Colony planned|Taken by Vandals"; }));
+  check("rm-763 cites Lendering at most twice", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .sources li, #cpgBack ol li")].filter((li) => /Lendering/.test(li.textContent)).length <= 2));
+  check("rm-763 keeps Augustine's Carthage (Confessions 3.1)", /To Carthage I came/.test(Ct.quote), Ct.quote.slice(0, 60));
+  check("rm-763's picture is the 960px Antonine Baths", /\/960px-Antonine_Baths_at_Carthage/.test(Ct.img), Ct.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const ctm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-763's map marks Tyre, Himera, Syracuse, Trasimene, Cannae and Zama", ["Tyre", "Himera", "Syracuse", "Trasimene", "Cannae", "Zama"].every((x) => ctm.includes(x)), JSON.stringify(ctm));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
