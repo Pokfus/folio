@@ -48401,17 +48401,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (c.answer) {
       /* THE LEDGER (2026-12-14, on request: design 1 of the answer box redesigns, without the deck name or a
          header over the figures). The right of the box was empty on most cards, so it becomes the number
-         section's own panel behind a hairline, and under the term the card's KIND (read off its tags, see
-         answerKindOf). A card with no number section fills the panel with Kind and Sources instead, so every
-         box has the same shape. A card with a figures grid (map, artwork) keeps the old row: the grid already
+         section's own panel behind a hairline, and beside the ANSWER label the card's KIND (read off its tags,
+         see answerKindOf). A card with no number section has no panel. A card with a figures grid (map, artwork) keeps the old row: the grid already
          owns the right, and the date line stays under its term. */
       const factsHTML = cardFactsHTML(c);
-      const kind = answerKindOf(c), nSrc = cardSourcesShown(c).length;
+      const kind = answerKindOf(c);
       const dated = !!String(c.answerDate || "").trim();
-      const ledger = !factsHTML && (dated || kind || nSrc);
+      /* The number section never names the kind or counts the sources (2026-12-14, on request): the panel is
+         the date line's alone, so a card with none has no panel and its term takes the whole box. */
+      const ledger = !factsHTML && dated;
       /* The kind stands at the top right of the term's half, on the ANSWER label's line (2026-12-14, on
-         request) — not on a card whose panel already names it (no number section). */
-      const kindHTML = ledger && dated && kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
+         request), whether or not the card has a number section. */
+      const kindHTML = !factsHTML && kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
       const labelHTML = '<span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
       html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
       /* The flag, where the card has one, sits BESIDE the term inside `.answer-av` — so the wrapper is
@@ -48440,10 +48441,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          the date line they were a wrapping strip whose rows broke wherever the widths happened to fall.
          They cannot be inside .answer-av and be on the right of it. */
       if (ledger) {
-        html += '<div class="ans-side">' + (dated
-          ? '<div class="av-row">' + dateLineCitedHTML(c) + "</div>"
-          : '<div class="dt">' + (kind ? '<span class="dt-k">Kind</span><span class="dt-v">' + esc(kind.label) + "</span>" : "") +
-            (nSrc ? '<span class="dt-k">Sources</span><span class="dt-v">' + nSrc + " cited</span>" : "") + "</div>") + "</div>";
+        html += '<div class="ans-side"><div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";
       }
       html += factsHTML;
       html += "</div>";
