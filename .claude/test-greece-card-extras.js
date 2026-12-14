@@ -6,6 +6,9 @@
      gr-102 (Troy): the nine cities as a table, Troy I–II to Greek and Roman Ilion; Troy VI, VIIa, the Greeks' return and Alexander's
         334 BCE in the number section (the unsourced "Founding c. 3600 BCE" gone); Troy in gold with Sigeion, Tenedos, Alexandria Troas,
         Dardanus and Abydos as red dots; the Greeks open ancient Greece, not today's country, and the cattle and pottery link nothing; each city opens its own entry; a 960px picture.
+     gr-128 (Homer): the Trojan epics in story order as a table, poet by poet; the hymn's blind man of Chios from Thucydides 3.104 as
+        the quotation; Chios a plain red dot with Delos, Troy and the cycle poets' cities; "hymn" opens the Homeric Hymns, "formulae"
+        oral-formulaic composition, the Little Iliad the Epic Cycle; Proclus links nothing; one modern view dates the Iliad's poet (Ford's review of West, now cited); a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -62,6 +65,21 @@ const srv = http.createServer((rq, rs) => {
   check("gr-102's map names Troy, Sigeion, Tenedos, Alexandria Troas, Dardanus and Abydos", ["Troy", "Sigeion", "Tenedos", "Alexandria Troas", "Dardanus", "Abydos"].every((x) => troyMap.includes(x)), JSON.stringify(troyMap));
   const troyLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-102"); return c && c.locator; });
   check("…the neighbours are plain red dots (no role)", troyLoc && troyLoc.also.length === 5 && troyLoc.also.every((a) => !a.role), JSON.stringify(troyLoc && troyLoc.also));
+
+  await open("gr-128");
+  const hom = await facts();
+  check("gr-128 has the Trojan epics in story order, the Kypria first and the Telegony last", hom.label === "The Trojan epics, in story order" && hom.rows.length === 8 && hom.rows[0][0] === "Kypria" && hom.rows[7][0] === "Telegony" && hom.cellFn >= 8, JSON.stringify(hom.rows.map((r) => r[0])));
+  check("…with Homer for the Iliad and the Odyssey, and the Sack of Troy and Returns linked", /^Homer\./.test(hom.rows[1][2]) && /^Homer\./.test(hom.rows[6][2]) && ["Iliupersis", "Nostoi"].every((k) => hom.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(hom.cellLinks));
+  check("gr-128's hymn opens the Homeric Hymns and its formulae oral-formulaic composition; the generic Hymn links nothing", hom.links.includes("hymn=Homeric_Hymns") && hom.links.includes("formulae=Oral-formulaic_composition") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => s.dataset.k === "Hymn")), JSON.stringify(hom.links));
+  check("…and the table's Proclus is not the Neoplatonist, nor its Little Iliad the Iliad", !hom.cellLinks.some((x) => /=Proclus$/.test(x)) && hom.cellLinks.includes("Little Iliad=Epic_Cycle") && await page.evaluate(() => !document.querySelector("#cpgBack .card-example .ttip[data-k=Proclus]")), JSON.stringify(hom.cellLinks));
+  check("gr-128 quotes the hymn's blind man of Chios from Thucydides 3.104", /blind old man of Scio's rocky isle/.test(hom.quote), hom.quote.slice(0, 60));
+  check("gr-128's picture is the 960px thumbnail", /\/960px-At_the_British_Museum_2024_148/.test(hom.img), hom.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const homMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-128's map names Chios, Delos, Troy, Miletus, Mytilene, Troezen and Cyrene", ["Chios", "Delos", "Troy", "Miletus", "Mytilene", "Troezen", "Cyrene"].every((x) => homMap.includes(x)), JSON.stringify(homMap));
+  const homLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-128"); return c && c.locator; });
+  check("…all plain red dots: no subject in gold", homLoc && homLoc.plain === true && homLoc.also.every((a) => !a.role), JSON.stringify(homLoc));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
