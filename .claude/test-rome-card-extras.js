@@ -459,6 +459,9 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const hwm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-506's map marks Segedunum and Maia at the two ends", ["Segedunum", "Maia"].every((x) => hwm.includes(x)), JSON.stringify(hwm));
+  // the forts' red dots are drawn over the wall's gold line, never under it (2026-12-14, on request)
+  const hwRed = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"), cv = m && m.querySelector("canvas"); if (!cv || !m._folioMap) return []; const k = cv.width / cv.getBoundingClientRect().width, cx = cv.getContext("2d"); return m._folioMap.boxes().marks.filter((q) => q.kind === "dot").map((q) => { const x = Math.round((q.box[0] + q.box[2]) / 2 * k), y = Math.round((q.box[1] + q.box[3]) / 2 * k), d = cx.getImageData(x, y, 1, 1).data; return [d[0], d[1], d[2]]; }); });
+  check("rm-506's fort dots are red on top of the wall line", hwRed.length >= 4 && hwRed.every((c) => c[0] > 150 && c[1] < 110 && c[2] < 110), JSON.stringify(hwRed));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
