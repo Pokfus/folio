@@ -113,7 +113,7 @@
   "Q17151": {"name":"Thessaloniki","id":"city:1159150955","P1249":-500,"pleiades":[-750,"491741"]},
   "Q18808": {"name":"Pyongyang","id":"city:1159151303","card":[-1122,"ko-011","Founding",1],"use":"card","from":-1122,"tradition":true},
   "Q18986": {"name":"Pergamon","id":"pl:q18986","pleiades":[-1750,"550812"]},
-  "Q22647": {"name":"Troy","id":"pl:q22647","card":[-3600,"gr-102","Founding"],"pleiades":[-3000,"550595"]},
+  "Q22647": {"name":"Troy","id":"pl:q22647","pleiades":[-3000,"550595"]},
   "Q23482": {"name":"Marseille","id":"city:1159150037","card":[-600,"gr-216","Founding"]},
   "Q24826": {"name":"Liverpool","id":"pl:q24826","P1249":1190},
   "Q26237": {"name":"Hawara","id":"pl:q26237","pleiades":[-330,"736918"],"guard":["eg-196",-1855]},

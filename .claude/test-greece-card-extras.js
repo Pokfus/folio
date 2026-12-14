@@ -1,0 +1,71 @@
+#!/usr/bin/env node
+/* test-greece-card-extras.js — things added from 2026-12-14 while going through the difficulty-1 Ancient Greece (gr-) cards as a
+   first-time reader, as the Rome thread did in test-rome-card-extras.js; this thread's own file, so neither thread's edits conflict.
+   The link checks read only the background and the table ("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip"): the family
+   explorer carries its own links.
+     gr-102 (Troy): the nine cities as a table, Troy I–II to Greek and Roman Ilion; Troy VI, VIIa, the Greeks' return and Alexander's
+        334 BCE in the number section (the unsourced "Founding c. 3600 BCE" gone); Troy in gold with Sigeion, Tenedos, Alexandria Troas,
+        Dardanus and Abydos as red dots; the Greeks open ancient Greece, not today's country, and the cattle and pottery link nothing; each city opens its own entry; a 960px picture.
+   Uses playwright (NODE_PATH, as CI). */
+"use strict";
+const fs = require("fs"), path = require("path"), http = require("http");
+const ROOT = path.join(__dirname, "..");
+let pass = 0, fail = 0;
+const check = (name, ok, info) => { if (ok) { pass++; console.log("  ok    " + name); } else { fail++; console.log("  FAIL  " + name + (info ? "  " + info : "")); } };
+const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".bin": "application/octet-stream" };
+const srv = http.createServer((rq, rs) => {
+  let p = decodeURIComponent(rq.url.split("?")[0]); if (p === "/") p = "/index.html";
+  const f = path.join(ROOT, p);
+  fs.readFile(f, (e, d) => { if (e) { rs.writeHead(404); rs.end(); return; } rs.writeHead(200, { "Content-Type": MIME[path.extname(f)] || "application/octet-stream" }); rs.end(d); });
+});
+(async () => {
+  let chromium;
+  try { chromium = require("playwright").chromium; }
+  catch (e) { console.log("(playwright not on NODE_PATH — skipped)\n0 passed, 0 failed"); process.exit(0); }
+  await new Promise((r) => srv.listen(8826, r));
+  const b = await chromium.launch(process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {});
+  const page = await b.newPage({ viewport: { width: 900, height: 1000 } });
+  const errs = []; page.on("pageerror", (e) => errs.push(e.message));
+  const open = async (id) => {
+    await page.goto("http://127.0.0.1:8826/#card/" + id); await page.reload();
+    await page.waitForFunction(() => document.querySelector("#cpgBack .abstract .ttip"), null, { timeout: 60000 });
+    await page.waitForTimeout(600);
+  };
+  const facts = () => page.evaluate(() => {
+    const ex = document.querySelector("#cpgBack .card-example");
+    const q = document.querySelector("#cpgBack .card-quote");
+    const img = document.querySelector("#cpgBack img");
+    return {
+      label: ex ? (ex.querySelector(".label") || {}).textContent : "",
+      rows: ex ? [...ex.querySelectorAll("tbody tr")].map((r) => [...r.cells].map((td) => td.textContent.trim())) : [],
+      cellFn: ex ? ex.querySelectorAll("td sup.fn").length : 0,
+      cellLinks: ex ? [...ex.querySelectorAll("td .ttip")].map((s) => s.textContent + "=" + s.dataset.k) : [],
+      links: [...document.querySelectorAll("#cpgBack .abstract .ttip")].map((s) => s.textContent + "=" + s.dataset.k),
+      quote: q ? q.querySelector("blockquote").textContent : "",
+      img: img ? img.getAttribute("src") : "",
+    };
+  });
+
+  await open("gr-102");
+  const troy = await facts();
+  check("gr-102 has Troy city by city, Troy I–II first and Greek and Roman Ilion last", troy.label === "Troy, city by city" && troy.rows.length === 8 && troy.rows[0][0] === "Troy I–II" && troy.rows[7][0] === "Greek and Roman Ilion" && troy.cellFn >= 10, JSON.stringify(troy.rows.map((r) => r[0])));
+  check("…with Troy III dated c. 2270 – 2170 BCE and Troy VI c. 1750 – 1300 BCE", troy.rows[1][1] === "c. 2270 – 2170 BCE" && troy.rows[4][1] === "c. 1750 – 1300 BCE", JSON.stringify(troy.rows.map((r) => r[1])));
+  check("…its cities open their own entries, Troy I to Troy IX", ["Troy_I", "Troy_III", "Troy_V", "Troy_VI", "Troy_VIIa", "Troy_IX"].every((k) => troy.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(troy.cellLinks));
+  check("…and glossary links in its cells (Schliemann, the 4.2 ka event, Alexander, Sulla, Caesar)", ["Heinrich_Schliemann", "4.2-kiloyear_event", "Alexander_the_Great", "Lucius_Cornelius_Sulla", "Julius_Caesar"].every((k) => troy.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(troy.cellLinks));
+  check("gr-102's Greeks open ancient Greece; today's Greece, the cattle and the pottery link nothing", troy.links.includes("Greeks=Ancient_Greece") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Greece|Cattle|Pottery)$/.test(s.dataset.k))), JSON.stringify(troy.links));
+  check("gr-102's number section is Troy VI, Troy VIIa, the Greeks' return and the city", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Troy VI begun|Troy VIIa sacked|Greeks return|Made a city"));
+  check("gr-102 keeps Herodotus on Xerxes at the citadel of Priam (7.43)", /citadel of Priam/.test(troy.quote), troy.quote.slice(0, 60));
+  check("gr-102's picture is the 960px thumbnail", /\/960px-Legendary_walls_of_Troy/.test(troy.img), troy.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const troyMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-102's map names Troy, Sigeion, Tenedos, Alexandria Troas, Dardanus and Abydos", ["Troy", "Sigeion", "Tenedos", "Alexandria Troas", "Dardanus", "Abydos"].every((x) => troyMap.includes(x)), JSON.stringify(troyMap));
+  const troyLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-102"); return c && c.locator; });
+  check("…the neighbours are plain red dots (no role)", troyLoc && troyLoc.also.length === 5 && troyLoc.also.every((a) => !a.role), JSON.stringify(troyLoc && troyLoc.also));
+
+  /* NEXT CARD */
+  check("no page errors", errs.length === 0, errs.join(" | "));
+  await b.close(); srv.close();
+  console.log(`\n${pass} passed, ${fail} failed`);
+  process.exit(fail ? 1 : 0);
+})();
