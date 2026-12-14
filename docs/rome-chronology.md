@@ -212,6 +212,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Second Samnite War / the Caudine Forks | 326 – 304 BCE / 321 BCE (conventional) | `rm-153`, `rm-154` |
 | the maniple: in use / Livy's setting | c. 350 – 100 BCE (Taylor, 2020) / 340 BCE (the Latin War) | `rm-155` |
 | the Battle of Sentinum | 295 BCE (conventional) | `rm-157`, `rm-156` |
+| Jupiter's temples: the Capitol dedicated / Stator vowed and built / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
 | the conquest of Etruria: Veii / the Ciminian forest / Volsinii | 396 BCE (tradition) / 310 BCE / 264 BCE | `rm-158` |
 | Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Firmum | 308 BCE (tradition) / 299 BCE (one modern account) / 268 BCE / 264 BCE | `rm-159` |
 | the Senones: Arretium / final defeat / the land shared | 284 BCE / 283 BCE (one recent study) / 232 BCE; Sena Gallica between 290 and 284 BCE in the sources | `rm-160` |
@@ -1729,6 +1730,7 @@ rm-897: 300; 81
 rm-898: 300
 rm-900: 44
 rm-903: 21; 304
+rm-904: 509; 294; 22
 rm-907: 509
 rm-917: 497; 217
 rm-918: 44; 494

@@ -614,6 +614,16 @@ const srv = http.createServer((rq, rs) => {
   const glm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-868's map marks Capua, Pompeii, Paestum and Ephesus", ["Capua", "Pompeii", "Paestum", "Ephesus"].every((x) => glm.includes(x)), JSON.stringify(glm));
 
+  await open("rm-904");
+  const Jp = await facts();
+  check("rm-904 has Jupiter's titles and temples, Optimus Maximus to Tonans", Jp.label === "Jupiter's titles and temples" && Jp.rows.length === 5 && Jp.rows[0][0] === "Optimus Maximus" && Jp.rows[4][0] === "Tonans" && /22 BCE/.test(Jp.rows[4][2]) && Jp.cellFn >= 10, JSON.stringify(Jp.rows.map((r) => r[0])));
+  check("rm-904's table links the four temples and the fetials", ["on the Capitol=Temple_of_Jupiter_Optimus_Maximus", "built=Temple_of_Jupiter_Stator_(3rd_century_BC)", "restored=Temple_of_Jupiter_Feretrius", "fetials=Fetial", "on the Capitol=Temple_of_Jupiter_Tonans"].every((x) => Jp.cellLinks.includes(x)), JSON.stringify(Jp.cellLinks));
+  check("rm-904's senate is Rome's; the First Punic War's Regulus, modern Spain and the generic treaty link nothing", Jp.links.includes("senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Marcus_Atilius_Regulus|Spain|Treaty)$/.test(s.dataset.k))), JSON.stringify(Jp.links));
+  check("rm-904's number section ends with Jupiter Tonans, 22 BCE", await page.evaluate(() => [...document.querySelectorAll(".dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Worship attested|Capitol temple|Jupiter Stator|Jupiter Tonans"));
+  check("rm-904 keeps 15 sources of its own; its family's come after them", require(__dirname + "/card-io.js").loadCards().cards.find((x) => x.id === "rm-904").sources.length === 15);
+  check("rm-904 keeps Livy on the Capitol temple (2.8)", /Capitol had not yet been dedicated/.test(Jp.quote), Jp.quote.slice(0, 60));
+  check("rm-904's picture is the 960px Jupiter of Smyrna", /\/960px-Jupiter_Smyrna/.test(Jp.img), Jp.img);
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
