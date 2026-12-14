@@ -907,7 +907,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Council of Chalcedon: met / the Ephesus synod it undid | 8 October – 1 November 451 CE / 449 CE | `rm-618` |
 | the papacy in late antiquity: the Serdica appeals canon / the rival elections of Damasus and Ursinus / the first surviving decretal (Siricius) / Gelasius's two powers | 343 CE / 366 CE / 385 CE / 494 CE | `rm-619` |
 | Leo I, bishop of Rome: consecrated / died | 29 September 440 CE / 10 November 461 CE | `rm-620` |
-| the fall of the Western Roman Empire (a modern label): the provinces lost / Carthage taken / the usual end | 395 – 476 CE (one recent outline) / 439 CE / 476 CE (a convention) | `rm-621` |
+| the fall of the Western Roman Empire (a modern label): the provinces lost / Rome sacked / Carthage taken / the usual end | 395 – 476 CE (one recent outline) / 410 CE / 439 CE / 476 CE (a convention) | `rm-621` |
 | Stilicho: in power / executed | 395 – 408 CE / 22 August 408 CE | `rm-622` |
 | Alaric I: led the Goths / Pollentia / besieged Rome / died | 395 – 410 CE / 402 CE / 408 – 410 CE / 410 CE | `rm-623` |
 | the Gothic sack of Rome: the Goths entered | 24 August 410 CE (one manuscript of Prosper) | `rm-624` |
@@ -1560,7 +1560,7 @@ rm-617: 311; 313; 314; 411
 rm-618: 451; 449
 rm-619: 343; 366; 385; 494
 rm-620: 440; 461
-rm-621: 395; 476; 439
+rm-621: 395; 476; 410; 439
 rm-622: 395; 408
 rm-623: 395; 410
 rm-624: 410

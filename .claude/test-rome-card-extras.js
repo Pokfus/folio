@@ -492,6 +492,20 @@ const srv = http.createServer((rq, rs) => {
   const cnm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-577's map marks York, Trier, Cibalae, Naissus and Nicomedia", ["York", "Trier", "Cibalae", "Naissus", "Nicomedia"].every((x) => cnm.includes(x)), JSON.stringify(cnm));
 
+  await open("rm-621");
+  const Fw = await facts();
+  check("rm-621 has Rome's falls one by one, Britain to the western empire", Fw.label === "Rome's falls, one by one" && Fw.rows.length === 7 && /Britain/.test(Fw.rows[0][1]) && Fw.rows[3][0] === "23 October 439 CE" && /western empire/.test(Fw.rows[6][1]) && Fw.cellFn >= 9, JSON.stringify(Fw.rows.map((r) => r[1])));
+  check("rm-621 quotes Marcellinus on 454 and 476", /it has not yet been able to rise again/.test(Fw.rows[4][2]) && /perished with this Augustulus/.test(Fw.rows[6][2]));
+  check("rm-621's Britain is Roman Britain and Africa the Roman province, never Great Britain, Spain, the continent, a castle or the myth's Orestes", Fw.links.includes("Britain=Roman_Britain") && Fw.links.includes("Africa=Africa_(Roman_province)") && !Fw.links.concat(Fw.cellLinks).some((x) => /=(Great_Britain|Spain|Africa|Castle|Orestes)$/.test(x)), JSON.stringify(Fw.links));
+  check("rm-621's table links both sacks, Aetius and Augustulus", ["Rome sacked=Sack_of_Rome_(410)", "Rome sacked again=Sack_of_Rome_(455)", "Aetius=Flavius_Aetius", "Augustulus=Romulus_Augustulus"].every((x) => Fw.cellLinks.includes(x)), JSON.stringify(Fw.cellLinks));
+  check("rm-621 cites Gibbon's quotation as Decline and Fall, ch. 38", await page.evaluate(() => /Decline and Fall, ch\. 38/.test(document.querySelector("#cpgBack .card-quote").textContent)));
+  check("rm-621's picture is Cole's Destruction, the 960px thumbnail", /\/960px-Cole_Thomas_The_Course_of_Empire_Destruction/.test(Fw.img), Fw.img);
+  check("rm-621's number section gives the provinces, the sack of 410, Carthage and the usual end", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /395 – 476 CE/.test(t) && /Rome sacked\s*410 CE/.test(t) && /Carthage taken\s*439 CE/.test(t) && /Usual end\s*476 CE/.test(t); }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const fwm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-621's map marks Carthage, Rome, Ravenna, the Lucullanum and Constantinople", ["Carthage", "Rome", "Ravenna", "Lucullanum", "Constantinople"].every((x) => fwm.includes(x)), JSON.stringify(fwm));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
