@@ -45,6 +45,8 @@
         Maia, Vercovicium, Vindolanda and Arbeia as red dots along the line; Britain opens Roman Britain, never Great Britain.
      rm-515 (Marcus Aurelius): a reign of wars and plague as a table (a hand link whose key holds an en dash renders, 2026-12-14);
         Meditations 6.30 as the quotation; Carnuntum, Vindobona, Sirmium, Antioch and Seleucia as red dots on the realm; gold and iron link nothing.
+     rm-577 (Constantine the Great): the road to sole rule as a table; Gibbon on the dream as the quotation; York, Trier, Cibalae,
+        Thessalonica and Constantinople as red dots on the realm; horses link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -476,6 +478,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const mam = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-515's map marks Carnuntum, Antioch and Seleucia", ["Carnuntum", "Antioch", "Seleucia"].every((x) => mam.includes(x)), JSON.stringify(mam));
+
+  await open("rm-577");
+  const Cn = await facts();
+  check("rm-577 has the road to sole rule, York to Constantinople", Cn.label === "The road to sole rule" && Cn.rows.length === 8 && /306/.test(Cn.rows[0][0]) && /330/.test(Cn.rows[7][0]) && Cn.cellFn >= 8 && !Cn.rows.some((r) => r.join(" ").includes("<span")), JSON.stringify(Cn.rows.map((r) => r[0])));
+  check("rm-577's table links the Milvian Bridge, Chrysopolis and Constantinople; horses link nothing", ["Milvian Bridge=Battle_of_the_Milvian_Bridge", "Chrysopolis=Battle_of_Chrysopolis", "Constantinople=Constantinople"].every((x) => Cn.cellLinks.includes(x)) && !Cn.links.some((x) => /=Horse$/.test(x)), JSON.stringify(Cn.cellLinks));
+  check("rm-577 quotes Gibbon on the dream (Decline and Fall, ch. 20)", /celestial sign of God/.test(Cn.quote), Cn.quote.slice(0, 80));
+  check("rm-577's picture is the 960px thumbnail", /\/960px-/.test(Cn.img), Cn.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cnm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-577's map marks York, Trier and Cibalae", ["York", "Trier", "Cibalae"].every((x) => cnm.includes(x)), JSON.stringify(cnm));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
