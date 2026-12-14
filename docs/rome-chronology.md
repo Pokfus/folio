@@ -738,7 +738,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the standing fleets (Starr's frame) | 31 BCE – 324 CE | `rm-655` |
 | the fleet at Misenum: founded (an assumption) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
 | the lorica segmentata: the earliest finds / the Corbridge hoard | 9 CE / c. 122 – 138 CE | `rm-660` |
-| the standards returned by Parthia / the temple of Mars Ultor dedicated | 20 BCE / 2 BCE | `rm-663` |
+| the standards returned by Parthia / the temple of Mars Ultor dedicated | 20 BCE / 2 BCE | `rm-663`, `rm-908` |
 | the aquila: three lost with Varus / the first recovered | 9 CE / 15 CE | `rm-664` |
 | legionary fortresses: Vetera besieged / rebuilt in stone in Britain | 69 CE / 99 – 108 CE | `rm-667` |
 | Roman military engineering: Corbulo's canal | 47 CE | `rm-674` |
@@ -1732,6 +1732,7 @@ rm-900: 44
 rm-903: 21; 304
 rm-904: 509; 294; 22
 rm-907: 509
+rm-908: 2
 rm-917: 497; 217
 rm-918: 44; 494
 rm-921: 291; 292

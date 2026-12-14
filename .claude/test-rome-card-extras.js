@@ -624,6 +624,14 @@ const srv = http.createServer((rq, rs) => {
   check("rm-904 keeps Livy on the Capitol temple (2.8)", /Capitol had not yet been dedicated/.test(Jp.quote), Jp.quote.slice(0, 60));
   check("rm-904's picture is the 960px Jupiter of Smyrna", /\/960px-Jupiter_Smyrna/.test(Jp.img), Jp.img);
 
+  await open("rm-908");
+  const Ms = await facts();
+  check("rm-908 has Mars in the calendar, 27 February to 19 October", Ms.label === "Mars in the calendar" && Ms.rows.length === 7 && Ms.rows[0][0] === "27 February" && Ms.rows[6][0] === "19 October" && Ms.cellFn >= 7, JSON.stringify(Ms.rows.map((r) => r[0])));
+  check("rm-908's table links the Salii, the ancilia and the Campus Martius", ["Salii", "Ancile", "Campus_Martius"].every((k) => Ms.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Ms.cellLinks));
+  check("rm-908's new forum is Augustus's; altar, crops, cattle and hymns link nothing", Ms.links.includes("new forum=Forum_of_Augustus") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Greek_altar|Crop|Cattle|Hymn)$/.test(s.dataset.k))), JSON.stringify(Ms.links));
+  check("rm-908's number section is Mars Ultor, 2 BCE", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Mars Ultor\s*2 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 1; }));
+  check("rm-908 keeps Livy on the twelve Salii (1.20)", /twelve Salii/.test(Ms.quote), Ms.quote.slice(0, 60));
+  check("rm-908's picture is the 960px colossal Mars", /\/960px-Colossal_statue_of_Mars/.test(Ms.img), Ms.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
