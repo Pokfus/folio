@@ -48402,10 +48402,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       html += cardFactsHTML(c);
       html += "</div>";
     }
-    /* WHEN this was, among every dated card of its collection (see cardTimelineHTML): directly below the answer box
+    /* The reader's own note is ALWAYS the first thing under the answer box, on every card (2026-12-14, on request:
+       "make it so the notes section is always right below the answer box"). */
+    html += cardNoteHTML(c);
+    /* WHEN this was, among every dated card of its collection (see cardTimelineHTML): directly below the note
        (2026-12-13, on request: "move it to just below the main answer box"; it sat below the Atlas box before). */
     html += cardTimelineHTML(c);
-    html += cardNoteHTML(c);   // the reader's own line about this card, under the answer it is about
     html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
