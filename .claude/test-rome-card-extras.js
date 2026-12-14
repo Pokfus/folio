@@ -589,6 +589,20 @@ const srv = http.createServer((rq, rs) => {
   const ctm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-763's map marks Tyre, Himera, Syracuse, Trasimene, Cannae and Zama", ["Tyre", "Himera", "Syracuse", "Trasimene", "Cannae", "Zama"].every((x) => ctm.includes(x)), JSON.stringify(ctm));
 
+  await open("rm-766");
+  const Ax = await facts();
+  check("rm-766 has Claudius's answers to Alexandria, honours to the Jews", Ax.label === "Claudius's answers to Alexandria" && Ax.rows.length === 8 && /birthday/.test(Ax.rows[0][0]) && /Jews/.test(Ax.rows[7][0]) && Ax.cellFn >= 16, JSON.stringify(Ax.rows.map((r) => r[0].slice(0, 30))));
+  check("rm-766's table links Pharos, Pelusium, the ephebes and Roman Syria", ["Pharos=Pharos_(island)", "Pelusium=Pelusium", "ephebes=Ephebos", "Syria=Roman_Syria"].every((x) => Ax.cellLinks.includes(x)), JSON.stringify(Ax.cellLinks));
+  check("rm-766 links Roman Egypt, the Indian trade, the letter, Theophilus, the Serapeum and Cyril; no river delta, horse, generic treaty, senate, envoy or citizenship", ["Egypt=Roman_Egypt", "India=Indo-Roman_trade_relations", "letter=Letter_of_Claudius_to_the_Alexandrians", "Theophilus=Theophilus_I_of_Alexandria", "Serapeum=Serapeum_of_Alexandria", "Cyril=Cyril_of_Alexandria"].every((x) => Ax.links.includes(x)) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(River_delta|Horse|Treaty|Senate|Envoy|Citizenship|Ancient_Egypt)$/.test(s.dataset.k))), JSON.stringify(Ax.links));
+  check("rm-766's number section is founding, Roman rule, Claudius's letter and the Arab treaty", await page.evaluate(() => [...document.querySelectorAll(".dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Founded|Roman rule from|Claudius writes|Arab treaty"));
+  check("rm-766 cites sources 6 and 8 in its background", await page.evaluate(() => !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="6"]') && !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="8"]')));
+  check("rm-766 keeps Dio's cross-wall (78.23)", /cross-wall/.test(Ax.quote), Ax.quote.slice(0, 60));
+  check("rm-766's picture is the 960px Kom el-Dikka theatre", /\/960px-Alexandria%2C_Kom_el-Dikka/.test(Ax.img), Ax.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const axm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-766's map marks Rome, Taposiris, Canopus and Pelusium", ["Rome", "Taposiris", "Canopus", "Pelusium"].every((x) => axm.includes(x)), JSON.stringify(axm));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

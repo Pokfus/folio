@@ -778,6 +778,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Africa: given to the senate / enlarged | 27 BCE / 25 BCE | `rm-762` |
 | Leptis Magna made a colony | c. 109 – 110 CE | `rm-764` |
 | Roman Egypt and Roman Alexandria: Roman rule begins | 30 BCE | `rm-765`, `rm-766` |
+| Alexandria: founded / the riots / Claudius's letter to the Alexandrians | 331 BCE (as `gr-801`) / 38 CE / 41 CE | `rm-766` |
 | the cura annonae: taken up / the prefect created | 22 BCE / 8 – 14 CE | `rm-767` |
 | Roman Syria divided | c. 198 CE | `rm-768` |
 | Palmyra: the tax law / sacked | 137 CE / 273 CE | `rm-769` |
@@ -1665,6 +1666,7 @@ rm-761: 197; 27; 19
 rm-762: 146; 27; 25
 rm-763: 814; 146; 44; 439
 rm-765: 30; 641
+rm-766: 331; 30; 41; 641
 rm-767: 57; 22; 8; 14
 rm-768: 64; 198
 rm-770: 63; 6; 44
