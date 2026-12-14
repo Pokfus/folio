@@ -39,6 +39,8 @@
         red dot by Rome; a 960px picture; the Gauls' burning opens the sack of 390 BCE; truth and Gaul link nothing.
      rm-475 (Colosseum): the building's life from start to ruin as a table; Dio's 9,000 animals as the quotation; begun, dedicated,
         last hunts and seating in the number section; a 960px picture.
+     rm-478 (Pompeii): six periods of building as a table; colony, earthquake, burial and excavation in the number section; Vesuvius,
+        Herculaneum, Nola, Nuceria and Acerrae as red dots; Sulla and the colony linked by hand, Regulus and tastes link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -431,6 +433,18 @@ const srv = http.createServer((rq, rs) => {
   check("rm-475 quotes Dio on the opening games (66.25)", /nine thousand/.test(Co.quote), Co.quote.slice(0, 80));
   check("rm-475's picture is the 960px thumbnail", /\/960px-/.test(Co.img), Co.img);
   check("rm-475's number section gives begun, dedicated, last hunts and seating", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Begun\s*c\. 70 CE/.test(t) && /Dedicated\s*80 CE/.test(t) && /Last hunts\s*523 CE/.test(t) && /45,000/.test(t) && !/Height/.test(t); }));
+
+  await open("rm-478");
+  const Pm = await facts();
+  check("rm-478 has six periods of building, the Doric temple to the repairs", Pm.label === "Six periods of building" && Pm.rows.length === 6 && Pm.rows[0][0] === "The first" && Pm.rows[5][0] === "After the earthquake" && Pm.cellFn >= 6, JSON.stringify(Pm.rows.map((r) => r[0])));
+  check("rm-478 links Sulla and the Roman colony by hand; Regulus and tastes link nothing", Pm.links.includes("Sulla=Lucius_Cornelius_Sulla") && Pm.links.includes("colony=Colonia_(Roman)") && !Pm.links.some((x) => /=(Marcus_Atilius_Regulus|Taste|Marius_and_Sulla)$/.test(x)), JSON.stringify(Pm.links));
+  check("rm-478 keeps Dio on the two cities buried (Roman History 66.23)", /Herculaneum and Pompeii/.test(Pm.quote), Pm.quote.slice(0, 80));
+  check("rm-478's picture is the 960px thumbnail", /\/960px-/.test(Pm.img), Pm.img);
+  check("rm-478's number section gives the colony, the earthquake, the burial and the excavation", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Roman colony\s*80 BCE/.test(t) && /62 or 63 CE/.test(t) && /Buried\s*79 CE/.test(t) && /1748/.test(t); }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const pom = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-478's map marks Pompeii, Vesuvius and Herculaneum", ["Pompeii", "Vesuvius", "Herculaneum"].every((x) => pom.includes(x)), JSON.stringify(pom));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
