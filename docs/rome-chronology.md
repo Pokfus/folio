@@ -539,6 +539,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Pompeian styles (Mau): the first / the second begins / the fourth / the scheme published | c. 200 – 90 BCE / c. 80 BCE / c. 50 – 79 CE / 1882 | `rm-977` |
 | the Basilica Aemilia: contracted / rebuilt by Paullus / burned | 179 BCE / 55 – 34 BCE / 14 BCE | `rm-984` |
 | Roman aqueducts: the first at Rome (Aqua Appia) / Agrippa's water board / the last at Rome (Aqua Alexandrina) / cut by the Goths | 312 BCE / 11 BCE / 226 CE / 537 CE | `rm-988` |
+| Rome's 11 aqueducts (the table of `rm-988`): Appia / Old Anio / Marcia / Tepula / Julia / Virgo / Alsietina / Claudia and Anio Novus / Traiana / Alexandrina | 312 BCE / 273 BCE (Bennett's note to Frontinus 1.6) / 144 – 140 BCE / 125 BCE / 33 BCE / 19 BCE / 2 BCE (Deming) / 38 – 52 CE / 109 CE / 226 CE | `rm-988` |
 | the Pons Fabricius: built / the consuls' inscription (read as a restoration or as an approval) | 62 BCE / 21 BCE | `rm-993` |
 
 ## The Principate

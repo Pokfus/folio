@@ -658,6 +658,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const sam = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-912's map marks Thugga, Rome, Carthage and Pompeii", ["Thugga", "Rome", "Carthage", "Pompeii"].every((x) => sam.includes(x)), JSON.stringify(sam));
+
+  await open("rm-988");
+  const Aq = await facts();
+  check("rm-988 has Rome's 11 aqueducts, Appia to Alexandrina", Aq.label === "Rome's 11 aqueducts" && Aq.rows.length === 11 && Aq.rows[0][0] === "Aqua Appia" && Aq.rows[10][0] === "Aqua Alexandrina" && Aq.cellFn >= 11, JSON.stringify(Aq.rows.map((r) => r[0])));
+  check("rm-988's table links Pyrrhus, Caligula, Claudius, Trajan and the mock sea fights", ["Pyrrhus_of_Epirus", "Caligula", "Claudius", "Trajan", "Naumachia"].every((k) => Aq.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Aq.cellLinks));
+  check("rm-988's senate is Rome's; water and the generic republic link nothing", Aq.links.includes("senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Water|Senate|Republic)$/.test(s.dataset.k))), JSON.stringify(Aq.links));
+  check("rm-988 quotes Pliny's praise of the aqueducts (Natural History 36.24)", /more worthy of our admiration throughout the whole universe/.test(Aq.quote), Aq.quote.slice(0, 60));
+  check("rm-988's picture is the 960px Aqua Claudia", /\/960px-Rome_-_Parco_degli_Acquedotti/.test(Aq.img), Aq.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const aqm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-988's map marks the Pont du Gard, Rome, Segovia, Mérida and Ephesus", ["Pont du Gard", "Rome", "Segovia", "Mérida", "Ephesus"].every((x) => aqm.includes(x)), JSON.stringify(aqm));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
