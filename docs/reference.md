@@ -5621,8 +5621,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   `pH scale` to be reachable at all — ask that of any two-letter answer term.
 - **The answer box's ledger** (2026-12-14, on request: design 1 of six mock-ups, "without the deck name and the 'in
   numbers' section header"). `buildBack` gives `.answer` the class `.ans-ledger` — a two-column grid: `.answer-main` (term,
-  flag, Chinese name, then `.ans-kind`, the kind read off the tags by `answerKindOf` with THREAD_KINDS / THREAD_NARROWS'
-  rule and an icon from `answerKindIcon`) and `.ans-side`, the number section's panel behind a hairline. A card with no
+  flag, Chinese name; `.ans-kind`, the kind read off the tags by `answerKindOf` with THREAD_KINDS / THREAD_NARROWS'
+  rule and an icon from `answerKindIcon`, stands at its TOP RIGHT in `.ans-head`, centred on the ANSWER label's line — 2026-12-14, on request) and `.ans-side`, the number section's panel behind a hairline. A card with no
   number section fills the panel with Kind and Sources (and drops `.ans-kind`, which would repeat it). NOT a ledger: a
   card with a figures grid (`cardFactsHTML`, map and artwork cards — the grid already owns the right) and a card with
   no date line, kind or sources (a bare community card). Below 640px the panel stacks under the term. The literal

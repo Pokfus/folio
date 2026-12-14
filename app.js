@@ -48409,7 +48409,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const kind = answerKindOf(c), nSrc = cardSourcesShown(c).length;
       const dated = !!String(c.answerDate || "").trim();
       const ledger = !factsHTML && (dated || kind || nSrc);
-      html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main"><span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
+      /* The kind stands at the top right of the term's half, on the ANSWER label's line (2026-12-14, on
+         request) — not on a card whose panel already names it (no number section). */
+      const kindHTML = ledger && dated && kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
+      const labelHTML = '<span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
+      html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
       /* The flag, where the card has one, sits BESIDE the term inside `.answer-av` — so the wrapper is
          emitted only when there is one, and every card without a flag keeps byte-identical markup. */
       const flagHTML = answerFlagHTML(c);
@@ -48426,11 +48430,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         (flagHTML || cnHTML ? '<div class="av-term' + (cnHTML ? " av-cn" : "") + '"><span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>" + cnHTML + flagHTML + "</div>"
                             : '<span class="val' + noCap + '">' + workAnswerHTML(c) + "</span>");
       if (!ledger) html += '<div class="av-row">' + dateLineCitedHTML(c) + "</div></div>";   // each row cites its source (dateLineCites)
-      else {
-        html += "</div>";
-        // the kind under the term — not on a card whose panel already names it (no number section)
-        if (dated && kind) html += '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>";
-      }
+      else html += "</div>";
       // (how many separate days this card has been recalled on used to close `.answer-main` here; it is in
       // the study card's header row now — see critPipsHTML)
       html += "</div>";
