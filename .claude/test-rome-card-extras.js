@@ -43,6 +43,8 @@
         Herculaneum, Nola, Nuceria and Acerrae as red dots; Sulla and the colony linked by hand, Regulus and tastes link nothing.
      rm-506 (Hadrian's Wall): who built which wall as a table; begun, complete and garrisons left in the number section; Segedunum,
         Maia, Vercovicium, Vindolanda and Arbeia as red dots along the line; Britain opens Roman Britain, never Great Britain.
+     rm-515 (Marcus Aurelius): a reign of wars and plague as a table (a hand link whose key holds an en dash renders, 2026-12-14);
+        Meditations 6.30 as the quotation; Carnuntum, Vindobona, Sirmium, Antioch and Seleucia as red dots on the realm; gold and iron link nothing.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -462,6 +464,18 @@ const srv = http.createServer((rq, rs) => {
   // the forts' red dots are drawn over the wall's gold line, never under it (2026-12-14, on request)
   const hwRed = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"), cv = m && m.querySelector("canvas"); if (!cv || !m._folioMap) return []; const k = cv.width / cv.getBoundingClientRect().width, cx = cv.getContext("2d"); return m._folioMap.boxes().marks.filter((q) => q.kind === "dot").map((q) => { const x = Math.round((q.box[0] + q.box[2]) / 2 * k), y = Math.round((q.box[1] + q.box[3]) / 2 * k), d = cx.getImageData(x, y, 1, 1).data; return [d[0], d[1], d[2]]; }); });
   check("rm-506's fort dots are red on top of the wall line", hwRed.length >= 4 && hwRed.every((c) => c[0] > 150 && c[1] < 110 && c[2] < 110), JSON.stringify(hwRed));
+
+  await open("rm-515");
+  const Ma = await facts();
+  check("rm-515 has a reign of wars and plague, the Parthian War to his death", Ma.label === "A reign of wars and plague" && Ma.rows.length === 7 && /Parthian War/.test(Ma.rows[0][0]) && /Death/.test(Ma.rows[6][0]) && Ma.cellFn >= 7 && !Ma.rows.some((r) => r.join(" ").includes("<span")), JSON.stringify(Ma.rows.map((r) => r[0])));
+  check("rm-515's table links the Parthian War (an en dash in its key), the plague and the Marcomannic Wars", ["The Parthian War=Roman–Parthian_War_of_161–166", "The plague=Antonine_Plague", "The Marcomannic War=Marcomannic_Wars"].every((x) => Ma.cellLinks.includes(x)), JSON.stringify(Ma.cellLinks));
+  check("rm-515's gold and iron link nothing", !Ma.links.concat(Ma.cellLinks).some((x) => /=(Gold|Iron)$/.test(x)), JSON.stringify(Ma.links));
+  check("rm-515 quotes the Meditations (6.30)", /Caesarified/.test(Ma.quote), Ma.quote.slice(0, 80));
+  check("rm-515's picture is the 960px thumbnail", /\/960px-/.test(Ma.img), Ma.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const mam = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-515's map marks Carnuntum, Antioch and Seleucia", ["Carnuntum", "Antioch", "Seleucia"].every((x) => mam.includes(x)), JSON.stringify(mam));
 
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
