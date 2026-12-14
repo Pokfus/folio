@@ -27817,17 +27817,37 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       }
       return doc;
     };
+    /* …AND SIDEWAYS WHERE THE BOX UNDER THE FINGER SCROLLS SIDEWAYS (2026-12-14, on a report that a card's
+       timeline could not be dragged with a finger in stylus mode). The "nothing under a card scrolls
+       sideways" above stopped being true with the timeline rail (`.tl-scroll`), and any other box that
+       says `overflow-x:auto` and is wider than it shows. So the nearest such box is found at the press;
+       when there is one, the gesture's axis waits for the slop and a sideways drag moves that box (and
+       flings it) while a vertical one scrolls the page exactly as before. With no such box nothing changes. */
+    const xScrollerUnder = (e) => {
+      const prev = canvas.style.pointerEvents;
+      canvas.style.pointerEvents = "none";
+      let el = document.elementFromPoint(e.clientX, e.clientY);
+      canvas.style.pointerEvents = prev;
+      while (el && el !== document.body && el !== document.documentElement) {
+        const ox = getComputedStyle(el).overflowX;
+        if ((ox === "auto" || ox === "scroll" || ox === "overlay") && el.scrollWidth > el.clientWidth + 1) return el;
+        el = el.parentElement;
+      }
+      return null;
+    };
     let panEl = null, panLast = 0, panX = 0, panAt = 0, panV = 0, panRAF = 0, passMap = null;
+    let panXEl = null, panAxis = null;   // the sideways box under the finger, and the axis once decided ("x" | "y")
     const panStop = () => { if (panRAF) cancelAnimationFrame(panRAF); panRAF = 0; };
     WB._panStop = () => { panStop(); panEl = null; };   // so a rebuild (the next card) can kill a fling still running
     const panFling = () => {
       panStop();
-      const el = panEl; panEl = null;
+      const sideways = panAxis === "x";
+      const el = sideways ? panXEl : panEl; panEl = null; panXEl = null; panAxis = null;
       if (!el || prefersReducedMotion() || Math.abs(panV) < 0.08) return;   // px/ms — below this it was a hold, not a throw
       let v = Math.max(-6, Math.min(6, panV));   // a wild velocity from one stray sample must not launch the page
       const step = () => {
         v *= 0.94;
-        el.scrollTop -= v * 16;
+        if (sideways) el.scrollLeft -= v * 16; else el.scrollTop -= v * 16;
         if (Math.abs(v) < 0.02) { panRAF = 0; return; }
         panRAF = requestAnimationFrame(step);
       };
@@ -27861,7 +27881,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const dropGesture = () => {
       if (gid !== null) { try { canvas.releasePointerCapture(gid); } catch (x) {} }
       gid = null; gpen = false;
-      panStop(); panEl = null;
+      panStop(); panEl = null; panXEl = null; panAxis = null;
       if (passPad) { passPad.up({ pointerId: passPad._pid }); passPad = null; }
       passCtl = null; passScroll = false; pendTip = null; passMap = null;
       end();   // commits a finger's stroke rather than losing it; a no-op when nothing was drawn
@@ -27928,6 +27948,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // …and a map window turns under it rather than the page scrolling beneath it (see mapUnder)
         passMap = passCtl ? null : mapUnder(e);
         panEl = passMap ? null : scrollerUnder(e);
+        panXEl = passMap ? null : xScrollerUnder(e); panAxis = panXEl ? null : "y";
         panLast = e.clientY; panX = e.clientX; panAt = e.timeStamp || performance.now(); panV = 0;
         try { canvas.setPointerCapture(e.pointerId); } catch (x) {}
         e.preventDefault();                           // no compatibility click — pointerup activates the control itself
@@ -27949,6 +27970,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (passMap) {   // …unless it began on a map window, which turns instead (see mapUnder)
           passMap.pan(e.clientX - panX, e.clientY - panLast);
           panX = e.clientX; panLast = e.clientY;
+          return;
+        }
+        if (!panAxis) {   // a sideways box is under the finger: wait for the slop, then the larger movement decides
+          const tx = e.clientX - sx, ty = e.clientY - sy;
+          if (Math.abs(tx) <= 5 && Math.abs(ty) <= 5) return;
+          panAxis = Math.abs(tx) > Math.abs(ty) ? "x" : "y";
+          panX = e.clientX; panLast = e.clientY; panAt = e.timeStamp || performance.now(); panV = 0;
+          return;
+        }
+        if (panAxis === "x") {
+          const now = e.timeStamp || performance.now(), dx = e.clientX - panX, dt = now - panAt;
+          panXEl.scrollLeft -= dx;
+          if (dt > 0) panV = dx / dt;
+          panX = e.clientX; panAt = now;
           return;
         }
         if (!panEl) return;
