@@ -1854,6 +1854,20 @@ body.wb-down .study-card .scratch{display:block; height:9em; margin:0 0 20px; bo
 .answer-main{display:flex; flex-direction:column; align-items:flex-start; gap:4px; flex:0 1 auto; min-width:0;}
 .answer-main .label{margin:0; line-height:1.5; padding-top:0;}
 .answer-av{min-width:0;}
+/* THE LEDGER (2026-12-14, on request — design 1 of the answer box redesigns): the term on the left, the number
+   section in its own panel on the right behind a hairline, the card's kind under the term. `buildBack` adds
+   `.ans-ledger` to every answer box but one carrying a figures grid (`.card-facts` keeps the old row). The box
+   loses its padding to its two halves so the panel's tint and hairline run edge to edge. */
+.answer.ans-ledger{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:0; padding:0; align-items:stretch;}
+.ans-ledger .answer-main{padding:15px 20px 16px; gap:6px;}
+.ans-ledger .answer-av{width:100%;}
+.ans-kind{display:flex; align-items:center; gap:7px; margin-top:auto; padding-top:8px; font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);}
+.ans-kind svg{width:calc(12px * var(--fs)); height:calc(12px * var(--fs)); flex:none;}
+.ans-side{display:flex; flex-direction:column; justify-content:center; min-width:0; padding:15px 18px 16px;
+  border-left:1px solid color-mix(in srgb, var(--indigo) 18%, transparent); background:color-mix(in srgb, var(--card) 45%, transparent); border-radius:0 8px 8px 0;}
+.ans-side .av-row{margin-top:0;}
+.ans-side .dt{row-gap:4px;}
+.ans-side .dt-v{color:var(--ink-soft);}
 /* The answer term and, where the card has one, its flag — a row so the flag is centred on the term rather
    than on the block below it. Only emitted on a card that carries a flag (see cardFlagHTML), so nothing
    else in the answer box changes shape. `min-width:0` on the term is what lets a long name ellipsise
@@ -6421,6 +6435,9 @@ button.game-tile .gt-glyph{opacity:.14;}
   /* .answer stacks here, so "on the right" has nowhere to be — the figures go back under the answer and
      take the full width. Two columns still, which at 390px is what the tiles were sized for anyway. */
   .card-facts{max-width:none; width:100%; margin-top:12px;}
+  /* the ledger stacks: the panel under the term, its hairline turned horizontal */
+  .answer.ans-ledger{grid-template-columns:1fr;}
+  .ans-side{border-left:0; border-top:1px solid color-mix(in srgb, var(--indigo) 18%, transparent); border-radius:0 0 8px 8px;}
   .grades{grid-template-columns:repeat(2,1fr);}
   /* Two equal columns: the ? is as wide as the grades above it on the left, Suspend as wide as the ones on the
      right. When there is something to undo, Undo sits between them and the three share the row in equal thirds. */

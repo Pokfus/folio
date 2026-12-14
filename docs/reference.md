@@ -5619,6 +5619,14 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   and needs nothing written down per card. Note also that `buildGlossIndex` **skips any surface under three
   characters**, so the paired glossary term `pH` can never auto-link on its bare name and carries the alias
   `pH scale` to be reachable at all — ask that of any two-letter answer term.
+- **The answer box's ledger** (2026-12-14, on request: design 1 of six mock-ups, "without the deck name and the 'in
+  numbers' section header"). `buildBack` gives `.answer` the class `.ans-ledger` — a two-column grid: `.answer-main` (term,
+  flag, Chinese name, then `.ans-kind`, the kind read off the tags by `answerKindOf` with THREAD_KINDS / THREAD_NARROWS'
+  rule and an icon from `answerKindIcon`) and `.ans-side`, the number section's panel behind a hairline. A card with no
+  number section fills the panel with Kind and Sources (and drops `.ans-kind`, which would repeat it). NOT a ledger: a
+  card with a figures grid (`cardFactsHTML`, map and artwork cards — the grid already owns the right) and a card with
+  no date line, kind or sources (a bare community card). Below 640px the panel stacks under the term. The literal
+  `'<div class="av-row">' + dateLineCitedHTML(c)` must stay in `buildBack` (`test-date-cites.js` greps it).
 - **Source footnotes** — the `SOURCE FOOTNOTES` block in app.js, just above `buildBack`. Four surfaces say
   things about the past — a card's background, a glossary description, an artefact's plate and an Atlas place
   panel — and each names the scholarship behind them: a **`sources` list of Chicago note-form citations**
