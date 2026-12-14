@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"1c88d2519cd64bba","counts":{"terms":1775,"points":1539,"countries":236,"windows":2684,"faces":457,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ee022575434bcd59","counts":{"terms":1775,"points":1539,"countries":236,"windows":2685,"faces":457,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2437,6 +2437,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"1c88d2519cd64bba","counts":
 "Erechtheion":[23.731,37.985,"coord",0,0,0],
 "Eretria":[23.802,38.401,"town",0,0,0],
 "Erhai_Lake":[100.188,25.763,"lake",0,0,0],
+"Erice":[12.586,38.037,"coord",0,0,0],
 "Eridu":[45.996,30.816,"coord",0,0,0],
 "Eritrea":[38.29,15.79,"country","adm0:eri",0,10.61,36.43,12.36,43.12,18],
 "Erlitou_site":[112.69,34.693,"coord",0,0,0],

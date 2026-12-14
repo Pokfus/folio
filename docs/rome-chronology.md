@@ -213,6 +213,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the maniple: in use / Livy's setting | c. 350 – 100 BCE (Taylor, 2020) / 340 BCE (the Latin War) | `rm-155` |
 | the Battle of Sentinum | 295 BCE (conventional) | `rm-157`, `rm-156` |
 | Jupiter's temples: the Capitol dedicated / Stator vowed and built / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
+| Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | c. 500 BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
+| Venus's temples: Erycina vowed / dedicated; the Colline Erycina vowed / dedicated; Verticordia; Victrix with Pompey's theatre; Genetrix dedicated at Caesar's triumph | 217 / 215 BCE; 184 / 181 BCE; 114 BCE; 55 BCE; 46 BCE (Obsequens: Livy's page prints no year, so none is given) | `rm-909` |
 | the conquest of Etruria: Veii / the Ciminian forest / Volsinii | 396 BCE (tradition) / 310 BCE / 264 BCE | `rm-158` |
 | Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Firmum | 308 BCE (tradition) / 299 BCE (one modern account) / 268 BCE / 264 BCE | `rm-159` |
 | the Senones: Arretium / final defeat / the land shared | 284 BCE / 283 BCE (one recent study) / 232 BCE; Sena Gallica between 290 and 284 BCE in the sources | `rm-160` |
@@ -738,7 +740,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the standing fleets (Starr's frame) | 31 BCE – 324 CE | `rm-655` |
 | the fleet at Misenum: founded (an assumption) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
 | the lorica segmentata: the earliest finds / the Corbridge hoard | 9 CE / c. 122 – 138 CE | `rm-660` |
-| the standards returned by Parthia / the temple of Mars Ultor dedicated | 20 BCE / 2 BCE | `rm-663`, `rm-908` |
+| the standards returned by Parthia / the temple of Mars Ultor dedicated | 20 BCE / 2 BCE | `rm-663` |
 | the aquila: three lost with Varus / the first recovered | 9 CE / 15 CE | `rm-664` |
 | legionary fortresses: Vetera besieged / rebuilt in stone in Britain | 69 CE / 99 – 108 CE | `rm-667` |
 | Roman military engineering: Corbulo's canal | 47 CE | `rm-674` |
@@ -1732,7 +1734,8 @@ rm-900: 44
 rm-903: 21; 304
 rm-904: 509; 294; 22
 rm-907: 509
-rm-908: 2
+rm-908: 500
+rm-909: 217; 114; 80; 46
 rm-917: 497; 217
 rm-918: 44; 494
 rm-921: 291; 292

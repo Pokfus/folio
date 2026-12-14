@@ -629,9 +629,22 @@ const srv = http.createServer((rq, rs) => {
   check("rm-908 has Mars in the calendar, 27 February to 19 October", Ms.label === "Mars in the calendar" && Ms.rows.length === 7 && Ms.rows[0][0] === "27 February" && Ms.rows[6][0] === "19 October" && Ms.cellFn >= 7, JSON.stringify(Ms.rows.map((r) => r[0])));
   check("rm-908's table links the Salii, the ancilia and the Campus Martius", ["Salii", "Ancile", "Campus_Martius"].every((k) => Ms.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Ms.cellLinks));
   check("rm-908's new forum is Augustus's; altar, crops, cattle and hymns link nothing", Ms.links.includes("new forum=Forum_of_Augustus") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Greek_altar|Crop|Cattle|Hymn)$/.test(s.dataset.k))), JSON.stringify(Ms.links));
-  check("rm-908's number section is Mars Ultor, 2 BCE", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Mars Ultor\s*2 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 1; }));
+  check("rm-908's number section is his earliest attested worship, c. 500 BCE", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Worship attested\s*c\. 500 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 1; }));
   check("rm-908 keeps Livy on the twelve Salii (1.20)", /twelve Salii/.test(Ms.quote), Ms.quote.slice(0, 60));
-  check("rm-908's picture is the 960px colossal Mars", /\/960px-Colossal_statue_of_Mars/.test(Ms.img), Ms.img);
+  check("rm-908's picture is Carole Raddato's 960px colossal Mars", /\/960px-Colossal_statue_of_Mars%2C_end_of_1st_century/.test(Ms.img), Ms.img);
+
+  await open("rm-909");
+  const Vn = await facts();
+  check("rm-909 has Venus's temples at Rome, Obsequens to Venus and Roma", Vn.label === "Venus's temples at Rome" && Vn.rows.length === 7 && /^Venus Obsequens/.test(Vn.rows[0][0]) && /^Venus and Roma/.test(Vn.rows[6][0]) && Vn.cellFn >= 9, JSON.stringify(Vn.rows.map((r) => r[0])));
+  check("rm-909's table links the Capitol, the Ligurians, Pompey's theatre and Hadrian", ["Capitoline_Hill", "Ligurians", "Theatre_of_Pompey", "Hadrian"].every((k) => Vn.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Vn.cellLinks));
+  check("rm-909's Greek is ancient Greece and Mars Ultor the temple; the battle of the Colline Gate, the Romani and Venus herself link nothing", Vn.links.includes("Greek=Ancient_Greece") && Vn.links.includes("Mars Ultor=Temple_of_Mars_Ultor") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Greece|Battle_of_the_Colline_Gate|Romani_people|Venus_\(mythology\))$/.test(s.dataset.k))), JSON.stringify(Vn.links));
+  check("rm-909's number section is Erycina, Verticordia, Pompeii and Genetrix", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Erycina vowed|Verticordia|Pompeii colony|Genetrix"));
+  check("rm-909 keeps Livy on the matrons' fines (10.31)", /fines which they were condemned to pay/.test(Vn.quote), Vn.quote.slice(0, 60));
+  check("rm-909's picture is the 960px Capitoline Venus", /\/960px-Capitoline_Venus/.test(Vn.img), Vn.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const vnm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-909's map marks Mount Eryx, Rome, Pompeii, Lake Trasimene and Pharsalus", ["Mount Eryx", "Rome", "Pompeii", "Lake Trasimene", "Pharsalus"].every((x) => vnm.includes(x)), JSON.stringify(vnm));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
