@@ -24,6 +24,9 @@
      gr-229 (Olympic Games): Pausanias's events by festival as a table, the years counted from 776 BCE; the Persian on the olive crown
         (Herodotus 8.26) as the quotation; Olympia in gold with Elis, Sparta and the circuit's Delphi, Isthmia and Nemea; Hippias of Elis is
         never the Athenian tyrant, and the bronze plaque links nothing; a 960px picture.
+     gr-231 (Sparta): its rise and fall as a table, c. 500 BCE to 396 CE, Thebes the Greek city; a number section of four dates (no founding or
+        population); Lycurgus's institutions (Herodotus 1.65) as the quotation; the territory window names Argos, Tegea, Messene, Athens, Thebes,
+        Leuctra and Thermopylae; the generic peninsula links nothing; Taygetus from the Menelaion as a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -165,6 +168,20 @@ const srv = http.createServer((rq, rs) => {
   check("gr-229's map names Olympia, Elis, Sparta, Delphi, Isthmia and Nemea", ["Olympia", "Elis", "Sparta", "Delphi", "Isthmia", "Nemea"].every((x) => olyMap.includes(x)), JSON.stringify(olyMap));
   const olyLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-229"); return c && c.locator; });
   check("…Olympia the subject in gold, the city of Elis (not the region's centre) a red dot", olyLoc && !olyLoc.plain && olyLoc.name === "Olympia" && olyLoc.also.some((a) => a.name === "Elis" && a.at[1] > 37.85), JSON.stringify(olyLoc));
+
+  await open("gr-231");
+  const sp = await facts();
+  check("gr-231 has Sparta's rise and fall, the League first and Alaric last", sp.label === "Sparta's rise and fall" && sp.rows.length === 7 && sp.rows[0][0] === "c. 500 BCE" && sp.rows[6][0] === "396 CE" && sp.cellFn >= 7, JSON.stringify(sp.rows.map((r) => r[0])));
+  check("…Thebes in the table is the Greek city", sp.cellLinks.some((x) => /=Thebes,_Greece$/.test(x)), JSON.stringify(sp.cellLinks));
+  const spDt = await page.evaluate(() => [...document.querySelectorAll(".dt .dt-k")].map((e) => e.textContent.trim()));
+  check("gr-231's number section is four dates, no founding or population", JSON.stringify(spDt) === JSON.stringify(["State formed", "Empire", "Joins Achaeans", "Taken by Alaric"]), JSON.stringify(spDt));
+  check("gr-231's peninsula links nothing", !sp.links.some((x) => /=Peninsula$/.test(x)), JSON.stringify(sp.links));
+  check("gr-231 quotes Lycurgus's institutions (Herodotus 1.65)", /the ephors and the council of elders/.test(sp.quote), sp.quote.slice(0, 60));
+  check("gr-231's picture is Taygetus from the Menelaion, the 960px thumbnail", /\/960px-View_of_Mount_Taygetus_from_the_Menelaion/.test(sp.img), sp.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const spMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-231's territory window names Sparta and its neighbours to Thermopylae", ["Sparta", "Argos", "Tegea", "Messene", "Athens", "Thebes", "Leuctra", "Thermopylae"].every((x) => spMap.includes(x)), JSON.stringify(spMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

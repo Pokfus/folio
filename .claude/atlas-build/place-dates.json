@@ -77,7 +77,7 @@
   "Q3766": {"name":"Damascus","id":"city:1159151269","card":[-3000,"wh-466","Founding"],"P1249":-1600,"pleiades":[-1344,"678106"],"use":"card","from":-3000},
   "Q3859": {"name":"Kigali","id":"city:1159149385","P1249":1301},
   "Q5684": {"name":"Babylon","id":"pl:q5684","pleiades":[-2000,"893951"]},
-  "Q5690": {"name":"Sparta","id":"pl:q5690","card":[-900,"gr-231","Founding"],"pleiades":[-850,"570685"]},
+  "Q5690": {"name":"Sparta","id":"pl:q5690","card":[-900,"wh-316","Founding"],"pleiades":[-850,"570685"]},
   "Q5699": {"name":"Ur","id":"pl:q5699","pleiades":[-6200,"912985"]},
   "Q5715": {"name":"Memphis, Egypt","id":"pl:q5715","card":[-3100,"gr-719","Founding",1],"pleiades":[-2950,"736963"],"use":"card","from":-3100,"tradition":true},
   "Q5724": {"name":"Anuradhapura","id":"city:1159148171","card":[-800,"wh-562","Founding"],"pleiades":[-30,"49863"],"use":"card","from":-800},
