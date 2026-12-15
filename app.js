@@ -48484,6 +48484,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* The reader's own note is ALWAYS the first thing under the answer box, on every card (2026-12-14, on request:
        "make it so the notes section is always right below the answer box"). */
     html += cardNoteHTML(c);
+    /* a god's, a hero's or a ruler's family: the explorer over the family's shared graph (families.js) — directly below the note
+       (2026-12-15, on request: "move the family tree section back to near the top, to just below the notes section"; from
+       2026-12-13 it sat just above the Sources, and before that between the Overview and the Background) */
+    html += cardFamilyHTML(c);
     html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
@@ -48554,9 +48558,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // they can be checked without re-opening prose the reader has already read
     // the country's graphs, right above the Sources (2026-12-10, on request; see cardGraphsHTML)
     html += cardGraphsHTML(c);
-    /* a god's, a hero's or a ruler's family: the explorer over the family's shared graph (families.js) — directly above the Sources
-       (2026-12-13, on request: "for cards that have a Family section, move it to just above the Sources section"; it sat above the Background) */
-    html += cardFamilyHTML(c);
     html += sourcesHTML(cardSourcesShown(c));
     // …and, last of all, the way on: the answer's own Wikipedia article (see learnMoreHTML)
     html += learnMoreHTML(c);
