@@ -27,6 +27,8 @@
      gr-231 (Sparta): its rise and fall as a table, c. 500 BCE to 396 CE, Thebes the Greek city; a number section of four dates (no founding or
         population); Lycurgus's institutions (Herodotus 1.65) as the quotation; the territory window names Argos, Tegea, Messene, Athens, Thebes,
         Leuctra and Thermopylae; the generic peninsula links nothing; Taygetus from the Menelaion as a 960px picture.
+     gr-365 (Aesop): the ancient writers on him as a table; a number section of the ancient prime and death (Konstantakos's testimonies) and
+        the Life of Aesop, no unsourced birth; the whole Hare and the Tortoise; Delphi with Samos, Athens and Sardis; Phrygian and Ethiopian unlinked.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -182,6 +184,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const spMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-231's territory window names Sparta and its neighbours to Thermopylae", ["Sparta", "Argos", "Tegea", "Messene", "Athens", "Thebes", "Leuctra", "Thermopylae"].every((x) => spMap.includes(x)), JSON.stringify(spMap));
+
+  await open("gr-365");
+  const ae = await facts();
+  check("gr-365 has Aesop in the ancient writers, Herodotus first and the Life of Aesop last", ae.label === "Aesop in the ancient writers" && ae.rows.length === 7 && /^Herodotus/.test(ae.rows[0][0]) && /^Anonymous/.test(ae.rows[6][0]) && ae.cellFn >= 7, JSON.stringify(ae.rows.map((r) => r[0])));
+  const aeDt = await page.evaluate(() => [...document.querySelectorAll(".dt .dt-k")].map((e) => e.textContent.trim()));
+  check("gr-365's number section is the ancient prime and death and the Life, no birth", JSON.stringify(aeDt) === JSON.stringify(["Prime (ancient)", "Death (ancient)", "Life of Aesop"]), JSON.stringify(aeDt));
+  check("gr-365's Phrygian is not the language and Ethiopian not the modern country", !ae.links.some((x) => /=(Phrygian_language|Ethiopia)$/.test(x)), JSON.stringify(ae.links));
+  check("gr-365 quotes the whole Hare and the Tortoise, no cut", /comfortably dozing after her fatigue/.test(ae.quote) && !/…/.test(ae.quote), ae.quote.slice(0, 60));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const aeMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-365's map names Delphi, Samos, Athens and Sardis", ["Delphi", "Samos", "Athens", "Sardis"].every((x) => aeMap.includes(x)), JSON.stringify(aeMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

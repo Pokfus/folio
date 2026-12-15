@@ -396,7 +396,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Simonides | the Suda's birth 556 – 553 BCE (or 532 – 529 BCE) and death 468 – 465 BCE; an elegy papyrus published 1992 CE | Suda; Nobili 2011 (`gr-362`) |
 | Symposium | no year: reclining at a feast known to Alcman in the 7th century BCE; the line is empty | Hamilton's review of Murray (`gr-363`) |
 | Skolion | the Harmodius song c. 500 BCE; the Attic collection shortly before 450 BCE | Smyth 1900 (`gr-364`) |
-| Aesop | no year: a semi-legendary figure; the *Life of Aesop* written between the 1st century BCE and the 2nd century CE. Konstantakos cites ancient dates (a prime of 572 – 569 BCE, death 564 BCE) that the card leaves out | Herodotus 2.134; Konstantakos 2013 (`gr-365`) |
+| Aesop | no year: a semi-legendary figure; the *Life of Aesop* written between the 1st century BCE and the 2nd century CE. Konstantakos cites ancient dates — a prime of 572 – 569 BCE (Diogenes Laertius 1.72), death at Delphi 564 BCE (IG XIV 1297, Eusebius) — which the card gives as the ancient tradition since the Dec 2026 rework; the "c. 620 BCE" birth had no source and went | Herodotus 2.134; Konstantakos 2013 (`gr-365`) |
 | Presocratics | the 6th and 5th centuries BCE; no year | Curd, SEP (`gr-366`) |
 | Thales | the eclipse 585 BCE (28 May); named first of the Sages in the archonship of Damasias, 582/581 BCE | O'Grady, IEP; Herodotus 1.74 (`gr-367`) |
 | Anaximander | 64 in 547/546 BCE and died soon after (Apollodorus); one study redates him | Diogenes Laertius 2.2, with Hicks's note; Moore's review (`gr-368`) |
