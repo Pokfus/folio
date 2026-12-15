@@ -78,7 +78,7 @@
     if (!def) { plain(SORRY); return; }
     stopped = false;
     host._folioMap = {
-      stop() { stopped = true; unhold(); tlStop(); if (win) win.stop(); host._folioMap = null; },
+      stop() { stopped = true; leaveFull(); unhold(); tlStop(); if (win) win.stop(); host._folioMap = null; },
       reveal() { revealed = true; if (win) win.schedule(); },
       ready() { return isReady; },
       settled() { return !!(win && win.isSettled()); },
@@ -321,10 +321,11 @@
     const sibOf = sibCard || (!isGloss && !isWar && !pastLayer ? host.getAttribute("data-map-sib") || "" : "");
     /* THE SCOPE SWITCH (2026-11-18; Card / Collection since 2026-12-13, on request: "Card should only show the location or locations of that specific card. Collection should also
        show the other locations within the collection … the all option is removed"): "card" draws the card's own place(s) and no sibling (the empty sibling list, the card's own
-       river terms kept), "col" this collection's studied places too (locatorSiblings). A per-viewer convenience in localStorage (`folio.atlasWinScope`; a stored "all" of the old
-       switch reads as "col"), shared by every window on the page through `folio:winscope`. */
-    const SCOPE_KEY = "folio.atlasWinScope";
-    const scopeNow = () => { try { return localStorage.getItem(SCOPE_KEY) === "card" ? "card" : "col"; } catch (e) { return "col"; } };
+       river terms kept), "col" this collection's studied places too (locatorSiblings). CARD IS ALWAYS THE DEFAULT (2026-12-15, on request: "Ensure that Card is always the default"):
+       every window opens on Card and the switch changes that window only — nothing is remembered (the old per-viewer `folio.atlasWinScope` is cleared, never read). */
+    let scope = "card";
+    try { localStorage.removeItem("folio.atlasWinScope"); } catch (e) { /* storage refused: nothing to clear */ }
+    const scopeNow = () => scope;
     const sibFor = () => { if (!sibOf) return { dots: [], termName: new Map(), own: new Set() }; const s = locatorSiblings(sibOf); return scopeNow() === "card" ? { dots: [], termName: s.termName, own: s.own } : s; };
     let sib = sibFor();
     /* A MAP CARD WHOSE KEY IS ITS PLACES (2026-11-15, docs/map-cards.md "The key is the card's places"): no `data-map-key`, so the shaded shape is the card's places read through card-faces.js
@@ -1361,18 +1362,69 @@
       const paint = () => el.querySelectorAll("button").forEach((b) => { const on = b.dataset.scope === scopeNow(); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
       el.addEventListener("click", (e) => {
         const b = e.target.closest("[data-scope]"); if (!b) return; e.stopPropagation();
-        try { localStorage.setItem(SCOPE_KEY, b.dataset.scope); } catch (er) {}
-        window.dispatchEvent(new CustomEvent("folio:winscope"));
+        if (b.dataset.scope === scope) return;
+        scope = b.dataset.scope === "col" ? "col" : "card";
+        paint(); sib = sibFor(); marks.scopeBox = null; if (win) win.schedule();
       });
       ["pointerdown", "mousedown", "touchstart", "wheel"].forEach((t) => el.addEventListener(t, (e) => e.stopPropagation(), { passive: true }));   // a press on the switch is not a drag of the map
-      const onScope = () => { if (stopped) { window.removeEventListener("folio:winscope", onScope); return; } paint(); sib = sibFor(); marks.scopeBox = null; if (win) win.schedule(); };
-      window.addEventListener("folio:winscope", onScope);
       paint(); host.appendChild(el);
+    }
+    /* FULL SCREEN (2026-12-15, on request: "Every Atlas window should have a button to go full screen. When it goes full screen, there should be an X in the top right to close"):
+       the last button of the window's column (`.mc-full-btn`) fills the screen with the window — the Fullscreen API on the host where the browser has it, else (an iPhone) the host
+       fixed over the page (`.mc-full` either way; `html:has(.mc-full)` stops the page scrolling under it, and lets go if the host is removed). A war or members window's timeline, which stands after the host, moves
+       inside it while full and back after. The X (`.mc-full-x`) stands top right, the column under it; Escape closes too. The canvas's ResizeObserver repaints at the new size. */
+    var fullOn = false, fullTl = null;   // `var`: stop() may run before this line has (an early return), and must find it false
+    const FULL_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+    const X_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+    const nativeFull = () => document.fullscreenElement || document.webkitFullscreenElement || null;
+    function onFullKey(e) { if (fullOn && e.key === "Escape") { e.preventDefault(); e.stopPropagation(); leaveFull(); } }
+    function onFullChange() { if (fullOn && nativeFull() !== host) leaveFull(); }
+    function enterFull() {
+      if (fullOn || !host.isConnected) return;
+      fullOn = true;
+      const tl = host.nextElementSibling; if (tl && tl.classList.contains("war-tl")) { fullTl = tl; host.appendChild(tl); }
+      host.classList.add("mc-full");
+      const x = host.querySelector(".mc-full-x"); if (x) { x.hidden = false; try { x.focus({ preventScroll: true }); } catch (e) {} }
+      document.addEventListener("keydown", onFullKey, true);
+      document.addEventListener("fullscreenchange", onFullChange); document.addEventListener("webkitfullscreenchange", onFullChange);
+      const rq = host.requestFullscreen || host.webkitRequestFullscreen;
+      if (!rq) { pinAnc(); return; }
+      try { const p = rq.call(host); if (p && p.catch) p.catch(() => { if (fullOn) pinAnc(); }); } catch (e) { pinAnc(); }
+    }
+    /* the fixed overlay (no Fullscreen API): an ancestor with a transform, filter, contain or will-change would be its containing block and clip it to the card or the popup,
+       so each such ancestor is marked `.mc-full-anc` (styles.css lifts those properties) while the window is full, and its stacking context raised over the page */
+    let fullAnc = [];
+    function pinAnc() {
+      for (let el = host.parentElement; el && el !== document.documentElement; el = el.parentElement) {
+        const cs = getComputedStyle(el);
+        if (cs.transform !== "none" || cs.filter !== "none" || cs.perspective !== "none" || (cs.contain && cs.contain !== "none") || /transform|filter|perspective/.test(cs.willChange || "") || (cs.backdropFilter && cs.backdropFilter !== "none") || (cs.zIndex !== "auto" && cs.position !== "static")) { el.classList.add("mc-full-anc"); fullAnc.push(el); }
+      }
+    }
+    function unpinAnc() { fullAnc.forEach((el) => el.classList.remove("mc-full-anc")); fullAnc = []; }
+    function leaveFull() {
+      if (!fullOn) return;
+      fullOn = false;
+      document.removeEventListener("keydown", onFullKey, true);
+      document.removeEventListener("fullscreenchange", onFullChange); document.removeEventListener("webkitfullscreenchange", onFullChange);
+      if (nativeFull() === host) { const ex = document.exitFullscreen || document.webkitExitFullscreen; if (ex) { try { const p = ex.call(document); if (p && p.catch) p.catch(() => {}); } catch (e) {} } }
+      host.classList.remove("mc-full"); unpinAnc();
+      if (fullTl) { host.insertAdjacentElement("afterend", fullTl); fullTl = null; }
+      const x = host.querySelector(".mc-full-x"); if (x) x.hidden = true;
+      const fb = host.querySelector(".mc-full-btn"); if (fb) { try { fb.focus({ preventScroll: true }); } catch (e) {} }
+    }
+    function mountFull() {
+      const col = host.querySelector(".mc-zoom"); if (!col || host.querySelector(".mc-full-btn")) return;
+      const b = document.createElement("button"); b.type = "button"; b.className = "mc-btn mc-full-btn"; b.setAttribute("data-mc", "full"); b.setAttribute("aria-label", "Full screen"); b.title = "Full screen"; b.innerHTML = FULL_SVG;
+      const x = document.createElement("button"); x.type = "button"; x.className = "mc-btn mc-full-x"; x.setAttribute("aria-label", "Close full screen"); x.title = "Close full screen"; x.innerHTML = X_SVG; x.hidden = true;
+      b.addEventListener("click", (e) => { e.stopPropagation(); e.preventDefault(); enterFull(); });
+      x.addEventListener("click", (e) => { e.stopPropagation(); e.preventDefault(); leaveFull(); });
+      [b, x].forEach((el) => ["pointerdown", "mousedown", "touchstart", "wheel"].forEach((t) => el.addEventListener(t, (e) => e.stopPropagation(), { passive: true })));
+      col.appendChild(b); host.appendChild(x);
     }
     const noModernNow = () => histPlain && !targets.length && !tlStep();   // a locator of a history collection on today's map: no modern line or fill (histPlain)
     function mountWindow(hub, warYear) {
         winHub = hub;
-        mountScope();
+        mountScope(); mountFull();
         host.classList.remove("mc-loading"); host.setAttribute("data-map-engine", hub.canvas2d ? "v2-2d" : "v2"); loadTick();
         if (wantsAlt) describeMap();
         if (isWar) { try { warHub = hub; warSides = hub.warSides(sibCard, warYear); } catch (e) { warSides = null; } }
