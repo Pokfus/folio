@@ -48484,9 +48484,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* The reader's own note is ALWAYS the first thing under the answer box, on every card (2026-12-14, on request:
        "make it so the notes section is always right below the answer box"). */
     html += cardNoteHTML(c);
-    /* WHEN this was, among every dated card of its collection (see cardTimelineHTML): directly below the note
-       (2026-12-13, on request: "move it to just below the main answer box"; it sat below the Atlas box before). */
-    html += cardTimelineHTML(c);
+    /* a god's, a hero's or a ruler's family: the explorer over the family's shared graph (families.js) — directly below the note
+       (2026-12-15, on request: "move the family tree section back to near the top, to just below the notes section"; from
+       2026-12-13 it sat just above the Sources, and before that between the Overview and the Background) */
+    html += cardFamilyHTML(c);
     html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
@@ -48542,6 +48543,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        sources section") — directly under the Background fold, above the Atlas box. See cardExampleHTML. */
     html += cardExampleHTML(c);
     html += cardLocatorHTML(c);
+    /* WHEN this was, among every dated card of its collection (see cardTimelineHTML): directly below the Atlas box
+       (2026-12-15, on request: "move the timeline section to just below the Atlas section"; from 2026-12-13 it sat
+       below the note), so above the causal strip; on a card with no Atlas box it follows the worked example. */
+    html += cardTimelineHTML(c);
     html += cardLeadsToHTML(c);
     /* …and the cards nearest this one, which is the same slot's other half (see relatedCardsHTML).
        Only for a CURATED card: a community deck has no tags to rank on and no collection to stay
@@ -48553,9 +48558,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // they can be checked without re-opening prose the reader has already read
     // the country's graphs, right above the Sources (2026-12-10, on request; see cardGraphsHTML)
     html += cardGraphsHTML(c);
-    /* a god's, a hero's or a ruler's family: the explorer over the family's shared graph (families.js) — directly above the Sources
-       (2026-12-13, on request: "for cards that have a Family section, move it to just above the Sources section"; it sat above the Background) */
-    html += cardFamilyHTML(c);
     html += sourcesHTML(cardSourcesShown(c));
     // …and, last of all, the way on: the answer's own Wikipedia article (see learnMoreHTML)
     html += learnMoreHTML(c);
@@ -49418,7 +49420,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const g = famGraph(fid);
     if (!g || !g.P[home]) { sec.remove(); return; }
     sec.classList.add("fx-ready");
-    try { famCiteSources(sec, cardId); } catch (err) {}
+    let cite = null;
+    try { cite = famCiteSources(sec, cardId); } catch (err) {}
+    /* each person's own citations stand BEHIND THEIR NAME (2026-12-15, on request: "put the proper source citations behind the right
+       names"): families.js `src` lists the family sources whose cited passage names that person, mapped to their numbers in the card's
+       Sources section; a person with none, or a surface with no Sources list, gets no marker */
+    const fnFor = (id) => (!cite || !g.P[id] ? "" : (g.P[id].src || []).map((i) => cite.nums[i]).filter((n) => n > 0)
+      .filter((n, i, a) => a.indexOf(n) === i).map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join(""));
     const box = sec.querySelector(".fx");
     box.removeAttribute("aria-busy");
     const P = g.P;
@@ -49429,7 +49437,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const farOf = (x) => g.edges.filter((e) => e.a === x && e.t === "far");
     const union = (a, b) => g.unions[a + "|" + b] || null;
     const btn = (id, cls, sub, extra) => '<button type="button" class="fx-n' + (cls ? " " + cls : "") + (id === home && hist[hist.length - 1] !== home ? " fx-home" : "") + '" data-fx="' + esc(id) + '">' +
-      '<span class="fx-nm">' + esc(extra && extra.label != null ? extra.label : nm(id)) + "</span>" + (sub ? '<span class="fx-sb">' + esc(sub) + "</span>" : "") + (extra && extra.more ? '<span class="fx-more">' + esc(extra.more) + "</span>" : "") + "</button>";
+      '<span class="fx-nm">' + esc(extra && extra.label != null ? extra.label : nm(id)) + fnFor(id) + "</span>" + (sub ? '<span class="fx-sb">' + esc(sub) + "</span>" : "") + (extra && extra.more ? '<span class="fx-more">' + esc(extra.more) + "</span>" : "") + "</button>";
     const draw = (anim) => {
       const x = hist[hist.length - 1], p = P[x];
       // the line above: who this is, to the card's subject
@@ -49437,12 +49445,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (hist.length > 1) head += '<nav class="fx-crumbs" aria-label="Path through the family">' + hist.map((y, i) => i === hist.length - 1 ? '<span aria-current="true">' + esc(nm(y)) + "</span>" : '<button type="button" data-fx-back="' + i + '">' + esc(nm(y)) + "</button>").join('<span class="fx-sep">›</span>') +
         '<button type="button" class="fx-reset" data-fx-back="0">Back to ' + esc(nm(home)) + "</button></nav>";
       const rel = x === home ? "" : famRelation(g, home, x);
-      const own = (g.cards[x] || []).filter((cid) => cid !== cardId);
-      const ownCard = own.find((cid) => cid.split("-")[0] === cardId.split("-")[0]) || own[0];
-      /* the focus's NAME is not repeated here: the name in the centre of the tree is the glossary link (2026-12-13, on request) */
+      /* the focus's NAME is not repeated here: the name in the centre of the tree is the glossary link (2026-12-13, on request);
+         and there is no "Open card" chip (2026-12-15, on request: removed) */
       const said = [p.note ? '<span class="fx-pnote">' + esc(p.note) + "</span>" : "", rel ? esc(rel) : ""].filter(Boolean).join(" · ");
-      if (said || ownCard) head += '<p class="fx-info">' + said +
-        (ownCard ? (said ? " " : "") + '<button type="button" class="fx-card" data-kin="' + esc(ownCard) + '">Open card</button>' : "") + "</p>";
+      if (said) head += '<p class="fx-info">' + said + "</p>";
       // parents
       const ps = parentsOf(x);
       let pr = "";
@@ -49488,12 +49494,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<div class="fx-row fx-par">' + pr + "</div>" +
           '<div class="fx-row fx-mid"><div class="fx-side fx-l">' + (sib.length ? '<span class="fx-k">Siblings</span>' + sib.map((s) => btn(s, "fx-small")).join("") : "") + "</div>" +
             /* the focus is not a button (a click on it went nowhere); its name is the glossary link where the person has a term */
-            '<div class="fx-n fx-focus" tabindex="-1"><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + "</span></div>" +
+            '<div class="fx-n fx-focus" tabindex="-1"><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + fnFor(x) + "</span></div>" +
             '<div class="fx-side fx-r">' + (wed.length ? '<span class="fx-k">Married</span>' + wed.map(([b, u]) => btn(b, "fx-small", u.note || "", { label: "= " + nm(b) })).join("") : "") + "</div></div>" +
           (kidsHTML ? '<div class="fx-row fx-down">' + kidsHTML + "</div>" : '<div class="fx-row fx-down"><span class="fx-empty">no children recorded</span></div>') +
         "</div></div>" +
         notes + (p.full ? "" : '<p class="fx-partial">Only the relations recorded in this family so far are shown for ' + esc(p.n) + ".</p>");   // the family's sources are in the card's own Sources section (famCiteSources)
       setupTooltips(box);
+      if (cite) wireFootnotes(cite.root);   // number the names' markers against the card's Sources list
       box.querySelectorAll("[data-kin]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); openCardPeek(b.dataset.kin); }));
       lines = famLines(box);
       /* a family wider than the card scrolls inside it — and opens with the FOCUS in the middle, not the left edge (a phone showed the
@@ -49562,9 +49569,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const t = document.createElement("div"); t.innerHTML = sourcesHTML(list);
       if (t.firstElementChild) note.replaceWith(t.firstElementChild);
     }
-    const label = sec.querySelector(":scope > .label");
-    if (label && !label.querySelector("sup.fn")) label.insertAdjacentHTML("beforeend", fam.map((s) => '<sup class="fn" data-fn="' + (list.indexOf(s) + 1) + '"></sup>').join(""));
+    /* the markers go behind the people's names, not on the Family label (2026-12-15, on request): famMount draws them from `nums`,
+       a family source's index → its number in the card's list (the family's raw list, so families.js `src` indices hold) */
+    const F = (window.FAMILIES || {})[sec.dataset.fam], all = normSources(F && F.sources), nums = all.map((s) => list.indexOf(s) + 1);
     wireFootnotes(root);
+    return { root, nums };
   }
   /* the lines: measured after layout, an SVG under the names (redrawn on resize) */
   function famLines(box) {

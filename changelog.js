@@ -35,14 +35,21 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1783", released: "2026-12-15T04:34Z" };
+window.FOLIO_VERSION = { v: "1.1784", released: "2026-12-15T04:40Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-15",
-    t: "Reworked Ancient Greece cards",
+    t: "Reworked Greece cards, full-screen Atlas windows, family tree sources",
     items: [
       "10 Ancient Greece cards have reworked content, tables, quotations, maps with their neighbouring places and better glossary links.",
+      "A <b>table on a card</b> that is wider than a phone's screen can now be scrolled back to its left edge, not only to the right.",
+      "Every <b>Atlas window</b> has a full-screen button; an <b>X</b> in the top right (or Escape) closes it again.",
+      "An Atlas window's top-left switch now always opens on <b>Card</b>, showing only that card's own places.",
+      "On every card, the <b>Timeline</b> section now sits just below the Atlas section, after the Background.",
+      "On cards with a <b>Family</b> tree, it now sits near the top again, just below your note, without the Open card button.",
+      "A wide <b>family tree</b> now scrolls sideways by dragging alone, with no scrollbar under it.",
+      "In <b>family trees</b>, each source's number now stands behind the names that source gives, not on the Family heading.",
     ],
   },
   {
