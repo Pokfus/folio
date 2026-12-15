@@ -15635,7 +15635,8 @@ window.GLOSSARY = {
 "Older_Parthenon": "",
 "Elgin_Marbles": "",
 "Siege_of_the_Acropolis_(1687)": "",
-"Greek_War_of_Independence": ""
+"Greek_War_of_Independence": "",
+"Hubris": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33583,7 +33584,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sixty-ninth_Amendment_of_the_Constitution_of_India": ["Sixty-ninth Amendment","69th Amendment","Constitution (Sixty-ninth Amendment) Act, 1991"],
 "Tomaras_of_Delhi": ["Tomar","Tomara dynasty","Tomaras"],
 "Ameinias_of_Athens": ["Ameinias of Pallene"],
-"Older_Parthenon": ["Pre-Parthenon"]
+"Older_Parthenon": ["Pre-Parthenon"],
+"Hubris": ["hybris"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49566,7 +49568,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Older_Parthenon": ["building","temple","history","greece","athens"],
 "Elgin_Marbles": ["sculpture","art","history","greece","britain"],
 "Siege_of_the_Acropolis_(1687)": ["event","siege","history","greece","athens"],
-"Greek_War_of_Independence": ["war","event","history","greece","modern history"]
+"Greek_War_of_Independence": ["war","event","history","greece","modern history"],
+"Hubris": ["concept","law","greece","athens"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

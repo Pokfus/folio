@@ -714,7 +714,11 @@ for (const c of cards) {
      flush against the word it annotates, often before a comma or full stop; turned into a space it
      made "library;" read as "library ;", so a verbatim quotation could only pass by cutting the
      punctuation.  The marker is dropped outright, on both sides, before other tags become spaces. */
-  const norm = t => " " + String(t).replace(/<sup class="fn"[^>]*><\/sup>/g, "").replace(/<[^>]*>/g, " ")
+  /* A REFERENCE MARKER IS NOT A WORD (2026-12-15).  `<span class="bk-n">1254a</span>` is the edition's
+     page or section number (a Bekker page in Aristotle), dropped like the bare digits above — the
+     reader's own quotation copy removes `.bk-n` too — so a sentence that runs across a page break
+     can be quoted whole. */
+  const norm = t => " " + String(t).replace(/<sup class="fn"[^>]*><\/sup>/g, "").replace(/<span class="bk-n"[^>]*>[^<]*<\/span>/g, " ").replace(/<[^>]*>/g, " ")
     .replace(/&#(?:32|160|8195|8201|8194|8202|8239);/g, " ").split(/\s+/)
     .filter(w => w && !/^\d+$/.test(w)).join(" ") + " ";
   const flat = norm(ch.html);

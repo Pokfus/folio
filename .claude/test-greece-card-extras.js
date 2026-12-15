@@ -56,6 +56,9 @@
      gr-495 (Parthenon): the statue as Pausanias saw it, part by part; Plutarch (Pericles 13) on the speed of the works as the quotation;
         the older temple, the 1687 siege, the Elgin Marbles and the War of Independence linked, Pilgrims, gold and ivory not;
         Athens in gold with Mount Pentelicus and Marathon; a 960px picture.
+     gr-511 (slavery): Kephisodoros' 16 slaves sold in 414 BCE as a table, with their peoples linked; Aristotle's animated instrument run to
+        the end of its sentence across the page break; the pamphlet, the auction, hubris (a new term) and manumission linked, the benefit
+        society not; Athens, the Piraeus and Laurion on a plain map; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -336,6 +339,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const paMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-495's map names Athens, Mount Pentelicus and Marathon", ["Athens", "Mount Pentelicus", "Marathon"].every((x) => paMap.includes(x)), JSON.stringify(paMap));
+
+  await open("gr-511");
+  const sl = await facts();
+  check("gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last", sl.label === "One owner's slaves, sold in 414 BCE" && sl.rows.length === 16 && /^Thracian woman/.test(sl.rows[0][0]) && /^Lydian woman/.test(sl.rows[15][0]) && sl.cellFn >= 16, JSON.stringify(sl.rows.map((r) => r[0])));
+  check("…its cells link Thrace, Syria, the Carians, the Scythians, Colchis, Malta and Lydia", ["Thrace", "Syria", "Carians", "Scythians", "Colchis", "Malta", "Lydia"].every((k) => sl.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sl.cellLinks));
+  check("gr-511 links the pamphlet, the auction, hubris and manumission; no benefit society", ["A hostile pamphlet=Constitution_of_the_Athenians", "one auction=Poletai", "hubris=Hubris", "slaves freed=Manumission"].every((x) => sl.links.includes(x)) && !sl.links.some((x) => /=Benefit_society$/.test(x)), JSON.stringify(sl.links));
+  check("gr-511 quotes Aristotle's animated instrument to the end of its sentence", /animated instrument/.test(sl.quote) && /or the master slaves\.\s*$/.test(sl.quote) && !/1254a/.test(sl.quote), sl.quote.slice(-60));
+  check("gr-511's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-EPMA_6667/.test(sl.img), sl.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const slMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-511's map names Athens, the Piraeus and Laurion", ["Athens", "Piraeus", "Laurion"].every((x) => slMap.includes(x)), JSON.stringify(slMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
