@@ -274,6 +274,7 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-254`, `gr-259`).
 | Greek mercenaries in Egypt | Psammetichus I 664 – 610 BCE; Abu Simbel 593 – 592 BCE | Nadig's review; Struffolino (`gr-222`) |
 | Coinage | invented c. 660 – 630 BCE; Athens minting c. 525 – 500 BCE; the Ephesus deposit c. 640 – 620 BCE | Meadows 2021; Monson's review of van Wees (`gr-224`, `gr-225`) |
 | Olympic Games and truce | first games 776 BCE by tradition; Hippias's list c. 400 BCE; Sparta barred 420 BCE; still held 385 CE; ended c. 408 – 450 CE, not 393 | Brunet's review of Christesen; Thucydides 5.49–50; Kennell's review of Remijsen (`gr-229`, `gr-230`) |
+| Olympic events added | by festival, after Pausanias 5.8: double race 14th, long race 15th, pentathlon and wrestling 18th, boxing 23rd, four-horse chariot 25th, pankration and horse race 33rd, boys' running and wrestling 37th, race in armour 65th, two-horse chariot 93rd | Pausanias 5.8; the years (724 … 408 BCE) are counted from the traditional 776 BCE, and the table says so (`gr-229`, its table) |
 | Pythian games | founded 586 or 582 BCE | Childs's review (`gr-228`) |
 | Sparta | state formed in the 8th century BCE; empire 404 – 371 BCE; independence ended 192 BCE; taken by Alaric 396 CE | Larson's review; Smith's review of Matyszak; Humble's review (`gr-231`) |
 | Messenia | conquered in the 8th – 7th centuries BCE; freed 370 – 369 BCE | Lafond's and Roy's reviews of Luraghi (`gr-233`, `gr-235`, `gr-239`, `gr-240`) |

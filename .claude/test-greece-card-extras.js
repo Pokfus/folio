@@ -21,6 +21,9 @@
      gr-173 (acropolis): the Athenian Acropolis through time as a table, Neolithic to 1834; Athens a plain red dot with Mycenae, Tiryns,
         Argos, Stymphalos, Mantinea and Lindos (the picture); "Greek towns" opens ancient Greece; Kylon in the 7th century BCE, the
         collection's convention; a 960px picture.
+     gr-229 (Olympic Games): Pausanias's events by festival as a table, the years counted from 776 BCE; the Persian on the olive crown
+        (Herodotus 8.26) as the quotation; Olympia in gold with Elis, Sparta and the circuit's Delphi, Isthmia and Nemea; Hippias of Elis is
+        never the Athenian tyrant, and the bronze plaque links nothing; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -148,6 +151,20 @@ const srv = http.createServer((rq, rs) => {
   check("gr-173's map names Athens, Mycenae, Argos, Stymphalos and Lindos", ["Athens", "Mycenae", "Argos", "Stymphalos", "Lindos"].every((x) => acrMap.includes(x)), JSON.stringify(acrMap));
   const acrLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-173"); return c && c.locator; });
   check("…all plain red dots", acrLoc && acrLoc.plain === true && acrLoc.also.length === 6 && acrLoc.also.every((a) => !a.role), JSON.stringify(acrLoc));
+
+  await open("gr-229");
+  const oly = await facts();
+  check("gr-229 has Pausanias's events by festival, the foot-race first and the two-horse chariot last", oly.label === "The events, in Pausanias's order" && oly.rows.length === 10 && oly.rows[0][2] === "The foot-race" && oly.rows[9][0] === "93rd" && oly.cellFn >= 10, JSON.stringify([oly.label, oly.rows.length, oly.rows[0], oly.cellFn]));
+  check("…its years counted from 776 BCE (14th 724, 93rd 408)", oly.rows[1][1] === "724 BCE" && oly.rows[9][1] === "408 BCE", JSON.stringify(oly.rows.map((r) => r[1])));
+  check("gr-229's Hippias is not the tyrant, and the bronze, horse, armour and Polyneices of Elis link nothing", !oly.links.some((x) => /=(Hippias_\(tyrant\)|Bronze|Polynices|Horse|Armour)$/.test(x)), JSON.stringify(oly.links));
+  check("gr-229 quotes the Persian on the olive crown (Herodotus 8.26)", /glory of achievement/.test(oly.quote), oly.quote.slice(0, 60));
+  check("gr-229's picture is the 960px thumbnail", /\/960px-Ancient_Olympic_Starting_Line/.test(oly.img), oly.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const olyMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-229's map names Olympia, Elis, Sparta, Delphi, Isthmia and Nemea", ["Olympia", "Elis", "Sparta", "Delphi", "Isthmia", "Nemea"].every((x) => olyMap.includes(x)), JSON.stringify(olyMap));
+  const olyLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-229"); return c && c.locator; });
+  check("…Olympia the subject in gold, the city of Elis (not the region's centre) a red dot", olyLoc && !olyLoc.plain && olyLoc.name === "Olympia" && olyLoc.also.some((a) => a.name === "Elis" && a.at[1] > 37.85), JSON.stringify(olyLoc));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
