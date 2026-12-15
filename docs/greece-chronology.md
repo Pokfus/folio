@@ -616,7 +616,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | *Antigone* | staged 442 – 441 BCE; a prize for old tragedies from 387/386 BCE | Jebb's introduction; Norwood; Gastaldi's review (in Spanish) (`gr-597`) |
 | *Ajax* | no line: undatable (probably the 440s BCE, prose only) | Norwood; Jebb (`gr-598`) |
 | *Philoctetes* | staged 409 BCE, first prize | Jebb's introduction (`gr-599`) |
-| Euripides | born 485 BCE on the Parian Marble, 480 BCE by the tradition (two rows); first staged 455 BCE; died 406 BCE | Norwood; Suda; Lendering, Livius (`gr-600`) |
+| Euripides | born 485 BCE on the Parian Marble, 480 BCE by the tradition (two rows); first staged 455 BCE; Alcestis 438, Medea 431, Hippolytus 428, Trojan Women 415, Orestes 408 BCE; died 406 BCE; Bacchae staged after his death, 405 BCE | Norwood; Suda; Lendering, Livius (`gr-600`) |
 
 ## Classical arts and thought, tragedy to Prodicus (confirmed by B63–B65, `gr-601` – `gr-630`)
 

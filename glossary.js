@@ -15637,7 +15637,8 @@ window.GLOSSARY = {
 "Siege_of_the_Acropolis_(1687)": "",
 "Greek_War_of_Independence": "",
 "Hubris": "",
-"Cyrus_the_Younger": ""
+"Cyrus_the_Younger": "",
+"Parian_Marble": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33586,7 +33587,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tomaras_of_Delhi": ["Tomar","Tomara dynasty","Tomaras"],
 "Ameinias_of_Athens": ["Ameinias of Pallene"],
 "Older_Parthenon": ["Pre-Parthenon"],
-"Hubris": ["hybris"]
+"Hubris": ["hybris"],
+"Parian_Marble": ["Parian Chronicle","Marmor Parium"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49571,7 +49573,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Siege_of_the_Acropolis_(1687)": ["event","siege","history","greece","athens"],
 "Greek_War_of_Independence": ["war","event","history","greece","modern history"],
 "Hubris": ["concept","law","greece","athens"],
-"Cyrus_the_Younger": ["person","history","persia","greece","war"]
+"Cyrus_the_Younger": ["person","history","persia","greece","war"],
+"Parian_Marble": ["inscription","chronicle","history","greece","source"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

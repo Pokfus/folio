@@ -71,6 +71,8 @@
         Athens with Colonus and Samos; the 960px picture.
      gr-597 (Antigone): the people of the play as a table, in order of appearance; Hannaway, uncited before, now cited; birds, dogs and
         the prophet link nothing; Thebes with Argos and Athens; the 960px picture.
+     gr-600 (Euripides): his life and dated plays as a table, the play names italic outside their links and Orestes linking nothing;
+        the Parian Marble and the battle of Salamis linked; Salamis with Athens and Pella; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -426,6 +428,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const anMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-597's map names Thebes, Argos and Athens", ["Thebes", "Argos", "Athens"].every((x) => anMap.includes(x)), JSON.stringify(anMap));
+
+  await open("gr-600");
+  const eu = await facts();
+  check("gr-600 has his life and dated plays, from his birth to the Bacchae", eu.label === "His life and his dated plays" && eu.rows.length === 10 && eu.rows[0][0] === "485 or 480 BCE" && eu.rows[9][0] === "405 BCE" && eu.cellFn >= 10, JSON.stringify(eu.rows.map((r) => r[0])));
+  check("…its cells link Medea, Hippolytus, Trojan Women, the Bacchae and Archelaus", ["Medea_(play)", "Hippolytus", "Trojan_Women", "Bacchae", "Archelaus_of_Macedon"].every((k) => eu.cellLinks.some((x) => x.endsWith("=" + k))) && !eu.cellLinks.some((x) => /=Orestes$/.test(x)), JSON.stringify(eu.cellLinks));
+  check("gr-600 links the Parian Marble and the battle of Salamis", eu.links.includes("an ancient chronicle carved on marble=Parian_Marble") && eu.links.includes("the sea battle there=Battle_of_Salamis") && !eu.links.some((x) => /=Marble$/.test(x)), JSON.stringify(eu.links));
+  check("gr-600's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Euripides_Pio-Clementino/.test(eu.img), eu.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const euMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-600's map names Salamis, Athens and Pella", ["Salamis", "Athens", "Pella"].every((x) => euMap.includes(x)), JSON.stringify(euMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
