@@ -65,6 +65,8 @@
         gold off; Athens with Halimus, Thasos, Eion and Amphipolis; the inscribed Naples double herm.
      gr-587 (Greek tragedy): Aristotle's six parts as a table; the Antigone's Ode to Man as the quotation; the number section the prose's three
         dates; the masks and the library at Alexandria linked; the 960px picture.
+     gr-591 (Aeschylus): his life as a table, his battles and his plays linked; Sutton and Leach, uncited before, now cited; Marathon linked,
+        the tortoise not; Eleusis and Gela with Athens, his battles, Syracuse and Catana; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -387,6 +389,17 @@ const srv = http.createServer((rq, rs) => {
   check("gr-587 quotes the Antigone's Ode to Man", /Wonders are many, and none is more wonderful than man/.test(tr.quote), tr.quote.slice(0, 60));
   check("gr-587's number section holds the prose's three dates", await page.evaluate(() => { const t = (document.querySelector("#cpgBack .dt") || {}).textContent || ""; return /405 BCE/.test(t) && /386 BCE/.test(t) && /338 BCE/.test(t) && !/535/.test(t); }), "");
   check("gr-587's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Dionysos_mask_Louvre/.test(tr.img), tr.img);
+
+  await open("gr-591");
+  const aes = await facts();
+  check("gr-591 has his life, his birth first and his death at Gela last", aes.label === "His life" && aes.rows.length === 9 && /^Born at Eleusis/.test(aes.rows[0][1]) && /Gela/.test(aes.rows[8][1]) && aes.cellFn >= 14, JSON.stringify(aes.rows.map((r) => r[0])));
+  check("…its cells link his battles and his plays", ["Battle_of_Marathon", "Battle_of_Artemisium", "Battle_of_Salamis", "Battle_of_Plataea", "Persians_(play)", "Women_of_Aetna", "Oresteia"].every((k) => aes.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(aes.cellLinks));
+  check("gr-591 links Marathon; the tortoise links nothing", aes.links.includes("fought at Marathon=Battle_of_Marathon") && !aes.links.some((x) => /=Tortoise$/.test(x)), JSON.stringify(aes.links));
+  check("gr-591's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Portrait_of_the_Athenian_tragedian_Aeschylus/.test(aes.img), aes.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const aesMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-591's map names Eleusis, Gela, Syracuse and Catana", ["Eleusis", "Gela", "Syracuse", "Catana"].every((x) => aesMap.includes(x)), JSON.stringify(aesMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
