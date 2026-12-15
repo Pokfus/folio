@@ -107,13 +107,14 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   desk.on("pageerror", (e) => errs.push(String(e)));
   await open(desk, "rm-904");
   await desk.evaluate(() => document.querySelector(".fx-scroll").scrollIntoView({ block: "center" }));
-  const wide = await desk.evaluate(() => { const s = document.querySelector(".fx-scroll"); return { wide: s.classList.contains("fx-wide"), left: s.scrollLeft }; });
+  const wide = await desk.evaluate(() => { const s = document.querySelector(".fx-scroll"); return { wide: s.classList.contains("fx-wide"), left: s.scrollLeft, bar: s.offsetHeight - s.clientHeight }; });
   const fb = await desk.locator(".card-family .fx-focus").boundingBox();
   await desk.mouse.move(fb.x + fb.width / 2, fb.y + fb.height / 2); await desk.mouse.down();
   for (let i = 1; i <= 8; i++) await desk.mouse.move(fb.x + fb.width / 2 - i * 15, fb.y + fb.height / 2);
   await desk.mouse.up(); await desk.waitForTimeout(300);
   const dr = await desk.evaluate(() => ({ left: document.querySelector(".fx-scroll").scrollLeft, focus: document.querySelector(".fx-focus .fx-nm").textContent }));
-  check("desktop: a wide tree is marked scrollable (visible bar, grab cursor)", wide.wide);
+  check("desktop: a wide tree is marked scrollable (grab cursor)", wide.wide);
+  check("…and shows no scrollbar: it scrolls by dragging only (2026-12-15, on request)", wide.bar === 0, wide.bar + " px");
   check("desktop: a mouse drag scrolls the tree sideways", dr.left >= wide.left + 100, wide.left + " → " + dr.left);
   check("desktop: the drag does not click the name it began on", dr.focus === "Jupiter", dr.focus);
   check("no page errors", !errs.length, errs.join(" | "));

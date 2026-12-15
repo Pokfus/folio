@@ -9784,15 +9784,11 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 .fx-info{margin:0 0 12px; text-align:center; color:var(--ink-soft); line-height:1.45;}
 .fx-info b{color:var(--ink);}
 .fx-pnote{color:var(--ink-quiet);}
-.fx-scroll{overflow-x:auto; overflow-y:hidden; -webkit-overflow-scrolling:touch; padding-bottom:2px;}
-/* a wide family shows that it scrolls, and a mouse can scroll it (2026-12-13, on request): a scrollbar that stays visible where the
-   system's overlay one would be hidden, and a grab cursor — app.js famMount drags it (`fx-wide` is set when it overflows) */
-.fx-scroll.fx-wide{padding-bottom:6px; cursor:grab;}
-/* the standard properties only where ::-webkit-scrollbar is unknown (Firefox): in Chrome they would switch the styled, always-shown bar off */
-@supports not selector(::-webkit-scrollbar){ .fx-scroll.fx-wide{scrollbar-width:thin; scrollbar-color:var(--rule) transparent;} }
-.fx-scroll.fx-wide::-webkit-scrollbar{height:7px;}
-.fx-scroll.fx-wide::-webkit-scrollbar-thumb{background:var(--rule); border-radius:4px;}
-.fx-scroll.fx-wide::-webkit-scrollbar-track{background:transparent;}
+.fx-scroll{overflow-x:auto; overflow-y:hidden; -webkit-overflow-scrolling:touch; padding-bottom:2px; scrollbar-width:none;}
+/* a wide family scrolls by DRAGGING only, with no scrollbar (2026-12-15, on request: "remove that bar"; a visible bar was added
+   2026-12-13): a finger pans it natively, a mouse drags it (app.js famMount, `fx-wide` set when it overflows, the grab cursor) */
+.fx-scroll::-webkit-scrollbar{display:none;}
+.fx-scroll.fx-wide{cursor:grab;}
 .fx-scroll.fx-dragging{cursor:grabbing; -webkit-user-select:none; user-select:none;}
 .fx-scroll.fx-dragging .fx-n{cursor:grabbing;}
 .fx-stage{position:relative; display:flex; flex-direction:column; align-items:center; width:max-content; min-width:100%; padding:2px 4px 4px; transition:opacity .18s, transform .18s;}
