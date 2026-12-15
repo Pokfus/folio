@@ -46,6 +46,9 @@
         430 – 429 BCE and death between 429 and 413 BCE (the unsourced c. 425 gone); Halicarnassus, Caria, Thurii and Lygdamis (new terms),
         Artemisia, his book and Athens's democracy linked; envoys, skulls and bronze link nothing; Halicarnassus in gold with Samos, Athens,
         Thurii, Pella and the places he saw; a 960px picture.
+     gr-450 (barbarian): how the word grew, as Strabo tells it (14.2.28), as a table; the Athenians' kinship of all Greeks (Herodotus
+        8.144) as the quotation; the play Persians, the Romans and the Greeks linked, the elders (Starets) and today's Greece not; no map, an idea;
+        a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -294,6 +297,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const heMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-440's map names Halicarnassus, Samos, Athens, Thurii, Pella, Tyre, Memphis and Elephantine", ["Halicarnassus", "Samos", "Athens", "Thurii", "Pella", "Tyre", "Memphis", "Elephantine"].every((x) => heMap.includes(x)), JSON.stringify(heMap));
+
+  await open("gr-450");
+  const ba = await facts();
+  check("gr-450 has the word's growth as Strabo tells it, a sound first and his answer to Thucydides last", ba.label === "How the word grew, as Strabo tells it" && ba.rows.length === 6 && ba.rows[0][0] === "A sound" && ba.rows[5][0] === "Against Thucydides" && ba.cellFn >= 7, JSON.stringify(ba.rows.map((r) => r[0])));
+  check("…its cells link the Carians, Homer, Thucydides and Apollodorus", ["Carians", "Homer", "Thucydides", "Apollodorus_of_Athens"].every((k) => ba.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ba.cellLinks));
+  check("gr-450's Persians is the play, its Romans and Greek linked; the elders and today's Greece link nothing", ba.links.includes("Persians=Persians_(play)") && ba.links.includes("Romans=Ancient_Rome") && ba.links.includes("Greek=Ancient_Greece") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Starets|Greece)$/.test(s.dataset.k))), JSON.stringify(ba.links));
+  check("gr-450 quotes the kinship of all Greeks (Herodotus 8.144)", /kinship of all Greeks in blood and speech/.test(ba.quote), ba.quote.slice(0, 60));
+  check("gr-450's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Greek-Persian_duel_1/.test(ba.img), ba.img);
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
