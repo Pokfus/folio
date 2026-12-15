@@ -69,6 +69,8 @@
         the tortoise not; Eleusis and Gela with Athens, his battles, Syracuse and Catana; the 960px picture.
      gr-595 (Sophocles): his life as a table, his offices linked; Renberg, uncited before, now cited; the birth c. 497 BCE as in the prose;
         Athens with Colonus and Samos; the 960px picture.
+     gr-597 (Antigone): the people of the play as a table, in order of appearance; Hannaway, uncited before, now cited; birds, dogs and
+        the prophet link nothing; Thebes with Argos and Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -413,6 +415,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const sphMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-595's map names Athens, Colonus and Samos", ["Athens", "Colonus", "Samos"].every((x) => sphMap.includes(x)), JSON.stringify(sphMap));
+
+  await open("gr-597");
+  const an = await facts();
+  check("gr-597 has the people of the play, Antigone first and Eurydice last", an.label === "The people of the play" && an.rows.length === 9 && an.rows[0][0] === "Antigone" && an.rows[8][0] === "Eurydice" && an.cellFn >= 9, JSON.stringify(an.rows.map((r) => r[0])));
+  check("…its cells link Ismene, Creon, Haemon, Tiresias and Eurydice", ["Ismene", "Creon", "Haemon", "Tiresias", "Eurydice_(wife_of_Creon)"].every((k) => an.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(an.cellLinks));
+  check("gr-597's birds, dogs and prophet link nothing", !an.links.some((x) => /=(Bird|Dog|Prophet)$/.test(x)) && an.links.includes("Tiresias=Tiresias"), JSON.stringify(an.links));
+  check("gr-597's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Antigone_Gives_Token_Burial/.test(an.img), an.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const anMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-597's map names Thebes, Argos and Athens", ["Thebes", "Argos", "Athens"].every((x) => anMap.includes(x)), JSON.stringify(anMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
