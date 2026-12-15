@@ -15622,7 +15622,14 @@ window.GLOSSARY = {
 "Pandava": "",
 "Sixty-ninth_Amendment_of_the_Constitution_of_India": "",
 "Tomaras_of_Delhi": "",
-"Yudhishthira": ""
+"Yudhishthira": "",
+"Priam": "",
+"Menelaus": "",
+"Thetis": "",
+"Briseis": "",
+"Paris_(mythology)": "",
+"Andromache": "",
+"Gaius_Flavius_Fimbria": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22967,7 +22974,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ashurnasirpal_II": "r. 883–859 BCE",
 "Cyaxares": "r. c. 624–584 BCE",
 "Gerard_Lake,_1st_Viscount_Lake": "1744–1808",
-"Sixty-ninth_Amendment_of_the_Constitution_of_India": "1991"
+"Sixty-ninth_Amendment_of_the_Constitution_of_India": "1991",
+"Gaius_Flavius_Fimbria": "died 85 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33564,7 +33572,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Nimrud": ["Kalhu","Calah"],
 "Pandava": ["Pandavas"],
 "Sixty-ninth_Amendment_of_the_Constitution_of_India": ["Sixty-ninth Amendment","69th Amendment","Constitution (Sixty-ninth Amendment) Act, 1991"],
-"Tomaras_of_Delhi": ["Tomar","Tomara dynasty","Tomaras"]
+"Tomaras_of_Delhi": ["Tomar","Tomara dynasty","Tomaras"],
+"Paris_(mythology)": ["Alexandros"],
+"Gaius_Flavius_Fimbria": ["Fimbria"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49534,7 +49544,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Pandava": ["people","mythology","mahabharata","india"],
 "Sixty-ninth_Amendment_of_the_Constitution_of_India": ["law","constitution","government","delhi","india"],
 "Tomaras_of_Delhi": ["dynasty","rajput","history","delhi","india"],
-"Yudhishthira": ["person","mythology","mahabharata","india"]
+"Yudhishthira": ["person","mythology","mahabharata","india"],
+"Priam": ["person","ruler","mythology","greece","troy","literature"],
+"Menelaus": ["person","ruler","mythology","greece","sparta","troy"],
+"Thetis": ["deity","mythology","greece","religion","sea"],
+"Briseis": ["person","mythology","greece","troy","literature"],
+"Paris_(mythology)": ["person","mythology","greece","troy","literature"],
+"Andromache": ["person","mythology","greece","troy","literature"],
+"Gaius_Flavius_Fimbria": ["person","general","rome","warfare","history","anatolia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
