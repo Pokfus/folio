@@ -38,6 +38,10 @@
         cited now cited in the prose; arrowheads unlinked; Thermopylae with Artemisium, Trachis, Thespiae, Thebes, Athens and Sparta; a 960px picture.
      gr-423 (Leonidas I): his family as a table, Cleomenes I hand-linked; Livius, Paradiso and Will cited; Pylos the battle; a map of Sparta,
         Thermopylae (his death), Delphi and Thebes, where the card had none; a 960px picture.
+     gr-430 (Battle of Salamis): the battle step by step as a table (Herodotus 8.53–107); the number section one row, late September;
+        Plutarch's sea breeze (Themistocles 14) as the quotation; Plutarch and Cawkwell's view, uncited before, now cited; Siris (a new
+        term) and Italy (Magna Graecia), Athenian democrats and the thetes linked; Ameinias and Phalerum new terms; Salamis with
+        Psyttaleia, Mount Aegaleus, Athens, Phalerum, Piraeus, Megara, Aegina and the Isthmus; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -260,6 +264,19 @@ const srv = http.createServer((rq, rs) => {
     const got = await page.evaluate(() => [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k));
     check(id + " links " + keys.join(", "), keys.every((k) => got.includes(k)), JSON.stringify(got));
   }
+
+  await open("gr-430");
+  const sa = await facts();
+  check("gr-430 has the battle step by step, Athens taken first and the fleet sent home last", sa.label === "The battle, step by step" && sa.rows.length === 9 && sa.rows[0][0] === "Athens taken" && sa.rows[8][0] === "Afterwards" && sa.cellFn >= 11, JSON.stringify(sa.rows.map((r) => r[0])));
+  check("…its cells link Siris, Phalerum, Ameinias, Mount Aegaleus and the sack of the Acropolis", ["Siris,_Magna_Graecia", "Phalerum", "Ameinias_of_Athens", "Mount_Aigaleo", "Sack_of_the_Acropolis", "Aristides"].every((k) => sa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sa.cellLinks));
+  check("gr-430's Italy opens Magna Graecia, not today's country; democrats and poorer citizens are linked", sa.links.includes("Italy=Magna_Graecia") && !sa.links.some((x) => /=Italy$/.test(x)) && sa.links.includes("Athenian democrats=Athenian_democracy") && sa.links.includes("poorer citizens=Thetes"), JSON.stringify(sa.links));
+  check("gr-430's number section is one row, late September 480 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Battle" && /late September 480 BCE/.test(document.querySelector("#cpgBack .dt .dt-v").textContent)));
+  check("gr-430 quotes Plutarch's sea breeze (Themistocles 14)", /breeze fresh from the sea/.test(sa.quote), sa.quote.slice(0, 60));
+  check("gr-430's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Battle_of_Salamis_battle_order/.test(sa.img), sa.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const saMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-430's map names Salamis, Psyttaleia, Mount Aegaleus, Athens, Phalerum, Piraeus, Megara, Aegina and the Isthmus", ["Salamis", "Psyttaleia", "Mount Aegaleus", "Athens", "Phalerum", "Piraeus", "Megara", "Aegina", "Isthmus of Corinth"].every((x) => saMap.includes(x)), JSON.stringify(saMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
