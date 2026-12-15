@@ -61,6 +61,8 @@
         society not; Athens, the Piraeus and Laurion on a plain map; a 960px picture.
      gr-521 (Peloponnesian War): the war year by year as a table, which cites the four sources nothing cited; the oracle dots replaced by the war's
         places; Cyrus the Younger a new term, Cyrus the Great off; Megara opens the decree; the tribute list instead of gr-534's Pericles.
+     gr-522 (Thucydides): his life as a table, from his deme of Halimus to his death, Rood (uncited before) now cited; the background 5 + 5;
+        gold off; Athens with Halimus, Thasos, Eion and Amphipolis; the inscribed Naples double herm.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -364,6 +366,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const pwMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-521's map names Plataea, Sphacteria, Amphipolis, Decelea and Aegospotami, and no oracle", ["Plataea", "Sphacteria", "Amphipolis", "Decelea", "Aegospotami"].every((x) => pwMap.includes(x)) && !pwMap.some((x) => /Delphi|Dodona|Didyma/.test(x)), JSON.stringify(pwMap));
+
+  await open("gr-522");
+  const tu = await facts();
+  check("gr-522 has his life, his birth first and his death last", tu.label === "His life" && tu.rows.length === 9 && /^Born/.test(tu.rows[0][1]) && /^Death/.test(tu.rows[8][1]) && tu.cellFn >= 12, JSON.stringify(tu.rows.map((r) => r[0])));
+  check("…its cells link the plague, Thasos, Eion, Amphipolis and Brasidas", ["Plague_of_Athens", "Thasos", "Eion", "Amphipolis", "Brasidas"].every((k) => tu.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(tu.cellLinks));
+  check("gr-522's gold-mining rights link no metal", !tu.links.some((x) => /=Gold$/.test(x)) && tu.links.includes("Thasos=Thasos"), JSON.stringify(tu.links));
+  check("gr-522's picture is the inscribed double herm", /Herodotus_and_Thucydides\.jpg$/.test(tu.img), tu.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const tuMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-522's map names Athens, Thasos, Eion and Amphipolis", ["Athens", "Thasos", "Eion", "Amphipolis"].every((x) => tuMap.includes(x)), JSON.stringify(tuMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
