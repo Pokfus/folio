@@ -631,6 +631,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Old Comedy: Oldest surviving | 425 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897),… (`gr-606`) |
 | Aristophanes: First play | 427 BCE | [G. E. L. C.], “Aristophanes,” in A Dictionary of Greek and Roman Biography and… (`gr-607`) |
 | Aristophanes: Last surviving | 388 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897),… (`gr-607`) |
+| Aristophanes: Plays | Banqueters 427, Babylonians 426, Acharnians 425, Knights 424, Clouds 423, Wasps 422, Peace 421, Birds 414, Lysistrata and Thesmophoriazusae 411, Frogs 405, Ecclesiazusae 392, Wealth 388 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897), chronological table (`gr-607`) |
 | Clouds: Staged | 423 BCE | Alan H. Sommerstein, review of Aristophanes and the Cloak of Comedy: Affect, Aesthetics,… (`gr-608`) |
 | Lysistrata: Staged | 411 BCE | Peter Thonemann, “Lysimache and Lysistrata,” Journal of Hellenic Studies 140 (2020):… (`gr-609`) |
 | Frogs: Staged | 405 BCE | Carlo Ferdinando Russo, “The Revision of Aristophanes’ Frogs,” Greece & Rome 13, no. 1… (`gr-610`) |

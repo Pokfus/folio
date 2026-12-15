@@ -73,6 +73,8 @@
         the prophet link nothing; Thebes with Argos and Athens; the 960px picture.
      gr-600 (Euripides): his life and dated plays as a table, the play names italic outside their links and Orestes linking nothing;
         the Parian Marble and the battle of Salamis linked; Salamis with Athens and Pella; the 960px picture.
+     gr-607 (Aristophanes): his plays year by year as a table, Babylonians and Acharnians linking nothing; the Lysistrata quotation;
+        the oligarchy of 411 linked to the Four Hundred, citizenship to nothing; Athens with Acharnae and Aegina; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -439,6 +441,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const euMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-600's map names Salamis, Athens and Pella", ["Salamis", "Athens", "Pella"].every((x) => euMap.includes(x)), JSON.stringify(euMap));
+
+  await open("gr-607");
+  const ar = await facts();
+  check("gr-607 has his plays year by year, 427 to 388 BCE", ar.label === "His plays, year by year" && ar.rows.length === 12 && ar.rows[0][0] === "427 BCE" && ar.rows[11][0] === "388 BCE" && ar.cellFn >= 12, JSON.stringify(ar.rows.map((r) => r[0])));
+  check("…its cells link Callistratus, Cleon, Clouds, Birds, Frogs and Wealth, never Babylon or Acharnae", ["Callistratus_(comic_poet)", "Cleon", "Clouds_(play)", "Birds_(play)", "Frogs_(play)", "Plutus_(play)"].every((k) => ar.cellLinks.some((x) => x.endsWith("=" + k))) && !ar.cellLinks.some((x) => /=(Babylon|Acharnae)$/.test(x)), JSON.stringify(ar.cellLinks));
+  check("gr-607 links the oligarchy of 411 to the Four Hundred and citizenship to nothing", ar.links.includes("oligarchy of 411 BCE=Four_Hundred") && !ar.links.some((x) => /=Citizenship$/.test(x)), JSON.stringify(ar.links));
+  check("gr-607's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Bust_of_Aristophanes/.test(ar.img), ar.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const arMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-607's map names Athens, Acharnae and Aegina", ["Athens", "Acharnae", "Aegina"].every((x) => arMap.includes(x)), JSON.stringify(arMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
