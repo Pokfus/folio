@@ -67,6 +67,8 @@
         dates; the masks and the library at Alexandria linked; the 960px picture.
      gr-591 (Aeschylus): his life as a table, his battles and his plays linked; Sutton and Leach, uncited before, now cited; Marathon linked,
         the tortoise not; Eleusis and Gela with Athens, his battles, Syracuse and Catana; the 960px picture.
+     gr-595 (Sophocles): his life as a table, his offices linked; Renberg, uncited before, now cited; the birth c. 497 BCE as in the prose;
+        Athens with Colonus and Samos; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -400,6 +402,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const aesMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-591's map names Eleusis, Gela, Syracuse and Catana", ["Eleusis", "Gela", "Syracuse", "Catana"].every((x) => aesMap.includes(x)), JSON.stringify(aesMap));
+
+  await open("gr-595");
+  const sph = await facts();
+  check("gr-595 has his life, his birth at Colonus first and the honours after his death last", sph.label === "His life" && sph.rows.length === 8 && /Colonus/.test(sph.rows[0][1]) && sph.rows[7][0] === "After his death" && sph.cellFn >= 14, JSON.stringify(sph.rows.map((r) => r[0])));
+  check("…its cells link the treasurers, the general's office, Samos, the proboulos and his grandson", ["Hellenotamiai", "Strategos", "Samos", "Proboulos", "Sophocles_the_Younger", "Oedipus_at_Colonus"].every((k) => sph.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sph.cellLinks));
+  check("gr-595's number section gives the birth as c. 497 BCE", await page.evaluate(() => /c\. 497 BCE/.test((document.querySelector("#cpgBack .dt") || {}).textContent || "") && !/496/.test((document.querySelector("#cpgBack .dt") || {}).textContent || "")), "");
+  check("gr-595's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Sophocles_Musei_Capitolini/.test(sph.img), sph.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const sphMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-595's map names Athens, Colonus and Samos", ["Athens", "Colonus", "Samos"].every((x) => sphMap.includes(x)), JSON.stringify(sphMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
