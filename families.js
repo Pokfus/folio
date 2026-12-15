@@ -14,9 +14,11 @@
                      someone else's tree recorded, and the section says so
        note          one short phrase about the person, shown under the name
        k             the glossary term the name opens; only an explicit key links (two people may share a name)
+       src           the family `sources` (0-based indices) whose CITED PASSAGE names this person, read off the passage, never guessed;
+                     drawn as footnote markers behind the name (2026-12-15, on request). Absent where no cited passage names them
      unions:  [{ a, b, kind: "married" | "partner", note }] — a couple who did not marry and had children needs no row: the shared child joins them
      notes:   [{ about: [ids], text }] — where the ancient sources disagree; shown when one of `about` is in focus
-     sources: the family's own citations (the cards' footnotes number the card's sources, not these) */
+     sources: the family's own citations, listed in the card's Sources section; each person's `src` points into this list */
 window.FAMILIES = {
 "greek-gods": {
   "title": "The Greek gods",
@@ -78,21 +80,21 @@ window.FAMILIES = {
 "thebes": {
   "title": "The royal house of Thebes",
   "people": {
-    "labdacus": {"n":"Labdacus","k":"Labdacus"},
-    "menoeceus": {"n":"Menoeceus","k":"Menoeceus"},
-    "laius": {"n":"Laius","k":"Laius","parents":["labdacus"]},
-    "jocasta": {"n":"Jocasta","k":"Jocasta","parents":["menoeceus"],"note":"called Epicaste in Homer"},
-    "polybus": {"n":"Polybus","k":"Polybus_of_Corinth","note":"king of Corinth"},
-    "oedipus": {"n":"Oedipus","k":"Oedipus","parents":["laius","jocasta"],"adopted":["polybus"],"full":true},
-    "euryganeia": {"n":"Euryganeia","k":"Euryganeia","note":"daughter of Hyperphas, in the Oedipodea"},
-    "eteocles": {"n":"Eteocles","k":"Eteocles","parents":["oedipus","jocasta"]},
-    "polynices": {"n":"Polynices","k":"Polynices","parents":["oedipus","jocasta"]},
-    "antigone": {"n":"Antigone","k":"Antigone","parents":["oedipus","jocasta"]},
-    "ismene": {"n":"Ismene","k":"Ismene","parents":["oedipus","jocasta"]},
-    "thersander": {"n":"Thersander","k":"Thersander_(Epigoni)","parents":["polynices"]},
-    "adrastus": {"n":"Adrastus","parents":["polynices"]},
-    "timeas": {"n":"Timeas","parents":["polynices"]},
-    "laodamas": {"n":"Laodamas","parents":["eteocles"]}
+    "labdacus": {"n":"Labdacus","k":"Labdacus","src":[2]},
+    "menoeceus": {"n":"Menoeceus","k":"Menoeceus","src":[0,3]},
+    "laius": {"n":"Laius","k":"Laius","parents":["labdacus"],"src":[0,2,3]},
+    "jocasta": {"n":"Jocasta","k":"Jocasta","parents":["menoeceus"],"note":"called Epicaste in Homer","src":[0,1,3]},
+    "polybus": {"n":"Polybus","k":"Polybus_of_Corinth","note":"king of Corinth","src":[0]},
+    "oedipus": {"n":"Oedipus","k":"Oedipus","parents":["laius","jocasta"],"adopted":["polybus"],"full":true,"src":[0,1,3,4]},
+    "euryganeia": {"n":"Euryganeia","k":"Euryganeia","note":"daughter of Hyperphas, in the Oedipodea","src":[0,3]},
+    "eteocles": {"n":"Eteocles","k":"Eteocles","parents":["oedipus","jocasta"],"src":[0,2,3]},
+    "polynices": {"n":"Polynices","k":"Polynices","parents":["oedipus","jocasta"],"src":[0,2,3,4]},
+    "antigone": {"n":"Antigone","k":"Antigone","parents":["oedipus","jocasta"],"src":[0]},
+    "ismene": {"n":"Ismene","k":"Ismene","parents":["oedipus","jocasta"],"src":[0]},
+    "thersander": {"n":"Thersander","k":"Thersander_(Epigoni)","parents":["polynices"],"src":[2,3,4]},
+    "adrastus": {"n":"Adrastus","parents":["polynices"],"src":[4]},
+    "timeas": {"n":"Timeas","parents":["polynices"],"src":[4]},
+    "laodamas": {"n":"Laodamas","parents":["eteocles"],"src":[2,3]}
   },
   "unions": [
     {"a":"oedipus","b":"jocasta","kind":"married","note":"his mother"},
@@ -236,11 +238,11 @@ window.FAMILIES = {
 "uruk-kings": {
   "title": "The early kings of Uruk",
   "people": {
-    "lugalbanda": {"n":"Lugalbanda","k":"Lugalbanda","note":"divine hero, king of Uruk"},
-    "ninsun": {"n":"Ninsun","k":"Ninsun","note":"goddess"},
-    "gilgamesh": {"n":"Gilgamesh","k":"Gilgamesh","parents":["lugalbanda","ninsun"],"full":true,"note":"king of Uruk"},
-    "ur-nungal": {"n":"Ur-Nungal","parents":["gilgamesh"],"note":"king of Uruk, also read Ur-lugal"},
-    "utul-kalamma": {"n":"Utul-kalamma","parents":["ur-nungal"],"note":"king of Uruk"}
+    "lugalbanda": {"n":"Lugalbanda","k":"Lugalbanda","note":"divine hero, king of Uruk","src":[0,1,2]},
+    "ninsun": {"n":"Ninsun","k":"Ninsun","note":"goddess","src":[0,1,2]},
+    "gilgamesh": {"n":"Gilgamesh","k":"Gilgamesh","parents":["lugalbanda","ninsun"],"full":true,"note":"king of Uruk","src":[0,1,2]},
+    "ur-nungal": {"n":"Ur-Nungal","parents":["gilgamesh"],"note":"king of Uruk, also read Ur-lugal","src":[0]},
+    "utul-kalamma": {"n":"Utul-kalamma","parents":["ur-nungal"],"note":"king of Uruk","src":[0]}
   },
   "unions": [
     {"a":"lugalbanda","b":"ninsun","kind":"married"}
@@ -257,16 +259,16 @@ window.FAMILIES = {
 "egyptian-gods": {
   "title": "The Egyptian gods of Heliopolis",
   "people": {
-    "shu": {"n":"Shu","k":"Shu_(Egyptian_god)","note":"god of air"},
-    "tefnut": {"n":"Tefnut","k":"Tefnut","note":"goddess of moisture"},
-    "geb": {"n":"Geb","k":"Geb","parents":["shu","tefnut"],"note":"god of the earth"},
-    "nut": {"n":"Nut","k":"Nut_(goddess)","parents":["shu","tefnut"],"note":"goddess of the sky"},
-    "osiris": {"n":"Osiris","k":"Osiris","parents":["geb","nut"],"note":"god of the dead"},
-    "isis": {"n":"Isis","k":"Isis","parents":["geb","nut"]},
-    "set": {"n":"Set","k":"Set_(deity)","parents":["geb","nut"]},
-    "nephthys": {"n":"Nephthys","k":"Nephthys","parents":["geb","nut"]},
-    "horus": {"n":"Horus","k":"Horus","parents":["osiris","isis"]},
-    "anubis": {"n":"Anubis","k":"Anubis","parents":["osiris","nephthys"],"full":true,"note":"in Plutarch's account"}
+    "shu": {"n":"Shu","k":"Shu_(Egyptian_god)","note":"god of air","src":[1,2]},
+    "tefnut": {"n":"Tefnut","k":"Tefnut","note":"goddess of moisture","src":[1,2]},
+    "geb": {"n":"Geb","k":"Geb","parents":["shu","tefnut"],"note":"god of the earth","src":[0,1,2]},
+    "nut": {"n":"Nut","k":"Nut_(goddess)","parents":["shu","tefnut"],"note":"goddess of the sky","src":[0,1,2]},
+    "osiris": {"n":"Osiris","k":"Osiris","parents":["geb","nut"],"note":"god of the dead","src":[0,1,2]},
+    "isis": {"n":"Isis","k":"Isis","parents":["geb","nut"],"src":[0,1,2]},
+    "set": {"n":"Set","k":"Set_(deity)","parents":["geb","nut"],"src":[0,1,2]},
+    "nephthys": {"n":"Nephthys","k":"Nephthys","parents":["geb","nut"],"src":[0,1,2]},
+    "horus": {"n":"Horus","k":"Horus","parents":["osiris","isis"],"src":[0]},
+    "anubis": {"n":"Anubis","k":"Anubis","parents":["osiris","nephthys"],"full":true,"note":"in Plutarch's account","src":[0]}
   },
   "unions": [{"a":"geb","b":"nut","kind":"married","note":"brother and sister"},{"a":"osiris","b":"isis","kind":"married"},{"a":"set","b":"nephthys","kind":"married"}],
   "notes": [{"about":["anubis","osiris","nephthys"],"text":"Plutarch makes Anubis the son of Nephthys by Osiris, who took her for Isis; Nephthys, the wife of Set, exposed the child for fear of him, and Isis found him with the help of dogs. Plutarch also gives the five children of Rhea (Nut) different fathers, where the Heliopolitan genealogy makes Geb the father of all four."}],

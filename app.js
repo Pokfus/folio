@@ -49420,7 +49420,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const g = famGraph(fid);
     if (!g || !g.P[home]) { sec.remove(); return; }
     sec.classList.add("fx-ready");
-    try { famCiteSources(sec, cardId); } catch (err) {}
+    let cite = null;
+    try { cite = famCiteSources(sec, cardId); } catch (err) {}
+    /* each person's own citations stand BEHIND THEIR NAME (2026-12-15, on request: "put the proper source citations behind the right
+       names"): families.js `src` lists the family sources whose cited passage names that person, mapped to their numbers in the card's
+       Sources section; a person with none, or a surface with no Sources list, gets no marker */
+    const fnFor = (id) => (!cite || !g.P[id] ? "" : (g.P[id].src || []).map((i) => cite.nums[i]).filter((n) => n > 0)
+      .filter((n, i, a) => a.indexOf(n) === i).map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join(""));
     const box = sec.querySelector(".fx");
     box.removeAttribute("aria-busy");
     const P = g.P;
@@ -49431,7 +49437,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const farOf = (x) => g.edges.filter((e) => e.a === x && e.t === "far");
     const union = (a, b) => g.unions[a + "|" + b] || null;
     const btn = (id, cls, sub, extra) => '<button type="button" class="fx-n' + (cls ? " " + cls : "") + (id === home && hist[hist.length - 1] !== home ? " fx-home" : "") + '" data-fx="' + esc(id) + '">' +
-      '<span class="fx-nm">' + esc(extra && extra.label != null ? extra.label : nm(id)) + "</span>" + (sub ? '<span class="fx-sb">' + esc(sub) + "</span>" : "") + (extra && extra.more ? '<span class="fx-more">' + esc(extra.more) + "</span>" : "") + "</button>";
+      '<span class="fx-nm">' + esc(extra && extra.label != null ? extra.label : nm(id)) + fnFor(id) + "</span>" + (sub ? '<span class="fx-sb">' + esc(sub) + "</span>" : "") + (extra && extra.more ? '<span class="fx-more">' + esc(extra.more) + "</span>" : "") + "</button>";
     const draw = (anim) => {
       const x = hist[hist.length - 1], p = P[x];
       // the line above: who this is, to the card's subject
@@ -49488,12 +49494,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<div class="fx-row fx-par">' + pr + "</div>" +
           '<div class="fx-row fx-mid"><div class="fx-side fx-l">' + (sib.length ? '<span class="fx-k">Siblings</span>' + sib.map((s) => btn(s, "fx-small")).join("") : "") + "</div>" +
             /* the focus is not a button (a click on it went nowhere); its name is the glossary link where the person has a term */
-            '<div class="fx-n fx-focus" tabindex="-1"><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + "</span></div>" +
+            '<div class="fx-n fx-focus" tabindex="-1"><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + fnFor(x) + "</span></div>" +
             '<div class="fx-side fx-r">' + (wed.length ? '<span class="fx-k">Married</span>' + wed.map(([b, u]) => btn(b, "fx-small", u.note || "", { label: "= " + nm(b) })).join("") : "") + "</div></div>" +
           (kidsHTML ? '<div class="fx-row fx-down">' + kidsHTML + "</div>" : '<div class="fx-row fx-down"><span class="fx-empty">no children recorded</span></div>') +
         "</div></div>" +
         notes + (p.full ? "" : '<p class="fx-partial">Only the relations recorded in this family so far are shown for ' + esc(p.n) + ".</p>");   // the family's sources are in the card's own Sources section (famCiteSources)
       setupTooltips(box);
+      if (cite) wireFootnotes(cite.root);   // number the names' markers against the card's Sources list
       box.querySelectorAll("[data-kin]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); openCardPeek(b.dataset.kin); }));
       lines = famLines(box);
       /* a family wider than the card scrolls inside it — and opens with the FOCUS in the middle, not the left edge (a phone showed the
@@ -49562,9 +49569,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const t = document.createElement("div"); t.innerHTML = sourcesHTML(list);
       if (t.firstElementChild) note.replaceWith(t.firstElementChild);
     }
-    const label = sec.querySelector(":scope > .label");
-    if (label && !label.querySelector("sup.fn")) label.insertAdjacentHTML("beforeend", fam.map((s) => '<sup class="fn" data-fn="' + (list.indexOf(s) + 1) + '"></sup>').join(""));
+    /* the markers go behind the people's names, not on the Family label (2026-12-15, on request): famMount draws them from `nums`,
+       a family source's index → its number in the card's list (the family's raw list, so families.js `src` indices hold) */
+    const F = (window.FAMILIES || {})[sec.dataset.fam], all = normSources(F && F.sources), nums = all.map((s) => list.indexOf(s) + 1);
     wireFootnotes(root);
+    return { root, nums };
   }
   /* the lines: measured after layout, an SVG under the names (redrawn on resize) */
   function famLines(box) {

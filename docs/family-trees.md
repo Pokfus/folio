@@ -42,8 +42,10 @@ window.FAMILIES = {
   recorded, and the section says so in a line under the tree.
 - `sources` are the family's own citations. Since 2026-12-12 (on request) they are listed in the CARD'S OWN Sources section, after the
   card's sources and the borders', never under the tree: `cardFamilySources` → `cardSourcesShown`, a source the card already cites listed
-  once, and the Family label carries their markers (`famCiteSources`, which redraws the Sources section in place when `families.js` lands
-  after the back). Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
+  once (`famCiteSources`, which redraws the Sources section in place when `families.js` lands after the back). **The markers stand
+  behind the NAMES, not on the Family label** (2026-12-15, on request: "put the proper source citations behind the right names"): a person's
+  `src` lists the family sources whose cited passage names them — read off each passage, never guessed — and `famMount` draws each as a
+  `sup.fn` inside the name (`fnFor`, numbered against the card's list); a person no cited passage names has none. Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
   `adopted` — researched against the sources, never from memory. Never name a modern scholar in a note.
 - **One family is one connected group.** If a new tree shares a person with an existing family, it goes INTO that family (Claudius's
   grandfather Mark Antony is Cleopatra's partner, so the Ptolemies and the Julio-Claudians are one family). Never copy a person into a
