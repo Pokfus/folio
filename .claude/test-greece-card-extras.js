@@ -34,6 +34,8 @@
         Samos to Croton and Metapontum; a 960px picture.
      gr-403 (Battle of Marathon): the campaign step by step as a table; the number section late summer 490 BCE (the day is disputed); the Suda's
         cavalry tradition cited; Datis and Artaphernes linked apart; Marathon with Eretria, Athens, Plataea, Cape Sunium and Sparta; a 960px picture.
+     gr-422 (Battle of Thermopylae): the seven days as a table; the number section the year only; the three sources the Overview alone
+        cited now cited in the prose; arrowheads unlinked; Thermopylae with Artemisium, Trachis, Thespiae, Thebes, Athens and Sparta; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -225,6 +227,19 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const maMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-403's map names Marathon, Eretria, Athens, Plataea, Cape Sunium and Sparta", ["Marathon", "Eretria", "Athens", "Plataea", "Cape Sunium", "Sparta"].every((x) => maMap.includes(x)), JSON.stringify(maMap));
+
+  await open("gr-422");
+  const th = await facts();
+  check("gr-422 has the seven days, Xerxes waiting first and the last fight last", th.label === "The seven days" && th.rows.length === 7 && th.rows[0][0] === "Days 1–4" && th.rows[6][0] === "Day 7" && th.cellFn >= 7, JSON.stringify(th.rows.map((r) => r[0])));
+  const thDt = await page.evaluate(() => [...document.querySelectorAll(".dt .dt-v")].map((e) => e.textContent.replace(/\d+$/, "").trim()));
+  check("gr-422's number section gives the year only (the days are disputed)", JSON.stringify(thDt) === JSON.stringify(["480 BCE"]), JSON.stringify(thDt));
+  check("gr-422's arrowheads link nothing", !th.links.some((x) => /=Arrowhead$/.test(x)), JSON.stringify(th.links));
+  check("gr-422 quotes the epitaphs (Herodotus 7.228)", /go tell the Spartans/.test(th.quote), th.quote.slice(0, 60));
+  check("gr-422's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Thermopylae_panorama_1/.test(th.img), th.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const thMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-422's map names Thermopylae, Cape Artemisium, Trachis, Thespiae, Thebes, Athens and Sparta", ["Thermopylae", "Cape Artemisium", "Trachis", "Thespiae", "Thebes", "Athens", "Sparta"].every((x) => thMap.includes(x)), JSON.stringify(thMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
