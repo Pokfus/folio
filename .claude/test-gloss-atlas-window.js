@@ -95,7 +95,7 @@ async function goldShare(page, key) {
     const { page, errors } = await openPopup(ctx, "wh-016", "Tanzania");
     const s = await hostState(page, "Tanzania");
     check("the popup carries a window on the engine", s.host && s.engine === "v2", s.engine);
-    check("the card windows' buttons: zoom in, zoom out, recentre, relief, biomes (no globe button)", s.buttons === "in,out,home,relief,biome", String(s.buttons));
+    check("the card windows' buttons: zoom in, zoom out, recentre, relief, biomes, full screen (no globe button)", s.buttons === "in,out,home,relief,biome,full", String(s.buttons));
     check("the highlight is Tanzania's face and nothing else", s.probe && s.probe.hl.length === 1 && s.probe.hl[0].ids.join() === "adm0:tza" && !s.probe.year, JSON.stringify(s.probe && s.probe.hl.map((h) => h.ids)));
     check("the name is drawn, and only the name", s.boxes && s.boxes.names.length === 1 && s.boxes.names[0].text === "Tanzania" && s.boxes.marks.length === 0, JSON.stringify(s.boxes && s.boxes.names.map((n) => n.text)));
     check("the bar keeps the Atlas pin", s.pin);
@@ -134,7 +134,7 @@ async function goldShare(page, key) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     const { page, errors } = await openPopup(ctx, "wh-016", "Olduvai_Gorge");
     const s = await hostState(page, "Olduvai_Gorge");
-    check("Olduvai Gorge: a window with its buttons, no highlight", s.host && s.engine === "v2" && s.buttons === "in,out,home,relief,biome" && s.probe && s.probe.hl.length === 0, s.engine);
+    check("Olduvai Gorge: a window with its buttons, no highlight", s.host && s.engine === "v2" && s.buttons === "in,out,home,relief,biome,full" && s.probe && s.probe.hl.length === 0, s.engine);
     check("the gold mark and its name, nothing else", s.boxes && s.boxes.marks.length === 1 && s.boxes.names.length === 1 && s.boxes.names[0].text === "Olduvai Gorge", JSON.stringify(s.boxes && { m: s.boxes.marks.length, n: s.boxes.names.map((n) => n.text) }));
     // the square is a present-day national capital's alone (2026-11-16, on request): a site is the circle
     check("…the circle, not the square (a site is no capital)", s.boxes && s.boxes.marks.length === 1 && s.boxes.marks[0].kind === "dot", JSON.stringify(s.boxes && s.boxes.marks.map((m) => m.kind)));
@@ -160,7 +160,7 @@ async function goldShare(page, key) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     const { page, errors } = await openPopup(ctx, "wh-498", "Byzantine_Empire");
     const s0 = await hostState(page, "Byzantine_Empire");
-    check("the Byzantine Empire: a window on the engine, with its buttons", s0.host && s0.engine === "v2" && s0.buttons === "in,out,home,relief,biome", s0.engine);
+    check("the Byzantine Empire: a window on the engine, with its buttons", s0.host && s0.engine === "v2" && s0.buttons === "in,out,home,relief,biome,full", s0.engine);
     const ok = await settle(page, "Byzantine_Empire", 240000);
     const s = await hostState(page, "Byzantine_Empire");
     check("the whole history lands and the window settles", ok && s.settled);
@@ -176,7 +176,7 @@ async function goldShare(page, key) {
     const r2 = await openPopup(ctx2, "cnh-046", "Yangshao_culture");
     const ok2 = await settle(r2.page, "Yangshao_culture", 240000);
     const s2 = await hostState(r2.page, "Yangshao_culture");
-    check("the Yangshao culture: at −4000, its presence alone (peoples all, peopleOnly pol:yangshao), settled", ok2 && s2.probe && s2.probe.year === -4000 && s2.probe.layers.peoples === "all" && s2.probe.layers.peopleOnly === "pol:yangshao" && s2.buttons === "in,out,home,relief,biome", JSON.stringify(s2.probe && s2.probe.layers));
+    check("the Yangshao culture: at −4000, its presence alone (peoples all, peopleOnly pol:yangshao), settled", ok2 && s2.probe && s2.probe.year === -4000 && s2.probe.layers.peoples === "all" && s2.probe.layers.peopleOnly === "pol:yangshao" && s2.buttons === "in,out,home,relief,biome,full", JSON.stringify(s2.probe && s2.probe.layers));
     allErrors.push(...r2.errors); await ctx2.close();
   }
 
@@ -185,7 +185,7 @@ async function goldShare(page, key) {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
     const { page, errors } = await openPopup(ctx, "wh-016", "Tanzania");
     const s = await hostState(page, "Tanzania");
-    check("the sheet carries the window, with its buttons", s.host && s.engine === "v2" && s.buttons === "in,out,home,relief,biome", s.engine);
+    check("the sheet carries the window, with its buttons", s.host && s.engine === "v2" && s.buttons === "in,out,home,relief,biome,full", s.engine);
     const dy0 = await page.evaluate(() => document.querySelector('.gloss-win[data-k="Tanzania"]').style.getPropertyValue("--gs-dy") || "0px");
     const cv = await page.$(SEL("Tanzania") + " .gloss-atlas .mc-canvas"); await cv.scrollIntoViewIfNeeded(); await sleep(200); const bb = await cv.boundingBox();   // the window sits below the description: the body scrolls to it
     await page.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2); await page.mouse.down(); await page.mouse.move(bb.x + bb.width / 2 + 10, bb.y + bb.height / 2 + 60, { steps: 8 }); await page.mouse.up(); await sleep(400);
@@ -208,7 +208,7 @@ async function goldShare(page, key) {
     const ctx = await b2.newContext({ viewport: { width: 1280, height: 800 } });
     const { page, errors } = await openPopup(ctx, "wh-016", "Olduvai_Gorge");
     const s = await hostState(page, "Olduvai_Gorge");
-    check("a point term's window runs on the still renderer: zoom and recentre, no relief button", s.host && s.engine === "v2-2d" && s.buttons === "in,out,home", s.engine);
+    check("a point term's window runs on the still renderer: zoom and recentre, no relief button", s.host && s.engine === "v2-2d" && s.buttons === "in,out,home,full", s.engine);
     await page.click(SEL("Olduvai_Gorge") + " .gloss-close"); await sleep(300);
     allErrors.push(...errors);
     const r2 = await openPopup(ctx, "wh-498", "Byzantine_Empire");

@@ -4,7 +4,7 @@
    Guards `mountScope` / `sibFor` in atlas/atlas-windows.js. Also checks a person's birth and death places (`locator.also` with a role) are drawn
    and named on wh-380. Since 2026-11-19 also: a studied sea (the Aegean, gr-001) is a name and never a dot, a studied mountain (Olympus, gr-905) is the peak triangle
    on every other Greek card's window, "Discovered!" stands after the section's heading (not over the switch), and at night the chosen half of the switch wears the
-   relief button's pressed colours. Uses playwright (NODE_PATH, as CI). */
+   relief button's pressed colours. Since 2026-12-15: Card is always the default (nothing remembered), and every window's full-screen button and X (`mountFull`). Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
 const ROOT = path.join(__dirname, "..");
@@ -40,31 +40,40 @@ const srv = http.createServer((rq, rs) => {
   await up("rm-008");
   for (let i = 0; i < 3; i++) { await page.click('.card-loc [data-mc="out"]'); await page.waitForTimeout(400); }   // out to the whole of Italy and Greece
   await page.waitForTimeout(1500);
+  const a0 = await state();
+  check("a card window carries the scope switch, Card and Collection, Card on (Card is always the default, 2026-12-15)", !!a0.scope && a0.scope.join() === "card*,col", JSON.stringify(a0.scope));
+  await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);
+  await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
+  await page.waitForTimeout(1500);
   const a = await state();
-  check("a card window carries the scope switch, Card and Collection, Collection on", !!a.scope && a.scope.join() === "card,col*", JSON.stringify(a.scope));
+  check("Collection can be chosen", a.scope.join() === "card,col*" && a.marks >= a0.marks, a0.marks + " → " + a.marks);
   await up("gr-008"); await page.waitForTimeout(800);
+  check("a new window opens on Card again, whatever the last one chose", (await state()).scope.join() === "card*,col");
+  await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);
+  await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
+  await page.waitForTimeout(1500);
   const g0 = await state();
   await page.click(".card-loc .mc-scope [data-scope=card]"); await page.waitForTimeout(1500);
   await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
   await page.waitForTimeout(1500);
   const gCard = await state();
   check("Card shows fewer places than Collection on a Greek card (the other studied Greek places gone)", gCard.marks < g0.marks && gCard.names.length < g0.names.length, g0.marks + " marks, " + g0.names.length + " names → " + gCard.marks + ", " + gCard.names.length);
-  await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(800);
   await up("rm-008");
   for (let i = 0; i < 3; i++) { await page.click('.card-loc [data-mc="out"]'); await page.waitForTimeout(400); }
   await page.waitForTimeout(1500);
+  await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);
   await page.click(".card-loc .mc-scope [data-scope=card]"); await page.waitForTimeout(1500);
   await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
   await page.waitForTimeout(1500);
   const bCard = await state();
   check("Card is chosen, and draws no more than Collection", bCard.marks <= a.marks && bCard.scope.join() === "card*,col", a.marks + " → " + bCard.marks);
-  check("…and the choice is remembered", await page.evaluate(() => localStorage.getItem("folio.atlasWinScope")) === "card");
+  check("…and nothing is remembered (no per-viewer key)", await page.evaluate(() => localStorage.getItem("folio.atlasWinScope")) === null);
   await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);
   const c = await state();
   check("Collection again shows the collection's places", c.marks === a.marks, a.marks + " vs " + c.marks);
-  await page.evaluate(() => localStorage.setItem("folio.atlasWinScope", "all"));
+  await page.evaluate(() => localStorage.setItem("folio.atlasWinScope", "col"));
   await up("rm-008"); await page.waitForTimeout(800);
-  check("a stored \"all\" of the old switch reads as Collection", (await state()).scope.join() === "card,col*");
+  check("a stored choice of the old switch is ignored: Card", (await state()).scope.join() === "card*,col");
   await up("wh-380");
   const d = await state();
   check("a person's window names the birth and the death places", d.names.indexOf("Lumbini") >= 0 && d.names.indexOf("Kushinagar") >= 0, d.names.join(", "));
@@ -72,6 +81,7 @@ const srv = http.createServer((rq, rs) => {
   check("the switch sits in the top-left corner", ws.left < 20 && ws.top < 20, JSON.stringify(ws));
   // a Greek card near both: the Aegean Sea is its name alone (no mark under or beside it), Mount Olympus the peak triangle
   await up("gr-140");
+  await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);   // the other studied places are Collection's
   await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
   await page.waitForTimeout(2000);
   const g = await page.evaluate(() => { const bx = document.querySelector(".card-loc .map-card")._folioMap.boxes(); return { names: bx.names, marks: bx.marks, dropped: bx.dropped }; });
@@ -91,6 +101,21 @@ const srv = http.createServer((rq, rs) => {
     const a = getComputedStyle(on), p = getComputedStyle(probe), r = { bg: a.backgroundColor, fg: a.color, wantBg: p.backgroundColor, wantFg: p.color }; probe.remove(); document.body.classList.remove("night"); return r;
   });
   check("at night the chosen scope wears the relief button's pressed colours (card ground, indigo ink), not white", night.bg === night.wantBg && night.fg === night.wantFg, JSON.stringify(night));
+  // FULL SCREEN (2026-12-15): the column's last button fills the screen; an X top right closes it; Escape closes too
+  const fs0 = await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"), b = h.querySelector(".mc-zoom .mc-full-btn"), x = h.querySelector(".mc-full-x"); return { btn: !!b && b === h.querySelector(".mc-zoom").lastElementChild, xHidden: !!x && x.hidden }; });
+  check("a card window has a full-screen button, the last of its column, and the X hidden", fs0.btn && fs0.xHidden, JSON.stringify(fs0));
+  await page.click(".card-loc .mc-full-btn"); await page.waitForTimeout(1200);
+  const fs1 = await page.evaluate(() => { const h = document.querySelector(".map-card.mc-full"); if (!h) return null; const r = h.getBoundingClientRect(), cv = h.querySelector(".mc-canvas").getBoundingClientRect(), x = h.querySelector(".mc-full-x"), xr = x.getBoundingClientRect(); return { w: r.width, h: r.height, cvH: cv.height, vw: innerWidth, vh: innerHeight, x: !x.hidden, xRight: innerWidth - xr.right, xTop: xr.top, btnShown: getComputedStyle(h.querySelector(".mc-full-btn")).display !== "none", scroll: getComputedStyle(document.documentElement).overflow, scopeOn: h.querySelector(".mc-scope button.on").dataset.scope }; });
+  check("full screen fills the viewport with the map", !!fs1 && Math.abs(fs1.w - fs1.vw) < 2 && Math.abs(fs1.h - fs1.vh) < 2 && fs1.cvH > fs1.vh * 0.9, JSON.stringify(fs1));
+  check("…with the X in the top right and the full-screen button gone", !!fs1 && fs1.x && fs1.xRight < 20 && fs1.xTop < 20 && !fs1.btnShown, JSON.stringify(fs1));
+  check("…and the page under it does not scroll", !!fs1 && fs1.scroll === "hidden", JSON.stringify(fs1));
+  await page.screenshot({ path: process.env.FOLIO_SHOT || "/tmp/folio-fullscreen.png" }).catch(() => {});
+  await page.click(".map-card.mc-full .mc-full-x"); await page.waitForTimeout(800);
+  const fs2 = await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); return { full: h.classList.contains("mc-full"), xHidden: h.querySelector(".mc-full-x").hidden, cvH: h.querySelector(".mc-canvas").getBoundingClientRect().height, inCard: !!h.closest(".card-loc") }; });
+  check("the X closes full screen and the window is back in the card", !fs2.full && fs2.xHidden && fs2.cvH < 400 && fs2.inCard, JSON.stringify(fs2));
+  await page.click(".card-loc .mc-full-btn"); await page.waitForTimeout(800);
+  await page.keyboard.press("Escape"); await page.waitForTimeout(800);
+  check("Escape closes full screen too", await page.evaluate(() => !document.querySelector(".map-card.mc-full")));
   check("no page errors", !errs.length, errs.join(" | "));
   await b.close(); srv.close();
   console.log("\n" + pass + " passed, " + fail + " failed"); process.exit(fail ? 1 : 0);
