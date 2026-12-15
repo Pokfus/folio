@@ -47,7 +47,8 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       nameMarks: [...sec.querySelectorAll(".fx-n .fx-nm")].map((e) => ({ n: nmOf(e), fns: [...e.querySelectorAll(":scope > sup.fn")].map((f) => { const n = +f.dataset.fn, li = document.querySelectorAll("#cpgBack .src-note .src-item")[n - 1]; return { n, shown: f.textContent === String(n), src: li ? li.textContent : null }; }) })), cardSrcs: document.querySelectorAll("#cpgBack .src-note .src-item").length, cardSrcText: [...document.querySelectorAll("#cpgBack .src-note .src-item")].map((li) => li.textContent).join(" | "),
       sw: sec.scrollWidth, cw: sec.clientWidth };
   });
-  const go = async (page, name) => { await page.locator(".card-family .fx-n", { hasText: name }).first().click(); await page.waitForTimeout(450); };
+  // the button itself, not its centre: a name's source markers sit inside it and a click on one jumps to the Sources (2026-12-15)
+  const go = async (page, name) => { await page.locator(".card-family .fx-n", { hasText: name }).first().evaluate((b) => b.click()); await page.waitForTimeout(450); };
   const page = await browser.newPage({ viewport: { width: 1100, height: 900 } });
   page.on("pageerror", (e) => errs.push(String(e)));
   await open(page, "rm-904");
