@@ -12,6 +12,9 @@
      gr-130 (Iliad): the story book by book as a table, from the Kypria before it to the Aethiopis after; Priam's plea (Iliad 24.503–506)
         as the quotation; Troy a plain red dot with Tenedos, Mount Ida, Imbros and Samothrace; Alexandria's scholars open the Library of
         Alexandria; Paris (the French capital), the envoys and armour link nothing; Ford's and Holmberg's reviews, uncited before, now cited; a 960px picture.
+     gr-131 (Odyssey): Odysseus's wanderings as he tells them, as a table; his "I am Odysseus, son of Laertes" (Odyssey 9.19–28) as the
+        quotation; Ithaca a plain red dot with Pylos, Sparta and Troy, the wanderings' lands left off the map; Alexandria opens the Library
+        of Alexandria; the cattle link nothing; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -98,6 +101,21 @@ const srv = http.createServer((rq, rs) => {
   check("gr-130's map names Troy, Tenedos, Mount Ida, Imbros and Samothrace", ["Troy", "Tenedos", "Mount Ida", "Imbros", "Samothrace"].every((x) => iliMap.includes(x)), JSON.stringify(iliMap));
   const iliLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-130"); return c && c.locator; });
   check("…all plain red dots: a poem has no place in gold", iliLoc && iliLoc.plain === true && iliLoc.also.every((a) => !a.role), JSON.stringify(iliLoc));
+
+  await open("gr-131");
+  const ody = await facts();
+  check("gr-131 has the wanderings, the Cicones first and Calypso last", ody.label === "Odysseus's wanderings, as he tells them" && ody.rows.length === 10 && /^The Cicones/.test(ody.rows[0][0]) && ody.rows[9][0] === "Calypso" && ody.cellFn >= 10, JSON.stringify(ody.rows.map((r) => r[0])));
+  check("…with Polyphemus, Circe and Teiresias linked in its cells", ["Polyphemus", "Circe", "Tiresias"].every((k) => ody.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ody.cellLinks));
+  check("gr-131's cattle of the Sun link Helios, never the livestock entry", ody.cellLinks.includes("Sun=Helios") && !ody.cellLinks.some((x) => /=Cattle$/.test(x)), JSON.stringify(ody.cellLinks));
+  check("gr-131's Alexandria opens the Library of Alexandria", ody.links.includes("Alexandria=Library_of_Alexandria"), JSON.stringify(ody.links));
+  check("gr-131 quotes Odysseus naming himself (Odyssey 9)", /I am Odysseus, son of Laertes/.test(ody.quote) && /sweeter than one's own land/.test(ody.quote), ody.quote.slice(0, 60));
+  check("gr-131's picture is the 960px thumbnail", /\/960px-Penelope_Painter/.test(ody.img), ody.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const odyMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-131's map names Ithaca, Pylos, Sparta and Troy", ["Ithaca", "Pylos", "Sparta", "Troy"].every((x) => odyMap.includes(x)), JSON.stringify(odyMap));
+  const odyNote = await page.evaluate(() => (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "");
+  check("…and says the wanderings' lands are not mapped", /not mapped/.test(odyNote), odyNote.slice(0, 80));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
