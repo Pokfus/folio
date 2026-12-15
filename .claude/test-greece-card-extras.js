@@ -32,6 +32,8 @@
      gr-371 (Pythagoras): his life as a table, the birth first; Huffman's dates in the number section (death c. 490, not 495); Xenophanes's puppy
         (Diogenes Laertius 8.36) as the quotation; a locator's frame now wins over the island's outline (atlas-windows.js fit), so the map runs from
         Samos to Croton and Metapontum; a 960px picture.
+     gr-403 (Battle of Marathon): the campaign step by step as a table; the number section late summer 490 BCE (the day is disputed); the Suda's
+        cavalry tradition cited; Datis and Artaphernes linked apart; Marathon with Eretria, Athens, Plataea, Cape Sunium and Sparta; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -211,6 +213,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const pyMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-371's map opens on its frame, not the island's outline: Samos to Croton, Metapontum, Sybaris, Taras and Elea", ["Croton", "Metapontum", "Sybaris", "Taras", "Elea"].every((x) => pyMap.includes(x)), JSON.stringify(pyMap));
+
+  await open("gr-403");
+  const ma = await facts();
+  check("gr-403 has the campaign step by step, Eretria first and the Spartans last", ma.label === "The campaign, step by step" && ma.rows.length === 8 && /^Eretria/.test(ma.rows[0][1]) && /^2,000 Spartans/.test(ma.rows[7][2]) && ma.cellFn >= 8, JSON.stringify(ma.rows.map((r) => r[1])));
+  check("…Datis and Artaphernes are two links, Artaphernes the nephew of Darius", ma.links.some((x) => /=Artaphernes_\(nephew_of_Darius_I\)$/.test(x)) && ma.cellLinks.some((x) => /=Artaphernes_\(nephew_of_Darius_I\)$/.test(x)), JSON.stringify(ma.cellLinks));
+  const maDt = await page.evaluate(() => [...document.querySelectorAll(".dt .dt-v")].map((e) => e.textContent.replace(/\d+$/, "").trim()));
+  check("gr-403's number section gives late summer 490 BCE, not a day", JSON.stringify(maDt) === JSON.stringify(["late summer 490 BCE"]), JSON.stringify(maDt));
+  check("gr-403's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Plain_of_Marathon_4/.test(ma.img), ma.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const maMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-403's map names Marathon, Eretria, Athens, Plataea, Cape Sunium and Sparta", ["Marathon", "Eretria", "Athens", "Plataea", "Cape Sunium", "Sparta"].every((x) => maMap.includes(x)), JSON.stringify(maMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

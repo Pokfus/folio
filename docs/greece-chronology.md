@@ -434,7 +434,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 |---|---|---|
 | Datis and Artaphernes | Datis carries a sealed document from Sardis early in 494 BCE; the expedition 490 BCE; Artaphernes and Datis' sons in Xerxes' army 480 BCE | Schmitt, "Datis", Iranica; Rhodes 2013; Lendering, Livius (`gr-401`) |
 | Sack of Eretria | 490 BCE, after a 6-day siege; the captives settled at Ardericca afterwards | Schmitt, "Arderikka", Iranica; Lendering, Livius (`gr-402`) |
-| Marathon | late summer 490 BCE; the day is disputed (mid-August or mid-September), so the line gives the year only | Rhodes 2013; Lendering, Livius (`gr-403`, `gr-405` – `gr-408`) |
+| Marathon | late summer 490 BCE; the day is disputed (mid-August or mid-September), so the line gives the year only (Dec 2026: a "12 September" had crept back into `gr-403` and went again) | Rhodes 2013; Lendering, Livius (`gr-403`, `gr-405` – `gr-408`) |
 | Miltiades | archon 524/523 BCE; tried for tyranny 493/492 BCE; condemned after Paros and died 489 BCE | Lendering, Livius; Loomis's review of Lavelle (`gr-404`) |
 | Callimachus | polemarch and killed at Marathon, 490 BCE | Herodotus; Acropolis Museum; Harrison 1971 (`gr-405`) |
 | The Soros | raised 490 BCE; dug 1890 – 1891 CE | Petrovic 2013; Frazer 1898 (`gr-407`) |
