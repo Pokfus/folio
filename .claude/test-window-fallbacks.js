@@ -80,7 +80,8 @@ const classify = (page, sel) => page.evaluate(([s, TS]) => {
   }
   return { sea, land: landPx, tint, line, opaque, w: cv.width, h: cv.height, landRGB: land };
 }, [sel, TSEL.concat([SLOTS])]);
-const zoomTrail = async (page, btn, n) => { const z = []; for (let i = 0; i < n; i++) { await page.click(`.map-card [data-mc="${btn}"]`); await sleep(350); z.push((await view(page)).zoom); } return z; };
+/* no zoom buttons since 2026-12-15 (on request): one wheel notch of 248 is the old button's ×1.45 (atlas-embed.js: exp(-deltaY × 0.0015)) */
+const zoomTrail = async (page, btn, n) => { const z = []; const b = await (await page.$(".map-card .mc-canvas")).boundingBox(); await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); for (let i = 0; i < n; i++) { await page.mouse.wheel(0, btn === "in" ? -248 : 248); await sleep(350); z.push((await view(page)).zoom); } return z; };
 
 (async () => {
   const server = await WE.serve(ROOT);
@@ -273,7 +274,7 @@ const zoomTrail = async (page, btn, n) => { const z = []; for (let i = 0; i < n;
        `setWindowBiome`, the two buttons' own calls) and compares like with like, as strictly as before. */
     const bio = await page.evaluate(() => { const e = document.querySelector(".map-card"), b = e.querySelector(".mc-biome"), M = e._folioMap; return { button: !!b, pressed: b ? b.getAttribute("aria-pressed") : null, on: window.AtlasEmbed.biomeSetting(), spec: M.probe && M.probe() ? !!M.probe().spec.layers.biome : null, relief: window.AtlasEmbed.reliefSetting().on, specRelief: M.probe && M.probe() ? !!M.probe().spec.layers.relief : null }; });
     const pxBio = await classify(page);
-    check("by default (a new reader) the window's Relief and Biomes switches are on and the land is drawn shaded, in its biomes: the flat land colour and the flat tint are all but gone", bio.button && bio.pressed === "true" && bio.on === true && bio.spec === true && bio.relief === true && bio.specRelief === true && pxBio.sea > 2000 && pxBio.land < 5000 && pxBio.tint < 3000, JSON.stringify({ bio, sea: pxBio.sea, land: pxBio.land, tint: pxBio.tint }));
+    check("by default (a new reader) the window's Relief and Biomes switches are on and the land is drawn shaded, in its biomes: the flat land colour and the flat tint are all but gone", !bio.button /* no button since 2026-12-15 */ && bio.on === true && bio.spec === true && bio.relief === true && bio.specRelief === true && pxBio.sea > 2000 && pxBio.land < 5000 && pxBio.tint < 3000, JSON.stringify({ bio, sea: pxBio.sea, land: pxBio.land, tint: pxBio.tint }));
     const d0 = await page.evaluate(() => window.AtlasEmbed.stats().draws);
     await page.evaluate(() => { window.AtlasEmbed.setWindowBiome(false); window.AtlasEmbed.setWindowRelief(false); });
     await page.waitForFunction((n) => window.AtlasEmbed.stats().draws > n && document.querySelector(".map-card")._folioMap.settled(), d0, { timeout: 60000 }).catch(() => {});

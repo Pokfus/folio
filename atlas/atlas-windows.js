@@ -44,17 +44,6 @@
   /* Spotlight's selection line (2026-12-04): TINT_SEL.line is dark (#1b1712); on a dark theme's paper it is white, as on the Atlas page */
   const pageDark = () => { const pv = (getComputedStyle(document.body).getPropertyValue("--paper").trim() || "#ffffff").replace("#", ""), pn = parseInt(pv.length === 3 ? pv.replace(/./g, "$&$&") : pv.slice(0, 6), 16); return isFinite(pn) && (((pn >> 16) & 255) * 0.299 + ((pn >> 8) & 255) * 0.587 + (pn & 255) * 0.114) < 128; };
   const selLine = (css) => (pageDark() && /^rgba\(27,\s*23,\s*18/.test(css || "") ? "rgba(255,255,255,1)" : css);   // Phase 4b: named marks (a2:*) so a trace shows where a first window's time went
-  if (typeof window !== "undefined" && typeof window.addEventListener === "function" && !window.__folioReliefBtnSync) {
-    window.__folioReliefBtnSync = true;
-    window.addEventListener("atlas2:windowrelief", (e) => {
-      const on = !!(e && e.detail && e.detail.on);
-      document.querySelectorAll(".mc-relief").forEach((b) => b.setAttribute("aria-pressed", on ? "true" : "false"));
-    });
-    window.addEventListener("atlas2:windowbiome", (e) => {
-      const on = !!(e && e.detail && e.detail.on);
-      document.querySelectorAll(".mc-biome").forEach((b) => b.setAttribute("aria-pressed", on ? "true" : "false"));
-    });
-  }
   function startCardWindow(host, X) {
     mark("a2:window-start");
     if (W.AtlasWindows) W.AtlasWindows.lastCtx = X;
@@ -1454,19 +1443,8 @@
         host.querySelectorAll(".mc-btn").forEach((b) => b.addEventListener("click", (e) => {
           e.stopPropagation(); const w = b.getAttribute("data-mc");
           if (w === "home") win.goHome();   // no zoom buttons since 2026-12-15 (on request): a pinch or the wheel zooms (atlas-embed.js), and + / − on the keyboard
-          else if (w === "relief" && W.AtlasEmbed && W.AtlasEmbed.setWindowRelief) W.AtlasEmbed.setWindowRelief(!reliefNow().relief);
-          else if (w === "biome" && W.AtlasEmbed && W.AtlasEmbed.setWindowBiome) W.AtlasEmbed.setWindowBiome(!biomeNow());
         }));
-        /* THE RELIEF BUTTON (Oct 2026, on request) ships hidden in the markup and is shown only where relief CAN draw: the engine's WebGL2 path, and not under light mode or on a cellular connection (reliefNow's own rule). */
-        const rb = host.querySelector(".mc-relief");
-        if (rb && !lightReader && !onCellular && !(W.AtlasEmbed && W.AtlasEmbed.isCanvas2D && W.AtlasEmbed.isCanvas2D())) {
-          rb.hidden = false; rb.setAttribute("aria-pressed", reliefNow().relief ? "true" : "false");
-        }
-        /* THE BIOME BUTTON (2026-12-05) ships hidden like the relief's and is shown where the tint can draw: the engine's WebGL2 path, not under light mode */
-        const bb = host.querySelector(".mc-biome");
-        if (bb && !lightReader && !(W.AtlasEmbed && W.AtlasEmbed.isCanvas2D && W.AtlasEmbed.isCanvas2D())) {
-          bb.hidden = false; bb.setAttribute("aria-pressed", biomeNow() ? "true" : "false");
-        }
+        /* no relief or biome buttons since 2026-12-15 (on request): both are always on where they can draw (atlas-embed.js reliefSetting / biomeSetting) */
         isReady = true;
     }
   }
