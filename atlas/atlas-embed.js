@@ -445,21 +445,16 @@
     let pref = null; try { pref = localStorage.getItem(RELIEF_PREF_KEY); } catch (e) { pref = null; }
     /* A NEW READER (2026-11-22, on request): no window switch and no saved Atlas layers at all → relief ON in the windows; once either is saved, it decides as before. */
     let saved = null; try { saved = localStorage.getItem("folio_atlas2_layers_v2"); } catch (e) { saved = null; }
-    /* ALWAYS ON SINCE 2026-12-15 (on request: "relief … turned on by default", the window's button removed): absent = ON whatever the Atlas's Legend says; the key is new so a "0"
-       left by the old button does not keep it off. setWindowRelief stays only as the suites' handle (they compare a window with and without it). */
-    void saved;
-    reliefCache = { on: pref !== "0", strength: l && isFinite(Number(l.strength)) ? Math.max(0.2, Math.min(1, Number(l.strength))) : 0.7 };
+    reliefCache = { on: pref === "1" ? true : pref === "0" ? false : saved == null ? true : !!(l && l.relief), strength: l && isFinite(Number(l.strength)) ? Math.max(0.2, Math.min(1, Number(l.strength))) : 0.7 };
     return reliefCache;
   }
-  const RELIEF_PREF_KEY = "folio_window_relief_v2";   // v2 since 2026-12-15: a fresh key, so the removed button's stored "0" is ignored
+  const RELIEF_PREF_KEY = "folio_window_relief_v1";
   /* THE WINDOWS' BIOME SWITCH (2026-12-05, on request: "toggleable individually … turned on by default"): a device-local preference of the windows'
      own, apart from the Atlas page's Biomes switch and from relief. Absent = off since 2026-12-06 (below). Every window's button follows it (atlas2:windowbiome). */
   /* OFF BY DEFAULT SINCE 2026-12-06 (the owner: "I do not like the colourfulness of the new biome layer. Make the atlas window maps pale/dark like the atlas page"): absent = off,
      and the key is new so a v1 "1" left by the first default does not keep the colours on; the leaf button still turns them on for a reader who wants them. */
-  /* ON BY DEFAULT AGAIN SINCE 2026-12-15 (on request: "ensure the relief and vegetation maps are turned on by default and remove their buttons"): absent = ON, under a fresh
-     key so the removed leaf button's stored "0" is ignored; setWindowBiome stays only as the suites' handle. */
-  const BIOME_PREF_KEY = "folio_window_biome_v3";
-  function biomeSetting() { let v = null; try { v = localStorage.getItem(BIOME_PREF_KEY); } catch (e) { v = null; } return v !== "0"; }
+  const BIOME_PREF_KEY = "folio_window_biome_v2";
+  function biomeSetting() { let v = null; try { v = localStorage.getItem(BIOME_PREF_KEY); } catch (e) { v = null; } return v === "1"; }
   function setWindowBiome(on) {
     try { localStorage.setItem(BIOME_PREF_KEY, on ? "1" : "0"); } catch (e) { /* no storage: the windows keep the default */ }
     for (const w of windows) { try { if (w.schedule) w.schedule(); } catch (e) { /* one window's redraw must not stop the others */ } }

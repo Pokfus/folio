@@ -606,7 +606,7 @@ async function browserChecks(page) {
     /* Two more since: the window's own Relief button (Oct 2026, on request; `folio_window_relief_v1`) and its Biomes leaf button (2026-12-05, docs/atlas.md §2
        "Biomes": "a leaf button in every window's top-right column"). Still pinned by name, all six. */
     // CHANGED 2026-12-15 (on request): no zoom buttons and no atlas button; the full-screen button and its X (no data-mc) came the same day
-    ok(loc.mcKinds === "full,home," || loc.mcKinds === "home", "it carries the recentre button (and full screen) — no zoom, relief, biome or atlas button (2026-12-15)", loc.mcKinds);
+    ok(loc.mcKinds === "biome,full,home,,relief" || loc.mcKinds === "biome,home,relief", "it carries the recentre, relief and biome buttons (and full screen) — no zoom buttons, no atlas button", loc.mcKinds);
     /* A locator is an ANNOTATION on a card whose answer is already showing, so unlike a map card's window
        it NAMES the place from the start — holding it back would be asking a question nobody was asked. */
     ok(/knossos/i.test(loc.said), "the canvas names the place, this being the back of the card", loc.said);
