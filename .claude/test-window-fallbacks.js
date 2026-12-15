@@ -80,7 +80,8 @@ const classify = (page, sel) => page.evaluate(([s, TS]) => {
   }
   return { sea, land: landPx, tint, line, opaque, w: cv.width, h: cv.height, landRGB: land };
 }, [sel, TSEL.concat([SLOTS])]);
-const zoomTrail = async (page, btn, n) => { const z = []; for (let i = 0; i < n; i++) { await page.click(`.map-card [data-mc="${btn}"]`); await sleep(350); z.push((await view(page)).zoom); } return z; };
+/* no zoom buttons since 2026-12-15 (on request): one wheel notch of 248 is the old button's ×1.45 (atlas-embed.js: exp(-deltaY × 0.0015)) */
+const zoomTrail = async (page, btn, n) => { const z = []; const b = await (await page.$(".map-card .mc-canvas")).boundingBox(); await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); for (let i = 0; i < n; i++) { await page.mouse.wheel(0, btn === "in" ? -248 : 248); await sleep(350); z.push((await view(page)).zoom); } return z; };
 
 (async () => {
   const server = await WE.serve(ROOT);

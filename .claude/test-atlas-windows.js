@@ -112,21 +112,13 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     await page.mouse.click(b.x + b.w / 2, b.y + b.h / 2); await page.waitForTimeout(900);
     check("after the reveal a tap on the window does nothing either (still the study page, the answer showing)", (await hash()) === "#study" && (await page.$("#reveal-btn")) === null && (await page.$(".atlas2-back")) === null, await hash());
     check("...and a map card has no globe button (the Atlas would name its answer)", (await page.$('.map-card [data-mc="go"]')) === null);
-    // a locator window carries the go button — the way through to the Atlas, always (a map card has none)
+    // CHANGED 2026-12-15 (on request): a locator window has no go button either — nothing in a window opens the Atlas
     {
       const L = await newPage(browser, { session: sessionFor("rm-003", true) });
       await L.page.goto(url("#study"), { waitUntil: "load" });
       await L.page.waitForSelector(".card-loc .map-card", { timeout: 60000 });
-      await windowReady(L.page, ".card-loc .map-card"); await windowSettled(L.page, ".card-loc .map-card").catch(() => {});
-      check("a locator window has the go button, and the card's answer is showing", (await L.page.$('.card-loc .map-card [data-mc="go"]')) !== null && (await L.page.$("#reveal-btn")) === null);
-      await L.page.click('.card-loc .map-card [data-mc="go"]');
-      await L.page.waitForFunction(() => /^#map\//.test(location.hash), null, { timeout: 15000 }).catch(() => {});
-      check("the go button opens the Atlas at the window's view", /^#map\/-?\d+(\.\d+)?\/-?\d+(\.\d+)?\/\d+(\.\d+)?/.test(await L.page.evaluate(() => location.hash)), await L.page.evaluate(() => location.hash));
-      await L.page.waitForSelector(".atlas2", { timeout: 60000 });
-      await L.page.goBack();
-      await L.page.waitForSelector(".card-loc .map-card", { timeout: 30000 });
-      const sb = await L.page.evaluate(() => ({ hash: location.hash, reveal: !!document.querySelector("#reveal-btn"), rec: JSON.parse(sessionStorage.getItem("folio_study_v1") || "null") }));
-      check("the browser's Back returns to the same card with its answer showing", sb.hash === "#study" && !sb.reveal && sb.rec && sb.rec.id === "rm-003" && sb.rec.rev === true, JSON.stringify({ h: sb.hash, reveal: sb.reveal, id: sb.rec && sb.rec.id }));
+      await windowReady(L.page, ".card-loc .map-card");
+      check("a locator window has no go button and no zoom buttons", (await L.page.$('.card-loc .map-card [data-mc="go"], .card-loc .map-card [data-mc="in"], .card-loc .map-card [data-mc="out"]')) === null);
       await L.ctx.close();
     }
   }

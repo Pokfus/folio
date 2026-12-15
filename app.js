@@ -1437,7 +1437,7 @@
   function glossWindowHTML(key, w) {
     const name = glossTitle(key);
     if (w.kind === "capital" && GLOSS_NOT_CAPITAL.has(key)) w = Object.assign({}, w, { kind: "city" });
-    const said = (w.face ? name + " shaded on an interactive globe" + (w.year ? ", at its greatest extent in " + yearLabel(w.year) : "") : name + " marked on an interactive globe") + ". Drag to turn it; pinch, scroll or use the zoom buttons to zoom; the arrow keys turn it and + and − zoom.";
+    const said = (w.face ? name + " shaded on an interactive globe" + (w.year ? ", at its greatest extent in " + yearLabel(w.year) : "") : name + " marked on an interactive globe") + ". Drag to turn it; pinch or scroll to zoom; the arrow keys turn it and + and − zoom.";
     const kind = w.face ? "region" : GLOSS_POINT_KINDS.indexOf(w.kind) >= 0 ? "point" : "region";   // "region": no dot, the name centred on the point — a face carries its own shading
     return '<div class="map-card map-gloss" data-map-layer="world" data-map-named data-map-at="' + w.lon + "," + w.lat + '" data-map-atname="' + esc(name) + '" data-map-kind="' + kind + '" data-map-gloss="' + esc(key) + '"' + (w.kind ? ' data-map-placekind="' + esc(w.kind) + '"' : "") +
       (w.face ? ' data-map-face="' + esc(w.face) + '" data-map-facekind="' + esc(w.kind) + '"' : "") + (w.year ? ' data-map-year="' + w.year + '"' : "") + (w.zoom ? ' data-map-zoom="' + w.zoom + '"' : "") + (w.box ? ' data-map-box="' + w.box.join(",") + '"' : "") + ">" +
@@ -1446,10 +1446,8 @@
       (w.face && w.year ? '<p class="map-borders">Borders of ' + esc(yearLabel(w.year)) + (w.kind === "people" || w.kind === "culture" ? "" : ", at its greatest extent") + "</p>" : "");
   }
   /* THE WINDOW'S BUTTONS (2026-10-24, on request: "they do not have any buttons like we have in the atlas windows of the cards to zoom in or turn on and off the relief"): the card windows' own column —
-     zoom in, zoom out, recentre, relief, biomes (2026-12-05) — and nothing more (no globe button: the bar's Atlas pin is that). atlas-windows.js wires `.mc-btn` for every host, and shows the relief and biome buttons only where they can draw. */
+     recentre, relief, biomes (2026-12-05) — and nothing more; no zoom buttons since 2026-12-15 (a pinch or the wheel zooms) (no globe button: the bar's Atlas pin is that). atlas-windows.js wires `.mc-btn` for every host, and shows the relief and biome buttons only where they can draw. */
   const GLOSS_ZOOM_HTML = '<div class="mc-zoom">' +
-    '<button type="button" class="mc-btn" data-mc="in" aria-label="Zoom in" title="Zoom in">+</button>' +
-    '<button type="button" class="mc-btn" data-mc="out" aria-label="Zoom out" title="Zoom out">&minus;</button>' +
     '<button type="button" class="mc-btn mc-home" data-mc="home" aria-label="Recentre the map" title="Recentre the map">' +
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></button>' +
     '<button type="button" class="mc-btn mc-relief" data-mc="relief" aria-pressed="false" aria-label="Show or hide relief" title="Show or hide relief" hidden>' +
@@ -46216,10 +46214,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        gives the answer away to nobody — see the accessibility note in the block header, which is why the
        label describes the task rather than the shape. */
     const said = spec.def.past
-      ? "An interactive globe on the borders of a year of the past, with one state shaded. Drag to turn it, or use the zoom buttons; the arrow keys turn it and + and − zoom. Which state was it?"
+      ? "An interactive globe on the borders of a year of the past, with one state shaded. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which state was it?"
       : spec.dot
-      ? "An interactive globe with one " + what + " shaded and a dot marking a " + dotWhat + " in it. Drag to turn it, or use the zoom buttons; the arrow keys turn it and + and − zoom. Which " + dotWhat + " is it?"
-      : "An interactive globe with one " + what + " shaded. Drag to turn it, or use the zoom buttons; the arrow keys turn it and + and − zoom. Which " + what + " is it?";
+      ? "An interactive globe with one " + what + " shaded and a dot marking a " + dotWhat + " in it. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + dotWhat + " is it?"
+      : "An interactive globe with one " + what + " shaded. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + what + " is it?";
     return '<div class="map-card" data-map-layer="' + esc(spec.layer) + '" data-map-key="' + esc(spec.key) + '"' +
       (spec.dot ? ' data-map-dot="' + esc(spec.dot) + '"' : "") +
       (spec.zoom ? ' data-map-zoom="' + spec.zoom + '"' : "") +
@@ -46227,8 +46225,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (spec.id ? ' data-map-sib="' + esc(spec.id) + '"' : "") + ">" +
       '<canvas class="mc-canvas" tabindex="0" role="img" aria-label="' + esc(said) + '"></canvas>' +
       '<div class="mc-zoom">' +
-      '<button type="button" class="mc-btn" data-mc="in" aria-label="Zoom in" title="Zoom in">+</button>' +
-      '<button type="button" class="mc-btn" data-mc="out" aria-label="Zoom out" title="Zoom out">&minus;</button>' +
       '<button type="button" class="mc-btn mc-home" data-mc="home" aria-label="Recentre the map" title="Recentre the map">' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></button>' +
       '<button type="button" class="mc-btn mc-relief" data-mc="relief" aria-pressed="false" aria-label="Show or hide relief" title="Show or hide relief" hidden>' +
@@ -46283,22 +46279,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (!_atlasHeard.has(c.id)) { _atlasHeard.add(c.id); try { sfx("discover"); } catch (e) {} }
     });
   }
-  /* The way through to the reader's own globe, DELEGATED once for the document — this markup is drawn by
-     six surfaces and a per-render wiring is one forgotten call away from a button that does nothing. */
-  /* CAPTURE PHASE, for the reason the footnote handlers are: the window's own `.mc-btn` listener calls
-     `stopPropagation()` on every press in that stack, so a bubbling listener here never sees this button
-     at all — the press did nothing and nothing said why. */
-  document.addEventListener("click", (e) => {
-    const b = e.target && e.target.closest && e.target.closest('.map-card [data-mc="go"]');
-    if (!b) return;
-    e.preventDefault(); e.stopPropagation();
-    const host = b.closest(".map-card");
-    const id = host && host.getAttribute("data-map-card");
-    if (atlas2OpenFromWindow(host, id)) return;
-    // capture the session BEFORE routing: route() clears it, which is the rule this works around
-    atlasHold = readStudySession();
-    route("map");
-  }, true);
   /* THE CROSSED SWORDS, lifted to module scope (Sep 2026) so the personal atlas can draw a battle the
      way the card's own window does — see drawSwords inside startCardGlobe, which now delegates here, and
      drawMineMarks, where a battle is swords rather than a dot. */
@@ -46329,18 +46309,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ctx.restore();
   }
 
-  /* Phase 4: a window drawn by the engine opens the Atlas (#map) at the window's view and year — "Open in the Atlas at <year>" — as a deep link the page already reads
-     (#map/<lon>/<lat>/<zoom level>?y=<year>). A war window carries the year its timeline stands at; the Atlas draws no war since 2026-10-19, so the address has no war in it. Used by the window's globe button ONLY
-     (the owner's decision, Oct 2026): nothing a reader does to the map itself — a tap, a double tap, a click, a drag, a pinch, the wheel — leaves the card. A map card has no globe button (the Atlas would name its answer). */
-  function atlas2OpenFromWindow(host, id) {
-    if (!host || !host._folioMap || !/^v2/.test(host.getAttribute("data-map-engine") || "")) return false;
-    const v = host._folioMap.view(), cv0 = host.querySelector(".mc-canvas"), base0 = 0.46 * Math.min(cv0.clientWidth || 300, cv0.clientHeight || 220);
-    const kmpp = 6371.0088 / (Math.max(1, base0) * v.zoom), zl = Math.max(0, Math.min(18, Math.log2(156.543 / kmpp)));
-    const yr = host.getAttribute("data-map-year");
-    atlasHold = readStudySession();   // the study session (card, queue, whether the answer was showing) is captured BEFORE routing, which clears it — exactly as the v1 go button does
-    route("map", { hash: "map/" + v.lon.toFixed(2) + "/" + v.lat.toFixed(2) + "/" + zl.toFixed(2) + (yr ? "?y=" + encodeURIComponent(yr) : "") });
-    return true;
-  }
   /* ---------- CARD WINDOWS AND FIND IT ON THE ATLAS v2 ENGINE (Oct 2026, Atlas v2 Phase 4; docs/atlas-v2-card-windows.md) ----------
      A map card, a locator and a war window are drawn by the engine through ONE headless context (atlas/atlas-embed.js), and Find it plays on a board the engine draws. The code is atlas/atlas-windows.js, lazy (the
      `atlas2embed` bundle), reaching this closure only through `atlas2Ctx()` below; what stays here is the dispatcher, the context, and the link out to the Atlas. A browser without WebGL2 gets the same windows on
@@ -48108,7 +48076,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const lf = cardLocatorFront(c); if (!lf) return "";
       const what = LOC_ASK_WHAT[lf.kind] || "place";
       return cardLocatorWindowHTML(c, lf, null, null, "map-front",
-        "An interactive globe with one " + what + " marked on it. Drag to turn it, or use the zoom buttons; the arrow keys turn it and + and − zoom. Which " + what + " is it?", false);
+        "An interactive globe with one " + what + " marked on it. Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom. Which " + what + " is it?", false);
     }
     /* `members.overWar` (2026-11-26, on request, gr-521: "Remove the atlas map, I dislike the way it looks. Then rebuild it in our
        usual style, showing the states of Athens and Sparta in 431"): the card keeps its `war` block — wars.js, the war sides'
@@ -48130,7 +48098,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       : m && m.areas ? m.name + " on an interactive globe: " + m.areas.shades.map((g, i) => g.name + (i ? " in light gold" : " in gold")).join(", ") + ". "
       : m ? m.name + " shaded in gold on an interactive globe of today's " + (m.layer === "world" ? "countries" : "borders") + (m.note ? ": " + m.note : "") + (atName ? "; " + atName + " marked" : "") + ". "
       : l.note ? String(l.note).replace(/<[^>]*>/g, "") + " " : l.name ? l.name + " marked on an interactive globe. " : "The place marked on an interactive globe. ") +
-      "Drag to turn it, or use the zoom buttons; the arrow keys turn it and + and − zoom.";
+      "Drag to turn it, pinch or scroll to zoom; the arrow keys turn it and + and − zoom.";
     /* THE LEGEND STANDS ABOVE THE WINDOW, under the section's heading (2026-11-18, on request: "in atlas windows depicting states with
        timelines and/or a legend, the legend should be above the atlas window (below the section header)"). It is inside `.card-loc` now;
        the Atlas popup's `noLocator` lifts it out before it removes the window (mountCardBack), so it still survives there. */
@@ -48152,7 +48120,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return key.slice(0, k) + '<span class="wk-side wk-note wk-borders"><span class="wk-role">Historical borders' + marks + "</span></span>" + key.slice(k);
   }
   function mcNewHTML() { return '<span class="mc-new" role="status" hidden>' + esc(t("Discovered!")) + "</span>"; }
-  // the window itself: on the back (`named`, with the globe button) or, for a card whose locator asks (cardLocatorFront), as the question on the front
+  // the window itself: on the back (`named`; no globe button since 2026-12-15, on request) or, for a card whose locator asks (cardLocatorFront), as the question on the front
   function cardLocatorWindowHTML(c, l, w, m, cls, said, named) {
     const at = l ? l.at : m && m.at, atName = l ? l.name : m ? m.atName : "";
     return '<div class="map-card ' + cls + '" data-map-layer="' + esc((m && m.layer) || "world") + '"' + (named ? " data-map-named" : "") + ' data-map-card="' + esc(c.id || "") + '"' +
@@ -48198,22 +48166,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ((w ? w.zoom : l ? l.zoom : m && m.zoom) ? ' data-map-zoom="' + (w ? w.zoom : l ? l.zoom : m.zoom) + '"' : "") + ">" +
       '<canvas class="mc-canvas" tabindex="0" role="img" aria-label="' + esc(said) + '"></canvas>' +
       '<div class="mc-zoom">' +
-      '<button type="button" class="mc-btn" data-mc="in" aria-label="Zoom in" title="Zoom in">+</button>' +
-      '<button type="button" class="mc-btn" data-mc="out" aria-label="Zoom out" title="Zoom out">&minus;</button>' +
       '<button type="button" class="mc-btn mc-home" data-mc="home" aria-label="Recentre the map" title="Recentre the map">' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></button>' +
       '<button type="button" class="mc-btn mc-relief" data-mc="relief" aria-pressed="false" aria-label="Show or hide relief" title="Show or hide relief" hidden>' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 19 9 7.5l4 6.5 2.5-3.5L21.5 19z"/></svg></button>' +
     '<button type="button" class="mc-btn mc-biome" data-mc="biome" aria-pressed="false" aria-label="Show or hide biomes" title="Show or hide biomes" hidden>' +
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4.2 3.2 6.5 6.4 6.5 9.6a6.5 6.5 0 0 1-13 0C5.5 9.4 7.8 6.2 12 3z"/><path d="M12 21v-8.5"/></svg></button>' +
-      /* …AND A WAY THROUGH TO THE READER'S OWN GLOBE (Sep 2026, on request: "each atlas window should
-         have an icon button to take the user to that location on the personal atlas page, where there
-         should then be a 'Back' button to go back to the card study the user was in"). It carries
-         `data-mc="go"` so the window's own closure handler can ignore it by name, and it is wired by a
-         DELEGATED document listener rather than in `startCardGlobe`: routing is not the globe's job, and
-         this markup is drawn by six surfaces that would each have to remember to wire it. */
-      (named ? '<button type="button" class="mc-btn mc-go" data-mc="go" aria-label="See this on your atlas" title="See this on your atlas">' +
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18"/></svg></button>' : "") +
       "</div>" +
       /* THE CHIP SHIPS IN THE MARKUP, HIDDEN, rather than being created when the answer is revealed —
          `#toast`'s own rule: a live region inserted at the moment it has something to say is one the
