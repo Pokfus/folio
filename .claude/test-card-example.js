@@ -5,7 +5,9 @@
    · phi-049 has the section, labelled "Example", with a header row and four body rows of T/F;
    · it stands AFTER the Background fold and BEFORE the sources;
    · a card without the field (phi-022) has no section;
-   · on a phone the table never widens the page (it scrolls inside `.ex-scroll`).
+   · on a phone the table never widens the page (it scrolls inside `.ex-scroll`);
+   · a table wider than its box starts at the box's LEFT edge, so all of it can be scrolled to (2026-12-15: a centring
+     flex box left the left half unreachable), and a narrow one is still centred.
        node .claude/test-card-example.js
    Re-run after touching `cardExampleHTML`, the `example` field in card-io.js / CARD_EXTRA_FIELDS, or the
    `.card-example` rules in styles.css. Not part of the site. */
@@ -42,6 +44,17 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...with a header row and four rows of T/F", t.head && t.head.length >= 3 && t.rows.length === 4 && t.rows.every((r) => /^[TF]+$/.test(r)), JSON.stringify(t.rows));
     check("...after the Background and before the sources", t.afterBg && t.beforeSrc);
     check("...and the page does not scroll sideways", t.pageFits);
+    if (vp.name === "phone") {
+      await open(page, "rm-383");
+      const w = await page.evaluate(() => { const b = document.querySelector(".ex-scroll"), t = b && b.querySelector("table");
+        if (!b || !t) return null; b.scrollLeft = 0; const bl = b.getBoundingClientRect().left, tl = t.getBoundingClientRect().left;
+        return { wide: b.scrollWidth > b.clientWidth + 1, off: Math.round(tl - bl) }; });
+      check("a wide table (rm-383) starts at its box's left edge, all of it reachable", w && w.wide && w.off >= 0 && w.off <= 1, JSON.stringify(w));
+      await open(page, "phi-049");
+      const c = await page.evaluate(() => { const b = document.querySelector(".ex-scroll"), t = b.querySelector("table");
+        const B = b.getBoundingClientRect(), T = t.getBoundingClientRect(); return Math.abs((T.left - B.left) - (B.right - T.right)); });
+      check("...and a narrow table (phi-049) is still centred", c <= 2, String(c));
+    }
     const n = await open(page, "phi-022");
     check("phi-022 (no example field) has no section", !n.has);
     await page.close();
