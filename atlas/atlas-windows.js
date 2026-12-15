@@ -453,7 +453,7 @@
     function fit() {
       /* AN OUTLINED AREA IS FRAMED ON ITS OUTLINE (2026-12-04, with AREAS SHADED, NEVER A DOT): where the window was given no zoom, it opens on the area's outline,
          just fitting it (fitView, 2026-12-10; it was about half the window across) — Tanegashima at a continent's zoom was a shading too small to see, the Sahara at a city's too big to read */
-      const oo0 = !zoomAttr && !targets.length ? ownOutline() : null;
+      const oo0 = !zoomAttr && !memFrame && !targets.length ? ownOutline() : null;   // a locator's own frame wins (2026-12-15, gr-371: Samos the island against his life from Samos to Metapontum)
       if (oo0) {
         const b = ringsBox(oo0.rings), f = b[2] - b[0] < 180 ? fitView(flat(oo0.rings), null, 60) : null;
         if (f) { home = f; return; }

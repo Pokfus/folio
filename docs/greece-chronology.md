@@ -401,7 +401,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Thales | the eclipse 585 BCE (28 May); named first of the Sages in the archonship of Damasias, 582/581 BCE | O'Grady, IEP; Herodotus 1.74 (`gr-367`) |
 | Anaximander | 64 in 547/546 BCE and died soon after (Apollodorus); one study redates him | Diogenes Laertius 2.2, with Hicks's note; Moore's review (`gr-368`) |
 | Anaximenes | died in the 63rd Olympiad, 528 – 525 BCE (Apollodorus); one study puts him half a century later | Diogenes Laertius 2.3; Moore's review (`gr-369`, `gr-370`) |
-| Pythagoras | prime in the 60th Olympiad (Diogenes), 540 – 536 BCE in Hicks's note; 532 – 528 BCE (Clement) | Diogenes Laertius 8.45, with Hicks's notes (`gr-371`). Hicks converts the same Olympiad as 540 – 537 BCE for Xenophanes (`gr-373`); each card prints its own source's figure |
+| Pythagoras | born c. 570 BCE; to Croton c. 530 BCE; to Metapontum c. 510 BCE; died there c. 490 BCE (Huffman, SEP; the card's old "c. 495" had no source, Dec 2026); prime in the 60th Olympiad (Diogenes), 540 – 536 BCE in Hicks's note; 532 – 528 BCE (Clement) | Diogenes Laertius 8.45, with Hicks's notes (`gr-371`). Hicks converts the same Olympiad as 540 – 537 BCE for Xenophanes (`gr-373`); each card prints its own source's figure |
 | Pythagoreanism | the clubs attacked c. 450 BCE; the communities died out in the mid-4th century BCE | Huffman, SEP (`gr-372`) |
 | Xenophanes | prime 540 – 537 BCE (Diogenes) | Diogenes Laertius 9.20, with Hicks's note (`gr-373`) |
 | Heraclitus, Parmenides | prime 504 – 500 BCE (Diogenes, 69th Olympiad); Parmenides active in the early 5th century BCE on the modern view | Diogenes Laertius 9.1, 9.23; Palmer, SEP (`gr-374`, `gr-375`, `gr-377`) |
@@ -1549,7 +1549,7 @@ gr-367: 585; 582; 581
 gr-368: 546
 gr-369: 528; 525
 gr-370: 585; 528; 525
-gr-371: 540; 536
+gr-371: 570; 530; 510; 490
 gr-372: 450
 gr-373: 540; 537
 gr-374: 504; 500

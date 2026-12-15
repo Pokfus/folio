@@ -29,6 +29,9 @@
         Leuctra and Thermopylae; the generic peninsula links nothing; Taygetus from the Menelaion as a 960px picture.
      gr-365 (Aesop): the ancient writers on him as a table; a number section of the ancient prime and death (Konstantakos's testimonies) and
         the Life of Aesop, no unsourced birth; the whole Hare and the Tortoise; Delphi with Samos, Athens and Sardis; Phrygian and Ethiopian unlinked.
+     gr-371 (Pythagoras): his life as a table, the birth first; Huffman's dates in the number section (death c. 490, not 495); Xenophanes's puppy
+        (Diogenes Laertius 8.36) as the quotation; a locator's frame now wins over the island's outline (atlas-windows.js fit), so the map runs from
+        Samos to Croton and Metapontum; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -196,6 +199,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const aeMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-365's map names Delphi, Samos, Athens and Sardis", ["Delphi", "Samos", "Athens", "Sardis"].every((x) => aeMap.includes(x)), JSON.stringify(aeMap));
+
+  await open("gr-371");
+  const py = await facts();
+  check("gr-371 has Pythagoras's life, the birth first and the death last", py.label === "Pythagoras's life" && py.rows.length === 5 && py.rows[0][0] === "c. 570 BCE" && /^Born/.test(py.rows[0][2]) && py.rows[4][0] === "c. 490 BCE" && py.cellFn >= 5, JSON.stringify(py.rows.map((r) => r[0])));
+  const pyDt = await page.evaluate(() => [...document.querySelectorAll(".dt .dt-v")].map((e) => e.textContent.replace(/\d+$/, "").trim()));
+  check("gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495", pyDt.includes("c. 490 BCE") && !pyDt.some((x) => /495/.test(x)) && pyDt.includes("Metapontum"), JSON.stringify(pyDt));
+  check("gr-371 quotes Xenophanes's puppy (Diogenes Laertius 8.36)", /belaboured whelp/.test(py.quote), py.quote.slice(0, 60));
+  check("gr-371's picture is the 960px thumbnail", /\/960px-Pythagoras_in_the_Roman_Forum/.test(py.img), py.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const pyMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-371's map opens on its frame, not the island's outline: Samos to Croton, Metapontum, Sybaris, Taras and Elea", ["Croton", "Metapontum", "Sybaris", "Taras", "Elea"].every((x) => pyMap.includes(x)), JSON.stringify(pyMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
