@@ -254,6 +254,13 @@ const srv = http.createServer((rq, rs) => {
   const leMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-423 has a map: Sparta, Thermopylae, Delphi and Thebes", ["Sparta", "Thermopylae", "Delphi", "Thebes"].every((x) => leMap.includes(x)), JSON.stringify(leMap));
 
+  /* the names that had a glossary term but no link (2026-12-15, on request: every person, place and event linked) */
+  for (const [id, keys] of [["gr-102", ["Achaemenid_Empire", "Ancient_Rome"]], ["gr-128", ["Thebes,_Greece"]], ["gr-131", ["Aristarchus_of_Samothrace"]], ["gr-144", ["Cadmus"]], ["gr-173", ["Erechtheion", "Second_Persian_invasion_of_Greece"]], ["gr-229", ["Ancient_Greece", "Achaemenid_Empire", "Thebes,_Greece"]], ["gr-365", ["Amasis_II", "Delphi"]], ["gr-422", ["Thebes,_Greece"]], ["gr-423", ["Thebes,_Greece"]]]) {
+    await open(id);
+    const got = await page.evaluate(() => [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k));
+    check(id + " links " + keys.join(", "), keys.every((k) => got.includes(k)), JSON.stringify(got));
+  }
+
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
