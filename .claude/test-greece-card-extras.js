@@ -18,6 +18,9 @@
      gr-144 (Greek alphabet): the earliest alphabetic writing as a table, Gabii to Marsiliana; left to right c. 500 BCE in the number section;
         Tyre a plain red dot with Byblos, Thebes, Lefkandi and the find spots, Methone the Macedonian one; Italy and pottery link nothing; Rizza's review
         of Woodard, uncited before, now cited.
+     gr-173 (acropolis): the Athenian Acropolis through time as a table, Neolithic to 1834; Athens a plain red dot with Mycenae, Tiryns,
+        Argos, Stymphalos, Mantinea and Lindos (the picture); "Greek towns" opens ancient Greece; Kylon in the 7th century BCE, the
+        collection's convention; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -132,6 +135,19 @@ const srv = http.createServer((rq, rs) => {
   check("gr-144's map is plain, Tyre with nine neighbours, Methone in Pieria", alpLoc && alpLoc.plain === true && alpLoc.name === "Tyre" && alpLoc.also.length === 9 && alpLoc.also.some((a) => a.name === "Methone" && a.at[1] > 40), JSON.stringify(alpLoc));
   const alpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("…and names Tyre, Gordion, Pithekoussai and Marsiliana", ["Tyre", "Gordion", "Pithekoussai", "Marsiliana"].every((x) => alpMap.includes(x)), JSON.stringify(alpMap));
+
+  await open("gr-173");
+  const acr = await facts();
+  check("gr-173 has the Athenian Acropolis through time, Neolithic first and 1834 last", acr.label === "The Athenian Acropolis through time" && acr.rows.length === 9 && acr.rows[0][0] === "Neolithic" && acr.rows[8][0] === "1834" && acr.cellFn >= 9, JSON.stringify(acr.rows.map((r) => r[0])));
+  check("…with Kylon in the 7th century BCE, never c. 632", acr.rows[2][0] === "7th century BCE" && !/632/.test(await page.evaluate(() => document.querySelector("#cpgBack .abstract").textContent)), JSON.stringify(acr.rows[2]));
+  check("gr-173's Greek towns open ancient Greece, not today's country", acr.links.includes("Greek=Ancient_Greece") && !acr.links.some((x) => /=Greece$/.test(x)), JSON.stringify(acr.links));
+  check("gr-173's picture is the 960px thumbnail", /\/960px-Lindos_Rhodes_3/.test(acr.img), acr.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const acrMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-173's map names Athens, Mycenae, Argos, Stymphalos and Lindos", ["Athens", "Mycenae", "Argos", "Stymphalos", "Lindos"].every((x) => acrMap.includes(x)), JSON.stringify(acrMap));
+  const acrLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-173"); return c && c.locator; });
+  check("…all plain red dots", acrLoc && acrLoc.plain === true && acrLoc.also.length === 6 && acrLoc.also.every((a) => !a.role), JSON.stringify(acrLoc));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

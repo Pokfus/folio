@@ -336,7 +336,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | The Hipparchan herm from Koropi | c. 525 – 514 BCE | AIO, IG I³ 1023 (`gr-301`) |
 | Tyrant-slayer statues | Antenor's pair soon after 510 BCE on the usual view, after Marathon on one; carried off by Xerxes 480 BCE; Critius and Nesiotes' pair 477/476 BCE | AIO, IG I³ 502; Keesling's review of Azoulay (`gr-303`) |
 | Cleisthenes archon under the tyrants | 525/524 BCE | Loomis's review of Lavelle; Lavelle 2014 (`gr-304`) |
-| Cylon's coup | the 7th century BCE (prose; `gr-282` keeps 636 BCE from its own sources) | Nakassis 2011 (`gr-304`) |
+| Cylon's coup | the 7th century BCE (prose; `gr-282` keeps 636 BCE from its own sources) | Nakassis 2011 (`gr-304`); `gr-173`'s "about 632 BCE", from Papadopoulos's review of Frederiksen, brought to the same convention (2026-12-15) |
+| The Athenian Acropolis | Neolithic traces; the ancient sanctuary ends in the late 5th century CE; Morosini's assault 1687; an archaeological site from 1834 | Rotroff's review of Hurwit (`gr-173`, its table) |
 | Fall of the Peisistratids | 510 BCE; the archon year of Harpactides 511/510 BCE | Forrest 1969; Ruebel 1973 (`gr-305`) |
 | Cleomenes and Isagoras besieged on the Acropolis | 508/507 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
 | Peloponnesian army at Eleusis | spring 506 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
