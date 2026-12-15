@@ -37,8 +37,10 @@ const srv = http.createServer((rq, rs) => {
     await page.waitForTimeout(800);
   };
   const state = () => page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"), sc = h.querySelector(".mc-scope"); return { scope: sc ? [...sc.querySelectorAll("button")].map((x) => x.dataset.scope + (x.classList.contains("on") ? "*" : "")) : null, marks: h._folioMap.boxes().marks.length, names: h._folioMap.boxes().names.map((n) => n.text) }; });
+  // no zoom buttons since 2026-12-15: the wheel zooms out as the old − button did (×1/1.45 a notch)
+  const wheelOut = async () => { const b = await page.$(".card-loc .mc-canvas").then((e) => e.boundingBox()); await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await page.mouse.wheel(0, 248); };
   await up("rm-008");
-  for (let i = 0; i < 3; i++) { await page.click('.card-loc [data-mc="out"]'); await page.waitForTimeout(400); }   // out to the whole of Italy and Greece
+  for (let i = 0; i < 3; i++) { await wheelOut(); await page.waitForTimeout(400); }   // out to the whole of Italy and Greece
   await page.waitForTimeout(1500);
   const a0 = await state();
   check("a card window carries the scope switch, Card and Collection, Card on (Card is always the default, 2026-12-15)", !!a0.scope && a0.scope.join() === "card*,col", JSON.stringify(a0.scope));
@@ -59,7 +61,7 @@ const srv = http.createServer((rq, rs) => {
   const gCard = await state();
   check("Card shows fewer places than Collection on a Greek card (the other studied Greek places gone)", gCard.marks < g0.marks && gCard.names.length < g0.names.length, g0.marks + " marks, " + g0.names.length + " names → " + gCard.marks + ", " + gCard.names.length);
   await up("rm-008");
-  for (let i = 0; i < 3; i++) { await page.click('.card-loc [data-mc="out"]'); await page.waitForTimeout(400); }
+  for (let i = 0; i < 3; i++) { await wheelOut(); await page.waitForTimeout(400); }
   await page.waitForTimeout(1500);
   await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);
   await page.click(".card-loc .mc-scope [data-scope=card]"); await page.waitForTimeout(1500);

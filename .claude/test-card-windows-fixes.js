@@ -290,38 +290,10 @@ const touchEnd = (cdp) => cdp.send("Input.dispatchTouchEvent", { type: "touchEnd
           await touchGesture(page, cdp, [{ x: cx - 25, y: cy, id: 1 }, { x: cx + 25, y: cy, id: 2 }], (i) => [{ x: cx - 25 - 4 * i, y: cy, id: 1 }, { x: cx + 25 + 4 * i, y: cy, id: 2 }], 8, 40, null); await touchEnd(cdp); await settle("pinch, then release");
         }
         check(label + ", " + (touch ? "touch" : "mouse") + ": " + did.length + " ways of touching the map change nothing — the address stays " + h0 + ", no Atlas opens", did.every((d) => !/OPENED/.test(d)), did.join("; "));
-        // the globe button: the one way in (a locator and a war window carry it; a map card has none, its Atlas would name the answer)
-        const has = await page.$(sel + ' [data-mc="go"]') !== null;
-        if (/map card/.test(label)) check(label + ": has no globe button (the Atlas would name its answer)", !has);
-        else if (!touch) {
-          check(label + ": has the globe button", has);
-          const stepYear = await page.evaluate((sl) => { const t = document.querySelector(sl + " .war-tl") || document.querySelector(".war-tl"); return t ? Number(String(t.getAttribute("data-date") || "").split("-").length > 2 ? String(t.getAttribute("data-date")).slice(0, -6) : t.getAttribute("data-date")) : null; }, sel);
-          await page.focus(sel + ' [data-mc="go"]'); await page.keyboard.press("Enter");   // the keyboard route to the button
-          await page.waitForFunction((was) => location.hash !== was, h0, { timeout: 20000 }).catch(() => {});
-          const hh = await page.evaluate(() => location.hash);
-          check(label + ": the globe button (Enter on it) opens the Atlas, with the window's view" + (/war/.test(label) ? " and the year its timeline shows (" + stepYear + ")" : ""), /^#map\/-?\d+(\.\d+)?\/-?\d+(\.\d+)?\/\d+(\.\d+)?/.test(hh) && (!/war/.test(label) || (new RegExp("\\?y=" + stepYear + "(?!\\d)").test(hh) && !/war=/.test(hh)) /* CHANGED 2026-10-19: the window's year is its timeline's step, and no war rides on the link: the Atlas draws none (test-atlas-embed.js §5 follows it). CHANGED 2026-11-13: the step is the one the window shows (it opens at the rail's halfway point since Oct 2026, startStep), read off the rail rather than fixed at 202 BCE */), hh);
-          {
-            await page.waitForSelector(".atlas2", { timeout: 60000 }).catch(() => {});
-            await page.goBack(); await page.waitForSelector(".map-card", { timeout: 30000 });
-            const back = await page.evaluate(() => ({ hash: location.hash, id: (document.querySelector(".map-card") || {}).getAttribute && document.querySelector(".map-card").getAttribute("data-map-card") }));
-            check(label + ": Back returns to the same card", back.hash === h0, back.hash + " (was " + h0 + ")");
-          }
-        }
+        // CHANGED 2026-12-15 (on request): no window has a globe button any more, nor zoom buttons — the wheel and a pinch zoom
+        check(label + ": has no globe button and no zoom buttons", (await page.$(sel + ' [data-mc="go"], ' + sel + ' [data-mc="in"], ' + sel + ' [data-mc="out"]')) === null);
         await ctx.close();
       }
-    }
-    {   // Back keeps the reveal state: a revealed map card has no button to leave by, so the study session is left in a locator's study view instead (a locator revealed, then the button, then "Back to studying")
-      const { ctx, page } = await newPage(browser, { session: sessionFor("rm-003", true) });
-      await page.goto(url("#study"), { waitUntil: "load" }); await page.reload({ waitUntil: "load" });
-      await windowUp(page, ".card-loc .map-card");
-      await page.click('.card-loc .map-card [data-mc="go"]');
-      {
-        await page.waitForSelector(".atlas2-back", { timeout: 60000 });
-        await page.click(".atlas2-back"); await page.waitForSelector(".card-loc .map-card", { timeout: 30000 });
-        const st = await page.evaluate(() => ({ hash: location.hash, rec: JSON.parse(sessionStorage.getItem("folio_study_v1") || "null"), reveal: !!document.querySelector("#reveal-btn") }));
-        check("\"Back to studying\" from the Atlas returns to the same card with its answer showing", st.hash === "#study" && st.rec && st.rec.id === "rm-003" && st.rec.rev === true && !st.reveal, JSON.stringify({ h: st.hash, id: st.rec && st.rec.id, rev: st.rec && st.rec.rev }));
-      }
-      await ctx.close();
     }
   }
 

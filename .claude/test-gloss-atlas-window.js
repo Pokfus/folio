@@ -108,12 +108,7 @@ async function goldShare(page, key) {
     check("a drag moves the view", Math.abs(v2.lon - v1.lon) > 0.3 && Math.abs(v2.lat - v1.lat) > 0.1, v1.lon.toFixed(2) + "," + v1.lat.toFixed(2) + " → " + v2.lon.toFixed(2) + "," + v2.lat.toFixed(2));
     check("the popup is still open after the gestures (a drag is not a tap, a wheel not a scroll of the page)", await page.$(SEL("Tanzania")) != null);
     const B = (w) => SEL("Tanzania") + ` .gloss-atlas .mc-btn[data-mc="${w}"]`;
-    await page.click(B("in")); await sleep(400);
-    const v3 = (await hostState(page, "Tanzania")).view;
-    check("the + button zooms in", v3.zoom > v2.zoom * 1.2, v2.zoom.toFixed(2) + " → " + v3.zoom.toFixed(2));
-    await page.click(B("out")); await sleep(400);
-    const v4 = (await hostState(page, "Tanzania")).view;
-    check("the − button zooms out", v4.zoom < v3.zoom / 1.2, v3.zoom.toFixed(2) + " → " + v4.zoom.toFixed(2));
+    check("the window has no zoom buttons (CHANGED 2026-12-15, on request: the wheel and a pinch zoom)", (await page.$(B("in"))) === null && (await page.$(B("out"))) === null);
     await page.click(B("home")); await sleep(900);
     const v5 = (await hostState(page, "Tanzania")).view;
     check("recentre goes back to the window's home", Math.abs(v5.lon - v5.home[0]) < 0.05 && Math.abs(v5.lat - v5.home[1]) < 0.05 && Math.abs(v5.zoom - v5.home[2]) < 0.05 * v5.home[2], JSON.stringify(v5));

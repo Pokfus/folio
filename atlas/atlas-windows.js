@@ -1453,7 +1453,7 @@
         if (tlSteps.length) mountTimeline(hub);
         host.querySelectorAll(".mc-btn").forEach((b) => b.addEventListener("click", (e) => {
           e.stopPropagation(); const w = b.getAttribute("data-mc");
-          if (w === "home") win.goHome(); else if (w === "in") win.zoomBy(1.45); else if (w === "out") win.zoomBy(1 / 1.45);
+          if (w === "home") win.goHome();   // no zoom buttons since 2026-12-15 (on request): a pinch or the wheel zooms (atlas-embed.js), and + / − on the keyboard
           else if (w === "relief" && W.AtlasEmbed && W.AtlasEmbed.setWindowRelief) W.AtlasEmbed.setWindowRelief(!reliefNow().relief);
           else if (w === "biome" && W.AtlasEmbed && W.AtlasEmbed.setWindowBiome) W.AtlasEmbed.setWindowBiome(!biomeNow());
         }));

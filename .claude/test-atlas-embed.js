@@ -162,10 +162,12 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     const want = far.map((v, i) => v + (trgb[i] - v) * ta);
     check("the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)", cen.slice(0, 3).every((v, i) => v / want[i] >= 0.55 && v / want[i] <= 1.1) && cen[0] > cen[1] && cen[1] > cen[2] && cen.slice(0, 3).some((v, i) => Math.abs(v - trgb[i]) > 12), `centre ${cen.slice(0, 3)}, want ${want.map(Math.round)}, the palette's land ${far}`);
     const v0 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
-    await page.click(".map-card [data-mc='in']"); await sleep(300);
-    const v1 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
-    check("the + button zooms in and home recentres", v1.zoom > v0.zoom * 1.3, `${v0.zoom.toFixed(2)} → ${v1.zoom.toFixed(2)}`);
+    // CHANGED 2026-12-15 (on request): no zoom buttons — the wheel (and a pinch) zooms
+    check("the window has no zoom buttons", (await page.$(".map-card [data-mc='in'], .map-card [data-mc='out']")) === null);
     const box = await (await page.$(".map-card .mc-canvas")).boundingBox();
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2); await page.mouse.wheel(0, -300); await sleep(300);
+    const v1 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
+    check("the wheel zooms in and home recentres", v1.zoom > v0.zoom * 1.3, `${v0.zoom.toFixed(2)} → ${v1.zoom.toFixed(2)}`);
     await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2); await page.mouse.down(); await page.mouse.move(box.x + box.width / 2 + 90, box.y + box.height / 2 + 30, { steps: 6 }); await page.mouse.up(); await sleep(300);
     const v2 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
     check("a drag turns the globe", Math.abs(v2.lon - v1.lon) > 0.2 || Math.abs(v2.lat - v1.lat) > 0.2, `${v1.lon.toFixed(2)},${v1.lat.toFixed(2)} → ${v2.lon.toFixed(2)},${v2.lat.toFixed(2)}`);
@@ -223,13 +225,8 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     });
     check("asked for the war's own years the engine tints both sides", out.before.g > 300 && out.before.r > 300 && out.during.g > 300, JSON.stringify([out.before, out.during]));
     check("asked for a year after the war (100 BCE), with the war still chosen, it tints nothing", out.after.g < 60 && out.after.r < 60, JSON.stringify(out.after));
-    await page.click(".map-card [data-mc='go']"); await sleep(1500);
-    const h = await page.evaluate(() => location.hash);
-    check("the go button opens #map at the war's year, with no war in the address (the Atlas then writes its own hash)", /^#map\/.+\?y=-210/.test(h) && !/war=/.test(h), h);
-    await page.waitForSelector(".atlas2[data-ready='1']", { timeout: 120000 });
-    await page.waitForFunction(() => document.querySelector(".atlas2").__atlas2.timeInfo().year === -210, null, { timeout: 120000 }).catch(() => {});
-    const w = await page.evaluate(() => { const c = document.querySelector(".atlas2").__atlas2; return { focus: c.wars().focus, shown: c.wars().shown.length, year: c.timeInfo().year }; });
-    check("the Atlas, opened there, is at that year and draws no war (CHANGED 2026-10-19: it used to have the war in focus)", w.focus === null && w.shown === 0 && w.year === -210, JSON.stringify(w));
+    // CHANGED 2026-12-15 (on request): the window's go button (open this on the Atlas) is gone
+    check("the war window has no go button", (await page.$(".map-card [data-mc='go']")) === null);
     await ctx.close();
   }
 
