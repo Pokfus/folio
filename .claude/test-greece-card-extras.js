@@ -42,6 +42,10 @@
         Plutarch's sea breeze (Themistocles 14) as the quotation; Plutarch and Cawkwell's view, uncited before, now cited; Siris (a new
         term) and Italy (Magna Graecia), Athenian democrats and the thetes linked; Ameinias and Phalerum new terms; Salamis with
         Psyttaleia, Mount Aegaleus, Athens, Phalerum, Piraeus, Megara, Aegina and the Isthmus; a 960px picture.
+     gr-440 (Herodotus): the places he says he saw as a table (Histories 2.3–4.81); the number section birth, Thurii, still writing
+        430 – 429 BCE and death between 429 and 413 BCE (the unsourced c. 425 gone); Halicarnassus, Caria, Thurii and Lygdamis (new terms),
+        Artemisia, his book and Athens's democracy linked; envoys, skulls and bronze link nothing; Halicarnassus in gold with Samos, Athens,
+        Thurii, Pella and the places he saw; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -277,6 +281,19 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const saMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-430's map names Salamis, Psyttaleia, Mount Aegaleus, Athens, Phalerum, Piraeus, Megara, Aegina and the Isthmus", ["Salamis", "Psyttaleia", "Mount Aegaleus", "Athens", "Phalerum", "Piraeus", "Megara", "Aegina", "Isthmus of Corinth"].every((x) => saMap.includes(x)), JSON.stringify(saMap));
+
+  await open("gr-440");
+  const he = await facts();
+  check("gr-440 has the places he says he saw, Memphis first and Exampaeus last", he.label === "Where he says he went" && he.rows.length === 7 && he.rows[0][0] === "Memphis" && /^Exampaeus/.test(he.rows[6][0]) && he.cellFn >= 7, JSON.stringify(he.rows.map((r) => r[0])));
+  check("…its cells link Memphis, Theban Thebes, Elephantine, Papremis and Scythia; skulls and bronze link nothing", ["Memphis_(Egypt)", "Thebes,_Egypt", "Elephantine", "Papremis", "Scythia"].every((k) => he.cellLinks.some((x) => x.endsWith("=" + k))) && !he.cellLinks.some((x) => /=(Skull|Bronze)$/.test(x)), JSON.stringify(he.cellLinks));
+  check("gr-440 links Halicarnassus, Caria, Lygdamis, Artemisia, Thurii and his book; Italy is Magna Graecia, democracy Athens's", ["Halicarnassus=Halicarnassus", "Caria=Caria", "Lygdamis=Lygdamis_II_of_Halicarnassus", "Queen Artemisia=Artemisia_I_of_Caria", "Thurii=Thurii", "his book=Histories_(Herodotus)", "Italy=Magna_Graecia", "democracy=Athenian_democracy"].every((x) => he.links.includes(x)) && !he.links.some((x) => /=Envoy$/.test(x)), JSON.stringify(he.links));
+  check("gr-440's number section is birth, Thurii, still writing and death", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Birth|To Thurii|Still writing|Death" && /between 429 and 413 BCE/.test(document.querySelector("#cpgBack .dt").textContent)));
+  check("gr-440 keeps the opening of the Histories (1.1)", /This is the display of the inquiry of Herodotus/.test(he.quote), he.quote.slice(0, 60));
+  check("gr-440's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Erodoto/.test(he.img), he.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const heMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-440's map names Halicarnassus, Samos, Athens, Thurii, Pella, Tyre, Memphis and Elephantine", ["Halicarnassus", "Samos", "Athens", "Thurii", "Pella", "Tyre", "Memphis", "Elephantine"].every((x) => heMap.includes(x)), JSON.stringify(heMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

@@ -15625,7 +15625,11 @@ window.GLOSSARY = {
 "Yudhishthira": "",
 "Siris,_Magna_Graecia": "",
 "Phalerum": "",
-"Ameinias_of_Athens": ""
+"Ameinias_of_Athens": "",
+"Halicarnassus": "",
+"Thurii": "",
+"Lygdamis_II_of_Halicarnassus": "",
+"Caria": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22971,7 +22975,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cyaxares": "r. c. 624–584 BCE",
 "Gerard_Lake,_1st_Viscount_Lake": "1744–1808",
 "Sixty-ninth_Amendment_of_the_Constitution_of_India": "1991",
-"Ameinias_of_Athens": "fl. 480 BCE"
+"Ameinias_of_Athens": "fl. 480 BCE",
+"Lygdamis_II_of_Halicarnassus": "5th century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -49542,7 +49547,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Yudhishthira": ["person","mythology","mahabharata","india"],
 "Siris,_Magna_Graecia": ["city","colony","history","greece","italy"],
 "Phalerum": ["harbour","geography","history","greece","attica"],
-"Ameinias_of_Athens": ["person","history","warfare","greece","athens"]
+"Ameinias_of_Athens": ["person","history","warfare","greece","athens"],
+"Halicarnassus": ["city","geography","history","greece","anatolia"],
+"Thurii": ["city","colony","history","greece","italy"],
+"Lygdamis_II_of_Halicarnassus": ["person","ruler","history","greece","anatolia"],
+"Caria": ["region","geography","history","greece","anatolia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
