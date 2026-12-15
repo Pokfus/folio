@@ -75,6 +75,8 @@
         the Parian Marble and the battle of Salamis linked; Salamis with Athens and Pella; the 960px picture.
      gr-607 (Aristophanes): his plays year by year as a table, Babylonians and Acharnians linking nothing; the Lysistrata quotation;
         the oligarchy of 411 linked to the Four Hundred, citizenship to nothing; Athens with Acharnae and Aegina; the 960px picture.
+     gr-627 (Socrates): his life as a table; Delium, Chaerephon and Xanthippe as new terms; Clouds, the Apology, the priestess and the
+        trial hand-linked; Alopece with Athens, Potidaea, Delium and Amphipolis; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -452,6 +454,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const arMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-607's map names Athens, Acharnae and Aegina", ["Athens", "Acharnae", "Aegina"].every((x) => arMap.includes(x)), JSON.stringify(arMap));
+
+  await open("gr-627");
+  const so = await facts();
+  check("gr-627 has his life, from his birth to his death", so.label === "His life" && so.rows.length === 9 && so.rows[0][0] === "469 BCE" && so.rows[8][0] === "399 BCE" && so.cellFn >= 9, JSON.stringify(so.rows.map((r) => r[0])));
+  check("…its cells link Delium, Xanthippe, Arginusae, the Thirty and the trial", ["Battle_of_Delium", "Xanthippe", "Battle_of_Arginusae", "Thirty_Tyrants", "Trial_of_Socrates"].every((k) => so.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(so.cellLinks));
+  check("gr-627 links Delium, Chaerephon, the Pythia and the trial", ["Delium=Battle_of_Delium", "Chaerephon=Chaerephon", "priestess=Pythia", "an Athenian jury convicted him=Trial_of_Socrates", "Apology=Apology_(Plato)"].every((x) => so.links.includes(x)), JSON.stringify(so.links));
+  check("gr-627's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Socrates_Louvre/.test(so.img), so.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const soMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-627's map names Potidaea, Delium and Amphipolis", ["Potidaea", "Delium", "Amphipolis"].every((x) => soMap.includes(x)), JSON.stringify(soMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

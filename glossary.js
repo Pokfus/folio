@@ -15638,7 +15638,10 @@ window.GLOSSARY = {
 "Greek_War_of_Independence": "",
 "Hubris": "",
 "Cyrus_the_Younger": "",
-"Parian_Marble": ""
+"Parian_Marble": "",
+"Battle_of_Delium": "",
+"Chaerephon": "",
+"Xanthippe": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22987,7 +22990,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ameinias_of_Athens": "fl. 480 BCE",
 "Lygdamis_II_of_Halicarnassus": "5th century BCE",
 "Pericles_the_Younger": "died 406 BCE",
-"Siege_of_the_Acropolis_(1687)": "1687 – 1688 CE"
+"Siege_of_the_Acropolis_(1687)": "1687 – 1688 CE",
+"Battle_of_Delium": "424 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33588,7 +33592,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ameinias_of_Athens": ["Ameinias of Pallene"],
 "Older_Parthenon": ["Pre-Parthenon"],
 "Hubris": ["hybris"],
-"Parian_Marble": ["Parian Chronicle","Marmor Parium"]
+"Parian_Marble": ["Parian Chronicle","Marmor Parium"],
+"Battle_of_Delium": ["Delium"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49574,7 +49579,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Greek_War_of_Independence": ["war","event","history","greece","modern history"],
 "Hubris": ["concept","law","greece","athens"],
 "Cyrus_the_Younger": ["person","history","persia","greece","war"],
-"Parian_Marble": ["inscription","chronicle","history","greece","source"]
+"Parian_Marble": ["inscription","chronicle","history","greece","source"],
+"Battle_of_Delium": ["event","warfare","greece","history"],
+"Chaerephon": ["person","philosophy","greece","athens"],
+"Xanthippe": ["person","greece","athens","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

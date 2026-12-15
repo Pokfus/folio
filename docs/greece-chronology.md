@@ -655,7 +655,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Gorgias: Embassy to Athens | 427 BCE | Diodorus Siculus, Library of History 12.53, trans. C. H. Oldfather, Perseus Digital… (`gr-624`) |
 | Prodicus: Socrates executed | 399 BCE (Prodicus still living, per Smith) | William Smith, ed., “Prodicus,” in A Dictionary of Greek and Roman Biography and… (`gr-625`) |
 | Antiphon: Four Hundred | 411 BCE | Michael Gagarin, review of Gerard J. Pendrick, ed., Antiphon the Sophist: The Fragments… (`gr-626`) |
-| Socrates | born 469 BCE; Potidaea 432 BCE; Delium 424 BCE; executed 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-627`) |
+| Socrates | born 469 BCE; Potidaea 432 BCE; Delium 424 BCE; Amphipolis 422 BCE; married Xanthippe about 416 BCE; the Arginusae trial 406 BCE; Leon of Salamis 404 BCE; executed 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-627`) |
 | Socrates executed | 399 BCE | James M. Ambury, “Socrates,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-627`) |
 | trial of Socrates: Socrates executed | 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-629`) |
 | trial of Socrates: Amnesty | 403 BCE (the Thirty overthrown) | James M. Ambury, “Socrates,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-629`) |
