@@ -48484,9 +48484,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* The reader's own note is ALWAYS the first thing under the answer box, on every card (2026-12-14, on request:
        "make it so the notes section is always right below the answer box"). */
     html += cardNoteHTML(c);
-    /* WHEN this was, among every dated card of its collection (see cardTimelineHTML): directly below the note
-       (2026-12-13, on request: "move it to just below the main answer box"; it sat below the Atlas box before). */
-    html += cardTimelineHTML(c);
     html += cardOverviewHTML(c);   // a battle's or a war's two sides, between the answer box and the Background
     const hasImg = !!(c.image && c.image.src);
     // one frame per card. Every writer retires the other field, so this only decides a hand-authored data.js
@@ -48542,6 +48539,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        sources section") — directly under the Background fold, above the Atlas box. See cardExampleHTML. */
     html += cardExampleHTML(c);
     html += cardLocatorHTML(c);
+    /* WHEN this was, among every dated card of its collection (see cardTimelineHTML): directly below the Atlas box
+       (2026-12-15, on request: "move the timeline section to just below the Atlas section"; from 2026-12-13 it sat
+       below the note), so above the causal strip; on a card with no Atlas box it follows the worked example. */
+    html += cardTimelineHTML(c);
     html += cardLeadsToHTML(c);
     /* …and the cards nearest this one, which is the same slot's other half (see relatedCardsHTML).
        Only for a CURATED card: a community deck has no tags to rank on and no collection to stay
