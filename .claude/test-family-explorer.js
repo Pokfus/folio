@@ -40,7 +40,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       more: [...sec.querySelectorAll(".fx-kids > .fx-n")].map((b) => b.querySelector(".fx-nm").textContent + ":" + ((b.querySelector(".fx-more") || {}).textContent || "")),
       info: (sec.querySelector(".fx-info") || {}).textContent || "", paths: sec.querySelectorAll(".fx-lines path").length,
       dbl: sec.querySelectorAll(".fx-lines path.fx-dbl").length, wed: !!sec.querySelector(".fx-par .fx-link.fx-wed"),
-      card: (sec.querySelector(".fx-card") || {}).dataset ? (sec.querySelector(".fx-card") || { dataset: {} }).dataset.kin : null,
+      chip: !!sec.querySelector(".fx-card") || [...sec.querySelectorAll("button")].some((b) => /open card/i.test(b.textContent)),
       partial: !!sec.querySelector(".fx-partial"), srcs: sec.querySelectorAll(".fx-src li").length, famMarks: sec.querySelectorAll(":scope > .label sup.fn").length, cardSrcs: document.querySelectorAll("#cpgBack .src-note .src-item").length, cardSrcText: [...document.querySelectorAll("#cpgBack .src-note .src-item")].map((li) => li.textContent).join(" | "),
       sw: sec.scrollWidth, cw: sec.clientWidth };
   });
@@ -73,7 +73,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   await page.locator(".card-family .fx-focus .ttip").click(); await page.waitForTimeout(400);
   check("…and a click on it opens the glossary window", await page.evaluate(() => !!document.querySelector(".gloss-win")));
   await page.keyboard.press("Escape"); await page.waitForTimeout(300);
-  check("Mars has a card of its own to open", r.card === "rm-908", r.card);
+  check("…and no Open card chip, though Mars has a card of its own (2026-12-15, on request)", r.chip === false);
   await page.locator(".card-family .fx-reset").click(); await page.waitForTimeout(450);
   r = await read(page);
   check("Back returns to Jupiter", r.focus === "Jupiter", r.focus);

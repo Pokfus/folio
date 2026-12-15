@@ -49439,12 +49439,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (hist.length > 1) head += '<nav class="fx-crumbs" aria-label="Path through the family">' + hist.map((y, i) => i === hist.length - 1 ? '<span aria-current="true">' + esc(nm(y)) + "</span>" : '<button type="button" data-fx-back="' + i + '">' + esc(nm(y)) + "</button>").join('<span class="fx-sep">›</span>') +
         '<button type="button" class="fx-reset" data-fx-back="0">Back to ' + esc(nm(home)) + "</button></nav>";
       const rel = x === home ? "" : famRelation(g, home, x);
-      const own = (g.cards[x] || []).filter((cid) => cid !== cardId);
-      const ownCard = own.find((cid) => cid.split("-")[0] === cardId.split("-")[0]) || own[0];
-      /* the focus's NAME is not repeated here: the name in the centre of the tree is the glossary link (2026-12-13, on request) */
+      /* the focus's NAME is not repeated here: the name in the centre of the tree is the glossary link (2026-12-13, on request);
+         and there is no "Open card" chip (2026-12-15, on request: removed) */
       const said = [p.note ? '<span class="fx-pnote">' + esc(p.note) + "</span>" : "", rel ? esc(rel) : ""].filter(Boolean).join(" · ");
-      if (said || ownCard) head += '<p class="fx-info">' + said +
-        (ownCard ? (said ? " " : "") + '<button type="button" class="fx-card" data-kin="' + esc(ownCard) + '">Open card</button>' : "") + "</p>";
+      if (said) head += '<p class="fx-info">' + said + "</p>";
       // parents
       const ps = parentsOf(x);
       let pr = "";

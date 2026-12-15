@@ -70,7 +70,7 @@ parents (joined by a double line only where a union says they married; an adopti
 siblings to its left and any spouse with no child together to its right, and the children grouped under the other parent, each child
 showing how many children it has. The lines are an SVG measured after layout (`famLines`), redrawn on resize. A click on any person
 moves the focus; a breadcrumb leads back. The line above gives the focus's note and how it is related to the card's subject in neutral
-words (`famRelation`: "Apollo's grandchild, through Asclepius" — the data records no one's sex), and, where the person has a card of their own, an "Open card" peek;
+words (`famRelation`: "Apollo's grandchild, through Asclepius" — the data records no one's sex) (the "Open card" chip beside it was removed on 2026-12-15, on request);
 it no longer repeats the focus's name (2026-12-13): the name in the centre of the tree, not a button, is the glossary link. A family wider than the card scrolls inside the section, opening with the focus centred; it shows a scrollbar that stays visible, and a mouse drags it sideways (`.fx-wide`, 2026-12-13 — a mouse wheel scrolls the page, so a mouse had no way to see the rest of a wide tree).
 
 Re-run after touching any of it: `node .claude/test-family-explorer.js` (and `node .claude/check-families.js` after editing families.js).
