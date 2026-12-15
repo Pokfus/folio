@@ -63,6 +63,8 @@
         places; Cyrus the Younger a new term, Cyrus the Great off; Megara opens the decree; the tribute list instead of gr-534's Pericles.
      gr-522 (Thucydides): his life as a table, from his deme of Halimus to his death, Rood (uncited before) now cited; the background 5 + 5;
         gold off; Athens with Halimus, Thasos, Eion and Amphipolis; the inscribed Naples double herm.
+     gr-587 (Greek tragedy): Aristotle's six parts as a table; the Antigone's Ode to Man as the quotation; the number section the prose's three
+        dates; the masks and the library at Alexandria linked; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -377,6 +379,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const tuMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-522's map names Athens, Thasos, Eion and Amphipolis", ["Athens", "Thasos", "Eion", "Amphipolis"].every((x) => tuMap.includes(x)), JSON.stringify(tuMap));
+
+  await open("gr-587");
+  const tr = await facts();
+  check("gr-587 has Aristotle's six parts, plot first and spectacle last", tr.label === "Aristotle's six parts of a tragedy" && tr.rows.length === 6 && tr.rows[0][0] === "Plot" && tr.rows[5][0] === "Spectacle" && tr.cellFn >= 6, JSON.stringify(tr.rows.map((r) => r[0])));
+  check("gr-587 links the masks and the library at Alexandria", tr.links.includes("masked performers=Tragic_mask") && tr.links.includes("the great library at Alexandria=Library_of_Alexandria"), JSON.stringify(tr.links));
+  check("gr-587 quotes the Antigone's Ode to Man", /Wonders are many, and none is more wonderful than man/.test(tr.quote), tr.quote.slice(0, 60));
+  check("gr-587's number section holds the prose's three dates", await page.evaluate(() => { const t = (document.querySelector("#cpgBack .dt") || {}).textContent || ""; return /405 BCE/.test(t) && /386 BCE/.test(t) && /338 BCE/.test(t) && !/535/.test(t); }), "");
+  check("gr-587's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Dionysos_mask_Louvre/.test(tr.img), tr.img);
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

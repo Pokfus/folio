@@ -603,7 +603,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | event or person | the collection says | source |
 |---|---|---|
 | Classical period | 480 – 323 BCE; Early Classical 480 – 450 BCE in art history | Hansen's and Major's reviews; Greenland's review (`gr-586`) |
-| Greek tragedy | no line: a genre; *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' statues and official texts after 338 BCE | Lambert's review of Hanink (`gr-587`) |
+| Greek tragedy | a genre; its number section (2026-12-15) the three dates of the prose: *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' statues and official texts after 338 BCE | Lambert's review of Hanink (`gr-587`) |
 | City Dionysia | begun in the third quarter of the 6th century BCE (one study, prose only); the Fasti's first preserved year 473/472 BCE | Delattre's review; Lambert's review of Millis and Olson (`gr-588`) |
 | Tragic chorus | no line: an institution; the chorus of the 4th century BCE (prose only) | Hanink's review of Jackson (`gr-589`) |
 | Thespis | first performed about 534 BCE on the Parian Marble; 536/535 – 533/532 BCE (the 61st Olympiad) in the Suda (two rows, each said whose); Peisistratus' tyranny from 561/560 BCE (prose only) | Palladini's and Martin's reviews; Suda On Line; Perrin's note to Plutarch, *Solon* 32 (`gr-590`) |
@@ -1753,6 +1753,7 @@ gr-583: 404; 395; 389
 gr-584: 403
 gr-585: 403; 401
 gr-586: 480; 323
+gr-587: 405; 386; 338
 gr-588: 473
 gr-590: 534; 536
 gr-591: 499; 490; 456
