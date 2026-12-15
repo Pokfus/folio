@@ -42,8 +42,10 @@ window.FAMILIES = {
   recorded, and the section says so in a line under the tree.
 - `sources` are the family's own citations. Since 2026-12-12 (on request) they are listed in the CARD'S OWN Sources section, after the
   card's sources and the borders', never under the tree: `cardFamilySources` → `cardSourcesShown`, a source the card already cites listed
-  once, and the Family label carries their markers (`famCiteSources`, which redraws the Sources section in place when `families.js` lands
-  after the back). Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
+  once (`famCiteSources`, which redraws the Sources section in place when `families.js` lands after the back). **The markers stand
+  behind the NAMES, not on the Family label** (2026-12-15, on request: "put the proper source citations behind the right names"): a person's
+  `src` lists the family sources whose cited passage names them — read off each passage, never guessed — and `famMount` draws each as a
+  `sup.fn` inside the name (`fnFor`, numbered against the card's list); a person no cited passage names has none. Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
   `adopted` — researched against the sources, never from memory. Never name a modern scholar in a note.
 - **One family is one connected group.** If a new tree shares a person with an existing family, it goes INTO that family (Claudius's
   grandfather Mark Antony is Cleopatra's partner, so the Ptolemies and the Julio-Claudians are one family). Never copy a person into a
@@ -64,13 +66,13 @@ subject was already a person in one of them were pointed in (Zeus, Hera, Mars, J
 
 ## The explorer (`cardFamilyHTML`, `mountCardFamily`, `famMount` in app.js)
 
-`cardFamilyHTML` writes a placeholder directly above the Sources (below the graphs; it sat between the Overview and the Background until 2026-12-13, moved on request); `mountCardFamily` (called from `mountCardMaps`, so every
+`cardFamilyHTML` writes a placeholder directly below the reader's note (2026-12-15, on request; from 2026-12-13 it sat directly above the Sources, and before that between the Overview and the Background); `mountCardFamily` (called from `mountCardMaps`, so every
 surface that mounts a card back gets it) loads `families` and `famMount` draws one generation up and one down around the focus:
 parents (joined by a double line only where a union says they married; an adoptive parent dashed to the side), the focus with its
 siblings to its left and any spouse with no child together to its right, and the children grouped under the other parent, each child
 showing how many children it has. The lines are an SVG measured after layout (`famLines`), redrawn on resize. A click on any person
 moves the focus; a breadcrumb leads back. The line above gives the focus's note and how it is related to the card's subject in neutral
-words (`famRelation`: "Apollo's grandchild, through Asclepius" — the data records no one's sex), and, where the person has a card of their own, an "Open card" peek;
-it no longer repeats the focus's name (2026-12-13): the name in the centre of the tree, not a button, is the glossary link. A family wider than the card scrolls inside the section, opening with the focus centred; it shows a scrollbar that stays visible, and a mouse drags it sideways (`.fx-wide`, 2026-12-13 — a mouse wheel scrolls the page, so a mouse had no way to see the rest of a wide tree).
+words (`famRelation`: "Apollo's grandchild, through Asclepius" — the data records no one's sex) (the "Open card" chip beside it was removed on 2026-12-15, on request);
+it no longer repeats the focus's name (2026-12-13): the name in the centre of the tree, not a button, is the glossary link. A family wider than the card scrolls inside the section, opening with the focus centred; a finger pans it and a mouse drags it sideways (`.fx-wide`, 2026-12-13 — a mouse wheel scrolls the page, so a mouse had no way to see the rest of a wide tree); it shows NO scrollbar (2026-12-15, on request — the visible bar of 2026-12-13 was removed: scrolling is by dragging only).
 
 Re-run after touching any of it: `node .claude/test-family-explorer.js` (and `node .claude/check-families.js` after editing families.js).

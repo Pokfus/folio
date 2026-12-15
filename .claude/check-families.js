@@ -3,8 +3,8 @@
 
    Proves, for every family: a title, a people table of slug ids each with a name, relations (parents / adopted / grandparents) that
    name people of the SAME family and never the person themself, no one their own ancestor, no unknown key, every glossary key `k`
-   present in glossary.js, unions between two people of the family of kind married | partner, notes about people of the family, and
-   at least one source. And for every card: its light `family` pointer is "<family>:<person>" and resolves, and no card still carries
+   present in glossary.js, unions between two people of the family of kind married | partner, notes about people of the family,
+   at least one source, and each person's `src` (indices of the family's sources) in range and unique. And for every card: its light `family` pointer is "<family>:<person>" and resolves, and no card still carries
    the old object form of 2026-12-10 (a tree of its own, which is what this file exists to stop).
 
    Usage: node .claude/check-families.js            # exit 1 on any fault
@@ -17,7 +17,7 @@ const G = read("glossary.js", "GLOSSARY");
 const { cards } = require("./card-io.js").loadCards();
 const faults = [];
 const bad = (m) => faults.push(m);
-const PERSON_KEYS = new Set(["n", "k", "parents", "adopted", "grandparents", "doubt", "full", "note"]);
+const PERSON_KEYS = new Set(["n", "k", "parents", "adopted", "grandparents", "doubt", "full", "note", "src"]);
 const FAMILY_KEYS = new Set(["title", "people", "unions", "notes", "sources"]);
 if (!FAM || typeof FAM !== "object") { console.error("families.js: window.FAMILIES missing"); process.exit(1); }
 for (const fid of Object.keys(FAM)) {
@@ -43,6 +43,12 @@ for (const fid of Object.keys(FAM)) {
     for (const f of ["doubt", "full"]) if (p[f] != null && p[f] !== true) bad(pa + ": " + f + " is true or absent");
     if (p.doubt && !p.parents) bad(pa + ": doubt with no parents");
     if (p.note != null && !String(p.note).trim()) bad(pa + ": an empty note");
+    // src: the family sources whose cited passage names this person, drawn as markers behind the name (2026-12-15)
+    if (p.src != null) {
+      const n = Array.isArray(F.sources) ? F.sources.length : 0;
+      if (!Array.isArray(p.src) || !p.src.length) bad(pa + ": src is a non-empty list of source indices or absent");
+      else p.src.forEach((i, j) => { if (!Number.isInteger(i) || i < 0 || i >= n) bad(pa + ": src[" + j + "] = " + i + " is no index of the family's sources"); else if (p.src.indexOf(i) !== j) bad(pa + ": src names source " + i + " twice"); });
+    }
   }
   // no one is their own ancestor
   const up = (id) => [].concat(P[id].parents || [], P[id].adopted || [], P[id].grandparents || []).filter((x) => P[x]);

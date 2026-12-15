@@ -33,18 +33,22 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   const read = (page) => page.evaluate(() => {
     const sec = document.querySelector(".card-family");
     if (!sec) return { has: false };
-    const names = (sel) => [...sec.querySelectorAll(sel)].map((b) => b.querySelector(".fx-nm").textContent);
+    const nmOf = (e) => e ? [...e.childNodes].filter((n) => !(n.matches && n.matches("sup.fn"))).map((n) => n.textContent).join("") : undefined;   // a name without its source markers
+    const names = (sel) => [...sec.querySelectorAll(sel)].map((b) => nmOf(b.querySelector(".fx-nm")));
     return { has: true, ready: sec.classList.contains("fx-ready"),
-      focus: (sec.querySelector(".fx-focus .fx-nm") || {}).textContent,
+      focus: nmOf(sec.querySelector(".fx-focus .fx-nm")),
       parents: names(".fx-par .fx-n"), chips: names(".fx-g > .fx-chip"), kids: names(".fx-kids > .fx-n"), sibs: names(".fx-l .fx-n"),
-      more: [...sec.querySelectorAll(".fx-kids > .fx-n")].map((b) => b.querySelector(".fx-nm").textContent + ":" + ((b.querySelector(".fx-more") || {}).textContent || "")),
+      more: [...sec.querySelectorAll(".fx-kids > .fx-n")].map((b) => nmOf(b.querySelector(".fx-nm")) + ":" + ((b.querySelector(".fx-more") || {}).textContent || "")),
       info: (sec.querySelector(".fx-info") || {}).textContent || "", paths: sec.querySelectorAll(".fx-lines path").length,
       dbl: sec.querySelectorAll(".fx-lines path.fx-dbl").length, wed: !!sec.querySelector(".fx-par .fx-link.fx-wed"),
-      card: (sec.querySelector(".fx-card") || {}).dataset ? (sec.querySelector(".fx-card") || { dataset: {} }).dataset.kin : null,
-      partial: !!sec.querySelector(".fx-partial"), srcs: sec.querySelectorAll(".fx-src li").length, famMarks: sec.querySelectorAll(":scope > .label sup.fn").length, cardSrcs: document.querySelectorAll("#cpgBack .src-note .src-item").length, cardSrcText: [...document.querySelectorAll("#cpgBack .src-note .src-item")].map((li) => li.textContent).join(" | "),
+      chip: !!sec.querySelector(".fx-card") || [...sec.querySelectorAll("button")].some((b) => /open card/i.test(b.textContent)),
+      partial: !!sec.querySelector(".fx-partial"), srcs: sec.querySelectorAll(".fx-src li").length, famMarks: sec.querySelectorAll(":scope > .label sup.fn").length,
+      /* each name's markers (2026-12-15): the number, and the card's Sources entry it points at */
+      nameMarks: [...sec.querySelectorAll(".fx-n .fx-nm")].map((e) => ({ n: nmOf(e), fns: [...e.querySelectorAll(":scope > sup.fn")].map((f) => { const n = +f.dataset.fn, li = document.querySelectorAll("#cpgBack .src-note .src-item")[n - 1]; return { n, shown: f.textContent === String(n), src: li ? li.textContent : null }; }) })), cardSrcs: document.querySelectorAll("#cpgBack .src-note .src-item").length, cardSrcText: [...document.querySelectorAll("#cpgBack .src-note .src-item")].map((li) => li.textContent).join(" | "),
       sw: sec.scrollWidth, cw: sec.clientWidth };
   });
-  const go = async (page, name) => { await page.locator(".card-family .fx-n", { hasText: name }).first().click(); await page.waitForTimeout(450); };
+  // the button itself, not its centre: a name's source markers sit inside it and a click on one jumps to the Sources (2026-12-15)
+  const go = async (page, name) => { await page.locator(".card-family .fx-n", { hasText: name }).first().evaluate((b) => b.click()); await page.waitForTimeout(450); };
   const page = await browser.newPage({ viewport: { width: 1100, height: 900 } });
   page.on("pageerror", (e) => errs.push(String(e)));
   await open(page, "rm-904");
@@ -57,7 +61,13 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   check("lines are drawn between relatives", r.paths >= 15, r.paths + " paths");
   /* the family's sources sit in the card's own Sources section, not under the tree (2026-12-12, on request) */
   check("the family's sources are in the card's Sources section, none under the tree", r.srcs === 0 && /Nature of the Gods/.test(r.cardSrcText) && /Hyginus/.test(r.cardSrcText), r.srcs + " / " + r.cardSrcs);
-  check("…and the Family label carries a marker for each of them", r.famMarks === 8 && r.famMarks <= r.cardSrcs, r.famMarks + "");
+  /* …and each source's marker stands behind the NAMES its passage gives, not on the Family label (2026-12-15, on request) */
+  check("…the Family label carries no markers", r.famMarks === 0, r.famMarks + "");
+  const marked = r.nameMarks.filter((m) => m.fns.length), allFns = [].concat(...r.nameMarks.map((m) => m.fns));
+  check("…the names carry them: Jupiter and most people on screen have at least one", marked.some((m) => m.n === "Jupiter") && marked.length >= r.nameMarks.length / 2, marked.length + " of " + r.nameMarks.length);
+  check("…every name's marker is numbered and points at a family source in the card's Sources section", allFns.length > 0 && allFns.every((f) => f.shown && f.src && /Cicero|Hyginus|Ovid|Virgil/.test(f.src)), JSON.stringify(allFns.filter((f) => !(f.shown && f.src)).slice(0, 3)));
+  const jm = await page.evaluate(() => { const f = document.querySelector(".card-family .fx-focus sup.fn"); if (!f) return null; const h = location.hash; f.click(); return { h, after: location.hash, focus: document.querySelector(".card-family .fx-focus .ttip, .card-family .fx-focus").textContent }; });
+  check("…and a click on a marker does not move the tree's focus", !!jm && /^Jupiter/.test(jm.focus), JSON.stringify(jm));
   check("Jupiter's own tree is researched (no partial notice)", !r.partial);
   await go(page, "Mars");
   r = await read(page);
@@ -73,7 +83,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   await page.locator(".card-family .fx-focus .ttip").click(); await page.waitForTimeout(400);
   check("…and a click on it opens the glossary window", await page.evaluate(() => !!document.querySelector(".gloss-win")));
   await page.keyboard.press("Escape"); await page.waitForTimeout(300);
-  check("Mars has a card of its own to open", r.card === "rm-908", r.card);
+  check("…and no Open card chip, though Mars has a card of its own (2026-12-15, on request)", r.chip === false);
   await page.locator(".card-family .fx-reset").click(); await page.waitForTimeout(450);
   r = await read(page);
   check("Back returns to Jupiter", r.focus === "Jupiter", r.focus);
@@ -107,13 +117,14 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   desk.on("pageerror", (e) => errs.push(String(e)));
   await open(desk, "rm-904");
   await desk.evaluate(() => document.querySelector(".fx-scroll").scrollIntoView({ block: "center" }));
-  const wide = await desk.evaluate(() => { const s = document.querySelector(".fx-scroll"); return { wide: s.classList.contains("fx-wide"), left: s.scrollLeft }; });
+  const wide = await desk.evaluate(() => { const s = document.querySelector(".fx-scroll"); return { wide: s.classList.contains("fx-wide"), left: s.scrollLeft, bar: s.offsetHeight - s.clientHeight }; });
   const fb = await desk.locator(".card-family .fx-focus").boundingBox();
   await desk.mouse.move(fb.x + fb.width / 2, fb.y + fb.height / 2); await desk.mouse.down();
   for (let i = 1; i <= 8; i++) await desk.mouse.move(fb.x + fb.width / 2 - i * 15, fb.y + fb.height / 2);
   await desk.mouse.up(); await desk.waitForTimeout(300);
-  const dr = await desk.evaluate(() => ({ left: document.querySelector(".fx-scroll").scrollLeft, focus: document.querySelector(".fx-focus .fx-nm").textContent }));
-  check("desktop: a wide tree is marked scrollable (visible bar, grab cursor)", wide.wide);
+  const dr = await desk.evaluate(() => ({ left: document.querySelector(".fx-scroll").scrollLeft, focus: ((e) => e ? [...e.childNodes].filter((n) => !(n.matches && n.matches("sup.fn"))).map((n) => n.textContent).join("") : undefined)(document.querySelector(".fx-focus .fx-nm")) }));
+  check("desktop: a wide tree is marked scrollable (grab cursor)", wide.wide);
+  check("…and shows no scrollbar: it scrolls by dragging only (2026-12-15, on request)", wide.bar === 0, wide.bar + " px");
   check("desktop: a mouse drag scrolls the tree sideways", dr.left >= wide.left + 100, wide.left + " → " + dr.left);
   check("desktop: the drag does not click the name it began on", dr.focus === "Jupiter", dr.focus);
   check("no page errors", !errs.length, errs.join(" | "));

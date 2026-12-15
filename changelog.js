@@ -35,28 +35,34 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1772", released: "2026-12-15T04:13Z" };
+window.FOLIO_VERSION = { v: "1.1785", released: "2026-12-15T04:55Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-15",
-    t: "Full-screen Atlas windows, wide card tables scroll on a phone",
+    t: "Reworked Greece cards, full-screen Atlas windows, family tree sources",
     items: [
+      "10 Ancient Greece cards have reworked content, tables, quotations, maps with their neighbouring places and better glossary links.",
       "A <b>table on a card</b> that is wider than a phone's screen can now be scrolled back to its left edge, not only to the right.",
       "Every <b>Atlas window</b> has a full-screen button; an <b>X</b> in the top right (or Escape) closes it again.",
       "An Atlas window's top-left switch now always opens on <b>Card</b>, showing only that card's own places.",
+      "On every card, the <b>Timeline</b> section now sits just below the Atlas section, after the Background.",
+      "On cards with a <b>Family</b> tree, it now sits near the top again, just below your note, without the Open card button.",
+      "A wide <b>family tree</b> now scrolls sideways by dragging alone, with no scrollbar under it.",
+      "In <b>family trees</b>, each source's number now stands behind the names that source gives, not on the Family heading.",
       "Atlas windows lose their <b>zoom buttons</b> and their <b>open-on-the-Atlas button</b>: pinch on a phone or scroll on a computer to zoom.",
     ],
   },
   {
     d: "2026-12-14",
-    t: "Reworked Rome cards, your note under a two-column answer box",
+    t: "Reworked Rome and Greece cards, your note under a two-column answer box",
     items: [
       "On every card, <b>Add a note</b> now sits directly below the answer box, above the timeline and everything else.",
       "With <b>Stylus mode</b> on, a finger can drag a card's <b>timeline</b> sideways again, as it scrolls the page up and down.",
       "The <b>answer box</b> now has two columns: the answer and what kind of thing it is on the left, the number section in its own panel on the right.",
       "In the answer box, the <b>kind</b> of thing a card is about now sits at the top right, level with the Answer label, and the number section no longer repeats it or counts the sources.",
       "19 Ancient Rome cards have reworked content, tables, quotations, maps with their neighbouring places and better glossary links.",
+      "3 Ancient Greece cards have reworked content, tables, quotations, maps with their neighbouring places and better glossary links.",
       "On a card's map, the places marked along a wall now sit on top of its line instead of under it.",
       "7 Ancient Rome cards about a person now open their life table with the birth.",
     ],

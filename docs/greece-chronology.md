@@ -124,6 +124,7 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Isthmian wall | c. 1250 – 1200 BCE | Rutter, Lessons 21 and 28: of the age of the last Argolid circuits, c. 1250 BCE, and apparently unfinished when the palaces fell c. 1200 BCE (`gr-101`) |
 | Troy VI; Troy VIIa | Troy VI from c. 1750 BCE, wrecked c. 1300 BCE; Troy VIIa destroyed c. 1230 – 1180 BCE (the general figure c. 1200 BCE) | Easton and Weninger and Rutter, Lesson 23, for the start; Hope Simpson for the earthquake c. 1300 and the sack c. 1200; Rutter, Lesson 27, for 1230 – 1180, adding that Blegen came to put it a generation earlier (`gr-102`, `gr-103`) |
 | Troy made a city | 334 BCE | Strabo 13.1.26: Alexander's visit (`gr-102`) |
+| Troy III – V; Troy VIIb; Ilion | Troy III c. 2270 – 2170 BCE; a gap ("Proto-IV"?) of about 110 years; Troy IV from c. 2060 BCE, Troy V ends c. 1750 BCE; Troy VIIb c. 1200 – 1050 BCE or later; Aeolic Greeks resettle the late 8th century BCE; Fimbria takes Ilion in the Mithridatic war | Easton and Weninger 2023 (Troy III begins 2267±10, ends 2170±10 cal BC; a 110±20-year gap; Troy IV begins 2060±10 cal BC); Rutter, Lesson 27 (VIIb1 c. 1230/1180 – 1150, VIIb2 c. 1150 – 1050 or later; the late 8th-century resettlement); Strabo 13.1.27 (Fimbria, Sulla, Caesar) (`gr-102`, its table) |
 | Lower city of Troy: the ditches | inner ditch c. 1500 – 1400 BCE; outer ditch c. 1250 – 1175 BCE (Troy VIIa) | Jablonka and Rose 2004 (`gr-104`) |
 | Beşik Bay graves | c. 1360 – 1320 BCE | Rutter, Lesson 23, and Kolb 2004 (`gr-105`) |
 | Wilusa in Hittite texts | c. 1400 – 1209 BCE; the Alaksandu treaty c. 1280 BCE | Hope Simpson: from Tudhaliya I/II, c. 1400, to the end of Tudhaliya IV, c. 1209; Rose and Kolb for Muwatalli II's treaty (`gr-106`) |
@@ -190,6 +191,7 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Geometric pottery | c. 900 – 700 BCE | as the Geometric row (`gr-125`) |
 | Hero cult at Bronze Age tombs | mainly c. 900 – 700 BCE; at Menidi into c. 500 – 400 BCE | the Geometric row; the West Attica ephorate for Menidi (`gr-126`) |
 | The Homeric poems composed | c. 700 BCE ("not much before 700") | Pisano's review of Graziosi; the convention of every card that dates the poems (`gr-127`, `gr-128`, `gr-130` – `gr-133`, `gr-135`). Pre-eminent over the rest of epic by c. 500 BCE (Holmberg, `gr-128`) |
+| The *Iliad*'s poet at work, one modern view | c. 680 – 640 BCE, revising a written text | Ford's review of West, *The Making of the Iliad* (2011); given as one reconstruction, not the convention (`gr-128`, `gr-130`) |
 | Nestor's Cup buried | c. 750 – 700 BCE | Gigante et al. 2021 (`gr-132`) |
 | Homeric Question, modern | Wolf's *Prolegomena* 1795; Parry's fieldwork 1933 – 1935; *The Singer of Tales* 1960; Parry's thesis 1928 | the reviews on `gr-129`; the Milman Parry Collection's own page (`gr-129`, `gr-133`) |
 | Rhapsodes at Athens and Syracuse | the Panathenaic rule c. 560 – 510 BCE; Cynaethus at Syracuse 504 – 501 BCE; Lycurgus's speech 330 BCE | Lycurgus, *Against Leocrates* 102, and Nagy for the rule; Collins for Cynaethus (`gr-134`) |
@@ -197,6 +199,7 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | basileus rises from palace headman to leading man | c. 1200 – 1000 BCE | Rutter, Lesson 25 (`gr-139`) |
 | Hesiod; *Theogony*; *Works and Days* | c. 700 BCE | Howe's review of Edwards and Scodel's of Koning for the poet; Cook's review of Latacz for the poems (`gr-140` – `gr-143`). Flores (via `gr-143`'s source 5) puts *Works and Days* in the 7th century; the collection keeps c. 700 |
 | Greek alphabet | adopted c. 800 BCE (the usual date); oldest finds c. 750 – 700 BCE | Lang's review of Powell; Waal 2018, who argues for an arrival by the 11th century BCE, which `gr-144` gives in prose only |
+| The earliest alphabetic writing | a flask from Gabii c. 825 BCE at the latest; Phrygian at Gordion c. 800 BCE; Methone and the Dipylon inscription 8th century BCE; Nestor's Cup c. 750 – 700 BCE; the Marsiliana tablet c. 700 BCE; left to right the rule from c. 500 BCE | Waal 2018 (`gr-144`, its table; the last from the card's own source 6) |
 | Phoenician alphabet | its own script on the Phoenician coast by c. 1000 BCE; Ugarit's cuneiform alphabet from c. 1400 BCE | Waal 2018 (`gr-145`) |
 | Dipylon inscription | the jug c. 740 BCE; found 1871 | Cardin 2017; Galanakis for the 1871 dig (`gr-146`) |
 | Nestor's Cup | made c. 730 BCE; buried c. 720 BCE | Gigante et al. 2021 (`gr-147`); `gr-132`'s "c. 750 – 700 BCE" is the same tomb's broader bracket |
@@ -271,8 +274,9 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-254`, `gr-259`).
 | Greek mercenaries in Egypt | Psammetichus I 664 – 610 BCE; Abu Simbel 593 – 592 BCE | Nadig's review; Struffolino (`gr-222`) |
 | Coinage | invented c. 660 – 630 BCE; Athens minting c. 525 – 500 BCE; the Ephesus deposit c. 640 – 620 BCE | Meadows 2021; Monson's review of van Wees (`gr-224`, `gr-225`) |
 | Olympic Games and truce | first games 776 BCE by tradition; Hippias's list c. 400 BCE; Sparta barred 420 BCE; still held 385 CE; ended c. 408 – 450 CE, not 393 | Brunet's review of Christesen; Thucydides 5.49–50; Kennell's review of Remijsen (`gr-229`, `gr-230`) |
+| Olympic events added | by festival, after Pausanias 5.8: double race 14th, long race 15th, pentathlon and wrestling 18th, boxing 23rd, four-horse chariot 25th, pankration and horse race 33rd, boys' running and wrestling 37th, race in armour 65th, two-horse chariot 93rd | Pausanias 5.8; the years (724 … 408 BCE) are counted from the traditional 776 BCE, and the table says so (`gr-229`, its table) |
 | Pythian games | founded 586 or 582 BCE | Childs's review (`gr-228`) |
-| Sparta | state formed in the 8th century BCE; empire 404 – 371 BCE; independence ended 192 BCE; taken by Alaric 396 CE | Larson's review; Smith's review of Matyszak; Humble's review (`gr-231`) |
+| Sparta | state formed in the 8th century BCE; led the Peloponnesian League by c. 500 BCE; empire 404 – 371 BCE; Messenia freed 370 – 369 BCE; independence ended 192 BCE; taken by Alaric 396 CE | Larson's review; Smith's review of Matyszak; Humble's review (`gr-231`) |
 | Messenia | conquered in the 8th – 7th centuries BCE; freed 370 – 369 BCE | Lafond's and Roy's reviews of Luraghi (`gr-233`, `gr-235`, `gr-239`, `gr-240`) |
 | First and Second Messenian Wars | traditionally 743 – 724 and 685 – 668 BCE (Pausanias, by the Loeb notes); lowered to c. 690 – 670 and c. 640 – 600 BCE on one reconstruction | Pausanias 4.5, 4.13, 4.15, 4.23; van Wees's review of Meier (`gr-236`, `gr-237`) |
 | Tyrtaeus | prime 640 – 637 BCE (the Suda's 35th Olympiad) | Edmonds, *Elegy and Iambus* (`gr-238`) |
@@ -333,7 +337,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | The Hipparchan herm from Koropi | c. 525 – 514 BCE | AIO, IG I³ 1023 (`gr-301`) |
 | Tyrant-slayer statues | Antenor's pair soon after 510 BCE on the usual view, after Marathon on one; carried off by Xerxes 480 BCE; Critius and Nesiotes' pair 477/476 BCE | AIO, IG I³ 502; Keesling's review of Azoulay (`gr-303`) |
 | Cleisthenes archon under the tyrants | 525/524 BCE | Loomis's review of Lavelle; Lavelle 2014 (`gr-304`) |
-| Cylon's coup | the 7th century BCE (prose; `gr-282` keeps 636 BCE from its own sources) | Nakassis 2011 (`gr-304`) |
+| Cylon's coup | the 7th century BCE (prose; `gr-282` keeps 636 BCE from its own sources) | Nakassis 2011 (`gr-304`); `gr-173`'s "about 632 BCE", from Papadopoulos's review of Frederiksen, brought to the same convention (2026-12-15) |
+| The Athenian Acropolis | Neolithic traces; the ancient sanctuary ends in the late 5th century CE; Morosini's assault 1687; an archaeological site from 1834 | Rotroff's review of Hurwit (`gr-173`, its table) |
 | Fall of the Peisistratids | 510 BCE; the archon year of Harpactides 511/510 BCE | Forrest 1969; Ruebel 1973 (`gr-305`) |
 | Cleomenes and Isagoras besieged on the Acropolis | 508/507 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
 | Peloponnesian army at Eleusis | spring 506 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
@@ -391,12 +396,12 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Simonides | the Suda's birth 556 – 553 BCE (or 532 – 529 BCE) and death 468 – 465 BCE; an elegy papyrus published 1992 CE | Suda; Nobili 2011 (`gr-362`) |
 | Symposium | no year: reclining at a feast known to Alcman in the 7th century BCE; the line is empty | Hamilton's review of Murray (`gr-363`) |
 | Skolion | the Harmodius song c. 500 BCE; the Attic collection shortly before 450 BCE | Smyth 1900 (`gr-364`) |
-| Aesop | no year: a semi-legendary figure; the *Life of Aesop* written between the 1st century BCE and the 2nd century CE. Konstantakos cites ancient dates (a prime of 572 – 569 BCE, death 564 BCE) that the card leaves out | Herodotus 2.134; Konstantakos 2013 (`gr-365`) |
+| Aesop | no year: a semi-legendary figure; the *Life of Aesop* written between the 1st century BCE and the 2nd century CE. Konstantakos cites ancient dates — a prime of 572 – 569 BCE (Diogenes Laertius 1.72), death at Delphi 564 BCE (IG XIV 1297, Eusebius) — which the card gives as the ancient tradition since the Dec 2026 rework; the "c. 620 BCE" birth had no source and went | Herodotus 2.134; Konstantakos 2013 (`gr-365`) |
 | Presocratics | the 6th and 5th centuries BCE; no year | Curd, SEP (`gr-366`) |
 | Thales | the eclipse 585 BCE (28 May); named first of the Sages in the archonship of Damasias, 582/581 BCE | O'Grady, IEP; Herodotus 1.74 (`gr-367`) |
 | Anaximander | 64 in 547/546 BCE and died soon after (Apollodorus); one study redates him | Diogenes Laertius 2.2, with Hicks's note; Moore's review (`gr-368`) |
 | Anaximenes | died in the 63rd Olympiad, 528 – 525 BCE (Apollodorus); one study puts him half a century later | Diogenes Laertius 2.3; Moore's review (`gr-369`, `gr-370`) |
-| Pythagoras | prime in the 60th Olympiad (Diogenes), 540 – 536 BCE in Hicks's note; 532 – 528 BCE (Clement) | Diogenes Laertius 8.45, with Hicks's notes (`gr-371`). Hicks converts the same Olympiad as 540 – 537 BCE for Xenophanes (`gr-373`); each card prints its own source's figure |
+| Pythagoras | born c. 570 BCE; to Croton c. 530 BCE; to Metapontum c. 510 BCE; died there c. 490 BCE (Huffman, SEP; the card's old "c. 495" had no source, Dec 2026); prime in the 60th Olympiad (Diogenes), 540 – 536 BCE in Hicks's note; 532 – 528 BCE (Clement) | Diogenes Laertius 8.45, with Hicks's notes (`gr-371`). Hicks converts the same Olympiad as 540 – 537 BCE for Xenophanes (`gr-373`); each card prints its own source's figure |
 | Pythagoreanism | the clubs attacked c. 450 BCE; the communities died out in the mid-4th century BCE | Huffman, SEP (`gr-372`) |
 | Xenophanes | prime 540 – 537 BCE (Diogenes) | Diogenes Laertius 9.20, with Hicks's note (`gr-373`) |
 | Heraclitus, Parmenides | prime 504 – 500 BCE (Diogenes, 69th Olympiad); Parmenides active in the early 5th century BCE on the modern view | Diogenes Laertius 9.1, 9.23; Palmer, SEP (`gr-374`, `gr-375`, `gr-377`) |
@@ -429,7 +434,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 |---|---|---|
 | Datis and Artaphernes | Datis carries a sealed document from Sardis early in 494 BCE; the expedition 490 BCE; Artaphernes and Datis' sons in Xerxes' army 480 BCE | Schmitt, "Datis", Iranica; Rhodes 2013; Lendering, Livius (`gr-401`) |
 | Sack of Eretria | 490 BCE, after a 6-day siege; the captives settled at Ardericca afterwards | Schmitt, "Arderikka", Iranica; Lendering, Livius (`gr-402`) |
-| Marathon | late summer 490 BCE; the day is disputed (mid-August or mid-September), so the line gives the year only | Rhodes 2013; Lendering, Livius (`gr-403`, `gr-405` – `gr-408`) |
+| Marathon | late summer 490 BCE; the day is disputed (mid-August or mid-September), so the line gives the year only (Dec 2026: a "12 September" had crept back into `gr-403` and went again) | Rhodes 2013; Lendering, Livius (`gr-403`, `gr-405` – `gr-408`) |
 | Miltiades | archon 524/523 BCE; tried for tyranny 493/492 BCE; condemned after Paros and died 489 BCE | Lendering, Livius; Loomis's review of Lavelle (`gr-404`) |
 | Callimachus | polemarch and killed at Marathon, 490 BCE | Herodotus; Acropolis Museum; Harrison 1971 (`gr-405`) |
 | The Soros | raised 490 BCE; dug 1890 – 1891 CE | Petrovic 2013; Frazer 1898 (`gr-407`) |
@@ -1318,7 +1323,7 @@ gr-098: 1700
 gr-099: 1250; 1882; 1931
 gr-100: 1300
 gr-101: 1250; 1200
-gr-102: 1750
+gr-102: 1750; 1200; 334
 gr-103: 1300
 gr-104: 1500; 1400
 gr-105: 1360; 1320
@@ -1357,7 +1362,7 @@ gr-140: 700
 gr-141: 700
 gr-142: 700
 gr-143: 700
-gr-144: 800; 750; 700
+gr-144: 800; 750; 700; 500
 gr-145: 1000
 gr-146: 740; 1871
 gr-147: 730; 720
@@ -1544,7 +1549,7 @@ gr-367: 585; 582; 581
 gr-368: 546
 gr-369: 528; 525
 gr-370: 585; 528; 525
-gr-371: 540; 536
+gr-371: 570; 530; 510; 490
 gr-372: 450
 gr-373: 540; 537
 gr-374: 504; 500

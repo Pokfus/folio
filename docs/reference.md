@@ -5753,7 +5753,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   scrolling still doesn't work": the rail had relied on the browser's native sideways pan inside ancestors that all say
   `touch-action:pan-y`, which a browser may or may not exempt a nested scroller from; now `.tl-scroll.can-scroll` is
   `touch-action:pan-y pinch-zoom` itself and `tlDrag` moves it for every pointer (finger, pen, mouse), with a glide after a
-  flick; a drag that starts vertical is the page's, one past 5 px swallows its click. Re-run after touching: `test-card-timeline.js`
+  flick; a drag that starts vertical is the page's, one past 5 px swallows its click. **MOVED AGAIN 2026-12-15, on request** ("move the timeline section to just below the Atlas section"): emitted
+  directly after `cardLocatorHTML` in `buildBack`, above the causal strip; a card with no Atlas box has it after the Background / worked example. Re-run after touching: `test-card-timeline.js`
   (its §4b drives a real touch through CDP). THE EDITOR'S SWITCH: the meta row's `timelines` select (`#adminTlMode`: not on timelines /
   an event / a period, with the date boxes that follow it) writes the delta `ADMIN_EDITS.cardTimeline[id]` —
   "none" takes a shipped card off every timeline, an object sets its dates, no key means as shipped — which
