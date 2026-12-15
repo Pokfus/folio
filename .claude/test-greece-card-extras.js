@@ -261,6 +261,14 @@ const srv = http.createServer((rq, rs) => {
     check(id + " links " + keys.join(", "), keys.every((k) => got.includes(k)), JSON.stringify(got));
   }
 
+  /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
+  for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
+    await open(id);
+    const got = await page.evaluate(() => [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k));
+    check(id + " links its new terms " + keys.join(", "), keys.every((k) => got.includes(k)), JSON.stringify(got));
+  }
+  check("gr-130's Paris is the Trojan prince, never the French capital", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .ttip")].some((s) => s.dataset.k === "Paris_(mythology)") && ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => s.dataset.k === "Paris")));
+
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
