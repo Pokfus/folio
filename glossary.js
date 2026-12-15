@@ -15629,7 +15629,9 @@ window.GLOSSARY = {
 "Halicarnassus": "",
 "Thurii": "",
 "Lygdamis_II_of_Halicarnassus": "",
-"Caria": ""
+"Caria": "",
+"Pericles_the_Younger": "",
+"Callias_III": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22976,7 +22978,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gerard_Lake,_1st_Viscount_Lake": "1744–1808",
 "Sixty-ninth_Amendment_of_the_Constitution_of_India": "1991",
 "Ameinias_of_Athens": "fl. 480 BCE",
-"Lygdamis_II_of_Halicarnassus": "5th century BCE"
+"Lygdamis_II_of_Halicarnassus": "5th century BCE",
+"Pericles_the_Younger": "died 406 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -49551,7 +49554,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Halicarnassus": ["city","geography","history","greece","anatolia"],
 "Thurii": ["city","colony","history","greece","italy"],
 "Lygdamis_II_of_Halicarnassus": ["person","ruler","history","greece","anatolia"],
-"Caria": ["region","geography","history","greece","anatolia"]
+"Caria": ["region","geography","history","greece","anatolia"],
+"Pericles_the_Younger": ["person","history","warfare","greece","athens"],
+"Callias_III": ["person","history","greece","athens","wealth"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

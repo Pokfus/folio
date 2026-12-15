@@ -49,6 +49,10 @@
      gr-450 (barbarian): how the word grew, as Strabo tells it (14.2.28), as a table; the Athenians' kinship of all Greeks (Herodotus
         8.144) as the quotation; the play Persians, the Romans and the Greeks linked, the elders (Starets) and today's Greece not; no map, an idea;
         a 960px picture.
+     gr-467 (Pericles): his family as a table, his father to his ward Alcibiades; Cromey on his wife's marriages, uncited before, now cited;
+        the Funeral Oration (Thucydides 2.40–41) as the quotation; Agariste, the citizenship law, jury pay, the building programme, the war,
+        his strategy and the play Persians linked, the constitution and the elders (Starets) not; Pericles the Younger and Callias new terms;
+        Athens in gold with Piraeus, Sparta, Mount Mycale, Miletus and Arginusae; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -305,6 +309,18 @@ const srv = http.createServer((rq, rs) => {
   check("gr-450's Persians is the play, its Romans and Greek linked; the elders and today's Greece link nothing", ba.links.includes("Persians=Persians_(play)") && ba.links.includes("Romans=Ancient_Rome") && ba.links.includes("Greek=Ancient_Greece") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Starets|Greece)$/.test(s.dataset.k))), JSON.stringify(ba.links));
   check("gr-450 quotes the kinship of all Greeks (Herodotus 8.144)", /kinship of all Greeks in blood and speech/.test(ba.quote), ba.quote.slice(0, 60));
   check("gr-450's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Greek-Persian_duel_1/.test(ba.img), ba.img);
+
+  await open("gr-467");
+  const pe = await facts();
+  check("gr-467 has his family, his father first and his ward Alcibiades last", pe.label === "His family" && pe.rows.length === 8 && /^Xanthippus/.test(pe.rows[0][0]) && /^Alcibiades/.test(pe.rows[7][0]) && pe.cellFn >= 9, JSON.stringify(pe.rows.map((r) => r[0])));
+  check("…its cells link Pericles the Younger, Callias, Arginusae and Mycale; no elder opens Starets", ["Pericles_the_Younger", "Callias_III", "Battle_of_Arginusae", "Battle_of_Mycale"].every((k) => pe.cellLinks.some((x) => x.endsWith("=" + k))) && !pe.cellLinks.some((x) => /=Starets$/.test(x)), JSON.stringify(pe.cellLinks));
+  check("gr-467 links Agariste, the citizenship law, jury pay, the building programme, the war and his strategy; Persians is the play", ["Agariste=Agariste_(mother_of_Pericles)", "the law limiting citizenship=Pericles'_citizenship_law", "pay for jurors=Dikasteria", "a great building programme=Periclean_building_programme", "war with Sparta=Peloponnesian_War", "Persians=Persians_(play)", "democracy=Athenian_democracy"].every((x) => pe.links.includes(x)) && pe.links.some((x) => /=Periclean_strategy$/.test(x)) && !pe.links.some((x) => /=Constitution$/.test(x)), JSON.stringify(pe.links));
+  check("gr-467 quotes the Funeral Oration (Thucydides 2.40–41)", /school of Hellas/.test(pe.quote) && /We cultivate refinement/.test(pe.quote), pe.quote.slice(0, 60));
+  check("gr-467's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Pericles_Townley_BM_549/.test(pe.img), pe.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const peMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-467's map names Athens, Piraeus, Sparta, Mount Mycale, Miletus and Arginusae", ["Athens", "Piraeus", "Sparta", "Mount Mycale", "Miletus", "Arginusae"].every((x) => peMap.includes(x)), JSON.stringify(peMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
