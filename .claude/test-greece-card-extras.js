@@ -53,7 +53,7 @@
         the Funeral Oration (Thucydides 2.40–41) as the quotation; Agariste, the citizenship law, jury pay, the building programme, the war,
         his strategy and the play Persians linked, the constitution and the elders (Starets) not; Pericles the Younger and Callias new terms;
         Athens in gold with Piraeus, Sparta, Mount Mycale, Miletus and Arginusae; a 960px picture.
-     gr-495 (Parthenon): the statue as Pausanias saw it, part by part; Plutarch (Pericles 13) on the speed of the works as the quotation;
+     gr-495 (Parthenon): its history as a table, from the older temple to the restorations (2026-12-15, replacing the statue); Plutarch (Pericles 13) on the speed of the works as the quotation;
         the older temple, the 1687 siege, the Elgin Marbles and the War of Independence linked, Pilgrims, gold and ivory not;
         Athens in gold with Mount Pentelicus and Marathon; a 960px picture.
      gr-511 (slavery): Kephisodoros' 16 slaves sold in 414 BCE as a table, with their peoples linked; Aristotle's animated instrument run to
@@ -330,8 +330,8 @@ const srv = http.createServer((rq, rs) => {
 
   await open("gr-495");
   const pa = await facts();
-  check("gr-495 has the statue as Pausanias saw it, its material first and its pedestal last", pa.label === "The statue, as Pausanias saw it" && pa.rows.length === 8 && pa.rows[0][0] === "Material" && pa.rows[7][0] === "Pedestal" && pa.cellFn >= 8, JSON.stringify(pa.rows.map((r) => r[0])));
-  check("…its cells link the Sphinx, Medusa and Pandora", ["Sphinx_(Greek_mythology)", "Medusa", "Pandora"].every((k) => pa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(pa.cellLinks));
+  check("gr-495 has its history as a table, the older temple first and the restorations last", pa.label === "The Parthenon through time" && pa.rows.length === 10 && pa.rows[0][0] === "After 490 BCE" && /^1896/.test(pa.rows[9][0]) && pa.cellFn >= 10, JSON.stringify(pa.rows.map((r) => r[0])));
+  check("…its cells link the older temple, the 1687 siege and the Elgin Marbles", ["Older_Parthenon", "Siege_of_the_Acropolis_(1687)", "Elgin_Marbles"].every((k) => pa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(pa.cellLinks));
   check("gr-495 links the older temple, Marathon, the statue, the 1687 siege, the Elgin Marbles and the War of Independence; no Pilgrims, gold or ivory", ["an older temple=Older_Parthenon", "Marathon=Battle_of_Marathon", "a gold-and-ivory statue of her=Athena_Parthenos", "a Venetian mortar bomb=Siege_of_the_Acropolis_(1687)", "Lord Elgin's agents=Elgin_Marbles", "Greek independence=Greek_War_of_Independence", "Doric=Doric_order", "Ottomans=Ottoman_Empire"].every((x) => pa.links.includes(x)) && !pa.links.some((x) => /=(Pilgrims_\(Plymouth_Colony\)|Gold|Ivory)$/.test(x)), JSON.stringify(pa.links));
   check("gr-495 quotes Plutarch on the works made in a short time for all time (Pericles 13)", /created in a short time for all time/.test(pa.quote), pa.quote.slice(0, 60));
   check("gr-495's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-1010_Parthenon/.test(pa.img), pa.img);
