@@ -199,6 +199,7 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | basileus rises from palace headman to leading man | c. 1200 – 1000 BCE | Rutter, Lesson 25 (`gr-139`) |
 | Hesiod; *Theogony*; *Works and Days* | c. 700 BCE | Howe's review of Edwards and Scodel's of Koning for the poet; Cook's review of Latacz for the poems (`gr-140` – `gr-143`). Flores (via `gr-143`'s source 5) puts *Works and Days* in the 7th century; the collection keeps c. 700 |
 | Greek alphabet | adopted c. 800 BCE (the usual date); oldest finds c. 750 – 700 BCE | Lang's review of Powell; Waal 2018, who argues for an arrival by the 11th century BCE, which `gr-144` gives in prose only |
+| The earliest alphabetic writing | a flask from Gabii c. 825 BCE at the latest; Phrygian at Gordion c. 800 BCE; Methone and the Dipylon inscription 8th century BCE; Nestor's Cup c. 750 – 700 BCE; the Marsiliana tablet c. 700 BCE; left to right the rule from c. 500 BCE | Waal 2018 (`gr-144`, its table; the last from the card's own source 6) |
 | Phoenician alphabet | its own script on the Phoenician coast by c. 1000 BCE; Ugarit's cuneiform alphabet from c. 1400 BCE | Waal 2018 (`gr-145`) |
 | Dipylon inscription | the jug c. 740 BCE; found 1871 | Cardin 2017; Galanakis for the 1871 dig (`gr-146`) |
 | Nestor's Cup | made c. 730 BCE; buried c. 720 BCE | Gigante et al. 2021 (`gr-147`); `gr-132`'s "c. 750 – 700 BCE" is the same tomb's broader bracket |
@@ -1359,7 +1360,7 @@ gr-140: 700
 gr-141: 700
 gr-142: 700
 gr-143: 700
-gr-144: 800; 750; 700
+gr-144: 800; 750; 700; 500
 gr-145: 1000
 gr-146: 740; 1871
 gr-147: 730; 720

@@ -15,6 +15,9 @@
      gr-131 (Odyssey): Odysseus's wanderings as he tells them, as a table; his "I am Odysseus, son of Laertes" (Odyssey 9.19–28) as the
         quotation; Ithaca a plain red dot with Pylos, Sparta and Troy, the wanderings' lands left off the map; Alexandria opens the Library
         of Alexandria; the cattle link nothing; a 960px picture.
+     gr-144 (Greek alphabet): the earliest alphabetic writing as a table, Gabii to Marsiliana; left to right c. 500 BCE in the number section;
+        Tyre a plain red dot with Byblos, Thebes, Lefkandi and the find spots, Methone the Macedonian one; Italy and pottery link nothing; Rizza's review
+        of Woodard, uncited before, now cited.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -116,6 +119,19 @@ const srv = http.createServer((rq, rs) => {
   check("gr-131's map names Ithaca, Pylos, Sparta and Troy", ["Ithaca", "Pylos", "Sparta", "Troy"].every((x) => odyMap.includes(x)), JSON.stringify(odyMap));
   const odyNote = await page.evaluate(() => (document.querySelector("#cpgBack .card-loc .loc-key") || {}).textContent || "");
   check("…and says the wanderings' lands are not mapped", /not mapped/.test(odyNote), odyNote.slice(0, 80));
+
+  await open("gr-144");
+  const alp = await facts();
+  check("gr-144 has the earliest alphabetic writing, Gabii first and Marsiliana last", alp.label === "The earliest alphabetic writing" && alp.rows.length === 6 && alp.rows[0][1] === "Gabii, Latium" && alp.rows[5][0] === "The Marsiliana tablet" && alp.cellFn >= 6, JSON.stringify(alp.rows.map((r) => r[0])));
+  check("…with Nestor's Cup c. 750 – 700 BCE and linked", alp.rows[3][2] === "c. 750 – 700 BCE" && alp.cellLinks.includes("Nestor's Cup=Nestor's_Cup"), JSON.stringify(alp.cellLinks));
+  check("gr-144's Italy (today's country) and the everyday pottery link nothing", !alp.links.some((x) => /=Italy$/.test(x)) && !alp.cellLinks.some((x) => /=Pottery$/.test(x)), JSON.stringify(alp.links));
+  check("gr-144's number section adds left to right", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Usually dated|Oldest finds|Left to right"));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const alpLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-144"); return c && c.locator; });
+  check("gr-144's map is plain, Tyre with nine neighbours, Methone in Pieria", alpLoc && alpLoc.plain === true && alpLoc.name === "Tyre" && alpLoc.also.length === 9 && alpLoc.also.some((a) => a.name === "Methone" && a.at[1] > 40), JSON.stringify(alpLoc));
+  const alpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("…and names Tyre, Gordion, Pithekoussai and Marsiliana", ["Tyre", "Gordion", "Pithekoussai", "Marsiliana"].every((x) => alpMap.includes(x)), JSON.stringify(alpMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
