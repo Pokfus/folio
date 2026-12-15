@@ -36,6 +36,8 @@
         cavalry tradition cited; Datis and Artaphernes linked apart; Marathon with Eretria, Athens, Plataea, Cape Sunium and Sparta; a 960px picture.
      gr-422 (Battle of Thermopylae): the seven days as a table; the number section the year only; the three sources the Overview alone
         cited now cited in the prose; arrowheads unlinked; Thermopylae with Artemisium, Trachis, Thespiae, Thebes, Athens and Sparta; a 960px picture.
+     gr-423 (Leonidas I): his family as a table, Cleomenes I hand-linked; Livius, Paradiso and Will cited; Pylos the battle; a map of Sparta,
+        Thermopylae (his death), Delphi and Thebes, where the card had none; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -240,6 +242,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const thMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-422's map names Thermopylae, Cape Artemisium, Trachis, Thespiae, Thebes, Athens and Sparta", ["Thermopylae", "Cape Artemisium", "Trachis", "Thespiae", "Thebes", "Athens", "Sparta"].every((x) => thMap.includes(x)), JSON.stringify(thMap));
+
+  await open("gr-423");
+  const le = await facts();
+  check("gr-423 has his family, his father first and his son last", le.label === "His family" && le.rows.length === 5 && /^Anaxandrides/.test(le.rows[0][0]) && /^Pleistarchus/.test(le.rows[4][0]) && le.cellFn >= 5, JSON.stringify(le.rows.map((r) => r[0])));
+  check("…Cleomenes is Cleomenes I, and Pylos the battle, not Nestor's palace", le.cellLinks.some((x) => /=Cleomenes_I$/.test(x)) && le.links.some((x) => /=Battle_of_Pylos$/.test(x)) && !le.links.some((x) => /=Palace_of_Nestor$/.test(x)), JSON.stringify(le.links));
+  check("gr-423 quotes Leonidas's choice to stay (Herodotus 7.220)", /a name of great fame/.test(le.quote), le.quote.slice(0, 60));
+  check("gr-423's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Statue_of_a_hoplite_known_as_Leonidas/.test(le.img), le.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const leMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-423 has a map: Sparta, Thermopylae, Delphi and Thebes", ["Sparta", "Thermopylae", "Delphi", "Thebes"].every((x) => leMap.includes(x)), JSON.stringify(leMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
