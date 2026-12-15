@@ -15631,7 +15631,11 @@ window.GLOSSARY = {
 "Lygdamis_II_of_Halicarnassus": "",
 "Caria": "",
 "Pericles_the_Younger": "",
-"Callias_III": ""
+"Callias_III": "",
+"Older_Parthenon": "",
+"Elgin_Marbles": "",
+"Siege_of_the_Acropolis_(1687)": "",
+"Greek_War_of_Independence": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22979,7 +22983,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sixty-ninth_Amendment_of_the_Constitution_of_India": "1991",
 "Ameinias_of_Athens": "fl. 480 BCE",
 "Lygdamis_II_of_Halicarnassus": "5th century BCE",
-"Pericles_the_Younger": "died 406 BCE"
+"Pericles_the_Younger": "died 406 BCE",
+"Siege_of_the_Acropolis_(1687)": "1687 – 1688 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33577,7 +33582,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pandava": ["Pandavas"],
 "Sixty-ninth_Amendment_of_the_Constitution_of_India": ["Sixty-ninth Amendment","69th Amendment","Constitution (Sixty-ninth Amendment) Act, 1991"],
 "Tomaras_of_Delhi": ["Tomar","Tomara dynasty","Tomaras"],
-"Ameinias_of_Athens": ["Ameinias of Pallene"]
+"Ameinias_of_Athens": ["Ameinias of Pallene"],
+"Older_Parthenon": ["Pre-Parthenon"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49556,7 +49562,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Lygdamis_II_of_Halicarnassus": ["person","ruler","history","greece","anatolia"],
 "Caria": ["region","geography","history","greece","anatolia"],
 "Pericles_the_Younger": ["person","history","warfare","greece","athens"],
-"Callias_III": ["person","history","greece","athens","wealth"]
+"Callias_III": ["person","history","greece","athens","wealth"],
+"Older_Parthenon": ["building","temple","history","greece","athens"],
+"Elgin_Marbles": ["sculpture","art","history","greece","britain"],
+"Siege_of_the_Acropolis_(1687)": ["event","siege","history","greece","athens"],
+"Greek_War_of_Independence": ["war","event","history","greece","modern history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

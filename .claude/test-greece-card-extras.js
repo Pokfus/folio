@@ -53,6 +53,9 @@
         the Funeral Oration (Thucydides 2.40–41) as the quotation; Agariste, the citizenship law, jury pay, the building programme, the war,
         his strategy and the play Persians linked, the constitution and the elders (Starets) not; Pericles the Younger and Callias new terms;
         Athens in gold with Piraeus, Sparta, Mount Mycale, Miletus and Arginusae; a 960px picture.
+     gr-495 (Parthenon): the statue as Pausanias saw it, part by part; Plutarch (Pericles 13) on the speed of the works as the quotation;
+        the older temple, the 1687 siege, the Elgin Marbles and the War of Independence linked, Pilgrims, gold and ivory not;
+        Athens in gold with Mount Pentelicus and Marathon; a 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -321,6 +324,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const peMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-467's map names Athens, Piraeus, Sparta, Mount Mycale, Miletus and Arginusae", ["Athens", "Piraeus", "Sparta", "Mount Mycale", "Miletus", "Arginusae"].every((x) => peMap.includes(x)), JSON.stringify(peMap));
+
+  await open("gr-495");
+  const pa = await facts();
+  check("gr-495 has the statue as Pausanias saw it, its material first and its pedestal last", pa.label === "The statue, as Pausanias saw it" && pa.rows.length === 8 && pa.rows[0][0] === "Material" && pa.rows[7][0] === "Pedestal" && pa.cellFn >= 8, JSON.stringify(pa.rows.map((r) => r[0])));
+  check("…its cells link the Sphinx, Medusa and Pandora", ["Sphinx_(Greek_mythology)", "Medusa", "Pandora"].every((k) => pa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(pa.cellLinks));
+  check("gr-495 links the older temple, Marathon, the statue, the 1687 siege, the Elgin Marbles and the War of Independence; no Pilgrims, gold or ivory", ["an older temple=Older_Parthenon", "Marathon=Battle_of_Marathon", "a gold-and-ivory statue of her=Athena_Parthenos", "a Venetian mortar bomb=Siege_of_the_Acropolis_(1687)", "Lord Elgin's agents=Elgin_Marbles", "Greek independence=Greek_War_of_Independence", "Doric=Doric_order", "Ottomans=Ottoman_Empire"].every((x) => pa.links.includes(x)) && !pa.links.some((x) => /=(Pilgrims_\(Plymouth_Colony\)|Gold|Ivory)$/.test(x)), JSON.stringify(pa.links));
+  check("gr-495 quotes Plutarch on the works made in a short time for all time (Pericles 13)", /created in a short time for all time/.test(pa.quote), pa.quote.slice(0, 60));
+  check("gr-495's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-1010_Parthenon/.test(pa.img), pa.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const paMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-495's map names Athens, Mount Pentelicus and Marathon", ["Athens", "Mount Pentelicus", "Marathon"].every((x) => paMap.includes(x)), JSON.stringify(paMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
