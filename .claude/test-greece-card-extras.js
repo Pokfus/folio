@@ -59,6 +59,8 @@
      gr-511 (slavery): Kephisodoros' 16 slaves sold in 414 BCE as a table, with their peoples linked; Aristotle's animated instrument run to
         the end of its sentence across the page break; the pamphlet, the auction, hubris (a new term) and manumission linked, the benefit
         society not; Athens, the Piraeus and Laurion on a plain map; a 960px picture.
+     gr-521 (Peloponnesian War): the war year by year as a table, which cites the four sources nothing cited; the oracle dots replaced by the war's
+        places; Cyrus the Younger a new term, Cyrus the Great off; Megara opens the decree; the tribute list instead of gr-534's Pericles.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -351,6 +353,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const slMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-511's map names Athens, the Piraeus and Laurion", ["Athens", "Piraeus", "Laurion"].every((x) => slMap.includes(x)), JSON.stringify(slMap));
+
+  await open("gr-521");
+  const pw = await facts();
+  check("gr-521 has the war year by year, the raid on Plataea first and the surrender last", pw.label === "The war, year by year" && pw.rows.length === 11 && pw.rows[0][0] === "431 BCE" && /Plataea/.test(pw.rows[0][1]) && pw.rows[10][0] === "404 BCE" && pw.cellFn >= 13, JSON.stringify(pw.rows.map((r) => r[0])));
+  check("…its cells link Plataea, Sphacteria, Amphipolis, Decelea, Aegospotami and the Four Hundred", ["Plataea", "Sphacteria", "Battle_of_Amphipolis", "Decelea", "Battle_of_Aegospotami", "Four_Hundred", "Demolition_of_the_Long_Walls"].every((k) => pw.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(pw.cellLinks));
+  check("gr-521's Megara opens the decree and Cyrus is the Younger, never the Great", pw.links.includes("Megara=Megarian_Decree") && await page.evaluate(() => { const k = [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k); return k.includes("Cyrus_the_Younger") && !k.includes("Cyrus_the_Great"); }), JSON.stringify(pw.links));
+  check("gr-521's picture is the tribute list, not gr-534's Pericles", /Fragment_of_the_Athenian_Tribute_List/.test(pw.img), pw.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const pwMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-521's map names Plataea, Sphacteria, Amphipolis, Decelea and Aegospotami, and no oracle", ["Plataea", "Sphacteria", "Amphipolis", "Decelea", "Aegospotami"].every((x) => pwMap.includes(x)) && !pwMap.some((x) => /Delphi|Dodona|Didyma/.test(x)), JSON.stringify(pwMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

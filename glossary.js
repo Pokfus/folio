@@ -15636,7 +15636,8 @@ window.GLOSSARY = {
 "Elgin_Marbles": "",
 "Siege_of_the_Acropolis_(1687)": "",
 "Greek_War_of_Independence": "",
-"Hubris": ""
+"Hubris": "",
+"Cyrus_the_Younger": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -49569,7 +49570,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Elgin_Marbles": ["sculpture","art","history","greece","britain"],
 "Siege_of_the_Acropolis_(1687)": ["event","siege","history","greece","athens"],
 "Greek_War_of_Independence": ["war","event","history","greece","modern history"],
-"Hubris": ["concept","law","greece","athens"]
+"Hubris": ["concept","law","greece","athens"],
+"Cyrus_the_Younger": ["person","history","persia","greece","war"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
