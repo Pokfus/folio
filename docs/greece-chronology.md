@@ -668,6 +668,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Memorabilia: Socrates executed | 399 BCE | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap.… (`gr-631`) |
 | Memorabilia written | after 399 BCE (Socrates already dead; composed by the exiled Xenophon) | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap.… (`gr-631`) |
 | Hippocrates born | 460 BCE (Soranus, via Adams’ Preliminary Discourse; Aulus Gellius says older than Socrates) | Francis Adams, “Preliminary Discourse,” in The Genuine Works of Hippocrates (New York:… (`gr-632`) |
+| Hippocratic Oath: first quoted; oldest copy | 40s CE (Scribonius Largus reads its ban on abortives); P.Oxy 2547, late 3rd or early 4th century CE (about 300 CE) | Cristian Tolsa, “On the Origins of the Hippocratic Oath,” Greek, Roman, and Byzantine Studies 59 (2019) (`gr-634`) |
 | Democritus: Born | 460 – 457 BCE | Thomas Heath, A History of Greek Mathematics, vol. 1, From Thales to Euclid (Oxford:… (`gr-639`) |
 | Democritus: Born | 470/469 BCE | Thomas Heath, A History of Greek Mathematics, vol. 1, From Thales to Euclid (Oxford:… (`gr-639`) |
 | Classical period | Period 480 – 323 BCE; Early Classical 480 – 450 BCE; later phase 450 – 323 BCE | Fiona Greenland, review of Ancient Greece: Art, Architecture, and History, by Marina… (`gr-642`) |
@@ -1789,6 +1790,7 @@ gr-629: 399
 gr-630: 399
 gr-631: 399
 gr-632: 460
+gr-634: 300
 gr-639: 460
 gr-642: 480; 323; 450
 gr-643: 480; 450

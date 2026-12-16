@@ -79,6 +79,8 @@
         trial hand-linked; Alopece with Athens, Potidaea, Delium and Amphipolis; the 960px picture.
      gr-632 (Hippocrates): his life as the ancient lives tell it, as a table; Kos and Larissa as new terms; the plague of Athens
         hand-linked, Draco linking nothing; Kos with Larissa, Cnidus, Abdera, Thasos, Delos, Athens and Pella; the 960px picture.
+     gr-634 (Hippocratic Oath): its promises as a table, in the Oath's order; Greek linked to ancient Greece and the Corpus hand-linked;
+        a plain map of Kos, Rome and Oxyrhynchus; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -478,6 +480,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const hpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-632's map names Larissa, Cnidus, Abdera and Thasos", ["Larissa", "Cnidus", "Abdera", "Thasos"].every((x) => hpMap.includes(x)), JSON.stringify(hpMap));
+
+  await open("gr-634");
+  const oa = await facts();
+  check("gr-634 has the swearer's promises, from the gods to the reward", oa.label === "What the swearer promises" && oa.rows.length === 10 && oa.rows[0][0] === "The gods" && oa.rows[9][0] === "The reward" && oa.cellFn >= 10, JSON.stringify(oa.rows.map((r) => r[0])));
+  check("gr-634 links Greek to ancient Greece and the Corpus, never modern Greece", oa.links.includes("Greek=Ancient_Greece") && oa.links.includes("Corpus=Hippocratic_Corpus") && !oa.links.some((x) => /=Greece$/.test(x)), JSON.stringify(oa.links));
+  check("gr-634's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Papyrus_text/.test(oa.img), oa.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const oaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-634's map names Kos, Rome and Oxyrhynchus", ["Kos", "Rome", "Oxyrhynchus"].every((x) => oaMap.includes(x)), JSON.stringify(oaMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
