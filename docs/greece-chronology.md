@@ -493,7 +493,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Spartan earthquake; Third Messenian War | earthquake 464 BCE (469 BCE in Diodorus); the revolt from 464 BCE (469/468 BCE in Diodorus); surrender 455 BCE, or 458/457 BCE on another reckoning | Kulesza 2022; Cole 1974; Lang 1967 (`gr-461`, `gr-462`) |
 | Dismissal from Ithome; ostracism of Cimon | dismissed 462 BCE; Cimon ostracised 461 BCE; his trial over Thasos 463 BCE; recalled after Tanagra (no year) | Cole 1974; Goušchin 2019; Plutarch (`gr-463`, `gr-464`) |
 | Ephialtes and the Areopagus | the reform 462/461 BCE, the archonship of Conon; the *Eumenides* 458 BCE | *Constitution of the Athenians* 25; Wallace 1974; Ambrose's review (`gr-465`, `gr-466`) |
-| Pericles | born about 495 BCE (prose only, an estimate); choregos 472 BCE; general 448/447 – 429/428 BCE; deposed and fined 430 BCE; died 429 BCE | Lendering, Livius; Payen's review of Azoulay; Thucydides 2.65 (`gr-467`) |
+| Pericles | born about 495 BCE (prose only, an estimate); choregos 472 BCE; general 448/447 – 429/428 BCE; deposed and fined 430 BCE; died 429 BCE; Alcibiades his ward from 447/446 BCE; his son Pericles the Younger executed after Arginusae 406 BCE | Lendering, Livius; Payen's review of Azoulay; Thucydides 2.65; Cromey 1982; Plutarch 37, Xenophon, *Hellenica* 1.6–1.7 (`gr-467`) |
 | Radical democracy | from 462/461 BCE; restored 403 BCE | Rhodes's review; Correa 2022 (`gr-468`) |
 | Pnyx; Tholos | the Pnyx auditorium c. 500 BCE, or c. 460 BCE on a later dating; the Tholos 470 BCE; the last prytany decrees c. 120 – 130 CE | Hansen 1982; Odysseus; Attic Inscriptions Online (`gr-469`, `gr-470`) |
 | Courts and pay | jury pay from the 450s BCE; 3 obols from 425 BCE; allotment machines soon after 388 BCE; assembly pay soon after 403 BCE | Pritchard 2014; Gkikaki 2023; Kierstead 2023; Kroll 2023 (`gr-471`, `gr-472`) |
@@ -603,20 +603,20 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | event or person | the collection says | source |
 |---|---|---|
 | Classical period | 480 – 323 BCE; Early Classical 480 – 450 BCE in art history | Hansen's and Major's reviews; Greenland's review (`gr-586`) |
-| Greek tragedy | no line: a genre; *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' statues and official texts after 338 BCE | Lambert's review of Hanink (`gr-587`) |
+| Greek tragedy | a genre; its number section (2026-12-15) the three dates of the prose: *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' statues and official texts after 338 BCE | Lambert's review of Hanink (`gr-587`) |
 | City Dionysia | begun in the third quarter of the 6th century BCE (one study, prose only); the Fasti's first preserved year 473/472 BCE | Delattre's review; Lambert's review of Millis and Olson (`gr-588`) |
 | Tragic chorus | no line: an institution; the chorus of the 4th century BCE (prose only) | Hanink's review of Jackson (`gr-589`) |
 | Thespis | first performed about 534 BCE on the Parian Marble; 536/535 – 533/532 BCE (the 61st Olympiad) in the Suda (two rows, each said whose); Peisistratus' tyranny from 561/560 BCE (prose only) | Palladini's and Martin's reviews; Suda On Line; Perrin's note to Plutarch, *Solon* 32 (`gr-590`) |
-| Aeschylus | born about 525/524 BCE (prose only); first competed 499 BCE; Marathon 490 BCE; first won 484 BCE; the surviving plays 472 – 458 BCE; died at Gela 456/455 BCE | Suda On Line and its notes; Hammond 1972; Smith's *Dictionary* (`gr-591`) |
+| Aeschylus | born about 525/524 BCE (prose only); first competed 499 BCE; Marathon 490 BCE; first won 484 BCE; Artemisium and Salamis 480 BCE (Pausanias), Plataea 479 BCE (Smith); the surviving plays 472 – 458 BCE, the *Persians* 472 BCE; the *Women of Aetna* 472 or 471 BCE (Smith); died at Gela 456/455 BCE | Suda On Line and its notes; Hammond 1972; Smith's *Dictionary* (`gr-591`) |
 | *Oresteia* | produced 458 BCE | Smith's *Dictionary*; Hammond 1972; Halleran's review (`gr-592`) |
 | *Prometheus Bound* | 460 – 450 BCE if Aeschylus wrote it; 440 – 430 BCE on a stylometric study that denies him the play (two rows, each said whose) | Sutton 1983; Barrios-Lech's review of Manousakis (`gr-593`) |
 | *Seven Against Thebes* | produced 467 BCE | Stama's review (in Italian); Hammond 1972 (`gr-594`) |
-| Sophocles | born about 497 BCE (prose only); first won 468 BCE; hellenotamias 443/442 BCE; general 441/440 BCE; proboulos 413 BCE; died 406/405 BCE | Hammond 1988; Le Guen's review; Lendering, Livius; Hetrick's review (`gr-595`) |
+| Sophocles | born about 497 BCE (the number section c. 497 BCE since 2026-12-15); first won 468 BCE; hellenotamias 443/442 BCE; general 441/440 BCE, and by Livius again 428 and 423/422 BCE; proboulos 413 BCE; died 406/405 BCE | Hammond 1988; Le Guen's review; Lendering, Livius; Hetrick's review (`gr-595`) |
 | *Oedipus Tyrannus* | no line: the 430s BCE on one edition, the 420s BCE on another (prose only) | Wallace's and Mahoney's reviews (`gr-596`; `gr-938` and `gr-939` still carry an unsourced "c. 429 BCE" row) |
 | *Antigone* | staged 442 – 441 BCE; a prize for old tragedies from 387/386 BCE | Jebb's introduction; Norwood; Gastaldi's review (in Spanish) (`gr-597`) |
 | *Ajax* | no line: undatable (probably the 440s BCE, prose only) | Norwood; Jebb (`gr-598`) |
 | *Philoctetes* | staged 409 BCE, first prize | Jebb's introduction (`gr-599`) |
-| Euripides | born 485 BCE on the Parian Marble, 480 BCE by the tradition (two rows); first staged 455 BCE; died 406 BCE | Norwood; Suda; Lendering, Livius (`gr-600`) |
+| Euripides | born 485 BCE on the Parian Marble, 480 BCE by the tradition (two rows); first staged 455 BCE; Alcestis 438, Medea 431, Hippolytus 428, Trojan Women 415, Orestes 408 BCE; died 406 BCE; Bacchae staged after his death, 405 BCE | Norwood; Suda; Lendering, Livius (`gr-600`) |
 
 ## Classical arts and thought, tragedy to Prodicus (confirmed by B63–B65, `gr-601` – `gr-630`)
 
@@ -631,6 +631,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Old Comedy: Oldest surviving | 425 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897),… (`gr-606`) |
 | Aristophanes: First play | 427 BCE | [G. E. L. C.], “Aristophanes,” in A Dictionary of Greek and Roman Biography and… (`gr-607`) |
 | Aristophanes: Last surviving | 388 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897),… (`gr-607`) |
+| Aristophanes: Plays | Banqueters 427, Babylonians 426, Acharnians 425, Knights 424, Clouds 423, Wasps 422, Peace 421, Birds 414, Lysistrata and Thesmophoriazusae 411, Frogs 405, Ecclesiazusae 392, Wealth 388 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897), chronological table (`gr-607`) |
 | Clouds: Staged | 423 BCE | Alan H. Sommerstein, review of Aristophanes and the Cloak of Comedy: Affect, Aesthetics,… (`gr-608`) |
 | Lysistrata: Staged | 411 BCE | Peter Thonemann, “Lysimache and Lysistrata,” Journal of Hellenic Studies 140 (2020):… (`gr-609`) |
 | Frogs: Staged | 405 BCE | Carlo Ferdinando Russo, “The Revision of Aristophanes’ Frogs,” Greece & Rome 13, no. 1… (`gr-610`) |
@@ -654,7 +655,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Gorgias: Embassy to Athens | 427 BCE | Diodorus Siculus, Library of History 12.53, trans. C. H. Oldfather, Perseus Digital… (`gr-624`) |
 | Prodicus: Socrates executed | 399 BCE (Prodicus still living, per Smith) | William Smith, ed., “Prodicus,” in A Dictionary of Greek and Roman Biography and… (`gr-625`) |
 | Antiphon: Four Hundred | 411 BCE | Michael Gagarin, review of Gerard J. Pendrick, ed., Antiphon the Sophist: The Fragments… (`gr-626`) |
-| Socrates | born 469 BCE; Potidaea 432 BCE; Delium 424 BCE; executed 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-627`) |
+| Socrates | born 469 BCE; Potidaea 432 BCE; Delium 424 BCE; Amphipolis 422 BCE; married Xanthippe about 416 BCE; the Arginusae trial 406 BCE; Leon of Salamis 404 BCE; executed 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-627`) |
 | Socrates executed | 399 BCE | James M. Ambury, “Socrates,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-627`) |
 | trial of Socrates: Socrates executed | 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-629`) |
 | trial of Socrates: Amnesty | 403 BCE (the Thirty overthrown) | James M. Ambury, “Socrates,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-629`) |
@@ -667,6 +668,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Memorabilia: Socrates executed | 399 BCE | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap.… (`gr-631`) |
 | Memorabilia written | after 399 BCE (Socrates already dead; composed by the exiled Xenophon) | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap.… (`gr-631`) |
 | Hippocrates born | 460 BCE (Soranus, via Adams’ Preliminary Discourse; Aulus Gellius says older than Socrates) | Francis Adams, “Preliminary Discourse,” in The Genuine Works of Hippocrates (New York:… (`gr-632`) |
+| Hippocratic Oath: first quoted; oldest copy | 40s CE (Scribonius Largus reads its ban on abortives); P.Oxy 2547, late 3rd or early 4th century CE (about 300 CE) | Cristian Tolsa, “On the Origins of the Hippocratic Oath,” Greek, Roman, and Byzantine Studies 59 (2019) (`gr-634`) |
 | Democritus: Born | 460 – 457 BCE | Thomas Heath, A History of Greek Mathematics, vol. 1, From Thales to Euclid (Oxford:… (`gr-639`) |
 | Democritus: Born | 470/469 BCE | Thomas Heath, A History of Greek Mathematics, vol. 1, From Thales to Euclid (Oxford:… (`gr-639`) |
 | Classical period | Period 480 – 323 BCE; Early Classical 480 – 450 BCE; later phase 450 – 323 BCE | Fiona Greenland, review of Ancient Greece: Art, Architecture, and History, by Marina… (`gr-642`) |
@@ -728,8 +730,10 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 |---|---|---|
 | Social War | 357 – 355 BCE | J. Rickard, “Social War 357–55 BC (Greece),” History of War, 17 November 2016 (`gr-676`) |
 | Plato | Born (tradition) 428/427 BCE; Died 348/347 BCE (Hermippus) (prose only) | Thomas Brickhouse and Nicholas D. Smith, “Plato,” Internet Encyclopedia of Philosophy,… (`gr-677`) |
+| Plato: life table | left Athens for Megara after 399 BCE; second Sicilian voyage 367 BCE (Dionysius I dead); third 361 BCE; home 360 BCE (Archytas); Dion sails 357 BCE | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap. 12; Brickhouse and Smith, IEP (`gr-677`) |
 | Academy | founded c. 388 – 387 BCE; Plato died 348/347 BCE; Sulla's siege 86 BCE | Rafael Ferber, review of Carl Séan O’Brien, Plato’s Unwritten Doctrines (Cambridge:… (`gr-678`) |
 | Aristotle | born 384 BCE; school founded 335 BCE; died 322 BCE | Christopher Shields, “Aristotle,” The Stanford Encyclopedia of Philosophy, first… (`gr-682`) |
+| Aristotle: life table | Academy from about age 17; Assos 347 BCE; Lesbos about 3 years later; Pella 343 BCE; Lyceum 335 BCE; Chalcis after 323 BCE; died 322 BCE | Christopher Shields, “Aristotle,” Stanford Encyclopedia of Philosophy (`gr-682`) |
 | Lyceum | Aristotle begins 335 BCE; leaves 323 BCE; Sulla's sack 86 BCE | William Morison, “The Lyceum,” Internet Encyclopedia of Philosophy (`gr-683`) |
 | Politics | mentions Philip's murder 336 BCE; Aristotle died 322 BCE | Jona Lendering, “Philip II of Macedonia (6),” Livius.org (`gr-684`) |
 | Diogenes of Sinope: old man | 328 – 325 BCE (113th Olympiad) | D. R. Dudley, A History of Cynicism from Diogenes to the 6th Century A.D. (London:… (`gr-687`) |
@@ -743,6 +747,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Attic orators: Demosthenes the orator: died | 322 BCE | Casper C. de Jonge, “Challenging the Canon of the Ten Attic Orators: From kanôn to… (`gr-690`) |
 | Lysias | brother Polemarchus killed 404 BCE; citizenship vote 403 BCE | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 1 (London: Macmillan, 1876),… (`gr-691`) |
 | Demosthenes | born 384 BCE; Chaeronea 338 BCE; On the Crown 330 BCE; died 322 BCE | Johannes Engels, review of Demosthenes of Athens and the Fall of Classical Greece, by Ian… (`gr-692`) |
+| Demosthenes: life table | First Philippic 351 BCE; Olynthiacs 349 BCE; Peace of Philocrates and On the Peace 346 BCE; On the Embassy 343 BCE; Elatea seized 339 BCE; Harpalus affair 324 BCE; died October 322 BCE at Calauria | Jebb, “Demosthenes,” Encyclopaedia Britannica 1911; Bury 1912 (`gr-692`) |
+| Alexander the Great: reign table | Philip murdered 336 BCE; Hellespont and Granicus 334 BCE; Issus November 333 BCE; Egypt and Gaugamela 331 BCE; Persepolis sacked and Darius murdered 330 BCE; Sogdia ended and Roxana 328–327 BCE; Indus and Porus 326 BCE; Susa marriages 324 BCE; died at Babylon June 323 BCE | Lendering, Livius; Bury 1912 (`gr-701`) |
 | Philippics | First Philippic 351 BCE; Third Philippic 341 BCE; Chaeronea 338 BCE | J. B. Bury, A History of Greece to the Death of Alexander the Great (London: Macmillan,… (`gr-693`) |
 | Aeschines | Peace of Philocrates 346 BCE; On the Embassy trial 343 BCE; Against Ctesiphon / Crown trial 330 BCE | Johannes Engels, review of Demosthenes of Athens and the Fall of Classical Greece, by Ian… (`gr-694`) |
 | Philip II | reigned 359 – 336 BCE; Chaeronea 338 BCE; assassinated 336 BCE | Donald L. Wasson, “Philip II of Macedon,” World History Encyclopedia, published 31 July… (`gr-695`) |
@@ -782,6 +788,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | siege of Gaza | 332 BCE | Jona Lendering, “Alexander the Great 2.7: The Levant,” Livius.org, accessed 22… (`gr-718`) |
 | Memphis | 332 BCE | Jona Lendering, “Alexander the Great 2.8: Egypt,” Livius.org, accessed 22 October… (`gr-719`) |
 | founding of Alexandria | 331 BCE | Luisa Ferro and Giulio Magli, “The Astronomical Orientation of the Urban Plan of… (`gr-720`) |
+| founding of Alexandria: number section | planned January 331 BCE; founding ceremony 7 April 331 BCE | Lendering, “Alexander the Great 2.8: Egypt,” Livius.org (`gr-720`) |
 | oracle of Ammon | 331 BCE | Evangelia Anagnostou-Laoutides, review of Claude Mossé, Alexander: Destiny and Myth,… (`gr-721`) |
 | Battle of Gaugamela | 1 October 331 BCE | Gregory Crane, review of Laetitia Graslin-Thomé, Philippe Clancier and Julien… (`gr-722`) |
 | surrender of Babylon | October 331 BCE | Jona Lendering, “Mazaeus,” Livius.org, last modified 2020, (`gr-723`) |
@@ -937,6 +944,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | event or person | the collection says | source |
 |---|---|---|
 | Alexandria: Founded | 331 BCE | Luisa Ferro and Giulio Magli, “The Astronomical Orientation of the Urban Plan of… (`gr-801`) |
+| Alexandria: number section | founded April 331 BCE; Ptolemaic rule 323 – 30 BCE; taken by Augustus 30 BCE | Strabo 17.1.10; Mark, World History Encyclopedia (`gr-801`) |
+| Library of Alexandria | founded under Ptolemy I (304 – 282 BCE) or his son; Caesar's fire 48 BCE; Aurelian's recapture 273 CE; the Serapeum destroyed 391 CE; the tale of 642 CE a later invention | Berti and Costa; Bagnall 2002 (`gr-802`) |
 | Alexandria: Ptolemaic rule | 323 – 30 BCE | Joshua J. Mark, “Alexandria, Egypt,” World History Encyclopedia, accessed 23 October 2026, (`gr-801`) |
 | Pharos of Alexandria: Built | c. 300 – 280 BCE | Mark Cartwright, “Lighthouse of Alexandria,” World History Encyclopedia, accessed 23… (`gr-804`) |
 | Pharos of Alexandria: Ruins last seen | 1420 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 23… (`gr-804`) |
@@ -1616,7 +1625,7 @@ gr-436: 480; 479; 471
 gr-437: 479
 gr-438: 479; 356; 1700
 gr-439: 479
-gr-440: 484; 444; 443
+gr-440: 484; 444; 443; 430; 429; 413
 gr-441: 472
 gr-442: 491; 479
 gr-444: 479
@@ -1753,6 +1762,7 @@ gr-583: 404; 395; 389
 gr-584: 403
 gr-585: 403; 401
 gr-586: 480; 323
+gr-587: 405; 386; 338
 gr-588: 473
 gr-590: 534; 536
 gr-591: 499; 490; 456
@@ -1787,6 +1797,7 @@ gr-629: 399
 gr-630: 399
 gr-631: 399
 gr-632: 460
+gr-634: 300
 gr-639: 460
 gr-642: 480; 323; 450
 gr-643: 480; 450

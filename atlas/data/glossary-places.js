@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"339dc75d273ceddb","counts":{"terms":1775,"points":1539,"countries":236,"windows":2686,"faces":457,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8dde68efdb4d4a44","counts":{"terms":1777,"points":1541,"countries":236,"windows":2689,"faces":457,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -568,6 +568,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"339dc75d273ceddb","counts":
 "Haiti":"adm0:hti",
 "Hakata_Bay":"pl:q2344806",
 "Half_Dome":"pl:q925252",
+"Halicarnassus":"pl:q5843680",
 "Hamilton,_Bermuda":"city:1159151185",
 "Han_River_(Korea)":"river:1159123863",
 "Handan":"city:1159149909",
@@ -1574,6 +1575,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"339dc75d273ceddb","counts":
 "Thiruvananthapuram":"city:1159150007",
 "Thrace":"pl:q41741",
 "Three_Gorges":"reg:1159103743",
+"Thurii":"pl:q602564",
 "Tian_Shan":"reg:1159104299",
 "Tianjin":"adm1:chn:cn-tj",
 "Tiber":"river:1159120541",
@@ -2628,6 +2630,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"339dc75d273ceddb","counts":
 "Haiti":[-72.22,19.26,"country","adm0:hti",0,25.43,-74.49,18.03,-71.64,20.09],
 "Hakata_Bay":[130.373,33.632,"gulf",0,0,0],
 "Half_Dome":[-119.533,37.746,"mountain",0,0,0],
+"Halicarnassus":[27.424,37.038,"site",0,0,0],
 "Hall_of_Supreme_Harmony":[116.386,39.931,"coord",0,0,0],
 "Halle_(Saale)":[11.97,51.483,"coord",0,0,0],
 "Hamilton,_Bermuda":[-64.784,32.294,"capital",0,0,0],
@@ -2943,6 +2946,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"339dc75d273ceddb","counts":
 "Koobi_Fora":[36.187,3.948,"site",0,0,0],
 "Korea":[128.042,36.235,"region",0,0,0],
 "Korean_Peninsula":[128.042,36.235,"region",0,0,0],
+"Kos":[27.291,36.896,"coord",0,0,0],
 "Kosovo":[20.86,42.59,"country","adm0:kos",0,40,20.02,41.84,21.77,43.26],
 "Kostroma":[43.469,58.388,"admin1","adm1:rus:ru-kos",0,18.14,40.385,57.276,47.604,59.633],
 "Kostroma_Oblast":[43.469,58.388,"admin1","adm1:rus:ru-kos",0,18.14,40.385,57.276,47.604,59.633],
@@ -4155,6 +4159,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"339dc75d273ceddb","counts":
 "Thrace":[26,42,"region",0,0,0],
 "Three_Gorges":[110.912,30.848,"region",0,0,0],
 "Throne_Room_at_Knossos":[25.163,35.298,"coord",0,0,0],
+"Thurii":[16.45,39.751,"city",0,0,0],
 "Tian_Shan":[77.178,41.683,"range",0,0,0],
 "Tianjin":[117.347,39.371,"admin1","adm1:chn:cn-tj",0,40,116.681,38.559,118.013,40.257],
 "Tianyi_Pavilion":[121.536,29.873,"coord",0,0,0],
