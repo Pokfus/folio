@@ -15641,7 +15641,9 @@ window.GLOSSARY = {
 "Parian_Marble": "",
 "Battle_of_Delium": "",
 "Chaerephon": "",
-"Xanthippe": ""
+"Xanthippe": "",
+"Kos": "",
+"Larissa": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33593,7 +33595,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Older_Parthenon": ["Pre-Parthenon"],
 "Hubris": ["hybris"],
 "Parian_Marble": ["Parian Chronicle","Marmor Parium"],
-"Battle_of_Delium": ["Delium"]
+"Battle_of_Delium": ["Delium"],
+"Kos": ["Cos"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49582,7 +49585,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Parian_Marble": ["inscription","chronicle","history","greece","source"],
 "Battle_of_Delium": ["event","warfare","greece","history"],
 "Chaerephon": ["person","philosophy","greece","athens"],
-"Xanthippe": ["person","greece","athens","history"]
+"Xanthippe": ["person","greece","athens","history"],
+"Kos": ["place","island","greece","medicine"],
+"Larissa": ["place","city","greece","thessaly"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

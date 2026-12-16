@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d87851b73d31483b","counts":{"terms":1777,"points":1541,"countries":236,"windows":2688,"faces":457,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8dde68efdb4d4a44","counts":{"terms":1777,"points":1541,"countries":236,"windows":2689,"faces":457,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2946,6 +2946,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d87851b73d31483b","counts":
 "Koobi_Fora":[36.187,3.948,"site",0,0,0],
 "Korea":[128.042,36.235,"region",0,0,0],
 "Korean_Peninsula":[128.042,36.235,"region",0,0,0],
+"Kos":[27.291,36.896,"coord",0,0,0],
 "Kosovo":[20.86,42.59,"country","adm0:kos",0,40,20.02,41.84,21.77,43.26],
 "Kostroma":[43.469,58.388,"admin1","adm1:rus:ru-kos",0,18.14,40.385,57.276,47.604,59.633],
 "Kostroma_Oblast":[43.469,58.388,"admin1","adm1:rus:ru-kos",0,18.14,40.385,57.276,47.604,59.633],

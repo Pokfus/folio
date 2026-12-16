@@ -77,6 +77,8 @@
         the oligarchy of 411 linked to the Four Hundred, citizenship to nothing; Athens with Acharnae and Aegina; the 960px picture.
      gr-627 (Socrates): his life as a table; Delium, Chaerephon and Xanthippe as new terms; Clouds, the Apology, the priestess and the
         trial hand-linked; Alopece with Athens, Potidaea, Delium and Amphipolis; the 960px picture.
+     gr-632 (Hippocrates): his life as the ancient lives tell it, as a table; Kos and Larissa as new terms; the plague of Athens
+        hand-linked, Draco linking nothing; Kos with Larissa, Cnidus, Abdera, Thasos, Delos, Athens and Pella; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -465,6 +467,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const soMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-627's map names Potidaea, Delium and Amphipolis", ["Potidaea", "Delium", "Amphipolis"].every((x) => soMap.includes(x)), JSON.stringify(soMap));
+
+  await open("gr-632");
+  const hp = await facts();
+  check("gr-632 has his life as the ancient lives tell it, from birth to death", hp.label === "His life, as the ancient lives tell it" && hp.rows.length === 8 && hp.rows[0][0] === "Birth" && hp.rows[7][0] === "Death" && hp.cellFn >= 8, JSON.stringify(hp.rows.map((r) => r[0])));
+  check("…its cells link Kos, Larissa and Archelaus, never Draco", ["Kos", "Larissa", "Archelaus_of_Macedon"].every((k) => hp.cellLinks.some((x) => x.endsWith("=" + k))) && !hp.cellLinks.some((x) => /=Draco$/.test(x)), JSON.stringify(hp.cellLinks));
+  check("gr-632 links Cos and the plague of Athens", hp.links.includes("Cos=Kos") && hp.links.includes("the plague of Athens=Plague_of_Athens"), JSON.stringify(hp.links));
+  check("gr-632's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Herm-portrait_of_Hippocrates/.test(hp.img), hp.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-632's map names Larissa, Cnidus, Abdera and Thasos", ["Larissa", "Cnidus", "Abdera", "Thasos"].every((x) => hpMap.includes(x)), JSON.stringify(hpMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
