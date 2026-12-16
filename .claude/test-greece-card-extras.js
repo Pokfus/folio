@@ -84,6 +84,8 @@
      gr-677 (Plato): his life as a table; Archytas as a new term; Italy linked to Magna Graecia, never the modern country; Athens with
         Megara, Syracuse and Tarentum; the 960px picture.
      gr-679 (Republic): the ten books as a table; the Piraeus, where it is set, with Athens; the 960px picture.
+     gr-682 (Aristotle): his life as a table, Pythias linking nothing; Strabo and the transmission entry cited; Stagira with Chalcis,
+        Athens, Pella, Assos and Lesbos; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -514,6 +516,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const rpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-679's map names the Piraeus and Athens", ["Piraeus", "Athens"].every((x) => rpMap.includes(x)), JSON.stringify(rpMap));
+
+  await open("gr-682");
+  const ari = await facts();
+  check("gr-682 has his life, from Stagira to Chalcis", ari.label === "His life" && ari.rows.length === 8 && ari.rows[0][0] === "384 BCE" && ari.rows[7][0] === "322 BCE" && ari.cellFn >= 8, JSON.stringify(ari.rows.map((r) => r[0])));
+  check("…its cells link Assos, Lesbos, Theophrastus, the Lyceum and Chalcis, never the Pythia", ["Assos", "Lesbos", "Theophrastus", "Lyceum", "Chalcis"].every((k) => ari.cellLinks.some((x) => x.endsWith("=" + k))) && !ari.cellLinks.some((x) => /=Pythia$/.test(x)), JSON.stringify(ari.cellLinks));
+  check("gr-682's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Aristoteles_Louvre/.test(ari.img), ari.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const atMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-682's map names Chalcis, Pella, Assos and Lesbos", ["Chalcis", "Pella", "Assos", "Lesbos"].every((x) => atMap.includes(x)), JSON.stringify(atMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

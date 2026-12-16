@@ -733,6 +733,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Plato: life table | left Athens for Megara after 399 BCE; second Sicilian voyage 367 BCE (Dionysius I dead); third 361 BCE; home 360 BCE (Archytas); Dion sails 357 BCE | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap. 12; Brickhouse and Smith, IEP (`gr-677`) |
 | Academy | founded c. 388 – 387 BCE; Plato died 348/347 BCE; Sulla's siege 86 BCE | Rafael Ferber, review of Carl Séan O’Brien, Plato’s Unwritten Doctrines (Cambridge:… (`gr-678`) |
 | Aristotle | born 384 BCE; school founded 335 BCE; died 322 BCE | Christopher Shields, “Aristotle,” The Stanford Encyclopedia of Philosophy, first… (`gr-682`) |
+| Aristotle: life table | Academy from about age 17; Assos 347 BCE; Lesbos about 3 years later; Pella 343 BCE; Lyceum 335 BCE; Chalcis after 323 BCE; died 322 BCE | Christopher Shields, “Aristotle,” Stanford Encyclopedia of Philosophy (`gr-682`) |
 | Lyceum | Aristotle begins 335 BCE; leaves 323 BCE; Sulla's sack 86 BCE | William Morison, “The Lyceum,” Internet Encyclopedia of Philosophy (`gr-683`) |
 | Politics | mentions Philip's murder 336 BCE; Aristotle died 322 BCE | Jona Lendering, “Philip II of Macedonia (6),” Livius.org (`gr-684`) |
 | Diogenes of Sinope: old man | 328 – 325 BCE (113th Olympiad) | D. R. Dudley, A History of Cynicism from Diogenes to the 6th Century A.D. (London:… (`gr-687`) |
