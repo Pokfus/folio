@@ -92,6 +92,8 @@
         battlefields, Alexandria and Persepolis on the map; the Azara herm at 960px.
      gr-720 (founding of Alexandria): Arrian, Plutarch and Diodorus side by side; a number section of dates only; Canopus, Memphis,
         the Siwa Oasis and Tyre; the 960px picture.
+     gr-801 (Alexandria): Strabo's walk through the city as a table, Caesar unlinked; dates only on the number section; Canopus,
+        Naucratis, Memphis and Pelusium in place of the city close-up; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -565,6 +567,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const alxaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-720's map names Canopus, Memphis, the Siwa Oasis and Tyre", ["Canopus", "Memphis", "Siwa Oasis", "Tyre"].every((x) => alxaMap.includes(x)), JSON.stringify(alxaMap));
+
+  await open("gr-801");
+  const alc = await facts();
+  check("gr-801 has Strabo's walk through the city", alc.label === "Strabo's walk through the city" && alc.rows.length === 11 && alc.rows[0][0] === "The Pharos tower" && alc.cellFn >= 11, JSON.stringify(alc.rows.map((r) => r[0])));
+  check("…its cells link the lighthouse, the Heptastadion, the Museum, the Sema, the Sarapium and the Canopic Way, never Julius Caesar", ["Lighthouse_of_Alexandria", "Heptastadion", "Mouseion", "Tomb_of_Alexander_the_Great", "Serapeum_of_Alexandria", "Canopic_Way"].every((k) => alc.cellLinks.some((x) => x.endsWith("=" + k))) && !alc.cellLinks.some((x) => /=Julius_Caesar$/.test(x)), JSON.stringify(alc.cellLinks));
+  check("gr-801's number section holds dates only", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt-k")].map((e) => e.textContent).join("|")) === "Founding|Ptolemaic rule|Roman conquest");
+  check("gr-801's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Egypt%2C_Alexandria/.test(alc.img), alc.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const alcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-801's map names Canopus, Naucratis, Memphis and Pelusium", ["Canopus", "Naucratis", "Memphis", "Pelusium"].every((x) => alcMap.includes(x)), JSON.stringify(alcMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
