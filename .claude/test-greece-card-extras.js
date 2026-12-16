@@ -88,6 +88,8 @@
         Athens, Pella, Assos and Lesbos; the 960px picture.
      gr-692 (Demosthenes): his life and speeches as a table, the Peace of Philocrates linked, the modern Embassy and Envoy linking
         nothing; Thebes, Chaeronea and the Lamian War hand-linked; Elatea, Thebes, Chaeronea, Olynthus and Pella; the 960px picture.
+     gr-701 (Alexander the Great): his reign year by year, modern Iran linking nothing; Plutarch's "not Histories but Lives"; the four
+        battlefields, Alexandria and Persepolis on the map; the Azara herm at 960px.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -539,6 +541,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const demMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-692's map names Elatea, Thebes, Chaeronea, Olynthus and Pella", ["Elatea", "Thebes", "Chaeronea", "Olynthus", "Pella"].every((x) => demMap.includes(x)), JSON.stringify(demMap));
+
+  await open("gr-701");
+  const alx = await facts();
+  check("gr-701 has his reign year by year, from 356 to 323 BCE", alx.label === "His reign, year by year" && alx.rows.length === 11 && alx.rows[0][0] === "356 BCE" && alx.rows[10][0] === "323 BCE" && alx.cellFn >= 14, JSON.stringify(alx.rows.map((r) => r[0])));
+  check("…its cells link the Granicus, Issus, Gaugamela, the Hydaspes, Roxana and the Susa weddings, never modern Iran", ["Battle_of_the_Granicus", "Battle_of_Issus", "Battle_of_Gaugamela", "Battle_of_the_Hydaspes", "Roxana", "Susa_weddings"].every((k) => alx.cellLinks.some((x) => x.endsWith("=" + k))) && !alx.cellLinks.some((x) => /=Iran$/.test(x)), JSON.stringify(alx.cellLinks));
+  check("gr-701 quotes Plutarch: not Histories but Lives", /not Histories that I am writing, but Lives/.test(alx.quote), alx.quote);
+  check("gr-701's picture is the Azara herm at 960px", /upload\.wikimedia\.org\/.*\/960px-Azara_herm_Louvre_Ma436/.test(alx.img), alx.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const alxMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-701's map names the Granicus, Issus, Gaugamela, the Hydaspes, Alexandria and Persepolis", ["Granicus", "Issus", "Gaugamela", "Hydaspes", "Alexandria", "Persepolis"].every((x) => alxMap.includes(x)), JSON.stringify(alxMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
