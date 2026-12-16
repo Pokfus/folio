@@ -86,6 +86,8 @@
      gr-679 (Republic): the ten books as a table; the Piraeus, where it is set, with Athens; the 960px picture.
      gr-682 (Aristotle): his life as a table, Pythias linking nothing; Strabo and the transmission entry cited; Stagira with Chalcis,
         Athens, Pella, Assos and Lesbos; the 960px picture.
+     gr-692 (Demosthenes): his life and speeches as a table, the Peace of Philocrates linked, the modern Embassy and Envoy linking
+        nothing; Thebes, Chaeronea and the Lamian War hand-linked; Elatea, Thebes, Chaeronea, Olynthus and Pella; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -526,6 +528,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const atMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-682's map names Chalcis, Pella, Assos and Lesbos", ["Chalcis", "Pella", "Assos", "Lesbos"].every((x) => atMap.includes(x)), JSON.stringify(atMap));
+
+  await open("gr-692");
+  const dem = await facts();
+  check("gr-692 has his life and speeches, from 384 to 322 BCE", dem.label === "His life and speeches" && dem.rows.length === 11 && dem.rows[0][0] === "384 BCE" && dem.rows[10][0] === "322 BCE" && dem.cellFn >= 20, JSON.stringify(dem.rows.map((r) => r[0])));
+  check("…its cells link the Peace of Philocrates, Thebes, Chaeronea and the Lamian War, never the modern Envoy or Embassy", ["Peace_of_Philocrates", "Thebes,_Greece", "Battle_of_Chaeronea", "Lamian_War"].every((k) => dem.cellLinks.some((x) => x.endsWith("=" + k))) && !dem.cellLinks.concat(dem.links).some((x) => /=(Envoy|Embassy)$/.test(x)), JSON.stringify(dem.cellLinks));
+  check("…and the background links Thebes, Chaeronea and the Lamian War", ["Thebes=Thebes,_Greece", "Chaeronea=Battle_of_Chaeronea", "Greek revolt against Macedon=Lamian_War"].every((k) => dem.links.includes(k)), JSON.stringify(dem.links));
+  check("gr-692's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Demosthenes_Ny_Carlsberg/.test(dem.img), dem.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const demMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-692's map names Elatea, Thebes, Chaeronea, Olynthus and Pella", ["Elatea", "Thebes", "Chaeronea", "Olynthus", "Pella"].every((x) => demMap.includes(x)), JSON.stringify(demMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

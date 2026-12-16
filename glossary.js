@@ -15644,7 +15644,8 @@ window.GLOSSARY = {
 "Xanthippe": "",
 "Kos": "",
 "Larissa": "",
-"Archytas": ""
+"Archytas": "",
+"Peace_of_Philocrates": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22994,7 +22995,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lygdamis_II_of_Halicarnassus": "5th century BCE",
 "Pericles_the_Younger": "died 406 BCE",
 "Siege_of_the_Acropolis_(1687)": "1687 – 1688 CE",
-"Battle_of_Delium": "424 BCE"
+"Battle_of_Delium": "424 BCE",
+"Peace_of_Philocrates": "346 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33598,7 +33600,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Parian_Marble": ["Parian Chronicle","Marmor Parium"],
 "Battle_of_Delium": ["Delium"],
 "Kos": ["Cos"],
-"Archytas": ["Archytas of Tarentum"]
+"Archytas": ["Archytas of Tarentum"],
+"Peace_of_Philocrates": ["Peace of Philocrates"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49590,7 +49593,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Xanthippe": ["person","greece","athens","history"],
 "Kos": ["place","island","greece","medicine"],
 "Larissa": ["place","city","greece","thessaly"],
-"Archytas": ["person","philosophy","mathematics","greece"]
+"Archytas": ["person","philosophy","mathematics","greece"],
+"Peace_of_Philocrates": ["greece","history","politics","treaty"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
