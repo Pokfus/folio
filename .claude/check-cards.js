@@ -516,6 +516,9 @@ const SAME_LANGUAGE_OK = new Map([
      Revue internationale d'Histoire Militaire Ancienne, whose French title the language test reads. Oct 2026. */
   /* Not French at all: Monnier and Puchkov (2016) is an English article in ENiM, whose URL path carries "revue";
      Monnier (2020) is the card's one French source. Dec 2026, the Egypt refinement's B11. */
+  /* Not French at all: Netz (1998) and Brentjes (2006) are English articles in the Revue d'histoire des mathématiques,
+     whose French title the language test reads. Dec 2026, the Greece difficulty-1 rework. */
+  ["gr-817|French|2", "Revue d'histoire des mathématiques: Netz 1998 and Brentjes 2006, two English articles"],
   ["eg-101|French|2", "ENiM: Monnier and Puchkov 2016 (English, \"revue\" in the URL) and Monnier 2020 (the one French source)"],
   ["eg-102|French|2", "ENiM: Monnier and Puchkov 2016 (English, \"revue\" in the URL) and Monnier 2020 (the one French source)"],
   ["rm-755|French|2", "HiMA: Graafstal and Scholz–Flügel, two English articles on the Rhine and the Limesfall"],

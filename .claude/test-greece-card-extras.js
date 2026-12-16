@@ -96,6 +96,8 @@
         Naucratis, Memphis and Pelusium in place of the city close-up; the 960px picture.
      gr-802 (Library of Alexandria): the suspects in its destruction as a table; four dated rows on the number section; Phalerum
         and Palmyra in place of the city close-up.
+     gr-817 (Euclid): the 13 books of the Elements as a table; Athens, Syracuse, Perga, Tyre and Megara in place of the city
+        close-up; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -590,6 +592,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const libMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-802's map names Phalerum and Palmyra", ["Phalerum", "Palmyra"].every((x) => libMap.includes(x)), JSON.stringify(libMap));
+
+  await open("gr-817");
+  const euc = await facts();
+  check("gr-817 has the 13 books of the Elements, I–II to XIII", euc.label === "The 13 books of the Elements" && euc.rows.length === 11 && euc.rows[0][0] === "I–II" && euc.rows[10][0] === "XIII" && euc.cellFn >= 11, JSON.stringify(euc.rows.map((r) => r[0])));
+  check("…its cells link Eudoxus, Theaetetus and the Platonic solids", ["Eudoxus_of_Cnidus", "Theaetetus_(mathematician)", "Platonic_solid"].every((k) => euc.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(euc.cellLinks));
+  check("gr-817's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Italian_-_Euclid/.test(euc.img), euc.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const eucMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-817's map names Athens, Syracuse, Perga, Tyre and Megara", ["Athens", "Syracuse", "Perga", "Tyre", "Megara"].every((x) => eucMap.includes(x)), JSON.stringify(eucMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
