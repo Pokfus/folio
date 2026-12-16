@@ -15645,7 +15645,14 @@ window.GLOSSARY = {
 "Kos": "",
 "Larissa": "",
 "Archytas": "",
-"Peace_of_Philocrates": ""
+"Peace_of_Philocrates": "",
+"Priam": "",
+"Menelaus": "",
+"Thetis": "",
+"Briseis": "",
+"Paris_(mythology)": "",
+"Andromache": "",
+"Gaius_Flavius_Fimbria": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22996,7 +23003,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pericles_the_Younger": "died 406 BCE",
 "Siege_of_the_Acropolis_(1687)": "1687 – 1688 CE",
 "Battle_of_Delium": "424 BCE",
-"Peace_of_Philocrates": "346 BCE"
+"Peace_of_Philocrates": "346 BCE",
+"Gaius_Flavius_Fimbria": "died 85 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33601,7 +33609,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_Delium": ["Delium"],
 "Kos": ["Cos"],
 "Archytas": ["Archytas of Tarentum"],
-"Peace_of_Philocrates": ["Peace of Philocrates"]
+"Peace_of_Philocrates": ["Peace of Philocrates"],
+"Paris_(mythology)": ["Alexandros"],
+"Gaius_Flavius_Fimbria": ["Fimbria"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49594,7 +49604,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kos": ["place","island","greece","medicine"],
 "Larissa": ["place","city","greece","thessaly"],
 "Archytas": ["person","philosophy","mathematics","greece"],
-"Peace_of_Philocrates": ["greece","history","politics","treaty"]
+"Peace_of_Philocrates": ["greece","history","politics","treaty"],
+"Priam": ["person","ruler","mythology","greece","troy","literature"],
+"Menelaus": ["person","ruler","mythology","greece","sparta","troy"],
+"Thetis": ["deity","mythology","greece","religion","sea"],
+"Briseis": ["person","mythology","greece","troy","literature"],
+"Paris_(mythology)": ["person","mythology","greece","troy","literature"],
+"Andromache": ["person","mythology","greece","troy","literature"],
+"Gaius_Flavius_Fimbria": ["person","general","rome","warfare","history","anatolia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

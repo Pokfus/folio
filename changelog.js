@@ -51,7 +51,7 @@ window.CHANGELOG = [
     t: "Reworked Greece cards, full-screen Atlas windows, family tree sources",
     items: [
       "25 Ancient Greece cards have reworked content, tables, quotations, maps with their neighbouring places and better glossary links.",
-      "19 new glossary terms.",
+      "26 new glossary terms.",
       "A <b>table on a card</b> that is wider than a phone's screen can now be scrolled back to its left edge, not only to the right.",
       "Every <b>Atlas window</b> has a full-screen button; an <b>X</b> in the top right (or Escape) closes it again.",
       "An Atlas window's top-left switch now always opens on <b>Card</b>, showing only that card's own places.",
