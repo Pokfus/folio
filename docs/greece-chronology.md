@@ -730,6 +730,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 |---|---|---|
 | Social War | 357 – 355 BCE | J. Rickard, “Social War 357–55 BC (Greece),” History of War, 17 November 2016 (`gr-676`) |
 | Plato | Born (tradition) 428/427 BCE; Died 348/347 BCE (Hermippus) (prose only) | Thomas Brickhouse and Nicholas D. Smith, “Plato,” Internet Encyclopedia of Philosophy,… (`gr-677`) |
+| Plato: life table | left Athens for Megara after 399 BCE; second Sicilian voyage 367 BCE (Dionysius I dead); third 361 BCE; home 360 BCE (Archytas); Dion sails 357 BCE | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap. 12; Brickhouse and Smith, IEP (`gr-677`) |
 | Academy | founded c. 388 – 387 BCE; Plato died 348/347 BCE; Sulla's siege 86 BCE | Rafael Ferber, review of Carl Séan O’Brien, Plato’s Unwritten Doctrines (Cambridge:… (`gr-678`) |
 | Aristotle | born 384 BCE; school founded 335 BCE; died 322 BCE | Christopher Shields, “Aristotle,” The Stanford Encyclopedia of Philosophy, first… (`gr-682`) |
 | Lyceum | Aristotle begins 335 BCE; leaves 323 BCE; Sulla's sack 86 BCE | William Morison, “The Lyceum,” Internet Encyclopedia of Philosophy (`gr-683`) |

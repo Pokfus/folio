@@ -81,6 +81,8 @@
         hand-linked, Draco linking nothing; Kos with Larissa, Cnidus, Abdera, Thasos, Delos, Athens and Pella; the 960px picture.
      gr-634 (Hippocratic Oath): its promises as a table, in the Oath's order; Greek linked to ancient Greece and the Corpus hand-linked;
         a plain map of Kos, Rome and Oxyrhynchus; the 960px picture.
+     gr-677 (Plato): his life as a table; Archytas as a new term; Italy linked to Magna Graecia, never the modern country; Athens with
+        Megara, Syracuse and Tarentum; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -490,6 +492,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const oaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-634's map names Kos, Rome and Oxyrhynchus", ["Kos", "Rome", "Oxyrhynchus"].every((x) => oaMap.includes(x)), JSON.stringify(oaMap));
+
+  await open("gr-677");
+  const pl = await facts();
+  check("gr-677 has his life, from his birth to his death", pl.label === "His life" && pl.rows.length === 9 && pl.rows[0][0] === "428/427 BCE" && pl.rows[8][0] === "348/347 BCE" && pl.cellFn >= 9, JSON.stringify(pl.rows.map((r) => r[0])));
+  check("…its cells link Megara, Dionysius II, Archytas, Tarentum and Speusippus", ["Megara", "Dionysius_II_of_Syracuse", "Archytas", "Tarentum", "Speusippus"].every((k) => pl.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(pl.cellLinks));
+  check("gr-677 links Italy to Magna Graecia, never the modern country", pl.links.includes("Italy=Magna_Graecia") && !pl.links.some((x) => /=Italy$/.test(x)), JSON.stringify(pl.links));
+  check("gr-677's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Plato_Pio-Clemetino/.test(pl.img), pl.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const plMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-677's map names Megara, Syracuse and Tarentum", ["Megara", "Syracuse", "Tarentum"].every((x) => plMap.includes(x)), JSON.stringify(plMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));

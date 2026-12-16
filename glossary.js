@@ -15643,7 +15643,8 @@ window.GLOSSARY = {
 "Chaerephon": "",
 "Xanthippe": "",
 "Kos": "",
-"Larissa": ""
+"Larissa": "",
+"Archytas": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33596,7 +33597,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hubris": ["hybris"],
 "Parian_Marble": ["Parian Chronicle","Marmor Parium"],
 "Battle_of_Delium": ["Delium"],
-"Kos": ["Cos"]
+"Kos": ["Cos"],
+"Archytas": ["Archytas of Tarentum"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49587,7 +49589,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Chaerephon": ["person","philosophy","greece","athens"],
 "Xanthippe": ["person","greece","athens","history"],
 "Kos": ["place","island","greece","medicine"],
-"Larissa": ["place","city","greece","thessaly"]
+"Larissa": ["place","city","greece","thessaly"],
+"Archytas": ["person","philosophy","mathematics","greece"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
