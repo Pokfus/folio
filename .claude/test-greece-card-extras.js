@@ -83,6 +83,7 @@
         a plain map of Kos, Rome and Oxyrhynchus; the 960px picture.
      gr-677 (Plato): his life as a table; Archytas as a new term; Italy linked to Magna Graecia, never the modern country; Athens with
         Megara, Syracuse and Tarentum; the 960px picture.
+     gr-679 (Republic): the ten books as a table; the Piraeus, where it is set, with Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -503,6 +504,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const plMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-677's map names Megara, Syracuse and Tarentum", ["Megara", "Syracuse", "Tarentum"].every((x) => plMap.includes(x)), JSON.stringify(plMap));
+
+  await open("gr-679");
+  const rp = await facts();
+  check("gr-679 has the ten books, the Piraeus first and the myth of Er last", rp.label === "The ten books" && rp.rows.length === 10 && rp.rows[0][0] === "1" && rp.rows[9][0] === "10" && rp.rows[9][1].includes("myth of Er") && rp.cellFn >= 10, JSON.stringify(rp.rows.map((r) => r[0])));
+  check("…its cells link the Piraeus, Glaucon, Adeimantus, the Form of the Good and the cave", ["Piraeus", "Glaucon", "Adeimantus_of_Collytus", "Form_of_the_Good", "Allegory_of_the_cave"].every((k) => rp.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(rp.cellLinks));
+  check("gr-679's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Politeia_beginning/.test(rp.img), rp.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const rpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-679's map names the Piraeus and Athens", ["Piraeus", "Athens"].every((x) => rpMap.includes(x)), JSON.stringify(rpMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
