@@ -45,7 +45,7 @@ async function hostState(page, key, timeout) {
   return page.evaluate((k) => {
     const w = document.querySelector(`.gloss-win[data-k="${k}"]`), slot = w && w.querySelector(".gloss-atlas"), h = slot && slot.querySelector(".map-card");
     const M = h && h._folioMap;
-    return { slotHidden: slot ? slot.hidden : null, slotEmpty: slot ? !slot.firstChild : null, host: !!h, engine: h ? h.getAttribute("data-map-engine") : null, failed: !!(h && h.classList.contains("mc-failed")), buttons: slot ? [...slot.querySelectorAll("button")].filter((b) => !b.hidden).map((b) => b.getAttribute("data-mc") || "?").join(",") : null, relief: slot && slot.querySelector(".mc-relief") ? slot.querySelector(".mc-relief").getAttribute("aria-pressed") : null,
+    return { slotHidden: slot ? slot.hidden : null, slotEmpty: slot ? !slot.firstChild : null, host: !!h, engine: h ? h.getAttribute("data-map-engine") : null, failed: !!(h && h.classList.contains("mc-failed")), buttons: slot ? [...slot.querySelectorAll("button")].filter((b) => !b.hidden && !b.classList.contains("mc-zstep")).map((b) => b.getAttribute("data-mc") || "?").join(",") : null, relief: slot && slot.querySelector(".mc-relief") ? slot.querySelector(".mc-relief").getAttribute("aria-pressed") : null,
       chip: !!(w && w.querySelector(".mc-new")), pin: !!(w && w.querySelector(".gloss-map")), ready: M ? M.ready() : null, settled: M ? M.settled() : null, view: M ? M.view() : null, boxes: M ? M.boxes() : null, probe: M && M.probe() ? { year: M.probe().spec.year, hl: M.probe().spec.highlights, layers: M.probe().spec.layers } : null };
   }, key);
 }
@@ -95,7 +95,7 @@ async function goldShare(page, key) {
     const { page, errors } = await openPopup(ctx, "wh-016", "Tanzania");
     const s = await hostState(page, "Tanzania");
     check("the popup carries a window on the engine", s.host && s.engine === "v2", s.engine);
-    check("the card windows' buttons: recentre, relief, biomes, full screen (no zoom or globe button since 2026-12-15)", s.buttons === "home,relief,biome,full", String(s.buttons));
+    check("the card windows' buttons: recentre, relief, biomes, full screen (no globe button since 2026-12-15; the + / − back above 640 px 2026-12-16, checked apart)", s.buttons === "home,relief,biome,full", String(s.buttons));
     check("the highlight is Tanzania's face and nothing else", s.probe && s.probe.hl.length === 1 && s.probe.hl[0].ids.join() === "adm0:tza" && !s.probe.year, JSON.stringify(s.probe && s.probe.hl.map((h) => h.ids)));
     check("the name is drawn, and only the name", s.boxes && s.boxes.names.length === 1 && s.boxes.names[0].text === "Tanzania" && s.boxes.marks.length === 0, JSON.stringify(s.boxes && s.boxes.names.map((n) => n.text)));
     check("the bar keeps the Atlas pin", s.pin);
@@ -108,7 +108,7 @@ async function goldShare(page, key) {
     check("a drag moves the view", Math.abs(v2.lon - v1.lon) > 0.3 && Math.abs(v2.lat - v1.lat) > 0.1, v1.lon.toFixed(2) + "," + v1.lat.toFixed(2) + " → " + v2.lon.toFixed(2) + "," + v2.lat.toFixed(2));
     check("the popup is still open after the gestures (a drag is not a tap, a wheel not a scroll of the page)", await page.$(SEL("Tanzania")) != null);
     const B = (w) => SEL("Tanzania") + ` .gloss-atlas .mc-btn[data-mc="${w}"]`;
-    check("the window has no zoom buttons (CHANGED 2026-12-15, on request: the wheel and a pinch zoom)", (await page.$(B("in"))) === null && (await page.$(B("out"))) === null);
+    check("the window's zoom buttons show above 640 px and are hidden on a phone (CHANGED 2026-12-16, on request; gone everywhere 2026-12-15)", (await page.evaluate((s) => { const b = [...document.querySelectorAll(s)]; const n = b.length, shown = b.filter((x) => getComputedStyle(x).display !== "none").length; return n > 0 && n % 2 === 0 && shown === (innerWidth > 640 ? n : 0); }, B("in") + ", " + B("out"))));
     await page.click(B("home")); await sleep(900);
     const v5 = (await hostState(page, "Tanzania")).view;
     check("recentre goes back to the window's home", Math.abs(v5.lon - v5.home[0]) < 0.05 && Math.abs(v5.lat - v5.home[1]) < 0.05 && Math.abs(v5.zoom - v5.home[2]) < 0.05 * v5.home[2], JSON.stringify(v5));

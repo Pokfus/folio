@@ -290,8 +290,9 @@ const touchEnd = (cdp) => cdp.send("Input.dispatchTouchEvent", { type: "touchEnd
           await touchGesture(page, cdp, [{ x: cx - 25, y: cy, id: 1 }, { x: cx + 25, y: cy, id: 2 }], (i) => [{ x: cx - 25 - 4 * i, y: cy, id: 1 }, { x: cx + 25 + 4 * i, y: cy, id: 2 }], 8, 40, null); await touchEnd(cdp); await settle("pinch, then release");
         }
         check(label + ", " + (touch ? "touch" : "mouse") + ": " + did.length + " ways of touching the map change nothing — the address stays " + h0 + ", no Atlas opens", did.every((d) => !/OPENED/.test(d)), did.join("; "));
-        // CHANGED 2026-12-15 (on request): no window has a globe button any more, nor zoom buttons — the wheel and a pinch zoom
-        check(label + ": has no globe button and no zoom buttons", (await page.$(sel + ' [data-mc="go"], ' + sel + ' [data-mc="in"], ' + sel + ' [data-mc="out"]')) === null);
+        // CHANGED 2026-12-15 (on request): no window has a globe button any more. CHANGED 2026-12-16: its zoom buttons are back above 640 px, hidden on a phone
+        check(label + ": has no globe button", (await page.$(sel + ' [data-mc="go"]')) === null);
+        check(label + ": its zoom buttons show above 640 px and are hidden on a phone", (await page.evaluate((s) => { const b = [...document.querySelectorAll(s)]; const n = b.length, shown = b.filter((x) => getComputedStyle(x).display !== "none").length; return n > 0 && n % 2 === 0 && shown === (innerWidth > 640 ? n : 0); }, sel + ' [data-mc="in"], ' + sel + ' [data-mc="out"]')));
         await ctx.close();
       }
     }

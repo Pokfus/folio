@@ -343,8 +343,8 @@ async function browserChecks(page) {
   ok(v1.lon !== v0.lon || v1.lat !== v0.lat, "dragging turns the globe", JSON.stringify(v1));
   ok(Math.abs(v1.zoom - v0.zoom) < 1e-6, "…and does not zoom it");
 
-  // CHANGED 2026-12-15 (on request): no zoom buttons — the wheel (and a pinch) zooms
-  ok((await page.$('.mc-btn[data-mc="in"], .mc-btn[data-mc="out"]')) === null, "the window has no zoom buttons");
+  // CHANGED 2026-12-16 (on request): the zoom buttons are back above 640 px (gone everywhere 2026-12-15); a phone pinches
+  ok((await page.evaluate((s) => { const b = [...document.querySelectorAll(s)]; const n = b.length, shown = b.filter((x) => getComputedStyle(x).display !== "none").length; return n > 0 && n % 2 === 0 && shown === (innerWidth > 640 ? n : 0); }, '.map-card .mc-btn[data-mc="in"], .map-card .mc-btn[data-mc="out"]')), "the window's zoom buttons show above 640 px and are hidden on a phone");
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   await page.mouse.wheel(0, -240);
   await page.waitForTimeout(150);
@@ -605,8 +605,8 @@ async function browserChecks(page) {
        dispatches on exactly these names, so a rename here is a control that silently does nothing. */
     /* Two more since: the window's own Relief button (Oct 2026, on request; `folio_window_relief_v1`) and its Biomes leaf button (2026-12-05, docs/atlas.md §2
        "Biomes": "a leaf button in every window's top-right column"). Still pinned by name, all six. */
-    // CHANGED 2026-12-15 (on request): no zoom buttons and no atlas button; the full-screen button and its X (no data-mc) came the same day
-    ok(loc.mcKinds === "biome,full,home,,relief" || loc.mcKinds === "biome,home,relief", "it carries the recentre, relief and biome buttons (and full screen) — no zoom buttons, no atlas button", loc.mcKinds);
+    // CHANGED 2026-12-15 (on request): no atlas button; the full-screen button and its X (no data-mc) came the same day. CHANGED 2026-12-16: the zoom buttons are back (hidden by CSS on a phone)
+    ok(loc.mcKinds === "biome,full,home,in,,out,relief" || loc.mcKinds === "biome,home,in,out,relief", "it carries the zoom, recentre, relief and biome buttons (and full screen) — no atlas button", loc.mcKinds);
     /* A locator is an ANNOTATION on a card whose answer is already showing, so unlike a map card's window
        it NAMES the place from the start — holding it back would be asking a question nobody was asked. */
     ok(/knossos/i.test(loc.said), "the canvas names the place, this being the back of the card", loc.said);

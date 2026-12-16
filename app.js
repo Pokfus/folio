@@ -1446,8 +1446,10 @@
       (w.face && w.year ? '<p class="map-borders">Borders of ' + esc(yearLabel(w.year)) + (w.kind === "people" || w.kind === "culture" ? "" : ", at its greatest extent") + "</p>" : "");
   }
   /* THE WINDOW'S BUTTONS (2026-10-24, on request: "they do not have any buttons like we have in the atlas windows of the cards to zoom in or turn on and off the relief"): the card windows' own column —
-     recentre, relief, biomes (2026-12-05) — and nothing more; no zoom buttons since 2026-12-15 (a pinch or the wheel zooms) (no globe button: the bar's Atlas pin is that). atlas-windows.js wires `.mc-btn` for every host, and shows the relief and biome buttons only where they can draw. */
+     zoom in and out (`.mc-zstep`: gone 2026-12-15, back 2026-12-16 above 640 px only — a phone pinches), recentre, relief, biomes (2026-12-05) — and nothing more (no globe button: the bar's Atlas pin is that). atlas-windows.js wires `.mc-btn` for every host, and shows the relief and biome buttons only where they can draw. */
   const GLOSS_ZOOM_HTML = '<div class="mc-zoom">' +
+    '<button type="button" class="mc-btn mc-zstep" data-mc="in" aria-label="Zoom in" title="Zoom in">+</button>' +
+    '<button type="button" class="mc-btn mc-zstep" data-mc="out" aria-label="Zoom out" title="Zoom out">&minus;</button>' +
     '<button type="button" class="mc-btn mc-home" data-mc="home" aria-label="Recentre the map" title="Recentre the map">' +
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></button>' +
     '<button type="button" class="mc-btn mc-relief" data-mc="relief" aria-pressed="false" aria-label="Show or hide relief" title="Show or hide relief" hidden>' +
@@ -27834,6 +27836,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       return null;
     };
     let panEl = null, panLast = 0, panX = 0, panAt = 0, panV = 0, panRAF = 0, passMap = null;
+    /* A SECOND FINGER ON THE MAP PINCHES IT (2026-12-16, on request: the windows' pinch must still work in stylus mode). The ink layer owns
+       one gesture at a time (`gid`), and turned every second finger away as a palm — so in stylus mode a pinch on a map window did nothing.
+       While a finger turns a map (`passMap`), a second finger landing on the SAME window is taken as its pinch partner: the distance
+       between the two is forwarded as a zoom (`_folioMap.zoomBy`), the window's own pinch arithmetic (atlas-embed.js). Nothing else changes:
+       anywhere off a map a second finger is still a palm. */
+    let pinchId = null, pinchAt = null, gAt = null, pinchD = 0;
+    const pinchStop = () => { if (pinchId !== null) { try { canvas.releasePointerCapture(pinchId); } catch (x) {} } pinchId = null; pinchAt = null; gAt = null; pinchD = 0; };
     let panXEl = null, panAxis = null;   // the sideways box under the finger, and the axis once decided ("x" | "y")
     const panStop = () => { if (panRAF) cancelAnimationFrame(panRAF); panRAF = 0; };
     WB._panStop = () => { panStop(); panEl = null; };   // so a rebuild (the next card) can kill a fling still running
@@ -27881,7 +27890,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       gid = null; gpen = false;
       panStop(); panEl = null; panXEl = null; panAxis = null;
       if (passPad) { passPad.up({ pointerId: passPad._pid }); passPad = null; }
-      passCtl = null; passScroll = false; pendTip = null; passMap = null;
+      passCtl = null; passScroll = false; pendTip = null; passMap = null; pinchStop();
       end();   // commits a finger's stroke rather than losing it; a no-op when nothing was drawn
     };
     /* The stroke's own opening, lifted out of pointerdown because a press over a glossary term defers it
@@ -27919,6 +27928,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     canvas.addEventListener("pointerdown", (e) => {
       if (!WB.enabled) return;
       if (e.pointerType === "pen") wbNoteStylus();    // the first stroke of a stylus is what usually teaches us
+      if (gid !== null && e.pointerId !== gid && passMap && pinchId === null && e.pointerType === "touch" && mapUnder(e) === passMap) {
+        pinchId = e.pointerId; pinchAt = [e.clientX, e.clientY]; gAt = gAt || [panX, panLast];   // the map's pinch partner (see pinchId)
+        pinchD = Math.hypot(pinchAt[0] - gAt[0], pinchAt[1] - gAt[1]);
+        try { canvas.setPointerCapture(e.pointerId); } catch (x) {}
+        e.preventDefault(); return;
+      }
       if (gid !== null && e.pointerId !== gid) {
         // a pen takes the surface off a finger (the palm lands first); nothing else takes it off anybody
         if (e.pointerType !== "pen" || gpen) { e.preventDefault(); return; }
@@ -27962,6 +27977,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       e.preventDefault();
     });
     canvas.addEventListener("pointermove", (e) => {
+      if (pinchId !== null && passMap && (e.pointerId === pinchId || e.pointerId === gid)) {   // two fingers on a map: the distance between them zooms it
+        if (e.pointerId === pinchId) pinchAt = [e.clientX, e.clientY]; else { gAt = [e.clientX, e.clientY]; panX = e.clientX; panLast = e.clientY; }
+        const d = Math.hypot(pinchAt[0] - gAt[0], pinchAt[1] - gAt[1]);
+        if (pinchD > 0 && d > 0 && passMap.zoomBy) passMap.zoomBy(d / pinchD);
+        pinchD = d; return;
+      }
       if (gid === null || e.pointerId !== gid) return;   // a palm, or a second thumb: not this gesture
       if (passPad) { passPad.move(e); return; }
       if (passScroll) {   // stylus mode, finger down: this gesture is the page's, not the ink's
@@ -28049,8 +28070,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     canvas.addEventListener("pointerup", (e) => {
       /* …and this is the half that stopped the pen dead: without the test, ANY pointer lifting ran the
          `end()` at the bottom and took `WB.drawing` down with it, mid-stroke. */
+      if (pinchId !== null && e.pointerId === pinchId) { pinchStop(); return; }   // the partner lifts: the first finger turns the map again
       if (gid === null || e.pointerId !== gid) return;
-      gid = null; gpen = false;
+      gid = null; gpen = false; pinchStop();
       if (passPad) { const pp = passPad; passPad = null; pp.up(e); return; }
       const ctl = passCtl, scrolled = passScroll, tip = pendTip, onMap = passMap;
       passCtl = null; passScroll = false; pendTip = null; passMap = null;
@@ -28096,8 +28118,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     canvas.addEventListener("pointercancel", (e) => {
       /* A cancel for a pointer that owns nothing is a palm the browser has rejected for us — which is the
          good case, and it must not be allowed to cancel the stroke the pen is in the middle of. */
+      if (pinchId !== null && e.pointerId === pinchId) { pinchStop(); return; }
       if (gid === null || e.pointerId !== gid) return;
-      gid = null; gpen = false;
+      gid = null; gpen = false; pinchStop();
       if (passPad) { const pp = passPad; passPad = null; pp.up(e); }
       passCtl = null; passScroll = false; pendTip = null; passMap = null; panEl = null; panStop(); end();
     });
@@ -46225,6 +46248,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       (spec.id ? ' data-map-sib="' + esc(spec.id) + '"' : "") + ">" +
       '<canvas class="mc-canvas" tabindex="0" role="img" aria-label="' + esc(said) + '"></canvas>' +
       '<div class="mc-zoom">' +
+      '<button type="button" class="mc-btn mc-zstep" data-mc="in" aria-label="Zoom in" title="Zoom in">+</button>' +
+      '<button type="button" class="mc-btn mc-zstep" data-mc="out" aria-label="Zoom out" title="Zoom out">&minus;</button>' +
       '<button type="button" class="mc-btn mc-home" data-mc="home" aria-label="Recentre the map" title="Recentre the map">' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></button>' +
       '<button type="button" class="mc-btn mc-relief" data-mc="relief" aria-pressed="false" aria-label="Show or hide relief" title="Show or hide relief" hidden>' +
@@ -48166,6 +48191,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ((w ? w.zoom : l ? l.zoom : m && m.zoom) ? ' data-map-zoom="' + (w ? w.zoom : l ? l.zoom : m.zoom) + '"' : "") + ">" +
       '<canvas class="mc-canvas" tabindex="0" role="img" aria-label="' + esc(said) + '"></canvas>' +
       '<div class="mc-zoom">' +
+      '<button type="button" class="mc-btn mc-zstep" data-mc="in" aria-label="Zoom in" title="Zoom in">+</button>' +
+      '<button type="button" class="mc-btn mc-zstep" data-mc="out" aria-label="Zoom out" title="Zoom out">&minus;</button>' +
       '<button type="button" class="mc-btn mc-home" data-mc="home" aria-label="Recentre the map" title="Recentre the map">' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></button>' +
       '<button type="button" class="mc-btn mc-relief" data-mc="relief" aria-pressed="false" aria-label="Show or hide relief" title="Show or hide relief" hidden>' +
