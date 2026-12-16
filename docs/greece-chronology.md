@@ -788,6 +788,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | siege of Gaza | 332 BCE | Jona Lendering, “Alexander the Great 2.7: The Levant,” Livius.org, accessed 22… (`gr-718`) |
 | Memphis | 332 BCE | Jona Lendering, “Alexander the Great 2.8: Egypt,” Livius.org, accessed 22 October… (`gr-719`) |
 | founding of Alexandria | 331 BCE | Luisa Ferro and Giulio Magli, “The Astronomical Orientation of the Urban Plan of… (`gr-720`) |
+| founding of Alexandria: number section | planned January 331 BCE; founding ceremony 7 April 331 BCE | Lendering, “Alexander the Great 2.8: Egypt,” Livius.org (`gr-720`) |
 | oracle of Ammon | 331 BCE | Evangelia Anagnostou-Laoutides, review of Claude Mossé, Alexander: Destiny and Myth,… (`gr-721`) |
 | Battle of Gaugamela | 1 October 331 BCE | Gregory Crane, review of Laetitia Graslin-Thomé, Philippe Clancier and Julien… (`gr-722`) |
 | surrender of Babylon | October 331 BCE | Jona Lendering, “Mazaeus,” Livius.org, last modified 2020, (`gr-723`) |
