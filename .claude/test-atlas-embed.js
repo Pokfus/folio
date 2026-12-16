@@ -162,8 +162,8 @@ const pixelAt = (page, sel, fx, fy) => page.evaluate(([s, a, b]) => { const c = 
     const want = far.map((v, i) => v + (trgb[i] - v) * ta);
     check("the shaded state is a TINT of the selection colour over land, not a solid fill (the centre pixel is TINT_SEL at its fillA over the engine's land; with relief on (2026-12-04) the hillshade multiplies it: each channel 0.55–1.1 of that colour, its order kept)", cen.slice(0, 3).every((v, i) => v / want[i] >= 0.55 && v / want[i] <= 1.1) && cen[0] > cen[1] && cen[1] > cen[2] && cen.slice(0, 3).some((v, i) => Math.abs(v - trgb[i]) > 12), `centre ${cen.slice(0, 3)}, want ${want.map(Math.round)}, the palette's land ${far}`);
     const v0 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());
-    // CHANGED 2026-12-15 (on request): no zoom buttons — the wheel (and a pinch) zooms
-    check("the window has no zoom buttons", (await page.$(".map-card [data-mc='in'], .map-card [data-mc='out']")) === null);
+    // CHANGED 2026-12-16 (on request): the zoom buttons are back above 640 px (gone everywhere 2026-12-15); a phone pinches
+    check("the window's zoom buttons show above 640 px and are hidden on a phone", (await page.evaluate((s) => { const b = [...document.querySelectorAll(s)]; const n = b.length, shown = b.filter((x) => getComputedStyle(x).display !== "none").length; return n > 0 && n % 2 === 0 && shown === (innerWidth > 640 ? n : 0); }, ".map-card [data-mc='in'], .map-card [data-mc='out']")));
     const box = await (await page.$(".map-card .mc-canvas")).boundingBox();
     await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2); await page.mouse.wheel(0, -300); await sleep(300);
     const v1 = await page.evaluate(() => document.querySelector(".map-card")._folioMap.view());

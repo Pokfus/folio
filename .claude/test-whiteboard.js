@@ -243,6 +243,42 @@ async function installInk(page) {
   await ev("pointerup", 5, "touch", 200, farY - 20);
   check("a pen draws even when a finger landed first", penWon > 0, JSON.stringify({ ink: penWon }));
 
+  /* ================= 3b. two fingers PINCH a map window in stylus mode (2026-12-16, on request) =================
+     The windows pinch-zoom on a touchscreen (atlas-embed.js), but with the pen down in stylus mode the ink
+     layer owns every finger and turned the second one away as a palm, so a pinch on a map did nothing.
+     A stand-in window (a `.map-card` whose `_folioMap` records what it is asked) is laid over the card:
+     one finger must pan it, a second finger on it must zoom it by the change in the fingers' distance,
+     and the page must not scroll under either. Stylus mode is on here: section 3's pen taught it. */
+  console.log("\n3b. Two fingers pinch a map window in stylus mode");
+  const mapY = Math.round(rect.top + rect.height * 0.4);
+  await page.evaluate((y) => {
+    const m = document.createElement("div"); m.className = "map-card"; m.id = "__fakeMap";
+    m.style.cssText = "position:fixed;left:20px;width:340px;top:" + (y - 80) + "px;height:160px;z-index:2147483000;background:#ccc";
+    const log = { pan: 0, zoom: 1, zooms: 0 };
+    m._folioMap = { pan(dx, dy) { log.pan += Math.abs(dx) + Math.abs(dy); }, zoomBy(f) { log.zoom *= f; log.zooms++; } };
+    window.__mapLog = log; document.body.appendChild(m);
+  }, mapY);
+  check("stylus mode is on for this section", await page.evaluate(() => !!document.querySelector(".draw-canvas.wb-pen-only")));
+  await clear();
+  const sc0 = await page.evaluate(() => document.scrollingElement.scrollTop);
+  await ev("pointerdown", 20, "touch", 150, mapY);
+  await ev("pointermove", 20, "touch", 160, mapY);
+  const panned = await page.evaluate(() => window.__mapLog.pan);
+  await ev("pointerdown", 21, "touch", 250, mapY);
+  for (let i = 1; i <= 5; i++) { await ev("pointermove", 20, "touch", 160 - 8 * i, mapY); await ev("pointermove", 21, "touch", 250 + 8 * i, mapY); }
+  const pinched = await page.evaluate(() => Object.assign({}, window.__mapLog));
+  await ev("pointerup", 21, "touch", 290, mapY);
+  await ev("pointermove", 20, "touch", 100, mapY);
+  const after = await page.evaluate(() => Object.assign({}, window.__mapLog));
+  await ev("pointerup", 20, "touch", 100, mapY);
+  const sc1 = await page.evaluate(() => document.scrollingElement.scrollTop);
+  check("one finger on a map window turns it", panned > 0, JSON.stringify({ panned }));
+  check("a second finger on it pinches it: the fingers moving apart zoom in by their distance", pinched.zooms >= 5 && Math.abs(pinched.zoom - 170 / 90) < 0.02, JSON.stringify(pinched));
+  check("...the pinch does not pan it, and once the second finger lifts the first turns it again", pinched.pan === panned && after.pan > pinched.pan && after.zoom === pinched.zoom, JSON.stringify({ panned, pinched, after }));
+  check("...and the page does not scroll under either gesture", sc1 === sc0, JSON.stringify({ sc0, sc1 }));
+  check("...and no ink is laid", (await all()) === 0, String(await all()));
+  await page.evaluate(() => document.getElementById("__fakeMap").remove());
+
   /* ================= 4. two fingers on a phone =================
      No stylus has ever touched this device, so a finger IS the pen and neither contact is diverted to the
      scroll — both reached the draw branch, and `WB.last` alternated between them. This is the crooked

@@ -69,7 +69,7 @@
     /* THE WINDOW THE ENGINE COULD NOT DRAW (Phase 5, decision 3): a plain sentence in the window's place and the card's own text around it. Nothing else the card offers depends on the map. */
     const plain = (why) => {
       stopped = true; unhold(); tlStop(); host.classList.remove("mc-loading"); host.classList.add("mc-plain"); host.setAttribute("data-map-engine", "none");
-      host._folioMap = { stop() { host._folioMap = null; }, reveal() {}, ready() { return true; }, settled() { return true; }, names() { return []; }, boxes() { return { names: [], marks: [], dropped: [], controls: null }; }, labels() { return []; }, probe() { return null; }, view() { return { lon: 0, lat: 0, zoom: 1, home: [0, 0, 1] }; }, pan() {} };
+      host._folioMap = { stop() { host._folioMap = null; }, reveal() {}, ready() { return true; }, settled() { return true; }, names() { return []; }, boxes() { return { names: [], marks: [], dropped: [], controls: null }; }, labels() { return []; }, probe() { return null; }, view() { return { lon: 0, lat: 0, zoom: 1, home: [0, 0, 1] }; }, pan() {}, zoomBy() {} };
       if (cv) cv.hidden = true; host.querySelectorAll(".mc-zoom").forEach((z) => { z.hidden = true; });
       if (!host.querySelector(".mc-plain-note")) { const n = document.createElement("p"); n.className = "mc-plain-note"; n.setAttribute("role", "note"); n.textContent = why; host.insertBefore(n, host.firstChild); }
     };
@@ -90,6 +90,7 @@
       probe() { return win && win.api ? { spec: win.api.spec, dpr: win.api.dpr, cw: win.api.cw, ch: win.api.ch } : null; },   // the frame the window last drew: its engine spec and size — for the suites   // Phase 4b: the war window's two sides as drawn on it ("Rome", "Carthage"), for the suites   // Phase 4b: the engine's levels, tiles and water for THIS view are all in (ready() is the window being mounted)
       view() { return win ? { lon: win.st.lon, lat: win.st.lat, zoom: win.st.zoom, home: [win.st.home.lon, win.st.home.lat, win.st.home.zoom] } : { lon: 0, lat: 0, zoom: 1, home: [0, 0, 1] }; },
       pan(dx, dy) { if (win) win.panBy(dx, dy); },
+      zoomBy(f) { if (win) win.zoomBy(f); },   // the whiteboard's stylus mode forwards a two-finger pinch here (app.js mapUnder), as it forwards a drag to pan
     };
     host.classList.add("mc-loading");
     /* THE LOADING BAR (2026-12-05, on request: "when an atlas window is still loading its borders, there is no indication that it is loading"). The home page's bar (`.dl-bar`) inside the window:
@@ -1453,7 +1454,7 @@
         if (tlSteps.length) mountTimeline(hub);
         host.querySelectorAll(".mc-btn").forEach((b) => b.addEventListener("click", (e) => {
           e.stopPropagation(); const w = b.getAttribute("data-mc");
-          if (w === "home") win.goHome();   // no zoom buttons since 2026-12-15 (on request): a pinch or the wheel zooms (atlas-embed.js), and + / − on the keyboard
+          if (w === "home") win.goHome(); else if (w === "in") win.zoomBy(1.45); else if (w === "out") win.zoomBy(1 / 1.45);   // the + / − buttons: gone 2026-12-15, back 2026-12-16 above 640 px (styles.css `.mc-zstep`); a phone pinches or uses the keyboard
           else if (w === "relief" && W.AtlasEmbed && W.AtlasEmbed.setWindowRelief) W.AtlasEmbed.setWindowRelief(!reliefNow().relief);
           else if (w === "biome" && W.AtlasEmbed && W.AtlasEmbed.setWindowBiome) W.AtlasEmbed.setWindowBiome(!biomeNow());
         }));
