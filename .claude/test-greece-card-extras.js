@@ -94,6 +94,8 @@
         the Siwa Oasis and Tyre; the 960px picture.
      gr-801 (Alexandria): Strabo's walk through the city as a table, Caesar unlinked; dates only on the number section; Canopus,
         Naucratis, Memphis and Pelusium in place of the city close-up; the 960px picture.
+     gr-802 (Library of Alexandria): the suspects in its destruction as a table; four dated rows on the number section; Phalerum
+        and Palmyra in place of the city close-up.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -578,6 +580,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const alcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-801's map names Canopus, Naucratis, Memphis and Pelusium", ["Canopus", "Naucratis", "Memphis", "Pelusium"].every((x) => alcMap.includes(x)), JSON.stringify(alcMap));
+
+  await open("gr-802");
+  const lib = await facts();
+  check("gr-802 lists the suspects in its destruction, 48 BCE to the slow fires", lib.label === "The suspects in its destruction" && lib.rows.length === 6 && lib.rows[0][0] === "48 BCE" && lib.rows[5][0] === "Slowly" && lib.cellFn >= 8, JSON.stringify(lib.rows.map((r) => r[0])));
+  check("…its cells link Caesar, Aurelian, the Palmyrenes and the Serapeum", ["Julius_Caesar", "Aurelian", "Palmyrene_Empire", "Serapeum_of_Alexandria"].every((k) => lib.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(lib.cellLinks));
+  check("gr-802's number section is four dated rows", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt-k")].map((e) => e.textContent).join("|")) === "Founded under|Caesar's fire|Aurelian|Serapeum");
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const libMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-802's map names Phalerum and Palmyra", ["Phalerum", "Palmyra"].every((x) => libMap.includes(x)), JSON.stringify(libMap));
 
   /* NEXT CARD */
   check("no page errors", errs.length === 0, errs.join(" | "));
