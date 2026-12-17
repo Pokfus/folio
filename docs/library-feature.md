@@ -1482,6 +1482,59 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   *The Principles of Psychology* (James, Dec 2026; the 20 figures of chapter II, 19 files — the only figures cropped on
   Commons, from the 1890 volume I scan). Placed by Gutenberg's layout of the same plates; one book `pageWidth` (1,600)
   measured on pp. 14–33 of the djvu.
+  *Candide* (Voltaire, Dec 2026; all 26 of Paul Klee's drawings in the Pantheon printing the text follows, whose title
+  page promises "twenty-six illustrations by Paul Klee"). The Commons files the Wikisource transcription shows, every one
+  cut from the scan it proofreads (IA `candide00volt_1`), public domain (Klee died in 1940; the drawings were first
+  published in 1920). The Index's `Page:` wikitext gave each picture's place: 23 are HEADPIECES above a chapter's head,
+  so, as in Aesop, each goes after ¶1, the nearer boundary going forward; the chapter IV tempest follows the chapter's
+  last paragraph; the Oreillons (XVI, 449 of 825 characters into ¶12) and the curtained bed (XXII, 368 of 474 into ¶73)
+  go to their paragraphs' nearer ends. Nothing is printed under them, so label and caption are empty and each `alt`
+  says only what the drawing shows; the text never names one. No `pageWidth`: each drawing is about as wide as the
+  measure on its scan page. Nothing left out. The earlier note that Candide's pictures were "decorative" was a reason
+  to choose other books first, not a reason to leave them out: they are the printing's own.
+  *The Book of the Dead* (Budge, in *Egyptian Literature*, 1901) has NONE, checked Dec 2026: its pages (djvu 27–155
+  of `Index:Egyptian Literature (1901).djvu`) set no picture, and Commons holds only six files cut from the volume.
+  Four belong to the front matter of the whole anthology: three uncaptioned plates before the copyright leaf (djvu 7,
+  10, 13; 10 is the series' rotogravure of Baudry's *Thalia: Muse of Comedy*, a set decoration) and the series editor's
+  signature (djvu 18). The other two (printed pp. 215 and 423) are in the anthology's other works. None is the Book of
+  the Dead's, and the front-matter plates would stand before its first paragraph, so the book has no row and no
+  `figures`.
+  *Nihongi* (Aston, Dec 2026; 18 pictures — the woodcuts, drawings and photographs set into the text of the 1896
+  edition, Books I–XXVII). The Commons files the validated transcription shows, every one cut from its two scans, each
+  matched to its page in an independent copy (IA `nihongi1asto`, `nihongi2asto`; djvu page N is IA leaf N−2 in Volume I
+  and N+2 in Volume II). Placed by the general method. Where the transcription breaks a sentence at a picture (Shrine at
+  Ise, Clay Horse, Kamatari's tomb), this text has a paragraph break there too, and the picture stands in it. The four
+  cuts set beside the text go by where the transcription puts them in the paragraph they stand beside. Captions are the
+  printed lines, as `cap` with an empty `label`; Omohi-kane and the Sea-King's palace have none. Sizes were MEASURED,
+  not matched: on each IA page image the picture's inked width (the tallest unbroken run of inked rows, a float split
+  from its text at the widest white gutter) over the 810 px text measure. A margin note can join a float's box, so
+  check the drawn boxes (Kyōsoku's did). Each picture narrower than the measure carries its own `pageWidth`, and the
+  Volume I rows agree within 2 %. Left out: the plates of Izanami and Izanagi before the title page, and five cuts
+  inside Aston's notes (a note is not a paragraph the table can follow), which the front matter names.
+  *The Book of Rites* (Legge, SBE vol. 27) has none to place, checked Dec 2026. Its figures are six small cuts, each a
+  Commons crop of the Index's scan (`Sacred Books of the East, vol. 27, pg. N, …`): the hsü and pien caps (Book II),
+  the signal box and hand-drum (III), the ground-plan of the Grand Fane and the stopper (IV). Every one stands inside
+  one of Legge's footnotes, both in the `Page:` wikitext and in this text's `notes`, and the table can only follow a
+  paragraph of the text. Two inline hexagram glyphs are a modern SVG, and the six mourning charts are tables on
+  unnumbered leaves the importer drops (`dropUnnumberedPages`), not pictures. No row, no `figures`. The notes that
+  introduce a figure ("the following rude ground-plan … is given") still say so with nothing after them.
+  *Romance of the Three Kingdoms* (Brewitt-Taylor, Kelly & Walsh, 1925) has none to place, checked Dec 2026. Its one
+  picture is the folding map of China in the Three Kingdoms period. Its Commons file IS this printing's (a crop of
+  djvu p. 16 of the Volume I scan Wikisource proofreads, PD-US-expired), but the page prints it as the FRONTISPIECE
+  ("Frontispiece to B.T.'s 'San Kuo.'"), before the dedication, the contents and the preface, so it would stand before
+  Chapter I's first paragraph. No other Commons file is cut from either volume's scan. No row, no `figures`; the
+  front matter already says the map is not reproduced.
+  *Egyptian Tales* (Petrie, Methuen, 1899) has none on Commons, checked Dec 2026: no Wikisource transcription exists,
+  so its pictures were never cut there; no Commons file is named for the book; and `Category:Tristram Ellis` holds only
+  his watercolours. Gutenberg #7386's HTML carries 26 images (`images/p1-2.jpg` …), whose printing is not stated. Using
+  them means uploading crops of an Internet Archive scan of the 1899 edition (`egyptiantalestr00elligoog`) to Commons
+  first. That is the owner's call, not a session's, so the book has no row; the front matter already says the
+  illustrations are not reproduced.
+  *Animal Intelligence* (Thorndike, Macmillan, 1911) has none on Commons, re-checked Dec 2026: Gutenberg #69904,
+  no Wikisource copy, and the files named "Animal Intelligence" are whole-book PDFs (Romanes's among them; the
+  table shows image files, not a PDF's page). Its figures (the boxes, the time curves) would have to be cut from a
+  scan of the 1911 printing and uploaded first, the owner's call. No row; the front matter already says there is
+  no figure to see.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
