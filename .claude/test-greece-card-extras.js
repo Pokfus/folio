@@ -109,6 +109,9 @@
      gr-842 (Epicurus): his surviving writings as a table, the letters to his last letter; the number section 307/06 BCE and four rows; Zeller,
         uncited before, now cited; the letters' Herodotus and Menoeceus and the Vatican link nothing; Athens with Samos, Colophon, Mytilene and
         Lampsacus, no close-up; the 960px picture.
+     gr-874 (Battle of Actium): the campaign step by step as a table, 32 BCE to Nicopolis; the number section the date alone; Agrippa
+        hand-linked, the ships' beaks, the wheat and Italy link nothing; Actium with Nicopolis, Leucas, Patrae, Methone, Anticyra and Athens;
+        the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -658,6 +661,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const epMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-842's map names Samos, Colophon, Mytilene and Lampsacus", ["Samos", "Colophon", "Mytilene", "Lampsacus"].every((x) => epMap.includes(x)), JSON.stringify(epMap));
+  await open("gr-874");
+  const act = await facts();
+  check("gr-874 has the campaign step by step, 32 BCE to Nicopolis", act.label === "The campaign step by step" && act.rows.length === 8 && act.rows[0][0] === "32 BCE" && act.rows[4][0] === "2 September 31 BCE" && act.rows[7][0] === "Afterwards" && act.cellFn >= 8, JSON.stringify(act.rows.map((r) => r[0])));
+  check("…with Agrippa's 300 warships", act.rows[2][1].startsWith("Agrippa took positions in the western Peloponnese with 300 warships"), act.rows[2][1]);
+  check("…its cells link Agrippa, Alexandria and Nicopolis, never modern Italy", ["Marcus_Agrippa", "Alexandria", "Nicopolis"].every((k) => act.cellLinks.some((x) => x.endsWith("=" + k))) && !act.cellLinks.some((x) => /=Italy$/.test(x)), JSON.stringify(act.cellLinks));
+  check("gr-874's background links Agrippa; the beaks and the wheat link nothing", act.links.includes("Agrippa=Marcus_Agrippa") && !act.links.some((x) => /=(Beak|Wheat)$/.test(x)), JSON.stringify(act.links));
+  check("gr-874's number section is the date alone", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Date"));
+  check("gr-874's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Ambracian_Gulf/.test(act.img), act.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const actMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-874's map names Nicopolis, Leucas, Patrae, Methone, Anticyra and Athens", ["Nicopolis", "Leucas", "Patrae", "Methone", "Anticyra", "Athens"].every((x) => actMap.includes(x)), JSON.stringify(actMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
