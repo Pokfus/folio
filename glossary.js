@@ -16168,7 +16168,18 @@ window.GLOSSARY = {
 "Socialism_in_the_Empire_of_Japan": "",
 "Japanese_Communist_Party": "",
 "Universal_Manhood_Suffrage_Law": "",
-"Peace_Preservation_Law": ""
+"Peace_Preservation_Law": "",
+"Ganghwa_Island_incident": "",
+"Gapsin_Coup": "",
+"Battle_of_the_Yalu_River_(1894)": "",
+"Treaty_of_Shimonoseki": "",
+"Triple_Intervention": "",
+"Japanese_invasion_of_Taiwan_(1895)": "",
+"Republic_of_Formosa": "",
+"Anglo-Japanese_Alliance": "",
+"Hibiya_incendiary_incident": "",
+"Japan–Korea_Treaty_of_1905": "",
+"Japan–Korea_Treaty_of_1910": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23767,7 +23778,18 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yūaikai": "1912–1921",
 "Japanese_Communist_Party": "1922–",
 "Universal_Manhood_Suffrage_Law": "1925",
-"Peace_Preservation_Law": "1925–1945"
+"Peace_Preservation_Law": "1925–1945",
+"Ganghwa_Island_incident": "1875",
+"Gapsin_Coup": "1884",
+"Battle_of_the_Yalu_River_(1894)": "1894",
+"Treaty_of_Shimonoseki": "1895",
+"Triple_Intervention": "1895",
+"Japanese_invasion_of_Taiwan_(1895)": "1895",
+"Republic_of_Formosa": "1895",
+"Anglo-Japanese_Alliance": "1902–1923",
+"Hibiya_incendiary_incident": "1905",
+"Japan–Korea_Treaty_of_1905": "1905",
+"Japan–Korea_Treaty_of_1910": "1910"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34807,7 +34829,18 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Socialism_in_the_Empire_of_Japan": ["Japanese socialism","socialism in Japan"],
 "Japanese_Communist_Party": ["JCP","Japan Communist Party","Nihon Kyōsantō","Nihon Kyosanto"],
 "Universal_Manhood_Suffrage_Law": ["General Election Law","Universal Manhood Suffrage Act","universal manhood suffrage"],
-"Peace_Preservation_Law": ["Chian Iji Hō","Chian Iji Ho","Peace Preservation Law of 1925"]
+"Peace_Preservation_Law": ["Chian Iji Hō","Chian Iji Ho","Peace Preservation Law of 1925"],
+"Ganghwa_Island_incident": ["Unyo incident","Un’yō incident"],
+"Gapsin_Coup": ["Kapsin Coup","Gapsin coup"],
+"Battle_of_the_Yalu_River_(1894)": ["Battle of the Yalu River","Battle of the Yellow Sea"],
+"Treaty_of_Shimonoseki": ["Treaty of Shimonoseki","Shimonoseki Treaty"],
+"Triple_Intervention": ["Triple Intervention","Tripartite Intervention"],
+"Japanese_invasion_of_Taiwan_(1895)": ["Japanese invasion of Taiwan","Yiwei War"],
+"Republic_of_Formosa": ["Republic of Formosa","Formosan Republic","Taiwan Democratic State"],
+"Anglo-Japanese_Alliance": ["Anglo-Japanese Alliance","Anglo Japanese Alliance"],
+"Hibiya_incendiary_incident": ["Hibiya riot","Hibiya Riot","Hibiya riots","Hibiya Incendiary Incident"],
+"Japan–Korea_Treaty_of_1905": ["Eulsa Treaty","Japan-Korea Treaty of 1905","Japan–Korea Protectorate Treaty","Japan-Korea Protectorate Treaty","Eulsa Protectorate Treaty"],
+"Japan–Korea_Treaty_of_1910": ["Japan-Korea Treaty of 1910","Japan–Korea Annexation Treaty","Japan-Korea Annexation Treaty","Korea–Japan Annexation Treaty"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51333,7 +51366,18 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Socialism_in_the_Empire_of_Japan": ["concept","history","politics","japan","taisho"],
 "Japanese_Communist_Party": ["institution","history","politics","japan"],
 "Universal_Manhood_Suffrage_Law": ["text","history","politics","law","japan"],
-"Peace_Preservation_Law": ["text","history","politics","law","japan"]
+"Peace_Preservation_Law": ["text","history","politics","law","japan"],
+"Ganghwa_Island_incident": ["event","history","japan","korea","warfare","19th century"],
+"Gapsin_Coup": ["event","history","korea","japan","politics","19th century"],
+"Battle_of_the_Yalu_River_(1894)": ["battle","history","japan","china","warfare","navy"],
+"Treaty_of_Shimonoseki": ["event","history","treaty","japan","china","diplomacy"],
+"Triple_Intervention": ["event","history","diplomacy","japan","russia","china"],
+"Japanese_invasion_of_Taiwan_(1895)": ["war","history","japan","taiwan","warfare","colonialism"],
+"Republic_of_Formosa": ["state","history","taiwan","japan","china","politics"],
+"Anglo-Japanese_Alliance": ["event","history","treaty","diplomacy","japan","britain"],
+"Hibiya_incendiary_incident": ["event","history","japan","politics","20th century"],
+"Japan–Korea_Treaty_of_1905": ["event","history","diplomacy","japan","korea","20th century"],
+"Japan–Korea_Treaty_of_1910": ["event","history","diplomacy","japan","korea","colonialism","20th century"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -1093,14 +1093,14 @@ that comes to hand.
     jp-629  The Ogasawara Islands
     jp-630  Japan and Korea in the 1870s
     jp-631  Ganghwa Island incident
-    jp-632  The Imo Incident and the Gapsin Coup
+    jp-632  Gapsin Coup
     jp-633  First Sino-Japanese War
     jp-634  Battle of the Yalu River
     jp-635  Treaty of Shimonoseki
     jp-636  Triple Intervention
-    jp-637  The Japanese acquisition of Taiwan
-    jp-638  The Taiwanese resistance of 1895
-    jp-639  Japan and the Boxer Rebellion
+    jp-637  Japanese invasion of Taiwan
+    jp-638  Republic of Formosa
+    jp-639  Boxer Rebellion
     jp-640  Anglo-Japanese Alliance
     jp-641  Russo-Japanese War
     jp-642  Siege of Port Arthur
@@ -1108,10 +1108,10 @@ that comes to hand.
     jp-644  Battle of Tsushima
     jp-645  Treaty of Portsmouth
     jp-646  Hibiya incendiary incident
-    jp-647  What the Russo-Japanese War meant in Asia
-    jp-648  The Japanese protectorate over Korea
+    jp-647  Asian reactions to the Russo-Japanese War
+    jp-648  Japan–Korea Treaty of 1905
     jp-649  Japan–Korea Treaty of 1910
-    jp-650  The end of the unequal treaties
+    jp-650  Treaty revision
 
 ## Empire and War
 

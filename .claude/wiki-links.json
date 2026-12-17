@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T22:35Z",
+ "generated": "2026-12-17T22:39Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10084,
-  "redirect-broader": 970,
-  "redirect-variant": 554,
+  "ok": 10100,
+  "redirect-broader": 971,
+  "redirect-variant": 555,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1145,
+  "none": 1147,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -103589,6 +103589,162 @@
    "url": "https://en.wikipedia.org/wiki/Peace_Preservation_Law",
    "via": "glossary",
    "status": "ok"
+  },
+  "jp-631": {
+   "answer": "Ganghwa Island incident",
+   "title": "Ganghwa Island incident",
+   "url": "https://en.wikipedia.org/wiki/Ganghwa_Island_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-632": {
+   "answer": "Gapsin Coup",
+   "title": "Kapsin Coup",
+   "url": "https://en.wikipedia.org/wiki/Kapsin_Coup",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gapsin Coup"
+  },
+  "jp-633": {
+   "answer": "First Sino-Japanese War",
+   "title": "First Sino-Japanese War",
+   "url": "https://en.wikipedia.org/wiki/First_Sino-Japanese_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-634": {
+   "answer": "Battle of the Yalu River",
+   "title": "Battle of the Yalu River (1894)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yalu_River_(1894)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-635": {
+   "answer": "Treaty of Shimonoseki",
+   "title": "Treaty of Shimonoseki",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-636": {
+   "answer": "Triple Intervention",
+   "title": "Triple Intervention",
+   "url": "https://en.wikipedia.org/wiki/Triple_Intervention",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-637": {
+   "answer": "Japanese invasion of Taiwan",
+   "title": "1895 Japanese invasion of Taiwan",
+   "url": "https://en.wikipedia.org/wiki/1895_Japanese_invasion_of_Taiwan",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Japanese invasion of Taiwan (1895)"
+  },
+  "jp-638": {
+   "answer": "Republic of Formosa",
+   "title": "Republic of Formosa",
+   "url": "https://en.wikipedia.org/wiki/Republic_of_Formosa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-639": {
+   "answer": "Boxer Rebellion",
+   "title": "Boxer Rebellion",
+   "url": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-640": {
+   "answer": "Anglo-Japanese Alliance",
+   "title": "Anglo-Japanese Alliance",
+   "url": "https://en.wikipedia.org/wiki/Anglo-Japanese_Alliance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-641": {
+   "answer": "Russo-Japanese War",
+   "title": "Russo-Japanese War",
+   "url": "https://en.wikipedia.org/wiki/Russo-Japanese_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-642": {
+   "answer": "Siege of Port Arthur",
+   "title": "Siege of Port Arthur",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Port_Arthur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-643": {
+   "answer": "Battle of Mukden",
+   "title": "Battle of Mukden",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Mukden",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-644": {
+   "answer": "Battle of Tsushima",
+   "title": "Battle of Tsushima",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tsushima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-645": {
+   "answer": "Treaty of Portsmouth",
+   "title": "Treaty of Portsmouth",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Portsmouth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-646": {
+   "answer": "Hibiya incendiary incident",
+   "title": "Hibiya incendiary incident",
+   "url": "https://en.wikipedia.org/wiki/Hibiya_incendiary_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-647": {
+   "answer": "Asian reactions to the Russo-Japanese War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Russo-Japanese War",
+    "Japanese war crimes",
+    "Japanese nationalism",
+    "Flag of Japan",
+    "Japanese colonial empire"
+   ]
+  },
+  "jp-648": {
+   "answer": "Japan–Korea Treaty of 1905",
+   "title": "Japan–Korea Treaty of 1905",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1905",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-649": {
+   "answer": "Japan–Korea Treaty of 1910",
+   "title": "Japan–Korea Treaty of 1910",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1910",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-650": {
+   "answer": "treaty revision",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Treaty of Mutual Cooperation and Security between the United States and Japan",
+    "Anglo-Japanese Alliance",
+    "Japan–Korea Treaty of 1905",
+    "U.S.–Japan alliance",
+    "Treaty ports"
+   ]
   }
  }
 }
