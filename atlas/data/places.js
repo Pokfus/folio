@@ -8,7 +8,7 @@
    FOLDS ON WIKIDATA'S OWN WORD (Phase 2c, Task 0a, owner's decision of 2026-10-12): a period settlement folds into a modern one on
    P1366 replaced by, P1365 replaces, a shared Wikipedia article, or P460 "said to be the same as" — and P460 counts only when the
    two items are under 25 km apart and in the same kind family (both settlements). Never on distance alone. */
-window.ATLAS_PLACES = {"format":1,"generated":"2026-12-13","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":136,"town":180,"sea":1,"strait":3,"gulf":8,"lake":12,"river":41,"island":34,"island-group":6,"range":21,"region":166,"site":420,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
+window.ATLAS_PLACES = {"format":1,"generated":"2026-12-13","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":136,"town":180,"sea":1,"strait":3,"gulf":8,"lake":12,"river":41,"island":34,"island-group":6,"range":21,"region":166,"site":421,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
 ["pl:q380096","Adwa","city",0,380096,0,[38.9,14.1667],0,1],
 ["pl:q324293","Anyang","city",0,324293,0,[114.3461,36.0956],0,1],
 ["pl:q2749","Augsburg","city",0,2749,0,[10.8978,48.3689],0,1,[-15,null]],
@@ -795,6 +795,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-13","generator":"folio at
 ["pl:q491993","Banbhore","site","site",491993,0,[67.522,24.7522],0,1],
 ["pl:q806929","Banpo","site","site",806929,0,[109.0475,34.2744],0,1,[-4800,null]],
 ["pl:q2355467","Battle of Buxar","site","battle",2355467,0,[83.9833,25.5667],0,1,[1764,1764]],
+["pl:q2038907","Battle of Wuhan","site","battle",2038907,0,[114.267,30.5667],0,1],
 ["pl:q1357977","Battle of the Caudine Forks","site","battle",1357977,0,[14.5333,41.15],
 ["Caudine Forks"],1,[-321,-321]],
 ["pl:q811456","Bauli","site","site",811456,0,[14.0833,40.8]],

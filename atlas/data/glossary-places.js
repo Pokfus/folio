@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"16d204beba69e27f","counts":{"terms":1811,"points":1575,"countries":236,"windows":2826,"faces":463,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"96e8178540d6ad0b","counts":{"terms":1811,"points":1575,"countries":236,"windows":2830,"faces":463,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2958,6 +2958,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"16d204beba69e27f","counts":
 "Kara_Sea":[77,77,"coord",0,0,0],
 "Karaca_Dağ":[39.829,37.711,"mountain",0,0,0],
 "Karachay-Cherkessia":[41.687,43.707,"admin1","adm1:rus:ru-kc",0,40,40.69,43.181,42.683,44.495],
+"Karafuto_Prefecture":[142.733,46.967,"coord",0,0,0],
 "Karakorum":[102.824,47.198,"site",0,0,0],
 "Kariya":[137.002,34.989,"coord",0,0,0],
 "Karnak":[32.61,25.721,"coord",0,0,0],
@@ -3483,6 +3484,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"16d204beba69e27f","counts":
 "Nanchan_Temple":[113.114,38.701,"site",0,0,0],
 "Nanchang":[115.878,28.682,"city",0,0,0],
 "Nanjing":[118.778,32.052,"city",0,0,0],
+"Nanking_Safety_Zone":[118.779,32.061,"coord",0,0,0],
 "Nanning":[108.318,22.822,"city",0,0,0],
 "Nanyang_Commandery":[112.528,33.002,"city",0,0,0],
 "Nanyue":[113.032,24.386,"polity","pol:nanyue",-170,4.84,104.44,16.936,119.896,30.179],
@@ -4108,6 +4110,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"16d204beba69e27f","counts":
 "South_Indian_megaliths":[76.65,15.96,"coord",0,0,0],
 "South_Island":[170.4,-43.6,"coord",0,0,0],
 "South_Korea":[128.13,36.38,"country","adm0:kor",0,12.64,124.61,33.2,130.9,38.62],
+"South_Seas_Mandate":[134.477,7.342,"coord",0,0,0],
 "South_Sudan":[30.39,7.23,"country","adm0:sds",0,5.86,24.12,3.49,35.92,12.22],
 "South_Tombs_Cemetery,_Amarna":[30.896,27.645,"coord",0,0,0],
 "Southeast_Asia":[105.1,12,"region",0,0,0],
@@ -4642,6 +4645,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"16d204beba69e27f","counts":
 "Łódź_Ghetto":[19.441,51.801,"town",0,0,0],
 "Ōgaki":[136.613,35.359,"coord",0,0,0],
 "Ōita_(city)":[131.598,33.243,"town",0,0,0],
+"Ōkunoshima":[132.993,34.309,"coord",0,0,0],
 "Ōtsu":[135.867,35.006,"town",0,0,0],
 "Ōyu_Stone_Circles":[140.804,40.272,"site",0,0,0],
 "ʻIolani_Palace":[-157.859,21.307,"site",0,0,0]

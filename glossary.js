@@ -23953,6 +23953,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
 window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
+"Hideki_Tojo": ["Tōjō Hideki","Tojo Hideki","Hideki Tōjō"],
 "Heinrich_Himmler": ["Himmler"],
 "Megara": ["Megarian","Megarians"],
 "Aristocracy": ["aristocratic"],
@@ -35087,6 +35088,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
 window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {}, {
+"Reverse_Course": true,
 "Mercury_(planet)": true,
 "Mercury_(mythology)": true,
 "Circus_Maximus": true,

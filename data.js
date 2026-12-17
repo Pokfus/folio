@@ -24762,7 +24762,15 @@ window.COLLECTION_TREE = {
               "id": "jp-memory",
               "title": "The war in Japanese memory",
               "total": 20,
-              "cardIds": []
+              "cardIds": [
+                "jp-730",
+                "jp-731",
+                "jp-732",
+                "jp-733",
+                "jp-734",
+                "jp-735",
+                "jp-736"
+              ]
             }
           ]
         },
@@ -24784,7 +24792,9 @@ window.COLLECTION_TREE = {
               "title": "Ryūkyū and Okinawa",
               "total": 30,
               "cardIds": [
-                "jp-440"
+                "jp-440",
+                "jp-762",
+                "jp-763"
               ]
             },
             {
