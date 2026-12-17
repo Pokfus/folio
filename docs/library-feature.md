@@ -1511,6 +1511,13 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   check the drawn boxes (Kyōsoku's did). Each picture narrower than the measure carries its own `pageWidth`, and the
   Volume I rows agree within 2 %. Left out: the plates of Izanami and Izanagi before the title page, and five cuts
   inside Aston's notes (a note is not a paragraph the table can follow), which the front matter names.
+  *The Book of Rites* (Legge, SBE vol. 27) has none to place, checked Dec 2026. Its figures are six small cuts, each a
+  Commons crop of the Index's scan (`Sacred Books of the East, vol. 27, pg. N, …`): the hsü and pien caps (Book II),
+  the signal box and hand-drum (III), the ground-plan of the Grand Fane and the stopper (IV). Every one stands inside
+  one of Legge's footnotes, both in the `Page:` wikitext and in this text's `notes`, and the table can only follow a
+  paragraph of the text. Two inline hexagram glyphs are a modern SVG, and the six mourning charts are tables on
+  unnumbered leaves the importer drops (`dropUnnumberedPages`), not pictures. No row, no `figures`. The notes that
+  introduce a figure ("the following rude ground-plan … is given") still say so with nothing after them.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
