@@ -44,7 +44,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       chip: !!sec.querySelector(".fx-card") || [...sec.querySelectorAll("button")].some((b) => /open card/i.test(b.textContent)),
       partial: !!sec.querySelector(".fx-partial"), srcs: sec.querySelectorAll(".fx-src li").length, famMarks: sec.querySelectorAll(":scope > .label sup.fn").length,
       /* each name's markers (2026-12-15): the number, and the card's Sources entry it points at */
-      nameMarks: [...sec.querySelectorAll(".fx-n .fx-nm")].map((e) => ({ n: nmOf(e), fns: [...e.querySelectorAll(":scope > sup.fn")].map((f) => { const n = +f.dataset.fn, li = document.querySelectorAll("#cpgBack .src-note .src-item")[n - 1]; return { n, shown: f.textContent === String(n), src: li ? li.textContent : null }; }) })), cardSrcs: document.querySelectorAll("#cpgBack .src-note .src-item").length, cardSrcText: [...document.querySelectorAll("#cpgBack .src-note .src-item")].map((li) => li.textContent).join(" | "),
+      nameMarks: [...sec.querySelectorAll(".fx-n .fx-nm")].map((e) => ({ n: nmOf(e), below: !e.querySelector("sup.fn"), fns: [...e.parentNode.querySelectorAll(":scope > .fx-fns > sup.fn")].map((f) => { const n = +f.dataset.fn, li = document.querySelectorAll("#cpgBack .src-note .src-item")[n - 1]; return { n, shown: f.textContent === String(n), src: li ? li.textContent : null }; }) })), cardSrcs: document.querySelectorAll("#cpgBack .src-note .src-item").length, cardSrcText: [...document.querySelectorAll("#cpgBack .src-note .src-item")].map((li) => li.textContent).join(" | "),
       sw: sec.scrollWidth, cw: sec.clientWidth };
   });
   // the button itself, not its centre: a name's source markers sit inside it and a click on one jumps to the Sources (2026-12-15)
@@ -64,6 +64,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   /* …and each source's marker stands behind the NAMES its passage gives, not on the Family label (2026-12-15, on request) */
   check("…the Family label carries no markers", r.famMarks === 0, r.famMarks + "");
   const marked = r.nameMarks.filter((m) => m.fns.length), allFns = [].concat(...r.nameMarks.map((m) => m.fns));
+  check("…the markers sit BELOW each name, never inside it (2026-12-17)", r.nameMarks.every((m) => m.below), JSON.stringify(r.nameMarks.filter((m) => !m.below).map((m) => m.n)));
   check("…the names carry them: Jupiter and most people on screen have at least one", marked.some((m) => m.n === "Jupiter") && marked.length >= r.nameMarks.length / 2, marked.length + " of " + r.nameMarks.length);
   check("…every name's marker is numbered and points at a family source in the card's Sources section", allFns.length > 0 && allFns.every((f) => f.shown && f.src && /Cicero|Hyginus|Ovid|Virgil/.test(f.src)), JSON.stringify(allFns.filter((f) => !(f.shown && f.src)).slice(0, 3)));
   const jm = await page.evaluate(() => { const f = document.querySelector(".card-family .fx-focus sup.fn"); if (!f) return null; const h = location.hash; f.click(); return { h, after: location.hash, focus: document.querySelector(".card-family .fx-focus .ttip, .card-family .fx-focus").textContent }; });
