@@ -116,6 +116,8 @@
         and Alexander Helios hand-linked; Alexandria with Pelusium, Tarsus, Actium and Rome; the 960px picture.
      gr-881 (Greek mythology): where the myths were told as a table, epic to mythography; Edmunds's review of Graf, uncited before, now cited;
         the Greeks open ancient Greece, never today's country; no map, an idea; the 960px picture.
+     gr-890 (Zeus): where he was worshipped as a table, Knossos to Mount Ithome; "Linear B tablets" as the label; Earth opens Gaia, never the
+        planet, and wheat, gold and ivory link nothing; Mount Olympus with Knossos, Chania, Pylos, Olympia, Dodona and Mount Ithome; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -697,6 +699,18 @@ const srv = http.createServer((rq, rs) => {
   check("gr-881's Greeks open ancient Greece, never today's country", myth.links.includes("Greeks=Ancient_Greece") && !myth.links.concat(myth.cellLinks).some((x) => /=Greece$/.test(x)), JSON.stringify(myth.links));
   check("gr-881 cites Edmunds's review of Graf", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .abstract sup.fn")].some((s) => s.dataset.fn === "4")));
   check("gr-881's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Achilles_Penthesileia/.test(myth.img), myth.img);
+  await open("gr-890");
+  const zeus = await facts();
+  check("gr-890 has where he was worshipped, Knossos to Mount Ithome", zeus.label === "Where he was worshipped" && zeus.rows.length === 6 && zeus.rows[0][0] === "Knossos, Crete" && zeus.rows[5][0] === "Mount Ithome, Messenia" && zeus.cellFn >= 6, JSON.stringify(zeus.rows.map((r) => r[0])));
+  check("…with olive oil for Diktaean Zeus", zeus.rows[0][1].startsWith("A tablet of the palace period") && zeus.rows[0][1].includes("Diktaean Zeus"), zeus.rows[0][1]);
+  check("…its cells link Knossos, Chania, the Palace of Nestor, Olympia, Dodona and Ithome", ["Knossos", "Chania", "Palace_of_Nestor", "Olympia", "Dodona", "Ithome"].every((k) => zeus.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(zeus.cellLinks));
+  check("gr-890's Earth opens Gaia; wheat, gold and ivory link nothing", zeus.links.includes("Earth=Gaia") && !zeus.links.some((x) => /=(Earth|Wheat|Gold|Ivory)$/.test(x)), JSON.stringify(zeus.links));
+  check("gr-890's number section labels the Linear B tablets", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Linear B tablets|Theogony"));
+  check("gr-890's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Bronze_Zeus_or_Poseidon/.test(zeus.img), zeus.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const zeusMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-890's map names Knossos, Chania, Pylos, Olympia, Dodona and Mount Ithome", ["Knossos", "Chania", "Pylos", "Olympia", "Dodona", "Mount Ithome"].every((x) => zeusMap.includes(x)), JSON.stringify(zeusMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
