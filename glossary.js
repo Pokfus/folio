@@ -15747,7 +15747,25 @@ window.GLOSSARY = {
 "Chikamatsu_Monzaemon": "",
 "The_Love_Suicides_at_Sonezaki": "",
 "Tsutaya_Jūzaburō": "",
-"Ihara_Saikaku": ""
+"Ihara_Saikaku": "",
+"Hypatia": "",
+"Delta_(Alexandria)": "",
+"Commentarii_de_Bello_Civili": "",
+"Brundisium": "",
+"Ptolemy_Philadelphus_(son_of_Cleopatra)": "",
+"King_of_Kings": "",
+"Antonius_Felix": "",
+"Venus_Genetrix": "",
+"Forum_of_Caesar": "",
+"Venus_Obsequens": "",
+"Venus_Erycina": "",
+"Venus_Verticordia": "",
+"Venus_Victrix": "",
+"Sulpicia_(wife_of_Fulvius_Flaccus)": "",
+"Porta_Collina": "",
+"Via_Sacra": "",
+"Apollodorus_of_Damascus": "",
+"Tertullian": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23151,7 +23169,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Chikamatsu_Monzaemon": "1653–1724",
 "The_Love_Suicides_at_Sonezaki": "1703",
 "Tsutaya_Jūzaburō": "1750–1797",
-"Ihara_Saikaku": "1642–1693"
+"Ihara_Saikaku": "1642–1693",
+"Hypatia": "c. 370 – 415 CE",
+"Commentarii_de_Bello_Civili": "1st century BCE",
+"Antonius_Felix": "1st century CE",
+"Apollodorus_of_Damascus": "2nd century CE",
+"Tertullian": "fl. c. 200 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -26478,7 +26501,6 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Jupiter_(god)": ["Jupiter Optimus Maximus","Jupiter Capitolinus","Jupiter Latiaris","Diespiter"],
 "Juno_(mythology)": ["Juno Regina","Queen Juno","Juno Lucina","Juno Moneta","Juno Sospita"],
 "Mars_(mythology)": ["Mars Ultor","Mars Gradivus","Father Mars"],
-"Venus_(mythology)": ["Venus Verticordia","Venus Erycina","Venus Genetrix","Venus Victrix","Venus Obsequens"],
 "Vesta_(mythology)": ["Vesta"],
 "Genius_(mythology)": ["Genius Augusti","his Genius","Genius of the Roman people"],
 "Lararium": ["lararia"],
@@ -33853,7 +33875,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Chikamatsu_Monzaemon": ["Chikamatsu"],
 "The_Love_Suicides_at_Sonezaki": ["Love Suicides at Sonezaki","Sonezaki shinjū","Sonezaki Shinju"],
 "Tsutaya_Jūzaburō": ["Tsutaya Juzaburo","Tsutajū","Tsutaju"],
-"Ihara_Saikaku": ["Saikaku"]
+"Ihara_Saikaku": ["Saikaku"],
+"Commentarii_de_Bello_Civili": ["Commentaries on the Civil War"],
+"Brundisium": ["Brentesium"],
+"King_of_Kings": ["Queen of Kings"],
+"Antonius_Felix": ["Antonius Felix"],
+"Forum_of_Caesar": ["Forum Iulium","Forum of Caesar"],
+"Venus_Erycina": ["Venus Erucina"],
+"Via_Sacra": ["Sacred Way","Sacra Via"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49948,7 +49977,25 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Chikamatsu_Monzaemon": ["person","literature","theatre","japan"],
 "The_Love_Suicides_at_Sonezaki": ["text","literature","theatre","japan"],
 "Tsutaya_Jūzaburō": ["person","literature","art","japan"],
-"Ihara_Saikaku": ["person","literature","poetry","japan"]
+"Ihara_Saikaku": ["person","literature","poetry","japan"],
+"Hypatia": ["person","philosophy","mathematics","egypt","late antiquity"],
+"Delta_(Alexandria)": ["place","city","judaism","egypt","roman empire"],
+"Commentarii_de_Bello_Civili": ["text","literature","history","rome","war"],
+"Brundisium": ["place","city","port","italy","rome"],
+"Ptolemy_Philadelphus_(son_of_Cleopatra)": ["person","royalty","egypt","hellenistic","rome"],
+"King_of_Kings": ["title","monarchy","persia","egypt","history"],
+"Antonius_Felix": ["person","governor","judaea","rome","politics"],
+"Venus_Genetrix": ["deity","religion","rome","temple","mythology"],
+"Forum_of_Caesar": ["place","architecture","rome","forum","building"],
+"Venus_Obsequens": ["deity","religion","rome","temple","mythology"],
+"Venus_Erycina": ["deity","religion","rome","sicily","temple"],
+"Venus_Verticordia": ["deity","religion","rome","temple","mythology"],
+"Venus_Victrix": ["deity","religion","rome","temple","mythology"],
+"Sulpicia_(wife_of_Fulvius_Flaccus)": ["person","religion","women","rome","republic"],
+"Porta_Collina": ["place","architecture","rome","walls","gate"],
+"Via_Sacra": ["place","street","rome","forum","religion"],
+"Apollodorus_of_Damascus": ["person","architecture","engineering","rome","empire"],
+"Tertullian": ["person","christianity","literature","africa","rome"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

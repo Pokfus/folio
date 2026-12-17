@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"34977a5edf88e3c0","counts":{"terms":1777,"points":1541,"countries":236,"windows":2695,"faces":457,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"bacdbbc8569722a3","counts":{"terms":1778,"points":1542,"countries":236,"windows":2696,"faces":457,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -230,6 +230,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"34977a5edf88e3c0","counts":
 "British_Virgin_Islands":"adm0:vgb",
 "Brittany":"reg:1159103347",
 "Brooks_Range":"reg:1159104193",
+"Brundisium":"pl:q103155084",
 "Brunei":"adm0:brn",
 "Bruniquel_Cave":"pl:q3117121",
 "Brussels":"city:1159151465",
@@ -2116,6 +2117,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"34977a5edf88e3c0","counts":
 "Brittany":[-2.014,48.006,"region",0,0,0],
 "Bronze_Horseman":[30.314,59.941,"coord",0,0,0],
 "Brooks_Range":[-155.824,68.874,"range",0,0,0],
+"Brundisium":[17.95,40.62,"site",0,0,0],
 "Brunei":[114.55,4.45,"country","adm0:brn",0,40,114,4.02,115.36,5.05],
 "Bruniquel_Cave":[1.676,44.062,"site",0,0,0],
 "Brussels":[4.331,50.835,"capital",0,0,0],
