@@ -979,14 +979,14 @@ that comes to hand.
     jp-529  Sonnō jōi
     jp-530  Yoshida Shōin
     jp-531  Sakuradamon incident
-    jp-532  The Chōshū and Satsuma domains
-    jp-533  The bombardments of Kagoshima and Shimonoseki
+    jp-532  Satsuma Domain
+    jp-533  Shimonoseki campaign
     jp-534  Satchō Alliance
     jp-535  Sakamoto Ryōma
-    jp-536  The economic disruption of the treaty ports
+    jp-536  Treaty ports
     jp-537  Ee ja nai ka
     jp-538  Tokugawa Yoshinobu
-    jp-539  The resignation of the shogun
+    jp-539  Taisei Hōkan
     jp-540  Boshin War
 
 ## Meiji Japan

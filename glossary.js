@@ -15916,7 +15916,14 @@ window.GLOSSARY = {
 "Ansei_Purge": "",
 "Ii_Naosuke": "",
 "Sonnō_jōi": "",
-"Yoshida_Shōin": ""
+"Yoshida_Shōin": "",
+"Sakuradamon_Incident_(1860)": "",
+"Shimonoseki_campaign": "",
+"Satchō_Alliance": "",
+"Sakamoto_Ryōma": "",
+"Ee_ja_nai_ka": "",
+"Taisei_Hōkan": "",
+"Boshin_War": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23419,7 +23426,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Treaty_of_Amity_and_Commerce_(United_States–Japan)": "1858",
 "Ansei_Purge": "1858–1859",
 "Ii_Naosuke": "1815–1860",
-"Yoshida_Shōin": "1830–1859"
+"Yoshida_Shōin": "1830–1859",
+"Sakuradamon_Incident_(1860)": "1860",
+"Shimonoseki_campaign": "1863 – 1864",
+"Satchō_Alliance": "1866",
+"Sakamoto_Ryōma": "1836 – 1867",
+"Ee_ja_nai_ka": "1867 – 1868",
+"Taisei_Hōkan": "1867",
+"Boshin_War": "1868 – 1869"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34262,7 +34276,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ansei_Purge": ["Ansei purge","Ansei no taigoku"],
 "Ii_Naosuke": ["Ii Naosuké"],
 "Sonnō_jōi": ["sonnō jōi","Sonno joi","sonno joi","Sonnō Jōi"],
-"Yoshida_Shōin": ["Yoshida Shoin"]
+"Yoshida_Shōin": ["Yoshida Shoin"],
+"Sakuradamon_Incident_(1860)": ["Sakuradamon incident","Sakuradamon Incident","Sakuradamon-gai no Hen","Sakuradamongai Incident"],
+"Shimonoseki_campaign": ["Shimonoseki Campaign","bombardment of Shimonoseki","Shimonoseki War","Shimonoseki Sensō","Shimonoseki Senso"],
+"Satchō_Alliance": ["Satcho Alliance","Satsuma–Chōshū Alliance","Satsuma-Choshu Alliance","Satchō Dōmei","Satcho Domei"],
+"Sakamoto_Ryōma": ["Sakamoto Ryoma","Ryōma","Sakamoto Ryōma"],
+"Ee_ja_nai_ka": ["Eejanaika","Ee ja nai ka","Ii ja nai ka","Ee Ja Nai Ka"],
+"Taisei_Hōkan": ["Taisei Hokan","Taisei hōkan","return of great governance","restoration of political rule to the emperor"],
+"Boshin_War": ["Boshin Sensō","Boshin Senso","Japanese Revolution of 1868"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50529,7 +50550,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ansei_Purge": ["event","history","japan","edo","politics"],
 "Ii_Naosuke": ["person","history","japan","edo","politics"],
 "Sonnō_jōi": ["concept","history","japan","edo","politics","ideology"],
-"Yoshida_Shōin": ["person","history","japan","edo","education"]
+"Yoshida_Shōin": ["person","history","japan","edo","education"],
+"Sakuradamon_Incident_(1860)": ["event","history","japan","edo","politics","samurai"],
+"Shimonoseki_campaign": ["war","history","japan","edo","warfare","diplomacy"],
+"Satchō_Alliance": ["event","history","japan","edo","politics","diplomacy"],
+"Sakamoto_Ryōma": ["person","history","japan","edo","politics","samurai"],
+"Ee_ja_nai_ka": ["event","history","japan","edo","religion","society"],
+"Taisei_Hōkan": ["event","history","japan","edo","politics"],
+"Boshin_War": ["war","history","japan","meiji","warfare","samurai"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

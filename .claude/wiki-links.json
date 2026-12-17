@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:08Z",
+ "generated": "2026-12-17T21:10Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9920,
+  "ok": 9929,
   "redirect-broader": 949,
   "redirect-variant": 542,
   "section-redirect": 205,
   "disambiguation": 160,
-  "none": 1107,
+  "none": 1108,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101646,6 +101646,83 @@
    "answer": "Yoshida Shōin",
    "title": "Yoshida Shōin",
    "url": "https://en.wikipedia.org/wiki/Yoshida_Sh%C5%8Din",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-531": {
+   "answer": "Sakuradamon incident",
+   "title": "Sakuradamon Incident (1860)",
+   "url": "https://en.wikipedia.org/wiki/Sakuradamon_Incident_(1860)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-532": {
+   "answer": "Satsuma Domain",
+   "title": "Satsuma Domain",
+   "url": "https://en.wikipedia.org/wiki/Satsuma_Domain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-533": {
+   "answer": "Shimonoseki campaign",
+   "title": "Shimonoseki campaign",
+   "url": "https://en.wikipedia.org/wiki/Shimonoseki_campaign",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-534": {
+   "answer": "Satchō Alliance",
+   "title": "Satchō Alliance",
+   "url": "https://en.wikipedia.org/wiki/Satch%C5%8D_Alliance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-535": {
+   "answer": "Sakamoto Ryōma",
+   "title": "Sakamoto Ryōma",
+   "url": "https://en.wikipedia.org/wiki/Sakamoto_Ry%C5%8Dma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-536": {
+   "answer": "treaty ports",
+   "title": "Treaty ports",
+   "url": "https://en.wikipedia.org/wiki/Treaty_ports",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-537": {
+   "answer": "Ee ja nai ka",
+   "title": "Ee ja nai ka",
+   "url": "https://en.wikipedia.org/wiki/Ee_ja_nai_ka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-538": {
+   "answer": "Tokugawa Yoshinobu",
+   "title": "Tokugawa Yoshinobu",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_Yoshinobu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-539": {
+   "answer": "Taisei Hōkan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of shoguns",
+    "Lèse-majesté in Japan",
+    "Meiji era",
+    "Ryōmaden",
+    "Tosa Domain"
+   ]
+  },
+  "jp-540": {
+   "answer": "Boshin War",
+   "title": "Boshin War",
+   "url": "https://en.wikipedia.org/wiki/Boshin_War",
    "via": "glossary",
    "status": "ok"
   }

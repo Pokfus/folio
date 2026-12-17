@@ -26,7 +26,7 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9920 | the title is the article |
+| `ok` | 9929 | the title is the article |
 | `redirect-variant` | 542 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
@@ -34,9 +34,9 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 205 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 160 | only a disambiguation page; no link could be chosen |
-| `none` | 1107 | nothing matched; no link |
+| `none` | 1108 | nothing matched; no link |
 
-**11547 of 13025 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11556 of 13035 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1518,7 +1518,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1107)
+## No article found (1108)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2191,6 +2191,7 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-469` **sekisho** — search suggests `Sekishō Line`, `Edo period`, `Kōsatsu`, `Rail transport in Japan`, `Yūbari, Hokkaido`
 - `jp-470` **okage mairi** — search suggests `Tourism in Japan`, `Japanese folklore`, `Ise Shrine`, `Kazunari Ninomiya`, `Ise, Mie`
 - `jp-484` **mokuhanga** — search suggests `Woodblock printing in Japan`, `List of traditional crafts of Japan`, `Yoshitomo Nara`, `Katie Baldwin`, `Baren (printing tool)`
+- `jp-539` **Taisei Hōkan** — search suggests `List of shoguns`, `Lèse-majesté in Japan`, `Meiji era`, `Ryōmaden`, `Tosa Domain`
 - `jp-543` **ōsei fukko** — search suggests `Meiji Restoration`, `Japanese nationalism`, `Tokugawa shogunate`, `Department of Divinities`, `Kyoto Imperial Palace`
 - `jp-583` **Gakkōrei** — search suggests `Ryūzaburō Ōtomo`
 - `jp-587` **Modern shrine ranking system** — search suggests `Modern system of ranked Shinto shrines`, `Twenty-Two Shrines`, `Beppyo shrine`, `Ichinomiya`, `History of Japan`
