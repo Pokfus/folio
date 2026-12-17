@@ -16269,7 +16269,8 @@ window.GLOSSARY = {
 "Fundamental_Law_of_Education": "",
 "Civil_Censorship_Detachment": "",
 "Red_Purge": "",
-"Reverse_Course": ""
+"Reverse_Course": "",
+"Kingdom_of_Israel_(Samaria)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23948,7 +23949,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Fundamental_Law_of_Education": "1947–2006",
 "Civil_Censorship_Detachment": "1945–1949",
 "Red_Purge": "1949–1951",
-"Reverse_Course": "1947–1952"
+"Reverse_Course": "1947–1952",
+"Kingdom_of_Israel_(Samaria)": "c. 1030 – 720 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -28463,7 +28465,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Feng_shui": ["geomancy","geomantic","geomancer","geomancers"],
 "Gyeongbokgung": ["Gyeongbok Palace"],
 "Ise_Grand_Shrine": ["Ise"],
-"Macedonia_(ancient_kingdom)": ["Macedon","ancient Macedonia"],
+"Macedonia_(ancient_kingdom)": ["Macedon","ancient Macedonia","Macedonian Empire"],
 "Indus_River": ["Indus"],
 "Diodorus_Siculus": ["Diodorus"],
 "West_Nile_fever": ["West Nile encephalitis","West Nile virus"],
@@ -35083,7 +35085,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Japanese_land_reform": ["land reform in Japan","Land reform in Japan"],
 "Holding_Company_Liquidation_Commission": ["HCLC"],
 "Trade_Union_Law_(Japan)": ["Trade Union Law","Labor Union Law","Labour Union Law"],
-"Women's_suffrage_in_Japan": ["Women’s suffrage in Japan","women's suffrage in Japan"]
+"Women's_suffrage_in_Japan": ["Women’s suffrage in Japan","women's suffrage in Japan"],
+"Kingdom_of_Israel_(Samaria)": ["Kingdom of Israel","Northern Kingdom"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51711,7 +51714,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Fundamental_Law_of_Education": ["text","history","japan","occupation","education"],
 "Civil_Censorship_Detachment": ["institution","history","japan","occupation","censorship"],
 "Red_Purge": ["event","history","japan","occupation","cold war"],
-"Reverse_Course": ["event","history","japan","occupation","cold war"]
+"Reverse_Course": ["event","history","japan","occupation","cold war"],
+"Kingdom_of_Israel_(Samaria)": ["state","history","iron age","religion","israel"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

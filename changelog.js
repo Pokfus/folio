@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1830", released: "2026-12-17T22:57Z" };
+window.FOLIO_VERSION = { v: "1.1832", released: "2026-12-17T23:56Z" };
 
 window.CHANGELOG = [
   {
@@ -46,8 +46,8 @@ window.CHANGELOG = [
       "In a card's <b>family tree</b>, each person's source numbers now sit on their own line below the name instead of right behind it.",
       "7 Ancient Rome cards and 1 World History card have clearer backgrounds, number sections, tables, maps and glossary links.",
       "16 Ancient Greece cards have reworked content, tables, maps with their neighbouring places and better glossary links.",
-      "566 new glossary terms.",
-      "<b>626 new cards</b>: 200 Korea cards on Goryeo and early Joseon, 300 Japan cards from Tokugawa Japan to the turn to militarism, the last 26 Japan capitals and 100 more Japanese cities.",
+      "619 new glossary terms.",
+      "<b>742 new cards</b>: 200 Korea cards on Goryeo and early Joseon, 400 Japan cards to the end of the Occupation, 126 Japanese capitals and cities, and 16 Historical States.",
       "A map key can now explain ground the Atlas stripes because two states claimed it.",
       "Corrections made in the <b>card editor</b> are now saved into the cards themselves, so they load with the site instead of after it.",
       "<b>Candide</b> and the <b>Nihongi</b> in the Library now show the pictures printed in their editions, beside the text.",

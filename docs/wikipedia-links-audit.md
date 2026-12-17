@@ -32,7 +32,7 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 979 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 208 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 209 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 162 | only a disambiguation page; no link could be chosen |
 | `none` | 1189 | nothing matched; no link |
 
@@ -1340,7 +1340,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (208)
+## Section redirects — no dedicated page (209)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1418,6 +1418,7 @@ Wikipedia treats these as part of another article. No link.
 - `gr-864` **sack of Corinth** — `Sack of Corinth` only redirects into `Achaean War#Sack of Corinth`
 - `gr-913` **Gigantomachy** — `Gigantomachy` only redirects into `Giants (Greek mythology)#The Gigantomachy`
 - `gru-934` **Mashuk** — `Mashuk` only redirects into `Pyatigorsk#Geography`
+- `hs-103` **Macedonian Empire** — `Macedonian Empire` only redirects into `Macedonia (ancient kingdom)#Alexander's empire`
 - `in-018` **Indus seals** — `Indus seal` only redirects into `Indus Valley Civilisation#Seals`
 - `in-031` **Late Harappan** — `Late Harappan` only redirects into `Indus Valley Civilisation#Collapse and Late Harappan`
 - `in-082` **second urbanisation** — `Second urbanisation` only redirects into `History of India#Second urbanisation (c. 600 – 200 BCE)`
