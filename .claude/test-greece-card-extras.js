@@ -101,6 +101,8 @@
      gr-819 (Archimedes): his surviving works as a table, The Method last; Conon of Samos a new term, and the astronomer Pheidias,
         Conon and Gelon never the sculptor, the admiral or the tyrant; Syracuse in gold with Alexandria, Samos, Cyrene and Rome, no close-up;
         the 960px picture.
+     gr-838 (Stoicism): its teachers from Zeno to Marcus Aurelius as a table; Cleanthes a new term, Seneca and Athens hand-linked;
+        Athens in gold with Citium, Assos, Soli, Tarsus, Rhodes, Nicopolis and Rome, no close-up; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -617,6 +619,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const arcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-819's map names Syracuse, Alexandria, Samos, Cyrene and Rome", ["Syracuse", "Alexandria", "Samos", "Cyrene", "Rome"].every((x) => arcMap.includes(x)), JSON.stringify(arcMap));
+  await open("gr-838");
+  const sto = await facts();
+  check("gr-838 has its teachers, Zeno of Citium to Marcus Aurelius", sto.label === "Its teachers, from Zeno to Marcus" && sto.rows.length === 9 && sto.rows[0][0] === "Zeno of Citium" && sto.rows[8][0] === "Marcus Aurelius" && sto.cellFn >= 16, JSON.stringify(sto.rows.map((r) => r[0])));
+  check("…with Chrysippus head from around 230 to 206 BCE", sto.rows[2][1].startsWith("Head from around 230 to 206 BCE"), sto.rows[2][1]);
+  check("…its cells link Cleanthes, Cicero, Nero, Domitian and Arrian", ["Cleanthes", "Cicero", "Nero", "Domitian", "Arrian"].every((k) => sto.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sto.cellLinks));
+  check("gr-838's background links Athens, Cleanthes and Seneca", ["Athens=Athens", "Cleanthes=Cleanthes", "Seneca=Seneca_the_Younger"].every((k) => sto.links.includes(k)), JSON.stringify(sto.links));
+  check("gr-838's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Athens_Agora_Stoa_Poikile/.test(sto.img), sto.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const stoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-838's map names Citium, Assos, Soli, Tarsus, Rhodes, Nicopolis and Rome", ["Citium", "Assos", "Soli", "Tarsus", "Rhodes", "Nicopolis", "Rome"].every((x) => stoMap.includes(x)), JSON.stringify(stoMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
