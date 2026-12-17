@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9911 | the title is the article |
+| `ok` | 9920 | the title is the article |
 | `redirect-variant` | 542 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 948 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 949 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 205 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 160 | only a disambiguation page; no link could be chosen |
 | `none` | 1107 | nothing matched; no link |
 
-**11537 of 13015 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11547 of 13025 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (948)
+## Redirected to a differently named article — check each (949)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -489,6 +489,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-488` **Tōshūsai Sharaku** → [Sharaku](https://en.wikipedia.org/wiki/Sharaku) (from `Tōshūsai Sharaku`)
 - `jp-489` **Katsushika Hokusai** → [Hokusai](https://en.wikipedia.org/wiki/Hokusai) (from `Katsushika Hokusai`)
 - `jp-491` **Utagawa Hiroshige** → [Hiroshige](https://en.wikipedia.org/wiki/Hiroshige) (from `Utagawa Hiroshige`)
+- `jp-525` **Harris Treaty** → [Treaty of Amity and Commerce (United States–Japan)](https://en.wikipedia.org/wiki/Treaty_of_Amity_and_Commerce_(United_States%E2%80%93Japan)) (from `Harris Treaty`)
 - `jp-588` **Kigensetsu** → [National Foundation Day (Japan)](https://en.wikipedia.org/wiki/National_Foundation_Day_(Japan)) (from `Kigensetsu`)
 - `ko-002` **Korean Peninsula** → [Korea](https://en.wikipedia.org/wiki/Korea) (from `Korean Peninsula`)
 - `ko-005` **Changma** → [East Asian rainy season](https://en.wikipedia.org/wiki/East_Asian_rainy_season) (from `Changma`)

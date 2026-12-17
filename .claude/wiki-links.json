@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-17T21:06Z",
+ "generated": "2026-12-17T21:08Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9911,
-  "redirect-broader": 948,
+  "ok": 9920,
+  "redirect-broader": 949,
   "redirect-variant": 542,
   "section-redirect": 205,
   "disambiguation": 160,
@@ -101575,6 +101575,77 @@
    "answer": "Imperial Japanese Army",
    "title": "Imperial Japanese Army",
    "url": "https://en.wikipedia.org/wiki/Imperial_Japanese_Army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-521": {
+   "answer": "Morrison incident",
+   "title": "Morrison incident",
+   "url": "https://en.wikipedia.org/wiki/Morrison_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-522": {
+   "answer": "First Opium War",
+   "title": "First Opium War",
+   "url": "https://en.wikipedia.org/wiki/First_Opium_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-523": {
+   "answer": "Perry Expedition",
+   "title": "Perry Expedition",
+   "url": "https://en.wikipedia.org/wiki/Perry_Expedition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-524": {
+   "answer": "Convention of Kanagawa",
+   "title": "Convention of Kanagawa",
+   "url": "https://en.wikipedia.org/wiki/Convention_of_Kanagawa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-525": {
+   "answer": "Harris Treaty",
+   "title": "Treaty of Amity and Commerce (United States–Japan)",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Amity_and_Commerce_(United_States%E2%80%93Japan)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Harris Treaty"
+  },
+  "jp-526": {
+   "answer": "unequal treaties",
+   "title": "Unequal treaties",
+   "url": "https://en.wikipedia.org/wiki/Unequal_treaties",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-527": {
+   "answer": "Ansei Purge",
+   "title": "Ansei Purge",
+   "url": "https://en.wikipedia.org/wiki/Ansei_Purge",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-528": {
+   "answer": "Ii Naosuke",
+   "title": "Ii Naosuke",
+   "url": "https://en.wikipedia.org/wiki/Ii_Naosuke",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-529": {
+   "answer": "sonnō jōi",
+   "title": "Sonnō jōi",
+   "url": "https://en.wikipedia.org/wiki/Sonn%C5%8D_j%C5%8Di",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-530": {
+   "answer": "Yoshida Shōin",
+   "title": "Yoshida Shōin",
+   "url": "https://en.wikipedia.org/wiki/Yoshida_Sh%C5%8Din",
    "via": "glossary",
    "status": "ok"
   }

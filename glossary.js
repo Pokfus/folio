@@ -15909,7 +15909,14 @@ window.GLOSSARY = {
 "Shinbutsu_bunri": "",
 "Haibutsu_kishaku": "",
 "Modern_system_of_ranked_Shinto_shrines": "",
-"National_Foundation_Day": ""
+"National_Foundation_Day": "",
+"Morrison_incident": "",
+"Convention_of_Kanagawa": "",
+"Treaty_of_Amity_and_Commerce_(United_States–Japan)": "",
+"Ansei_Purge": "",
+"Ii_Naosuke": "",
+"Sonnō_jōi": "",
+"Yoshida_Shōin": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23406,7 +23413,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Shinbutsu_bunri": "1868",
 "Haibutsu_kishaku": "1868 to 1871",
 "Modern_system_of_ranked_Shinto_shrines": "1871 to 1945",
-"National_Foundation_Day": "1873"
+"National_Foundation_Day": "1873",
+"Morrison_incident": "1837",
+"Convention_of_Kanagawa": "1854",
+"Treaty_of_Amity_and_Commerce_(United_States–Japan)": "1858",
+"Ansei_Purge": "1858–1859",
+"Ii_Naosuke": "1815–1860",
+"Yoshida_Shōin": "1830–1859"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34242,7 +34255,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Shinbutsu_bunri": ["Shinbutsu Bunri","shinbutsu bunri","separation of kami and buddhas","separation of Shinto and Buddhism"],
 "Haibutsu_kishaku": ["Haibutsukishaku","haibutsu kishaku","haibutsu-kishaku"],
 "Modern_system_of_ranked_Shinto_shrines": ["modern shrine ranking system","Modern shrine ranking system","shakaku seido","kindai shakaku seido"],
-"National_Foundation_Day": ["Kigensetsu","Kigen-setsu","Kenkoku Kinen no Hi"]
+"National_Foundation_Day": ["Kigensetsu","Kigen-setsu","Kenkoku Kinen no Hi"],
+"Morrison_incident": ["Morrison Incident"],
+"Convention_of_Kanagawa": ["Treaty of Kanagawa"],
+"Treaty_of_Amity_and_Commerce_(United_States–Japan)": ["Harris Treaty"],
+"Ansei_Purge": ["Ansei purge","Ansei no taigoku"],
+"Ii_Naosuke": ["Ii Naosuké"],
+"Sonnō_jōi": ["sonnō jōi","Sonno joi","sonno joi","Sonnō Jōi"],
+"Yoshida_Shōin": ["Yoshida Shoin"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50502,7 +50522,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Shinbutsu_bunri": ["policy","religion","shinto","buddhism","japan"],
 "Haibutsu_kishaku": ["movement","religion","buddhism","history","japan"],
 "Modern_system_of_ranked_Shinto_shrines": ["institution","religion","shinto","history","japan"],
-"National_Foundation_Day": ["holiday","history","shinto","japan","meiji"]
+"National_Foundation_Day": ["holiday","history","shinto","japan","meiji"],
+"Morrison_incident": ["event","history","japan","edo","diplomacy"],
+"Convention_of_Kanagawa": ["treaty","history","japan","edo","diplomacy","united states"],
+"Treaty_of_Amity_and_Commerce_(United_States–Japan)": ["treaty","history","japan","edo","diplomacy","united states"],
+"Ansei_Purge": ["event","history","japan","edo","politics"],
+"Ii_Naosuke": ["person","history","japan","edo","politics"],
+"Sonnō_jōi": ["concept","history","japan","edo","politics","ideology"],
+"Yoshida_Shōin": ["person","history","japan","edo","education"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

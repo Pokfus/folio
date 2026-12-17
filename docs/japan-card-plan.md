@@ -968,12 +968,12 @@ that comes to hand.
     jp-518  Tenpō Reforms
     jp-519  Mizuno Tadakuni
     jp-520  Foreign ships in Japanese waters
-    jp-521  The Morrison incident and the expulsion edicts
-    jp-522  The Opium War and its effect on Japan
+    jp-521  Morrison incident
+    jp-522  First Opium War
     jp-523  Perry Expedition
     jp-524  Convention of Kanagawa
-    jp-525  Townsend Harris and the commercial treaty
-    jp-526  Unequal treaty
+    jp-525  Harris Treaty
+    jp-526  Unequal treaties
     jp-527  Ansei Purge
     jp-528  Ii Naosuke
     jp-529  Sonnō jōi
