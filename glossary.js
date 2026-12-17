@@ -15661,7 +15661,17 @@ window.GLOSSARY = {
 "Manbu_Bridge_incident": "",
 "Goryeo–Khitan_War": "",
 "Seo_Hui": "",
-"Battle_of_Gwiju": ""
+"Battle_of_Gwiju": "",
+"Mangi–Mangsoi_rebellion": "",
+"Manjeok": "",
+"Mongol_invasions_of_Korea": "",
+"Siege_of_Kuju": "",
+"Gangdo": "",
+"Battle_of_Cheoin": "",
+"Jalairtai": "",
+"Sambyeolcho": "",
+"Wonjong_of_Goryeo": "",
+"Jeongdong_Haengseong": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23022,7 +23032,16 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Manbu_Bridge_incident": "942",
 "Goryeo–Khitan_War": "993–1019",
 "Seo_Hui": "942–998",
-"Battle_of_Gwiju": "1019"
+"Battle_of_Gwiju": "1019",
+"Mangi–Mangsoi_rebellion": "1176–1177",
+"Manjeok": "d. 1198",
+"Mongol_invasions_of_Korea": "1231–1259",
+"Siege_of_Kuju": "1231–1232",
+"Gangdo": "1232–1270",
+"Battle_of_Cheoin": "1232",
+"Jalairtai": "d. 1259",
+"Wonjong_of_Goryeo": "1219–1274",
+"Jeongdong_Haengseong": "1280"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33638,7 +33657,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Manbu_Bridge_incident": ["Manbu Bridge","camel incident"],
 "Goryeo–Khitan_War": ["Khitan invasions of Korea","Goryeo–Liao War"],
 "Seo_Hui": ["Sŏ Hŭi"],
-"Battle_of_Gwiju": ["Gwiju","Kwiju"]
+"Battle_of_Gwiju": ["Gwiju","Kwiju"],
+"Mangi–Mangsoi_rebellion": ["Mangi and Mangsoi","Mangi–Mangsoi rebellion","Myeonghak-so rebellion"],
+"Manjeok": ["Manjeok's rebellion","Manjeok rebellion","Manjeok's slave rebellion"],
+"Mongol_invasions_of_Korea": ["Mongol invasions of Goryeo","Mongol invasion of Korea"],
+"Siege_of_Kuju": ["Siege of Guju"],
+"Gangdo": ["Ganghwa capital","Kangdo","Ganghwa Dosŏng"],
+"Battle_of_Cheoin": ["Battle of Cheoinseong"],
+"Jalairtai": ["Charadae","Jalairtai-qorchi","Cha Ra-dă"],
+"Sambyeolcho": ["Three Elite Patrols","Three Patrols","Sambyeolcho rebellion"],
+"Wonjong_of_Goryeo": ["Wonjong","King Wonjong","Wang Sik","Wang Jeon"],
+"Jeongdong_Haengseong": ["Branch Secretariat for the Eastern Campaign","Jeongdong-haengseong","Chŏngdong haengsŏng"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49647,7 +49676,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Manbu_Bridge_incident": ["event","politics","diplomacy","korea","goryeo","khitan"],
 "Goryeo–Khitan_War": ["war","warfare","korea","goryeo","khitan","liao"],
 "Seo_Hui": ["person","politics","diplomacy","korea","goryeo"],
-"Battle_of_Gwiju": ["battle","warfare","korea","goryeo","khitan","liao"]
+"Battle_of_Gwiju": ["battle","warfare","korea","goryeo","khitan","liao"],
+"Mangi–Mangsoi_rebellion": ["event","history","korea","goryeo","rebellion"],
+"Manjeok": ["person","history","korea","goryeo","rebellion"],
+"Mongol_invasions_of_Korea": ["war","history","korea","goryeo","mongols"],
+"Siege_of_Kuju": ["battle","history","korea","goryeo","mongols"],
+"Gangdo": ["place","history","korea","goryeo","mongols"],
+"Battle_of_Cheoin": ["battle","history","korea","goryeo","mongols"],
+"Jalairtai": ["person","history","korea","goryeo","mongols"],
+"Sambyeolcho": ["institution","history","korea","goryeo","mongols"],
+"Wonjong_of_Goryeo": ["person","ruler","history","korea","goryeo"],
+"Jeongdong_Haengseong": ["institution","history","korea","goryeo","mongols"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -26,17 +26,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9767 | the title is the article |
-| `redirect-variant` | 532 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9771 | the title is the article |
+| `redirect-variant` | 533 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 10 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 927 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
-| `none` | 1040 | nothing matched; no link |
+| `none` | 1045 | nothing matched; no link |
 
-**11361 of 12769 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11366 of 12779 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1492,7 +1492,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1040)
+## No article found (1045)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2207,6 +2207,11 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-303` **Simu 28-jo** — search suggests `Cabbage Your Life`, `List of American films of 2026`, `Characters of the Marvel Cinematic Universe: A–L`, `Whaling`, `List of American films of 2025`
 - `ko-304` **Twelve Mok** — search suggests `Provinces of Korea`, `Blue Deer school`, `Twelve (TV series)`, `List of leaders of South Korea`, `Joseon`
 - `ko-307` **Manbu Bridge incident** — search suggests `Goryeo`, `History of Sino-Korean relations`, `Parhae`, `Military of Goryeo`
+- `ko-371` **Mangi–Mangsoi rebellion** — search suggests `Military history of Korea`
+- `ko-374` **Siege of Guju** — search suggests `Siege of Kuju`, `List of battles involving Korea`, `Battle of Kuju`
+- `ko-375` **Gangdo** — search suggests `Gando National People's Association`, `Goryeo`, `Queen Wondeok`, `Goryeo military regime`, `Ch'oe Ŭi`
+- `ko-377` **Jalairtai** — search suggests `Mongol invasions of Korea`, `Goryeo`, `Goryeo under Mongol rule`, `Möngke Khan`, `Military of Goryeo`
+- `ko-380` **Jeongdong Haengseong**
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`

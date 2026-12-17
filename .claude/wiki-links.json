@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T04:23Z",
+ "generated": "2026-12-17T04:28Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9767,
+  "ok": 9771,
   "redirect-broader": 927,
-  "redirect-variant": 532,
+  "redirect-variant": 533,
   "section-redirect": 203,
   "disambiguation": 159,
-  "none": 1040,
+  "none": 1045,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 10,
@@ -99496,6 +99496,100 @@
    "via": "glossary",
    "status": "redirect-broader",
    "from": "Battle of Gwiju"
+  },
+  "ko-371": {
+   "answer": "Mangi–Mangsoi rebellion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Military history of Korea"
+   ]
+  },
+  "ko-372": {
+   "answer": "Manjeok",
+   "title": "Manjeok",
+   "url": "https://en.wikipedia.org/wiki/Manjeok",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-373": {
+   "answer": "Mongol invasions of Korea",
+   "title": "Mongol invasions of Korea",
+   "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-374": {
+   "answer": "Siege of Guju",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Siege of Kuju",
+    "List of battles involving Korea",
+    "Battle of Kuju"
+   ]
+  },
+  "ko-375": {
+   "answer": "Gangdo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gando National People's Association",
+    "Goryeo",
+    "Queen Wondeok",
+    "Goryeo military regime",
+    "Ch'oe Ŭi"
+   ]
+  },
+  "ko-376": {
+   "answer": "Battle of Cheoin",
+   "title": "Battle of Cheoin",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cheoin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-377": {
+   "answer": "Jalairtai",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mongol invasions of Korea",
+    "Goryeo",
+    "Goryeo under Mongol rule",
+    "Möngke Khan",
+    "Military of Goryeo"
+   ]
+  },
+  "ko-378": {
+   "answer": "Sambyeolcho",
+   "title": "Sambyeolcho",
+   "url": "https://en.wikipedia.org/wiki/Sambyeolcho",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-379": {
+   "answer": "Wonjong",
+   "title": "Wonjong of Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Wonjong_of_Goryeo",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Wonjong"
+  },
+  "ko-380": {
+   "answer": "Jeongdong Haengseong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
   }
  }
 }
