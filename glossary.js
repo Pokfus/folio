@@ -15950,7 +15950,17 @@ window.GLOSSARY = {
 "Buncheong": "",
 "Bunwon": "",
 "Battle_of_Chungju": "",
-"Seonjo_of_Joseon": ""
+"Seonjo_of_Joseon": "",
+"State_Council_of_Joseon": "",
+"Sahŏnbu": "",
+"Gyeongyeon": "",
+"Veritable_Records_of_the_Joseon_Dynasty": "",
+"Sagwan_(Joseon)": "",
+"Gwansanggam": "",
+"Heumgyeonggak": "",
+"Cheonsang_Yeolcha_Bunyajido": "",
+"Dongguk_jido": "",
+"Gangnido": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23467,7 +23477,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Buncheong": "15th–16th centuries",
 "Bunwon": "c. 1467–1883",
 "Battle_of_Chungju": "1592",
-"Seonjo_of_Joseon": "reigned 1567–1608"
+"Seonjo_of_Joseon": "reigned 1567–1608",
+"State_Council_of_Joseon": "1400–1907",
+"Sahŏnbu": "1392–1894",
+"Veritable_Records_of_the_Joseon_Dynasty": "1392–1863",
+"Gwansanggam": "1466–1894",
+"Heumgyeonggak": "1438",
+"Cheonsang_Yeolcha_Bunyajido": "1395",
+"Dongguk_jido": "1463",
+"Gangnido": "1402"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34344,7 +34362,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Buncheong": ["buncheong","Buncheong ware","buncheong sagi","Punch'ong","Mishima ware"],
 "Bunwon": ["Bunwon","Saongwon Bunwon","Punwon","Joseon official kilns"],
 "Battle_of_Chungju": ["Battle of Tangeumdae","Tangeumdae","Battle of Chungju (1592)"],
-"Seonjo_of_Joseon": ["Seonjo","King Seonjo","Sonjo","Sŏnjo"]
+"Seonjo_of_Joseon": ["Seonjo","King Seonjo","Sonjo","Sŏnjo"],
+"State_Council_of_Joseon": ["Uijeongbu","State Council"],
+"Sahŏnbu": ["Saheonbu","Office of the Inspector-General"],
+"Gyeongyeon": ["royal lecture","royal lectures"],
+"Veritable_Records_of_the_Joseon_Dynasty": ["Annals of the Joseon Dynasty","Joseon wangjo sillok","Sillok"],
+"Sagwan_(Joseon)": ["sagwan","Sagwan"],
+"Gwansanggam": ["Bureau of Astronomy"],
+"Heumgyeonggak": ["Heumgyeonggak Pavilion"],
+"Cheonsang_Yeolcha_Bunyajido": ["Cheonsang yeolcha bunyajido","Cheonsang Yeolcha Bunyajido star map"],
+"Dongguk_jido": ["Dongguk jido","Tongguk chido"],
+"Gangnido": ["Kangnido","Honil gangni yeokdae gukdo jido"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50644,7 +50672,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Buncheong": ["object","art","ceramics","korea","joseon"],
 "Bunwon": ["institution","art","ceramics","korea","joseon"],
 "Battle_of_Chungju": ["battle","war","japan","korea","joseon"],
-"Seonjo_of_Joseon": ["ruler","king","korea","joseon"]
+"Seonjo_of_Joseon": ["ruler","king","korea","joseon"],
+"State_Council_of_Joseon": ["institution","politics","government","korea","joseon"],
+"Sahŏnbu": ["institution","politics","law","korea","joseon"],
+"Gyeongyeon": ["institution","politics","confucianism","korea","joseon"],
+"Veritable_Records_of_the_Joseon_Dynasty": ["text","history","historiography","korea","joseon"],
+"Sagwan_(Joseon)": ["title","history","historiography","korea","joseon"],
+"Gwansanggam": ["institution","science","astronomy","korea","joseon"],
+"Heumgyeonggak": ["building","science","astronomy","korea","joseon"],
+"Cheonsang_Yeolcha_Bunyajido": ["object","science","astronomy","korea","joseon"],
+"Dongguk_jido": ["object","geography","cartography","korea","joseon"],
+"Gangnido": ["object","geography","cartography","korea","joseon"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

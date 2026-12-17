@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:27Z",
+ "generated": "2026-12-17T21:30Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9913,
-  "redirect-broader": 964,
-  "redirect-variant": 550,
-  "section-redirect": 206,
+  "ok": 9916,
+  "redirect-broader": 966,
+  "redirect-variant": 551,
+  "section-redirect": 207,
   "disambiguation": 161,
-  "none": 1129,
+  "none": 1132,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -102062,6 +102062,99 @@
    "via": "answer",
    "status": "redirect-variant",
    "from": "Seonjo"
+  },
+  "ko-471": {
+   "answer": "Uijeongbu",
+   "title": "Uijeongbu",
+   "url": "https://en.wikipedia.org/wiki/Uijeongbu",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-472": {
+   "answer": "Saheonbu",
+   "title": "Sahŏnbu",
+   "url": "https://en.wikipedia.org/wiki/Sah%C5%8Fnbu",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Saheonbu"
+  },
+  "ko-473": {
+   "answer": "Gyeongyeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "Yi I",
+    "Three offices of Joseon",
+    "Hongmun'gwan"
+   ]
+  },
+  "ko-474": {
+   "answer": "Annals of the Joseon Dynasty",
+   "title": "Veritable Records of the Joseon Dynasty",
+   "url": "https://en.wikipedia.org/wiki/Veritable_Records_of_the_Joseon_Dynasty",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Annals of the Joseon Dynasty"
+  },
+  "ko-475": {
+   "answer": "sagwan",
+   "title": "Teak",
+   "url": "https://en.wikipedia.org/wiki/Teak",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sagwan"
+  },
+  "ko-476": {
+   "answer": "Gwansanggam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ch'ŭgugi",
+    "Nam Sago",
+    "Kim Dae-jung",
+    "Gyeogam Yurok",
+    "List of Treasures of South Korea (1985–1989)"
+   ]
+  },
+  "ko-477": {
+   "answer": "Heumgyeonggak",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Heumgyeonggak",
+   "target": "List of landmarks in Gyeongbokgung#Ch'imjŏn"
+  },
+  "ko-478": {
+   "answer": "Cheonsang Yeolcha Bunyajido",
+   "title": "Cheonsang Yeolcha Bunyajido",
+   "url": "https://en.wikipedia.org/wiki/Cheonsang_Yeolcha_Bunyajido",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-479": {
+   "answer": "Dongguk jido",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "National Treasure (South Korea)",
+    "Yun Tusŏ",
+    "List of Treasures of South Korea (2005–2009)"
+   ]
+  },
+  "ko-480": {
+   "answer": "Gangnido",
+   "title": "Gangnido",
+   "url": "https://en.wikipedia.org/wiki/Gangnido",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

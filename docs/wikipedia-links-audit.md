@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9913 | the title is the article |
-| `redirect-variant` | 550 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9916 | the title is the article |
+| `redirect-variant` | 551 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 964 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 966 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 206 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 161 | only a disambiguation page; no link could be chosen |
-| `none` | 1129 | nothing matched; no link |
+| `none` | 1132 | nothing matched; no link |
 
-**11563 of 13065 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11569 of 13075 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (964)
+## Redirected to a differently named article — check each (966)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -565,6 +565,8 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-456` **jungin** → [Chungin](https://en.wikipedia.org/wiki/Chungin) (from `Jungin`)
 - `ko-461` **Sungkyunkwan** → [Sŏnggyun'gwan](https://en.wikipedia.org/wiki/S%C5%8Fnggyun'gwan) (from `Sungkyunkwan`)
 - `ko-469` **hojeok** → [Hoju](https://en.wikipedia.org/wiki/Hoju) (from `Hojeok`)
+- `ko-474` **Annals of the Joseon Dynasty** → [Veritable Records of the Joseon Dynasty](https://en.wikipedia.org/wiki/Veritable_Records_of_the_Joseon_Dynasty) (from `Annals of the Joseon Dynasty`)
+- `ko-475` **sagwan** → [Teak](https://en.wikipedia.org/wiki/Teak) (from `Sagwan`)
 - `ko-491` **Akhak gwebeom** → [Akhak kwebŏm](https://en.wikipedia.org/wiki/Akhak_kweb%C5%8Fm) (from `Akhak gwebeom`)
 - `ko-492` **Dohwaseo** → [Tohwasŏ](https://en.wikipedia.org/wiki/Tohwas%C5%8F) (from `Dohwaseo`)
 - `ko-493` **An Gyeon** → [An Kyŏn](https://en.wikipedia.org/wiki/An_Ky%C5%8Fn) (from `An Gyeon`)
@@ -1324,7 +1326,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (206)
+## Section redirects — no dedicated page (207)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1427,6 +1429,7 @@ Wikipedia treats these as part of another article. No link.
 - `ko-256` **Hwaeom** — `Hwaeom` only redirects into `Huayan#Korean Hwaŏm`
 - `ko-460` **Four Books** — `Four Books` only redirects into `Four Books and Five Classics#Four Books`
 - `ko-468` **jokbo** — `Jokbo` only redirects into `Genealogy book#Korea`
+- `ko-477` **Heumgyeonggak** — `Heumgyeonggak` only redirects into `List of landmarks in Gyeongbokgung#Ch'imjŏn`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
@@ -1535,7 +1538,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1129)
+## No article found (1132)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2338,6 +2341,9 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-459` **mungwa** — search suggests `Education in Joseon`, `Joo Ho-jin`, `Hwang Sin`, `Pak Yŏn`, `Chingbirok`
 - `ko-465` **Family Rituals** — search suggests `Korean shamanism`, `Korean folklore`, `Jesa`, `List of Korean traditional festivals`, `Doljanchi`
 - `ko-467` **bunjaegi**
+- `ko-473` **Gyeongyeon** — search suggests `Joseon`, `Yi I`, `Three offices of Joseon`, `Hongmun'gwan`
+- `ko-476` **Gwansanggam** — search suggests `Ch'ŭgugi`, `Nam Sago`, `Kim Dae-jung`, `Gyeogam Yurok`, `List of Treasures of South Korea (1985–1989)`
+- `ko-479` **Dongguk jido** — search suggests `National Treasure (South Korea)`, `Yun Tusŏ`, `List of Treasures of South Korea (2005–2009)`
 - `ko-495` **Bunwon** — search suggests `Gwangju, Gyeonggi`, `Joseon`, `Korean Martyrs`, `Joseon white porcelain`, `Goddess of Fire`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
