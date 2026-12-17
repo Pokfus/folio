@@ -1138,37 +1138,37 @@ that comes to hand.
     jp-669  Universal Manhood Suffrage Law
     jp-670  Peace Preservation Law
     jp-671  Taishō culture
-    jp-672  Modern girls and modern Tokyo
+    jp-672  Modern girl
     jp-673  Taishō literature
     jp-674  Great Kantō earthquake
-    jp-675  The massacre of Koreans after the earthquake
+    jp-675  Kantō Massacre
 
 ### The turn to militarism — `jp-militarism`
 
-    jp-676  Shōwa period
+    jp-676  Shōwa era
     jp-677  Hirohito
-    jp-678  The Shōwa financial crisis and the Depression in Japan
+    jp-678  Shōwa financial crisis
     jp-679  Takahashi Korekiyo
-    jp-680  Rural distress in 1930s Japan
+    jp-680  Rural crisis
     jp-681  Kokutai
-    jp-682  Japanese ultranationalism
+    jp-682  Ultranationalism
     jp-683  Kita Ikki
-    jp-684  The London Naval Treaty and the supreme command controversy
+    jp-684  London Naval Treaty
     jp-685  Mukden Incident
     jp-686  Kwantung Army
     jp-687  Manchukuo
-    jp-688  The Lytton Report and Japan's withdrawal from the League
+    jp-688  Lytton Report
     jp-689  May 15 Incident
-    jp-690  The end of party government
+    jp-690  End of party government
     jp-691  February 26 Incident
-    jp-692  The army factions
-    jp-693  The Imperial Way and Control factions
+    jp-692  Kōdōha
+    jp-693  Tōseiha
     jp-694  Government by assassination
-    jp-695  The thought police
-    jp-696  The suppression of the left
+    jp-695  Special Higher Police
+    jp-696  March 15 incident
     jp-697  Tenkō
-    jp-698  State control of the press
-    jp-699  The Anti-Comintern Pact and the Axis
+    jp-698  Cabinet Intelligence Bureau
+    jp-699  Anti-Comintern Pact
     jp-700  Marco Polo Bridge Incident
     jp-701  The outbreak of the Second Sino-Japanese War
     jp-702  National Mobilization Law

@@ -16179,7 +16179,22 @@ window.GLOSSARY = {
 "Anglo-Japanese_Alliance": "",
 "Hibiya_incendiary_incident": "",
 "Japan–Korea_Treaty_of_1905": "",
-"Japan–Korea_Treaty_of_1910": ""
+"Japan–Korea_Treaty_of_1910": "",
+"Modern_girl": "",
+"Kantō_Massacre": "",
+"Shōwa_era": "",
+"Hirohito": "",
+"Shōwa_financial_crisis": "",
+"Takahashi_Korekiyo": "",
+"Kokutai": "",
+"Ultranationalism": "",
+"Kita_Ikki": "",
+"London_Naval_Treaty": "",
+"May_15_incident": "",
+"Special_Higher_Police": "",
+"March_15_incident": "",
+"Tenkō": "",
+"Cabinet_Intelligence_Bureau": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23789,7 +23804,18 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Anglo-Japanese_Alliance": "1902–1923",
 "Hibiya_incendiary_incident": "1905",
 "Japan–Korea_Treaty_of_1905": "1905",
-"Japan–Korea_Treaty_of_1910": "1910"
+"Japan–Korea_Treaty_of_1910": "1910",
+"Shōwa_era": "1926–1989",
+"Hirohito": "1901–1989",
+"Shōwa_financial_crisis": "1927",
+"Takahashi_Korekiyo": "1854–1936",
+"Kokutai": "1825–1945",
+"Kita_Ikki": "1883–1937",
+"London_Naval_Treaty": "1930–1936",
+"May_15_incident": "1932",
+"Special_Higher_Police": "1911–1945",
+"March_15_incident": "1928",
+"Cabinet_Intelligence_Bureau": "1940"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34840,7 +34866,21 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Anglo-Japanese_Alliance": ["Anglo-Japanese Alliance","Anglo Japanese Alliance"],
 "Hibiya_incendiary_incident": ["Hibiya riot","Hibiya Riot","Hibiya riots","Hibiya Incendiary Incident"],
 "Japan–Korea_Treaty_of_1905": ["Eulsa Treaty","Japan-Korea Treaty of 1905","Japan–Korea Protectorate Treaty","Japan-Korea Protectorate Treaty","Eulsa Protectorate Treaty"],
-"Japan–Korea_Treaty_of_1910": ["Japan-Korea Treaty of 1910","Japan–Korea Annexation Treaty","Japan-Korea Annexation Treaty","Korea–Japan Annexation Treaty"]
+"Japan–Korea_Treaty_of_1910": ["Japan-Korea Treaty of 1910","Japan–Korea Annexation Treaty","Japan-Korea Annexation Treaty","Korea–Japan Annexation Treaty"],
+"Modern_girl": ["modern girl","moga","modan gāru","modan garu"],
+"Kantō_Massacre": ["Kanto Massacre"],
+"Shōwa_era": ["Showa era","Shōwa period","Showa period"],
+"Hirohito": ["Emperor Shōwa","Emperor Showa","Shōwa emperor","Showa emperor"],
+"Shōwa_financial_crisis": ["Showa financial crisis"],
+"Kokutai": ["national polity"],
+"Ultranationalism": ["ultra-nationalism","Japanese ultranationalism"],
+"Kita_Ikki": ["Ikki Kita","Kita Terujirō"],
+"London_Naval_Treaty": ["London naval treaty","First London Naval Treaty"],
+"May_15_incident": ["May 15 Incident","May Fifteenth Incident","5.15 Incident"],
+"Special_Higher_Police": ["Tokkō","Tokko","Tokubetsu Kōtō Keisatsu","Tokubetsu Koto Keisatsu"],
+"March_15_incident": ["March 15 Incident"],
+"Tenkō": ["tenkō","Tenko","tenko"],
+"Cabinet_Intelligence_Bureau": ["Jōhōkyoku","Johokyoku","Cabinet Information Bureau"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51377,7 +51417,22 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Anglo-Japanese_Alliance": ["event","history","treaty","diplomacy","japan","britain"],
 "Hibiya_incendiary_incident": ["event","history","japan","politics","20th century"],
 "Japan–Korea_Treaty_of_1905": ["event","history","diplomacy","japan","korea","20th century"],
-"Japan–Korea_Treaty_of_1910": ["event","history","diplomacy","japan","korea","colonialism","20th century"]
+"Japan–Korea_Treaty_of_1910": ["event","history","diplomacy","japan","korea","colonialism","20th century"],
+"Modern_girl": ["people","society","women","japan","history"],
+"Kantō_Massacre": ["event","massacre","japan","korea","history"],
+"Shōwa_era": ["era","period","japan","history","showa"],
+"Hirohito": ["person","ruler","emperor","japan","showa"],
+"Shōwa_financial_crisis": ["economics","crisis","japan","history","showa"],
+"Takahashi_Korekiyo": ["person","politics","economics","japan","history"],
+"Kokutai": ["concept","politics","religion","japan"],
+"Ultranationalism": ["concept","politics","history","japan"],
+"Kita_Ikki": ["person","politics","history","japan"],
+"London_Naval_Treaty": ["text","politics","warfare","history"],
+"May_15_incident": ["event","politics","history","japan"],
+"Special_Higher_Police": ["institution","history","japan","politics","law"],
+"March_15_incident": ["event","history","japan","politics","law"],
+"Tenkō": ["practice","history","japan","politics","literature"],
+"Cabinet_Intelligence_Bureau": ["institution","history","japan","politics","media"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

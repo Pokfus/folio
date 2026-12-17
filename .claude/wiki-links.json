@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T22:39Z",
+ "generated": "2026-12-17T22:46Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10100,
-  "redirect-broader": 971,
-  "redirect-variant": 555,
+  "ok": 10120,
+  "redirect-broader": 972,
+  "redirect-variant": 559,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1147,
+  "none": 1152,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -103745,6 +103745,256 @@
     "U.S.–Japan alliance",
     "Treaty ports"
    ]
+  },
+  "jp-671": {
+   "answer": "Taishō culture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emperor Taishō",
+    "Taishō era",
+    "Taishō Roman",
+    "Taishō Democracy",
+    "Taishō Tripiṭaka"
+   ]
+  },
+  "jp-672": {
+   "answer": "modern girl",
+   "title": "Modern girl",
+   "url": "https://en.wikipedia.org/wiki/Modern_girl",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-673": {
+   "answer": "Taishō literature",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Taishō Tripiṭaka",
+    "Japanese literature",
+    "Manga Taishō",
+    "History of Japan",
+    "Taisho University"
+   ]
+  },
+  "jp-674": {
+   "answer": "Great Kantō earthquake",
+   "title": "Great Kantō Earthquake",
+   "url": "https://en.wikipedia.org/wiki/Great_Kant%C5%8D_Earthquake",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Great Kantō earthquake"
+  },
+  "jp-675": {
+   "answer": "Kantō Massacre",
+   "title": "Kantō Massacre",
+   "url": "https://en.wikipedia.org/wiki/Kant%C5%8D_Massacre",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-676": {
+   "answer": "Shōwa era",
+   "title": "Shōwa era",
+   "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dwa_era",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-677": {
+   "answer": "Hirohito",
+   "title": "Hirohito",
+   "url": "https://en.wikipedia.org/wiki/Hirohito",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-678": {
+   "answer": "Shōwa financial crisis",
+   "title": "Shōwa financial crisis",
+   "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dwa_financial_crisis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-679": {
+   "answer": "Takahashi Korekiyo",
+   "title": "Takahashi Korekiyo",
+   "url": "https://en.wikipedia.org/wiki/Takahashi_Korekiyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-680": {
+   "answer": "rural crisis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "2025–2026 China–Japan diplomatic crisis",
+    "1997 Asian financial crisis",
+    "2026 Iran war fuel crisis",
+    "Cuban Missile Crisis",
+    "Highland Potato Famine"
+   ]
+  },
+  "jp-681": {
+   "answer": "kokutai",
+   "title": "Kokutai",
+   "url": "https://en.wikipedia.org/wiki/Kokutai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-682": {
+   "answer": "ultranationalism",
+   "title": "Ultranationalism",
+   "url": "https://en.wikipedia.org/wiki/Ultranationalism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-683": {
+   "answer": "Kita Ikki",
+   "title": "Kita Ikki",
+   "url": "https://en.wikipedia.org/wiki/Kita_Ikki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-684": {
+   "answer": "London Naval Treaty",
+   "title": "London Naval Treaty",
+   "url": "https://en.wikipedia.org/wiki/London_Naval_Treaty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-685": {
+   "answer": "Mukden Incident",
+   "title": "Mukden incident",
+   "url": "https://en.wikipedia.org/wiki/Mukden_incident",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Mukden Incident"
+  },
+  "jp-686": {
+   "answer": "Kwantung Army",
+   "title": "Kwantung Army",
+   "url": "https://en.wikipedia.org/wiki/Kwantung_Army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-687": {
+   "answer": "Manchukuo",
+   "title": "Manchukuo",
+   "url": "https://en.wikipedia.org/wiki/Manchukuo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-688": {
+   "answer": "Lytton Report",
+   "title": "Lytton Report",
+   "url": "https://en.wikipedia.org/wiki/Lytton_Report",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-689": {
+   "answer": "May 15 Incident",
+   "title": "May 15 incident",
+   "url": "https://en.wikipedia.org/wiki/May_15_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-690": {
+   "answer": "end of party government",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan Socialist Party",
+    "Japan Innovation Party",
+    "Liberal Democratic Party (Japan)",
+    "Japan First Party",
+    "Democratic Party of Japan"
+   ]
+  },
+  "jp-691": {
+   "answer": "February 26 Incident",
+   "title": "February 26 incident",
+   "url": "https://en.wikipedia.org/wiki/February_26_incident",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "February 26 Incident"
+  },
+  "jp-692": {
+   "answer": "Kōdōha",
+   "title": "Imperial Way Faction",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Way_Faction",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kōdōha"
+  },
+  "jp-693": {
+   "answer": "Tōseiha",
+   "title": "Tōseiha",
+   "url": "https://en.wikipedia.org/wiki/T%C5%8Dseiha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-694": {
+   "answer": "government by assassination",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Assassination of Empress Myeongseong",
+    "List of heads of state and government who were assassinated or executed",
+    "Assassination Classroom (film)",
+    "Assassination of Inejirō Asanuma",
+    "Assassination"
+   ]
+  },
+  "jp-695": {
+   "answer": "Special Higher Police",
+   "title": "Special Higher Police",
+   "url": "https://en.wikipedia.org/wiki/Special_Higher_Police",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-696": {
+   "answer": "March 15 incident",
+   "title": "March 15 incident",
+   "url": "https://en.wikipedia.org/wiki/March_15_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-697": {
+   "answer": "tenkō",
+   "title": "Tenkō",
+   "url": "https://en.wikipedia.org/wiki/Tenk%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-698": {
+   "answer": "Cabinet Intelligence Bureau",
+   "title": "Cabinet Intelligence Bureau",
+   "url": "https://en.wikipedia.org/wiki/Cabinet_Intelligence_Bureau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-699": {
+   "answer": "Anti-Comintern Pact",
+   "title": "Anti-Comintern Pact",
+   "url": "https://en.wikipedia.org/wiki/Anti-Comintern_Pact",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-700": {
+   "answer": "Marco Polo Bridge Incident",
+   "title": "Marco Polo Bridge incident",
+   "url": "https://en.wikipedia.org/wiki/Marco_Polo_Bridge_incident",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Marco Polo Bridge Incident"
   }
  }
 }

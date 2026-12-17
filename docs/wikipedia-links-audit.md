@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10100 | the title is the article |
-| `redirect-variant` | 555 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10120 | the title is the article |
+| `redirect-variant` | 559 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 971 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 972 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 208 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 162 | only a disambiguation page; no link could be chosen |
-| `none` | 1147 | nothing matched; no link |
+| `none` | 1152 | nothing matched; no link |
 
-**11762 of 13285 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11787 of 13315 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (971)
+## Redirected to a differently named article — check each (972)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -493,6 +493,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-588` **Kigensetsu** → [National Foundation Day (Japan)](https://en.wikipedia.org/wiki/National_Foundation_Day_(Japan)) (from `Kigensetsu`)
 - `jp-632` **Gapsin Coup** → [Kapsin Coup](https://en.wikipedia.org/wiki/Kapsin_Coup) (from `Gapsin Coup`)
 - `jp-667` **Japanese socialism** → [Socialism in the Empire of Japan](https://en.wikipedia.org/wiki/Socialism_in_the_Empire_of_Japan) (from `Japanese socialism`)
+- `jp-692` **Kōdōha** → [Imperial Way Faction](https://en.wikipedia.org/wiki/Imperial_Way_Faction) (from `Kōdōha`)
 - `ko-002` **Korean Peninsula** → [Korea](https://en.wikipedia.org/wiki/Korea) (from `Korean Peninsula`)
 - `ko-005` **Changma** → [East Asian rainy season](https://en.wikipedia.org/wiki/East_Asian_rainy_season) (from `Changma`)
 - `ko-014` **West Liao River** → [Xiliao River](https://en.wikipedia.org/wiki/Xiliao_River) (from `West Liao River`)
@@ -1545,7 +1546,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1147)
+## No article found (1152)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2227,6 +2228,11 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-650` **treaty revision** — search suggests `Treaty of Mutual Cooperation and Security between the United States and Japan`, `Anglo-Japanese Alliance`, `Japan–Korea Treaty of 1905`, `U.S.–Japan alliance`, `Treaty ports`
 - `jp-655` **party cabinet** — search suggests `Cabinet of Japan`, `Second Takaichi cabinet`, `Democratic Party of Japan`, `Liberal Democratic Party–Japan Innovation Party coalition`, `Japan Innovation Party`
 - `jp-664` **World War I boom** — search suggests `Japan during World War I`, `Korea under Japanese rule`, `Post–World War II economic expansion`, `World War II`, `Japanese economic miracle`
+- `jp-671` **Taishō culture** — search suggests `Emperor Taishō`, `Taishō era`, `Taishō Roman`, `Taishō Democracy`, `Taishō Tripiṭaka`
+- `jp-673` **Taishō literature** — search suggests `Taishō Tripiṭaka`, `Japanese literature`, `Manga Taishō`, `History of Japan`, `Taisho University`
+- `jp-680` **rural crisis** — search suggests `2025–2026 China–Japan diplomatic crisis`, `1997 Asian financial crisis`, `2026 Iran war fuel crisis`, `Cuban Missile Crisis`, `Highland Potato Famine`
+- `jp-690` **end of party government** — search suggests `Japan Socialist Party`, `Japan Innovation Party`, `Liberal Democratic Party (Japan)`, `Japan First Party`, `Democratic Party of Japan`
+- `jp-694` **government by assassination** — search suggests `Assassination of Empress Myeongseong`, `List of heads of state and government who were assassinated or executed`, `Assassination Classroom (film)`, `Assassination of Inejirō Asanuma`, `Assassination`
 - `ko-016` **Goryeo long wall** — search suggests `Ch'ŏlli changsŏng`, `Goryeo`, `Mongol invasions of Korea`, `Timeline of Korean history`, `Ganghwasanseong Fortress`
 - `ko-021` **Palaeolithic Korea** — search suggests `Prehistoric Korea`, `Korea under Japanese rule`, `List of monarchs of Korea`, `Three Kingdoms of Korea`, `National Museum of Korea`
 - `ko-022` **Jeongok-ri** — search suggests `Jeongok station`, `List of archaeological sites in Korea`, `Jeongok Prehistory Museum`, `Yeoncheon County`, `Gyeongwon Line`
