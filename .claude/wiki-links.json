@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T04:50Z",
+ "generated": "2026-12-17T04:52Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9789,
+  "ok": 9792,
   "redirect-broader": 937,
-  "redirect-variant": 538,
+  "redirect-variant": 539,
   "section-redirect": 203,
   "disambiguation": 159,
-  "none": 1081,
+  "none": 1087,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -99523,15 +99523,11 @@
   },
   "ko-374": {
    "answer": "Siege of Guju",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Siege of Kuju",
-    "List of battles involving Korea",
-    "Battle of Kuju"
-   ]
+   "title": "Siege of Kuju",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Kuju",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ko-375": {
    "answer": "Gangdo",
@@ -99621,17 +99617,11 @@
   },
   "ko-354": {
    "answer": "najeon",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Najeonchilgi",
-    "Lacquer painting",
-    "National Route 42 (South Korea)",
-    "National Route 59 (South Korea)",
-    "National Route 58 (South Korea)"
-   ]
+   "title": "Najeonchilgi",
+   "url": "https://en.wikipedia.org/wiki/Najeonchilgi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ko-355": {
    "answer": "Muryangsujeon",
@@ -100234,6 +100224,103 @@
    "status": "none",
    "suggestions": [
     "History of Joseon"
+   ]
+  },
+  "ko-361": {
+   "answer": "Haedong goseungjeon",
+   "title": "Haedong Goseungjeon",
+   "url": "https://en.wikipedia.org/wiki/Haedong_Goseungjeon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-362": {
+   "answer": "Twelve Assemblies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "North Korea",
+    "Korean War",
+    "Kim Much'e",
+    "Third Republic of Korea",
+    "Korean reunification"
+   ]
+  },
+  "ko-363": {
+   "answer": "Myocheong's Rebellion",
+   "title": "Myoch'ŏng",
+   "url": "https://en.wikipedia.org/wiki/Myoch'ŏng",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-364": {
+   "answer": "Nomupyeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-365": {
+   "answer": "Palgwanhoe",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Traditional music of Korea",
+    "National Foundation Day (Korea)",
+    "Korean tea",
+    "Buddhist temples in Korea",
+    "History of Sino-Korean relations"
+   ]
+  },
+  "ko-366": {
+   "answer": "Military coup of 1170",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yi Ŭibang",
+    "Military history of Korea",
+    "List of coups and coup attempts",
+    "Chŏng Chungbu",
+    "Goryeo military regime"
+   ]
+  },
+  "ko-367": {
+   "answer": "Goryeo military regime",
+   "title": "Goryeo military regime",
+   "url": "https://en.wikipedia.org/wiki/Goryeo_military_regime",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-368": {
+   "answer": "Choe U",
+   "title": "Ch'oe U",
+   "url": "https://en.wikipedia.org/wiki/Ch'oe_U",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-369": {
+   "answer": "Choe Chungheon",
+   "title": "Ch'oe Ch'unghŏn",
+   "url": "https://en.wikipedia.org/wiki/Ch'oe_Ch'ungh%C5%8Fn",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Choe Chungheon"
+  },
+  "ko-370": {
+   "answer": "Gyojeong Dogam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "National Route 1 (South Korea)"
    ]
   }
  }

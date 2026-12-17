@@ -15737,7 +15737,16 @@ window.GLOSSARY = {
 "Battle_of_Hwangsan": "",
 "Wihwado_retreat": "",
 "Gongyang_of_Goryeo": "",
-"Gwajeon_law": ""
+"Gwajeon_law": "",
+"Haedong_Goseungjeon": "",
+"Twelve_Assemblies": "",
+"Myocheong's_Rebellion": "",
+"Nomupyeon": "",
+"Palgwanhoe": "",
+"Military_coup_of_1170": "",
+"Ch'oe_U": "",
+"Ch'oe_Ch'unghŏn": "",
+"Gyojeong_Dogam": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23149,7 +23158,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Hwangsan": "1380",
 "Wihwado_retreat": "1388",
 "Gongyang_of_Goryeo": "1345–1394",
-"Gwajeon_law": "1391"
+"Gwajeon_law": "1391",
+"Haedong_Goseungjeon": "1215",
+"Twelve_Assemblies": "1055–1391",
+"Myocheong's_Rebellion": "1135–1136",
+"Military_coup_of_1170": "1170",
+"Ch'oe_U": "?–1249",
+"Ch'oe_Ch'unghŏn": "1149–1219",
+"Gyojeong_Dogam": "1209–1270"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33834,7 +33850,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_Hwangsan": ["Hwangsan daecheop","Great Victory at Hwangsan"],
 "Wihwado_retreat": ["Wihwado hoegun","retreat from Wihwa Island","Wihwado withdrawal"],
 "Gongyang_of_Goryeo": ["Gongyang","King Gongyang","Wang Yo"],
-"Gwajeon_law": ["Gwajeonbeop","gwajeon law","rank-land law"]
+"Gwajeon_law": ["Gwajeonbeop","gwajeon law","rank-land law"],
+"Haedong_Goseungjeon": ["Haedong goseungjeon","Haedong Kosŭng Chŏn","Lives of Eminent Korean Monks"],
+"Twelve_Assemblies": ["sibido","twelve private academies"],
+"Myocheong's_Rebellion": ["Myocheong's Rebellion","Myocheong rebellion","rebellion of Myocheong","Myoch'ŏng's rebellion"],
+"Nomupyeon": ["Nomupyeon","Nomup'yŏn","The Old Shaman","Lay of the Old Shaman"],
+"Palgwanhoe": ["P'algwanhoe","assembly of the eight prohibitions","Palgwan assembly"],
+"Military_coup_of_1170": ["military coup of 1170","coup of 1170","Musin jeongbyeon","Gyeongin revolt","revolt of Jeong Jung-bu"],
+"Ch'oe_U": ["Choe U","Choe I","Ch'oe I"],
+"Ch'oe_Ch'unghŏn": ["Choe Chungheon","Ch'oe Ch'ung-hŏn"],
+"Gyojeong_Dogam": ["Gyojeong Dogam","Kyojŏng Togam","Gyojeongso"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49919,7 +49944,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Battle_of_Hwangsan": ["battle","warfare","korea","goryeo","japan"],
 "Wihwado_retreat": ["event","politics","warfare","korea","goryeo"],
 "Gongyang_of_Goryeo": ["person","ruler","politics","korea","goryeo"],
-"Gwajeon_law": ["law","economy","politics","korea","goryeo"]
+"Gwajeon_law": ["law","economy","politics","korea","goryeo"],
+"Haedong_Goseungjeon": ["text","religion","history","korea","goryeo","buddhism"],
+"Twelve_Assemblies": ["institution","education","history","korea","goryeo","confucianism"],
+"Myocheong's_Rebellion": ["event","history","politics","korea","goryeo"],
+"Nomupyeon": ["text","religion","literature","korea","goryeo"],
+"Palgwanhoe": ["event","religion","history","korea","goryeo","buddhism"],
+"Military_coup_of_1170": ["event","politics","warfare","history","korea","goryeo"],
+"Ch'oe_U": ["person","politics","warfare","history","korea","goryeo"],
+"Ch'oe_Ch'unghŏn": ["person","politics","warfare","history","korea","goryeo"],
+"Gyojeong_Dogam": ["institution","politics","history","korea","goryeo"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

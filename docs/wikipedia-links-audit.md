@@ -26,17 +26,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9789 | the title is the article |
-| `redirect-variant` | 538 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9792 | the title is the article |
+| `redirect-variant` | 539 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 937 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
-| `none` | 1081 | nothing matched; no link |
+| `none` | 1087 | nothing matched; no link |
 
-**11400 of 12849 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11404 of 12859 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1503,7 +1503,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1081)
+## No article found (1087)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2247,6 +2247,12 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-354` **najeon** — search suggests `Najeonchilgi`, `Lacquer painting`, `National Route 42 (South Korea)`, `National Route 59 (South Korea)`, `National Route 58 (South Korea)`
 - `ko-356` **Gajeon** — search suggests `Yi Sang`
 - `ko-358` **Cheongsan byeolgok**
+- `ko-362` **Twelve Assemblies** — search suggests `North Korea`, `Korean War`, `Kim Much'e`, `Third Republic of Korea`, `Korean reunification`
+- `ko-363` **Myocheong's Rebellion** — search suggests `Goryeo military regime`, `Myoch'ŏng`, `Nampo`, `Timeline of Korean history`, `Korean nationalist historiography`
+- `ko-364` **Nomupyeon**
+- `ko-365` **Palgwanhoe** — search suggests `Traditional music of Korea`, `National Foundation Day (Korea)`, `Korean tea`, `Buddhist temples in Korea`, `History of Sino-Korean relations`
+- `ko-366` **Military coup of 1170** — search suggests `Yi Ŭibang`, `Military history of Korea`, `List of coups and coup attempts`, `Chŏng Chungbu`, `Goryeo military regime`
+- `ko-370` **Gyojeong Dogam** — search suggests `National Route 1 (South Korea)`
 - `ko-371` **Mangi–Mangsoi rebellion** — search suggests `Military history of Korea`
 - `ko-374` **Siege of Guju** — search suggests `Siege of Kuju`, `List of battles involving Korea`, `Battle of Kuju`
 - `ko-375` **Gangdo** — search suggests `Gando National People's Association`, `Goryeo`, `Queen Wondeok`, `Goryeo military regime`, `Ch'oe Ŭi`
