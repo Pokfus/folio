@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10084 | the title is the article |
-| `redirect-variant` | 551 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10152 | the title is the article |
+| `redirect-variant` | 560 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 969 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 974 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 209 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 163 | only a disambiguation page; no link could be chosen |
-| `none` | 1143 | nothing matched; no link |
+| `disambiguation` | 162 | only a disambiguation page; no link could be chosen |
+| `none` | 1162 | nothing matched; no link |
 
-**11740 of 13261 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11822 of 13361 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (969)
+## Redirected to a differently named article — check each (974)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -491,6 +491,11 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-491` **Utagawa Hiroshige** → [Hiroshige](https://en.wikipedia.org/wiki/Hiroshige) (from `Utagawa Hiroshige`)
 - `jp-525` **Harris Treaty** → [Treaty of Amity and Commerce (United States–Japan)](https://en.wikipedia.org/wiki/Treaty_of_Amity_and_Commerce_(United_States%E2%80%93Japan)) (from `Harris Treaty`)
 - `jp-588` **Kigensetsu** → [National Foundation Day (Japan)](https://en.wikipedia.org/wiki/National_Foundation_Day_(Japan)) (from `Kigensetsu`)
+- `jp-602` **kokusui shugi** → [National essentialism](https://en.wikipedia.org/wiki/National_essentialism) (from `Kokusui shugi`)
+- `jp-629` **Ogasawara Islands** → [Bonin Islands](https://en.wikipedia.org/wiki/Bonin_Islands) (from `Ogasawara Islands`)
+- `jp-632` **Gapsin Coup** → [Kapsin Coup](https://en.wikipedia.org/wiki/Kapsin_Coup) (from `Gapsin Coup`)
+- `jp-667` **Japanese socialism** → [Socialism in the Empire of Japan](https://en.wikipedia.org/wiki/Socialism_in_the_Empire_of_Japan) (from `Japanese socialism`)
+- `jp-692` **Kōdōha** → [Imperial Way Faction](https://en.wikipedia.org/wiki/Imperial_Way_Faction) (from `Kōdōha`)
 - `ko-002` **Korean Peninsula** → [Korea](https://en.wikipedia.org/wiki/Korea) (from `Korean Peninsula`)
 - `ko-005` **Changma** → [East Asian rainy season](https://en.wikipedia.org/wiki/East_Asian_rainy_season) (from `Changma`)
 - `ko-014` **West Liao River** → [Xiliao River](https://en.wikipedia.org/wiki/Xiliao_River) (from `West Liao River`)
@@ -1153,7 +1158,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (163)
+## Disambiguation pages that could not be settled (162)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1233,7 +1238,6 @@ Pick the right article by hand, or leave the card without a link.
 - `gw-635` **San Juan** — `San Juan` is a disambiguation page; its links: `San Juan, Puerto Rico`, `San Juan, Puerto Rico`, `San Juan del Puerto, Florida`, `San Juan, Argentina`, `San Juan, Argentina`, `San Juan, Salta`
 - `gw-693` **Charlotte Amalie** — `Charlotte Amalie` is a disambiguation page; its links: `Charlotte Amalie of Hesse-Kassel`, `Princess Charlotte Amalie of Denmark`, `Charlotte Amalie, U.S. Virgin Islands`, `Charlotte Amalie High School`
 - `gw-697` **Saint John's** — `Saint John's` is a disambiguation page; its links: `St. John's, Antigua and Barbuda`, `Saint John, Antigua and Barbuda`, `St. Johns, Ontario`, `St. Johns, County Kildare`, `St. Johns, County Roscommon`, `St Johns Bush`
-- `hs-014` **Kingdom of Israel** — `Kingdom of Israel` is a disambiguation page; its links: `Kingdom of Israel (Samaria)`, `Kingdom of Israel (group)`, `Kingdom of Israel (united monarchy)`
 - `in-048` **Jana** — `Jana` is a disambiguation page; its links: `Jana (Vedic period)`, `Jana of the Jungle`, `Bharatiya Jana Sangh`, `Jana Gana Mana (disambiguation)`, `Jana (brand)`, `Jana (film)`
 - `in-250` **Tagara** — `Tagara` is a disambiguation page
 - `in-283` **Sabha** — `Sabha` is a disambiguation page; its links: `Sabha District`, `Sabhā`, `Battle of Sabha`, `Lok Sabha`, `Pratinidhi Sabha`, `RBNS Sabha`
@@ -1545,7 +1549,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1143)
+## No article found (1162)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2223,6 +2227,25 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-578` **Meiji Civil Code** — search suggests `Emperor Meiji`, `Meiji Constitution`, `Law of Japan`, `Meiji Restoration`, `Meiji era`
 - `jp-583` **Gakkōrei** — search suggests `Ryūzaburō Ōtomo`
 - `jp-587` **Modern shrine ranking system** — search suggests `Modern system of ranked Shinto shrines`, `Twenty-Two Shrines`, `Beppyo shrine`, `Ichinomiya`, `History of Japan`
+- `jp-601` **bunmei kaika** — search suggests `Bunmei-kaika`, `Atarashii Bunmei Kaika`, `Kaika-e`, `Fukuzawa Yukichi`, `Japanese clothing during the Meiji period`
+- `jp-603` **yōfuku** — search suggests `Culture of Japan`, `Japanese clothing`, `Japanese clothing during the Meiji period`, `Nikaidō`, `INI (Japanese group)`
+- `jp-605` **Meiji industrial revolution** — search suggests `Sites of Japan's Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining`, `Meiji era`, `Emperor Meiji`, `Industrial Revolution`, `Meiji Restoration`
+- `jp-608` **jokō** — search suggests `Emperor Yōzei`, `Emperor Ichijō`, `Emperor Go-Sanjō`, `Emperor Sanjō`, `Emperor Nijō`
+- `jp-609` **Factory Act**
+- `jp-610` **Ashio Copper Mine pollution incident** — search suggests `Ashio Copper Mine`, `Mining in Japan`, `Tanaka Shōzō`, `List of environmental conflicts`, `Bunmei-kaika`
+- `jp-612` **Meiji cities** — search suggests `Meiji Restoration`, `Meiji era`, `Emperor Meiji`, `Largest cities in Japan by population by decade`, `Meiji University`
+- `jp-613` **Meiji railways** — search suggests `Meiji era`, `Meiji Restoration`, `Emperor Meiji`, `History of rail transport in Japan`, `Meiji Constitution`
+- `jp-614` **Meiji press** — search suggests `Meiji Restoration`, `Emperor Meiji`, `Meiji era`, `Meiji Constitution`, `Government of Meiji Japan`
+- `jp-617` **Meiji literature** — search suggests `Japanese literature`, `Meiji Restoration`, `Foreign government advisors in Meiji Japan`, `Meiji University`, `LGBTQ literature in Japan`
+- `jp-647` **Asian reactions to the Russo-Japanese War** — search suggests `Russo-Japanese War`, `Japanese war crimes`, `Japanese nationalism`, `Flag of Japan`, `Japanese colonial empire`
+- `jp-650` **treaty revision** — search suggests `Treaty of Mutual Cooperation and Security between the United States and Japan`, `Anglo-Japanese Alliance`, `Japan–Korea Treaty of 1905`, `U.S.–Japan alliance`, `Treaty ports`
+- `jp-655` **party cabinet** — search suggests `Cabinet of Japan`, `Second Takaichi cabinet`, `Democratic Party of Japan`, `Liberal Democratic Party–Japan Innovation Party coalition`, `Japan Innovation Party`
+- `jp-664` **World War I boom** — search suggests `Japan during World War I`, `Korea under Japanese rule`, `Post–World War II economic expansion`, `World War II`, `Japanese economic miracle`
+- `jp-671` **Taishō culture** — search suggests `Emperor Taishō`, `Taishō era`, `Taishō Roman`, `Taishō Democracy`, `Taishō Tripiṭaka`
+- `jp-673` **Taishō literature** — search suggests `Taishō Tripiṭaka`, `Japanese literature`, `Manga Taishō`, `History of Japan`, `Taisho University`
+- `jp-680` **rural crisis** — search suggests `2025–2026 China–Japan diplomatic crisis`, `1997 Asian financial crisis`, `2026 Iran war fuel crisis`, `Cuban Missile Crisis`, `Highland Potato Famine`
+- `jp-690` **end of party government** — search suggests `Japan Socialist Party`, `Japan Innovation Party`, `Liberal Democratic Party (Japan)`, `Japan First Party`, `Democratic Party of Japan`
+- `jp-694` **government by assassination** — search suggests `Assassination of Empress Myeongseong`, `List of heads of state and government who were assassinated or executed`, `Assassination Classroom (film)`, `Assassination of Inejirō Asanuma`, `Assassination`
 - `ko-016` **Goryeo long wall** — search suggests `Ch'ŏlli changsŏng`, `Goryeo`, `Mongol invasions of Korea`, `Timeline of Korean history`, `Ganghwasanseong Fortress`
 - `ko-021` **Palaeolithic Korea** — search suggests `Prehistoric Korea`, `Korea under Japanese rule`, `List of monarchs of Korea`, `Three Kingdoms of Korea`, `National Museum of Korea`
 - `ko-022` **Jeongok-ri** — search suggests `Jeongok station`, `List of archaeological sites in Korea`, `Jeongok Prehistory Museum`, `Yeoncheon County`, `Gyeongwon Line`

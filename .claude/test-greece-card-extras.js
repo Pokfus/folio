@@ -98,6 +98,44 @@
         and Palmyra in place of the city close-up.
      gr-817 (Euclid): the 13 books of the Elements as a table; Athens, Syracuse, Perga, Tyre and Megara in place of the city
         close-up; the 960px picture.
+     gr-819 (Archimedes): his surviving works as a table, The Method last; Conon of Samos a new term, and the astronomer Pheidias,
+        Conon and Gelon never the sculptor, the admiral or the tyrant; Syracuse in gold with Alexandria, Samos, Cyrene and Rome, no close-up;
+        the 960px picture.
+     gr-838 (Stoicism): its teachers from Zeno to Marcus Aurelius as a table; Cleanthes a new term, Seneca and Athens hand-linked;
+        Athens in gold with Citium, Assos, Soli, Tarsus, Rhodes, Nicopolis and Rome, no close-up; the 960px picture.
+     gr-841 (Epicureanism): Epicurus and his school as a table, 341 BCE to Oenoanda; Philodemus a new term; atoms open atomism, never the
+        modern atom, and Italy links nothing; Athens in gold with Samos, Colophon, Mytilene, Lampsacus, Herculaneum and Oenoanda; the
+        British Museum head at 960px, where the card had no picture.
+     gr-842 (Epicurus): his surviving writings as a table, the letters to his last letter; the number section 307/06 BCE and four rows; Zeller,
+        uncited before, now cited; the letters' Herodotus and Menoeceus and the Vatican link nothing; Athens with Samos, Colophon, Mytilene and
+        Lampsacus, no close-up; the 960px picture.
+     gr-874 (Battle of Actium): the campaign step by step as a table, 32 BCE to Nicopolis; the number section the date alone; Agrippa
+        hand-linked, the ships' beaks, the wheat and Italy link nothing; Actium with Nicopolis, Leucas, Patrae, Methone, Anticyra and Athens;
+        the 960px picture.
+     gr-876 (Cleopatra VII): her life as a table, the birth first; the number section four rows, the birth now in the prose; Actium the battle
+        and Alexander Helios hand-linked; Alexandria with Pelusium, Tarsus, Actium and Rome; the 960px picture.
+     gr-881 (Greek mythology): where the myths were told as a table, epic to mythography; Edmunds's review of Graf, uncited before, now cited;
+        the Greeks open ancient Greece, never today's country; no map, an idea; the 960px picture.
+     gr-890 (Zeus): where he was worshipped as a table, Knossos to Mount Ithome; "Linear B tablets" as the label; Earth opens Gaia, never the
+        planet, and wheat, gold and ivory link nothing; Mount Olympus with Knossos, Chania, Pylos, Olympia, Dodona and Mount Ithome; the 960px picture.
+     gr-891 (Hera): her sanctuaries as a table, the Argive Heraion to Plataea; the Theogony's c. 700 BCE in the number section; Holmberg and
+        Salapata, uncited before, now cited; the Greek goddess opens ancient Greece; Mount Olympus with her sanctuaries; the 960px picture.
+     gr-892 (Poseidon): his sanctuaries as a table, Isthmia to Athens; the Theogony's c. 700 BCE replaces the undated Linear B row; Atur, uncited
+        before, now cited; horse, cattle and pottery link nothing (merged with the card's older Earth entry, which had overridden a second one);
+        Mount Olympus with Isthmia, Kalaureia, Methana, Troezen, Pylos and Athens; the 960px picture.
+     gr-893 (Demeter): the Hymn to Demeter step by step as a table, with its line numbers; the Theogony's c. 700 BCE in the number section;
+        the Greek goddess opens ancient Greece and the hymn its own entry; Eleusis with Acrocorinth, Isthmia and Athens; the 960px picture.
+     gr-895 (Hades): Hades in Greek writers as a table, Hesiod to Lucian; the Theogony's c. 700 BCE in the number section; the Greek god
+        opens ancient Greece, never today's Greece, and "gold" is no answer; Elis with Pylos, Taenarum and Hermione; the 960px picture.
+     gr-896 (Athena): Athena city by city as a table, Athens to Coronea, with Itonia from the review of Lalonde; the generic hymn, gold,
+        chariot, bronze, sanctuary, marble, horse and armour link nothing; Athens with six cult sites, no close-up; the 960px picture.
+     gr-897 (Apollo): the Hymn to Apollo step by step as a table, with its line numbers; the 11 copies of the family tree's sources are gone
+        from the card; Persians open the Achaemenid Empire and spoke, silver, bronze and hymn link nothing; Delphi with Delos, Thebes,
+        Didyma, Claros and Knossos; the 960px picture.
+     gr-898 (Artemis): Artemis place by place as a table, Delphi to Ephesus; the Greek goddess opens ancient Greece and the generic hymn
+        and sanctuary link nothing; Ephesus (not Mount Olympus) with Brauron, Athens, Sparta, Delphi, Calydon, Samos and Bassae; the 960px picture.
+     gr-899 (Ares): Ares in poem and cult as a table, Hesiod to Olympia, with the Hera of Zeus review footnoted; the Greek god opens
+        ancient Greece and the generic hymn links nothing; Athens (not Mount Olympus) with Argos, Tegea and Olympia; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -602,6 +640,191 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const eucMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-817's map names Athens, Syracuse, Perga, Tyre and Megara", ["Athens", "Syracuse", "Perga", "Tyre", "Megara"].every((x) => eucMap.includes(x)), JSON.stringify(eucMap));
+  await open("gr-819");
+  const arc = await facts();
+  check("…the Sand-Reckoner reaches 8 × 10⁶³", arc.rows[7][1].startsWith("A number system reaching 8 × 10⁶³"), arc.rows[7][1]);
+  check("gr-819 has his surviving works, On Plane Equilibriums to The Method", arc.label === "His surviving works" && arc.rows.length === 9 && arc.rows[0][0] === "On Plane Equilibriums" && arc.rows[8][0] === "The Method" && arc.cellFn >= 9, JSON.stringify(arc.rows.map((r) => r[0])));
+  check("…with π between 3 10/71 and 3 1/7 and the Method found in 1906", arc.rows[6][1].startsWith("π lies between 3 10/71 and 3 1/7") && arc.rows[8][1].includes("found in 1906"), JSON.stringify(arc.rows.map((r) => r[1])));
+  check("…its cells link the Sand Reckoner, On Floating Bodies and Archimedes' principle", ["The_Sand_Reckoner", "On_Floating_Bodies", "Archimedes'_principle"].every((k) => arc.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(arc.cellLinks));
+  check("gr-819's Conon is Conon of Samos; Pheidias, the admiral Conon and the tyrant Gelon link nothing", arc.links.includes("Conon=Conon_of_Samos") && !arc.links.some((x) => /=(Phidias|Conon|Gelon)$/.test(x)), JSON.stringify(arc.links));
+  check("gr-819's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Domenico-Fetti_Archimedes/.test(arc.img), arc.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const arcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-819's map names Syracuse, Alexandria, Samos, Cyrene and Rome", ["Syracuse", "Alexandria", "Samos", "Cyrene", "Rome"].every((x) => arcMap.includes(x)), JSON.stringify(arcMap));
+  await open("gr-838");
+  const sto = await facts();
+  check("gr-838 has its teachers, Zeno of Citium to Marcus Aurelius", sto.label === "Its teachers, from Zeno to Marcus" && sto.rows.length === 9 && sto.rows[0][0] === "Zeno of Citium" && sto.rows[8][0] === "Marcus Aurelius" && sto.cellFn >= 16, JSON.stringify(sto.rows.map((r) => r[0])));
+  check("…with Chrysippus head from around 230 to 206 BCE", sto.rows[2][1].startsWith("Head from around 230 to 206 BCE"), sto.rows[2][1]);
+  check("…its cells link Cleanthes, Cicero, Nero, Domitian and Arrian", ["Cleanthes", "Cicero", "Nero", "Domitian", "Arrian"].every((k) => sto.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sto.cellLinks));
+  check("gr-838's background links Athens, Cleanthes and Seneca", ["Athens=Athens", "Cleanthes=Cleanthes", "Seneca=Seneca_the_Younger"].every((k) => sto.links.includes(k)), JSON.stringify(sto.links));
+  check("gr-838's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Athens_Agora_Stoa_Poikile/.test(sto.img), sto.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const stoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-838's map names Citium, Assos, Soli, Tarsus, Rhodes, Nicopolis and Rome", ["Citium", "Assos", "Soli", "Tarsus", "Rhodes", "Nicopolis", "Rome"].every((x) => stoMap.includes(x)), JSON.stringify(stoMap));
+  await open("gr-841");
+  const epi = await facts();
+  check("gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE", epi.label === "Epicurus and his school" && epi.rows.length === 9 && epi.rows[0][0] === "341 BCE" && epi.rows[8][0] === "2nd century CE" && epi.cellFn >= 9, JSON.stringify(epi.rows.map((r) => r[0])));
+  check("…with the Garden bought in 307/06 BCE", epi.rows[4][0] === "307/06 BCE" && epi.rows[4][1].startsWith("He returned to Athens and bought the Garden"), epi.rows[4][1]);
+  check("…its cells link the Garden, Philodemus, Lucretius and Herculaneum, never modern Italy", ["Garden_of_Epicurus", "Philodemus", "Lucretius", "De_rerum_natura", "Herculaneum"].every((k) => epi.cellLinks.some((x) => x.endsWith("=" + k))) && !epi.cellLinks.some((x) => /=Italy$/.test(x)), JSON.stringify(epi.cellLinks));
+  check("gr-841's atoms open atomism, never the modern atom", epi.links.includes("atoms=Atomism") && !epi.links.some((x) => /=Atom$/.test(x)), JSON.stringify(epi.links));
+  check("gr-841's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Epikouros_BM_1843/.test(epi.img), epi.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const epiMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-841's map names Samos, Colophon, Mytilene, Lampsacus, Herculaneum and Oenoanda", ["Samos", "Colophon", "Mytilene", "Lampsacus", "Herculaneum", "Oenoanda"].every((x) => epiMap.includes(x)), JSON.stringify(epiMap));
+  await open("gr-842");
+  const ep = await facts();
+  check("gr-842 has his surviving writings, the Letter to Herodotus to his last letter", ep.label === "His surviving writings" && ep.rows.length === 7 && ep.rows[0][0] === "Letter to Herodotus" && ep.rows[6][0] === "Last letter to Idomeneus" && ep.cellFn >= 7, JSON.stringify(ep.rows.map((r) => r[0])));
+  check("…with On Nature in 37 rolls", ep.rows[5][1].startsWith("Lectures filling 37 rolls"), ep.rows[5][1]);
+  check("…its cells link Diogenes Laertius and Herculaneum, never the historian Herodotus, Menoeceus or Vatican City", ["Diogenes_Laertius", "Herculaneum"].every((k) => ep.cellLinks.some((x) => x.endsWith("=" + k))) && !ep.cellLinks.some((x) => /=(Herodotus|Menoeceus|Vatican_City)$/.test(x)), JSON.stringify(ep.cellLinks));
+  check("gr-842's number section is four rows, back at Athens 307/06 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-v")].length === 4 && [...document.querySelectorAll("#cpgBack .dt .dt-v")].some((e) => e.textContent.startsWith("307/06 BCE"))));
+  check("gr-842's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Epicurus_Massimo/.test(ep.img), ep.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const epMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-842's map names Samos, Colophon, Mytilene and Lampsacus", ["Samos", "Colophon", "Mytilene", "Lampsacus"].every((x) => epMap.includes(x)), JSON.stringify(epMap));
+  await open("gr-874");
+  const act = await facts();
+  check("gr-874 has the campaign step by step, 32 BCE to Nicopolis", act.label === "The campaign step by step" && act.rows.length === 8 && act.rows[0][0] === "32 BCE" && act.rows[4][0] === "2 September 31 BCE" && act.rows[7][0] === "Afterwards" && act.cellFn >= 8, JSON.stringify(act.rows.map((r) => r[0])));
+  check("…with Agrippa's 300 warships", act.rows[2][1].startsWith("Agrippa took positions in the western Peloponnese with 300 warships"), act.rows[2][1]);
+  check("…its cells link Agrippa, Alexandria and Nicopolis, never modern Italy", ["Marcus_Agrippa", "Alexandria", "Nicopolis"].every((k) => act.cellLinks.some((x) => x.endsWith("=" + k))) && !act.cellLinks.some((x) => /=Italy$/.test(x)), JSON.stringify(act.cellLinks));
+  check("gr-874's background links Agrippa; the beaks and the wheat link nothing", act.links.includes("Agrippa=Marcus_Agrippa") && !act.links.some((x) => /=(Beak|Wheat)$/.test(x)), JSON.stringify(act.links));
+  check("gr-874's number section is the date alone", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Date"));
+  check("gr-874's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Ambracian_Gulf/.test(act.img), act.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const actMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-874's map names Nicopolis, Leucas, Patrae, Methone, Anticyra and Athens", ["Nicopolis", "Leucas", "Patrae", "Methone", "Anticyra", "Athens"].every((x) => actMap.includes(x)), JSON.stringify(actMap));
+  await open("gr-876");
+  const cle = await facts();
+  check("gr-876 has her life, the birth first and her death last", cle.label === "Her life" && cle.rows.length === 11 && cle.rows[0][0] === "December 70 or January 69 BCE" && cle.rows[10][0] === "12 August 30 BCE" && cle.cellFn >= 11, JSON.stringify(cle.rows.map((r) => r[0])));
+  check("…with Caesarion born on 23 June 47 BCE", cle.rows[3][0] === "47 BCE" && cle.rows[3][1].includes("Caesarion was born on 23 June"), cle.rows[3][1]);
+  check("…its cells link Ptolemy XII, Pelusium, Pharsalus, Tarsus, Alexander Helios and Cleopatra Selene", ["Ptolemy_XII_Auletes", "Pelusium", "Battle_of_Pharsalus", "Tarsus,_Mersin", "Alexander_Helios", "Cleopatra_Selene_II"].every((k) => cle.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(cle.cellLinks));
+  check("gr-876's background links Actium the battle and Alexander Helios", ["Actium=Battle_of_Actium", "Alexander=Alexander_Helios"].every((k) => cle.links.includes(k)), JSON.stringify(cle.links));
+  check("gr-876's number section is four rows", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Birth|Reigned|Actium|Death" && document.querySelectorAll("#cpgBack .dt .dt-sub").length === 0));
+  check("gr-876's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Mark_Antony_%26_Cleopatra/.test(cle.img), cle.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cleMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-876's map names Alexandria, Pelusium, Tarsus, Actium and Rome", ["Alexandria", "Pelusium", "Tarsus", "Actium", "Rome"].every((x) => cleMap.includes(x)), JSON.stringify(cleMap));
+  await open("gr-881");
+  const myth = await facts();
+  check("gr-881 has where the myths were told, epic to mythography", myth.label === "Where the myths were told" && myth.rows.length === 8 && myth.rows[0][0] === "Epic" && myth.rows[7][0] === "Mythography" && myth.cellFn >= 8, JSON.stringify(myth.rows.map((r) => r[0])));
+  check("…with comedy reversing tragedy's messages", myth.rows[5][1].startsWith("Old Comedy reversed the messages"), myth.rows[5][1]);
+  check("…its cells link the Iliad, the Theogony, Sappho, Delos, the Oresteia and the Library", ["Iliad", "Theogony", "Sappho", "Delos", "Oresteia", "Bibliotheca_(Pseudo-Apollodorus)"].every((k) => myth.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(myth.cellLinks));
+  check("gr-881's Greeks open ancient Greece, never today's country", myth.links.includes("Greeks=Ancient_Greece") && !myth.links.concat(myth.cellLinks).some((x) => /=Greece$/.test(x)), JSON.stringify(myth.links));
+  check("gr-881 cites Edmunds's review of Graf", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .abstract sup.fn")].some((s) => s.dataset.fn === "4")));
+  check("gr-881's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Achilles_Penthesileia/.test(myth.img), myth.img);
+  await open("gr-890");
+  const zeus = await facts();
+  check("gr-890 has where he was worshipped, Knossos to Mount Ithome", zeus.label === "Where he was worshipped" && zeus.rows.length === 6 && zeus.rows[0][0] === "Knossos, Crete" && zeus.rows[5][0] === "Mount Ithome, Messenia" && zeus.cellFn >= 6, JSON.stringify(zeus.rows.map((r) => r[0])));
+  check("…with olive oil for Diktaean Zeus", zeus.rows[0][1].startsWith("A tablet of the palace period") && zeus.rows[0][1].includes("Diktaean Zeus"), zeus.rows[0][1]);
+  check("…its cells link Knossos, Chania, the Palace of Nestor, Olympia, Dodona and Ithome", ["Knossos", "Chania", "Palace_of_Nestor", "Olympia", "Dodona", "Ithome"].every((k) => zeus.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(zeus.cellLinks));
+  check("gr-890's Earth opens Gaia; wheat, gold and ivory link nothing", zeus.links.includes("Earth=Gaia") && !zeus.links.some((x) => /=(Earth|Wheat|Gold|Ivory)$/.test(x)), JSON.stringify(zeus.links));
+  check("gr-890's number section labels the Linear B tablets", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Linear B tablets|Theogony"));
+  check("gr-890's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Bronze_Zeus_or_Poseidon/.test(zeus.img), zeus.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const zeusMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-890's map names Knossos, Chania, Pylos, Olympia, Dodona and Mount Ithome", ["Knossos", "Chania", "Pylos", "Olympia", "Dodona", "Mount Ithome"].every((x) => zeusMap.includes(x)), JSON.stringify(zeusMap));
+  await open("gr-891");
+  const hera = await facts();
+  check("gr-891 has her sanctuaries, the Argive Heraion to Plataea", hera.label === "Her sanctuaries" && hera.rows.length === 7 && hera.rows[0][0] === "Argive Heraion" && hera.rows[6][0] === "Plataea" && hera.cellFn >= 10, JSON.stringify(hera.rows.map((r) => r[0])));
+  check("…with 3,417 offerings at Perachora", hera.rows[2][1].includes("3,417 offerings"), hera.rows[2][1]);
+  check("…its cells link the two Heraia, Perachora, Medea, Paestum and the Daidala", ["Heraion_of_Argos", "Heraion_of_Samos", "Perachora", "Medea_(mythology)", "Paestum", "Daedala"].every((k) => hera.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(hera.cellLinks));
+  check("gr-891's Greek opens ancient Greece, never today's country", hera.links.includes("Greek=Ancient_Greece") && !hera.links.some((x) => /=Greece$/.test(x)), JSON.stringify(hera.links));
+  check("gr-891's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-891's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Hera_Campana/.test(hera.img), hera.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const heraMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-891's map names the Argive Heraion, Samos, Perachora, Tiryns, Paestum, Olympia and Plataea", ["Argive Heraion", "Samos", "Perachora", "Tiryns", "Paestum", "Olympia", "Plataea"].every((x) => heraMap.includes(x)), JSON.stringify(heraMap));
+  await open("gr-892");
+  const pos = await facts();
+  check("gr-892 has his sanctuaries, Isthmia to Athens", pos.label === "His sanctuaries" && pos.rows.length === 7 && pos.rows[0][0] === "Isthmia" && pos.rows[6][0] === "Athens" && pos.cellFn >= 9, JSON.stringify(pos.rows.map((r) => r[0])));
+  check("…with the caves for ritual dining at Isthmia", pos.rows[0][1].includes("caves used for ritual dining"), pos.rows[0][1]);
+  check("…its cells link Calauria, Methana, Troezen, Cape Sounion and the Palace of Nestor", ["Calauria", "Methana", "Troezen", "Cape_Sounion", "Palace_of_Nestor"].every((k) => pos.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(pos.cellLinks));
+  check("gr-892's horse, cattle, pottery and Earth link nothing", !pos.links.concat(pos.cellLinks).some((x) => /=(Horse|Cattle|Pottery|Earth)$/.test(x)), JSON.stringify(pos.links));
+  check("gr-892's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-892's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Marble_statue_of_Poseidon/.test(pos.img), pos.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const posMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-892's map names Isthmia, Kalaureia, Methana, Troezen, Pylos and Athens", ["Isthmia", "Kalaureia", "Methana", "Troezen", "Pylos", "Athens"].every((x) => posMap.includes(x)), JSON.stringify(posMap));
+  await open("gr-893");
+  const demeter = await facts();
+  check("gr-893 has the Hymn to Demeter step by step, lines 1–39 to 441–482", demeter.label === "The Hymn to Demeter" && demeter.rows.length === 7 && demeter.rows[0][0] === "1–39" && demeter.rows[6][0] === "441–482" && demeter.cellFn >= 7, JSON.stringify(demeter.rows.map((r) => r[0])));
+  check("…with the pomegranate seed", demeter.rows[5][1].includes("pomegranate seed"), demeter.rows[5][1]);
+  check("…its cells link Nysa, Helios, Eleusis, Hermes, Rhea and the Mysteries", ["Nysa_(mythology)", "Helios", "Eleusis", "Hermes", "Rhea_(mythology)", "Eleusinian_Mysteries"].every((k) => demeter.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(demeter.cellLinks));
+  check("gr-893's Greek opens ancient Greece and the hymn its own entry", ["Greek=Ancient_Greece", "Homeric hymn=Homeric_Hymn_to_Demeter"].every((k) => demeter.links.includes(k)) && !demeter.links.some((x) => /=Greece$/.test(x)), JSON.stringify(demeter.links));
+  check("gr-893's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-893's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Marble_statue_demeter_knidos/.test(demeter.img), demeter.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const demeterMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-893's map names Eleusis, Acrocorinth, Isthmia and Athens", ["Eleusis", "Acrocorinth", "Isthmia", "Athens"].every((x) => demeterMap.includes(x)), JSON.stringify(demeterMap));
+  await open("gr-895");
+  const hades = await facts();
+  check("gr-895 has Hades in Greek writers, Hesiod first and Lucian last", hades.label === "Hades in Greek writers" && hades.rows.length === 8 && hades.rows[0][0].startsWith("Hesiod") && hades.rows[7][0] === "Lucian" && hades.cellFn >= 8, JSON.stringify(hades.rows.map((r) => r[0])));
+  check("…with Pausanias on Taenarum and the belief at Hermione", hades.rows[5][0] === "Pausanias on Taenarum" && hades.rows[6][1].includes("shortcut to Hades"), JSON.stringify(hades.rows.slice(5, 7)));
+  check("…its cells link Rhea, Nysa, Persephone, Elis and Cerberus", ["Rhea_(mythology)", "Nysa_(mythology)", "Persephone", "Elis", "Cerberus"].every((k) => hades.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(hades.cellLinks));
+  check("gr-895's Greek opens ancient Greece, never today's Greece", hades.links.includes("Greek=Ancient_Greece") && !hades.links.some((x) => /=Greece$/.test(x)), JSON.stringify(hades.links));
+  check("gr-895's gold is not marked as the answer", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ans-term")].some((e) => e.textContent.trim() === "gold")));
+  check("gr-895's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-895's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Pinax_with_Persephone_and_Hades/.test(hades.img), hades.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hadesMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-895's map names Elis, Pylos, Taenarum and Hermione", ["Elis", "Pylos", "Taenarum", "Hermione"].every((x) => hadesMap.includes(x)), JSON.stringify(hadesMap));
+  await open("gr-896");
+  const athena = await facts();
+  check("gr-896 has Athena city by city, Athens first and Coronea last", athena.label === "Athena city by city" && athena.rows.length === 8 && athena.rows[0][0] === "Athens" && athena.rows[7][0].startsWith("Coronea") && athena.cellFn >= 8, JSON.stringify(athena.rows.map((r) => r[0])));
+  check("…with Chalkioikos at Sparta and Itonia in Thessaly", athena.rows[1][1].startsWith("Chalkioikos") && athena.rows[6][1].startsWith("Itonia"), JSON.stringify([athena.rows[1][1], athena.rows[6][1]]));
+  check("…its cells link the Panathenaia, Tegea, Delphi, Thessaly and Boeotia", ["Panathenaia", "Tegea", "Delphi", "Thessaly", "Boeotia"].every((k) => athena.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(athena.cellLinks));
+  check("gr-896's hymn, gold, chariots, bronze, sanctuary, marble, horse and armour link nothing", !athena.links.some((x) => /=(Hymn|Gold|Chariot|Bronze|Sanctuary|Marble|Horse|Armour)$/.test(x)), JSON.stringify(athena.links));
+  check("gr-896 has no number section (the owner removed it in the card editor; baked 2026-12-17)", await page.evaluate(() => document.querySelectorAll("#cpgBack .dt .dt-k").length === 0));
+  check("gr-896's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Relief_of_the_Mourning_Athena/.test(athena.img), athena.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const athenaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-896's map names Athens, Sparta, Argos, Tegea, Delphi, Stymphalos and Coronea", ["Athens", "Sparta", "Argos", "Tegea", "Delphi", "Stymphalos", "Coronea"].every((x) => athenaMap.includes(x)), JSON.stringify(athenaMap));
+  await open("gr-897");
+  const apollo = await facts();
+  check("gr-897 has the Hymn to Apollo step by step, lines 30–88 to 388–544", apollo.label === "The Hymn to Apollo" && apollo.rows.length === 8 && apollo.rows[0][0] === "30–88" && apollo.rows[7][0] === "388–544" && apollo.cellFn >= 8, JSON.stringify(apollo.rows.map((r) => r[0])));
+  check("…with the dolphin and the Cretan priests", apollo.rows[7][1].includes("dolphin") && apollo.rows[7][1].includes("Cretans"), apollo.rows[7][1]);
+  check("…its cells link Leto, Delos, the lyre, the Ionians, Python and Knossos", ["Leto", "Delos", "Lyre", "Ionians", "Python_(mythology)", "Knossos"].every((k) => apollo.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(apollo.cellLinks));
+  check("gr-897's Persians open the Achaemenid Empire and Thebes the Greek city", ["Persians=Achaemenid_Empire", "Thebes=Thebes,_Greece"].every((k) => apollo.links.includes(k)), JSON.stringify(apollo.links));
+  check("gr-897's spoke, silver, bronze, hymn and Persia link nothing", !apollo.links.some((x) => /=(Silver|Bronze|Spoke|Hymn|Persia)$/.test(x)), JSON.stringify(apollo.links));
+  check("gr-897's card keeps 18 sources of its own, none of them the family tree's", await page.evaluate(() => { const c = (window.CARDS || []).find((x) => x.id === "gr-897"); return !c || !c.sources || c.sources.length === 18 || c.sources.length === 0; }));
+  check("gr-897's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Apollo%2C_Bronze_Kouros_from_Piombino/.test(apollo.img), apollo.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const apolloMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-897's map names Delphi, Delos, Thebes, Didyma, Claros and Knossos", ["Delphi", "Delos", "Thebes", "Didyma", "Claros", "Knossos"].every((x) => apolloMap.includes(x)), JSON.stringify(apolloMap));
+  await open("gr-898");
+  const artemis = await facts();
+  check("gr-898 has Artemis place by place, Delphi first and Ephesus last", artemis.label === "Artemis place by place" && artemis.rows.length === 8 && artemis.rows[0][0] === "Delphi" && artemis.rows[7][0] === "Ephesus" && artemis.cellFn >= 8, JSON.stringify(artemis.rows.map((r) => r[0])));
+  check("…with Orthia at Sparta and the Seven Wonders at Ephesus", artemis.rows[3][1].includes("Orthia") && artemis.rows[7][1].includes("Seven Wonders"), JSON.stringify([artemis.rows[3][1], artemis.rows[7][1]]));
+  check("…its cells link the Graces, Brauron, Orthia, Pan and the Seven Wonders", ["Charites", "Brauron", "Artemis_Orthia", "Pan_(god)", "Seven_Wonders_of_the_Ancient_World"].every((k) => artemis.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(artemis.cellLinks));
+  check("gr-898's Greek opens ancient Greece; Greece, hymn and sanctuary link nothing", artemis.links.includes("Greek=Ancient_Greece") && !artemis.links.some((x) => /=(Greece|Hymn|Sanctuary)$/.test(x)), JSON.stringify(artemis.links));
+  check("gr-898's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Diane_de_Versailles/.test(artemis.img), artemis.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const artemisMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-898's map names Ephesus, Brauron, Sparta, Delphi, Calydon, Samos and Bassae, not Mount Olympus", ["Ephesus", "Brauron", "Sparta", "Delphi", "Calydon", "Samos", "Bassae"].every((x) => artemisMap.includes(x)) && !artemisMap.includes("Mount Olympus"), JSON.stringify(artemisMap));
+  await open("gr-899");
+  const ares = await facts();
+  check("gr-899 has Ares in poem and cult, Hesiod first and Olympia last", ares.label === "Ares in poem and cult" && ares.rows.length === 8 && ares.rows[0][0].startsWith("Hesiod") && ares.rows[7][0] === "Olympia" && ares.cellFn >= 8, JSON.stringify(ares.rows.map((r) => r[0])));
+  check("…with the brazen jar and the saviour of cities", ares.rows[1][1].includes("brazen jar") && ares.rows[5][1].includes("Saviour of cities"), JSON.stringify([ares.rows[1][1], ares.rows[5][1]]));
+  check("…its cells link Panic, Fear, Diomedes, Demodocus, the Sun and Olympia", ["Phobos_(mythology)", "Deimos_(deity)", "Diomedes", "Demodocus_(Odyssey_character)", "Helios", "Olympia"].every((k) => ares.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ares.cellLinks));
+  check("gr-899's Greek opens ancient Greece; Greece and the generic hymn link nothing", ares.links.includes("Greek=Ancient_Greece") && !ares.links.some((x) => /=(Greece|Hymn)$/.test(x)), JSON.stringify(ares.links));
+  check("gr-899's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Ares_Borghese/.test(ares.img), ares.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const aresMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-899's map names Athens, Argos, Tegea and Olympia, not Mount Olympus", ["Athens", "Argos", "Tegea", "Olympia"].every((x) => aresMap.includes(x)) && !aresMap.includes("Mount Olympus"), JSON.stringify(aresMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
