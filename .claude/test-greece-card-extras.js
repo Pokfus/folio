@@ -114,6 +114,8 @@
         the 960px picture.
      gr-876 (Cleopatra VII): her life as a table, the birth first; the number section four rows, the birth now in the prose; Actium the battle
         and Alexander Helios hand-linked; Alexandria with Pelusium, Tarsus, Actium and Rome; the 960px picture.
+     gr-881 (Greek mythology): where the myths were told as a table, epic to mythography; Edmunds's review of Graf, uncited before, now cited;
+        the Greeks open ancient Greece, never today's country; no map, an idea; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -687,6 +689,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const cleMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-876's map names Alexandria, Pelusium, Tarsus, Actium and Rome", ["Alexandria", "Pelusium", "Tarsus", "Actium", "Rome"].every((x) => cleMap.includes(x)), JSON.stringify(cleMap));
+  await open("gr-881");
+  const myth = await facts();
+  check("gr-881 has where the myths were told, epic to mythography", myth.label === "Where the myths were told" && myth.rows.length === 8 && myth.rows[0][0] === "Epic" && myth.rows[7][0] === "Mythography" && myth.cellFn >= 8, JSON.stringify(myth.rows.map((r) => r[0])));
+  check("…with comedy reversing tragedy's messages", myth.rows[5][1].startsWith("Old Comedy reversed the messages"), myth.rows[5][1]);
+  check("…its cells link the Iliad, the Theogony, Sappho, Delos, the Oresteia and the Library", ["Iliad", "Theogony", "Sappho", "Delos", "Oresteia", "Bibliotheca_(Pseudo-Apollodorus)"].every((k) => myth.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(myth.cellLinks));
+  check("gr-881's Greeks open ancient Greece, never today's country", myth.links.includes("Greeks=Ancient_Greece") && !myth.links.concat(myth.cellLinks).some((x) => /=Greece$/.test(x)), JSON.stringify(myth.links));
+  check("gr-881 cites Edmunds's review of Graf", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .abstract sup.fn")].some((s) => s.dataset.fn === "4")));
+  check("gr-881's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Achilles_Penthesileia/.test(myth.img), myth.img);
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
