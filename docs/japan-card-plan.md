@@ -1252,14 +1252,14 @@ that comes to hand.
 ### The Occupation — `jp-occupation`
 
     jp-771  Occupation of Japan
-    jp-772  Douglas MacArthur and SCAP
-    jp-773  The surrender and the arrival of the Occupation
-    jp-774  The decision to keep the emperor
+    jp-772  Douglas MacArthur
+    jp-773  Japanese Instrument of Surrender
+    jp-774  symbol emperor system
     jp-775  Humanity Declaration
     jp-776  International Military Tribunal for the Far East
-    jp-777  The Tokyo trial and its critics
-    jp-778  The purge of wartime leaders
-    jp-779  Demilitarisation
+    jp-777  Radhabinod Pal
+    jp-778  Occupation purge
+    jp-779  Shinto Directive
     jp-780  Constitution of Japan
     jp-781  Article 9 of the Japanese Constitution
     jp-782  How the postwar constitution was written

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T22:53Z",
+ "generated": "2026-12-17T23:24Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10136,
-  "redirect-broader": 975,
-  "redirect-variant": 561,
+  "ok": 10145,
+  "redirect-broader": 974,
+  "redirect-variant": 560,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1161,
+  "none": 1164,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -104271,6 +104271,90 @@
    "answer": "Japan–Korea Treaty of 1876",
    "title": "Japan–Korea Treaty of 1876",
    "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1876",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-771": {
+   "answer": "Occupation of Japan",
+   "title": "Occupation of Japan",
+   "url": "https://en.wikipedia.org/wiki/Occupation_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-772": {
+   "answer": "Douglas MacArthur",
+   "title": "Douglas MacArthur",
+   "url": "https://en.wikipedia.org/wiki/Douglas_MacArthur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-773": {
+   "answer": "Japanese Instrument of Surrender",
+   "title": "Japanese Instrument of Surrender",
+   "url": "https://en.wikipedia.org/wiki/Japanese_Instrument_of_Surrender",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-774": {
+   "answer": "symbol emperor system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emperor system",
+    "Naruhito",
+    "Emperor of Japan",
+    "List of emperors of Japan",
+    "Hirohito"
+   ]
+  },
+  "jp-775": {
+   "answer": "Humanity Declaration",
+   "title": "Humanity Declaration",
+   "url": "https://en.wikipedia.org/wiki/Humanity_Declaration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-776": {
+   "answer": "International Military Tribunal for the Far East",
+   "title": "International Military Tribunal for the Far East",
+   "url": "https://en.wikipedia.org/wiki/International_Military_Tribunal_for_the_Far_East",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-777": {
+   "answer": "Radhabinod Pal",
+   "title": "Radhabinod Pal",
+   "url": "https://en.wikipedia.org/wiki/Radhabinod_Pal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-778": {
+   "answer": "Occupation purge",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Purge (occupied Japan)",
+    "Red Purge",
+    "Occupation of Japan",
+    "Purge",
+    "Japanese occupation of Singapore"
+   ]
+  },
+  "jp-779": {
+   "answer": "Shinto Directive",
+   "title": "Shinto Directive",
+   "url": "https://en.wikipedia.org/wiki/Shinto_Directive",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-780": {
+   "answer": "Constitution of Japan",
+   "title": "Constitution of Japan",
+   "url": "https://en.wikipedia.org/wiki/Constitution_of_Japan",
    "via": "glossary",
    "status": "ok"
   }
