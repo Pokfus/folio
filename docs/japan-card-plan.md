@@ -1226,16 +1226,16 @@ that comes to hand.
     jp-748  Fall of Singapore
     jp-749  Japanese occupation of Southeast Asia
     jp-750  Battle of Midway
-    jp-751  The turn of the Pacific war
+    jp-751  Absolute National Defence Sphere
     jp-752  Guadalcanal campaign
-    jp-753  The Japanese war economy
-    jp-754  Wartime mobilisation of Japanese society
-    jp-755  Women and the wartime home front
-    jp-756  Rationing and daily life in wartime Japan
-    jp-757  Japanese wartime propaganda
-    jp-758  Student mobilisation and the last drafts
+    jp-753  Ministry of Munitions
+    jp-754  Tonarigumi
+    jp-755  Greater Japan Women’s Association
+    jp-756  Food Control Act
+    jp-757  National Spiritual Mobilization Movement
+    jp-758  Gakuto shutsujin
     jp-759  Battle of Leyte Gulf
-    jp-760  Kamikaze attacks
+    jp-760  Kamikaze
     jp-761  Battle of Iwo Jima
     jp-762  Battle of Okinawa
     jp-763  Civilian deaths on Okinawa

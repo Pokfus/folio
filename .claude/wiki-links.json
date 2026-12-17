@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T23:43Z",
+ "generated": "2026-12-17T23:45Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10186,
+  "ok": 10192,
   "redirect-broader": 977,
   "redirect-variant": 561,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1179,
+  "none": 1183,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -104866,6 +104866,102 @@
    "answer": "Battle of Midway",
    "title": "Battle of Midway",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-751": {
+   "answer": "Absolute National Defence Sphere",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan",
+    "Russo-Japanese War",
+    "Kokkashugi",
+    "Japanese war crimes",
+    "Azad Hind"
+   ]
+  },
+  "jp-752": {
+   "answer": "Guadalcanal campaign",
+   "title": "Guadalcanal campaign",
+   "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-753": {
+   "answer": "Ministry of Munitions",
+   "title": "Ministry of Munitions (Japan)",
+   "url": "https://en.wikipedia.org/wiki/Ministry_of_Munitions_(Japan)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-754": {
+   "answer": "Tonarigumi",
+   "title": "Tonarigumi",
+   "url": "https://en.wikipedia.org/wiki/Tonarigumi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-755": {
+   "answer": "Greater Japan Women’s Association",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Women in Japan",
+    "Japan Football Association",
+    "Japan",
+    "Pornography in Japan",
+    "Homosexuality in Japan"
+   ]
+  },
+  "jp-756": {
+   "answer": "Food Control Act",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Criticism of the Food and Drug Administration",
+    "Food safety",
+    "Immigration Act of 1924",
+    "Tosa (dog breed)",
+    "Rice production in Japan"
+   ]
+  },
+  "jp-757": {
+   "answer": "National Spiritual Mobilization Movement",
+   "title": "National Spiritual Mobilization Movement",
+   "url": "https://en.wikipedia.org/wiki/National_Spiritual_Mobilization_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-758": {
+   "answer": "Gakuto shutsujin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "2.43: Seiin High School Boys Volleyball Team",
+    "Otohiko Hara",
+    "2020 in Japanese music"
+   ]
+  },
+  "jp-759": {
+   "answer": "Battle of Leyte Gulf",
+   "title": "Battle of Leyte Gulf",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-760": {
+   "answer": "Kamikaze",
+   "title": "Kamikaze",
+   "url": "https://en.wikipedia.org/wiki/Kamikaze",
    "via": "glossary",
    "status": "ok"
   }

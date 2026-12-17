@@ -16254,7 +16254,11 @@ window.GLOSSARY = {
 "Asian_Women's_Fund": "",
 "Nanshin-ron": "",
 "ABCD_Encirclement": "",
-"Japanese_occupation_of_Southeast_Asia": ""
+"Japanese_occupation_of_Southeast_Asia": "",
+"Dai_Nippon_fujinkai": "",
+"Food_Control_Act": "",
+"National_Spiritual_Mobilization_Movement": "",
+"Gakuto_shutsujin": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -35045,7 +35049,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Asian_Women's_Fund": ["Asian Women's Fund","AWF"],
 "Nanshin-ron": ["Nanshin-ron","nanshin-ron","southern advance doctrine"],
 "ABCD_Encirclement": ["ABCD encirclement","ABCD line","ABCD hōimō","ABCD houimou"],
-"Japanese_occupation_of_Southeast_Asia": ["Japanese occupation of Southeast Asia"]
+"Japanese_occupation_of_Southeast_Asia": ["Japanese occupation of Southeast Asia"],
+"Dai_Nippon_fujinkai": ["Greater Japan Women’s Association","Greater Japan Women's Association","Dai Nippon Fujinkai","Great Japan Women’s Association"],
+"Food_Control_Act": ["Staple Food Control Act","Food Control Law"],
+"National_Spiritual_Mobilization_Movement": ["Kokumin Seishin Sōdōin Undō","Kokumin Seishin Sodoin Undo","National Spiritual Mobilisation Movement"],
+"Gakuto_shutsujin": ["gakuto shutsujin","Gakuto Shutsujin","student mobilisation of 1943"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51657,7 +51665,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Asian_Women's_Fund": ["institution","history","japan","korea","women"],
 "Nanshin-ron": ["concept","history","japan","showa","imperialism"],
 "ABCD_Encirclement": ["concept","history","japan","showa","diplomacy"],
-"Japanese_occupation_of_Southeast_Asia": ["event","history","japan","showa","occupation","southeast asia"]
+"Japanese_occupation_of_Southeast_Asia": ["event","history","japan","showa","occupation","southeast asia"],
+"Dai_Nippon_fujinkai": ["institution","history","japan","women","showa"],
+"Food_Control_Act": ["text","history","japan","food","law"],
+"National_Spiritual_Mobilization_Movement": ["event","history","japan","propaganda","showa"],
+"Gakuto_shutsujin": ["event","history","japan","education","showa"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
