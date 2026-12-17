@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T23:38Z",
+ "generated": "2026-12-17T23:40Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10161,
+  "ok": 10169,
   "redirect-broader": 977,
   "redirect-variant": 560,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1175,
+  "none": 1177,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -104629,6 +104629,90 @@
     "Liberal Party (Japan, 1881)",
     "Concordia Association"
    ]
+  },
+  "jp-721": {
+   "answer": "Korean independence movement",
+   "title": "Korean independence movement",
+   "url": "https://en.wikipedia.org/wiki/Korean_independence_movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-722": {
+   "answer": "Karafuto Prefecture",
+   "title": "Karafuto Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Karafuto_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-723": {
+   "answer": "South Seas Mandate",
+   "title": "South Seas Mandate",
+   "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-724": {
+   "answer": "Japanese diaspora",
+   "title": "Japanese diaspora",
+   "url": "https://en.wikipedia.org/wiki/Japanese_diaspora",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-725": {
+   "answer": "Japanese settlement in Manchuria",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japanese settlers in Manchuria",
+    "Manchukuo",
+    "South Manchuria Railway",
+    "Soviet–Japanese War",
+    "Outer Manchuria"
+   ]
+  },
+  "jp-726": {
+   "answer": "economy of Manchukuo",
+   "title": "Economy of Manchukuo",
+   "url": "https://en.wikipedia.org/wiki/Economy_of_Manchukuo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-727": {
+   "answer": "colonial modernity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean collaborators with the Empire of Japan",
+    "Korea under Japanese rule",
+    "Ethnic nationalism in Japan",
+    "Japan",
+    "Japanese influence on Korean culture"
+   ]
+  },
+  "jp-728": {
+   "answer": "Battle of Wuhan",
+   "title": "Battle of Wuhan",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Wuhan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-729": {
+   "answer": "Battle of Shanghai",
+   "title": "Battle of Shanghai",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Shanghai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-730": {
+   "answer": "Nanjing Massacre",
+   "title": "Nanjing Massacre",
+   "url": "https://en.wikipedia.org/wiki/Nanjing_Massacre",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

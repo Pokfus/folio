@@ -16242,7 +16242,14 @@ window.GLOSSARY = {
 "Korean_Education_Ordinance": "",
 "Sōshi-kaimei": "",
 "Forced_labor_of_Koreans_in_Imperial_Japan": "",
-"Kyōwakai_(Japan)": ""
+"Kyōwakai_(Japan)": "",
+"Korean_independence_movement": "",
+"Karafuto_Prefecture": "",
+"South_Seas_Mandate": "",
+"Japanese_diaspora": "",
+"Japanese_settlers_in_Manchuria": "",
+"Economy_of_Manchukuo": "",
+"Colonial_modernity": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23901,7 +23908,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Korean_Education_Ordinance": "1911–1945",
 "Sōshi-kaimei": "1940",
 "Forced_labor_of_Koreans_in_Imperial_Japan": "1939–1945",
-"Kyōwakai_(Japan)": "1939–1944"
+"Kyōwakai_(Japan)": "1939–1944",
+"Korean_independence_movement": "1910–1945",
+"Karafuto_Prefecture": "1905–1945",
+"South_Seas_Mandate": "1920–1944",
+"Economy_of_Manchukuo": "1932–1945"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35013,7 +35024,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Korean_Education_Ordinance": ["Korean Education Ordinance","Chōsen Education Ordinance","Chosen Education Ordinance","Chōsen kyōikurei"],
 "Sōshi-kaimei": ["Soshi-kaimei","Sōshi kaimei","Soshi kaimei"],
 "Forced_labor_of_Koreans_in_Imperial_Japan": ["Korean forced labour","Korean forced labor"],
-"Kyōwakai_(Japan)": ["Kyōwakai","Kyowakai","Central Kyōwakai","Chūō Kyōwakai"]
+"Kyōwakai_(Japan)": ["Kyōwakai","Kyowakai","Central Kyōwakai","Chūō Kyōwakai"],
+"Karafuto_Prefecture": ["Karafuto","Karafuto-chō","Karafuto-cho"],
+"South_Seas_Mandate": ["Nan'yō","Nanyo","Nan’yō"],
+"Japanese_diaspora": ["Japanese emigration"],
+"Japanese_settlers_in_Manchuria": ["Japanese settlement in Manchuria"],
+"Economy_of_Manchukuo": ["economy of Manchukuo","Manchukuo economy"],
+"Colonial_modernity": ["colonial modernity"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51613,7 +51630,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Korean_Education_Ordinance": ["text","history","korea","japan","education"],
 "Sōshi-kaimei": ["practice","history","korea","japan","colonialism"],
 "Forced_labor_of_Koreans_in_Imperial_Japan": ["event","history","korea","japan","labour"],
-"Kyōwakai_(Japan)": ["institution","history","japan","korea"]
+"Kyōwakai_(Japan)": ["institution","history","japan","korea"],
+"Korean_independence_movement": ["event","history","korea","japan","colonialism"],
+"Karafuto_Prefecture": ["place","history","japan","sakhalin","colonialism"],
+"South_Seas_Mandate": ["place","history","japan","pacific","colonialism"],
+"Japanese_diaspora": ["people","history","japan","emigration"],
+"Japanese_settlers_in_Manchuria": ["people","history","japan","manchuria","emigration"],
+"Economy_of_Manchukuo": ["concept","history","japan","manchuria","economics"],
+"Colonial_modernity": ["concept","history","colonialism","historiography"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

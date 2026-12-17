@@ -1193,14 +1193,14 @@ that comes to hand.
     jp-718  Sōshi-kaimei
     jp-719  Korean forced labour
     jp-720  Kyōwakai
-    jp-721  The Korean independence movement
+    jp-721  Korean independence movement
     jp-722  Karafuto Prefecture
     jp-723  South Seas Mandate
-    jp-724  Japanese emigration and settler communities
+    jp-724  Japanese diaspora
     jp-725  Japanese settlement in Manchuria
-    jp-726  The Manchukuo economy
-    jp-727  The argument about colonial development
-    jp-728  The stalemate in China
+    jp-726  economy of Manchukuo
+    jp-727  colonial modernity
+    jp-728  Battle of Wuhan
     jp-729  Battle of Shanghai
     jp-730  Nanjing Massacre
     jp-731  The evidence and the range of estimates for Nanjing
