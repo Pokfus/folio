@@ -217,6 +217,8 @@ live-site-only. Adopted/loaded overlays pass through `normalizeAdminEdits()` (us
 `applyAdminEdits`) and **must list every overlay key — `mission` was once missing from the load path, silently dropping
 Mission-page edits on reload**. **Hygiene:** after baking the overlay into `data.js`/`glossary.js`/`timeline.js` and
 deploying, reset `content_overrides.data` to `{}` (Table Editor) so a stale cloud overlay can't shadow the newer shipped files.
+**Since 2026-12-17 card field edits are not in the row at all**: `cards` / `cardTimeline` are saved to the card files through
+`/api/admin-save` and are neither published nor adopted (`overlayForCloud` / `overlayFromCloud`; docs/admin-editor.md "Save to the card files").
 · **AN OVERLAY DELTA IS KEYED BY ID, SO RENUMBERING IDS SILENTLY REPOINTS EVERY EDIT** (Aug 2026, on a bug
 report: "some cards in the World History collection are getting their background sections mixed up with
 those of other cards"). The key is the ONLY thing joining an edit to its subject, and it lives in a

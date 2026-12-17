@@ -14,4 +14,10 @@ The site fetches nothing from the excluded places (checked 2026-12-05: their nam
 Build command `sh .cloudflare/build.sh`, Build output directory `dist`. Until it is set, the script does nothing and Pages keeps
 publishing the root. After it is set, check that `https://folio.study/CLAUDE.md` answers 404 and the site loads.
 
+**`functions/` (2026-12-17)**: Pages reads Pages Functions from `functions/` at the **repository root**, whatever the build
+output directory is, bundles them and writes `_routes.json` itself, so only `/api/admin-save` runs a Worker and every other
+path stays a static file. `build.sh` leaves `functions/` out of `dist/` (and fails if it appears there), so the function's
+source is never served. The function imports `admin/card-lines.js`, which DOES ship (the admin editor loads it). Its one
+secret, `GITHUB_TOKEN`, lives only in the Pages settings (docs/admin-editor.md "Save to the card files").
+
 `dist/` is git-ignored. To try it locally: `sh .cloudflare/build.sh`, then serve `dist/`.
