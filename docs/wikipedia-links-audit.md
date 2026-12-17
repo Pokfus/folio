@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9779 | the title is the article |
-| `redirect-variant` | 532 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 127 | chosen from a disambiguation page by hint words — listed below |
-| `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 924 | redirected to a differently named article — listed below, a glance each |
+| `ok` | 9886 | the title is the article |
+| `redirect-variant` | 542 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
+| `search-match` | 11 | a search hit with the answer's words in another order — listed below |
+| `redirect-broader` | 947 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 204 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 160 | only a disambiguation page; no link could be chosen |
-| `none` | 1037 | nothing matched; no link |
+| `none` | 1104 | nothing matched; no link |
 
-**11379 of 12785 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11511 of 12985 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (924)
+## Redirected to a differently named article — check each (947)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -479,6 +479,16 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-305` **Ise Grand Shrine** → [Ise Shrine](https://en.wikipedia.org/wiki/Ise_Shrine) (from `Ise Grand Shrine`)
 - `jp-341` **Iwami Ginzan** → [Iwami Ginzan Silver Mine](https://en.wikipedia.org/wiki/Iwami_Ginzan_Silver_Mine) (from `Iwami Ginzan`)
 - `jp-364` **Twenty-Six Martyrs of Japan** → [26 Martyrs of Japan](https://en.wikipedia.org/wiki/26_Martyrs_of_Japan) (from `Twenty-Six Martyrs of Japan`)
+- `jp-418` **hansatsu** → [Scrip of Edo period Japan](https://en.wikipedia.org/wiki/Scrip_of_Edo_period_Japan) (from `Hansatsu`)
+- `jp-422` **tenryo** → [Tokugawa shogunate](https://en.wikipedia.org/wiki/Tokugawa_shogunate) (from `Tenryo`)
+- `jp-428` **shinokosho** → [Four occupations](https://en.wikipedia.org/wiki/Four_occupations) (from `Shinōkōshō`)
+- `jp-430` **fudasashi** → [Rice broker](https://en.wikipedia.org/wiki/Rice_broker) (from `Fudasashi`)
+- `jp-445` **Pax Tokugawa** → [Edo period](https://en.wikipedia.org/wiki/Edo_period) (from `Pax Tokugawa`)
+- `jp-467` **Gokaido** → [Edo Five Routes](https://en.wikipedia.org/wiki/Edo_Five_Routes) (from `Gokaido`)
+- `jp-487` **Kitagawa Utamaro** → [Utamaro](https://en.wikipedia.org/wiki/Utamaro) (from `Kitagawa Utamaro`)
+- `jp-488` **Tōshūsai Sharaku** → [Sharaku](https://en.wikipedia.org/wiki/Sharaku) (from `Tōshūsai Sharaku`)
+- `jp-489` **Katsushika Hokusai** → [Hokusai](https://en.wikipedia.org/wiki/Hokusai) (from `Katsushika Hokusai`)
+- `jp-491` **Utagawa Hiroshige** → [Hiroshige](https://en.wikipedia.org/wiki/Hiroshige) (from `Utagawa Hiroshige`)
 - `ko-002` **Korean Peninsula** → [Korea](https://en.wikipedia.org/wiki/Korea) (from `Korean Peninsula`)
 - `ko-005` **Changma** → [East Asian rainy season](https://en.wikipedia.org/wiki/East_Asian_rainy_season) (from `Changma`)
 - `ko-014` **West Liao River** → [Xiliao River](https://en.wikipedia.org/wiki/Xiliao_River) (from `West Liao River`)
@@ -968,8 +978,21 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-972` **crimes against peace** → [Crime of aggression](https://en.wikipedia.org/wiki/Crime_of_aggression) (from `Crimes against peace`)
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
+- `ko-305` **Gukjagam** → [Kukchagam](https://en.wikipedia.org/wiki/Kukchagam) (from `Gukjagam`)
+- `ko-306` **Gaegyeong** → [Kaesong](https://en.wikipedia.org/wiki/Kaesong) (from `Gaegyeong`)
+- `ko-310` **Battle of Gwiju** → [Battle of Kuju](https://en.wikipedia.org/wiki/Battle_of_Kuju) (from `Battle of Gwiju`)
+- `ko-313` **Gyeongwon Yi clan** → [Incheon Lee clan](https://en.wikipedia.org/wiki/Incheon_Lee_clan) (from `Gyeongwon Yi clan`)
+- `ko-321` **baekjeong** → [Paekchŏng](https://en.wikipedia.org/wiki/Paekch%C5%8Fng) (from `Baekjeong`)
+- `ko-331` **Mun Ik-jeom** → [Mun Ikchŏm](https://en.wikipedia.org/wiki/Mun_Ikch%C5%8Fm) (from `Mun Ik-jeom`)
+- `ko-332` **Namgyeong** → [Names of Seoul](https://en.wikipedia.org/wiki/Names_of_Seoul) (from `Namgyeong`)
+- `ko-335` **Yun Gwan** → [Yun Kwan](https://en.wikipedia.org/wiki/Yun_Kwan) (from `Yun Gwan`)
+- `ko-350` **Goryeo celadon** → [Goryeo ware](https://en.wikipedia.org/wiki/Goryeo_ware) (from `Goryeo celadon`)
+- `ko-357` **Yi Gyubo** → [Yi Kyubo](https://en.wikipedia.org/wiki/Yi_Kyubo) (from `Yi Gyubo`)
+- `ko-359` **Kim Busik** → [Kim Pusik](https://en.wikipedia.org/wiki/Kim_Pusik) (from `Kim Busik`)
+- `ko-389` **Sin Don** → [Sin Ton](https://en.wikipedia.org/wiki/Sin_Ton) (from `Sin Don`)
+- `ko-396` **Jeong Mongju** → [Chŏng Mongju](https://en.wikipedia.org/wiki/Ch%C5%8Fng_Mongju) (from `Jeong Mong-ju`)
 
-## Settled from a disambiguation page (127)
+## Settled from a disambiguation page (118)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1002,16 +1025,6 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `gjp-033` **Ishikawa** → [Ishikawa Prefecture](https://en.wikipedia.org/wiki/Ishikawa_Prefecture) (via the disambiguation page `Ishikawa`)
 - `gjp-039` **Kagawa** → [Kagawa Prefecture](https://en.wikipedia.org/wiki/Kagawa_Prefecture) (via the disambiguation page `Kagawa`)
 - `gjp-042` **Yamanashi** → [Yamanashi Prefecture](https://en.wikipedia.org/wiki/Yamanashi_Prefecture) (via the disambiguation page `Yamanashi`)
-- `gjp-527` **Yamaguchi** → [Yamaguchi Prefecture](https://en.wikipedia.org/wiki/Yamaguchi_Prefecture) (via the disambiguation page `Yamaguchi`)
-- `gjp-534` **Ōita** → [Ōita Prefecture](https://en.wikipedia.org/wiki/%C5%8Cita_Prefecture) (via the disambiguation page `Oita`)
-- `gjp-535` **Miyazaki** → [Miyazaki Prefecture](https://en.wikipedia.org/wiki/Miyazaki_Prefecture) (via the disambiguation page `Miyazaki`)
-- `gjp-536` **Yamagata** → [Yamagata Prefecture](https://en.wikipedia.org/wiki/Yamagata_Prefecture) (via the disambiguation page `Yamagata`)
-- `gjp-537` **Toyama** → [Toyama Prefecture](https://en.wikipedia.org/wiki/Toyama_Prefecture) (via the disambiguation page `Toyama`)
-- `gjp-538` **Akita** → [Akita Prefecture](https://en.wikipedia.org/wiki/Akita_Prefecture) (via the disambiguation page `Akita`)
-- `gjp-540` **Wakayama** → [Wakayama Prefecture](https://en.wikipedia.org/wiki/Wakayama_Prefecture) (via the disambiguation page `Wakayama`)
-- `gjp-543` **Fukui** → [Fukui Prefecture](https://en.wikipedia.org/wiki/Fukui_Prefecture) (via the disambiguation page `Fukui`)
-- `gjp-545` **Kōchi** → [Kōchi Prefecture](https://en.wikipedia.org/wiki/K%C5%8Dchi_Prefecture) (via the disambiguation page `Kochi (disambiguation)`)
-- `gjp-547` **Tottori** → [Tottori Prefecture](https://en.wikipedia.org/wiki/Tottori_Prefecture) (via the disambiguation page `Tottori`)
 - `gr-012` **Malia** → [Malia, Crete](https://en.wikipedia.org/wiki/Malia,_Crete) (via the disambiguation page `Malia`)
 - `gr-042` **Akrotiri** → [Akrotiri, Crete](https://en.wikipedia.org/wiki/Akrotiri,_Crete) (via the disambiguation page `Akrotiri`)
 - `gr-070` **Midea** → [Midea, Greece](https://en.wikipedia.org/wiki/Midea,_Greece) (via the disambiguation page `Midea`)
@@ -1100,8 +1113,9 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ww2-718` **Jewish resistance** → [Jewish resistance in German-occupied Europe](https://en.wikipedia.org/wiki/Jewish_resistance_in_German-occupied_Europe) (via the disambiguation page `Jewish resistance`)
 - `ww2-805` **Hague Conventions** → [Hague Conventions of 1899 and 1907](https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907) (via the disambiguation page `Hague Convention`)
 - `ww2-925` **Army Nurse Corps** → [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) (via the disambiguation page `Army nursing`)
+- `ko-302` **Seongjong** → [Seongjong of Goryeo](https://en.wikipedia.org/wiki/Seongjong_of_Goryeo) (via the disambiguation page `Seongjong`)
 
-## Matched by search — check each (10)
+## Matched by search — check each (11)
 
 No title was the answer, but one search hit has exactly the answer's words in another order or punctuation.
 
@@ -1115,6 +1129,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-420` **Khabarovsk war crimes trial** → [Khabarovsk war crimes trials](https://en.wikipedia.org/wiki/Khabarovsk_war_crimes_trials)
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
+- `ko-352` **Goryeo Buddhist painting** → [Goryeo Buddhist paintings](https://en.wikipedia.org/wiki/Goryeo_Buddhist_paintings)
 
 ## Disambiguation pages that could not be settled (160)
 
@@ -1159,7 +1174,6 @@ Pick the right article by hand, or leave the card without a link.
 - `geo-739` **Wilmington** — `Wilmington` is a disambiguation page; its links: `District Council of Wilmington`, `Wilmington, Devon`, `Wilmington, Kent`, `Wilmington, Somerset`, `Lordship of Wilmington`, `Wilmington, Delaware`
 - `geo-746` **Wichita** — `Wichita` is a disambiguation page; its links: `Wichita people`, `Wichita language`, `Wichita, Kansas`, `Wichita County, Kansas`, `Wichita County, Texas`, `Wichita Mountains`
 - `geo-749` **Fargo** — `Fargo` is a disambiguation page; its links: `Wells Fargo`, `Fargo, Arkansas`, `Fargo, Georgia`, `Fargo, Indiana`, `Fargo, Ohio`, `Fargo, Oklahoma`
-- `gjp-522` **Tsu** — `Tsu` is a disambiguation page; its links: `Tsū`, `Andrew Tsu`, `Irene Tsu`, `Raphael Tsu`, `Susan Tsu`, `Tsu, Mie`
 - `gr-081` **damos** — `Damo` is a disambiguation page; its links: `Big Damo`, `Damo, Somalia`, `Damo (Korea)`, `Damo (philosopher)`, `Damo Johnson`, `Damo Suzuki`
 - `gr-147` **Nestor's Cup** — `Nestor's Cup` is a disambiguation page; its links: `Nestor's Cup (Mycenae)`, `Nestor's Cup (Pithekoussai)`, `Nestor's Cup (mythology)`
 - `gr-162` **ethnos** — `Ethnos` is a disambiguation page; its links: `Ethnos (game)`, `Ethnos (newspaper)`
@@ -1217,6 +1231,7 @@ Pick the right article by hand, or leave the card without a link.
 - `jp-269` **wako** — `Wako` is a disambiguation page; its links: `Amos Wako`, `Haruo Wakō`, `Naoki Wako`, `WAKO (AM)`, `Wako (retailer)`, `Wako Matsumoto`
 - `jp-271` **ikki** — `Ikki` is a disambiguation page; its links: `Iga ikki`, `Ikki Twins`, `Kaga ikki`, `Kōka ikki`, `Monthly Ikki`, `Saika Ikki`
 - `jp-288` **Gozan** — `Gozan` is a disambiguation page
+- `jp-413` **han** — `Han` is a disambiguation page; its links: `Hán`, `Hän`, `BYD Han`, `Chen Han`, `Han, Eskişehir`, `Han, Iran`
 - `ko-018` **Jeju** — `Jeju` is a disambiguation page; its links: `Jeju Island`, `Jeju people`, `Jeju City`, `Jeju Province`, `Jeju dog`, `Jeju language`
 - `ko-053` **Gija** — `Kija` is a disambiguation page; its links: `Gija Joseon`, `Gija people`
 - `ko-060` **minjok** — `Minjok` is a disambiguation page; its links: `Minjok historiography`, `Minjok jeonggi`, `Baedal Minjok`, `Korean Minjok Leadership Academy`
@@ -1291,7 +1306,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (203)
+## Section redirects — no dedicated page (204)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1386,6 +1401,7 @@ Wikipedia treats these as part of another article. No link.
 - `jp-243` **shinkoku** — `Shinkoku` only redirects into `History of Shinto#Shinto-Buddhist doctrine and Shinkoku thought`
 - `jp-267` **shugo daimyo** — `Shugo daimyō` only redirects into `Daimyo#Shugo-daimyō`
 - `jp-277` **Eiraku Tsuho** — `Eiraku Tsuho` only redirects into `Yongle Tongbao#In Japan`
+- `jp-455` **mabiki** — `Mabiki` only redirects into `Infanticide#Japan`
 - `ko-029` **Korean Bronze Age** — `Korean Bronze Age` only redirects into `Prehistoric Korea#Bronze Age`
 - `ko-038` **Early Iron Age** — `Early Iron Age` only redirects into `Iron Age#Beginning`
 - `ko-039` **shell midden** — `Shell midden` only redirects into `Midden#Shells`
@@ -1499,7 +1515,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1037)
+## No article found (1104)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2152,6 +2168,26 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-390` **Taiko kenchi** — search suggests `Azuchi–Momoyama period`, `List of cultural properties of Japan – historical materials (Kagoshima)`, `Oda Nobunaga`
 - `jp-392` **heino bunri** — search suggests `Kumazawa Banzan`
 - `jp-395` **kinpeki shohekiga**
+- `jp-407` **Ikkoku ichijō rei**
+- `jp-410` **Genna Enbu** — search suggests `Genna`, `Siege of Osaka`
+- `jp-420` **daimyō gyōretsu** — search suggests `Sankin-kōtai`, `Ninja`, `Culture Day`, `Ayaka Ohmichi`, `Tatsuo Kamon`
+- `jp-434` **kaikin** — search suggests `Sakoku`, `VOC chief traders in Japan`, `Edo period`, `Spy × Family Code: White`, `Nanban trade`
+- `jp-435` **four gateways** — search suggests `Torii`, `Gateway`, `The Legend of Zelda: A Link to the Past and Four Swords`, `Japan Air Lines Flight 123`, `Economy of Japan`
+- `jp-442` **Tōjin yashiki** — search suggests `Edo period`, `Nagasaki`, `Nagasaki Shinchi Chinatown`, `Fukuoka Castle`, `List of historic sites of Japan (Kagoshima)`
+- `jp-443` **Kirishitan kinrei**
+- `jp-447` **gōshi** — search suggests `O goshi`, `Ryūden Gōshi`, `Hane goshi`, `Harai goshi`, `Yukiko Goshi`
+- `jp-449` **goningumi** — search suggests `Police services of the Empire of Japan`, `Heihachiro Okawa`, `Mikio Naruse`, `Shintoho`, `Fires in Edo`
+- `jp-450` **nengu** — search suggests `Nanboku-chō period`, `Shimizu Jirocho`, `List of Hell Teacher: Jigoku Sensei Nube chapters`, `Dhao language`, `Jinaimachi`
+- `jp-452` **Nōgyō zensho** — search suggests `Hakubunkan`, `Job's tears`
+- `jp-453` **shinden kaihatsu** — search suggests `List of Nintendo Entertainment System games`, `List of MSX games`
+- `jp-454` **shūmon aratamechō** — search suggests `Danka system`, `Koseki`
+- `jp-460` **hyakushō ikki** — search suggests `Monthly Ikki`, `Kaga ikki`, `Kaga Rebellion`, `History of the Catholic Church in Japan`, `Inejirō Asanuma`
+- `jp-461` **uchikowashi**
+- `jp-463` **kurayashiki** — search suggests `List of Owari Tokugawa residences`, `Nagoya Castle`, `Kobayashi Kiyochika`, `Osaka Dojima Exchange`, `Kozakai Station`
+- `jp-466` **ryogaesho** — search suggests `Dōjima Rice Exchange`
+- `jp-469` **sekisho** — search suggests `Sekishō Line`, `Edo period`, `Kōsatsu`, `Rail transport in Japan`, `Yūbari, Hokkaido`
+- `jp-470` **okage mairi** — search suggests `Tourism in Japan`, `Japanese folklore`, `Ise Shrine`, `Kazunari Ninomiya`, `Ise, Mie`
+- `jp-484` **mokuhanga** — search suggests `Woodblock printing in Japan`, `List of traditional crafts of Japan`, `Yoshitomo Nara`, `Katie Baldwin`, `Baren (printing tool)`
 - `ko-016` **Goryeo long wall** — search suggests `Ch'ŏlli changsŏng`, `Goryeo`, `Mongol invasions of Korea`, `Timeline of Korean history`, `Ganghwasanseong Fortress`
 - `ko-021` **Palaeolithic Korea** — search suggests `Prehistoric Korea`, `Korea under Japanese rule`, `List of monarchs of Korea`, `Three Kingdoms of Korea`, `National Museum of Korea`
 - `ko-022` **Jeongok-ri** — search suggests `Jeongok station`, `List of archaeological sites in Korea`, `Jeongok Prehistory Museum`, `Yeoncheon County`, `Gyeongwon Line`
@@ -2540,3 +2576,50 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ww2-786` **Liberation of Nazi concentration camps** — search suggests `List of Nazi concentration camps`, `Nazi Concentration Camps (film)`, `Female guards in Nazi concentration camps`, `Auschwitz concentration camp`, `Gross-Rosen concentration camp`
 - `ww2-915` **Science, the Endless Frontier** — search suggests `Vannevar Bush`, `United States home front during World War II`, `Egypt in World War II`, `Second Sino-Japanese War`, `Flight and expulsion of Germans (1944–1950)`
 - `ww2-933` **Supreme Council for the Direction of the War** — search suggests `Supreme War Council (Japan)`, `Commanders of World War II`, `Timeline of the 2026 Iran war`, `Allied leaders of World War II`, `World War III`
+- `ko-303` **Simu 28-jo** — search suggests `Cabbage Your Life`, `List of American films of 2026`, `Characters of the Marvel Cinematic Universe: A–L`, `Whaling`, `List of American films of 2025`
+- `ko-304` **Twelve Mok** — search suggests `Provinces of Korea`, `Blue Deer school`, `Twelve (TV series)`, `List of leaders of South Korea`, `Joseon`
+- `ko-307` **Manbu Bridge incident** — search suggests `Goryeo`, `History of Sino-Korean relations`, `Parhae`, `Military of Goryeo`
+- `ko-311` **Dobyeongmasa**
+- `ko-312` **Eosadae**
+- `ko-314` **jwaju**
+- `ko-315` **eumseo** — search suggests `Yi Chagyŏm`, `Sŏnggyun'gwan`, `Kim Ik-hun`
+- `ko-316` **minjeon** — search suggests `Paek Nam-un`
+- `ko-317` **Jeonsigwa** — search suggests `Gyeongjong of Goryeo`, `Mokjong of Goryeo`, `Military of Goryeo`
+- `ko-319` **Five Circuits and Two Frontier Regions** — search suggests `American frontier`, `Administrative divisions of the Tang dynasty`, `List of regions of the United States`, `New York (state)`, `List of Fate/Stay Night episodes`
+- `ko-322` **Cheonja sumobeop**
+- `ko-323` **Son Byeon**
+- `ko-324` **namgwi yeoga**
+- `ko-325` **Goryeo Code** — search suggests `Goryeo under Mongol rule`, `Flag of South Korea`, `South Korea`, `Parhae`, `Korean Confucianism`
+- `ko-326` **Two Armies and Six Divisions** — search suggests `Republic of Korea Army`, `UN offensive into North Korea`, `Korean People's Army Ground Force`, `United States Army`, `2nd Infantry Division (United States)`
+- `ko-327` **Sangpyeongchang** — search suggests `Namdaemun Market`
+- `ko-328` **Byeongnando**
+- `ko-329` **Song merchants** — search suggests `Namdaemun Market`, `List of North Korean merchant ships`, `Rooftop Koreans`, `North Korea`, `The Merchant (TV series)`
+- `ko-330` **eunbyeong** — search suggests `Yejong of Goryeo`
+- `ko-333` **Gaoli tujing** — search suggests `Goryeo`, `Korean tea`, `Cheongju (drink)`, `Beopju`, `Mount Penglai`
+- `ko-336` **Five Doctrinal and Two Meditation Schools** — search suggests `Platform Sutra`, `Korean Seon`, `Buddhism`, `Mohe Zhiguan`, `Buddhist meditation`
+- `ko-337` **seunggwa** — search suggests `Buddhist temples in Korea`
+- `ko-338` **sawonjeon**
+- `ko-342` **Ganhwa Seon**
+- `ko-344` **Chojo Daejanggyeong**
+- `ko-345` **Daejang Dogam** — search suggests `Tripitaka Koreana`
+- `ko-347` **Gyojang** — search suggests `Moon Lovers: Scarlet Heart Ryeo`, `Park Hoon`
+- `ko-348` **Sangjeong gogeum yemun** — search suggests `Ch'oe Yunŭi`, `Timeline of Korean history`, `Goryeo`, `History of printing in East Asia`, `Movable type`
+- `ko-351` **sanggam** — search suggests `Korean pottery and porcelain`, `List of Korean inventions and discoveries`, `Celadon`, `Korean art`, `Goryeo ware`
+- `ko-356` **Gajeon** — search suggests `Yi Sang`
+- `ko-358` **Cheongsan byeolgok**
+- `ko-362` **Twelve Assemblies** — search suggests `North Korea`, `Korean War`, `Kim Much'e`, `Third Republic of Korea`, `Korean reunification`
+- `ko-364` **Nomupyeon**
+- `ko-365` **Palgwanhoe** — search suggests `Traditional music of Korea`, `National Foundation Day (Korea)`, `Korean tea`, `Buddhist temples in Korea`, `History of Sino-Korean relations`
+- `ko-366` **Military coup of 1170** — search suggests `Yi Ŭibang`, `Military history of Korea`, `List of coups and coup attempts`, `Chŏng Chungbu`, `Goryeo military regime`
+- `ko-370` **Gyojeong Dogam** — search suggests `National Route 1 (South Korea)`
+- `ko-371` **Mangi–Mangsoi rebellion** — search suggests `Military history of Korea`
+- `ko-375` **Gangdo** — search suggests `Gando National People's Association`, `Goryeo`, `Queen Wondeok`, `Goryeo military regime`, `Ch'oe Ŭi`
+- `ko-377` **Jalairtai** — search suggests `Mongol invasions of Korea`, `Goryeo`, `Goryeo under Mongol rule`, `Möngke Khan`, `Military of Goryeo`
+- `ko-380` **Jeongdong Haengseong**
+- `ko-383` **Kim Bang-gyeong** — search suggests `Seol In-ah`, `Illit`, `Yunjin Kim`, `Jeongjong of Joseon`, `Gyeongju`
+- `ko-384` **Mongolpung** — search suggests `Hanbok`, `Goryeo`, `Gwanbok`, `Hufu`, `Fashion in the Yuan dynasty`
+- `ko-385` **gongnyeo** — search suggests `Nam Jeong-im`, `List of South Korean films of 1969`, `Namkoong Won`
+- `ko-387` **Jeonmin Byeonjeong Dogam** — search suggests `Sin Ton`
+- `ko-393` **sinjin sadaebu**
+- `ko-397` **Battle of Hwangsan** — search suggests `Paekche–Tang War`, `Kyŏn Hwŏn`, `Geumsan County`, `Daejeon`, `Namwon`
+- `ko-400` **Gwajeon law** — search suggests `History of Joseon`

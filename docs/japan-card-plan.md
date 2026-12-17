@@ -834,16 +834,16 @@ that comes to hand.
     jp-398  Imjin War
     jp-399  Siege of Busanjin
     jp-400  Yi Sun-sin and the naval war
-    jp-401  The campaign of 1597 and the withdrawal
-    jp-402  What the Korean invasions cost
-    jp-403  The Korean potters taken to Japan
+    jp-401  Battle of Noryang
+    jp-402  Mimizuka
+    jp-403  Arita ware
     jp-404  Tokugawa Ieyasu
-    jp-405  The council of regents and the succession crisis
+    jp-405  Council of Five Elders
     jp-406  Battle of Sekigahara
-    jp-407  The making of the Tokugawa settlement
+    jp-407  Ikkoku ichijō rei
     jp-408  Siege of Osaka
-    jp-409  The end of the Toyotomi
-    jp-410  What unification changed
+    jp-409  Toyotomi Hideyori
+    jp-410  Genna Enbu
 
 ## Tokugawa Japan
 
@@ -851,99 +851,99 @@ that comes to hand.
 
     jp-411  Tokugawa shogunate
     jp-412  Edo period
-    jp-413  Han system
-    jp-414  The shogun and the emperor
+    jp-413  han
+    jp-414  Kyoto Shoshidai
     jp-415  Kinchū narabini kuge shohatto
     jp-416  Buke shohatto
     jp-417  Daimyō
-    jp-418  The domain and its finances
+    jp-418  hansatsu
     jp-419  Sankin-kōtai
-    jp-420  What alternate attendance cost
-    jp-421  Fudai and tozama
-    jp-422  The Tokugawa house lands
+    jp-420  daimyō gyōretsu
+    jp-421  tozama daimyō
+    jp-422  tenryō
     jp-423  Edo
-    jp-424  The growth of Edo
-    jp-425  The shogunal bureaucracy
+    jp-424  Tamagawa Aqueduct
+    jp-425  hatamoto
     jp-426  Rōjū
-    jp-427  Tokugawa law and justice
-    jp-428  The Tokugawa status order
-    jp-429  Samurai as administrators
-    jp-430  The stipend system and samurai poverty
+    jp-427  Kujikata Osadamegaki
+    jp-428  shinōkōshō
+    jp-429  metsuke
+    jp-430  fudasashi
     jp-431  Rōnin
-    jp-432  The masterless samurai problem
+    jp-432  Keian Uprising
     jp-433  Sakoku
-    jp-434  What "closed country" actually meant
-    jp-435  The four gateways
+    jp-434  kaikin
+    jp-435  four gateways
     jp-436  Dejima
-    jp-437  The Dutch at Nagasaki
-    jp-438  Tsushima and relations with Korea
-    jp-439  The Korean embassies to Edo
-    jp-440  Satsuma and Ryūkyū
-    jp-441  Matsumae and the Ainu trade
-    jp-442  The Chinese trade at Nagasaki
-    jp-443  The outlawing of Christianity
+    jp-437  opperhoofd
+    jp-438  Waegwan
+    jp-439  Tongsinsa
+    jp-440  Invasion of Ryūkyū
+    jp-441  Matsumae clan
+    jp-442  Tōjin yashiki
+    jp-443  Kirishitan kinrei
     jp-444  Danka system
-    jp-445  The Tokugawa peace
+    jp-445  Pax Tokugawa
 
 ### Edo society and the economy — `jp-edo-society`
 
     jp-446  Edo society
-    jp-447  The four divisions and their reality
-    jp-448  The Japanese village in the Edo period
-    jp-449  Village self-government under the Tokugawa
-    jp-450  The Edo tax system
-    jp-451  Rice as money
-    jp-452  Agricultural improvement in the Edo period
-    jp-453  New field development
-    jp-454  Population in Tokugawa Japan
-    jp-455  The Tokugawa demographic pattern
-    jp-456  Famine in Tokugawa Japan
+    jp-447  gōshi
+    jp-448  honbyakushō
+    jp-449  goningumi
+    jp-450  nengu
+    jp-451  koku
+    jp-452  Nōgyō zensho
+    jp-453  shinden kaihatsu
+    jp-454  shūmon aratamechō
+    jp-455  mabiki
+    jp-456  Kyōhō famine
     jp-457  Tenmei famine
     jp-458  Tenpō famine
-    jp-459  Peasant protest in Tokugawa Japan
+    jp-459  Sakura Sōgorō
     jp-460  Hyakushō ikki
-    jp-461  Urban riots and the smashings
-    jp-462  The Edo merchant class
-    jp-463  Osaka and the rice market
+    jp-461  uchikowashi
+    jp-462  chōnin
+    jp-463  kurayashiki
     jp-464  Dōjima Rice Exchange
-    jp-465  The great merchant houses
-    jp-466  Money and credit in Tokugawa Japan
-    jp-467  The Edo road system
+    jp-465  Mitsui Takatoshi
+    jp-466  ryōgaeshō
+    jp-467  Gokaidō
     jp-468  Tōkaidō
-    jp-469  Travel in the Edo period
-    jp-470  Ise pilgrimage
-    jp-471  Edo urban life
-    jp-472  Fire and the wooden city
+    jp-469  sekisho
+    jp-470  okage mairi
+    jp-471  nagaya
+    jp-472  hikeshi
     jp-473  Great fire of Meireki
-    jp-474  Women in Tokugawa Japan
-    jp-475  The Tokugawa household and inheritance
+    jp-474  Onna daigaku
+    jp-475  mukoyōshi
     jp-476  Yoshiwara
-    jp-477  The licensed quarters and the women in them
+    jp-477  oiran
     jp-478  Burakumin
-    jp-479  Outcaste status in Tokugawa Japan
-    jp-480  Literacy and schooling in Tokugawa Japan
+    jp-479  hinin
+    jp-480  terakoya
 
 ### Edo culture — `jp-edo-culture`
 
-    jp-481  Edo culture
+    jp-481  Genroku culture
     jp-482  Ukiyo
     jp-483  Ukiyo-e
-    jp-484  Japanese woodblock printing
+    jp-484  mokuhanga
     jp-485  Hishikawa Moronobu
-    jp-486  Suzuki Harunobu and the full-colour print
+    jp-486  Suzuki Harunobu
     jp-487  Kitagawa Utamaro
     jp-488  Tōshūsai Sharaku
     jp-489  Katsushika Hokusai
-    jp-490  The Great Wave off Kanagawa
+    jp-490  Great Wave off Kanagawa
     jp-491  Utagawa Hiroshige
-    jp-492  The Fifty-three Stations of the Tōkaidō
+    jp-492  Fifty-three Stations of the Tōkaidō
     jp-493  Kabuki
-    jp-494  The origins of kabuki and the ban on women
+    jp-494  Izumo no Okuni
     jp-495  Onnagata
     jp-496  Bunraku
     jp-497  Chikamatsu Monzaemon
-    jp-498  The love-suicide plays
-    jp-499  Edo publishing and the book trade
+    jp-498  Love Suicides at Sonezaki
+    jp-499  Tsutaya Jūzaburō
     jp-500  Ihara Saikaku
     jp-501  Haiku
     jp-502  Matsuo Bashō

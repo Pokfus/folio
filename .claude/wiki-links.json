@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-17T04:25Z",
+ "generated": "2026-12-17T04:39Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9779,
-  "redirect-broader": 924,
-  "redirect-variant": 532,
-  "section-redirect": 203,
+  "ok": 9886,
+  "redirect-broader": 947,
+  "redirect-variant": 542,
+  "section-redirect": 204,
   "disambiguation": 160,
-  "none": 1037,
-  "disambig-resolved": 127,
+  "none": 1104,
+  "disambig-resolved": 118,
   "list-page": 5,
-  "search-match": 10,
+  "search-match": 11,
   "no-article": 8
  },
  "cards": {
@@ -99596,6 +99596,1757 @@
    "via": "manual",
    "status": "ok",
    "manual": true
+  },
+  "jp-401": {
+   "answer": "Battle of Noryang",
+   "title": "Battle of Noryang",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Noryang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-402": {
+   "answer": "Mimizuka",
+   "title": "Mimizuka",
+   "url": "https://en.wikipedia.org/wiki/Mimizuka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-403": {
+   "answer": "Arita ware",
+   "title": "Arita ware",
+   "url": "https://en.wikipedia.org/wiki/Arita_ware",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-404": {
+   "answer": "Tokugawa Ieyasu",
+   "title": "Tokugawa Ieyasu",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-405": {
+   "answer": "Council of Five Elders",
+   "title": "Council of Five Elders",
+   "url": "https://en.wikipedia.org/wiki/Council_of_Five_Elders",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-406": {
+   "answer": "Battle of Sekigahara",
+   "title": "Battle of Sekigahara",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-407": {
+   "answer": "Ikkoku ichijō rei",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-408": {
+   "answer": "Siege of Osaka",
+   "title": "Siege of Osaka",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Osaka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-409": {
+   "answer": "Toyotomi Hideyori",
+   "title": "Toyotomi Hideyori",
+   "url": "https://en.wikipedia.org/wiki/Toyotomi_Hideyori",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-410": {
+   "answer": "Genna Enbu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Genna",
+    "Siege of Osaka"
+   ]
+  },
+  "jp-411": {
+   "answer": "Tokugawa shogunate",
+   "title": "Tokugawa shogunate",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_shogunate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-412": {
+   "answer": "Edo period",
+   "title": "Edo period",
+   "url": "https://en.wikipedia.org/wiki/Edo_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-413": {
+   "answer": "han",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Han",
+   "suggestions": [
+    "Hán",
+    "Hän",
+    "BYD Han",
+    "Chen Han",
+    "Han, Eskişehir",
+    "Han, Iran"
+   ]
+  },
+  "jp-414": {
+   "answer": "Kyoto Shoshidai",
+   "title": "Kyōto Shoshidai",
+   "url": "https://en.wikipedia.org/wiki/Ky%C5%8Dto_Shoshidai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-415": {
+   "answer": "Kinchū narabini kuge shohatto",
+   "title": "Kinchu narabini kuge shohatto",
+   "url": "https://en.wikipedia.org/wiki/Kinchu_narabini_kuge_shohatto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-416": {
+   "answer": "Buke shohatto",
+   "title": "Buke shohatto",
+   "url": "https://en.wikipedia.org/wiki/Buke_shohatto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-417": {
+   "answer": "daimyō",
+   "title": "Daimyo",
+   "url": "https://en.wikipedia.org/wiki/Daimyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-418": {
+   "answer": "hansatsu",
+   "title": "Scrip of Edo period Japan",
+   "url": "https://en.wikipedia.org/wiki/Scrip_of_Edo_period_Japan",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Hansatsu"
+  },
+  "jp-419": {
+   "answer": "sankin-kōtai",
+   "title": "Sankin-kōtai",
+   "url": "https://en.wikipedia.org/wiki/Sankin-k%C5%8Dtai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-420": {
+   "answer": "daimyō gyōretsu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sankin-kōtai",
+    "Ninja",
+    "Culture Day",
+    "Ayaka Ohmichi",
+    "Tatsuo Kamon"
+   ]
+  },
+  "jp-421": {
+   "answer": "tozama daimyo",
+   "title": "Tozama daimyō",
+   "url": "https://en.wikipedia.org/wiki/Tozama_daimy%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-422": {
+   "answer": "tenryo",
+   "title": "Tokugawa shogunate",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_shogunate",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tenryo"
+  },
+  "jp-423": {
+   "answer": "Edo",
+   "title": "Edo",
+   "url": "https://en.wikipedia.org/wiki/Edo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-424": {
+   "answer": "Tamagawa Aqueduct",
+   "title": "Tamagawa Aqueduct",
+   "url": "https://en.wikipedia.org/wiki/Tamagawa_Aqueduct",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-425": {
+   "answer": "hatamoto",
+   "title": "Hatamoto",
+   "url": "https://en.wikipedia.org/wiki/Hatamoto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-426": {
+   "answer": "roju",
+   "title": "Rōjū",
+   "url": "https://en.wikipedia.org/wiki/R%C5%8Dj%C5%AB",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-427": {
+   "answer": "Kujikata Osadamegaki",
+   "title": "Kujikata Osadamegaki",
+   "url": "https://en.wikipedia.org/wiki/Kujikata_Osadamegaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-428": {
+   "answer": "shinokosho",
+   "title": "Four occupations",
+   "url": "https://en.wikipedia.org/wiki/Four_occupations",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Shinōkōshō"
+  },
+  "jp-429": {
+   "answer": "metsuke",
+   "title": "Metsuke",
+   "url": "https://en.wikipedia.org/wiki/Metsuke",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-430": {
+   "answer": "fudasashi",
+   "title": "Rice broker",
+   "url": "https://en.wikipedia.org/wiki/Rice_broker",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Fudasashi"
+  },
+  "jp-431": {
+   "answer": "rōnin",
+   "title": "Rōnin",
+   "url": "https://en.wikipedia.org/wiki/R%C5%8Dnin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-432": {
+   "answer": "Keian Uprising",
+   "title": "Keian Uprising",
+   "url": "https://en.wikipedia.org/wiki/Keian_Uprising",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-433": {
+   "answer": "sakoku",
+   "title": "Sakoku",
+   "url": "https://en.wikipedia.org/wiki/Sakoku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-434": {
+   "answer": "kaikin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sakoku",
+    "VOC chief traders in Japan",
+    "Edo period",
+    "Spy × Family Code: White",
+    "Nanban trade"
+   ]
+  },
+  "jp-435": {
+   "answer": "four gateways",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Torii",
+    "Gateway",
+    "The Legend of Zelda: A Link to the Past and Four Swords",
+    "Japan Air Lines Flight 123",
+    "Economy of Japan"
+   ]
+  },
+  "jp-436": {
+   "answer": "Dejima",
+   "title": "Dejima",
+   "url": "https://en.wikipedia.org/wiki/Dejima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-437": {
+   "answer": "opperhoofd",
+   "title": "Opperhoofd",
+   "url": "https://en.wikipedia.org/wiki/Opperhoofd",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-438": {
+   "answer": "Waegwan",
+   "title": "Waegwan (enclave)",
+   "url": "https://en.wikipedia.org/wiki/Waegwan_(enclave)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-439": {
+   "answer": "Tongsinsa",
+   "title": "Joseon Tongsinsa",
+   "url": "https://en.wikipedia.org/wiki/Joseon_Tongsinsa",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Tongsinsa"
+  },
+  "jp-440": {
+   "answer": "Invasion of Ryūkyū",
+   "title": "Invasion of Ryukyu",
+   "url": "https://en.wikipedia.org/wiki/Invasion_of_Ryukyu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-441": {
+   "answer": "Matsumae clan",
+   "title": "Matsumae clan",
+   "url": "https://en.wikipedia.org/wiki/Matsumae_clan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-442": {
+   "answer": "Tōjin yashiki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Edo period",
+    "Nagasaki",
+    "Nagasaki Shinchi Chinatown",
+    "Fukuoka Castle",
+    "List of historic sites of Japan (Kagoshima)"
+   ]
+  },
+  "jp-443": {
+   "answer": "Kirishitan kinrei",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-444": {
+   "answer": "danka system",
+   "title": "Danka system",
+   "url": "https://en.wikipedia.org/wiki/Danka_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-445": {
+   "answer": "Pax Tokugawa",
+   "title": "Edo period",
+   "url": "https://en.wikipedia.org/wiki/Edo_period",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Pax Tokugawa"
+  },
+  "jp-446": {
+   "answer": "Edo society",
+   "title": "Edo society",
+   "url": "https://en.wikipedia.org/wiki/Edo_society",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-447": {
+   "answer": "gōshi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "O goshi",
+    "Ryūden Gōshi",
+    "Hane goshi",
+    "Harai goshi",
+    "Yukiko Goshi"
+   ]
+  },
+  "jp-448": {
+   "answer": "honbyakushō",
+   "title": "Honbyakushō",
+   "url": "https://en.wikipedia.org/wiki/Honbyakush%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-449": {
+   "answer": "goningumi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Police services of the Empire of Japan",
+    "Heihachiro Okawa",
+    "Mikio Naruse",
+    "Shintoho",
+    "Fires in Edo"
+   ]
+  },
+  "jp-450": {
+   "answer": "nengu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nanboku-chō period",
+    "Shimizu Jirocho",
+    "List of Hell Teacher: Jigoku Sensei Nube chapters",
+    "Dhao language",
+    "Jinaimachi"
+   ]
+  },
+  "jp-451": {
+   "answer": "koku",
+   "title": "Koku",
+   "url": "https://en.wikipedia.org/wiki/Koku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-452": {
+   "answer": "Nōgyō zensho",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hakubunkan",
+    "Job's tears"
+   ]
+  },
+  "jp-453": {
+   "answer": "shinden kaihatsu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of Nintendo Entertainment System games",
+    "List of MSX games"
+   ]
+  },
+  "jp-454": {
+   "answer": "shūmon aratamechō",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Danka system",
+    "Koseki"
+   ]
+  },
+  "jp-455": {
+   "answer": "mabiki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Mabiki",
+   "target": "Infanticide#Japan"
+  },
+  "jp-456": {
+   "answer": "Kyōhō famine",
+   "title": "Kyōhō famine",
+   "url": "https://en.wikipedia.org/wiki/Ky%C5%8Dh%C5%8D_famine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-457": {
+   "answer": "Tenmei famine",
+   "title": "Great Tenmei famine",
+   "url": "https://en.wikipedia.org/wiki/Great_Tenmei_famine",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Tenmei famine"
+  },
+  "jp-458": {
+   "answer": "Tenpō famine",
+   "title": "Tenpō famine",
+   "url": "https://en.wikipedia.org/wiki/Tenp%C5%8D_famine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-459": {
+   "answer": "Sakura Sōgorō",
+   "title": "Sakura Sōgorō",
+   "url": "https://en.wikipedia.org/wiki/Sakura_S%C5%8Dgor%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-460": {
+   "answer": "hyakushō ikki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Monthly Ikki",
+    "Kaga ikki",
+    "Kaga Rebellion",
+    "History of the Catholic Church in Japan",
+    "Inejirō Asanuma"
+   ]
+  },
+  "jp-461": {
+   "answer": "uchikowashi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-462": {
+   "answer": "chonin",
+   "title": "Chōnin",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%8Dnin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-463": {
+   "answer": "kurayashiki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of Owari Tokugawa residences",
+    "Nagoya Castle",
+    "Kobayashi Kiyochika",
+    "Osaka Dojima Exchange",
+    "Kozakai Station"
+   ]
+  },
+  "jp-464": {
+   "answer": "Dojima Rice Exchange",
+   "title": "Dōjima Rice Exchange",
+   "url": "https://en.wikipedia.org/wiki/D%C5%8Djima_Rice_Exchange",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-465": {
+   "answer": "Mitsui Takatoshi",
+   "title": "Mitsui Takatoshi",
+   "url": "https://en.wikipedia.org/wiki/Mitsui_Takatoshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-466": {
+   "answer": "ryogaesho",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dōjima Rice Exchange"
+   ]
+  },
+  "jp-467": {
+   "answer": "Gokaido",
+   "title": "Edo Five Routes",
+   "url": "https://en.wikipedia.org/wiki/Edo_Five_Routes",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gokaido"
+  },
+  "jp-468": {
+   "answer": "Tokaido",
+   "title": "Tōkaidō (road)",
+   "url": "https://en.wikipedia.org/wiki/T%C5%8Dkaid%C5%8D_(road)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-469": {
+   "answer": "sekisho",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sekishō Line",
+    "Edo period",
+    "Kōsatsu",
+    "Rail transport in Japan",
+    "Yūbari, Hokkaido"
+   ]
+  },
+  "jp-470": {
+   "answer": "okage mairi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tourism in Japan",
+    "Japanese folklore",
+    "Ise Shrine",
+    "Kazunari Ninomiya",
+    "Ise, Mie"
+   ]
+  },
+  "jp-471": {
+   "answer": "nagaya",
+   "title": "Nagaya (architecture)",
+   "url": "https://en.wikipedia.org/wiki/Nagaya_(architecture)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-472": {
+   "answer": "hikeshi",
+   "title": "Hikeshi",
+   "url": "https://en.wikipedia.org/wiki/Hikeshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-473": {
+   "answer": "Great fire of Meireki",
+   "title": "Great Fire of Meireki",
+   "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Meireki",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Great fire of Meireki"
+  },
+  "jp-474": {
+   "answer": "Onna daigaku",
+   "title": "Onna Daigaku",
+   "url": "https://en.wikipedia.org/wiki/Onna_Daigaku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-475": {
+   "answer": "mukoyōshi",
+   "title": "Mukoyōshi",
+   "url": "https://en.wikipedia.org/wiki/Mukoy%C5%8Dshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-476": {
+   "answer": "Yoshiwara",
+   "title": "Yoshiwara",
+   "url": "https://en.wikipedia.org/wiki/Yoshiwara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-477": {
+   "answer": "oiran",
+   "title": "Oiran",
+   "url": "https://en.wikipedia.org/wiki/Oiran",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-478": {
+   "answer": "burakumin",
+   "title": "Burakumin",
+   "url": "https://en.wikipedia.org/wiki/Burakumin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-479": {
+   "answer": "hinin",
+   "title": "Hinin",
+   "url": "https://en.wikipedia.org/wiki/Hinin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-480": {
+   "answer": "terakoya",
+   "title": "Terakoya",
+   "url": "https://en.wikipedia.org/wiki/Terakoya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-481": {
+   "answer": "Genroku culture",
+   "title": "Genroku culture",
+   "url": "https://en.wikipedia.org/wiki/Genroku_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-482": {
+   "answer": "ukiyo",
+   "title": "Ukiyo",
+   "url": "https://en.wikipedia.org/wiki/Ukiyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-483": {
+   "answer": "ukiyo-e",
+   "title": "Ukiyo-e",
+   "url": "https://en.wikipedia.org/wiki/Ukiyo-e",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-484": {
+   "answer": "mokuhanga",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Woodblock printing in Japan",
+    "List of traditional crafts of Japan",
+    "Yoshitomo Nara",
+    "Katie Baldwin",
+    "Baren (printing tool)"
+   ]
+  },
+  "jp-485": {
+   "answer": "Hishikawa Moronobu",
+   "title": "Hishikawa Moronobu",
+   "url": "https://en.wikipedia.org/wiki/Hishikawa_Moronobu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-486": {
+   "answer": "Suzuki Harunobu",
+   "title": "Suzuki Harunobu",
+   "url": "https://en.wikipedia.org/wiki/Suzuki_Harunobu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-487": {
+   "answer": "Kitagawa Utamaro",
+   "title": "Utamaro",
+   "url": "https://en.wikipedia.org/wiki/Utamaro",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kitagawa Utamaro"
+  },
+  "jp-488": {
+   "answer": "Tōshūsai Sharaku",
+   "title": "Sharaku",
+   "url": "https://en.wikipedia.org/wiki/Sharaku",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tōshūsai Sharaku"
+  },
+  "jp-489": {
+   "answer": "Katsushika Hokusai",
+   "title": "Hokusai",
+   "url": "https://en.wikipedia.org/wiki/Hokusai",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Katsushika Hokusai"
+  },
+  "jp-490": {
+   "answer": "Great Wave off Kanagawa",
+   "title": "The Great Wave off Kanagawa",
+   "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-491": {
+   "answer": "Utagawa Hiroshige",
+   "title": "Hiroshige",
+   "url": "https://en.wikipedia.org/wiki/Hiroshige",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Utagawa Hiroshige"
+  },
+  "jp-492": {
+   "answer": "Fifty-three Stations of the Tōkaidō",
+   "title": "The Fifty-three Stations of the Tōkaidō",
+   "url": "https://en.wikipedia.org/wiki/The_Fifty-three_Stations_of_the_T%C5%8Dkaid%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-493": {
+   "answer": "kabuki",
+   "title": "Kabuki",
+   "url": "https://en.wikipedia.org/wiki/Kabuki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-494": {
+   "answer": "Izumo no Okuni",
+   "title": "Izumo no Okuni",
+   "url": "https://en.wikipedia.org/wiki/Izumo_no_Okuni",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-495": {
+   "answer": "onnagata",
+   "title": "Onnagata",
+   "url": "https://en.wikipedia.org/wiki/Onnagata",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-496": {
+   "answer": "bunraku",
+   "title": "Bunraku",
+   "url": "https://en.wikipedia.org/wiki/Bunraku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-497": {
+   "answer": "Chikamatsu Monzaemon",
+   "title": "Chikamatsu Monzaemon",
+   "url": "https://en.wikipedia.org/wiki/Chikamatsu_Monzaemon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-498": {
+   "answer": "Love Suicides at Sonezaki",
+   "title": "The Love Suicides at Sonezaki",
+   "url": "https://en.wikipedia.org/wiki/The_Love_Suicides_at_Sonezaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-499": {
+   "answer": "Tsutaya Jūzaburō",
+   "title": "Tsutaya Jūzaburō",
+   "url": "https://en.wikipedia.org/wiki/Tsutaya_J%C5%ABzabur%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-500": {
+   "answer": "Ihara Saikaku",
+   "title": "Ihara Saikaku",
+   "url": "https://en.wikipedia.org/wiki/Ihara_Saikaku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-301": {
+   "answer": "Gwageo",
+   "title": "Gwageo",
+   "url": "https://en.wikipedia.org/wiki/Gwageo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-302": {
+   "answer": "Seongjong",
+   "title": "Seongjong of Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Seongjong_of_Goryeo",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Seongjong"
+  },
+  "ko-303": {
+   "answer": "Simu 28-jo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cabbage Your Life",
+    "List of American films of 2026",
+    "Characters of the Marvel Cinematic Universe: A–L",
+    "Whaling",
+    "List of American films of 2025"
+   ]
+  },
+  "ko-304": {
+   "answer": "Twelve Mok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Provinces of Korea",
+    "Blue Deer school",
+    "Twelve (TV series)",
+    "List of leaders of South Korea",
+    "Joseon"
+   ]
+  },
+  "ko-305": {
+   "answer": "Gukjagam",
+   "title": "Kukchagam",
+   "url": "https://en.wikipedia.org/wiki/Kukchagam",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gukjagam"
+  },
+  "ko-306": {
+   "answer": "Gaegyeong",
+   "title": "Kaesong",
+   "url": "https://en.wikipedia.org/wiki/Kaesong",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gaegyeong"
+  },
+  "ko-307": {
+   "answer": "Manbu Bridge incident",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Goryeo",
+    "History of Sino-Korean relations",
+    "Parhae",
+    "Military of Goryeo"
+   ]
+  },
+  "ko-308": {
+   "answer": "Goryeo–Khitan War",
+   "title": "Goryeo–Khitan War",
+   "url": "https://en.wikipedia.org/wiki/Goryeo%E2%80%93Khitan_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-309": {
+   "answer": "Seo Hui",
+   "title": "Sŏ Hŭi",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8F_H%C5%ADi",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Seo Hui"
+  },
+  "ko-310": {
+   "answer": "Battle of Gwiju",
+   "title": "Battle of Kuju",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kuju",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Battle of Gwiju"
+  },
+  "ko-371": {
+   "answer": "Mangi–Mangsoi rebellion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Military history of Korea"
+   ]
+  },
+  "ko-372": {
+   "answer": "Manjeok",
+   "title": "Manjeok",
+   "url": "https://en.wikipedia.org/wiki/Manjeok",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-373": {
+   "answer": "Mongol invasions of Korea",
+   "title": "Mongol invasions of Korea",
+   "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Korea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-374": {
+   "answer": "Siege of Guju",
+   "title": "Siege of Kuju",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Kuju",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-375": {
+   "answer": "Gangdo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gando National People's Association",
+    "Goryeo",
+    "Queen Wondeok",
+    "Goryeo military regime",
+    "Ch'oe Ŭi"
+   ]
+  },
+  "ko-376": {
+   "answer": "Battle of Cheoin",
+   "title": "Battle of Cheoin",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cheoin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-377": {
+   "answer": "Jalairtai",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Mongol invasions of Korea",
+    "Goryeo",
+    "Goryeo under Mongol rule",
+    "Möngke Khan",
+    "Military of Goryeo"
+   ]
+  },
+  "ko-378": {
+   "answer": "Sambyeolcho",
+   "title": "Sambyeolcho",
+   "url": "https://en.wikipedia.org/wiki/Sambyeolcho",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-379": {
+   "answer": "Wonjong",
+   "title": "Wonjong of Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Wonjong_of_Goryeo",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Wonjong"
+  },
+  "ko-380": {
+   "answer": "Jeongdong Haengseong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-351": {
+   "answer": "sanggam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean pottery and porcelain",
+    "List of Korean inventions and discoveries",
+    "Celadon",
+    "Korean art",
+    "Goryeo ware"
+   ]
+  },
+  "ko-352": {
+   "answer": "Goryeo Buddhist painting",
+   "title": "Goryeo Buddhist paintings",
+   "url": "https://en.wikipedia.org/wiki/Goryeo_Buddhist_paintings",
+   "via": "search",
+   "status": "search-match"
+  },
+  "ko-353": {
+   "answer": "ipsa",
+   "title": "Ipsa",
+   "url": "https://en.wikipedia.org/wiki/Ipsa",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-354": {
+   "answer": "najeon",
+   "title": "Najeonchilgi",
+   "url": "https://en.wikipedia.org/wiki/Najeonchilgi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-355": {
+   "answer": "Muryangsujeon",
+   "title": "Buseoksa",
+   "url": "https://en.wikipedia.org/wiki/Buseoksa",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-356": {
+   "answer": "Gajeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yi Sang"
+   ]
+  },
+  "ko-357": {
+   "answer": "Yi Gyubo",
+   "title": "Yi Kyubo",
+   "url": "https://en.wikipedia.org/wiki/Yi_Kyubo",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Yi Gyubo"
+  },
+  "ko-358": {
+   "answer": "Cheongsan byeolgok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-359": {
+   "answer": "Kim Busik",
+   "title": "Kim Pusik",
+   "url": "https://en.wikipedia.org/wiki/Kim_Pusik",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kim Busik"
+  },
+  "ko-360": {
+   "answer": "Samguk yusa",
+   "title": "Samguk yusa",
+   "url": "https://en.wikipedia.org/wiki/Samguk_yusa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-321": {
+   "answer": "baekjeong",
+   "title": "Paekchŏng",
+   "url": "https://en.wikipedia.org/wiki/Paekch%C5%8Fng",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Baekjeong"
+  },
+  "ko-322": {
+   "answer": "Cheonja sumobeop",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-323": {
+   "answer": "Son Byeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-324": {
+   "answer": "namgwi yeoga",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-325": {
+   "answer": "Goryeo Code",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Goryeo under Mongol rule",
+    "Flag of South Korea",
+    "South Korea",
+    "Parhae",
+    "Korean Confucianism"
+   ]
+  },
+  "ko-326": {
+   "answer": "Two Armies and Six Divisions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Republic of Korea Army",
+    "UN offensive into North Korea",
+    "Korean People's Army Ground Force",
+    "United States Army",
+    "2nd Infantry Division (United States)"
+   ]
+  },
+  "ko-327": {
+   "answer": "Sangpyeongchang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Namdaemun Market"
+   ]
+  },
+  "ko-328": {
+   "answer": "Byeongnando",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-329": {
+   "answer": "Song merchants",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Namdaemun Market",
+    "List of North Korean merchant ships",
+    "Rooftop Koreans",
+    "North Korea",
+    "The Merchant (TV series)"
+   ]
+  },
+  "ko-330": {
+   "answer": "eunbyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yejong of Goryeo"
+   ]
+  },
+  "ko-331": {
+   "answer": "Mun Ik-jeom",
+   "title": "Mun Ikchŏm",
+   "url": "https://en.wikipedia.org/wiki/Mun_Ikch%C5%8Fm",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Mun Ik-jeom"
+  },
+  "ko-332": {
+   "answer": "Namgyeong",
+   "title": "Names of Seoul",
+   "url": "https://en.wikipedia.org/wiki/Names_of_Seoul",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Namgyeong"
+  },
+  "ko-333": {
+   "answer": "Gaoli tujing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Goryeo",
+    "Korean tea",
+    "Cheongju (drink)",
+    "Beopju",
+    "Mount Penglai"
+   ]
+  },
+  "ko-334": {
+   "answer": "Jin dynasty",
+   "title": "Jin dynasty (266–420)",
+   "url": "https://en.wikipedia.org/wiki/Jin_dynasty_(266%E2%80%93420)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-335": {
+   "answer": "Yun Gwan",
+   "title": "Yun Kwan",
+   "url": "https://en.wikipedia.org/wiki/Yun_Kwan",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Yun Gwan"
+  },
+  "ko-336": {
+   "answer": "Five Doctrinal and Two Meditation Schools",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Platform Sutra",
+    "Korean Seon",
+    "Buddhism",
+    "Mohe Zhiguan",
+    "Buddhist meditation"
+   ]
+  },
+  "ko-337": {
+   "answer": "seunggwa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Buddhist temples in Korea"
+   ]
+  },
+  "ko-338": {
+   "answer": "sawonjeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-339": {
+   "answer": "Uicheon",
+   "title": "Ŭich'ŏn",
+   "url": "https://en.wikipedia.org/wiki/%C5%ACich'%C5%8Fn",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Uicheon"
+  },
+  "ko-340": {
+   "answer": "Cheontae",
+   "title": "Cheontae",
+   "url": "https://en.wikipedia.org/wiki/Cheontae",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-381": {
+   "answer": "Princess Jeguk",
+   "title": "Princess Jeguk",
+   "url": "https://en.wikipedia.org/wiki/Princess_Jeguk",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-382": {
+   "answer": "Mongol invasions of Japan",
+   "title": "Mongol invasions of Japan",
+   "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-383": {
+   "answer": "Kim Bang-gyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Seol In-ah",
+    "Illit",
+    "Yunjin Kim",
+    "Jeongjong of Joseon",
+    "Gyeongju"
+   ]
+  },
+  "ko-384": {
+   "answer": "Mongolpung",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hanbok",
+    "Goryeo",
+    "Gwanbok",
+    "Hufu",
+    "Fashion in the Yuan dynasty"
+   ]
+  },
+  "ko-385": {
+   "answer": "gongnyeo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nam Jeong-im",
+    "List of South Korean films of 1969",
+    "Namkoong Won"
+   ]
+  },
+  "ko-386": {
+   "answer": "Gongmin",
+   "title": "Gongmin of Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Gongmin_of_Goryeo",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gongmin"
+  },
+  "ko-387": {
+   "answer": "Jeonmin Byeonjeong Dogam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sin Ton"
+   ]
+  },
+  "ko-388": {
+   "answer": "Ssangseong Prefecture",
+   "title": "Ssangsŏng Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Ssangs%C5%8Fng_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Ssangseong Prefecture"
+  },
+  "ko-389": {
+   "answer": "Sin Don",
+   "title": "Sin Ton",
+   "url": "https://en.wikipedia.org/wiki/Sin_Ton",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sin Don"
+  },
+  "ko-390": {
+   "answer": "Red Turban invasions of Goryeo",
+   "title": "Red Turban invasions of Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Red_Turban_invasions_of_Goryeo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-341": {
+   "answer": "Jinul",
+   "title": "Jinul",
+   "url": "https://en.wikipedia.org/wiki/Jinul",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-342": {
+   "answer": "Ganhwa Seon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-343": {
+   "answer": "Tripitaka Koreana",
+   "title": "Tripitaka Koreana",
+   "url": "https://en.wikipedia.org/wiki/Tripitaka_Koreana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-344": {
+   "answer": "Chojo Daejanggyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-345": {
+   "answer": "Daejang Dogam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tripitaka Koreana"
+   ]
+  },
+  "ko-346": {
+   "answer": "Haeinsa",
+   "title": "Haeinsa",
+   "url": "https://en.wikipedia.org/wiki/Haeinsa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-347": {
+   "answer": "Gyojang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Moon Lovers: Scarlet Heart Ryeo",
+    "Park Hoon"
+   ]
+  },
+  "ko-348": {
+   "answer": "Sangjeong gogeum yemun",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ch'oe Yunŭi",
+    "Timeline of Korean history",
+    "Goryeo",
+    "History of printing in East Asia",
+    "Movable type"
+   ]
+  },
+  "ko-349": {
+   "answer": "Jikji",
+   "title": "Jikji",
+   "url": "https://en.wikipedia.org/wiki/Jikji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-350": {
+   "answer": "Goryeo celadon",
+   "title": "Goryeo ware",
+   "url": "https://en.wikipedia.org/wiki/Goryeo_ware",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Goryeo celadon"
+  },
+  "ko-311": {
+   "answer": "Dobyeongmasa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-312": {
+   "answer": "Eosadae",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-313": {
+   "answer": "Gyeongwon Yi clan",
+   "title": "Incheon Lee clan",
+   "url": "https://en.wikipedia.org/wiki/Incheon_Lee_clan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gyeongwon Yi clan"
+  },
+  "ko-314": {
+   "answer": "jwaju",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-315": {
+   "answer": "eumseo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yi Chagyŏm",
+    "Sŏnggyun'gwan",
+    "Kim Ik-hun"
+   ]
+  },
+  "ko-316": {
+   "answer": "minjeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Paek Nam-un"
+   ]
+  },
+  "ko-317": {
+   "answer": "Jeonsigwa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gyeongjong of Goryeo",
+    "Mokjong of Goryeo",
+    "Military of Goryeo"
+   ]
+  },
+  "ko-318": {
+   "answer": "joun",
+   "title": "Joun",
+   "url": "https://en.wikipedia.org/wiki/Joun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-319": {
+   "answer": "Five Circuits and Two Frontier Regions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "American frontier",
+    "Administrative divisions of the Tang dynasty",
+    "List of regions of the United States",
+    "New York (state)",
+    "List of Fate/Stay Night episodes"
+   ]
+  },
+  "ko-320": {
+   "answer": "bugok",
+   "title": "Bugok",
+   "url": "https://en.wikipedia.org/wiki/Bugok",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-391": {
+   "answer": "wokou",
+   "title": "Wokou",
+   "url": "https://en.wikipedia.org/wiki/Wokou",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-392": {
+   "answer": "Choe Museon",
+   "title": "Ch'oe Musŏn",
+   "url": "https://en.wikipedia.org/wiki/Ch'oe_Mus%C5%8Fn",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Choe Mu-seon"
+  },
+  "ko-393": {
+   "answer": "sinjin sadaebu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-394": {
+   "answer": "Yi Saek",
+   "title": "Yi Saek",
+   "url": "https://en.wikipedia.org/wiki/Yi_Saek",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-395": {
+   "answer": "An Hyang",
+   "title": "An Hyang",
+   "url": "https://en.wikipedia.org/wiki/An_Hyang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-396": {
+   "answer": "Jeong Mongju",
+   "title": "Chŏng Mongju",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%8Fng_Mongju",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Jeong Mong-ju"
+  },
+  "ko-397": {
+   "answer": "Battle of Hwangsan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Paekche–Tang War",
+    "Kyŏn Hwŏn",
+    "Geumsan County",
+    "Daejeon",
+    "Namwon"
+   ]
+  },
+  "ko-398": {
+   "answer": "Wihwado retreat",
+   "title": "Wihwado Retreat",
+   "url": "https://en.wikipedia.org/wiki/Wihwado_Retreat",
+   "via": "search",
+   "status": "ok"
+  },
+  "ko-399": {
+   "answer": "Gongyang",
+   "title": "Gongyang Zhuan",
+   "url": "https://en.wikipedia.org/wiki/Gongyang_Zhuan",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gongyang"
+  },
+  "ko-400": {
+   "answer": "Gwajeon law",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of Joseon"
+   ]
+  },
+  "ko-361": {
+   "answer": "Haedong goseungjeon",
+   "title": "Haedong Goseungjeon",
+   "url": "https://en.wikipedia.org/wiki/Haedong_Goseungjeon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-362": {
+   "answer": "Twelve Assemblies",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "North Korea",
+    "Korean War",
+    "Kim Much'e",
+    "Third Republic of Korea",
+    "Korean reunification"
+   ]
+  },
+  "ko-363": {
+   "answer": "Myocheong's Rebellion",
+   "title": "Myoch'ŏng",
+   "url": "https://en.wikipedia.org/wiki/Myoch'ŏng",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "ko-364": {
+   "answer": "Nomupyeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-365": {
+   "answer": "Palgwanhoe",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Traditional music of Korea",
+    "National Foundation Day (Korea)",
+    "Korean tea",
+    "Buddhist temples in Korea",
+    "History of Sino-Korean relations"
+   ]
+  },
+  "ko-366": {
+   "answer": "Military coup of 1170",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yi Ŭibang",
+    "Military history of Korea",
+    "List of coups and coup attempts",
+    "Chŏng Chungbu",
+    "Goryeo military regime"
+   ]
+  },
+  "ko-367": {
+   "answer": "Goryeo military regime",
+   "title": "Goryeo military regime",
+   "url": "https://en.wikipedia.org/wiki/Goryeo_military_regime",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-368": {
+   "answer": "Choe U",
+   "title": "Ch'oe U",
+   "url": "https://en.wikipedia.org/wiki/Ch'oe_U",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-369": {
+   "answer": "Choe Chungheon",
+   "title": "Ch'oe Ch'unghŏn",
+   "url": "https://en.wikipedia.org/wiki/Ch'oe_Ch'ungh%C5%8Fn",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Choe Chungheon"
+  },
+  "ko-370": {
+   "answer": "Gyojeong Dogam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "National Route 1 (South Korea)"
+   ]
   }
  }
 }
