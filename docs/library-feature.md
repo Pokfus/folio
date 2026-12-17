@@ -1499,6 +1499,18 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   signature (djvu 18). The other two (printed pp. 215 and 423) are in the anthology's other works. None is the Book of
   the Dead's, and the front-matter plates would stand before its first paragraph, so the book has no row and no
   `figures`.
+  *Nihongi* (Aston, Dec 2026; 18 pictures — the woodcuts, drawings and photographs set into the text of the 1896
+  edition, Books I–XXVII). The Commons files the validated transcription shows, every one cut from its two scans, each
+  matched to its page in an independent copy (IA `nihongi1asto`, `nihongi2asto`; djvu page N is IA leaf N−2 in Volume I
+  and N+2 in Volume II). Placed by the general method. Where the transcription breaks a sentence at a picture (Shrine at
+  Ise, Clay Horse, Kamatari's tomb), this text has a paragraph break there too, and the picture stands in it. The four
+  cuts set beside the text go by where the transcription puts them in the paragraph they stand beside. Captions are the
+  printed lines, as `cap` with an empty `label`; Omohi-kane and the Sea-King's palace have none. Sizes were MEASURED,
+  not matched: on each IA page image the picture's inked width (the tallest unbroken run of inked rows, a float split
+  from its text at the widest white gutter) over the 810 px text measure. A margin note can join a float's box, so
+  check the drawn boxes (Kyōsoku's did). Each picture narrower than the measure carries its own `pageWidth`, and the
+  Volume I rows agree within 2 %. Left out: the plates of Izanami and Izanagi before the title page, and five cuts
+  inside Aston's notes (a note is not a paragraph the table can follow), which the front matter names.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.

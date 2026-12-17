@@ -21765,6 +21765,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Book",
       count: 30,
       total: 30,
+      /* the 18 pictures set into the text of the 1896 edition, back beside the Books (Dec 2026): books/figures/<id>.js,
+         from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
     },
     {
       id: "nitobe-bushido",

@@ -33580,8 +33580,11 @@ const BOOKS = {
         "Chamberlain's translation), are kept in the notes.",
       "The text here is the thirty Books, under the reigns Aston's contents give them. The years he set in " +
         "the margin, by the Christian era, stand as head lines above the passage they date; his references " +
-        "in the margin to the volume and page of the Japanese edition he translated are left out, as are the " +
-        "24 small pictures set into the text and notes. Not included: Aston's Preface, his " +
+        "in the margin to the volume and page of the Japanese edition he translated are left out. Of his " +
+        "pictures, the 18 set into the text, drawings, woodcuts and photographs, stand where the printed " +
+        "page has them, from scans of the edition, under their printed captions; the five set inside his " +
+        "notes and the two plates of Izanami and Izanagi before the title page are not shown. Not included: " +
+        "Aston's Preface, his " +
         "Introduction, the list of abbreviations, the errata and the index.",
     ],
     parts: [
