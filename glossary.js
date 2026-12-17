@@ -16260,7 +16260,15 @@ window.GLOSSARY = {
 "National_Spiritual_Mobilization_Movement": "",
 "Gakuto_shutsujin": "",
 "Bombing_of_Tokyo": "",
-"Memorial_Ceremony_for_the_War_Dead": ""
+"Memorial_Ceremony_for_the_War_Dead": "",
+"MacArthur_draft": "",
+"Japanese_land_reform": "",
+"Holding_Company_Liquidation_Commission": "",
+"Trade_Union_Law_(Japan)": "",
+"Women's_suffrage_in_Japan": "",
+"Fundamental_Law_of_Education": "",
+"Civil_Censorship_Detachment": "",
+"Red_Purge": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23930,7 +23938,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "ABCD_Encirclement": "1941",
 "Japanese_occupation_of_Southeast_Asia": "1941–1945",
 "Bombing_of_Tokyo": "1942-1945",
-"Memorial_Ceremony_for_the_War_Dead": "since 1963"
+"Memorial_Ceremony_for_the_War_Dead": "since 1963",
+"MacArthur_draft": "1946",
+"Japanese_land_reform": "1946–1950",
+"Holding_Company_Liquidation_Commission": "1946–1951",
+"Trade_Union_Law_(Japan)": "1945",
+"Women's_suffrage_in_Japan": "1945",
+"Fundamental_Law_of_Education": "1947–2006",
+"Civil_Censorship_Detachment": "1945–1949",
+"Red_Purge": "1949–1951"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35059,7 +35075,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "National_Spiritual_Mobilization_Movement": ["Kokumin Seishin Sōdōin Undō","Kokumin Seishin Sodoin Undo","National Spiritual Mobilisation Movement"],
 "Gakuto_shutsujin": ["gakuto shutsujin","Gakuto Shutsujin","student mobilisation of 1943"],
 "Bombing_of_Tokyo": ["bombing of Tokyo","firebombing of Tokyo"],
-"Memorial_Ceremony_for_the_War_Dead": ["National Memorial Ceremony for the War Dead","National Memorial Service for War Dead","National Memorial Service for the War Dead"]
+"Memorial_Ceremony_for_the_War_Dead": ["National Memorial Ceremony for the War Dead","National Memorial Service for War Dead","National Memorial Service for the War Dead"],
+"MacArthur_draft": ["GHQ draft","GHQ Draft","MacArthur Draft"],
+"Japanese_land_reform": ["land reform in Japan","Land reform in Japan"],
+"Holding_Company_Liquidation_Commission": ["HCLC"],
+"Trade_Union_Law_(Japan)": ["Trade Union Law","Labor Union Law","Labour Union Law"],
+"Women's_suffrage_in_Japan": ["Women’s suffrage in Japan","women's suffrage in Japan"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51677,7 +51698,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "National_Spiritual_Mobilization_Movement": ["event","history","japan","propaganda","showa"],
 "Gakuto_shutsujin": ["event","history","japan","education","showa"],
 "Bombing_of_Tokyo": ["event","history","japan","warfare","tokyo","air power"],
-"Memorial_Ceremony_for_the_War_Dead": ["event","history","japan","memory","warfare"]
+"Memorial_Ceremony_for_the_War_Dead": ["event","history","japan","memory","warfare"],
+"MacArthur_draft": ["text","history","japan","occupation","constitution"],
+"Japanese_land_reform": ["event","history","japan","occupation","agriculture"],
+"Holding_Company_Liquidation_Commission": ["institution","history","japan","occupation","economy"],
+"Trade_Union_Law_(Japan)": ["text","history","japan","occupation","labour"],
+"Women's_suffrage_in_Japan": ["event","history","japan","occupation","women"],
+"Fundamental_Law_of_Education": ["text","history","japan","occupation","education"],
+"Civil_Censorship_Detachment": ["institution","history","japan","occupation","censorship"],
+"Red_Purge": ["event","history","japan","occupation","cold war"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

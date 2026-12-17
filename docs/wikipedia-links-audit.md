@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10199 | the title is the article |
+| `ok` | 10204 | the title is the article |
 | `redirect-variant` | 561 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 978 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 979 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 208 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 162 | only a disambiguation page; no link could be chosen |
-| `none` | 1185 | nothing matched; no link |
+| `none` | 1189 | nothing matched; no link |
 
-**11874 of 13435 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11880 of 13445 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (978)
+## Redirected to a differently named article — check each (979)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -499,6 +499,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-702` **National Mobilization Law** → [State General Mobilization Law](https://en.wikipedia.org/wiki/State_General_Mobilization_Law) (from `National Mobilization Law`)
 - `jp-712` **Government-General of Korea** → [Governor-General of Chōsen](https://en.wikipedia.org/wiki/Governor-General_of_Ch%C5%8Dsen) (from `Government-General of Korea`)
 - `jp-769` **Jewel Voice Broadcast** → [Hirohito surrender broadcast](https://en.wikipedia.org/wiki/Hirohito_surrender_broadcast) (from `Jewel Voice Broadcast`)
+- `jp-781` **Article 9 of the Japanese Constitution** → [Article 9 of the Constitution of Japan](https://en.wikipedia.org/wiki/Article_9_of_the_Constitution_of_Japan) (from `Article 9 of the Japanese Constitution`)
 - `jp-795` **Treaty of Mutual Cooperation and Security** → [Treaty of Mutual Cooperation and Security between the United States and Japan](https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan) (from `Treaty of Mutual Cooperation and Security`)
 - `ko-002` **Korean Peninsula** → [Korea](https://en.wikipedia.org/wiki/Korea) (from `Korean Peninsula`)
 - `ko-005` **Changma** → [East Asian rainy season](https://en.wikipedia.org/wiki/East_Asian_rainy_season) (from `Changma`)
@@ -1552,7 +1553,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1185)
+## No article found (1189)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2269,6 +2270,10 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-770` **National Memorial Ceremony for the War Dead**
 - `jp-774` **symbol emperor system** — search suggests `Emperor system`, `Naruhito`, `Emperor of Japan`, `List of emperors of Japan`, `Hirohito`
 - `jp-778` **Occupation purge** — search suggests `Purge (occupied Japan)`, `Red Purge`, `Occupation of Japan`, `Purge`, `Japanese occupation of Singapore`
+- `jp-782` **MacArthur draft** — search suggests `Douglas MacArthur`, `Constitution of Japan`, `Relief of Douglas MacArthur`, `Occupation of Japan`, `Supreme Commander for the Allied Powers`
+- `jp-783` **Japanese land reform** — search suggests `Constitutional reform in Japan`, `Land Tax Reform`, `Japanese land law`, `Land Reform Movement`, `Occupation of Japan`
+- `jp-784` **Holding Company Liquidation Commission** — search suggests `Eddie Bauer`, `Bankruptcy of Lehman Brothers`, `Midway Games`, `Mitsui & Co.`, `Division and privatization of Japanese National Railways`
+- `jp-785` **Trade Union Law** — search suggests `Labor unions in Japan`, `List of bilateral free trade agreements`, `Trade Union Act of 1949`, `Japan External Trade Organization`, `Indonesia–European Union trade relations`
 - `jp-792` **special procurements** — search suggests `Special Forces Group (Japan)`, `Dodge Line`, `Special Naval Landing Forces`, `List of equipment of the Japan Ground Self-Defense Force`, `Agreement on Government Procurement`
 - `jp-796` **hikiagesha** — search suggests `Futsukaichi Rest Home`
 - `jp-797` **yami-ichi**

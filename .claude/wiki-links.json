@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T23:47Z",
+ "generated": "2026-12-17T23:49Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10199,
-  "redirect-broader": 978,
+  "ok": 10204,
+  "redirect-broader": 979,
   "redirect-variant": 561,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1185,
+  "none": 1189,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -105043,6 +105043,105 @@
    "via": null,
    "status": "none",
    "suggestions": []
+  },
+  "jp-781": {
+   "answer": "Article 9 of the Japanese Constitution",
+   "title": "Article 9 of the Constitution of Japan",
+   "url": "https://en.wikipedia.org/wiki/Article_9_of_the_Constitution_of_Japan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Article 9 of the Japanese Constitution"
+  },
+  "jp-782": {
+   "answer": "MacArthur draft",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Douglas MacArthur",
+    "Constitution of Japan",
+    "Relief of Douglas MacArthur",
+    "Occupation of Japan",
+    "Supreme Commander for the Allied Powers"
+   ]
+  },
+  "jp-783": {
+   "answer": "Japanese land reform",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Constitutional reform in Japan",
+    "Land Tax Reform",
+    "Japanese land law",
+    "Land Reform Movement",
+    "Occupation of Japan"
+   ]
+  },
+  "jp-784": {
+   "answer": "Holding Company Liquidation Commission",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Eddie Bauer",
+    "Bankruptcy of Lehman Brothers",
+    "Midway Games",
+    "Mitsui & Co.",
+    "Division and privatization of Japanese National Railways"
+   ]
+  },
+  "jp-785": {
+   "answer": "Trade Union Law",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Labor unions in Japan",
+    "List of bilateral free trade agreements",
+    "Trade Union Act of 1949",
+    "Japan External Trade Organization",
+    "Indonesia–European Union trade relations"
+   ]
+  },
+  "jp-786": {
+   "answer": "Women’s suffrage in Japan",
+   "title": "Women's suffrage in Japan",
+   "url": "https://en.wikipedia.org/wiki/Women's_suffrage_in_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-787": {
+   "answer": "Fundamental Law of Education",
+   "title": "Fundamental Law of Education",
+   "url": "https://en.wikipedia.org/wiki/Fundamental_Law_of_Education",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-788": {
+   "answer": "Civil Censorship Detachment",
+   "title": "Civil Censorship Detachment",
+   "url": "https://en.wikipedia.org/wiki/Civil_Censorship_Detachment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-789": {
+   "answer": "Reverse Course",
+   "title": "Reverse Course",
+   "url": "https://en.wikipedia.org/wiki/Reverse_Course",
+   "via": "answer",
+   "status": "ok"
+  },
+  "jp-790": {
+   "answer": "Red Purge",
+   "title": "Red Purge",
+   "url": "https://en.wikipedia.org/wiki/Red_Purge",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

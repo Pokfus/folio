@@ -1262,15 +1262,15 @@ that comes to hand.
     jp-779  Shinto Directive
     jp-780  Constitution of Japan
     jp-781  Article 9 of the Japanese Constitution
-    jp-782  How the postwar constitution was written
+    jp-782  MacArthur draft
     jp-783  Japanese land reform
-    jp-784  The dissolution of the zaibatsu
-    jp-785  Labour and the Occupation
-    jp-786  Women's suffrage and the postwar reforms
-    jp-787  Education reform under the Occupation
-    jp-788  Censorship under the Occupation
+    jp-784  Holding Company Liquidation Commission
+    jp-785  Trade Union Law
+    jp-786  Women’s suffrage in Japan
+    jp-787  Fundamental Law of Education
+    jp-788  Civil Censorship Detachment
     jp-789  Reverse Course
-    jp-790  The Red Purge
+    jp-790  Red Purge
     jp-791  Dodge Line
     jp-792  special procurements
     jp-793  National Police Reserve
