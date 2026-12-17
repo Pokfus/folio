@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T04:52Z",
+ "generated": "2026-12-17T04:39Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9792,
-  "redirect-broader": 937,
-  "redirect-variant": 539,
-  "section-redirect": 203,
-  "disambiguation": 159,
-  "none": 1087,
+  "ok": 9860,
+  "redirect-broader": 947,
+  "redirect-variant": 542,
+  "section-redirect": 204,
+  "disambiguation": 160,
+  "none": 1104,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -99401,6 +99401,836 @@
    "via": "manual",
    "status": "ok",
    "manual": true
+  },
+  "jp-401": {
+   "answer": "Battle of Noryang",
+   "title": "Battle of Noryang",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Noryang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-402": {
+   "answer": "Mimizuka",
+   "title": "Mimizuka",
+   "url": "https://en.wikipedia.org/wiki/Mimizuka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-403": {
+   "answer": "Arita ware",
+   "title": "Arita ware",
+   "url": "https://en.wikipedia.org/wiki/Arita_ware",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-404": {
+   "answer": "Tokugawa Ieyasu",
+   "title": "Tokugawa Ieyasu",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-405": {
+   "answer": "Council of Five Elders",
+   "title": "Council of Five Elders",
+   "url": "https://en.wikipedia.org/wiki/Council_of_Five_Elders",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-406": {
+   "answer": "Battle of Sekigahara",
+   "title": "Battle of Sekigahara",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-407": {
+   "answer": "Ikkoku ichijō rei",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-408": {
+   "answer": "Siege of Osaka",
+   "title": "Siege of Osaka",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Osaka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-409": {
+   "answer": "Toyotomi Hideyori",
+   "title": "Toyotomi Hideyori",
+   "url": "https://en.wikipedia.org/wiki/Toyotomi_Hideyori",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-410": {
+   "answer": "Genna Enbu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Genna",
+    "Siege of Osaka"
+   ]
+  },
+  "jp-411": {
+   "answer": "Tokugawa shogunate",
+   "title": "Tokugawa shogunate",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_shogunate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-412": {
+   "answer": "Edo period",
+   "title": "Edo period",
+   "url": "https://en.wikipedia.org/wiki/Edo_period",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-413": {
+   "answer": "han",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Han",
+   "suggestions": [
+    "Hán",
+    "Hän",
+    "BYD Han",
+    "Chen Han",
+    "Han, Eskişehir",
+    "Han, Iran"
+   ]
+  },
+  "jp-414": {
+   "answer": "Kyoto Shoshidai",
+   "title": "Kyōto Shoshidai",
+   "url": "https://en.wikipedia.org/wiki/Ky%C5%8Dto_Shoshidai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-415": {
+   "answer": "Kinchū narabini kuge shohatto",
+   "title": "Kinchu narabini kuge shohatto",
+   "url": "https://en.wikipedia.org/wiki/Kinchu_narabini_kuge_shohatto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-416": {
+   "answer": "Buke shohatto",
+   "title": "Buke shohatto",
+   "url": "https://en.wikipedia.org/wiki/Buke_shohatto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-417": {
+   "answer": "daimyō",
+   "title": "Daimyo",
+   "url": "https://en.wikipedia.org/wiki/Daimyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-418": {
+   "answer": "hansatsu",
+   "title": "Scrip of Edo period Japan",
+   "url": "https://en.wikipedia.org/wiki/Scrip_of_Edo_period_Japan",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Hansatsu"
+  },
+  "jp-419": {
+   "answer": "sankin-kōtai",
+   "title": "Sankin-kōtai",
+   "url": "https://en.wikipedia.org/wiki/Sankin-k%C5%8Dtai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-420": {
+   "answer": "daimyō gyōretsu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sankin-kōtai",
+    "Ninja",
+    "Culture Day",
+    "Ayaka Ohmichi",
+    "Tatsuo Kamon"
+   ]
+  },
+  "jp-421": {
+   "answer": "tozama daimyo",
+   "title": "Tozama daimyō",
+   "url": "https://en.wikipedia.org/wiki/Tozama_daimy%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-422": {
+   "answer": "tenryo",
+   "title": "Tokugawa shogunate",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_shogunate",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tenryo"
+  },
+  "jp-423": {
+   "answer": "Edo",
+   "title": "Edo",
+   "url": "https://en.wikipedia.org/wiki/Edo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-424": {
+   "answer": "Tamagawa Aqueduct",
+   "title": "Tamagawa Aqueduct",
+   "url": "https://en.wikipedia.org/wiki/Tamagawa_Aqueduct",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-425": {
+   "answer": "hatamoto",
+   "title": "Hatamoto",
+   "url": "https://en.wikipedia.org/wiki/Hatamoto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-426": {
+   "answer": "roju",
+   "title": "Rōjū",
+   "url": "https://en.wikipedia.org/wiki/R%C5%8Dj%C5%AB",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-427": {
+   "answer": "Kujikata Osadamegaki",
+   "title": "Kujikata Osadamegaki",
+   "url": "https://en.wikipedia.org/wiki/Kujikata_Osadamegaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-428": {
+   "answer": "shinokosho",
+   "title": "Four occupations",
+   "url": "https://en.wikipedia.org/wiki/Four_occupations",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Shinōkōshō"
+  },
+  "jp-429": {
+   "answer": "metsuke",
+   "title": "Metsuke",
+   "url": "https://en.wikipedia.org/wiki/Metsuke",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-430": {
+   "answer": "fudasashi",
+   "title": "Rice broker",
+   "url": "https://en.wikipedia.org/wiki/Rice_broker",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Fudasashi"
+  },
+  "jp-431": {
+   "answer": "rōnin",
+   "title": "Rōnin",
+   "url": "https://en.wikipedia.org/wiki/R%C5%8Dnin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-432": {
+   "answer": "Keian Uprising",
+   "title": "Keian Uprising",
+   "url": "https://en.wikipedia.org/wiki/Keian_Uprising",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-433": {
+   "answer": "sakoku",
+   "title": "Sakoku",
+   "url": "https://en.wikipedia.org/wiki/Sakoku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-434": {
+   "answer": "kaikin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sakoku",
+    "VOC chief traders in Japan",
+    "Edo period",
+    "Spy × Family Code: White",
+    "Nanban trade"
+   ]
+  },
+  "jp-435": {
+   "answer": "four gateways",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Torii",
+    "Gateway",
+    "The Legend of Zelda: A Link to the Past and Four Swords",
+    "Japan Air Lines Flight 123",
+    "Economy of Japan"
+   ]
+  },
+  "jp-436": {
+   "answer": "Dejima",
+   "title": "Dejima",
+   "url": "https://en.wikipedia.org/wiki/Dejima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-437": {
+   "answer": "opperhoofd",
+   "title": "Opperhoofd",
+   "url": "https://en.wikipedia.org/wiki/Opperhoofd",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-438": {
+   "answer": "Waegwan",
+   "title": "Waegwan (enclave)",
+   "url": "https://en.wikipedia.org/wiki/Waegwan_(enclave)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-439": {
+   "answer": "Tongsinsa",
+   "title": "Joseon Tongsinsa",
+   "url": "https://en.wikipedia.org/wiki/Joseon_Tongsinsa",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Tongsinsa"
+  },
+  "jp-440": {
+   "answer": "Invasion of Ryūkyū",
+   "title": "Invasion of Ryukyu",
+   "url": "https://en.wikipedia.org/wiki/Invasion_of_Ryukyu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-441": {
+   "answer": "Matsumae clan",
+   "title": "Matsumae clan",
+   "url": "https://en.wikipedia.org/wiki/Matsumae_clan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-442": {
+   "answer": "Tōjin yashiki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Edo period",
+    "Nagasaki",
+    "Nagasaki Shinchi Chinatown",
+    "Fukuoka Castle",
+    "List of historic sites of Japan (Kagoshima)"
+   ]
+  },
+  "jp-443": {
+   "answer": "Kirishitan kinrei",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-444": {
+   "answer": "danka system",
+   "title": "Danka system",
+   "url": "https://en.wikipedia.org/wiki/Danka_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-445": {
+   "answer": "Pax Tokugawa",
+   "title": "Edo period",
+   "url": "https://en.wikipedia.org/wiki/Edo_period",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Pax Tokugawa"
+  },
+  "jp-446": {
+   "answer": "Edo society",
+   "title": "Edo society",
+   "url": "https://en.wikipedia.org/wiki/Edo_society",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-447": {
+   "answer": "gōshi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "O goshi",
+    "Ryūden Gōshi",
+    "Hane goshi",
+    "Harai goshi",
+    "Yukiko Goshi"
+   ]
+  },
+  "jp-448": {
+   "answer": "honbyakushō",
+   "title": "Honbyakushō",
+   "url": "https://en.wikipedia.org/wiki/Honbyakush%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-449": {
+   "answer": "goningumi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Police services of the Empire of Japan",
+    "Heihachiro Okawa",
+    "Mikio Naruse",
+    "Shintoho",
+    "Fires in Edo"
+   ]
+  },
+  "jp-450": {
+   "answer": "nengu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nanboku-chō period",
+    "Shimizu Jirocho",
+    "List of Hell Teacher: Jigoku Sensei Nube chapters",
+    "Dhao language",
+    "Jinaimachi"
+   ]
+  },
+  "jp-451": {
+   "answer": "koku",
+   "title": "Koku",
+   "url": "https://en.wikipedia.org/wiki/Koku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-452": {
+   "answer": "Nōgyō zensho",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hakubunkan",
+    "Job's tears"
+   ]
+  },
+  "jp-453": {
+   "answer": "shinden kaihatsu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of Nintendo Entertainment System games",
+    "List of MSX games"
+   ]
+  },
+  "jp-454": {
+   "answer": "shūmon aratamechō",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Danka system",
+    "Koseki"
+   ]
+  },
+  "jp-455": {
+   "answer": "mabiki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Mabiki",
+   "target": "Infanticide#Japan"
+  },
+  "jp-456": {
+   "answer": "Kyōhō famine",
+   "title": "Kyōhō famine",
+   "url": "https://en.wikipedia.org/wiki/Ky%C5%8Dh%C5%8D_famine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-457": {
+   "answer": "Tenmei famine",
+   "title": "Great Tenmei famine",
+   "url": "https://en.wikipedia.org/wiki/Great_Tenmei_famine",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Tenmei famine"
+  },
+  "jp-458": {
+   "answer": "Tenpō famine",
+   "title": "Tenpō famine",
+   "url": "https://en.wikipedia.org/wiki/Tenp%C5%8D_famine",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-459": {
+   "answer": "Sakura Sōgorō",
+   "title": "Sakura Sōgorō",
+   "url": "https://en.wikipedia.org/wiki/Sakura_S%C5%8Dgor%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-460": {
+   "answer": "hyakushō ikki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Monthly Ikki",
+    "Kaga ikki",
+    "Kaga Rebellion",
+    "History of the Catholic Church in Japan",
+    "Inejirō Asanuma"
+   ]
+  },
+  "jp-461": {
+   "answer": "uchikowashi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-462": {
+   "answer": "chonin",
+   "title": "Chōnin",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%8Dnin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-463": {
+   "answer": "kurayashiki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of Owari Tokugawa residences",
+    "Nagoya Castle",
+    "Kobayashi Kiyochika",
+    "Osaka Dojima Exchange",
+    "Kozakai Station"
+   ]
+  },
+  "jp-464": {
+   "answer": "Dojima Rice Exchange",
+   "title": "Dōjima Rice Exchange",
+   "url": "https://en.wikipedia.org/wiki/D%C5%8Djima_Rice_Exchange",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-465": {
+   "answer": "Mitsui Takatoshi",
+   "title": "Mitsui Takatoshi",
+   "url": "https://en.wikipedia.org/wiki/Mitsui_Takatoshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-466": {
+   "answer": "ryogaesho",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Dōjima Rice Exchange"
+   ]
+  },
+  "jp-467": {
+   "answer": "Gokaido",
+   "title": "Edo Five Routes",
+   "url": "https://en.wikipedia.org/wiki/Edo_Five_Routes",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gokaido"
+  },
+  "jp-468": {
+   "answer": "Tokaido",
+   "title": "Tōkaidō (road)",
+   "url": "https://en.wikipedia.org/wiki/T%C5%8Dkaid%C5%8D_(road)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-469": {
+   "answer": "sekisho",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sekishō Line",
+    "Edo period",
+    "Kōsatsu",
+    "Rail transport in Japan",
+    "Yūbari, Hokkaido"
+   ]
+  },
+  "jp-470": {
+   "answer": "okage mairi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tourism in Japan",
+    "Japanese folklore",
+    "Ise Shrine",
+    "Kazunari Ninomiya",
+    "Ise, Mie"
+   ]
+  },
+  "jp-471": {
+   "answer": "nagaya",
+   "title": "Nagaya (architecture)",
+   "url": "https://en.wikipedia.org/wiki/Nagaya_(architecture)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-472": {
+   "answer": "hikeshi",
+   "title": "Hikeshi",
+   "url": "https://en.wikipedia.org/wiki/Hikeshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-473": {
+   "answer": "Great fire of Meireki",
+   "title": "Great Fire of Meireki",
+   "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Meireki",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Great fire of Meireki"
+  },
+  "jp-474": {
+   "answer": "Onna daigaku",
+   "title": "Onna Daigaku",
+   "url": "https://en.wikipedia.org/wiki/Onna_Daigaku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-475": {
+   "answer": "mukoyōshi",
+   "title": "Mukoyōshi",
+   "url": "https://en.wikipedia.org/wiki/Mukoy%C5%8Dshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-476": {
+   "answer": "Yoshiwara",
+   "title": "Yoshiwara",
+   "url": "https://en.wikipedia.org/wiki/Yoshiwara",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-477": {
+   "answer": "oiran",
+   "title": "Oiran",
+   "url": "https://en.wikipedia.org/wiki/Oiran",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-478": {
+   "answer": "burakumin",
+   "title": "Burakumin",
+   "url": "https://en.wikipedia.org/wiki/Burakumin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-479": {
+   "answer": "hinin",
+   "title": "Hinin",
+   "url": "https://en.wikipedia.org/wiki/Hinin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-480": {
+   "answer": "terakoya",
+   "title": "Terakoya",
+   "url": "https://en.wikipedia.org/wiki/Terakoya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-481": {
+   "answer": "Genroku culture",
+   "title": "Genroku culture",
+   "url": "https://en.wikipedia.org/wiki/Genroku_culture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-482": {
+   "answer": "ukiyo",
+   "title": "Ukiyo",
+   "url": "https://en.wikipedia.org/wiki/Ukiyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-483": {
+   "answer": "ukiyo-e",
+   "title": "Ukiyo-e",
+   "url": "https://en.wikipedia.org/wiki/Ukiyo-e",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-484": {
+   "answer": "mokuhanga",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Woodblock printing in Japan",
+    "List of traditional crafts of Japan",
+    "Yoshitomo Nara",
+    "Katie Baldwin",
+    "Baren (printing tool)"
+   ]
+  },
+  "jp-485": {
+   "answer": "Hishikawa Moronobu",
+   "title": "Hishikawa Moronobu",
+   "url": "https://en.wikipedia.org/wiki/Hishikawa_Moronobu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-486": {
+   "answer": "Suzuki Harunobu",
+   "title": "Suzuki Harunobu",
+   "url": "https://en.wikipedia.org/wiki/Suzuki_Harunobu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-487": {
+   "answer": "Kitagawa Utamaro",
+   "title": "Utamaro",
+   "url": "https://en.wikipedia.org/wiki/Utamaro",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kitagawa Utamaro"
+  },
+  "jp-488": {
+   "answer": "Tōshūsai Sharaku",
+   "title": "Sharaku",
+   "url": "https://en.wikipedia.org/wiki/Sharaku",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Tōshūsai Sharaku"
+  },
+  "jp-489": {
+   "answer": "Katsushika Hokusai",
+   "title": "Hokusai",
+   "url": "https://en.wikipedia.org/wiki/Hokusai",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Katsushika Hokusai"
+  },
+  "jp-490": {
+   "answer": "Great Wave off Kanagawa",
+   "title": "The Great Wave off Kanagawa",
+   "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-491": {
+   "answer": "Utagawa Hiroshige",
+   "title": "Hiroshige",
+   "url": "https://en.wikipedia.org/wiki/Hiroshige",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Utagawa Hiroshige"
+  },
+  "jp-492": {
+   "answer": "Fifty-three Stations of the Tōkaidō",
+   "title": "The Fifty-three Stations of the Tōkaidō",
+   "url": "https://en.wikipedia.org/wiki/The_Fifty-three_Stations_of_the_T%C5%8Dkaid%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-493": {
+   "answer": "kabuki",
+   "title": "Kabuki",
+   "url": "https://en.wikipedia.org/wiki/Kabuki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-494": {
+   "answer": "Izumo no Okuni",
+   "title": "Izumo no Okuni",
+   "url": "https://en.wikipedia.org/wiki/Izumo_no_Okuni",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-495": {
+   "answer": "onnagata",
+   "title": "Onnagata",
+   "url": "https://en.wikipedia.org/wiki/Onnagata",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-496": {
+   "answer": "bunraku",
+   "title": "Bunraku",
+   "url": "https://en.wikipedia.org/wiki/Bunraku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-497": {
+   "answer": "Chikamatsu Monzaemon",
+   "title": "Chikamatsu Monzaemon",
+   "url": "https://en.wikipedia.org/wiki/Chikamatsu_Monzaemon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-498": {
+   "answer": "Love Suicides at Sonezaki",
+   "title": "The Love Suicides at Sonezaki",
+   "url": "https://en.wikipedia.org/wiki/The_Love_Suicides_at_Sonezaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-499": {
+   "answer": "Tsutaya Jūzaburō",
+   "title": "Tsutaya Jūzaburō",
+   "url": "https://en.wikipedia.org/wiki/Tsutaya_J%C5%ABzabur%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-500": {
+   "answer": "Ihara Saikaku",
+   "title": "Ihara Saikaku",
+   "url": "https://en.wikipedia.org/wiki/Ihara_Saikaku",
+   "via": "glossary",
+   "status": "ok"
   },
   "ko-301": {
    "answer": "Gwageo",
