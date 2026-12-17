@@ -783,6 +783,11 @@ A group may also name history.bin **extents** (`pol:ext_…`, 2026-11-19, `gr-23
 
 **A state `history.bin` does not carry** (2026-11-20): a group's id may be a BORDER PACK's state (`pol:russian_empire`, ru-276 and ru-341; `pol:goguryeo`, ko-106; `pol:silla`, ko-161) — the card is written the same way, `members.year` one of the pack's years. Add one with `node .claude/atlas-build/add-border.js <key> --cliopatria "<Name>" --years A,B --card <id>`, never by rebuilding `history.bin` (📖 `docs/atlas-v2-border-packs.md`).
 
+**Contested ground explained in the key (`members.contestedKey: { name, note }`, 2026-12-17, on request, rm-384)**: ground that `history.bin`
+gives as a `contested:` entity (Cyprus in 40 BCE, "Ptolemaic Egypt and Rome") is drawn hatched in its claimants' colours, not shaded gold,
+and a reader took the half-striped island for a fault. `contestedKey` adds a second key row on a striped swatch (`.wk-contested`) saying why;
+read only beside `groups` (`cardMembers` → `cardMembersKeyHTML`).
+
 ### Three groups, a zoom and a timeline (`members.span`, 2026-10-29, on request)
 
 > "Add an atlas window with a timeline for the whole period." (the Chinese Three Kingdoms, `cnh-273`)
@@ -888,6 +893,8 @@ reservations — is in the file and is not drawn. Name the second shade again to
   a group whose modern `keys` are far wider than its year's borders (the United States of 1796 against today's, Alaska included), or
   a country across the antimeridian (Russia, ru-725). `cardMembers` parses it, the host writes `data-map-frame`, `atlas-windows.js`
   fits it last (`memFrame`); a card zoom still wins.
+- **A peak among the also-marks (`also[].peak: true`, 2026-12-17, on request, rm-327)**: an `also` place with `peak` is drawn as the red
+  peak triangle (Vesuvius) instead of a dot; `cardLocator` passes it, `atlas-windows.js` gives the sibling the kind "peak".
 - **A present-day locator in a History collection (`locator.modern: true`, 2026-12-10, us-046)**: History locators are drawn plain
   (`histPlain`, no modern line); a locator of a place that exists only today (a present-day reservation) sets `modern`, and the window
   keeps today's borders with the admin-1 lines dotted, and the legend says "Present-day borders" (`data-map-modern`, `locModern`).

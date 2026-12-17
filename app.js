@@ -586,7 +586,7 @@
     try { return normalizeAdminEdits(JSON.parse(localStorage.getItem(ADMIN_KEY))); } catch (e) {}
     return normalizeAdminEdits(null);
   }
-  function writeAdminEdits() { try { localStorage.setItem(ADMIN_KEY, JSON.stringify(ADMIN_EDITS)); } catch (e) {} autoSaveWrite(); cloudQueuePush(); }   // autoSaveWrite: no-op unless auto-save-to-files is armed; cloudQueuePush: no-op unless a signed-in admin (live editing)
+  function writeAdminEdits() { try { localStorage.setItem(ADMIN_KEY, JSON.stringify(ADMIN_EDITS)); } catch (e) {} autoSaveWrite(); cloudQueuePush(); try { if (adminState.card) adminSaveRefresh(adminState.card); } catch (e) { /* adminState is declared far below: a write during boot is in its temporal dead zone */ } }   // adminSaveRefresh: the editor's Save button follows every edit   // autoSaveWrite: no-op unless auto-save-to-files is armed; cloudQueuePush: no-op unless a signed-in admin (live editing)
   let adminSaveTimer = null;
   // Immediate save (structural actions: create/delete/rename/move/reorder) — each is its own undo boundary.
   function saveAdminEdits() { if (adminSaveTimer) { clearTimeout(adminSaveTimer); adminSaveTimer = null; } adminCheckpoint(); writeAdminEdits(); }
@@ -1075,6 +1075,7 @@
     if (isCreatedCard(id)) { ADMIN_EDITS.created[id] = {}; CARD_FIELDS.forEach((f) => { ADMIN_EDITS.created[id][f] = CARD_BY_ID[id][f]; }); }
     else delete ADMIN_EDITS.cards[id];
     if (ADMIN_EDITS.meta[id]) delete ADMIN_EDITS.meta[id].modified;
+    { const m = adminSavedRead(); if (m[id]) { delete m[id]; adminSavedWrite(m); } delete _cardSaveState[id]; }   // nothing left to save or to wait for
     saveAdminEdits();
   }
   function cardIsEdited(id) {
@@ -1610,9 +1611,75 @@
     const treeN = Object.keys(T.renames).length + Object.keys(T.created).length + Object.keys(T.deleted).length + Object.keys(T.dates || {}).length + Object.keys(T.cardOrder || {}).length;
     return ids.size + Object.keys(ADMIN_EDITS.glossary).length + Object.keys(ADMIN_EDITS.glossaryDates || {}).length + Object.keys(ADMIN_EDITS.glossaryTitles || {}).length + Object.keys(ADMIN_EDITS.glossaryAliases || {}).length + Object.keys(ADMIN_EDITS.glossaryTags || {}).length + Object.keys(ADMIN_EDITS.glossaryImages || {}).length + Object.keys(ADMIN_EDITS.glossaryVideos || {}).length + Object.keys(ADMIN_EDITS.glossaryI18n || {}).length + Object.keys(ADMIN_EDITS.glossaryDeleted || {}).length + Object.keys(ADMIN_EDITS.chrono || {}).length + Object.keys(ADMIN_EDITS.cardColor || {}).length + Object.keys(ADMIN_EDITS.glossColor || {}).length + treeN;
   }
+  /* ---------- SAVED CARD EDITS LEAVE THE OVERLAY ONCE THE FILES CARRY THEM (Dec 2026) ----------
+     The editor's Save button commits a card's field edits into data.js / data-extra/ (adminSaveCard). Until
+     the deploy that carries the commit reaches this device the delta stays, so the edit does not vanish for
+     the two minutes in between; once the SHIPPED card (PRISTINE_CARDS) holds the same value, the delta is
+     dropped. "The same" forgives what the server writes differently from what the editor holds: an empty
+     string, null, false, an empty list and a picture with no address all mean "no such field" in the files.
+     A heavy field is compared only once its data-extra file has landed (before that its shipped value reads
+     empty), so cardExtraIngest runs this again. The SAVED MARKER (`folio_admin_saved_v1`, per card: when, and
+     the values the server wrote) is the fallback: half an hour after a save the deploy has long landed, so a
+     delta still equal to what was saved goes even if the files now say something else — a later commit on main
+     then wins, which is the point of the whole change. docs/admin-editor.md "Save to the card files". */
+  const ADMIN_SAVED_KEY = "folio_admin_saved_v1";
+  const ADMIN_SAVED_TTL = 30 * 60 * 1000;
+  const _cardSaveState = {};   // id -> { busy, kind: "ok" | "err" | "conflict", msg, conflict: { card, sent } } — this page's Save attempts (adminSaveCard)
+  function adminSavedRead() { try { return JSON.parse(localStorage.getItem(ADMIN_SAVED_KEY)) || {}; } catch (e) { return {}; } }
+  function adminSavedWrite(m) { try { if (Object.keys(m).length) localStorage.setItem(ADMIN_SAVED_KEY, JSON.stringify(m)); else localStorage.removeItem(ADMIN_SAVED_KEY); } catch (e) {} }
+  function cardValNorm(v) {
+    if (v === undefined || v === null || v === "" || v === false) return undefined;
+    if (Array.isArray(v) && (!v.length || v.every((x) => x === null))) return undefined;
+    if (v && typeof v === "object" && !Array.isArray(v) && "src" in v && !v.src) return undefined;
+    return v;
+  }
+  const cardValSame = (a, b) => stableJson(cardValNorm(a)) === stableJson(cardValNorm(b));
+  const CARD_HEAVY_SET = new Set(CARD_EXTRA_FIELDS);
+  /* Returns true when the overlay changed (the caller persists it). `ids` limits the pass; default every card. */
+  function cardDeltaPrune(ids) {
+    let changed = false;
+    const saved = adminSavedRead(), now = Date.now();
+    let savedChanged = false;
+    (ids || Object.keys(ADMIN_EDITS.cards || {}).concat(Object.keys(ADMIN_EDITS.cardTimeline || {}))).forEach((id) => {
+      const p = PRISTINE_CARDS[id];
+      if (!p || isCreatedCard(id)) return;
+      const heavyIn = cardExtraLoaded(id);
+      const d = ADMIN_EDITS.cards && ADMIN_EDITS.cards[id];
+      const mark = saved[id];
+      const stale = mark && now - (mark.at || 0) > ADMIN_SAVED_TTL;
+      if (d) {
+        Object.keys(d).forEach((f) => {
+          if (CARD_HEAVY_SET.has(f) && !(f === "image" && p.artwork) && !heavyIn) return;
+          const filesHaveIt = cardValSame(d[f], p[f]);
+          const savedAndUntouched = stale && mark.fields && f in mark.fields && cardValSame(d[f], mark.fields[f]);
+          if (filesHaveIt || savedAndUntouched) {
+            delete d[f]; changed = true;
+            if (CARD_BY_ID[id]) CARD_BY_ID[id][f] = p[f];   // the live card follows the files
+          }
+        });
+        if (!Object.keys(d).length) delete ADMIN_EDITS.cards[id];
+      }
+      const tl0 = ADMIN_EDITS.cardTimeline && ADMIN_EDITS.cardTimeline[id];
+      const tl = tl0 === "none" ? null : tl0;   // "none" takes a card off the timelines: in the files, no `timeline`
+      if (tl0 !== undefined) {
+        const savedTl = stale && mark.fields && "timeline" in mark.fields && cardValSame(tl, mark.fields.timeline);
+        if (cardValSame(tl, p.timeline) || savedTl) { delete ADMIN_EDITS.cardTimeline[id]; changed = true; }
+      }
+      if (mark && (stale || (!ADMIN_EDITS.cards[id] && !(ADMIN_EDITS.cardTimeline && id in ADMIN_EDITS.cardTimeline)))) { delete saved[id]; savedChanged = true; }
+    });
+    if (savedChanged) adminSavedWrite(saved);
+    return changed;
+  }
+  /* At boot only localStorage is written: the publish path (cloudQueuePush) is declared further down, and card
+     deltas are never published anyway. */
+  function cardDeltaPruneAndStore(ids) {
+    if (cardDeltaPrune(ids)) { try { localStorage.setItem(ADMIN_KEY, JSON.stringify(ADMIN_EDITS)); } catch (e) {} return true; }
+    return false;
+  }
   applyAdminEdits();
 
   /* ---------- state / persistence ---------- */
+  cardDeltaPruneAndStore();   // saved edits the shipped files now carry leave the overlay (see cardDeltaPrune)
   const STORE_KEY = "folio_v1";
   function defaultState() {
     return {
@@ -3598,15 +3665,33 @@
      they never publish (a dev overlay empties when baked into the data files — pushing it would wipe live edits). */
   const CLOUD_TS_KEY = "folio_cloud_ts_v1";
   let _cloudPushTimer = null, _cloudLastSent = null;
+  /* CARD FIELD EDITS ARE NO LONGER PUBLISHED HERE (Dec 2026, "save to the card files"). An admin's edit to an
+     existing card's fields is committed into data.js / data-extra/ by the Save button (adminSaveCard →
+     functions/api/admin-save.js), so the card a reader gets is the card in the repo and no stale delta can
+     shadow a later change shipped in git. These overlay sections stay LOCAL to the editing device until saved:
+     never written to content_overrides, and never adopted from it (a row published before the change still
+     carries `cards`; it is ignored). Everything else — created and deleted cards, deck moves, the glossary,
+     quotes, game pools, artefacts, … — still travels through the row, as phase 2's to move. docs/admin-editor.md
+     "Save to the card files". */
+  const CARD_FILE_KINDS = ["cards", "cardTimeline"];
+  function overlayForCloud(o) { const c = Object.assign({}, o || {}); CARD_FILE_KINDS.forEach((k) => { delete c[k]; }); return c; }
+  /* What an adopted row is applied as: the row for every other kind, and THIS device's own card-field deltas
+     (an admin's unsaved edits) — or none, for a device that cannot save them. */
+  function overlayFromCloud(row, keepLocal) {
+    const o = overlayForCloud(row);
+    CARD_FILE_KINDS.forEach((k) => { o[k] = keepLocal && ADMIN_EDITS[k] ? ADMIN_EDITS[k] : {}; });
+    return o;
+  }
   function cloudCanPublish() { return supaLoggedIn() && SUPA_PROFILE && SUPA_PROFILE.role === "admin" && !isDevOrigin(); }   // dev machines never publish: their overlay empties whenever it's baked into the data files, and pushing that would clobber live edits
   function cloudQueuePush() {   // called on every admin edit; debounced, no-op for everyone who can't publish
     if (!cloudCanPublish()) return;
     clearTimeout(_cloudPushTimer);
     _cloudPushTimer = setTimeout(async () => {
       _cloudPushTimer = null;
-      const body = stableJson(ADMIN_EDITS);
+      const pub = overlayForCloud(ADMIN_EDITS);   // card field edits are saved to the files, never published (see CARD_FILE_KINDS)
+      const body = stableJson(pub);
       if (body === _cloudLastSent) return;
-      const r = await supaFetch("/rest/v1/content_overrides?id=eq.1&select=updated_at", { method: "PATCH", body: { data: ADMIN_EDITS }, headers: { Prefer: "return=representation" } });
+      const r = await supaFetch("/rest/v1/content_overrides?id=eq.1&select=updated_at", { method: "PATCH", body: { data: pub }, headers: { Prefer: "return=representation" } });
       if (r.ok && Array.isArray(r.data) && r.data.length) {
         _cloudLastSent = body;
         try { localStorage.setItem(CLOUD_TS_KEY, r.data[0].updated_at); } catch (e) {}
@@ -3625,23 +3710,169 @@
     const head = await supaFetch("/rest/v1/content_overrides?id=eq.1&select=updated_at");
     if (!head.ok || !Array.isArray(head.data) || !head.data.length) return;   // table not migrated yet / offline → shipped files only
     if (isDevOrigin()) return;   // the dev machine's local overlay is its working copy — never overwrite it, signed-in or not
+    /* A device that cannot save to the card files holds no business with card-field deltas: any it has were
+       ADOPTED from a row published before Dec 2026, and left alone they would shadow every later change to
+       those cards shipped in git. Only when it is certain this is not an admin (signed out, or a loaded
+       profile that is not one) — an admin whose profile has not loaded must not lose unsaved edits. */
+    const surelyNotAdmin = !supaLoggedIn() || (SUPA_PROFILE && SUPA_PROFILE.role !== "admin");
+    if (surelyNotAdmin && CARD_FILE_KINDS.some((k) => ADMIN_EDITS[k] && Object.keys(ADMIN_EDITS[k]).length)) {
+      reapplyAdminOverlay(overlayFromCloud(ADMIN_EDITS, false));
+      try { localStorage.setItem(ADMIN_KEY, JSON.stringify(ADMIN_EDITS)); } catch (e) {}
+      if (current) render();
+    }
     let baseline = null; try { baseline = localStorage.getItem(CLOUD_TS_KEY); } catch (e) {}
     const fresh = head.data[0].updated_at !== baseline;
     if (!fresh && !cloudCanPublish()) return;   // nothing to adopt and nothing to publish — the body is never needed
     const r = await supaFetch("/rest/v1/content_overrides?id=eq.1&select=data,updated_at");
     if (!r.ok || !Array.isArray(r.data) || !r.data.length) return;
     const row = r.data[0];
-    const remote = stableJson(row.data || {});
+    const remote = stableJson(overlayForCloud(row.data || {}));
     if (fresh) {
-      // the published content changed since this device last saw it → adopt it (reset to pristine + re-apply)
-      reapplyAdminOverlay(row.data || {});
-      try { localStorage.setItem(ADMIN_KEY, JSON.stringify(row.data || {})); localStorage.setItem(CLOUD_TS_KEY, row.updated_at); } catch (e) {}
+      // the published content changed since this device last saw it → adopt it (reset to pristine + re-apply),
+      // keeping this admin device's own unsaved card-field edits (they are never in the row — CARD_FILE_KINDS)
+      reapplyAdminOverlay(overlayFromCloud(row.data || {}, cloudCanPublish()));
+      try { localStorage.setItem(ADMIN_KEY, JSON.stringify(ADMIN_EDITS)); localStorage.setItem(CLOUD_TS_KEY, row.updated_at); } catch (e) {}
       _cloudLastSent = remote;
       if (current) render();
     } else {
       _cloudLastSent = remote;
-      if (cloudCanPublish() && stableJson(ADMIN_EDITS) !== remote) cloudQueuePush();   // this admin device edited while offline → publish
+      if (cloudCanPublish() && stableJson(overlayForCloud(ADMIN_EDITS)) !== remote) cloudQueuePush();   // this admin device edited while offline → publish
     }
+  }
+
+  /* ---------- SAVE TO THE CARD FILES (Dec 2026, on request) ----------
+     "I want admin edits to change the card files themselves, so the card I see is always the real card."
+     The editor's Save button sends ONE card's field edits to the Pages Function `/api/admin-save`
+     (functions/api/admin-save.js), which checks the sender is an admin, splices the card's line in data.js and
+     its row in data-extra/<collection>.js on main through admin/card-lines.js, and commits them as
+     "Admin edit: <id>". Merging to main deploys, so the edit reaches readers with the next deploy (about two
+     minutes) — and the repo, which every later Claude session reads, has it at once.
+     · Edits stay LOCAL while typing (the overlay, as before); only Save sends them. They are no longer
+       published to content_overrides (CARD_FILE_KINDS).
+     · `base` is the hash of the card's two lines in the files this page was served (PRISTINE_CARDS, through
+       FolioCardLines.linesOf). If main's lines differ the function answers 409 with the newer card: that card
+       becomes this page's baseline, the admin's own text stays on top of it, and both are shown side by side
+       to reapply (cardAdoptNewer / the conflict panel); a second Save then writes over the newer card knowingly.
+     · On success the delta stays until the deployed files carry it (cardDeltaPrune), so nothing flickers back.
+     · Dev origins never call it (cardSaveCanCall): a dev machine's edits ship through git, as always.
+     Phase 1 covers field edits on EXISTING cards. Created and deleted cards, deck moves, the glossary, quotes,
+     game pools, artefacts … keep the overlay path. docs/admin-editor.md "Save to the card files". */
+  /* Keep in step with FolioCardLines.SAVE_FIELDS (admin/card-lines.js; test-card-lines.js compares the two). */
+  const CARD_SAVE_FIELDS = ["answerText", "difficulty", "undatable", "timeline", "sources", "dateCites", "image", "video", "questions", "question", "answer", "answerDate", "abstract"];
+  function cardSaveCanCall() { return !isDevOrigin() && cloudCanPublish() && !!(SUPA && SUPA.access_token); }
+  function cardSavePayload(id) {
+    const d = (ADMIN_EDITS.cards || {})[id] || {}, fields = {}, localOnly = [];
+    Object.keys(d).forEach((k) => { if (CARD_SAVE_FIELDS.indexOf(k) >= 0) fields[k] = d[k]; else localOnly.push(k); });
+    if (ADMIN_EDITS.cardTimeline && id in ADMIN_EDITS.cardTimeline) fields.timeline = ADMIN_EDITS.cardTimeline[id];
+    return { fields, localOnly };
+  }
+  // the card has field edits that have not been sent (or were changed again after the last Save)
+  function cardHasUnsaved(id) {
+    if (!id || isCreatedCard(id)) return false;
+    const f = cardSavePayload(id).fields, keys = Object.keys(f);
+    if (!keys.length) return false;
+    const m = adminSavedRead()[id];
+    return !(m && m.fields && keys.every((k) => k in m.fields && cardValSame(f[k], m.fields[k])));
+  }
+  function cardSaveHeadHTML(id) {
+    if (isCreatedCard(id)) return '<span class="admin-save-state" id="adminSaveState" data-kind="note" title="A card made in the editor is still published through the live overlay; saving new cards to the files is phase 2.">New card · overlay</span>';
+    if (isDevOrigin()) return '<span class="admin-save-state" id="adminSaveState" data-kind="note" title="On a development copy edits stay in this browser and ship through git (Save to project). The Save button is on the live site only.">Local copy</span>';
+    return '<span class="admin-save-state" id="adminSaveState" role="status" aria-live="polite"></span><button class="admin-save-card" id="adminSaveCard" type="button" disabled>Save</button>';
+  }
+  function adminSaveRefresh(id) {
+    const btn = document.getElementById("adminSaveCard"), el = document.getElementById("adminSaveState");
+    if (!btn || !el || !id) return;
+    const st = _cardSaveState[id] || {}, unsaved = cardHasUnsaved(id), pending = !!adminSavedRead()[id];
+    btn.disabled = !!st.busy || !unsaved || !cardSaveCanCall();
+    btn.textContent = st.busy ? "Saving…" : "Save";
+    let msg = st.msg || "", kind = st.kind || "";
+    if (!st.busy && unsaved && kind !== "err" && kind !== "conflict") { msg = "Unsaved changes"; kind = "dirty"; }
+    else if (!st.busy && !unsaved && kind !== "ok" && kind !== "err") { msg = pending ? "Saved, live in about 2 minutes" : ""; kind = pending ? "ok" : ""; }
+    if (unsaved && !cardSaveCanCall()) { msg = "Sign in again to save"; kind = "err"; }
+    el.textContent = msg; el.dataset.kind = kind;
+  }
+  /* A 409: main's card is newer than the one this page opened. It becomes the baseline (PRISTINE_CARDS, so the
+     next `base` is its hash), every field the admin has NOT edited follows it, and the admin's own edits stay on
+     top, unsent, to be compared and reapplied. Lasts for this page only: a reload rebuilds the baseline from the
+     files it is served, which are the newer card once the deploy lands. */
+  function cardAdoptNewer(id, card) {
+    const p = PRISTINE_CARDS[id], live = CARD_BY_ID[id];
+    if (!p || !live || !card || card.id !== id) return;
+    Object.keys(p).forEach((k) => { if (k !== "id") delete p[k]; });
+    Object.keys(card).forEach((k) => { if (k !== "id") p[k] = card[k]; });
+    const d = (ADMIN_EDITS.cards || {})[id] || {};
+    Object.keys(live).forEach((k) => { if (k !== "id" && !(k in card) && !(k in d)) delete live[k]; });
+    Object.keys(card).forEach((k) => { if (k !== "id" && !(k in d)) live[k] = card[k]; });
+    uCacheBust();
+  }
+  async function adminSaveCard(id) {
+    const st = _cardSaveState[id] = _cardSaveState[id] || {};
+    if (st.busy || !cardSaveCanCall()) return;
+    const { fields } = cardSavePayload(id);
+    if (!Object.keys(fields).length) return;
+    st.busy = true; st.kind = ""; st.msg = "Saving…"; adminSaveRefresh(id);
+    try {
+      if (!(await ensureData("cardLines")) || !window.FolioCardLines) throw new Error("The save module could not be loaded — check the connection and try again.");
+      await ensureCardExtra(id);
+      const base = await window.FolioCardLines.baseOf(PRISTINE_CARDS[id]);
+      const send = () => fetch("/api/admin-save", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: "Bearer " + ((SUPA && SUPA.access_token) || "") },
+        body: JSON.stringify({ id, fields, base }),
+      });
+      let res = await send();
+      if (res.status === 401 && (await supaRefresh())) res = await send();   // an expired token: refresh once, as supaFetch does
+      let body = null; try { body = await res.json(); } catch (e) {}
+      if (res.ok && body && body.ok) {
+        /* What the files now hold (the server sanitizes, drops empty fields) replaces what was sent, so the
+           delta matches the deployed card exactly when it lands and cardDeltaPrune can let it go. */
+        const card = body.card || {}, wrote = {};
+        Object.keys(fields).forEach((f) => {
+          const v = card[f];
+          if (v !== undefined && !cardValSame(v, fields[f])) {
+            if (f === "timeline") ADMIN_EDITS.cardTimeline[id] = v;
+            else { ADMIN_EDITS.cards[id][f] = v; if (CARD_BY_ID[id]) CARD_BY_ID[id][f] = v; }
+          }
+          wrote[f] = f === "timeline" ? ADMIN_EDITS.cardTimeline[id] : ADMIN_EDITS.cards[id][f];
+        });
+        const m = adminSavedRead(); m[id] = { at: Date.now(), fields: wrote, commit: body.commit || "" }; adminSavedWrite(m);
+        st.kind = "ok";
+        st.msg = body.unchanged ? "Already in the files — live with the next deploy" : "Saved, live in about 2 minutes";
+        if (body.notes && body.notes.length) st.msg += " · cleaned: " + body.notes.slice(0, 3).join(", ") + (body.notes.length > 3 ? "…" : "");
+        delete st.conflict;
+        writeAdminEdits();
+        toast(body.unchanged ? "Nothing to save — the files already say this" : "Saved to the card files");
+      } else if (res.status === 409 && body && body.card) {
+        cardAdoptNewer(id, body.card);
+        st.kind = "conflict"; st.conflict = { card: body.card, sent: fields };
+        st.msg = "Not saved: this card changed since you opened it";
+      } else {
+        st.kind = "err";
+        st.msg = (body && body.error) || (res.status === 404 ? "Saving is not set up on this site yet (no /api/admin-save)." : "Save failed (" + res.status + ").");
+      }
+    } catch (e) {
+      st.kind = "err"; st.msg = String((e && e.message) || e || "Save failed.");
+    }
+    st.busy = false;
+    if (st.kind === "conflict" && current && current.name === "admin" && adminState.card === id) adminRenderEditor();   // redraw on the newer card, with the comparison
+    else adminSaveRefresh(id);
+  }
+  /* The 409 comparison: for every field the admin sent, what main holds now beside the admin's own text (kept
+     in the editor). Shown as source, escaped — it is for reading and copying, not rendering. */
+  function cardSaveConflictHTML(id) {
+    const st = _cardSaveState[id];
+    if (!st || st.kind !== "conflict" || !st.conflict) return "";
+    const fmt = (v) => v === undefined || v === null ? "(none)" : typeof v === "string" ? v : JSON.stringify(v, null, 1);
+    const rows = Object.keys(st.conflict.sent).map((f) => {
+      const now = f === "timeline" ? st.conflict.card.timeline : st.conflict.card[f];
+      const mine = f === "timeline" ? (ADMIN_EDITS.cardTimeline || {})[id] : ((ADMIN_EDITS.cards || {})[id] || {})[f];
+      return '<div class="csc-row"><div class="csc-f">' + esc(f) + '</div>' +
+        '<div class="csc-col"><span class="csc-h">On main now</span><pre class="csc-v">' + esc(fmt(now)) + '</pre></div>' +
+        '<div class="csc-col"><span class="csc-h">Yours — still in the editor</span><pre class="csc-v">' + esc(fmt(mine)) + '</pre></div></div>';
+    }).join("");
+    return '<div class="card-save-conflict" id="cardSaveConflict" role="alert"><div class="csc-head"><b>This card was changed on main after you opened it</b>, so nothing was saved. ' +
+      'The editor now shows the newer card with your edits kept on top. Compare below, adjust your text, then press Save again to write it over the newer card.' +
+      '<button type="button" class="csc-close" id="cardSaveConflictClose">Dismiss</button></div>' + rows + '</div>';
   }
 
   /* THE RECONCILE (boot, and a device brought back to the front): pull, then merge field by field against
@@ -12182,6 +12413,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        the books with a pronunciation lexicon, and the player. Asked for by the book's Listen button and its "Read from
        here" only; a book's own lexicon is its own bundle (`pronBundle`). */
     listen: { files: ["listen/segment.js", "listen/pron/index.js", "listen/listen.js"] },
+    /* THE ADMIN EDITOR'S SAVE (Dec 2026): the card-line module the Pages Function uses too (admin/card-lines.js) —
+       here only to hash the two lines of the card the editor opened (`base`). Asked for by adminSaveCard alone. */
+    cardLines: { files: ["admin/card-lines.js"] },
     /* HI-RES RIVERS for the Roman and Greek frames (Sep 2026, on request): the river locator's own river, drawn in gold by the engine's window (atlas/atlas-windows.js). Their own bundles beside rivers.js: a reader on a thin
        connection who gets one and not the other still has a better map. Asked for by the locator windows of the collection that frames it, never waited for past the window. ~89 KB and ~47 KB. (The hi-res COAST bundles that used to
        sit beside them went in Phase 5 with v1's window: the engine draws its own coast at every level.) */
@@ -12416,6 +12650,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           live[k] = t[id][k];
         });
       });
+      // a saved heavy edit (an abstract, the sources, the picture) can be checked against the files only now
+      const edited = Object.keys(t).filter((id) => (ADMIN_EDITS.cards || {})[id]);
+      if (edited.length) cardDeltaPruneAndStore(edited);
     });
     uCacheBust();
   }
@@ -19075,7 +19312,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "renewal of its copyright, or of Thornton's revision, appears in the US copyright renewal records, so " +
         "Folio treats it as public domain in the United States. Thornton's dates are unknown, so no claim is made " +
         "for countries where copyright runs for a life plus seventy years. The text is the validated Wikisource " +
-        "transcription; Paul Klee's illustrations are not reproduced.",
+        "transcription. Paul Klee's 26 illustrations, first published in 1920 (Klee died in 1940), are shown beside " +
+        "it from scans of this printing on Wikimedia Commons.",
       sourceName: "Wikisource",
       sourceUrl: "https://en.wikisource.org/wiki/Candide",
       /* Paired on the CHAPTER, as The Prince is: neither column numbers anything smaller. The French is Louis
@@ -19085,6 +19323,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 30,
       total: 30,
+      /* Klee's 26 drawings in this printing, back beside the chapters (Dec 2026): books/figures/<id>.js, from
+         .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 30 chapters
          (every `.ttip`, Nov 2026). Voltaire's BULGARIANS are a fictional army, not the country; the PANTHEON of the
          front matter is the New York publisher; RALEIGH is Sir Walter, not the city; MILO is the island of Melos,
@@ -21524,6 +21765,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Book",
       count: 30,
       total: 30,
+      /* the 18 pictures set into the text of the 1896 edition, back beside the Books (Dec 2026): books/figures/<id>.js,
+         from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
     },
     {
       id: "nitobe-bushido",
@@ -47756,7 +48000,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* …and "site" (2026-12-12, on request, wh-001: "ensure the Lomekwi dot is golden highlighted rather than just red"): a place of the card's own
          subject that is neither a person's nor a ruler's — a find site — drawn as the gold dot a birth place is. */
       const role = /^(birth|death|capital|site)$/.test(String(a && a.role || "")) ? a.role : "";
-      return p && isFinite(p[0]) && isFinite(p[1]) && Math.abs(p[0]) <= 180 && Math.abs(p[1]) <= 90 && String(a.name || "").trim() ? { name: String(a.name).trim(), at: p, role: role, label: a.label === true } : null;
+      /* `peak: true` (2026-12-17, on request, rm-327: "red dots (or a triangle for Vesuvius)"): a mountain among the card's places, drawn as the
+         siblings' red peak triangle instead of the red dot (atlas-windows.js reads it where it sorts the `also` places). */
+      return p && isFinite(p[0]) && isFinite(p[1]) && Math.abs(p[0]) <= 180 && Math.abs(p[1]) <= 90 && String(a.name || "").trim() ? { name: String(a.name).trim(), at: p, role: role, label: a.label === true, peak: a.peak === true } : null;
     }).filter(Boolean) : [];
     /* `ask` (Oct 2026, on request: the rivers-and-mountains decks "should work the same way as the state or country cards"): the window IS the card's question —
        drawn on the FRONT, unnamed until the answer is shown, and not again on the back (see cardLocatorFront). */
@@ -47881,7 +48127,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const areaSet = m.areas && typeof m.areas === "object" && DATA_BUNDLES["area:" + m.areas.set] ? String(m.areas.set) : "";
     const shades = areaSet && Array.isArray(m.areas.shades) ? m.areas.shades.map((g) => ({ name: String((g && g.name) || "").trim(), note: String((g && g.note) || "").trim() })).filter((g) => g.name).slice(0, 2) : [];
     if (!keys.length && !shades.length) return null;
-    return { name: name, note: membersNote(m.note), keys: keys, at: at, atName: at ? String(m.atName || "").trim() : "", label: String(m.label || "").trim(), year: groups.length ? year : null, groups: groups, span: span, front: front, frame: Array.isArray(m.frame) && m.frame.length === 4 && m.frame.every((v) => isFinite(v)) && m.frame[0] < m.frame[2] && m.frame[1] < m.frame[3] ? m.frame.map(Number) : null, zoom: Number(m.zoom) || 0, layer: layer, areas: shades.length ? { set: areaSet, shades: shades } : null };
+    /* `contestedKey: { name, note }` (2026-12-17, on request, rm-384: "add a second legend entry explaining why Cyprus is shaded rather than highlighted"): a
+       second row of the key, on a striped swatch, for ground the window draws as a CONTESTED face (history.bin's `contested:` entities, hatched in the two
+       claimants' colours by atlas-gl.js) — the first group's gold striped with the plain land it shares the claim with. Only on a past year's window. */
+    const ck = groups.length && m.contestedKey && typeof m.contestedKey === "object" && String(m.contestedKey.name || "").trim() ? { name: String(m.contestedKey.name).trim(), note: String(m.contestedKey.note || "").trim() } : null;
+    return { contestedKey: ck, name: name, note: membersNote(m.note), keys: keys, at: at, atName: at ? String(m.atName || "").trim() : "", label: String(m.label || "").trim(), year: groups.length ? year : null, groups: groups, span: span, front: front, frame: Array.isArray(m.frame) && m.frame.length === 4 && m.frame.every((v) => isFinite(v)) && m.frame[0] < m.frame[2] && m.frame[1] < m.frame[3] ? m.frame.map(Number) : null, zoom: Number(m.zoom) || 0, layer: layer, areas: shades.length ? { set: areaSet, shades: shades } : null };
   }
   /* NO SOURCE LINE ABOVE A WINDOW (2026-11-19, on request: "remove the source attribution line above atlas windows"): a members note that only says whose
      borders these are ("borders as the Cliopatria dataset maps them") is dropped at render, and a note that starts with that clause keeps only what follows it;
@@ -47904,7 +48154,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (m.areas) return '<div class="war-key members-key">' + m.areas.shades.map((g, i) => '<span class="wk-side ' + (i ? "wk-area2" : "wk-sel") + '">' + cardWarSwatch(i ? TINT_AREA2 : TINT_AREA1) +
       '<b class="wk-name">' + esc(g.name) + "</b>" + (g.note ? ' <span class="wk-role">' + esc(g.note) + "</span>" : "") + "</span>").join("") + (m.note ? '<span class="wk-side wk-note"><span class="wk-role">' + esc(m.note) + "</span></span>" : "") + "</div>";
     if (m.groups.length) return '<div class="war-key members-key">' + m.groups.map((g, i) => '<span class="wk-side ' + (i === 2 ? "wk-third" : i ? "wk-late" : "wk-sel") + '">' + cardWarSwatch(i === 2 ? TINT_THIRD : i ? TINT_LATE : TINT_SEL) +
-      '<b class="wk-name">' + esc(g.name) + "</b>" + (g.note ? ' <span class="wk-role">' + esc(g.note) + "</span>" : "") + "</span>").join("") + (m.note ? '<span class="wk-side wk-note"><span class="wk-role">' + esc(m.note) + "</span></span>" : "") + cardBordersLine(m) + "</div>";
+      '<b class="wk-name">' + esc(g.name) + "</b>" + (g.note ? ' <span class="wk-role">' + esc(g.note) + "</span>" : "") + "</span>").join("") +
+      (m.contestedKey ? '<span class="wk-side wk-contested"><i class="wk-sw" style="background:repeating-linear-gradient(45deg,rgba(' + TINT_SEL.rgb + ',.62) 0 2px,rgba(150,146,138,.7) 2px 4px);border-color:' + TINT_SEL.line + '" aria-hidden="true"></i><b class="wk-name">' + esc(m.contestedKey.name) + "</b>" + (m.contestedKey.note ? ' <span class="wk-role">' + esc(m.contestedKey.note) + "</span>" : "") + "</span>" : "") +
+      (m.note ? '<span class="wk-side wk-note"><span class="wk-role">' + esc(m.note) + "</span></span>" : "") + cardBordersLine(m) + "</div>";
     return '<div class="war-key members-key"><span class="wk-side wk-sel">' + cardWarSwatch(TINT_SEL) +
       '<b class="wk-name">' + esc(m.name) + "</b>" + (m.note ? ' <span class="wk-role">' + esc(m.note) + "</span>" : "") + "</span>" + cardBordersLine(m) + "</div>";
   }
@@ -49411,7 +49663,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        names"): families.js `src` lists the family sources whose cited passage names that person, mapped to their numbers in the card's
        Sources section; a person with none, or a surface with no Sources list, gets no marker */
     const fnFor = (id) => (!cite || !g.P[id] ? "" : (g.P[id].src || []).map((i) => cite.nums[i]).filter((n) => n > 0)
-      .filter((n, i, a) => a.indexOf(n) === i).map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join(""));
+      .filter((n, i, a) => a.indexOf(n) === i).map((n) => '<sup class="fn" data-fn="' + n + '"></sup>').join("")).replace(/^(.+)$/, '<span class="fx-fns">$1</span>');   // the markers sit on their own line BELOW the name (2026-12-17, on request)
     const box = sec.querySelector(".fx");
     box.removeAttribute("aria-busy");
     const P = g.P;
@@ -49422,7 +49674,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const farOf = (x) => g.edges.filter((e) => e.a === x && e.t === "far");
     const union = (a, b) => g.unions[a + "|" + b] || null;
     const btn = (id, cls, sub, extra) => '<button type="button" class="fx-n' + (cls ? " " + cls : "") + (id === home && hist[hist.length - 1] !== home ? " fx-home" : "") + '" data-fx="' + esc(id) + '">' +
-      '<span class="fx-nm">' + esc(extra && extra.label != null ? extra.label : nm(id)) + fnFor(id) + "</span>" + (sub ? '<span class="fx-sb">' + esc(sub) + "</span>" : "") + (extra && extra.more ? '<span class="fx-more">' + esc(extra.more) + "</span>" : "") + "</button>";
+      '<span class="fx-nm">' + esc(extra && extra.label != null ? extra.label : nm(id)) + "</span>" + fnFor(id) + (sub ? '<span class="fx-sb">' + esc(sub) + "</span>" : "") + (extra && extra.more ? '<span class="fx-more">' + esc(extra.more) + "</span>" : "") + "</button>";
     const draw = (anim) => {
       const x = hist[hist.length - 1], p = P[x];
       // the line above: who this is, to the card's subject
@@ -49479,7 +49731,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<div class="fx-row fx-par">' + pr + "</div>" +
           '<div class="fx-row fx-mid"><div class="fx-side fx-l">' + (sib.length ? '<span class="fx-k">Siblings</span>' + sib.map((s) => btn(s, "fx-small")).join("") : "") + "</div>" +
             /* the focus is not a button (a click on it went nowhere); its name is the glossary link where the person has a term */
-            '<div class="fx-n fx-focus" tabindex="-1"><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + fnFor(x) + "</span></div>" +
+            '<div class="fx-n fx-focus" tabindex="-1"><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + "</span>" + fnFor(x) + "</div>" +
             '<div class="fx-side fx-r">' + (wed.length ? '<span class="fx-k">Married</span>' + wed.map(([b, u]) => btn(b, "fx-small", u.note || "", { label: "= " + nm(b) })).join("") : "") + "</div></div>" +
           (kidsHTML ? '<div class="fx-row fx-down">' + kidsHTML + "</div>" : '<div class="fx-row fx-down"><span class="fx-empty">no children recorded</span></div>') +
         "</div></div>" +
@@ -59705,12 +59957,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const whereTxt = node ? nodeWhere(node) : (memberLeaves.size ? "" : "no deck");
     host.innerHTML =
       '<div class="admin-ed-head"><div class="admin-ed-headinfo"><h2 class="admin-ed-title">' + esc(c.answer || "(untitled)") + '</h2><div class="admin-ed-key">' + esc(id) + (whereTxt ? ' &middot; ' + esc(whereTxt) : "") + '</div></div>' +
-      '<div class="admin-ed-actions">' + (studyHold ? '<button class="admin-tostudy" id="adminToStudy" type="button">&#8617; Back to studying</button>' : "") + '<span class="admin-saved" id="adminSaved"></span><button class="admin-preview" id="adminPreview" type="button">Preview</button><button class="admin-revert" id="adminRevert" type="button"' + (cardIsEdited(id) ? "" : " hidden") + '>Revert card</button><button class="admin-delete" id="adminDelete" type="button">Delete card</button></div></div>' +
+      '<div class="admin-ed-actions">' + (studyHold ? '<button class="admin-tostudy" id="adminToStudy" type="button">&#8617; Back to studying</button>' : "") + '<span class="admin-saved" id="adminSaved"></span>' + cardSaveHeadHTML(id) + '<button class="admin-preview" id="adminPreview" type="button">Preview</button><button class="admin-revert" id="adminRevert" type="button"' + (cardIsEdited(id) ? "" : " hidden") + '>Revert card</button><button class="admin-delete" id="adminDelete" type="button">Delete card</button></div></div>' +
+      cardSaveConflictHTML(id) +
       liveCardEditorHTML({ dirAttr: dirAttr, metaHtml: metaRow, imagePanel: isEnLang, videoPanel: isEnLang, sourcesPanel: isEnLang, dateCitesPanel: isEnLang });
     const editedFx = () => {
       const row = adminFindRow("card", id); if (row) row.classList.toggle("edited", cardIsEdited(id));
       const rev0 = host.querySelector("#adminRevert"); if (rev0) rev0.hidden = !cardIsEdited(id);
+      adminSaveRefresh(id);
     };
+    // Save to the card files (adminSaveCard) — and the 409 comparison's Dismiss
+    const saveBtn = host.querySelector("#adminSaveCard");
+    if (saveBtn) saveBtn.addEventListener("click", () => adminSaveCard(id));
+    const cscX = host.querySelector("#cardSaveConflictClose");
+    if (cscX) cscX.addEventListener("click", () => { const st = _cardSaveState[id]; if (st) { delete st.conflict; st.kind = ""; st.msg = ""; } const box = host.querySelector("#cardSaveConflict"); if (box) box.remove(); adminSaveRefresh(id); });
+    adminSaveRefresh(id);
     wireLiveCardEditor(host, {
       card: c,
       isEn: isEnLang,

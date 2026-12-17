@@ -196,6 +196,97 @@ await p.waitForTimeout(300);
 const tf=await p.evaluate(()=>({txt:(document.querySelector(".gm-admin .tl-intro")||{}).textContent||"",go:(document.querySelector("[data-gmgo]")||{}).dataset}));
 check("a game with its own tab says so and links it", /tab of its own/.test(tf.txt)&&tf.go&&tf.go.gmgo==="truefalse", JSON.stringify(tf));
 
+// 7) SAVE TO THE CARD FILES (Dec 2026; adminSaveCard, functions/api/admin-save.js).
+// a) on this DEV origin the editor offers no Save and never calls the function
+let devCalls=0; await p.route("**/api/admin-save",(r)=>{devCalls++;r.fulfill({status:500,body:"{}"});});
+await p.reload({waitUntil:"load"}); await p.waitForTimeout(900);
+await p.evaluate(()=>{const t=document.querySelector('.admin-tab[data-atab="cards"]'); if(t) t.click();}); await p.waitForTimeout(500);
+if(!(await p.evaluate(()=>!!document.querySelector(".card-edit-single")))) await p.evaluate(()=>{const r=document.querySelector(".admin-card-row .acr-open");if(r)r.click();});
+await p.waitForSelector(".card-edit-single",{timeout:8000}).catch(()=>{}); await p.waitForTimeout(500);
+const devSave=await p.evaluate(()=>({btn:!!document.querySelector("#adminSaveCard"),state:(document.querySelector("#adminSaveState")||{}).textContent||""}));
+check("dev origin: no Save button, says it is a local copy", !devSave.btn && /Local copy/.test(devSave.state), JSON.stringify(devSave));
+// b) on a live-like origin, signed in as an admin, with GitHub's side mocked at /api/admin-save
+{
+  const L=require("../admin/card-lines.js");const io=require("./card-io.js");const {cards:allCards}=io.loadCards();
+  const byId=Object.fromEntries(allCards.map(c=>[c.id,c]));
+  const ORIGIN="https://folio.test";let deployed=null;   // { id, question } once the "deploy" has landed
+  /* serviceWorkers "block": on a non-dev origin the SW registers and would serve the cached data.js, hiding the "deploy" */
+  const ctx=await b.newContext({serviceWorkers:"block"});const errs2=[];const saves=[];const cloudPatches=[];let reply=null;
+  await ctx.route((u)=>/supabase\.co/.test(u.toString()),async(r)=>{
+    const u=new URL(r.request().url()),m=r.request().method();
+    if(m!=="GET"&&/content_overrides/.test(u.pathname))cloudPatches.push(r.request().postData()||"");
+    let body=[];
+    if(/\/auth\/v1\/user/.test(u.pathname))body={id:"cccccccc-0000-4000-8000-000000000003",email:"root@test"};
+    else if(/\/rest\/v1\/profiles/.test(u.pathname))body=[{id:"cccccccc-0000-4000-8000-000000000003",username:"root",name:"Root",role:"admin"}];
+    await r.fulfill({status:200,contentType:"application/json",headers:{"access-control-allow-origin":"*"},body:JSON.stringify(body)});
+  });
+  await ctx.route(ORIGIN+"/**",async(r)=>{
+    const u=new URL(r.request().url());let pth=decodeURIComponent(u.pathname);if(pth==="/")pth="/index.html";
+    if(pth==="/api/admin-save"){const req=JSON.parse(r.request().postData()||"{}");saves.push({req,auth:r.request().headers()["authorization"]});const out=reply(req);await r.fulfill({status:out[0],contentType:"application/json",body:JSON.stringify(out[1])});return;}
+    const f=path.join(root,pth);
+    if(!fs.existsSync(f)){await r.fulfill({status:404,body:""});return;}
+    let data=fs.readFileSync(f);
+    if(deployed&&(pth==="/data.js")){const dt=data.toString("utf8");const cur=L.readCard(dt,"",deployed.id);const c=Object.assign(L.splitCard(cur.card).light,{question:deployed.question});data=Buffer.from(L.spliceCard(dt,"",c).dataText);}
+    await r.fulfill({status:200,contentType:T[path.extname(f)]||"application/octet-stream",body:data});
+  });
+  await ctx.addInitScript(()=>{ if(!sessionStorage.getItem("t7")){ sessionStorage.setItem("t7","1"); localStorage.removeItem("folio_admin_v1"); localStorage.removeItem("folio_admin_saved_v1"); localStorage.removeItem("folio_admin_ui_v1"); }
+    localStorage.setItem("folio_supa_v1",JSON.stringify({access_token:"mock-token",refresh_token:"mock-refresh",expires_at:Date.now()+3600e3,user:{id:"cccccccc-0000-4000-8000-000000000003",email:"root@test"}})); });
+  const q=await ctx.newPage();
+  q.on("pageerror",e=>errs2.push("pageerror: "+String(e).slice(0,200)));
+  const openFirstCard=async()=>{
+    await q.evaluate(()=>{const t=document.querySelector('.admin-tab[data-atab="cards"]'); if(t) t.click();}); await q.waitForTimeout(500);
+    if(!(await q.evaluate(()=>!!document.querySelector(".card-edit-single")))){await q.evaluate(()=>{const r=document.querySelector(".admin-card-row .acr-open");if(r)r.click();});}
+    await q.waitForSelector(".card-edit-single",{timeout:8000}).catch(()=>{}); await q.waitForTimeout(500);
+    return q.evaluate(()=>((document.querySelector(".admin-ed-key")||{}).textContent||"").split(/\s/)[0]);
+  };
+  await q.goto(ORIGIN+"/#admin",{waitUntil:"load"}); await q.waitForTimeout(1500);
+  const id=await openFirstCard();
+  const st=async()=>q.evaluate(()=>({btn:!!document.querySelector("#adminSaveCard"),dis:(document.querySelector("#adminSaveCard")||{}).disabled,state:(document.querySelector("#adminSaveState")||{}).textContent||""}));
+  const s0=await st();
+  check("live origin: a Save button, idle while nothing is edited", !!id && byId[id] && s0.btn && s0.dis===true, id+" "+JSON.stringify(s0));
+  const typeQ=async(txt)=>{await q.dblclick('.card-edit-single [data-field="question"]');await q.click('.card-edit-single [data-field="question"]');await q.keyboard.press("End");await q.keyboard.type(txt,{delay:5});await q.waitForTimeout(500);};
+  await typeQ(" ZZSAVEZZ");
+  const s1=await st();
+  check("an edit stays local and arms Save", s1.dis===false && /Unsaved/.test(s1.state) && saves.length===0, JSON.stringify(s1));
+  reply=(req)=>[200,{ok:true,commit:"c0ffee",card:Object.assign({},byId[req.id],{question:req.fields.question}),base:"x",changed:["question"],notes:[]}];
+  await q.click("#adminSaveCard"); await q.waitForTimeout(1200);
+  const s2=await st();
+  const sent=saves[0]||{req:{}};
+  const wantBase=await L.baseOf(byId[id]);
+  check("Save sends { id, fields, base } with the admin's token", sent.req.id===id && /ZZSAVEZZ/.test((sent.req.fields||{}).question||"") && sent.auth==="Bearer mock-token", JSON.stringify(sent.req).slice(0,160));
+  check("base is the hash of the card's two lines in the files served", sent.req.base===wantBase, sent.req.base+" vs "+wantBase);
+  check("on success: 'Saved, live in about 2 minutes', Save idle", /Saved, live in about 2 minutes/.test(s2.state) && s2.dis===true, JSON.stringify(s2));
+  const keep=await q.evaluate((id)=>{const o=JSON.parse(localStorage.getItem("folio_admin_v1")||"{}");const m=JSON.parse(localStorage.getItem("folio_admin_saved_v1")||"{}");return {delta:!!((o.cards||{})[id]||{}).question,marker:!!m[id]};},id);
+  check("the delta is kept until the deploy carries it, with a saved marker", keep.delta && keep.marker, JSON.stringify(keep));
+  check("card edits are never published to content_overrides", !cloudPatches.some(b=>/ZZSAVEZZ|"cards"/.test(b)), cloudPatches.length+" patches");
+  // the deploy lands: data.js now carries the edit → the delta and the marker go
+  const editedQ=await q.evaluate((id)=>JSON.parse(localStorage.getItem("folio_admin_v1")).cards[id].question,id);
+  deployed={id,question:editedQ};
+  await q.reload({waitUntil:"load"}); await q.waitForTimeout(1500);
+  const gone=await q.evaluate((id)=>{const o=JSON.parse(localStorage.getItem("folio_admin_v1")||"{}");const m=JSON.parse(localStorage.getItem("folio_admin_saved_v1")||"{}");return {delta:!!(o.cards||{})[id],marker:!!m[id]};},id);
+  check("once the deployed data.js carries it, the delta and marker clear", !gone.delta && !gone.marker, JSON.stringify(gone));
+  // 409: main moved on — the newer card is shown, my text kept, and the next Save is based on the newer card
+  await openFirstCard();
+  await typeQ(" ZZTWOZZ");
+  const newer=Object.assign({},byId[id],{question:editedQ,answer:"NEWER ANSWER ZZ"});
+  reply=(req)=>[409,{error:"conflict",card:newer,base:"y"}];
+  await q.click("#adminSaveCard"); await q.waitForTimeout(1200);
+  const c1=await q.evaluate(()=>({panel:!!document.querySelector("#cardSaveConflict"),q:(document.querySelector('.card-edit-single [data-field="question"]')||{}).textContent||"",a:(document.querySelector('.card-edit-single [data-field="answer"]')||{}).textContent||"",dis:(document.querySelector("#adminSaveCard")||{}).disabled}));
+  check("409: the comparison is shown, the newer card drawn, my text kept, Save still armed", c1.panel && /ZZTWOZZ/.test(c1.q) && /NEWER ANSWER ZZ/.test(c1.a) && c1.dis===false, JSON.stringify(c1).slice(0,200));
+  reply=(req)=>[200,{ok:true,commit:"beef",card:Object.assign({},newer,{question:req.fields.question}),base:"z",changed:["question"],notes:[]}];
+  await q.click("#adminSaveCard"); await q.waitForTimeout(1200);
+  const last=saves[saves.length-1].req;
+  check("…and the second Save is based on the newer card", last.base===await L.baseOf(newer) && /ZZTWOZZ/.test(last.fields.question) && !("answer" in last.fields), JSON.stringify(last).slice(0,160));
+  // the fallback: a saved delta half an hour old leaves even if the files never caught up
+  await q.evaluate((id)=>{const m=JSON.parse(localStorage.getItem("folio_admin_saved_v1")||"{}");if(m[id])m[id].at=Date.now()-31*60*1000;localStorage.setItem("folio_admin_saved_v1",JSON.stringify(m));},id);
+  await q.reload({waitUntil:"load"}); await q.waitForTimeout(1500);
+  const fb=await q.evaluate((id)=>{const o=JSON.parse(localStorage.getItem("folio_admin_v1")||"{}");return {delta:!!(o.cards||{})[id],marker:!!JSON.parse(localStorage.getItem("folio_admin_saved_v1")||"{}")[id]};},id);
+  check("a saved delta older than half an hour leaves (the files are the authority)", !fb.delta && !fb.marker, JSON.stringify(fb));
+  check("live origin: no page errors", errs2.length===0, errs2.join(" | "));
+  await ctx.close();
+}
+check("dev origin never called /api/admin-save", devCalls===0);
+
 check("no console/page errors", errs.length===0, errs.join(" | "));
 await b.close();s.close();
 console.log("\n"+(fail?fail+" failed":"all passed"));process.exit(fail?1:0);})();

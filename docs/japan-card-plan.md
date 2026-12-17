@@ -834,16 +834,16 @@ that comes to hand.
     jp-398  Imjin War
     jp-399  Siege of Busanjin
     jp-400  Yi Sun-sin and the naval war
-    jp-401  The campaign of 1597 and the withdrawal
-    jp-402  What the Korean invasions cost
-    jp-403  The Korean potters taken to Japan
+    jp-401  Battle of Noryang
+    jp-402  Mimizuka
+    jp-403  Arita ware
     jp-404  Tokugawa Ieyasu
-    jp-405  The council of regents and the succession crisis
+    jp-405  Council of Five Elders
     jp-406  Battle of Sekigahara
-    jp-407  The making of the Tokugawa settlement
+    jp-407  Ikkoku ichijō rei
     jp-408  Siege of Osaka
-    jp-409  The end of the Toyotomi
-    jp-410  What unification changed
+    jp-409  Toyotomi Hideyori
+    jp-410  Genna Enbu
 
 ## Tokugawa Japan
 
@@ -851,142 +851,142 @@ that comes to hand.
 
     jp-411  Tokugawa shogunate
     jp-412  Edo period
-    jp-413  Han system
-    jp-414  The shogun and the emperor
+    jp-413  han
+    jp-414  Kyoto Shoshidai
     jp-415  Kinchū narabini kuge shohatto
     jp-416  Buke shohatto
     jp-417  Daimyō
-    jp-418  The domain and its finances
+    jp-418  hansatsu
     jp-419  Sankin-kōtai
-    jp-420  What alternate attendance cost
-    jp-421  Fudai and tozama
-    jp-422  The Tokugawa house lands
+    jp-420  daimyō gyōretsu
+    jp-421  tozama daimyō
+    jp-422  tenryō
     jp-423  Edo
-    jp-424  The growth of Edo
-    jp-425  The shogunal bureaucracy
+    jp-424  Tamagawa Aqueduct
+    jp-425  hatamoto
     jp-426  Rōjū
-    jp-427  Tokugawa law and justice
-    jp-428  The Tokugawa status order
-    jp-429  Samurai as administrators
-    jp-430  The stipend system and samurai poverty
+    jp-427  Kujikata Osadamegaki
+    jp-428  shinōkōshō
+    jp-429  metsuke
+    jp-430  fudasashi
     jp-431  Rōnin
-    jp-432  The masterless samurai problem
+    jp-432  Keian Uprising
     jp-433  Sakoku
-    jp-434  What "closed country" actually meant
-    jp-435  The four gateways
+    jp-434  kaikin
+    jp-435  four gateways
     jp-436  Dejima
-    jp-437  The Dutch at Nagasaki
-    jp-438  Tsushima and relations with Korea
-    jp-439  The Korean embassies to Edo
-    jp-440  Satsuma and Ryūkyū
-    jp-441  Matsumae and the Ainu trade
-    jp-442  The Chinese trade at Nagasaki
-    jp-443  The outlawing of Christianity
+    jp-437  opperhoofd
+    jp-438  Waegwan
+    jp-439  Tongsinsa
+    jp-440  Invasion of Ryūkyū
+    jp-441  Matsumae clan
+    jp-442  Tōjin yashiki
+    jp-443  Kirishitan kinrei
     jp-444  Danka system
-    jp-445  The Tokugawa peace
+    jp-445  Pax Tokugawa
 
 ### Edo society and the economy — `jp-edo-society`
 
     jp-446  Edo society
-    jp-447  The four divisions and their reality
-    jp-448  The Japanese village in the Edo period
-    jp-449  Village self-government under the Tokugawa
-    jp-450  The Edo tax system
-    jp-451  Rice as money
-    jp-452  Agricultural improvement in the Edo period
-    jp-453  New field development
-    jp-454  Population in Tokugawa Japan
-    jp-455  The Tokugawa demographic pattern
-    jp-456  Famine in Tokugawa Japan
+    jp-447  gōshi
+    jp-448  honbyakushō
+    jp-449  goningumi
+    jp-450  nengu
+    jp-451  koku
+    jp-452  Nōgyō zensho
+    jp-453  shinden kaihatsu
+    jp-454  shūmon aratamechō
+    jp-455  mabiki
+    jp-456  Kyōhō famine
     jp-457  Tenmei famine
     jp-458  Tenpō famine
-    jp-459  Peasant protest in Tokugawa Japan
+    jp-459  Sakura Sōgorō
     jp-460  Hyakushō ikki
-    jp-461  Urban riots and the smashings
-    jp-462  The Edo merchant class
-    jp-463  Osaka and the rice market
+    jp-461  uchikowashi
+    jp-462  chōnin
+    jp-463  kurayashiki
     jp-464  Dōjima Rice Exchange
-    jp-465  The great merchant houses
-    jp-466  Money and credit in Tokugawa Japan
-    jp-467  The Edo road system
+    jp-465  Mitsui Takatoshi
+    jp-466  ryōgaeshō
+    jp-467  Gokaidō
     jp-468  Tōkaidō
-    jp-469  Travel in the Edo period
-    jp-470  Ise pilgrimage
-    jp-471  Edo urban life
-    jp-472  Fire and the wooden city
+    jp-469  sekisho
+    jp-470  okage mairi
+    jp-471  nagaya
+    jp-472  hikeshi
     jp-473  Great fire of Meireki
-    jp-474  Women in Tokugawa Japan
-    jp-475  The Tokugawa household and inheritance
+    jp-474  Onna daigaku
+    jp-475  mukoyōshi
     jp-476  Yoshiwara
-    jp-477  The licensed quarters and the women in them
+    jp-477  oiran
     jp-478  Burakumin
-    jp-479  Outcaste status in Tokugawa Japan
-    jp-480  Literacy and schooling in Tokugawa Japan
+    jp-479  hinin
+    jp-480  terakoya
 
 ### Edo culture — `jp-edo-culture`
 
-    jp-481  Edo culture
+    jp-481  Genroku culture
     jp-482  Ukiyo
     jp-483  Ukiyo-e
-    jp-484  Japanese woodblock printing
+    jp-484  mokuhanga
     jp-485  Hishikawa Moronobu
-    jp-486  Suzuki Harunobu and the full-colour print
+    jp-486  Suzuki Harunobu
     jp-487  Kitagawa Utamaro
     jp-488  Tōshūsai Sharaku
     jp-489  Katsushika Hokusai
-    jp-490  The Great Wave off Kanagawa
+    jp-490  Great Wave off Kanagawa
     jp-491  Utagawa Hiroshige
-    jp-492  The Fifty-three Stations of the Tōkaidō
+    jp-492  Fifty-three Stations of the Tōkaidō
     jp-493  Kabuki
-    jp-494  The origins of kabuki and the ban on women
+    jp-494  Izumo no Okuni
     jp-495  Onnagata
     jp-496  Bunraku
     jp-497  Chikamatsu Monzaemon
-    jp-498  The love-suicide plays
-    jp-499  Edo publishing and the book trade
+    jp-498  Love Suicides at Sonezaki
+    jp-499  Tsutaya Jūzaburō
     jp-500  Ihara Saikaku
     jp-501  Haiku
     jp-502  Matsuo Bashō
     jp-503  Oku no Hosomichi
-    jp-504  Yosa Buson and Kobayashi Issa
-    jp-505  Neo-Confucianism in Japan
-    jp-506  Hayashi Razan and Tokugawa orthodoxy
+    jp-504  Yosa Buson
+    jp-505  Neo-Confucianism
+    jp-506  Hayashi Razan
     jp-507  Ogyū Sorai
     jp-508  Kokugaku
     jp-509  Motoori Norinaga
     jp-510  Rangaku
-    jp-511  Sugita Genpaku and the Kaitai Shinsho
-    jp-512  Science in Tokugawa Japan
+    jp-511  Kaitai Shinsho
+    jp-512  Wasan
     jp-513  Hiraga Gennai
     jp-514  Bushidō
-    jp-515  Hagakure and the making of the samurai code
+    jp-515  Hagakure
 
 ### The end of the shogunate — `jp-late-tokugawa`
 
-    jp-516  The crisis of the late Tokugawa order
+    jp-516  Bakumatsu
     jp-517  Kansei Reforms
     jp-518  Tenpō Reforms
     jp-519  Mizuno Tadakuni
-    jp-520  Foreign ships in Japanese waters
-    jp-521  The Morrison incident and the expulsion edicts
-    jp-522  The Opium War and its effect on Japan
+    jp-520  Phaeton incident
+    jp-521  Morrison incident
+    jp-522  First Opium War
     jp-523  Perry Expedition
     jp-524  Convention of Kanagawa
-    jp-525  Townsend Harris and the commercial treaty
-    jp-526  Unequal treaty
+    jp-525  Harris Treaty
+    jp-526  Unequal treaties
     jp-527  Ansei Purge
     jp-528  Ii Naosuke
     jp-529  Sonnō jōi
     jp-530  Yoshida Shōin
     jp-531  Sakuradamon incident
-    jp-532  The Chōshū and Satsuma domains
-    jp-533  The bombardments of Kagoshima and Shimonoseki
+    jp-532  Satsuma Domain
+    jp-533  Shimonoseki campaign
     jp-534  Satchō Alliance
     jp-535  Sakamoto Ryōma
-    jp-536  The economic disruption of the treaty ports
+    jp-536  Treaty ports
     jp-537  Ee ja nai ka
     jp-538  Tokugawa Yoshinobu
-    jp-539  The resignation of the shogun
+    jp-539  Taisei Hōkan
     jp-540  Boshin War
 
 ## Meiji Japan
@@ -995,67 +995,67 @@ that comes to hand.
 
     jp-541  Meiji Restoration
     jp-542  Charter Oath
-    jp-543  The restoration of imperial rule
+    jp-543  Ōsei fukko
     jp-544  Emperor Meiji
     jp-545  The Meiji oligarchy
     jp-546  Ōkubo Toshimichi
     jp-547  Kido Takayoshi
     jp-548  Saigō Takamori
     jp-549  Iwakura Tomomi
-    jp-550  The abolition of the han
-    jp-551  The creation of the prefectures
-    jp-552  The abolition of samurai status
-    jp-553  The commutation of samurai stipends
+    jp-550  Abolition of the han system
+    jp-551  Prefectures of Japan
+    jp-552  Shizoku
+    jp-553  Chitsuroku shobun
     jp-554  Haitōrei
-    jp-555  The samurai revolts of the 1870s
+    jp-555  Shizoku rebellions
     jp-556  Satsuma Rebellion
-    jp-557  The death of Saigō and his afterlife
-    jp-558  Conscription in Meiji Japan
-    jp-559  The Meiji land tax reform
-    jp-560  Meiji currency and banking reform
+    jp-557  Battle of Shiroyama
+    jp-558  Conscription Ordinance
+    jp-559  Land Tax Reform
+    jp-560  Yen
     jp-561  Iwakura Mission
-    jp-562  What the Iwakura Mission concluded
-    jp-563  Foreign advisers in Meiji Japan
+    jp-562  Beiō kairan jikki
+    jp-563  Guido Verbeck
     jp-564  O-yatoi gaikokujin
     jp-565  Seikanron
-    jp-566  The move of the capital to Tokyo
-    jp-567  The calendar reform of 1873
-    jp-568  The Meiji state and the emperor's new role
+    jp-566  Tōkyō tento
+    jp-567  Gregorian calendar
+    jp-568  Six Great Imperial Tours
     jp-569  Freedom and People's Rights Movement
-    jp-570  The road to a constitution
+    jp-570  Political Crisis of 1881
 
 ### Building the modern state — `jp-meiji-state`
 
     jp-571  Meiji Constitution
     jp-572  Itō Hirobumi
-    jp-573  The Prussian model and the drafting
+    jp-573  Hermann Roesler
     jp-574  Imperial Diet
-    jp-575  Political parties in Meiji Japan
+    jp-575  Rikken Seiyūkai
     jp-576  Genrō
-    jp-577  The Meiji legal codes
-    jp-578  The Meiji civil code and the household
+    jp-577  Six Codes
+    jp-578  Meiji Civil Code
     jp-579  Ie
-    jp-580  The Meiji police and local government
+    jp-580  Home Ministry
     jp-581  Imperial Rescript on Education
-    jp-582  Meiji education reform
-    jp-583  The Japanese school system
+    jp-582  Gakusei (the Education System Order of 1872)
+    jp-583  Gakkōrei (the School Orders of 1886)
     jp-584  State Shinto
     jp-585  Shinbutsu bunri
     jp-586  Haibutsu kishaku
-    jp-587  Shrines and the Meiji state
-    jp-588  The invention of Japanese tradition
+    jp-587  Modern shrine ranking system
+    jp-588  Kigensetsu
     jp-589  Imperial Rescript to Soldiers and Sailors
     jp-590  Imperial Japanese Army
     jp-591  Imperial Japanese Navy
-    jp-592  The foreign models for the Japanese forces
+    jp-592  Jakob Meckel
     jp-593  Yamagata Aritomo
     jp-594  The independence of the supreme command
-    jp-595  Meiji fiscal policy
+    jp-595  Sale of government enterprises
     jp-596  Matsukata deflation
     jp-597  Zaibatsu
-    jp-598  Mitsui and Mitsubishi in Meiji Japan
-    jp-599  The Meiji bureaucracy
-    jp-600  What the Meiji state was for
+    jp-598  Iwasaki Yatarō
+    jp-599  Higher Civil Service Examination
+    jp-600  Fukoku kyōhei
 
 ### Society, industry and culture — `jp-meiji-society`
 

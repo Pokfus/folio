@@ -931,6 +931,58 @@ challenge page, and the English Wikipedia API rate-limits ten writers at once. `
 `--fetch` still rewrites unrelated collections' places and the registry: keep only the new cards' rows and
 rebuild `card-places.js` and `glossary-places.js` with `--install`.
 
+## What the thirty-first to fortieth tens found (Dec 2026)
+
+`ko-301`–`ko-400` were written in one session as ten parallel batches of ten, finishing `ko-goryeo-found` and
+filling `ko-goryeo-state`, `ko-goryeo-culture`, `ko-goryeo-mongol` and `ko-goryeo-late`, with 94 new glossary
+terms. **71 lines carry their answer after a dash** (`Goryeo's early institutions — Gukjagam`); `ko-364` was
+first drafted as *Maehyang* and became *Nomupyeon* when the first could not reach its source bar. Four findings.
+
+**ONE SOURCE PER NON-ENGLISH LANGUAGE.** The audit gate now refuses a second `[in Korean]` or `[in Chinese]`
+source on a new card (`S.lang-cap`), so the habit of the earlier tens — three Encyclopedia of Korean Culture
+articles and two *Goryeosa* chapters — is refused, and each card is one encyclopedia article, one primary text
+and English for the rest. **The open English literature on Goryeo is thin**: Hulbert (1905), the Library of
+Congress country studies on archive.org, Henthorn's *Korea: The Mongol Invasions* (1963), the IJKH back run and a
+few open journal articles carry most of it, so most of these cards sit at difficulty 4–5. The gate also caps
+an abstract's mean sentence at 28.5 words, which with the 270-word floor leaves a narrow band.
+
+**IJKH THROTTLES A CRAWL.** `ijkh.khistory.org` reset every connection after the writers had walked its
+tables of contents; the PDFs were read before that and stay cited. Fetch the one article, not the index.
+
+**NAMES THE GUARDS MISREAD.** *An Hyang* tripped the leading-article rule (now in `ARTICLE_IS_NAME`, beside An
+Lushan), and Goryeo writers named in a citation's author line (Jeong Ji-sang, Yi Gyubo) can trip the
+modern-scholar check, so those cards name the role instead. **About half these answers have no English
+Wikipedia article** — the Goryeo institutions are mostly carded nowhere in English — and four links were set by
+hand (`ko-354`, `ko-355`, `ko-363`, `ko-374`). The Atlas `places` ids were again not derived.
+
+## What the forty-first to fiftieth tens found (Dec 2026)
+
+`ko-401`–`ko-500` were written in one session as ten parallel batches of ten, filling `ko-joseon-found`,
+`ko-sejong`, `ko-confucian` and `ko-joseon-science` and opening `ko-imjin`, with 87 new glossary terms. **The lead
+fixed every answer in the brief before the writers began**, so no two batches chose the same term; one still
+drifted onto another's (`ko-422` tried *Veritable Records of Sejong*, which `ko-442` had taken, and became
+*Yeomillak*). **71 lines carry their answer after a dash.** Four findings.
+
+**TWO WRITERS WROTE TO THE REPO BY PASSING `--dry-run` TO TOOLS THAT HAVE NONE.** `add-glossary.js` and
+`import-batch.js` ignore the flag and write; only `add-card.js` has a dry run. The stray writes were caught in the
+working tree and reverted before anything was committed. **Brief a writer never to run either tool at all.**
+
+**THREE FIXED ANSWERS COULD NOT REACH THE SOURCE BAR AND WERE REPLACED**: *Gongbeop* (no open English source;
+KCI and koreascience refuse this proxy), *Honcheonsigye* (its only open English source redates it, the rest are
+Korean papers) → *Heumgyeonggak*, and *hwacha* (no open English scholarship names it) → *chongtong*. *Panokseon*
+reached the bar only with two English news reports beside Rockstein's Naval War College study, so it is the one card
+here where the modern scholarship is under half.
+
+**`sillok.history.go.kr` SERVES A FIREWALL PAGE**, so the Annals are cited from the Wikisource year pages
+(`朝鮮王朝實錄/世宗實錄/…`). The modern-scholar guard matches any source author's SURNAME, so Joseon men named
+Kim, Jeong or Sin (Kim Jong-seo, Jeong In-ji, Sin Suk-ju) were described by office where a source by a modern Kim,
+Jeong or Sin was cited. *An Gyeon* joined *An Hyang* in `ARTICLE_IS_NAME`.
+
+**EXISTING TERMS WERE REUSED**: Joseon, Hangul (which lost its *Hunminjeongeum* alias to the new term),
+Gyeongbokgung, Taejo of Joseon, Sadae, Jurchen people, Cheugugi, Ōei Invasion (alias *Gihae Eastern Expedition*),
+Toyotomi Hideyoshi, Imjin War, Siege of Busanjin and Veritable Records of Sejong. `Six_Garrisons` is the Northern
+Wei towns, so Joseon's took `Six_Garrisons_of_Joseon`. Only Gyeongbokgung's Atlas place was added.
+
 ## Living beside the other collections
 
 **Six card titles are shared with collections already planned, and every one of them is deliberate.**
@@ -1326,118 +1378,118 @@ where its findings go.
     ko-298  Cauly: the naming of Goryeo and the word Korea
     ko-299  King Gwangjong
     ko-300  The slave review act
-    ko-301  The introduction of the civil service examination
+    ko-301  The introduction of the civil service examination — Gwageo
     ko-302  King Seongjong of Goryeo
-    ko-303  Choe Seungno's memorial
-    ko-304  The Confucian reorganisation of the Goryeo state
-    ko-305  Goryeo's early institutions
+    ko-303  Choe Seungno's memorial — Simu 28-jo
+    ko-304  The Confucian reorganisation of the Goryeo state — Twelve Mok
+    ko-305  Goryeo's early institutions — Gukjagam
     ko-306  The capital at Gaegyeong
-    ko-307  Goryeo and the Khitan
-    ko-308  The Khitan invasions
+    ko-307  Goryeo and the Khitan — Manbu Bridge incident
+    ko-308  The Khitan invasions — Goryeo–Khitan War
     ko-309  Seo Hui's diplomacy
     ko-310  The Battle of Gwiju
 
 ### Goryeo government and society — `ko-goryeo-state`
 
-    ko-311  Goryeo government
-    ko-312  The Goryeo bureaucracy
-    ko-313  The Goryeo aristocracy
-    ko-314  The examination system in Goryeo
-    ko-315  Hereditary privilege and the protection appointment
-    ko-316  The Goryeo land system
+    ko-311  Goryeo government — Dobyeongmasa
+    ko-312  The Goryeo bureaucracy — Eosadae
+    ko-313  The Goryeo aristocracy — Gyeongwon Yi clan
+    ko-314  The examination system in Goryeo — jwaju
+    ko-315  Hereditary privilege and the protection appointment — eumseo
+    ko-316  The Goryeo land system — minjeon
     ko-317  The Jeonsigwa
-    ko-318  Goryeo taxation
-    ko-319  Goryeo local administration
-    ko-320  Goryeo's special administrative districts
-    ko-321  Goryeo society and status
-    ko-322  Slavery in Goryeo
-    ko-323  Women and property in Goryeo
-    ko-324  Marriage and family in Goryeo
-    ko-325  Goryeo law
-    ko-326  The Goryeo military
-    ko-327  The Goryeo economy
-    ko-328  Goryeo trade
-    ko-329  Foreign merchants at Byeongnando
-    ko-330  Goryeo currency
-    ko-331  Goryeo agriculture
-    ko-332  Goryeo cities
-    ko-333  Goryeo and the Song
-    ko-334  Goryeo and the Jurchen
+    ko-318  Goryeo taxation — joun
+    ko-319  Goryeo local administration — Five Circuits and Two Frontier Regions
+    ko-320  Goryeo's special administrative districts — bugok
+    ko-321  Goryeo society and status — baekjeong
+    ko-322  Slavery in Goryeo — Cheonja sumobeop
+    ko-323  Women and property in Goryeo — Son Byeon
+    ko-324  Marriage and family in Goryeo — namgwi yeoga
+    ko-325  Goryeo law — Goryeo Code
+    ko-326  The Goryeo military — Two Armies and Six Divisions
+    ko-327  The Goryeo economy — Sangpyeongchang
+    ko-328  Goryeo trade — Byeongnando
+    ko-329  Foreign merchants at Byeongnando — Song merchants
+    ko-330  Goryeo currency — eunbyeong
+    ko-331  Goryeo agriculture — Mun Ik-jeom
+    ko-332  Goryeo cities — Namgyeong
+    ko-333  Goryeo and the Song — Gaoli tujing
+    ko-334  Goryeo and the Jurchen — Jin dynasty
     ko-335  Yun Gwan's northern campaign
 
 ### Goryeo Buddhism and culture — `ko-goryeo-culture`
 
-    ko-336  Buddhism in Goryeo
-    ko-337  The state and the Buddhist church in Goryeo
-    ko-338  Buddhist monasteries and their wealth
+    ko-336  Buddhism in Goryeo — Five Doctrinal and Two Meditation Schools
+    ko-337  The state and the Buddhist church in Goryeo — seunggwa
+    ko-338  Buddhist monasteries and their wealth — sawonjeon
     ko-339  Uicheon
     ko-340  The Cheontae school
     ko-341  Jinul
-    ko-342  Korean Seon Buddhism
+    ko-342  Korean Seon Buddhism — Ganhwa Seon
     ko-343  The Tripitaka Koreana
-    ko-344  The first Tripitaka and its destruction
-    ko-345  The carving of the second Tripitaka
+    ko-344  The first Tripitaka and its destruction — Chojo Daejanggyeong
+    ko-345  The carving of the second Tripitaka — Daejang Dogam
     ko-346  Haeinsa
-    ko-347  Goryeo woodblock printing
-    ko-348  Movable metal type in Goryeo
+    ko-347  Goryeo woodblock printing — Gyojang
+    ko-348  Movable metal type in Goryeo — Sangjeong gogeum yemun
     ko-349  The Jikji
     ko-350  Goryeo celadon
-    ko-351  The invention of inlaid celadon
+    ko-351  The invention of inlaid celadon — sanggam
     ko-352  Goryeo Buddhist painting
-    ko-353  Goryeo metalwork
-    ko-354  Goryeo lacquer and inlay
-    ko-355  Goryeo architecture
-    ko-356  Goryeo literature
-    ko-357  Chinese-language poetry in Goryeo
-    ko-358  Goryeo vernacular song
+    ko-353  Goryeo metalwork — ipsa
+    ko-354  Goryeo lacquer and inlay — najeon
+    ko-355  Goryeo architecture — Muryangsujeon
+    ko-356  Goryeo literature — Gajeon
+    ko-357  Chinese-language poetry in Goryeo — Yi Gyubo
+    ko-358  Goryeo vernacular song — Cheongsan byeolgok
     ko-359  The Samguk sagi and Kim Busik
     ko-360  The Samguk yusa and Iryeon
-    ko-361  Historical writing in Goryeo
-    ko-362  Confucian academies in Goryeo
-    ko-363  Geomancy and prophecy in Goryeo
-    ko-364  Folk religion in Goryeo
+    ko-361  Historical writing in Goryeo — Haedong goseungjeon
+    ko-362  Confucian academies in Goryeo — Twelve Assemblies
+    ko-363  Geomancy and prophecy in Goryeo — Myocheong's Rebellion
+    ko-364  Folk religion in Goryeo — Nomupyeon
     ko-365  The Palgwanhoe and Yeondeunghoe
 
 ### The military regimes and the Mongol invasions — `ko-goryeo-mongol`
 
     ko-366  The Goryeo military coup of 1170
     ko-367  The Goryeo military regimes
-    ko-368  The Choe house
+    ko-368  The Choe house — Choe U
     ko-369  Choe Chungheon
-    ko-370  Government under the military rulers
-    ko-371  Popular rebellions under the military regimes
+    ko-370  Government under the military rulers — Gyojeong Dogam
+    ko-371  Popular rebellions under the military regimes — Mangi–Mangsoi rebellion
     ko-372  Manjeok's slave rebellion
     ko-373  The Mongol invasions of Korea
-    ko-374  The first Mongol invasion of Korea
-    ko-375  The move to Ganghwa Island
-    ko-376  Resistance on Ganghwa
-    ko-377  The devastation of the Mongol invasions
+    ko-374  The first Mongol invasion of Korea — Siege of Guju
+    ko-375  The move to Ganghwa Island — Gangdo
+    ko-376  Resistance on Ganghwa — Battle of Cheoin
+    ko-377  The devastation of the Mongol invasions — Jalairtai
     ko-378  The Sambyeolcho rebellion
-    ko-379  Goryeo's submission to the Mongols
-    ko-380  Goryeo under Mongol overlordship
-    ko-381  Royal marriages with the Yuan
-    ko-382  The Mongol expeditions against Japan
-    ko-383  Korean participation in the Japan expeditions
-    ko-384  Mongol influence on Goryeo culture
-    ko-385  The cost of the Mongol period
+    ko-379  Goryeo's submission to the Mongols — Wonjong
+    ko-380  Goryeo under Mongol overlordship — Jeongdong Haengseong
+    ko-381  Royal marriages with the Yuan — Princess Jeguk
+    ko-382  The Mongol expeditions against Japan — Mongol invasions of Japan
+    ko-383  Korean participation in the Japan expeditions — Kim Bang-gyeong
+    ko-384  Mongol influence on Goryeo culture — Mongolpung
+    ko-385  The cost of the Mongol period — gongnyeo
 
 ### Late Goryeo — `ko-goryeo-late`
 
     ko-386  King Gongmin
-    ko-387  Gongmin's reforms
-    ko-388  The anti-Yuan turn
+    ko-387  Gongmin's reforms — Jeonmin Byeonjeong Dogam
+    ko-388  The anti-Yuan turn — Ssangseong Prefecture
     ko-389  Sin Don
-    ko-390  The Red Turban invasions of Korea
-    ko-391  Japanese pirate raids on Korea
+    ko-390  The Red Turban invasions of Korea — Red Turban invasions of Goryeo
+    ko-391  Japanese pirate raids on Korea — wokou
     ko-392  Choe Museon and Korean gunpowder
-    ko-393  The rise of the Neo-Confucian scholars
-    ko-394  Neo-Confucianism enters Korea
+    ko-393  The rise of the Neo-Confucian scholars — sinjin sadaebu
+    ko-394  Neo-Confucianism enters Korea — Yi Saek
     ko-395  An Hyang
     ko-396  Jeong Mongju
-    ko-397  Yi Seong-gye's rise
+    ko-397  Yi Seong-gye's rise — Battle of Hwangsan
     ko-398  The Wihwado retreat
-    ko-399  The fall of Goryeo
-    ko-400  Why Goryeo fell
+    ko-399  The fall of Goryeo — Gongyang
+    ko-400  Why Goryeo fell — Gwajeon law
 
 ## Early Joseon
 
@@ -1447,114 +1499,114 @@ where its findings go.
     ko-402  The founding of Joseon
     ko-403  Yi Seong-gye
     ko-404  Jeong Dojeon
-    ko-405  The Neo-Confucian design of the Joseon state
-    ko-406  The naming of Joseon
+    ko-405  The Neo-Confucian design of the Joseon state — Joseon gyeongguk jeon
+    ko-406  The naming of Joseon — Hwaryeong
     ko-407  The move to Hanyang
-    ko-408  The building of Seoul
+    ko-408  The building of Seoul — Fortress Wall of Seoul
     ko-409  Gyeongbokgung
     ko-410  The Strife of Princes
     ko-411  King Taejong
-    ko-412  Taejong's centralisation
-    ko-413  The abolition of private armies
-    ko-414  The household tally system
-    ko-415  Joseon's relations with Ming China
+    ko-412  Taejong's centralisation — Yukjo jikgyeje
+    ko-413  The abolition of private armies — sabyeong
+    ko-414  The household tally system — hopae
+    ko-415  Joseon's relations with Ming China — jocheonsa
     ko-416  Sadae diplomacy
-    ko-417  Joseon and the Jurchen
-    ko-418  The northern frontier and the six garrisons
-    ko-419  Joseon and Japan in the fifteenth century
+    ko-417  Joseon and the Jurchen — Jurchens
+    ko-418  The northern frontier and the six garrisons — Yukjin
+    ko-419  Joseon and Japan in the fifteenth century — Treaty of Gyehae
     ko-420  The three ports
 
 ### Sejong and the fifteenth century — `ko-sejong`
 
-    ko-421  King Sejong
-    ko-422  Sejong's reign
-    ko-423  The Hall of Worthies
+    ko-421  King Sejong — Sejong the Great
+    ko-422  Sejong's reign — Yeomillak
+    ko-423  The Hall of Worthies — Jiphyeonjeon
     ko-424  The invention of Hangul
     ko-425  The Hunminjeongeum
-    ko-426  Why Hangul was created
-    ko-427  Opposition to Hangul
-    ko-428  The early use of Hangul
-    ko-429  Hangul's design
-    ko-430  Sejong's astronomical instruments
-    ko-431  The rain gauge
-    ko-432  The self-striking water clock
-    ko-433  Joseon calendar reform
-    ko-434  Sejong's agricultural manual
-    ko-435  Sejong's music reform
+    ko-426  Why Hangul was created — Dongguk jeongun
+    ko-427  Opposition to Hangul — Choe Malli
+    ko-428  The early use of Hangul — Yongbieocheonga
+    ko-429  Hangul's design — Hunminjeongeum Haerye
+    ko-430  Sejong's astronomical instruments — Ganui
+    ko-431  The rain gauge — cheugugi
+    ko-432  The self-striking water clock — Jagyeongnu
+    ko-433  Joseon calendar reform — Chiljeongsan
+    ko-434  Sejong's agricultural manual — Nongsa jikseol
+    ko-435  Sejong's music reform — Jeongganbo
     ko-436  Bak Yeon
-    ko-437  Joseon printing under Sejong
-    ko-438  Sejong's northern campaigns
-    ko-439  The Tsushima expedition
-    ko-440  Sejong's law reforms
+    ko-437  Joseon printing under Sejong — Gabinja
+    ko-438  Sejong's northern campaigns — Choe Yun-deok
+    ko-439  The Tsushima expedition — Gihae Eastern Expedition
+    ko-440  Sejong's law reforms — sambokje
     ko-441  Jang Yeongsil
-    ko-442  Sejong's legacy
+    ko-442  Sejong's legacy — Veritable Records of Sejong
     ko-443  King Sejo
-    ko-444  Sejo's usurpation
-    ko-445  The six martyred ministers
+    ko-444  Sejo's usurpation — Gyeyu Jeongnan
+    ko-445  The six martyred ministers — Sayuksin
     ko-446  The Gyeongguk daejeon
     ko-447  King Seongjong of Joseon
-    ko-448  The completion of the Joseon state
-    ko-449  Fifteenth-century Joseon culture
-    ko-450  Joseon's golden age and its limits
+    ko-448  The completion of the Joseon state — Gukjo oryeui
+    ko-449  Fifteenth-century Joseon culture — Dongmunseon
+    ko-450  Joseon's golden age and its limits — Hungu
 
 ### The Confucian state — `ko-confucian`
 
     ko-451  Neo-Confucianism in Joseon
-    ko-452  The Confucian remaking of Korean society
+    ko-452  The Confucian remaking of Korean society — Samgang haengsildo
     ko-453  The yangban
-    ko-454  The yangban's privileges
-    ko-455  The Joseon status system
+    ko-454  The yangban's privileges — yuhyangso
+    ko-455  The Joseon status system — yangcheon system
     ko-456  The jungin
-    ko-457  Commoners in Joseon
-    ko-458  Slavery in Joseon
-    ko-459  The civil service examination in Joseon
-    ko-460  The Joseon examination curriculum
+    ko-457  Commoners in Joseon — sangmin
+    ko-458  Slavery in Joseon — sanobi
+    ko-459  The civil service examination in Joseon — mungwa
+    ko-460  The Joseon examination curriculum — Four Books
     ko-461  The Sungkyunkwan
-    ko-462  Local Confucian academies
+    ko-462  Local Confucian academies — seowon
     ko-463  The hyanggyo
-    ko-464  Ancestral rites in Joseon
-    ko-465  Confucian funerals and mourning
-    ko-466  The change in women's status in Joseon
-    ko-467  Inheritance and lineage in Joseon
-    ko-468  Lineage organisation
-    ko-469  The Joseon household register
-    ko-470  Confucian law and punishment
-    ko-471  The Joseon bureaucracy
+    ko-464  Ancestral rites in Joseon — jesa
+    ko-465  Confucian funerals and mourning — Family Rituals
+    ko-466  The change in women's status in Joseon — Naehun
+    ko-467  Inheritance and lineage in Joseon — bunjaegi
+    ko-468  Lineage organisation — jokbo
+    ko-469  The Joseon household register — hojeok
+    ko-470  Confucian law and punishment — Great Ming Code
+    ko-471  The Joseon bureaucracy — Uijeongbu
     ko-472  Saheonbu
-    ko-473  Royal lectures
-    ko-474  The Veritable Records of the Joseon Dynasty
-    ko-475  Historians and the record in Joseon
+    ko-473  Royal lectures — Gyeongyeon
+    ko-474  The Veritable Records of the Joseon Dynasty — Annals of the Joseon Dynasty
+    ko-475  Historians and the record in Joseon — sagwan
 
 ### Science, technology and learning — `ko-joseon-science`
 
-    ko-476  Joseon science
-    ko-477  Joseon astronomy
-    ko-478  Korean star charts
-    ko-479  Joseon cartography
+    ko-476  Joseon science — Gwansanggam
+    ko-477  Joseon astronomy — Heumgyeonggak
+    ko-478  Korean star charts — Cheonsang Yeolcha Bunyajido
+    ko-479  Joseon cartography — Dongguk jido
     ko-480  The Gangnido map
-    ko-481  Joseon medicine
+    ko-481  Joseon medicine — Hyangyak jipseongbang
     ko-482  The Donguibogam
     ko-483  Heo Jun
-    ko-484  Joseon agriculture and its manuals
-    ko-485  Joseon metallurgy
-    ko-486  Joseon shipbuilding
-    ko-487  Joseon firearms
-    ko-488  Movable type in Joseon
-    ko-489  Joseon book culture
-    ko-490  Joseon mathematics
-    ko-491  Joseon music theory
-    ko-492  Joseon painting of the fifteenth century
+    ko-484  Joseon agriculture and its manuals — Geumyang japrok
+    ko-485  Joseon metallurgy — lead-silver separation method
+    ko-486  Joseon shipbuilding — panokseon
+    ko-487  Joseon firearms — chongtong
+    ko-488  Movable type in Joseon — Gyemija
+    ko-489  Joseon book culture — Gyoseogwan
+    ko-490  Joseon mathematics — Sanhak gyemong
+    ko-491  Joseon music theory — Akhak gwebeom
+    ko-492  Joseon painting of the fifteenth century — Dohwaseo
     ko-493  An Gyeon
-    ko-494  Joseon ceramics in the fifteenth century
-    ko-495  The royal kilns
+    ko-494  Joseon ceramics in the fifteenth century — buncheong
+    ko-495  The royal kilns — Bunwon
 
 ### The Imjin War — `ko-imjin`
 
     ko-496  The Imjin War
-    ko-497  Japan's invasion of Korea in 1592
+    ko-497  Japan's invasion of Korea in 1592 — Siege of Busanjin
     ko-498  Toyotomi Hideyoshi's aims in Korea
-    ko-499  Joseon's unpreparedness
-    ko-500  The fall of Seoul and Pyongyang
+    ko-499  Joseon's unpreparedness — Battle of Chungju
+    ko-500  The fall of Seoul and Pyongyang — Seonjo
     ko-501  Yi Sun-sin
     ko-502  The turtle ship
     ko-503  The naval campaign of 1592

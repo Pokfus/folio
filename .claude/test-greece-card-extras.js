@@ -784,7 +784,7 @@ const srv = http.createServer((rq, rs) => {
   check("…with Chalkioikos at Sparta and Itonia in Thessaly", athena.rows[1][1].startsWith("Chalkioikos") && athena.rows[6][1].startsWith("Itonia"), JSON.stringify([athena.rows[1][1], athena.rows[6][1]]));
   check("…its cells link the Panathenaia, Tegea, Delphi, Thessaly and Boeotia", ["Panathenaia", "Tegea", "Delphi", "Thessaly", "Boeotia"].every((k) => athena.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(athena.cellLinks));
   check("gr-896's hymn, gold, chariots, bronze, sanctuary, marble, horse and armour link nothing", !athena.links.some((x) => /=(Hymn|Gold|Chariot|Bronze|Sanctuary|Marble|Horse|Armour)$/.test(x)), JSON.stringify(athena.links));
-  check("gr-896's number section is the greater festival, 566 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Greater festival"));
+  check("gr-896 has no number section (the owner removed it in the card editor; baked 2026-12-17)", await page.evaluate(() => document.querySelectorAll("#cpgBack .dt .dt-k").length === 0));
   check("gr-896's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Relief_of_the_Mourning_Athena/.test(athena.img), athena.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
