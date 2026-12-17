@@ -99635,11 +99635,11 @@
   },
   "ko-355": {
    "answer": "Muryangsujeon",
-   "title": "Geungnakjeon",
-   "url": "https://en.wikipedia.org/wiki/Geungnakjeon",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Muryangsujeon"
+   "title": "Buseoksa",
+   "url": "https://en.wikipedia.org/wiki/Buseoksa",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ko-356": {
    "answer": "Gajeon",
