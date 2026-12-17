@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ce96721c00b0c38b","counts":{"terms":1811,"points":1575,"countries":236,"windows":2825,"faces":463,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"16d204beba69e27f","counts":{"terms":1811,"points":1575,"countries":236,"windows":2826,"faces":463,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3876,6 +3876,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ce96721c00b0c38b","counts":
 "Road_of_Life":[31.5,61,"coord",0,0,0],
 "Roanoke_Colony":[-75.661,35.889,"coord",0,0,0],
 "Rocky_Mountains":[-108.688,41.985,"range",0,0,0],
+"Rokumeikan":[139.758,35.672,"coord",0,0,0],
 "Roman_Britain":[-0.57,52.22,"region",0,0,0],
 "Roman_Dacia":[22.783,45.517,"coord",0,0,0],
 "Roman_Egypt":[32.1,28,"region",0,0,0],
