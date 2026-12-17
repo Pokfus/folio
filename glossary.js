@@ -16251,7 +16251,10 @@ window.GLOSSARY = {
 "Economy_of_Manchukuo": "",
 "Colonial_modernity": "",
 "Ōkunoshima": "",
-"Asian_Women's_Fund": ""
+"Asian_Women's_Fund": "",
+"Nanshin-ron": "",
+"ABCD_Encirclement": "",
+"Japanese_occupation_of_Southeast_Asia": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23916,7 +23919,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "South_Seas_Mandate": "1920–1944",
 "Economy_of_Manchukuo": "1932–1945",
 "Ōkunoshima": "1929–1945",
-"Asian_Women's_Fund": "1995–2007"
+"Asian_Women's_Fund": "1995–2007",
+"Nanshin-ron": "1936",
+"ABCD_Encirclement": "1941",
+"Japanese_occupation_of_Southeast_Asia": "1941–1945"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35036,7 +35042,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Economy_of_Manchukuo": ["economy of Manchukuo","Manchukuo economy"],
 "Colonial_modernity": ["colonial modernity"],
 "Ōkunoshima": ["Okunoshima"],
-"Asian_Women's_Fund": ["Asian Women's Fund","AWF"]
+"Asian_Women's_Fund": ["Asian Women's Fund","AWF"],
+"Nanshin-ron": ["Nanshin-ron","nanshin-ron","southern advance doctrine"],
+"ABCD_Encirclement": ["ABCD encirclement","ABCD line","ABCD hōimō","ABCD houimou"],
+"Japanese_occupation_of_Southeast_Asia": ["Japanese occupation of Southeast Asia"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51645,7 +51654,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Economy_of_Manchukuo": ["concept","history","japan","manchuria","economics"],
 "Colonial_modernity": ["concept","history","colonialism","historiography"],
 "Ōkunoshima": ["place","history","japan","warfare","chemical weapons"],
-"Asian_Women's_Fund": ["institution","history","japan","korea","women"]
+"Asian_Women's_Fund": ["institution","history","japan","korea","women"],
+"Nanshin-ron": ["concept","history","japan","showa","imperialism"],
+"ABCD_Encirclement": ["concept","history","japan","showa","diplomacy"],
+"Japanese_occupation_of_Southeast_Asia": ["event","history","japan","showa","occupation","southeast asia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T23:42Z",
+ "generated": "2026-12-17T23:43Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10179,
+  "ok": 10186,
   "redirect-broader": 977,
-  "redirect-variant": 560,
+  "redirect-variant": 561,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1177,
+  "none": 1179,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -104781,6 +104781,91 @@
    "answer": "Hakkō ichiu",
    "title": "Hakkō ichiu",
    "url": "https://en.wikipedia.org/wiki/Hakk%C5%8D_ichiu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-741": {
+   "answer": "Tripartite Pact",
+   "title": "Tripartite Pact",
+   "url": "https://en.wikipedia.org/wiki/Tripartite_Pact",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-742": {
+   "answer": "Nanshin-ron",
+   "title": "Nanshin-ron",
+   "url": "https://en.wikipedia.org/wiki/Nanshin-ron",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-743": {
+   "answer": "ABCD encirclement",
+   "title": "ABCD Encirclement",
+   "url": "https://en.wikipedia.org/wiki/ABCD_Encirclement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-744": {
+   "answer": "Hull note",
+   "title": "Hull note",
+   "url": "https://en.wikipedia.org/wiki/Hull_note",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-745": {
+   "answer": "Tōjō Hideki",
+   "title": "Hideki Tojo",
+   "url": "https://en.wikipedia.org/wiki/Hideki_Tojo",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Tōjō Hideki"
+  },
+  "jp-746": {
+   "answer": "Attack on Pearl Harbor",
+   "title": "Attack on Pearl Harbor",
+   "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-747": {
+   "answer": "Southern Operation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Operation Downfall",
+    "Operation U-Go",
+    "Battle of Guam (1944)",
+    "Operation Kikusui I",
+    "Pacific War"
+   ]
+  },
+  "jp-748": {
+   "answer": "Fall of Singapore",
+   "title": "Fall of Singapore",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Singapore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-749": {
+   "answer": "Japanese occupation of Southeast Asia",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japanese occupation of Singapore",
+    "Japanese occupation of Malaya",
+    "Japanese occupation of British Borneo",
+    "Japanese occupation of Cambodia",
+    "Japanese occupation of Burma"
+   ]
+  },
+  "jp-750": {
+   "answer": "Battle of Midway",
+   "title": "Battle of Midway",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Midway",
    "via": "glossary",
    "status": "ok"
   }

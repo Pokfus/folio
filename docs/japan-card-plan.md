@@ -1216,15 +1216,15 @@ that comes to hand.
 
 ### The war and its end — `jp-war`
 
-    jp-741  The road to war with the West
-    jp-742  The southern advance and French Indochina
-    jp-743  The oil embargo and Japan's dilemma
-    jp-744  The decision for war
-    jp-745  Hideki Tojo
+    jp-741  Tripartite Pact
+    jp-742  Nanshin-ron
+    jp-743  ABCD encirclement
+    jp-744  Hull note
+    jp-745  Tōjō Hideki
     jp-746  Attack on Pearl Harbor
-    jp-747  The Japanese offensive of 1941–1942
+    jp-747  Southern Operation
     jp-748  Fall of Singapore
-    jp-749  The Japanese occupation of Southeast Asia
+    jp-749  Japanese occupation of Southeast Asia
     jp-750  Battle of Midway
     jp-751  The turn of the Pacific war
     jp-752  Guadalcanal campaign

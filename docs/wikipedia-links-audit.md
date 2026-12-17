@@ -26,17 +26,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10179 | the title is the article |
-| `redirect-variant` | 560 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10186 | the title is the article |
+| `redirect-variant` | 561 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 977 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 208 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 162 | only a disambiguation page; no link could be chosen |
-| `none` | 1177 | nothing matched; no link |
+| `none` | 1179 | nothing matched; no link |
 
-**11852 of 13405 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11860 of 13415 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1551,7 +1551,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1177)
+## No article found (1179)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2258,6 +2258,8 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-720` **Kyōwakai** — search suggests `Liberal Party (Japan, 1890)`, `Liberal Party (Japan, 1881)`, `Concordia Association`
 - `jp-725` **Japanese settlement in Manchuria** — search suggests `Japanese settlers in Manchuria`, `Manchukuo`, `South Manchuria Railway`, `Soviet–Japanese War`, `Outer Manchuria`
 - `jp-727` **colonial modernity** — search suggests `Korean collaborators with the Empire of Japan`, `Korea under Japanese rule`, `Ethnic nationalism in Japan`, `Japan`, `Japanese influence on Korean culture`
+- `jp-747` **Southern Operation** — search suggests `Operation Downfall`, `Operation U-Go`, `Battle of Guam (1944)`, `Operation Kikusui I`, `Pacific War`
+- `jp-749` **Japanese occupation of Southeast Asia** — search suggests `Japanese occupation of Singapore`, `Japanese occupation of Malaya`, `Japanese occupation of British Borneo`, `Japanese occupation of Cambodia`, `Japanese occupation of Burma`
 - `jp-774` **symbol emperor system** — search suggests `Emperor system`, `Naruhito`, `Emperor of Japan`, `List of emperors of Japan`, `Hirohito`
 - `jp-778` **Occupation purge** — search suggests `Purge (occupied Japan)`, `Red Purge`, `Occupation of Japan`, `Purge`, `Japanese occupation of Singapore`
 - `jp-792` **special procurements** — search suggests `Special Forces Group (Japan)`, `Dodge Line`, `Special Naval Landing Forces`, `List of equipment of the Japan Ground Self-Defense Force`, `Agreement on Government Procurement`
