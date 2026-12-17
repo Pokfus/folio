@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:06Z",
+ "generated": "2026-12-17T21:09Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9891,
-  "redirect-broader": 951,
+  "ok": 9895,
+  "redirect-broader": 954,
   "redirect-variant": 542,
   "section-redirect": 205,
   "disambiguation": 161,
-  "none": 1113,
+  "none": 1116,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101552,6 +101552,93 @@
     "Joseon",
     "Taejong of Joseon"
    ]
+  },
+  "ko-441": {
+   "answer": "Jang Yeong-sil",
+   "title": "Chang Yŏngsil",
+   "url": "https://en.wikipedia.org/wiki/Chang_Y%C5%8Fngsil",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jang Yeong-sil"
+  },
+  "ko-442": {
+   "answer": "Veritable Records of Sejong",
+   "title": "Veritable Records of Sejong",
+   "url": "https://en.wikipedia.org/wiki/Veritable_Records_of_Sejong",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-443": {
+   "answer": "Sejo",
+   "title": "Sejo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Sejo_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Sejo"
+  },
+  "ko-444": {
+   "answer": "Gyeyu Jeongnan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Queen Insu"
+   ]
+  },
+  "ko-445": {
+   "answer": "Sayuksin",
+   "title": "Six martyred ministers",
+   "url": "https://en.wikipedia.org/wiki/Six_martyred_ministers",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sayuksin"
+  },
+  "ko-446": {
+   "answer": "Gyeongguk daejeon",
+   "title": "Kyŏngguk taejŏn",
+   "url": "https://en.wikipedia.org/wiki/Ky%C5%8Fngguk_taej%C5%8Fn",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gyeongguk daejeon"
+  },
+  "ko-447": {
+   "answer": "Seongjong of Joseon",
+   "title": "Seongjong of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Seongjong_of_Joseon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-448": {
+   "answer": "Gukjo oryeui",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Royal Tombs of the Joseon Dynasty",
+    "Korean tea ceremony",
+    "Fire arrow"
+   ]
+  },
+  "ko-449": {
+   "answer": "Dongmunseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean swordsmanship",
+    "Sib Pal Gi Association",
+    "Ch'oe Ch'iwŏn"
+   ]
+  },
+  "ko-450": {
+   "answer": "Hungu",
+   "title": "Hungu (Korean political faction)",
+   "url": "https://en.wikipedia.org/wiki/Hungu_(Korean_political_faction)",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

@@ -15899,7 +15899,16 @@ window.GLOSSARY = {
 "Hwaryeong": "",
 "Hanyang": "",
 "Seoul_City_Wall": "",
-"Strife_of_Princes": ""
+"Strife_of_Princes": "",
+"Chang_Yŏngsil": "",
+"Sejo_of_Joseon": "",
+"Gyeyu_Jeongnan": "",
+"Six_martyred_ministers": "",
+"Kyŏngguk_taejŏn": "",
+"Seongjong_of_Joseon": "",
+"Gukjo_oryeui": "",
+"Dongmunseon": "",
+"Hungu_(Korean_political_faction)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23383,7 +23392,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hwaryeong": "1369–1393",
 "Hanyang": "1394–1910",
 "Seoul_City_Wall": "1396",
-"Strife_of_Princes": "1398–1400"
+"Strife_of_Princes": "1398–1400",
+"Chang_Yŏngsil": "fl. 1423–1442",
+"Sejo_of_Joseon": "1417–1468",
+"Gyeyu_Jeongnan": "1453",
+"Six_martyred_ministers": "1456",
+"Kyŏngguk_taejŏn": "1460–1485",
+"Seongjong_of_Joseon": "1457–1495",
+"Gukjo_oryeui": "1474",
+"Dongmunseon": "1478"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34209,7 +34226,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hwaryeong": ["Hwaryŏng"],
 "Hanyang": ["Hanyang (Seoul)"],
 "Seoul_City_Wall": ["Fortress Wall of Seoul","Hanyangdoseong","Seoul Fortress Wall"],
-"Strife_of_Princes": ["Strife of Princes","First Strife of Princes","Second Strife of Princes","Strifes of Princes"]
+"Strife_of_Princes": ["Strife of Princes","First Strife of Princes","Second Strife of Princes","Strifes of Princes"],
+"Chang_Yŏngsil": ["Jang Yeong-sil"],
+"Sejo_of_Joseon": ["Sejo","Grand Prince Suyang","King Sejo"],
+"Gyeyu_Jeongnan": ["Gyeyu Jeongnan","Gyeyu coup"],
+"Six_martyred_ministers": ["Sayuksin","six martyred ministers"],
+"Kyŏngguk_taejŏn": ["Gyeongguk daejeon","Kyongguk taejon"],
+"Seongjong_of_Joseon": ["Seongjong of Joseon","King Seongjong of Joseon"],
+"Gukjo_oryeui": ["Gukjo oryeui","Kukcho oryeŭi"],
+"Dongmunseon": ["Dongmunseon","Tongmunsŏn"],
+"Hungu_(Korean_political_faction)": ["Hungu","Hungu faction","Hungupa"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50458,7 +50484,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Hwaryeong": ["place","politics","history","korea","joseon"],
 "Hanyang": ["city","history","politics","korea","joseon","seoul"],
 "Seoul_City_Wall": ["building","architecture","history","korea","joseon","seoul"],
-"Strife_of_Princes": ["event","politics","history","korea","joseon"]
+"Strife_of_Princes": ["event","politics","history","korea","joseon"],
+"Chang_Yŏngsil": ["person","science","technology","history","korea","joseon"],
+"Sejo_of_Joseon": ["person","ruler","politics","history","korea","joseon"],
+"Gyeyu_Jeongnan": ["event","politics","history","korea","joseon"],
+"Six_martyred_ministers": ["group","politics","history","korea","joseon"],
+"Kyŏngguk_taejŏn": ["text","law","politics","history","korea","joseon"],
+"Seongjong_of_Joseon": ["person","ruler","politics","history","korea","joseon"],
+"Gukjo_oryeui": ["text","religion","politics","history","korea","joseon"],
+"Dongmunseon": ["text","literature","history","korea","joseon"],
+"Hungu_(Korean_political_faction)": ["group","politics","history","korea","joseon"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9891 | the title is the article |
+| `ok` | 9895 | the title is the article |
 | `redirect-variant` | 542 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 951 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 954 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 205 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 161 | only a disambiguation page; no link could be chosen |
-| `none` | 1113 | nothing matched; no link |
+| `none` | 1116 | nothing matched; no link |
 
-**11520 of 13005 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11527 of 13015 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (951)
+## Redirected to a differently named article — check each (954)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -554,6 +554,9 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-403` **Yi Seong-gye** → [Taejo of Joseon](https://en.wikipedia.org/wiki/Taejo_of_Joseon) (from `Yi Seong-gye`)
 - `ko-404` **Jeong Dojeon** → [Chŏng Tojŏn](https://en.wikipedia.org/wiki/Ch%C5%8Fng_Toj%C5%8Fn) (from `Jeong Do-jeon`)
 - `ko-408` **Fortress Wall of Seoul** → [Seoul City Wall](https://en.wikipedia.org/wiki/Seoul_City_Wall) (from `Fortress Wall of Seoul`)
+- `ko-441` **Jang Yeong-sil** → [Chang Yŏngsil](https://en.wikipedia.org/wiki/Chang_Y%C5%8Fngsil) (from `Jang Yeong-sil`)
+- `ko-445` **Sayuksin** → [Six martyred ministers](https://en.wikipedia.org/wiki/Six_martyred_ministers) (from `Sayuksin`)
+- `ko-446` **Gyeongguk daejeon** → [Kyŏngguk taejŏn](https://en.wikipedia.org/wiki/Ky%C5%8Fngguk_taej%C5%8Fn) (from `Gyeongguk daejeon`)
 - `ko-456` **jungin** → [Chungin](https://en.wikipedia.org/wiki/Chungin) (from `Jungin`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
@@ -1521,7 +1524,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1113)
+## No article found (1116)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2304,6 +2307,9 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-405` **Joseon gyeongguk jeon** — search suggests `Joseon Army`, `Royal Tombs of the Joseon Dynasty`, `Chŏng Tojŏn`, `Gungnyeo`, `Fire services in South Korea`
 - `ko-406` **Hwaryeong** — search suggests `Princess Hwaryeong`, `Names of Korea`, `Joseon`, `History of Sino-Korean relations`, `National Treasure (South Korea)`
 - `ko-410` **Strife of Princes** — search suggests `First Strife of the Princes`, `Grand Prince Ŭian (born 1382)`, `South Korea`, `Joseon`, `Taejong of Joseon`
+- `ko-444` **Gyeyu Jeongnan** — search suggests `Queen Insu`
+- `ko-448` **Gukjo oryeui** — search suggests `Royal Tombs of the Joseon Dynasty`, `Korean tea ceremony`, `Fire arrow`
+- `ko-449` **Dongmunseon** — search suggests `Korean swordsmanship`, `Sib Pal Gi Association`, `Ch'oe Ch'iwŏn`
 - `ko-452` **Samgang haengsildo**
 - `ko-454` **yuhyangso** — search suggests `The Tale of Lady Ok`
 - `ko-455` **yangcheon system** — search suggests `Anyangcheon-ro`, `Mok-dong`, `Seoul Broadcasting System`, `Demographics of South Korea`, `Seoul City Route 90`
