@@ -16155,7 +16155,13 @@ window.GLOSSARY = {
 "Matsukata_deflation": "",
 "Iwasaki_Yatarō": "",
 "Higher_Civil_Service_Examination": "",
-"Fukoku_kyōhei": ""
+"Fukoku_kyōhei": "",
+"Taishō_era": "",
+"Emperor_Taishō": "",
+"Taishō_political_crisis": "",
+"Hara_Takashi": "",
+"Sakuzō_Yoshino": "",
+"Japan_during_World_War_I": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23742,7 +23748,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yamagata_Aritomo": "1838–1922",
 "Sale_of_government_enterprises": "1880–1896",
 "Matsukata_deflation": "1881–1885",
-"Iwasaki_Yatarō": "1835–1885"
+"Iwasaki_Yatarō": "1835–1885",
+"Taishō_era": "1912–1926",
+"Emperor_Taishō": "1879–1926",
+"Taishō_political_crisis": "1912–1913",
+"Hara_Takashi": "1856–1921",
+"Sakuzō_Yoshino": "1878–1933",
+"Japan_during_World_War_I": "1914–1918"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34769,7 +34781,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Matsukata_deflation": ["Matsukata Deflation","Matsukata defure","Matsukata fiscal policy","Matsukata financial reform"],
 "Iwasaki_Yatarō": ["Iwasaki Yataro","Yataro Iwasaki","Yatarō Iwasaki"],
 "Higher_Civil_Service_Examination": ["Higher Civil Service Examinations","Kōtō bunkan shiken","Koto bunkan shiken","kōtō bunkan shiken","koto bunkan shiken"],
-"Fukoku_kyōhei": ["fukoku kyōhei","fukoku kyohei","Fukoku kyohei","rich country, strong army","enrich the country, strengthen the army"]
+"Fukoku_kyōhei": ["fukoku kyōhei","fukoku kyohei","Fukoku kyohei","rich country, strong army","enrich the country, strengthen the army"],
+"Taishō_era": ["Taisho era","Taishō period","Taisho period"],
+"Emperor_Taishō": ["Emperor Taisho","Yoshihito","Taishō emperor"],
+"Taishō_political_crisis": ["Taisho political crisis","Taishō Political Crisis"],
+"Hara_Takashi": ["Hara Kei"],
+"Sakuzō_Yoshino": ["Yoshino Sakuzō","Yoshino Sakuzo","Sakuzo Yoshino","minponshugi"],
+"Japan_during_World_War_I": ["Japan in World War I","Japan in the First World War"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51282,7 +51300,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Matsukata_deflation": ["event","history","japan","meiji","economy"],
 "Iwasaki_Yatarō": ["person","history","japan","meiji","economy"],
 "Higher_Civil_Service_Examination": ["institution","history","japan","meiji","politics","education"],
-"Fukoku_kyōhei": ["concept","history","japan","meiji","politics","economy"]
+"Fukoku_kyōhei": ["concept","history","japan","meiji","politics","economy"],
+"Taishō_era": ["era","history","japan","taisho"],
+"Emperor_Taishō": ["person","ruler","history","japan","taisho"],
+"Taishō_political_crisis": ["event","politics","history","japan","taisho"],
+"Hara_Takashi": ["person","politics","history","japan","taisho"],
+"Sakuzō_Yoshino": ["person","politics","history","japan","taisho"],
+"Japan_during_World_War_I": ["event","warfare","history","japan","taisho"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

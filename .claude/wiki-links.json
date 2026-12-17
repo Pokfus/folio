@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:44Z",
+ "generated": "2026-12-17T22:31Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9970,
+  "ok": 10077,
   "redirect-broader": 969,
-  "redirect-variant": 551,
+  "redirect-variant": 553,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1143,
+  "none": 1144,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -103430,6 +103430,85 @@
    "title": "Sayama",
    "url": "https://en.wikipedia.org/wiki/Sayama",
    "via": "answer",
+   "status": "ok"
+  },
+  "jp-651": {
+   "answer": "Taishō era",
+   "title": "Taishō era",
+   "url": "https://en.wikipedia.org/wiki/Taish%C5%8D_era",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-652": {
+   "answer": "Emperor Taishō",
+   "title": "Emperor Taishō",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Taish%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-653": {
+   "answer": "Taishō Democracy",
+   "title": "Taishō Democracy",
+   "url": "https://en.wikipedia.org/wiki/Taish%C5%8D_Democracy",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Taishō democracy"
+  },
+  "jp-654": {
+   "answer": "Taishō political crisis",
+   "title": "Taishō political crisis",
+   "url": "https://en.wikipedia.org/wiki/Taish%C5%8D_political_crisis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-655": {
+   "answer": "party cabinet",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cabinet of Japan",
+    "Second Takaichi cabinet",
+    "Democratic Party of Japan",
+    "Liberal Democratic Party–Japan Innovation Party coalition",
+    "Japan Innovation Party"
+   ]
+  },
+  "jp-656": {
+   "answer": "Hara Takashi",
+   "title": "Hara Takashi",
+   "url": "https://en.wikipedia.org/wiki/Hara_Takashi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-657": {
+   "answer": "Yoshino Sakuzō",
+   "title": "Sakuzō Yoshino",
+   "url": "https://en.wikipedia.org/wiki/Sakuz%C5%8D_Yoshino",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yoshino Sakuzō"
+  },
+  "jp-658": {
+   "answer": "Japan during World War I",
+   "title": "Japan during World War I",
+   "url": "https://en.wikipedia.org/wiki/Japan_during_World_War_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-659": {
+   "answer": "Twenty-One Demands",
+   "title": "Twenty-One Demands",
+   "url": "https://en.wikipedia.org/wiki/Twenty-One_Demands",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-660": {
+   "answer": "Paris Peace Conference",
+   "title": "Paris Peace Conference (1919–1920)",
+   "url": "https://en.wikipedia.org/wiki/Paris_Peace_Conference_(1919%E2%80%931920)",
+   "via": "glossary",
    "status": "ok"
   }
  }

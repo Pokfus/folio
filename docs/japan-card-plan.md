@@ -1117,16 +1117,16 @@ that comes to hand.
 
 ### Taishō Japan — `jp-taisho`
 
-    jp-651  Taishō
+    jp-651  Taishō era
     jp-652  Emperor Taishō
     jp-653  Taishō Democracy
-    jp-654  The Taishō political crisis of 1913
-    jp-655  Party cabinets in Taishō Japan
+    jp-654  Taishō political crisis
+    jp-655  Party cabinet
     jp-656  Hara Takashi
-    jp-657  Yoshino Sakuzō and minponshugi
-    jp-658  Japan in World War I
+    jp-657  Yoshino Sakuzō
+    jp-658  Japan during World War I
     jp-659  Twenty-One Demands
-    jp-660  Japan at the Paris Peace Conference
+    jp-660  Paris Peace Conference
     jp-661  Racial Equality Proposal
     jp-662  Japan and the League of Nations
     jp-663  Siberian intervention
