@@ -931,6 +931,30 @@ challenge page, and the English Wikipedia API rate-limits ten writers at once. `
 `--fetch` still rewrites unrelated collections' places and the registry: keep only the new cards' rows and
 rebuild `card-places.js` and `glossary-places.js` with `--install`.
 
+## What the thirty-first to fortieth tens found (Dec 2026)
+
+`ko-301`–`ko-400` were written in one session as ten parallel batches of ten, finishing `ko-goryeo-found` and
+filling `ko-goryeo-state`, `ko-goryeo-culture`, `ko-goryeo-mongol` and `ko-goryeo-late`, with 94 new glossary
+terms. **71 lines carry their answer after a dash** (`Goryeo's early institutions — Gukjagam`); `ko-364` was
+first drafted as *Maehyang* and became *Nomupyeon* when the first could not reach its source bar. Four findings.
+
+**ONE SOURCE PER NON-ENGLISH LANGUAGE.** The audit gate now refuses a second `[in Korean]` or `[in Chinese]`
+source on a new card (`S.lang-cap`), so the habit of the earlier tens — three Encyclopedia of Korean Culture
+articles and two *Goryeosa* chapters — is refused, and each card is one encyclopedia article, one primary text
+and English for the rest. **The open English literature on Goryeo is thin**: Hulbert (1905), the Library of
+Congress country studies on archive.org, Henthorn's *Korea: The Mongol Invasions* (1963), the IJKH back run and a
+few open journal articles carry most of it, so most of these cards sit at difficulty 4–5. The gate also caps
+an abstract's mean sentence at 28.5 words, which with the 270-word floor leaves a narrow band.
+
+**IJKH THROTTLES A CRAWL.** `ijkh.khistory.org` reset every connection after the writers had walked its
+tables of contents; the PDFs were read before that and stay cited. Fetch the one article, not the index.
+
+**NAMES THE GUARDS MISREAD.** *An Hyang* tripped the leading-article rule (now in `ARTICLE_IS_NAME`, beside An
+Lushan), and Goryeo writers named in a citation's author line (Jeong Ji-sang, Yi Gyubo) can trip the
+modern-scholar check, so those cards name the role instead. **About half these answers have no English
+Wikipedia article** — the Goryeo institutions are mostly carded nowhere in English — and four links were set by
+hand (`ko-354`, `ko-355`, `ko-363`, `ko-374`). The Atlas `places` ids were again not derived.
+
 ## Living beside the other collections
 
 **Six card titles are shared with collections already planned, and every one of them is deliberate.**
@@ -1326,118 +1350,118 @@ where its findings go.
     ko-298  Cauly: the naming of Goryeo and the word Korea
     ko-299  King Gwangjong
     ko-300  The slave review act
-    ko-301  The introduction of the civil service examination
+    ko-301  The introduction of the civil service examination — Gwageo
     ko-302  King Seongjong of Goryeo
-    ko-303  Choe Seungno's memorial
-    ko-304  The Confucian reorganisation of the Goryeo state
-    ko-305  Goryeo's early institutions
+    ko-303  Choe Seungno's memorial — Simu 28-jo
+    ko-304  The Confucian reorganisation of the Goryeo state — Twelve Mok
+    ko-305  Goryeo's early institutions — Gukjagam
     ko-306  The capital at Gaegyeong
-    ko-307  Goryeo and the Khitan
-    ko-308  The Khitan invasions
+    ko-307  Goryeo and the Khitan — Manbu Bridge incident
+    ko-308  The Khitan invasions — Goryeo–Khitan War
     ko-309  Seo Hui's diplomacy
     ko-310  The Battle of Gwiju
 
 ### Goryeo government and society — `ko-goryeo-state`
 
-    ko-311  Goryeo government
-    ko-312  The Goryeo bureaucracy
-    ko-313  The Goryeo aristocracy
-    ko-314  The examination system in Goryeo
-    ko-315  Hereditary privilege and the protection appointment
-    ko-316  The Goryeo land system
+    ko-311  Goryeo government — Dobyeongmasa
+    ko-312  The Goryeo bureaucracy — Eosadae
+    ko-313  The Goryeo aristocracy — Gyeongwon Yi clan
+    ko-314  The examination system in Goryeo — jwaju
+    ko-315  Hereditary privilege and the protection appointment — eumseo
+    ko-316  The Goryeo land system — minjeon
     ko-317  The Jeonsigwa
-    ko-318  Goryeo taxation
-    ko-319  Goryeo local administration
-    ko-320  Goryeo's special administrative districts
-    ko-321  Goryeo society and status
-    ko-322  Slavery in Goryeo
-    ko-323  Women and property in Goryeo
-    ko-324  Marriage and family in Goryeo
-    ko-325  Goryeo law
-    ko-326  The Goryeo military
-    ko-327  The Goryeo economy
-    ko-328  Goryeo trade
-    ko-329  Foreign merchants at Byeongnando
-    ko-330  Goryeo currency
-    ko-331  Goryeo agriculture
-    ko-332  Goryeo cities
-    ko-333  Goryeo and the Song
-    ko-334  Goryeo and the Jurchen
+    ko-318  Goryeo taxation — joun
+    ko-319  Goryeo local administration — Five Circuits and Two Frontier Regions
+    ko-320  Goryeo's special administrative districts — bugok
+    ko-321  Goryeo society and status — baekjeong
+    ko-322  Slavery in Goryeo — Cheonja sumobeop
+    ko-323  Women and property in Goryeo — Son Byeon
+    ko-324  Marriage and family in Goryeo — namgwi yeoga
+    ko-325  Goryeo law — Goryeo Code
+    ko-326  The Goryeo military — Two Armies and Six Divisions
+    ko-327  The Goryeo economy — Sangpyeongchang
+    ko-328  Goryeo trade — Byeongnando
+    ko-329  Foreign merchants at Byeongnando — Song merchants
+    ko-330  Goryeo currency — eunbyeong
+    ko-331  Goryeo agriculture — Mun Ik-jeom
+    ko-332  Goryeo cities — Namgyeong
+    ko-333  Goryeo and the Song — Gaoli tujing
+    ko-334  Goryeo and the Jurchen — Jin dynasty
     ko-335  Yun Gwan's northern campaign
 
 ### Goryeo Buddhism and culture — `ko-goryeo-culture`
 
-    ko-336  Buddhism in Goryeo
-    ko-337  The state and the Buddhist church in Goryeo
-    ko-338  Buddhist monasteries and their wealth
+    ko-336  Buddhism in Goryeo — Five Doctrinal and Two Meditation Schools
+    ko-337  The state and the Buddhist church in Goryeo — seunggwa
+    ko-338  Buddhist monasteries and their wealth — sawonjeon
     ko-339  Uicheon
     ko-340  The Cheontae school
     ko-341  Jinul
-    ko-342  Korean Seon Buddhism
+    ko-342  Korean Seon Buddhism — Ganhwa Seon
     ko-343  The Tripitaka Koreana
-    ko-344  The first Tripitaka and its destruction
-    ko-345  The carving of the second Tripitaka
+    ko-344  The first Tripitaka and its destruction — Chojo Daejanggyeong
+    ko-345  The carving of the second Tripitaka — Daejang Dogam
     ko-346  Haeinsa
-    ko-347  Goryeo woodblock printing
-    ko-348  Movable metal type in Goryeo
+    ko-347  Goryeo woodblock printing — Gyojang
+    ko-348  Movable metal type in Goryeo — Sangjeong gogeum yemun
     ko-349  The Jikji
     ko-350  Goryeo celadon
-    ko-351  The invention of inlaid celadon
+    ko-351  The invention of inlaid celadon — sanggam
     ko-352  Goryeo Buddhist painting
-    ko-353  Goryeo metalwork
-    ko-354  Goryeo lacquer and inlay
-    ko-355  Goryeo architecture
-    ko-356  Goryeo literature
-    ko-357  Chinese-language poetry in Goryeo
-    ko-358  Goryeo vernacular song
+    ko-353  Goryeo metalwork — ipsa
+    ko-354  Goryeo lacquer and inlay — najeon
+    ko-355  Goryeo architecture — Muryangsujeon
+    ko-356  Goryeo literature — Gajeon
+    ko-357  Chinese-language poetry in Goryeo — Yi Gyubo
+    ko-358  Goryeo vernacular song — Cheongsan byeolgok
     ko-359  The Samguk sagi and Kim Busik
     ko-360  The Samguk yusa and Iryeon
-    ko-361  Historical writing in Goryeo
-    ko-362  Confucian academies in Goryeo
-    ko-363  Geomancy and prophecy in Goryeo
-    ko-364  Folk religion in Goryeo
+    ko-361  Historical writing in Goryeo — Haedong goseungjeon
+    ko-362  Confucian academies in Goryeo — Twelve Assemblies
+    ko-363  Geomancy and prophecy in Goryeo — Myocheong's Rebellion
+    ko-364  Folk religion in Goryeo — Nomupyeon
     ko-365  The Palgwanhoe and Yeondeunghoe
 
 ### The military regimes and the Mongol invasions — `ko-goryeo-mongol`
 
     ko-366  The Goryeo military coup of 1170
     ko-367  The Goryeo military regimes
-    ko-368  The Choe house
+    ko-368  The Choe house — Choe U
     ko-369  Choe Chungheon
-    ko-370  Government under the military rulers
-    ko-371  Popular rebellions under the military regimes
+    ko-370  Government under the military rulers — Gyojeong Dogam
+    ko-371  Popular rebellions under the military regimes — Mangi–Mangsoi rebellion
     ko-372  Manjeok's slave rebellion
     ko-373  The Mongol invasions of Korea
-    ko-374  The first Mongol invasion of Korea
-    ko-375  The move to Ganghwa Island
-    ko-376  Resistance on Ganghwa
-    ko-377  The devastation of the Mongol invasions
+    ko-374  The first Mongol invasion of Korea — Siege of Guju
+    ko-375  The move to Ganghwa Island — Gangdo
+    ko-376  Resistance on Ganghwa — Battle of Cheoin
+    ko-377  The devastation of the Mongol invasions — Jalairtai
     ko-378  The Sambyeolcho rebellion
-    ko-379  Goryeo's submission to the Mongols
-    ko-380  Goryeo under Mongol overlordship
-    ko-381  Royal marriages with the Yuan
-    ko-382  The Mongol expeditions against Japan
-    ko-383  Korean participation in the Japan expeditions
-    ko-384  Mongol influence on Goryeo culture
-    ko-385  The cost of the Mongol period
+    ko-379  Goryeo's submission to the Mongols — Wonjong
+    ko-380  Goryeo under Mongol overlordship — Jeongdong Haengseong
+    ko-381  Royal marriages with the Yuan — Princess Jeguk
+    ko-382  The Mongol expeditions against Japan — Mongol invasions of Japan
+    ko-383  Korean participation in the Japan expeditions — Kim Bang-gyeong
+    ko-384  Mongol influence on Goryeo culture — Mongolpung
+    ko-385  The cost of the Mongol period — gongnyeo
 
 ### Late Goryeo — `ko-goryeo-late`
 
     ko-386  King Gongmin
-    ko-387  Gongmin's reforms
-    ko-388  The anti-Yuan turn
+    ko-387  Gongmin's reforms — Jeonmin Byeonjeong Dogam
+    ko-388  The anti-Yuan turn — Ssangseong Prefecture
     ko-389  Sin Don
-    ko-390  The Red Turban invasions of Korea
-    ko-391  Japanese pirate raids on Korea
+    ko-390  The Red Turban invasions of Korea — Red Turban invasions of Goryeo
+    ko-391  Japanese pirate raids on Korea — wokou
     ko-392  Choe Museon and Korean gunpowder
-    ko-393  The rise of the Neo-Confucian scholars
-    ko-394  Neo-Confucianism enters Korea
+    ko-393  The rise of the Neo-Confucian scholars — sinjin sadaebu
+    ko-394  Neo-Confucianism enters Korea — Yi Saek
     ko-395  An Hyang
     ko-396  Jeong Mongju
-    ko-397  Yi Seong-gye's rise
+    ko-397  Yi Seong-gye's rise — Battle of Hwangsan
     ko-398  The Wihwado retreat
-    ko-399  The fall of Goryeo
-    ko-400  Why Goryeo fell
+    ko-399  The fall of Goryeo — Gongyang
+    ko-400  Why Goryeo fell — Gwajeon law
 
 ## Early Joseon
 
