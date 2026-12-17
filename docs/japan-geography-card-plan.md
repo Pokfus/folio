@@ -24,8 +24,9 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: 68** — all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below; the deck is complete) and the
-capitals `gjp-501`–`gjp-521` (Tokyo, then batches 7–8). The next card is the lowest `gjp-NNN` not in `data.js` — `gjp-522` Tsu:
+**Written so far: 94** — all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below) and all 47 capitals
+`gjp-501`–`gjp-547` (Tokyo, then batches 7–9); both decks are complete. The next card is the lowest `gjp-NNN` not in
+`data.js` — `gjp-701` Kawasaki, the first of the cities (a locator deck):
 
     node .claude/next-cards.js gjp- 5
 
@@ -314,6 +315,35 @@ Nagano, Gifu, Maebashi, Utsunomiya, Okayama, Fukushima — batch 7's rules throu
 - **Dropped** (no opened source, or over the caps): the Boshin War at Utsunomiya and its 1945 toll, Okayama's 1945 raid date and
   burnt share, Niigata's gas-extraction subsidence, Kawanakajima (Nagano), Hagiwara Sakutarō (Maebashi), Fukuoka Castle's 1601
   and the Kōrokan's dates, Hiroshima's World Heritage year, Shizuoka's 1940 fire named as such.
+
+**Batch 9 (2026-12-17), `gjp-522`–`gjp-547`**: Tsu, Kumamoto, Kagoshima, Naha, Ōtsu, Yamaguchi, Matsuyama, Nara, Nagasaki,
+Aomori, Morioka, Kanazawa, Ōita, Miyazaki, Yamagata, Toyama, Akita, Takamatsu, Wakayama, Saga, Kōfu, Fukui, Tokushima, Kōchi,
+Matsue, Tottori — the last 26, which completes the deck. Batch 7's rules throughout.
+- **Ranks** (2020 census, every municipality checked): Tsu is Mie's second city (after Yokkaichi) and Yamaguchi its prefecture's
+  second (after Shimonoseki); the other 24 are the largest. Areas are the cities' own figures (Nara's from its statistics
+  yearbook, 276.94 km²; Yamagata's own page gives 381.58).
+- **The same-name sentence** says "gave the prefecture its name" only where an opened source says so (Kumamoto: Shirakawa
+  Prefecture took the city's name in 1876); elsewhere it says the prefecture "shares its name" — no opened page said which named which.
+- **Hedged on the card**: Tsu's flooding in 1498 (the sources differ on which of that year's earthquakes did it). Saga's number
+  section has no City row (no opened source dated it); Matsue's has none either.
+- **Wikipedia links set by hand** (`manual`): `gjp-522` Tsu, Mie, `gjp-527` Yamaguchi (city), `gjp-534` Ōita (city), `gjp-535`
+  Miyazaki (city), `gjp-536` Yamagata, Yamagata, `gjp-537` Toyama (city), `gjp-538` Akita (city), `gjp-540` Wakayama (city),
+  `gjp-541` Saga (city) (the resolver took the bare *Saga*, the literary form), `gjp-543` Fukui (city), `gjp-544` Tokushima
+  (city), `gjp-545` Kōchi, Kōchi, `gjp-547` Tottori (city).
+- **Glossary**: 24 new city terms; `Nara_(city)` and `Nagasaki` existed. `Kumamoto_Prefecture`'s alias changed from *Kumamoto* to
+  *Kumamoto Prefecture* (Saitama's rule). `Tsu,_Mie` and `Saga_(city)` are case-sensitive (*Saga* the literary term).
+- **The glossary popup's map**: the 20 terms with a gazetteer row are pinned in `reviewed`. **`Yamaguchi_(city)`, `Akita_(city)`,
+  `Saga_(city)`, `Tottori_(city)` shade their prefecture, and `Nara_(city)` now does too** (it had a point from `jp-090`'s
+  locator until `gjp-529` gave it a card whose place is the prefecture): the gazetteer has no row for these five, and `add-place.js`
+  refuses their Wikidata items as polities — open, with Saitama and Chiba.
+- **Dropped for want of an opened source** (or for the caps): Tsu Castle's founding and the 1945 raid (Tsu), the castle's 2021
+  tower (Kumamoto), Tsurumaru Castle's year and Shiroyama (Kagoshima), the 1954 Shuri merger (Naha), the canal's dates and the
+  1600 siege (Ōtsu), Ōuchi Hiroyo's move (Yamaguchi), the Russian POW camp (Matsuyama), Kasuga Taisha's founding (Nara), Glover
+  and the Meiji sites (Nagasaki), the port's founding year and the 1945 raid (Aomori), Nanbu ironware (Morioka), the 21st Century
+  Museum (Kanazawa), Xavier's visit (Ōita), the Heiwadai tower (Miyazaki), Zaō's rime trees (Yamagata), Toyama Castle's keep,
+  the Kantō festival (Akita), the *Shiun Maru* (Takamatsu), Kimiidera (Wakayama), the Saga Rebellion and the Balloon Fiesta (Saga),
+  Kōfu Castle's builder, Ichijōdani (Fukui), the Bizan ropeway (Tokushima), Ryōma's birthplace (Kōchi), the Hōran En'ya
+  (Matsue), the year of Hideyoshi's siege (Tottori).
 
 # The list
 
