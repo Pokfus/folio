@@ -15671,7 +15671,16 @@ window.GLOSSARY = {
 "Jalairtai": "",
 "Sambyeolcho": "",
 "Wonjong_of_Goryeo": "",
-"Jeongdong_Haengseong": ""
+"Jeongdong_Haengseong": "",
+"Sanggam": "",
+"Goryeo_Buddhist_paintings": "",
+"Ipsa_(metalwork)": "",
+"Najeonchilgi": "",
+"Muryangsujeon": "",
+"Gajeon": "",
+"Yi_Kyubo": "",
+"Cheongsan_byeolgok": "",
+"Kim_Pusik": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23041,7 +23050,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Cheoin": "1232",
 "Jalairtai": "d. 1259",
 "Wonjong_of_Goryeo": "1219–1274",
-"Jeongdong_Haengseong": "1280"
+"Jeongdong_Haengseong": "1280",
+"Sanggam": "12th–14th centuries",
+"Goryeo_Buddhist_paintings": "13th–14th centuries",
+"Muryangsujeon": "rebuilt 1376",
+"Yi_Kyubo": "1168–1241",
+"Kim_Pusik": "1075–1151"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33667,7 +33681,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Jalairtai": ["Charadae","Jalairtai-qorchi","Cha Ra-dă"],
 "Sambyeolcho": ["Three Elite Patrols","Three Patrols","Sambyeolcho rebellion"],
 "Wonjong_of_Goryeo": ["Wonjong","King Wonjong","Wang Sik","Wang Jeon"],
-"Jeongdong_Haengseong": ["Branch Secretariat for the Eastern Campaign","Jeongdong-haengseong","Chŏngdong haengsŏng"]
+"Jeongdong_Haengseong": ["Branch Secretariat for the Eastern Campaign","Jeongdong-haengseong","Chŏngdong haengsŏng"],
+"Sanggam": ["sanggam","inlaid celadon"],
+"Goryeo_Buddhist_paintings": ["Goryeo Buddhist painting"],
+"Ipsa_(metalwork)": ["ipsa"],
+"Najeonchilgi": ["najeon","najeon chilgi"],
+"Muryangsujeon": ["Muryangsujeon Hall"],
+"Gajeon": ["gajeon","kajŏn"],
+"Yi_Kyubo": ["Yi Gyubo","Yi Kyu-bo"],
+"Cheongsan_byeolgok": ["Cheongsan byeolgok","Song of the Green Mountains"],
+"Kim_Pusik": ["Kim Busik","Kim Bu-sik"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49686,7 +49709,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Jalairtai": ["person","history","korea","goryeo","mongols"],
 "Sambyeolcho": ["institution","history","korea","goryeo","mongols"],
 "Wonjong_of_Goryeo": ["person","ruler","history","korea","goryeo"],
-"Jeongdong_Haengseong": ["institution","history","korea","goryeo","mongols"]
+"Jeongdong_Haengseong": ["institution","history","korea","goryeo","mongols"],
+"Sanggam": ["technology","art","ceramics","korea","goryeo"],
+"Goryeo_Buddhist_paintings": ["culture","art","painting","buddhism","korea","goryeo"],
+"Ipsa_(metalwork)": ["technology","art","metalwork","korea","goryeo"],
+"Najeonchilgi": ["technology","art","lacquer","korea"],
+"Muryangsujeon": ["building","architecture","buddhism","korea","goryeo"],
+"Gajeon": ["text","literature","satire","korea"],
+"Yi_Kyubo": ["person","literature","poetry","korea","goryeo"],
+"Cheongsan_byeolgok": ["text","music","poetry","korea","goryeo"],
+"Kim_Pusik": ["person","historian","politics","korea","goryeo"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

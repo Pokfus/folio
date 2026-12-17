@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-17T04:28Z",
+ "generated": "2026-12-17T04:37Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9771,
-  "redirect-broader": 927,
+  "ok": 9773,
+  "redirect-broader": 930,
   "redirect-variant": 533,
   "section-redirect": 203,
   "disambiguation": 159,
-  "none": 1045,
+  "none": 1049,
   "disambig-resolved": 118,
   "list-page": 5,
-  "search-match": 10,
+  "search-match": 11,
   "no-article": 8
  },
  "cards": {
@@ -99590,6 +99590,97 @@
    "via": null,
    "status": "none",
    "suggestions": []
+  },
+  "ko-351": {
+   "answer": "sanggam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean pottery and porcelain",
+    "List of Korean inventions and discoveries",
+    "Celadon",
+    "Korean art",
+    "Goryeo ware"
+   ]
+  },
+  "ko-352": {
+   "answer": "Goryeo Buddhist painting",
+   "title": "Goryeo Buddhist paintings",
+   "url": "https://en.wikipedia.org/wiki/Goryeo_Buddhist_paintings",
+   "via": "search",
+   "status": "search-match"
+  },
+  "ko-353": {
+   "answer": "ipsa",
+   "title": "Ipsa",
+   "url": "https://en.wikipedia.org/wiki/Ipsa",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-354": {
+   "answer": "najeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Najeonchilgi",
+    "Lacquer painting",
+    "National Route 42 (South Korea)",
+    "National Route 59 (South Korea)",
+    "National Route 58 (South Korea)"
+   ]
+  },
+  "ko-355": {
+   "answer": "Muryangsujeon",
+   "title": "Geungnakjeon",
+   "url": "https://en.wikipedia.org/wiki/Geungnakjeon",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Muryangsujeon"
+  },
+  "ko-356": {
+   "answer": "Gajeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yi Sang"
+   ]
+  },
+  "ko-357": {
+   "answer": "Yi Gyubo",
+   "title": "Yi Kyubo",
+   "url": "https://en.wikipedia.org/wiki/Yi_Kyubo",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Yi Gyubo"
+  },
+  "ko-358": {
+   "answer": "Cheongsan byeolgok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-359": {
+   "answer": "Kim Busik",
+   "title": "Kim Pusik",
+   "url": "https://en.wikipedia.org/wiki/Kim_Pusik",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kim Busik"
+  },
+  "ko-360": {
+   "answer": "Samguk yusa",
+   "title": "Samguk yusa",
+   "url": "https://en.wikipedia.org/wiki/Samguk_yusa",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

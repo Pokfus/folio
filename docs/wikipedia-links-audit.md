@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9771 | the title is the article |
+| `ok` | 9773 | the title is the article |
 | `redirect-variant` | 533 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
-| `search-match` | 10 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 927 | redirected to a differently named article — listed below, a glance each |
+| `search-match` | 11 | a search hit with the answer's words in another order — listed below |
+| `redirect-broader` | 930 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
-| `none` | 1045 | nothing matched; no link |
+| `none` | 1049 | nothing matched; no link |
 
-**11366 of 12779 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11372 of 12789 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (927)
+## Redirected to a differently named article — check each (930)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -531,6 +531,9 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-305` **Gukjagam** → [Kukchagam](https://en.wikipedia.org/wiki/Kukchagam) (from `Gukjagam`)
 - `ko-306` **Gaegyeong** → [Kaesong](https://en.wikipedia.org/wiki/Kaesong) (from `Gaegyeong`)
 - `ko-310` **Battle of Gwiju** → [Battle of Kuju](https://en.wikipedia.org/wiki/Battle_of_Kuju) (from `Battle of Gwiju`)
+- `ko-355` **Muryangsujeon** → [Geungnakjeon](https://en.wikipedia.org/wiki/Geungnakjeon) (from `Muryangsujeon`)
+- `ko-357` **Yi Gyubo** → [Yi Kyubo](https://en.wikipedia.org/wiki/Yi_Kyubo) (from `Yi Gyubo`)
+- `ko-359` **Kim Busik** → [Kim Pusik](https://en.wikipedia.org/wiki/Kim_Pusik) (from `Kim Busik`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -1095,7 +1098,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ww2-805` **Hague Conventions** → [Hague Conventions of 1899 and 1907](https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907) (via the disambiguation page `Hague Convention`)
 - `ww2-925` **Army Nurse Corps** → [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) (via the disambiguation page `Army nursing`)
 
-## Matched by search — check each (10)
+## Matched by search — check each (11)
 
 No title was the answer, but one search hit has exactly the answer's words in another order or punctuation.
 
@@ -1104,6 +1107,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `gr-499` **Parthenon metopes** → [Metopes of the Parthenon](https://en.wikipedia.org/wiki/Metopes_of_the_Parthenon)
 - `jp-037` **moated settlement** → [Moated settlements](https://en.wikipedia.org/wiki/Moated_settlements)
 - `ko-071` **Han commanderies** → [Four Commanderies of Han](https://en.wikipedia.org/wiki/Four_Commanderies_of_Han)
+- `ko-352` **Goryeo Buddhist painting** → [Goryeo Buddhist paintings](https://en.wikipedia.org/wiki/Goryeo_Buddhist_paintings)
 - `rm-349` **conference at Luca** → [Luca Conference](https://en.wikipedia.org/wiki/Luca_Conference)
 - `ru-539` **War Industries Committees** → [War Industry Committee](https://en.wikipedia.org/wiki/War_Industry_Committee)
 - `ww2-420` **Khabarovsk war crimes trial** → [Khabarovsk war crimes trials](https://en.wikipedia.org/wiki/Khabarovsk_war_crimes_trials)
@@ -1492,7 +1496,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1045)
+## No article found (1049)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2207,6 +2211,10 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-303` **Simu 28-jo** — search suggests `Cabbage Your Life`, `List of American films of 2026`, `Characters of the Marvel Cinematic Universe: A–L`, `Whaling`, `List of American films of 2025`
 - `ko-304` **Twelve Mok** — search suggests `Provinces of Korea`, `Blue Deer school`, `Twelve (TV series)`, `List of leaders of South Korea`, `Joseon`
 - `ko-307` **Manbu Bridge incident** — search suggests `Goryeo`, `History of Sino-Korean relations`, `Parhae`, `Military of Goryeo`
+- `ko-351` **sanggam** — search suggests `Korean pottery and porcelain`, `List of Korean inventions and discoveries`, `Celadon`, `Korean art`, `Goryeo ware`
+- `ko-354` **najeon** — search suggests `Najeonchilgi`, `Lacquer painting`, `National Route 42 (South Korea)`, `National Route 59 (South Korea)`, `National Route 58 (South Korea)`
+- `ko-356` **Gajeon** — search suggests `Yi Sang`
+- `ko-358` **Cheongsan byeolgok**
 - `ko-371` **Mangi–Mangsoi rebellion** — search suggests `Military history of Korea`
 - `ko-374` **Siege of Guju** — search suggests `Siege of Kuju`, `List of battles involving Korea`, `Battle of Kuju`
 - `ko-375` **Gangdo** — search suggests `Gando National People's Association`, `Goryeo`, `Queen Wondeok`, `Goryeo military regime`, `Ch'oe Ŭi`
