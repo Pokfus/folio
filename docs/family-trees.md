@@ -45,7 +45,7 @@ window.FAMILIES = {
   once (`famCiteSources`, which redraws the Sources section in place when `families.js` lands after the back). **The markers stand
   behind the NAMES, not on the Family label** (2026-12-15, on request: "put the proper source citations behind the right names"): a person's
   `src` lists the family sources whose cited passage names them — read off each passage, never guessed — and `famMount` draws each as a
-  `sup.fn` inside the name (`fnFor`, numbered against the card's list); a person no cited passage names has none. Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
+  `sup.fn` on its own line BELOW the name (`fnFor` → `span.fx-fns`, a sibling of `.fx-nm`, numbered against the card's list; moved from behind the name 2026-12-17, on request); a person no cited passage names has none. Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
   `adopted` — researched against the sources, never from memory. Never name a modern scholar in a note.
 - **One family is one connected group.** If a new tree shares a person with an existing family, it goes INTO that family (Claudius's
   grandfather Mark Antony is Cleopatra's partner, so the Ptolemies and the Julio-Claudians are one family). Never copy a person into a
