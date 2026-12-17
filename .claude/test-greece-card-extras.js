@@ -118,6 +118,8 @@
         the Greeks open ancient Greece, never today's country; no map, an idea; the 960px picture.
      gr-890 (Zeus): where he was worshipped as a table, Knossos to Mount Ithome; "Linear B tablets" as the label; Earth opens Gaia, never the
         planet, and wheat, gold and ivory link nothing; Mount Olympus with Knossos, Chania, Pylos, Olympia, Dodona and Mount Ithome; the 960px picture.
+     gr-891 (Hera): her sanctuaries as a table, the Argive Heraion to Plataea; the Theogony's c. 700 BCE in the number section; Holmberg and
+        Salapata, uncited before, now cited; the Greek goddess opens ancient Greece; Mount Olympus with her sanctuaries; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -711,6 +713,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const zeusMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-890's map names Knossos, Chania, Pylos, Olympia, Dodona and Mount Ithome", ["Knossos", "Chania", "Pylos", "Olympia", "Dodona", "Mount Ithome"].every((x) => zeusMap.includes(x)), JSON.stringify(zeusMap));
+  await open("gr-891");
+  const hera = await facts();
+  check("gr-891 has her sanctuaries, the Argive Heraion to Plataea", hera.label === "Her sanctuaries" && hera.rows.length === 7 && hera.rows[0][0] === "Argive Heraion" && hera.rows[6][0] === "Plataea" && hera.cellFn >= 10, JSON.stringify(hera.rows.map((r) => r[0])));
+  check("…with 3,417 offerings at Perachora", hera.rows[2][1].includes("3,417 offerings"), hera.rows[2][1]);
+  check("…its cells link the two Heraia, Perachora, Medea, Paestum and the Daidala", ["Heraion_of_Argos", "Heraion_of_Samos", "Perachora", "Medea_(mythology)", "Paestum", "Daedala"].every((k) => hera.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(hera.cellLinks));
+  check("gr-891's Greek opens ancient Greece, never today's country", hera.links.includes("Greek=Ancient_Greece") && !hera.links.some((x) => /=Greece$/.test(x)), JSON.stringify(hera.links));
+  check("gr-891's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-891's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Hera_Campana/.test(hera.img), hera.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const heraMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-891's map names the Argive Heraion, Samos, Perachora, Tiryns, Paestum, Olympia and Plataea", ["Argive Heraion", "Samos", "Perachora", "Tiryns", "Paestum", "Olympia", "Plataea"].every((x) => heraMap.includes(x)), JSON.stringify(heraMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
