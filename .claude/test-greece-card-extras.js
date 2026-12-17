@@ -140,6 +140,9 @@
         Greece, Heaven opens Uranus, and Greece and Bird link nothing; Palaepaphos in gold with the cult cities; the 960px picture.
      gr-901 (Hephaestus): Hephaestus in poem and cult as a table, Iliad 1 to the Hephaisteion; the Theogony's c. 700 BCE in the number
         section; Greek, Heaven and the Homeric hymn open their own terms, Greece and Hymn link nothing; Lemnos with Athens; the 960px picture.
+     gr-902 (Hermes): the Hymn to Hermes step by step as a table, with its line numbers and its disputed date; Linear B, the Theogony
+        and the herms of 415 BCE in the number section; the Pylos tablet and the herms open their terms, cattle and the generic hymn
+        link nothing; Mount Cyllene with Pieria, Onchestus, Pylos, Parnassus and Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -853,6 +856,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const hephMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-901's map names Lemnos and Athens", ["Lemnos", "Athens"].every((x) => hephMap.includes(x)), JSON.stringify(hephMap));
+  await open("gr-902");
+  const herm = await facts();
+  check("gr-902 has the Hymn to Hermes step by step, lines 1–61 first and its date last", herm.label === "The Hymn to Hermes step by step" && herm.rows.length === 8 && herm.rows[0][0] === "1–61" && herm.rows[7][0] === "Its date" && herm.cellFn >= 9, JSON.stringify(herm.rows.map((r) => r[0])));
+  check("…with the 50 cows, the 12 portions and both dates", herm.rows[1][1].includes("50 cows") && herm.rows[2][1].includes("12 portions") && herm.rows[7][1].includes("500 BCE") && herm.rows[7][1].includes("450 BCE"), JSON.stringify([herm.rows[1][1], herm.rows[7][1]]));
+  check("gr-902's Pylos tablet and herms open their terms; cattle and the generic hymn link nothing", herm.links.includes("Pylos tablet=Pylos_tablets") && herm.links.includes("stone herms of Athens=Mutilation_of_the_Herms") && !herm.links.some((x) => /=(Cattle|Hymn)$/.test(x)), JSON.stringify(herm.links));
+  check("gr-902's number section is Linear B, the Theogony and the herms", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Linear B|Theogony|Herms mutilated"));
+  check("gr-902's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Hermes_Ingenui/.test(herm.img), herm.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hermMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-902's map names Mount Cyllene, Pieria, Onchestus, Pylos and Athens", ["Mount Cyllene", "Pieria", "Onchestus", "Pylos", "Athens"].every((x) => hermMap.includes(x)), JSON.stringify(hermMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
