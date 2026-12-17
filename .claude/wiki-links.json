@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T21:44Z",
+ "generated": "2026-12-17T23:56Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9970,
+  "ok": 10110,
   "redirect-broader": 969,
   "redirect-variant": 551,
   "section-redirect": 208,
@@ -103430,6 +103430,286 @@
    "title": "Sayama",
    "url": "https://en.wikipedia.org/wiki/Sayama",
    "via": "answer",
+   "status": "ok"
+  },
+  "gjp-801": {
+   "answer": "Sea of Japan",
+   "title": "Sea of Japan",
+   "url": "https://en.wikipedia.org/wiki/Sea_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-802": {
+   "answer": "Seto Inland Sea",
+   "title": "Seto Inland Sea",
+   "url": "https://en.wikipedia.org/wiki/Seto_Inland_Sea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-803": {
+   "answer": "Lake Biwa",
+   "title": "Lake Biwa",
+   "url": "https://en.wikipedia.org/wiki/Lake_Biwa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-804": {
+   "answer": "Tokyo Bay",
+   "title": "Tokyo Bay",
+   "url": "https://en.wikipedia.org/wiki/Tokyo_Bay",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-805": {
+   "answer": "Shinano River",
+   "title": "Shinano River",
+   "url": "https://en.wikipedia.org/wiki/Shinano_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-806": {
+   "answer": "Tone River",
+   "title": "Tone River",
+   "url": "https://en.wikipedia.org/wiki/Tone_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-807": {
+   "answer": "Sumida River",
+   "title": "Sumida River",
+   "url": "https://en.wikipedia.org/wiki/Sumida_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-808": {
+   "answer": "Tsugaru Strait",
+   "title": "Tsugaru Strait",
+   "url": "https://en.wikipedia.org/wiki/Tsugaru_Strait",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-809": {
+   "answer": "Korea Strait",
+   "title": "Korea Strait",
+   "url": "https://en.wikipedia.org/wiki/Korea_Strait",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-810": {
+   "answer": "Sea of Okhotsk",
+   "title": "Sea of Okhotsk",
+   "url": "https://en.wikipedia.org/wiki/Sea_of_Okhotsk",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-811": {
+   "answer": "East China Sea",
+   "title": "East China Sea",
+   "url": "https://en.wikipedia.org/wiki/East_China_Sea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-812": {
+   "answer": "Philippine Sea",
+   "title": "Philippine Sea",
+   "url": "https://en.wikipedia.org/wiki/Philippine_Sea",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-813": {
+   "answer": "Osaka Bay",
+   "title": "Osaka Bay",
+   "url": "https://en.wikipedia.org/wiki/Osaka_Bay",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-814": {
+   "answer": "Kegon Falls",
+   "title": "Kegon Falls",
+   "url": "https://en.wikipedia.org/wiki/Kegon_Falls",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-815": {
+   "answer": "Nachi Falls",
+   "title": "Nachi Falls",
+   "url": "https://en.wikipedia.org/wiki/Nachi_Falls",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-816": {
+   "answer": "Lake Ashi",
+   "title": "Lake Ashi",
+   "url": "https://en.wikipedia.org/wiki/Lake_Ashi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-817": {
+   "answer": "Ishikari River",
+   "title": "Ishikari River",
+   "url": "https://en.wikipedia.org/wiki/Ishikari_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-818": {
+   "answer": "Kamo River",
+   "title": "Kamo River",
+   "url": "https://en.wikipedia.org/wiki/Kamo_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-819": {
+   "answer": "Kanmon Straits",
+   "title": "Kanmon Straits",
+   "url": "https://en.wikipedia.org/wiki/Kanmon_Straits",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-820": {
+   "answer": "Lake Towada",
+   "title": "Lake Towada",
+   "url": "https://en.wikipedia.org/wiki/Lake_Towada",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-821": {
+   "answer": "Lake Mashū",
+   "title": "Lake Mashū",
+   "url": "https://en.wikipedia.org/wiki/Lake_Mash%C5%AB",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-822": {
+   "answer": "Kiso River",
+   "title": "Kiso River",
+   "url": "https://en.wikipedia.org/wiki/Kiso_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-823": {
+   "answer": "Tama River",
+   "title": "Tama River",
+   "url": "https://en.wikipedia.org/wiki/Tama_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-824": {
+   "answer": "Ise Bay",
+   "title": "Ise Bay",
+   "url": "https://en.wikipedia.org/wiki/Ise_Bay",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-825": {
+   "answer": "Suruga Bay",
+   "title": "Suruga Bay",
+   "url": "https://en.wikipedia.org/wiki/Suruga_Bay",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-826": {
+   "answer": "Lake Kasumigaura",
+   "title": "Lake Kasumigaura",
+   "url": "https://en.wikipedia.org/wiki/Lake_Kasumigaura",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-827": {
+   "answer": "Mogami River",
+   "title": "Mogami River",
+   "url": "https://en.wikipedia.org/wiki/Mogami_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-828": {
+   "answer": "Tenryū River",
+   "title": "Tenryū River",
+   "url": "https://en.wikipedia.org/wiki/Tenry%C5%AB_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-829": {
+   "answer": "Shimanto River",
+   "title": "Shimanto River",
+   "url": "https://en.wikipedia.org/wiki/Shimanto_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-830": {
+   "answer": "Lake Shikotsu",
+   "title": "Lake Shikotsu",
+   "url": "https://en.wikipedia.org/wiki/Lake_Shikotsu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-831": {
+   "answer": "Lake Tōya",
+   "title": "Lake Tōya",
+   "url": "https://en.wikipedia.org/wiki/Lake_T%C5%8Dya",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-832": {
+   "answer": "Lake Inawashiro",
+   "title": "Lake Inawashiro",
+   "url": "https://en.wikipedia.org/wiki/Lake_Inawashiro",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-833": {
+   "answer": "Kitakami River",
+   "title": "Kitakami River",
+   "url": "https://en.wikipedia.org/wiki/Kitakami_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-834": {
+   "answer": "Lake Shinji",
+   "title": "Lake Shinji",
+   "url": "https://en.wikipedia.org/wiki/Lake_Shinji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-835": {
+   "answer": "Lake Hamana",
+   "title": "Lake Hamana",
+   "url": "https://en.wikipedia.org/wiki/Lake_Hamana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-836": {
+   "answer": "La Pérouse Strait",
+   "title": "La Pérouse Strait",
+   "url": "https://en.wikipedia.org/wiki/La_P%C3%A9rouse_Strait",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-837": {
+   "answer": "Yoshino River",
+   "title": "Yoshino River",
+   "url": "https://en.wikipedia.org/wiki/Yoshino_River",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-838": {
+   "answer": "Lake Saroma",
+   "title": "Lake Saroma",
+   "url": "https://en.wikipedia.org/wiki/Lake_Saroma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-839": {
+   "answer": "Lake Kussharo",
+   "title": "Lake Kussharo",
+   "url": "https://en.wikipedia.org/wiki/Lake_Kussharo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-840": {
+   "answer": "Ariake Sea",
+   "title": "Ariake Sea",
+   "url": "https://en.wikipedia.org/wiki/Ariake_Sea",
+   "via": "glossary",
    "status": "ok"
   }
  }
