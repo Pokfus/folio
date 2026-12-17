@@ -24,9 +24,10 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: 94** — all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below) and all 47 capitals
-`gjp-501`–`gjp-547` (Tokyo, then batches 7–9); both decks are complete. The next card is the lowest `gjp-NNN` not in
-`data.js` — `gjp-701` Kawasaki, the first of the cities (a locator deck):
+**Written so far: 194** — all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below), all 47 capitals
+`gjp-501`–`gjp-547` (Tokyo, then batches 7–9) and all 100 other great cities `gjp-701`–`gjp-800` (batch 10); three decks
+are complete. The next card is the lowest `gjp-NNN` not in `data.js` — `gjp-801`, the first of the water deck (a locator
+deck):
 
     node .claude/next-cards.js gjp- 5
 
@@ -344,6 +345,32 @@ Matsue, Tottori — the last 26, which completes the deck. Batch 7's rules throu
   the Kantō festival (Akita), the *Shiun Maru* (Takamatsu), Kimiidera (Wakayama), the Saga Rebellion and the Balloon Fiesta (Saga),
   Kōfu Castle's builder, Ichijōdani (Fukui), the Bizan ropeway (Tokushima), Ryōma's birthplace (Kōchi), the Hōran En'ya
   (Matsue), the year of Hideyoshi's siege (Tottori).
+
+**Batch 10 (2026-12-17), `gjp-701`–`gjp-800`**: the whole cities deck, Kawasaki to Sayama, written in ten parallel groups of
+ten and added serially.
+- **The format is the plan's**: the locator question, `locator` `{name, at, zoom: 6, ask: true}`, facts `Population | Area |
+  Prefecture | Known for`. **Coordinates** are each city's Wikipedia primary coordinate, fetched (Yokosuka's article carries
+  none: its Wikidata P625, Q200578). **Populations** are the 2020 census *Major Results* municipal lines (Sakai, Fuchū, Izumi
+  and Sakura picked by municipality code from their namesakes). **Areas** are the cities' own figures, every one checked
+  against the Statistics Bureau's *Statistical Observations of Municipalities 2026* (e-Stat, total land area 2024): all agree
+  within 3% except Urayasu (18.8 against 17.25 km²; the card takes e-Stat's), and Himeji, Akashi and Hiratsuka, which no
+  opened city page gave, take e-Stat's figure (noted on each card).
+- **The number section**: 41 cards carry a sourced one (castle, city status, merger, disaster); 59 are `undatable`.
+  Difficulty 3 on 11 cards, 4 on 58, 5 on 31; 744 sources in all, every URL opened; 71 cards use their one `[in Japanese]`.
+  `gjp-798` Imabari cites nippon.com's castle article in its Spanish edition (`[in Spanish]`, no English edition found).
+- **Wikipedia links** were written from the titles the coordinates came from (no resolver run; Wikipedia was rate-limiting):
+  31 are `manual` because the article title carries the prefecture — Kawasaki, Kawaguchi, Fukuyama, Machida, Toyota, Okazaki,
+  Ichinomiya, Iwaki, Akashi, Fuchū, Fuji, Matsumoto, Yachiyo, Kodaira, Suzuka, Mitaka, Hino, Jōetsu, Izumi, Hitachi, Izumo,
+  Sakura, Oyama, Takaoka, Ube, `Tochigi (city)`, Ueda, Noda, Kawanishi, Kuki, Musashino.
+- **Glossary**: 99 new city terms, keyed by those titles; `Kamakura` existed. **No bare alias where the word usually means
+  something else**: Toyota (*Toyota City*), Fuji (*Fuji City*), Hitachi, Izumo, Sakura, Izumi, Hino and `Tochigi_(city)` (the
+  prefecture holds *Tochigi*); `Fuchū,_Tokyo` takes *Fuchū*; `Uji` is case-sensitive beside `Uji_(clan)`.
+- **The Atlas registry**: only six cards resolved to a gazetteer city (`migrate-places.js`: Kawasaki, Kitakyushu, Shimonoseki,
+  Odawara, Kamakura, Tomakomai), so only those six terms pin the glossary popup's map; the locator itself draws on every card.
+  The other 94 cities need a registry row (`atlas-build/add-place.js`) — open, with Saitama and Chiba.
+- **Dropped for want of an opened source** (or for the caps), recorded in each card's `notes`: among them the 1995 earthquake
+  (Akashi), Huis Ten Bosch (Sasebo), Naval Air Facility Atsugi, Dazai Osamu and the Ghibli Museum's year (Mitaka), the
+  Neputa festival (Hirosaki), Honda's Sayama plant, the National Museum of Japanese History (Sakura), Bashō and the wooden masu (Ōgaki).
 
 # The list
 

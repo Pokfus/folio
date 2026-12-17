@@ -587,6 +587,7 @@ const ARTICLE_IS_NAME = new Set([
      and a matcher clever enough to see that would let a real article through. */
   "an lushan", "an lushan rebellion", "an shigao",
   "an hyang",   // the Goryeo scholar, the Korean surname An (安), ko-395
+  "an gyeon",   // the Joseon painter, the Korean surname An (安), ko-493
 ]);
 for (const f of ["answer", "answerText"]) {
   if (ARTICLE_IS_NAME.has(String(card[f] || "").trim().toLowerCase())) continue;
