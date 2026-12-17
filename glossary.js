@@ -15932,7 +15932,17 @@ window.GLOSSARY = {
 "Satsuma_Rebellion": "",
 "Battle_of_Shiroyama": "",
 "Land_Tax_Reform": "",
-"Japanese_yen": ""
+"Japanese_yen": "",
+"Itō_Hirobumi": "",
+"Hermann_Roesler": "",
+"Imperial_Diet": "",
+"Rikken_Seiyūkai": "",
+"Genrō": "",
+"Six_Codes": "",
+"Civil_Code_of_Japan": "",
+"Ie_(Japanese_family_system)": "",
+"Home_Ministry": "",
+"Conscription_Ordinance": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23442,7 +23452,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sakamoto_Ryōma": "1836 – 1867",
 "Ee_ja_nai_ka": "1867 – 1868",
 "Taisei_Hōkan": "1867",
-"Boshin_War": "1868 – 1869"
+"Boshin_War": "1868 – 1869",
+"Itō_Hirobumi": "1841–1909",
+"Hermann_Roesler": "1834–1894",
+"Imperial_Diet": "1890–1947",
+"Rikken_Seiyūkai": "1900",
+"Civil_Code_of_Japan": "1898",
+"Home_Ministry": "1873–1947"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34301,7 +34317,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Satsuma_Rebellion": ["Satsuma Rebellion","Seinan War","Seinan sensō","Seinan senso","Southwestern War"],
 "Battle_of_Shiroyama": ["Battle of Shiroyama"],
 "Land_Tax_Reform": ["Land Tax Reform","Chiso kaisei","Meiji land tax reform","land tax reform of 1873"],
-"Japanese_yen": ["yen","Japanese yen"]
+"Japanese_yen": ["yen","Japanese yen"],
+"Itō_Hirobumi": ["Ito Hirobumi","Hirobumi Itō","Hirobumi Ito"],
+"Hermann_Roesler": ["Roesler","Karl Friedrich Hermann Roesler","Hermann Rösler"],
+"Imperial_Diet": ["Teikoku Gikai","Imperial Japanese Diet"],
+"Rikken_Seiyūkai": ["Seiyūkai","Seiyukai","Rikken Seiyukai","Friends of Constitutional Government"],
+"Genrō": ["genrō","Genro","genro","elder statesmen"],
+"Six_Codes": ["Roppō","Roppo","roppō"],
+"Civil_Code_of_Japan": ["Meiji Civil Code","Meiji civil code","Japanese Civil Code"],
+"Ie_(Japanese_family_system)": ["Ie","ie system","ie seido","Japanese family system"],
+"Home_Ministry": ["Naimushō","Naimusho","Ministry of Home Affairs","Home Ministry of Japan"],
+"Conscription_Ordinance": ["Conscription Ordinance","Chōheirei","Choheirei","Meiji conscription"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -34650,7 +34676,10 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Saga_(city)": true,
 "Gakusei": true,
 "Land_Tax_Reform": true,
-"Japanese_yen": true
+"Japanese_yen": true,
+"Genrō": true,
+"Six_Codes": true,
+"Ie_(Japanese_family_system)": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -50586,7 +50615,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Satsuma_Rebellion": ["war","history","japan","samurai","19th century"],
 "Battle_of_Shiroyama": ["battle","history","japan","samurai","19th century"],
 "Land_Tax_Reform": ["policy","economics","history","japan","19th century"],
-"Japanese_yen": ["object","economics","history","japan","money"]
+"Japanese_yen": ["object","economics","history","japan","money"],
+"Itō_Hirobumi": ["person","statesman","politics","japan","meiji"],
+"Hermann_Roesler": ["person","law","foreigners","japan","meiji"],
+"Imperial_Diet": ["institution","parliament","politics","japan","meiji"],
+"Rikken_Seiyūkai": ["institution","party","politics","japan","meiji"],
+"Genrō": ["institution","politics","statesman","japan","meiji"],
+"Six_Codes": ["concept","law","japan","meiji","legal system"],
+"Civil_Code_of_Japan": ["text","law","family","japan","meiji"],
+"Ie_(Japanese_family_system)": ["institution","family","law","japan","meiji"],
+"Home_Ministry": ["institution","politics","police","japan","meiji"],
+"Conscription_Ordinance": ["law","warfare","history","japan","19th century"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

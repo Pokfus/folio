@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:10Z",
+ "generated": "2026-12-17T21:15Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9929,
+  "ok": 9937,
   "redirect-broader": 949,
   "redirect-variant": 542,
   "section-redirect": 205,
-  "disambiguation": 160,
-  "none": 1108,
+  "disambiguation": 161,
+  "none": 1109,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101723,6 +101723,88 @@
    "answer": "Boshin War",
    "title": "Boshin War",
    "url": "https://en.wikipedia.org/wiki/Boshin_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-571": {
+   "answer": "Meiji Constitution",
+   "title": "Meiji Constitution",
+   "url": "https://en.wikipedia.org/wiki/Meiji_Constitution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-572": {
+   "answer": "Itō Hirobumi",
+   "title": "Itō Hirobumi",
+   "url": "https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-573": {
+   "answer": "Hermann Roesler",
+   "title": "Hermann Roesler",
+   "url": "https://en.wikipedia.org/wiki/Hermann_Roesler",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-574": {
+   "answer": "Imperial Diet",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Imperial Diet",
+   "suggestions": [
+    "Imperial Diet (Austria)",
+    "Imperial Diet (Holy Roman Empire)"
+   ]
+  },
+  "jp-575": {
+   "answer": "Rikken Seiyūkai",
+   "title": "Rikken Seiyūkai",
+   "url": "https://en.wikipedia.org/wiki/Rikken_Seiy%C5%ABkai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-576": {
+   "answer": "Genrō",
+   "title": "Genrō",
+   "url": "https://en.wikipedia.org/wiki/Genr%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-577": {
+   "answer": "Six Codes",
+   "title": "Six Codes",
+   "url": "https://en.wikipedia.org/wiki/Six_Codes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-578": {
+   "answer": "Meiji Civil Code",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emperor Meiji",
+    "Meiji Constitution",
+    "Law of Japan",
+    "Meiji Restoration",
+    "Meiji era"
+   ]
+  },
+  "jp-579": {
+   "answer": "ie",
+   "title": "Ie (Japanese family system)",
+   "url": "https://en.wikipedia.org/wiki/Ie_(Japanese_family_system)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-580": {
+   "answer": "Home Ministry",
+   "title": "Home Ministry",
+   "url": "https://en.wikipedia.org/wiki/Home_Ministry",
    "via": "glossary",
    "status": "ok"
   }

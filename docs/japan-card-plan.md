@@ -1028,14 +1028,14 @@ that comes to hand.
 
     jp-571  Meiji Constitution
     jp-572  Itō Hirobumi
-    jp-573  The Prussian model and the drafting
+    jp-573  Hermann Roesler
     jp-574  Imperial Diet
-    jp-575  Political parties in Meiji Japan
+    jp-575  Rikken Seiyūkai
     jp-576  Genrō
-    jp-577  The Meiji legal codes
-    jp-578  The Meiji civil code and the household
+    jp-577  Six Codes
+    jp-578  Meiji Civil Code
     jp-579  Ie
-    jp-580  The Meiji police and local government
+    jp-580  Home Ministry
     jp-581  Imperial Rescript on Education
     jp-582  Gakusei (the Education System Order of 1872)
     jp-583  Gakkōrei (the School Orders of 1886)
