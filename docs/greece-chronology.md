@@ -947,6 +947,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Alexandria: number section | founded April 331 BCE; Ptolemaic rule 323 – 30 BCE; taken by Augustus 30 BCE | Strabo 17.1.10; Mark, World History Encyclopedia (`gr-801`) |
 | Library of Alexandria | founded under Ptolemy I (304 – 282 BCE) or his son; Caesar's fire 48 BCE; Aurelian's recapture 273 CE; the Serapeum destroyed 391 CE; the tale of 642 CE a later invention | Berti and Costa; Bagnall 2002 (`gr-802`) |
 | Alexandria: Ptolemaic rule | 323 – 30 BCE | Joshua J. Mark, “Alexandria, Egypt,” World History Encyclopedia, accessed 23 October 2026, (`gr-801`) |
+| Archimedes: The Method found; Conon of Samos | The Method found in a 10th century palimpsest, summer 1906; Conon of Samos born c. 280 BCE, died c. 220 BCE | O’Connor and Robertson, MacTutor “Archimedes of Syracuse” and “Conon of Samos” (`gr-819`) |
 | Pharos of Alexandria: Built | c. 300 – 280 BCE | Mark Cartwright, “Lighthouse of Alexandria,” World History Encyclopedia, accessed 23… (`gr-804`) |
 | Pharos of Alexandria: Ruins last seen | 1420 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 23… (`gr-804`) |
 | Pharos of Alexandria: Dive survey | from 1994 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 23… (`gr-804`) |

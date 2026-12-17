@@ -98,6 +98,9 @@
         and Palmyra in place of the city close-up.
      gr-817 (Euclid): the 13 books of the Elements as a table; Athens, Syracuse, Perga, Tyre and Megara in place of the city
         close-up; the 960px picture.
+     gr-819 (Archimedes): his surviving works as a table, The Method last; Conon of Samos a new term, and the astronomer Pheidias,
+        Conon and Gelon never the sculptor, the admiral or the tyrant; Syracuse in gold with Alexandria, Samos, Cyrene and Rome, no close-up;
+        the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -602,6 +605,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const eucMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-817's map names Athens, Syracuse, Perga, Tyre and Megara", ["Athens", "Syracuse", "Perga", "Tyre", "Megara"].every((x) => eucMap.includes(x)), JSON.stringify(eucMap));
+  await open("gr-819");
+  const arc = await facts();
+  check("…the Sand-Reckoner reaches 8 × 10⁶³", arc.rows[7][1].startsWith("A number system reaching 8 × 10⁶³"), arc.rows[7][1]);
+  check("gr-819 has his surviving works, On Plane Equilibriums to The Method", arc.label === "His surviving works" && arc.rows.length === 9 && arc.rows[0][0] === "On Plane Equilibriums" && arc.rows[8][0] === "The Method" && arc.cellFn >= 9, JSON.stringify(arc.rows.map((r) => r[0])));
+  check("…with π between 3 10/71 and 3 1/7 and the Method found in 1906", arc.rows[6][1].startsWith("π lies between 3 10/71 and 3 1/7") && arc.rows[8][1].includes("found in 1906"), JSON.stringify(arc.rows.map((r) => r[1])));
+  check("…its cells link the Sand Reckoner, On Floating Bodies and Archimedes' principle", ["The_Sand_Reckoner", "On_Floating_Bodies", "Archimedes'_principle"].every((k) => arc.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(arc.cellLinks));
+  check("gr-819's Conon is Conon of Samos; Pheidias, the admiral Conon and the tyrant Gelon link nothing", arc.links.includes("Conon=Conon_of_Samos") && !arc.links.some((x) => /=(Phidias|Conon|Gelon)$/.test(x)), JSON.stringify(arc.links));
+  check("gr-819's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Domenico-Fetti_Archimedes/.test(arc.img), arc.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const arcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-819's map names Syracuse, Alexandria, Samos, Cyrene and Rome", ["Syracuse", "Alexandria", "Samos", "Cyrene", "Rome"].every((x) => arcMap.includes(x)), JSON.stringify(arcMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
