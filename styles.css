@@ -7063,7 +7063,11 @@ body.admin-mode .page{animation:none;}
 .admin-save-card{appearance:none; border:1px solid var(--good); background:var(--good); color:#fff; font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; font-weight:600; padding:8px 14px; border-radius:7px; cursor:pointer; white-space:nowrap; transition:filter .15s, opacity .15s;}
 .admin-save-card:hover:not(:disabled){filter:brightness(1.08);}
 .admin-save-card:disabled{background:none; color:var(--ink-soft); border-color:var(--rule); cursor:default; opacity:.7;}
-.admin-save-state{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.04em; color:var(--ink-soft); max-width:300px; line-height:1.35;}
+/* The state sits on a line of its own UNDER the buttons (order + full basis): beside them it pushed the head past
+   the card column's 780px and crushed the card's title to a sliver. The actions may wrap for the same reason. */
+#adminEditor:has(.card-edit-single) .admin-ed-actions{flex:0 1 auto; flex-wrap:wrap; justify-content:flex-end; row-gap:6px;}
+#adminEditor:has(.card-edit-single) .admin-ed-headinfo{flex:1 1 160px;}
+.admin-save-state{order:9; flex-basis:100%; text-align:right; font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.04em; color:var(--ink-soft); line-height:1.35;}
 .admin-save-state:empty{display:none;}
 .admin-save-state[data-kind="ok"]{color:var(--good);}
 .admin-save-state[data-kind="dirty"]{color:var(--ink);}
