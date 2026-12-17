@@ -47756,7 +47756,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* …and "site" (2026-12-12, on request, wh-001: "ensure the Lomekwi dot is golden highlighted rather than just red"): a place of the card's own
          subject that is neither a person's nor a ruler's — a find site — drawn as the gold dot a birth place is. */
       const role = /^(birth|death|capital|site)$/.test(String(a && a.role || "")) ? a.role : "";
-      return p && isFinite(p[0]) && isFinite(p[1]) && Math.abs(p[0]) <= 180 && Math.abs(p[1]) <= 90 && String(a.name || "").trim() ? { name: String(a.name).trim(), at: p, role: role, label: a.label === true } : null;
+      /* `peak: true` (2026-12-17, on request, rm-327: "red dots (or a triangle for Vesuvius)"): a mountain among the card's places, drawn as the
+         siblings' red peak triangle instead of the red dot (atlas-windows.js reads it where it sorts the `also` places). */
+      return p && isFinite(p[0]) && isFinite(p[1]) && Math.abs(p[0]) <= 180 && Math.abs(p[1]) <= 90 && String(a.name || "").trim() ? { name: String(a.name).trim(), at: p, role: role, label: a.label === true, peak: a.peak === true } : null;
     }).filter(Boolean) : [];
     /* `ask` (Oct 2026, on request: the rivers-and-mountains decks "should work the same way as the state or country cards"): the window IS the card's question —
        drawn on the FRONT, unnamed until the answer is shown, and not again on the back (see cardLocatorFront). */
@@ -47881,7 +47883,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const areaSet = m.areas && typeof m.areas === "object" && DATA_BUNDLES["area:" + m.areas.set] ? String(m.areas.set) : "";
     const shades = areaSet && Array.isArray(m.areas.shades) ? m.areas.shades.map((g) => ({ name: String((g && g.name) || "").trim(), note: String((g && g.note) || "").trim() })).filter((g) => g.name).slice(0, 2) : [];
     if (!keys.length && !shades.length) return null;
-    return { name: name, note: membersNote(m.note), keys: keys, at: at, atName: at ? String(m.atName || "").trim() : "", label: String(m.label || "").trim(), year: groups.length ? year : null, groups: groups, span: span, front: front, frame: Array.isArray(m.frame) && m.frame.length === 4 && m.frame.every((v) => isFinite(v)) && m.frame[0] < m.frame[2] && m.frame[1] < m.frame[3] ? m.frame.map(Number) : null, zoom: Number(m.zoom) || 0, layer: layer, areas: shades.length ? { set: areaSet, shades: shades } : null };
+    /* `contestedKey: { name, note }` (2026-12-17, on request, rm-384: "add a second legend entry explaining why Cyprus is shaded rather than highlighted"): a
+       second row of the key, on a striped swatch, for ground the window draws as a CONTESTED face (history.bin's `contested:` entities, hatched in the two
+       claimants' colours by atlas-gl.js) — the first group's gold striped with the plain land it shares the claim with. Only on a past year's window. */
+    const ck = groups.length && m.contestedKey && typeof m.contestedKey === "object" && String(m.contestedKey.name || "").trim() ? { name: String(m.contestedKey.name).trim(), note: String(m.contestedKey.note || "").trim() } : null;
+    return { contestedKey: ck, name: name, note: membersNote(m.note), keys: keys, at: at, atName: at ? String(m.atName || "").trim() : "", label: String(m.label || "").trim(), year: groups.length ? year : null, groups: groups, span: span, front: front, frame: Array.isArray(m.frame) && m.frame.length === 4 && m.frame.every((v) => isFinite(v)) && m.frame[0] < m.frame[2] && m.frame[1] < m.frame[3] ? m.frame.map(Number) : null, zoom: Number(m.zoom) || 0, layer: layer, areas: shades.length ? { set: areaSet, shades: shades } : null };
   }
   /* NO SOURCE LINE ABOVE A WINDOW (2026-11-19, on request: "remove the source attribution line above atlas windows"): a members note that only says whose
      borders these are ("borders as the Cliopatria dataset maps them") is dropped at render, and a note that starts with that clause keeps only what follows it;
@@ -47904,7 +47910,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (m.areas) return '<div class="war-key members-key">' + m.areas.shades.map((g, i) => '<span class="wk-side ' + (i ? "wk-area2" : "wk-sel") + '">' + cardWarSwatch(i ? TINT_AREA2 : TINT_AREA1) +
       '<b class="wk-name">' + esc(g.name) + "</b>" + (g.note ? ' <span class="wk-role">' + esc(g.note) + "</span>" : "") + "</span>").join("") + (m.note ? '<span class="wk-side wk-note"><span class="wk-role">' + esc(m.note) + "</span></span>" : "") + "</div>";
     if (m.groups.length) return '<div class="war-key members-key">' + m.groups.map((g, i) => '<span class="wk-side ' + (i === 2 ? "wk-third" : i ? "wk-late" : "wk-sel") + '">' + cardWarSwatch(i === 2 ? TINT_THIRD : i ? TINT_LATE : TINT_SEL) +
-      '<b class="wk-name">' + esc(g.name) + "</b>" + (g.note ? ' <span class="wk-role">' + esc(g.note) + "</span>" : "") + "</span>").join("") + (m.note ? '<span class="wk-side wk-note"><span class="wk-role">' + esc(m.note) + "</span></span>" : "") + cardBordersLine(m) + "</div>";
+      '<b class="wk-name">' + esc(g.name) + "</b>" + (g.note ? ' <span class="wk-role">' + esc(g.note) + "</span>" : "") + "</span>").join("") +
+      (m.contestedKey ? '<span class="wk-side wk-contested"><i class="wk-sw" style="background:repeating-linear-gradient(45deg,rgba(' + TINT_SEL.rgb + ',.62) 0 2px,rgba(150,146,138,.7) 2px 4px);border-color:' + TINT_SEL.line + '" aria-hidden="true"></i><b class="wk-name">' + esc(m.contestedKey.name) + "</b>" + (m.contestedKey.note ? ' <span class="wk-role">' + esc(m.contestedKey.note) + "</span>" : "") + "</span>" : "") +
+      (m.note ? '<span class="wk-side wk-note"><span class="wk-role">' + esc(m.note) + "</span></span>" : "") + cardBordersLine(m) + "</div>";
     return '<div class="war-key members-key"><span class="wk-side wk-sel">' + cardWarSwatch(TINT_SEL) +
       '<b class="wk-name">' + esc(m.name) + "</b>" + (m.note ? ' <span class="wk-role">' + esc(m.note) + "</span>" : "") + "</span>" + cardBordersLine(m) + "</div>";
   }

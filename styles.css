@@ -2461,6 +2461,7 @@ body.wb-down .study-card.draw-card .scratch{display:none;}
 .war-key .wk-note{flex-basis:100%; margin-top:0; font-size:inherit;}
 .war-key .wk-note:not(.wk-borders){margin-top:-2px; padding-left:calc(11px * var(--fs) + 6px);}
 .war-key .wk-note .wk-role{line-height:1.45;}
+.war-key .wk-contested .wk-name{flex:none; overflow-wrap:normal;}   /* the contested-ground row (2026-12-17, rm-384): the short name never breaks beside a long note */
 .war-key .wk-borders{margin-top:4px;}
 /* ---------- the timeline under a war window (2026-10-19; atlas-windows.js mountTimeline) ----------
    A slim rail that spans only the war's own years: step buttons and play at the left, the track and its pin at the right, the step's month and year under the pin and the war's two end years
