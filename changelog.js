@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1832", released: "2026-12-17T23:26Z" };
+window.FOLIO_VERSION = { v: "1.1833", released: "2026-12-17T23:34Z" };
 
 window.CHANGELOG = [
   {
@@ -45,7 +45,7 @@ window.CHANGELOG = [
       "An Atlas window's <b>loading bar</b> now goes away once the map has finished drawing, instead of waiting at the end until the globe is moved.",
       "In a card's <b>family tree</b>, each person's source numbers now sit on their own line below the name instead of right behind it.",
       "7 Ancient Rome cards and 1 World History card have clearer backgrounds, number sections, tables, maps and glossary links.",
-      "19 Ancient Greece cards have reworked content, tables, maps with their neighbouring places and better glossary links.",
+      "20 Ancient Greece cards have reworked content, tables, maps with their neighbouring places and better glossary links.",
       "508 new glossary terms.",
       "<b>526 new cards</b>: 200 Korea cards on Goryeo and early Joseon, 200 Japan cards to the Meiji state, the last 26 Japan capitals and 100 more Japanese cities.",
       "A map key can now explain ground the Atlas stripes because two states claimed it.",

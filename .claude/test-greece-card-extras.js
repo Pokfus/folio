@@ -143,6 +143,9 @@
      gr-902 (Hermes): the Hymn to Hermes step by step as a table, with its line numbers and its disputed date; Linear B, the Theogony
         and the herms of 415 BCE in the number section; the Pylos tablet and the herms open their terms, cattle and the generic hymn
         link nothing; Mount Cyllene with Pieria, Onchestus, Pylos, Parnassus and Athens; the 960px picture.
+     gr-903 (Dionysus): Dionysus place by place as a table, Khania to Thrace and Thessaly; the Theogony's c. 700 BCE beside Linear B;
+        tragedy, satyr-play, the Homeric hymn and the Tyrsenian pirates open their terms, the Spartan Lycurgus and the generic hymn link
+        nothing; Thebes with Khania, Pylos, Athens, Delphi, Tenedos and Patrae; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -867,6 +870,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const hermMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-902's map names Mount Cyllene, Pieria, Onchestus, Pylos and Athens", ["Mount Cyllene", "Pieria", "Onchestus", "Pylos", "Athens"].every((x) => hermMap.includes(x)), JSON.stringify(hermMap));
+  await open("gr-903");
+  const dio = await facts();
+  check("gr-903 has Dionysus place by place, Khania first and Thrace and Thessaly last", dio.label === "Dionysus place by place" && dio.rows.length === 8 && dio.rows[0][0] === "Khania, Crete" && dio.rows[7][0] === "Thrace and Thessaly" && dio.cellFn >= 11, JSON.stringify(dio.rows.map((r) => r[0])));
+  check("…with the honey tablet, the fire altar at Pylos and the Lenaia", dio.rows[0][1].includes("honey") && dio.rows[1][1].includes("fire altar") && dio.rows[3][1].includes("Lenaia") && !dio.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify([dio.rows[0][1], dio.rows[1][1]]));
+  check("gr-903's tragedy, satyr-play, Homeric hymn and pirates open their terms; Lycurgus the lawgiver and Hymn link nothing", ["tragedy=Greek_tragedy", "satyr-play=Satyr_play", "Homeric hymn=Homeric_Hymns", "Tyrsenian pirates=Tyrrhenians"].every((x) => dio.links.includes(x)) && !dio.links.concat(dio.cellLinks).some((x) => /=(Lycurgus|Hymn)$/.test(x)), JSON.stringify(dio.links));
+  check("gr-903's number section is Linear B and the Theogony", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Linear B|Theogony"));
+  check("gr-903's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Kylix_Dionysus_on_a_ship/.test(dio.img), dio.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const dioMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-903's map names Thebes, Khania, Pylos, Delphi, Tenedos and Patrae", ["Thebes", "Khania", "Pylos", "Delphi", "Tenedos", "Patrae"].every((x) => dioMap.includes(x)), JSON.stringify(dioMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
