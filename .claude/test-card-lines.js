@@ -9,7 +9,10 @@
 //      and the sanitizer still strips what it must;
 //   3. a splice through prepareSave, followed by card-io.js loadCards → writeCards, gives NO diff
 //      (light edit, heavy edit, a field removed, a field added, a card gaining a data-extra row);
-//   4. a stale `base` is a 409 carrying the newer card, an unknown field a 400, an unknown card a 404.
+//   4. a stale `base` is a 409 carrying the newer card, an unknown field a 400, an unknown card a 404;
+//   5. the Pages Function itself (functions/api/admin-save.js), with GitHub and Supabase MOCKED over the same
+//      copy: a non-admin is refused, an admin's save lands as ONE commit touching the two files, a stale base
+//      is a 409, and main moving mid-save is retried.
 "use strict";
 const fs = require("fs"), path = require("path"), os = require("os"), { execFileSync } = require("child_process");
 const ROOT = path.join(__dirname, "..");
@@ -46,6 +49,23 @@ function roundTripIsClean() {
   const { cards } = io.loadCards();
   const unknown = new Set(); cards.forEach((c) => Object.keys(c).forEach((k) => { if (L.KEY_ORDER.indexOf(k) < 0) unknown.add(k); }));
   check("every key a card carries is in KEY_ORDER", !unknown.size, [...unknown].join(", "));
+
+  // 1b) linesOf rebuilds every shipped card's two lines from the whole card (the editor's `base`).
+  //     Each file is split into lines ONCE (a per-card search of an 11 MB file would take minutes).
+  {
+    const real = new Map();
+    for (const ln of read("data.js").split("\n")) if (ln.startsWith('{"id":')) { const l = ln.replace(/,$/, ""); real.set(JSON.parse(l).id, { light: l, extra: "" }); }
+    for (const f of fs.readdirSync(path.join(TMP, "data-extra"))) for (const ln of read("data-extra/" + f).split("\n")) {
+      const mm = /^    ("[^"]+"): \{/.exec(ln); if (!mm) continue;
+      const r = real.get(JSON.parse(mm[1])); if (r) r.extra = ln.replace(/,$/, "");
+    }
+    let bad = 0, first = "";
+    for (const c of cards) {
+      const r = real.get(c.id), mine = L.linesOf(c);
+      if (!r || r.light !== mine.lightLine || r.extra !== mine.extraLine) { bad++; if (!first) first = c.id; }
+    }
+    check("linesOf reproduces all " + cards.length + " cards' real lines", bad === 0, bad ? bad + " differ, first " + first : "");
+  }
 
   // 2) the sanitizer
   let changedVals = 0, firstBad = "";
@@ -130,6 +150,90 @@ function roundTripIsClean() {
     check("no change → 200 unchanged (nothing to commit)", rSame.status === 200 && rSame.unchanged === true);
     const rXss = await L.prepareSave(dt, ex, { id: A.id, fields: { abstract: 'Hi<img src=x onerror="alert(1)">' }, base: cur });
     check("a handler in a field is stripped, and said so", rXss.status === 200 && rXss.card.abstract === 'Hi<img src="x">' && rXss.notes.length > 0, rXss.card && rXss.card.abstract);
+  }
+
+  // 5) the handler, end to end, against mocks
+  {
+    const m2 = /const SUPA_URL = "([^"]+)";\s*const SUPA_KEY = "([^"]+)";/.exec(appSrc);
+    const fnSrc = fs.readFileSync(path.join(ROOT, "functions/api/admin-save.js"), "utf8");
+    check("the function's Supabase URL and key match app.js", m2 && fnSrc.includes('"' + m2[1] + '"') && fnSrc.includes('"' + m2[2] + '"'));
+    const mod = await import(path.join(ROOT, "functions/api/admin-save.js"));
+    // a tiny git: blobs and trees by sha, one ref
+    const objs = new Map(); let n = 0;
+    const put = (o) => { const sha = (++n).toString(16).padStart(40, "0"); objs.set(sha, o); return sha; };
+    const files = { "data.js": read("data.js") };
+    for (const f of fs.readdirSync(path.join(TMP, "data-extra"))) files["data-extra/" + f] = read("data-extra/" + f);
+    const dirTree = put({ tree: Object.keys(files).filter((f) => f.startsWith("data-extra/")).map((f) => ({ path: f.slice(11), type: "blob", sha: put({ blob: files[f] }) })) });
+    const rootTree = put({ tree: [{ path: "data.js", type: "blob", sha: put({ blob: files["data.js"] }) }, { path: "data-extra", type: "tree", sha: dirTree }] });
+    let main = put({ commit: { tree: { sha: rootTree } }, parents: [] });
+    const commits = []; let moveFailsOnce = false; let role = "admin";
+    const flat = (treeSha, pre) => { const out = {}; for (const e of objs.get(treeSha).tree) { if (e.type === "tree") Object.assign(out, flat(e.sha, pre + e.path + "/")); else out[pre + e.path] = e.sha; } return out; };
+    const reply = (status, body, raw) => new Response(raw != null ? raw : JSON.stringify(body), { status });
+    global.fetch = async (url, opt) => {
+      opt = opt || {}; const u = new URL(url); const body = opt.body ? JSON.parse(opt.body) : null; const p = u.pathname;
+      if (u.host.endsWith("supabase.co")) {
+        if ((opt.headers.Authorization || "") !== "Bearer good") return reply(401, { msg: "bad jwt" });
+        if (p === "/auth/v1/user") return reply(200, { id: "u1" });
+        if (p === "/rest/v1/profiles") return reply(200, [{ role, username: "root" }]);
+      }
+      if (u.host === "api.github.com") {
+        if (opt.headers.Authorization !== "Bearer gh-test") return reply(401, { message: "Bad credentials" });
+        const r = p.replace(/^\/repos\/pokfus\/folio/, "");
+        let mm;
+        if (r === "/git/ref/heads/main") return reply(200, { object: { sha: main } });
+        if ((mm = /^\/git\/commits\/(\w+)$/.exec(r))) return reply(200, objs.get(mm[1]).commit);
+        if ((mm = /^\/git\/trees\/(\w+)$/.exec(r)) && !body) return reply(200, objs.get(mm[1]));
+        if ((mm = /^\/git\/blobs\/(\w+)$/.exec(r))) return reply(200, null, objs.get(mm[1]).blob);
+        if (r === "/git/blobs") return reply(201, { sha: put({ blob: body.content }) });
+        if (r === "/git/trees") {
+          const all = flat(body.base_tree, "");
+          for (const e of body.tree) all[e.path] = e.sha;
+          const dir = put({ tree: Object.keys(all).filter((f) => f.startsWith("data-extra/")).map((f) => ({ path: f.slice(11), type: "blob", sha: all[f] })) });
+          return reply(201, { sha: put({ tree: [{ path: "data.js", type: "blob", sha: all["data.js"] }, { path: "data-extra", type: "tree", sha: dir }], changed: body.tree.map((e) => e.path) }) });
+        }
+        if (r === "/git/commits") { const sha = put({ commit: { tree: { sha: body.tree } }, message: body.message, parents: body.parents }); return reply(201, { sha }); }
+        if (r === "/git/refs/heads/main") {
+          if (moveFailsOnce) { moveFailsOnce = false; return reply(422, { message: "Update is not a fast forward" }); }
+          if (body.force || objs.get(body.sha).parents[0] !== main) return reply(422, { message: "not a fast forward" });
+          main = body.sha; commits.push(body.sha); return reply(200, {});
+        }
+      }
+      return reply(404, { message: "mock: " + url });
+    };
+    const env = { GITHUB_TOKEN: "gh-test" };
+    const call = async (bodyObj, token) => {
+      const req = new Request("https://folio.study/api/admin-save", { method: "POST", headers: { "Content-Type": "application/json", Authorization: "Bearer " + (token || "good"), Origin: "https://folio.study" }, body: JSON.stringify(bodyObj) });
+      const res = await mod.onRequest({ request: req, env });
+      return { status: res.status, body: await res.json() };
+    };
+    const D = cards.find((c) => c.id.startsWith("us-") && c.sources && c.sources.length);
+    const p = L.prefixOf(D.id);
+    const base0 = await L.sha256Hex(L.readCard(files["data.js"], files["data-extra/" + p + ".js"], D.id).baseText);
+    check("GET is refused", (await mod.onRequest({ request: new Request("https://folio.study/api/admin-save"), env })).status === 405);
+    check("a bad token is refused", (await call({ id: D.id, fields: {}, base: base0 }, "nope")).status === 401);
+    role = "user";
+    check("a signed-in non-admin is refused", (await call({ id: D.id, fields: { answer: "x" }, base: base0 })).status === 403);
+    role = "admin";
+    moveFailsOnce = true;   // main "moves" once mid-save: the handler must redo it, not force
+    const ok = await call({ id: D.id, fields: { abstract: D.abstract + " Saved by the function.", answerText: D.answerText }, base: base0 });
+    check("an admin's save commits", ok.status === 200 && ok.body.ok && commits.length === 1, JSON.stringify(ok.body).slice(0, 200));
+    if (commits.length) {
+      const c = objs.get(commits[0]);
+      check("one commit, message 'Admin edit: <id>', parent = the old main", /^Admin edit: [a-z0-9]+-\d+\n/.test(c.message) && c.message.startsWith("Admin edit: " + D.id));
+      const changedPaths = objs.get(c.commit.tree.sha).changed;
+      check("the commit touches only the card's data-extra file (abstract is heavy)", JSON.stringify(changedPaths) === JSON.stringify(["data-extra/" + p + ".js"]), JSON.stringify(changedPaths));
+      const t = flat(c.commit.tree.sha, "");
+      const newExtra = objs.get(t["data-extra/" + p + ".js"]).blob;
+      check("the committed file carries the edit", L.readCard(objs.get(t["data.js"]).blob, newExtra, D.id).card.abstract.endsWith("Saved by the function."));
+      check("the response's base is the new lines' hash", ok.body.base === await L.sha256Hex(L.readCard(objs.get(t["data.js"]).blob, newExtra, D.id).baseText));
+    }
+    const stale = await call({ id: D.id, fields: { answer: "Overwrite" }, base: base0 });
+    check("a stale base is a 409 with the card on main", stale.status === 409 && stale.body.card && /Saved by the function\.$/.test(stale.body.card.abstract));
+    const bad = await call({ id: D.id, fields: { tags: [] }, base: ok.body.base });
+    check("an unknown field is a 400", bad.status === 400 && /unknown field/.test(bad.body.error));
+    check("no commit was made for the refusals", commits.length === 1);
+    const cross = await mod.onRequest({ request: new Request("https://folio.study/api/admin-save", { method: "POST", headers: { Origin: "https://evil.example", Authorization: "Bearer good" }, body: "{}" }), env });
+    check("a cross-origin POST is refused", cross.status === 403);
   }
 
   fs.rmSync(TMP, { recursive: true, force: true });

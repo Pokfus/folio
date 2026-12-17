@@ -116,6 +116,20 @@
       return s;
     });
   }
+  /* The two lines a whole card (light keys, then its heavy keys in their data-extra row's order — what both
+     card-io.js loadCards and app.js's PRISTINE_CARDS hold) occupies in the files. This is how the editor
+     computes `base` for the card it opened without fetching the files again; test-card-lines.js checks it
+     reproduces every shipped card's real lines. */
+  function linesOf(card) {
+    var light = {}, heavy = {}, nh = 0;
+    Object.keys(card).forEach(function (k) {
+      if (card[k] === undefined) return;
+      if (isHeavy(k, card)) { heavy[k] = card[k]; nh++; } else light[k] = card[k];
+    });
+    return { lightLine: stringifyCard(light), extraLine: nh ? "    " + JSON.stringify(card.id) + ": " + JSON.stringify(heavy) : "" };
+  }
+  function baseOf(card) { var l = linesOf(card); return sha256Hex(baseString(l.lightLine, l.extraLine)); }
+
   /* Read one card out of the two file texts: { card, lightLine, extraLine, baseText } or null. */
   function readCard(dataText, extraText, id) {
     var L = lightLineAt(dataText, id);
@@ -467,7 +481,7 @@
     EXTRA_FIELDS: EXTRA_FIELDS, KEY_ORDER: KEY_ORDER, SAVE_FIELDS: SAVE_FIELDS, CURATED_CLASSES: CURATED_CLASSES,
     stringifyCard: stringifyCard, splitCard: splitCard, prefixOf: prefixOf, isHeavy: isHeavy,
     lightLineAt: lightLineAt, extraLineAt: extraLineAt, cardFromLines: cardFromLines, readCard: readCard,
-    baseString: baseString, sha256Hex: sha256Hex, spliceCard: spliceCard,
+    baseString: baseString, sha256Hex: sha256Hex, linesOf: linesOf, baseOf: baseOf, spliceCard: spliceCard,
     sanitizeHTML: sanitizeHTML, applyFields: applyFields,
   };
 });
