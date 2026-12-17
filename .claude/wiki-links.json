@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:15Z",
+ "generated": "2026-12-17T21:44Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9937,
-  "redirect-broader": 949,
-  "redirect-variant": 542,
-  "section-redirect": 205,
-  "disambiguation": 161,
-  "none": 1109,
+  "ok": 9970,
+  "redirect-broader": 969,
+  "redirect-variant": 551,
+  "section-redirect": 208,
+  "disambiguation": 162,
+  "none": 1143,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101235,11 +101235,11 @@
   },
   "ko-399": {
    "answer": "Gongyang",
-   "title": "Gongyang Zhuan",
-   "url": "https://en.wikipedia.org/wiki/Gongyang_Zhuan",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Gongyang"
+   "title": "Gongyang of Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Gongyang_of_Goryeo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ko-400": {
    "answer": "Gwajeon law",
@@ -101347,6 +101347,899 @@
    "suggestions": [
     "National Route 1 (South Korea)"
    ]
+  },
+  "ko-451": {
+   "answer": "Neo-Confucianism",
+   "title": "Neo-Confucianism",
+   "url": "https://en.wikipedia.org/wiki/Neo-Confucianism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-452": {
+   "answer": "Samgang haengsildo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-453": {
+   "answer": "yangban",
+   "title": "Yangban",
+   "url": "https://en.wikipedia.org/wiki/Yangban",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-454": {
+   "answer": "yuhyangso",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "The Tale of Lady Ok"
+   ]
+  },
+  "ko-455": {
+   "answer": "yangcheon system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Anyangcheon-ro",
+    "Mok-dong",
+    "Seoul Broadcasting System",
+    "Demographics of South Korea",
+    "Seoul City Route 90"
+   ]
+  },
+  "ko-456": {
+   "answer": "jungin",
+   "title": "Chungin",
+   "url": "https://en.wikipedia.org/wiki/Chungin",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jungin"
+  },
+  "ko-457": {
+   "answer": "sangmin",
+   "title": "Sangmin",
+   "url": "https://en.wikipedia.org/wiki/Sangmin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-458": {
+   "answer": "sanobi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nobi",
+    "Society of Joseon"
+   ]
+  },
+  "ko-459": {
+   "answer": "mungwa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Education in Joseon",
+    "Joo Ho-jin",
+    "Hwang Sin",
+    "Pak Yŏn",
+    "Chingbirok"
+   ]
+  },
+  "ko-460": {
+   "answer": "Four Books",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Four Books",
+   "target": "Four Books and Five Classics#Four Books"
+  },
+  "ko-401": {
+   "answer": "Joseon",
+   "title": "Joseon",
+   "url": "https://en.wikipedia.org/wiki/Joseon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-402": {
+   "answer": "Founding of Joseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "Taejo of Joseon",
+    "Sejong the Great",
+    "Gojong of Korea",
+    "Qing invasion of Joseon"
+   ]
+  },
+  "ko-403": {
+   "answer": "Yi Seong-gye",
+   "title": "Taejo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Taejo_of_Joseon",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Yi Seong-gye"
+  },
+  "ko-404": {
+   "answer": "Jeong Dojeon",
+   "title": "Chŏng Tojŏn",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%8Fng_Toj%C5%8Fn",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Jeong Do-jeon"
+  },
+  "ko-405": {
+   "answer": "Joseon gyeongguk jeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon Army",
+    "Royal Tombs of the Joseon Dynasty",
+    "Chŏng Tojŏn",
+    "Gungnyeo",
+    "Fire services in South Korea"
+   ]
+  },
+  "ko-406": {
+   "answer": "Hwaryeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Princess Hwaryeong",
+    "Names of Korea",
+    "Joseon",
+    "History of Sino-Korean relations",
+    "National Treasure (South Korea)"
+   ]
+  },
+  "ko-407": {
+   "answer": "Hanyang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Hanyang",
+   "suggestions": [
+    "Hanyang District",
+    "Hanyang, Jiangxi",
+    "Hanyang, Shanxi",
+    "Hanyang 88",
+    "Hanyang Arsenal",
+    "Hanyang Commandery"
+   ]
+  },
+  "ko-408": {
+   "answer": "Fortress Wall of Seoul",
+   "title": "Seoul City Wall",
+   "url": "https://en.wikipedia.org/wiki/Seoul_City_Wall",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Fortress Wall of Seoul"
+  },
+  "ko-409": {
+   "answer": "Gyeongbokgung",
+   "title": "Gyeongbokgung",
+   "url": "https://en.wikipedia.org/wiki/Gyeongbokgung",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-410": {
+   "answer": "Strife of Princes",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "First Strife of the Princes",
+    "Grand Prince Ŭian (born 1382)",
+    "South Korea",
+    "Joseon",
+    "Taejong of Joseon"
+   ]
+  },
+  "ko-441": {
+   "answer": "Jang Yeong-sil",
+   "title": "Chang Yŏngsil",
+   "url": "https://en.wikipedia.org/wiki/Chang_Y%C5%8Fngsil",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jang Yeong-sil"
+  },
+  "ko-442": {
+   "answer": "Veritable Records of Sejong",
+   "title": "Veritable Records of Sejong",
+   "url": "https://en.wikipedia.org/wiki/Veritable_Records_of_Sejong",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-443": {
+   "answer": "Sejo",
+   "title": "Sejo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Sejo_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Sejo"
+  },
+  "ko-444": {
+   "answer": "Gyeyu Jeongnan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Queen Insu"
+   ]
+  },
+  "ko-445": {
+   "answer": "Sayuksin",
+   "title": "Six martyred ministers",
+   "url": "https://en.wikipedia.org/wiki/Six_martyred_ministers",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sayuksin"
+  },
+  "ko-446": {
+   "answer": "Gyeongguk daejeon",
+   "title": "Kyŏngguk taejŏn",
+   "url": "https://en.wikipedia.org/wiki/Ky%C5%8Fngguk_taej%C5%8Fn",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gyeongguk daejeon"
+  },
+  "ko-447": {
+   "answer": "Seongjong of Joseon",
+   "title": "Seongjong of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Seongjong_of_Joseon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-448": {
+   "answer": "Gukjo oryeui",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Royal Tombs of the Joseon Dynasty",
+    "Korean tea ceremony",
+    "Fire arrow"
+   ]
+  },
+  "ko-449": {
+   "answer": "Dongmunseon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean swordsmanship",
+    "Sib Pal Gi Association",
+    "Ch'oe Ch'iwŏn"
+   ]
+  },
+  "ko-450": {
+   "answer": "Hungu",
+   "title": "Hungu (Korean political faction)",
+   "url": "https://en.wikipedia.org/wiki/Hungu_(Korean_political_faction)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-461": {
+   "answer": "Sungkyunkwan",
+   "title": "Sŏnggyun'gwan",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8Fnggyun'gwan",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sungkyunkwan"
+  },
+  "ko-462": {
+   "answer": "seowon",
+   "title": "Seowon",
+   "url": "https://en.wikipedia.org/wiki/Seowon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-463": {
+   "answer": "hyanggyo",
+   "title": "Hyanggyo",
+   "url": "https://en.wikipedia.org/wiki/Hyanggyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-464": {
+   "answer": "jesa",
+   "title": "Jesa",
+   "url": "https://en.wikipedia.org/wiki/Jesa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-465": {
+   "answer": "Family Rituals",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean shamanism",
+    "Korean folklore",
+    "Jesa",
+    "List of Korean traditional festivals",
+    "Doljanchi"
+   ]
+  },
+  "ko-466": {
+   "answer": "Naehun",
+   "title": "Naehun",
+   "url": "https://en.wikipedia.org/wiki/Naehun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-467": {
+   "answer": "bunjaegi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-468": {
+   "answer": "jokbo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Jokbo",
+   "target": "Genealogy book#Korea"
+  },
+  "ko-469": {
+   "answer": "hojeok",
+   "title": "Hoju",
+   "url": "https://en.wikipedia.org/wiki/Hoju",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Hojeok"
+  },
+  "ko-470": {
+   "answer": "Great Ming Code",
+   "title": "Great Ming Code",
+   "url": "https://en.wikipedia.org/wiki/Great_Ming_Code",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-411": {
+   "answer": "Taejong",
+   "title": "Taejong of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Taejong_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Taejong"
+  },
+  "ko-412": {
+   "answer": "Yukjo jikgyeje",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-413": {
+   "answer": "sabyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-414": {
+   "answer": "hopae",
+   "title": "Hopae",
+   "url": "https://en.wikipedia.org/wiki/Hopae",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-415": {
+   "answer": "jocheonsa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-416": {
+   "answer": "sadae",
+   "title": "Sadae",
+   "url": "https://en.wikipedia.org/wiki/Sadae",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-417": {
+   "answer": "Jurchens",
+   "title": "Jurchen people",
+   "url": "https://en.wikipedia.org/wiki/Jurchen_people",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Jurchens"
+  },
+  "ko-418": {
+   "answer": "Yukjin",
+   "title": "Yukjin Korean",
+   "url": "https://en.wikipedia.org/wiki/Yukjin_Korean",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yukjin"
+  },
+  "ko-419": {
+   "answer": "Treaty of Gyehae",
+   "title": "Treaty of Kyehae",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Kyehae",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Treaty of Gyehae"
+  },
+  "ko-420": {
+   "answer": "Three Ports",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Disturbance of the Three Ports",
+    "Port of Busan",
+    "Treaty ports",
+    "List of battles involving Korea",
+    "North Korea"
+   ]
+  },
+  "ko-431": {
+   "answer": "cheugugi",
+   "title": "Ch'ŭgugi",
+   "url": "https://en.wikipedia.org/wiki/Ch'%C5%ADgugi",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Cheugugi"
+  },
+  "ko-432": {
+   "answer": "Jagyeongnu",
+   "title": "Borugak Jagyeongnu",
+   "url": "https://en.wikipedia.org/wiki/Borugak_Jagyeongnu",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Jagyeongnu"
+  },
+  "ko-433": {
+   "answer": "Chiljeongsan",
+   "title": "Chiljeongsan",
+   "url": "https://en.wikipedia.org/wiki/Chiljeongsan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-434": {
+   "answer": "Nongsa jikseol",
+   "title": "Nongsa chiksŏl",
+   "url": "https://en.wikipedia.org/wiki/Nongsa_chiks%C5%8Fl",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Nongsa jikseol"
+  },
+  "ko-435": {
+   "answer": "Jeongganbo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of Korean inventions and discoveries",
+    "Suki Seokyeong Kang",
+    "Time unit box system",
+    "Lee Ju-hwan",
+    "Musical notation"
+   ]
+  },
+  "ko-436": {
+   "answer": "Bak Yeon",
+   "title": "Pak Yŏn",
+   "url": "https://en.wikipedia.org/wiki/Pak_Y%C5%8Fn",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bak Yeon"
+  },
+  "ko-437": {
+   "answer": "Gabinja",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sŏkposangjŏl",
+    "Chang Yŏngsil"
+   ]
+  },
+  "ko-438": {
+   "answer": "Choe Yun-deok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Choe Deok-sin",
+    "Choi (Korean surname)",
+    "Uibin Seong",
+    "Choe Chang Su",
+    "South Korean defectors"
+   ]
+  },
+  "ko-439": {
+   "answer": "Gihae Eastern Expedition",
+   "title": "Ōei Invasion",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Cei_Invasion",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gihae Eastern Expedition"
+  },
+  "ko-440": {
+   "answer": "sambokje",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-421": {
+   "answer": "Sejong the Great",
+   "title": "Sejong the Great",
+   "url": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-422": {
+   "answer": "Yeomillak",
+   "title": "Yŏmillak",
+   "url": "https://en.wikipedia.org/wiki/Y%C5%8Fmillak",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Yeomillak"
+  },
+  "ko-423": {
+   "answer": "Jiphyeonjeon",
+   "title": "Hall of Worthies",
+   "url": "https://en.wikipedia.org/wiki/Hall_of_Worthies",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jiphyeonjeon"
+  },
+  "ko-424": {
+   "answer": "Hangul",
+   "title": "Hangul",
+   "url": "https://en.wikipedia.org/wiki/Hangul",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-425": {
+   "answer": "Hunminjeongeum",
+   "title": "Hunminjeongeum",
+   "url": "https://en.wikipedia.org/wiki/Hunminjeongeum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-426": {
+   "answer": "Dongguk jeongun",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tongguk chŏngun",
+    "National Treasure (South Korea)",
+    "Konkuk University"
+   ]
+  },
+  "ko-427": {
+   "answer": "Choe Malli",
+   "title": "Ch'oe Malli",
+   "url": "https://en.wikipedia.org/wiki/Ch'oe_Malli",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-428": {
+   "answer": "Yongbieocheonga",
+   "title": "Yongbiŏch'ŏn'ga",
+   "url": "https://en.wikipedia.org/wiki/Yongbi%C5%8Fch'%C5%8Fn'ga",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yongbieocheonga"
+  },
+  "ko-429": {
+   "answer": "Hunminjeongeum Haerye",
+   "title": "Hunminjeongeum Haerye",
+   "url": "https://en.wikipedia.org/wiki/Hunminjeongeum_Haerye",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-430": {
+   "answer": "Ganui",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sejong the Great",
+    "Se-Jong (teul)"
+   ]
+  },
+  "ko-491": {
+   "answer": "Akhak gwebeom",
+   "title": "Akhak kwebŏm",
+   "url": "https://en.wikipedia.org/wiki/Akhak_kweb%C5%8Fm",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Akhak gwebeom"
+  },
+  "ko-492": {
+   "answer": "Dohwaseo",
+   "title": "Tohwasŏ",
+   "url": "https://en.wikipedia.org/wiki/Tohwas%C5%8F",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Dohwaseo"
+  },
+  "ko-493": {
+   "answer": "An Gyeon",
+   "title": "An Kyŏn",
+   "url": "https://en.wikipedia.org/wiki/An_Ky%C5%8Fn",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "An Gyeon"
+  },
+  "ko-494": {
+   "answer": "buncheong",
+   "title": "Buncheong",
+   "url": "https://en.wikipedia.org/wiki/Buncheong",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-495": {
+   "answer": "Bunwon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gwangju, Gyeonggi",
+    "Joseon",
+    "Korean Martyrs",
+    "Joseon white porcelain",
+    "Goddess of Fire"
+   ]
+  },
+  "ko-496": {
+   "answer": "Imjin War",
+   "title": "Imjin War",
+   "url": "https://en.wikipedia.org/wiki/Imjin_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-497": {
+   "answer": "Siege of Busanjin",
+   "title": "Siege of Busanjin",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Busanjin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-498": {
+   "answer": "Toyotomi Hideyoshi",
+   "title": "Toyotomi Hideyoshi",
+   "url": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-499": {
+   "answer": "Battle of Chungju",
+   "title": "Battle of Chungju",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Chungju",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-500": {
+   "answer": "Seonjo",
+   "title": "Seonjo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Seonjo_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Seonjo"
+  },
+  "ko-471": {
+   "answer": "Uijeongbu",
+   "title": "Uijeongbu",
+   "url": "https://en.wikipedia.org/wiki/Uijeongbu",
+   "via": "answer",
+   "status": "ok"
+  },
+  "ko-472": {
+   "answer": "Saheonbu",
+   "title": "Sahŏnbu",
+   "url": "https://en.wikipedia.org/wiki/Sah%C5%8Fnbu",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Saheonbu"
+  },
+  "ko-473": {
+   "answer": "Gyeongyeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Joseon",
+    "Yi I",
+    "Three offices of Joseon",
+    "Hongmun'gwan"
+   ]
+  },
+  "ko-474": {
+   "answer": "Annals of the Joseon Dynasty",
+   "title": "Veritable Records of the Joseon Dynasty",
+   "url": "https://en.wikipedia.org/wiki/Veritable_Records_of_the_Joseon_Dynasty",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Annals of the Joseon Dynasty"
+  },
+  "ko-475": {
+   "answer": "sagwan",
+   "title": "Teak",
+   "url": "https://en.wikipedia.org/wiki/Teak",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sagwan"
+  },
+  "ko-476": {
+   "answer": "Gwansanggam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ch'ŭgugi",
+    "Nam Sago",
+    "Kim Dae-jung",
+    "Gyeogam Yurok",
+    "List of Treasures of South Korea (1985–1989)"
+   ]
+  },
+  "ko-477": {
+   "answer": "Heumgyeonggak",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Heumgyeonggak",
+   "target": "List of landmarks in Gyeongbokgung#Ch'imjŏn"
+  },
+  "ko-478": {
+   "answer": "Cheonsang Yeolcha Bunyajido",
+   "title": "Cheonsang Yeolcha Bunyajido",
+   "url": "https://en.wikipedia.org/wiki/Cheonsang_Yeolcha_Bunyajido",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-479": {
+   "answer": "Dongguk jido",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "National Treasure (South Korea)",
+    "Yun Tusŏ",
+    "List of Treasures of South Korea (2005–2009)"
+   ]
+  },
+  "ko-480": {
+   "answer": "Gangnido",
+   "title": "Gangnido",
+   "url": "https://en.wikipedia.org/wiki/Gangnido",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-481": {
+   "answer": "Hyangyak jipseongbang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Traditional Korean medicine",
+    "Korean cuisine",
+    "Donguibogam",
+    "List of Treasures of South Korea (1995–1999)",
+    "List of Treasures of South Korea (1990–1994)"
+   ]
+  },
+  "ko-482": {
+   "answer": "Donguibogam",
+   "title": "Donguibogam",
+   "url": "https://en.wikipedia.org/wiki/Donguibogam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-483": {
+   "answer": "Heo Jun",
+   "title": "Hŏ Chun",
+   "url": "https://en.wikipedia.org/wiki/H%C5%8F_Chun",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Heo Jun"
+  },
+  "ko-484": {
+   "answer": "Geumyang japrok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-485": {
+   "answer": "lead-silver separation method",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-488": {
+   "answer": "Gyemija",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-489": {
+   "answer": "Gyoseogwan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-490": {
+   "answer": "Sanhak gyemong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of Treasures of South Korea (1995–1999)"
+   ]
+  },
+  "ko-486": {
+   "answer": "panokseon",
+   "title": "Panokseon",
+   "url": "https://en.wikipedia.org/wiki/Panokseon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-487": {
+   "answer": "chongtong",
+   "title": "Chongtong",
+   "url": "https://en.wikipedia.org/wiki/Chongtong",
+   "via": "glossary",
+   "status": "ok"
   },
   "jp-501": {
    "answer": "haiku",
