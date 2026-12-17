@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T21:44Z",
+ "generated": "2026-12-17T23:00Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9970,
+  "ok": 10078,
   "redirect-broader": 969,
   "redirect-variant": 551,
   "section-redirect": 208,
@@ -103430,6 +103430,62 @@
    "title": "Sayama",
    "url": "https://en.wikipedia.org/wiki/Sayama",
    "via": "answer",
+   "status": "ok"
+  },
+  "hs-003": {
+   "answer": "Zhou dynasty",
+   "title": "Zhou dynasty",
+   "url": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-010": {
+   "answer": "Shang dynasty",
+   "title": "Shang dynasty",
+   "url": "https://en.wikipedia.org/wiki/Shang_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-013": {
+   "answer": "Lu",
+   "title": "Lu (state)",
+   "url": "https://en.wikipedia.org/wiki/Lu_(state)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-104": {
+   "answer": "Maurya Empire",
+   "title": "Maurya Empire",
+   "url": "https://en.wikipedia.org/wiki/Maurya_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-005": {
+   "answer": "Akkadian Empire",
+   "title": "Akkadian Empire",
+   "url": "https://en.wikipedia.org/wiki/Akkadian_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-007": {
+   "answer": "Elam",
+   "title": "Elam",
+   "url": "https://en.wikipedia.org/wiki/Elam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-008": {
+   "answer": "Mitanni",
+   "title": "Mitanni",
+   "url": "https://en.wikipedia.org/wiki/Mitanni",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-011": {
+   "answer": "Sumer",
+   "title": "Sumer",
+   "url": "https://en.wikipedia.org/wiki/Sumer",
+   "via": "glossary",
    "status": "ok"
   }
  }
