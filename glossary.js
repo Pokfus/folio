@@ -15883,7 +15883,16 @@ window.GLOSSARY = {
 "Porta_Collina": "",
 "Via_Sacra": "",
 "Apollodorus_of_Damascus": "",
-"Tertullian": ""
+"Tertullian": "",
+"Samgang_haengsildo": "",
+"Yangban": "",
+"Yuhyangso": "",
+"Yangcheon_system": "",
+"Chungin": "",
+"Sangmin": "",
+"Sanobi": "",
+"Mungwa": "",
+"Four_Books": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23359,7 +23368,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Commentarii_de_Bello_Civili": "1st century BCE",
 "Antonius_Felix": "1st century CE",
 "Apollodorus_of_Damascus": "2nd century CE",
-"Tertullian": "fl. c. 200 CE"
+"Tertullian": "fl. c. 200 CE",
+"Samgang_haengsildo": "1434"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34169,7 +34179,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Antonius_Felix": ["Antonius Felix"],
 "Forum_of_Caesar": ["Forum Iulium","Forum of Caesar"],
 "Venus_Erycina": ["Venus Erucina"],
-"Via_Sacra": ["Sacred Way","Sacra Via"]
+"Via_Sacra": ["Sacred Way","Sacra Via"],
+"Samgang_haengsildo": ["Samgang haengsildo","Samgang haengsil-do","Illustrated Guide to the Three Bonds"],
+"Yangban": ["yangban","two orders"],
+"Yuhyangso": ["yuhyangso","local yangban association"],
+"Yangcheon_system": ["yangcheon system","yangcheonje","good and base system"],
+"Chungin": ["jungin","chungin","middle people"],
+"Sangmin": ["sangmin","commoners","pyeongmin"],
+"Sanobi": ["sanobi","private slaves","private nobi"],
+"Mungwa": ["mungwa","civil examination","higher civil service examination"],
+"Four_Books": ["Four Books","Saseo","Sishu"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50402,7 +50421,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Porta_Collina": ["place","architecture","rome","walls","gate"],
 "Via_Sacra": ["place","street","rome","forum","religion"],
 "Apollodorus_of_Damascus": ["person","architecture","engineering","rome","empire"],
-"Tertullian": ["person","christianity","literature","africa","rome"]
+"Tertullian": ["person","christianity","literature","africa","rome"],
+"Samgang_haengsildo": ["text","literature","philosophy","korea","joseon"],
+"Yangban": ["people","society","politics","korea","goryeo","joseon"],
+"Yuhyangso": ["institution","society","politics","korea","joseon"],
+"Yangcheon_system": ["institution","society","law","korea","joseon"],
+"Chungin": ["people","society","korea","joseon"],
+"Sangmin": ["people","society","korea","joseon"],
+"Sanobi": ["institution","society","law","korea","joseon"],
+"Mungwa": ["institution","politics","education","korea","joseon"],
+"Four_Books": ["text","philosophy","education","china","korea"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

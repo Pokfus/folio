@@ -98,5 +98,15 @@
   "ko-097": ["왜", "Wae"],
   "ko-098": ["족보", "Jokbo"],
   "ko-099": ["수묘제", "Sumyoje"],
-  "ko-100": ["목간", "Mokgan"]
+  "ko-100": ["목간", "Mokgan"],
+  "ko-451": ["성리학", "Seongnihak"],
+  "ko-452": ["삼강행실도", "Samgang haengsildo"],
+  "ko-453": ["양반", "yangban"],
+  "ko-454": ["유향소", "yuhyangso"],
+  "ko-455": ["양천제", "yangcheonje"],
+  "ko-456": ["중인", "jungin"],
+  "ko-457": ["상민", "sangmin"],
+  "ko-458": ["사노비", "sanobi"],
+  "ko-459": ["문과", "mungwa"],
+  "ko-460": ["사서", "saseo"]
 }

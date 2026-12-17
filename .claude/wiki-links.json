@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T04:39Z",
+ "generated": "2026-12-17T21:03Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9886,
-  "redirect-broader": 947,
+  "ok": 9889,
+  "redirect-broader": 948,
   "redirect-variant": 542,
-  "section-redirect": 204,
+  "section-redirect": 205,
   "disambiguation": 160,
-  "none": 1104,
+  "none": 1109,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101347,6 +101347,101 @@
    "suggestions": [
     "National Route 1 (South Korea)"
    ]
+  },
+  "ko-451": {
+   "answer": "Neo-Confucianism",
+   "title": "Neo-Confucianism",
+   "url": "https://en.wikipedia.org/wiki/Neo-Confucianism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-452": {
+   "answer": "Samgang haengsildo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-453": {
+   "answer": "yangban",
+   "title": "Yangban",
+   "url": "https://en.wikipedia.org/wiki/Yangban",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-454": {
+   "answer": "yuhyangso",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "The Tale of Lady Ok"
+   ]
+  },
+  "ko-455": {
+   "answer": "yangcheon system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Anyangcheon-ro",
+    "Mok-dong",
+    "Seoul Broadcasting System",
+    "Demographics of South Korea",
+    "Seoul City Route 90"
+   ]
+  },
+  "ko-456": {
+   "answer": "jungin",
+   "title": "Chungin",
+   "url": "https://en.wikipedia.org/wiki/Chungin",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jungin"
+  },
+  "ko-457": {
+   "answer": "sangmin",
+   "title": "Sangmin",
+   "url": "https://en.wikipedia.org/wiki/Sangmin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-458": {
+   "answer": "sanobi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nobi",
+    "Society of Joseon"
+   ]
+  },
+  "ko-459": {
+   "answer": "mungwa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Education in Joseon",
+    "Joo Ho-jin",
+    "Hwang Sin",
+    "Pak Yŏn",
+    "Chingbirok"
+   ]
+  },
+  "ko-460": {
+   "answer": "Four Books",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Four Books",
+   "target": "Four Books and Five Classics#Four Books"
   }
  }
 }
