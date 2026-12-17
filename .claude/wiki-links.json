@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:15Z",
+ "generated": "2026-12-17T21:24Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9903,
-  "redirect-broader": 960,
-  "redirect-variant": 547,
+  "ok": 9908,
+  "redirect-broader": 961,
+  "redirect-variant": 549,
   "section-redirect": 206,
   "disambiguation": 161,
-  "none": 1126,
+  "none": 1128,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101899,6 +101899,88 @@
    "via": null,
    "status": "none",
    "suggestions": []
+  },
+  "ko-421": {
+   "answer": "Sejong the Great",
+   "title": "Sejong the Great",
+   "url": "https://en.wikipedia.org/wiki/Sejong_the_Great",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-422": {
+   "answer": "Yeomillak",
+   "title": "Yŏmillak",
+   "url": "https://en.wikipedia.org/wiki/Y%C5%8Fmillak",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Yeomillak"
+  },
+  "ko-423": {
+   "answer": "Jiphyeonjeon",
+   "title": "Hall of Worthies",
+   "url": "https://en.wikipedia.org/wiki/Hall_of_Worthies",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jiphyeonjeon"
+  },
+  "ko-424": {
+   "answer": "Hangul",
+   "title": "Hangul",
+   "url": "https://en.wikipedia.org/wiki/Hangul",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-425": {
+   "answer": "Hunminjeongeum",
+   "title": "Hunminjeongeum",
+   "url": "https://en.wikipedia.org/wiki/Hunminjeongeum",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-426": {
+   "answer": "Dongguk jeongun",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tongguk chŏngun",
+    "National Treasure (South Korea)",
+    "Konkuk University"
+   ]
+  },
+  "ko-427": {
+   "answer": "Choe Malli",
+   "title": "Ch'oe Malli",
+   "url": "https://en.wikipedia.org/wiki/Ch'oe_Malli",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-428": {
+   "answer": "Yongbieocheonga",
+   "title": "Yongbiŏch'ŏn'ga",
+   "url": "https://en.wikipedia.org/wiki/Yongbi%C5%8Fch'%C5%8Fn'ga",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yongbieocheonga"
+  },
+  "ko-429": {
+   "answer": "Hunminjeongeum Haerye",
+   "title": "Hunminjeongeum Haerye",
+   "url": "https://en.wikipedia.org/wiki/Hunminjeongeum_Haerye",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-430": {
+   "answer": "Ganui",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sejong the Great",
+    "Se-Jong (teul)"
+   ]
   }
  }
 }

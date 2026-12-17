@@ -15934,7 +15934,16 @@ window.GLOSSARY = {
 "Pak_Yŏn": "",
 "Gabinja": "",
 "Choe_Yun-deok": "",
-"Sambokje": ""
+"Sambokje": "",
+"Sejong_the_Great": "",
+"Yeomillak": "",
+"Hall_of_Worthies": "",
+"Hunminjeongeum": "",
+"Dongguk_jeongun": "",
+"Ch'oe_Malli": "",
+"Yongbiŏch'ŏn'ga": "",
+"Hunminjeongeum_Haerye": "",
+"Ganui": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23435,7 +23444,16 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jeongganbo": "1447",
 "Pak_Yŏn": "1378–1458",
 "Gabinja": "1434",
-"Choe_Yun-deok": "1376–1445"
+"Choe_Yun-deok": "1376–1445",
+"Sejong_the_Great": "1397 – 1450",
+"Yeomillak": "1447",
+"Hall_of_Worthies": "1420 – 1456",
+"Hunminjeongeum": "1446",
+"Dongguk_jeongun": "1448",
+"Ch'oe_Malli": "d. 1445",
+"Yongbiŏch'ŏn'ga": "1445 – 1447",
+"Hunminjeongeum_Haerye": "1446",
+"Ganui": "1432"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -25795,7 +25813,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Canton_System": ["Canton system"],
 "Macartney_Embassy": ["Macartney embassy","Macartney mission"],
 "Atlantic_slave_trade": ["transatlantic slave trade"],
-"Hangul": ["Hunminjeongeum","Korean alphabet"],
+"Hangul": ["Korean alphabet"],
 "Sakoku": ["sakoku policy"],
 "Sugar_plantations_in_the_Caribbean": ["Caribbean sugar plantations"],
 "Tokugawa_shogunate": ["Edo bakufu","Tokugawa bakufu"],
@@ -34296,7 +34314,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pak_Yŏn": ["Bak Yeon","Pak Yŏn","Nan'gye"],
 "Gabinja": ["Gabinja","gabinja","Gabin type"],
 "Choe_Yun-deok": ["Choe Yun-deok","Ch'oe Yun-dŏk"],
-"Sambokje": ["sambokje","Sambokje","triple review system"]
+"Sambokje": ["sambokje","Sambokje","triple review system"],
+"Sejong_the_Great": ["Sejong","King Sejong","Sejong of Joseon"],
+"Yeomillak": ["Yeominrak","Yeominlak"],
+"Hall_of_Worthies": ["Jiphyeonjeon","Chiphyŏnjŏn"],
+"Hunminjeongeum": ["Hunmin jeongeum","Hunmin chŏngŭm"],
+"Dongguk_jeongun": ["Dongguk Jeongun","Tongguk chŏngun"],
+"Ch'oe_Malli": ["Choe Malli","Choe Man-ri","Ch'oe Manli"],
+"Yongbiŏch'ŏn'ga": ["Yongbieocheonga","Songs of the Dragons Flying to Heaven","Songs of Flying Dragons"],
+"Hunminjeongeum_Haerye": ["Hunminjeongeum haerye-bon","Haerye edition"],
+"Ganui": ["simplified armilla"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50580,7 +50607,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Pak_Yŏn": ["person","music","history","korea","joseon"],
 "Gabinja": ["object","technology","printing","history","korea","joseon"],
 "Choe_Yun-deok": ["person","military","history","korea","joseon"],
-"Sambokje": ["institution","law","history","korea","joseon"]
+"Sambokje": ["institution","law","history","korea","joseon"],
+"Sejong_the_Great": ["person","ruler","korea","joseon"],
+"Yeomillak": ["music","culture","korea","joseon"],
+"Hall_of_Worthies": ["institution","education","korea","joseon"],
+"Hunminjeongeum": ["text","writing","korea","joseon"],
+"Dongguk_jeongun": ["text","language","korea","joseon"],
+"Ch'oe_Malli": ["person","scholar","korea","joseon"],
+"Yongbiŏch'ŏn'ga": ["text","literature","poetry","korea","joseon"],
+"Hunminjeongeum_Haerye": ["text","writing","korea","joseon"],
+"Ganui": ["object","astronomy","science","korea","joseon"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

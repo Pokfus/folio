@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9903 | the title is the article |
-| `redirect-variant` | 547 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9908 | the title is the article |
+| `redirect-variant` | 549 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 960 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 961 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 206 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 161 | only a disambiguation page; no link could be chosen |
-| `none` | 1126 | nothing matched; no link |
+| `none` | 1128 | nothing matched; no link |
 
-**11546 of 13045 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11554 of 13055 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (960)
+## Redirected to a differently named article — check each (961)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -555,6 +555,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-404` **Jeong Dojeon** → [Chŏng Tojŏn](https://en.wikipedia.org/wiki/Ch%C5%8Fng_Toj%C5%8Fn) (from `Jeong Do-jeon`)
 - `ko-408` **Fortress Wall of Seoul** → [Seoul City Wall](https://en.wikipedia.org/wiki/Seoul_City_Wall) (from `Fortress Wall of Seoul`)
 - `ko-419` **Treaty of Gyehae** → [Treaty of Kyehae](https://en.wikipedia.org/wiki/Treaty_of_Kyehae) (from `Treaty of Gyehae`)
+- `ko-423` **Jiphyeonjeon** → [Hall of Worthies](https://en.wikipedia.org/wiki/Hall_of_Worthies) (from `Jiphyeonjeon`)
 - `ko-434` **Nongsa jikseol** → [Nongsa chiksŏl](https://en.wikipedia.org/wiki/Nongsa_chiks%C5%8Fl) (from `Nongsa jikseol`)
 - `ko-436` **Bak Yeon** → [Pak Yŏn](https://en.wikipedia.org/wiki/Pak_Y%C5%8Fn) (from `Bak Yeon`)
 - `ko-439` **Gihae Eastern Expedition** → [Ōei Invasion](https://en.wikipedia.org/wiki/%C5%8Cei_Invasion) (from `Gihae Eastern Expedition`)
@@ -1531,7 +1532,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1126)
+## No article found (1128)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2318,6 +2319,8 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-413` **sabyeong**
 - `ko-415` **jocheonsa**
 - `ko-420` **Three Ports** — search suggests `Disturbance of the Three Ports`, `Port of Busan`, `Treaty ports`, `List of battles involving Korea`, `North Korea`
+- `ko-426` **Dongguk jeongun** — search suggests `Tongguk chŏngun`, `National Treasure (South Korea)`, `Konkuk University`
+- `ko-430` **Ganui** — search suggests `Sejong the Great`, `Se-Jong (teul)`
 - `ko-435` **Jeongganbo** — search suggests `List of Korean inventions and discoveries`, `Suki Seokyeong Kang`, `Time unit box system`, `Lee Ju-hwan`, `Musical notation`
 - `ko-437` **Gabinja** — search suggests `Sŏkposangjŏl`, `Chang Yŏngsil`
 - `ko-438` **Choe Yun-deok** — search suggests `Choe Deok-sin`, `Choi (Korean surname)`, `Uibin Seong`, `Choe Chang Su`, `South Korean defectors`
