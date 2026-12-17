@@ -1,0 +1,374 @@
+{
+ "folioDeck": 1,
+ "meta": {
+  "id": "mediawar2",
+  "title": "Media and War: Ukraine and Iran",
+  "subtitle": "50 cards · war journalism from 2022 to 2026, with the course's theory applied",
+  "desc": "How war journalism and the portrayal of war in the media have changed, from Russia's invasion of Ukraine in 2022 to the 2026 Iran war and the Strait of Hormuz. A third subdeck applies the course's theory (Morris, Howard, Gopal, Hedges, Danner, Draper, Higgins and Reporters at War) to these wars. The Iran war was still going on when this deck was made (December 2026), and many of its figures come from one side's claims, so the cards say whose claim each one is. Check dates and numbers against your course materials.",
+  "author": "",
+  "language": "en",
+  "tags": [
+   "media",
+   "war",
+   "journalism",
+   "ukraine",
+   "iran"
+  ],
+  "version": 1,
+  "createdAt": 1797548999889,
+  "updatedAt": 1797548999889
+ },
+ "cards": [
+  {
+   "id": "u_mediawar2_1",
+   "question": "How did US and British governments use intelligence in the media before Russia's full-scale invasion of February 2022?",
+   "answer": "They publicly declassified warnings of the invasion and of possible Russian \"false flag\" pretexts — a strategy called pre-bunking.",
+   "abstract": "<p>Revealing the plans in advance aimed to deny Russia a believable excuse for war. It reversed the Iraq pattern Draper describes: intelligence was made public to stop a war narrative, not to sell one — and this time it proved right.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_2",
+   "question": "What role did commercial satellite imagery play before and during the Ukraine war?",
+   "answer": "Companies such as Maxar published images of Russian build-ups and later of destruction, giving journalists evidence independent of any government.",
+   "abstract": "<p>Imagery once held only by intelligence agencies became something newsrooms could buy and publish. This is part of the shift Higgins describes, from trusting official sources to checking them.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_3",
+   "question": "Why was Zelensky's video from central Kyiv on 25 February 2022 so significant?",
+   "answer": "Filmed on a phone with his officials outside government buildings, it showed he had not fled — countering Russian claims and shaping the war's image.",
+   "abstract": "<p>A head of state speaking directly to the world on social media, without journalists in between, became a model for wartime communication. It also built a heroic national narrative of the kind Hedges analyses.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_4",
+   "question": "What law did Russia pass in March 2022 to control war reporting?",
+   "answer": "A law punishing \"false information\" about the armed forces with up to 15 years in prison.",
+   "abstract": "<p>Calling the invasion a \"war\" rather than a \"special military operation\" could be prosecuted. It is a clear example of a state of exception (Danner) used to silence the press.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_5",
+   "question": "What happened to independent Russian media after the invasion?",
+   "answer": "Most were shut down, blocked or forced abroad — for example Novaya Gazeta suspended printing and TV Rain went off air in Russia and relaunched in exile.",
+   "abstract": "<p>Russia also blocked Facebook and Instagram. The result was an information space dominated by state television, showing Hedges's point that war flattens a society's culture and silences dissent.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_6",
+   "question": "What did Marina Ovsyannikova do on 14 March 2022?",
+   "answer": "She ran on to the set of Russian state TV's Channel One news holding a sign against the war.",
+   "abstract": "<p>It was a rare crack in the state's control of the narrative, seen by millions. She was fined and later fled Russia.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_7",
+   "question": "How did the EU respond to Russian state media in 2022?",
+   "answer": "It banned the broadcast of RT and Sputnik across the EU.",
+   "abstract": "<p>Supporters called it a defence against propaganda; critics warned that banning outlets sits uneasily with press freedom. It shows democracies also restricting information in wartime.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_8",
+   "question": "What was the \"United News\" telethon in Ukraine?",
+   "answer": "A joint round-the-clock news broadcast that major Ukrainian TV channels ran together under martial law from 2022.",
+   "abstract": "<p>It helped unify the national message in the war's early days, but critics argued it reduced pluralism and became a channel for the government's line — a democratic version of wartime message control.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_9",
+   "question": "What was the fake Zelensky video of March 2022?",
+   "answer": "A crude deepfake in which Zelensky appeared to tell Ukrainians to surrender, spread after hackers put it on a Ukrainian news site.",
+   "abstract": "<p>It was quickly debunked, partly because Zelensky had already warned of such fakes. It was an early sign of how AI would be used in war propaganda — a problem far larger by 2026.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_10",
+   "question": "How did journalists verify the killings in Bucha in 2022?",
+   "answer": "They used satellite images showing bodies on a street while Russian forces still occupied the town, contradicting Russia's claim that the scene was staged.",
+   "abstract": "<p>Commercial imagery, geolocated videos and on-the-ground reporting combined. It is a textbook case of open-source verification of the kind Bellingcat pioneered.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_11",
+   "question": "What did AP journalists Mstyslav Chernov and Evgeniy Maloletka document in Mariupol?",
+   "answer": "The Russian siege in early 2022, including the bombing of a maternity hospital — later the film <i>20 Days in Mariupol</i>.",
+   "abstract": "<p>Russia called the hospital images staged. The film won the 2024 Oscar for best documentary, and AP won the 2023 Pulitzer Prize for Public Service for the reporting. It echoes \"Dying to Tell a Story\": the risk of bearing witness.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_12",
+   "question": "How has the danger to journalists changed in the Ukraine war?",
+   "answer": "Drones now hunt people near the front, and journalists have been killed by drone strikes, including attacks press groups say were targeted.",
+   "abstract": "<p>In October 2025 Ukrainian journalists Olena Hubanova and Yevhen Karmazin were killed by a Russian drone in Kramatorsk, and French photojournalist Antoni Lallican was killed by a drone in Donbas. A \"PRESS\" sign offers little protection.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_13",
+   "question": "Why did Ukraine suspend some journalists' accreditation in November 2022?",
+   "answer": "They reported from newly liberated Kherson before the military allowed it.",
+   "abstract": "<p>Reporters from outlets including CNN and Sky News were affected. Even a democracy fighting for survival controls access — the tension between independence and access discussed in \"War, Lies and Videotape\".</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_14",
+   "question": "What happened to Wall Street Journal reporter Evan Gershkovich?",
+   "answer": "He was arrested in Russia in March 2023, convicted of espionage and released in a prisoner swap in August 2024.",
+   "abstract": "<p>Foreign journalists became bargaining chips, showing how reporters themselves are drawn into the conflict.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_15",
+   "question": "Why is Telegram central to the Ukraine war's information space?",
+   "answer": "It is a leading news source on both sides, used by governments, soldiers, military bloggers and propagandists — often with no editorial checks.",
+   "abstract": "<p>News, rumour and propaganda travel at the same speed. Russian military bloggers on Telegram even criticised their own generals, and press groups documented channels encouraging attacks on journalists.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_16",
+   "question": "How has drone footage changed how the Ukraine war is seen?",
+   "answer": "Soldiers film strikes and post them online, so the war reaches the public as a constant stream of first-person combat video.",
+   "abstract": "<p>This makes war vivid but can turn killing into content — close to the \"video game\" quality critics saw in 1991's smart-bomb footage, now made by the fighters themselves.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_17",
+   "question": "What was the \"Ghost of Kyiv\" and what does it show?",
+   "answer": "A legendary Ukrainian fighter pilot said to have shot down many Russian jets — which Ukraine's air force later admitted was a myth.",
+   "abstract": "<p>It spread through official and social media as a morale booster. It illustrates Hedges's myth of war: heroic stories that a society at war wants to believe, even on the side defending itself.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_18",
+   "question": "What does the Kramatorsk railway station strike of April 2022 show about information war?",
+   "answer": "After the missile killed civilians, pro-Russian channels first claimed a strike, then deleted it and blamed Ukraine — a shift open-source researchers documented.",
+   "abstract": "<p>Tracking deleted posts and identifying the missile's type let verifiers test competing claims. It shows how quickly narratives change, and why archiving evidence matters.</p>",
+   "sub": "Ukraine: the war in the feed"
+  },
+  {
+   "id": "u_mediawar2_19",
+   "question": "When and how did the 2026 Iran war begin?",
+   "answer": "On 28 February 2026, with coordinated US and Israeli strikes on Iran (US \"Operation Epic Fury\", Israeli \"Operation Roaring Lion\").",
+   "abstract": "<p>The opening strikes reportedly killed Supreme Leader Ali Khamenei. Iran retaliated against Israel, Gulf states and US bases.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_20",
+   "question": "Why is the Strait of Hormuz so important to coverage of the Iran war?",
+   "answer": "A large share of the world's oil and gas shipping passes through it, so threats to it move oil prices and the world economy.",
+   "abstract": "<p>After the strikes Iran declared the strait closed to \"unfriendly\" shipping. Coverage of the war became, in large part, economic news — tanker attacks, mines, insurance and oil prices.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_21",
+   "question": "What did Iran do to its own internet during the 2026 war?",
+   "answer": "It imposed a near-total internet blackout, leaving only domestic services — about 61 days offline by late April, by NetBlocks' measure.",
+   "abstract": "<p>The blackout cut Iranians off from the world and the world off from Iranian voices. It left an information vacuum that rumours and fakes rushed to fill.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_22",
+   "question": "How large was the wave of AI-generated fakes early in the Iran war?",
+   "answer": "A New York Times investigation found more than 110 unique fake images and videos on X, TikTok and Facebook in the first two weeks alone.",
+   "abstract": "<p>Fakes showed things such as a US aircraft carrier on fire and Gulf landmarks burning. Some were linked to Iranian state-connected networks, and many drew millions of views.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_23",
+   "question": "What false claim about the USS Abraham Lincoln spread in the Iran war?",
+   "answer": "An AI-generated video showed the aircraft carrier on fire after an Iranian attack.",
+   "abstract": "<p>It was widely shared until US officials confirmed the ship was intact. It shows how synthetic video can outrun verification and catch out even senior figures.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_24",
+   "question": "How did AI chatbots worsen misinformation in the Iran war?",
+   "answer": "Tools such as Grok and Gemini wrongly confirmed fake images as genuine and misidentified real ones.",
+   "abstract": "<p>BBC Verify and The Guardian reported the errors. A real photograph of a mass burial after the strike on a school in Minab was wrongly attributed by chatbots to other disasters. Asking an AI is not verification.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_25",
+   "question": "How did X respond to AI war fakes in March 2026?",
+   "answer": "It announced it would stop paying, for 90 days, accounts that shared unlabelled AI images of armed conflict.",
+   "abstract": "<p>Platforms pay creators for engagement, and dramatic fake war footage earns engagement. The move recognised that the business model itself was fuelling fakes.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_26",
+   "question": "What was misleading about an image of the US Fifth Fleet headquarters in Bahrain posted by the Tehran Times?",
+   "answer": "It was an AI image exaggerating damage from a real Iranian strike.",
+   "abstract": "<p>The base had been hit, but the image showed more destruction than occurred. Mixing a real event with fake detail makes propaganda harder to debunk than a pure invention.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_27",
+   "question": "How were commercial satellite images restricted during the Iran war?",
+   "answer": "US-contracted satellite firms delayed releasing imagery at officials' request, citing operational security.",
+   "abstract": "<p>When images came out, the AP found extensive damage at US bases such as Camp Buehring in Kuwait. Controlling satellite pictures is a new form of the image control once done with press pools.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_28",
+   "question": "What happened to Pentagon casualty figures during the Iran war?",
+   "answer": "They were revised upwards after undercounts — to 21 deaths and 865 injuries by October 2026.",
+   "abstract": "<p>Journalists and lawmakers had challenged the earlier figures. It is the old \"credibility gap\" of Vietnam: official statements diverging from what reporting later shows.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_29",
+   "question": "How did the US government treat the press during the Iran war?",
+   "answer": "Defense Secretary Pete Hegseth restricted press access at the Pentagon, and President Trump suggested outlets spreading \"fake news\" could face treason charges.",
+   "abstract": "<p>The head of the FCC also threatened broadcasters' licences over war coverage. Danner's state of exception and Hedges's warning that dissent is treated as disloyalty are both relevant.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_30",
+   "question": "How dangerous has the Iran war been for journalists?",
+   "answer": "The Committee to Protect Journalists counted 9 journalists killed and at least 9 media outlets damaged by airstrikes by late April 2026.",
+   "abstract": "<p>Journalists were also arrested in Gulf states for \"spreading false information\", and an American journalist was kidnapped in Baghdad by a militia.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_31",
+   "question": "How does Israel control war reporting?",
+   "answer": "Through a legal military censorship system: material judged a security risk, such as missile impact sites, must not be published.",
+   "abstract": "<p>Israel's Minister Ben-Gvir pledged \"zero tolerance\" for some coverage and journalists were detained. Censorship in a democracy is a recurring theme of \"War, Lies and Videotape\".</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_32",
+   "question": "How did the 2025 strikes on Fordow foreshadow the 2026 media battle?",
+   "answer": "After US strikes on Iran's nuclear sites in June 2025, a leaked preliminary intelligence assessment suggested less damage than claimed, and President Trump attacked the outlets that reported it.",
+   "abstract": "<p>The dispute over \"obliterated\" versus \"set back by months\" showed that judging a strike's success depends on whose evidence is trusted — a question Draper's account of Iraq makes central.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_33",
+   "question": "Why are claims about events in the Strait of Hormuz especially hard to verify?",
+   "answer": "Fighting at sea happens far from reporters, and many claims — mine strikes, captured drones, burning boats — come only from Iranian or US officials.",
+   "abstract": "<p>Careful outlets attribute each claim (\"Iran says…\", \"CENTCOM said…\"). Ship-tracking data, maritime security agencies and satellite images are the main independent checks.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_34",
+   "question": "How were Iran's own casualties and suffering reported, given the blackout?",
+   "answer": "Mostly through Iranian state figures, agencies such as the Red Crescent, and scattered verified footage — with few independent reporters on the ground.",
+   "abstract": "<p>It recalls Gopal's lesson: a war seen mainly through governments' figures misses the experience of the people it is fought among. The school strike in Minab, with at least 165 dead, was one event verified by outside media.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_35",
+   "question": "What do the 2026 fakes show about the speed of war news?",
+   "answer": "Fakes spread in minutes to millions, while verification takes hours or days — so the first version of an event is often false.",
+   "abstract": "<p>Fact-checkers such as BBC Verify, AFP, Snopes and PolitiFact worked in real time. The lesson: treat early viral images in a war as unverified.</p>",
+   "sub": "Iran and the Strait of Hormuz"
+  },
+  {
+   "id": "u_mediawar2_36",
+   "question": "How does Higgins's open-source revolution look in the wars of 2022–2026?",
+   "answer": "Mainstream: major outlets now have verification units (BBC Verify, NYT Visual Investigations) using Bellingcat's methods.",
+   "abstract": "<p>Geolocation, satellite imagery and archiving deleted posts are routine newsroom tools. But generative AI now produces fakes faster than verifiers can check them.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_37",
+   "question": "Why does generative AI challenge Higgins's optimism?",
+   "answer": "Open-source verification depends on authentic images, and AI makes convincing fakes cheap and endless.",
+   "abstract": "<p>Higgins worried about a \"post-truth\" world. In 2026 even the tools people use to check images — chatbots — sometimes endorsed fakes. Fakes also let anyone dismiss real evidence as AI.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_38",
+   "question": "What is the \"liar's dividend\"?",
+   "answer": "The benefit liars gain when fakes are common: real evidence can be dismissed as fake.",
+   "abstract": "<p>Russia called Bucha and Mariupol images staged; in the AI era such denials become more believable. Verification must now prove both what is real and what is fake.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_39",
+   "question": "How does Hedges's \"myth of war\" apply to Russia and Ukraine?",
+   "answer": "Both sides spread heroic myths: Russian TV's story of a war against \"Nazis\" and NATO, and Ukrainian tales such as the Ghost of Kyiv.",
+   "abstract": "<p>The myths differ in truthfulness and purpose, but Hedges's point holds — every society at war wants a simple, heroic story, and the press is pulled into telling it.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_40",
+   "question": "How does Danner's \"state of exception\" apply to Russia's wartime media laws?",
+   "answer": "Russia used the war as an emergency to criminalise independent reporting and block foreign media — and the measures have not lifted.",
+   "abstract": "<p>Like the US after 9/11, an emergency justified exceptional powers that then became normal.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_41",
+   "question": "How might Danner's \"spiral\" apply to the Iran war?",
+   "answer": "Each round of strikes, ceasefires and renewed attacks has produced new grievances and justifications for more violence.",
+   "abstract": "<p>The 2026 war ran through an April ceasefire, a June deal and a collapse in July — the self-perpetuating pattern of a \"forever war\".</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_42",
+   "question": "How does Draper's account of Iraq help in judging claims about Iran's nuclear programme?",
+   "answer": "It warns that intelligence can be shaped to fit a decision already made — so claims about a threat, or a strike's success, need independent checking.",
+   "abstract": "<p>The disputes over damage to Fordow in 2025 and over Iran's remaining missiles in 2026 show official claims and leaked assessments diverging.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_43",
+   "question": "How does Ukraine's pre-war intelligence release contrast with Iraq in 2003?",
+   "answer": "In Iraq, intelligence was used to sell a war and proved false; in 2022, declassified warnings tried to prevent a war and proved accurate.",
+   "abstract": "<p>Both show that governments use intelligence as a media tool. The lesson is not to trust or distrust it automatically, but to test it.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_44",
+   "question": "How does Gopal's method apply to coverage of Ukraine and Iran?",
+   "answer": "It asks whose eyes we see a war through — and warns that relying on governments and militaries hides civilians' experience.",
+   "abstract": "<p>Ukraine had many local journalists telling its story; Iran's blackout silenced most Iranian voices. The difference shaped how sympathetic and detailed each war's coverage could be.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_45",
+   "question": "How does Morris's \"globocop\" apply to the Strait of Hormuz?",
+   "answer": "The US has long policed sea lanes such as Hormuz; Iran's closure challenged that role, and the US responded with escorts and a blockade.",
+   "abstract": "<p>Morris warned that a declining globocop invites challengers. Whether Hormuz shows US power holding or slipping is a good essay question.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_46",
+   "question": "How does Howard's \"invention of peace\" apply to Russia's invasion of Ukraine?",
+   "answer": "Howard argued peace depends on an order states accept; Russia's invasion was a rejection of the post-Cold War European order.",
+   "abstract": "<p>His warning that the liberal order is not universally accepted, and that peace can be lost, reads as prophetic after 2022.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_47",
+   "question": "How have access controls changed since the Gulf War pool system?",
+   "answer": "Control has moved from press pools to accreditation, embedding rules, restrictions on satellite imagery and shutting down the internet itself.",
+   "abstract": "<p>Governments still try to manage what the public sees, as in \"War, Lies and Videotape\" — but now they also have to fight content that no press office controls.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_48",
+   "question": "How does the \"television war\" of Vietnam compare with the \"smartphone war\" of today?",
+   "answer": "Vietnam brought filmed combat into homes days later; today soldiers and civilians post footage instantly to billions, with no editor in between.",
+   "abstract": "<p>The gatekeeping role of journalists has weakened. Their value now lies more in verifying and explaining than in being first.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_49",
+   "question": "How has the role of the war correspondent changed?",
+   "answer": "From the main source of war news to one voice among many — whose job is increasingly to verify, contextualise and bear witness.",
+   "abstract": "<p>Correspondents still go where others cannot, at growing risk from drones and targeting, as \"Dying to Tell a Story\" stresses. Their credibility is what sets them apart from the flood of content.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  },
+  {
+   "id": "u_mediawar2_50",
+   "question": "What does \"the first casualty of war is truth\" mean in the AI age?",
+   "answer": "Truth is attacked not only by censorship and propaganda but by a flood of synthetic content that makes everything doubtful.",
+   "abstract": "<p>Older propaganda hid facts; the new problem is too much false content. The answer shared by Higgins and the documentaries is careful, transparent verification.</p>",
+   "sub": "Theory applied: how war journalism has changed"
+  }
+ ],
+ "gloss": {}
+}
