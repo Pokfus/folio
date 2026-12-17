@@ -16217,7 +16217,8 @@ window.GLOSSARY = {
 "Good_Wife,_Wise_Mother": "",
 "1874_Japanese_expedition_to_Taiwan": "",
 "Treaty_of_Saint_Petersburg_(1875)": "",
-"Japan–Korea_Treaty_of_1876": ""
+"Japan–Korea_Treaty_of_1876": "",
+"Kingdom_of_Israel_(Samaria)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23855,7 +23856,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Okakura_Kakuzō": "1863–1913",
 "1874_Japanese_expedition_to_Taiwan": "1874",
 "Treaty_of_Saint_Petersburg_(1875)": "1875",
-"Japan–Korea_Treaty_of_1876": "1876"
+"Japan–Korea_Treaty_of_1876": "1876",
+"Kingdom_of_Israel_(Samaria)": "c. 1030 – 720 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -28369,7 +28371,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Feng_shui": ["geomancy","geomantic","geomancer","geomancers"],
 "Gyeongbokgung": ["Gyeongbok Palace"],
 "Ise_Grand_Shrine": ["Ise"],
-"Macedonia_(ancient_kingdom)": ["Macedon","ancient Macedonia"],
+"Macedonia_(ancient_kingdom)": ["Macedon","ancient Macedonia","Macedonian Empire"],
 "Indus_River": ["Indus"],
 "Diodorus_Siculus": ["Diodorus"],
 "West_Nile_fever": ["West Nile encephalitis","West Nile virus"],
@@ -34943,7 +34945,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Good_Wife,_Wise_Mother": ["ryōsai kenbo","ryosai kenbo","Good Wife Wise Mother"],
 "1874_Japanese_expedition_to_Taiwan": ["Taiwan Expedition","Taiwan Expedition of 1874","Mudan incident"],
 "Treaty_of_Saint_Petersburg_(1875)": ["Treaty of Saint Petersburg","Treaty for the Exchange of Sakhalin for the Kuril Islands","Sakhalin–Kuril Islands Exchange Treaty"],
-"Japan–Korea_Treaty_of_1876": ["Japan-Korea Treaty of 1876","Treaty of Ganghwa","Treaty of Kanghwa","Japan–Korea Treaty of Amity"]
+"Japan–Korea_Treaty_of_1876": ["Japan-Korea Treaty of 1876","Treaty of Ganghwa","Treaty of Kanghwa","Japan–Korea Treaty of Amity"],
+"Kingdom_of_Israel_(Samaria)": ["Kingdom of Israel","Northern Kingdom"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51518,7 +51521,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Good_Wife,_Wise_Mother": ["women","education","ideology","japan"],
 "1874_Japanese_expedition_to_Taiwan": ["event","warfare","japan","taiwan","meiji"],
 "Treaty_of_Saint_Petersburg_(1875)": ["treaty","diplomacy","russia","japan"],
-"Japan–Korea_Treaty_of_1876": ["treaty","diplomacy","korea","japan"]
+"Japan–Korea_Treaty_of_1876": ["treaty","diplomacy","korea","japan"],
+"Kingdom_of_Israel_(Samaria)": ["state","history","iron age","religion","israel"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

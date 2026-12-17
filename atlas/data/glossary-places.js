@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"16d204beba69e27f","counts":{"terms":1811,"points":1575,"countries":236,"windows":2826,"faces":463,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f6099fae6236731e","counts":{"terms":1811,"points":1575,"countries":236,"windows":2828,"faces":463,"years":118},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3008,6 +3008,8 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"16d204beba69e27f","counts":
 "Kingdom_of_Benin":[5.622,6.333,"coord",0,0,0],
 "Kingdom_of_Galicia–Volhynia":[24.887,50.282,"polity","pol:galicia_volhynia",1236,9.34,21.386,47.072,29.387,54.41],
 "Kingdom_of_Georgia":[44.173,41.11,"polity","pol:georgia",1126,8.18,39.051,38.868,50.241,44.19],
+"Kingdom_of_Israel_(Samaria)":[35.695,32.208,"polity","pol:israel",-1000,34.38,34.857,31.336,36.774,33.329],
+"Kingdom_of_Judah":[35.183,31.589,"polity","pol:judah",-800,40,34.607,31.336,35.63,31.915],
 "Kingdom_of_Kongo":[14.703,-6.624,"polity","pol:kongo",1440,16.03,12.292,-8.447,16.593,-4.279],
 "Kingdom_of_Kush":[31.655,22.376,"polity","pol:kush",-700,4.18,28.231,15.201,36.057,31.594],
 "Kingston":[-76.767,17.977,"capital",0,0,0],

@@ -19,8 +19,8 @@ It is **137 numbers in seven decks**, one deck per period, a state filed by the 
 | The early modern world, 1500 – 1800 | `geo-states-early-modern` | `hs-501`–`hs-514` | 14 |
 | The modern world, 1800 – 1945 | `geo-states-modern` | `hs-601`–`hs-611` | 11 |
 
-There is no capitals deck and no cities deck (the request). **Written so far (2026-11-19): 14 cards**, the first two
-of every deck. The next card is the lowest `hs-NNN` of a deck that is not in `data.js`:
+There is no capitals deck and no cities deck (the request). **Written so far (2026-12-17): 30 cards** — the whole
+first deck, `hs-101`–`104`, and the first two of every other deck. The next card is the lowest `hs-NNN` of a deck that is not in `data.js`:
 
     node .claude/next-cards.js hs- 5
 
@@ -138,6 +138,16 @@ grows harder as it goes; the rule is arithmetic, so nobody has to rank fame. The
   `402`; `501`, `502`; `601`, `602`. Sourced by the rule above. Checked: `add-card.js`'s guards,
   `check-style.js`, `check-questions.js`, `check-cards.js --prefix=hs-`, `build-card-faces.js --check`,
   `migrate-places.js --check`, `test-past-states.js` (the window, in a browser).
+- **2026-12-17 — the second batch, 16 cards**: `hs-003`–`016` (the first deck complete) and `hs-103`, `104`. Sourced
+  by the same rule, with fresh research where the history cards were silent (Seshat polity pages for most
+  `Peak population` rows and for Kush, Israel, Judah, Elam and the Roman Kingdom; Zimansky's *Ecology and Empire* for
+  Urartu; the Diadochi chronology for 318 BCE), every new URL opened. The audit gate now refuses a card whose map
+  year is missing from the background, so each background states that year from a source. Where a state was not one
+  state (Sumer, Mycenaean Greece) or its year is the first of a one-shape row (Shang, Zhou), the background says so;
+  Israel's shape at 1000 BCE is the united monarchy of the tradition, and the card says its existence is debated. A
+  new glossary term `Kingdom_of_Israel_(Samaria)`; `Macedonia_(ancient_kingdom)` gained the alias Macedonian Empire,
+  and `hs-014` and `hs-103` carry hand Wikipedia links (the plain titles are a disambiguation page and a section
+  redirect). Areas re-measured: Zhou 693k km², Mycenaean Greece 72.2k km² (the table had 691k and 70k).
 
 ---
 
@@ -168,7 +178,7 @@ Each deck: its running order (the id and the card's answer), then a table of eve
 |---|---|---|---|
 | `hs-001` | Neo-Assyrian Empire | 675 BCE | 1.39M km² |
 | `hs-002` | Neo-Babylonian Empire | 600 BCE | 707k km² |
-| `hs-003` | Zhou Dynasty | 1000 BCE | 691k km² |
+| `hs-003` | Zhou Dynasty | 1000 BCE | 693k km² |
 | `hs-004` | Kingdom of Kush | 700 BCE | 564k km² |
 | `hs-005` | Akkadian Empire | 2250 BCE | 527k km² |
 | `hs-006` | Lydia | 600 BCE | 258k km² |
@@ -177,7 +187,7 @@ Each deck: its running order (the id and the card's answer), then a table of eve
 | `hs-009` | Urartu | 615 BCE | 161k km² |
 | `hs-010` | Shang | 1600 BCE | 154k km² |
 | `hs-011` | Sumer | 2500 BCE | 107k km² |
-| `hs-012` | Mycenaean Greece | 1220 BCE | 70k km² |
+| `hs-012` | Mycenaean Greece | 1220 BCE | 72.2k km² |
 | `hs-013` | Lu | 750 BCE | 42k km² |
 | `hs-014` | Kingdom of Israel | 1000 BCE | 20k km² |
 | `hs-015` | Kingdom of Judah | 800 BCE | 4,409 km² |

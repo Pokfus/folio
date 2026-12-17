@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T22:53Z",
+ "generated": "2026-12-17T23:11Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10136,
-  "redirect-broader": 975,
-  "redirect-variant": 561,
-  "section-redirect": 208,
+  "ok": 10152,
+  "redirect-broader": 974,
+  "redirect-variant": 560,
+  "section-redirect": 209,
   "disambiguation": 162,
-  "none": 1161,
+  "none": 1162,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -104271,6 +104271,119 @@
    "answer": "Japan–Korea Treaty of 1876",
    "title": "Japan–Korea Treaty of 1876",
    "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1876",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-003": {
+   "answer": "Zhou dynasty",
+   "title": "Zhou dynasty",
+   "url": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-004": {
+   "answer": "Kingdom of Kush",
+   "title": "Kingdom of Kush",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-005": {
+   "answer": "Akkadian Empire",
+   "title": "Akkadian Empire",
+   "url": "https://en.wikipedia.org/wiki/Akkadian_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-006": {
+   "answer": "Lydia",
+   "title": "Lydia",
+   "url": "https://en.wikipedia.org/wiki/Lydia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-007": {
+   "answer": "Elam",
+   "title": "Elam",
+   "url": "https://en.wikipedia.org/wiki/Elam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-008": {
+   "answer": "Mitanni",
+   "title": "Mitanni",
+   "url": "https://en.wikipedia.org/wiki/Mitanni",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-009": {
+   "answer": "Urartu",
+   "title": "Urartu",
+   "url": "https://en.wikipedia.org/wiki/Urartu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-010": {
+   "answer": "Shang dynasty",
+   "title": "Shang dynasty",
+   "url": "https://en.wikipedia.org/wiki/Shang_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-011": {
+   "answer": "Sumer",
+   "title": "Sumer",
+   "url": "https://en.wikipedia.org/wiki/Sumer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-012": {
+   "answer": "Mycenaean Greece",
+   "title": "Mycenaean Greece",
+   "url": "https://en.wikipedia.org/wiki/Mycenaean_Greece",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-013": {
+   "answer": "Lu",
+   "title": "Lu (state)",
+   "url": "https://en.wikipedia.org/wiki/Lu_(state)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-014": {
+   "answer": "Kingdom of Israel",
+   "title": "Kingdom of Israel (Samaria)",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Israel_(Samaria)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-015": {
+   "answer": "Kingdom of Judah",
+   "title": "Kingdom of Judah",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Judah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-016": {
+   "answer": "Roman Kingdom",
+   "title": "Roman Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Roman_Kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-103": {
+   "answer": "Macedonian Empire",
+   "title": "Macedonia (ancient kingdom)",
+   "url": "https://en.wikipedia.org/wiki/Macedonia_(ancient_kingdom)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "hs-104": {
+   "answer": "Maurya Empire",
+   "title": "Maurya Empire",
+   "url": "https://en.wikipedia.org/wiki/Maurya_Empire",
    "via": "glossary",
    "status": "ok"
   }
