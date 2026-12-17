@@ -16155,7 +16155,8 @@ window.GLOSSARY = {
 "Matsukata_deflation": "",
 "Iwasaki_Yatarō": "",
 "Higher_Civil_Service_Examination": "",
-"Fukoku_kyōhei": ""
+"Fukoku_kyōhei": "",
+"Kingdom_of_Israel_(Samaria)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23742,7 +23743,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yamagata_Aritomo": "1838–1922",
 "Sale_of_government_enterprises": "1880–1896",
 "Matsukata_deflation": "1881–1885",
-"Iwasaki_Yatarō": "1835–1885"
+"Iwasaki_Yatarō": "1835–1885",
+"Kingdom_of_Israel_(Samaria)": "c. 1030 – 720 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34769,7 +34771,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Matsukata_deflation": ["Matsukata Deflation","Matsukata defure","Matsukata fiscal policy","Matsukata financial reform"],
 "Iwasaki_Yatarō": ["Iwasaki Yataro","Yataro Iwasaki","Yatarō Iwasaki"],
 "Higher_Civil_Service_Examination": ["Higher Civil Service Examinations","Kōtō bunkan shiken","Koto bunkan shiken","kōtō bunkan shiken","koto bunkan shiken"],
-"Fukoku_kyōhei": ["fukoku kyōhei","fukoku kyohei","Fukoku kyohei","rich country, strong army","enrich the country, strengthen the army"]
+"Fukoku_kyōhei": ["fukoku kyōhei","fukoku kyohei","Fukoku kyohei","rich country, strong army","enrich the country, strengthen the army"],
+"Kingdom_of_Israel_(Samaria)": ["Kingdom of Israel","Northern Kingdom"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51282,7 +51285,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Matsukata_deflation": ["event","history","japan","meiji","economy"],
 "Iwasaki_Yatarō": ["person","history","japan","meiji","economy"],
 "Higher_Civil_Service_Examination": ["institution","history","japan","meiji","politics","education"],
-"Fukoku_kyōhei": ["concept","history","japan","meiji","politics","economy"]
+"Fukoku_kyōhei": ["concept","history","japan","meiji","politics","economy"],
+"Kingdom_of_Israel_(Samaria)": ["state","history","iron age","religion","israel"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

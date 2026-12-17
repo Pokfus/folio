@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T23:00Z",
+ "generated": "2026-12-17T23:03Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10078,
+  "ok": 10081,
   "redirect-broader": 969,
   "redirect-variant": 551,
   "section-redirect": 208,
-  "disambiguation": 162,
+  "disambiguation": 163,
   "none": 1143,
   "disambig-resolved": 118,
   "list-page": 5,
@@ -103485,6 +103485,40 @@
    "answer": "Sumer",
    "title": "Sumer",
    "url": "https://en.wikipedia.org/wiki/Sumer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-004": {
+   "answer": "Kingdom of Kush",
+   "title": "Kingdom of Kush",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-014": {
+   "answer": "Kingdom of Israel",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Kingdom of Israel",
+   "suggestions": [
+    "Kingdom of Israel (Samaria)",
+    "Kingdom of Israel (group)",
+    "Kingdom of Israel (united monarchy)"
+   ]
+  },
+  "hs-015": {
+   "answer": "Kingdom of Judah",
+   "title": "Kingdom of Judah",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Judah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-016": {
+   "answer": "Roman Kingdom",
+   "title": "Roman Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Roman_Kingdom",
    "via": "glossary",
    "status": "ok"
   }

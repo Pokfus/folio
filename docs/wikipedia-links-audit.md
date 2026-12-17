@@ -26,17 +26,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10078 | the title is the article |
+| `ok` | 10081 | the title is the article |
 | `redirect-variant` | 551 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 969 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 208 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 162 | only a disambiguation page; no link could be chosen |
+| `disambiguation` | 163 | only a disambiguation page; no link could be chosen |
 | `none` | 1143 | nothing matched; no link |
 
-**11734 of 13253 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11737 of 13257 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -1153,7 +1153,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (162)
+## Disambiguation pages that could not be settled (163)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1233,6 +1233,7 @@ Pick the right article by hand, or leave the card without a link.
 - `gw-635` **San Juan** — `San Juan` is a disambiguation page; its links: `San Juan, Puerto Rico`, `San Juan, Puerto Rico`, `San Juan del Puerto, Florida`, `San Juan, Argentina`, `San Juan, Argentina`, `San Juan, Salta`
 - `gw-693` **Charlotte Amalie** — `Charlotte Amalie` is a disambiguation page; its links: `Charlotte Amalie of Hesse-Kassel`, `Princess Charlotte Amalie of Denmark`, `Charlotte Amalie, U.S. Virgin Islands`, `Charlotte Amalie High School`
 - `gw-697` **Saint John's** — `Saint John's` is a disambiguation page; its links: `St. John's, Antigua and Barbuda`, `Saint John, Antigua and Barbuda`, `St. Johns, Ontario`, `St. Johns, County Kildare`, `St. Johns, County Roscommon`, `St Johns Bush`
+- `hs-014` **Kingdom of Israel** — `Kingdom of Israel` is a disambiguation page; its links: `Kingdom of Israel (Samaria)`, `Kingdom of Israel (group)`, `Kingdom of Israel (united monarchy)`
 - `in-048` **Jana** — `Jana` is a disambiguation page; its links: `Jana (Vedic period)`, `Jana of the Jungle`, `Bharatiya Jana Sangh`, `Jana Gana Mana (disambiguation)`, `Jana (brand)`, `Jana (film)`
 - `in-250` **Tagara** — `Tagara` is a disambiguation page
 - `in-283` **Sabha** — `Sabha` is a disambiguation page; its links: `Sabha District`, `Sabhā`, `Battle of Sabha`, `Lok Sabha`, `Pratinidhi Sabha`, `RBNS Sabha`
