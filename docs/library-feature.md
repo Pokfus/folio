@@ -1524,6 +1524,12 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   ("Frontispiece to B.T.'s 'San Kuo.'"), before the dedication, the contents and the preface, so it would stand before
   Chapter I's first paragraph. No other Commons file is cut from either volume's scan. No row, no `figures`; the
   front matter already says the map is not reproduced.
+  *Egyptian Tales* (Petrie, Methuen, 1899) has none on Commons, checked Dec 2026: no Wikisource transcription exists,
+  so its pictures were never cut there; no Commons file is named for the book; and `Category:Tristram Ellis` holds only
+  his watercolours. Gutenberg #7386's HTML carries 26 images (`images/p1-2.jpg` …), whose printing is not stated. Using
+  them means uploading crops of an Internet Archive scan of the 1899 edition (`egyptiantalestr00elligoog`) to Commons
+  first. That is the owner's call, not a session's, so the book has no row; the front matter already says the
+  illustrations are not reproduced.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
