@@ -101347,6 +101347,737 @@
    "suggestions": [
     "National Route 1 (South Korea)"
    ]
+  },
+  "gjp-701": {
+   "answer": "Kawasaki",
+   "title": "Kawasaki, Kanagawa",
+   "url": "https://en.wikipedia.org/wiki/Kawasaki,_Kanagawa",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-702": {
+   "answer": "Kitakyushu",
+   "title": "Kitakyushu",
+   "url": "https://en.wikipedia.org/wiki/Kitakyushu",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-703": {
+   "answer": "Sakai",
+   "title": "Sakai",
+   "url": "https://en.wikipedia.org/wiki/Sakai",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-704": {
+   "answer": "Hamamatsu",
+   "title": "Hamamatsu",
+   "url": "https://en.wikipedia.org/wiki/Hamamatsu",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-705": {
+   "answer": "Sagamihara",
+   "title": "Sagamihara",
+   "url": "https://en.wikipedia.org/wiki/Sagamihara",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-706": {
+   "answer": "Funabashi",
+   "title": "Funabashi",
+   "url": "https://en.wikipedia.org/wiki/Funabashi",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-707": {
+   "answer": "Kawaguchi",
+   "title": "Kawaguchi, Saitama",
+   "url": "https://en.wikipedia.org/wiki/Kawaguchi,_Saitama",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-708": {
+   "answer": "Hachiōji",
+   "title": "Hachiōji",
+   "url": "https://en.wikipedia.org/wiki/Hachi%C5%8Dji",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-709": {
+   "answer": "Himeji",
+   "title": "Himeji",
+   "url": "https://en.wikipedia.org/wiki/Himeji",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-710": {
+   "answer": "Matsudo",
+   "title": "Matsudo",
+   "url": "https://en.wikipedia.org/wiki/Matsudo",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-711": {
+   "answer": "Ichikawa",
+   "title": "Ichikawa",
+   "url": "https://en.wikipedia.org/wiki/Ichikawa",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-712": {
+   "answer": "Higashiōsaka",
+   "title": "Higashiōsaka",
+   "url": "https://en.wikipedia.org/wiki/Higashi%C5%8Dsaka",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-713": {
+   "answer": "Nishinomiya",
+   "title": "Nishinomiya",
+   "url": "https://en.wikipedia.org/wiki/Nishinomiya",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-714": {
+   "answer": "Kurashiki",
+   "title": "Kurashiki",
+   "url": "https://en.wikipedia.org/wiki/Kurashiki",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-715": {
+   "answer": "Fukuyama",
+   "title": "Fukuyama, Hiroshima",
+   "url": "https://en.wikipedia.org/wiki/Fukuyama,_Hiroshima",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-716": {
+   "answer": "Amagasaki",
+   "title": "Amagasaki",
+   "url": "https://en.wikipedia.org/wiki/Amagasaki",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-717": {
+   "answer": "Fujisawa",
+   "title": "Fujisawa",
+   "url": "https://en.wikipedia.org/wiki/Fujisawa",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-718": {
+   "answer": "Machida",
+   "title": "Machida, Tokyo",
+   "url": "https://en.wikipedia.org/wiki/Machida,_Tokyo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-719": {
+   "answer": "Kashiwa",
+   "title": "Kashiwa",
+   "url": "https://en.wikipedia.org/wiki/Kashiwa",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-720": {
+   "answer": "Toyota",
+   "title": "Toyota, Aichi",
+   "url": "https://en.wikipedia.org/wiki/Toyota,_Aichi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-721": {
+   "answer": "Toyonaka",
+   "title": "Toyonaka",
+   "url": "https://en.wikipedia.org/wiki/Toyonaka",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-722": {
+   "answer": "Hirakata",
+   "title": "Hirakata",
+   "url": "https://en.wikipedia.org/wiki/Hirakata",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-723": {
+   "answer": "Yokosuka",
+   "title": "Yokosuka",
+   "url": "https://en.wikipedia.org/wiki/Yokosuka",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-724": {
+   "answer": "Okazaki",
+   "title": "Okazaki, Aichi",
+   "url": "https://en.wikipedia.org/wiki/Okazaki,_Aichi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-725": {
+   "answer": "Suita",
+   "title": "Suita",
+   "url": "https://en.wikipedia.org/wiki/Suita",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-726": {
+   "answer": "Ichinomiya",
+   "title": "Ichinomiya, Aichi",
+   "url": "https://en.wikipedia.org/wiki/Ichinomiya,_Aichi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-727": {
+   "answer": "Takasaki",
+   "title": "Takasaki",
+   "url": "https://en.wikipedia.org/wiki/Takasaki",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-728": {
+   "answer": "Toyohashi",
+   "title": "Toyohashi",
+   "url": "https://en.wikipedia.org/wiki/Toyohashi",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-729": {
+   "answer": "Kawagoe",
+   "title": "Kawagoe",
+   "url": "https://en.wikipedia.org/wiki/Kawagoe",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-730": {
+   "answer": "Takatsuki",
+   "title": "Takatsuki",
+   "url": "https://en.wikipedia.org/wiki/Takatsuki",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-731": {
+   "answer": "Koshigaya",
+   "title": "Koshigaya",
+   "url": "https://en.wikipedia.org/wiki/Koshigaya",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-732": {
+   "answer": "Iwaki",
+   "title": "Iwaki, Fukushima",
+   "url": "https://en.wikipedia.org/wiki/Iwaki,_Fukushima",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-733": {
+   "answer": "Asahikawa",
+   "title": "Asahikawa",
+   "url": "https://en.wikipedia.org/wiki/Asahikawa",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-734": {
+   "answer": "Kōriyama",
+   "title": "Kōriyama",
+   "url": "https://en.wikipedia.org/wiki/K%C5%8Driyama",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-735": {
+   "answer": "Yokkaichi",
+   "title": "Yokkaichi",
+   "url": "https://en.wikipedia.org/wiki/Yokkaichi",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-736": {
+   "answer": "Kurume",
+   "title": "Kurume",
+   "url": "https://en.wikipedia.org/wiki/Kurume",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-737": {
+   "answer": "Akashi",
+   "title": "Akashi, Hyōgo",
+   "url": "https://en.wikipedia.org/wiki/Akashi,_Hy%C5%8Dgo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-738": {
+   "answer": "Ichihara",
+   "title": "Ichihara",
+   "url": "https://en.wikipedia.org/wiki/Ichihara",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-739": {
+   "answer": "Fuchū",
+   "title": "Fuchū, Tokyo",
+   "url": "https://en.wikipedia.org/wiki/Fuch%C5%AB,_Tokyo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-740": {
+   "answer": "Hiratsuka",
+   "title": "Hiratsuka",
+   "url": "https://en.wikipedia.org/wiki/Hiratsuka",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-741": {
+   "answer": "Shimonoseki",
+   "title": "Shimonoseki",
+   "url": "https://en.wikipedia.org/wiki/Shimonoseki",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-742": {
+   "answer": "Hakodate",
+   "title": "Hakodate",
+   "url": "https://en.wikipedia.org/wiki/Hakodate",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-743": {
+   "answer": "Fuji",
+   "title": "Fuji, Shizuoka",
+   "url": "https://en.wikipedia.org/wiki/Fuji,_Shizuoka",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-744": {
+   "answer": "Sasebo",
+   "title": "Sasebo",
+   "url": "https://en.wikipedia.org/wiki/Sasebo",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-745": {
+   "answer": "Chigasaki",
+   "title": "Chigasaki",
+   "url": "https://en.wikipedia.org/wiki/Chigasaki",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-746": {
+   "answer": "Chōfu",
+   "title": "Chōfu",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%8Dfu",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-747": {
+   "answer": "Matsumoto",
+   "title": "Matsumoto, Nagano",
+   "url": "https://en.wikipedia.org/wiki/Matsumoto,_Nagano",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-748": {
+   "answer": "Neyagawa",
+   "title": "Neyagawa",
+   "url": "https://en.wikipedia.org/wiki/Neyagawa",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-749": {
+   "answer": "Ageo",
+   "title": "Ageo",
+   "url": "https://en.wikipedia.org/wiki/Ageo",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-750": {
+   "answer": "Atsugi",
+   "title": "Atsugi",
+   "url": "https://en.wikipedia.org/wiki/Atsugi",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-751": {
+   "answer": "Hachinohe",
+   "title": "Hachinohe",
+   "url": "https://en.wikipedia.org/wiki/Hachinohe",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-752": {
+   "answer": "Kure",
+   "title": "Kure",
+   "url": "https://en.wikipedia.org/wiki/Kure",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-753": {
+   "answer": "Nishitokyo",
+   "title": "Nishitokyo",
+   "url": "https://en.wikipedia.org/wiki/Nishitokyo",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-754": {
+   "answer": "Yachiyo",
+   "title": "Yachiyo, Chiba",
+   "url": "https://en.wikipedia.org/wiki/Yachiyo,_Chiba",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-755": {
+   "answer": "Nagareyama",
+   "title": "Nagareyama",
+   "url": "https://en.wikipedia.org/wiki/Nagareyama",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-756": {
+   "answer": "Itami",
+   "title": "Itami",
+   "url": "https://en.wikipedia.org/wiki/Itami",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-757": {
+   "answer": "Higashihiroshima",
+   "title": "Higashihiroshima",
+   "url": "https://en.wikipedia.org/wiki/Higashihiroshima",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-758": {
+   "answer": "Kodaira",
+   "title": "Kodaira, Tokyo",
+   "url": "https://en.wikipedia.org/wiki/Kodaira,_Tokyo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-759": {
+   "answer": "Suzuka",
+   "title": "Suzuka, Mie",
+   "url": "https://en.wikipedia.org/wiki/Suzuka,_Mie",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-760": {
+   "answer": "Mitaka",
+   "title": "Mitaka, Tokyo",
+   "url": "https://en.wikipedia.org/wiki/Mitaka,_Tokyo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-761": {
+   "answer": "Hino",
+   "title": "Hino, Tokyo",
+   "url": "https://en.wikipedia.org/wiki/Hino,_Tokyo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-762": {
+   "answer": "Odawara",
+   "title": "Odawara",
+   "url": "https://en.wikipedia.org/wiki/Odawara",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-763": {
+   "answer": "Anjō",
+   "title": "Anjō",
+   "url": "https://en.wikipedia.org/wiki/Anj%C5%8D",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-764": {
+   "answer": "Numazu",
+   "title": "Numazu",
+   "url": "https://en.wikipedia.org/wiki/Numazu",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-765": {
+   "answer": "Jōetsu",
+   "title": "Jōetsu, Niigata",
+   "url": "https://en.wikipedia.org/wiki/J%C5%8Detsu,_Niigata",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-766": {
+   "answer": "Izumi",
+   "title": "Izumi, Osaka",
+   "url": "https://en.wikipedia.org/wiki/Izumi,_Osaka",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-767": {
+   "answer": "Toyokawa",
+   "title": "Toyokawa",
+   "url": "https://en.wikipedia.org/wiki/Toyokawa",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-768": {
+   "answer": "Tachikawa",
+   "title": "Tachikawa",
+   "url": "https://en.wikipedia.org/wiki/Tachikawa",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-769": {
+   "answer": "Uji",
+   "title": "Uji",
+   "url": "https://en.wikipedia.org/wiki/Uji",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-770": {
+   "answer": "Narashino",
+   "title": "Narashino",
+   "url": "https://en.wikipedia.org/wiki/Narashino",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-771": {
+   "answer": "Kamakura",
+   "title": "Kamakura",
+   "url": "https://en.wikipedia.org/wiki/Kamakura",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-772": {
+   "answer": "Hitachi",
+   "title": "Hitachi, Ibaraki",
+   "url": "https://en.wikipedia.org/wiki/Hitachi,_Ibaraki",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-773": {
+   "answer": "Izumo",
+   "title": "Izumo, Shimane",
+   "url": "https://en.wikipedia.org/wiki/Izumo,_Shimane",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-774": {
+   "answer": "Tomakomai",
+   "title": "Tomakomai",
+   "url": "https://en.wikipedia.org/wiki/Tomakomai",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-775": {
+   "answer": "Urayasu",
+   "title": "Urayasu",
+   "url": "https://en.wikipedia.org/wiki/Urayasu",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-776": {
+   "answer": "Sakura",
+   "title": "Sakura, Chiba",
+   "url": "https://en.wikipedia.org/wiki/Sakura,_Chiba",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-777": {
+   "answer": "Nishio",
+   "title": "Nishio",
+   "url": "https://en.wikipedia.org/wiki/Nishio",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-778": {
+   "answer": "Oyama",
+   "title": "Oyama, Tochigi",
+   "url": "https://en.wikipedia.org/wiki/Oyama,_Tochigi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-779": {
+   "answer": "Hirosaki",
+   "title": "Hirosaki",
+   "url": "https://en.wikipedia.org/wiki/Hirosaki",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-780": {
+   "answer": "Niiza",
+   "title": "Niiza",
+   "url": "https://en.wikipedia.org/wiki/Niiza",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-781": {
+   "answer": "Takaoka",
+   "title": "Takaoka, Toyama",
+   "url": "https://en.wikipedia.org/wiki/Takaoka,_Toyama",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-782": {
+   "answer": "Kushiro",
+   "title": "Kushiro",
+   "url": "https://en.wikipedia.org/wiki/Kushiro",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-783": {
+   "answer": "Iwata",
+   "title": "Iwata",
+   "url": "https://en.wikipedia.org/wiki/Iwata",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-784": {
+   "answer": "Obihiro",
+   "title": "Obihiro",
+   "url": "https://en.wikipedia.org/wiki/Obihiro",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-785": {
+   "answer": "Hadano",
+   "title": "Hadano",
+   "url": "https://en.wikipedia.org/wiki/Hadano",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-786": {
+   "answer": "Ube",
+   "title": "Ube, Yamaguchi",
+   "url": "https://en.wikipedia.org/wiki/Ube,_Yamaguchi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-787": {
+   "answer": "Miyakonojō",
+   "title": "Miyakonojō",
+   "url": "https://en.wikipedia.org/wiki/Miyakonoj%C5%8D",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-788": {
+   "answer": "Matsusaka",
+   "title": "Matsusaka",
+   "url": "https://en.wikipedia.org/wiki/Matsusaka",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-789": {
+   "answer": "Ōgaki",
+   "title": "Ōgaki",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Cgaki",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-790": {
+   "answer": "Hitachinaka",
+   "title": "Hitachinaka",
+   "url": "https://en.wikipedia.org/wiki/Hitachinaka",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-791": {
+   "answer": "Tochigi",
+   "title": "Tochigi (city)",
+   "url": "https://en.wikipedia.org/wiki/Tochigi_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-792": {
+   "answer": "Kariya",
+   "title": "Kariya",
+   "url": "https://en.wikipedia.org/wiki/Kariya",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-793": {
+   "answer": "Ueda",
+   "title": "Ueda, Nagano",
+   "url": "https://en.wikipedia.org/wiki/Ueda,_Nagano",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-794": {
+   "answer": "Noda",
+   "title": "Noda, Chiba",
+   "url": "https://en.wikipedia.org/wiki/Noda,_Chiba",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-795": {
+   "answer": "Kawanishi",
+   "title": "Kawanishi, Hyōgo",
+   "url": "https://en.wikipedia.org/wiki/Kawanishi,_Hy%C5%8Dgo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-796": {
+   "answer": "Higashimurayama",
+   "title": "Higashimurayama",
+   "url": "https://en.wikipedia.org/wiki/Higashimurayama",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-797": {
+   "answer": "Kuki",
+   "title": "Kuki, Saitama",
+   "url": "https://en.wikipedia.org/wiki/Kuki,_Saitama",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-798": {
+   "answer": "Imabari",
+   "title": "Imabari",
+   "url": "https://en.wikipedia.org/wiki/Imabari",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-799": {
+   "answer": "Musashino",
+   "title": "Musashino, Tokyo",
+   "url": "https://en.wikipedia.org/wiki/Musashino,_Tokyo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-800": {
+   "answer": "Sayama",
+   "title": "Sayama",
+   "url": "https://en.wikipedia.org/wiki/Sayama",
+   "via": "answer",
+   "status": "ok"
   }
  }
 }
