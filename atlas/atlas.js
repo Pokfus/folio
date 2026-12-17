@@ -850,12 +850,26 @@
     // relief it wants. Run by every frame and by setView, so `tilesSettled()` right after a setView already asks
     // about the NEW tiles
     let onScreenKey = "";
+    /* THE MESHES OF A VIEW AT REST (2026-12-17; the owner: "the load bar still appears incomplete towards the end … until the globe is moved or zoomed"). `historySettled` waits for
+       every on-screen face at the RESTING level, but the faces were asked for only when the view's key, the on-screen set or the level changed (`reqLevel`). Seen: hs-001 then
+       gr-235 in one study session — the same five faces on screen, resident at level 1, the view at level 2 and nothing asking for level 2 — so `historyOK()` stayed false and the
+       window's loading bar sat at 90 % until a pan. Now every plan at rest asks for any on-screen face neither resident nor on its way at that level; `restAsked` lets this net ask
+       each key once until it lands or is evicted (a face the worker answers with no mesh is not asked again every frame). */
+    function restMeshes() {
+      if (!time.hist || !time.hist.ready || gestureLive()) return;
+      const lv = Math.min(2, view.level); if (histLevelNow() !== lv) return;
+      const ra = time.restAsked || (time.restAsked = new Set());
+      const need = (time.onScreenAlive || []).concat(time.pOnScreen || []).map((a) => a.face).filter((fi) => { const key = fi + ":" + lv; return !time.resident.has(key) && !time.wanted.has(key) && !ra.has(key); });
+      if (!need.length) return;
+      for (const fi of need) ra.add(fi + ":" + lv);
+      wantMeshes(need, true);
+    }
     function refreshOnScreen() {   // the change years ([ and ]) and the "no states" note follow the VIEW as well as the year
       if (!time.hist || !time.hist.ready || !time.faceCap) return;
       // keyed by the view and the ALIVE SET, not the year: the change years are a scan of every step on screen, and redoing it on every
       // year of a scrub cost a third of the frame when they were drawn as DOM ticks (measured: 100 ms pointer frames against 67 ms)
       const k = view.lon.toFixed(2) + "," + view.lat.toFixed(2) + "," + view.zoom.toFixed(3) + "," + (time.aliveKey || "") + "," + (time.present ? 1 : 0) + "," + cssW + "x" + cssH;
-      if (k === onScreenKey) return; onScreenKey = k;
+      if (k === onScreenKey) { restMeshes(); return; } onScreenKey = k;
       time.changeYears = changeYearsOnScreen();   // read by [ and ] (stepChange) and the tests; no longer drawn (decision c, 2026-10-18)
       // the alive faces now on screen (a pan since the last year change): their meshes, their arcs, the draw list
       if ((time.alive.length || time.palive.length) && time.onScreenKey !== (time.aliveKey || "") + "@" + k) {
@@ -873,7 +887,7 @@
       /* the view's level changed with the same faces on screen (a zoom between two resident levels, or a year set at one zoom and a view set at another):
          the meshes of the new level were never asked for and `historySettled` waited for them for ever — found by the 2c perf views, where the year
          is set first and the view second. Asked for here, at the resting level only (never mid-gesture: a gesture draws one level coarser by design) */
-      { const lv = Math.min(2, view.level); if (lv !== time.reqLevel && !gestureLive()) { time.reqLevel = lv; wantMeshes((time.onScreenAlive || []).map((a) => a.face).concat((time.pOnScreen || []).map((a) => a.face)), true); } }
+      restMeshes();
       railNote.hidden = time.present || time.onScreen.length > 0;
       if (!railNote.hidden) railNote.textContent = (time.hist.header.history && time.hist.header.history.slice ? "This copy carries the pilot slice of the past only (the Mediterranean and Near East, 550 BCE to 650 CE); open the Atlas over http for every state. " : "") + "No state taught by Folio’s cards is mapped for this year yet.";   // the layer shows the states the cards teach, not every state of the period (2b)
     }
@@ -2052,11 +2066,11 @@
     }
     function onHistoryFaces(m) {
       time.pending = Math.max(0, time.pending - 1);
-      bracket(() => { for (const mesh of m.meshes) { const key = mesh.face + ":" + mesh.level; time.wanted.delete(key); R.setHistoryMesh(key, mesh); time.resident.add(key); time.lru.push(key); const b = mesh.pos.byteLength + mesh.idx.byteLength + (mesh.coast ? mesh.coast.byteLength : 0); time.meshBytes.set(key, b); time.meshTotal += b; } }, "histMesh");
+      bracket(() => { for (const mesh of m.meshes) { const key = mesh.face + ":" + mesh.level; time.wanted.delete(key); R.setHistoryMesh(key, mesh); time.resident.add(key); if (time.restAsked) time.restAsked.delete(key); time.lru.push(key); const b = mesh.pos.byteLength + mesh.idx.byteLength + (mesh.coast ? mesh.coast.byteLength : 0); time.meshBytes.set(key, b); time.meshTotal += b; } }, "histMesh");
       for (const fi of m.faces || []) time.wanted.delete(fi + ":" + m.level);
       // the LRU, by bytes: drop the oldest meshes the year does not draw until the resident set fits MESH_BYTES
       const evicted = []; let spins = 0;
-      while (time.meshTotal > MESH_BYTES && time.lru.length && spins++ < time.lru.length * 2) { const key = time.lru.shift(); const fi = Number(key.split(":")[0]); if (time.aliveSet.has(fi) || time.pSet.has(fi)) { time.lru.push(key); continue; } R.dropHistoryMesh(key); time.resident.delete(key); time.meshTotal -= time.meshBytes.get(key) || 0; time.meshBytes.delete(key); evicted.push(key); }
+      while (time.meshTotal > MESH_BYTES && time.lru.length && spins++ < time.lru.length * 2) { const key = time.lru.shift(); const fi = Number(key.split(":")[0]); if (time.aliveSet.has(fi) || time.pSet.has(fi)) { time.lru.push(key); continue; } R.dropHistoryMesh(key); time.resident.delete(key); if (time.restAsked) time.restAsked.delete(key); time.meshTotal -= time.meshBytes.get(key) || 0; time.meshBytes.delete(key); evicted.push(key); }
       if (evicted.length) postToWorker({ type: "history-evict", keys: evicted });
       invalidate();
     }
