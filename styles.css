@@ -7058,6 +7058,28 @@ body.admin-mode .page{animation:none;}
 .admin-saved.show{opacity:1;}
 .admin-revert{appearance:none; border:1px solid var(--rule); background:var(--paper); color:var(--ink-soft); font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; font-weight:600; padding:8px 12px; border-radius:7px; cursor:pointer; white-space:nowrap; transition:color .15s, border-color .15s, background .15s;}
 .admin-revert[hidden]{display:none;}
+/* SAVE TO THE CARD FILES (Dec 2026; adminSaveCard in app.js): the button commits the card's edits to the repo.
+   Filled green when there is something to send, quiet otherwise; the state beside it says what happened. */
+.admin-save-card{appearance:none; border:1px solid var(--good); background:var(--good); color:#fff; font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; font-weight:600; padding:8px 14px; border-radius:7px; cursor:pointer; white-space:nowrap; transition:filter .15s, opacity .15s;}
+.admin-save-card:hover:not(:disabled){filter:brightness(1.08);}
+.admin-save-card:disabled{background:none; color:var(--ink-soft); border-color:var(--rule); cursor:default; opacity:.7;}
+/* The state sits on a line of its own UNDER the buttons (order + full basis): beside them it pushed the head past
+   the card column's 780px and crushed the card's title to a sliver. The actions may wrap for the same reason. */
+#adminEditor:has(.card-edit-single) .admin-ed-actions{flex:0 1 auto; flex-wrap:wrap; justify-content:flex-end; row-gap:6px;}
+#adminEditor:has(.card-edit-single) .admin-ed-headinfo{flex:1 1 160px;}
+.admin-save-state{order:9; flex-basis:100%; text-align:right; font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.04em; color:var(--ink-soft); line-height:1.35;}
+.admin-save-state:empty{display:none;}
+.admin-save-state[data-kind="ok"]{color:var(--good);}
+.admin-save-state[data-kind="dirty"]{color:var(--ink);}
+.admin-save-state[data-kind="err"], .admin-save-state[data-kind="conflict"]{color:var(--zh);}
+.card-save-conflict{border:1px solid var(--zh); background:var(--zh-wash); border-radius:9px; padding:12px 14px; margin:0 auto 14px; max-width:680px; font-size:calc(13px * var(--fs)); line-height:1.5;}
+.card-save-conflict .csc-head{margin-bottom:8px;}
+.card-save-conflict .csc-close{appearance:none; border:1px solid var(--rule); background:var(--paper); color:var(--ink-soft); font-family:var(--mono); font-size:calc(10px * var(--fs)); text-transform:uppercase; letter-spacing:.06em; padding:4px 9px; border-radius:6px; cursor:pointer; margin-left:8px;}
+.card-save-conflict .csc-row{border-top:1px solid var(--rule); padding:8px 0;}
+.card-save-conflict .csc-f{font-family:var(--mono); font-weight:600; margin-bottom:4px;}
+.card-save-conflict .csc-col{display:block; margin:4px 0;}
+.card-save-conflict .csc-h{font-family:var(--mono); font-size:calc(10px * var(--fs)); text-transform:uppercase; letter-spacing:.06em; color:var(--ink-soft);}
+.card-save-conflict .csc-v{white-space:pre-wrap; word-break:break-word; max-height:180px; overflow:auto; background:var(--paper); border:1px solid var(--rule); border-radius:6px; padding:6px 8px; margin:2px 0 0; font-size:calc(11.5px * var(--fs));}
 .admin-revert:hover{color:var(--zh); border-color:color-mix(in srgb, var(--zh) 40%, var(--rule)); background:var(--zh-wash);}
 .admin-preview{appearance:none; border:1px solid var(--indigo); background:none; color:var(--indigo); font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; font-weight:600; padding:8px 12px; border-radius:7px; cursor:pointer; white-space:nowrap; transition:color .15s, background .15s;}
 .admin-preview:hover{background:var(--indigo); color:#fff;}

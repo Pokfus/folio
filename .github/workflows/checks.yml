@@ -83,6 +83,9 @@ jobs:
       - name: test-card-plans
         if: ${{ !cancelled() }}
         run: node .claude/test-card-plans.js
+      - name: test-card-lines
+        if: ${{ !cancelled() }}
+        run: node .claude/test-card-lines.js
       - name: test-daily-quote
         if: ${{ !cancelled() }}
         run: node .claude/test-daily-quote.js

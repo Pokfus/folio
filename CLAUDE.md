@@ -130,9 +130,12 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
 
 - **Lazy data**: `DATA_BUNDLES` / `ensureData(name)`. A lazy file whose global is read at boot needs an
   `after` hook re-applying `ADMIN_EDITS`. 📖 `docs/eager-path.md` — READ BEFORE SPLITTING ANYTHING OFF THE EAGER PATH.
-- **Admin edits are deltas** (`ADMIN_EDITS`, applied at boot); the shipped data files are never
-  rewritten by the app. Live edits publish through the `content_overrides` Supabase row — after baking
-  them into data files, remind the user to reset that row to `{}`. Dev origins never publish or adopt.
+- **Admin card edits save to the card files** (2026-12-17): the editor's Save posts `{id, fields, base}` to `/api/admin-save`
+  (`functions/api/admin-save.js`, a Pages Function holding `GITHUB_TOKEN`), which splices the card's one line in `data.js` and
+  `data-extra/` through `admin/card-lines.js` (the format `card-io.js` shares) and commits "Admin edit: <id>" to `main`; 409
+  when `base` is stale. `cards` / `cardTimeline` are never published to or adopted from `content_overrides`; every other kind
+  (created cards, the tree, glossary, quotes, pools, artefacts…) is still an `ADMIN_EDITS` delta through that row — after baking
+  those, remind the user to reset the row. Dev origins never save, publish or adopt (`isDevOrigin`).
   📖 `docs/admin-editor.md` — READ BEFORE TOUCHING THE ADMIN AREA.
 - **Accounts/sync**: offline-first, `progressBlob()` PATCHed whole; anything that grows per review gets
   its own table, never `PROGRESS_FIELDS`. **A push is conditional on `updated_at` and a reconcile merges per field against `S._supaBase`** — never adopt one

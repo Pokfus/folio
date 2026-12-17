@@ -4,7 +4,11 @@
 # WITHOUT the files that are not the site, which Pages otherwise publishes (folio.study/CLAUDE.md, /docs/…, /.claude/…
 # were all public) and which counted against Pages' 20,000-file limit:
 #   every dot-entry at the root (.claude/ — tooling and tests, .github/, .git/, .cloudflare/, .gitignore …),
-#   docs/, and the Markdown files at the root (CLAUDE.md, CHANGELOG.md).
+#   docs/, the Markdown files at the root (CLAUDE.md, CHANGELOG.md),
+#   and functions/ (Dec 2026): the Pages Functions' source. Pages reads functions/ from the REPO ROOT, never
+#   from the output directory, and bundles it into the worker; a copy in dist/ would only publish the source
+#   as static files (folio.study/functions/api/admin-save.js). The admin/ module it imports DOES ship: the
+#   editor loads it too.
 # Everything else is copied, so a NEW site folder ships without editing this file (an exclude list, never an include list).
 #
 # Pages settings (dashboard → the project → Settings → Builds & deployments):
@@ -17,8 +21,9 @@ OUT=dist
 LIMIT=20000
 rm -rf "$OUT"
 mkdir "$OUT"
-find . -mindepth 1 -maxdepth 1 ! -name '.*' ! -name "$OUT" ! -name docs ! -name '*.md' -exec cp -R {} "$OUT"/ \;
+find . -mindepth 1 -maxdepth 1 ! -name '.*' ! -name "$OUT" ! -name docs ! -name functions ! -name '*.md' -exec cp -R {} "$OUT"/ \;
 [ -f "$OUT/index.html" ] || { echo "build.sh: index.html missing from $OUT" >&2; exit 1; }
+[ ! -e "$OUT/functions" ] || { echo "build.sh: functions/ must not be published" >&2; exit 1; }
 [ -f "$OUT/_headers" ] || { echo "build.sh: _headers missing from $OUT (the CSP)" >&2; exit 1; }
 n=$(find "$OUT" -type f | wc -l | tr -d ' ')
 echo "build.sh: $n files in $OUT (limit $LIMIT)"

@@ -204,6 +204,67 @@ every navigation + `pagehide`) and **restores it on load** (`restoreAdminUI` see
 saved card/node/term against the rebuilt tree and scrolls it back into view) — so a reload lands you back on the card you were
 editing instead of the top of the deck.
 
+## Save to the card files (2026-12-17, on request) — phase 1
+
+**Why.** A live edit used to live only in the `content_overrides` overlay: every visitor downloaded it and re-applied it at
+boot, the shipped files fell further behind with each edit, and a session baking the overlay had to merge it against cards
+that had changed since (the bake of 2026-12-17 met 44 such fields). Now an edit to an existing card's fields **changes
+`data.js` and `data-extra/<prefix>.js` themselves**, in one commit to `main`, and Pages deploys it like any other merge.
+
+**The flow.** Edits stay local while typing (the `ADMIN_EDITS` delta, as before). The card editor's head carries a
+**Save** button (`cardSaveHeadHTML`, armed by `adminSaveRefresh` whenever the card has unsaved fields). Save
+(`adminSaveCard`) lazy-loads `admin/card-lines.js` (bundle `cardLines`), computes the card's **base** — sha256 of its
+shipped light line + `"\n"` + its heavy row, rebuilt from `PRISTINE_CARDS` by `FolioCardLines.baseOf`, no refetch — and
+POSTs `{ id, fields, base }` to `/api/admin-save` with the Supabase access token. The Pages Function
+(`functions/api/admin-save.js`) checks the token at `/auth/v1/user`, reads `profiles.role == "admin"`, reads both files from
+`main` through the git data API (ref → commit → trees → blobs; never the contents API, which refuses files over 1 MB),
+runs `prepareSave` (the same module the browser loaded), and commits the changed files in ONE commit, "Admin edit: <id>",
+fast-forwarding the ref (three tries when the ref moved under it). On success the editor says **"Saved, live in about 2
+minutes"** and keeps the delta, with a marker (`folio_admin_saved_v1`), only until the deployed files carry the change:
+`cardDeltaPrune` drops every delta field equal to `PRISTINE` at boot and when a heavy file arrives (`cardExtraIngest`); a
+marker 30 minutes old with the files still behind clears the delta anyway. **409**: the card's lines on `main` no longer
+hash to `base` — the panel shows "On main now" beside "Yours — still in the editor", `PRISTINE` takes the newer card, and
+the next Save is based on it. **Dev origins never call the function** (`cardSaveCanCall` keeps `isDevOrigin`'s rule;
+the head says "Local copy").
+
+**One module, both sides.** `admin/card-lines.js` (UMD) holds the line format (`KEY_ORDER`, the frozen light key order
+that `card-io.js` `writeCards` now uses too), the splice (`spliceCard`: the card's ONE line in `data.js`, its ONE row in
+the heavy file, the row's own key order kept, a missing row inserted after the nearest earlier card that has one), the
+field rules (`SAVE_FIELDS`; anything else is refused with 400) and a DOM-free port of `sanitizeHTML` with the editor's
+allowlists (every shipped HTML value passes through it unchanged — `test-card-lines.js` §2). The light/heavy split must
+equal `card-io.js`'s and `app.js`'s; `test-card-lines.js` §1 fails when they drift. Re-run after touching any of it:
+`node .claude/test-card-lines.js` (in CI) and `test-admin-editor.js` §7.
+
+**Phase 1 covers** field edits on existing cards: `question`, `answer`, `answerDate` (the number section), `abstract`,
+`answerText`, `difficulty`, `undatable`, `timeline` (the editor's `cardTimeline` delta, saved as `card.timeline`),
+`sources`, `dateCites`, `image`, `video`, `questions` (emptied only). **Not covered — these keep the old overlay path and
+still publish to `content_overrides`**: created and deleted cards, deck moves and membership (`COLLECTION_TREE`), the
+glossary, quotes, Who said it? / True or false and the other game pools, artefacts, book intros, the Mission page,
+`glossOff`, chronology, colours. A created card's head says "New card · overlay".
+
+**The overlay row.** `cards` and `cardTimeline` are never published to `content_overrides` again (`overlayForCloud`) and
+never adopted from it (`overlayFromCloud`); every other kind is published and adopted as before. The migration was
+`.claude/bake-overrides.js` (fetch the row, three-way merge each delta against the files as they stood at the edit's
+`meta` time, write through `card-io.js`; `--dry` prints only). Run on 2026-12-17: 68 cards, 78 fields baked (33 merged
+word by word), 11 fields kept as the files have them where the two sides changed the same words (cnh-512 abstract and
+number section, eg-001 abstract, eg-673 question, gr-897 number section, jp-289 abstract, jp-333 abstract, rm-371 number
+section, ru-716 abstract, wh-403 abstract and number section). After deploy the row's `cards` and `cardTimeline` keys are
+dead weight; remove them with
+`update public.content_overrides set data = data - 'cards' - 'cardTimeline' where id = 1;` (the touch trigger stamps
+`updated_at`).
+
+**The owner's setup.** (1) GitHub → Settings → Developer settings → Fine-grained tokens: repository `pokfus/folio` only,
+permission Contents: Read and write. (2) Cloudflare → the Pages project → Settings → Variables and Secrets: add
+`GITHUB_TOKEN` (type Secret) for Production. (3) Redeploy. Optional variables: `GITHUB_REPO`, `GITHUB_BRANCH`. A save
+costs about 100 ms of CPU (decoding and re-encoding the 11 MB `data.js`), over the Workers free plan's 10 ms — on the free
+plan it fails with Cloudflare error 1102 (the editor shows "Save failed (503)" or similar); the Workers Paid plan lifts it. A branch protection rule on `main`
+that refuses direct pushes refuses the token too. Each admin commit to `main` runs CI like any other push.
+
+**Deploy.** Pages reads `functions/` from the repository root, whatever the build output directory, and routes only
+`/api/admin-save` to it; `.cloudflare/build.sh` leaves `functions/` out of `dist/` so the source is never a static file
+(docs/deploy.md). `admin/card-lines.js` ships (the editor loads it). The CSP is unchanged: a same-origin `/api/` call is
+`connect-src 'self'`.
+
 ## Admin → Artefacts — the pool a chest draws from (Aug 2026)
 
 **Read this before touching the Artefacts tab or `serializeArtefacts`.** CLAUDE.md keeps the rules;
