@@ -15952,7 +15952,15 @@ window.GLOSSARY = {
 "Kansei_Reforms": "",
 "Tenpō_Reforms": "",
 "Mizuno_Tadakuni": "",
-"Nagasaki_Harbour_Incident": ""
+"Nagasaki_Harbour_Incident": "",
+"Iwakura_Mission": "",
+"Beiō_kairan_jikki": "",
+"Guido_Verbeck": "",
+"Foreign_government_advisors_in_Meiji_Japan": "",
+"Seikanron": "",
+"Tōkyō_tento": "",
+"Six_Great_Imperial_Tours": "",
+"Political_crisis_of_1881": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23468,7 +23476,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Imperial_Diet": "1890–1947",
 "Rikken_Seiyūkai": "1900",
 "Civil_Code_of_Japan": "1898",
-"Home_Ministry": "1873–1947"
+"Home_Ministry": "1873–1947",
+"Iwakura_Mission": "1871–1873",
+"Beiō_kairan_jikki": "1878",
+"Guido_Verbeck": "1830–1898",
+"Seikanron": "1873",
+"Tōkyō_tento": "1868–1869",
+"Six_Great_Imperial_Tours": "1872–1885",
+"Political_crisis_of_1881": "1881"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34347,7 +34362,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kansei_Reforms": ["Kansei Reforms","Kansei reforms","Kansei Reform"],
 "Tenpō_Reforms": ["Tenpō Reforms","Tenpo Reforms","Tempō Reforms","Tempo Reforms"],
 "Mizuno_Tadakuni": ["Mizuno Tadakuni"],
-"Nagasaki_Harbour_Incident": ["Phaeton incident","Nagasaki Harbour Incident"]
+"Nagasaki_Harbour_Incident": ["Phaeton incident","Nagasaki Harbour Incident"],
+"Iwakura_Mission": ["Iwakura mission","Iwakura Embassy","Iwakura shisetsudan"],
+"Beiō_kairan_jikki": ["Beio kairan jikki","Bei-Ō kairan jikki"],
+"Guido_Verbeck": ["Verbeck","Guido Herman Fridolin Verbeck","Furubekki"],
+"Foreign_government_advisors_in_Meiji_Japan": ["o-yatoi gaikokujin","oyatoi gaikokujin","O-yatoi gaikokujin","oyatoi","o-yatoi"],
+"Seikanron": ["seikanron","Seikan-ron","debate on conquering Korea"],
+"Tōkyō_tento": ["Tokyo tento","Tōkyō sento","Tokyo sento","move of the capital to Tokyo"],
+"Six_Great_Imperial_Tours": ["Six Great Imperial Tours","rokudai junkō","rokudai junko","Meiji imperial tours"],
+"Political_crisis_of_1881": ["Political Crisis of 1881","political crisis of 1881","Meiji 14 political crisis","Meiji jūyonen no seihen","Meiji juyonen no seihen"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50655,7 +50678,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kansei_Reforms": ["event","politics","economy","japan","edo"],
 "Tenpō_Reforms": ["event","politics","economy","japan","edo"],
 "Mizuno_Tadakuni": ["person","politics","japan","edo"],
-"Nagasaki_Harbour_Incident": ["event","foreign-relations","japan","edo"]
+"Nagasaki_Harbour_Incident": ["event","foreign-relations","japan","edo"],
+"Iwakura_Mission": ["event","diplomacy","history","japan","meiji"],
+"Beiō_kairan_jikki": ["text","history","diplomacy","japan","meiji"],
+"Guido_Verbeck": ["person","education","religion","japan","meiji"],
+"Foreign_government_advisors_in_Meiji_Japan": ["people","history","education","japan","meiji"],
+"Seikanron": ["event","politics","history","korea","japan","meiji"],
+"Tōkyō_tento": ["event","politics","history","japan","meiji"],
+"Six_Great_Imperial_Tours": ["event","monarchy","history","japan","meiji"],
+"Political_crisis_of_1881": ["event","politics","constitution","japan","meiji"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

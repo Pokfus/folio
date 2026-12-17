@@ -1014,15 +1014,15 @@ that comes to hand.
     jp-559  Land Tax Reform
     jp-560  Yen
     jp-561  Iwakura Mission
-    jp-562  What the Iwakura Mission concluded
-    jp-563  Foreign advisers in Meiji Japan
+    jp-562  Beiō kairan jikki
+    jp-563  Guido Verbeck
     jp-564  O-yatoi gaikokujin
     jp-565  Seikanron
-    jp-566  The move of the capital to Tokyo
-    jp-567  The calendar reform of 1873
-    jp-568  The Meiji state and the emperor's new role
+    jp-566  Tōkyō tento
+    jp-567  Gregorian calendar
+    jp-568  Six Great Imperial Tours
     jp-569  Freedom and People's Rights Movement
-    jp-570  The road to a constitution
+    jp-570  Political Crisis of 1881
 
 ### Building the modern state — `jp-meiji-state`
 
