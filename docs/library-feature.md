@@ -1530,6 +1530,11 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   them means uploading crops of an Internet Archive scan of the 1899 edition (`egyptiantalestr00elligoog`) to Commons
   first. That is the owner's call, not a session's, so the book has no row; the front matter already says the
   illustrations are not reproduced.
+  *Animal Intelligence* (Thorndike, Macmillan, 1911) has none on Commons, re-checked Dec 2026: Gutenberg #69904,
+  no Wikisource copy, and the files named "Animal Intelligence" are whole-book PDFs (Romanes's among them; the
+  table shows image files, not a PDF's page). Its figures (the boxes, the time curves) would have to be cut from a
+  scan of the 1911 printing and uploaded first, the owner's call. No row; the front matter already says there is
+  no figure to see.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
