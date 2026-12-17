@@ -136,6 +136,8 @@
         and sanctuary link nothing; Ephesus (not Mount Olympus) with Brauron, Athens, Sparta, Delphi, Calydon, Samos and Bassae; the 960px picture.
      gr-899 (Ares): Ares in poem and cult as a table, Hesiod to Olympia, with the Hera of Zeus review footnoted; the Greek god opens
         ancient Greece and the generic hymn links nothing; Athens (not Mount Olympus) with Argos, Tegea and Olympia; the 960px picture.
+     gr-900 (Aphrodite): Aphrodite place by place as a table, Cythera to Argos, Crete and Tegea; the Greek goddess opens ancient
+        Greece, Heaven opens Uranus, and Greece and Bird link nothing; Palaepaphos in gold with the cult cities; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -825,6 +827,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const aresMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-899's map names Athens, Argos, Tegea and Olympia, not Mount Olympus", ["Athens", "Argos", "Tegea", "Olympia"].every((x) => aresMap.includes(x)) && !aresMap.includes("Mount Olympus"), JSON.stringify(aresMap));
+  await open("gr-900");
+  const aph = await facts();
+  check("gr-900 has Aphrodite place by place, Cythera first and Argos, Crete and Tegea last", aph.label === "Aphrodite place by place" && aph.rows.length === 7 && aph.rows[0][0] === "Cythera" && aph.rows[6][0] === "Argos, Crete and Tegea" && aph.cellFn >= 11, JSON.stringify(aph.rows.map((r) => r[0])));
+  check("…with Solon's Pandemos and the armed image at Sparta", aph.rows[3][1].includes("Pandemos") && aph.rows[5][1].includes("armed"), JSON.stringify([aph.rows[3][1], aph.rows[5][1]]));
+  check("…its cells link Kythera, Solon, the democracy, Simonides and Ares", ["Kythera", "Solon", "Athenian_democracy", "Simonides", "Ares"].every((k) => aph.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(aph.cellLinks));
+  check("gr-900's Greek opens ancient Greece and Heaven Uranus; Greece and Bird link nothing", aph.links.includes("Greek=Ancient_Greece") && aph.links.includes("Heaven=Uranus_(mythology)") && !aph.links.some((x) => /=(Greece|Bird)$/.test(x)), JSON.stringify(aph.links));
+  check("gr-900's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Roman_-_Copy_of_the_Aphrodite_of_Knidos/.test(aph.img), aph.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const aphMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-900's map names Palaepaphos, Cythera, Knidos, Athens, Corinth and Sparta, not Mount Olympus", ["Palaepaphos", "Cythera", "Knidos", "Athens", "Corinth", "Sparta"].every((x) => aphMap.includes(x)) && !aphMap.includes("Mount Olympus"), JSON.stringify(aphMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);

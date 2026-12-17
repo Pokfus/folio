@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-13",
+ "retrieved": "2026-12-17",
  "titles": {
   "Lomekwi 3": null,
   "Olduvai Gorge": {
@@ -97768,6 +97768,18 @@
    ],
    "label": "Mount Elbrus",
    "title": "Mount Elbrus"
+  },
+  "Q22988494": {
+   "coord": [
+    32.572,
+    34.7074
+   ],
+   "classes": [
+    "Q839954",
+    "Q15661340"
+   ],
+   "label": "Palaia Pafos",
+   "title": ""
   }
  },
  "links": {

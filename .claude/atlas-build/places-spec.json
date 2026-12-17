@@ -11488,6 +11488,30 @@
    },
    "cards": 1
   },
+  "pl:q22988494": {
+   "name": "Palaepaphos",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q22988494",
+   "at": [
+    32.572,
+    34.7074
+   ],
+   "within": "",
+   "aliases": [
+    "Palaia Pafos"
+   ],
+   "wiki": "",
+   "manual": true,
+   "reason": "Palaepaphos: gr-900 (Aphrodite), her chief sanctuary",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q15661340"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q2299200": {
    "name": "Star Carr",
    "kind": "site",
