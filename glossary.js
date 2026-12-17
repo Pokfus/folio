@@ -15926,7 +15926,15 @@ window.GLOSSARY = {
 "Jocheonsa": "",
 "Six_Garrisons_of_Joseon": "",
 "Treaty_of_Kyehae": "",
-"Three_Ports": ""
+"Three_Ports": "",
+"Jagyeongnu": "",
+"Chiljeongsan": "",
+"Nongsa_chiksŏl": "",
+"Jeongganbo": "",
+"Pak_Yŏn": "",
+"Gabinja": "",
+"Choe_Yun-deok": "",
+"Sambokje": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23420,7 +23428,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gukjo_oryeui": "1474",
 "Dongmunseon": "1478",
 "Taejong_of_Joseon": "1367 – 1422",
-"Treaty_of_Kyehae": "1443"
+"Treaty_of_Kyehae": "1443",
+"Jagyeongnu": "1434",
+"Chiljeongsan": "1442–1444",
+"Nongsa_chiksŏl": "1429",
+"Jeongganbo": "1447",
+"Pak_Yŏn": "1378–1458",
+"Gabinja": "1434",
+"Choe_Yun-deok": "1376–1445"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31212,7 +31227,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ginkaku-ji": ["Ginkakuji","Silver Pavilion","Jishō-ji","Jisho-ji"],
 "Shugo_daimyō": ["shugo daimyō","shugo daimyo","shugo-daimyō"],
 "Kantō_kubō": ["Kanto kubo","Kamakura kubō","Kamakura kubo"],
-"Ōei_Invasion": ["Oei Invasion","Ōei invasion","Ōei no gaikō","Oei no gaiko"],
+"Ōei_Invasion": ["Oei Invasion","Ōei invasion","Ōei no gaikō","Oei no gaiko","Gihae Eastern Expedition"],
 "Jōdo_Shinshū": ["Jodo Shinshu","Shin Buddhism"],
 "Nichiren_Buddhism": ["Hokke-shū","Hokke-shu"],
 "Eisai": ["Yōsai","Yosai","Myōan Eisai","Myoan Eisai"],
@@ -34273,7 +34288,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Jocheonsa": ["jocheonsa","Joseon embassies to Ming"],
 "Six_Garrisons_of_Joseon": ["Yukjin","six garrisons","Six Garrisons of Joseon"],
 "Treaty_of_Kyehae": ["Treaty of Gyehae","Gyehae Treaty","Kyehae Treaty"],
-"Three_Ports": ["Three Ports","Sampo","three ports"]
+"Three_Ports": ["Three Ports","Sampo","three ports"],
+"Jagyeongnu": ["Jagyeongnu","jagyeongnu","self-striking water clock"],
+"Chiljeongsan": ["Chiljeongsan","Chiljeongsan naepyeon","Chiljeongsan oepyeon"],
+"Nongsa_chiksŏl": ["Nongsa jikseol","Nongsa chiksŏl","Straight Talk on Farming"],
+"Jeongganbo": ["Jeongganbo","jeongganbo","chŏngganbo"],
+"Pak_Yŏn": ["Bak Yeon","Pak Yŏn","Nan'gye"],
+"Gabinja": ["Gabinja","gabinja","Gabin type"],
+"Choe_Yun-deok": ["Choe Yun-deok","Ch'oe Yun-dŏk"],
+"Sambokje": ["sambokje","Sambokje","triple review system"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50549,7 +50572,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Jocheonsa": ["institution","diplomacy","joseon","korea"],
 "Six_Garrisons_of_Joseon": ["place","warfare","joseon","korea"],
 "Treaty_of_Kyehae": ["treaty","diplomacy","joseon","korea"],
-"Three_Ports": ["place","trade","joseon","korea"]
+"Three_Ports": ["place","trade","joseon","korea"],
+"Jagyeongnu": ["object","technology","timekeeping","history","korea","joseon"],
+"Chiljeongsan": ["text","astronomy","calendar","history","korea","joseon"],
+"Nongsa_chiksŏl": ["text","agriculture","history","korea","joseon"],
+"Jeongganbo": ["concept","music","history","korea","joseon"],
+"Pak_Yŏn": ["person","music","history","korea","joseon"],
+"Gabinja": ["object","technology","printing","history","korea","joseon"],
+"Choe_Yun-deok": ["person","military","history","korea","joseon"],
+"Sambokje": ["institution","law","history","korea","joseon"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

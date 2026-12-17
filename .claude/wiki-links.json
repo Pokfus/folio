@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:13Z",
+ "generated": "2026-12-17T21:15Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9902,
-  "redirect-broader": 957,
-  "redirect-variant": 545,
+  "ok": 9903,
+  "redirect-broader": 960,
+  "redirect-variant": 547,
   "section-redirect": 206,
   "disambiguation": 161,
-  "none": 1122,
+  "none": 1126,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101805,6 +101805,100 @@
     "List of battles involving Korea",
     "North Korea"
    ]
+  },
+  "ko-431": {
+   "answer": "cheugugi",
+   "title": "Ch'ŭgugi",
+   "url": "https://en.wikipedia.org/wiki/Ch'%C5%ADgugi",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Cheugugi"
+  },
+  "ko-432": {
+   "answer": "Jagyeongnu",
+   "title": "Borugak Jagyeongnu",
+   "url": "https://en.wikipedia.org/wiki/Borugak_Jagyeongnu",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Jagyeongnu"
+  },
+  "ko-433": {
+   "answer": "Chiljeongsan",
+   "title": "Chiljeongsan",
+   "url": "https://en.wikipedia.org/wiki/Chiljeongsan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-434": {
+   "answer": "Nongsa jikseol",
+   "title": "Nongsa chiksŏl",
+   "url": "https://en.wikipedia.org/wiki/Nongsa_chiks%C5%8Fl",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Nongsa jikseol"
+  },
+  "ko-435": {
+   "answer": "Jeongganbo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of Korean inventions and discoveries",
+    "Suki Seokyeong Kang",
+    "Time unit box system",
+    "Lee Ju-hwan",
+    "Musical notation"
+   ]
+  },
+  "ko-436": {
+   "answer": "Bak Yeon",
+   "title": "Pak Yŏn",
+   "url": "https://en.wikipedia.org/wiki/Pak_Y%C5%8Fn",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Bak Yeon"
+  },
+  "ko-437": {
+   "answer": "Gabinja",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sŏkposangjŏl",
+    "Chang Yŏngsil"
+   ]
+  },
+  "ko-438": {
+   "answer": "Choe Yun-deok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Choe Deok-sin",
+    "Choi (Korean surname)",
+    "Uibin Seong",
+    "Choe Chang Su",
+    "South Korean defectors"
+   ]
+  },
+  "ko-439": {
+   "answer": "Gihae Eastern Expedition",
+   "title": "Ōei Invasion",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Cei_Invasion",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gihae Eastern Expedition"
+  },
+  "ko-440": {
+   "answer": "sambokje",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
   }
  }
 }
