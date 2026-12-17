@@ -46,6 +46,8 @@ function roundTripIsClean() {
   const appSrc = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
   const m = /const CARD_EXTRA_FIELDS = (\[[^\]]*\])/.exec(appSrc);
   check("EXTRA_FIELDS agree with app.js", m && JSON.stringify(JSON.parse(m[1])) === JSON.stringify(L.EXTRA_FIELDS));
+  const sf = /const CARD_SAVE_FIELDS = (\[[^\]]*\])/.exec(appSrc);
+  check("app.js CARD_SAVE_FIELDS agree with the module's SAVE_FIELDS", sf && JSON.stringify(JSON.parse(sf[1]).sort()) === JSON.stringify(L.SAVE_FIELDS.slice().sort()));
   const { cards } = io.loadCards();
   const unknown = new Set(); cards.forEach((c) => Object.keys(c).forEach((k) => { if (L.KEY_ORDER.indexOf(k) < 0) unknown.add(k); }));
   check("every key a card carries is in KEY_ORDER", !unknown.size, [...unknown].join(", "));
