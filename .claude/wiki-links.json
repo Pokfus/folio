@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:09Z",
+ "generated": "2026-12-17T21:12Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9895,
-  "redirect-broader": 954,
+  "ok": 9900,
+  "redirect-broader": 956,
   "redirect-variant": 542,
-  "section-redirect": 205,
+  "section-redirect": 206,
   "disambiguation": 161,
-  "none": 1116,
+  "none": 1118,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101637,6 +101637,88 @@
    "answer": "Hungu",
    "title": "Hungu (Korean political faction)",
    "url": "https://en.wikipedia.org/wiki/Hungu_(Korean_political_faction)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-461": {
+   "answer": "Sungkyunkwan",
+   "title": "Sŏnggyun'gwan",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8Fnggyun'gwan",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Sungkyunkwan"
+  },
+  "ko-462": {
+   "answer": "seowon",
+   "title": "Seowon",
+   "url": "https://en.wikipedia.org/wiki/Seowon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-463": {
+   "answer": "hyanggyo",
+   "title": "Hyanggyo",
+   "url": "https://en.wikipedia.org/wiki/Hyanggyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-464": {
+   "answer": "jesa",
+   "title": "Jesa",
+   "url": "https://en.wikipedia.org/wiki/Jesa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-465": {
+   "answer": "Family Rituals",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean shamanism",
+    "Korean folklore",
+    "Jesa",
+    "List of Korean traditional festivals",
+    "Doljanchi"
+   ]
+  },
+  "ko-466": {
+   "answer": "Naehun",
+   "title": "Naehun",
+   "url": "https://en.wikipedia.org/wiki/Naehun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-467": {
+   "answer": "bunjaegi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-468": {
+   "answer": "jokbo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Jokbo",
+   "target": "Genealogy book#Korea"
+  },
+  "ko-469": {
+   "answer": "hojeok",
+   "title": "Hoju",
+   "url": "https://en.wikipedia.org/wiki/Hoju",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Hojeok"
+  },
+  "ko-470": {
+   "answer": "Great Ming Code",
+   "title": "Great Ming Code",
+   "url": "https://en.wikipedia.org/wiki/Great_Ming_Code",
    "via": "glossary",
    "status": "ok"
   }

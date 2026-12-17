@@ -15908,7 +15908,17 @@ window.GLOSSARY = {
 "Seongjong_of_Joseon": "",
 "Gukjo_oryeui": "",
 "Dongmunseon": "",
-"Hungu_(Korean_political_faction)": ""
+"Hungu_(Korean_political_faction)": "",
+"Bunjaegi": "",
+"Family_Rituals": "",
+"Great_Ming_Code": "",
+"Hojeok": "",
+"Hyanggyo": "",
+"Jesa": "",
+"Jokbo": "",
+"Naehun": "",
+"Seowon": "",
+"Sungkyunkwan": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -34235,7 +34245,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Seongjong_of_Joseon": ["Seongjong of Joseon","King Seongjong of Joseon"],
 "Gukjo_oryeui": ["Gukjo oryeui","Kukcho oryeŭi"],
 "Dongmunseon": ["Dongmunseon","Tongmunsŏn"],
-"Hungu_(Korean_political_faction)": ["Hungu","Hungu faction","Hungupa"]
+"Hungu_(Korean_political_faction)": ["Hungu","Hungu faction","Hungupa"],
+"Bunjaegi": ["bunjaegi"],
+"Family_Rituals": ["Zhuzi jiali","Juja garye"],
+"Great_Ming_Code": ["Da Ming lü","Daemyeongnyul"],
+"Hojeok": ["hojeok"],
+"Hyanggyo": ["hyanggyo"],
+"Jesa": ["jesa"],
+"Jokbo": ["jokbo","chokpo"],
+"Naehun": ["Instructions for the Inner Quarters"],
+"Seowon": ["seowon"],
+"Sungkyunkwan": ["Seonggyungwan"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50493,7 +50513,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Seongjong_of_Joseon": ["person","ruler","politics","history","korea","joseon"],
 "Gukjo_oryeui": ["text","religion","politics","history","korea","joseon"],
 "Dongmunseon": ["text","literature","history","korea","joseon"],
-"Hungu_(Korean_political_faction)": ["group","politics","history","korea","joseon"]
+"Hungu_(Korean_political_faction)": ["group","politics","history","korea","joseon"],
+"Bunjaegi": ["text","law","history","korea","joseon","family"],
+"Family_Rituals": ["text","religion","history","china","korea","confucianism"],
+"Great_Ming_Code": ["text","law","history","china","ming"],
+"Hojeok": ["institution","government","history","korea","joseon","family"],
+"Hyanggyo": ["institution","education","history","korea","joseon","confucianism"],
+"Jesa": ["practice","religion","history","korea","confucianism","family"],
+"Jokbo": ["text","society","history","korea","joseon","family"],
+"Naehun": ["text","literature","history","korea","joseon","women"],
+"Seowon": ["institution","education","history","korea","joseon","confucianism"],
+"Sungkyunkwan": ["institution","education","history","korea","joseon","confucianism"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

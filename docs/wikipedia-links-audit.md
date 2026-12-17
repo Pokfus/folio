@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9895 | the title is the article |
+| `ok` | 9900 | the title is the article |
 | `redirect-variant` | 542 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 954 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 956 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 205 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 206 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 161 | only a disambiguation page; no link could be chosen |
-| `none` | 1116 | nothing matched; no link |
+| `none` | 1118 | nothing matched; no link |
 
-**11527 of 13015 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11534 of 13025 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (954)
+## Redirected to a differently named article — check each (956)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -558,6 +558,8 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-445` **Sayuksin** → [Six martyred ministers](https://en.wikipedia.org/wiki/Six_martyred_ministers) (from `Sayuksin`)
 - `ko-446` **Gyeongguk daejeon** → [Kyŏngguk taejŏn](https://en.wikipedia.org/wiki/Ky%C5%8Fngguk_taej%C5%8Fn) (from `Gyeongguk daejeon`)
 - `ko-456` **jungin** → [Chungin](https://en.wikipedia.org/wiki/Chungin) (from `Jungin`)
+- `ko-461` **Sungkyunkwan** → [Sŏnggyun'gwan](https://en.wikipedia.org/wiki/S%C5%8Fnggyun'gwan) (from `Sungkyunkwan`)
+- `ko-469` **hojeok** → [Hoju](https://en.wikipedia.org/wiki/Hoju) (from `Hojeok`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -1314,7 +1316,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (205)
+## Section redirects — no dedicated page (206)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1416,6 +1418,7 @@ Wikipedia treats these as part of another article. No link.
 - `ko-102` **Five Classics** — `Five Classics` only redirects into `Four Books and Five Classics#Five Classics`
 - `ko-256` **Hwaeom** — `Hwaeom` only redirects into `Huayan#Korean Hwaŏm`
 - `ko-460` **Four Books** — `Four Books` only redirects into `Four Books and Five Classics#Four Books`
+- `ko-468` **jokbo** — `Jokbo` only redirects into `Genealogy book#Korea`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
@@ -1524,7 +1527,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1116)
+## No article found (1118)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2315,6 +2318,8 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-455` **yangcheon system** — search suggests `Anyangcheon-ro`, `Mok-dong`, `Seoul Broadcasting System`, `Demographics of South Korea`, `Seoul City Route 90`
 - `ko-458` **sanobi** — search suggests `Nobi`, `Society of Joseon`
 - `ko-459` **mungwa** — search suggests `Education in Joseon`, `Joo Ho-jin`, `Hwang Sin`, `Pak Yŏn`, `Chingbirok`
+- `ko-465` **Family Rituals** — search suggests `Korean shamanism`, `Korean folklore`, `Jesa`, `List of Korean traditional festivals`, `Doljanchi`
+- `ko-467` **bunjaegi**
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
