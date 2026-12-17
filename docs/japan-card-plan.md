@@ -955,19 +955,19 @@ that comes to hand.
     jp-508  Kokugaku
     jp-509  Motoori Norinaga
     jp-510  Rangaku
-    jp-511  Sugita Genpaku and the Kaitai Shinsho
-    jp-512  Science in Tokugawa Japan
+    jp-511  Kaitai Shinsho
+    jp-512  Wasan
     jp-513  Hiraga Gennai
     jp-514  Bushidō
-    jp-515  Hagakure and the making of the samurai code
+    jp-515  Hagakure
 
 ### The end of the shogunate — `jp-late-tokugawa`
 
-    jp-516  The crisis of the late Tokugawa order
+    jp-516  Bakumatsu
     jp-517  Kansei Reforms
     jp-518  Tenpō Reforms
     jp-519  Mizuno Tadakuni
-    jp-520  Foreign ships in Japanese waters
+    jp-520  Phaeton incident
     jp-521  Morrison incident
     jp-522  First Opium War
     jp-523  Perry Expedition

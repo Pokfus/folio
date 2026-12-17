@@ -13061,7 +13061,17 @@ window.CARD_DATA = [
 {"id":"jp-577","num":"577","category":"Japan · History","question":"Assembled in Meiji Japan from French and German models, the <span class=\"blank\">_____</span> of constitution, civil, commercial and criminal law and civil and criminal procedure still form the frame of Japanese law.","answer":"Six Codes","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Penal Code</span><span class=\"dt-v\">1880</span><span class=\"dt-k\">Civil Code</span><span class=\"dt-v\">1898</span><span class=\"dt-k\">Commercial Code</span><span class=\"dt-v\">1899</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Six Codes","tags":["concept","history","japan","meiji","law"],"difficulty":5},
 {"id":"jp-578","num":"578","category":"Japan · History","question":"Drafted anew after a bitter campaign had postponed an earlier French-style code, the <span class=\"blank\">_____</span> gave Japan a modern law of property and contract alongside a patriarchal household system.","answer":"Meiji Civil Code","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Promulgated</span><span class=\"dt-v\">1896 – 1898</span><span class=\"dt-k\">In force</span><span class=\"dt-v\">16 July 1898</span><span class=\"dt-k\">Family revised</span><span class=\"dt-v\">1947</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Meiji Civil Code","tags":["text","history","japan","meiji","law","family"],"difficulty":4},
 {"id":"jp-579","num":"579","category":"Japan · History","question":"Japan’s stem household, the <span class=\"blank\">_____</span>, was written into the Meiji Civil Code as a group under a head who controlled members’ marriages and passed headship and property to one heir.","answer":"ie","answerDate":"","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"ie","tags":["institution","history","japan","meiji","law","family"],"difficulty":4},
-{"id":"jp-580","num":"580","category":"Japan · History","question":"Created under Ōkubo Toshimichi, the <span class=\"blank\">_____</span> ran Japan’s police, directed its prefectural governors and supervised local government until its abolition after the Second World War.","answer":"Home Ministry","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Founded</span><span class=\"dt-v\">November 1873</span><span class=\"dt-k\">Local codes</span><span class=\"dt-v\">1888</span><span class=\"dt-k\">Abolished</span><span class=\"dt-v\">31 December 1947</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Home Ministry","tags":["institution","history","japan","meiji","politics","police"],"difficulty":4}
+{"id":"jp-580","num":"580","category":"Japan · History","question":"Created under Ōkubo Toshimichi, the <span class=\"blank\">_____</span> ran Japan’s police, directed its prefectural governors and supervised local government until its abolition after the Second World War.","answer":"Home Ministry","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Founded</span><span class=\"dt-v\">November 1873</span><span class=\"dt-k\">Local codes</span><span class=\"dt-v\">1888</span><span class=\"dt-k\">Abolished</span><span class=\"dt-v\">31 December 1947</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Home Ministry","tags":["institution","history","japan","meiji","politics","police"],"difficulty":4},
+{"id":"jp-511","num":"511","category":"Japan · History","question":"Translated from a Dutch version of a German anatomy by Sugita Genpaku, Maeno Ryōtaku and their colleagues, the <span class=\"blank\">_____</span> was the first Western anatomical textbook rendered into Japanese.","answer":"Kaitai Shinsho","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Dissection</span><span class=\"dt-v\">1771</span><span class=\"dt-k\">Published</span><span class=\"dt-v\">1774</span><span class=\"dt-k\">Sugita’s memoir</span><span class=\"dt-v\">1815</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Kaitai Shinsho","tags":["text","history","japan","edo","medicine","science"],"difficulty":4},
+{"id":"jp-512","num":"512","category":"Japan · History","question":"Worked on the abacus and with counting rods, traded as puzzles in books and hung on votive tablets at shrines, <span class=\"blank\">_____</span> was the native mathematics that flourished in Tokugawa Japan.","answer":"wasan","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Jinkōki</span><span class=\"dt-v\">1627</span><span class=\"dt-k\">Chinese algebra</span><span class=\"dt-v\">1658</span><span class=\"dt-k\">Hatsubi sanpō</span><span class=\"dt-v\">1674</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"wasan","tags":["practice","history","japan","edo","science","mathematics"],"difficulty":4},
+{"id":"jp-513","num":"513","category":"Japan · History","question":"Son of a foot soldier in Sanuki, the naturalist, inventor and comic writer <span class=\"blank\">_____</span> staged fairs of natural products in Edo, wove asbestos cloth and rebuilt a Dutch electrostatic generator.","answer":"Hiraga Gennai","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Birth</span><span class=\"dt-v\">1728</span><span class=\"dt-v dt-sub\">Sanuki Province</span><span class=\"dt-k\">Active in Edo</span><span class=\"dt-v\">1763 – 1779</span><span class=\"dt-k\">Erekiteru</span><span class=\"dt-v\">1776 (age 47–48)</span><span class=\"dt-k\">Death</span><span class=\"dt-v\">24 January 1780 (age 51–52)</span><span class=\"dt-v dt-sub\">Edo</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Hiraga Gennai","tags":["person","history","japan","edo","science","literature"],"difficulty":4},
+{"id":"jp-514","num":"514","category":"Japan · History","question":"Popularised by Nitobe Inazō’s English book of that name, <span class=\"blank\">_____</span>, the ‘way of the warrior’, was presented as an ancient samurai code but spread widely only in modern Japan.","answer":"bushidō","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Ozaki’s article</span><span class=\"dt-v\">1891</span><span class=\"dt-k\">Nitobe’s book</span><span class=\"dt-v\">1899</span><span class=\"dt-k\">Boom peaks</span><span class=\"dt-v\">1904 – 1905</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"bushidō","tags":["concept","history","japan","meiji","edo","society"],"difficulty":2},
+{"id":"jp-515","num":"515","category":"Japan · History","question":"Dictated by the Saga retainer Yamamoto Tsunetomo after his lord’s death, the <span class=\"blank\">_____</span> holds that the way of the warrior is found in death, yet stayed almost unknown until modern times.","answer":"Hagakure","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Dictation begun</span><span class=\"dt-v\">1710</span><span class=\"dt-k\">Completed</span><span class=\"dt-v\">1716</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Hagakure","tags":["text","history","japan","edo","philosophy","society"],"difficulty":5},
+{"id":"jp-516","num":"516","category":"Japan · History","question":"Marked by famine and revolt at home and by Western warships off the coast, the <span class=\"blank\">_____</span> was the final, turbulent stage of Tokugawa rule that ended in the return of power to the emperor.","answer":"Bakumatsu","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Perry arrives</span><span class=\"dt-v\">1853</span><span class=\"dt-k\">Opening</span><span class=\"dt-v\">1854</span><span class=\"dt-k\">Trade treaty</span><span class=\"dt-v\">1858</span><span class=\"dt-k\">Return of power</span><span class=\"dt-v\">1867</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Bakumatsu","tags":["era","history","japan","edo","politics","foreign-relations"],"difficulty":3},
+{"id":"jp-517","num":"517","category":"Japan · History","question":"Led by the senior councillor Matsudaira Sadanobu, the <span class=\"blank\">_____</span> answered famine and riot with austerity, debt relief for samurai, granaries and an official Neo-Confucian orthodoxy.","answer":"Kansei Reforms","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Reforms begin</span><span class=\"dt-v\">1787</span><span class=\"dt-k\">Orthodoxy edict</span><span class=\"dt-v\">1790</span><span class=\"dt-k\">Sadanobu falls</span><span class=\"dt-v\">1793</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Kansei Reforms","tags":["event","history","japan","edo","politics","economy"],"difficulty":4},
+{"id":"jp-518","num":"518","category":"Japan · History","question":"Driven by the senior councillor Mizuno Tadakuni, the <span class=\"blank\">_____</span> tried to save the shogunate by dissolving merchant guilds, banning luxuries and moving Edo’s kabuki theatres to the city’s edge.","answer":"Tenpō Reforms","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Reforms</span><span class=\"dt-v\">1841 – 1843</span><span class=\"dt-k\">Ship order eased</span><span class=\"dt-v\">1842</span><span class=\"dt-k\">Guilds restored</span><span class=\"dt-v\">1851</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Tenpō Reforms","tags":["event","history","japan","edo","politics","economy"],"difficulty":4},
+{"id":"jp-519","num":"519","category":"Japan · History","question":"As chief senior councillor under the shogun Tokugawa Ieyoshi, <span class=\"blank\">_____</span> drove the Tenpō Reforms, dissolving merchant guilds, banning luxuries and moving Edo’s theatres, before his fall in disgrace.","answer":"Mizuno Tadakuni","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Birth</span><span class=\"dt-v\">19 July 1794</span><span class=\"dt-v dt-sub\">Edo</span><span class=\"dt-k\">Councillor</span><span class=\"dt-v\">1834 – 1845</span><span class=\"dt-k\">Tenpō Reforms</span><span class=\"dt-v\">1841 (age 46–47)</span><span class=\"dt-k\">Death</span><span class=\"dt-v\">12 March 1851 (age 56)</span><span class=\"dt-v dt-sub\">Edo</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Mizuno Tadakuni","tags":["person","history","japan","edo","politics"],"difficulty":4},
+{"id":"jp-520","num":"520","category":"Japan · History","question":"Flying Dutch colours, a British frigate entered Nagasaki harbour, seized two Dutch hostages and extorted supplies, driving the magistrate to suicide, in the <span class=\"blank\">_____</span> that alarmed the shogunate.","answer":"Phaeton incident","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Entered Nagasaki</span><span class=\"dt-v\">4 October 1808</span><span class=\"dt-k\">Expulsion edict</span><span class=\"dt-v\">1825</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Phaeton incident","tags":["event","history","japan","edo","foreign-relations","military"],"difficulty":5}
 ];
 
 window.COLLECTION_TREE = {
@@ -23269,7 +23279,7 @@ window.COLLECTION_TREE = {
     {
       "id": "japan",
       "title": "Japan",
-      "total": 570,
+      "total": 580,
       "children": [
         {
           "id": "jp-early",
@@ -23723,7 +23733,9 @@ window.COLLECTION_TREE = {
                 "jp-342",
                 "jp-343",
                 "jp-344",
-                "jp-345"
+                "jp-345",
+                "jp-514",
+                "jp-515"
               ]
             },
             {
@@ -23930,7 +23942,12 @@ window.COLLECTION_TREE = {
                 "jp-507",
                 "jp-508",
                 "jp-509",
-                "jp-510"
+                "jp-510",
+                "jp-511",
+                "jp-512",
+                "jp-513",
+                "jp-514",
+                "jp-515"
               ]
             },
             {
@@ -23957,7 +23974,12 @@ window.COLLECTION_TREE = {
                 "jp-537",
                 "jp-538",
                 "jp-539",
-                "jp-540"
+                "jp-540",
+                "jp-516",
+                "jp-517",
+                "jp-518",
+                "jp-519",
+                "jp-520"
               ]
             }
           ]

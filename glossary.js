@@ -15942,7 +15942,17 @@ window.GLOSSARY = {
 "Civil_Code_of_Japan": "",
 "Ie_(Japanese_family_system)": "",
 "Home_Ministry": "",
-"Conscription_Ordinance": ""
+"Conscription_Ordinance": "",
+"Kaitai_Shinsho": "",
+"Japanese_mathematics": "",
+"Hiraga_Gennai": "",
+"Bushido": "",
+"Hagakure": "",
+"Bakumatsu": "",
+"Kansei_Reforms": "",
+"Tenpō_Reforms": "",
+"Mizuno_Tadakuni": "",
+"Nagasaki_Harbour_Incident": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -34327,7 +34337,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Civil_Code_of_Japan": ["Meiji Civil Code","Meiji civil code","Japanese Civil Code"],
 "Ie_(Japanese_family_system)": ["Ie","ie system","ie seido","Japanese family system"],
 "Home_Ministry": ["Naimushō","Naimusho","Ministry of Home Affairs","Home Ministry of Japan"],
-"Conscription_Ordinance": ["Conscription Ordinance","Chōheirei","Choheirei","Meiji conscription"]
+"Conscription_Ordinance": ["Conscription Ordinance","Chōheirei","Choheirei","Meiji conscription"],
+"Kaitai_Shinsho": ["Kaitai Shinsho","Kaitai shinsho"],
+"Japanese_mathematics": ["wasan","Wasan","Japanese mathematics"],
+"Hiraga_Gennai": ["Hiraga Gennai"],
+"Bushido": ["bushidō","Bushidō","bushido"],
+"Hagakure": ["Hagakure","Hagakure kikigaki"],
+"Bakumatsu": ["Bakumatsu","Bakumatsu period"],
+"Kansei_Reforms": ["Kansei Reforms","Kansei reforms","Kansei Reform"],
+"Tenpō_Reforms": ["Tenpō Reforms","Tenpo Reforms","Tempō Reforms","Tempo Reforms"],
+"Mizuno_Tadakuni": ["Mizuno Tadakuni"],
+"Nagasaki_Harbour_Incident": ["Phaeton incident","Nagasaki Harbour Incident"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50625,7 +50645,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Civil_Code_of_Japan": ["text","law","family","japan","meiji"],
 "Ie_(Japanese_family_system)": ["institution","family","law","japan","meiji"],
 "Home_Ministry": ["institution","politics","police","japan","meiji"],
-"Conscription_Ordinance": ["law","warfare","history","japan","19th century"]
+"Conscription_Ordinance": ["law","warfare","history","japan","19th century"],
+"Kaitai_Shinsho": ["text","medicine","science","japan","edo"],
+"Japanese_mathematics": ["practice","science","mathematics","japan","edo"],
+"Hiraga_Gennai": ["person","science","literature","japan","edo"],
+"Bushido": ["concept","society","japan","meiji"],
+"Hagakure": ["text","philosophy","society","japan","edo"],
+"Bakumatsu": ["era","politics","japan","edo"],
+"Kansei_Reforms": ["event","politics","economy","japan","edo"],
+"Tenpō_Reforms": ["event","politics","economy","japan","edo"],
+"Mizuno_Tadakuni": ["person","politics","japan","edo"],
+"Nagasaki_Harbour_Incident": ["event","foreign-relations","japan","edo"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
