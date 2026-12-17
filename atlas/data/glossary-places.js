@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8dde68efdb4d4a44","counts":{"terms":1777,"points":1541,"countries":236,"windows":2689,"faces":457,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"34977a5edf88e3c0","counts":{"terms":1777,"points":1541,"countries":236,"windows":2695,"faces":457,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2338,6 +2338,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8dde68efdb4d4a44","counts":
 "Deccan_Plateau":[77,15,"coord",0,0,0],
 "Deir_el-Bahari":[32.608,25.738,"site",0,0,0],
 "Deir_el-Medina":[32.601,25.728,"coord",0,0,0],
+"Dejima":[129.873,32.743,"coord",0,0,0],
 "Delaware_(state)":[-75.411,38.866,"admin1","adm1:usa:us-de",0,40,-75.789,38.453,-75.044,39.838],
 "Delaware_River":[-75.529,39.433,"river",0,0,0],
 "Delhi":[77.228,28.672,"city",0,0,0],
@@ -2409,6 +2410,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8dde68efdb4d4a44","counts":
 "Eboracum":[-1.081,53.962,"site",0,0,0],
 "Echizen_Province":[136.333,36,"region",0,0,0],
 "Ecuador":[-78.19,-1.26,"country","adm0:ecu",0,4.17,-91.67,-5.01,-75.23,1.43],
+"Edo":[139.774,35.684,"coord",0,0,0],
 "Egesta":[12.832,37.941,"coord",0,0,0],
 "Egypt":[29.45,26.19,"country","adm0:egy",0,6.29,24.69,21.99,36.9,31.66],
 "Ehime_Prefecture":[132.924,33.773,"admin1","adm1:jpn:jp-38",0,40,132.011,32.889,133.669,34.295],
@@ -3241,6 +3243,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8dde68efdb4d4a44","counts":
 "Military_Gallery_of_the_Winter_Palace":[30.314,59.941,"coord",0,0,0],
 "Milliarium_Aureum":[12.481,41.898,"coord",0,0,0],
 "Milwaukee":[-87.922,43.055,"city",0,0,0],
+"Mimizuka":[135.77,34.992,"coord",0,0,0],
 "Min_River_(Sichuan)":[103.605,31.002,"coord",0,0,0],
 "Mindanao":[125,8,"coord",0,0,0],
 "Ming_dynasty":[112.754,36.928,"polity","pol:ming",1422,1.63,90.36,16.016,141.525,53.192],
@@ -4245,6 +4248,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8dde68efdb4d4a44","counts":
 "Tyumen_Oblast":[68.519,57.264,"admin1","adm1:rus:ru-tyu",0,12.36,64.827,55.132,75.159,59.989],
 "Tórshavn":[-6.771,62.01,"town",0,0,0],
 "Tōdai-ji":[135.805,34.685,"coord",0,0,0],
+"Tōjin_yashiki":[129.874,32.745,"coord",0,0,0],
 "Udmurtia":[52.796,57.343,"admin1","adm1:rus:ru-ud",0,25.5,51.116,55.857,54.4,58.544],
 "Ufa":[56.038,54.792,"city",0,0,0],
 "Uganda":[32.95,1.97,"country","adm0:uga",0,12.04,29.55,-1.47,35.01,4.22],
@@ -4340,6 +4344,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8dde68efdb4d4a44","counts":
 "Wadi_Kubbaniya":[32.785,24.093,"site",0,0,0],
 "Wadi_Maghareh":[33.45,29.033,"site",0,0,0],
 "Wadi_el-Hudi":[33.131,23.962,"coord",0,0,0],
+"Waegwan_(enclave)":[129.075,35.18,"coord",0,0,0],
 "Wah-Sut":[31.919,26.185,"coord",0,0,0],
 "Wakamiya_Ōji":[139.55,35.316,"region",0,0,0],
 "Wake_Island":[166.636,19.303,"island",0,0,0],
@@ -4437,6 +4442,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8dde68efdb4d4a44","counts":
 "Yinxu":[114.319,36.123,"site",0,0,0],
 "Yokohama":[139.602,35.431,"city",0,0,0],
 "York":[-1.083,53.95,"city",0,0,0],
+"Yoshiwara":[139.795,35.724,"coord",0,0,0],
 "Yoshkar-Ola":[47.875,56.635,"town",0,0,0],
 "Ypres":[2.885,50.851,"city",0,0,0],
 "Yuan_dynasty":[106.016,43.469,"polity","pol:yuan",1352,1.42,78.458,18.222,141.525,61.548],
