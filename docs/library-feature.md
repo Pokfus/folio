@@ -1482,6 +1482,16 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   *The Principles of Psychology* (James, Dec 2026; the 20 figures of chapter II, 19 files — the only figures cropped on
   Commons, from the 1890 volume I scan). Placed by Gutenberg's layout of the same plates; one book `pageWidth` (1,600)
   measured on pp. 14–33 of the djvu.
+  *Candide* (Voltaire, Dec 2026; all 26 of Paul Klee's drawings in the Pantheon printing the text follows, whose title
+  page promises "twenty-six illustrations by Paul Klee"). The Commons files the Wikisource transcription shows, every one
+  cut from the scan it proofreads (IA `candide00volt_1`), public domain (Klee died in 1940; the drawings were first
+  published in 1920). The Index's `Page:` wikitext gave each picture's place: 23 are HEADPIECES above a chapter's head,
+  so, as in Aesop, each goes after ¶1, the nearer boundary going forward; the chapter IV tempest follows the chapter's
+  last paragraph; the Oreillons (XVI, 449 of 825 characters into ¶12) and the curtained bed (XXII, 368 of 474 into ¶73)
+  go to their paragraphs' nearer ends. Nothing is printed under them, so label and caption are empty and each `alt`
+  says only what the drawing shows; the text never names one. No `pageWidth`: each drawing is about as wide as the
+  measure on its scan page. Nothing left out. The earlier note that Candide's pictures were "decorative" was a reason
+  to choose other books first, not a reason to leave them out: they are the printing's own.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.

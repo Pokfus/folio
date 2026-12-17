@@ -26528,8 +26528,9 @@ const BOOKS = {
        plainly: a search of Stanford's Copyright Renewal Database for "Candide" (Nov 2026) returns renewals for the
        translations of Aldington/Kent, Bair, Torrey, Block and Crocker, and none for Thornton's revision, Everyman's
        Library or this Pantheon printing. Thornton's dates are not known, so no life-plus-seventy claim is made. The
-       pages are validated (Index `Progress=T`, February 2026). Klee's pictures are not taken: the Library is text only,
-       and Klee died in 1940.
+       pages are validated (Index `Progress=T`, February 2026). Klee's pictures are not taken into the text; they
+       stand beside it (Dec 2026), from the Commons files cut from this scan: .claude/book-figures.json. Klee died in
+       1940 and the drawings were first published in 1920, so they are public domain.
 
        ---------- WHAT IS TAKEN ----------
        The thirty chapters, one wiki page each, titled from the contents page (djvu pp. 9–10). Nothing else is in
@@ -26551,7 +26552,8 @@ const BOOKS = {
       "renewal of its copyright, or of Thornton's revision, appears in the US copyright renewal records, so " +
       "Folio treats it as public domain in the United States. Thornton's dates are unknown, so no claim is made " +
       "for countries where copyright runs for a life plus seventy years. The text is the validated Wikisource " +
-      "transcription; Paul Klee's illustrations are not reproduced.",
+      "transcription. Paul Klee's 26 illustrations, first published in 1920 (Klee died in 1940), are shown beside " +
+      "it from scans of this printing on Wikimedia Commons.",
     sourceName: "Wikisource",
     sourceUrl: "https://en.wikisource.org/wiki/Candide",
 
@@ -26592,8 +26594,10 @@ const BOOKS = {
         "Tobias Smollett, who brought out an English edition of Voltaire's works in the 1760s, as revised by " +
         "James Thornton for Everyman's Library. It keeps eighteenth-century English forms of the names — " +
         "Cunegund for Cunégonde, Pacquette for Paquette — and the chapter titles are the edition's own. This " +
-        "printing, by Pantheon Books of New York, carries Paul Klee's illustrations, which are not included: " +
-        "the Library is text only. Beside it stands the French, in Louis Moland's edition of Voltaire's works " +
+        "printing, by Pantheon Books of New York, carries Paul Klee's 26 drawings, and all of them are shown: " +
+        "one heads each of 23 chapters, set here after its first paragraph, and three stand inside the text, in " +
+        "chapters IV, XVI and XXII, where the printed page has them. None carries a caption. " +
+        "Beside the English stands the French, in Louis Moland's edition of Voltaire's works " +
         "(Garnier, Paris, 1877), paired chapter by chapter, since neither numbers anything smaller; its " +
         "editors' notes are left out.",
     ],

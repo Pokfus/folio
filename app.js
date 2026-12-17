@@ -19312,7 +19312,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         "renewal of its copyright, or of Thornton's revision, appears in the US copyright renewal records, so " +
         "Folio treats it as public domain in the United States. Thornton's dates are unknown, so no claim is made " +
         "for countries where copyright runs for a life plus seventy years. The text is the validated Wikisource " +
-        "transcription; Paul Klee's illustrations are not reproduced.",
+        "transcription. Paul Klee's 26 illustrations, first published in 1920 (Klee died in 1940), are shown beside " +
+        "it from scans of this printing on Wikimedia Commons.",
       sourceName: "Wikisource",
       sourceUrl: "https://en.wikisource.org/wiki/Candide",
       /* Paired on the CHAPTER, as The Prince is: neither column numbers anything smaller. The French is Louis
@@ -19322,6 +19323,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       chapterWord: "Chapter",
       count: 30,
       total: 30,
+      /* Klee's 26 drawings in this printing, back beside the chapters (Dec 2026): books/figures/<id>.js, from
+         .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* WHAT THE GLOSSARY MUST NOT LINK — swept against the rendered page of the front matter and all 30 chapters
          (every `.ttip`, Nov 2026). Voltaire's BULGARIANS are a fictional army, not the country; the PANTHEON of the
          front matter is the New York publisher; RALEIGH is Sir Walter, not the city; MILO is the island of Melos,
