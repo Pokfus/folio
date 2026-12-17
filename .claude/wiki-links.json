@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-11T08:29Z",
+ "generated": "2026-12-17T04:25Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9760,
+  "ok": 9779,
   "redirect-broader": 924,
-  "redirect-variant": 531,
+  "redirect-variant": 532,
   "section-redirect": 203,
   "disambiguation": 160,
   "none": 1037,
-  "disambig-resolved": 121,
+  "disambig-resolved": 127,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -99398,6 +99398,201 @@
    "answer": "Fukushima",
    "title": "Fukushima (city)",
    "url": "https://en.wikipedia.org/wiki/Fukushima_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-522": {
+   "answer": "Tsu",
+   "title": "Tsu, Mie",
+   "url": "https://en.wikipedia.org/wiki/Tsu,_Mie",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-523": {
+   "answer": "Kumamoto",
+   "title": "Kumamoto",
+   "url": "https://en.wikipedia.org/wiki/Kumamoto",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-524": {
+   "answer": "Kagoshima",
+   "title": "Kagoshima",
+   "url": "https://en.wikipedia.org/wiki/Kagoshima",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-525": {
+   "answer": "Naha",
+   "title": "Naha",
+   "url": "https://en.wikipedia.org/wiki/Naha",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-526": {
+   "answer": "Ōtsu",
+   "title": "Ōtsu",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Ctsu",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-527": {
+   "answer": "Yamaguchi",
+   "title": "Yamaguchi (city)",
+   "url": "https://en.wikipedia.org/wiki/Yamaguchi_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-528": {
+   "answer": "Matsuyama",
+   "title": "Matsuyama",
+   "url": "https://en.wikipedia.org/wiki/Matsuyama",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-529": {
+   "answer": "Nara",
+   "title": "Nara (city)",
+   "url": "https://en.wikipedia.org/wiki/Nara_(city)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-530": {
+   "answer": "Nagasaki",
+   "title": "Nagasaki",
+   "url": "https://en.wikipedia.org/wiki/Nagasaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "gjp-531": {
+   "answer": "Aomori",
+   "title": "Aomori",
+   "url": "https://en.wikipedia.org/wiki/Aomori",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-532": {
+   "answer": "Morioka",
+   "title": "Morioka",
+   "url": "https://en.wikipedia.org/wiki/Morioka",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-533": {
+   "answer": "Kanazawa",
+   "title": "Kanazawa",
+   "url": "https://en.wikipedia.org/wiki/Kanazawa",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-534": {
+   "answer": "Ōita",
+   "title": "Ōita (city)",
+   "url": "https://en.wikipedia.org/wiki/Ōita_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-535": {
+   "answer": "Miyazaki",
+   "title": "Miyazaki (city)",
+   "url": "https://en.wikipedia.org/wiki/Miyazaki_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-536": {
+   "answer": "Yamagata",
+   "title": "Yamagata, Yamagata",
+   "url": "https://en.wikipedia.org/wiki/Yamagata,_Yamagata",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-537": {
+   "answer": "Toyama",
+   "title": "Toyama (city)",
+   "url": "https://en.wikipedia.org/wiki/Toyama_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-538": {
+   "answer": "Akita",
+   "title": "Akita (city)",
+   "url": "https://en.wikipedia.org/wiki/Akita_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-539": {
+   "answer": "Takamatsu",
+   "title": "Takamatsu",
+   "url": "https://en.wikipedia.org/wiki/Takamatsu",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-540": {
+   "answer": "Wakayama",
+   "title": "Wakayama (city)",
+   "url": "https://en.wikipedia.org/wiki/Wakayama_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-541": {
+   "answer": "Saga",
+   "title": "Saga (city)",
+   "url": "https://en.wikipedia.org/wiki/Saga_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-542": {
+   "answer": "Kōfu",
+   "title": "Kōfu",
+   "url": "https://en.wikipedia.org/wiki/K%C5%8Dfu",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-543": {
+   "answer": "Fukui",
+   "title": "Fukui (city)",
+   "url": "https://en.wikipedia.org/wiki/Fukui_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-544": {
+   "answer": "Tokushima",
+   "title": "Tokushima (city)",
+   "url": "https://en.wikipedia.org/wiki/Tokushima_(city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-545": {
+   "answer": "Kōchi",
+   "title": "Kōchi, Kōchi",
+   "url": "https://en.wikipedia.org/wiki/Kōchi,_Kōchi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "gjp-546": {
+   "answer": "Matsue",
+   "title": "Matsue",
+   "url": "https://en.wikipedia.org/wiki/Matsue",
+   "via": "answer",
+   "status": "ok"
+  },
+  "gjp-547": {
+   "answer": "Tottori",
+   "title": "Tottori (city)",
+   "url": "https://en.wikipedia.org/wiki/Tottori_(city)",
    "via": "manual",
    "status": "ok",
    "manual": true

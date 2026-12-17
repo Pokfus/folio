@@ -15652,7 +15652,31 @@ window.GLOSSARY = {
 "Briseis": "",
 "Paris_(mythology)": "",
 "Andromache": "",
-"Gaius_Flavius_Fimbria": ""
+"Gaius_Flavius_Fimbria": "",
+"Tsu,_Mie": "",
+"Kumamoto": "",
+"Kagoshima": "",
+"Naha": "",
+"Ōtsu": "",
+"Yamaguchi_(city)": "",
+"Matsuyama": "",
+"Aomori": "",
+"Morioka": "",
+"Kanazawa": "",
+"Ōita_(city)": "",
+"Miyazaki_(city)": "",
+"Yamagata,_Yamagata": "",
+"Toyama_(city)": "",
+"Akita_(city)": "",
+"Takamatsu": "",
+"Wakayama_(city)": "",
+"Saga_(city)": "",
+"Kōfu": "",
+"Fukui_(city)": "",
+"Tokushima_(city)": "",
+"Kōchi,_Kōchi": "",
+"Matsue": "",
+"Tottori_(city)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -27854,7 +27878,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kana": ["hiragana","katakana"],
 "Khabur_(Euphrates)": ["Habor","Khabur","Khabur River"],
 "Kingdom_of_Judah": ["Judah"],
-"Kumamoto_Prefecture": ["Kumamoto"],
+"Kumamoto_Prefecture": ["Kumamoto Prefecture"],
 "Little_Turtle": ["Mihšihkinaahkwa","Michikinakoua","Michikinikwa"],
 "Moraviantown": ["Fairfield","Fairfield on the Thames"],
 "Paektu_Mountain": ["Mount Baekdu","Baekdusan","Changbai Mountain","Mount Paektu"],
@@ -33611,7 +33635,22 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Archytas": ["Archytas of Tarentum"],
 "Peace_of_Philocrates": ["Peace of Philocrates"],
 "Paris_(mythology)": ["Alexandros"],
-"Gaius_Flavius_Fimbria": ["Fimbria"]
+"Gaius_Flavius_Fimbria": ["Fimbria"],
+"Tsu,_Mie": ["Tsu"],
+"Ōtsu": ["Otsu"],
+"Yamaguchi_(city)": ["Yamaguchi"],
+"Ōita_(city)": ["Ōita","Oita"],
+"Miyazaki_(city)": ["Miyazaki"],
+"Yamagata,_Yamagata": ["Yamagata"],
+"Toyama_(city)": ["Toyama"],
+"Akita_(city)": ["Akita"],
+"Wakayama_(city)": ["Wakayama"],
+"Saga_(city)": ["Saga"],
+"Kōfu": ["Kofu"],
+"Fukui_(city)": ["Fukui"],
+"Tokushima_(city)": ["Tokushima"],
+"Kōchi,_Kōchi": ["Kōchi"],
+"Tottori_(city)": ["Tottori"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -33955,7 +33994,9 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Yari": true,
 "Tanegashima_(gun)": true,
 "Nanbanjin": true,
-"Kish_(Sumer)": true
+"Kish_(Sumer)": true,
+"Tsu,_Mie": true,
+"Saga_(city)": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -49611,7 +49652,31 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Briseis": ["person","mythology","greece","troy","literature"],
 "Paris_(mythology)": ["person","mythology","greece","troy","literature"],
 "Andromache": ["person","mythology","greece","troy","literature"],
-"Gaius_Flavius_Fimbria": ["person","general","rome","warfare","history","anatolia"]
+"Gaius_Flavius_Fimbria": ["person","general","rome","warfare","history","anatolia"],
+"Tsu,_Mie": ["place","city","geography","capital","japan","kansai"],
+"Kumamoto": ["place","city","geography","capital","japan","kyushu"],
+"Kagoshima": ["place","city","geography","capital","japan","kyushu"],
+"Naha": ["place","city","geography","capital","japan","okinawa"],
+"Ōtsu": ["place","city","geography","capital","japan","kansai"],
+"Yamaguchi_(city)": ["place","city","geography","capital","japan","chugoku"],
+"Matsuyama": ["place","city","geography","capital","japan","shikoku"],
+"Aomori": ["place","city","geography","capital","japan","tohoku"],
+"Morioka": ["place","city","geography","capital","japan","tohoku"],
+"Kanazawa": ["place","city","geography","capital","japan","chubu"],
+"Ōita_(city)": ["place","city","geography","capital","japan","kyushu"],
+"Miyazaki_(city)": ["place","city","geography","capital","japan","kyushu"],
+"Yamagata,_Yamagata": ["place","city","geography","capital","japan","tohoku"],
+"Toyama_(city)": ["place","city","geography","capital","japan","chubu"],
+"Akita_(city)": ["place","city","geography","capital","japan","tohoku"],
+"Takamatsu": ["place","city","geography","capital","japan","shikoku"],
+"Wakayama_(city)": ["place","city","geography","capital","japan","kansai"],
+"Saga_(city)": ["place","city","geography","capital","japan","kyushu"],
+"Kōfu": ["place","city","geography","capital","japan","chubu"],
+"Fukui_(city)": ["place","city","geography","capital","japan","chubu"],
+"Tokushima_(city)": ["place","city","geography","capital","japan","shikoku"],
+"Kōchi,_Kōchi": ["place","city","geography","capital","japan","shikoku"],
+"Matsue": ["place","city","geography","capital","japan","chugoku"],
+"Tottori_(city)": ["place","city","geography","capital","japan","chugoku"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
