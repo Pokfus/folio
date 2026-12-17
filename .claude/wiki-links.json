@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T23:34Z",
+ "generated": "2026-12-17T23:38Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10158,
-  "redirect-broader": 976,
+  "ok": 10161,
+  "redirect-broader": 977,
   "redirect-variant": 560,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1169,
+  "none": 1175,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -104518,6 +104518,117 @@
    "via": null,
    "status": "none",
    "suggestions": []
+  },
+  "jp-711": {
+   "answer": "Korea under Japanese rule",
+   "title": "Korea under Japanese rule",
+   "url": "https://en.wikipedia.org/wiki/Korea_under_Japanese_rule",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-712": {
+   "answer": "Government-General of Korea",
+   "title": "Governor-General of Chōsen",
+   "url": "https://en.wikipedia.org/wiki/Governor-General_of_Ch%C5%8Dsen",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Government-General of Korea"
+  },
+  "jp-713": {
+   "answer": "March First Movement",
+   "title": "March First Movement",
+   "url": "https://en.wikipedia.org/wiki/March_First_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-714": {
+   "answer": "Cultural rule",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Taiwan under Japanese rule",
+    "March First Movement",
+    "Cultural Property (Japan)",
+    "Cool Japan"
+   ]
+  },
+  "jp-715": {
+   "answer": "Land Survey Project",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Surveying",
+    "Land Tax Reform",
+    "Japanese maps",
+    "Touhou Project",
+    "Geography of Japan"
+   ]
+  },
+  "jp-716": {
+   "answer": "Nippon Chisso",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Empress Masako",
+    "List of companies of Japan",
+    "German–Japanese industrial co-operation before and during World War II",
+    "Shitagau Noguchi",
+    "UBE Corporation"
+   ]
+  },
+  "jp-717": {
+   "answer": "Korean Education Ordinance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Koreans in Japan",
+    "Education in South Korea",
+    "Korean Language Society incident",
+    "Japanese influence on Korean culture"
+   ]
+  },
+  "jp-718": {
+   "answer": "Sōshi-kaimei",
+   "title": "Sōshi-kaimei",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8Dshi-kaimei",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-719": {
+   "answer": "Korean forced labour",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Forced labour",
+    "Aso Mining forced labor controversy",
+    "Hashima Island",
+    "Koreans in Japan",
+    "Korea under Japanese rule"
+   ]
+  },
+  "jp-720": {
+   "answer": "Kyōwakai",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Liberal Party (Japan, 1890)",
+    "Liberal Party (Japan, 1881)",
+    "Concordia Association"
+   ]
   }
  }
 }

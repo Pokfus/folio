@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10158 | the title is the article |
+| `ok` | 10161 | the title is the article |
 | `redirect-variant` | 560 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 976 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 977 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 208 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 162 | only a disambiguation page; no link could be chosen |
-| `none` | 1169 | nothing matched; no link |
+| `none` | 1175 | nothing matched; no link |
 
-**11830 of 13375 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11834 of 13385 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (976)
+## Redirected to a differently named article — check each (977)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -497,6 +497,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-667` **Japanese socialism** → [Socialism in the Empire of Japan](https://en.wikipedia.org/wiki/Socialism_in_the_Empire_of_Japan) (from `Japanese socialism`)
 - `jp-692` **Kōdōha** → [Imperial Way Faction](https://en.wikipedia.org/wiki/Imperial_Way_Faction) (from `Kōdōha`)
 - `jp-702` **National Mobilization Law** → [State General Mobilization Law](https://en.wikipedia.org/wiki/State_General_Mobilization_Law) (from `National Mobilization Law`)
+- `jp-712` **Government-General of Korea** → [Governor-General of Chōsen](https://en.wikipedia.org/wiki/Governor-General_of_Ch%C5%8Dsen) (from `Government-General of Korea`)
 - `jp-795` **Treaty of Mutual Cooperation and Security** → [Treaty of Mutual Cooperation and Security between the United States and Japan](https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan) (from `Treaty of Mutual Cooperation and Security`)
 - `ko-002` **Korean Peninsula** → [Korea](https://en.wikipedia.org/wiki/Korea) (from `Korean Peninsula`)
 - `ko-005` **Changma** → [East Asian rainy season](https://en.wikipedia.org/wiki/East_Asian_rainy_season) (from `Changma`)
@@ -1550,7 +1551,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1169)
+## No article found (1175)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2249,6 +2250,12 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-694` **government by assassination** — search suggests `Assassination of Empress Myeongseong`, `List of heads of state and government who were assassinated or executed`, `Assassination Classroom (film)`, `Assassination of Inejirō Asanuma`, `Assassination`
 - `jp-705` **Military Ministers to be Active-duty Officers Rule** — search suggests `Korea under Japanese rule`, `Japan Self-Defense Forces`, `Empire of Japan`, `Conscription in Taiwan`, `Military history of Japan`
 - `jp-710` **kōminka**
+- `jp-714` **Cultural rule** — search suggests `Korea under Japanese rule`, `Taiwan under Japanese rule`, `March First Movement`, `Cultural Property (Japan)`, `Cool Japan`
+- `jp-715` **Land Survey Project** — search suggests `Surveying`, `Land Tax Reform`, `Japanese maps`, `Touhou Project`, `Geography of Japan`
+- `jp-716` **Nippon Chisso** — search suggests `Empress Masako`, `List of companies of Japan`, `German–Japanese industrial co-operation before and during World War II`, `Shitagau Noguchi`, `UBE Corporation`
+- `jp-717` **Korean Education Ordinance** — search suggests `Korea under Japanese rule`, `Koreans in Japan`, `Education in South Korea`, `Korean Language Society incident`, `Japanese influence on Korean culture`
+- `jp-719` **Korean forced labour** — search suggests `Forced labour`, `Aso Mining forced labor controversy`, `Hashima Island`, `Koreans in Japan`, `Korea under Japanese rule`
+- `jp-720` **Kyōwakai** — search suggests `Liberal Party (Japan, 1890)`, `Liberal Party (Japan, 1881)`, `Concordia Association`
 - `jp-774` **symbol emperor system** — search suggests `Emperor system`, `Naruhito`, `Emperor of Japan`, `List of emperors of Japan`, `Hirohito`
 - `jp-778` **Occupation purge** — search suggests `Purge (occupied Japan)`, `Red Purge`, `Occupation of Japan`, `Purge`, `Japanese occupation of Singapore`
 - `jp-792` **special procurements** — search suggests `Special Forces Group (Japan)`, `Dodge Line`, `Special Naval Landing Forces`, `List of equipment of the Japan Ground Self-Defense Force`, `Agreement on Government Procurement`

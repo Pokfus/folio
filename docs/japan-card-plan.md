@@ -1186,13 +1186,13 @@ that comes to hand.
     jp-711  Korea under Japanese rule
     jp-712  Government-General of Korea
     jp-713  March First Movement
-    jp-714  The cultural rule policy
-    jp-715  The land survey and Korean landholding
-    jp-716  Industrialisation in colonial Korea
-    jp-717  Colonial education in Korea
+    jp-714  Cultural rule
+    jp-715  Land Survey Project
+    jp-716  Nippon Chisso
+    jp-717  Korean Education Ordinance
     jp-718  Sōshi-kaimei
     jp-719  Korean forced labour
-    jp-720  Koreans in wartime Japan
+    jp-720  Kyōwakai
     jp-721  The Korean independence movement
     jp-722  Karafuto Prefecture
     jp-723  South Seas Mandate

@@ -16233,7 +16233,16 @@ window.GLOSSARY = {
 "Military_Ministers_to_be_Active-duty_Officers_Rule": "",
 "Taiwan_under_Japanese_rule": "",
 "Gotō_Shinpei": "",
-"Musha_Incident": ""
+"Musha_Incident": "",
+"Korea_under_Japanese_rule": "",
+"March_First_Movement": "",
+"Cultural_rule": "",
+"Land_Survey_Project": "",
+"Chisso": "",
+"Korean_Education_Ordinance": "",
+"Sōshi-kaimei": "",
+"Forced_labor_of_Koreans_in_Imperial_Japan": "",
+"Kyōwakai_(Japan)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23884,7 +23893,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "San_Francisco_System": "1951",
 "Taiwan_under_Japanese_rule": "1895–1945",
 "Gotō_Shinpei": "1857–1929",
-"Musha_Incident": "1930"
+"Musha_Incident": "1930",
+"Korea_under_Japanese_rule": "1910–1945",
+"March_First_Movement": "1919",
+"Cultural_rule": "1919–1937",
+"Land_Survey_Project": "1910–1918",
+"Korean_Education_Ordinance": "1911–1945",
+"Sōshi-kaimei": "1940",
+"Forced_labor_of_Koreans_in_Imperial_Japan": "1939–1945",
+"Kyōwakai_(Japan)": "1939–1944"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34987,7 +35004,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Military_Ministers_to_be_Active-duty_Officers_Rule": ["Military Ministers to be Active-duty Officers Rule","active-duty officer rule","gunbu daijin gen'eki bukan sei","gunbu daijin gen’eki bukan sei"],
 "Taiwan_under_Japanese_rule": ["Japanese rule of Taiwan","Japanese Taiwan"],
 "Gotō_Shinpei": ["Goto Shinpei","Shinpei Goto","Shimpei Goto","Gotō Shimpei"],
-"Musha_Incident": ["Wushe Incident","Musha incident","Wushe incident","Wushe Uprising"]
+"Musha_Incident": ["Wushe Incident","Musha incident","Wushe incident","Wushe Uprising"],
+"Korea_under_Japanese_rule": ["Korea under Japanese rule","Japanese rule of Korea"],
+"March_First_Movement": ["March 1st Movement","Samil Movement"],
+"Cultural_rule": ["cultural rule","bunka seiji","Bunka seiji","cultural policy"],
+"Land_Survey_Project": ["Land Survey Project","land survey project","tochi chōsa jigyō","Tochi chosa jigyo"],
+"Chisso": ["Nippon Chisso","Nichitsu","Japan Nitrogenous Fertilizer Company","Chisso Corporation"],
+"Korean_Education_Ordinance": ["Korean Education Ordinance","Chōsen Education Ordinance","Chosen Education Ordinance","Chōsen kyōikurei"],
+"Sōshi-kaimei": ["Soshi-kaimei","Sōshi kaimei","Soshi kaimei"],
+"Forced_labor_of_Koreans_in_Imperial_Japan": ["Korean forced labour","Korean forced labor"],
+"Kyōwakai_(Japan)": ["Kyōwakai","Kyowakai","Central Kyōwakai","Chūō Kyōwakai"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51578,7 +51604,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Military_Ministers_to_be_Active-duty_Officers_Rule": ["institution","history","japan","politics","military"],
 "Taiwan_under_Japanese_rule": ["era","history","japan","taiwan","colonialism"],
 "Gotō_Shinpei": ["person","history","japan","politics","taiwan"],
-"Musha_Incident": ["event","history","japan","taiwan","colonialism"]
+"Musha_Incident": ["event","history","japan","taiwan","colonialism"],
+"Korea_under_Japanese_rule": ["era","history","japan","korea","colonialism"],
+"March_First_Movement": ["event","history","korea","japan","colonialism"],
+"Cultural_rule": ["concept","history","korea","japan","colonialism"],
+"Land_Survey_Project": ["event","history","korea","japan","colonialism"],
+"Chisso": ["industry","history","japan","korea"],
+"Korean_Education_Ordinance": ["text","history","korea","japan","education"],
+"Sōshi-kaimei": ["practice","history","korea","japan","colonialism"],
+"Forced_labor_of_Koreans_in_Imperial_Japan": ["event","history","korea","japan","labour"],
+"Kyōwakai_(Japan)": ["institution","history","japan","korea"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
