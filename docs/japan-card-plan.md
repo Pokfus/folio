@@ -948,45 +948,45 @@ that comes to hand.
     jp-501  Haiku
     jp-502  Matsuo Bashō
     jp-503  Oku no Hosomichi
-    jp-504  Yosa Buson and Kobayashi Issa
-    jp-505  Neo-Confucianism in Japan
-    jp-506  Hayashi Razan and Tokugawa orthodoxy
+    jp-504  Yosa Buson
+    jp-505  Neo-Confucianism
+    jp-506  Hayashi Razan
     jp-507  Ogyū Sorai
     jp-508  Kokugaku
     jp-509  Motoori Norinaga
     jp-510  Rangaku
-    jp-511  Sugita Genpaku and the Kaitai Shinsho
-    jp-512  Science in Tokugawa Japan
+    jp-511  Kaitai Shinsho
+    jp-512  Wasan
     jp-513  Hiraga Gennai
     jp-514  Bushidō
-    jp-515  Hagakure and the making of the samurai code
+    jp-515  Hagakure
 
 ### The end of the shogunate — `jp-late-tokugawa`
 
-    jp-516  The crisis of the late Tokugawa order
+    jp-516  Bakumatsu
     jp-517  Kansei Reforms
     jp-518  Tenpō Reforms
     jp-519  Mizuno Tadakuni
-    jp-520  Foreign ships in Japanese waters
-    jp-521  The Morrison incident and the expulsion edicts
-    jp-522  The Opium War and its effect on Japan
+    jp-520  Phaeton incident
+    jp-521  Morrison incident
+    jp-522  First Opium War
     jp-523  Perry Expedition
     jp-524  Convention of Kanagawa
-    jp-525  Townsend Harris and the commercial treaty
-    jp-526  Unequal treaty
+    jp-525  Harris Treaty
+    jp-526  Unequal treaties
     jp-527  Ansei Purge
     jp-528  Ii Naosuke
     jp-529  Sonnō jōi
     jp-530  Yoshida Shōin
     jp-531  Sakuradamon incident
-    jp-532  The Chōshū and Satsuma domains
-    jp-533  The bombardments of Kagoshima and Shimonoseki
+    jp-532  Satsuma Domain
+    jp-533  Shimonoseki campaign
     jp-534  Satchō Alliance
     jp-535  Sakamoto Ryōma
-    jp-536  The economic disruption of the treaty ports
+    jp-536  Treaty ports
     jp-537  Ee ja nai ka
     jp-538  Tokugawa Yoshinobu
-    jp-539  The resignation of the shogun
+    jp-539  Taisei Hōkan
     jp-540  Boshin War
 
 ## Meiji Japan
@@ -995,67 +995,67 @@ that comes to hand.
 
     jp-541  Meiji Restoration
     jp-542  Charter Oath
-    jp-543  The restoration of imperial rule
+    jp-543  Ōsei fukko
     jp-544  Emperor Meiji
     jp-545  The Meiji oligarchy
     jp-546  Ōkubo Toshimichi
     jp-547  Kido Takayoshi
     jp-548  Saigō Takamori
     jp-549  Iwakura Tomomi
-    jp-550  The abolition of the han
-    jp-551  The creation of the prefectures
-    jp-552  The abolition of samurai status
-    jp-553  The commutation of samurai stipends
+    jp-550  Abolition of the han system
+    jp-551  Prefectures of Japan
+    jp-552  Shizoku
+    jp-553  Chitsuroku shobun
     jp-554  Haitōrei
-    jp-555  The samurai revolts of the 1870s
+    jp-555  Shizoku rebellions
     jp-556  Satsuma Rebellion
-    jp-557  The death of Saigō and his afterlife
-    jp-558  Conscription in Meiji Japan
-    jp-559  The Meiji land tax reform
-    jp-560  Meiji currency and banking reform
+    jp-557  Battle of Shiroyama
+    jp-558  Conscription Ordinance
+    jp-559  Land Tax Reform
+    jp-560  Yen
     jp-561  Iwakura Mission
-    jp-562  What the Iwakura Mission concluded
-    jp-563  Foreign advisers in Meiji Japan
+    jp-562  Beiō kairan jikki
+    jp-563  Guido Verbeck
     jp-564  O-yatoi gaikokujin
     jp-565  Seikanron
-    jp-566  The move of the capital to Tokyo
-    jp-567  The calendar reform of 1873
-    jp-568  The Meiji state and the emperor's new role
+    jp-566  Tōkyō tento
+    jp-567  Gregorian calendar
+    jp-568  Six Great Imperial Tours
     jp-569  Freedom and People's Rights Movement
-    jp-570  The road to a constitution
+    jp-570  Political Crisis of 1881
 
 ### Building the modern state — `jp-meiji-state`
 
     jp-571  Meiji Constitution
     jp-572  Itō Hirobumi
-    jp-573  The Prussian model and the drafting
+    jp-573  Hermann Roesler
     jp-574  Imperial Diet
-    jp-575  Political parties in Meiji Japan
+    jp-575  Rikken Seiyūkai
     jp-576  Genrō
-    jp-577  The Meiji legal codes
-    jp-578  The Meiji civil code and the household
+    jp-577  Six Codes
+    jp-578  Meiji Civil Code
     jp-579  Ie
-    jp-580  The Meiji police and local government
+    jp-580  Home Ministry
     jp-581  Imperial Rescript on Education
-    jp-582  Meiji education reform
-    jp-583  The Japanese school system
+    jp-582  Gakusei (the Education System Order of 1872)
+    jp-583  Gakkōrei (the School Orders of 1886)
     jp-584  State Shinto
     jp-585  Shinbutsu bunri
     jp-586  Haibutsu kishaku
-    jp-587  Shrines and the Meiji state
-    jp-588  The invention of Japanese tradition
+    jp-587  Modern shrine ranking system
+    jp-588  Kigensetsu
     jp-589  Imperial Rescript to Soldiers and Sailors
     jp-590  Imperial Japanese Army
     jp-591  Imperial Japanese Navy
-    jp-592  The foreign models for the Japanese forces
+    jp-592  Jakob Meckel
     jp-593  Yamagata Aritomo
     jp-594  The independence of the supreme command
-    jp-595  Meiji fiscal policy
+    jp-595  Sale of government enterprises
     jp-596  Matsukata deflation
     jp-597  Zaibatsu
-    jp-598  Mitsui and Mitsubishi in Meiji Japan
-    jp-599  The Meiji bureaucracy
-    jp-600  What the Meiji state was for
+    jp-598  Iwasaki Yatarō
+    jp-599  Higher Civil Service Examination
+    jp-600  Fukoku kyōhei
 
 ### Society, industry and culture — `jp-meiji-society`
 
