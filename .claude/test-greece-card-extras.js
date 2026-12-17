@@ -103,6 +103,9 @@
         the 960px picture.
      gr-838 (Stoicism): its teachers from Zeno to Marcus Aurelius as a table; Cleanthes a new term, Seneca and Athens hand-linked;
         Athens in gold with Citium, Assos, Soli, Tarsus, Rhodes, Nicopolis and Rome, no close-up; the 960px picture.
+     gr-841 (Epicureanism): Epicurus and his school as a table, 341 BCE to Oenoanda; Philodemus a new term; atoms open atomism, never the
+        modern atom, and Italy links nothing; Athens in gold with Samos, Colophon, Mytilene, Lampsacus, Herculaneum and Oenoanda; the
+        British Museum head at 960px, where the card had no picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -630,6 +633,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const stoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-838's map names Citium, Assos, Soli, Tarsus, Rhodes, Nicopolis and Rome", ["Citium", "Assos", "Soli", "Tarsus", "Rhodes", "Nicopolis", "Rome"].every((x) => stoMap.includes(x)), JSON.stringify(stoMap));
+  await open("gr-841");
+  const epi = await facts();
+  check("gr-841 has Epicurus and his school, 341 BCE to the 2nd century CE", epi.label === "Epicurus and his school" && epi.rows.length === 9 && epi.rows[0][0] === "341 BCE" && epi.rows[8][0] === "2nd century CE" && epi.cellFn >= 9, JSON.stringify(epi.rows.map((r) => r[0])));
+  check("…with the Garden bought in 307/06 BCE", epi.rows[4][0] === "307/06 BCE" && epi.rows[4][1].startsWith("He returned to Athens and bought the Garden"), epi.rows[4][1]);
+  check("…its cells link the Garden, Philodemus, Lucretius and Herculaneum, never modern Italy", ["Garden_of_Epicurus", "Philodemus", "Lucretius", "De_rerum_natura", "Herculaneum"].every((k) => epi.cellLinks.some((x) => x.endsWith("=" + k))) && !epi.cellLinks.some((x) => /=Italy$/.test(x)), JSON.stringify(epi.cellLinks));
+  check("gr-841's atoms open atomism, never the modern atom", epi.links.includes("atoms=Atomism") && !epi.links.some((x) => /=Atom$/.test(x)), JSON.stringify(epi.links));
+  check("gr-841's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Epikouros_BM_1843/.test(epi.img), epi.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const epiMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-841's map names Samos, Colophon, Mytilene, Lampsacus, Herculaneum and Oenoanda", ["Samos", "Colophon", "Mytilene", "Lampsacus", "Herculaneum", "Oenoanda"].every((x) => epiMap.includes(x)), JSON.stringify(epiMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);

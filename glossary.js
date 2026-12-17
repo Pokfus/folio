@@ -15654,7 +15654,8 @@ window.GLOSSARY = {
 "Andromache": "",
 "Gaius_Flavius_Fimbria": "",
 "Conon_of_Samos": "",
-"Cleanthes": ""
+"Cleanthes": "",
+"Philodemus": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23008,7 +23009,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Peace_of_Philocrates": "346 BCE",
 "Gaius_Flavius_Fimbria": "died 85 BCE",
 "Conon_of_Samos": "c. 280 – c. 220 BCE",
-"Cleanthes": "c. 331 – c. 232 BCE"
+"Cleanthes": "c. 331 – c. 232 BCE",
+"Philodemus": "c. 110 – c. 30 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33617,7 +33619,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Paris_(mythology)": ["Alexandros"],
 "Gaius_Flavius_Fimbria": ["Fimbria"],
 "Conon_of_Samos": ["Conon of Samos"],
-"Cleanthes": ["Cleanthes of Assos"]
+"Cleanthes": ["Cleanthes of Assos"],
+"Philodemus": ["Philodemus of Gadara"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49619,7 +49622,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Andromache": ["person","mythology","greece","troy","literature"],
 "Gaius_Flavius_Fimbria": ["person","general","rome","warfare","history","anatolia"],
 "Conon_of_Samos": ["person","astronomy","mathematics","greece","hellenistic"],
-"Cleanthes": ["person","philosophy","greece","hellenistic"]
+"Cleanthes": ["person","philosophy","greece","hellenistic"],
+"Philodemus": ["person","philosophy","greece","hellenistic","rome"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
