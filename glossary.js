@@ -15892,7 +15892,16 @@ window.GLOSSARY = {
 "Ogyū_Sorai": "",
 "Kokugaku": "",
 "Motoori_Norinaga": "",
-"Rangaku": ""
+"Rangaku": "",
+"Charter_Oath": "",
+"Ōsei_fukko": "",
+"Emperor_Meiji": "",
+"Meiji_oligarchy": "",
+"Ōkubo_Toshimichi": "",
+"Kido_Takayoshi": "",
+"Saigō_Takamori": "",
+"Iwakura_Tomomi": "",
+"Abolition_of_the_han_system": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23373,7 +23382,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yosa_Buson": "1716–1784",
 "Hayashi_Razan": "1583–1657",
 "Ogyū_Sorai": "1666–1728",
-"Motoori_Norinaga": "1730–1801"
+"Motoori_Norinaga": "1730–1801",
+"Charter_Oath": "1868",
+"Ōsei_fukko": "1868",
+"Emperor_Meiji": "1852–1912",
+"Ōkubo_Toshimichi": "1830–1878",
+"Kido_Takayoshi": "1833–1877",
+"Saigō_Takamori": "1828–1877",
+"Iwakura_Tomomi": "1825–1883",
+"Abolition_of_the_han_system": "1871"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34192,7 +34209,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ogyū_Sorai": ["Ogyu Sorai","Sorai"],
 "Kokugaku": ["kokugaku"],
 "Motoori_Norinaga": ["Norinaga"],
-"Rangaku": ["rangaku","Dutch studies","Dutch learning"]
+"Rangaku": ["rangaku","Dutch studies","Dutch learning"],
+"Charter_Oath": ["Five Articles Oath","Gokajō no Goseimon","Gokajo no Goseimon"],
+"Ōsei_fukko": ["ōsei fukko","Osei fukko","osei fukko","Restoration of Imperial Rule","restoration of imperial rule"],
+"Emperor_Meiji": ["Meiji Emperor","Mutsuhito","Emperor Mutsuhito","Meiji Tennō","Meiji Tenno"],
+"Meiji_oligarchy": ["Meiji oligarchs","hanbatsu","Hanbatsu","Sat-Chō oligarchy","Sat-Cho oligarchy"],
+"Ōkubo_Toshimichi": ["Okubo Toshimichi","Ōkubo","Okubo Ichizō"],
+"Kido_Takayoshi": ["Katsura Kogorō","Katsura Kogoro","Kido Kōin","Kido Koin"],
+"Saigō_Takamori": ["Saigo Takamori","Saigō Kichinosuke","Saigo Kichinosuke"],
+"Iwakura_Tomomi": ["Iwakura"],
+"Abolition_of_the_han_system": ["haihan chiken","Haihan chiken","abolition of the domains","abolition of the han"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50434,7 +50460,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ogyū_Sorai": ["person","philosophy","confucianism","japan","edo"],
 "Kokugaku": ["concept","philosophy","shinto","japan","edo"],
 "Motoori_Norinaga": ["person","philosophy","shinto","literature","japan","edo"],
-"Rangaku": ["concept","science","medicine","japan","edo"]
+"Rangaku": ["concept","science","medicine","japan","edo"],
+"Charter_Oath": ["text","history","japan","meiji","politics"],
+"Ōsei_fukko": ["event","history","japan","meiji","politics"],
+"Emperor_Meiji": ["ruler","history","japan","meiji","emperor"],
+"Meiji_oligarchy": ["institution","history","japan","meiji","politics"],
+"Ōkubo_Toshimichi": ["person","history","japan","meiji","politics"],
+"Kido_Takayoshi": ["person","history","japan","meiji","politics"],
+"Saigō_Takamori": ["person","history","japan","meiji","warfare"],
+"Iwakura_Tomomi": ["person","history","japan","meiji","politics"],
+"Abolition_of_the_han_system": ["event","history","japan","meiji","politics"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

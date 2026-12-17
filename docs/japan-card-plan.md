@@ -995,14 +995,14 @@ that comes to hand.
 
     jp-541  Meiji Restoration
     jp-542  Charter Oath
-    jp-543  The restoration of imperial rule
+    jp-543  Ōsei fukko
     jp-544  Emperor Meiji
     jp-545  The Meiji oligarchy
     jp-546  Ōkubo Toshimichi
     jp-547  Kido Takayoshi
     jp-548  Saigō Takamori
     jp-549  Iwakura Tomomi
-    jp-550  The abolition of the han
+    jp-550  Abolition of the han system
     jp-551  The creation of the prefectures
     jp-552  The abolition of samurai status
     jp-553  The commutation of samurai stipends
