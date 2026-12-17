@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-11T08:29Z",
+ "generated": "2026-12-17T04:23Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9760,
-  "redirect-broader": 924,
-  "redirect-variant": 531,
+  "ok": 9767,
+  "redirect-broader": 927,
+  "redirect-variant": 532,
   "section-redirect": 203,
-  "disambiguation": 160,
-  "none": 1037,
-  "disambig-resolved": 121,
+  "disambiguation": 159,
+  "none": 1040,
+  "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 10,
   "no-article": 8
@@ -99401,6 +99401,101 @@
    "via": "manual",
    "status": "ok",
    "manual": true
+  },
+  "ko-301": {
+   "answer": "Gwageo",
+   "title": "Gwageo",
+   "url": "https://en.wikipedia.org/wiki/Gwageo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-302": {
+   "answer": "Seongjong",
+   "title": "Seongjong of Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Seongjong_of_Goryeo",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Seongjong"
+  },
+  "ko-303": {
+   "answer": "Simu 28-jo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cabbage Your Life",
+    "List of American films of 2026",
+    "Characters of the Marvel Cinematic Universe: A–L",
+    "Whaling",
+    "List of American films of 2025"
+   ]
+  },
+  "ko-304": {
+   "answer": "Twelve Mok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Provinces of Korea",
+    "Blue Deer school",
+    "Twelve (TV series)",
+    "List of leaders of South Korea",
+    "Joseon"
+   ]
+  },
+  "ko-305": {
+   "answer": "Gukjagam",
+   "title": "Kukchagam",
+   "url": "https://en.wikipedia.org/wiki/Kukchagam",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gukjagam"
+  },
+  "ko-306": {
+   "answer": "Gaegyeong",
+   "title": "Kaesong",
+   "url": "https://en.wikipedia.org/wiki/Kaesong",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gaegyeong"
+  },
+  "ko-307": {
+   "answer": "Manbu Bridge incident",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Goryeo",
+    "History of Sino-Korean relations",
+    "Parhae",
+    "Military of Goryeo"
+   ]
+  },
+  "ko-308": {
+   "answer": "Goryeo–Khitan War",
+   "title": "Goryeo–Khitan War",
+   "url": "https://en.wikipedia.org/wiki/Goryeo%E2%80%93Khitan_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-309": {
+   "answer": "Seo Hui",
+   "title": "Sŏ Hŭi",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8F_H%C5%ADi",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Seo Hui"
+  },
+  "ko-310": {
+   "answer": "Battle of Gwiju",
+   "title": "Battle of Kuju",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kuju",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Battle of Gwiju"
   }
  }
 }

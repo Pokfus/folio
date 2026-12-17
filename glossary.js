@@ -15652,7 +15652,16 @@ window.GLOSSARY = {
 "Briseis": "",
 "Paris_(mythology)": "",
 "Andromache": "",
-"Gaius_Flavius_Fimbria": ""
+"Gaius_Flavius_Fimbria": "",
+"Gwageo": "",
+"Seongjong_of_Goryeo": "",
+"Simu_28-jo": "",
+"Twelve_Mok": "",
+"Gukjagam": "",
+"Manbu_Bridge_incident": "",
+"Goryeo–Khitan_War": "",
+"Seo_Hui": "",
+"Battle_of_Gwiju": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23004,7 +23013,16 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Siege_of_the_Acropolis_(1687)": "1687 – 1688 CE",
 "Battle_of_Delium": "424 BCE",
 "Peace_of_Philocrates": "346 BCE",
-"Gaius_Flavius_Fimbria": "died 85 BCE"
+"Gaius_Flavius_Fimbria": "died 85 BCE",
+"Gwageo": "958–1894",
+"Seongjong_of_Goryeo": "961–997",
+"Simu_28-jo": "982",
+"Twelve_Mok": "983–995",
+"Gukjagam": "992–1308",
+"Manbu_Bridge_incident": "942",
+"Goryeo–Khitan_War": "993–1019",
+"Seo_Hui": "942–998",
+"Battle_of_Gwiju": "1019"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33611,7 +33629,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Archytas": ["Archytas of Tarentum"],
 "Peace_of_Philocrates": ["Peace of Philocrates"],
 "Paris_(mythology)": ["Alexandros"],
-"Gaius_Flavius_Fimbria": ["Fimbria"]
+"Gaius_Flavius_Fimbria": ["Fimbria"],
+"Gwageo": ["kwagŏ","civil service examination"],
+"Seongjong_of_Goryeo": ["Seongjong","Wang Chi"],
+"Simu_28-jo": ["28 articles","Twenty-eight articles on current affairs","Choe Seung-no's memorial"],
+"Twelve_Mok": ["12 mok","moksa"],
+"Gukjagam": ["Kukchagam","National Academy"],
+"Manbu_Bridge_incident": ["Manbu Bridge","camel incident"],
+"Goryeo–Khitan_War": ["Khitan invasions of Korea","Goryeo–Liao War"],
+"Seo_Hui": ["Sŏ Hŭi"],
+"Battle_of_Gwiju": ["Gwiju","Kwiju"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49611,7 +49638,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Briseis": ["person","mythology","greece","troy","literature"],
 "Paris_(mythology)": ["person","mythology","greece","troy","literature"],
 "Andromache": ["person","mythology","greece","troy","literature"],
-"Gaius_Flavius_Fimbria": ["person","general","rome","warfare","history","anatolia"]
+"Gaius_Flavius_Fimbria": ["person","general","rome","warfare","history","anatolia"],
+"Gwageo": ["institution","politics","education","korea","goryeo","joseon"],
+"Seongjong_of_Goryeo": ["ruler","person","politics","korea","goryeo"],
+"Simu_28-jo": ["text","politics","religion","korea","goryeo"],
+"Twelve_Mok": ["institution","politics","korea","goryeo"],
+"Gukjagam": ["institution","education","korea","goryeo"],
+"Manbu_Bridge_incident": ["event","politics","diplomacy","korea","goryeo","khitan"],
+"Goryeo–Khitan_War": ["war","warfare","korea","goryeo","khitan","liao"],
+"Seo_Hui": ["person","politics","diplomacy","korea","goryeo"],
+"Battle_of_Gwiju": ["battle","warfare","korea","goryeo","khitan","liao"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
