@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T21:32Z",
+ "generated": "2026-12-17T21:44Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9917,
+  "ok": 9919,
   "redirect-broader": 967,
   "redirect-variant": 551,
   "section-redirect": 207,
@@ -102226,6 +102226,20 @@
    "suggestions": [
     "List of Treasures of South Korea (1995–1999)"
    ]
+  },
+  "ko-486": {
+   "answer": "panokseon",
+   "title": "Panokseon",
+   "url": "https://en.wikipedia.org/wiki/Panokseon",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-487": {
+   "answer": "chongtong",
+   "title": "Chongtong",
+   "url": "https://en.wikipedia.org/wiki/Chongtong",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

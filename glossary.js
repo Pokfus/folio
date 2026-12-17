@@ -15968,7 +15968,9 @@ window.GLOSSARY = {
 "Haifukiho": "",
 "Gyemija": "",
 "Gyoseogwan": "",
-"Sanhak_gyemong": ""
+"Sanhak_gyemong": "",
+"Panokseon": "",
+"Chongtong": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23501,7 +23503,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Haifukiho": "1503",
 "Gyemija": "1403",
 "Gyoseogwan": "1392–1777",
-"Sanhak_gyemong": "1299"
+"Sanhak_gyemong": "1299",
+"Panokseon": "1555",
+"Chongtong": "1448"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34396,7 +34400,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Haifukiho": ["lead-silver separation method","Haifuki-ho","haifuki","yeoneun bullibeop","Danchon method","ash-blowing method"],
 "Gyemija": ["Gyemija","Kyemija","Kyemi-ja","Gyemi type","Jeonghaeja"],
 "Gyoseogwan": ["Gyoseogwan","Kyosŏgwan","Gyoseogam","Office of Editorial Review","Ungak"],
-"Sanhak_gyemong": ["Sanhak gyemong","Sinpyeon sanhak gyemong","Suanxue qimeng","Introduction to Mathematics","Introduction to Arithmetic"]
+"Sanhak_gyemong": ["Sanhak gyemong","Sinpyeon sanhak gyemong","Suanxue qimeng","Introduction to Mathematics","Introduction to Arithmetic"],
+"Panokseon": ["panokseon","board-roofed ship","panokseon warship"],
+"Chongtong": ["chongtong","Cheonja chongtong","Hyeonja chongtong","Jija chongtong","Hwangja chongtong"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50714,7 +50720,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Haifukiho": ["technology","metallurgy","korea","joseon","japan"],
 "Gyemija": ["technology","printing","korea","joseon"],
 "Gyoseogwan": ["institution","printing","korea","joseon"],
-"Sanhak_gyemong": ["text","mathematics","korea","joseon"]
+"Sanhak_gyemong": ["text","mathematics","korea","joseon"],
+"Panokseon": ["technology","navy","warship","korea","joseon"],
+"Chongtong": ["technology","firearms","korea","joseon"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

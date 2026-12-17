@@ -13089,7 +13089,9 @@ window.CARD_DATA = [
 {"id":"ko-485","num":"485","category":"Early Joseon","question":"Demonstrated at Danchon by Kim Gam-bul and Kim Geom-dong, the Joseon <span class=\"blank\">_____</span> refined silver from ore on a bed of ash and later reached Japan's Iwami mine.","answer":"lead-silver separation method","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Recorded</span><span class=\"dt-v\">1503</span><span class=\"dt-k\">Reached Iwami</span><span class=\"dt-v\">1533</span></div>","traditional":"","hanzi":"연은분리법","pinyin":"yeoneun bullibeop","translations":"","citation":"","answerText":"lead-silver separation method","tags":["technology","metallurgy","science","korea","joseon","silver","japan"],"difficulty":5},
 {"id":"ko-488","num":"488","category":"Early Joseon","question":"Cast in copper at the new type foundry founded by King Taejong, the <span class=\"blank\">_____</span> was Joseon's first font of metal movable type, set in beeswax for official printing.","answer":"Gyemija","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Cast</span><span class=\"dt-v\">1403</span></div>","traditional":"","hanzi":"계미자","pinyin":"Gyemija","translations":"","citation":"","answerText":"Gyemija","tags":["technology","printing","science","korea","joseon","taejong"],"difficulty":5},
 {"id":"ko-489","num":"489","category":"Early Joseon","question":"Founded with the dynasty to print the classics and keep ritual texts and seals, the <span class=\"blank\">_____</span> was Joseon's central publishing office and long its only metal-type printer.","answer":"Gyoseogwan","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Founded</span><span class=\"dt-v\">1392</span><span class=\"dt-k\">Renamed</span><span class=\"dt-v\">1401</span><span class=\"dt-k\">Under Gyujanggak</span><span class=\"dt-v\">1777</span></div>","traditional":"","hanzi":"교서관","pinyin":"Gyoseogwan","translations":"","citation":"","answerText":"Gyoseogwan","tags":["institution","printing","science","korea","joseon"],"difficulty":5},
-{"id":"ko-490","num":"490","category":"Early Joseon","question":"Written by the Yuan mathematician Zhu Shijie and reprinted with Joseon metal type, the <span class=\"blank\">_____</span> served as a set text for the examination that chose the state's arithmetic officials.","answer":"Sanhak gyemong","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Written</span><span class=\"dt-v\">1299</span><span class=\"dt-k\">Joseon edition</span><span class=\"dt-v\">1451</span></div>","traditional":"","hanzi":"산학계몽","pinyin":"Sanhak gyemong","translations":"","citation":"","answerText":"Sanhak gyemong","tags":["text","mathematics","science","korea","joseon"],"difficulty":5}
+{"id":"ko-490","num":"490","category":"Early Joseon","question":"Written by the Yuan mathematician Zhu Shijie and reprinted with Joseon metal type, the <span class=\"blank\">_____</span> served as a set text for the examination that chose the state's arithmetic officials.","answer":"Sanhak gyemong","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Written</span><span class=\"dt-v\">1299</span><span class=\"dt-k\">Joseon edition</span><span class=\"dt-v\">1451</span></div>","traditional":"","hanzi":"산학계몽","pinyin":"Sanhak gyemong","translations":"","citation":"","answerText":"Sanhak gyemong","tags":["text","mathematics","science","korea","joseon"],"difficulty":5},
+{"id":"ko-486","num":"486","category":"Early Joseon","question":"Developed under King Myeongjong, the two-decked Joseon warship called the <span class=\"blank\">_____</span> sheltered its rowers beneath a high fighting deck and carried Yi Sun-sin's fleet through the Imjin War.","answer":"panokseon","answerDate":"<div class=\"dt\"><span class=\"dt-k\">First built</span><span class=\"dt-v\">1555</span><span class=\"dt-k\">Battle of Okpo</span><span class=\"dt-v\">1592</span></div>","traditional":"","hanzi":"판옥선","pinyin":"panokseon","translations":"","citation":"","answerText":"panokseon","tags":["technology","shipbuilding","navy","korea","joseon","warship","imjin-war"],"difficulty":5},
+{"id":"ko-487","num":"487","category":"Early Joseon","question":"Named in order of size after the Thousand Character Classic as Cheonja, Jija, Hyeonja and Hwangja, the Joseon bronze guns called <span class=\"blank\">_____</span> were fired by hand and armed Yi Sun-sin's warships.","answer":"chongtong","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Gun manual</span><span class=\"dt-v\">1448</span><span class=\"dt-k\">Oldest dated gun</span><span class=\"dt-v\">1555</span></div>","traditional":"","hanzi":"총통","pinyin":"chongtong","translations":"","citation":"","answerText":"chongtong","tags":["technology","firearms","military","korea","joseon","gunpowder","imjin-war"],"difficulty":5}
 ];
 
 window.COLLECTION_TREE = {
@@ -24092,7 +24094,7 @@ window.COLLECTION_TREE = {
     {
       "id": "korea",
       "title": "Korea",
-      "total": 498,
+      "total": 500,
       "children": [
         {
           "id": "ko-early",
@@ -24778,7 +24780,9 @@ window.COLLECTION_TREE = {
                 "ko-485",
                 "ko-488",
                 "ko-489",
-                "ko-490"
+                "ko-490",
+                "ko-486",
+                "ko-487"
               ]
             },
             {
