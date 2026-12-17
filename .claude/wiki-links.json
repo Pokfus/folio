@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T04:39Z",
+ "generated": "2026-12-17T21:15Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9886,
-  "redirect-broader": 947,
+  "ok": 9937,
+  "redirect-broader": 949,
   "redirect-variant": 542,
-  "section-redirect": 204,
-  "disambiguation": 160,
-  "none": 1104,
+  "section-redirect": 205,
+  "disambiguation": 161,
+  "none": 1109,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101347,6 +101347,466 @@
    "suggestions": [
     "National Route 1 (South Korea)"
    ]
+  },
+  "jp-501": {
+   "answer": "haiku",
+   "title": "Haiku",
+   "url": "https://en.wikipedia.org/wiki/Haiku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-502": {
+   "answer": "Matsuo Bashō",
+   "title": "Matsuo Bashō",
+   "url": "https://en.wikipedia.org/wiki/Matsuo_Bash%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-503": {
+   "answer": "Oku no Hosomichi",
+   "title": "Oku no Hosomichi",
+   "url": "https://en.wikipedia.org/wiki/Oku_no_Hosomichi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-504": {
+   "answer": "Yosa Buson",
+   "title": "Yosa Buson",
+   "url": "https://en.wikipedia.org/wiki/Yosa_Buson",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-505": {
+   "answer": "Neo-Confucianism",
+   "title": "Neo-Confucianism",
+   "url": "https://en.wikipedia.org/wiki/Neo-Confucianism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-506": {
+   "answer": "Hayashi Razan",
+   "title": "Hayashi Razan",
+   "url": "https://en.wikipedia.org/wiki/Hayashi_Razan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-507": {
+   "answer": "Ogyū Sorai",
+   "title": "Ogyū Sorai",
+   "url": "https://en.wikipedia.org/wiki/Ogy%C5%AB_Sorai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-508": {
+   "answer": "kokugaku",
+   "title": "Kokugaku",
+   "url": "https://en.wikipedia.org/wiki/Kokugaku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-509": {
+   "answer": "Motoori Norinaga",
+   "title": "Motoori Norinaga",
+   "url": "https://en.wikipedia.org/wiki/Motoori_Norinaga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-510": {
+   "answer": "Rangaku",
+   "title": "Rangaku",
+   "url": "https://en.wikipedia.org/wiki/Rangaku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-541": {
+   "answer": "Meiji Restoration",
+   "title": "Meiji Restoration",
+   "url": "https://en.wikipedia.org/wiki/Meiji_Restoration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-542": {
+   "answer": "Charter Oath",
+   "title": "Charter Oath",
+   "url": "https://en.wikipedia.org/wiki/Charter_Oath",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-543": {
+   "answer": "ōsei fukko",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Meiji Restoration",
+    "Japanese nationalism",
+    "Tokugawa shogunate",
+    "Department of Divinities",
+    "Kyoto Imperial Palace"
+   ]
+  },
+  "jp-544": {
+   "answer": "Emperor Meiji",
+   "title": "Emperor Meiji",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Meiji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-545": {
+   "answer": "Meiji oligarchy",
+   "title": "Meiji oligarchy",
+   "url": "https://en.wikipedia.org/wiki/Meiji_oligarchy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-546": {
+   "answer": "Ōkubo Toshimichi",
+   "title": "Ōkubo Toshimichi",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Ckubo_Toshimichi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-547": {
+   "answer": "Kido Takayoshi",
+   "title": "Kido Takayoshi",
+   "url": "https://en.wikipedia.org/wiki/Kido_Takayoshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-548": {
+   "answer": "Saigō Takamori",
+   "title": "Saigō Takamori",
+   "url": "https://en.wikipedia.org/wiki/Saig%C5%8D_Takamori",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-549": {
+   "answer": "Iwakura Tomomi",
+   "title": "Iwakura Tomomi",
+   "url": "https://en.wikipedia.org/wiki/Iwakura_Tomomi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-550": {
+   "answer": "abolition of the han system",
+   "title": "Abolition of the han system",
+   "url": "https://en.wikipedia.org/wiki/Abolition_of_the_han_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-581": {
+   "answer": "Imperial Rescript on Education",
+   "title": "Imperial Rescript on Education",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Rescript_on_Education",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-582": {
+   "answer": "Gakusei",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Gakusei",
+   "target": "History of education in Japan#Meiji period"
+  },
+  "jp-583": {
+   "answer": "Gakkōrei",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ryūzaburō Ōtomo"
+   ]
+  },
+  "jp-584": {
+   "answer": "State Shinto",
+   "title": "State Shinto",
+   "url": "https://en.wikipedia.org/wiki/State_Shinto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-585": {
+   "answer": "Shinbutsu bunri",
+   "title": "Shinbutsu bunri",
+   "url": "https://en.wikipedia.org/wiki/Shinbutsu_bunri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-586": {
+   "answer": "Haibutsu kishaku",
+   "title": "Haibutsu kishaku",
+   "url": "https://en.wikipedia.org/wiki/Haibutsu_kishaku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-587": {
+   "answer": "Modern shrine ranking system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Modern system of ranked Shinto shrines",
+    "Twenty-Two Shrines",
+    "Beppyo shrine",
+    "Ichinomiya",
+    "History of Japan"
+   ]
+  },
+  "jp-588": {
+   "answer": "Kigensetsu",
+   "title": "National Foundation Day (Japan)",
+   "url": "https://en.wikipedia.org/wiki/National_Foundation_Day_(Japan)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kigensetsu"
+  },
+  "jp-589": {
+   "answer": "Imperial Rescript to Soldiers and Sailors",
+   "title": "Imperial Rescript to Soldiers and Sailors",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Rescript_to_Soldiers_and_Sailors",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-590": {
+   "answer": "Imperial Japanese Army",
+   "title": "Imperial Japanese Army",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Japanese_Army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-521": {
+   "answer": "Morrison incident",
+   "title": "Morrison incident",
+   "url": "https://en.wikipedia.org/wiki/Morrison_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-522": {
+   "answer": "First Opium War",
+   "title": "First Opium War",
+   "url": "https://en.wikipedia.org/wiki/First_Opium_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-523": {
+   "answer": "Perry Expedition",
+   "title": "Perry Expedition",
+   "url": "https://en.wikipedia.org/wiki/Perry_Expedition",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-524": {
+   "answer": "Convention of Kanagawa",
+   "title": "Convention of Kanagawa",
+   "url": "https://en.wikipedia.org/wiki/Convention_of_Kanagawa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-525": {
+   "answer": "Harris Treaty",
+   "title": "Treaty of Amity and Commerce (United States–Japan)",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Amity_and_Commerce_(United_States%E2%80%93Japan)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Harris Treaty"
+  },
+  "jp-526": {
+   "answer": "unequal treaties",
+   "title": "Unequal treaties",
+   "url": "https://en.wikipedia.org/wiki/Unequal_treaties",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-527": {
+   "answer": "Ansei Purge",
+   "title": "Ansei Purge",
+   "url": "https://en.wikipedia.org/wiki/Ansei_Purge",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-528": {
+   "answer": "Ii Naosuke",
+   "title": "Ii Naosuke",
+   "url": "https://en.wikipedia.org/wiki/Ii_Naosuke",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-529": {
+   "answer": "sonnō jōi",
+   "title": "Sonnō jōi",
+   "url": "https://en.wikipedia.org/wiki/Sonn%C5%8D_j%C5%8Di",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-530": {
+   "answer": "Yoshida Shōin",
+   "title": "Yoshida Shōin",
+   "url": "https://en.wikipedia.org/wiki/Yoshida_Sh%C5%8Din",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-531": {
+   "answer": "Sakuradamon incident",
+   "title": "Sakuradamon Incident (1860)",
+   "url": "https://en.wikipedia.org/wiki/Sakuradamon_Incident_(1860)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-532": {
+   "answer": "Satsuma Domain",
+   "title": "Satsuma Domain",
+   "url": "https://en.wikipedia.org/wiki/Satsuma_Domain",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-533": {
+   "answer": "Shimonoseki campaign",
+   "title": "Shimonoseki campaign",
+   "url": "https://en.wikipedia.org/wiki/Shimonoseki_campaign",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-534": {
+   "answer": "Satchō Alliance",
+   "title": "Satchō Alliance",
+   "url": "https://en.wikipedia.org/wiki/Satch%C5%8D_Alliance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-535": {
+   "answer": "Sakamoto Ryōma",
+   "title": "Sakamoto Ryōma",
+   "url": "https://en.wikipedia.org/wiki/Sakamoto_Ry%C5%8Dma",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-536": {
+   "answer": "treaty ports",
+   "title": "Treaty ports",
+   "url": "https://en.wikipedia.org/wiki/Treaty_ports",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-537": {
+   "answer": "Ee ja nai ka",
+   "title": "Ee ja nai ka",
+   "url": "https://en.wikipedia.org/wiki/Ee_ja_nai_ka",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-538": {
+   "answer": "Tokugawa Yoshinobu",
+   "title": "Tokugawa Yoshinobu",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_Yoshinobu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-539": {
+   "answer": "Taisei Hōkan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of shoguns",
+    "Lèse-majesté in Japan",
+    "Meiji era",
+    "Ryōmaden",
+    "Tosa Domain"
+   ]
+  },
+  "jp-540": {
+   "answer": "Boshin War",
+   "title": "Boshin War",
+   "url": "https://en.wikipedia.org/wiki/Boshin_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-571": {
+   "answer": "Meiji Constitution",
+   "title": "Meiji Constitution",
+   "url": "https://en.wikipedia.org/wiki/Meiji_Constitution",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-572": {
+   "answer": "Itō Hirobumi",
+   "title": "Itō Hirobumi",
+   "url": "https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-573": {
+   "answer": "Hermann Roesler",
+   "title": "Hermann Roesler",
+   "url": "https://en.wikipedia.org/wiki/Hermann_Roesler",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-574": {
+   "answer": "Imperial Diet",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "disambiguation",
+   "from": "Imperial Diet",
+   "suggestions": [
+    "Imperial Diet (Austria)",
+    "Imperial Diet (Holy Roman Empire)"
+   ]
+  },
+  "jp-575": {
+   "answer": "Rikken Seiyūkai",
+   "title": "Rikken Seiyūkai",
+   "url": "https://en.wikipedia.org/wiki/Rikken_Seiy%C5%ABkai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-576": {
+   "answer": "Genrō",
+   "title": "Genrō",
+   "url": "https://en.wikipedia.org/wiki/Genr%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-577": {
+   "answer": "Six Codes",
+   "title": "Six Codes",
+   "url": "https://en.wikipedia.org/wiki/Six_Codes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-578": {
+   "answer": "Meiji Civil Code",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emperor Meiji",
+    "Meiji Constitution",
+    "Law of Japan",
+    "Meiji Restoration",
+    "Meiji era"
+   ]
+  },
+  "jp-579": {
+   "answer": "ie",
+   "title": "Ie (Japanese family system)",
+   "url": "https://en.wikipedia.org/wiki/Ie_(Japanese_family_system)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-580": {
+   "answer": "Home Ministry",
+   "title": "Home Ministry",
+   "url": "https://en.wikipedia.org/wiki/Home_Ministry",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }
