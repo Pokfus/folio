@@ -15883,7 +15883,16 @@ window.GLOSSARY = {
 "Porta_Collina": "",
 "Via_Sacra": "",
 "Apollodorus_of_Damascus": "",
-"Tertullian": ""
+"Tertullian": "",
+"Haiku": "",
+"Matsuo_Bashō": "",
+"Oku_no_Hosomichi": "",
+"Yosa_Buson": "",
+"Hayashi_Razan": "",
+"Ogyū_Sorai": "",
+"Kokugaku": "",
+"Motoori_Norinaga": "",
+"Rangaku": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23359,7 +23368,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Commentarii_de_Bello_Civili": "1st century BCE",
 "Antonius_Felix": "1st century CE",
 "Apollodorus_of_Damascus": "2nd century CE",
-"Tertullian": "fl. c. 200 CE"
+"Tertullian": "fl. c. 200 CE",
+"Matsuo_Bashō": "1644–1694",
+"Yosa_Buson": "1716–1784",
+"Hayashi_Razan": "1583–1657",
+"Ogyū_Sorai": "1666–1728",
+"Motoori_Norinaga": "1730–1801"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34169,7 +34183,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Antonius_Felix": ["Antonius Felix"],
 "Forum_of_Caesar": ["Forum Iulium","Forum of Caesar"],
 "Venus_Erycina": ["Venus Erucina"],
-"Via_Sacra": ["Sacred Way","Sacra Via"]
+"Via_Sacra": ["Sacred Way","Sacra Via"],
+"Haiku": ["haiku"],
+"Matsuo_Bashō": ["Matsuo Basho","Bashō","Basho"],
+"Oku_no_Hosomichi": ["Oku no hosomichi","Narrow Road to the Deep North","The Narrow Road to the Deep North"],
+"Yosa_Buson": ["Buson"],
+"Hayashi_Razan": ["Razan","Hayashi Dōshun","Hayashi Doshun"],
+"Ogyū_Sorai": ["Ogyu Sorai","Sorai"],
+"Kokugaku": ["kokugaku"],
+"Motoori_Norinaga": ["Norinaga"],
+"Rangaku": ["rangaku","Dutch studies","Dutch learning"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50402,7 +50425,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Porta_Collina": ["place","architecture","rome","walls","gate"],
 "Via_Sacra": ["place","street","rome","forum","religion"],
 "Apollodorus_of_Damascus": ["person","architecture","engineering","rome","empire"],
-"Tertullian": ["person","christianity","literature","africa","rome"]
+"Tertullian": ["person","christianity","literature","africa","rome"],
+"Haiku": ["practice","literature","poetry","japan"],
+"Matsuo_Bashō": ["person","literature","poetry","japan","edo"],
+"Oku_no_Hosomichi": ["text","literature","poetry","japan","edo"],
+"Yosa_Buson": ["person","poetry","art","japan","edo"],
+"Hayashi_Razan": ["person","philosophy","confucianism","japan","edo"],
+"Ogyū_Sorai": ["person","philosophy","confucianism","japan","edo"],
+"Kokugaku": ["concept","philosophy","shinto","japan","edo"],
+"Motoori_Norinaga": ["person","philosophy","shinto","literature","japan","edo"],
+"Rangaku": ["concept","science","medicine","japan","edo"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

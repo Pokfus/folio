@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T04:39Z",
+ "generated": "2026-12-17T21:00Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9886,
+  "ok": 9896,
   "redirect-broader": 947,
   "redirect-variant": 542,
   "section-redirect": 204,
@@ -101347,6 +101347,76 @@
    "suggestions": [
     "National Route 1 (South Korea)"
    ]
+  },
+  "jp-501": {
+   "answer": "haiku",
+   "title": "Haiku",
+   "url": "https://en.wikipedia.org/wiki/Haiku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-502": {
+   "answer": "Matsuo Bashō",
+   "title": "Matsuo Bashō",
+   "url": "https://en.wikipedia.org/wiki/Matsuo_Bash%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-503": {
+   "answer": "Oku no Hosomichi",
+   "title": "Oku no Hosomichi",
+   "url": "https://en.wikipedia.org/wiki/Oku_no_Hosomichi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-504": {
+   "answer": "Yosa Buson",
+   "title": "Yosa Buson",
+   "url": "https://en.wikipedia.org/wiki/Yosa_Buson",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-505": {
+   "answer": "Neo-Confucianism",
+   "title": "Neo-Confucianism",
+   "url": "https://en.wikipedia.org/wiki/Neo-Confucianism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-506": {
+   "answer": "Hayashi Razan",
+   "title": "Hayashi Razan",
+   "url": "https://en.wikipedia.org/wiki/Hayashi_Razan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-507": {
+   "answer": "Ogyū Sorai",
+   "title": "Ogyū Sorai",
+   "url": "https://en.wikipedia.org/wiki/Ogy%C5%AB_Sorai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-508": {
+   "answer": "kokugaku",
+   "title": "Kokugaku",
+   "url": "https://en.wikipedia.org/wiki/Kokugaku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-509": {
+   "answer": "Motoori Norinaga",
+   "title": "Motoori Norinaga",
+   "url": "https://en.wikipedia.org/wiki/Motoori_Norinaga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-510": {
+   "answer": "Rangaku",
+   "title": "Rangaku",
+   "url": "https://en.wikipedia.org/wiki/Rangaku",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

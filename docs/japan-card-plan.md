@@ -948,9 +948,9 @@ that comes to hand.
     jp-501  Haiku
     jp-502  Matsuo Bashō
     jp-503  Oku no Hosomichi
-    jp-504  Yosa Buson and Kobayashi Issa
-    jp-505  Neo-Confucianism in Japan
-    jp-506  Hayashi Razan and Tokugawa orthodoxy
+    jp-504  Yosa Buson
+    jp-505  Neo-Confucianism
+    jp-506  Hayashi Razan
     jp-507  Ogyū Sorai
     jp-508  Kokugaku
     jp-509  Motoori Norinaga
