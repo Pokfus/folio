@@ -1492,6 +1492,13 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   says only what the drawing shows; the text never names one. No `pageWidth`: each drawing is about as wide as the
   measure on its scan page. Nothing left out. The earlier note that Candide's pictures were "decorative" was a reason
   to choose other books first, not a reason to leave them out: they are the printing's own.
+  *The Book of the Dead* (Budge, in *Egyptian Literature*, 1901) has NONE, checked Dec 2026: its pages (djvu 27–155
+  of `Index:Egyptian Literature (1901).djvu`) set no picture, and Commons holds only six files cut from the volume.
+  Four belong to the front matter of the whole anthology: three uncaptioned plates before the copyright leaf (djvu 7,
+  10, 13; 10 is the series' rotogravure of Baudry's *Thalia: Muse of Comedy*, a set decoration) and the series editor's
+  signature (djvu 18). The other two (printed pp. 215 and 423) are in the anthology's other works. None is the Book of
+  the Dead's, and the front-matter plates would stand before its first paragraph, so the book has no row and no
+  `figures`.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
