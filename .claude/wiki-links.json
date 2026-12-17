@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T04:37Z",
+ "generated": "2026-12-17T04:43Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9773,
-  "redirect-broader": 930,
-  "redirect-variant": 533,
+  "ok": 9779,
+  "redirect-broader": 934,
+  "redirect-variant": 536,
   "section-redirect": 203,
   "disambiguation": 159,
-  "none": 1049,
+  "none": 1066,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -99679,6 +99679,295 @@
    "answer": "Samguk yusa",
    "title": "Samguk yusa",
    "url": "https://en.wikipedia.org/wiki/Samguk_yusa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-321": {
+   "answer": "baekjeong",
+   "title": "Paekchŏng",
+   "url": "https://en.wikipedia.org/wiki/Paekch%C5%8Fng",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Baekjeong"
+  },
+  "ko-322": {
+   "answer": "Cheonja sumobeop",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-323": {
+   "answer": "Son Byeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-324": {
+   "answer": "namgwi yeoga",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-325": {
+   "answer": "Goryeo Code",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Goryeo under Mongol rule",
+    "Flag of South Korea",
+    "South Korea",
+    "Parhae",
+    "Korean Confucianism"
+   ]
+  },
+  "ko-326": {
+   "answer": "Two Armies and Six Divisions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Republic of Korea Army",
+    "UN offensive into North Korea",
+    "Korean People's Army Ground Force",
+    "United States Army",
+    "2nd Infantry Division (United States)"
+   ]
+  },
+  "ko-327": {
+   "answer": "Sangpyeongchang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Namdaemun Market"
+   ]
+  },
+  "ko-328": {
+   "answer": "Byeongnando",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-329": {
+   "answer": "Song merchants",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Namdaemun Market",
+    "List of North Korean merchant ships",
+    "Rooftop Koreans",
+    "North Korea",
+    "The Merchant (TV series)"
+   ]
+  },
+  "ko-330": {
+   "answer": "eunbyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yejong of Goryeo"
+   ]
+  },
+  "ko-331": {
+   "answer": "Mun Ik-jeom",
+   "title": "Mun Ikchŏm",
+   "url": "https://en.wikipedia.org/wiki/Mun_Ikch%C5%8Fm",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Mun Ik-jeom"
+  },
+  "ko-332": {
+   "answer": "Namgyeong",
+   "title": "Names of Seoul",
+   "url": "https://en.wikipedia.org/wiki/Names_of_Seoul",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Namgyeong"
+  },
+  "ko-333": {
+   "answer": "Gaoli tujing",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Goryeo",
+    "Korean tea",
+    "Cheongju (drink)",
+    "Beopju",
+    "Mount Penglai"
+   ]
+  },
+  "ko-334": {
+   "answer": "Jin dynasty",
+   "title": "Jin dynasty (266–420)",
+   "url": "https://en.wikipedia.org/wiki/Jin_dynasty_(266%E2%80%93420)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-335": {
+   "answer": "Yun Gwan",
+   "title": "Yun Kwan",
+   "url": "https://en.wikipedia.org/wiki/Yun_Kwan",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Yun Gwan"
+  },
+  "ko-336": {
+   "answer": "Five Doctrinal and Two Meditation Schools",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Platform Sutra",
+    "Korean Seon",
+    "Buddhism",
+    "Mohe Zhiguan",
+    "Buddhist meditation"
+   ]
+  },
+  "ko-337": {
+   "answer": "seunggwa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Buddhist temples in Korea"
+   ]
+  },
+  "ko-338": {
+   "answer": "sawonjeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-339": {
+   "answer": "Uicheon",
+   "title": "Ŭich'ŏn",
+   "url": "https://en.wikipedia.org/wiki/%C5%ACich'%C5%8Fn",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Uicheon"
+  },
+  "ko-340": {
+   "answer": "Cheontae",
+   "title": "Cheontae",
+   "url": "https://en.wikipedia.org/wiki/Cheontae",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-381": {
+   "answer": "Princess Jeguk",
+   "title": "Princess Jeguk",
+   "url": "https://en.wikipedia.org/wiki/Princess_Jeguk",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-382": {
+   "answer": "Mongol invasions of Japan",
+   "title": "Mongol invasions of Japan",
+   "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-383": {
+   "answer": "Kim Bang-gyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Seol In-ah",
+    "Illit",
+    "Yunjin Kim",
+    "Jeongjong of Joseon",
+    "Gyeongju"
+   ]
+  },
+  "ko-384": {
+   "answer": "Mongolpung",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Hanbok",
+    "Goryeo",
+    "Gwanbok",
+    "Hufu",
+    "Fashion in the Yuan dynasty"
+   ]
+  },
+  "ko-385": {
+   "answer": "gongnyeo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Nam Jeong-im",
+    "List of South Korean films of 1969",
+    "Namkoong Won"
+   ]
+  },
+  "ko-386": {
+   "answer": "Gongmin",
+   "title": "Gongmin of Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Gongmin_of_Goryeo",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gongmin"
+  },
+  "ko-387": {
+   "answer": "Jeonmin Byeonjeong Dogam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sin Ton"
+   ]
+  },
+  "ko-388": {
+   "answer": "Ssangseong Prefecture",
+   "title": "Ssangsŏng Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Ssangs%C5%8Fng_Prefecture",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Ssangseong Prefecture"
+  },
+  "ko-389": {
+   "answer": "Sin Don",
+   "title": "Sin Ton",
+   "url": "https://en.wikipedia.org/wiki/Sin_Ton",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Sin Don"
+  },
+  "ko-390": {
+   "answer": "Red Turban invasions of Goryeo",
+   "title": "Red Turban invasions of Goryeo",
+   "url": "https://en.wikipedia.org/wiki/Red_Turban_invasions_of_Goryeo",
    "via": "glossary",
    "status": "ok"
   }
