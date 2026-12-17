@@ -15918,7 +15918,15 @@ window.GLOSSARY = {
 "Jokbo": "",
 "Naehun": "",
 "Seowon": "",
-"Sungkyunkwan": ""
+"Sungkyunkwan": "",
+"Taejong_of_Joseon": "",
+"Yukjo_jikgyeje": "",
+"Sabyeong": "",
+"Hopae": "",
+"Jocheonsa": "",
+"Six_Garrisons_of_Joseon": "",
+"Treaty_of_Kyehae": "",
+"Three_Ports": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23410,7 +23418,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kyŏngguk_taejŏn": "1460–1485",
 "Seongjong_of_Joseon": "1457–1495",
 "Gukjo_oryeui": "1474",
-"Dongmunseon": "1478"
+"Dongmunseon": "1478",
+"Taejong_of_Joseon": "1367 – 1422",
+"Treaty_of_Kyehae": "1443"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34255,7 +34265,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Jokbo": ["jokbo","chokpo"],
 "Naehun": ["Instructions for the Inner Quarters"],
 "Seowon": ["seowon"],
-"Sungkyunkwan": ["Seonggyungwan"]
+"Sungkyunkwan": ["Seonggyungwan"],
+"Taejong_of_Joseon": ["Taejong","Yi Bang-won","King Taejong"],
+"Yukjo_jikgyeje": ["direct reporting system","Six Ministries direct reporting"],
+"Sabyeong": ["sabyeong","private armies","private soldiers"],
+"Hopae": ["hopae","household tally","identity tag"],
+"Jocheonsa": ["jocheonsa","Joseon embassies to Ming"],
+"Six_Garrisons_of_Joseon": ["Yukjin","six garrisons","Six Garrisons of Joseon"],
+"Treaty_of_Kyehae": ["Treaty of Gyehae","Gyehae Treaty","Kyehae Treaty"],
+"Three_Ports": ["Three Ports","Sampo","three ports"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50523,7 +50541,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Jokbo": ["text","society","history","korea","joseon","family"],
 "Naehun": ["text","literature","history","korea","joseon","women"],
 "Seowon": ["institution","education","history","korea","joseon","confucianism"],
-"Sungkyunkwan": ["institution","education","history","korea","joseon","confucianism"]
+"Sungkyunkwan": ["institution","education","history","korea","joseon","confucianism"],
+"Taejong_of_Joseon": ["person","ruler","joseon","korea"],
+"Yukjo_jikgyeje": ["institution","government","joseon","korea"],
+"Sabyeong": ["institution","warfare","joseon","korea"],
+"Hopae": ["object","government","joseon","korea"],
+"Jocheonsa": ["institution","diplomacy","joseon","korea"],
+"Six_Garrisons_of_Joseon": ["place","warfare","joseon","korea"],
+"Treaty_of_Kyehae": ["treaty","diplomacy","joseon","korea"],
+"Three_Ports": ["place","trade","joseon","korea"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

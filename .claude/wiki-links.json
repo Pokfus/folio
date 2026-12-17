@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:12Z",
+ "generated": "2026-12-17T21:13Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9900,
-  "redirect-broader": 956,
-  "redirect-variant": 542,
+  "ok": 9902,
+  "redirect-broader": 957,
+  "redirect-variant": 545,
   "section-redirect": 206,
   "disambiguation": 161,
-  "none": 1118,
+  "none": 1122,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101721,6 +101721,90 @@
    "url": "https://en.wikipedia.org/wiki/Great_Ming_Code",
    "via": "glossary",
    "status": "ok"
+  },
+  "ko-411": {
+   "answer": "Taejong",
+   "title": "Taejong of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Taejong_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Taejong"
+  },
+  "ko-412": {
+   "answer": "Yukjo jikgyeje",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-413": {
+   "answer": "sabyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-414": {
+   "answer": "hopae",
+   "title": "Hopae",
+   "url": "https://en.wikipedia.org/wiki/Hopae",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-415": {
+   "answer": "jocheonsa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-416": {
+   "answer": "sadae",
+   "title": "Sadae",
+   "url": "https://en.wikipedia.org/wiki/Sadae",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-417": {
+   "answer": "Jurchens",
+   "title": "Jurchen people",
+   "url": "https://en.wikipedia.org/wiki/Jurchen_people",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Jurchens"
+  },
+  "ko-418": {
+   "answer": "Yukjin",
+   "title": "Yukjin Korean",
+   "url": "https://en.wikipedia.org/wiki/Yukjin_Korean",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yukjin"
+  },
+  "ko-419": {
+   "answer": "Treaty of Gyehae",
+   "title": "Treaty of Kyehae",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Kyehae",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Treaty of Gyehae"
+  },
+  "ko-420": {
+   "answer": "Three Ports",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Disturbance of the Three Ports",
+    "Port of Busan",
+    "Treaty ports",
+    "List of battles involving Korea",
+    "North Korea"
+   ]
   }
  }
 }
