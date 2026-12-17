@@ -1037,13 +1037,13 @@ that comes to hand.
     jp-579  Ie
     jp-580  The Meiji police and local government
     jp-581  Imperial Rescript on Education
-    jp-582  Meiji education reform
-    jp-583  The Japanese school system
+    jp-582  Gakusei (the Education System Order of 1872)
+    jp-583  Gakkōrei (the School Orders of 1886)
     jp-584  State Shinto
     jp-585  Shinbutsu bunri
     jp-586  Haibutsu kishaku
-    jp-587  Shrines and the Meiji state
-    jp-588  The invention of Japanese tradition
+    jp-587  Modern shrine ranking system
+    jp-588  Kigensetsu
     jp-589  Imperial Rescript to Soldiers and Sailors
     jp-590  Imperial Japanese Army
     jp-591  Imperial Japanese Navy

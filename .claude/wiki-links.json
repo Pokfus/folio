@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:03Z",
+ "generated": "2026-12-17T21:06Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9905,
-  "redirect-broader": 947,
+  "ok": 9911,
+  "redirect-broader": 948,
   "redirect-variant": 542,
-  "section-redirect": 204,
+  "section-redirect": 205,
   "disambiguation": 160,
-  "none": 1105,
+  "none": 1107,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101492,6 +101492,89 @@
    "answer": "abolition of the han system",
    "title": "Abolition of the han system",
    "url": "https://en.wikipedia.org/wiki/Abolition_of_the_han_system",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-581": {
+   "answer": "Imperial Rescript on Education",
+   "title": "Imperial Rescript on Education",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Rescript_on_Education",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-582": {
+   "answer": "Gakusei",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Gakusei",
+   "target": "History of education in Japan#Meiji period"
+  },
+  "jp-583": {
+   "answer": "Gakkōrei",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ryūzaburō Ōtomo"
+   ]
+  },
+  "jp-584": {
+   "answer": "State Shinto",
+   "title": "State Shinto",
+   "url": "https://en.wikipedia.org/wiki/State_Shinto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-585": {
+   "answer": "Shinbutsu bunri",
+   "title": "Shinbutsu bunri",
+   "url": "https://en.wikipedia.org/wiki/Shinbutsu_bunri",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-586": {
+   "answer": "Haibutsu kishaku",
+   "title": "Haibutsu kishaku",
+   "url": "https://en.wikipedia.org/wiki/Haibutsu_kishaku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-587": {
+   "answer": "Modern shrine ranking system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Modern system of ranked Shinto shrines",
+    "Twenty-Two Shrines",
+    "Beppyo shrine",
+    "Ichinomiya",
+    "History of Japan"
+   ]
+  },
+  "jp-588": {
+   "answer": "Kigensetsu",
+   "title": "National Foundation Day (Japan)",
+   "url": "https://en.wikipedia.org/wiki/National_Foundation_Day_(Japan)",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kigensetsu"
+  },
+  "jp-589": {
+   "answer": "Imperial Rescript to Soldiers and Sailors",
+   "title": "Imperial Rescript to Soldiers and Sailors",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Rescript_to_Soldiers_and_Sailors",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-590": {
+   "answer": "Imperial Japanese Army",
+   "title": "Imperial Japanese Army",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Japanese_Army",
    "via": "glossary",
    "status": "ok"
   }

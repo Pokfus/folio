@@ -15901,7 +15901,15 @@ window.GLOSSARY = {
 "Kido_Takayoshi": "",
 "Saigō_Takamori": "",
 "Iwakura_Tomomi": "",
-"Abolition_of_the_han_system": ""
+"Abolition_of_the_han_system": "",
+"Imperial_Rescript_on_Education": "",
+"Gakusei": "",
+"Gakkōrei": "",
+"State_Shinto": "",
+"Shinbutsu_bunri": "",
+"Haibutsu_kishaku": "",
+"Modern_system_of_ranked_Shinto_shrines": "",
+"National_Foundation_Day": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23390,7 +23398,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kido_Takayoshi": "1833–1877",
 "Saigō_Takamori": "1828–1877",
 "Iwakura_Tomomi": "1825–1883",
-"Abolition_of_the_han_system": "1871"
+"Abolition_of_the_han_system": "1871",
+"Imperial_Rescript_on_Education": "1890 to 1948",
+"Gakusei": "1872 to 1879",
+"Gakkōrei": "1886",
+"State_Shinto": "1868 to 1945",
+"Shinbutsu_bunri": "1868",
+"Haibutsu_kishaku": "1868 to 1871",
+"Modern_system_of_ranked_Shinto_shrines": "1871 to 1945",
+"National_Foundation_Day": "1873"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34218,7 +34234,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kido_Takayoshi": ["Katsura Kogorō","Katsura Kogoro","Kido Kōin","Kido Koin"],
 "Saigō_Takamori": ["Saigo Takamori","Saigō Kichinosuke","Saigo Kichinosuke"],
 "Iwakura_Tomomi": ["Iwakura"],
-"Abolition_of_the_han_system": ["haihan chiken","Haihan chiken","abolition of the domains","abolition of the han"]
+"Abolition_of_the_han_system": ["haihan chiken","Haihan chiken","abolition of the domains","abolition of the han"],
+"Imperial_Rescript_on_Education": ["Kyōiku chokugo","Kyoiku chokugo","Rescript on Education"],
+"Gakusei": ["Education System Order","Gakusei"],
+"Gakkōrei": ["Gakkorei","School Orders","School Order"],
+"State_Shinto": ["State Shintō","Kokka Shintō","Kokka Shinto"],
+"Shinbutsu_bunri": ["Shinbutsu Bunri","shinbutsu bunri","separation of kami and buddhas","separation of Shinto and Buddhism"],
+"Haibutsu_kishaku": ["Haibutsukishaku","haibutsu kishaku","haibutsu-kishaku"],
+"Modern_system_of_ranked_Shinto_shrines": ["modern shrine ranking system","Modern shrine ranking system","shakaku seido","kindai shakaku seido"],
+"National_Foundation_Day": ["Kigensetsu","Kigen-setsu","Kenkoku Kinen no Hi"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -34564,7 +34588,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Nanbanjin": true,
 "Kish_(Sumer)": true,
 "Tsu,_Mie": true,
-"Saga_(city)": true
+"Saga_(city)": true,
+"Gakusei": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -50469,7 +50494,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kido_Takayoshi": ["person","history","japan","meiji","politics"],
 "Saigō_Takamori": ["person","history","japan","meiji","warfare"],
 "Iwakura_Tomomi": ["person","history","japan","meiji","politics"],
-"Abolition_of_the_han_system": ["event","history","japan","meiji","politics"]
+"Abolition_of_the_han_system": ["event","history","japan","meiji","politics"],
+"Imperial_Rescript_on_Education": ["document","education","history","japan","meiji"],
+"Gakusei": ["law","education","history","japan","meiji"],
+"Gakkōrei": ["law","education","history","japan","meiji"],
+"State_Shinto": ["concept","religion","shinto","history","japan"],
+"Shinbutsu_bunri": ["policy","religion","shinto","buddhism","japan"],
+"Haibutsu_kishaku": ["movement","religion","buddhism","history","japan"],
+"Modern_system_of_ranked_Shinto_shrines": ["institution","religion","shinto","history","japan"],
+"National_Foundation_Day": ["holiday","history","shinto","japan","meiji"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

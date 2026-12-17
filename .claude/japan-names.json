@@ -318,5 +318,15 @@
   "jp-547": ["木戸孝允", "Kido Takayoshi"],
   "jp-548": ["西郷隆盛", "Saigō Takamori"],
   "jp-549": ["岩倉具視", "Iwakura Tomomi"],
-  "jp-550": ["廃藩置県", "haihan chiken"]
+  "jp-550": ["廃藩置県", "haihan chiken"],
+  "jp-581": ["教育勅語", "Kyōiku chokugo"],
+  "jp-582": ["学制", "Gakusei"],
+  "jp-583": ["学校令", "Gakkōrei"],
+  "jp-584": ["国家神道", "Kokka Shintō"],
+  "jp-585": ["神仏分離", "Shinbutsu bunri"],
+  "jp-586": ["廃仏毀釈", "Haibutsu kishaku"],
+  "jp-587": ["近代社格制度", "Kindai shakaku seido"],
+  "jp-588": ["紀元節", "Kigensetsu"],
+  "jp-589": ["軍人勅諭", "Gunjin chokuyu"],
+  "jp-590": ["大日本帝国陸軍", "Dai-Nippon Teikoku Rikugun"]
 }
