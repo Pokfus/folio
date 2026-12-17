@@ -1271,16 +1271,16 @@ that comes to hand.
     jp-788  Censorship under the Occupation
     jp-789  Reverse Course
     jp-790  The Red Purge
-    jp-791  The Dodge Line
-    jp-792  The Korean War and the Japanese economy
-    jp-793  The National Police Reserve and the Self-Defense Forces
+    jp-791  Dodge Line
+    jp-792  special procurements
+    jp-793  National Police Reserve
     jp-794  Treaty of San Francisco
     jp-795  Treaty of Mutual Cooperation and Security
-    jp-796  Repatriation and the returnees
-    jp-797  Postwar hunger and the black market
-    jp-798  Hiroshima and Nagasaki after 1945
-    jp-799  Hibakusha
-    jp-800  What the Occupation changed and what it left
+    jp-796  hikiagesha
+    jp-797  yami-ichi
+    jp-798  Atomic Bomb Casualty Commission
+    jp-799  hibakusha
+    jp-800  San Francisco System
 
 ### The economic miracle — `jp-miracle`
 

@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10145 | the title is the article |
+| `ok` | 10151 | the title is the article |
 | `redirect-variant` | 560 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 974 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 975 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 208 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 162 | only a disambiguation page; no link could be chosen |
-| `none` | 1164 | nothing matched; no link |
+| `none` | 1167 | nothing matched; no link |
 
-**11815 of 13355 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11822 of 13365 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (974)
+## Redirected to a differently named article — check each (975)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -496,6 +496,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-632` **Gapsin Coup** → [Kapsin Coup](https://en.wikipedia.org/wiki/Kapsin_Coup) (from `Gapsin Coup`)
 - `jp-667` **Japanese socialism** → [Socialism in the Empire of Japan](https://en.wikipedia.org/wiki/Socialism_in_the_Empire_of_Japan) (from `Japanese socialism`)
 - `jp-692` **Kōdōha** → [Imperial Way Faction](https://en.wikipedia.org/wiki/Imperial_Way_Faction) (from `Kōdōha`)
+- `jp-795` **Treaty of Mutual Cooperation and Security** → [Treaty of Mutual Cooperation and Security between the United States and Japan](https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan) (from `Treaty of Mutual Cooperation and Security`)
 - `ko-002` **Korean Peninsula** → [Korea](https://en.wikipedia.org/wiki/Korea) (from `Korean Peninsula`)
 - `ko-005` **Changma** → [East Asian rainy season](https://en.wikipedia.org/wiki/East_Asian_rainy_season) (from `Changma`)
 - `ko-014` **West Liao River** → [Xiliao River](https://en.wikipedia.org/wiki/Xiliao_River) (from `West Liao River`)
@@ -1548,7 +1549,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1164)
+## No article found (1167)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2247,6 +2248,9 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-694` **government by assassination** — search suggests `Assassination of Empress Myeongseong`, `List of heads of state and government who were assassinated or executed`, `Assassination Classroom (film)`, `Assassination of Inejirō Asanuma`, `Assassination`
 - `jp-774` **symbol emperor system** — search suggests `Emperor system`, `Naruhito`, `Emperor of Japan`, `List of emperors of Japan`, `Hirohito`
 - `jp-778` **Occupation purge** — search suggests `Purge (occupied Japan)`, `Red Purge`, `Occupation of Japan`, `Purge`, `Japanese occupation of Singapore`
+- `jp-792` **special procurements** — search suggests `Special Forces Group (Japan)`, `Dodge Line`, `Special Naval Landing Forces`, `List of equipment of the Japan Ground Self-Defense Force`, `Agreement on Government Procurement`
+- `jp-796` **hikiagesha** — search suggests `Futsukaichi Rest Home`
+- `jp-797` **yami-ichi**
 - `ko-016` **Goryeo long wall** — search suggests `Ch'ŏlli changsŏng`, `Goryeo`, `Mongol invasions of Korea`, `Timeline of Korean history`, `Ganghwasanseong Fortress`
 - `ko-021` **Palaeolithic Korea** — search suggests `Prehistoric Korea`, `Korea under Japanese rule`, `List of monarchs of Korea`, `Three Kingdoms of Korea`, `National Museum of Korea`
 - `ko-022` **Jeongok-ri** — search suggests `Jeongok station`, `List of archaeological sites in Korea`, `Jeongok Prehistory Museum`, `Yeoncheon County`, `Gyeongwon Line`

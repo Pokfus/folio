@@ -16221,7 +16221,14 @@ window.GLOSSARY = {
 "Symbol_emperor_system": "",
 "Radhabinod_Pal": "",
 "Purge_(occupied_Japan)": "",
-"Shinto_Directive": ""
+"Shinto_Directive": "",
+"Dodge_Line": "",
+"Special_procurements": "",
+"National_Police_Reserve": "",
+"Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan": "",
+"Hikiagesha": "",
+"Yami-ichi": "",
+"San_Francisco_System": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23862,7 +23869,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Japan–Korea_Treaty_of_1876": "1876",
 "Radhabinod_Pal": "1886–1967",
 "Purge_(occupied_Japan)": "1946–1951",
-"Shinto_Directive": "1945"
+"Shinto_Directive": "1945",
+"Dodge_Line": "1949",
+"Special_procurements": "1950–1953",
+"National_Police_Reserve": "1950–1952",
+"Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan": "1960",
+"Hikiagesha": "1945–1958",
+"Yami-ichi": "1945–1950",
+"San_Francisco_System": "1951"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34954,7 +34968,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Symbol_emperor_system": ["symbol emperor system","Symbol emperor system"],
 "Radhabinod_Pal": ["Radhabinod Pal","Justice Pal"],
 "Purge_(occupied_Japan)": ["Occupation purge","occupation purge"],
-"Shinto_Directive": ["Shintō Directive","Shinto directive","Shintō Shirei"]
+"Shinto_Directive": ["Shintō Directive","Shinto directive","Shintō Shirei"],
+"Dodge_Line": ["Dodge Plan"],
+"Special_procurements": ["special procurements","special procurement","tokuju"],
+"National_Police_Reserve": ["Police Reserve","Keisatsu Yobitai"],
+"Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan": ["Treaty of Mutual Cooperation and Security","US–Japan Security Treaty","Japan–US Security Treaty"],
+"Hikiagesha": ["hikiagesha"],
+"Yami-ichi": ["yami-ichi","yamiichi"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51533,7 +51553,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Symbol_emperor_system": ["concept","history","japan","showa","monarchy","politics"],
 "Radhabinod_Pal": ["person","history","law","india","japan"],
 "Purge_(occupied_Japan)": ["event","history","japan","showa","occupation","politics"],
-"Shinto_Directive": ["text","history","japan","showa","religion","occupation"]
+"Shinto_Directive": ["text","history","japan","showa","religion","occupation"],
+"Dodge_Line": ["event","history","japan","showa","economics"],
+"Special_procurements": ["event","history","japan","showa","economics"],
+"National_Police_Reserve": ["institution","history","japan","showa","military"],
+"Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan": ["text","history","japan","showa","diplomacy","treaty"],
+"Hikiagesha": ["people","history","japan","showa","migration"],
+"Yami-ichi": ["practice","history","japan","showa","economics"],
+"San_Francisco_System": ["concept","history","japan","showa","diplomacy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

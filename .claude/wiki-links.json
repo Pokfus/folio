@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T23:24Z",
+ "generated": "2026-12-17T23:28Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10145,
-  "redirect-broader": 974,
+  "ok": 10151,
+  "redirect-broader": 975,
   "redirect-variant": 560,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1164,
+  "none": 1167,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -104355,6 +104355,88 @@
    "answer": "Constitution of Japan",
    "title": "Constitution of Japan",
    "url": "https://en.wikipedia.org/wiki/Constitution_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-791": {
+   "answer": "Dodge Line",
+   "title": "Dodge Line",
+   "url": "https://en.wikipedia.org/wiki/Dodge_Line",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-792": {
+   "answer": "special procurements",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Special Forces Group (Japan)",
+    "Dodge Line",
+    "Special Naval Landing Forces",
+    "List of equipment of the Japan Ground Self-Defense Force",
+    "Agreement on Government Procurement"
+   ]
+  },
+  "jp-793": {
+   "answer": "National Police Reserve",
+   "title": "National Police Reserve",
+   "url": "https://en.wikipedia.org/wiki/National_Police_Reserve",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-794": {
+   "answer": "Treaty of San Francisco",
+   "title": "Treaty of San Francisco",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_San_Francisco",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-795": {
+   "answer": "Treaty of Mutual Cooperation and Security",
+   "title": "Treaty of Mutual Cooperation and Security between the United States and Japan",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Treaty of Mutual Cooperation and Security"
+  },
+  "jp-796": {
+   "answer": "hikiagesha",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Futsukaichi Rest Home"
+   ]
+  },
+  "jp-797": {
+   "answer": "yami-ichi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-798": {
+   "answer": "Atomic Bomb Casualty Commission",
+   "title": "Atomic Bomb Casualty Commission",
+   "url": "https://en.wikipedia.org/wiki/Atomic_Bomb_Casualty_Commission",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-799": {
+   "answer": "hibakusha",
+   "title": "Hibakusha",
+   "url": "https://en.wikipedia.org/wiki/Hibakusha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-800": {
+   "answer": "San Francisco System",
+   "title": "San Francisco System",
+   "url": "https://en.wikipedia.org/wiki/San_Francisco_System",
    "via": "glossary",
    "status": "ok"
   }
