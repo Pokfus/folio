@@ -15960,7 +15960,15 @@ window.GLOSSARY = {
 "Heumgyeonggak": "",
 "Cheonsang_Yeolcha_Bunyajido": "",
 "Dongguk_jido": "",
-"Gangnido": ""
+"Gangnido": "",
+"Hyangyak_jipseongbang": "",
+"Donguibogam": "",
+"Heo_Jun": "",
+"Geumyang_japrok": "",
+"Haifukiho": "",
+"Gyemija": "",
+"Gyoseogwan": "",
+"Sanhak_gyemong": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23485,7 +23493,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Heumgyeonggak": "1438",
 "Cheonsang_Yeolcha_Bunyajido": "1395",
 "Dongguk_jido": "1463",
-"Gangnido": "1402"
+"Gangnido": "1402",
+"Hyangyak_jipseongbang": "1431–1433",
+"Donguibogam": "1596–1613",
+"Heo_Jun": "1539–1615",
+"Geumyang_japrok": "1475–1492",
+"Haifukiho": "1503",
+"Gyemija": "1403",
+"Gyoseogwan": "1392–1777",
+"Sanhak_gyemong": "1299"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34372,7 +34388,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Heumgyeonggak": ["Heumgyeonggak Pavilion"],
 "Cheonsang_Yeolcha_Bunyajido": ["Cheonsang yeolcha bunyajido","Cheonsang Yeolcha Bunyajido star map"],
 "Dongguk_jido": ["Dongguk jido","Tongguk chido"],
-"Gangnido": ["Kangnido","Honil gangni yeokdae gukdo jido"]
+"Gangnido": ["Kangnido","Honil gangni yeokdae gukdo jido"],
+"Hyangyak_jipseongbang": ["Hyangyak jipseongbang","Compendium of Native Korean Prescriptions"],
+"Donguibogam": ["Dongui Bogam","Dongui bogam","Tongui pogam","Precious Mirror of Eastern Medicine"],
+"Heo_Jun": ["Heo Jun","Hŏ Chun","Ho Jun","Hur Jun"],
+"Geumyang_japrok": ["Geumyang japrok","Kŭmyang chamnok","Kumyang chamnok","Miscellaneous Records of Geumyang"],
+"Haifukiho": ["lead-silver separation method","Haifuki-ho","haifuki","yeoneun bullibeop","Danchon method","ash-blowing method"],
+"Gyemija": ["Gyemija","Kyemija","Kyemi-ja","Gyemi type","Jeonghaeja"],
+"Gyoseogwan": ["Gyoseogwan","Kyosŏgwan","Gyoseogam","Office of Editorial Review","Ungak"],
+"Sanhak_gyemong": ["Sanhak gyemong","Sinpyeon sanhak gyemong","Suanxue qimeng","Introduction to Mathematics","Introduction to Arithmetic"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50682,7 +50706,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Heumgyeonggak": ["building","science","astronomy","korea","joseon"],
 "Cheonsang_Yeolcha_Bunyajido": ["object","science","astronomy","korea","joseon"],
 "Dongguk_jido": ["object","geography","cartography","korea","joseon"],
-"Gangnido": ["object","geography","cartography","korea","joseon"]
+"Gangnido": ["object","geography","cartography","korea","joseon"],
+"Hyangyak_jipseongbang": ["text","medicine","science","korea","joseon"],
+"Donguibogam": ["text","medicine","science","korea","joseon"],
+"Heo_Jun": ["person","physician","medicine","korea","joseon"],
+"Geumyang_japrok": ["text","agriculture","korea","joseon"],
+"Haifukiho": ["technology","metallurgy","korea","joseon","japan"],
+"Gyemija": ["technology","printing","korea","joseon"],
+"Gyoseogwan": ["institution","printing","korea","joseon"],
+"Sanhak_gyemong": ["text","mathematics","korea","joseon"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

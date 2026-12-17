@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:30Z",
+ "generated": "2026-12-17T21:32Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9916,
-  "redirect-broader": 966,
+  "ok": 9917,
+  "redirect-broader": 967,
   "redirect-variant": 551,
   "section-redirect": 207,
   "disambiguation": 161,
-  "none": 1132,
+  "none": 1138,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -102155,6 +102155,77 @@
    "url": "https://en.wikipedia.org/wiki/Gangnido",
    "via": "glossary",
    "status": "ok"
+  },
+  "ko-481": {
+   "answer": "Hyangyak jipseongbang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Traditional Korean medicine",
+    "Korean cuisine",
+    "Donguibogam",
+    "List of Treasures of South Korea (1995–1999)",
+    "List of Treasures of South Korea (1990–1994)"
+   ]
+  },
+  "ko-482": {
+   "answer": "Donguibogam",
+   "title": "Donguibogam",
+   "url": "https://en.wikipedia.org/wiki/Donguibogam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-483": {
+   "answer": "Heo Jun",
+   "title": "Hŏ Chun",
+   "url": "https://en.wikipedia.org/wiki/H%C5%8F_Chun",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Heo Jun"
+  },
+  "ko-484": {
+   "answer": "Geumyang japrok",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-485": {
+   "answer": "lead-silver separation method",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-488": {
+   "answer": "Gyemija",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-489": {
+   "answer": "Gyoseogwan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-490": {
+   "answer": "Sanhak gyemong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "List of Treasures of South Korea (1995–1999)"
+   ]
   }
  }
 }

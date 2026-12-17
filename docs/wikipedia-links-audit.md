@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9916 | the title is the article |
+| `ok` | 9917 | the title is the article |
 | `redirect-variant` | 551 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 966 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 967 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 161 | only a disambiguation page; no link could be chosen |
-| `none` | 1132 | nothing matched; no link |
+| `none` | 1138 | nothing matched; no link |
 
-**11569 of 13075 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11571 of 13083 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (966)
+## Redirected to a differently named article — check each (967)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -567,6 +567,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-469` **hojeok** → [Hoju](https://en.wikipedia.org/wiki/Hoju) (from `Hojeok`)
 - `ko-474` **Annals of the Joseon Dynasty** → [Veritable Records of the Joseon Dynasty](https://en.wikipedia.org/wiki/Veritable_Records_of_the_Joseon_Dynasty) (from `Annals of the Joseon Dynasty`)
 - `ko-475` **sagwan** → [Teak](https://en.wikipedia.org/wiki/Teak) (from `Sagwan`)
+- `ko-483` **Heo Jun** → [Hŏ Chun](https://en.wikipedia.org/wiki/H%C5%8F_Chun) (from `Heo Jun`)
 - `ko-491` **Akhak gwebeom** → [Akhak kwebŏm](https://en.wikipedia.org/wiki/Akhak_kweb%C5%8Fm) (from `Akhak gwebeom`)
 - `ko-492` **Dohwaseo** → [Tohwasŏ](https://en.wikipedia.org/wiki/Tohwas%C5%8F) (from `Dohwaseo`)
 - `ko-493` **An Gyeon** → [An Kyŏn](https://en.wikipedia.org/wiki/An_Ky%C5%8Fn) (from `An Gyeon`)
@@ -1538,7 +1539,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1132)
+## No article found (1138)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2344,6 +2345,12 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-473` **Gyeongyeon** — search suggests `Joseon`, `Yi I`, `Three offices of Joseon`, `Hongmun'gwan`
 - `ko-476` **Gwansanggam** — search suggests `Ch'ŭgugi`, `Nam Sago`, `Kim Dae-jung`, `Gyeogam Yurok`, `List of Treasures of South Korea (1985–1989)`
 - `ko-479` **Dongguk jido** — search suggests `National Treasure (South Korea)`, `Yun Tusŏ`, `List of Treasures of South Korea (2005–2009)`
+- `ko-481` **Hyangyak jipseongbang** — search suggests `Traditional Korean medicine`, `Korean cuisine`, `Donguibogam`, `List of Treasures of South Korea (1995–1999)`, `List of Treasures of South Korea (1990–1994)`
+- `ko-484` **Geumyang japrok**
+- `ko-485` **lead-silver separation method**
+- `ko-488` **Gyemija**
+- `ko-489` **Gyoseogwan**
+- `ko-490` **Sanhak gyemong** — search suggests `List of Treasures of South Korea (1995–1999)`
 - `ko-495` **Bunwon** — search suggests `Gwangju, Gyeonggi`, `Joseon`, `Korean Martyrs`, `Joseon white porcelain`, `Goddess of Fire`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
