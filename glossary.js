@@ -16161,7 +16161,14 @@ window.GLOSSARY = {
 "Taishō_political_crisis": "",
 "Hara_Takashi": "",
 "Sakuzō_Yoshino": "",
-"Japan_during_World_War_I": ""
+"Japan_during_World_War_I": "",
+"Siberian_intervention": "",
+"Rice_riots_of_1918": "",
+"Yūaikai": "",
+"Socialism_in_the_Empire_of_Japan": "",
+"Japanese_Communist_Party": "",
+"Universal_Manhood_Suffrage_Law": "",
+"Peace_Preservation_Law": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23754,7 +23761,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Taishō_political_crisis": "1912–1913",
 "Hara_Takashi": "1856–1921",
 "Sakuzō_Yoshino": "1878–1933",
-"Japan_during_World_War_I": "1914–1918"
+"Japan_during_World_War_I": "1914–1918",
+"Siberian_intervention": "1918–1922",
+"Rice_riots_of_1918": "1918",
+"Yūaikai": "1912–1921",
+"Japanese_Communist_Party": "1922–",
+"Universal_Manhood_Suffrage_Law": "1925",
+"Peace_Preservation_Law": "1925–1945"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34787,7 +34800,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Taishō_political_crisis": ["Taisho political crisis","Taishō Political Crisis"],
 "Hara_Takashi": ["Hara Kei"],
 "Sakuzō_Yoshino": ["Yoshino Sakuzō","Yoshino Sakuzo","Sakuzo Yoshino","minponshugi"],
-"Japan_during_World_War_I": ["Japan in World War I","Japan in the First World War"]
+"Japan_during_World_War_I": ["Japan in World War I","Japan in the First World War"],
+"Siberian_intervention": ["Siberian Intervention","Siberian Expedition","Japanese intervention in Siberia"],
+"Rice_riots_of_1918": ["Rice Riots","Rice riots","Kome sōdō","Kome sodo"],
+"Yūaikai": ["Yuaikai","Friendly Society"],
+"Socialism_in_the_Empire_of_Japan": ["Japanese socialism","socialism in Japan"],
+"Japanese_Communist_Party": ["JCP","Japan Communist Party","Nihon Kyōsantō","Nihon Kyosanto"],
+"Universal_Manhood_Suffrage_Law": ["General Election Law","Universal Manhood Suffrage Act","universal manhood suffrage"],
+"Peace_Preservation_Law": ["Chian Iji Hō","Chian Iji Ho","Peace Preservation Law of 1925"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51306,7 +51326,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Taishō_political_crisis": ["event","politics","history","japan","taisho"],
 "Hara_Takashi": ["person","politics","history","japan","taisho"],
 "Sakuzō_Yoshino": ["person","politics","history","japan","taisho"],
-"Japan_during_World_War_I": ["event","warfare","history","japan","taisho"]
+"Japan_during_World_War_I": ["event","warfare","history","japan","taisho"],
+"Siberian_intervention": ["event","history","warfare","russia","japan"],
+"Rice_riots_of_1918": ["event","history","protest","japan","taisho"],
+"Yūaikai": ["institution","history","labour","japan","taisho"],
+"Socialism_in_the_Empire_of_Japan": ["concept","history","politics","japan","taisho"],
+"Japanese_Communist_Party": ["institution","history","politics","japan"],
+"Universal_Manhood_Suffrage_Law": ["text","history","politics","law","japan"],
+"Peace_Preservation_Law": ["text","history","politics","law","japan"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -1128,14 +1128,14 @@ that comes to hand.
     jp-659  Twenty-One Demands
     jp-660  Paris Peace Conference
     jp-661  Racial Equality Proposal
-    jp-662  Japan and the League of Nations
+    jp-662  League of Nations
     jp-663  Siberian intervention
-    jp-664  The wartime boom and the postwar slump
-    jp-665  Rice riots of 1918
-    jp-666  The Japanese labour movement
-    jp-667  Socialism and the left in Taishō Japan
+    jp-664  World War I boom
+    jp-665  Rice Riots
+    jp-666  Yūaikai
+    jp-667  Japanese socialism
     jp-668  Japanese Communist Party
-    jp-669  The General Election Law of 1925
+    jp-669  Universal Manhood Suffrage Law
     jp-670  Peace Preservation Law
     jp-671  Taishō culture
     jp-672  Modern girls and modern Tokyo

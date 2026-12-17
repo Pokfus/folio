@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T22:31Z",
+ "generated": "2026-12-17T22:35Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10077,
-  "redirect-broader": 969,
-  "redirect-variant": 553,
+  "ok": 10084,
+  "redirect-broader": 970,
+  "redirect-variant": 554,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1144,
+  "none": 1145,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -103508,6 +103508,85 @@
    "answer": "Paris Peace Conference",
    "title": "Paris Peace Conference (1919–1920)",
    "url": "https://en.wikipedia.org/wiki/Paris_Peace_Conference_(1919%E2%80%931920)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-661": {
+   "answer": "Racial Equality Proposal",
+   "title": "Racial Equality Proposal",
+   "url": "https://en.wikipedia.org/wiki/Racial_Equality_Proposal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-662": {
+   "answer": "League of Nations",
+   "title": "League of Nations",
+   "url": "https://en.wikipedia.org/wiki/League_of_Nations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-663": {
+   "answer": "Siberian intervention",
+   "title": "Siberian intervention",
+   "url": "https://en.wikipedia.org/wiki/Siberian_intervention",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-664": {
+   "answer": "World War I boom",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan during World War I",
+    "Korea under Japanese rule",
+    "Post–World War II economic expansion",
+    "World War II",
+    "Japanese economic miracle"
+   ]
+  },
+  "jp-665": {
+   "answer": "Rice Riots",
+   "title": "Rice riots of 1918",
+   "url": "https://en.wikipedia.org/wiki/Rice_riots_of_1918",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Rice Riots"
+  },
+  "jp-666": {
+   "answer": "Yūaikai",
+   "title": "Yūaikai",
+   "url": "https://en.wikipedia.org/wiki/Y%C5%ABaikai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-667": {
+   "answer": "Japanese socialism",
+   "title": "Socialism in the Empire of Japan",
+   "url": "https://en.wikipedia.org/wiki/Socialism_in_the_Empire_of_Japan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Japanese socialism"
+  },
+  "jp-668": {
+   "answer": "Japanese Communist Party",
+   "title": "Japanese Communist Party",
+   "url": "https://en.wikipedia.org/wiki/Japanese_Communist_Party",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-669": {
+   "answer": "Universal Manhood Suffrage Law",
+   "title": "Universal Manhood Suffrage Law",
+   "url": "https://en.wikipedia.org/wiki/Universal_Manhood_Suffrage_Law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-670": {
+   "answer": "Peace Preservation Law",
+   "title": "Peace Preservation Law",
+   "url": "https://en.wikipedia.org/wiki/Peace_Preservation_Law",
    "via": "glossary",
    "status": "ok"
   }
