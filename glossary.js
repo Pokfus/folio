@@ -16158,7 +16158,8 @@ window.GLOSSARY = {
 "Matsukata_deflation": "",
 "Iwasaki_Yatarō": "",
 "Higher_Civil_Service_Examination": "",
-"Fukoku_kyōhei": ""
+"Fukoku_kyōhei": "",
+"Lemnos": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -51294,7 +51295,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Matsukata_deflation": ["event","history","japan","meiji","economy"],
 "Iwasaki_Yatarō": ["person","history","japan","meiji","economy"],
 "Higher_Civil_Service_Examination": ["institution","history","japan","meiji","politics","education"],
-"Fukoku_kyōhei": ["concept","history","japan","meiji","politics","economy"]
+"Fukoku_kyōhei": ["concept","history","japan","meiji","politics","economy"],
+"Lemnos": ["island","aegean","mythology","athens"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

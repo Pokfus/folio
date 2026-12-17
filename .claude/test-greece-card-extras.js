@@ -138,6 +138,8 @@
         ancient Greece and the generic hymn links nothing; Athens (not Mount Olympus) with Argos, Tegea and Olympia; the 960px picture.
      gr-900 (Aphrodite): Aphrodite place by place as a table, Cythera to Argos, Crete and Tegea; the Greek goddess opens ancient
         Greece, Heaven opens Uranus, and Greece and Bird link nothing; Palaepaphos in gold with the cult cities; the 960px picture.
+     gr-901 (Hephaestus): Hephaestus in poem and cult as a table, Iliad 1 to the Hephaisteion; the Theogony's c. 700 BCE in the number
+        section; Greek, Heaven and the Homeric hymn open their own terms, Greece and Hymn link nothing; Lemnos with Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -838,6 +840,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const aphMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-900's map names Palaepaphos, Cythera, Knidos, Athens, Corinth and Sparta, not Mount Olympus", ["Palaepaphos", "Cythera", "Knidos", "Athens", "Corinth", "Sparta"].every((x) => aphMap.includes(x)) && !aphMap.includes("Mount Olympus"), JSON.stringify(aphMap));
+  await open("gr-901");
+  const heph = await facts();
+  check("gr-901 has Hephaestus in poem and cult, Iliad 1 first and the Hephaisteion last", heph.label === "Hephaestus in poem and cult" && heph.rows.length === 8 && heph.rows[0][0] === "Iliad 1: Lemnos" && heph.rows[7][0] === "Athens: the Hephaisteion" && heph.cellFn >= 11, JSON.stringify(heph.rows.map((r) => r[0])));
+  check("…with the golden handmaidens and Talos", heph.rows[1][1].includes("Golden handmaidens") && heph.rows[6][1].includes("Talos"), JSON.stringify([heph.rows[1][1], heph.rows[6][1]]));
+  check("…its cells link Lemnos, Thetis, Pandora, the Sun, the Argonautica and the Hephaisteion", ["Lemnos", "Thetis", "Pandora", "Helios", "Argonautica", "Hephaisteion"].every((k) => heph.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(heph.cellLinks));
+  check("gr-901's Greek, Heaven and Homeric hymn open their terms; Greece and Hymn link nothing", heph.links.includes("Greek=Ancient_Greece") && heph.links.includes("Heaven=Uranus_(mythology)") && heph.links.includes("Homeric hymn=Homeric_Hymns") && !heph.links.some((x) => /=(Greece|Hymn)$/.test(x)), JSON.stringify(heph.links));
+  check("gr-901's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-901's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Hephaistos_Thetis_at_Kylix/.test(heph.img), heph.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hephMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-901's map names Lemnos and Athens", ["Lemnos", "Athens"].every((x) => hephMap.includes(x)), JSON.stringify(hephMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
