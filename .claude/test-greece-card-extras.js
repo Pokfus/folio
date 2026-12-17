@@ -125,6 +125,8 @@
         Mount Olympus with Isthmia, Kalaureia, Methana, Troezen, Pylos and Athens; the 960px picture.
      gr-893 (Demeter): the Hymn to Demeter step by step as a table, with its line numbers; the Theogony's c. 700 BCE in the number section;
         the Greek goddess opens ancient Greece and the hymn its own entry; Eleusis with Acrocorinth, Isthmia and Athens; the 960px picture.
+     gr-895 (Hades): Hades in Greek writers as a table, Hesiod to Lucian; the Theogony's c. 700 BCE in the number section; the Greek god
+        opens ancient Greece, never today's Greece, and "gold" is no answer; Elis with Pylos, Taenarum and Hermione; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -754,6 +756,19 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const demeterMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-893's map names Eleusis, Acrocorinth, Isthmia and Athens", ["Eleusis", "Acrocorinth", "Isthmia", "Athens"].every((x) => demeterMap.includes(x)), JSON.stringify(demeterMap));
+  await open("gr-895");
+  const hades = await facts();
+  check("gr-895 has Hades in Greek writers, Hesiod first and Lucian last", hades.label === "Hades in Greek writers" && hades.rows.length === 8 && hades.rows[0][0].startsWith("Hesiod") && hades.rows[7][0] === "Lucian" && hades.cellFn >= 8, JSON.stringify(hades.rows.map((r) => r[0])));
+  check("…with Pausanias on Taenarum and the belief at Hermione", hades.rows[5][0] === "Pausanias on Taenarum" && hades.rows[6][1].includes("shortcut to Hades"), JSON.stringify(hades.rows.slice(5, 7)));
+  check("…its cells link Rhea, Nysa, Persephone, Elis and Cerberus", ["Rhea_(mythology)", "Nysa_(mythology)", "Persephone", "Elis", "Cerberus"].every((k) => hades.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(hades.cellLinks));
+  check("gr-895's Greek opens ancient Greece, never today's Greece", hades.links.includes("Greek=Ancient_Greece") && !hades.links.some((x) => /=Greece$/.test(x)), JSON.stringify(hades.links));
+  check("gr-895's gold is not marked as the answer", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ans-term")].some((e) => e.textContent.trim() === "gold")));
+  check("gr-895's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-895's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Pinax_with_Persephone_and_Hades/.test(hades.img), hades.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hadesMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-895's map names Elis, Pylos, Taenarum and Hermione", ["Elis", "Pylos", "Taenarum", "Hermione"].every((x) => hadesMap.includes(x)), JSON.stringify(hadesMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
