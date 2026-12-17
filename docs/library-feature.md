@@ -1518,6 +1518,12 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   paragraph of the text. Two inline hexagram glyphs are a modern SVG, and the six mourning charts are tables on
   unnumbered leaves the importer drops (`dropUnnumberedPages`), not pictures. No row, no `figures`. The notes that
   introduce a figure ("the following rude ground-plan … is given") still say so with nothing after them.
+  *Romance of the Three Kingdoms* (Brewitt-Taylor, Kelly & Walsh, 1925) has none to place, checked Dec 2026. Its one
+  picture is the folding map of China in the Three Kingdoms period. Its Commons file IS this printing's (a crop of
+  djvu p. 16 of the Volume I scan Wikisource proofreads, PD-US-expired), but the page prints it as the FRONTISPIECE
+  ("Frontispiece to B.T.'s 'San Kuo.'"), before the dedication, the contents and the preface, so it would stand before
+  Chapter I's first paragraph. No other Commons file is cut from either volume's scan. No row, no `figures`; the
+  front matter already says the map is not reproduced.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
