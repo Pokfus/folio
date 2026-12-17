@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e4d41dcb0985fe8e","counts":{"terms":1805,"points":1569,"countries":236,"windows":2728,"faces":462,"years":116},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c537ef899a7a6d3d","counts":{"terms":1805,"points":1569,"countries":236,"windows":2733,"faces":462,"years":116},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2682,6 +2682,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e4d41dcb0985fe8e","counts":
 "Hangzhou":[120.168,30.252,"city",0,0,0],
 "Hankou":[114.264,30.603,"coord",0,0,0],
 "Hanoi":[105.848,21.035,"capital",0,0,0],
+"Hanyang":[126.99,37.56,"coord",0,0,0],
 "Harappa":[72.864,30.629,"coord",0,0,0],
 "Harare":[31.043,-17.816,"capital",0,0,0],
 "Harbin":[126.648,45.752,"city",0,0,0],
@@ -2711,6 +2712,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e4d41dcb0985fe8e","counts":
 "Heraion_of_Samos":[26.95,37.7,"coord",0,0,0],
 "Herculaneum":[14.348,40.806,"site",0,0,0],
 "Hermopolis":[30.804,27.781,"coord",0,0,0],
+"Heumgyeonggak":[126.977,37.58,"coord",0,0,0],
 "Heungnyunsa":[129.217,35.85,"coord",0,0,0],
 "Hexi_Corridor":[98.845,40.473,"region",0,0,0],
 "Hierakonpolis":[32.779,25.097,"site",0,0,0],
@@ -2752,6 +2754,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e4d41dcb0985fe8e","counts":
 "Huns":[24.722,47.984,"people","pol:huns",451,1.95,1.514,43.513,54.56,53.732],
 "Hwando":[126.163,41.147,"coord",0,0,0],
 "Hwangnyongsa":[129.217,35.85,"coord",0,0,0],
+"Hwaryeong":[127.24,39.545,"coord",0,0,0],
 "Hyderabad":[78.478,17.402,"city",0,0,0],
 "Hyphasis":[75.5,31.4,"coord",0,0,0],
 "Hyōgo_Prefecture":[134.764,35.052,"admin1","adm1:jpn:jp-28",0,40,134.257,34.191,135.449,35.672],
@@ -3927,6 +3930,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e4d41dcb0985fe8e","counts":
 "Seokgatap":[129.217,35.85,"coord",0,0,0],
 "Seokguram":[129.217,35.85,"coord",0,0,0],
 "Seoul":[126.998,37.568,"capital",0,0,0],
+"Seoul_City_Wall":[127.009,37.573,"coord",0,0,0],
 "Serabit_el-Khadim":[33.459,29.037,"coord",0,0,0],
 "Serampore_Mission_Press":[88.34,22.75,"coord",0,0,0],
 "Serapeum_of_Alexandria":[29.897,31.182,"site",0,0,0],
@@ -3986,6 +3990,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e4d41dcb0985fe8e","counts":
 "Sistan":[62,31,"region",0,0,0],
 "Siwa_Oasis":[25.519,29.205,"region",0,0,0],
 "Six_Garrisons":[108.268,41.088,"coord",0,0,0],
+"Six_Garrisons_of_Joseon":[108.268,41.088,"coord",0,0,0],
 "Sixteen_Prefectures":[116.398,39.907,"coord",0,0,0],
 "Skara_Brae":[-3.342,59.049,"site",0,0,0],
 "Skarkos":[25.282,36.732,"site",0,0,0],
