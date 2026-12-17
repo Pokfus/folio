@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9779 | the title is the article |
-| `redirect-variant` | 536 | spelling / plural / qualifier differed; same subject |
+| `ok` | 9789 | the title is the article |
+| `redirect-variant` | 538 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 934 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 937 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 203 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 159 | only a disambiguation page; no link could be chosen |
-| `none` | 1066 | nothing matched; no link |
+| `none` | 1081 | nothing matched; no link |
 
-**11385 of 12819 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11400 of 12849 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (934)
+## Redirected to a differently named article — check each (937)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -531,13 +531,16 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-305` **Gukjagam** → [Kukchagam](https://en.wikipedia.org/wiki/Kukchagam) (from `Gukjagam`)
 - `ko-306` **Gaegyeong** → [Kaesong](https://en.wikipedia.org/wiki/Kaesong) (from `Gaegyeong`)
 - `ko-310` **Battle of Gwiju** → [Battle of Kuju](https://en.wikipedia.org/wiki/Battle_of_Kuju) (from `Battle of Gwiju`)
+- `ko-313` **Gyeongwon Yi clan** → [Incheon Lee clan](https://en.wikipedia.org/wiki/Incheon_Lee_clan) (from `Gyeongwon Yi clan`)
 - `ko-321` **baekjeong** → [Paekchŏng](https://en.wikipedia.org/wiki/Paekch%C5%8Fng) (from `Baekjeong`)
 - `ko-331` **Mun Ik-jeom** → [Mun Ikchŏm](https://en.wikipedia.org/wiki/Mun_Ikch%C5%8Fm) (from `Mun Ik-jeom`)
 - `ko-332` **Namgyeong** → [Names of Seoul](https://en.wikipedia.org/wiki/Names_of_Seoul) (from `Namgyeong`)
 - `ko-335` **Yun Gwan** → [Yun Kwan](https://en.wikipedia.org/wiki/Yun_Kwan) (from `Yun Gwan`)
+- `ko-350` **Goryeo celadon** → [Goryeo ware](https://en.wikipedia.org/wiki/Goryeo_ware) (from `Goryeo celadon`)
 - `ko-357` **Yi Gyubo** → [Yi Kyubo](https://en.wikipedia.org/wiki/Yi_Kyubo) (from `Yi Gyubo`)
 - `ko-359` **Kim Busik** → [Kim Pusik](https://en.wikipedia.org/wiki/Kim_Pusik) (from `Kim Busik`)
 - `ko-389` **Sin Don** → [Sin Ton](https://en.wikipedia.org/wiki/Sin_Ton) (from `Sin Don`)
+- `ko-396` **Jeong Mongju** → [Chŏng Mongju](https://en.wikipedia.org/wiki/Ch%C5%8Fng_Mongju) (from `Jeong Mong-ju`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -1500,7 +1503,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1066)
+## No article found (1081)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2215,6 +2218,13 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-303` **Simu 28-jo** — search suggests `Cabbage Your Life`, `List of American films of 2026`, `Characters of the Marvel Cinematic Universe: A–L`, `Whaling`, `List of American films of 2025`
 - `ko-304` **Twelve Mok** — search suggests `Provinces of Korea`, `Blue Deer school`, `Twelve (TV series)`, `List of leaders of South Korea`, `Joseon`
 - `ko-307` **Manbu Bridge incident** — search suggests `Goryeo`, `History of Sino-Korean relations`, `Parhae`, `Military of Goryeo`
+- `ko-311` **Dobyeongmasa**
+- `ko-312` **Eosadae**
+- `ko-314` **jwaju**
+- `ko-315` **eumseo** — search suggests `Yi Chagyŏm`, `Sŏnggyun'gwan`, `Kim Ik-hun`
+- `ko-316` **minjeon** — search suggests `Paek Nam-un`
+- `ko-317` **Jeonsigwa** — search suggests `Gyeongjong of Goryeo`, `Mokjong of Goryeo`, `Military of Goryeo`
+- `ko-319` **Five Circuits and Two Frontier Regions** — search suggests `American frontier`, `Administrative divisions of the Tang dynasty`, `List of regions of the United States`, `New York (state)`, `List of Fate/Stay Night episodes`
 - `ko-322` **Cheonja sumobeop**
 - `ko-323` **Son Byeon**
 - `ko-324` **namgwi yeoga**
@@ -2228,6 +2238,11 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-336` **Five Doctrinal and Two Meditation Schools** — search suggests `Platform Sutra`, `Korean Seon`, `Buddhism`, `Mohe Zhiguan`, `Buddhist meditation`
 - `ko-337` **seunggwa** — search suggests `Buddhist temples in Korea`
 - `ko-338` **sawonjeon**
+- `ko-342` **Ganhwa Seon**
+- `ko-344` **Chojo Daejanggyeong**
+- `ko-345` **Daejang Dogam** — search suggests `Tripitaka Koreana`
+- `ko-347` **Gyojang** — search suggests `Moon Lovers: Scarlet Heart Ryeo`, `Park Hoon`
+- `ko-348` **Sangjeong gogeum yemun** — search suggests `Ch'oe Yunŭi`, `Timeline of Korean history`, `Goryeo`, `History of printing in East Asia`, `Movable type`
 - `ko-351` **sanggam** — search suggests `Korean pottery and porcelain`, `List of Korean inventions and discoveries`, `Celadon`, `Korean art`, `Goryeo ware`
 - `ko-354` **najeon** — search suggests `Najeonchilgi`, `Lacquer painting`, `National Route 42 (South Korea)`, `National Route 59 (South Korea)`, `National Route 58 (South Korea)`
 - `ko-356` **Gajeon** — search suggests `Yi Sang`
@@ -2241,6 +2256,9 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-384` **Mongolpung** — search suggests `Hanbok`, `Goryeo`, `Gwanbok`, `Hufu`, `Fashion in the Yuan dynasty`
 - `ko-385` **gongnyeo** — search suggests `Nam Jeong-im`, `List of South Korean films of 1969`, `Namkoong Won`
 - `ko-387` **Jeonmin Byeonjeong Dogam** — search suggests `Sin Ton`
+- `ko-393` **sinjin sadaebu**
+- `ko-397` **Battle of Hwangsan** — search suggests `Paekche–Tang War`, `Kyŏn Hwŏn`, `Geumsan County`, `Daejeon`, `Namwon`
+- `ko-400` **Gwajeon law** — search suggests `History of Joseon`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`

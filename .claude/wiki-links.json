@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T04:43Z",
+ "generated": "2026-12-17T04:50Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9779,
-  "redirect-broader": 934,
-  "redirect-variant": 536,
+  "ok": 9789,
+  "redirect-broader": 937,
+  "redirect-variant": 538,
   "section-redirect": 203,
   "disambiguation": 159,
-  "none": 1066,
+  "none": 1081,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -99970,6 +99970,271 @@
    "url": "https://en.wikipedia.org/wiki/Red_Turban_invasions_of_Goryeo",
    "via": "glossary",
    "status": "ok"
+  },
+  "ko-341": {
+   "answer": "Jinul",
+   "title": "Jinul",
+   "url": "https://en.wikipedia.org/wiki/Jinul",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-342": {
+   "answer": "Ganhwa Seon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-343": {
+   "answer": "Tripitaka Koreana",
+   "title": "Tripitaka Koreana",
+   "url": "https://en.wikipedia.org/wiki/Tripitaka_Koreana",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-344": {
+   "answer": "Chojo Daejanggyeong",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-345": {
+   "answer": "Daejang Dogam",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Tripitaka Koreana"
+   ]
+  },
+  "ko-346": {
+   "answer": "Haeinsa",
+   "title": "Haeinsa",
+   "url": "https://en.wikipedia.org/wiki/Haeinsa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-347": {
+   "answer": "Gyojang",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Moon Lovers: Scarlet Heart Ryeo",
+    "Park Hoon"
+   ]
+  },
+  "ko-348": {
+   "answer": "Sangjeong gogeum yemun",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ch'oe Yunŭi",
+    "Timeline of Korean history",
+    "Goryeo",
+    "History of printing in East Asia",
+    "Movable type"
+   ]
+  },
+  "ko-349": {
+   "answer": "Jikji",
+   "title": "Jikji",
+   "url": "https://en.wikipedia.org/wiki/Jikji",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-350": {
+   "answer": "Goryeo celadon",
+   "title": "Goryeo ware",
+   "url": "https://en.wikipedia.org/wiki/Goryeo_ware",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Goryeo celadon"
+  },
+  "ko-311": {
+   "answer": "Dobyeongmasa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-312": {
+   "answer": "Eosadae",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-313": {
+   "answer": "Gyeongwon Yi clan",
+   "title": "Incheon Lee clan",
+   "url": "https://en.wikipedia.org/wiki/Incheon_Lee_clan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Gyeongwon Yi clan"
+  },
+  "ko-314": {
+   "answer": "jwaju",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-315": {
+   "answer": "eumseo",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Yi Chagyŏm",
+    "Sŏnggyun'gwan",
+    "Kim Ik-hun"
+   ]
+  },
+  "ko-316": {
+   "answer": "minjeon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Paek Nam-un"
+   ]
+  },
+  "ko-317": {
+   "answer": "Jeonsigwa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gyeongjong of Goryeo",
+    "Mokjong of Goryeo",
+    "Military of Goryeo"
+   ]
+  },
+  "ko-318": {
+   "answer": "joun",
+   "title": "Joun",
+   "url": "https://en.wikipedia.org/wiki/Joun",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-319": {
+   "answer": "Five Circuits and Two Frontier Regions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "American frontier",
+    "Administrative divisions of the Tang dynasty",
+    "List of regions of the United States",
+    "New York (state)",
+    "List of Fate/Stay Night episodes"
+   ]
+  },
+  "ko-320": {
+   "answer": "bugok",
+   "title": "Bugok",
+   "url": "https://en.wikipedia.org/wiki/Bugok",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-391": {
+   "answer": "wokou",
+   "title": "Wokou",
+   "url": "https://en.wikipedia.org/wiki/Wokou",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-392": {
+   "answer": "Choe Museon",
+   "title": "Ch'oe Musŏn",
+   "url": "https://en.wikipedia.org/wiki/Ch'oe_Mus%C5%8Fn",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Choe Mu-seon"
+  },
+  "ko-393": {
+   "answer": "sinjin sadaebu",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "ko-394": {
+   "answer": "Yi Saek",
+   "title": "Yi Saek",
+   "url": "https://en.wikipedia.org/wiki/Yi_Saek",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-395": {
+   "answer": "An Hyang",
+   "title": "An Hyang",
+   "url": "https://en.wikipedia.org/wiki/An_Hyang",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-396": {
+   "answer": "Jeong Mongju",
+   "title": "Chŏng Mongju",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%8Fng_Mongju",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Jeong Mong-ju"
+  },
+  "ko-397": {
+   "answer": "Battle of Hwangsan",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Paekche–Tang War",
+    "Kyŏn Hwŏn",
+    "Geumsan County",
+    "Daejeon",
+    "Namwon"
+   ]
+  },
+  "ko-398": {
+   "answer": "Wihwado retreat",
+   "title": "Wihwado Retreat",
+   "url": "https://en.wikipedia.org/wiki/Wihwado_Retreat",
+   "via": "search",
+   "status": "ok"
+  },
+  "ko-399": {
+   "answer": "Gongyang",
+   "title": "Gongyang Zhuan",
+   "url": "https://en.wikipedia.org/wiki/Gongyang_Zhuan",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Gongyang"
+  },
+  "ko-400": {
+   "answer": "Gwajeon law",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "History of Joseon"
+   ]
   }
  }
 }
