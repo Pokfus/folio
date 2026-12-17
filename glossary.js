@@ -15960,7 +15960,16 @@ window.GLOSSARY = {
 "Seikanron": "",
 "Tōkyō_tento": "",
 "Six_Great_Imperial_Tours": "",
-"Political_crisis_of_1881": ""
+"Political_crisis_of_1881": "",
+"Imperial_Japanese_Navy": "",
+"Jakob_Meckel": "",
+"Yamagata_Aritomo": "",
+"Independence_of_the_supreme_command": "",
+"Sale_of_government_enterprises": "",
+"Matsukata_deflation": "",
+"Iwasaki_Yatarō": "",
+"Higher_Civil_Service_Examination": "",
+"Fukoku_kyōhei": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23483,7 +23492,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Seikanron": "1873",
 "Tōkyō_tento": "1868–1869",
 "Six_Great_Imperial_Tours": "1872–1885",
-"Political_crisis_of_1881": "1881"
+"Political_crisis_of_1881": "1881",
+"Jakob_Meckel": "1842–1906",
+"Yamagata_Aritomo": "1838–1922",
+"Sale_of_government_enterprises": "1880–1896",
+"Matsukata_deflation": "1881–1885",
+"Iwasaki_Yatarō": "1835–1885"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34370,7 +34384,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Seikanron": ["seikanron","Seikan-ron","debate on conquering Korea"],
 "Tōkyō_tento": ["Tokyo tento","Tōkyō sento","Tokyo sento","move of the capital to Tokyo"],
 "Six_Great_Imperial_Tours": ["Six Great Imperial Tours","rokudai junkō","rokudai junko","Meiji imperial tours"],
-"Political_crisis_of_1881": ["Political Crisis of 1881","political crisis of 1881","Meiji 14 political crisis","Meiji jūyonen no seihen","Meiji juyonen no seihen"]
+"Political_crisis_of_1881": ["Political Crisis of 1881","political crisis of 1881","Meiji 14 political crisis","Meiji jūyonen no seihen","Meiji juyonen no seihen"],
+"Imperial_Japanese_Navy": ["Japanese Imperial Navy","Dai-Nippon Teikoku Kaigun","Dai Nippon Teikoku Kaigun"],
+"Jakob_Meckel": ["Jacob Meckel","Klemens Wilhelm Jacob Meckel","Klemens Meckel","Meckel"],
+"Yamagata_Aritomo": ["Aritomo Yamagata"],
+"Independence_of_the_supreme_command": ["tōsuiken","tosuiken","Tōsuiken","Tosuiken","tōsuiken no dokuritsu","tosuiken no dokuritsu","right of supreme command"],
+"Sale_of_government_enterprises": ["kan’ei jigyō haraisage","kan'ei jigyo haraisage","sale of state enterprises","privatisation of government enterprises"],
+"Matsukata_deflation": ["Matsukata Deflation","Matsukata defure","Matsukata fiscal policy","Matsukata financial reform"],
+"Iwasaki_Yatarō": ["Iwasaki Yataro","Yataro Iwasaki","Yatarō Iwasaki"],
+"Higher_Civil_Service_Examination": ["Higher Civil Service Examinations","Kōtō bunkan shiken","Koto bunkan shiken","kōtō bunkan shiken","koto bunkan shiken"],
+"Fukoku_kyōhei": ["fukoku kyōhei","fukoku kyohei","Fukoku kyohei","rich country, strong army","enrich the country, strengthen the army"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -34722,7 +34745,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Japanese_yen": true,
 "Genrō": true,
 "Six_Codes": true,
-"Ie_(Japanese_family_system)": true
+"Ie_(Japanese_family_system)": true,
+"Higher_Civil_Service_Examination": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -50686,7 +50710,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Seikanron": ["event","politics","history","korea","japan","meiji"],
 "Tōkyō_tento": ["event","politics","history","japan","meiji"],
 "Six_Great_Imperial_Tours": ["event","monarchy","history","japan","meiji"],
-"Political_crisis_of_1881": ["event","politics","constitution","japan","meiji"]
+"Political_crisis_of_1881": ["event","politics","constitution","japan","meiji"],
+"Imperial_Japanese_Navy": ["institution","history","japan","meiji","warfare"],
+"Jakob_Meckel": ["person","history","japan","meiji","warfare","germany"],
+"Yamagata_Aritomo": ["person","history","japan","meiji","politics","warfare"],
+"Independence_of_the_supreme_command": ["concept","history","japan","meiji","politics","warfare"],
+"Sale_of_government_enterprises": ["event","history","japan","meiji","economy"],
+"Matsukata_deflation": ["event","history","japan","meiji","economy"],
+"Iwasaki_Yatarō": ["person","history","japan","meiji","economy"],
+"Higher_Civil_Service_Examination": ["institution","history","japan","meiji","politics","education"],
+"Fukoku_kyōhei": ["concept","history","japan","meiji","politics","economy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

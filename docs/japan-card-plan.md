@@ -1047,15 +1047,15 @@ that comes to hand.
     jp-589  Imperial Rescript to Soldiers and Sailors
     jp-590  Imperial Japanese Army
     jp-591  Imperial Japanese Navy
-    jp-592  The foreign models for the Japanese forces
+    jp-592  Jakob Meckel
     jp-593  Yamagata Aritomo
     jp-594  The independence of the supreme command
-    jp-595  Meiji fiscal policy
+    jp-595  Sale of government enterprises
     jp-596  Matsukata deflation
     jp-597  Zaibatsu
-    jp-598  Mitsui and Mitsubishi in Meiji Japan
-    jp-599  The Meiji bureaucracy
-    jp-600  What the Meiji state was for
+    jp-598  Iwasaki Yatarō
+    jp-599  Higher Civil Service Examination
+    jp-600  Fukoku kyōhei
 
 ### Society, industry and culture — `jp-meiji-society`
 
