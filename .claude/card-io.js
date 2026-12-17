@@ -46,7 +46,8 @@
 const fs = require("fs");
 const path = require("path");
 
-const ROOT = path.join(__dirname, "..");
+/* FOLIO_CARD_ROOT points the module at a COPY of data.js + data-extra/ (test-card-lines.js); unset, the repo. */
+const ROOT = process.env.FOLIO_CARD_ROOT || path.join(__dirname, "..");
 const DATA = path.join(ROOT, "data.js");
 const EXTRA_DIR = path.join(ROOT, "data-extra");
 
@@ -103,18 +104,16 @@ function loadCards() {
 
 /* ---- write --------------------------------------------------------------- */
 
-/* Serialise a card with its keys in a STABLE order: the order they appear in
-   the first card that has them, so a whole-file rewrite does not reorder every
-   line and turn a one-card change into a 2,895-line diff. */
-function orderedStringify(card, order) {
-  const keys = Object.keys(card).sort((a, b) => {
-    const ia = order.indexOf(a), ib = order.indexOf(b);
-    return (ia === -1 ? 1e9 : ia) - (ib === -1 ? 1e9 : ib);
-  });
-  const o = {};
-  for (const k of keys) o[k] = card[k];
-  return JSON.stringify(o);
-}
+/* Serialise a card with its keys in a STABLE order, so a whole-file rewrite does not reorder every line
+   and turn a one-card change into a 2,895-line diff. Since 2026-12-17 the order is the FIXED list in
+   admin/card-lines.js (KEY_ORDER, frozen from the corpus's own first-appearance order, which is what this
+   function used to derive on every run — so freezing it changed no byte), and the one serialiser lives
+   there: the admin editor's Save (functions/api/admin-save.js) splices a single card's lines with it, and a
+   later writeCards must write the very same bytes. test-card-lines.js proves the round trip.
+   A data-extra row is NOT reordered: it keeps the order its keys already have (each row's own history), and
+   the splice keeps it too, putting a key the row did not have after the ones it had. */
+const CARD_LINES = require("../admin/card-lines.js");
+const orderedStringify = (card) => CARD_LINES.stringifyCard(card);
 
 /* ============================================================================
    THE GUARD THAT MAKES THE COMMONEST CATASTROPHE IMPOSSIBLE (Sep 2026).
@@ -152,9 +151,6 @@ function writeCards(cards, tree, opts) {
         "  missing. Load through loadCards(). If the removal is genuinely meant, pass { allowLoss: true }.");
     }
   }
-  const order = [];
-  for (const c of cards) for (const k of Object.keys(c)) if (!order.includes(k)) order.push(k);
-
   const light = [];
   const heavy = {};   // prefix -> { id -> {fields} }
 
@@ -232,7 +228,7 @@ try {
     " * helper: a reader that does sees every abstract as empty, and a writer that does deletes 12.6 MB\n" +
     " * without erroring. */\n" +
     "window.CARD_DATA = [\n";
-  fs.writeFileSync(DATA, head + light.map((c) => orderedStringify(c, order)).join(",\n") + "\n];\n\n" + tail);
+  fs.writeFileSync(DATA, head + light.map((c) => orderedStringify(c)).join(",\n") + "\n];\n\n" + tail);
 
   // data-extra/<prefix>.js
   fs.mkdirSync(EXTRA_DIR, { recursive: true });
