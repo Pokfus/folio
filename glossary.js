@@ -16249,7 +16249,9 @@ window.GLOSSARY = {
 "Japanese_diaspora": "",
 "Japanese_settlers_in_Manchuria": "",
 "Economy_of_Manchukuo": "",
-"Colonial_modernity": ""
+"Colonial_modernity": "",
+"Ōkunoshima": "",
+"Asian_Women's_Fund": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23912,7 +23914,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Korean_independence_movement": "1910–1945",
 "Karafuto_Prefecture": "1905–1945",
 "South_Seas_Mandate": "1920–1944",
-"Economy_of_Manchukuo": "1932–1945"
+"Economy_of_Manchukuo": "1932–1945",
+"Ōkunoshima": "1929–1945",
+"Asian_Women's_Fund": "1995–2007"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35030,7 +35034,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Japanese_diaspora": ["Japanese emigration"],
 "Japanese_settlers_in_Manchuria": ["Japanese settlement in Manchuria"],
 "Economy_of_Manchukuo": ["economy of Manchukuo","Manchukuo economy"],
-"Colonial_modernity": ["colonial modernity"]
+"Colonial_modernity": ["colonial modernity"],
+"Ōkunoshima": ["Okunoshima"],
+"Asian_Women's_Fund": ["Asian Women's Fund","AWF"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51637,7 +51643,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Japanese_diaspora": ["people","history","japan","emigration"],
 "Japanese_settlers_in_Manchuria": ["people","history","japan","manchuria","emigration"],
 "Economy_of_Manchukuo": ["concept","history","japan","manchuria","economics"],
-"Colonial_modernity": ["concept","history","colonialism","historiography"]
+"Colonial_modernity": ["concept","history","colonialism","historiography"],
+"Ōkunoshima": ["place","history","japan","warfare","chemical weapons"],
+"Asian_Women's_Fund": ["institution","history","japan","korea","women"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

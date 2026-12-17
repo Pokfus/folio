@@ -1203,16 +1203,16 @@ that comes to hand.
     jp-728  Battle of Wuhan
     jp-729  Battle of Shanghai
     jp-730  Nanjing Massacre
-    jp-731  The evidence and the range of estimates for Nanjing
+    jp-731  Nanking Safety Zone
     jp-732  Three Alls Policy
     jp-733  Unit 731
-    jp-734  Chemical and biological warfare in China
+    jp-734  Ōkunoshima
     jp-735  Comfort women
-    jp-736  The comfort women system and the argument about it
+    jp-736  Asian Women's Fund
     jp-737  Japanese war crimes
-    jp-738  Prisoners of war under Japanese control
+    jp-738  Burma Railway
     jp-739  Greater East Asia Co-Prosperity Sphere
-    jp-740  What the empire was and what it claimed to be
+    jp-740  Hakkō ichiu
 
 ### The war and its end — `jp-war`
 

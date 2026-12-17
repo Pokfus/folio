@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T23:40Z",
+ "generated": "2026-12-17T23:42Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10169,
+  "ok": 10179,
   "redirect-broader": 977,
   "redirect-variant": 560,
   "section-redirect": 208,
@@ -104711,6 +104711,76 @@
    "answer": "Nanjing Massacre",
    "title": "Nanjing Massacre",
    "url": "https://en.wikipedia.org/wiki/Nanjing_Massacre",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-731": {
+   "answer": "Nanking Safety Zone",
+   "title": "Nanking Safety Zone",
+   "url": "https://en.wikipedia.org/wiki/Nanking_Safety_Zone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-732": {
+   "answer": "Three Alls Policy",
+   "title": "Three Alls policy",
+   "url": "https://en.wikipedia.org/wiki/Three_Alls_policy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-733": {
+   "answer": "Unit 731",
+   "title": "Unit 731",
+   "url": "https://en.wikipedia.org/wiki/Unit_731",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-734": {
+   "answer": "Ōkunoshima",
+   "title": "Ōkunoshima",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Ckunoshima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-735": {
+   "answer": "Comfort women",
+   "title": "Comfort women",
+   "url": "https://en.wikipedia.org/wiki/Comfort_women",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-736": {
+   "answer": "Asian Women's Fund",
+   "title": "Asian Women's Fund",
+   "url": "https://en.wikipedia.org/wiki/Asian_Women's_Fund",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-737": {
+   "answer": "Japanese war crimes",
+   "title": "Japanese war crimes",
+   "url": "https://en.wikipedia.org/wiki/Japanese_war_crimes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-738": {
+   "answer": "Burma Railway",
+   "title": "Burma Railway",
+   "url": "https://en.wikipedia.org/wiki/Burma_Railway",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-739": {
+   "answer": "Greater East Asia Co-Prosperity Sphere",
+   "title": "Greater East Asia Co-Prosperity Sphere",
+   "url": "https://en.wikipedia.org/wiki/Greater_East_Asia_Co-Prosperity_Sphere",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-740": {
+   "answer": "Hakkō ichiu",
+   "title": "Hakkō ichiu",
+   "url": "https://en.wikipedia.org/wiki/Hakk%C5%8D_ichiu",
    "via": "glossary",
    "status": "ok"
   }
