@@ -1170,19 +1170,19 @@ that comes to hand.
     jp-698  Cabinet Intelligence Bureau
     jp-699  Anti-Comintern Pact
     jp-700  Marco Polo Bridge Incident
-    jp-701  The outbreak of the Second Sino-Japanese War
+    jp-701  Second Sino-Japanese War
     jp-702  National Mobilization Law
     jp-703  Imperial Rule Assistance Association
-    jp-704  The debate about Japanese fascism
-    jp-705  Why the military took control
+    jp-704  emperor-system fascism
+    jp-705  Military Ministers to be Active-duty Officers Rule
 
 ### The Japanese empire — `jp-colonial`
 
-    jp-706  The Japanese colonial empire
+    jp-706  Japanese colonial empire
     jp-707  Taiwan under Japanese rule
-    jp-708  Gotō Shinpei and colonial development
+    jp-708  Gotō Shinpei
     jp-709  Musha Incident
-    jp-710  Taiwan under wartime mobilisation
+    jp-710  kōminka
     jp-711  Korea under Japanese rule
     jp-712  Government-General of Korea
     jp-713  March First Movement

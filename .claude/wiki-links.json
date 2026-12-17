@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T23:28Z",
+ "generated": "2026-12-17T23:34Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10151,
-  "redirect-broader": 975,
+  "ok": 10158,
+  "redirect-broader": 976,
   "redirect-variant": 560,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1167,
+  "none": 1169,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -104439,6 +104439,85 @@
    "url": "https://en.wikipedia.org/wiki/San_Francisco_System",
    "via": "glossary",
    "status": "ok"
+  },
+  "jp-701": {
+   "answer": "Second Sino-Japanese War",
+   "title": "Second Sino-Japanese War",
+   "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-702": {
+   "answer": "National Mobilization Law",
+   "title": "State General Mobilization Law",
+   "url": "https://en.wikipedia.org/wiki/State_General_Mobilization_Law",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "National Mobilization Law"
+  },
+  "jp-703": {
+   "answer": "Imperial Rule Assistance Association",
+   "title": "Imperial Rule Assistance Association",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Rule_Assistance_Association",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-704": {
+   "answer": "emperor-system fascism",
+   "title": "Emperor-system fascism",
+   "url": "https://en.wikipedia.org/wiki/Emperor-system_fascism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-705": {
+   "answer": "Military Ministers to be Active-duty Officers Rule",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Japan Self-Defense Forces",
+    "Empire of Japan",
+    "Conscription in Taiwan",
+    "Military history of Japan"
+   ]
+  },
+  "jp-706": {
+   "answer": "Japanese colonial empire",
+   "title": "Japanese colonial empire",
+   "url": "https://en.wikipedia.org/wiki/Japanese_colonial_empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-707": {
+   "answer": "Taiwan under Japanese rule",
+   "title": "Taiwan under Japanese rule",
+   "url": "https://en.wikipedia.org/wiki/Taiwan_under_Japanese_rule",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-708": {
+   "answer": "Gotō Shinpei",
+   "title": "Gotō Shinpei",
+   "url": "https://en.wikipedia.org/wiki/Got%C5%8D_Shinpei",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-709": {
+   "answer": "Musha Incident",
+   "title": "Musha Incident",
+   "url": "https://en.wikipedia.org/wiki/Musha_Incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-710": {
+   "answer": "kōminka",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
   }
  }
 }

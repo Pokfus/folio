@@ -16228,7 +16228,12 @@ window.GLOSSARY = {
 "Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan": "",
 "Hikiagesha": "",
 "Yami-ichi": "",
-"San_Francisco_System": ""
+"San_Francisco_System": "",
+"Emperor-system_fascism": "",
+"Military_Ministers_to_be_Active-duty_Officers_Rule": "",
+"Taiwan_under_Japanese_rule": "",
+"Gotō_Shinpei": "",
+"Musha_Incident": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23876,7 +23881,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan": "1960",
 "Hikiagesha": "1945–1958",
 "Yami-ichi": "1945–1950",
-"San_Francisco_System": "1951"
+"San_Francisco_System": "1951",
+"Taiwan_under_Japanese_rule": "1895–1945",
+"Gotō_Shinpei": "1857–1929",
+"Musha_Incident": "1930"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34974,7 +34982,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "National_Police_Reserve": ["Police Reserve","Keisatsu Yobitai"],
 "Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan": ["Treaty of Mutual Cooperation and Security","US–Japan Security Treaty","Japan–US Security Treaty"],
 "Hikiagesha": ["hikiagesha"],
-"Yami-ichi": ["yami-ichi","yamiichi"]
+"Yami-ichi": ["yami-ichi","yamiichi"],
+"Emperor-system_fascism": ["emperor-system fascism","tennōsei fashizumu","tennosei fashizumu","Japanese fascism"],
+"Military_Ministers_to_be_Active-duty_Officers_Rule": ["Military Ministers to be Active-duty Officers Rule","active-duty officer rule","gunbu daijin gen'eki bukan sei","gunbu daijin gen’eki bukan sei"],
+"Taiwan_under_Japanese_rule": ["Japanese rule of Taiwan","Japanese Taiwan"],
+"Gotō_Shinpei": ["Goto Shinpei","Shinpei Goto","Shimpei Goto","Gotō Shimpei"],
+"Musha_Incident": ["Wushe Incident","Musha incident","Wushe incident","Wushe Uprising"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51560,7 +51573,12 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan": ["text","history","japan","showa","diplomacy","treaty"],
 "Hikiagesha": ["people","history","japan","showa","migration"],
 "Yami-ichi": ["practice","history","japan","showa","economics"],
-"San_Francisco_System": ["concept","history","japan","showa","diplomacy"]
+"San_Francisco_System": ["concept","history","japan","showa","diplomacy"],
+"Emperor-system_fascism": ["concept","history","japan","politics","historiography"],
+"Military_Ministers_to_be_Active-duty_Officers_Rule": ["institution","history","japan","politics","military"],
+"Taiwan_under_Japanese_rule": ["era","history","japan","taiwan","colonialism"],
+"Gotō_Shinpei": ["person","history","japan","politics","taiwan"],
+"Musha_Incident": ["event","history","japan","taiwan","colonialism"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
