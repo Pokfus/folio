@@ -1003,16 +1003,16 @@ that comes to hand.
     jp-548  Saigō Takamori
     jp-549  Iwakura Tomomi
     jp-550  Abolition of the han system
-    jp-551  The creation of the prefectures
-    jp-552  The abolition of samurai status
-    jp-553  The commutation of samurai stipends
+    jp-551  Prefectures of Japan
+    jp-552  Shizoku
+    jp-553  Chitsuroku shobun
     jp-554  Haitōrei
-    jp-555  The samurai revolts of the 1870s
+    jp-555  Shizoku rebellions
     jp-556  Satsuma Rebellion
-    jp-557  The death of Saigō and his afterlife
-    jp-558  Conscription in Meiji Japan
-    jp-559  The Meiji land tax reform
-    jp-560  Meiji currency and banking reform
+    jp-557  Battle of Shiroyama
+    jp-558  Conscription Ordinance
+    jp-559  Land Tax Reform
+    jp-560  Yen
     jp-561  Iwakura Mission
     jp-562  What the Iwakura Mission concluded
     jp-563  Foreign advisers in Meiji Japan

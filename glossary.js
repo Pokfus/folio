@@ -15923,7 +15923,16 @@ window.GLOSSARY = {
 "Sakamoto_Ryōma": "",
 "Ee_ja_nai_ka": "",
 "Taisei_Hōkan": "",
-"Boshin_War": ""
+"Boshin_War": "",
+"Prefectures_of_Japan": "",
+"Shizoku": "",
+"Chitsuroku_shobun": "",
+"Haitō_Edict": "",
+"Shizoku_rebellions": "",
+"Satsuma_Rebellion": "",
+"Battle_of_Shiroyama": "",
+"Land_Tax_Reform": "",
+"Japanese_yen": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -34283,7 +34292,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sakamoto_Ryōma": ["Sakamoto Ryoma","Ryōma","Sakamoto Ryōma"],
 "Ee_ja_nai_ka": ["Eejanaika","Ee ja nai ka","Ii ja nai ka","Ee Ja Nai Ka"],
 "Taisei_Hōkan": ["Taisei Hokan","Taisei hōkan","return of great governance","restoration of political rule to the emperor"],
-"Boshin_War": ["Boshin Sensō","Boshin Senso","Japanese Revolution of 1868"]
+"Boshin_War": ["Boshin Sensō","Boshin Senso","Japanese Revolution of 1868"],
+"Prefectures_of_Japan": ["prefectures of Japan","Japanese prefectures","todōfuken","todofuken"],
+"Shizoku": ["shizoku"],
+"Chitsuroku_shobun": ["chitsuroku shobun","commutation of samurai stipends","commutation of stipends"],
+"Haitō_Edict": ["Haitōrei","Haitorei","Haitō Edict","Haito Edict","Sword Abolishment Edict"],
+"Shizoku_rebellions": ["shizoku rebellions","samurai rebellions","samurai revolts","shizoku hanran"],
+"Satsuma_Rebellion": ["Satsuma Rebellion","Seinan War","Seinan sensō","Seinan senso","Southwestern War"],
+"Battle_of_Shiroyama": ["Battle of Shiroyama"],
+"Land_Tax_Reform": ["Land Tax Reform","Chiso kaisei","Meiji land tax reform","land tax reform of 1873"],
+"Japanese_yen": ["yen","Japanese yen"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -34630,7 +34648,9 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Kish_(Sumer)": true,
 "Tsu,_Mie": true,
 "Saga_(city)": true,
-"Gakusei": true
+"Gakusei": true,
+"Land_Tax_Reform": true,
+"Japanese_yen": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
@@ -50557,7 +50577,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sakamoto_Ryōma": ["person","history","japan","edo","politics","samurai"],
 "Ee_ja_nai_ka": ["event","history","japan","edo","religion","society"],
 "Taisei_Hōkan": ["event","history","japan","edo","politics"],
-"Boshin_War": ["war","history","japan","meiji","warfare","samurai"]
+"Boshin_War": ["war","history","japan","meiji","warfare","samurai"],
+"Prefectures_of_Japan": ["institution","politics","geography","japan","19th century"],
+"Shizoku": ["institution","society","history","japan","samurai"],
+"Chitsuroku_shobun": ["policy","economics","history","japan","samurai"],
+"Haitō_Edict": ["law","history","japan","samurai","warfare"],
+"Shizoku_rebellions": ["event","warfare","history","japan","samurai"],
+"Satsuma_Rebellion": ["war","history","japan","samurai","19th century"],
+"Battle_of_Shiroyama": ["battle","history","japan","samurai","19th century"],
+"Land_Tax_Reform": ["policy","economics","history","japan","19th century"],
+"Japanese_yen": ["object","economics","history","japan","money"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
