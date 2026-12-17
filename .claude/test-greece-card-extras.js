@@ -123,6 +123,8 @@
      gr-892 (Poseidon): his sanctuaries as a table, Isthmia to Athens; the Theogony's c. 700 BCE replaces the undated Linear B row; Atur, uncited
         before, now cited; horse, cattle and pottery link nothing (merged with the card's older Earth entry, which had overridden a second one);
         Mount Olympus with Isthmia, Kalaureia, Methana, Troezen, Pylos and Athens; the 960px picture.
+     gr-893 (Demeter): the Hymn to Demeter step by step as a table, with its line numbers; the Theogony's c. 700 BCE in the number section;
+        the Greek goddess opens ancient Greece and the hymn its own entry; Eleusis with Acrocorinth, Isthmia and Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -740,6 +742,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const posMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-892's map names Isthmia, Kalaureia, Methana, Troezen, Pylos and Athens", ["Isthmia", "Kalaureia", "Methana", "Troezen", "Pylos", "Athens"].every((x) => posMap.includes(x)), JSON.stringify(posMap));
+  await open("gr-893");
+  const demeter = await facts();
+  check("gr-893 has the Hymn to Demeter step by step, lines 1–39 to 441–482", demeter.label === "The Hymn to Demeter" && demeter.rows.length === 7 && demeter.rows[0][0] === "1–39" && demeter.rows[6][0] === "441–482" && demeter.cellFn >= 7, JSON.stringify(demeter.rows.map((r) => r[0])));
+  check("…with the pomegranate seed", demeter.rows[5][1].includes("pomegranate seed"), demeter.rows[5][1]);
+  check("…its cells link Nysa, Helios, Eleusis, Hermes, Rhea and the Mysteries", ["Nysa_(mythology)", "Helios", "Eleusis", "Hermes", "Rhea_(mythology)", "Eleusinian_Mysteries"].every((k) => demeter.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(demeter.cellLinks));
+  check("gr-893's Greek opens ancient Greece and the hymn its own entry", ["Greek=Ancient_Greece", "Homeric hymn=Homeric_Hymn_to_Demeter"].every((k) => demeter.links.includes(k)) && !demeter.links.some((x) => /=Greece$/.test(x)), JSON.stringify(demeter.links));
+  check("gr-893's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-893's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Marble_statue_demeter_knidos/.test(demeter.img), demeter.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const demeterMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-893's map names Eleusis, Acrocorinth, Isthmia and Athens", ["Eleusis", "Acrocorinth", "Isthmia", "Athens"].every((x) => demeterMap.includes(x)), JSON.stringify(demeterMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
