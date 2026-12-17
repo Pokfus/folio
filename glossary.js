@@ -28258,7 +28258,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Feng_shui": ["geomancy","geomantic","geomancer","geomancers"],
 "Gyeongbokgung": ["Gyeongbok Palace"],
 "Ise_Grand_Shrine": ["Ise"],
-"Macedonia_(ancient_kingdom)": ["Macedon","ancient Macedonia"],
+"Macedonia_(ancient_kingdom)": ["Macedon","ancient Macedonia","Macedonian Empire"],
 "Indus_River": ["Indus"],
 "Diodorus_Siculus": ["Diodorus"],
 "West_Nile_fever": ["West Nile encephalitis","West Nile virus"],

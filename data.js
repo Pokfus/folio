@@ -13303,7 +13303,11 @@ window.CARD_DATA = [
 {"id":"hs-004","num":"004","category":"Geography","question":"In 700 BCE, the state highlighted on the map was <span class=\"blank\">_____</span>.","answer":"Kingdom of Kush","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Kingdom</span><span class=\"dt-v\">c. 1070 BCE – 350 CE</span><span class=\"dt-k\">Ruled Egypt</span><span class=\"dt-v\">c. 750 – 656 BCE</span><span class=\"dt-k\">Map year</span><span class=\"dt-v\">700 BCE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Kingdom of Kush","tags":["state","history","geography","politics","iron age","africa","sudan"],"difficulty":3,"map":{"layer":"past-states"},"facts":[["Peak population","c. 2.5 – 3 million, under the 25th Dynasty"],["Capitals","Napata, later Meroë; Memphis in Egypt"],["Area as drawn","564k km² (218k sq mi)"]]},
 {"id":"hs-014","num":"014","category":"Geography","question":"In 1000 BCE, the state highlighted on the map was <span class=\"blank\">_____</span>.","answer":"Kingdom of Israel","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Split</span><span class=\"dt-v\">c. 930 BCE</span><span class=\"dt-k\">Samaria falls</span><span class=\"dt-v\">722 or 720 BCE</span><span class=\"dt-k\">Map year</span><span class=\"dt-v\">1000 BCE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Kingdom of Israel","tags":["state","history","geography","politics","iron age","israel"],"difficulty":2,"map":{"layer":"past-states"},"facts":[["Peak population","c. 300,000 – 400,000, 800 – 722 BCE"],["Capitals","Shechem, Tirzah, then Samaria"],["Area as drawn","20.2k km² (7,782 sq mi)"]]},
 {"id":"hs-015","num":"015","category":"Geography","question":"In 800 BCE, the state highlighted on the map was <span class=\"blank\">_____</span>.","answer":"Kingdom of Judah","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Kingdom</span><span class=\"dt-v\">c. 930 – 586 BCE</span><span class=\"dt-k\">Jerusalem taken</span><span class=\"dt-v\">597 BCE</span><span class=\"dt-k\">Jerusalem falls</span><span class=\"dt-v\">587 or 586 BCE</span><span class=\"dt-k\">Map year</span><span class=\"dt-v\">800 BCE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Kingdom of Judah","tags":["state","history","geography","politics","iron age","israel"],"difficulty":3,"map":{"layer":"past-states"},"facts":[["Peak population","no agreed estimate"],["Capital","Jerusalem"],["Area as drawn","4,409 km² (1,702 sq mi)"]]},
-{"id":"hs-016","num":"016","category":"Geography","question":"In 750 BCE, the state highlighted on the map was <span class=\"blank\">_____</span>.","answer":"Roman Kingdom","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Traditional</span><span class=\"dt-v\">753 – 509 BCE</span><span class=\"dt-k\">Also dated</span><span class=\"dt-v\">751 – 507 BCE</span><span class=\"dt-k\">Map year</span><span class=\"dt-v\">750 BCE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Roman Kingdom","tags":["state","history","geography","politics","iron age","rome","italy"],"difficulty":2,"map":{"layer":"past-states"},"facts":[["Peak population","c. 20,000 – 50,000, by 509 BCE"],["Capital","Rome"],["Area as drawn","1,027 km² (397 sq mi)"]]}
+{"id":"hs-016","num":"016","category":"Geography","question":"In 750 BCE, the state highlighted on the map was <span class=\"blank\">_____</span>.","answer":"Roman Kingdom","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Traditional</span><span class=\"dt-v\">753 – 509 BCE</span><span class=\"dt-k\">Also dated</span><span class=\"dt-v\">751 – 507 BCE</span><span class=\"dt-k\">Map year</span><span class=\"dt-v\">750 BCE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Roman Kingdom","tags":["state","history","geography","politics","iron age","rome","italy"],"difficulty":2,"map":{"layer":"past-states"},"facts":[["Peak population","c. 20,000 – 50,000, by 509 BCE"],["Capital","Rome"],["Area as drawn","1,027 km² (397 sq mi)"]]},
+{"id":"hs-006","num":"006","category":"Geography","question":"In 600 BCE, the state highlighted on the map was <span class=\"blank\">_____</span>.","answer":"Lydia","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Mermnad kings</span><span class=\"dt-v\">c. 680 – 547 BCE</span><span class=\"dt-k\">Croesus reigned</span><span class=\"dt-v\">c. 560 – 547 BCE</span><span class=\"dt-k\">Sardis taken</span><span class=\"dt-v\">547 BCE or 546 BCE</span><span class=\"dt-k\">Map year</span><span class=\"dt-v\">600 BCE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Lydia","tags":["state","history","geography","iron age","anatolia","archaic"],"difficulty":2,"map":{"layer":"past-states"},"facts":[["Peak population","no agreed estimate"],["Capital","Sardis"],["Area as drawn","259k km² (99.9k sq mi)"]]},
+{"id":"hs-009","num":"009","category":"Geography","question":"In 615 BCE, the state highlighted on the map was <span class=\"blank\">_____</span>.","answer":"Urartu","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Leading power</span><span class=\"dt-v\">c. 800 – 550 BCE</span><span class=\"dt-k\">Sargon's raid</span><span class=\"dt-v\">714 BCE</span><span class=\"dt-k\">Babylonian raid</span><span class=\"dt-v\">609 BCE</span><span class=\"dt-k\">Map year</span><span class=\"dt-v\">615 BCE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Urartu","tags":["state","history","geography","iron age","anatolia","armenia"],"difficulty":3,"map":{"layer":"past-states"},"facts":[["Peak population","no agreed estimate"],["Capital","Tushpa, at Van"],["Area as drawn","161k km² (62.3k sq mi)"]]},
+{"id":"hs-012","num":"012","category":"Geography","question":"In 1220 BCE, the state highlighted on the map was <span class=\"blank\">_____</span>.","answer":"Mycenaean Greece","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Shaft graves</span><span class=\"dt-v\">c. 1650 – 1500 BCE</span><span class=\"dt-k\">Lion Gate</span><span class=\"dt-v\">c. 1250 BCE</span><span class=\"dt-k\">Collapse</span><span class=\"dt-v\">c. 1250 – 1050 BCE</span><span class=\"dt-k\">Map year</span><span class=\"dt-v\">1220 BCE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Mycenaean Greece","tags":["culture","history","geography","greece","bronze age","aegean"],"difficulty":2,"map":{"layer":"past-states"},"facts":[["Peak population","no agreed estimate"],["Capitals","Mycenae, Tiryns, Pylos, Thebes and other palaces"],["Area as drawn","72.2k km² (27.9k sq mi)"]]},
+{"id":"hs-103","num":"103","category":"Geography","question":"In 318 BCE, the state highlighted on the map was <span class=\"blank\">_____</span>.","answer":"Macedonian Empire","answerDate":"<div class=\"dt\"><span class=\"dt-k\">Philip II ruled</span><span class=\"dt-v\">359 – 336 BCE</span><span class=\"dt-k\">Alexander ruled</span><span class=\"dt-v\">336 – 323 BCE</span><span class=\"dt-k\">Split in three</span><span class=\"dt-v\">by 300 BCE</span><span class=\"dt-k\">Map year</span><span class=\"dt-v\">318 BCE</span></div>","traditional":"","hanzi":"","pinyin":"","translations":"","citation":"","answerText":"Macedonian Empire","tags":["empire","history","geography","greece","classical","macedonia","hellenistic"],"difficulty":2,"map":{"layer":"past-states"},"facts":[["Peak population","no agreed estimate"],["Capitals","Aegae, then Pella; Babylon under Alexander"],["Area as drawn","4.80M km² (1.85M sq mi)"]]}
 ];
 
 window.COLLECTION_TREE = {
@@ -34355,7 +34359,7 @@ window.COLLECTION_TREE = {
     {
       "id": "geo-states",
       "title": "Historical States",
-      "total": 26,
+      "total": 30,
       "placeholder": false,
       "children": [
         {
@@ -34375,7 +34379,10 @@ window.COLLECTION_TREE = {
             "hs-004",
             "hs-014",
             "hs-015",
-            "hs-016"
+            "hs-016",
+            "hs-006",
+            "hs-009",
+            "hs-012"
           ]
         },
         {
@@ -34385,7 +34392,8 @@ window.COLLECTION_TREE = {
           "cardIds": [
             "hs-101",
             "hs-102",
-            "hs-104"
+            "hs-104",
+            "hs-103"
           ]
         },
         {

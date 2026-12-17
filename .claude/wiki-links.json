@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T23:03Z",
+ "generated": "2026-12-17T23:04Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10081,
+  "ok": 10084,
   "redirect-broader": 969,
   "redirect-variant": 551,
-  "section-redirect": 208,
+  "section-redirect": 209,
   "disambiguation": 163,
   "none": 1143,
   "disambig-resolved": 118,
@@ -103497,16 +103497,11 @@
   },
   "hs-014": {
    "answer": "Kingdom of Israel",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Kingdom of Israel",
-   "suggestions": [
-    "Kingdom of Israel (Samaria)",
-    "Kingdom of Israel (group)",
-    "Kingdom of Israel (united monarchy)"
-   ]
+   "title": "Kingdom of Israel (Samaria)",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Israel_(Samaria)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "hs-015": {
    "answer": "Kingdom of Judah",
@@ -103521,6 +103516,35 @@
    "url": "https://en.wikipedia.org/wiki/Roman_Kingdom",
    "via": "glossary",
    "status": "ok"
+  },
+  "hs-006": {
+   "answer": "Lydia",
+   "title": "Lydia",
+   "url": "https://en.wikipedia.org/wiki/Lydia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-009": {
+   "answer": "Urartu",
+   "title": "Urartu",
+   "url": "https://en.wikipedia.org/wiki/Urartu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-012": {
+   "answer": "Mycenaean Greece",
+   "title": "Mycenaean Greece",
+   "url": "https://en.wikipedia.org/wiki/Mycenaean_Greece",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-103": {
+   "answer": "Macedonian Empire",
+   "title": "Macedonia (ancient kingdom)",
+   "url": "https://en.wikipedia.org/wiki/Macedonia_(ancient_kingdom)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   }
  }
 }
