@@ -16194,7 +16194,27 @@ window.GLOSSARY = {
 "Special_Higher_Police": "",
 "March_15_incident": "",
 "Tenkō": "",
-"Cabinet_Intelligence_Bureau": ""
+"Cabinet_Intelligence_Bureau": "",
+"Bunmei-kaika": "",
+"National_essentialism": "",
+"Rokumeikan": "",
+"Tomioka_Silk_Mill": "",
+"Japanese_silk": "",
+"Ashio_Copper_Mine": "",
+"Tanaka_Shōzō": "",
+"Fukuzawa_Yukichi": "",
+"Datsu-A_Ron": "",
+"Natsume_Sōseki": "",
+"Mori_Ōgai": "",
+"Ichiyō_Higuchi": "",
+"Nihonga": "",
+"Okakura_Kakuzō": "",
+"Japonisme": "",
+"Sect_Shinto": "",
+"Good_Wife,_Wise_Mother": "",
+"1874_Japanese_expedition_to_Taiwan": "",
+"Treaty_of_Saint_Petersburg_(1875)": "",
+"Japan–Korea_Treaty_of_1876": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23815,7 +23835,21 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "May_15_incident": "1932",
 "Special_Higher_Police": "1911–1945",
 "March_15_incident": "1928",
-"Cabinet_Intelligence_Bureau": "1940"
+"Cabinet_Intelligence_Bureau": "1940",
+"Bunmei-kaika": "1870s",
+"National_essentialism": "1888",
+"Rokumeikan": "1883",
+"Tomioka_Silk_Mill": "1872",
+"Tanaka_Shōzō": "1841–1913",
+"Fukuzawa_Yukichi": "1835–1901",
+"Datsu-A_Ron": "1885",
+"Natsume_Sōseki": "1867–1916",
+"Mori_Ōgai": "1862–1922",
+"Ichiyō_Higuchi": "1872–1896",
+"Okakura_Kakuzō": "1863–1913",
+"1874_Japanese_expedition_to_Taiwan": "1874",
+"Treaty_of_Saint_Petersburg_(1875)": "1875",
+"Japan–Korea_Treaty_of_1876": "1876"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34880,7 +34914,27 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Special_Higher_Police": ["Tokkō","Tokko","Tokubetsu Kōtō Keisatsu","Tokubetsu Koto Keisatsu"],
 "March_15_incident": ["March 15 Incident"],
 "Tenkō": ["tenkō","Tenko","tenko"],
-"Cabinet_Intelligence_Bureau": ["Jōhōkyoku","Johokyoku","Cabinet Information Bureau"]
+"Cabinet_Intelligence_Bureau": ["Jōhōkyoku","Johokyoku","Cabinet Information Bureau"],
+"Bunmei-kaika": ["bunmei kaika","Bunmei kaika","civilisation and enlightenment","civilization and enlightenment"],
+"National_essentialism": ["kokusui shugi","Kokusui shugi","kokusui-shugi"],
+"Rokumeikan": ["Deer Cry Pavilion","Rokumeikan era"],
+"Tomioka_Silk_Mill": ["Tomioka silk mill","Tomioka Filature","Tomioka mill"],
+"Japanese_silk": ["raw silk","Japanese raw silk"],
+"Ashio_Copper_Mine": ["Ashio copper mine","Ashio mine","Ashio Copper Mine pollution incident","Ashio incident"],
+"Tanaka_Shōzō": ["Tanaka Shozo","Shōzō Tanaka","Shozo Tanaka"],
+"Fukuzawa_Yukichi": ["Fukuzawa","Yukichi Fukuzawa"],
+"Datsu-A_Ron": ["Datsu-A ron","Datsu-a ron","On Leaving Asia","Datsu-A Ron"],
+"Natsume_Sōseki": ["Natsume Soseki","Sōseki","Soseki","Natsume Kinnosuke"],
+"Mori_Ōgai": ["Mori Ogai","Ōgai","Ogai","Mori Rintarō"],
+"Ichiyō_Higuchi": ["Higuchi Ichiyō","Higuchi Ichiyo","Ichiyo Higuchi","Ichiyō"],
+"Nihonga": ["Japanese-style painting"],
+"Okakura_Kakuzō": ["Okakura Kakuzo","Okakura Tenshin"],
+"Japonisme": ["Japonism"],
+"Sect_Shinto": ["Kyōha Shintō","Kyoha Shinto"],
+"Good_Wife,_Wise_Mother": ["ryōsai kenbo","ryosai kenbo","Good Wife Wise Mother"],
+"1874_Japanese_expedition_to_Taiwan": ["Taiwan Expedition","Taiwan Expedition of 1874","Mudan incident"],
+"Treaty_of_Saint_Petersburg_(1875)": ["Treaty of Saint Petersburg","Treaty for the Exchange of Sakhalin for the Kuril Islands","Sakhalin–Kuril Islands Exchange Treaty"],
+"Japan–Korea_Treaty_of_1876": ["Japan-Korea Treaty of 1876","Treaty of Ganghwa","Treaty of Kanghwa","Japan–Korea Treaty of Amity"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51432,7 +51486,27 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Special_Higher_Police": ["institution","history","japan","politics","law"],
 "March_15_incident": ["event","history","japan","politics","law"],
 "Tenkō": ["practice","history","japan","politics","literature"],
-"Cabinet_Intelligence_Bureau": ["institution","history","japan","politics","media"]
+"Cabinet_Intelligence_Bureau": ["institution","history","japan","politics","media"],
+"Bunmei-kaika": ["concept","history","japan","meiji","westernisation"],
+"National_essentialism": ["concept","history","japan","meiji","nationalism"],
+"Rokumeikan": ["building","history","japan","meiji","architecture"],
+"Tomioka_Silk_Mill": ["building","history","japan","meiji","industry","silk"],
+"Japanese_silk": ["industry","history","japan","silk","trade"],
+"Ashio_Copper_Mine": ["place","history","japan","meiji","industry","environment"],
+"Tanaka_Shōzō": ["person","history","japan","meiji","environment","politics"],
+"Fukuzawa_Yukichi": ["person","history","japan","meiji","education","philosophy"],
+"Datsu-A_Ron": ["text","history","japan","meiji","politics"],
+"Natsume_Sōseki": ["person","history","japan","meiji","literature"],
+"Mori_Ōgai": ["person","history","japan","meiji","literature","medicine"],
+"Ichiyō_Higuchi": ["person","history","japan","meiji","literature","women"],
+"Nihonga": ["art","painting","japan","meiji"],
+"Okakura_Kakuzō": ["person","art","critic","japan","meiji"],
+"Japonisme": ["art","movement","europe","japan"],
+"Sect_Shinto": ["religion","shinto","japan","meiji"],
+"Good_Wife,_Wise_Mother": ["women","education","ideology","japan"],
+"1874_Japanese_expedition_to_Taiwan": ["event","warfare","japan","taiwan","meiji"],
+"Treaty_of_Saint_Petersburg_(1875)": ["treaty","diplomacy","russia","japan"],
+"Japan–Korea_Treaty_of_1876": ["treaty","diplomacy","korea","japan"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

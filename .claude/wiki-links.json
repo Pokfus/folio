@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T22:46Z",
+ "generated": "2026-12-17T22:53Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10120,
-  "redirect-broader": 972,
-  "redirect-variant": 559,
+  "ok": 10136,
+  "redirect-broader": 975,
+  "redirect-variant": 561,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1152,
+  "none": 1161,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -103995,6 +103995,284 @@
    "via": "glossary",
    "status": "redirect-variant",
    "from": "Marco Polo Bridge Incident"
+  },
+  "jp-601": {
+   "answer": "bunmei kaika",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Bunmei-kaika",
+    "Atarashii Bunmei Kaika",
+    "Kaika-e",
+    "Fukuzawa Yukichi",
+    "Japanese clothing during the Meiji period"
+   ]
+  },
+  "jp-602": {
+   "answer": "kokusui shugi",
+   "title": "National essentialism",
+   "url": "https://en.wikipedia.org/wiki/National_essentialism",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kokusui shugi"
+  },
+  "jp-603": {
+   "answer": "yōfuku",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Culture of Japan",
+    "Japanese clothing",
+    "Japanese clothing during the Meiji period",
+    "Nikaidō",
+    "INI (Japanese group)"
+   ]
+  },
+  "jp-604": {
+   "answer": "Rokumeikan",
+   "title": "Rokumeikan",
+   "url": "https://en.wikipedia.org/wiki/Rokumeikan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-605": {
+   "answer": "Meiji industrial revolution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sites of Japan's Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining",
+    "Meiji era",
+    "Emperor Meiji",
+    "Industrial Revolution",
+    "Meiji Restoration"
+   ]
+  },
+  "jp-606": {
+   "answer": "Tomioka Silk Mill",
+   "title": "Tomioka Silk Mill",
+   "url": "https://en.wikipedia.org/wiki/Tomioka_Silk_Mill",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-607": {
+   "answer": "Japanese silk",
+   "title": "Japanese silk",
+   "url": "https://en.wikipedia.org/wiki/Japanese_silk",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-608": {
+   "answer": "jokō",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emperor Yōzei",
+    "Emperor Ichijō",
+    "Emperor Go-Sanjō",
+    "Emperor Sanjō",
+    "Emperor Nijō"
+   ]
+  },
+  "jp-609": {
+   "answer": "Factory Act",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-610": {
+   "answer": "Ashio Copper Mine pollution incident",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ashio Copper Mine",
+    "Mining in Japan",
+    "Tanaka Shōzō",
+    "List of environmental conflicts",
+    "Bunmei-kaika"
+   ]
+  },
+  "jp-611": {
+   "answer": "Tanaka Shōzō",
+   "title": "Tanaka Shōzō",
+   "url": "https://en.wikipedia.org/wiki/Tanaka_Sh%C5%8Dz%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-612": {
+   "answer": "Meiji cities",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Meiji Restoration",
+    "Meiji era",
+    "Emperor Meiji",
+    "Largest cities in Japan by population by decade",
+    "Meiji University"
+   ]
+  },
+  "jp-613": {
+   "answer": "Meiji railways",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Meiji era",
+    "Meiji Restoration",
+    "Emperor Meiji",
+    "History of rail transport in Japan",
+    "Meiji Constitution"
+   ]
+  },
+  "jp-614": {
+   "answer": "Meiji press",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Meiji Restoration",
+    "Emperor Meiji",
+    "Meiji era",
+    "Meiji Constitution",
+    "Government of Meiji Japan"
+   ]
+  },
+  "jp-615": {
+   "answer": "Fukuzawa Yukichi",
+   "title": "Fukuzawa Yukichi",
+   "url": "https://en.wikipedia.org/wiki/Fukuzawa_Yukichi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-616": {
+   "answer": "Datsu-A Ron",
+   "title": "Datsu-A Ron",
+   "url": "https://en.wikipedia.org/wiki/Datsu-A_Ron",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-617": {
+   "answer": "Meiji literature",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japanese literature",
+    "Meiji Restoration",
+    "Foreign government advisors in Meiji Japan",
+    "Meiji University",
+    "LGBTQ literature in Japan"
+   ]
+  },
+  "jp-618": {
+   "answer": "Natsume Sōseki",
+   "title": "Natsume Sōseki",
+   "url": "https://en.wikipedia.org/wiki/Natsume_S%C5%8Dseki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-619": {
+   "answer": "Mori Ōgai",
+   "title": "Mori Ōgai",
+   "url": "https://en.wikipedia.org/wiki/Mori_%C5%8Cgai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-620": {
+   "answer": "Higuchi Ichiyō",
+   "title": "Ichiyō Higuchi",
+   "url": "https://en.wikipedia.org/wiki/Ichiy%C5%8D_Higuchi",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Higuchi Ichiyō"
+  },
+  "jp-621": {
+   "answer": "nihonga",
+   "title": "Nihonga",
+   "url": "https://en.wikipedia.org/wiki/Nihonga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-622": {
+   "answer": "Okakura Kakuzō",
+   "title": "Okakura Kakuzō",
+   "url": "https://en.wikipedia.org/wiki/Okakura_Kakuz%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-623": {
+   "answer": "Japonisme",
+   "title": "Japonisme",
+   "url": "https://en.wikipedia.org/wiki/Japonisme",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-624": {
+   "answer": "Sect Shinto",
+   "title": "Sect Shinto",
+   "url": "https://en.wikipedia.org/wiki/Sect_Shinto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-625": {
+   "answer": "Good Wife, Wise Mother",
+   "title": "Good Wife, Wise Mother",
+   "url": "https://en.wikipedia.org/wiki/Good_Wife,_Wise_Mother",
+   "via": "answer",
+   "status": "ok"
+  },
+  "jp-626": {
+   "answer": "Empire of Japan",
+   "title": "Empire of Japan",
+   "url": "https://en.wikipedia.org/wiki/Empire_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-627": {
+   "answer": "Taiwan Expedition",
+   "title": "1874 Japanese expedition to Taiwan",
+   "url": "https://en.wikipedia.org/wiki/1874_Japanese_expedition_to_Taiwan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-628": {
+   "answer": "Treaty of Saint Petersburg",
+   "title": "Treaty of Saint Petersburg (1875)",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1875)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-629": {
+   "answer": "Ogasawara Islands",
+   "title": "Bonin Islands",
+   "url": "https://en.wikipedia.org/wiki/Bonin_Islands",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ogasawara Islands"
+  },
+  "jp-630": {
+   "answer": "Japan–Korea Treaty of 1876",
+   "title": "Japan–Korea Treaty of 1876",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1876",
+   "via": "glossary",
+   "status": "ok"
   }
  }
 }

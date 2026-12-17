@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10120 | the title is the article |
-| `redirect-variant` | 559 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10136 | the title is the article |
+| `redirect-variant` | 561 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 972 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 975 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 208 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 162 | only a disambiguation page; no link could be chosen |
-| `none` | 1152 | nothing matched; no link |
+| `none` | 1161 | nothing matched; no link |
 
-**11787 of 13315 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11808 of 13345 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (972)
+## Redirected to a differently named article — check each (975)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -491,6 +491,9 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-491` **Utagawa Hiroshige** → [Hiroshige](https://en.wikipedia.org/wiki/Hiroshige) (from `Utagawa Hiroshige`)
 - `jp-525` **Harris Treaty** → [Treaty of Amity and Commerce (United States–Japan)](https://en.wikipedia.org/wiki/Treaty_of_Amity_and_Commerce_(United_States%E2%80%93Japan)) (from `Harris Treaty`)
 - `jp-588` **Kigensetsu** → [National Foundation Day (Japan)](https://en.wikipedia.org/wiki/National_Foundation_Day_(Japan)) (from `Kigensetsu`)
+- `jp-602` **kokusui shugi** → [National essentialism](https://en.wikipedia.org/wiki/National_essentialism) (from `Kokusui shugi`)
+- `jp-627` **Taiwan Expedition** → [Formosa Expedition](https://en.wikipedia.org/wiki/Formosa_Expedition) (from `Taiwan Expedition`)
+- `jp-629` **Ogasawara Islands** → [Bonin Islands](https://en.wikipedia.org/wiki/Bonin_Islands) (from `Ogasawara Islands`)
 - `jp-632` **Gapsin Coup** → [Kapsin Coup](https://en.wikipedia.org/wiki/Kapsin_Coup) (from `Gapsin Coup`)
 - `jp-667` **Japanese socialism** → [Socialism in the Empire of Japan](https://en.wikipedia.org/wiki/Socialism_in_the_Empire_of_Japan) (from `Japanese socialism`)
 - `jp-692` **Kōdōha** → [Imperial Way Faction](https://en.wikipedia.org/wiki/Imperial_Way_Faction) (from `Kōdōha`)
@@ -1546,7 +1549,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1152)
+## No article found (1161)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2224,6 +2227,15 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-578` **Meiji Civil Code** — search suggests `Emperor Meiji`, `Meiji Constitution`, `Law of Japan`, `Meiji Restoration`, `Meiji era`
 - `jp-583` **Gakkōrei** — search suggests `Ryūzaburō Ōtomo`
 - `jp-587` **Modern shrine ranking system** — search suggests `Modern system of ranked Shinto shrines`, `Twenty-Two Shrines`, `Beppyo shrine`, `Ichinomiya`, `History of Japan`
+- `jp-601` **bunmei kaika** — search suggests `Bunmei-kaika`, `Atarashii Bunmei Kaika`, `Kaika-e`, `Fukuzawa Yukichi`, `Japanese clothing during the Meiji period`
+- `jp-603` **yōfuku** — search suggests `Culture of Japan`, `Japanese clothing`, `Japanese clothing during the Meiji period`, `Nikaidō`, `INI (Japanese group)`
+- `jp-605` **Meiji industrial revolution** — search suggests `Sites of Japan's Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining`, `Meiji era`, `Emperor Meiji`, `Industrial Revolution`, `Meiji Restoration`
+- `jp-608` **jokō** — search suggests `Emperor Yōzei`, `Emperor Ichijō`, `Emperor Go-Sanjō`, `Emperor Sanjō`, `Emperor Nijō`
+- `jp-610` **Ashio Copper Mine pollution incident** — search suggests `Ashio Copper Mine`, `Mining in Japan`, `Tanaka Shōzō`, `List of environmental conflicts`, `Bunmei-kaika`
+- `jp-612` **Meiji cities** — search suggests `Meiji Restoration`, `Meiji era`, `Emperor Meiji`, `Largest cities in Japan by population by decade`, `Meiji University`
+- `jp-613` **Meiji railways** — search suggests `Meiji era`, `Meiji Restoration`, `Emperor Meiji`, `History of rail transport in Japan`, `Meiji Constitution`
+- `jp-614` **Meiji press** — search suggests `Meiji Restoration`, `Emperor Meiji`, `Meiji era`, `Meiji Constitution`, `Government of Meiji Japan`
+- `jp-617` **Meiji literature** — search suggests `Japanese literature`, `Meiji Restoration`, `Foreign government advisors in Meiji Japan`, `Meiji University`, `LGBTQ literature in Japan`
 - `jp-647` **Asian reactions to the Russo-Japanese War** — search suggests `Russo-Japanese War`, `Japanese war crimes`, `Japanese nationalism`, `Flag of Japan`, `Japanese colonial empire`
 - `jp-650` **treaty revision** — search suggests `Treaty of Mutual Cooperation and Security between the United States and Japan`, `Anglo-Japanese Alliance`, `Japan–Korea Treaty of 1905`, `U.S.–Japan alliance`, `Treaty ports`
 - `jp-655` **party cabinet** — search suggests `Cabinet of Japan`, `Second Takaichi cabinet`, `Democratic Party of Japan`, `Liberal Democratic Party–Japan Innovation Party coalition`, `Japan Innovation Party`

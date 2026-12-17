@@ -1060,38 +1060,38 @@ that comes to hand.
 ### Society, industry and culture — `jp-meiji-society`
 
     jp-601  Bunmei kaika
-    jp-602  Westernisation and its critics
-    jp-603  Dress and the two wardrobes
+    jp-602  Kokusui shugi
+    jp-603  Yōfuku
     jp-604  Rokumeikan
-    jp-605  Industrialisation in Meiji Japan
+    jp-605  Meiji industrial revolution
     jp-606  Tomioka Silk Mill
-    jp-607  Silk and the Japanese export economy
-    jp-608  The mill girls and factory labour
-    jp-609  Labour in Meiji Japan
+    jp-607  Japanese silk
+    jp-608  Jokō
+    jp-609  Factory Act
     jp-610  Ashio Copper Mine pollution incident
     jp-611  Tanaka Shōzō
     jp-612  Meiji cities
-    jp-613  Railways in Meiji Japan
-    jp-614  The Meiji press
+    jp-613  Meiji railways
+    jp-614  Meiji press
     jp-615  Fukuzawa Yukichi
-    jp-616  Datsu-A Ron and the argument about Asia
+    jp-616  Datsu-A Ron
     jp-617  Meiji literature
     jp-618  Natsume Sōseki
     jp-619  Mori Ōgai
     jp-620  Higuchi Ichiyō
-    jp-621  Yōga and nihonga
-    jp-622  Okakura Kakuzō and Ernest Fenollosa
+    jp-621  Nihonga
+    jp-622  Okakura Kakuzō
     jp-623  Japonisme
-    jp-624  New religions in Meiji Japan
-    jp-625  Women in Meiji Japan
+    jp-624  Sect Shinto
+    jp-625  Good Wife, Wise Mother
 
 ### The road to empire — `jp-meiji-empire`
 
-    jp-626  The Empire of Japan
-    jp-627  The Meiji settlement of Japan's borders
-    jp-628  Treaty of Saint Petersburg and the northern frontier
-    jp-629  The Ogasawara Islands
-    jp-630  Japan and Korea in the 1870s
+    jp-626  Empire of Japan
+    jp-627  Taiwan Expedition
+    jp-628  Treaty of Saint Petersburg
+    jp-629  Ogasawara Islands
+    jp-630  Japan–Korea Treaty of 1876
     jp-631  Ganghwa Island incident
     jp-632  Gapsin Coup
     jp-633  First Sino-Japanese War
