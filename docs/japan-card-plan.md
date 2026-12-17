@@ -1238,14 +1238,14 @@ that comes to hand.
     jp-760  Kamikaze
     jp-761  Battle of Iwo Jima
     jp-762  Battle of Okinawa
-    jp-763  Civilian deaths on Okinawa
-    jp-764  The firebombing of Japanese cities
+    jp-763  Himeyuri students
+    jp-764  Air raids on Japan
     jp-765  Bombing of Tokyo
-    jp-766  The Japanese leadership and the question of surrender
+    jp-766  Supreme Council for the Direction of the War
     jp-767  Atomic bombings of Hiroshima and Nagasaki
-    jp-768  The Soviet invasion of Manchuria
+    jp-768  Soviet invasion of Manchuria
     jp-769  Jewel Voice Broadcast
-    jp-770  Japan's war dead and the cost of the war
+    jp-770  National Memorial Ceremony for the War Dead
 
 ## Postwar Japan
 

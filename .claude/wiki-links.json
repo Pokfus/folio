@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T23:45Z",
+ "generated": "2026-12-17T23:47Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10192,
-  "redirect-broader": 977,
+  "ok": 10199,
+  "redirect-broader": 978,
   "redirect-variant": 561,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1183,
+  "none": 1185,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -104964,6 +104964,85 @@
    "url": "https://en.wikipedia.org/wiki/Kamikaze",
    "via": "glossary",
    "status": "ok"
+  },
+  "jp-761": {
+   "answer": "Battle of Iwo Jima",
+   "title": "Battle of Iwo Jima",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-762": {
+   "answer": "Battle of Okinawa",
+   "title": "Battle of Okinawa",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Okinawa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-763": {
+   "answer": "Himeyuri students",
+   "title": "Himeyuri students",
+   "url": "https://en.wikipedia.org/wiki/Himeyuri_students",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-764": {
+   "answer": "Air raids on Japan",
+   "title": "Air raids on Japan",
+   "url": "https://en.wikipedia.org/wiki/Air_raids_on_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-765": {
+   "answer": "Bombing of Tokyo",
+   "title": "Bombing of Tokyo",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-766": {
+   "answer": "Supreme Council for the Direction of the War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Supreme War Council (Japan)",
+    "Russo-Japanese War",
+    "Surrender of Japan",
+    "Japanese war crimes",
+    "Korea under Japanese rule"
+   ]
+  },
+  "jp-767": {
+   "answer": "Atomic bombings of Hiroshima and Nagasaki",
+   "title": "Atomic bombings of Hiroshima and Nagasaki",
+   "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-768": {
+   "answer": "Soviet invasion of Manchuria",
+   "title": "Soviet invasion of Manchuria",
+   "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-769": {
+   "answer": "Jewel Voice Broadcast",
+   "title": "Hirohito surrender broadcast",
+   "url": "https://en.wikipedia.org/wiki/Hirohito_surrender_broadcast",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jewel Voice Broadcast"
+  },
+  "jp-770": {
+   "answer": "National Memorial Ceremony for the War Dead",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
   }
  }
 }

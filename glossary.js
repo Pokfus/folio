@@ -16258,7 +16258,9 @@ window.GLOSSARY = {
 "Dai_Nippon_fujinkai": "",
 "Food_Control_Act": "",
 "National_Spiritual_Mobilization_Movement": "",
-"Gakuto_shutsujin": ""
+"Gakuto_shutsujin": "",
+"Bombing_of_Tokyo": "",
+"Memorial_Ceremony_for_the_War_Dead": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23926,7 +23928,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Asian_Women's_Fund": "1995–2007",
 "Nanshin-ron": "1936",
 "ABCD_Encirclement": "1941",
-"Japanese_occupation_of_Southeast_Asia": "1941–1945"
+"Japanese_occupation_of_Southeast_Asia": "1941–1945",
+"Bombing_of_Tokyo": "1942-1945",
+"Memorial_Ceremony_for_the_War_Dead": "since 1963"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35053,7 +35057,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Dai_Nippon_fujinkai": ["Greater Japan Women’s Association","Greater Japan Women's Association","Dai Nippon Fujinkai","Great Japan Women’s Association"],
 "Food_Control_Act": ["Staple Food Control Act","Food Control Law"],
 "National_Spiritual_Mobilization_Movement": ["Kokumin Seishin Sōdōin Undō","Kokumin Seishin Sodoin Undo","National Spiritual Mobilisation Movement"],
-"Gakuto_shutsujin": ["gakuto shutsujin","Gakuto Shutsujin","student mobilisation of 1943"]
+"Gakuto_shutsujin": ["gakuto shutsujin","Gakuto Shutsujin","student mobilisation of 1943"],
+"Bombing_of_Tokyo": ["bombing of Tokyo","firebombing of Tokyo"],
+"Memorial_Ceremony_for_the_War_Dead": ["National Memorial Ceremony for the War Dead","National Memorial Service for War Dead","National Memorial Service for the War Dead"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51669,7 +51675,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Dai_Nippon_fujinkai": ["institution","history","japan","women","showa"],
 "Food_Control_Act": ["text","history","japan","food","law"],
 "National_Spiritual_Mobilization_Movement": ["event","history","japan","propaganda","showa"],
-"Gakuto_shutsujin": ["event","history","japan","education","showa"]
+"Gakuto_shutsujin": ["event","history","japan","education","showa"],
+"Bombing_of_Tokyo": ["event","history","japan","warfare","tokyo","air power"],
+"Memorial_Ceremony_for_the_War_Dead": ["event","history","japan","memory","warfare"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
