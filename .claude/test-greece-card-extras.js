@@ -106,6 +106,9 @@
      gr-841 (Epicureanism): Epicurus and his school as a table, 341 BCE to Oenoanda; Philodemus a new term; atoms open atomism, never the
         modern atom, and Italy links nothing; Athens in gold with Samos, Colophon, Mytilene, Lampsacus, Herculaneum and Oenoanda; the
         British Museum head at 960px, where the card had no picture.
+     gr-842 (Epicurus): his surviving writings as a table, the letters to his last letter; the number section 307/06 BCE and four rows; Zeller,
+        uncited before, now cited; the letters' Herodotus and Menoeceus and the Vatican link nothing; Athens with Samos, Colophon, Mytilene and
+        Lampsacus, no close-up; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -644,6 +647,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const epiMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-841's map names Samos, Colophon, Mytilene, Lampsacus, Herculaneum and Oenoanda", ["Samos", "Colophon", "Mytilene", "Lampsacus", "Herculaneum", "Oenoanda"].every((x) => epiMap.includes(x)), JSON.stringify(epiMap));
+  await open("gr-842");
+  const ep = await facts();
+  check("gr-842 has his surviving writings, the Letter to Herodotus to his last letter", ep.label === "His surviving writings" && ep.rows.length === 7 && ep.rows[0][0] === "Letter to Herodotus" && ep.rows[6][0] === "Last letter to Idomeneus" && ep.cellFn >= 7, JSON.stringify(ep.rows.map((r) => r[0])));
+  check("…with On Nature in 37 rolls", ep.rows[5][1].startsWith("Lectures filling 37 rolls"), ep.rows[5][1]);
+  check("…its cells link Diogenes Laertius and Herculaneum, never the historian Herodotus, Menoeceus or Vatican City", ["Diogenes_Laertius", "Herculaneum"].every((k) => ep.cellLinks.some((x) => x.endsWith("=" + k))) && !ep.cellLinks.some((x) => /=(Herodotus|Menoeceus|Vatican_City)$/.test(x)), JSON.stringify(ep.cellLinks));
+  check("gr-842's number section is four rows, back at Athens 307/06 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-v")].length === 4 && [...document.querySelectorAll("#cpgBack .dt .dt-v")].some((e) => e.textContent.startsWith("307/06 BCE"))));
+  check("gr-842's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Epicurus_Massimo/.test(ep.img), ep.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const epMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-842's map names Samos, Colophon, Mytilene and Lampsacus", ["Samos", "Colophon", "Mytilene", "Lampsacus"].every((x) => epMap.includes(x)), JSON.stringify(epMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
