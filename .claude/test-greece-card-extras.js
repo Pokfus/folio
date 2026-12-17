@@ -112,6 +112,8 @@
      gr-874 (Battle of Actium): the campaign step by step as a table, 32 BCE to Nicopolis; the number section the date alone; Agrippa
         hand-linked, the ships' beaks, the wheat and Italy link nothing; Actium with Nicopolis, Leucas, Patrae, Methone, Anticyra and Athens;
         the 960px picture.
+     gr-876 (Cleopatra VII): her life as a table, the birth first; the number section four rows, the birth now in the prose; Actium the battle
+        and Alexander Helios hand-linked; Alexandria with Pelusium, Tarsus, Actium and Rome; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -673,6 +675,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const actMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-874's map names Nicopolis, Leucas, Patrae, Methone, Anticyra and Athens", ["Nicopolis", "Leucas", "Patrae", "Methone", "Anticyra", "Athens"].every((x) => actMap.includes(x)), JSON.stringify(actMap));
+  await open("gr-876");
+  const cle = await facts();
+  check("gr-876 has her life, the birth first and her death last", cle.label === "Her life" && cle.rows.length === 11 && cle.rows[0][0] === "December 70 or January 69 BCE" && cle.rows[10][0] === "12 August 30 BCE" && cle.cellFn >= 11, JSON.stringify(cle.rows.map((r) => r[0])));
+  check("…with Caesarion born on 23 June 47 BCE", cle.rows[3][0] === "47 BCE" && cle.rows[3][1].includes("Caesarion was born on 23 June"), cle.rows[3][1]);
+  check("…its cells link Ptolemy XII, Pelusium, Pharsalus, Tarsus, Alexander Helios and Cleopatra Selene", ["Ptolemy_XII_Auletes", "Pelusium", "Battle_of_Pharsalus", "Tarsus,_Mersin", "Alexander_Helios", "Cleopatra_Selene_II"].every((k) => cle.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(cle.cellLinks));
+  check("gr-876's background links Actium the battle and Alexander Helios", ["Actium=Battle_of_Actium", "Alexander=Alexander_Helios"].every((k) => cle.links.includes(k)), JSON.stringify(cle.links));
+  check("gr-876's number section is four rows", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Birth|Reigned|Actium|Death" && document.querySelectorAll("#cpgBack .dt .dt-sub").length === 0));
+  check("gr-876's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Mark_Antony_%26_Cleopatra/.test(cle.img), cle.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cleMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-876's map names Alexandria, Pelusium, Tarsus, Actium and Rome", ["Alexandria", "Pelusium", "Tarsus", "Actium", "Rome"].every((x) => cleMap.includes(x)), JSON.stringify(cleMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
