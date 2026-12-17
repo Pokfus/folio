@@ -120,6 +120,9 @@
         planet, and wheat, gold and ivory link nothing; Mount Olympus with Knossos, Chania, Pylos, Olympia, Dodona and Mount Ithome; the 960px picture.
      gr-891 (Hera): her sanctuaries as a table, the Argive Heraion to Plataea; the Theogony's c. 700 BCE in the number section; Holmberg and
         Salapata, uncited before, now cited; the Greek goddess opens ancient Greece; Mount Olympus with her sanctuaries; the 960px picture.
+     gr-892 (Poseidon): his sanctuaries as a table, Isthmia to Athens; the Theogony's c. 700 BCE replaces the undated Linear B row; Atur, uncited
+        before, now cited; horse, cattle and pottery link nothing (merged with the card's older Earth entry, which had overridden a second one);
+        Mount Olympus with Isthmia, Kalaureia, Methana, Troezen, Pylos and Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -725,6 +728,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const heraMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-891's map names the Argive Heraion, Samos, Perachora, Tiryns, Paestum, Olympia and Plataea", ["Argive Heraion", "Samos", "Perachora", "Tiryns", "Paestum", "Olympia", "Plataea"].every((x) => heraMap.includes(x)), JSON.stringify(heraMap));
+  await open("gr-892");
+  const pos = await facts();
+  check("gr-892 has his sanctuaries, Isthmia to Athens", pos.label === "His sanctuaries" && pos.rows.length === 7 && pos.rows[0][0] === "Isthmia" && pos.rows[6][0] === "Athens" && pos.cellFn >= 9, JSON.stringify(pos.rows.map((r) => r[0])));
+  check("…with the caves for ritual dining at Isthmia", pos.rows[0][1].includes("caves used for ritual dining"), pos.rows[0][1]);
+  check("…its cells link Calauria, Methana, Troezen, Cape Sounion and the Palace of Nestor", ["Calauria", "Methana", "Troezen", "Cape_Sounion", "Palace_of_Nestor"].every((k) => pos.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(pos.cellLinks));
+  check("gr-892's horse, cattle, pottery and Earth link nothing", !pos.links.concat(pos.cellLinks).some((x) => /=(Horse|Cattle|Pottery|Earth)$/.test(x)), JSON.stringify(pos.links));
+  check("gr-892's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-892's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Marble_statue_of_Poseidon/.test(pos.img), pos.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const posMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-892's map names Isthmia, Kalaureia, Methana, Troezen, Pylos and Athens", ["Isthmia", "Kalaureia", "Methana", "Troezen", "Pylos", "Athens"].every((x) => posMap.includes(x)), JSON.stringify(posMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
