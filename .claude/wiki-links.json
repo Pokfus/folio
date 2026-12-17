@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:24Z",
+ "generated": "2026-12-17T21:27Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 9908,
-  "redirect-broader": 961,
-  "redirect-variant": 549,
+  "ok": 9913,
+  "redirect-broader": 964,
+  "redirect-variant": 550,
   "section-redirect": 206,
   "disambiguation": 161,
-  "none": 1128,
+  "none": 1129,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -101981,6 +101981,87 @@
     "Sejong the Great",
     "Se-Jong (teul)"
    ]
+  },
+  "ko-491": {
+   "answer": "Akhak gwebeom",
+   "title": "Akhak kwebŏm",
+   "url": "https://en.wikipedia.org/wiki/Akhak_kweb%C5%8Fm",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Akhak gwebeom"
+  },
+  "ko-492": {
+   "answer": "Dohwaseo",
+   "title": "Tohwasŏ",
+   "url": "https://en.wikipedia.org/wiki/Tohwas%C5%8F",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Dohwaseo"
+  },
+  "ko-493": {
+   "answer": "An Gyeon",
+   "title": "An Kyŏn",
+   "url": "https://en.wikipedia.org/wiki/An_Ky%C5%8Fn",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "An Gyeon"
+  },
+  "ko-494": {
+   "answer": "buncheong",
+   "title": "Buncheong",
+   "url": "https://en.wikipedia.org/wiki/Buncheong",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-495": {
+   "answer": "Bunwon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Gwangju, Gyeonggi",
+    "Joseon",
+    "Korean Martyrs",
+    "Joseon white porcelain",
+    "Goddess of Fire"
+   ]
+  },
+  "ko-496": {
+   "answer": "Imjin War",
+   "title": "Imjin War",
+   "url": "https://en.wikipedia.org/wiki/Imjin_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-497": {
+   "answer": "Siege of Busanjin",
+   "title": "Siege of Busanjin",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Busanjin",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-498": {
+   "answer": "Toyotomi Hideyoshi",
+   "title": "Toyotomi Hideyoshi",
+   "url": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-499": {
+   "answer": "Battle of Chungju",
+   "title": "Battle of Chungju",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Chungju",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "ko-500": {
+   "answer": "Seonjo",
+   "title": "Seonjo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Seonjo_of_Joseon",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Seonjo"
   }
  }
 }

@@ -15943,7 +15943,14 @@ window.GLOSSARY = {
 "Ch'oe_Malli": "",
 "Yongbiŏch'ŏn'ga": "",
 "Hunminjeongeum_Haerye": "",
-"Ganui": ""
+"Ganui": "",
+"Akhak_kwebŏm": "",
+"Tohwasŏ": "",
+"An_Kyŏn": "",
+"Buncheong": "",
+"Bunwon": "",
+"Battle_of_Chungju": "",
+"Seonjo_of_Joseon": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23453,7 +23460,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ch'oe_Malli": "d. 1445",
 "Yongbiŏch'ŏn'ga": "1445 – 1447",
 "Hunminjeongeum_Haerye": "1446",
-"Ganui": "1432"
+"Ganui": "1432",
+"Akhak_kwebŏm": "compiled 1493",
+"Tohwasŏ": "from 1405",
+"An_Kyŏn": "active 1440s–1460s",
+"Buncheong": "15th–16th centuries",
+"Bunwon": "c. 1467–1883",
+"Battle_of_Chungju": "1592",
+"Seonjo_of_Joseon": "reigned 1567–1608"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -34323,7 +34337,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ch'oe_Malli": ["Choe Malli","Choe Man-ri","Ch'oe Manli"],
 "Yongbiŏch'ŏn'ga": ["Yongbieocheonga","Songs of the Dragons Flying to Heaven","Songs of Flying Dragons"],
 "Hunminjeongeum_Haerye": ["Hunminjeongeum haerye-bon","Haerye edition"],
-"Ganui": ["simplified armilla"]
+"Ganui": ["simplified armilla"],
+"Akhak_kwebŏm": ["Akhak gwebeom","Akhak kwebom","Akhak Gwebeom"],
+"Tohwasŏ": ["Dohwaseo","Tohwaso","Dohwawon","Bureau of Painting"],
+"An_Kyŏn": ["An Gyeon","An Kyon","Ahn Gyeon","Ahn Kyon"],
+"Buncheong": ["buncheong","Buncheong ware","buncheong sagi","Punch'ong","Mishima ware"],
+"Bunwon": ["Bunwon","Saongwon Bunwon","Punwon","Joseon official kilns"],
+"Battle_of_Chungju": ["Battle of Tangeumdae","Tangeumdae","Battle of Chungju (1592)"],
+"Seonjo_of_Joseon": ["Seonjo","King Seonjo","Sonjo","Sŏnjo"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -50616,7 +50637,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ch'oe_Malli": ["person","scholar","korea","joseon"],
 "Yongbiŏch'ŏn'ga": ["text","literature","poetry","korea","joseon"],
 "Hunminjeongeum_Haerye": ["text","writing","korea","joseon"],
-"Ganui": ["object","astronomy","science","korea","joseon"]
+"Ganui": ["object","astronomy","science","korea","joseon"],
+"Akhak_kwebŏm": ["text","music","history","korea","joseon"],
+"Tohwasŏ": ["institution","art","painting","korea","joseon"],
+"An_Kyŏn": ["person","art","painting","korea","joseon"],
+"Buncheong": ["object","art","ceramics","korea","joseon"],
+"Bunwon": ["institution","art","ceramics","korea","joseon"],
+"Battle_of_Chungju": ["battle","war","japan","korea","joseon"],
+"Seonjo_of_Joseon": ["ruler","king","korea","joseon"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
