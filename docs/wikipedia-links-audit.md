@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9889 | the title is the article |
+| `ok` | 9891 | the title is the article |
 | `redirect-variant` | 542 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 948 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 951 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 205 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 160 | only a disambiguation page; no link could be chosen |
-| `none` | 1109 | nothing matched; no link |
+| `disambiguation` | 161 | only a disambiguation page; no link could be chosen |
+| `none` | 1113 | nothing matched; no link |
 
-**11515 of 12995 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11520 of 13005 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (948)
+## Redirected to a differently named article — check each (951)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -551,6 +551,9 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-359` **Kim Busik** → [Kim Pusik](https://en.wikipedia.org/wiki/Kim_Pusik) (from `Kim Busik`)
 - `ko-389` **Sin Don** → [Sin Ton](https://en.wikipedia.org/wiki/Sin_Ton) (from `Sin Don`)
 - `ko-396` **Jeong Mongju** → [Chŏng Mongju](https://en.wikipedia.org/wiki/Ch%C5%8Fng_Mongju) (from `Jeong Mong-ju`)
+- `ko-403` **Yi Seong-gye** → [Taejo of Joseon](https://en.wikipedia.org/wiki/Taejo_of_Joseon) (from `Yi Seong-gye`)
+- `ko-404` **Jeong Dojeon** → [Chŏng Tojŏn](https://en.wikipedia.org/wiki/Ch%C5%8Fng_Toj%C5%8Fn) (from `Jeong Do-jeon`)
+- `ko-408` **Fortress Wall of Seoul** → [Seoul City Wall](https://en.wikipedia.org/wiki/Seoul_City_Wall) (from `Fortress Wall of Seoul`)
 - `ko-456` **jungin** → [Chungin](https://en.wikipedia.org/wiki/Chungin) (from `Jungin`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
@@ -1132,7 +1135,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (160)
+## Disambiguation pages that could not be settled (161)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1237,6 +1240,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ko-053` **Gija** — `Kija` is a disambiguation page; its links: `Gija Joseon`, `Gija people`
 - `ko-060` **minjok** — `Minjok` is a disambiguation page; its links: `Minjok historiography`, `Minjok jeonggi`, `Baedal Minjok`, `Korean Minjok Leadership Academy`
 - `ko-068` **Mahan** — `Mahan` is a disambiguation page; its links: `Mahan District`, `Mahan, Iran`, `Mahan Rural District`, `Mahan, Hamadan`, `Mahan Air`, `Mahan, Missouri`
+- `ko-407` **Hanyang** — `Hanyang` is a disambiguation page; its links: `Hanyang District`, `Hanyang, Jiangxi`, `Hanyang, Shanxi`, `Hanyang 88`, `Hanyang Arsenal`, `Hanyang Commandery`
 - `ps-041` **mental test** — `Mental test` is a disambiguation page
 - `ps-362` **fovea** — `Fovea` is a disambiguation page; its links: `Fovea (femur)`, `Fovea cardiaca`, `Fovea centralis`, `Fovea ethmoidalis`, `Pterygoid fovea`, `Trochlear fovea`
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
@@ -1517,7 +1521,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1109)
+## No article found (1113)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2296,6 +2300,10 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-393` **sinjin sadaebu**
 - `ko-397` **Battle of Hwangsan** — search suggests `Paekche–Tang War`, `Kyŏn Hwŏn`, `Geumsan County`, `Daejeon`, `Namwon`
 - `ko-400` **Gwajeon law** — search suggests `History of Joseon`
+- `ko-402` **Founding of Joseon** — search suggests `Joseon`, `Taejo of Joseon`, `Sejong the Great`, `Gojong of Korea`, `Qing invasion of Joseon`
+- `ko-405` **Joseon gyeongguk jeon** — search suggests `Joseon Army`, `Royal Tombs of the Joseon Dynasty`, `Chŏng Tojŏn`, `Gungnyeo`, `Fire services in South Korea`
+- `ko-406` **Hwaryeong** — search suggests `Princess Hwaryeong`, `Names of Korea`, `Joseon`, `History of Sino-Korean relations`, `National Treasure (South Korea)`
+- `ko-410` **Strife of Princes** — search suggests `First Strife of the Princes`, `Grand Prince Ŭian (born 1382)`, `South Korea`, `Joseon`, `Taejong of Joseon`
 - `ko-452` **Samgang haengsildo**
 - `ko-454` **yuhyangso** — search suggests `The Tale of Lady Ok`
 - `ko-455` **yangcheon system** — search suggests `Anyangcheon-ro`, `Mok-dong`, `Seoul Broadcasting System`, `Demographics of South Korea`, `Seoul City Route 90`
