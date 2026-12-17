@@ -134,6 +134,8 @@
         Didyma, Claros and Knossos; the 960px picture.
      gr-898 (Artemis): Artemis place by place as a table, Delphi to Ephesus; the Greek goddess opens ancient Greece and the generic hymn
         and sanctuary link nothing; Ephesus (not Mount Olympus) with Brauron, Athens, Sparta, Delphi, Calydon, Samos and Bassae; the 960px picture.
+     gr-899 (Ares): Ares in poem and cult as a table, Hesiod to Olympia, with the Hera of Zeus review footnoted; the Greek god opens
+        ancient Greece and the generic hymn links nothing; Athens (not Mount Olympus) with Argos, Tegea and Olympia; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -812,6 +814,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const artemisMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-898's map names Ephesus, Brauron, Sparta, Delphi, Calydon, Samos and Bassae, not Mount Olympus", ["Ephesus", "Brauron", "Sparta", "Delphi", "Calydon", "Samos", "Bassae"].every((x) => artemisMap.includes(x)) && !artemisMap.includes("Mount Olympus"), JSON.stringify(artemisMap));
+  await open("gr-899");
+  const ares = await facts();
+  check("gr-899 has Ares in poem and cult, Hesiod first and Olympia last", ares.label === "Ares in poem and cult" && ares.rows.length === 8 && ares.rows[0][0].startsWith("Hesiod") && ares.rows[7][0] === "Olympia" && ares.cellFn >= 8, JSON.stringify(ares.rows.map((r) => r[0])));
+  check("…with the brazen jar and the saviour of cities", ares.rows[1][1].includes("brazen jar") && ares.rows[5][1].includes("Saviour of cities"), JSON.stringify([ares.rows[1][1], ares.rows[5][1]]));
+  check("…its cells link Panic, Fear, Diomedes, Demodocus, the Sun and Olympia", ["Phobos_(mythology)", "Deimos_(deity)", "Diomedes", "Demodocus_(Odyssey_character)", "Helios", "Olympia"].every((k) => ares.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ares.cellLinks));
+  check("gr-899's Greek opens ancient Greece; Greece and the generic hymn link nothing", ares.links.includes("Greek=Ancient_Greece") && !ares.links.some((x) => /=(Greece|Hymn)$/.test(x)), JSON.stringify(ares.links));
+  check("gr-899's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Ares_Borghese/.test(ares.img), ares.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const aresMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-899's map names Athens, Argos, Tegea and Olympia, not Mount Olympus", ["Athens", "Argos", "Tegea", "Olympia"].every((x) => aresMap.includes(x)) && !aresMap.includes("Mount Olympus"), JSON.stringify(aresMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
