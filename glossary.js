@@ -16268,7 +16268,8 @@ window.GLOSSARY = {
 "Women's_suffrage_in_Japan": "",
 "Fundamental_Law_of_Education": "",
 "Civil_Censorship_Detachment": "",
-"Red_Purge": ""
+"Red_Purge": "",
+"Reverse_Course": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23946,7 +23947,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Women's_suffrage_in_Japan": "1945",
 "Fundamental_Law_of_Education": "1947–2006",
 "Civil_Censorship_Detachment": "1945–1949",
-"Red_Purge": "1949–1951"
+"Red_Purge": "1949–1951",
+"Reverse_Course": "1947–1952"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -51706,7 +51708,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Women's_suffrage_in_Japan": ["event","history","japan","occupation","women"],
 "Fundamental_Law_of_Education": ["text","history","japan","occupation","education"],
 "Civil_Censorship_Detachment": ["institution","history","japan","occupation","censorship"],
-"Red_Purge": ["event","history","japan","occupation","cold war"]
+"Red_Purge": ["event","history","japan","occupation","cold war"],
+"Reverse_Course": ["event","history","japan","occupation","cold war"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
