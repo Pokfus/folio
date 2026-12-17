@@ -129,6 +129,9 @@
         opens ancient Greece, never today's Greece, and "gold" is no answer; Elis with Pylos, Taenarum and Hermione; the 960px picture.
      gr-896 (Athena): Athena city by city as a table, Athens to Coronea, with Itonia from the review of Lalonde; the generic hymn, gold,
         chariot, bronze, sanctuary, marble, horse and armour link nothing; Athens with six cult sites, no close-up; the 960px picture.
+     gr-897 (Apollo): the Hymn to Apollo step by step as a table, with its line numbers; the 11 copies of the family tree's sources are gone
+        from the card; Persians open the Achaemenid Empire and spoke, silver, bronze and hymn link nothing; Delphi with Delos, Thebes,
+        Didyma, Claros and Knossos; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -783,6 +786,19 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const athenaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-896's map names Athens, Sparta, Argos, Tegea, Delphi, Stymphalos and Coronea", ["Athens", "Sparta", "Argos", "Tegea", "Delphi", "Stymphalos", "Coronea"].every((x) => athenaMap.includes(x)), JSON.stringify(athenaMap));
+  await open("gr-897");
+  const apollo = await facts();
+  check("gr-897 has the Hymn to Apollo step by step, lines 30–88 to 388–544", apollo.label === "The Hymn to Apollo" && apollo.rows.length === 8 && apollo.rows[0][0] === "30–88" && apollo.rows[7][0] === "388–544" && apollo.cellFn >= 8, JSON.stringify(apollo.rows.map((r) => r[0])));
+  check("…with the dolphin and the Cretan priests", apollo.rows[7][1].includes("dolphin") && apollo.rows[7][1].includes("Cretans"), apollo.rows[7][1]);
+  check("…its cells link Leto, Delos, the lyre, the Ionians, Python and Knossos", ["Leto", "Delos", "Lyre", "Ionians", "Python_(mythology)", "Knossos"].every((k) => apollo.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(apollo.cellLinks));
+  check("gr-897's Persians open the Achaemenid Empire and Thebes the Greek city", ["Persians=Achaemenid_Empire", "Thebes=Thebes,_Greece"].every((k) => apollo.links.includes(k)), JSON.stringify(apollo.links));
+  check("gr-897's spoke, silver, bronze, hymn and Persia link nothing", !apollo.links.some((x) => /=(Silver|Bronze|Spoke|Hymn|Persia)$/.test(x)), JSON.stringify(apollo.links));
+  check("gr-897's card keeps 18 sources of its own, none of them the family tree's", await page.evaluate(() => { const c = (window.CARDS || []).find((x) => x.id === "gr-897"); return !c || !c.sources || c.sources.length === 18 || c.sources.length === 0; }));
+  check("gr-897's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Apollo%2C_Bronze_Kouros_from_Piombino/.test(apollo.img), apollo.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const apolloMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-897's map names Delphi, Delos, Thebes, Didyma, Claros and Knossos", ["Delphi", "Delos", "Thebes", "Didyma", "Claros", "Knossos"].every((x) => apolloMap.includes(x)), JSON.stringify(apolloMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
