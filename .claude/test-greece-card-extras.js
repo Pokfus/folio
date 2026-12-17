@@ -127,6 +127,8 @@
         the Greek goddess opens ancient Greece and the hymn its own entry; Eleusis with Acrocorinth, Isthmia and Athens; the 960px picture.
      gr-895 (Hades): Hades in Greek writers as a table, Hesiod to Lucian; the Theogony's c. 700 BCE in the number section; the Greek god
         opens ancient Greece, never today's Greece, and "gold" is no answer; Elis with Pylos, Taenarum and Hermione; the 960px picture.
+     gr-896 (Athena): Athena city by city as a table, Athens to Coronea, with Itonia from the review of Lalonde; the generic hymn, gold,
+        chariot, bronze, sanctuary, marble, horse and armour link nothing; Athens with six cult sites, no close-up; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -769,6 +771,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const hadesMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-895's map names Elis, Pylos, Taenarum and Hermione", ["Elis", "Pylos", "Taenarum", "Hermione"].every((x) => hadesMap.includes(x)), JSON.stringify(hadesMap));
+  await open("gr-896");
+  const athena = await facts();
+  check("gr-896 has Athena city by city, Athens first and Coronea last", athena.label === "Athena city by city" && athena.rows.length === 8 && athena.rows[0][0] === "Athens" && athena.rows[7][0].startsWith("Coronea") && athena.cellFn >= 8, JSON.stringify(athena.rows.map((r) => r[0])));
+  check("…with Chalkioikos at Sparta and Itonia in Thessaly", athena.rows[1][1].startsWith("Chalkioikos") && athena.rows[6][1].startsWith("Itonia"), JSON.stringify([athena.rows[1][1], athena.rows[6][1]]));
+  check("…its cells link the Panathenaia, Tegea, Delphi, Thessaly and Boeotia", ["Panathenaia", "Tegea", "Delphi", "Thessaly", "Boeotia"].every((k) => athena.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(athena.cellLinks));
+  check("gr-896's hymn, gold, chariots, bronze, sanctuary, marble, horse and armour link nothing", !athena.links.some((x) => /=(Hymn|Gold|Chariot|Bronze|Sanctuary|Marble|Horse|Armour)$/.test(x)), JSON.stringify(athena.links));
+  check("gr-896's number section is the greater festival, 566 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Greater festival"));
+  check("gr-896's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Relief_of_the_Mourning_Athena/.test(athena.img), athena.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const athenaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-896's map names Athens, Sparta, Argos, Tegea, Delphi, Stymphalos and Coronea", ["Athens", "Sparta", "Argos", "Tegea", "Delphi", "Stymphalos", "Coronea"].every((x) => athenaMap.includes(x)), JSON.stringify(athenaMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);

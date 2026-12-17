@@ -957,6 +957,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Hera: number section and sanctuaries | Hesiod’s Theogony c. 700 BCE; the large Samian sanctuary 7th century BCE | Hesiod, Theogony 921–929; Holmberg on O’Brien, BMCR 1995.02.04 (`gr-891`) |
 | Demeter: number section and the hymn | Hesiod’s Theogony c. 700 BCE; the Homeric Hymn to Demeter, lines 1–495 | Hesiod, Theogony 912–914; Homeric Hymn to Demeter 1–495, trans. Evelyn-White (`gr-893`) |
 | Hades: number section | Hesiod’s Theogony c. 700 BCE | Hesiod, Theogony 453–458; Howe on Edwards, BMCR 2005.09.13 (`gr-895`) |
+| Athena: Itonia at Coronea | Agorakritos’ statue for the temple after 447 BCE | Tufano on Lalonde, BMCR 2020.06.06 (`gr-896`) |
 | Pharos of Alexandria: Built | c. 300 – 280 BCE | Mark Cartwright, “Lighthouse of Alexandria,” World History Encyclopedia, accessed 23… (`gr-804`) |
 | Pharos of Alexandria: Ruins last seen | 1420 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 23… (`gr-804`) |
 | Pharos of Alexandria: Dive survey | from 1994 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 23… (`gr-804`) |
