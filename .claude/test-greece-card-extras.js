@@ -132,6 +132,8 @@
      gr-897 (Apollo): the Hymn to Apollo step by step as a table, with its line numbers; the 11 copies of the family tree's sources are gone
         from the card; Persians open the Achaemenid Empire and spoke, silver, bronze and hymn link nothing; Delphi with Delos, Thebes,
         Didyma, Claros and Knossos; the 960px picture.
+     gr-898 (Artemis): Artemis place by place as a table, Delphi to Ephesus; the Greek goddess opens ancient Greece and the generic hymn
+        and sanctuary link nothing; Ephesus (not Mount Olympus) with Brauron, Athens, Sparta, Delphi, Calydon, Samos and Bassae; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -799,6 +801,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const apolloMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-897's map names Delphi, Delos, Thebes, Didyma, Claros and Knossos", ["Delphi", "Delos", "Thebes", "Didyma", "Claros", "Knossos"].every((x) => apolloMap.includes(x)), JSON.stringify(apolloMap));
+  await open("gr-898");
+  const artemis = await facts();
+  check("gr-898 has Artemis place by place, Delphi first and Ephesus last", artemis.label === "Artemis place by place" && artemis.rows.length === 8 && artemis.rows[0][0] === "Delphi" && artemis.rows[7][0] === "Ephesus" && artemis.cellFn >= 8, JSON.stringify(artemis.rows.map((r) => r[0])));
+  check("…with Orthia at Sparta and the Seven Wonders at Ephesus", artemis.rows[3][1].includes("Orthia") && artemis.rows[7][1].includes("Seven Wonders"), JSON.stringify([artemis.rows[3][1], artemis.rows[7][1]]));
+  check("…its cells link the Graces, Brauron, Orthia, Pan and the Seven Wonders", ["Charites", "Brauron", "Artemis_Orthia", "Pan_(god)", "Seven_Wonders_of_the_Ancient_World"].every((k) => artemis.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(artemis.cellLinks));
+  check("gr-898's Greek opens ancient Greece; Greece, hymn and sanctuary link nothing", artemis.links.includes("Greek=Ancient_Greece") && !artemis.links.some((x) => /=(Greece|Hymn|Sanctuary)$/.test(x)), JSON.stringify(artemis.links));
+  check("gr-898's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Diane_de_Versailles/.test(artemis.img), artemis.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const artemisMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-898's map names Ephesus, Brauron, Sparta, Delphi, Calydon, Samos and Bassae, not Mount Olympus", ["Ephesus", "Brauron", "Sparta", "Delphi", "Calydon", "Samos", "Bassae"].every((x) => artemisMap.includes(x)) && !artemisMap.includes("Mount Olympus"), JSON.stringify(artemisMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
