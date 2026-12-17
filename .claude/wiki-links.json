@@ -104332,17 +104332,11 @@
   },
   "jp-778": {
    "answer": "Occupation purge",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Purge (occupied Japan)",
-    "Red Purge",
-    "Occupation of Japan",
-    "Purge",
-    "Japanese occupation of Singapore"
-   ]
+   "title": "Purge (occupied Japan)",
+   "url": "https://en.wikipedia.org/wiki/Purge_(occupied_Japan)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-779": {
    "answer": "Shinto Directive",
@@ -104532,7 +104526,8 @@
    "url": "https://en.wikipedia.org/wiki/Governor-General_of_Ch%C5%8Dsen",
    "via": "glossary",
    "status": "redirect-broader",
-   "from": "Government-General of Korea"
+   "from": "Government-General of Korea",
+   "manual": true
   },
   "jp-713": {
    "answer": "March First Movement",
@@ -104571,17 +104566,11 @@
   },
   "jp-716": {
    "answer": "Nippon Chisso",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Empress Masako",
-    "List of companies of Japan",
-    "German–Japanese industrial co-operation before and during World War II",
-    "Shitagau Noguchi",
-    "UBE Corporation"
-   ]
+   "title": "Chisso",
+   "url": "https://en.wikipedia.org/wiki/Chisso",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-717": {
    "answer": "Korean Education Ordinance",
@@ -104660,17 +104649,11 @@
   },
   "jp-725": {
    "answer": "Japanese settlement in Manchuria",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Japanese settlers in Manchuria",
-    "Manchukuo",
-    "South Manchuria Railway",
-    "Soviet–Japanese War",
-    "Outer Manchuria"
-   ]
+   "title": "Japanese settlers in Manchuria",
+   "url": "https://en.wikipedia.org/wiki/Japanese_settlers_in_Manchuria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-726": {
    "answer": "economy of Manchukuo",
@@ -104906,17 +104889,11 @@
   },
   "jp-755": {
    "answer": "Greater Japan Women’s Association",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Women in Japan",
-    "Japan Football Association",
-    "Japan",
-    "Pornography in Japan",
-    "Homosexuality in Japan"
-   ]
+   "title": "Dai Nippon fujinkai",
+   "url": "https://en.wikipedia.org/wiki/Dai_Nippon_fujinkai",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-756": {
    "answer": "Food Control Act",
@@ -105034,15 +105011,16 @@
    "url": "https://en.wikipedia.org/wiki/Hirohito_surrender_broadcast",
    "via": "answer",
    "status": "redirect-broader",
-   "from": "Jewel Voice Broadcast"
+   "from": "Jewel Voice Broadcast",
+   "manual": true
   },
   "jp-770": {
    "answer": "National Memorial Ceremony for the War Dead",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": []
+   "title": "Memorial Ceremony for the War Dead",
+   "url": "https://en.wikipedia.org/wiki/Memorial_Ceremony_for_the_War_Dead",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "jp-781": {
    "answer": "Article 9 of the Japanese Constitution",
@@ -105050,7 +105028,8 @@
    "url": "https://en.wikipedia.org/wiki/Article_9_of_the_Constitution_of_Japan",
    "via": "answer",
    "status": "redirect-broader",
-   "from": "Article 9 of the Japanese Constitution"
+   "from": "Article 9 of the Japanese Constitution",
+   "manual": true
   },
   "jp-782": {
    "answer": "MacArthur draft",
