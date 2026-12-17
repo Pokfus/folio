@@ -1,0 +1,1222 @@
+{
+ "folioDeck": 1,
+ "meta": {
+  "id": "mediawar",
+  "title": "Media and War",
+  "subtitle": "120 cards · eight books and three documentaries",
+  "desc": "The key arguments and lessons of the Media and War reading list: Morris, Howard, Gopal, Hedges, Danner, Draper and Higgins, plus the three Reporters at War documentaries. One subdeck per text. The book cards summarise each author's argument from the books themselves. The documentary cards cover the history and themes each episode deals with (Vietnam as the television war, the dangers journalists face, wartime propaganda and press control). They were not written from a viewing, so check them against your class notes.",
+  "author": "",
+  "language": "en",
+  "tags": [
+   "media",
+   "war",
+   "journalism"
+  ],
+  "version": 1,
+  "createdAt": 1797543968576,
+  "updatedAt": 1797543968576
+ },
+ "cards": [
+  {
+   "id": "u_mediawar_1",
+   "question": "What is Ian Morris's central and deliberately provocative thesis about war?",
+   "answer": "Over the long run, war has made humanity safer and richer.",
+   "abstract": "<p>Morris argues that war, for all its horror, is the main force that has created larger, more organised societies. Those societies then suppress violence inside their borders, so the overall rate of violent death has fallen across 10,000 years.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_2",
+   "question": "What does Morris mean by \"productive war\"?",
+   "answer": "War that creates larger societies, whose governments then impose internal peace and enable growth.",
+   "abstract": "<p>Conquest folds small, feuding groups into bigger states. The rulers of those states have an interest in stopping internal violence so their subjects can farm, trade and pay taxes — so the war that built the state ends up producing peace and prosperity.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_3",
+   "question": "What is \"counterproductive war\" in Morris's account?",
+   "answer": "War that breaks larger societies apart, making people poorer and less safe.",
+   "abstract": "<p>Not all war builds. Morris points to periods when war destroyed big states — for example when steppe horsemen raided and broke up agrarian empires — and violence and poverty rose again.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_4",
+   "question": "Whose term does Morris borrow for the strong state that keeps the peace?",
+   "answer": "Thomas Hobbes's \"Leviathan\".",
+   "abstract": "<p>Hobbes argued that without a powerful sovereign, life is \"solitary, poor, nasty, brutish, and short\". Morris uses the Leviathan as his name for the government that wins wars and then monopolises violence, making its subjects safer.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_5",
+   "question": "Roughly how does Morris say the risk of violent death has changed from the Stone Age to the 20th century?",
+   "answer": "From roughly 10–20% of people dying violently to around 1–2%, even counting the world wars.",
+   "abstract": "<p>This is the empirical core of his case: even the bloodiest century in absolute numbers was, per head of population, far safer than life in small pre-state societies.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_6",
+   "question": "What is Morris's \"paradox\" of war?",
+   "answer": "Fighting wars has been the main way humans created the peaceful, prosperous societies that make war less likely.",
+   "abstract": "<p>The paradox is that the very thing we deplore built the conditions — strong states, internal order, trade — that reduced violence over time.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_7",
+   "question": "Why does Morris say \"caging\" mattered for early states?",
+   "answer": "People hemmed in by geography could not flee conquerors, so war produced bigger states rather than scattering populations.",
+   "abstract": "<p>Where defeated groups could simply move away, war did not create larger societies. Where farmers were caged by deserts, mountains or seas — as in early river valleys — the losers were absorbed, and states grew.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_8",
+   "question": "Why does Morris say Europe came to dominate the world between about 1415 and 1914?",
+   "answer": "Constant competitive warfare made Europeans the best at fighting, and they turned that skill outward on the rest of the world.",
+   "abstract": "<p>He calls it a \"Five Hundred Years' War\": Europe's fragmented states drove military innovation such as guns and ships. The conquests were brutal, but they knitted together a global economy.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_9",
+   "question": "What role does Morris give the United States since 1945?",
+   "answer": "\"Globocop\" — a world policeman whose power has kept the peace among the great powers.",
+   "abstract": "<p>Like Britain in the 19th century, the US acts as a global Leviathan, deterring major wars and policing trade. Morris sees it as an imperfect but real source of order.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_10",
+   "question": "Why does Morris see the coming decades as dangerous?",
+   "answer": "Because the globocop's relative power may decline, as Britain's did before 1914.",
+   "abstract": "<p>When a dominant power weakens, rivals test it, and the risk of great-power war rises. Morris warns that nuclear and new technologies make such a breakdown far more destructive.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_11",
+   "question": "What does Morris conclude war will eventually lead to?",
+   "answer": "A world so integrated — possibly through computerisation and new technology — that war becomes unnecessary.",
+   "abstract": "<p>He argues war may be putting itself out of business: as societies grow more interdependent, fighting becomes self-defeating. Morris treats this as a possibility, not a promise.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_12",
+   "question": "How does Morris explain the human capacity for violence?",
+   "answer": "As an evolved strategy: violence pays in some situations and not in others, so humans can be both violent and peaceful.",
+   "abstract": "<p>He draws on biology and game theory, including the behaviour of chimpanzees. Violence is not a fixed instinct but a response to circumstances — which is why institutions can change how much of it occurs.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_13",
+   "question": "What is the \"Red Queen effect\" in Morris's discussion of military history?",
+   "answer": "An arms race in which each side must keep innovating just to stay in the same relative position.",
+   "abstract": "<p>Named after Lewis Carroll's Red Queen, who must keep running to stay in one place. Rival states copy each other's weapons and tactics, so advantages are temporary.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_14",
+   "question": "What does Morris argue about the relationship between violence and prosperity in states?",
+   "answer": "Rulers who suppress violence get richer subjects and so more taxes — giving them a self-interested reason to keep the peace.",
+   "abstract": "<p>Morris uses the idea of the \"stationary bandit\": a ruler who stays put does better by protecting his subjects than by plundering them. Peace is in the rulers' own interest.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_15",
+   "question": "What is a common criticism of Morris's argument?",
+   "answer": "That a long-run average hides enormous suffering, and treating war as productive risks justifying it.",
+   "abstract": "<p>Critics also question the Stone Age death-rate figures. Morris replies that explaining why war has had these effects is not the same as endorsing any particular war.</p>",
+   "sub": "Morris — War: What Is It Good For?",
+   "sources": [
+    "Ian Morris, <i>War: What Is It Good For?</i> (Profile Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_16",
+   "question": "What is the central claim of Michael Howard's <i>The Invention of Peace</i>?",
+   "answer": "War is as old as humanity, but peace — as a normal, intended state of affairs — is a modern invention.",
+   "abstract": "<p>Howard takes up Sir Henry Maine's line that \"war appears to be as old as mankind, but peace is a modern invention.\" Peace is not the natural default; it has to be built and maintained.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_17",
+   "question": "How does Howard define the peace that was invented?",
+   "answer": "Not just the absence of war, but an international order that people accept as legitimate and that settles disputes without force.",
+   "abstract": "<p>Peace in his sense depends on a stable order that most participants regard as just. Without that consent, an absence of fighting is only a pause.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_18",
+   "question": "How does Howard describe war's place in medieval European society?",
+   "answer": "As normal and honourable — the main social function of a warrior aristocracy.",
+   "abstract": "<p>In feudal Europe, fighting defined the ruling class and conferred status. The Church tried to limit violence, but war was not seen as an aberration to be abolished.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_19",
+   "question": "What change in the state does Howard see as a step towards peace?",
+   "answer": "The state's growing monopoly of legitimate violence, which ended private warfare and made war something only sovereigns waged.",
+   "abstract": "<p>As princes built standing armies and taxation, private feuds were suppressed. War became an instrument of states, which made it possible to think about regulating relations between them.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_20",
+   "question": "How did Enlightenment thinkers change ideas about war, according to Howard?",
+   "answer": "They began to see peace as the natural and rational condition, and war as a curable product of bad institutions.",
+   "abstract": "<p>Thinkers such as Kant (in <i>Perpetual Peace</i>, 1795) imagined that republics, trade and law could abolish war. Howard calls this the moment peace was \"invented\" as an aim.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_21",
+   "question": "What did 19th-century liberals believe would bring lasting peace?",
+   "answer": "Free trade, democracy and public opinion — because peoples, unlike rulers, would not want war.",
+   "abstract": "<p>Howard shows how this optimism was undermined: mass politics produced nationalism, and peoples could be as eager for war as any king.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_22",
+   "question": "What force does Howard identify as the great enemy of the liberal peace in the 19th and 20th centuries?",
+   "answer": "Nationalism.",
+   "abstract": "<p>Once nations, not dynasties, were the units of politics, war became a struggle for national survival and identity. That helped turn 1914 into a total war.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_23",
+   "question": "What role does Howard give the Concert of Europe after 1815?",
+   "answer": "An early working international order: the great powers managed disputes by agreement and kept a long general peace.",
+   "abstract": "<p>After the Napoleonic Wars, the powers cooperated to preserve a balance. It shows peace can be engineered — and that it decays when the order stops being accepted.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_24",
+   "question": "How does Howard explain the long peace between the great powers during the Cold War?",
+   "answer": "Largely as the product of nuclear deterrence and a balance between two blocs.",
+   "abstract": "<p>The order was harsh and dangerous, but the fear of nuclear war gave both sides a powerful reason not to fight each other directly.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_25",
+   "question": "What warning does Howard give about the world after the Cold War?",
+   "answer": "The Western liberal order is not universally accepted, and those who reject it may resort to violence.",
+   "abstract": "<p>Howard cautions against assuming that liberal democracy has triumphed for good. Peoples who see the order as unjust or alien may challenge it — a point that seemed prophetic after 9/11.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_26",
+   "question": "Why does Howard insist peace must be continually maintained?",
+   "answer": "Because it is an artificial creation — an invention — and can be lost if the order behind it collapses.",
+   "abstract": "<p>His history is a warning against complacency: peace is a work of human effort, not a stable resting state.</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_27",
+   "question": "How do Howard and Morris differ in explaining peace?",
+   "answer": "Howard credits ideas and deliberately built orders; Morris credits war itself, which created the strong states that impose peace.",
+   "abstract": "<p>Both agree peace is historically recent and depends on order. They disagree on whether its main engine is human design (Howard) or the unintended results of conquest (Morris).</p>",
+   "sub": "Howard — The Invention of Peace",
+   "sources": [
+    "Michael Howard, <i>The Invention of Peace</i> (Profile Books, 2001)"
+   ]
+  },
+  {
+   "id": "u_mediawar_28",
+   "question": "What is the central argument of Anand Gopal's <i>No Good Men Among the Living</i>?",
+   "answer": "After 2001 the Taliban had largely been defeated, and the US-led \"war on terror\" itself revived the insurgency.",
+   "abstract": "<p>Gopal argues that many Taliban figures tried to lay down their arms and return to ordinary life. US policy, hunting for enemies, kept producing them.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_29",
+   "question": "Through whose eyes does Gopal tell the story?",
+   "answer": "Three Afghans: a Taliban commander (Akbar Gul), a US-allied strongman (Jan Mohammad) and a village woman (Heela).",
+   "abstract": "<p>Following three lives from different sides lets Gopal show the war as Afghans experienced it, rather than through the lens of Western officials and soldiers.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_30",
+   "question": "How, according to Gopal, did Afghan strongmen exploit the American presence?",
+   "answer": "They denounced personal and tribal rivals as Taliban or al-Qaeda, getting US forces to raid, kill or detain them.",
+   "abstract": "<p>The US needed enemies to fight and relied on local allies for intelligence. Warlords used this to settle scores and gain money and power, driving the victims' families towards the insurgency.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_31",
+   "question": "What does Gopal say about Taliban members in the months after their fall in 2001?",
+   "answer": "Many wanted to surrender, accept the new government and go home.",
+   "abstract": "<p>He describes Taliban figures seeking to reconcile. Because the US refused any deal and kept hunting them, many saw no option except to fight again.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_32",
+   "question": "Why did the US reliance on warlords backfire, in Gopal's account?",
+   "answer": "Their abuses, corruption and violence alienated ordinary Afghans and made the Taliban seem the lesser evil.",
+   "abstract": "<p>US-backed strongmen often ruled through intimidation. Each wrongful raid or killing created grievances that the Taliban could exploit.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_33",
+   "question": "What does Gopal mean when he shows the war on terror \"creating its own enemies\"?",
+   "answer": "Military pressure aimed at an enemy that barely existed generated grievances and recruits that brought that enemy back.",
+   "abstract": "<p>It is the book's key mechanism: kill or jail the wrong people, and their relatives and neighbours become the insurgents you were looking for.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_34",
+   "question": "What does Heela's story show about the war?",
+   "answer": "How civilians, especially women, bore its costs — caught between factions and losing family to the violence.",
+   "abstract": "<p>Heela's experience complicates the claim that the war was simply a liberation for Afghan women. Gopal shows the gains and the suffering together.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_35",
+   "question": "What does Akbar Gul's story illustrate?",
+   "answer": "That many Taliban fighters were ordinary men who drifted out of the movement and back into it because of the conditions around them.",
+   "abstract": "<p>Gul is not presented as a fanatic but as a person shaped by circumstance — showing that the insurgency's revival was not inevitable.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_36",
+   "question": "What does Jan Mohammad's story illustrate?",
+   "answer": "How a US ally could use American backing to build personal power and pursue feuds, fuelling resentment.",
+   "abstract": "<p>As a powerful figure in Uruzgan allied to Hamid Karzai, his ties to the US gave him the means to punish rivals — the dynamic Gopal blames for the insurgency's return.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_37",
+   "question": "What kind of journalism is Gopal's book an example of?",
+   "answer": "Long-form, on-the-ground reporting built on years of interviews with Afghans, including Taliban members.",
+   "abstract": "<p>Gopal worked as a correspondent in Afghanistan and travelled into areas few Western reporters reached. His method challenges coverage that relied mainly on official sources.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_38",
+   "question": "What lesson about media coverage of war does Gopal's book raise?",
+   "answer": "Reporting that relies on governments and militaries can miss how the war looks to the people it is fought among.",
+   "abstract": "<p>Western coverage often framed the war as coalition versus Taliban. Gopal shows a messier reality of local feuds, opportunism and civilian survival.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_39",
+   "question": "How was <i>No Good Men Among the Living</i> recognised?",
+   "answer": "It was a finalist for the US National Book Award for Nonfiction in 2014.",
+   "abstract": "<p>The recognition reflects how strongly it challenged the standard narrative of the Afghan war.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_40",
+   "question": "How does Gopal's argument relate to Danner's idea of a \"spiral\"?",
+   "answer": "Both show counterterrorism violence generating the very enemies it is meant to destroy.",
+   "abstract": "<p>Gopal shows the mechanism at village level in Afghanistan; Danner describes the same self-perpetuating dynamic at the level of US policy.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_41",
+   "question": "What does the Afghan perspective reveal that the American one often missed, according to Gopal?",
+   "answer": "That the war's categories — Taliban, ally, terrorist — were fluid and often defined by local rivalry rather than ideology.",
+   "abstract": "<p>Labels that seemed clear in Washington were often weapons in local power struggles, so US forces could be manipulated without realising it.</p>",
+   "sub": "Gopal — No Good Men Among the Living",
+   "sources": [
+    "Anand Gopal, <i>No Good Men Among the Living</i> (Metropolitan Books, 2014)"
+   ]
+  },
+  {
+   "id": "u_mediawar_42",
+   "question": "What is the core claim of Chris Hedges's <i>War Is a Force That Gives Us Meaning</i>?",
+   "answer": "War is like a drug: it offers people purpose, excitement and meaning, which is why societies are drawn to it.",
+   "abstract": "<p>The book opens with the line that the rush of battle is a potent and often lethal addiction, for war is a drug. Hedges writes from his own experience of that pull.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_43",
+   "question": "From what experience does Hedges write?",
+   "answer": "Some 15 years as a foreign war correspondent, much of it for <i>The New York Times</i>.",
+   "abstract": "<p>He covered conflicts including El Salvador, the 1991 Gulf War, Bosnia and Kosovo. The book is part memoir, part moral argument.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_44",
+   "question": "What does Hedges mean by the \"myth of war\"?",
+   "answer": "The heroic story of glory, sacrifice and noble cause that nations tell themselves, hiding war's real brutality.",
+   "abstract": "<p>The myth makes war attractive and lets people go on supporting it. Those who fight usually find the reality is degrading and senseless.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_45",
+   "question": "What role does Hedges say the press plays in the myth of war?",
+   "answer": "Too often it acts as cheerleader, spreading the national myth instead of reporting the reality.",
+   "abstract": "<p>Hedges criticises journalists, himself included, who got swept up in patriotic fervour or the thrill of war and stopped questioning what they were told.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_46",
+   "question": "What does Hedges argue about nationalism in wartime?",
+   "answer": "Nationalism turns the enemy into something less than human and makes one's own side seem wholly virtuous.",
+   "abstract": "<p>He saw this in the Balkans especially: leaders revived old grievances and myths to rally their people, making atrocities possible.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_47",
+   "question": "How does war affect a society's culture, according to Hedges?",
+   "answer": "It flattens it: dissent is silenced, complexity disappears and everything is reduced to a simple story of us against them.",
+   "abstract": "<p>In wartime, ambiguity is treated as disloyalty. Art, debate and moral nuance are pushed aside by propaganda and slogans.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_48",
+   "question": "What does Hedges say happens to morality in war?",
+   "answer": "Ordinary moral limits collapse, and people commit or tolerate acts they would never accept in peace.",
+   "abstract": "<p>He describes how war gives licence to cruelty — and how the people involved often cannot face what they did once the fighting ends.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_49",
+   "question": "Which two forces does Hedges, borrowing from Freud, set against each other?",
+   "answer": "Eros (love, the life instinct) and Thanatos (the death instinct).",
+   "abstract": "<p>War is Thanatos's seduction. Hedges's answer to it is Eros — love — which he presents as the only real counter to war's pull.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_50",
+   "question": "What, for Hedges, is the antidote to war's attraction?",
+   "answer": "Love — personal relationships and compassion that restore the humanity war destroys.",
+   "abstract": "<p>He ends with the argument that love, unlike war, cannot be made into a cause that justifies killing, and it is what reconnects people to life.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_51",
+   "question": "What happens to people when a war ends, according to Hedges?",
+   "answer": "Many feel loss and emptiness, missing war's intensity, even as they are haunted by what they saw.",
+   "abstract": "<p>Veterans and correspondents often struggle in peacetime because ordinary life lacks war's sense of meaning — part of what makes it addictive.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_52",
+   "question": "Why does Hedges call his own experience as a reporter a cautionary tale?",
+   "answer": "Because he became addicted to the excitement of covering wars and had to recognise how it damaged him.",
+   "abstract": "<p>His honesty about his own attraction to danger is what gives the book's argument its force.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_53",
+   "question": "How does Hedges's view of war differ from Morris's?",
+   "answer": "Hedges sees war as a moral and spiritual poison; Morris treats it as a historical force that has, over the long run, made people safer.",
+   "abstract": "<p>Hedges writes from close up, at the level of individual experience; Morris writes from the long view, measuring trends over millennia. Comparing them is a good essay question.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_54",
+   "question": "What prize did Hedges share in 2002?",
+   "answer": "The Pulitzer Prize for Explanatory Reporting, as part of a <i>New York Times</i> team reporting on global terrorism.",
+   "abstract": "<p>It underlines that the book's criticism of war reporting comes from inside the profession.</p>",
+   "sub": "Hedges — War Is a Force That Gives Us Meaning",
+   "sources": [
+    "Chris Hedges, <i>War Is a Force That Gives Us Meaning</i> (Anchor Books, 2003)"
+   ]
+  },
+  {
+   "id": "u_mediawar_55",
+   "question": "What is the main argument of Mark Danner's <i>Spiral</i>?",
+   "answer": "After 9/11 the US entered a permanent \"state of exception\" in which emergency powers became normal, and the war on terror kept feeding itself.",
+   "abstract": "<p>Danner traces how measures justified as temporary emergencies — torture, indefinite detention, surveillance, targeted killing — hardened into a lasting system across the Bush and Obama years.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_56",
+   "question": "What is a \"state of exception\"?",
+   "answer": "A condition in which a government claims an emergency lets it suspend normal laws and limits on its power.",
+   "abstract": "<p>Danner shows the Bush administration treating 9/11 as permanent grounds for exceptional measures. The danger is that the exception never ends.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_57",
+   "question": "What legal measure, passed days after 9/11, underpins much of the forever war?",
+   "answer": "The Authorization for Use of Military Force (AUMF) of September 2001.",
+   "abstract": "<p>Its broad wording was later stretched to justify military action against groups and in countries far beyond those behind the attacks.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_58",
+   "question": "Which interrogation practices does Danner focus on?",
+   "answer": "\"Enhanced interrogation\" — including waterboarding — which he and others identify as torture.",
+   "abstract": "<p>Danner was among the journalists who reported on the International Committee of the Red Cross's findings about CIA treatment of detainees.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_59",
+   "question": "What does Danner mean by a \"frozen scandal\"?",
+   "answer": "Wrongdoing that is publicly exposed yet never punished, so the revelation has no consequences.",
+   "abstract": "<p>Torture was documented in detail, but no senior official was prosecuted. Danner argues this impunity leaves the practice available to future governments.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_60",
+   "question": "What does Danner argue about Obama's record in the forever war?",
+   "answer": "Obama banned torture but continued or expanded much of the state of exception — drone strikes, surveillance, and Guantánamo staying open.",
+   "abstract": "<p>By declining to prosecute torture and keeping the war's legal architecture, Obama made emergency powers bipartisan and normal.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_61",
+   "question": "What is the \"spiral\" in Danner's title?",
+   "answer": "A cycle in which counterterrorism violence produces new grievances and new enemies, requiring yet more violence.",
+   "abstract": "<p>Torture, wrongful detentions and civilian deaths serve as propaganda and recruitment for jihadist groups, so the war generates its own continuation.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_62",
+   "question": "How does Danner interpret terrorism as a strategy?",
+   "answer": "As provocation: attacks are designed to make a powerful state overreact in ways that serve the terrorists' cause.",
+   "abstract": "<p>On this view, the US invasion of Iraq and the abuses of the war on terror gave al-Qaeda and its successors exactly the response they sought.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_63",
+   "question": "Which later group does Danner see as a product of the spiral?",
+   "answer": "The so-called Islamic State (ISIS).",
+   "abstract": "<p>It grew out of al-Qaeda in Iraq, which flourished after the 2003 invasion. Danner presents it as a direct consequence of US policy choices.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_64",
+   "question": "What role did Guantánamo Bay play in the state of exception?",
+   "answer": "It held detainees outside normal US law — without regular trials — as \"unlawful enemy combatants\".",
+   "abstract": "<p>The camp became a symbol of the exception: a place designed to sit beyond ordinary legal protections.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_65",
+   "question": "Why does Danner see the war on terror as damaging American democracy?",
+   "answer": "Because secrecy, impunity and emergency powers erode the rule of law and public accountability.",
+   "abstract": "<p>When a government can torture, detain and kill in secret without consequences, the line between democracy and arbitrary power is weakened.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_66",
+   "question": "What does Danner suggest Americans have come to accept?",
+   "answer": "Permanent war as a normal background to national life, with little public debate.",
+   "abstract": "<p>The \"forever war\" goes on without a clear enemy, end point or definition of victory — and so without serious democratic scrutiny.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_67",
+   "question": "How does Danner's book connect to the media's role in war?",
+   "answer": "It shows how official language — \"enhanced interrogation\", \"enemy combatants\" — can disguise abuses, and how investigative reporting exposed them.",
+   "abstract": "<p>Danner's own reporting on secret documents shows journalism's watchdog role, but the frozen scandal shows exposure alone does not bring accountability.</p>",
+   "sub": "Danner — Spiral",
+   "sources": [
+    "Mark Danner, <i>Spiral: Trapped in the Forever War</i> (Simon &amp; Schuster, 2016)"
+   ]
+  },
+  {
+   "id": "u_mediawar_68",
+   "question": "What is Robert Draper's <i>To Start a War</i> about?",
+   "answer": "How the Bush administration decided to invade Iraq in 2003, based on hundreds of interviews and new documents.",
+   "abstract": "<p>Draper reconstructs the decision from inside the government, showing how assumptions, ambition and flawed intelligence combined into a war.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_69",
+   "question": "What is Draper's main finding about how the decision for war was made?",
+   "answer": "There was no single moment of decision — the war came from momentum, assumptions and the absence of proper debate.",
+   "abstract": "<p>Draper argues the administration never seriously weighed whether to go to war; it focused on how to make the case for a war it already expected.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_70",
+   "question": "What does Draper argue went wrong with intelligence on Iraq?",
+   "answer": "Intelligence was bent to fit a conclusion already reached, rather than shaping the decision.",
+   "abstract": "<p>Officials sought evidence for weapons of mass destruction and links to al-Qaeda, and doubts within the intelligence agencies were sidelined.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_71",
+   "question": "What were \"weapons of mass destruction\" (WMD) in the case for war?",
+   "answer": "The claim that Saddam Hussein had chemical and biological weapons and was pursuing nuclear ones.",
+   "abstract": "<p>This was the main public justification for the invasion. No such stockpiles were found after it.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_72",
+   "question": "Who was \"Curveball\"?",
+   "answer": "An Iraqi informant whose false claims about mobile biological-weapons labs were used in the case for war.",
+   "abstract": "<p>His information was used in Colin Powell's UN presentation despite doubts about his reliability. He later admitted he had made it up.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_73",
+   "question": "What happened at the UN on 5 February 2003?",
+   "answer": "Secretary of State Colin Powell presented the US case that Iraq had weapons of mass destruction.",
+   "abstract": "<p>Powell's credibility made the case persuasive to many. Much of the evidence turned out to be wrong, and Powell later called the speech a lasting blot on his record.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_74",
+   "question": "What were the \"16 words\" in Bush's January 2003 State of the Union address?",
+   "answer": "\"The British Government has learned that Saddam Hussein recently sought significant quantities of uranium from Africa.\"",
+   "abstract": "<p>The claim, tied to Niger, rested on weak and partly forged evidence. The White House later admitted it should not have been in the speech.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_75",
+   "question": "What was the significance of the aluminium tubes?",
+   "answer": "Some officials claimed Iraq's tubes were for nuclear centrifuges; experts at the Energy Department said they were for rockets.",
+   "abstract": "<p>The dispute is a key example of a contested piece of intelligence being presented to the public as firm evidence.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_76",
+   "question": "What alleged link did officials push despite little evidence?",
+   "answer": "A connection between Saddam Hussein's Iraq and al-Qaeda, the group behind 9/11.",
+   "abstract": "<p>The claim helped tie Iraq to 9/11 in the public mind, though intelligence analysts found no operational relationship.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_77",
+   "question": "What role does Draper give Vice President Dick Cheney?",
+   "answer": "A forceful advocate of war who pressed the WMD and al-Qaeda claims and pushed intelligence agencies hard.",
+   "abstract": "<p>Cheney's influence shaped the case for war, though Draper stresses that the final responsibility was Bush's.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_78",
+   "question": "What role did 9/11 play in the decision, according to Draper?",
+   "answer": "It changed the administration's tolerance for risk, making a hostile Iraq seem an intolerable threat.",
+   "abstract": "<p>After the attacks, officials were determined not to be surprised again, which lowered the bar for acting on uncertain intelligence.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_79",
+   "question": "What does Draper say about George W. Bush's leadership in the run-up to war?",
+   "answer": "Bush made the key choices but failed to demand rigorous debate or test the assumptions behind the war.",
+   "abstract": "<p>Draper portrays a president who wanted decisiveness and did not insist on hearing dissent or planning seriously for what came after.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_80",
+   "question": "What does Draper show about planning for after the invasion?",
+   "answer": "It was badly neglected; officials expected Iraqis to welcome US forces and a quick transition.",
+   "abstract": "<p>The lack of serious post-war planning helped lead to the insurgency and chaos that followed.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_81",
+   "question": "What lesson about the press does the Iraq case highlight?",
+   "answer": "Much of the media relayed official claims about WMD without enough scrutiny, helping build public support for war.",
+   "abstract": "<p>Some outlets later admitted they had been too credulous. The case is a standard example of the press failing as a check on government before a war.</p>",
+   "sub": "Draper — To Start a War",
+   "sources": [
+    "Robert Draper, <i>To Start a War</i> (Penguin Press, 2020)"
+   ]
+  },
+  {
+   "id": "u_mediawar_82",
+   "question": "What is Bellingcat?",
+   "answer": "An independent investigative group, founded by Eliot Higgins in 2014, that uses open-source information to investigate conflicts and crimes.",
+   "abstract": "<p>Its work relies on publicly available material — social media posts, videos, satellite images, databases — analysed by a network of researchers and volunteers.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_83",
+   "question": "What is open-source intelligence (OSINT)?",
+   "answer": "Intelligence gathered from publicly available sources, such as social media, satellite imagery, photos and public records.",
+   "abstract": "<p>Higgins's book argues that anyone with an internet connection and the right methods can verify facts that once only governments and big news organisations could investigate.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_84",
+   "question": "How did Eliot Higgins begin investigating conflicts?",
+   "answer": "As a blogger under the name \"Brown Moses\", analysing videos of weapons from the Syrian civil war.",
+   "abstract": "<p>With no formal training, he compared YouTube footage to identify weapons and their sources — showing what careful amateur analysis could achieve.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_85",
+   "question": "Where does the name Bellingcat come from?",
+   "answer": "The fable of mice who agree to \"bell the cat\" — so they hear the danger coming — but none dares do it.",
+   "abstract": "<p>Bellingcat sees itself as doing the dangerous job of exposing powerful wrongdoers so the public can see them coming.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_86",
+   "question": "What did Bellingcat find about the shooting down of flight MH17 in July 2014?",
+   "answer": "It traced the Buk missile launcher that downed the airliner over eastern Ukraine back to a Russian military unit.",
+   "abstract": "<p>Using social media photos and videos to follow the launcher's route, Bellingcat linked it to Russia's 53rd Anti-Aircraft Missile Brigade. The official Dutch-led investigation reached a similar conclusion.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_87",
+   "question": "What is geolocation?",
+   "answer": "Working out exactly where a photo or video was taken by matching its features to maps and satellite images.",
+   "abstract": "<p>Landmarks, buildings, roads and terrain in a picture are compared with satellite imagery to pin down a location — a core Bellingcat method.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_88",
+   "question": "What is chronolocation?",
+   "answer": "Working out when a photo or video was taken, for example from shadows, weather or other datable clues.",
+   "abstract": "<p>Shadow length and direction can reveal the time of day; combined with geolocation, it can confirm or disprove claims about an event.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_89",
+   "question": "What did Bellingcat reveal about the 2018 poisoning of Sergei Skripal in Salisbury?",
+   "answer": "It identified the two suspects, travelling as \"Petrov\" and \"Boshirov\", as officers of Russia's GRU military intelligence.",
+   "abstract": "<p>Using leaked databases and public records, Bellingcat named them as Anatoliy Chepiga and Alexander Mishkin, undermining Russia's claim that they were tourists.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_90",
+   "question": "What did Bellingcat and partners reveal about the 2020 poisoning of Alexei Navalny?",
+   "answer": "They identified a team of Russian FSB officers who had followed Navalny for years.",
+   "abstract": "<p>Working with media partners, Bellingcat used phone and travel records. Navalny even phoned one of the officers, who appeared to confirm details of the operation.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_91",
+   "question": "How did Bellingcat contribute to investigating chemical attacks in Syria?",
+   "answer": "By analysing videos and images of munitions to identify weapons and challenge denials by the Syrian government and Russia.",
+   "abstract": "<p>Higgins's early work examined the 2013 Ghouta sarin attack, and Bellingcat later analysed other attacks, such as Khan Shaykhun in 2017.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_92",
+   "question": "What does Higgins see as the main threat to truth today?",
+   "answer": "A \"post-truth\" environment where disinformation spreads easily and people distrust established sources.",
+   "abstract": "<p>He describes states, especially Russia, flooding the information space with competing false versions of events to confuse the public.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_93",
+   "question": "What is Higgins's proposed response to disinformation?",
+   "answer": "Building a community of citizens who can verify facts openly, and teaching people investigative skills.",
+   "abstract": "<p>Bellingcat publishes its methods so others can check them and learn. Higgins sees transparent, collaborative verification as a counter to distrust.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_94",
+   "question": "Why does Bellingcat publish its methods openly?",
+   "answer": "So anyone can check its evidence and reasoning — transparency is the basis of its credibility.",
+   "abstract": "<p>Unlike intelligence agencies, which ask to be trusted, open-source investigators show their working, making conclusions verifiable.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_95",
+   "question": "How does Bellingcat change the relationship between media and war?",
+   "answer": "It lets independent investigators and citizens verify events in conflicts, rather than relying only on governments and reporters on the ground.",
+   "abstract": "<p>This democratises war reporting but raises new problems: online misinformation, the danger of mistakes, and ethical questions about using people's posts.</p>",
+   "sub": "Higgins — We Are Bellingcat",
+   "sources": [
+    "Eliot Higgins, <i>We Are Bellingcat</i> (Bloomsbury, 2021)"
+   ]
+  },
+  {
+   "id": "u_mediawar_96",
+   "question": "Why is Vietnam often called the first \"television war\"?",
+   "answer": "Because nightly TV news brought filmed images of combat into American homes for the first time on a large scale.",
+   "abstract": "<p>Film flown back from the war reached living rooms within days, making the war's violence visible to the public in a new way.</p>",
+   "sub": "Reporters at War — Bringing It All Back Home",
+   "sources": [
+    "<i>Reporters at War</i>, “Bringing It All Back Home” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_97",
+   "question": "How free were reporters in Vietnam compared with later wars?",
+   "answer": "Very free: they moved with US forces with little formal censorship.",
+   "abstract": "<p>Journalists could hitch rides on helicopters and report from the front. Later governments saw this freedom as a mistake and imposed tighter controls.</p>",
+   "sub": "Reporters at War — Bringing It All Back Home",
+   "sources": [
+    "<i>Reporters at War</i>, “Bringing It All Back Home” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_98",
+   "question": "What did Morley Safer's 1965 CBS report from Cam Ne show?",
+   "answer": "US Marines setting fire to the thatched homes of a Vietnamese village, some with lighters.",
+   "abstract": "<p>It was one of the first TV reports to show American troops in a harsh light, and the government reacted with fury.</p>",
+   "sub": "Reporters at War — Bringing It All Back Home",
+   "sources": [
+    "<i>Reporters at War</i>, “Bringing It All Back Home” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_99",
+   "question": "What was the media significance of the Tet Offensive of 1968?",
+   "answer": "It contradicted official claims that the war was being won, widening the \"credibility gap\" between government and public.",
+   "abstract": "<p>Militarily, the communist offensive failed. But the scale of the attacks, seen on TV, shook public faith in official optimism.</p>",
+   "sub": "Reporters at War — Bringing It All Back Home",
+   "sources": [
+    "<i>Reporters at War</i>, “Bringing It All Back Home” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_100",
+   "question": "What did Walter Cronkite say in his February 1968 broadcast after Tet?",
+   "answer": "That the war seemed \"mired in stalemate\" and the US should negotiate, not expect victory.",
+   "abstract": "<p>Cronkite was seen as the most trusted man in America, so his judgment was widely seen as a turning point in elite opinion on the war.</p>",
+   "sub": "Reporters at War — Bringing It All Back Home",
+   "sources": [
+    "<i>Reporters at War</i>, “Bringing It All Back Home” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_101",
+   "question": "What is the \"credibility gap\"?",
+   "answer": "The difference between what the government said about the Vietnam War and what the public saw and heard from reporters.",
+   "abstract": "<p>As reports from the field contradicted optimistic briefings, trust in official statements fell.</p>",
+   "sub": "Reporters at War — Bringing It All Back Home",
+   "sources": [
+    "<i>Reporters at War</i>, “Bringing It All Back Home” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_102",
+   "question": "What is the \"Vietnam syndrome\" myth about the media?",
+   "answer": "The belief that critical media coverage lost the war by turning the public against it.",
+   "abstract": "<p>Many historians dispute this: coverage was largely supportive early on, and public opinion tracked US casualties more than TV images. But the belief shaped how later governments controlled the press.</p>",
+   "sub": "Reporters at War — Bringing It All Back Home",
+   "sources": [
+    "<i>Reporters at War</i>, “Bringing It All Back Home” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_103",
+   "question": "How did Vietnam change how governments handled the press in later wars?",
+   "answer": "They limited access and controlled images, using pools and restrictions to avoid another television war.",
+   "abstract": "<p>The lessons officials drew from Vietnam shaped media policy in the Falklands, Grenada and the 1991 Gulf War.</p>",
+   "sub": "Reporters at War — Bringing It All Back Home",
+   "sources": [
+    "<i>Reporters at War</i>, “Bringing It All Back Home” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_104",
+   "question": "What is the central theme of \"Dying to Tell a Story\"?",
+   "answer": "The personal risk journalists take to report from war zones, and the price many pay with their lives.",
+   "abstract": "<p>War reporting requires going where the danger is. The episode focuses on the dangers, the motives that drive correspondents and the costs.</p>",
+   "sub": "Reporters at War — Dying to Tell a Story",
+   "sources": [
+    "<i>Reporters at War</i>, “Dying to Tell a Story” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_105",
+   "question": "Why are journalists increasingly targeted in modern conflicts?",
+   "answer": "Because some combatants see them not as neutral observers but as enemies, hostages or a way to send a message.",
+   "abstract": "<p>The idea that a press card protected you has eroded, especially in wars without clear front lines.</p>",
+   "sub": "Reporters at War — Dying to Tell a Story",
+   "sources": [
+    "<i>Reporters at War</i>, “Dying to Tell a Story” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_106",
+   "question": "Why do war correspondents keep going back despite the danger?",
+   "answer": "A sense of duty to bear witness, a belief that the world must know — and, for some, the addictive pull of danger.",
+   "abstract": "<p>This connects to Hedges's argument that war can be a drug, even for those who report on it.</p>",
+   "sub": "Reporters at War — Dying to Tell a Story",
+   "sources": [
+    "<i>Reporters at War</i>, “Dying to Tell a Story” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_107",
+   "question": "What is the psychological cost of war reporting?",
+   "answer": "Many correspondents suffer trauma, including post-traumatic stress, from what they witness.",
+   "abstract": "<p>For a long time this was rarely discussed in newsrooms. Recognition of journalists' trauma has grown since the 1990s.</p>",
+   "sub": "Reporters at War — Dying to Tell a Story",
+   "sources": [
+    "<i>Reporters at War</i>, “Dying to Tell a Story” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_108",
+   "question": "Who often carries the greatest risk in war reporting but gets the least recognition?",
+   "answer": "Local journalists, fixers and freelancers.",
+   "abstract": "<p>Local staff and freelancers often lack the protection, insurance and evacuation options of staff correspondents for big Western outlets — yet the most dangerous work often falls to them.</p>",
+   "sub": "Reporters at War — Dying to Tell a Story",
+   "sources": [
+    "<i>Reporters at War</i>, “Dying to Tell a Story” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_109",
+   "question": "Why does camera work make war reporting especially dangerous?",
+   "answer": "Camera operators and photographers must get close to the action to get pictures, exposing them to fire.",
+   "abstract": "<p>Unlike writers, who can gather information afterwards, visual journalists need to be present at the moment itself.</p>",
+   "sub": "Reporters at War — Dying to Tell a Story",
+   "sources": [
+    "<i>Reporters at War</i>, “Dying to Tell a Story” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_110",
+   "question": "What tension does the episode raise between getting the story and staying safe?",
+   "answer": "The most important stories are often in the most dangerous places, so caution can mean the story goes untold.",
+   "abstract": "<p>Editors and journalists must constantly weigh the value of witnessing against the risk to life.</p>",
+   "sub": "Reporters at War — Dying to Tell a Story",
+   "sources": [
+    "<i>Reporters at War</i>, “Dying to Tell a Story” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_111",
+   "question": "Why does it matter, for democracy, that journalists bear witness in war?",
+   "answer": "Without independent reporters, the public must rely on governments and combatants, who have every reason to shape the story.",
+   "abstract": "<p>This links the episode to the course's broader theme: independent reporting as a check on official narratives.</p>",
+   "sub": "Reporters at War — Dying to Tell a Story",
+   "sources": [
+    "<i>Reporters at War</i>, “Dying to Tell a Story” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_112",
+   "question": "What is the central theme of \"War, Lies and Videotape\"?",
+   "answer": "How governments and militaries use propaganda, censorship and controlled images to shape public perception of war.",
+   "abstract": "<p>It looks at the struggle between the press and authorities over what the public is allowed to see and believe.</p>",
+   "sub": "Reporters at War — War, Lies and Videotape",
+   "sources": [
+    "<i>Reporters at War</i>, “War, Lies and Videotape” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_113",
+   "question": "How did the British government control the press during the 1982 Falklands War?",
+   "answer": "By limiting who could travel with the task force and controlling how and when reports reached home.",
+   "abstract": "<p>With the war thousands of miles away and journalists dependent on the Navy to send reports, the government could delay and vet the news. It became a model for later controls.</p>",
+   "sub": "Reporters at War — War, Lies and Videotape",
+   "sources": [
+    "<i>Reporters at War</i>, “War, Lies and Videotape” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_114",
+   "question": "What was the \"pool system\" in the 1991 Gulf War?",
+   "answer": "Only small groups of reporters were escorted to the front by the military, sharing their reports with everyone else.",
+   "abstract": "<p>It gave the US-led coalition great control over coverage. Many journalists complained it kept them from seeing the war's reality.</p>",
+   "sub": "Reporters at War — War, Lies and Videotape",
+   "sources": [
+    "<i>Reporters at War</i>, “War, Lies and Videotape” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_115",
+   "question": "Why did \"smart bomb\" footage matter in the 1991 Gulf War?",
+   "answer": "Military-released videos of precision strikes made the war look clean and technological, hiding the human cost.",
+   "abstract": "<p>Briefings showed targets destroyed through crosshairs, like a video game. Only a small share of bombs dropped were precision-guided, and civilian deaths were largely invisible.</p>",
+   "sub": "Reporters at War — War, Lies and Videotape",
+   "sources": [
+    "<i>Reporters at War</i>, “War, Lies and Videotape” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_116",
+   "question": "What is \"embedding\", introduced on a large scale in the 2003 Iraq invasion?",
+   "answer": "Placing reporters with military units for the length of the campaign.",
+   "abstract": "<p>Embeds got unprecedented access to the front, but critics argue living with troops encouraged identification with them and a narrow, soldier's-eye view.</p>",
+   "sub": "Reporters at War — War, Lies and Videotape",
+   "sources": [
+    "<i>Reporters at War</i>, “War, Lies and Videotape” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_117",
+   "question": "What is the main criticism of embedded journalism?",
+   "answer": "That it trades independence for access: reporters see only their unit's war and may lose critical distance.",
+   "abstract": "<p>Embeds depend on the military for safety and transport. The wider picture — civilian casualties, strategy, the reasons for war — can disappear.</p>",
+   "sub": "Reporters at War — War, Lies and Videotape",
+   "sources": [
+    "<i>Reporters at War</i>, “War, Lies and Videotape” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_118",
+   "question": "What does the phrase \"the first casualty of war is truth\" mean?",
+   "answer": "In war, governments and combatants distort or hide the truth to keep up support and morale.",
+   "abstract": "<p>The saying, usually credited to US senator Hiram Johnson in 1917 (though its origin is disputed), sums up the episode's theme.</p>",
+   "sub": "Reporters at War — War, Lies and Videotape",
+   "sources": [
+    "<i>Reporters at War</i>, “War, Lies and Videotape” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_119",
+   "question": "Why do governments see controlling images as so important in war?",
+   "answer": "Because images shape public opinion and support for the war more powerfully than words.",
+   "abstract": "<p>Pictures of casualties, atrocities or failures can undermine support; images of success can build it. That is why the lessons of Vietnam haunted later military planners.</p>",
+   "sub": "Reporters at War — War, Lies and Videotape",
+   "sources": [
+    "<i>Reporters at War</i>, “War, Lies and Videotape” (documentary series)"
+   ]
+  },
+  {
+   "id": "u_mediawar_120",
+   "question": "How does the documentary series connect to Higgins's <i>We Are Bellingcat</i>?",
+   "answer": "Both deal with the battle to verify what happens in war — the series through journalists versus official control, Higgins through open-source investigators versus disinformation.",
+   "abstract": "<p>Together they show the struggle over war's truth moving from press pools and briefing rooms to the internet.</p>",
+   "sub": "Reporters at War — War, Lies and Videotape",
+   "sources": [
+    "<i>Reporters at War</i>, “War, Lies and Videotape” (documentary series)"
+   ]
+  }
+ ],
+ "gloss": {}
+}
