@@ -144,6 +144,7 @@
      rm-520 Meditations: notes to print, whole Rusticus passage, Carnuntum map
      rm-522 Commodus: life table, title links
      rm-525 Pax Romana: ancient voices, the realm in 143 CE
+     rm-544 Caracalla: life table, Alexandria map, Carrhae the town
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1497,6 +1498,13 @@ const srv = http.createServer((rq, rs) => {
   check("rm-525 links neither the empress title, modern Germany, Providence nor Agricola the man", !PrV.links.some((x) => /=(Augusta|Germany|Great_Britain)$/.test(x)) && !/=(Providence|Gnaeus_Julius_Agricola|Germany)"/.test(JSON.stringify(PrV.cellLinks)), JSON.stringify([PrV.links, PrV.cellLinks]));
   const prRealm = await page.evaluate(() => (document.querySelector(".card-loc") || {}).textContent || "");
   check("rm-525 shows the realm in 143 CE", /143 CE/.test(prRealm), prRealm.slice(0, 200));
+  await open("rm-544");
+  const CaV = await facts();
+  check("rm-544 life table", CaV.label === "Caracalla's life" && CaV.rows.length === 8 && /^4 April 188/.test(CaV.rows[0][0]) && /freeborn/.test(CaV.rows[4][1]) && /Carrhae/.test(CaV.rows[7][1]), JSON.stringify(CaV.rows.map((r) => r[0])));
+  check("rm-544 links Carrhae the town and none of the wrong senses", CaV.links.includes("Carrhae=Harran") && !CaV.links.some((x) => /=(Starets|Marcus_Aurelius|Battle_of_Carrhae)$/.test(x)), JSON.stringify(CaV.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const caMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-544 map marks Lugdunum, Carrhae, Rome and Alexandria", ["Lugdunum", "Carrhae", "Rome", "Alexandria"].every((x) => caMap.includes(x)), JSON.stringify(caMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
