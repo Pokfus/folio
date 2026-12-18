@@ -28,3 +28,7 @@ find . -mindepth 1 -maxdepth 1 ! -name '.*' ! -name "$OUT" ! -name docs ! -name 
 n=$(find "$OUT" -type f | wc -l | tr -d ' ')
 echo "build.sh: $n files in $OUT (limit $LIMIT)"
 [ "$n" -le "$LIMIT" ] || { echo "build.sh: over Cloudflare Pages' file limit" >&2; exit 1; }
+# Pages also refuses any ONE file over 25 MiB, and the whole deploy fails (2026-12-18: glossary-extra.js reached 25.1 MiB and
+# nothing deployed for 16 hours). Name the file, so the build log says why; CI runs the same test before a merge.
+big=$(find "$OUT" -type f -size +25M)
+[ -z "$big" ] || { echo "build.sh: over Cloudflare Pages' 25 MiB limit for one file: $big" >&2; exit 1; }

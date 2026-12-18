@@ -52562,10 +52562,11 @@ window.GLOSSARY_TITLES = Object.assign(window.GLOSSARY_TITLES || {}, {
    ============================================================================ */
 try {
   if (typeof require === "function" && typeof __dirname === "string" && typeof document === "undefined") {
-    var _fs = require("fs"), _p = require("path"), _f = _p.join(__dirname, "glossary-extra.js");
-    if (_fs.existsSync(_f)) {
+    var _fs = require("fs"), _p = require("path");
+    if (_fs.existsSync(_p.join(__dirname, "glossary-extra.js"))) {
       var _w = { GLOSSARY_EXTRA_IN: [] };
-      new Function("window", _fs.readFileSync(_f, "utf8"))(_w);
+      // two files since 2026-12-18: the citations moved to glossary-sources.js, because one file over 25 MiB fails the Cloudflare Pages deploy
+      ["glossary-extra.js", "glossary-sources.js"].forEach(function (n) { var _f = _p.join(__dirname, n); if (_fs.existsSync(_f)) new Function("window", _fs.readFileSync(_f, "utf8"))(_w); });
       _w.GLOSSARY_EXTRA_IN.forEach(function (inc) {
         var G = window.GLOSSARY || {}, T = inc.GLOSSARY || {};
         // texts for the keys this file carries — a key it has dropped is a retired term and stays out

@@ -56,7 +56,7 @@ const ONLY = ((process.argv.find((a) => a.startsWith("--only=")) || "").split("=
 const DATA_EXTRA = fs.existsSync(path.join(__dirname, "..", "data-extra"))
   ? fs.readdirSync(path.join(__dirname, "..", "data-extra")).filter((f) => f.endsWith(".js")).sort().map((f) => "data-extra/" + f)
   : [];
-const FILES = ["data.js", "glossary.js", "glossary-extra.js", "artefacts.js", "artefacts-extra.js", "countries.js", "crossword.js"].concat(DATA_EXTRA).map((f) => path.join(__dirname, "..", f));
+const FILES = ["data.js", "glossary.js", "glossary-extra.js", "glossary-sources.js", "artefacts.js", "artefacts-extra.js", "countries.js", "crossword.js"].concat(DATA_EXTRA).map((f) => path.join(__dirname, "..", f));
 const ERA_ONLY = new Set(["artefacts.js", "artefacts-extra.js", "countries.js", "crossword.js"]);
 
 /* --- rule 2: ordinal words before century/millennium --- */
