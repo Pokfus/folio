@@ -134,6 +134,7 @@
      rm-474 (Arch of Titus): what the arch shows as a table; Rome and Jerusalem for the central-Rome close-up; the Josephus quotation unbroken; only dates in the number section;
      rm-479 (Herculaneum): how it was buried and found as a table; Vesuvius, Pompeii and Neapolis on the map; a number section of dates only (the unsourced founding and population gone);
      rm-480 Pliny the Elder: life table, Italy map, fleet link
+     rm-481 Domitian: reign table, Dacian war source, no God link
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1417,6 +1418,11 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const PlNames = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-480 map", ["Stabiae", "Novum Comum", "Misenum", "Vesuvius", "Rome"].every(n => PlNames.includes(n)), JSON.stringify(PlNames));
+  await open("rm-481");
+  const DoV = await facts();
+  check("rm-481 reign table", DoV.label === "Domitian's life and reign" && DoV.rows.length === 8 && /^24 October 51/.test(DoV.rows[0][0]) && /Tapae/.test(DoV.rows[5][1]) && /^18 September 96/.test(DoV.rows[7][0]) && DoV.cellFn >= 10, JSON.stringify(DoV.rows.map((r) => r[0])));
+  check("rm-481 links", JSON.stringify(DoV.cellLinks).includes("Moesia") && JSON.stringify(DoV.cellLinks).includes("Germania_Superior") && !DoV.links.some((x) => /=(God|Germanicus)$/.test(x)), JSON.stringify([DoV.links, DoV.cellLinks]));
+  check("rm-481 picture 960", /960px-Bust_Domitian/.test(DoV.img || ""), DoV.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
