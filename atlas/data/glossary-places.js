@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f317b2db56c009d1","counts":{"terms":1814,"points":1578,"countries":236,"windows":2873,"faces":463,"years":118},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"510dfac755c6139b","counts":{"terms":1815,"points":1579,"countries":236,"windows":2874,"faces":463,"years":118},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -850,6 +850,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f317b2db56c009d1","counts":
 "Ledi-Geraru":"pl:q20982430",
 "Lefkandi":"pl:q634655",
 "Leipzig":"pl:q2079",
+"Lemnos":"pl:q192483",
 "Leningrad_Oblast":"adm1:rus:ru-len",
 "Leptis_Magna":"pl:q191504",
 "Lesbos":"reg:1159102825",
@@ -3177,6 +3178,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f317b2db56c009d1","counts":
 "Lefkandi":[23.673,38.413,"site",0,0,0],
 "Legionary_fortress":[6.454,51.662,"coord",0,0,0],
 "Leipzig":[12.375,51.341,"city",0,0,0],
+"Lemnos":[25.25,39.917,"island",0,0,0],
 "Lena_Pillars":[127.585,61.146,"coord",0,0,0],
 "Lena_River":[126.685,72.409,"coord",0,0,0],
 "Lenin's_Mausoleum":[37.614,55.754,"coord",0,0,0],
