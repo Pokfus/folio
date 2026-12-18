@@ -24,10 +24,10 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: 194** — all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below), all 47 capitals
-`gjp-501`–`gjp-547` (Tokyo, then batches 7–9) and all 100 other great cities `gjp-701`–`gjp-800` (batch 10); three decks
-are complete. The next card is the lowest `gjp-NNN` not in `data.js` — `gjp-801`, the first of the water deck (a locator
-deck):
+**Written so far: 234** — all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below), all 47 capitals
+`gjp-501`–`gjp-547` (Tokyo, then batches 7–9), all 100 other great cities `gjp-701`–`gjp-800` (batch 10) and all 40
+waters `gjp-801`–`gjp-840` (batch 11); four decks are complete. The next card is the lowest `gjp-NNN` not in `data.js` —
+`gjp-901`, the first of the mountains deck (a locator deck):
 
     node .claude/next-cards.js gjp- 5
 
@@ -371,6 +371,33 @@ ten and added serially.
 - **Dropped for want of an opened source** (or for the caps), recorded in each card's `notes`: among them the 1995 earthquake
   (Akashi), Huis Ten Bosch (Sasebo), Naval Air Facility Atsugi, Dazai Osamu and the Ghibli Museum's year (Mitaka), the
   Neputa festival (Hirosaki), Honda's Sayama plant, the National Museum of Japanese History (Sakura), Bashō and the wooden masu (Ōgaki).
+
+**Batch 11 (2026-12-17), `gjp-801`–`gjp-840`**: the whole water deck, the Sea of Japan to the Ariake Sea, written in four
+parallel groups of ten and added serially.
+- **The format is the plan's**: the map question, `locator` `{name, at, zoom, ask: true}` (seas at zoom 4, the Ariake Sea at
+  5), `undatable` on all 40, no `why` (no geography card carries one), the Russia facts grid with **Prefectures**. **Traced**:
+  only the Tone, Ishikari and Mogami (`kind: "river"`, their `rivers.js` names); every other river is a dot and "marked".
+  **Coordinates** are each feature's Wikipedia primary coordinate, fetched (the Kiso's article carries none: Wikidata P625,
+  Q779607); every card's `notes` names its title.
+- **Facts left `?`** where no opened source gave the cell: the area of Tokyo Bay, Ise Bay, Suruga Bay and Lake Ashi; the
+  maximum depth of Tokyo Bay, the Tsugaru Strait, the Philippine Sea, Osaka Bay, the Kanmon Straits, La Pérouse Strait, Lake
+  Kussharo (118 against 125 m) and the Ariake Sea. **Map-read, not sourced** (said in `notes`): the prefecture cells of the Sea
+  of Japan, the Korea Strait, the East China Sea and the Philippine Sea (Okinawa), and the Ariake Sea's "Opens to".
+- **Figures that differ** are named in `notes`: the Sea of Japan's maximum depth (4,049 m, a 1934 sounding quoted from the Korean
+  fisheries handbook, against about 3,500 m; the often-quoted 3,742 m was not found in an opened source — check), the Tone's
+  basin, the Sumida's length and basin, the Kamo's length (23 against 27 km), Lake Shikotsu's age.
+- **Hedged on the card**: Okuni's kabuki on the Kamo's bed ("tradition holds"), the Kamo platforms ("said to date from the
+  1600s"), the first salmon stocking at Towada ("early 1900s"), Saroma's channel ("late 1920s"), Kussharo's earthquake ("late
+  1930s"). **Left out**: the disputed islands (the Senkaku and gas-field disputes, Okinotorishima, the Kurils), and the naming
+  dispute beyond the Sea of Japan's one sentence.
+- **Dropped for want of an opened source** (each card's `notes`): the Ainu name of Lake Mashū, Miho no Matsubara, the "Nihon
+  Rhine", the Komae flood, Shimanto as the "last clear stream", the Shikoku Saburō nickname, the Kusshi, the 1903 suicide at
+  Kegon, the Sumida fireworks and prints, the Okozu channel's year.
+- **Wikipedia links** all resolved to the answer's own article. **Glossary**: 35 new terms; `Sea_of_Japan`, `Tokyo_Bay`,
+  `Sea_of_Okhotsk`, `East_China_Sea` and `Korea_Strait` existed. `rsis.ramsar.org` and (mid-batch) J-STAGE refused; `gsi.go.jp`
+  still does not answer.
+- **The Atlas registry**: `migrate-places.js --dry` resolves none of the 40 toponyms (all "not fetched"), so no card carries
+  `places` yet and the glossary popups have no pin; the locator itself draws on every card — open, with the 94 cities.
 
 # The list
 
