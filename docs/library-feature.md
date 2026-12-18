@@ -1546,6 +1546,15 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   357 and 551 carry `{{missing image}}`; the other plate leaves carry nothing. No file is cut from this printing, so
   using them means cropping the scan and uploading first — the owner's call. No row; the front matter already says
   the illustrations are not included.
+  *Hereditary Genius* (Galton, Macmillan, 1869) has none on Commons, checked Dec 2026. The front matter counts 27
+  pedigree charts and 8 other illustrations (the scale of deviation "on p. 28", the diagrams of generations of 27
+  and 40 years, the family trees of the Norths, Temples, Boyles, Gregorys, Bachs …). Commons holds only whole-book
+  PDFs of the IA scans (`hereditarygenius1869galt`, `b21908692` and others; a PDF's page is not an image file the
+  table can show), no category for the book, and no crop under its name or found by searching for Galton's
+  diagrams and pedigrees. galton.org's transcription carries eight images of its own (`genius5_files/image00N.jpg`),
+  but they are the site's, not Commons files, and of the 1892 reprint it follows. No Wikisource copy exists. Using
+  the pictures means cropping the 1869 scan and uploading first — the owner's call. No row; the front matter already
+  says the charts are left out.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
