@@ -115,6 +115,7 @@
      rm-352 (Vercingetorix): the rising as a table; Gergovia with Avaricum, Alesia and Rome;
      rm-353 (Alesia): Caesar's figures as a table; a new map of Alesia and Alaise; a photograph of Mont Auxois;
      rm-363 (death of Pompey): who took part as a table; a new map of Pelusium and Pharsalus; Heitland cited; the picture at 960px;
+     rm-368 (Julian calendar): Macrobius's share-out of the 10 days as a table; a plain map of Rome and Alexandria; the picture at 960px;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1246,6 +1247,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const pdMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-363 now has a map: Pelusium and Pharsalus", ["Pelusium", "Pharsalus"].every((x) => pdMap.includes(x)), JSON.stringify(pdMap));
+  await open("rm-368");
+  const JcV = await facts();
+  check("rm-368 sets out where the 10 extra days went, from Macrobius", JcV.label === "Where the 10 extra days went" && JcV.rows.length === 4 && /^2 each/.test(JcV.rows[0][1]) && /^30 days/.test(JcV.rows[1][2]) && /^February/.test(JcV.rows[3][0]) && JcV.cellFn >= 5, JSON.stringify(JcV.rows));
+  check("rm-368's picture is the calendar stone at 960px", /\/960px-CIL_VI_2305/.test(JcV.img), JcV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const jcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-368 now has a map: Rome and Alexandria", ["Rome", "Alexandria"].every((x) => jcMap.includes(x)), JSON.stringify(jcMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
