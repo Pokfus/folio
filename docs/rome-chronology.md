@@ -969,6 +969,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | burial grounds moved out to the Esquiline and Quirinal | c. 1000 – 800 BCE (the 10th and 9th centuries) | `rm-048` |
 | Augustus's last census / Claudius's census | 14 CE / 48 CE | `rm-073` |
 | Cincinnatus: born (a later reckoning) / suffect consul / a candidate for the decemvirate | c. 519 BCE / 460 BCE / 450 BCE (tradition) | `rm-108` |
+| the dictatorship: first plebeian / Fabius Maximus after Trasimene | 356 BCE / 217 BCE | `rm-109` |
 
 ## Chronology pins
 

@@ -78,7 +78,8 @@
      rm-103: the tribunate from secession to empire, Ceres, the Republic and the Senate linked;
      rm-107: three tellings of the legend side by side, Antium and the towns Livy names on the map;
      rm-108 (Cincinnatus): his life as tradition tells it as a table; Mount Algidus, Tusculum, Lanuvium and Eretum on the map;
-     2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
+        rm-109 (Roman dictator): the dictatorship from first to last as a table; Lanuvium, Trasimene and Cannae on the map;
+  2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
@@ -872,6 +873,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const cinMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-108's map marks Rome, Mount Algidus, Tusculum, Lanuvium and Eretum", ["Rome", "Mount Algidus", "Tusculum", "Lanuvium", "Eretum"].every((x) => cinMap.includes(x)), JSON.stringify(cinMap));
+  await open("rm-109");
+  const Dct = await facts();
+  check("rm-109 has the dictatorship from 501 to 44 BCE", Dct.label === "The dictatorship from first to last" && Dct.rows.length === 8 && Dct.rows[0][0] === "501 BCE, by tradition" && Dct.rows[4][0] === "216 BCE" && Dct.rows[5][0] === "202 BCE" && Dct.rows[7][0] === "44 BCE" && Dct.cellFn >= 9, JSON.stringify(Dct.rows.map((r) => r[0])));
+  check("rm-109's table links Fabius Maximus, Trasimene, Cannae, Sulla, the interrex and Caesar", ["Quintus_Fabius_Maximus", "Battle_of_Lake_Trasimene", "Battle_of_Cannae", "Lucius_Cornelius_Sulla", "Interrex", "Julius_Caesar"].every((k) => Dct.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Dct.cellLinks));
+  check("rm-109's senate, master of the horse, tribunes and Sulla are linked by hand; no emperor Titus", Dct.links.includes("senate=Roman_Senate") && Dct.links.includes("master of the horse=Magister_equitum") && Dct.links.includes("tribunes=Tribune_of_the_plebs") && Dct.links.includes("Sulla=Lucius_Cornelius_Sulla") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Senate|Horse|Titus|Marius_and_Sulla)$/.test(s.dataset.k))), JSON.stringify(Dct.links));
+  check("rm-109's lictors are numerals", await page.evaluate(() => /24 lictors to a consul's 12/.test(document.querySelector("#cpgBack .abstract").textContent)));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const dctMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-109's map marks Lanuvium, Rome, Lake Trasimene and Cannae", ["Lanuvium", "Rome", "Lake Trasimene", "Cannae"].every((x) => dctMap.includes(x)), JSON.stringify(dctMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
