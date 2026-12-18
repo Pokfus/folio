@@ -101,6 +101,7 @@
      rm-271 (Greek influence): what Rome took as a table; Rome with Cumae, Tarentum, Syracuse and Athens; Dioscurides' mosaic;
      rm-273 (Cato the Elder): a life table from birth to death; Tusculum with Rome, Tarentum, Emporium, Thermopylae, Carthage; the manuscript;
      rm-276 (crisis of the Republic): the conventional limits as a table; Rome, Carthage and Actium; Topino-Lebrun's Gaius Gracchus;
+     rm-281 (Tiberius Gracchus): a life table from birth to death; Rome with Carthage and Numantia; Pogliaghi's engraving;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1108,6 +1109,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const crisMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-276's map marks Rome, Carthage and Actium", ["Rome", "Carthage", "Actium"].every((x) => crisMap.includes(x)), JSON.stringify(crisMap));
+  await open("rm-281");
+  const TibV = await facts();
+  check("rm-281's life table opens with Tiberius's birth and ends with his killing", TibV.label === "Tiberius Gracchus’s life" && TibV.rows.length === 5 && TibV.rows[0][0] === "c. 163 BCE" && /^born/.test(TibV.rows[0][1]) && /Numantia/.test(TibV.rows[2][1]) && /killed on the Capitol/.test(TibV.rows[4][1]) && TibV.cellFn >= 6, JSON.stringify(TibV.rows.map((r) => r[0])));
+  check("rm-281 links Gaius, Scipio the younger, the tribunate and the Capitol; no Starets, emperor Tiberius, treaty or Tuscany", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Gaius_Gracchus", "Scipio_Aemilianus", "Tribune_of_the_plebs", "Capitoline_Hill"].every((k) => ks.includes(k)) && !ks.some((k) => ["Starets", "Tiberius", "Treaty", "Tuscany"].includes(k)); }), JSON.stringify(TibV.links));
+  check("rm-281 names the years of its number section in the background, and its picture is Pogliaghi's engraving at 960px", /\/960px-Mort_de_Tiberius_Gracchus\.jpg/.test(TibV.img) && await page.evaluate(() => { const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return /163 BCE/.test(t) && /137 BCE/.test(t); }), TibV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const tibMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-281's map marks Rome, Carthage and Numantia", ["Rome", "Carthage", "Numantia"].every((x) => tibMap.includes(x)), JSON.stringify(tibMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

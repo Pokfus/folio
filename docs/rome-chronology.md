@@ -978,6 +978,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | war elephants at the Metaurus | 207 BCE (Hallward, "the crisis of 207") | `rm-212` |
 | Scipio Africanus: born / New Carthage / Ilipa / Africa / Zama / died | c. 235 / 209 / 207 or 206 / 204 / 202 / c. 183 BCE (Liddell Hart, Hallward) | `rm-224` |
 | Cato the Elder: brought Ennius to Rome / governor of Sardinia / landed at Emporium as consul | 204 BCE (Duff) / 198 BCE (Frank) / 195 BCE (Schulten) | `rm-273` |
+| Tiberius Gracchus: born / at Carthage / quaestor at Numantia | c. 163 BCE / 146 BCE (Perrin's note to Plutarch) / 137 BCE (Mancinus's consulship, Perrin's note) | `rm-281` |
 
 ## Chronology pins
 
@@ -1251,7 +1252,7 @@ rm-275: 215; 18; 195; 161
 rm-276: 133; 31; 27; 49
 rm-278: 163; 135; 133
 rm-280: 135; 132
-rm-281: 133
+rm-281: 163; 137; 133
 rm-282: 133; 367
 rm-283: 133; 129
 rm-284: 133; 132
