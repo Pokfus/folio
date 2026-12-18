@@ -165,6 +165,8 @@
         card dated; horse links nothing; Mount Pelion with Olympia and Athens; the 960px picture.
      gr-921 (hero): heroes in poem and cult as a table, Works and Days to Hadrian's Antinoos, with the Attic demes' calendars, Sparta's
         shrines and the bones moved; the card dated; Sparta in gold with Troy, Thebes, Marathon and Athens; the 960px picture.
+     gr-922 (Heracles): Heracles in poem, story and cult as a table, the Theogony to the art; the mythographer Hyginus links nothing (the
+        glossary's Hyginus is the land surveyor); Thebes in gold with Delphi and Tiryns; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -974,6 +976,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const heroMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-921's map names Sparta, Troy, Thebes, Marathon and Athens", ["Sparta", "Troy", "Thebes", "Marathon", "Athens"].every((x) => heroMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(heroMap));
+  await open("gr-922");
+  const hcl = await facts();
+  check("gr-922 has Heracles in poem, story and cult, the Theogony first and art last", hcl.label === "Heracles in poem, story and cult" && hcl.rows.length === 8 && hcl.rows[0][0] === "Theogony 943–955" && hcl.rows[7][0] === "Art" && hcl.cellFn >= 9 && !hcl.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(hcl.rows.map((r) => r[0])));
+  check("gr-922's Hyginus links nothing; the Pythian priestess opens the Pythia", !hcl.links.concat(hcl.cellLinks).some((x) => /Hyginus_Gromaticus$/.test(x)) && hcl.cellLinks.includes("Pythian priestess=Pythia"), JSON.stringify(hcl.cellLinks));
+  check("gr-922's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Antimenes_Painter/.test(hcl.img), hcl.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hclMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-922's map names Thebes, Delphi and Tiryns", ["Thebes", "Delphi", "Tiryns"].every((x) => hclMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(hclMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
