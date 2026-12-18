@@ -227,6 +227,9 @@
         and Athens; the 960px picture.
      gr-057 (Heinrich Schliemann): his life and digs year by year as a table, 1822 to 1890; the Priam of Priam's Treasure links
         nothing; Neubukow in gold with Naples (his death) and Troy, Mycenae and Tiryns; the 960px picture.
+     gr-058 (Mycenae): Mycenae age by age as a table, the first rulers to Pausanias, with source 8 cited at last; 80 men to
+        Thermopylae in numerals; Perseus hand-linked to the hero; Greece links nothing; Mycenae in gold with Argos, the Heraion,
+        Nemea and Tiryns; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1260,6 +1263,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const schlMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-057's map names Neubukow, Naples, Troy, Mycenae and Tiryns", ["Neubukow", "Naples", "Troy", "Mycenae", "Tiryns"].every((x) => schlMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(schlMap));
+  await open("gr-058");
+  const mycn = await facts();
+  check("gr-058 has Mycenae age by age, the first rulers first and Pausanias last", mycn.label === "Mycenae, age by age" && mycn.rows.length === 8 && mycn.rows[0][1] === "First rulers" && mycn.rows[7][1] === "Pausanias" && mycn.rows[6][0] === "468 BCE" && mycn.cellFn >= 10 && !mycn.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(mycn.rows.map((r) => r[0] + " " + r[1])));
+  check("…with the shaft graves, the Heraion and Thermopylae linked in its cells", ["Grave_Circle_A", "Heraion_of_Argos", "Battle_of_Thermopylae", "Lion_Gate"].every((k) => mycn.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(mycn.cellLinks));
+  check("gr-058's Perseus is the hero, its 80 men are numerals, and Greece links nothing", mycn.links.includes("Perseus=Perseus_(mythology)") && await page.evaluate(() => /sending 80 men/.test(document.querySelector("#cpgBack").textContent)) && !mycn.links.concat(mycn.cellLinks).some((x) => /=Greece$/.test(x)), JSON.stringify(mycn.links));
+  check("gr-058's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-The_Citadel_of_Mycenae/.test(mycn.img), mycn.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const mycnMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-058's map names Mycenae, Argos, the Heraion of Argos, Nemea and Tiryns", ["Mycenae", "Argos", "Heraion of Argos", "Nemea", "Tiryns"].every((x) => mycnMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(mycnMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
