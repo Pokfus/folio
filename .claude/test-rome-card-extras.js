@@ -91,6 +91,7 @@
      rm-186 (First Punic War): the war year by year as a table; its battles and Carthage on the map; a question apart from rm-199's;
      rm-209 (Second Punic War): the war year by year as a table; its battles on the map; Rothert's 1906 map of the war;
      rm-211 (Hannibal's crossing of the Alps): Polybius's measured march as a table; New Carthage, Emporium and two proposed passes on the map;
+     rm-212 (war elephant): six battles as a table; Heraclea to Raphia on the map; a Carthaginian elephant shekel;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1007,6 +1008,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const alMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-211's map marks New Carthage, Emporium and two proposed passes", ["New Carthage", "Emporium", "Col de la Traversette"].every((x) => alMap.includes(x)) && alMap.some((x) => /Little Saint Bernard|Little St Bernard/.test(x)), JSON.stringify(alMap));
+  await open("rm-212");
+  const ElV = await facts();
+  check("rm-212 sets out the elephants in six battles, Heraclea to Thapsus", ElV.label === "Elephants in six battles" && ElV.rows.length === 6 && /^Heraclea, 280 BCE/.test(ElV.rows[0][0]) && /^Thapsus, 46 BCE/.test(ElV.rows[5][0]) && /73 elephants/.test(ElV.rows[1][1]) && ElV.cellFn >= 6, JSON.stringify(ElV.rows.map((r) => r[0])));
+  check("rm-212 links the six battles and Ptolemy, Antiochus and Scipio; no horse or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Battle_of_Heraclea", "Battle_of_Raphia", "Battle_of_the_Trebia", "Battle_of_the_Metaurus", "Battle_of_Zama", "Battle_of_Thapsus", "Ptolemy_IV_Philopator", "Antiochus_III_the_Great", "Scipio_Africanus"].every((k) => ks.includes(k)) && !ks.some((k) => ["Horse", "Roman_Italy"].includes(k)); }), JSON.stringify(ElV.cellLinks));
+  check("rm-212's picture is a Carthaginian elephant shekel at 960px, and numerals for Pyrrhus's 20 elephants", /\/960px-Carthago_-_213-210_BC_-_silver_shekel/.test(ElV.img) && await page.evaluate(() => /20 elephants/.test([...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "))), ElV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const elMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-212's map marks Heraclea, Raphia, Trebia, Metaurus, Zama, Thapsus and Rome", ["Heraclea", "Raphia", "Trebia", "Metaurus", "Zama", "Thapsus", "Rome"].every((x) => elMap.includes(x)), JSON.stringify(elMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

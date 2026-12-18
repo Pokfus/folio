@@ -975,6 +975,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Carthage in Sicily: Dorieus / Himera / treaty / Timoleon / Agathocles / Pyrrhus | c. 510 / 480 / 405 / 345–339 / 311–306 / 278 BCE (Livius) | `rm-182` |
 | First Punic War: Hiero's peace / Acragas / Mylae / Ecnomus / Regulus taken / Drepana | 263 / 261 / 260 / 256 / 255 / 249 BCE (Livius) | `rm-186` |
 | Second Punic War: Alps / Trasimene / Cannae / march on Rome / Metaurus / Spain won / Africa invaded / Zama | 218 / 217 / 216 / 211 / 207 / 206 / 204 / 202 BCE (Dickinson College Commentaries) | `rm-209` |
+| war elephants at the Metaurus | 207 BCE (Hallward, "the crisis of 207") | `rm-212` |
 
 ## Chronology pins
 
