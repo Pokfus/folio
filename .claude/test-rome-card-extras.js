@@ -100,6 +100,7 @@
      rm-235 (destruction of Carthage): the last days in Appian as a table; Strabo's quotation unbroken; Carthage and Utica;
      rm-271 (Greek influence): what Rome took as a table; Rome with Cumae, Tarentum, Syracuse and Athens; Dioscurides' mosaic;
      rm-273 (Cato the Elder): a life table from birth to death; Tusculum with Rome, Tarentum, Emporium, Thermopylae, Carthage; the manuscript;
+     rm-276 (crisis of the Republic): the conventional limits as a table; Rome, Carthage and Actium; Topino-Lebrun's Gaius Gracchus;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1098,6 +1099,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const catoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-273's map marks Tusculum, Rome, Tarentum, Emporium, Thermopylae and Carthage", ["Tusculum", "Rome", "Tarentum", "Emporium", "Thermopylae", "Carthage"].every((x) => catoMap.includes(x)), JSON.stringify(catoMap));
+  await open("rm-276");
+  const CrisV = await facts();
+  check("rm-276 sets out the conventional limits of the crisis, 133 to 27 BCE", CrisV.label === "Where the crisis begins and ends" && CrisV.rows.length === 5 && CrisV.rows[0][0] === "133 BCE" && CrisV.rows[4][0] === "27 BCE" && /Actium/.test(CrisV.rows[3][1]) && CrisV.cellFn >= 9, JSON.stringify(CrisV.rows.map((r) => r[0])));
+  check("rm-276 links the Roman Republic and senate; no Cambridge, Republic, Senate or tyranny", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Roman_Republic", "Roman_Senate", "Battle_of_Actium"].every((k) => ks.includes(k)) && !ks.some((k) => ["Cambridge", "Republic", "Senate", "Tyranny"].includes(k)); }), JSON.stringify(CrisV.cellLinks));
+  check("rm-276's picture is Topino-Lebrun's death of Gaius Gracchus at 960px", /\/960px-Topino_Lebrun_Gracchus\.jpg/.test(CrisV.img), CrisV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const crisMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-276's map marks Rome, Carthage and Actium", ["Rome", "Carthage", "Actium"].every((x) => crisMap.includes(x)), JSON.stringify(crisMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
