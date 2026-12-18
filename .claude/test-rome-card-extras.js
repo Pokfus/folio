@@ -1421,7 +1421,7 @@ const srv = http.createServer((rq, rs) => {
   await open("rm-481");
   const DoV = await facts();
   check("rm-481 reign table", DoV.label === "Domitian's life and reign" && DoV.rows.length === 8 && /^24 October 51/.test(DoV.rows[0][0]) && /Tapae/.test(DoV.rows[5][1]) && /^18 September 96/.test(DoV.rows[7][0]) && DoV.cellFn >= 10, JSON.stringify(DoV.rows.map((r) => r[0])));
-  check("rm-481 links", JSON.stringify(DoV.cellLinks).includes("Moesia") && JSON.stringify(DoV.cellLinks).includes("Germania_Superior") && !DoV.links.some((x) => /=(God|Germanicus)$/.test(x)), JSON.stringify([DoV.links, DoV.cellLinks]));
+  check("rm-481 links", JSON.stringify(DoV.cellLinks).includes("Moesia") && JSON.stringify(DoV.cellLinks).includes("Germania_Superior") && !DoV.links.some((x) => /=(God|Germanicus)$/.test(x)) && !JSON.stringify(DoV.cellLinks).includes("Lucius_Appuleius_Saturninus"), JSON.stringify([DoV.links, DoV.cellLinks]));
   check("rm-481 picture 960", /960px-Bust_Domitian/.test(DoV.img || ""), DoV.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
