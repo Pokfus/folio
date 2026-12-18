@@ -173,6 +173,7 @@
      rm-818 toga: kinds table, Suetonius quote, Nero statue
      rm-832 Roman villa: writers table, Oplontis pool
      rm-872 amphitheatre: record table, arenas map, Pompeii
+     rm-876 chariot racing: history table, Lyon mosaic, circuses map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1739,6 +1740,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const amp872Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-872 map marks Pompeii, Rome and the provincial arenas", ["Pompeii", "Rome", "Arles", "El Jem"].every((x) => amp872Map.includes(x)), JSON.stringify(amp872Map));
+  await open("rm-876");
+  const chr876 = await facts();
+  check("rm-876 races through Roman history in six rows", chr876.label === "Racing through Roman history" && chr876.rows.length === 6 && /egg/.test(chr876.rows[1][1]) && /Thomas/.test(chr876.rows[5][1]), JSON.stringify(chr876.rows));
+  check("rm-876 drops modern Greece and Vatican City", !/=Greece"|=Vatican_City"/.test(JSON.stringify(chr876.links)), JSON.stringify(chr876.links));
+  check("rm-876 shows the Lyon circus mosaic", /Circus_Mosaic_from_Lyon_01/.test(chr876.img || ""), chr876.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const chr876Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-876 map marks Rome and three provincial circuses", ["Rome", "Arles", "Colchester", "Lyon"].every((x) => chr876Map.includes(x)), JSON.stringify(chr876Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
