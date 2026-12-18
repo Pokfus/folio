@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ebf6683220136a01","counts":{"terms":1811,"points":1575,"countries":236,"windows":2868,"faces":463,"years":118},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f42bfe68d2157f0","counts":{"terms":1811,"points":1575,"countries":236,"windows":2870,"faces":463,"years":118},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2753,6 +2753,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ebf6683220136a01","counts":
 "Hiratsuka":[139.35,35.317,"coord",0,0,0],
 "Hirosaki":[140.464,40.603,"coord",0,0,0],
 "Hiroshima":[132.441,34.39,"city",0,0,0],
+"Hiroshima_Peace_Memorial":[132.454,34.396,"coord",0,0,0],
 "Hispania":[-4.35,40.21,"region",0,0,0],
 "Hispaniola":[-71,19,"coord",0,0,0],
 "Hispellum":[12.67,42.992,"site",0,0,0],
@@ -4627,6 +4628,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ebf6683220136a01","counts":
 "Yarlung_Tsangpo_Grand_Canyon":[95.266,28.947,"region",0,0,0],
 "Yaroslavl":[39.255,57.733,"admin1","adm1:rus:ru-yar",0,28.36,37.346,56.538,41.164,58.954],
 "Yaroslavl_Oblast":[39.255,57.733,"admin1","adm1:rus:ru-yar",0,28.36,37.346,56.538,41.164,58.954],
+"Yasukuni_Shrine":[139.743,35.694,"coord",0,0,0],
 "Yauza_(river)":[37.64,55.747,"river",0,0,0],
 "Ye_(Hebei)":[114.4,36.275,"site",0,0,0],
 "Yekaterinburg":[60.598,56.852,"city",0,0,0],

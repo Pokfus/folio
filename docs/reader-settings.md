@@ -33,7 +33,13 @@ Ten bullets, in the order they appeared in CLAUDE.md:
   hex-only. The overhaul themes change layout/chrome/ornament per theme (scoped `body[data-theme="…"]` blocks in
   styles.css; fonts in the single @import). **Seven themes — atlas, press, bloom, tide, scroll, grove, dynasty — were
   REMOVED on request** (a saved selection of one falls back to folio via the `THEMES` whitelist); don't reintroduce
-  them. **Collection banners and all theme decorations are STATIC — no animated/moving patterns (removed on request).**
+  them. **Six more — marble, ruby, jade, amethyst, aquamarine, carnelian — were REMOVED on 2026-12-18, on request**, leaving
+  nine: folio, synth, arcade, academy, gazette, diamond, emerald, amber, bloodstone. **Every token and surface added after a
+  theme was written must get that theme's own value** (2026-12-18, on request — the read-term colour, the reward gold, the
+  played tile's wash and the Library panels had all leaked the default's): the reward gold and the perfect-score seal are
+  tokens (`--gold*`, `--seal*`, `--gt-gold`), and styles.css's last block, THEMES ACROSS EVERYTHING, holds each theme's row
+  and the `:is()` lists of newer panels — add a new token's row and a new panel's class there.
+  **Collection banners and all theme decorations are STATIC — no animated/moving patterns (removed on request).**
   Themes register in `THEMES` (app.js) + the `THEME_OPTS` settings-picker table (mini-mockup previews, hover try-on),
   **both at module scope beside each other since Aug 2026** — `THEME_OPTS` lived inside `PAGES.settings` until the
   chest overlay, the friends list and the admin tab all needed to draw a theme too. **Five of the six are COLLECTIBLE**
