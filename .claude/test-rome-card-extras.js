@@ -96,6 +96,7 @@
      rm-220 (Rome after Cannae): the emergency measures as a table; Rome with Cannae, Canusium, Venusia and Delphi;
      rm-224 (Scipio Africanus): a life table from his birth; his birth, Zama and death now in the background; Rome to Zama on the map;
      rm-231 (battle of Zama): the two battle lines as a table; the year alone; Naraggara and Hadrumetum beside Zama;
+     rm-234 (Third Punic War): Rome's demands as a table; Carthage, Utica and Lilybaeum on the map; the naval harbour;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1058,6 +1059,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const zaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-231's map marks Zama, Naraggara, Hadrumetum and Carthage", ["Zama", "Naraggara", "Hadrumetum", "Carthage"].every((x) => zaMap.includes(x)), JSON.stringify(zaMap));
+  await open("rm-234");
+  const TpV = await facts();
+  check("rm-234 sets out Rome's demands of 149 BCE one after another", TpV.label === "Rome’s demands, one after another" && TpV.rows.length === 4 && /300 children/.test(TpV.rows[1][0]) && /200,000 suits of armour and 2,000 catapults/.test(TpV.rows[2][1]) && /15 kilometres/.test(TpV.rows[3][0]) && TpV.cellFn >= 4, JSON.stringify(TpV.rows.map((r) => r[0])));
+  check("rm-234 links Cato and the Roman senate; no Senate, Libya or treaty", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Cato_the_Elder", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Senate", "Libya", "Treaty"].includes(k)); }), JSON.stringify(TpV.cellLinks));
+  check("rm-234's picture is the naval harbour at 960px, no longer the siege plan", /\/960px-Carthage_-_Punic_port\.jpg/.test(TpV.img), TpV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const tpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-234's map marks Carthage, Utica and Lilybaeum", ["Carthage", "Utica", "Lilybaeum"].every((x) => tpMap.includes(x)), JSON.stringify(tpMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
