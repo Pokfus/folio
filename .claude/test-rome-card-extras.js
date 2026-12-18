@@ -127,6 +127,7 @@
      rm-451 (First Jewish–Roman War): its course as a table; a plain map of Caesarea, Beth-horon, Jotapata, Jerusalem and Masada; not Florus the historian; 17 talents;
      rm-456 (Year of the Four Emperors): the claimants as a table; a new map of Rome, Bedriacum, Cremona and Brixellum; Ramsay cited; Titus Vinius no longer the emperor Titus;
      rm-465 (Vespasian): a life table; Roman Britain and the province of Asia linked; Davies cited; numerals;
+     rm-469 (Siege of Jerusalem): the siege day by day from the Livius chronology (now cited); Roman Syria and the Temple linked; no Plymouth pilgrims;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1354,6 +1355,11 @@ const srv = http.createServer((rq, rs) => {
   check("rm-465 sets out Vespasian's life from his birth to Aquae Cutiliae", VsV.label === "Vespasian’s life" && VsV.rows.length === 7 && /^17 November 9 CE/.test(VsV.rows[0][0]) && /^born/.test(VsV.rows[0][1]) && /Alexandria/.test(VsV.rows[4][1]) && /Aquae Cutiliae/.test(VsV.rows[6][1]) && VsV.cellFn >= 11, JSON.stringify(VsV.rows.map((r) => r[0])));
   check("rm-465 links Roman Britain and the province of Asia; numerals for the battles and towns", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return ["Roman_Britain", "Province_of_Asia"].every((k) => ks.includes(k)) && !ks.some((k) => ["Great_Britain", "Asia"].includes(k)) && /30 battles, more than 20 towns/.test(t); }), JSON.stringify(VsV.links));
   check("rm-465's portrait is at 960px", /\/960px-Vespasian_MAntTorino_244/.test(VsV.img), VsV.img);
+  await open("rm-469");
+  const SjV = await facts();
+  check("rm-469 sets out the siege day by day", SjV.label === "The siege, day by day" && SjV.rows.length === 5 && /^14 April/.test(SjV.rows[0][0]) && /Temple burns/.test(SjV.rows[3][1]) && /^8 September/.test(SjV.rows[4][0]) && SjV.cellFn >= 10, JSON.stringify(SjV.rows.map((r) => r[0])));
+  check("rm-469 links Roman Syria and the Second Temple; no Plymouth pilgrims or water", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Roman_Syria", "Second_Temple"].every((k) => ks.includes(k)) && !ks.some((k) => ["Pilgrims_(Plymouth_Colony)", "Water", "Syria"].includes(k)); }), JSON.stringify(SjV.links));
+  check("rm-469's picture is at 960px", /\/960px-David_Roberts_-_The_Siege_and_Destruction/.test(SjV.img), SjV.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
