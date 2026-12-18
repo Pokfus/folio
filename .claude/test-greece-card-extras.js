@@ -187,6 +187,8 @@
         cited at last; Therapne in gold with Troy and Memphis; the 960px picture.
      gr-944 (Trojan War): the Trojan War in poem, history and record as a table, the Iliad to the verdict on the Hittite evidence; a
         picture at last (I.none), the Brygos Painter's sack of Troy; Troy in gold with the Chersonese, Mycenae and Hattusa.
+     gr-945 (Agamemnon): Agamemnon in epic, history and tragedy as a table, the Iliad's sceptre to his tomb at Mycenae, with source 7
+        (the king as principal sacrificer) cited at last; Mycenae in gold with Troy and Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1079,6 +1081,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const trwMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-944's map names Troy, the Chersonese, Mycenae and Hattusa", ["Troy", "Chersonese", "Mycenae", "Hattusa"].every((x) => trwMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(trwMap));
+  await open("gr-945");
+  const agm = await facts();
+  check("gr-945 has Agamemnon in epic, history and tragedy, the Iliad first and Mycenae last", agm.label === "Agamemnon in epic, history and tragedy" && agm.rows.length === 8 && agm.rows[0][0] === "Iliad 2.100–108" && agm.rows[7][0] === "Mycenae" && agm.rows[1][0] === "Sacrifice" && agm.cellFn >= 9 && !agm.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(agm.rows.map((r) => r[0])));
+  check("gr-945's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Chryses_Agamemnon_Louvre_K1/.test(agm.img), agm.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const agmMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-945's map names Mycenae, Troy and Athens", ["Mycenae", "Troy", "Athens"].every((x) => agmMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(agmMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
