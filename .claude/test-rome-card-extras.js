@@ -57,6 +57,8 @@
         a Banditaccia tumulus as the 960px picture; Dionysius, Hiero and the Social War linked.
      rm-046 (Roman Kingdom): the seven kings' years in Livy as a table; Cures, Alba Longa, Ostia, Tarquinii, Gabii and Ardea as red dots;
         a denarius of Ancus Marcius as the 960px picture; the Roman Senate, interreges, Forum and Capitol temple linked.
+     rm-048 (Seven Hills of Rome): Strabo's and Livy's hill-by-hill accounts as a table; the hills with the Monti Sabatini and the Alban
+        Hills, their volcanoes, as red dots (no close-up of the city); a plan of the hills as the 960px picture; the burials moved dated.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -739,6 +741,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const rkm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-046's map marks Rome, Cures, Alba Longa, Ostia, Tarquinii, Gabii and Ardea", ["Rome", "Cures", "Alba Longa", "Ostia", "Tarquinii", "Gabii", "Ardea"].every((x) => rkm.includes(x)), JSON.stringify(rkm));
+  await open("rm-048");
+  const Sh = await facts();
+  check("rm-048 has seven hills in two ancient accounts, Palatine to Viminal", Sh.label === "Seven hills, two ancient accounts" && Sh.rows.length === 7 && Sh.rows[0][0] === "Palatine" && Sh.rows[6][0] === "Viminal" && /Tullus Hostilius/.test(Sh.rows[3][2]) && Sh.cellFn >= 14, JSON.stringify(Sh.rows.map((r) => r[0])));
+  check("rm-048's table links the Palatine, the Capitoline, the Aventine and the kings", ["Palatine_Hill", "Capitoline_Hill", "Aventine_Hill", "Ancus_Marcius", "Tullus_Hostilius", "Servius_Tullius"].every((k) => Sh.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Sh.cellLinks));
+  check("rm-048's number section is the burials moved, 10th – 9th century BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Burials moved"));
+  check("rm-048 keeps Livy on Servius's hills (1.44)", /Quirinal and Viminal/.test(Sh.quote), Sh.quote.slice(0, 60));
+  check("rm-048's picture is the 960px plan of the seven hills", /\/960px-Seven_Hills_of_Rome\.svg\.png/.test(Sh.img), Sh.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const shm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-048's map marks the hills between the Monti Sabatini and the Alban Hills", ["Seven Hills of Rome", "Monti Sabatini", "Alban Hills"].every((x) => shm.includes(x)), JSON.stringify(shm));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
