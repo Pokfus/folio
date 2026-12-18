@@ -34651,7 +34651,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                     wherever this button lands, and the lip under the review group is the route the home
                     page advertises; a second, quieter link in the same row only asks a first-time
                     reader to choose between two things they cannot yet tell apart. */""}
-              <span class="cta"><span class="btn">${(TREE.collections || []).some((c) => !isComingSoon(c)) ? "Study your first cards" : "Browse the collections"}</span></span>
+              ${/* THE HERO'S BUTTON STARTS THE TUTORIAL (2026-12-18, on request); the way to the collections is the dotted box under it. */""}
+              <span class="cta"><span class="btn">Start the tutorial</span></span>
             </div>
           </div>
           <span class="glyph glyph-svg">${ICON.review}</span>
@@ -34826,7 +34827,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   Edit button sits now, and the `padding-right` it left on the title is what keeps the two
                   apart. */""}
             ${collectionsBtn}
-            ${fresh ? "" : activeIds.length ? `<div class="active-decks">${activeHTML}</div>` : `${/* NO ACTIVE COLLECTIONS (Oct 2026, on request): a dashed, empty box says the list is empty, with a button to the Collections page under it. Not drawn on a first visit, where the hero is the one way in. */""}<div class="rv-empty" role="note">${esc(t("No active collections yet"))}</div><button class="btn rv-empty-go" id="b-empty-go" type="button">${esc(t("Browse the collections"))}</button>`}
+            ${fresh ? `${/* A FIRST VISIT (2026-12-18, on request): the empty list shows the dotted outline of a collection with a plus, the way to the Collections page. */""}<button class="rv-addfirst" id="b-addfirst" type="button"><span class="rv-af-plus" aria-hidden="true">+</span><span class="rv-af-t">Tap here to open the collections and add your first one</span></button>` : activeIds.length ? `<div class="active-decks">${activeHTML}</div>` : `${/* NO ACTIVE COLLECTIONS (Oct 2026, on request): a dashed, empty box says the list is empty, with a button to the Collections page under it. Not drawn on a first visit, where the hero is the one way in. */""}<div class="rv-empty" role="note">${esc(t("No active collections yet"))}</div><button class="btn rv-empty-go" id="b-empty-go" type="button">${esc(t("Browse the collections"))}</button>`}
             ${/* The footer row BELOW the card — the day's time studied, on the page's own paper rather
                   than on the card, against the left end of the group's own bottom edge. It is STILL
                   hidden while the editor mode is open, which is what the mode's own request asked for
@@ -34862,7 +34863,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               and either answer retires it. Settings → Study brings it back. It is what the three-beat
               how-it-works strip under the review used to say, said properly and only where asked for. */""}
         ${guestNoticeHTML()}
-        ${tourOfferHTML()}
+        ${/* THE "NEW HERE?" TOUR OFFER IS GONE from the page (2026-12-18, on request): the first-run hero's own button starts the tutorial. */""}
         ${/* WAITING CHESTS, DIRECTLY ABOVE THE DAILY-STUDY BANNER (Aug 2026, on request). It was on the
               account page, two taps away from where a chest is actually earned, while the banner carried a
               bare count in its meta row — so the number was where nobody could act on it and the notice
@@ -34951,20 +34952,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          banner, and the group control first to the row under the last deck and then off the page
          altogether — so the banner is one button again with nothing nested in it to step around. */
       {
-        /* THE FIRST PRESS GOES TO THE COLLECTIONS (Aug 2026, on request). It used to pick the first
-           collection that was not coming soon, add it on the reader's behalf and deal them a card —
-           which is quick, and makes for them the one decision this page exists to hand over. They are
-           sent to the collections instead, to choose their own.
-           IT CAN ROUTE UNCONDITIONALLY BECAUSE `fresh` ALREADY ASKS THE HARDER QUESTION. A reader who
-           has added a collection but not yet graded a card is no longer fresh — `fresh` is an empty
-           schedule AND an empty review — so they meet the ordinary banner, with their decks under it and
-           a Start button, and never reach this branch. That matters more than it looks: while the hero
-           IS the banner it is the only way into a session, since the deck list is not drawn under it, so
-           a version of this that sent every press to the collections left a reader who had just added
-           one looping back to the page they came from. The two changes landed on different branches and
-           the guard that used to stand here (`if (!pileIds.length)`) is redundant now rather than
-           wrong — kept as a sentence rather than as a line that can never be false. */
-        route("decks");
+        /* THE FIRST PRESS STARTS THE TUTORIAL (2026-12-18, on request). It went to the collections from Aug 2026;
+           that way in is the dotted "add your first collection" box under the hero now (#b-addfirst). */
+        tourStart(0);
       }
     });
     /* The waiting-chests notice above the banner. It is a real <button> now that it is no longer nested
@@ -34993,6 +34983,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       location.reload();
     }); }
     { const eg = root.querySelector("#b-empty-go"); if (eg) eg.addEventListener("click", () => route("decks")); }
+    { const af = root.querySelector("#b-addfirst"); if (af) af.addEventListener("click", () => route("decks")); }
     { const cb = root.querySelector("#b-credits"); if (cb) cb.addEventListener("click", () => route("credits")); }   // the map data's sources, generated from the files (Oct 2026)
     { const cl = root.querySelector("#b-changelog"); if (cl) cl.addEventListener("click", () => route("mission", { scrollTo: "changelog" })); }
     wireHomeReading(root);

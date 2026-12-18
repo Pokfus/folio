@@ -995,7 +995,10 @@ function scrimCheck() {
           const t = r.getBoundingClientRect(), g = grid.getBoundingClientRect();
           return Math.round((t.left + t.width / 2) - (g.left + g.width / 2));
         })(),
-        headBelowReview: !!(head && grp && top(head) >= Math.round(grp.getBoundingClientRect().bottom) - 1),
+        // the games OPEN the phone's page since 2026-12-18 (on request): under the quote, above the review
+        gamesAboveReview: !!(grid && grp && Math.round(grid.getBoundingClientRect().bottom) <= top(grp) + 1),
+        // ...and the term of the day, Suggested / Continue reading and On this day are not shown on a phone
+        phoneHidden: [".home-term", ".home-reading", ".home-otd"].filter((s) => { const e = document.querySelector(s); return e && e.checkVisibility(); }),
         gridBelowHead: !!(head && grid && top(grid) >= Math.round(head.getBoundingClientRect().bottom) - 1),
         cols: grid ? getComputedStyle(grid).gridTemplateColumns.split(/\s+/).length : 0,
         rows: new Set(tiles.map(top)).size, tiles: tiles.length,
@@ -1042,8 +1045,9 @@ function scrimCheck() {
     }) === "#decks");
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1500);
-    check("the games sit under the review, under a Minigames heading",
-      /minigames/i.test(h.mgHead) && h.headBelowReview && h.gridBelowHead, JSON.stringify({ head: h.mgHead, below: h.headBelowReview, grid: h.gridBelowHead }));
+    check("the games sit above the review, under a Minigames heading",
+      /minigames/i.test(h.mgHead) && h.gamesAboveReview && h.gridBelowHead, JSON.stringify({ head: h.mgHead, above: h.gamesAboveReview, grid: h.gridBelowHead }));
+    check("...and no term of the day, reading box or On this day on a phone", !h.phoneHidden.length, JSON.stringify(h.phoneHidden));
     // left-aligned since the Oct 2026 redesign: the heading and the day's meter share one row over the list
     check("...set left over the grid it names", h.headOff < 0, h.headOff);
     /* Three to a row, in FULL rows — the count is derived from the tiles rather than written down, because
