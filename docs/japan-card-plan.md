@@ -1375,16 +1375,16 @@ that comes to hand.
 
 ### The Ainu and Hokkaido — `jp-ainu`
 
-    jp-881  Ainu people
+    jp-881  Ainu
     jp-882  Ainu language
-    jp-883  Ainu origins
+    jp-883  Ainu culture period
     jp-884  Satsumon culture
     jp-885  Okhotsk culture
-    jp-886  The Ainu of Hokkaido, Sakhalin and the Kurils
-    jp-887  Ainu subsistence
-    jp-888  Iomante
-    jp-889  Ainu religion
-    jp-890  Yukar
+    jp-886  Sakhalin Ainu
+    jp-887  kotan
+    jp-888  iyomante
+    jp-889  kamuy
+    jp-890  yukar
     jp-891  Ainu material culture
     jp-892  Ainu trade with Japan and the continent
     jp-893  The Matsumae domain and the Ainu

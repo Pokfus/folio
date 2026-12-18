@@ -16305,7 +16305,17 @@ window.GLOSSARY = {
 "Tenryū_River": "",
 "Tone_River": "",
 "Tsugaru_Strait": "",
-"Yoshino_River": ""
+"Yoshino_River": "",
+"Ainu_people": "",
+"Ainu_language": "",
+"Ainu_culture": "",
+"Satsumon_culture": "",
+"Okhotsk_culture": "",
+"Sakhalin_Ainu": "",
+"Kotan_(Ainu)": "",
+"Iomante": "",
+"Kamuy": "",
+"Yukar": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -35149,7 +35159,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tenryū_River": ["Tenryu River","Tenryū-gawa","Tenryugawa"],
 "Tone_River": ["Tonegawa"],
 "Tsugaru_Strait": ["Tsugaru Kaikyō"],
-"Yoshino_River": ["Yoshinogawa"]
+"Yoshino_River": ["Yoshinogawa"],
+"Ainu_people": ["Ainu","Aynu"],
+"Ainu_language": ["Ainu languages"],
+"Ainu_culture": ["Ainu culture period"],
+"Satsumon_culture": ["Satsumon","Satsumon period"],
+"Sakhalin_Ainu": ["Enchiw"],
+"Kotan_(Ainu)": ["kotan","Kotan"],
+"Iomante": ["iyomante","Iyomante","iomante"],
+"Kamuy": ["kamuy","kamui","Kamui"],
+"Yukar": ["yukar","yukara"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51813,7 +51832,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tenryū_River": ["place","geography","japan","river"],
 "Tone_River": ["place","geography","japan","river"],
 "Tsugaru_Strait": ["place","geography","japan","strait"],
-"Yoshino_River": ["place","geography","japan","river"]
+"Yoshino_River": ["place","geography","japan","river"],
+"Ainu_people": ["people","history","japan","ainu","indigenous"],
+"Ainu_language": ["concept","language","japan","ainu","indigenous"],
+"Ainu_culture": ["era","history","archaeology","japan","ainu"],
+"Satsumon_culture": ["culture","history","archaeology","japan","hokkaido"],
+"Okhotsk_culture": ["culture","history","archaeology","hokkaido","sakhalin"],
+"Sakhalin_Ainu": ["people","history","ainu","sakhalin","indigenous"],
+"Kotan_(Ainu)": ["practice","history","ainu","hokkaido","village"],
+"Iomante": ["practice","religion","ainu","japan"],
+"Kamuy": ["deity","religion","ainu","japan"],
+"Yukar": ["text","literature","ainu","japan"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
