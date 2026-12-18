@@ -235,6 +235,21 @@
         Sigeion, Abydos and Lampsacus; the 960px picture.
      gr-115 (depopulation): where people went, region by region, as a table, with source 8 cited at last; the Ionian islands
         are not the Ionians; a first map, plain red dots at Pylos, Nichoria, Athens and Karphi; a first picture, the peak of Karphi.
+     gr-121 (cremation burial): cremation site by site as a table, with sources 7 and 8 (Homer) cited at last; Chania near
+        Mycenae is not the Cretan city; a first map, plain red dots at the Kerameikos, Perati, Ialysos, Mycenae, Lefkandi and Troy;
+        the 960px picture.
+     gr-163 (Olympia): the sanctuary monument by monument as a table, with source 8 (Strabo on the statue) cited at last;
+        Pisa is not the Tuscan city; Olympia with Elis and Pisa on the map; the 960px picture.
+     gr-164 (Delphi): the sanctuary monument by monument as a table; the hymn is the Homeric Hymn and the Tholos no tomb;
+        Delphi with Knossos, Sicyon, Athens and Siphnos on the map; the 960px picture.
+     gr-174 (agora): the agora from Homer to Rome as a table; Megara Hyblaia is not Megara and Homer's elders neither monks nor
+        the gerousia; a first map, plain red dots at Athens, Megara Hyblaia, Sparta, Gortyn and Thasos; the 960px picture.
+     gr-181 (phalanx): the formation from its rise to Raphia as a table; Mantinea in 418 BCE is the battle; a first map, plain
+        red dots at Mantinea, Leuctra, Sparta and Thebes; the 960px picture.
+     gr-189 (Corinth): the city from its harbours to Rome as a table; a number section of dates in the background instead of
+        a peak and a population; the Greeks are not today's Greece; Corinth with its harbours, Isthmia and Cape Maleae; the 960px picture.
+     gr-208 (Syracuse): the city from Archias to Rome as a table; its Naxos is the Sicilian colony; Syracuse with Megara
+        Hyblaia, Leontini and Catana on the map; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1300,6 +1315,83 @@ const srv = http.createServer((rq, rs) => {
   check("gr-115's map names Pylos, Nichoria, Athens and Karphi", ["Pylos", "Nichoria", "Athens", "Karphi"].every((x) => depoMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(depoMap));
   const depoLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-115"); return c && c.locator; });
   check("…all plain red dots: no subject in gold", depoLoc && depoLoc.plain === true && depoLoc.also.every((a) => !a.role), JSON.stringify(depoLoc));
+  await open("gr-121");
+  const crem = await facts();
+  check("gr-121 has cremation site by site, its origin first and Late Geometric Athens last", crem.label === "Cremation, site by site" && crem.rows.length === 9 && crem.rows[0][0] === "Its origin" && crem.rows[8][0] === "Late Geometric Athens" && crem.cellFn >= 11 && !crem.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(crem.rows.map((r) => r[0])));
+  check("…with Troy, the Kerameikos, Lefkandi, Patroclus and Hector linked in its cells", ["Troy", "Kerameikos", "Lefkandi", "Patroclus", "Hector"].every((k) => crem.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(crem.cellLinks));
+  check("gr-121's Chania near Mycenae is not the Cretan city, and its clay links nothing", !crem.links.concat(crem.cellLinks).some((x) => /=(Chania|Clay)$/.test(x)), JSON.stringify(crem.cellLinks));
+  check("gr-121's picture is the 960px thumbnail of the Protogeometric urn", /upload\.wikimedia\.org\/.*\/960px-Athens_-_PG_-_neck-handled_amphora/.test(crem.img), crem.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cremMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-121's map names the Kerameikos, Perati, Ialysos, Mycenae, Lefkandi and Troy", ["Kerameikos", "Perati", "Ialysos", "Mycenae", "Lefkandi", "Troy"].every((x) => cremMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(cremMap));
+  const cremLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-121"); return c && c.locator; });
+  check("…all plain red dots: a rite has no subject in gold", cremLoc && cremLoc.plain === true && cremLoc.also.every((a) => !a.role), JSON.stringify(cremLoc));
+  await open("gr-163");
+  const olpa = await facts();
+  check("gr-163 has Olympia monument by monument, the Pelopion first and the Philippeion last", olpa.label === "Olympia, monument by monument" && olpa.rows.length === 8 && olpa.rows[0][0] === "The Pelopion" && olpa.rows[7][0] === "The Philippeion" && olpa.cellFn >= 12 && !olpa.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(olpa.rows.map((r) => r[0])));
+  check("…with the temple of Hera, Phidias, Strabo, Philip II and Chaeronea linked in its cells", ["Temple_of_Hera,_Olympia", "Phidias", "Strabo", "Philip_II_of_Macedon", "Battle_of_Chaeronea"].every((k) => olpa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(olpa.cellLinks));
+  check("gr-163's Pisa is not the Tuscan city, and its water, armour, Germans and gold link nothing", !olpa.links.concat(olpa.cellLinks).some((x) => /=(Pisa|Water|Armour|Germany|Gold|Ivory)$/.test(x)), JSON.stringify(olpa.links));
+  check("gr-163's picture is the 960px thumbnail of the temple of Hera", /upload\.wikimedia\.org\/.*\/960px-Restored_ruins_of_the_Temple_of_Hera/.test(olpa.img), olpa.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const olpaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-163's map names Olympia, Elis and Pisa", ["Olympia", "Elis", "Pisa"].every((x) => olpaMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(olpaMap));
+  await open("gr-164");
+  const dlph = await facts();
+  check("gr-164 has Delphi monument by monument, the first priests first and the omphalos last", dlph.label === "Delphi, monument by monument" && dlph.rows.length === 8 && dlph.rows[0][0] === "The first priests" && dlph.rows[7][0] === "The omphalos" && dlph.cellFn >= 9 && !dlph.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(dlph.rows.map((r) => r[0])));
+  check("…with Knossos, the temple of Apollo, the Amphictyons, the treasuries and the omphalos linked in its cells", ["Knossos", "Temple_of_Apollo_(Delphi)", "Delphic_amphictyony", "Treasuries_at_Delphi", "Omphalos"].every((k) => dlph.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(dlph.cellLinks));
+  check("gr-164's hymn opens the Homeric Hymns; its Tholos is no tomb, and the generic hymn, Syria, marble and bronze link nothing", dlph.links.includes("hymn=Homeric_Hymns") && !dlph.links.concat(dlph.cellLinks).some((x) => /=(Hymn|Tholos_tomb|Syria|Marble|Bronze)$/.test(x)), JSON.stringify(dlph.links));
+  check("gr-164's picture is the 960px thumbnail of the sanctuary", /upload\.wikimedia\.org\/.*\/960px-Sanctuary_of_Apollo_at_Delphi_from_the_Phaedriades_03\.jpg/.test(dlph.img), dlph.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const dlphMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-164's map names Delphi, Knossos, Sicyon, Athens and Siphnos", ["Delphi", "Knossos", "Sicyon", "Athens", "Siphnos"].every((x) => dlphMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(dlphMap));
+  await open("gr-174");
+  const agra = await facts();
+  check("gr-174 has the agora from Homer to Rome, Homer's gathering first and Roman Athens last", agra.label === "The agora, from Homer to Rome" && agra.rows.length === 9 && agra.rows[0][0] === "Homer's gathering" && agra.rows[8][0] === "Roman Athens" && agra.cellFn >= 9 && !agra.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(agra.rows.map((r) => r[0])));
+  check("…with the Phaeacians, Megara Hyblaia, the Kerameikos, Cyrus, Gortyn and Thasos linked in its cells", ["Phaeacians", "Megara_Hyblaea", "Kerameikos", "Cyrus_the_Great", "Gortyn", "Thasos"].every((k) => agra.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(agra.cellLinks));
+  check("gr-174's Megara Hyblaia is not Megara, its elders are not monks or the Spartan gerousia, and Greece is not today's", agra.links.includes("Megara Hyblaia=Megara_Hyblaea") && !agra.links.concat(agra.cellLinks).some((x) => /=(Megara|Starets|Gerousia|Greece|Council)$/.test(x)), JSON.stringify(agra.links));
+  check("gr-174's picture is the 960px thumbnail of the agora of Thasos", /upload\.wikimedia\.org\/.*\/960px-Thasos%2C_S%C3%BCdostseite_der_Agora_3\.jpg/.test(agra.img), agra.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const agraMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-174's first map names Athens, Megara Hyblaia, Sparta, Gortyn and Thasos", ["Athens", "Megara Hyblaia", "Sparta", "Gortyn", "Thasos"].every((x) => agraMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(agraMap));
+  const agraLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-174"); return c && c.locator; });
+  check("…all plain red dots: an institution has no subject in gold", agraLoc && agraLoc.plain === true && agraLoc.also.every((a) => !a.role), JSON.stringify(agraLoc));
+  await open("gr-181");
+  const phlx = await facts();
+  check("gr-181 has the phalanx from its rise to Raphia, the armour first and Raphia last", phlx.label === "The phalanx, from its rise to Raphia" && phlx.rows.length === 9 && phlx.rows[0][0] === "The armour" && phlx.rows[8][0] === "Raphia, 217 BCE" && phlx.cellFn >= 10 && !phlx.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(phlx.rows.map((r) => r[0])));
+  check("…with the hoplites, Mantinea, Leuctra, Epaminondas, Raphia and the Macedonian phalanx linked in its cells", ["Hoplite", "Battle_of_Mantinea", "Battle_of_Leuctra", "Epaminondas", "Battle_of_Raphia", "Macedonian_phalanx"].every((k) => phlx.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(phlx.cellLinks));
+  check("gr-181's Mantinea of 418 BCE opens the battle, not the city, and armour and bronze link nothing", phlx.links.includes("Mantinea=Battle_of_Mantinea") && !phlx.links.concat(phlx.cellLinks).some((x) => /=(Mantineia|Armour|Bronze)$/.test(x)), JSON.stringify(phlx.links));
+  check("gr-181's picture is the 960px thumbnail of the phalanx amphora", /upload\.wikimedia\.org\/.*\/960px-Amphora_phalanx_Staatliche_Antikensammlungen_1429\.jpg/.test(phlx.img), phlx.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const phlxMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-181's first map names Mantinea, Leuctra, Sparta and Thebes", ["Mantinea", "Leuctra", "Sparta", "Thebes"].every((x) => phlxMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(phlxMap));
+  const phlxLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-181"); return c && c.locator; });
+  check("…all plain red dots: a formation has no subject in gold", phlxLoc && phlxLoc.plain === true && phlxLoc.also.every((a) => !a.role), JSON.stringify(phlxLoc));
+  await open("gr-189");
+  const krnt = await facts();
+  check("gr-189 has Corinth from its harbours to Rome, the two harbours first and the Roman city last", krnt.label === "Corinth, from its harbours to Rome" && krnt.rows.length === 9 && krnt.rows[0][0] === "Two harbours" && krnt.rows[8][0] === "The Roman city" && krnt.cellFn >= 10 && !krnt.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(krnt.rows.map((r) => r[0])));
+  check("…with Cypselus, Corcyra, Periander, Mummius, Polybius and Caesar linked in its cells", ["Cypselus", "Corcyra", "Periander", "Lucius_Mummius_Achaicus", "Polybius", "Julius_Caesar"].every((k) => krnt.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(krnt.cellLinks));
+  check("gr-189's Greeks are not today's Greece, and its Asia, Italy, gold, bronze, clay and water link nothing", !krnt.links.concat(krnt.cellLinks).some((x) => /=(Greece|Asia|Italy|Pottery|Gold|Bronze|Clay|Water)$/.test(x)), JSON.stringify(krnt.cellLinks));
+  check("gr-189's number section is the first settlement, the temple, the razing and the refounding", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "First settled|Temple of Apollo|Razed by Rome|Refounded"));
+  check("gr-189's picture is the 960px thumbnail of the temple of Apollo", /upload\.wikimedia\.org\/.*\/960px-Korinth_BW_2017-10-10_10-58-09\.jpg/.test(krnt.img), krnt.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const krntMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-189's map names Corinth, Lechaeum, Cenchreae, Isthmia and Cape Maleae", ["Corinth", "Lechaeum", "Cenchreae", "Isthmia", "Cape Maleae"].every((x) => krntMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(krntMap));
+  await open("gr-208");
+  const syrc = await facts();
+  check("gr-208 has Syracuse from Archias to Rome, the founding first and Cicero last", syrc.label === "Syracuse, from Archias to Rome" && syrc.rows.length === 9 && syrc.rows[0][0] === "The founding" && syrc.rows[8][0] === "Cicero" && syrc.cellFn >= 10 && !syrc.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(syrc.rows.map((r) => r[0])));
+  check("…with Megara Hyblaia, Gelon, Pindar, the Sicilian Expedition, Hiero II and Archimedes linked in its cells", ["Megara_Hyblaea", "Gelon", "Pindar", "Sicilian_Expedition", "Hiero_II_of_Syracuse", "Archimedes"].every((k) => syrc.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(syrc.cellLinks));
+  check("gr-208's Naxos is the Sicilian colony, not the Aegean island", !syrc.links.concat(syrc.cellLinks).some((x) => /=Naxos$/.test(x)), JSON.stringify(syrc.cellLinks));
+  check("gr-208's picture is the 960px thumbnail of the Greek theatre", /upload\.wikimedia\.org\/.*\/960px-The_Greek_theatre_of_Syracuse%2C_Sicily\.jpg/.test(syrc.img), syrc.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const syrcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-208's map names Syracuse, Megara Hyblaia, Leontini and Catana", ["Syracuse", "Megara Hyblaia", "Leontini", "Catana"].every((x) => syrcMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(syrcMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
