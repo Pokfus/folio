@@ -95,6 +95,7 @@
      rm-218 (Battle of Cannae): the toll in Polybius and Livy as a table; the year alone in the number section; Canusium, Venusia, Tarentum and Capua round Cannae;
      rm-220 (Rome after Cannae): the emergency measures as a table; Rome with Cannae, Canusium, Venusia and Delphi;
      rm-224 (Scipio Africanus): a life table from his birth; his birth, Zama and death now in the background; Rome to Zama on the map;
+     rm-231 (battle of Zama): the two battle lines as a table; the year alone; Naraggara and Hadrumetum beside Zama;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1048,6 +1049,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const scMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-224's map marks Rome, Liternum, New Carthage, Ilipa and Zama", ["Rome", "Liternum", "New Carthage", "Ilipa", "Zama"].every((x) => scMap.includes(x)), JSON.stringify(scMap));
+  await open("rm-231");
+  const ZaV = await facts();
+  check("rm-231 sets the two battle lines side by side from Polybius", ZaV.label === "The two armies in line" && ZaV.rows.length === 5 && /more than 80 elephants/.test(ZaV.rows[0][1]) && /12,000 mercenaries/.test(ZaV.rows[1][1]) && /Masinissa/.test(ZaV.rows[4][2]) && ZaV.cellFn >= 10, JSON.stringify(ZaV.rows.map((r) => r[0])));
+  check("rm-231 links the velites, hastati, principes and triarii; no Roman Italy, Spain, Libya or horse", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Velites", "Hastati", "Principes_(Roman_army)", "Triarii", "Masinissa"].every((k) => ks.includes(k)) && !ks.some((k) => ["Roman_Italy", "Spain", "Libya", "Horse"].includes(k)); }), JSON.stringify(ZaV.cellLinks));
+  check("rm-231's number section prints the year alone and its painting is at 960px", /\/960px-Schlacht_bei_Zama/.test(ZaV.img) && await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /202 BCE/.test(t) && !/Location/.test(t); }), ZaV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const zaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-231's map marks Zama, Naraggara, Hadrumetum and Carthage", ["Zama", "Naraggara", "Hadrumetum", "Carthage"].every((x) => zaMap.includes(x)), JSON.stringify(zaMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
