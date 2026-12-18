@@ -151,6 +151,7 @@
      rm-583 First Council of Nicaea: four matters, Vercelli drawing, four sees
      rm-584 Nicene Creed: 325 against the longer text, Rylands papyrus
      rm-586 Constantinople: ancient voices, Gibbon quote, Troy and Rome
+     rm-594 Arch of Constantine: sculpture table, date-only number section
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1560,6 +1561,12 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const cpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-586 map marks Constantinople, Troy and Rome", ["Constantinople", "Troy", "Rome"].every((x) => cpMap.includes(x)), JSON.stringify(cpMap));
+  await open("rm-594");
+  const AcD = await facts();
+  check("rm-594 lists where each set of carvings came from", AcD.label === "Its sculpture, piece by piece" && AcD.rows.length === 5 && /176 CE/.test(AcD.rows[3][1]) && /Hadrian/.test(AcD.rows[2][1]), JSON.stringify(AcD.rows));
+  const acdKeys = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
+  check("rm-594 number section holds the date only", JSON.stringify(acdKeys) === JSON.stringify(["Dedicated"]), JSON.stringify(acdKeys));
+  check("rm-594 attic no longer links Attica", !/=Attica"/.test(JSON.stringify(AcD.links)), JSON.stringify(AcD.links));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
