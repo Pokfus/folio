@@ -90,6 +90,7 @@
      rm-182 (Carthaginian empire): its wars for Sicily as a table; Carthage shaded on the borders of 264 BCE, with Lilybaeum, Himera and Syracuse;
      rm-186 (First Punic War): the war year by year as a table; its battles and Carthage on the map; a question apart from rm-199's;
      rm-209 (Second Punic War): the war year by year as a table; its battles on the map; Rothert's 1906 map of the war;
+     rm-211 (Hannibal's crossing of the Alps): Polybius's measured march as a table; New Carthage, Emporium and two proposed passes on the map;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -997,6 +998,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const spMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-209's map marks Saguntum, Trebia, Lake Trasimene, Cannae, Capua, Metaurus, Zama, Rome and Carthage", ["Saguntum", "Trebia", "Lake Trasimene", "Cannae", "Capua", "Metaurus", "Zama", "Rome", "Carthage"].every((x) => spMap.includes(x)), JSON.stringify(spMap));
+  await open("rm-211");
+  const AlV = await facts();
+  check("rm-211 sets out the march in Polybius's stades, about 9,000 in all", AlV.label === "The march as Polybius measured it" && AlV.rows.length === 6 && /^2,600 stades/.test(AlV.rows[0][1]) && /15 days/.test(AlV.rows[4][1]) && /9,000 stades, or 1,125 Roman miles/.test(AlV.rows[5][1]) && AlV.cellFn >= 6, JSON.stringify(AlV.rows.map((r) => r[1])));
+  check("rm-211 links stades, Emporium and the Po; no horse or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Stadion_(unit)", "Emporion", "Po_(river)"].every((k) => ks.includes(k)) && !ks.some((k) => ["Horse", "Roman_Italy"].includes(k)); }), JSON.stringify(AlV.cellLinks));
+  check("rm-211 cites Torr on the passes, and its Turner is at 960px", /\/960px-Joseph_Mallord_William_Turner_-_Snow_Storm/.test(AlV.img) && await page.evaluate(() => !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="5"]')), AlV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const alMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-211's map marks New Carthage, Emporium and two proposed passes", ["New Carthage", "Emporium", "Col de la Traversette"].every((x) => alMap.includes(x)) && alMap.some((x) => /Little Saint Bernard|Little St Bernard/.test(x)), JSON.stringify(alMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
