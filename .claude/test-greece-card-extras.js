@@ -254,6 +254,8 @@
         Constantine's bounds instead of a traditional date the background never gave; Chalcedon, Chrysopolis and Hieron on the map; the 960px coin.
      gr-224 (coinage): coinage from electrum to the owl as a table; a plain map, Sardis with Ephesus, Gordion, Clazomenae,
         Abdera and Athens; the 960px picture of the Clazomenae coins.
+     gr-253 (Spartan women): the women in the sources as a table; a plain map, Sparta with Olympia and Thebes; the four-horse
+        chariot is not a Horse; the 960px running girl.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1418,6 +1420,14 @@ const srv = http.createServer((rq, rs) => {
   check("gr-224's map names Sardis, Ephesus, Gordion, Clazomenae, Abdera and Athens", ["Sardis", "Ephesus", "Gordion", "Clazomenae", "Abdera", "Athens"].every((x) => coingMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(coingMap));
   const coingLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-224"); return c && c.locator; });
   check("gr-224's map is plain: coinage is a practice, not a place", coingLoc && coingLoc.plain === true && coingLoc.name === "Sardis" && coingLoc.also.length === 5, JSON.stringify(coingLoc));
+  await open("gr-253");
+  const sptw = await facts();
+  check("gr-253 has Spartan women in the sources, girls' schooling first and royal women last", sptw.label === "Spartan women in the sources" && sptw.rows.length === 8 && sptw.rows[0][0] === "Girls' schooling" && sptw.rows[7][0] === "Royal women" && sptw.cellFn >= 10 && !sptw.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(sptw.rows.map((r) => r[0])));
+  check("…with Alcman, Xenophon, Lycurgus, Aristotle, Agis IV and Cleomenes III linked in its cells", ["Alcman", "Xenophon", "Lycurgus", "Aristotle", "Agis_IV", "Cleomenes_III"].every((k) => sptw.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sptw.cellLinks));
+  check("gr-253's four-horse chariot links no Horse", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => s.dataset.k === "Horse")));
+  check("gr-253's picture is the 960px thumbnail of the running girl", /upload\.wikimedia\.org\/.*\/960px-Spartan_running_girl_%28cropped%29\.jpg/.test(sptw.img), sptw.img);
+  const sptwLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-253"); return c && c.locator; });
+  check("gr-253's map is plain, Sparta with Olympia and Thebes", sptwLoc && sptwLoc.plain === true && sptwLoc.name === "Sparta" && ["Olympia", "Thebes"].every((n) => sptwLoc.also.some((a) => a.name === n)), JSON.stringify(sptwLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
