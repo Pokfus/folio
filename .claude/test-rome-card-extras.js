@@ -116,6 +116,7 @@
      rm-353 (Alesia): Caesar's figures as a table; a new map of Alesia and Alaise; a photograph of Mont Auxois;
      rm-363 (death of Pompey): who took part as a table; a new map of Pelusium and Pharsalus; Heitland cited; the picture at 960px;
      rm-368 (Julian calendar): Macrobius's share-out of the 10 days as a table; a plain map of Rome and Alexandria; the picture at 960px;
+     rm-370 (Brutus): a life table; a map of Philippi with Rome, Pharsalus, Xanthus and Salamis; Holmes cited; Salamis on Cyprus linked; the coin redated;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1255,6 +1256,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const jcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-368 now has a map: Rome and Alexandria", ["Rome", "Alexandria"].every((x) => jcMap.includes(x)), JSON.stringify(jcMap));
+  await open("rm-370");
+  const BrV = await facts();
+  check("rm-370 sets out Brutus's life from his birth to Philippi", BrV.label === "Brutus’s life" && BrV.rows.length === 6 && /^autumn 85 BCE/.test(BrV.rows[0][0]) && /^born/.test(BrV.rows[0][1]) && /falls on his sword/.test(BrV.rows[5][1]) && BrV.cellFn >= 8, JSON.stringify(BrV.rows.map((r) => r[0])));
+  check("rm-370 links Salamis on Cyprus, Pharsalus and Cisalpine Gaul; not the island by Athens", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Salamis_(Cyprus)", "Battle_of_Pharsalus", "Cisalpine_Gaul"].every((k) => ks.includes(k)) && !ks.includes("Salamis"); }), JSON.stringify(BrV.links));
+  check("rm-370's coin is at 960px", /\/960px-Ides_of_march_coin/.test(BrV.img), BrV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const brMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-370's map marks Philippi, Rome, Pharsalus, Xanthus and Salamis", ["Philippi", "Rome", "Pharsalus", "Xanthus", "Salamis"].every((x) => brMap.includes(x)), JSON.stringify(brMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
