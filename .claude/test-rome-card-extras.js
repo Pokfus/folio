@@ -137,6 +137,7 @@
      rm-481 Domitian: reign table, Dacian war source, no God link
      rm-490 Flavian dynasty: the three emperors compared, Reate map
      rm-494 Trajan: life table, wars map, the right Selinus
+     rm-497 Trajan's Column: the column in figures, dates-only number section, Dacian map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1439,6 +1440,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const trMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-494 map marks Italica, Selinus, Rome, Sarmizegetusa and Ctesiphon", ["Italica", "Selinus", "Rome", "Sarmizegetusa", "Ctesiphon"].every((x) => trMap.includes(x)), JSON.stringify(trMap));
+  await open("rm-497");
+  const TcV = await facts();
+  check("rm-497 sets out the column in figures", TcV.label === "The column in figures" && TcV.rows.length === 8 && /29\.77 m/.test(TcV.rows[0][1]) && /185 steps/.test(TcV.rows[4][1]) && /144 feet/.test(TcV.rows[7][1]), JSON.stringify(TcV.rows));
+  const tcDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
+  check("rm-497's number section holds dates only", JSON.stringify(tcDate) === JSON.stringify(["Dedicated", "Saint Peter set"]), JSON.stringify(tcDate));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const tcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-497 map marks the column, Rome, Drobeta and Sarmizegetusa Regia", ["Trajan's Column", "Rome", "Drobeta", "Sarmizegetusa Regia"].every((x) => tcMap.includes(x)), JSON.stringify(tcMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
