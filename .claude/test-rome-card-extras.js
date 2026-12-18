@@ -130,6 +130,7 @@
      rm-469 (Siege of Jerusalem): the siege day by day from the Livius chronology (now cited); Roman Syria and the Temple linked; no Plymouth pilgrims;
      rm-470 (Second Temple): who burned it, account by account; the model of the Temple; the undated platform row gone; wrong glossary senses removed;
      rm-471 (Titus): a life table; Aquae Cutiliae with Rome and Vesuvius; two sources cited; his full name no longer links Vespasian; no Starets or wrong Berenice;
+     rm-472 (Masada): its history as a table; Masada with Engedi and Jerusalem; the revolt and Herod linked;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1377,6 +1378,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const tiMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-471's map marks Aquae Cutiliae, Rome and Vesuvius", ["Aquae Cutiliae", "Rome", "Vesuvius"].every((x) => tiMap.includes(x)), JSON.stringify(tiMap));
+  await open("rm-472");
+  const MsV = await facts();
+  check("rm-472 sets out Masada through time", MsV.label === "Masada through time" && MsV.rows.length === 5 && /^37–4 BCE/.test(MsV.rows[1][0]) && /38 towers/.test(MsV.rows[1][1]) && /^73 or 74 CE/.test(MsV.rows[3][0]) && /^1963/.test(MsV.rows[4][0]) && MsV.cellFn >= 9, JSON.stringify(MsV.rows.map((r) => r[0])));
+  check("rm-472 links the Jewish revolt and Herod", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["First_Jewish–Roman_War", "Herod_the_Great"].every((k) => ks.includes(k)); }), JSON.stringify(MsV.links));
+  check("rm-472's picture is at 960px", /\/960px-WikiAir_IL-13-06_040/.test(MsV.img), MsV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const msMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-472's map marks Masada, Engedi and Jerusalem", ["Masada", "Engedi", "Jerusalem"].every((x) => msMap.includes(x)), JSON.stringify(msMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
