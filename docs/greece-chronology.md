@@ -1098,10 +1098,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Hephaestus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-901`) |
 | Hermes: Linear B | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth: Pri… (`gr-902`) |
 | Hermes: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-902`) |
+| Hermes: the herms mutilated; the Hymn to Hermes | 415 BCE; the hymn before 500 BCE (Richardson) or about 450 BCE (Thomas) | Thucydides 6.27; James on Richardson, BMCR 2011.04.02; Epstein on Thomas, BMCR 2023.10.42 (`gr-902`) |
 | Dionysus: Linear B | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth: Pri… (`gr-903`) |
 | Dionysus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-903`) |
+| Mount Olympus: national park | 1938 CE | Tzortzaki, Vokou and Halley, “Campanula lingulata Populations on Mt. Olympus,” 2017 (`gr-905`) |
 | Twelve Olympians: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-904`) |
 | Persephone: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-906`) |
+| Persephone: YA novels; Locri plaques; her shrines | since 1980 CE more than 100 YA novels; the Locri plaques first half of the 5th century BCE | Neal on Salcedo González, BMCR 2025.12.25; Barringer on Sourvinou-Inwood, BMCR 1992.04.14; Pausanias 3.13.2, 8.9.2, 8.31.1 (`gr-906`) |
 | Prometheus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-908`) |
 | narthex: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-909`) |
 | Pandora: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-910`) |
@@ -1131,6 +1134,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Perseus: Pindar’s ode | 490 BCE | Chris Eckerman, review of Pindar’s Pythian Twelve: A Linguistic Commentary and a Compara… (`gr-926`) |
 | Medusa: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-927`) |
 | Medusa: Corinthian bowl | c. 625 BCE | Kathryn Topper, review of Medusa: In the Mirror of Time , by David Leeming, Bryn Mawr Cl… (`gr-927`) |
+| Medusa: Corfu pediment | c. 580 BCE | Museum of Classical Archaeology, Cambridge, “Corcyra, Temple of Artemis, West Pediment,” cast no. 12 (`gr-927`) |
 | Medusa: Pindar’s ode | 490 BCE | Chris Eckerman, review of Pindar’s Pythian Twelve: A Linguistic Commentary and a Compara… (`gr-927`) |
 | Theseus: Delphi’s order | 476 – 475 BCE | Plutarch, Life of Theseus 36, trans. Bernadotte Perrin, Loeb Classical Library (Cambridg… (`gr-928`) |
 | Ariadne: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-930`) |
@@ -2007,10 +2011,11 @@ gr-895: 700
 gr-896: 566
 gr-897: 600; 548
 gr-901: 700
-gr-902: 1400; 1200; 700
+gr-902: 1400; 1200; 700; 415
 gr-903: 1400; 1200; 700
 gr-904: 700
-gr-906: 700
+gr-905: 1938
+gr-906: 700; 1980
 gr-908: 700
 gr-909: 700
 gr-910: 700
@@ -2030,7 +2035,7 @@ gr-923: 470; 456
 gr-924: 700
 gr-925: 700
 gr-926: 700; 490
-gr-927: 700; 625; 490
+gr-927: 700; 625; 580; 490
 gr-928: 476; 475
 gr-930: 700
 gr-932: 700; 462
