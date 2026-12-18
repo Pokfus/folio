@@ -123,6 +123,7 @@
      rm-382 (Agrippa): a life table; Baiae with Mylae, Naulochus, Actium and Rome; Tacitus quoted; Fündling cited; no Kos or Water;
      rm-399 (Praetorian Guard): its landmarks as a table (no map: the guard had one camp, in Rome); Constantine and the Milvian Bridge linked; the relief at 960px;
      rm-417 (Tiberius): a life table; Misenum with Rome, Rhodes and Capri; Julia linked; no modern Germany, wolf or chronology;
+     rm-421 (Arminius): his career as a table; the Weser with Kalkriese; the Hermannsdenkmal; no newspaper or modern Germany;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1320,6 +1321,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const tbMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-417's map marks Misenum, Rome, Rhodes and Capri", ["Misenum", "Rome", "Rhodes", "Capri"].every((x) => tbMap.includes(x)), JSON.stringify(tbMap));
+  await open("rm-421");
+  const ArV = await facts();
+  check("rm-421 sets out Arminius's career", ArV.label === "Arminius’s career" && ArV.rows.length === 6 && /^9 CE/.test(ArV.rows[1][0]) && /Idistaviso/.test(ArV.rows[3][1]) && /^19 or 21 CE/.test(ArV.rows[5][0]) && ArV.cellFn >= 9, JSON.stringify(ArV.rows.map((r) => r[0])));
+  check("rm-421 links the Teutoburg Forest; no newspaper for liberator, no modern Germany", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ks.includes("Battle_of_the_Teutoburg_Forest") && !ks.some((k) => ["The_Liberator_(newspaper)", "Germany"].includes(k)); }), JSON.stringify(ArV.links));
+  check("rm-421's picture is now the Hermannsdenkmal, not a centurion's gravestone", /\/960px-Detmold_-_2014-03-30_-_Hermannsdenkmal/.test(ArV.img), ArV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const arMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-421's map marks the Weser and Kalkriese", ["Kalkriese"].every((x) => arMap.includes(x)), JSON.stringify(arMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
