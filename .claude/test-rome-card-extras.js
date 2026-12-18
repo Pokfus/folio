@@ -147,6 +147,7 @@
      rm-544 Caracalla: life table, Alexandria map, Carrhae the town
      rm-562 Zenobia: four endings, dates-only number section, Syria map
      rm-566 Diocletian: reign table, the title Caesar, retirement map
+     rm-580 Edict of Milan: two toleration texts, Milan and Nicomedia
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1525,6 +1526,12 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const diMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-566 map marks Nicomedia, Rome, Margum and Aspalathos", ["Nicomedia", "Rome", "Margum", "Aspalathos"].every((x) => diMap.includes(x)), JSON.stringify(diMap));
+  await open("rm-580");
+  const EmV = await facts();
+  check("rm-580 compares Galerius's edict with the Milan letter", EmV.label === "Two toleration texts compared" && EmV.rows.length === 5 && /Nothing handed back/.test(EmV.rows[3][1]) && /without payment/.test(EmV.rows[3][2]), JSON.stringify(EmV.rows));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const emMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-580 map marks Milan and Nicomedia", ["Milan", "Nicomedia"].every((x) => emMap.includes(x)), JSON.stringify(emMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
