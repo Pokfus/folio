@@ -172,6 +172,7 @@
      rm-771 Herod the Great: reign table, Herodium, building map
      rm-818 toga: kinds table, Suetonius quote, Nero statue
      rm-832 Roman villa: writers table, Oplontis pool
+     rm-872 amphitheatre: record table, arenas map, Pompeii
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1730,6 +1731,14 @@ const srv = http.createServer((rq, rs) => {
   check("rm-832 gives four ancient views of the villa", vla832.label === "The villa in Roman writers" && vla832.rows.length === 4 && /Metellus/.test(vla832.rows[0][1]) && /Laurentum/.test(vla832.rows[3][1]), JSON.stringify(vla832.rows));
   check("rm-832 links Vitruvius in the table, not the city of Naples", JSON.stringify(vla832.cellLinks).includes("Vitruvius") && !/=Naples"/.test(JSON.stringify(vla832.links)), JSON.stringify(vla832.links));
   check("rm-832 shows the Villa Poppaea at Oplontis", /Swimming_pool_villa_Poppaea/.test(vla832.img || ""), vla832.img);
+  await open("rm-872");
+  const amp872 = await facts();
+  check("rm-872 lists amphitheatres in the record", amp872.label === "Amphitheatres in the record" && amp872.rows.length === 6 && /50,000/.test(amp872.rows[3][1]) && /El Jem/.test(amp872.rows[5][1]), JSON.stringify(amp872.rows));
+  check("rm-872 links the Roman Republic, not a generic republic", amp872.links.includes("Republic=Roman_Republic") && !/=Republic"/.test(JSON.stringify(amp872.links)), JSON.stringify(amp872.links));
+  check("rm-872 shows the amphitheatre at Pompeii", /Pompeii_Amphitheatre_from_inside/.test(amp872.img || ""), amp872.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const amp872Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-872 map marks Pompeii, Rome and the provincial arenas", ["Pompeii", "Rome", "Arles", "El Jem"].every((x) => amp872Map.includes(x)), JSON.stringify(amp872Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
