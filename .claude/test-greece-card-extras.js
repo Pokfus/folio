@@ -180,8 +180,8 @@
      gr-935 (Medea): Medea in poem and play as a table, the Theogony to the stage of later ages, with source 8 cited at last; Pythian 4's
         462 BCE added to the number section; spoke and Creon link nothing (the glossary's Creon is the Theban king, not Glauce's father);
         Corinth in gold with Iolcus, Thera and Athens; the 960px picture.
-     gr-938 (Oedipus): Oedipus in epic, myth and tragedy as a table, the Odyssey to his afterlife; the family tree's three sources taken
-        out of the card's own list (two cited by nothing); In Homer c. 700 BCE as the number section; Thebes in gold with Mount
+     gr-938 (Oedipus): Oedipus in epic, myth and tragedy as a table, the Odyssey to his afterlife; the family tree's three uncited sources taken
+        out of the card's own list; In Homer c. 700 BCE as the number section; Thebes in gold with Mount
         Cithaeron, Corinth and Delphi; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
