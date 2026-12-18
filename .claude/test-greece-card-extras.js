@@ -270,6 +270,8 @@
         alone in the number section (the birth and death years had no source); Athens, Salamis and Cyprus; the 960px Blondel.
      gr-314 (ostracism): from Hipparchus to Hyperbolus as a table; Marathon and the ostrakon hand-linked, never Hipparchus of
         Nicaea or Hippocrates the physician; the Kerameikos vote of 471 BCE in the number section; a plain map; the 960px ostraka.
+     gr-321 (Archaic period): the period theme by theme as a table; its Learn more tile is Archaic Greece, not the Archaic
+        period of North America; a plain map from Massalia to Miletus; the 960px temple of Apollo at Syracuse.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1505,6 +1507,14 @@ const srv = http.createServer((rq, rs) => {
   check("gr-314's picture is the 960px thumbnail of the ostraka naming Themistocles", /upload\.wikimedia\.org\/.*\/960px-Athen_Stoa_Ostrakismos_2\.jpg/.test(ostr.img), ostr.img);
   const ostrLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-314"); return c && c.locator; });
   check("gr-314's map is plain, Athens with Samos, Syracuse, Argos, Megara and Cyrene", ostrLoc && ostrLoc.plain === true && ostrLoc.name === "Athens" && ["Samos", "Syracuse", "Argos", "Megara", "Cyrene"].every((n) => ostrLoc.also.some((a) => a.name === n)), JSON.stringify(ostrLoc));
+  await open("gr-321");
+  const arch = await facts();
+  check("gr-321 has the Archaic period theme by theme, the Dark Age first and city walls last", arch.label === "The Archaic period, theme by theme" && arch.rows.length === 8 && arch.rows[0][0] === "Out of the Dark Age" && arch.rows[7][0] === "City walls" && arch.cellFn >= 8 && !arch.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(arch.rows.map((r) => r[0])));
+  check("…with the Dark Ages, Lefkandi, Cyrene, the phalanx and the hoplites linked in its cells", ["Greek_Dark_Ages", "Lefkandi", "Cyrene", "Phalanx", "Hoplite"].every((k) => arch.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(arch.cellLinks));
+  check("gr-321's Learn more link is Archaic Greece, never the North American period", await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-321"); return c && c.wiki === "Archaic Greece"; }) && await page.evaluate(() => !/North_America/.test(document.querySelector("#cpgBack").innerHTML)));
+  check("gr-321's picture is the 960px thumbnail of the temple of Apollo at Syracuse", /upload\.wikimedia\.org\/.*\/960px-Syracuse%2C_Sicily_%E2%80%93_Temple_of_Apollo_wide_2024\.jpg/.test(arch.img), arch.img);
+  const archLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-321"); return c && c.locator; });
+  check("gr-321's map is plain, Corinth with Lefkandi, Samos, Miletus, Mantinea, Cyrene, Syracuse and Massalia", archLoc && archLoc.plain === true && archLoc.name === "Corinth" && ["Lefkandi", "Samos", "Miletus", "Mantinea", "Cyrene", "Syracuse", "Massalia"].every((n) => archLoc.also.some((a) => a.name === n)), JSON.stringify(archLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
