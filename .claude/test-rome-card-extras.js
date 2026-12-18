@@ -171,6 +171,7 @@
      rm-770 Judaea: rulers table, Pilate stone, map
      rm-771 Herod the Great: reign table, Herodium, building map
      rm-818 toga: kinds table, Suetonius quote, Nero statue
+     rm-832 Roman villa: writers table, Oplontis pool
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1724,6 +1725,11 @@ const srv = http.createServer((rq, rs) => {
   check("rm-818 lists five kinds of toga", tga818.label === "The toga's kinds" && tga818.rows.length === 5 && /praetexta/.test(tga818.rows[1][0]) && /chalk/.test(tga818.rows[2][1]), JSON.stringify(tga818.rows));
   check("rm-818 quotes Augustus on the gowned race", /gentemque togatam/.test(tga818.quote || ""), tga818.quote);
   check("rm-818 shows the young Nero in a toga", /Statue_of_Nero_as_a_Boy_01/.test(tga818.img || ""), tga818.img);
+  await open("rm-832");
+  const vla832 = await facts();
+  check("rm-832 gives four ancient views of the villa", vla832.label === "The villa in Roman writers" && vla832.rows.length === 4 && /Metellus/.test(vla832.rows[0][1]) && /Laurentum/.test(vla832.rows[3][1]), JSON.stringify(vla832.rows));
+  check("rm-832 links Vitruvius in the table, not the city of Naples", JSON.stringify(vla832.cellLinks).includes("Vitruvius") && !/=Naples"/.test(JSON.stringify(vla832.links)), JSON.stringify(vla832.links));
+  check("rm-832 shows the Villa Poppaea at Oplontis", /Swimming_pool_villa_Poppaea/.test(vla832.img || ""), vla832.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
