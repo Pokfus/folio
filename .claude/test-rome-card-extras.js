@@ -111,6 +111,7 @@
      rm-340 (Catilinarian conspiracy): the plot date by date; Plutarch's Cicero 18; Rome and Faesulae; Maccari's fresco;
      rm-342 (Cato the Younger): a life table from birth to Utica; Utica with Rome and Thapsus; the bust at 960px;
      rm-344 (First Triumvirate): the alliance's course as a table; Rome, Luca and Carrhae; the three heads;
+     rm-348 (political violence): landmarks as a table; Rome and Bovillae; the death of Clodius;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1207,6 +1208,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const ftrMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-344's map marks Rome, Luca and Carrhae", ["Rome", "Luca", "Carrhae"].every((x) => ftrMap.includes(x)), JSON.stringify(ftrMap));
+  await open("rm-348");
+  const PvV = await facts();
+  check("rm-348 sets out landmarks of the violence from 133 to 52 BCE", PvV.label === "Some landmarks of the violence" && PvV.rows.length === 6 && PvV.rows[0][0] === "133 BCE" && /roof tiles/.test(PvV.rows[1][1]) && PvV.rows[5][0] === "January 52 BCE" && PvV.cellFn >= 10, JSON.stringify(PvV.rows.map((r) => r[0])));
+  check("rm-348 links the Roman senate, the emergency decree and the Capitol; no Senate", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Roman_Senate", "Senatus_consultum_ultimum", "Capitoline_Hill"].every((k) => ks.includes(k)) && !ks.includes("Senate"); }), JSON.stringify(PvV.links));
+  check("rm-348 now has a picture: the death of Clodius at 960px", /\/960px-Clodius_killed\.jpg/.test(PvV.img), PvV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const pvMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-348's map marks Rome and Bovillae", ["Rome", "Bovillae"].every((x) => pvMap.includes(x)), JSON.stringify(pvMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
