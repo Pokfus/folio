@@ -887,6 +887,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Lateran Basilica: begun / the synod / remodelled | c. 313 CE / 2 October 313 CE / 1650 | `rm-592` |
 | Old St Peter's: the apse rebuilt / demolished | after 337 CE (Gem; the founding is debated) / 1506 – 1615 | `rm-593` |
 | the Arch of Constantine dedicated | 315 CE (316 CE in one older reading) | `rm-594` |
+| the arch of Marcus Aurelius whose panels were reused on the Arch of Constantine | 176 CE (Platner and Ashby) | `rm-594` |
 | Constantine II: born / Caesar / Augustus / killed | c. 316 CE / 1 March 317 CE / 9 September 337 CE / April 340 CE | `rm-595` |
 | Constantius II: born / Augustus / sole ruler / died | 7 August 317 CE / 9 September 337 CE / 353 CE / 361 CE (5 October in Ammianus, 3 November in Livius) | `rm-596` |
 | Julian: born / Caesar / reigned / died | 331 CE / 6 November 355 CE / 360 – 363 CE / 26 June 363 CE | `rm-597` |
