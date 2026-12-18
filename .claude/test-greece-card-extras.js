@@ -244,6 +244,8 @@
         Delphi with Knossos, Sicyon, Athens and Siphnos on the map; the 960px picture.
      gr-174 (agora): the agora from Homer to Rome as a table; Megara Hyblaia is not Megara and Homer's elders neither monks nor
         the gerousia; a first map, plain red dots at Athens, Megara Hyblaia, Sparta, Gortyn and Thasos; the 960px picture.
+     gr-181 (phalanx): the formation from its rise to Raphia as a table; Mantinea in 418 BCE is the battle; a first map, plain
+        red dots at Mantinea, Leuctra, Sparta and Thebes; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1353,6 +1355,18 @@ const srv = http.createServer((rq, rs) => {
   check("gr-174's first map names Athens, Megara Hyblaia, Sparta, Gortyn and Thasos", ["Athens", "Megara Hyblaia", "Sparta", "Gortyn", "Thasos"].every((x) => agraMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(agraMap));
   const agraLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-174"); return c && c.locator; });
   check("…all plain red dots: an institution has no subject in gold", agraLoc && agraLoc.plain === true && agraLoc.also.every((a) => !a.role), JSON.stringify(agraLoc));
+  await open("gr-181");
+  const phlx = await facts();
+  check("gr-181 has the phalanx from its rise to Raphia, the armour first and Raphia last", phlx.label === "The phalanx, from its rise to Raphia" && phlx.rows.length === 9 && phlx.rows[0][0] === "The armour" && phlx.rows[8][0] === "Raphia, 217 BCE" && phlx.cellFn >= 10 && !phlx.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(phlx.rows.map((r) => r[0])));
+  check("…with the hoplites, Mantinea, Leuctra, Epaminondas, Raphia and the Macedonian phalanx linked in its cells", ["Hoplite", "Battle_of_Mantinea", "Battle_of_Leuctra", "Epaminondas", "Battle_of_Raphia", "Macedonian_phalanx"].every((k) => phlx.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(phlx.cellLinks));
+  check("gr-181's Mantinea of 418 BCE opens the battle, not the city, and armour and bronze link nothing", phlx.links.includes("Mantinea=Battle_of_Mantinea") && !phlx.links.concat(phlx.cellLinks).some((x) => /=(Mantineia|Armour|Bronze)$/.test(x)), JSON.stringify(phlx.links));
+  check("gr-181's picture is the 960px thumbnail of the phalanx amphora", /upload\.wikimedia\.org\/.*\/960px-Amphora_phalanx_Staatliche_Antikensammlungen_1429\.jpg/.test(phlx.img), phlx.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const phlxMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-181's first map names Mantinea, Leuctra, Sparta and Thebes", ["Mantinea", "Leuctra", "Sparta", "Thebes"].every((x) => phlxMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(phlxMap));
+  const phlxLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-181"); return c && c.locator; });
+  check("…all plain red dots: a formation has no subject in gold", phlxLoc && phlxLoc.plain === true && phlxLoc.also.every((a) => !a.role), JSON.stringify(phlxLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
