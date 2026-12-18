@@ -219,6 +219,9 @@
      gr-006 (Minoan civilisation): the Minoan world theme by theme, the name to the end, with source 9 cited at last; Greek legend
         links nothing (not today's Greece); Crete shaded in gold with Knossos, Phaistos, Malia, Akrotiri, Phylakopi and Kythera;
         the 960px picture of the Ladies in Blue.
+     gr-008 (Knossos): Knossos through nine millennia as a table, the Neolithic village to the excavations, with source 3 cited
+        at last; Minos Kalokairinos given a glossary term (he opened King Minos); Mount Juktas hand-linked; Greek links nothing;
+        Knossos in gold with Amnisos, Mount Juktas, Gortyn and Lyktos; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1221,6 +1224,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const mincMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-006's map names Crete, Knossos, Phaistos, Malia, Akrotiri, Phylakopi and Kythera", ["Crete", "Knossos", "Phaistos", "Malia", "Akrotiri", "Phylakopi", "Kythera"].every((x) => mincMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(mincMap));
+  await open("gr-008");
+  const knos = await facts();
+  check("gr-008 has Knossos through nine millennia, the Neolithic village first and the excavations last", knos.label === "Knossos through nine millennia" && knos.rows.length === 8 && knos.rows[0][0] === "Neolithic village" && knos.rows[7][0] === "The excavations" && knos.cellFn >= 10 && !knos.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(knos.rows.map((r) => r[0])));
+  check("gr-008's Minos Kalokairinos opens his own term, not King Minos, in the table", knos.cellLinks.includes("Minos Kalokairinos=Minos_Kalokairinos") && !knos.cellLinks.some((x) => /=Minos$/.test(x)), JSON.stringify(knos.cellLinks));
+  check("gr-008's Mount Juktas is linked and Greek links nothing", knos.links.includes("Mount Juktas=Mount_Juktas") && !knos.links.concat(knos.cellLinks).some((x) => /=Greece$/.test(x)), JSON.stringify(knos.links));
+  check("gr-008's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Knossos_palace/.test(knos.img), knos.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const knosMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-008's map names Knossos, Amnisos, Mount Juktas, Gortyn and Lyktos", ["Knossos", "Amnisos", "Mount Juktas", "Gortyn", "Lyktos"].every((x) => knosMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(knosMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
