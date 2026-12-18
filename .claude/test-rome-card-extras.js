@@ -73,6 +73,7 @@
      rm-083: the patrician order from Romulus to Claudius, no modern scholar named, Rome's Republic and senate;
      rm-084: the quarrel of the orders step by step, Livy on the sacred mount, no modern scholar named;
      rm-088: the Forum through the ages, landfill to 1803, the Capitol and the Rostra linked;
+     rm-092: the consulship from tradition to empire, the Republic, senate, tribunes and Spain linked to Rome's;
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -832,6 +833,12 @@ const srv = http.createServer((rq, rs) => {
   check("rm-088's table links the Basilica Aemilia, the Comitium, Diocletian, the sack of 410 and Severus's arch", ["Basilica_Aemilia", "Comitium", "Diocletian", "Sack_of_Rome_(410)", "Arch_of_Septimius_Severus"].every((k) => Fr.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Fr.cellLinks));
   check("rm-088's Capitol and speakers' platform are linked by hand", Fr.links.includes("Capitol=Capitoline_Hill") && Fr.links.includes("speakers' platform=Rostra"), JSON.stringify(Fr.links));
   check("rm-088's picture is the 960px Forum from the Capitoline", /\/960px-Foro_Romano_visto_dai_Musei_Capitolini_Roma/.test(Fr.img), Fr.img);
+  await open("rm-092");
+  const Cs = await facts();
+  check("rm-092 has the consulship from 509 BCE to late antiquity", Cs.label === "The consulship, from tradition to empire" && Cs.rows.length === 8 && Cs.rows[0][0] === "509 BCE, by tradition" && Cs.rows[3][0] === "153 BCE" && Cs.rows[6][0] === "190 CE" && Cs.rows[7][0] === "late antiquity" && Cs.cellFn >= 8, JSON.stringify(Cs.rows.map((r) => r[0])));
+  check("rm-092's table links Marius, Trajan and Frontinus", ["Gaius_Marius", "Trajan", "Frontinus"].every((k) => Cs.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Cs.cellLinks));
+  check("rm-092's Republic, senate, tribunes and Spain are Rome's; no embassy link", Cs.links.includes("Republic=Roman_Republic") && Cs.links.includes("senate=Roman_Senate") && Cs.links.includes("tribunes=Tribune_of_the_plebs") && Cs.links.includes("Spain=Hispania") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Republic|Senate|Embassy|Spain)$/.test(s.dataset.k))), JSON.stringify(Cs.links));
+  check("rm-092's picture is the 960px Brutus denarius", /\/960px-M\._Iunius_Brutus_Cr433-1/.test(Cs.img), Cs.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
