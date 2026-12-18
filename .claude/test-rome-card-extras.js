@@ -124,6 +124,7 @@
      rm-399 (Praetorian Guard): its landmarks as a table (no map: the guard had one camp, in Rome); Constantine and the Milvian Bridge linked; the relief at 960px;
      rm-417 (Tiberius): a life table; Misenum with Rome, Rhodes and Capri; Julia linked; no modern Germany, wolf or chronology;
      rm-421 (Arminius): his career as a table; the Weser with Kalkriese; the Hermannsdenkmal; no newspaper or modern Germany;
+     rm-451 (First Jewish–Roman War): its course as a table; a plain map of Caesarea, Beth-horon, Jotapata, Jerusalem and Masada; not Florus the historian; 17 talents;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1330,6 +1331,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const arMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-421's map marks the Weser and Kalkriese", ["Kalkriese"].every((x) => arMap.includes(x)), JSON.stringify(arMap));
+  await open("rm-451");
+  const JwV = await facts();
+  check("rm-451 sets out the course of the war", JwV.label === "The course of the war" && JwV.rows.length === 5 && /Beth-horon/.test(JwV.rows[1][1]) && /Jotapata/.test(JwV.rows[2][1]) && /^73 or 74 CE/.test(JwV.rows[4][0]) && JwV.cellFn >= 10, JSON.stringify(JwV.rows.map((r) => r[0])));
+  check("rm-451 links Roman Syria, the siege and the Second Temple; not Florus the historian", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return ["Roman_Syria", "Siege_of_Jerusalem_(70_CE)", "Second_Temple"].every((k) => ks.includes(k)) && !ks.some((k) => ["Florus", "Syria"].includes(k)) && /took 17 talents/.test(t); }), JSON.stringify(JwV.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const jwMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-451's map marks Caesarea, Beth-horon, Jotapata, Jerusalem and Masada", ["Caesarea", "Beth-horon", "Jotapata", "Jerusalem", "Masada"].every((x) => jwMap.includes(x)), JSON.stringify(jwMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
