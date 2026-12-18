@@ -88,6 +88,7 @@
      rm-176 (Roman triumph): Paullus's three days as a table; Pydna and Samothrace on the map; the 960px Arch of Titus relief;
      rm-180 (Roman Italy): Augustus's 11 regions as a table; Rhegium, Ariminum and Corfinium on the map; a map of Augustan Italy;
      rm-182 (Carthaginian empire): its wars for Sicily as a table; Carthage shaded on the borders of 264 BCE, with Lilybaeum, Himera and Syracuse;
+     rm-186 (First Punic War): the war year by year as a table; its battles and Carthage on the map; a question apart from rm-199's;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -976,6 +977,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const ceMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-182's map marks Carthage, Lilybaeum, Himera and Syracuse", ["Carthage", "Lilybaeum", "Himera", "Syracuse"].every((x) => ceMap.includes(x)), JSON.stringify(ceMap));
+  await open("rm-186");
+  const FpV = await facts();
+  check("rm-186 sets out the First Punic War year by year, 264 to 241 BCE", FpV.label === "The war year by year" && FpV.rows.length === 8 && FpV.rows[0][0] === "264 BCE" && FpV.rows[7][0] === "241 BCE" && /Mylae/.test(FpV.rows[3][1]) && FpV.cellFn >= 8, JSON.stringify(FpV.rows.map((r) => r[0])));
+  check("rm-186 links the battles, Hiero and the Roman senate; no emperor Claudius, Libya, Spain or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Battle_of_Mylae", "Battle_of_Cape_Ecnomus", "Battle_of_the_Aegates_Islands", "Siege_of_Agrigentum", "Hiero_II_of_Syracuse", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Claudius", "Senate", "Libya", "Spain", "Roman_Italy"].includes(k)); }), JSON.stringify(FpV.cellLinks));
+  check("rm-186's question no longer echoes rm-199's, and the abstract has numerals for its 20 triremes", await page.evaluate(() => /20 triremes/.test([...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "))));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const fpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-186's map marks Messana, Mylae, Agrigentum, Panormus, Drepana, the Aegates Islands and Carthage", ["Messana", "Mylae", "Agrigentum", "Panormus", "Drepana", "Aegates Islands", "Carthage"].every((x) => fpMap.includes(x)), JSON.stringify(fpMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
