@@ -107,6 +107,8 @@
      rm-309 (Sulla): a life table of his commands; a new map of Rome, Athens and Puteoli;
      rm-321 (fall of the Republic): the ancient explanations as a table; Rome, Carthage and Actium; Gérôme at 960px;
      rm-326 (Crassus): a life table from birth to Carrhae; the birth hedged; Rome and Carrhae; the Louvre head at 960px;
+     rm-339 (Catiline): a life table, the birth year marked not recorded; Rome and Pistoria; Segoni at 960px;
+     rm-340 (Catilinarian conspiracy): the plot date by date; Plutarch's Cicero 18; Rome and Faesulae; Maccari's fresco;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1167,6 +1169,24 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const crsMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-326's map marks Rome and Carrhae", ["Rome", "Carrhae"].every((x) => crsMap.includes(x)), JSON.stringify(crsMap));
+  await open("rm-339");
+  const CatV = await facts();
+  check("rm-339's life table opens with Catiline's birth, year not recorded, and ends near Pistoria", CatV.label === "Catiline’s life and defeats" && CatV.rows.length === 7 && CatV.rows[0][0] === "year not recorded" && /^born/.test(CatV.rows[0][1]) && /Petreius/.test(CatV.rows[6][1]) && CatV.cellFn >= 10, JSON.stringify(CatV.rows.map((r) => r[0])));
+  check("rm-339 links the conspiracy, the Roman Republic and senate, Sulla and Roman Africa; no Republic, Marius_and_Sulla, Africa, Senate or monograph", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Catilinarian_conspiracy", "Roman_Republic", "Roman_Senate", "Lucius_Cornelius_Sulla", "Africa_(Roman_province)"].every((k) => ks.includes(k)) && !ks.some((k) => ["Republic", "Marius_and_Sulla", "Africa", "Senate", "Monograph"].includes(k)); }), JSON.stringify(CatV.links));
+  check("rm-339's number section no longer gives an unsourced birth year, and Segoni's painting is at 960px", /\/960px-The_discovery_of_the_body_of_Catiline/.test(CatV.img) && await page.evaluate(() => { const t = (document.querySelector("#cpgBack .dt") || {}).textContent || ""; return !/108/.test(t) && /68 BCE/.test(t); }), CatV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const catMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-339's map marks Rome and Pistoria", ["Rome", "Pistoria"].every((x) => catMap.includes(x)), JSON.stringify(catMap));
+  await open("rm-340");
+  const CcV = await facts();
+  check("rm-340 sets out the plot from the Senate's decree to the executions", CcV.label === "The plot in the autumn of 63 BCE" && CcV.rows.length === 7 && CcV.rows[0][0] === "21 October" && CcV.rows[6][0] === "5 December" && /Mulvian Bridge/.test(CcV.rows[4][1]) && CcV.cellFn >= 13, JSON.stringify(CcV.rows.map((r) => r[0])));
+  check("rm-340 links Sulla, the Roman senate and the emergency decree; no Senate or Marius_and_Sulla", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Lucius_Cornelius_Sulla", "Roman_Senate", "Senatus_consultum_ultimum"].every((k) => ks.includes(k)) && !ks.some((k) => ["Senate", "Marius_and_Sulla"].includes(k)); }), JSON.stringify(CcV.links));
+  check("rm-340 now quotes Plutarch's Cicero 18 and shows Maccari's fresco at 960px", /\/960px-Maccari-Cicero\.jpg/.test(CcV.img) && /burn down the city itself/.test(CcV.quote), CcV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const ccMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-340's map marks Rome and Faesulae", ["Rome", "Faesulae"].every((x) => ccMap.includes(x)), JSON.stringify(ccMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
