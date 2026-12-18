@@ -5335,6 +5335,11 @@ canvas{-webkit-tap-highlight-color:transparent;}
 /* an EMPTY active-collections list (Oct 2026, on request): a dashed outline box, and the way to the Collections page under it */
 .rv-empty{margin-top:4px; padding:26px 18px; border:2px dashed var(--rule); border-radius:14px; text-align:center; color:var(--ink-faint); font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.12em; text-transform:uppercase;}
 .rv-empty-go{display:block; width:100%; margin-top:12px; text-align:center;}
+/* a first visit's empty list (2026-12-18, on request): the dotted outline of a collection, a plus inside, the way to the Collections page */
+.rv-addfirst{display:flex; flex-direction:column; align-items:center; gap:10px; width:100%; margin-top:4px; padding:24px 18px; border:2px dotted var(--rule); border-radius:14px; background:none; color:var(--ink-quiet); font:inherit; text-align:center; cursor:pointer; transition:border-color .2s var(--ease), color .2s var(--ease);}
+.rv-addfirst:hover, .rv-addfirst:focus-visible{border-color:var(--ink-quiet); color:var(--ink);}
+.rv-af-plus{display:flex; align-items:center; justify-content:center; width:44px; height:44px; border:2px dotted currentColor; border-radius:50%; font-size:calc(26px * var(--fs)); line-height:1; font-weight:300;}
+.rv-af-t{font-size:calc(14px * var(--fs)); max-width:30ch;}
 /* NEVER NAME A CLASS `ad-…` (Aug 2026, on a bug report — and this whole block was renamed `ad-` → `dk-`
    because of it). The parts of a review row were named for the ACTIVE DECK they belong to, and `.ad-body`
    and `.ad-title` are also real advertisement class names, so EasyList and its relatives carry generic
@@ -10466,10 +10471,11 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
   .home-trio{display:none;}   /* the Term of the day stays on a phone too, directly ABOVE Suggested reading since 2026-11-18 (source order in .home-two; below it 2026-11-16) */
   .home-two > .home-week{display:flex;}
   .home-two > .home-week{order:1;}
-  .games-sec{order:2;}
-  .banners > .rv-week{order:2;}   /* the week ahead: after the week box, before the games (it precedes them in the markup) */
-  .home-two > :not(.home-week){order:3;}
-  .home-otd{order:2;}   /* On this day: directly after the minigames (it follows them in the markup), before Suggested reading (Nov 2026, on request) */
+  /* THE MINIGAMES OPEN THE PHONE'S PAGE (2026-12-18, on request): first in `.banners`, so directly under the daily quote and
+     above the daily-study banner. The term of the day, Suggested / Continue reading and On this day are not shown on a phone. */
+  .games-sec{order:-1;}
+  .banners > .rv-week{order:2;}   /* the week ahead: after the week box (it precedes it in the markup) */
+  .home-two > .home-term, .home-two > .home-reading, .home-otd{display:none;}
   .home-foot{order:4;}
   .home-foot{justify-content:center; text-align:center;}
   .home-foot .home-about{text-align:center;}

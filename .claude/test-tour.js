@@ -93,47 +93,39 @@ const CARD = () => {
     p.on("console", (m) => { const t = m.text(); if (m.type() === "error" && !isNoise(t)) errs.push("console: " + t.slice(0, 300)); });
   };
 
-  /* ================= 1. the offer ================= */
-  console.log("\n1. The offer — inline, and answered once");
+  /* ================= 1. the first-run hero starts it ================= */
+  /* (2026-12-18, on request) the "New here?" offer is gone: the first-run hero's own button starts the tutorial, and
+     the empty list under it is a dotted "add your first collection" box that goes to the Collections page. */
+  console.log("\n1. The first-run hero starts the walkthrough");
   {
     const page = await browser.newPage({ viewport: DESKTOP });
     watch(page);
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(900);
-    const o = await page.evaluate(() => {
-      const el = document.querySelector(".tour-offer");
-      const banners = document.querySelector(".banners");
-      return el ? {
-        vis: el.checkVisibility(),
-        text: el.textContent.replace(/\s+/g, " ").trim(),
-        // it is a card in the page, not a layer over it — that is the whole design decision
-        pos: getComputedStyle(el).position,
-        // first — or directly under the signed-out notice, which leads the day's work for a guest (Sep 2026)
-        first: banners && (banners.firstElementChild === el ||
-          (banners.firstElementChild.classList.contains("guest-notice") && banners.firstElementChild.nextElementSibling === el)),
-        // …and nothing is covering the page it sits on
-        overlay: !!document.querySelector(".folio-tour, .page-help"),
-      } : null;
-    });
-    check("a first-time reader is offered the walkthrough", !!(o && o.vis), o ? "" : "no .tour-offer");
+    const o = await page.evaluate(() => ({
+      offer: !!document.querySelector(".tour-offer"),
+      hero: !!document.querySelector("#b-review.hero"),
+      cta: (document.querySelector("#b-review.hero .cta") || {}).textContent || "",
+      add: (() => { const a = document.querySelector("#b-addfirst"); return a && a.checkVisibility() ? a.textContent.replace(/\s+/g, " ").trim() : ""; })(),
+      overlay: !!document.querySelector(".folio-tour, .page-help"),
+    }));
+    check("a first-time reader sees no separate tour banner", !o.offer);
+    check("...the hero's button names the tutorial", o.hero && /tutorial/i.test(o.cta), o.cta);
+    check("...the empty list is the dotted add-a-collection box", /collections/i.test(o.add), o.add);
+    check("...and nothing covers the first paint", !o.overlay);
     // …and is NOT yet told they are signed out (Oct 2026, on request): the notice waits for the first studied card
     check("...and meets no signed-out notice before studying a card",
       await page.evaluate(() => !document.querySelector(".guest-notice")));
-    check("...it says how long it takes", !!(o && /few minutes|three-minute|3-minute/i.test(o.text)), o && o.text.slice(0, 60));
-    check("...INLINE, never a modal over the first paint", !!(o && o.pos === "static" && !o.overlay), o && o.pos);
-    check("...at the head of the day's work", !!(o && o.first));
-    // the page's OWN first element is still the version line — the test-layout assertion this must not break
-    // …and the version line is in the page's foot (Oct 2026 redesign, on request: no date at the top left)
     check("...and the version line sits in the page's foot",
       await page.evaluate(() => { const v = document.querySelector(".site-ver"); return !!v && !!v.closest(".home-foot"); }));
-
-    // "No thanks" retires it — and a reload is the only way to catch a card that comes back
-    await page.click("#b-tour-no");
+    await page.click("#b-review");
+    await page.waitForTimeout(600);
+    check("the hero's button opens the walkthrough", await page.evaluate(() => !!document.querySelector(".folio-tour")));
+    await page.keyboard.press("Escape");
     await page.waitForTimeout(400);
-    check("declining removes it at once", await page.evaluate(() => !document.querySelector(".tour-offer")));
-    await page.goto(base, { waitUntil: "load" });
-    await page.waitForTimeout(700);
-    check("...and it does not come back on the next visit", await page.evaluate(() => !document.querySelector(".tour-offer")));
+    await page.click("#b-addfirst");
+    await page.waitForTimeout(600);
+    check("the dotted box goes to the Collections page", await page.evaluate(() => location.hash === "#decks"), await page.evaluate(() => location.hash));
     check("...the tour is still reachable from Settings",
       await page.evaluate(async () => { location.hash = "settings"; await new Promise((r) => setTimeout(r, 500)); return !!document.querySelector("#replayTour"); }));
     await page.close();
@@ -146,7 +138,7 @@ const CARD = () => {
     watch(page);
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(800);
-    await page.click("#b-tour");
+    await page.click("#b-review");
     await page.waitForTimeout(700);
 
     /* THE WALK IS DONE, NOT DESCRIBED (Sep 2026, on request): six steps wait for the reader to DO the thing
@@ -285,7 +277,7 @@ const CARD = () => {
     watch(page);
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(800);
-    await page.click("#b-tour");
+    await page.click("#b-review");
     await page.waitForTimeout(600);
     // a stray tap on a dimmed page must NOT lose the tour — the backdrop deliberately does not dismiss
     await page.mouse.click(40, 40);
@@ -430,7 +422,7 @@ const CARD = () => {
      because they fail in opposite directions and either alone looks deliberate — a hero that still deals
      a card bypasses the page, and one that never deals a card strands a reader who has just added a
      collection on the page they came from. */
-  console.log("\n5b. The first-run hero sends a new reader to the collections");
+  console.log("\n5b. The first-run hero and the dotted box under it");
   {
     const page = await browser.newPage({ viewport: DESKTOP });
     watch(page);
@@ -449,9 +441,15 @@ const CARD = () => {
     await page.waitForFunction(() => !!document.querySelector("#b-reading .hb-next"), null, { timeout: 60000 }).catch(() => {});
     const pas = await page.evaluate(() => { const n = document.querySelector("#b-reading .hb-next"); return n ? { k: n.querySelector(".hb-next-k").textContent, len: n.querySelector(".hb-next-p").textContent.length, n: n.dataset.n } : null; });
     check("...and a passage from one of its chapters arrives once the book's file does", !!pas && /^A passage \u00b7 /.test(pas.k) && pas.len > 40 && !!pas.n, JSON.stringify(pas));
+    // 2026-12-18, on request: the hero's button opens the tutorial, and the dotted box under it goes to the collections
     await page.evaluate(() => document.querySelector(".banner.hero").click());
+    await page.waitForTimeout(700);
+    check("...and its press opens the tutorial, not a session", await page.evaluate(() => !!document.querySelector(".folio-tour") && location.hash !== "#study"));
+    await page.keyboard.press("Escape");
+    await page.waitForTimeout(400);
+    await page.click("#b-addfirst");
     await page.waitForTimeout(900);
-    check("...and its first press goes to the collections, not into a session",
+    check("...while the dotted box under it goes to the collections",
       await page.evaluate(() => location.hash === "#decks"), await page.evaluate(() => location.hash));
 
     check("...and the page is live, with collections to add", await page.evaluate(() =>
@@ -500,7 +498,7 @@ const CARD = () => {
     await page.waitForTimeout(800);
     const w0 = await page.evaluate(() => document.documentElement.scrollWidth);
     check("the offer does not widen the page", w0 <= 390, w0 + "px");
-    await page.click("#b-tour");
+    await page.click("#b-review");
     await page.waitForTimeout(700);
     let off = 0, wide = 0, floating = 0, ringOff = 0, ringHidden = 0, rings = 0;
     for (let i = 0; i < 10; i++) {
