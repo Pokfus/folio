@@ -963,6 +963,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Villa Romana del Casale: main phase / later phase / also dated (a review) / excavated | c. 320 – 330 CE / c. 370 – 395 CE / c. 370 – 380 CE / 1950 – 1954 | `rm-978` |
 | the Saepinum inscription on the imperial drove road | 169 – 172 CE | `rm-002` |
 | the earthquakes of Amatrice and Norcia (central Apennines) | 2016 | `rm-002` |
+| the Tiber's floods: first and last recorded by ancient writers | 414 BCE / 398 CE | `rm-003` |
+| the Claudian harbour basin finished / Trajan's basin (Salomon et al.) | c. 46 CE / c. 112 – 114 CE | `rm-003` |
+| the Tiber flood under Tiberius and the Senate's debate | 15 CE | `rm-003` |
 
 ## Chronology pins
 
@@ -972,6 +975,7 @@ figure that is on the date line is pinned.
 ```chronology-pins
 rm-001: 1000; 91; 88; 49
 rm-002: 216; 169; 172; 2016
+rm-003: 414; 312; 46; 398
 rm-006: 2200; 950; 1650; 1150; 1700; 1100
 rm-007: 1650; 1150
 rm-008: 900; 700

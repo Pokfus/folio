@@ -51,6 +51,8 @@
         the shaded peninsula; Social War and Lex Roscia in the number section, no population row; Roman citizenship and Cisalpine Gaul linked.
      rm-002 (Apennines): the chain in Rome's story as a table; the Caudine Forks, Cannae, Reate, Saepinum, Amatrice and Norcia as red dots
         on the range; Cannae, the Saepinum order and the 2016 earthquakes in the number section; the Gran Sasso as a 960px picture.
+     rm-003 (Tiber): the river through Rome's history as a table; Monte Fumaiolo, Ostia and Portus as red dots along it; floods, the first
+        aqueduct and the Claudian harbour in the number section; the Ponte Cestio as a 960px picture; Rome's Senate linked.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -699,6 +701,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const apm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-002's map marks Rome, the Caudine Forks, Cannae, Reate, Saepinum, Amatrice and Norcia", ["Rome", "Caudine Forks", "Cannae", "Reate", "Saepinum", "Amatrice", "Norcia"].every((x) => apm.includes(x)), JSON.stringify(apm));
+  await open("rm-003");
+  const Tb = await facts();
+  check("rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE", Tb.label === "The Tiber through Rome's history" && Tb.rows.length === 8 && Tb.rows[0][0] === "414 BCE" && Tb.rows[7][0] === "398 CE" && Tb.cellFn >= 8, JSON.stringify(Tb.rows.map((r) => r[0])));
+  check("rm-003's table links the Aqua Appia, the Campus Martius, Claudius, Ostia and Portus", ["Aqua_Appia", "Campus_Martius", "Claudius", "Ostia_Antica", "Portus"].every((k) => Tb.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Tb.cellLinks));
+  check("rm-003's Senate is Rome's; Roman Italy, Vatican City and water link nothing", Tb.links.includes("Senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Roman_Italy|Vatican_City|Water|Senate)$/.test(s.dataset.k))), JSON.stringify(Tb.links));
+  check("rm-003's number section is the first flood, the first aqueduct, the Claudian harbour and the last flood", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "First flood|First aqueduct|Claudian harbour|Last flood"));
+  check("rm-003 keeps Tacitus on the flood under Tiberius (Annals 1.76)", /swollen by continuous rains/.test(Tb.quote), Tb.quote.slice(0, 60));
+  check("rm-003's picture is the 960px Ponte Cestio", /\/960px-Roma%2C_Tevere_e_Ponte_Cestio/.test(Tb.img), Tb.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const tbm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-003's map marks Rome, Monte Fumaiolo, Ostia and Portus", ["Rome", "Monte Fumaiolo", "Ostia", "Portus"].every((x) => tbm.includes(x)), JSON.stringify(tbm));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
