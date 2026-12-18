@@ -170,6 +170,7 @@
      rm-769 Palmyra: Rome table, tax law, dates-only number section
      rm-770 Judaea: rulers table, Pilate stone, map
      rm-771 Herod the Great: reign table, Herodium, building map
+     rm-818 toga: kinds table, Suetonius quote, Nero statue
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1718,6 +1719,11 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const hrd771Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-771 map marks Jerusalem and the places he built", ["Jerusalem", "Caesarea", "Herodium", "Masada"].every((x) => hrd771Map.includes(x)), JSON.stringify(hrd771Map));
+  await open("rm-818");
+  const tga818 = await facts();
+  check("rm-818 lists five kinds of toga", tga818.label === "The toga's kinds" && tga818.rows.length === 5 && /praetexta/.test(tga818.rows[1][0]) && /chalk/.test(tga818.rows[2][1]), JSON.stringify(tga818.rows));
+  check("rm-818 quotes Augustus on the gowned race", /gentemque togatam/.test(tga818.quote || ""), tga818.quote);
+  check("rm-818 shows the young Nero in a toga", /Statue_of_Nero_as_a_Boy_01/.test(tga818.img || ""), tga818.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
