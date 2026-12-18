@@ -314,6 +314,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | period or event | the collection says | source |
 |---|---|---|
+| Evacuation of Attica | 480 BCE, before Xerxes' army; again 479 BCE, when Mardonius's army crossed into it | Rous's review of Garland (`gr-276`) |
 | Synoecism of Attica | no date: an 8th-century BCE union on one reading, Cleisthenes' reforms of 508/507 BCE on another; both in prose, the line empty | Rönnberg's review of Osborne; Pritchard's review of Anderson (`gr-277`) |
 | Archons chosen by lot | from 487 BCE | Ambrose's review of Braun (`gr-279`) |
 | Areopagus | powers cut by Ephialtes 462/461 BCE; last inscription early 390s CE; perhaps stopped meeting after 396 CE | Carawan 1985; Rohmann 2023 (`gr-280`) |
@@ -1494,6 +1495,7 @@ gr-270: 504
 gr-271: 575; 560
 gr-272: 546
 gr-273: 494; 520
+gr-276: 480; 479
 gr-279: 594; 593; 487
 gr-280: 462; 461
 gr-281: 594; 593

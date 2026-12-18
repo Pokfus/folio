@@ -262,6 +262,8 @@
         Sparta with Plataea, Mantinea, Sphacteria and Leuctra; the 960px hoplite known as Leonidas.
      gr-265 (Peloponnesian League): the league from Tegea to its decay as a table; Argolis and Thebes hand-linked; a number
         section without the undatable century; a plain map, Sparta with its allies; the 960px Laconian bronze warrior.
+     gr-276 (Attica): Attica place by place as a table; a number section for the two evacuations where there was none;
+        ancient Greece, never the modern country or the 2004 Olympics; the region with its places; the 960px coast at Sunium.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1461,6 +1463,15 @@ const srv = http.createServer((rq, rs) => {
   check("gr-265's picture is the 960px thumbnail of the Laconian bronze warrior", /upload\.wikimedia\.org\/.*\/960px-Bronze_warrior_Laconian_from_Sparta_6th_century_BCE_British_Museum\.jpg/.test(plg.img), plg.img);
   const plgLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-265"); return c && c.locator; });
   check("gr-265's map is plain, Sparta with Tegea, Elis, Corinth, Sicyon, Megara, Aegina, Argos and Leuctra", plgLoc && plgLoc.plain === true && plgLoc.name === "Sparta" && ["Tegea", "Elis", "Corinth", "Sicyon", "Megara", "Aegina", "Argos", "Leuctra"].every((n) => plgLoc.also.some((a) => a.name === n)), JSON.stringify(plgLoc));
+  await open("gr-276");
+  const attk = await facts();
+  check("gr-276 has Attica place by place, Pallini first and the Dema wall last", attk.label === "Attica, place by place" && attk.rows.length === 8 && attk.rows[0][0] === "Pallini" && attk.rows[7][0] === "The Dema wall" && attk.cellFn >= 10 && !attk.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(attk.rows.map((r) => r[0])));
+  check("…with Laurion, Salamis, Hymettus, Themistocles, Troezen, Eleusis and Agesilaus linked in its cells", ["Laurion", "Salamis", "Mount_Hymettus", "Themistocles", "Troezen", "Eleusis", "Agesilaus_II"].every((k) => attk.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(attk.cellLinks));
+  check("gr-276's Greece is ancient Greece; the modern country, the Olympic Games, marble, silver and the Great Wall link nothing", attk.links.includes("Greece=Ancient_Greece") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Greece|Olympic_Games|Marble|Silver|Peninsula|Ming_Great_Wall)$/.test(s.dataset.k))), JSON.stringify(attk.links));
+  check("gr-276's number section is the two evacuations, 480 and 479 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Left to Xerxes|Left again"));
+  check("gr-276's picture is the 960px thumbnail of the coast seen from Cape Sounion", /upload\.wikimedia\.org\/.*\/960px-As_seen_from_Cape_Sounion_Greece\.jpg/.test(attk.img), attk.img);
+  const attkLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-276"); return c && c.locator; });
+  check("gr-276's map is the region of Attica with Athens, Eleusis, Salamis, Marathon, Rhamnous, Brauron, Laurion and Cape Sunium", attkLoc && attkLoc.kind === "region" && attkLoc.area && attkLoc.name === "Attica" && ["Athens", "Eleusis", "Salamis", "Marathon", "Rhamnous", "Brauron", "Laurion", "Cape Sunium"].every((n) => attkLoc.also.some((a) => a.name === n)), JSON.stringify(attkLoc && attkLoc.also));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
