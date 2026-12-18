@@ -246,6 +246,8 @@
         the gerousia; a first map, plain red dots at Athens, Megara Hyblaia, Sparta, Gortyn and Thasos; the 960px picture.
      gr-181 (phalanx): the formation from its rise to Raphia as a table; Mantinea in 418 BCE is the battle; a first map, plain
         red dots at Mantinea, Leuctra, Sparta and Thebes; the 960px picture.
+     gr-189 (Corinth): the city from its harbours to Rome as a table; a number section of dates in the background instead of
+        a peak and a population; the Greeks are not today's Greece; Corinth with its harbours, Isthmia and Cape Maleae; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1367,6 +1369,17 @@ const srv = http.createServer((rq, rs) => {
   check("gr-181's first map names Mantinea, Leuctra, Sparta and Thebes", ["Mantinea", "Leuctra", "Sparta", "Thebes"].every((x) => phlxMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(phlxMap));
   const phlxLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-181"); return c && c.locator; });
   check("…all plain red dots: a formation has no subject in gold", phlxLoc && phlxLoc.plain === true && phlxLoc.also.every((a) => !a.role), JSON.stringify(phlxLoc));
+  await open("gr-189");
+  const krnt = await facts();
+  check("gr-189 has Corinth from its harbours to Rome, the two harbours first and the Roman city last", krnt.label === "Corinth, from its harbours to Rome" && krnt.rows.length === 9 && krnt.rows[0][0] === "Two harbours" && krnt.rows[8][0] === "The Roman city" && krnt.cellFn >= 10 && !krnt.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(krnt.rows.map((r) => r[0])));
+  check("…with Cypselus, Corcyra, Periander, Mummius, Polybius and Caesar linked in its cells", ["Cypselus", "Corcyra", "Periander", "Lucius_Mummius_Achaicus", "Polybius", "Julius_Caesar"].every((k) => krnt.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(krnt.cellLinks));
+  check("gr-189's Greeks are not today's Greece, and its Asia, Italy, gold, bronze, clay and water link nothing", !krnt.links.concat(krnt.cellLinks).some((x) => /=(Greece|Asia|Italy|Pottery|Gold|Bronze|Clay|Water)$/.test(x)), JSON.stringify(krnt.cellLinks));
+  check("gr-189's number section is the first settlement, the temple, the razing and the refounding", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "First settled|Temple of Apollo|Razed by Rome|Refounded"));
+  check("gr-189's picture is the 960px thumbnail of the temple of Apollo", /upload\.wikimedia\.org\/.*\/960px-Korinth_BW_2017-10-10_10-58-09\.jpg/.test(krnt.img), krnt.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const krntMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-189's map names Corinth, Lechaeum, Cenchreae, Isthmia and Cape Maleae", ["Corinth", "Lechaeum", "Cenchreae", "Isthmia", "Cape Maleae"].every((x) => krntMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(krntMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);

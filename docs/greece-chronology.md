@@ -242,7 +242,7 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-254`, `gr-259`).
 | Chigi vase | painted c. 650 – 640 BCE; excavated 1882 | Powell's review of Giuliani; Rasmussen 2013 (`gr-185`) |
 | Orthagorids of Sicyon; Cypselids of Corinth | from c. 670 BCE; from c. 655 BCE | Rackham's notes to Aristotle, *Politics* 1315b (`gr-186`, `gr-187`) |
 | Periander | ruled c. 626 – 585 BCE; a lower chronology ends the dynasty c. 550 – 540 BCE | Rackham's note to *Politics* 1284a; Mosshammer's review of Lapini (`gr-188`) |
-| Corinth | Neolithic c. 6500 – 3250 BCE; temple of Apollo c. 560 BCE; razed 146 BCE; refounded 44 BCE | Koursoumis (Odysseus) (`gr-189`) |
+| Corinth | Neolithic c. 6500 – 3250 BCE; temple of Apollo c. 560 BCE; razed 146 BCE; refounded 44 BCE (Strabo 8.6.23 for the razing by Mummius and the refounding by Caesar) | Koursoumis (Odysseus); Strabo (`gr-189`) |
 | Diolkos | built in the 6th century BCE; Roman fleet hauled 102 BCE; Nero's canal 66 – 68 CE | the ministry's Diolkos page; Slane's review of Pettegrew (`gr-190`) |
 | Cleisthenes of Sicyon | ruled c. 600 – 569 BCE; Agariste married c. 575 BCE; the dynasty ended c. 520 – 505 BCE | Parker, *Tyche* 1992 (`gr-191`) |
 | Polycrates | tyrant of Samos 538 – 522 BCE | Viglaki-Sofianou (Odysseus), as `gr-165` (`gr-192`) |
@@ -1421,7 +1421,7 @@ gr-185: 650; 640; 1882
 gr-186: 670; 655
 gr-187: 655
 gr-188: 626; 585
-gr-189: 6500; 3250
+gr-189: 6500; 3250; 560; 146; 44
 gr-190: 102; 66; 68
 gr-191: 600; 569; 575
 gr-192: 538; 522
