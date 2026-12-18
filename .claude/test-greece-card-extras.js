@@ -233,6 +233,8 @@
      gr-105 (Dardanelles): the Hellespont theme by theme as a table, the names to Xerxes' bridges, with source 8 (Strabo on
         Abydos and Sestos) in it; Abydos is not the Egyptian city, and water and horses link nothing; the strait with Troy,
         Sigeion, Abydos and Lampsacus; the 960px picture.
+     gr-115 (depopulation): where people went, region by region, as a table, with source 8 cited at last; the Ionian islands
+        are not the Ionians; a first map, plain red dots at Pylos, Nichoria, Athens and Karphi; a first picture, the peak of Karphi.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1286,6 +1288,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const hlspMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-105's map names the Dardanelles, Troy, Sigeion, Abydos and Lampsacus", ["Dardanelles", "Troy", "Sigeion", "Abydos", "Lampsacus"].every((x) => hlspMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(hlspMap));
+  await open("gr-115");
+  const depo = await facts();
+  check("gr-115 has where people went, region by region, Boeotia to Laconia first and the recovery last", depo.label === "Where people went, region by region" && depo.rows.length === 9 && depo.rows[0][0] === "Boeotia to Laconia" && depo.rows[8][0] === "The recovery" && depo.cellFn >= 11 && !depo.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(depo.rows.map((r) => r[0])));
+  check("…with Messenia, Nichoria, Cyprus and the helots linked in its cells", ["Messenia", "Nichoria", "Cyprus", "Helots"].every((k) => depo.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(depo.cellLinks));
+  check("gr-115's Ionian islands do not open the Ionians", !depo.links.concat(depo.cellLinks).some((x) => /=Ionians$/.test(x)), JSON.stringify(depo.links));
+  check("gr-115's picture is the 960px thumbnail of Karphi", /upload\.wikimedia\.org\/.*\/960px-Karfi-2\.JPG/.test(depo.img), depo.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const depoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-115's map names Pylos, Nichoria, Athens and Karphi", ["Pylos", "Nichoria", "Athens", "Karphi"].every((x) => depoMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(depoMap));
+  const depoLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-115"); return c && c.locator; });
+  check("…all plain red dots: no subject in gold", depoLoc && depoLoc.plain === true && depoLoc.also.every((a) => !a.role), JSON.stringify(depoLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
