@@ -153,6 +153,9 @@
         shrines; the Theogony's c. 700 BCE and the YA novels since 1980 in the number section; Greek, Earth, southern Italy, the Underworld
         and Nysa open their own terms, today's Greece and Italy and the planet link nothing; Eleusis with Locri, Mantinea, Megalopolis,
         Sparta and Aegae; the 960px picture.
+     gr-908 (Prometheus): Prometheus from Hesiod to Frankenstein as a table, with Strabo for Mecone as Sicyon; the Theogony's c. 700 BCE
+        in the number section; the Greek of Greek myth opens ancient Greece; Athens (not a close-up of the Academy) with Sicyon and
+        Aphrodisias; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -910,6 +913,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const persMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-906's map names Eleusis, Locri, Mantinea, Megalopolis, Sparta and Aegae", ["Eleusis", "Locri", "Mantinea", "Megalopolis", "Sparta", "Aegae"].every((x) => persMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(persMap));
+  await open("gr-908");
+  const prom = await facts();
+  check("gr-908 has Prometheus from Hesiod to Frankenstein, the Theogony first and Frankenstein last", prom.label === "Prometheus from Hesiod to Frankenstein" && prom.rows.length === 8 && prom.rows[0][0] === "Theogony 507–520" && prom.rows[7][0] === "Frankenstein" && prom.cellFn >= 10, JSON.stringify(prom.rows.map((r) => r[0])));
+  check("…with Mecone as Sicyon, the fennel stalk and the torch race", prom.rows[1][0] === "Sicyon, once Mecone" && prom.rows[2][1].includes("fennel") && prom.rows[5][1].includes("torch race") && !prom.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify([prom.rows[1][0], prom.rows[5][1]]));
+  check("gr-908's Greek opens ancient Greece; today's Greece links nothing", prom.links.includes("Greek=Ancient_Greece") && !prom.links.concat(prom.cellLinks).some((x) => /=Greece$/.test(x)), JSON.stringify(prom.links));
+  check("gr-908's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-908's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Heracles_freeing_Prometheus/.test(prom.img), prom.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const promMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-908's map names Athens, Sicyon and Aphrodisias", ["Athens", "Sicyon", "Aphrodisias"].every((x) => promMap.includes(x)), JSON.stringify(promMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
