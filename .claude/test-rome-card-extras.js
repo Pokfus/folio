@@ -97,6 +97,7 @@
      rm-224 (Scipio Africanus): a life table from his birth; his birth, Zama and death now in the background; Rome to Zama on the map;
      rm-231 (battle of Zama): the two battle lines as a table; the year alone; Naraggara and Hadrumetum beside Zama;
      rm-234 (Third Punic War): Rome's demands as a table; Carthage, Utica and Lilybaeum on the map; the naval harbour;
+     rm-235 (destruction of Carthage): the last days in Appian as a table; Strabo's quotation unbroken; Carthage and Utica;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1068,6 +1069,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const tpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-234's map marks Carthage, Utica and Lilybaeum", ["Carthage", "Utica", "Lilybaeum"].every((x) => tpMap.includes(x)), JSON.stringify(tpMap));
+  await open("rm-235");
+  const DcV = await facts();
+  check("rm-235 sets out the last days of Carthage as Appian tells them", DcV.label === "The last days, as Appian tells them" && DcV.rows.length === 6 && /six-storey houses/.test(DcV.rows[2][1]) && /50,000 men and women/.test(DcV.rows[4][1]) && /900 Roman deserters/.test(DcV.rows[5][1]) && DcV.cellFn >= 7, JSON.stringify(DcV.rows.map((r) => r[0])));
+  check("rm-235 links the Byrsa and the Cothon; no gold or Libya", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Byrsa", "Cothon"].every((k) => ks.includes(k)) && !ks.some((k) => ["Gold", "Libya"].includes(k)); }), JSON.stringify(DcV.cellLinks));
+  check("rm-235's Strabo quotation is one unbroken passage of the Library's text, and its picture is at 960px", /\/960px-Carthage_Byrsa_2/.test(DcV.img) && await page.evaluate(() => { const q = document.querySelector("#cpgBack .card-quote, #cpgBack .quote"); return !!q && /700,000 inhabitants/.test(q.textContent) && !/…/.test(q.textContent); }), DcV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const dcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-235's map marks Carthage and Utica", ["Carthage", "Utica"].every((x) => dcMap.includes(x)), JSON.stringify(dcMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
