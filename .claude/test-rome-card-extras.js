@@ -153,6 +153,7 @@
      rm-586 Constantinople: ancient voices, Gibbon quote, Troy and Rome
      rm-594 Arch of Constantine: sculpture table, date-only number section
      rm-615 Augustine of Hippo: life table, Confessions 8.12 quote, Milan on the map
+     rm-619 papacy: five bishops, Liber Pontificalis page, Lyons and Serdica
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1576,6 +1577,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const augHippoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-615 map marks Hippo Regius, Thagaste and Milan", ["Hippo Regius", "Thagaste", "Milan"].every((x) => augHippoMap.includes(x)), JSON.stringify(augHippoMap));
+  await open("rm-619");
+  const PapF = await facts();
+  check("rm-619 lists five bishops of Rome from Linus to Gelasius", PapF.label === "Five bishops of Rome" && PapF.rows.length === 5 && /Linus/.test(PapF.rows[0][0]) && /494 CE/.test(PapF.rows[4][1]), JSON.stringify(PapF.rows));
+  check("rm-619 links Lugdunum and Hispania, not Liber or Greece", PapF.links.includes("Lyons=Lugdunum") && PapF.links.includes("Spanish=Hispania") && !/=Liber"|=Ancient_Greece"/.test(JSON.stringify(PapF.links)), JSON.stringify(PapF.links));
+  check("rm-619 shows the Liber Pontificalis page", /Liber_Pontificalis_Linus/.test(PapF.img || ""), PapF.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const papSeeMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-619 map marks Rome, Lyons and Serdica", ["Rome", "Lyons", "Serdica"].every((x) => papSeeMap.includes(x)), JSON.stringify(papSeeMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
