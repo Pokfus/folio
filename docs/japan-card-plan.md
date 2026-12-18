@@ -1286,14 +1286,14 @@ that comes to hand.
 
     jp-801  Japanese economic miracle
     jp-802  1955 System
-    jp-803  Liberal Democratic Party (Japan)
-    jp-804  The Japan Socialist Party and the opposition
+    jp-803  Liberal Democratic Party
+    jp-804  Japan Socialist Party
     jp-805  Anpo protests
-    jp-806  Nobusuke Kishi
-    jp-807  Ikeda Hayato and the Income Doubling Plan
+    jp-806  Kishi Nobusuke
+    jp-807  Income Doubling Plan
     jp-808  Ministry of International Trade and Industry
-    jp-809  The developmental state debate
-    jp-810  Japanese management and lifetime employment
+    jp-809  developmental state
+    jp-810  lifetime employment
     jp-811  Keiretsu
     jp-812  Quality management in Japanese industry
     jp-813  Toyota Production System

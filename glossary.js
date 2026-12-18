@@ -16315,7 +16315,15 @@ window.GLOSSARY = {
 "Kotan_(Ainu)": "",
 "Iomante": "",
 "Kamuy": "",
-"Yukar": ""
+"Yukar": "",
+"Japanese_economic_miracle": "",
+"Japan_Socialist_Party": "",
+"Anpo_protests": "",
+"Nobusuke_Kishi": "",
+"Income_Doubling_Plan": "",
+"Ministry_of_International_Trade_and_Industry": "",
+"Developmental_state": "",
+"Lifetime_employment": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -23995,7 +24003,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Civil_Censorship_Detachment": "1945–1949",
 "Red_Purge": "1949–1951",
 "Reverse_Course": "1947–1952",
-"Kingdom_of_Israel_(Samaria)": "c. 1030 – 720 BCE"
+"Kingdom_of_Israel_(Samaria)": "c. 1030 – 720 BCE",
+"Japanese_economic_miracle": "c. 1955–1973",
+"Japan_Socialist_Party": "1945–1996",
+"Anpo_protests": "1959–1960",
+"Nobusuke_Kishi": "1896–1987",
+"Income_Doubling_Plan": "1960",
+"Ministry_of_International_Trade_and_Industry": "1949–2001"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35168,7 +35182,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kotan_(Ainu)": ["kotan","Kotan"],
 "Iomante": ["iyomante","Iyomante","iomante"],
 "Kamuy": ["kamuy","kamui","Kamui"],
-"Yukar": ["yukar","yukara"]
+"Yukar": ["yukar","yukara"],
+"Japanese_economic_miracle": ["Japanese miracle"],
+"Japan_Socialist_Party": ["Nihon Shakaitō","Nihon Shakaito"],
+"Anpo_protests": ["Anpo struggle","Anpo tōsō","Anpo toso"],
+"Nobusuke_Kishi": ["Kishi Nobusuke","Nobusuke Kishi"],
+"Income_Doubling_Plan": ["National Income Doubling Plan","Income-Doubling Plan"],
+"Ministry_of_International_Trade_and_Industry": ["MITI"],
+"Developmental_state": ["developmental states"],
+"Lifetime_employment": ["shūshin koyō","shushin koyo"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51842,7 +51864,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kotan_(Ainu)": ["practice","history","ainu","hokkaido","village"],
 "Iomante": ["practice","religion","ainu","japan"],
 "Kamuy": ["deity","religion","ainu","japan"],
-"Yukar": ["text","literature","ainu","japan"]
+"Yukar": ["text","literature","ainu","japan"],
+"Japanese_economic_miracle": ["era","history","japan","economy","showa"],
+"Japan_Socialist_Party": ["institution","politics","history","japan","showa"],
+"Anpo_protests": ["event","history","japan","protest","cold war"],
+"Nobusuke_Kishi": ["person","politics","history","japan","showa"],
+"Income_Doubling_Plan": ["event","history","japan","economy","showa"],
+"Ministry_of_International_Trade_and_Industry": ["institution","history","japan","economy","showa"],
+"Developmental_state": ["concept","economy","politics","history"],
+"Lifetime_employment": ["practice","history","japan","labour","economy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
