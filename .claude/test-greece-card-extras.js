@@ -191,6 +191,8 @@
         (the king as principal sacrificer) cited at last; Mycenae in gold with Troy and Athens; the 960px picture.
      gr-946 (Achilles): Achilles in epic and after as a table, Iliad 1 to his cults, with source 9 (his motives) cited at last; cattle
         links nothing; a map at last, Troy in gold with Snake Island (Wikidata Q155868), later thought the White Isle; the 960px picture.
+     gr-949 (Hector): Hector in the Iliad and after as a table, book 6 to his grave at Thebes, with source 5 (his mind) cited at last;
+        Butler's Minerva called Athena; Troy in gold with Thebes; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1100,6 +1102,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const achMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-946's map names Troy and Snake Island", ["Troy", "Snake Island"].every((x) => achMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(achMap));
+  await open("gr-949");
+  const hec = await facts();
+  check("gr-949 has Hector in the Iliad and after, book 6 first and Thebes last", hec.label === "Hector in the Iliad and after" && hec.rows.length === 8 && hec.rows[0][0] === "Iliad 6" && hec.rows[7][0] === "Thebes" && hec.rows[5][0] === "His mind" && hec.cellFn >= 10 && !hec.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(hec.rows.map((r) => r[0])));
+  check("gr-949's background calls the goddess Athena, never Minerva", await page.evaluate(() => { const t = document.querySelector("#cpgBack .abstract").textContent; return t.includes("Athena then takes the shape") && !t.includes("Minerva"); }));
+  check("gr-949's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Hector_Astyanax_MN_Jatta/.test(hec.img), hec.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hecMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-949's map names Troy and Thebes", ["Troy", "Thebes"].every((x) => hecMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(hecMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
