@@ -119,6 +119,7 @@
      rm-370 (Brutus): a life table; a map of Philippi with Rome, Pharsalus, Xanthus and Salamis; Holmes cited; Salamis on Cyprus linked; the coin redated;
      rm-372 (Caesar's will): who it named as a table; a plain map of Rome, Lavicum and Apollonia; Livius cited; no Order of Assassins;
      rm-374 (Second Triumvirate): its course as a table; a plain map of Bononia, Mutina, Tarentum and Rome; Lepidus, Hispania, Africa and the pontifex maximus linked;
+     rm-376 (death of Cicero): his last days by source as a table; Caieta with Formiae, Tusculum and Rome; Perrier's painting; Strachan-Davidson and Lobur cited;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1284,6 +1285,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const trMap2 = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-374 now has a map: Bononia, Mutina, Tarentum and Rome", ["Bononia", "Mutina", "Tarentum", "Rome"].every((x) => trMap2.includes(x)), JSON.stringify(trMap2));
+  await open("rm-376");
+  const CdV = await facts();
+  check("rm-376 sets out Cicero's last days by source", CdV.label === "Cicero’s last days, by source" && CdV.rows.length === 5 && /Tusculum/.test(CdV.rows[0][1]) && /Herennius/.test(CdV.rows[3][1]) && /Laena/.test(CdV.rows[3][1]) && CdV.cellFn >= 9, JSON.stringify(CdV.rows.map((r) => r[0])));
+  check("rm-376 links the proscription and the Rostra; no Starets or Julius Caesar for the young Caesar", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Triumviral_proscription", "Rostra", "Augustus"].every((k) => ks.includes(k)) && !ks.some((k) => ["Starets", "Julius_Caesar"].includes(k)); }), JSON.stringify(CdV.links));
+  check("rm-376's picture is now Perrier's Death of Cicero", /La_Mort_de_Cic%C3%A9ron_-_Fran%C3%A7ois_Perrier/.test(CdV.img), CdV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const cdMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-376's map marks Caieta, Formiae, Tusculum and Rome", ["Caieta", "Formiae", "Tusculum", "Rome"].every((x) => cdMap.includes(x)), JSON.stringify(cdMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
