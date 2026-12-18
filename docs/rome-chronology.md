@@ -981,6 +981,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Tiberius Gracchus: born / at Carthage / quaestor at Numantia | c. 163 BCE / 146 BCE (Perrin's note to Plutarch) / 137 BCE (Mancinus's consulship, Perrin's note) | `rm-281` |
 | Gaius Gracchus: born | c. 154 BCE (Plutarch's 9 years after Tiberius) | `rm-285` |
 | Gaius Marius: second consulship / driven out, returned | 104 BCE (Greenidge's title) / 88 – 87 BCE | `rm-294` |
+| Crassus: born / the Colline Gate / beat Spartacus | c. 115 BCE (Plutarch: over 60 in 54) / 82 BCE (Gardner, 1 November) / 71 BCE (appointed after the consuls of 72, done in six months) | `rm-326` |
 
 ## Chronology pins
 
@@ -1298,7 +1299,7 @@ rm-322: 78; 77
 rm-323: 126; 123; 83; 72; 73
 rm-324: 82; 72
 rm-325: 106; 70; 55; 52; 48
-rm-326: 70; 55; 53
+rm-326: 115; 71; 70; 55; 53
 rm-327: 73; 71
 rm-328: 73; 71
 rm-329: 70

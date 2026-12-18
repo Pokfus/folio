@@ -106,6 +106,7 @@
      rm-294 (Gaius Marius): a life table of the seven consulships; Cereatae with Rome, Numantia and Utica;
      rm-309 (Sulla): a life table of his commands; a new map of Rome, Athens and Puteoli;
      rm-321 (fall of the Republic): the ancient explanations as a table; Rome, Carthage and Actium; Gérôme at 960px;
+     rm-326 (Crassus): a life table from birth to Carrhae; the birth hedged; Rome and Carrhae; the Louvre head at 960px;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1157,6 +1158,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const fallMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-321's map marks Rome, Carthage and Actium", ["Rome", "Carthage", "Actium"].every((x) => fallMap.includes(x)), JSON.stringify(fallMap));
+  await open("rm-326");
+  const CrsV = await facts();
+  check("rm-326's life table opens with Crassus's birth and ends at Carrhae", CrsV.label === "Crassus’s life and offices" && CrsV.rows.length === 7 && CrsV.rows[0][0] === "c. 115 BCE" && /^born/.test(CrsV.rows[0][1]) && /Colline Gate/.test(CrsV.rows[2][1]) && CrsV.rows[6][0] === "53 BCE" && CrsV.cellFn >= 10, JSON.stringify(CrsV.rows.map((r) => r[0])));
+  check("rm-326 links the Roman Republic, Sulla and Hispania; no Republic, Marius_and_Sulla, Spain or gold", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Roman_Republic", "Lucius_Cornelius_Sulla", "Hispania"].every((k) => ks.includes(k)) && !ks.some((k) => ["Republic", "Marius_and_Sulla", "Spain", "Gold"].includes(k)); }), JSON.stringify(CrsV.links));
+  check("rm-326 names 115 and 71 BCE in the background, hedges the birth, and shows the Louvre head at 960px", /\/960px-Head_of_Marcus_Licinius_Crassus/.test(CrsV.img) && await page.evaluate(() => { const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return /about 115 BCE/.test(t) && /71 BCE/.test(t); }) && /c\. 115 BCE/.test(await page.evaluate(() => (document.querySelector("#cpgBack .dt") || {}).textContent || "")), CrsV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const crsMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-326's map marks Rome and Carrhae", ["Rome", "Carrhae"].every((x) => crsMap.includes(x)), JSON.stringify(crsMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
