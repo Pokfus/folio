@@ -230,6 +230,9 @@
      gr-058 (Mycenae): Mycenae age by age as a table, the first rulers to Pausanias, with source 8 cited at last; 80 men to
         Thermopylae in numerals; Perseus hand-linked to the hero; Greece links nothing; Mycenae in gold with Argos, the Heraion,
         Nemea and Tiryns; the 960px picture.
+     gr-105 (Dardanelles): the Hellespont theme by theme as a table, the names to Xerxes' bridges, with source 8 (Strabo on
+        Abydos and Sestos) in it; Abydos is not the Egyptian city, and water and horses link nothing; the strait with Troy,
+        Sigeion, Abydos and Lampsacus; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1273,6 +1276,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const mycnMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-058's map names Mycenae, Argos, the Heraion of Argos, Nemea and Tiryns", ["Mycenae", "Argos", "Heraion of Argos", "Nemea", "Tiryns"].every((x) => mycnMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(mycnMap));
+  await open("gr-105");
+  const hlsp = await facts();
+  check("gr-105 has the Hellespont theme by theme, the names first and Xerxes' bridges last", hlsp.label === "The Hellespont, theme by theme" && hlsp.rows.length === 8 && hlsp.rows[0][0] === "The names" && hlsp.rows[7][0] === "Xerxes' bridges" && hlsp.cellFn >= 10 && !hlsp.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(hlsp.rows.map((r) => r[0])));
+  check("…with the triremes linked and 360 and 314 ships in its last row", hlsp.cellLinks.includes("triremes=Trireme") && /360 and 314/.test(hlsp.rows[7][1]), JSON.stringify(hlsp.cellLinks));
+  check("gr-105's Abydos is not the Egyptian city, and water and horses link nothing", !hlsp.links.concat(hlsp.cellLinks).some((x) => /=(Abydos,_Egypt|Water|Horse)$/.test(x)), JSON.stringify(hlsp.links.concat(hlsp.cellLinks)));
+  check("gr-105's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Container_Ship_South_of_1915/.test(hlsp.img), hlsp.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hlspMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-105's map names the Dardanelles, Troy, Sigeion, Abydos and Lampsacus", ["Dardanelles", "Troy", "Sigeion", "Abydos", "Lampsacus"].every((x) => hlspMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(hlspMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
