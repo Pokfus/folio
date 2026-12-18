@@ -89,6 +89,7 @@
      rm-180 (Roman Italy): Augustus's 11 regions as a table; Rhegium, Ariminum and Corfinium on the map; a map of Augustan Italy;
      rm-182 (Carthaginian empire): its wars for Sicily as a table; Carthage shaded on the borders of 264 BCE, with Lilybaeum, Himera and Syracuse;
      rm-186 (First Punic War): the war year by year as a table; its battles and Carthage on the map; a question apart from rm-199's;
+     rm-209 (Second Punic War): the war year by year as a table; its battles on the map; Rothert's 1906 map of the war;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -986,6 +987,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const fpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-186's map marks Messana, Mylae, Agrigentum, Panormus, Drepana, the Aegates Islands and Carthage", ["Messana", "Mylae", "Agrigentum", "Panormus", "Drepana", "Aegates Islands", "Carthage"].every((x) => fpMap.includes(x)), JSON.stringify(fpMap));
+  await open("rm-209");
+  const SpV = await facts();
+  check("rm-209 sets out the Second Punic War year by year, 219 to 202 BCE", SpV.label === "The war year by year" && SpV.rows.length === 9 && SpV.rows[0][0] === "219 BCE" && SpV.rows[8][0] === "202 BCE" && /Cannae/.test(SpV.rows[3][1]) && /not fought at Zama/.test(SpV.rows[8][1]) && SpV.cellFn >= 9, JSON.stringify(SpV.rows.map((r) => r[0])));
+  check("rm-209 links its battles, Hannibal and the Roman senate; no horse, Senate, Spain or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Battle_of_the_Trebia", "Battle_of_Lake_Trasimene", "Battle_of_Cannae", "Battle_of_the_Metaurus", "Battle_of_Zama", "Hannibal", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Horse", "Senate", "Spain", "Roman_Italy"].includes(k)); }), JSON.stringify(SpV.cellLinks));
+  check("rm-209's picture is Rothert's 1906 map of the war at 960px, not a coin", /\/960px-Rothert%2C_Bd1Bl19K1%2B2/.test(SpV.img), SpV.img);
+  check("rm-209 cites every source, the Hoyos review among them", await page.evaluate(() => !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="6"]')));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const spMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-209's map marks Saguntum, Trebia, Lake Trasimene, Cannae, Capua, Metaurus, Zama, Rome and Carthage", ["Saguntum", "Trebia", "Lake Trasimene", "Cannae", "Capua", "Metaurus", "Zama", "Rome", "Carthage"].every((x) => spMap.includes(x)), JSON.stringify(spMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

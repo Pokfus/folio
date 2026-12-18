@@ -974,6 +974,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Pyrrhus: at Ipsus / king of Epirus / Heraclea / Asculum / in Sicily | 301 BCE / 295 BCE / 280 BCE / 279 BCE / 278 – 276 BCE | `rm-164` |
 | Carthage in Sicily: Dorieus / Himera / treaty / Timoleon / Agathocles / Pyrrhus | c. 510 / 480 / 405 / 345–339 / 311–306 / 278 BCE (Livius) | `rm-182` |
 | First Punic War: Hiero's peace / Acragas / Mylae / Ecnomus / Regulus taken / Drepana | 263 / 261 / 260 / 256 / 255 / 249 BCE (Livius) | `rm-186` |
+| Second Punic War: Alps / Trasimene / Cannae / march on Rome / Metaurus / Spain won / Africa invaded / Zama | 218 / 217 / 216 / 211 / 207 / 206 / 204 / 202 BCE (Dickinson College Commentaries) | `rm-209` |
 
 ## Chronology pins
 
