@@ -70,6 +70,7 @@
      rm-068 (Circus Maximus): the course stage by stage as a table; the great fire replaces the size in the number section; a photograph of
         the valley at 960px; chariot racing linked, chariot, altar and water not; Pliny on Augustus's obelisk replaces a source that cannot be read.
      rm-073: the citizen counts, Servius to Vespasian, and the last Augustan census in the number section;
+     rm-083: the patrician order from Romulus to Claudius, no modern scholar named, Rome's Republic and senate;
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -808,6 +809,13 @@ const srv = http.createServer((rq, rs) => {
   check("rm-073's Republic is the Roman Republic, not the bare word", Cn.links.includes("Republic=Roman_Republic") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => s.dataset.k === "Republic")), JSON.stringify(Cn.links));
   check("rm-073's number section adds the last Augustan census", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Censors from|Augustan census|Last of Augustus|Last lustrum"));
   check("rm-073's picture is the 960px census frieze", /\/960px-Altar_Domitius_Ahenobarbus_Louvre_n3/.test(Cn.img), Cn.img);
+  await open("rm-083");
+  const Pt = await facts();
+  check("rm-083 has the patrician order from Romulus to Claudius", Pt.label === "The patrician order across the centuries" && Pt.rows.length === 7 && /Romulus/.test(Pt.rows[0][0]) && Pt.rows[3][0] === "445 BCE" && Pt.rows[5][0] === "300 BCE" && Pt.rows[6][0] === "Caesar to 48 CE" && Pt.cellFn >= 8, JSON.stringify(Pt.rows.map((r) => r[0])));
+  check("rm-083's table links Romulus, Tullus Hostilius, the Ogulnian law and the three who made new patricians", ["Romulus", "Tullus_Hostilius", "Lex_Ogulnia", "Julius_Caesar", "Augustus", "Claudius"].every((k) => Pt.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Pt.cellLinks));
+  check("rm-083's Republic and senate are Rome's; no caste, no birds", Pt.links.includes("Republic=Roman_Republic") && Pt.links.includes("senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Republic|Senate|Caste_system_in_India|Bird)$/.test(s.dataset.k))), JSON.stringify(Pt.links));
+  check("rm-083's background names no modern scholar", await page.evaluate(() => !/Cornell|Forsythe|Lanfranchi/.test(document.querySelector("#cpgBack .abstract").textContent)));
+  check("rm-083's picture is the 960px Ara Pacis procession", /\/960px-thumbnail\.jpg$/.test(Pt.img) && /Ara_Pacis/.test(Pt.img), Pt.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
