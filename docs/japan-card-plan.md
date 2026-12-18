@@ -1170,117 +1170,117 @@ that comes to hand.
     jp-698  Cabinet Intelligence Bureau
     jp-699  Anti-Comintern Pact
     jp-700  Marco Polo Bridge Incident
-    jp-701  The outbreak of the Second Sino-Japanese War
+    jp-701  Second Sino-Japanese War
     jp-702  National Mobilization Law
     jp-703  Imperial Rule Assistance Association
-    jp-704  The debate about Japanese fascism
-    jp-705  Why the military took control
+    jp-704  emperor-system fascism
+    jp-705  Military Ministers to be Active-duty Officers Rule
 
 ### The Japanese empire — `jp-colonial`
 
-    jp-706  The Japanese colonial empire
+    jp-706  Japanese colonial empire
     jp-707  Taiwan under Japanese rule
-    jp-708  Gotō Shinpei and colonial development
+    jp-708  Gotō Shinpei
     jp-709  Musha Incident
-    jp-710  Taiwan under wartime mobilisation
+    jp-710  kōminka
     jp-711  Korea under Japanese rule
     jp-712  Government-General of Korea
     jp-713  March First Movement
-    jp-714  The cultural rule policy
-    jp-715  The land survey and Korean landholding
-    jp-716  Industrialisation in colonial Korea
-    jp-717  Colonial education in Korea
+    jp-714  Cultural rule
+    jp-715  Land Survey Project
+    jp-716  Nippon Chisso
+    jp-717  Korean Education Ordinance
     jp-718  Sōshi-kaimei
     jp-719  Korean forced labour
-    jp-720  Koreans in wartime Japan
-    jp-721  The Korean independence movement
+    jp-720  Kyōwakai
+    jp-721  Korean independence movement
     jp-722  Karafuto Prefecture
     jp-723  South Seas Mandate
-    jp-724  Japanese emigration and settler communities
+    jp-724  Japanese diaspora
     jp-725  Japanese settlement in Manchuria
-    jp-726  The Manchukuo economy
-    jp-727  The argument about colonial development
-    jp-728  The stalemate in China
+    jp-726  economy of Manchukuo
+    jp-727  colonial modernity
+    jp-728  Battle of Wuhan
     jp-729  Battle of Shanghai
     jp-730  Nanjing Massacre
-    jp-731  The evidence and the range of estimates for Nanjing
+    jp-731  Nanking Safety Zone
     jp-732  Three Alls Policy
     jp-733  Unit 731
-    jp-734  Chemical and biological warfare in China
+    jp-734  Ōkunoshima
     jp-735  Comfort women
-    jp-736  The comfort women system and the argument about it
+    jp-736  Asian Women's Fund
     jp-737  Japanese war crimes
-    jp-738  Prisoners of war under Japanese control
+    jp-738  Burma Railway
     jp-739  Greater East Asia Co-Prosperity Sphere
-    jp-740  What the empire was and what it claimed to be
+    jp-740  Hakkō ichiu
 
 ### The war and its end — `jp-war`
 
-    jp-741  The road to war with the West
-    jp-742  The southern advance and French Indochina
-    jp-743  The oil embargo and Japan's dilemma
-    jp-744  The decision for war
-    jp-745  Hideki Tojo
+    jp-741  Tripartite Pact
+    jp-742  Nanshin-ron
+    jp-743  ABCD encirclement
+    jp-744  Hull note
+    jp-745  Tōjō Hideki
     jp-746  Attack on Pearl Harbor
-    jp-747  The Japanese offensive of 1941–1942
+    jp-747  Southern Operation
     jp-748  Fall of Singapore
-    jp-749  The Japanese occupation of Southeast Asia
+    jp-749  Japanese occupation of Southeast Asia
     jp-750  Battle of Midway
-    jp-751  The turn of the Pacific war
+    jp-751  Absolute National Defence Sphere
     jp-752  Guadalcanal campaign
-    jp-753  The Japanese war economy
-    jp-754  Wartime mobilisation of Japanese society
-    jp-755  Women and the wartime home front
-    jp-756  Rationing and daily life in wartime Japan
-    jp-757  Japanese wartime propaganda
-    jp-758  Student mobilisation and the last drafts
+    jp-753  Ministry of Munitions
+    jp-754  Tonarigumi
+    jp-755  Greater Japan Women’s Association
+    jp-756  Food Control Act
+    jp-757  National Spiritual Mobilization Movement
+    jp-758  Gakuto shutsujin
     jp-759  Battle of Leyte Gulf
-    jp-760  Kamikaze attacks
+    jp-760  Kamikaze
     jp-761  Battle of Iwo Jima
     jp-762  Battle of Okinawa
-    jp-763  Civilian deaths on Okinawa
-    jp-764  The firebombing of Japanese cities
+    jp-763  Himeyuri students
+    jp-764  Air raids on Japan
     jp-765  Bombing of Tokyo
-    jp-766  The Japanese leadership and the question of surrender
+    jp-766  Supreme Council for the Direction of the War
     jp-767  Atomic bombings of Hiroshima and Nagasaki
-    jp-768  The Soviet invasion of Manchuria
+    jp-768  Soviet invasion of Manchuria
     jp-769  Jewel Voice Broadcast
-    jp-770  Japan's war dead and the cost of the war
+    jp-770  National Memorial Ceremony for the War Dead
 
 ## Postwar Japan
 
 ### The Occupation — `jp-occupation`
 
     jp-771  Occupation of Japan
-    jp-772  Douglas MacArthur and SCAP
-    jp-773  The surrender and the arrival of the Occupation
-    jp-774  The decision to keep the emperor
+    jp-772  Douglas MacArthur
+    jp-773  Japanese Instrument of Surrender
+    jp-774  symbol emperor system
     jp-775  Humanity Declaration
     jp-776  International Military Tribunal for the Far East
-    jp-777  The Tokyo trial and its critics
-    jp-778  The purge of wartime leaders
-    jp-779  Demilitarisation
+    jp-777  Radhabinod Pal
+    jp-778  Occupation purge
+    jp-779  Shinto Directive
     jp-780  Constitution of Japan
     jp-781  Article 9 of the Japanese Constitution
-    jp-782  How the postwar constitution was written
+    jp-782  MacArthur draft
     jp-783  Japanese land reform
-    jp-784  The dissolution of the zaibatsu
-    jp-785  Labour and the Occupation
-    jp-786  Women's suffrage and the postwar reforms
-    jp-787  Education reform under the Occupation
-    jp-788  Censorship under the Occupation
+    jp-784  Holding Company Liquidation Commission
+    jp-785  Trade Union Law
+    jp-786  Women’s suffrage in Japan
+    jp-787  Fundamental Law of Education
+    jp-788  Civil Censorship Detachment
     jp-789  Reverse Course
-    jp-790  The Red Purge
-    jp-791  The Dodge Line
-    jp-792  The Korean War and the Japanese economy
-    jp-793  The National Police Reserve and the Self-Defense Forces
+    jp-790  Red Purge
+    jp-791  Dodge Line
+    jp-792  special procurements
+    jp-793  National Police Reserve
     jp-794  Treaty of San Francisco
     jp-795  Treaty of Mutual Cooperation and Security
-    jp-796  Repatriation and the returnees
-    jp-797  Postwar hunger and the black market
-    jp-798  Hiroshima and Nagasaki after 1945
-    jp-799  Hibakusha
-    jp-800  What the Occupation changed and what it left
+    jp-796  hikiagesha
+    jp-797  yami-ichi
+    jp-798  Atomic Bomb Casualty Commission
+    jp-799  hibakusha
+    jp-800  San Francisco System
 
 ### The economic miracle — `jp-miracle`
 

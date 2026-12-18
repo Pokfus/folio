@@ -9975,6 +9975,28 @@
    },
    "cards": 1
   },
+  "pl:q2038907": {
+   "name": "Battle of Wuhan",
+   "kind": "site",
+   "sub": "battle",
+   "qid": "Q2038907",
+   "at": [
+    114.267,
+    30.5667
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Battle of Wuhan",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q178561"
+    ],
+    "via": "title",
+    "km": 4.3
+   },
+   "cards": 1
+  },
   "pl:q2046019": {
    "name": "Padre Island",
    "kind": "island",
