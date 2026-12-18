@@ -787,5 +787,15 @@
   "jp-987": ["アニメ", "Anime"],
   "jp-988": ["宮崎駿", "Miyazaki Hayao"],
   "jp-989": ["漫画", "Manga"],
-  "jp-990": ["日本建築", "Nihon kenchiku"]
+  "jp-990": ["日本建築", "Nihon kenchiku"],
+  "jp-991": ["民家", "minka"],
+  "jp-992": ["日本庭園", "nihon teien"],
+  "jp-993": ["陶磁器", "tōjiki"],
+  "jp-994": ["漆器", "shikki"],
+  "jp-995": ["着物", "kimono"],
+  "jp-996": ["日本刀", "nihontō"],
+  "jp-997": ["和食", "washoku"],
+  "jp-998": ["武道", "budō"],
+  "jp-999": ["相撲", "sumō"],
+  "jp-1000": ["日本人論", "Nihonjinron"]
 }

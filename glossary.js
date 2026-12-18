@@ -16482,7 +16482,17 @@ window.GLOSSARY = {
 "Anime": "",
 "Hayao_Miyazaki": "",
 "Manga": "",
-"Japanese_architecture": ""
+"Japanese_architecture": "",
+"Minka": "",
+"Japanese_garden": "",
+"Japanese_pottery_and_porcelain": "",
+"Japanese_lacquerware": "",
+"Kimono": "",
+"Japanese_sword": "",
+"Japanese_cuisine": "",
+"Japanese_martial_arts": "",
+"Sumo": "",
+"Nihonjinron": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -35582,7 +35592,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Anime": ["anime"],
 "Hayao_Miyazaki": ["Miyazaki Hayao"],
 "Manga": ["manga"],
-"Japanese_architecture": ["Japanese architecture"]
+"Japanese_architecture": ["Japanese architecture"],
+"Minka": ["minka","Japanese farmhouse"],
+"Japanese_garden": ["Japanese gardens","nihon teien"],
+"Japanese_pottery_and_porcelain": ["Japanese pottery","Japanese porcelain","Japanese ceramics"],
+"Japanese_lacquerware": ["Japanese lacquer","maki-e","makie","shikki"],
+"Kimono": ["kimono","kimonos"],
+"Japanese_sword": ["nihontō","nihonto","Japanese swords"],
+"Japanese_cuisine": ["washoku","Washoku","Japanese food"],
+"Japanese_martial_arts": ["budō","budo","Japanese martial art"],
+"Sumo": ["sumo","Sumō","sumō","sumo wrestling"],
+"Nihonjinron": ["nihonjinron","Nihonjin-ron"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52426,7 +52446,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Anime": ["industry","art","film","japan"],
 "Hayao_Miyazaki": ["person","film","art","japan"],
 "Manga": ["culture","art","japan"],
-"Japanese_architecture": ["culture","architecture","japan"]
+"Japanese_architecture": ["culture","architecture","japan"],
+"Minka": ["building","architecture","history","japan"],
+"Japanese_garden": ["practice","art","history","japan"],
+"Japanese_pottery_and_porcelain": ["object","art","history","japan"],
+"Japanese_lacquerware": ["object","art","history","japan"],
+"Kimono": ["object","culture","history","japan"],
+"Japanese_sword": ["object","warfare","history","japan"],
+"Japanese_cuisine": ["culture","food","history","japan"],
+"Japanese_martial_arts": ["practice","sport","history","japan"],
+"Sumo": ["practice","sport","history","japan"],
+"Nihonjinron": ["concept","history","japan","society","nationalism"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

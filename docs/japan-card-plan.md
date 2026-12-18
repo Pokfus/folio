@@ -1494,13 +1494,13 @@ that comes to hand.
     jp-988  Hayao Miyazaki
     jp-989  Manga
     jp-990  Japanese architecture
-    jp-991  The traditional Japanese house
+    jp-991  Minka
     jp-992  Japanese garden
     jp-993  Japanese pottery and porcelain
-    jp-994  Japanese lacquerware and metalwork
-    jp-995  Japanese textiles and dyeing
+    jp-994  Japanese lacquerware
+    jp-995  Kimono
     jp-996  Japanese sword
     jp-997  Japanese cuisine
     jp-998  Japanese martial arts
     jp-999  Sumo
-    jp-1000 What "Japan" has been made to mean
+    jp-1000 Nihonjinron
