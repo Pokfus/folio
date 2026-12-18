@@ -75,6 +75,7 @@
      rm-088: the Forum through the ages, landfill to 1803, the Capitol and the Rostra linked;
      rm-092: the consulship from tradition to empire, the Republic, senate, tribunes and Spain linked to Rome's;
      rm-095: the lictors by office, the 12s as numerals, no iron or Minoan double axe;
+     rm-103: the tribunate from secession to empire, Ceres, the Republic and the Senate linked;
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -846,6 +847,11 @@ const srv = http.createServer((rq, rs) => {
   check("rm-095's table links the dictator, master of the horse, praetor, proconsul, Ulpian, quaestor, tribunes and aediles", ["Roman_dictator", "Magister_equitum", "Praetor", "Proconsul", "Ulpian", "Quaestor", "Tribune_of_the_plebs", "Aedile"].every((k) => Fs.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Fs.cellLinks));
   check("rm-095's iron and double axe link nothing, and its twelves are numerals", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Iron|Labrys)$/.test(s.dataset.k)) && !/twelve/.test(document.querySelector("#cpgBack .abstract").textContent)));
   check("rm-095's picture is the 960px Osimo relief", /\/960px-Osimo%2C_municipio/.test(Fs.img), Fs.img);
+  await open("rm-103");
+  const Tb = await facts();
+  check("rm-103 has the tribunate from the secession to Augustus", Tb.label === "The tribunate from secession to empire" && Tb.rows.length === 8 && Tb.rows[0][0] === "494 BCE, by tradition" && Tb.rows[4][0] === "133 BCE" && /Augustus/.test(Tb.rows[7][0]) && Tb.cellFn >= 8, JSON.stringify(Tb.rows.map((r) => r[0])));
+  check("rm-103's table links the secession, the Second Punic War, Tiberius Gracchus, Sulla, Pompey, Augustus and the tribunician power", ["Secessio_plebis", "Second_Punic_War", "Tiberius_Gracchus", "Lucius_Cornelius_Sulla", "Pompey", "Augustus", "Tribunicia_potestas"].every((k) => Tb.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Tb.cellLinks));
+  check("rm-103's Ceres, Republic and Senate are linked to Rome's", Tb.links.includes("Ceres=Ceres_(mythology)") && Tb.links.includes("Republic=Roman_Republic") && Tb.links.includes("Senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Republic|Senate)$/.test(s.dataset.k))), JSON.stringify(Tb.links));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
