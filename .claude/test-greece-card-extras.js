@@ -149,6 +149,10 @@
      gr-905 (Mount Olympus): Olympus, rock and heaven as a table, the foot to Homer; the national park's 1938 in the number section;
         the gods open the Twelve Olympians and endemic opens endemism; Olympus in gold with Elassona, Oiti, Parnassus and Athos; the
         960px picture.
+     gr-906 (Persephone): Persephone in poem and cult as a table, Hesiod to the grave poems, with Pausanias for her Peloponnesian
+        shrines; the Theogony's c. 700 BCE and the YA novels since 1980 in the number section; Greek, Earth, southern Italy, the Underworld
+        and Nysa open their own terms, today's Greece and Italy and the planet link nothing; Eleusis with Locri, Mantinea, Megalopolis,
+        Sparta and Aegae; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -895,6 +899,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const olymMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-905's map names Mount Olympus, Elassona, Mount Oeta, Mount Parnassus and Mount Athos", ["Mount Olympus", "Elassona", "Mount Oeta", "Mount Parnassus", "Mount Athos"].every((x) => olymMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(olymMap));
+  await open("gr-906");
+  const pers = await facts();
+  check("gr-906 has Persephone in poem and cult, Hesiod first and the grave poems last", pers.label === "Persephone in poem and cult" && pers.rows.length === 8 && pers.rows[0][0] === "Hesiod, Theogony" && pers.rows[7][0] === "Grave poems" && pers.cellFn >= 8, JSON.stringify(pers.rows.map((r) => r[0])));
+  check("…with the narcissus, the Locri plaques and the Saviour Maid", pers.rows[1][1].includes("narcissus") && pers.rows[5][1].includes("plaques") && pers.rows[6][1].includes("Saviour Maid") && !pers.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify([pers.rows[1][1], pers.rows[6][1]]));
+  check("gr-906's Greek, Earth, southern Italy, Underworld and Nysa open their terms; Greece, Italy and Earth the planet link nothing", ["Greek=Ancient_Greece", "Earth=Gaia", "southern Italy=Magna_Graecia", "Underworld=Greek_underworld", "Nysa=Nysa_(mythology)"].every((x) => pers.links.includes(x)) && !pers.links.concat(pers.cellLinks).some((x) => /=(Greece|Italy|Earth|Joan_of_Arc)$/.test(x)), JSON.stringify(pers.links));
+  check("gr-906's number section is the Theogony and the YA novels", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony|YA novels"));
+  check("gr-906's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Hades_abducting_Persephone/.test(pers.img), pers.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const persMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-906's map names Eleusis, Locri, Mantinea, Megalopolis, Sparta and Aegae", ["Eleusis", "Locri", "Mantinea", "Megalopolis", "Sparta", "Aegae"].every((x) => persMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(persMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);

@@ -1104,6 +1104,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Mount Olympus: national park | 1938 CE | Tzortzaki, Vokou and Halley, “Campanula lingulata Populations on Mt. Olympus,” 2017 (`gr-905`) |
 | Twelve Olympians: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-904`) |
 | Persephone: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-906`) |
+| Persephone: YA novels; Locri plaques; her shrines | since 1980 CE more than 100 YA novels; the Locri plaques first half of the 5th century BCE | Neal on Salcedo González, BMCR 2025.12.25; Barringer on Sourvinou-Inwood, BMCR 1992.04.14; Pausanias 3.13.2, 8.9.2, 8.31.1 (`gr-906`) |
 | Prometheus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-908`) |
 | narthex: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-909`) |
 | Pandora: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-910`) |
@@ -2013,7 +2014,7 @@ gr-902: 1400; 1200; 700; 415
 gr-903: 1400; 1200; 700
 gr-904: 700
 gr-905: 1938
-gr-906: 700
+gr-906: 700; 1980
 gr-908: 700
 gr-909: 700
 gr-910: 700
