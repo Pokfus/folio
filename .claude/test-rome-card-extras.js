@@ -92,6 +92,7 @@
      rm-209 (Second Punic War): the war year by year as a table; its battles on the map; Rothert's 1906 map of the war;
      rm-211 (Hannibal's crossing of the Alps): Polybius's measured march as a table; New Carthage, Emporium and two proposed passes on the map;
      rm-212 (war elephant): six battles as a table; Heraclea to Raphia on the map; a Carthaginian elephant shekel;
+     rm-218 (Battle of Cannae): the toll in Polybius and Livy as a table; the year alone in the number section; Canusium, Venusia, Tarentum and Capua round Cannae;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1017,6 +1018,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const elMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-212's map marks Heraclea, Raphia, Trebia, Metaurus, Zama, Thapsus and Rome", ["Heraclea", "Raphia", "Trebia", "Metaurus", "Zama", "Thapsus", "Rome"].every((x) => elMap.includes(x)), JSON.stringify(elMap));
+  await open("rm-218");
+  const CnV = await facts();
+  check("rm-218 sets the toll in Polybius and Livy side by side", CnV.label === "The toll in Polybius and Livy" && CnV.rows.length === 4 && /about 70,000/.test(CnV.rows[0][1]) && /45,500 foot and 2,700 horse/.test(CnV.rows[0][2]) && /8,000/.test(CnV.rows[3][2]) && CnV.cellFn >= 8, JSON.stringify(CnV.rows.map((r) => r[0])));
+  check("rm-218's number section prints the year alone, no modern calendar day and no place row", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /216 BCE/.test(t) && !/August/.test(t) && !/Location/.test(t); }));
+  check("rm-218 links the Roman senate; not the later Paullus, the scholar Varro, horse, Spain, Libya or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ks.includes("Roman_Senate") && !ks.some((k) => ["Lucius_Aemilius_Paullus_Macedonicus", "Marcus_Terentius_Varro", "Senate", "Horse", "Spain", "Libya", "Roman_Italy"].includes(k)); }), JSON.stringify(CnV.cellLinks));
+  check("rm-218's engraving of the field is at 960px", /\/960px-Punti_storici/.test(CnV.img), CnV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const cnMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-218's map marks Cannae, Canusium, Venusia, Tarentum and Capua", ["Cannae", "Canusium", "Venusia", "Tarentum", "Capua"].every((x) => cnMap.includes(x)), JSON.stringify(cnMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
