@@ -7795,138 +7795,6 @@ body[data-theme="academy"] .placard{ border-radius:2px; font-family:var(--displa
 body[data-theme="academy"] .msn-chip{ border-radius:2px; }
 body[data-theme="academy"] .faq-q{ font-family:var(--display); font-variant:small-caps; letter-spacing:.02em; }
 
-/* ================= MARBLE — classical antiquity: white marble, bronze, inscriptions ================= */
-/* tokens (light: gallery marble + bronze) */
-body[data-theme="marble"]{
-  --paper:#F2F0EA; --paper-2:#E5E1D6; --card:#FAF8F3;
-  --ink:#262420; --ink-soft:#5B5449; --ink-faint:#97907E; --rule:#D8D3C5;
-  --indigo:#8C6A3F; --indigo-bright:#A9834E; --indigo-wash:#EEE7D7; --ochre:#A98235;
-  --zh:#7E2F27; --zh-wash:#F1DFDA; --geo:#6D7C4E; --good:#537A44;
-  --serif:"Folio Script Sans","Cormorant Garamond",Georgia,serif; --display:"Folio Script Sans","Cinzel","Trajan Pro",Georgia,serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-}
-/* tokens (night: black basalt + gold leaf) */
-body[data-theme="marble"].night{
-  --paper:#141311; --paper-2:#0D0C0A; --card:#1D1B17;
-  --ink:#EBE4D2; --ink-soft:#B4AB96; --ink-faint:#7E7663; --rule:#36322A;
-  --indigo:#C9A45B; --indigo-bright:#E3BE72; --indigo-wash:#2B2417; --ochre:#B08C3F;
-  --zh:#C25B4C; --zh-wash:#3B221C; --geo:#8B9A66; --good:#7EA35B;
-}
-/* ambient: faint fluted-column stripes (static) */
-body[data-theme="marble"]::before{
-  background:
-    repeating-linear-gradient(90deg, transparent 0 62px, rgba(72,63,48,.05) 62px 64px, rgba(255,255,255,.65) 64px 66px, transparent 66px 128px),
-    linear-gradient(180deg,#EDEAE1,#F2F0EA 42%);
-  opacity:1; filter:none;
-}
-body[data-theme="marble"].night::before{
-  background:
-    repeating-linear-gradient(90deg, transparent 0 62px, rgba(0,0,0,.55) 62px 64px, rgba(255,255,255,.05) 64px 66px, transparent 66px 128px),
-    linear-gradient(180deg,#191712,#141311 46%);
-}
-/* type: Cormorant body at 16px, incised Trajan-style capitals */
-body[data-theme="marble"]{ font-size:calc(16px * var(--fs)); }
-body[data-theme="marble"] .page-head h1,
-body[data-theme="marble"] .review-title h2,
-body[data-theme="marble"] .collection-title,
-body[data-theme="marble"] .brand .mark,
-body[data-theme="marble"] .gt-title{
-  font-family:var(--display); text-transform:uppercase; letter-spacing:.1em;
-  text-shadow:0 1px 0 rgba(255,255,255,.8), 0 -1px 0 rgba(0,0,0,.18);
-}
-body[data-theme="marble"].night .page-head h1,
-body[data-theme="marble"].night .review-title h2,
-body[data-theme="marble"].night .collection-title,
-body[data-theme="marble"].night .brand .mark,
-body[data-theme="marble"].night .gt-title{
-  text-shadow:0 1px 0 rgba(0,0,0,.85), 0 -1px 0 rgba(255,255,255,.14);
-}
-/* topbar = architrave */
-body[data-theme="marble"] .topbar{ backdrop-filter:none; background:var(--paper); border-bottom:4px double color-mix(in srgb,var(--ink) 45%, transparent); box-shadow:none; }
-body[data-theme="marble"] .brand .mark{ letter-spacing:.2em; }
-body[data-theme="marble"] .brand .tag{ font-family:var(--serif); font-style:italic; }
-body[data-theme="marble"] .tab{ font-family:var(--display); text-transform:uppercase; letter-spacing:.12em; font-size:calc(11.5px * var(--fs)); font-weight:600; border-radius:0; }
-body[data-theme="marble"] .tab .ink{ background:var(--indigo); }
-/* page head: incised title, double-rule + fleuron ornament */
-body[data-theme="marble"] .page-head h1{ font-weight:700; letter-spacing:.14em; }
-body[data-theme="marble"] .eyebrow{ color:var(--indigo); letter-spacing:.24em; }
-body[data-theme="marble"] .page-head p{ font-size:1.06em; }
-body[data-theme="marble"] .page-head::after{
-  content:"\2767"; position:static; display:block; width:100%; height:auto; margin-top:12px;
-  text-align:center; font-size:calc(14px * var(--fs)); line-height:1; color:var(--indigo);
-  background:
-    linear-gradient(var(--rule),var(--rule)) 0 5px/42% 1px no-repeat,
-    linear-gradient(var(--rule),var(--rule)) 100% 5px/42% 1px no-repeat,
-    linear-gradient(var(--rule),var(--rule)) 0 8px/42% 1px no-repeat,
-    linear-gradient(var(--rule),var(--rule)) 100% 8px/42% 1px no-repeat;
-}
-/* stone slabs: near-zero radius, edge bevel, faint diagonal marble veining */
-body[data-theme="marble"] .study-card,
-body[data-theme="marble"] .msn-card,
-body[data-theme="marble"] .collection,
-body[data-theme="marble"] .banner,
-body[data-theme="marble"] .gloss-win{
-  border:1px solid var(--rule); border-radius:2px;
-  background:
-    linear-gradient(104deg, transparent 42%, rgba(120,111,92,.05) 43%, transparent 46%),
-    linear-gradient(76deg, transparent 63%, rgba(120,111,92,.04) 64%, transparent 68%),
-    linear-gradient(118deg, transparent 21%, rgba(148,138,114,.05) 22%, transparent 25%),
-    var(--card);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.75), inset 0 -1px 0 rgba(0,0,0,.1), 0 2px 6px rgba(40,34,24,.08);
-}
-body[data-theme="marble"].night .study-card,
-body[data-theme="marble"].night .msn-card,
-body[data-theme="marble"].night .collection,
-body[data-theme="marble"].night .banner,
-body[data-theme="marble"].night .gloss-win{
-  background:
-    linear-gradient(104deg, transparent 42%, rgba(235,228,210,.04) 43%, transparent 46%),
-    linear-gradient(76deg, transparent 63%, rgba(235,228,210,.03) 64%, transparent 68%),
-    var(--card);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.07), inset 0 -1px 0 rgba(0,0,0,.55), 0 3px 8px rgba(0,0,0,.45);
-}
-/* banner = museum pedestal plaque (bronze fillet + stepped plinth below) */
-body[data-theme="marble"] .banner{ border-left:4px solid var(--tile); box-shadow: inset 0 1px 0 rgba(255,255,255,.75), inset 0 -1px 0 rgba(0,0,0,.1), 0 6px 0 -2px var(--paper-2), 0 7px 0 -1px var(--rule); }
-body[data-theme="marble"].night .banner{ box-shadow: inset 0 1px 0 rgba(255,255,255,.07), inset 0 -1px 0 rgba(0,0,0,.55), 0 6px 0 -2px var(--paper-2), 0 7px 0 -1px var(--rule); }
-/* buttons = chiseled bronze plaques */
-body[data-theme="marble"] .btn{
-  border-radius:0; font-family:var(--display); text-transform:uppercase; letter-spacing:.09em; font-size:calc(12.5px * var(--fs)); font-weight:600;
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.3), inset 0 -1px 0 rgba(0,0,0,.22), 0 2px 0 rgba(40,34,24,.16);
-  transition: box-shadow .15s ease, background .15s ease;
-}
-body[data-theme="marble"] .btn:active{ box-shadow: inset 0 2px 3px rgba(0,0,0,.25); }
-body[data-theme="marble"] .grades .grade{
-  border-radius:0; font-family:var(--display); text-transform:uppercase; letter-spacing:.07em; font-size:calc(13px * var(--fs));
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.35), inset 0 -1px 0 rgba(0,0,0,.18);
-}
-/* game tiles = inscription tablets (unplayed stays quiet marble) */
-body[data-theme="marble"] .game-tile{ border-radius:0; }
-body[data-theme="marble"] .game-tile:not(.done):not(.won){
-  border:1px solid var(--rule);
-  background:
-    linear-gradient(104deg, transparent 40%, rgba(120,111,92,.05) 41%, transparent 44%),
-    linear-gradient(70deg, transparent 66%, rgba(148,138,114,.045) 67%, transparent 70%),
-    var(--card);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.7), inset 0 -1px 0 rgba(0,0,0,.1);
-}
-body[data-theme="marble"].night .game-tile:not(.done):not(.won){
-  background: linear-gradient(104deg, transparent 40%, rgba(235,228,210,.04) 41%, transparent 44%), var(--card);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.06), inset 0 -1px 0 rgba(0,0,0,.5);
-}
-body[data-theme="marble"] .gt-sub{ font-family:var(--serif); font-style:italic; font-size:1.05em; }
-/* collections: plain stone — a quiet wash of the collection hue (the meander frieze band was removed on request) */
-body[data-theme="marble"] .collection-deco{
-  background:linear-gradient(105deg, color-mix(in srgb,var(--coll-bg) 14%, var(--card)), var(--card) 66%);
-  -webkit-mask:none; mask:none;
-}
-body[data-theme="marble"] .pill.soon{ border-radius:0; letter-spacing:.06em; }
-body[data-theme="marble"] .node{ border-radius:0; }
-/* glossary popups, xp bar, epigraph */
-body[data-theme="marble"] .gloss-bar{ font-family:var(--display); text-transform:uppercase; letter-spacing:.09em; font-size:calc(12px * var(--fs)); background:var(--paper-2); border-bottom:1px solid var(--rule); }
-body[data-theme="marble"] .xp .xp-track{ border-radius:0; box-shadow:inset 0 1px 2px rgba(0,0,0,.14); }
-body[data-theme="marble"] .xp .xp-fill{ border-radius:0; background:linear-gradient(180deg,var(--indigo-bright),var(--indigo)); }
-body[data-theme="marble"] .daily-quote{ font-family:var(--serif); font-style:italic; font-size:1.08em; }
-
 /* ---- GAZETTE — 1940s newspaper press: black on newsprint grey, one rubber-stamp red ---- */
 body[data-theme="gazette"]{
   --paper:#DAD8CF; --paper-2:#CBC9BF; --card:#E8E6DE;
@@ -8057,7 +7925,6 @@ body[data-theme="gazette"] .coll-ic{ color:var(--ink); }
 .theme-opt[data-theme="synth"] .theme-name{font-family:"Sora",sans-serif;}
 .theme-opt[data-theme="arcade"] .theme-name{font-family:"Press Start 2P",monospace; font-size:calc(10px * var(--fs)); font-weight:400; line-height:1.4;}
 .theme-opt[data-theme="academy"] .theme-name{font-family:"EB Garamond",Georgia,serif; font-variant:small-caps;}
-.theme-opt[data-theme="marble"] .theme-name{font-family:"Cinzel",Georgia,serif; font-size:calc(13.5px * var(--fs)); letter-spacing:.08em; text-transform:uppercase;}
 .theme-opt[data-theme="gazette"] .theme-name{font-family:"Oswald","Arial Narrow",sans-serif; text-transform:uppercase; letter-spacing:.04em;}
 .theme-tag{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint);}
 /* mini mockup: the theme's paper with a title bar, two text lines and an accent dot */
@@ -8095,7 +7962,6 @@ body[data-theme="gazette"] .coll-ic{ color:var(--ink); }
   .theme-opt .theme-mock{height:38px;}
   .theme-opt .theme-name{font-size:calc(12.5px * var(--fs)); max-width:100%; overflow-wrap:anywhere;}
   .theme-opt[data-theme="arcade"] .theme-name{font-size:calc(8.5px * var(--fs));}
-  .theme-opt[data-theme="marble"] .theme-name{font-size:calc(11px * var(--fs)); letter-spacing:.05em;}
   .theme-opt .theme-tag{display:none;}
   .theme-opt.theme-locked .theme-tag{display:block; font-size:calc(8px * var(--fs));}
   .narr-grid{grid-template-columns:1fr;}
@@ -9157,6 +9023,10 @@ body.night .bk-prose .bk-fig img{filter:brightness(.86); background:#f6f2ea;} /*
    Bloodstone, Carnelian, all inspired by the look and feel of their gemstones. Make each theme feel
    unique in colors, shapes, etc."
 
+   FIVE OF THE STONES ARE GONE (2026-12-18, on request): Ruby, Jade, Amethyst, Aquamarine and Carnelian were
+   removed, with Marble from the block above. Their readings are kept below as history; a reader who wore
+   one falls through the `THEMES` whitelist in `applyTheme` to `folio`. Do not reintroduce them.
+
    WHAT A THEME IS HERE is settled by the six above and is not re-argued: a full set of custom properties
    for light and for night, ALL OF THEM HEX (the canvas globe parses and blends them — see the golden rule
    in CLAUDE.md), plus whatever type, corner and ambient rules give it a character. So each stone below is
@@ -9234,83 +9104,12 @@ body[data-theme="diamond"].night::before{
   background:radial-gradient(120% 90% at 50% -10%, #18202A 0%, #10161C 48%, #0B0F13 100%);
 }
 
-/* ---------- RUBY ---------- */
-body[data-theme="ruby"]{
-  --paper:#FCF6F4; --paper-2:#F3E4E0; --card:#FFFBFA;
-  --ink:#241417; --ink-soft:#5E4046; --ink-faint:#9C7A7E; --rule:#E6D0CC;
-  --indigo:#9B1B30; --indigo-bright:#BC2841; --indigo-wash:#F7E3E5; --ochre:#A8722C;
-  --zh:#8E2033; --zh-wash:#F5E0E2; --geo:#7A5C6A; --good:#4F7A4A;
-  --serif:"Folio Script Sans","EB Garamond",Georgia,serif; --display:"Folio Script Sans","Cormorant Garamond",Georgia,serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-}
-body[data-theme="ruby"].night{
-  --paper:#180B0E; --paper-2:#100609; --card:#221114;
-  --ink:#F6E7E9; --ink-soft:#C3A3A8; --ink-faint:#8C6C71; --rule:#3B2126;
-  --indigo:#E2566E; --indigo-bright:#F4788C; --indigo-wash:#33161C; --ochre:#C9974A;
-  --zh:#E86A7C; --zh-wash:#38181E; --geo:#B08FA0; --good:#7FB073;
-}
-body[data-theme="ruby"]{ font-size:calc(16.5px * var(--fs)); }
-body[data-theme="ruby"] .page-head h1, body[data-theme="ruby"] .brand .mark,
-body[data-theme="ruby"] .collection-title, body[data-theme="ruby"] .banner h2{
-  font-family:var(--display); font-weight:600; letter-spacing:.005em;
-}
-body[data-theme="ruby"] .card, body[data-theme="ruby"] .collection,
-body[data-theme="ruby"] .study-card, body[data-theme="ruby"] .banner{
-  border-radius:14px; box-shadow:0 10px 30px color-mix(in srgb,#9B1B30 12%, transparent);
-}
-/* the ground: the deep glow at the heart of a cut ruby */
-body[data-theme="ruby"]::before{
-  background:radial-gradient(130% 100% at 50% 0%, #FFFAF9 0%, #F8EAE7 55%, #F0DAD6 100%);
-  opacity:1; filter:none;
-}
-body[data-theme="ruby"].night::before{
-  background:radial-gradient(130% 100% at 50% 0%, #2A1116 0%, #180A0D 55%, #0E0507 100%);
-}
-
 /* ---------- OPALITE — RETIRED Sep 2026: IT IS THE DEFAULT NOW ----------
    On request, the Opalite theme replaced the default and took its name, so its tokens live in `:root` /
    `body.night` at the top of this file and its signature treatments sit beside them under
    `body[data-theme="folio"]`. There is no `opalite` id left in `THEMES`, so a reader who was wearing it
    falls through the whitelist in `applyTheme` to `folio` and sees the same thing they always did.
    Do NOT re-add a gemstone block here under that name: two blocks would then define one palette. */
-
-/* ---------- JADE ---------- */
-body[data-theme="jade"]{
-  --paper:#F3F7F2; --paper-2:#E2ECE1; --card:#FAFCF9;
-  --ink:#17231C; --ink-soft:#42574A; --ink-faint:#7E9184; --rule:#D0DED0;
-  --indigo:#2E7A63; --indigo-bright:#3D977B; --indigo-wash:#E1F0EA; --ochre:#A8823C;
-  --zh:#9C4A3C; --zh-wash:#F2E2DE; --geo:#4F7F6B; --good:#3E8055;
-  --serif:"Folio Script Sans","Spectral",Georgia,serif; --display:"Folio Script Sans","Spectral",Georgia,serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-}
-body[data-theme="jade"].night{
-  --paper:#0E1512; --paper-2:#080D0B; --card:#15211B;
-  --ink:#E6F1E9; --ink-soft:#A6BCAF; --ink-faint:#748A7D; --rule:#26372E;
-  --indigo:#6BC3A2; --indigo-bright:#8BDCBB; --indigo-wash:#15291F; --ochre:#C7A455;
-  --zh:#D4796A; --zh-wash:#2C1B18; --geo:#7FB29A; --good:#77B98B;
-}
-/* THE STEPPED INNER RULE stands for the relief a jade carver leaves — a second hairline set in from the
-   border, which is a box-shadow inset rather than a second element */
-body[data-theme="jade"] .card, body[data-theme="jade"] .collection,
-body[data-theme="jade"] .study-card, body[data-theme="jade"] .banner{
-  border-radius:6px;
-  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--indigo) 10%, transparent),
-             inset 0 0 0 5px color-mix(in srgb,var(--card) 100%, transparent),
-             inset 0 0 0 6px color-mix(in srgb,var(--indigo) 16%, transparent),
-             var(--shadow-sm);
-}
-body[data-theme="jade"] .card, body[data-theme="jade"] .collection,
-body[data-theme="jade"] .study-card, body[data-theme="jade"] .banner{padding-block:calc(10px + .4em);}
-body[data-theme="jade"] .page-head h1, body[data-theme="jade"] .brand .mark{
-  font-family:var(--display); font-weight:600; letter-spacing:.02em;
-}
-body[data-theme="jade"]::before{
-  background:linear-gradient(180deg,#EEF5EE 0%, #F3F7F2 40%, #E9F1E8 100%);
-  opacity:1; filter:none;
-}
-body[data-theme="jade"].night::before{
-  background:linear-gradient(180deg,#111A15 0%, #0E1512 45%, #0A100D 100%);
-}
 
 /* ---------- EMERALD ---------- */
 body[data-theme="emerald"]{
@@ -9380,73 +9179,6 @@ body[data-theme="amber"].night::before{
   background:radial-gradient(120% 100% at 50% 0%, #2A1D07 0%, #170F03 55%, #0D0902 100%);
 }
 
-/* ---------- AMETHYST ---------- */
-body[data-theme="amethyst"]{
-  --paper:#F8F5FC; --paper-2:#EDE5F6; --card:#FDFBFF;
-  --ink:#1C1526; --ink-soft:#4C3F63; --ink-faint:#8E82A4; --rule:#E0D6EE;
-  --indigo:#6B44A0; --indigo-bright:#8459C0; --indigo-wash:#EEE6F9; --ochre:#93743E;
-  --zh:#A63C6B; --zh-wash:#F5E1EA; --geo:#5B6FA8; --good:#4B8368;
-  --serif:"Folio Script Sans","Cormorant Garamond",Georgia,serif; --display:"Folio Script Sans","Sora",system-ui,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-}
-body[data-theme="amethyst"].night{
-  --paper:#140F1E; --paper-2:#0D0914; --card:#1E1729;
-  --ink:#F0EAFA; --ink-soft:#B7ACCD; --ink-faint:#877CA0; --rule:#332A46;
-  --indigo:#B18BE8; --indigo-bright:#C9A9F7; --indigo-wash:#241A38; --ochre:#C0A05E;
-  --zh:#DC7BA6; --zh-wash:#2E1826; --geo:#8C9DDA; --good:#74B694;
-}
-/* ONE CLIPPED FACET rather than Diamond's two — a crystal point, not a cut stone */
-body[data-theme="amethyst"] .card, body[data-theme="amethyst"] .collection,
-body[data-theme="amethyst"] .study-card, body[data-theme="amethyst"] .banner,
-body[data-theme="amethyst"] .game-tile{
-  border-radius:0; clip-path:polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
-}
-body[data-theme="amethyst"] .btn, body[data-theme="amethyst"] .grade{border-radius:4px;}
-body[data-theme="amethyst"] .page-head h1, body[data-theme="amethyst"] .brand .mark{
-  font-family:var(--display); font-weight:600; letter-spacing:0;
-}
-/* the banding a cut amethyst shows: pale at the base, deep at the tip */
-body[data-theme="amethyst"]::before{
-  background:linear-gradient(180deg,#EFE7FA 0%, #F8F5FC 45%, #FBFAFE 100%);
-  opacity:1; filter:none;
-}
-body[data-theme="amethyst"].night::before{
-  background:linear-gradient(180deg,#241A38 0%, #150F20 48%, #0C0812 100%);
-}
-
-/* ---------- AQUAMARINE ---------- */
-body[data-theme="aquamarine"]{
-  --paper:#F2FAFB; --paper-2:#DFF0F3; --card:#FBFEFE;
-  --ink:#0E1D21; --ink-soft:#3B565C; --ink-faint:#7A9299; --rule:#CBE2E7;
-  --indigo:#0E7490; --indigo-bright:#1793B3; --indigo-wash:#DEF0F5; --ochre:#8A7A46;
-  --zh:#A2444A; --zh-wash:#F3E1E2; --geo:#3E9E9E; --good:#328672;
-  --serif:"Folio Script Sans","Newsreader",Georgia,serif; --display:"Folio Script Sans","Space Grotesk",system-ui,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Nunito Sans",system-ui,sans-serif;
-}
-body[data-theme="aquamarine"].night{
-  --paper:#08171B; --paper-2:#040F12; --card:#0F2329;
-  --ink:#E3F4F7; --ink-soft:#9FBEC5; --ink-faint:#6D8C94; --rule:#1D3A42;
-  --indigo:#4FC2E0; --indigo-bright:#78DBF4; --indigo-wash:#0E2C36; --ochre:#C0AC65;
-  --zh:#E0787E; --zh-wash:#2B1618; --geo:#6FC9C9; --good:#65BFA4;
-}
-/* the lightest of the ten: thin rules, wide tracking, and a horizon on the ground */
-body[data-theme="aquamarine"] .card, body[data-theme="aquamarine"] .collection,
-body[data-theme="aquamarine"] .study-card, body[data-theme="aquamarine"] .banner,
-body[data-theme="aquamarine"] .game-tile, body[data-theme="aquamarine"] .placard{
-  border-radius:12px; box-shadow:0 6px 20px color-mix(in srgb,#0E7490 10%, transparent);
-}
-body[data-theme="aquamarine"] .page-head h1, body[data-theme="aquamarine"] .brand .mark{
-  font-family:var(--display); font-weight:500; letter-spacing:.03em;
-}
-body[data-theme="aquamarine"] .eyebrow, body[data-theme="aquamarine"] .section-label{letter-spacing:.24em;}
-body[data-theme="aquamarine"]::before{
-  background:linear-gradient(180deg,#EAF7FA 0%, #F5FCFD 46%, #E3F2F5 100%);
-  opacity:1; filter:none;
-}
-body[data-theme="aquamarine"].night::before{
-  background:linear-gradient(180deg,#0C2229 0%, #08171B 50%, #040E11 100%);
-}
-
 /* ---------- BLOODSTONE ---------- */
 body[data-theme="bloodstone"]{
   --paper:#EFF3EE; --paper-2:#DDE5DC; --card:#F7FAF6;
@@ -9481,37 +9213,6 @@ body[data-theme="bloodstone"].night::before{
   background:linear-gradient(150deg,#0E150F 0%, #0A0F0B 60%, #060907 100%);
 }
 
-/* ---------- CARNELIAN ---------- */
-body[data-theme="carnelian"]{
-  --paper:#FDF3EC; --paper-2:#F5E2D5; --card:#FFF9F4;
-  --ink:#26160E; --ink-soft:#5C3F2C; --ink-faint:#A08165; --rule:#EAD4C2;
-  --indigo:#B4471F; --indigo-bright:#D25A2B; --indigo-wash:#FAE5D9; --ochre:#8A5A2B;
-  --zh:#9B3520; --zh-wash:#F6DED4; --geo:#7A6440; --good:#6F7A34;
-  --serif:"Folio Script Sans","Newsreader",Georgia,serif; --display:"Folio Script Sans","Oswald",system-ui,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-}
-body[data-theme="carnelian"].night{
-  --paper:#190E07; --paper-2:#100804; --card:#241408;
-  --ink:#F9E9DC; --ink-soft:#CCA98D; --ink-faint:#997B60; --rule:#3D2617;
-  --indigo:#EE8452; --indigo-bright:#FFA274; --indigo-wash:#361B0D; --ochre:#CE9450;
-  --zh:#E97455; --zh-wash:#331A11; --geo:#B59A5E; --good:#A5B25C;
-}
-/* BANDED, which is what tells a carnelian from a plain orange stone: the ground is laid in broad soft
-   bands rather than one wash. Corners are a middling radius — warmer than Bloodstone, harder than Amber. */
-body[data-theme="carnelian"] .card, body[data-theme="carnelian"] .collection,
-body[data-theme="carnelian"] .study-card, body[data-theme="carnelian"] .banner,
-body[data-theme="carnelian"] .game-tile, body[data-theme="carnelian"] .placard{border-radius:8px;}
-body[data-theme="carnelian"] .page-head h1, body[data-theme="carnelian"] .brand .mark{
-  font-family:var(--display); font-weight:500; text-transform:uppercase; letter-spacing:.05em;
-}
-body[data-theme="carnelian"]::before{
-  background:repeating-linear-gradient(172deg,#FDF3EC 0 46px, #F9EADF 46px 76px, #FBEFE6 76px 118px);
-  opacity:1; filter:none;
-}
-body[data-theme="carnelian"].night::before{
-  background:repeating-linear-gradient(172deg,#190E07 0 46px, #21130A 46px 76px, #1C1008 76px 118px);
-}
-
 /* ---------- EACH STONE'S COLLECTION BANNER ----------
    THE BASE `.collection-deco` IS A STRONG WASH — the collection's hue at 46% to 76% — and every theme on
    the site overrides it, which is not decoration but a legibility requirement: the row's own quiet text
@@ -9529,20 +9230,6 @@ body[data-theme="diamond"] .collection-deco{
 body[data-theme="diamond"].night .collection-deco{
   background:linear-gradient(112deg, color-mix(in srgb,var(--coll-bg) 34%, var(--card)) 0%, var(--card) 50%),
              linear-gradient(112deg, transparent 54%, color-mix(in srgb,#FFFFFF 14%, transparent) 56%, transparent 60%);
-}
-/* Ruby: the glow sits in the corner the title starts from and falls away, as light does in a cut stone */
-body[data-theme="ruby"] .collection-deco{
-  background:radial-gradient(120% 160% at 0% 0%, color-mix(in srgb,var(--coll-bg) 20%, var(--card)) 0%, var(--card) 62%);
-}
-body[data-theme="ruby"].night .collection-deco{
-  background:radial-gradient(120% 160% at 0% 0%, color-mix(in srgb,var(--coll-bg) 40%, var(--card)) 0%, var(--card) 66%);
-}
-/* Jade: a carved band down the leading edge, the rest left as stone */
-body[data-theme="jade"] .collection-deco{
-  background:linear-gradient(90deg, color-mix(in srgb,var(--coll-bg) 30%, var(--card)) 0 6px, color-mix(in srgb,var(--coll-bg) 9%, var(--card)) 6px 100%);
-}
-body[data-theme="jade"].night .collection-deco{
-  background:linear-gradient(90deg, color-mix(in srgb,var(--coll-bg) 55%, var(--card)) 0 6px, color-mix(in srgb,var(--coll-bg) 22%, var(--card)) 6px 100%);
 }
 /* Emerald: the STEP CUT again — the hue in flat rectangular steps down the leading edge rather than a
    gradient, since a step cut has no curved facets anywhere on it */
@@ -9567,20 +9254,6 @@ body[data-theme="amber"] .collection-deco{
 body[data-theme="amber"].night .collection-deco{
   background:radial-gradient(140% 200% at 12% 0%, color-mix(in srgb,var(--coll-bg) 42%, var(--card)) 0%, var(--card) 74%);
 }
-/* Amethyst: banded from the base up, pale to deep, the way a crystal is */
-body[data-theme="amethyst"] .collection-deco{
-  background:linear-gradient(180deg, var(--card) 0%, color-mix(in srgb,var(--coll-bg) 18%, var(--card)) 100%);
-}
-body[data-theme="amethyst"].night .collection-deco{
-  background:linear-gradient(180deg, var(--card) 0%, color-mix(in srgb,var(--coll-bg) 42%, var(--card)) 100%);
-}
-/* Aquamarine: a horizon — the hue lying along the bottom edge like water under a pale sky */
-body[data-theme="aquamarine"] .collection-deco{
-  background:linear-gradient(180deg, var(--card) 52%, color-mix(in srgb,var(--coll-bg) 16%, var(--card)) 100%);
-}
-body[data-theme="aquamarine"].night .collection-deco{
-  background:linear-gradient(180deg, var(--card) 48%, color-mix(in srgb,var(--coll-bg) 38%, var(--card)) 100%);
-}
 /* Bloodstone: FLECKED, not washed. The stone is dark green with the colour in specks, so the hue appears
    as one small mark at the trailing edge and nowhere else — the most restrained of the ten by design. */
 body[data-theme="bloodstone"] .collection-deco{
@@ -9588,17 +9261,6 @@ body[data-theme="bloodstone"] .collection-deco{
 }
 body[data-theme="bloodstone"].night .collection-deco{
   background:linear-gradient(90deg, var(--card) 0 calc(100% - 54px), color-mix(in srgb,var(--coll-bg) 52%, var(--card)) calc(100% - 54px) 100%);
-}
-/* Carnelian: the banding the stone is named for, laid across the row at a shallow angle */
-body[data-theme="carnelian"] .collection-deco{
-  background:repeating-linear-gradient(168deg,
-    color-mix(in srgb,var(--coll-bg) 15%, var(--card)) 0 14px,
-    color-mix(in srgb,var(--coll-bg) 7%, var(--card)) 14px 30px);
-}
-body[data-theme="carnelian"].night .collection-deco{
-  background:repeating-linear-gradient(168deg,
-    color-mix(in srgb,var(--coll-bg) 36%, var(--card)) 0 14px,
-    color-mix(in srgb,var(--coll-bg) 18%, var(--card)) 14px 30px);
 }
 
 /* THE FIRST-SESSION PAGE AS AN INTRODUCTION (Dec 2026, on request — see PAGES.order). One column, phone
@@ -10217,28 +9879,16 @@ body[data-theme="arcade"] .page .rv-banner, body[data-theme="arcade"] .page .rv-
 body[data-theme="arcade"].night .page .rv-banner, body[data-theme="arcade"].night .page .rv-banner:hover{--sky:#093C72; --sky-2:#04182E; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="academy"] .page .rv-banner, body[data-theme="academy"] .page .rv-banner:hover{--sky:#6A1E2D; --sky-2:#16305B; --sky-rose:#F2B8C2; --sky-blue:#A9C2EE; --sky-green:#9CD3A2; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="academy"].night .page .rv-banner, body[data-theme="academy"].night .page .rv-banner:hover{--sky:#4A1520; --sky-2:#0E1B33; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="marble"] .page .rv-banner, body[data-theme="marble"] .page .rv-banner:hover{--sky:#5C452B; --sky-2:#2F2316; --sky-rose:#F2B9A8; --sky-blue:#B9CCF5; --sky-green:#B7D99A; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="marble"].night .page .rv-banner, body[data-theme="marble"].night .page .rv-banner:hover{--sky:#3B2C1B; --sky-2:#18110A; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="gazette"] .page .rv-banner, body[data-theme="gazette"] .page .rv-banner:hover{--sky:#2B2A26; --sky-2:#121210; --sky-rose:#FF9483; --sky-blue:#B4C6F0; --sky-green:#9CD49E; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="gazette"].night .page .rv-banner, body[data-theme="gazette"].night .page .rv-banner:hover{--sky:#22211E; --sky-2:#0B0B0A; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="diamond"] .page .rv-banner, body[data-theme="diamond"] .page .rv-banner:hover{--sky:#22557A; --sky-2:#0F2A3F; --sky-rose:#F6B5B0; --sky-blue:#A8D8F7; --sky-green:#93DDB8; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="diamond"].night .page .rv-banner, body[data-theme="diamond"].night .page .rv-banner:hover{--sky:#183E5B; --sky-2:#091A28; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="ruby"] .page .rv-banner, body[data-theme="ruby"] .page .rv-banner:hover{--sky:#7E1528; --sky-2:#3E0912; --sky-rose:#FFB3BF; --sky-blue:#B9C8FF; --sky-green:#A6DCA0; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="ruby"].night .page .rv-banner, body[data-theme="ruby"].night .page .rv-banner:hover{--sky:#5C0F1D; --sky-2:#24050B; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="jade"] .page .rv-banner, body[data-theme="jade"] .page .rv-banner:hover{--sky:#21614E; --sky-2:#0E3027; --sky-rose:#F5B6A8; --sky-blue:#A9C8FF; --sky-green:#C9E7A3; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="jade"].night .page .rv-banner, body[data-theme="jade"].night .page .rv-banner:hover{--sky:#174838; --sky-2:#081D17; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="emerald"] .page .rv-banner, body[data-theme="emerald"] .page .rv-banner:hover{--sky:#0C5E40; --sky-2:#04301F; --sky-rose:#F7B3A9; --sky-blue:#A9C8FF; --sky-green:#A7E8B5; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="emerald"].night .page .rv-banner, body[data-theme="emerald"].night .page .rv-banner:hover{--sky:#084731; --sky-2:#021A11; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="amber"] .page .rv-banner, body[data-theme="amber"] .page .rv-banner:hover{--sky:#7C4B10; --sky-2:#3D2406; --sky-rose:#FFB89A; --sky-blue:#B9CCFF; --sky-green:#C9DC8C; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="amber"].night .page .rv-banner, body[data-theme="amber"].night .page .rv-banner:hover{--sky:#5C380C; --sky-2:#231503; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="amethyst"] .page .rv-banner, body[data-theme="amethyst"] .page .rv-banner:hover{--sky:#53308A; --sky-2:#2A1647; --sky-rose:#F7B3D2; --sky-blue:#D2B8FA; --sky-green:#9CDDBE; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="amethyst"].night .page .rv-banner, body[data-theme="amethyst"].night .page .rv-banner:hover{--sky:#3C2264; --sky-2:#170C2A; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="aquamarine"] .page .rv-banner, body[data-theme="aquamarine"] .page .rv-banner:hover{--sky:#0C5F76; --sky-2:#05303D; --sky-rose:#F7B5B9; --sky-blue:#A9D2FF; --sky-green:#95E3C8; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="aquamarine"].night .page .rv-banner, body[data-theme="aquamarine"].night .page .rv-banner:hover{--sky:#08475A; --sky-2:#031B23; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="bloodstone"] .page .rv-banner, body[data-theme="bloodstone"] .page .rv-banner:hover{--sky:#25503E; --sky-2:#10261C; --sky-rose:#FF9C91; --sky-blue:#A9C4FF; --sky-green:#A9DF9A; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="bloodstone"].night .page .rv-banner, body[data-theme="bloodstone"].night .page .rv-banner:hover{--sky:#1B3B2D; --sky-2:#09150F; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="carnelian"] .page .rv-banner, body[data-theme="carnelian"] .page .rv-banner:hover{--sky:#8E3615; --sky-2:#481907; --sky-rose:#FFC0A4; --sky-blue:#BFD0FF; --sky-green:#CCDB8E; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="carnelian"].night .page .rv-banner, body[data-theme="carnelian"].night .page .rv-banner:hover{--sky:#682710; --sky-2:#290D03; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 .rv-banner .body{flex:1; min-width:0;}
 /* the eyebrow is GREY (Oct 2026, on request) — at .62 it still clears 4.5:1 on the gradient's lighter end */
 .rv-banner .hero-eyebrow{display:block; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.16em; text-transform:uppercase; font-weight:600; color:rgba(242,243,255,.62);}

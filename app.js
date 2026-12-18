@@ -23264,8 +23264,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the twenty families already loaded are more than ten themes need to sound different from each other.
      THE GEMSTONES ARE COLLECTIBLE LIKE THE REST — `COLLECTIBLE_THEMES` is `THEMES` minus folio, so they
      join the chest pool by being in this list and nothing else had to change. */
-  const THEMES = ["folio", "synth", "arcade", "academy", "marble", "gazette",
-    "diamond", "ruby", "jade", "emerald", "amber", "amethyst", "aquamarine", "bloodstone", "carnelian"];
+  /* NINE SINCE 2026-12-18 — Marble, Ruby, Jade, Amethyst, Aquamarine and Carnelian were REMOVED on request.
+     Nothing migrates: a reader wearing one falls through the whitelist in `applyTheme` to `folio`, and a stale
+     id in the owned-themes register is inert. Do not reintroduce them. */
+  const THEMES = ["folio", "synth", "arcade", "academy", "gazette",
+    "diamond", "emerald", "amber", "bloodstone"];
   /* id, name, one-line description, and the three colours the tiny mockup is drawn in. It lives beside
      THEMES rather than in PAGES.settings because three places read it now — the picker, the chest reveal
      and the admin Themes tab — and a second copy is how a theme comes to be named two different things. */
@@ -23276,20 +23279,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ["synth", "Synth", "Neon", "#7C2DFF", "#FF2D7A", "#F2EEFB"],
     ["arcade", "Arcade", "16-bit console", "#0968C4", "#C98E06", "#EDF3F7"],
     ["academy", "Academy", "Formal faculty", "#16305B", "#8E2233", "#F5F0E4"],
-    ["marble", "Marble", "Marble &amp; bronze", "#8C6A3F", "#7E2F27", "#F2F0EA"],
     ["gazette", "Gazette", "1940s newsprint", "#1D1C1A", "#B5271D", "#DAD8CF"],
-    /* The ten stones. The three colours are the specimen's own — accent, secondary, paper — and are read
+    /* The stones. The three colours are the specimen's own — accent, secondary, paper — and are read
        off each theme's tokens rather than invented here, so the little mockup in the picker really is a
        swatch of the theme it names. */
     ["diamond", "Diamond", "Colourless brilliance", "#2C6E9B", "#7A8794", "#FBFCFD"],
-    ["ruby", "Ruby", "Pigeon's blood", "#9B1B30", "#C6803A", "#FCF6F4"],
-    ["jade", "Jade", "Carved nephrite", "#2E7A63", "#A8823C", "#F3F7F2"],
     ["emerald", "Emerald", "Step-cut green", "#0F6B4B", "#B08A2E", "#F2F7F3"],
     ["amber", "Amber", "Fossil resin", "#A9691A", "#7A5426", "#FBF4E7"],
-    ["amethyst", "Amethyst", "Violet quartz", "#6B44A0", "#8E6BB8", "#F8F5FC"],
-    ["aquamarine", "Aquamarine", "Sea-pale beryl", "#0E7490", "#3E9E9E", "#F2FAFB"],
     ["bloodstone", "Bloodstone", "Heliotrope, flecked", "#2A5741", "#A62B22", "#EFF3EE"],
-    ["carnelian", "Carnelian", "Banded chalcedony", "#B4471F", "#8A5A2B", "#FDF3EC"],
   ];
   const THEME_BY_ID = {};
   THEME_OPTS.forEach((t) => { THEME_BY_ID[t[0]] = t; });
@@ -61405,7 +61402,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     function adminRenderThemes() {
       const items = root.querySelector("#adminListItems"), countEl = root.querySelector("#adminListCount");
-      const owned = ownedThemes(), have = THEMES.filter(themeUnlocked).length;
+      const have = THEMES.filter(themeUnlocked).length;
       if (countEl) countEl.textContent = THEMES.length + " themes \u00b7 " + COLLECTIBLE_THEMES.length + " from chests";
       if (_themeRows === null && !_themeErr && !_themeLoading && supaLoggedIn()) {
         _themeLoading = true;
@@ -61439,7 +61436,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       else note = "Counted over " + total + " account" + (total === 1 ? "" : "s") + ". This is what each account WEARS \u2014 how many readers have unlocked a theme without wearing it is in their own progress, which row-level security keeps private, and no figure for it is guessed at here.";
       items.innerHTML =
         '<div class="dsh-wrap">' +
-          '<div class="dsh-lede">Six themes. One is everyone\'s and the other five come out of chests, one in every ' +
+          '<div class="dsh-lede">' + THEMES.length + ' themes. One is everyone\'s and the other ' + COLLECTIBLE_THEMES.length + ' come out of chests, one in every ' +
             THEME_EVERY + " chests opened while any are still locked \u2014 so a reader collects them at roughly the rate they collect artefacts. A theme is also how an account looks to its friends, which is why the usage figures below are worth having.</div>" +
           '<div class="dsh-grid">' +
             '<section class="dsh-card"><div class="dsh-head"><h3>Worn by</h3><span class="dsh-sub">From the account database</span></div>' +
@@ -61449,7 +61446,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             '<section class="dsh-card"><div class="dsh-head"><h3>On this device</h3><span class="dsh-sub">' + have + " of " + THEMES.length + " unlocked</span></div>" +
               '<div class="dsh-tiles">' +
                 '<div class="dsh-tile"><b>' + have + '</b><span>Unlocked here</span></div>' +
-                '<div class="dsh-tile"><b>' + (COLLECTIBLE_THEMES.length - Object.keys(owned).length) + '</b><span>Still to find</span></div>' +
+                '<div class="dsh-tile"><b>' + lockedThemes().length + '</b><span>Still to find</span></div>' +
                 '<div class="dsh-tile"><b>' + esc(themeName((S.settings && S.settings.theme) || "folio")) + '</b><span>Wearing now</span></div>' +
                 '<div class="dsh-tile"><b>' + (S.chestsOpened | 0) + '</b><span>Chests opened</span></div>' +
               "</div>" +
