@@ -264,6 +264,8 @@
         section without the undatable century; a plain map, Sparta with its allies; the 960px Laconian bronze warrior.
      gr-276 (Attica): Attica place by place as a table; a number section for the two evacuations where there was none;
         ancient Greece, never the modern country or the 2004 Olympics; the region with its places; the 960px coast at Sunium.
+     gr-283 (Draco): his laws as later Athens knew them as a table; the Cylonian affair opens Cylon; a number section of
+        sourced years (Cylon, the laws, Solon) for the unsourced birth and death; Athens, Mytilene and Gortyn; the 960px engraving.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1472,6 +1474,15 @@ const srv = http.createServer((rq, rs) => {
   check("gr-276's picture is the 960px thumbnail of the coast seen from Cape Sounion", /upload\.wikimedia\.org\/.*\/960px-As_seen_from_Cape_Sounion_Greece\.jpg/.test(attk.img), attk.img);
   const attkLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-276"); return c && c.locator; });
   check("gr-276's map is the region of Attica with Athens, Eleusis, Salamis, Marathon, Rhamnous, Brauron, Laurion and Cape Sunium", attkLoc && attkLoc.kind === "region" && attkLoc.area && attkLoc.name === "Attica" && ["Athens", "Eleusis", "Salamis", "Marathon", "Rhamnous", "Brauron", "Laurion", "Cape Sunium"].every((n) => attkLoc.also.some((a) => a.name === n)), JSON.stringify(attkLoc && attkLoc.also));
+  await open("gr-283");
+  const drac = await facts();
+  check("gr-283 has Draco's laws as later Athens knew them, the coup first and Solon's additions last", drac.label === "Draco's laws, as later Athens knew them" && drac.rows.length === 8 && drac.rows[0][0] === "The coup" && drac.rows[7][0] === "Solon's additions" && drac.cellFn >= 9 && !drac.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(drac.rows.map((r) => r[0])));
+  check("…with Cylon and Solon linked in its cells", ["Cylon", "Solon"].every((k) => drac.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(drac.cellLinks));
+  check("gr-283's Cylonian affair opens Cylon", drac.links.includes("Cylonian affair=Cylon"), JSON.stringify(drac.links));
+  check("gr-283's number section is Cylon's coup, the laws and Solon's laws", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Cylon's coup|Laws given|Solon's laws"));
+  check("gr-283's picture is the 960px thumbnail of the engraving of 1833", /upload\.wikimedia\.org\/.*\/960px-Draco_engraving_from_1833_%28cropped%29_1_1\.jpg/.test(drac.img), drac.img);
+  const dracLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-283"); return c && c.locator; });
+  check("gr-283's map is Athens with Mytilene and Gortyn", dracLoc && dracLoc.name === "Athens" && ["Mytilene", "Gortyn"].every((n) => dracLoc.also.some((a) => a.name === n)), JSON.stringify(dracLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);

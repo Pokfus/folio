@@ -318,7 +318,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Synoecism of Attica | no date: an 8th-century BCE union on one reading, Cleisthenes' reforms of 508/507 BCE on another; both in prose, the line empty | Rönnberg's review of Osborne; Pritchard's review of Anderson (`gr-277`) |
 | Archons chosen by lot | from 487 BCE | Ambrose's review of Braun (`gr-279`) |
 | Areopagus | powers cut by Ephialtes 462/461 BCE; last inscription early 390s CE; perhaps stopped meeting after 396 CE | Carawan 1985; Rohmann 2023 (`gr-280`) |
-| Cylon | Olympic victor 640 BCE; coup attempt 636 BCE | Rhodes's review of Sève; Papakonstantinou's review of Gagarin (`gr-282`). The old "c. 632" rested on a translator's note to Pausanias and is not used |
+| Cylon | Olympic victor 640 BCE; coup attempt 636 BCE | Rhodes's review of Sève; Papakonstantinou's review of Gagarin (`gr-282`, `gr-283`). The old "c. 632" rested on a translator's note to Pausanias and is not used |
 | Draco's laws | 621 BCE (621/620 BCE as an archon year) | Joyce's review of Schmitz (`gr-283`); Attic Inscriptions Online, IG I³ 104 (`gr-284`) |
 | Draco's homicide law republished | 409/408 BCE | IG I³ 104 (`gr-284`) |
 | Solon's archonship and laws | 594/593 BCE; a minority dates the reforms to the 570s BCE | Whitehead's review of de Ste. Croix; Joyce's review of Schmitz; Domínguez's review of Almeida (`gr-281` – `gr-296`) |
@@ -1500,7 +1500,7 @@ gr-279: 594; 593; 487
 gr-280: 462; 461
 gr-281: 594; 593
 gr-282: 640; 636
-gr-283: 621
+gr-283: 636; 621; 594; 593
 gr-284: 621; 620; 409; 408
 gr-285: 594; 593
 gr-286: 594; 593
