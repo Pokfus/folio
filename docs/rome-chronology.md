@@ -977,6 +977,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Second Punic War: Alps / Trasimene / Cannae / march on Rome / Metaurus / Spain won / Africa invaded / Zama | 218 / 217 / 216 / 211 / 207 / 206 / 204 / 202 BCE (Dickinson College Commentaries) | `rm-209` |
 | war elephants at the Metaurus | 207 BCE (Hallward, "the crisis of 207") | `rm-212` |
 | Scipio Africanus: born / New Carthage / Ilipa / Africa / Zama / died | c. 235 / 209 / 207 or 206 / 204 / 202 / c. 183 BCE (Liddell Hart, Hallward) | `rm-224` |
+| Cato the Elder: brought Ennius to Rome / governor of Sardinia / landed at Emporium as consul | 204 BCE (Duff) / 198 BCE (Frank) / 195 BCE (Schulten) | `rm-273` |
 
 ## Chronology pins
 

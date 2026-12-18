@@ -99,6 +99,7 @@
      rm-234 (Third Punic War): Rome's demands as a table; Carthage, Utica and Lilybaeum on the map; the naval harbour;
      rm-235 (destruction of Carthage): the last days in Appian as a table; Strabo's quotation unbroken; Carthage and Utica;
      rm-271 (Greek influence): what Rome took as a table; Rome with Cumae, Tarentum, Syracuse and Athens; Dioscurides' mosaic;
+     rm-273 (Cato the Elder): a life table from birth to death; Tusculum with Rome, Tarentum, Emporium, Thermopylae, Carthage; the manuscript;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1088,6 +1089,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const giMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-271's map marks Rome, Cumae, Tarentum, Syracuse and Athens", ["Rome", "Cumae", "Tarentum", "Syracuse", "Athens"].every((x) => giMap.includes(x)), JSON.stringify(giMap));
+  await open("rm-273");
+  const CatoV = await facts();
+  check("rm-273's life table opens with Cato's birth and runs to his death", CatoV.label === "Cato’s life and offices" && CatoV.rows.length === 8 && CatoV.rows[0][0] === "234 BCE" && /^born/.test(CatoV.rows[0][1]) && /Sardinia/.test(CatoV.rows[3][1]) && /Emporium/.test(CatoV.rows[4][1]) && CatoV.rows[7][0] === "149 BCE" && CatoV.cellFn >= 9, JSON.stringify(CatoV.rows.map((r) => r[0])));
+  check("rm-273 links Ennius, Scipio, Fabius and the Roman senate; no Senate or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Ennius", "Scipio_Africanus", "Quintus_Fabius_Maximus", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Senate", "Roman_Italy"].includes(k)); }), JSON.stringify(CatoV.cellLinks));
+  check("rm-273's picture is the Laurentian manuscript of his farming handbook at 960px", /\/960px-Italia%2C_m\.p\._catone/.test(CatoV.img), CatoV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const catoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-273's map marks Tusculum, Rome, Tarentum, Emporium, Thermopylae and Carthage", ["Tusculum", "Rome", "Tarentum", "Emporium", "Thermopylae", "Carthage"].every((x) => catoMap.includes(x)), JSON.stringify(catoMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
