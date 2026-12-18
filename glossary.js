@@ -27887,7 +27887,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Article_9_of_the_Constitution_of_Japan": ["Article 9 of the Constitution of Japan","Article 9 of Japan's constitution","Article 9 of the Japanese Constitution"],
 "National_Diet": ["Diet of Japan","Japanese Diet","Kokkai"],
 "1955_System": ["Gojūgo-nen taisei"],
-"Liberal_Democratic_Party_(Japan)": ["LDP","Jiyū-Minshutō"],
+"Liberal_Democratic_Party_(Japan)": ["LDP","Jiyū-Minshutō","Liberal Democratic Party","Liberal Democratic Party of Japan"],
 "Chaebol": ["chaebŏl","jaebeol"],
 "Gwangju_Uprising": ["Kwangju Uprising","May 18 Democratic Uprising","Gwangju Democratization Movement"],
 "Disinformation": ["disinformation campaign"],
@@ -27962,7 +27962,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Japan_Self-Defense_Forces": ["Self-Defense Forces","Self-Defence Forces","JSDF","Japan Self-Defence Forces"],
 "Democratic_Party_of_Japan": ["DPJ"],
 "Iron_triangle_(Japan)": ["Japan's iron triangle"],
-"Shinzo_Abe": ["Abe Shinzo","Abe Shinzō"],
+"Shinzo_Abe": ["Abe Shinzo","Abe Shinzō","Shinzō Abe"],
 "Lost_Decades": ["Japan's Lost Decades","Japan's lost decade"],
 "Komeito": ["New Komeito","Clean Government Party"],
 "Constitutional_Democratic_Party_of_Japan": ["CDPJ","Constitutional Democratic Party"],
@@ -35384,6 +35384,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
 window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {}, {
 "Reverse_Course": true,
+"Cool_Japan": true,
+"Pollution_Diet": true,
+"Abe_Statement": true,
 "Mercury_(planet)": true,
 "Mercury_(mythology)": true,
 "Circus_Maximus": true,
