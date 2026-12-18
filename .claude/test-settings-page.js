@@ -45,7 +45,7 @@ const DAY = 86400000;
 function seed() {
   const T = Date.now(), cards = {};
   for (let i = 1; i <= 12; i++) cards["wh-" + String(i).padStart(3, "0")] = { reps: 3, lapses: 0, ease: 2.5, interval: 6, due: T + i * DAY, status: "review", last: T - DAY, seen: T - 9 * DAY };
-  return { user: { name: "Scholar", joined: T - 60 * DAY }, cards, themes: { synth: T - 30 * DAY, arcade: T - 20 * DAY, ruby: T - DAY },
+  return { user: { name: "Scholar", joined: T - 60 * DAY }, cards, themes: { synth: T - 30 * DAY, arcade: T - 20 * DAY, emerald: T - DAY },
     settings: { themeAuto: false, night: false, theme: "folio", fontSize: "large" } };
 }
 
