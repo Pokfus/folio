@@ -163,6 +163,8 @@
         Athens; the 960px picture.
      gr-919 (centaur): centaurs in poem and art as a table, the Iliad to Cheiron on Pelion; the number section's In Homer kept and the
         card dated; horse links nothing; Mount Pelion with Olympia and Athens; the 960px picture.
+     gr-921 (hero): heroes in poem and cult as a table, Works and Days to Hadrian's Antinoos, with the Attic demes' calendars, Sparta's
+        shrines and the bones moved; the card dated; Sparta in gold with Troy, Thebes, Marathon and Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -962,6 +964,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const cenMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-919's map names Mount Pelion, Olympia and Athens", ["Mount Pelion", "Olympia", "Athens"].every((x) => cenMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(cenMap));
+  await open("gr-921");
+  const hero = await facts();
+  check("gr-921 has heroes in poem and cult, Works and Days first and the new heroes last", hero.label === "Heroes in poem and cult" && hero.rows.length === 8 && hero.rows[0][0] === "Works and Days 156–173" && hero.rows[7][0] === "New heroes" && hero.cellFn >= 8 && !hero.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(hero.rows.map((r) => r[0])));
+  check("…its Sparta row opens the Menelaion, the Amyklaion and Leonidas, and Antinoos is Hadrian's", ["Menelaion=Menelaion", "Amyklaion=Amyclae", "Leonidas=Leonidas_I", "Antinoos=Antinous"].every((x) => hero.cellLinks.includes(x)), JSON.stringify(hero.cellLinks));
+  check("gr-921's number section is Hesiod writing, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Hesiod writing"));
+  check("gr-921's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Marble_votive_relief_dedicated_to_a_hero/.test(hero.img), hero.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const heroMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-921's map names Sparta, Troy, Thebes, Marathon and Athens", ["Sparta", "Troy", "Thebes", "Marathon", "Athens"].every((x) => heroMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(heroMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
