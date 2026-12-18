@@ -131,6 +131,7 @@
      rm-470 (Second Temple): who burned it, account by account; the model of the Temple; the undated platform row gone; wrong glossary senses removed;
      rm-471 (Titus): a life table; Aquae Cutiliae with Rome and Vesuvius; two sources cited; his full name no longer links Vespasian; no Starets or wrong Berenice;
      rm-472 (Masada): its history as a table; Masada with Engedi and Jerusalem; the revolt and Herod linked;
+     rm-474 (Arch of Titus): what the arch shows as a table; Rome and Jerusalem for the central-Rome close-up; the Josephus quotation unbroken; only dates in the number section;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1387,6 +1388,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const msMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-472's map marks Masada, Engedi and Jerusalem", ["Masada", "Engedi", "Jerusalem"].every((x) => msMap.includes(x)), JSON.stringify(msMap));
+  await open("rm-474");
+  const AtV = await facts();
+  check("rm-474 sets out what the arch shows, part by part", AtV.label === "What the arch shows" && AtV.rows.length === 5 && /^the attic/.test(AtV.rows[0][0]) && /lampstand/.test(AtV.rows[2][1]) && /eagle/.test(AtV.rows[4][1]) && AtV.cellFn >= 9, JSON.stringify(AtV.rows.map((r) => r[0])));
+  check("rm-474 quotes Josephus's spoils in one unbroken passage", /golden table/.test(AtV.quote) && /Law of the Jews/.test(AtV.quote) && !/…/.test(AtV.quote), AtV.quote.slice(0, 80));
+  check("rm-474 drops Attica for the attic, taste, and the modern Jordan", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return !ks.some((k) => ["Attica", "Taste", "Jordan"].includes(k)) && ks.includes("Via_Sacra"); }), JSON.stringify(AtV.links));
+  check("rm-474's number section has only dates: the triumph, the building, the rebuilding", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Triumph shown71 CE/.test(t) && /1822/.test(t) && !/15\.40/.test(t); }), "");
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const atMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-474's map shows Rome and Jerusalem, not a close-up of central Rome", ["Rome", "Jerusalem"].every((x) => atMap.includes(x)), JSON.stringify(atMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
