@@ -1535,6 +1535,17 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   table shows image files, not a PDF's page). Its figures (the boxes, the time curves) would have to be cut from a
   scan of the 1911 printing and uploaded first, the owner's call. No row; the front matter already says there is
   no figure to see.
+  *Psychology of the Unconscious* (Jung, Hinkle's translation, Moffat, Yard, 1916) has none on Commons, checked Dec
+  2026. The 1916 printing has nine pictures past its frontispiece (Gutenberg #65903's `images/`): the Verona
+  inscription (p. 229) and Frobenius's scheme of the sea journey (p. 238) in the text, six plates facing pp. 269, 278,
+  294, 380, 383 and 410, and *Priapus and Serpent* (p. 481). Commons does hold the scan,
+  `Psychology of the Unconscious (1916).djvu`, with a Wikisource Index of 636 `Page:` pages (mostly bot text, level 1;
+  djvu page = printed page + 58 in the body), but a sweep of every page's images (`prop=images`, which also catches
+  template-placed files) found only the title page's publisher's device (`… - illustration - page 5.jpg`) and
+  `CGJung.jpg` on the frontispiece leaf, both before the first paragraph. Where the pictures stand, djvu 287, 296,
+  357 and 551 carry `{{missing image}}`; the other plate leaves carry nothing. No file is cut from this printing, so
+  using them means cropping the scan and uploading first — the owner's call. No row; the front matter already says
+  the illustrations are not included.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
