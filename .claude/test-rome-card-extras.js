@@ -80,6 +80,7 @@
      rm-108 (Cincinnatus): his life as tradition tells it as a table; Mount Algidus, Tusculum, Lanuvium and Eretum on the map;
         rm-109 (Roman dictator): the dictatorship from first to last as a table; Lanuvium, Trasimene and Cannae on the map;
      rm-110 (Twelve Tables): the tables in the modern arrangement as a table; Athens and Rome on the map; the Leipzig pediment;
+     rm-124 (Gallic sack of Rome): four tellings side by side; the Allia, Veii and Caere on the map; Spence's Papirius and Livy 5.41;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -894,6 +895,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const tb12Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-110's map marks Athens and Rome", ["Athens", "Rome"].every((x) => tb12Map.includes(x)), JSON.stringify(tb12Map));
+  await open("rm-124");
+  const Sack = await facts();
+  check("rm-124 sets Livy, Polybius, Plutarch and Diodorus side by side", Sack.label === "Four tellings of the sack" && Sack.rows.length === 4 && /^the next day/.test(Sack.rows[0][1]) && /^on the fourth day/.test(Sack.rows[0][4]) && /Veneti/.test(Sack.rows[2][2]) && /Veascium/.test(Sack.rows[3][4]) && Sack.cellFn >= 16, JSON.stringify(Sack.rows.map((r) => r[0])));
+  check("rm-124's table links the geese, the Palatine, Brennus and Camillus", ["Capitoline_geese", "Palatine_Hill", "Brennus_(leader_of_the_Senones)", "Marcus_Furius_Camillus"].every((k) => Sack.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Sack.cellLinks));
+  check("rm-124's Gauls are the Senones and its Capitol the hill; no region of Gaul, citadel, treaty or gold", Sack.links.includes("Gauls=Senones") && Sack.links.includes("Capitol=Capitoline_Hill") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Gaul|Citadel|Treaty|Gold)$/.test(s.dataset.k))), JSON.stringify(Sack.links));
+  check("rm-124 quotes Livy on Marcus Papirius (5.41) under Spence's 960px painting", /Marcus Papirius/.test(Sack.quote) && /\/960px-Thomas_Ralph_Spence/.test(Sack.img), Sack.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const sackMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-124's map marks the Allia, Rome, Veii and Caere", ["Allia", "Rome", "Veii", "Caere"].every((x) => sackMap.includes(x)), JSON.stringify(sackMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
