@@ -98,6 +98,7 @@
      rm-231 (battle of Zama): the two battle lines as a table; the year alone; Naraggara and Hadrumetum beside Zama;
      rm-234 (Third Punic War): Rome's demands as a table; Carthage, Utica and Lilybaeum on the map; the naval harbour;
      rm-235 (destruction of Carthage): the last days in Appian as a table; Strabo's quotation unbroken; Carthage and Utica;
+     rm-271 (Greek influence): what Rome took as a table; Rome with Cumae, Tarentum, Syracuse and Athens; Dioscurides' mosaic;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1078,6 +1079,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const dcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-235's map marks Carthage and Utica", ["Carthage", "Utica"].every((x) => dcMap.includes(x)), JSON.stringify(dcMap));
+  await open("rm-271");
+  const GiV = await facts();
+  check("rm-271 sets out what Rome took from the Greeks, field by field", GiV.label === "What Rome took from the Greeks" && GiV.rows.length === 5 && /Bacchis Sisters/.test(GiV.rows[2][2]) && /155 BCE/.test(GiV.rows[4][1]) && GiV.cellFn >= 6, JSON.stringify(GiV.rows.map((r) => r[0])));
+  check("rm-271 links Livius, Marcellus, Cato and the Roman senate; no Senate or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Livius_Andronicus", "Marcus_Claudius_Marcellus", "Cato_the_Elder", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Senate", "Roman_Italy"].includes(k)); }), JSON.stringify(GiV.cellLinks));
+  check("rm-271's picture is Dioscurides' comic mosaic at 960px", /\/960px-Consultation_with_a_witch_MAN_Napoli_Inv9987\.jpg/.test(GiV.img), GiV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const giMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-271's map marks Rome, Cumae, Tarentum, Syracuse and Athens", ["Rome", "Cumae", "Tarentum", "Syracuse", "Athens"].every((x) => giMap.includes(x)), JSON.stringify(giMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
