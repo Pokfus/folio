@@ -82,6 +82,7 @@
      rm-110 (Twelve Tables): the tables in the modern arrangement as a table; Athens and Rome on the map; the Leipzig pediment;
      rm-124 (Gallic sack of Rome): four tellings side by side; the Allia, Veii and Caere on the map; Spence's Papirius and Livy 5.41;
      rm-126 (geese of the Capitol): the geese in Roman memory as a table; Veii and Ardea on the map;
+     rm-138 (Via Appia): the road stage by stage as a table; the road traced from Itiner-e with its towns; a 960px photograph of its paving;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -914,6 +915,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const gseMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-126's map marks Veii, Rome and Ardea, not a close-up of the Capitol", ["Veii", "Rome", "Ardea"].every((x) => gseMap.includes(x)), JSON.stringify(gseMap));
+  await open("rm-138");
+  const Apa = await facts();
+  check("rm-138 has the road stage by stage, 312 BCE to Procopius", Apa.label === "The road, stage by stage" && Apa.rows.length === 7 && Apa.rows[0][0] === "312 BCE" && Apa.rows[2][0] === "293 BCE" && Apa.rows[5][0] === "264 BCE" && Apa.rows[6][0] === "6th century CE" && Apa.cellFn >= 8, JSON.stringify(Apa.rows.map((r) => r[0])));
+  check("rm-138's Appius Claudius is the censor, not the emperor; no water link", Apa.links.includes("Appius Claudius=Appius_Claudius_Caecus") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Claudius|Water)$/.test(s.dataset.k))), JSON.stringify(Apa.links));
+  check("rm-138's picture is the 960px paving, not the glossary's photograph", /\/960px-Appian_Way_medieval_and_roman/.test(Apa.img), Apa.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const apaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-138's map traces the road and marks Rome, Bovillae, Capua, Venusia, Tarentum and Brundisium", ["Via Appia", "Rome", "Bovillae", "Capua", "Venusia", "Tarentum", "Brundisium"].every((x) => apaMap.includes(x)) && await page.evaluate(() => !!document.querySelector(".card-loc [data-map-routes]")), JSON.stringify(apaMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
