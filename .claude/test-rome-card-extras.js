@@ -163,6 +163,7 @@
      rm-657 gladius: swords table, Cannae and New Carthage, Mainz blades
      rm-668 battering ram: rams table, four-place map, Assyrian relief
      rm-670 siege tower: four sieges, three-site map, Apollodorus's tower
+     rm-697 Roman Senate: five ages, the Curia Julia, Constantinople's senate
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1657,6 +1658,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const stTowerMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-670 map marks Avaricum, Jotapata and Masada", ["Avaricum", "Jotapata", "Masada"].every((x) => stTowerMap.includes(x)), JSON.stringify(stTowerMap));
+  await open("rm-697");
+  const SnP = await facts();
+  check("rm-697 traces the Senate through five ages", SnP.label === "The Senate through the ages" && SnP.rows.length === 5 && /18 BCE/.test(SnP.rows[2][1]) && /church/.test(SnP.rows[4][1]), JSON.stringify(SnP.rows));
+  check("rm-697 links the Roman Republic, not a generic council", SnP.links.includes("Republic=Roman_Republic") && !/=Council"|=Republic"/.test(JSON.stringify(SnP.links)), JSON.stringify(SnP.links));
+  check("rm-697 shows the Curia Julia", /Curia_Iulia/.test(SnP.img || ""), SnP.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const snSenMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-697 map marks Rome and Constantinople", ["Rome", "Constantinople"].every((x) => snSenMap.includes(x)), JSON.stringify(snSenMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
