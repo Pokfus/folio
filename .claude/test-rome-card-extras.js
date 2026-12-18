@@ -162,6 +162,7 @@
      rm-655 Roman navy: fleets table, fleet-bases map, the Mainz warship
      rm-657 gladius: swords table, Cannae and New Carthage, Mainz blades
      rm-668 battering ram: rams table, four-place map, Assyrian relief
+     rm-670 siege tower: four sieges, three-site map, Apollodorus's tower
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1649,6 +1650,13 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const brRamMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-668 map marks Jotapata, Cadiz, Tyre and Chalcedon", ["Jotapata", "Cadiz", "Tyre", "Chalcedon"].every((x) => brRamMap.includes(x)), JSON.stringify(brRamMap));
+  await open("rm-670");
+  const StO = await facts();
+  check("rm-670 sets out towers at four sieges", StO.label === "Towers at four Roman sieges" && StO.rows.length === 4 && /57 BCE/.test(StO.rows[0][1]) && /73 or 74 CE/.test(StO.rows[3][1]), JSON.stringify(StO.rows));
+  check("rm-670 shows Apollodorus's siege tower", /Poliorketika/.test(StO.img || ""), StO.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const stTowerMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-670 map marks Avaricum, Jotapata and Masada", ["Avaricum", "Jotapata", "Masada"].every((x) => stTowerMap.includes(x)), JSON.stringify(stTowerMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
