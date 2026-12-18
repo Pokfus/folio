@@ -148,6 +148,7 @@
      rm-562 Zenobia: four endings, dates-only number section, Syria map
      rm-566 Diocletian: reign table, the title Caesar, retirement map
      rm-580 Edict of Milan: two toleration texts, Milan and Nicomedia
+     rm-583 First Council of Nicaea: four matters, Vercelli drawing, four sees
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1532,6 +1533,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const emMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-580 map marks Milan and Nicomedia", ["Milan", "Nicomedia"].every((x) => emMap.includes(x)), JSON.stringify(emMap));
+  await open("rm-583");
+  const NcA = await facts();
+  check("rm-583 sets out the four matters and their decisions", NcA.label === "What the council took up" && NcA.rows.length === 4 && /Easter/.test(NcA.rows[1][0]) && /20 canons/.test(NcA.rows[3][1]), JSON.stringify(NcA.rows));
+  check("rm-583 links the right Socrates, Chalcedon and Egypt", NcA.links.includes("Socrates=Socrates_of_Constantinople") && NcA.links.includes("Chalcedon=Council_of_Chalcedon") && !JSON.stringify(NcA.links).includes("=Council\"") && !/=Ancient_Egypt"/.test(JSON.stringify(NcA.links.concat(NcA.cellLinks))), JSON.stringify(NcA.links));
+  check("rm-583 shows the Vercelli drawing", /Constantine_burning_Arian_books/.test(NcA.img || ""), NcA.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const ncMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-583 map marks Nicaea, Alexandria, Caesarea and Córdoba", ["Nicaea", "Alexandria", "Caesarea", "Córdoba"].every((x) => ncMap.includes(x)), JSON.stringify(ncMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
