@@ -17,7 +17,7 @@
      · THE LABEL ANCHORS of the ten countries v1 could get wrong (the United States over Europe) lie in their
        own land — the ID pass, not the build, is asked;
      · A RIVER LABEL DISAPPEARS WHEN ITS LINE DOES (rivers are drawn from 0.35 km/px upward only);
-     · LABEL CONTRAST against the theme's land and sea fills, in all fifteen themes and folio's night: ink names
+     · LABEL CONTRAST against the theme's land and sea fills, in all nine themes and folio's night: ink names
        ≥ 4.5:1 on the land fill, water names ≥ 3:1 on the sea and on the land (every label also carries a halo);
      · THE BUDGETS: the label canvas redraw ≤ 3 ms at p95 and the worker's layout ≤ 50 ms at p95, as the
        controller reports them (relaxed ×3 on software GL runners, which this suite detects by the renderer string);
@@ -51,7 +51,7 @@ const server = http.createServer((req, res) => {
 // nothing to label is not a test of the layout
 const VIEWS = [{ name: "globe", lon: 10, lat: 20, k: 24 }, { name: "Europe", lon: 10, lat: 50, k: 3 }, { name: "Aegean", lon: 25, lat: 38, k: 0.5 }, { name: "cap", lon: 23.73, lat: 37.98, k: 0.15 }];
 const DENSITIES = ["sparse", "normal", "dense"];
-const THEMES = ["folio", "synth", "arcade", "academy", "marble", "gazette", "diamond", "ruby", "jade", "emerald", "amber", "amethyst", "aquamarine", "bloodstone", "carnelian"];
+const THEMES = ["folio", "synth", "arcade", "academy", "gazette", "diamond", "emerald", "amber", "bloodstone"];
 const ANCHORS = ["United States of America", "Russia", "Indonesia", "Japan", "Chile", "Norway", "Fiji", "Kiribati", "Canada", "Denmark"];
 const AREA_KINDS = /^(country|admin1|sea|ocean|gulf|strait|lake|river|island|island-group|range|region)$/;
 

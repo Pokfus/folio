@@ -35,13 +35,19 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1860", released: "2026-12-18T02:25Z" };
+window.FOLIO_VERSION = { v: "1.1861", released: "2026-12-18T02:58Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-18",
-    t: "Reworked Greece cards",
+    t: "Japan's miracle and Ainu, its waters, fewer themes, Rome and Greece",
     items: [
+      "<b>100 new cards</b> in Japan: the economic miracle, Japan since 1973, the war in Japanese memory and the first 20 on the Ainu.",
+      "<b>40 new cards</b> in Japan (Geography): its rivers, lakes, seas, bays, straits and waterfalls, each a question on the map.",
+      "127 new glossary terms.",
+      "The <b>Marble, Ruby, Jade, Amethyst, Aquamarine and Carnelian</b> themes are retired; anyone wearing one returns to Folio.",
+      "Every remaining theme now has its own read-term colour, reward gold, perfect-score mark and Library panel style.",
+      "19 difficulty-2 Ancient Rome cards have reworked content, tables, quotations, maps with their neighbouring places and better glossary links.",
       "27 Ancient Greece cards have reworked content, tables, maps with their neighbouring places and better glossary links.",
     ],
   },
@@ -53,8 +59,8 @@ window.CHANGELOG = [
       "In a card's <b>family tree</b>, each person's source numbers now sit on their own line below the name instead of right behind it.",
       "7 Ancient Rome cards and 1 World History card have clearer backgrounds, number sections, tables, maps and glossary links.",
       "20 Ancient Greece cards have reworked content, tables, maps with their neighbouring places and better glossary links.",
-      "508 new glossary terms.",
-      "<b>526 new cards</b>: 200 Korea cards on Goryeo and early Joseon, 200 Japan cards to the Meiji state, the last 26 Japan capitals and 100 more Japanese cities.",
+      "620 new glossary terms.",
+      "<b>742 new cards</b>: 200 Korea cards on Goryeo and early Joseon, 400 Japan cards to the end of the Occupation, 126 Japanese capitals and cities, and 16 Historical States.",
       "A map key can now explain ground the Atlas stripes because two states claimed it.",
       "Corrections made in the <b>card editor</b> are now saved into the cards themselves, so they load with the site instead of after it.",
       "<b>Candide</b> and the <b>Nihongi</b> in the Library now show the pictures printed in their editions, beside the text.",

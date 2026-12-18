@@ -2,7 +2,7 @@
 /* import-batch.js — load a batch of cards + glossary terms (e.g. written by ChatGPT from
  * docs/card-authoring.md) through the real validators, in one command.
  *
- *   node .claude/import-batch.js <batch.json> [--overwrite-glossary] [--no-locators]
+ *   node .claude/import-batch.js <batch.json> [--overwrite-glossary] [--no-locators] [--no-wiki]
  *
  * <batch.json> is { "cards": [ { "deck": "<leaf deck id>", ...card fields } ],
  *                   "glossary": [ { "slug": ..., ...term fields } ] }
@@ -34,6 +34,7 @@ const file = process.argv[2];
 if (!file) { console.error("usage: node .claude/import-batch.js <batch.json> [--overwrite-glossary] [--no-locators]"); process.exit(1); }
 const OVERWRITE = process.argv.includes("--overwrite-glossary");
 const NO_LOC = process.argv.includes("--no-locators");
+const NO_WIKI = process.argv.includes("--no-wiki");   // skip step 3b; the links are then set by hand in wiki-links.json
 
 let raw = fs.readFileSync(file, "utf8").trim().replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, "");
 let batch;
@@ -95,7 +96,8 @@ if (!NO_LOC && Object.keys(locBatch.cards).length) {
 
 /* ---- 3b. Wikipedia links: one pass for the whole batch (see wiki-step.js) ---- */
 let wikiOut = "";
-if (cAdded.length) {
+if (cAdded.length && NO_WIKI) wikiOut = "skipped (--no-wiki) — set the links in .claude/wiki-links.json and run apply-wiki-links.js";
+else if (cAdded.length) {
   const w = require("./wiki-step.js").linkNewCards(cAdded, { quiet: true });
   if (w.ok) wikiOut = "Learn-more link on " + w.linked.length + " of " + cAdded.length + " card(s)" + (w.none.length ? "; no dedicated article for " + w.none.join(", ") : "") + (w.glance.length ? "\n          CHECK these links (redirect / disambiguation / search match): " + w.glance.join(", ") + " — see docs/wikipedia-links-audit.md" : "");
   else wikiOut = "NOT RESOLVED (Wikipedia did not answer) — the cards are written. Finish with:\n          " + w.retry;

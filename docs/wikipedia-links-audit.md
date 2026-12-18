@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 9937 | the title is the article |
-| `redirect-variant` | 542 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10204 | the title is the article |
+| `redirect-variant` | 561 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 949 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 979 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 205 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 161 | only a disambiguation page; no link could be chosen |
-| `none` | 1109 | nothing matched; no link |
+| `section-redirect` | 209 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 162 | only a disambiguation page; no link could be chosen |
+| `none` | 1189 | nothing matched; no link |
 
-**11564 of 13045 cards get a link.** The three "no link" rows are the honest state: a card whose
+**11880 of 13445 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (949)
+## Redirected to a differently named article — check each (979)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -491,6 +491,16 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-491` **Utagawa Hiroshige** → [Hiroshige](https://en.wikipedia.org/wiki/Hiroshige) (from `Utagawa Hiroshige`)
 - `jp-525` **Harris Treaty** → [Treaty of Amity and Commerce (United States–Japan)](https://en.wikipedia.org/wiki/Treaty_of_Amity_and_Commerce_(United_States%E2%80%93Japan)) (from `Harris Treaty`)
 - `jp-588` **Kigensetsu** → [National Foundation Day (Japan)](https://en.wikipedia.org/wiki/National_Foundation_Day_(Japan)) (from `Kigensetsu`)
+- `jp-602` **kokusui shugi** → [National essentialism](https://en.wikipedia.org/wiki/National_essentialism) (from `Kokusui shugi`)
+- `jp-629` **Ogasawara Islands** → [Bonin Islands](https://en.wikipedia.org/wiki/Bonin_Islands) (from `Ogasawara Islands`)
+- `jp-632` **Gapsin Coup** → [Kapsin Coup](https://en.wikipedia.org/wiki/Kapsin_Coup) (from `Gapsin Coup`)
+- `jp-667` **Japanese socialism** → [Socialism in the Empire of Japan](https://en.wikipedia.org/wiki/Socialism_in_the_Empire_of_Japan) (from `Japanese socialism`)
+- `jp-692` **Kōdōha** → [Imperial Way Faction](https://en.wikipedia.org/wiki/Imperial_Way_Faction) (from `Kōdōha`)
+- `jp-702` **National Mobilization Law** → [State General Mobilization Law](https://en.wikipedia.org/wiki/State_General_Mobilization_Law) (from `National Mobilization Law`)
+- `jp-712` **Government-General of Korea** → [Governor-General of Chōsen](https://en.wikipedia.org/wiki/Governor-General_of_Ch%C5%8Dsen) (from `Government-General of Korea`)
+- `jp-769` **Jewel Voice Broadcast** → [Hirohito surrender broadcast](https://en.wikipedia.org/wiki/Hirohito_surrender_broadcast) (from `Jewel Voice Broadcast`)
+- `jp-781` **Article 9 of the Japanese Constitution** → [Article 9 of the Constitution of Japan](https://en.wikipedia.org/wiki/Article_9_of_the_Constitution_of_Japan) (from `Article 9 of the Japanese Constitution`)
+- `jp-795` **Treaty of Mutual Cooperation and Security** → [Treaty of Mutual Cooperation and Security between the United States and Japan](https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan) (from `Treaty of Mutual Cooperation and Security`)
 - `ko-002` **Korean Peninsula** → [Korea](https://en.wikipedia.org/wiki/Korea) (from `Korean Peninsula`)
 - `ko-005` **Changma** → [East Asian rainy season](https://en.wikipedia.org/wiki/East_Asian_rainy_season) (from `Changma`)
 - `ko-014` **West Liao River** → [Xiliao River](https://en.wikipedia.org/wiki/Xiliao_River) (from `West Liao River`)
@@ -553,6 +563,26 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ko-359` **Kim Busik** → [Kim Pusik](https://en.wikipedia.org/wiki/Kim_Pusik) (from `Kim Busik`)
 - `ko-389` **Sin Don** → [Sin Ton](https://en.wikipedia.org/wiki/Sin_Ton) (from `Sin Don`)
 - `ko-396` **Jeong Mongju** → [Chŏng Mongju](https://en.wikipedia.org/wiki/Ch%C5%8Fng_Mongju) (from `Jeong Mong-ju`)
+- `ko-403` **Yi Seong-gye** → [Taejo of Joseon](https://en.wikipedia.org/wiki/Taejo_of_Joseon) (from `Yi Seong-gye`)
+- `ko-404` **Jeong Dojeon** → [Chŏng Tojŏn](https://en.wikipedia.org/wiki/Ch%C5%8Fng_Toj%C5%8Fn) (from `Jeong Do-jeon`)
+- `ko-408` **Fortress Wall of Seoul** → [Seoul City Wall](https://en.wikipedia.org/wiki/Seoul_City_Wall) (from `Fortress Wall of Seoul`)
+- `ko-419` **Treaty of Gyehae** → [Treaty of Kyehae](https://en.wikipedia.org/wiki/Treaty_of_Kyehae) (from `Treaty of Gyehae`)
+- `ko-423` **Jiphyeonjeon** → [Hall of Worthies](https://en.wikipedia.org/wiki/Hall_of_Worthies) (from `Jiphyeonjeon`)
+- `ko-434` **Nongsa jikseol** → [Nongsa chiksŏl](https://en.wikipedia.org/wiki/Nongsa_chiks%C5%8Fl) (from `Nongsa jikseol`)
+- `ko-436` **Bak Yeon** → [Pak Yŏn](https://en.wikipedia.org/wiki/Pak_Y%C5%8Fn) (from `Bak Yeon`)
+- `ko-439` **Gihae Eastern Expedition** → [Ōei Invasion](https://en.wikipedia.org/wiki/%C5%8Cei_Invasion) (from `Gihae Eastern Expedition`)
+- `ko-441` **Jang Yeong-sil** → [Chang Yŏngsil](https://en.wikipedia.org/wiki/Chang_Y%C5%8Fngsil) (from `Jang Yeong-sil`)
+- `ko-445` **Sayuksin** → [Six martyred ministers](https://en.wikipedia.org/wiki/Six_martyred_ministers) (from `Sayuksin`)
+- `ko-446` **Gyeongguk daejeon** → [Kyŏngguk taejŏn](https://en.wikipedia.org/wiki/Ky%C5%8Fngguk_taej%C5%8Fn) (from `Gyeongguk daejeon`)
+- `ko-456` **jungin** → [Chungin](https://en.wikipedia.org/wiki/Chungin) (from `Jungin`)
+- `ko-461` **Sungkyunkwan** → [Sŏnggyun'gwan](https://en.wikipedia.org/wiki/S%C5%8Fnggyun'gwan) (from `Sungkyunkwan`)
+- `ko-469` **hojeok** → [Hoju](https://en.wikipedia.org/wiki/Hoju) (from `Hojeok`)
+- `ko-474` **Annals of the Joseon Dynasty** → [Veritable Records of the Joseon Dynasty](https://en.wikipedia.org/wiki/Veritable_Records_of_the_Joseon_Dynasty) (from `Annals of the Joseon Dynasty`)
+- `ko-475` **sagwan** → [Teak](https://en.wikipedia.org/wiki/Teak) (from `Sagwan`)
+- `ko-483` **Heo Jun** → [Hŏ Chun](https://en.wikipedia.org/wiki/H%C5%8F_Chun) (from `Heo Jun`)
+- `ko-491` **Akhak gwebeom** → [Akhak kwebŏm](https://en.wikipedia.org/wiki/Akhak_kweb%C5%8Fm) (from `Akhak gwebeom`)
+- `ko-492` **Dohwaseo** → [Tohwasŏ](https://en.wikipedia.org/wiki/Tohwas%C5%8F) (from `Dohwaseo`)
+- `ko-493` **An Gyeon** → [An Kyŏn](https://en.wikipedia.org/wiki/An_Ky%C5%8Fn) (from `An Gyeon`)
 - `pal-017` **fossil record** → [Fossil](https://en.wikipedia.org/wiki/Fossil) (from `Fossil record`)
 - `pal-029` **principle of priority** → [Priority (biology)](https://en.wikipedia.org/wiki/Priority_(biology)) (from `Principle of priority`)
 - `pal-034` **synapomorphy** → [Apomorphy and synapomorphy](https://en.wikipedia.org/wiki/Apomorphy_and_synapomorphy) (from `Synapomorphy`)
@@ -1133,7 +1163,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (161)
+## Disambiguation pages that could not be settled (162)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1239,6 +1269,7 @@ Pick the right article by hand, or leave the card without a link.
 - `ko-053` **Gija** — `Kija` is a disambiguation page; its links: `Gija Joseon`, `Gija people`
 - `ko-060` **minjok** — `Minjok` is a disambiguation page; its links: `Minjok historiography`, `Minjok jeonggi`, `Baedal Minjok`, `Korean Minjok Leadership Academy`
 - `ko-068` **Mahan** — `Mahan` is a disambiguation page; its links: `Mahan District`, `Mahan, Iran`, `Mahan Rural District`, `Mahan, Hamadan`, `Mahan Air`, `Mahan, Missouri`
+- `ko-407` **Hanyang** — `Hanyang` is a disambiguation page; its links: `Hanyang District`, `Hanyang, Jiangxi`, `Hanyang, Shanxi`, `Hanyang 88`, `Hanyang Arsenal`, `Hanyang Commandery`
 - `ps-041` **mental test** — `Mental test` is a disambiguation page
 - `ps-362` **fovea** — `Fovea` is a disambiguation page; its links: `Fovea (femur)`, `Fovea cardiaca`, `Fovea centralis`, `Fovea ethmoidalis`, `Pterygoid fovea`, `Trochlear fovea`
 - `ps-371` **feature detectors** — `Feature detection` is a disambiguation page
@@ -1309,7 +1340,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (205)
+## Section redirects — no dedicated page (209)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1387,6 +1418,7 @@ Wikipedia treats these as part of another article. No link.
 - `gr-864` **sack of Corinth** — `Sack of Corinth` only redirects into `Achaean War#Sack of Corinth`
 - `gr-913` **Gigantomachy** — `Gigantomachy` only redirects into `Giants (Greek mythology)#The Gigantomachy`
 - `gru-934` **Mashuk** — `Mashuk` only redirects into `Pyatigorsk#Geography`
+- `hs-103` **Macedonian Empire** — `Macedonian Empire` only redirects into `Macedonia (ancient kingdom)#Alexander's empire`
 - `in-018` **Indus seals** — `Indus seal` only redirects into `Indus Valley Civilisation#Seals`
 - `in-031` **Late Harappan** — `Late Harappan` only redirects into `Indus Valley Civilisation#Collapse and Late Harappan`
 - `in-082` **second urbanisation** — `Second urbanisation` only redirects into `History of India#Second urbanisation (c. 600 – 200 BCE)`
@@ -1411,6 +1443,9 @@ Wikipedia treats these as part of another article. No link.
 - `ko-039` **shell midden** — `Shell midden` only redirects into `Midden#Shells`
 - `ko-102` **Five Classics** — `Five Classics` only redirects into `Four Books and Five Classics#Five Classics`
 - `ko-256` **Hwaeom** — `Hwaeom` only redirects into `Huayan#Korean Hwaŏm`
+- `ko-460` **Four Books** — `Four Books` only redirects into `Four Books and Five Classics#Four Books`
+- `ko-468` **jokbo** — `Jokbo` only redirects into `Genealogy book#Korea`
+- `ko-477` **Heumgyeonggak** — `Heumgyeonggak` only redirects into `List of landmarks in Gyeongbokgung#Ch'imjŏn`
 - `pal-028` **junior synonym** — `Junior synonym` only redirects into `Synonym (taxonomy)#Zoology`
 - `pal-658` **dental battery** — `Dental battery` only redirects into `Dinosaur tooth#Dental batteries`
 - `pal-660` **rhamphotheca** — `Rhamphotheca` only redirects into `Beak#Rhamphotheca`
@@ -1519,7 +1554,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1109)
+## No article found (1189)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2197,6 +2232,52 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-578` **Meiji Civil Code** — search suggests `Emperor Meiji`, `Meiji Constitution`, `Law of Japan`, `Meiji Restoration`, `Meiji era`
 - `jp-583` **Gakkōrei** — search suggests `Ryūzaburō Ōtomo`
 - `jp-587` **Modern shrine ranking system** — search suggests `Modern system of ranked Shinto shrines`, `Twenty-Two Shrines`, `Beppyo shrine`, `Ichinomiya`, `History of Japan`
+- `jp-601` **bunmei kaika** — search suggests `Bunmei-kaika`, `Atarashii Bunmei Kaika`, `Kaika-e`, `Fukuzawa Yukichi`, `Japanese clothing during the Meiji period`
+- `jp-603` **yōfuku** — search suggests `Culture of Japan`, `Japanese clothing`, `Japanese clothing during the Meiji period`, `Nikaidō`, `INI (Japanese group)`
+- `jp-605` **Meiji industrial revolution** — search suggests `Sites of Japan's Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining`, `Meiji era`, `Emperor Meiji`, `Industrial Revolution`, `Meiji Restoration`
+- `jp-608` **jokō** — search suggests `Emperor Yōzei`, `Emperor Ichijō`, `Emperor Go-Sanjō`, `Emperor Sanjō`, `Emperor Nijō`
+- `jp-609` **Factory Act**
+- `jp-610` **Ashio Copper Mine pollution incident** — search suggests `Ashio Copper Mine`, `Mining in Japan`, `Tanaka Shōzō`, `List of environmental conflicts`, `Bunmei-kaika`
+- `jp-612` **Meiji cities** — search suggests `Meiji Restoration`, `Meiji era`, `Emperor Meiji`, `Largest cities in Japan by population by decade`, `Meiji University`
+- `jp-613` **Meiji railways** — search suggests `Meiji era`, `Meiji Restoration`, `Emperor Meiji`, `History of rail transport in Japan`, `Meiji Constitution`
+- `jp-614` **Meiji press** — search suggests `Meiji Restoration`, `Emperor Meiji`, `Meiji era`, `Meiji Constitution`, `Government of Meiji Japan`
+- `jp-617` **Meiji literature** — search suggests `Japanese literature`, `Meiji Restoration`, `Foreign government advisors in Meiji Japan`, `Meiji University`, `LGBTQ literature in Japan`
+- `jp-647` **Asian reactions to the Russo-Japanese War** — search suggests `Russo-Japanese War`, `Japanese war crimes`, `Japanese nationalism`, `Flag of Japan`, `Japanese colonial empire`
+- `jp-650` **treaty revision** — search suggests `Treaty of Mutual Cooperation and Security between the United States and Japan`, `Anglo-Japanese Alliance`, `Japan–Korea Treaty of 1905`, `U.S.–Japan alliance`, `Treaty ports`
+- `jp-655` **party cabinet** — search suggests `Cabinet of Japan`, `Second Takaichi cabinet`, `Democratic Party of Japan`, `Liberal Democratic Party–Japan Innovation Party coalition`, `Japan Innovation Party`
+- `jp-664` **World War I boom** — search suggests `Japan during World War I`, `Korea under Japanese rule`, `Post–World War II economic expansion`, `World War II`, `Japanese economic miracle`
+- `jp-671` **Taishō culture** — search suggests `Emperor Taishō`, `Taishō era`, `Taishō Roman`, `Taishō Democracy`, `Taishō Tripiṭaka`
+- `jp-673` **Taishō literature** — search suggests `Taishō Tripiṭaka`, `Japanese literature`, `Manga Taishō`, `History of Japan`, `Taisho University`
+- `jp-680` **rural crisis** — search suggests `2025–2026 China–Japan diplomatic crisis`, `1997 Asian financial crisis`, `2026 Iran war fuel crisis`, `Cuban Missile Crisis`, `Highland Potato Famine`
+- `jp-690` **end of party government** — search suggests `Japan Socialist Party`, `Japan Innovation Party`, `Liberal Democratic Party (Japan)`, `Japan First Party`, `Democratic Party of Japan`
+- `jp-694` **government by assassination** — search suggests `Assassination of Empress Myeongseong`, `List of heads of state and government who were assassinated or executed`, `Assassination Classroom (film)`, `Assassination of Inejirō Asanuma`, `Assassination`
+- `jp-705` **Military Ministers to be Active-duty Officers Rule** — search suggests `Korea under Japanese rule`, `Japan Self-Defense Forces`, `Empire of Japan`, `Conscription in Taiwan`, `Military history of Japan`
+- `jp-710` **kōminka**
+- `jp-714` **Cultural rule** — search suggests `Korea under Japanese rule`, `Taiwan under Japanese rule`, `March First Movement`, `Cultural Property (Japan)`, `Cool Japan`
+- `jp-715` **Land Survey Project** — search suggests `Surveying`, `Land Tax Reform`, `Japanese maps`, `Touhou Project`, `Geography of Japan`
+- `jp-716` **Nippon Chisso** — search suggests `Empress Masako`, `List of companies of Japan`, `German–Japanese industrial co-operation before and during World War II`, `Shitagau Noguchi`, `UBE Corporation`
+- `jp-717` **Korean Education Ordinance** — search suggests `Korea under Japanese rule`, `Koreans in Japan`, `Education in South Korea`, `Korean Language Society incident`, `Japanese influence on Korean culture`
+- `jp-719` **Korean forced labour** — search suggests `Forced labour`, `Aso Mining forced labor controversy`, `Hashima Island`, `Koreans in Japan`, `Korea under Japanese rule`
+- `jp-720` **Kyōwakai** — search suggests `Liberal Party (Japan, 1890)`, `Liberal Party (Japan, 1881)`, `Concordia Association`
+- `jp-725` **Japanese settlement in Manchuria** — search suggests `Japanese settlers in Manchuria`, `Manchukuo`, `South Manchuria Railway`, `Soviet–Japanese War`, `Outer Manchuria`
+- `jp-727` **colonial modernity** — search suggests `Korean collaborators with the Empire of Japan`, `Korea under Japanese rule`, `Ethnic nationalism in Japan`, `Japan`, `Japanese influence on Korean culture`
+- `jp-747` **Southern Operation** — search suggests `Operation Downfall`, `Operation U-Go`, `Battle of Guam (1944)`, `Operation Kikusui I`, `Pacific War`
+- `jp-749` **Japanese occupation of Southeast Asia** — search suggests `Japanese occupation of Singapore`, `Japanese occupation of Malaya`, `Japanese occupation of British Borneo`, `Japanese occupation of Cambodia`, `Japanese occupation of Burma`
+- `jp-751` **Absolute National Defence Sphere** — search suggests `Japan`, `Russo-Japanese War`, `Kokkashugi`, `Japanese war crimes`, `Azad Hind`
+- `jp-755` **Greater Japan Women’s Association** — search suggests `Women in Japan`, `Japan Football Association`, `Japan`, `Pornography in Japan`, `Homosexuality in Japan`
+- `jp-756` **Food Control Act** — search suggests `Criticism of the Food and Drug Administration`, `Food safety`, `Immigration Act of 1924`, `Tosa (dog breed)`, `Rice production in Japan`
+- `jp-758` **Gakuto shutsujin** — search suggests `2.43: Seiin High School Boys Volleyball Team`, `Otohiko Hara`, `2020 in Japanese music`
+- `jp-766` **Supreme Council for the Direction of the War** — search suggests `Supreme War Council (Japan)`, `Russo-Japanese War`, `Surrender of Japan`, `Japanese war crimes`, `Korea under Japanese rule`
+- `jp-770` **National Memorial Ceremony for the War Dead**
+- `jp-774` **symbol emperor system** — search suggests `Emperor system`, `Naruhito`, `Emperor of Japan`, `List of emperors of Japan`, `Hirohito`
+- `jp-778` **Occupation purge** — search suggests `Purge (occupied Japan)`, `Red Purge`, `Occupation of Japan`, `Purge`, `Japanese occupation of Singapore`
+- `jp-782` **MacArthur draft** — search suggests `Douglas MacArthur`, `Constitution of Japan`, `Relief of Douglas MacArthur`, `Occupation of Japan`, `Supreme Commander for the Allied Powers`
+- `jp-783` **Japanese land reform** — search suggests `Constitutional reform in Japan`, `Land Tax Reform`, `Japanese land law`, `Land Reform Movement`, `Occupation of Japan`
+- `jp-784` **Holding Company Liquidation Commission** — search suggests `Eddie Bauer`, `Bankruptcy of Lehman Brothers`, `Midway Games`, `Mitsui & Co.`, `Division and privatization of Japanese National Railways`
+- `jp-785` **Trade Union Law** — search suggests `Labor unions in Japan`, `List of bilateral free trade agreements`, `Trade Union Act of 1949`, `Japan External Trade Organization`, `Indonesia–European Union trade relations`
+- `jp-792` **special procurements** — search suggests `Special Forces Group (Japan)`, `Dodge Line`, `Special Naval Landing Forces`, `List of equipment of the Japan Ground Self-Defense Force`, `Agreement on Government Procurement`
+- `jp-796` **hikiagesha** — search suggests `Futsukaichi Rest Home`
+- `jp-797` **yami-ichi**
 - `ko-016` **Goryeo long wall** — search suggests `Ch'ŏlli changsŏng`, `Goryeo`, `Mongol invasions of Korea`, `Timeline of Korean history`, `Ganghwasanseong Fortress`
 - `ko-021` **Palaeolithic Korea** — search suggests `Prehistoric Korea`, `Korea under Japanese rule`, `List of monarchs of Korea`, `Three Kingdoms of Korea`, `National Museum of Korea`
 - `ko-022` **Jeongok-ri** — search suggests `Jeongok station`, `List of archaeological sites in Korea`, `Jeongok Prehistory Museum`, `Yeoncheon County`, `Gyeongwon Line`
@@ -2303,6 +2384,40 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ko-393` **sinjin sadaebu**
 - `ko-397` **Battle of Hwangsan** — search suggests `Paekche–Tang War`, `Kyŏn Hwŏn`, `Geumsan County`, `Daejeon`, `Namwon`
 - `ko-400` **Gwajeon law** — search suggests `History of Joseon`
+- `ko-402` **Founding of Joseon** — search suggests `Joseon`, `Taejo of Joseon`, `Sejong the Great`, `Gojong of Korea`, `Qing invasion of Joseon`
+- `ko-405` **Joseon gyeongguk jeon** — search suggests `Joseon Army`, `Royal Tombs of the Joseon Dynasty`, `Chŏng Tojŏn`, `Gungnyeo`, `Fire services in South Korea`
+- `ko-406` **Hwaryeong** — search suggests `Princess Hwaryeong`, `Names of Korea`, `Joseon`, `History of Sino-Korean relations`, `National Treasure (South Korea)`
+- `ko-410` **Strife of Princes** — search suggests `First Strife of the Princes`, `Grand Prince Ŭian (born 1382)`, `South Korea`, `Joseon`, `Taejong of Joseon`
+- `ko-412` **Yukjo jikgyeje**
+- `ko-413` **sabyeong**
+- `ko-415` **jocheonsa**
+- `ko-420` **Three Ports** — search suggests `Disturbance of the Three Ports`, `Port of Busan`, `Treaty ports`, `List of battles involving Korea`, `North Korea`
+- `ko-426` **Dongguk jeongun** — search suggests `Tongguk chŏngun`, `National Treasure (South Korea)`, `Konkuk University`
+- `ko-430` **Ganui** — search suggests `Sejong the Great`, `Se-Jong (teul)`
+- `ko-435` **Jeongganbo** — search suggests `List of Korean inventions and discoveries`, `Suki Seokyeong Kang`, `Time unit box system`, `Lee Ju-hwan`, `Musical notation`
+- `ko-437` **Gabinja** — search suggests `Sŏkposangjŏl`, `Chang Yŏngsil`
+- `ko-438` **Choe Yun-deok** — search suggests `Choe Deok-sin`, `Choi (Korean surname)`, `Uibin Seong`, `Choe Chang Su`, `South Korean defectors`
+- `ko-440` **sambokje**
+- `ko-444` **Gyeyu Jeongnan** — search suggests `Queen Insu`
+- `ko-448` **Gukjo oryeui** — search suggests `Royal Tombs of the Joseon Dynasty`, `Korean tea ceremony`, `Fire arrow`
+- `ko-449` **Dongmunseon** — search suggests `Korean swordsmanship`, `Sib Pal Gi Association`, `Ch'oe Ch'iwŏn`
+- `ko-452` **Samgang haengsildo**
+- `ko-454` **yuhyangso** — search suggests `The Tale of Lady Ok`
+- `ko-455` **yangcheon system** — search suggests `Anyangcheon-ro`, `Mok-dong`, `Seoul Broadcasting System`, `Demographics of South Korea`, `Seoul City Route 90`
+- `ko-458` **sanobi** — search suggests `Nobi`, `Society of Joseon`
+- `ko-459` **mungwa** — search suggests `Education in Joseon`, `Joo Ho-jin`, `Hwang Sin`, `Pak Yŏn`, `Chingbirok`
+- `ko-465` **Family Rituals** — search suggests `Korean shamanism`, `Korean folklore`, `Jesa`, `List of Korean traditional festivals`, `Doljanchi`
+- `ko-467` **bunjaegi**
+- `ko-473` **Gyeongyeon** — search suggests `Joseon`, `Yi I`, `Three offices of Joseon`, `Hongmun'gwan`
+- `ko-476` **Gwansanggam** — search suggests `Ch'ŭgugi`, `Nam Sago`, `Kim Dae-jung`, `Gyeogam Yurok`, `List of Treasures of South Korea (1985–1989)`
+- `ko-479` **Dongguk jido** — search suggests `National Treasure (South Korea)`, `Yun Tusŏ`, `List of Treasures of South Korea (2005–2009)`
+- `ko-481` **Hyangyak jipseongbang** — search suggests `Traditional Korean medicine`, `Korean cuisine`, `Donguibogam`, `List of Treasures of South Korea (1995–1999)`, `List of Treasures of South Korea (1990–1994)`
+- `ko-484` **Geumyang japrok**
+- `ko-485` **lead-silver separation method**
+- `ko-488` **Gyemija**
+- `ko-489` **Gyoseogwan**
+- `ko-490` **Sanhak gyemong** — search suggests `List of Treasures of South Korea (1995–1999)`
+- `ko-495` **Bunwon** — search suggests `Gwangju, Gyeonggi`, `Joseon`, `Korean Martyrs`, `Joseon white porcelain`, `Goddess of Fire`
 - `pal-035` **character matrix** — search suggests `Laurence Fishburne`, `Matrix (typeface)`, `Dinosaur`, `Dinosaur Game`, `Sue (dinosaur)`
 - `pal-195` **bone histology** — search suggests `Glossary of dinosaur anatomy`, `Dinosaur`, `Dinosaur tooth`, `2026 in archosaur paleontology`, `Sue (dinosaur)`
 - `pal-638` **erect stance** — search suggests `Dinosaur`, `Tripod stance`, `Dinosaur classification`, `Theropoda`, `Stegosauria`
