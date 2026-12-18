@@ -198,6 +198,9 @@
      gr-952 (Trojan Horse): the wooden horse in poem and picture as a table, Odyssey 8 to the Mykonos pithos; Ida, horse and Proclus
         link nothing (the glossary's Ida is Crete's, its Proclus the Neoplatonist); Troy in gold with Mount Ida and Mykonos (Wikidata
         Q190210); the 960px picture.
+     gr-963 (Penelope): Penelope in the Odyssey and its readers as a table, book 2's web to the mound near Mantinea, with sources 6, 7
+        and 8 cited at last; Agamemnon's praise placed where Odyssey 24 has it, on hearing below how the suitors died; Orchomenus links
+        nothing (the glossary's is the Boeotian city, Pausanias's the Arcadian); Ithaca in gold with Mantinea; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1134,6 +1137,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const twhMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-952's map names Troy, Mount Ida and Mykonos", ["Troy", "Mount Ida", "Mykonos"].every((x) => twhMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(twhMap));
+  await open("gr-963");
+  const pnl = await facts();
+  check("gr-963 has Penelope in the Odyssey and its readers, book 2 first and Mantinea last", pnl.label === "Penelope in the Odyssey and its readers" && pnl.rows.length === 8 && pnl.rows[0][0] === "Odyssey 2" && pnl.rows[7][0] === "Mantinea" && pnl.rows[5][0] === "Her silences" && pnl.cellFn >= 8 && !pnl.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(pnl.rows.map((r) => r[0])));
+  check("gr-963's Orchomenus links nothing; Agamemnon praises her on hearing how the suitors died", !pnl.links.concat(pnl.cellLinks).some((x) => /=Orchomenos$/.test(x)) && await page.evaluate(() => [...document.querySelectorAll("#cpgBack .abstract, #cpgBack .abstract-more, #cpgBack .card-back p")].map((e) => e.textContent).join(" ").includes("hears below how the suitors died")), JSON.stringify(pnl.links));
+  check("gr-963's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Penelope_Painter/.test(pnl.img), pnl.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const pnlMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-963's map names Ithaca and Mantinea", ["Ithaca", "Mantinea"].every((x) => pnlMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(pnlMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
