@@ -84,6 +84,7 @@
      rm-126 (geese of the Capitol): the geese in Roman memory as a table; Veii and Ardea on the map;
      rm-138 (Via Appia): the road stage by stage as a table; the road traced from Itiner-e with its towns; a 960px photograph of its paving;
      rm-164 (Pyrrhus of Epirus): his life from birth to Argos as a table; Dodona, his battles, Syracuse and Argos on the map;
+     rm-167 (Pyrrhic victory): the remark in three writers as a table; Heraclea and Asculum on the map; a gold stater of Pyrrhus;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -934,6 +935,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const pyrMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-164's map marks Dodona, Rome, Tarentum, Heraclea, Asculum, Beneventum, Syracuse and Argos", ["Dodona", "Rome", "Tarentum", "Heraclea", "Asculum", "Beneventum", "Syracuse", "Argos"].every((x) => pyrMap.includes(x)), JSON.stringify(pyrMap));
+  await open("rm-167");
+  const PyV = await facts();
+  check("rm-167 sets the remark in Plutarch, Diodorus and Dio side by side", PyV.label === "The remark in three writers" && PyV.rows.length === 4 && /^Asculum, 279 BCE/.test(PyV.rows[0][1]) && /^Heraclea, 280 BCE/.test(PyV.rows[0][2]) && /Cadmean/.test(PyV.rows[3][2]) && PyV.cellFn >= 12, JSON.stringify(PyV.rows.map((r) => r[0])));
+  check("rm-167's table links both battles; no Roman Italy", ["Battle_of_Asculum", "Battle_of_Heraclea"].every((k) => PyV.cellLinks.some((x) => x.endsWith("=" + k))) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => s.dataset.k === "Roman_Italy")), JSON.stringify(PyV.cellLinks));
+  check("rm-167 has a picture at last: Pyrrhus's 960px gold stater, and numerals for his 20 elephants", /\/960px-Epeiros_-_king_Pyrrhos_-_278-276/.test(PyV.img) && await page.evaluate(() => /20 elephants/.test(document.querySelector("#cpgBack .abstract").textContent)), PyV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const pyvMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-167's map marks Heraclea, Asculum, Tarentum, Beneventum and Rome", ["Heraclea", "Asculum", "Tarentum", "Beneventum", "Rome"].every((x) => pyvMap.includes(x)), JSON.stringify(pyvMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
