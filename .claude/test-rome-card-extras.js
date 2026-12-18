@@ -77,6 +77,7 @@
      rm-095: the lictors by office, the 12s as numerals, no iron or Minoan double axe;
      rm-103: the tribunate from secession to empire, Ceres, the Republic and the Senate linked;
      rm-107: three tellings of the legend side by side, Antium and the towns Livy names on the map;
+     rm-108 (Cincinnatus): his life as tradition tells it as a table; Mount Algidus, Tusculum, Lanuvium and Eretum on the map;
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -861,6 +862,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const com = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-107's map marks Rome, Antium, Circeii, Satricum and Lavinium", ["Rome", "Antium", "Circeii", "Satricum", "Lavinium"].every((x) => com.includes(x)), JSON.stringify(com));
+  await open("rm-108");
+  const Cin = await facts();
+  check("rm-108 has his life as tradition tells it, birth to the second dictatorship", Cin.label === "His life as tradition tells it" && Cin.rows.length === 5 && Cin.rows[0][0] === "c. 519 BCE" && /^born/.test(Cin.rows[0][1]) && Cin.rows[2][0] === "458 BCE" && Cin.rows[4][0] === "439 BCE" && Cin.cellFn >= 6, JSON.stringify(Cin.rows.map((r) => r[0])));
+  check("rm-108's table links the Aequi, the triumph, the decemvirs and the master of the horse", ["Aequi", "Roman_triumph", "Decemviri", "Magister_equitum"].every((k) => Cin.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Cin.cellLinks));
+  check("rm-108's senate and master of the horse are Rome's; no generic dictatorship, senate or horse", Cin.links.includes("senate=Roman_Senate") && Cin.links.includes("master of the horse=Magister_equitum") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Dictatorship|Senate|Horse)$/.test(s.dataset.k))), JSON.stringify(Cin.links));
+  check("rm-108 keeps Livy on the four acres (3.26)", /farm of four acres/.test(Cin.quote), Cin.quote.slice(0, 60));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const cinMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-108's map marks Rome, Mount Algidus, Tusculum, Lanuvium and Eretum", ["Rome", "Mount Algidus", "Tusculum", "Lanuvium", "Eretum"].every((x) => cinMap.includes(x)), JSON.stringify(cinMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
