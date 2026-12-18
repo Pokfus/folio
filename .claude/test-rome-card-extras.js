@@ -182,6 +182,7 @@
      rm-949 Virgil: life table, Mantua map, mosaic
      rm-950 Aeneid: books and models table, the poem's places, Vatican Virgil
      rm-952 Horace: books table, Venusia, Philippi and Rome map
+     rm-953 Ovid: poems table, Sulmo-Rome-Tomis map, Metamorphoses opening, Constanța statue
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1804,6 +1805,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const hor952Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-952 map marks Venusia, Philippi and Rome", ["Venusia", "Philippi", "Rome"].every((x) => hor952Map.includes(x)), JSON.stringify(hor952Map));
+  await open("rm-953");
+  const ovd953 = await facts();
+  check("rm-953 lists Ovid's poems from love to exile", ovd953.label === "Ovid's poems, from love to exile" && ovd953.rows.length === 7 && /Amores/.test(ovd953.rows[0][0]) && /Tristia/.test(ovd953.rows[6][0]) && /15 books/.test(ovd953.rows[4][1]), JSON.stringify(ovd953.rows));
+  check("rm-953 drops the Orthodox elder", !ovd953.links.some((x) => /=Starets$/.test(x)), JSON.stringify(ovd953.links));
+  check("rm-953 quotes the opening of the Metamorphoses", /forms transformed/.test(ovd953.quote || ""), ovd953.quote);
+  check("rm-953 shows the Constanța statue at 960px", /960px-Statue_of_Roman_poet_Ovid/.test(ovd953.img || ""), ovd953.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const ovd953Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-953 map marks Sulmo, Rome and Tomis", ["Sulmo", "Rome", "Tomis"].every((x) => ovd953Map.includes(x)), JSON.stringify(ovd953Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
