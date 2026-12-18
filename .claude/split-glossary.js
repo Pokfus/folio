@@ -38,6 +38,14 @@ function load(file) {
   const g = {}; vm.runInNewContext(fs.readFileSync(file, "utf8"), { window: g }, { timeout: 30000 });
   return g;
 }
+/* The lazy half is TWO files since 2026-12-18 (glossary-extra.js passed Cloudflare Pages' 25 MiB file limit and the
+   citations moved to glossary-sources.js): both run into one window, and their payloads are read as one. */
+function loadLazy() {
+  const g = {};
+  for (const f of [EXTRA, io.SOURCES]) if (fs.existsSync(f)) vm.runInNewContext(fs.readFileSync(f, "utf8"), { window: g }, { timeout: 30000 });
+  if (Array.isArray(g.GLOSSARY_EXTRA_IN)) g.GLOSSARY_EXTRA_IN = [Object.assign({}, ...g.GLOSSARY_EXTRA_IN)];
+  return g;
+}
 const keys = (o) => Object.keys(o || {}).sort();
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
@@ -47,7 +55,12 @@ if (CHECK) {
   const ok = (m) => console.log("  \x1b[32mok\x1b[0m    " + m);
   const bad = (m) => { fail++; console.log("  \x1b[31mFAIL\x1b[0m  " + m); };
   if (!fs.existsSync(EXTRA)) { bad("glossary-extra.js exists"); process.exit(1); }
-  const main = load(SRC), extra = load(EXTRA);
+  const main = load(SRC), extra = loadLazy();
+  for (const f of [EXTRA, io.SOURCES]) {
+    const mb = fs.statSync(f).size / 1048576;
+    mb < 24 ? ok(`${path.basename(f)} is ${mb.toFixed(1)} MiB (Cloudflare Pages refuses a file over 25)`)
+      : bad(`${path.basename(f)} is ${mb.toFixed(1)} MiB — at 25 the Cloudflare Pages deploy fails; split it further`);
+  }
   for (const k of MOVED) {
     main[k] && Object.keys(main[k]).length
       ? bad(`${k} is NOT in the eager glossary.js`)
@@ -65,7 +78,7 @@ if (CHECK) {
   // owns the merge. Check the queue, not the globals.
   const staged = extra.GLOSSARY_EXTRA_IN;
   Array.isArray(staged) && staged.length
-    ? ok(`glossary-extra.js stages ${staged.length} payload(s) onto window.GLOSSARY_EXTRA_IN`)
+    ? ok("glossary-extra.js and glossary-sources.js stage onto window.GLOSSARY_EXTRA_IN")
     : bad("glossary-extra.js pushes onto window.GLOSSARY_EXTRA_IN");
   if (Array.isArray(staged)) {
     for (const k of MOVED) {
@@ -134,7 +147,7 @@ if (textsEager) {
 }
 
 /* ---------- verify what was written ---------- */
-const after = load(SRC), staged = load(EXTRA).GLOSSARY_EXTRA_IN;
+const after = load(SRC), staged = loadLazy().GLOSSARY_EXTRA_IN;
 const T = (staged && staged[0] && staged[0].GLOSSARY) || {};
 const problems = [];
 if (!same(keys(after.GLOSSARY), keys(before.GLOSSARY))) problems.push("GLOSSARY: key set changed");

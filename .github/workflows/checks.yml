@@ -56,6 +56,15 @@ jobs:
         with:
           node-version: 22
 
+      # Cloudflare Pages refuses any one file over 25 MiB and the whole deploy fails, with no sign on the PR
+      # (2026-12-18: glossary-extra.js reached 25.1 MiB and nothing deployed for 16 hours). .cloudflare/build.sh
+      # tests the same thing at deploy; this catches it before the merge. 24 MiB, to warn while there is room.
+      - name: No shipped file near Cloudflare Pages' 25 MiB limit
+        if: ${{ !cancelled() }}
+        run: |
+          big=$(find . \( -path ./.git -o -path ./docs -o -path ./functions -o -path './.*' \) -prune -o -type f -size +24M -print)
+          [ -z "$big" ] || { echo "Over 24 MiB (Cloudflare Pages refuses a file over 25): $big"; exit 1; }
+
       # Cheapest possible failure first: a syntax error in app.js breaks every page,
       # and `node --check` finds it before a browser is even considered.
       - name: Syntax-check the site's JS

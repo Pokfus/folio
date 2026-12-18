@@ -170,7 +170,7 @@ if (spellText) {
    "center: 81" against a bar of 100, which reads like the table having lost a row rather than like the
    corpus having lost two thirds of itself. The directory is READ rather than listed, so a collection
    added later is picked up with nobody remembering this. */
-const corpus = ["data.js", "glossary.js", "glossary-extra.js", "artefacts.js", "artefacts-extra.js", "countries.js", "country-years.js", "mission.js", "changelog.js"]
+const corpus = ["data.js", "glossary.js", "glossary-extra.js", "glossary-sources.js", "artefacts.js", "artefacts-extra.js", "countries.js", "country-years.js", "mission.js", "changelog.js"]
   .concat((() => {
     try { return fs.readdirSync(path.join(ROOT, "data-extra")).filter((f) => f.endsWith(".js")).map((f) => "data-extra/" + f); }
     catch (e) { return []; }
