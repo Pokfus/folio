@@ -110,6 +110,7 @@
      rm-339 (Catiline): a life table, the birth year marked not recorded; Rome and Pistoria; Segoni at 960px;
      rm-340 (Catilinarian conspiracy): the plot date by date; Plutarch's Cicero 18; Rome and Faesulae; Maccari's fresco;
      rm-342 (Cato the Younger): a life table from birth to Utica; Utica with Rome and Thapsus; the bust at 960px;
+     rm-344 (First Triumvirate): the alliance's course as a table; Rome, Luca and Carrhae; the three heads;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1197,6 +1198,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const cyMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-342's map marks Utica, Rome and Thapsus", ["Utica", "Rome", "Thapsus"].every((x) => cyMap.includes(x)), JSON.stringify(cyMap));
+  await open("rm-344");
+  const FtrV = await facts();
+  check("rm-344 sets out the course of the alliance from 60 to 53 BCE", FtrV.label === "The course of the alliance" && FtrV.rows.length === 7 && FtrV.rows[0][0] === "60 BCE" && /Luca/.test(FtrV.rows[4][1]) && FtrV.rows[6][0] === "July 53 BCE" && FtrV.cellFn >= 11, JSON.stringify(FtrV.rows.map((r) => r[0])));
+  check("rm-344 links the Roman senate, the publicani and Carrhae; no wheel spoke or Senate", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Roman_Senate", "Publicani", "Battle_of_Carrhae"].every((k) => ks.includes(k)) && !ks.some((k) => ["Spoke", "Senate"].includes(k)); }), JSON.stringify(FtrV.links));
+  check("rm-344 now has a picture: the three heads at 960px", /\/960px-The_First_Triumvirate_of_the_Roman_Republic/.test(FtrV.img), FtrV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const ftrMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-344's map marks Rome, Luca and Carrhae", ["Rome", "Luca", "Carrhae"].every((x) => ftrMap.includes(x)), JSON.stringify(ftrMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
