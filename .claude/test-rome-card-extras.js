@@ -120,6 +120,7 @@
      rm-372 (Caesar's will): who it named as a table; a plain map of Rome, Lavicum and Apollonia; Livius cited; no Order of Assassins;
      rm-374 (Second Triumvirate): its course as a table; a plain map of Bononia, Mutina, Tarentum and Rome; Lepidus, Hispania, Africa and the pontifex maximus linked;
      rm-376 (death of Cicero): his last days by source as a table; Caieta with Formiae, Tusculum and Rome; Perrier's painting; Strachan-Davidson and Lobur cited;
+     rm-382 (Agrippa): a life table; Baiae with Mylae, Naulochus, Actium and Rome; Tacitus quoted; Fündling cited; no Kos or Water;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1294,6 +1295,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const cdMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-376's map marks Caieta, Formiae, Tusculum and Rome", ["Caieta", "Formiae", "Tusculum", "Rome"].every((x) => cdMap.includes(x)), JSON.stringify(cdMap));
+  await open("rm-382");
+  const AgV = await facts();
+  check("rm-382 sets out Agrippa's life from his birth to his death", AgV.label === "Agrippa’s life" && AgV.rows.length === 7 && /^64 or 63 BCE/.test(AgV.rows[0][0]) && /^born/.test(AgV.rows[0][1]) && /Naulochus/.test(AgV.rows[2][1]) && /^12 BCE/.test(AgV.rows[6][0]) && AgV.cellFn >= 10, JSON.stringify(AgV.rows.map((r) => r[0])));
+  check("rm-382 links Mylae, Naulochus, Actium and Julia; no Kos for COS or water", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Battle_of_Mylae", "Battle_of_Naulochus", "Battle_of_Actium", "Julia_the_Elder", "Sextus_Pompey"].every((k) => ks.includes(k)) && !ks.some((k) => ["Kos", "Water"].includes(k)); }), JSON.stringify(AgV.links));
+  check("rm-382 quotes Tacitus on Agrippa", /humble birth, a good soldier/.test(AgV.quote), AgV.quote.slice(0, 80));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const agMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-382's map marks Baiae, Mylae, Naulochus, Actium and Rome", ["Baiae", "Mylae", "Naulochus", "Actium", "Rome"].every((x) => agMap.includes(x)), JSON.stringify(agMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
