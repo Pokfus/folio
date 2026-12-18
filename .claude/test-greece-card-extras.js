@@ -268,6 +268,8 @@
         sourced years (Cylon, the laws, Solon) for the unsourced birth and death; Athens, Mytilene and Gortyn; the 960px engraving.
      gr-286 (Solon): from Salamis to Cyprus as a table; Cyprus, Egypt and the oligarchy of 411 BCE never linked; the archonship
         alone in the number section (the birth and death years had no source); Athens, Salamis and Cyprus; the 960px Blondel.
+     gr-314 (ostracism): from Hipparchus to Hyperbolus as a table; Marathon and the ostrakon hand-linked, never Hipparchus of
+        Nicaea or Hippocrates the physician; the Kerameikos vote of 471 BCE in the number section; a plain map; the 960px ostraka.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1494,6 +1496,15 @@ const srv = http.createServer((rq, rs) => {
   check("gr-286's picture is the 960px thumbnail of Blondel's Solon", /upload\.wikimedia\.org\/.*\/960px-Merry_Joseph_Blondel-Solon\.jpg/.test(solo.img), solo.img);
   const soloLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-286"); return c && c.locator; });
   check("gr-286's map is Athens with Salamis and Cyprus, where he died", soloLoc && soloLoc.name === "Athens" && soloLoc.also.some((a) => a.name === "Salamis") && soloLoc.also.some((a) => a.name === "Cyprus" && a.role === "death"), JSON.stringify(soloLoc));
+  await open("gr-314");
+  const ostr = await facts();
+  check("gr-314 has ostracism from Hipparchus to Hyperbolus, before Athens first and Hyperbolus last", ostr.label === "Ostracism, from Hipparchus to Hyperbolus" && ostr.rows.length === 8 && ostr.rows[0][0] === "Before Athens" && ostr.rows[7][0] === "Hyperbolus" && ostr.cellFn >= 10 && !ostr.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(ostr.rows.map((r) => r[0])));
+  check("…with Syracuse, Cyrene, Marathon, Xanthippus, Aristides, Xerxes, Alcibiades and Nicias linked in its cells", ["Syracuse", "Cyrene", "Battle_of_Marathon", "Xanthippus_(father_of_Pericles)", "Aristides", "Xerxes_I", "Alcibiades", "Nicias"].every((k) => ostr.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ostr.cellLinks));
+  check("gr-314's Marathon is the battle and its ostrakon the ostracon; no Hipparchus or Hippocrates of another sense", ostr.links.includes("Marathon=Battle_of_Marathon") && ostr.links.includes("ostrakon=Ostracon") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Hipparchus_of_Nicaea|Hipparchus_\(son_of_Peisistratus\)|Hippocrates|Pottery)$/.test(s.dataset.k))), JSON.stringify(ostr.links));
+  check("gr-314's number section is the law, the first use, the Kerameikos vote and the last use", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Law passed|First used|Kerameikos vote|Last used"));
+  check("gr-314's picture is the 960px thumbnail of the ostraka naming Themistocles", /upload\.wikimedia\.org\/.*\/960px-Athen_Stoa_Ostrakismos_2\.jpg/.test(ostr.img), ostr.img);
+  const ostrLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-314"); return c && c.locator; });
+  check("gr-314's map is plain, Athens with Samos, Syracuse, Argos, Megara and Cyrene", ostrLoc && ostrLoc.plain === true && ostrLoc.name === "Athens" && ["Samos", "Syracuse", "Argos", "Megara", "Cyrene"].every((n) => ostrLoc.also.some((a) => a.name === n)), JSON.stringify(ostrLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
