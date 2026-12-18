@@ -250,6 +250,8 @@
         a peak and a population; the Greeks are not today's Greece; Corinth with its harbours, Isthmia and Cape Maleae; the 960px picture.
      gr-208 (Syracuse): the city from Archias to Rome as a table; its Naxos is the Sicilian colony; Syracuse with Megara
         Hyblaia, Leontini and Catana on the map; the 960px picture.
+     gr-219 (Byzantium): the city from Megara to Constantine as a table; a number section of the revolt, the Rhodian war and
+        Constantine's bounds instead of a traditional date the background never gave; Chalcedon, Chrysopolis and Hieron on the map; the 960px coin.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1392,6 +1394,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const syrcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-208's map names Syracuse, Megara Hyblaia, Leontini and Catana", ["Syracuse", "Megara Hyblaia", "Leontini", "Catana"].every((x) => syrcMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(syrcMap));
+  await open("gr-219");
+  const byzn = await facts();
+  check("gr-219 has Byzantium, keeper of the strait, Megara's colony first and Constantine last", byzn.label === "Byzantium, keeper of the strait" && byzn.rows.length === 9 && byzn.rows[0][0] === "Megara's colony" && byzn.rows[8][0] === "Constantine" && byzn.cellFn >= 10 && !byzn.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(byzn.rows.map((r) => r[0])));
+  check("…with Chalcedon, the oracle, the tribute lists, Alcibiades, the Celts, Rhodes and Constantine linked in its cells", ["Chalcedon", "Delphic_oracle", "Athenian_tribute_lists", "Alcibiades", "Celts", "Rhodes", "Constantine_the_Great"].every((k) => byzn.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(byzn.cellLinks));
+  check("gr-219's water, convoys, cattle and colony link nothing", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Water|Convoy|Cattle|Colony)$/.test(s.dataset.k))));
+  check("gr-219's number section is the revolt, the war with Rhodes and Constantinople", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Revolt|War with Rhodes|Constantinople"));
+  check("gr-219's picture is the 960px thumbnail of the Berlin coin", /upload\.wikimedia\.org\/.*\/960px-Byzantion_-_M%C3%BCnzkabinett%2C_Berlin_-_5532073\.jpg/.test(byzn.img), byzn.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const byznMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-219's map names Byzantium, Chalcedon, Chrysopolis and Hieron", ["Byzantium", "Chalcedon", "Chrysopolis", "Hieron"].every((x) => byznMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(byznMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
