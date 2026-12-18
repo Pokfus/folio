@@ -55,6 +55,8 @@
         aqueduct and the Claudian harbour in the number section; the Ponte Cestio as a 960px picture; Rome's Senate linked.
      rm-022 (Etruscan civilisation): 12 cities by their Latin, Etruscan and modern names as a table and as red dots on the shaded land;
         a Banditaccia tumulus as the 960px picture; Dionysius, Hiero and the Social War linked.
+     rm-046 (Roman Kingdom): the seven kings' years in Livy as a table; Cures, Alba Longa, Ostia, Tarquinii, Gabii and Ardea as red dots;
+        a denarius of Ancus Marcius as the 960px picture; the Roman Senate, interreges, Forum and Capitol temple linked.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -725,7 +727,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const etm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
-  check("rm-022's map marks Rome, Veii, Caere, Tarquinii, Populonia and Faesulae", ["Rome", "Veii", "Caere", "Tarquinii", "Populonia", "Faesulae"].every((x) => etm.includes(x)), JSON.stringify(etm));
+  check("rm-022's map marks Rome, Veii, Caere, Tarquinii, Clusium and Faesulae", ["Rome", "Veii", "Caere", "Tarquinii", "Clusium", "Faesulae"].every((x) => etm.includes(x)), JSON.stringify(etm));
+  await open("rm-046");
+  const Rk = await facts();
+  check("rm-046 has the seven kings as Livy counts them, Romulus 37 to Superbus 25", Rk.label === "The seven kings, as Livy counts them" && Rk.rows.length === 7 && Rk.rows[0][1] === "37" && Rk.rows[6][1] === "25" && Rk.cellFn >= 7, JSON.stringify(Rk.rows.map((r) => r[0] + " " + r[1])));
+  check("rm-046's table links the kings, Alba Longa, Gabii and Ardea", ["Numa_Pompilius", "Servius_Tullius", "Tarquinius_Superbus", "Alba_Longa", "Gabii", "Ardea"].every((k) => Rk.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Rk.cellLinks));
+  check("rm-046's senate is Rome's, its interreges, Forum and temple of Jupiter linked; the generic senate and the god link nothing", ["senate=Roman_Senate", "interreges=Interrex", "Forum=Forum_Romanum", "temple of Jupiter=Temple_of_Jupiter_Optimus_Maximus"].every((x) => Rk.links.includes(x)) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Senate|Jupiter_\(god\))$/.test(s.dataset.k))), JSON.stringify(Rk.links));
+  check("rm-046 keeps Livy on the interregnum (1.17)", /called an Interregnum/.test(Rk.quote), Rk.quote.slice(0, 60));
+  check("rm-046's picture is the 960px denarius of Ancus Marcius", /\/960px-L\._Marcius_Philippus/.test(Rk.img), Rk.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const rkm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-046's map marks Rome, Cures, Alba Longa, Ostia, Tarquinii, Gabii and Ardea", ["Rome", "Cures", "Alba Longa", "Ostia", "Tarquinii", "Gabii", "Ardea"].every((x) => rkm.includes(x)), JSON.stringify(rkm));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
