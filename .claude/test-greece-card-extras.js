@@ -158,6 +158,9 @@
         Aphrodisias; the 960px picture.
      gr-910 (Pandora): Pandora from Hesiod to Erasmus as a table, with Pausanias's pedestal in the Parthenon; his brother opens Prometheus;
         Athens with Ascra; the 960px picture.
+     gr-915 (Muses): the Muses in poem and cult as a table, the Theogony to the Roman poets, with Pausanias on Ascra and Thespiae; the
+        Theogony's c. 700 BCE in the number section; the Greek goddesses open ancient Greece; Mount Helicon with Ascra, Thespiae and
+        Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -936,6 +939,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const pandMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-910's map names Athens and Ascra", ["Athens", "Ascra"].every((x) => pandMap.includes(x)), JSON.stringify(pandMap));
+  await open("gr-915");
+  const mus = await facts();
+  check("gr-915 has the Muses in poem and cult, the Theogony first and the Roman poets last", mus.label === "The Muses in poem and cult" && mus.rows.length === 8 && mus.rows[0][0] === "Theogony 1–34" && mus.rows[7][0] === "Roman poets" && mus.cellFn >= 8, JSON.stringify(mus.rows.map((r) => r[0])));
+  check("…with the three Muses of the sons of Aloeus and Pierus at Thespiae", mus.rows[2][1].includes("Practice, Memory and Song") && mus.rows[3][1].includes("Pierus") && !mus.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify([mus.rows[2][1], mus.rows[3][1]]));
+  check("gr-915's Greek opens ancient Greece; today's Greece links nothing", mus.links.includes("Greek=Ancient_Greece") && !mus.links.concat(mus.cellLinks).some((x) => /=Greece$/.test(x)), JSON.stringify(mus.links));
+  check("gr-915's number section is the Theogony, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Theogony"));
+  check("gr-915's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Muses_sarcophagus_Louvre/.test(mus.img), mus.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const musMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-915's map names Mount Helicon, Ascra, Thespiae and Athens", ["Mount Helicon", "Ascra", "Thespiae", "Athens"].every((x) => musMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(musMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
