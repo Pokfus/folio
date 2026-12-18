@@ -177,6 +177,9 @@
         last; Greek opens ancient Greece and today's Greece links nothing; Knossos in gold with Athens and Olympia; the 960px picture.
      gr-932 (Jason): Jason in poem and play as a table, the Theogony to Apollonius; Pythian 4's 462 BCE added to the number section;
         Iolcus in gold with Mount Pelion and Corinth; the 960px picture.
+     gr-935 (Medea): Medea in poem and play as a table, the Theogony to the stage of later ages, with source 8 cited at last; Pythian 4's
+        462 BCE added to the number section; spoke and Creon link nothing (the glossary's Creon is the Theban king, not Glauce's father);
+        Corinth in gold with Iolcus, Thera and Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1033,6 +1036,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const jasMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-932's map names Iolcus, Mount Pelion and Corinth", ["Iolcus", "Mount Pelion", "Corinth"].every((x) => jasMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(jasMap));
+  await open("gr-935");
+  const mde = await facts();
+  check("gr-935 has Medea in poem and play, the Theogony first and later ages last", mde.label === "Medea in poem and play" && mde.rows.length === 8 && mde.rows[0][0] === "Theogony 956–962" && mde.rows[7][0] === "Later ages" && mde.cellFn >= 10 && !mde.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(mde.rows.map((r) => r[0])));
+  check("gr-935's spoke and Creon link nothing", !mde.links.concat(mde.cellLinks).some((x) => /=(Spoke|Creon)$/.test(x)), JSON.stringify(mde.links));
+  check("gr-935's number section is Hesiod writing, Pythian 4 and Euripides' play", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Hesiod writing|Pythian 4|Euripides’ play"));
+  check("gr-935's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Relief_of_Medea_and_the_Peliades/.test(mde.img), mde.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const mdeMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-935's map names Corinth, Iolcus, Thera and Athens", ["Corinth", "Iolcus", "Thera", "Athens"].every((x) => mdeMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(mdeMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
