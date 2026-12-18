@@ -135,6 +135,7 @@
      rm-479 (Herculaneum): how it was buried and found as a table; Vesuvius, Pompeii and Neapolis on the map; a number section of dates only (the unsourced founding and population gone);
      rm-480 Pliny the Elder: life table, Italy map, fleet link
      rm-481 Domitian: reign table, Dacian war source, no God link
+     rm-490 Flavian dynasty: the three emperors compared, Reate map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1423,6 +1424,13 @@ const srv = http.createServer((rq, rs) => {
   check("rm-481 reign table", DoV.label === "Domitian's life and reign" && DoV.rows.length === 8 && /^24 October 51/.test(DoV.rows[0][0]) && /Tapae/.test(DoV.rows[5][1]) && /^18 September 96/.test(DoV.rows[7][0]) && DoV.cellFn >= 10, JSON.stringify(DoV.rows.map((r) => r[0])));
   check("rm-481 links", JSON.stringify(DoV.cellLinks).includes("Moesia") && JSON.stringify(DoV.cellLinks).includes("Germania_Superior") && !DoV.links.some((x) => /=(God|Germanicus)$/.test(x)) && !JSON.stringify(DoV.cellLinks).includes("Lucius_Appuleius_Saturninus"), JSON.stringify([DoV.links, DoV.cellLinks]));
   check("rm-481 picture 960", /960px-Bust_Domitian/.test(DoV.img || ""), DoV.img);
+  await open("rm-490");
+  const FlV = await facts();
+  check("rm-490 compares the three emperors", FlV.label === "The three Flavian emperors" && FlV.rows.length === 3 && /^Vespasian/.test(FlV.rows[0][0]) && /Cutiliae/.test(FlV.rows[0][3]) && /farmhouse/.test(FlV.rows[1][3]) && /18 September 96/.test(FlV.rows[2][3]), JSON.stringify(FlV.rows));
+  check("rm-490 picture 960", /960px-Cancelleria/.test(FlV.img || ""), FlV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const flMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-490 map marks Reate, Falacrinae, Aquae Cutiliae and Rome", ["Reate", "Falacrinae", "Aquae Cutiliae", "Rome"].every((x) => flMap.includes(x)), JSON.stringify(flMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
