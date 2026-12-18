@@ -258,6 +258,8 @@
         chariot is not a Horse; the 960px running girl.
      gr-254 (Spartan austerity): the ideal and the reality as a table; a number section for Plataea where there was none;
         Pausanias the regent, not the travel writer; a plain map, Sparta with Plataea and Halieis; the 960px Laconian cup.
+     gr-255 (Spartan army): the army from Tyrtaeus on as a table; Mantinea and Plataea open their battles; a plain map,
+        Sparta with Plataea, Mantinea, Sphacteria and Leuctra; the 960px hoplite known as Leonidas.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1440,6 +1442,14 @@ const srv = http.createServer((rq, rs) => {
   check("gr-254's picture is the 960px thumbnail of the Laconian banquet cup", /upload\.wikimedia\.org\/.*\/960px-Banqueters_Louvre_E667\.jpg/.test(ausy.img), ausy.img);
   const ausyLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-254"); return c && c.locator; });
   check("gr-254's map is plain, Sparta with Plataea and Halieis", ausyLoc && ausyLoc.plain === true && ausyLoc.name === "Sparta" && ["Plataea", "Halieis"].every((n) => ausyLoc.also.some((a) => a.name === n)), JSON.stringify(ausyLoc));
+  await open("gr-255");
+  const sarm = await facts();
+  check("gr-255 has the Spartan army from Tyrtaeus on, the code of glory first and Decelea last", sarm.label === "The Spartan army, from Tyrtaeus on" && sarm.rows.length === 9 && sarm.rows[0][0] === "The code of glory" && sarm.rows[8][0] === "Decelea" && sarm.cellFn >= 10 && !sarm.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(sarm.rows.map((r) => r[0])));
+  check("…with Tyrtaeus, Polycrates, the Heraion, the Hellenic League, the perioikoi, Mantinea, Pylos and Decelea linked in its cells", ["Tyrtaeus", "Polycrates", "Heraion_of_Samos", "Hellenic_League", "Perioikoi", "Battle_of_Mantinea", "Battle_of_Pylos", "Decelea"].every((k) => sarm.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sarm.cellLinks));
+  check("gr-255's Mantinea and Plataea are the battles, its silver mines link no Silver", sarm.links.includes("Mantinea=Battle_of_Mantinea") && sarm.links.includes("Plataea=Battle_of_Plataea") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => s.dataset.k === "Silver")), JSON.stringify(sarm.links));
+  check("gr-255's picture is the 960px thumbnail of the hoplite known as Leonidas", /upload\.wikimedia\.org\/.*\/960px-20230927_102616_Sparta_Museum_hoplie-Leonidas-3365\.jpg/.test(sarm.img), sarm.img);
+  const sarmLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-255"); return c && c.locator; });
+  check("gr-255's map is plain, Sparta with Plataea, Mantinea, Sphacteria and Leuctra", sarmLoc && sarmLoc.plain === true && sarmLoc.name === "Sparta" && ["Plataea", "Mantinea", "Sphacteria", "Leuctra"].every((n) => sarmLoc.also.some((a) => a.name === n)), JSON.stringify(sarmLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
