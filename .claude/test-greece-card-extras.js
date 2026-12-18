@@ -235,6 +235,9 @@
         Sigeion, Abydos and Lampsacus; the 960px picture.
      gr-115 (depopulation): where people went, region by region, as a table, with source 8 cited at last; the Ionian islands
         are not the Ionians; a first map, plain red dots at Pylos, Nichoria, Athens and Karphi; a first picture, the peak of Karphi.
+     gr-121 (cremation burial): cremation site by site as a table, with sources 7 and 8 (Homer) cited at last; Chania near
+        Mycenae is not the Cretan city; a first map, plain red dots at the Kerameikos, Perati, Ialysos, Mycenae, Lefkandi and Troy;
+        the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1300,6 +1303,18 @@ const srv = http.createServer((rq, rs) => {
   check("gr-115's map names Pylos, Nichoria, Athens and Karphi", ["Pylos", "Nichoria", "Athens", "Karphi"].every((x) => depoMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(depoMap));
   const depoLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-115"); return c && c.locator; });
   check("…all plain red dots: no subject in gold", depoLoc && depoLoc.plain === true && depoLoc.also.every((a) => !a.role), JSON.stringify(depoLoc));
+  await open("gr-121");
+  const crem = await facts();
+  check("gr-121 has cremation site by site, its origin first and Late Geometric Athens last", crem.label === "Cremation, site by site" && crem.rows.length === 9 && crem.rows[0][0] === "Its origin" && crem.rows[8][0] === "Late Geometric Athens" && crem.cellFn >= 11 && !crem.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(crem.rows.map((r) => r[0])));
+  check("…with Troy, the Kerameikos, Lefkandi, Patroclus and Hector linked in its cells", ["Troy", "Kerameikos", "Lefkandi", "Patroclus", "Hector"].every((k) => crem.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(crem.cellLinks));
+  check("gr-121's Chania near Mycenae is not the Cretan city, and its clay links nothing", !crem.links.concat(crem.cellLinks).some((x) => /=(Chania|Clay)$/.test(x)), JSON.stringify(crem.cellLinks));
+  check("gr-121's picture is the 960px thumbnail of the Protogeometric urn", /upload\.wikimedia\.org\/.*\/960px-Athens_-_PG_-_neck-handled_amphora/.test(crem.img), crem.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cremMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-121's map names the Kerameikos, Perati, Ialysos, Mycenae, Lefkandi and Troy", ["Kerameikos", "Perati", "Ialysos", "Mycenae", "Lefkandi", "Troy"].every((x) => cremMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(cremMap));
+  const cremLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-121"); return c && c.locator; });
+  check("…all plain red dots: a rite has no subject in gold", cremLoc && cremLoc.plain === true && cremLoc.also.every((a) => !a.role), JSON.stringify(cremLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
