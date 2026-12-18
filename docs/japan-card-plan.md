@@ -1360,16 +1360,16 @@ that comes to hand.
     jp-868  Japan–South Korea Comfort Women Agreement
     jp-869  Japanese war reparations
     jp-870  South Korean forced-labour rulings
-    jp-871  Japanese historical revisionism
+    jp-871  Nippon Kaigi
     jp-872  Nanjing Massacre denial
-    jp-873  Hiroshima and the victim narrative
-    jp-874  Japanese peace museums
-    jp-875  Antiwar movements in postwar Japan
-    jp-876  The debate over the emperor's war responsibility
-    jp-877  Japanese and German war memory compared
-    jp-878  Territorial disputes and their wartime roots
-    jp-879  History and diplomacy in East Asia
-    jp-880  What Japanese war memory is argued about
+    jp-873  Hiroshima Peace Memorial
+    jp-874  Hiroshima Peace Memorial Museum
+    jp-875  Japan Council against Atomic and Hydrogen Bombs
+    jp-876  Hirohito's war responsibility
+    jp-877  Vergangenheitsbewältigung
+    jp-878  Kuril Islands dispute
+    jp-879  Japan–China Joint History Research Committee
+    jp-880  Abe Statement
 
 ## Peoples, Belief and the Arts
 

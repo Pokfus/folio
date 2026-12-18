@@ -16342,7 +16342,16 @@ window.GLOSSARY = {
 "Kono_Statement": "",
 "Japan–South_Korea_Comfort_Women_Agreement": "",
 "Japanese_war_reparations": "",
-"South_Korean_forced-labour_rulings": ""
+"South_Korean_forced-labour_rulings": "",
+"Nippon_Kaigi": "",
+"Nanjing_Massacre_denial": "",
+"Hiroshima_Peace_Memorial": "",
+"Hiroshima_Peace_Memorial_Museum": "",
+"Japan_Council_against_Atomic_and_Hydrogen_Bombs": "",
+"Hirohito's_war_responsibility": "",
+"Kuril_Islands_dispute": "",
+"Japan–China_Joint_History_Research_Committee": "",
+"Abe_Statement": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24036,7 +24045,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Enshrinement_of_the_Class_A_war_criminals": "1978",
 "Kono_Statement": "4 August 1993",
 "Japan–South_Korea_Comfort_Women_Agreement": "28 December 2015",
-"South_Korean_forced-labour_rulings": "2018"
+"South_Korean_forced-labour_rulings": "2018",
+"Nippon_Kaigi": "1997–",
+"Hiroshima_Peace_Memorial": "1915",
+"Hiroshima_Peace_Memorial_Museum": "1955–",
+"Japan_Council_against_Atomic_and_Hydrogen_Bombs": "1955–",
+"Kuril_Islands_dispute": "1945–",
+"Japan–China_Joint_History_Research_Committee": "2006–2010",
+"Abe_Statement": "2015"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35236,7 +35252,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kono_Statement": ["Kōno Statement","Kono statement","Kōno statement","Kōno Danwa","Kono Danwa"],
 "Japan–South_Korea_Comfort_Women_Agreement": ["Japan-South Korea Comfort Women Agreement","comfort women agreement","2015 comfort women agreement"],
 "Japanese_war_reparations": ["Japan’s war reparations","reparations agreements with Japan"],
-"South_Korean_forced-labour_rulings": ["South Korean forced-labour rulings","South Korean forced labor rulings","forced-labour rulings","forced labor rulings","Korean Supreme Court forced labour rulings"]
+"South_Korean_forced-labour_rulings": ["South Korean forced-labour rulings","South Korean forced labor rulings","forced-labour rulings","forced labor rulings","Korean Supreme Court forced labour rulings"],
+"Nippon_Kaigi": ["Japan Conference","Nihon Kaigi"],
+"Nanjing_Massacre_denial": ["Nanking Massacre denial","denial of the Nanjing Massacre","Illusion School"],
+"Hiroshima_Peace_Memorial": ["Genbaku Dome","Atomic Bomb Dome","A-Bomb Dome","A-bomb Dome","Hiroshima Prefectural Industrial Promotion Hall"],
+"Hiroshima_Peace_Memorial_Museum": ["Hiroshima Peace Museum","Peace Memorial Museum"],
+"Japan_Council_against_Atomic_and_Hydrogen_Bombs": ["Gensuikyo","Gensuikyō","Japan Council against A and H Bombs","Japan Council against A-bombs and H-bombs"],
+"Hirohito's_war_responsibility": ["Hirohito’s war responsibility","war responsibility of Hirohito","war responsibility of the emperor","emperor’s war responsibility"],
+"Kuril_Islands_dispute": ["Kuril Islands dispute","Kurile Islands dispute","Northern Territories dispute","Southern Kurils dispute","Northern Territories issue"],
+"Japan–China_Joint_History_Research_Committee": ["Japan–China Joint History Research Committee","Japan-China Joint History Research Committee","Japan–China Joint History Research","Japan-China Joint History Research","Sino-Japanese Joint History Research Committee","Nitchū rekishi kyōdō kenkyū"],
+"Abe_Statement": ["Abe Statement","Abe statement","Abe danwa","70th anniversary statement","Seventieth Anniversary Statement"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51937,7 +51962,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kono_Statement": ["text","history","japan","heisei","diplomacy","comfort women"],
 "Japan–South_Korea_Comfort_Women_Agreement": ["event","history","japan","korea","diplomacy","comfort women"],
 "Japanese_war_reparations": ["event","history","japan","postwar","diplomacy","economy"],
-"South_Korean_forced-labour_rulings": ["event","law","history","japan","korea","diplomacy"]
+"South_Korean_forced-labour_rulings": ["event","law","history","japan","korea","diplomacy"],
+"Nippon_Kaigi": ["institution","politics","japan","nationalism","memory"],
+"Nanjing_Massacre_denial": ["concept","history","japan","memory","second world war"],
+"Hiroshima_Peace_Memorial": ["building","history","japan","memory","hiroshima"],
+"Hiroshima_Peace_Memorial_Museum": ["institution","history","japan","memory","hiroshima"],
+"Japan_Council_against_Atomic_and_Hydrogen_Bombs": ["institution","history","japan","peace movement","nuclear weapons"],
+"Hirohito's_war_responsibility": ["concept","history","japan","memory","emperor"],
+"Kuril_Islands_dispute": ["event","history","japan","russia","islands"],
+"Japan–China_Joint_History_Research_Committee": ["institution","history","japan","china"],
+"Abe_Statement": ["event","history","japan","memory"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
