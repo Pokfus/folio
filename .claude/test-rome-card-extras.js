@@ -1680,7 +1680,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-757 map marks Cirencester, Silchester and Rome", ["Cirencester", "Silchester", "Rome"].every((x) => rbr757Map.includes(x)), JSON.stringify(rbr757Map));
   await open("rm-758");
   const lnd758 = await facts();
-  check("rm-758 tells the town's first centuries in six rows", lnd758.label === "The town's first centuries" && lnd758.rows.length === 6 && /57 CE/.test(lnd758.rows[1][0]) && /Augusta/.test(lnd758.rows[5][1]), JSON.stringify(lnd758.rows));
+  check("rm-758 tells the town's first centuries in six rows", lnd758.label === "The town's story, in order" && lnd758.rows.length === 6 && /57 CE/.test(lnd758.rows[1][0]) && /Augusta/.test(lnd758.rows[5][1]), JSON.stringify(lnd758.rows));
   check("rm-758 links a Roman colonia, not Augusta in Maine or the biographer", lnd758.links.includes("colony=Colonia_(Roman)") && !/=Augusta"|=Suetonius"|=Colony"/.test(JSON.stringify(lnd758.links)), JSON.stringify(lnd758.links));
   check("rm-758 shows the Roman wall at Tower Hill", /Roman_Wall_at_Tower_Hill_1/.test(lnd758.img || ""), lnd758.img);
   const lnd758Keys = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
