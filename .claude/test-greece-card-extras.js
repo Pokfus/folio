@@ -193,6 +193,8 @@
         links nothing; a map at last, Troy in gold with Snake Island (Wikidata Q155868), later thought the White Isle; the 960px picture.
      gr-949 (Hector): Hector in the Iliad and after as a table, book 6 to his grave at Thebes, with source 5 (his mind) cited at last;
         Butler's Minerva called Athena; Troy in gold with Thebes; the 960px picture.
+     gr-951 (Odysseus): Odysseus in epic and after as a table, Iliad 3 to the west, with source 8 (the traveller) cited at last; the
+        20th year in numerals; rags links nothing (it opened Raga); Ithaca in gold with Mount Parnassus and Troy; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1111,6 +1113,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const hecMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-949's map names Troy and Thebes", ["Troy", "Thebes"].every((x) => hecMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(hecMap));
+  await open("gr-951");
+  const ods = await facts();
+  check("gr-951 has Odysseus in epic and after, Iliad 3 first and the west last", ods.label === "Odysseus in epic and after" && ods.rows.length === 8 && ods.rows[0][0] === "Iliad 3" && ods.rows[7][0] === "The west" && ods.rows[5][0] === "The traveller" && ods.cellFn >= 8 && !ods.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(ods.rows.map((r) => r[0])));
+  check("gr-951's rags link nothing, and the year is the 20th", !ods.links.concat(ods.cellLinks).some((x) => /=Raga$/.test(x)) && await page.evaluate(() => document.querySelector("#cpgBack .abstract").textContent.includes("in the 20th year")), JSON.stringify(ods.links));
+  check("gr-951's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Head_Odysseus_MAR_Sperlonga/.test(ods.img), ods.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const odsMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-951's map names Ithaca, Mount Parnassus and Troy", ["Ithaca", "Mount Parnassus", "Troy"].every((x) => odsMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(odsMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
