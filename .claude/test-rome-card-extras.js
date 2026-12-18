@@ -152,6 +152,7 @@
      rm-584 Nicene Creed: 325 against the longer text, Rylands papyrus
      rm-586 Constantinople: ancient voices, Gibbon quote, Troy and Rome
      rm-594 Arch of Constantine: sculpture table, date-only number section
+     rm-615 Augustine of Hippo: life table, Confessions 8.12 quote, Milan on the map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1567,6 +1568,14 @@ const srv = http.createServer((rq, rs) => {
   const acdKeys = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
   check("rm-594 number section holds the date only", JSON.stringify(acdKeys) === JSON.stringify(["Dedicated"]), JSON.stringify(acdKeys));
   check("rm-594 attic no longer links Attica", !/=Attica"/.test(JSON.stringify(AcD.links)), JSON.stringify(AcD.links));
+  await open("rm-615");
+  const AugHip = await facts();
+  check("rm-615 life table starts with the birth and ends at the siege", AugHip.label === "Augustine's life" && AugHip.rows.length === 7 && /Born at Thagaste/.test(AugHip.rows[0][1]) && /Vandal siege/.test(AugHip.rows[6][1]), JSON.stringify(AugHip.rows));
+  check("rm-615 quote is one passage from Confessions 8.12", AugHip.quote && /Take up and read/.test(AugHip.quote) && !/…/.test(AugHip.quote), AugHip.quote);
+  check("rm-615 links Roman Africa, not the hippopotamus", AugHip.links.includes("Africa=Africa_(Roman_province)") && !/Hippopotamus/.test(JSON.stringify(AugHip.links)), JSON.stringify(AugHip.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const augHippoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-615 map marks Hippo Regius, Thagaste and Milan", ["Hippo Regius", "Thagaste", "Milan"].every((x) => augHippoMap.includes(x)), JSON.stringify(augHippoMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
