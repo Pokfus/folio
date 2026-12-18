@@ -1451,16 +1451,16 @@ that comes to hand.
     jp-948  The Izumo tradition
     jp-949  Buddhism in Japan
     jp-950  The Buddhist temple in Japanese life
-    jp-951  Japanese Buddhist funerals and the ancestors
+    jp-951  Funeral Buddhism
     jp-952  Bon Festival
     jp-953  Shugendō
     jp-954  Yamabushi
     jp-955  Japanese folk religion
     jp-956  Yōkai
     jp-957  Onryō
-    jp-958  Divination and fortune in Japan
-    jp-959  Confucianism in Japanese life
-    jp-960  Daoist and yin-yang elements in Japanese religion
+    jp-958  Omikuji
+    jp-959  Confucianism in Japan
+    jp-960  Daoism in Japan
     jp-961  The Japanese religious year
     jp-962  Japanese new religions
     jp-963  Tenrikyo

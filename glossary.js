@@ -16416,7 +16416,17 @@ window.GLOSSARY = {
 "Noro_(priestess)": "",
 "Bingata": "",
 "Sanshin": "",
-"Ryukyu_Disposition": ""
+"Ryukyu_Disposition": "",
+"Funeral_Buddhism": "",
+"Bon_Festival": "",
+"Shugendō": "",
+"Yamabushi": "",
+"Japanese_folk_religion": "",
+"Yōkai": "",
+"Onryō": "",
+"O-mikuji": "",
+"Confucianism_in_Japan": "",
+"Daoism_in_Japan": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -35427,7 +35437,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Noro_(priestess)": ["Noro","noro","nuru"],
 "Bingata": ["bingata"],
 "Sanshin": ["sanshin"],
-"Ryukyu_Disposition": ["Ryūkyū Disposition","Ryūkyū shobun","Ryukyu shobun"]
+"Ryukyu_Disposition": ["Ryūkyū Disposition","Ryūkyū shobun","Ryukyu shobun"],
+"Funeral_Buddhism": ["Sōshiki bukkyō","Soshiki bukkyo","funeral Buddhism"],
+"Bon_Festival": ["Obon","O-Bon","Bon festival","Urabon","Urabon'e"],
+"Shugendō": ["Shugendo","Shugendō"],
+"Yamabushi": ["yamabushi","Shugenja","shugenja"],
+"Japanese_folk_religion": ["Japanese folk religion","Minkan shinkō","minkan shinko","Minzoku shūkyō"],
+"Yōkai": ["Yokai","yōkai","yokai","Bakemono","bakemono"],
+"Onryō": ["Onryo","onryō","onryo"],
+"O-mikuji": ["Omikuji","omikuji","O-mikuji","mikuji"],
+"Confucianism_in_Japan": ["Japanese Confucianism","Confucianism in Japan"],
+"Daoism_in_Japan": ["Taoism in Japan","Daoism in Japan"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52205,7 +52225,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Noro_(priestess)": ["title","religion","history","japan","ryukyu"],
 "Bingata": ["practice","art","history","japan","ryukyu","textiles"],
 "Sanshin": ["object","music","history","japan","ryukyu"],
-"Ryukyu_Disposition": ["event","history","japan","ryukyu","meiji","colonialism"]
+"Ryukyu_Disposition": ["event","history","japan","ryukyu","meiji","colonialism"],
+"Funeral_Buddhism": ["practice","religion","japan","buddhism","death"],
+"Bon_Festival": ["event","religion","japan","buddhism","festival"],
+"Shugendō": ["religion","history","japan","buddhism","mountains"],
+"Yamabushi": ["people","religion","japan","buddhism","mountains"],
+"Japanese_folk_religion": ["religion","japan","folklore"],
+"Yōkai": ["creature","japan","folklore","art"],
+"Onryō": ["creature","religion","japan","folklore"],
+"O-mikuji": ["practice","religion","japan","divination"],
+"Confucianism_in_Japan": ["religion","japan","philosophy","confucianism"],
+"Daoism_in_Japan": ["religion","history","japan","daoism"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

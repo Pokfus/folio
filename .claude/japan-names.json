@@ -717,5 +717,15 @@
   "jp-927": ["紅型", "bingata"],
   "jp-928": ["三線", "sanshin"],
   "jp-929": ["琉球処分", "Ryūkyū shobun"],
-  "jp-930": ["沖縄県", "Okinawa-ken"]
+  "jp-930": ["沖縄県", "Okinawa-ken"],
+  "jp-951": ["葬式仏教", "Sōshiki bukkyō"],
+  "jp-952": ["お盆（盂蘭盆会）", "Obon (Urabon'e)"],
+  "jp-953": ["修験道", "Shugendō"],
+  "jp-954": ["山伏", "Yamabushi"],
+  "jp-955": ["民間信仰", "Minkan shinkō"],
+  "jp-956": ["妖怪", "Yōkai"],
+  "jp-957": ["怨霊", "Onryō"],
+  "jp-958": ["おみくじ（御神籤）", "Omikuji (o-mikuji)"],
+  "jp-959": ["日本の儒教", "Nihon no jukyō"],
+  "jp-960": ["日本の道教", "Nihon no dōkyō"]
 }
