@@ -1444,13 +1444,13 @@ that comes to hand.
     jp-941  Shinto
     jp-942  Kami
     jp-943  Shinto shrine
-    jp-944  Shinto ritual and purification
-    jp-945  Japanese festivals
+    jp-944  Harae
+    jp-945  Matsuri
     jp-946  Japanese creation myth
     jp-947  Amaterasu
-    jp-948  The Izumo tradition
+    jp-948  Izumo-taisha
     jp-949  Buddhism in Japan
-    jp-950  The Buddhist temple in Japanese life
+    jp-950  Buddhist temples in Japan
     jp-951  Funeral Buddhism
     jp-952  Bon Festival
     jp-953  Shugendō
@@ -1476,14 +1476,14 @@ that comes to hand.
 
     jp-971  Japanese language
     jp-972  Japanese writing system
-    jp-973  Kanji
-    jp-974  Hiragana and katakana
+    jp-973  Jōyō kanji
+    jp-974  Katakana
     jp-975  Japanese dialects
     jp-976  Japanese literature
-    jp-977  The modern Japanese novel
+    jp-977  I-novel
     jp-978  Yasunari Kawabata
     jp-979  Yukio Mishima
-    jp-980  Kenzaburō Ōe
+    jp-980  Ōe Kenzaburō
     jp-981  Haruki Murakami
     jp-982  Japanese poetry in the modern age
     jp-983  Modern Japanese theatre

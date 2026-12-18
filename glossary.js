@@ -16443,7 +16443,26 @@ window.GLOSSARY = {
 "Religious_Corporations_Law": "",
 "Mushūkyō": "",
 "Junrei": "",
-"Shikoku_Pilgrimage": ""
+"Shikoku_Pilgrimage": "",
+"Shinto": "",
+"Kami": "",
+"Shinto_shrine": "",
+"Harae": "",
+"Matsuri": "",
+"Japanese_creation_myth": "",
+"Amaterasu": "",
+"Izumo-taisha": "",
+"Buddhism_in_Japan": "",
+"Buddhist_temples_in_Japan": "",
+"Japanese_language": "",
+"Japanese_writing_system": "",
+"Jōyō_kanji": "",
+"Katakana": "",
+"Japanese_dialects": "",
+"Japanese_literature": "",
+"I-novel": "",
+"Yasunari_Kawabata": "",
+"Kenzaburō_Ōe": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24189,7 +24208,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tenrikyo": "1838–",
 "Soka_Gakkai": "1930–",
 "United_Church_of_Christ_in_Japan": "1941–",
-"Religious_Corporations_Law": "1951"
+"Religious_Corporations_Law": "1951",
+"Jōyō_kanji": "1981",
+"Yasunari_Kawabata": "1899–1972",
+"Kenzaburō_Ōe": "1935–2023"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35489,7 +35511,22 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Religious_Corporations_Law": ["Religious Corporations Act","Shūkyō Hōjin Hō","shūkyō hōjin hō"],
 "Mushūkyō": ["mushūkyō","mushukyo","Mushukyo"],
 "Junrei": ["junrei"],
-"Shikoku_Pilgrimage": ["Shikoku pilgrimage","Shikoku henro","henro"]
+"Shikoku_Pilgrimage": ["Shikoku pilgrimage","Shikoku henro","henro"],
+"Shinto": ["Shintō","Shintoism"],
+"Shinto_shrine": ["Shinto shrines","jinja"],
+"Harae": ["harai"],
+"Japanese_creation_myth": ["Kuniumi"],
+"Amaterasu": ["Amaterasu Ōmikami","Amaterasu Omikami"],
+"Izumo-taisha": ["Izumo Taisha","Izumo Ōyashiro","Izumo Grand Shrine","Izumo Oyashiro"],
+"Buddhism_in_Japan": ["Japanese Buddhism"],
+"Buddhist_temples_in_Japan": ["Buddhist temple in Japan","Japanese Buddhist temples"],
+"Japanese_writing_system": ["Japanese script"],
+"Jōyō_kanji": ["Joyo kanji","jōyō kanji","joyo kanji"],
+"Katakana": ["katakana"],
+"Japanese_dialects": ["Japanese dialect"],
+"I-novel": ["I-novels","shishōsetsu","shishosetsu","watakushi shōsetsu","watakushi shosetsu"],
+"Yasunari_Kawabata": ["Kawabata Yasunari"],
+"Kenzaburō_Ōe": ["Ōe Kenzaburō","Oe Kenzaburo","Kenzaburo Oe","Kenzaburō Ōe"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52294,7 +52331,26 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Religious_Corporations_Law": ["text","law","religion","japan","politics"],
 "Mushūkyō": ["concept","religion","japan","society"],
 "Junrei": ["practice","religion","japan","pilgrimage","buddhism"],
-"Shikoku_Pilgrimage": ["practice","religion","japan","pilgrimage","buddhism","shikoku"]
+"Shikoku_Pilgrimage": ["practice","religion","japan","pilgrimage","buddhism","shikoku"],
+"Shinto": ["religion","history","japan","shinto","kami"],
+"Kami": ["concept","religion","japan","shinto"],
+"Shinto_shrine": ["building","religion","japan","shinto","architecture"],
+"Harae": ["practice","religion","japan","shinto","ritual"],
+"Matsuri": ["practice","religion","japan","shinto","festival"],
+"Japanese_creation_myth": ["text","religion","mythology","japan","shinto"],
+"Amaterasu": ["deity","religion","mythology","japan","shinto"],
+"Izumo-taisha": ["building","religion","japan","shinto","izumo"],
+"Buddhism_in_Japan": ["religion","history","japan","buddhism"],
+"Buddhist_temples_in_Japan": ["institution","religion","japan","buddhism"],
+"Japanese_language": ["concept","language","history","japan"],
+"Japanese_writing_system": ["technology","writing","language","japan"],
+"Jōyō_kanji": ["text","writing","language","japan"],
+"Katakana": ["technology","writing","language","japan"],
+"Japanese_dialects": ["concept","language","japan"],
+"Japanese_literature": ["culture","literature","japan"],
+"I-novel": ["concept","literature","japan"],
+"Yasunari_Kawabata": ["person","literature","japan","20th century"],
+"Kenzaburō_Ōe": ["person","literature","japan","20th century"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
