@@ -274,6 +274,8 @@
         period of North America; a plain map from Massalia to Miletus; the 960px temple of Apollo at Syracuse.
      gr-338 (archaic temple): early temples site by site as a table; a number section of years (Isthmia, Thermos) for the
         century that gave no sort year; bronze and clay link nothing; a plain map from Thermos to Ephesus; the 960px Corinth temple.
+     gr-339 (Doric order): Doric temples place by place as a table, Olympia's Heraion and Corfu's temple of Artemis linked; the
+        Aeolic forms of Assos link nothing; "20 shallow flutes" in numerals; a plain map from Paestum to Assos; the 960px Hera temple I.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1526,6 +1528,16 @@ const srv = http.createServer((rq, rs) => {
   check("gr-338's picture is the 960px thumbnail of the temple of Apollo at Corinth", /upload\.wikimedia\.org\/.*\/960px-Korinth_BW_2017-10-10_10-55-28\.jpg/.test(atem.img), atem.img);
   const atemLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-338"); return c && c.locator; });
   check("gr-338's map is plain, Isthmia with Corinth, Thermos, Dreros, Samos, Ephesus, the Argive Heraion and Ano Mazaraki", atemLoc && atemLoc.plain === true && atemLoc.name === "Isthmia" && ["Corinth", "Thermos", "Dreros", "Samos", "Ephesus", "Argive Heraion", "Ano Mazaraki"].every((n) => atemLoc.also.some((a) => a.name === n)), JSON.stringify(atemLoc));
+  await open("gr-339");
+  const dor = await facts();
+  check("gr-339 has Doric temples place by place, Olympia first and Aegina last", dor.label === "Doric temples, place by place" && dor.rows.length === 6 && dor.rows[0][0] === "Olympia" && dor.rows[5][0] === "Aegina" && dor.cellFn >= 6, JSON.stringify(dor.rows.map((r) => r[0])));
+  check("…with the temple of Hera at Olympia, the temple of Artemis at Corfu, Assos, Paestum and Aegina linked in its cells", ["Temple_of_Hera,_Olympia", "Temple_of_Artemis,_Corfu", "Assos", "Paestum", "Aegina"].every((k) => dor.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(dor.cellLinks));
+  check("gr-339's Aeolic forms link nothing", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => s.dataset.k === "Aeolians")));
+  check("gr-339's flutes are written as 20, not twenty", await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-339"); return /20 shallow flutes/.test(c.question) && !/twenty/i.test(c.question); }));
+  check("gr-339's number section is the first features and the full order", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "First features|Fully formed"));
+  check("gr-339's picture is the 960px thumbnail of the first temple of Hera at Paestum", /upload\.wikimedia\.org\/.*\/960px-Hera_temple_I_-_Paestum_-_Poseidonia_-_July_13th_2013_-_01\.jpg/.test(dor.img), dor.img);
+  const dorLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-339"); return c && c.locator; });
+  check("gr-339's map is plain, Olympia with Argos, Thermos, Corfu, Aegina, Nemea, Paestum and Assos", dorLoc && dorLoc.plain === true && dorLoc.name === "Olympia" && ["Argos", "Thermos", "Corfu", "Aegina", "Nemea", "Paestum", "Assos"].every((n) => dorLoc.also.some((a) => a.name === n)), JSON.stringify(dorLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
