@@ -16370,7 +16370,14 @@ window.GLOSSARY = {
 "Sōryō_kisei": "",
 "Yamaichi_Securities": "",
 "Zero_interest-rate_policy": "",
-"1993_Japanese_general_election": ""
+"1993_Japanese_general_election": "",
+"1994_Japanese_electoral_reform": "",
+"Junichiro_Koizumi": "",
+"Legislation_for_Peace_and_Security": "",
+"International_Peace_Cooperation_Law": "",
+"Kobe_earthquake": "",
+"Tokyo_subway_sarin_attack": "",
+"Aum_Shinrikyo": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24078,7 +24085,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Plaza_Accord": "1985",
 "Japanese_asset_price_bubble": "1986–1991",
 "Sōryō_kisei": "1990–1991",
-"1993_Japanese_general_election": "1993"
+"1993_Japanese_general_election": "1993",
+"1994_Japanese_electoral_reform": "1994",
+"Junichiro_Koizumi": "1942–",
+"Legislation_for_Peace_and_Security": "2015",
+"International_Peace_Cooperation_Law": "1992",
+"Kobe_earthquake": "1995",
+"Tokyo_subway_sarin_attack": "1995",
+"Aum_Shinrikyo": "1984"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35305,7 +35319,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sōryō_kisei": ["soryo kisei","total volume restriction","quantitative restrictions on real estate loans"],
 "Yamaichi_Securities": ["Yamaichi","Yamaichi Shōken","Yamaichi Shoken"],
 "Zero_interest-rate_policy": ["zero interest rate policy","ZIRP"],
-"1993_Japanese_general_election": ["1993 general election","40th general election"]
+"1993_Japanese_general_election": ["1993 general election","40th general election"],
+"1994_Japanese_electoral_reform": ["Four Political Reform Laws","political reform laws of 1994","1994 electoral reform"],
+"Junichiro_Koizumi": ["Koizumi Jun'ichirō","Koizumi Jun’ichirō","Koizumi Junichiro","Jun'ichirō Koizumi","Jun’ichirō Koizumi"],
+"Legislation_for_Peace_and_Security": ["Peace and Security Legislation","security legislation of 2015","2015 security legislation"],
+"International_Peace_Cooperation_Law": ["Act on Cooperation for United Nations Peacekeeping Operations and Other Operations","PKO Law","PKO Act","Peacekeeping Law"],
+"Kobe_earthquake": ["Great Hanshin earthquake","Great Hanshin-Awaji Earthquake","Hanshin-Awaji earthquake","1995 Kobe earthquake"],
+"Tokyo_subway_sarin_attack": ["Tokyo sarin attack","subway sarin attack","sarin gas attack on the Tokyo subway"],
+"Aum_Shinrikyo": ["Aum Shinrikyō"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52034,7 +52055,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sōryō_kisei": ["event","history","japan","economy","finance"],
 "Yamaichi_Securities": ["institution","history","japan","economy","finance"],
 "Zero_interest-rate_policy": ["concept","economy","finance","japan"],
-"1993_Japanese_general_election": ["event","history","japan","politics"]
+"1993_Japanese_general_election": ["event","history","japan","politics"],
+"1994_Japanese_electoral_reform": ["law","politics","japan","elections","history"],
+"Junichiro_Koizumi": ["person","politics","japan","history"],
+"Legislation_for_Peace_and_Security": ["law","politics","japan","military","history"],
+"International_Peace_Cooperation_Law": ["law","politics","japan","military","peacekeeping"],
+"Kobe_earthquake": ["event","disaster","earthquake","japan","history"],
+"Tokyo_subway_sarin_attack": ["event","terrorism","japan","history"],
+"Aum_Shinrikyo": ["religion","organisation","japan","terrorism","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

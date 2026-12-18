@@ -1327,13 +1327,13 @@ that comes to hand.
     jp-838  Yamaichi Securities
     jp-839  zero interest-rate policy
     jp-840  1993 Japanese general election
-    jp-841  The electoral reform of 1994
-    jp-842  Junichiro Koizumi
-    jp-843  The Democratic Party of Japan government
-    jp-844  Shinzo Abe
+    jp-841  Four Political Reform Laws
+    jp-842  Koizumi Jun'ichirō
+    jp-843  Democratic Party of Japan
+    jp-844  Abe Shinzō
     jp-845  Abenomics
-    jp-846  The argument over Article 9 and collective self-defence
-    jp-847  The Self-Defense Forces since 1991
+    jp-846  Legislation for Peace and Security
+    jp-847  International Peace Cooperation Law
     jp-848  Great Hanshin earthquake
     jp-849  Tokyo subway sarin attack
     jp-850  Aum Shinrikyo
