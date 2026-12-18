@@ -59,6 +59,8 @@
         a denarius of Ancus Marcius as the 960px picture; the Roman Senate, interreges, Forum and Capitol temple linked.
      rm-048 (Seven Hills of Rome): Strabo's and Livy's hill-by-hill accounts as a table; the hills with the Monti Sabatini and the Alban
         Hills, their volcanoes, as red dots (no close-up of the city); a plan of the hills as the 960px picture; the burials moved dated.
+     rm-049 (Palatine Hill): the hill through the centuries as a table, huts to palaces; the picture a 960px thumbnail with a fuller caption;
+        "first settlement" never opens Augustus's settlement of 27 BCE.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -752,6 +754,13 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const shm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-048's map marks the hills between the Monti Sabatini and the Alban Hills", ["Seven Hills of Rome", "Monti Sabatini", "Alban Hills"].every((x) => shm.includes(x)), JSON.stringify(shm));
+  await open("rm-049");
+  const Pl = await facts();
+  check("rm-049 has the Palatine through the centuries, the Iron Age to the empire", Pl.label === "The Palatine through the centuries" && Pl.rows.length === 7 && Pl.rows[0][0] === "Iron Age" && Pl.rows[6][0] === "the empire" && Pl.cellFn >= 9, JSON.stringify(Pl.rows.map((r) => r[0])));
+  check("rm-049's table links the temple of Apollo Palatinus and Nero", ["Temple_of_Apollo_Palatinus", "Nero"].every((k) => Pl.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Pl.cellLinks));
+  check("rm-049's first settlement never opens Augustus's settlement of 27 BCE", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => s.dataset.k === "First_settlement_of_27_BCE")));
+  check("rm-049 keeps Livy on the augury (1.7)", /Romulus chose the Palatine/.test(Pl.quote), Pl.quote.slice(0, 60));
+  check("rm-049's picture is the 960px Circus Maximus and Domus Augustana", /\/960px-Circus_Maximus_et_Domus_Augustana/.test(Pl.img), Pl.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
