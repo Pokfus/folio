@@ -157,6 +157,7 @@
      rm-624 Gothic sack of Rome: accounts table, a map, Sylvestre's painting
      rm-637 Eastern Roman Empire: why the east survived, the realm in 395
      rm-640 Legacy of the Roman Empire: heirs table, four-city map, coronation drawing
+     rm-644 centurion: five centurions, one-passage quote, Caelius's tombstone
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1610,6 +1611,12 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const lgMapHeirs = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-640 map marks Rome, Constantinople, Saint-Denis and Pskov", ["Rome", "Constantinople", "Saint-Denis", "Pskov"].every((x) => lgMapHeirs.includes(x)), JSON.stringify(lgMapHeirs));
+  await open("rm-644");
+  const CnJ = await facts();
+  check("rm-644 names five centurions and their sources", CnJ.label === "Five centurions in the sources" && CnJ.rows.length === 5 && /Bring another/.test(CnJ.rows[2][2]) && /Varus/.test(CnJ.rows[4][2]), JSON.stringify(CnJ.rows));
+  check("rm-644 quote is one passage of Gallic War 5.44", CnJ.quote && /This very day shall decide our disputes/.test(CnJ.quote) && !/…/.test(CnJ.quote), CnJ.quote);
+  check("rm-644 Titus Pullo no longer links the emperor Titus", !/=Titus"/.test(JSON.stringify(CnJ.links)), JSON.stringify(CnJ.links));
+  check("rm-644 shows Marcus Caelius's tombstone", /Epitaph_des_Marcus_Caelius/.test(CnJ.img || ""), CnJ.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
