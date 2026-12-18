@@ -1410,14 +1410,14 @@ that comes to hand.
 
     jp-911  Ryukyu Islands
     jp-912  Ryukyuan languages
-    jp-913  Ryukyuan prehistory
+    jp-913  Shellmidden period
     jp-914  Gusuku period
-    jp-915  Gusuku
+    jp-915  gusuku
     jp-916  Ryukyu Kingdom
-    jp-917  Shō Hashi and the unification of Okinawa
+    jp-917  Shō Hashi
     jp-918  Shuri Castle
     jp-919  Ryukyuan maritime trade
-    jp-920  Ryūkyū and Ming China
+    jp-920  Kumemura
     jp-921  Ryukyuan missions to Imperial China
     jp-922  Ryukyuan missions to Edo
     jp-923  Shō Nei
@@ -1461,15 +1461,15 @@ that comes to hand.
     jp-958  Omikuji
     jp-959  Confucianism in Japan
     jp-960  Daoism in Japan
-    jp-961  The Japanese religious year
+    jp-961  nenjū gyōji
     jp-962  Japanese new religions
     jp-963  Tenrikyo
     jp-964  Soka Gakkai
-    jp-965  Religion and politics in postwar Japan
-    jp-966  Christianity in Japan after 1873
-    jp-967  Religion and the Japanese state since 1945
-    jp-968  Japanese attitudes to religious belonging
-    jp-969  Pilgrimage in modern Japan
+    jp-965  Komeito
+    jp-966  United Church of Christ in Japan
+    jp-967  Religious Corporations Law
+    jp-968  mushūkyō
+    jp-969  junrei
     jp-970  Shikoku Pilgrimage
 
 ### Language, letters and the arts — `jp-arts`

@@ -16426,7 +16426,24 @@ window.GLOSSARY = {
 "Onryō": "",
 "O-mikuji": "",
 "Confucianism_in_Japan": "",
-"Daoism_in_Japan": ""
+"Daoism_in_Japan": "",
+"Ryukyuan_languages": "",
+"Shellmidden_Period": "",
+"Gusuku_Period": "",
+"Gusuku": "",
+"Ryukyu_Kingdom": "",
+"Shō_Hashi": "",
+"Shuri_Castle": "",
+"Ryukyuan_maritime_trade": "",
+"Kumemura": "",
+"Tenrikyo": "",
+"Soka_Gakkai": "",
+"Japanese_new_religions": "",
+"United_Church_of_Christ_in_Japan": "",
+"Religious_Corporations_Law": "",
+"Mushūkyō": "",
+"Junrei": "",
+"Shikoku_Pilgrimage": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24164,7 +24181,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ryukyuan_missions_to_Edo": "1634–1850",
 "Shō_Nei": "1564–1620",
 "Dual_subordination_(Ryukyu)": "1609–1879",
-"Ryukyu_Disposition": "1872–1879"
+"Ryukyu_Disposition": "1872–1879",
+"Shellmidden_Period": "c. 5000 BCE – c. 1100 CE",
+"Gusuku_Period": "c. 1100 – 1429",
+"Ryukyu_Kingdom": "1429–1879",
+"Shō_Hashi": "1372–1439",
+"Tenrikyo": "1838–",
+"Soka_Gakkai": "1930–",
+"United_Church_of_Christ_in_Japan": "1941–",
+"Religious_Corporations_Law": "1951"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35447,7 +35472,24 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Onryō": ["Onryo","onryō","onryo"],
 "O-mikuji": ["Omikuji","omikuji","O-mikuji","mikuji"],
 "Confucianism_in_Japan": ["Japanese Confucianism","Confucianism in Japan"],
-"Daoism_in_Japan": ["Taoism in Japan","Daoism in Japan"]
+"Daoism_in_Japan": ["Taoism in Japan","Daoism in Japan"],
+"Ryukyuan_languages": ["Ryukyuan language","Ryūkyūan languages"],
+"Shellmidden_Period": ["Shellmidden period","Shell-mound period","Kaizuka period"],
+"Gusuku_Period": ["Gusuku period"],
+"Gusuku": ["gusuku"],
+"Ryukyu_Kingdom": ["Ryūkyū Kingdom","Kingdom of Ryukyu","Ryukyu kingdom"],
+"Shō_Hashi": ["Sho Hashi","Shō Hashi"],
+"Shuri_Castle": ["Shurijo Castle","Shuri-jō","Shurijō"],
+"Ryukyuan_maritime_trade": ["Ryukyu maritime trade","Ryūkyūan maritime trade"],
+"Kumemura": ["Kume-mura","Kume Village","Kuninda"],
+"Tenrikyo": ["Tenrikyō"],
+"Soka_Gakkai": ["Sōka Gakkai"],
+"Japanese_new_religions": ["shinshūkyō","Shinshūkyō","shinshukyo"],
+"United_Church_of_Christ_in_Japan": ["Nihon Kirisuto Kyōdan","Nihon Kirisuto Kyodan"],
+"Religious_Corporations_Law": ["Religious Corporations Act","Shūkyō Hōjin Hō","shūkyō hōjin hō"],
+"Mushūkyō": ["mushūkyō","mushukyo","Mushukyo"],
+"Junrei": ["junrei"],
+"Shikoku_Pilgrimage": ["Shikoku pilgrimage","Shikoku henro","henro"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52235,7 +52277,24 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Onryō": ["creature","religion","japan","folklore"],
 "O-mikuji": ["practice","religion","japan","divination"],
 "Confucianism_in_Japan": ["religion","japan","philosophy","confucianism"],
-"Daoism_in_Japan": ["religion","history","japan","daoism"]
+"Daoism_in_Japan": ["religion","history","japan","daoism"],
+"Ryukyuan_languages": ["language","culture","history","japan","okinawa"],
+"Shellmidden_Period": ["era","archaeology","prehistory","history","japan","okinawa"],
+"Gusuku_Period": ["era","archaeology","history","japan","okinawa"],
+"Gusuku": ["building","fortification","archaeology","history","japan","okinawa"],
+"Ryukyu_Kingdom": ["state","history","japan","okinawa","ryukyu"],
+"Shō_Hashi": ["person","ruler","history","japan","okinawa"],
+"Shuri_Castle": ["building","castle","history","japan","okinawa","naha"],
+"Ryukyuan_maritime_trade": ["practice","trade","history","japan","okinawa"],
+"Kumemura": ["place","community","history","japan","okinawa","naha"],
+"Tenrikyo": ["religion","history","japan","new religions"],
+"Soka_Gakkai": ["religion","history","japan","new religions","buddhism"],
+"Japanese_new_religions": ["religion","history","japan","new religions"],
+"United_Church_of_Christ_in_Japan": ["institution","religion","history","japan","christianity"],
+"Religious_Corporations_Law": ["text","law","religion","japan","politics"],
+"Mushūkyō": ["concept","religion","japan","society"],
+"Junrei": ["practice","religion","japan","pilgrimage","buddhism"],
+"Shikoku_Pilgrimage": ["practice","religion","japan","pilgrimage","buddhism","shikoku"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
