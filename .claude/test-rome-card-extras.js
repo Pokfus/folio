@@ -113,6 +113,7 @@
      rm-344 (First Triumvirate): the alliance's course as a table; Rome, Luca and Carrhae; the three heads;
      rm-348 (political violence): landmarks as a table; Rome and Bovillae; the death of Clodius;
      rm-352 (Vercingetorix): the rising as a table; Gergovia with Avaricum, Alesia and Rome;
+     rm-353 (Alesia): Caesar's figures as a table; a new map of Alesia and Alaise; a photograph of Mont Auxois;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1226,6 +1227,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const vxMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-352's map marks Gergovia, Avaricum, Alesia and Rome", ["Gergovia", "Avaricum", "Alesia", "Rome"].every((x) => vxMap.includes(x)), JSON.stringify(vxMap));
+  await open("rm-353");
+  const AlsV = await facts();
+  check("rm-353 sets out the siege by Caesar's own figures", AlsV.label === "The siege by Caesar’s own figures" && AlsV.rows.length === 5 && /11 miles, with 23 redoubts/.test(AlsV.rows[0][1]) && /14 miles/.test(AlsV.rows[1][1]) && /^74/.test(AlsV.rows[4][1]) && AlsV.cellFn >= 6, JSON.stringify(AlsV.rows.map((r) => r[1])));
+  check("rm-353 links the circumvallation; no Napoleon I or Germany", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ks.includes("Circumvallation") && !ks.some((k) => ["Napoleon", "Germany"].includes(k)); }), JSON.stringify(AlsV.links));
+  check("rm-353's picture is now a photograph of Mont Auxois at 960px", /\/960px-Alise-Sainte-Reine_-_View_from_Mus/.test(AlsV.img), AlsV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const alsMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-353 now has a map: Alesia and the rival site Alaise", ["Alesia", "Alaise"].every((x) => alsMap.includes(x)), JSON.stringify(alsMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
