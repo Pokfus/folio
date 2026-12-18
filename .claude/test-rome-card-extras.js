@@ -177,6 +177,7 @@
      rm-888 panem et circenses: voices table, Claudius quote, Gérôme
      rm-901 Vestal Virgin: history table, Atrium Vestae statue
      rm-905 Juno: titles table, Juno Sospita statue
+     rm-906 Minerva: honours table, Athena Giustiniani
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1766,6 +1767,11 @@ const srv = http.createServer((rq, rs) => {
   check("rm-905 lists Juno's four titles", jun905.label === "Juno's many titles" && jun905.rows.length === 4 && /Lucina/.test(jun905.rows[0][0]) && /344 BCE/.test(jun905.rows[3][1]), JSON.stringify(jun905.rows));
   check("rm-905 drops the wrong Camillus and the city of Paris", !/=Marcus_Furius_Camillus"|=Paris"|=Greece"/.test(JSON.stringify(jun905.links)) && jun905.links.includes("judgement of Paris=Judgement_of_Paris"), JSON.stringify(jun905.links));
   check("rm-905 shows the colossal Juno Sospita", /Colossal_Statue_of_Juno_Sospita/.test(jun905.img || ""), jun905.img);
+  await open("rm-906");
+  const mnv906 = await facts();
+  check("rm-906 lists where Minerva was honoured", mnv906.label === "Where Minerva was honoured" && mnv906.rows.length === 6 && /nail/.test(mnv906.rows[1][1]) && /19 March/.test(mnv906.rows[2][0]), JSON.stringify(mnv906.rows));
+  check("rm-906 drops modern Greece and the Forum's temple of Castor", !/=Greece"|=Temple_of_Castor_and_Pollux"/.test(JSON.stringify(mnv906.links)), JSON.stringify(mnv906.links));
+  check("rm-906 shows the Athena Giustiniani", /Athena_Giustiniani/.test(mnv906.img || ""), mnv906.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
