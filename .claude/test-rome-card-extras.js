@@ -49,6 +49,8 @@
         Thessalonica and Constantinople as red dots on the realm; horses link nothing.
      Difficulty 2 (from 2026-12-18): rm-001 (Ancient Italy): the languages of ancient Italy as a table; a place for each as red dots on
         the shaded peninsula; Social War and Lex Roscia in the number section, no population row; Roman citizenship and Cisalpine Gaul linked.
+     rm-002 (Apennines): the chain in Rome's story as a table; the Caudine Forks, Cannae, Reate, Saepinum, Amatrice and Norcia as red dots
+        on the range; Cannae, the Saepinum order and the 2016 earthquakes in the number section; the Gran Sasso as a 960px picture.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -685,6 +687,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const itm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-001's map marks Rome, Tarquinia, Capua, Gubbio, Este, Lugano and Tarentum", ["Rome", "Tarquinia", "Capua", "Gubbio", "Este", "Lugano", "Tarentum"].every((x) => itm.includes(x)), JSON.stringify(itm));
+  await open("rm-002");
+  const Ap = await facts();
+  check("rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes", Ap.label === "The Apennines in Rome's story" && Ap.rows.length === 6 && Ap.rows[1][0] === "321 BCE" && Ap.rows[5][0] === "2016" && Ap.cellFn >= 6, JSON.stringify(Ap.rows.map((r) => r[0])));
+  check("rm-002's table links the Caudine Forks, the Samnites, Cannae, Varro and Saepinum", ["Caudine_Forks", "Samnites", "Battle_of_Cannae", "Marcus_Terentius_Varro", "Saepinum"].every((k) => Ap.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Ap.cellLinks));
+  check("rm-002's Aufidus names Cannae; Roman Italy, peninsula, clay and sheep link nothing", Ap.links.includes("Cannae=Battle_of_Cannae") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Roman_Italy|Peninsula|Clay|Sheep)$/.test(s.dataset.k))), JSON.stringify(Ap.links));
+  check("rm-002's number section is Cannae, the Saepinum order and the earthquakes", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Cannae|Saepinum order|Earthquakes"));
+  check("rm-002 keeps Polybius on the Aufidus (3.110)", /pierced by the Aufidus/.test(Ap.quote), Ap.quote.slice(0, 60));
+  check("rm-002's picture is the 960px Campo Imperatore", /\/960px-Campo_Imperatore/.test(Ap.img), Ap.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const apm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-002's map marks Rome, the Caudine Forks, Cannae, Reate, Saepinum, Amatrice and Norcia", ["Rome", "Caudine Forks", "Cannae", "Reate", "Saepinum", "Amatrice", "Norcia"].every((x) => apm.includes(x)), JSON.stringify(apm));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

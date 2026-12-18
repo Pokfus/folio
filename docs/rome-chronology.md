@@ -961,6 +961,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Ammianus Marcellinus: born / last attested | c. 330 CE / 391 CE | `rm-969` |
 | Poggio Bracciolini: born / Cicero's speeches found / Lucretius found / died | 1380 / 1415 / 1417 / 1459 | `rm-970` |
 | the Villa Romana del Casale: main phase / later phase / also dated (a review) / excavated | c. 320 – 330 CE / c. 370 – 395 CE / c. 370 – 380 CE / 1950 – 1954 | `rm-978` |
+| the Saepinum inscription on the imperial drove road | 169 – 172 CE | `rm-002` |
+| the earthquakes of Amatrice and Norcia (central Apennines) | 2016 | `rm-002` |
 
 ## Chronology pins
 
@@ -969,6 +971,7 @@ figure that is on the date line is pinned.
 
 ```chronology-pins
 rm-001: 1000; 91; 88; 49
+rm-002: 216; 169; 172; 2016
 rm-006: 2200; 950; 1650; 1150; 1700; 1100
 rm-007: 1650; 1150
 rm-008: 900; 700
