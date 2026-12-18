@@ -179,6 +179,7 @@
      rm-905 Juno: titles table, Juno Sospita statue
      rm-906 Minerva: honours table, Athena Giustiniani
      rm-910 Vesta: temple table, Forum temple photo
+     rm-949 Virgil: life table, Mantua map, mosaic
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1778,6 +1779,14 @@ const srv = http.createServer((rq, rs) => {
   check("rm-910 tells the temple's story in eight rows", vsa910.label === "The temple's story" && vsa910.rows.length === 8 && /390 BCE/.test(vsa910.rows[2][0]) && /394 CE/.test(vsa910.rows[7][0]), JSON.stringify(vsa910.rows));
   check("rm-910 links the Vestals and drops modern Greece", vsa910.links.includes("virgin priestesses=Vestal_Virgin") && !/=Greece"/.test(JSON.stringify(vsa910.links)), JSON.stringify(vsa910.links));
   check("rm-910 shows the temple in the Forum, not the Forum Boarium's", /Foro_Romano_-_Tempio_di_Vesta/.test(vsa910.img || ""), vsa910.img);
+  await open("rm-949");
+  const vrg949 = await facts();
+  check("rm-949 tells Virgil's life from his birth", vrg949.label === "Virgil's life, as the Life tells it" && vrg949.rows.length === 6 && /70 BCE/.test(vrg949.rows[0][0]) && /Brundisium/.test(vrg949.rows[4][1]), JSON.stringify(vrg949.rows));
+  check("rm-949 drops the Andes mountains", !/=Andes"/.test(JSON.stringify(vrg949.links)), JSON.stringify(vrg949.links));
+  check("rm-949 shows the Bardo mosaic at 960px", /960px-Virgil_mosaic_in_the_Bardo/.test(vrg949.img || ""), vrg949.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const vrg949Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-949 map marks Mantua for the lost Andes and Brundisium", ["Mantua", "Brundisium", "Naples", "Athens"].every((x) => vrg949Map.includes(x)) && !vrg949Map.includes("Andes"), JSON.stringify(vrg949Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
