@@ -146,6 +146,9 @@
      gr-903 (Dionysus): Dionysus place by place as a table, Khania to Thrace and Thessaly; the Theogony's c. 700 BCE beside Linear B;
         tragedy, satyr-play, the Homeric hymn and the Tyrsenian pirates open their terms, the Spartan Lycurgus and the generic hymn link
         nothing; Thebes with Khania, Pylos, Athens, Delphi, Tenedos and Patrae; the 960px picture.
+     gr-905 (Mount Olympus): Olympus, rock and heaven as a table, the foot to Homer; the national park's 1938 in the number section;
+        the gods open the Twelve Olympians and endemic opens endemism; Olympus in gold with Elassona, Oiti, Parnassus and Athos; the
+        960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -881,6 +884,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const dioMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-903's map names Thebes, Khania, Pylos, Delphi, Tenedos and Patrae", ["Thebes", "Khania", "Pylos", "Delphi", "Tenedos", "Patrae"].every((x) => dioMap.includes(x)), JSON.stringify(dioMap));
+  await open("gr-905");
+  const olym = await facts();
+  check("gr-905 has Olympus, rock and heaven, the foot first and Homer last", olym.label === "Olympus, rock and heaven" && olym.rows.length === 8 && olym.rows[0][0] === "The foot" && olym.rows[7][0] === "In Homer" && olym.cellFn >= 11, JSON.stringify(olym.rows.map((r) => r[0])));
+  check("…with the 1938 park and the Elassona honeys", olym.rows[5][1].includes("1938") && olym.rows[6][1].includes("Elassona") && !olym.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify([olym.rows[5][1], olym.rows[6][1]]));
+  check("gr-905's gods open the Twelve Olympians and endemic opens endemism", olym.links.includes("the gods=Twelve_Olympians") && olym.links.includes("endemic=Endemism"), JSON.stringify(olym.links));
+  check("gr-905's number section is the national park", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "National park"));
+  check("gr-905's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Olympus_Mytikas_from_Skala/.test(olym.img), olym.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const olymMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-905's map names Mount Olympus, Elassona, Mount Oeta, Mount Parnassus and Mount Athos", ["Mount Olympus", "Elassona", "Mount Oeta", "Mount Parnassus", "Mount Athos"].every((x) => olymMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(olymMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);

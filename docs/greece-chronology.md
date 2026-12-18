@@ -1101,6 +1101,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Hermes: the herms mutilated; the Hymn to Hermes | 415 BCE; the hymn before 500 BCE (Richardson) or about 450 BCE (Thomas) | Thucydides 6.27; James on Richardson, BMCR 2011.04.02; Epstein on Thomas, BMCR 2023.10.42 (`gr-902`) |
 | Dionysus: Linear B | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth: Pri… (`gr-903`) |
 | Dionysus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-903`) |
+| Mount Olympus: national park | 1938 CE | Tzortzaki, Vokou and Halley, “Campanula lingulata Populations on Mt. Olympus,” 2017 (`gr-905`) |
 | Twelve Olympians: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-904`) |
 | Persephone: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-906`) |
 | Prometheus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-908`) |
@@ -2011,6 +2012,7 @@ gr-901: 700
 gr-902: 1400; 1200; 700; 415
 gr-903: 1400; 1200; 700
 gr-904: 700
+gr-905: 1938
 gr-906: 700
 gr-908: 700
 gr-909: 700
