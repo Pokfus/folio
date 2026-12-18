@@ -173,6 +173,8 @@
      gr-928 (Theseus): Theseus in story and cult as a table, the Odyssey to his sanctuary, with source 3 (Heracles as model) cited at
         last; the number section's vase span (in no sentence) replaced by the bones brought to Athens in 476 – 475 BCE; the background's
         sentences shortened; Amazon and councils link nothing; Athens in gold with Troezen, Knossos and Skyros; the 960px picture.
+     gr-929 (Minotaur): the Minotaur from myth to Knossos as a table, Apollodorus to the modern writers, with sources 4 and 5 cited at
+        last; Greek opens ancient Greece and today's Greece links nothing; Knossos in gold with Athens and Olympia; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1011,6 +1013,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const thesMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-928's map names Athens, Troezen, Knossos and Skyros", ["Athens", "Troezen", "Knossos", "Skyros"].every((x) => thesMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(thesMap));
+  await open("gr-929");
+  const mino = await facts();
+  check("gr-929 has the Minotaur from myth to Knossos, Apollodorus first and the modern writers last", mino.label === "The Minotaur from myth to Knossos" && mino.rows.length === 8 && mino.rows[0][0] === "Apollodorus 3.1" && mino.rows[7][0] === "Modern writers and artists" && mino.rows[6][0] === "Roman poets" && mino.cellFn >= 9 && !mino.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(mino.rows.map((r) => r[0])));
+  check("gr-929's Greek opens ancient Greece; today's Greece links nothing", mino.links.includes("Greek=Ancient_Greece") && !mino.links.concat(mino.cellLinks).some((x) => /=Greece$/.test(x)), JSON.stringify(mino.links));
+  check("gr-929's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Tondo_Minotaur_London_E4_MAN/.test(mino.img), mino.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const minoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-929's map names Knossos, Athens and Olympia", ["Knossos", "Athens", "Olympia"].every((x) => minoMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(minoMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
