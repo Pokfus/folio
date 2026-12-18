@@ -118,6 +118,7 @@
      rm-368 (Julian calendar): Macrobius's share-out of the 10 days as a table; a plain map of Rome and Alexandria; the picture at 960px;
      rm-370 (Brutus): a life table; a map of Philippi with Rome, Pharsalus, Xanthus and Salamis; Holmes cited; Salamis on Cyprus linked; the coin redated;
      rm-372 (Caesar's will): who it named as a table; a plain map of Rome, Lavicum and Apollonia; Livius cited; no Order of Assassins;
+     rm-374 (Second Triumvirate): its course as a table; a plain map of Bononia, Mutina, Tarentum and Rome; Lepidus, Hispania, Africa and the pontifex maximus linked;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1275,6 +1276,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const wlMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-372 now has a map: Rome, Lavicum and Apollonia", ["Rome", "Lavicum", "Apollonia"].every((x) => wlMap.includes(x)), JSON.stringify(wlMap));
+  await open("rm-374");
+  const TrV2 = await facts();
+  check("rm-374 sets out the course of the triumvirate", TrV2.label === "The course of the triumvirate" && TrV2.rows.length === 6 && /^27 November 43 BCE/.test(TrV2.rows[1][0]) && /Tarentum/.test(TrV2.rows[3][1]) && /^33 or 32 BCE/.test(TrV2.rows[5][0]) && TrV2.cellFn >= 10, JSON.stringify(TrV2.rows.map((r) => r[0])));
+  check("rm-374 links Lepidus, Hispania, the province of Africa and the pontifex maximus", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Marcus_Aemilius_Lepidus_(triumvir)", "Hispania", "Africa_(Roman_province)", "Pontifex_Maximus"].every((k) => ks.includes(k)) && !ks.some((k) => ["Spain", "Africa", "College_of_Pontiffs"].includes(k)); }), JSON.stringify(TrV2.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const trMap2 = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-374 now has a map: Bononia, Mutina, Tarentum and Rome", ["Bononia", "Mutina", "Tarentum", "Rome"].every((x) => trMap2.includes(x)), JSON.stringify(trMap2));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
