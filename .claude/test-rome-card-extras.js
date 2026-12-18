@@ -93,6 +93,7 @@
      rm-211 (Hannibal's crossing of the Alps): Polybius's measured march as a table; New Carthage, Emporium and two proposed passes on the map;
      rm-212 (war elephant): six battles as a table; Heraclea to Raphia on the map; a Carthaginian elephant shekel;
      rm-218 (Battle of Cannae): the toll in Polybius and Livy as a table; the year alone in the number section; Canusium, Venusia, Tarentum and Capua round Cannae;
+     rm-220 (Rome after Cannae): the emergency measures as a table; Rome with Cannae, Canusium, Venusia and Delphi;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1028,6 +1029,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const cnMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-218's map marks Cannae, Canusium, Venusia, Tarentum and Capua", ["Cannae", "Canusium", "Venusia", "Tarentum", "Capua"].every((x) => cnMap.includes(x)), JSON.stringify(cnMap));
+  await open("rm-220");
+  const RcV = await facts();
+  check("rm-220 lists Rome's emergency measures after Cannae", RcV.label === "The emergency measures" && RcV.rows.length === 6 && /30 days/.test(RcV.rows[0][1]) && /8,000 young slaves/.test(RcV.rows[2][1]) && /6,000 men/.test(RcV.rows[3][1]) && RcV.cellFn >= 6, JSON.stringify(RcV.rows.map((r) => r[0])));
+  check("rm-220 links Ceres, the Roman senate, the Latins and the Roman Republic; no Latin language, generic republic, Senate or horse", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Ceres_(mythology)", "Roman_Senate", "Latins", "Roman_Republic", "Quintus_Fabius_Pictor"].every((k) => ks.includes(k)) && !ks.some((k) => ["Latin", "Republic", "Senate", "Horse"].includes(k)); }), JSON.stringify(RcV.cellLinks));
+  check("rm-220's engraving is at 960px and its description no longer quotes its file name", /\/960px-Lodovico_Pogliaghi/.test(RcV.img) && await page.evaluate(() => !/file name/.test(document.querySelector("#cpgBack").textContent)), RcV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const rcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-220's map marks Rome, Cannae, Canusium, Venusia and Delphi", ["Rome", "Cannae", "Canusium", "Venusia", "Delphi"].every((x) => rcMap.includes(x)), JSON.stringify(rcMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
