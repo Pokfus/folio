@@ -16407,7 +16407,16 @@ window.GLOSSARY = {
 "Nibutani_Dam_case": "",
 "Ainu_Cultural_Promotion_Act": "",
 "Ainu_Policy_Promotion_Act": "",
-"Repatriation_of_Ainu_remains": ""
+"Repatriation_of_Ainu_remains": "",
+"Ryukyuan_missions_to_Imperial_China": "",
+"Ryukyuan_missions_to_Edo": "",
+"Shō_Nei": "",
+"Dual_subordination_(Ryukyu)": "",
+"Ryukyuan_religion": "",
+"Noro_(priestess)": "",
+"Bingata": "",
+"Sanshin": "",
+"Ryukyu_Disposition": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24140,7 +24149,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kayano_Shigeru": "1926–2006",
 "Nibutani_Dam_case": "1997",
 "Ainu_Cultural_Promotion_Act": "1997",
-"Ainu_Policy_Promotion_Act": "2019"
+"Ainu_Policy_Promotion_Act": "2019",
+"Ryukyuan_missions_to_Imperial_China": "1372–1875",
+"Ryukyuan_missions_to_Edo": "1634–1850",
+"Shō_Nei": "1564–1620",
+"Dual_subordination_(Ryukyu)": "1609–1879",
+"Ryukyu_Disposition": "1872–1879"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35404,7 +35418,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Nibutani_Dam_case": ["Nibutani Dam decision","Kayano v. Hokkaido Expropriation Committee"],
 "Ainu_Cultural_Promotion_Act": ["Ainu Culture Promotion Act","Ainu Cultural Promotion Law"],
 "Ainu_Policy_Promotion_Act": ["Ainu Promotion Act"],
-"Repatriation_of_Ainu_remains": ["Ainu ancestral remains"]
+"Repatriation_of_Ainu_remains": ["Ainu ancestral remains"],
+"Ryukyuan_missions_to_Imperial_China": ["Ryukyuan tribute missions to China"],
+"Ryukyuan_missions_to_Edo": ["Edo nobori","Edo-nobori"],
+"Shō_Nei": ["Sho Nei","King Shō Nei"],
+"Dual_subordination_(Ryukyu)": ["Dual subordination","dual subordination","ryōzoku"],
+"Ryukyuan_religion": ["Ryūkyūan religion"],
+"Noro_(priestess)": ["Noro","noro","nuru"],
+"Bingata": ["bingata"],
+"Sanshin": ["sanshin"],
+"Ryukyu_Disposition": ["Ryūkyū Disposition","Ryūkyū shobun","Ryukyu shobun"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52173,7 +52196,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Nibutani_Dam_case": ["event","law","history","japan","ainu","hokkaido"],
 "Ainu_Cultural_Promotion_Act": ["text","law","history","japan","ainu","hokkaido"],
 "Ainu_Policy_Promotion_Act": ["text","law","history","japan","ainu","hokkaido"],
-"Repatriation_of_Ainu_remains": ["event","history","archaeology","ainu","hokkaido"]
+"Repatriation_of_Ainu_remains": ["event","history","archaeology","ainu","hokkaido"],
+"Ryukyuan_missions_to_Imperial_China": ["institution","history","japan","ryukyu","china","diplomacy"],
+"Ryukyuan_missions_to_Edo": ["institution","history","japan","ryukyu","edo","diplomacy"],
+"Shō_Nei": ["ruler","history","japan","ryukyu","edo"],
+"Dual_subordination_(Ryukyu)": ["concept","history","japan","ryukyu","edo","diplomacy"],
+"Ryukyuan_religion": ["religion","history","japan","ryukyu"],
+"Noro_(priestess)": ["title","religion","history","japan","ryukyu"],
+"Bingata": ["practice","art","history","japan","ryukyu","textiles"],
+"Sanshin": ["object","music","history","japan","ryukyu"],
+"Ryukyu_Disposition": ["event","history","japan","ryukyu","meiji","colonialism"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

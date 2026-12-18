@@ -1418,16 +1418,16 @@ that comes to hand.
     jp-918  Shuri Castle
     jp-919  Ryukyuan maritime trade
     jp-920  Ryūkyū and Ming China
-    jp-921  The Ryukyuan tributary relationship
-    jp-922  Ryukyuan missions to China and Edo
-    jp-923  Invasion of Ryukyu
-    jp-924  Ryūkyū's dual subordination
-    jp-925  Ryukyuan society and religion
+    jp-921  Ryukyuan missions to Imperial China
+    jp-922  Ryukyuan missions to Edo
+    jp-923  Shō Nei
+    jp-924  Dual subordination
+    jp-925  Ryukyuan religion
     jp-926  Noro
-    jp-927  Bingata and Ryukyuan crafts
-    jp-928  Sanshin and Ryukyuan music
-    jp-929  Ryukyu Disposition
-    jp-930  Okinawa Prefecture and assimilation
+    jp-927  Bingata
+    jp-928  Sanshin
+    jp-929  Ryūkyū Disposition
+    jp-930  Okinawa Prefecture
     jp-931  The Okinawan language and the dialect placards
     jp-932  Okinawan emigration
     jp-933  Okinawa as a sacrifice for the mainland
