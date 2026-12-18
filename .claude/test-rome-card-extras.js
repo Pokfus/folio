@@ -140,6 +140,7 @@
      rm-497 Trajan's Column: the column in figures, dates-only number section, Dacian map
      rm-498 Forum of Trajan: front-to-back table, dedication-only number section, map
      rm-503 Hadrian: life and travels, the right Caesar, travels map
+     rm-508 Pantheon: through time, dates-only number section, marble map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1467,6 +1468,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const haMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-503 map marks Italica, Baiae, Rome, Athens, Jerusalem and Antinoopolis", ["Italica", "Baiae", "Rome", "Athens", "Jerusalem", "Antinoopolis"].every((x) => haMap.includes(x)), JSON.stringify(haMap));
+  await open("rm-508");
+  const PaV = await facts();
+  check("rm-508 sets out the Pantheon through time", PaV.label === "The Pantheon through time" && PaV.rows.length === 7 && /^27 BCE/.test(PaV.rows[0][0]) && /^118–125 CE/.test(PaV.rows[4][0]) && /^609 CE/.test(PaV.rows[6][0]), JSON.stringify(PaV.rows.map((r) => r[0])));
+  const paDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
+  check("rm-508's number section holds dates only", !paDate.includes("Dome") && paDate.length === 3, JSON.stringify(paDate));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const paMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-508 map marks the Pantheon, Rome and Mount Pentelicus", ["Pantheon", "Rome", "Mount Pentelicus"].every((x) => paMap.includes(x)), JSON.stringify(paMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
