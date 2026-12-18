@@ -125,6 +125,7 @@
      rm-417 (Tiberius): a life table; Misenum with Rome, Rhodes and Capri; Julia linked; no modern Germany, wolf or chronology;
      rm-421 (Arminius): his career as a table; the Weser with Kalkriese; the Hermannsdenkmal; no newspaper or modern Germany;
      rm-451 (First Jewish–Roman War): its course as a table; a plain map of Caesarea, Beth-horon, Jotapata, Jerusalem and Masada; not Florus the historian; 17 talents;
+     rm-456 (Year of the Four Emperors): the claimants as a table; a new map of Rome, Bedriacum, Cremona and Brixellum; Ramsay cited; Titus Vinius no longer the emperor Titus;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1339,6 +1340,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const jwMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-451's map marks Caesarea, Beth-horon, Jotapata, Jerusalem and Masada", ["Caesarea", "Beth-horon", "Jotapata", "Jerusalem", "Masada"].every((x) => jwMap.includes(x)), JSON.stringify(jwMap));
+  await open("rm-456");
+  const FeV = await facts();
+  check("rm-456 sets out the four claimants, their armies and their ends", FeV.label === "The four claimants" && FeV.rows.length === 4 && /Spain/.test(FeV.rows[0][1]) && /Brixellum, 16 April 69/.test(FeV.rows[1][2]) && /Gemonian stairs, 20 December 69/.test(FeV.rows[2][2]) && FeV.cellFn >= 10, JSON.stringify(FeV.rows.map((r) => r[0])));
+  check("rm-456 links the second battle and Hispania; not the emperor Titus for Titus Vinius, nor Cambridge; numerals", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return ["Second_Battle_of_Bedriacum", "Hispania", "First_Battle_of_Bedriacum"].every((k) => ks.includes(k)) && !ks.some((k) => ["Titus", "Cambridge", "Spain"].includes(k)) && /73rd year/.test(t) && /95th day/.test(t); }), JSON.stringify(FeV.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const feMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-456 now has a map: Rome, Bedriacum, Cremona and Brixellum", ["Rome", "Bedriacum", "Cremona", "Brixellum"].every((x) => feMap.includes(x)), JSON.stringify(feMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
