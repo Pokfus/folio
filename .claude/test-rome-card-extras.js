@@ -167,6 +167,7 @@
      rm-757 Roman Britain: emperors table, Silchester wall, map
      rm-758 Londinium: town table, Tower Hill wall, dates-only number section
      rm-765 Roman Egypt: offices table, papyrus, map
+     rm-769 Palmyra: Rome table, tax law, dates-only number section
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1692,6 +1693,13 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const egr765Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-765 map marks Alexandria, Oxyrhynchus and Rome", ["Alexandria", "Oxyrhynchus", "Rome"].every((x) => egr765Map.includes(x)), JSON.stringify(egr765Map));
+  await open("rm-769");
+  const plm769 = await facts();
+  check("rm-769 traces Palmyra under Rome in seven rows", plm769.label === "Palmyra under Rome's shadow" && plm769.rows.length === 7 && /137 CE/.test(plm769.rows[2][0]) && /fifth/.test(plm769.rows[5][1]), JSON.stringify(plm769.rows));
+  check("rm-769 links Roman Syria and Parthia, not modern Greece", JSON.stringify(plm769.links).includes("=Roman_Syria") && plm769.links.includes("Parthia=Parthian_Empire") && !/=Greece"|=Ancient_Greece"/.test(JSON.stringify(plm769.links)), JSON.stringify(plm769.links));
+  check("rm-769 shows the tax law", /Palmyra_Tariff_col\._1/.test(plm769.img || ""), plm769.img);
+  const plm769Keys = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
+  check("rm-769 number section holds four dates", JSON.stringify(plm769Keys) === JSON.stringify(["Antony's raid", "Tax law", "Made a colony", "Sacked"]), JSON.stringify(plm769Keys));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
