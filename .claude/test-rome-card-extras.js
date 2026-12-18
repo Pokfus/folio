@@ -142,6 +142,7 @@
      rm-503 Hadrian: life and travels, the right Caesar, travels map
      rm-508 Pantheon: through time, dates-only number section, marble map
      rm-520 Meditations: notes to print, whole Rusticus passage, Carnuntum map
+     rm-522 Commodus: life table, title links
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1484,6 +1485,11 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const meMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-520 map marks Carnuntum and Rome", ["Carnuntum", "Rome"].every((x) => meMap.includes(x)), JSON.stringify(meMap));
+  await open("rm-522");
+  const CoV = await facts();
+  check("rm-522 life table", CoV.label === "Commodus's life" && CoV.rows.length === 8 && /^31 August 161/.test(CoV.rows[0][0]) && /Cleander/.test(CoV.rows[4][1]) && /Narcissus/.test(CoV.rows[7][1]), JSON.stringify(CoV.rows.map((r) => r[0])));
+  check("rm-522 links the title Caesar, not the emperor Augustus", JSON.stringify(CoV.cellLinks).includes("Caesar_(title)") && !/=Augustus"/.test(JSON.stringify(CoV.cellLinks)) && !CoV.links.some((x) => /=Augustus$/.test(x)), JSON.stringify(CoV.cellLinks));
+  check("rm-522 picture 960", /960px-Bust_of_Emperor_Commodus/.test(CoV.img || ""), CoV.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
