@@ -158,6 +158,7 @@
      rm-637 Eastern Roman Empire: why the east survived, the realm in 395
      rm-640 Legacy of the Roman Empire: heirs table, four-city map, coronation drawing
      rm-644 centurion: five centurions, one-passage quote, Caelius's tombstone
+     rm-646 legionary: legionary against auxiliary, the Mainz relief
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1617,6 +1618,11 @@ const srv = http.createServer((rq, rs) => {
   check("rm-644 quote is one passage of Gallic War 5.44", CnJ.quote && /This very day shall decide our disputes/.test(CnJ.quote) && !/…/.test(CnJ.quote), CnJ.quote);
   check("rm-644 Titus Pullo no longer links the emperor Titus", !/=Titus"/.test(JSON.stringify(CnJ.links)), JSON.stringify(CnJ.links));
   check("rm-644 shows Marcus Caelius's tombstone", /Epitaph_des_Marcus_Caelius/.test(CnJ.img || ""), CnJ.img);
+  await open("rm-646");
+  const LgK = await facts();
+  check("rm-646 compares legionary and auxiliary", LgK.label === "Legionary and auxiliary compared" && LgK.rows.length === 3 && /diploma/.test(LgK.rows[2][2]) && /12,000 sesterces/.test(LgK.rows[2][1]), JSON.stringify(LgK.rows));
+  check("rm-646 cites the diplomas review", (await page.evaluate(() => document.querySelectorAll('sup.fn[data-fn="9"]').length)) > 0);
+  check("rm-646 shows the Mainz legionary relief", /Mongotiacum/.test(LgK.img || ""), LgK.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
