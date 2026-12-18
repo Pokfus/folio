@@ -161,6 +161,8 @@
      gr-915 (Muses): the Muses in poem and cult as a table, the Theogony to the Roman poets, with Pausanias on Ascra and Thespiae; the
         Theogony's c. 700 BCE in the number section; the Greek goddesses open ancient Greece; Mount Helicon with Ascra, Thespiae and
         Athens; the 960px picture.
+     gr-919 (centaur): centaurs in poem and art as a table, the Iliad to Cheiron on Pelion; the number section's In Homer kept and the
+        card dated; horse links nothing; Mount Pelion with Olympia and Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -950,6 +952,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const musMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-915's map names Mount Helicon, Ascra, Thespiae and Athens", ["Mount Helicon", "Ascra", "Thespiae", "Athens"].every((x) => musMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(musMap));
+  await open("gr-919");
+  const cen = await facts();
+  check("gr-919 has centaurs in poem and art, the Iliad first and Pelion last", cen.label === "Centaurs in poem and art" && cen.rows.length === 8 && cen.rows[0][0] === "Iliad 1.262–272" && cen.rows[7][0] === "Pelion" && cen.cellFn >= 9 && !cen.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(cen.rows.map((r) => r[0])));
+  check("gr-919's horse links nothing; Cheiron opens Chiron", !cen.links.concat(cen.cellLinks).some((x) => /=Horse$/.test(x)) && cen.cellLinks.includes("Cheiron=Chiron"), JSON.stringify(cen.cellLinks));
+  check("gr-919's number section is In Homer, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "In Homer"));
+  check("gr-919's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Foundry_Painter/.test(cen.img), cen.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const cenMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-919's map names Mount Pelion, Olympia and Athens", ["Mount Pelion", "Olympia", "Athens"].every((x) => cenMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(cenMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
