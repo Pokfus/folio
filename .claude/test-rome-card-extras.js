@@ -63,6 +63,8 @@
         "first settlement" never opens Augustus's settlement of 27 BCE.
      rm-050 (Capitoline Hill): the hill's long history as a table, Tarpeia marked as legend; the Forum, the Roman Republic and the Gallic
         sack linked, citadel, iron, gold, dogs and Gaul not; the engraving's caption names the Tarpeian Rock.
+     rm-054 (Capitoline Wolf): the wolf and twins in statues and coins as a table, from the Ogulnii to Sixtus IV; no modern scholar named;
+        the Roman Republic linked, bronze, wolf, clay, coins and Asia not; a 960px picture.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -769,6 +771,13 @@ const srv = http.createServer((rq, rs) => {
   check("rm-050's table links the Capitoline Triad, the Republic, the sack of 390 and Vitellius", ["Capitoline_Triad", "Roman_Republic", "Sack_of_Rome_(390_BC)", "Vitellius"].every((k) => Cp.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Cp.cellLinks));
   check("rm-050's Forum, Republic and Gauls are Rome's; citadel, iron, gold, dogs, the generic republic and Gaul link nothing", ["Forum=Forum_Romanum", "Republic=Roman_Republic", "Gauls besieging it=Sack_of_Rome_(390_BC)"].every((x) => Cp.links.includes(x)) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Citadel|Iron|Gold|Dog|Republic|Gaul)$/.test(s.dataset.k))), JSON.stringify(Cp.links));
   check("rm-050 keeps Livy on the head in the foundations (1.55)", /head of the world/.test(Cp.quote), Cp.quote.slice(0, 60));
+  await open("rm-054");
+  const Wf = await facts();
+  check("rm-054 has the wolf and twins in statues and coins, 296 BCE to the 15th century", Wf.label === "The wolf and twins, statues and coins" && Wf.rows.length === 6 && Wf.rows[0][0] === "296 BCE" && Wf.rows[5][0] === "15th century" && Wf.cellFn >= 8, JSON.stringify(Wf.rows.map((r) => r[0])));
+  check("rm-054's table links the Lupercal", Wf.cellLinks.some((x) => x.endsWith("=Lupercal")), JSON.stringify(Wf.cellLinks));
+  check("rm-054 names no modern scholar but the restorer, links Dionysius and the Roman Republic, and links no bronze, wolf, clay, coins or Asia", !/Colonna/.test(await page.evaluate(() => document.querySelector("#cpgBack .abstract").textContent)) && Wf.links.includes("Republic=Roman_Republic") && Wf.links.includes("Dionysius=Dionysius_of_Halicarnassus") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Bronze|Wolf|Roman_Italy|Republic|Clay|Coinage|Asia)$/.test(s.dataset.k))), JSON.stringify(Wf.links));
+  check("rm-054 keeps Livy on the Ogulnii's wolf (10.23)", /teats of the wolf/.test(Wf.quote), Wf.quote.slice(0, 60));
+  check("rm-054's picture is the 960px Capitoline she-wolf", /\/960px-Capitoline_she-wolf/.test(Wf.img), Wf.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
