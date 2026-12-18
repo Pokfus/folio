@@ -76,6 +76,7 @@
      rm-092: the consulship from tradition to empire, the Republic, senate, tribunes and Spain linked to Rome's;
      rm-095: the lictors by office, the 12s as numerals, no iron or Minoan double axe;
      rm-103: the tribunate from secession to empire, Ceres, the Republic and the Senate linked;
+     rm-107: three tellings of the legend side by side, Antium and the towns Livy names on the map;
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -852,6 +853,14 @@ const srv = http.createServer((rq, rs) => {
   check("rm-103 has the tribunate from the secession to Augustus", Tb.label === "The tribunate from secession to empire" && Tb.rows.length === 8 && Tb.rows[0][0] === "494 BCE, by tradition" && Tb.rows[4][0] === "133 BCE" && /Augustus/.test(Tb.rows[7][0]) && Tb.cellFn >= 8, JSON.stringify(Tb.rows.map((r) => r[0])));
   check("rm-103's table links the secession, the Second Punic War, Tiberius Gracchus, Sulla, Pompey, Augustus and the tribunician power", ["Secessio_plebis", "Second_Punic_War", "Tiberius_Gracchus", "Lucius_Cornelius_Sulla", "Pompey", "Augustus", "Tribunicia_potestas"].every((k) => Tb.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Tb.cellLinks));
   check("rm-103's Ceres, Republic and Senate are linked to Rome's", Tb.links.includes("Ceres=Ceres_(mythology)") && Tb.links.includes("Republic=Roman_Republic") && Tb.links.includes("Senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Republic|Senate)$/.test(s.dataset.k))), JSON.stringify(Tb.links));
+  await open("rm-107");
+  const Co = await facts();
+  check("rm-107 sets Livy, Plutarch and Dionysius side by side", Co.label === "Three tellings of one story" && Co.rows.length === 4 && Co.rows[1][1].startsWith("Veturia") && Co.rows[1][2].startsWith("Volumnia") && Co.rows[2][2].startsWith("Vergilia") && Co.rows[3][3].startsWith("stoned") && Co.cellFn >= 12, JSON.stringify(Co.rows));
+  check("rm-107's Volscians, treaty, senate and Fabius are linked by hand; no truth, treaty or bare Latin", Co.links.includes("Volscian=Volsci") && Co.links.includes("treaty with the Latin towns=Foedus_Cassianum") && Co.links.includes("senate=Roman_Senate") && Co.links.includes("Fabius=Quintus_Fabius_Pictor") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Treaty|Latin|Truth|Senate)$/.test(s.dataset.k))), JSON.stringify(Co.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const com = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-107's map marks Rome, Antium, Circeii, Satricum and Lavinium", ["Rome", "Antium", "Circeii", "Satricum", "Lavinium"].every((x) => com.includes(x)), JSON.stringify(com));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
