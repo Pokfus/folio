@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2b63e3cd40fa9fca","counts":{"terms":1812,"points":1576,"countries":236,"windows":2871,"faces":463,"years":118},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"577a74cae9e57710","counts":{"terms":1812,"points":1576,"countries":236,"windows":2872,"faces":463,"years":118},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1852,6 +1852,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"2b63e3cd40fa9fca","counts":
 "Afar_Region":[41.417,11.817,"region",0,0,0],
 "Afghanistan":[66.5,34.16,"country","adm0:afg",0,5.73,60.49,29.39,74.89,38.47],
 "Ageo":[139.593,35.977,"coord",0,0,0],
+"Agora":[23.722,37.972,"coord",0,0,0],
 "Agra":[78.013,27.172,"city",0,0,0],
 "Agri_Decumates":[8.3,48.2,"region",0,0,0],
 "Ahmedabad":[72.578,23.032,"city",0,0,0],

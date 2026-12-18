@@ -242,6 +242,8 @@
         Pisa is not the Tuscan city; Olympia with Elis and Pisa on the map; the 960px picture.
      gr-164 (Delphi): the sanctuary monument by monument as a table; the hymn is the Homeric Hymn and the Tholos no tomb;
         Delphi with Knossos, Sicyon, Athens and Siphnos on the map; the 960px picture.
+     gr-174 (agora): the agora from Homer to Rome as a table; Megara Hyblaia is not Megara and Homer's elders neither monks nor
+        the gerousia; a first map, plain red dots at Athens, Megara Hyblaia, Sparta, Gortyn and Thasos; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1339,6 +1341,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const dlphMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-164's map names Delphi, Knossos, Sicyon, Athens and Siphnos", ["Delphi", "Knossos", "Sicyon", "Athens", "Siphnos"].every((x) => dlphMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(dlphMap));
+  await open("gr-174");
+  const agra = await facts();
+  check("gr-174 has the agora from Homer to Rome, Homer's gathering first and Roman Athens last", agra.label === "The agora, from Homer to Rome" && agra.rows.length === 9 && agra.rows[0][0] === "Homer's gathering" && agra.rows[8][0] === "Roman Athens" && agra.cellFn >= 9 && !agra.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(agra.rows.map((r) => r[0])));
+  check("…with the Phaeacians, Megara Hyblaia, the Kerameikos, Cyrus, Gortyn and Thasos linked in its cells", ["Phaeacians", "Megara_Hyblaea", "Kerameikos", "Cyrus_the_Great", "Gortyn", "Thasos"].every((k) => agra.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(agra.cellLinks));
+  check("gr-174's Megara Hyblaia is not Megara, its elders are not monks or the Spartan gerousia, and Greece is not today's", agra.links.includes("Megara Hyblaia=Megara_Hyblaea") && !agra.links.concat(agra.cellLinks).some((x) => /=(Megara|Starets|Gerousia|Greece|Council)$/.test(x)), JSON.stringify(agra.links));
+  check("gr-174's picture is the 960px thumbnail of the agora of Thasos", /upload\.wikimedia\.org\/.*\/960px-Thasos%2C_S%C3%BCdostseite_der_Agora_3\.jpg/.test(agra.img), agra.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const agraMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-174's first map names Athens, Megara Hyblaia, Sparta, Gortyn and Thasos", ["Athens", "Megara Hyblaia", "Sparta", "Gortyn", "Thasos"].every((x) => agraMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(agraMap));
+  const agraLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-174"); return c && c.locator; });
+  check("…all plain red dots: an institution has no subject in gold", agraLoc && agraLoc.plain === true && agraLoc.also.every((a) => !a.role), JSON.stringify(agraLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
