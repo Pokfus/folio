@@ -81,6 +81,7 @@
         rm-109 (Roman dictator): the dictatorship from first to last as a table; Lanuvium, Trasimene and Cannae on the map;
      rm-110 (Twelve Tables): the tables in the modern arrangement as a table; Athens and Rome on the map; the Leipzig pediment;
      rm-124 (Gallic sack of Rome): four tellings side by side; the Allia, Veii and Caere on the map; Spence's Papirius and Livy 5.41;
+     rm-126 (geese of the Capitol): the geese in Roman memory as a table; Veii and Ardea on the map;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -905,6 +906,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const sackMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-124's map marks the Allia, Rome, Veii and Caere", ["Allia", "Rome", "Veii", "Caere"].every((x) => sackMap.includes(x)), JSON.stringify(sackMap));
+  await open("rm-126");
+  const Gse = await facts();
+  check("rm-126 has the geese in Roman memory, 390 BCE to Pliny", Gse.label === "The geese in Roman memory" && Gse.rows.length === 6 && Gse.rows[0][0] === "390 BCE, by tradition" && Gse.rows[3][0] === "344 BCE" && Gse.rows[5][0] === "1st century CE" && Gse.cellFn >= 7, JSON.stringify(Gse.rows.map((r) => r[0])));
+  check("rm-126's Gauls are the Senones and its hill the Capitoline; no elder monks, birds, dogs, citadel or region of Gaul", Gse.links.includes("Gauls=Senones") && Gse.links.includes("Capitoline hill=Capitoline_Hill") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Gaul|Citadel|Bird|Dog|Starets)$/.test(s.dataset.k))), JSON.stringify(Gse.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const gseMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-126's map marks Veii, Rome and Ardea, not a close-up of the Capitol", ["Veii", "Rome", "Ardea"].every((x) => gseMap.includes(x)), JSON.stringify(gseMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
