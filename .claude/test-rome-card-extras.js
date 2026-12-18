@@ -181,6 +181,7 @@
      rm-910 Vesta: temple table, Forum temple photo
      rm-949 Virgil: life table, Mantua map, mosaic
      rm-950 Aeneid: books and models table, the poem's places, Vatican Virgil
+     rm-952 Horace: books table, Venusia, Philippi and Rome map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1796,6 +1797,13 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const aen950Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-950 map marks the poem's places", ["Troy", "Carthage", "Lavinium", "Alba Longa", "Rome"].every((x) => aen950Map.includes(x)), JSON.stringify(aen950Map));
+  await open("rm-952");
+  const hor952 = await facts();
+  check("rm-952 lists Horace's books in order", hor952.label === "Horace's books, in order" && hor952.rows.length === 7 && /Maecenas/.test(hor952.rows[0][1]) && /Secular Hymn/.test(hor952.rows[5][1]) && /book 4/.test(hor952.rows[6][1]), JSON.stringify(hor952.rows));
+  check("rm-952 links the battle of Philippi, not the Chinese odes", hor952.links.some((x) => /=Battle_of_Philippi$/.test(x)) && !hor952.links.some((x) => /=(Classic_of_Poetry|Ancient_Greece|Philippi)$/.test(x)), JSON.stringify(hor952.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const hor952Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-952 map marks Venusia, Philippi and Rome", ["Venusia", "Philippi", "Rome"].every((x) => hor952Map.includes(x)), JSON.stringify(hor952Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
