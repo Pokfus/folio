@@ -1426,7 +1426,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-481 picture 960", /960px-Bust_Domitian/.test(DoV.img || ""), DoV.img);
   await open("rm-490");
   const FlV = await facts();
-  check("rm-490 compares the three emperors", FlV.label === "The three Flavian emperors" && FlV.rows.length === 3 && /^Vespasian/.test(FlV.rows[0][0]) && /Cutiliae/.test(FlV.rows[0][3]) && /farmhouse/.test(FlV.rows[1][3]) && /18 September 96/.test(FlV.rows[2][3]), JSON.stringify(FlV.rows));
+  check("rm-490 compares the three emperors", FlV.label === "The three Flavian emperors" && FlV.rows.length === 3 && /^Vespasian/.test(FlV.rows[0][0]) && /Cutiliae/.test(FlV.rows[0][3]) && /farmhouse/.test(FlV.rows[1][3]) && /18 September 96/.test(FlV.rows[2][3]) && !JSON.stringify(FlV.cellLinks).includes("Starets"), JSON.stringify(FlV.rows));
   check("rm-490 picture 960", /960px-Cancelleria/.test(FlV.img || ""), FlV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const flMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
