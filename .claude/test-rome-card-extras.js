@@ -136,6 +136,7 @@
      rm-480 Pliny the Elder: life table, Italy map, fleet link
      rm-481 Domitian: reign table, Dacian war source, no God link
      rm-490 Flavian dynasty: the three emperors compared, Reate map
+     rm-494 Trajan: life table, wars map, the right Selinus
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1431,6 +1432,13 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const flMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-490 map marks Reate, Falacrinae, Aquae Cutiliae and Rome", ["Reate", "Falacrinae", "Aquae Cutiliae", "Rome"].every((x) => flMap.includes(x)), JSON.stringify(flMap));
+  await open("rm-494");
+  const TrV = await facts();
+  check("rm-494 life table", TrV.label === "Trajan's life" && TrV.rows.length === 8 && /^18 September 53/.test(TrV.rows[0][0]) && /province/.test(TrV.rows[4][1]) && /Selinus/.test(TrV.rows[7][1]) && TrV.cellFn >= 12, JSON.stringify(TrV.rows.map((r) => r[0])));
+  check("rm-494 links", TrV.links.includes("Upper Germany=Germania_Superior") && !TrV.links.some((x) => /=(Selinus|Germany)$/.test(x)) && !JSON.stringify(TrV.cellLinks).includes('"Selinus"') && JSON.stringify(TrV.cellLinks).includes("Sarmizegetusa_Regia"), JSON.stringify([TrV.links, TrV.cellLinks]));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const trMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-494 map marks Italica, Selinus, Rome, Sarmizegetusa and Ctesiphon", ["Italica", "Selinus", "Rome", "Sarmizegetusa", "Ctesiphon"].every((x) => trMap.includes(x)), JSON.stringify(trMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
