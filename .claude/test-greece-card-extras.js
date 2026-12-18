@@ -252,6 +252,8 @@
         Hyblaia, Leontini and Catana on the map; the 960px picture.
      gr-219 (Byzantium): the city from Megara to Constantine as a table; a number section of the revolt, the Rhodian war and
         Constantine's bounds instead of a traditional date the background never gave; Chalcedon, Chrysopolis and Hieron on the map; the 960px coin.
+     gr-224 (coinage): coinage from electrum to the owl as a table; a plain map, Sardis with Ephesus, Gordion, Clazomenae,
+        Abdera and Athens; the 960px picture of the Clazomenae coins.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1405,6 +1407,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const byznMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-219's map names Byzantium, Chalcedon, Chrysopolis and Hieron", ["Byzantium", "Chalcedon", "Chrysopolis", "Hieron"].every((x) => byznMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(byznMap));
+  await open("gr-224");
+  const coing = await facts();
+  check("gr-224 has coinage from electrum to the owl, electrum first and Aristotle last", coing.label === "Coinage, from electrum to the owl" && coing.rows.length === 8 && coing.rows[0][0] === "Electrum" && coing.rows[7][0] === "Aristotle" && coing.cellFn >= 9 && !coing.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(coing.rows.map((r) => r[0])));
+  check("…with the Artemision, Croesus, the obol, the owls, Hippias and Aristotle linked in its cells", ["Electrum", "Artemision_at_Ephesus", "Croesus", "Obol", "Athenian_owls", "Hippias_(tyrant)", "Aristotle"].every((k) => coing.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(coing.cellLinks));
+  check("gr-224's picture is the 960px thumbnail of the Clazomenae coins", /upload\.wikimedia\.org\/.*\/960px-Izmir_Archaeology_museum_Greek_coins_5810\.jpg/.test(coing.img), coing.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const coingMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-224's map names Sardis, Ephesus, Gordion, Clazomenae, Abdera and Athens", ["Sardis", "Ephesus", "Gordion", "Clazomenae", "Abdera", "Athens"].every((x) => coingMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(coingMap));
+  const coingLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-224"); return c && c.locator; });
+  check("gr-224's map is plain: coinage is a practice, not a place", coingLoc && coingLoc.plain === true && coingLoc.name === "Sardis" && coingLoc.also.length === 5, JSON.stringify(coingLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
