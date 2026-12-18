@@ -1110,7 +1110,7 @@ const srv = http.createServer((rq, rs) => {
   await open("gr-949");
   const hec = await facts();
   check("gr-949 has Hector in the Iliad and after, book 6 first and Thebes last", hec.label === "Hector in the Iliad and after" && hec.rows.length === 8 && hec.rows[0][0] === "Iliad 6" && hec.rows[7][0] === "Thebes" && hec.rows[5][0] === "His mind" && hec.cellFn >= 10 && !hec.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(hec.rows.map((r) => r[0])));
-  check("gr-949's background calls the goddess Athena, never Minerva", await page.evaluate(() => { const t = document.querySelector("#cpgBack .abstract").textContent; return t.includes("Athena then takes the shape") && !t.includes("Minerva"); }));
+  check("gr-949's background calls the goddess Athena, never Minerva", await page.evaluate(() => { const t = [...document.querySelectorAll("#cpgBack .abstract, #cpgBack .abstract-more, #cpgBack .card-back p")].map((e) => e.textContent).join(" "); return t.includes("Athena then takes the shape") && !t.includes("Minerva"); }));
   check("gr-949's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Hector_Astyanax_MN_Jatta/.test(hec.img), hec.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
