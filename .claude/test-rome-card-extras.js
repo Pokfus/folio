@@ -126,6 +126,7 @@
      rm-421 (Arminius): his career as a table; the Weser with Kalkriese; the Hermannsdenkmal; no newspaper or modern Germany;
      rm-451 (First Jewish–Roman War): its course as a table; a plain map of Caesarea, Beth-horon, Jotapata, Jerusalem and Masada; not Florus the historian; 17 talents;
      rm-456 (Year of the Four Emperors): the claimants as a table; a new map of Rome, Bedriacum, Cremona and Brixellum; Ramsay cited; Titus Vinius no longer the emperor Titus;
+     rm-465 (Vespasian): a life table; Roman Britain and the province of Asia linked; Davies cited; numerals;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1348,6 +1349,11 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const feMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-456 now has a map: Rome, Bedriacum, Cremona and Brixellum", ["Rome", "Bedriacum", "Cremona", "Brixellum"].every((x) => feMap.includes(x)), JSON.stringify(feMap));
+  await open("rm-465");
+  const VsV = await facts();
+  check("rm-465 sets out Vespasian's life from his birth to Aquae Cutiliae", VsV.label === "Vespasian’s life" && VsV.rows.length === 7 && /^17 November 9 CE/.test(VsV.rows[0][0]) && /^born/.test(VsV.rows[0][1]) && /Alexandria/.test(VsV.rows[4][1]) && /Aquae Cutiliae/.test(VsV.rows[6][1]) && VsV.cellFn >= 11, JSON.stringify(VsV.rows.map((r) => r[0])));
+  check("rm-465 links Roman Britain and the province of Asia; numerals for the battles and towns", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return ["Roman_Britain", "Province_of_Asia"].every((k) => ks.includes(k)) && !ks.some((k) => ["Great_Britain", "Asia"].includes(k)) && /30 battles, more than 20 towns/.test(t); }), JSON.stringify(VsV.links));
+  check("rm-465's portrait is at 960px", /\/960px-Vespasian_MAntTorino_244/.test(VsV.img), VsV.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
