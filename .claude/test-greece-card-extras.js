@@ -195,6 +195,9 @@
         Butler's Minerva called Athena; Troy in gold with Thebes; the 960px picture.
      gr-951 (Odysseus): Odysseus in epic and after as a table, Iliad 3 to the west, with source 8 (the traveller) cited at last; the
         20th year in numerals; rags links nothing (it opened Raga); Ithaca in gold with Mount Parnassus and Troy; the 960px picture.
+     gr-952 (Trojan Horse): the wooden horse in poem and picture as a table, Odyssey 8 to the Mykonos pithos; Ida, horse and Proclus
+        link nothing (the glossary's Ida is Crete's, its Proclus the Neoplatonist); Troy in gold with Mount Ida and Mykonos (Wikidata
+        Q190210); the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1122,6 +1125,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const odsMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-951's map names Ithaca, Mount Parnassus and Troy", ["Ithaca", "Mount Parnassus", "Troy"].every((x) => odsMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(odsMap));
+  await open("gr-952");
+  const twh = await facts();
+  check("gr-952 has the wooden horse in poem and picture, Odyssey 8 first and the Mykonos pithos last", twh.label === "The wooden horse in poem and picture" && twh.rows.length === 8 && twh.rows[0][0] === "Odyssey 8" && twh.rows[7][0] === "The Mykonos pithos" && twh.cellFn >= 9 && !twh.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(twh.rows.map((r) => r[0])));
+  check("gr-952's Ida, horse and Proclus link nothing", !twh.links.concat(twh.cellLinks).some((x) => /=(Mount_Ida|Horse|Proclus)$/.test(x)), JSON.stringify(twh.cellLinks));
+  check("gr-952's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Mykonos_vase/.test(twh.img), twh.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const twhMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-952's map names Troy, Mount Ida and Mykonos", ["Troy", "Mount Ida", "Mykonos"].every((x) => twhMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(twhMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
