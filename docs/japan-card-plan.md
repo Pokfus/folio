@@ -1317,16 +1317,16 @@ that comes to hand.
 
 ### Japan since 1973 — `jp-contemporary`
 
-    jp-831  Japan after 1973
-    jp-832  The stable-growth economy
-    jp-833  Japan–United States trade friction
+    jp-831  Fukuda Doctrine
+    jp-832  stable growth period
+    jp-833  Structural Impediments Initiative
     jp-834  Plaza Accord
     jp-835  Japanese asset price bubble
-    jp-836  The bursting of the bubble
+    jp-836  sōryō kisei
     jp-837  Lost Decades
-    jp-838  The Japanese banking crisis of the 1990s
-    jp-839  Deflation and Japanese monetary policy
-    jp-840  The end of LDP dominance in 1993
+    jp-838  Yamaichi Securities
+    jp-839  zero interest-rate policy
+    jp-840  1993 Japanese general election
     jp-841  The electoral reform of 1994
     jp-842  Junichiro Koizumi
     jp-843  The Democratic Party of Japan government

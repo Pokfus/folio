@@ -16361,7 +16361,16 @@ window.GLOSSARY = {
 "1964_Summer_Olympics": "",
 "Expo_'70": "",
 "Salaryman": "",
-"Danchi": ""
+"Danchi": "",
+"Fukuda_Doctrine": "",
+"Stable_growth_period": "",
+"Structural_Impediments_Initiative": "",
+"Plaza_Accord": "",
+"Japanese_asset_price_bubble": "",
+"Sōryō_kisei": "",
+"Yamaichi_Securities": "",
+"Zero_interest-rate_policy": "",
+"1993_Japanese_general_election": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24062,7 +24071,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Japan_Council_against_Atomic_and_Hydrogen_Bombs": "1955–",
 "Kuril_Islands_dispute": "1945–",
 "Japan–China_Joint_History_Research_Committee": "2006–2010",
-"Abe_Statement": "2015"
+"Abe_Statement": "2015",
+"Fukuda_Doctrine": "1977",
+"Stable_growth_period": "1972–1990",
+"Structural_Impediments_Initiative": "1989–1990",
+"Plaza_Accord": "1985",
+"Japanese_asset_price_bubble": "1986–1991",
+"Sōryō_kisei": "1990–1991",
+"1993_Japanese_general_election": "1993"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35281,7 +35297,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "1964_Summer_Olympics": ["Tokyo Olympics","1964 Tokyo Olympics","Tokyo 1964","Games of the XVIII Olympiad"],
 "Expo_'70": ["Expo ’70","Expo '70","Expo 70","Osaka Expo","Japan World Exposition"],
 "Salaryman": ["salaryman","salarymen","sararīman","sarariiman","sarariman"],
-"Danchi": ["danchi","danchi-zoku","danchi estates","danchi estate"]
+"Danchi": ["danchi","danchi-zoku","danchi estates","danchi estate"],
+"Stable_growth_period": ["stable-growth period","antei seichōki","antei seichoki"],
+"Structural_Impediments_Initiative": ["SII","Japan–US Structural Impediments Initiative","Nichibei kōzō kyōgi","Nichibei kozo kyogi"],
+"Plaza_Accord": ["Plaza Agreement"],
+"Japanese_asset_price_bubble": ["bubble economy","Japanese bubble economy","baburu keiki"],
+"Sōryō_kisei": ["soryo kisei","total volume restriction","quantitative restrictions on real estate loans"],
+"Yamaichi_Securities": ["Yamaichi","Yamaichi Shōken","Yamaichi Shoken"],
+"Zero_interest-rate_policy": ["zero interest rate policy","ZIRP"],
+"1993_Japanese_general_election": ["1993 general election","40th general election"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52001,7 +52025,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "1964_Summer_Olympics": ["event","sport","olympics","japan","postwar"],
 "Expo_'70": ["event","exhibition","architecture","japan","postwar"],
 "Salaryman": ["concept","society","japan","postwar"],
-"Danchi": ["concept","architecture","housing","japan","postwar"]
+"Danchi": ["concept","architecture","housing","japan","postwar"],
+"Fukuda_Doctrine": ["concept","history","japan","diplomacy","southeast asia"],
+"Stable_growth_period": ["era","history","japan","economy","showa"],
+"Structural_Impediments_Initiative": ["event","history","japan","united states","economy","trade"],
+"Plaza_Accord": ["event","history","economy","finance","japan","united states"],
+"Japanese_asset_price_bubble": ["event","history","japan","economy","finance"],
+"Sōryō_kisei": ["event","history","japan","economy","finance"],
+"Yamaichi_Securities": ["institution","history","japan","economy","finance"],
+"Zero_interest-rate_policy": ["concept","economy","finance","japan"],
+"1993_Japanese_general_election": ["event","history","japan","politics"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
