@@ -154,6 +154,7 @@
      rm-594 Arch of Constantine: sculpture table, date-only number section
      rm-615 Augustine of Hippo: life table, Confessions 8.12 quote, Milan on the map
      rm-619 papacy: five bishops, Liber Pontificalis page, Lyons and Serdica
+     rm-624 Gothic sack of Rome: accounts table, a map, Sylvestre's painting
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1585,6 +1586,13 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const papSeeMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-619 map marks Rome, Lyons and Serdica", ["Rome", "Lyons", "Serdica"].every((x) => papSeeMap.includes(x)), JSON.stringify(papSeeMap));
+  await open("rm-624");
+  const GsG = await facts();
+  check("rm-624 sets out the ancient accounts of the sack", GsG.label === "How the sack was told" && GsG.rows.length === 5 && /treachery/.test(GsG.rows[0][1]) && /Proba/.test(GsG.rows[2][1]), JSON.stringify(GsG.rows));
+  check("rm-624 shows Sylvestre's painting", /JN_Sylvestre_1890/.test(GsG.img || ""), GsG.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const gsMap410 = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-624 now has a map of Rome", gsMap410.includes("Rome"), JSON.stringify(gsMap410));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
