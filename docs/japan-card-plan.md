@@ -1397,14 +1397,14 @@ that comes to hand.
     jp-900  Tondenhei
     jp-901  Hokkaido Former Aborigines Protection Act
     jp-902  Ainu assimilation policy
-    jp-903  The loss of Ainu land and livelihood
-    jp-904  The Ainu in the twentieth century
-    jp-905  The Ainu revival movement
+    jp-903  Ainu fishing rights
+    jp-904  Ainu Association of Hokkaido
+    jp-905  Ainu cultural revival
     jp-906  Kayano Shigeru
-    jp-907  The Nibutani Dam case
-    jp-908  The Ainu Cultural Promotion Act
-    jp-909  The 2019 recognition of the Ainu as an indigenous people
-    jp-910  Ainu remains and their repatriation
+    jp-907  Nibutani Dam case
+    jp-908  Ainu Cultural Promotion Act
+    jp-909  Ainu Policy Promotion Act
+    jp-910  Repatriation of Ainu remains
 
 ### Ryūkyū and Okinawa — `jp-ryukyu`
 

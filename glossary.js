@@ -16397,7 +16397,17 @@ window.GLOSSARY = {
 "Equal_Employment_Opportunity_Law_(Japan)": "",
 "Cool_Japan": "",
 "Free_and_Open_Indo-Pacific": "",
-"Reiwa_era": ""
+"Reiwa_era": "",
+"Hokkaido_Former_Aborigines_Protection_Act": "",
+"Ainu_assimilation_policy": "",
+"Ainu_fishing_rights": "",
+"Ainu_Association_of_Hokkaido": "",
+"Ainu_cultural_revival": "",
+"Kayano_Shigeru": "",
+"Nibutani_Dam_case": "",
+"Ainu_Cultural_Promotion_Act": "",
+"Ainu_Policy_Promotion_Act": "",
+"Repatriation_of_Ainu_remains": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24124,7 +24134,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Equal_Employment_Opportunity_Law_(Japan)": "1985",
 "Cool_Japan": "from about 2010",
 "Free_and_Open_Indo-Pacific": "from 2016",
-"Reiwa_era": "from 1 May 2019"
+"Reiwa_era": "from 1 May 2019",
+"Hokkaido_Former_Aborigines_Protection_Act": "1899–1997",
+"Ainu_Association_of_Hokkaido": "1946–",
+"Kayano_Shigeru": "1926–2006",
+"Nibutani_Dam_case": "1997",
+"Ainu_Cultural_Promotion_Act": "1997",
+"Ainu_Policy_Promotion_Act": "2019"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35378,7 +35394,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Equal_Employment_Opportunity_Law_(Japan)": ["Equal Employment Opportunity Law","Equal Employment Opportunity Act","EEOL","EEOA","Danjo Koyō Kikai Kintō Hō","Danjo Koyo Kikai Kinto Ho"],
 "Cool_Japan": ["Cool Japan Strategy","Cool Japan Fund","Kūru Japan","Kuru Japan"],
 "Free_and_Open_Indo-Pacific": ["FOIP","Free and Open Indo-Pacific vision","Free and Open Indo-Pacific strategy","Jiyū de Hirakareta Indo Taiheiyō"],
-"Reiwa_era": ["Reiwa","Reiwa period"]
+"Reiwa_era": ["Reiwa","Reiwa period"],
+"Hokkaido_Former_Aborigines_Protection_Act": ["Former Aborigines Protection Act","Hokkaido Former Natives Protection Law"],
+"Ainu_assimilation_policy": ["Ainu assimilation","assimilation of the Ainu"],
+"Ainu_fishing_rights": ["Ainu salmon fishing rights"],
+"Ainu_Association_of_Hokkaido": ["Hokkaido Utari Association","Hokkaido Ainu Association"],
+"Ainu_cultural_revival": ["Ainu revival movement","Ainu revival"],
+"Kayano_Shigeru": ["Shigeru Kayano"],
+"Nibutani_Dam_case": ["Nibutani Dam decision","Kayano v. Hokkaido Expropriation Committee"],
+"Ainu_Cultural_Promotion_Act": ["Ainu Culture Promotion Act","Ainu Cultural Promotion Law"],
+"Ainu_Policy_Promotion_Act": ["Ainu Promotion Act"],
+"Repatriation_of_Ainu_remains": ["Ainu ancestral remains"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52137,7 +52163,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Equal_Employment_Opportunity_Law_(Japan)": ["text","law","labour","women","japan"],
 "Cool_Japan": ["concept","culture","economics","japan","heisei"],
 "Free_and_Open_Indo-Pacific": ["concept","diplomacy","politics","japan","heisei"],
-"Reiwa_era": ["era","history","japan","reiwa","monarchy"]
+"Reiwa_era": ["era","history","japan","reiwa","monarchy"],
+"Hokkaido_Former_Aborigines_Protection_Act": ["text","law","history","japan","ainu","hokkaido"],
+"Ainu_assimilation_policy": ["concept","history","japan","ainu","hokkaido"],
+"Ainu_fishing_rights": ["concept","history","law","ainu","hokkaido","fishing"],
+"Ainu_Association_of_Hokkaido": ["institution","history","politics","japan","ainu","hokkaido"],
+"Ainu_cultural_revival": ["event","history","culture","ainu","hokkaido"],
+"Kayano_Shigeru": ["person","history","politics","japan","ainu","hokkaido"],
+"Nibutani_Dam_case": ["event","law","history","japan","ainu","hokkaido"],
+"Ainu_Cultural_Promotion_Act": ["text","law","history","japan","ainu","hokkaido"],
+"Ainu_Policy_Promotion_Act": ["text","law","history","japan","ainu","hokkaido"],
+"Repatriation_of_Ainu_remains": ["event","history","archaeology","ainu","hokkaido"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
