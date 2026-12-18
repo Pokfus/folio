@@ -222,6 +222,9 @@
      gr-008 (Knossos): Knossos through nine millennia as a table, the Neolithic village to the excavations, with source 3 cited
         at last; Minos Kalokairinos given a glossary term (he opened King Minos); Mount Juktas hand-linked; Greek links nothing;
         Knossos in gold with Amnisos, Mount Juktas, Gortyn and Lyktos; the 960px picture.
+     gr-056 (Mycenaean civilisation): the Mycenaean world theme by theme as a table, the shaft graves to the collapse; Thebes
+        hand-linked to the Greek city; mainland Greece and spoke link nothing; the region with Mycenae, Tiryns, Pylos, Thebes, Gla
+        and Athens; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1234,6 +1237,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const knosMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-008's map names Knossos, Amnisos, Mount Juktas, Gortyn and Lyktos", ["Knossos", "Amnisos", "Mount Juktas", "Gortyn", "Lyktos"].every((x) => knosMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(knosMap));
+  await open("gr-056");
+  const mycv = await facts();
+  check("gr-056 has the Mycenaean world theme by theme, the shaft graves first and the collapse last", mycv.label === "The Mycenaean world, theme by theme" && mycv.rows.length === 9 && mycv.rows[0][0] === "Shaft graves" && mycv.rows[8][0] === "The collapse" && mycv.cellFn >= 12 && !mycv.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(mycv.rows.map((r) => r[0])));
+  check("…with Gla, Orchomenos, the Menelaion, the Lion Gate and the Hittites linked in its cells", ["Gla", "Orchomenos", "Menelaion", "Lion_Gate", "Hittites", "Ahhiyawa"].every((k) => mycv.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(mycv.cellLinks));
+  check("gr-056's Thebes opens the Greek city; Greece and spoke link nothing", mycv.links.includes("Thebes=Thebes,_Greece") && !mycv.links.concat(mycv.cellLinks).some((x) => /=(Greece|Spoke|Thebes,_Egypt)$/.test(x)), JSON.stringify(mycv.links));
+  check("gr-056's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Mycenaean_Ceramic_Krater/.test(mycv.img), mycv.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const mycvMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-056's map names Mycenae, Tiryns, Pylos, Thebes, Gla and Athens", ["Mycenae", "Tiryns", "Pylos", "Thebes", "Gla", "Athens"].every((x) => mycvMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(mycvMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
