@@ -175,6 +175,8 @@
         sentences shortened; Amazon and councils link nothing; Athens in gold with Troezen, Knossos and Skyros; the 960px picture.
      gr-929 (Minotaur): the Minotaur from myth to Knossos as a table, Apollodorus to the modern writers, with sources 4 and 5 cited at
         last; Greek opens ancient Greece and today's Greece links nothing; Knossos in gold with Athens and Olympia; the 960px picture.
+     gr-932 (Jason): Jason in poem and play as a table, the Theogony to Apollonius; Pythian 4's 462 BCE added to the number section;
+        Iolcus in gold with Mount Pelion and Corinth; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1022,6 +1024,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const minoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-929's map names Knossos, Athens and Olympia", ["Knossos", "Athens", "Olympia"].every((x) => minoMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(minoMap));
+  await open("gr-932");
+  const jas = await facts();
+  check("gr-932 has Jason in poem and play, the Theogony first and Apollonius last", jas.label === "Jason in poem and play" && jas.rows.length === 8 && jas.rows[0][0] === "Theogony 992–1002" && jas.rows[7][0] === "Apollonius of Rhodes" && jas.cellFn >= 9 && !jas.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(jas.rows.map((r) => r[0])));
+  check("gr-932's number section is Hesiod writing and Pythian 4", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Hesiod writing|Pythian 4"));
+  check("gr-932's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Pelias_meets_Jason/.test(jas.img), jas.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const jasMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-932's map names Iolcus, Mount Pelion and Corinth", ["Iolcus", "Mount Pelion", "Corinth"].every((x) => jasMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(jasMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
