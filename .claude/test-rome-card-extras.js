@@ -132,6 +132,7 @@
      rm-471 (Titus): a life table; Aquae Cutiliae with Rome and Vesuvius; two sources cited; his full name no longer links Vespasian; no Starets or wrong Berenice;
      rm-472 (Masada): its history as a table; Masada with Engedi and Jerusalem; the revolt and Herod linked;
      rm-474 (Arch of Titus): what the arch shows as a table; Rome and Jerusalem for the central-Rome close-up; the Josephus quotation unbroken; only dates in the number section;
+     rm-479 (Herculaneum): how it was buried and found as a table; Vesuvius, Pompeii and Neapolis on the map; a number section of dates only (the unsourced founding and population gone);
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1398,6 +1399,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const atMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-474's map shows Rome and Jerusalem, not a close-up of central Rome", ["Rome", "Jerusalem"].every((x) => atMap.includes(x)), JSON.stringify(atMap));
+  await open("rm-479");
+  const HcV = await facts();
+  check("rm-479 sets out how the town was buried and found", HcV.label === "How the town was buried and found" && HcV.rows.length === 6 && /pumice/.test(HcV.rows[0][1]) && /^1709/.test(HcV.rows[3][0]) && /^1752/.test(HcV.rows[5][0]) && HcV.cellFn >= 9, JSON.stringify(HcV.rows.map((r) => r[0])));
+  check("rm-479's number section gives the burial and the three finds, no undated rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Buried79 CE/.test(t) && /Theatre found1709/.test(t) && /Papyri found1752/.test(t) && !/5,000/.test(t) && !/700/.test(t); }), "");
+  check("rm-479's picture is at 960px", /\/960px-Herculaneum_Boat_Houses/.test(HcV.img), HcV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const hcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-479's map marks Herculaneum, Vesuvius, Pompeii and Neapolis", ["Herculaneum", "Vesuvius", "Pompeii", "Neapolis"].every((x) => hcMap.includes(x)), JSON.stringify(hcMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
