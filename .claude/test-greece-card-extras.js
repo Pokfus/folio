@@ -272,6 +272,8 @@
         Nicaea or Hippocrates the physician; the Kerameikos vote of 471 BCE in the number section; a plain map; the 960px ostraka.
      gr-321 (Archaic period): the period theme by theme as a table; its Learn more tile is Archaic Greece, not the Archaic
         period of North America; a plain map from Massalia to Miletus; the 960px temple of Apollo at Syracuse.
+     gr-338 (archaic temple): early temples site by site as a table; a number section of years (Isthmia, Thermos) for the
+        century that gave no sort year; bronze and clay link nothing; a plain map from Thermos to Ephesus; the 960px Corinth temple.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1515,6 +1517,15 @@ const srv = http.createServer((rq, rs) => {
   check("gr-321's picture is the 960px thumbnail of the temple of Apollo at Syracuse", /upload\.wikimedia\.org\/.*\/960px-Syracuse%2C_Sicily_%E2%80%93_Temple_of_Apollo_wide_2024\.jpg/.test(arch.img), arch.img);
   const archLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-321"); return c && c.locator; });
   check("gr-321's map is plain, Corinth with Lefkandi, Samos, Miletus, Mantinea, Cyrene, Syracuse and Massalia", archLoc && archLoc.plain === true && archLoc.name === "Corinth" && ["Lefkandi", "Samos", "Miletus", "Mantinea", "Cyrene", "Syracuse", "Massalia"].every((n) => archLoc.also.some((a) => a.name === n)), JSON.stringify(archLoc));
+  await open("gr-338");
+  const atem = await facts();
+  check("gr-338 has early temples site by site, Samos first and colonnades last", atem.label === "Early temples, site by site" && atem.rows.length === 8 && atem.rows[0][0] === "Samos" && atem.rows[7][0] === "Colonnades" && atem.cellFn >= 8 && !atem.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(atem.rows.map((r) => r[0])));
+  check("…with the Heraion of Samos, Ephesus, Dreros, the Argive Heraion and Perseus linked in its cells", ["Heraion_of_Samos", "Ephesus", "Dreros", "Heraion_of_Argos", "Perseus_(mythology)"].every((k) => atem.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(atem.cellLinks));
+  check("gr-338's bronze and clay link nothing", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Bronze|Clay)$/.test(s.dataset.k))));
+  check("gr-338's number section is the Isthmia and Thermos temples", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Isthmia temple|Thermos temple"));
+  check("gr-338's picture is the 960px thumbnail of the temple of Apollo at Corinth", /upload\.wikimedia\.org\/.*\/960px-Korinth_BW_2017-10-10_10-55-28\.jpg/.test(atem.img), atem.img);
+  const atemLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-338"); return c && c.locator; });
+  check("gr-338's map is plain, Isthmia with Corinth, Thermos, Dreros, Samos, Ephesus, the Argive Heraion and Ano Mazaraki", atemLoc && atemLoc.plain === true && atemLoc.name === "Isthmia" && ["Corinth", "Thermos", "Dreros", "Samos", "Ephesus", "Argive Heraion", "Ano Mazaraki"].every((n) => atemLoc.also.some((a) => a.name === n)), JSON.stringify(atemLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
