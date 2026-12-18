@@ -1294,16 +1294,16 @@ that comes to hand.
     jp-808  Ministry of International Trade and Industry
     jp-809  developmental state
     jp-810  lifetime employment
-    jp-811  Keiretsu
-    jp-812  Quality management in Japanese industry
+    jp-811  keiretsu
+    jp-812  quality circle
     jp-813  Toyota Production System
-    jp-814  The Japanese car industry
-    jp-815  Japanese consumer electronics
+    jp-814  Toyota Corolla
+    jp-815  Sony
     jp-816  Shinkansen
     jp-817  1964 Summer Olympics
-    jp-818  Expo '70
-    jp-819  Urbanisation and the salaryman
-    jp-820  The postwar Japanese family
+    jp-818  Expo ’70
+    jp-819  salaryman
+    jp-820  danchi
     jp-821  Women in postwar Japan
     jp-822  Postwar education and examination pressure
     jp-823  Pollution-related diseases in Japan

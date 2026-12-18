@@ -16351,7 +16351,17 @@ window.GLOSSARY = {
 "Hirohito's_war_responsibility": "",
 "Kuril_Islands_dispute": "",
 "Japan–China_Joint_History_Research_Committee": "",
-"Abe_Statement": ""
+"Abe_Statement": "",
+"Keiretsu": "",
+"Quality_circle": "",
+"Toyota_Production_System": "",
+"Toyota_Corolla": "",
+"Sony": "",
+"Shinkansen": "",
+"1964_Summer_Olympics": "",
+"Expo_'70": "",
+"Salaryman": "",
+"Danchi": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -35261,7 +35271,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hirohito's_war_responsibility": ["Hirohito’s war responsibility","war responsibility of Hirohito","war responsibility of the emperor","emperor’s war responsibility"],
 "Kuril_Islands_dispute": ["Kuril Islands dispute","Kurile Islands dispute","Northern Territories dispute","Southern Kurils dispute","Northern Territories issue"],
 "Japan–China_Joint_History_Research_Committee": ["Japan–China Joint History Research Committee","Japan-China Joint History Research Committee","Japan–China Joint History Research","Japan-China Joint History Research","Sino-Japanese Joint History Research Committee","Nitchū rekishi kyōdō kenkyū"],
-"Abe_Statement": ["Abe Statement","Abe statement","Abe danwa","70th anniversary statement","Seventieth Anniversary Statement"]
+"Abe_Statement": ["Abe Statement","Abe statement","Abe danwa","70th anniversary statement","Seventieth Anniversary Statement"],
+"Keiretsu": ["keiretsu"],
+"Quality_circle": ["quality circle","quality circles","QC circle","QC circles","quality control circle"],
+"Toyota_Production_System": ["TPS","Toyota production system"],
+"Toyota_Corolla": ["Corolla"],
+"Sony": ["Sony Corporation","Tokyo Tsushin Kogyo","Tokyo Tsūshin Kōgyō"],
+"Shinkansen": ["shinkansen","bullet train","Tōkaidō Shinkansen","Tokaido Shinkansen"],
+"1964_Summer_Olympics": ["Tokyo Olympics","1964 Tokyo Olympics","Tokyo 1964","Games of the XVIII Olympiad"],
+"Expo_'70": ["Expo ’70","Expo '70","Expo 70","Osaka Expo","Japan World Exposition"],
+"Salaryman": ["salaryman","salarymen","sararīman","sarariiman","sarariman"],
+"Danchi": ["danchi","danchi-zoku","danchi estates","danchi estate"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51971,7 +51991,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Hirohito's_war_responsibility": ["concept","history","japan","memory","emperor"],
 "Kuril_Islands_dispute": ["event","history","japan","russia","islands"],
 "Japan–China_Joint_History_Research_Committee": ["institution","history","japan","china"],
-"Abe_Statement": ["event","history","japan","memory"]
+"Abe_Statement": ["event","history","japan","memory"],
+"Keiretsu": ["institution","economics","business","japan","postwar"],
+"Quality_circle": ["practice","industry","management","japan","postwar"],
+"Toyota_Production_System": ["practice","industry","management","japan","postwar"],
+"Toyota_Corolla": ["object","industry","automobiles","japan","postwar"],
+"Sony": ["institution","industry","electronics","japan","postwar"],
+"Shinkansen": ["technology","transport","railways","japan","postwar"],
+"1964_Summer_Olympics": ["event","sport","olympics","japan","postwar"],
+"Expo_'70": ["event","exhibition","architecture","japan","postwar"],
+"Salaryman": ["concept","society","japan","postwar"],
+"Danchi": ["concept","architecture","housing","japan","postwar"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
