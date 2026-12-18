@@ -109,6 +109,7 @@
      rm-326 (Crassus): a life table from birth to Carrhae; the birth hedged; Rome and Carrhae; the Louvre head at 960px;
      rm-339 (Catiline): a life table, the birth year marked not recorded; Rome and Pistoria; Segoni at 960px;
      rm-340 (Catilinarian conspiracy): the plot date by date; Plutarch's Cicero 18; Rome and Faesulae; Maccari's fresco;
+     rm-342 (Cato the Younger): a life table from birth to Utica; Utica with Rome and Thapsus; the bust at 960px;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1187,6 +1188,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const ccMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-340's map marks Rome and Faesulae", ["Rome", "Faesulae"].every((x) => ccMap.includes(x)), JSON.stringify(ccMap));
+  await open("rm-342");
+  const CyV = await facts();
+  check("rm-342's life table opens with Cato's birth in 95 BCE and ends at Utica", CyV.label === "Cato’s life and offices" && CyV.rows.length === 7 && CyV.rows[0][0] === "95 BCE" && /^born/.test(CyV.rows[0][1]) && /Cyprus/.test(CyV.rows[4][1]) && CyV.rows[6][0] === "46 BCE" && CyV.cellFn >= 13, JSON.stringify(CyV.rows.map((r) => r[0])));
+  check("rm-342 links Clodius, the Pharsalia and the Roman senate; no Macedonian Antipater or Senate", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Publius_Clodius_Pulcher", "Pharsalia", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Antipater", "Senate"].includes(k)); }), JSON.stringify(CyV.links));
+  check("rm-342's Volubilis bust is the 960px copy", /\/960px-Cato_Volubilis_bronze_bust\.jpg/.test(CyV.img), CyV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const cyMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-342's map marks Utica, Rome and Thapsus", ["Utica", "Rome", "Thapsus"].every((x) => cyMap.includes(x)), JSON.stringify(cyMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
