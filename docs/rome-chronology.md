@@ -983,6 +983,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Gaius Marius: second consulship / driven out, returned | 104 BCE (Greenidge's title) / 88 – 87 BCE | `rm-294` |
 | Crassus: born / the Colline Gate / beat Spartacus | c. 115 BCE (Plutarch: over 60 in 54) / 82 BCE (Gardner, 1 November) / 71 BCE (appointed after the consuls of 72, done in six months) | `rm-326` |
 | political violence: Saturninus killed / the forum battle / Clodius killed | 100 BCE / January 57 BCE (Cary) / January 52 BCE | `rm-348` |
+| Vercingetorix: Avaricum, Gergovia and Alesia | 52 BCE (Caesar, Gallic War 7) | `rm-352` |
 
 ## Chronology pins
 

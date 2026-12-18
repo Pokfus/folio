@@ -112,6 +112,7 @@
      rm-342 (Cato the Younger): a life table from birth to Utica; Utica with Rome and Thapsus; the bust at 960px;
      rm-344 (First Triumvirate): the alliance's course as a table; Rome, Luca and Carrhae; the three heads;
      rm-348 (political violence): landmarks as a table; Rome and Bovillae; the death of Clodius;
+     rm-352 (Vercingetorix): the rising as a table; Gergovia with Avaricum, Alesia and Rome;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1217,6 +1218,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const pvMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-348's map marks Rome and Bovillae", ["Rome", "Bovillae"].every((x) => pvMap.includes(x)), JSON.stringify(pvMap));
+  await open("rm-352");
+  const VxV = await facts();
+  check("rm-352 sets out Vercingetorix's rising from his birth to his execution", VxV.label === "Vercingetorix and the rising of 52 BCE" && VxV.rows.length === 7 && /^born/.test(VxV.rows[0][2]) && VxV.rows[3][1] === "Avaricum" && /46 centurions/.test(VxV.rows[4][2]) && VxV.rows[6][0] === "46 BCE" && VxV.cellFn >= 11, JSON.stringify(VxV.rows.map((r) => r[1])));
+  check("rm-352 links the Gallic Wars, the triumph and Alesia; no gold or council; numbers as numerals", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return ["Gallic_Wars", "Roman_triumph", "Siege_of_Alesia"].every((k) => ks.includes(k)) && !ks.some((k) => ["Gold", "Council"].includes(k)) && /more than 20 towns/.test(t) && /Six years later/.test(t); }), JSON.stringify(VxV.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const vxMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-352's map marks Gergovia, Avaricum, Alesia and Rome", ["Gergovia", "Avaricum", "Alesia", "Rome"].every((x) => vxMap.includes(x)), JSON.stringify(vxMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
