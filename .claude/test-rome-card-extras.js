@@ -145,6 +145,7 @@
      rm-522 Commodus: life table, title links
      rm-525 Pax Romana: ancient voices, the realm in 143 CE
      rm-544 Caracalla: life table, Alexandria map, Carrhae the town
+     rm-562 Zenobia: four endings, dates-only number section, Syria map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1505,6 +1506,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const caMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-544 map marks Lugdunum, Carrhae, Rome and Alexandria", ["Lugdunum", "Carrhae", "Rome", "Alexandria"].every((x) => caMap.includes(x)), JSON.stringify(caMap));
+  await open("rm-562");
+  const ZeV = await facts();
+  check("rm-562 sets four ancient endings side by side", ZeV.label === "Four endings for Zenobia" && ZeV.rows.length === 4 && /^Zosimus/.test(ZeV.rows[0][0]) && /Tibur/.test(ZeV.rows[2][1]) && /^Malalas/.test(ZeV.rows[3][0]), JSON.stringify(ZeV.rows));
+  check("rm-562 links neither Augusta, Maine, nor the emperor Augustus", !ZeV.links.some((x) => /=(Augusta|Augustus)$/.test(x)), JSON.stringify(ZeV.links));
+  const zeDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
+  check("rm-562's number section drops the unsourced birth and death", JSON.stringify(zeDate) === JSON.stringify(["Ruled", "Captured"]), JSON.stringify(zeDate));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const zeMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-562 map marks Palmyra, Emesa and Antioch", ["Palmyra", "Emesa", "Antioch"].every((x) => zeMap.includes(x)), JSON.stringify(zeMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
