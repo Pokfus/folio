@@ -61,6 +61,8 @@
         Hills, their volcanoes, as red dots (no close-up of the city); a plan of the hills as the 960px picture; the burials moved dated.
      rm-049 (Palatine Hill): the hill through the centuries as a table, huts to palaces; the picture a 960px thumbnail with a fuller caption;
         "first settlement" never opens Augustus's settlement of 27 BCE.
+     rm-050 (Capitoline Hill): the hill's long history as a table, Tarpeia marked as legend; the Forum, the Roman Republic and the Gallic
+        sack linked, citadel, iron, gold, dogs and Gaul not; the engraving's caption names the Tarpeian Rock.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -761,6 +763,12 @@ const srv = http.createServer((rq, rs) => {
   check("rm-049's first settlement never opens Augustus's settlement of 27 BCE", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => s.dataset.k === "First_settlement_of_27_BCE")));
   check("rm-049 keeps Livy on the augury (1.7)", /Romulus chose the Palatine/.test(Pl.quote), Pl.quote.slice(0, 60));
   check("rm-049's picture is the 960px Circus Maximus and Domus Augustana", /\/960px-Circus_Maximus_et_Domus_Augustana/.test(Pl.img), Pl.img);
+  await open("rm-050");
+  const Cp = await facts();
+  check("rm-050 has the Capitoline's long history, the first settlement to late antiquity", Cp.label === "The Capitoline's long history" && Cp.rows.length === 8 && Cp.rows[0][0] === "c. 1500–600 BCE" && Cp.rows[1][0] === "legend" && Cp.rows[7][0] === "4th–6th century CE" && Cp.cellFn >= 8, JSON.stringify(Cp.rows.map((r) => r[0])));
+  check("rm-050's table links the Capitoline Triad, the Republic, the sack of 390 and Vitellius", ["Capitoline_Triad", "Roman_Republic", "Sack_of_Rome_(390_BC)", "Vitellius"].every((k) => Cp.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Cp.cellLinks));
+  check("rm-050's Forum, Republic and Gauls are Rome's; citadel, iron, gold, dogs, the generic republic and Gaul link nothing", ["Forum=Forum_Romanum", "Republic=Roman_Republic", "Gauls besieging it=Sack_of_Rome_(390_BC)"].every((x) => Cp.links.includes(x)) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Citadel|Iron|Gold|Dog|Republic|Gaul)$/.test(s.dataset.k))), JSON.stringify(Cp.links));
+  check("rm-050 keeps Livy on the head in the foundations (1.55)", /head of the world/.test(Cp.quote), Cp.quote.slice(0, 60));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
