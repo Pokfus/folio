@@ -17040,6 +17040,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       form: "Travel and memoir",
       translator: "Sir Henry Yule",
       edition: "The Book of Ser Marco Polo, third edition (1903), revised by Henri Cordier, John Murray, London",
+      /* 7 of Volume I's pictures that stand in Polo's text, back beside it (Dec 2026): books/figures/<id>.js,
+         from .claude/book-figures.json — `bookFigsApply` */
+      figures: true,
       /* THE TWELFTH LICENCE ON THIS SHELF NEEDING NO QUALIFICATION AT ALL, and the plainest of the
          recent ones. Polo dictated the book in 1298 and was dead by 1324. Yule published the
          translation in 1871 and Cordier revised it for the third edition of 1903, so it is public

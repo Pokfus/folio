@@ -21105,10 +21105,14 @@ const BOOKS = {
 
       "What is not here is everything that stands around the translation. Yule's memoir, his three " +
         "prefaces, his 130-page introduction on Polo's life and the manuscripts, his bibliography, " +
-        "the appendices, the index and the engraved plates are all left behind, as an editor's " +
+        "the appendices and the index are all left behind, as an editor's " +
         "front matter is throughout this library — and with them Cordier's <i>Ser Marco Polo: " +
         "Notes and Addenda</i> of 1920, which is a separate volume published seventeen years later " +
-        "and is his book rather than this one.",
+        "and is his book rather than this one. Seven of the first volume's pictures are here, each " +
+        "where the binding sets it in Polo's text: the Hexaglot inscription at the Kiu-Yong Kwan, a " +
+        "Georgian fortress, the silver patera of Badakhshan, Kashgar, Samarcand, the portrait of " +
+        "Kublai and the plain of Cambaluc. The many more that illustrate Yule's notes and " +
+        "introduction, and all of the second volume's, are not.",
 
       "The words themselves have been left alone, and that was a decision rather than an " +
         "omission. The transcription was checked against an independent scan of the same 1903 " +

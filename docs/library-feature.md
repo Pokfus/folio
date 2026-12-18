@@ -1555,6 +1555,24 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   but they are the site's, not Commons files, and of the 1892 reprint it follows. No Wikisource copy exists. Using
   the pictures means cropping the 1869 scan and uploading first — the owner's call. No row; the front matter already
   says the charts are left out.
+  *The Travels of Marco Polo* (Yule's third edition, revised by Cordier, John Murray, 1903; Dec 2026; 7 pictures — every
+  Volume I picture the binding sets inside Polo's text that Commons holds cut from a scan of this printing: the Hexaglot
+  inscription at the Kiu-Yong Kwan (Prologue 16), the Georgian fortress (I 4), the silver patera (I 29), Kashgar (I 33),
+  Samarcand (I 34), Kublai's portrait (II 8) and the plain of Cambaluc (II 22)). Wikisource's Indexes for both volumes
+  (`…(3rd ed) Vol 1.djvu`, `Vol 2.djvu`) have only a few dozen `Page:` pages each, and every picture link on them is red,
+  so the files are the Internet Archive Book Images crops of IA `bookofsermarcopo00polo` (Volume I, BYU's copy): 59 on
+  Commons, each file page naming that identifier and its leaf, "no known copyright restrictions". Volume II's scan has
+  none. Gutenberg #10636 and #12410 carry 143 pictures; 120 stand in Yule's notes, which this text keeps as `notes`, not
+  paragraphs, and Yule's introduction is not here, so those cannot be placed. Method: each file's "Text Appearing
+  Before/After Image" was matched to the shipped paragraphs (a note or the introduction rules a file out), then each
+  file was viewed on its IA leaf (`page/n<N>`) and its caption read there. Each goes to the nearer end of the paragraph
+  the scan breaks for it. Kashgar breaks the chapter's only paragraph near its start, so it follows that paragraph, the
+  only end the table has. The Hexaglot plate also has its printed "To face p. 30.", left out of the caption. Captions
+  are the printed lines as `cap`, including the French mottoes in black letter under the Georgian fortress and
+  Samarcand. The Hexaglot rubbing is printed sideways and its file is not rotated, so it shows as printed, held to
+  78vh. No `pageWidth`: every picture is about as wide as the measure. Left out: Volume I's pictures in the notes and
+  the introduction, and every picture in the text Commons lacks (the Sarai maps, Acre, the Pandrethan temple, the
+  Kashgar head, the wild ass, the death of Chinghiz, and all of Volume II's).
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
