@@ -170,6 +170,9 @@
      gr-927 (Medusa): Medusa in poem and art as a table, the Theogony to her later readers, with source 2 (her gaze) cited at last; the
         number section's four rows, the relief pithos's span (in no sentence) replaced by the Corinthian bowl, the Corfu pediment and
         Pythian 12; the background's sentences shortened; Corfu in gold with Selinus, Corinth and Eleusis; the 960px picture.
+     gr-928 (Theseus): Theseus in story and cult as a table, the Odyssey to his sanctuary, with source 3 (Heracles as model) cited at
+        last; the number section's vase span (in no sentence) replaced by the bones brought to Athens in 476 – 475 BCE; the background's
+        sentences shortened; Amazon and councils link nothing; Athens in gold with Troezen, Knossos and Skyros; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -998,6 +1001,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const medMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-927's map names Corfu, Selinus, Corinth and Eleusis", ["Corfu", "Selinus", "Corinth", "Eleusis"].every((x) => medMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(medMap));
+  await open("gr-928");
+  const thes = await facts();
+  check("gr-928 has Theseus in story and cult, the Odyssey first and his sanctuary last", thes.label === "Theseus in story and cult" && thes.rows.length === 8 && thes.rows[0][0] === "Odyssey 11.321–325" && thes.rows[7][0] === "His sanctuary" && thes.cellFn >= 8 && thes.rows[3][0] === "Heracles as model" && !thes.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(thes.rows.map((r) => r[0])));
+  check("gr-928's Amazon and councils link nothing", !thes.links.concat(thes.cellLinks).some((x) => /=(Amazon_River|Council)$/.test(x)), JSON.stringify(thes.cellLinks));
+  check("gr-928's number section is In Homer and the bones brought to Athens", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "In Homer|Bones to Athens"));
+  check("gr-928's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Theseus_deeds_BM_E_84/.test(thes.img), thes.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const thesMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-928's map names Athens, Troezen, Knossos and Skyros", ["Athens", "Troezen", "Knossos", "Skyros"].every((x) => thesMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(thesMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
