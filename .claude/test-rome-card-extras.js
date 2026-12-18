@@ -159,6 +159,7 @@
      rm-640 Legacy of the Roman Empire: heirs table, four-city map, coronation drawing
      rm-644 centurion: five centurions, one-passage quote, Caelius's tombstone
      rm-646 legionary: legionary against auxiliary, the Mainz relief
+     rm-655 Roman navy: fleets table, fleet-bases map, the Mainz warship
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1623,6 +1624,13 @@ const srv = http.createServer((rq, rs) => {
   check("rm-646 compares legionary and auxiliary", LgK.label === "Legionary and auxiliary compared" && LgK.rows.length === 3 && /diploma/.test(LgK.rows[2][2]) && /12,000 sesterces/.test(LgK.rows[2][1]), JSON.stringify(LgK.rows));
   check("rm-646 cites the diplomas review", (await page.evaluate(() => document.querySelectorAll('sup.fn[data-fn="9"]').length)) > 0);
   check("rm-646 shows the Mainz legionary relief", /Mongotiacum/.test(LgK.img || ""), LgK.img);
+  await open("rm-655");
+  const NvL = await facts();
+  check("rm-655 lists the fleets and their stations", NvL.label === "The fleets of the empire" && NvL.rows.length === 5 && /Forum Julii/.test(NvL.rows[2][1]) && /Mauretanian/.test(NvL.rows[4][2]), JSON.stringify(NvL.rows));
+  check("rm-655 links Sulla, the Republic and the provinces, not Germany or Julia", NvL.links.includes("Sulla=Lucius_Cornelius_Sulla") && NvL.links.includes("British=Roman_Britain") && !/=Germany"|=Julia_\(gens\)"|=Marius_and_Sulla"/.test(JSON.stringify(NvL.links)), JSON.stringify(NvL.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const nvFleetMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-655 map marks Misenum, Ravenna, Forum Julii, Actium and Naulochus", ["Misenum", "Ravenna", "Forum Julii", "Actium", "Naulochus"].every((x) => nvFleetMap.includes(x)), JSON.stringify(nvFleetMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
