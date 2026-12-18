@@ -166,6 +166,7 @@
      rm-697 Roman Senate: five ages, the Curia Julia, Constantinople's senate
      rm-757 Roman Britain: emperors table, Silchester wall, map
      rm-758 Londinium: town table, Tower Hill wall, dates-only number section
+     rm-765 Roman Egypt: offices table, papyrus, map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1683,6 +1684,14 @@ const srv = http.createServer((rq, rs) => {
   check("rm-758 shows the Roman wall at Tower Hill", /Roman_Wall_at_Tower_Hill_1/.test(lnd758.img || ""), lnd758.img);
   const lnd758Keys = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
   check("rm-758 number section holds dates only", JSON.stringify(lnd758Keys) === JSON.stringify(["Earliest growth", "Earliest tablet", "Burned"]), JSON.stringify(lnd758Keys));
+  await open("rm-765");
+  const egr765 = await facts();
+  check("rm-765 lists who ran the province", egr765.label === "Who ran the province" && egr765.rows.length === 5 && /568/.test(egr765.rows[4][1]), JSON.stringify(egr765.rows));
+  check("rm-765 drops Cyrus the Great, Julius Caesar and Ancient Egypt", !/=Cyrus_the_Great"|=Julius_Caesar"|=Ancient_Egypt"/.test(JSON.stringify(egr765.links)) && JSON.stringify(egr765.cellLinks).includes("Prefect_of_Egypt"), JSON.stringify(egr765.links));
+  check("rm-765 shows a papyrus from Oxyrhynchus", /Papyri_from_Oxyrhynchus/.test(egr765.img || ""), egr765.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const egr765Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-765 map marks Alexandria, Oxyrhynchus and Rome", ["Alexandria", "Oxyrhynchus", "Rome"].every((x) => egr765Map.includes(x)), JSON.stringify(egr765Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
