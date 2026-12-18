@@ -201,6 +201,9 @@
      gr-963 (Penelope): Penelope in the Odyssey and its readers as a table, book 2's web to the mound near Mantinea, with sources 6, 7
         and 8 cited at last; Agamemnon's praise placed where Odyssey 24 has it, on hearing below how the suitors died; Orchomenus links
         nothing (the glossary's is the Boeotian city, Pausanias's the Arcadian); Ithaca in gold with Mantinea; the 960px picture.
+     gr-965 (Aeneas): Aeneas in Greek poem and legend as a table, the Theogony to Rome; the 20th book in numerals; Ida, Olympus and
+        the hymn link nothing (the glossary's Ida is Crete's, and Strabo's Olympus is not certainly Thessaly's); Troy in gold with
+        Mount Ida and Rome; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1146,6 +1149,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const pnlMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-963's map names Ithaca and Mantinea", ["Ithaca", "Mantinea"].every((x) => pnlMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(pnlMap));
+  await open("gr-965");
+  const aen = await facts();
+  check("gr-965 has Aeneas in Greek poem and legend, the Theogony first and Rome last", aen.label === "Aeneas in Greek poem and legend" && aen.rows.length === 8 && aen.rows[0][0] === "Theogony 1008–1010" && aen.rows[7][0] === "Rome" && aen.cellFn >= 9 && !aen.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(aen.rows.map((r) => r[0])));
+  check("gr-965's Ida, Olympus and hymn link nothing", !aen.links.concat(aen.cellLinks).some((x) => /=(Mount_Ida|Mount_Olympus|Hymn)$/.test(x)), JSON.stringify(aen.links));
+  check("gr-965's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Getty_Villa_-_Storage_Jar_with_Aeneas/.test(aen.img), aen.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const aenMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-965's map names Troy, Mount Ida and Rome", ["Troy", "Mount Ida", "Rome"].every((x) => aenMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(aenMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
