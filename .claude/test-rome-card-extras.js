@@ -79,6 +79,7 @@
      rm-107: three tellings of the legend side by side, Antium and the towns Livy names on the map;
      rm-108 (Cincinnatus): his life as tradition tells it as a table; Mount Algidus, Tusculum, Lanuvium and Eretum on the map;
         rm-109 (Roman dictator): the dictatorship from first to last as a table; Lanuvium, Trasimene and Cannae on the map;
+     rm-110 (Twelve Tables): the tables in the modern arrangement as a table; Athens and Rome on the map; the Leipzig pediment;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -883,6 +884,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const dctMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-109's map marks Lanuvium, Rome, Lake Trasimene and Cannae", ["Lanuvium", "Rome", "Lake Trasimene", "Cannae"].every((x) => dctMap.includes(x)), JSON.stringify(dctMap));
+  await open("rm-110");
+  const Tb12 = await facts();
+  check("rm-110 has the 12 tables in the modern arrangement, each with a provision", Tb12.label === "The tables in a modern arrangement" && Tb12.rows.length === 12 && Tb12.rows[0][0] === "I" && Tb12.rows[11][0] === "XII" && /^30 days/.test(Tb12.rows[2][2]) && /inside the city/.test(Tb12.rows[9][2]) && Tb12.cellFn >= 12, JSON.stringify(Tb12.rows.map((r) => r[0] + " " + r[1])));
+  check("rm-110's table links the father's power, the Vestals, plebeians and patricians; no ring shout", ["Patria_potestas", "Vestal_Virgin", "Plebeian", "Patrician"].every((k) => Tb12.cellLinks.some((x) => x.endsWith("=" + k))) && !Tb12.cellLinks.some((x) => /=Ring_shout$/.test(x)), JSON.stringify(Tb12.cellLinks));
+  check("rm-110's embassy to Athens links no modern embassy", !Tb12.links.some((x) => /=Embassy$/.test(x)), JSON.stringify(Tb12.links));
+  check("rm-110's picture is the 960px Leipzig pediment, used on no other card", /\/960px-Leipzig_Reichsgericht/.test(Tb12.img), Tb12.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const tb12Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-110's map marks Athens and Rome", ["Athens", "Rome"].every((x) => tb12Map.includes(x)), JSON.stringify(tb12Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
