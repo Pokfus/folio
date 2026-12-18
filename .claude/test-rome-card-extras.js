@@ -178,6 +178,7 @@
      rm-901 Vestal Virgin: history table, Atrium Vestae statue
      rm-905 Juno: titles table, Juno Sospita statue
      rm-906 Minerva: honours table, Athena Giustiniani
+     rm-910 Vesta: temple table, Forum temple photo
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1772,6 +1773,11 @@ const srv = http.createServer((rq, rs) => {
   check("rm-906 lists where Minerva was honoured", mnv906.label === "Where Minerva was honoured" && mnv906.rows.length === 6 && /nail/.test(mnv906.rows[1][1]) && /19 March/.test(mnv906.rows[2][0]), JSON.stringify(mnv906.rows));
   check("rm-906 drops modern Greece and the Forum's temple of Castor", !/=Greece"|=Temple_of_Castor_and_Pollux"/.test(JSON.stringify(mnv906.links)), JSON.stringify(mnv906.links));
   check("rm-906 shows the Athena Giustiniani", /Athena_Giustiniani/.test(mnv906.img || ""), mnv906.img);
+  await open("rm-910");
+  const vsa910 = await facts();
+  check("rm-910 tells the temple's story in eight rows", vsa910.label === "The temple's story" && vsa910.rows.length === 8 && /390 BCE/.test(vsa910.rows[2][0]) && /394 CE/.test(vsa910.rows[7][0]), JSON.stringify(vsa910.rows));
+  check("rm-910 links the Vestals and drops modern Greece", vsa910.links.includes("virgin priestesses=Vestal_Virgin") && !/=Greece"/.test(JSON.stringify(vsa910.links)), JSON.stringify(vsa910.links));
+  check("rm-910 shows the temple in the Forum, not the Forum Boarium's", /Foro_Romano_-_Tempio_di_Vesta/.test(vsa910.img || ""), vsa910.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
