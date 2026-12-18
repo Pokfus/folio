@@ -156,6 +156,7 @@
      rm-619 papacy: five bishops, Liber Pontificalis page, Lyons and Serdica
      rm-624 Gothic sack of Rome: accounts table, a map, Sylvestre's painting
      rm-637 Eastern Roman Empire: why the east survived, the realm in 395
+     rm-640 Legacy of the Roman Empire: heirs table, four-city map, coronation drawing
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1601,6 +1602,14 @@ const srv = http.createServer((rq, rs) => {
   const erRealm395 = await page.evaluate(() => document.body.innerText.includes("in 395 CE, when the two courts began"));
   check("rm-637 shows the realm in 395 CE", erRealm395);
   check("rm-637 cites every source, the Two Romes review included", (await page.evaluate(() => [...document.querySelectorAll('sup.fn[data-fn="8"]')].length)) > 0);
+  await open("rm-640");
+  const LgI = await facts();
+  check("rm-640 lists four heirs to the Roman name", LgI.label === "Heirs to the Roman name" && LgI.rows.length === 4 && /1453/.test(LgI.rows[0][1]) && /third/.test(LgI.rows[3][1]), JSON.stringify(LgI.rows));
+  check("rm-640 language names no longer link countries", !/French=France|Spanish=Spain|Portuguese=Portugal|Romanian=Romania|Italian=Roman_Italy/.test(JSON.stringify(LgI.links)), JSON.stringify(LgI.links));
+  check("rm-640 shows the coronation drawing", /Couronnement_de_Charlemagne/.test(LgI.img || ""), LgI.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const lgMapHeirs = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-640 map marks Rome, Constantinople, Saint-Denis and Pskov", ["Rome", "Constantinople", "Saint-Denis", "Pskov"].every((x) => lgMapHeirs.includes(x)), JSON.stringify(lgMapHeirs));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
