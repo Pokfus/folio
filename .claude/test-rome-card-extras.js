@@ -169,6 +169,7 @@
      rm-765 Roman Egypt: offices table, papyrus, map
      rm-769 Palmyra: Rome table, tax law, dates-only number section
      rm-770 Judaea: rulers table, Pilate stone, map
+     rm-771 Herod the Great: reign table, Herodium, building map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1709,6 +1710,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const jud770Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-770 map marks Jerusalem, Caesarea and Rome", ["Jerusalem", "Caesarea", "Rome"].every((x) => jud770Map.includes(x)), JSON.stringify(jud770Map));
+  await open("rm-771");
+  const hrd771 = await facts();
+  check("rm-771 follows Herod from client to king", hrd771.label === "From client to king" && hrd771.rows.length === 6 && /40 BCE/.test(hrd771.rows[1][0]) && /1 BCE/.test(hrd771.rows[5][1]), JSON.stringify(hrd771.rows));
+  check("rm-771 drops the Macedonian Antipater and links the Parthian Empire", !/=Antipater"/.test(JSON.stringify(hrd771.links)) && hrd771.links.includes("Parthians=Parthian_Empire") && hrd771.links.includes("Syria=Roman_Syria"), JSON.stringify(hrd771.links));
+  check("rm-771 shows Herodium from the air", /Herodium_from_above/.test(hrd771.img || ""), hrd771.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const hrd771Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-771 map marks Jerusalem and the places he built", ["Jerusalem", "Caesarea", "Herodium", "Masada"].every((x) => hrd771Map.includes(x)), JSON.stringify(hrd771Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
