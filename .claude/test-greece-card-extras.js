@@ -183,6 +183,8 @@
      gr-938 (Oedipus): Oedipus in epic, myth and tragedy as a table, the Odyssey to his afterlife; the family tree's three uncited sources taken
         out of the card's own list; In Homer c. 700 BCE as the number section; Thebes in gold with Mount
         Cithaeron, Corinth and Delphi; the 960px picture.
+     gr-943 (Helen): Helen in epic, lyric and history as a table, the Iliad to the Menelaion, with source 8 (Stesichorus' Palinode)
+        cited at last; Therapne in gold with Troy and Memphis; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1058,6 +1060,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const oedMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-938's map names Thebes, Mount Cithaeron, Corinth and Delphi", ["Thebes", "Mount Cithaeron", "Corinth", "Delphi"].every((x) => oedMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(oedMap));
+  await open("gr-943");
+  const hel = await facts();
+  check("gr-943 has Helen in epic, lyric and history, the Iliad first and the Menelaion last", hel.label === "Helen in epic, lyric and history" && hel.rows.length === 8 && hel.rows[0][0] === "Iliad 3.146–160" && hel.rows[7][0] === "Menelaion" && hel.rows[3][0] === "Stesichorus" && hel.cellFn >= 10 && !hel.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(hel.rows.map((r) => r[0])));
+  check("gr-943's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Helen_Menelaus_Louvre_G424/.test(hel.img), hel.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const helMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-943's map names Therapne, Troy and Memphis", ["Therapne", "Troy", "Memphis"].every((x) => helMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(helMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
