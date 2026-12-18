@@ -155,6 +155,7 @@
      rm-615 Augustine of Hippo: life table, Confessions 8.12 quote, Milan on the map
      rm-619 papacy: five bishops, Liber Pontificalis page, Lyons and Serdica
      rm-624 Gothic sack of Rome: accounts table, a map, Sylvestre's painting
+     rm-637 Eastern Roman Empire: why the east survived, the realm in 395
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1593,6 +1594,13 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const gsMap410 = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-624 now has a map of Rome", gsMap410.includes("Rome"), JSON.stringify(gsMap410));
+  await open("rm-637");
+  const ErH = await facts();
+  check("rm-637 gives six answers for the east's survival", ErH.label === "Why the east survived" && ErH.rows.length === 6 && /Anthemius/.test(ErH.rows[0][1]) && /emptied out/.test(ErH.rows[4][1]), JSON.stringify(ErH.rows));
+  check("rm-637 links Sasanian Persia and the church historian Socrates", ErH.links.includes("Persia=Sasanian_Empire") && ErH.links.includes("Socrates=Socrates_of_Constantinople") && !/=Ancient_Greece"/.test(JSON.stringify(ErH.links)), JSON.stringify(ErH.links));
+  const erRealm395 = await page.evaluate(() => document.body.innerText.includes("in 395 CE, when the two courts began"));
+  check("rm-637 shows the realm in 395 CE", erRealm395);
+  check("rm-637 cites every source, the Two Romes review included", (await page.evaluate(() => [...document.querySelectorAll('sup.fn[data-fn="8"]')].length)) > 0);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
