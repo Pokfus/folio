@@ -183,6 +183,7 @@
      rm-950 Aeneid: books and models table, the poem's places, Vatican Virgil
      rm-952 Horace: books table, Venusia, Philippi and Rome map
      rm-953 Ovid: poems table, Sulmo-Rome-Tomis map, Metamorphoses opening, Constanța statue
+     rm-956 Livy: the 142 books table, Patavium and Rome, the preface quote
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1814,6 +1815,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const ovd953Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-953 map marks Sulmo, Rome and Tomis", ["Sulmo", "Rome", "Tomis"].every((x) => ovd953Map.includes(x)), JSON.stringify(ovd953Map));
+  await open("rm-956");
+  const liv956 = await facts();
+  check("rm-956 sets out the 142 books and what survives", liv956.label === "The 142 books, and what survives" && liv956.rows.length === 7 && /Survive/.test(liv956.rows[0][2]) && /Lost/.test(liv956.rows[6][2]) && /Augustus/.test(liv956.rows[6][1]), JSON.stringify(liv956.rows));
+  check("rm-956 drops Ancient Greece and the everyday truth", !liv956.links.some((x) => /=(Ancient_Greece|Truth)$/.test(x)), JSON.stringify(liv956.links));
+  check("rm-956 quotes Livy's own preface", /salutary and profitable/.test(liv956.quote || ""), liv956.quote);
+  check("rm-956 shows the Vienna statue at 960px", /upload\.wikimedia\.org.*960px-Titus-Livius/.test(liv956.img || ""), liv956.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const liv956Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-956 map marks Patavium and Rome", ["Patavium", "Rome"].every((x) => liv956Map.includes(x)), JSON.stringify(liv956Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
