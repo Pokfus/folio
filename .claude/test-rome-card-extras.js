@@ -117,6 +117,7 @@
      rm-363 (death of Pompey): who took part as a table; a new map of Pelusium and Pharsalus; Heitland cited; the picture at 960px;
      rm-368 (Julian calendar): Macrobius's share-out of the 10 days as a table; a plain map of Rome and Alexandria; the picture at 960px;
      rm-370 (Brutus): a life table; a map of Philippi with Rome, Pharsalus, Xanthus and Salamis; Holmes cited; Salamis on Cyprus linked; the coin redated;
+     rm-372 (Caesar's will): who it named as a table; a plain map of Rome, Lavicum and Apollonia; Livius cited; no Order of Assassins;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1265,6 +1266,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const brMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-370's map marks Philippi, Rome, Pharsalus, Xanthus and Salamis", ["Philippi", "Rome", "Pharsalus", "Xanthus", "Salamis"].every((x) => brMap.includes(x)), JSON.stringify(brMap));
+  await open("rm-372");
+  const WlV = await facts();
+  check("rm-372 sets out who the will named, and for what", WlV.label === "Who the will named, and for what" && WlV.rows.length === 5 && /three-quarters/.test(WlV.rows[0][1]) && /half the estate/.test(WlV.rows[0][1]) && /300 sesterces/.test(WlV.rows[4][1]) && WlV.cellFn >= 8, JSON.stringify(WlV.rows.map((r) => r[0])));
+  check("rm-372 links the assassination, not the medieval order", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ks.includes("Assassination_of_Julius_Caesar") && !ks.includes("Order_of_Assassins"); }), JSON.stringify(WlV.links));
+  check("rm-372's picture is at 960px", /\/960px-Roman_Forum_%28Forum_Romanum%29_Temple_of_Divine_Julius/.test(WlV.img), WlV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const wlMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-372 now has a map: Rome, Lavicum and Apollonia", ["Rome", "Lavicum", "Apollonia"].every((x) => wlMap.includes(x)), JSON.stringify(wlMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
