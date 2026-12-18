@@ -128,6 +128,7 @@
      rm-456 (Year of the Four Emperors): the claimants as a table; a new map of Rome, Bedriacum, Cremona and Brixellum; Ramsay cited; Titus Vinius no longer the emperor Titus;
      rm-465 (Vespasian): a life table; Roman Britain and the province of Asia linked; Davies cited; numerals;
      rm-469 (Siege of Jerusalem): the siege day by day from the Livius chronology (now cited); Roman Syria and the Temple linked; no Plymouth pilgrims;
+     rm-470 (Second Temple): who burned it, account by account; the model of the Temple; the undated platform row gone; wrong glossary senses removed;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1360,6 +1361,12 @@ const srv = http.createServer((rq, rs) => {
   check("rm-469 sets out the siege day by day", SjV.label === "The siege, day by day" && SjV.rows.length === 5 && /^14 April/.test(SjV.rows[0][0]) && /Temple burns/.test(SjV.rows[3][1]) && /^8 September/.test(SjV.rows[4][0]) && SjV.cellFn >= 10, JSON.stringify(SjV.rows.map((r) => r[0])));
   check("rm-469 links Roman Syria and the Second Temple; no Plymouth pilgrims or water", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Roman_Syria", "Second_Temple"].every((k) => ks.includes(k)) && !ks.some((k) => ["Pilgrims_(Plymouth_Colony)", "Water", "Syria"].includes(k)); }), JSON.stringify(SjV.links));
   check("rm-469's picture is at 960px", /\/960px-David_Roberts_-_The_Siege_and_Destruction/.test(SjV.img), SjV.img);
+  await open("rm-470");
+  const StV = await facts();
+  check("rm-470 sets out who burned the Temple, account by account", StV.label === "Who burned the Temple?" && StV.rows.length === 4 && /^Josephus/.test(StV.rows[0][0]) && /council/.test(StV.rows[1][1]) && /Tacitus/.test(StV.rows[2][1]) && StV.cellFn >= 6, JSON.stringify(StV.rows.map((r) => r[0])));
+  check("rm-470 links the siege; not the war for Josephus's book, nor council or sanctuary; numerals", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return ks.includes("Siege_of_Jerusalem_(70_CE)") && !ks.some((k) => ["Council", "First_Jewish–Roman_War", "Sanctuary"].includes(k)) && /18th year/.test(t); }), JSON.stringify(StV.links));
+  check("rm-470's picture is now the model of the Temple, not one inscribed block", /\/960px-Jerusalem_Model_A.D._66/.test(StV.img), StV.img);
+  check("rm-470's number section drops the undated platform row", await page.evaluate(() => !/14\.4 ha/.test(document.querySelector("#cpgBack").textContent)), "");
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
