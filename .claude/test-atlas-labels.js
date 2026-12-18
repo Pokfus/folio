@@ -17,7 +17,7 @@
      · THE LABEL ANCHORS of the ten countries v1 could get wrong (the United States over Europe) lie in their
        own land — the ID pass, not the build, is asked;
      · A RIVER LABEL DISAPPEARS WHEN ITS LINE DOES (rivers are drawn from 0.35 km/px upward only);
-     · LABEL CONTRAST against the theme's land and sea fills, in all fifteen themes and folio's night: ink names
+     · LABEL CONTRAST against the theme's land and sea fills, in all nine themes and folio's night: ink names
        ≥ 4.5:1 on the land fill, water names ≥ 3:1 on the sea and on the land (every label also carries a halo);
      · THE BUDGETS: the label canvas redraw ≤ 3 ms at p95 and the worker's layout ≤ 50 ms at p95, as the
        controller reports them (relaxed ×3 on software GL runners, which this suite detects by the renderer string);

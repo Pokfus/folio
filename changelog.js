@@ -35,9 +35,17 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1832", released: "2026-12-17T23:56Z" };
+window.FOLIO_VERSION = { v: "1.1833", released: "2026-12-18T01:07Z" };
 
 window.CHANGELOG = [
+  {
+    d: "2026-12-18",
+    t: "Fewer themes, and each one dressed throughout",
+    items: [
+      "The <b>Marble, Ruby, Jade, Amethyst, Aquamarine and Carnelian</b> themes are retired; anyone wearing one returns to Folio.",
+      "Every remaining theme now has its own read-term colour, reward gold, perfect-score mark and Library panel style.",
+    ],
+  },
   {
     d: "2026-12-17",
     t: "Korea and Japan cards, reworked Rome and Greece cards and an Atlas fix",

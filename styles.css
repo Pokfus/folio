@@ -107,6 +107,14 @@
   --newterm:#1E7A85;
   /* A glossary term the reader HAS opened (Oct 2026, on request): a visited-link purple, like a followed link on Wikipedia. Undiscovered terms wear the ordinary glossary blue (--indigo). 7.2 on white, 6.2 on --paper-2. */
   --seenterm:#6F3FA3;
+  /* THE REWARD GOLD AND THE PERFECT-SCORE SEAL AS TOKENS (2026-12-18, on request: "ensure all themes have their own themes
+     applied across everything"). The gold that a finished deck, a badge, a chest, a star and a discovery chip wear was written as
+     literals in some sixty rules, so every theme wore the opal's gold. These are those literals, unchanged, so the default looks
+     exactly as it did; a theme re-points them in the THEMES ACROSS EVERYTHING block at the foot of this file. `--gold-n*` are the
+     night values the night rules read (kept apart because the light rules have no night twin and must not move at night). */
+  --gold:#C39A2E; --gold-2:#E6C765; --gold-ink:#8A6A1E; --gold-deep:#7A5E12; --gold-pale:#EAD9A8;
+  --gold-n:#E6C765; --gold-n0:#D4AA3C; --gold-n2:#F2DC96; --gold-n3:#F3E3B2; --gold-nbg:#4A3B10;
+  --seal-hi:#F7ECBE; --seal:#E5C765; --seal-lo:#BE9829; --seal-mid:#D2AE47; --seal-ink:#4A3708;
   /* An ADMIN-ONLY tab in the nav (Aug 2026, on request: "make it so that pages that are visible to admin
      only appear with a different color in the menu bar than public pages"). A magenta-purple at hue ~305,
      which is the quarter of the wheel nothing else here holds — --indigo is ~258, --newterm ~186, --good
@@ -743,12 +751,12 @@ html[dir="rtl"] .site-ver{text-align:right;}
    `.dp-row .prog .fill` are two or three classes, so the finished state is written `.xp.prog-done
    .xp-fill` / `.prog.prog-done .fill` — three, on the same two elements. */
 .xp.prog-done .xp-fill,
-.prog.prog-done .fill{background:linear-gradient(90deg, #C39A2E, #E6C765);}
+.prog.prog-done .fill{background:linear-gradient(90deg, var(--gold), var(--gold-2));}
 body.night .xp.prog-done .xp-fill,
-body.night .prog.prog-done .fill{background:linear-gradient(90deg, #D4AA3C, #F2DC96);}
+body.night .prog.prog-done .fill{background:linear-gradient(90deg, var(--gold-n0), var(--gold-n2));}
 /* the count beside the bar goes with it — a deeper gold, because at 10px #C39A2E on the card is 3.6:1
    (the same reasoning, and the same value, as `.banner .xp-lvl`) */
-.prog-done .xp-lvl,.prog-done .xp-count{color:#8A6A1E;}
+.prog-done .xp-lvl,.prog-done .xp-count{color:var(--gold-ink);}
 /* ---------- HOW LONG THIS READER HAS SPENT IN THIS BOOK (Aug 2026, on request) ----------
    At the top of a book's front matter, above the essay: the one thing on that page that is about the
    reader rather than about the book. It is set as a figure with a caption beside it rather than as a
@@ -763,9 +771,9 @@ body.night .prog.prog-done .fill{background:linear-gradient(90deg, #D4AA3C, #F2D
 body.night .prog-done .xp-lvl,body.night .prog-done .xp-count{color:#E0C270;}
 /* …and the collection's NAME, on all three surfaces that pair a title with one of these bars */
 .collection-main:has(.deck-prog.prog-done) .collection-title,
-.dk-body:has(.dk-prog.prog-done) .dk-title{color:#8A6A1E;}
+.dk-body:has(.dk-prog.prog-done) .dk-title{color:var(--gold-ink);}
 body.night .collection-main:has(.deck-prog.prog-done) .collection-title,
-body.night .dk-body:has(.dk-prog.prog-done) .dk-title{color:#E6C765;}
+body.night .dk-body:has(.dk-prog.prog-done) .dk-title{color:var(--gold-n);}
 /* Library: each collection's bar fills in its own identity hue */
 .collection-row .xp-fill{background:linear-gradient(90deg, var(--coll-bg, var(--indigo)), color-mix(in srgb, var(--coll-bg, var(--indigo)) 62%, white));}
 /* A collection / deck PROGRESS bar (deckProgMarkup) borrows the .xp shape so every theme rule, hue and
@@ -790,9 +798,9 @@ body.night .dk-body:has(.dk-prog.prog-done) .dk-title{color:#E6C765;}
    It stands where the level numeral stood, at the same width, so nothing around it had to move. GOLD
    rather than the collection's own hue: the banner wash IS that hue, and the gold is the one colour
    already proven to read over all ten of them in all eight themes, light and dark. */
-.coll-ic{flex:none; display:flex; align-items:center; justify-content:center; min-width:56px; color:#C39A2E;}
+.coll-ic{flex:none; display:flex; align-items:center; justify-content:center; min-width:56px; color:var(--gold);}
 .coll-ic svg{width:calc(34px * var(--fs)); height:calc(34px * var(--fs)); display:block;}
-body.night .coll-ic{color:#E6C765;}
+body.night .coll-ic{color:var(--gold-n);}
 .cl-row .coll-ic, .udeck .coll-ic{min-width:46px;}
 .cl-row .coll-ic svg{width:calc(28px * var(--fs)); height:calc(28px * var(--fs));}
 /* A PNG a reader has uploaded (Aug 2026). It cannot take the gold — that is currentColor on a stroke,
@@ -812,9 +820,9 @@ body.night .coll-ic{color:#E6C765;}
      night. Mixing towards the ink raises the contrast in BOTH directions with no per-theme table, which is
      the ratio `.elab-box`'s tab is solved the same way. The plain hue is declared first for a browser with
      no `color-mix`. */
-  color:var(--coll-bg, #C39A2E);
-  color:color-mix(in srgb, var(--coll-bg, #C39A2E) 80%, var(--ink));}
-body.night .active-deck .coll-ic.dk-ic{color:color-mix(in srgb, var(--coll-bg, #C39A2E) 55%, var(--ink));}
+  color:var(--coll-bg, var(--gold));
+  color:color-mix(in srgb, var(--coll-bg, var(--gold)) 80%, var(--ink));}
+body.night .active-deck .coll-ic.dk-ic{color:color-mix(in srgb, var(--coll-bg, var(--gold)) 55%, var(--ink));}
 /* High contrast drops the hue and keeps the SHAPE, which is what carries the information: the mark says
    what kind of cards are in the deck, and the colour only repeats the row's own wash. */
 body.hc .active-deck .coll-ic.dk-ic{color:var(--ink);}
@@ -829,10 +837,10 @@ body.hc .active-deck .coll-ic.dk-ic{color:var(--ink);}
    Library bars run in each collection's own hue and the account's in indigo, and one blue bar looked like
    another. The earned .done / .won fills override this with their own on-fill colour (gold on gold reads as
    nothing), which their higher specificity already handles. */
-.banner .xp-fill{background:linear-gradient(90deg, #C39A2E, #E6C765);}
-body.night .banner .xp-fill{background:linear-gradient(90deg, #D4AA3C, #F2DC96);}   /* brighter, like the numeral's night gold */
-.banner .xp-lvl{color:#8A6A1E;}   /* a deeper gold than the bar: at 10px this text needs the contrast, and #C39A2E on the card is only 3.6:1 */
-body.night .banner .xp-lvl{color:#E6C765;}
+.banner .xp-fill{background:linear-gradient(90deg, var(--gold), var(--gold-2));}
+body.night .banner .xp-fill{background:linear-gradient(90deg, var(--gold-n0), var(--gold-n2));}   /* brighter, like the numeral's night gold */
+.banner .xp-lvl{color:var(--gold-ink);}   /* a deeper gold than the bar: at 10px this text needs the contrast, and #C39A2E on the card is only 3.6:1 */
+body.night .banner .xp-lvl{color:var(--gold-n);}
 /* profile: how far through each collection the reader has got */
 .coll-levels{display:flex; flex-direction:column; gap:12px; margin-bottom:16px;}
 .cl-row{display:flex; align-items:center; gap:16px; background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:12px 18px;}
@@ -1012,14 +1020,14 @@ body[data-theme="gazette"] .gt-check{box-shadow:none;}
   filter:drop-shadow(0 1px 3px rgba(0,0,0,.34));
   background-image:
     linear-gradient(115deg, rgba(255,255,255,0) 40%, rgba(255,255,255,.75) 50%, rgba(255,255,255,0) 60%),
-    radial-gradient(circle at 34% 28%, #F7ECBE 0%, #E5C765 46%, #BE9829 100%);
+    radial-gradient(circle at 34% 28%, var(--seal-hi) 0%, var(--seal) 46%, var(--seal-lo) 100%);
   background-size:250% 100%, 100% 100%;
   background-repeat:no-repeat;
   background-position:110% 0, 0 0;
   animation:gt-gold-shine 3.4s ease-in-out infinite;
 }
 .gt-seal-face{
-  display:block; color:#4A3708;
+  display:block; color:var(--seal-ink);
   filter:drop-shadow(0 1px 0 rgba(255,255,255,.45));
 }
 .gt-seal-face svg{width:13px; height:13px; display:block;}
@@ -1245,8 +1253,8 @@ body.night .garch-tag{color:#f0b46a;}
 /* A PERFECT RUN'S CHIP IS GOLD, the same pair of stops the tile's wax seal is mixed from (`.gt-seal`),
    so "perfect" is one colour on this page rather than two. It is written AFTER `.on` and at the same
    specificity, so the later rule wins and a won chip needs no extra weight. */
-.sw-chip.won{background-image:linear-gradient(100deg, #E5C765 0%, #BE9829 100%); background-color:#D2AE47;
-  box-shadow:0 0 0 1px color-mix(in srgb, #BE9829 45%, transparent);}
+.sw-chip.won{background-image:linear-gradient(100deg, var(--seal) 0%, var(--seal-lo) 100%); background-color:var(--seal-mid);
+  box-shadow:0 0 0 1px color-mix(in srgb, var(--seal-lo) 45%, transparent);}
 .sweep-count{
   font-family:var(--mono); font-size:calc(11px * var(--fs)); color:var(--ink-faint); letter-spacing:.04em;
 }
@@ -1266,7 +1274,7 @@ body.night .garch-tag{color:#f0b46a;}
   background:var(--paper); border-radius:50%; padding:1px;
 }
 .sweep-chest.ready{
-  opacity:1; cursor:pointer; color:var(--gold, #C08A2E);
+  opacity:1; cursor:pointer; color:var(--gold);
   animation:sweepChestWait 2.4s var(--ease) infinite;
 }
 .sweep-chest.ready:hover{transform:translateY(-1px) scale(1.05);}
@@ -4073,7 +4081,7 @@ body.night .profile.friend-profile[data-ftheme]:not([data-ftheme="folio"]){backg
 .daily-quote blockquote{margin:0; font-family:var(--serif); font-size:calc(18px * var(--fs)); font-style:italic; line-height:1.5; color:var(--ink);}
 .daily-quote blockquote::before{content:"\201C"; display:block; font-family:var(--display); font-style:normal; font-size:calc(34px * var(--fs)); line-height:.4; color:var(--zh); opacity:.75; margin-bottom:8px;}
 .daily-quote figcaption{margin-top:9px; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint);}
-.daily-quote figcaption::before{content:""; display:inline-block; width:16px; height:1.5px; background:#C39A2E; vertical-align:3px; margin-right:8px;
+.daily-quote figcaption::before{content:""; display:inline-block; width:16px; height:1.5px; background:var(--gold); vertical-align:3px; margin-right:8px;
   transform-origin:100% 50%; animation:dq-dash 60s linear forwards;}
 /* the dash is the countdown to the next quote: it runs out from its left edge to its right over 60 s
    (DQ_PERIOD in app.js). Two identical keyframe sets, swapped by .dq-dash-b, restart it without
@@ -4128,21 +4136,21 @@ body.no-anim .daily-quote figcaption::before{animation:none;}
 .badge.locked{opacity:.42; filter:grayscale(1);}
 /* an earned badge is unmistakable at a glance: the site's achievement gold (#C39A2E, as on the level
    numerals and the unlock date) washes the whole tile, so "got" reads as colour, not as a subtle rule. */
-.badge.got .badge-front{background:linear-gradient(155deg, color-mix(in srgb, #C39A2E 30%, var(--card)), color-mix(in srgb, #C39A2E 12%, var(--card)));
-  border-color:color-mix(in srgb, #C39A2E 60%, var(--rule)); box-shadow:0 1px 0 color-mix(in srgb, #FFF 45%, transparent) inset;}
-.badge.got .badge-back{background:color-mix(in srgb, #C39A2E 10%, var(--card)); border-color:color-mix(in srgb, #C39A2E 40%, var(--rule));}
-.badge.got .badge-name{color:#6E5410;}
-body.night .badge.got .badge-front{background:linear-gradient(155deg, color-mix(in srgb, #E6C765 26%, var(--card)), color-mix(in srgb, #E6C765 9%, var(--card)));
-  border-color:color-mix(in srgb, #E6C765 50%, var(--rule)); box-shadow:0 1px 0 color-mix(in srgb, #E6C765 18%, transparent) inset;}
-body.night .badge.got .badge-back{background:color-mix(in srgb, #E6C765 8%, var(--card)); border-color:color-mix(in srgb, #E6C765 32%, var(--rule));}
-body.night .badge.got .badge-name{color:#F3E3B2;}
+.badge.got .badge-front{background:linear-gradient(155deg, color-mix(in srgb, var(--gold) 30%, var(--card)), color-mix(in srgb, var(--gold) 12%, var(--card)));
+  border-color:color-mix(in srgb, var(--gold) 60%, var(--rule)); box-shadow:0 1px 0 color-mix(in srgb, #FFF 45%, transparent) inset;}
+.badge.got .badge-back{background:color-mix(in srgb, var(--gold) 10%, var(--card)); border-color:color-mix(in srgb, var(--gold) 40%, var(--rule));}
+.badge.got .badge-name{color:var(--gold-deep);}
+body.night .badge.got .badge-front{background:linear-gradient(155deg, color-mix(in srgb, var(--gold-n) 26%, var(--card)), color-mix(in srgb, var(--gold-n) 9%, var(--card)));
+  border-color:color-mix(in srgb, var(--gold-n) 50%, var(--rule)); box-shadow:0 1px 0 color-mix(in srgb, var(--gold-n) 18%, transparent) inset;}
+body.night .badge.got .badge-back{background:color-mix(in srgb, var(--gold-n) 8%, var(--card)); border-color:color-mix(in srgb, var(--gold-n) 32%, var(--rule));}
+body.night .badge.got .badge-name{color:var(--gold-n3);}
 .badge:focus-visible{outline:none;}
 .badge:focus-visible .badge-face{border-color:var(--indigo); box-shadow:0 0 0 2px color-mix(in srgb, var(--indigo) 30%, transparent);}
 .badge-ic{font-size:calc(26px * var(--fs)); line-height:1;}
 .badge-name{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.04em; text-transform:uppercase; color:var(--ink); line-height:1.3;}
 .badge-sub{font-family:var(--mono); font-size:calc(9px * var(--fs)); color:var(--ink-faint); line-height:1;}
-.badge.got .badge-sub{color:#8A6A14;}
-body.night .badge.got .badge-sub{color:#E6C765;}
+.badge.got .badge-sub{color:var(--gold-ink);}
+body.night .badge.got .badge-sub{color:var(--gold-n);}
 .badge-back-h{font-family:var(--mono); font-size:calc(8px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);}
 .badge-how{font-family:var(--sans); font-size:calc(10.5px * var(--fs)); line-height:1.35; color:var(--ink-soft);}
 /* profile hero: level ring around the avatar + headline stat tiles */
@@ -4150,15 +4158,15 @@ body.night .badge.got .badge-sub{color:#E6C765;}
 .ph-ring{position:absolute; inset:0; width:100%; height:100%; pointer-events:none;}
 .ph-ava .mono-btn{margin:0;}
 .ph-ava .monogram{width:64px; height:64px; border-radius:50%; font-size:calc(28px * var(--fs));}
-.ph-lvl{position:absolute; bottom:-4px; left:50%; transform:translateX(-50%); font-family:var(--mono); font-size:calc(9px * var(--fs)); font-weight:600; letter-spacing:.06em; color:#7A5E12; background:#EAD9A8; border:1px solid #C39A2E; border-radius:99px; padding:2px 8px; white-space:nowrap;}
-body.night .ph-lvl{color:#F3E3B2; background:#4A3B10; border-color:#E6C765;}
+.ph-lvl{position:absolute; bottom:-4px; left:50%; transform:translateX(-50%); font-family:var(--mono); font-size:calc(9px * var(--fs)); font-weight:600; letter-spacing:.06em; color:var(--gold-deep); background:var(--gold-pale); border:1px solid var(--gold); border-radius:99px; padding:2px 8px; white-space:nowrap;}
+body.night .ph-lvl{color:var(--gold-n3); background:var(--gold-nbg); border-color:var(--gold-n);}
 .ph-stats{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:-8px 0 18px;}
 .ph-stat{background:var(--card); border:1px solid var(--rule); border-radius:12px; box-shadow:var(--shadow-sm); padding:14px 16px; display:flex; flex-direction:column; gap:3px; border-top:3px solid var(--ph, var(--rule));}
 .ph-stat b{font-family:var(--display); font-weight:600; font-size:calc(24px * var(--fs)); line-height:1; color:var(--ph, var(--ink));}
 .ph-stat span{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);}
 .ph-stat.st-seen{--ph:var(--indigo);}
 .ph-stat.st-streak{--ph:var(--zh);}
-.ph-stat.st-badges{--ph:#C39A2E;}
+.ph-stat.st-badges{--ph:var(--gold);}
 .ph-stat.st-wins{--ph:var(--good, #4F9D67);}
 /* collection-level rows: hue-tinted bar + the friend view's "You: …" chip */
 .cl-row .xp-fill{background:linear-gradient(90deg, var(--coll-bg, var(--indigo)), color-mix(in srgb, var(--coll-bg, var(--indigo)) 62%, white));}
@@ -4187,8 +4195,8 @@ body.night .ph-lvl{color:#F3E3B2; background:#4A3B10; border-color:#E6C765;}
    request). Quiet until the run is complete, then the same gold the filled pips wear. */
 .sc-chest{flex:none; width:46px; color:var(--ink-faint); opacity:.55; transition:color .2s, opacity .2s;}
 .sc-chest svg{width:100%; height:auto; display:block;}
-.sc-chest.won{color:#C39A2E; opacity:1;}
-body.night .sc-chest.won{color:#E6C765;}
+.sc-chest.won{color:var(--gold); opacity:1;}
+body.night .sc-chest.won{color:var(--gold-n);}
 .sc-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px;}
 .sc-title{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);}
 /* `.sc-count` — the "3 / 7" beside the title — was REMOVED in Sep 2026, on request: the pips are the
@@ -4196,8 +4204,8 @@ body.night .sc-chest.won{color:#E6C765;}
    now holds the title alone and is where anything put back beside it would go. */
 .sc-pips{display:flex; gap:6px; margin:9px 0 8px;}
 .sc-pip{flex:1; height:8px; border-radius:99px; background:var(--paper-2); border:1px solid var(--rule);}
-.sc-pip.on{background:#C39A2E; border-color:#C39A2E;}
-body.night .sc-pip.on{background:#E6C765; border-color:#E6C765;}
+.sc-pip.on{background:var(--gold); border-color:var(--gold);}
+body.night .sc-pip.on{background:var(--gold-n); border-color:var(--gold-n);}
 .sc-note{font-family:var(--sans); font-size:calc(12.5px * var(--fs)); color:var(--ink-faint); line-height:1.5;}
 
 /* ============================================================
@@ -4408,7 +4416,7 @@ body.night .set-time{color-scheme:dark;}
   position:fixed; left:50%; bottom:30px; transform:translateX(-50%) translateY(20px);
   width:max-content; max-width:min(92vw, 560px);
   background:var(--ink); color:var(--paper); font-family:var(--mono); font-size:calc(12.5px * var(--fs)); letter-spacing:.04em;
-  border-left:4px solid #C39A2E;
+  border-left:4px solid var(--gold);
   padding:12px 20px; border-radius:10px; box-shadow:var(--shadow-lg); opacity:0; pointer-events:none;
   transition:opacity .25s var(--ease), transform .25s var(--ease); z-index:100;
 }
@@ -4712,11 +4720,11 @@ textarea.ds-params{width:100%; font-family:var(--mono); font-size:calc(11.5px * 
 .lu-title{font-family:var(--display); font-weight:600; font-size:calc(25px * var(--fs)); letter-spacing:-.01em; color:var(--ink); margin:4px 0 15px;}
 .lu-rows{display:flex; flex-direction:column; gap:9px; margin-bottom:16px;}
 .lu-row{display:flex; align-items:center; gap:12px; text-align:left; border:1px solid var(--rule); border-radius:10px; padding:9px 12px;}
-.lu-badge{flex:none; min-width:38px; height:38px; display:flex; align-items:center; justify-content:center; border-radius:9px; background:var(--paper); border:1px solid var(--rule); font-family:var(--display); font-weight:600; font-size:calc(22px * var(--fs)); color:#C39A2E;}
+.lu-badge{flex:none; min-width:38px; height:38px; display:flex; align-items:center; justify-content:center; border-radius:9px; background:var(--paper); border:1px solid var(--rule); font-family:var(--display); font-weight:600; font-size:calc(22px * var(--fs)); color:var(--gold);}
 .lu-text{font-family:var(--serif); font-size:calc(14px * var(--fs)); line-height:1.35; color:var(--ink-soft);}
 .lu-text b{color:var(--ink); font-weight:600;}
 .lu-hint{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);}
-body.night .lu-badge{color:#E6C765;}
+body.night .lu-badge{color:var(--gold-n);}
 
 /* ============================================================
    THE RELIQUARY — artefact chests (Aug 2026, on request)
@@ -4821,11 +4829,11 @@ body.night .guest-notice .gn-ic{color:#E6A64A;}
   .guest-notice .gn-go{width:100%;}
 }
 .chest-banner{display:flex; align-items:center; gap:14px; padding:14px 16px; margin:0 0 18px;
-  background:linear-gradient(105deg, color-mix(in srgb,#C39A2E 22%,transparent), transparent 68%) var(--card);
-  border:1px solid color-mix(in srgb,#C39A2E 40%,var(--rule)); border-radius:14px; box-shadow:var(--shadow-sm);}
-body.night .chest-banner{background:linear-gradient(105deg, color-mix(in srgb,#E6C765 16%,transparent), transparent 68%) var(--card); border-color:color-mix(in srgb,#E6C765 34%,var(--rule));}
-.cb-ic{flex:none; display:block; color:#C39A2E;}
-body.night .cb-ic{color:#E6C765;}
+  background:linear-gradient(105deg, color-mix(in srgb,var(--gold) 22%,transparent), transparent 68%) var(--card);
+  border:1px solid color-mix(in srgb,var(--gold) 40%,var(--rule)); border-radius:14px; box-shadow:var(--shadow-sm);}
+body.night .chest-banner{background:linear-gradient(105deg, color-mix(in srgb,var(--gold-n) 16%,transparent), transparent 68%) var(--card); border-color:color-mix(in srgb,var(--gold-n) 34%,var(--rule));}
+.cb-ic{flex:none; display:block; color:var(--gold);}
+body.night .cb-ic{color:var(--gold-n);}
 .cb-ic .chest-svg{width:calc(42px * var(--fs)); height:auto;}
 .cb-text{flex:1; min-width:0; display:flex; flex-direction:column; justify-content:center; gap:2px;}
 .cb-text b{font-family:var(--sans); font-size:calc(14px * var(--fs)); font-weight:700; color:var(--ink);}
@@ -4865,7 +4873,7 @@ body.night .cb-ic{color:#E6C765;}
 .ar-tname{font-family:var(--display); font-weight:600; font-size:calc(13.5px * var(--fs)); line-height:1.25; color:var(--ink);}
 .ar-trar{font-family:var(--mono); font-size:calc(9px * var(--fs)); letter-spacing:.14em; text-transform:uppercase; color:var(--rar,var(--ink-faint));}
 /* a pinned artefact is MARKED, not made into a second control — the way to pin and unpin is the window */
-.ar-pin{position:absolute; top:7px; right:8px; font-size:calc(13px * var(--fs)); color:#C39A2E; pointer-events:none; text-shadow:0 1px 2px rgba(0,0,0,.35);}
+.ar-pin{position:absolute; top:7px; right:8px; font-size:calc(13px * var(--fs)); color:var(--gold); pointer-events:none; text-shadow:0 1px 2px rgba(0,0,0,.35);}
 
 /* ---- one artefact, opened from a tile ---- */
 /* IT SITS BELOW THE GLOSSARY STACK, and that is what makes its prose linkable at all (Aug 2026). The
@@ -5014,8 +5022,8 @@ body.no-anim .ar-frame.ar-loading::after{animation:none;}
 .ach-stage{width:min(400px,94vw); text-align:center; background:var(--card); border:1px solid var(--rule); border-radius:16px;
   box-shadow:0 26px 64px rgba(0,0,0,.45); padding:24px 22px 18px; display:flex; flex-direction:column; align-items:center; gap:14px;
   max-height:calc(100vh - 44px); max-height:calc(100dvh - 44px);}
-.ach-kicker{font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.14em; text-transform:uppercase; color:#8A6A14;}
-body.night .ach-kicker{color:#E6C765;}
+.ach-kicker{font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold-ink);}
+body.night .ach-kicker{color:var(--gold-n);}
 .ach-tiles{display:flex; flex-wrap:wrap; justify-content:center; gap:12px; width:100%; min-height:0; overflow-y:auto; overscroll-behavior:contain; padding:2px;}
 .ach-stage > *{flex-shrink:0;} .ach-stage > .ach-tiles{flex-shrink:1;}
 .ach-tile{width:170px; min-height:170px;}
@@ -5027,18 +5035,18 @@ body.night .ach-kicker{color:#E6C765;}
 .ach-tile .badge-name{font-size:calc(12px * var(--fs));}
 .ach-tile .badge-sub{font-family:var(--sans); font-size:calc(11px * var(--fs)); line-height:1.35;}
 .ach-tile .badge-face{padding:16px 12px;}
-.ach-chest{color:#C39A2E; display:block;}
-body.night .ach-chest{color:#E6C765;}
+.ach-chest{color:var(--gold); display:block;}
+body.night .ach-chest{color:var(--gold-n);}
 .ach-chest .chest-svg{width:calc(64px * var(--fs)); height:auto;}
 .ach-hint{font-size:calc(12.5px * var(--fs)); color:var(--ink-soft); line-height:1.45;}
 .ach-acts{display:flex; justify-content:center;}
 .chest-stage{position:relative; z-index:1; width:min(420px,94vw); max-height:92vh; overflow-y:auto; text-align:center; background:var(--card); border:1px solid var(--rule); border-radius:16px; box-shadow:0 26px 64px rgba(0,0,0,.45); padding:26px 24px 20px;}
 .chest-pop.opened .chest-stage{border-color:color-mix(in srgb,var(--rar,var(--rule)) 55%,transparent); border-top:4px solid var(--rar,var(--indigo));}
-.chest-lvl{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.18em; text-transform:uppercase; color:#C39A2E; margin-bottom:14px;}
-body.night .chest-lvl{color:#E6C765;}
+.chest-lvl{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-bottom:14px;}
+body.night .chest-lvl{color:var(--gold-n);}
 .chest-body{position:relative; display:grid; place-items:center; min-height:132px;}
-.chest-btn{border:0; background:transparent; padding:6px; cursor:pointer; color:#C39A2E; border-radius:14px;}
-body.night .chest-btn{color:#E6C765;}
+.chest-btn{border:0; background:transparent; padding:6px; cursor:pointer; color:var(--gold); border-radius:14px;}
+body.night .chest-btn{color:var(--gold-n);}
 .chest-btn:disabled{color:var(--ink-faint); cursor:default;}
 .chest-btn:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:3px;}
 .chest-svg{width:min(190px,60vw); height:auto; display:block;}
@@ -5058,7 +5066,7 @@ body.night .chest-btn{color:#E6C765;}
 .chest-pop.opened .chest-body{min-height:0;}
 /* the light out of the box — legendary only, where the wait is long enough for it to be worth the room */
 .chest-rays{position:absolute; left:50%; top:52%; width:280px; height:280px; margin:-140px 0 0 -140px; border-radius:50%; pointer-events:none; opacity:0;
-  background:radial-gradient(circle,color-mix(in srgb,var(--rar,#C39A2E) 55%,transparent),transparent 62%);}
+  background:radial-gradient(circle,color-mix(in srgb,var(--rar,var(--gold)) 55%,transparent),transparent 62%);}
 .chest-pop.opening[data-rar="epic"] .chest-rays{animation:chest-rays 1.5s ease-out .5s both;}
 .chest-pop.opening[data-rar="legendary"] .chest-rays{animation:chest-rays 2.1s ease-out .5s both;}
 @keyframes chest-rays{0%{transform:scale(.2); opacity:0;} 40%{opacity:1;} 100%{transform:scale(2.4); opacity:0;}}
@@ -5087,8 +5095,8 @@ body.night .chest-reveal{background:linear-gradient(180deg,color-mix(in srgb,var
 .chest-lede{font-size:calc(13.5px * var(--fs)); line-height:1.5; color:var(--ink-soft); margin:10px auto 0; max-width:40ch; text-align:left;}
 .chest-set{font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.04em; color:var(--ink-faint); margin-top:10px;}
 .chest-set.done{color:var(--rar-legendary); font-weight:600;}
-.chest-pop.gilded .chest-btn{color:#D4A72C; filter:drop-shadow(0 0 10px color-mix(in srgb,#E6C765 60%,transparent));}
-.chest-pop.gilded .chest-stage{border-top:4px solid #C39A2E;}
+.chest-pop.gilded .chest-btn{color:var(--gold); filter:drop-shadow(0 0 10px color-mix(in srgb,var(--gold-2) 60%,transparent));}
+.chest-pop.gilded .chest-stage{border-top:4px solid var(--gold);}
 .chest-mark{color:var(--rar,var(--indigo));}
 .mark-svg{display:block; width:100%; height:auto;}
 .chest-art.chest-mark{width:min(120px,36vw);}
@@ -5137,11 +5145,11 @@ button.cb-find:focus-visible{outline:2px solid var(--indigo-bright); outline-off
 @keyframes chest-flash{0%{opacity:0;} 22%{opacity:.34;} 100%{opacity:0;}}
 /* THE CHEST KEEPS WORKING while the picture is fetched (Oct 2026): the lid is already up, so a slow file reads as a glow that pulses, not a frozen chest. */
 .chest-pop.opening.waiting .chest-svg{animation:chest-wait 1.1s ease-in-out infinite;}
-@keyframes chest-wait{0%,100%{transform:scale(1); filter:drop-shadow(0 0 4px var(--rar,#C39A2E));} 50%{transform:scale(1.04); filter:drop-shadow(0 0 16px var(--rar,#C39A2E));}}
+@keyframes chest-wait{0%,100%{transform:scale(1); filter:drop-shadow(0 0 4px var(--rar,var(--gold)));} 50%{transform:scale(1.04); filter:drop-shadow(0 0 16px var(--rar,var(--gold)));}}
 /* THE LOADING BAR (2026-12-10, on request: "add a load screen for when things are loading rather than a static wait"): under the chest, a thin bar
    whose light runs across it while the chest waits on the prose or the picture (.loading); hidden otherwise. */
-.chest-loader{width:min(220px, 60vw); height:4px; margin:14px auto 0; border-radius:3px; background:color-mix(in srgb, var(--rar,#C39A2E) 18%, transparent); overflow:hidden; visibility:hidden;}
-.chest-loader i{display:block; width:40%; height:100%; border-radius:3px; background:var(--rar,#C39A2E); transform:translateX(-110%);}
+.chest-loader{width:min(220px, 60vw); height:4px; margin:14px auto 0; border-radius:3px; background:color-mix(in srgb, var(--rar,var(--gold)) 18%, transparent); overflow:hidden; visibility:hidden;}
+.chest-loader i{display:block; width:40%; height:100%; border-radius:3px; background:var(--rar,var(--gold)); transform:translateX(-110%);}
 .chest-pop.loading .chest-loader{visibility:visible;}
 .chest-pop.loading .chest-loader i{animation:chest-load 1.05s ease-in-out infinite;}
 @keyframes chest-load{0%{transform:translateX(-110%);} 100%{transform:translateX(260%);}}
@@ -5554,8 +5562,8 @@ body.night{--prog-seen:var(--indigo); --prog-seen:color-mix(in srgb, var(--indig
    Both halves are blue (Sep 2026, on request — the studied half was the undiscovered-term teal); the learned
    one is solved to stand clearly apart from the indigo in both light and dark */
 .active-deck .dk-prog .fill-l{position:absolute; left:0; top:0; bottom:0; width:0; background:var(--prog-learned); transition:width .9s var(--ease);}
-.active-deck .dk-prog.prog-done .fill-l{background:linear-gradient(90deg, #C39A2E, #E6C765);}
-body.night .active-deck .dk-prog.prog-done .fill-l{background:linear-gradient(90deg, #D4AA3C, #F2DC96);}
+.active-deck .dk-prog.prog-done .fill-l{background:linear-gradient(90deg, var(--gold), var(--gold-2));}
+body.night .active-deck .dk-prog.prog-done .fill-l{background:linear-gradient(90deg, var(--gold-n0), var(--gold-n2));}
 .active-deck .dk-prog .count{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.02em; color:var(--ink-faint); white-space:nowrap; flex:none;}
 /* ---------- A GROUP HEADER (Aug 2026, on request) ----------
    "A group should appear as a thinner banner": shorter than a deck row, in a DEEPER wash of its own colour,
@@ -6697,8 +6705,8 @@ body[data-theme="bloodstone"].night .ttip:not([data-seen]):hover,body[data-theme
   position:relative; flex:none; display:inline-flex; align-items:center; gap:6px;
   font-family:var(--mono); font-size:calc(9px * var(--fs)); font-weight:600; letter-spacing:.11em; text-transform:uppercase;
   padding:3px 8px; border-radius:999px; white-space:nowrap;
-  color:#7A5E10; background:color-mix(in srgb,#C39A2E 22%,transparent);
-  border:1px solid color-mix(in srgb,#C39A2E 46%,transparent);
+  color:var(--gold-deep); background:color-mix(in srgb,var(--gold) 22%,transparent);
+  border:1px solid color-mix(in srgb,var(--gold) 46%,transparent);
   animation:discPop .5s var(--ease) both, discRing .9s var(--ease) both;
 }
 /* the second ring of the splash, a beat behind the first */
@@ -6708,7 +6716,7 @@ body[data-theme="bloodstone"].night .ttip:not([data-seen]):hover,body[data-theme
 }
 .disc-chip b{font-weight:700;}
 .disc-n{opacity:.72; letter-spacing:.04em;}
-.night .disc-chip{ color:#E6C765; background:color-mix(in srgb,#E6C765 15%,transparent); border-color:color-mix(in srgb,#E6C765 40%,transparent); }
+.night .disc-chip{ color:var(--gold-n); background:color-mix(in srgb,var(--gold-n) 15%,transparent); border-color:color-mix(in srgb,var(--gold-n) 40%,transparent); }
 /* Pop with a little overshoot, then two rings splashing outwards.
    The rings are BOX-SHADOW spread, not a scaled pseudo-element: the chip sits inside .gloss-win
    (overflow:hidden) and inside .cp-cols (overflow-y:auto), where a transformed ring would be clipped by
@@ -6717,15 +6725,15 @@ body[data-theme="bloodstone"].night .ttip:not([data-seen]):hover,body[data-theme
    which lands every animation on its END state — correctly leaves no ring behind. */
 @keyframes discPop{ 0%{opacity:0; transform:scale(.72);} 55%{opacity:1; transform:scale(1.12);} 100%{opacity:1; transform:scale(1);} }
 @keyframes discRing{
-  from{ box-shadow:0 0 0 0 color-mix(in srgb,#C39A2E 62%,transparent); }
-  to  { box-shadow:0 0 0 15px color-mix(in srgb,#C39A2E 0%,transparent); }
+  from{ box-shadow:0 0 0 0 color-mix(in srgb,var(--gold) 62%,transparent); }
+  to  { box-shadow:0 0 0 15px color-mix(in srgb,var(--gold) 0%,transparent); }
 }
 /* the chip runs two animations, the ::after only one — so the name lists differ */
 .night .disc-chip{ animation-name:discPop, discRingNight; }
 .night .disc-chip::after{ animation-name:discRingNight; }
 @keyframes discRingNight{
-  from{ box-shadow:0 0 0 0 color-mix(in srgb,#E6C765 55%,transparent); }
-  to  { box-shadow:0 0 0 15px color-mix(in srgb,#E6C765 0%,transparent); }
+  from{ box-shadow:0 0 0 0 color-mix(in srgb,var(--gold-2) 55%,transparent); }
+  to  { box-shadow:0 0 0 15px color-mix(in srgb,var(--gold-2) 0%,transparent); }
 }
 
 /* ---- glossary windows (desktop) ---- */
@@ -8377,18 +8385,18 @@ body.no-tts .uc-tts::before{display:none;}
 /* --- Ratings, reviews and staff picks (phase 3) --- */
 .stars{display:inline-flex; gap:1px; line-height:1; vertical-align:middle;}
 .star{color:var(--rule); font-size:calc(13px * var(--fs));}
-.star.on{color:#C39A2E;}
-.star.half{background:linear-gradient(90deg,#C39A2E 50%,var(--rule) 50%); -webkit-background-clip:text; background-clip:text; color:transparent;}
-body.night .star.on{color:#E6C765;}
-body.night .star.half{background:linear-gradient(90deg,#E6C765 50%,var(--rule) 50%); -webkit-background-clip:text; background-clip:text;}
+.star.on{color:var(--gold);}
+.star.half{background:linear-gradient(90deg,var(--gold) 50%,var(--rule) 50%); -webkit-background-clip:text; background-clip:text; color:transparent;}
+body.night .star.on{color:var(--gold-n);}
+body.night .star.half{background:linear-gradient(90deg,var(--gold-n) 50%,var(--rule) 50%); -webkit-background-clip:text; background-clip:text;}
 .stars-n{margin-left:5px; font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.04em; color:var(--ink-faint); vertical-align:middle;}
 .stars-none{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.05em; text-transform:uppercase; color:var(--ink-faint);}
 .cdeck-rate{flex:none; display:flex; align-items:center;}
-.cdeck-pick{flex:none; font-family:var(--mono); font-size:calc(9px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; color:#8A6D3F; background:color-mix(in srgb,#C39A2E 16%, transparent); border-radius:5px; padding:3px 6px;}
-body.night .cdeck-pick{color:#E6C765;}
+.cdeck-pick{flex:none; font-family:var(--mono); font-size:calc(9px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; color:#8A6D3F; background:color-mix(in srgb,var(--gold) 16%, transparent); border-radius:5px; padding:3px 6px;}
+body.night .cdeck-pick{color:var(--gold-n);}
 .btn.tiny.on{background:var(--indigo); color:#fff; border-color:var(--indigo);}
-.ddetail-pick{display:inline-block; margin-bottom:10px; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.07em; text-transform:uppercase; color:#8A6D3F; background:color-mix(in srgb,#C39A2E 15%, transparent); border-radius:7px; padding:6px 10px;}
-body.night .ddetail-pick{color:#E6C765;}
+.ddetail-pick{display:inline-block; margin-bottom:10px; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.07em; text-transform:uppercase; color:#8A6D3F; background:color-mix(in srgb,var(--gold) 15%, transparent); border-radius:7px; padding:6px 10px;}
+body.night .ddetail-pick{color:var(--gold-n);}
 .ddetail-fork{font-family:var(--sans); font-size:calc(13px * var(--fs)); color:var(--ink-faint); margin:0 0 12px;}
 .ddetail-stars{display:inline-flex; align-items:center;}
 .ddetail-reviews,.ddetail-more{margin-top:34px;}
@@ -8401,8 +8409,8 @@ body.night .ddetail-pick{color:#E6C765;}
 .rv-bar{display:flex; align-items:center; gap:7px;}
 .rv-bar-k{font-family:var(--mono); font-size:calc(10px * var(--fs)); color:var(--ink-faint); width:22px;}
 .rv-bar-track{flex:1; height:6px; border-radius:3px; background:var(--rule); overflow:hidden;}
-.rv-bar-fill{display:block; height:100%; background:#C39A2E; border-radius:3px;}
-body.night .rv-bar-fill{background:#E6C765;}
+.rv-bar-fill{display:block; height:100%; background:var(--gold); border-radius:3px;}
+body.night .rv-bar-fill{background:var(--gold-n);}
 .rv-bar-n{font-family:var(--mono); font-size:calc(10px * var(--fs)); color:var(--ink-faint); width:20px; text-align:right;}
 .rv-note{font-family:var(--sans); font-size:calc(13px * var(--fs)); color:var(--ink-soft); background:var(--card); border:1px dashed var(--rule); border-radius:10px; padding:11px 14px; margin:0 0 16px;}
 .rv-why{display:block; font-size:calc(12.5px * var(--fs)); color:var(--ink-faint); margin-top:3px;}
@@ -8411,8 +8419,8 @@ body.night .rv-bar-fill{background:#E6C765;}
 .rv-pick{display:flex; gap:3px; margin-bottom:10px;}
 .rv-star{background:none; border:0; cursor:pointer; font-size:calc(26px * var(--fs)); line-height:1; color:var(--rule); padding:0 2px; transition:color .12s var(--ease), transform .12s var(--ease);}
 .rv-star:hover{transform:scale(1.12);}
-.rv-star.on{color:#C39A2E;}
-body.night .rv-star.on{color:#E6C765;}
+.rv-star.on{color:var(--gold);}
+body.night .rv-star.on{color:var(--gold-n);}
 .rv-text{width:100%; resize:vertical; margin-bottom:10px;}
 .rv-form-acts{display:flex; gap:7px; flex-wrap:wrap;}
 /* the comments have a heading and a count of their own (Aug 2026, on request), so the list reads as a
@@ -9947,9 +9955,9 @@ button.rv-week:hover .rvw-day:not(.rvw-heavy):not(.rvw-zero) b{background:color-
 /* THE LEVEL BAR IS GOLD IN BOTH THEMES (Oct 2026, on request: "make the level bar gold in day mode like it
    already is in dark mode") — it was rose by day because this rule outranked `.banner .xp-fill` while the
    night rule outranked this one. The night gold, since the banner is deep indigo in both themes. */
-.rv-banner .xp-lvl{color:#E6C765;} .rv-banner .xp-count{color:rgba(242,243,255,.6);}
+.rv-banner .xp-lvl{color:var(--gold-n);} .rv-banner .xp-count{color:rgba(242,243,255,.6);}
 .rv-banner .xp-track{background:rgba(255,255,255,.14); border-color:transparent; height:6px;}
-.rv-banner .xp-fill{background:linear-gradient(90deg, #D4AA3C, #F2DC96);}
+.rv-banner .xp-fill{background:linear-gradient(90deg, var(--gold-n0), var(--gold-n2));}
 /* THE LEVEL CHEST AT THE END OF THE BAR (Oct 2026, on request — levelChestHTML). The track takes the room and the
    chest the rest, as the streak ribbon's chest caps its week: dim with a padlock while locked, gold and nodding
    (the sweep chest's own animation) once a chest waits, the count on its shoulder when more than one does. */
@@ -9966,12 +9974,12 @@ button.rv-week:hover .rvw-day:not(.rvw-heavy):not(.rvw-zero) b{background:color-
   position:absolute; right:calc(-2px * var(--fs)); bottom:calc(-1px * var(--fs));
   width:calc(13px * var(--fs)); height:calc(13px * var(--fs)); background:var(--sky-2); border-radius:50%; padding:1px;
 }
-.rv-banner .lvl-chest.ready{opacity:1; cursor:pointer; color:#F2DC96; animation:sweepChestWait 2.4s var(--ease) infinite;}
+.rv-banner .lvl-chest.ready{opacity:1; cursor:pointer; color:var(--gold-n2); animation:sweepChestWait 2.4s var(--ease) infinite;}
 .rv-banner .lvl-chest.ready:hover{transform:translateY(-1px) scale(1.05);}
 .rv-banner .lvl-chest:focus-visible{outline:2px solid #fff; outline-offset:2px;}
 .rv-banner .lvl-chest-n{
   position:absolute; right:calc(-7px * var(--fs)); top:calc(-6px * var(--fs)); min-width:calc(16px * var(--fs)); height:calc(16px * var(--fs));
-  padding:0 4px; border-radius:999px; background:#F2DC96; color:#1D1B29; font:700 calc(10px * var(--fs)) / calc(16px * var(--fs)) var(--mono); text-align:center;
+  padding:0 4px; border-radius:999px; background:var(--gold-n2); color:#1D1B29; font:700 calc(10px * var(--fs)) / calc(16px * var(--fs)) var(--mono); text-align:center;
 }
 .rv-banner .glyph{display:none;}
 /* NOTHING TO PRESS (Oct 2026, on request): the ordinary banner is a <div> that states the day, so it takes no
@@ -10000,12 +10008,12 @@ button.rv-week:hover .rvw-day:not(.rvw-heavy):not(.rvw-zero) b{background:color-
 .sr-chest .chest-svg{width:100%; height:auto; display:block;}
 .sr-chest .lock-svg{position:absolute; right:calc(-3px * var(--fs)); bottom:calc(-2px * var(--fs)); width:calc(13px * var(--fs)); height:calc(13px * var(--fs));
   background:var(--card); border-radius:50%; padding:1px;}
-.sr-chest.ready{color:#C39A2E; opacity:1; cursor:pointer; animation:sweepChestWait 2.4s var(--ease) infinite;} body.night .sr-chest.ready{color:#E6C765;}
+.sr-chest.ready{color:var(--gold); opacity:1; cursor:pointer; animation:sweepChestWait 2.4s var(--ease) infinite;} body.night .sr-chest.ready{color:var(--gold-n);}
 .sr-chest.ready:hover{transform:translateY(-1px) scale(1.05);}
 .sr-chest.claimed{opacity:.62; color:var(--good, #4F9D67);}
 .sr-chest:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:2px;}
 .sr-note{font-family:var(--sans); font-size:calc(12.5px * var(--fs)); letter-spacing:0; text-transform:none; color:var(--ink-quiet);}
-.sr-note b{color:#C39A2E; font-weight:800;} body.night .sr-note b{color:#E6C765;}
+.sr-note b{color:var(--gold); font-weight:800;} body.night .sr-note b{color:var(--gold-n);}
 .sr-best{margin-left:auto; white-space:nowrap;}
 /* the collections header and the deck rows */
 .rv-sec-h{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:24px 0 10px; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.16em; text-transform:uppercase; color:var(--ink-quiet); font-weight:600;}
@@ -10086,7 +10094,7 @@ button.rv-week:hover .rvw-day:not(.rvw-heavy):not(.rvw-zero) b{background:color-
    little contrast … that it is almost impossible to see" — Russia's, on a tablet). Still well short of the full
    accent on the row's left edge, which it must not match. */
 .review-group .active-deck .dk-prog .fill-l{background:color-mix(in srgb, var(--dk-accent) 40%, var(--card)); border-right:0;}
-.review-group .active-deck .dk-prog.prog-done .fill-l{background:color-mix(in srgb, #C39A2E 22%, var(--card));}
+.review-group .active-deck .dk-prog.prog-done .fill-l{background:color-mix(in srgb, var(--gold) 22%, var(--card));}
 /* the games */
 .games-top{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;}
 .games-sec .games-head{text-align:left; margin:0; color:var(--ink-quiet);}
@@ -10355,7 +10363,7 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
   /* a finished game is green, every one alike (Nov 2026, on request: not each game's own hue); gold when perfect */
   .games-sec .sr-step.on{border-color:var(--good, #4F9D67); background:color-mix(in srgb, var(--good, #4F9D67) 16%, var(--card)); color:var(--good, #4F9D67);}
   /* gold is the seal's pair of stops, as on the desktop's pips (`.sw-chip.won`) */
-  .games-sec .sr-step.won{background-image:linear-gradient(100deg, #E5C765 0%, #BE9829 100%); background-color:#D2AE47; border-color:#BE9829; color:#fff;}
+  .games-sec .sr-step.won{background-image:linear-gradient(100deg, var(--seal) 0%, var(--seal-lo) 100%); background-color:var(--seal-mid); border-color:var(--seal-lo); color:#fff;}
   body.night .games-sec .sr-step.won{color:var(--paper);}
   .games-sec .sr-link{flex:1 1 8px; min-width:6px; height:2px; background:var(--rule); transition:background .25s var(--ease);}
   .games-sec .sr-link.on{background:var(--good, #4F9D67);}
@@ -10435,7 +10443,7 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
   /* every segment is the same pill — the end ones used to be squared on their inner side (Oct 2026, on request) */
   .games-sec .sr-step svg{display:none;}
   .games-sec .sr-step.on{background:var(--good, #4F9D67);}
-  .games-sec .sr-step.won{background-image:linear-gradient(100deg, #E5C765 0%, #BE9829 100%); background-color:#D2AE47;}
+  .games-sec .sr-step.won{background-image:linear-gradient(100deg, var(--seal) 0%, var(--seal-lo) 100%); background-color:var(--seal-mid);}
   .games-sec .sr-link{display:none;}
   .games-sec .sweep-chest{width:calc(34px * var(--fs)); height:calc(28px * var(--fs));}
   /* THE CHEST'S DRAWING SITS LOW IN ITS OWN BOX: CHEST_SVG spans 14..92 of a 96-unit viewBox, so its centre is
@@ -10480,7 +10488,7 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
 .games-sec .sr-step{display:block; flex:1 1 0; width:auto; height:calc(6px * var(--fs)); border-radius:99px; border:0; background:var(--rule); transition:background .25s var(--ease);}
 .games-sec .sr-step svg{display:none;}
 .games-sec .sr-step.on{background:var(--good, #4F9D67);}
-.games-sec .sr-step.won{background-image:linear-gradient(100deg, #E5C765 0%, #BE9829 100%); background-color:#D2AE47;}
+.games-sec .sr-step.won{background-image:linear-gradient(100deg, var(--seal) 0%, var(--seal-lo) 100%); background-color:var(--seal-mid);}
 .games-sec .sr-link{display:none;}
 .games-sec .sweep-chest{width:calc(34px * var(--fs)); height:calc(28px * var(--fs));}
 .games-sec .sweep-chest .chest-svg{transform:translateY(-5.2%);}
@@ -11880,3 +11888,158 @@ circle.cg-c1[fill="none"]{stroke:var(--cg1);}
 @container (max-width:290px){ .cg-pie-body{flex-direction:column; align-items:stretch;} .cg-pie-body .cg-donut{align-self:center;} }
 .cg-tip{position:absolute; z-index:5; pointer-events:none; padding:6px 9px; border-radius:7px; background:var(--ink); color:var(--card); font-size:calc(12px * var(--fs)); line-height:1.4; white-space:nowrap; box-shadow:0 4px 14px rgba(0,0,0,.18);}
 .cg-tip b{font-weight:600;}
+
+/* ============================================================
+   THEMES ACROSS EVERYTHING (2026-12-18, on request)
+   ============================================================
+   "Since adding the other themes, we've made several visual changes to the default theme which
+   automatically also applied to the other themes, such as the color of already discovered gloss links,
+   the gradient/checkmarks in completed minigames, and new elements on the Library page etc. … ensure all
+   themes have their own themes applied across everything and nothing looks out of place."
+
+   WHAT HAD LEAKED, and the one fix for each:
+   1. TOKENS ADDED AFTER THE THEMES were declared in `:root` / `body.night` alone, so every theme wore the
+      opal's: `--ink-quiet` (a lavender grey on Amber's honey), `--seenterm` (the read-term purple),
+      `--newterm`, `--admin`. Each theme now declares its own, light and night, solved the way `:root`
+      solved its own: the theme's hue walked toward its ink until it clears 4.6:1 on all three papers.
+   2. THE REWARD GOLD AND THE PERFECT-SCORE SEAL were literals (see `--gold` at the top of the file, now
+      tokens). Each theme re-points them below — mostly a gold of its own, and where the theme has a truer
+      "perfect" than gold (Academy's claret wax, Gazette's stamp red, Bloodstone's red fleck, Diamond's
+      platinum) the seal and a played tile's wash take that instead. `--gt-gold` is the played tile's.
+   3. THE NEWER SURFACES — the Library's Reading room and Desk, the home boxes, the review week, the
+      listen strip, the settings and account cards — were written with the default's 12–22px fillets and
+      never joined any theme's list of panels, so a square-cut Emerald page held rounded Library panels.
+      Each theme now gives them its own corner and frame (`:is()` lists below); a DISPLAY panel also takes
+      the theme's signature (Diamond's facet, Emerald's step-cut rule, Amber's glow, Arcade's hard offset,
+      Synth's neon), a dense or interactive one only the corner, so focus rings are never clipped.
+   NOTHING HERE TOUCHES THE DEFAULT: every rule is scoped to a named theme. A new surface joins the lists
+   in `shapes` below; a new colour token gets a row per theme here, or it leaks again.
+   ============================================================ */
+/* ---------- tokens ---------- */
+/* SYNTH: neon amber, the arcade-cabinet marquee rather than leaf */
+body[data-theme="synth"]{ --ink-quiet:#675A8C; --seenterm:#A8128F; --newterm:#056C7C; --admin:#B0127A;
+  --gold:#E09A00; --gold-2:#FFD36B; --gold-ink:#8D6114; --gold-deep:#895E15; --gold-pale:#F3D99E;
+  --gold-n:#FFC94D; --gold-n0:#E4B34A; --gold-n2:#FFE19D; --gold-n3:#FFEABB; --gold-nbg:#533F39;
+  --seal-hi:#FFF1B8; --seal:#FFC94D; --seal-lo:#E08A00; --seal-mid:#F2A900; --seal-ink:#5A3300; }
+body[data-theme="synth"].night{ --ink-quiet:#8A78C0; --seenterm:#FF8AE0; --newterm:#3DE0F0; --admin:#FF8AD0; }
+body[data-theme="synth"] .game-tile, body[data-theme="synth"] .active-deck{ --gt-gold:#D98E00; }
+body[data-theme="synth"].night .game-tile, body[data-theme="synth"].night .active-deck{ --gt-gold:#FFC94D; }
+/* ARCADE: the coin gold the theme already names --ochre */
+body[data-theme="arcade"]{ --ink-quiet:#556675; --seenterm:#7A3DC8; --newterm:#0F707A; --admin:#A0288E;
+  --gold:#C98E06; --gold-2:#F5C542; --gold-ink:#896815; --gold-deep:#7F6118; --gold-pale:#EAD4A0;
+  --gold-n:#FFC53D; --gold-n0:#E2B13C; --gold-n2:#FFDF94; --gold-n3:#FFE9B5; --gold-nbg:#4C4836;
+  --seal-hi:#FFF0A8; --seal:#FFC53D; --seal-lo:#C98E06; --seal-mid:#E6A800; --seal-ink:#4A3200; }
+body[data-theme="arcade"].night{ --ink-quiet:#738BA1; --seenterm:#C59BFF; --newterm:#4FD8E0; --admin:#F08AE0; }
+body[data-theme="arcade"] .game-tile, body[data-theme="arcade"] .active-deck{ --gt-gold:#C98E06; }
+body[data-theme="arcade"].night .game-tile, body[data-theme="arcade"].night .active-deck{ --gt-gold:#FFC53D; }
+/* ACADEMY: gold leaf for rewards; a perfect score is a CLARET WAX SEAL, the faculty's own */
+body[data-theme="academy"]{ --ink-quiet:#6B644C; --seenterm:#6B2F6B; --newterm:#2F6E6A; --admin:#7A2659;
+  --gold:#A9822F; --gold-2:#D9BC72; --gold-ink:#846729; --gold-deep:#775E26; --gold-pale:#DCCCA7;
+  --gold-n:#C9A25A; --gold-n0:#B39255; --gold-n2:#E1CCA4; --gold-n3:#EADCC0; --gold-nbg:#403C39;
+  --seal-hi:#E89AA5; --seal:#B4384A; --seal-lo:#7A1B2A; --seal-mid:#9A2A3A; --seal-ink:#FFF1F2; }
+body[data-theme="academy"].night{ --ink-quiet:#8A846C; --seenterm:#D3A2D3; --newterm:#8CC6C0; --admin:#DDA0C4; }
+body[data-theme="academy"] .game-tile, body[data-theme="academy"] .active-deck{ --gt-gold:#8E2233; }
+body[data-theme="academy"].night .game-tile, body[data-theme="academy"].night .active-deck{ --gt-gold:#CD5F6A; }
+/* GAZETTE: a sepia for rewards; a perfect score is the RUBBER-STAMP RED, the one colour the paper prints */
+body[data-theme="gazette"]{ --ink-quiet:#53524C; --seenterm:#664F34; --newterm:#39585B; --admin:#7A2A50;
+  --gold:#8E6A2A; --gold-2:#C2A565; --gold-ink:#745826; --gold-deep:#695024; --gold-pale:#C6B79A;
+  --gold-n:#C9A45E; --gold-n0:#B49456; --gold-n2:#E1CDA6; --gold-n3:#EADCC2; --gold-nbg:#483E2A;
+  --seal-hi:#E8867C; --seal:#C23A2E; --seal-lo:#8A1C14; --seal-mid:#A92B21; --seal-ink:#FFF1EF; }
+body[data-theme="gazette"].night{ --ink-quiet:#8A877D; --seenterm:#C2A882; --newterm:#9DBFC2; --admin:#D9A0BC; }
+body[data-theme="gazette"] .game-tile, body[data-theme="gazette"] .active-deck{ --gt-gold:#B5271D; }
+body[data-theme="gazette"].night .game-tile, body[data-theme="gazette"].night .active-deck{ --gt-gold:#E0675C; }
+/* DIAMOND: champagne for rewards; a perfect score is PLATINUM, a colourless stone's setting */
+body[data-theme="diamond"]{ --ink-quiet:#656D75; --seenterm:#6A4FA0; --newterm:#1F7480; --admin:#8A3A7C;
+  --gold:#9C8A55; --gold-2:#D6CBA6; --gold-ink:#7E7149; --gold-deep:#6E6342; --gold-pale:#D9D3BE;
+  --gold-n:#D6C48E; --gold-n0:#BFB081; --gold-n2:#E8DFC1; --gold-n3:#EFE9D4; --gold-nbg:#46463D;
+  --seal-hi:#F2F5F8; --seal:#B4C0CC; --seal-lo:#5F6E7D; --seal-mid:#8695A4; --seal-ink:#1F2A35; }
+body[data-theme="diamond"].night{ --ink-quiet:#7A8691; --seenterm:#B9A6E8; --newterm:#7FD0D8; --admin:#D9A0D0; }
+body[data-theme="diamond"] .game-tile, body[data-theme="diamond"] .active-deck{ --gt-gold:#6E7F92; }
+body[data-theme="diamond"].night .game-tile, body[data-theme="diamond"].night .active-deck{ --gt-gold:#B9C4CF; }
+/* EMERALD: the yellow gold an emerald is set in, its own --ochre */
+body[data-theme="emerald"]{ --ink-quiet:#586A60; --seenterm:#6E3F86; --newterm:#1B6E80; --admin:#8A2F6E;
+  --gold:#B08A2E; --gold-2:#DCC27A; --gold-ink:#836B27; --gold-deep:#766225; --gold-pale:#DDD1AC;
+  --gold-n:#D0A93F; --gold-n0:#B9983A; --gold-n2:#E5D095; --gold-n3:#EDDEB6; --gold-nbg:#404222;
+  --seal-hi:#F4E7B5; --seal:#DCC06A; --seal-lo:#A8842A; --seal-mid:#C6A548; --seal-ink:#3E2E06; }
+body[data-theme="emerald"].night{ --ink-quiet:#708C7D; --seenterm:#C9A3DE; --newterm:#7CCFDD; --admin:#DE9EC8; }
+body[data-theme="emerald"] .game-tile, body[data-theme="emerald"] .active-deck{ --gt-gold:#B08A2E; }
+body[data-theme="emerald"].night .game-tile, body[data-theme="emerald"].night .active-deck{ --gt-gold:#D0A93F; }
+/* AMBER: honeyed resin, a shade redder than the accent so a reward still reads against it */
+body[data-theme="amber"]{ --ink-quiet:#766345; --seenterm:#7A3B6E; --newterm:#2B6E70; --admin:#8E2F5E;
+  --gold:#B8741F; --gold-2:#EBC27A; --gold-ink:#9A621B; --gold-deep:#865519; --gold-pale:#E4C8A2;
+  --gold-n:#F5C46A; --gold-n0:#DCAF5E; --gold-n2:#FADFAD; --gold-n3:#FBE9C6; --gold-nbg:#574320;
+  --seal-hi:#FFE9B8; --seal:#F0B85A; --seal-lo:#B06A16; --seal-mid:#D8902E; --seal-ink:#4A2A04; }
+body[data-theme="amber"].night{ --ink-quiet:#96825E; --seenterm:#D9A0C8; --newterm:#8CCFC8; --admin:#E8A0BE; }
+body[data-theme="amber"] .game-tile, body[data-theme="amber"] .active-deck{ --gt-gold:#B8741F; }
+body[data-theme="amber"].night .game-tile, body[data-theme="amber"].night .active-deck{ --gt-gold:#F5C46A; }
+/* BLOODSTONE: a dull gold for rewards; a perfect score is the RED FLECK the stone is named for */
+body[data-theme="bloodstone"]{ --ink-quiet:#59665B; --seenterm:#6A3C8F; --newterm:#1E6A80; --admin:#7E2C6A;
+  --gold:#8E6B2A; --gold-2:#C9A962; --gold-ink:#876629; --gold-deep:#755B26; --gold-pale:#CFC4A8;
+  --gold-n:#C09A48; --gold-n0:#AB8B42; --gold-n2:#DCC79A; --gold-n3:#E7D9B9; --gold-nbg:#3E3C22;
+  --seal-hi:#F08A80; --seal:#C2372C; --seal-lo:#7E1A14; --seal-mid:#A62B22; --seal-ink:#FFF0EE; }
+body[data-theme="bloodstone"].night{ --ink-quiet:#77887C; --seenterm:#C4A6F0; --newterm:#7FCAD8; --admin:#D49ACB; }
+body[data-theme="bloodstone"] .game-tile, body[data-theme="bloodstone"] .active-deck{ --gt-gold:#A62B22; }
+body[data-theme="bloodstone"].night .game-tile, body[data-theme="bloodstone"].night .active-deck{ --gt-gold:#E05B4E; }
+
+/* ---------- shapes: the newer surfaces in each theme's corner and frame ---------- */
+body[data-theme="synth"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
+body[data-theme="synth"] .games-sec .sweep-row,
+body[data-theme="synth"] .page .community-group .studio-list{ border-radius:5px; border-color:color-mix(in srgb,var(--indigo) 34%, var(--rule)); }
+body[data-theme="synth"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ box-shadow:0 0 0 1px color-mix(in srgb,var(--indigo) 10%, transparent), 0 10px 30px color-mix(in srgb,var(--indigo) 18%, transparent); }
+body[data-theme="arcade"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ border-width:2px; border-color:var(--ink); box-shadow:5px 5px 0 var(--hard); }
+body[data-theme="arcade"] :is(.lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
+body[data-theme="arcade"] .games-sec .sweep-row,
+body[data-theme="arcade"] .page .community-group .studio-list{ border-color:color-mix(in srgb,var(--ink) 55%, var(--rule)); }
+body[data-theme="academy"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
+body[data-theme="academy"] .games-sec .sweep-row,
+body[data-theme="academy"] .page .community-group .studio-list{ border-radius:3px; border-color:color-mix(in srgb,var(--ink) 40%, transparent); }
+body[data-theme="academy"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ box-shadow:0 2px 6px color-mix(in srgb,var(--ink) 10%, transparent); }
+body[data-theme="gazette"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
+body[data-theme="gazette"] .games-sec .sweep-row,
+body[data-theme="gazette"] .page .community-group .studio-list{ border-radius:0; border-color:var(--ink); }
+body[data-theme="gazette"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ box-shadow:var(--shadow-md); }
+body[data-theme="diamond"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ border-radius:0; clip-path:polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px); }
+body[data-theme="diamond"] :is(.lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
+body[data-theme="diamond"] .games-sec .sweep-row,
+body[data-theme="diamond"] .page .community-group .studio-list{ border-radius:2px; }
+body[data-theme="emerald"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
+body[data-theme="emerald"] .games-sec .sweep-row,
+body[data-theme="emerald"] .page .community-group .studio-list{ border-radius:0; }
+body[data-theme="emerald"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ box-shadow:inset 0 0 0 3px var(--card), inset 0 0 0 4px color-mix(in srgb,var(--indigo) 30%, transparent); }
+body[data-theme="amber"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
+body[data-theme="amber"] .games-sec .sweep-row,
+body[data-theme="amber"] .page .community-group .studio-list{ border-radius:16px; }
+body[data-theme="amber"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ box-shadow:0 8px 26px color-mix(in srgb,var(--indigo) 14%, transparent); }
+body[data-theme="bloodstone"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
+body[data-theme="bloodstone"] .games-sec .sweep-row,
+body[data-theme="bloodstone"] .page .community-group .studio-list{ border-radius:3px; }
+
+/* the pane's coloured head follows the pane's own corner, and the pane's button the theme's button */
+body[data-theme="synth"] .lr-det-top{border-radius:5px 5px 0 0;}
+body[data-theme="academy"] .lr-det-top, body[data-theme="bloodstone"] .lr-det-top{border-radius:3px 3px 0 0;}
+body[data-theme="gazette"] .lr-det-top, body[data-theme="diamond"] .lr-det-top, body[data-theme="emerald"] .lr-det-top{border-radius:0;}
+body[data-theme="amber"] .lr-det-top{border-radius:16px 16px 0 0;}
+body[data-theme="synth"] :is(.lr-open, .ld-go){border-radius:4px; box-shadow:0 0 22px color-mix(in srgb,var(--bk-accent) 45%, transparent);}
+body[data-theme="academy"] :is(.lr-open, .ld-go){border-radius:2px; font-family:var(--display); font-variant:small-caps; letter-spacing:.06em;}
+body[data-theme="gazette"] :is(.lr-open, .ld-go){border-radius:0; font-family:var(--display); text-transform:uppercase; letter-spacing:.1em; font-weight:500;}
+body[data-theme="diamond"] :is(.lr-open, .ld-go), body[data-theme="bloodstone"] :is(.lr-open, .ld-go){border-radius:2px;}
+body[data-theme="emerald"] :is(.lr-open, .ld-go){border-radius:0;}
+body[data-theme="amber"] :is(.lr-open, .ld-go){border-radius:9px;}
+body[data-theme="arcade"] :is(.lr-open, .ld-go){font-family:var(--px); font-size:calc(11px * var(--fs)); font-weight:400; box-shadow:4px 4px 0 var(--hard);}
+
+/* SHADOWS IN THE THEME'S OWN INK. `--shadow-*` were the opal's violet-black; a theme with no shadow of its
+   own (Gazette and Arcade draw hard offsets) takes the same weights in its own ink by day. Night keeps
+   `body.night`'s plain black, which is neutral on every dark paper. */
+body:is([data-theme="synth"],[data-theme="academy"],[data-theme="diamond"],[data-theme="emerald"],[data-theme="amber"],[data-theme="bloodstone"]):not(.night){
+  --shadow-sm:0 1px 2px color-mix(in srgb,var(--ink) 5%, transparent);
+  --shadow-md:0 1px 2px color-mix(in srgb,var(--ink) 5%, transparent), 0 8px 28px color-mix(in srgb,var(--ink) 7%, transparent);
+  --shadow-lg:0 2px 4px color-mix(in srgb,var(--ink) 6%, transparent), 0 18px 50px color-mix(in srgb,var(--ink) 11%, transparent);
+}
+
+/* THE FIRST-SESSION PAGE'S DIFFICULTY SCALE (`.oi`) was the opal's periwinkle ramp in literals. In a theme it
+   is the theme's accent, light to dark (night: dark to light), and its first kind of card the accent too. */
+body:not([data-theme="folio"]) .oi{
+  --oi-d1:color-mix(in srgb,var(--indigo) 28%, var(--card)); --oi-d2:color-mix(in srgb,var(--indigo) 50%, var(--card));
+  --oi-d3:color-mix(in srgb,var(--indigo) 75%, var(--card)); --oi-d4:var(--indigo); --oi-d5:color-mix(in srgb,var(--indigo) 60%, var(--ink));
+  --oi-k1:var(--indigo); --oi-lo:color-mix(in srgb,var(--indigo) 40%, var(--card)); --oi-hi:var(--indigo);
+}
