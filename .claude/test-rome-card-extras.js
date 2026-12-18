@@ -71,6 +71,7 @@
         the valley at 960px; chariot racing linked, chariot, altar and water not; Pliny on Augustus's obelisk replaces a source that cannot be read.
      rm-073: the citizen counts, Servius to Vespasian, and the last Augustan census in the number section;
      rm-083: the patrician order from Romulus to Claudius, no modern scholar named, Rome's Republic and senate;
+     rm-084: the quarrel of the orders step by step, Livy on the sacred mount, no modern scholar named;
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -816,6 +817,14 @@ const srv = http.createServer((rq, rs) => {
   check("rm-083's Republic and senate are Rome's; no caste, no birds", Pt.links.includes("Republic=Roman_Republic") && Pt.links.includes("senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Republic|Senate|Caste_system_in_India|Bird)$/.test(s.dataset.k))), JSON.stringify(Pt.links));
   check("rm-083's background names no modern scholar", await page.evaluate(() => !/Cornell|Forsythe|Lanfranchi/.test(document.querySelector("#cpgBack .abstract").textContent)));
   check("rm-083's picture is the 960px Ara Pacis procession", /\/960px-thumbnail\.jpg$/.test(Pt.img) && /Ara_Pacis/.test(Pt.img), Pt.img);
+  await open("rm-084");
+  const Pl = await facts();
+  check("rm-084 has the quarrel of the orders, 494 to 27 BCE", Pl.label === "The quarrel of the orders, step by step" && Pl.rows.length === 7 && Pl.rows[0][0] === "494 BCE" && Pl.rows[5][0] === "287 BCE" && Pl.rows[6][0] === "133 – 27 BCE" && Pl.cellFn >= 7, JSON.stringify(Pl.rows.map((r) => r[0])));
+  check("rm-084's table links the secession, the tribunes, the Twelve Tables, the praetorship, the Hortensian law and Tiberius Gracchus", ["Secessio_plebis", "Tribune_of_the_plebs", "Twelve_Tables", "Praetor", "Lex_Hortensia", "Tiberius_Gracchus"].every((k) => Pl.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Pl.cellLinks));
+  check("rm-084's Senate is Rome's and its tribune Licinius is not the emperor", Pl.links.includes("Senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Senate|Licinius)$/.test(s.dataset.k))), JSON.stringify(Pl.links));
+  check("rm-084's background names no modern scholar", await page.evaluate(() => !/Cornell|Forsythe|Momigliano|Christopher Smith/.test(document.querySelector("#cpgBack .abstract").textContent)));
+  check("rm-084 quotes Livy on the retreat to the sacred mount (2.32)", /sacred mount, beyond the river Anio/.test(Pl.quote), Pl.quote.slice(0, 60));
+  check("rm-084's picture is the 960px Vernet drawing", /\/960px-View_of_the_Caelian_Hill/.test(Pl.img), Pl.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
