@@ -133,6 +133,7 @@
      rm-472 (Masada): its history as a table; Masada with Engedi and Jerusalem; the revolt and Herod linked;
      rm-474 (Arch of Titus): what the arch shows as a table; Rome and Jerusalem for the central-Rome close-up; the Josephus quotation unbroken; only dates in the number section;
      rm-479 (Herculaneum): how it was buried and found as a table; Vesuvius, Pompeii and Neapolis on the map; a number section of dates only (the unsourced founding and population gone);
+     rm-480 Pliny the Elder: life table, Italy map, fleet link
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1408,6 +1409,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const hcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-479's map marks Herculaneum, Vesuvius, Pompeii and Neapolis", ["Herculaneum", "Vesuvius", "Pompeii", "Neapolis"].every((x) => hcMap.includes(x)), JSON.stringify(hcMap));
+  await open("rm-480");
+  const PlV = await facts();
+  check("rm-480 life table", PlV.label === "Pliny's life" && PlV.rows.length === 8 && /Novum Comum/.test(PlV.rows[0].join(" ")) && /Stabiae/.test(PlV.rows[7].join(" ")), JSON.stringify(PlV.rows));
+  check("rm-480 links", PlV.links.includes("fleet at Misenum=Classis_Misenensis") && PlV.links.includes("equestrian=Equestrian_order") && !PlV.links.some((x) => /=Germany$/.test(x)) && JSON.stringify(PlV.cellLinks).includes("Gnaeus_Domitius_Corbulo"), JSON.stringify([PlV.links, PlV.cellLinks]));
+  check("rm-480 picture 960", /960px-Pliny_the_Elder/.test(PlV.img || ""), PlV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const PlNames = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-480 map", ["Stabiae", "Novum Comum", "Misenum", "Vesuvius", "Rome"].every(n => PlNames.includes(n)), JSON.stringify(PlNames));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
