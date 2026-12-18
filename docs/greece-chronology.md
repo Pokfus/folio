@@ -374,7 +374,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Anavysos Kouros | c. 530 – 520 BCE; smuggled out 1932 CE; returned 1937 CE | Perseus; Thompson's review essay; Philadelpheus 1936 (`gr-336`) |
 | Moschophoros | c. 570 – 560 BCE; statue found 1864 CE, base 1887 CE | Acropolis Museum; Dickins 1912 (`gr-337`) |
 | Archaic temple | earliest known the 8th century BCE (Dreros, Samos, Thermos); first monumental c. 700 BCE (Isthmia); the Thermos temple c. 630 – 610 BCE; Isthmia burned c. 470 BCE | Princeton Encyclopedia; Townsend's review of Barletta (`gr-338`) |
-| Doric and Ionic orders | first Doric features late in the 7th century BCE; both orders settled c. 580 – 570 BCE (the Ionic temple at Yria on Naxos) | Townsend's review of Barletta; Barletta's review of Gruben (`gr-339`, `gr-340`) |
+| Doric and Ionic orders | first Doric features late in the 7th century BCE; both orders settled c. 580 – 570 BCE (the Ionic temple at Yria on Naxos); the temple of Artemis at Ephesus c. 560 – 500 BCE | Townsend's review of Barletta; Barletta's review of Gruben; Mitsopoulou-Leon, Princeton Encyclopedia (`gr-339`, `gr-340`) |
 | Temple of Zeus at Olympia, Parthenon | 470 – 456 BCE; 447 – 432 BCE (prose on `gr-341`; the Classical cards own them) | Perseus building records (`gr-341`) |
 | Heraion of Olympia | c. 600 BCE, built in one campaign (an older view c. 650 BCE, in prose) | Yalouris, Princeton Encyclopedia (`gr-342`) |
 | Temple of Artemis at Corfu | c. 580 BCE | Perseus; Cambridge cast gallery (`gr-343`) |
@@ -1553,7 +1553,7 @@ gr-336: 530; 520; 1932; 1937
 gr-337: 570; 560; 1864; 1887
 gr-338: 700; 630; 610
 gr-339: 580; 570
-gr-340: 580; 570
+gr-340: 580; 570; 560; 500
 gr-342: 600
 gr-343: 580
 gr-344: 530; 525

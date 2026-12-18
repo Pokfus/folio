@@ -276,6 +276,8 @@
         century that gave no sort year; bronze and clay link nothing; a plain map from Thermos to Ephesus; the 960px Corinth temple.
      gr-339 (Doric order): Doric temples place by place as a table, Olympia's Heraion and Corfu's temple of Artemis linked; the
         Aeolic forms of Assos link nothing; "20 shallow flutes" in numerals; a plain map from Paestum to Assos; the 960px Hera temple I.
+     gr-340 (Ionic order): Ionic buildings place by place as a table, Samos's Heraion, the Erechtheion and the Nike temple linked;
+        the Ephesus temple (c. 560 – 500 BCE) in the number section; a plain map from Olympia to Ephesus; the 960px Naxos capital.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1538,6 +1540,14 @@ const srv = http.createServer((rq, rs) => {
   check("gr-339's picture is the 960px thumbnail of the first temple of Hera at Paestum", /upload\.wikimedia\.org\/.*\/960px-Hera_temple_I_-_Paestum_-_Poseidonia_-_July_13th_2013_-_01\.jpg/.test(dor.img), dor.img);
   const dorLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-339"); return c && c.locator; });
   check("gr-339's map is plain, Olympia with Argos, Thermos, Corfu, Aegina, Nemea, Paestum and Assos", dorLoc && dorLoc.plain === true && dorLoc.name === "Olympia" && ["Argos", "Thermos", "Corfu", "Aegina", "Nemea", "Paestum", "Assos"].every((n) => dorLoc.also.some((a) => a.name === n)), JSON.stringify(dorLoc));
+  await open("gr-340");
+  const ion = await facts();
+  check("gr-340 has Ionic buildings place by place, Samos first and Bassae and Olympia last", ion.label === "Ionic buildings, place by place" && ion.rows.length === 8 && ion.rows[0][0] === "Samos" && ion.rows[7][0] === "Bassae and Olympia" && ion.cellFn >= 8, JSON.stringify(ion.rows.map((r) => r[0])));
+  check("…with the Heraion of Samos, Ephesus, Didyma, the Erechtheion and the temple of Athena Nike linked in its cells", ["Heraion_of_Samos", "Ephesus", "Didyma", "Erechtheion", "Temple_of_Athena_Nike"].every((k) => ion.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ion.cellLinks));
+  check("gr-340's number section is the first capitals and the Ephesus temple", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "First capitals|Ephesus temple"));
+  check("gr-340's picture is the 960px thumbnail of the archaic capital from Naxos", /upload\.wikimedia\.org\/.*\/960px-Archaic_Greek_ionic_capital_6th_c_BC%2C_Naxos%2C_143785\.jpg/.test(ion.img), ion.img);
+  const ionLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-340"); return c && c.locator; });
+  check("gr-340's map is plain, Naxos with Samos, Ephesus, Didyma, Athens, Bassae and Olympia", ionLoc && ionLoc.plain === true && ionLoc.name === "Naxos" && ["Samos", "Ephesus", "Didyma", "Athens", "Bassae", "Olympia"].every((n) => ionLoc.also.some((a) => a.name === n)), JSON.stringify(ionLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
