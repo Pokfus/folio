@@ -230,7 +230,7 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 **Where a source gives only a century, the card says the century**, on the date line and in prose, and never
 turns it into a year range (`gr-190`, `gr-195`, `gr-197`, `gr-203`, `gr-214`, `gr-219`, `gr-231`, `gr-235`,
 `gr-239`, `gr-250`). A line holding only centuries yields no sort year, so such a card's line is left empty and
-the century stays in prose (`gr-220`, `gr-251`, `gr-254`, `gr-259`).
+the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 
 | period or event | the collection says | source |
 |---|---|---|
@@ -1446,6 +1446,7 @@ gr-215: 750; 720
 gr-216: 600
 gr-217: 575
 gr-218: 647; 625; 600
+gr-219: 411; 220; 11 May 330
 gr-221: 615; 610
 gr-222: 664; 610; 593; 592
 gr-223: 730; 720; 444; 443
@@ -1474,6 +1475,7 @@ gr-249: 650; 432
 gr-250: 188; 146
 gr-252: 244; 241
 gr-253: 396; 392; 369
+gr-254: 479
 gr-255: 479; 371
 gr-256: 418; 390; 371
 gr-257: 418

@@ -250,6 +250,16 @@
         a peak and a population; the Greeks are not today's Greece; Corinth with its harbours, Isthmia and Cape Maleae; the 960px picture.
      gr-208 (Syracuse): the city from Archias to Rome as a table; its Naxos is the Sicilian colony; Syracuse with Megara
         Hyblaia, Leontini and Catana on the map; the 960px picture.
+     gr-219 (Byzantium): the city from Megara to Constantine as a table; a number section of the revolt, the Rhodian war and
+        Constantine's bounds instead of a traditional date the background never gave; Chalcedon, Chrysopolis and Hieron on the map; the 960px coin.
+     gr-224 (coinage): coinage from electrum to the owl as a table; a plain map, Sardis with Ephesus, Gordion, Clazomenae,
+        Abdera and Athens; the 960px picture of the Clazomenae coins.
+     gr-253 (Spartan women): the women in the sources as a table; a plain map, Sparta with Olympia and Thebes; the four-horse
+        chariot is not a Horse; the 960px running girl.
+     gr-254 (Spartan austerity): the ideal and the reality as a table; a number section for Plataea where there was none;
+        Pausanias the regent, not the travel writer; a plain map, Sparta with Plataea and Halieis; the 960px Laconian cup.
+     gr-255 (Spartan army): the army from Tyrtaeus on as a table; Mantinea and Plataea open their battles; a plain map,
+        Sparta with Plataea, Mantinea, Sphacteria and Leuctra; the 960px hoplite known as Leonidas.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1392,6 +1402,54 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const syrcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-208's map names Syracuse, Megara Hyblaia, Leontini and Catana", ["Syracuse", "Megara Hyblaia", "Leontini", "Catana"].every((x) => syrcMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(syrcMap));
+  await open("gr-219");
+  const byzn = await facts();
+  check("gr-219 has Byzantium, keeper of the strait, Megara's colony first and Constantine last", byzn.label === "Byzantium, keeper of the strait" && byzn.rows.length === 9 && byzn.rows[0][0] === "Megara's colony" && byzn.rows[8][0] === "Constantine" && byzn.cellFn >= 10 && !byzn.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(byzn.rows.map((r) => r[0])));
+  check("…with Chalcedon, the oracle, the tribute lists, Alcibiades, the Celts, Rhodes and Constantine linked in its cells", ["Chalcedon", "Delphic_oracle", "Athenian_tribute_lists", "Alcibiades", "Celts", "Rhodes", "Constantine_the_Great"].every((k) => byzn.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(byzn.cellLinks));
+  check("gr-219's water, convoys, cattle and colony link nothing", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Water|Convoy|Cattle|Colony)$/.test(s.dataset.k))));
+  check("gr-219's number section is the revolt, the war with Rhodes and Constantinople", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Revolt|War with Rhodes|Constantinople"));
+  check("gr-219's picture is the 960px thumbnail of the Berlin coin", /upload\.wikimedia\.org\/.*\/960px-Byzantion_-_M%C3%BCnzkabinett%2C_Berlin_-_5532073\.jpg/.test(byzn.img), byzn.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const byznMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-219's map names Byzantium, Chalcedon, Chrysopolis and Hieron", ["Byzantium", "Chalcedon", "Chrysopolis", "Hieron"].every((x) => byznMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(byznMap));
+  await open("gr-224");
+  const coing = await facts();
+  check("gr-224 has coinage from electrum to the owl, electrum first and Aristotle last", coing.label === "Coinage, from electrum to the owl" && coing.rows.length === 8 && coing.rows[0][0] === "Electrum" && coing.rows[7][0] === "Aristotle" && coing.cellFn >= 9 && !coing.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(coing.rows.map((r) => r[0])));
+  check("…with the Artemision, Croesus, the obol, the owls, Hippias and Aristotle linked in its cells", ["Electrum", "Artemision_at_Ephesus", "Croesus", "Obol", "Athenian_owls", "Hippias_(tyrant)", "Aristotle"].every((k) => coing.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(coing.cellLinks));
+  check("gr-224's picture is the 960px thumbnail of the Clazomenae coins", /upload\.wikimedia\.org\/.*\/960px-Izmir_Archaeology_museum_Greek_coins_5810\.jpg/.test(coing.img), coing.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const coingMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-224's map names Sardis, Ephesus, Gordion, Clazomenae, Abdera and Athens", ["Sardis", "Ephesus", "Gordion", "Clazomenae", "Abdera", "Athens"].every((x) => coingMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(coingMap));
+  const coingLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-224"); return c && c.locator; });
+  check("gr-224's map is plain: coinage is a practice, not a place", coingLoc && coingLoc.plain === true && coingLoc.name === "Sardis" && coingLoc.also.length === 5, JSON.stringify(coingLoc));
+  await open("gr-253");
+  const sptw = await facts();
+  check("gr-253 has Spartan women in the sources, girls' schooling first and royal women last", sptw.label === "Spartan women in the sources" && sptw.rows.length === 8 && sptw.rows[0][0] === "Girls' schooling" && sptw.rows[7][0] === "Royal women" && sptw.cellFn >= 10 && !sptw.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(sptw.rows.map((r) => r[0])));
+  check("…with Alcman, Xenophon, Lycurgus, Aristotle, Agis IV and Cleomenes III linked in its cells", ["Alcman", "Xenophon", "Lycurgus", "Aristotle", "Agis_IV", "Cleomenes_III"].every((k) => sptw.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sptw.cellLinks));
+  check("gr-253's four-horse chariot links no Horse", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => s.dataset.k === "Horse")));
+  check("gr-253's picture is the 960px thumbnail of the running girl", /upload\.wikimedia\.org\/.*\/960px-Spartan_running_girl_%28cropped%29\.jpg/.test(sptw.img), sptw.img);
+  const sptwLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-253"); return c && c.locator; });
+  check("gr-253's map is plain, Sparta with Olympia and Thebes", sptwLoc && sptwLoc.plain === true && sptwLoc.name === "Sparta" && ["Olympia", "Thebes"].every((n) => sptwLoc.also.some((a) => a.name === n)), JSON.stringify(sptwLoc));
+  await open("gr-254");
+  const ausy = await facts();
+  check("gr-254 has Spartan austerity, ideal and reality, plain dress first and a later image last", ausy.label === "Spartan austerity, ideal and reality" && ausy.rows.length === 8 && ausy.rows[0][0] === "Plain dress" && ausy.rows[7][0] === "A later image" && ausy.cellFn >= 8 && !ausy.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(ausy.rows.map((r) => r[0])));
+  check("…with Thucydides, Lycurgus, the battle of Plataea and Pausanias the regent linked in its cells", ["Thucydides", "Lycurgus", "Battle_of_Plataea", "Pausanias_the_regent"].every((k) => ausy.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ausy.cellLinks));
+  check("gr-254's Pausanias is the regent and its Plataea the battle, in the background too", ausy.links.includes("Pausanias=Pausanias_the_regent") && ausy.links.includes("Plataea=Battle_of_Plataea") && !ausy.links.some((x) => /=Pausanias$/.test(x)), JSON.stringify(ausy.links));
+  check("gr-254's silver, gold and bronze link nothing", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Silver|Gold|Bronze)$/.test(s.dataset.k))));
+  check("gr-254's number section is Plataea, 479 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Plataea" && /479/.test(document.querySelector("#cpgBack .dt .dt-v").textContent)));
+  check("gr-254's picture is the 960px thumbnail of the Laconian banquet cup", /upload\.wikimedia\.org\/.*\/960px-Banqueters_Louvre_E667\.jpg/.test(ausy.img), ausy.img);
+  const ausyLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-254"); return c && c.locator; });
+  check("gr-254's map is plain, Sparta with Plataea and Halieis", ausyLoc && ausyLoc.plain === true && ausyLoc.name === "Sparta" && ["Plataea", "Halieis"].every((n) => ausyLoc.also.some((a) => a.name === n)), JSON.stringify(ausyLoc));
+  await open("gr-255");
+  const sarm = await facts();
+  check("gr-255 has the Spartan army from Tyrtaeus on, the code of glory first and Decelea last", sarm.label === "The Spartan army, from Tyrtaeus on" && sarm.rows.length === 9 && sarm.rows[0][0] === "The code of glory" && sarm.rows[8][0] === "Decelea" && sarm.cellFn >= 10 && !sarm.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(sarm.rows.map((r) => r[0])));
+  check("…with Tyrtaeus, Polycrates, the Heraion, the Hellenic League, the perioikoi, Mantinea, Pylos and Decelea linked in its cells", ["Tyrtaeus", "Polycrates", "Heraion_of_Samos", "Hellenic_League", "Perioikoi", "Battle_of_Mantinea", "Battle_of_Pylos", "Decelea"].every((k) => sarm.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sarm.cellLinks));
+  check("gr-255's Mantinea and Plataea are the battles, its silver mines link no Silver", sarm.links.includes("Mantinea=Battle_of_Mantinea") && sarm.links.includes("Plataea=Battle_of_Plataea") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => s.dataset.k === "Silver")), JSON.stringify(sarm.links));
+  check("gr-255's picture is the 960px thumbnail of the hoplite known as Leonidas", /upload\.wikimedia\.org\/.*\/960px-20230927_102616_Sparta_Museum_hoplie-Leonidas-3365\.jpg/.test(sarm.img), sarm.img);
+  const sarmLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-255"); return c && c.locator; });
+  check("gr-255's map is plain, Sparta with Plataea, Mantinea, Sphacteria and Leuctra", sarmLoc && sarmLoc.plain === true && sarmLoc.name === "Sparta" && ["Plataea", "Mantinea", "Sphacteria", "Leuctra"].every((n) => sarmLoc.also.some((a) => a.name === n)), JSON.stringify(sarmLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
