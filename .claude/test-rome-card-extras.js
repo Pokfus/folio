@@ -105,6 +105,7 @@
      rm-285 (Gaius Gracchus): a life table from birth to death; Rome and Carthage; Guillaume's bronze credited;
      rm-294 (Gaius Marius): a life table of the seven consulships; Cereatae with Rome, Numantia and Utica;
      rm-309 (Sulla): a life table of his commands; a new map of Rome, Athens and Puteoli;
+     rm-321 (fall of the Republic): the ancient explanations as a table; Rome, Carthage and Actium; Gérôme at 960px;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1147,6 +1148,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const sulMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-309 now has a map: Rome, Athens and Puteoli", ["Rome", "Athens", "Puteoli"].every((x) => sulMap.includes(x)), JSON.stringify(sulMap));
+  await open("rm-321");
+  const FallV = await facts();
+  check("rm-321 sets out how five ancient writers explained the fall", FallV.label === "How the ancients explained the fall" && FallV.rows.length === 5 && FallV.rows.map((r) => r[0]).join() === "Appian,Sallust,Asinius Pollio,Lucan,Tacitus" && /love of money/.test(FallV.rows[1][2]) && FallV.cellFn >= 5, JSON.stringify(FallV.rows.map((r) => r[0])));
+  check("rm-321 links the Roman Republic and senate, Sulla, the pact of 60 and Lepidus; no Senate, Republic or Marius_and_Sulla", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Roman_Republic", "Roman_Senate", "Lucius_Cornelius_Sulla", "First_Triumvirate", "Marcus_Aemilius_Lepidus_(triumvir)"].every((k) => ks.includes(k)) && !ks.some((k) => ["Senate", "Republic", "Marius_and_Sulla"].includes(k)); }), JSON.stringify(FallV.links));
+  check("rm-321's Gérôme is the 960px copy", /\/960px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Death_of_Caesar/.test(FallV.img), FallV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const fallMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-321's map marks Rome, Carthage and Actium", ["Rome", "Carthage", "Actium"].every((x) => fallMap.includes(x)), JSON.stringify(fallMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
