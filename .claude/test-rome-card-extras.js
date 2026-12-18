@@ -180,6 +180,7 @@
      rm-906 Minerva: honours table, Athena Giustiniani
      rm-910 Vesta: temple table, Forum temple photo
      rm-949 Virgil: life table, Mantua map, mosaic
+     rm-950 Aeneid: books and models table, the poem's places, Vatican Virgil
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1787,6 +1788,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const vrg949Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-949 map marks Mantua for the lost Andes and Brundisium", ["Mantua", "Brundisium", "Naples", "Athens"].every((x) => vrg949Map.includes(x)) && !vrg949Map.includes("Andes"), JSON.stringify(vrg949Map));
+  await open("rm-950");
+  const aen950 = await facts();
+  check("rm-950 sets the books beside their Greek models", aen950.label === "The books and their Greek models" && aen950.rows.length === 6 && /Odyssey/.test(aen950.rows[0][2]) && /Iliad/.test(aen950.rows[4][2]) && /Turnus/.test(aen950.rows[5][1]), JSON.stringify(aen950.rows));
+  check("rm-950 drops the freedman Pallas and Ancient Greece", !/=(Marcus_Antonius_Pallas|Ancient_Greece)"?$/m.test(aen950.links.join("\n")) && !aen950.links.some((x) => /=(Marcus_Antonius_Pallas|Ancient_Greece)$/.test(x)), JSON.stringify(aen950.links));
+  check("rm-950 shows the Vatican Virgil at 960px", /960px-Vergilius_Vaticanus/.test(aen950.img || ""), aen950.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const aen950Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-950 map marks the poem's places", ["Troy", "Carthage", "Lavinium", "Alba Longa", "Rome"].every((x) => aen950Map.includes(x)), JSON.stringify(aen950Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
