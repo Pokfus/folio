@@ -146,6 +146,7 @@
      rm-525 Pax Romana: ancient voices, the realm in 143 CE
      rm-544 Caracalla: life table, Alexandria map, Carrhae the town
      rm-562 Zenobia: four endings, dates-only number section, Syria map
+     rm-566 Diocletian: reign table, the title Caesar, retirement map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1515,6 +1516,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const zeMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-562 map marks Palmyra, Emesa and Antioch", ["Palmyra", "Emesa", "Antioch"].every((x) => zeMap.includes(x)), JSON.stringify(zeMap));
+  await open("rm-566");
+  const DiV = await facts();
+  check("rm-566 reign table", DiV.label === "Diocletian's reign" && DiV.rows.length === 9 && /^20 November 284/.test(DiV.rows[0][0]) && /^301/.test(DiV.rows[4][0]) && /^311 or 313/.test(DiV.rows[8][0]), JSON.stringify(DiV.rows.map((r) => r[0])));
+  check("rm-566 links the title Caesar, never Julius Caesar", DiV.cellLinks.filter((x) => /=Caesar_\(title\)$/.test(x)).length === 2 && !DiV.cellLinks.some((x) => /=Julius_Caesar$/.test(x)), JSON.stringify(DiV.cellLinks));
+  const diDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
+  check("rm-566's number section drops the unsourced birth", !diDate.includes("Birth") && diDate.length === 3, JSON.stringify(diDate));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const diMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-566 map marks Nicomedia, Rome, Margum and Aspalathos", ["Nicomedia", "Rome", "Margum", "Aspalathos"].every((x) => diMap.includes(x)), JSON.stringify(diMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
