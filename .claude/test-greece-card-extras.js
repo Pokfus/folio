@@ -180,6 +180,9 @@
      gr-935 (Medea): Medea in poem and play as a table, the Theogony to the stage of later ages, with source 8 cited at last; Pythian 4's
         462 BCE added to the number section; spoke and Creon link nothing (the glossary's Creon is the Theban king, not Glauce's father);
         Corinth in gold with Iolcus, Thera and Athens; the 960px picture.
+     gr-938 (Oedipus): Oedipus in epic, myth and tragedy as a table, the Odyssey to his afterlife; the family tree's three sources taken
+        out of the card's own list (two cited by nothing); In Homer c. 700 BCE as the number section; Thebes in gold with Mount
+        Cithaeron, Corinth and Delphi; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1046,6 +1049,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const mdeMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-935's map names Corinth, Iolcus, Thera and Athens", ["Corinth", "Iolcus", "Thera", "Athens"].every((x) => mdeMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(mdeMap));
+  await open("gr-938");
+  const oed = await facts();
+  check("gr-938 has Oedipus in epic, myth and tragedy, the Odyssey first and his afterlife last", oed.label === "Oedipus in epic, myth and tragedy" && oed.rows.length === 8 && oed.rows[0][0] === "Odyssey 11.271–280" && oed.rows[7][0] === "His afterlife" && oed.cellFn >= 10 && !oed.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(oed.rows.map((r) => r[0])));
+  check("gr-938's number section is In Homer, c. 700 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "In Homer"));
+  check("gr-938's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Oedipus_and_Sphinx/.test(oed.img), oed.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const oedMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-938's map names Thebes, Mount Cithaeron, Corinth and Delphi", ["Thebes", "Mount Cithaeron", "Corinth", "Delphi"].every((x) => oedMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(oedMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
