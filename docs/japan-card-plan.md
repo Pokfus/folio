@@ -1286,113 +1286,113 @@ that comes to hand.
 
     jp-801  Japanese economic miracle
     jp-802  1955 System
-    jp-803  Liberal Democratic Party (Japan)
-    jp-804  The Japan Socialist Party and the opposition
+    jp-803  Liberal Democratic Party
+    jp-804  Japan Socialist Party
     jp-805  Anpo protests
-    jp-806  Nobusuke Kishi
-    jp-807  Ikeda Hayato and the Income Doubling Plan
+    jp-806  Kishi Nobusuke
+    jp-807  Income Doubling Plan
     jp-808  Ministry of International Trade and Industry
-    jp-809  The developmental state debate
-    jp-810  Japanese management and lifetime employment
-    jp-811  Keiretsu
-    jp-812  Quality management in Japanese industry
+    jp-809  developmental state
+    jp-810  lifetime employment
+    jp-811  keiretsu
+    jp-812  quality circle
     jp-813  Toyota Production System
-    jp-814  The Japanese car industry
-    jp-815  Japanese consumer electronics
+    jp-814  Toyota Corolla
+    jp-815  Sony
     jp-816  Shinkansen
     jp-817  1964 Summer Olympics
-    jp-818  Expo '70
-    jp-819  Urbanisation and the salaryman
-    jp-820  The postwar Japanese family
-    jp-821  Women in postwar Japan
-    jp-822  Postwar education and examination pressure
-    jp-823  Pollution-related diseases in Japan
+    jp-818  Expo ’70
+    jp-819  salaryman
+    jp-820  danchi
+    jp-821  sengyō shufu
+    jp-822  examination hell
+    jp-823  Four Big Pollution Diseases of Japan
     jp-824  Minamata disease
-    jp-825  The environmental movement in Japan
-    jp-826  The Japanese student movement of the 1960s
-    jp-827  The Japanese New Left
-    jp-828  Treaty on Basic Relations between Japan and South Korea
-    jp-829  The 1973 oil crisis and the end of high growth
-    jp-830  What the miracle actually was
+    jp-825  Pollution Diet
+    jp-826  Zenkyōtō
+    jp-827  Japanese New Left
+    jp-828  Treaty on Basic Relations between Japan and the Republic of Korea
+    jp-829  1973 oil crisis
+    jp-830  catch-up growth
 
 ### Japan since 1973 — `jp-contemporary`
 
-    jp-831  Japan after 1973
-    jp-832  The stable-growth economy
-    jp-833  Japan–United States trade friction
+    jp-831  Fukuda Doctrine
+    jp-832  stable growth period
+    jp-833  Structural Impediments Initiative
     jp-834  Plaza Accord
     jp-835  Japanese asset price bubble
-    jp-836  The bursting of the bubble
+    jp-836  sōryō kisei
     jp-837  Lost Decades
-    jp-838  The Japanese banking crisis of the 1990s
-    jp-839  Deflation and Japanese monetary policy
-    jp-840  The end of LDP dominance in 1993
-    jp-841  The electoral reform of 1994
-    jp-842  Junichiro Koizumi
-    jp-843  The Democratic Party of Japan government
-    jp-844  Shinzo Abe
+    jp-838  Yamaichi Securities
+    jp-839  zero interest-rate policy
+    jp-840  1993 Japanese general election
+    jp-841  Four Political Reform Laws
+    jp-842  Koizumi Jun'ichirō
+    jp-843  Democratic Party of Japan
+    jp-844  Abe Shinzō
     jp-845  Abenomics
-    jp-846  The argument over Article 9 and collective self-defence
-    jp-847  The Self-Defense Forces since 1991
+    jp-846  Legislation for Peace and Security
+    jp-847  International Peace Cooperation Law
     jp-848  Great Hanshin earthquake
     jp-849  Tokyo subway sarin attack
     jp-850  Aum Shinrikyo
     jp-851  2011 Tōhoku earthquake and tsunami
     jp-852  Fukushima nuclear accident
-    jp-853  Nuclear power in Japan after Fukushima
-    jp-854  Ageing and population decline in Japan
-    jp-855  Immigration and foreign workers in Japan
+    jp-853  Nuclear Regulation Authority
+    jp-854  shōshi kōreika
+    jp-855  Technical Intern Training Program
     jp-856  Zainichi Koreans
-    jp-857  Gender and work in contemporary Japan
-    jp-858  The export of Japanese popular culture
-    jp-859  Japan's place in East Asia today
-    jp-860  Japan in the twenty-first century
+    jp-857  Equal Employment Opportunity Law
+    jp-858  Cool Japan
+    jp-859  Free and Open Indo-Pacific
+    jp-860  Reiwa era
 
 ### The war in Japanese memory — `jp-memory`
 
-    jp-861  The war in Japanese memory
+    jp-861  Fifteen-Year War
     jp-862  Japanese history textbook controversies
     jp-863  Yasukuni Shrine
-    jp-864  The Yasukuni visits and their diplomacy
-    jp-865  Japanese apologies for war crimes
+    jp-864  enshrinement of the Class A war criminals
+    jp-865  Japanese war apology statements
     jp-866  Murayama Statement
-    jp-867  Kono Statement
-    jp-868  The comfort women agreement of 2015
-    jp-869  Japanese war reparations and the postwar treaties
-    jp-870  The South Korean forced-labour rulings
-    jp-871  Japanese historical revisionism
+    jp-867  Kōno Statement
+    jp-868  Japan–South Korea Comfort Women Agreement
+    jp-869  Japanese war reparations
+    jp-870  South Korean forced-labour rulings
+    jp-871  Nippon Kaigi
     jp-872  Nanjing Massacre denial
-    jp-873  Hiroshima and the victim narrative
-    jp-874  Japanese peace museums
-    jp-875  Antiwar movements in postwar Japan
-    jp-876  The debate over the emperor's war responsibility
-    jp-877  Japanese and German war memory compared
-    jp-878  Territorial disputes and their wartime roots
-    jp-879  History and diplomacy in East Asia
-    jp-880  What Japanese war memory is argued about
+    jp-873  Hiroshima Peace Memorial
+    jp-874  Hiroshima Peace Memorial Museum
+    jp-875  Japan Council against Atomic and Hydrogen Bombs
+    jp-876  Hirohito's war responsibility
+    jp-877  Vergangenheitsbewältigung
+    jp-878  Kuril Islands dispute
+    jp-879  Japan–China Joint History Research Committee
+    jp-880  Abe Statement
 
 ## Peoples, Belief and the Arts
 
 ### The Ainu and Hokkaido — `jp-ainu`
 
-    jp-881  Ainu people
+    jp-881  Ainu
     jp-882  Ainu language
-    jp-883  Ainu origins
+    jp-883  Ainu culture period
     jp-884  Satsumon culture
     jp-885  Okhotsk culture
-    jp-886  The Ainu of Hokkaido, Sakhalin and the Kurils
-    jp-887  Ainu subsistence
-    jp-888  Iomante
-    jp-889  Ainu religion
-    jp-890  Yukar
-    jp-891  Ainu material culture
-    jp-892  Ainu trade with Japan and the continent
-    jp-893  The Matsumae domain and the Ainu
-    jp-894  The basho contract system
-    jp-895  Koshamain's War
-    jp-896  Shakushain's revolt
-    jp-897  The Menashi-Kunashir rebellion
-    jp-898  The colonisation of Hokkaido
+    jp-886  Sakhalin Ainu
+    jp-887  kotan
+    jp-888  iyomante
+    jp-889  kamuy
+    jp-890  yukar
+    jp-891  Attus
+    jp-892  Santan trade
+    jp-893  Akinaiba chigyō
+    jp-894  Basho ukeoi
+    jp-895  Koshamain’s War
+    jp-896  Shakushain’s revolt
+    jp-897  Menashi–Kunashir rebellion
+    jp-898  Colonisation of Hokkaido
     jp-899  Hokkaido Development Commission
     jp-900  Tondenhei
     jp-901  Hokkaido Former Aborigines Protection Act

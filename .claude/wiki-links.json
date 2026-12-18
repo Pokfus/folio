@@ -105514,6 +105514,806 @@
    "url": "https://en.wikipedia.org/wiki/Ariake_Sea",
    "via": "glossary",
    "status": "ok"
+  },
+  "jp-881": {
+   "answer": "Ainu",
+   "title": "Ainu people",
+   "url": "https://en.wikipedia.org/wiki/Ainu_people",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-882": {
+   "answer": "Ainu language",
+   "title": "Ainu language",
+   "url": "https://en.wikipedia.org/wiki/Ainu_language",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-883": {
+   "answer": "Ainu culture period",
+   "title": "Ainu culture",
+   "url": "https://en.wikipedia.org/wiki/Ainu_culture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-884": {
+   "answer": "Satsumon culture",
+   "title": "Satsumon culture",
+   "url": "https://en.wikipedia.org/wiki/Satsumon_culture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-885": {
+   "answer": "Okhotsk culture",
+   "title": "Okhotsk culture",
+   "url": "https://en.wikipedia.org/wiki/Okhotsk_culture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-886": {
+   "answer": "Sakhalin Ainu",
+   "title": "Ainu in Russia",
+   "url": "https://en.wikipedia.org/wiki/Ainu_in_Russia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-887": {
+   "answer": "kotan",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-888": {
+   "answer": "iyomante",
+   "title": "Iomante",
+   "url": "https://en.wikipedia.org/wiki/Iomante",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-889": {
+   "answer": "kamuy",
+   "title": "Kamuy",
+   "url": "https://en.wikipedia.org/wiki/Kamuy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-890": {
+   "answer": "yukar",
+   "title": "Yukar",
+   "url": "https://en.wikipedia.org/wiki/Yukar",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-801": {
+   "answer": "Japanese economic miracle",
+   "title": "Japanese economic miracle",
+   "url": "https://en.wikipedia.org/wiki/Japanese_economic_miracle",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-802": {
+   "answer": "1955 System",
+   "title": "1955 system",
+   "url": "https://en.wikipedia.org/wiki/1955_system",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-803": {
+   "answer": "Liberal Democratic Party",
+   "title": "Liberal Democratic Party (Japan)",
+   "url": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Japan)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-804": {
+   "answer": "Japan Socialist Party",
+   "title": "Japan Socialist Party",
+   "url": "https://en.wikipedia.org/wiki/Japan_Socialist_Party",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-805": {
+   "answer": "Anpo protests",
+   "title": "Anpo protests",
+   "url": "https://en.wikipedia.org/wiki/Anpo_protests",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-806": {
+   "answer": "Kishi Nobusuke",
+   "title": "Nobusuke Kishi",
+   "url": "https://en.wikipedia.org/wiki/Nobusuke_Kishi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-807": {
+   "answer": "Income Doubling Plan",
+   "title": "Income Doubling Plan",
+   "url": "https://en.wikipedia.org/wiki/Income_Doubling_Plan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-808": {
+   "answer": "Ministry of International Trade and Industry",
+   "title": "Ministry of International Trade and Industry",
+   "url": "https://en.wikipedia.org/wiki/Ministry_of_International_Trade_and_Industry",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-809": {
+   "answer": "developmental state",
+   "title": "Developmental state",
+   "url": "https://en.wikipedia.org/wiki/Developmental_state",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-810": {
+   "answer": "lifetime employment",
+   "title": "Permanent employment",
+   "url": "https://en.wikipedia.org/wiki/Permanent_employment",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-891": {
+   "answer": "Attus",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-892": {
+   "answer": "Santan trade",
+   "title": "Santan trade",
+   "url": "https://en.wikipedia.org/wiki/Santan_trade",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-893": {
+   "answer": "Akinaiba chigyō",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-894": {
+   "answer": "Basho ukeoi",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-895": {
+   "answer": "Koshamain’s War",
+   "title": "Koshamain's War",
+   "url": "https://en.wikipedia.org/wiki/Koshamain's_War",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-896": {
+   "answer": "Shakushain’s revolt",
+   "title": "Shakushain's revolt",
+   "url": "https://en.wikipedia.org/wiki/Shakushain's_revolt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-897": {
+   "answer": "Menashi–Kunashir rebellion",
+   "title": "Menashi–Kunashir rebellion",
+   "url": "https://en.wikipedia.org/wiki/Menashi%E2%80%93Kunashir_rebellion",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-898": {
+   "answer": "Colonisation of Hokkaido",
+   "title": "Colonisation of Hokkaido",
+   "url": "https://en.wikipedia.org/wiki/Colonisation_of_Hokkaido",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-899": {
+   "answer": "Hokkaido Development Commission",
+   "title": "Hokkaidō Development Commission",
+   "url": "https://en.wikipedia.org/wiki/Hokkaid%C5%8D_Development_Commission",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-900": {
+   "answer": "Tondenhei",
+   "title": "Tondenhei",
+   "url": "https://en.wikipedia.org/wiki/Tondenhei",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-861": {
+   "answer": "Fifteen-Year War",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-862": {
+   "answer": "Japanese history textbook controversies",
+   "title": "Japanese history textbook controversies",
+   "url": "https://en.wikipedia.org/wiki/Japanese_history_textbook_controversies",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-863": {
+   "answer": "Yasukuni Shrine",
+   "title": "Yasukuni Shrine",
+   "url": "https://en.wikipedia.org/wiki/Yasukuni_Shrine",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-864": {
+   "answer": "enshrinement of the Class A war criminals",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-865": {
+   "answer": "Japanese war apology statements",
+   "title": "List of war apology statements issued by Japan",
+   "url": "https://en.wikipedia.org/wiki/List_of_war_apology_statements_issued_by_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-866": {
+   "answer": "Murayama Statement",
+   "title": "Murayama Statement",
+   "url": "https://en.wikipedia.org/wiki/Murayama_Statement",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-867": {
+   "answer": "Kōno Statement",
+   "title": "Kono Statement",
+   "url": "https://en.wikipedia.org/wiki/Kono_Statement",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-868": {
+   "answer": "Japan–South Korea Comfort Women Agreement",
+   "title": "Japan–South Korea Comfort Women Agreement",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93South_Korea_Comfort_Women_Agreement",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-869": {
+   "answer": "Japanese war reparations",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-870": {
+   "answer": "South Korean forced-labour rulings",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-871": {
+   "answer": "Nippon Kaigi",
+   "title": "Nippon Kaigi",
+   "url": "https://en.wikipedia.org/wiki/Nippon_Kaigi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-872": {
+   "answer": "Nanjing Massacre denial",
+   "title": "Nanjing Massacre denial",
+   "url": "https://en.wikipedia.org/wiki/Nanjing_Massacre_denial",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-873": {
+   "answer": "Hiroshima Peace Memorial",
+   "title": "Hiroshima Peace Memorial",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima_Peace_Memorial",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-874": {
+   "answer": "Hiroshima Peace Memorial Museum",
+   "title": "Hiroshima Peace Memorial Museum",
+   "url": "https://en.wikipedia.org/wiki/Hiroshima_Peace_Memorial_Museum",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-875": {
+   "answer": "Japan Council against Atomic and Hydrogen Bombs",
+   "title": "Japan Council against Atomic and Hydrogen Bombs",
+   "url": "https://en.wikipedia.org/wiki/Japan_Council_against_Atomic_and_Hydrogen_Bombs",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-876": {
+   "answer": "Hirohito's war responsibility",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-877": {
+   "answer": "Vergangenheitsbewältigung",
+   "title": "Vergangenheitsbewältigung",
+   "url": "https://en.wikipedia.org/wiki/Vergangenheitsbew%C3%A4ltigung",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-878": {
+   "answer": "Kuril Islands dispute",
+   "title": "Kuril Islands dispute",
+   "url": "https://en.wikipedia.org/wiki/Kuril_Islands_dispute",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-879": {
+   "answer": "Japan–China Joint History Research Committee",
+   "title": "Japan-China Joint History Research Committee",
+   "url": "https://en.wikipedia.org/wiki/Japan-China_Joint_History_Research_Committee",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-880": {
+   "answer": "Abe Statement",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-811": {
+   "answer": "keiretsu",
+   "title": "Keiretsu",
+   "url": "https://en.wikipedia.org/wiki/Keiretsu",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-812": {
+   "answer": "quality circle",
+   "title": "Quality circle",
+   "url": "https://en.wikipedia.org/wiki/Quality_circle",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-813": {
+   "answer": "Toyota Production System",
+   "title": "Toyota Production System",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Production_System",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-814": {
+   "answer": "Toyota Corolla",
+   "title": "Toyota Corolla",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Corolla",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-815": {
+   "answer": "Sony",
+   "title": "Sony",
+   "url": "https://en.wikipedia.org/wiki/Sony",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-816": {
+   "answer": "Shinkansen",
+   "title": "Shinkansen",
+   "url": "https://en.wikipedia.org/wiki/Shinkansen",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-817": {
+   "answer": "1964 Summer Olympics",
+   "title": "1964 Summer Olympics",
+   "url": "https://en.wikipedia.org/wiki/1964_Summer_Olympics",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-818": {
+   "answer": "Expo ’70",
+   "title": "Expo '70",
+   "url": "https://en.wikipedia.org/wiki/Expo_'70",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-819": {
+   "answer": "salaryman",
+   "title": "Salaryman",
+   "url": "https://en.wikipedia.org/wiki/Salaryman",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-820": {
+   "answer": "danchi",
+   "title": "Danchi",
+   "url": "https://en.wikipedia.org/wiki/Danchi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-831": {
+   "answer": "Fukuda Doctrine",
+   "title": "Fukuda Doctrine",
+   "url": "https://en.wikipedia.org/wiki/Fukuda_Doctrine",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-832": {
+   "answer": "stable growth period",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-833": {
+   "answer": "Structural Impediments Initiative",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-834": {
+   "answer": "Plaza Accord",
+   "title": "Plaza Accord",
+   "url": "https://en.wikipedia.org/wiki/Plaza_Accord",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-835": {
+   "answer": "Japanese asset price bubble",
+   "title": "Japanese asset price bubble",
+   "url": "https://en.wikipedia.org/wiki/Japanese_asset_price_bubble",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-836": {
+   "answer": "sōryō kisei",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-837": {
+   "answer": "Lost Decades",
+   "title": "Lost Decades",
+   "url": "https://en.wikipedia.org/wiki/Lost_Decades",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-838": {
+   "answer": "Yamaichi Securities",
+   "title": "Yamaichi Securities",
+   "url": "https://en.wikipedia.org/wiki/Yamaichi_Securities",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-839": {
+   "answer": "zero interest-rate policy",
+   "title": "Zero interest-rate policy",
+   "url": "https://en.wikipedia.org/wiki/Zero_interest-rate_policy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-840": {
+   "answer": "1993 Japanese general election",
+   "title": "1993 Japanese general election",
+   "url": "https://en.wikipedia.org/wiki/1993_Japanese_general_election",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-841": {
+   "answer": "Four Political Reform Laws",
+   "title": "1994 Japanese electoral reform",
+   "url": "https://en.wikipedia.org/wiki/1994_Japanese_electoral_reform",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-842": {
+   "answer": "Koizumi Jun'ichirō",
+   "title": "Junichiro Koizumi",
+   "url": "https://en.wikipedia.org/wiki/Junichiro_Koizumi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-843": {
+   "answer": "Democratic Party of Japan",
+   "title": "Democratic Party of Japan",
+   "url": "https://en.wikipedia.org/wiki/Democratic_Party_of_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-844": {
+   "answer": "Abe Shinzō",
+   "title": "Shinzo Abe",
+   "url": "https://en.wikipedia.org/wiki/Shinzo_Abe",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-845": {
+   "answer": "Abenomics",
+   "title": "Abenomics",
+   "url": "https://en.wikipedia.org/wiki/Abenomics",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-846": {
+   "answer": "Legislation for Peace and Security",
+   "title": "Legislation for Peace and Security",
+   "url": "https://en.wikipedia.org/wiki/Legislation_for_Peace_and_Security",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-847": {
+   "answer": "International Peace Cooperation Law",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-848": {
+   "answer": "Great Hanshin earthquake",
+   "title": "Kobe earthquake",
+   "url": "https://en.wikipedia.org/wiki/Kobe_earthquake",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-849": {
+   "answer": "Tokyo subway sarin attack",
+   "title": "Tokyo subway sarin attack",
+   "url": "https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-850": {
+   "answer": "Aum Shinrikyo",
+   "title": "Aum Shinrikyo",
+   "url": "https://en.wikipedia.org/wiki/Aum_Shinrikyo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-821": {
+   "answer": "sengyō shufu",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-822": {
+   "answer": "examination hell",
+   "title": "Examination hell",
+   "url": "https://en.wikipedia.org/wiki/Examination_hell",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-823": {
+   "answer": "Four Big Pollution Diseases of Japan",
+   "title": "Four Big Pollution Diseases of Japan",
+   "url": "https://en.wikipedia.org/wiki/Four_Big_Pollution_Diseases_of_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-824": {
+   "answer": "Minamata disease",
+   "title": "Minamata disease",
+   "url": "https://en.wikipedia.org/wiki/Minamata_disease",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-825": {
+   "answer": "Pollution Diet",
+   "title": "Pollution Diet",
+   "url": "https://en.wikipedia.org/wiki/Pollution_Diet",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-826": {
+   "answer": "Zenkyōtō",
+   "title": "Zenkyōtō",
+   "url": "https://en.wikipedia.org/wiki/Zenky%C5%8Dt%C5%8D",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-827": {
+   "answer": "Japanese New Left",
+   "title": "New Left in Japan",
+   "url": "https://en.wikipedia.org/wiki/New_Left_in_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-828": {
+   "answer": "Treaty on Basic Relations between Japan and the Republic of Korea",
+   "title": "Treaty on Basic Relations Between Japan and the Republic of Korea",
+   "url": "https://en.wikipedia.org/wiki/Treaty_on_Basic_Relations_Between_Japan_and_the_Republic_of_Korea",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-829": {
+   "answer": "1973 oil crisis",
+   "title": "1973 oil crisis",
+   "url": "https://en.wikipedia.org/wiki/1973_oil_crisis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-830": {
+   "answer": "catch-up growth",
+   "title": "Convergence (economics)",
+   "url": "https://en.wikipedia.org/wiki/Convergence_(economics)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-851": {
+   "answer": "2011 Tōhoku earthquake and tsunami",
+   "title": "2011 Tōhoku earthquake and tsunami",
+   "url": "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-852": {
+   "answer": "Fukushima nuclear accident",
+   "title": "Fukushima nuclear accident",
+   "url": "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-853": {
+   "answer": "Nuclear Regulation Authority",
+   "title": "Nuclear Regulation Authority",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_Regulation_Authority",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-854": {
+   "answer": "shōshi kōreika",
+   "title": "Aging of Japan",
+   "url": "https://en.wikipedia.org/wiki/Aging_of_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-855": {
+   "answer": "Technical Intern Training Program",
+   "title": "Technical Intern Training Program",
+   "url": "https://en.wikipedia.org/wiki/Technical_Intern_Training_Program",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-856": {
+   "answer": "Zainichi Koreans",
+   "title": "Koreans in Japan",
+   "url": "https://en.wikipedia.org/wiki/Koreans_in_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-857": {
+   "answer": "Equal Employment Opportunity Law",
+   "title": "Equal Employment Opportunity Law (Japan)",
+   "url": "https://en.wikipedia.org/wiki/Equal_Employment_Opportunity_Law_(Japan)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-858": {
+   "answer": "Cool Japan",
+   "title": "Cool Japan",
+   "url": "https://en.wikipedia.org/wiki/Cool_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-859": {
+   "answer": "Free and Open Indo-Pacific",
+   "title": "Free and Open Indo-Pacific",
+   "url": "https://en.wikipedia.org/wiki/Free_and_Open_Indo-Pacific",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-860": {
+   "answer": "Reiwa era",
+   "title": "Reiwa era",
+   "url": "https://en.wikipedia.org/wiki/Reiwa_era",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   }
  }
 }
