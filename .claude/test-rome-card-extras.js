@@ -65,6 +65,8 @@
         sack linked, citadel, iron, gold, dogs and Gaul not; the engraving's caption names the Tarpeian Rock.
      rm-054 (Capitoline Wolf): the wolf and twins in statues and coins as a table, from the Ogulnii to Sixtus IV; no modern scholar named;
         the Roman Republic linked, bronze, wolf, clay, coins and Asia not; a 960px picture.
+     rm-058 (rape of the Sabine women): the seizure by whose account as a table (when, and how many: 683, 527, 30); Antemnae,
+        Crustumerium and Cures as red dots by Rome; envoys and the Umbrian language link nothing; a 960px picture.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -778,6 +780,16 @@ const srv = http.createServer((rq, rs) => {
   check("rm-054 names no modern scholar but the restorer, links Dionysius and the Roman Republic, and links no bronze, wolf, clay, coins or Asia", !/Colonna/.test(await page.evaluate(() => document.querySelector("#cpgBack .abstract").textContent)) && Wf.links.includes("Republic=Roman_Republic") && Wf.links.includes("Dionysius=Dionysius_of_Halicarnassus") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Bronze|Wolf|Roman_Italy|Republic|Clay|Coinage|Asia)$/.test(s.dataset.k))), JSON.stringify(Wf.links));
   check("rm-054 keeps Livy on the Ogulnii's wolf (10.23)", /teats of the wolf/.test(Wf.quote), Wf.quote.slice(0, 60));
   check("rm-054's picture is the 960px Capitoline she-wolf", /\/960px-Capitoline_she-wolf/.test(Wf.img), Wf.img);
+  await open("rm-058");
+  const Sb = await facts();
+  check("rm-058 has the seizure by whose account, Livy to the 30 of another version", Sb.label === "The seizure, by whose account" && Sb.rows.length === 6 && /^Livy/.test(Sb.rows[0][0]) && /^683/.test(Sb.rows[2][2]) && /^527/.test(Sb.rows[4][2]) && /^30/.test(Sb.rows[5][2]), JSON.stringify(Sb.rows.map((r) => r[0])));
+  check("rm-058's table links Fabius Pictor; envoys and the Umbrian language link nothing", Sb.cellLinks.some((x) => x.endsWith("=Quintus_Fabius_Pictor")) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Envoy|Umbrian_language)$/.test(s.dataset.k))), JSON.stringify(Sb.cellLinks));
+  check("rm-058 keeps Livy on the signal (1.9)", /carry off the virgins/.test(Sb.quote), Sb.quote.slice(0, 60));
+  check("rm-058's picture is the 960px Basilica Aemilia frieze", /\/960px-Fregio_della_basilica_emilia/.test(Sb.img), Sb.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const sbm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-058's map marks Rome, Antemnae, Crustumerium and Cures", ["Rome", "Antemnae", "Crustumerium", "Cures"].every((x) => sbm.includes(x)), JSON.stringify(sbm));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
