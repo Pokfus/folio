@@ -260,6 +260,20 @@
         Pausanias the regent, not the travel writer; a plain map, Sparta with Plataea and Halieis; the 960px Laconian cup.
      gr-255 (Spartan army): the army from Tyrtaeus on as a table; Mantinea and Plataea open their battles; a plain map,
         Sparta with Plataea, Mantinea, Sphacteria and Leuctra; the 960px hoplite known as Leonidas.
+     gr-265 (Peloponnesian League): the league from Tegea to its decay as a table; Argolis and Thebes hand-linked; a number
+        section without the undatable century; a plain map, Sparta with its allies; the 960px Laconian bronze warrior.
+     gr-276 (Attica): Attica place by place as a table; a number section for the two evacuations where there was none;
+        ancient Greece, never the modern country or the 2004 Olympics; the region with its places; the 960px coast at Sunium.
+     gr-283 (Draco): his laws as later Athens knew them as a table; the Cylonian affair opens Cylon; a number section of
+        sourced years (Cylon, the laws, Solon) for the unsourced birth and death; Athens, Mytilene and Gortyn; the 960px engraving.
+     gr-286 (Solon): from Salamis to Cyprus as a table; Cyprus, Egypt and the oligarchy of 411 BCE never linked; the archonship
+        alone in the number section (the birth and death years had no source); Athens, Salamis and Cyprus; the 960px Blondel.
+     gr-314 (ostracism): from Hipparchus to Hyperbolus as a table; Marathon and the ostrakon hand-linked, never Hipparchus of
+        Nicaea or Hippocrates the physician; the Kerameikos vote of 471 BCE in the number section; a plain map; the 960px ostraka.
+     gr-321 (Archaic period): the period theme by theme as a table; its Learn more tile is Archaic Greece, not the Archaic
+        period of North America; a plain map from Massalia to Miletus; the 960px temple of Apollo at Syracuse.
+     gr-338 (archaic temple): early temples site by site as a table; a number section of years (Isthmia, Thermos) for the
+        century that gave no sort year; bronze and clay link nothing; a plain map from Thermos to Ephesus; the 960px Corinth temple.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1450,6 +1464,68 @@ const srv = http.createServer((rq, rs) => {
   check("gr-255's picture is the 960px thumbnail of the hoplite known as Leonidas", /upload\.wikimedia\.org\/.*\/960px-20230927_102616_Sparta_Museum_hoplie-Leonidas-3365\.jpg/.test(sarm.img), sarm.img);
   const sarmLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-255"); return c && c.locator; });
   check("gr-255's map is plain, Sparta with Plataea, Mantinea, Sphacteria and Leuctra", sarmLoc && sarmLoc.plain === true && sarmLoc.name === "Sparta" && ["Plataea", "Mantinea", "Sphacteria", "Leuctra"].every((n) => sarmLoc.also.some((a) => a.name === n)), JSON.stringify(sarmLoc));
+  await open("gr-265");
+  const plg = await facts();
+  check("gr-265 has the league from Tegea to its decay, the first ally first and a separate peace last", plg.label === "The league, from Tegea to its decay" && plg.rows.length === 8 && plg.rows[0][0] === "The first ally" && plg.rows[7][0] === "A separate peace" && plg.cellFn >= 9 && !plg.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(plg.rows.map((r) => r[0])));
+  check("…with Tegea, Elis, Croesus, the oracle, Polycrates, Megara and Hippias linked in its cells", ["Tegea", "Elis", "Croesus", "Delphic_oracle", "Polycrates", "Megara", "Hippias_(tyrant)"].every((k) => plg.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(plg.cellLinks));
+  check("gr-265's Argolis is the Argolid and its Thebes the Greek city", plg.links.includes("Argolis=Argolid") && plg.links.includes("Thebes=Thebes,_Greece"), JSON.stringify(plg.links));
+  check("gr-265's number section is Samos and Leuctra", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Fought Samos|Leuctra defeat"));
+  check("gr-265's picture is the 960px thumbnail of the Laconian bronze warrior", /upload\.wikimedia\.org\/.*\/960px-Bronze_warrior_Laconian_from_Sparta_6th_century_BCE_British_Museum\.jpg/.test(plg.img), plg.img);
+  const plgLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-265"); return c && c.locator; });
+  check("gr-265's map is plain, Sparta with Tegea, Elis, Corinth, Sicyon, Megara, Aegina, Argos and Leuctra", plgLoc && plgLoc.plain === true && plgLoc.name === "Sparta" && ["Tegea", "Elis", "Corinth", "Sicyon", "Megara", "Aegina", "Argos", "Leuctra"].every((n) => plgLoc.also.some((a) => a.name === n)), JSON.stringify(plgLoc));
+  await open("gr-276");
+  const attk = await facts();
+  check("gr-276 has Attica place by place, Pallini first and the Dema wall last", attk.label === "Attica, place by place" && attk.rows.length === 8 && attk.rows[0][0] === "Pallini" && attk.rows[7][0] === "The Dema wall" && attk.cellFn >= 10 && !attk.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(attk.rows.map((r) => r[0])));
+  check("…with Laurion, Salamis, Hymettus, Themistocles, Troezen, Eleusis and Agesilaus linked in its cells", ["Laurion", "Salamis", "Mount_Hymettus", "Themistocles", "Troezen", "Eleusis", "Agesilaus_II"].every((k) => attk.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(attk.cellLinks));
+  check("gr-276's Greece is ancient Greece; the modern country, the Olympic Games, marble, silver and the Great Wall link nothing", attk.links.includes("Greece=Ancient_Greece") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Greece|Olympic_Games|Marble|Silver|Peninsula|Ming_Great_Wall)$/.test(s.dataset.k))), JSON.stringify(attk.links));
+  check("gr-276's number section is the two evacuations, 480 and 479 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Left to Xerxes|Left again"));
+  check("gr-276's picture is the 960px thumbnail of the coast seen from Cape Sounion", /upload\.wikimedia\.org\/.*\/960px-As_seen_from_Cape_Sounion_Greece\.jpg/.test(attk.img), attk.img);
+  const attkLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-276"); return c && c.locator; });
+  check("gr-276's map is the region of Attica with Athens, Eleusis, Salamis, Marathon, Rhamnous, Brauron, Laurion and Cape Sunium", attkLoc && attkLoc.kind === "region" && attkLoc.area && attkLoc.name === "Attica" && ["Athens", "Eleusis", "Salamis", "Marathon", "Rhamnous", "Brauron", "Laurion", "Cape Sunium"].every((n) => attkLoc.also.some((a) => a.name === n)), JSON.stringify(attkLoc && attkLoc.also));
+  await open("gr-283");
+  const drac = await facts();
+  check("gr-283 has Draco's laws as later Athens knew them, the coup first and Solon's additions last", drac.label === "Draco's laws, as later Athens knew them" && drac.rows.length === 8 && drac.rows[0][0] === "The coup" && drac.rows[7][0] === "Solon's additions" && drac.cellFn >= 9 && !drac.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(drac.rows.map((r) => r[0])));
+  check("…with Cylon and Solon linked in its cells", ["Cylon", "Solon"].every((k) => drac.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(drac.cellLinks));
+  check("gr-283's Cylonian affair opens Cylon", drac.links.includes("Cylonian affair=Cylon"), JSON.stringify(drac.links));
+  check("gr-283's number section is Cylon's coup, the laws and Solon's laws", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Cylon's coup|Laws given|Solon's laws"));
+  check("gr-283's picture is the 960px thumbnail of the engraving of 1833", /upload\.wikimedia\.org\/.*\/960px-Draco_engraving_from_1833_%28cropped%29_1_1\.jpg/.test(drac.img), drac.img);
+  const dracLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-283"); return c && c.locator; });
+  check("gr-283's map is Athens with Mytilene and Gortyn", dracLoc && dracLoc.name === "Athens" && ["Mytilene", "Gortyn"].every((n) => dracLoc.also.some((a) => a.name === n)), JSON.stringify(dracLoc));
+  await open("gr-286");
+  const solo = await facts();
+  check("gr-286 has Solon from Salamis to Cyprus, the poem first and his last years last", solo.label === "Solon, from Salamis to Cyprus" && solo.rows.length === 8 && solo.rows[0][0] === "The poem Salamis" && solo.rows[7][0] === "Last years" && solo.cellFn >= 10 && !solo.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(solo.rows.map((r) => r[0])));
+  check("…with Salamis, the hektemoroi, the three classes, his council and ancient Egypt linked in its cells", ["Salamis", "Hektemoroi", "Hippeis", "Zeugitai", "Thetes", "Council_of_Four_Hundred", "Ancient_Egypt"].every((k) => solo.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(solo.cellLinks));
+  check("gr-286 links no modern Cyprus or Egypt, no armour and not the Four Hundred of 411 BCE", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Cyprus|Egypt|Armour|Four_Hundred)$/.test(s.dataset.k))));
+  check("gr-286's number section is the archonship, 594/593 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Archon" && /594\/593 BCE/.test(document.querySelector("#cpgBack .dt .dt-v").textContent)));
+  check("gr-286's picture is the 960px thumbnail of Blondel's Solon", /upload\.wikimedia\.org\/.*\/960px-Merry_Joseph_Blondel-Solon\.jpg/.test(solo.img), solo.img);
+  const soloLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-286"); return c && c.locator; });
+  check("gr-286's map is Athens with Salamis and Cyprus, where he died", soloLoc && soloLoc.name === "Athens" && soloLoc.also.some((a) => a.name === "Salamis") && soloLoc.also.some((a) => a.name === "Cyprus" && a.role === "death"), JSON.stringify(soloLoc));
+  await open("gr-314");
+  const ostr = await facts();
+  check("gr-314 has ostracism from Hipparchus to Hyperbolus, before Athens first and Hyperbolus last", ostr.label === "Ostracism, from Hipparchus to Hyperbolus" && ostr.rows.length === 8 && ostr.rows[0][0] === "Before Athens" && ostr.rows[7][0] === "Hyperbolus" && ostr.cellFn >= 10 && !ostr.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(ostr.rows.map((r) => r[0])));
+  check("…with Syracuse, Cyrene, Marathon, Xanthippus, Aristides, Xerxes, Alcibiades and Nicias linked in its cells", ["Syracuse", "Cyrene", "Battle_of_Marathon", "Xanthippus_(father_of_Pericles)", "Aristides", "Xerxes_I", "Alcibiades", "Nicias"].every((k) => ostr.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ostr.cellLinks));
+  check("gr-314's Marathon is the battle and its ostrakon the ostracon; no Hipparchus or Hippocrates of another sense", ostr.links.includes("Marathon=Battle_of_Marathon") && ostr.links.includes("ostrakon=Ostracon") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Hipparchus_of_Nicaea|Hipparchus_\(son_of_Peisistratus\)|Hippocrates|Pottery)$/.test(s.dataset.k))), JSON.stringify(ostr.links));
+  check("gr-314's number section is the law, the first use, the Kerameikos vote and the last use", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Law passed|First used|Kerameikos vote|Last used"));
+  check("gr-314's picture is the 960px thumbnail of the ostraka naming Themistocles", /upload\.wikimedia\.org\/.*\/960px-Athen_Stoa_Ostrakismos_2\.jpg/.test(ostr.img), ostr.img);
+  const ostrLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-314"); return c && c.locator; });
+  check("gr-314's map is plain, Athens with Samos, Syracuse, Argos, Megara and Cyrene", ostrLoc && ostrLoc.plain === true && ostrLoc.name === "Athens" && ["Samos", "Syracuse", "Argos", "Megara", "Cyrene"].every((n) => ostrLoc.also.some((a) => a.name === n)), JSON.stringify(ostrLoc));
+  await open("gr-321");
+  const arch = await facts();
+  check("gr-321 has the Archaic period theme by theme, the Dark Age first and city walls last", arch.label === "The Archaic period, theme by theme" && arch.rows.length === 8 && arch.rows[0][0] === "Out of the Dark Age" && arch.rows[7][0] === "City walls" && arch.cellFn >= 8 && !arch.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(arch.rows.map((r) => r[0])));
+  check("…with the Dark Ages, Lefkandi, Cyrene, the phalanx and the hoplites linked in its cells", ["Greek_Dark_Ages", "Lefkandi", "Cyrene", "Phalanx", "Hoplite"].every((k) => arch.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(arch.cellLinks));
+  check("gr-321's Learn more link is Archaic Greece, never the North American period", await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-321"); return c && c.wiki === "Archaic Greece"; }) && await page.evaluate(() => !/North_America/.test(document.querySelector("#cpgBack").innerHTML)));
+  check("gr-321's picture is the 960px thumbnail of the temple of Apollo at Syracuse", /upload\.wikimedia\.org\/.*\/960px-Syracuse%2C_Sicily_%E2%80%93_Temple_of_Apollo_wide_2024\.jpg/.test(arch.img), arch.img);
+  const archLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-321"); return c && c.locator; });
+  check("gr-321's map is plain, Corinth with Lefkandi, Samos, Miletus, Mantinea, Cyrene, Syracuse and Massalia", archLoc && archLoc.plain === true && archLoc.name === "Corinth" && ["Lefkandi", "Samos", "Miletus", "Mantinea", "Cyrene", "Syracuse", "Massalia"].every((n) => archLoc.also.some((a) => a.name === n)), JSON.stringify(archLoc));
+  await open("gr-338");
+  const atem = await facts();
+  check("gr-338 has early temples site by site, Samos first and colonnades last", atem.label === "Early temples, site by site" && atem.rows.length === 8 && atem.rows[0][0] === "Samos" && atem.rows[7][0] === "Colonnades" && atem.cellFn >= 8 && !atem.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(atem.rows.map((r) => r[0])));
+  check("…with the Heraion of Samos, Ephesus, Dreros, the Argive Heraion and Perseus linked in its cells", ["Heraion_of_Samos", "Ephesus", "Dreros", "Heraion_of_Argos", "Perseus_(mythology)"].every((k) => atem.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(atem.cellLinks));
+  check("gr-338's bronze and clay link nothing", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Bronze|Clay)$/.test(s.dataset.k))));
+  check("gr-338's number section is the Isthmia and Thermos temples", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Isthmia temple|Thermos temple"));
+  check("gr-338's picture is the 960px thumbnail of the temple of Apollo at Corinth", /upload\.wikimedia\.org\/.*\/960px-Korinth_BW_2017-10-10_10-55-28\.jpg/.test(atem.img), atem.img);
+  const atemLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-338"); return c && c.locator; });
+  check("gr-338's map is plain, Isthmia with Corinth, Thermos, Dreros, Samos, Ephesus, the Argive Heraion and Ano Mazaraki", atemLoc && atemLoc.plain === true && atemLoc.name === "Isthmia" && ["Corinth", "Thermos", "Dreros", "Samos", "Ephesus", "Argive Heraion", "Ano Mazaraki"].every((n) => atemLoc.also.some((a) => a.name === n)), JSON.stringify(atemLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);

@@ -5020,10 +5020,11 @@
   },
   "gr-321": {
    "answer": "Archaic period",
-   "title": "Archaic period (North America)",
-   "url": "https://en.wikipedia.org/wiki/Archaic_period_(North_America)",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Archaic Greece",
+   "url": "https://en.wikipedia.org/wiki/Archaic_Greece",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-322": {
    "answer": "Orientalising period",

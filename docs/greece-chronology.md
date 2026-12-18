@@ -314,10 +314,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | period or event | the collection says | source |
 |---|---|---|
+| Evacuation of Attica | 480 BCE, before Xerxes' army; again 479 BCE, when Mardonius's army crossed into it | Rous's review of Garland (`gr-276`) |
 | Synoecism of Attica | no date: an 8th-century BCE union on one reading, Cleisthenes' reforms of 508/507 BCE on another; both in prose, the line empty | Rönnberg's review of Osborne; Pritchard's review of Anderson (`gr-277`) |
 | Archons chosen by lot | from 487 BCE | Ambrose's review of Braun (`gr-279`) |
 | Areopagus | powers cut by Ephialtes 462/461 BCE; last inscription early 390s CE; perhaps stopped meeting after 396 CE | Carawan 1985; Rohmann 2023 (`gr-280`) |
-| Cylon | Olympic victor 640 BCE; coup attempt 636 BCE | Rhodes's review of Sève; Papakonstantinou's review of Gagarin (`gr-282`). The old "c. 632" rested on a translator's note to Pausanias and is not used |
+| Cylon | Olympic victor 640 BCE; coup attempt 636 BCE | Rhodes's review of Sève; Papakonstantinou's review of Gagarin (`gr-282`, `gr-283`). The old "c. 632" rested on a translator's note to Pausanias and is not used |
 | Draco's laws | 621 BCE (621/620 BCE as an archon year) | Joyce's review of Schmitz (`gr-283`); Attic Inscriptions Online, IG I³ 104 (`gr-284`) |
 | Draco's homicide law republished | 409/408 BCE | IG I³ 104 (`gr-284`) |
 | Solon's archonship and laws | 594/593 BCE; a minority dates the reforms to the 570s BCE | Whitehead's review of de Ste. Croix; Joyce's review of Schmitz; Domínguez's review of Almeida (`gr-281` – `gr-296`) |
@@ -372,7 +373,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Peplos Kore | c. 530 – 525 BCE; found February 1886 CE | Perseus; Dickins 1912 (`gr-335`) |
 | Anavysos Kouros | c. 530 – 520 BCE; smuggled out 1932 CE; returned 1937 CE | Perseus; Thompson's review essay; Philadelpheus 1936 (`gr-336`) |
 | Moschophoros | c. 570 – 560 BCE; statue found 1864 CE, base 1887 CE | Acropolis Museum; Dickins 1912 (`gr-337`) |
-| Archaic temple | earliest known the 8th century BCE (Dreros, Samos, Thermos); first monumental c. 700 BCE (Isthmia) | Princeton Encyclopedia; Townsend's review of Barletta (`gr-338`) |
+| Archaic temple | earliest known the 8th century BCE (Dreros, Samos, Thermos); first monumental c. 700 BCE (Isthmia); the Thermos temple c. 630 – 610 BCE; Isthmia burned c. 470 BCE | Princeton Encyclopedia; Townsend's review of Barletta (`gr-338`) |
 | Doric and Ionic orders | first Doric features late in the 7th century BCE; both orders settled c. 580 – 570 BCE (the Ionic temple at Yria on Naxos) | Townsend's review of Barletta; Barletta's review of Gruben (`gr-339`, `gr-340`) |
 | Temple of Zeus at Olympia, Parthenon | 470 – 456 BCE; 447 – 432 BCE (prose on `gr-341`; the Classical cards own them) | Perseus building records (`gr-341`) |
 | Heraion of Olympia | c. 600 BCE, built in one campaign (an older view c. 650 BCE, in prose) | Yalouris, Princeton Encyclopedia (`gr-342`) |
@@ -1494,11 +1495,12 @@ gr-270: 504
 gr-271: 575; 560
 gr-272: 546
 gr-273: 494; 520
+gr-276: 480; 479
 gr-279: 594; 593; 487
 gr-280: 462; 461
 gr-281: 594; 593
 gr-282: 640; 636
-gr-283: 621
+gr-283: 636; 621; 594; 593
 gr-284: 621; 620; 409; 408
 gr-285: 594; 593
 gr-286: 594; 593
@@ -1527,7 +1529,7 @@ gr-309: 508; 507
 gr-310: 508; 507
 gr-311: 508; 507
 gr-312: 508; 507; 501; 500
-gr-314: 508; 507; 488; 487; 416
+gr-314: 508; 507; 488; 487; 471; 416
 gr-316: 515; 510
 gr-317: 525; 500; 480; 406
 gr-318: 483; 482; 1870
@@ -1549,7 +1551,7 @@ gr-334: 560; 490; 480
 gr-335: 530; 525; 1886
 gr-336: 530; 520; 1932; 1937
 gr-337: 570; 560; 1864; 1887
-gr-338: 700
+gr-338: 700; 630; 610
 gr-339: 580; 570
 gr-340: 580; 570
 gr-342: 600
