@@ -167,6 +167,9 @@
         shrines and the bones moved; the card dated; Sparta in gold with Troy, Thebes, Marathon and Athens; the 960px picture.
      gr-922 (Heracles): Heracles in poem, story and cult as a table, the Theogony to the art; the mythographer Hyginus links nothing (the
         glossary's Hyginus is the land surveyor); Thebes in gold with Delphi and Tiryns; the 960px picture.
+     gr-927 (Medusa): Medusa in poem and art as a table, the Theogony to her later readers, with source 2 (her gaze) cited at last; the
+        number section's four rows, the relief pithos's span (in no sentence) replaced by the Corinthian bowl, the Corfu pediment and
+        Pythian 12; the background's sentences shortened; Corfu in gold with Selinus, Corinth and Eleusis; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -985,6 +988,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const hclMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-922's map names Thebes, Delphi and Tiryns", ["Thebes", "Delphi", "Tiryns"].every((x) => hclMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(hclMap));
+  await open("gr-927");
+  const med = await facts();
+  check("gr-927 has Medusa in poem and art, the Theogony first and later readers last", med.label === "Medusa in poem and art" && med.rows.length === 8 && med.rows[0][0] === "Theogony 270–283" && med.rows[7][0] === "Later readers" && med.cellFn >= 10 && !med.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(med.rows.map((r) => r[0])));
+  check("…and its gaze row asks what petrifies, the sight of her or her stare", med.rows[6][0] === "Her gaze" && med.rows[6][1].includes("petrify"), med.rows[6][1]);
+  check("gr-927's number section runs Hesiod, the Corinthian bowl, the Corfu pediment and Pythian 12", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "In Hesiod|Corinthian bowl|Corfu pediment|Pythian 12"));
+  check("gr-927's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Centre_Close_Up_of_the_West_Pediment/.test(med.img), med.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const medMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-927's map names Corfu, Selinus, Corinth and Eleusis", ["Corfu", "Selinus", "Corinth", "Eleusis"].every((x) => medMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(medMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);

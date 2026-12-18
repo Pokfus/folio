@@ -1134,6 +1134,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Perseus: Pindar’s ode | 490 BCE | Chris Eckerman, review of Pindar’s Pythian Twelve: A Linguistic Commentary and a Compara… (`gr-926`) |
 | Medusa: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-927`) |
 | Medusa: Corinthian bowl | c. 625 BCE | Kathryn Topper, review of Medusa: In the Mirror of Time , by David Leeming, Bryn Mawr Cl… (`gr-927`) |
+| Medusa: Corfu pediment | c. 580 BCE | Museum of Classical Archaeology, Cambridge, “Corcyra, Temple of Artemis, West Pediment,” cast no. 12 (`gr-927`) |
 | Medusa: Pindar’s ode | 490 BCE | Chris Eckerman, review of Pindar’s Pythian Twelve: A Linguistic Commentary and a Compara… (`gr-927`) |
 | Theseus: Delphi’s order | 476 – 475 BCE | Plutarch, Life of Theseus 36, trans. Bernadotte Perrin, Loeb Classical Library (Cambridg… (`gr-928`) |
 | Ariadne: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-930`) |
@@ -2034,7 +2035,7 @@ gr-923: 470; 456
 gr-924: 700
 gr-925: 700
 gr-926: 700; 490
-gr-927: 700; 625; 490
+gr-927: 700; 625; 580; 490
 gr-928: 476; 475
 gr-930: 700
 gr-932: 700; 462
