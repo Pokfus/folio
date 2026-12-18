@@ -185,7 +185,7 @@
         Cithaeron, Corinth and Delphi; the 960px picture.
      gr-943 (Helen): Helen in epic, lyric and history as a table, the Iliad to the Menelaion, with source 8 (Stesichorus' Palinode)
         cited at last; Therapne in gold with Troy and Memphis; the 960px picture.
-     gr-944 (Trojan War): the Trojan War in poem, history and record as a table, the Iliad to the verdict on the Hittite evidence; a
+     gr-944 (Trojan War): the Trojan War in poem and record as a table, the Iliad to the verdict on the Hittite evidence; a
         picture at last (I.none), the Brygos Painter's sack of Troy; Troy in gold with the Chersonese, Mycenae and Hattusa.
      gr-945 (Agamemnon): Agamemnon in epic, history and tragedy as a table, the Iliad's sceptre to his tomb at Mycenae, with source 7
         (the king as principal sacrificer) cited at last; Mycenae in gold with Troy and Athens; the 960px picture.
@@ -1074,7 +1074,7 @@ const srv = http.createServer((rq, rs) => {
   check("gr-943's map names Therapne, Troy and Memphis", ["Therapne", "Troy", "Memphis"].every((x) => helMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(helMap));
   await open("gr-944");
   const trw = await facts();
-  check("gr-944 has the Trojan War in poem, history and record, the Iliad first and the verdict last", trw.label === "The Trojan War in poem, history and record" && trw.rows.length === 8 && trw.rows[0][0] === "Iliad 2.134–138" && trw.rows[7][0] === "The verdict" && trw.cellFn >= 9 && !trw.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(trw.rows.map((r) => r[0])));
+  check("gr-944 has the Trojan War in poem and record, the Iliad first and the verdict last", trw.label === "The Trojan War in poem and record" && trw.rows.length === 8 && trw.rows[0][0] === "Iliad 2.134–138" && trw.rows[7][0] === "The verdict" && trw.cellFn >= 9 && !trw.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(trw.rows.map((r) => r[0])));
   check("…its Wilusa row opens Wilusa and Ahhiyawa", ["Wilusa=Wilusa", "Ahhiyawa=Ahhiyawa"].every((x) => trw.cellLinks.includes(x)), JSON.stringify(trw.cellLinks));
   check("gr-944 has a picture at last, the Brygos Painter's sack of Troy at 960px", /upload\.wikimedia\.org\/.*\/960px-Ilioupersis_Louvre_G152/.test(trw.img), trw.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
