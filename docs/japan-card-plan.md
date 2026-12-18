@@ -1350,16 +1350,16 @@ that comes to hand.
 
 ### The war in Japanese memory — `jp-memory`
 
-    jp-861  The war in Japanese memory
+    jp-861  Fifteen-Year War
     jp-862  Japanese history textbook controversies
     jp-863  Yasukuni Shrine
-    jp-864  The Yasukuni visits and their diplomacy
-    jp-865  Japanese apologies for war crimes
+    jp-864  enshrinement of the Class A war criminals
+    jp-865  Japanese war apology statements
     jp-866  Murayama Statement
-    jp-867  Kono Statement
-    jp-868  The comfort women agreement of 2015
-    jp-869  Japanese war reparations and the postwar treaties
-    jp-870  The South Korean forced-labour rulings
+    jp-867  Kōno Statement
+    jp-868  Japan–South Korea Comfort Women Agreement
+    jp-869  Japanese war reparations
+    jp-870  South Korean forced-labour rulings
     jp-871  Japanese historical revisionism
     jp-872  Nanjing Massacre denial
     jp-873  Hiroshima and the victim narrative

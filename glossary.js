@@ -16333,7 +16333,16 @@ window.GLOSSARY = {
 "Menashi–Kunashir_rebellion": "",
 "Colonisation_of_Hokkaido": "",
 "Hokkaidō_Development_Commission": "",
-"Tondenhei": ""
+"Tondenhei": "",
+"Fifteen-Year_War": "",
+"Japanese_history_textbook_controversies": "",
+"Yasukuni_Shrine": "",
+"Enshrinement_of_the_Class_A_war_criminals": "",
+"List_of_war_apology_statements_issued_by_Japan": "",
+"Kono_Statement": "",
+"Japan–South_Korea_Comfort_Women_Agreement": "",
+"Japanese_war_reparations": "",
+"South_Korean_forced-labour_rulings": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24021,7 +24030,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Income_Doubling_Plan": "1960",
 "Ministry_of_International_Trade_and_Industry": "1949–2001",
 "Hokkaidō_Development_Commission": "1869–1882",
-"Tondenhei": "1874–1904"
+"Tondenhei": "1874–1904",
+"Fifteen-Year_War": "1931 – 1945",
+"Yasukuni_Shrine": "founded 1869",
+"Enshrinement_of_the_Class_A_war_criminals": "1978",
+"Kono_Statement": "4 August 1993",
+"Japan–South_Korea_Comfort_Women_Agreement": "28 December 2015",
+"South_Korean_forced-labour_rulings": "2018"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35212,7 +35227,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Menashi–Kunashir_rebellion": ["Menashi–Kunashir rebellion","Menashi-Kunashir rebellion","Menashi–Kunashir Rebellion","Kunashiri–Menashi Battle","Kunashiri-Menashi Battle","Kunashir–Menashi rebellion"],
 "Colonisation_of_Hokkaido": ["Colonisation of Hokkaido","colonisation of Hokkaido","Colonization of Hokkaido","colonization of Hokkaido","Japanese colonisation of Hokkaido"],
 "Hokkaidō_Development_Commission": ["Hokkaido Development Commission","Kaitakushi","Hokkaido Colonization Office","Hokkaido Colonial Agency"],
-"Tondenhei": ["tondenhei","Tonden-hei","tonden-hei"]
+"Tondenhei": ["tondenhei","Tonden-hei","tonden-hei"],
+"Fifteen-Year_War": ["Fifteen-Year War","Fifteen Years War","Fifteen Years’ War","Jūgonen sensō","Jugonen senso","15-Year War"],
+"Japanese_history_textbook_controversies": ["history textbook controversies","textbook controversy","Japanese textbook controversy"],
+"Yasukuni_Shrine": ["Yasukuni","Yasukuni Jinja","Tokyo Shōkonsha","Tokyo Shokonsha"],
+"Enshrinement_of_the_Class_A_war_criminals": ["enshrinement of the Class A war criminals","Class A war criminals at Yasukuni","A-kyū senpan gōshi","A-kyu senpan goshi"],
+"List_of_war_apology_statements_issued_by_Japan": ["Japanese war apology statements","war apology statements","Japanese war apologies"],
+"Kono_Statement": ["Kōno Statement","Kono statement","Kōno statement","Kōno Danwa","Kono Danwa"],
+"Japan–South_Korea_Comfort_Women_Agreement": ["Japan-South Korea Comfort Women Agreement","comfort women agreement","2015 comfort women agreement"],
+"Japanese_war_reparations": ["Japan’s war reparations","reparations agreements with Japan"],
+"South_Korean_forced-labour_rulings": ["South Korean forced-labour rulings","South Korean forced labor rulings","forced-labour rulings","forced labor rulings","Korean Supreme Court forced labour rulings"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51904,7 +51928,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Menashi–Kunashir_rebellion": ["war","ainu","edo","kurils"],
 "Colonisation_of_Hokkaido": ["event","colonialism","meiji","ainu"],
 "Hokkaidō_Development_Commission": ["institution","meiji","hokkaido","colonialism"],
-"Tondenhei": ["institution","military","meiji","hokkaido"]
+"Tondenhei": ["institution","military","meiji","hokkaido"],
+"Fifteen-Year_War": ["concept","history","japan","showa","historiography"],
+"Japanese_history_textbook_controversies": ["event","history","japan","postwar","education","memory"],
+"Yasukuni_Shrine": ["building","religion","history","japan","shinto","memory"],
+"Enshrinement_of_the_Class_A_war_criminals": ["event","religion","history","japan","showa","memory"],
+"List_of_war_apology_statements_issued_by_Japan": ["text","history","japan","diplomacy","memory"],
+"Kono_Statement": ["text","history","japan","heisei","diplomacy","comfort women"],
+"Japan–South_Korea_Comfort_Women_Agreement": ["event","history","japan","korea","diplomacy","comfort women"],
+"Japanese_war_reparations": ["event","history","japan","postwar","diplomacy","economy"],
+"South_Korean_forced-labour_rulings": ["event","law","history","japan","korea","diplomacy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
