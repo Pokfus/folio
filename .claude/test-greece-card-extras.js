@@ -207,6 +207,8 @@
      gr-966 (Greek religion): Greek religion in practice as a table, Herodotus 2.53 to polis religion and its critics; Herodotus's
         Greeks open ancient Greece and today's Greece links nothing; a map at last, Delphi in gold with Olympia and Athens; the 960px
         picture.
+     gr-968 (Greek temple): the Greek temple and its sanctuary as a table, the naos to Stymphalos; Athens in gold with Stymphalos;
+        the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1170,6 +1172,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const grlMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-966's map names Delphi, Olympia and Athens", ["Delphi", "Olympia", "Athens"].every((x) => grlMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(grlMap));
+  await open("gr-968");
+  const tpl = await facts();
+  check("gr-968 has the Greek temple and its sanctuary, its name first and Stymphalos last", tpl.label === "The Greek temple and its sanctuary" && tpl.rows.length === 8 && tpl.rows[0][0] === "Its name" && tpl.rows[7][0] === "Stymphalos" && tpl.cellFn >= 10 && !tpl.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(tpl.rows.map((r) => r[0])));
+  check("…its image row opens the Athena Parthenos", tpl.cellLinks.includes("Athena=Athena_Parthenos"), JSON.stringify(tpl.cellLinks));
+  check("gr-968's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Hephaistos_temple_2006/.test(tpl.img), tpl.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const tplMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-968's map names Athens and Stymphalos", ["Athens", "Stymphalos"].every((x) => tplMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(tplMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
