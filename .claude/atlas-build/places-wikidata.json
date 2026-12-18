@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-13",
+ "retrieved": "2026-12-17",
  "titles": {
   "Lomekwi 3": null,
   "Olduvai Gorge": {
@@ -51587,6 +51587,60 @@
     "Q8502",
     "Q8072"
    ]
+  },
+  "Q175288": {
+   "label": "chokusaisha",
+   "tops": [
+    "Q2221906",
+    "Q1370598",
+    "Q41176"
+   ]
+  },
+  "Q11438310": {
+   "label": "taisha",
+   "tops": [
+    "Q2221906",
+    "Q1370598",
+    "Q41176"
+   ]
+  },
+  "Q134917286": {
+   "label": "Shikinaisha",
+   "tops": [
+    "Q2221906",
+    "Q1370598",
+    "Q41176"
+   ]
+  },
+  "Q135160342": {
+   "label": "Kokuhei-sha",
+   "tops": []
+  },
+  "Q135419779": {
+   "label": "Shikinai Supershrine",
+   "tops": [
+    "Q2221906",
+    "Q1370598",
+    "Q41176"
+   ]
+  },
+  "Q1044204": {
+   "label": "gusuku",
+   "tops": [
+    "Q4835091",
+    "Q2221906",
+    "Q82794",
+    "Q57821",
+    "Q23413"
+   ]
+  },
+  "Q85881832": {
+   "label": "United States military base in Okinawa",
+   "tops": [
+    "Q4835091",
+    "Q2221906",
+    "Q82794"
+   ]
   }
  },
  "labels": {
@@ -97768,6 +97822,82 @@
    ],
    "label": "Mount Elbrus",
    "title": "Mount Elbrus"
+  },
+  "Q22988494": {
+   "coord": [
+    32.572,
+    34.7074
+   ],
+   "classes": [
+    "Q839954",
+    "Q15661340"
+   ],
+   "label": "Palaia Pafos",
+   "title": ""
+  },
+  "Q696362": {
+   "coord": [
+    132.6854,
+    35.4019
+   ],
+   "classes": [
+    "Q175288",
+    "Q845945",
+    "Q11438310",
+    "Q134917286",
+    "Q135160342",
+    "Q135419779"
+   ],
+   "label": "Izumo Taisha",
+   "title": "Izumo-taisha"
+  },
+  "Q907052": {
+   "coord": [
+    127.7195,
+    26.217
+   ],
+   "classes": [
+    "Q33506",
+    "Q327333",
+    "Q481289",
+    "Q1044204"
+   ],
+   "label": "Shuri Castle",
+   "title": "Shuri Castle"
+  },
+  "Q1031547": {
+   "coord": [
+    127.7481,
+    26.2708
+   ],
+   "classes": [
+    "Q695850",
+    "Q85881832"
+   ],
+   "label": "Marine Corps Air Station Futenma",
+   "title": "Marine Corps Air Station Futenma"
+  },
+  "Q2591805": {
+   "coord": [
+    127.6758,
+    26.2174
+   ],
+   "classes": [
+    "Q486972"
+   ],
+   "label": "Kumemura",
+   "title": "Kumemura"
+  },
+  "Q3650380": {
+   "coord": [
+    142.009,
+    42.5014
+   ],
+   "classes": [
+    "Q4022"
+   ],
+   "label": "Saru River",
+   "title": "Saru River"
   }
  },
  "links": {

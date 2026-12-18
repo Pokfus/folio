@@ -467,6 +467,28 @@
    },
    "cards": 1
   },
+  "pl:q1031547": {
+   "name": "Marine Corps Air Station Futenma",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q1031547",
+   "at": [
+    127.7481,
+    26.2708
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Marine Corps Air Station Futenma",
+   "manual": true,
+   "reason": "Marine Corps Air Station Futenma: jp-939's base",
+   "evidence": {
+    "classes": [
+     "Q695850",
+     "Q85881832"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q103155084": {
    "name": "Brundisium",
    "kind": "site",
@@ -11510,6 +11532,30 @@
    },
    "cards": 1
   },
+  "pl:q22988494": {
+   "name": "Palaepaphos",
+   "kind": "city",
+   "sub": "",
+   "qid": "Q22988494",
+   "at": [
+    32.572,
+    34.7074
+   ],
+   "within": "",
+   "aliases": [
+    "Palaia Pafos"
+   ],
+   "wiki": "",
+   "manual": true,
+   "reason": "Palaepaphos: gr-900 (Aphrodite), her chief sanctuary",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q15661340"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q2299200": {
    "name": "Star Carr",
    "kind": "site",
@@ -12606,6 +12652,27 @@
     "classes": [
      "Q39816",
      "Q187971"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q2591805": {
+   "name": "Kumemura",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q2591805",
+   "at": [
+    127.6758,
+    26.2174
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Kumemura",
+   "manual": true,
+   "reason": "Kumemura: jp-920's community in Naha",
+   "evidence": {
+    "classes": [
+     "Q486972"
     ],
     "via": "add-place"
    }
@@ -15720,6 +15787,27 @@
     "km": 0
    },
    "cards": 1
+  },
+  "pl:q3650380": {
+   "name": "Saru River",
+   "kind": "river",
+   "sub": "",
+   "qid": "Q3650380",
+   "at": [
+    142.009,
+    42.5014
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Saru River",
+   "manual": true,
+   "reason": "Saru River: jp-907's dam and the Nibutani lands lie on it",
+   "evidence": {
+    "classes": [
+     "Q4022"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q36755": {
    "name": "Sinai Peninsula",
@@ -21901,6 +21989,34 @@
     "via": "add-place"
    }
   },
+  "pl:q696362": {
+   "name": "Izumo-taisha",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q696362",
+   "at": [
+    132.6854,
+    35.4019
+   ],
+   "within": "",
+   "aliases": [
+    "Izumo Taisha"
+   ],
+   "wiki": "Izumo-taisha",
+   "manual": true,
+   "reason": "Izumo-taisha: jp-948's shrine",
+   "evidence": {
+    "classes": [
+     "Q175288",
+     "Q845945",
+     "Q11438310",
+     "Q134917286",
+     "Q135160342",
+     "Q135419779"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q696803": {
    "name": "Las Médulas",
    "kind": "site",
@@ -24423,6 +24539,30 @@
    "evidence": {
     "classes": [
      "Q532"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q907052": {
+   "name": "Shuri Castle",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q907052",
+   "at": [
+    127.7195,
+    26.217
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Shuri Castle",
+   "manual": true,
+   "reason": "Shuri Castle: jp-918's castle",
+   "evidence": {
+    "classes": [
+     "Q33506",
+     "Q327333",
+     "Q481289",
+     "Q1044204"
     ],
     "via": "add-place"
    }

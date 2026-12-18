@@ -106314,6 +106314,806 @@
    "via": "manual",
    "status": "ok",
    "manual": true
+  },
+  "jp-901": {
+   "answer": "Hokkaido Former Aborigines Protection Act",
+   "title": "Hokkaido Former Aborigines Protection Act",
+   "url": "https://en.wikipedia.org/wiki/Hokkaido_Former_Aborigines_Protection_Act",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-902": {
+   "answer": "Ainu assimilation policy",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-903": {
+   "answer": "Ainu fishing rights",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-904": {
+   "answer": "Ainu Association of Hokkaido",
+   "title": "Ainu Association of Hokkaido",
+   "url": "https://en.wikipedia.org/wiki/Ainu_Association_of_Hokkaido",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-905": {
+   "answer": "Ainu cultural revival",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-906": {
+   "answer": "Kayano Shigeru",
+   "title": "Kayano Shigeru",
+   "url": "https://en.wikipedia.org/wiki/Kayano_Shigeru",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-907": {
+   "answer": "Nibutani Dam case",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-908": {
+   "answer": "Ainu Cultural Promotion Act",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-909": {
+   "answer": "Ainu Policy Promotion Act",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-910": {
+   "answer": "Repatriation of Ainu remains",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-911": {
+   "answer": "Ryukyu Islands",
+   "title": "Ryukyu Islands",
+   "url": "https://en.wikipedia.org/wiki/Ryukyu_Islands",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-912": {
+   "answer": "Ryukyuan languages",
+   "title": "Ryukyuan languages",
+   "url": "https://en.wikipedia.org/wiki/Ryukyuan_languages",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-913": {
+   "answer": "Shellmidden period",
+   "title": "Shellmidden Period",
+   "url": "https://en.wikipedia.org/wiki/Shellmidden_Period",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-914": {
+   "answer": "Gusuku period",
+   "title": "Gusuku Period",
+   "url": "https://en.wikipedia.org/wiki/Gusuku_Period",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-915": {
+   "answer": "gusuku",
+   "title": "Gusuku",
+   "url": "https://en.wikipedia.org/wiki/Gusuku",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-916": {
+   "answer": "Ryukyu Kingdom",
+   "title": "Ryukyu Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Ryukyu_Kingdom",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-917": {
+   "answer": "Shō Hashi",
+   "title": "Shō Hashi",
+   "url": "https://en.wikipedia.org/wiki/Sh%C5%8D_Hashi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-918": {
+   "answer": "Shuri Castle",
+   "title": "Shuri Castle",
+   "url": "https://en.wikipedia.org/wiki/Shuri_Castle",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-919": {
+   "answer": "Ryukyuan maritime trade",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-920": {
+   "answer": "Kumemura",
+   "title": "Kumemura",
+   "url": "https://en.wikipedia.org/wiki/Kumemura",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-921": {
+   "answer": "Ryukyuan missions to Imperial China",
+   "title": "Ryukyuan missions to Imperial China",
+   "url": "https://en.wikipedia.org/wiki/Ryukyuan_missions_to_Imperial_China",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-922": {
+   "answer": "Ryukyuan missions to Edo",
+   "title": "Ryukyuan missions to Edo",
+   "url": "https://en.wikipedia.org/wiki/Ryukyuan_missions_to_Edo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-923": {
+   "answer": "Shō Nei",
+   "title": "Shō Nei",
+   "url": "https://en.wikipedia.org/wiki/Sh%C5%8D_Nei",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-924": {
+   "answer": "Dual subordination",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-925": {
+   "answer": "Ryukyuan religion",
+   "title": "Ryukyuan religion",
+   "url": "https://en.wikipedia.org/wiki/Ryukyuan_religion",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-926": {
+   "answer": "Noro",
+   "title": "Noro (priestess)",
+   "url": "https://en.wikipedia.org/wiki/Noro_(priestess)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-927": {
+   "answer": "Bingata",
+   "title": "Bingata",
+   "url": "https://en.wikipedia.org/wiki/Bingata",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-928": {
+   "answer": "Sanshin",
+   "title": "Sanshin",
+   "url": "https://en.wikipedia.org/wiki/Sanshin",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-929": {
+   "answer": "Ryūkyū Disposition",
+   "title": "Ryukyu Disposition",
+   "url": "https://en.wikipedia.org/wiki/Ryukyu_Disposition",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-930": {
+   "answer": "Okinawa Prefecture",
+   "title": "Okinawa Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Okinawa_Prefecture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-931": {
+   "answer": "Okinawan language",
+   "title": "Okinawan language",
+   "url": "https://en.wikipedia.org/wiki/Okinawan_language",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-932": {
+   "answer": "Okinawan diaspora",
+   "title": "Ryukyuan diaspora",
+   "url": "https://en.wikipedia.org/wiki/Ryukyuan_diaspora",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-933": {
+   "answer": "Sute-ishi",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-934": {
+   "answer": "Compulsory group suicides",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-935": {
+   "answer": "United States Civil Administration of the Ryukyu Islands",
+   "title": "United States Civil Administration of the Ryukyu Islands",
+   "url": "https://en.wikipedia.org/wiki/United_States_Civil_Administration_of_the_Ryukyu_Islands",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-936": {
+   "answer": "Island-wide struggle",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-937": {
+   "answer": "Okinawa Reversion Agreement",
+   "title": "1971 Okinawa Reversion Agreement",
+   "url": "https://en.wikipedia.org/wiki/1971_Okinawa_Reversion_Agreement",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-938": {
+   "answer": "United States Forces Japan",
+   "title": "United States Forces Japan",
+   "url": "https://en.wikipedia.org/wiki/United_States_Forces_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-939": {
+   "answer": "Futenma relocation dispute",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-940": {
+   "answer": "Uchinānchu",
+   "title": "Ryukyuans",
+   "url": "https://en.wikipedia.org/wiki/Ryukyuans",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-941": {
+   "answer": "Shinto",
+   "title": "Shinto",
+   "url": "https://en.wikipedia.org/wiki/Shinto",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-942": {
+   "answer": "Kami",
+   "title": "Kami",
+   "url": "https://en.wikipedia.org/wiki/Kami",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-943": {
+   "answer": "Shinto shrine",
+   "title": "Shinto shrine",
+   "url": "https://en.wikipedia.org/wiki/Shinto_shrine",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-944": {
+   "answer": "Harae",
+   "title": "Harae",
+   "url": "https://en.wikipedia.org/wiki/Harae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-945": {
+   "answer": "Matsuri",
+   "title": "Japanese festivals",
+   "url": "https://en.wikipedia.org/wiki/Japanese_festivals",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-946": {
+   "answer": "Japanese creation myth",
+   "title": "Japanese creation myth",
+   "url": "https://en.wikipedia.org/wiki/Japanese_creation_myth",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-947": {
+   "answer": "Amaterasu",
+   "title": "Amaterasu",
+   "url": "https://en.wikipedia.org/wiki/Amaterasu",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-948": {
+   "answer": "Izumo-taisha",
+   "title": "Izumo-taisha",
+   "url": "https://en.wikipedia.org/wiki/Izumo-taisha",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-949": {
+   "answer": "Buddhism in Japan",
+   "title": "Buddhism in Japan",
+   "url": "https://en.wikipedia.org/wiki/Buddhism_in_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-950": {
+   "answer": "Buddhist temples in Japan",
+   "title": "Buddhist temples in Japan",
+   "url": "https://en.wikipedia.org/wiki/Buddhist_temples_in_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-951": {
+   "answer": "Funeral Buddhism",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-952": {
+   "answer": "Bon Festival",
+   "title": "Obon",
+   "url": "https://en.wikipedia.org/wiki/Obon",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-953": {
+   "answer": "Shugendō",
+   "title": "Shugendō",
+   "url": "https://en.wikipedia.org/wiki/Shugend%C5%8D",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-954": {
+   "answer": "Yamabushi",
+   "title": "Yamabushi",
+   "url": "https://en.wikipedia.org/wiki/Yamabushi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-955": {
+   "answer": "Japanese folk religion",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-956": {
+   "answer": "Yōkai",
+   "title": "Yōkai",
+   "url": "https://en.wikipedia.org/wiki/Y%C5%8Dkai",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-957": {
+   "answer": "Onryō",
+   "title": "Onryō",
+   "url": "https://en.wikipedia.org/wiki/Onry%C5%8D",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-958": {
+   "answer": "Omikuji",
+   "title": "O-mikuji",
+   "url": "https://en.wikipedia.org/wiki/O-mikuji",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-959": {
+   "answer": "Confucianism in Japan",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-960": {
+   "answer": "Daoism in Japan",
+   "title": "Taoism in Japan",
+   "url": "https://en.wikipedia.org/wiki/Taoism_in_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-961": {
+   "answer": "nenjū gyōji",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-962": {
+   "answer": "Japanese new religions",
+   "title": "Japanese new religions",
+   "url": "https://en.wikipedia.org/wiki/Japanese_new_religions",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-963": {
+   "answer": "Tenrikyo",
+   "title": "Tenrikyo",
+   "url": "https://en.wikipedia.org/wiki/Tenrikyo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-964": {
+   "answer": "Soka Gakkai",
+   "title": "Soka Gakkai",
+   "url": "https://en.wikipedia.org/wiki/Soka_Gakkai",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-965": {
+   "answer": "Komeito",
+   "title": "Komeito",
+   "url": "https://en.wikipedia.org/wiki/Komeito",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-966": {
+   "answer": "United Church of Christ in Japan",
+   "title": "United Church of Christ in Japan",
+   "url": "https://en.wikipedia.org/wiki/United_Church_of_Christ_in_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-967": {
+   "answer": "Religious Corporations Law",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-968": {
+   "answer": "mushūkyō",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-969": {
+   "answer": "junrei",
+   "title": "Junrei",
+   "url": "https://en.wikipedia.org/wiki/Junrei",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-970": {
+   "answer": "Shikoku Pilgrimage",
+   "title": "Shikoku Pilgrimage",
+   "url": "https://en.wikipedia.org/wiki/Shikoku_Pilgrimage",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-971": {
+   "answer": "Japanese language",
+   "title": "Japanese language",
+   "url": "https://en.wikipedia.org/wiki/Japanese_language",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-972": {
+   "answer": "Japanese writing system",
+   "title": "Japanese writing system",
+   "url": "https://en.wikipedia.org/wiki/Japanese_writing_system",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-973": {
+   "answer": "Jōyō kanji",
+   "title": "Jōyō kanji",
+   "url": "https://en.wikipedia.org/wiki/J%C5%8Dy%C5%8D_kanji",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-974": {
+   "answer": "Katakana",
+   "title": "Katakana",
+   "url": "https://en.wikipedia.org/wiki/Katakana",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-975": {
+   "answer": "Japanese dialects",
+   "title": "Japanese dialects",
+   "url": "https://en.wikipedia.org/wiki/Japanese_dialects",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-976": {
+   "answer": "Japanese literature",
+   "title": "Japanese literature",
+   "url": "https://en.wikipedia.org/wiki/Japanese_literature",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-977": {
+   "answer": "I-novel",
+   "title": "I-novel",
+   "url": "https://en.wikipedia.org/wiki/I-novel",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-978": {
+   "answer": "Yasunari Kawabata",
+   "title": "Yasunari Kawabata",
+   "url": "https://en.wikipedia.org/wiki/Yasunari_Kawabata",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-979": {
+   "answer": "Yukio Mishima",
+   "title": "Yukio Mishima",
+   "url": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-980": {
+   "answer": "Ōe Kenzaburō",
+   "title": "Kenzaburō Ōe",
+   "url": "https://en.wikipedia.org/wiki/Kenzabur%C5%8D_%C5%8Ce",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-981": {
+   "answer": "Haruki Murakami",
+   "title": "Haruki Murakami",
+   "url": "https://en.wikipedia.org/wiki/Haruki_Murakami",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-982": {
+   "answer": "shintaishi",
+   "title": "Shintaishi",
+   "url": "https://en.wikipedia.org/wiki/Shintaishi",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-983": {
+   "answer": "shingeki",
+   "title": "Shingeki",
+   "url": "https://en.wikipedia.org/wiki/Shingeki",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-984": {
+   "answer": "Cinema of Japan",
+   "title": "Cinema of Japan",
+   "url": "https://en.wikipedia.org/wiki/Cinema_of_Japan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-985": {
+   "answer": "Akira Kurosawa",
+   "title": "Akira Kurosawa",
+   "url": "https://en.wikipedia.org/wiki/Akira_Kurosawa",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-986": {
+   "answer": "Yasujirō Ozu",
+   "title": "Yasujirō Ozu",
+   "url": "https://en.wikipedia.org/wiki/Yasujir%C5%8D_Ozu",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-987": {
+   "answer": "Anime",
+   "title": "Anime",
+   "url": "https://en.wikipedia.org/wiki/Anime",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-988": {
+   "answer": "Hayao Miyazaki",
+   "title": "Hayao Miyazaki",
+   "url": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-989": {
+   "answer": "Manga",
+   "title": "Manga",
+   "url": "https://en.wikipedia.org/wiki/Manga",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-990": {
+   "answer": "Japanese architecture",
+   "title": "Japanese architecture",
+   "url": "https://en.wikipedia.org/wiki/Japanese_architecture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-991": {
+   "answer": "Minka",
+   "title": "Minka",
+   "url": "https://en.wikipedia.org/wiki/Minka",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-992": {
+   "answer": "Japanese garden",
+   "title": "Japanese garden",
+   "url": "https://en.wikipedia.org/wiki/Japanese_garden",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-993": {
+   "answer": "Japanese pottery and porcelain",
+   "title": "Japanese pottery and porcelain",
+   "url": "https://en.wikipedia.org/wiki/Japanese_pottery_and_porcelain",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-994": {
+   "answer": "Japanese lacquerware",
+   "title": "Japanese lacquerware",
+   "url": "https://en.wikipedia.org/wiki/Japanese_lacquerware",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-995": {
+   "answer": "Kimono",
+   "title": "Kimono",
+   "url": "https://en.wikipedia.org/wiki/Kimono",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-996": {
+   "answer": "Japanese sword",
+   "title": "Japanese sword",
+   "url": "https://en.wikipedia.org/wiki/Japanese_sword",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-997": {
+   "answer": "Japanese cuisine",
+   "title": "Japanese cuisine",
+   "url": "https://en.wikipedia.org/wiki/Japanese_cuisine",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-998": {
+   "answer": "Japanese martial arts",
+   "title": "Japanese martial arts",
+   "url": "https://en.wikipedia.org/wiki/Japanese_martial_arts",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-999": {
+   "answer": "Sumo",
+   "title": "Sumo",
+   "url": "https://en.wikipedia.org/wiki/Sumo",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-1000": {
+   "answer": "Nihonjinron",
+   "title": "Nihonjinron",
+   "url": "https://en.wikipedia.org/wiki/Nihonjinron",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   }
  }
 }
