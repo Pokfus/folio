@@ -212,6 +212,10 @@
      gr-977 (oracle): Greek oracles and how they worked as a table, Delphi to the stories told of it, with source 9 cited at last;
         the 100th day in numerals; Greece, birds, truth and Libya link nothing (Herodotus's Libya is not the modern country); Dodona
         in gold with Delphi, Oropos, Claros and Didyma; the 960px picture.
+     gr-978 (Delphic oracle): the Delphic oracle at work as a table, its rise to managing risk, with source 7 cited at last; the
+        number section taken out (its 7th century gives no sort year, and the last oracle to Julian, 361 – 363 CE, was in no sentence
+        and no source); Greeks open ancient Greece; Greece, spoke and elders (it opened Starets) link nothing; Delphi in gold with
+        Athens, Salamis and Sardis; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1193,6 +1197,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const orcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-977's map names Dodona, Delphi, Oropos, Claros and Didyma", ["Dodona", "Delphi", "Oropos", "Claros", "Didyma"].every((x) => orcMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(orcMap));
+  await open("gr-978");
+  const dlp = await facts();
+  check("gr-978 has the Delphic oracle at work, its rise first and managing risk last", dlp.label === "The Delphic oracle at work" && dlp.rows.length === 8 && dlp.rows[0][0] === "Its rise" && dlp.rows[7][0] === "Managing risk" && dlp.cellFn >= 10 && !dlp.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(dlp.rows.map((r) => r[0])));
+  check("gr-978's Greeks open ancient Greece; Greece, spoke and elders link nothing", dlp.links.includes("Greeks=Ancient_Greece") && !dlp.links.concat(dlp.cellLinks).some((x) => /=(Greece|Spoke|Starets)$/.test(x)), JSON.stringify(dlp.links));
+  check("gr-978 has no number section", await page.evaluate(() => !document.querySelector("#cpgBack .dt")));
+  check("gr-978's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Delfi_Apollons_tempel/.test(dlp.img), dlp.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const dlpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-978's map names Delphi, Athens, Salamis and Sardis", ["Delphi", "Athens", "Salamis", "Sardis"].every((x) => dlpMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(dlpMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
