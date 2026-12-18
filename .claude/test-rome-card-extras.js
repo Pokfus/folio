@@ -67,6 +67,8 @@
         the Roman Republic linked, bronze, wolf, clay, coins and Asia not; a 960px picture.
      rm-058 (rape of the Sabine women): the seizure by whose account as a table (when, and how many: 683, 527, 30); Antemnae,
         Crustumerium and Cures as red dots by Rome; envoys and the Umbrian language link nothing; a 960px picture.
+     rm-068 (Circus Maximus): the course stage by stage as a table; the great fire replaces the size in the number section; a photograph of
+        the valley at 960px; chariot racing linked, chariot, altar and water not; Pliny on Augustus's obelisk replaces a source that cannot be read.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -790,6 +792,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const sbm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-058's map marks Rome, Antemnae, Crustumerium and Cures", ["Rome", "Antemnae", "Crustumerium", "Cures"].every((x) => sbm.includes(x)), JSON.stringify(sbm));
+  await open("rm-068");
+  const Cm = await facts();
+  check("rm-068 has the Circus Maximus stage by stage, legend to 103 CE", Cm.label === "The Circus Maximus, stage by stage" && Cm.rows.length === 8 && Cm.rows[0][0] === "legend" && Cm.rows[2][0] === "329 BCE" && Cm.rows[7][0] === "103 CE" && /obelisk/.test(Cm.rows[5][1]) && Cm.cellFn >= 9, JSON.stringify(Cm.rows.map((r) => r[0])));
+  check("rm-068's table links Tarquinius Priscus, Caesar, the great fire and Trajan", ["Tarquinius_Priscus", "Julius_Caesar", "Great_Fire_of_Rome", "Trajan"].every((k) => Cm.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Cm.cellLinks));
+  check("rm-068's chariot races open chariot racing; the chariot, the Greek altar and water link nothing", Cm.links.includes("Chariot races=Chariot_racing") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Chariot|Greek_altar|Water|Consus)$/.test(s.dataset.k))), JSON.stringify(Cm.links));
+  check("rm-068's number section is the gates, the enlargement, the great fire and the reopening, no size", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Starting gates|Enlarged|Great fire|Reopened"));
+  check("rm-068 keeps Livy on the first stands (1.35)", /now called Maximus/.test(Cm.quote), Cm.quote.slice(0, 60));
+  check("rm-068's picture is the 960px valley of the circus", /\/960px-Rome_%28IT%29%2C_Palatin_--_2013/.test(Cm.img), Cm.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
