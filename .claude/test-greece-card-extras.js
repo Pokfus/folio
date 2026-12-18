@@ -240,6 +240,8 @@
         the 960px picture.
      gr-163 (Olympia): the sanctuary monument by monument as a table, with source 8 (Strabo on the statue) cited at last;
         Pisa is not the Tuscan city; Olympia with Elis and Pisa on the map; the 960px picture.
+     gr-164 (Delphi): the sanctuary monument by monument as a table; the hymn is the Homeric Hymn and the Tholos no tomb;
+        Delphi with Knossos, Sicyon, Athens and Siphnos on the map; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1327,6 +1329,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const olpaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-163's map names Olympia, Elis and Pisa", ["Olympia", "Elis", "Pisa"].every((x) => olpaMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(olpaMap));
+  await open("gr-164");
+  const dlph = await facts();
+  check("gr-164 has Delphi monument by monument, the first priests first and the omphalos last", dlph.label === "Delphi, monument by monument" && dlph.rows.length === 8 && dlph.rows[0][0] === "The first priests" && dlph.rows[7][0] === "The omphalos" && dlph.cellFn >= 9 && !dlph.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(dlph.rows.map((r) => r[0])));
+  check("…with Knossos, the temple of Apollo, the Amphictyons, the treasuries and the omphalos linked in its cells", ["Knossos", "Temple_of_Apollo_(Delphi)", "Delphic_amphictyony", "Treasuries_at_Delphi", "Omphalos"].every((k) => dlph.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(dlph.cellLinks));
+  check("gr-164's hymn opens the Homeric Hymns; its Tholos is no tomb, and the generic hymn, Syria, marble and bronze link nothing", dlph.links.includes("hymn=Homeric_Hymns") && !dlph.links.concat(dlph.cellLinks).some((x) => /=(Hymn|Tholos_tomb|Syria|Marble|Bronze)$/.test(x)), JSON.stringify(dlph.links));
+  check("gr-164's picture is the 960px thumbnail of the sanctuary", /upload\.wikimedia\.org\/.*\/960px-Sanctuary_of_Apollo_at_Delphi_from_the_Phaedriades_03\.jpg/.test(dlph.img), dlph.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const dlphMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-164's map names Delphi, Knossos, Sicyon, Athens and Siphnos", ["Delphi", "Knossos", "Sicyon", "Athens", "Siphnos"].every((x) => dlphMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(dlphMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
