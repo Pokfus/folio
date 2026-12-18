@@ -1573,6 +1573,17 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   78vh. No `pageWidth`: every picture is about as wide as the measure. Left out: Volume I's pictures in the notes and
   the introduction, and every picture in the text Commons lacks (the Sarai maps, Acre, the Pandrethan temple, the
   Kashgar head, the wild ass, the death of Chinghiz, and all of Volume II's).
+  *The Autobiography of Benjamin Franklin* (Pine's edition, Henry Holt, 1916) has none placed, checked Dec 2026. The
+  printing's pictures are E. Boyd Smith's frontispiece and nine plates, the portrait, and facsimiles of the
+  *Pennsylvania Gazette*, the *New England Courant* and *Poor Richard* (Gutenberg #20203's `images/`; its "Illustrations"
+  list). Commons has the frontispiece and all nine plates (`BenjaminFrankin-003.png`, `BenjaminFranklin-007.jpg` …
+  `-037.jpg`, the whole of `Category:Elmer Boyd Smith (Benjamin Franklin)`), but every file page gives as its source
+  Gutenberg's own image files (`20203-h/images/illus-0NN-red.jpg`), not a scan Wikisource proofreads or an Internet
+  Archive scan. They are pictures of this printing, but not from either source the rule accepts, so they are left
+  out. Wikisource's copy carries `{{no source}}` and has no Index, and no Internet Archive Book Images crop of the
+  Holt edition is on Commons. Whether Gutenberg-sourced files of the right printing may be used is the owner's call;
+  if so, the nine plates can be placed by Gutenberg's layout, checked against IA `autobiographybe00pinegoog`. No row;
+  the front matter already says the illustrations are left out.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
