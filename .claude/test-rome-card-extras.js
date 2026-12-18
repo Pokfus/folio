@@ -104,6 +104,7 @@
      rm-281 (Tiberius Gracchus): a life table from birth to death; Rome with Carthage and Numantia; Pogliaghi's engraving;
      rm-285 (Gaius Gracchus): a life table from birth to death; Rome and Carthage; Guillaume's bronze credited;
      rm-294 (Gaius Marius): a life table of the seven consulships; Cereatae with Rome, Numantia and Utica;
+     rm-309 (Sulla): a life table of his commands; a new map of Rome, Athens and Puteoli;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1138,6 +1139,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const marMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-294's map marks Cereatae, Rome, Numantia and Utica", ["Cereatae", "Rome", "Numantia", "Utica"].every((x) => marMap.includes(x)), JSON.stringify(marMap));
+  await open("rm-309");
+  const SulV = await facts();
+  check("rm-309's life table opens with Sulla's birth and ends with his death in 78 BCE", SulV.label === "Sulla’s life and commands" && SulV.rows.length === 7 && SulV.rows[0][0] === "c. 138 BCE" && /^born/.test(SulV.rows[0][1]) && /marched on Rome/.test(SulV.rows[3][1]) && SulV.rows[6][0] === "78 BCE" && SulV.cellFn >= 11, JSON.stringify(SulV.rows.map((r) => r[0])));
+  check("rm-309 links the Roman Republic, Roman Africa, the march on Rome, the Roman dictatorship and Bocchus; no Republic, Africa, Asia or Dictatorship", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Roman_Republic", "Africa_(Roman_province)", "Sulla's_march_on_Rome", "Roman_dictator", "Bocchus"].every((k) => ks.includes(k)) && !ks.some((k) => ["Republic", "Africa", "Asia", "Dictatorship"].includes(k)); }), JSON.stringify(SulV.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const sulMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-309 now has a map: Rome, Athens and Puteoli", ["Rome", "Athens", "Puteoli"].every((x) => sulMap.includes(x)), JSON.stringify(sulMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
