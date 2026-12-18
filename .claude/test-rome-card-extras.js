@@ -143,6 +143,7 @@
      rm-508 Pantheon: through time, dates-only number section, marble map
      rm-520 Meditations: notes to print, whole Rusticus passage, Carnuntum map
      rm-522 Commodus: life table, title links
+     rm-525 Pax Romana: ancient voices, the realm in 143 CE
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1490,6 +1491,12 @@ const srv = http.createServer((rq, rs) => {
   check("rm-522 life table", CoV.label === "Commodus's life" && CoV.rows.length === 8 && /^31 August 161/.test(CoV.rows[0][0]) && /Cleander/.test(CoV.rows[4][1]) && /Narcissus/.test(CoV.rows[7][1]), JSON.stringify(CoV.rows.map((r) => r[0])));
   check("rm-522 links the title Caesar, not the emperor Augustus", JSON.stringify(CoV.cellLinks).includes("Caesar_(title)") && !/=Augustus"/.test(JSON.stringify(CoV.cellLinks)) && !CoV.links.some((x) => /=Augustus$/.test(x)), JSON.stringify(CoV.cellLinks));
   check("rm-522 picture 960", /960px-Bust_of_Emperor_Commodus/.test(CoV.img || ""), CoV.img);
+  await open("rm-525");
+  const PrV = await facts();
+  check("rm-525 compares ancient voices on the Roman peace", PrV.label === "Ancient voices on the Roman peace" && PrV.rows.length === 5 && /^Augustus/.test(PrV.rows[0][0]) && /solitude/.test(PrV.rows[3][2]) && /143 or 144/.test(PrV.rows[4][1]), JSON.stringify(PrV.rows.map((r) => r[0])));
+  check("rm-525 links neither the empress title, modern Germany, Providence nor Agricola the man", !PrV.links.some((x) => /=(Augusta|Germany|Great_Britain)$/.test(x)) && !/=(Providence|Gnaeus_Julius_Agricola|Germany)"/.test(JSON.stringify(PrV.cellLinks)), JSON.stringify([PrV.links, PrV.cellLinks]));
+  const prRealm = await page.evaluate(() => (document.querySelector(".card-loc") || {}).textContent || "");
+  check("rm-525 shows the realm in 143 CE", /143 CE/.test(prRealm), prRealm.slice(0, 200));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
