@@ -47,6 +47,8 @@
         Meditations 6.30 as the quotation; Carnuntum, Vindobona, Sirmium, Antioch and Seleucia as red dots on the realm; gold and iron link nothing.
      rm-577 (Constantine the Great): the road to sole rule as a table; Gibbon on the dream as the quotation; York, Trier, Cibalae,
         Thessalonica and Constantinople as red dots on the realm; horses link nothing.
+     Difficulty 2 (from 2026-12-18): rm-001 (Ancient Italy): the languages of ancient Italy as a table; a place for each as red dots on
+        the shaded peninsula; Social War and Lex Roscia in the number section, no population row; Roman citizenship and Cisalpine Gaul linked.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -671,6 +673,18 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const aqm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-988's map marks the Pont du Gard, Rome, Segovia, Mérida and Ephesus", ["Pont du Gard", "Rome", "Segovia", "Mérida", "Ephesus"].every((x) => aqm.includes(x)), JSON.stringify(aqm));
+  await open("rm-001");
+  const It = await facts();
+  check("rm-001 has the languages of ancient Italy, Etruscan to Greek", It.label === "The languages of ancient Italy" && It.rows.length === 7 && It.rows[0][0] === "Etruscan" && It.rows[6][0] === "Greek" && It.cellFn >= 8, JSON.stringify(It.rows.map((r) => r[0])));
+  check("rm-001's table links Capua, Latium, Campania, Padua and Magna Graecia", ["Capua", "Latium", "Campania", "Padua", "Magna_Graecia"].every((k) => It.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(It.cellLinks));
+  check("rm-001's citizenship is Rome's and its Gauls Cisalpine; peninsula, Roman Italy, Roman law, gene, spoke and colony link nothing", It.links.includes("citizenship=Roman_citizenship") && It.links.includes("Gauls=Cisalpine_Gaul") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Peninsula|Roman_Italy|Roman_law|Gene|Citizenship|Spoke|Colony|Alphabet)$/.test(s.dataset.k))), JSON.stringify(It.links));
+  check("rm-001's number section is the Iron Age, the Social War and the Lex Roscia", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Iron Age begins|Social War|Lex Roscia"));
+  check("rm-001 keeps Strabo on Oenotria (5.1.1)", /merely understood Oenotria/.test(It.quote), It.quote.slice(0, 60));
+  check("rm-001's picture is the 960px hut urn", /\/960px-Urn_in_the_form_of_a_hut/.test(It.img), It.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const itm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-001's map marks Rome, Tarquinia, Capua, Gubbio, Este, Lugano and Tarentum", ["Rome", "Tarquinia", "Capua", "Gubbio", "Este", "Lugano", "Tarentum"].every((x) => itm.includes(x)), JSON.stringify(itm));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
