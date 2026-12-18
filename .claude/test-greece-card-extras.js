@@ -248,6 +248,8 @@
         red dots at Mantinea, Leuctra, Sparta and Thebes; the 960px picture.
      gr-189 (Corinth): the city from its harbours to Rome as a table; a number section of dates in the background instead of
         a peak and a population; the Greeks are not today's Greece; Corinth with its harbours, Isthmia and Cape Maleae; the 960px picture.
+     gr-208 (Syracuse): the city from Archias to Rome as a table; its Naxos is the Sicilian colony; Syracuse with Megara
+        Hyblaia, Leontini and Catana on the map; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1380,6 +1382,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const krntMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-189's map names Corinth, Lechaeum, Cenchreae, Isthmia and Cape Maleae", ["Corinth", "Lechaeum", "Cenchreae", "Isthmia", "Cape Maleae"].every((x) => krntMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(krntMap));
+  await open("gr-208");
+  const syrc = await facts();
+  check("gr-208 has Syracuse from Archias to Rome, the founding first and Cicero last", syrc.label === "Syracuse, from Archias to Rome" && syrc.rows.length === 9 && syrc.rows[0][0] === "The founding" && syrc.rows[8][0] === "Cicero" && syrc.cellFn >= 10 && !syrc.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(syrc.rows.map((r) => r[0])));
+  check("…with Megara Hyblaia, Gelon, Pindar, the Sicilian Expedition, Hiero II and Archimedes linked in its cells", ["Megara_Hyblaea", "Gelon", "Pindar", "Sicilian_Expedition", "Hiero_II_of_Syracuse", "Archimedes"].every((k) => syrc.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(syrc.cellLinks));
+  check("gr-208's Naxos is the Sicilian colony, not the Aegean island", !syrc.links.concat(syrc.cellLinks).some((x) => /=Naxos$/.test(x)), JSON.stringify(syrc.cellLinks));
+  check("gr-208's picture is the 960px thumbnail of the Greek theatre", /upload\.wikimedia\.org\/.*\/960px-The_Greek_theatre_of_Syracuse%2C_Sicily\.jpg/.test(syrc.img), syrc.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const syrcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-208's map names Syracuse, Megara Hyblaia, Leontini and Catana", ["Syracuse", "Megara Hyblaia", "Leontini", "Catana"].every((x) => syrcMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(syrcMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
