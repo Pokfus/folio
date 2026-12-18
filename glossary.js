@@ -16398,7 +16398,8 @@ window.GLOSSARY = {
 "Equal_Employment_Opportunity_Law_(Japan)": "",
 "Cool_Japan": "",
 "Free_and_Open_Indo-Pacific": "",
-"Reiwa_era": ""
+"Reiwa_era": "",
+"Minos_Kalokairinos": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24125,7 +24126,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Equal_Employment_Opportunity_Law_(Japan)": "1985",
 "Cool_Japan": "from about 2010",
 "Free_and_Open_Indo-Pacific": "from 2016",
-"Reiwa_era": "from 1 May 2019"
+"Reiwa_era": "from 1 May 2019",
+"Minos_Kalokairinos": "1843 – 1907"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35379,7 +35381,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Equal_Employment_Opportunity_Law_(Japan)": ["Equal Employment Opportunity Law","Equal Employment Opportunity Act","EEOL","EEOA","Danjo Koyō Kikai Kintō Hō","Danjo Koyo Kikai Kinto Ho"],
 "Cool_Japan": ["Cool Japan Strategy","Cool Japan Fund","Kūru Japan","Kuru Japan"],
 "Free_and_Open_Indo-Pacific": ["FOIP","Free and Open Indo-Pacific vision","Free and Open Indo-Pacific strategy","Jiyū de Hirakareta Indo Taiheiyō"],
-"Reiwa_era": ["Reiwa","Reiwa period"]
+"Reiwa_era": ["Reiwa","Reiwa period"],
+"Minos_Kalokairinos": ["Kalokairinos"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52139,7 +52142,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Equal_Employment_Opportunity_Law_(Japan)": ["text","law","labour","women","japan"],
 "Cool_Japan": ["concept","culture","economics","japan","heisei"],
 "Free_and_Open_Indo-Pacific": ["concept","diplomacy","politics","japan","heisei"],
-"Reiwa_era": ["era","history","japan","reiwa","monarchy"]
+"Reiwa_era": ["era","history","japan","reiwa","monarchy"],
+"Minos_Kalokairinos": ["person","archaeology","history","greece","crete"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

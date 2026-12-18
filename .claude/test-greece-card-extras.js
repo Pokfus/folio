@@ -216,6 +216,25 @@
         number section taken out (its 7th century gives no sort year, and the last oracle to Julian, 361 – 363 CE, was in no sentence
         and no source); Greeks open ancient Greece; Greece, spoke and elders (it opened Starets) link nothing; Delphi in gold with
         Athens, Salamis and Sardis; the 960px picture.
+     gr-006 (Minoan civilisation): the Minoan world theme by theme, the name to the end, with source 9 cited at last; Greek legend
+        links nothing (not today's Greece); Crete shaded in gold with Knossos, Phaistos, Malia, Akrotiri, Phylakopi and Kythera;
+        the 960px picture of the Ladies in Blue.
+     gr-008 (Knossos): Knossos through nine millennia as a table, the Neolithic village to the excavations, with source 3 cited
+        at last; Minos Kalokairinos given a glossary term (he opened King Minos); Mount Juktas hand-linked; Greek links nothing;
+        Knossos in gold with Amnisos, Mount Juktas, Gortyn and Lyktos; the 960px picture.
+     gr-056 (Mycenaean civilisation): the Mycenaean world theme by theme as a table, the shaft graves to the collapse; Thebes
+        hand-linked to the Greek city; mainland Greece and spoke link nothing; the region with Mycenae, Tiryns, Pylos, Thebes, Gla
+        and Athens; the 960px picture.
+     gr-057 (Heinrich Schliemann): his life and digs year by year as a table, 1822 to 1890; the Priam of Priam's Treasure links
+        nothing; Neubukow in gold with Naples (his death) and Troy, Mycenae and Tiryns; the 960px picture.
+     gr-058 (Mycenae): Mycenae age by age as a table, the first rulers to Pausanias, with source 8 cited at last; 80 men to
+        Thermopylae in numerals; Perseus hand-linked to the hero; Greece links nothing; Mycenae in gold with Argos, the Heraion,
+        Nemea and Tiryns; the 960px picture.
+     gr-105 (Dardanelles): the Hellespont theme by theme as a table, the names to Xerxes' bridges, with source 8 (Strabo on
+        Abydos and Sestos) in it; Abydos is not the Egyptian city, and water and horses link nothing; the strait with Troy,
+        Sigeion, Abydos and Lampsacus; the 960px picture.
+     gr-115 (depopulation): where people went, region by region, as a table, with source 8 cited at last; the Ionian islands
+        are not the Ionians; a first map, plain red dots at Pylos, Nichoria, Athens and Karphi; a first picture, the peak of Karphi.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1207,6 +1226,80 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const dlpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-978's map names Delphi, Athens, Salamis and Sardis", ["Delphi", "Athens", "Salamis", "Sardis"].every((x) => dlpMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(dlpMap));
+  await open("gr-006");
+  const minc = await facts();
+  check("gr-006 has the Minoan world theme by theme, the name first and the end last", minc.label === "The Minoan world, theme by theme" && minc.rows.length === 8 && minc.rows[0][0] === "The name" && minc.rows[7][0] === "The end" && minc.cellFn >= 10 && !minc.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(minc.rows.map((r) => r[0])));
+  check("…with Arthur Evans, the three palaces, Linear A and the warrior graves linked in its cells", ["Arthur_Evans", "Knossos", "Malia", "Phaistos", "Linear_A", "Warrior_burial"].every((k) => minc.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(minc.cellLinks));
+  check("gr-006's Greek legend links nothing; its Mycenaeans open Mycenaean Greece", !minc.links.concat(minc.cellLinks).some((x) => /=Greece$/.test(x)) && minc.links.includes("Mycenaeans=Mycenaean_Greece"), JSON.stringify(minc.links));
+  check("gr-006's number section is the four palace periods", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Prepalatial|Protopalatial|Neopalatial|Postpalatial"));
+  check("gr-006's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Knossos_women_fresco/.test(minc.img), minc.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const mincMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-006's map names Crete, Knossos, Phaistos, Malia, Akrotiri, Phylakopi and Kythera", ["Crete", "Knossos", "Phaistos", "Malia", "Akrotiri", "Phylakopi", "Kythera"].every((x) => mincMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(mincMap));
+  await open("gr-008");
+  const knos = await facts();
+  check("gr-008 has Knossos through nine millennia, the Neolithic village first and the excavations last", knos.label === "Knossos through nine millennia" && knos.rows.length === 8 && knos.rows[0][0] === "Neolithic village" && knos.rows[7][0] === "The excavations" && knos.cellFn >= 10 && !knos.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(knos.rows.map((r) => r[0])));
+  check("gr-008's Minos Kalokairinos opens his own term, not King Minos, in the table", knos.cellLinks.includes("Minos Kalokairinos=Minos_Kalokairinos") && !knos.cellLinks.some((x) => /=Minos$/.test(x)), JSON.stringify(knos.cellLinks));
+  check("gr-008's Mount Juktas is linked and Greek links nothing", knos.links.includes("Mount Juktas=Mount_Juktas") && !knos.links.concat(knos.cellLinks).some((x) => /=Greece$/.test(x)), JSON.stringify(knos.links));
+  check("gr-008's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Knossos_palace/.test(knos.img), knos.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const knosMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-008's map names Knossos, Amnisos, Mount Juktas, Gortyn and Lyktos", ["Knossos", "Amnisos", "Mount Juktas", "Gortyn", "Lyktos"].every((x) => knosMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(knosMap));
+  await open("gr-056");
+  const mycv = await facts();
+  check("gr-056 has the Mycenaean world theme by theme, the shaft graves first and the collapse last", mycv.label === "The Mycenaean world, theme by theme" && mycv.rows.length === 9 && mycv.rows[0][0] === "Shaft graves" && mycv.rows[8][0] === "The collapse" && mycv.cellFn >= 12 && !mycv.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(mycv.rows.map((r) => r[0])));
+  check("…with Gla, Orchomenos, the Menelaion, the Lion Gate and the Hittites linked in its cells", ["Gla", "Orchomenos", "Menelaion", "Lion_Gate", "Hittites", "Ahhiyawa"].every((k) => mycv.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(mycv.cellLinks));
+  check("gr-056's Thebes opens the Greek city; Greece and spoke link nothing", mycv.links.includes("Thebes=Thebes,_Greece") && !mycv.links.concat(mycv.cellLinks).some((x) => /=(Greece|Spoke|Thebes,_Egypt)$/.test(x)), JSON.stringify(mycv.links));
+  check("gr-056's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Mycenaean_Ceramic_Krater/.test(mycv.img), mycv.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const mycvMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-056's map names Mycenae, Tiryns, Pylos, Thebes, Gla and Athens", ["Mycenae", "Tiryns", "Pylos", "Thebes", "Gla", "Athens"].every((x) => mycvMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(mycvMap));
+  await open("gr-057");
+  const schl = await facts();
+  check("gr-057 has his life and digs year by year, 1822 first and 1890 last", schl.label === "Schliemann's life and digs" && schl.rows.length === 8 && schl.rows[0][0] === "1822" && schl.rows[7][0] === "1890" && schl.rows[4][1] === "The royal graves" && schl.cellFn >= 10 && !schl.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(schl.rows.map((r) => r[0] + " " + r[1])));
+  check("…with the royal graves opening Grave Circle A and Tiryns linked", ["Grave_Circle_A", "Tiryns", "Mycenae"].every((k) => schl.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(schl.cellLinks));
+  check("gr-057's Priam's Treasure does not open Priam", !schl.links.concat(schl.cellLinks).some((x) => /=Priam$/.test(x)), JSON.stringify(schl.links));
+  check("gr-057's number section is birth, Troy, the treasure and death", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Birth|Troy dig begins|Priam's Treasure|Death"));
+  check("gr-057's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Heinrich_Schliemann/.test(schl.img), schl.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const schlMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-057's map names Neubukow, Naples, Troy, Mycenae and Tiryns", ["Neubukow", "Naples", "Troy", "Mycenae", "Tiryns"].every((x) => schlMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(schlMap));
+  await open("gr-058");
+  const mycn = await facts();
+  check("gr-058 has Mycenae age by age, the first rulers first and Pausanias last", mycn.label === "Mycenae, age by age" && mycn.rows.length === 8 && mycn.rows[0][1] === "First rulers" && mycn.rows[7][1] === "Pausanias" && mycn.rows[6][0] === "468 BCE" && mycn.cellFn >= 10 && !mycn.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(mycn.rows.map((r) => r[0] + " " + r[1])));
+  check("…with the shaft graves, the Heraion and Thermopylae linked in its cells", ["Grave_Circle_A", "Heraion_of_Argos", "Battle_of_Thermopylae", "Lion_Gate"].every((k) => mycn.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(mycn.cellLinks));
+  check("gr-058's Perseus is the hero, its 80 men are numerals, and Greece links nothing", mycn.links.includes("Perseus=Perseus_(mythology)") && await page.evaluate(() => /sending 80 men/.test(document.querySelector("#cpgBack").textContent)) && !mycn.links.concat(mycn.cellLinks).some((x) => /=Greece$/.test(x)), JSON.stringify(mycn.links));
+  check("gr-058's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-The_Citadel_of_Mycenae/.test(mycn.img), mycn.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const mycnMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-058's map names Mycenae, Argos, the Heraion of Argos, Nemea and Tiryns", ["Mycenae", "Argos", "Heraion of Argos", "Nemea", "Tiryns"].every((x) => mycnMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(mycnMap));
+  await open("gr-105");
+  const hlsp = await facts();
+  check("gr-105 has the Hellespont theme by theme, the names first and Xerxes' bridges last", hlsp.label === "The Hellespont, theme by theme" && hlsp.rows.length === 8 && hlsp.rows[0][0] === "The names" && hlsp.rows[7][0] === "Xerxes' bridges" && hlsp.cellFn >= 10 && !hlsp.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(hlsp.rows.map((r) => r[0])));
+  check("…with the triremes linked and 360 and 314 ships in its last row", hlsp.cellLinks.includes("triremes=Trireme") && /360 and 314/.test(hlsp.rows[7][1]), JSON.stringify(hlsp.cellLinks));
+  check("gr-105's Abydos is not the Egyptian city, and water and horses link nothing", !hlsp.links.concat(hlsp.cellLinks).some((x) => /=(Abydos,_Egypt|Water|Horse)$/.test(x)), JSON.stringify(hlsp.links.concat(hlsp.cellLinks)));
+  check("gr-105's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Container_Ship_South_of_1915/.test(hlsp.img), hlsp.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const hlspMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-105's map names the Dardanelles, Troy, Sigeion, Abydos and Lampsacus", ["Dardanelles", "Troy", "Sigeion", "Abydos", "Lampsacus"].every((x) => hlspMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(hlspMap));
+  await open("gr-115");
+  const depo = await facts();
+  check("gr-115 has where people went, region by region, Boeotia to Laconia first and the recovery last", depo.label === "Where people went, region by region" && depo.rows.length === 9 && depo.rows[0][0] === "Boeotia to Laconia" && depo.rows[8][0] === "The recovery" && depo.cellFn >= 11 && !depo.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(depo.rows.map((r) => r[0])));
+  check("…with Messenia, Nichoria, Cyprus and the helots linked in its cells", ["Messenia", "Nichoria", "Cyprus", "Helots"].every((k) => depo.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(depo.cellLinks));
+  check("gr-115's Ionian islands do not open the Ionians", !depo.links.concat(depo.cellLinks).some((x) => /=Ionians$/.test(x)), JSON.stringify(depo.links));
+  check("gr-115's picture is the 960px thumbnail of Karphi", /upload\.wikimedia\.org\/.*\/960px-Karfi-2\.JPG/.test(depo.img), depo.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const depoMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-115's map names Pylos, Nichoria, Athens and Karphi", ["Pylos", "Nichoria", "Athens", "Karphi"].every((x) => depoMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(depoMap));
+  const depoLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-115"); return c && c.locator; });
+  check("…all plain red dots: no subject in gold", depoLoc && depoLoc.plain === true && depoLoc.also.every((a) => !a.role), JSON.stringify(depoLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
