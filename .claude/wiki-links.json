@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T23:56Z",
+ "generated": "2026-12-17T23:49Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10110,
-  "redirect-broader": 969,
-  "redirect-variant": 551,
+  "ok": 10225,
+  "redirect-broader": 979,
+  "redirect-variant": 561,
   "section-redirect": 208,
   "disambiguation": 162,
-  "none": 1143,
+  "none": 1184,
   "disambig-resolved": 118,
   "list-page": 5,
   "search-match": 11,
@@ -103430,6 +103430,1809 @@
    "title": "Sayama",
    "url": "https://en.wikipedia.org/wiki/Sayama",
    "via": "answer",
+   "status": "ok"
+  },
+  "jp-651": {
+   "answer": "Taishō era",
+   "title": "Taishō era",
+   "url": "https://en.wikipedia.org/wiki/Taish%C5%8D_era",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-652": {
+   "answer": "Emperor Taishō",
+   "title": "Emperor Taishō",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Taish%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-653": {
+   "answer": "Taishō Democracy",
+   "title": "Taishō Democracy",
+   "url": "https://en.wikipedia.org/wiki/Taish%C5%8D_Democracy",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Taishō democracy"
+  },
+  "jp-654": {
+   "answer": "Taishō political crisis",
+   "title": "Taishō political crisis",
+   "url": "https://en.wikipedia.org/wiki/Taish%C5%8D_political_crisis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-655": {
+   "answer": "party cabinet",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Cabinet of Japan",
+    "Second Takaichi cabinet",
+    "Democratic Party of Japan",
+    "Liberal Democratic Party–Japan Innovation Party coalition",
+    "Japan Innovation Party"
+   ]
+  },
+  "jp-656": {
+   "answer": "Hara Takashi",
+   "title": "Hara Takashi",
+   "url": "https://en.wikipedia.org/wiki/Hara_Takashi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-657": {
+   "answer": "Yoshino Sakuzō",
+   "title": "Sakuzō Yoshino",
+   "url": "https://en.wikipedia.org/wiki/Sakuz%C5%8D_Yoshino",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yoshino Sakuzō"
+  },
+  "jp-658": {
+   "answer": "Japan during World War I",
+   "title": "Japan during World War I",
+   "url": "https://en.wikipedia.org/wiki/Japan_during_World_War_I",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-659": {
+   "answer": "Twenty-One Demands",
+   "title": "Twenty-One Demands",
+   "url": "https://en.wikipedia.org/wiki/Twenty-One_Demands",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-660": {
+   "answer": "Paris Peace Conference",
+   "title": "Paris Peace Conference (1919–1920)",
+   "url": "https://en.wikipedia.org/wiki/Paris_Peace_Conference_(1919%E2%80%931920)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-661": {
+   "answer": "Racial Equality Proposal",
+   "title": "Racial Equality Proposal",
+   "url": "https://en.wikipedia.org/wiki/Racial_Equality_Proposal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-662": {
+   "answer": "League of Nations",
+   "title": "League of Nations",
+   "url": "https://en.wikipedia.org/wiki/League_of_Nations",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-663": {
+   "answer": "Siberian intervention",
+   "title": "Siberian intervention",
+   "url": "https://en.wikipedia.org/wiki/Siberian_intervention",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-664": {
+   "answer": "World War I boom",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan during World War I",
+    "Korea under Japanese rule",
+    "Post–World War II economic expansion",
+    "World War II",
+    "Japanese economic miracle"
+   ]
+  },
+  "jp-665": {
+   "answer": "Rice Riots",
+   "title": "Rice riots of 1918",
+   "url": "https://en.wikipedia.org/wiki/Rice_riots_of_1918",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Rice Riots"
+  },
+  "jp-666": {
+   "answer": "Yūaikai",
+   "title": "Yūaikai",
+   "url": "https://en.wikipedia.org/wiki/Y%C5%ABaikai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-667": {
+   "answer": "Japanese socialism",
+   "title": "Socialism in the Empire of Japan",
+   "url": "https://en.wikipedia.org/wiki/Socialism_in_the_Empire_of_Japan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Japanese socialism"
+  },
+  "jp-668": {
+   "answer": "Japanese Communist Party",
+   "title": "Japanese Communist Party",
+   "url": "https://en.wikipedia.org/wiki/Japanese_Communist_Party",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-669": {
+   "answer": "Universal Manhood Suffrage Law",
+   "title": "Universal Manhood Suffrage Law",
+   "url": "https://en.wikipedia.org/wiki/Universal_Manhood_Suffrage_Law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-670": {
+   "answer": "Peace Preservation Law",
+   "title": "Peace Preservation Law",
+   "url": "https://en.wikipedia.org/wiki/Peace_Preservation_Law",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-631": {
+   "answer": "Ganghwa Island incident",
+   "title": "Ganghwa Island incident",
+   "url": "https://en.wikipedia.org/wiki/Ganghwa_Island_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-632": {
+   "answer": "Gapsin Coup",
+   "title": "Kapsin Coup",
+   "url": "https://en.wikipedia.org/wiki/Kapsin_Coup",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Gapsin Coup"
+  },
+  "jp-633": {
+   "answer": "First Sino-Japanese War",
+   "title": "First Sino-Japanese War",
+   "url": "https://en.wikipedia.org/wiki/First_Sino-Japanese_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-634": {
+   "answer": "Battle of the Yalu River",
+   "title": "Battle of the Yalu River (1894)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yalu_River_(1894)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-635": {
+   "answer": "Treaty of Shimonoseki",
+   "title": "Treaty of Shimonoseki",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-636": {
+   "answer": "Triple Intervention",
+   "title": "Triple Intervention",
+   "url": "https://en.wikipedia.org/wiki/Triple_Intervention",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-637": {
+   "answer": "Japanese invasion of Taiwan",
+   "title": "1895 Japanese invasion of Taiwan",
+   "url": "https://en.wikipedia.org/wiki/1895_Japanese_invasion_of_Taiwan",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Japanese invasion of Taiwan (1895)"
+  },
+  "jp-638": {
+   "answer": "Republic of Formosa",
+   "title": "Republic of Formosa",
+   "url": "https://en.wikipedia.org/wiki/Republic_of_Formosa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-639": {
+   "answer": "Boxer Rebellion",
+   "title": "Boxer Rebellion",
+   "url": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-640": {
+   "answer": "Anglo-Japanese Alliance",
+   "title": "Anglo-Japanese Alliance",
+   "url": "https://en.wikipedia.org/wiki/Anglo-Japanese_Alliance",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-641": {
+   "answer": "Russo-Japanese War",
+   "title": "Russo-Japanese War",
+   "url": "https://en.wikipedia.org/wiki/Russo-Japanese_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-642": {
+   "answer": "Siege of Port Arthur",
+   "title": "Siege of Port Arthur",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Port_Arthur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-643": {
+   "answer": "Battle of Mukden",
+   "title": "Battle of Mukden",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Mukden",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-644": {
+   "answer": "Battle of Tsushima",
+   "title": "Battle of Tsushima",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tsushima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-645": {
+   "answer": "Treaty of Portsmouth",
+   "title": "Treaty of Portsmouth",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Portsmouth",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-646": {
+   "answer": "Hibiya incendiary incident",
+   "title": "Hibiya incendiary incident",
+   "url": "https://en.wikipedia.org/wiki/Hibiya_incendiary_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-647": {
+   "answer": "Asian reactions to the Russo-Japanese War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Russo-Japanese War",
+    "Japanese war crimes",
+    "Japanese nationalism",
+    "Flag of Japan",
+    "Japanese colonial empire"
+   ]
+  },
+  "jp-648": {
+   "answer": "Japan–Korea Treaty of 1905",
+   "title": "Japan–Korea Treaty of 1905",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1905",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-649": {
+   "answer": "Japan–Korea Treaty of 1910",
+   "title": "Japan–Korea Treaty of 1910",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1910",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-650": {
+   "answer": "treaty revision",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Treaty of Mutual Cooperation and Security between the United States and Japan",
+    "Anglo-Japanese Alliance",
+    "Japan–Korea Treaty of 1905",
+    "U.S.–Japan alliance",
+    "Treaty ports"
+   ]
+  },
+  "jp-671": {
+   "answer": "Taishō culture",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emperor Taishō",
+    "Taishō era",
+    "Taishō Roman",
+    "Taishō Democracy",
+    "Taishō Tripiṭaka"
+   ]
+  },
+  "jp-672": {
+   "answer": "modern girl",
+   "title": "Modern girl",
+   "url": "https://en.wikipedia.org/wiki/Modern_girl",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-673": {
+   "answer": "Taishō literature",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Taishō Tripiṭaka",
+    "Japanese literature",
+    "Manga Taishō",
+    "History of Japan",
+    "Taisho University"
+   ]
+  },
+  "jp-674": {
+   "answer": "Great Kantō earthquake",
+   "title": "Great Kantō Earthquake",
+   "url": "https://en.wikipedia.org/wiki/Great_Kant%C5%8D_Earthquake",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Great Kantō earthquake"
+  },
+  "jp-675": {
+   "answer": "Kantō Massacre",
+   "title": "Kantō Massacre",
+   "url": "https://en.wikipedia.org/wiki/Kant%C5%8D_Massacre",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-676": {
+   "answer": "Shōwa era",
+   "title": "Shōwa era",
+   "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dwa_era",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-677": {
+   "answer": "Hirohito",
+   "title": "Hirohito",
+   "url": "https://en.wikipedia.org/wiki/Hirohito",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-678": {
+   "answer": "Shōwa financial crisis",
+   "title": "Shōwa financial crisis",
+   "url": "https://en.wikipedia.org/wiki/Sh%C5%8Dwa_financial_crisis",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-679": {
+   "answer": "Takahashi Korekiyo",
+   "title": "Takahashi Korekiyo",
+   "url": "https://en.wikipedia.org/wiki/Takahashi_Korekiyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-680": {
+   "answer": "rural crisis",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "2025–2026 China–Japan diplomatic crisis",
+    "1997 Asian financial crisis",
+    "2026 Iran war fuel crisis",
+    "Cuban Missile Crisis",
+    "Highland Potato Famine"
+   ]
+  },
+  "jp-681": {
+   "answer": "kokutai",
+   "title": "Kokutai",
+   "url": "https://en.wikipedia.org/wiki/Kokutai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-682": {
+   "answer": "ultranationalism",
+   "title": "Ultranationalism",
+   "url": "https://en.wikipedia.org/wiki/Ultranationalism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-683": {
+   "answer": "Kita Ikki",
+   "title": "Kita Ikki",
+   "url": "https://en.wikipedia.org/wiki/Kita_Ikki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-684": {
+   "answer": "London Naval Treaty",
+   "title": "London Naval Treaty",
+   "url": "https://en.wikipedia.org/wiki/London_Naval_Treaty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-685": {
+   "answer": "Mukden Incident",
+   "title": "Mukden incident",
+   "url": "https://en.wikipedia.org/wiki/Mukden_incident",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Mukden Incident"
+  },
+  "jp-686": {
+   "answer": "Kwantung Army",
+   "title": "Kwantung Army",
+   "url": "https://en.wikipedia.org/wiki/Kwantung_Army",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-687": {
+   "answer": "Manchukuo",
+   "title": "Manchukuo",
+   "url": "https://en.wikipedia.org/wiki/Manchukuo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-688": {
+   "answer": "Lytton Report",
+   "title": "Lytton Report",
+   "url": "https://en.wikipedia.org/wiki/Lytton_Report",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-689": {
+   "answer": "May 15 Incident",
+   "title": "May 15 incident",
+   "url": "https://en.wikipedia.org/wiki/May_15_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-690": {
+   "answer": "end of party government",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan Socialist Party",
+    "Japan Innovation Party",
+    "Liberal Democratic Party (Japan)",
+    "Japan First Party",
+    "Democratic Party of Japan"
+   ]
+  },
+  "jp-691": {
+   "answer": "February 26 Incident",
+   "title": "February 26 incident",
+   "url": "https://en.wikipedia.org/wiki/February_26_incident",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "February 26 Incident"
+  },
+  "jp-692": {
+   "answer": "Kōdōha",
+   "title": "Imperial Way Faction",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Way_Faction",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kōdōha"
+  },
+  "jp-693": {
+   "answer": "Tōseiha",
+   "title": "Tōseiha",
+   "url": "https://en.wikipedia.org/wiki/T%C5%8Dseiha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-694": {
+   "answer": "government by assassination",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Assassination of Empress Myeongseong",
+    "List of heads of state and government who were assassinated or executed",
+    "Assassination Classroom (film)",
+    "Assassination of Inejirō Asanuma",
+    "Assassination"
+   ]
+  },
+  "jp-695": {
+   "answer": "Special Higher Police",
+   "title": "Special Higher Police",
+   "url": "https://en.wikipedia.org/wiki/Special_Higher_Police",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-696": {
+   "answer": "March 15 incident",
+   "title": "March 15 incident",
+   "url": "https://en.wikipedia.org/wiki/March_15_incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-697": {
+   "answer": "tenkō",
+   "title": "Tenkō",
+   "url": "https://en.wikipedia.org/wiki/Tenk%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-698": {
+   "answer": "Cabinet Intelligence Bureau",
+   "title": "Cabinet Intelligence Bureau",
+   "url": "https://en.wikipedia.org/wiki/Cabinet_Intelligence_Bureau",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-699": {
+   "answer": "Anti-Comintern Pact",
+   "title": "Anti-Comintern Pact",
+   "url": "https://en.wikipedia.org/wiki/Anti-Comintern_Pact",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-700": {
+   "answer": "Marco Polo Bridge Incident",
+   "title": "Marco Polo Bridge incident",
+   "url": "https://en.wikipedia.org/wiki/Marco_Polo_Bridge_incident",
+   "via": "glossary",
+   "status": "redirect-variant",
+   "from": "Marco Polo Bridge Incident"
+  },
+  "jp-601": {
+   "answer": "bunmei kaika",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Bunmei-kaika",
+    "Atarashii Bunmei Kaika",
+    "Kaika-e",
+    "Fukuzawa Yukichi",
+    "Japanese clothing during the Meiji period"
+   ]
+  },
+  "jp-602": {
+   "answer": "kokusui shugi",
+   "title": "National essentialism",
+   "url": "https://en.wikipedia.org/wiki/National_essentialism",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Kokusui shugi"
+  },
+  "jp-603": {
+   "answer": "yōfuku",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Culture of Japan",
+    "Japanese clothing",
+    "Japanese clothing during the Meiji period",
+    "Nikaidō",
+    "INI (Japanese group)"
+   ]
+  },
+  "jp-604": {
+   "answer": "Rokumeikan",
+   "title": "Rokumeikan",
+   "url": "https://en.wikipedia.org/wiki/Rokumeikan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-605": {
+   "answer": "Meiji industrial revolution",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Sites of Japan's Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining",
+    "Meiji era",
+    "Emperor Meiji",
+    "Industrial Revolution",
+    "Meiji Restoration"
+   ]
+  },
+  "jp-606": {
+   "answer": "Tomioka Silk Mill",
+   "title": "Tomioka Silk Mill",
+   "url": "https://en.wikipedia.org/wiki/Tomioka_Silk_Mill",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-607": {
+   "answer": "Japanese silk",
+   "title": "Japanese silk",
+   "url": "https://en.wikipedia.org/wiki/Japanese_silk",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-608": {
+   "answer": "jokō",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emperor Yōzei",
+    "Emperor Ichijō",
+    "Emperor Go-Sanjō",
+    "Emperor Sanjō",
+    "Emperor Nijō"
+   ]
+  },
+  "jp-609": {
+   "answer": "Factory Act",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
+  },
+  "jp-610": {
+   "answer": "Ashio Copper Mine pollution incident",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Ashio Copper Mine",
+    "Mining in Japan",
+    "Tanaka Shōzō",
+    "List of environmental conflicts",
+    "Bunmei-kaika"
+   ]
+  },
+  "jp-611": {
+   "answer": "Tanaka Shōzō",
+   "title": "Tanaka Shōzō",
+   "url": "https://en.wikipedia.org/wiki/Tanaka_Sh%C5%8Dz%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-612": {
+   "answer": "Meiji cities",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Meiji Restoration",
+    "Meiji era",
+    "Emperor Meiji",
+    "Largest cities in Japan by population by decade",
+    "Meiji University"
+   ]
+  },
+  "jp-613": {
+   "answer": "Meiji railways",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Meiji era",
+    "Meiji Restoration",
+    "Emperor Meiji",
+    "History of rail transport in Japan",
+    "Meiji Constitution"
+   ]
+  },
+  "jp-614": {
+   "answer": "Meiji press",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Meiji Restoration",
+    "Emperor Meiji",
+    "Meiji era",
+    "Meiji Constitution",
+    "Government of Meiji Japan"
+   ]
+  },
+  "jp-615": {
+   "answer": "Fukuzawa Yukichi",
+   "title": "Fukuzawa Yukichi",
+   "url": "https://en.wikipedia.org/wiki/Fukuzawa_Yukichi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-616": {
+   "answer": "Datsu-A Ron",
+   "title": "Datsu-A Ron",
+   "url": "https://en.wikipedia.org/wiki/Datsu-A_Ron",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-617": {
+   "answer": "Meiji literature",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japanese literature",
+    "Meiji Restoration",
+    "Foreign government advisors in Meiji Japan",
+    "Meiji University",
+    "LGBTQ literature in Japan"
+   ]
+  },
+  "jp-618": {
+   "answer": "Natsume Sōseki",
+   "title": "Natsume Sōseki",
+   "url": "https://en.wikipedia.org/wiki/Natsume_S%C5%8Dseki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-619": {
+   "answer": "Mori Ōgai",
+   "title": "Mori Ōgai",
+   "url": "https://en.wikipedia.org/wiki/Mori_%C5%8Cgai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-620": {
+   "answer": "Higuchi Ichiyō",
+   "title": "Ichiyō Higuchi",
+   "url": "https://en.wikipedia.org/wiki/Ichiy%C5%8D_Higuchi",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Higuchi Ichiyō"
+  },
+  "jp-621": {
+   "answer": "nihonga",
+   "title": "Nihonga",
+   "url": "https://en.wikipedia.org/wiki/Nihonga",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-622": {
+   "answer": "Okakura Kakuzō",
+   "title": "Okakura Kakuzō",
+   "url": "https://en.wikipedia.org/wiki/Okakura_Kakuz%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-623": {
+   "answer": "Japonisme",
+   "title": "Japonisme",
+   "url": "https://en.wikipedia.org/wiki/Japonisme",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-624": {
+   "answer": "Sect Shinto",
+   "title": "Sect Shinto",
+   "url": "https://en.wikipedia.org/wiki/Sect_Shinto",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-625": {
+   "answer": "Good Wife, Wise Mother",
+   "title": "Good Wife, Wise Mother",
+   "url": "https://en.wikipedia.org/wiki/Good_Wife,_Wise_Mother",
+   "via": "answer",
+   "status": "ok"
+  },
+  "jp-626": {
+   "answer": "Empire of Japan",
+   "title": "Empire of Japan",
+   "url": "https://en.wikipedia.org/wiki/Empire_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-627": {
+   "answer": "Taiwan Expedition",
+   "title": "1874 Japanese expedition to Taiwan",
+   "url": "https://en.wikipedia.org/wiki/1874_Japanese_expedition_to_Taiwan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-628": {
+   "answer": "Treaty of Saint Petersburg",
+   "title": "Treaty of Saint Petersburg (1875)",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1875)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-629": {
+   "answer": "Ogasawara Islands",
+   "title": "Bonin Islands",
+   "url": "https://en.wikipedia.org/wiki/Bonin_Islands",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ogasawara Islands"
+  },
+  "jp-630": {
+   "answer": "Japan–Korea Treaty of 1876",
+   "title": "Japan–Korea Treaty of 1876",
+   "url": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1876",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-003": {
+   "answer": "Zhou dynasty",
+   "title": "Zhou dynasty",
+   "url": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-004": {
+   "answer": "Kingdom of Kush",
+   "title": "Kingdom of Kush",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-005": {
+   "answer": "Akkadian Empire",
+   "title": "Akkadian Empire",
+   "url": "https://en.wikipedia.org/wiki/Akkadian_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-006": {
+   "answer": "Lydia",
+   "title": "Lydia",
+   "url": "https://en.wikipedia.org/wiki/Lydia",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-007": {
+   "answer": "Elam",
+   "title": "Elam",
+   "url": "https://en.wikipedia.org/wiki/Elam",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-008": {
+   "answer": "Mitanni",
+   "title": "Mitanni",
+   "url": "https://en.wikipedia.org/wiki/Mitanni",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-009": {
+   "answer": "Urartu",
+   "title": "Urartu",
+   "url": "https://en.wikipedia.org/wiki/Urartu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-010": {
+   "answer": "Shang dynasty",
+   "title": "Shang dynasty",
+   "url": "https://en.wikipedia.org/wiki/Shang_dynasty",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-011": {
+   "answer": "Sumer",
+   "title": "Sumer",
+   "url": "https://en.wikipedia.org/wiki/Sumer",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-012": {
+   "answer": "Mycenaean Greece",
+   "title": "Mycenaean Greece",
+   "url": "https://en.wikipedia.org/wiki/Mycenaean_Greece",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-013": {
+   "answer": "Lu",
+   "title": "Lu (state)",
+   "url": "https://en.wikipedia.org/wiki/Lu_(state)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-014": {
+   "answer": "Kingdom of Israel",
+   "title": "Kingdom of Israel (Samaria)",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Israel_(Samaria)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-015": {
+   "answer": "Kingdom of Judah",
+   "title": "Kingdom of Judah",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Judah",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-016": {
+   "answer": "Roman Kingdom",
+   "title": "Roman Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Roman_Kingdom",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "hs-103": {
+   "answer": "Macedonian Empire",
+   "title": "Macedonia (ancient kingdom)",
+   "url": "https://en.wikipedia.org/wiki/Macedonia_(ancient_kingdom)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "hs-104": {
+   "answer": "Maurya Empire",
+   "title": "Maurya Empire",
+   "url": "https://en.wikipedia.org/wiki/Maurya_Empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-771": {
+   "answer": "Occupation of Japan",
+   "title": "Occupation of Japan",
+   "url": "https://en.wikipedia.org/wiki/Occupation_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-772": {
+   "answer": "Douglas MacArthur",
+   "title": "Douglas MacArthur",
+   "url": "https://en.wikipedia.org/wiki/Douglas_MacArthur",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-773": {
+   "answer": "Japanese Instrument of Surrender",
+   "title": "Japanese Instrument of Surrender",
+   "url": "https://en.wikipedia.org/wiki/Japanese_Instrument_of_Surrender",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-774": {
+   "answer": "symbol emperor system",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Emperor system",
+    "Naruhito",
+    "Emperor of Japan",
+    "List of emperors of Japan",
+    "Hirohito"
+   ]
+  },
+  "jp-775": {
+   "answer": "Humanity Declaration",
+   "title": "Humanity Declaration",
+   "url": "https://en.wikipedia.org/wiki/Humanity_Declaration",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-776": {
+   "answer": "International Military Tribunal for the Far East",
+   "title": "International Military Tribunal for the Far East",
+   "url": "https://en.wikipedia.org/wiki/International_Military_Tribunal_for_the_Far_East",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-777": {
+   "answer": "Radhabinod Pal",
+   "title": "Radhabinod Pal",
+   "url": "https://en.wikipedia.org/wiki/Radhabinod_Pal",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-778": {
+   "answer": "Occupation purge",
+   "title": "Purge (occupied Japan)",
+   "url": "https://en.wikipedia.org/wiki/Purge_(occupied_Japan)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-779": {
+   "answer": "Shinto Directive",
+   "title": "Shinto Directive",
+   "url": "https://en.wikipedia.org/wiki/Shinto_Directive",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-780": {
+   "answer": "Constitution of Japan",
+   "title": "Constitution of Japan",
+   "url": "https://en.wikipedia.org/wiki/Constitution_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-791": {
+   "answer": "Dodge Line",
+   "title": "Dodge Line",
+   "url": "https://en.wikipedia.org/wiki/Dodge_Line",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-792": {
+   "answer": "special procurements",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Special Forces Group (Japan)",
+    "Dodge Line",
+    "Special Naval Landing Forces",
+    "List of equipment of the Japan Ground Self-Defense Force",
+    "Agreement on Government Procurement"
+   ]
+  },
+  "jp-793": {
+   "answer": "National Police Reserve",
+   "title": "National Police Reserve",
+   "url": "https://en.wikipedia.org/wiki/National_Police_Reserve",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-794": {
+   "answer": "Treaty of San Francisco",
+   "title": "Treaty of San Francisco",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_San_Francisco",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-795": {
+   "answer": "Treaty of Mutual Cooperation and Security",
+   "title": "Treaty of Mutual Cooperation and Security between the United States and Japan",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Treaty of Mutual Cooperation and Security"
+  },
+  "jp-796": {
+   "answer": "hikiagesha",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Futsukaichi Rest Home"
+   ]
+  },
+  "jp-797": {
+   "answer": "yami-ichi",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-798": {
+   "answer": "Atomic Bomb Casualty Commission",
+   "title": "Atomic Bomb Casualty Commission",
+   "url": "https://en.wikipedia.org/wiki/Atomic_Bomb_Casualty_Commission",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-799": {
+   "answer": "hibakusha",
+   "title": "Hibakusha",
+   "url": "https://en.wikipedia.org/wiki/Hibakusha",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-800": {
+   "answer": "San Francisco System",
+   "title": "San Francisco System",
+   "url": "https://en.wikipedia.org/wiki/San_Francisco_System",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-701": {
+   "answer": "Second Sino-Japanese War",
+   "title": "Second Sino-Japanese War",
+   "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-702": {
+   "answer": "National Mobilization Law",
+   "title": "State General Mobilization Law",
+   "url": "https://en.wikipedia.org/wiki/State_General_Mobilization_Law",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "National Mobilization Law"
+  },
+  "jp-703": {
+   "answer": "Imperial Rule Assistance Association",
+   "title": "Imperial Rule Assistance Association",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Rule_Assistance_Association",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-704": {
+   "answer": "emperor-system fascism",
+   "title": "Emperor-system fascism",
+   "url": "https://en.wikipedia.org/wiki/Emperor-system_fascism",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-705": {
+   "answer": "Military Ministers to be Active-duty Officers Rule",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Japan Self-Defense Forces",
+    "Empire of Japan",
+    "Conscription in Taiwan",
+    "Military history of Japan"
+   ]
+  },
+  "jp-706": {
+   "answer": "Japanese colonial empire",
+   "title": "Japanese colonial empire",
+   "url": "https://en.wikipedia.org/wiki/Japanese_colonial_empire",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-707": {
+   "answer": "Taiwan under Japanese rule",
+   "title": "Taiwan under Japanese rule",
+   "url": "https://en.wikipedia.org/wiki/Taiwan_under_Japanese_rule",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-708": {
+   "answer": "Gotō Shinpei",
+   "title": "Gotō Shinpei",
+   "url": "https://en.wikipedia.org/wiki/Got%C5%8D_Shinpei",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-709": {
+   "answer": "Musha Incident",
+   "title": "Musha Incident",
+   "url": "https://en.wikipedia.org/wiki/Musha_Incident",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-710": {
+   "answer": "kōminka",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-711": {
+   "answer": "Korea under Japanese rule",
+   "title": "Korea under Japanese rule",
+   "url": "https://en.wikipedia.org/wiki/Korea_under_Japanese_rule",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-712": {
+   "answer": "Government-General of Korea",
+   "title": "Governor-General of Chōsen",
+   "url": "https://en.wikipedia.org/wiki/Governor-General_of_Ch%C5%8Dsen",
+   "via": "glossary",
+   "status": "redirect-broader",
+   "from": "Government-General of Korea",
+   "manual": true
+  },
+  "jp-713": {
+   "answer": "March First Movement",
+   "title": "March First Movement",
+   "url": "https://en.wikipedia.org/wiki/March_First_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-714": {
+   "answer": "Cultural rule",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Taiwan under Japanese rule",
+    "March First Movement",
+    "Cultural Property (Japan)",
+    "Cool Japan"
+   ]
+  },
+  "jp-715": {
+   "answer": "Land Survey Project",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Surveying",
+    "Land Tax Reform",
+    "Japanese maps",
+    "Touhou Project",
+    "Geography of Japan"
+   ]
+  },
+  "jp-716": {
+   "answer": "Nippon Chisso",
+   "title": "Chisso",
+   "url": "https://en.wikipedia.org/wiki/Chisso",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-717": {
+   "answer": "Korean Education Ordinance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korea under Japanese rule",
+    "Koreans in Japan",
+    "Education in South Korea",
+    "Korean Language Society incident",
+    "Japanese influence on Korean culture"
+   ]
+  },
+  "jp-718": {
+   "answer": "Sōshi-kaimei",
+   "title": "Sōshi-kaimei",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8Dshi-kaimei",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-719": {
+   "answer": "Korean forced labour",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Forced labour",
+    "Aso Mining forced labor controversy",
+    "Hashima Island",
+    "Koreans in Japan",
+    "Korea under Japanese rule"
+   ]
+  },
+  "jp-720": {
+   "answer": "Kyōwakai",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Liberal Party (Japan, 1890)",
+    "Liberal Party (Japan, 1881)",
+    "Concordia Association"
+   ]
+  },
+  "jp-721": {
+   "answer": "Korean independence movement",
+   "title": "Korean independence movement",
+   "url": "https://en.wikipedia.org/wiki/Korean_independence_movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-722": {
+   "answer": "Karafuto Prefecture",
+   "title": "Karafuto Prefecture",
+   "url": "https://en.wikipedia.org/wiki/Karafuto_Prefecture",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-723": {
+   "answer": "South Seas Mandate",
+   "title": "South Seas Mandate",
+   "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-724": {
+   "answer": "Japanese diaspora",
+   "title": "Japanese diaspora",
+   "url": "https://en.wikipedia.org/wiki/Japanese_diaspora",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-725": {
+   "answer": "Japanese settlement in Manchuria",
+   "title": "Japanese settlers in Manchuria",
+   "url": "https://en.wikipedia.org/wiki/Japanese_settlers_in_Manchuria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-726": {
+   "answer": "economy of Manchukuo",
+   "title": "Economy of Manchukuo",
+   "url": "https://en.wikipedia.org/wiki/Economy_of_Manchukuo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-727": {
+   "answer": "colonial modernity",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Korean collaborators with the Empire of Japan",
+    "Korea under Japanese rule",
+    "Ethnic nationalism in Japan",
+    "Japan",
+    "Japanese influence on Korean culture"
+   ]
+  },
+  "jp-728": {
+   "answer": "Battle of Wuhan",
+   "title": "Battle of Wuhan",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Wuhan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-729": {
+   "answer": "Battle of Shanghai",
+   "title": "Battle of Shanghai",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Shanghai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-730": {
+   "answer": "Nanjing Massacre",
+   "title": "Nanjing Massacre",
+   "url": "https://en.wikipedia.org/wiki/Nanjing_Massacre",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-731": {
+   "answer": "Nanking Safety Zone",
+   "title": "Nanking Safety Zone",
+   "url": "https://en.wikipedia.org/wiki/Nanking_Safety_Zone",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-732": {
+   "answer": "Three Alls Policy",
+   "title": "Three Alls policy",
+   "url": "https://en.wikipedia.org/wiki/Three_Alls_policy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-733": {
+   "answer": "Unit 731",
+   "title": "Unit 731",
+   "url": "https://en.wikipedia.org/wiki/Unit_731",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-734": {
+   "answer": "Ōkunoshima",
+   "title": "Ōkunoshima",
+   "url": "https://en.wikipedia.org/wiki/%C5%8Ckunoshima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-735": {
+   "answer": "Comfort women",
+   "title": "Comfort women",
+   "url": "https://en.wikipedia.org/wiki/Comfort_women",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-736": {
+   "answer": "Asian Women's Fund",
+   "title": "Asian Women's Fund",
+   "url": "https://en.wikipedia.org/wiki/Asian_Women's_Fund",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-737": {
+   "answer": "Japanese war crimes",
+   "title": "Japanese war crimes",
+   "url": "https://en.wikipedia.org/wiki/Japanese_war_crimes",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-738": {
+   "answer": "Burma Railway",
+   "title": "Burma Railway",
+   "url": "https://en.wikipedia.org/wiki/Burma_Railway",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-739": {
+   "answer": "Greater East Asia Co-Prosperity Sphere",
+   "title": "Greater East Asia Co-Prosperity Sphere",
+   "url": "https://en.wikipedia.org/wiki/Greater_East_Asia_Co-Prosperity_Sphere",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-740": {
+   "answer": "Hakkō ichiu",
+   "title": "Hakkō ichiu",
+   "url": "https://en.wikipedia.org/wiki/Hakk%C5%8D_ichiu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-741": {
+   "answer": "Tripartite Pact",
+   "title": "Tripartite Pact",
+   "url": "https://en.wikipedia.org/wiki/Tripartite_Pact",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-742": {
+   "answer": "Nanshin-ron",
+   "title": "Nanshin-ron",
+   "url": "https://en.wikipedia.org/wiki/Nanshin-ron",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-743": {
+   "answer": "ABCD encirclement",
+   "title": "ABCD Encirclement",
+   "url": "https://en.wikipedia.org/wiki/ABCD_Encirclement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-744": {
+   "answer": "Hull note",
+   "title": "Hull note",
+   "url": "https://en.wikipedia.org/wiki/Hull_note",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-745": {
+   "answer": "Tōjō Hideki",
+   "title": "Hideki Tojo",
+   "url": "https://en.wikipedia.org/wiki/Hideki_Tojo",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Tōjō Hideki"
+  },
+  "jp-746": {
+   "answer": "Attack on Pearl Harbor",
+   "title": "Attack on Pearl Harbor",
+   "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-747": {
+   "answer": "Southern Operation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Operation Downfall",
+    "Operation U-Go",
+    "Battle of Guam (1944)",
+    "Operation Kikusui I",
+    "Pacific War"
+   ]
+  },
+  "jp-748": {
+   "answer": "Fall of Singapore",
+   "title": "Fall of Singapore",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Singapore",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-749": {
+   "answer": "Japanese occupation of Southeast Asia",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japanese occupation of Singapore",
+    "Japanese occupation of Malaya",
+    "Japanese occupation of British Borneo",
+    "Japanese occupation of Cambodia",
+    "Japanese occupation of Burma"
+   ]
+  },
+  "jp-750": {
+   "answer": "Battle of Midway",
+   "title": "Battle of Midway",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-751": {
+   "answer": "Absolute National Defence Sphere",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Japan",
+    "Russo-Japanese War",
+    "Kokkashugi",
+    "Japanese war crimes",
+    "Azad Hind"
+   ]
+  },
+  "jp-752": {
+   "answer": "Guadalcanal campaign",
+   "title": "Guadalcanal campaign",
+   "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-753": {
+   "answer": "Ministry of Munitions",
+   "title": "Ministry of Munitions (Japan)",
+   "url": "https://en.wikipedia.org/wiki/Ministry_of_Munitions_(Japan)",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-754": {
+   "answer": "Tonarigumi",
+   "title": "Tonarigumi",
+   "url": "https://en.wikipedia.org/wiki/Tonarigumi",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-755": {
+   "answer": "Greater Japan Women’s Association",
+   "title": "Dai Nippon fujinkai",
+   "url": "https://en.wikipedia.org/wiki/Dai_Nippon_fujinkai",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-756": {
+   "answer": "Food Control Act",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Criticism of the Food and Drug Administration",
+    "Food safety",
+    "Immigration Act of 1924",
+    "Tosa (dog breed)",
+    "Rice production in Japan"
+   ]
+  },
+  "jp-757": {
+   "answer": "National Spiritual Mobilization Movement",
+   "title": "National Spiritual Mobilization Movement",
+   "url": "https://en.wikipedia.org/wiki/National_Spiritual_Mobilization_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-758": {
+   "answer": "Gakuto shutsujin",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "2.43: Seiin High School Boys Volleyball Team",
+    "Otohiko Hara",
+    "2020 in Japanese music"
+   ]
+  },
+  "jp-759": {
+   "answer": "Battle of Leyte Gulf",
+   "title": "Battle of Leyte Gulf",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-760": {
+   "answer": "Kamikaze",
+   "title": "Kamikaze",
+   "url": "https://en.wikipedia.org/wiki/Kamikaze",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-761": {
+   "answer": "Battle of Iwo Jima",
+   "title": "Battle of Iwo Jima",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-762": {
+   "answer": "Battle of Okinawa",
+   "title": "Battle of Okinawa",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Okinawa",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-763": {
+   "answer": "Himeyuri students",
+   "title": "Himeyuri students",
+   "url": "https://en.wikipedia.org/wiki/Himeyuri_students",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-764": {
+   "answer": "Air raids on Japan",
+   "title": "Air raids on Japan",
+   "url": "https://en.wikipedia.org/wiki/Air_raids_on_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-765": {
+   "answer": "Bombing of Tokyo",
+   "title": "Bombing of Tokyo",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-766": {
+   "answer": "Supreme Council for the Direction of the War",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Supreme War Council (Japan)",
+    "Russo-Japanese War",
+    "Surrender of Japan",
+    "Japanese war crimes",
+    "Korea under Japanese rule"
+   ]
+  },
+  "jp-767": {
+   "answer": "Atomic bombings of Hiroshima and Nagasaki",
+   "title": "Atomic bombings of Hiroshima and Nagasaki",
+   "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-768": {
+   "answer": "Soviet invasion of Manchuria",
+   "title": "Soviet invasion of Manchuria",
+   "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-769": {
+   "answer": "Jewel Voice Broadcast",
+   "title": "Hirohito surrender broadcast",
+   "url": "https://en.wikipedia.org/wiki/Hirohito_surrender_broadcast",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Jewel Voice Broadcast",
+   "manual": true
+  },
+  "jp-770": {
+   "answer": "National Memorial Ceremony for the War Dead",
+   "title": "Memorial Ceremony for the War Dead",
+   "url": "https://en.wikipedia.org/wiki/Memorial_Ceremony_for_the_War_Dead",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "jp-781": {
+   "answer": "Article 9 of the Japanese Constitution",
+   "title": "Article 9 of the Constitution of Japan",
+   "url": "https://en.wikipedia.org/wiki/Article_9_of_the_Constitution_of_Japan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Article 9 of the Japanese Constitution",
+   "manual": true
+  },
+  "jp-782": {
+   "answer": "MacArthur draft",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Douglas MacArthur",
+    "Constitution of Japan",
+    "Relief of Douglas MacArthur",
+    "Occupation of Japan",
+    "Supreme Commander for the Allied Powers"
+   ]
+  },
+  "jp-783": {
+   "answer": "Japanese land reform",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Constitutional reform in Japan",
+    "Land Tax Reform",
+    "Japanese land law",
+    "Land Reform Movement",
+    "Occupation of Japan"
+   ]
+  },
+  "jp-784": {
+   "answer": "Holding Company Liquidation Commission",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Eddie Bauer",
+    "Bankruptcy of Lehman Brothers",
+    "Midway Games",
+    "Mitsui & Co.",
+    "Division and privatization of Japanese National Railways"
+   ]
+  },
+  "jp-785": {
+   "answer": "Trade Union Law",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Labor unions in Japan",
+    "List of bilateral free trade agreements",
+    "Trade Union Act of 1949",
+    "Japan External Trade Organization",
+    "Indonesia–European Union trade relations"
+   ]
+  },
+  "jp-786": {
+   "answer": "Women’s suffrage in Japan",
+   "title": "Women's suffrage in Japan",
+   "url": "https://en.wikipedia.org/wiki/Women's_suffrage_in_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-787": {
+   "answer": "Fundamental Law of Education",
+   "title": "Fundamental Law of Education",
+   "url": "https://en.wikipedia.org/wiki/Fundamental_Law_of_Education",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-788": {
+   "answer": "Civil Censorship Detachment",
+   "title": "Civil Censorship Detachment",
+   "url": "https://en.wikipedia.org/wiki/Civil_Censorship_Detachment",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-789": {
+   "answer": "Reverse Course",
+   "title": "Reverse Course",
+   "url": "https://en.wikipedia.org/wiki/Reverse_Course",
+   "via": "answer",
+   "status": "ok"
+  },
+  "jp-790": {
+   "answer": "Red Purge",
+   "title": "Red Purge",
+   "url": "https://en.wikipedia.org/wiki/Red_Purge",
+   "via": "glossary",
    "status": "ok"
   },
   "gjp-801": {

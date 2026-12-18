@@ -1060,47 +1060,47 @@ that comes to hand.
 ### Society, industry and culture — `jp-meiji-society`
 
     jp-601  Bunmei kaika
-    jp-602  Westernisation and its critics
-    jp-603  Dress and the two wardrobes
+    jp-602  Kokusui shugi
+    jp-603  Yōfuku
     jp-604  Rokumeikan
-    jp-605  Industrialisation in Meiji Japan
+    jp-605  Meiji industrial revolution
     jp-606  Tomioka Silk Mill
-    jp-607  Silk and the Japanese export economy
-    jp-608  The mill girls and factory labour
-    jp-609  Labour in Meiji Japan
+    jp-607  Japanese silk
+    jp-608  Jokō
+    jp-609  Factory Act
     jp-610  Ashio Copper Mine pollution incident
     jp-611  Tanaka Shōzō
     jp-612  Meiji cities
-    jp-613  Railways in Meiji Japan
-    jp-614  The Meiji press
+    jp-613  Meiji railways
+    jp-614  Meiji press
     jp-615  Fukuzawa Yukichi
-    jp-616  Datsu-A Ron and the argument about Asia
+    jp-616  Datsu-A Ron
     jp-617  Meiji literature
     jp-618  Natsume Sōseki
     jp-619  Mori Ōgai
     jp-620  Higuchi Ichiyō
-    jp-621  Yōga and nihonga
-    jp-622  Okakura Kakuzō and Ernest Fenollosa
+    jp-621  Nihonga
+    jp-622  Okakura Kakuzō
     jp-623  Japonisme
-    jp-624  New religions in Meiji Japan
-    jp-625  Women in Meiji Japan
+    jp-624  Sect Shinto
+    jp-625  Good Wife, Wise Mother
 
 ### The road to empire — `jp-meiji-empire`
 
-    jp-626  The Empire of Japan
-    jp-627  The Meiji settlement of Japan's borders
-    jp-628  Treaty of Saint Petersburg and the northern frontier
-    jp-629  The Ogasawara Islands
-    jp-630  Japan and Korea in the 1870s
+    jp-626  Empire of Japan
+    jp-627  Taiwan Expedition
+    jp-628  Treaty of Saint Petersburg
+    jp-629  Ogasawara Islands
+    jp-630  Japan–Korea Treaty of 1876
     jp-631  Ganghwa Island incident
-    jp-632  The Imo Incident and the Gapsin Coup
+    jp-632  Gapsin Coup
     jp-633  First Sino-Japanese War
     jp-634  Battle of the Yalu River
     jp-635  Treaty of Shimonoseki
     jp-636  Triple Intervention
-    jp-637  The Japanese acquisition of Taiwan
-    jp-638  The Taiwanese resistance of 1895
-    jp-639  Japan and the Boxer Rebellion
+    jp-637  Japanese invasion of Taiwan
+    jp-638  Republic of Formosa
+    jp-639  Boxer Rebellion
     jp-640  Anglo-Japanese Alliance
     jp-641  Russo-Japanese War
     jp-642  Siege of Port Arthur
@@ -1108,179 +1108,179 @@ that comes to hand.
     jp-644  Battle of Tsushima
     jp-645  Treaty of Portsmouth
     jp-646  Hibiya incendiary incident
-    jp-647  What the Russo-Japanese War meant in Asia
-    jp-648  The Japanese protectorate over Korea
+    jp-647  Asian reactions to the Russo-Japanese War
+    jp-648  Japan–Korea Treaty of 1905
     jp-649  Japan–Korea Treaty of 1910
-    jp-650  The end of the unequal treaties
+    jp-650  Treaty revision
 
 ## Empire and War
 
 ### Taishō Japan — `jp-taisho`
 
-    jp-651  Taishō
+    jp-651  Taishō era
     jp-652  Emperor Taishō
     jp-653  Taishō Democracy
-    jp-654  The Taishō political crisis of 1913
-    jp-655  Party cabinets in Taishō Japan
+    jp-654  Taishō political crisis
+    jp-655  Party cabinet
     jp-656  Hara Takashi
-    jp-657  Yoshino Sakuzō and minponshugi
-    jp-658  Japan in World War I
+    jp-657  Yoshino Sakuzō
+    jp-658  Japan during World War I
     jp-659  Twenty-One Demands
-    jp-660  Japan at the Paris Peace Conference
+    jp-660  Paris Peace Conference
     jp-661  Racial Equality Proposal
-    jp-662  Japan and the League of Nations
+    jp-662  League of Nations
     jp-663  Siberian intervention
-    jp-664  The wartime boom and the postwar slump
-    jp-665  Rice riots of 1918
-    jp-666  The Japanese labour movement
-    jp-667  Socialism and the left in Taishō Japan
+    jp-664  World War I boom
+    jp-665  Rice Riots
+    jp-666  Yūaikai
+    jp-667  Japanese socialism
     jp-668  Japanese Communist Party
-    jp-669  The General Election Law of 1925
+    jp-669  Universal Manhood Suffrage Law
     jp-670  Peace Preservation Law
     jp-671  Taishō culture
-    jp-672  Modern girls and modern Tokyo
+    jp-672  Modern girl
     jp-673  Taishō literature
     jp-674  Great Kantō earthquake
-    jp-675  The massacre of Koreans after the earthquake
+    jp-675  Kantō Massacre
 
 ### The turn to militarism — `jp-militarism`
 
-    jp-676  Shōwa period
+    jp-676  Shōwa era
     jp-677  Hirohito
-    jp-678  The Shōwa financial crisis and the Depression in Japan
+    jp-678  Shōwa financial crisis
     jp-679  Takahashi Korekiyo
-    jp-680  Rural distress in 1930s Japan
+    jp-680  Rural crisis
     jp-681  Kokutai
-    jp-682  Japanese ultranationalism
+    jp-682  Ultranationalism
     jp-683  Kita Ikki
-    jp-684  The London Naval Treaty and the supreme command controversy
+    jp-684  London Naval Treaty
     jp-685  Mukden Incident
     jp-686  Kwantung Army
     jp-687  Manchukuo
-    jp-688  The Lytton Report and Japan's withdrawal from the League
+    jp-688  Lytton Report
     jp-689  May 15 Incident
-    jp-690  The end of party government
+    jp-690  End of party government
     jp-691  February 26 Incident
-    jp-692  The army factions
-    jp-693  The Imperial Way and Control factions
+    jp-692  Kōdōha
+    jp-693  Tōseiha
     jp-694  Government by assassination
-    jp-695  The thought police
-    jp-696  The suppression of the left
+    jp-695  Special Higher Police
+    jp-696  March 15 incident
     jp-697  Tenkō
-    jp-698  State control of the press
-    jp-699  The Anti-Comintern Pact and the Axis
+    jp-698  Cabinet Intelligence Bureau
+    jp-699  Anti-Comintern Pact
     jp-700  Marco Polo Bridge Incident
-    jp-701  The outbreak of the Second Sino-Japanese War
+    jp-701  Second Sino-Japanese War
     jp-702  National Mobilization Law
     jp-703  Imperial Rule Assistance Association
-    jp-704  The debate about Japanese fascism
-    jp-705  Why the military took control
+    jp-704  emperor-system fascism
+    jp-705  Military Ministers to be Active-duty Officers Rule
 
 ### The Japanese empire — `jp-colonial`
 
-    jp-706  The Japanese colonial empire
+    jp-706  Japanese colonial empire
     jp-707  Taiwan under Japanese rule
-    jp-708  Gotō Shinpei and colonial development
+    jp-708  Gotō Shinpei
     jp-709  Musha Incident
-    jp-710  Taiwan under wartime mobilisation
+    jp-710  kōminka
     jp-711  Korea under Japanese rule
     jp-712  Government-General of Korea
     jp-713  March First Movement
-    jp-714  The cultural rule policy
-    jp-715  The land survey and Korean landholding
-    jp-716  Industrialisation in colonial Korea
-    jp-717  Colonial education in Korea
+    jp-714  Cultural rule
+    jp-715  Land Survey Project
+    jp-716  Nippon Chisso
+    jp-717  Korean Education Ordinance
     jp-718  Sōshi-kaimei
     jp-719  Korean forced labour
-    jp-720  Koreans in wartime Japan
-    jp-721  The Korean independence movement
+    jp-720  Kyōwakai
+    jp-721  Korean independence movement
     jp-722  Karafuto Prefecture
     jp-723  South Seas Mandate
-    jp-724  Japanese emigration and settler communities
+    jp-724  Japanese diaspora
     jp-725  Japanese settlement in Manchuria
-    jp-726  The Manchukuo economy
-    jp-727  The argument about colonial development
-    jp-728  The stalemate in China
+    jp-726  economy of Manchukuo
+    jp-727  colonial modernity
+    jp-728  Battle of Wuhan
     jp-729  Battle of Shanghai
     jp-730  Nanjing Massacre
-    jp-731  The evidence and the range of estimates for Nanjing
+    jp-731  Nanking Safety Zone
     jp-732  Three Alls Policy
     jp-733  Unit 731
-    jp-734  Chemical and biological warfare in China
+    jp-734  Ōkunoshima
     jp-735  Comfort women
-    jp-736  The comfort women system and the argument about it
+    jp-736  Asian Women's Fund
     jp-737  Japanese war crimes
-    jp-738  Prisoners of war under Japanese control
+    jp-738  Burma Railway
     jp-739  Greater East Asia Co-Prosperity Sphere
-    jp-740  What the empire was and what it claimed to be
+    jp-740  Hakkō ichiu
 
 ### The war and its end — `jp-war`
 
-    jp-741  The road to war with the West
-    jp-742  The southern advance and French Indochina
-    jp-743  The oil embargo and Japan's dilemma
-    jp-744  The decision for war
-    jp-745  Hideki Tojo
+    jp-741  Tripartite Pact
+    jp-742  Nanshin-ron
+    jp-743  ABCD encirclement
+    jp-744  Hull note
+    jp-745  Tōjō Hideki
     jp-746  Attack on Pearl Harbor
-    jp-747  The Japanese offensive of 1941–1942
+    jp-747  Southern Operation
     jp-748  Fall of Singapore
-    jp-749  The Japanese occupation of Southeast Asia
+    jp-749  Japanese occupation of Southeast Asia
     jp-750  Battle of Midway
-    jp-751  The turn of the Pacific war
+    jp-751  Absolute National Defence Sphere
     jp-752  Guadalcanal campaign
-    jp-753  The Japanese war economy
-    jp-754  Wartime mobilisation of Japanese society
-    jp-755  Women and the wartime home front
-    jp-756  Rationing and daily life in wartime Japan
-    jp-757  Japanese wartime propaganda
-    jp-758  Student mobilisation and the last drafts
+    jp-753  Ministry of Munitions
+    jp-754  Tonarigumi
+    jp-755  Greater Japan Women’s Association
+    jp-756  Food Control Act
+    jp-757  National Spiritual Mobilization Movement
+    jp-758  Gakuto shutsujin
     jp-759  Battle of Leyte Gulf
-    jp-760  Kamikaze attacks
+    jp-760  Kamikaze
     jp-761  Battle of Iwo Jima
     jp-762  Battle of Okinawa
-    jp-763  Civilian deaths on Okinawa
-    jp-764  The firebombing of Japanese cities
+    jp-763  Himeyuri students
+    jp-764  Air raids on Japan
     jp-765  Bombing of Tokyo
-    jp-766  The Japanese leadership and the question of surrender
+    jp-766  Supreme Council for the Direction of the War
     jp-767  Atomic bombings of Hiroshima and Nagasaki
-    jp-768  The Soviet invasion of Manchuria
+    jp-768  Soviet invasion of Manchuria
     jp-769  Jewel Voice Broadcast
-    jp-770  Japan's war dead and the cost of the war
+    jp-770  National Memorial Ceremony for the War Dead
 
 ## Postwar Japan
 
 ### The Occupation — `jp-occupation`
 
     jp-771  Occupation of Japan
-    jp-772  Douglas MacArthur and SCAP
-    jp-773  The surrender and the arrival of the Occupation
-    jp-774  The decision to keep the emperor
+    jp-772  Douglas MacArthur
+    jp-773  Japanese Instrument of Surrender
+    jp-774  symbol emperor system
     jp-775  Humanity Declaration
     jp-776  International Military Tribunal for the Far East
-    jp-777  The Tokyo trial and its critics
-    jp-778  The purge of wartime leaders
-    jp-779  Demilitarisation
+    jp-777  Radhabinod Pal
+    jp-778  Occupation purge
+    jp-779  Shinto Directive
     jp-780  Constitution of Japan
     jp-781  Article 9 of the Japanese Constitution
-    jp-782  How the postwar constitution was written
+    jp-782  MacArthur draft
     jp-783  Japanese land reform
-    jp-784  The dissolution of the zaibatsu
-    jp-785  Labour and the Occupation
-    jp-786  Women's suffrage and the postwar reforms
-    jp-787  Education reform under the Occupation
-    jp-788  Censorship under the Occupation
+    jp-784  Holding Company Liquidation Commission
+    jp-785  Trade Union Law
+    jp-786  Women’s suffrage in Japan
+    jp-787  Fundamental Law of Education
+    jp-788  Civil Censorship Detachment
     jp-789  Reverse Course
-    jp-790  The Red Purge
-    jp-791  The Dodge Line
-    jp-792  The Korean War and the Japanese economy
-    jp-793  The National Police Reserve and the Self-Defense Forces
+    jp-790  Red Purge
+    jp-791  Dodge Line
+    jp-792  special procurements
+    jp-793  National Police Reserve
     jp-794  Treaty of San Francisco
     jp-795  Treaty of Mutual Cooperation and Security
-    jp-796  Repatriation and the returnees
-    jp-797  Postwar hunger and the black market
-    jp-798  Hiroshima and Nagasaki after 1945
-    jp-799  Hibakusha
-    jp-800  What the Occupation changed and what it left
+    jp-796  hikiagesha
+    jp-797  yami-ichi
+    jp-798  Atomic Bomb Casualty Commission
+    jp-799  hibakusha
+    jp-800  San Francisco System
 
 ### The economic miracle — `jp-miracle`
 
