@@ -209,6 +209,9 @@
         picture.
      gr-968 (Greek temple): the Greek temple and its sanctuary as a table, the naos to Stymphalos; Athens in gold with Stymphalos;
         the 960px picture.
+     gr-977 (oracle): Greek oracles and how they worked as a table, Delphi to the stories told of it, with source 9 cited at last;
+        the 100th day in numerals; Greece, birds, truth and Libya link nothing (Herodotus's Libya is not the modern country); Dodona
+        in gold with Delphi, Oropos, Claros and Didyma; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1181,6 +1184,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const tplMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-968's map names Athens and Stymphalos", ["Athens", "Stymphalos"].every((x) => tplMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(tplMap));
+  await open("gr-977");
+  const orc = await facts();
+  check("gr-977 has Greek oracles and how they worked, Delphi first and the stories last", orc.label === "Greek oracles and how they worked" && orc.rows.length === 8 && orc.rows[0][0] === "Delphi" && orc.rows[7][0] === "Stories of Delphi" && orc.cellFn >= 10 && !orc.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(orc.rows.map((r) => r[0])));
+  check("gr-977's Greece, birds, truth and Libya link nothing", !orc.links.concat(orc.cellLinks).some((x) => /=(Greece|Bird|Truth|Libya)$/.test(x)), JSON.stringify(orc.links));
+  check("gr-977's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Dodona-Greece-April-2008-107/.test(orc.img), orc.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const orcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-977's map names Dodona, Delphi, Oropos, Claros and Didyma", ["Dodona", "Delphi", "Oropos", "Claros", "Didyma"].every((x) => orcMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(orcMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
