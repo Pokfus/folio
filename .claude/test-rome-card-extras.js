@@ -174,6 +174,7 @@
      rm-832 Roman villa: writers table, Oplontis pool
      rm-872 amphitheatre: record table, arenas map, Pompeii
      rm-876 chariot racing: history table, Lyon mosaic, circuses map
+     rm-888 panem et circenses: voices table, Claudius quote, Gérôme
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1748,6 +1749,11 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const chr876Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-876 map marks Rome and three provincial circuses", ["Rome", "Arles", "Colchester", "Lyon"].every((x) => chr876Map.includes(x)), JSON.stringify(chr876Map));
+  await open("rm-888");
+  const pec888 = await facts();
+  check("rm-888 sets out bread and games voice by voice", pec888.label === "Bread and games, voice by voice" && pec888.rows.length === 5 && /corn dole/.test(pec888.rows[1][1]), JSON.stringify(pec888.rows));
+  check("rm-888 quotes Suetonius on corn and spectacles together", /largesses of corn/.test(pec888.quote || "") && /spectacles/.test(pec888.quote || ""), pec888.quote);
+  check("rm-888 shows Gérôme's Pollice Verso and no modern Greece", /Pollice_Verso/.test(pec888.img || "") && !/=Greece"/.test(JSON.stringify(pec888.links)), pec888.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
