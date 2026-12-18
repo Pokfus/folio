@@ -83,6 +83,7 @@
      rm-124 (Gallic sack of Rome): four tellings side by side; the Allia, Veii and Caere on the map; Spence's Papirius and Livy 5.41;
      rm-126 (geese of the Capitol): the geese in Roman memory as a table; Veii and Ardea on the map;
      rm-138 (Via Appia): the road stage by stage as a table; the road traced from Itiner-e with its towns; a 960px photograph of its paving;
+     rm-164 (Pyrrhus of Epirus): his life from birth to Argos as a table; Dodona, his battles, Syracuse and Argos on the map;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -924,6 +925,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const apaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-138's map traces the road and marks Rome, Bovillae, Capua, Venusia, Tarentum and Brundisium", ["Via Appia", "Rome", "Bovillae", "Capua", "Venusia", "Tarentum", "Brundisium"].every((x) => apaMap.includes(x)) && await page.evaluate(() => !!document.querySelector(".card-loc [data-map-routes]")), JSON.stringify(apaMap));
+  await open("rm-164");
+  const Pyr = await facts();
+  check("rm-164 has his life from birth to Argos", Pyr.label === "His life, from Epirus to Argos" && Pyr.rows.length === 8 && Pyr.rows[0][0] === "319 or 318 BCE" && /^born/.test(Pyr.rows[0][1]) && Pyr.rows[3][0] === "280 BCE" && Pyr.rows[7][0] === "272 BCE" && Pyr.cellFn >= 10, JSON.stringify(Pyr.rows.map((r) => r[0])));
+  check("rm-164's table links Demetrius, Ipsus, Heraclea, Asculum and Beneventum", ["Demetrius_I_Poliorcetes", "Battle_of_Ipsus", "Battle_of_Heraclea", "Battle_of_Asculum", "Battle_of_Beneventum_(275_BC)"].every((k) => Pyr.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Pyr.cellLinks));
+  check("rm-164's Milo is not Cicero's Milo and its Sicilian campaign not 1943's", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Titus_Annius_Milo|Allied_invasion_of_Sicily|Horse|Libya|Roman_Italy)$/.test(s.dataset.k))));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const pyrMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-164's map marks Dodona, Rome, Tarentum, Heraclea, Asculum, Beneventum, Syracuse and Argos", ["Dodona", "Rome", "Tarentum", "Heraclea", "Asculum", "Beneventum", "Syracuse", "Argos"].every((x) => pyrMap.includes(x)), JSON.stringify(pyrMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

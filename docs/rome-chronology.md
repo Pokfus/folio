@@ -971,6 +971,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Cincinnatus: born (a later reckoning) / suffect consul / a candidate for the decemvirate | c. 519 BCE / 460 BCE / 450 BCE (tradition) | `rm-108` |
 | the dictatorship: first plebeian / Fabius Maximus after Trasimene | 356 BCE / 217 BCE | `rm-109` |
 | Manlius's house razed / the temple of Juno Moneta vowed / dedicated / the mint perhaps set up in it | 384 BCE / 345 BCE / 1 June 344 BCE / perhaps 269 BCE | `rm-126` |
+| Pyrrhus: at Ipsus / king of Epirus / Heraclea / Asculum / in Sicily | 301 BCE / 295 BCE / 280 BCE / 279 BCE / 278 – 276 BCE | `rm-164` |
 
 ## Chronology pins
 
