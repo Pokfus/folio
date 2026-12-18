@@ -34,6 +34,9 @@ const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..");
 const MAIN = path.join(ROOT, "glossary.js");
 const EXTRA = path.join(ROOT, "glossary-extra.js");
+/* The citations' own lazy file (2026-12-18). glossary-extra.js passed 25 MiB, Cloudflare Pages' limit for one file, and
+   every deploy failed in silence for 16 hours; GLOSSARY_SOURCES (~11 MB) moved here, onto the same queue and the same bundle. */
+const SOURCES = path.join(ROOT, "glossary-sources.js");
 /* The keys the lazy file stages. GLOSSARY is the texts of the eager table's keys; the other two
    are whole tables that the eager file no longer carries at all. */
 const EXTRA_KEYS = ["GLOSSARY", "GLOSSARY_IMAGES", "GLOSSARY_SOURCES"];
@@ -45,7 +48,7 @@ function loadGlossary(win) {
   const w = win || {};
   vm.runInNewContext(fs.readFileSync(MAIN, "utf8"), { window: w }, { timeout: 30000 });
   if (fs.existsSync(EXTRA)) {
-    vm.runInNewContext(fs.readFileSync(EXTRA, "utf8"), { window: w }, { timeout: 30000 });
+    for (const f of [EXTRA, SOURCES]) if (fs.existsSync(f)) vm.runInNewContext(fs.readFileSync(f, "utf8"), { window: w }, { timeout: 30000 });
     for (const inc of w.GLOSSARY_EXTRA_IN || []) {
       // a text for a key glossary.js no longer carries is a RETIRED term and stays retired: the eager
       // file decides what a term is, exactly as data.js decides what a card is
@@ -82,10 +85,11 @@ const REJOIN_TAIL = `
    ============================================================================ */
 try {
   if (typeof require === "function" && typeof __dirname === "string" && typeof document === "undefined") {
-    var _fs = require("fs"), _p = require("path"), _f = _p.join(__dirname, "glossary-extra.js");
-    if (_fs.existsSync(_f)) {
+    var _fs = require("fs"), _p = require("path");
+    if (_fs.existsSync(_p.join(__dirname, "glossary-extra.js"))) {
       var _w = { GLOSSARY_EXTRA_IN: [] };
-      new Function("window", _fs.readFileSync(_f, "utf8"))(_w);
+      // two files since 2026-12-18: the citations moved to glossary-sources.js, because one file over 25 MiB fails the Cloudflare Pages deploy
+      ["glossary-extra.js", "glossary-sources.js"].forEach(function (n) { var _f = _p.join(__dirname, n); if (_fs.existsSync(_f)) new Function("window", _fs.readFileSync(_f, "utf8"))(_w); });
       _w.GLOSSARY_EXTRA_IN.forEach(function (inc) {
         var G = window.GLOSSARY || {}, T = inc.GLOSSARY || {};
         // texts for the keys this file carries — a key it has dropped is a retired term and stays out
@@ -131,7 +135,8 @@ function serializeExtra(win) {
  * 2026; the definitions were 87% of what remained and followed in Oct 2026. None of the three is
  * read until a glossary popup OPENS, the glossary page or the search is used, or a game shows a
  * term's note. glossary.js keeps every KEY (with an empty text), which is what the auto-linker and
- * \`k in window.GLOSSARY\` need at boot. All three are fetched by the \`glossExtra\` data bundle:
+ * \`k in window.GLOSSARY\` need at boot. The CITATIONS live in glossary-sources.js beside it (2026-12-18:
+ * one file over 25 MiB fails the Cloudflare Pages deploy). All three are fetched by the \`glossExtra\` data bundle:
  * warmed at idle after boot, and awaited by openGlossWin and the pages for the reader who gets
  * there before the warm lands.
  *
@@ -148,8 +153,25 @@ function serializeExtra(win) {
 (function () {
   var GLOSSARY = ${ob(win.GLOSSARY || {})};
   var GLOSSARY_IMAGES = ${ob(win.GLOSSARY_IMAGES || {})};
+  (window.GLOSSARY_EXTRA_IN = window.GLOSSARY_EXTRA_IN || []).push({ GLOSSARY: GLOSSARY, GLOSSARY_IMAGES: GLOSSARY_IMAGES });
+})();
+`;
+}
+
+/* glossary-sources.js — the citations, the second file of the \`glossExtra\` bundle (2026-12-18). Kept in step with
+   app.js's serializeGlossarySources by hand. */
+function serializeSources(win) {
+  const ob = (o) => "{\n" + Object.keys(o).map((k) => JSON.stringify(k) + ": " + JSON.stringify(o[k])).join(",\n") + "\n}";
+  return `/* The glossary's CITATIONS — the second file of the lazy \`glossExtra\` bundle, beside glossary-extra.js.
+ *
+ * WHY A SECOND FILE (2026-12-18). glossary-extra.js passed 25 MiB, Cloudflare Pages' limit for a single
+ * file, and every deploy failed until it was split. It stages onto the same queue (GLOSSARY_EXTRA_IN) for
+ * the same reason glossary-extra.js does — see that file's head; glossExtraIngest drains both.
+ *
+ * GENERATED — do not hand-edit. Written by .claude/gloss-io.js and app.js's serializeGlossarySources. */
+(function () {
   var GLOSSARY_SOURCES = ${ob(win.GLOSSARY_SOURCES || {})};
-  (window.GLOSSARY_EXTRA_IN = window.GLOSSARY_EXTRA_IN || []).push({ GLOSSARY: GLOSSARY, GLOSSARY_IMAGES: GLOSSARY_IMAGES, GLOSSARY_SOURCES: GLOSSARY_SOURCES });
+  (window.GLOSSARY_EXTRA_IN = window.GLOSSARY_EXTRA_IN || []).push({ GLOSSARY_SOURCES: GLOSSARY_SOURCES });
 })();
 `;
 }
@@ -176,6 +198,7 @@ function writeGlossary(win, mainText) {
   if (main.indexOf(TAIL_MARK) < 0) main = main.replace(/\s*$/, "\n") + REJOIN_TAIL;
   fs.writeFileSync(MAIN, main);
   fs.writeFileSync(EXTRA, serializeExtra(win));
+  fs.writeFileSync(SOURCES, serializeSources(win));
 }
 
-module.exports = { loadGlossary, writeGlossary, serializeExtra, blankDefs, EXTRA_KEYS, BLOCK_KEYS, REJOIN_TAIL, TAIL_MARK, MAIN, EXTRA, ROOT };
+module.exports = { loadGlossary, writeGlossary, serializeExtra, serializeSources, SOURCES, blankDefs, EXTRA_KEYS, BLOCK_KEYS, REJOIN_TAIL, TAIL_MARK, MAIN, EXTRA, ROOT };

@@ -83,8 +83,8 @@ function load(rel) {
 
 /* ---------- the glossary, and the two completeness claims that ride on its total ---------- */
 {
-  const w = fresh(); load("glossary.js"); load("glossary-extra.js");
-  const extra = (w.GLOSSARY_EXTRA_IN || [])[0] || {};
+  const w = fresh(); load("glossary.js"); load("glossary-extra.js"); load("glossary-sources.js");
+  const extra = Object.assign({}, ...(w.GLOSSARY_EXTRA_IN || []));
   const terms = Object.keys(w.GLOSSARY || {}).length;
   const cited = Object.keys(extra.GLOSSARY_SOURCES || w.GLOSSARY_SOURCES || {}).length;
   claim("glossary terms (citation pass)", find(/all (\d[\d,]*) terms are cited and at the bar/, "n"), terms);

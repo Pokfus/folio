@@ -105,7 +105,7 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
   (`loadCards`/`writeCards`); a helper that evaluates `data.js` alone sees empty abstracts and does not
   fail. `writeCards` ignores tree edits — edit `COLLECTION_TREE` as text.
 - `glossary.js` + `glossary-extra.js` — the glossary, split the same way: `glossary.js` holds every KEY (with
-  an empty text) plus dates, aliases, tags; `glossary-extra.js` the definitions, citations and pictures. Ask
+  an empty text) plus dates, aliases, tags; `glossary-extra.js` the definitions and pictures, `glossary-sources.js` the citations (split 2026-12-18: **Cloudflare Pages refuses any one file over 25 MiB and the whole deploy fails** — CI's size step and `build.sh` now say so). Ask
   `k in window.GLOSSARY`, never whether its text is truthy. Go through `.claude/gloss-io.js`.
 - `artefacts.js` + `artefacts-extra.js` — the Reliquary pool; go through `.claude/artefact-io.js`.
 - `countries.js` (Find it's country descriptions, bundle `atlas2prose`; `country-stats.js`, `country-spans.js` and `country-sources.js` are read by nothing since 2026-10-19), `rivers.js`, `rivers/` (a river locator's own river) — map data,
