@@ -256,6 +256,8 @@
         Abdera and Athens; the 960px picture of the Clazomenae coins.
      gr-253 (Spartan women): the women in the sources as a table; a plain map, Sparta with Olympia and Thebes; the four-horse
         chariot is not a Horse; the 960px running girl.
+     gr-254 (Spartan austerity): the ideal and the reality as a table; a number section for Plataea where there was none;
+        Pausanias the regent, not the travel writer; a plain map, Sparta with Plataea and Halieis; the 960px Laconian cup.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1428,6 +1430,16 @@ const srv = http.createServer((rq, rs) => {
   check("gr-253's picture is the 960px thumbnail of the running girl", /upload\.wikimedia\.org\/.*\/960px-Spartan_running_girl_%28cropped%29\.jpg/.test(sptw.img), sptw.img);
   const sptwLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-253"); return c && c.locator; });
   check("gr-253's map is plain, Sparta with Olympia and Thebes", sptwLoc && sptwLoc.plain === true && sptwLoc.name === "Sparta" && ["Olympia", "Thebes"].every((n) => sptwLoc.also.some((a) => a.name === n)), JSON.stringify(sptwLoc));
+  await open("gr-254");
+  const ausy = await facts();
+  check("gr-254 has Spartan austerity, ideal and reality, plain dress first and a later image last", ausy.label === "Spartan austerity, ideal and reality" && ausy.rows.length === 8 && ausy.rows[0][0] === "Plain dress" && ausy.rows[7][0] === "A later image" && ausy.cellFn >= 8 && !ausy.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(ausy.rows.map((r) => r[0])));
+  check("…with Thucydides, Lycurgus, the battle of Plataea and Pausanias the regent linked in its cells", ["Thucydides", "Lycurgus", "Battle_of_Plataea", "Pausanias_the_regent"].every((k) => ausy.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ausy.cellLinks));
+  check("gr-254's Pausanias is the regent and its Plataea the battle, in the background too", ausy.links.includes("Pausanias=Pausanias_the_regent") && ausy.links.includes("Plataea=Battle_of_Plataea") && !ausy.links.some((x) => /=Pausanias$/.test(x)), JSON.stringify(ausy.links));
+  check("gr-254's silver, gold and bronze link nothing", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Silver|Gold|Bronze)$/.test(s.dataset.k))));
+  check("gr-254's number section is Plataea, 479 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Plataea" && /479/.test(document.querySelector("#cpgBack .dt .dt-v").textContent)));
+  check("gr-254's picture is the 960px thumbnail of the Laconian banquet cup", /upload\.wikimedia\.org\/.*\/960px-Banqueters_Louvre_E667\.jpg/.test(ausy.img), ausy.img);
+  const ausyLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-254"); return c && c.locator; });
+  check("gr-254's map is plain, Sparta with Plataea and Halieis", ausyLoc && ausyLoc.plain === true && ausyLoc.name === "Sparta" && ["Plataea", "Halieis"].every((n) => ausyLoc.also.some((a) => a.name === n)), JSON.stringify(ausyLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
