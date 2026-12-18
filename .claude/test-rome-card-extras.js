@@ -87,6 +87,7 @@
      rm-167 (Pyrrhic victory): the remark in three writers as a table; Heraclea and Asculum on the map; a gold stater of Pyrrhus;
      rm-176 (Roman triumph): Paullus's three days as a table; Pydna and Samothrace on the map; the 960px Arch of Titus relief;
      rm-180 (Roman Italy): Augustus's 11 regions as a table; Rhegium, Ariminum and Corfinium on the map; a map of Augustan Italy;
+     rm-182 (Carthaginian empire): its wars for Sicily as a table; Carthage shaded on the borders of 264 BCE, with Lilybaeum, Himera and Syracuse;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -965,6 +966,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const itMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-180's map marks Rhegium, Ariminum, Corfinium and Rome", ["Rhegium", "Ariminum", "Corfinium", "Rome"].every((x) => itMap.includes(x)), JSON.stringify(itMap));
+  await open("rm-182");
+  const CeV = await facts();
+  check("rm-182 sets out Carthage's wars for Sicily, c. 550 to 241 BCE", CeV.label === "Carthage’s wars for Sicily" && CeV.rows.length === 8 && CeV.rows[0][0] === "c. 550 BCE" && CeV.rows[7][0] === "241 BCE" && /Himera/.test(CeV.rows[2][1]) && CeV.cellFn >= 8, JSON.stringify(CeV.rows.map((r) => r[0])));
+  check("rm-182 links Spain to Hispania; no modern Libya or Spain, Hamilcar Barca, Hannibal or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ks.includes("Hispania") && ks.includes("Gelon") && !ks.some((k) => ["Libya", "Spain", "Treaty", "Hamilcar_Barca", "Hannibal", "Roman_Italy"].includes(k)); }), JSON.stringify(CeV.cellLinks));
+  check("rm-182's picture is the 960px Reclus plate", /\/960px-D421-_Empire_Carthaginois/.test(CeV.img), CeV.img);
+  check("rm-182 shades Carthage on the borders of 264 BCE", await page.evaluate(() => /Borders of 264 BCE/.test(document.querySelector("#cpgBack").textContent)));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const ceMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-182's map marks Carthage, Lilybaeum, Himera and Syracuse", ["Carthage", "Lilybaeum", "Himera", "Syracuse"].every((x) => ceMap.includes(x)), JSON.stringify(ceMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
