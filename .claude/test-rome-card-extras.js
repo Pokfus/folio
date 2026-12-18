@@ -141,6 +141,7 @@
      rm-498 Forum of Trajan: front-to-back table, dedication-only number section, map
      rm-503 Hadrian: life and travels, the right Caesar, travels map
      rm-508 Pantheon: through time, dates-only number section, marble map
+     rm-520 Meditations: notes to print, whole Rusticus passage, Carnuntum map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1439,7 +1440,7 @@ const srv = http.createServer((rq, rs) => {
   await open("rm-494");
   const TrV = await facts();
   check("rm-494 life table", TrV.label === "Trajan's life" && TrV.rows.length === 8 && /^18 September 53/.test(TrV.rows[0][0]) && /province/.test(TrV.rows[4][1]) && /Selinus/.test(TrV.rows[7][1]) && TrV.cellFn >= 12, JSON.stringify(TrV.rows.map((r) => r[0])));
-  check("rm-494 links", TrV.links.includes("Upper Germany=Germania_Superior") && !TrV.links.some((x) => /=(Selinus|Germany)$/.test(x)) && !JSON.stringify(TrV.cellLinks).includes('"Selinus"') && JSON.stringify(TrV.cellLinks).includes("Sarmizegetusa_Regia"), JSON.stringify([TrV.links, TrV.cellLinks]));
+  check("rm-494 links", TrV.links.includes("Upper Germany=Germania_Superior") && !TrV.links.some((x) => /=(Selinus|Germany)$/.test(x)) && !/=Selinus"/.test(JSON.stringify(TrV.cellLinks)) && JSON.stringify(TrV.cellLinks).includes("Sarmizegetusa_Regia"), JSON.stringify([TrV.links, TrV.cellLinks]));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const trMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-494 map marks Italica, Selinus, Rome, Sarmizegetusa and Ctesiphon", ["Italica", "Selinus", "Rome", "Sarmizegetusa", "Ctesiphon"].every((x) => trMap.includes(x)), JSON.stringify(trMap));
@@ -1476,6 +1477,13 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const paMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-508 map marks the Pantheon, Rome and Mount Pentelicus", ["Pantheon", "Rome", "Mount Pentelicus"].every((x) => paMap.includes(x)), JSON.stringify(paMap));
+  await open("rm-520");
+  const MeV = await facts();
+  check("rm-520 traces the notes to print", MeV.label === "From the emperor's notes to print" && MeV.rows.length === 5 && /Carnuntum/.test(MeV.rows[0][1]) && /^1558/.test(MeV.rows[3][0]) && /^1634/.test(MeV.rows[4][0]), JSON.stringify(MeV.rows.map((r) => r[0])));
+  check("rm-520 quotes one whole passage and links neither the Palatine Hill nor Vatican City", MeV.quote && !/…/.test(MeV.quote) && /Sinuessa/.test(MeV.quote) && !MeV.links.some((x) => /=(Palatine_Hill|Vatican_City)$/.test(x)), JSON.stringify([MeV.quote, MeV.links]));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const meMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-520 map marks Carnuntum and Rome", ["Carnuntum", "Rome"].every((x) => meMap.includes(x)), JSON.stringify(meMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
