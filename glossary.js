@@ -16472,7 +16472,17 @@ window.GLOSSARY = {
 "1971_Okinawa_Reversion_Agreement": "",
 "United_States_Forces_Japan": "",
 "Futenma_relocation_dispute": "",
-"Ryukyuans": ""
+"Ryukyuans": "",
+"Haruki_Murakami": "",
+"Shintaishi": "",
+"Shingeki": "",
+"Cinema_of_Japan": "",
+"Akira_Kurosawa": "",
+"Yasujirō_Ozu": "",
+"Anime": "",
+"Hayao_Miyazaki": "",
+"Manga": "",
+"Japanese_architecture": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24228,7 +24238,16 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Island-wide_struggle": "1956–1958",
 "1971_Okinawa_Reversion_Agreement": "1971",
 "United_States_Forces_Japan": "1957–",
-"Futenma_relocation_dispute": "1996–"
+"Futenma_relocation_dispute": "1996–",
+"Haruki_Murakami": "1949–",
+"Shintaishi": "1882–1910s",
+"Shingeki": "1909–",
+"Cinema_of_Japan": "1897–",
+"Akira_Kurosawa": "1910–1998",
+"Yasujirō_Ozu": "1903–1963",
+"Anime": "1917–",
+"Hayao_Miyazaki": "1941–",
+"Manga": "1814–"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35553,7 +35572,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "1971_Okinawa_Reversion_Agreement": ["Okinawa Reversion Agreement","Reversion of Okinawa","Okinawa reversion"],
 "United_States_Forces_Japan": ["USFJ"],
 "Futenma_relocation_dispute": ["Futenma relocation","Futenma base relocation"],
-"Ryukyuans": ["Uchinānchu","Uchinanchu","Uchinaanchu","Ryukyuan people"]
+"Ryukyuans": ["Uchinānchu","Uchinanchu","Uchinaanchu","Ryukyuan people"],
+"Haruki_Murakami": ["Murakami Haruki"],
+"Shintaishi": ["shintaishi","new-style poetry"],
+"Shingeki": ["shingeki"],
+"Cinema_of_Japan": ["cinema of Japan","Japanese cinema","Japanese film"],
+"Akira_Kurosawa": ["Kurosawa Akira"],
+"Yasujirō_Ozu": ["Yasujiro Ozu","Ozu Yasujirō","Ozu Yasujiro"],
+"Anime": ["anime"],
+"Hayao_Miyazaki": ["Miyazaki Hayao"],
+"Manga": ["manga"],
+"Japanese_architecture": ["Japanese architecture"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52387,7 +52416,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "1971_Okinawa_Reversion_Agreement": ["text","treaty","japan","okinawa","united states"],
 "United_States_Forces_Japan": ["institution","military","japan","united states","security"],
 "Futenma_relocation_dispute": ["event","military","japan","okinawa","united states"],
-"Ryukyuans": ["people","japan","okinawa","ryukyu","indigenous"]
+"Ryukyuans": ["people","japan","okinawa","ryukyu","indigenous"],
+"Haruki_Murakami": ["person","literature","japan","culture"],
+"Shintaishi": ["culture","literature","poetry","japan"],
+"Shingeki": ["culture","theatre","art","japan"],
+"Cinema_of_Japan": ["industry","film","art","japan"],
+"Akira_Kurosawa": ["person","film","art","japan"],
+"Yasujirō_Ozu": ["person","film","art","japan"],
+"Anime": ["industry","art","film","japan"],
+"Hayao_Miyazaki": ["person","film","art","japan"],
+"Manga": ["culture","art","japan"],
+"Japanese_architecture": ["culture","architecture","japan"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

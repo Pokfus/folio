@@ -1485,8 +1485,8 @@ that comes to hand.
     jp-979  Yukio Mishima
     jp-980  Ōe Kenzaburō
     jp-981  Haruki Murakami
-    jp-982  Japanese poetry in the modern age
-    jp-983  Modern Japanese theatre
+    jp-982  shintaishi
+    jp-983  shingeki
     jp-984  Cinema of Japan
     jp-985  Akira Kurosawa
     jp-986  Yasujirō Ozu
