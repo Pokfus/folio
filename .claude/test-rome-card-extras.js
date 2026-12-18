@@ -94,6 +94,7 @@
      rm-212 (war elephant): six battles as a table; Heraclea to Raphia on the map; a Carthaginian elephant shekel;
      rm-218 (Battle of Cannae): the toll in Polybius and Livy as a table; the year alone in the number section; Canusium, Venusia, Tarentum and Capua round Cannae;
      rm-220 (Rome after Cannae): the emergency measures as a table; Rome with Cannae, Canusium, Venusia and Delphi;
+     rm-224 (Scipio Africanus): a life table from his birth; his birth, Zama and death now in the background; Rome to Zama on the map;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1038,6 +1039,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const rcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-220's map marks Rome, Cannae, Canusium, Venusia and Delphi", ["Rome", "Cannae", "Canusium", "Venusia", "Delphi"].every((x) => rcMap.includes(x)), JSON.stringify(rcMap));
+  await open("rm-224");
+  const ScV = await facts();
+  check("rm-224's life table runs from his birth at Rome to his death at Liternum", ScV.label === "His life" && ScV.rows.length === 9 && ScV.rows[0][0] === "c. 235 BCE" && /born at Rome/.test(ScV.rows[0][1]) && ScV.rows[8][0] === "c. 183 BCE" && /Liternum/.test(ScV.rows[8][1]) && ScV.cellFn >= 9, JSON.stringify(ScV.rows.map((r) => r[0])));
+  check("rm-224's number section and background agree on his birth, Zama and death", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent, a = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return /c\. 235 BCE/.test(t) && ["235", "202", "183"].every((y) => a.includes(y)); }));
+  check("rm-224 links New Carthage's capture, Ilipa, Zama and Hispania; not modern Spain", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Capture_of_New_Carthage", "Battle_of_Ilipa", "Battle_of_Zama", "Hispania"].every((k) => ks.includes(k)) && !ks.includes("Spain"); }), JSON.stringify(ScV.cellLinks));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const scMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-224's map marks Rome, Liternum, New Carthage, Ilipa and Zama", ["Rome", "Liternum", "New Carthage", "Ilipa", "Zama"].every((x) => scMap.includes(x)), JSON.stringify(scMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

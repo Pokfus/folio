@@ -976,6 +976,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | First Punic War: Hiero's peace / Acragas / Mylae / Ecnomus / Regulus taken / Drepana | 263 / 261 / 260 / 256 / 255 / 249 BCE (Livius) | `rm-186` |
 | Second Punic War: Alps / Trasimene / Cannae / march on Rome / Metaurus / Spain won / Africa invaded / Zama | 218 / 217 / 216 / 211 / 207 / 206 / 204 / 202 BCE (Dickinson College Commentaries) | `rm-209` |
 | war elephants at the Metaurus | 207 BCE (Hallward, "the crisis of 207") | `rm-212` |
+| Scipio Africanus: born / New Carthage / Ilipa / Africa / Zama / died | c. 235 / 209 / 207 or 206 / 204 / 202 / c. 183 BCE (Liddell Hart, Hallward) | `rm-224` |
 
 ## Chronology pins
 
@@ -1195,7 +1196,7 @@ rm-220: 216
 rm-221: 216; 211
 rm-222: 213; 212
 rm-223: 218; 211
-rm-224: 210; 201
+rm-224: 235; 210; 201; 202; 183
 rm-225: 209
 rm-226: 206; 207
 rm-227: 208; 207
