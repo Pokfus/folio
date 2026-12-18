@@ -53,6 +53,8 @@
         on the range; Cannae, the Saepinum order and the 2016 earthquakes in the number section; the Gran Sasso as a 960px picture.
      rm-003 (Tiber): the river through Rome's history as a table; Monte Fumaiolo, Ostia and Portus as red dots along it; floods, the first
         aqueduct and the Claudian harbour in the number section; the Ponte Cestio as a 960px picture; Rome's Senate linked.
+     rm-022 (Etruscan civilisation): 12 cities by their Latin, Etruscan and modern names as a table and as red dots on the shaded land;
+        a Banditaccia tumulus as the 960px picture; Dionysius, Hiero and the Social War linked.
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -713,6 +715,17 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const tbm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-003's map marks Rome, Monte Fumaiolo, Ostia and Portus", ["Rome", "Monte Fumaiolo", "Ostia", "Portus"].every((x) => tbm.includes(x)), JSON.stringify(tbm));
+  await open("rm-022");
+  const Et = await facts();
+  check("rm-022 has Etruria's 12 cities by their three names, Veii to Faesulae", Et.label === "Etruria's cities, by their three names" && Et.rows.length === 12 && Et.rows[0][0] === "Veii" && Et.rows[11][0] === "Faesulae" && Et.rows[4][2] === "Orvieto", JSON.stringify(Et.rows.map((r) => r[0])));
+  check("rm-022's table links Veii, Caere, Tarquinia and Vulci", ["Veii", "Caere", "Tarquinia", "Vulci"].every((k) => Et.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Et.cellLinks));
+  check("rm-022 links Dionysius, Hiero and the Social War; Roman Italy, gene and colony link nothing", ["Dionysius=Dionysius_of_Halicarnassus", "Hiero=Hiero_I_of_Syracuse", "Social War=Social_War_(91–87_BCE)"].every((x) => Et.links.includes(x)) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Roman_Italy|Gene|Colony)$/.test(s.dataset.k))), JSON.stringify(Et.links));
+  check("rm-022 keeps Livy on the Tuscans' sway (5.33)", /sway of the Tuscans/.test(Et.quote), Et.quote.slice(0, 60));
+  check("rm-022's picture is the 960px Banditaccia tumulus", /\/960px-Tumulo_II_della_necropoli_della_Banditaccia/.test(Et.img), Et.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const etm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-022's map marks Rome, Veii, Caere, Tarquinii, Populonia and Faesulae", ["Rome", "Veii", "Caere", "Tarquinii", "Populonia", "Faesulae"].every((x) => etm.includes(x)), JSON.stringify(etm));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
