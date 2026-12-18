@@ -150,6 +150,7 @@
      rm-580 Edict of Milan: two toleration texts, Milan and Nicomedia
      rm-583 First Council of Nicaea: four matters, Vercelli drawing, four sees
      rm-584 Nicene Creed: 325 against the longer text, Rylands papyrus
+     rm-586 Constantinople: ancient voices, Gibbon quote, Troy and Rome
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1550,6 +1551,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const ncrMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-584 map marks Nicaea and Constantinople", ["Nicaea", "Constantinople"].every((x) => ncrMap.includes(x)), JSON.stringify(ncrMap));
+  await open("rm-586");
+  const CpC = await facts();
+  check("rm-586 sets five ancient voices side by side", CpC.label === "Ancient voices on the new city" && CpC.rows.length === 5 && /Troy/.test(CpC.rows[0][1]) && /New Rome/.test(CpC.rows[2][1]), JSON.stringify(CpC.rows));
+  check("rm-586 number section holds dates only", JSON.stringify(await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()))) === JSON.stringify(["Consecrated", "Dedicated", "Taken"]));
+  check("rm-586 quotes Gibbon on New Rome", CpC.quote && /Second or New Rome/.test(CpC.quote), CpC.quote);
+  check("rm-586 links the church historian Socrates", CpC.links.includes("Socrates=Socrates_of_Constantinople"), JSON.stringify(CpC.links));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const cpMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-586 map marks Constantinople, Troy and Rome", ["Constantinople", "Troy", "Rome"].every((x) => cpMap.includes(x)), JSON.stringify(cpMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
