@@ -149,6 +149,7 @@
      rm-566 Diocletian: reign table, the title Caesar, retirement map
      rm-580 Edict of Milan: two toleration texts, Milan and Nicomedia
      rm-583 First Council of Nicaea: four matters, Vercelli drawing, four sees
+     rm-584 Nicene Creed: 325 against the longer text, Rylands papyrus
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1541,6 +1542,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const ncMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-583 map marks Nicaea, Alexandria, Caesarea and Córdoba", ["Nicaea", "Alexandria", "Caesarea", "Córdoba"].every((x) => ncMap.includes(x)), JSON.stringify(ncMap));
+  await open("rm-584");
+  const NcrB = await facts();
+  check("rm-584 compares the creed of 325 with the longer text", NcrB.label === "The creed of 325 and the longer text" && NcrB.rows.length === 4 && /Holy Ghost/.test(NcrB.rows[2][1]) && /proceeds from the Father/.test(NcrB.rows[2][2]), JSON.stringify(NcrB.rows));
+  check("rm-584 links the church historian Socrates", NcrB.links.includes("Socrates=Socrates_of_Constantinople"), JSON.stringify(NcrB.links));
+  check("rm-584 shows the Rylands papyrus", /Rylands_Nicene_Creed_papyrus/.test(NcrB.img || ""), NcrB.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const ncrMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-584 map marks Nicaea and Constantinople", ["Nicaea", "Constantinople"].every((x) => ncrMap.includes(x)), JSON.stringify(ncrMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
