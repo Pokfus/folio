@@ -1304,16 +1304,16 @@ that comes to hand.
     jp-818  Expo ’70
     jp-819  salaryman
     jp-820  danchi
-    jp-821  Women in postwar Japan
-    jp-822  Postwar education and examination pressure
-    jp-823  Pollution-related diseases in Japan
+    jp-821  sengyō shufu
+    jp-822  examination hell
+    jp-823  Four Big Pollution Diseases of Japan
     jp-824  Minamata disease
-    jp-825  The environmental movement in Japan
-    jp-826  The Japanese student movement of the 1960s
-    jp-827  The Japanese New Left
-    jp-828  Treaty on Basic Relations between Japan and South Korea
-    jp-829  The 1973 oil crisis and the end of high growth
-    jp-830  What the miracle actually was
+    jp-825  Pollution Diet
+    jp-826  Zenkyōtō
+    jp-827  Japanese New Left
+    jp-828  Treaty on Basic Relations between Japan and the Republic of Korea
+    jp-829  1973 oil crisis
+    jp-830  catch-up growth
 
 ### Japan since 1973 — `jp-contemporary`
 
@@ -1339,14 +1339,14 @@ that comes to hand.
     jp-850  Aum Shinrikyo
     jp-851  2011 Tōhoku earthquake and tsunami
     jp-852  Fukushima nuclear accident
-    jp-853  Nuclear power in Japan after Fukushima
-    jp-854  Ageing and population decline in Japan
-    jp-855  Immigration and foreign workers in Japan
+    jp-853  Nuclear Regulation Authority
+    jp-854  shōshi kōreika
+    jp-855  Technical Intern Training Program
     jp-856  Zainichi Koreans
-    jp-857  Gender and work in contemporary Japan
-    jp-858  The export of Japanese popular culture
-    jp-859  Japan's place in East Asia today
-    jp-860  Japan in the twenty-first century
+    jp-857  Equal Employment Opportunity Law
+    jp-858  Cool Japan
+    jp-859  Free and Open Indo-Pacific
+    jp-860  Reiwa era
 
 ### The war in Japanese memory — `jp-memory`
 

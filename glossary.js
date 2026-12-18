@@ -16377,7 +16377,27 @@ window.GLOSSARY = {
 "International_Peace_Cooperation_Law": "",
 "Kobe_earthquake": "",
 "Tokyo_subway_sarin_attack": "",
-"Aum_Shinrikyo": ""
+"Aum_Shinrikyo": "",
+"Sengyō_shufu": "",
+"Examination_hell": "",
+"Four_Big_Pollution_Diseases_of_Japan": "",
+"Minamata_disease": "",
+"Pollution_Diet": "",
+"Zenkyōtō": "",
+"New_Left_in_Japan": "",
+"Treaty_on_Basic_Relations_Between_Japan_and_the_Republic_of_Korea": "",
+"1973_oil_crisis": "",
+"Convergence_(economics)": "",
+"2011_Tōhoku_earthquake_and_tsunami": "",
+"Fukushima_nuclear_accident": "",
+"Nuclear_Regulation_Authority": "",
+"Aging_of_Japan": "",
+"Technical_Intern_Training_Program": "",
+"Koreans_in_Japan": "",
+"Equal_Employment_Opportunity_Law_(Japan)": "",
+"Cool_Japan": "",
+"Free_and_Open_Indo-Pacific": "",
+"Reiwa_era": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24092,7 +24112,19 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "International_Peace_Cooperation_Law": "1992",
 "Kobe_earthquake": "1995",
 "Tokyo_subway_sarin_attack": "1995",
-"Aum_Shinrikyo": "1984"
+"Aum_Shinrikyo": "1984",
+"Pollution_Diet": "1970",
+"Zenkyōtō": "1968–1969",
+"Treaty_on_Basic_Relations_Between_Japan_and_the_Republic_of_Korea": "1965",
+"1973_oil_crisis": "1973–1974",
+"2011_Tōhoku_earthquake_and_tsunami": "11 March 2011",
+"Fukushima_nuclear_accident": "from 11 March 2011",
+"Nuclear_Regulation_Authority": "from September 2012",
+"Technical_Intern_Training_Program": "from 1993",
+"Equal_Employment_Opportunity_Law_(Japan)": "1985",
+"Cool_Japan": "from about 2010",
+"Free_and_Open_Indo-Pacific": "from 2016",
+"Reiwa_era": "from 1 May 2019"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35326,7 +35358,27 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "International_Peace_Cooperation_Law": ["Act on Cooperation for United Nations Peacekeeping Operations and Other Operations","PKO Law","PKO Act","Peacekeeping Law"],
 "Kobe_earthquake": ["Great Hanshin earthquake","Great Hanshin-Awaji Earthquake","Hanshin-Awaji earthquake","1995 Kobe earthquake"],
 "Tokyo_subway_sarin_attack": ["Tokyo sarin attack","subway sarin attack","sarin gas attack on the Tokyo subway"],
-"Aum_Shinrikyo": ["Aum Shinrikyō"]
+"Aum_Shinrikyo": ["Aum Shinrikyō"],
+"Sengyō_shufu": ["sengyō shufu","sengyo shufu","professional housewife"],
+"Examination_hell": ["examination hell","exam hell","juken jigoku","juken sensō","juken senso"],
+"Four_Big_Pollution_Diseases_of_Japan": ["Four Big Pollution Diseases","four big pollution diseases","four major pollution diseases"],
+"Minamata_disease": ["Minamatabyō","Minamatabyo"],
+"Pollution_Diet": ["kōgai kokkai","kogai kokkai"],
+"Zenkyōtō": ["Zenkyoto","zengaku kyōtō kaigi","Zenkyōtō movement"],
+"New_Left_in_Japan": ["Japanese New Left","New Left (Japan)"],
+"Treaty_on_Basic_Relations_Between_Japan_and_the_Republic_of_Korea": ["Treaty on Basic Relations between Japan and the Republic of Korea","Japan–Korea Basic Treaty","Japan–South Korea Basic Treaty"],
+"1973_oil_crisis": ["first oil crisis","first oil shock","1973 oil shock","oil shock of 1973"],
+"Convergence_(economics)": ["catch-up growth","catch-up effect","convergence hypothesis","economic convergence"],
+"2011_Tōhoku_earthquake_and_tsunami": ["Great East Japan Earthquake","2011 Tohoku earthquake and tsunami","Tōhoku earthquake and tsunami","Tohoku earthquake and tsunami","Tōhoku earthquake","Tohoku earthquake","2011 Tōhoku earthquake"],
+"Fukushima_nuclear_accident": ["Fukushima Daiichi nuclear accident","Fukushima Daiichi nuclear disaster","Fukushima nuclear disaster","Fukushima disaster"],
+"Nuclear_Regulation_Authority": ["NRA","Nuclear Regulation Authority of Japan","Genshiryoku Kisei Iinkai"],
+"Aging_of_Japan": ["shōshi kōreika","shoshi koreika","ageing of Japan","Japan's ageing population","declining birthrate and ageing population"],
+"Technical_Intern_Training_Program": ["TITP","Technical Intern Training Programme","technical intern training","Ginō Jisshū Seido","Gino Jisshu Seido"],
+"Koreans_in_Japan": ["Zainichi Koreans","Zainichi","Zainichi Korean","Korean residents in Japan","Koreans in Japan"],
+"Equal_Employment_Opportunity_Law_(Japan)": ["Equal Employment Opportunity Law","Equal Employment Opportunity Act","EEOL","EEOA","Danjo Koyō Kikai Kintō Hō","Danjo Koyo Kikai Kinto Ho"],
+"Cool_Japan": ["Cool Japan Strategy","Cool Japan Fund","Kūru Japan","Kuru Japan"],
+"Free_and_Open_Indo-Pacific": ["FOIP","Free and Open Indo-Pacific vision","Free and Open Indo-Pacific strategy","Jiyū de Hirakareta Indo Taiheiyō"],
+"Reiwa_era": ["Reiwa","Reiwa period"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52062,7 +52114,27 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "International_Peace_Cooperation_Law": ["law","politics","japan","military","peacekeeping"],
 "Kobe_earthquake": ["event","disaster","earthquake","japan","history"],
 "Tokyo_subway_sarin_attack": ["event","terrorism","japan","history"],
-"Aum_Shinrikyo": ["religion","organisation","japan","terrorism","history"]
+"Aum_Shinrikyo": ["religion","organisation","japan","terrorism","history"],
+"Sengyō_shufu": ["practice","japan","women","family"],
+"Examination_hell": ["concept","japan","education","society"],
+"Four_Big_Pollution_Diseases_of_Japan": ["event","japan","environment","pollution","disease"],
+"Minamata_disease": ["disease","japan","environment","pollution"],
+"Pollution_Diet": ["event","japan","politics","environment"],
+"Zenkyōtō": ["institution","japan","protest","education"],
+"New_Left_in_Japan": ["institution","japan","politics","protest"],
+"Treaty_on_Basic_Relations_Between_Japan_and_the_Republic_of_Korea": ["text","japan","korea","diplomacy","treaty"],
+"1973_oil_crisis": ["event","economy","energy","history"],
+"Convergence_(economics)": ["concept","economics","economy","growth"],
+"2011_Tōhoku_earthquake_and_tsunami": ["event","disaster","japan","heisei"],
+"Fukushima_nuclear_accident": ["event","nuclear","disaster","japan","heisei"],
+"Nuclear_Regulation_Authority": ["institution","nuclear","japan","heisei","regulation"],
+"Aging_of_Japan": ["concept","population","japan","society","heisei"],
+"Technical_Intern_Training_Program": ["institution","immigration","labour","japan","heisei"],
+"Koreans_in_Japan": ["people","minority","japan","korea","showa"],
+"Equal_Employment_Opportunity_Law_(Japan)": ["text","law","labour","women","japan"],
+"Cool_Japan": ["concept","culture","economics","japan","heisei"],
+"Free_and_Open_Indo-Pacific": ["concept","diplomacy","politics","japan","heisei"],
+"Reiwa_era": ["era","history","japan","reiwa","monarchy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
