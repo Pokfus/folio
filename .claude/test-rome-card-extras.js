@@ -85,6 +85,7 @@
      rm-138 (Via Appia): the road stage by stage as a table; the road traced from Itiner-e with its towns; a 960px photograph of its paving;
      rm-164 (Pyrrhus of Epirus): his life from birth to Argos as a table; Dodona, his battles, Syracuse and Argos on the map;
      rm-167 (Pyrrhic victory): the remark in three writers as a table; Heraclea and Asculum on the map; a gold stater of Pyrrhus;
+     rm-176 (Roman triumph): Paullus's three days as a table; Pydna and Samothrace on the map; the 960px Arch of Titus relief;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -944,6 +945,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const pyvMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-167's map marks Heraclea, Asculum, Tarentum, Beneventum and Rome", ["Heraclea", "Asculum", "Tarentum", "Beneventum", "Rome"].every((x) => pyvMap.includes(x)), JSON.stringify(pyvMap));
+  await open("rm-176");
+  const TriV = await facts();
+  check("rm-176 sets out Paullus's three days from Plutarch", TriV.label === "The three days of Paullus’s triumph" && TriV.rows.length === 4 && /250 chariots/.test(TriV.rows[0][1]) && /120 oxen/.test(TriV.rows[2][1]) && /400 gold wreaths/.test(TriV.rows[3][1]) && TriV.cellFn >= 4, JSON.stringify(TriV.rows.map((r) => r[0])));
+  check("rm-176 links the Roman senate and Perseus", ["Roman_Senate", "Perseus_of_Macedon"].every((k) => [...TriV.cellLinks, ...TriV.absLinks || []].some((x) => x.endsWith("=" + k))) || await page.evaluate(() => [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k).filter((k) => k === "Roman_Senate" || k === "Perseus_of_Macedon").length >= 2), JSON.stringify(TriV.cellLinks));
+  check("rm-176 links no horse, gold, silver, Senate or Victorian era", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => ["Horse", "Gold", "Silver", "Senate", "Victorian_era"].includes(s.dataset.k))));
+  check("rm-176's picture is the 960px Arch of Titus relief", /\/960px-Carrying_off_the_Menorah/.test(TriV.img), TriV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const triMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-176's map marks Pydna, Samothrace and Rome", ["Pydna", "Samothrace", "Rome"].every((x) => triMap.includes(x)), JSON.stringify(triMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
