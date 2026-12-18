@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f42bfe68d2157f0","counts":{"terms":1811,"points":1575,"countries":236,"windows":2870,"faces":463,"years":118},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f317b2db56c009d1","counts":{"terms":1814,"points":1578,"countries":236,"windows":2873,"faces":463,"years":118},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -679,6 +679,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f42bfe68d2157f0","counts":
 "Izhevsk":"city:1159148141",
 "Izu_Islands":"reg:1730071283",
 "Izu_Province":"pl:q860928",
+"Izumo-taisha":"pl:q696362",
 "Jabal_al-Nour":"pl:q1033157",
 "Jackson_(Mississippi)":"city:1159150511",
 "Jaipur":"city:1159151423",
@@ -795,6 +796,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f42bfe68d2157f0","counts":
 "Kuk_Swamp":"pl:q1165562",
 "Kumamoto":"city:1159141101",
 "Kumamoto_Prefecture":"pl:q130308",
+"Kumemura":"pl:q2591805",
 "Kunlun_Mountains":"reg:1159104187",
 "Kunming":"city:1159151371",
 "Kurgan,_Kurgan_Oblast":"city:1159146527",
@@ -1439,6 +1441,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f42bfe68d2157f0","counts":
 "Shimonoseki":"pl:q203308",
 "Shizuoka_(city)":"city:1159141267",
 "Shuntian_Prefecture":"pl:q7334692",
+"Shuri_Castle":"pl:q907052",
 "Si_River":"pl:q1012627",
 "Siberia":"reg:1159104351",
 "Sibudu_Cave":"pl:q1322486",
@@ -2872,6 +2875,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f42bfe68d2157f0","counts":
 "Izhevsk":[53.23,56.85,"town",0,0,0],
 "Izu_Islands":[139.836,33.079,"island-group",0,0,0],
 "Izu_Province":[138.99,35.036,"region",0,0,0],
+"Izumo-taisha":[132.685,35.402,"site",0,0,0],
 "Jabal_al-Nour":[39.861,21.458,"mountain",0,0,0],
 "Jackson_(Mississippi)":[-90.185,32.299,"town",0,0,0],
 "Jain_temple":[71.794,21.483,"coord",0,0,0],
@@ -3069,6 +3073,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f42bfe68d2157f0","counts":
 "Kuki,_Saitama":[139.667,36.062,"coord",0,0,0],
 "Kumamoto":[130.701,32.801,"town",0,0,0],
 "Kumamoto_Prefecture":[130.741,32.79,"region",0,0,0],
+"Kumemura":[127.676,26.217,"town",0,0,0],
 "Kumhrar":[85.185,25.599,"coord",0,0,0],
 "Kungur_Ice_Cave":[57.006,57.441,"coord",0,0,0],
 "Kunlun_Mountains":[86.163,36.549,"range",0,0,0],
@@ -4082,6 +4087,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"0f42bfe68d2157f0","counts":
 "Shulgan-Tash_Cave":[57.064,53.044,"coord",0,0,0],
 "Shunet_El_Zebib":[31.919,26.185,"coord",0,0,0],
 "Shuntian_Prefecture":[116.391,39.905,"region",0,0,0],
+"Shuri_Castle":[127.72,26.217,"site",0,0,0],
 "Si_River":[116.654,35.225,"river",0,0,0],
 "Siberia":[113.324,61.169,"region",0,0,0],
 "Sibudu_Cave":[31.086,-29.523,"site",0,0,0],
