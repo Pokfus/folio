@@ -161,6 +161,7 @@
      rm-646 legionary: legionary against auxiliary, the Mainz relief
      rm-655 Roman navy: fleets table, fleet-bases map, the Mainz warship
      rm-657 gladius: swords table, Cannae and New Carthage, Mainz blades
+     rm-668 battering ram: rams table, four-place map, Assyrian relief
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1640,6 +1641,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const glSwordMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-657 map marks Cannae and New Carthage", ["Cannae", "New Carthage"].every((x) => glSwordMap.includes(x)), JSON.stringify(glSwordMap));
+  await open("rm-668");
+  const BrN = await facts();
+  check("rm-668 traces the ram through the sources", BrN.label === "Rams in the sources" && BrN.rows.length === 5 && /oxhide/.test(BrN.rows[2][1]) && /Jotapata/.test(BrN.rows[3][0]), JSON.stringify(BrN.rows));
+  check("rm-668 Greek no longer links modern Greece", !/=Greece"/.test(JSON.stringify(BrN.links)), JSON.stringify(BrN.links));
+  check("rm-668 shows the Assyrian ram relief", /Assyrian_battering_ram/.test(BrN.img || ""), BrN.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const brRamMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-668 map marks Jotapata, Cadiz, Tyre and Chalcedon", ["Jotapata", "Cadiz", "Tyre", "Chalcedon"].every((x) => brRamMap.includes(x)), JSON.stringify(brRamMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
