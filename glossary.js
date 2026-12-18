@@ -16493,7 +16493,8 @@ window.GLOSSARY = {
 "Japanese_cuisine": "",
 "Japanese_martial_arts": "",
 "Sumo": "",
-"Nihonjinron": ""
+"Nihonjinron": "",
+"Minos_Kalokairinos": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24258,7 +24259,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yasujirō_Ozu": "1903–1963",
 "Anime": "1917–",
 "Hayao_Miyazaki": "1941–",
-"Manga": "1814–"
+"Manga": "1814–",
+"Minos_Kalokairinos": "1843 – 1907"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35602,7 +35604,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Japanese_cuisine": ["washoku","Washoku","Japanese food"],
 "Japanese_martial_arts": ["budō","budo","Japanese martial art"],
 "Sumo": ["sumo","Sumō","sumō","sumo wrestling"],
-"Nihonjinron": ["nihonjinron","Nihonjin-ron"]
+"Nihonjinron": ["nihonjinron","Nihonjin-ron"],
+"Minos_Kalokairinos": ["Kalokairinos"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52457,7 +52460,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Japanese_cuisine": ["culture","food","history","japan"],
 "Japanese_martial_arts": ["practice","sport","history","japan"],
 "Sumo": ["practice","sport","history","japan"],
-"Nihonjinron": ["concept","history","japan","society","nationalism"]
+"Nihonjinron": ["concept","history","japan","society","nationalism"],
+"Minos_Kalokairinos": ["person","archaeology","history","greece","crete"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
