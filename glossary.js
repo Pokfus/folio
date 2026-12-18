@@ -16462,7 +16462,17 @@ window.GLOSSARY = {
 "Japanese_literature": "",
 "I-novel": "",
 "Yasunari_Kawabata": "",
-"Kenzaburō_Ōe": ""
+"Kenzaburō_Ōe": "",
+"Okinawan_language": "",
+"Ryukyuan_diaspora": "",
+"Sute-ishi": "",
+"Compulsory_group_suicides": "",
+"United_States_Civil_Administration_of_the_Ryukyu_Islands": "",
+"Island-wide_struggle": "",
+"1971_Okinawa_Reversion_Agreement": "",
+"United_States_Forces_Japan": "",
+"Futenma_relocation_dispute": "",
+"Ryukyuans": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24211,7 +24221,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Religious_Corporations_Law": "1951",
 "Jōyō_kanji": "1981",
 "Yasunari_Kawabata": "1899–1972",
-"Kenzaburō_Ōe": "1935–2023"
+"Kenzaburō_Ōe": "1935–2023",
+"Ryukyuan_diaspora": "1899–",
+"Compulsory_group_suicides": "1945",
+"United_States_Civil_Administration_of_the_Ryukyu_Islands": "1950–1972",
+"Island-wide_struggle": "1956–1958",
+"1971_Okinawa_Reversion_Agreement": "1971",
+"United_States_Forces_Japan": "1957–",
+"Futenma_relocation_dispute": "1996–"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35526,7 +35543,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Japanese_dialects": ["Japanese dialect"],
 "I-novel": ["I-novels","shishōsetsu","shishosetsu","watakushi shōsetsu","watakushi shosetsu"],
 "Yasunari_Kawabata": ["Kawabata Yasunari"],
-"Kenzaburō_Ōe": ["Ōe Kenzaburō","Oe Kenzaburo","Kenzaburo Oe","Kenzaburō Ōe"]
+"Kenzaburō_Ōe": ["Ōe Kenzaburō","Oe Kenzaburo","Kenzaburo Oe","Kenzaburō Ōe"],
+"Okinawan_language": ["Uchinaaguchi","Uchināguchi"],
+"Ryukyuan_diaspora": ["Okinawan diaspora","Ryukyuan diaspora"],
+"Sute-ishi": ["sute-ishi","sacrificial stone"],
+"Compulsory_group_suicides": ["shūdan jiketsu","shudan jiketsu","compulsory mass suicide","kyōsei shūdan shi"],
+"United_States_Civil_Administration_of_the_Ryukyu_Islands": ["USCAR","American occupation of Okinawa"],
+"Island-wide_struggle": ["shimagurumi tōsō","Shimagurumi tōsō","shimagurumi toso"],
+"1971_Okinawa_Reversion_Agreement": ["Okinawa Reversion Agreement","Reversion of Okinawa","Okinawa reversion"],
+"United_States_Forces_Japan": ["USFJ"],
+"Futenma_relocation_dispute": ["Futenma relocation","Futenma base relocation"],
+"Ryukyuans": ["Uchinānchu","Uchinanchu","Uchinaanchu","Ryukyuan people"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52350,7 +52377,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Japanese_literature": ["culture","literature","japan"],
 "I-novel": ["concept","literature","japan"],
 "Yasunari_Kawabata": ["person","literature","japan","20th century"],
-"Kenzaburō_Ōe": ["person","literature","japan","20th century"]
+"Kenzaburō_Ōe": ["person","literature","japan","20th century"],
+"Okinawan_language": ["concept","language","japan","okinawa","ryukyu"],
+"Ryukyuan_diaspora": ["people","migration","emigration","japan","okinawa"],
+"Sute-ishi": ["concept","memory","japan","okinawa","pacific war"],
+"Compulsory_group_suicides": ["event","pacific war","japan","okinawa","memory"],
+"United_States_Civil_Administration_of_the_Ryukyu_Islands": ["institution","occupation","japan","okinawa","united states"],
+"Island-wide_struggle": ["event","protest","japan","okinawa","occupation"],
+"1971_Okinawa_Reversion_Agreement": ["text","treaty","japan","okinawa","united states"],
+"United_States_Forces_Japan": ["institution","military","japan","united states","security"],
+"Futenma_relocation_dispute": ["event","military","japan","okinawa","united states"],
+"Ryukyuans": ["people","japan","okinawa","ryukyu","indigenous"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

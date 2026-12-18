@@ -1428,16 +1428,16 @@ that comes to hand.
     jp-928  Sanshin
     jp-929  Ryūkyū Disposition
     jp-930  Okinawa Prefecture
-    jp-931  The Okinawan language and the dialect placards
-    jp-932  Okinawan emigration
-    jp-933  Okinawa as a sacrifice for the mainland
-    jp-934  The compulsory group suicides
-    jp-935  The American occupation of Okinawa
-    jp-936  Land seizures and the Okinawan protest movement
-    jp-937  What reversion did not settle
-    jp-938  United States Forces Japan in Okinawa
-    jp-939  The Futenma relocation dispute
-    jp-940  Okinawan identity today
+    jp-931  Okinawan language
+    jp-932  Okinawan diaspora
+    jp-933  Sute-ishi
+    jp-934  Compulsory group suicides
+    jp-935  United States Civil Administration of the Ryukyu Islands
+    jp-936  Island-wide struggle
+    jp-937  Okinawa Reversion Agreement
+    jp-938  United States Forces Japan
+    jp-939  Futenma relocation dispute
+    jp-940  Uchinānchu
 
 ### Shinto, Buddhism and belief — `jp-religion`
 
