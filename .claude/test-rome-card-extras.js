@@ -114,6 +114,7 @@
      rm-348 (political violence): landmarks as a table; Rome and Bovillae; the death of Clodius;
      rm-352 (Vercingetorix): the rising as a table; Gergovia with Avaricum, Alesia and Rome;
      rm-353 (Alesia): Caesar's figures as a table; a new map of Alesia and Alaise; a photograph of Mont Auxois;
+     rm-363 (death of Pompey): who took part as a table; a new map of Pelusium and Pharsalus; Heitland cited; the picture at 960px;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1236,6 +1237,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const alsMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-353 now has a map: Alesia and the rival site Alaise", ["Alesia", "Alaise"].every((x) => alsMap.includes(x)), JSON.stringify(alsMap));
+  await open("rm-363");
+  const PdV = await facts();
+  check("rm-363 sets out who took part in the killing", PdV.label === "Who took part, and how" && PdV.rows.length === 6 && /Septimius/.test(PdV.rows[2][0]) && /3 days later/.test(PdV.rows[5][1]) && PdV.cellFn >= 8, JSON.stringify(PdV.rows.map((r) => r[0])));
+  check("rm-363 links the province of Africa, Pharsalus and Ptolemy XIII; no continent or council", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Africa_(Roman_province)", "Battle_of_Pharsalus", "Ptolemy_XIII_Theos_Philopator"].every((k) => ks.includes(k)) && !ks.some((k) => ["Africa", "Council"].includes(k)); }), JSON.stringify(PdV.links));
+  check("rm-363's picture is Tofanelli's painting at 960px", /\/960px-The_head_of_Pompey_delivered/.test(PdV.img), PdV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const pdMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-363 now has a map: Pelusium and Pharsalus", ["Pelusium", "Pharsalus"].every((x) => pdMap.includes(x)), JSON.stringify(pdMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
