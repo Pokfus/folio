@@ -160,6 +160,7 @@
      rm-644 centurion: five centurions, one-passage quote, Caelius's tombstone
      rm-646 legionary: legionary against auxiliary, the Mainz relief
      rm-655 Roman navy: fleets table, fleet-bases map, the Mainz warship
+     rm-657 gladius: swords table, Cannae and New Carthage, Mainz blades
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1631,6 +1632,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const nvFleetMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-655 map marks Misenum, Ravenna, Forum Julii, Actium and Naulochus", ["Misenum", "Ravenna", "Forum Julii", "Actium", "Naulochus"].every((x) => nvFleetMap.includes(x)), JSON.stringify(nvFleetMap));
+  await open("rm-657");
+  const GlM = await facts();
+  check("rm-657 compares the swords the sources describe", GlM.label === "Swords in the sources" && GlM.rows.length === 5 && /without a point/.test(GlM.rows[1][1]) && /semispathium/.test(GlM.rows[4][0]), JSON.stringify(GlM.rows));
+  check("rm-657 links Hispania, not modern Spain", GlM.links.includes("Spanish=Hispania") && !/=Spain"/.test(JSON.stringify(GlM.links)), JSON.stringify(GlM.links));
+  check("rm-657 shows two Mainz-type blades", /Gladii_type_Mainz/.test(GlM.img || ""), GlM.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const glSwordMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-657 map marks Cannae and New Carthage", ["Cannae", "New Carthage"].every((x) => glSwordMap.includes(x)), JSON.stringify(glSwordMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
