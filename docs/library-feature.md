@@ -1584,6 +1584,13 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   Holt edition is on Commons. Whether Gutenberg-sourced files of the right printing may be used is the owner's call;
   if so, the nine plates can be placed by Gutenberg's layout, checked against IA `autobiographybe00pinegoog`. No row;
   the front matter already says the illustrations are left out.
+  *The Journal of Christopher Columbus* (Markham, revised by Bourne, in *The Northmen, Columbus and Cabot*, Scribner's,
+  1906) has none to place, checked Dec 2026, and no Commons search was needed. The volume's "Maps and Facsimile
+  Reproduction" lists three. The map of the routes of the four voyages faces p. 88: it closes Bourne's introduction,
+  and the Journal opens on p. 89 with the paragraph this book's Prologue starts with (Gutenberg #18571 sets it there
+  too), so it would stand before the first paragraph. The facsimile of the letter to Santangel (p. 262) and the
+  Cantino chart belong to the volume's later documents, which this book does not carry. No row; the front matter
+  already says the map is not carried.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
