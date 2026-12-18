@@ -836,7 +836,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Martial: born / in Rome / dead by (Ker) | c. 38 – 41 CE / c. 63 – 100 CE / 104 CE | `rm-963` |
 | Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / c. 127 CE | `rm-964` |
 | the Institutio Oratoria published (Gwynn) | c. 93 – 95 CE | `rm-965` |
-| Tacitus: born / consul / governor of Asia (Livius) | c. 55 CE / 97 CE / 113 CE | `rm-966` |
+| Tacitus: born / consul / governor of Asia / died (Livius) | c. 55 CE / 97 CE / 113 CE / c. 120 CE | `rm-966` |
 | the Lives of the Caesars published (Rolfe) | 120 CE | `rm-967` |
 | the Cancelleria Reliefs carved / also dated (Freyberger) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
 | the Farnese Hercules: the Greek type / the copy carved / the Farnese dig began / the legs replaced | c. 400 – 300 BCE / c. 200 – 300 CE / 1545 / 1787 | `rm-975` |
@@ -1806,7 +1806,7 @@ rm-961: 65
 rm-963: 38; 41; 63; 100; 104
 rm-964: 100; 110; 127
 rm-965: 93; 95
-rm-966: 55; 97; 113
+rm-966: 55; 97; 113; 120
 rm-967: 120
 rm-969: 330; 391
 rm-970: 1380; 1417; 1459

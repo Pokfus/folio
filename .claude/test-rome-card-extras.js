@@ -185,6 +185,7 @@
      rm-953 Ovid: poems table, Sulmo-Rome-Tomis map, Metamorphoses opening, Constanța statue
      rm-956 Livy: the 142 books table, Patavium and Rome, the preface quote
      rm-959 Seneca: life table, Corduba and Rome, the Berlin herm
+     rm-966 Tacitus: books table, Asia off, the Vienna statue at 960px
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1833,6 +1834,11 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const sen959Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-959 map marks Corduba and Rome", ["Corduba", "Rome"].every((x) => sen959Map.includes(x)), JSON.stringify(sen959Map));
+  await open("rm-966");
+  const tac966 = await facts();
+  check("rm-966 lists Tacitus's books in order", tac966.label === "Tacitus's books, in order" && tac966.rows.length === 5 && /Agricola/.test(tac966.rows[0][1]) && /Annals/.test(tac966.rows[4][1]) && /Nero/.test(tac966.rows[4][2]), JSON.stringify(tac966.rows));
+  check("rm-966 drops the continent of Asia", !tac966.links.some((x) => /=Asia$/.test(x)), JSON.stringify(tac966.links));
+  check("rm-966 shows the Vienna statue at 960px", /upload\.wikimedia\.org.*960px-Wien-_Parlament-Tacitus/.test(tac966.img || ""), tac966.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
