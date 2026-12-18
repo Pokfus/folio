@@ -102,6 +102,7 @@
      rm-273 (Cato the Elder): a life table from birth to death; Tusculum with Rome, Tarentum, Emporium, Thermopylae, Carthage; the manuscript;
      rm-276 (crisis of the Republic): the conventional limits as a table; Rome, Carthage and Actium; Topino-Lebrun's Gaius Gracchus;
      rm-281 (Tiberius Gracchus): a life table from birth to death; Rome with Carthage and Numantia; Pogliaghi's engraving;
+     rm-285 (Gaius Gracchus): a life table from birth to death; Rome and Carthage; Guillaume's bronze credited;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1118,6 +1119,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const tibMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-281's map marks Rome, Carthage and Numantia", ["Rome", "Carthage", "Numantia"].every((x) => tibMap.includes(x)), JSON.stringify(tibMap));
+  await open("rm-285");
+  const GgV = await facts();
+  check("rm-285's life table opens with Gaius's birth and ends with his death in 121 BCE", GgV.label === "Gaius Gracchus’s life" && GgV.rows.length === 5 && GgV.rows[0][0] === "c. 154 BCE" && /^born/.test(GgV.rows[0][1]) && /milestones/.test(GgV.rows[2][1]) && /Junonia/.test(GgV.rows[3][1]) && GgV.rows[4][0] === "121 BCE" && GgV.cellFn >= 8, JSON.stringify(GgV.rows.map((r) => r[0])));
+  check("rm-285 links Tiberius Gracchus, the Roman senate and the emergency decree; no emperor Tiberius, Senate, Asia or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Tiberius_Gracchus", "Roman_Senate", "Senatus_consultum_ultimum"].every((k) => ks.includes(k)) && !ks.some((k) => ["Tiberius", "Senate", "Asia", "Roman_Italy"].includes(k)); }), JSON.stringify(GgV.links));
+  check("rm-285 writes 12 colonies and names his birth year", await page.evaluate(() => { const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return /12 colonies/.test(t) && /154 BCE/.test(t) && !/twelve/.test(t); }), GgV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const ggMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-285's map marks Rome and Carthage", ["Rome", "Carthage"].every((x) => ggMap.includes(x)), JSON.stringify(ggMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

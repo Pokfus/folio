@@ -979,6 +979,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Scipio Africanus: born / New Carthage / Ilipa / Africa / Zama / died | c. 235 / 209 / 207 or 206 / 204 / 202 / c. 183 BCE (Liddell Hart, Hallward) | `rm-224` |
 | Cato the Elder: brought Ennius to Rome / governor of Sardinia / landed at Emporium as consul | 204 BCE (Duff) / 198 BCE (Frank) / 195 BCE (Schulten) | `rm-273` |
 | Tiberius Gracchus: born / at Carthage / quaestor at Numantia | c. 163 BCE / 146 BCE (Perrin's note to Plutarch) / 137 BCE (Mancinus's consulship, Perrin's note) | `rm-281` |
+| Gaius Gracchus: born | c. 154 BCE (Plutarch's 9 years after Tiberius) | `rm-285` |
 
 ## Chronology pins
 
@@ -1256,7 +1257,7 @@ rm-281: 163; 137; 133
 rm-282: 133; 367
 rm-283: 133; 129
 rm-284: 133; 132
-rm-285: 123; 122; 121
+rm-285: 154; 123; 122; 121
 rm-286: 123
 rm-287: 129; 123; 70
 rm-288: 149; 123; 122; 81; 70
