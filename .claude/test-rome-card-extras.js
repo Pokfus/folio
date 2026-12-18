@@ -122,6 +122,7 @@
      rm-376 (death of Cicero): his last days by source as a table; Caieta with Formiae, Tusculum and Rome; Perrier's painting; Strachan-Davidson and Lobur cited;
      rm-382 (Agrippa): a life table; Baiae with Mylae, Naulochus, Actium and Rome; Tacitus quoted; Fündling cited; no Kos or Water;
      rm-399 (Praetorian Guard): its landmarks as a table (no map: the guard had one camp, in Rome); Constantine and the Milvian Bridge linked; the relief at 960px;
+     rm-417 (Tiberius): a life table; Misenum with Rome, Rhodes and Capri; Julia linked; no modern Germany, wolf or chronology;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1310,6 +1311,15 @@ const srv = http.createServer((rq, rs) => {
   check("rm-399 sets out the landmarks of the guard", PgV.label === "Landmarks of the guard" && PgV.rows.length === 6 && /^27 BCE/.test(PgV.rows[0][0]) && /^under Tiberius/.test(PgV.rows[2][0]) && /^312 CE/.test(PgV.rows[5][0]) && PgV.cellFn >= 9, JSON.stringify(PgV.rows.map((r) => r[0])));
   check("rm-399 links Constantine, the Milvian Bridge, Sejanus and Didius Julianus", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Constantine_the_Great", "Battle_of_the_Milvian_Bridge", "Sejanus", "Didius_Julianus"].every((k) => ks.includes(k)); }), JSON.stringify(PgV.links));
   check("rm-399's relief is at 960px", /\/960px-Relief_of_Soldiers_of_the_Praetorian_Guard/.test(PgV.img), PgV.img);
+  await open("rm-417");
+  const TbV = await facts();
+  check("rm-417 sets out Tiberius's life from his birth to Misenum", TbV.label === "Tiberius’s life" && TbV.rows.length === 9 && /^16 November 42 BCE/.test(TbV.rows[0][0]) && /^born/.test(TbV.rows[0][1]) && /Rhodes/.test(TbV.rows[3][1]) && /Capri/.test(TbV.rows[7][1]) && TbV.cellFn >= 14, JSON.stringify(TbV.rows.map((r) => r[0])));
+  check("rm-417 links Julia, Rhodes and Capri; no modern Germany, wolf or chronology", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Julia_the_Elder", "Rhodes", "Capri"].every((k) => ks.includes(k)) && !ks.some((k) => ["Germany", "Wolf", "Chronology"].includes(k)); }), JSON.stringify(TbV.links));
+  check("rm-417's portrait is at 960px", /\/960px-Portrait_of_Tiberius/.test(TbV.img), TbV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const tbMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-417's map marks Misenum, Rome, Rhodes and Capri", ["Misenum", "Rome", "Rhodes", "Capri"].every((x) => tbMap.includes(x)), JSON.stringify(tbMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
