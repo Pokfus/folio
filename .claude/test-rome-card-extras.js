@@ -168,6 +168,7 @@
      rm-758 Londinium: town table, Tower Hill wall, dates-only number section
      rm-765 Roman Egypt: offices table, papyrus, map
      rm-769 Palmyra: Rome table, tax law, dates-only number section
+     rm-770 Judaea: rulers table, Pilate stone, map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1700,6 +1701,14 @@ const srv = http.createServer((rq, rs) => {
   check("rm-769 shows the tax law", /Palmyra_Tariff_col\._1/.test(plm769.img || ""), plm769.img);
   const plm769Keys = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
   check("rm-769 number section holds four dates", JSON.stringify(plm769Keys) === JSON.stringify(["Antony's raid", "Tax law", "Made a colony", "Sacked"]), JSON.stringify(plm769Keys));
+  await open("rm-770");
+  const jud770 = await facts();
+  check("rm-770 lists who ruled Judaea in six rows", jud770.label === "Who ruled Judaea" && jud770.rows.length === 6 && /63 BCE/.test(jud770.rows[0][0]) && /Pilate/.test(jud770.rows[2][1]), JSON.stringify(jud770.rows));
+  check("rm-770 drops the wrong Archelaus and links Herod and Roman Syria", !/=Archelaus_\(general\)"/.test(JSON.stringify(jud770.links)) && jud770.links.includes("Herod=Herod_the_Great") && jud770.links.includes("Syria=Roman_Syria"), JSON.stringify(jud770.links));
+  check("rm-770 shows the Pilate stone", /Name_of_Pontius_Pilate/.test(jud770.img || ""), jud770.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const jud770Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-770 map marks Jerusalem, Caesarea and Rome", ["Jerusalem", "Caesarea", "Rome"].every((x) => jud770Map.includes(x)), JSON.stringify(jud770Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
