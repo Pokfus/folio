@@ -156,6 +156,8 @@
      gr-908 (Prometheus): Prometheus from Hesiod to Frankenstein as a table, with Strabo for Mecone as Sicyon; the Theogony's c. 700 BCE
         in the number section; the Greek of Greek myth opens ancient Greece; Athens (not a close-up of the Academy) with Sicyon and
         Aphrodisias; the 960px picture.
+     gr-910 (Pandora): Pandora from Hesiod to Erasmus as a table, with Pausanias's pedestal in the Parthenon; his brother opens Prometheus;
+        Athens with Ascra; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -924,6 +926,16 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const promMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-908's map names Athens, Sicyon and Aphrodisias", ["Athens", "Sicyon", "Aphrodisias"].every((x) => promMap.includes(x)), JSON.stringify(promMap));
+  await open("gr-910");
+  const pand = await facts();
+  check("gr-910 has Pandora from Hesiod to Erasmus, the Works and Days first and modern readings last", pand.label === "Pandora from Hesiod to Erasmus" && pand.rows.length === 8 && pand.rows[0][0] === "Works and Days 59–82" && pand.rows[7][0] === "Modern readings" && pand.cellFn >= 9, JSON.stringify(pand.rows.map((r) => r[0])));
+  check("…with Hope under the rim, the Parthenon pedestal and Erasmus's pyxis", pand.rows[2][1].includes("Hope") && pand.rows[4][0] === "Athens: the Parthenon" && pand.rows[6][1].includes("pyxis") && !pand.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify([pand.rows[4][0], pand.rows[6][1]]));
+  check("gr-910's brother opens Prometheus; earth and water link nothing", pand.links.includes("his brother=Prometheus") && !pand.cellLinks.some((x) => /=Earth_and_water$/.test(x)), JSON.stringify(pand.cellLinks));
+  check("gr-910's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Niobid_Painter_ARV_601_23_creation_of_Pandora/.test(pand.img), pand.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const pandMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-910's map names Athens and Ascra", ["Athens", "Ascra"].every((x) => pandMap.includes(x)), JSON.stringify(pandMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
