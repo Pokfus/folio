@@ -1591,6 +1591,17 @@ dropped every `<img>` (`ALLOWED` in `fetch-book.js`), and plate leaves are lifte
   too), so it would stand before the first paragraph. The facsimile of the letter to Santangel (p. 262) and the
   Cantino chart belong to the volume's later documents, which this book does not carry. No row; the front matter
   already says the map is not carried.
+  *Of Plymouth Plantation* (Bradford, Wright & Potter for the Commonwealth of Massachusetts, 1898) has none on
+  Commons, checked Dec 2026. Gutenberg #24950 shows what this printing sets in Bradford's text: a facsimile of the
+  manuscript's first page (between the head and the first paragraph, so it could not be placed anyway), a facsimile
+  opening Book II (p. 109), the portrait of Edward Winslow (p. 367), a manuscript page in 1646, a facsimile of the first
+  page of the Appendix (p. 530), and the sachems' marks set inline in the treaty of 1645 (p. 525). Its other
+  pictures belong to the 1897 proceedings, which are not carried. No Wikisource transcription exists. Every Commons file
+  named after the book (`Bradford's history…`) is a whole-book PDF of an IA scan (`bradfordshistory00brad_0` and six
+  others), with no Internet Archive Book Images crop. A wider full-text search could not be run: Wikimedia's
+  rate limiter (`x-envoy-ratelimited`) refused this session for over an hour. Re-search before giving up on it for
+  good. Using the pictures means cropping the 1898 scan and uploading first, which is the owner's call. No row; the
+  front matter already says the volume's pictures are not included.
 - **Where the next ones come from**: a Wikisource book's pictures are already Commons files (its page's `<img>`s
   name them); a Gutenberg book's are in its `-images.html` but usually not on Commons, so each must be found there or
   uploaded first; a book read from an OCR scan has no separate picture file at all.
