@@ -967,6 +967,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Claudian harbour basin finished / Trajan's basin (Salomon et al.) | c. 46 CE / c. 112 – 114 CE | `rm-003` |
 | the Tiber flood under Tiberius and the Senate's debate | 15 CE | `rm-003` |
 | burial grounds moved out to the Esquiline and Quirinal | 10th – 9th century BCE | `rm-048` |
+| Augustus's last census / Claudius's census | 14 CE / 48 CE | `rm-073` |
 
 ## Chronology pins
 
@@ -1042,7 +1043,7 @@ rm-069: 578; 534; 576
 rm-070: 578; 534; 241
 rm-071: 509; 241; 218
 rm-072: 600; 500; 378; 353
-rm-073: 443; 28; 74
+rm-073: 443; 28; 14; 74
 rm-074: 532; 507; 509
 rm-075: 550; 500; 509; 83; 69; 80
 rm-076: 367; 83; 12

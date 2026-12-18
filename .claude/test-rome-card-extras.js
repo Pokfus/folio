@@ -69,6 +69,7 @@
         Crustumerium and Cures as red dots by Rome; envoys and the Umbrian language link nothing; a 960px picture.
      rm-068 (Circus Maximus): the course stage by stage as a table; the great fire replaces the size in the number section; a photograph of
         the valley at 960px; chariot racing linked, chariot, altar and water not; Pliny on Augustus's obelisk replaces a source that cannot be read.
+     rm-073: the citizen counts, Servius to Vespasian, and the last Augustan census in the number section;
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -800,6 +801,13 @@ const srv = http.createServer((rq, rs) => {
   check("rm-068's number section is the gates, the enlargement, the great fire and the reopening, no size", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Starting gates|Enlarged|Great fire|Reopened"));
   check("rm-068 keeps Livy on the first stands (1.35)", /now called Maximus/.test(Cm.quote), Cm.quote.slice(0, 60));
   check("rm-068's picture is the 960px valley of the circus", /\/960px-Rome_%28IT%29%2C_Palatin_--_2013/.test(Cm.img), Cm.img);
+  await open("rm-073");
+  const Cn = await facts();
+  check("rm-073 has the citizen counts, tradition to 74 CE", Cn.label === "The citizen counts the sources record" && Cn.rows.length === 6 && Cn.rows[0][0] === "the first, by tradition" && Cn.rows[1][2].startsWith("4,063,000") && Cn.rows[4][2].startsWith("5,984,072") && Cn.rows[5][0] === "74 CE" && Cn.cellFn >= 7, JSON.stringify(Cn.rows.map((r) => r[0])));
+  check("rm-073's table links Servius, Agrippa, Tiberius, Claudius and Vespasian", ["Servius_Tullius", "Marcus_Agrippa", "Tiberius", "Claudius", "Vespasian"].every((k) => Cn.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Cn.cellLinks));
+  check("rm-073's Republic is the Roman Republic, not the bare word", Cn.links.includes("Republic=Roman_Republic") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => s.dataset.k === "Republic")), JSON.stringify(Cn.links));
+  check("rm-073's number section adds the last Augustan census", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Censors from|Augustan census|Last of Augustus|Last lustrum"));
+  check("rm-073's picture is the 960px census frieze", /\/960px-Altar_Domitius_Ahenobarbus_Louvre_n3/.test(Cn.img), Cn.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
