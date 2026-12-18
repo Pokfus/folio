@@ -176,6 +176,7 @@
      rm-876 chariot racing: history table, Lyon mosaic, circuses map
      rm-888 panem et circenses: voices table, Claudius quote, Gérôme
      rm-901 Vestal Virgin: history table, Atrium Vestae statue
+     rm-905 Juno: titles table, Juno Sospita statue
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1760,6 +1761,11 @@ const srv = http.createServer((rq, rs) => {
   check("rm-901 follows the Vestals through Roman history", vst901.label === "The Vestals through Roman history" && vst901.rows.length === 7 && /30 years/.test(vst901.rows[2][1]) && /seven Vestals/.test(vst901.rows[6][1]), JSON.stringify(vst901.rows));
   check("rm-901 links the Roman Republic and drops the battle at the Colline Gate", vst901.links.includes("Republic=Roman_Republic") && !/=Battle_of_the_Colline_Gate"/.test(JSON.stringify(vst901.links)), JSON.stringify(vst901.links));
   check("rm-901 shows a statue in the House of the Vestals", /32770810830/.test(vst901.img || ""), vst901.img);
+  await open("rm-905");
+  const jun905 = await facts();
+  check("rm-905 lists Juno's four titles", jun905.label === "Juno's many titles" && jun905.rows.length === 4 && /Lucina/.test(jun905.rows[0][0]) && /344 BCE/.test(jun905.rows[3][1]), JSON.stringify(jun905.rows));
+  check("rm-905 drops the wrong Camillus and the city of Paris", !/=Marcus_Furius_Camillus"|=Paris"|=Greece"/.test(JSON.stringify(jun905.links)) && jun905.links.includes("judgement of Paris=Judgement_of_Paris"), JSON.stringify(jun905.links));
+  check("rm-905 shows the colossal Juno Sospita", /Colossal_Statue_of_Juno_Sospita/.test(jun905.img || ""), jun905.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
