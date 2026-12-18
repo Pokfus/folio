@@ -103,6 +103,7 @@
      rm-276 (crisis of the Republic): the conventional limits as a table; Rome, Carthage and Actium; Topino-Lebrun's Gaius Gracchus;
      rm-281 (Tiberius Gracchus): a life table from birth to death; Rome with Carthage and Numantia; Pogliaghi's engraving;
      rm-285 (Gaius Gracchus): a life table from birth to death; Rome and Carthage; Guillaume's bronze credited;
+     rm-294 (Gaius Marius): a life table of the seven consulships; Cereatae with Rome, Numantia and Utica;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1128,6 +1129,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const ggMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-285's map marks Rome and Carthage", ["Rome", "Carthage"].every((x) => ggMap.includes(x)), JSON.stringify(ggMap));
+  await open("rm-294");
+  const MarV = await facts();
+  check("rm-294's life table opens with Marius's birth and ends with his seventh consulship and death", MarV.label === "Marius’s life and seven consulships" && MarV.rows.length === 7 && MarV.rows[0][0] === "c. 157 BCE" && /^born/.test(MarV.rows[0][1]) && /Jugurtha/.test(MarV.rows[3][1]) && /seventh time/.test(MarV.rows[6][1]) && MarV.cellFn >= 12, JSON.stringify(MarV.rows.map((r) => r[0])));
+  check("rm-294 links Sulla, Julia, Roman Africa, the Cimbri and the Roman senate; no Senate, continent of Africa or Marius_and_Sulla", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Lucius_Cornelius_Sulla", "Julia_(wife_of_Marius)", "Africa_(Roman_province)", "Cimbri_and_the_Teutones", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Senate", "Africa", "Marius_and_Sulla"].includes(k)); }), JSON.stringify(MarV.links));
+  check("rm-294 writes his age as a numeral", await page.evaluate(() => { const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return /age of 70/.test(t) && !/seventy/.test(t); }));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const marMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-294's map marks Cereatae, Rome, Numantia and Utica", ["Cereatae", "Rome", "Numantia", "Utica"].every((x) => marMap.includes(x)), JSON.stringify(marMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);

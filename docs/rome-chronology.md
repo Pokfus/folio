@@ -980,6 +980,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Cato the Elder: brought Ennius to Rome / governor of Sardinia / landed at Emporium as consul | 204 BCE (Duff) / 198 BCE (Frank) / 195 BCE (Schulten) | `rm-273` |
 | Tiberius Gracchus: born / at Carthage / quaestor at Numantia | c. 163 BCE / 146 BCE (Perrin's note to Plutarch) / 137 BCE (Mancinus's consulship, Perrin's note) | `rm-281` |
 | Gaius Gracchus: born | c. 154 BCE (Plutarch's 9 years after Tiberius) | `rm-285` |
+| Gaius Marius: second consulship / driven out, returned | 104 BCE (Greenidge's title) / 88 – 87 BCE | `rm-294` |
 
 ## Chronology pins
 
