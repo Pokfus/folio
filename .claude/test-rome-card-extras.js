@@ -129,6 +129,7 @@
      rm-465 (Vespasian): a life table; Roman Britain and the province of Asia linked; Davies cited; numerals;
      rm-469 (Siege of Jerusalem): the siege day by day from the Livius chronology (now cited); Roman Syria and the Temple linked; no Plymouth pilgrims;
      rm-470 (Second Temple): who burned it, account by account; the model of the Temple; the undated platform row gone; wrong glossary senses removed;
+     rm-471 (Titus): a life table; Aquae Cutiliae with Rome and Vesuvius; two sources cited; his full name no longer links Vespasian; no Starets or wrong Berenice;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1367,6 +1368,15 @@ const srv = http.createServer((rq, rs) => {
   check("rm-470 links the siege; not the war for Josephus's book, nor council or sanctuary; numerals", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return ks.includes("Siege_of_Jerusalem_(70_CE)") && !ks.some((k) => ["Council", "First_Jewish–Roman_War", "Sanctuary"].includes(k)) && /18th year/.test(t); }), JSON.stringify(StV.links));
   check("rm-470's picture is now the model of the Temple, not one inscribed block", /\/960px-Jerusalem_Model_A.D._66/.test(StV.img), StV.img);
   check("rm-470's number section drops the undated platform row", await page.evaluate(() => !/14\.4 ha/.test(document.querySelector("#cpgBack").textContent)), "");
+  await open("rm-471");
+  const TiV = await facts();
+  check("rm-471 sets out Titus's life from his birth to his death", TiV.label === "Titus’s life" && TiV.rows.length === 6 && /^30 December 39 CE/.test(TiV.rows[0][0]) && /^born/.test(TiV.rows[0][1]) && /Jerusalem/.test(TiV.rows[1][1]) && /^13 September 81 CE/.test(TiV.rows[5][0]) && TiV.cellFn >= 11, JSON.stringify(TiV.rows.map((r) => r[0])));
+  check("rm-471 links Vespasian by name only, Roman Britain and the Colosseum; no Starets, modern Germany or the wrong Berenice", await page.evaluate(() => { const sp = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")]; const ks = sp.map((s) => s.dataset.k); const vs = sp.filter((s) => s.dataset.k === "Vespasian").map((s) => s.textContent); return ["Roman_Britain", "Colosseum", "Vesuvius"].every((k) => ks.includes(k)) && vs.length >= 1 && vs.every((t) => t === "Vespasian") && !ks.some((k) => ["Starets", "Germany", "Great_Britain", "Berenice_Troglodytica"].includes(k)); }), JSON.stringify(TiV.links));
+  check("rm-471's head is at 960px", /\/960px-Marble_head_of_the_emperor_Titus/.test(TiV.img), TiV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const tiMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-471's map marks Aquae Cutiliae, Rome and Vesuvius", ["Aquae Cutiliae", "Rome", "Vesuvius"].every((x) => tiMap.includes(x)), JSON.stringify(tiMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
