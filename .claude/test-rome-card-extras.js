@@ -184,6 +184,7 @@
      rm-952 Horace: books table, Venusia, Philippi and Rome map
      rm-953 Ovid: poems table, Sulmo-Rome-Tomis map, Metamorphoses opening, Constanța statue
      rm-956 Livy: the 142 books table, Patavium and Rome, the preface quote
+     rm-959 Seneca: life table, Corduba and Rome, the Berlin herm
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1824,6 +1825,14 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const liv956Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-956 map marks Patavium and Rome", ["Patavium", "Rome"].every((x) => liv956Map.includes(x)), JSON.stringify(liv956Map));
+  await open("rm-959");
+  const sen959 = await facts();
+  check("rm-959 tells Seneca's life from his birth", sen959.label === "Seneca's life, in order" && sen959.rows.length === 6 && /4 BCE/.test(sen959.rows[0][0]) && /Corsica/.test(sen959.rows[1][1]) && /Pisonian/.test(sen959.rows[5][1]), JSON.stringify(sen959.rows));
+  check("rm-959 links Hispania, the Roman senate and Agrippina, not the wrong Livilla", ["Hispania", "Roman_Senate", "Agrippina_the_Younger", "Pisonian_conspiracy"].every((k) => sen959.links.some((x) => x.endsWith("=" + k))) && !sen959.links.some((x) => /=(Livilla|Spain|Senate)$/.test(x)), JSON.stringify(sen959.links));
+  check("rm-959 shows Seneca's side of the Berlin herm", /960px-Double_herm_of_Socrates_and_Seneca.*_03\.jpg/.test(sen959.img || ""), sen959.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const sen959Map = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-959 map marks Corduba and Rome", ["Corduba", "Rome"].every((x) => sen959Map.includes(x)), JSON.stringify(sen959Map));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
