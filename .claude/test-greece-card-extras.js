@@ -238,6 +238,8 @@
      gr-121 (cremation burial): cremation site by site as a table, with sources 7 and 8 (Homer) cited at last; Chania near
         Mycenae is not the Cretan city; a first map, plain red dots at the Kerameikos, Perati, Ialysos, Mycenae, Lefkandi and Troy;
         the 960px picture.
+     gr-163 (Olympia): the sanctuary monument by monument as a table, with source 8 (Strabo on the statue) cited at last;
+        Pisa is not the Tuscan city; Olympia with Elis and Pisa on the map; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1315,6 +1317,16 @@ const srv = http.createServer((rq, rs) => {
   check("gr-121's map names the Kerameikos, Perati, Ialysos, Mycenae, Lefkandi and Troy", ["Kerameikos", "Perati", "Ialysos", "Mycenae", "Lefkandi", "Troy"].every((x) => cremMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(cremMap));
   const cremLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-121"); return c && c.locator; });
   check("…all plain red dots: a rite has no subject in gold", cremLoc && cremLoc.plain === true && cremLoc.also.every((a) => !a.role), JSON.stringify(cremLoc));
+  await open("gr-163");
+  const olpa = await facts();
+  check("gr-163 has Olympia monument by monument, the Pelopion first and the Philippeion last", olpa.label === "Olympia, monument by monument" && olpa.rows.length === 8 && olpa.rows[0][0] === "The Pelopion" && olpa.rows[7][0] === "The Philippeion" && olpa.cellFn >= 12 && !olpa.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(olpa.rows.map((r) => r[0])));
+  check("…with the temple of Hera, Phidias, Strabo, Philip II and Chaeronea linked in its cells", ["Temple_of_Hera,_Olympia", "Phidias", "Strabo", "Philip_II_of_Macedon", "Battle_of_Chaeronea"].every((k) => olpa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(olpa.cellLinks));
+  check("gr-163's Pisa is not the Tuscan city, and its water, armour, Germans and gold link nothing", !olpa.links.concat(olpa.cellLinks).some((x) => /=(Pisa|Water|Armour|Germany|Gold|Ivory)$/.test(x)), JSON.stringify(olpa.links));
+  check("gr-163's picture is the 960px thumbnail of the temple of Hera", /upload\.wikimedia\.org\/.*\/960px-Restored_ruins_of_the_Temple_of_Hera/.test(olpa.img), olpa.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const olpaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-163's map names Olympia, Elis and Pisa", ["Olympia", "Elis", "Pisa"].every((x) => olpaMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(olpaMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
