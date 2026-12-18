@@ -72,6 +72,7 @@
      rm-073: the citizen counts, Servius to Vespasian, and the last Augustan census in the number section;
      rm-083: the patrician order from Romulus to Claudius, no modern scholar named, Rome's Republic and senate;
      rm-084: the quarrel of the orders step by step, Livy on the sacred mount, no modern scholar named;
+     rm-088: the Forum through the ages, landfill to 1803, the Capitol and the Rostra linked;
      2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -825,6 +826,12 @@ const srv = http.createServer((rq, rs) => {
   check("rm-084's background names no modern scholar", await page.evaluate(() => !/Cornell|Forsythe|Momigliano|Christopher Smith/.test(document.querySelector("#cpgBack .abstract").textContent)));
   check("rm-084 quotes Livy on the retreat to the sacred mount (2.32)", /sacred mount, beyond the river Anio/.test(Pl.quote), Pl.quote.slice(0, 60));
   check("rm-084's picture is the 960px Vernet drawing", /\/960px-View_of_the_Caelian_Hill/.test(Pl.img), Pl.img);
+  await open("rm-088");
+  const Fr = await facts();
+  check("rm-088 has the Forum through the ages, landfill to 1803", Fr.label === "The Forum through the ages" && Fr.rows.length === 8 && Fr.rows[0][0] === "c. 650 – 600 BCE" && Fr.rows[2][0] === "145 BCE" && Fr.rows[6][0] === "847 CE" && Fr.rows[7][0] === "1803" && Fr.cellFn >= 8, JSON.stringify(Fr.rows.map((r) => r[0])));
+  check("rm-088's table links the Basilica Aemilia, the Comitium, Diocletian, the sack of 410 and Severus's arch", ["Basilica_Aemilia", "Comitium", "Diocletian", "Sack_of_Rome_(410)", "Arch_of_Septimius_Severus"].every((k) => Fr.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Fr.cellLinks));
+  check("rm-088's Capitol and speakers' platform are linked by hand", Fr.links.includes("Capitol=Capitoline_Hill") && Fr.links.includes("speakers' platform=Rostra"), JSON.stringify(Fr.links));
+  check("rm-088's picture is the 960px Forum from the Capitoline", /\/960px-Foro_Romano_visto_dai_Musei_Capitolini_Roma/.test(Fr.img), Fr.img);
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
