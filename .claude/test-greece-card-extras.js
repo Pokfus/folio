@@ -189,6 +189,8 @@
         picture at last (I.none), the Brygos Painter's sack of Troy; Troy in gold with the Chersonese, Mycenae and Hattusa.
      gr-945 (Agamemnon): Agamemnon in epic, history and tragedy as a table, the Iliad's sceptre to his tomb at Mycenae, with source 7
         (the king as principal sacrificer) cited at last; Mycenae in gold with Troy and Athens; the 960px picture.
+     gr-946 (Achilles): Achilles in epic and after as a table, Iliad 1 to his cults, with source 9 (his motives) cited at last; cattle
+        links nothing; a map at last, Troy in gold with Snake Island (Wikidata Q155868), later thought the White Isle; the 960px picture.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1089,6 +1091,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(2500);
   const agmMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("gr-945's map names Mycenae, Troy and Athens", ["Mycenae", "Troy", "Athens"].every((x) => agmMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(agmMap));
+  await open("gr-946");
+  const ach = await facts();
+  check("gr-946 has Achilles in epic and after, Iliad 1 first and his cults last", ach.label === "Achilles in epic and after" && ach.rows.length === 8 && ach.rows[0][0] === "Iliad 1" && ach.rows[7][0] === "His cults" && ach.rows[3][0] === "His motives" && ach.cellFn >= 9 && !ach.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(ach.rows.map((r) => r[0])));
+  check("gr-946's cattle links nothing", !ach.links.concat(ach.cellLinks).some((x) => /=Cattle$/.test(x)), JSON.stringify(ach.cellLinks));
+  check("gr-946's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Akhilleus_Aias_MGEt_16757/.test(ach.img), ach.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  const achMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("gr-946's map names Troy and Snake Island", ["Troy", "Snake Island"].every((x) => achMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(achMap));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
