@@ -86,6 +86,7 @@
      rm-164 (Pyrrhus of Epirus): his life from birth to Argos as a table; Dodona, his battles, Syracuse and Argos on the map;
      rm-167 (Pyrrhic victory): the remark in three writers as a table; Heraclea and Asculum on the map; a gold stater of Pyrrhus;
      rm-176 (Roman triumph): Paullus's three days as a table; Pydna and Samothrace on the map; the 960px Arch of Titus relief;
+     rm-180 (Roman Italy): Augustus's 11 regions as a table; Rhegium, Ariminum and Corfinium on the map; a map of Augustan Italy;
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -955,6 +956,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const triMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-176's map marks Pydna, Samothrace and Rome", ["Pydna", "Samothrace", "Rome"].every((x) => triMap.includes(x)), JSON.stringify(triMap));
+  await open("rm-180");
+  const ItV = await facts();
+  check("rm-180 lists Augustus's 11 regions from Smith", ItV.label === "The 11 regions of Augustus" && ItV.rows.length === 11 && ItV.rows[0][0] === "I" && ItV.rows[10][0] === "XI" && /Transpadana/.test(ItV.rows[10][1]) && ItV.cellFn >= 11, JSON.stringify(ItV.rows.map((r) => r[0])));
+  check("rm-180 links Etruria and the two Gallias to their terms; no emperor Claudius, Gaul or Victorian era", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ks.includes("Etruscan_civilisation") && ks.filter((k) => k === "Cisalpine_Gaul").length >= 3 && !ks.some((k) => ["Claudius", "Gaul", "Victorian_era"].includes(k)); }), JSON.stringify(ItV.cellLinks));
+  check("rm-180 has a picture at last: the 960px map of Augustan Italy, and numerals for the 11 regions", /\/960px-Regioni_dell%27Italia_Augustea/.test(ItV.img) && await page.evaluate(() => /listing 11\s*regions/.test([...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "))), ItV.img);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const itMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-180's map marks Rhegium, Ariminum, Corfinium and Rome", ["Rhegium", "Ariminum", "Corfinium", "Rome"].every((x) => itMap.includes(x)), JSON.stringify(itMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
