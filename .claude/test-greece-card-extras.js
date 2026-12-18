@@ -266,6 +266,8 @@
         ancient Greece, never the modern country or the 2004 Olympics; the region with its places; the 960px coast at Sunium.
      gr-283 (Draco): his laws as later Athens knew them as a table; the Cylonian affair opens Cylon; a number section of
         sourced years (Cylon, the laws, Solon) for the unsourced birth and death; Athens, Mytilene and Gortyn; the 960px engraving.
+     gr-286 (Solon): from Salamis to Cyprus as a table; Cyprus, Egypt and the oligarchy of 411 BCE never linked; the archonship
+        alone in the number section (the birth and death years had no source); Athens, Salamis and Cyprus; the 960px Blondel.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -1483,6 +1485,15 @@ const srv = http.createServer((rq, rs) => {
   check("gr-283's picture is the 960px thumbnail of the engraving of 1833", /upload\.wikimedia\.org\/.*\/960px-Draco_engraving_from_1833_%28cropped%29_1_1\.jpg/.test(drac.img), drac.img);
   const dracLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-283"); return c && c.locator; });
   check("gr-283's map is Athens with Mytilene and Gortyn", dracLoc && dracLoc.name === "Athens" && ["Mytilene", "Gortyn"].every((n) => dracLoc.also.some((a) => a.name === n)), JSON.stringify(dracLoc));
+  await open("gr-286");
+  const solo = await facts();
+  check("gr-286 has Solon from Salamis to Cyprus, the poem first and his last years last", solo.label === "Solon, from Salamis to Cyprus" && solo.rows.length === 8 && solo.rows[0][0] === "The poem Salamis" && solo.rows[7][0] === "Last years" && solo.cellFn >= 10 && !solo.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(solo.rows.map((r) => r[0])));
+  check("…with Salamis, the hektemoroi, the three classes, his council and ancient Egypt linked in its cells", ["Salamis", "Hektemoroi", "Hippeis", "Zeugitai", "Thetes", "Council_of_Four_Hundred", "Ancient_Egypt"].every((k) => solo.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(solo.cellLinks));
+  check("gr-286 links no modern Cyprus or Egypt, no armour and not the Four Hundred of 411 BCE", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Cyprus|Egypt|Armour|Four_Hundred)$/.test(s.dataset.k))));
+  check("gr-286's number section is the archonship, 594/593 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Archon" && /594\/593 BCE/.test(document.querySelector("#cpgBack .dt .dt-v").textContent)));
+  check("gr-286's picture is the 960px thumbnail of Blondel's Solon", /upload\.wikimedia\.org\/.*\/960px-Merry_Joseph_Blondel-Solon\.jpg/.test(solo.img), solo.img);
+  const soloLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-286"); return c && c.locator; });
+  check("gr-286's map is Athens with Salamis and Cyprus, where he died", soloLoc && soloLoc.name === "Athens" && soloLoc.also.some((a) => a.name === "Salamis") && soloLoc.also.some((a) => a.name === "Cyprus" && a.role === "death"), JSON.stringify(soloLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
   for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
