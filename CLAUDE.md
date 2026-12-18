@@ -262,7 +262,7 @@ have not this session.
 | Westeros | `westeros` | `wes-` | `docs/westeros-card-plan.md` | 9 / 41 | empty |
 | The Cold War | `coldwar` | `cw-` | `docs/coldwar-card-plan.md` | 9 / 36 | empty |
 | The Viking Age | `vikingage` | `vk-` | `docs/vikingage-card-plan.md` | 9 / 39 | empty |
-| Japan | `japan` | `jp-` | `docs/japan-card-plan.md` | 9 / 34 | live |
+| Japan | `japan` | `jp-` | `docs/japan-card-plan.md` | 9 / 34 | complete: 1000 plan lines, 1000 cards |
 | Psychology | `psych` | `ps-` | `docs/psychology-card-plan.md` | 9 / 38 | live |
 | Philosophy | `phil` | `phi-` | `docs/philosophy-card-plan.md` | 9 / 38 | live: 100 cards, contiguous — next is `phi-101` |
 | Biology | `bio` | `bio-` | `docs/biology-card-plan.md` | 9 / 46 | live |

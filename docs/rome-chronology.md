@@ -836,7 +836,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Martial: born / in Rome / dead by (Ker) | c. 38 – 41 CE / c. 63 – 100 CE / 104 CE | `rm-963` |
 | Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / c. 127 CE | `rm-964` |
 | the Institutio Oratoria published (Gwynn) | c. 93 – 95 CE | `rm-965` |
-| Tacitus: born / consul / governor of Asia (Livius) | c. 55 CE / 97 CE / 113 CE | `rm-966` |
+| Tacitus: born / consul / governor of Asia / died (Livius) | c. 55 CE / 97 CE / 113 CE / c. 120 CE | `rm-966` |
 | the Lives of the Caesars published (Rolfe) | 120 CE | `rm-967` |
 | the Cancelleria Reliefs carved / also dated (Freyberger) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
 | the Farnese Hercules: the Greek type / the copy carved / the Farnese dig began / the legs replaced | c. 400 – 300 BCE / c. 200 – 300 CE / 1545 / 1787 | `rm-975` |
@@ -887,6 +887,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Lateran Basilica: begun / the synod / remodelled | c. 313 CE / 2 October 313 CE / 1650 | `rm-592` |
 | Old St Peter's: the apse rebuilt / demolished | after 337 CE (Gem; the founding is debated) / 1506 – 1615 | `rm-593` |
 | the Arch of Constantine dedicated | 315 CE (316 CE in one older reading) | `rm-594` |
+| the arch of Marcus Aurelius whose panels were reused on the Arch of Constantine | 176 CE (Platner and Ashby) | `rm-594` |
 | Constantine II: born / Caesar / Augustus / killed | c. 316 CE / 1 March 317 CE / 9 September 337 CE / April 340 CE | `rm-595` |
 | Constantius II: born / Augustus / sole ruler / died | 7 August 317 CE / 9 September 337 CE / 353 CE / 361 CE (5 October in Ammianus, 3 November in Livius) | `rm-596` |
 | Julian: born / Caesar / reigned / died | 331 CE / 6 November 355 CE / 360 – 363 CE / 26 June 363 CE | `rm-597` |
@@ -968,6 +969,22 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Tiber flood under Tiberius and the Senate's debate | 15 CE | `rm-003` |
 | burial grounds moved out to the Esquiline and Quirinal | c. 1000 – 800 BCE (the 10th and 9th centuries) | `rm-048` |
 | Augustus's last census / Claudius's census | 14 CE / 48 CE | `rm-073` |
+| Cincinnatus: born (a later reckoning) / suffect consul / a candidate for the decemvirate | c. 519 BCE / 460 BCE / 450 BCE (tradition) | `rm-108` |
+| the dictatorship: first plebeian / Fabius Maximus after Trasimene | 356 BCE / 217 BCE | `rm-109` |
+| Manlius's house razed / the temple of Juno Moneta vowed / dedicated / the mint perhaps set up in it | 384 BCE / 345 BCE / 1 June 344 BCE / perhaps 269 BCE | `rm-126` |
+| Pyrrhus: at Ipsus / king of Epirus / Heraclea / Asculum / in Sicily | 301 BCE / 295 BCE / 280 BCE / 279 BCE / 278 – 276 BCE | `rm-164` |
+| Carthage in Sicily: Dorieus / Himera / treaty / Timoleon / Agathocles / Pyrrhus | c. 510 / 480 / 405 / 345–339 / 311–306 / 278 BCE (Livius) | `rm-182` |
+| First Punic War: Hiero's peace / Acragas / Mylae / Ecnomus / Regulus taken / Drepana | 263 / 261 / 260 / 256 / 255 / 249 BCE (Livius) | `rm-186` |
+| Second Punic War: Alps / Trasimene / Cannae / march on Rome / Metaurus / Spain won / Africa invaded / Zama | 218 / 217 / 216 / 211 / 207 / 206 / 204 / 202 BCE (Dickinson College Commentaries) | `rm-209` |
+| war elephants at the Metaurus | 207 BCE (Hallward, "the crisis of 207") | `rm-212` |
+| Scipio Africanus: born / New Carthage / Ilipa / Africa / Zama / died | c. 235 / 209 / 207 or 206 / 204 / 202 / c. 183 BCE (Liddell Hart, Hallward) | `rm-224` |
+| Cato the Elder: brought Ennius to Rome / governor of Sardinia / landed at Emporium as consul | 204 BCE (Duff) / 198 BCE (Frank) / 195 BCE (Schulten) | `rm-273` |
+| Tiberius Gracchus: born / at Carthage / quaestor at Numantia | c. 163 BCE / 146 BCE (Perrin's note to Plutarch) / 137 BCE (Mancinus's consulship, Perrin's note) | `rm-281` |
+| Gaius Gracchus: born | c. 154 BCE (Plutarch's 9 years after Tiberius) | `rm-285` |
+| Gaius Marius: second consulship / driven out, returned | 104 BCE (Greenidge's title) / 88 – 87 BCE | `rm-294` |
+| Crassus: born / the Colline Gate / beat Spartacus | c. 115 BCE (Plutarch: over 60 in 54) / 82 BCE (Gardner, 1 November) / 71 BCE (appointed after the consuls of 72, done in six months) | `rm-326` |
+| political violence: Saturninus killed / the forum battle / Clodius killed | 100 BCE / January 57 BCE (Cary) / January 52 BCE | `rm-348` |
+| Vercingetorix: Avaricum, Gergovia and Alesia | 52 BCE (Caesar, Gallic War 7) | `rm-352` |
 
 ## Chronology pins
 
@@ -1187,7 +1204,7 @@ rm-220: 216
 rm-221: 216; 211
 rm-222: 213; 212
 rm-223: 218; 211
-rm-224: 210; 201
+rm-224: 235; 210; 201; 202; 183
 rm-225: 209
 rm-226: 206; 207
 rm-227: 208; 207
@@ -1241,11 +1258,11 @@ rm-275: 215; 18; 195; 161
 rm-276: 133; 31; 27; 49
 rm-278: 163; 135; 133
 rm-280: 135; 132
-rm-281: 133
+rm-281: 163; 137; 133
 rm-282: 133; 367
 rm-283: 133; 129
 rm-284: 133; 132
-rm-285: 123; 122; 121
+rm-285: 154; 123; 122; 121
 rm-286: 123
 rm-287: 129; 123; 70
 rm-288: 149; 123; 122; 81; 70
@@ -1285,7 +1302,7 @@ rm-322: 78; 77
 rm-323: 126; 123; 83; 72; 73
 rm-324: 82; 72
 rm-325: 106; 70; 55; 52; 48
-rm-326: 70; 55; 53
+rm-326: 115; 71; 70; 55; 53
 rm-327: 73; 71
 rm-328: 73; 71
 rm-329: 70
@@ -1428,6 +1445,7 @@ rm-475: 70; 80; 523
 rm-476: 80
 rm-477: 79; 79
 rm-478: 80; 79
+rm-479: 79; 1709; 1738; 1752
 rm-480: 23; 24; 77; 79
 rm-461: 69; 69
 rm-462: 69
@@ -1788,7 +1806,7 @@ rm-961: 65
 rm-963: 38; 41; 63; 100; 104
 rm-964: 100; 110; 127
 rm-965: 93; 95
-rm-966: 55; 97; 113
+rm-966: 55; 97; 113; 120
 rm-967: 120
 rm-969: 330; 391
 rm-970: 1380; 1417; 1459
