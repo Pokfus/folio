@@ -16323,7 +16323,17 @@ window.GLOSSARY = {
 "Income_Doubling_Plan": "",
 "Ministry_of_International_Trade_and_Industry": "",
 "Developmental_state": "",
-"Lifetime_employment": ""
+"Lifetime_employment": "",
+"Ainu_bark_cloth": "",
+"Santan_trade": "",
+"Akinaiba_chigyō": "",
+"Basho_ukeoi": "",
+"Koshamain's_War": "",
+"Shakushain's_revolt": "",
+"Menashi–Kunashir_rebellion": "",
+"Colonisation_of_Hokkaido": "",
+"Hokkaidō_Development_Commission": "",
+"Tondenhei": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24009,7 +24019,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Anpo_protests": "1959–1960",
 "Nobusuke_Kishi": "1896–1987",
 "Income_Doubling_Plan": "1960",
-"Ministry_of_International_Trade_and_Industry": "1949–2001"
+"Ministry_of_International_Trade_and_Industry": "1949–2001",
+"Hokkaidō_Development_Commission": "1869–1882",
+"Tondenhei": "1874–1904"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35190,7 +35202,17 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Income_Doubling_Plan": ["National Income Doubling Plan","Income-Doubling Plan"],
 "Ministry_of_International_Trade_and_Industry": ["MITI"],
 "Developmental_state": ["developmental states"],
-"Lifetime_employment": ["shūshin koyō","shushin koyo"]
+"Lifetime_employment": ["shūshin koyō","shushin koyo"],
+"Ainu_bark_cloth": ["Attus","attus","Attush","attush"],
+"Santan_trade": ["Santan Trade","Ezo brocade","Ezo nishiki"],
+"Akinaiba_chigyō": ["Akinaiba chigyo","akinaiba chigyō","akinaiba chigyo","Akinaiba chigyōsei","akinaiba-chigyo-sei"],
+"Basho_ukeoi": ["basho ukeoi","Basho ukeoisei","basho-ukeoi-sei","Basho-ukeoi"],
+"Koshamain's_War": ["Koshamain’s War","Koshamain's War","Koshamain’s Revolt","Battle of Koshamain"],
+"Shakushain's_revolt": ["Shakushain’s revolt","Shakushain's revolt","Shakushain’s Revolt","Shakushain’s War","Shakushain's War","Battle of Shakushain"],
+"Menashi–Kunashir_rebellion": ["Menashi–Kunashir rebellion","Menashi-Kunashir rebellion","Menashi–Kunashir Rebellion","Kunashiri–Menashi Battle","Kunashiri-Menashi Battle","Kunashir–Menashi rebellion"],
+"Colonisation_of_Hokkaido": ["Colonisation of Hokkaido","colonisation of Hokkaido","Colonization of Hokkaido","colonization of Hokkaido","Japanese colonisation of Hokkaido"],
+"Hokkaidō_Development_Commission": ["Hokkaido Development Commission","Kaitakushi","Hokkaido Colonization Office","Hokkaido Colonial Agency"],
+"Tondenhei": ["tondenhei","Tonden-hei","tonden-hei"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -51872,7 +51894,17 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Income_Doubling_Plan": ["event","history","japan","economy","showa"],
 "Ministry_of_International_Trade_and_Industry": ["institution","history","japan","economy","showa"],
 "Developmental_state": ["concept","economy","politics","history"],
-"Lifetime_employment": ["practice","history","japan","labour","economy"]
+"Lifetime_employment": ["practice","history","japan","labour","economy"],
+"Ainu_bark_cloth": ["object","textiles","ainu","japan"],
+"Santan_trade": ["event","trade","ainu","sakhalin"],
+"Akinaiba_chigyō": ["institution","trade","ainu","edo"],
+"Basho_ukeoi": ["institution","trade","fishing","ainu"],
+"Koshamain's_War": ["war","ainu","hokkaido","muromachi"],
+"Shakushain's_revolt": ["war","ainu","edo","matsumae"],
+"Menashi–Kunashir_rebellion": ["war","ainu","edo","kurils"],
+"Colonisation_of_Hokkaido": ["event","colonialism","meiji","ainu"],
+"Hokkaidō_Development_Commission": ["institution","meiji","hokkaido","colonialism"],
+"Tondenhei": ["institution","military","meiji","hokkaido"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

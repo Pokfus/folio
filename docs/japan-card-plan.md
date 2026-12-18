@@ -1385,14 +1385,14 @@ that comes to hand.
     jp-888  iyomante
     jp-889  kamuy
     jp-890  yukar
-    jp-891  Ainu material culture
-    jp-892  Ainu trade with Japan and the continent
-    jp-893  The Matsumae domain and the Ainu
-    jp-894  The basho contract system
-    jp-895  Koshamain's War
-    jp-896  Shakushain's revolt
-    jp-897  The Menashi-Kunashir rebellion
-    jp-898  The colonisation of Hokkaido
+    jp-891  Attus
+    jp-892  Santan trade
+    jp-893  Akinaiba chigyō
+    jp-894  Basho ukeoi
+    jp-895  Koshamain’s War
+    jp-896  Shakushain’s revolt
+    jp-897  Menashi–Kunashir rebellion
+    jp-898  Colonisation of Hokkaido
     jp-899  Hokkaido Development Commission
     jp-900  Tondenhei
     jp-901  Hokkaido Former Aborigines Protection Act
