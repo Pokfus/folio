@@ -139,6 +139,7 @@
      rm-494 Trajan: life table, wars map, the right Selinus
      rm-497 Trajan's Column: the column in figures, dates-only number section, Dacian map
      rm-498 Forum of Trajan: front-to-back table, dedication-only number section, map
+     rm-503 Hadrian: life and travels, the right Caesar, travels map
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
    Uses playwright (NODE_PATH, as CI). */
@@ -1457,6 +1458,15 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const ftMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-498 map marks the forum, Rome, Damascus and Sarmizegetusa Regia", ["Forum of Trajan", "Rome", "Damascus", "Sarmizegetusa Regia"].every((x) => ftMap.includes(x)), JSON.stringify(ftMap));
+  await open("rm-503");
+  const HaV = await facts();
+  check("rm-503 life and travels table", HaV.label === "Hadrian's life and travels" && HaV.rows.length === 8 && /^24 January 76/.test(HaV.rows[0][0]) && /Britain/.test(HaV.rows[4][1]) && /Baiae/.test(HaV.rows[7][1]), JSON.stringify(HaV.rows.map((r) => r[0])));
+  check("rm-503 links the title Caesar and the heirs, not Julius Caesar or the later Commodus", HaV.links.includes("Caesar=Caesar_(title)") && HaV.links.includes("Antoninus=Antoninus_Pius") && HaV.links.includes("Marcus=Marcus_Aurelius") && !HaV.links.some((x) => /=(Julius_Caesar|Commodus)$/.test(x)) && ["Roman_Syria", "Africa_(Roman_province)", "Province_of_Asia"].every((k) => JSON.stringify(HaV.cellLinks).includes(k)), JSON.stringify([HaV.links, HaV.cellLinks]));
+  const haDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
+  check("rm-503's number section drops the unsourced wall row", !haDate.includes("Wall begun") && haDate.length === 3, JSON.stringify(haDate));
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
+  const haMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
+  check("rm-503 map marks Italica, Baiae, Rome, Athens, Jerusalem and Antinoopolis", ["Italica", "Baiae", "Rome", "Athens", "Jerusalem", "Antinoopolis"].every((x) => haMap.includes(x)), JSON.stringify(haMap));
   check("no page errors", errs.length === 0, errs.join(" | "));
   await b.close(); srv.close();
   console.log(`\n${pass} passed, ${fail} failed`);
