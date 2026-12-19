@@ -18649,7 +18649,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Spanish_American_wars_of_independence": "1808 – 1826",
 "Toussaint_Louverture": "c. 1743 – 7 April 1803",
 "British_Agricultural_Revolution": "c. 1700 – 1850",
-"Enclosure_(England)": "c. 1700 – 1850",
+"Enclosure_(England)": "c. 1200 – 1850",
 "Industrial_Revolution": "c. 1760 – 1840",
 "James_Watt": "1736–1819",
 "José_de_San_Martín": "1778–1850",
