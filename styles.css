@@ -9566,12 +9566,13 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 .fx-lines path.fx-dot{stroke-dasharray:1.5 3.5; stroke-linecap:round; stroke-width:1.6;}
 .fx-row{display:flex; justify-content:center; align-items:center;}
 /* a normal family tree (2026-12-19, on request): parents above; siblings left of the focus and partners right of it on ONE row; each
-   partner's children below that partner — a grid, one column per person on the middle row (famMount), the lines drawn by famLines */
+   the children one row below, each group placed under the line it hangs from — a grid, one column per person on the middle row (famMount), the lines drawn by famLines */
 .fx-grid{display:grid; grid-auto-columns:auto; column-gap:18px; row-gap:34px; align-items:center; justify-items:center;}
 .fx-par{justify-self:center;}
 .fx-cell{align-self:start;}
-.fx-own{display:flex; gap:14px; align-items:flex-start;}
-.fx-grid > .fx-kids{margin-top:0;}
+.fx-kidrow{position:relative; justify-self:stretch;}
+.fx-kidrow > .fx-g{position:absolute; top:0; width:max-content;}
+.fx-kidrow > .fx-pg > .fx-kids{margin-top:0;}
 .fx-link{width:20px; flex:none;} .fx-gap{width:22px; flex:none;}
 .fx-n.fx-sib{min-width:0; padding:4px 10px; font-size:.92em; color:var(--ink-soft);}
 .fx-g{display:flex; flex-direction:column; align-items:center;}
