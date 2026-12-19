@@ -76,7 +76,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 
 <!-- generated:begin (audit-seats.js --write-doc; do not edit by hand) -->
 
-**278 seats** (117 capital statements, 161 card-place years) over the card-linked polities; **119 (polity, seat, step) rows fail**, which is **50 entries over 40 polities** once steps are merged into year intervals.
+**282 seats** (117 capital statements, 165 card-place years) over the card-linked polities; **119 (polity, seat, step) rows fail**, which is **50 entries over 40 polities** once steps are merged into year intervals.
 
 | cause | entries | rows |
 |---|---|---|
@@ -117,7 +117,7 @@ CC0, through `state-capitals-spec.json`) is the way to bring them under the rule
 | qin | Xianyang (capital, cnh-191) | 751 BCE–352 BCE | 11.8–51.5 | 11.4 | other | the Xianyang row of the Qin-dynasty card (cnh-191) has no start or end qualifier and is read across the whole series (750 BCE on), while the dated Wikidata statement for the Qin state (cnh-155) reads 350–221 BCE: before 350 BCE the registry itself does not say Xianyang was Qin's seat |
 | qin | Xianyang (capital, cnh-191) | 351 BCE–317 BCE | 51.5 | 51.5 | source | the raw row leaves it 51.5 km outside |
 | qing | Beijing (capital, wh-716) | 1644 CE | 99.5 | 99.5 | source | the raw row leaves it 99.5 km outside; the point lies in ming |
-| qing | Mukden (capital, wh-716) | 1625 CE, 1900 CE–1904 CE | 39.0–155.5 | 39.1 | source | the raw row leaves it 39.1 km outside; the point lies in ming |
+| qing | Mukden (capital, wh-716) | 1625 CE, 1900 CE–1904 CE | 39.0–155.5 | 39.1 | source | the raw row leaves it 39.1 km outside; the point lies in ming, russia_1900 |
 | rome | Milan (capital, wh-358) | 402 CE | 18.1 | 17.9 | source | the raw row leaves it 17.9 km outside |
 | rome | Rome (capital, rm-091) | 481 BCE–339 BCE, 407 CE–413 CE, 455 CE–457 CE | 2.8–23.6 | 2.8 | source | the raw row leaves it 2.8 km outside |
 | rus | Kyiv (capital, ru-036) | 1236 CE–1240 CE | 711.8 | 711.1 | source | the raw row leaves it 711.1 km outside |
@@ -471,6 +471,15 @@ is generalised there.
 
 The same audit added 56 series (19 linked, 37 unlinked) and ended the Huns with 468 (`polity-spec.json` `years`). `history.bin` 10,898,876 → 11,296,500
 bytes; `check-history.js`'s coarse-crossings base 1,148 → 2,433 (`docs/atlas-year-audits/600.md` N11).
+
+### 8.4 The year audit of 1900 CE (2026-12-19): Luxembourg over the Netherlands
+
+| fix | years | derived from | what it changes at 1900 |
+|---|---|---|---|
+| `luxembourg` (ring fix) | 1890–1914 | Cliopatria's own Luxembourg ring of 1890–1914, unchanged (`from` = `ring`), `over` the Netherlands | Cliopatria's Netherlands row of 1871–1916 holds Luxembourg (2,390 km², 99 % of the Luxembourg row), so the build would nest Luxembourg in the Netherlands. The personal union ended on 23 November 1890 (Wikidata, CC0: William III, Q125649, King of the Netherlands and Grand Duke of Luxembourg to 1890-11-23; Adolphe, Q57302, Monarch of Luxembourg from that day). No vertex moves; the check puts Luxembourg (city) 15.39 km inside, 2,392.1 km², area change 0.0 % (the owner chose that Luxembourg prevails) |
+
+The same audit added 72 series (3 linked: the Congo Free State, the British Raj, Qajar Iran; 69 unlinked) and raised `build-history.js`'s stop rule
+from 12 to 24 MB (`HIST_STOP_BYTES`, the owner). `history.bin` 11,296,500 → 11,623,512 bytes (`docs/atlas-year-audits/1900.md`).
 
 ## 9. Islands with no owner (2026-12-06)
 

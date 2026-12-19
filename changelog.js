@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2011", released: "2026-12-19T21:04Z" };
+window.FOLIO_VERSION = { v: "1.2018", released: "2026-12-19T22:14Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-19",
     t: "New Contrast and Scroll themes, game tiles on phones, a plainer logo",
     items: [
+      "The <b>Atlas</b> now draws 72 more states around 1900, from Europe's powers and the Americas to the colonial empires in Africa and Asia.",
       "In family trees, real historical people now show their birth and death years, with their age, under their names.",
       "Family trees now look like a normal family tree: siblings left, partners right on one row, and children straight below their parents.",
       "A family tree now shows each name's source number right behind the name, as a normal citation, and at most one per name.",
@@ -52,13 +53,13 @@ window.CHANGELOG = [
       "The <b>data section</b> of 985 World History cards now lists, in date order, the four key facts a beginner should learn with the answer.",
       "880 World History cards have rewritten questions that no longer repeat what their data section says.",
       "Five World History glossary terms have corrected date lines that now agree with their cards.",
-      "The <b>data section</b> of 250 Ancient Rome cards now lists, in date order, the four key facts a beginner should learn with the answer.",
-      "215 Ancient Rome cards have rewritten questions that no longer repeat what their data section says.",
+      "The <b>data section</b> of 500 Ancient Rome cards now lists, in date order, the four key facts a beginner should learn with the answer.",
+      "384 Ancient Rome cards have rewritten questions that no longer repeat what their data section says.",
       "Six new continent collections are planned under Geography — <b>Europe, Asia, Africa, North America, South America</b> and <b>Oceania</b> — with cards to come.",
       "<b>40 new cards</b> in Japan (Geography), completing it: its mountains, volcanoes, ranges and plains, each asked on the map.",
-      "The <b>data section</b> of 750 Ancient Egypt cards now lists, in date order, the four key facts a beginner should learn with the answer.",
-      "748 Ancient Egypt cards have rewritten questions that no longer repeat what their data section says.",
-      "The dates on 213 Ancient Egypt cards and 66 glossary terms now follow one <b>conventional chronology</b>, with other datings named as such.",
+      "The <b>data section</b> of 1000 Ancient Egypt cards now lists, in date order, the four key facts a beginner should learn with the answer.",
+      "998 Ancient Egypt cards have rewritten questions that no longer repeat what their data section says.",
+      "The dates on 243 Ancient Egypt cards and 72 glossary terms now follow one <b>conventional chronology</b>, with other datings named as such.",
     ],
   },
   {
