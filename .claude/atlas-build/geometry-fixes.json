@@ -19139,6 +19139,115 @@
     "592..601": "1aeb96493d0c83fac91e86630c38c29d34225880dbbab5666edf79d9d381094b"
    },
    "pins": {}
+  },
+  {
+   "series": "luxembourg",
+   "name": "Luxembourg",
+   "date": "2026-12-19",
+   "what": "Luxembourg, 1890–1914: Cliopatria's own Luxembourg ring, unchanged, drawn over its Netherlands row of 1871–1916 where the two overlap.",
+   "why": "Cliopatria v0.2.0 draws the Netherlands row of 1871–1916 with Luxembourg inside it (2,390 km², 99 % of the Luxembourg row of 1890–1914), so the build would nest Luxembourg in the Netherlands and name the Netherlands its overlord. The personal union of the Netherlands and Luxembourg ended in 1890, (23 November) when William III died, Wilhelmina succeeded in the Netherlands and the grand duchy passed to Adolphe of Nassau-Weilburg; from then Luxembourg had no Dutch overlord (the year audit of 1900 CE; the owner chose that Luxembourg prevails). No vertex moves: the ring is the source's, and only the precedence changes.",
+   "evidence": [
+    "Cliopatria v0.2.0, rows Name=\"Netherlands\" 1871–1916 and Name=\"Luxembourg\" 1890–1914: both hold Luxembourg (6.13 E, 49.61 N)",
+    "Wikidata (CC0), read 2026-12-19 through query.wikidata.org: William III (Q125649) holds both King of the Netherlands (Q2045066) and Grand Duke of Luxembourg (Q3276071) from 1849-03-17 to 1890-11-23; Adolphe of Nassau-Weilburg (Q57302) is Monarch of Luxembourg (Q113956811) from 1890-11-23 to 1905-11-17, while Wilhelmina succeeded in the Netherlands"
+   ],
+   "licence": "Cliopatria v0.2.0, CC BY 4.0: the ring is the source's own, unchanged",
+   "from": [
+    [
+     6.166939258575439,
+     49.98000717163086
+    ],
+    [
+     6.338570117950439,
+     49.84712600708008
+    ],
+    [
+     6.348425388336182,
+     49.51522445678711
+    ],
+    [
+     6.099801540374756,
+     49.44889450073242
+    ],
+    [
+     5.84482479095459,
+     49.58156967163086
+    ],
+    [
+     5.74549674987793,
+     50.04647445678711
+    ],
+    [
+     6.076801300048828,
+     50.17946243286133
+    ],
+    [
+     6.078903675079346,
+     50.11296081542969
+    ],
+    [
+     6.162819862365723,
+     50.11296081542969
+    ],
+    [
+     6.164880752563477,
+     50.04647445678711
+    ]
+   ],
+   "ring": [
+    [
+     6.166939258575439,
+     49.98000717163086
+    ],
+    [
+     6.338570117950439,
+     49.84712600708008
+    ],
+    [
+     6.348425388336182,
+     49.51522445678711
+    ],
+    [
+     6.099801540374756,
+     49.44889450073242
+    ],
+    [
+     5.84482479095459,
+     49.58156967163086
+    ],
+    [
+     5.74549674987793,
+     50.04647445678711
+    ],
+    [
+     6.076801300048828,
+     50.17946243286133
+    ],
+    [
+     6.078903675079346,
+     50.11296081542969
+    ],
+    [
+     6.162819862365723,
+     50.11296081542969
+    ],
+    [
+     6.164880752563477,
+     50.04647445678711
+    ]
+   ],
+   "over": [
+    "netherlands"
+   ],
+   "overWhy": "Luxembourg left the personal union with the Netherlands in 1890; the Netherlands row that still holds it is drawn under it.",
+   "check": {
+    "point": [
+     6.1319,
+     49.6116
+    ],
+    "name": "Luxembourg (city)",
+    "minInsideM": 13000,
+    "maxAreaChange": 0.001
+   }
   }
  ]
 }
