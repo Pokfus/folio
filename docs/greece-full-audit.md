@@ -4,6 +4,33 @@
 difficulty-2 cards, so `data.js`, `data-extra/` and `app.js` were not touched). This file is the work list for later fix threads, batch by
 batch. It complements `docs/greece-refinement-audit.md` (the rules and the Sep–Oct 2026 ledger) and does not repeat its reasoning.
 
+## Fixed since (2026-12-19, on request)
+
+The owner asked for the picture rule to be made "whatever is most practical" and for the citation failures, the data sections
+(chronology consistency) and every glossary issue below to be fixed. The 118 difficulty-2 cards still waiting for the rework thread
+(no example table) were left alone throughout; their findings below still stand.
+
+- **Pictures.** The rule (`docs/greece-refinement-audit.md`, Images) now accepts any standard Commons thumbnail (960, 1280 or 1920 px);
+  a new picture takes 960 px, or the original when the file is narrower. The full-size originals of §2 were moved to the 960-pixel
+  thumbnail, the files under 960 px keep their original, and the three `?utm_source` links lost the query string.
+- **Citations.** The dead Pechatnova PDF (`gr-663`, `gr-665`) now points at the journal's own copy, checked to be the same article;
+  `gr-874`'s withdrawn chapter PDF (HTTP 451) is cited as the printed book with its catalogue record. The server-error links were
+  tried again: `odysseus.culture.gr` fails at this session's proxy (a connection timeout), and the Perseids CTS server still answers 502,
+  so both stay **unconfirmed**, not faults. The landing-page citations (GRBS, archive.org, OAPEN) resolve and were left as they are.
+  §5: `gr-445`'s length row is in the prose with its marker; the Acropolis Museum and YSMA pages refuse every automated fetch, so
+  `gr-494` and `gr-644` stay unconfirmed; Perseus confirms Acropolis 654 as "ca. 560 BC" with "a broad, v-shaped, archaic smile" (`gr-334`);
+  `gr-593`'s 440 – 430 BCE is in BMCR 2021.04.10, and its 460 – 450 BCE is stated on none of its pages (BMCR 2013.04.06 has "the late
+  460s and early 450s") — **still to decide**.
+- **Data sections.** D.order and D.pin are clear outside the pending cards, except `gr-483`, `gr-521` and `gr-701`, whose rows are in
+  order but whose month-and-range values the sort parser misreads. D.not-in-prose went from 118 cards to the pending ones and the size
+  rows: 117 data sections were rewritten from their own background (every figure now in the prose, ages and places the prose does not
+  state removed), 18 cards that had none got one, short split years are written in full ("307/306", which the parser read as 6 BCE),
+  and the `chronology-pins` block was re-synced to the data sections (`docs/greece-chronology.md`).
+- **Glossary.** "Greek(s)" opens Ancient Greece and "Earth" the goddess across the collection; "elder", "spoke", "liberator" and
+  "Pilgrims" no longer reach the Russian, wheel, American-newspaper and Plymouth terms outside their collections; the one-card
+  wrong senses are opted out in `GLOSS_OFF_CARD_GR` (`app.js`). Medea's links were already right (hand-written); its Learn-more link now
+  opens the figure, not the play. The French / German / British links were left: they are the modern states, the right sense.
+
 **Measured on 19 Dec 2026** against `main` at `fed77e0`. Where the cards stand: difficulty 1, 86 cards, all reworked (each has a table);
 difficulty 2, 144 cards, 26 with a table (the brief said 28 reworked — the two-card gap is unconfirmed: either two reworked cards carry no
 table or the figure is off), the other 118 belong to the rework thread and every finding on them is labelled **"d2, pending rework"**;
