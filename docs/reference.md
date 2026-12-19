@@ -6341,6 +6341,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   (the canvas globe parses and blends them). **Seven themes were REMOVED on request** (atlas, press, bloom,
   tide, scroll, grove, dynasty), and clay and garden with them; a saved selection of one falls back to folio
   via the `THEMES` whitelist. **Don't reintroduce them, and read `THEMES` rather than quoting a count.**
+  **The NAME Scroll came back (2026-12-19, on request) as a NEW theme** — a medieval fantasy RPG interface (parchment
+  in gilt frames, bevelled plaque buttons, Cinzel capitals; torchlit leather at night); its block, with the reasoning, is
+  the last in styles.css. Nothing of the retired "scroll" was reused.
   **Collection banners and all theme decorations are STATIC — no animated patterns** (removed on request).
   Themes register in `THEMES` plus the `THEME_OPTS` picker table, **both at module scope beside each other**
   since the chest overlay, the friends list and the admin tab all draw a theme. **Five of the six are
