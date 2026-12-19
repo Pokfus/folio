@@ -80,7 +80,9 @@ const romeSites = [...REG.values()].filter((r) => r.src === "places" && r.within
 const ROME_PLACE = romeSites.find((id) => AS.markClass(REG.get(id).kind, REG.get(id).sub || "") && nCards(id) >= 3), ROME_PLACE_NAME = ROME_PLACE ? REG.get(ROME_PLACE).name : "(no place of Rome has three cards)";
 const romePlaceCards = IDX.cardsOfPlace.get(ROME_PLACE) || [], romePlaceOwn = romePlaceCards.slice(0, Math.max(2, Math.floor(romePlaceCards.length / 2)));
 const romeCards = romePlaceOwn.concat(cards.filter((c) => !romePlaceCards.includes(c.id) && (c.places || []).some((p) => romeSites.includes(p))).slice(0, 16 - romePlaceOwn.length).map((c) => c.id));
-const farRome = cards.filter((c) => !romePlaceCards.includes(c.id) && (c.places || []).some((p) => FAR_ROME.includes(p))).slice(0, 3).map((c) => c.id);
+/* two cards of Veii and one of Monte Cavo, each by name (2026-12-19): "the first three cards of either" became three Veii cards once migrate-places.js gave more
+   rm- cards their places (the year audit of 1900 CE), and Monte Cavo, which the check below names, fell out of the reader's set */
+const farRome = [...new Set(FAR_ROME.flatMap((fp, k) => cards.filter((c) => !romePlaceCards.includes(c.id) && (c.places || []).includes(fp)).slice(0, k ? 1 : 2).map((c) => c.id)))];
 const fcCards = (IDX.cardsOfPlace.get("pl:q170526") || []).slice(0, 1);   // the Fertile Crescent: a region, a name with no dot
 /* THE NAMES' FIXTURES (2026-12-06). "Second Battle of El Alamein" was the second two-line name and §15's long title: its row left the registry with the re-derived places (2026-12-04) and a battle is
    marked in its own year only (2026-12-05). The two-line battle is now the registry's own dated battle row with the longest name (the Battle of the Caudine Forks, read in ITS year, where the page
