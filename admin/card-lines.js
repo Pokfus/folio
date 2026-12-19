@@ -223,7 +223,7 @@
   var SANITIZE_COLOR = /^(?:#[0-9a-f]{3,8}|rgba?\([\d\s.,%]+\)|hsla?\([\d\s.,%deg]+\)|[a-z]{3,20})$/i;
   var SANITIZE_CLASSES = ["blank", "dt", "dt-k", "dt-v", "tr-pinline", "tr-pin", "ttip", "ans-term",
     "card-img", "note", "quote", "small", "center", "fn", "keep-name"];
-  var CURATED_CLASSES = ["dt-sub"];   // the number section's sub-line (a place under a date): 2,362 uses in the shipped cards
+  var CURATED_CLASSES = ["dt-sub"];   // the data section's sub-line (a place under a date): 2,362 uses in the shipped cards
   /* A glossary key on a curated card is a Wikipedia slug, so it carries what the community rule refuses:
      brackets, commas, apostrophes, accents ("Social_War_(91–87_BCE)", "The_Farmer's_Instructions"). It is
      only ever an attribute value and a lookup key, so the curated rule refuses just what could leave the

@@ -194,11 +194,20 @@ function audit(c) {
       // a figure with its unit or noun is not a year: "c. 610 cm³", "149 pieces" (2026-12-19, the four tidbits)
       const small = [...vy.replace(/\d[\d,.]*(?:\s*[–-]\s*\d[\d,.]*)?(?=\s*(?:[a-z%³²]|°)(?!o\b|nd\b|r\b))(?!\s+(?:to|and|or)\b)/g, "").matchAll(/(?<![\d,.])(\d{3})(?![\d,.])/g)].map((m) => +m[1]);
       if (small.length && !/\b(BCE|CE|BP|Mya|kya)\b|\b(?:million|billion) years ago\b/.test(vy)) finding(out, "D.era", "\"" + v + "\" has a year under 1000 with no era");
-      // a row that states no date at all is a fact (the four tidbits, 2026-12-19: "numbers sections may include
+      // a row that states no date at all is a fact (the four tidbits, 2026-12-19: "data sections may include
       // information without numbers"), so D.not-a-date is retired and only a row that does name a year is held above
       if (/\d\s*[–-]\s*c\.\s*\d/.test(v)) finding(out, "D.c-in-range", "\"" + v + "\" puts c. inside a range");
       if (/(^|\s)(c\.\s*)?\d[\d,]*\s*[–-]\s*$|[–-]\s*$/.test(v)) finding(out, "D.dangling", "\"" + v + "\" ends on a dash");
     });
+    // the dated rows run in chronological order (2026-12-19, on request); a row with no date may sit anywhere
+    let prevY = null, prevL = "";
+    for (const m of ad.matchAll(/<span class="dt-k">([^<]*)<\/span><span class="dt-v">([^<]*)<\/span>/g)) {
+      const ry = cardYears({ answerDate: m[2] });
+      if (!ry.length) continue;
+      const y0 = Math.min(...ry);
+      if (prevY != null && y0 < prevY) finding(out, "D.order", "\"" + m[1] + "\" comes after \"" + prevL + "\" but is earlier");
+      prevY = y0; prevL = m[1];
+    }
     const ys = cardYears(c);
     if (!ys.length) finding(out, "D.sort", "the date line yields no sort year");
     // every year printed on the line is in the background too

@@ -5622,7 +5622,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
 - **The answer box's ledger** (2026-12-14, on request: design 1 of six mock-ups, "without the deck name and the 'in
   numbers' section header"). `buildBack` gives `.answer` the class `.ans-ledger` — a two-column grid: `.answer-main` (term,
   flag, Chinese name; `.ans-kind`, the kind read off the tags by `answerKindOf` with THREAD_KINDS / THREAD_NARROWS'
-  rule and an icon from `answerKindIcon`, stands at its TOP RIGHT in `.ans-head`, centred on the ANSWER label's line — 2026-12-14, on request) and `.ans-side`, the number section's panel behind a hairline. The number section
+  rule and an icon from `answerKindIcon`, stands at its TOP RIGHT in `.ans-head`, centred on the ANSWER label's line — 2026-12-14, on request) and `.ans-side`, the data section's panel behind a hairline. The data section
   NEVER names the kind or counts the sources (2026-12-14, on request): a card with no date line is NOT a ledger — no
   panel, its term takes the box and `.ans-kind` still stands top right. Nor is a card with a figures grid (`cardFactsHTML`,
   map and artwork cards — the grid already owns the right; no `.ans-kind` there). Below 640px the panel stacks under the term. The literal
@@ -9902,7 +9902,7 @@ Three site-wide pieces came out of it; `.claude/test-card-page-extras.js` guards
   on wh-001 and withdrawn the same day; the card quotes Lucretius, Book 5 (letters came late, so "our age" sees back only "where reason shows us a footprint").
 - **A locator's `note` and `frame`** — docs/map-cards.md, last section.
 - **wh-003 (Stone Age), the next card**: the background put in time order, the Greek of Palaeolithic and Neolithic, Africa's Middle Stone Age told apart from
-  the Mesolithic; the Example table (above, `label`); Darwin's *Descent of Man* quoted; the number section's "Ended first c. 3300 BCE" (uncited) became
+  the Mesolithic; the Example table (above, `label`); Darwin's *Descent of Man* quoted; the data section's "Ended first c. 3300 BCE" (uncited) became
   "Bronze Age c. 3300 BCE", pinned to Aşınmaz et al. by `dateCites`; a Cintegabelle handaxe as the picture.
   Its third Think-it-through question became "Why does Africa use a different periodisation system than Europe and Asia?" (Malan 1957, Villa et al. 2012).
 - **wh-004 (human evolution)**: an Example table of eight members of the human family (dates from each species card's sources, brain sizes from Tattersall

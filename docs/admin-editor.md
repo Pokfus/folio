@@ -235,7 +235,7 @@ allowlists (every shipped HTML value passes through it unchanged — `test-card-
 equal `card-io.js`'s and `app.js`'s; `test-card-lines.js` §1 fails when they drift. Re-run after touching any of it:
 `node .claude/test-card-lines.js` (in CI) and `test-admin-editor.js` §7.
 
-**Phase 1 covers** field edits on existing cards: `question`, `answer`, `answerDate` (the number section), `abstract`,
+**Phase 1 covers** field edits on existing cards: `question`, `answer`, `answerDate` (the data section), `abstract`,
 `answerText`, `difficulty`, `undatable`, `timeline` (the editor's `cardTimeline` delta, saved as `card.timeline`),
 `sources`, `dateCites`, `image`, `video`, `questions` (emptied only). **Not covered — these keep the old overlay path and
 still publish to `content_overrides`**: created and deleted cards, deck moves and membership (`COLLECTION_TREE`), the
@@ -247,8 +247,8 @@ never adopted from it (`overlayFromCloud`); every other kind is published and ad
 `.claude/bake-overrides.js` (fetch the row, three-way merge each delta against the files as they stood at the edit's
 `meta` time, write through `card-io.js`; `--dry` prints only). Run on 2026-12-17: 68 cards, 78 fields baked (33 merged
 word by word), 11 fields kept as the files have them where the two sides changed the same words (cnh-512 abstract and
-number section, eg-001 abstract, eg-673 question, gr-897 number section, jp-289 abstract, jp-333 abstract, rm-371 number
-section, ru-716 abstract, wh-403 abstract and number section). After deploy the row's `cards` and `cardTimeline` keys are
+data section, eg-001 abstract, eg-673 question, gr-897 data section, jp-289 abstract, jp-333 abstract, rm-371 number
+section, ru-716 abstract, wh-403 abstract and data section). After deploy the row's `cards` and `cardTimeline` keys are
 dead weight; remove them with
 `update public.content_overrides set data = data - 'cards' - 'cardTimeline' where id = 1;` (the touch trigger stamps
 `updated_at`).

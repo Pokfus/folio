@@ -355,7 +355,7 @@ ten and added serially.
   against the Statistics Bureau's *Statistical Observations of Municipalities 2026* (e-Stat, total land area 2024): all agree
   within 3% except Urayasu (18.8 against 17.25 km²; the card takes e-Stat's), and Himeji, Akashi and Hiratsuka, which no
   opened city page gave, take e-Stat's figure (noted on each card).
-- **The number section**: 41 cards carry a sourced one (castle, city status, merger, disaster); 59 are `undatable`.
+- **The data section**: 41 cards carry a sourced one (castle, city status, merger, disaster); 59 are `undatable`.
   Difficulty 3 on 11 cards, 4 on 58, 5 on 31; 744 sources in all, every URL opened; 71 cards use their one `[in Japanese]`.
   `gjp-798` Imabari cites nippon.com's castle article in its Spanish edition (`[in Spanish]`, no English edition found).
 - **Wikipedia links** were written from the titles the coordinates came from (no resolver run; Wikipedia was rate-limiting):

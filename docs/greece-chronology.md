@@ -604,7 +604,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | event or person | the collection says | source |
 |---|---|---|
 | Classical period | 480 – 323 BCE; Early Classical 480 – 450 BCE in art history | Hansen's and Major's reviews; Greenland's review (`gr-586`) |
-| Greek tragedy | a genre; its number section (2026-12-15) the three dates of the prose: *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' statues and official texts after 338 BCE | Lambert's review of Hanink (`gr-587`) |
+| Greek tragedy | a genre; its data section (2026-12-15) the three dates of the prose: *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' statues and official texts after 338 BCE | Lambert's review of Hanink (`gr-587`) |
 | City Dionysia | begun in the third quarter of the 6th century BCE (one study, prose only); the Fasti's first preserved year 473/472 BCE | Delattre's review; Lambert's review of Millis and Olson (`gr-588`) |
 | Tragic chorus | no line: an institution; the chorus of the 4th century BCE (prose only) | Hanink's review of Jackson (`gr-589`) |
 | Thespis | first performed about 534 BCE on the Parian Marble; 536/535 – 533/532 BCE (the 61st Olympiad) in the Suda (two rows, each said whose); Peisistratus' tyranny from 561/560 BCE (prose only) | Palladini's and Martin's reviews; Suda On Line; Perrin's note to Plutarch, *Solon* 32 (`gr-590`) |
@@ -612,7 +612,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | *Oresteia* | produced 458 BCE | Smith's *Dictionary*; Hammond 1972; Halleran's review (`gr-592`) |
 | *Prometheus Bound* | 460 – 450 BCE if Aeschylus wrote it; 440 – 430 BCE on a stylometric study that denies him the play (two rows, each said whose) | Sutton 1983; Barrios-Lech's review of Manousakis (`gr-593`) |
 | *Seven Against Thebes* | produced 467 BCE | Stama's review (in Italian); Hammond 1972 (`gr-594`) |
-| Sophocles | born about 497 BCE (the number section c. 497 BCE since 2026-12-15); first won 468 BCE; hellenotamias 443/442 BCE; general 441/440 BCE, and by Livius again 428 and 423/422 BCE; proboulos 413 BCE; died 406/405 BCE | Hammond 1988; Le Guen's review; Lendering, Livius; Hetrick's review (`gr-595`) |
+| Sophocles | born about 497 BCE (the data section c. 497 BCE since 2026-12-15); first won 468 BCE; hellenotamias 443/442 BCE; general 441/440 BCE, and by Livius again 428 and 423/422 BCE; proboulos 413 BCE; died 406/405 BCE | Hammond 1988; Le Guen's review; Lendering, Livius; Hetrick's review (`gr-595`) |
 | *Oedipus Tyrannus* | no line: the 430s BCE on one edition, the 420s BCE on another (prose only) | Wallace's and Mahoney's reviews (`gr-596`; `gr-938` and `gr-939` still carry an unsourced "c. 429 BCE" row) |
 | *Antigone* | staged 442 – 441 BCE; a prize for old tragedies from 387/386 BCE | Jebb's introduction; Norwood; Gastaldi's review (in Spanish) (`gr-597`) |
 | *Ajax* | no line: undatable (probably the 440s BCE, prose only) | Norwood; Jebb (`gr-598`) |
@@ -789,7 +789,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | siege of Gaza | 332 BCE | Jona Lendering, “Alexander the Great 2.7: The Levant,” Livius.org, accessed 22… (`gr-718`) |
 | Memphis | 332 BCE | Jona Lendering, “Alexander the Great 2.8: Egypt,” Livius.org, accessed 22 October… (`gr-719`) |
 | founding of Alexandria | 331 BCE | Luisa Ferro and Giulio Magli, “The Astronomical Orientation of the Urban Plan of… (`gr-720`) |
-| founding of Alexandria: number section | planned January 331 BCE; founding ceremony 7 April 331 BCE | Lendering, “Alexander the Great 2.8: Egypt,” Livius.org (`gr-720`) |
+| founding of Alexandria: data section | planned January 331 BCE; founding ceremony 7 April 331 BCE | Lendering, “Alexander the Great 2.8: Egypt,” Livius.org (`gr-720`) |
 | oracle of Ammon | 331 BCE | Evangelia Anagnostou-Laoutides, review of Claude Mossé, Alexander: Destiny and Myth,… (`gr-721`) |
 | Battle of Gaugamela | 1 October 331 BCE | Gregory Crane, review of Laetitia Graslin-Thomé, Philippe Clancier and Julien… (`gr-722`) |
 | surrender of Babylon | October 331 BCE | Jona Lendering, “Mazaeus,” Livius.org, last modified 2020, (`gr-723`) |
@@ -945,19 +945,19 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | event or person | the collection says | source |
 |---|---|---|
 | Alexandria: Founded | 331 BCE | Luisa Ferro and Giulio Magli, “The Astronomical Orientation of the Urban Plan of… (`gr-801`) |
-| Alexandria: number section | founded April 331 BCE; Ptolemaic rule 323 – 30 BCE; taken by Augustus 30 BCE | Strabo 17.1.10; Mark, World History Encyclopedia (`gr-801`) |
+| Alexandria: data section | founded April 331 BCE; Ptolemaic rule 323 – 30 BCE; taken by Augustus 30 BCE | Strabo 17.1.10; Mark, World History Encyclopedia (`gr-801`) |
 | Library of Alexandria | founded under Ptolemy I (304 – 282 BCE) or his son; Caesar's fire 48 BCE; Aurelian's recapture 273 CE; the Serapeum destroyed 391 CE; the tale of 642 CE a later invention | Berti and Costa; Bagnall 2002 (`gr-802`) |
 | Alexandria: Ptolemaic rule | 323 – 30 BCE | Joshua J. Mark, “Alexandria, Egypt,” World History Encyclopedia, accessed 23 October 2026, (`gr-801`) |
 | Archimedes: The Method found; Conon of Samos | The Method found in a 10th century palimpsest, summer 1906; Conon of Samos born c. 280 BCE, died c. 220 BCE | O’Connor and Robertson, MacTutor “Archimedes of Syracuse” and “Conon of Samos” (`gr-819`) |
 | Stoicism: its heads and teachers | founded c. 300 BCE; Cleanthes c. 331 – c. 232 BCE (Loeb heading of Diogenes Laertius 7.168); Chrysippus head c. 230 – 206 BCE; Diogenes of Babylon at Rome 155 BCE; Epictetus expelled from Rome 93 CE; Marcus Aurelius emperor 161 – 180 CE | Durand, Shogry and Baltzly, SEP “Stoicism”; Pigliucci, IEP “Stoicism” (`gr-838`) |
 | Epicurus and his school | born 341 BCE; to Athens 323 BCE; Colophon 321 BCE; Mytilene and Lampsacus c. 311 BCE; the Garden 307/06 BCE; died 270 BCE (the Loeb heading prints 271); Philodemus c. 110 – c. 30 BCE; Herculaneum buried 79 CE; Diogenes of Oenoanda 2nd century CE | Konstan, SEP “Epicurus”; Blank, SEP “Philodemus” (`gr-841`) |
-| Epicurus: number section | born February 341 BCE; back at Athens 307/06 BCE (age 34–35); died 270 BCE, or 271 BCE | Konstan, SEP “Epicurus”; Diogenes Laertius 10.1–16 (`gr-842`) |
+| Epicurus: data section | born February 341 BCE; back at Athens 307/06 BCE (age 34–35); died 270 BCE, or 271 BCE | Konstan, SEP “Epicurus”; Diogenes Laertius 10.1–16 (`gr-842`) |
 | Actium campaign | Antony and Cleopatra towards Greece 32 BCE; Agrippa in the western Peloponnese early 31 BCE; the battle 2 September 31 BCE; siege of Alexandria and the suicides 30 BCE | Lendering, Livius “Actium (31 BCE)” (`gr-874`) |
 | Cleopatra VII: her life | born December 70 or January 69 BCE; came to the throne 51 BCE; beaten near Pelusium 48 BCE; sole ruler and Caesarion born 23 June 47 BCE; in Rome 46 BCE; back in Egypt 44 BCE; met Antony at Tarsus 41 BCE; the twins born 40 BCE; "new Isis" 34 BCE; Actium 31 BCE; death reported 12 August 30 BCE | Lendering, Livius “Cleopatra VII Philopator” (`gr-876`) |
 | Zeus in the Linear B tablets | Knossos and Pylos palace period c. 1400 – 1200 BCE; the Khania honey tablet 13th century BCE | Palaima, “Appendix One: Linear B Sources” (`gr-890`) |
-| Hera: number section and sanctuaries | Hesiod’s Theogony c. 700 BCE; the large Samian sanctuary 7th century BCE | Hesiod, Theogony 921–929; Holmberg on O’Brien, BMCR 1995.02.04 (`gr-891`) |
-| Demeter: number section and the hymn | Hesiod’s Theogony c. 700 BCE; the Homeric Hymn to Demeter, lines 1–495 | Hesiod, Theogony 912–914; Homeric Hymn to Demeter 1–495, trans. Evelyn-White (`gr-893`) |
-| Hades: number section | Hesiod’s Theogony c. 700 BCE | Hesiod, Theogony 453–458; Howe on Edwards, BMCR 2005.09.13 (`gr-895`) |
+| Hera: data section and sanctuaries | Hesiod’s Theogony c. 700 BCE; the large Samian sanctuary 7th century BCE | Hesiod, Theogony 921–929; Holmberg on O’Brien, BMCR 1995.02.04 (`gr-891`) |
+| Demeter: data section and the hymn | Hesiod’s Theogony c. 700 BCE; the Homeric Hymn to Demeter, lines 1–495 | Hesiod, Theogony 912–914; Homeric Hymn to Demeter 1–495, trans. Evelyn-White (`gr-893`) |
+| Hades: data section | Hesiod’s Theogony c. 700 BCE | Hesiod, Theogony 453–458; Howe on Edwards, BMCR 2005.09.13 (`gr-895`) |
 | Athena: Itonia at Coronea | Agorakritos’ statue for the temple after 447 BCE | Tufano on Lalonde, BMCR 2020.06.06 (`gr-896`) |
 | Artemis: Ephesus | the rebuilt temple admired until 263 CE; the mysteries mid-4th century BCE to mid-3rd century CE | Santi on Léger, BMCR 2019.07.33; Wendt on Rogers, BMCR 2013.10.05 (`gr-898`) |
 | Pharos of Alexandria: Built | c. 300 – 280 BCE | Mark Cartwright, “Lighthouse of Alexandria,” World History Encyclopedia, accessed 23… (`gr-804`) |

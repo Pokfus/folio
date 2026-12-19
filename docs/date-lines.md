@@ -72,7 +72,7 @@ two lines of Node against `cardYears` and is the only thing that can see this.
 
 ## The four tidbits (2026-12-19, on request)
 
-The owner asked that **every number section list the four main tidbits of brief factual information a
+The owner asked that **every data section list the four main tidbits of brief factual information a
 beginning student would need about the card's topic**: for a person the dates of birth, death and reign and
 their title or chief achievement; for a god the main temple, aspect and genealogy; for a war or battle its
 dates, numbers and outcome; for a building its dates of construction and size — whatever a young learner new
@@ -83,6 +83,17 @@ for a number (a species, a range, an outcome, a god's aspect are all rows), and 
 importance, not by whether they hold a number. Every figure must already be in the card's
 background (`D.not-in-prose` still checks), group four-digit figures with commas so `cardYears` never reads
 them as a year, and update the card's line in `docs/wh-chronology.md`'s pins when its figures change.
+
+**Renamed, and two more rules (2026-12-19, on request).** The section is the **data section** wherever a
+reader or the owner sees it ("to avoid confusion"). **Its dated rows run in chronological order** — a row
+whose own value yields a year through `cardYears` never stands above an earlier one; rows with no date may
+sit anywhere (the batch puts them after the dated rows). `greece-audit.js` reports `D.order`, so `add-card.js`
+refuses a new card that breaks it. **The question repeats nothing the data section says**: choose the four
+facts first, then write a question that identifies the term from its other features, holding to every
+question rule (`docs/card-authoring.md`). `node .claude/check-question-data.js --prefix=wh- --range=…`
+reports both — the shared words are leads to read, not faults (a generic "tools" in both is fine; "walked
+upright" in the question and "Gait: walked upright" in the section is not). At the rename it found **413
+cards site-wide whose dated rows are out of order**; only the batch below has been fixed.
 
 **Done:** World History `wh-001`–`wh-025` (the first audit batch, 2026-12-19). **Still to audit:** the rest
 of World History and every other collection.

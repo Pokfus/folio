@@ -23552,7 +23552,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const U_IN_RX = /\d\s*in\.?\s*$/i;
   /* …AND A BARE "mi" AFTER A FIGURE IS MILES (2026-12-05, on request: cnh-512's "a little over 1 kilometre (0.6 mi)" showed both figures; 172 brackets of the corpus
      end in "<number> mi", all of them miles). The same shape as the inches rule: the figure, the abbreviation, the end of the bracket. */
-  /* …and after a scale word too (2026-12-10, on request: astro-112's "57.9 million km (36 million mi)" showed both figures in its number section) */
+  /* …and after a scale word too (2026-12-10, on request: astro-112's "57.9 million km (36 million mi)" showed both figures in its data section) */
   const U_MI_RX = /(?:\d|\b(?:thousand|million|billion))\s*(?:sq\.?\s*)?mi\.?\s*$/i;
   function isImperialParen(s) { return U_ONLY_RX.test(s) && (U_HAS_IMP_RX.test(s) || U_IN_RX.test(s) || U_MI_RX.test(s)) && U_HAS_NUM_RX.test(s); }
   // plain text in, plain text out — never HTML: this runs on text NODES, so a tag can never be inside a match
@@ -43674,7 +43674,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      time, what kinds of thing they are, then the two choices — the DAILY LOAD and the ORDER — with a bar fixed
      at the foot holding the plan in one line and Start. Every section title is the same `.oi-h` (on request:
      "the fonts of the section titles all consistent").
-     EVERYTHING IS READ OFF THE LIGHT HALF (`data.js`): difficulty, tags, `locator` / `map`, the number section's
+     EVERYTHING IS READ OFF THE LIGHT HALF (`data.js`): difficulty, tags, `locator` / `map`, the data section's
      years. Pictures live in the heavy half and are not counted, so the page never waits on a bundle.
      THE DAILY LOAD WRITES WHAT THE DAILY LIMITS SHEET WRITES (`setDeckLimits`), and only a figure the reader
      CHANGED — leaving it alone keeps the deck on the kind default and the first-day four (see `deckLimits`).
@@ -43684,7 +43684,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const OI_NEW_STEPS = [0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 75, 100];
   const OI_REV_STEPS = [0, 10, 20, 30, 40, 50, 75, 100, 150, 200, 300, 500, 1000, 9999];
   const OI_KINDS = [["person", "People"], ["battle", "Battles"], ["event", "Events"], ["concept", "Concepts"], ["place", "Places"], ["building", "Buildings"]];
-  // the first year the number section states, signed (BCE negative); null when it states none
+  // the first year the data section states, signed (BCE negative); null when it states none
   function oiYear(c) {
     const m = /(\d{1,5})\s*(BCE|CE|BC|AD)\b/.exec(String(c.answerDate || "").replace(/<[^>]+>/g, " ").replace(/,(?=\d{3})/g, ""));
     return m ? (m[2] === "BCE" || m[2] === "BC" ? -m[1] : +m[1]) : null;
@@ -43828,7 +43828,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     let eraCap = "";
     if (era) {
       const top = era.bins.filter((b) => !b.before && !b.after).sort((a, b) => b.n - a.n)[0];
-      eraCap = fmt(st.years.length) + " cards whose number section gives a year, " + (era.size === 100 ? "by century" : "in spans of " + era.size + " years") +
+      eraCap = fmt(st.years.length) + " cards whose data section gives a year, " + (era.size === 100 ? "by century" : "in spans of " + era.size + " years") +
         (era.size === 100 && top ? " — the " + oiOrdinal(top.from < 0 ? -top.from / 100 : top.from / 100 + 1) + " century " + (top.from < 0 ? "BCE" : "CE") + " is the busiest" : "");
     }
     const sect = (title, cap, body, cls) => '<section class="oi-panel' + (cls ? " " + cls : "") + '"><h3 class="oi-h">' + esc(title) + "</h3>" + (cap ? '<p class="oi-cap">' + cap + "</p>" : "") + body + "</section>";
@@ -48670,16 +48670,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       /* THE LEDGER (2026-12-14, on request: design 1 of the answer box redesigns, without the deck name or a
          header over the figures). The right of the box was empty on most cards, so it becomes the number
          section's own panel behind a hairline, and beside the ANSWER label the card's KIND (read off its tags,
-         see answerKindOf). A card with no number section has no panel. A card with a figures grid (map, artwork) keeps the old row: the grid already
+         see answerKindOf). A card with no data section has no panel. A card with a figures grid (map, artwork) keeps the old row: the grid already
          owns the right, and the date line stays under its term. */
       const factsHTML = cardFactsHTML(c);
       const kind = answerKindOf(c);
       const dated = !!String(c.answerDate || "").trim();
-      /* The number section never names the kind or counts the sources (2026-12-14, on request): the panel is
+      /* The data section never names the kind or counts the sources (2026-12-14, on request): the panel is
          the date line's alone, so a card with none has no panel and its term takes the whole box. */
       const ledger = !factsHTML && dated;
       /* The kind stands at the top right of the term's half, on the ANSWER label's line (2026-12-14, on
-         request), whether or not the card has a number section. */
+         request), whether or not the card has a data section. */
       const kindHTML = !factsHTML && kind ? '<div class="ans-kind">' + answerKindIcon(kind) + "<span>" + esc(kind.label) + "</span></div>" : "";
       const labelHTML = '<span class="label">Answer' + ttsPlayHTML("answer", true, c) + "</span>";
       html += '<div class="answer' + (ledger ? " ans-ledger" : "") + '"><div class="answer-main">' + (kindHTML ? '<div class="ans-head">' + labelHTML + kindHTML + "</div>" : labelHTML);
@@ -56707,7 +56707,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 'CARD 1\n' +
 'Question:\n' +
 'Answer:\n' +
-'Number section:\n' +
+'Data section:\n' +
 'Background:',
     },
     {
@@ -59157,7 +59157,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const LIVE_CARD_PH = {
     question: "Double-click to write the question (blank the answer as _____)…",
     answer: "Double-click to set the answer",
-    answerDate: "Double-click to add the number section",
+    answerDate: "Double-click to add the data section",
     abstract: "Double-click to write the background…",
   };
   /* …and what the same four say in the Studio (Nov 2026), where one tap edits a field (`tapEdit`) and the
@@ -59166,7 +59166,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const LIVE_CARD_PH_TAP = {
     question: "Write the question…",
     answer: "Write the answer",
-    answerDate: "A number section: the answer's dates and figures",
+    answerDate: "A data section: the key facts and dates to learn with the answer",
     abstract: "Notes shown with the answer — optional",
   };
   const LIVE_CARD_FIELDS = ["question", "answer", "answerDate", "abstract"];
@@ -59215,7 +59215,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             '<div class="answer"><div class="answer-main"><span class="label">Answer</span>' +
               '<div class="answer-av">' + live("answer", "val") + '<div class="av-row">' + live("answerDate", "ces-date") + '</div>' +
                 '<div class="ces-qtools ces-dttools"><button type="button" class="ces-qtool" id="cesDtAdd" title="Adds a row like the generated ones: a label on the left, the date on the right">+ Add a date row</button></div>' +
-                (o.dateCitesPanel ? '<div class="ces-dtcites" id="cesDtCites" aria-label="The number section\'s citations"></div>' : "") +
+                (o.dateCitesPanel ? '<div class="ces-dtcites" id="cesDtCites" aria-label="The data section\'s citations"></div>' : "") +
               '</div></div></div>' +
             '<span class="label">Background</span>' +
             '<div id="cesMediaSlot"></div>' + mediaPanelHtml +
@@ -59623,7 +59623,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       try { derived = dateLineCites(html, probe.abstract, srcs); } catch (e) { derived = []; }
       if (!derived.length) { dtcBox.innerHTML = ""; dtcBox.hidden = true; return; }
       dtcBox.hidden = false;
-      dtcBox.innerHTML = '<span class="ces-dtc-head">Citations for the number section</span>' + derived.map((r, i) => {
+      dtcBox.innerHTML = '<span class="ces-dtc-head">Citations for the data section</span>' + derived.map((r, i) => {
         const set = Array.isArray(ov[i]) ? ov[i] : null;
         const auto = r.nums.length ? r.nums.join(", ") : "none";
         const bad = set ? set.filter((x) => !(x >= 1 && x <= srcs.length)) : [];

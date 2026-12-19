@@ -38,7 +38,7 @@ const templateOf = (firstLabel) => TEMPLATES[String(firstLabel || "").trim()] ||
 /* THE FOUR TIDBITS (2026-12-19, on request): "every numbers section should list the four main tidbits of
    brief factual information that a beginning student would need to know about that card topic" — for a
    person the dates and title, for a god the aspect, temple and parents, for a battle the date, numbers and
-   outcome, for a building its dates and size. And, the same day: "numbers sections may include information
+   outcome, for a building its dates and size. And, the same day: "data sections may include information
    without numbers". So a labelled row need not state a number (a species, a range, an outcome, a god's
    aspect); the limits below (rows, label and value length, no sentence) are what keep it a glance. */
 const maxRowsFor = (firstLabel) => { const t = templateOf(firstLabel); return t ? t.max : MAX_ROWS; };
