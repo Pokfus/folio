@@ -130,6 +130,15 @@ const PLANS = {
   /* Japan (2026-12-10): 47 prefectures, 47 capitals (501 Tokyo written on request, its dot at the government's seat in
      the Shinjuku ward), 701-800 the 100 most populous other cities (no distance rule, on request), and the two physical decks. */
   "japan-geography": ["geo-japan", "gjp-", [[1, 47], [501, 547], [701, 800], [801, 840], [901, 940]]],
+  /* The six continents (2026-12-19, planned with no cards): countries in World Geography's order filtered by UN M49 region, capitals 500 above
+     their country (591 on for a second or third seat; the missing numbers are World Geography's city-states and Western Sahara), 701 on the
+     most populous non-capital cities by UN WUP 2025, then the two physical decks. */
+  "europe-geography": ["geo-europe", "geu-", [[1, 55], [501, 550], [553, 554], [591, 591], [701, 850], [901, 950]]],
+  "asia-geography": ["geo-asia", "gas-", [[1, 52], [501, 533], [535, 536], [538, 549], [551, 552], [591, 592], [701, 850], [901, 950]]],
+  "africa-geography": ["geo-africa", "gaf-", [[1, 56], [501, 551], [553, 556], [591, 597], [701, 850], [901, 950]]],
+  "north-america-geography": ["geo-north-america", "gna-", [[1, 38], [501, 538], [701, 850], [901, 950]]],
+  "south-america-geography": ["geo-south-america", "gsa-", [[1, 13], [501, 513], [591, 592], [701, 760], [801, 840], [901, 940]]],
+  "oceania-geography": ["geo-oceania", "goc-", [[1, 24], [501, 524], [701, 728], [801, 840], [901, 940]]],
   "russia-geography": ["geo-russia", "gru-", [[1, 83], [502, 503], [505, 569], [571, 583], [801, 840], [901, 940]]],
   /* 801-850 and 901-950 are the world's two PHYSICAL decks (2026-10-29), the US and China pattern: rivers,
      lakes and seas, then mountains, deserts and caves — map questions on a locator. 301-330 is the largest
