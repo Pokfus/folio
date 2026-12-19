@@ -29802,6 +29802,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* Japan in the Geography section (2026-12-10) takes the EXISTING `sun`, which no collection wore. `torii` is the Japan HISTORY collection's and is
        deliberately not reused (the two Chinas' rule). Not drawn new, so not looked at small beyond the symbol picker's own rows. */
     "geo-japan": "sun",
+    /* The six continents in the Geography section (2026-12-19, planned with no cards) take EXISTING marks no collection wore, none drawn new:
+       Europe the `castle`, Asia the `scroll` (paper and printing), Africa the `tree` (the savanna's), North America the `leaf` (the maple's),
+       South America the `flame` (the Andes' volcanoes) and Oceania the `ship` (the Pacific's voyaging). Not looked at small beyond the picker's own rows. */
+    "geo-europe": "castle",
+    "geo-asia": "scroll",
+    "geo-africa": "tree",
+    "geo-north-america": "leaf",
+    "geo-south-america": "flame",
+    "geo-oceania": "ship",
     /* Historical States (2026-11-19) takes the EXISTING `crown`, which no collection wore: kingdoms and empires are what the
        collection is, and the mark is already drawn and already in the symbol picker. Not drawn new, so not looked at small
        beyond the picker's own rows. */
@@ -36277,7 +36286,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        course would be filed "Special" in COLLECTION_SECTION below, which is what keeps them out of History and gives the daily-study list its mark for them, and
        the Collections page draws them at the head of the Shared decks section (`specialCollections`). */
   ];
-  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-japan": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts" };
+  const COLLECTION_SECTION = { "geo-us": "Geography", "geo-world": "Geography", flags: "Geography", "geo-china": "Geography", "geo-russia": "Geography", "geo-india": "Geography", "geo-japan": "Geography", "geo-europe": "Geography", "geo-asia": "Geography", "geo-africa": "Geography", "geo-north-america": "Geography", "geo-south-america": "Geography", "geo-oceania": "Geography", "geo-states": "Geography", psych: "Science", bio: "Science", paleo: "Science", astro: "Science", econ: "Science", phil: "Philosophy", art: "The Arts", arch: "The Arts", middleearth: "The Arts", westeros: "The Arts" };
   const sectionOf = (id) => COLLECTION_SECTION[id] || COLLECTION_SECTIONS[0].label;
   /* WHAT KIND OF CARDS ARE IN HERE — one mark per SECTION, for the daily-study list (Sep 2026, on
      request: "in the active decks section, instead of their golden collection icons on the left, they
@@ -36370,6 +36379,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "geo-india": 190,
     /* Japan's 274 planned (docs/japan-geography-card-plan.md): 47 prefectures, 47 capitals, 100 cities, 40 + 40 physical. */
     "geo-japan": 274,
+    /* The six continents (2026-12-19, planned with no cards; docs/<continent>-geography-card-plan.md): the countries and capitals as twins of
+       World Geography's, then the cities, water and mountains decks. */
+    "geo-europe": 308, "geo-asia": 303, "geo-africa": 318, "geo-north-america": 276, "geo-south-america": 168, "geo-oceania": 156,
     /* Historical States' 137 (docs/historical-states-card-plan.md): the polities of the Atlas's history that are states, in seven period decks. */
     "geo-states": 137,
   };
@@ -37382,6 +37394,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        4.5:1 against white), every red hue left out (the flag's colour, which on this shelf would be a claim) and the greens too (the section has two).
        The sweep's best free colour: L 35, chroma 42, hue 99, ΔE 15.6 from its nearest neighbour across every shelf; 7.8:1 against white. */
     "geo-japan": { bg: "#5A5404" },
+    /* the six continents (in the Geography section, 2026-12-19) — MEASURED like the rest: a greedy sweep in CIELAB inside the shelf's band (L 28-55,
+       chroma 25-62, 4.5:1 against white), the magenta band and the greens left out, each pick the free colour farthest from every hue on every
+       shelf AND at least ΔE 20 from every Geography hue (the eight before them and each other). Nearest-neighbour ΔE 10.7-13.0 across all shelves. */
+    "geo-europe": { bg: "#7A7348" },
+    "geo-asia": { bg: "#A9425C" },
+    "geo-africa": { bg: "#B94A25" },
+    "geo-north-america": { bg: "#82181E" },
+    "geo-south-america": { bg: "#03554B" },
+    "geo-oceania": { bg: "#007285" },
     /* slate ink (Historical States, in the Geography section, 2026-11-19) — MEASURED like the rest: swept in CIELAB inside the shelf's band
        (L 28-55, chroma 25-62, 4.5:1 against white), the magenta band's standing rejection kept and the greens left out (the section has two).
        The shelf holds 85 hues now and the free peak was a burnt orange (ΔE 13.5), which on THIS section's shelf sits beside India's laterite
@@ -37751,6 +37772,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ww2: "2026-09-05", bio: "2026-09-05", "col-42": "2026-09-05", korea: "2026-09-06", "col-41": "2026-09-06",
     japan: "2026-09-06", art: "2026-09-06", "geo-russia": "2026-09-14", egypt: "2026-09-18",
     flags: "2026-09-18", "geo-india": "2026-10-30", "geo-japan": "2026-12-10", "geo-states": "2026-11-19",
+    "geo-europe": "2026-12-19", "geo-asia": "2026-12-19", "geo-africa": "2026-12-19", "geo-north-america": "2026-12-19", "geo-south-america": "2026-12-19", "geo-oceania": "2026-12-19",
   };
   function fmtYmd(s) {
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ""));
