@@ -54,6 +54,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   page.on("pageerror", (e) => errs.push(String(e)));
   await open(page, "rm-904");
   let r = await read(page);
+  check("on Jupiter's tree no god carries years (2026-12-19)", !(await page.evaluate(() => document.querySelectorAll(".card-family .fx-life").length)));
   check("Jupiter (rm-904) has the Family explorer", r.has && r.ready && r.focus === "Jupiter", r.focus);
   check("its parents are Saturn and Ops", JSON.stringify(r.parents) === '["Saturn","Ops"]', JSON.stringify(r.parents));
   check("its partners stand right of it on its own row, with their children below (2026-12-19)", r.partners.includes("Juno") && r.partners.includes("Maia") && r.chips.includes("other parent not named") && r.row && r.row.spRight, JSON.stringify(r.partners) + " " + JSON.stringify(r.row));
@@ -104,6 +105,9 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   if (shared) check("both cards point into one graph", /^roman-gods:/.test(shared[0]) && /^roman-gods:/.test(shared[1]), JSON.stringify(shared));
   // Claudius and Cleopatra are one family
   await open(page, "rm-430");
+  /* a REAL person's years under the name (2026-12-19, on request); a god has none */
+  const life = await page.evaluate(() => ({ focus: (document.querySelector(".card-family .fx-focus .fx-life") || {}).textContent, gods: 0 }));
+  check("a real person's years and age sit under the name (2026-12-19)", /^10 (BCE|BC) – 54 (CE|AD) \(63\)$/.test(life.focus || "") || /^(BC|AD)? ?10 BC – AD 54 \(63\)$/.test(life.focus || ""), life.focus);
   await go(page, "Antonia Minor"); await go(page, "Mark Antony");
   r = await read(page);
   check("Claudius's family reaches Mark Antony's children by Cleopatra", r.partners.some((c) => /Cleopatra VII/.test(c)) && r.kids.includes("Alexander Helios"), JSON.stringify(r.partners));

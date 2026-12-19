@@ -9581,6 +9581,7 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
   border:1px solid var(--rule); border-radius:10px; background:var(--card); color:var(--ink); font:inherit; line-height:1.2; cursor:pointer; transition:border-color .15s, transform .15s;}
 .fx-n:hover{border-color:var(--indigo); transform:translateY(-1px);}
 .fx-n:focus-visible{outline:2px solid var(--indigo); outline-offset:2px;}
+.fx-life{font-size:.78em; font-weight:400; color:var(--ink-quiet); margin-top:2px; white-space:nowrap; font-variant-numeric:tabular-nums;}
 .fx-sb{font-size:.8em; color:var(--ink-quiet); margin-top:2px;}
 .fx-more{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); color:var(--ochre); margin-top:3px;}
 .fx-more::after{content:" ↓";}

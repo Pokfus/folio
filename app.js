@@ -49669,8 +49669,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const childrenOf = (x) => g.edges.filter((e) => e.a === x && e.t !== "far");
     const farOf = (x) => g.edges.filter((e) => e.a === x && e.t === "far");
     const union = (a, b) => g.unions[a + "|" + b] || null;
+    /* a REAL person's years on the line below the name (2026-12-19, on request): "10 BCE – 54 CE (63)", from families.js `life` */
+    const lifeOf = (id) => {
+      const L = P[id] && P[id].life;
+      if (!L) return "";
+      const yr = (y) => (y < 0 ? -y + " BCE" : y + " CE"), c = L.c ? "c. " : "";
+      let t;
+      if (L.b != null && L.d != null) t = L.b === L.d ? yr(L.b) : (L.b < 0) === (L.d < 0) ? c + Math.abs(L.b) + " – " + yr(L.d) : c + yr(L.b) + " – " + yr(L.d);
+      else t = L.b != null ? "born " + c + yr(L.b) : "died " + yr(L.d);
+      const age = L.b != null && L.d != null ? (L.age != null ? L.age : L.d - L.b - (L.b < 0 && L.d > 0 ? 1 : 0)) : 0;
+      if (age > 0) t += " (" + (L.c || L.ac ? "c. " : "") + age + ")";
+      return '<span class="fx-life">' + esc(t) + "</span>";
+    };
     const btn = (id, cls, sub, extra) => '<button type="button" class="fx-n' + (cls ? " " + cls : "") + (id === home && hist[hist.length - 1] !== home ? " fx-home" : "") + '" data-fx="' + esc(id) + '">' +
-      '<span class="fx-nm">' + esc(extra && extra.label != null ? extra.label : nm(id)) + fnFor(id) + "</span>" + (sub ? '<span class="fx-sb">' + esc(sub) + "</span>" : "") + (extra && extra.more ? '<span class="fx-more">' + esc(extra.more) + "</span>" : "") + "</button>";
+      '<span class="fx-nm">' + esc(extra && extra.label != null ? extra.label : nm(id)) + fnFor(id) + "</span>" + (extra && extra.label != null ? "" : lifeOf(id)) + (sub ? '<span class="fx-sb">' + esc(sub) + "</span>" : "") + (extra && extra.more ? '<span class="fx-more">' + esc(extra.more) + "</span>" : "") + "</button>";
     const draw = (anim) => {
       const x = hist[hist.length - 1], p = P[x];
       // the line above: who this is, to the card's subject
@@ -49731,7 +49743,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       let grid = '<div class="fx-row fx-par"' + at(1, 1, fc) + ">" + pr + "</div>";
       sibs.forEach((o, i) => { grid += btn(o.s, "fx-sib" + (o.k === "full" ? "" : " fx-half") + (via[o.s].doubt ? " fx-doubt" : ""), "", null).replace("<button ", '<button data-sib="' + o.k + '"' + at(i + 1, 2) + " "); });
       /* the focus is not a button (a click on it went nowhere); its name is the glossary link where the person has a term */
-      grid += '<div class="fx-n fx-focus" tabindex="-1"' + at(fc, 2) + '><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + fnFor(x) + "</span></div>";
+      grid += '<div class="fx-n fx-focus" tabindex="-1"' + at(fc, 2) + '><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + fnFor(x) + "</span>" + lifeOf(x) + "</div>";
       /* the children are ONE row under everything (2026-12-19, on request): each group set by famLines as near as it fits straight below
          the line it hangs from — under the partner, the focus, or left of it — not kept in its partner's column */
       let kidRow = ownHTML.indexOf("fx-empty") > 0 ? "" : ownHTML;
@@ -49913,6 +49925,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     paint();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => paint());
+    /* the names settle after the first paint (footnote numbers, fonts): repaint whenever the grid's own size changes, not only the box's */
+    const grid = stage.querySelector(".fx-grid");
+    if (grid && window.ResizeObserver) { let last = ""; const ro = new ResizeObserver(() => { if (!grid.isConnected) { ro.disconnect(); return; } const r = grid.getBoundingClientRect(), k = r.width.toFixed(1) + "x" + r.height.toFixed(1); if (k !== last) { last = k; paint(); } }); ro.observe(grid); }
     return paint;
   }
   function cardOverviewHTML(c) {

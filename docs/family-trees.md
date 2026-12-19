@@ -36,6 +36,13 @@ window.FAMILIES = {
   "by report"); its lines are dashed. Siblings, children and grandchildren are never written — they follow from the parents.
 - `unions` record marriages (`married`) and named partnerships (`partner`). Parents who share a child need no row; a row is what makes
   the parents' line double and labels a group of children "= Juno" rather than "with Maia".
+- `life` (2026-12-19, on request: "for real historical figures, put their birth and death year (and age in parentheses) on the row
+  below their names") — a REAL person's years: `{ b, d }` (negative = BCE; either absent where unknown), `c` an approximate birth year,
+  `ac` an age approximate only because the birthday is unknown, `age` where the birthday fell after the death date in the last year
+  (Caesar 55, Agrippina 43, Nero 30, Britannicus 13). `famMount`'s `lifeOf` draws it under the name as "10 BCE – 54 CE (63)", "born
+  40 BCE" or "died 41 BCE" (no age without both years); the page's era pass turns it into BC / AD for those readers. Never on a god or a
+  legendary figure (the Uruk kings have none), never guessed — a year no standard account gives stays out. `check-families.js` checks
+  the shape; `test-family-explorer.js` checks Claudius's line and that no god has one.
 - `k` is the glossary term the name opens — only an explicit `k` links (two people may share a name: Thebes's Adrastus is not the king
   of Argos). Add the term with `add-glossary.js` first.
 - `full: true` marks a person whose OWN tree (two generations up and down) has been researched. Anyone else shows only what other trees

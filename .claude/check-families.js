@@ -17,7 +17,7 @@ const G = read("glossary.js", "GLOSSARY");
 const { cards } = require("./card-io.js").loadCards();
 const faults = [];
 const bad = (m) => faults.push(m);
-const PERSON_KEYS = new Set(["n", "k", "parents", "adopted", "grandparents", "doubt", "full", "note", "src"]);
+const PERSON_KEYS = new Set(["n", "k", "parents", "adopted", "grandparents", "doubt", "full", "note", "src", "life"]);
 const FAMILY_KEYS = new Set(["title", "people", "unions", "notes", "sources"]);
 if (!FAM || typeof FAM !== "object") { console.error("families.js: window.FAMILIES missing"); process.exit(1); }
 for (const fid of Object.keys(FAM)) {
@@ -43,6 +43,13 @@ for (const fid of Object.keys(FAM)) {
     for (const f of ["doubt", "full"]) if (p[f] != null && p[f] !== true) bad(pa + ": " + f + " is true or absent");
     if (p.doubt && !p.parents) bad(pa + ": doubt with no parents");
     if (p.note != null && !String(p.note).trim()) bad(pa + ": an empty note");
+    if (p.life != null) {   // a real person's years (2026-12-19): whole years, never 0, birth before death, nothing else
+      const L = p.life, yr = (v) => v == null || (Number.isInteger(v) && v !== 0);
+      if (typeof L !== "object" || Object.keys(L).some((k) => !["b", "d", "c", "ac", "age"].includes(k))) bad(pa + ": life holds an unknown key");
+      else if (!yr(L.b) || !yr(L.d) || (L.b == null && L.d == null)) bad(pa + ": life needs a birth or death year, whole and never 0");
+      else if (L.b != null && L.d != null && L.d < L.b) bad(pa + ": life dies before it is born");
+      else if (L.age != null && (!Number.isInteger(L.age) || L.age < 0 || L.b == null || L.d == null)) bad(pa + ": life's age wants both years");
+    }
     // src: the family sources whose cited passage names this person, drawn as markers behind the name (2026-12-15)
     if (p.src != null) {
       const n = Array.isArray(F.sources) ? F.sources.length : 0;

@@ -16,6 +16,10 @@
        k             the glossary term the name opens; only an explicit key links (two people may share a name)
        src           the family `sources` (0-based indices) whose CITED PASSAGE names this person, read off the passage, never guessed;
                      drawn as footnote markers behind the name (2026-12-15, on request). Absent where no cited passage names them
+       life          a REAL historical person's years (2026-12-19, on request), shown under the name as "10 BCE – 54 CE (63)":
+                     { b: birth year, d: death year } (negative = BCE; either may be absent where unknown), c: true where the birth
+                     year is approximate ("c."), ac: true where only the age is (birthday unknown), age: the age at death where the
+                     birthday fell after the death date in the last year. Never on a god or a legendary figure; never guessed
      unions:  [{ a, b, kind: "married" | "partner", note }] — a couple who did not marry and had children needs no row: the shared child joins them
      notes:   [{ about: [ids], text }] — where the ancient sources disagree; shown when one of `about` is in focus
      sources: the family's own citations, listed in the card's Sources section; each person's `src` points into this list */
@@ -167,42 +171,42 @@ window.FAMILIES = {
 "ptolemies-julio-claudians": {
   "title": "The last Ptolemies and the Julio-Claudians",
   "people": {
-    "ptolemy-ix": {"n":"Ptolemy IX Soter","k":"Ptolemy_IX_Soter","src":[3,6]},
-    "ptolemy-xii": {"n":"Ptolemy XII Auletes","k":"Ptolemy_XII_Auletes","parents":["ptolemy-ix"],"src":[0,1,3,6,7,8]},
-    "cleopatra-vii": {"n":"Cleopatra VII","k":"Cleopatra_VII","parents":["ptolemy-xii"],"full":true,"note":"mother uncertain","src":[0,1,2,3,5,6,7]},
-    "berenice-iv": {"n":"Berenice IV","k":"Berenice_IV","parents":["ptolemy-xii"],"note":"Cleopatra's half-sister","src":[6,8]},
-    "arsinoe-iv": {"n":"Arsinoe IV","k":"Arsinoe_IV","parents":["ptolemy-xii"],"src":[1,2,6,7]},
-    "ptolemy-xiii": {"n":"Ptolemy XIII","k":"Ptolemy_XIII_Theos_Philopator","parents":["ptolemy-xii"],"src":[1,2,6,7]},
-    "ptolemy-xiv": {"n":"Ptolemy XIV","k":"Ptolemy_XIV_Philopator","parents":["ptolemy-xii"],"src":[1,2,6,7]},
-    "julius-caesar": {"n":"Julius Caesar","k":"Julius_Caesar","src":[0,1,2,3,6,7]},
-    "mark-antony": {"n":"Mark Antony","k":"Mark_Antony","src":[0,1,2,3,4,5,10,11]},
-    "octavia": {"n":"Octavia","k":"Octavia_the_Younger","src":[0,1,11]},
-    "caesarion": {"n":"Caesarion","k":"Caesarion","parents":["cleopatra-vii","julius-caesar"],"doubt":true,"note":"Caesar's son by report","src":[0,1,2]},
-    "alexander-helios": {"n":"Alexander Helios","k":"Alexander_Helios","parents":["cleopatra-vii","mark-antony"],"note":"a twin","src":[0,1,2]},
-    "cleopatra-selene-ii": {"n":"Cleopatra Selene II","k":"Cleopatra_Selene_II","parents":["cleopatra-vii","mark-antony"],"note":"a twin","src":[0,1,2,4]},
-    "ptolemy-philadelphus": {"n":"Ptolemy Philadelphus","parents":["cleopatra-vii","mark-antony"],"src":[0,1,2]},
-    "juba-ii": {"n":"Juba II","k":"Juba_II","src":[0,1,2,4]},
-    "ptolemy-of-mauretania": {"n":"Ptolemy of Mauretania","k":"Ptolemy_of_Mauretania","parents":["cleopatra-selene-ii","juba-ii"],"src":[4]},
+    "ptolemy-ix": {"n":"Ptolemy IX Soter","k":"Ptolemy_IX_Soter","src":[3,6],"life":{"b":-143,"c":true,"d":-81}},
+    "ptolemy-xii": {"n":"Ptolemy XII Auletes","k":"Ptolemy_XII_Auletes","parents":["ptolemy-ix"],"src":[0,1,3,6,7,8],"life":{"b":-117,"c":true,"d":-51}},
+    "cleopatra-vii": {"n":"Cleopatra VII","k":"Cleopatra_VII","parents":["ptolemy-xii"],"full":true,"note":"mother uncertain","src":[0,1,2,3,5,6,7],"life":{"b":-69,"d":-30}},
+    "berenice-iv": {"n":"Berenice IV","k":"Berenice_IV","parents":["ptolemy-xii"],"note":"Cleopatra's half-sister","src":[6,8],"life":{"b":-76,"c":true,"d":-55}},
+    "arsinoe-iv": {"n":"Arsinoe IV","k":"Arsinoe_IV","parents":["ptolemy-xii"],"src":[1,2,6,7],"life":{"d":-41}},
+    "ptolemy-xiii": {"n":"Ptolemy XIII","k":"Ptolemy_XIII_Theos_Philopator","parents":["ptolemy-xii"],"src":[1,2,6,7],"life":{"b":-61,"c":true,"d":-47}},
+    "ptolemy-xiv": {"n":"Ptolemy XIV","k":"Ptolemy_XIV_Philopator","parents":["ptolemy-xii"],"src":[1,2,6,7],"life":{"b":-59,"c":true,"d":-44}},
+    "julius-caesar": {"n":"Julius Caesar","k":"Julius_Caesar","src":[0,1,2,3,6,7],"life":{"b":-100,"d":-44,"age":55}},
+    "mark-antony": {"n":"Mark Antony","k":"Mark_Antony","src":[0,1,2,3,4,5,10,11],"life":{"b":-83,"d":-30}},
+    "octavia": {"n":"Octavia","k":"Octavia_the_Younger","src":[0,1,11],"life":{"b":-69,"d":-11,"ac":true}},
+    "caesarion": {"n":"Caesarion","k":"Caesarion","parents":["cleopatra-vii","julius-caesar"],"doubt":true,"note":"Caesar's son by report","src":[0,1,2],"life":{"b":-47,"d":-30}},
+    "alexander-helios": {"n":"Alexander Helios","k":"Alexander_Helios","parents":["cleopatra-vii","mark-antony"],"note":"a twin","src":[0,1,2],"life":{"b":-40}},
+    "cleopatra-selene-ii": {"n":"Cleopatra Selene II","k":"Cleopatra_Selene_II","parents":["cleopatra-vii","mark-antony"],"note":"a twin","src":[0,1,2,4],"life":{"b":-40}},
+    "ptolemy-philadelphus": {"n":"Ptolemy Philadelphus","parents":["cleopatra-vii","mark-antony"],"src":[0,1,2],"life":{"b":-36}},
+    "juba-ii": {"n":"Juba II","k":"Juba_II","src":[0,1,2,4],"life":{"b":-48,"c":true,"d":23}},
+    "ptolemy-of-mauretania": {"n":"Ptolemy of Mauretania","k":"Ptolemy_of_Mauretania","parents":["cleopatra-selene-ii","juba-ii"],"src":[4],"life":{"d":40}},
     "drusilla": {"n":"Drusilla","grandparents":["cleopatra-vii"],"note":"called Cleopatra's granddaughter by Tacitus, parents unnamed","src":[5]},
-    "tiberius-claudius-nero": {"n":"Tiberius Claudius Nero","k":"Tiberius_Claudius_Nero_(father_of_Tiberius_Caesar)","src":[10]},
-    "livia": {"n":"Livia","k":"Livia","src":[0,10,11]},
-    "drusus": {"n":"Drusus the Elder","k":"Nero_Claudius_Drusus","parents":["tiberius-claudius-nero","livia"],"src":[0,9,10,11]},
-    "antonia-minor": {"n":"Antonia Minor","k":"Antonia_Minor","parents":["mark-antony","octavia"],"src":[0,9,10,11]},
-    "claudius": {"n":"Claudius","k":"Claudius","parents":["drusus","antonia-minor"],"full":true,"src":[0,5,9,10,11,12]},
-    "germanicus": {"n":"Germanicus","k":"Germanicus","parents":["drusus","antonia-minor"],"note":"Claudius's elder brother","src":[0,10,11]},
-    "livilla": {"n":"Livilla","k":"Livilla","parents":["drusus","antonia-minor"],"src":[10]},
+    "tiberius-claudius-nero": {"n":"Tiberius Claudius Nero","k":"Tiberius_Claudius_Nero_(father_of_Tiberius_Caesar)","src":[10],"life":{"b":-85,"c":true,"d":-33}},
+    "livia": {"n":"Livia","k":"Livia","src":[0,10,11],"life":{"b":-58,"d":29}},
+    "drusus": {"n":"Drusus the Elder","k":"Nero_Claudius_Drusus","parents":["tiberius-claudius-nero","livia"],"src":[0,9,10,11],"life":{"b":-38,"d":-9}},
+    "antonia-minor": {"n":"Antonia Minor","k":"Antonia_Minor","parents":["mark-antony","octavia"],"src":[0,9,10,11],"life":{"b":-36,"d":37}},
+    "claudius": {"n":"Claudius","k":"Claudius","parents":["drusus","antonia-minor"],"full":true,"src":[0,5,9,10,11,12],"life":{"b":-10,"d":54}},
+    "germanicus": {"n":"Germanicus","k":"Germanicus","parents":["drusus","antonia-minor"],"note":"Claudius's elder brother","src":[0,10,11],"life":{"b":-15,"d":19}},
+    "livilla": {"n":"Livilla","k":"Livilla","parents":["drusus","antonia-minor"],"src":[10],"life":{"b":-13,"c":true,"d":31}},
     "urgulanilla": {"n":"Plautia Urgulanilla","k":"Plautia_Urgulanilla","src":[9,10]},
     "aelia-paetina": {"n":"Aelia Paetina","k":"Aelia_Paetina","src":[9,10]},
-    "messalina": {"n":"Messalina","k":"Messalina","src":[9,10]},
-    "agrippina": {"n":"Agrippina the Younger","k":"Agrippina_the_Younger","src":[0,9,10,12]},
+    "messalina": {"n":"Messalina","k":"Messalina","src":[9,10],"life":{"d":48}},
+    "agrippina": {"n":"Agrippina the Younger","k":"Agrippina_the_Younger","src":[0,9,10,12],"life":{"b":15,"d":59,"age":43}},
     "claudius-drusus": {"n":"Claudius Drusus","parents":["claudius","urgulanilla"],"note":"died a boy","src":[9,10]},
     "claudia": {"n":"Claudia","parents":["claudius","urgulanilla"],"note":"disowned","src":[9,10]},
-    "claudia-antonia": {"n":"Claudia Antonia","k":"Claudia_Antonia","parents":["claudius","aelia-paetina"],"src":[9,10]},
-    "claudia-octavia": {"n":"Claudia Octavia","k":"Claudia_Octavia","parents":["claudius","messalina"],"src":[9,10]},
-    "britannicus": {"n":"Britannicus","k":"Britannicus","parents":["claudius","messalina"],"src":[9,10,12]},
-    "nero": {"n":"Nero","k":"Nero","parents":["agrippina"],"adopted":["claudius"],"src":[0,9,10,12]},
-    "poppaea": {"n":"Poppaea","src":[10]},
-    "claudia-augusta": {"n":"Claudia Augusta","parents":["nero","poppaea"],"note":"died an infant","src":[10]}
+    "claudia-antonia": {"n":"Claudia Antonia","k":"Claudia_Antonia","parents":["claudius","aelia-paetina"],"src":[9,10],"life":{"b":30,"c":true,"d":66}},
+    "claudia-octavia": {"n":"Claudia Octavia","k":"Claudia_Octavia","parents":["claudius","messalina"],"src":[9,10],"life":{"b":40,"c":true,"d":62}},
+    "britannicus": {"n":"Britannicus","k":"Britannicus","parents":["claudius","messalina"],"src":[9,10,12],"life":{"b":41,"d":55,"age":13}},
+    "nero": {"n":"Nero","k":"Nero","parents":["agrippina"],"adopted":["claudius"],"src":[0,9,10,12],"life":{"b":37,"d":68,"age":30}},
+    "poppaea": {"n":"Poppaea","src":[10],"life":{"b":30,"d":65,"ac":true}},
+    "claudia-augusta": {"n":"Claudia Augusta","parents":["nero","poppaea"],"note":"died an infant","src":[10],"life":{"b":63,"d":63}}
   },
   "unions": [
     {"a":"cleopatra-vii","b":"ptolemy-xiii","kind":"married","note":"brother and sister, co-rulers under their father's will"},
