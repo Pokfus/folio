@@ -1054,8 +1054,9 @@ function scrimCheck() {
        the grid has gone from four games to six to nine and a hard-coded 6 is one more thing to remember
        when it grows again. What matters at this width is that it stays three wide (a fourth column at
        390px is unreadable) and that the last row is not a ragged one or two. */
-    check("...one to a row on a phone, as list-tiles",
-      h.cols === 1 && h.tiles >= 6 && h.rows === h.tiles,
+    // …A 2×2 GRID OF TILES since 2026-12-19 (on request: "replace the four point list by a 2x2 grid of minigame tiles")
+    check("...two to a row on a phone, in full rows",
+      h.cols === 2 && h.tiles >= 4 && h.rows === Math.ceil(h.tiles / 2),
       JSON.stringify({ cols: h.cols, rows: h.rows, tiles: h.tiles }));
     check("...with the description sentences gone", h.subs === 0, h.subs + " tiles still carry one");
     check("...the quote above the day's study, where it opens the page", h.quoteAbove);
