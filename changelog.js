@@ -35,13 +35,14 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2000", released: "2026-12-19T18:59Z" };
+window.FOLIO_VERSION = { v: "1.2001", released: "2026-12-19T19:49Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-19",
     t: "New Contrast and Scroll themes, game tiles on phones, a plainer logo",
     items: [
+      "The <b>Atlas</b> now draws 72 more states around 1900, from Europe's powers and the Americas to the colonial empires in Africa and Asia.",
       "In family trees, real historical people now show their birth and death years, with their age, under their names.",
       "Family trees now look like a normal family tree: siblings left, partners right on one row, and children straight below their parents.",
       "A family tree now shows each name's source number right behind the name, as a normal citation, and at most one per name.",
