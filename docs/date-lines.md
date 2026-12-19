@@ -69,3 +69,20 @@ one and `cardStartYear` takes the minimum: the card silently sorts by whatever e
 happens to name. Write the era twice (`668 BCE – c. 631 BCE`) or move the `c.` to the front
 (`c. 668 – 631 BCE`) — both parse. **Read the sort year back after writing a date line**, which is
 two lines of Node against `cardYears` and is the only thing that can see this.
+
+## The four tidbits (2026-12-19, on request)
+
+The owner asked that **every number section list the four main tidbits of brief factual information a
+beginning student would need about the card's topic**: for a person the dates of birth, death and reign and
+their title or chief achievement; for a god the main temple, aspect and genealogy; for a war or battle its
+dates, numbers and outcome; for a building its dates of construction and size — whatever a young learner new
+to the topic would choose to memorise beside the answer term. Some of those are not dates, so
+`.claude/date-line.js` keeps a curated `FACT_LABELS` list: a row under one of those labels may state a fact
+with no number in it, and `greece-audit.js` (and so every collection's audit) does not hold it, or a figure
+such as `c. 610 cm³`, to the date rules (`D.era`, `D.not-a-date`). Every other label still needs its number;
+add a label to the list when a new kind of fact needs one. Every figure must already be in the card's
+background (`D.not-in-prose` still checks), group four-digit figures with commas so `cardYears` never reads
+them as a year, and update the card's line in `docs/wh-chronology.md`'s pins when its figures change.
+
+**Done:** World History `wh-001`–`wh-025` (the first audit batch, 2026-12-19). **Still to audit:** the rest
+of World History and every other collection.

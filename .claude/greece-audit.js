@@ -89,7 +89,7 @@ const authorLib = new Function(
   sliceLine(CHECK, /^const surnameKey = .*$/m, "surnameKey in check-cards.js") + "\n" +
   "return { authorOf, surnameKey, ANCIENT };")();
 const { cardYears } = { cardYears: require("./card-links.js").loadCardYears(APP) };
-const { isDateList, maxRowsFor, templateOf, LABEL_MAX } = require("./date-line.js");
+const { isDateList, maxRowsFor, templateOf, isFactLabel, LABEL_MAX } = require("./date-line.js");
 const { srcTargetFor } = require("./src-target.js");
 const { count: shapeOf } = require("./split-abstract.js");
 const { declaredLang } = require("./src-langs.js");
@@ -185,7 +185,8 @@ function audit(c) {
     let lab = "";
     rows.forEach((r) => { if (r.k === "k") lab = r.t; else r.label = r.sub ? "" : lab; });
     const COUNT = ["Casualties", "Population"];
-    rows.filter((r) => r.k === "v" && !(tpl && (tpl.text.includes(r.label) || COUNT.includes(r.label)))).forEach((r) => {
+    // a FACT row (date-line.js FACT_LABELS, 2026-12-19: the four tidbits) states a fact or a figure, not a date
+    rows.filter((r) => r.k === "v" && !isFactLabel(r.label) && !(tpl && (tpl.text.includes(r.label) || COUNT.includes(r.label)))).forEach((r) => {
       const v = r.t;
       // a day of the month is not a year: "8 July 1851"
       // nor is an age or a war's duration in brackets: "(age 63)", "(116 years, 4 months)"

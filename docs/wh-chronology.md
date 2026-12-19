@@ -41,7 +41,7 @@ Filled batch by batch, from the source each row names.
 | oldest proposed hominins (Sahelanthropus) | c. 7.2 – 6.8 Mya (cosmogenic beryllium) | Lebatard et al. 2008 (`wh-006`) |
 | Ardipithecus | c. 5.8 – 4.4 Mya | Smithsonian *A. kadabba* and *A. ramidus* pages (`wh-008`) |
 | Australopithecus | c. 4.2 – 2 Mya | Tattersall; Australian Museum (`wh-009`) |
-| Laetoli footprints | c. 3.6 Mya on the date lines of `wh-004`/`wh-007`; c. 3.66 Mya on `wh-011` | Raichlen et al. 2010; Masao et al. 2016 |
+| Laetoli footprints | c. 3.6 Mya on the date line of `wh-007`; c. 3.66 Mya on `wh-011` | Raichlen et al. 2010; Masao et al. 2016 |
 | Lucy | c. 3.2 Mya | Smithsonian, Institute of Human Origins (`wh-010`) |
 | oldest knapped stone (Lomekwi) | c. 3.3 Mya | Harmand et al. 2015 abstract; Plummer et al. 2025 |
 | Oldowan, and the usual start of prehistory and the Stone Age | c. 2.6 Mya | Smithsonian "at least 2.6 million years ago"; Braun et al. |
@@ -897,29 +897,29 @@ Filled batch by batch, from the source each row names.
 The figures each refined card's date line must carry. One line per card, `wh-NNN: figure; figure`.
 
 ```chronology-pins
-wh-001: 2.6; 3.3; 3200
-wh-002: 1836; 1848
+wh-001: 2.6; 3.3; 3200; 1851
+wh-002: 1836
 wh-003: 3.3
 wh-004: 8; 6; 300,000
 wh-005: 8; 7
-wh-006: 7.2; 6.8
+wh-006: 7.2; 6.8; 2001
 wh-007: 7; 6; 3.6; 1.9
-wh-008: 5.8; 4.4; 1995; 2009
-wh-009: 4.2; 2; 1925
-wh-010: 3.2; 1974
-wh-011: 3.66; 1978
-wh-012: 2.8; 2.3; 1924
-wh-013: 2.7; 1; 1938
-wh-014: 3.3; 2011
-wh-015: 3.3
-wh-016: 2.6; 1.7; 2.9; 1934
-wh-017: 2.03; 2; 1959
-wh-018: 2.4; 1.4; 1964
-wh-019: 2; 110,000; 1891
-wh-020: 1.9; 1.5; 1975
-wh-021: 1.6; 1.5; 1984
-wh-022: 1.95; 1.85; 1.78; 1.5
-wh-023: 1.85; 1.78; 1.77; 1991
+wh-008: 5.8; 4.4; 2009
+wh-009: 4.2; 2; 500; 1925
+wh-010: 3.2; 1974; 1.05
+wh-011: 3.66; 1978; 27
+wh-012: 2.8; 2.3; 1924; 1925
+wh-013: 2.7; 1
+wh-014: 3.3; 2011; 149
+wh-015: 3.3; 77,000
+wh-016: 2.6; 1.7; 1934
+wh-017: 2.03; 55; 1959
+wh-018: 2.4; 1.4; 1964; 610
+wh-019: 2; 110,000; 1891; 1,251
+wh-020: 1.9; 1.5; 1975; 860
+wh-021: 1.6; 1.5; 1984; 880
+wh-022: 1.95; 1.85; 1.78
+wh-023: 1.85; 1.78; 1991; 730
 wh-024: 830,000; 380,000; 1891; 1894
 wh-025: 780,000; 400,000; 1927; 1941
 wh-026: 780,000; 400,000; 35,100; 33,500
