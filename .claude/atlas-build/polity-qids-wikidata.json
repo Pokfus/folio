@@ -6203,6 +6203,555 @@
    ],
    "state": true,
    "people": false
+  },
+  "Q223": {
+   "label": "Greenland",
+   "desc": "autonomous territory of the Kingdom of Denmark and world's largest island",
+   "enwiki": "Greenland",
+   "classes": [
+    "autonomous administrative territorial entity",
+    "autonomous country within the Kingdom of Denmark",
+    "country sometimes considered transcontinental",
+    "dependent territory",
+    "electoral unit",
+    "island country"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q235": {
+   "label": "Monaco",
+   "desc": "microstate in Western Europe",
+   "enwiki": "Monaco",
+   "classes": [
+    "border city",
+    "city-state",
+    "country",
+    "principality",
+    "sovereign state",
+    "unitary state"
+   ],
+   "start": [
+    "1297-01-15"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q236": {
+   "label": "Montenegro",
+   "desc": "country in southeastern Europe",
+   "enwiki": "Montenegro",
+   "classes": [
+    "Mediterranean country",
+    "country",
+    "sovereign state",
+    "successor state"
+   ],
+   "start": [
+    "2006-06-03"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q786": {
+   "label": "Dominican Republic",
+   "desc": "island sovereign state in the Caribbean Sea",
+   "enwiki": "Dominican Republic",
+   "classes": [
+    "archipelagic state",
+    "country",
+    "island country",
+    "sovereign state"
+   ],
+   "start": [
+    "1844-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q790": {
+   "label": "Haiti",
+   "desc": "country in the Caribbean Sea",
+   "enwiki": "Haiti",
+   "classes": [
+    "country",
+    "island country",
+    "sovereign state"
+   ],
+   "start": [
+    "1804-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1028": {
+   "label": "Morocco",
+   "desc": "sovereign state in North Africa",
+   "enwiki": "Morocco",
+   "classes": [
+    "Mediterranean country",
+    "constitutional monarchy",
+    "country",
+    "sovereign state"
+   ],
+   "start": [
+    "0789-01-01"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q1050": {
+   "label": "Eswatini",
+   "desc": "sovereign state in southern Africa",
+   "enwiki": "Eswatini",
+   "classes": [
+    "country",
+    "kingdom",
+    "landlocked country",
+    "sovereign state"
+   ],
+   "start": [
+    "1968-09-06"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q28233": {
+   "label": "Korean Empire",
+   "desc": "state of Korea from October 1897 to August 29, 1910",
+   "enwiki": "Korean Empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1897-10-12"
+   ],
+   "end": [
+    "1910-08-29"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q34266": {
+   "label": "Russian Empire",
+   "desc": "former empire in Eurasia and North America (1721–1917)",
+   "enwiki": "Russian Empire",
+   "classes": [
+    "historical country",
+    "sovereign state"
+   ],
+   "start": [
+    "1721-11-02"
+   ],
+   "end": [
+    "1917-09-14"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q43287": {
+   "label": "German Empire",
+   "desc": "German nation-state in Central Europe from 1871 to 1918",
+   "enwiki": "German Empire",
+   "classes": [
+    "historical country",
+    "historical period"
+   ],
+   "start": [
+    "1871-01-01"
+   ],
+   "end": [
+    "1918-11-09"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q45670": {
+   "label": "Kingdom of Portugal",
+   "desc": "kingdom in Southwestern Europe (1139–1910)",
+   "enwiki": "Kingdom of Portugal",
+   "classes": [
+    "Iberian Union",
+    "colonial power",
+    "historical country",
+    "kingdom"
+   ],
+   "start": [
+    "1139-08-01"
+   ],
+   "end": [
+    "1910-10-05"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q62589": {
+   "label": "Union between Sweden and Norway",
+   "desc": "personal union between Sweden and Norway 1814–1905",
+   "enwiki": "Union between Sweden and Norway",
+   "classes": [
+    "historical country",
+    "personal union"
+   ],
+   "start": [
+    "1814-11-04"
+   ],
+   "end": [
+    "1905-06-07"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q72785": {
+   "label": "Cretan State",
+   "desc": "state on Crete between 1898-1913",
+   "enwiki": "Cretan State",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1898-01-01"
+   ],
+   "end": [
+    "1913-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q76048": {
+   "label": "Congo Free State",
+   "desc": "area in Central Africa controlled by Leopold II of Belgium (1885–1908)",
+   "enwiki": "Congo Free State",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1885-07-01"
+   ],
+   "end": [
+    "1908-04-02"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q127885": {
+   "label": "Serbs",
+   "desc": "South-Slavic ethnic group and nation",
+   "enwiki": "Serbs",
+   "classes": [
+    "ethnic group",
+    "nation"
+   ],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": true
+  },
+  "Q185944": {
+   "label": "Kelantan",
+   "desc": "state of Malaysia",
+   "enwiki": "Kelantan",
+   "classes": [
+    "state of Malaysia"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q213467": {
+   "label": "Perlis",
+   "desc": "state of Malaysia",
+   "enwiki": "Perlis",
+   "classes": [
+    "state of Malaysia"
+   ],
+   "start": [],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q241748": {
+   "label": "Kingdom of Serbia",
+   "desc": "1882–1918 kingdom in Southeastern Europe",
+   "enwiki": "Kingdom of Serbia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1882-01-01"
+   ],
+   "end": [
+    "1918-12-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q329618": {
+   "label": "German colonial empire",
+   "desc": "colonial empire of Germany",
+   "enwiki": "German colonial empire",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1884-01-01"
+   ],
+   "end": [
+    "1920-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q600524": {
+   "label": "Sokoto Caliphate",
+   "desc": "independent Islamic Caliphate, in West Africa from 1804 to 1903",
+   "enwiki": "Sokoto Caliphate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1804-01-01"
+   ],
+   "end": [
+    "1903-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q779011": {
+   "label": "Principality of Montenegro",
+   "desc": "1852–1910 principality in Southeastern Europe",
+   "enwiki": "Principality of Montenegro",
+   "classes": [
+    "historical country",
+    "principality"
+   ],
+   "start": [
+    "1852-01-01"
+   ],
+   "end": [
+    "1910-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q958291": {
+   "label": "United Principalities of Moldavia and Wallachia",
+   "desc": "1859–1881 personal union and early form of the modern Romanian state",
+   "enwiki": "United Principalities of Moldavia and Wallachia",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1859-01-24"
+   ],
+   "end": [
+    "1881-03-14"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1029847": {
+   "label": "Natalia Republic",
+   "desc": "short-lived Boer republic (1839–1843)",
+   "enwiki": "Natalia Republic",
+   "classes": [
+    "Boer republic",
+    "historical country"
+   ],
+   "start": [
+    "1839-10-12"
+   ],
+   "end": [
+    "1843-05-04"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1061057": {
+   "label": "Aceh Sultanate",
+   "desc": "former sultanate in Southeast Asia",
+   "enwiki": "Aceh Sultanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1496-01-01"
+   ],
+   "end": [
+    "1903-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1132786": {
+   "label": "Ouaddai Empire",
+   "desc": "sultanate in eastern Chad",
+   "enwiki": "Wadai Sultanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1635-01-01"
+   ],
+   "end": [
+    "1909-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1301901": {
+   "label": "Colony of Natal",
+   "desc": "British colony from 1843 to 1910",
+   "enwiki": "Colony of Natal",
+   "classes": [
+    "colony"
+   ],
+   "start": [
+    "1843-01-01"
+   ],
+   "end": [
+    "1910-05-31"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q1317579": {
+   "label": "Kedah Sultanate",
+   "desc": "sultanate in the Malay Peninsula",
+   "enwiki": "Kedah Sultanate",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1136-01-01"
+   ],
+   "end": [
+    "1909-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1529261": {
+   "label": "Tripolitania vilayet",
+   "desc": "Ottoman province",
+   "enwiki": "Ottoman Tripolitania",
+   "classes": [
+    "vilayet"
+   ],
+   "start": [
+    "1864-01-01"
+   ],
+   "end": [
+    "1911-10-18"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q1679856": {
+   "label": "Jambi Sultanate",
+   "desc": "sultanate located in Sumatra from 1615 to 1904",
+   "enwiki": "Jambi Sultanate",
+   "classes": [
+    "sultanate"
+   ],
+   "start": [
+    "1615-01-01"
+   ],
+   "end": [
+    "1904-01-01"
+   ],
+   "state": true,
+   "people": false
+  },
+  "Q2006756": {
+   "label": "First Empire of Haiti",
+   "desc": "1804-1806 empire in the Caribbean",
+   "enwiki": "First Empire of Haiti",
+   "classes": [
+    "historical country"
+   ],
+   "start": [
+    "1804-01-01"
+   ],
+   "end": [
+    "1806-01-01"
+   ],
+   "state": true,
+   "people": true
+  },
+  "Q3125978": {
+   "label": "Bali",
+   "desc": "province of Indonesia",
+   "enwiki": "Bali",
+   "classes": [
+    "province of Indonesia"
+   ],
+   "start": [
+    "1958-08-14"
+   ],
+   "end": [],
+   "state": true,
+   "people": false
+  },
+  "Q5551337": {
+   "label": "German colonization of Africa",
+   "desc": null,
+   "enwiki": "German colonization of Africa",
+   "classes": [],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q5769444": {
+   "label": "Sultan of Terengganu",
+   "desc": "King of Terengganu",
+   "enwiki": "Sultan of Terengganu",
+   "classes": [
+    "position"
+   ],
+   "start": [
+    "1725-01-01"
+   ],
+   "end": [],
+   "state": false,
+   "people": false
+  },
+  "Q39047075": {
+   "label": "Turk Shahi",
+   "desc": "Turkic Central Asian Kingdom",
+   "enwiki": "Turk Shahis",
+   "classes": [
+    "dynasty"
+   ],
+   "start": [
+    "0665-01-01"
+   ],
+   "end": [
+    "0870-01-01"
+   ],
+   "state": false,
+   "people": false
+  },
+  "Q122179269": {
+   "label": "Terengganu Sultanate",
+   "desc": null,
+   "enwiki": "Terengganu Sultanate",
+   "classes": [],
+   "start": [],
+   "end": [],
+   "state": false,
+   "people": false
   }
  }
 }
