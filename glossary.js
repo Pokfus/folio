@@ -22697,7 +22697,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Prisse_Papyrus": "c. 2000 BCE",
 "Temple_of_Derr": "c. 1279–1213 BCE",
 "Palace_of_Apries": "589–570 BCE",
-"Kumma": "c. 1878 – 1840 BCE",
+"Kumma": "c. 1870–1831 BCE",
 "Bek_(sculptor)": "c. 1352 – 1336 BCE",
 "Pyramid_of_Cestius": "before 12 BCE",
 "Edwin_Smith_Papyrus": "c. 1700–1600 BCE",
