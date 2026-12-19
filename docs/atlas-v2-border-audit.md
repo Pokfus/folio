@@ -472,6 +472,15 @@ is generalised there.
 The same audit added 56 series (19 linked, 37 unlinked) and ended the Huns with 468 (`polity-spec.json` `years`). `history.bin` 10,898,876 → 11,296,500
 bytes; `check-history.js`'s coarse-crossings base 1,148 → 2,433 (`docs/atlas-year-audits/600.md` N11).
 
+### 8.4 The year audit of 1900 CE (2026-12-19): Luxembourg over the Netherlands
+
+| fix | years | derived from | what it changes at 1900 |
+|---|---|---|---|
+| `luxembourg` (ring fix) | 1890–1914 | Cliopatria's own Luxembourg ring of 1890–1914, unchanged (`from` = `ring`), `over` the Netherlands | Cliopatria's Netherlands row of 1871–1916 holds Luxembourg (2,390 km², 99 % of the Luxembourg row), so the build would nest Luxembourg in the Netherlands. The personal union ended on 23 November 1890 (Wikidata, CC0: William III, Q125649, King of the Netherlands and Grand Duke of Luxembourg to 1890-11-23; Adolphe, Q57302, Monarch of Luxembourg from that day). No vertex moves; the check puts Luxembourg (city) 15.39 km inside, 2,392.1 km², area change 0.0 % (the owner chose that Luxembourg prevails) |
+
+The same audit added 72 series (3 linked: the Congo Free State, the British Raj, Qajar Iran; 69 unlinked) and raised `build-history.js`'s stop rule
+from 12 to 24 MB (`HIST_STOP_BYTES`, the owner). `history.bin` 11,296,500 → 11,623,512 bytes (`docs/atlas-year-audits/1900.md`).
+
 ## 9. Islands with no owner (2026-12-06)
 
 **The fault (finding A4a, systemic S3).** Cliopatria's polygons are generalised, so an island off a state's coast is often in nobody's
