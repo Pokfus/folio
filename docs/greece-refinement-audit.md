@@ -77,6 +77,13 @@ passed a checker.
 - The description says exactly what is shown and never names the source, photographer, licence, museum
   number or file name — those belong in the credit.
 - No picture on two cards (`check-image-free.js` before fetching). `src` copied from the Commons API.
+- **The `src` is any standard Commons thumbnail of the file** (2026-12-19, on request: "whatever is most practical"): a
+  `thumb.wikimedia.org` URL at 960, 1280 or 1920 pixels wide all pass, so the 551 cards already at 1920 or 1280 need no
+  change. A new or replaced picture takes the **960-pixel** thumbnail (`iiurlwidth=960` from the Commons API), or the
+  file's original `upload.wikimedia.org` URL when the file itself is under 960 pixels wide. Never the full-size original
+  of a larger file (it is several megabytes and Wikimedia rate-limits it), and never a query string (`?utm_source=…`).
+  The old wording ("the largest of 1920, 1280 and 960 that does not exceed the file") is retired: it asked for a width
+  lookup per file and gained nothing a reader can see on a card.
 
 ### Background
 
