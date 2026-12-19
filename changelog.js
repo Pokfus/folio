@@ -42,6 +42,9 @@ window.CHANGELOG = [
     d: "2026-12-19",
     t: "New Contrast and Scroll themes, game tiles on phones, a plainer logo",
     items: [
+      "In family trees, real historical people now show their birth and death years, with their age, under their names.",
+      "Family trees now look like a normal family tree: siblings left, partners right on one row, and children straight below their parents.",
+      "A family tree now shows each name's source number right behind the name, as a normal citation, and at most one per name.",
       "Two new themes: <b>Contrast</b>, black on bright white with a vivid red, and <b>Scroll</b>, a fantasy quest log in parchment, gilt and carved capitals.",
       "On a phone the <b>minigames</b> are a colourful 2×2 grid of tiles dressed in each theme's own style, and the games archive link sits at the foot of the page.",
       "The logo at the top left no longer carries the <i>Memorise anything</i> tagline, on every theme and screen.",
