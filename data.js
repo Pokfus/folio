@@ -35260,6 +35260,234 @@ window.COLLECTION_TREE = {
       ]
     },
     {
+      "id": "geo-europe",
+      "title": "Europe",
+      "total": 0,
+      "placeholder": false,
+      "children": [
+        {
+          "id": "geo-europe-countries",
+          "title": "The countries and territories",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-europe-capitals",
+          "title": "The capitals",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-europe-cities",
+          "title": "Other great cities",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-europe-water",
+          "title": "Rivers, lakes and seas",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-europe-mountains",
+          "title": "Mountains, deserts and plains",
+          "placeholder": false,
+          "cardIds": []
+        }
+      ]
+    },
+    {
+      "id": "geo-asia",
+      "title": "Asia",
+      "total": 0,
+      "placeholder": false,
+      "children": [
+        {
+          "id": "geo-asia-countries",
+          "title": "The countries and territories",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-asia-capitals",
+          "title": "The capitals",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-asia-cities",
+          "title": "Other great cities",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-asia-water",
+          "title": "Rivers, lakes and seas",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-asia-mountains",
+          "title": "Mountains, deserts and plains",
+          "placeholder": false,
+          "cardIds": []
+        }
+      ]
+    },
+    {
+      "id": "geo-africa",
+      "title": "Africa",
+      "total": 0,
+      "placeholder": false,
+      "children": [
+        {
+          "id": "geo-africa-countries",
+          "title": "The countries and territories",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-africa-capitals",
+          "title": "The capitals",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-africa-cities",
+          "title": "Other great cities",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-africa-water",
+          "title": "Rivers, lakes and seas",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-africa-mountains",
+          "title": "Mountains, deserts and plains",
+          "placeholder": false,
+          "cardIds": []
+        }
+      ]
+    },
+    {
+      "id": "geo-north-america",
+      "title": "North America",
+      "total": 0,
+      "placeholder": false,
+      "children": [
+        {
+          "id": "geo-north-america-countries",
+          "title": "The countries and territories",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-north-america-capitals",
+          "title": "The capitals",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-north-america-cities",
+          "title": "Other great cities",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-north-america-water",
+          "title": "Rivers, lakes and seas",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-north-america-mountains",
+          "title": "Mountains, deserts and plains",
+          "placeholder": false,
+          "cardIds": []
+        }
+      ]
+    },
+    {
+      "id": "geo-south-america",
+      "title": "South America",
+      "total": 0,
+      "placeholder": false,
+      "children": [
+        {
+          "id": "geo-south-america-countries",
+          "title": "The countries and territories",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-south-america-capitals",
+          "title": "The capitals",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-south-america-cities",
+          "title": "Other great cities",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-south-america-water",
+          "title": "Rivers, lakes and seas",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-south-america-mountains",
+          "title": "Mountains, deserts and plains",
+          "placeholder": false,
+          "cardIds": []
+        }
+      ]
+    },
+    {
+      "id": "geo-oceania",
+      "title": "Oceania",
+      "total": 0,
+      "placeholder": false,
+      "children": [
+        {
+          "id": "geo-oceania-countries",
+          "title": "The countries and territories",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-oceania-capitals",
+          "title": "The capitals",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-oceania-cities",
+          "title": "Other great cities",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-oceania-water",
+          "title": "Rivers, lakes and seas",
+          "placeholder": false,
+          "cardIds": []
+        },
+        {
+          "id": "geo-oceania-mountains",
+          "title": "Mountains, deserts and plains",
+          "placeholder": false,
+          "cardIds": []
+        }
+      ]
+    },
+    {
       "id": "geo-states",
       "title": "Historical States",
       "total": 30,
