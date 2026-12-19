@@ -49690,9 +49690,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         bio.forEach((e, i) => { if (i) pr += '<span class="fx-link' + (i === 1 && union(bio[0].a, e.a) && union(bio[0].a, e.a).kind === "married" ? " fx-wed" : "") + '"></span>'; pr += btn(e.a, e.t === "doubt" ? "fx-doubt" : "", e.t === "doubt" ? "in some accounts" : ""); });
         adop.forEach((e) => { pr += '<span class="fx-gap"></span>' + btn(e.a, "fx-adopt", "adoptive"); });
       } else pr = '<span class="fx-empty">' + (P[x].grandparents ? "parents not named" : "no parents recorded") + "</span>";
-      // siblings: the other children of the focus's own (not adoptive) parents
-      const sib = [];
-      ps.filter((e) => e.t !== "adopt").forEach((e) => childrenOf(e.a).forEach((c) => { if (c.b !== x && c.t !== "adopt" && sib.indexOf(c.b) < 0) sib.push(c.b); }));
+      /* A NORMAL FAMILY TREE (2026-12-19, on request): one row holds the siblings on the LEFT, the focus, and its partners on the RIGHT;
+         the parents stand above the siblings and the focus, every sibling joined to them by its own line (a half-sibling to the one
+         parent it shares), and each partner's children stand below that partner, dropping from the line between them. A CSS grid:
+         one column per sibling, the focus, one per partner; famLines draws the lines from the boxes' places. */
+      const bio = ps.filter((e) => e.t !== "adopt").map((e) => e.a);
+      const sib = [], via = {};
+      ps.filter((e) => e.t !== "adopt").forEach((e) => childrenOf(e.a).forEach((c) => {
+        if (c.b === x || c.t === "adopt") return;
+        if (sib.indexOf(c.b) < 0) { sib.push(c.b); via[c.b] = { ps: [], doubt: false }; }
+        via[c.b].ps.push(e.a); if (c.t === "doubt") via[c.b].doubt = true;
+      }));
+      // left to right: the half-siblings through the first parent, those through the second, then the full siblings beside the focus
+      const sibKind = (s) => (bio.length < 2 ? "p0" : via[s].ps.length > 1 ? "full" : via[s].ps[0] === bio[0] ? "p0" : "p1");
+      const rank = { p0: 0, p1: 1, full: 2 };
+      const sibs = sib.map((s, i) => ({ s, k: sibKind(s), i })).sort((u, v) => rank[u.k] - rank[v.k] || u.i - v.i);
       // children grouped by the other parent
       const groups = [], gi = {};
       childrenOf(x).forEach((e) => {
@@ -49701,36 +49713,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (!(key in gi)) { gi[key] = groups.length; groups.push({ co, kids: [] }); }
         groups[gi[key]].kids.push(e);
       });
-      // married partners with no child together still show, beside the focus
-      const wed = [];
-      Object.keys(g.unions).forEach((k) => { const [a, b] = k.split("|"); if (a === x && !groups.some((gr) => gr.co.length === 1 && gr.co[0] === b)) wed.push([b, g.unions[k]]); });
-      const coLabel = (co) => {
-        if (!co.length) return null;
-        const u = co.length === 1 ? union(x, co[0]) : null;
-        return (u && u.kind === "married" ? "= " : "with ") + co.map(nm).join(" and ");
+      // the partners, right of the focus: each named other parent, then a married partner with no child together
+      const partners = groups.filter((gr) => gr.co.length === 1).map((gr) => ({ id: gr.co[0], kids: gr.kids }));
+      Object.keys(g.unions).forEach((k) => { const [a, b] = k.split("|"); if (a === x && !partners.some((q) => q.id === b)) partners.push({ id: b, kids: [] }); });
+      const own = groups.filter((gr) => gr.co.length !== 1);   // children with no other parent named, or with two
+      const kidBtn = (e) => {
+        const n2 = childrenOf(e.b).length + farOf(e.b).length;
+        const sub = e.t === "adopt" ? "adopted" : (P[e.b].note || "");
+        return btn(e.b, e.t === "adopt" ? "fx-adopt" : e.t === "doubt" ? "fx-doubt" : "", sub, { more: n2 ? n2 + (n2 > 1 ? " children" : " child") : "" });
       };
-      let kidsHTML = "";
-      groups.forEach((gr) => {
-        const u = gr.co.length === 1 ? union(x, gr.co[0]) : null;
-        const chip = gr.co.length === 1 ? btn(gr.co[0], "fx-chip", u && u.note ? u.note : "", { label: coLabel(gr.co) }) : '<span class="fx-n fx-chip fx-still"><span class="fx-nm">' + esc(gr.co.length ? coLabel(gr.co) : "other parent not named") + "</span></span>";
-        kidsHTML += '<div class="fx-g">' + chip + '<div class="fx-kids">' + gr.kids.map((e) => {
-          const n2 = childrenOf(e.b).length + farOf(e.b).length;
-          const sub = e.t === "adopt" ? "adopted" : (P[e.b].note || "");
-          return btn(e.b, e.t === "adopt" ? "fx-adopt" : e.t === "doubt" ? "fx-doubt" : "", sub, { more: n2 ? n2 + (n2 > 1 ? " children" : " child") : "" });
-        }).join("") + "</div></div>";
-      });
+      let ownHTML = own.map((gr) => '<div class="fx-g"><span class="fx-n fx-chip fx-still"><span class="fx-nm">' + esc(gr.co.length ? "with " + gr.co.map(nm).join(" and ") : "other parent not named") + '</span></span><div class="fx-kids">' + gr.kids.map(kidBtn).join("") + "</div></div>").join("");
       const far = farOf(x);
-      if (far.length) kidsHTML += '<div class="fx-g fx-far"><span class="fx-n fx-chip fx-still"><span class="fx-nm">grandchildren, parents not named</span></span><div class="fx-kids">' + far.map((e) => btn(e.b, "fx-doubt", P[e.b].note || "")).join("") + "</div></div>";
+      if (far.length) ownHTML += '<div class="fx-g fx-far"><span class="fx-n fx-chip fx-still"><span class="fx-nm">grandchildren, parents not named</span></span><div class="fx-kids">' + far.map((e) => btn(e.b, "fx-doubt", P[e.b].note || "")).join("") + "</div></div>";
+      if (!ownHTML && !partners.some((q) => q.kids.length)) ownHTML = '<span class="fx-empty">no children recorded</span>';
       const notes = (g.F.notes || []).filter((n) => (n.about || []).indexOf(x) >= 0).map((n) => '<p class="fx-note">' + esc(n.text) + "</p>").join("");
+      const fc = sibs.length + 1, at = (col, row, span) => ' style="grid-column:' + col + (span ? " / span " + span : "") + ";grid-row:" + row + '"';
+      let grid = '<div class="fx-row fx-par"' + at(1, 1, fc) + ">" + pr + "</div>";
+      sibs.forEach((o, i) => { grid += btn(o.s, "fx-sib" + (o.k === "full" ? "" : " fx-half") + (via[o.s].doubt ? " fx-doubt" : ""), "", null).replace("<button ", '<button data-sib="' + o.k + '"' + at(i + 1, 2) + " "); });
+      /* the focus is not a button (a click on it went nowhere); its name is the glossary link where the person has a term */
+      grid += '<div class="fx-n fx-focus" tabindex="-1"' + at(fc, 2) + '><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + fnFor(x) + "</span></div>";
+      if (ownHTML) grid += '<div class="fx-cell fx-own"' + at(fc, 3) + ">" + ownHTML + "</div>";
+      partners.forEach((q, j) => {
+        const u = union(x, q.id);
+        grid += btn(q.id, "fx-sp" + (u && u.kind === "married" ? " fx-wed" : ""), u && u.note ? u.note : "", null).replace("<button ", "<button" + at(fc + 1 + j, 2) + " ");
+        if (q.kids.length) grid += '<div class="fx-cell fx-kids" data-of="' + j + '"' + at(fc + 1 + j, 3) + ">" + q.kids.map(kidBtn).join("") + "</div>";
+      });
       box.innerHTML = head +
-        '<div class="fx-scroll"><div class="fx-stage' + (anim ? " fx-in" : "") + '">' +
-          '<div class="fx-row fx-par">' + pr + "</div>" +
-          '<div class="fx-row fx-mid"><div class="fx-side fx-l">' + (sib.length ? '<span class="fx-k">Siblings</span>' + sib.map((s) => btn(s, "fx-small")).join("") : "") + "</div>" +
-            /* the focus is not a button (a click on it went nowhere); its name is the glossary link where the person has a term */
-            '<div class="fx-n fx-focus" tabindex="-1"><span class="fx-nm">' + (p.k ? '<span class="ttip" data-k="' + esc(p.k) + '">' + esc(p.n) + "</span>" : esc(p.n)) + fnFor(x) + "</span></div>" +
-            '<div class="fx-side fx-r">' + (wed.length ? '<span class="fx-k">Married</span>' + wed.map(([b, u]) => btn(b, "fx-small", u.note || "", { label: "= " + nm(b) })).join("") : "") + "</div></div>" +
-          (kidsHTML ? '<div class="fx-row fx-down">' + kidsHTML + "</div>" : '<div class="fx-row fx-down"><span class="fx-empty">no children recorded</span></div>') +
-        "</div></div>" +
+        '<div class="fx-scroll"><div class="fx-stage' + (anim ? " fx-in" : "") + '"><div class="fx-grid">' + grid + "</div></div></div>" +
         notes + (p.full ? "" : '<p class="fx-partial">Only the relations recorded in this family so far are shown for ' + esc(p.n) + ".</p>");   // the family's sources are in the card's own Sources section (famCiteSources)
       setupTooltips(box);
       if (cite) wireFootnotes(cite.root);   // number the names' markers against the card's Sources list
@@ -49824,27 +49833,52 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       svg.setAttribute("width", stage.scrollWidth); svg.setAttribute("height", stage.scrollHeight);
       const R = (el) => { const a = el.getBoundingClientRect(); return { x: a.left - b.left, y: a.top - b.top, w: a.width, h: a.height, cx: a.left - b.left + a.width / 2, b: a.bottom - b.top, cy: a.top - b.top + a.height / 2 }; };
       const path = (d, cls) => { const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); if (cls) p.setAttribute("class", cls); svg.appendChild(p); };
-      const elbow = (from, els, clsOf) => {
-        if (!els.length) return;
-        const rs = els.map(R), top = Math.min.apply(null, rs.map((r) => r.y)), mid = from.y + (top - from.y) / 2;
-        rs.forEach((r, i) => path("M" + from.x + "," + from.y + " V" + mid + " H" + r.cx + " V" + r.y, clsOf ? clsOf(els[i]) : ""));
-      };
-      const focus = stage.querySelector(".fx-focus");
+      const focus = stage.querySelector(".fx-focus"), f = R(focus);
       const par = stage.querySelector(".fx-par");
       const bio = [...par.querySelectorAll(".fx-n:not(.fx-adopt)")], adop = [...par.querySelectorAll(".fx-n.fx-adopt")];
-      const lk = par.querySelector(".fx-link");
-      if (bio.length > 1 && lk) {
-        const a = R(bio[0]), c = R(bio[1]), wed = lk.classList.contains("fx-wed");
-        if (wed) { path("M" + (a.x + a.w) + "," + (a.cy - 2.5) + " H" + c.x, "fx-dbl"); path("M" + (a.x + a.w) + "," + (a.cy + 2.5) + " H" + c.x, "fx-dbl"); }
-        else path("M" + (a.x + a.w) + "," + a.cy + " H" + c.x);
-        elbow({ x: (a.x + a.w + c.x) / 2, y: a.cy + (wed ? 2.5 : 0) }, [focus], () => (bio.some((e) => e.classList.contains("fx-doubt")) ? "fx-dash" : ""));
-      } else if (bio.length) { const a = R(bio[0]); elbow({ x: a.cx, y: a.b }, [focus], () => (bio[0].classList.contains("fx-doubt") ? "fx-dash" : "")); }
-      adop.forEach((e) => { const a = R(e); elbow({ x: a.cx, y: a.b }, [focus], () => "fx-dash"); });
-      const gs = [...stage.querySelectorAll(".fx-g")];
+      const sibs = [...stage.querySelectorAll(".fx-sib")];
+      // a bar at height y from (x0, y0): down to y, across, and down to each box's top
+      const bar = (x0, y0, y, els, clsOf) => els.forEach((el) => { const r = R(el); path("M" + x0 + "," + y0 + " V" + y + " H" + r.cx + " V" + r.y, clsOf ? clsOf(el) : ""); });
+      const dashed = (el) => (el.classList.contains("fx-doubt") ? "fx-dash" : "");
+      const rowTop = Math.min.apply(null, [f.y].concat(sibs.map((e) => R(e).y)));
+      if (bio.length) {
+        const pb = Math.max.apply(null, bio.map((e) => R(e).b)), y1 = pb + (rowTop - pb) * 0.72, step = Math.min(7, (y1 - pb) / 3);
+        const fullT = [focus].concat(sibs.filter((e) => e.dataset.sib === "full"));
+        const lk = par.querySelector(".fx-link");
+        if (bio.length > 1 && lk) {
+          const a = R(bio[0]), c = R(bio[1]), wed = lk.classList.contains("fx-wed");
+          if (wed) { path("M" + (a.x + a.w) + "," + (a.cy - 2.5) + " H" + c.x, "fx-dbl"); path("M" + (a.x + a.w) + "," + (a.cy + 2.5) + " H" + c.x, "fx-dbl"); }
+          else path("M" + (a.x + a.w) + "," + a.cy + " H" + c.x);
+          const ux = (a.x + a.w + c.x) / 2, uy = a.cy + (wed ? 2.5 : 0), doubtF = bio.some((e) => e.classList.contains("fx-doubt"));
+          bar(ux, uy, y1, fullT, (el) => (el === focus ? (doubtF ? "fx-dash" : "") : dashed(el)));
+          bar(a.cx, a.b, y1 - 2 * step, sibs.filter((e) => e.dataset.sib === "p0"), dashed);   // half-siblings through the first parent
+          bar(c.cx, c.b, y1 - step, sibs.filter((e) => e.dataset.sib === "p1"), dashed);       // …and through the second
+        } else {
+          const a = R(bio[0]);
+          bar(a.cx, a.b, y1, fullT.concat(sibs.filter((e) => e.dataset.sib === "p0")), (el) => (el === focus ? dashed(bio[0]) : dashed(el)));
+        }
+      }
+      adop.forEach((e) => { const a = R(e); bar(a.cx, a.b, a.b + (f.y - a.b) / 2, [focus], () => "fx-dash"); });
+      // the partners, in a row right of the focus: each joined to the box before it (double where married), its children dropping from that line
+      const sps = [...stage.querySelectorAll(".fx-sp")];
+      let prev = f;
+      sps.forEach((el, j) => {
+        const r = R(el), wed = el.classList.contains("fx-wed"), x0 = prev.x + prev.w, y = f.cy;
+        if (wed) { path("M" + x0 + "," + (y - 2.5) + " H" + r.x, "fx-dbl"); path("M" + x0 + "," + (y + 2.5) + " H" + r.x, "fx-dbl"); }
+        else path("M" + x0 + "," + y + " H" + r.x);
+        const cell = stage.querySelector('.fx-kids[data-of="' + j + '"]');
+        if (cell) {
+          const kids = [...cell.querySelectorAll(":scope > .fx-n")], top = Math.min.apply(null, kids.map((k) => R(k).y)), bot = Math.max(f.b, r.b);
+          bar((x0 + r.x) / 2, y + (wed ? 2.5 : 0), bot + (top - bot) / 2, kids, (k) => (k.classList.contains("fx-adopt") || k.classList.contains("fx-doubt") ? "fx-dash" : ""));
+        }
+        prev = r;
+      });
+      // children with no other parent named hang from the focus itself, through their chip
+      const gs = [...stage.querySelectorAll(".fx-own .fx-g")];
       if (gs.length) {
-        const f = R(focus);
-        elbow({ x: f.cx, y: f.b }, gs.map((g) => g.querySelector(".fx-chip")), (el) => (el.closest(".fx-far") ? "fx-dot" : ""));
-        gs.forEach((g) => { const c = R(g.querySelector(".fx-chip")); elbow({ x: c.cx, y: c.b }, [...g.querySelectorAll(".fx-kids > .fx-n")], (el) => (el.closest(".fx-far") ? "fx-dot" : el.classList.contains("fx-adopt") || el.classList.contains("fx-doubt") ? "fx-dash" : "")); });
+        const chips = gs.map((g) => g.querySelector(".fx-chip")), top = Math.min.apply(null, chips.map((c) => R(c).y));
+        bar(f.cx, f.b, f.b + (top - f.b) / 2, chips, (el) => (el.closest(".fx-far") ? "fx-dot" : ""));
+        gs.forEach((g) => { const c = R(g.querySelector(".fx-chip")), ks = [...g.querySelectorAll(".fx-kids > .fx-n")]; if (!ks.length) return; const t = Math.min.apply(null, ks.map((k) => R(k).y)); bar(c.cx, c.b, c.b + (t - c.b) / 2, ks, (el) => (el.closest(".fx-far") ? "fx-dot" : el.classList.contains("fx-adopt") || el.classList.contains("fx-doubt") ? "fx-dash" : "")); });
       }
     };
     paint();

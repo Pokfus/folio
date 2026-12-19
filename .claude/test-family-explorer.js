@@ -2,8 +2,7 @@
 /* THE FAMILY EXPLORER (2026-12-12, on request: "Implement 5. Explorer for all. Ensure family trees for card subjects in the same
    family are linked so that behind the scenes they refer to the same family tree"). app.js cardFamilyHTML / mountCardFamily / famMount
    over the lazy bundle `families` (families.js, one graph per family; a card's light `family` points into it):
-   · rm-904 (Jupiter) draws the explorer: its parents Saturn and Ops, its children grouped by the other parent ("= Juno" — married —,
-     "with Maia"), Mars showing a count of its children, and lines (the SVG) between them;
+   · rm-904 (Jupiter) draws the explorer: its parents Saturn and Ops, its partners right of it on its row and its siblings left (2026-12-19), each partner's children below them, Mars showing a count of its children, and lines (the SVG) between them;
    · a click on Mars moves the focus: its parents are Jupiter and Juno joined by the double (married) line, its children Romulus and
      Remus, and the line above names it Jupiter's child; Back returns to Jupiter;
    · rm-908 (Mars) points into the SAME graph: it opens on Mars with the same parents and children, offers Jupiter's card as a peek,
@@ -37,7 +36,9 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     const names = (sel) => [...sec.querySelectorAll(sel)].map((b) => nmOf(b.querySelector(".fx-nm")));
     return { has: true, ready: sec.classList.contains("fx-ready"),
       focus: nmOf(sec.querySelector(".fx-focus .fx-nm")),
-      parents: names(".fx-par .fx-n"), chips: names(".fx-g > .fx-chip"), kids: names(".fx-kids > .fx-n"), sibs: names(".fx-l .fx-n"),
+      parents: names(".fx-par .fx-n"), chips: names(".fx-g > .fx-chip"), partners: names(".fx-sp"), kids: names(".fx-kids > .fx-n"), sibs: names(".fx-sib"),
+      row: ((f) => { const fr = f && f.getBoundingClientRect(), cy = (e) => { const r = e.getBoundingClientRect(); return r.top + r.height / 2; }; return fr ? { sibsLeft: [...sec.querySelectorAll(".fx-sib")].every((e) => e.getBoundingClientRect().right <= fr.left + 1 && Math.abs(cy(e) - cy(f)) < 2), spRight: [...sec.querySelectorAll(".fx-sp")].every((e) => e.getBoundingClientRect().left >= fr.right - 1 && Math.abs(cy(e) - cy(f)) < 2) } : null; })(sec.querySelector(".fx-focus")),
+      sibLines: sec.querySelectorAll(".fx-sib").length,
       more: [...sec.querySelectorAll(".fx-kids > .fx-n")].map((b) => nmOf(b.querySelector(".fx-nm")) + ":" + ((b.querySelector(".fx-more") || {}).textContent || "")),
       info: (sec.querySelector(".fx-info") || {}).textContent || "", paths: sec.querySelectorAll(".fx-lines path").length,
       dbl: sec.querySelectorAll(".fx-lines path.fx-dbl").length, wed: !!sec.querySelector(".fx-par .fx-link.fx-wed"),
@@ -55,7 +56,11 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   let r = await read(page);
   check("Jupiter (rm-904) has the Family explorer", r.has && r.ready && r.focus === "Jupiter", r.focus);
   check("its parents are Saturn and Ops", JSON.stringify(r.parents) === '["Saturn","Ops"]', JSON.stringify(r.parents));
-  check("its children are grouped by the other parent", r.chips.includes("= Juno") && r.chips.includes("with Maia") && r.chips.includes("other parent not named"), JSON.stringify(r.chips));
+  check("its partners stand right of it on its own row, with their children below (2026-12-19)", r.partners.includes("Juno") && r.partners.includes("Maia") && r.chips.includes("other parent not named") && r.row && r.row.spRight, JSON.stringify(r.partners) + " " + JSON.stringify(r.row));
+  check("its siblings stand left of it on the same row (2026-12-19)", r.sibs.length > 0 && r.row && r.row.sibsLeft, JSON.stringify(r.row));
+  const sl = await page.evaluate(() => { const sec = document.querySelector(".card-family"), st = sec.querySelector(".fx-stage").getBoundingClientRect(); const ends = [...sec.querySelectorAll(".fx-lines path")].map((p) => { const m = p.getAttribute("d").match(/H([\d.]+) V([\d.]+)$/); return m ? [+m[1], +m[2]] : null; }).filter(Boolean);
+    return [...sec.querySelectorAll(".fx-sib")].every((e) => { const r = e.getBoundingClientRect(), cx = r.left - st.left + r.width / 2, top = r.top - st.top; return ends.some(([x, y]) => Math.abs(x - cx) < 1.5 && Math.abs(y - top) < 1.5); }); });
+  check("…each sibling joined to the parents by a line", sl);
   check("Mars shows how many children it has", r.more.includes("Mars:3 children"), JSON.stringify(r.more.filter((x) => /Mars/.test(x))));
   check("its siblings stand beside it", r.sibs.includes("Juno") && r.sibs.includes("Vesta"), JSON.stringify(r.sibs));
   check("lines are drawn between relatives", r.paths >= 15, r.paths + " paths");
@@ -101,7 +106,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   await open(page, "rm-430");
   await go(page, "Antonia Minor"); await go(page, "Mark Antony");
   r = await read(page);
-  check("Claudius's family reaches Mark Antony's children by Cleopatra", r.chips.some((c) => /Cleopatra VII/.test(c)) && r.kids.includes("Alexander Helios"), JSON.stringify(r.chips));
+  check("Claudius's family reaches Mark Antony's children by Cleopatra", r.partners.some((c) => /Cleopatra VII/.test(c)) && r.kids.includes("Alexander Helios"), JSON.stringify(r.partners));
   check("…and names him Claudius's grandparent", /Claudius's grandparent/.test(r.info), r.info);
   await open(page, "rm-001");
   r = await read(page);

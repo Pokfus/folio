@@ -68,9 +68,13 @@ subject was already a person in one of them were pointed in (Zeus, Hera, Mars, J
 
 `cardFamilyHTML` writes a placeholder directly below the reader's note (2026-12-15, on request; from 2026-12-13 it sat directly above the Sources, and before that between the Overview and the Background); `mountCardFamily` (called from `mountCardMaps`, so every
 surface that mounts a card back gets it) loads `families` and `famMount` draws one generation up and one down around the focus:
-parents (joined by a double line only where a union says they married; an adoptive parent dashed to the side), the focus with its
-siblings to its left and any spouse with no child together to its right, and the children grouped under the other parent, each child
-showing how many children it has. The lines are an SVG measured after layout (`famLines`), redrawn on resize. A click on any person
+a normal family tree (2026-12-19, on request), laid out as a CSS grid with one column per person on the middle row: parents above
+(joined by a double line only where a union says they married; an adoptive parent dashed to the side); ONE row holding the siblings
+on the LEFT of the focus and its partners on the RIGHT, each partner joined to the box before it (double where married); every
+sibling joined to the parents by its own line — full siblings and the focus to the parents' union, a half-sibling to the one parent
+it shares (half-siblings through the first parent leftmost, then through the second, then full siblings beside the focus); each
+partner's children below that partner, dropping from the line before it; children with no other parent named (or two) hang from the
+focus through a chip. Each child shows how many children it has. The lines are an SVG measured after layout (`famLines`), redrawn on resize. A click on any person
 moves the focus; a breadcrumb leads back. The line above gives the focus's note and how it is related to the card's subject in neutral
 words (`famRelation`: "Apollo's grandchild, through Asclepius" — the data records no one's sex) (the "Open card" chip beside it was removed on 2026-12-15, on request);
 it no longer repeats the focus's name (2026-12-13): the name in the centre of the tree, not a button, is the glossary link. A family wider than the card scrolls inside the section, opening with the focus centred; a finger pans it and a mouse drags it sideways (`.fx-wide`, 2026-12-13 — a mouse wheel scrolls the page, so a mouse had no way to see the rest of a wide tree); it shows NO scrollbar (2026-12-15, on request — the visible bar of 2026-12-13 was removed: scrolling is by dragging only).
