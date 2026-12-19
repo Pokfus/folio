@@ -16537,6 +16537,9 @@ window.GLOSSARY = {
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
 window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
+"Osorkon_the_Elder": "c. 984–978 BCE",
+"Amenemope_(pharaoh)": "c. 993–984 BCE",
+"Smendes": "c. 1069–1043 BCE",
 "Medinet_Habu": "c. 1184–1153 BCE",
 "Ramesseum": "c. 1279–1213 BCE",
 "Aten": "c. 1352–1336 BCE",
@@ -22429,7 +22432,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Valley_of_the_Queens": "c. 1550–1069 BCE",
 "Mortuary_Temple_of_Amenhotep_III": "c. 1390–1352 BCE",
 "Sheikh_Abd_el-Qurna": "c. 1550–1295 BCE",
-"TT100": "c. 1451–1425 BCE",
+"TT100": "c. 1479–1425 BCE",
 "TT52": "c. 1410–1370 BCE",
 "Autobiography_of_Ineni": "c. 1479–1458 BCE",
 "Deir_el-Medina": "c. 1504–1069 BCE",
