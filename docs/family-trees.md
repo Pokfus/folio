@@ -36,6 +36,13 @@ window.FAMILIES = {
   "by report"); its lines are dashed. Siblings, children and grandchildren are never written — they follow from the parents.
 - `unions` record marriages (`married`) and named partnerships (`partner`). Parents who share a child need no row; a row is what makes
   the parents' line double and labels a group of children "= Juno" rather than "with Maia".
+- `life` (2026-12-19, on request: "for real historical figures, put their birth and death year (and age in parentheses) on the row
+  below their names") — a REAL person's years: `{ b, d }` (negative = BCE; either absent where unknown), `c` an approximate birth year,
+  `ac` an age approximate only because the birthday is unknown, `age` where the birthday fell after the death date in the last year
+  (Caesar 55, Agrippina 43, Nero 30, Britannicus 13). `famMount`'s `lifeOf` draws it under the name as "10 BCE – 54 CE (63)", "born
+  40 BCE" or "died 41 BCE" (no age without both years); the page's era pass turns it into BC / AD for those readers. Never on a god or a
+  legendary figure (the Uruk kings have none), never guessed — a year no standard account gives stays out. `check-families.js` checks
+  the shape; `test-family-explorer.js` checks Claudius's line and that no god has one.
 - `k` is the glossary term the name opens — only an explicit `k` links (two people may share a name: Thebes's Adrastus is not the king
   of Argos). Add the term with `add-glossary.js` first.
 - `full: true` marks a person whose OWN tree (two generations up and down) has been researched. Anyone else shows only what other trees
@@ -44,8 +51,8 @@ window.FAMILIES = {
   card's sources and the borders', never under the tree: `cardFamilySources` → `cardSourcesShown`, a source the card already cites listed
   once (`famCiteSources`, which redraws the Sources section in place when `families.js` lands after the back). **The markers stand
   behind the NAMES, not on the Family label** (2026-12-15, on request: "put the proper source citations behind the right names"): a person's
-  `src` lists the family sources whose cited passage names them — read off each passage, never guessed — and `famMount` draws each as a
-  `sup.fn` on its own line BELOW the name (`fnFor` → `span.fx-fns`, a sibling of `.fx-nm`, numbered against the card's list; moved from behind the name 2026-12-17, on request); a person no cited passage names has none. Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
+  `src` lists the family sources whose cited passage names them — read off each passage, never guessed — and `famMount` draws ONE of them
+  (the lowest-numbered) as a `sup.fn` directly behind the name, inside `.fx-nm`, like any citation (`fnFor`, numbered against the card's list; 2026-12-19, on request — from 2026-12-17 every marker sat on its own line below the name); a person no cited passage names has none. Only relations an ancient (or, for rulers, a documentary) source states go in — lovers are not spouses, an adoption is
   `adopted` — researched against the sources, never from memory. Never name a modern scholar in a note.
 - **One family is one connected group.** If a new tree shares a person with an existing family, it goes INTO that family (Claudius's
   grandfather Mark Antony is Cleopatra's partner, so the Ptolemies and the Julio-Claudians are one family). Never copy a person into a
@@ -68,9 +75,15 @@ subject was already a person in one of them were pointed in (Zeus, Hera, Mars, J
 
 `cardFamilyHTML` writes a placeholder directly below the reader's note (2026-12-15, on request; from 2026-12-13 it sat directly above the Sources, and before that between the Overview and the Background); `mountCardFamily` (called from `mountCardMaps`, so every
 surface that mounts a card back gets it) loads `families` and `famMount` draws one generation up and one down around the focus:
-parents (joined by a double line only where a union says they married; an adoptive parent dashed to the side), the focus with its
-siblings to its left and any spouse with no child together to its right, and the children grouped under the other parent, each child
-showing how many children it has. The lines are an SVG measured after layout (`famLines`), redrawn on resize. A click on any person
+a normal family tree (2026-12-19, on request), laid out as a CSS grid with one column per person on the middle row: parents above
+(joined by a double line only where a union says they married; an adoptive parent dashed to the side); ONE row holding the siblings
+on the LEFT of the focus and its partners on the RIGHT, each partner joined to the box before it (double where married); every
+sibling joined to the parents by its own line — full siblings and the focus to the parents' union, a half-sibling to the one parent
+it shares (half-siblings through the first parent leftmost, then through the second, then full siblings beside the focus); each
+partner's children drop STRAIGHT DOWN from the middle of that partner's link into one children's row, where `famLines` places each group
+as near as it fits under its line — under the focus or left of it when the row is crowded (overlapping groups are pooled and shifted
+together; the grid takes a margin when a group passes its edge); children with no other parent named (or two) hang from the focus
+through a chip. Partners stay CHAINED (2026-12-19, on request: a bracket from the focus to each partner was tried and dropped). Each child shows how many children it has. The lines are an SVG measured after layout (`famLines`), redrawn on resize. A click on any person
 moves the focus; a breadcrumb leads back. The line above gives the focus's note and how it is related to the card's subject in neutral
 words (`famRelation`: "Apollo's grandchild, through Asclepius" — the data records no one's sex) (the "Open card" chip beside it was removed on 2026-12-15, on request);
 it no longer repeats the focus's name (2026-12-13): the name in the centre of the tree, not a button, is the glossary link. A family wider than the card scrolls inside the section, opening with the focus centred; a finger pans it and a mouse drags it sideways (`.fx-wide`, 2026-12-13 — a mouse wheel scrolls the page, so a mouse had no way to see the rest of a wide tree); it shows NO scrollbar (2026-12-15, on request — the visible bar of 2026-12-13 was removed: scrolling is by dragging only).
