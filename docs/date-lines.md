@@ -95,5 +95,5 @@ reports both — the shared words are leads to read, not faults (a generic "tool
 upright" in the question and "Gait: walked upright" in the section is not). At the rename it found **413
 cards site-wide whose dated rows are out of order**; only the batch below has been fixed.
 
-**Done:** World History `wh-001`–`wh-025` (the first audit batch, 2026-12-19). **Still to audit:** the rest
+**Done:** World History `wh-001`–`wh-025` (the first audit batch) and `wh-026`–`wh-050` (the second), 2026-12-19. **Still to audit:** the rest
 of World History and every other collection.
