@@ -51,7 +51,7 @@ const server = http.createServer((req, res) => {
 // nothing to label is not a test of the layout
 const VIEWS = [{ name: "globe", lon: 10, lat: 20, k: 24 }, { name: "Europe", lon: 10, lat: 50, k: 3 }, { name: "Aegean", lon: 25, lat: 38, k: 0.5 }, { name: "cap", lon: 23.73, lat: 37.98, k: 0.15 }];
 const DENSITIES = ["sparse", "normal", "dense"];
-const THEMES = ["folio", "synth", "arcade", "academy", "gazette", "diamond", "emerald", "amber", "bloodstone"];
+const THEMES = ["folio", "synth", "arcade", "academy", "gazette", "diamond", "emerald", "amber", "bloodstone", "contrast"];
 const ANCHORS = ["United States of America", "Russia", "Indonesia", "Japan", "Chile", "Norway", "Fiji", "Kiribati", "Canada", "Denmark"];
 const AREA_KINDS = /^(country|admin1|sea|ocean|gulf|strait|lake|river|island|island-group|range|region)$/;
 

@@ -6695,6 +6695,10 @@ body[data-theme="bloodstone"] .ttip:not([data-seen]){ color:#1B6AA5; text-decora
 body[data-theme="bloodstone"] .ttip:not([data-seen]):hover,body[data-theme="bloodstone"] .ttip:not([data-seen]):focus-visible{ color:#14507F; text-decoration-color:#14507F; background:color-mix(in srgb,#1B6AA5 13%,transparent); }
 body[data-theme="bloodstone"].night .ttip:not([data-seen]){ color:#6CB6EB; text-decoration-color:color-mix(in srgb,#6CB6EB 55%,transparent); }
 body[data-theme="bloodstone"].night .ttip:not([data-seen]):hover,body[data-theme="bloodstone"].night .ttip:not([data-seen]):focus-visible{ color:#9ACEF2; text-decoration-color:#9ACEF2; background:color-mix(in srgb,#6CB6EB 16%,transparent); }
+/* CONTRAST'S GLOSSARY LINKS (2026-12-19). Its --indigo is the ink itself, so an unread term would be invisible among the words
+   round it; it keeps the ink and takes a SOLID red underline instead — the red is spent on marks, never on running text. */
+body[data-theme="contrast"] .ttip:not([data-seen]){ color:var(--ink); text-decoration-style:solid; text-decoration-thickness:2px; text-decoration-color:var(--zh); }
+body[data-theme="contrast"] .ttip:not([data-seen]):hover,body[data-theme="contrast"] .ttip:not([data-seen]):focus-visible{ color:var(--ink); text-decoration-color:var(--zh); background:var(--zh-wash); }
 /* THE DAILY QUOTE'S AUTHOR AND WORK ARE LINKED WITHOUT AN UNDERLINE (Sep 2026, on request). The caption
    is a set line of small capitals under a quotation, and a dotted rule under the speaker's name reads as
    decoration on a signature rather than as a link; the colour alone says it can be pressed, and the
@@ -7939,6 +7943,7 @@ body[data-theme="gazette"] .coll-ic{ color:var(--ink); }
 .theme-opt[data-theme="arcade"] .theme-name{font-family:"Press Start 2P",monospace; font-size:calc(10px * var(--fs)); font-weight:400; line-height:1.4;}
 .theme-opt[data-theme="academy"] .theme-name{font-family:"EB Garamond",Georgia,serif; font-variant:small-caps;}
 .theme-opt[data-theme="gazette"] .theme-name{font-family:"Oswald","Arial Narrow",sans-serif; text-transform:uppercase; letter-spacing:.04em;}
+.theme-opt[data-theme="contrast"] .theme-name{font-family:"Space Grotesk",sans-serif; font-weight:700; letter-spacing:-.02em;}
 .theme-tag{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint);}
 /* mini mockup: the theme's paper with a title bar, two text lines and an accent dot */
 .theme-mock{position:relative; display:block; width:100%; height:46px; border-radius:7px; background:var(--tm-p); border:1px solid color-mix(in srgb,var(--ink) 14%, transparent); overflow:hidden;}
@@ -9226,6 +9231,42 @@ body[data-theme="bloodstone"].night::before{
   background:linear-gradient(150deg,#0E150F 0%, #0A0F0B 60%, #060907 100%);
 }
 
+/* ---------- CONTRAST (2026-12-19, on request) ----------
+   "A mostly deep black / bright white look, with minor accents in a vibrant red." So the accent token
+   (--indigo — buttons, the active tab, links) IS the ink: black by day, white at night, and the red is
+   kept to --zh (the answer term, footnote and citation marks), the rewards and two rules of chrome — the
+   top bar's underline and a page title's bar. Every foreground clears 4.6:1 on all three papers by day
+   (the red #D9001B: 5.3 on white, 4.65 on --paper-2) and 5.1:1 at night. Panels are square, drawn with a
+   black rule and no shadow; the ground is flat paper. */
+body[data-theme="contrast"]{
+  --paper:#FFFFFF; --paper-2:#F0F0F0; --card:#FFFFFF;
+  --ink:#000000; --ink-soft:#2B2B2B; --ink-faint:#666666; --rule:#CFCFCF;
+  --indigo:#000000; --indigo-bright:#333333; --indigo-wash:#EDEDED; --ochre:#B00016;
+  --zh:#D9001B; --zh-wash:#FFE3E6; --geo:#4D4D4D; --good:#0B7A3B;
+  --serif:"Folio Script Sans","Inter",system-ui,sans-serif; --display:"Folio Script Sans","Space Grotesk","Inter",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
+}
+body[data-theme="contrast"].night{
+  --paper:#050505; --paper-2:#000000; --card:#121212;
+  --ink:#FFFFFF; --ink-soft:#D4D4D4; --ink-faint:#9A9A9A; --rule:#333333;
+  --indigo:#FFFFFF; --indigo-bright:#CCCCCC; --indigo-wash:#1F1F1F; --ochre:#FF5A5F;
+  --zh:#FF3341; --zh-wash:#2E0A0E; --geo:#B0B0B0; --good:#4CD07D;
+}
+body[data-theme="contrast"] .card, body[data-theme="contrast"] .collection,
+body[data-theme="contrast"] .study-card, body[data-theme="contrast"] .banner,
+body[data-theme="contrast"] .game-tile, body[data-theme="contrast"] .placard{
+  border-radius:0; border-color:var(--ink); box-shadow:none;
+}
+body[data-theme="contrast"] .btn, body[data-theme="contrast"] .grade{border-radius:0;}
+body[data-theme="contrast"] .page-head h1, body[data-theme="contrast"] .brand .mark,
+body[data-theme="contrast"] .collection-title{
+  font-family:var(--display); font-weight:700; letter-spacing:-.02em;
+}
+/* the two red rules: under the top bar, and a short bar under a page's title */
+body[data-theme="contrast"] .topbar{ border-bottom:3px solid var(--zh); }
+body[data-theme="contrast"] .page-head::after{ width:56px; height:4px; border-radius:0; background:var(--zh); }
+body[data-theme="contrast"]::before{ background:var(--paper); opacity:1; filter:none; }
+
 /* ---------- EACH STONE'S COLLECTION BANNER ----------
    THE BASE `.collection-deco` IS A STRONG WASH — the collection's hue at 46% to 76% — and every theme on
    the site overrides it, which is not decoration but a legibility requirement: the row's own quiet text
@@ -9274,6 +9315,12 @@ body[data-theme="bloodstone"] .collection-deco{
 }
 body[data-theme="bloodstone"].night .collection-deco{
   background:linear-gradient(90deg, var(--card) 0 calc(100% - 54px), color-mix(in srgb,var(--coll-bg) 52%, var(--card)) calc(100% - 54px) 100%);
+}
+/* Contrast: no wash at all — the card's own white or black, with the collection's hue as one solid
+   6px edge, so the banner's quiet text sits on plain paper. */
+body[data-theme="contrast"] .collection-deco,
+body[data-theme="contrast"].night .collection-deco{
+  background:linear-gradient(90deg, var(--coll-bg) 0 6px, var(--card) 6px 100%);
 }
 
 /* THE FIRST-SESSION PAGE AS AN INTRODUCTION (Dec 2026, on request — see PAGES.order). One column, phone
@@ -9902,6 +9949,9 @@ body[data-theme="amber"] .page .rv-banner, body[data-theme="amber"] .page .rv-ba
 body[data-theme="amber"].night .page .rv-banner, body[data-theme="amber"].night .page .rv-banner:hover{--sky:#5C380C; --sky-2:#231503; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="bloodstone"] .page .rv-banner, body[data-theme="bloodstone"] .page .rv-banner:hover{--sky:#25503E; --sky-2:#10261C; --sky-rose:#FF9C91; --sky-blue:#A9C4FF; --sky-green:#A9DF9A; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 body[data-theme="bloodstone"].night .page .rv-banner, body[data-theme="bloodstone"].night .page .rv-banner:hover{--sky:#1B3B2D; --sky-2:#09150F; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
+body[data-theme="contrast"] .page .rv-banner, body[data-theme="contrast"] .page .rv-banner:hover{--sky:#1A1A1A; --sky-2:#000000; --sky-rose:#FF6670; --sky-blue:#E6E6E6; --sky-green:#7BE0A0; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%); border-left:6px solid #D9001B;}
+body[data-theme="contrast"].night .page .rv-banner, body[data-theme="contrast"].night .page .rv-banner:hover{--sky:#1C1C1C; --sky-2:#0A0A0A; box-shadow:inset 0 0 0 1px #3A3A3A;}
+body[data-theme="contrast"] .page .rv-banner .cta .btn{border-radius:0;}
 .rv-banner .body{flex:1; min-width:0;}
 /* the eyebrow is GREY (Oct 2026, on request) — at .62 it still clears 4.5:1 on the gradient's lighter end */
 .rv-banner .hero-eyebrow{display:block; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.16em; text-transform:uppercase; font-weight:600; color:rgba(242,243,255,.62);}
@@ -11986,6 +12036,16 @@ body[data-theme="bloodstone"]{ --ink-quiet:#59665B; --seenterm:#6A3C8F; --newter
 body[data-theme="bloodstone"].night{ --ink-quiet:#77887C; --seenterm:#C4A6F0; --newterm:#7FCAD8; --admin:#D49ACB; }
 body[data-theme="bloodstone"] .game-tile, body[data-theme="bloodstone"] .active-deck{ --gt-gold:#A62B22; }
 body[data-theme="bloodstone"].night .game-tile, body[data-theme="bloodstone"].night .active-deck{ --gt-gold:#E05B4E; }
+/* CONTRAST: no gold anywhere — every reward and the perfect-score seal are the theme's one red */
+body[data-theme="contrast"]{ --ink-quiet:#5C5C5C; --seenterm:#6B6B6B; --newterm:#3A3A3A; --admin:#B0005A;
+  --gold:#D9001B; --gold-2:#FF7A84; --gold-ink:#B00016; --gold-deep:#8F0012; --gold-pale:#FFC9CE;
+  --gold-n:#FF3341; --gold-n0:#E8333E; --gold-n2:#FF9CA3; --gold-n3:#FFC2C7; --gold-nbg:#3A0A0E;
+  --seal-hi:#FF8A92; --seal:#D9001B; --seal-lo:#8F0012; --seal-mid:#B80017; --seal-ink:#FFFFFF;
+  --shadow-sm:none; --shadow-md:none; --shadow-lg:none; }
+body[data-theme="contrast"].night{ --ink-quiet:#A3A3A3; --seenterm:#A0A0A0; --newterm:#C8C8C8; --admin:#FF7AB8;
+  --shadow-sm:none; --shadow-md:none; --shadow-lg:none; }
+body[data-theme="contrast"] .game-tile, body[data-theme="contrast"] .active-deck{ --gt-gold:#D9001B; }
+body[data-theme="contrast"].night .game-tile, body[data-theme="contrast"].night .active-deck{ --gt-gold:#FF3341; }
 
 /* ---------- shapes: the newer surfaces in each theme's corner and frame ---------- */
 body[data-theme="synth"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
@@ -12019,6 +12079,10 @@ body[data-theme="amber"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .
 body[data-theme="bloodstone"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
 body[data-theme="bloodstone"] .games-sec .sweep-row,
 body[data-theme="bloodstone"] .page .community-group .studio-list{ border-radius:3px; }
+body[data-theme="contrast"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
+body[data-theme="contrast"] .games-sec .sweep-row,
+body[data-theme="contrast"] .page .community-group .studio-list{ border-radius:0; box-shadow:none; }
+body[data-theme="contrast"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ border-color:var(--ink); }
 
 /* the pane's coloured head follows the pane's own corner, and the pane's button the theme's button */
 body[data-theme="synth"] .lr-det-top{border-radius:5px 5px 0 0;}
@@ -12030,6 +12094,8 @@ body[data-theme="academy"] :is(.lr-open, .ld-go){border-radius:2px; font-family:
 body[data-theme="gazette"] :is(.lr-open, .ld-go){border-radius:0; font-family:var(--display); text-transform:uppercase; letter-spacing:.1em; font-weight:500;}
 body[data-theme="diamond"] :is(.lr-open, .ld-go), body[data-theme="bloodstone"] :is(.lr-open, .ld-go){border-radius:2px;}
 body[data-theme="emerald"] :is(.lr-open, .ld-go){border-radius:0;}
+body[data-theme="contrast"] .lr-det-top{border-radius:0;}
+body[data-theme="contrast"] :is(.lr-open, .ld-go){border-radius:0; font-family:var(--display); font-weight:700;}
 body[data-theme="amber"] :is(.lr-open, .ld-go){border-radius:9px;}
 body[data-theme="arcade"] :is(.lr-open, .ld-go){font-family:var(--px); font-size:calc(11px * var(--fs)); font-weight:400; box-shadow:4px 4px 0 var(--hard);}
 
