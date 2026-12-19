@@ -214,7 +214,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of Sentinum | 295 BCE (conventional) | `rm-157`, `rm-156` |
 | Jupiter's temples: the Capitol dedicated / Stator vowed and built / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
 | Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | c. 500 BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
-| Venus's temples: Obsequens begun (her earliest attested worship at Rome, and since 2026-12-17, on request, the only row of the number section); Erycina vowed / dedicated; the Colline Erycina vowed / dedicated; Verticordia; Victrix with Pompey's theatre; Genetrix dedicated at Caesar's triumph | 295 BCE (Platner and Ashby, “Venus Obsequens”; Livy's page prints no year); 217 / 215 BCE; 184 / 181 BCE; 114 BCE; 55 BCE; 46 BCE | `rm-909` |
+| Venus's temples: Obsequens begun (her earliest attested worship at Rome, and since 2026-12-17, on request, the only row of the data section); Erycina vowed / dedicated; the Colline Erycina vowed / dedicated; Verticordia; Victrix with Pompey's theatre; Genetrix dedicated at Caesar's triumph | 295 BCE (Platner and Ashby, “Venus Obsequens”; Livy's page prints no year); 217 / 215 BCE; 184 / 181 BCE; 114 BCE; 55 BCE; 46 BCE | `rm-909` |
 | Saturn's temple: dedicated / portico to the Capitol / rebuilt by Plancus / restored after a fire; a shrine of Saturn at Thugga (ILAfr 558) | 498 BCE (Dionysius, Hülsen) or 497 BCE (Livy; the card's date) / 174 BCE / 42 BCE / the 4th century CE; 36 – 37 CE | `rm-912` |
 | the conquest of Etruria: Veii / the Ciminian forest / Volsinii | 396 BCE (tradition) / 310 BCE / 264 BCE | `rm-158` |
 | Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Firmum | 308 BCE (tradition) / 299 BCE (one modern account) / 268 BCE / 264 BCE | `rm-159` |
@@ -685,7 +685,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Aelia Capitolina founded | c. 130 CE (Eusebius puts it after the revolt) | `rm-512` |
 | Antoninus Pius: born / reigned / died | 19 September 86 CE / 138 – 161 CE / 7 March 161 CE | `rm-513` |
 | the Antonine Wall: begun / given up / World Heritage | c. 142 CE / c. 158 – 164 CE (debated) / 2008 | `rm-514` |
-| Marcus Aurelius: born / reigned from / died (the revolt of Avidius Cassius, 175 CE, left the number section on 2026-12-17, on request: it is a row of the life table) | 26 April 121 CE / 7 March 161 CE (age 39) / 17 March 180 CE (age 58) | `rm-515` |
+| Marcus Aurelius: born / reigned from / died (the revolt of Avidius Cassius, 175 CE, left the data section on 2026-12-17, on request: it is a row of the life table) | 26 April 121 CE / 7 March 161 CE (age 39) / 17 March 180 CE (age 58) | `rm-515` |
 | Lucius Verus: born / reigned / died | 15 December 130 CE / 161 – 169 CE / 169 CE | `rm-516` |
 | the Parthian war of Lucius Verus: war / Artaxata / Ctesiphon / triumph | 161 – 166 CE / 163 CE / 165 CE (Livius: 164 CE) / 166 CE | `rm-517` |
 | the Antonine Plague: outbreak / reached Rome | c. 165 – 180 CE / 166 CE | `rm-518` |

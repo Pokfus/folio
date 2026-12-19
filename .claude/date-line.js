@@ -35,6 +35,12 @@ const TEMPLATES = {
   "Mean distance": { max: 6, text: [] },
 };
 const templateOf = (firstLabel) => TEMPLATES[String(firstLabel || "").trim()] || null;
+/* THE FOUR TIDBITS (2026-12-19, on request): "every numbers section should list the four main tidbits of
+   brief factual information that a beginning student would need to know about that card topic" — for a
+   person the dates and title, for a god the aspect, temple and parents, for a battle the date, numbers and
+   outcome, for a building its dates and size. And, the same day: "data sections may include information
+   without numbers". So a labelled row need not state a number (a species, a range, an outcome, a god's
+   aspect); the limits below (rows, label and value length, no sentence) are what keep it a glance. */
 const maxRowsFor = (firstLabel) => { const t = templateOf(firstLabel); return t ? t.max : MAX_ROWS; };
 const LABEL_MAX = 16;      // "Way of life" was a category label; "Born" / "Named" / "In use" are date labels
 const VALUE_MAX = 64;
@@ -66,8 +72,6 @@ function buildDateLine(id, rows, fail) {
     if (/;/.test(value)) fail(id + " row " + (i + 1) + ": semicolons chain clauses — give each date its own row instead.");
     if (label) {
       if (label.length > LABEL_MAX) fail(id + " row " + (i + 1) + ": the label “" + label + "” is " + label.length + " characters — at most " + LABEL_MAX + ". It names WHAT the date is (Era, Lived, Found, Named), in a word or two.");
-      const tpl = templateOf(Array.isArray(rows[0]) ? rows[0][0] : "");
-      if (!/\d/.test(value) && !(tpl && tpl.text.includes(label))) fail(id + " row " + (i + 1) + ": “" + value + "” has no number in it. A labelled row states a date; leave the label empty for a continuation line (a place under a date).");
       html += '<span class="dt-k">' + esc(label) + '</span><span class="dt-v">' + esc(value) + "</span>";
     } else {
       if (!i) fail(id + " row 1: the first row needs a label — a continuation line has nothing to continue.");

@@ -2072,7 +2072,7 @@ book added later will meet the same traps.
   and `sophocles-oedipus-rex` (~140 KB, the whole play in the edition's own 15 parts, 683 line-number
   sections, **0 notes** — the first PLAY here, so the speaker of each speech is part of the text and
   the italic stage directions are the translator's, the ancient text recording none) and
-  `euripides-medea` (~128 KB, the whole play in the edition's own 13 parts, 502 line-number sections,
+  `euripides-medea` (~128 KB, the whole play in the edition's own 13 parts, 502 line-data sections,
   **37 notes** — the SECOND play, and it needed no new reader at all: both its columns divide the work
   with the same top-level `episode`/`choral` marks the Oedipus Rex uses, so `layout: "drama"` read it
   unchanged. What it did need is an APPARATUS. The Oedipus Rex's edition prints no notes, so the drama

@@ -97,7 +97,7 @@ const srv = http.createServer((rq, rs) => {
   check("…with no markup shown as text", !t.escaped);
   check("wh-003 quotes Darwin from the Library", /grinding chipped flints/.test(t.quote), t.quote.slice(0, 60));
   check("wh-003's Bronze Age row cites source 13 only (dateCites)", /3300 BCE\s*13$/.test(t.bronze.trim()), t.bronze);
-  /* 6. wh-004: the family table, the Skull link, the hand links, the Chimpanzee term, the number section's pinned citation */
+  /* 6. wh-004: the family table, the Skull link, the hand links, the Chimpanzee term, the data section's pinned citation */
   await open("wh-004");
   const h = await page.evaluate(() => {
     const ex = document.querySelector("#cpgBack .card-example");
@@ -166,7 +166,7 @@ const srv = http.createServer((rq, rs) => {
   check("wh-051's table: Earth's ice ages, six rows, every footnote one of its 18 sources", ia.label === "Earth's ice ages, oldest first" && ia.rows === 6 && ia.fns.length >= 12 && ia.fns.every((x) => x >= 1 && x <= 18), JSON.stringify(ia.fns));
   check("wh-051 quotes Darwin on the ruins of a house burnt by fire", /ruins of a house burnt by fire/.test(ia.quote), ia.quote.slice(0, 60));
   check("wh-051 links Glacial_erratic, Huronian_glaciation, Late_Paleozoic_icehouse, Gondwana and Last_Glacial_Maximum, not Water or Ice", ["Glacial_erratic", "Huronian_glaciation", "Late_Paleozoic_icehouse", "Gondwana", "Last_Glacial_Maximum"].every((k) => ia.all.includes(k)) && !ia.all.includes("Water") && !ia.all.includes("Ice"), JSON.stringify(ia.all));
-  check("wh-051's number section spells out 'million years ago'", /million years ago/.test(ia.dt) && !/Mya/.test(ia.dt), ia.dt);
+  check("wh-051's data section spells out 'million years ago'", /million years ago/.test(ia.dt) && !/Mya/.test(ia.dt), ia.dt);
   /* 11. wh-054 (2026-12-12): how foragers lived, Lucretius on life before the plough, the foragers' map, the new terms, the Pacific coast's own link */
   await open("wh-054");
   const hg = await page.evaluate(() => {
@@ -341,7 +341,7 @@ const srv = http.createServer((rq, rs) => {
   await open("wh-165");
   const pe = await page.evaluate(() => document.querySelectorAll("#cpgBack .elab .elab-a").length);
   check("wh-165 has three Think-it-through answers", pe === 3, String(pe));
-  /* 21. wh-167 (2026-12-12): ways to water a field, Herodotus on the Nile, every dot red, a number section, the new terms, not Water or the weapon */
+  /* 21. wh-167 (2026-12-12): ways to water a field, Herodotus on the Nile, every dot red, a data section, the new terms, not Water or the weapon */
   await open("wh-167");
   const ir = await page.evaluate(() => {
     const ex = document.querySelector("#cpgBack .card-example");
@@ -359,7 +359,7 @@ const srv = http.createServer((rq, rs) => {
   check("wh-167's table: ways to water a field, eight rows, every footnote one of its nine sources", ir.label === "Ways to water a field" && ir.rows === 8 && ir.fns.length >= 8 && ir.fns.every((x) => x >= 1 && x <= 9), JSON.stringify(ir).slice(0, 200));
   check("wh-167 quotes Herodotus: the river rises of itself", /the river rises of itself/.test(ir.quote), ir.quote.slice(0, 60));
   check("wh-167's map: no gold dot and five red sibling dots", ir.kind === "region" && ir.roles === 0 && ir.dots === 5, JSON.stringify([ir.kind, ir.roles, ir.dots]));
-  check("wh-167 has a number section and is no longer undatable", ir.dated, String(ir.dated));
+  check("wh-167 has a data section and is no longer undatable", ir.dated, String(ir.dated));
   check("wh-167 links Choga_Mami, Hydraulic_empire, Shivta and Scorpion_Macehead, not Water or Mace_(bludgeon)", ["Choga_Mami", "Hydraulic_empire", "Shivta", "Scorpion_Macehead"].every((k) => ir.all.includes(k)) && !["Water", "Mace_(bludgeon)"].some((k) => ir.all.includes(k)), JSON.stringify(ir.all));
   /* 22. wh-171 (2026-12-12): the five parts of the land, Herodotus on Assyria's rain, red city dots on the shaded region, four number rows, the new terms, not the battle at Arbela */
   await open("wh-171");
@@ -401,7 +401,7 @@ const srv = http.createServer((rq, rs) => {
   check("wh-182 points into the uruk-kings family and shows its tree", gi.family === "uruk-kings:gilgamesh" && gi.fam, JSON.stringify([gi.family, gi.fam]));
   check("wh-182 links Kish_(Sumer), Gilgamesh_and_Aga and Humbaba, not Starets", ["Kish_(Sumer)", "Gilgamesh_and_Aga", "Humbaba"].every((k) => gi.all.includes(k)) && !gi.all.includes("Starets"), JSON.stringify(gi.all));
   check("wh-182's Penn Museum sources go through the Wayback Machine", gi.sources, String(gi.sources));
-  /* 24. wh-183 (2026-12-13): the twelve tablets, the flood birds, red dots where copies were found, 1872 in the number section */
+  /* 24. wh-183 (2026-12-13): the twelve tablets, the flood birds, red dots where copies were found, 1872 in the data section */
   await open("wh-183");
   const ep = await page.evaluate(() => {
     const ex = document.querySelector("#cpgBack .card-example");
@@ -433,7 +433,7 @@ const srv = http.createServer((rq, rs) => {
   check("wh-191's table: Babylon's great buildings, six rows", bb.label === "Babylon's great buildings" && bb.rows === 6, JSON.stringify([bb.label, bb.rows]));
   check("wh-191 quotes Daniel: Is not this great Babylon", /Is not this great Babylon/.test(bb.quote), bb.quote.slice(0, 60));
   check("wh-191's map: Babylon the capital's square on the Neo-Babylonian Empire of 575 BCE", bb.role === "capital" && bb.year === -575 && bb.ids.join() === "pol:neo_babylonia", JSON.stringify([bb.role, bb.year, bb.ids]));
-  check("wh-191's number section carries the four pinned dates", bb.dates, String(bb.dates));
+  check("wh-191's data section carries the four pinned dates", bb.dates, String(bb.dates));
   check("wh-191 links Ishtar_Gate, Processional_Way, Marduk, Esagila, Etemenanki, Amorites and Code_of_Hammurabi, not Inanna", ["Ishtar_Gate", "Processional_Way", "Marduk", "Esagila", "Etemenanki", "Amorites", "Code_of_Hammurabi"].every((k) => bb.all.includes(k)) && !bb.all.includes("Inanna"), JSON.stringify(bb.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();
