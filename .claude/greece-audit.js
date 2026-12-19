@@ -209,7 +209,10 @@ function audit(c) {
       prevY = y0; prevL = m[1];
     }
     const ys = cardYears(c);
-    if (!ys.length) finding(out, "D.sort", "the date line yields no sort year");
+    // a line of facts that states no date at all (2026-12-19, "numbers sections may include information without
+    // numbers") has no sort year to yield, as in test-date-line.js; one that names a date and yields none still fails
+    const statesDate = /\b(?:BCE|BC|CE|AD|BP|Mya|kya|Gya)\b|centur|millenni|\b\d{1,4}s\b|\byear\b|\b1\d{3}\b|\b20\d{2}\b/i.test(plain(ad));
+    if (!ys.length && statesDate) finding(out, "D.sort", "the date line yields no sort year");
     // every year printed on the line is in the background too
     const dated = tpl ? ad.replace(/<span class="dt-k">(?:Casualties|Population|Location|Results?)<\/span><span class="dt-v">[^<]*<\/span>/g, "") : ad;
     const lineYears = [...plain(dated).matchAll(/\b(\d{3,4})\b/g)].map((m) => m[1]);
