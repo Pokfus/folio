@@ -24,12 +24,9 @@ and the facts grid, and 📖 **`docs/india-geography-card-plan.md`** is the clos
 admin-1 layer) — **read the sections each deck below points at before writing a card**. This file records only
 the running orders and the decisions particular to Japan.
 
-**Written so far: 234** — all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below), all 47 capitals
-`gjp-501`–`gjp-547` (Tokyo, then batches 7–9), all 100 other great cities `gjp-701`–`gjp-800` (batch 10) and all 40
-waters `gjp-801`–`gjp-840` (batch 11); four decks are complete. The next card is the lowest `gjp-NNN` not in `data.js` —
-`gjp-901`, the first of the mountains deck (a locator deck):
-
-    node .claude/next-cards.js gjp- 5
+**Written so far: 274 — the collection is complete** — all 47 prefectures `gjp-001`–`gjp-047` (batches 1–6, below), all 47
+capitals `gjp-501`–`gjp-547` (Tokyo, then batches 7–9), all 100 other great cities `gjp-701`–`gjp-800` (batch 10), all 40
+waters `gjp-801`–`gjp-840` (batch 11) and all 40 mountains, volcanoes and plains `gjp-901`–`gjp-940` (batch 12).
 
 ---
 
@@ -398,6 +395,31 @@ parallel groups of ten and added serially.
   still does not answer.
 - **The Atlas registry**: `migrate-places.js --dry` resolves none of the 40 toponyms (all "not fetched"), so no card carries
   `places` yet and the glossary popups have no pin; the locator itself draws on every card — open, with the 94 cities.
+
+**Batch 12 (2026-12-19), `gjp-901`–`gjp-940`**: the whole mountains deck, Mount Fuji to Mount Ishizuchi, written in four
+parallel groups of ten and added serially; the collection is complete.
+- **Coordinates**: the Wikipedia API was rate-limited all session, so every point is the item's **Wikidata P625, fetched by
+  SPARQL** (each card's first `notes` line names the Q-id). Mount Haku's P625 is whole tenths; its point is the JMA catalogue's
+  summit (Gozengamine). **Ranges are `kind: "range"` on a spine of fetched summits** (Hida, Kiso, Akaishi, Ōu, Kirishima,
+  Daisetsuzan, Shirakami-Sanchi — the peaks named in `notes`); **the Japanese Alps are `kind: "region"`**, the hull of seven
+  fetched summits of the three ranges, as three parallel ranges have no one spine. Plains are a dot at zoom 6–7.
+- **The facts grid** is Russia's with **Prefectures**: peaks `Elevation | Prominence | Prefectures | Range`, ranges `Highest point
+  | Length | Prefectures | Protected as`, plains `Area | Highest point | Prefectures | Protected as`, the cave `Surveyed length |
+  Depth | Prefecture | Protected as`. Prominence is `?` on most peaks (no opened source); Fuji's and Miyanoura's equal their
+  height (the country's and an island's highest point, said in `notes`). The Ōu Mountains have no sourced length or highest point.
+- **Asked as**: Tate, Tsukuba and the Alps peaks as "mountain" (JMA lists Tate's volcano as Midagahara); Daisen as "volcano".
+- **Hedged on the card**: Ontake's 2014 toll ("more than 60 dead or missing": 64 in the opened sources against the usual 58 + 5),
+  Weston's 1893 climb ("the summit of the Hotaka massif", not Okuhotaka), Asama's 1783 toll (1,151, "may have passed 1,400"),
+  Bandai's 1888 toll (461, "or 477 by another count"), Akiyoshidai's area (100–130 km²), Shirakami's highest point (the World
+  Heritage area's 1,243 m, its peak unnamed). **Weston** is named only where his book is not cited (`B.modern-scholar`); elsewhere
+  "an English climber of the 1890s". The Nōbi Plain names no city (no opened source puts Nagoya on it).
+- **Dropped for want of an opened source** (each card's `notes`): Gowland coining "Japanese Alps" on the card (the glossary cites
+  it), Kaigane as Kitadake, Shōdō Shōnin's 782 ascent of Nantai, Kūkai on Ishizuchi, the Tottori dunes' usual 16 × 2 km and 47 m,
+  the 2009 Tomuraushi deaths, the Matagi, Ryōma at Kirishima.
+- **Wikipedia links** were written into `wiki-links.json` by hand (`manual`) from each item's Wikidata en sitelink, every title
+  checked live by SPARQL; `gjp-910` links *Mount Hotaka* (the massif; Okuhotaka has no article); `gjp-927` Akiyoshidai and
+  `gjp-928` Akiyoshidō Cave have no article and show no tile. **Glossary**: 38 new terms; `Mount_Fuji` and `Kantō_Plain` existed.
+  Aliases that would mislink were left off (`Usu`, `Daisen`, `Oyama`, `Shirane-san`, `Northern Alps`, `Central Alps`).
 
 # The list
 
