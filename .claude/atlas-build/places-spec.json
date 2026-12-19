@@ -8448,31 +8448,6 @@
    },
    "cards": 1
   },
-  "pl:q189417": {
-   "name": "Appian Way",
-   "kind": "site",
-   "sub": "",
-   "qid": "Q189417",
-   "at": [
-    12.5325,
-    41.8414
-   ],
-   "within": "city:1159151593",
-   "aliases": [
-    "Via Appia"
-   ],
-   "wiki": "Appian Way",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q194029"
-    ],
-    "via": "label",
-    "km": 2.2
-   },
-   "cards": 1,
-   "kindWas": "region"
-  },
   "pl:q1896118": {
    "name": "Meadowcroft Rockshelter",
    "kind": "site",
@@ -8862,6 +8837,29 @@
     "km": 0
    },
    "cards": 2
+  },
+  "pl:q192784": {
+   "name": "Trajan's Column",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q192784",
+   "at": [
+    12.4842,
+    41.8958
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Trajan's Column",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q1930585",
+     "Q839954"
+    ],
+    "via": "title",
+    "km": 0.4
+   },
+   "cards": 1
   },
   "pl:q19283711": {
    "name": "Akadimia, Athens",
@@ -10600,6 +10598,32 @@
     ],
     "via": "add-place"
    }
+  },
+  "pl:q211295": {
+   "name": "Trajan's Forum",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q211295",
+   "at": [
+    12.4859,
+    41.8954
+   ],
+   "within": "",
+   "aliases": [
+    "Forum of Trajan"
+   ],
+   "wiki": "Trajan's Forum",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q174782",
+     "Q1062780",
+     "Q21752084"
+    ],
+    "via": "label",
+    "km": 0.5
+   },
+   "cards": 1
   },
   "pl:q2121357": {
    "name": "Qafzeh Cave",
@@ -14583,33 +14607,6 @@
      "how": "toponym"
     }
    ]
-  },
-  "pl:q319242": {
-   "name": "Caesarea Maritima",
-   "kind": "site",
-   "sub": "site",
-   "qid": "Q319242",
-   "at": [
-    34.8923,
-    32.5011
-   ],
-   "within": "",
-   "aliases": [],
-   "wiki": "Caesarea Maritima",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q22674925",
-     "Q21752084",
-     "Q12232785",
-     "Q756780",
-     "Q486972",
-     "Q532"
-    ],
-    "via": "title",
-    "km": 0.1
-   },
-   "cards": 1
   },
   "pl:q319412": {
    "name": "Lop Nur",
@@ -25387,6 +25384,39 @@
     ],
     "via": "add-place"
    }
+  },
+  "pl:q99309": {
+   "name": "Pantheon, Rome",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q99309",
+   "at": [
+    12.4769,
+    41.8986
+   ],
+   "within": "",
+   "aliases": [
+    "Pantheon"
+   ],
+   "wiki": "Pantheon, Rome",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q120560",
+     "Q867143",
+     "Q3867560",
+     "Q14752696",
+     "Q21752084",
+     "Q92755865",
+     "Q96376684",
+     "Q112132522",
+     "Q112132548",
+     "Q124830411"
+    ],
+    "via": "label",
+    "km": 0.3
+   },
+   "cards": 1
   },
   "pl:q993299": {
    "name": "Nomonhan Burd Obo",
