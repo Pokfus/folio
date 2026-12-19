@@ -16537,6 +16537,7 @@ window.GLOSSARY = {
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
 window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
+"Ramesseum": "c. 1279–1213 BCE",
 "Aten": "c. 1352–1336 BCE",
 "KV55": "c. 1336–1327 BCE",
 "Sima_Qian": "c. 145 – 86 BCE",
@@ -21179,7 +21180,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hunefer": "c. 1300 – 1275 BCE",
 "Abu_Simbel": "c. 1264 BCE",
 "Houmuwu_ding": "c. 1250 – 1046 BCE",
-"Thutmose_(sculptor)": "fl. c. 1350 BCE",
+"Thutmose_(sculptor)": "fl. c. 1352–1336 BCE",
 "Banpo_human-face_fish_basin": "c. 4800 – 4000 BCE",
 "Varna_Grave_43_sceptre": "c. 4600 – 4300 BCE",
 "Newgrange_entrance_stone": "c. 3200 BCE",
@@ -22105,7 +22106,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Northern_Pacific_Railway": "1864–1970",
 "Neo-Babylonian_Empire": "c. 626 – 539 BCE",
 "Themistocles": "c. 524 – 459 BCE",
-"Nefertiti": "c. 1370 – c. 1330 BCE",
+"Nefertiti": "c. 1352–1336 BCE",
 "United_Nations": "founded 1945",
 "United_Nations_General_Assembly": "founded 1945",
 "United_Nations_Security_Council": "founded 1945",
