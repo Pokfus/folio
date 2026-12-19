@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.1988", released: "2026-12-19T17:05Z" };
+window.FOLIO_VERSION = { v: "1.2000", released: "2026-12-19T18:59Z" };
 
 window.CHANGELOG = [
   {
@@ -49,8 +49,16 @@ window.CHANGELOG = [
       "On a phone the <b>minigames</b> are a colourful 2×2 grid of tiles dressed in each theme's own style, and the games archive link sits at the foot of the page.",
       "The logo at the top left no longer carries the <i>Memorise anything</i> tagline, on every theme and screen.",
       "The number section under a card's answer is now called the <b>data section</b>.",
-      "The <b>data section</b> of 250 World History cards now lists, in date order, the four key facts a beginner should learn with the answer.",
-      "239 World History cards have rewritten questions that no longer repeat what their data section says.",
+      "The <b>data section</b> of 745 World History cards now lists, in date order, the four key facts a beginner should learn with the answer.",
+      "661 World History cards have rewritten questions that no longer repeat what their data section says.",
+      "Four World History glossary terms have corrected date lines that now agree with their cards.",
+      "The <b>data section</b> of 250 Ancient Rome cards now lists, in date order, the four key facts a beginner should learn with the answer.",
+      "215 Ancient Rome cards have rewritten questions that no longer repeat what their data section says.",
+      "Six new continent collections are planned under Geography — <b>Europe, Asia, Africa, North America, South America</b> and <b>Oceania</b> — with cards to come.",
+      "<b>40 new cards</b> in Japan (Geography), completing it: its mountains, volcanoes, ranges and plains, each asked on the map.",
+      "The <b>data section</b> of 250 Ancient Egypt cards now lists, in date order, the four key facts a beginner should learn with the answer.",
+      "248 Ancient Egypt cards have rewritten questions that no longer repeat what their data section says.",
+      "The dates on 14 Ancient Egypt cards and two glossary terms now follow one <b>conventional chronology</b>, with other datings named as such.",
     ],
   },
   {
