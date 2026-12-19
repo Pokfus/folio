@@ -23270,7 +23270,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Nothing migrates: a reader wearing one falls through the whitelist in `applyTheme` to `folio`, and a stale
      id in the owned-themes register is inert. Do not reintroduce them. */
   const THEMES = ["folio", "synth", "arcade", "academy", "gazette",
-    "diamond", "emerald", "amber", "bloodstone", "contrast"];
+    "diamond", "emerald", "amber", "bloodstone", "contrast", "scroll"];
+  /* SCROLL (2026-12-19, on request: "a new theme titled Scroll, based on making the website look like a medieval
+     fantasy RPG UI"). A NEW design that reuses a retired theme's name: its block is at the foot of styles.css. */
   /* id, name, one-line description, and the three colours the tiny mockup is drawn in. It lives beside
      THEMES rather than in PAGES.settings because three places read it now — the picker, the chest reveal
      and the admin Themes tab — and a second copy is how a theme comes to be named two different things. */
@@ -23291,6 +23293,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ["bloodstone", "Bloodstone", "Heliotrope, flecked", "#2A5741", "#A62B22", "#EFF3EE"],
     /* Contrast (2026-12-19, on request): deep black on bright white, with a vibrant red for the few accents. */
     ["contrast", "Contrast", "Black, white, red", "#000000", "#D9001B", "#FFFFFF"],
+    ["scroll", "Scroll", "Quest-log parchment", "#2F4F6B", "#952312", "#EEDFBC"],
   ];
   const THEME_BY_ID = {};
   THEME_OPTS.forEach((t) => { THEME_BY_ID[t[0]] = t; });
@@ -32093,9 +32096,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      one on screen between 641 and 1179px. It is a static heading rather than a button: the reader is
      already on the home page, so a control that routes here would do nothing. */
   function homeBrandHTML() {
-    return '<div class="brand home-brand" role="img" aria-label="Folio — memorise anything">' +
-      '<span class="mark">Folio<span class="dot">.</span></span>' +
-      '<span class="tag">Memorise anything</span></div>';
+    // no tagline since 2026-12-19, on request — the wordmark alone, as in the bar
+    return '<div class="brand home-brand" role="img" aria-label="Folio">' +
+      '<span class="mark">Folio<span class="dot">.</span></span></div>';
   }
 
   /* ---------- THE HOME PAGE'S NEW PIECES (Oct 2026 redesign) ----------

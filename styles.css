@@ -7944,6 +7944,7 @@ body[data-theme="gazette"] .coll-ic{ color:var(--ink); }
 .theme-opt[data-theme="academy"] .theme-name{font-family:"EB Garamond",Georgia,serif; font-variant:small-caps;}
 .theme-opt[data-theme="gazette"] .theme-name{font-family:"Oswald","Arial Narrow",sans-serif; text-transform:uppercase; letter-spacing:.04em;}
 .theme-opt[data-theme="contrast"] .theme-name{font-family:"Space Grotesk",sans-serif; font-weight:700; letter-spacing:-.02em;}
+.theme-opt[data-theme="scroll"] .theme-name{font-family:"Cinzel",Georgia,serif; font-weight:700; letter-spacing:.04em;}
 .theme-tag{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint);}
 /* mini mockup: the theme's paper with a title bar, two text lines and an accent dot */
 .theme-mock{position:relative; display:block; width:100%; height:46px; border-radius:7px; background:var(--tm-p); border:1px solid color-mix(in srgb,var(--ink) 14%, transparent); overflow:hidden;}
@@ -12126,6 +12127,150 @@ body:not([data-theme="folio"]) .oi{
 }
 
 /* ============================================================
+   SCROLL (2026-12-19, on request: "design a new theme titled Scroll, based on making the website look like
+   a medieval fantasy RPG UI")
+   =====================================================
+/* ============================================================
+   A NEW THEME THAT SHARES ITS NAME WITH ONE REMOVED EARLIER (the old warm-paper "scroll" in reference.md's
+   list of retired themes). It was brought back by name, on request, as a different design; nothing of the old
+   one is reused and nothing migrates.
+   HOW IT WAS READ: the inventory and quest-log screens of a fantasy role-playing game. Every panel is a sheet of
+   PARCHMENT IN A GILT FRAME (an outer bronze line, a strip of the sheet, an inner gold line); a button is a
+   BEVELLED PLAQUE, lit from above, set in a gold rim, its label in carved Roman capitals (Cinzel); headings
+   are inscriptions with a fleuron each side. The colours are an illuminator's: lapis blue for the actions,
+   rubric red for the answer term, gold leaf for rewards. At night the sheet becomes a TORCHLIT DUNGEON: dark
+   tooled leather, the accent turned to torch-gold.
+   The usual rules hold: every colour token is hex (the canvas globe parses them), no webfont is added (Cinzel
+   and EB Garamond are already loaded), the banner `.collection-deco` is overridden, and nothing moves.
+   Measured: --zh 7.01 on --card and 5.28 on --paper-2 by day, 5.72 / 6.59 at night; the button's label 8.57
+   by day and 9.13 at night. */
+body[data-theme="scroll"]{
+  --paper:#EEDFBC; --paper-2:#E2CC9C; --card:#F6EBCF;
+  --ink:#2B1C0E; --ink-soft:#5C4326; --ink-faint:#80653F; --rule:#D4BC8C;
+  --indigo:#2F4F6B; --indigo-bright:#3D6589; --indigo-wash:#E4DDC8; --ochre:#A0741C;
+  --zh:#952312; --zh-wash:#F0D6C4; --geo:#5E6B2C; --good:#4F6B22;
+  --serif:"Folio Script Sans","EB Garamond",Georgia,serif; --display:"Folio Script Sans","Cinzel",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
+  --ink-quiet:#6E5636; --seenterm:#6B2F6E; --newterm:#1F5E66; --admin:#7E2C55;
+  --gold:#B07D1E; --gold-2:#E2C273; --gold-ink:#8A6216; --gold-deep:#74520F; --gold-pale:#DCC89A;
+  --gold-n:#E5B550; --gold-n0:#CFA24A; --gold-n2:#F2D894; --gold-n3:#F6E6B8; --gold-nbg:#4E3B18;
+  --seal-hi:#E8786A; --seal:#A8281A; --seal-lo:#6A140A; --seal-mid:#8C2014; --seal-ink:#FCEBD6;
+  --sc-gilt:#B08A3E; --sc-bronze:#6E4E24; --sc-shade:#3A2510;
+  --shadow-sm:0 1px 2px color-mix(in srgb,#3A2510 14%, transparent);
+  --shadow-md:0 1px 2px color-mix(in srgb,#3A2510 12%, transparent), 0 8px 22px color-mix(in srgb,#3A2510 16%, transparent);
+  --shadow-lg:0 2px 4px color-mix(in srgb,#3A2510 14%, transparent), 0 18px 44px color-mix(in srgb,#3A2510 22%, transparent);
+  scrollbar-color:#A88650 #E2CC9C;
+}
+body[data-theme="scroll"].night{
+  --paper:#16100A; --paper-2:#0E0A06; --card:#231A10;
+  --ink:#EFE1C0; --ink-soft:#C4AC82; --ink-faint:#8F7A58; --rule:#3D2E1A;
+  --indigo:#D9AE5C; --indigo-bright:#EDC777; --indigo-wash:#33260F; --ochre:#C99A3E;
+  --zh:#E2775A; --zh-wash:#351A10; --geo:#A9B060; --good:#9DB45E;
+  --ink-quiet:#9C8662; --seenterm:#D6A3D0; --newterm:#86CBC6; --admin:#E39DBD;
+  --sc-gilt:#8E6A2C; --sc-bronze:#4A3418; --sc-shade:#000000;
+  scrollbar-color:#6E5428 #0E0A06;
+}
+body[data-theme="scroll"] .game-tile, body[data-theme="scroll"] .active-deck{ --gt-gold:#B07D1E; }
+body[data-theme="scroll"].night .game-tile, body[data-theme="scroll"].night .active-deck{ --gt-gold:#E5B550; }
+
+/* the ground: a sheet of vellum whose edges have browned, or a dungeon wall with a torch above it */
+body[data-theme="scroll"]::before{
+  background:
+    radial-gradient(130% 95% at 50% 40%, transparent 55%, color-mix(in srgb,#7A5226 32%, transparent) 100%),
+    radial-gradient(60% 40% at 30% 20%, color-mix(in srgb,#FFF6DE 70%, transparent), transparent 70%),
+    linear-gradient(170deg,#F2E5C6 0%, #EADAB2 55%, #DFC999 100%);
+  opacity:1; filter:none;
+}
+body[data-theme="scroll"].night::before{
+  background:
+    radial-gradient(70% 45% at 50% 0%, color-mix(in srgb,#C27A2A 20%, transparent), transparent 70%),
+    radial-gradient(130% 95% at 50% 40%, transparent 50%, #050302 100%),
+    linear-gradient(170deg,#1C140C 0%, #140E08 60%, #0B0805 100%);
+}
+
+/* the top bar: a carved lintel — a darker strip of the sheet over a doubled gold rule */
+body[data-theme="scroll"] .topbar{
+  background:color-mix(in srgb,var(--paper-2) 92%, transparent);
+  border-bottom:3px double var(--sc-gilt);
+  box-shadow:0 4px 14px color-mix(in srgb,var(--sc-shade) 18%, transparent);
+}
+
+/* THE GILT FRAME — outer bronze line, a strip of the sheet, inner gold line, and a drop shadow */
+body[data-theme="scroll"] .card, body[data-theme="scroll"] .collection,
+body[data-theme="scroll"] .study-card, body[data-theme="scroll"] .banner,
+body[data-theme="scroll"] .game-tile, body[data-theme="scroll"] .placard,
+body[data-theme="scroll"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){
+  border-radius:4px; border-color:var(--sc-bronze);
+  box-shadow:inset 0 0 0 3px var(--card), inset 0 0 0 4px var(--sc-gilt),
+             0 2px 0 color-mix(in srgb,var(--sc-shade) 22%, transparent), 0 10px 24px color-mix(in srgb,var(--sc-shade) 16%, transparent);
+}
+body[data-theme="scroll"] :is(.lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
+body[data-theme="scroll"] .games-sec .sweep-row,
+body[data-theme="scroll"] .page .community-group .studio-list{ border-radius:4px; border-color:color-mix(in srgb,var(--sc-gilt) 60%, var(--rule)); }
+body[data-theme="scroll"] .lr-det-top{border-radius:4px 4px 0 0;}
+
+/* THE PLAQUE — a bevelled button in a gold rim, lit from above, its label carved */
+body[data-theme="scroll"] .btn, body[data-theme="scroll"] :is(.lr-open, .ld-go){
+  font-family:var(--display); font-weight:700; letter-spacing:.1em;
+  border-radius:3px; border-color:var(--sc-gilt);
+  background-image:linear-gradient(180deg, color-mix(in srgb,#FFFFFF 16%, transparent) 0%, transparent 48%, color-mix(in srgb,#000000 18%, transparent) 100%);
+  box-shadow:inset 0 1px 0 color-mix(in srgb,#FFFFFF 30%, transparent), inset 0 -2px 0 color-mix(in srgb,#000000 22%, transparent),
+             0 2px 0 var(--sc-bronze), 0 4px 10px color-mix(in srgb,var(--sc-shade) 22%, transparent);
+  text-shadow:0 1px 0 color-mix(in srgb,#000000 30%, transparent);
+}
+body[data-theme="scroll"].night .btn:not(.ghost){ text-shadow:0 1px 0 color-mix(in srgb,#FFFFFF 25%, transparent); }
+body[data-theme="scroll"] .btn:active{ box-shadow:inset 0 2px 4px color-mix(in srgb,#000000 30%, transparent); }
+body[data-theme="scroll"] .btn.ghost, body[data-theme="scroll"] .btn.danger{
+  background-image:none; text-shadow:none;
+  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--sc-gilt) 35%, transparent);
+}
+body[data-theme="scroll"] .btn.ghost{ border-color:var(--sc-gilt); }
+body[data-theme="scroll"] .btn.tiny{ box-shadow:inset 0 1px 0 color-mix(in srgb,#FFFFFF 24%, transparent), 0 1px 0 var(--sc-bronze); }
+body[data-theme="scroll"] .grade{
+  border-radius:3px; border-color:color-mix(in srgb,var(--sc-gilt) 80%, #000000);
+  box-shadow:inset 0 1px 0 color-mix(in srgb,#FFFFFF 28%, transparent), inset 0 -3px 0 color-mix(in srgb,#000000 22%, transparent), 0 2px 0 var(--sc-bronze);
+}
+body[data-theme="scroll"] .grade .gl{ font-family:var(--display); font-weight:700; letter-spacing:.08em; }
+body[data-theme="scroll"] .tab{ border-radius:3px; font-family:var(--display); font-weight:700; letter-spacing:.1em; }
+body[data-theme="scroll"] .eyebrow{ font-family:var(--display); font-weight:700; letter-spacing:.14em; }
+
+/* THE INSCRIPTIONS — carved capitals, the page title between two fleurons */
+body[data-theme="scroll"] .page-head h1, body[data-theme="scroll"] .brand .mark,
+body[data-theme="scroll"] .collection-title{
+  font-family:var(--display); font-weight:700; letter-spacing:.05em;
+  text-shadow:0 1px 0 color-mix(in srgb,#FFFFFF 45%, transparent);
+}
+body[data-theme="scroll"].night :is(.page-head h1, .brand .mark, .collection-title){
+  text-shadow:0 1px 0 #000000, 0 0 18px color-mix(in srgb,#E0A040 22%, transparent);
+}
+body[data-theme="scroll"] .page-head h1::before,
+body[data-theme="scroll"] .page-head h1::after{
+  content:"\2766"; color:var(--ochre); font-size:.62em; vertical-align:.18em; text-shadow:none;
+}
+body[data-theme="scroll"] .page-head h1::before{ margin-right:.45em; display:inline-block; transform:scaleX(-1); }
+body[data-theme="scroll"] .page-head h1::after{ margin-left:.45em; }
+
+/* a collection's banner is a HERALDIC PENNANT: its hue as a band at the leading edge, edged in gold, the
+   rest of the sheet left plain so the row's quiet text is read on parchment */
+body[data-theme="scroll"] .collection-deco{
+  background:linear-gradient(90deg,
+    color-mix(in srgb,var(--coll-bg) 55%, var(--card)) 0 12px,
+    var(--sc-gilt) 12px 14px,
+    color-mix(in srgb,var(--coll-bg) 14%, var(--card)) 14px 18px,
+    color-mix(in srgb,var(--coll-bg) 8%, var(--card)) 18px 42%,
+    var(--card) 70%);
+}
+body[data-theme="scroll"].night .collection-deco{
+  background:linear-gradient(90deg,
+    color-mix(in srgb,var(--coll-bg) 70%, var(--card)) 0 12px,
+    var(--sc-gilt) 12px 14px,
+    color-mix(in srgb,var(--coll-bg) 30%, var(--card)) 14px 18px,
+    color-mix(in srgb,var(--coll-bg) 16%, var(--card)) 18px 42%,
+    var(--card) 72%);
+}
+body[data-theme="scroll"] .page .rv-banner, body[data-theme="scroll"] .page .rv-banner:hover{--sky:#3A2A16; --sky-2:#1C130A; --sky-rose:#F2A08A; --sky-blue:#AFC6E6; --sky-green:#C6D68E; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
+body[data-theme="scroll"].night .page .rv-banner, body[data-theme="scroll"].night .page .rv-banner:hover{--sky:#2E2112; --sky-2:#0E0905; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
+=======
    PHONE GAME TILES (2026-12-19, on request: "redesign the mobile minigame grid tiles to look more colorful,
    better organised in their boxes, and theme-specific looks"). The phone's 2×2 grid (see the max-width:640px
    block by `.games-sec .game-grid`) gives each tile a box of its own, so each is laid out as one: a solid disc
@@ -12267,4 +12412,15 @@ body:not([data-theme="folio"]) .oi{
     background:radial-gradient(circle at 35% 30%, color-mix(in srgb, #fff 30%, var(--gt-accent)) 0, var(--gt-accent) 60%);
     box-shadow:inset 0 -3px 6px color-mix(in srgb, #000 25%, transparent), 0 3px 8px -3px color-mix(in srgb, var(--gt-accent) 70%, transparent);
   }
+  /* --- SCROLL: a parchment card in a gilt frame, the game's disc a wax seal --- */
+  body[data-theme="scroll"] .games-sec button.game-tile, body[data-theme="scroll"] .games-sec .game-tile.done, body[data-theme="scroll"] .games-sec .game-tile.won{
+    border-radius:4px; border-color:var(--sc-bronze);
+    background:linear-gradient(170deg, color-mix(in srgb, var(--gt-accent) 16%, var(--card)), color-mix(in srgb, var(--gt-accent) 5%, var(--card)));
+    box-shadow:inset 0 0 0 3px var(--card), inset 0 0 0 4px var(--sc-gilt), 0 2px 0 color-mix(in srgb, var(--sc-shade) 22%, transparent);
+  }
+  body[data-theme="scroll"] .games-sec button.game-tile .gt-glyph{
+    background:radial-gradient(circle at 38% 32%, color-mix(in srgb, #fff 22%, var(--gt-accent)) 0, var(--gt-accent) 62%, color-mix(in srgb, #000 25%, var(--gt-accent)) 100%);
+    box-shadow:0 0 0 2px var(--sc-gilt), inset 0 -3px 5px color-mix(in srgb, #000 28%, transparent);
+  }
+  body[data-theme="scroll"] .games-sec button.game-tile .gt-title{font-family:var(--display); font-weight:700; letter-spacing:.04em;}
 }
