@@ -76,11 +76,11 @@ The owner asked that **every number section list the four main tidbits of brief 
 beginning student would need about the card's topic**: for a person the dates of birth, death and reign and
 their title or chief achievement; for a god the main temple, aspect and genealogy; for a war or battle its
 dates, numbers and outcome; for a building its dates of construction and size — whatever a young learner new
-to the topic would choose to memorise beside the answer term. Some of those are not dates, so
-`.claude/date-line.js` keeps a curated `FACT_LABELS` list: a row under one of those labels may state a fact
-with no number in it, and `greece-audit.js` (and so every collection's audit) does not hold it, or a figure
-such as `c. 610 cm³`, to the date rules (`D.era`, `D.not-a-date`). Every other label still needs its number;
-add a label to the list when a new kind of fact needs one. Every figure must already be in the card's
+to the topic would choose to memorise beside the answer term. The same day the owner added: **"numbers
+sections may include information without numbers"** — so `.claude/date-line.js` no longer asks a labelled row
+for a number (a species, a range, an outcome, a god's aspect are all rows), and `greece-audit.js` retired
+`D.not-a-date`; `D.era` now passes a figure with its unit (`c. 610 cm³`, `546 – 730 cm³`). Choose the four by
+importance, not by whether they hold a number. Every figure must already be in the card's
 background (`D.not-in-prose` still checks), group four-digit figures with commas so `cardYears` never reads
 them as a year, and update the card's line in `docs/wh-chronology.md`'s pins when its figures change.
 

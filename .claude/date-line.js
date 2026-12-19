@@ -38,19 +38,9 @@ const templateOf = (firstLabel) => TEMPLATES[String(firstLabel || "").trim()] ||
 /* THE FOUR TIDBITS (2026-12-19, on request): "every numbers section should list the four main tidbits of
    brief factual information that a beginning student would need to know about that card topic" — for a
    person the dates and title, for a god the aspect, temple and parents, for a battle the date, numbers and
-   outcome, for a building its dates and size, for a fossil species its age, range and brain. Some of those
-   are not dates, so a row whose label is one of these FACT labels may state a fact with no number in it,
-   and the audit does not hold it (or a figure such as "c. 610 cm³") to the date rules. Every other label
-   still needs its number. Add a label here when a new kind of fact needs one — the list is the check that
-   the section stays four glanceable facts and does not drift back into prose. */
-const FACT_LABELS = [
-  "Ages", "Age at death", "Basis", "Best fossil", "Body", "Brain", "Cradle", "Features", "Finds", "First trait",
-  "Found by", "Found in", "Gait", "Hallmark", "Height", "Industry", "Kit", "Location", "Makers", "Materials",
-  "Methods", "Named for", "Nickname", "Periods", "Range", "Reshaped", "Route", "Site", "Size", "Skeleton",
-  "Species", "Stones", "Subdivided", "Trail", "Traveller",
-  "Title", "God of", "Parents", "Temple", "Known for", "Outcome", "Result", "Architect", "Style",
-];
-const isFactLabel = (label) => FACT_LABELS.includes(String(label || "").trim());
+   outcome, for a building its dates and size. And, the same day: "numbers sections may include information
+   without numbers". So a labelled row need not state a number (a species, a range, an outcome, a god's
+   aspect); the limits below (rows, label and value length, no sentence) are what keep it a glance. */
 const maxRowsFor = (firstLabel) => { const t = templateOf(firstLabel); return t ? t.max : MAX_ROWS; };
 const LABEL_MAX = 16;      // "Way of life" was a category label; "Born" / "Named" / "In use" are date labels
 const VALUE_MAX = 64;
@@ -82,8 +72,6 @@ function buildDateLine(id, rows, fail) {
     if (/;/.test(value)) fail(id + " row " + (i + 1) + ": semicolons chain clauses — give each date its own row instead.");
     if (label) {
       if (label.length > LABEL_MAX) fail(id + " row " + (i + 1) + ": the label “" + label + "” is " + label.length + " characters — at most " + LABEL_MAX + ". It names WHAT the date is (Era, Lived, Found, Named), in a word or two.");
-      const tpl = templateOf(Array.isArray(rows[0]) ? rows[0][0] : "");
-      if (!/\d/.test(value) && !(tpl && tpl.text.includes(label)) && !isFactLabel(label)) fail(id + " row " + (i + 1) + ": “" + value + "” has no number in it. A labelled row states a date; leave the label empty for a continuation line (a place under a date).");
       html += '<span class="dt-k">' + esc(label) + '</span><span class="dt-v">' + esc(value) + "</span>";
     } else {
       if (!i) fail(id + " row 1: the first row needs a label — a continuation line has nothing to continue.");
@@ -105,4 +93,4 @@ function isDateList(html) {
   return vals.length <= maxRowsFor(first) && vals.every((v) => v.length <= VALUE_MAX && v.split(/\s+/).length <= VALUE_MAX_WORDS);
 }
 
-module.exports = { FACT_LABELS, isFactLabel, MAX_ROWS, PERSON_MAX_ROWS, PERSON_FIRST, TEMPLATES, templateOf, maxRowsFor, LABEL_MAX, VALUE_MAX, VALUE_MAX_WORDS, buildDateLine, isDateList };
+module.exports = { MAX_ROWS, PERSON_MAX_ROWS, PERSON_FIRST, TEMPLATES, templateOf, maxRowsFor, LABEL_MAX, VALUE_MAX, VALUE_MAX_WORDS, buildDateLine, isDateList };
