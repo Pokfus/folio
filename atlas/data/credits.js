@@ -7,7 +7,7 @@
    files' headers name them (build-history.js, geometry-fixes.json). */
 window.ATLAS_CREDITS = {
  "format": 1,
- "generated": "2026-12-18T12:44:58.747Z",
+ "generated": "2026-12-19T18:59:51.366Z",
  "generator": "folio atlas-build: build-credits.js (0.1.0)",
  "filesRead": 695,
  "sources": [
@@ -214,6 +214,12 @@ window.ATLAS_CREDITS = {
        "date": "2026-12-10",
        "what": "Sasanian Empire, 577–601 CE: the part of Cliopatria's own Sasanian row of 602–611 that lies in South Arabia — Yemen, from the Red Sea coast to Hadramawt — is added to the Sasanian rows of 577–601; where it overlaps Cliopatria's Kingdom of Axum (534–601) and Himyarite Kingdom (577–601) rows it is the Empire's.",
        "doc": "docs/atlas-v2-border-audit.md §8"
+      },
+      {
+       "series": "luxembourg",
+       "date": "2026-12-19",
+       "what": "Luxembourg, 1890–1914: Cliopatria's own Luxembourg ring, unchanged, drawn over its Netherlands row of 1871–1916 where the two overlap.",
+       "doc": "docs/atlas-v2-border-audit.md §7"
       }
      ],
      "files": [

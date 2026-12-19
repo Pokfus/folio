@@ -2052,6 +2052,36 @@
       "cliopatria": [
         "Pandya Dynasty"
       ]
+    },
+    "british_india": {
+      "label": "British India",
+      "cliopatria": [
+        "British Raj"
+      ],
+      "years": [
+        1895,
+        1910
+      ]
+    },
+    "congo_free_state": {
+      "label": "Congo Free State",
+      "cliopatria": [
+        "Belgian Congo"
+      ],
+      "years": [
+        1900,
+        1910
+      ]
+    },
+    "qajar_persia": {
+      "label": "Qajar Iran",
+      "cliopatria": [
+        "Qajar Dynasty"
+      ],
+      "years": [
+        1898,
+        1914
+      ]
     }
   },
   "links": {
@@ -3180,6 +3210,26 @@
     "in-265": {
       "area": [
         "pandya"
+      ]
+    },
+    "wh-837": {
+      "area": [
+        "british_india"
+      ]
+    },
+    "in-552": {
+      "area": [
+        "british_india"
+      ]
+    },
+    "wh-829": {
+      "area": [
+        "congo_free_state"
+      ]
+    },
+    "wh-863": {
+      "area": [
+        "qajar_persia"
       ]
     }
   }
