@@ -199,6 +199,13 @@ eg-199 Sobekneferu            (individual)
 - After every apply, and after every merge of main, each protected card's `answerDate`, `undatable` and
   `timeline` are diffed against the snapshot; a change made here is reverted before committing; a change that
   came from main is taken and re-snapshotted.
+- **The data-section audit (2026-12-19, on request) overrides the protection for the four tidbits, the order and
+  the question only.** The owner asked that the protected lines, too, list the four key facts with their dated rows
+  in order and that their questions repeat nothing the line says (`docs/date-lines.md`, "The four tidbits"). On
+  these cards that audit keeps every protected row's label and dates exactly as they stood, and may only reorder the
+  rows, add a missing tidbit (a title, a tomb, a chief achievement) up to the row limit, drop a minor undated row,
+  and rewrite the question. The snapshot for the next diff is the line as that audit left it; the pins below are
+  unchanged, since no protected date moved.
 
 ### House spellings
 
