@@ -23270,7 +23270,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Nothing migrates: a reader wearing one falls through the whitelist in `applyTheme` to `folio`, and a stale
      id in the owned-themes register is inert. Do not reintroduce them. */
   const THEMES = ["folio", "synth", "arcade", "academy", "gazette",
-    "diamond", "emerald", "amber", "bloodstone", "scroll"];
+    "diamond", "emerald", "amber", "bloodstone", "contrast", "scroll"];
   /* SCROLL (2026-12-19, on request: "a new theme titled Scroll, based on making the website look like a medieval
      fantasy RPG UI"). A NEW design that reuses a retired theme's name: its block is at the foot of styles.css. */
   /* id, name, one-line description, and the three colours the tiny mockup is drawn in. It lives beside
@@ -23291,6 +23291,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ["emerald", "Emerald", "Step-cut green", "#0F6B4B", "#B08A2E", "#F2F7F3"],
     ["amber", "Amber", "Fossil resin", "#A9691A", "#7A5426", "#FBF4E7"],
     ["bloodstone", "Bloodstone", "Heliotrope, flecked", "#2A5741", "#A62B22", "#EFF3EE"],
+    /* Contrast (2026-12-19, on request): deep black on bright white, with a vibrant red for the few accents. */
+    ["contrast", "Contrast", "Black, white, red", "#000000", "#D9001B", "#FFFFFF"],
     ["scroll", "Scroll", "Quest-log parchment", "#2F4F6B", "#952312", "#EEDFBC"],
   ];
   const THEME_BY_ID = {};
@@ -34903,7 +34905,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${/* ON THIS DAY sits directly under the minigames, above Suggested reading (Nov 2026, on request) */""}
         ${homeOnThisDayHTML()}
         <div class="home-two">${homeTermHTML()}${homeWeekHTML()}${homeReadingHTML()}</div>
-        <footer class="home-foot">${aboutLink}<button class="home-about" id="b-changelog" type="button">Changelog</button><button class="home-about" id="b-credits" type="button">Credits</button>${versionLineHTML()}</footer>
+        <footer class="home-foot">${aboutLink}<button class="home-about" id="b-changelog" type="button">Changelog</button><button class="home-about" id="b-credits" type="button">Credits</button>${/* the phone's way into the games archive (2026-12-19, on request: moved from under the grid to the foot; .home-archive is phone-only) */""}${isAdmin() ? '<a class="home-about home-archive" href="#gamearchive">Games archive</a>' : ""}${versionLineHTML()}</footer>
         ${/* ADMIN ONLY (Oct 2026, on request): a small refresh at the bottom left of the home page that brings the page to the latest deploy — it empties Folio's caches and the service worker, then reloads. */""}
         ${isAdmin() ? '<div class="home-admin-row"><button class="home-refresh" id="b-refresh" type="button" title="Refresh to the latest version" aria-label="Refresh to the latest version"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><polyline points="20 4 20 11 13 11"/></svg></button></div>' : ""}
       </div>`;

@@ -195,7 +195,7 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
       check(`${th}, ${name} today: every flat land window is the countries' grey over the land, or the plain land where no country is (never darker) (${now.length - offN} of ${now.length})`, now.length >= 10 && offN === 0, offN ? now.filter((r) => !fine(r)).slice(0, 3).map((r) => r.rgb.join(",")).join(" ") : "");
     }
     if (!night) {
-      const THEMES = ["academy", "amber", "arcade", "bloodstone", "diamond", "emerald", "folio", "gazette", "scroll", "synth"];
+      const THEMES = ["academy", "amber", "arcade", "bloodstone", "contrast", "diamond", "emerald", "folio", "gazette", "scroll", "synth"];
       /* the names in a light theme are the ink on a PAPER halo (labelColours), so what a name reads against is its halo first and the ground second: the ink on the halo
          ≥ 7:1 and the halo on the darker land ≥ 3:1 (WCAG's floor for a text's own outline) in every theme. The ink against the darker land itself is REPORTED, not
          gated: at half the land's luminance it is 2.9–3.7:1 in the light themes (it would need the factor at about 0.65 to reach 4.5:1), which is the owner's call. */
