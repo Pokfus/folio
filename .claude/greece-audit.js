@@ -204,7 +204,8 @@ function audit(c) {
     for (const m of ad.matchAll(/<span class="dt-k">([^<]*)<\/span><span class="dt-v">([^<]*)<\/span>/g)) {
       const ry = cardYears({ answerDate: m[2] });
       if (!ry.length) continue;
-      const y0 = Math.min(...ry);
+      // "N years ago" and "N BP" count back from the present, BCE from year 1: compare them on one scale
+      const y0 = Math.min(...ry) + (/\b(?:BP|years ago)\b/.test(m[2]) && !/\b(?:BCE|CE)\b/.test(m[2]) ? 1950 : 0);
       if (prevY != null && y0 < prevY) finding(out, "D.order", "\"" + m[1] + "\" comes after \"" + prevL + "\" but is earlier");
       prevY = y0; prevL = m[1];
     }

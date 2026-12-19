@@ -95,5 +95,5 @@ reports both — the shared words are leads to read, not faults (a generic "tool
 upright" in the question and "Gait: walked upright" in the section is not). At the rename it found **413
 cards site-wide whose dated rows are out of order**; only the batch below has been fixed.
 
-**Done:** World History `wh-001`–`wh-025` (the first audit batch) `wh-026`–`wh-050` (the second) and `wh-051`–`wh-100` (the third), 2026-12-19. A line of facts with no date yields no sort year, and `D.sort` (like `test-date-line.js`) no longer faults it. **Still to audit:** the rest
+**Done:** World History `wh-001`–`wh-025` (the first audit batch) `wh-026`–`wh-050` (the second) `wh-051`–`wh-100` (the third) and `wh-101`–`wh-150` (the fourth), 2026-12-19. The order checks count "years ago" and BP from 1950 when comparing them with BCE rows (`c. 6,000 years ago` comes after `c. 5000 BCE`). A line of facts with no date yields no sort year, and `D.sort` (like `test-date-line.js`) no longer faults it. **Still to audit:** the rest
 of World History and every other collection.

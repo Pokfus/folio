@@ -50,7 +50,8 @@ for (const c of cards) {
   const dated = [];
   for (const m of c.answerDate.matchAll(ROW)) {
     const ys = cardYears({ answerDate: m[2] });
-    if (ys.length) dated.push({ label: m[1], y: Math.min(...ys) });
+    // "N years ago" and "N BP" count back from the present, BCE from year 1: compare them on one scale
+    if (ys.length) dated.push({ label: m[1], y: Math.min(...ys) + (/\b(?:BP|years ago)\b/.test(m[2]) && !/\b(?:BCE|CE)\b/.test(m[2]) ? 1950 : 0) });
   }
   for (let i = 1; i < dated.length; i++) {
     if (dated[i].y < dated[i - 1].y) out.push("out of order: “" + dated[i].label + "” (" + dated[i].y + ") comes after “" + dated[i - 1].label + "” (" + dated[i - 1].y + ")");
