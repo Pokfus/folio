@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2023", released: "2026-12-20T03:11Z" };
+window.FOLIO_VERSION = { v: "1.2024", released: "2026-12-20T03:18Z" };
 
 window.CHANGELOG = [
   {
@@ -53,12 +53,12 @@ window.CHANGELOG = [
       "The <b>data section</b> of 985 World History cards now lists, in date order, the four key facts a beginner should learn with the answer.",
       "880 World History cards have rewritten questions that no longer repeat what their data section says.",
       "Five World History glossary terms have corrected date lines that now agree with their cards.",
-      "The <b>data section</b> of 900 Ancient Rome cards now lists, in date order, the four key facts a beginner should learn with the answer.",
+      "The <b>data section</b> of 950 Ancient Rome cards now lists, in date order, the four key facts a beginner should learn with the answer.",
       "The <b>data section</b> of 138 Ancient Greece cards now runs in date order and agrees with the card's own background.",
       "Glossary links on about 210 Ancient Greece cards open the right sense: <i>Greek</i> is Ancient Greece and <i>Earth</i> the goddess.",
       "89 Ancient Greece cards load a lighter, standard-size picture instead of the full-size original.",
       "Three Ancient Greece cards have their broken source links replaced, and 25 write their numbers as numerals.",
-      "640 Ancient Rome cards have rewritten questions that no longer repeat what their data section says.",
+      "687 Ancient Rome cards have rewritten questions that no longer repeat what their data section says.",
       "Six new continent collections are planned under Geography — <b>Europe, Asia, Africa, North America, South America</b> and <b>Oceania</b> — with cards to come.",
       "<b>40 new cards</b> in Japan (Geography), completing it: its mountains, volcanoes, ranges and plains, each asked on the map.",
       "The <b>data section</b> of 1000 Ancient Egypt cards now lists, in date order, the four key facts a beginner should learn with the answer.",
