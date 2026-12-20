@@ -1,6 +1,6 @@
 # Ancient Rome — the full audit of all 1,000 cards (Dec 2026)
 
-**Report only.** Nothing on any card, in the glossary, in `app.js`, `CLAUDE.md`, `changelog.js` or `docs/README.md` was changed by this
+**Report only** at first (a fix thread followed, see "Fixed since"). Nothing on any card, in the glossary, in `app.js`, `CLAUDE.md`, `changelog.js` or `docs/README.md` was changed by this
 audit; other sessions were auditing other collections at the same time. This file is the work list for later fix threads, batch by batch. It
 complements `docs/rome-refinement-audit.md` (the rules and the Oct–Dec 2026 ledger) and `docs/rome-chronology.md` (the dates and the
 `chronology-pins` block), and does not repeat their reasoning. It is modelled on `docs/greece-full-audit.md`: the same sections, the same
@@ -8,7 +8,49 @@ finding format.
 
 ## Fixed since
 
-Nothing yet: this is the first snapshot. What the Greece audit's own "Fixed since" (2026-12-19) showed about which kinds of finding were
+### 2026-12-20, the fix thread (on request)
+
+About 550 cards changed. `node .claude/rm-audit.js --summary` now reports no fault-rule finding beyond the leads named below.
+
+- **Numbers:** number words from 11 up turned to numerals on about 150 cards (backgrounds, captions, rows). Left as words on purpose:
+  `rm-459` "Twenty-first Rapax" (a legion's name), `rm-587` "seventy-second" (a fraction), and titles such as "the game of twelve marks"
+  (`rm-885`) and the *Twelve Caesars* (`rm-967`). `house-numbers.js --check` is clean.
+- **Data section and prose (§2 `D.*`):** every row's figure now stands in the background with a marker, or the row was dropped or
+  softened; birth rows were sourced to Smith, Livius or Attalus or removed; years only an ancient writer gives say "per X". `rm-210`
+  now states 221 and 218 BCE from Mulligan's Nepos commentary, ch. 3. The `chronology-pins` block of `docs/rome-chronology.md` was
+  re-synced (808 rows).
+- **Correction to §2's counts:** the audit's own checker missed a year at a sentence's end ("325."), so `D.not-in-prose` is 114 cards,
+  not 153: 39 of its lines were false positives.
+- **Correction to §5:** `rm-475`'s seating figure *is* on the Platner page; the card now gives 45,000 seats and about 5,000 standing.
+- **Sort order (§0, §6):** `cardYears` in `app.js` now reads "June 168 – May 167 BCE" and "183 or 182 BCE" with the era of the later
+  value. This moved 105 cards' years site-wide (Rome 73, China 21, Greece 5, World History 2, Russia 2, Historical States 2), and Greece's
+  `D.order` leads fell from 4 to 2, China's from 39 to 31.
+- **Glossary senses (§3):** a `GLOSS_OFF_CARD_RM` table (169 cards) takes off the wrong-sense links, and Rome's redirect table now sends
+  Italy, Spain, Syria, Great Britain, Greece, Egypt and Earth to their ancient senses. A browser re-dump showed no wrong key left.
+- **Links (§4):** `rm-018` gained the Jagiellonian repository copy, `rm-690`'s URL was fixed, `rm-275`'s dead source was dropped.
+  `rm-768` keeps its DOI (the journal site is being rebuilt; the Wayback Machine could not be reached from here).
+- **Wikipedia links:** 26 cards set by hand in `.claude/wiki-links.json` (`manual: true`), each title checked against the Wikipedia API.
+- **Pictures:** 24 full-size originals wider than 960 px now load the 960 px thumbnail; 7 non-standard 500 px thumbnails of files
+  under 960 px now load the original. Captions of `rm-037`, `rm-168` and `rm-210` no longer name the photographer in the description.
+- **Locators:** `rm-631`, `rm-675` and `rm-768` gained one. `rm-485`, `rm-636`, `rm-756`, `rm-762` and `rm-923` have no primary
+  coordinate on Wikipedia; `rm-761` (Hispania) was rate-limited and is still to do.
+- **Spelling:** `rm-076`, `rm-143`.
+
+**Still open:**
+
+- `rm-044` (S7) and `rm-203` (S6) cite a source nothing in the text uses; no honest marker was found, and the sources were kept.
+- `rm-210` shares its picture with `wh-346` (the Capua bust): a second likeness was not found. The other nine `I.duplicate` lines were a
+  checker false positive (every 960 px thumbnail name read as one file), no longer reported after main's checker change of the same day.
+- `G.date`: `rm-250` is the glossary term's pairing, and `rm-627`'s card is right; the glossary entries want a look.
+- `L.missing` (24 after the locators above): most of them are building-type cards the checker wrongly expects a locator on.
+- Kept as they were, after a second look: `undatable: true` on `rm-048`–`050` (the hills), `rm-179` and `rm-782`, which fit
+  `mark-undatable.js`'s definition; `rm-326` "born about 115 BCE" (derived from Plutarch, while Smith gives about 105); `rm-950`'s
+  citation of the Stanford Encyclopedia "Lucretius" entry wants a human look.
+- Coverage is new content, not a fix: 826 cards without an example table, 438 without a picture, 509 without places, 217 without a quote.
+
+### At the first snapshot
+
+Nothing was fixed. What the Greece audit's own "Fixed since" (2026-12-19) showed about which kinds of finding were
 real shaped how this one reports them:
 
 - **Real, and fixed there:** the dead and withdrawn links (a 404 and a 451); full-size picture originals; query strings in a `src`;
