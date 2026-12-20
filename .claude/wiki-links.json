@@ -35865,10 +35865,11 @@
   },
   "gr-935": {
    "answer": "Medea",
-   "title": "Medea (play)",
-   "url": "https://en.wikipedia.org/wiki/Medea_(play)",
+   "title": "Medea",
+   "url": "https://en.wikipedia.org/wiki/Medea",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "gr-936": {
    "answer": "Bellerophon",
