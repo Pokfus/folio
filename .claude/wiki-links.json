@@ -3173,16 +3173,11 @@
   },
   "rm-019": {
    "answer": "Veneti",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Veneti",
-   "suggestions": [
-    "Adriatic Veneti",
-    "Veneti (Gaul)",
-    "Vistula Veneti"
-   ]
+   "title": "Adriatic Veneti",
+   "url": "https://en.wikipedia.org/wiki/Adriatic_Veneti",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-020": {
    "answer": "Messapians",
@@ -12908,11 +12903,11 @@
   },
   "rm-124": {
    "answer": "Gallic sack of Rome",
-   "title": "Battle of the Allia",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Allia",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Gallic sack of Rome"
+   "title": "Sack of Rome (390 BC)",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(390_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-125": {
    "answer": "Brennus",
@@ -13156,11 +13151,11 @@
   },
   "rm-154": {
    "answer": "Caudine Forks",
-   "title": "Valle Caudina",
-   "url": "https://en.wikipedia.org/wiki/Valle_Caudina",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Caudine Forks"
+   "title": "Battle of the Caudine Forks",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Caudine_Forks",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-155": {
    "answer": "maniple",
@@ -13243,16 +13238,11 @@
   },
   "rm-163": {
    "answer": "Tarentum",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Tarentum",
-   "suggestions": [
-    "Tarentum, Pennsylvania",
-    "Tarentum Bridge",
-    "Tarentum (Campus Martius)"
-   ]
+   "title": "Taranto",
+   "url": "https://en.wikipedia.org/wiki/Taranto",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-164": {
    "answer": "Pyrrhus of Epirus",
@@ -13538,16 +13528,11 @@
   },
   "rm-197": {
    "answer": "siege of Lilybaeum",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Siege of Lilybaeum",
-   "suggestions": [
-    "Siege of Lilybaeum (250–241 BC)",
-    "Siege of Lilybaeum (278 BC)",
-    "Siege of Lilybaeum (368 BC)"
-   ]
+   "title": "Siege of Lilybaeum (250–241 BC)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Lilybaeum_(250%E2%80%93241_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-198": {
    "answer": "Hamilcar Barca",
@@ -13630,14 +13615,11 @@
   },
   "rm-206": {
    "answer": "New Carthage",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "New Carthage",
-   "suggestions": [
-    "New Carthage, Louisiana"
-   ]
+   "title": "Carthago Nova",
+   "url": "https://en.wikipedia.org/wiki/Carthago_Nova",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-207": {
    "answer": "Ebro treaty",
@@ -13707,19 +13689,11 @@
   },
   "rm-216": {
    "answer": "Quintus Fabius Maximus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Quintus Fabius Maximus",
-   "suggestions": [
-    "Quintus Fabius Maximus Aemilianus",
-    "Quintus Fabius Maximus Allobrogicus",
-    "Quintus Fabius Maximus Eburnus",
-    "Quintus Fabius Maximus Rullianus",
-    "Quintus Fabius Maximus Servilianus",
-    "Quintus Fabius Maximus Verrucosus"
-   ]
+   "title": "Quintus Fabius Maximus Verrucosus",
+   "url": "https://en.wikipedia.org/wiki/Quintus_Fabius_Maximus_Verrucosus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-217": {
    "answer": "Fabian strategy",
@@ -13773,19 +13747,11 @@
   },
   "rm-222": {
    "answer": "siege of Syracuse",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Siege of Syracuse",
-   "suggestions": [
-    "Siege of Syracuse (1040)",
-    "Siege of Syracuse (1086)",
-    "Siege of Syracuse (1298)",
-    "Siege of Syracuse (1300)",
-    "Siege of Syracuse (827–828)",
-    "Siege of Syracuse (868)"
-   ]
+   "title": "Siege of Syracuse (213–212 BC)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Syracuse_(213%E2%80%93212_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-223": {
    "answer": "Spanish campaigns of the Scipios",
@@ -13951,16 +13917,11 @@
   },
   "rm-239": {
    "answer": "Philip V",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Philip V",
-   "suggestions": [
-    "Philip V of France",
-    "Philip V of Macedon",
-    "Philip V of Spain"
-   ]
+   "title": "Philip V of Macedon",
+   "url": "https://en.wikipedia.org/wiki/Philip_V_of_Macedon",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-240": {
    "answer": "Second Macedonian War",
@@ -14065,17 +14026,11 @@
   },
   "rm-252": {
    "answer": "Lucius Aemilius Paullus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Lucius Aemilius Paullus",
-   "suggestions": [
-    "Lucius Aemilius Paullus Macedonicus",
-    "Lucius Aemilius Paullus (consul 1)",
-    "Lucius Aemilius Paullus (consul 219 BC)",
-    "Lucius Aemilius Paullus (consul 50 BC)"
-   ]
+   "title": "Lucius Aemilius Paullus Macedonicus",
+   "url": "https://en.wikipedia.org/wiki/Lucius_Aemilius_Paullus_Macedonicus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-253": {
    "answer": "settlement of Macedonia",
@@ -24888,19 +24843,11 @@
   },
   "rm-302": {
    "answer": "Saturninus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Saturninus",
-   "suggestions": [
-    "Saturninus of Antioch",
-    "Saturninus (253-268)",
-    "Julius Saturninus",
-    "Lucius Appuleius Saturninus",
-    "Gaius Sentius Saturninus",
-    "Marcus Aponius Saturninus"
-   ]
+   "title": "Lucius Appuleius Saturninus",
+   "url": "https://en.wikipedia.org/wiki/Lucius_Appuleius_Saturninus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-303": {
    "answer": "Second Servile War",
@@ -24919,17 +24866,11 @@
   },
   "rm-305": {
    "answer": "Social War",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Social War",
-   "suggestions": [
-    "The Social War",
-    "Social War (357–355 BC)",
-    "Social War (220–217 BC)",
-    "Social War (91–87 BC)"
-   ]
+   "title": "Social War (91–87 BC)",
+   "url": "https://en.wikipedia.org/wiki/Social_War_(91%E2%80%9387_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-306": {
    "answer": "Italian demand for citizenship",
@@ -25011,19 +24952,11 @@
   },
   "rm-314": {
    "answer": "Cinna",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Cinna",
-   "suggestions": [
-    "Cinna (Galatia)",
-    "Helvius Cinna",
-    "Lucius Cornelius Cinna",
-    "Gnaeus Cornelius Cinna Magnus",
-    "Cinna (play)",
-    "Cinna (plant)"
-   ]
+   "title": "Lucius Cornelius Cinna",
+   "url": "https://en.wikipedia.org/wiki/Lucius_Cornelius_Cinna",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-315": {
    "answer": "Marian terror",
@@ -25396,19 +25329,11 @@
   },
   "rm-353": {
    "answer": "Alesia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Alesia",
-   "suggestions": [
-    "Alesia (city)",
-    "Alesia, Maryland",
-    "Alesia Fieldberg",
-    "Alesia Furs",
-    "Alesia Garcia",
-    "Alésia Glidewell"
-   ]
+   "title": "Battle of Alesia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Alesia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-354": {
    "answer": "British expeditions",
@@ -25440,11 +25365,11 @@
   },
   "rm-356": {
    "answer": "Carrhae",
-   "title": "Harran",
-   "url": "https://en.wikipedia.org/wiki/Harran",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Carrhae"
+   "title": "Battle of Carrhae",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Carrhae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-357": {
    "answer": "Titus Annius Milo",
@@ -25483,16 +25408,11 @@
   },
   "rm-361": {
    "answer": "Battle of Dyrrhachium",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Battle of Dyrrhachium",
-   "suggestions": [
-    "Battle of Dyrrhachium (1018)",
-    "Battle of Dyrrhachium (1081)",
-    "Battle of Dyrrhachium (48 BC)"
-   ]
+   "title": "Battle of Dyrrhachium (48 BC)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Dyrrhachium_(48_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-362": {
    "answer": "Battle of Pharsalus",
@@ -30720,19 +30640,11 @@
   },
   "rm-424": {
    "answer": "Macro",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Macro",
-   "suggestions": [
-    "Macro photography",
-    "Image macro",
-    "Macro instruction",
-    "Macro key",
-    "Macro Recordings",
-    "Cox Macro"
-   ]
+   "title": "Naevius Sutorius Macro",
+   "url": "https://en.wikipedia.org/wiki/Naevius_Sutorius_Macro",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-425": {
    "answer": "Capreae",
@@ -31018,17 +30930,11 @@
   },
   "rm-462": {
    "answer": "Titus Flavius Sabinus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Titus Flavius Sabinus",
-   "suggestions": [
-    "Titus Flavius Sabinus (father of Vespasian)",
-    "Titus Flavius Sabinus (consul AD 47)",
-    "Titus Flavius Sabinus (consul AD 69)",
-    "Titus Flavius Sabinus (consul AD 82)"
-   ]
+   "title": "Titus Flavius Sabinus (consul AD 47)",
+   "url": "https://en.wikipedia.org/wiki/Titus_Flavius_Sabinus_(consul_AD_47)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-463": {
    "answer": "arcanum imperii",
@@ -31207,19 +31113,11 @@
   },
   "rm-484": {
    "answer": "Agricola",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Agricola",
-   "suggestions": [
-    "AGRICOLA",
-    "Agricola of Avignon",
-    "Agricola of Nevers",
-    "Agricola of Chalon-sur-Saône",
-    "Alexander Agricola",
-    "Georgius Agricola"
-   ]
+   "title": "Gnaeus Julius Agricola",
+   "url": "https://en.wikipedia.org/wiki/Gnaeus_Julius_Agricola",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-486": {
    "answer": "Inchtuthil",
@@ -38632,19 +38530,11 @@
   },
   "rm-652": {
    "answer": "ala",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Ala",
-   "suggestions": [
-    "Ala (Roman cavalry unit)",
-    "Ala (Roman allied military unit)",
-    "Ala (demon)",
-    "Ala (Odinani)",
-    "Ala, Hiiu County",
-    "Ala, Valga County"
-   ]
+   "title": "Auxilia",
+   "url": "https://en.wikipedia.org/wiki/Auxilia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-653": {
    "answer": "urban cohorts",
@@ -38852,18 +38742,11 @@
   },
   "rm-672": {
    "answer": "testudo",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Testudo",
-   "suggestions": [
-    "Chevrolet Testudo",
-    "Steel Testudo",
-    "Testudo (mascot)",
-    "Testudo formation",
-    "Testudo (genus)"
-   ]
+   "title": "Testudo formation",
+   "url": "https://en.wikipedia.org/wiki/Testudo_formation",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-673": {
    "answer": "triplex acies",
@@ -41055,19 +40938,11 @@
   },
   "rm-785": {
    "answer": "Seres",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Seres",
-   "suggestions": [
-    "Codruț Șereș",
-    "Ferenc Seres",
-    "Francesc Serés",
-    "Georges Sérès",
-    "Rudolf Seres",
-    "Silvester Šereš"
-   ]
+   "title": "Serica",
+   "url": "https://en.wikipedia.org/wiki/Serica",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-787": {
    "answer": "familia",
@@ -43967,11 +43842,11 @@
   },
   "rm-808": {
    "answer": "libertus",
-   "title": "Slavery in ancient Rome",
-   "url": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Rome",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Libertus"
+   "title": "Freedman",
+   "url": "https://en.wikipedia.org/wiki/Freedman",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-809": {
    "answer": "senatus consultum Silanianum",
@@ -44053,19 +43928,11 @@
   },
   "rm-817": {
    "answer": "tunica",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Tunica",
-   "suggestions": [
-    "Tunica, Louisiana",
-    "Tunica, Mississippi",
-    "Tunica (biology)",
-    "Tunica County, Mississippi",
-    "Tunica Lake",
-    "Tunica externa"
-   ]
+   "title": "Tunic",
+   "url": "https://en.wikipedia.org/wiki/Tunic",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-818": {
    "answer": "toga",
@@ -44092,19 +43959,11 @@
   },
   "rm-821": {
    "answer": "medicus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Medicus",
-   "suggestions": [
-    "Dieter Medicus",
-    "Fritz Medicus",
-    "Henry Medicus",
-    "Index Medicus",
-    "Medicus Long",
-    "Medicus Mundi International"
-   ]
+   "title": "Medicine in ancient Rome",
+   "url": "https://en.wikipedia.org/wiki/Medicine_in_ancient_Rome",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-822": {
    "answer": "Galen",
@@ -44268,18 +44127,11 @@
   },
   "rm-840": {
    "answer": "hora",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Hora",
-   "suggestions": [
-    "Hora (astrology)",
-    "Hora (dance)",
-    "Hora (company)",
-    "Hora (musician)",
-    "Hora (surname)"
-   ]
+   "title": "Roman timekeeping",
+   "url": "https://en.wikipedia.org/wiki/Roman_timekeeping",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-841": {
    "answer": "Horologium Augusti",

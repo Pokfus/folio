@@ -151,6 +151,12 @@
       (m0, a, b) => { years.push(-Math.round(deepNum(a)), -Math.round(deepNum(b))); return " "; });
     t = t.replace(/([\d][\d,]*(?:\.\d+)?)\s*(?:cal\s*)?BP\b/gi,
       (m0, a) => { years.push(-Math.round(deepNum(a))); return " "; });
+    /* 2026-12-20, on request (the Ancient Rome full audit, docs/full-audits/rm-full-audit.md §6): a reign written day to day, "13 October 54 –
+       9 June 68 CE", carries its era once, on the closing year, so the opening year was never read and an emperor sorted by his death; and
+       "100 or 99 BCE" gave only the later year. The month before the first year keeps a day range ("15 – 17 March 44 BCE") out of the first. */
+    const _M = "(?:January|February|March|April|May|June|July|August|September|October|November|December)";
+    t = t.replace(new RegExp("(" + _M + "\\s+[\\d][\\d,]*)(\\s*-\\s*(?:\\d{1,2}\\s+)?" + _M + "\\s+[\\d][\\d,]*\\s*(BCE|BC|CE|AD)\\b)", "gi"), "$1 $3$2");
+    t = t.replace(/\b([\d][\d,]*)(\s+or\s+[\d][\d,]*\s*(BCE|BC|CE|AD)\b)/gi, "$1 $3$2");   // the era written in, so the rules below read both, in order
     // comma grouping is allowed here too, or "around 10,000 BCE" would read as the year 0
     t = t.replace(/([\d][\d,]*)\s*(BCE|BC|CE|AD)\s*-\s*([\d][\d,]*)\s*(BCE|BC|CE|AD)\b/gi, (m, a, e1, b, e2) => { years.push((/B/i.test(e1) ? -1 : 1) * deepNum(a), (/B/i.test(e2) ? -1 : 1) * deepNum(b)); return " "; });
     t = t.replace(/([\d][\d,]*)\s*-\s*([\d][\d,]*)\s*(BCE|BC|CE|AD)\b/gi, (m, a, b, era) => { const s = /B/i.test(era) ? -1 : 1; years.push(s * deepNum(a), s * deepNum(b)); return " "; });
@@ -682,9 +688,55 @@
     "gr-746": ["Vizier_(Ancient_Egypt)"], "gr-809": ["Hymn"], "gr-853": ["Dog"],
     "gr-993": ["Republic"], "gr-1000": ["Republic"],
   };
+  /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
+     the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
+     Chōnin, plebiscite → Referendum, dominion, courtesan, fire brigade, commoners, odes, runaway slaves, the Whites and Greens of the circus),
+     a Roman name or word read as something else (the goddess Roma → Romani_people, Lusitania → the liner, Augusta, Juba, Concord, Niger, res →
+     Ra, nomen → Son_of_Ra, manus, sui iuris, the church historian Socrates read as the philosopher, Licinius and Priscus read as the wrong
+     men), the ancient Germans, Libya (Carthage's Africa) and Palestine read as the modern states, and the few sentences where the Rome
+     redirects of GLOSS_REDIRECT_IN would send a modern sense to an ancient entry ("Spanish" the language, "modern Syria", British scholars) */
+  const GLOSS_OFF_CARD_RM = {
+    "rm-005": ["Romani_people"], "rm-006": ["Millet_(Ottoman_Empire)"], "rm-030": ["Priscus"], "rm-056": ["Romani_people"],
+    "rm-057": ["Romani_people"], "rm-076": ["Priscus"], "rm-078": ["Sangmin"], "rm-083": ["Ainu_bark_cloth"], "rm-086": ["Son_of_Ra", "Niger"],
+    "rm-101": ["Marriage_bar"], "rm-104": ["Referendum"], "rm-114": ["Referendum"], "rm-116": ["Licinius"], "rm-120": ["Chōnin"],
+    "rm-128": ["Licinius"], "rm-131": ["Referendum"], "rm-135": ["Referendum"], "rm-148": ["Referendum"], "rm-151": ["Unequal_treaties"],
+    "rm-158": ["Germany"], "rm-179": ["Hispania"], "rm-183": ["Gerousia"], "rm-185": ["Libya"], "rm-193": ["Libya"], "rm-194": ["Libya"],
+    "rm-197": ["Chōnin"], "rm-200": ["Dominion"], "rm-202": ["Dominion"], "rm-203": ["Chōnin", "Libya"], "rm-207": ["Dominion"],
+    "rm-223": ["Dominion"], "rm-226": ["Libya"], "rm-240": ["Mali"], "rm-241": ["Metacom"], "rm-243": ["Ring_shout"],
+    "rm-244": ["Jordan", "State_of_Palestine"], "rm-254": ["State_of_Palestine"], "rm-262": ["Chōnin"], "rm-263": ["RMS_Lusitania"],
+    "rm-268": ["Dominion"], "rm-272": ["Taste"], "rm-283": ["Licinius"], "rm-290": ["Concord"], "rm-291": ["Chōnin"], "rm-297": ["Germany"],
+    "rm-303": ["Licinius"], "rm-315": ["Fugitive_slaves_in_the_United_States"], "rm-318": ["Order_of_Assassins"], "rm-330": ["Licinius"],
+    "rm-341": ["Cell_(biology)"], "rm-364": ["Ganymede_(moon)"], "rm-365": ["Juba"], "rm-372": ["Cell_(biology)"], "rm-375": ["Order_of_Assassins"],
+    "rm-380": ["Menes", "Fugitive_slaves_in_the_United_States"], "rm-382": ["Julia_the_Elder"], "rm-385": ["Libya"],
+    "rm-395": ["Spartan_dual_kingship", "Memory_consolidation"], "rm-397": ["RMS_Lusitania"], "rm-409": ["Hikeshi"], "rm-414": ["Germany"],
+    "rm-438": ["Augusta"], "rm-452": ["Romani_people", "Libertus"], "rm-458": ["RMS_Lusitania"], "rm-464": ["Germany"], "rm-486": ["Richmond"],
+    "rm-487": ["Libya"], "rm-492": ["Libertus"], "rm-493": ["Augusta"], "rm-517": ["Priscus", "Chōnin"], "rm-519": ["Germany"],
+    "rm-528": ["Romani_people"], "rm-530": ["Priscus"], "rm-536": ["Niger"], "rm-539": ["Ming_Great_Wall"], "rm-540": ["Niger"],
+    "rm-541": ["Albania"], "rm-549": ["Libya"], "rm-550": ["Germany"], "rm-551": ["Germany"], "rm-554": ["Iran"], "rm-559": ["Germany"],
+    "rm-561": ["Augusta"], "rm-569": ["Libya"], "rm-579": ["Germany"], "rm-590": ["Libu"], "rm-591": ["State_of_Palestine"],
+    "rm-593": ["Vatican_City"], "rm-596": ["Amitābha"], "rm-598": ["Classic_of_Poetry"], "rm-601": ["Socrates"], "rm-602": ["Socrates"],
+    "rm-603": ["Socrates"], "rm-605": ["Socrates"], "rm-606": ["Socrates"], "rm-608": ["Socrates"], "rm-610": ["Socrates"],
+    "rm-613": ["Socrates", "Cell_(biology)"], "rm-633": ["Germany"], "rm-635": ["Prefecture"], "rm-636": ["Concord"], "rm-640": ["Hispania"],
+    "rm-654": ["Hikeshi"], "rm-661": ["Roman_Britain"], "rm-673": ["Germany"], "rm-675": ["Germany"],
+    "rm-680": ["Fugitive_slaves_in_the_United_States"], "rm-682": ["RMS_Lusitania"], "rm-686": ["State_of_Palestine"], "rm-689": ["Germany"],
+    "rm-694": ["Germany"], "rm-708": ["Oiran"], "rm-713": ["Germany"], "rm-719": ["RMS_Lusitania"], "rm-721": ["Referendum"],
+    "rm-723": ["Somatosensory_system"], "rm-731": ["Ra"], "rm-734": ["Order_of_Assassins"], "rm-735": ["Order_of_Assassins", "Yangban"],
+    "rm-736": ["Somatosensory_system"], "rm-746": ["Ra"], "rm-747": ["Romani_people"], "rm-748": ["Romani_people", "Germany"],
+    "rm-752": ["Somatosensory_system", "Germany"], "rm-753": ["Germany"], "rm-755": ["Lime_(material)", "Germany"], "rm-756": ["Germany"],
+    "rm-760": ["Romani_people"], "rm-761": ["RMS_Lusitania"], "rm-762": ["Dominion", "Juba", "Augusta"], "rm-764": ["Juba"],
+    "rm-768": ["State_of_Palestine"], "rm-773": ["Iran"], "rm-780": ["RMS_Lusitania", "State_of_Palestine"], "rm-785": ["Han_system"],
+    "rm-788": ["Sui_dynasty"], "rm-791": ["Manus_(anatomy)"], "rm-795": ["Ra"], "rm-806": ["Cell_(biology)"], "rm-810": ["Chōnin"],
+    "rm-816": ["Cell_(biology)"], "rm-838": ["Germany"], "rm-849": ["Referendum"], "rm-859": ["Fugitive_slaves_in_the_United_States"],
+    "rm-862": ["Vatican_City"], "rm-864": ["RMS_Lusitania"], "rm-878": ["White_movement", "Green_armies"],
+    "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-891": ["Separate_system"], "rm-893": ["Priscus"], "rm-915": ["Augusta"],
+    "rm-917": ["State_of_Palestine"], "rm-919": ["Vatican_City"], "rm-924": ["Iran"], "rm-928": ["Roman_Syria"],
+    "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain"], "rm-939": ["Libertus"], "rm-947": ["Taste"], "rm-958": ["Vatican_City"],
+    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
+    "rm-979": ["Romani_people"], "rm-987": ["Romani_people"], "rm-997": ["Hikeshi"], "rm-1000": ["Hispania"],
+  };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const sh = (id && (GLOSS_OFF_CARD_GR[id] ? (GLOSS_OFF_CARD[id] || []).concat(GLOSS_OFF_CARD_GR[id]) : GLOSS_OFF_CARD[id])) || [];
+    const sh = (id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] ? (GLOSS_OFF_CARD[id] || []).concat(GLOSS_OFF_CARD_GR[id] || [], GLOSS_OFF_CARD_RM[id] || []) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
   function setGlossOff(id, key, off) {
@@ -4695,7 +4747,11 @@
     "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)" },
     /* 2026-12-04, on request: "in the Ancient Rome collection, gloss words like 'Rome' or 'Roman' refer to the 'Ancient Rome' gloss
        rather than the modern city" ("Roman" and "Romans" are Ancient_Rome's own aliases, bound to this collection by GLOSS_SURFACE_ONLY_IN) */
-    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)", Italy: "Roman_Italy" },   /* 2026-12-10, on request (rm-716): "Italian should be an alias for Italia throughout the ancient Rome collection" */
+    /* 2026-12-20, on request (the Ancient Rome full audit, docs/full-audits/rm-full-audit.md §3): in a Roman card "Spain" is Hispania, "Syria" Roman
+       Syria, "Britain" Roman Britain, "Greek(s)" the ancient Greeks, "Egypt" ancient Egypt and a capitalised "Earth" the goddess Terra (Tellus, Mother
+       Earth) — GLOSS_REDIRECT_ANCIENT reached only the dated cards; the few sentences that mean the modern sense opt out in GLOSS_OFF_CARD_RM */
+    "col-40": { Rome: "Ancient_Rome", "Jupiter_(planet)": "Jupiter_(god)", Italy: "Roman_Italy", Spain: "Hispania", Syria: "Roman_Syria", Great_Britain: "Roman_Britain",
+      Greece: "Ancient_Greece", Egypt: "Ancient_Egypt", Earth: "Terra_(mythology)" },   /* 2026-12-10, on request (rm-716): "Italian should be an alias for Italia throughout the ancient Rome collection" */
     /* 2026-12-10, on request (gr-899: "Sun (collection specific gloss, only capitalised links)"): a capitalised "Sun" in a Greek card is the god Helios — the
        star's key is case-sensitive, so "the sun" stays plain; gr-826 (Aristarchus' Sizes and Distances of the Sun and Moon) is the star and opts out */
     /* 2026-12-10, on request (ww2-171: "armour is an incorrect gloss link here. For the ww2 collection, make collection specific gloss for armour"): the German armour is tanks, not body armour */
