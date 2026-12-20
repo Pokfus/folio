@@ -24336,7 +24336,6 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Archaeology": ["archaeological","archaeologist","archaeologists"],
 "Australopithecus": ["australopithecine"],
 "Jason_E._Lewis": ["Jason Lewis"],
-"Greece": ["Greek","Greeks"],
 "John_Lubbock,_1st_Baron_Avebury": ["John Lubbock","Lubbock","Lord Avebury"],
 "Neanderthal": ["Neanderthals","Neandertal","Homo neanderthalensis"],
 "Homo_sapiens": ["H. sapiens","anatomically modern human","modern humans","modern human"],
@@ -35031,7 +35030,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Siege_of_Osaka": ["Sieges of Osaka","Osaka Campaign","Ōsaka no jin","Osaka no jin","Winter Campaign","Summer Campaign"],
 "Toyotomi_Hideyori": ["Hideyori"],
 "Genna_Enbu": ["Genna enbu","Genna-Enbu","Genna embu","Genna armistice","Genna peace"],
-"Han_system": ["han","Han","han system"],
+"Han_system": ["han","han system"],
 "Kyōto_Shoshidai": ["Kyoto Shoshidai","Kyōto Shoshidai","Kyoto shoshidai","shoshidai","Shoshidai"],
 "Kinchu_narabini_kuge_shohatto": ["Kinchū narabini kuge shohatto","Kinchu narabini kuge shohatto","Kuge shohatto","Kinchū narabi ni kuge shohatto"],
 "Buke_shohatto": ["Buke shohatto","Buke Shohatto","Laws for the Military Houses","Buke hatto"],
@@ -36050,7 +36049,8 @@ window.GLOSSARY_CASESENSITIVE = Object.assign(window.GLOSSARY_CASESENSITIVE || {
 "Genrō": true,
 "Six_Codes": true,
 "Ie_(Japanese_family_system)": true,
-"Higher_Civil_Service_Examination": true
+"Higher_Civil_Service_Examination": true,
+"Han_system": true
 });
 
 /* Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar. */
