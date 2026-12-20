@@ -394,6 +394,13 @@ const ATTRIB_HOW = new RegExp(
    agency.  Widening the pattern to catch them would start excusing real findings; naming them
    cannot.  Add one only after reading the card. */
 const NOT_A_SCHOLAR = new Set([
+  /* World History (2026-12-20, the full audit's checker false positives): a cave scene, a title's words, an
+     explorer, a university and a court, none of them a modern scholar. */
+  "Shaft Scene",        // wh-077: the scene in Lascaux's shaft
+  "Reviving Confucian", // wh-533: words of a title
+  "David Livingstone",  // wh-739: the explorer, named for what he did
+  "Glasgow University", // wh-780: an institution
+  "Supreme Court",      // wh-817: an institution
   /* People of the past, not modern scholars, whom the physical geography decks' questions name (Oct 2026). */
   "Thomas Jefferson", // geo-821: Jefferson "called" the Potomac's passage one of the most stupendous scenes in Nature
   "Samuel Barlow",    // geo-923: the emigrant who "set out" to cut a road around Mount Hood in 1845
