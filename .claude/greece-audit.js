@@ -136,8 +136,16 @@ const QDATE = /\b\d{3,4}\b|\bB\.?C\.?E?\b|\bC\.?E\.?\b|\bA\.?D\.?\b|\b\w*centur\
 const dateRows = (html) => [...String(html || "").matchAll(/<span class="dt-(k|v)( dt-sub)?">([^<]*)<\/span>/g)].map((m) => ({ k: m[1], t: m[3], sub: !!m[2] }));
 const PLACE_KINDS = new Set(["place", "site", "city", "building", "battle", "island", "sanctuary", "palace", "settlement", "tomb", "monument"].concat(CFG.extraPlaceKinds));
 const ALL_IMG = new Map();
+/* The file's own name: a Commons thumbnail's last segment is "1920px-<name>", or "1920px-thumbnail.jpg" for a long
+   name, so a thumb URL is keyed by the segment before it (2026-12-20, World History full audit: four different
+   pictures matched as one "thumbnail.jpg"). */
+const imgKey = (src) => {
+  const seg = String(src).split("?")[0].split("/");
+  const name = /\/thumb\//.test(src) && seg.length > 1 ? seg[seg.length - 2] : seg[seg.length - 1];
+  return decodeURIComponent(name).replace(/^\d+px-/, "").replace(/_/g, " ").toLowerCase();
+};
 for (const c of cards) if (c.image && c.image.src) {
-  const k = decodeURIComponent(String(c.image.src).split("/").pop()).replace(/^\d+px-/, "").replace(/_/g, " ").toLowerCase();
+  const k = imgKey(c.image.src);
   (ALL_IMG.get(k) || ALL_IMG.set(k, []).get(k)).push(c.id);
 }
 const CAPTION_SOURCE = /wikimedia|commons|\bcc[ -]?by\b|\bcc0\b|public domain|licen[cs]e|photograph(?:ed)? by|©|\binv(?:entory)?\.? ?(?:no|n°)|\bacc(?:ession)?\.? ?no|\.(?:jpe?g|png|tiff?|svg)\b|\bfile:/i;
@@ -218,7 +226,18 @@ function audit(c) {
     const dated = tpl ? ad.replace(/<span class="dt-k">(?:Casualties|Population|Location|Results?)<\/span><span class="dt-v">[^<]*<\/span>/g, "") : ad;
     const lineYears = [...plain(dated).matchAll(/\b(\d{3,4})\b/g)].map((m) => m[1]);
     const abs = plain(c.abstract).replace(/,(\d{3})/g, "$1");
-    lineYears.forEach((y) => { if (abs.indexOf(y) < 0) finding(out, "D.not-in-prose", "the date line's " + y + " is not in the background"); });
+    /* A round year that is a century's or millennium's edge counts as stated when the background names that
+       century (2026-12-20, World History full audit): docs/wh-chronology.md tells the line to write "13th century"
+       as `c. 1200 – 1300`, so the background's "13th century" carries both 1200 and 1300. */
+    const ord = (n) => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+    const inCentury = (y) => {
+      const n = +y; if (n % 100) return false;
+      const c = [n / 100, n / 100 + 1].map((k) => new RegExp("\\b" + ord(k) + "(?:\\s*(?:–|-|to|and|or)\\s*\\d+(?:st|nd|rd|th))?\\s+centur", "i"));
+      const m = n % 1000 ? [] : [n / 1000, n / 1000 + 1].map((k) => new RegExp("\\b" + ord(k) + "(?:\\s*(?:–|-|to|and|or)\\s*\\d+(?:st|nd|rd|th))?\\s+millenni", "i"));
+      const range = new RegExp("\\b\\d+(?:st|nd|rd|th)\\s*(?:–|-|to|and|or)\\s*" + ord(n / 100) + "\\s+centur", "i");
+      return c.concat(m, [range]).some((re) => re.test(abs));
+    };
+    lineYears.forEach((y) => { if (abs.indexOf(y) < 0 && !inCentury(y)) finding(out, "D.not-in-prose", "the date line's " + y + " is not in the background"); });
   }
   (PINS[c.id] || []).forEach((p) => { if (plain(ad).indexOf(p) < 0) finding(out, "D.pin", "the chronology pins \"" + p + "\" and the date line does not carry it"); });
 
@@ -307,7 +326,7 @@ function audit(c) {
   /* I */
   if (!c.image || !c.image.src) finding(out, "I.none", "no picture");
   else {
-    const k = decodeURIComponent(String(c.image.src).split("/").pop()).replace(/^\d+px-/, "").replace(/_/g, " ").toLowerCase();
+    const k = imgKey(c.image.src);
     const others = (ALL_IMG.get(k) || []).filter((x) => x !== c.id);
     if (others.length) finding(out, "I.duplicate", "the picture is also on " + others.join(", "));
     const d = String(c.image.desc || "") + " " + String(c.image.alt || "");
