@@ -151,6 +151,12 @@
       (m0, a, b) => { years.push(-Math.round(deepNum(a)), -Math.round(deepNum(b))); return " "; });
     t = t.replace(/([\d][\d,]*(?:\.\d+)?)\s*(?:cal\s*)?BP\b/gi,
       (m0, a) => { years.push(-Math.round(deepNum(a))); return " "; });
+    /* 2026-12-20, on request (the Ancient Rome full audit, docs/full-audits/rm-full-audit.md §6): a reign written day to day, "13 October 54 –
+       9 June 68 CE", carries its era once, on the closing year, so the opening year was never read and an emperor sorted by his death; and
+       "100 or 99 BCE" gave only the later year. The month before the first year keeps a day range ("15 – 17 March 44 BCE") out of the first. */
+    const _M = "(?:January|February|March|April|May|June|July|August|September|October|November|December)";
+    t = t.replace(new RegExp("(" + _M + "\\s+[\\d][\\d,]*)(\\s*-\\s*(?:\\d{1,2}\\s+)?" + _M + "\\s+[\\d][\\d,]*\\s*(BCE|BC|CE|AD)\\b)", "gi"), "$1 $3$2");
+    t = t.replace(/\b([\d][\d,]*)(\s+or\s+[\d][\d,]*\s*(BCE|BC|CE|AD)\b)/gi, "$1 $3$2");   // the era written in, so the rules below read both, in order
     // comma grouping is allowed here too, or "around 10,000 BCE" would read as the year 0
     t = t.replace(/([\d][\d,]*)\s*(BCE|BC|CE|AD)\s*-\s*([\d][\d,]*)\s*(BCE|BC|CE|AD)\b/gi, (m, a, e1, b, e2) => { years.push((/B/i.test(e1) ? -1 : 1) * deepNum(a), (/B/i.test(e2) ? -1 : 1) * deepNum(b)); return " "; });
     t = t.replace(/([\d][\d,]*)\s*-\s*([\d][\d,]*)\s*(BCE|BC|CE|AD)\b/gi, (m, a, b, era) => { const s = /B/i.test(era) ? -1 : 1; years.push(s * deepNum(a), s * deepNum(b)); return " "; });
