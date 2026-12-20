@@ -2460,3 +2460,35 @@ seven rows carry no marker at all. Two place or figure claims (`wh-983` Mvezo, `
 7. **Pictures and maps**: the 89 originals to 1280 px thumbnails, the 15 500 px thumbnails, then the six missing locators (`L.missing`)
    and, as a separate fill-in, the 201 cards with no picture.
 8. **Leads to read, not fix**: `G.date` (9), `S.chip?` (14), `Y.title-*` (12), `I.caption-source` (1).
+
+## 8. Fixed since (2026-12-20)
+
+The fix thread for this report ran in the same branch (PR #1109). What it changed, what it corrected
+in this report, and what it left for a human.
+
+**Fixed**
+- Number words to numerals on 125 cards; six sentence-initial numbers reworded; "per cent" to "%"; century words to numerals; `wh-535`'s *Book of Changes* in italics; three data-section ranges spaced.
+- Five author names that the citations had wrong (`wh-057`, `062`, `066`, `068`, `854`).
+- 1,146 Europe PMC REST links rewritten to the PMC reader page, PubMed or doi.org.
+- 45 pictures resized to standard thumbnails: originals over 1,280 px now use a 1,280 px thumbnail, and 500 px thumbnails went up to 960 px.
+- Glossary wrong senses: 99 cards get `GLOSS_OFF_CARD` entries; `Han_system` is case-sensitive (lowercase "han" still links), and `Greece` no longer claims "Greek(s)". None of the 175 senses in §3 remain in a browser check.
+- Twelve Wikipedia links corrected in `wiki-links.json` (manual); `wh-063`, `205`, `277` and `351` kept and marked manual.
+- Locators added to `wh-012`, `468`, `497`, `509`, `837` and `922`; places and indexes regenerated.
+- The research slices (§2 and §5): unsupported data-section rows and background claims sourced, softened or dropped; dead links replaced; sources supporting nothing dropped, with markers renumbered. Notable: `wh-937` now gives 340 dead in the 3rd Canadian Division; `wh-983` drops Mvezo; `wh-902` says "50 or 100"; `wh-557`'s height row is replaced by the moat's width; the modern scholars on `wh-632` and `wh-511` are removed.
+- Chronology pins added for 11 dated cards (`docs/wh-chronology.md`).
+- Tools: `greece-audit.js` `D.not-in-prose` accepts a round year at the edge of a century the background names, and `I.duplicate` compares a thumbnail's file name; five non-scholar phrases added to `check-cards.js` `NOT_A_SCHOLAR`.
+
+**Corrections to this report**
+- `wh-694`'s 85,000 is confirmed: Malden p. 77 gives it. The §5 finding was wrong.
+- The 74 originals of 1,280 px or less are fine as they are: no heavier than a thumbnail.
+- `F.no-pin-row` over-counted: the 13 undated data sections need no pin.
+- `D.order` on `wh-669` and `wh-826` were parser false positives.
+- `wh-593`'s "probably 1167" is confirmed on the Columbia page.
+
+**Left for a human**
+- Pinned birth or death rows still without a source: `wh-189`, `221`, `225`, `249`, `284`, `287`, `338` (813 – 728), `350`, `384`, `569`, `570`, `590`, `667`, `712` (1435), `734`, `901` (16 Oct 1952), `954` (1943). `wh-667`'s pin may be wrong: Prescott gives 1471.
+- Sources that cannot be reached from a script (Iranica, the UCLA Encyclopedia of Egyptology, escholarship, MUSE, the National WWII Museum): `wh-205`, `206`, `214`, `216`, `228`, `230`, `244`, `307`, `539`, `809`, `837`, `936`.
+- Sources that support nothing on cards already at their source bar: `wh-213` s8, `221` s7, `257` s6, `267` s6.
+- Still over the per-host caps: `wh-077` (7 Ministère de la Culture), `wh-004` (Smithsonian 6, Australian Museum 3).
+- Dead links: `wh-071` and `072` (NHM Vienna), `wh-537` s2, and `wh-781`, `782`, `791` (Wayback snapshots exist, but web.archive.org refuses this network).
+- Not attempted: the expired certificates (penelope, luc.edu); the landing-page links (archive.org, Gutenberg); the 201 cards with no picture; the 7 pictures shared with other collections; the `cardYears` BP offset in `app.js`; the three `title-plain` false positives in data values and cites; `wh-318`'s "Thirty", a proper name that `house-numbers.js` flags.
