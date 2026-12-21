@@ -13237,12 +13237,10 @@ body[data-theme="spark"] .study-card{border-color:color-mix(in srgb,var(--indigo
 body[data-theme="spark"] .study-card .question{font-size:calc(20px * var(--fs)); line-height:1.55;}
 /* Keep Folio's text colors and card base under the blue tint. */
 body[data-theme="spark"] .study-card .answer{
-  --indigo:var(--folio-indigo); --indigo-wash:var(--folio-indigo-wash); --zh:var(--folio-zh);
+  --indigo:var(--folio-indigo); --indigo-wash:var(--folio-indigo-wash);
   --card:var(--folio-card); --ink-soft:var(--folio-ink-soft);
 }
 body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
-body[data-theme="spark"] .study-card .answer .val{color:#B41419;}
-body[data-theme="spark"].night .study-card .answer .val{color:#FF8580;}
 body[data-theme="spark"] .study-card .ans-side{background:#00000014;}
 body[data-theme="spark"] .study-card .card-quote{
   background:linear-gradient(to left,var(--ice),transparent); border-inline-start-color:var(--ocean);
@@ -13250,6 +13248,7 @@ body[data-theme="spark"] .study-card .card-quote{
 body.night .study-card .answer{
   --zh:#FFD4DE; --indigo:#D1E6FF; --ink-soft:#E0ECFF; --ink-faint:#D1E6FF;
 }
+body[data-theme="spark"] .study-card .answer{--zh:inherit;}
 body[data-theme="spark"] .reveal-cta #reveal-btn{
   width:min(100%,380px); background:var(--mint); border:0; color:#103C32; box-shadow:0 5px 0 #16AD74;
 }
