@@ -35029,12 +35029,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   than the space. Restoring it is what "back to where it was before" means; a later
                   session may reasonably ask whether it should still go. */""}
           </div>`;
-    /* ONE PAGE at every width now, in one order: the quote, the day's work (the review, the decks under it
-       and the lip to the collections), then the games under a heading of their own. The phone's three swiped
-       panes went first (Aug 2026, on request); the discovery row that used to follow the games on a desktop
-       went a fortnight later, on the request to bring the desktop into line with the phone rather than the
-       other way round. The one remaining difference is the About line at the foot, which a desktop reaches
-       from its top bar. */
+    // Keep keyboard navigation in the same order as the Spark home page.
+    const gamesSection = `<section class="games-sec">
+      <div class="games-top"><h2 class="games-head">${spark ? "Daily games" : "Minigames"}</h2>${sweepRowHTML()}</div>
+      ${gameGrid}
+      ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
+      ${isAdmin() ? '<a class="games-archive-link" href="#gamearchive">Games archive <span>— play a past day, not recorded</span></a>' : ""}
+    </section>`;
     root.innerHTML = `
       ${spark ? `<div class="spark-head">
         ${homeBrandHTML()}
@@ -35054,6 +35055,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              moved the quote past the banner moved it past the whole grid too. Left where it stands. */""}
       ${dailyQuoteHTML()}
       <div class="banners">
+        ${spark ? gamesSection : ""}
         ${/* The walkthrough is OFFERED, never raised over the page unasked — see the GUIDED TOUR block. It
               sits above the review with the first-run hero, which is first-run-only for the same reason,
               and either answer retires it. Settings → Study brings it back. It is what the three-beat
@@ -35080,19 +35082,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               again when it stops, so it is never furniture. Under the review rather than above it: the
               day's own work comes first. */""}
         ${confusionRowHTML()}
-        ${/* The heading over the games ships at every width now (Aug 2026, on request), like the lip above
-              it: with the discovery row gone the grid is the last thing on the page, and a block of six
-              coloured squares under nothing at all does not say what it is. */""}
-        ${spark ? "" : homeWeekHTML(true)}
-        ${/* THE WEEK AHEAD (rvWeekHTML) is no longer drawn on the home page (2026-11-19, on request: "remove the upcoming
-              week card load bar"); the full forecast stays under Account → Review statistics. */""}
-        <section class="games-sec">
-          <div class="games-top"><h2 class="games-head">${spark ? "Daily games" : "Minigames"}</h2>${sweepRowHTML()}</div>
-          ${gameGrid}
-          ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
-          ${isAdmin() ? '<a class="games-archive-link" href="#gamearchive">Games archive <span>— play a past day, not recorded</span></a>' : ""}
-        </section>
-        ${/* ON THIS DAY sits directly under the minigames, above Suggested reading (Nov 2026, on request) */""}
+        ${spark ? "" : homeWeekHTML(true) + gamesSection}
         ${homeOnThisDayHTML()}
         <div class="home-two">${homeTermHTML()}${spark ? "" : homeWeekHTML()}${homeReadingHTML()}</div>
         <footer class="home-foot">${aboutLink}<button class="home-about" id="b-changelog" type="button">Changelog</button><button class="home-about" id="b-credits" type="button">Credits</button>${/* the phone's way into the games archive (2026-12-19, on request: moved from under the grid to the foot; .home-archive is phone-only) */""}${isAdmin() ? '<a class="home-about home-archive" href="#gamearchive">Games archive</a>' : ""}${versionLineHTML()}</footer>
