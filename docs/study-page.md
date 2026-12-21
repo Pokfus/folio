@@ -11,11 +11,7 @@ The phone's grade bar once had a chevron (`.gb-fold`, `gbWireResize`, `body.gb-c
 that folded it to a short, colours-only state, animated by a FLIP (`gbSetCompact`, `flipHeight`/`flipMove`, `_gbAnims`,
 `body.gb-folding`). **It was removed on request, mode and all** — nothing reads or writes any of those names now, and a
 stale `folio_gb_compact_v1` in a reader's storage is simply ignored. The bar has one height.
-Under the four grades the phone's row is **two equal halves**: the `?` is as wide as the two grades above it on the
-left, Suspend as wide as the two on the right (`.grade-wrap` is `1fr 1fr`, areas `"grades grades" "help suspend"`;
-below 430px its column gap is 6px, the grades' own, so each half is exactly two grades and the gap between them).
-When there is something to undo (Oct 2026, on request), `.grade-wrap:has(.gb-undo)` becomes three equal thirds,
-`"help undo suspend"`, Undo between the two. Guarded by `test-layout.js`.
+Suspend is in the study bar beside Flag before and after reveal, except during cram. The grade bar has no help button. On phones, Undo spans the row below the grades when available. See `test-layout.js` and `test-review-decks.js`.
 (`flipMove` / `flipHeight` in app.js are left in place, now without a caller.)
 
 ## Undoing a grade, moved out of `CLAUDE.md`
@@ -63,17 +59,7 @@ cross-browser, and a canvas `measureText` cannot see letter-spacing. It must be 
 `visibility:hidden` and **never `display:none`**, a box with no layout having no width to read; the empty
 field falls back to the CSS `min-width`, which matches the static `.blank`, so an untouched question looks
 exactly as it did; and **`gradeCloze` removes the sizers** with the fields they were measuring.
-**The shortcuts are written down in the grade bar's `?` bubble** (`.ghb-keys`, Aug 2026) — Space reveals,
-1–4 grade, Enter is Good, Ctrl+Z takes the last one back. They all existed and nothing said so, and that
-bubble is where a reader already goes to ask what the buttons do. (The Atlas's own coach marks already
-covered its click drill-down; they gained the keyboard line — `[`/`]`, Enter, Esc — which they hadn't.)
-**…AND NEITHER THE BUBBLE'S KEYS NOR THE BUTTONS' DIGITS ARE SHOWN ON A PHONE** (Aug 2026, on request).
-`.grade .gk` and `.grade-help-bubble .ghb-keys` are both `display:none` in the ≤640px block: they describe
-a keyboard a phone has not got, so on a phone they are furniture explaining a control that cannot be
-reached — the digits costing each of the four buttons a line of height and the shortcut line a third of
-the bubble. **Hidden, not removed from the markup**, because the same markup is what a desktop reader
-gets, and there the keys are real and worth saying. The `.gk` rule used to live in the ≤430px block alone
-and now covers the whole phone range, so the two cannot disagree about where a phone starts.
+The keyboard shortcuts sheet opens with `?`. Space reveals, 1–4 grade, Enter is Good and Ctrl+Z undoes a grade. CSS hides the grade digits on phones and tablets up to 1024px wide.
 
 
 ## The phone's gloss window, moved out of `CLAUDE.md`

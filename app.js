@@ -6459,29 +6459,6 @@
   function preview(id) {
     return schedPreview(S.cards[id], id, null, schedCfgFor(id));
   }
-  /* ---------- WHAT "4d" MEANS (Sep 2026) ----------
-     The four grade buttons have always shown their next interval, and a number is not a decision: a
-     first-week reader does not know that Easy at `4d` means Thursday, still less that Easy and Hard move
-     every LATER interval too and not just the next one. This is one line inside the `?` bubble, keyed to
-     the card in hand — derived from the same `preview` the buttons are drawn from, so the sentence and
-     the numbers above it can never disagree.
-     It names DAYS rather than repeating the intervals, that being the half the buttons cannot say; a
-     step measured in minutes is "later today", since a weekday would be a false precision about it. And
-     it says the ease effect in terms both schedulers share — SM-2 moves an ease and FSRS a difficulty,
-     and what a reader needs to know is that the two outer buttons are not only about this sitting. */
-  function gradeExplainHTML(id, p) {
-    const c = S.cards[id];
-    const state = !c ? "new" : (schedIsLearning(c) ? (c.status === "relearning" ? "being relearned" : "still being learned") : "in review");
-    const when = (d) => {
-      if (!(d > 0)) return "later today";
-      if (d < 1) return "later today";
-      const dt = new Date(Date.now() + d * DAY);
-      if (d < 6) return "on " + dt.toLocaleDateString(undefined, { weekday: "long" });
-      return "on " + dt.toLocaleDateString(undefined, { day: "numeric", month: "short" });
-    };
-    return '<span class="ghb-now">This card is <b>' + state + "</b>. Good brings it back " + esc(when(p.good)) +
-      ", Easy " + esc(when(p.easy)) + " \u2014 and Easy and Hard change every later interval too, not just the next one.</span>";
-  }
   /* apply a grade; returns {requeue: bool} for in-session relearning.
      `ms` is how long the reader spent on the card — measured by the caller, since only the study page knows
      when the question appeared. It is optional: a grade applied with no timing logs a 0 rather than refusing,
@@ -44675,23 +44652,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <button class="backbtn" id="exit"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg> ${cram ? "End cram" : "Home"}</button>
             ${cram ? '<span class="cram-badge" title="Grades here change no schedule, streak or study time">Cram — not scheduled</span>' : ""}
             ${canUndo() ? '<button class="backbtn undobtn" id="undoGrade" title="${esc(undoLabel())} (Ctrl+Z)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M4 9h11a5 5 0 0 1 0 10h-4"/></svg> Undo</button>' : ""}
-            ${/* Card info — Anki's `I`, and deliberately in the study BAR rather than in the grade bar. The
-                  grade bar's phone layout is a fixed three-cell row under the grades ("help undo suspend"),
-                  and Undo is duplicated down there because a misclick is URGENT; asking why a card is due is
-                  not, so it belongs with the session's other quiet controls and costs that grid nothing. */""}
             <button class="backbtn infobtn" id="cardInfo" type="button" title="Why is this card due now? Its state and review history (I)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.6v.6"/></svg> Info</button>
-            ${/* The flag, beside Info and for the same reason it is here rather than in the grade bar: it is
-                  a quiet control, and the grade bar's phone row has three fixed cells. It carries the card's
-                  own colour when it has one, so the bar itself says what is flagged without being opened. */""}
             <button class="backbtn flagbtn${cardFlag(id) ? " on" : ""}" id="flagBtn" type="button"${cardFlag(id) ? ' data-flag="' + cardFlag(id) + '"' : ""} title="Flag this card to find it later (Ctrl+1 to Ctrl+7)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4.5"/><path d="M5 5h11l-2.2 3.4L16 12H5z"/></svg> ${cardFlag(id) ? esc(FLAG_NAME(cardFlag(id))) : "Flag"}</button>
+            ${cram ? "" : '<button class="backbtn suspendbtn" id="suspendBtn" type="button" aria-label="Suspend this card so it won\'t appear again"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg>Suspend</button>'}
             ${/* The pooled review names the card's OWN deck; every other scope already named itself when
                   the session was built, and re-deriving it per card there would only be able to say the
                   same thing less well (a card cross-listed into two leaves, a subdeck's row naming the
                   whole deck). See cardWhereLabel. */""}
-            ${/* The TIME BOX, beside Info and the flag and for their reason: it is a quiet control about
-                  the session rather than about the card, and the grade bar's phone row has three fixed
-                  cells. Set, it counts down in its own label, so the bar says how long is left without
-                  being opened. */""}
             <button class="backbtn boxbtn${boxMs ? " on" : ""}" id="timeBox" type="button" title="Study for a set length of time"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9.5V13l2.2 1.6"/><path d="M9 2.5h6"/></svg> <span id="boxLbl">${boxMs ? esc(boxLeftLabel()) : "Time"}</span></button>
             <span class="study-where">${esc((params.scope.type === "review" && cardWhereLabel(id)) || sess.where)}</span>
             <div class="counts">
@@ -44796,6 +44763,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          reason to un-reveal it. renderCard() re-runs this same function, which redraws the bar with the new
          colour on it and calls showAnswer() again for a card that was open. */
       { const fb = root.querySelector("#flagBtn"); if (fb) fb.addEventListener("click", () => openFlagSheet([id], () => renderCard())); }
+      root.querySelector("#suspendBtn")?.addEventListener("click", suspendCurrent);
       { const tb = root.querySelector("#timeBox"); if (tb) tb.addEventListener("click", (e) => openTimeBox(tb, e)); }
       startBoxTick(root);
       /* ---------- A SUSPENDED NEW CARD IS REPLACED (Aug 2026, on a bug report) ----------
@@ -45055,7 +45023,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         actions.innerHTML = "";
         showGradeBar(
           `<div class="grade-wrap">
-            <button class="grade-help" type="button" aria-label="What do these buttons do?">?<span class="grade-help-bubble"><span class="ghb-title">How well did you recall it?</span>${cram ? '<span class="ghb-row"><b>Cram</b>Nothing is scheduled: Again brings the card back later in this run, and any other grade takes it out.</span>' : gradeExplainHTML(id, p)}<span class="ghb-row"><b>Again</b>Forgot it — the card returns within minutes.</span><span class="ghb-row"><b>Hard</b>Recalled with effort — scheduled sooner than usual.</span><span class="ghb-row"><b>Good</b>Recalled correctly — the interval grows normally.</span><span class="ghb-row"><b>Easy</b>Knew it instantly — the interval grows the most.</span><span class="ghb-row"><b>Suspend</b>Not interested — the card won’t be shown again.</span><span class="ghb-keys">On a keyboard: <kbd>Space</kbd> reveals, <kbd>1</kbd>–<kbd>4</kbd> grade, <kbd>Enter</kbd> is Good, <kbd>I</kbd> shows this card's history, and <kbd>Ctrl</kbd>+<kbd>Z</kbd> takes the last grade back.</span></span></button>
             <div class="grades">
               <button class="grade again" data-g="again"><span class="gl">Again</span><span class="gi">${gi("again")}</span><span class="gk">1</span></button>
               <button class="grade hard" data-g="hard"><span class="gl">Hard</span><span class="gi">${gi("hard")}</span><span class="gk">2</span></button>
@@ -45067,7 +45034,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   wanted. CSS shows this only below 640px and hides the study bar's copy while the grade bar
                   is up, so no card ever carries two. */""}
             ${canUndo() ? '<button class="gb-undo" id="undoGradeBar" type="button" title="' + esc(undoLabel()) + ' (Ctrl+Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M4 9h11a5 5 0 0 1 0 10h-4"/></svg>Undo</button>' : ""}
-            ${cram ? "" : '<button class="suspendbtn gradebar-suspend" id="suspendBtn" type="button" aria-label="Suspend this card so it won\'t appear again"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg>Suspend card</button>'}
           </div>`,
           (g) => doGrade(g)
         );
@@ -45078,8 +45044,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const ag = document.querySelector("#gradebar .grade.again");
           if (ag) ag.classList.add("grade-suggest");
         }
-        const susBtn = document.getElementById("suspendBtn");
-        if (susBtn) susBtn.addEventListener("click", suspendCurrent);
         const undoBarBtn = document.getElementById("undoGradeBar");
         if (undoBarBtn) undoBarBtn.addEventListener("click", undoGrade);
         tourNotify("reveal");   // the walkthrough's "Your first card" step waits for exactly this
@@ -60439,7 +60403,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // grades render inline in the pane (preview only — nothing is scheduled)
       actions.innerHTML =
         '<div class="grade-wrap admin-pv-grades">' +
-          '<button class="grade-help" type="button" aria-label="What do these buttons do?">?<span class="grade-help-bubble"><span class="ghb-title">Preview mode</span><span class="ghb-row"><b>Any grade</b>returns you to the card editor — nothing is scheduled.</span></span></button>' +
           '<div class="grades">' +
             '<button class="grade again" data-g="again"><span class="gl">Again</span><span class="gi">' + fmtInterval(p.again) + '</span><span class="gk">1</span></button>' +
             '<button class="grade hard" data-g="hard"><span class="gl">Hard</span><span class="gi">' + fmtInterval(p.hard) + '</span><span class="gk">2</span></button>' +
@@ -62056,10 +62019,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     route("search");
   });
   /* ---------- ? — THE KEYS, WHEREVER YOU ARE (Sep 2026; re-inventoried Nov 2026) ----------
-     The study page has documented its own keys in the grade bar's `?` bubble since it shipped and the
-     Atlas its keys in its About sheet; the Library, the home page and the games have shortcuts documented
-     NOWHERE. One overlay, page-aware: the global keys always, and the current page's underneath them when
-     it has any.
+     The shortcuts sheet lists global keys and any shortcuts for the current page.
      IT IS `?` AND IT IS THE CHARACTER, NOT THE KEY POSITION — `e.key === "?"` is what a reader who has
      just typed a question mark pressed, on any layout, where `Shift` plus the key beside the full stop
      is only true of some. The guards are `/`'s exactly, one line up, and for the same reasons.
