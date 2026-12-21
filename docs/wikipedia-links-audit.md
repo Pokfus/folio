@@ -26,8 +26,8 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10509 | the title is the article |
-| `redirect-variant` | 562 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10508 | the title is the article |
+| `redirect-variant` | 563 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 973 | redirected to a differently named article — listed below, a glance each |

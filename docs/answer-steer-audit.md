@@ -201,7 +201,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-028 Naqada culture → Naqada expansion (wh-203) — **rewritten to Naqada culture, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-046 Egyptian hieroglyphs → Tomb U-j (wh-206) — one of, with eg-892 Ptolemaic hieroglyphs — **rewritten to Egyptian hieroglyphs, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-052 unification → Menes (wh-205) — **rewritten to unification of Egypt, Dec 2026** (`docs/full-audits/eg-001-100.md`)
-- eg-070 Memphis → Inebu-hedj (gr-719)
+- eg-070 Memphis → Inebu-hedj (gr-719) — **rewritten to Memphis, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-078 cylinder seal → jar sealing (wh-176)
 - eg-091 Old Kingdom → Egyptian pyramids (wh-210)
 - eg-094 Step Pyramid → serdab (wh-211)

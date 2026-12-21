@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-21T23:00Z",
+ "generated": "2026-12-21T23:09Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10509,
+  "ok": 10508,
   "redirect-broader": 973,
-  "redirect-variant": 562,
+  "redirect-variant": 563,
   "section-redirect": 207,
   "none": 1215,
   "disambig-resolved": 118,
@@ -42041,11 +42041,12 @@
    "from": "Shunet el-Zebib"
   },
   "eg-070": {
-   "answer": "Inebu-hedj",
-   "title": "Inebu-hedj",
-   "url": "https://en.wikipedia.org/wiki/Inebu-hedj",
+   "answer": "Memphis",
+   "title": "Memphis, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
    "via": "glossary",
-   "status": "ok"
+   "status": "redirect-variant",
+   "from": "Memphis (Egypt)"
   },
   "eg-071": {
    "answer": "Sema-tawy",

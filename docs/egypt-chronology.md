@@ -257,7 +257,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the oldest known mastaba (Tell el-Farkha, Ciałowicz) | c. 3200 – 3100 BCE | `eg-065` |
 | the Second Dynasty (conventional) / Wilkinson's dates | c. 2890 – 2686 BCE / c. 2800 – 2670 BCE | Muhs 2016, after Shaw (`eg-067`) |
 | the Shunet el-Zebib built / reused for animal burials (the excavators) | c. 2700 – 2680 BCE / c. 1070 BCE | Adams and Doyon, ARCE (`eg-069`) |
-| Inebu-hedj (Memphis) as capital (one survey's round figures) | c. 3100 – 2100 BCE | Lopes 2016 (`eg-070`) |
+| Memphis, first called Inebu-hedj, as capital (one survey's round figures) | c. 3100 – 2100 BCE | Lopes 2016 (`eg-070`) |
 | a second royal title first shown (the Den label, the catalogue's date) | c. 2950 BCE | the Oriental Institute catalogue (`eg-072`) |
 | the serekh first attested (Naqada IIIa–b) / late serekh amulets | c. 3200 – 3050 BCE / 525 – 30 BCE | Campagno, after Bard; the Met (`eg-073`) |
 | the Horus name first attested (Naqada IIIa–b) | c. 3200 – 3050 BCE | Campagno (`eg-074`) |

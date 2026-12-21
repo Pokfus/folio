@@ -67,7 +67,8 @@ Each was changed here in the same commit as the card that changed it.
 `eg-017` is now *The Neolithic in Egypt*;
 `eg-028` is now *The Naqada culture*;
 `eg-046` is now *Egyptian hieroglyphs*;
-`eg-052` is now *The unification of Egypt*. The older notes below record why each was once steered away.
+`eg-052` is now *The unification of Egypt*;
+`eg-070` is now *Memphis*. The older notes below record why each was once steered away.
 `eg-021` stays *Barley*, because `eg-873` teaches emmer.
 
 **`eg-001` Ancient Egypt → Kemet, the Black Land (taken back, above).** `Ancient_Egypt` has been a cited glossary term since
@@ -713,7 +714,7 @@ safe.
     eg-067  Second Dynasty of Egypt
     eg-068  Peribsen
     eg-069  Shunet el-Zebib
-    eg-070  Inebu-hedj, the White Walls of Memphis
+    eg-070  Memphis
     eg-071  Sema-tawy, the Union of the Two Lands
     eg-072  Ancient Egyptian royal titulary
     eg-073  Serekh
