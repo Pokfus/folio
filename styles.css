@@ -10348,7 +10348,8 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
 .home-foot .site-ver{margin:0 0 0 auto; font-size:calc(10.5px * var(--fs)); letter-spacing:.14em; text-transform:uppercase;}
 @media (min-width:641px){ .home-foot .home-about{padding-top:0;} }
 .home-foot .home-archive{text-decoration:none;}
-@media (min-width:641px){ .home-foot .home-archive{display:none;} }   /* the phone's alone; wider, the link stays under the grid */
+@media (max-width:1024px){ .games-sec .games-archive-link{display:none;} }
+@media (min-width:1025px){ .home-foot .home-archive{display:none;} }
 /* the middle column is the flexible one (Oct 2026, on request: the gap after the number was too wide) — with
    `auto auto 1fr` the week of dots spanning the first two columns stretched the number's column to fit */
 /* ONE ROW (Oct 2026, on request, with the ribbon cut to the current week): the count and its label, then the
@@ -10523,7 +10524,7 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
      title … and replace the four point list by a 2x2 grid of minigame tiles"). The day's four games stood as four
      full-width rows; they are four square-ish tiles now, the icon disc over the name, centred. The chest rail stays as
      the section's top line, and the games archive link moves to the page's foot (.home-archive). */
-  .games-sec .games-head, .games-sec .games-archive-link{display:none;}
+  .games-sec .games-head{display:none;}
   .games-sec .game-grid{grid-template-columns:repeat(2, minmax(0, 1fr));}
   /* the tiles' own look on a phone, theme by theme, is the PHONE GAME TILES block at the end of this file */
   /* THE TODAY / THIS WEEK BOX SITS BETWEEN THE ACTIVE COLLECTIONS AND THE MINIGAMES on a phone (Oct 2026, on request): `.home-two` stops being a box
@@ -12900,9 +12901,11 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .spark-chip{padding:6px;}
   body[data-theme="spark"] .page .rv-banner .body{max-width:64%;}
 }
-@media (min-width:641px) and (max-width:980px){
+@media (min-width:641px) and (max-width:1024px){
+  /* Keep the wizard centred in the space beside the counts. Crop the outer scenery. */
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
-    width:53%;
+    width:min(80%,617px); right:clamp(20%,50% - 220px,26%); transform:translateX(45%);
+    mask-image:linear-gradient(83deg,transparent 23%,rgb(0 0 0 / .08) 33%,black 42%);
   }
 }
 @media (max-width:640px){
