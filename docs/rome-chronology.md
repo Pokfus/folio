@@ -90,20 +90,20 @@ Filled batch by batch, from the source each row names.
 | Ligurians: war with Rome begins / colony of Luna | 238 BCE / 177 BCE | Paltineri; Musei di Genova (`rm-018`) |
 | Veneti: dated burials / inscriptions | c. 900 – 50 BCE / c. 550 BCE – 50 CE | Perego 2010 (`rm-019`) |
 | Veneti side with Rome against the Gauls | 225 BCE | Polybius 2.23–24 (`rm-019`) |
-| Messapic inscriptions / triumph over the Sallentini | c. 550 – 100 BCE / 266 BCE | Mnamon; Leucci et al. (`rm-020`) |
+| Messapic inscriptions / conquest, with triumphs over the Sallentini and Messapii | c. 550 – 100 BCE / 267 – 266 BCE | Mnamon; the Fasti Triumphales (`rm-020`) |
 | Cisalpine Gauls arrive / citizenship north of the Po | c. 400 BCE / 49 BCE (Lex Roscia) | Mnamon (Lepontic); Negrini (`rm-021`) |
 | Gauls sack Rome / Cisalpine Gauls subdued | 390 BCE (tradition; Greek writers point to about 387) / early 2nd century BCE | Pérez Rubio 2025 (`rm-021`; the Boii 191 BCE, `rm-162`) |
 | Etruscan civilisation takes shape / defeat off Cumae / Veii falls | c. 1000 BCE / 474 BCE / 396 BCE (Varronian) | Potts and Smith 2022 (`rm-022`) |
 | Etruscan cities: move to plateaus / full cities | c. 1020 – 900 BCE / c. 750 – 480 BCE | Stoddart et al. 2020 (`rm-024`); note that the plateau row starts before the Villanovan row above |
 | Marzabotto first settled / rebuilt on its plan / abandoned | c. 550 BCE / late 6th century BCE / 4th century BCE | Govi 2017; University of Bologna (`rm-024`) |
 | Fanum Voltumnae (Campo della Fiera) in use / Volsinii taken | c. 550 BCE – 400 CE / 264 BCE | Gillett; Stopponi via the Louvre; Stek (`rm-025`); the sources say the second half of the 6th century BCE and the end of the 4th century CE, so both dates are 'about' |
-| Etruscan inscriptions / Liber Linteus linen (radiocarbon) / its text (letter forms) | c. 800 – 1 BCE / c. 390 BCE / c. 200 – 150 BCE | Mnamon; Uranić; Turfa's BMCR review of van der Meer (`rm-026`) |
+| Etruscan inscriptions / Liber Linteus linen (radiocarbon) / its text (letter forms) | c. 700 – 1 BCE (Forsythe; the alphabet itself reached Italy in the 8th century) / c. 390 BCE / c. 200 – 150 BCE | Mnamon; Uranić; Turfa's BMCR review of van der Meer (`rm-026`) |
 | Pyrgi Tablets inscribed / sanctuary monumentalised / found | c. 500 BCE / c. 510 BCE / 8 July 1964 | Museo Nazionale Etrusco; Baglione et al. (`rm-027`) |
-| Etruscan votive texts / temple of Thesan at Pyrgi | from c. 750 BCE / c. 470 – 460 BCE | `rm-028` |
-| haruspicy first depicted / Piacenza liver / haruspices offered against Alaric | c. 430 – 400 BCE / c. 100 BCE / 409 CE | `rm-029`, `rm-030` |
+| Etruscan votive texts / temple of Thesan at Pyrgi | from the 7th century BCE (the oldest Etruscan text is of c. 700 BCE) / c. 470 – 460 BCE | `rm-028` |
+| haruspicy first depicted / Piacenza liver / haruspices offered against Alaric | c. 430 – 400 BCE / c. 100 BCE / 408 CE (Zosimus 5.41, in Alaric's first siege; the BMCR review's 409 is a slip) | `rm-029`, `rm-030` |
 | Cicero, *On Divination* | 45 – 44 BCE | `rm-030` |
 | Claudius and the Senate on the college of haruspices | 47 CE | Tacitus, *Annals* 11.15 (`rm-030`) |
-| Etruscan tomb painting | c. 675 – 200 BCE; one tomb at Veii perhaps c. 690 – 680 BCE | Steingräber, via a BMCR review; Naso 2010 (`rm-031`) |
+| Etruscan tomb painting | c. 675 – 200 BCE; one tomb at Veii perhaps c. 690 – 680 BCE; people from c. 530 and banquets from c. 520 BCE at Tarquinia | Steingräber, via a BMCR review; Naso 2010 (`rm-031`) |
 | Tarquinia's painted tombs | 3 to 8% of the more than 6,000 known | UNESCO (about 200); Bagnasco Gianni, *OCD* 2021 (about 400) (`rm-031`) |
 | Tarquinia occupied / Roman colony at Gravisca | from c. 1000 – 900 BCE / 181 BCE | Livy 40.29 (`rm-032`) |
 | Tarquinia at war with Rome / a Roman *municipium* | 358 – 351 BCE (tradition, Varronian) / 90 BCE | Livy 7.19; Bagnasco Gianni, *OCD* 2021 (`rm-032`) |
@@ -113,11 +113,11 @@ Filled batch by batch, from the source each row names.
 | Vulci forms / Roman triumph / municipium | c. 900 – 750 BCE / 280 BCE / from 90 BCE | `rm-036` |
 | bossed bronze basins / beaked jugs | c. 750 – 500 BCE / c. 525 – 400 BCE | `rm-037` |
 | Chimaera of Arezzo | c. 400 BCE | J. Paul Getty Museum (`rm-037`) |
-| bucchero first made / thin-walled phase / made until | c. 700 BCE / 680 – 630 BCE / the 5th century BCE | Longoni 2023 (`rm-038`) |
+| bucchero first made / thin-walled phase / made until | c. 700 – 675 BCE / 680 – 630 BCE / the 5th century BCE | Longoni 2023 (`rm-038`) |
 | Apollo of Veii made / found | c. 510 – 500 BCE / 1916 | `rm-039` |
 | Pontecagnano founded / Tabula Capuana / Capua taken by the Samnites | c. 900 BCE / c. 470 BCE / 423 BCE (the year of Livy 4.37's consuls) | `rm-040` |
 | Pyrgi plundered by Dionysius I of Syracuse | early 4th century BCE | Diodorus 15.14 (`rm-041`) |
-| Palatine huts | c. 900 – 600 BCE | *World Archaeology* 46 (`rm-049`, `rm-051`) |
+| Palatine huts | c. 800 – 700 BCE (Latial phase III, Cornell); similar huts elsewhere in Rome c. 900 – 600 BCE | Cornell; *World Archaeology* 46 (`rm-049`, `rm-051`) |
 | Etruscans defeated near Cumae | 524 BCE (on land) / 474 BCE (at sea) | Potts and Smith 2022 (`rm-040`) |
 | the fight off Alalia / also dated / Alalia founded / Velia's Athena temple | c. 540 – 535 BCE / c. 545 BCE (Colonna, via a BMCR review) / c. 565 BCE / c. 540 – 530 BCE | `rm-033`, `rm-041`, `rm-042` |
 | Giens wreck lost / defeat off Cumae | c. 500 – 475 BCE / 474 BCE | the excavators' report; a modern account, since Diodorus gives an archon year (`rm-041`) |
@@ -141,7 +141,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | a single state at Rome | c. 700 – 600 BCE | `rm-052` |
 | wolf and twins first attested (the Ogulnii's group) | 296 BCE (no source says it was bronze) | Livy 10.23 (`rm-053`) |
 | the Capitoline Wolf | c. 500 – 400 BCE (the museum; Colonna) against c. 700 – 1400 CE (thermoluminescence, Martini and Galli 2021), c. 1000 – 1200 CE by radiocarbon (Calcagnile et al. 2019, in Clemenza et al. 2025) | `rm-054` |
-| Aeneas in Etruscan images / on Caesar's coin / in the *Aeneid* | c. 600 – 400 BCE / 47 – 46 BCE / composed 29 – 19 BCE | `rm-055` |
+| Aeneas in Etruscan images / on Caesar's coin / in the *Aeneid* | from c. 600 – 500 BCE / 47 – 46 BCE / composed 29 – 19 BCE | `rm-055` |
 | Alba Longa: its fall under Tullus (tradition) | c. 672 – 640 BCE; the town has never been found, and 1050 – 950 BCE is the regional Latin culture's date, not the city's | `rm-056` |
 | the rape of the Sabine women (tradition) | the 4th month after the founding (Fabius), Romulus's 1st year, or his 4th (Gellius, preferred by Dionysius 2.31) | `rm-058` |
 | Titus Tatius's head on a coin of L. Titurius Sabinus | c. 89 BCE | `rm-059` |
@@ -153,7 +153,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Tarquinius Priscus's reign | 616 – 578 BCE (the tradition as Foster's Livy and Forsythe 2005, 98 print it); 614 BCE accession in Dionysius | `rm-066`, `rm-045` |
 | Servius Tullius's reign | 578 – 534 BCE (tradition; Foster's Livy); 576 BCE accession in Dionysius | `rm-069`, `rm-070` |
 | a reform of the centuriate order | perhaps 241 BCE | `rm-070` |
-| Cloaca Maxima: oldest walls / vaulted / mouth arches / Agrippa's survey | late 6th century BCE (Hopkins 2007, 9) / after 200 BCE / c. 100 BCE / 33 BCE | `rm-067` |
+| Cloaca Maxima: oldest walls / vaulted / mouth arches / Agrippa's survey | late 6th century BCE (Hopkins 2007, 9) / after 200 BCE in Hopkins, but roofed from the start in Bianchi and Antognoli 2014 / c. 100 BCE / 33 BCE | `rm-067` |
 | Circus Maximus: starting gates / enlarged / great fire / reopened | 329 BCE / 46 BCE / 64 CE / 103 CE | `rm-068` |
 | comitia centuriata: first consuls elected / centuriate reform | 509 BCE (tradition) / between 241 and 218 BCE (Tan 2023; an Augustan dating of Dionysius's 'change' is another view, which Yakobson 1993 argues against) | `rm-071` |
 | Servian Wall: earliest wall / rebuilt / repaired | c. 600 – 500 BCE / from 378 BCE (the Loeb margin at Livy 6.31; the old 377 was Platner's year for the tax) / 353 BCE | `rm-072` |
@@ -981,7 +981,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Saepinum inscription on the imperial drove road | 169 – 172 CE | `rm-002` |
 | the earthquakes of Amatrice and Norcia (central Apennines) | 2016 | `rm-002` |
 | the Tiber's floods: first and last recorded by ancient writers | 414 BCE / 398 CE | `rm-003` |
-| the Claudian harbour basin finished / Trajan's basin (Salomon et al.) | c. 46 CE / c. 112 – 114 CE | `rm-003` |
+| the Claudian harbour named in an inscription, in use by 62 CE / Trajan's basin (Salomon et al.) | 46 CE / c. 112 – 114 CE | `rm-003` |
 | the Tiber flood under Tiberius and the Senate's debate | 15 CE | `rm-003` |
 | burial grounds moved out to the Esquiline and Quirinal | c. 950 – 800 BCE (Alessandri 2026: phases IIA, 950 – 880, and IIB, 880 – 800) | `rm-048` |
 | Augustus's last census / Claudius's census | 14 CE / 48 CE | `rm-073` |
@@ -1023,25 +1023,25 @@ rm-016: 300; 1; 1444
 rm-017: 488; 338
 rm-018: 1600; 900; 180; 179
 rm-019: 900; 50; 550
-rm-020: 550; 100; 266
+rm-020: 550; 100; 267; 266
 rm-021: 400; 49
 rm-022: 1000; 474; 396
 rm-023: 900
 rm-024: 1020; 900; 750; 480; 396
 rm-025: 550; 400; 264
-rm-026: 800; 1
+rm-026: 700; 1
 rm-027: 500; 1964
-rm-028: 750; 470; 460
-rm-029: 430; 400; 100; 409
+rm-028: 470; 460
+rm-029: 430; 400; 100; 408
 rm-030: 100; 45; 44
-rm-031: 675; 200; 575
+rm-031: 675; 200; 520
 rm-032: 1000; 900; 181
 rm-033: 900; 800; 540; 535
 rm-034: 900; 200; 530; 520; 2004
 rm-035: 900; 396
 rm-036: 900; 750; 340; 310; 280
 rm-037: 750; 500; 525; 400
-rm-038: 700
+rm-038: 700; 675
 rm-039: 510; 500; 1916
 rm-040: 900; 470; 423
 rm-041: 540; 535; 474
@@ -1052,13 +1052,13 @@ rm-045: 614; 396; 90; 88
 rm-046: 753; 509; 751; 507; 650; 600
 rm-047: 600; 550; 213; 212
 rm-048: 950; 800
-rm-049: 775; 750
-rm-050: 1500; 600; 509; 390
+rm-049: 800; 700; 775; 750
+rm-050: 1500; 509; 390
 rm-051: 38; 12
 rm-052: 753; 751; 700; 600
 rm-053: 753; 296
 rm-054: 500; 400; 700; 1400
-rm-055: 600; 400; 47; 46
+rm-055: 600; 500; 47; 46
 rm-056: 672; 640
 rm-057: 753; 47; 248
 rm-058: 753
@@ -1072,7 +1072,7 @@ rm-066: 616; 578; 614
 rm-067: 200
 rm-068: 329; 46; 103
 rm-069: 578; 534; 576
-rm-070: 578; 534; 241
+rm-070: 578; 534; 241; 218
 rm-071: 509; 241; 218
 rm-072: 600; 500; 378
 rm-073: 443; 28; 74
