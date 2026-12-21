@@ -48,8 +48,8 @@ Filled batch by batch, from the source each row names.
 | *Homo sapiens* | c. 300,000 years ago | Smithsonian (`wh-004`) |
 | first writing, Mesopotamia | c. 3200 BCE (conventional) | Woods, *Visible Language* (`wh-001`) |
 | three-age system printed / in English | 1836 / 1848 | Nationalmuseet; Rowley-Conwy (`wh-002`) |
-| Taung Child | c. 2.8 – 2.3 Mya (the estimates disagree) | Smithsonian; Australian Museum (`wh-012`) |
-| Paranthropus | c. 2.7 – 1 Mya | Smithsonian; Australian Museum; Quinn and Lepre 2021 (`wh-013`) |
+| Taung Child | disputed: c. 3 Mya (uranium–lead, 2026), 2.8 Mya (Smithsonian) or 2.3 Mya (Australian Museum) | Macho et al. 2026 (`wh-012`) |
+| Paranthropus | c. 2.7 – 1 Mya, perhaps from 2.9 (an Afar jaw, 2.9 – 2.5 Mya) | Smithsonian; Australian Museum; Quinn and Lepre 2021; Alemseged et al. 2026 (`wh-013`) |
 | Oldowan in use | c. 2.6 – 1.7 Mya, possibly from c. 2.9 Mya (Nyayanga) | Plummer et al. 2025; Braun et al. (`wh-016`) |
 | Homo habilis | c. 2.4 – 1.4 Mya (Smithsonian); 2.3 – 1.5 Mya (Australian Museum) | `wh-018` gives both |
 | Olduvai's oldest tools | c. 2.03 Mya | `wh-017` |
@@ -908,8 +908,8 @@ wh-008: 5.8; 4.4; 2009
 wh-009: 4.2; 2
 wh-010: 3.2; 1974; 1.05
 wh-011: 3.66; 1978
-wh-012: 2.8; 2.3; 1924; 1925
-wh-013: 2.7; 1
+wh-012: 3; 2.8; 2.3; 1924; 1925
+wh-013: 2.7; 1; 2.9
 wh-014: 3.3; 2011
 wh-015: 3.3
 wh-016: 2.6; 1.7; 1934

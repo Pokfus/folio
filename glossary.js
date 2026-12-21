@@ -16586,7 +16586,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Australopithecus_afarensis": "c. 3.9 – 2.9 Mya",
 "Kenyanthropus_platyops": "c. 3.5 – 3.2 Mya",
 "Raymond_Dart": "1893–1988",
-"Taung_Child": "c. 2.8 – 2.3 Mya",
+"Taung_Child": "c. 3 – 2.3 Mya",
 "Lucy_(Australopithecus)": "c. 3.2 Mya",
 "Hadar,_Ethiopia": "Hadar Formation c. 3.45 – 2.95 Mya",
 "Laetoli_footprints": "c. 3.66 Mya",
