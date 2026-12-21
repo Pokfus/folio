@@ -339,7 +339,7 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | the earliest pottery / diverse forms / painted wares | c. 20,000 – 19,000 BP / c. 9000 – 7000 BP / c. 5000 – 3000 BCE | `cnh-051` |
 | Sanxingdui in use / pits filled / pits found | c. 1700 – 1000 BCE / c. 1200 – 1000 BCE / 1986 | PNAS 2026; Bagley (`cnh-053`) |
 | the Xia: traditional opening / the *Bamboo Annals*' / reconstructed (the Chronology Project) | 2205 BCE / 1989 BCE / c. 2070 – 1600 BCE | `cnh-054`; protected lines `cnh-012`, `cnh-055`, `cnh-057`, `cnh-058` |
-| the *Tribute of Yu* written | c. 500 – 200 BCE | Dorofeeva-Lichtmann 2021 (`cnh-056`) |
+| the *Tribute of Yu* written | c. 475 – 221 BCE (the Warring States) | Allan 2017; Li Xiaojie 2023 (`cnh-056`) |
 | the Songs of the Five Sons first attested (Mei Ze's copy) | 317 – 322 CE | `cnh-059` |
 | the *Bamboo Annals* compiled / found | c. 299 BCE / 279 CE | `cnh-060` |
 | the Doubting Antiquity School: Gu Jiegang's letter / the first *Gushi bian* volume | 1923 / 1926 | Chen Minzhen 2019; Hummel (`cnh-061`) |
@@ -1204,9 +1204,9 @@ cnh-051: 20,000; 19,000; 9000; 7000; 5000; 3000
 cnh-053: 1700; 1000; 1200
 cnh-054: 2205; 1989; 2070; 1600
 cnh-055: 2079
-cnh-056: 500; 200
-cnh-057: 2070; 1600
-cnh-058: 2070; 1600
+cnh-056: 475; 221
+cnh-057: 2196
+cnh-058: 1600
 cnh-059: 317; 322
 cnh-060: 299; 279
 cnh-061: 1923; 1926
