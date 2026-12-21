@@ -12792,18 +12792,20 @@ body[data-theme="spark"] .page :is(.collection-add,.node-add).added{color:var(--
 body[data-theme="spark"] .page .collection-add:hover{filter:brightness(1.13);}
 body[data-theme="spark"] .page .collection-add:active{transform:translateY(2px); box-shadow:none;}
 body[data-theme="spark"] .page .collection .chev{background:var(--paper); color:var(--ink-soft); border-radius:11px;}
-/* Use the same collection hue on the progress meters on Home and in Collections. */
+/* Home uses the collection hue for progress. Collections uses it for the added banner. */
 body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
   --band:var(--coll-bg,#1557C4);
   --light:color-mix(in srgb,var(--band),#2588FA);
-  --study-track:var(--rule);
-  --studied:linear-gradient(90deg,color-mix(in srgb,var(--band) 35%,var(--light)),var(--light));
-  --learned:var(--band);
 }
-body[data-theme="spark"].night :is(.review-group .active-deck,.collection-row){
-  --study-track:#091830;
-  --studied:linear-gradient(90deg,var(--light),color-mix(in srgb,var(--light) 65%,white));
-  --learned:color-mix(in srgb,var(--band) 45%,var(--light));
+body[data-theme="spark"] .review-group .active-deck{
+  --studied:color-mix(in srgb,var(--light) 43%,var(--card));
+  --learned:color-mix(in srgb,var(--light) 80%,var(--card));
+  --mastered:linear-gradient(110deg,#FFCB42,#FFE688);
+}
+body[data-theme="spark"].night .review-group .active-deck{
+  --studied:color-mix(in srgb,var(--band) 60%,var(--card));
+  --learned:color-mix(in srgb,var(--light) 52%,var(--card));
+  --mastered:linear-gradient(110deg,#835203,#72510B);
 }
 @supports (color:oklch(from red l c calc(h - 29 * cos(h * 1deg)))){
   body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
@@ -12817,13 +12819,7 @@ body[data-theme="spark"] .review-group .active-deck:not(.dk-into,.dk-pending){
 }
 body[data-theme="spark"] .review-group .active-deck[data-review]:not(.dk-into):hover{background:var(--paper-2);}
 body[data-theme="spark"] .review-group .active-deck[data-depth="0"]{
-  padding-block:8px; box-shadow:var(--shadow-sm);
-}
-body[data-theme="spark"] .review-group .active-deck[data-depth="0"]:has(.dk-prog){
-  padding-bottom:24px;
-}
-body[data-theme="spark"] .review-group .active-deck.dk-att:has(.dk-prog){
-  padding-block:3px 12px;
+  padding-block:9px; box-shadow:var(--shadow-sm);
 }
 body[data-theme="spark"] .review-group .active-deck[data-depth="0"].dk-cont{box-shadow:none;}
 body[data-theme="spark"] .review-group .active-deck[data-depth="0"]:focus-visible{outline:3px solid var(--ink); outline-offset:2px;}
@@ -12833,26 +12829,21 @@ body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-chev{
 }
 body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-chev:hover{background:var(--rule);}
 body[data-theme="spark"] .review-group .active-deck.dk-done:has(.dk-prog)::after{
-  top:calc(50% - 5px); height:90%;
+  z-index:2; height:100%; background:var(--ink); opacity:.27;
 }
-/* The two fills start at the same edge below the title and daily counts.
-   Nested decks use a thinner bar to keep expanded lists compact. */
-body[data-theme="spark"] .review-group .active-deck .dk-prog .track{
-  inset:auto 12px 9px; height:10px; border-radius:10px; background:var(--study-track);
+body[data-theme="spark"] .review-group .active-deck .dk-counts{
+  background:color-mix(in srgb,var(--card) 86%,transparent); border-radius:10px;
+  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 14%,transparent);
 }
-body[data-theme="spark"] .review-group .active-deck.dk-att .dk-prog .track{bottom:5px; height:5px;}
+/* The standard Home track spans the row. Its two widths come from the
+   studied and learned counts, with unstudied cards left on plain paper. */
 body[data-theme="spark"].night .review-group .active-deck.dk-att{
-  --studied:#78CEFF; --learned:#67FFBF;
+  --studied:#1D5481; --learned:#086B5B;
 }
-body[data-theme="spark"] .review-group .active-deck .dk-prog .fill{
-  background:var(--studied); border-radius:inherit;
-}
-body[data-theme="spark"] .review-group .active-deck .dk-prog .fill-l{
-  background:var(--learned); border-radius:inherit;
-}
-body[data-theme="spark"] .review-group .active-deck .dk-prog.prog-done .fill-l{
-  background:linear-gradient(90deg,var(--gold),var(--gold-2));
-}
+body[data-theme="spark"] .review-group .active-deck .dk-prog .fill{background:var(--studied);}
+body[data-theme="spark"] .review-group .active-deck .dk-prog .fill-l{background:var(--learned);}
+body[data-theme="spark"] .review-group .active-deck .dk-prog.prog-done .fill-l{background:var(--mastered);}
+body[data-theme="spark"] .review-group .active-deck .dk-body:has(.dk-prog.prog-done) .dk-title{color:var(--ink);}
 body[data-theme="spark"] .review-group .dk-prog:not([data-studied="0"]) .fill,
 body[data-theme="spark"] .review-group .dk-prog:not([data-learned="0"]) .fill-l{min-width:3px;}
 body[data-theme="spark"] .review-group .dk-title{white-space:normal; overflow-wrap:anywhere; line-height:1.3;}
@@ -13197,17 +13188,13 @@ body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.co
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not(.prog-done) .xp-fill{background:var(--badge);}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not([data-pct="0.00"]) .xp-fill{min-width:3px;}
 body[data-theme="spark"] .page .collection-row .collection-title{overflow-wrap:anywhere; line-height:1.25;}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) .coll-ic{
-  background:none; color:var(--ink);
+body[data-theme="spark"] .collection-row:has(.xp.prog-done){--band:#A95700; --light:#FFBD14;}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added){
+  background:linear-gradient(110deg,var(--band) 28%,var(--light)); --badge:white; --study-track:#10235266;
 }
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) .xp-track{
-  height:10px;
-}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) .xp-fill{
-  background:var(--studied);
-}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp.prog-done .xp-fill{
-  background:linear-gradient(90deg,var(--gold),var(--gold-2));
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) .coll-ic{background:none;}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) :is(.collection-title,.collection-span,.xp-lvl,.xp-count,.coll-reach.is-done){
+  color:white; font-weight:700;
 }
 @media(max-width:640px){
   body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-list{gap:12px;}
