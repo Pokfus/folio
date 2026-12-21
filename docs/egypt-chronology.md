@@ -269,7 +269,8 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Edfu nilometer's temple built / the Islamic annual record | 237 – 57 BCE / 622 – 1902 CE | Bonneau 1986; Manning 2017 (`eg-085`) |
 | the Abydos boats built (the excavators) | c. 2950 – 2775 BCE | O'Connor and Adams 2001 (`eg-087`) |
 | the Wadi Hammamat quarry worked | c. 3000 BCE – 400 CE | Harrell (`eg-088`) |
-| the first pyramid (the Step Pyramid, the ministry's date) / the last royal one (Ahmose's) | c. 2686 – 2667 BCE / c. 1550 – 1525 BCE | the Ministry of Tourism and Antiquities (`eg-091`, `eg-094`, `eg-096`) |
+| the first pyramid (the Step Pyramid, the ministry's date) / the last royal one (Ahmose's) | c. 2686 – 2667 BCE / c. 1550 – 1525 BCE | the Ministry of Tourism and Antiquities (`eg-094`, `eg-096`) |
+| the Old Kingdom, 3rd to 8th Dynasties / ended with the 6th | c. 2686 – 2160 BCE / c. 2686 – 2181 BCE | the Art Institute of Chicago, after Shaw; Müller-Wollermann 2014 (`eg-091`) |
 | the Third Dynasty (conventional) / Wilkinson's dates | c. 2686 – 2613 BCE / c. 2670 – 2600 BCE | the Art Institute of Chicago, after Shaw (`eg-092`) |
 | Djoser's reign on Shaw's table (beside the protected line's c. 2686 – 2667) | c. 2667 – 2648 BCE | the Art Institute of Chicago (`eg-093`, `eg-095`, in prose) |
 | the Fourth Dynasty (conventional) | c. 2613 – 2494 BCE | the Art Institute of Chicago, after Shaw (`eg-098`) |
@@ -396,7 +397,7 @@ eg-084: 2937; 2821
 eg-085: 237; 57; 622; 1902
 eg-087: 2950; 2775
 eg-088: 3000; 400
-eg-091: 2686; 2667; 1550; 1525
+eg-091: 2686; 2160
 eg-092: 2686; 2613; 2670; 2600
 eg-094: 2686; 2667
 eg-096: 2686; 2667

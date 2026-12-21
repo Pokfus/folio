@@ -69,7 +69,9 @@ Each was changed here in the same commit as the card that changed it.
 `eg-046` is now *Egyptian hieroglyphs*;
 `eg-052` is now *The unification of Egypt*;
 `eg-070` is now *Memphis*;
-`eg-078` is now *Cylinder seals*. The older notes below record why each was once steered away.
+`eg-078` is now *Cylinder seals*;
+`eg-091` is now *The Old Kingdom*;
+`eg-094` is now *The Step Pyramid of Djoser*. The older notes below record why each was once steered away.
 `eg-021` stays *Barley*, because `eg-873` teaches emmer.
 
 **`eg-001` Ancient Egypt → Kemet, the Black Land (taken back, above).** `Ancient_Egypt` has been a cited glossary term since
@@ -739,10 +741,10 @@ safe.
 
 ### The Old Kingdom — `eg-old-kingdom`
 
-    eg-091  The Egyptian pyramids
+    eg-091  The Old Kingdom
     eg-092  Third Dynasty of Egypt
     eg-093  Djoser
-    eg-094  The serdab
+    eg-094  The Step Pyramid of Djoser
     eg-095  Imhotep
     eg-096  The Heb-sed court
     eg-097  Sekhemkhet and the unfinished pyramids

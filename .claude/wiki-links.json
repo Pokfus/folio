@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-21T23:17Z",
+ "generated": "2026-12-21T23:25Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10510,
-  "redirect-broader": 972,
-  "redirect-variant": 563,
+  "ok": 10508,
+  "redirect-broader": 973,
+  "redirect-variant": 564,
   "section-redirect": 207,
   "none": 1214,
   "disambig-resolved": 118,
@@ -42213,11 +42213,12 @@
    "status": "ok"
   },
   "eg-091": {
-   "answer": "Egyptian pyramids",
-   "title": "Egyptian pyramids",
-   "url": "https://en.wikipedia.org/wiki/Egyptian_pyramids",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Old Kingdom",
+   "title": "Old Kingdom of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Old_Kingdom_of_Egypt",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Old Kingdom"
   },
   "eg-092": {
    "answer": "Third Dynasty of Egypt",
@@ -42234,11 +42235,12 @@
    "status": "ok"
   },
   "eg-094": {
-   "answer": "serdab",
-   "title": "Serdab",
-   "url": "https://en.wikipedia.org/wiki/Serdab",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Step Pyramid of Djoser",
+   "title": "Pyramid of Djoser",
+   "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Step Pyramid of Djoser"
   },
   "eg-095": {
    "answer": "Imhotep",
