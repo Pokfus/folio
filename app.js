@@ -30747,7 +30747,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   document.addEventListener("click", (e) => { if (e.target && e.target.closest && e.target.closest("[data-guestgo]")) route("account"); });
   function chestBannerHTML() {
-    const n = bannerChestCount();   // a chest still on the level bar is not in the banner yet — see collectLevelChest
+    // Spark offers the daily games reward here. It enters the balance only on a press.
+    const n = bannerChestCount() + (S.settings.theme === "spark" && playChestReady() ? 1 : 0);
     if (!n) return "";
     return '<div class="chest-banner" id="chestBanner">' +
       '<span class="cb-ic" aria-hidden="true">' + chestSVG() + "</span>" +
@@ -30979,7 +30980,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function wireChestBanner(host) {
     const b = host && host.querySelector("#cbOpen");
-    if (b) b.addEventListener("click", () => openChestPop());
+    if (b) b.addEventListener("click", () => {
+      if (S.settings.theme === "spark" && claimPlayChest()) {
+        renderInPlace();
+        openChestPop({ src: "play" });
+      } else openChestPop();
+    });
   }
   /* one delegated listener per rendered container — the tiles are rebuilt whenever a pin changes.
      `prog` and `own` are what the "See all" button opens the collection FOR: a friend's showcase must
@@ -35030,8 +35036,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   session may reasonably ask whether it should still go. */""}
           </div>`;
     // Keep keyboard navigation in the same order as the Spark home page.
+    const chestSlot = `<div id="chestSlot">${chestBannerHTML()}</div>`;
     const gamesSection = `<section class="games-sec">
-      <div class="games-top"><h2 class="games-head">${spark ? "Daily games" : "Minigames"}</h2>${sweepRowHTML()}</div>
+      <div class="games-top"><h2 class="games-head">${spark ? "Daily games" : "Minigames"}</h2>${spark ? "" : sweepRowHTML()}</div>
       ${gameGrid}
       ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
       ${isAdmin() ? '<a class="games-archive-link" href="#gamearchive">Games archive <span>— play a past day, not recorded</span></a>' : ""}
@@ -35041,7 +35048,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${homeBrandHTML()}
         <h1>${greeting}, ${esc(S.user.name)}!</h1>
         ${sparkProgressHTML()}
-      </div>` : `${homeBrandHTML()}
+      </div>${chestSlot}` : `${homeBrandHTML()}
       <div class="page-head">
         <span class="eyebrow">${greeting}, ${esc(S.user.name)}</span>
         <h1>Today</h1>
@@ -35062,13 +35069,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               how-it-works strip under the review used to say, said properly and only where asked for. */""}
         ${guestNoticeHTML()}
         ${/* THE "NEW HERE?" TOUR OFFER IS GONE from the page (2026-12-18, on request): the first-run hero's own button starts the tutorial. */""}
-        ${/* WAITING CHESTS, DIRECTLY ABOVE THE DAILY-STUDY BANNER (Aug 2026, on request). It was on the
-              account page, two taps away from where a chest is actually earned, while the banner carried a
-              bare count in its meta row — so the number was where nobody could act on it and the notice
-              was where nobody would look. Both moved here, and the count is gone: this says it in a
-              sentence with the button beside it. The slot is always in the markup so `refreshReliquary`
-              can fill and empty it in place, without rebuilding the page under a reader. */""}
-        <div id="chestSlot">${chestBannerHTML()}</div>
+        ${spark ? "" : chestSlot}
         ${/* A SESSION LEFT ON ANOTHER DEVICE (see S.handoff). ABOVE the day's review rather than below it,
               because it is about work already begun and the banner is about work not begun; and it names
               the deck and the count, since "carry on" without saying carry on with WHAT is a button
