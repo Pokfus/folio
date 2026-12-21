@@ -58,6 +58,55 @@
        the page can be passed in one press. Visually hidden until it takes focus (see .skip-link). -->
   <a class="skip-link" href="#view">Skip to the page</a>
 
+  <!-- Shared by Spark's progress bars, badges and chest reveal. The two halves
+       move independently and inherit their red or claimed-green finish. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="spark-red" x2="0" y2="1">
+        <stop stop-color="#ff5781"/><stop offset=".58" stop-color="#fa254d"/><stop offset="1" stop-color="#c2103a"/>
+      </linearGradient>
+      <linearGradient id="spark-green" x2="0" y2="1">
+        <stop stop-color="#5cea94"/><stop offset=".55" stop-color="#18be66"/><stop offset="1" stop-color="#048152"/>
+      </linearGradient>
+      <linearGradient id="spark-gold" x2="0" y2="1">
+        <stop stop-color="#ffef70"/><stop offset=".3" stop-color="#ffdf32"/><stop offset=".8" stop-color="#ffca12"/><stop offset="1" stop-color="#ffa407"/>
+      </linearGradient>
+      <linearGradient id="spark-shade" x2="0" y2="1">
+        <stop stop-color="#55001f" stop-opacity=".45"/><stop offset="1" stop-color="#55001f" stop-opacity="0"/>
+      </linearGradient>
+      <g id="spark-stud">
+        <circle cy="3" r="15" fill="#96102d" opacity=".26"/>
+        <circle r="15" fill="url(#spark-gold)"/>
+      </g>
+      <g id="spark-box">
+        <path d="M12 160H412L402 292H22Z"/>
+        <path fill="url(#spark-shade)" d="M12 175H412V213H12Z"/>
+        <g fill="url(#spark-gold)">
+          <rect x="22" y="286" width="380" height="20" rx="8"/>
+          <path d="M20 290H137L128 319Q125 328 114 328H41Q22 328 20 311Z"/>
+          <path d="M286 290H404L404 311Q402 328 383 328H309Q298 328 295 319Z"/>
+        </g>
+        <use href="#spark-stud" x="80" y="216"/><use href="#spark-stud" x="112" y="258"/>
+        <use href="#spark-stud" x="344" y="216"/><use href="#spark-stud" x="312" y="258"/>
+      </g>
+      <g id="spark-lid">
+        <path d="M10 151C12 54 90 11 212 11S412 54 414 151Z"/>
+        <g fill="url(#spark-gold)">
+          <path d="M68 148Q75 51 115 18Q126 9 166 10Q135 68 129 148Z"/>
+          <path d="M356 148Q349 51 309 18Q298 9 258 10Q289 68 295 148Z"/>
+          <rect y="137" width="424" height="47" rx="11"/>
+        </g>
+        <use href="#spark-stud" transform="translate(165 91) scale(.93)"/>
+        <use href="#spark-stud" transform="translate(212 68) scale(1.43)"/>
+        <use href="#spark-stud" transform="translate(259 91) scale(.93)"/>
+        <path fill="#8a0726" opacity=".28" d="M141 157Q141 139 155 140Q184 136 212 117Q242 137 269 139Q284 140 284 157L279 191Q275 246 212 277Q149 246 145 191Z"/>
+        <path fill="url(#spark-gold)" d="M143 155Q142 139 155 137Q181 135 205 117Q212 111 219 117Q243 135 269 137Q282 139 281 155L276 193Q270 241 212 269Q154 241 148 193Z"/>
+        <path fill="#ffdb29" d="M153 154Q188 146 212 127Q236 146 271 154L266 191Q261 234 212 258Q163 234 158 191Z"/>
+        <path fill="#890e35" d="M197 185a23 23 0 1 1 30 0l6 36q1 7-6 7h-30q-7 0-6-7Z"/>
+      </g>
+    </defs>
+  </svg>
+
   <!-- ============================================================
        TOP BAR — desktop only (hidden below 640px; see .topbar in styles.css)
        Left:  Home · Library · Atlas

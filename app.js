@@ -31266,21 +31266,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // Keep the lid and the clasp together for the original opening animation.
   function chestSVG() {
     if (S.settings.theme !== "spark") return CHEST_SVG;
-    return `<svg class="chest-svg" viewBox="0 0 120 96" fill="none" stroke="#582949" stroke-width="5" stroke-linejoin="round" aria-hidden="true">
-      <g class="chest-box">
-        <rect x="11" y="32" width="98" height="58" rx="10" fill="var(--wood)"/>
-        <path d="M15 68H105" opacity=".35"/>
-        <path fill="var(--trim)" d="M10 44H25V76H95V44H110V81Q110 91 100 91H20Q10 91 10 81Z"/>
-        <path d="M17 56V72M102 56V72" stroke="#fff4a8"/>
-      </g>
-      <g class="chest-lid">
-        <path d="M8 41V28Q9 6 32 6H88Q111 6 112 28V41Z" fill="var(--lid)"/>
-        <path d="M8 40V29Q8 6 32 6H39Q25 12 25 29V40ZM112 40V29Q112 6 88 6H81Q95 12 95 29V40Z" fill="var(--trim)"/>
-        <rect x="5" y="35" width="110" height="15" rx="5" fill="var(--trim)"/>
-        <path d="M14 41H38M82 41H106M42 14H78" stroke="#fff7ae" stroke-linecap="round"/>
-        <path fill="var(--trim)" d="M41 34L60 27L79 34V51Q79 63 60 69Q41 63 41 51Z"/>
-        <path fill="#582949" stroke="none" d="M56 49a7 7 0 1 1 8 0l2 9H54Z"/>
-      </g>
+    return `<svg class="chest-svg" viewBox="0 0 424 340" aria-hidden="true">
+      <use class="chest-box" href="#spark-box"/>
+      <use class="chest-lid" href="#spark-lid"/>
     </svg>`;
   }
   /* The padlock on the home page's daily chest while it is locked (Sep 2026). Drawn in the same 24-unit
