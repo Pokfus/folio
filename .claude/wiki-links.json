@@ -42164,11 +42164,11 @@
   },
   "eg-084": {
    "answer": "epagomenal days",
-   "title": "Intercalation (timekeeping)",
-   "url": "https://en.wikipedia.org/wiki/Intercalation_(timekeeping)",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Epagomenal days"
+   "title": "Intercalary month (Egypt)",
+   "url": "https://en.wikipedia.org/wiki/Intercalary_month_(Egypt)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-085": {
    "answer": "nilometer",

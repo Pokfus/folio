@@ -263,10 +263,10 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Horus name first attested (Naqada IIIa–b) | c. 3200 – 3050 BCE | Campagno (`eg-074`) |
 | the cylinder seal reaches Egypt / the first impressions there (Tomb U-j) / legible signs (Iry-Hor) | c. 3500 – 3300 BCE / c. 3320 BCE / c. 3200 BCE | MacArthur (`eg-078`) |
 | an early stone vessel (a Naqada I basalt jar) | c. 4000 – 3800 BCE | a catalogue entry in *Before the Pyramids* (`eg-080`) |
-| Tell el-Farkha occupied / at its height | c. 3700 – 2600 BCE / c. 3200 – 2950 BCE | Ciałowicz 2010, 2011 (`eg-081`) |
+| Tell el-Farkha occupied / its oldest brewery / flourishing from | c. 3700 – 2600 BCE / c. 3600 – 3500 BCE / c. 3350 BCE | Ciałowicz 2022; Heiss et al. 2020 (`eg-081`) |
 | the Palermo Stone carved (the Fifth Dynasty, conventional) | c. 2494 – 2345 BCE | the Art Institute of Chicago, after Shaw (`eg-082`) |
-| the civil calendar introduced (Parker's reconstruction) | c. 2937 – 2821 BCE | Parker 1950 (`eg-084`) |
-| the Edfu nilometer's temple built / the Islamic annual record | 237 – 57 BCE / 622 – 1902 CE | Bonneau 1986; Manning 2017 (`eg-085`) |
+| the civil calendar in use by (first half of the 3rd millennium; Parker's c. 2937 – 2821 is one reconstruction) | c. 2500 BCE | Gautschy 2024 (`eg-084`) |
+| the oldest known nilometer, Elephantine / Roda's rebuilt / the Islamic annual record, with gaps | c. 664 – 332 BCE / 861 CE / 622 – 1902 CE | Klinger 2024; Manning 2017 (`eg-085`) |
 | the Abydos boats built (the excavators) | c. 2950 – 2775 BCE | O'Connor and Adams 2001 (`eg-087`) |
 | the Wadi Hammamat quarry worked | c. 3000 BCE – 400 CE | Harrell (`eg-088`) |
 | the first pyramid (the Step Pyramid, the ministry's date) / the last royal one (Ahmose's) | c. 2686 – 2667 BCE / c. 1550 – 1525 BCE | the Ministry of Tourism and Antiquities (`eg-094`, `eg-096`) |
@@ -391,10 +391,10 @@ eg-073: 3200; 3050
 eg-074: 3200; 3050
 eg-078: 3500; 3300
 eg-080: 4000; 3800
-eg-081: 3700; 2600; 3200; 2950
+eg-081: 3700; 2600; 3600; 3500
 eg-082: 2494; 2345
-eg-084: 2937; 2821
-eg-085: 237; 57; 622; 1902
+eg-084: 2500
+eg-085: 664; 332; 622; 1902; 861
 eg-087: 2950; 2775
 eg-088: 3000; 400
 eg-091: 2686; 2160
