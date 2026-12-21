@@ -44,7 +44,7 @@ Filled batch by batch, from the source each row names.
 | Laetoli footprints | c. 3.6 Mya on the date line of `wh-007`; c. 3.66 Mya on `wh-011` | Raichlen et al. 2010; Masao et al. 2016 |
 | Lucy | c. 3.2 Mya | Smithsonian, Institute of Human Origins (`wh-010`) |
 | oldest knapped stone (Lomekwi) | c. 3.3 Mya | Harmand et al. 2015 abstract; Plummer et al. 2025 |
-| Oldowan, and the usual start of prehistory and the Stone Age | c. 2.6 Mya | Smithsonian "at least 2.6 million years ago"; Braun et al. |
+| Oldowan, and the usual start of prehistory and the Stone Age | c. 2.6 Mya (Namorotukunan c. 2.75, Nyayanga perhaps c. 2.9; Lomekwi c. 3.3 is told as “perhaps”) | Smithsonian "at least 2.6 million years ago"; Braun et al. |
 | *Homo sapiens* | c. 300,000 years ago | Smithsonian (`wh-004`) |
 | first writing, Mesopotamia | c. 3200 BCE (conventional) | Woods, *Visible Language* (`wh-001`) |
 | three-age system printed / in English | 1836 / 1848 | Nationalmuseet; Rowley-Conwy (`wh-002`) |
@@ -132,7 +132,7 @@ Filled batch by batch, from the source each row names.
 | Bhimbetka first paintings | estimates c. 30,000 – 8000 years ago (disputed); last 6th – 7th century CE | Misra; Dubey-Pathak; Govt of MP (`wh-110`) |
 | Neolithic: Southwest Asia / Britain; named | c. 12,000 – 8000 years ago / c. 4000 – 2300 BCE; 1865 | Watkins; English Heritage; Lubbock (`wh-111`) |
 | domestication for food begins | c. 12,000 – 11,000 years ago | Larson et al. 2014 (`wh-111`, `wh-112`, `wh-117`) |
-| farming begins in the Near East | 10,000 – 9000 BCE | Lazaridis et al. (`wh-115`) |
+| farming begins in the Near East (`wh-003`, `wh-115`) | 10,000 – 9000 BCE | Lazaridis et al. (`wh-115`) |
 | "Neolithic Revolution" in Childe's *Man Makes Himself* | 1936 | Childe (`wh-112`) |
 | Holocene climatic optimum; warmest 200 years | c. 10,000 – 5,000 BP; c. 6,500 BP | Cartapanis et al. 2022; Kaufman et al. 2020 (`wh-113`) |
 | 8.2-kiloyear event | c. 8,200 BP | Parker and Harrison 2022 (`wh-114`) |
@@ -899,9 +899,9 @@ The figures each refined card's date line must carry. One line per card, `wh-NNN
 ```chronology-pins
 wh-001: 2.6; 3.3; 3200
 wh-002: 1836
-wh-003: 3.3
-wh-004: 8; 6; 300,000
-wh-005: 8; 7
+wh-003: 2.6; 3.3; 10,000; 3300
+wh-004: 8; 6; 4; 300,000
+wh-005: 8; 6; 7
 wh-006: 7.2; 6.8; 2001
 wh-007: 7; 6; 3.6; 1.9
 wh-008: 5.8; 4.4; 2009
