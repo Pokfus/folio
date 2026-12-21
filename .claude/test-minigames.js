@@ -436,10 +436,9 @@ function crosswordForPage(cells) {
     check("[home] the sweep names every game on the grid",
       home.tiles.length === r.daily.length && home.tiles.every((t) => r.daily.indexOf(t.id.replace(/^g-/, "")) >= 0),
       home.tiles.length + " tiles vs " + r.daily.length + " in DAILY_GAMES");
-    // nine tiles must not turn the grid into a scrolling strip, and must not grow taglines the row gave up
-    // ONE to a row on a phone since the Oct 2026 redesign: the tiles are list-tiles (icon, name, tick)
-    check("[home] …one to a row on a phone, no taglines, nothing overflowing",
-      home.cols === 1 && !home.tiles.some((t) => t.sub) && home.docW <= home.winW,
+    // The four daily games have shared a two-column phone grid since December 2026.
+    check("[home] …two to a row on a phone, no taglines, nothing overflowing",
+      home.cols === 2 && !home.tiles.some((t) => t.sub) && home.docW <= home.winW,
       JSON.stringify({ cols: home.cols, subs: home.tiles.filter((t) => t.sub).length, docW: home.docW, winW: home.winW }));
     // one colour per tile: two games washing the same hue read as one game the reader has already played
     const cols = home.tiles.map((t) => t.colour.toLowerCase());
@@ -501,6 +500,39 @@ function crosswordForPage(cells) {
       const at = await page.evaluate(() => location.hash);
       check("[home] the " + g.title + " tile routes to its page", at === "#" + g.key, at);
       await page.goBack(); await page.waitForTimeout(500);
+    }
+    await ctx.close();
+  }
+
+  /* Spark shows a different study summary on a phone. Resize a live page so
+     swapping between them also exercises the grid directly below it. */
+  {
+    const [ctx, page] = await fresh();
+    watch(page, "[spark]");
+    await page.addInitScript(() => localStorage.setItem("folio_v1", JSON.stringify({
+      settings: { theme: "spark", animations: false }, active: ["col-8"],
+    })));
+    await page.goto(base);
+    await page.waitForSelector(".active-decks");
+    for (const width of [PHONE.width, 1280]) {
+      await page.setViewportSize({ width, height: 900 });
+      const layout = await page.evaluate(async () => {
+        await document.fonts.ready;
+        const box = (el) => el.getBoundingClientRect();
+        const summaries = [...document.querySelectorAll(".home-week, .home-trio")].filter((el) => el.offsetHeight);
+        const tiles = [...document.querySelectorAll(".game-tile")];
+        return {
+          ordered: summaries.length === 1 && box(document.querySelector(".active-decks")).bottom <= box(summaries[0]).top &&
+            box(summaries[0]).bottom <= box(document.querySelector(".games-sec")).top,
+          inline: tiles.length > 0 && tiles.every((tile) => {
+            const icon = box(tile.querySelector(".gt-glyph")), title = box(tile.querySelector(".gt-title"));
+            return icon.right <= title.left && icon.top < title.bottom && title.top < icon.bottom &&
+              title.right <= box(tile).right && box(tile).height < 90;
+          }),
+        };
+      });
+      check("[spark] study summary between collections and games at " + width, layout.ordered);
+      check("[spark] short tiles with icons beside their titles at " + width, layout.inline);
     }
     await ctx.close();
   }

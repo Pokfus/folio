@@ -12725,16 +12725,16 @@ body[data-theme="spark"] :is(.sweep-chest,.sr-chest).claimed .chest-svg{
   filter:grayscale(1) contrast(.8);
   opacity:.75;
 }
-body[data-theme="spark"] .games-sec .game-grid{grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px;}
+body[data-theme="spark"] .games-sec .game-grid{grid-template-columns:repeat(4,minmax(0,1fr)); grid-auto-rows:auto; gap:16px;}
 body[data-theme="spark"] .games-sec button.game-tile{
-  background:var(--card); padding:16px; border:2px solid var(--rule); border-radius:18px;
-  min-height:90px; box-shadow:var(--shadow-md);
+  background:var(--card); padding:10px 14px; border:2px solid var(--rule); border-radius:16px;
+  min-height:68px; box-shadow:var(--shadow-md);
 }
 body[data-theme="spark"] .games-sec button.game-tile .gt-glyph{
-  background:var(--game,var(--tile)); color:#FFF; border-radius:15px; width:48px; height:48px;
+  background:var(--game,var(--tile)); color:#FFF; border-radius:13px; width:42px; height:42px;
   box-shadow:0 3px 0 color-mix(in srgb,var(--game,var(--tile)) 78%, #191444);
 }
-body[data-theme="spark"] .games-sec button.game-tile .gt-glyph svg{width:27px; height:27px; stroke-width:2.3;}
+body[data-theme="spark"] .games-sec button.game-tile .gt-glyph svg{width:24px; height:24px; stroke-width:2.3;}
 body[data-theme="spark"] .games-sec button.game-tile .gt-title{
   font-weight:700; font-size:calc(14px * var(--fs)); letter-spacing:-.025em; color:var(--ink); overflow-wrap:anywhere;
 }
@@ -12743,6 +12743,12 @@ body[data-theme="spark"] .games-sec button.game-tile.done{
 }
 body[data-theme="spark"] .games-sec button.game-tile:hover{transform:translateY(-2px); border-color:var(--game,var(--tile));}
 body[data-theme="spark"] .games-sec button.game-tile:active{transform:translateY(2px); box-shadow:none;}
+/* A long press reveals more than a single line. Let the record set the
+   tile height while it is showing, without stretching its neighbours. */
+body[data-theme="spark"] .game-grid:has(.gt-flipped){align-items:start;}
+body[data-theme="spark"] .games-sec button.game-tile.gt-flipped{padding:0;}
+body[data-theme="spark"] .games-sec .gt-flipped .gt-face{position:absolute; inset:0;}
+body[data-theme="spark"] .games-sec .gt-flipped .gt-back{position:relative;}
 body[data-theme="spark"] .home-box .hb-k{color:var(--indigo); font-weight:700;}
 body[data-theme="spark"] .home-foot{gap:16px;}
 
@@ -12858,13 +12864,14 @@ body[data-theme="spark"] .grade .gl{font-weight:800; letter-spacing:0; text-tran
 body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
 
 @media (min-width:641px){
+  body[data-theme="spark"] .banners > .home-week{display:none;}
   body[data-theme="spark"] .sr-days .sr-chest{max-width:50px;}
   body[data-theme="spark"] .sr-wk i{border-radius:10px;}
   body[data-theme="spark"] .page:not(.coll-compact) .collection-row{padding-block:15px;}
 }
 @media (max-width:1160px){
   body[data-theme="spark"] .games-sec .game-grid{gap:12px;}
-  body[data-theme="spark"] .games-sec button.game-tile{padding:12px;}
+  body[data-theme="spark"] .games-sec button.game-tile{padding-inline:10px;}
   body[data-theme="spark"] .games-sec button.game-tile .gt-face{gap:9px;}
 }
 @media (max-width:980px){
@@ -12949,12 +12956,17 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   body[data-theme="spark"] .spark-caption{padding:11px 0 11px 12px; gap:1px;}
   body[data-theme="spark"] .spark-caption b{font-size:calc(15px * var(--fs));}
   body[data-theme="spark"] .games-sec .games-head{display:block;}
-  body[data-theme="spark"] .games-sec button.game-tile .gt-face{flex-direction:column; text-align:center; justify-content:center;}
-  body[data-theme="spark"] .games-sec button.game-tile .gt-body{flex:none;}
+  body[data-theme="spark"] .games-sec button.game-tile{min-height:60px; padding:8px 10px; border-radius:14px;}
+  body[data-theme="spark"] .games-sec button.game-tile .gt-face{
+    flex-direction:row; text-align:left; justify-content:flex-start; gap:8px; height:auto;
+  }
+  body[data-theme="spark"] .games-sec button.game-tile .gt-body{flex:1; justify-content:flex-start; gap:2px 6px;}
+  body[data-theme="spark"] .games-sec button.game-tile .gt-glyph{width:34px; height:34px; border-radius:10px;}
+  body[data-theme="spark"] .games-sec button.game-tile .gt-glyph svg{width:21px; height:21px;}
+  body[data-theme="spark"] .games-sec button.game-tile .gt-title{font-size:calc(13px * var(--fs));}
   body[data-theme="spark"] .games-sec .sweep-row{flex:1 1 130px; max-width:225px; gap:6px;}
   body[data-theme="spark"] .games-sec .sr-steps{gap:3px;}
   body[data-theme="spark"] .games-sec .sr-step{height:7px;}
-  body[data-theme="spark"] .games-sec button.game-tile{min-height:112px;}
   body[data-theme="spark"] .page .collection-group > .group-head{padding-block:9px;}
   body[data-theme="spark"] .page .collection .collection-row > .collection-deco{border:0; background:var(--coll-bg,var(--indigo));}
   body[data-theme="spark"] .coll-tabrow{align-items:flex-start; margin-bottom:15px;}
@@ -13087,37 +13099,45 @@ body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.co
   border:2px solid var(--rule); border-radius:18px; box-shadow:var(--shadow-md);
   background:var(--card);
 }
-/* The subject strip, name, study count and buttons keep their columns when
-   a reader adds a collection or opens the nested list. */
+/* Keep the title, add button and chevron together on the first row.
+   The progress meter shares the second row with Try ten when available. */
 body[data-theme="spark"] .page .collection-group-fold:not(.community-group) .collection.open{grid-column:1/-1;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row{
   --badge:color-mix(in srgb,var(--band) 35%,var(--light));
-  display:grid; grid-template-columns:66px minmax(0,1fr); align-content:center; gap:9px 14px; padding:13px 14px 14px 0;
+  display:grid; grid-template-columns:52px minmax(0,1fr) 36px 36px;
+  align-items:center; gap:5px 8px; padding:8px 10px 10px 0;
 }
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .coll-ic{
-  grid-row:1/3; align-self:stretch; margin-block:-13px -14px; width:auto; height:auto; border-radius:0;
+  grid-area:1/1/3/2; align-self:stretch; margin-block:-8px -10px; width:auto; height:auto; border-radius:0;
   background:radial-gradient(circle at 20% 5%,#ffffff24 0 22%, transparent 22.5%),
     radial-gradient(circle at 94% 95%,#ffffff20 0 31%, transparent 31.5%),linear-gradient(155deg,#ffffff12,#00004032),var(--badge);
   color:white;
 }
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .coll-ic svg{width:36px; height:36px; stroke-width:1.8;}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-main{grid-column:2; align-self:start;}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-title-row{flex-wrap:wrap; gap:4px;}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .coll-ic svg{width:30px; height:30px; stroke-width:1.8;}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row > :is(.collection-main,.collection-actions){display:contents;}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-title-row{
+  grid-area:1/2; flex-wrap:wrap; gap:4px; margin:0;
+}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-title{font:700 calc(15px * var(--fs))/1.28 var(--display); letter-spacing:-.025em;}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-actions{grid-column:2; justify-content:flex-end; align-self:end;}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-actions > :is(.collection-add,.chev){
+  grid-row:1; width:36px; height:36px;
+}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-actions > :last-child{grid-column:4;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-try{
-  display:block; margin-right:auto; background:var(--ice); color:var(--ocean);
-  padding:8px 15px; font-size:calc(12px * var(--fs)); line-height:1.4;
+  grid-area:2/3/3/5; display:block; background:var(--ice); color:var(--ocean);
+  margin:0; padding:5px 4px; font-size:calc(12px * var(--fs)); line-height:1.4;
 }
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-try:hover{background:var(--spark-blue); color:white;}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp{display:flex;}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp{display:flex; grid-area:2/2/3/-1;}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-try) .xp{grid-column-end:3;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .xp-head{flex-wrap:wrap; gap:0 4px;}
 /* The progress line starts under the count, clear of the coloured icon strip. */
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row > .collection-deco{display:none;}
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not([data-pct="0.00"]) .xp-track{
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp-track{
   display:block; height:5px; background:var(--study-track,var(--rule)); border:none; margin-top:5px;
 }
-body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not(.prog-done) .xp-fill{min-width:3px; background:var(--badge);}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not(.prog-done) .xp-fill{background:var(--badge);}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not([data-pct="0.00"]) .xp-fill{min-width:3px;}
 body[data-theme="spark"] .page .collection-row .collection-title{overflow-wrap:anywhere; line-height:1.25;}
 /* Only the added card gets a full band. Keep its controls and the
    children below it distinct, including when a collection is expanded. */
@@ -13130,11 +13150,9 @@ body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.co
 }
 @media(max-width:640px){
   body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-list{gap:12px;}
-  body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row{grid-template-columns:56px minmax(0,1fr); gap:8px 12px; padding-right:11px;}
-  body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-actions{gap:8px;}
-  body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-actions button{min-height:36px; min-width:36px;}
-  body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-try{padding-inline:11px;}
-  body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .coll-ic svg{width:30px; height:30px;}
+  body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row{
+    grid-template-columns:46px minmax(0,1fr) 36px 36px; column-gap:7px; padding-right:8px;
+  }
 }
 
 /* Library shelves and the inspector */
