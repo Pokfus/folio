@@ -1499,12 +1499,8 @@ const SETTINGS = {
     await page.waitForTimeout(1500);
     const before = await page.evaluate(() => { try { const r = JSON.parse(sessionStorage.getItem("folio_study_v1")); return { n: r.queue.length, q: r.queue.slice(), id: r.id }; } catch (e) { return null; } });
     check("a fresh session offers the day's allowance", before && before.n === 5, before ? String(before.n) : "none");
-    /* Reveal FIRST: the only Suspend button on the page lives inside the grade bar, which does not exist
-       until the answer is shown — so a click dispatched at `.suspendbtn` on the question side lands on
-       nothing at all, and the queue is then unchanged for the least interesting reason there is. */
-    await page.evaluate(() => { const r = document.querySelector("#reveal-btn"); if (r) r.click(); });
-    await page.waitForTimeout(400);
-    await page.evaluate(() => { const b = document.querySelector(".suspendbtn"); if (b) b.click(); });
+    check("Suspend is available above the question before reveal", await page.locator(".study-bar #suspendBtn").isVisible());
+    await page.click(".study-bar #suspendBtn");
     await page.waitForTimeout(900);
     const after = await page.evaluate(() => { try { const r = JSON.parse(sessionStorage.getItem("folio_study_v1")); return { n: r.queue.length, q: r.queue.slice() }; } catch (e) { return null; } });
     check("suspending a new card leaves the day's count where it was", after && after.n === before.n, after ? before.n + " -> " + after.n : "none");
