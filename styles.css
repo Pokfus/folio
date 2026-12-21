@@ -12711,17 +12711,17 @@ body[data-theme="spark"] .games-sec .sr-count{
 body[data-theme="spark"] .games-sec .sr-steps{gap:5px;}
 body[data-theme="spark"] .games-sec .sr-step{height:10px;}
 /* The same treasure chest runs from the progress bars to the animated reveal. */
-body[data-theme="spark"] .chest-svg{--wood:#B43A25; --lid:#F66336; --trim:#FFCE38;}
+body[data-theme="spark"] .chest-svg{fill:url(#spark-red);}
 body[data-theme="spark"] :is(.lvl-chest,.sweep-chest,.sr-chest){opacity:1;}
 body[data-theme="spark"] :is(.lvl-chest,.sweep-chest,.sr-chest) .lock-svg{
   background:#243653; color:white; padding:2px; width:15px; height:15px;
   stroke-width:3; right:0; bottom:0;
 }
 body[data-theme="spark"] :is(.lvl-chest,.sweep-chest,.sr-chest).ready .chest-svg{
-  --wood:#EA6308; --lid:#FFB413; --trim:#FFF16A; filter:drop-shadow(0 0 4px #FFBB22);
+  filter:drop-shadow(0 0 4px #FFBB22);
 }
 body[data-theme="spark"] :is(.sweep-chest,.sr-chest).claimed .chest-svg{
-  --wood:#008265; --lid:#21CD75; --trim:#99FFB5; stroke:#095743;
+  fill:url(#spark-green);
 }
 body[data-theme="spark"] .games-sec .game-grid{grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px;}
 body[data-theme="spark"] .games-sec button.game-tile{
