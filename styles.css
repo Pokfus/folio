@@ -12803,6 +12803,17 @@ body[data-theme="spark"] .review-group .active-deck .dk-counts{
 body[data-theme="spark"].night .review-group .active-deck.dk-att{
   --studied:#1D5481; --learned:#086B5B;
 }
+/* Keep both progress widths visible in green when today's piles are empty. */
+body[data-theme="spark"] .review-group .active-decks .active-deck.dk-done:not(.dk-won,.dk-into,.dk-pending){
+  --dk-accent:#19D879;
+  --studied:color-mix(in srgb,var(--dk-accent) 48%,var(--card));
+  --learned:color-mix(in srgb,var(--dk-accent) 75%,var(--card));
+  background:#AFF8CC;
+  border-color:var(--dk-accent);
+}
+body[data-theme="spark"].night .review-group .active-decks .active-deck.dk-done:not(.dk-won,.dk-into,.dk-pending){
+  background:#06452A; --studied:#095938; --learned:#086B42;
+}
 body[data-theme="spark"] .review-group .active-deck .dk-prog .fill{background:var(--studied);}
 body[data-theme="spark"] .review-group .active-deck .dk-prog .fill-l{background:var(--learned);}
 body[data-theme="spark"] .review-group .active-deck .dk-prog.prog-done .fill-l{background:var(--mastered);}
