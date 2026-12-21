@@ -10251,6 +10251,11 @@ body.night .games-sec .game-tile.done, body.night .games-sec .game-tile.won{
 /* the term box wears the Suggested reading box's template (2026-11-19, on request): `.hb-book` / `.hb-body` / `.hb-next`,
    the picture standing where the book's spine does, at the spine's height */
 .ht-img{width:62px; height:62px; flex:none; object-fit:cover; border-radius:4px 7px 7px 4px; background:var(--paper-2); box-shadow:var(--shadow-md);}
+/* Only desktop shows the reading, term and history boxes. */
+@media (max-width:1024px){
+  .home-two > .home-term, .home-two > .home-reading, .home-box.home-otd{display:none;}
+  .home-two{display:contents;}
+}
 /* a tablet: the same three cells, the middle one a little narrower and the type a step smaller, so 641–1024px holds them */
 @media (min-width:641px) and (max-width:1024px){
   .home-trio{grid-template-columns:1fr 1.2fr 1fr; gap:12px;}
@@ -10521,19 +10526,16 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
   .games-sec .games-head, .games-sec .games-archive-link{display:none;}
   .games-sec .game-grid{grid-template-columns:repeat(2, minmax(0, 1fr));}
   /* the tiles' own look on a phone, theme by theme, is the PHONE GAME TILES block at the end of this file */
-  .home-two{grid-template-columns:1fr;}
   /* THE TODAY / THIS WEEK BOX SITS BETWEEN THE ACTIVE COLLECTIONS AND THE MINIGAMES on a phone (Oct 2026, on request): `.home-two` stops being a box
      of its own so its two children join `.banners`' flex column and `order` can place them — the week box first (order 1, after everything
      at the default 0), then the games, then Continue reading and the foot, which keep their old place at the end. */
-  .home-two{display:contents;}
-  .home-trio{display:none;}   /* the Term of the day stays on a phone too, directly ABOVE Suggested reading since 2026-11-18 (source order in .home-two; below it 2026-11-16) */
+  .home-trio{display:none;}
   .home-two > .home-week{display:flex;}
   .home-two > .home-week{order:1;}
   /* THE MINIGAMES OPEN THE PHONE'S PAGE (2026-12-18, on request): first in `.banners`, so directly under the daily quote and
      above the daily-study banner. The term of the day, Suggested / Continue reading and On this day are not shown on a phone. */
   .games-sec{order:-1;}
   .banners > .rv-week{order:2;}   /* the week ahead: after the week box (it precedes it in the markup) */
-  .home-two > .home-term, .home-two > .home-reading, .home-otd{display:none;}
   .home-foot{order:4;}
   .home-foot{justify-content:center; text-align:center;}
   .home-foot .home-about{text-align:center;}
@@ -12627,8 +12629,13 @@ body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
 body[data-theme="spark"] .page .rv-banner .body{max-width:54%; flex:auto;}
 body[data-theme="spark"] .page .rv-banner .hero-eyebrow{
   display:flex; align-items:center; gap:8px; margin:0 0 8px; color:#FFF;
-  font-size:calc(11px * var(--fs)); font-weight:800; letter-spacing:.13em;
 }
+body[data-theme="spark"] .page .rv-banner .hero-eyebrow,
+body[data-theme="spark"] .games-sec .games-head{
+  font-family:var(--mono); font-size:calc(11px * var(--fs)); font-weight:800;
+  letter-spacing:.13em; text-transform:uppercase;
+}
+body[data-theme="spark"] .games-sec .games-head{color:var(--ink);}
 body[data-theme="spark"] .hero-eyebrow::before{
   content:""; width:20px; height:20px;
   background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffe255'%3E%3Cpath d='M10 2Q11 12 19 13Q11 14 10 24Q9 14 1 13Q9 12 10 2M19 0Q20 5 24 6Q20 7 19 12Q18 7 14 6Q18 5 19 0'/%3E%3C/svg%3E");
@@ -12661,7 +12668,7 @@ body[data-theme="spark"] .page .rv-banner .meta{gap:10px; justify-content:space-
   body[data-theme="spark"] .page .rv-banner:not(.hero) .rv-stack{margin-top:22px;}
 }
 body[data-theme="spark"] .rv-sec-h{margin:32px 0 14px; letter-spacing:0; text-transform:none;}
-body[data-theme="spark"] :is(.rv-sec-h .rv-sec-l,.games-sec .games-head){
+body[data-theme="spark"] .rv-sec-h .rv-sec-l{
   color:var(--ink); margin:0; font:700 calc(21px * var(--fs))/1.35 var(--display);
   text-transform:none; letter-spacing:-.035em;
 }
@@ -12947,7 +12954,7 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .rv-sec-h{margin:24px 0 12px; gap:6px;}
   body[data-theme="spark"] .review-group .active-deck{gap:6px; padding-right:6px;}
   body[data-theme="spark"] .review-group .active-deck .dk-counts{grid-template-columns:repeat(3,25px); gap:2px;}
-  body[data-theme="spark"] :is(.rv-sec-h .rv-sec-l,.games-sec .games-head){font-size:calc(18px * var(--fs));}
+  body[data-theme="spark"] .rv-sec-h .rv-sec-l{font-size:calc(18px * var(--fs));}
   body[data-theme="spark"] .spark-all{font-size:calc(13px * var(--fs)); gap:4px; padding-right:0;}
   body[data-theme="spark"] .spark-samples{grid-template-columns:minmax(0,1fr); gap:10px;}
   body[data-theme="spark"] .spark-sample{grid-template-columns:30% 1fr auto; border-radius:15px; box-shadow:var(--shadow-sm);}

@@ -35,13 +35,15 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2059", released: "2026-12-21T20:49Z" };
+window.FOLIO_VERSION = { v: "1.2060", released: "2026-12-21T20:54Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-21",
     t: "The Spark theme and a new Biology card",
     items: [
+      "In <b>Spark</b>, Daily games uses the same lettering as Daily Study.",
+      "Tablets now hide the reading, Term of the day and On this day boxes on Home, just like phones.",
       "Study buttons now sit together above the deck name and counts, with larger tap targets on phones.",
       "In <b>Spark</b>, book quotes fade to the left in blue, main answer terms use a stronger red and data panels are darker.",
       "Removed the <b>Default 2</b> theme and returned its users to Folio.",
