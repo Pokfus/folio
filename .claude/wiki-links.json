@@ -41997,11 +41997,11 @@
   },
   "eg-064": {
    "answer": "retainer sacrifice",
-   "title": "Human sacrifice",
-   "url": "https://en.wikipedia.org/wiki/Human_sacrifice",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Retainer sacrifice"
+   "title": "Ancient Egyptian retainer sacrifices",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_retainer_sacrifices",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-065": {
    "answer": "mastaba",

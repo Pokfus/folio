@@ -251,7 +251,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Turin King List papyrus (the Museo Egizio's date) | c. 1279 – 1213 BCE | the Museo Egizio's record Cat. 1874 (`eg-054`) |
 | the *Aegyptiaca* written: the Museo Egizio / Moyer | c. 282 – 246 BCE / c. 255 – 240 BCE | `eg-055` |
 | the Early Dynastic Period (conventional) | c. 3000 – 2686 BCE | the Art Institute of Chicago, after Shaw (`eg-056`) |
-| the First Dynasty (conventional) / Aha's accession / Qaa's accession (Dee's model, 68%) | c. 3000 – 2890 BCE / c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Hodgman 2022, after Shaw; Dee and others 2013 (`eg-057`) |
+| the First Dynasty (conventional) / Aha's accession / Qa'a's accession (Dee's model, 68%) | c. 3000 – 2890 BCE / c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Hodgman 2022, after Shaw; Dee and others 2013 (`eg-057`) |
 | Umm el-Qa'ab in use (the German project's figure) | c. 3900 – 2700 BCE | the DAI project page (`eg-063`) |
 | retainer sacrifice: the first and last practising kings' accessions (Dee's model, 68%) | c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Dee and others 2013 (`eg-064`) |
 | the oldest known mastaba (Tell el-Farkha, Ciałowicz) | c. 3200 – 3100 BCE | `eg-065` |
