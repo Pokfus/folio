@@ -117,10 +117,10 @@ Filled batch by batch, from the source each row names.
 | Skhul and Qafzeh | c. 130,000 – 90,000 years ago | Groucutt 2019 (`wh-087`) |
 | main Neanderthal mixing | c. 49,000 – 45,000 years ago | Sümer et al. 2025 (`wh-089`) |
 | Y-chromosomal Adam | c. 300,000 – 200,000 years ago (estimates 208,300 – 338,000) | `wh-091` |
-| Sahul first settled / broke apart | c. 65,000 – 47,000 / c. 9000 years ago | `wh-092` |
+| Sahul first settled / broke apart | by c. 50,000, perhaps 65,000 (long chronology 65,000 – 60,000, short 51,000 – 47,000) / c. 9,000 years ago | `wh-092` |
 | Madjedbebe first occupied | c. 65,000 years ago (disputed) | `wh-093` |
 | Lake Mungo burials | c. 40,000 years ago | `wh-094` |
-| Europe: first arrivals / farmers / steppe migration | c. 45,000 / c. 8,000 / c. 4,500 years ago | `wh-095` |
+| Europe: first arrivals / farmers / steppe migration | more than 45,000 / c. 8,500 (Germany, Hungary, Spain by 8,000 – 7,000) / c. 4,500 years ago | `wh-095` |
 | Mal'ta camps | c. 26,500 – 24,500 years ago | Shichi et al. 2023 (`wh-096`) |
 | last Bering land bridge | c. 35,700 – 11,000 BP | Hoffecker (`wh-097`) |
 | Americas: split from Asia / White Sands footprints / Clovis | c. 36,000 – 24,000 BP / c. 23,000 – 21,000 BP / 13,050 – 12,750 BP | `wh-098`, `wh-100` |
@@ -992,10 +992,10 @@ wh-088: 75,000; 50,000
 wh-089: 49,000; 45,000; 2010
 wh-090: 1984; 2010
 wh-091: 300,000; 200,000
-wh-092: 65,000; 47,000; 9,000
+wh-092: 50,000; 65,000; 9,000
 wh-093: 65,000; 1973; 1989; 2012; 2015
 wh-094: 40,000; 1968; 1974
-wh-095: 45,000; 40,000; 8,000; 7,000; 4,500
+wh-095: 45,000; 40,000; 8,500; 4,500
 wh-096: 26,500; 24,500; 24,000
 wh-097: 35,700; 11,000; 33,000; 1937
 wh-098: 36,000; 24,000; 23,000; 21,000; 13,050; 12,750

@@ -16888,7 +16888,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Out_of_Africa_I": "c. 1.95 – 1 Mya",
 "Paleolithic_music": "Swabian flutes: c. 43,000 – 35,000 years ago",
 "Ancient_DNA": "First recovered: 1984",
-"Sahul": "c. 65,000 – 47,000 years ago",
+"Sahul": "by c. 50,000 years ago, perhaps 65,000",
 "Peopling_of_Europe": "First arrivals c. 45,000 BP",
 "Star_Carr": "In use c. 9300 – 8500 BCE",
 "Natufian_culture": "c. 15,000 – 11,700 BP",
