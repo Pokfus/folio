@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T23:09Z",
+ "generated": "2026-12-21T23:17Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10508,
-  "redirect-broader": 973,
+  "ok": 10510,
+  "redirect-broader": 972,
   "redirect-variant": 563,
   "section-redirect": 207,
-  "none": 1215,
+  "none": 1214,
   "disambig-resolved": 118,
   "disambiguation": 134,
   "list-page": 5,
@@ -42114,18 +42114,11 @@
    ]
   },
   "eg-078": {
-   "answer": "jar sealing",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Early Dynastic Period of Egypt",
-    "Narmer",
-    "Egypt–Mesopotamia relations",
-    "Mausoleum at Halicarnassus",
-    "Baghdad Battery"
-   ]
+   "answer": "cylinder seal",
+   "title": "Cylinder seal",
+   "url": "https://en.wikipedia.org/wiki/Cylinder_seal",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-079": {
    "answer": "nome",

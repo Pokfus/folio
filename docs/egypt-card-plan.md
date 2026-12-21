@@ -68,7 +68,8 @@ Each was changed here in the same commit as the card that changed it.
 `eg-028` is now *The Naqada culture*;
 `eg-046` is now *Egyptian hieroglyphs*;
 `eg-052` is now *The unification of Egypt*;
-`eg-070` is now *Memphis*. The older notes below record why each was once steered away.
+`eg-070` is now *Memphis*;
+`eg-078` is now *Cylinder seals*. The older notes below record why each was once steered away.
 `eg-021` stays *Barley*, because `eg-873` teaches emmer.
 
 **`eg-001` Ancient Egypt → Kemet, the Black Land (taken back, above).** `Ancient_Egypt` has been a cited glossary term since
@@ -722,7 +723,7 @@ safe.
     eg-075  Pschent, the Double Crown
     eg-076  Sed festival
     eg-077  The Following of Horus
-    eg-078  Jar sealings
+    eg-078  Cylinder seals
     eg-079  Nome
     eg-080  Egyptian stone vessels
     eg-081  Tell el-Farkha and its ivories

@@ -202,7 +202,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-046 Egyptian hieroglyphs → Tomb U-j (wh-206) — one of, with eg-892 Ptolemaic hieroglyphs — **rewritten to Egyptian hieroglyphs, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-052 unification → Menes (wh-205) — **rewritten to unification of Egypt, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-070 Memphis → Inebu-hedj (gr-719) — **rewritten to Memphis, Dec 2026** (`docs/full-audits/eg-001-100.md`)
-- eg-078 cylinder seal → jar sealing (wh-176)
+- eg-078 cylinder seal → jar sealing (wh-176) — **rewritten to cylinder seal, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-091 Old Kingdom → Egyptian pyramids (wh-210)
 - eg-094 Step Pyramid → serdab (wh-211)
 - eg-104 Great Pyramid → Hemiunu (wh-212)

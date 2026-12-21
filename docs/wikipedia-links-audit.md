@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10508 | the title is the article |
+| `ok` | 10510 | the title is the article |
 | `redirect-variant` | 563 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 973 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 972 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 134 | only a disambiguation page; no link could be chosen |
-| `none` | 1215 | nothing matched; no link |
+| `none` | 1214 | nothing matched; no link |
 
-**12180 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12181 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (973)
+## Redirected to a differently named article — check each (972)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -167,7 +167,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `eg-004` **Two Lands** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Two Lands`)
 - `eg-052` **unification of Egypt** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Unification of Egypt`)
 - `eg-063` **Umm el-Qa'ab** → [Umm El Qa'ab](https://en.wikipedia.org/wiki/Umm_El_Qa'ab) (from `Umm el-Qa'ab`)
-- `eg-064` **retainer sacrifice** → [Human sacrifice](https://en.wikipedia.org/wiki/Human_sacrifice) (from `Retainer sacrifice`)
 - `eg-068` **Peribsen** → [Seth-Peribsen](https://en.wikipedia.org/wiki/Seth-Peribsen) (from `Peribsen`)
 - `eg-069` **Shunet el-Zebib** → [Shunet El Zebib](https://en.wikipedia.org/wiki/Shunet_El_Zebib) (from `Shunet el-Zebib`)
 - `eg-072` **royal titulary** → [Ancient Egyptian royal titulary](https://en.wikipedia.org/wiki/Ancient_Egyptian_royal_titulary) (from `Royal titulary`)
@@ -1518,7 +1517,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1215)
+## No article found (1214)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1723,7 +1722,6 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `eg-049` **ceremonial palette** — search suggests `Cosmetic palette`, `Narmer Palette`, `Battlefield Palette`, `Serpopard`, `List of ancient Egyptian palettes`
 - `eg-071` **Sema-tawy** — search suggests `Upper and Lower Egypt`, `Horus`, `Alexandria`, `List of Egyptian hieroglyphs`, `Teti`
 - `eg-077` **Following of Horus** — search suggests `Gods of Egypt (film)`, `Horus Sa`, `Djoser`, `Horus Bird (pharaoh)`, `Set (deity)`
-- `eg-078` **jar sealing** — search suggests `Early Dynastic Period of Egypt`, `Narmer`, `Egypt–Mesopotamia relations`, `Mausoleum at Halicarnassus`, `Baghdad Battery`
 - `eg-080` **Egyptian stone vessels** — search suggests `Stone vessels in ancient Egypt`, `First Dynasty of Egypt`, `Egyptian faience`, `Prehistoric Egypt`, `Ancient Egyptian technology`
 - `eg-113` **Heit el-Ghurab** — search suggests `Fourth Dynasty of Egypt`, `Memphite Necropolis`, `Great Pyramid of Giza`, `List of Egyptian pyramidia`, `Kanefer`
 - `eg-264` **Seated Statue of Hatshepsut** — search suggests `Mortuary temple of Hatshepsut`, `Merytre-Hatshepsut`, `Thebes, Egypt`, `Grand Egyptian Museum`, `Deir el-Bahari`

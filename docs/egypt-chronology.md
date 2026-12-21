@@ -261,7 +261,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | a second royal title first shown, and the double crown pictured (labels of King Den, the catalogue's date) | c. 2950 BCE | the Oriental Institute catalogue (`eg-072`, `eg-075`) |
 | the serekh first attested (Naqada IIIa–b) / late serekh amulets | c. 3200 – 3050 BCE / 525 – 30 BCE | Campagno, after Bard; the Met (`eg-073`) |
 | the Horus name first attested (Naqada IIIa–b) | c. 3200 – 3050 BCE | Campagno (`eg-074`) |
-| jar sealings: the earliest (Tomb U-j) / legible (Iry-Hor) | c. 3320 BCE / c. 3200 BCE | MacArthur (`eg-078`) |
+| the cylinder seal reaches Egypt / the first impressions there (Tomb U-j) / legible signs (Iry-Hor) | c. 3500 – 3300 BCE / c. 3320 BCE / c. 3200 BCE | MacArthur (`eg-078`) |
 | an early stone vessel (a Naqada I basalt jar) | c. 4000 – 3800 BCE | a catalogue entry in *Before the Pyramids* (`eg-080`) |
 | Tell el-Farkha occupied / at its height | c. 3700 – 2600 BCE / c. 3200 – 2950 BCE | Ciałowicz 2010, 2011 (`eg-081`) |
 | the Palermo Stone carved (the Fifth Dynasty, conventional) | c. 2494 – 2345 BCE | the Art Institute of Chicago, after Shaw (`eg-082`) |
@@ -388,7 +388,7 @@ eg-070: 3100; 2100
 eg-072: 2950
 eg-073: 3200; 3050
 eg-074: 3200; 3050
-eg-078: 3320; 3200
+eg-078: 3500; 3300
 eg-080: 4000; 3800
 eg-081: 3700; 2600; 3200; 2950
 eg-082: 2494; 2345
