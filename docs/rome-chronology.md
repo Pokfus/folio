@@ -168,10 +168,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | senate refilled by Brutus | 509 BCE (tradition) | `rm-082` |
 | consulship opened to plebeians / first secession / the Hortensian law | 367 BCE / 494 BCE / 287 BCE | `rm-083`, `rm-084` |
 | Twelve Tables | 451 – 450 BCE (tradition) | `rm-085` |
-| pomerium extended by Claudius / by Vespasian and Titus / re-marked by Hadrian | 49 CE / 75 CE / 121 CE (boundary stones, EDR105763, EDR032555) | `rm-087` |
-| Forum basin filled / tribal assembly moves into the Forum / earthquake / cleared from | c. 650 – 600 BCE / 145 BCE / 847 CE / 1803 | `rm-088` |
+| pomerium extended by Claudius / by Vespasian and Titus / re-marked by Hadrian | 49 CE / 75 CE / 121 CE (boundary stones; Platner–Ashby; Lyasse 2005; Augustus's extension is doubted) | `rm-087` |
+| Forum basin filled / Basilica Aemilia begun / tribal assembly moves into the Forum / column of Phocas / earthquake / cleared from | c. 650 – 600 BCE / 179 BCE / 145 BCE / 608 CE / 847 CE / 1803 | `rm-088` |
 | Lapis Niger inscription / also dated / found | c. 580 – 550 BCE (BMCR 2026.09.26) / c. 500 BCE / 1899 | `rm-089` |
-| the annales maximi edited in 80 books | c. 130 – 120 BCE (Mommsen, Forsythe; Frier and Drews differ) | `rm-090` |
+| the annales maximi: oldest datable entry (a solar eclipse) / boards end under Publius Mucius Scaevola, chief pontiff | c. 400 BCE (Cicero, Rep. 1.25) / 130 – c. 115 BCE (Rodríguez Mayorgas 2007); the 80-book edition is undated (c. 130 – 120 BCE on the older view) | `rm-090` |
 | the Republic | 509 BCE (tradition) – 27 BCE (a convention: the senate names Octavian Augustus) | `rm-091` |
 | consuls take office on 1 January | from 153 BCE | `rm-092`. **"Named consuls from 305 BCE"** was AUC 305 (= 449 BCE) in Zonaras 7.19 misread as a BCE year; gone |
 | Fasti Capitolini: last entry / found | 13 CE / 1546 – 1547 (Rose 2005: 1546; Ramsay: 1547) | `rm-093` |
@@ -1089,9 +1089,9 @@ rm-083: 753; 717; 367
 rm-084: 753; 717; 494; 287
 rm-085: 451; 450
 rm-087: 753; 49; 75
-rm-088: 650; 600; 847; 1803
+rm-088: 650; 600; 608
 rm-089: 580; 550; 1899
-rm-090: 130; 120
+rm-090: 400; 130; 115
 rm-091: 509; 27
 rm-092: 509; 153
 rm-093: 509; 13; 1547
