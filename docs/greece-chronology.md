@@ -106,7 +106,7 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Grave Circle B | c. 1650 – 1550 BCE | Rutter, Lesson 16; the ministry's c. 1700 BCE for the first rulers is no longer followed (`gr-058`, `gr-061`) |
 | Grave Circle A | burials c. 1600 – 1500 BCE; refurbished c. 1250 BCE | Rutter, Lesson 16; Odysseus: taken inside the new wall of LH IIIB1 with the Lion Gate and "refurbished and used for ancestral cults" (`gr-060`) |
 | Mycenae | first rulers c. 1650 BCE; palace and walls c. 1350 – 1200 BCE; Lion Gate c. 1250 BCE; taken and partly dismantled by Argos 468 BCE | Rutter, Lesson 16, for Circle B; the University of Athens and Mycenae Excavations for the walls; Diodorus 11.65 for the sack, and Kvapil (BMCR 2014.06.40) for a wall only partly pulled down (`gr-058`, `gr-059`) |
-| Tholos tombs at Mycenae | c. 1525 – 1275 BCE; great new tholoi end by c. 1250 BCE | Rutter, Lesson 19 ("ca. 1525 to 1300/1275"); Galanakis 2021, p. 599 (`gr-064`) |
+| Tholos tombs | first built c. 1700 – 1600 BCE in Messenia; at Mycenae c. 1525 – 1275 BCE; the last great ones by c. 1250 BCE | Zavadil 2021 for Koryphasion (MH III); Rutter, Lesson 19 ("ca. 1525 to 1300/1275"); Galanakis 2021, p. 599 (`gr-064`) |
 | Treasury of Atreus | c. 1350 – 1250 BCE (disputed) | the ministry (Psychogiou) says ca. 1250 BC; the Athens museum dates a façade epistyle ca. 1350 BC; Rutter puts the group in LH IIIB. `gr-065` gives the range and says whose each end is |
 | Heinrich Schliemann | born 6 January 1822; Hisarlik from April 1870; Mycenae 1876; died 26 December 1890 | Calder 1972 and *Ilios* for the birth; *Ilios* p. 20 for Hisarlik; Schuchhardt p. 16 n. for the death at Naples (`gr-057`) |
 | Cyclopean walls of the Argolid | c. 1350 – 1200 BCE; last great circuits c. 1250 BCE | Odysseus (Mycenae, history tab): first Cyclopean wall c. 1350 BC; Rutter, Lesson 21: earliest systems later LH IIIA, the final ones "ca. 1250 B.C."; Odysseus (Tiryns): begun in the 14th century, finished at the end of the 13th (`gr-066`, `gr-067`) |
@@ -1323,11 +1323,11 @@ gr-057: 1822; 1873; 1876; 1890
 gr-058: 1650; 1500; 1350; 1200; 468
 gr-059: 1250
 gr-060: 1600; 1500; 1876; 1877
-gr-061: 1650; 1550; 1700; 1952; 1955
+gr-061: 1650; 1550
 gr-062: 1600; 1500; 1876
 gr-063: 1650; 1500
-gr-064: 1525; 1275; 1250
-gr-065: 1350; 1250; 1878
+gr-064: 1700; 1600; 1525; 1275; 1250
+gr-065: 1350; 1250
 gr-066: 1350; 1200; 1250
 gr-067: 1200; 1884; 1885
 gr-068: 1200; 1180; 1939
