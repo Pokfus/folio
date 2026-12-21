@@ -110,8 +110,8 @@ Filled batch by batch, from the source each row names.
 | Altamira painting | from at least 35,550 (uranium-series minimum, one red sign) to c. 15,200 BP (radiocarbon on charcoal, Magdalenian) | `wh-078` |
 | Swabian flutes / Marsoulas shell horn | c. 43,000 – 35,000 / c. 18,000 years ago | `wh-080` |
 | spear-thrower: earliest trace / oldest hooks | c. 31,000 / c. 20,000 years ago | `wh-081` |
-| bow and arrow: earliest claim / oldest arrows (Stellmoor) | c. 64,000 years ago / 12,200 – 11,400 BP | `wh-082` |
-| woolly mammoth: arose / gone on the mainland / last on Wrangel | c. 800,000 – 600,000 / c. 10,000 / c. 4,000 years ago | `wh-084` |
+| bow and arrow: earliest claim / oldest arrows (Stellmoor) | c. 80,000 (Obi-Rakhmat, 2025, one team's claim) – 64,000 years ago (Sibudu) / 12,200 – 11,400 BP | `wh-082` |
+| woolly mammoth: arose / gone on the mainland / last on Wrangel | c. 800,000 – 600,000 / c. 10,000 / c. 4,000 years ago; Saint Paul Island c. 5,600 | `wh-084` |
 | Quaternary extinctions, main losses | c. 50,000 – 10,000 years ago | Koch and Barnosky (`wh-085`) |
 | main dispersal out of Africa | c. 60,000 years ago | `wh-086` |
 | Skhul and Qafzeh | c. 130,000 – 90,000 years ago | Groucutt 2019 (`wh-087`) |
@@ -982,7 +982,7 @@ wh-077: 21,500; 21,000; 1940
 wh-078: 35,550; 15,200; 1879
 wh-080: 43,000; 35,000; 18,000; 2008
 wh-081: 31,000; 20,000
-wh-082: 64,000; 54,000; 12,200; 11,400
+wh-082: 80,000; 64,000; 54,000; 12,200; 11,400
 wh-083: 71,000
 wh-084: 800,000; 600,000; 10,000; 4,000
 wh-085: 50,000; 10,000
