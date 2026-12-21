@@ -295,13 +295,12 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | Yao's accession in the later traditional chronology (protected line) | 2357 BCE | Bodde; Mayers (`cnh-010`) |
 | the *Shanhaijing*: no single date — its oldest parts c. 400 – 300 BCE in one account; existing by c. 100 BCE | c. 400 – 300 BCE / c. 100 BCE | Dorofeeva-Lichtmann; the BEFEO account (`cnh-017`, `cnh-019`, `cnh-020`) |
 | the Bin Gong xu cast (the earliest mention of Yu and the flood) | c. 900 – 800 BCE | Cook 2013; Chen 2019 (`cnh-012`, `cnh-013`) |
-| Chang'e first told in full (the *Huainanzi*) | 139 BCE | `cnh-015` |
-| the Queen Mother: the *Zhuangzi* / the mass cult / Han grave art | c. 400 – 300 BCE / 3 BCE / 206 BCE – 220 CE | `cnh-020` |
-| Kunlun: first attested / Han accounts | c. 400 – 300 BCE / 206 BCE – 220 CE | `cnh-019` |
+| Chang'e: the oldest version (the Wangjiatai *Guicang* slips) / told in the *Huainanzi* | c. 250 BCE / 139 BCE | `cnh-015` |
+| the Queen Mother: the *Zhuangzi* / the mass cult / paired with the King Father of the East | c. 400 – 300 BCE / 3 BCE / middle of the 2nd century CE | Suhadolnik 2015 (`cnh-020`) |
+| Kunlun: written of as the source of the Yellow River / hills near Khotan given the name | c. 300 – 100 BCE / under Emperor Wu, 141 – 87 BCE | Dorofeeva-Lichtmann 2012; Hirth 1917 (`cnh-019`) |
 | Shun's accession in the great annals' system (protected line) / the *Bamboo Annals*' | 2255 BCE / 2042 BCE | `cnh-011` |
 | the Xia opens in the received systems (protected line) | 2205 BCE / 1989 BCE | `cnh-012` |
-| Houyi placed under Ku / under Taikang (protected line) | 2436 BCE / 2188 BCE | Giles (`cnh-014`) |
-| Kuafu placed in the Yellow Emperor's age (protected line) | c. 2697 BCE | Mayers (`cnh-016`) |
+| Kuafu recorded in the *Shanhaijing* | c. 100 BCE | Dorofeeva-Lichtmann 1995 (`cnh-016`); a year in the Yellow Emperor's age is no longer given |
 | Penglai first attested (the *Shiji* finished) | c. 91 BCE | Mayers (`cnh-021`) |
 | the Eight Immortals grouped: the Yuan / also dated, the late Southern Song | 1271 – 1368 / c. 1250 – 1279 | Hu Yinglin, via the sources of `cnh-022` |
 | the Xishuipo clamshell dragon | c. 6,400 years ago | `cnh-023` |
@@ -1148,27 +1147,29 @@ figure that is on the date line is pinned. **A protected card is pinned to its l
 records what the other thread wrote, so a draft that drops one of its figures from the line is caught.
 
 ```chronology-pins
+cnh-001: 900; 800; 200; 300
+cnh-007: 2697; 357; 100
 cnh-837: 604
 cnh-834: 372; 289
 cnh-963: 310; 616; 1103; 1734
 cnh-002: 221
 cnh-003: 200; 300
-cnh-004: 139; 220; 316; 435
-cnh-005: 3322; 2852; 500; 100
-cnh-006: 2737; 500; 100; 25; 220
-cnh-008: 2700; 2600
+cnh-004: 139
+cnh-005: 2852; 3322; 500; 100
+cnh-006: 2737; 500; 100; 25; 220; 365
+cnh-008: 2700; 2600; 135
 cnh-009: 100
-cnh-010: 2357
-cnh-011: 2255
-cnh-012: 2205; 1989
-cnh-014: 2436; 2188
+cnh-010: 2357; 2413; 2145
+cnh-011: 2255; 2042
+cnh-012: 2205; 1989; 900; 800
+cnh-014: 139
 cnh-013: 900; 800
-cnh-015: 139
-cnh-016: 2697
+cnh-015: 250; 139; 2007
+cnh-016: 100
 cnh-017: 100
 cnh-018: 139
-cnh-019: 400; 300; 206; 220
-cnh-020: 400; 300; 3; 206; 220
+cnh-019: 300; 100; 141; 87
+cnh-020: 400; 300
 cnh-021: 91
 cnh-022: 1271; 1368; 1250; 1279
 cnh-023: 6,400
