@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"68828f1dfdb1dfbc","counts":{"terms":1813,"points":1577,"countries":236,"windows":2912,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a144051bdb836e8d","counts":{"terms":1816,"points":1580,"countries":236,"windows":2915,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -187,6 +187,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"68828f1dfdb1dfbc","counts":
 "Bhutan":"adm0:btn",
 "Big_Bend_National_Park":"reg:1730072117",
 "Bihar":"adm1:ind:in-br",
+"Bir_Kiseiba":"pl:q28162746",
 "Birobidzhan":"pl:q7769",
 "Bishkek":"city:1159150813",
 "Bissau":"city:1159150803",
@@ -499,6 +500,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"68828f1dfdb1dfbc","counts":
 "Ganges":"river:1159122643",
 "Gansu":"adm1:chn:cn-gs",
 "Gatchina":"pl:q7436",
+"Gebel_Ramlah":"pl:q85762876",
 "Gebelein":"pl:q1496830",
 "Gela":"pl:q39971",
 "Geneva":"city:1159151505",
@@ -1722,6 +1724,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"68828f1dfdb1dfbc","counts":
 "Wadi_Allaqi":"pl:q2575777",
 "Wadi_Halfa":"pl:q740865",
 "Wadi_Hammamat":"pl:q1479250",
+"Wadi_Kubbaniya":"pl:q109535880",
 "Wadi_Maghareh":"pl:q1548813",
 "Wakamiya_Ōji":"pl:q7960797",
 "Wakayama_(city)":"city:1159141303",
@@ -2113,6 +2116,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"68828f1dfdb1dfbc","counts":
 "Big_Bend_National_Park":[-103.738,30.15,"region",0,0,0],
 "Bigeh":[32.885,24.021,"coord",0,0,0],
 "Bihar":[85.613,25.68,"admin1","adm1:ind:in-br",0,15.29,83.323,24.302,88.304,27.517],
+"Bir_Kiseiba":[29.917,22.683,"site",0,0,0],
 "Birobidzhan":[132.933,48.783,"town",0,0,0],
 "Bishkek":[74.583,42.875,"capital",0,0,0],
 "Bissau":[-15.598,11.865,"capital",0,0,0],
@@ -2585,6 +2589,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"68828f1dfdb1dfbc","counts":
 "Garden_of_Epicurus":[23.728,37.984,"coord",0,0,0],
 "Gatchina":[30.123,59.568,"city",0,0,0],
 "Gaya_Tumuli":[128.269,35.73,"coord",0,0,0],
+"Gebel_Ramlah":[30.505,22.71,"site",0,0,0],
 "Gebel_el-Silsila":[32.933,24.633,"coord",0,0,0],
 "Gebelein":[32.483,25.483,"site",0,0,0],
 "Gedrosia":[62.5,26.5,"coord",0,0,0],
@@ -4581,6 +4586,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"68828f1dfdb1dfbc","counts":
 "Wadi_Allaqi":[34,22.5,"river",0,0,0],
 "Wadi_Halfa":[31.378,21.793,"city",0,0,0],
 "Wadi_Hammamat":[33.564,25.982,"site",0,0,0],
+"Wadi_Kubbaniya":[32.785,24.093,"site",0,0,0],
 "Wadi_Maghareh":[33.45,29.033,"site",0,0,0],
 "Wadi_el-Hudi":[33.131,23.962,"coord",0,0,0],
 "Waegwan_(enclave)":[129.075,35.18,"coord",0,0,0],
