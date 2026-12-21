@@ -1658,7 +1658,26 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
    STUDY / FLASHCARD  (mirrors the source collection card CSS)
    ============================================================ */
 .study-shell{max-width:720px; margin:0 auto;}
-.study-bar{display:flex; align-items:center; gap:14px; margin-bottom:20px; flex-wrap:wrap;}
+.study-bar{display:flex; align-items:center; gap:10px 14px; margin-bottom:20px; flex-wrap:wrap;}
+.study-actions{display:flex; flex:0 0 100%; gap:8px; flex-wrap:wrap;}
+.study-actions .backbtn{flex:1 0 auto; justify-content:center; min-height:40px; margin:0; padding-inline:8px;}
+@media(max-width:800px){
+  .study-actions{gap:5px;}
+  .study-actions .backbtn{
+    flex-direction:column; gap:4px; padding:6px 3px; min-width:44px; min-height:48px;
+    font-size:calc(11px * var(--fs)); letter-spacing:0;
+  }
+  .study-actions .backbtn svg{width:16px; height:16px;}
+  .study-bar .cram-badge{margin-right:auto;}
+}
+@media(max-width:640px){
+  /* The floating Edit button occupies the top-right corner on editable cards. */
+  body:has(.admin-edit-fab) .study-bar{padding-top:40px;}
+}
+@media(max-width:374px){
+  /* With Undo and Suspend, use two rows of three on narrow phones. */
+  body:not(.grading) .study-actions:has(.undobtn):has(.suspendbtn) .backbtn{flex-basis:26%;}
+}
 .backbtn{
   appearance:none; border:1px solid var(--rule); background:var(--card); cursor:pointer;
   font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft);
@@ -1676,7 +1695,7 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
    the end of the line, hence `min-width:0` and the ellipsis. The counts keep their own place because they
    are `flex:none` in the row, and this is the only part of the bar with a shorter form. */
 .study-where{font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
-  min-width:0; flex:0 1 auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+  min-width:0; flex:1 1 0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
 .counts{margin-left:auto; display:flex; gap:14px; align-items:center;}
 /* CRAM (Nov 2026): the study bar says, for the whole run, that these grades schedule nothing (startCram).
    Ochre rather than indigo, so it reads as a state of the session and not as one more button. */
@@ -6555,7 +6574,7 @@ button.game-tile .gt-glyph{opacity:.14;}
   .wb-tools.on-atlas{right:62px; bottom:calc(var(--tabbar-h) + var(--timebar-h) + 10px);}
   .collection-row{padding:18px 16px; gap:14px;}
   .collection-title{font-size:calc(20px * var(--fs));}
-  .counts{width:100%; margin-left:0; margin-top:4px;}
+  .counts:has(.crit-row){width:100%; margin-left:0;}
   body{--crit-slot:bar;}
   .dp-name{width:120px;}
   .profile{flex-direction:column; text-align:center;}
@@ -13250,6 +13269,11 @@ body[data-theme="spark"] .study-card .answer{
   --card:var(--folio-card); --ink-soft:var(--folio-ink-soft);
 }
 body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
+body[data-theme="spark"] .study-card .answer .val{color:var(--fern);}
+body[data-theme="spark"] .study-card .ans-side{background:#00000014;}
+body[data-theme="spark"] .study-card .card-quote{
+  background:linear-gradient(to left,var(--ice),transparent); border-inline-start-color:var(--ocean);
+}
 body.night .study-card .answer{
   --zh:#FFD4DE; --indigo:#D1E6FF; --ink-soft:#E0ECFF; --ink-faint:#D1E6FF;
 }
