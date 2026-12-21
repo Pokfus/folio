@@ -2081,6 +2081,7 @@ body.no-tts .ans-cn .ac-say{display:none;}
   position:relative; margin:2px 0 16px; border-radius:10px; overflow:hidden;
   border:1px solid var(--rule); background:var(--paper-2); box-shadow:var(--shadow-sm);
 }
+.study-card .map-card{box-shadow:none;}
 .mc-canvas{
   display:block; width:100%; height:clamp(210px, 42vh, 340px);
   touch-action:none; cursor:grab; background:var(--paper-2);
