@@ -734,9 +734,26 @@
     "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
     "rm-979": ["Romani_people"], "rm-987": ["Romani_people"], "rm-997": ["Hikeshi"], "rm-1000": ["Hispania"],
   };
+  /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
+     reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
+     state of New York → the city, a "white house" → White_House, a "council" of a Native nation → Council). */
+  const GLOSS_OFF_CARD_US = {
+    "us-001": ["Latin"], "us-003": ["American_bison"], "us-009": ["Savanna"], "us-011": ["New_York_City"],
+    "us-016": ["Pilgrims_(Plymouth_Colony)"], "us-019": ["Council"], "us-021": ["Chōnin", "Wooden_wall_oracle"],
+    "us-025": ["United_States_House_of_Representatives"], "us-026": ["White_House"], "us-027": ["United_States_House_of_Representatives"],
+    "us-029": ["Santo_Domingo"], "us-031": ["Sangmin", "United_States_House_of_Representatives", "Great_Britain"], "us-032": ["Copper"],
+    "us-034": ["European_rabbit"], "us-036": ["Council"], "us-037": ["Council"],
+    "us-038": ["Ottawa", "Rice", "Powhatan_(Native_American_leader)"], "us-046": ["Council"], "us-048": ["Council", "Cheyenne"],
+    "us-052": ["Hector"], "us-053": ["Turkey", "New_York_City", "Council"], "us-054": ["New_York_City", "Council"], "us-055": ["Chōnin"],
+    "us-056": ["Moravia", "New_York_City"], "us-058": ["San_Juan"], "us-061": ["Ape"], "us-063": ["Savanna"], "us-064": ["Bern"],
+    "us-066": ["Augusta"], "us-067": ["Caesars_British_expeditions", "Marquis_de_Lafayette", "Augustus"], "us-069": ["New_York_City"],
+    "us-070": ["New_York_City", "Wyoming"], "us-071": ["New_York_City", "Wyoming"], "us-073": ["Council"], "us-074": ["Council"],
+    "us-076": ["European_rabbit"], "us-087": ["New_York_City"], "us-095": ["New_York_City"],
+  };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const sh = (id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] ? (GLOSS_OFF_CARD[id] || []).concat(GLOSS_OFF_CARD_GR[id] || [], GLOSS_OFF_CARD_RM[id] || []) : GLOSS_OFF_CARD[id])) || [];
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id]);
+    const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
   function setGlossOff(id, key, off) {

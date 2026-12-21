@@ -35715,7 +35715,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Wounded_Knee_Massacre": ["Massacre at Wounded Knee","Battle of Wounded Knee"],
 "Choctaw_code_talkers": ["Choctaw Code Talkers","Choctaw code talker"],
 "Indian_Citizenship_Act": ["Snyder Act","Indian Citizenship Act of 1924"],
-"Indian_Appropriations_Act_of_1871": ["end of treaty-making"]
+"Indian_Appropriations_Act_of_1871": ["end of treaty-making"],
+"Indian_Reorganization_Act": ["Wheeler-Howard Act"],
+"American_Indian_Movement": ["AIM"],
+"Tribal_sovereignty": ["tribal self-government"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
