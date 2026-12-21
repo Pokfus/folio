@@ -1925,7 +1925,7 @@
       deckChests: {},    // deck node id -> when finishing it paid a chest
       curatorMarks: 0,   // chests opened after every artefact and theme was owned
       reliqSeen: 0,      // when this device last opened the Reliquary page (not synced)
-      themes: {},        // theme id -> when it was unlocked. `folio` is everyone's and is never in here.
+      themes: {},        // collectible theme id -> when it was unlocked. Free themes never enter this register.
       published: 0,      // how many of the reader's own decks have been published to the shared decks
       publishedIds: {},  // remote deck id -> when it first went up, so an UPDATE is not counted a second time
       theme: "folio",    // the theme this reader wears — synced, because a friend's banner is drawn in it
@@ -23354,12 +23354,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      THEY USE ONLY FACES THE STYLESHEET ALREADY IMPORTS. A theme that pulled in a font of its own would
      cost EVERY visitor that request, whatever theme they wear, since there is one `@import` for the site;
      the twenty families already loaded are more than ten themes need to sound different from each other.
-     THE GEMSTONES ARE COLLECTIBLE LIKE THE REST — `COLLECTIBLE_THEMES` is `THEMES` minus folio, so they
+     THE GEMSTONES ARE COLLECTIBLE — `COLLECTIBLE_THEMES` is `THEMES` minus `FREE_THEMES`, so they
      join the chest pool by being in this list and nothing else had to change. */
   /* NINE SINCE 2026-12-18 — Marble, Ruby, Jade, Amethyst, Aquamarine and Carnelian were REMOVED on request.
      Nothing migrates: a reader wearing one falls through the whitelist in `applyTheme` to `folio`, and a stale
      id in the owned-themes register is inert. Do not reintroduce them. */
-  const THEMES = ["folio", "synth", "arcade", "academy", "gazette",
+  const THEMES = ["folio", "spark", "synth", "arcade", "academy", "gazette",
     "diamond", "emerald", "amber", "bloodstone", "contrast", "scroll"];
   /* SCROLL (2026-12-19, on request: "a new theme titled Scroll, based on making the website look like a medieval
      fantasy RPG UI"). A NEW design that reuses a retired theme's name: its block is at the foot of styles.css. */
@@ -23370,6 +23370,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* Folio IS the opal since Sep 2026 — accent, secondary and paper read off `:root`, so the little
        mockup in the picker really is a swatch of what the reader gets. */
     ["folio", "Folio", "Milky iridescence", "#45549C", "#AE3350", "#F7F6FB"],
+    ["spark", "Spark", "Playful flashcards", "#6336DA", "#FFCF38", "#F7F8FD"],
     ["synth", "Synth", "Neon", "#7C2DFF", "#FF2D7A", "#F2EEFB"],
     ["arcade", "Arcade", "16-bit console", "#0968C4", "#C98E06", "#EDF3F7"],
     ["academy", "Academy", "Formal faculty", "#16305B", "#8E2233", "#F5F0E4"],
@@ -30321,7 +30322,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      · **AND IT IS SYNCED** (`S.themes` in PROGRESS_FIELDS): a theme is something the reader earned, so
        the phone and the laptop agree about what they own — and `S.theme` beside it is what a FRIEND's
        banner is drawn in, which is the other half of what was asked for. */
-  const COLLECTIBLE_THEMES = THEMES.filter((t) => t !== "folio");
+  // Built-in choices never enter the chest pool or count towards collecting themes.
+  const FREE_THEMES = ["folio", "spark"];
+  const COLLECTIBLE_THEMES = THEMES.filter((t) => !FREE_THEMES.includes(t));
   const THEME_EVERY = 10;   // every tenth chest opened holds a theme while one is locked (Nov 2026; was a 14% chance a chest)
   function ownedThemes() { const o = S.themes; return (o && typeof o === "object") ? o : (S.themes = {}); }
   /* OWNERSHIP IS THE KEY BEING PRESENT, NEVER THE VALUE BEING TRUTHY (Aug 2026, found the day the picker
@@ -30332,7 +30335,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      same trap. It bit three ways at once, all quiet: `setTheme` REFUSED a grandfathered reader their own
      theme, `lockedThemes` counted it as still droppable so a chest could "unlock" what they already had,
      and once the picker began listing only what is owned it vanished from the page altogether. */
-  function themeUnlocked(id) { return id === "folio" || Object.prototype.hasOwnProperty.call(ownedThemes(), id); }
+  function themeUnlocked(id) { return FREE_THEMES.includes(id) || Object.prototype.hasOwnProperty.call(ownedThemes(), id); }
   /* AN ADMIN MAY SEE AND WEAR A LOCKED THEME (Sep 2026, on request: "on an Admin account, allow me to see
      and select locked themes"). It is a SECOND predicate rather than a clause inside `themeUnlocked`, and
      that separation is what keeps the chests working: `lockedThemes()` — the pool a chest rolls from — is
@@ -30361,7 +30364,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function lockedThemes() { return COLLECTIBLE_THEMES.filter((t) => !themeUnlocked(t)); }
   function unlockTheme(id) {
-    if (id === "folio" || COLLECTIBLE_THEMES.indexOf(id) < 0) return false;
+    if (!COLLECTIBLE_THEMES.includes(id)) return false;
     if (themeUnlocked(id)) return false;
     ownedThemes()[id] = Date.now();
     return true;
@@ -30370,7 +30373,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      a theme this reader owns. It never LOCKS anything — checkAchievements' rule, one feature over. */
   function themeGrandfather() {
     const t = S.settings && S.settings.theme;
-    if (t && t !== "folio" && COLLECTIBLE_THEMES.indexOf(t) >= 0 && !themeUnlocked(t)) ownedThemes()[t] = 0;
+    if (COLLECTIBLE_THEMES.includes(t) && !themeUnlocked(t)) ownedThemes()[t] = 0;
     if (!S.theme || THEMES.indexOf(S.theme) < 0) S.theme = (t && THEMES.indexOf(t) >= 0) ? t : "folio";
   }
   /* THREE THINGS GRANT A CHEST, and they are deliberately in three different places: a LEVEL
@@ -33794,6 +33797,25 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       <span class="dk-chev-gap" aria-hidden="true"></span>
     </div>`;
   }
+  // Spark's first visit offers the same no-progress samples as Try ten in Collections.
+  // Read names and sizes from the live tree, including any edits made on this device.
+  function sparkSamplesHTML() {
+    const cards = ["col-8", "geo-world", "astro"].map((id) => {
+      const node = NODE_BY_ID[id];
+      if (!node || isComingSoon(node)) return "";
+      const count = nodeCardCount(id);
+      if (!count) return "";
+      const title = esc(nodeTitle(node));
+      return `<button class="spark-sample" type="button" data-sample="${id}" title="Try ten cards from ${title}">
+        <span class="spark-scene" aria-hidden="true"></span>
+        <span class="spark-caption"><b><span class="vh">Try ten cards from </span>${title}</b><span>${count.toLocaleString("en")} cards</span></span>
+        <span class="spark-forward" aria-hidden="true"></span></button>`;
+    }).join("");
+    return `<div class="rv-sec-h"><h2 class="rv-sec-l">Explore collections</h2>
+      <button id="b-addfirst" class="spark-all" type="button">View all <span aria-hidden="true">→</span></button></div>
+      <div class="spark-samples">${cards}</div>`;
+  }
+
   PAGES.home = function (root) {
     // boot has not settled yet: a placard, not a page that will be repainted under the reader (see homeBootSettle)
     if (!_homeBootSettled) {
@@ -34742,6 +34764,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const reviewDone = rvState(pile).done;
     const reviewWon = rvState(pile).won;
     // first-run hero: one sentence of purpose and a single way in — the normal banner takes over after the first card
+    const spark = S.settings.theme === "spark";
     const bannerHTML = fresh
       ? `<button class="banner rv-banner hero" id="b-review" style="--tile:${esc(reviewHue())}">
           <div class="body">
@@ -34749,8 +34772,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             ${/* The break is written in the markup rather than left to the wrap (Aug 2026, on request):
                   the title is a promise and a price, and the two halves belong on their own lines
                   whatever the column happens to be doing. */""}
-            <h2 class="review-title">Memorize anything,<br>a few minutes a day</h2>
-            <p class="desc">Folio deals you flashcards and brings each one back just before you would forget it — spaced repetition, the schedule that makes what you learn stay learned.</p>
+            ${spark ? `<h2 class="review-title">Memorize anything.</h2>
+            <p class="desc">Study a few minutes a day. Folio brings flashcards back just before you forget them.</p>` : `<h2 class="review-title">Memorize anything,<br>a few minutes a day</h2>
+            <p class="desc">Folio deals you flashcards and brings each one back just before you would forget it — spaced repetition, the schedule that makes what you learn stay learned.</p>`}
             <div class="meta">
               ${/* ONE way in (Aug 2026, on request — the "or browse the collections" alternative beside
                     it is gone, and `.hero-alt` with it). The collections are one press further on from
@@ -34925,6 +34949,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        (Oct 2026, on request: "For first time visitors, remove the 'Not sure yet? Try ten... saved.' line"). It
        stood here for a fortnight as the first visitor's way to see a card before choosing a collection; the
        sampler page itself (#sample) stays, reached from a collection's own row. */
+    const collectionRows = fresh
+      ? `<button class="rv-addfirst" id="b-addfirst" type="button"><span class="rv-af-plus" aria-hidden="true">+</span><span class="rv-af-t">Tap here to open the collections and add your first one</span></button>`
+      : activeIds.length
+        ? `<div class="active-decks">${activeHTML}</div>`
+        : `<div class="rv-empty" role="note">${esc(t("No active collections yet"))}</div>
+           <button class="btn rv-empty-go" id="b-empty-go" type="button">${esc(t("Browse the collections"))}</button>`;
     const reviewGroup = `<div class="review-group ${activeIds.length && !fresh ? "has-active" : ""}${reviewDone ? " rv-done" : ""}${reviewWon ? " rv-won" : ""}">
             ${bannerHTML}
             ${fresh ? "" : streakRibbonHTML()}
@@ -34932,8 +34962,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   long-press sheet (openReviewMenu, gone since Oct 2026) — see the comment there. Its old corner is where the
                   Edit button sits now, and the `padding-right` it left on the title is what keeps the two
                   apart. */""}
-            ${collectionsBtn}
-            ${fresh ? `${/* A FIRST VISIT (2026-12-18, on request): the empty list shows the dotted outline of a collection with a plus, the way to the Collections page. */""}<button class="rv-addfirst" id="b-addfirst" type="button"><span class="rv-af-plus" aria-hidden="true">+</span><span class="rv-af-t">Tap here to open the collections and add your first one</span></button>` : activeIds.length ? `<div class="active-decks">${activeHTML}</div>` : `${/* NO ACTIVE COLLECTIONS (Oct 2026, on request): a dashed, empty box says the list is empty, with a button to the Collections page under it. Not drawn on a first visit, where the hero is the one way in. */""}<div class="rv-empty" role="note">${esc(t("No active collections yet"))}</div><button class="btn rv-empty-go" id="b-empty-go" type="button">${esc(t("Browse the collections"))}</button>`}
+            ${spark && fresh ? sparkSamplesHTML() : collectionsBtn + collectionRows}
             ${/* The footer row BELOW the card — the day's time studied, on the page's own paper rather
                   than on the card, against the left end of the group's own bottom edge. It is STILL
                   hidden while the editor mode is open, which is what the mode's own request asked for
@@ -34950,11 +34979,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        other way round. The one remaining difference is the About line at the foot, which a desktop reaches
        from its top bar. */
     root.innerHTML = `
-      ${homeBrandHTML()}
+      ${spark ? `<div class="spark-head">
+        ${homeBrandHTML()}
+        <h1>${greeting}, ${esc(S.user.name)}!</h1>
+        <a class="spark-stats" href="#account" title="Your study progress">
+          <span class="spark-streak">${streakLive(S)}<span>day streak</span></span>
+          <span class="spark-level">Level ${levelFromXP(folioXP()).level}</span>
+        </a>
+      </div>` : `${homeBrandHTML()}
       <div class="page-head">
         <span class="eyebrow">${greeting}, ${esc(S.user.name)}</span>
         <h1>Today</h1>
-      </div>
+      </div>`}
       ${/* THE QUOTE IS BACK AT THE TOP, ABOVE THE DAY'S WORK (Sep 2026, on request), where it sat until
              earlier the same month. It spent a fortnight inside `.banners`, dealt after the review and
              lifted back up by `order:-1` above 640px — which was an answer to a real fault (at 390x844 a
@@ -34962,7 +34998,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              and is not the answer asked for. As a SIBLING of `.banners` it needs no ordering rule at
              all: `order` only sorts siblings, and the games live inside that column, so a rule that
              moved the quote past the banner moved it past the whole grid too. Left where it stands. */""}
-      ${dailyQuoteHTML()}
+      ${spark ? "" : dailyQuoteHTML()}
       <div class="banners">
         ${/* The walkthrough is OFFERED, never raised over the page unasked — see the GUIDED TOUR block. It
               sits above the review with the first-run hero, which is first-run-only for the same reason,
@@ -34992,15 +35028,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${/* The heading over the games ships at every width now (Aug 2026, on request), like the lip above
               it: with the discovery row gone the grid is the last thing on the page, and a block of six
               coloured squares under nothing at all does not say what it is. */""}
-        ${homeWeekHTML(true)}
+        ${spark ? "" : homeWeekHTML(true)}
         ${/* THE WEEK AHEAD (rvWeekHTML) is no longer drawn on the home page (2026-11-19, on request: "remove the upcoming
               week card load bar"); the full forecast stays under Account → Review statistics. */""}
         <section class="games-sec">
-          <div class="games-top"><h2 class="games-head">Minigames</h2>${sweepRowHTML()}</div>
+          <div class="games-top"><h2 class="games-head">${spark ? "Daily games" : "Minigames"}</h2>${sweepRowHTML()}</div>
           ${gameGrid}
           ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
           ${isAdmin() ? '<a class="games-archive-link" href="#gamearchive">Games archive <span>— play a past day, not recorded</span></a>' : ""}
         </section>
+        ${spark ? homeWeekHTML(true) + dailyQuoteHTML() : ""}
         ${/* ON THIS DAY sits directly under the minigames, above Suggested reading (Nov 2026, on request) */""}
         ${homeOnThisDayHTML()}
         <div class="home-two">${homeTermHTML()}${homeWeekHTML()}${homeReadingHTML()}</div>
@@ -35089,6 +35126,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       location.reload();
     }); }
     { const eg = root.querySelector("#b-empty-go"); if (eg) eg.addEventListener("click", () => route("decks")); }
+    root.querySelectorAll(".spark-sample").forEach((btn) => {
+      btn.addEventListener("click", () => route("sample", { id: btn.dataset.sample }));
+    });
     { const af = root.querySelector("#b-addfirst"); if (af) af.addEventListener("click", () => route("decks")); }
     { const cb = root.querySelector("#b-credits"); if (cb) cb.addEventListener("click", () => route("credits")); }   // the map data's sources, generated from the files (Oct 2026)
     { const cl = root.querySelector("#b-changelog"); if (cl) cl.addEventListener("click", () => route("mission", { scrollTo: "changelog" })); }
@@ -55548,7 +55588,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       collections: (function () { const r = new Set(); Object.keys(cards).forEach((id) => { const n = cardCollectionRoot(id); if (n) r.add(n.id); }); return r.size; })(),
       notes: (prog.notes && typeof prog.notes === "object") ? Object.keys(prog.notes).filter((k) => prog.notes[k]).length : 0,
       showcase: Array.isArray(prog.showcase) ? prog.showcase.filter((id) => ARTEFACT_BY_ID[id]).length : 0,
-      themes: (prog.themes && typeof prog.themes === "object") ? Object.keys(prog.themes).filter((k) => k !== "folio").length : 0,
+      themes: (prog.themes && typeof prog.themes === "object") ? Object.keys(prog.themes).filter((k) => !FREE_THEMES.includes(k)).length : 0,
       nightOwl: revHourSeen(prog, 0, 4), earlyBird: revHourSeen(prog, 5, 7),
       readBookMs: (function () {
         const R = prog.reading;
@@ -57369,7 +57409,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const themeHint = isAdmin() && stillLocked
       ? stillLocked + (stillLocked === 1 ? " theme is" : " themes are") + " locked on this account and greyed; an editor may wear one anyway."
       : !stillLocked ? ""
-      : shownThemes.length > 1
+      : shownThemes.length > FREE_THEMES.length
         ? stillLocked + (stillLocked === 1 ? " more is" : " more are") + " still to find — every tenth chest holds one."
         : "The other " + stillLocked + " are found in artefact chests — every tenth chest you open holds one. " + chestWaysText();
     /* TWO LINES, AND THE REST BEHIND "MORE" (Nov 2026, out of the page audit: the page was nine and a half
@@ -61623,7 +61663,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const t = THEME_BY_ID[id] || [id, id, ""];
         const n = u && u.per && typeof u.per[id] === "number" ? u.per[id] : null;
         const pct = n !== null && total ? Math.round((n / total) * 100) : 0;
-        const free = id === "folio";
+        const free = FREE_THEMES.includes(id);
         return '<div class="thr' + (themeUnlocked(id) ? "" : " thr-locked") + '">' +
           '<div class="thr-mock">' + themeMockHTML(t) + "</div>" +
           '<div class="thr-body"><div class="thr-name">' + esc(t[1]) +
@@ -61642,7 +61682,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       else note = "Counted over " + total + " account" + (total === 1 ? "" : "s") + ". This is what each account WEARS \u2014 how many readers have unlocked a theme without wearing it is in their own progress, which row-level security keeps private, and no figure for it is guessed at here.";
       items.innerHTML =
         '<div class="dsh-wrap">' +
-          '<div class="dsh-lede">' + THEMES.length + ' themes. One is everyone\'s and the other ' + COLLECTIBLE_THEMES.length + ' come out of chests, one in every ' +
+          '<div class="dsh-lede">' + THEMES.length + ' themes. Everyone starts with ' + FREE_THEMES.map(themeName).join(" and ") + '. The other ' + COLLECTIBLE_THEMES.length + ' come out of chests, one in every ' +
             THEME_EVERY + " chests opened while any are still locked \u2014 so a reader collects them at roughly the rate they collect artefacts. A theme is also how an account looks to its friends, which is why the usage figures below are worth having.</div>" +
           '<div class="dsh-grid">' +
             '<section class="dsh-card"><div class="dsh-head"><h3>Worn by</h3><span class="dsh-sub">From the account database</span></div>' +

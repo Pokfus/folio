@@ -246,12 +246,9 @@ this section is the current rule.
   · **A CHEST MAY ALSO HOLD A THEME** (`COLLECTIBLE_THEMES` / `THEME_DROP` / `ownedThemes` /
     `themeUnlocked` / `lockedThemes` / `unlockTheme` / `claimTheme` / `rollChestItem` / `themeGrandfather`;
     Aug 2026, on request: "besides artifacts, we will add a second type of item users may occasionally
-    collect: Themes"). The five non-`folio` themes are locked until one comes out of a chest, at
-    `THEME_DROP` (14%) of an opening **while any are still locked** — so a reader collects them at roughly
-    the rate they collect artefacts and the drop retires itself rather than dwindling to noise. Six things
-    are decisions rather than plumbing.
-    **`folio` IS NEVER IN THE REGISTER.** `S.themes` holds only what was WON, so "unlocked" is
-    `id === "folio" || owned[id]` and the default can never be lost, missing or granted twice.
+    collect: Themes"). Every tenth chest (`THEME_EVERY`) contains a collectible theme while any are still locked.
+    **Folio and Spark are free.** `FREE_THEMES` keeps both choices out of the reward pool and the badge count.
+    `S.themes` holds only collectible themes. `themeUnlocked` checks for a free choice or an own key in that register.
     **NOTHING IS TAKEN FROM A READER WHO ALREADY WEARS ONE** (`themeGrandfather`, called at boot and again
     from `applyProgress`): a theme in `S.settings.theme` that is not in the register is written into it,
     once, and the function only ever unlocks. Without it the change would have quietly stripped five of the
@@ -274,8 +271,7 @@ this section is the current rule.
     all, and no way to tell an empty collection from a control that had moved or broken. **The state lives
     in the COPY instead**: the row's own prose names how many are still to find and where they come from,
     and says nothing once the set is complete. A sentence can be right in every state; a hidden row is right
-    in exactly one. The lone `folio` tile is also the only place a reader can see the default beside the
-    ones they win.
+    in exactly one. The picker shows both free choices alongside the ones a reader wins.
     An owned tile's tag reads **the day it was unlocked** (`themeUnlockedOn` /
     `themeUnlockedOnText`, Aug 2026, on request). Nothing new is recorded for that and no save migrates:
     `unlockTheme` has written `Date.now()` since the day it shipped, so this is only the reading of it.

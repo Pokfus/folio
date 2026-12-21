@@ -42,8 +42,11 @@ Ten bullets, in the order they appeared in CLAUDE.md:
   **Collection banners and all theme decorations are STATIC — no animated/moving patterns (removed on request).**
   Themes register in `THEMES` (app.js) + the `THEME_OPTS` settings-picker table (mini-mockup previews, hover try-on),
   **both at module scope beside each other since Aug 2026** — `THEME_OPTS` lived inside `PAGES.settings` until the
-  chest overlay, the friends list and the admin tab all needed to draw a theme too. **Five of the six are COLLECTIBLE**
-  (everything but `folio`): see the theme bullet under THE RELIQUARY (and `docs/reliquary.md`) for the drop, the grandfathering and why a locked
+  chest overlay, the friends list and the admin tab all needed to draw a theme too. **Folio (default) and Spark are
+  available to everyone** through `FREE_THEMES`. Spark's home page offers three illustrated Try ten samples before
+  the first collection. Once a reader starts studying it shows the usual review queue. The artwork lives in
+  `spark/` and is cached by `sw.js`. All other themes are collectible.
+  See the theme bullet under THE RELIQUARY (and `docs/reliquary.md`) for the drop, the grandfathering and why a locked
   theme's button stays pressable. **AND THE ONE A READER WEARS IS SYNCED, on `profiles` rather than in the progress
   blob** (`S.theme`, `themePushSoon`, schema section 14) — a friend's row on the Account page is drawn in that
   friend's own theme, which is what makes it "how your account is presented to others" rather than a private

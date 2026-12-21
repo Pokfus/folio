@@ -47,9 +47,13 @@ const ROOT = path.join(__dirname, "..");
    "a seventh theme added later would silently stop them being the whole collectible set". Ten gemstone
    themes arrived and it did exactly that: three assertions failed on a chest that still had themes to
    give. Derived, the fixture owns whatever the set currently is and cannot go stale again. */
-const THEME_LIST = ((fs.readFileSync(path.join(ROOT, "app.js"), "utf8").match(/const\s+THEMES\s*=\s*\[([\s\S]*?)\]/) || [])[1] || "")
-  .split(",").map((x) => x.trim().replace(/^["']|["']$/g, "")).filter(Boolean);
-const COLLECTIBLE = THEME_LIST.filter((t) => t !== "folio");
+function themeIds(source, pattern) {
+  return ((source.match(pattern) || [])[1] || "").split(",").map((x) => x.trim().replace(/^["']|["']$/g, "")).filter(Boolean);
+}
+const themeSource = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
+const THEME_LIST = themeIds(themeSource, /const\s+THEMES\s*=\s*\[([\s\S]*?)\]/);
+const FREE_THEMES = themeIds(themeSource, /const\s+FREE_THEMES\s*=\s*\[([\s\S]*?)\]/);
+const COLLECTIBLE = THEME_LIST.filter((t) => !FREE_THEMES.includes(t));
 const ALL_THEMES_OWNED = Object.fromEntries(COLLECTIBLE.map((t) => [t, 1]));
 const LAUNCH = process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {};
 const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml" };
@@ -276,8 +280,8 @@ function syntheticPool() {
        actually found something and that `folio` is not in the collectible set — a regex that silently
        matched nothing would make every "owns the lot" fixture own nothing, and every assertion resting
        on an exhausted pool would fail for a reason nowhere near the theme it was really about. */
-    check("the collectible themes are read out of app.js and folio is not one of them",
-      COLLECTIBLE.length >= 5 && THEME_LIST.includes("folio") && !COLLECTIBLE.includes("folio"),
+    check("the collectible themes exclude both built-in choices",
+      COLLECTIBLE.length >= 5 && ["folio", "spark"].every((t) => THEME_LIST.includes(t) && !COLLECTIBLE.includes(t)),
       COLLECTIBLE.length + " collectible: " + COLLECTIBLE.join(","));
     await page.reload({ waitUntil: "domcontentloaded" });
     await page.waitForTimeout(700);

@@ -56,6 +56,13 @@ const SHELL = [
   "./mission.js",
   "./manifest.json",
   "./icon.svg",
+  // Keep the built-in Spark theme available even on a first switch while offline.
+  "./spark/mark.svg",
+  "./spark/flight.svg",
+  "./spark/reading.svg",
+  "./spark/history.svg",
+  "./spark/world.svg",
+  "./spark/orbit.svg",
   "./wikipedia-logo.png",
 ];
 

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" fill="none">
+  <defs>
+    <linearGradient id="cloud" x2="0" y2="1">
+      <stop stop-color="#f2e7ff"/><stop offset="1" stop-color="#d0bdff" stop-opacity=".42"/>
+    </linearGradient>
+    <linearGradient id="sun" x2=".28" y2="1">
+      <stop stop-color="#fff593"/><stop offset=".35" stop-color="#ffe747"/><stop offset="1" stop-color="#ffbf1b"/>
+    </linearGradient>
+    <linearGradient id="wing" x2=".7" y2=".6">
+      <stop stop-color="#e0e9ff"/><stop offset=".67" stop-color="#fff"/><stop offset="1" stop-color="#e2ecff"/>
+    </linearGradient>
+    <path id="star" d="M0-86C14-86 21-62 32-43Q35-37 43-36C70-32 89-35 91-21C93-7 74 5 58 22Q54 26 55 34C59 63 65 79 52 85C41 91 17 74 5 68Q0 66-6 69C-26 80-46 93-57 83C-66 75-58 52-56 34Q-55 27-60 22C-75 7-96-6-92-20C-89-33-71-32-43-36Q-36-37-32-44C-19-68-15-86 0-86Z"/>
+    <path id="glint" fill="currentColor" d="M0-15Q2-2 12 0Q2 2 0 15Q-2 2-12 0Q-2-2 0-15"/>
+    <path id="spark" fill="currentColor" d="M0-12Q2-4 4-4L11-4Q14-3 10 0L6 4L7 11Q7 13 3 11L0 9L-6 12Q-8 12-7 8L-6 4L-11-1Q-14-4-10-4L-4-5Z"/>
+  </defs>
+  <!-- Layers of clouds and the looping flight path. -->
+  <g fill="url(#cloud)">
+    <path opacity=".34" d="M600 88V280H34Q37 256 73 255Q81 223 122 236Q159 165 220 205Q271 158 326 207Q338 168 396 191Q400 148 447 162Q472 111 525 142Q534 90 600 88"/>
+    <path opacity=".44" d="M600 164V280H206Q236 243 267 249Q310 205 354 242Q365 210 409 226Q432 181 486 201Q506 157 551 185Q560 158 600 164"/>
+    <path opacity=".55" d="M600 235V280H395Q428 246 461 256Q495 212 545 243Q572 218 600 235"/>
+    <path opacity=".25" d="M132 100h93q1-12-13-13q-4-22-29-14q-15-19-28 9q-21-2-23 18M474 67h99q-5-13-24-11q-15-31-40-7q-25-3-35 18"/>
+  </g>
+  <path d="M4 197C86 264 201 206 151 158C95 106 86 264 253 202" stroke="#fff" stroke-dasharray="7 9" opacity=".8" stroke-linecap="round" stroke-width="3.5"/>
+  <g stroke="#d7ccff" stroke-width="5" stroke-linecap="round">
+    <path d="M162 239l61-13M218 252l48-13M103 249l26-5" opacity=".76"/>
+    <path d="M185 135l45-4M224 113l30-4M414 64l27-7" opacity=".48"/>
+  </g>
+  <g color="#fff">
+    <use href="#glint" transform="translate(97 113) scale(.8)"/>
+    <use href="#glint" transform="translate(260 51) scale(.78)"/>
+    <use href="#glint" transform="translate(454 37) scale(.65)"/>
+    <use href="#glint" transform="translate(555 148) scale(.9)"/>
+    <use href="#glint" transform="translate(385 249) scale(.55)"/>
+    <use href="#glint" transform="translate(196 30) scale(.42)"/>
+    <circle cx="128" cy="68" r="2" fill="#fff"/><circle cx="288" cy="25" r="2" fill="#fff"/>
+    <circle cx="238" cy="72" r="2.5" fill="#fff"/><circle cx="476" cy="78" r="3" fill="#fff"/>
+    <circle cx="524" cy="176" r="2" fill="#fff"/><circle cx="183" cy="198" r="2" fill="#fff"/>
+  </g>
+  <g color="#ffe451">
+    <use href="#spark" transform="translate(194 62) rotate(18) scale(1.45)" stroke="#ffdf4f" stroke-width="3" stroke-linejoin="round"/>
+    <use href="#glint" transform="translate(68 166) rotate(-8)"/>
+    <use href="#glint" transform="translate(430 86) rotate(12)"/>
+    <use href="#spark" transform="translate(504 206) rotate(-18) scale(1.23)" stroke="#ffd03a" stroke-width="2.5" stroke-linejoin="round"/>
+    <use href="#glint" transform="translate(226 177) scale(.52)"/>
+  </g>
+  <!-- A paper plane. The star sits between the two wings. -->
+  <path d="M204 163Q198 159 207 158L536 101L315 229Z" fill="#b7c8ff"/>
+  <path d="M204 163Q198 159 207 158L536 101L280 194Z" fill="#f3f5ff"/>
+  <path d="M281 193L537 101L278 250Q271 254 271 246Z" fill="#8898f8"/>
+  <path d="M272 250L539 101L359 218Z" fill="#5560cf"/>
+  <g transform="translate(338 111) rotate(10)">
+    <use href="#star" transform="translate(-3 8)" fill="#ed8131" stroke="#572bb4" stroke-width="10"/>
+    <use href="#star" transform="translate(-1 6)" fill="#ff9e1d" stroke="#ff9e1d" stroke-width="4"/>
+    <use href="#star" fill="url(#sun)" stroke="#ffba23" stroke-width="3"/>
+    <path d="M-78-21Q-74-24-54-25M-28-37Q-24-41-12-65Q-4-80 3-76" stroke="#fffacd" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="-33" cy="-29" rx="4" ry="3" fill="#fffbd2"/>
+    <g transform="translate(5 4) rotate(-16)" fill="#30194d">
+      <ellipse cx="-34" cy="14" rx="12" ry="7" fill="#ff8770"/>
+      <ellipse cx="35" cy="14" rx="12" ry="7" fill="#ff8770"/>
+      <ellipse cx="-24" cy="-1" rx="8.5" ry="13"/>
+      <ellipse cx="-21" cy="-6" rx="3" ry="4" fill="white"/>
+      <path d="M16 1Q22-12 33-4" stroke="#30194d" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <path d="M-14 12Q-13 9-9 10Q1 14 12 10Q17 9 16 15C13 39-12 37-14 12Z"/>
+      <path d="M-8 26Q1 17 11 25Q2 37-8 26" fill="#ff7080"/>
+    </g>
+  </g>
+  <path d="M237 208L536 101Q543 99 539 103L357 241Q348 248 341 245L237 215Q228 211 237 208" fill="#a2bcff"/>
+  <path d="M237 208L537 100Q544 98 539 103L356 234Q349 239 342 237L237 213Q229 211 237 208" fill="url(#wing)"/>
+  <path d="M244 209L535 102L283 205Z" fill="#fff"/>
+  <path d="M304 222L350 233L496 130L358 219Z" fill="#d0ddff"/>
+  <path d="M404 213l33-24M431 211l13-10" stroke="#ece4ff" stroke-width="4" stroke-linecap="round"/>
+</svg>
