@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2063", released: "2026-12-21T21:10Z" };
+window.FOLIO_VERSION = { v: "1.2064", released: "2026-12-21T21:18Z" };
 
 window.CHANGELOG = [
   {
@@ -52,7 +52,7 @@ window.CHANGELOG = [
       "Removed the <b>Default 2</b> theme and returned its users to Folio.",
       "Added one card and one glossary entry to <b>Biology</b> in Cells and cell theory.",
       "In <b>Spark</b>, waiting chests appear below the greeting, daily game title shadows sit half as far below the letters, and deck counts blend into Home banners until progress reaches them.",
-      "In <b>Spark</b>, the daily quote has more space above and below, and study cards use Folio’s default header layout without the category tag.",
+      "In <b>Spark</b>, the daily quote now has twice the padding above and below on every screen size, and study cards use Folio’s default header layout without the category tag.",
       "Study card answer boxes now use a lighter shade of the blue from Spark’s Daily Study banner.",
       "In <b>Spark</b>, the four study buttons now match the bright colors of the daily game tiles.",
       "The scenery in <b>Spark</b> banners now blends more smoothly into the frog wizard illustrations.",
