@@ -12448,6 +12448,7 @@ body[data-theme="spark"]{
   --seal-hi:#FFF6AA; --seal:#FFCD2E; --seal-lo:#FF950A; --seal-mid:#FFB420; --seal-ink:#59340A;
   --sans:"Nunito Sans",system-ui,sans-serif; --serif:"Folio Script Sans","Nunito Sans",system-ui,sans-serif;
   --display:"Folio Script Sans","Sora","Nunito Sans",system-ui,sans-serif; --mono:"Nunito Sans",system-ui,sans-serif;
+  --spark-red:#D92742; --spark-yellow:#FFBF00; --spark-green:#008547; --spark-tile-blue:#1466E1;
   --spark-edge:#D4DFEE; --spark-blue:#1464DE; --spark-depth:#0E45B0;
   --shadow-sm:0 2px 0 var(--spark-edge);
   --shadow-md:0 3px 0 var(--spark-edge), 0 6px 16px #22215A06;
@@ -12865,16 +12866,17 @@ body[data-theme="spark"] .study-card .answer{border-radius:16px;}
 body[data-theme="spark"] .study-card .answer .val{font-weight:700; letter-spacing:-.03em;}
 body[data-theme="spark"] .study-card .dt-k{opacity:1; font-weight:700; letter-spacing:.04em;}
 body[data-theme="spark"] #gradebar{background:var(--card); border-top:2px solid var(--rule); box-shadow:none;}
-body[data-theme="spark"] .grade.again{--grade:#CA2E55;}
-body[data-theme="spark"] .grade.hard{--grade:#A95900;}
-body[data-theme="spark"] .grade.good{--grade:#008061;}
-body[data-theme="spark"] .grade.easy{--grade:#2761D9;}
+body[data-theme="spark"] .grade.again{--grade:var(--spark-red);}
+body[data-theme="spark"] .grade.hard{--grade:var(--spark-yellow);}
+body[data-theme="spark"] .grade.good{--grade:var(--spark-green);}
+body[data-theme="spark"] .grade.easy{--grade:var(--spark-tile-blue);}
 body[data-theme="spark"] #gradebar .grade{
   border-radius:14px; background:var(--grade); box-shadow:0 4px 0 color-mix(in srgb,var(--grade) 70%,#1F1546);
 }
 body[data-theme="spark"] #gradebar .grade:active{transform:translateY(3px); box-shadow:none;}
 body[data-theme="spark"] .grade .gl{font-weight:800; letter-spacing:0; text-transform:none;}
-body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
+body[data-theme="spark"] #gradebar .grade.hard{color:#1F1546;}
+body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
 
 @media (min-width:641px){
   body[data-theme="spark"] .banners > .home-week{display:none;}
@@ -13059,10 +13061,10 @@ body[data-theme="spark"] .spark-bubble .lvl-chest-n{
 }
 body[data-theme="spark"] .review-group .active-deck .dk-ic{background:none; box-shadow:none; width:28px; height:32px;}
 body[data-theme="spark"] .review-group .active-deck .dk-ic svg{stroke-width:1.9;}
-body[data-theme="spark"] .games-sec .game-tile.g-findit{--game:#008547;}
-body[data-theme="spark"] .games-sec .game-tile.g-thread{--game:#1466E1;}
-body[data-theme="spark"] .games-sec .game-tile.g-howfar{--game:#D92742;}
-body[data-theme="spark"] .games-sec .game-tile.g-pie{--game:#FFBF00; --symbol:#BF7100;}
+body[data-theme="spark"] .games-sec .game-tile.g-findit{--game:var(--spark-green);}
+body[data-theme="spark"] .games-sec .game-tile.g-thread{--game:var(--spark-tile-blue);}
+body[data-theme="spark"] .games-sec .game-tile.g-howfar{--game:var(--spark-red);}
+body[data-theme="spark"] .games-sec .game-tile.g-pie{--game:var(--spark-yellow); --symbol:#BF7100;}
 body[data-theme="spark"] .games-sec button.game-tile:not(.done,.gt-flipped){
   background:radial-gradient(circle at 96% 120%,#ffffff20 0 29%,transparent 29.5%),
     radial-gradient(circle at 10% -40%,#ffffff14 0 36%,transparent 36.5%),var(--game,var(--tile));
