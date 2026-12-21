@@ -59,7 +59,10 @@ const SHELL = [
   // Keep the built-in Spark theme available even on a first switch while offline.
   "./spark/mark.svg",
   "./spark/flight.svg",
-  "./spark/reading.svg",
+  "./spark/greeting.webp",
+  "./spark/telescope.webp",
+  "./spark/book.webp",
+  "./spark/potion.webp",
   "./spark/history.svg",
   "./spark/world.svg",
   "./spark/orbit.svg",

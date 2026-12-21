@@ -23370,7 +23370,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* Folio IS the opal since Sep 2026 — accent, secondary and paper read off `:root`, so the little
        mockup in the picker really is a swatch of what the reader gets. */
     ["folio", "Folio", "Milky iridescence", "#45549C", "#AE3350", "#F7F6FB"],
-    ["spark", "Spark", "Playful flashcards", "#6336DA", "#FFCF38", "#F7F8FD"],
+    ["spark", "Spark", "Wizard frog", "#6632CF", "#45DD81", "#F0FAF5"],
     ["synth", "Synth", "Neon", "#7C2DFF", "#FF2D7A", "#F2EEFB"],
     ["arcade", "Arcade", "16-bit console", "#0968C4", "#C98E06", "#EDF3F7"],
     ["academy", "Academy", "Formal faculty", "#16305B", "#8E2233", "#F5F0E4"],
