@@ -208,8 +208,8 @@ function syntheticPool() {
     await spark.goto(base + "#home", { waitUntil: "domcontentloaded" });
     await spark.waitForSelector(".spark-chip");
     check("Spark shows a chest on each chip when both rewards are ready", await spark.locator(".spark-chip .chest-svg:visible").count() === 2);
-    check("the quote comes first and the study banner has no duplicate progress bars",
-      await spark.locator(".daily-quote + .banners").count() === 1 && await spark.locator(".streak-ribbon, #b-review .xp").count() === 0);
+    check("Spark puts daily games directly under the quote and keeps progress in the chips",
+      await spark.locator(".daily-quote + .banners > .games-sec:first-child").count() === 1 && await spark.locator(".streak-ribbon, #b-review .xp").count() === 0);
     await spark.click(".spark-streak");
     check("the streak chip reveals a completed week and its reward",
       await spark.locator(".sr-wk i.b:visible").count() === 7 && await spark.isVisible("#streakChest.ready"));
