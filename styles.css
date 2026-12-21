@@ -66,6 +66,7 @@
 
 /* ---------- tokens ---------- */
 :root{
+  --daily-blue:#0860D5;
   --folio-card:#FDFDFF; --folio-ink-soft:#514D68; --folio-indigo:#45549C; --folio-indigo-wash:#E9ECFA; --folio-zh:#AE3350;
   --paper:#F7F6FB; --paper-2:#EBE9F5; --card:var(--folio-card);
   --ink:#1D1B29; --ink-soft:var(--folio-ink-soft); --ink-faint:#918CA8; --rule:#DEDAEE;
@@ -1863,6 +1864,8 @@ body.wb-down .study-card .scratch{display:block; height:9em; margin:0 0 20px; bo
 .night .study-card .ch-bad{color:#ff6155;}
 
 .answer{background:var(--indigo-wash); border-radius:8px; padding:15px 20px; margin:0 0 22px; display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:nowrap;}
+.study-card .answer{background:color-mix(in srgb, var(--daily-blue) 13%, var(--card));}
+.night .study-card .answer{background:color-mix(in srgb, var(--daily-blue) 32%, var(--card));}
 .answer-main{display:flex; flex-direction:column; align-items:flex-start; gap:4px; flex:0 1 auto; min-width:0;}
 .answer-main .label{margin:0; line-height:1.5; padding-top:0;}
 .answer-av{min-width:0;}
@@ -12617,7 +12620,7 @@ body[data-theme="spark"] .spark-stats .spark-level::before{
 }
 body[data-theme="spark"] .banners{gap:30px;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
-  --sky:#0A42B5; --sky-2:#0860D5; --sky-rose:#FFB4CC; --sky-blue:#85EBFF; --sky-green:#89FFBB;
+  --sky:#0A42B5; --sky-2:var(--daily-blue); --sky-rose:#FFB4CC; --sky-blue:#85EBFF; --sky-green:#89FFBB;
   --wizard:url("spark/greeting.webp"); --scene:url("spark/flight.svg");
   --horizon:linear-gradient(112deg,var(--sky),var(--sky-2) 53%,#30C5FA);
   background:var(--landscape), var(--horizon);
@@ -13265,7 +13268,7 @@ body[data-theme="spark"] .auth-card .auth-tab.active{background:var(--spark-blue
 
 body[data-theme="spark"] .study-card{border-color:color-mix(in srgb,var(--indigo) 31%,var(--card));}
 body[data-theme="spark"] .study-card .question{font-size:calc(20px * var(--fs)); line-height:1.55;}
-/* Keep the answer panel on Folio's palette in both modes. */
+/* Keep Folio's text colors and card base under the blue tint. */
 body[data-theme="spark"] .study-card .answer{
   --indigo:var(--folio-indigo); --indigo-wash:var(--folio-indigo-wash); --zh:var(--folio-zh);
   --card:var(--folio-card); --ink-soft:var(--folio-ink-soft);
