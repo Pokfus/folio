@@ -103,9 +103,9 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Pseira | early town destroyed c. 1750 BCE; rebuilt town destroyed c. 1470 BCE | INSTAP Study Center: destroyed in MM IIB, rebuilt in LM IA, burnt at the end of LM IB |
 | Shaft graves at Mycenae | c. 1650 – 1500 BCE | Rutter, Lesson 16: Grave Circle B ca. 1650 – 1550, Grave Circle A ca. 1600 – 1500 (Dickinson shortens both to 1600 – 1500) |
 | Mycenaean civilisation | c. 1650 – 1100 BCE | the Dickinson College Mycenae Excavations page dates LH I from ca. 1650; the Athens museum gives 1600 – 1100 and puts the end in the 11th century BCE (`gr-056`) |
-| Grave Circle B | c. 1650 – 1550 BCE; the ministry dates its first rulers c. 1700 BCE | Rutter's range, and Odysseus ("approximately 1700 BC"); `gr-061` gives both, and `gr-058` dates Mycenae's first rulers to the ministry's c. 1700 BCE |
+| Grave Circle B | c. 1650 – 1550 BCE | Rutter, Lesson 16; the ministry's c. 1700 BCE for the first rulers is no longer followed (`gr-058`, `gr-061`) |
 | Grave Circle A | burials c. 1600 – 1500 BCE; refurbished c. 1250 BCE | Rutter, Lesson 16; Odysseus: taken inside the new wall of LH IIIB1 with the Lion Gate and "refurbished and used for ancestral cults" (`gr-060`) |
-| Mycenae | Bronze Age rule c. 1700 – 1100 BCE; palace and walls c. 1350 – 1200 BCE; Lion Gate c. 1250 BCE; razed by Argos 468 BCE | Odysseus (history tab): walls from c. 1350, the Lion Gate about a century later, abandonment c. 1100; Mycenae Excavations: Lion Gate 1250 BC; Diodorus 11.65 with the Loeb date for the sack (`gr-058`, `gr-059`) |
+| Mycenae | first rulers c. 1650 BCE; palace and walls c. 1350 – 1200 BCE; Lion Gate c. 1250 BCE; taken and partly dismantled by Argos 468 BCE | Rutter, Lesson 16, for Circle B; the University of Athens and Mycenae Excavations for the walls; Diodorus 11.65 for the sack, and Kvapil (BMCR 2014.06.40) for a wall only partly pulled down (`gr-058`, `gr-059`) |
 | Tholos tombs at Mycenae | c. 1525 – 1275 BCE; great new tholoi end by c. 1250 BCE | Rutter, Lesson 19 ("ca. 1525 to 1300/1275"); Galanakis 2021, p. 599 (`gr-064`) |
 | Treasury of Atreus | c. 1350 – 1250 BCE (disputed) | the ministry (Psychogiou) says ca. 1250 BC; the Athens museum dates a façade epistyle ca. 1350 BC; Rutter puts the group in LH IIIB. `gr-065` gives the range and says whose each end is |
 | Heinrich Schliemann | born 6 January 1822; Hisarlik from April 1870; Mycenae 1876; died 26 December 1890 | Calder 1972 and *Ilios* for the birth; *Ilios* p. 20 for Hisarlik; Schuchhardt p. 16 n. for the death at Naples (`gr-057`) |
@@ -1318,11 +1318,11 @@ gr-052: 1390; 1370; 1375; 1250
 gr-053: 1375; 1200; 1075
 gr-054: 650; 145; 140
 gr-055: 2000; 900; 600
-gr-056: 1650; 1500; 1400; 1200; 1100
-gr-057: 1822; 1870; 1873; 1890
-gr-058: 1700; 1100; 1350; 1200; 468
-gr-059: 1250; 1841
-gr-060: 1600; 1500; 1250; 1876
+gr-056: 1650; 1100; 1400; 1200
+gr-057: 1822; 1873; 1876; 1890
+gr-058: 1650; 1500; 1350; 1200; 468
+gr-059: 1250
+gr-060: 1600; 1500; 1876; 1877
 gr-061: 1650; 1550; 1700; 1952; 1955
 gr-062: 1600; 1500; 1876
 gr-063: 1650; 1500
