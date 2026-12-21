@@ -25096,7 +25096,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Chinese_zodiac": ["twelve animals","cycle of twelve animals","twelve-animal cycle"],
 "Cowherd_and_Weaver_Girl": ["Cowherd and the Weaver Girl","Weaver Girl","Spinning Damsel","Herdsman and the Weaver-girl","Herd Boy and Weaving Maid","Niulang and Zhinü"],
 "Legend_of_the_White_Snake": ["White Snake","Madam White","Bai Suzhen","Madame White Snake","Baishe zhuan"],
-"Mazu": ["Tianhou","Tian Hou","Tin Hau","Mazupo"],
+"Mazu": ["Tianhou","Tian Hou","Tin Hau","Mazupo","Tianfei"],
 "Guandi": ["Guan Gong","Kuan Ti","Kwan-ti","Lord Guan"],
 "Chinese_legendary_period": ["legendary period of Chinese history"],
 "Minoan_chronology": ["Minoan dating system","Minoan chronological system"],

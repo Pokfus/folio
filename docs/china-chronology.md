@@ -318,7 +318,7 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | the Cowherd and the Weaver Girl: the stars named / the couple in the Shuihudi daybook | c. 900 – 800 BCE / 217 BCE | Zhao 2018; Harkness 2019 (`cnh-036`) |
 | the White Snake: the earliest version (Feng Menglong) / the oldest surviving play | 1624 / 1738 CE | Idema 2012; Balivet 2020 (`cnh-037`) |
 | Mazu: traditional life / first honoured / named Tianfei / named Tianhou / UNESCO listing | 960 – 987 CE / 1123 / 1278 / 1737 / 2009 | Zhang 2019, 2020 (`cnh-038`); 1122 and 1281 are a 17th-century miracle collection’s |
-| Guan Yu dies / made a god / named a sage (protected line) | 219 CE / 1594 / 1856 | `cnh-039`; one study dates the Wanli title 1614 |
+| Guan Yu dies / titled *di*, emperor / worship ordered in every county | 219 CE (or early 220) / 1614 (or 1615; older works 1594) / 1725 | FitzHerbert 2020; Zavidovskaya 2023 (`cnh-039`) |
 | the legendary period: Fuxi's traditional year / the first sure year | 2852 BCE / 841 BCE | Mayers (`cnh-040`) |
 
 ## Neolithic and the Xia
@@ -1185,10 +1185,10 @@ cnh-032: 800; 1000
 cnh-033: 133
 cnh-034: 76; 84
 cnh-035: 217; 100
-cnh-036: 800; 100; 200
-cnh-037: 1200; 1400; 1624; 1738
-cnh-038: 960; 987; 1122; 1281; 2009
-cnh-039: 219; 1594; 1856
+cnh-036: 900; 800; 217
+cnh-037: 1738
+cnh-038: 960; 987; 2009
+cnh-039: 219; 1725
 cnh-040: 2852; 841
 cnh-041: 8000; 6000; 2500; 2000
 cnh-042: 9000; 7000; 7500
