@@ -22108,7 +22108,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Peisistratus": "c. 600 – 527 BCE",
 "National_Archaeological_Museum,_Athens": "founded 1829",
 "Neues_Museum": "founded 1855",
-"Temple_of_Jupiter_Optimus_Maximus": "built 509 BCE",
+"Temple_of_Jupiter_Optimus_Maximus": "built c. 550 – 500 BCE; dedicated 509 BCE by tradition",
 "Ernst_Heinrich_Weber": "1795–1878",
 "Francis_Galton": "1822–1911",
 "Salmon_P._Chase": "1808–1873",

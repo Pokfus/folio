@@ -155,14 +155,14 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | a reform of the centuriate order | perhaps 241 BCE | `rm-070` |
 | Cloaca Maxima: oldest walls / vaulted / mouth arches / Agrippa's survey | late 6th century BCE (Hopkins 2007, 9) / after 200 BCE / c. 100 BCE / 33 BCE | `rm-067` |
 | Circus Maximus: starting gates / enlarged / great fire / reopened | 329 BCE / 46 BCE / 64 CE / 103 CE | `rm-068` |
-| comitia centuriata: first consuls elected / centuriate reform | 509 BCE (tradition) / 241 – 218 BCE (Botsford's reading of Livy; an Augustan dating is another view) | `rm-071` |
+| comitia centuriata: first consuls elected / centuriate reform | 509 BCE (tradition) / between 241 and 218 BCE (Tan 2023; an Augustan dating of Dionysius's 'change' is another view, which Yakobson 1993 argues against) | `rm-071` |
 | Servian Wall: earliest wall / rebuilt / repaired | c. 600 – 500 BCE / from 378 BCE (the Loeb margin at Livy 6.31; the old 377 was Platner's year for the tax) / 353 BCE | `rm-072` |
 | censors take over the census / Augustus's first census / the last lustrum | 443 BCE / 28 BCE / 74 CE | `rm-073` |
 | Tarquinius Superbus's reign / the monarchy's end | 532 – 507 BCE (Dionysius, as his translator converts it) / 509 BCE (the usual modern year) | `rm-074` |
-| Capitoline temple built / dedicated / burnt | c. 550 – 500 BCE (pottery from the foundation trench) / 509 BCE (tradition) / 83 BCE, 69 CE, 80 CE | `rm-075`, `rm-050`, `rm-907` |
-| Sibylline keepers enlarged / books burnt / moved to the Palatine | c. 367 BCE / 83 BCE / 12 BCE | `rm-076` |
-| Lucretia; the expulsion of the kings; Brutus's consulship; the rex sacrorum created | 509 BCE (tradition); 507 BCE in Dionysius | `rm-077`–`rm-080` |
-| Brutus on Marcus Brutus's denarius / an inscription naming a rex sacrorum | 54 BCE / 43 – 70 CE | `rm-079`, `rm-080` |
+| Capitoline temple built / dedicated / burnt | c. 550 – 500 BCE (pottery found in the foundations) / 509 BCE (tradition) / 83 BCE, 69 CE, 80 CE | `rm-075`, `rm-050`, `rm-907` |
+| Sibylline keepers enlarged / books burnt / moved to the Palatine | 367 BCE / 83 BCE / 12 BCE (Suetonius; 28 BCE or c. 19 – 17 BCE also argued, Marton 2022) | `rm-076` |
+| Lucretia; the expulsion of the kings; Brutus's consulship; the rex sacrorum created | 509 BCE (tradition); 507 BCE in Dionysius; 507/506 or 506/505 BCE from the Cumaean chronicle (Lendering) | `rm-077`–`rm-080` |
+| Brutus on Marcus Brutus's denarius | 54 BCE (Armstrong and Richardson 2017) | `rm-079` |
 | Romulus's reign | 753 – 717 BCE (tradition; the margins of Foster's Loeb Livy). `rm-060` prints only 753, since its agent found no page with an end year; the two agree | `rm-081`–`rm-084` |
 | curiate assembly reduced to thirty lictors (Cicero) | 63 BCE | `rm-081` |
 | senate refilled by Brutus | 509 BCE (tradition) | `rm-082` |
@@ -1082,7 +1082,7 @@ rm-076: 367; 83; 12
 rm-077: 509
 rm-078: 509; 507
 rm-079: 509; 507
-rm-080: 509; 43; 70
+rm-080: 509
 rm-081: 753; 717; 63
 rm-082: 753; 717; 509
 rm-083: 753; 717; 367
