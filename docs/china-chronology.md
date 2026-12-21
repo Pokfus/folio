@@ -371,14 +371,14 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | Shang warfare recorded / the Shang seats / the last seat | c. 1250 – 1046 BCE / c. 1600 – 1046 BCE / c. 1250 – 1046 BCE | Cao 2016; Fracasso 2013; Wang et al. 2022 (`cnh-087`, `cnh-088`) |
 | Zhengzhou Shang City in use (radiocarbon) | c. 1509 – 1315 BCE | Fang et al. 2022 (`cnh-089`) |
 | Panlongcheng flourished | c. 1500 – 1300 BCE | Liu et al. 2019 (`cnh-090`) |
-| Shang agriculture / the countryside | c. 1600 – 1046 BCE | `cnh-091`, `cnh-092` |
-| the Shang calendar attested / eclipses seen | c. 1250 – 1046 BCE / 1201 – 1181 BCE | `cnh-093` |
-| Shang writing / the first modern shapes (clerical script) | c. 1250 – 1046 BCE / c. 200 BCE | `cnh-094` |
-| the Shang exchange sphere / chariots arrive | c. 1500 – 1000 BCE / c. 1200 BCE | `cnh-095` |
-| Shang bronze / radiogenic lead arrives | c. 1600 – 1046 BCE / c. 1400 BCE | `cnh-096` |
-| cowries in use / their peak | c. 3300 BCE – 220 CE / c. 1600 – 650 BCE | Peng and Zhu 1995 (`cnh-097`) |
-| Shang music attested (Feng's end date) | c. 1300 – 1050 BCE | `cnh-098` |
-| the Anyang workshops / Shang burial practice | c. 1250 – 1046 BCE | `cnh-099`, `cnh-100` |
+| Shang agriculture / the countryside | c. 1600 – 1046 BCE | Lee et al. 2007; Schneewind 2022 (`cnh-091`, `cnh-092`) |
+| the Shang calendar attested | c. 1250 – 1046 BCE; the eclipses are disputed (five, 1322 – 1278, or four, 1201 – 1189 BCE) | Ottaviano et al. 2026; Pang et al. 1998; Nivison 1999 (`cnh-093`) |
+| Shang writing / the first modern shapes (clerical script) | c. 1250 – 1046 BCE / c. 200 BCE | Ottaviano et al. 2026; Yan et al. 2025 (`cnh-094`) |
+| the Shang exchange sphere / chariots arrive | c. 1500 – 1000 BCE / c. 1200 BCE | Yan et al. 2026; Rawson et al. 2020 (`cnh-095`) |
+| Shang bronze / radiogenic lead appears | c. 1600 – 1046 BCE / c. 1400 BCE | Liu et al. 2018, 2020 (`cnh-096`) |
+| the oldest cowries in China (Majiayao culture) | c. 3300 – 2000 BCE | Fauvelle 2024 (`cnh-097`) |
+| Shang music attested / the chromatic hilltop bells | c. 1300 – 1050 BCE / 11th century BCE | Feng 2000; Li et al. 2026 (`cnh-098`) |
+| the Anyang workshops / Shang burial practice | c. 1250 – 1046 BCE | Zhang et al. 2016, 2017 (`cnh-099`, `cnh-100`) |
 
 ## Western Zhou, Eastern Zhou and Qin (the second hundred)
 
@@ -1242,11 +1242,11 @@ cnh-089: 1509; 1315
 cnh-090: 1500; 1300
 cnh-091: 1600; 1046
 cnh-092: 1600; 1046
-cnh-093: 1250; 1046; 1201; 1181
+cnh-093: 1250; 1046
 cnh-094: 1250; 1046; 200
 cnh-095: 1500; 1000; 1200
-cnh-096: 1600; 1046; 1400
-cnh-097: 3300; 220; 1600; 650
+cnh-096: 1600; 1046
+cnh-097: 3300; 2000
 cnh-098: 1300; 1050
 cnh-099: 1250; 1046
 cnh-100: 1250; 1046
