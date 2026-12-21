@@ -56,13 +56,13 @@ Filled batch by batch, from the source each row names.
 | Homo erectus | c. 2 Mya – 110,000 BP | Hammond et al. 2021 (Drimolen); Smithsonian; Rizal et al. 2020 (`wh-019`) |
 | Homo ergaster fossils | c. 1.9 – 1.5 Mya | Australian Museum (`wh-020`) |
 | Oldowan first described | 1934 (Leakey; 1936 also seen) | de la Torre 2011 (`wh-016`) |
-| Out of Africa I: earliest trace beyond Africa / Dmanisi / Java | c. 1.95 Mya / c. 1.85 – 1.78 Mya / c. 1.5 Mya | `wh-022`, Ferring et al. 2011 (`wh-023`) |
+| Out of Africa I: earliest trace beyond Africa / Dmanisi / Java | c. 1.95 Mya / tools c. 1.85 – 1.78, bones c. 1.77 Mya / c. 1.5 Mya; ʿUbeidiya now put at 1.9 Mya or more (2026), Yunxian at 1.77 Mya, disputed — so Dmanisi is the oldest FOSSIL evidence, not flatly the oldest | `wh-022`, Ferring et al. 2011 (`wh-023`) |
 | Turkana Boy | died c. 1.6 – 1.5 Mya (sources split) | Smithsonian; Australian Museum (`wh-021`) |
 | Acheulean | c. 1.76 Mya – 125,000 years ago; the end varies by region | `wh-027` |
-| control of fire: earliest traces / habitual | c. 1.5 Mya / c. 400,000 years ago | `wh-029` |
-| Wonderwerk Cave: oldest tools / fire | c. 1.8 Mya / c. 1 Mya | `wh-030` |
+| control of fire: earliest traces / hearths (Gesher Benot Yaʿaqov) / common | c. 1.5 Mya, debated / c. 780,000 / from c. 400,000 years ago | `wh-029` |
+| Wonderwerk Cave: oldest tools / fire | c. 1.8 Mya / c. 1 Mya, perhaps earlier (1.79 – 1.07 Mya, 2026) | `wh-030` |
 | Java Man deposits | c. 830,000 – 380,000 BP | Pop et al. 2023 (`wh-024`) |
-| Zhoukoudian Locality 1 / Upper Cave | c. 780,000 – 400,000 / c. 35,100 – 33,500 years ago | Smithsonian; Li et al. 2018 (`wh-025`, `wh-026`) |
+| Zhoukoudian Locality 1 / Upper Cave | c. 780,000 – 400,000 / at least 35,100 – 33,500 years ago | Smithsonian; Li et al. 2018 (`wh-025`, `wh-026`) |
 | Homo antecessor (TD6 tooth, direct) | c. 949,000 – 772,000 years ago | `wh-032` |
 | Homo heidelbergensis | c. 700,000 – 200,000 years ago | Smithsonian (`wh-034`) |
 | Neanderthals | c. 400,000 – 40,000 years ago | `wh-035` |
@@ -919,7 +919,7 @@ wh-019: 2; 110,000
 wh-020: 1.9; 1.5; 1975
 wh-021: 1.6; 1.5; 1984
 wh-022: 1.8; 1
-wh-023: 1.85; 1.78; 1991
+wh-023: 1.85; 1.78; 1.77; 1991
 wh-024: 830,000; 380,000; 1891; 1894
 wh-025: 780,000; 400,000; 1941
 wh-026: 780,000; 400,000; 35,100; 33,500
