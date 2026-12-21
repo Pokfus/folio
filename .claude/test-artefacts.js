@@ -210,6 +210,9 @@ function syntheticPool() {
     check("Spark shows a chest on each chip when both rewards are ready", await spark.locator(".spark-chip .chest-svg:visible").count() === 2);
     check("Spark puts daily games directly under the quote and keeps progress in the chips",
       await spark.locator(".daily-quote + .banners > .games-sec:first-child").count() === 1 && await spark.locator(".streak-ribbon, #b-review .xp").count() === 0);
+    check("Spark keeps one chest slot below the greeting and no meter in Daily games",
+      await spark.locator(".spark-head + #chestSlot + .daily-quote").count() === 1 &&
+      await spark.locator("#chestSlot").count() === 1 && await spark.locator(".games-sec .sweep-row, #sweepChest").count() === 0);
     await spark.click(".spark-streak");
     check("the streak chip reveals a completed week and its reward",
       await spark.locator(".sr-wk i.b:visible").count() === 7 && await spark.isVisible("#streakChest.ready"));

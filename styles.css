@@ -12706,12 +12706,6 @@ body[data-theme="spark"] .spark-sample:active{transform:translateY(2px); box-sha
 
 /* The four daily games retain the tap, hold-to-flip, green completion and gold seal. */
 body[data-theme="spark"] .games-sec{order:0; gap:15px;}
-body[data-theme="spark"] .games-sec .sweep-row{flex:0 1 270px;}
-body[data-theme="spark"] .games-sec .sr-count{
-  font-family:var(--sans); font-size:calc(13px * var(--fs)); letter-spacing:0; font-weight:700; color:var(--ink-quiet); text-transform:none;
-}
-body[data-theme="spark"] .games-sec .sr-steps{gap:5px;}
-body[data-theme="spark"] .games-sec .sr-step{height:10px;}
 /* The same treasure chest runs from the progress bars to the animated reveal. */
 body[data-theme="spark"] .chest-svg{fill:url(#spark-red);}
 body[data-theme="spark"] :is(.lvl-chest,.sweep-chest,.sr-chest){opacity:1;}
@@ -12971,9 +12965,6 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   body[data-theme="spark"] .games-sec button.game-tile .gt-glyph{width:34px; height:34px; border-radius:10px;}
   body[data-theme="spark"] .games-sec button.game-tile .gt-glyph svg{width:21px; height:21px;}
   body[data-theme="spark"] .games-sec button.game-tile .gt-title{font-size:calc(13px * var(--fs));}
-  body[data-theme="spark"] .games-sec .sweep-row{flex:1 1 130px; max-width:225px; gap:6px;}
-  body[data-theme="spark"] .games-sec .sr-steps{gap:3px;}
-  body[data-theme="spark"] .games-sec .sr-step{height:7px;}
   body[data-theme="spark"] .page .collection-group > .group-head{padding-block:9px;}
   body[data-theme="spark"] .page .collection .collection-row > .collection-deco{border:0; background:var(--coll-bg,var(--indigo));}
   body[data-theme="spark"] .coll-tabrow{align-items:flex-start; margin-bottom:15px;}
