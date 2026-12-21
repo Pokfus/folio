@@ -13269,7 +13269,8 @@ body[data-theme="spark"] .study-card .answer{
   --card:var(--folio-card); --ink-soft:var(--folio-ink-soft);
 }
 body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
-body[data-theme="spark"] .study-card .answer .val{color:var(--fern);}
+body[data-theme="spark"] .study-card .answer .val{color:#B41419;}
+body[data-theme="spark"].night .study-card .answer .val{color:#FF8580;}
 body[data-theme="spark"] .study-card .ans-side{background:#00000014;}
 body[data-theme="spark"] .study-card .card-quote{
   background:linear-gradient(to left,var(--ice),transparent); border-inline-start-color:var(--ocean);
