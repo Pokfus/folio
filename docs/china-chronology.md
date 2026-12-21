@@ -325,17 +325,17 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 
 | event | the collection says | source |
 |---|---|---|
-| the Neolithic: domestication / the Late Neolithic | c. 8000 – 6000 BCE / c. 2500 – 2000 BCE | Lee et al. 2007; Stevens et al. 2024 (`cnh-041`) |
+| the Neolithic: the usual span / the first domesticated plants | c. 7000 – 1700 BCE / c. 8000 – 6000 BCE | Smithsonian; Lee et al. 2007 (`cnh-041`) |
 | the earliest pottery (Xianrendong, Upper Palaeolithic) | 20,000 – 12,000 BP | `cnh-041`, `cnh-051` |
-| Peiligang culture / also dated | c. 9000 – 7000 BP / c. 9000 – 7500 BP | the cal BP of `cnh-042`'s sources 2 and 3 |
-| rice grown (Shangshan) / millet grown / the first fields | c. 9400 BP / c. 5800 BCE / c. 6000 BP | `cnh-043` |
-| Jiahu lived in / excavated / re-excavated | c. 7000 – 5500 BCE / 1984 – 1987 / 2001 | `cnh-044` |
-| Yangshao culture / also dated | c. 5000 – 3000 BCE / c. 5000 – 2700 BCE | Li et al.; Xiong et al. (`cnh-045`) |
+| Peiligang culture | c. 7000 – 5000 BCE | Wang et al. 2023; Li et al. 2026 (`cnh-042`) |
+| rice grown (Shangshan) / millet grown / the first paddies (Chengtoushan) | c. 7400 BCE / c. 5800 BCE / c. 4500 BCE | Zuo et al. 2017; Leipe et al. 2019; Dal Martello 2025 (`cnh-043`) |
+| Jiahu lived in / dug from | c. 7000 – 5500 BCE / 1983 | McGovern et al. 2004; Zhang et al. 2004 (`cnh-044`) |
+| Yangshao culture / the type site dug | c. 5000 – 3000 BCE / 1921 | Li et al. 2021; Johansson 2016 (`cnh-045`) |
 | Banpo first settled / excavated | c. 4800 BCE / 1954 – 1957 | the Banpo Museum (`cnh-046`) |
-| Hongshan culture / its ritual peak | c. 4500 – 3000 BCE / c. 5800 – 5300 BP | Ning; Drennan et al.; Xu (`cnh-047`) |
+| Hongshan culture / its ritual peak | c. 4500 – 3000 BCE / c. 5,800 – 5,300 years ago | Ning et al. 2020; Xu et al. 2019 (`cnh-047`) |
 | Liangzhu culture | c. 3300 – 2300 BCE | `cnh-048` |
-| Liangzhu jade / also dated | c. 3300 – 2200 BCE / c. 3200 – 2000 BCE | the Cleveland Museum; Liu 2003 (`cnh-049`) |
-| Longshan culture / also dated | c. 3000 – 1900 BCE / c. 2600 – 1900 BCE | Yang 2019; Underhill 1994 (`cnh-050`) |
+| Liangzhu jade | c. 3300 – 2300 BCE | Wang and Shi 2022; Barnes 2018 carries it to 2000 BCE (`cnh-049`) |
+| Longshan culture | c. 2600 – 1900 BCE | Major and Cook 2017; Lee et al. 2007; from 3000 BCE in some accounts (`cnh-050`) |
 | the earliest pottery / diverse forms / painted wares | c. 20,000 – 19,000 BP / c. 9000 – 7000 BP / c. 5000 – 3000 BCE | `cnh-051` |
 | Sanxingdui in use / pits filled / pits found | c. 1700 – 1000 BCE / c. 1200 – 1000 BCE / 1986 | PNAS 2026; Bagley (`cnh-053`) |
 | the Xia: traditional opening / the *Bamboo Annals*' / reconstructed (the Chronology Project) | 2205 BCE / 1989 BCE / c. 2070 – 1600 BCE | `cnh-054`; protected lines `cnh-012`, `cnh-055`, `cnh-057`, `cnh-058` |
@@ -1190,20 +1190,20 @@ cnh-037: 1738
 cnh-038: 960; 987; 2009
 cnh-039: 219; 1725
 cnh-040: 2852; 841
-cnh-041: 8000; 6000; 2500; 2000
-cnh-042: 9000; 7000; 7500
-cnh-043: 9400; 5800; 6000
-cnh-044: 7000; 5500; 1984; 1987; 2001
-cnh-045: 5000; 3000; 2700
-cnh-046: 4800; 1954; 1957
-cnh-047: 4500; 3000; 5800; 5300
+cnh-041: 7000; 1700
+cnh-042: 7000; 5000
+cnh-043: 7400; 5800; 4500
+cnh-044: 7000; 5500
+cnh-045: 5000; 3000
+cnh-046: 4800
+cnh-047: 4500; 3000
 cnh-048: 3300; 2300
-cnh-049: 3300; 2200; 3200; 2000
-cnh-050: 3000; 2600; 1900
+cnh-049: 3300; 2300
+cnh-050: 2600; 1900
 cnh-051: 20,000; 19,000; 9000; 7000; 5000; 3000
-cnh-053: 1700; 1000; 1200; 1986
+cnh-053: 1700; 1000; 1200
 cnh-054: 2205; 1989; 2070; 1600
-cnh-055: 2070; 1600
+cnh-055: 2079
 cnh-056: 500; 200
 cnh-057: 2070; 1600
 cnh-058: 2070; 1600
