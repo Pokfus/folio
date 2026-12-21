@@ -80,6 +80,9 @@ Filled batch by batch, from the source each row names.
 | Lower Palaeolithic ends | c. 400,000 – 200,000 years ago, by region | `wh-047` |
 | Middle Palaeolithic | c. 300,000 – 40,000 years ago (nearer 50,000 in places) | Ruan et al. (`wh-048`) |
 | Upper Palaeolithic begins (Eurasia) / ends | c. 45,000 / c. 11,500 years ago | Hublin 2020; Riede et al. 2024 (`wh-049`) |
+| Middle Stone Age begins | c. 300,000 years ago by convention, but patchy: typical tools c. 500,000 – 400,000 inland, c. 230,000 on South Africa's southern coast | Blackwood et al. 2026 (`wh-055`) |
+| Ice over the land at the Last Glacial Maximum / now | about 32% / 10% **of the land**, never of Earth's surface | NSIDC (`wh-051`, `wh-052`) |
+| ice ages argued | Esmark 1824, before Agassiz 1837; oldest glacial beds c. 2.9 billion years | Hestmark 2018; Hofmann and Bindeman 2023 (`wh-051`) |
 | Pleistocene | c. 2.58 Mya – 11,700 BP (base redefined 2009) | ICS (`wh-050`) |
 | ice age: Antarctic ice / northern ice / Cryogenian | from c. 34 Mya / from c. 2.7 Mya / c. 720 – 635 Mya | Hansen; Batchelor; Hoffman (`wh-051`) |
 | Last Glacial Period | c. 115,000 – 11,700 BP | NEEM 2013; Walker et al. 2009 (`wh-052`) |
@@ -949,7 +952,7 @@ wh-047: 2.6; 400,000; 200,000
 wh-048: 300,000; 40,000; 41,000; 39,000
 wh-049: 45,000; 11,500; 19,000; 14,000
 wh-050: 2.58; 11,700; 2009
-wh-051: 2.4; 34; 1837
+wh-051: 2.4; 34; 1824; 1837
 wh-052: 115,000; 11,700; 26,500; 19,000
 wh-053: 26,500; 19,000; 21,000
 wh-054: 12,000
