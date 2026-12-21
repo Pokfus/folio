@@ -112,8 +112,12 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Cyclopean walls of the Argolid | c. 1350 – 1200 BCE; last great circuits c. 1250 BCE | Odysseus (Mycenae, history tab): first Cyclopean wall c. 1350 BC; Rutter, Lesson 21: earliest systems later LH IIIA, the final ones "ca. 1250 B.C."; Odysseus (Tiryns): begun in the 14th century, finished at the end of the 13th (`gr-066`, `gr-067`) |
 | Fall of the mainland palaces | c. 1200 BCE; Pylos c. 1200 – 1180 BCE | Tiryns and Midea "around 1200 BC" (Odysseus; Swedish Institute); Thebes "not long after 1225 BC" (Aravantinos et al., via Dickey's BMCR review) or c. 1200 (Thebes museum); Pylos c. 1200 – 1180 BCE, early LH IIIC (Judson 2023) and LH IIIC Early (Middleton 2024) (`gr-067` – `gr-070`) |
 | Gla | in use c. 1300 – 1190 BCE | the excavators (Lane and Kountouri, MYNEKO 2016): LH IIIB fortress ca. 1300 – 1190 BCE, burnt once, rebuilt, burnt again ca. 1190; the Thebes museum "close to 1200 BC". Rutter's early-LH IIIB destruction is superseded (`gr-071`) |
+| Tiryns: walls and fall | first wall 14th century BCE, last extension c. 1250 BCE, palace burnt c. 1200 BCE | Rutter, Lesson 21; an earthquake is not supported when tested (Maran 2022, p. 232; Hinojosa-Prieto 2020), so never state it as the cause (`gr-067`) |
+| Midea: wall and fall | wall c. 1250 BCE, burnt c. 1200 BCE, cause open | Demakopoulou 2007 (pottery in the foundation trenches); Hinojosa-Prieto 2020 against an earthquake (`gr-070`) |
+| Thebes: Mycenaean palace | c. 1400 – 1200 BCE; the House of Cadmus burnt early in the 13th century BCE | Rutter, Lesson 20; the Thebes museum; Dakouri-Hild 2001 (`gr-069`) |
 | Kopais dyke | c. 1250 BCE (mid-13th century); modern drainage 1882 – 1931 | Kountouri et al. 2013: pottery from the dyke is LH IIIB, "the middle of the 13th century BC"; AROURA for the French (1882) and British (1887 – 1931) companies. The old card's "reflooded c. 1100 BCE" traces to Mamassis's misreading of Strabo and is dropped; the card gives "perhaps between 1200 and 1100 BCE" after Lauffer (via AROURA) in prose only (`gr-099`) |
 | Linear B tablets on the mainland | c. 1400 – 1200 BCE | the convention of the B8 cards on Linear B and Mycenaean institutions (`gr-074` – `gr-087`, `gr-095`, `gr-096`); Palaima 1999 gives "end of LM II (ca. 1400 B.C.) to the end of LH IIIB (ca. 1200 B.C.)" |
+| Fire of the Palace of Nestor; the Pylos tablets | c. 1200 – 1180 BCE | the beginning of LH IIIC (Judson 2022); older accounts say the end of LH IIIB, c. 1200 (`gr-068`, `gr-077`) |
 | Decipherment of Linear B | announced 1 July 1952; first paper 1953; *Documents* 1956 | the Cambridge Mycenaean Epigraphy Group and the British Academy memoir of Chadwick (`gr-075`) |
 | Dendra cuirass tomb (chamber tomb 12) | c. 1400 BCE; found 1960 | the Swedish Institute at Athens: "end of the 15th century BC"; the old "c. 1500 BCE" is dropped (`gr-088`) |
 | Vapheio tholos | 15th century BCE (c. 1500 – 1400 BCE); found 1889 | the Athens museum's date for the Vapheio amethyst seal; Tsountas and Manatt, p. 7, for the 1889 dig. No open source dates the cups themselves (`gr-092`) |
@@ -1328,18 +1332,18 @@ gr-062: 1600; 1500; 1876
 gr-063: 1650; 1500
 gr-064: 1700; 1600; 1525; 1275; 1250
 gr-065: 1350; 1250
-gr-066: 1350; 1200; 1250
-gr-067: 1200; 1884; 1885
-gr-068: 1200; 1180; 1939
-gr-069: 1200; 1993; 1995
-gr-070: 1200; 1983
-gr-071: 1300; 1190
-gr-072: 1350; 1200
-gr-073: 1250; 1200
-gr-074: 1400; 1200
-gr-075: 1952; 1953; 1956
+gr-066: 1350; 1200
+gr-067: 1200
+gr-068: 1300; 1200; 1180
+gr-069: 1400; 1200
+gr-070: 1250; 1200
+gr-071: 1300; 1250; 1200
+gr-072: 1400; 1200
+gr-073: 1400; 1200; 1250
+gr-074: 1400; 1200; 1952
+gr-075: 1952; 1953
 gr-076: 1400; 1200
-gr-077: 1200; 1939
+gr-077: 1200; 1180; 1939
 gr-078: 1400; 1200
 gr-079: 1400; 1200
 gr-080: 1400; 1200
