@@ -12631,7 +12631,7 @@ body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
 }
 body[data-theme="spark"]:is(.night,.hc) .page .review-group > #b-review.rv-banner{--sky:#092976; --sky-2:#1244A4;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
-  inset:auto 0 0 auto; width:min(63%,617px); mask:none; opacity:1;
+  inset:auto 0 0 auto; width:min(63%,617px); opacity:1;
 }
 body[data-theme="spark"] .page .rv-banner .body{max-width:54%; flex:auto;}
 body[data-theme="spark"] .page .rv-banner .hero-eyebrow{
@@ -12904,7 +12904,7 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
 }
 @media (min-width:641px) and (max-width:980px){
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
-    width:53%; mask-image:linear-gradient(to right,transparent 29%,black 37%);
+    width:53%;
   }
 }
 @media (max-width:640px){
@@ -12948,7 +12948,6 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   }
   body[data-theme="spark"] .page .rv-banner .rv-stack::before{
     bottom:100%; width:min(54%,200px);
-    mask-image:linear-gradient(to right,transparent 24%,black 40%);
   }
   body[data-theme="spark"] .page .rv-banner .stat b{font-size:calc(17px * var(--fs));}
   body[data-theme="spark"] .page .rv-banner .stat span{font-size:calc(9px * var(--fs)); letter-spacing:.06em;}
@@ -13091,6 +13090,9 @@ body[data-theme="spark"] #b-review::before, body[data-theme="spark"] .rv-stack::
      phone, crop the far edge of the view without enlarging the page. */
   content:""; position:absolute; right:0; bottom:0; pointer-events:none;
   aspect-ratio:var(--scene-width)/216;
+  /* Blend the foothills farther left than the sky above the text.
+     Keep the fade inside the scenery to preserve the wizard's colours. */
+  mask-image:linear-gradient(75deg,transparent 4%,rgb(0 0 0 / .15) 13%,rgb(0 0 0 / .85) 28%,black 37%);
   background:var(--wizard) left calc(100% * 194 / (var(--scene-width) - 181)) bottom 49%
       / calc(100% * 181 / var(--scene-width)) auto no-repeat,
     var(--scene) left bottom / auto 100% no-repeat;
@@ -13289,10 +13291,11 @@ body[data-theme="spark"] .th-dot:not(.gone){background:var(--leaf);}
 @media(max-width:640px){
   body[data-theme="spark"] #b-review, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){--scene-width:450;}
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)){
-    padding:17px min(39%,180px) 18px 17px; min-height:clamp(128px,36vw,162px); text-align:left; border-radius:19px;
+    padding:17px min(45%,224px) 18px 17px; min-height:clamp(128px,36vw,162px); text-align:left; border-radius:19px;
   }
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{
-    width:min(64%,318px); mask-image:linear-gradient(to right,transparent 32%,black 45%);
+    width:min(64%,318px);
+    mask-image:linear-gradient(75deg,transparent 14%,rgb(0 0 0 / .15) 23%,rgb(0 0 0 / .85) 35%,black 43%);
   }
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) h1{font-size:calc(24px * var(--fs)); letter-spacing:-.04em;}
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) p{font-size:calc(13px * var(--fs));}
