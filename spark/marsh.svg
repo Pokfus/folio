@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 216">
+  <defs>
+    <path id="light" fill="#ffff82" d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12"/>
+    <g id="bubble"><circle r="14" fill="#9affc4" fill-opacity=".29" stroke="#88ffe4" stroke-width="2"/><circle cx="-5" cy="-6" r="3" fill="white"/></g>
+  </defs>
+  <circle cx="282" cy="114" r="102" fill="#6bffd3" opacity=".28"/>
+  <circle cx="282" cy="114" r="86" fill="#bcff90" opacity=".48"/>
+  <use href="#bubble" x="125" y="61"/><use href="#bubble" transform="translate(165 34) scale(.5)"/>
+  <use href="#bubble" transform="translate(386 112) scale(.8)"/><use href="#bubble" transform="translate(177 146) scale(.6)"/>
+  <use href="#light" x="78" y="120"/><use href="#light" x="170" y="88"/><use href="#light" x="226" y="44"/><use href="#light" x="388" y="67"/>
+  <path fill="#009d91" d="M0 216Q32 163 89 190Q53 124 117 167Q99 75 172 171Q219 94 231 167L374 174Q382 85 420 96V216Z"/>
+  <path fill="#014f6a" d="M28 216Q77 170 150 196Q265 154 420 156V216Z"/>
+  <path fill="#18c6c6" d="M79 216Q169 169 420 182V216Z"/>
+  <ellipse fill="#04738a" cx="279" cy="202" rx="118" ry="12"/>
+  <path fill="#4dd932" d="M155 188C155 165 404 160 404 188C404 209 262 216 155 195L207 191Z"/>
+  <ellipse fill="#15a656" cx="279" cy="189" rx="71" ry="12"/>
+  <path fill="#064e55" d="M48 216Q49 179 110 194Q77 124 135 170Q153 114 167 192Q207 168 215 216ZM352 216Q336 179 378 190Q371 115 404 170Q399 134 420 129V216Z"/>
+  <path fill="#43df95" d="M81 216Q62 188 125 205Q115 161 141 189Q170 171 162 201L192 216ZM368 216Q345 179 396 198Q372 150 411 180L420 152V216Z"/>
+  <path fill="#ff70b6" d="M132 212Q100 206 96 178L119 186L130 162L145 187L169 179Q165 209 132 212"/>
+  <path fill="#ffd6bc" d="M132 211Q112 197 130 173Q148 196 132 211"/>
+</svg>
