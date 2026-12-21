@@ -338,31 +338,31 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | Longshan culture | c. 2600 – 1900 BCE | Major and Cook 2017; Lee et al. 2007; from 3000 BCE in some accounts (`cnh-050`) |
 | the earliest pottery / diverse forms / painted wares | c. 20,000 – 19,000 BP / c. 9000 – 7000 BP / c. 5000 – 3000 BCE | `cnh-051` |
 | Sanxingdui in use / pits filled / pits found | c. 1700 – 1000 BCE / c. 1200 – 1000 BCE / 1986 | PNAS 2026; Bagley (`cnh-053`) |
-| the Xia: traditional opening / the *Bamboo Annals*' / reconstructed (the Chronology Project) | 2205 BCE / 1989 BCE / c. 2070 – 1600 BCE | `cnh-054`; protected lines `cnh-012`, `cnh-055`, `cnh-057`, `cnh-058` |
+| the Xia: traditional opening / the *Bamboo Annals* system’s / reconstructed (the Chronology Project) | 2205 BCE / 1989 BCE / c. 2070 – 1600 BCE | `cnh-012`, `cnh-054`; Qi’s accession 2196 and Shaokang’s return 2079 BCE by the usual tradition (`cnh-057`, `cnh-055`), Jie’s fall c. 1600 BCE by modern estimate (`cnh-058`) |
 | the *Tribute of Yu* written | c. 475 – 221 BCE (the Warring States) | Allan 2017; Li Xiaojie 2023 (`cnh-056`) |
 | the Songs of the Five Sons first attested (Mei Ze's copy) | 317 – 322 CE | `cnh-059` |
 | the *Bamboo Annals* compiled / found | c. 299 BCE / 279 CE | `cnh-060` |
 | the Doubting Antiquity School: Gu Jiegang's letter / the first *Gushi bian* volume | 1923 / 1926 | Chen Minzhen 2019; Hummel (`cnh-061`) |
-| Erlitou culture / also dated | c. 1800 – 1530 BCE / c. 1900 – 1500 BCE | Xie 2020; Liu 2003 (`cnh-062`) |
-| the Erlitou site occupied / found | c. 1750 – 1530 BCE / 1959 | Xie et al.; Lee (`cnh-063`) |
-| Erlitou's foundry / its first bronze vessels | c. 1800 – 1700 BCE / c. 1700 – 1600 BCE | Liu 2003 (`cnh-064`) |
-| the Chronology Project: ran / results / full report | 1996 – 2000 / 9 November 2000 / 2022 | Shaughnessy 2023; Lee (`cnh-065`) |
+| Erlitou culture / also dated | c. 1750 – 1530 BCE / c. 1900 or 1800 – 1500 BCE | the excavators' 2014 report in Jia 2019; He et al. 2022 (`cnh-062`, `cnh-052`, `cnh-054`) |
+| the Erlitou site occupied / found | c. 1750 – 1530 BCE / 1959 | Jia 2019; Campbell 2014 (`cnh-063`) |
+| Erlitou's metalwork / its first bronze vessels | c. 1750 – 1530 BCE / c. 1600 – 1500 BCE | Chen et al. 2022; Peng 2024 (`cnh-064`) |
+| the Chronology Project: ran / full report | 1996 – 2000 / 2022 | Shaughnessy 2023; Chen 2023 (`cnh-065`) |
 
 ## Shang
 
 | event | the collection says | source |
 |---|---|---|
-| the Shang (the Chronology Project's) and its phases | c. 1600 – 1046 BCE; early c. 1600 – 1400, middle c. 1400 – 1250, late c. 1250 – 1050 BCE | `cnh-066` |
+| the Shang (the Chronology Project's) / the last capital | c. 1600 – 1046 BCE / c. 1250 – 1046 BCE | Chen 2023; Campbell 2014 (`cnh-066`) |
 | the Basic Annals of Yin written | c. 100 BCE | `cnh-067` |
-| Tang of Shang (protected line) | c. 1600 BCE, in tradition | `cnh-068` |
-| Yinxu occupied / the first seasons / World Heritage | c. 1250 – 1046 BCE / 1928 – 1937 / 2006 | Niu 2018; Chang 1986 (`cnh-069`) |
+| Tang of Shang (protected line) | c. 1600 BCE, by modern estimate; also 1554 BCE | Major and Cook 2017; Schneewind 2022 (`cnh-068`) |
+| Yinxu occupied / the first digs / World Heritage | c. 1250 – 1046 BCE / 1928 – 1937 / 2006 | Zhang et al. 2017; Niu 2018; UNESCO (`cnh-069`) |
 | Shang bronze inscriptions cast | c. 1300 – 1046 BCE | `cnh-070` |
-| oracle bone script in use / identified | c. 1250 – 1046 BCE / 1899 | Liu et al. 2021 (`cnh-071`) |
-| Shang divination inscribed | c. 1250 – 1046 BCE | `cnh-072` |
-| Wu Ding (protected line) / the eclipses | c. 1250 – 1192 BCE / 1201 – 1181 BCE | the Chronology Project (`cnh-073`) |
-| Fu Hao's death (protected line) / her tomb buried / excavated | c. 1200 BCE / c. 1250 – 1192 BCE / 1976 | `cnh-074`, `cnh-075` |
-| Shang kingship / Shangdi first attested / ancestor worship recorded | c. 1600 – 1046 BCE / c. 1250 BCE / c. 1250 – 1046 BCE | `cnh-076`, `cnh-077`, `cnh-078` |
-| human sacrifice in the late Shang record / Xibeigang in use | c. 1250 – 1046 BCE | `cnh-079`, `cnh-080` |
+| oracle bone script in use / identified | c. 1250 – 1046 BCE / 1899, by Wang Yirong | Ottaviano et al. 2026; Liu et al. 2021 (`cnh-071`) |
+| Shang divination inscribed | c. 1250 – 1046 BCE | Flad 2008; Fracasso 2013 (`cnh-072`) |
+| Wu Ding (protected line) | c. 1250 – 1192 BCE, often given; some later or shorter | Major and Cook 2017; Schwartz 2019 (`cnh-073`) |
+| Fu Hao's death (protected line) / her tomb buried / excavated | c. 1200 BCE / c. 1200 BCE / 1976 | Yang 2014; Thote and Bagley 2004; Ebrey (`cnh-074`, `cnh-075`) |
+| Shang kingship / Shangdi first attested / ancestor worship recorded | c. 1600 – 1046 BCE / c. 1250 BCE / c. 1250 – 1046 BCE | Clark and Sidharta 2026; Zhang et al. 2016 (`cnh-076`, `cnh-077`, `cnh-078`) |
+| human sacrifice in the late Shang record / Xibeigang in use | c. 1250 – 1046 BCE | Zhang et al. 2016; Mizoguchi and Uchida 2018 (`cnh-079`, `cnh-080`) |
 | Chinese ritual bronzes made / piece-mould casting's main use | c. 1600 – 221 BCE / c. 1600 – 256 BCE | `cnh-081`, `cnh-082` |
 | the ding first in bronze / the first four-legged ding | c. 1700 – 1600 BCE / c. 1640 – 1400 BCE | `cnh-083` |
 | Shang bronze decoration: dense patterns / high relief | c. 1500 – 1300 BCE / c. 1200 BCE | `cnh-084` |
@@ -1150,6 +1150,7 @@ records what the other thread wrote, so a draft that drops one of its figures fr
 cnh-001: 900; 800; 200; 300
 cnh-007: 2697; 357; 100
 cnh-031: 900; 1000
+cnh-052: 7000; 1750; 1530
 cnh-837: 604
 cnh-834: 372; 289
 cnh-963: 310; 616; 1103; 1734
@@ -1202,28 +1203,28 @@ cnh-049: 3300; 2300
 cnh-050: 2600; 1900
 cnh-051: 20,000; 19,000; 9000; 7000; 5000; 3000
 cnh-053: 1700; 1000; 1200
-cnh-054: 2205; 1989; 2070; 1600
+cnh-054: 2205; 2070; 1600
 cnh-055: 2079
 cnh-056: 475; 221
 cnh-057: 2196
 cnh-058: 1600
 cnh-059: 317; 322
 cnh-060: 299; 279
-cnh-061: 1923; 1926
-cnh-062: 1800; 1530; 1900; 1500
+cnh-061: 1926; 1941
+cnh-062: 1750; 1530; 1959
 cnh-063: 1750; 1530; 1959
-cnh-064: 1800; 1700; 1600
-cnh-065: 1996; 2000; 2022
-cnh-066: 1600; 1046; 1400; 1250; 1050
+cnh-064: 1750; 1530; 1600; 1500
+cnh-065: 2070; 1600; 1046; 1996; 2000; 2022
+cnh-066: 1600; 1046; 1250
 cnh-067: 100
 cnh-068: 1600
-cnh-069: 1250; 1046; 1928; 1937; 2006
+cnh-069: 1250; 1046; 1928; 1937
 cnh-070: 1300; 1046
-cnh-071: 1250; 1046; 1899
+cnh-071: 1250; 1046
 cnh-072: 1250; 1046
-cnh-073: 1250; 1192; 1201; 1181
-cnh-074: 1200
-cnh-075: 1250; 1192; 1976
+cnh-073: 1250; 1192
+cnh-074: 1200; 1976
+cnh-075: 1200
 cnh-076: 1600; 1046
 cnh-077: 1250
 cnh-078: 1250; 1046
