@@ -228,6 +228,8 @@ have not this session.
   fails until it is. To correct a link, edit its entry in `wiki-links.json`, add `"manual": true` (a re-run then never
   overwrites it) and run the applier. 📖 `docs/wikipedia-links-audit.md` — READ BEFORE CHANGING A CARD'S LINK OR THE RESOLVER (the cards still needing a human decision).
 
+📖 `docs/combined-audit.md` — READ BEFORE AUDITING A HUNDRED CARDS OF ANY COLLECTION (every audit in one pass, many threads at once).
+
 ### The planned collections
 
 | collection or deck | id | prefix | plan | decks / leaves | state |
