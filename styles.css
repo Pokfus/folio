@@ -13092,7 +13092,7 @@ body[data-theme="spark"] .home-trio .ht-cell:nth-child(even),body[data-theme="sp
 body[data-theme="spark"] .home-otd{border-top:6px solid #FF7648;}
 body[data-theme="spark"] .daily-quote{
   margin:0 auto clamp(16px,2vw,24px); padding:clamp(14px,2vw,22px) 20px;
-  background:var(--lilac); width:100%; max-width:none; border-radius:20px;
+  width:100%; max-width:none;
 }
 
 /* Let the distant hills stretch edge to edge, but keep the sky and the
