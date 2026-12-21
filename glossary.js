@@ -16559,7 +16559,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Upper_Paleolithic": "c. 45,000 years ago",
 "Lower_Paleolithic": "c. 2.6 Mya – 250,000 years ago",
 "Pleistocene": "c. 2.58 Mya – 11,700 BP",
-"Australopithecus": "c. 4.2 - 2 Mya",
+"Australopithecus": "c. 4.2 – 2 Mya",
 "Sonia_Harmand": "b. 1974",
 "John_Lubbock,_1st_Baron_Avebury": "1834–1913",
 "Neanderthal": "c. 400,000 – 40,000 years ago",
