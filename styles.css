@@ -13048,7 +13048,7 @@ body[data-theme="spark"] .home-trio .ht-cell:nth-child(odd),body[data-theme="spa
 body[data-theme="spark"] .home-trio .ht-cell:nth-child(even),body[data-theme="spark"] .home-reading{background:var(--ice);}
 body[data-theme="spark"] .home-otd{border-top:6px solid #FF7648;}
 body[data-theme="spark"] .daily-quote{
-  margin:0 auto clamp(16px,2vw,24px); padding:clamp(28px,4vw,44px) 20px;
+  margin:0 auto clamp(16px,2vw,24px); padding:clamp(56px,8vw,88px) 20px;
   width:100%; max-width:none;
 }
 
