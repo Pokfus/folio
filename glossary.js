@@ -24311,7 +24311,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Anime": "1917–",
 "Hayao_Miyazaki": "1941–",
 "Manga": "1814–",
-"Minos_Kalokairinos": "1843 – 1907"
+"Minos_Kalokairinos": "1843 – 1907",
+"Scorpion_Macehead": "c. 3100 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

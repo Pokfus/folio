@@ -242,10 +242,11 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | Tell es-Sakan occupied | c. 3300 – 3000 BCE | de Miroschedji and others 2001 (`eg-042`) |
 | the Gebel el-Arak Knife made (the Louvre's stylistic date) | c. 3600 – 3200 BCE | the Louvre's record (`eg-043`) |
 | ripple-flaked knives made (the Oriental Institute catalogue) | c. 3400 – 3100 BCE | Hikade in *Before the Pyramids* (`eg-044`) |
-| Tomb U-j: the excavator's radiocarbon / Wengrow's date | c. 3200 – 3150 BCE / c. 3300 BCE | Dreyer; Wengrow, both in *Before the Pyramids* (`eg-046`) |
+| Egyptian hieroglyphs: the earliest, in Tomb U-j (the excavator's radiocarbon c. 3200 – 3150 BCE, Wengrow's c. 3300 BCE) / the last dated / the decipherment | c. 3320 BCE / 24 August 394 CE / 1822 CE | Stauder 2010; Dreyer 2011; Kockelmann 2012; Uljas 2025 (`eg-046`) |
 | year labels in use (Naqada IIIC to early IIID) | c. 3085 – 2867 BCE | Piquette 2018 (`eg-047`) |
 | a carved ceremonial palette (the Met's date for 28.9.8) | c. 3200 – 3100 BCE | the Met's record (`eg-049`) |
 | the Narmer Palette: Anđelković's date / O'Connor's | c. 3150 BCE / c. 3000 BCE | *Before the Pyramids* (`eg-050`) |
+| the unification of Egypt, a process complete about the time of Narmer | c. 3100 BCE | Köhler 2011; Campagno 2013 (`eg-052`) |
 | "Dynasty 0" (Naqada IIIa–b) / its end at Aha's accession (Dee's model) | c. 3200 – 3050 BCE / c. 3111 – 3045 BCE | Campagno; Dee and others 2013 (`eg-053`) |
 | the Turin King List papyrus (the Museo Egizio's date) | c. 1279 – 1213 BCE | the Museo Egizio's record Cat. 1874 (`eg-054`) |
 | the *Aegyptiaca* written: the Museo Egizio / Moyer | c. 282 – 246 BCE / c. 255 – 240 BCE | `eg-055` |
@@ -368,10 +369,11 @@ eg-041: 3900; 3400; 3700; 3500
 eg-042: 3300; 3000
 eg-043: 3600; 3200; 1914
 eg-044: 3400; 3100
-eg-046: 3300; 3200; 3150
+eg-046: 3320; 394; 1822
 eg-047: 3085; 2867
 eg-049: 3200; 3100
 eg-050: 3150; 3000
+eg-052: 3100
 eg-053: 3200; 3050; 3111; 3045
 eg-054: 1279; 1213
 eg-055: 282; 246; 255; 240

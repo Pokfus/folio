@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T22:47Z",
+ "generated": "2026-12-21T23:00Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 10509,
-  "redirect-broader": 972,
+  "redirect-broader": 973,
   "redirect-variant": 562,
   "section-redirect": 207,
-  "none": 1216,
+  "none": 1215,
   "disambig-resolved": 118,
   "disambiguation": 134,
   "list-page": 5,
@@ -41854,18 +41854,11 @@
    "status": "ok"
   },
   "eg-046": {
-   "answer": "Tomb U-j",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Scorpion I",
-    "Umm El Qa'ab",
-    "Ancient Egyptian funerary practices",
-    "House of Eternity (Ancient Egypt)",
-    "Ancient Egyptian afterlife beliefs"
-   ]
+   "answer": "Egyptian hieroglyphs",
+   "title": "Egyptian hieroglyphs",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-047": {
    "answer": "year label",
@@ -41917,11 +41910,12 @@
    "status": "ok"
   },
   "eg-052": {
-   "answer": "Menes",
-   "title": "Menes",
-   "url": "https://en.wikipedia.org/wiki/Menes",
+   "answer": "unification of Egypt",
+   "title": "Upper and Lower Egypt",
+   "url": "https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt",
    "via": "glossary",
-   "status": "ok"
+   "status": "redirect-broader",
+   "from": "Unification of Egypt"
   },
   "eg-053": {
    "answer": "Dynasty 0",

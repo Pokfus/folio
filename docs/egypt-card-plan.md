@@ -65,7 +65,9 @@ Each was changed here in the same commit as the card that changed it.
 `eg-015` is now *Nabta Playa*;
 `eg-016` is now *African cattle pastoralism*;
 `eg-017` is now *The Neolithic in Egypt*;
-`eg-028` is now *The Naqada culture*. The older notes below record why each was once steered away.
+`eg-028` is now *The Naqada culture*;
+`eg-046` is now *Egyptian hieroglyphs*;
+`eg-052` is now *The unification of Egypt*. The older notes below record why each was once steered away.
 `eg-021` stays *Barley*, because `eg-873` teaches emmer.
 
 **`eg-001` Ancient Egypt → Kemet, the Black Land (taken back, above).** `Ancient_Egypt` has been a cited glossary term since
@@ -682,13 +684,13 @@ safe.
     eg-043  Gebel el-Arak Knife
     eg-044  The ripple-flaked knife
     eg-045  Egyptian faience
-    eg-046  Tomb U-j
+    eg-046  Egyptian hieroglyphs
     eg-047  The year label
     eg-048  Scorpion Macehead
     eg-049  Ceremonial palettes
     eg-050  Narmer Palette
     eg-051  Narmer
-    eg-052  Menes
+    eg-052  The unification of Egypt
     eg-053  Dynasty 0
     eg-054  Turin King List
     eg-055  Manetho's Aegyptiaca

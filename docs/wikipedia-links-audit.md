@@ -30,17 +30,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `redirect-variant` | 562 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 972 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 973 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 134 | only a disambiguation page; no link could be chosen |
-| `none` | 1216 | nothing matched; no link |
+| `none` | 1215 | nothing matched; no link |
 
-**12179 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12180 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (972)
+## Redirected to a differently named article — check each (973)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -165,6 +165,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ec-096` **supply curve** → [Supply (economics)](https://en.wikipedia.org/wiki/Supply_(economics)) (from `Supply curve`)
 - `ec-098` **market equilibrium** → [Economic equilibrium](https://en.wikipedia.org/wiki/Economic_equilibrium) (from `Market equilibrium`)
 - `eg-004` **Two Lands** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Two Lands`)
+- `eg-052` **unification of Egypt** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Unification of Egypt`)
 - `eg-063` **Umm el-Qa'ab** → [Umm El Qa'ab](https://en.wikipedia.org/wiki/Umm_El_Qa'ab) (from `Umm el-Qa'ab`)
 - `eg-064` **retainer sacrifice** → [Human sacrifice](https://en.wikipedia.org/wiki/Human_sacrifice) (from `Retainer sacrifice`)
 - `eg-068` **Peribsen** → [Seth-Peribsen](https://en.wikipedia.org/wiki/Seth-Peribsen) (from `Peribsen`)
@@ -1517,7 +1518,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1216)
+## No article found (1215)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1718,7 +1719,6 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `eg-037` **Tomb 100** — search suggests `List of Theban tombs`, `Discovery of the tomb of Tutankhamun`, `Tomb`, `Hierakonpolis`, `Tomb of Tutankhamun`
 - `eg-039` **Cemetery U** — search suggests `Umm El Qa'ab`, `Egypt–United Kingdom relations`, `Hedjet`, `Branch (hieroglyph)`, `Scorpion I`
 - `eg-044` **ripple-flaked knife** — search suggests `Gebel el-Arak Knife`, `Prehistoric Egypt`, `Naqada III`, `Oldowan`, `Mirror`
-- `eg-046` **Tomb U-j** — search suggests `Scorpion I`, `Umm El Qa'ab`, `Ancient Egyptian funerary practices`, `House of Eternity (Ancient Egypt)`, `Ancient Egyptian afterlife beliefs`
 - `eg-047` **year label** — search suggests `Egypt`, `2026 in Egypt`, `Ancient Egypt`, `Egypt Central`, `Egyptian hieroglyphs`
 - `eg-049` **ceremonial palette** — search suggests `Cosmetic palette`, `Narmer Palette`, `Battlefield Palette`, `Serpopard`, `List of ancient Egyptian palettes`
 - `eg-071` **Sema-tawy** — search suggests `Upper and Lower Egypt`, `Horus`, `Alexandria`, `List of Egyptian hieroglyphs`, `Teti`
