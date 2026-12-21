@@ -78,21 +78,26 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Knossos first settled | c. 6900 – 6600 BCE | Douka et al. 2017, modelled radiocarbon |
 | Mycenaean palaces | c. 1400 – 1200 BCE | Rutter, Lesson 20: Mycenae, Tiryns and Thebes no earlier than LH IIIA2 (ca. 1400 – 1340), Pylos and Gla LH IIIB; all destroyed at the end of LH IIIB, and no LH IIIC palace is known (`gr-056`) |
 | Malia: Old / New palace; reoccupied | c. 1900 – 1700 / 1700 – 1450; c. 1375 – 1200 BCE | the École française d'Athènes' own periodisation, which puts Malia's break at 1700 rather than 1750 |
-| Phaistos: Old / New palace | c. 1900 – 1750 / 1750 – 1470 BCE | Rutter's pair; the Hellenistic town was razed by Gortyn in the mid-2nd century BCE (Strabo 10.4.14) |
-| Zakros: older building; palace | c. 1900 BCE; c. 1750 – 1470 BCE | Odysseus (Greek ministry) for the older building; the palace is MM IIIA – LM IB |
-| Gournia town | c. 1750 – 1490 BCE | Gournia Excavation Project |
+| Phaistos: Old / New palace | c. 1900 – 1750 / 1750 – 1470 BCE | Rutter's pair; the central court is about 51 × 22 m (Vander Beken 2013; Driessen 2021), not the 63 m older pages give; the Hellenistic town was razed by Gortyn c. 170 – 150 BCE (Strabo 10.4.14; Whitley, BSA 118, 2023) |
+| Zakros palace | c. 1750 BCE or later – 1470 BCE | no remains of an older palace; the main building phase is mature LM IA into LM IB by its pottery (Vander Beken 2013; Sbonias, AJA 115.3, 2011). The ministry's older building of c. 1900 BCE is not supported and was dropped (audit of Dec 2026) |
+| Gournia town | settled from the Final Neolithic; laid out c. 1750 BCE; destroyed in LM IB, c. 1470 BCE | Hesperia 84 (2015), 457–59: palace and street plan of MM IIIA, destructions early and late in LM IB |
 | Cretan hieroglyphic in use | c. 1900 – 1700 BCE | MM IB – MM III (Meissner and Salgarella 2024); MM III ends 1700/1675 (Graziadio 2025) |
 | Linear A in use | c. 1800 – 1450 BCE | SigLA |
 | LM IB destructions | mid-15th century BCE | Manning 2022; the collection's figure stays `c. 1470 BCE`, and a card may say "the mid-15th century" |
 | Kamares ware | c. 1900 – 1750 BCE | MM IB – MM IIB on Rutter's chronology page; his Lesson 10 still dates MM IB 2000/1950 – 1900/1850, the older scheme, and the collection follows the chronology page |
 | Phaistos Disc made | c. 1700 BCE | MM IIIA as the likeliest date (Meissner and Salgarella 2024); the Heraklion museum says the 17th century; the find context gives only a latest date |
 | Temple Repositories filled | c. 1700 BCE | MM III (Rutter); the museum dates the smaller snake goddess to about 1600 BCE, and `gr-024` gives both |
-| Bull-leaping (Taureador) fresco | soon after 1550 BCE | the Heraklion museum's date; inside the Neopalatial figured-fresco horizon, which is c. 1750 – 1470 |
-| Marine Style | c. 1500 BCE, ending c. 1470 BCE | LM IB; the museum dates the Phaistos and Zakros rhyta to about 1500 |
+| Bull-leaping (Taureador) fresco | c. 1450 – 1400 BCE | the Heraklion museum's present page; its older ministry page said soon after 1550 BCE, which `gr-023` no longer follows |
+| Temple Repositories, with the Snake Goddess figurines | c. 1700 – 1600 BCE | MM III pottery against the museum's c. 1600 for the destruction (`gr-024`) |
+| Kamares ware | c. 1900 – 1750 BCE | the age of the first palaces (`gr-025`) |
+| Cycladic figurines | c. 3100 – 2000 BCE; the folded-arm heyday c. 2700 – 2400 BCE | Museum of Cycladic Art; Rutter, Lesson 4 (`gr-003`) |
+| Royal Road, Knossos | c. 1900 – 1400 BCE | Middle Minoan I to at least Late Minoan II/IIIA, the ministry's site panel (`gr-036`) |
+| Clay larnakes | from EM III, c. 2200 – 2050 BCE; the painted chests c. 1400 – 1200 BCE | Houseman 2013, after Manning; Watrous 1991 (`gr-034`) |
+| Marine Style | c. 1500 – 1470 BCE | LM IB (`gr-026`) |
 | Peak sanctuaries | worship from c. 1900 BCE; buildings c. 1750 BCE; decline after c. 1470 BCE | Rutter, Lesson 15 |
 | Cult caves | worship from c. 1900 BCE; still visited to c. 1075 BCE | Rutter, Lesson 15, with the chronology page for the end of LM IIIC |
 | Mesara tholos tombs | built from c. 3000 BCE; fewer in use after c. 1900 BCE | Déderix, Schmitt and Caloi 2025 give EM I as 3000 – 2650 after Warren, the other half of the collection's 3100/3000; Rutter has one tomb (Lebena A) in use in the Final Neolithic and a few, such as Kamilari, into LM I or later |
-| Ayia Triada sarcophagus | c. 1400 BCE | LM IIIA1, the early 14th century (Rutter); the Heraklion museum says about 1400 |
+| Ayia Triada sarcophagus | c. 1370 – 1320 BCE | LM IIIA2 early: the re-excavation dated the tomb by its pottery (La Rosa, in Martino 2005, 1, 39–40; Watrous 1991). The older c. 1400 BCE (LM IIIA1) is superseded |
 | Palaikastro LM IB destruction | c. 1450 BCE | the British School's own figure, which `gr-040` gives; Poursat's review puts the kouros's context at about 1475 |
 | Mochlos | settled c. 3100 – 1200 BCE; town burnt c. 1470 BCE | INSTAP Study Center; the LM III cemetery at Limenaria runs c. 1400 – 1250 BCE (Galanakis's review), which `gr-034` uses |
 | Pseira | early town destroyed c. 1750 BCE; rebuilt town destroyed c. 1470 BCE | INSTAP Study Center: destroyed in MM IIB, rebuilt in LM IA, burnt at the end of LM IB |
@@ -115,7 +120,8 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Uluburun ship | sank c. 1320 BCE (c. 1335 – 1300 debated); excavated 1984 – 1994 | INA: ca. 1320 ± 15 BC; Smith 2023: ca. 1335 – 1305; Rutter ca. 1310; Bachhuber 2006: the 1305 dendro date was too early, the Nefertiti scarab sets the earliest limit (`gr-094`) |
 | Cape Gelidonya ship | c. 1200 BCE | INA ("late 13th c."; "about 1200 B.C."); Rutter "around 1200 B.C. or a little later" (`gr-093`) |
 | Mycenaean Miletus | Minoan from c. 1700 BCE; Mycenaean from c. 1400 BCE; Hittite conquests end of the 14th century and c. 1200 BCE | Gorman (via Smith's BMCR review) for 1700; Kelder 2010 for 1400; the Hamburg excavation's history page for the two conquests (`gr-098`) |
-| Petras | settled before 3000 BCE; palatial town c. 1900 – 1470 BCE | Late Neolithic on the eastern slope (Chronique 1793); the leading centre of its district by MM IB – IIA (Caloi's review); burnt in LM IB and reoccupied |
+| Petras | settled before 3000 BCE; palace c. 1850 – 1470 BCE, first destroyed c. 1750 BCE | built at the beginning of MM IIA on Kephala's lower hill, destroyed at the end of MM IIB, burnt in LM IB and reoccupied (Tsipopoulou 2012, MoDIA 16) |
+| Akrotiri, Thera | settled c. 4500 BCE; buried c. 1610 – 1540 BCE | Ephorate of Antiquities of the Cyclades for the start; the Thera section below for the end (`gr-042`) |
 | Kastri, Kythera | Cretan in character c. 1900 – 1470 BCE | Graziadio 2025, p. 80, for the Protopalatial; the end is the collection's LM IB figure |
 | Keftiu in Theban tombs | c. 1479 – 1425 BCE | the Metropolitan Museum's date for the Rekhmire copy, Thutmose III to early Amenhotep II |
 | Mari records of the Caphtorians | c. 1780 – 1760 BCE | the palace of Zimri-Lim, as Palaima and Wilson-Wright's review gives it |
@@ -1295,8 +1301,8 @@ gr-037: 2000
 gr-038: 3100; 1200; 1470
 gr-039: 1750; 1470
 gr-040: 1450
-gr-041: 3000; 1900; 1470
-gr-042: 1610; 1540
+gr-041: 3000; 1850; 1470
+gr-042: 4500; 1610; 1540
 gr-043: 1610; 1540
 gr-044: 1610; 1540
 gr-045: 1610; 1540

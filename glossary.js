@@ -16754,7 +16754,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ayia_Triada_sarcophagus": "LM IIIA2, c. 1370 – 1320 BCE",
 "Mesara_tholos_tomb": "EM I onward, from c. 3000 BCE",
 "Palaikastro_Kouros": "LM IB, c. 1500 – 1450 BCE",
-"Akrotiri": "buried late LM IA, c. 1500 BCE",
+"Akrotiri": "buried c. 1610 – 1540 BCE",
 "Minoan_eruption": "c. 1627 – 1500 BCE",
 "Flotilla_fresco": "buried c. 1627 – 1600 BCE",
 "Theran_tephra": "c. 1600 – 1550 BCE",
@@ -24311,7 +24311,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Anime": "1917–",
 "Hayao_Miyazaki": "1941–",
 "Manga": "1814–",
-"Minos_Kalokairinos": "1843 – 1907"
+"Minos_Kalokairinos": "1843 – 1907",
+"Petras": "palace c. 1850 – 1470 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
