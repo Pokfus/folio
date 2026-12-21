@@ -23370,7 +23370,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* Folio IS the opal since Sep 2026 — accent, secondary and paper read off `:root`, so the little
        mockup in the picker really is a swatch of what the reader gets. */
     ["folio", "Folio", "Milky iridescence", "#45549C", "#AE3350", "#F7F6FB"],
-    ["spark", "Spark", "Wizard frog", "#6632CF", "#45DD81", "#F0FAF5"],
+    ["spark", "Spark", "Wizard frog", "#155BDA", "#FFDC36", "#F6F9FF"],
     ["synth", "Synth", "Neon", "#7C2DFF", "#FF2D7A", "#F2EEFB"],
     ["arcade", "Arcade", "16-bit console", "#0968C4", "#C98E06", "#EDF3F7"],
     ["academy", "Academy", "Formal faculty", "#16305B", "#8E2233", "#F5F0E4"],
@@ -30050,7 +30050,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const label = !ready ? "Locked: reach the next level to earn a chest"
       : n === 1 ? "Open your chest" : "Open a chest \u2014 " + n + " waiting";
     return '<button type="button" class="lvl-chest' + (ready ? " ready" : "") + '" id="lvlChest"' + (ready ? "" : " disabled") +
-      ' title="' + esc(label) + '" aria-label="' + esc(label) + '">' + CHEST_SVG + (ready ? "" : LOCK_SVG) +
+      ' title="' + esc(label) + '" aria-label="' + esc(label) + '">' + chestSVG() + (ready ? "" : LOCK_SVG) +
       (n > 1 ? '<span class="lvl-chest-n" aria-hidden="true">' + n + "</span>" : "") + "</button>";
   }
 
@@ -30752,7 +30752,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const n = bannerChestCount();   // a chest still on the level bar is not in the banner yet — see collectLevelChest
     if (!n) return "";
     return '<div class="chest-banner" id="chestBanner">' +
-      '<span class="cb-ic" aria-hidden="true">' + CHEST_SVG + "</span>" +
+      '<span class="cb-ic" aria-hidden="true">' + chestSVG() + "</span>" +
       // one line and no subtitle (Sep 2026, on request): the headline centres on the chest and the button
       '<div class="cb-text"><b>' + (n === 1 ? "A chest is waiting" : n + " chests are waiting") + "</b></div>" +
       '<button type="button" class="btn cb-open" id="cbOpen">Open ' + (n === 1 ? "it" : "one") + "</button></div>";
@@ -31263,6 +31263,26 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<g class="chest-lid"><path d="M14 40V30a46 16 0 0 1 92 0v10z" fill="currentColor" fill-opacity=".14"/><path d="M6 40h108v11H6z" fill="currentColor" fill-opacity=".22"/></g>' +
       '<g class="chest-box"><path d="M14 51h92v35a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z" fill="currentColor" fill-opacity=".14"/><path d="M52 51h16v17H52z" fill="currentColor" fill-opacity=".3"/><path d="M60 60v6"/></g>' +
     '</svg>';
+  // Keep the lid and the clasp together for the original opening animation.
+  function chestSVG() {
+    if (S.settings.theme !== "spark") return CHEST_SVG;
+    return `<svg class="chest-svg" viewBox="0 0 120 96" fill="none" stroke="#582949" stroke-width="5" stroke-linejoin="round" aria-hidden="true">
+      <g class="chest-box">
+        <rect x="11" y="32" width="98" height="58" rx="10" fill="var(--wood)"/>
+        <path d="M15 68H105" opacity=".35"/>
+        <path fill="var(--trim)" d="M10 44H25V76H95V44H110V81Q110 91 100 91H20Q10 91 10 81Z"/>
+        <path d="M17 56V72M102 56V72" stroke="#fff4a8"/>
+      </g>
+      <g class="chest-lid">
+        <path d="M8 41V28Q9 6 32 6H88Q111 6 112 28V41Z" fill="var(--lid)"/>
+        <path d="M8 40V29Q8 6 32 6H39Q25 12 25 29V40ZM112 40V29Q112 6 88 6H81Q95 12 95 29V40Z" fill="var(--trim)"/>
+        <rect x="5" y="35" width="110" height="15" rx="5" fill="var(--trim)"/>
+        <path d="M14 41H38M82 41H106M42 14H78" stroke="#fff7ae" stroke-linecap="round"/>
+        <path fill="var(--trim)" d="M41 34L60 27L79 34V51Q79 63 60 69Q41 63 41 51Z"/>
+        <path fill="#582949" stroke="none" d="M56 49a7 7 0 1 1 8 0l2 9H54Z"/>
+      </g>
+    </svg>`;
+  }
   /* The padlock on the home page's daily chest while it is locked (Sep 2026). Drawn in the same 24-unit
      stroke style as every other mark on the site, and `aria-hidden`: the button's own label says it is
      locked and what would unlock it, so the picture repeats nothing. */
@@ -31347,7 +31367,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<div class="chest-stage" role="dialog" aria-live="polite">' +
         (opts.level ? '<div class="chest-lvl">Level ' + esc(String(opts.level)) + ' reached</div>' : "") +
         '<div class="chest-body">' +
-          '<button type="button" class="chest-btn" id="chestBtn" aria-label="Open the chest">' + CHEST_SVG + '</button>' +
+          '<button type="button" class="chest-btn" id="chestBtn" aria-label="Open the chest">' + chestSVG() + '</button>' +
           '<div class="chest-rays" aria-hidden="true"></div>' +
         '</div>' +
         '<div class="chest-loader" aria-hidden="true"><i></i></div>' +   // the loading bar (2026-12-10): shown, moving, whenever the chest waits on a file
@@ -32288,7 +32308,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       for (let i = 0; i < every; i++) { const d = w * every + i + 1; cells.push('<i class="' + (d <= n ? "b" : (d === slot ? "t" : "o")) + '"></i>'); }
       days += '<span class="sr-wk' + (w === weeks - 1 ? " cur" : "") + '">' + cells.join("") +
         '<button type="button" class="sr-chest' + (owed ? " ready" : claimed ? " claimed" : "") + '" id="streakChest"' + (owed ? "" : " disabled") +
-          ' title="' + esc(chestLabel) + '" aria-label="' + esc(chestLabel) + '">' + CHEST_SVG + (owed || claimed ? "" : LOCK_SVG) + "</button></span>";
+          ' title="' + esc(chestLabel) + '" aria-label="' + esc(chestLabel) + '">' + chestSVG() + (owed || claimed ? "" : LOCK_SVG) + "</button></span>";
     }
     const prize = p.worth === 1 ? "a chest" : p.worth + " chests";
     const note = n <= 0 ? "Study on any day to start a streak \u2014 seven days in a row earns a chest."
@@ -34617,7 +34637,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           ' aria-label="' + (claimed ? "Today's minigame chest, already opened"
             : ready ? "Open today's minigame chest"
             : "Locked: finish all " + all + " minigames to unlock today's chest") + '">' +
-          CHEST_SVG + (ready || claimed ? "" : '<span class="sw-lock" aria-hidden="true">' + LOCK_SVG + "</span>") +
+          chestSVG() + (ready || claimed ? "" : '<span class="sw-lock" aria-hidden="true">' + LOCK_SVG + "</span>") +
         "</button></div>";
     };
     const gameGrid = `<div class="game-grid">
@@ -36619,7 +36639,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               page now, top to bottom. */""}
         <span class="eyebrow">Study</span>
         <h1>Collections</h1>
-        <p>Curated collections of flashcards. New subjects are on the way. <button type="button" class="sa-link coll-own" id="collOwn">Or write a deck of your own.</button></p>
+        ${S.settings.theme === "spark"
+          ? '<p>Browse flashcards or <button type="button" class="sa-link coll-own" id="collOwn">create your own deck.</button></p>'
+          : '<p>Curated collections of flashcards. New subjects are on the way. <button type="button" class="sa-link coll-own" id="collOwn">Or write a deck of your own.</button></p>'}
         ${/* The `.lib-cap` line stating how many decks the reader's level allowed is gone with the cap
               itself (Aug 2026, on request) — there is no limit left to state. */""}
       </div>
@@ -55681,7 +55703,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         '<div class="sc-pips" role="img" aria-label="' + esc(p.into + " of " + p.need + " days towards the next streak chest") + '">' + pips + "</div>" +
         '<div class="sc-note">' + esc(note) + "</div>" +
       "</div>" +
-      '<span class="sc-chest' + (p.left === 0 && p.count > 0 ? " won" : "") + '" aria-hidden="true">' + CHEST_SVG + "</span>" +
+      '<span class="sc-chest' + (p.left === 0 && p.count > 0 ? " won" : "") + '" aria-hidden="true">' + chestSVG() + "</span>" +
     "</div>";
   }
   /* ---------- THE BADGE OVERLAY (Sep 2026, on request) ----------
@@ -55701,7 +55723,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<span class="badge-inner">' +
         '<span class="badge-face badge-front"><span class="badge-ic">' + a.icon + '</span><span class="badge-name">' +
           esc(a.name) + '</span><span class="badge-sub">' + esc(a.desc) + "</span></span>" +
-        '<span class="badge-face badge-back"><span class="ach-chest" aria-hidden="true">' + CHEST_SVG + "</span>" +
+        '<span class="badge-face badge-back"><span class="ach-chest" aria-hidden="true">' + chestSVG() + "</span>" +
           '<span class="badge-back-h">Opening the chest</span></span>' +
       "</span></button>";
   }
