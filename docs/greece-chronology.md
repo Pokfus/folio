@@ -122,7 +122,10 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Mycenaean Miletus | Minoan from c. 1700 BCE; Mycenaean from c. 1400 BCE; Hittite conquests end of the 14th century and c. 1200 BCE | Gorman (via Smith's BMCR review) for 1700; Kelder 2010 for 1400; the Hamburg excavation's history page for the two conquests (`gr-098`) |
 | Petras | settled before 3000 BCE; palace c. 1850 – 1470 BCE, first destroyed c. 1750 BCE | built at the beginning of MM IIA on Kephala's lower hill, destroyed at the end of MM IIB, burnt in LM IB and reoccupied (Tsipopoulou 2012, MoDIA 16) |
 | Akrotiri, Thera | settled c. 4500 BCE; buried c. 1610 – 1540 BCE | Ephorate of Antiquities of the Cyclades for the start; the Thera section below for the end (`gr-042`) |
-| Kastri, Kythera | Cretan in character c. 1900 – 1470 BCE | Graziadio 2025, p. 80, for the Protopalatial; the end is the collection's LM IB figure |
+| Kastri, Kythera | Cretan in culture c. 2000 – 1470 BCE | Kiriatzi and Broodbank 2021 for the start (Cretan ways first appear late in the 3rd millennium); the end is the collection's LM IB figure (`gr-049`) |
+| Cretan pottery in Egypt; Minoan paintings at Tell el-Dab'a | c. 1900 – 1800 BCE; 15th century BCE | Rutter and Merrillees; Bietak et al. 2012, Hatshepsut/Thutmose III to Amenhotep II (`gr-046`) |
+| Kaptara at Mari | 1765 BCE | Foster 2018: Zimri-Lim at Ugarit (`gr-047`) |
+| Idaean Cave | worship perhaps before 2000 BCE; richest gifts c. 900 – 600 BCE; last known rite in the mid-4th century CE | Stampolidis and Kotsonas 2013; Diener 2016 for the shields; the cult of Zeus himself is attested from the Classical period (`gr-055`) |
 | Keftiu in Theban tombs | c. 1479 – 1425 BCE | the Metropolitan Museum's date for the Rekhmire copy, Thutmose III to early Amenhotep II |
 | Mari records of the Caphtorians | c. 1780 – 1760 BCE | the palace of Zimri-Lim, as Palaima and Wilson-Wright's review gives it |
 | Cretan pottery at Kahun and Harageh | c. 1900 – 1850 BCE | Rutter's "early 19th century", MM IB – IIA; Petrie puts the Kahun heaps under Senusret II |
@@ -131,7 +134,6 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Hilltop refuge settlements | from c. 1200 BCE; Karphi c. 1200 – 1000 BCE | the Kavousi Kastro founded at the start of LM IIIC and Vronda's settlement LM IIIC, c. 1200 – 1100 (INSTAP Study Center); Karphi after Wallace, as Antoniadis's BMCR review gives it; `gr-053` |
 | Eteocretan inscriptions | c. 650 BCE to the 3rd century BCE | the Dreros text mid-7th century, the five from Praisos 6th – 3rd century (Zitelli 2024, after Duhoux 1982); Mnamon gives 7th – 3rd century |
 | Praisos destroyed by Hierapytna | 145 – 140 BCE | Whitley 2023, between the death of Ptolemy Philometor and the consulship of C. Laelius (Strabo 10.4.12 for the event) |
-| Idaean Cave | sheltering from the late 4th millennium BCE; cult from c. 1700 BCE; greatest age 900 – 600 BCE; last known rite 361 – 363 CE | Mikrakis (DECF 2016): cult from the early Late Bronze Age, "c. 1700 – 1450 BC"; the bronze shields 8th century BCE; an initiation under Julian. **Kamares ware is named after the Kamares cave, a different cave on Ida**, and is no evidence for this one (`gr-055` carried that error before B6) |
 | Isthmian wall | c. 1250 – 1200 BCE | Rutter, Lessons 21 and 28: of the age of the last Argolid circuits, c. 1250 BCE, and apparently unfinished when the palaces fell c. 1200 BCE (`gr-101`) |
 | Troy VI; Troy VIIa | Troy VI from c. 1750 BCE, wrecked c. 1300 BCE; Troy VIIa destroyed c. 1230 – 1180 BCE (the general figure c. 1200 BCE) | Easton and Weninger and Rutter, Lesson 23, for the start; Hope Simpson for the earthquake c. 1300 and the sack c. 1200; Rutter, Lesson 27, for 1230 – 1180, adding that Blegen came to put it a generation earlier (`gr-102`, `gr-103`) |
 | Troy made a city | 334 BCE | Strabo 13.1.26: Alexander's visit (`gr-102`) |
@@ -1306,16 +1308,16 @@ gr-042: 4500; 1610; 1540
 gr-043: 1610; 1540
 gr-044: 1610; 1540
 gr-045: 1610; 1540
-gr-046: 1900; 1850
-gr-047: 1780; 1760; 1479; 1425
-gr-048: 1750; 1490
-gr-049: 1900; 1470
+gr-046: 1900; 1800
+gr-047: 1765; 1479; 1425
+gr-048: 1750; 1375
+gr-049: 2000; 1470
 gr-050: 1490; 1470
 gr-051: 1470; 1375
 gr-052: 1390; 1370; 1375; 1250
 gr-053: 1375; 1200; 1075
 gr-054: 650; 145; 140
-gr-055: 1700; 900; 600; 361; 363
+gr-055: 2000; 900; 600
 gr-056: 1650; 1500; 1400; 1200; 1100
 gr-057: 1822; 1870; 1873; 1890
 gr-058: 1700; 1100; 1350; 1200; 468
