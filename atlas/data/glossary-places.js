@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"1306beb443330447","counts":{"terms":1816,"points":1580,"countries":236,"windows":2918,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8a8fc2d61688f358","counts":{"terms":1816,"points":1580,"countries":236,"windows":2918,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3234,7 +3234,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"1306beb443330447","counts":
 "Lobamba":[31.206,-26.446,"city",0,0,0],
 "Loess_Plateau":[108.273,36.059,"region",0,0,0],
 "Lomekwi":[35.85,3.911,"site",0,0,0],
-"Lomekwi_3":[35.751,3.874,"coord",0,0,0],
+"Lomekwi_3":[35.85,3.911,"coord",0,0,0],
 "Lomé":[1.221,6.134,"capital",0,0,0],
 "Londinium":[-0.088,51.514,"site",0,0,0],
 "London":[-0.119,51.502,"capital",0,0,0],
