@@ -12722,7 +12722,8 @@ body[data-theme="spark"] :is(.lvl-chest,.sweep-chest,.sr-chest).ready .chest-svg
   filter:drop-shadow(0 0 4px #FFBB22);
 }
 body[data-theme="spark"] :is(.sweep-chest,.sr-chest).claimed .chest-svg{
-  fill:url(#spark-green);
+  filter:grayscale(1) contrast(.8);
+  opacity:.75;
 }
 body[data-theme="spark"] .games-sec .game-grid{grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px;}
 body[data-theme="spark"] .games-sec button.game-tile{
@@ -12789,9 +12790,7 @@ body[data-theme="spark"] .page .collection .chev{background:var(--paper); color:
 body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
   --band:var(--coll-bg,#1557C4);
   --light:color-mix(in srgb,var(--band),#2588FA);
-  --study-bg:radial-gradient(ellipse 20% 200% at 75% 180%,#ffffff18 49%,transparent 50%),
-    radial-gradient(ellipse 12% 200% at 28% -85%,#ffffff12 49%,transparent 50%),
-    linear-gradient(110deg,var(--band) 28%,var(--light));
+  --study-bg:linear-gradient(110deg,var(--band) 28%,var(--light));
 }
 @supports (color:oklch(from red l c calc(h - 29 * cos(h * 1deg)))){
   body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
@@ -12995,10 +12994,15 @@ body[data-theme="spark"] .spark-sample:nth-child(2){--sample:#059F79;}
 body[data-theme="spark"] .spark-sample:nth-child(3){--sample:#8541E5;}
 body[data-theme="spark"] .spark-sample .spark-forward{background:var(--sample); color:white;}
 body[data-theme="spark"] .spark-sample:hover{border-color:var(--sample);}
-body[data-theme="spark"] .streak-ribbon{background:var(--honey); border-color:color-mix(in srgb,#FFB429 55%,var(--card));}
-body[data-theme="spark"] .streak-ribbon .sr-n{color:var(--honey-ink);}
-body[data-theme="spark"] .streak-ribbon .sr-wk i.o{background:var(--card); border-color:#FFC559;}
-body[data-theme="spark"] .streak-ribbon .sr-wk i.t{background:#FFBF38; border-color:#F38B0B;}
+body[data-theme="spark"] .streak-ribbon{
+  background:var(--ice); color:var(--ocean);
+  border-color:color-mix(in srgb,var(--ocean) 25%,var(--ice));
+}
+body[data-theme="spark"] .streak-ribbon :is(.sr-n,.sr-note,.sr-note b){color:inherit;}
+body[data-theme="spark"] .streak-ribbon .sr-wk i.o{
+  background:color-mix(in srgb,var(--ocean) 16%,var(--ice)); border-color:transparent;
+}
+body[data-theme="spark"] .streak-ribbon .sr-wk i.t{background:var(--indigo); border-color:var(--indigo);}
 body[data-theme="spark"] .review-group .active-deck .dk-ic{background:none; box-shadow:none; width:28px; height:32px;}
 body[data-theme="spark"] .review-group .active-deck .dk-ic svg{stroke-width:1.9;}
 body[data-theme="spark"] .page .rv-banner .xp-fill{background:#FFDB3F;}
