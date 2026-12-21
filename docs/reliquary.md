@@ -247,7 +247,7 @@ this section is the current rule.
     `themeUnlocked` / `lockedThemes` / `unlockTheme` / `claimTheme` / `rollChestItem` / `themeGrandfather`;
     Aug 2026, on request: "besides artifacts, we will add a second type of item users may occasionally
     collect: Themes"). Every tenth chest (`THEME_EVERY`) contains a collectible theme while any are still locked.
-    **Folio and Spark are free.** `FREE_THEMES` keeps both choices out of the reward pool and the badge count.
+    **Folio, Default 2 and Spark are free.** `FREE_THEMES` keeps these choices out of the reward pool and the badge count.
     `S.themes` holds only collectible themes. `themeUnlocked` checks for a free choice or an own key in that register.
     **NOTHING IS TAKEN FROM A READER WHO ALREADY WEARS ONE** (`themeGrandfather`, called at boot and again
     from `applyProgress`): a theme in `S.settings.theme` that is not in the register is written into it,

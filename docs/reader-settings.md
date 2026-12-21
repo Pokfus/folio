@@ -42,8 +42,9 @@ Ten bullets, in the order they appeared in CLAUDE.md:
   **Collection banners and all theme decorations are STATIC — no animated/moving patterns (removed on request).**
   Themes register in `THEMES` (app.js) + the `THEME_OPTS` settings-picker table (mini-mockup previews, hover try-on),
   **both at module scope beside each other since Aug 2026** — `THEME_OPTS` lived inside `PAGES.settings` until the
-  chest overlay, the friends list and the admin tab all needed to draw a theme too. **Folio (default) and Spark are
-  available to everyone** through `FREE_THEMES`. Spark's home page offers three illustrated Try ten samples before
+  chest overlay, the friends list and the admin tab all needed to draw a theme too. **Folio (default), Default 2 and Spark are
+  available to everyone** through `FREE_THEMES`. Default 2 offers a study-first home page (see `docs/home-page.md`).
+  Spark's home page offers three illustrated Try ten samples before
   the first collection. Once a reader starts studying it shows the usual review queue. The artwork lives in
   `spark/` and is cached by `sw.js`. All other themes are collectible.
   See the theme bullet under THE RELIQUARY (and `docs/reliquary.md`) for the drop, the grandfathering and why a locked

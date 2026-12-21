@@ -6655,8 +6655,9 @@
        in the order and the words the box uses, so the bubble is the box's row for that day and nothing more. */
     if (kind === "day" && anchor) {
       const d = anchor.dataset, n = d.n | 0;
+      const countLabel = isDefault2() ? (n === 1 ? "answer" : "answers") : (n === 1 ? "card" : "cards") + " studied";
       return '<span class="ib-title">' + esc(d.dl || "") + "</span>" +
-        '<span class="ib-row ib-day"><b>' + n + "</b> " + (n === 1 ? "card" : "cards") + " studied</span>" +
+        '<span class="ib-row ib-day"><b>' + n + "</b> " + countLabel + "</span>" +
         '<span class="ib-row ib-day"><b>' + esc(d.time || "0 min") + "</b> time studied</span>" +
         '<span class="ib-row ib-day"><b>' + esc(d.recall || "\u2014") + "</b> recalled</span>";
     }
@@ -22865,8 +22866,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // …and the page explaining how Folio studies you is reached from Settings, and belongs there
       : name === "how" ? "settings"
       : name;
+    const compact = isDefault2();
     document.querySelectorAll(".tab").forEach((t) => {
-      t.classList.toggle("active", t.dataset.route === lit);
+      // On Default 2's phone bar Settings belongs to Account, even on a direct link.
+      const active = t.dataset.route === (compact && lit === "settings" && t.closest(".tabbar") ? "account" : lit);
+      t.classList.toggle("active", active);
+      if (compact && active) t.setAttribute("aria-current", t.dataset.route === name ? "page" : "true");
+      else t.removeAttribute("aria-current");
     });
   }
 
@@ -23029,6 +23035,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      And it is deliberately generous on distance (SWIPE_MIN) and strict on angle: a diagonal is a scroll that
      wandered, and reading the page vertically is what a finger is mostly doing. */
   const SWIPE_ORDER = ["home", "decks", "library", "account", "settings"];
+  const D2_SWIPE_ORDER = SWIPE_ORDER.filter((name) => name !== "settings");
+  const swipeOrder = () => isDefault2() ? D2_SWIPE_ORDER : SWIPE_ORDER;
   const SWIPE_MIN = 64, SWIPE_RATIO = 1.6, SWIPE_MS = 700;
   let _navDir = "";        // which way the next render() should come in from
   /* A REPAINT IS NOT A NAVIGATION (Aug 2026, on a bug report: "each time a new active deck is downloaded,
@@ -23069,7 +23077,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function overlayOpen() { return !!document.querySelector(OVERLAY_SEL); }
   function swipeEnabled() {
     if (!window.matchMedia || !matchMedia("(max-width:640px)").matches) return false;
-    if (SWIPE_ORDER.indexOf(current.name) < 0) return false;
+    if (!swipeOrder().includes(current.name)) return false;
     if (document.body.classList.contains("grading")) return false;
     return !overlayOpen();
   }
@@ -23087,11 +23095,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const dx = e.clientX - s.x, dy = e.clientY - s.y;
       if (Date.now() - s.t > SWIPE_MS) return;
       if (Math.abs(dx) < SWIPE_MIN || Math.abs(dx) < Math.abs(dy) * SWIPE_RATIO) return;
-      const i = SWIPE_ORDER.indexOf(current.name);
+      const order = swipeOrder();
+      const i = order.indexOf(current.name);
       const j = i + (dx < 0 ? 1 : -1);
-      if (j < 0 || j >= SWIPE_ORDER.length) return;   // the ends are ends, not a carousel
+      if (j < 0 || j >= order.length) return;   // the ends are ends, not a carousel
       _navDir = dx < 0 ? "next" : "prev";
-      route(SWIPE_ORDER[j]);
+      route(order[j]);
     }, { passive: true });
     document.addEventListener("pointercancel", () => { st = null; }, { passive: true });
   }
@@ -23336,7 +23345,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   /* NINE SINCE 2026-12-18 — Marble, Ruby, Jade, Amethyst, Aquamarine and Carnelian were REMOVED on request.
      Nothing migrates: a reader wearing one falls through the whitelist in `applyTheme` to `folio`, and a stale
      id in the owned-themes register is inert. Do not reintroduce them. */
-  const THEMES = ["folio", "spark", "synth", "arcade", "academy", "gazette",
+  function isDefault2() { return S.settings.theme === "default2"; }
+  const THEMES = ["folio", "default2", "spark", "synth", "arcade", "academy", "gazette",
     "diamond", "emerald", "amber", "bloodstone", "contrast", "scroll"];
   /* SCROLL (2026-12-19, on request: "a new theme titled Scroll, based on making the website look like a medieval
      fantasy RPG UI"). A NEW design that reuses a retired theme's name: its block is at the foot of styles.css. */
@@ -23347,6 +23357,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* Folio IS the opal since Sep 2026 — accent, secondary and paper read off `:root`, so the little
        mockup in the picker really is a swatch of what the reader gets. */
     ["folio", "Folio", "Milky iridescence", "#45549C", "#AE3350", "#F7F6FB"],
+    ["default2", "Default 2", "Study first", "#344599", "#AC3053", "#F8F8FD"],
     ["spark", "Spark", "Wizard frog", "#155BDA", "#FFDC36", "#F6F9FF"],
     ["synth", "Synth", "Neon", "#7C2DFF", "#FF2D7A", "#F2EEFB"],
     ["arcade", "Arcade", "16-bit console", "#0968C4", "#C98E06", "#EDF3F7"],
@@ -23490,6 +23501,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     S.settings.theme = theme;
     S.theme = theme;
     applyTheme();
+    setActiveTab(current.name);
     save();
     themePushSoon();
   }
@@ -26262,7 +26274,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const all = [...document.querySelectorAll(".active-decks .active-deck[data-review]")];
     return (_tourDeck && all.find((el) => el.dataset.review === _tourDeck)) || all[0] || null;
   }
-  const TOUR_STEPS = [
+  // The short lesson waits for the same real actions as the Settings walkthrough.
+  const D2_TOUR_STEPS = [
+    { title: "Choose a subject", body: "Pick one collection to add to your daily study. Your first card opens straight away.",
+      target: [".d2-subjects"], wait: "added", live: "hole", noBack: true },
+    { title: "Reveal the answer", body: "Try to recall the missing term. Reveal it to check your answer.",
+      target: [".cardwrap", ".study-card"], wait: "reveal", live: true, pos: "corner", noBack: true },
+    { title: "Rate your recall", body: "Choose how well you remembered it. Each button shows when the card will return.",
+      target: ["#gradebar .grade-wrap", "#gradebar"], wait: "graded", live: true, pos: "corner", above: "#gradebar", noBack: true },
+  ];
+  const FULL_TOUR_STEPS = [
     {
       route: "home",
       title: "Welcome to Folio",
@@ -26284,6 +26305,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     {
       route: "home",
       title: "Your daily study",
+      d2Body: "Your daily study is a short session built from your collections. Choose a subject to start, or use <b>Collections</b> to see everything on offer.",
       /* Read by someone who has never graded a card, so the banner in front of them is the first-run hero
          and carries no pile counts yet; the sentence says the numbers arrive with the first deck. Each pile
          word is painted in the colour its count wears on the page (.tour-pile-*), so the two agree. */
@@ -26325,6 +26347,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     {
       route: "home",
       title: "Your decks, once they are added",
+      d2Body: "Choose a deck to study it. <b class=\"tour-pile-new\">New</b> cards are ones you have never tried, <b class=\"tour-pile-learn\">Learning</b> cards need another attempt and <b class=\"tour-pile-rev\">Review</b> cards are due again.<p>Use the options menu to change the daily limit or skip a day.</p>",
       body: "Your new deck has a row under <b>Your collections</b>. The tint across the row is how much of it " +
         "you have learned, and the three coloured boxes are its share of today's new, learning and review " +
         "cards. Tapping a row studies that deck alone.<p><b>Hold a row</b>, or right-click it, for its own " +
@@ -26334,6 +26357,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     {
       route: "home",
       title: "Your streak",
+      d2Body: "Study at least one card a day to keep your streak. Each seventh day earns you a chest.",
       /* THE RIBBON (Oct 2026 redesign): a day with any study keeps the streak, each week of it ends in a
          chest, and the ribbon under the banner is where that is said — it took over the Account page's
          "Next streak chest" box, so this step is where a reader first meets the chest. */
@@ -26345,6 +26369,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     {
       route: "home",
       title: "A game a day",
+      d2Body: "In <b>Daily games</b>, you can play one round of each game every day. Finish them all to unlock a chest.",
       // the count is deliberately not spelled out: the grid has grown from four to nine, and a number here
       // is one more place to forget when it grows again
       body: "Under your decks sits a list of <b>minigames</b>, one round of each per day, dealt from the " +
@@ -26355,6 +26380,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     {
       route: "home",
       title: "Study your new deck",
+      d2Body: "Choose the highlighted deck to open your first card. You can change its order and daily limits from its options menu.",
       body: "Time to study. Tap your new deck's row to open its first cards.<p>On its first day a collection " +
         "deals four new cards, and after that a couple a day. Hold the row any time to change that.</p>",
       target: () => { const r = tourDeckRow(); return r ? [r] : [".active-decks"]; },
@@ -26409,6 +26435,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     },
     {
       title: "Over to you",
+      d2Body: "Finish your daily goal at your own pace. Extra practice is optional. Folio will bring your cards back when they are due.",
       body: "That is everything you need. Finish today's cards at your own pace; the day is done when the " +
         "three counts reach zero.<p>Come back tomorrow and the cards you met today will be waiting to be " +
         "reviewed, with a few new ones beside them.</p>",
@@ -26445,9 +26472,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
 
   let tourEl = null, tourAt = 0, _tourKeys = null, _tourWatch = null, _tourShift = [0, 0];
+  let TOUR_STEPS = FULL_TOUR_STEPS;
   function tourRunning() { return !!tourEl; }
-  function tourStart(at) {
+  function tourStart(at, steps = FULL_TOUR_STEPS) {
     tourStop();
+    TOUR_STEPS = steps;
     _tourDeck = null;
     tourAt = Math.max(0, Math.min(TOUR_STEPS.length - 1, at || 0));
     const ov = document.createElement("div");
@@ -26462,6 +26491,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<div class="tour-nav"><button class="tour-skip" type="button">Skip</button>' +
       '<span class="tour-nav-main"><button class="btn ghost tour-back" type="button">Back</button>' +
       '<button class="btn tour-next" type="button">Next</button></span></div></div>';
+    if (steps === D2_TOUR_STEPS) {
+      ov.classList.add("d2-tour");
+      ov.querySelector(".tour-card").setAttribute("aria-modal", "false");
+      ov.querySelector(".tour-body").setAttribute("aria-live", "polite");
+    }
     document.body.appendChild(ov);
     tourEl = ov;
     ov.querySelector(".tour-x").addEventListener("click", () => tourStop(true));
@@ -26481,6 +26515,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (!tourEl || tourEl.hidden) return;          // a chest or a badge is up over it: those own the keys
       const st = TOUR_STEPS[tourAt] || {};
       if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); tourStop(true); return; }
+      if (steps === D2_TOUR_STEPS && st.live === "hole" && e.key === "Tab") {
+        // The scrim admits just these controls. Give Tab the same set of choices.
+        const f = [...document.querySelectorAll("[data-d2-subject], .d2-tour .tour-skip")];
+        const i = f.indexOf(document.activeElement);
+        e.preventDefault();
+        f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus({ preventScroll: true });
+        return;
+      }
       // a LIVE step is using the page, and the page's keys (space, 1 to 4, typing in the blank) are its own
       if (st.live) return;
       if (e.key === "ArrowRight") { e.preventDefault(); if (!st.wait) tourGo(tourAt + 1); }
@@ -26513,6 +26555,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the offer card is first-run markup on the home page — drop it now rather than leave it standing
       // behind a tour the reader has just finished
       if (current && current.name === "home" && document.querySelector(".tour-offer")) render();
+      if (isDefault2()) {
+        // Settings is repainted when the full tour navigates. Reacquire its trigger by id.
+        if (TOUR_STEPS === FULL_TOUR_STEPS && !_tourDeck && current.name !== "study") route("settings");
+        const target = current.name === "study"
+          ? document.querySelector("#reveal-btn:enabled, #dunno-btn:enabled, #gradebar .grade.good")
+          : current.name === "settings" ? document.getElementById("replayTour")
+          : _tourDeck ? tourDeckRow()?.querySelector(".d2-row-main") : document.getElementById("d2How");
+        if (target) target.focus();
+      }
     }
   }
   /* THE LAST STEP HANDS OVER TO THE HOME PAGE (Sep 2026, on request). The walkthrough ends on the study
@@ -26572,7 +26623,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ov.hidden = false;
     ov.querySelector(".tour-count").textContent = "Step " + (tourAt + 1) + " of " + TOUR_STEPS.length;
     ov.querySelector("h3").textContent = st.title;
-    ov.querySelector(".tour-body").innerHTML = "<p>" + st.body + "</p>";
+    ov.querySelector(".tour-body").innerHTML = "<p>" + (isDefault2() && st.d2Body || st.body) + "</p>";
     const demo = ov.querySelector(".tour-demo");
     const d = typeof st.demo === "function" ? st.demo() : st.demo;
     demo.innerHTML = d || "";
@@ -26593,9 +26644,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     next.textContent = st.next || (last ? "Done" : "Next");
     ov.querySelector(".tour-skip").textContent = last ? "Close" : "Skip";
     // a target the reader cannot see is a target the arrow cannot usefully point at
-    tourReveal(tourTarget());
+    // The grades are fixed. In the short lesson keep the answer visible above them.
+    tourReveal(TOUR_STEPS === D2_TOUR_STEPS && st.above ? document.querySelector("#reveal .answer-main") : tourTarget());
     tourPlace();
-    requestAnimationFrame(() => { tourPlace(); if (first) ov.querySelector(".tour-card").focus(); });
+    requestAnimationFrame(() => {
+      tourPlace();
+      if (ov !== tourEl) return;
+      const task = TOUR_STEPS === D2_TOUR_STEPS && tourTarget();
+      const control = task && task.querySelector("[data-d2-subject], #reveal-btn:enabled, #dunno-btn:enabled, .grade:enabled");
+      if (control) control.focus({ preventScroll: true });
+      else if (first) ov.querySelector(".tour-card").focus();
+    });
     // …and again once a smooth scroll has settled, since the arrow is drawn at the target's painted position
     setTimeout(tourPlace, 260);
   }
@@ -26816,6 +26875,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // element that no longer exists
   function tourAfterRender() {
     if (!tourEl) return;
+    if (TOUR_STEPS === D2_TOUR_STEPS && current.name !== (_tourDeck ? "study" : "home")) return tourStop(true);
     if (current && current.name === "study") tourNotify("study");
     requestAnimationFrame(tourPlace);
   }
@@ -30298,7 +30358,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        the phone and the laptop agree about what they own — and `S.theme` beside it is what a FRIEND's
        banner is drawn in, which is the other half of what was asked for. */
   // Built-in choices never enter the chest pool or count towards collecting themes.
-  const FREE_THEMES = ["folio", "spark"];
+  const FREE_THEMES = ["folio", "default2", "spark"];
   const COLLECTIBLE_THEMES = THEMES.filter((t) => !FREE_THEMES.includes(t));
   const THEME_EVERY = 10;   // every tenth chest opened holds a theme while one is locked (Nov 2026; was a 14% chance a chest)
   function ownedThemes() { const o = S.themes; return (o && typeof o === "object") ? o : (S.themes = {}); }
@@ -30716,6 +30776,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!guestNow()) return "";
     const n = Object.keys(S.cards || {}).length;
     if (!n) return "";
+    if (isDefault2()) return '<div class="guest-notice" role="status">' +
+      '<details class="gn-body"><summary>Saved only in this browser</summary>' +
+      'Clearing site data erases your progress. Sign in to keep it across devices.</details>' +
+      '<button type="button" class="gn-go" data-guestgo>Sign in to sync</button></div>';
     const what = (n === 1 ? "The one card you have studied is" : "The " + n.toLocaleString() + " cards you have studied are") + " saved only in this browser.";
     return '<div class="guest-notice" role="status">' +
       '<span class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12" y2="17"/></svg></span>' +
@@ -30727,6 +30791,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // Spark offers the daily games reward here. It enters the balance only on a press.
     const n = bannerChestCount() + (S.settings.theme === "spark" && playChestReady() ? 1 : 0);
     if (!n) return "";
+    if (isDefault2()) return '<div class="chest-banner" id="chestBanner">' +
+      '<button type="button" class="cb-open" id="cbOpen"><span class="cb-ic" aria-hidden="true">' + chestSVG() + '</span>' +
+      (n === 1 ? "Open chest" : "Open chest · " + n + " ready") + '</button></div>';
     return '<div class="chest-banner" id="chestBanner">' +
       '<span class="cb-ic" aria-hidden="true">' + chestSVG() + "</span>" +
       // one line and no subtitle (Sep 2026, on request): the headline centres on the chest and the button
@@ -31926,6 +31993,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      the day's own pick the reader has been carried this visit. It lives outside the page's render, so a
      re-render (a setting, a sync) keeps the quote on screen rather than snapping back to the day's first. */
   let _dqStep = 0;
+  let _dqPaused = false;  // Default 2 keeps the reader's choice through repaints and page changes
+  function dqPauseLabel() { return _dqPaused ? "Resume" : "Pause"; }
   /* A QUOTE'S `g` CORRECTS ITS CAPTION'S GLOSSARY LINKS (Nov 2026, on request: Plato's "Republic" opened the
      generic Republic term). The caption is auto-linked by surface (wireDailyQuote), and a word of a title can be
      a different term's name: { surface: key } links that surface to the right term by hand (autoLinkGlossary
@@ -31959,10 +32028,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const srcPair = (en) => (o && o.s ? pair(en, o.s) : esc(en));
     const cap = dqCaptionGloss(q.g, "<figcaption>" + pair(q.a, o && o.a) +   // the caption's dash is the gold ::before rule, not a text em-dash
       (q.s ? '<span class="dq-src">' + srcPair(q.s) + "</span>" : "") + "</figcaption>");
+    // All quotations keep their source spelling and units, including published translations.
+    const words = '<blockquote class="verbatim">' + pair(q.t, o && o.t) + "</blockquote>" + cap;
+    if (isDefault2()) {
+      // The author and title have their own buttons. Keep the figure readable as a
+      // quotation and put all actions on the words outside it.
+      return '<div class="d2-quote"><figure id="d2-quotation" class="daily-quote' + (o ? " dq-flip" : "") + '">' +
+        words + '</figure><div class="d2-quote-tools">' +
+        (o ? '<button type="button" class="dq-language" aria-controls="d2-quotation">Show original</button>' : "") +
+        (QUOTE_ORDER.length > 1 ? '<button type="button" class="dq-pause" aria-controls="d2-quotation" aria-label="' +
+          dqPauseLabel() + ' quote rotation">' + dqPauseLabel() + '</button>' : "") +
+        "</div></div>";
+    }
     return '<figure class="daily-quote' + (o ? " dq-flip" : "") + '"' +
       (o ? ' tabindex="0" role="button" title="Show the original" aria-label="Show the original"' : "") + ">" +
-      '<blockquote class="verbatim">' + pair(q.t, o && o.t) + "</blockquote>" +   // a quotation is someone's words, in a spelling and units we did not choose: EVERY entry is `.verbatim` (the pool is published translations only), and both passes skip it (2026-10-19)
-      cap + "</figure>";
+      words + "</figure>";
   }
   // flip the whole figure between the reader's language and the original. The swap itself is still the
   // instant `hidden` toggle — it just happens behind a fade, with the figure's height easing between the
@@ -31976,6 +32056,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (_dqResize) { window.removeEventListener("resize", _dqResize); _dqResize = null; }
     if (_dqTimer) { clearTimeout(_dqTimer); _dqTimer = null; }
     if (!fig) return;
+    const panel = fig.closest(".d2-quote");
+    const host = panel || fig;
+    const language = host.querySelector(".dq-language");
+    const pause = host.querySelector(".dq-pause");
+    // The timer replaces the whole figure. Hold it while a reader is using any part of it,
+    // including the glossary buttons, even if they arrive during the outgoing fade.
+    const reading = () => {
+      const sel = window.getSelection && window.getSelection();
+      return document.hidden || (sel && !sel.isCollapsed && sel.anchorNode && host.contains(sel.anchorNode)) ||
+        (panel && (_dqPaused || host.contains(document.activeElement) ||
+          (matchMedia("(hover: hover)").matches && host.matches(":hover"))));
+    };
     /* THE QUOTE MOVES ON EVERY MINUTE, and the gold dash before the author's name is the countdown: it
        shrinks from its left edge to its right (CSS, `dq-dash`) and when it is gone the next quote of the
        running order takes the place. The timer, not the animation, decides — a reader with animations off
@@ -31986,15 +32078,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const advance = () => {
       _dqTimer = null;
       if (!document.body.contains(fig)) return;
-      const sel = window.getSelection && window.getSelection();
-      const holding = document.hidden || swapping || (sel && !sel.isCollapsed && sel.anchorNode && fig.contains(sel.anchorNode));
-      if (holding || QUOTE_ORDER.length < 2) { restartDash(); arm(); return; }
-      _dqStep++;
+      if (reading() || swapping || QUOTE_ORDER.length < 2) { restartDash(); arm(); return; }
       const done = () => {
         if (!document.body.contains(fig)) return;
-        fig.insertAdjacentHTML("afterend", dailyQuoteHTML());
-        const next = fig.nextElementSibling;
-        fig.remove();
+        if (panel && reading()) {
+          fig.classList.remove("dq-fade");
+          swapping = false;
+          arm();
+          return;
+        }
+        _dqStep++;
+        host.insertAdjacentHTML("afterend", dailyQuoteHTML());
+        host.remove();
+        const next = root.querySelector(".daily-quote");
         wireDailyQuote(root);   // (the reading box no longer turns with it — by hand only since Nov 2026, homeReadingHTML)
         if (!prefersReducedMotion() && next) {
           next.classList.add("dq-in");
@@ -32006,7 +32102,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       fig.classList.add("dq-fade");   // the words on screen fade out and lift, then the next quote rises in
       setTimeout(done, DQ_FADE);
     };
-    const arm = () => { _dqTimer = setTimeout(advance, DQ_PERIOD); };
+    const arm = () => {
+      if (panel && (_dqPaused || QUOTE_ORDER.length < 2)) return;
+      _dqTimer = setTimeout(advance, DQ_PERIOD);
+    };
+    if (pause) pause.addEventListener("click", () => {
+      _dqPaused = !_dqPaused;
+      pause.textContent = dqPauseLabel();
+      pause.setAttribute("aria-label", dqPauseLabel() + " quote rotation");
+      clearTimeout(_dqTimer);
+      _dqTimer = null;
+      arm();
+    });
     arm();
     /* …and the dash itself is a second trigger: a phone can run a timer late while the page is busy, but the
        bar runs out on the compositor on time, and a reader who watched it empty must see the quote change.
@@ -32058,6 +32165,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const swap = (toOriginal) => {
       fig.classList.toggle("dq-showing-original", toOriginal);
       show(toOriginal);
+      if (language) { language.textContent = toOriginal ? "Show translation" : "Show original"; return; }
       const label = t(toOriginal ? "Show the translation" : "Show the original");
       fig.title = label; fig.setAttribute("aria-label", label);
     };
@@ -32067,6 +32175,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        in one synchronous pass that never paints, and the larger becomes the box's floor; after that the flip
        moves nothing. Re-measured on resize, since the wrap that decides it is a function of the width. */
     const lockHeight = () => {
+      // Temporarily hiding the caption while measuring would drop a focused glossary link.
+      if (panel && fig.contains(document.activeElement)) return;
       const wasOriginal = fig.classList.contains("dq-showing-original");
       fig.style.minHeight = "";
       const a = fig.offsetHeight;
@@ -32109,6 +32219,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         }, DQ_SIZE);
       }, DQ_FADE);
     };
+    // A native language button leaves the words selectable and the caption's keys to its own controls.
+    if (language) { language.addEventListener("click", flip); return; }
     /* THE QUOTE SELECTS AS TEXT, so the click that flips it has to be told from the click that ENDS a
        selection (Aug 2026, on request — it used to be `user-select:none`, which settled this by making the
        words uncopyable). Two guards, and both are needed:
@@ -32172,6 +32284,48 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            `v${v}${when ? " · " + w : ""}</div>`;
   }
 
+  // Default 2 opens the real study session. Respect custom daily limits, including a zero limit,
+  // and a collection the reader or editor has taken off the shelf.
+  function d2WelcomeHTML() {
+    const subjects = ["col-8", "col-13", "egypt"].filter((id) => NODE_BY_ID[id] && !isComingSoon(NODE_BY_ID[id]))
+      .map((id) => ({ id, n: entryPiles(id).nw })).filter((s) => s.n > 0);
+    const count = subjects.length && subjects.every((s) => s.n === subjects[0].n) ? subjects[0].n : 0;
+    const lead = count ? "Start with " + (count === 4 ? "four cards" : plural(count, "card", "cards")) + ". " : "";
+    return `<section class="d2-welcome" id="b-review" aria-labelledby="d2Learn">
+      <div class="d2-intro">
+        <span class="d2-welcome-label">Your first session</span>
+        <h1 id="d2Learn">What would you like to learn?</h1>
+        <p>${lead}Folio brings flashcards back when you need practice.</p>
+      </div>
+      <div class="d2-choices">
+        ${subjects.length ? `<h2 class="d2-welcome-label">Choose a subject to start</h2>
+        <div class="d2-subjects">${subjects.map(({ id, n }) =>
+          `<button type="button" data-d2-subject="${id}" aria-describedby="d2StartNote">
+            <span class="d2-symbol" aria-hidden="true">${iconSvg(COLLECTION_ICON[id])}</span>
+            <span>${esc(nodeTitle(NODE_BY_ID[id]))}</span>
+            ${count ? "" : `<small>${plural(n, "card", "cards")}</small>`}
+            <span class="d2-go" aria-hidden="true">→</span>
+          </button>`).join("")}</div>
+        <p id="d2StartNote">Your choice is added to daily study. Each grade is saved.</p>` : ""}
+        <div class="d2-welcome-links">
+          <button type="button" id="b-addfirst">Browse all collections</button>
+          ${subjects.length ? '<button type="button" id="d2How">How it works</button>' : ""}
+        </div>
+      </div>
+    </section>`;
+  }
+  function wireD2Welcome(root) {
+    root.querySelectorAll("[data-d2-subject]").forEach((btn) => btn.addEventListener("click", () => {
+      const id = btn.dataset.d2Subject;
+      if (!addActive(id)) return;
+      // Same choice as the collection introduction’s “Use the defaults”. Never replace a saved order.
+      if (!S.orderPicked || !Object.prototype.hasOwnProperty.call(S.orderPicked, id)) setOrderPicked(id, "");
+      route("study", { scope: entryScope(id) });
+    }));
+    const how = root.querySelector("#d2How");
+    if (how) how.addEventListener("click", () => tourStart(0, D2_TOUR_STEPS));
+  }
+
   /* THE MASTHEAD, AT THE TOP OF THE HOME PAGE (Sep 2026, on request: "on tablet and desktop in the top
      menu bar, and on mobile at the top of the home page, there should be a folio logo with the tagline
      'Memorize anything'"). The same `.brand` markup the top bar carries — one set of styles, so the two
@@ -32224,9 +32378,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ids.forEach((id) => { sec += pace.of(paceKeyOf(id)); });
     return Math.round(sec * 1000);
   }
-  function fmtEstimate(ms) {
+  function fmtEstimate(ms, prefix = "\u2248 ") {
     const m = Math.max(1, Math.round(ms / 60000));
-    return m >= 60 ? "\u2248 " + Math.floor(m / 60) + " h" + (m % 60 ? " " + (m % 60) + " min" : "") : "\u2248 " + m + " min";
+    return prefix + (m >= 60 ? Math.floor(m / 60) + " h" + (m % 60 ? " " + (m % 60) + " min" : "") : m + " min");
   }
   // The chip and the weekly rail both roll over at the reader's chosen end of day.
   function homeStreak() {
@@ -32287,6 +32441,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       : p.left === 0 ? "Seven more earns " + esc(prize) + "."
       : p.left + (p.left === 1 ? " more day" : " more days") + " for <b>" + esc(prize) + "</b>";
     const best = Math.max(st.best | 0, n);
+    if (isDefault2()) {
+      const hint = owed ? plural(owed, "chest", "chests") + " ready" : claimed ? "Chest claimed"
+        : n ? "Best · " + plural(best, "day", "days") : "Study today to start a streak";
+      return `<div class="d2-reward">
+        <div class="d2-reward-label"><b>${n ? n + "-day streak" : "Streak"}</b><span>${hint}</span></div>
+        <div class="sr-days" role="group" aria-label="${lit} of ${every} days towards a streak chest">${days}</div>
+      </div>`;
+    }
     if (S.settings.theme === "spark") {
       const hint = owed ? (owed === 1 ? "Chest ready" : owed + " chests ready")
         : n === 0 ? "Study " + every + " days in a row to earn a chest"
@@ -32547,6 +32709,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!e) return "";
     const num = b.chapterWord + " " + e.n;
     const label = String(e.n) === "0" && e.t ? e.t : num + (e.t && e.t.trim().toLowerCase() !== num.toLowerCase() ? " \u00b7 " + e.t : "");
+    if (isDefault2()) return d2BookExcerpt(b, e.text, e.n, e.p);
     return '<span class="hb-next" data-n="' + esc(String(e.n)) + '" data-p="' + esc(String(e.p)) + '" title="Open ' + esc(label) + '">' +
       '<span class="hb-next-k">A passage \u00b7 ' + esc(label) + "</span>" +
       '<span class="hb-next-p">' + esc(e.text) + "</span></span>";
@@ -32568,7 +32731,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function homeReadingDots(on) {
     return _hrPair ? '<span class="hb-dots" aria-hidden="true"><i' + (on === 0 ? ' class="on"' : "") + "></i><i" + (on === 1 ? ' class="on"' : "") + "></i></span>" : "";
   }
+  // Keep the text selectable, with separate destinations for a book and a particular passage.
+  function d2Excerpt(text) {
+    if (text.length <= 190) return esc(text);
+    const piece = text.slice(0, 190);
+    const sentence = piece.match(/^.{68,}[.!?][”’"]?(?=\s)/);
+    return esc(sentence ? sentence[0] : piece.replace(/\s+\S*$/, "").trimEnd() + "…");
+  }
+  function d2BookExcerpt(b, text, n, p) {
+    const dest = "#book/" + encodeURIComponent(b.id) + "/" + encodeURIComponent(n) + (p == null ? "" : "/" + encodeURIComponent(p));
+    return '<p class="hb-next">' + d2Excerpt(text) + '</p><a class="d2-read" href="' + dest + '">' +
+      (p == null ? "Open chapter" : "Read passage") + ' <span aria-hidden="true">→</span></a>';
+  }
+  function d2ReadingHTML(b, resume) {
+    const language = b.origLang && b.origName ? b.origName + " and English" : b.translator ? "English translation" : "English";
+    const toggles = _hrPair ? '<div class="d2-picks" role="group" aria-label="Reading selection">' +
+      '<button type="button" data-pick="sug" aria-pressed="' + !resume + '">Suggested</button>' +
+      '<button type="button" data-pick="cont" aria-pressed="' + resume + '">Continue</button></div>' : "";
+    return '<section class="home-box home-reading" id="b-reading" aria-label="Reading" data-book="' + esc(b.id) + '"' +
+      (resume ? "" : ' data-suggest="1"') + (_hrPair ? " data-own-swipe" : "") + ' style="--tile:' + esc(bookColor(b)) + '">' +
+      '<div class="d2-read-head"><span class="hb-k">' + (_hrPair ? "Reading" : "Suggested reading") + '</span>' + toggles + '</div>' +
+      '<div class="hb-book"><span class="hb-spine" aria-hidden="true"></span><span class="hb-body">' +
+      '<b><a href="#book/' + encodeURIComponent(b.id) + '">' + esc(b.title) + '</a></b>' +
+      '<span>' + esc([bookWho(b), b.written].filter(Boolean).join(" · ")) + '</span>' +
+      '<span>' + (resume ? readingPct(b) + "% read" : "Free to read · " + esc(language)) + '</span></span></div>' +
+      (resume ? homeReadingNextHTML(b, readingPos(b.id)) : homeExcerptHTML(b)) + '</section>';
+  }
   function homeContinueHTML(b) {
+    if (isDefault2()) return d2ReadingHTML(b, true);
     const pct = readingPct(b), pos = readingPos(b.id);
     // the chapter the reader is in; a book still on its front matter names the author alone (Oct 2026, on
     // request: the "About this book" line is gone)
@@ -32595,6 +32785,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      `data-book` as it does for a book in progress); a press on the passage opens its chapter. */
   function homeSuggestedHTML(pick) {
     const b = pick || homeDailyBook();
+    if (isDefault2() && b) return d2ReadingHTML(b, false);
     if (!b) return '<button class="home-box home-reading" id="b-reading" type="button"><span class="hb-k">Suggested reading</span>' +
       '<span class="hb-empty">Nothing on the shelf yet.</span></button>';
     return '<button class="home-box home-reading" id="b-reading" type="button" data-book="' + esc(b.id) + '" data-suggest="1"' + (_hrPair ? " data-own-swipe" : "") + ' style="--tile:' + esc(bookColor(b)) + '">' +
@@ -32637,6 +32828,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     let text = ptext(ps[i]);
     if (!text) return "";
+    if (isDefault2()) return d2BookExcerpt(b, text, c.n);
     for (let j = i + 1; j < ps.length && text.length < HB_NEXT_MAX; j++) { const t = ptext(ps[j]); if (t) text += " " + t; }
     if (text.length > HB_NEXT_MAX) { text = text.slice(0, HB_NEXT_MAX); text = text.slice(0, Math.max(0, text.lastIndexOf(" "))) + "\u2026"; }
     const num = b.chapterWord + " " + c.n;
@@ -32666,12 +32858,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const rd = root && root.querySelector("#b-reading");
     if (!_hrPair || !rd || !rd.isConnected) return;
     _hrPair.mode = _hrPair.mode === "cont" ? "sug" : "cont";
-    const focused = document.activeElement === rd;
+    const focused = rd.contains(document.activeElement);
     rd.insertAdjacentHTML("afterend", _hrPair.mode === "cont" ? homeContinueHTML(_hrPair.cont) : homeSuggestedHTML(_hrPair.sug));
     const next = rd.nextElementSibling;
     rd.remove();
     wireHomeReading(root);
-    if (focused) next.focus({ preventScroll: true });
+    if (focused) (next.querySelector('[data-pick][aria-pressed="true"]') || next).focus({ preventScroll: true });
     if (!prefersReducedMotion()) {
       next.classList.add(dir < 0 ? "hb-in-l" : "hb-in-r");
       requestAnimationFrame(() => requestAnimationFrame(() => next.classList.remove("hb-in-l", "hb-in-r")));
@@ -32683,6 +32875,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     let x0 = null, y0 = 0, swiped = false;
     rd.addEventListener("click", (e) => {
       if (swiped) { swiped = false; e.preventDefault(); return; }   // the click a swipe ends with is not a press
+      if (rd.tagName === "SECTION") {
+        const pick = e.target.closest("[data-pick]");
+        if (pick && pick.getAttribute("aria-pressed") !== "true") homeReadingSwap(root, pick.dataset.pick === "sug" ? -1 : 1);
+        return;   // the book and its passage are regular links
+      }
       const nx = e.target && e.target.closest ? e.target.closest(".hb-next") : null;
       if (nx && rd.dataset.book) route("book", nx.dataset.p != null ? { id: rd.dataset.book, n: nx.dataset.n, p: nx.dataset.p } : { id: rd.dataset.book, n: nx.dataset.n });
       else if (rd.dataset.book) route("book", { id: rd.dataset.book }); else route("library");
@@ -32751,6 +32948,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const d = document.createElement("div"); d.innerHTML = String(glossText(k) || "");
     d.querySelectorAll("sup").forEach((x) => x.remove());
     const txt = (d.textContent || "").replace(/\s+/g, " ").trim();
+    if (isDefault2()) {
+      const photo = img && img.src ? '<img src="' + esc(img.src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' : "";
+      return '<span class="hb-k">Term of the day</span><span class="hb-book">' +
+        '<span class="d2-thumb" aria-hidden="true">' + esc(Array.from(title)[0] || "") + photo + '</span>' +
+        '<span class="hb-body"><b>' + esc(title) + '</b>' + (dates ? '<span>' + esc(glossDatesFlat(dates)) + '</span>' : "") + '</span></span>' +
+        '<span class="hb-next">' + d2Excerpt(txt) + '</span><span class="d2-read">Read definition <span aria-hidden="true">→</span></span>';
+    }
     /* THE SUGGESTED READING BOX'S TEMPLATE (2026-11-19, on request: "ensure the Daily Gloss and the Suggested Reading boxes
        look similar"): the picture where the spine stands, title / dates / a small mono line in `.hb-body`, then the
        definition as the passage is drawn — a rule, a small label, serif text fading out downwards (`.hb-next`). */
@@ -32761,13 +32965,35 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<span class="hb-next ht-text"><span class="hb-next-k">Definition</span><span class="hb-next-p">' + esc(txt) + "</span></span>";
   }
   function homeTermHTML() {
+    if (isDefault2()) return '<button class="home-box home-term" id="b-term" type="button" disabled>' + homeTermInner(null) + '</button>';
     const k = dataReady("glossExtra") ? homeTermPick() : null;
     return '<button class="home-box home-term" id="b-term" type="button"' + (k ? ' data-k="' + esc(k) + '"' : "") + ">" + homeTermInner(k) + "</button>";
   }
   function homeTermWire(root) {
     const b = root.querySelector("#b-term");
     if (!b) return;
-    if (!b.dataset.k) ensureData("glossExtra").then(() => {
+    if (isDefault2()) {
+      // On phones the card is hidden. Observe it so rotating to a wider layout still loads it.
+      const fill = async () => {
+        const ok = dataReady("glossExtra") || await ensureData("glossExtra");
+        if (!b.isConnected) return;
+        const k = ok && homeTermPick();
+        if (!k) { b.textContent = "Term of the day unavailable."; return; }
+        b.dataset.k = k;
+        b.setAttribute("aria-label", "Read definition of " + glossTitle(k));
+        b.disabled = false;
+        b.innerHTML = homeTermInner(k);
+      };
+      b.addEventListener("error", (e) => { if (e.target.tagName === "IMG") e.target.remove(); }, true);
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries) => {
+          if (!entries.some((e) => e.isIntersecting)) return;
+          observer.disconnect();
+          fill();
+        }, { rootMargin: "300px" });
+        observer.observe(b);
+      } else fill();
+    } else if (!b.dataset.k) ensureData("glossExtra").then(() => {
       const k = homeTermPick(); if (!k || !b.isConnected) return;
       b.dataset.k = k; b.innerHTML = homeTermInner(k);
     }).catch(() => {});
@@ -32818,7 +33044,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const title = t.charAt(0).toUpperCase() + t.slice(1);
       const gk = cardTimelineTermKey(cardById(r.id));
       return '<li><button class="otd-row" type="button" data-card="' + esc(r.id) + '"' + (gk ? ' data-k="' + esc(gk) + '" title="' + esc(title) + ' in the glossary"' : "") + '><span class="otd-y">' + esc(otdYear(r.p)) + "</span>" +
-        '<span class="otd-t"><b>' + esc(title) + (r.verb ? " " + r.verb : "") + "</b>" + (col ? "<span>" + esc(nodeTitle(col)) + "</span>" : "") + "</span></button></li>";
+        '<span class="otd-t"><b>' + esc(title) + (r.verb ? " " + r.verb : "") + "</b>" + (col ? "<span>" + esc(nodeTitle(col)) + "</span>" : "") + "</span>" +
+        (isDefault2() ? '<span class="d2-otd-go">' + (gk ? "Glossary" : "Details") + ' <span aria-hidden="true">→</span></span>' : "") + "</button></li>";
     }).join("");
     const more = o.all.length > o.top.length ? " · " + (o.all.length - o.top.length) + " more" : "";
     return '<section class="home-box home-otd" aria-label="On this day"><span class="hb-k">On this day · ' + esc(day) + "</span>" +
@@ -32840,8 +33067,59 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       });
     }));
   }
+  // Level progress counts distinct cards for life. Keep it separate from today's target.
+  function d2ProgressHTML(chestSlot) {
+    const xp = folioXP(), { level, into, need } = levelFromXP(xp);
+    const chests = levelChestCount();
+    const next = chests ? plural(chests, "chest", "chests") + " ready"
+      : plural(need - into, "new card", "new cards") + " to level " + (level + 1);
+    if (!xp && !chests && !owedStreakChests() && !Object.keys(S.reviewLog || {}).length) return chestSlot;
+    return `<section class="d2-progress" aria-labelledby="d2-progress-title">
+      <div class="d2-progress-top"><h2 id="d2-progress-title">Your progress</h2>${chestSlot}</div>
+      <div class="d2-progress-body">
+        <div class="d2-rewards">
+          <div class="d2-reward">
+            <div class="d2-reward-label"><b>Level ${level}</b><span>${next}</span></div>
+            <div class="xp" data-pct="${(100 * into / need).toFixed(2)}">
+              <div class="xp-track" role="progressbar" aria-label="New cards towards level ${level + 1}" aria-valuenow="${into}" aria-valuemax="${need}"><div class="xp-fill"></div></div>
+              ${levelChestHTML()}
+            </div>
+          </div>
+          ${streakRibbonHTML()}
+        </div>
+        ${homeWeekHTML()}
+      </div>
+    </section>`;
+  }
+  // A grade is an answer, even when the learner sees the same card twice.
+  function d2WeekHTML(day, week, days, figs) {
+    if (!week.cards && !week.secs) return '<div class="d2-activity">No study activity in the last 7 days.</div>';
+    const stat = (title, f) => {
+      const g = figs(f);
+      return `<div class="d2-stat"><b>${esc(title)}</b><span>${plural(f.cards, "answer", "answers")} · ${esc(g.time)}${f.total ? " · " + g.recall + " recalled" : ""}</span></div>`;
+    };
+    const active = days.filter((d) => d.n || d.secs);
+    if (active.length === 1) return `<div class="d2-activity">${stat(active[0].full, week)}</div>`;
+    const scaleMinutes = Math.max(1, Math.ceil(Math.max(...days.map((x) => x.secs)) / 60));
+    const max = scaleMinutes * 60;
+    const bars = days.map((x) => {
+      const height = x.secs ? Math.max(7, Math.round(100 * x.secs / max)) : 0;
+      const label = [x.full, plural(x.n, "answer", "answers"), x.time, x.recall === "—" ? "" : x.recall + " recalled"].filter(Boolean).join(", ");
+      return `<button type="button" class="d2-day" data-info="day" data-dl="${esc(x.full)}" data-n="${x.n}" data-time="${esc(x.time)}" data-recall="${x.recall}"
+        aria-label="${esc(label)}"${x.cur ? ' aria-current="date"' : ""}>
+        <span aria-hidden="true"><i style="height:${height}%"></i></span>${esc(x.l)}
+      </button>`;
+    });
+    return `<div class="d2-activity">
+      ${stat("Today", day)}
+      <div class="d2-chart-label"><span>Time studied · Last 7 days</span><span>0–${scaleMinutes} min</span></div>
+      <div class="d2-chart" role="group" aria-label="Time studied each day">${bars.join("")}</div>
+      ${stat("Total", week)}
+    </div>`;
+  }
   function homeWeekHTML(trio) {
     const now = Date.now(), today = dayKey(now);
+    const d2 = isDefault2();
     const day = { cards: 0, secs: 0, right: 0, total: 0 }, week = { cards: 0, secs: 0, right: 0, total: 0 };
     for (let d = 0; d < 7; d++) { const e = (S.reviewLog || {})[dayKey(now - d * DAY)]; if (e) { week.cards += e[0] | 0; if (d === 0) day.cards += e[0] | 0; } }
     /* TIME AND RECALL COME OFF THE SAME SYNCED DAILY RECORD AS THE CARDS (Oct 2026, on a bug report — see
@@ -32865,7 +33143,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const figs = (f) => {
       const mins = Math.round(f.secs / 60);
       return {
-        time: mins >= 60 ? Math.floor(mins / 60) + " h" + (mins % 60 ? " " + (mins % 60) + " min" : "") : mins + " min",
+        time: d2 && (f.cards || f.total || f.secs) && f.secs < 60 ? "Under 1 min" : mins >= 60 ? Math.floor(mins / 60) + " h" + (mins % 60 ? " " + (mins % 60) + " min" : "") : mins + " min",
         recall: f.total ? Math.round((f.right / f.total) * 100) + "%" : "\u2014",
       };
     };
@@ -32891,11 +33169,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const days = [];
     for (let d = 6; d >= 0; d--) {
       const t = now - d * DAY, k = dayKey(t), e = (S.reviewLog || {})[k], pd = per[k] || { secs: 0, right: 0, total: 0 };
-      const g = figs(pd);
-      days.push({ n: e ? e[0] | 0 : 0, secs: pd.secs || 0, l: new Date(t).toLocaleDateString(undefined, { weekday: "short" }).slice(0, 2), cur: d === 0,
-        full: d === 0 ? "Today" : new Date(t).toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "short" }),
+      const g = figs(d2 && e ? { ...pd, cards: e[0] } : pd);
+      const date = d2 ? new Date(k + "T12:00:00") : new Date(t);
+      days.push({ n: e ? e[0] | 0 : 0, secs: pd.secs || 0, l: date.toLocaleDateString(undefined, { weekday: "short" }).slice(0, 2), cur: d === 0,
+        full: d === 0 ? "Today" : date.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "short" }),
         time: g.time, recall: g.recall });
     }
+    if (d2) return d2WeekHTML(day, week, days, figs);
     /* A BAR'S HEIGHT IS THE DAY'S TIME STUDIED, NOT ITS CARD COUNT (Nov 2026, on request: "the length of
        those bars should be based on the time spent studying rather than the amount of cards"). The same
        per-day seconds the bubble's time and the week's total read (`per`), so the tallest bar is the
@@ -33186,7 +33466,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         chev.classList.toggle("open", open);
         el.classList.toggle("dk-open", open);   // an unfolded container hides its own counts (styles.css)
         chev.setAttribute("aria-expanded", open ? "true" : "false");
-        const label = t(open ? "Hide the decks inside" : "Show the decks inside");
+        if (isDefault2() && el.querySelector(".d2-optional")) {
+          el.querySelector(".d2-row-main").setAttribute("aria-expanded", String(open));
+        }
+        const label = isDefault2() ? (open ? "Hide decks in " : "Show decks in ") + el.querySelector(".dk-title").textContent
+          : t(open ? "Hide the decks inside" : "Show the decks inside");
         chev.setAttribute("aria-label", label);
         chev.title = label;
       }
@@ -33220,7 +33504,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        build, folded rows and all; here it is read off the same `vis` the corners were, every time a fold
        changes, so it can only ever name a row the reader can see. Every tappable row counts — a collection,
        a deck, a group, a language header — since each is a banner on this list. */
-    adRowOrder = vis.filter((el) => el.hasAttribute("data-review")).map((el) => ({
+    // Default 2 never promotes optional subdeck practice to the next scheduled task.
+    adRowOrder = vis.filter((el) => el.hasAttribute("data-review") && !el.hasAttribute("data-d2-subdeck")).map((el) => ({
       id: el.dataset.review,
       title: ((el.querySelector(".dk-title") || {}).textContent || el.dataset.review).trim(),
       parent: el.dataset.parent || "",
@@ -33586,12 +33871,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         '<div class="gtb-col gtb-site"><span class="gtb-lbl">Everyone, today</span>' + right +
           '<span class="gtb-brief">' + esc(brief) + "</span></div>" +
       "</div>" +
-      '<span class="gtb-tap">Tap to play</span>';
+      '<span class="gtb-tap">' + (isDefault2() ? 'Back to game' : 'Tap to play') + '</span>';
   }
   /* Turn one tile over. The back is filled BEFORE the class lands, so nothing is ever seen half-drawn
      mid-rotation, and the site figures are dropped in when the fetch settles — guarded on the tile still
      being flipped and still in the document, since a reader can turn it back or leave the page. */
-  function flipGameTile(el, key) {
+  function flipGameTile(el, key, sharedStats) {
     const back = el.querySelector(".gt-back");
     if (!back) return;
     const face = el.querySelector(".gt-face");
@@ -33610,7 +33895,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     back.removeAttribute("aria-hidden");
     if (face) face.setAttribute("aria-hidden", "true");
     if (!_gameStatsOff && !isDevOrigin()) {
-      gameStatsLoad().then((site) => {
+      (sharedStats || gameStatsLoad()).then((site) => {
         if (!el.isConnected || !el.classList.contains("gt-flipped")) return;
         back.innerHTML = gameBackHTML(key, _gameStatsOff ? "off" : (site || "err"));
       });
@@ -33672,8 +33957,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const DK_DAY_LABELS = { done: "Finished for today", won: "Every card learned" };
   /* ONE call to `entryPiles` per row rather than two: the counts and the day's state are the same
      measurement read twice, and that function walks every card in the entry. */
-  const adDay = (entryId) => {
-    const c = entryPiles(entryId);
+  const adDay = (entryId, c = entryPiles(entryId)) => {
     const counts = adCounts(c);
     const all = entryCardIds(entryId) || [];
     const won = all.length > 0 && all.every(atCriterion);
@@ -33762,6 +34046,101 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      was asked for, and a collection's own hue is simply the case where the container is a collection. So
      the walk PASSES a colour down and a row only computes one when nothing above it has. */
   const hueStyle = (hue) => (hue ? ' style="--coll-bg:' + esc(hue) + ";" : ' style="');
+
+  /* Default 2 counts the first studyable entry down each branch, even when it is
+     expanded. A context row (for example a collection with just two decks added)
+     has no allowance of its own. Its children still earn separate places in the
+     plan. Reuse each row's real allowance for the label, the summary and Resume. */
+  function d2DeckPlan(rows, reviewIdOf, titleOf, answered) {
+    const byId = new Map(), goals = [], pile = { nw: 0, lr: 0, rv: 0, ids: [] };
+    const seen = new Set();
+    rows.forEach((r) => {
+      const parent = byId.get(r.parent);
+      const owner = parent && (parent.id ? parent : parent.owner);
+      const item = { id: reviewIdOf(r), title: titleOf(r), owner, children: [] };
+      byId.set(r.drag, item);
+      if (!item.id) return;
+      item.piles = entryPiles(item.id);
+      item.n = item.piles.nw + item.piles.lr + item.piles.rv;
+      if (owner) { owner.children.push(item); return; }
+      goals.push(item);
+      (item.piles.ids || []).forEach((cid) => {
+        if (seen.has(cid)) return;
+        seen.add(cid);
+        pile.ids.push(cid);
+        if (!isSeen(cid)) pile.nw++;
+        else if (isLearningCard(cid)) pile.lr++;
+        else pile.rv++;
+      });
+    });
+    const waiting = goals.filter((g) => g.n);
+    const h = S.handoff;
+    const local = h && h.scope && h.dev === deviceId() && dayKey(h.at) === todayStr() && Array.isArray(h.queue) && h.queue.length;
+    const resumed = local && byId.get(scopeEntryId(h.scope));
+    let next = resumed && resumed.n ? resumed : null;
+    if (!next && answered.size) {
+      // Today's log was read backwards. Prefer the most recently studied unfinished collection.
+      const ranks = new Map([...answered].map((id, i) => [id, i]));
+      let best = Infinity;
+      for (const g of waiting) {
+        for (const id of entryCardIds(g.id)) {
+          if (ranks.get(id) < best) { best = ranks.get(id); next = g; }
+        }
+        if (best === 0) break;
+      }
+    }
+    if (next) next.resume = true;
+    // A card on a learning step can appear in both today's log and the outstanding pile.
+    const pending = pile.ids.filter((id) => answered.has(id)).length;
+    const studied = Math.max(0, ((reviewDayRec() || {}).n || answered.size) - pending);
+    return { byId, pile, studied, next: next || waiting[0] };
+  }
+
+  function d2StudyEntry(item) {
+    const scope = entryScope(item.id), h = S.handoff;
+    // Restore the exact order when it still describes today's cards. If settings,
+    // limits or membership changed, the normal session builder deals a fresh queue.
+    if (item.resume && h && h.scope && h.dev === deviceId() && dayKey(h.at) === todayStr() &&
+        scopeEntryId(h.scope) === item.id && Array.isArray(h.queue) && h.queue.length === item.n) {
+      const remaining = new Set(item.piles.ids);
+      if (h.queue.every((id) => remaining.delete(id))) {
+        route("study", { scope, resume: { scope, queue: h.queue, id: h.id, qi: h.qi } });
+        return;
+      }
+    }
+    route("study", { scope });
+  }
+
+  function d2StudyHTML(plan, active) {
+    const { next, studied, pile } = plan;
+    const n = pile.ids.length, total = studied + n;
+    const done = !n && studied > 0;
+    const title = n ? plural(n, "card", "cards") + " left"
+      : done ? plural(studied, "card", "cards") + " studied"
+      : !active.length ? "Choose a collection"
+      : active.every(entryPending) ? "Download your deck to start" : "No cards due right now";
+    const progress = total ? `<div class="d2-track" role="progressbar" aria-label="Daily study" aria-valuenow="${studied}" aria-valuemin="0" aria-valuemax="${total}"><span style="width:${100 * studied / total}%"></span></div>` : "";
+    return `<div class="d2-study">
+      <div class="d2-goal">
+        <span class="hero-eyebrow">${done ? "✓ Daily goal met" : "Daily study"}</span>
+        <h2 class="review-title">${title}</h2>
+        ${n ? `<div class="d2-summary">${studied} of ${total} studied · ${esc(fmtEstimate(reviewEstimateMs(pile.ids), "about "))}</div>` : ""}
+        ${progress}
+      </div>
+      ${next ? `<button type="button" class="d2-start" data-d2-start><span>${next.resume ? "Resume" : "Study"} ${esc(next.title)}</span><span aria-hidden="true">→</span></button>` : ""}
+    </div>`;
+  }
+
+  function d2DeckDetails(item) {
+    const p = item.piles;
+    const parts = [p.nw && p.nw + " new", p.lr && p.lr + " learning", p.rv && p.rv + " review"].filter(Boolean);
+    const caption = p.skip ? "Skipped today" : item.n ? parts.join(" · ") : "✓ Done for today";
+    const children = item.children.filter((c) => c.n);
+    const available = new Set(children.flatMap((c) => c.piles.ids)).size;
+    const extra = !available ? "" : item.n ? "Each deck has its own limit"
+      : plural(available, "optional card", "optional cards") + " across " + plural(children.length, "deck", "decks");
+    return `<span class="d2-counts">${caption}</span>${extra ? `<span class="d2-extra${item.n ? "" : " d2-optional"}">${extra}</span>` : ""}`;
+  }
 
   /* THE NEXT ROW, DRAWN AS THE ROW IT IS (Oct 2026, on request: the completion screen's "continue with"
      "should instead be a banner of the next collection or deck displayed in the active collections
@@ -33901,6 +34280,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        graduates, whether or not its step has come round — entryPiles has always read it that way.
        …and since the banner counts the rows AS FOLDED (listPiles), `pile` is read below, once `activeHTML`
        has built the list and seeded its fold — see the line after that build. */
+    const d2 = isDefault2();
     const activeIds = activeEntryIds();
     /* A DECK FINISHED FOR THE DAY GOES GREEN, AND GOLD IF NOTHING WAS MISSED (Sep 2026, on request:
        "when an active deck has been completed for the day, (i.e. no new/review cards remaining), it
@@ -33970,6 +34350,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>';
     const gripHTML = (name) =>
       `<button class="dk-grip" type="button" aria-label="Reorder ${esc(name)}" title="Drag to reorder">${GRIP_SVG}</button>`;
+    let d2Plan;
     const activeHTML = (function () {
       const activeSet = new Set(activeIds);
       const show = new Set();
@@ -34327,6 +34708,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          construction rather than by coincidence. (The completion screen's "continue with" order used to be
          recorded here too; since Oct 2026 `adSyncFold` reads it off the rows actually on screen.) */
       const rowTitle = (r) => adOwnTitle(r.drag) || r.title || (r.node ? nodeTitle(r.node) : r.drag);
+      if (d2) d2Plan = d2DeckPlan(rows, reviewIdOf, rowTitle, dayAnswered);
       return rows
         .map((r) => {
           /* The indent that carries the hierarchy, plus whatever column the drag handle is currently
@@ -34363,11 +34745,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const chev = hasKids.has(r.drag) ? chevBtn("dk-chev") : '<span class="dk-chev-gap" aria-hidden="true"></span>';
           const title = rowTitle(r);
           const nodeAttr = r.node ? ` data-node="${esc(r.node.id)}"` : "";
+          const item = d2Plan && d2Plan.byId.get(r.drag);
+          const options = item ? `<button type="button" class="d2-options" aria-label="Options for ${esc(title)}" aria-haspopup="dialog">•••</button>` : "";
           /* The row's three piles AND its day state, from ONE walk of the entry (see adDay). A `pending`
              row has no cards on this device and a `context` row claims none, so neither asks. */
           const day = r.pending || (!r.langhead && !r.group && !r.flat && !r.active)
             ? { counts: "", cls: "", mark: "" }
-            : adDay(r.active ? r.node.id : r.drag);
+            : adDay(r.active ? r.node.id : r.drag, item && item.piles);
+          // A real study button leaves the menu, download and disclosure as independent controls.
+          if (item && item.id) {
+            const kind = r.langhead ? " dk-langhead" : r.group ? " deck-group" : r.coll ? " dk-coll" : "";
+            const attr = r.langhead ? ' data-langhead="' + esc(r.drag) + '"' : r.group ? ' data-group="' + esc(r.drag) + '"' : "";
+            const up = r.update ? `<button class="btn tiny dk-dl dk-up" type="button" data-langup="${esc(r.update)}">Update</button>` : "";
+            return secHead + `<div class="active-deck${kind}${shut}${open}${day.cls}" data-review="${esc(item.id)}"${nodeAttr}${attr} data-depth="${r.depth}"${drag}${item.owner ? " data-d2-subdeck" : ""}${hueStyle(r.hue)}padding-left:${Math.min(4, r.depth) * 10 + 6}px">
+              ${grip}${day.mark}${adProg(entryCardIds(item.id))}
+              <button type="button" class="d2-row-main">
+                ${adIcon(r.drag, r.parent)}
+                <span class="dk-body"><span class="dk-line"><span class="dk-title">${esc(title)}</span>${r.sup ? `<span class="dk-sup">${esc(r.sup)}</span>` : ""}${deadlineTagHTML(item.id)}</span>
+                  ${d2DeckDetails(item)}
+                </span>
+                ${item.n ? `<span class="d2-row-verb">${item.resume ? "Resume" : "Study"}</span>` : ""}
+              </button>
+              ${up}${dlAllBtn(r)}${options}${chev}
+            </div>`;
+          }
           /* A LANGUAGE HEADER (Aug 2026, on a bug report: "the languages collection headers in the active
              decks section looks greyed out and lacks the colored numbers on the left"). It used to fall
              through to the quiet `context` template at the foot of this list, which paints `--paper-2`
@@ -34444,7 +34845,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                    one this device had made up. The language catalogue does state one, and says it. */
                 ? `<button class="btn tiny dk-dl" type="button" data-shareddl="${esc(r.shared)}">Download</button>`
                 : `<button class="btn tiny dk-dl" type="button" data-langdl="${esc(r.pending)}">Download ${esc(fmtDeckSize(r.bytes))}</button>`}
-              ${chev}
+              ${options}${chev}
             </div>`;
           }
           // one of the reader's own decks, or the Card-of-the-day list: nothing of the tree under it, but an
@@ -34518,7 +34919,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         .join("");
     })();
     // the banner's three piles, read now that the list above has been built and its fold seeded (see listPiles)
-    const pile = listPiles();
+    const pile = d2Plan ? d2Plan.pile : listPiles();
     const pileN = pile.nw + pile.lr + pile.rv;
     const greeting = (() => {
       const h = new Date().getHours();
@@ -34576,15 +34977,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // "Coming soon / —", which names nothing and looks like a tile that failed to load.
     const blankTile = (g, color) =>
       `<div class="game-tile blank" style="--tile:${color}"><span class="gt-glyph${/^\s*<svg/.test(g) ? " gt-glyph-svg" : ""}">${g}</span><div class="gt-body"><span class="gt-eyebrow">Coming soon</span><span class="gt-title">More games</span></div></div>`;
-    /* Today's score, once the game has been played — and now the ONLY thing a tile's tagline can ever be.
-       The descriptions went from the phone in Aug 2026 (three tiles to a row leaves about 86px of text
-       column, where one sentence runs to four lines and buries the name of the game above it) and from the
-       desktop a fortnight later, on request, so that the two pages read the same. A score is not a
-       description: it is the one thing on the tile that changes during the day, so it stays — and it stays
-       in its bare figures, which is all a tile that no longer carries a sentence has room to say. */
-    const gameSub = (key) => {
-      return "";   // the X/X score was taken off the tiles on request (Oct 2026); the tile's state mark says played / perfect
+    const hints = d2 && {
+      findit: "Locate five places", thread: "Find four groups",
+      howfar: "Estimate distances", pie: "Guess percentages",
     };
+    const gameSub = (key) => hints && hints[key];
     /* ---------- THE DAY'S NINE, AND THE CHEST THEY EARN (Sep 2026, on request) ----------
        "On the home page, below the minigame header put a counter X/9 and a locked chest which becomes
        clickable when all nine are completed. The counter should look like a 3x3 grid of small rounded
@@ -34841,6 +35238,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        The level bar is set to its width at once rather than through animateProgs: nothing about it changed,
        and a bar filling from empty on every chevron would say that something had. */
     function refreshReviewBanner() {
+      if (d2Plan) return;  // Folds never change Default 2's plan or replace its Resume control.
       const rb = root.querySelector("#b-review"), rg = root.querySelector(".review-group");
       if (!rb || rb.classList.contains("hero")) return;
       const p = listPiles(), st = rvState(p);
@@ -34850,6 +35248,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (rg) { rg.classList.toggle("rv-done", st.done); rg.classList.toggle("rv-won", st.won); }
     }
     function rvBannerInner(pile) {
+      if (d2Plan) return d2StudyHTML(d2Plan, activeIds);
       const pileN = pile.nw + pile.lr + pile.rv, st = rvState(pile);
       return `${doneMarkHTML(st.done, st.won)}
           ${/* The big gold numeral is GONE (Aug 2026, on request), and `pileBadgeMarkup` with it. It
@@ -34927,7 +35326,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        the legend of the three colours at the right. The tour's step and the About page's first FAQ step
        name the tab. The deck list's Edit control stood beside the heading for a day and is gone with its
        whole editor mode (Oct 2026, on request) — see the note where `adOwnTitle` is defined. */
-    const collectionsBtn = `<div class="rv-sec-h"><span class="rv-sec-l"><span>Your collections</span></span>` +
+    const collectionsBtn = d2
+      ? '<div class="rv-sec-h"><h2>Your collections</h2>' +
+        (activeIds.length ? '<a href="#decks">Add decks</a>' : '') + '</div>'
+      : `<div class="rv-sec-h"><span class="rv-sec-l"><span>Your collections</span></span>` +
       `<span class="rv-legend" aria-hidden="true"><span class="n"><i></i>New</span><span class="l"><i></i>Learning</span><span class="r"><i></i>Review</span></span></div>`;
     /* …AND IT IS THE CARD'S BOTTOM EDGE AGAIN (Aug 2026, on request: "I don't like the positioning of the
        home page Collections button below the active decks list on tablet and mobile"). Standing free under
@@ -34995,9 +35397,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ? `<div class="active-decks">${activeHTML}</div>`
         : `<div class="rv-empty" role="note">${esc(t("No active collections yet"))}</div>
            <button class="btn rv-empty-go" id="b-empty-go" type="button">${esc(t("Browse the collections"))}</button>`;
-    const reviewGroup = `<div class="review-group ${activeIds.length && !fresh ? "has-active" : ""}${reviewDone ? " rv-done" : ""}${reviewWon ? " rv-won" : ""}">
+    const reviewGroup = d2 && fresh ? d2WelcomeHTML() : `<div class="review-group ${activeIds.length && !fresh ? "has-active" : ""}${reviewDone ? " rv-done" : ""}${reviewWon ? " rv-won" : ""}">
             ${bannerHTML}
-            ${fresh || spark ? "" : streakRibbonHTML()}
+            ${fresh || spark || d2 ? "" : streakRibbonHTML()}
             ${/* The Ordered/Random pill lived here until Aug 2026 and is now in the banner's own
                   long-press sheet (openReviewMenu, gone since Oct 2026) — see the comment there. Its old corner is where the
                   Edit button sits now, and the `padding-right` it left on the title is what keeps the two
@@ -35015,13 +35417,29 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // Keep keyboard navigation in the same order as the Spark home page.
     const chestSlot = `<div id="chestSlot">${chestBannerHTML()}</div>`;
     const gamesSection = `<section class="games-sec">
-      <div class="games-top"><h2 class="games-head">${spark ? "Daily games" : "Minigames"}</h2>${spark ? "" : sweepRowHTML()}</div>
+      <div class="games-top"><h2 class="games-head">${spark || d2 ? "Daily games" : "Minigames"}</h2>
+      ${d2 ? '<button type="button" class="d2-records" aria-pressed="false">Game records</button>' : ""}
+      ${spark ? "" : sweepRowHTML()}</div>
+      ${d2 ? `<p class="d2-game-hint">${S.playChest === todayStr() ? "You opened today’s chest." :
+        DAILY_GAMES.every(gamePlayedToday) ? "You’ve finished every game. Open your chest." :
+        "Finish all " + DAILY_GAMES.length + " games to unlock a chest."}</p>` : ""}
       ${gameGrid}
       ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
       ${isAdmin() ? '<a class="games-archive-link" href="#gamearchive">Games archive <span>— play a past day, not recorded</span></a>' : ""}
     </section>`;
+    // Default 2 keeps the order of the DOM, the visible controls and keyboard focus the same at every width.
+    const d2Head = d2 ? `<header class="d2-head${fresh ? " d2-first" : ""}">
+      ${homeBrandHTML()}
+      <a class="d2-search" href="#search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search
+      </a>
+      ${fresh ? "" : `<div class="d2-greeting">
+        <h1>${greeting}, ${esc(S.user.name)}</h1>
+        <button type="button" class="d2-games-jump" aria-label="Jump to daily games">Games <span aria-hidden="true">↓</span></button>
+      </div>`}
+    </header>` : "";
     root.innerHTML = `
-      ${spark ? `<div class="spark-head">
+      ${d2 ? d2Head : spark ? `<div class="spark-head">
         ${homeBrandHTML()}
         <h1>${greeting}, ${esc(S.user.name)}!</h1>
         ${sparkProgressHTML()}
@@ -35037,16 +35455,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              and is not the answer asked for. As a SIBLING of `.banners` it needs no ordering rule at
              all: `order` only sorts siblings, and the games live inside that column, so a rule that
              moved the quote past the banner moved it past the whole grid too. Left where it stands. */""}
-      ${dailyQuoteHTML()}
+      ${d2 ? "" : dailyQuoteHTML()}
       <div class="banners">
         ${spark ? gamesSection : ""}
         ${/* The walkthrough is OFFERED, never raised over the page unasked — see the GUIDED TOUR block. It
               sits above the review with the first-run hero, which is first-run-only for the same reason,
               and either answer retires it. Settings → Study brings it back. It is what the three-beat
               how-it-works strip under the review used to say, said properly and only where asked for. */""}
-        ${guestNoticeHTML()}
+        ${d2 ? "" : guestNoticeHTML()}
         ${/* THE "NEW HERE?" TOUR OFFER IS GONE from the page (2026-12-18, on request): the first-run hero's own button starts the tutorial. */""}
-        ${spark ? "" : chestSlot}
+        ${spark || d2 ? "" : chestSlot}
         ${/* A SESSION LEFT ON ANOTHER DEVICE (see S.handoff). ABOVE the day's review rather than below it,
               because it is about work already begun and the banner is about work not begun; and it names
               the deck and the count, since "carry on" without saying carry on with WHAT is a button
@@ -35060,9 +35478,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               again when it stops, so it is never furniture. Under the review rather than above it: the
               day's own work comes first. */""}
         ${confusionRowHTML()}
-        ${spark ? "" : homeWeekHTML(true) + gamesSection}
+        ${d2 ? guestNoticeHTML() + (fresh ? chestSlot : d2ProgressHTML(chestSlot)) +
+          gamesSection + dailyQuoteHTML() : spark ? "" : homeWeekHTML(true) + gamesSection}
         ${homeOnThisDayHTML()}
-        <div class="home-two">${homeTermHTML()}${spark ? "" : homeWeekHTML()}${homeReadingHTML()}</div>
+        <div class="home-two">${homeTermHTML()}${spark || d2 ? "" : homeWeekHTML()}${homeReadingHTML()}</div>
         <footer class="home-foot">${aboutLink}<button class="home-about" id="b-changelog" type="button">Changelog</button><button class="home-about" id="b-credits" type="button">Credits</button>${/* the phone's way into the games archive (2026-12-19, on request: moved from under the grid to the foot; .home-archive is phone-only) */""}${isAdmin() ? '<a class="home-about home-archive" href="#gamearchive">Games archive</a>' : ""}${versionLineHTML()}</footer>
         ${/* ADMIN ONLY (Oct 2026, on request): a small refresh at the bottom left of the home page that brings the page to the latest deploy — it empties Folio's caches and the service worker, then reloads. */""}
         ${isAdmin() ? '<div class="home-admin-row"><button class="home-refresh" id="b-refresh" type="button" title="Refresh to the latest version" aria-label="Refresh to the latest version"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><polyline points="20 4 20 11 13 11"/></svg></button></div>' : ""}
@@ -35101,17 +35520,43 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // the streak ribbon's chest (streakRibbonHTML): claimed on the press like the sweep chest above, in the same
     // load-bearing order — claim, repaint (ready → claimed), THEN the overlay
     { const sc = root.querySelector("#streakChest"); if (sc) sc.addEventListener("click", () => { if (!claimStreakChest()) return; renderInPlace(); openChestPop({ src: "streak" }); }); }
-    root.querySelectorAll(".game-tile[data-game]").forEach((el) => {
+    const tiles = root.querySelectorAll(".game-tile[data-game]");
+    // Keep games within one tap, including when a reader has many expanded collections.
+    const jump = root.querySelector(".d2-games-jump");
+    if (jump) jump.addEventListener("click", () => {
+      const title = root.querySelector(".games-head");
+      title.tabIndex = -1;
+      title.focus({ preventScroll: true });
+      title.scrollIntoView({ block: "start" });
+    });
+    const records = root.querySelector(".d2-records");
+    function syncRecords() {
+      if (!records) return;
+      const n = [...tiles].filter((el) => el.classList.contains("gt-flipped")).length;
+      records.setAttribute("aria-pressed", n === 0 ? "false" : n === tiles.length ? "true" : "mixed");
+      records.textContent = n ? "Back to games" : "Game records";
+    }
+    if (records) records.addEventListener("click", () => {
+      const show = records.getAttribute("aria-pressed") === "false";
+      const stats = show ? gameStatsLoad() : null;
+      tiles.forEach((el) => {
+        if (el.classList.contains("gt-flipped") !== show) flipGameTile(el, el.dataset.game, stats);
+      });
+      syncRecords();
+    });
+    tiles.forEach((el) => {
       const key = el.dataset.game;
       if (!key) return;
-      wireHoldMenu(el, () => flipGameTile(el, key), () => {
-        if (el.classList.contains("gt-flipped")) { flipGameTile(el, key); return; }   // a tap on the BACK turns it over again
+      const flip = () => { flipGameTile(el, key); syncRecords(); };
+      wireHoldMenu(el, flip, () => {
+        if (el.classList.contains("gt-flipped")) { flip(); return; }   // a tap on the BACK turns it over again
         route(key);
       });
     });
     /* THE ORDINARY BANNER TAKES NO CLICK (Oct 2026, on request) — see its markup. Only the first-run hero
        is wired, and it goes to the collections. */
-    if (fresh) root.querySelector("#b-review").addEventListener("click", () => {
+    if (fresh && d2) wireD2Welcome(root);
+    else if (fresh) root.querySelector("#b-review").addEventListener("click", () => {
       /* The chest chip and the "+ New group" span both used to be targets INSIDE this button and were
          deferred to here. Both have left it (Aug 2026, on request) — the chest to `#chestSlot` above the
          banner, and the group control first to the row under the last deck and then off the page
@@ -35167,9 +35612,27 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // the walkthrough's goodbye, the first time the reader is back here after finishing it (tourFinish)
     requestAnimationFrame(tourFarewellMaybe);
     showAdminEditBtn(null);   // the phone's way into the editor, top-right (the tab bar no longer carries Edit)
+    const d2Start = root.querySelector("[data-d2-start]");
+    if (d2Start) d2Start.addEventListener("click", () => d2StudyEntry(d2Plan.next));
+    root.querySelectorAll(".d2-options").forEach((b) => {
+      const el = b.closest(".active-deck");
+      b.addEventListener("pointerdown", (e) => e.stopPropagation());
+      b.addEventListener("click", (e) => {
+        e.stopPropagation();
+        openDeckMenu(el.dataset.review || el.dataset.pending);
+      });
+    });
     root.querySelectorAll(".active-deck[data-review]").forEach((el) => {
       const id = el.dataset.review;
-      wireHoldMenu(el, () => openDeckMenu(id), () => route("study", { scope: entryScope(id) }));
+      if (d2Plan) {
+        const main = el.querySelector(".d2-row-main");
+        const optional = main.querySelector(".d2-optional") && el.querySelector(".dk-chev");
+        // The label offering optional cards opens the deck choices, even with no daily cards left.
+        wireHoldMenu(main, () => openDeckMenu(id), () => {
+          if (optional) optional.click();
+          else d2StudyEntry(d2Plan.byId.get(el.dataset.drag));
+        });
+      } else wireHoldMenu(el, () => openDeckMenu(id), () => route("study", { scope: entryScope(id) }));
     });
     /* A row for a deck this device has not downloaded. It carries no `data-review` — there is nothing to
        study — so the walk above passes it by; what it does get is the same hold menu every other row has,
@@ -35178,7 +35641,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        would otherwise be handed the deck's options sheet on top of the fetch. */
     root.querySelectorAll(".active-deck[data-pending]").forEach((el) => {
       const id = el.dataset.pending;
-      wireHoldMenu(el, () => openDeckMenu(id), () => {});
+      wireHoldMenu(el, () => openDeckMenu(id), d2Plan ? null : () => {});
     });
     /* A LANGUAGE'S OWN HEADER needs no walk of its own: it carries `data-review` since Sep 2026, so the
        walk above gives it the tap and the hold every other container row has. `data-langhead` stays on the
@@ -55801,6 +56264,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return acctSelfView(root);
   };
 
+  // Device settings must be reachable here before signing in as well as afterwards.
+  function accountSettingsLink() {
+    return isDefault2() ? '<a href="#settings" class="d2-account-settings">Settings <span aria-hidden="true">→</span></a>' : "";
+  }
+
   /* THE ACCOUNT SWITCHER (Aug 2026, on request: "an option to switch accounts instead of logging out").
      One list, drawn on both halves of this page, because it answers the same question either way — signed
      out it is a way straight back in, signed in it is a way across. See supaAccounts for what is stored
@@ -55853,7 +56321,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
   function acctAuthView(root) {
     root.innerHTML = `
-      <div class="page-head"><span class="eyebrow">Your account</span><h1>Account</h1></div>
+      <div class="page-head"><span class="eyebrow">Your account</span><h1>Account</h1>${accountSettingsLink()}</div>
       ${/* The waiting-chests notice stood here and is now above the Daily-study banner on the home page
             (Aug 2026, on request) — the page a reader lands on, rather than one they have to go to. The
             Reliquary's own "Open your chest" button below is still the way in from here. */""}
@@ -56119,7 +56587,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const tabBtn = (t) => `<button type="button" role="tab" class="acct-tab${t[0] === _acctTab ? " active" : ""}" id="atab-${t[0]}" data-atab="${t[0]}" aria-selected="${t[0] === _acctTab}" aria-controls="apanel-${t[0]}" tabindex="${t[0] === _acctTab ? 0 : -1}">${t[1]}${t[0] === "friends" ? '<span class="acct-tabn" id="frTabN" hidden></span>' : ""}</button>`;
     const panel = (id, body) => `<div class="acct-tabpanel" role="tabpanel" id="apanel-${id}" data-apanel="${id}" aria-labelledby="atab-${id}"${id === _acctTab ? "" : " hidden"}>${body}</div>`;
     root.innerHTML = `
-      <div class="page-head"><span class="eyebrow">Your record</span><h1>Account</h1></div>
+      <div class="page-head"><span class="eyebrow">Your record</span><h1>Account</h1>${accountSettingsLink()}</div>
       <div class="profile">
         <div class="ph-ava">
           <svg class="ph-ring" viewBox="0 0 76 76" aria-hidden="true">
@@ -61692,7 +62160,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       else note = "Counted over " + total + " account" + (total === 1 ? "" : "s") + ". This is what each account WEARS \u2014 how many readers have unlocked a theme without wearing it is in their own progress, which row-level security keeps private, and no figure for it is guessed at here.";
       items.innerHTML =
         '<div class="dsh-wrap">' +
-          '<div class="dsh-lede">' + THEMES.length + ' themes. Everyone starts with ' + FREE_THEMES.map(themeName).join(" and ") + '. The other ' + COLLECTIBLE_THEMES.length + ' come out of chests, one in every ' +
+          '<div class="dsh-lede">' + THEMES.length + ' themes. Everyone starts with ' + new Intl.ListFormat("en-GB").format(FREE_THEMES.map(themeName)) + '. The other ' + COLLECTIBLE_THEMES.length + ' come out of chests, one in every ' +
             THEME_EVERY + " chests opened while any are still locked \u2014 so a reader collects them at roughly the rate they collect artefacts. A theme is also how an account looks to its friends, which is why the usage figures below are worth having.</div>" +
           '<div class="dsh-grid">' +
             '<section class="dsh-card"><div class="dsh-head"><h3>Worn by</h3><span class="dsh-sub">From the account database</span></div>' +
@@ -62221,14 +62689,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      stop it blocking first paint, not to make a reader wait for a definition. A reader who beats the
      warm still gets both: openGlossWin re-fills its picture and Sources slots when the file lands.
      Skipped under Save-Data, like the mini globe was. */
-  whenIdleAfterGlobe(() => { if (!lightMode()) { ensureData("glossExtra"); ensureData("glossWiki"); } });
+  // Default 2 has no phone discovery cards. Its glossary popups, games and chests still
+  // request their bundles on demand, as they do on a metered connection.
+  const compactHome = () => isDefault2() && current.name === "home" && phoneHome();
+  whenIdleAfterGlobe(() => { if (!lightMode() && !compactHome()) { ensureData("glossExtra"); ensureData("glossWiki"); } });
   /* The card windows and Find-it run on the engine, so the engine is warmed at idle — its code bundle, the card-faces join, and topology.bin (3 MB, into the HTTP
      cache, so the first window does not wait on the network) — and never awaited. Light mode (the reader's "use less data" or the browser's save-data hint) skips the warm, exactly as it skips the other
      warms: the first window then pays for the engine when it is shown. */
   whenIdle(() => {
     /* Phase 4b: the preview's engine is warmed at idle — the bytes (as before) AND the hub itself (the worker parses topology.bin and builds the coarse levels while the reader reads), so the first
        window the reader meets is a draw and not a parse. Not under lightMode() (the reader asked for less data); the hub is disposed again after a minute with no window. */
-    if (lightMode() || onCellular() || current.name === "map") return;   // nor on a cellular connection (Stage B, item 2), nor on the Atlas page itself, which has a controller of its own
+    if (lightMode() || onCellular() || current.name === "map" || compactHome()) return;   // nor on a cellular connection (Stage B, item 2), nor on the Atlas page itself, which has a controller of its own
     Promise.all([ensureData("atlas2"), ensureData("atlas2embed")]).then((ok) => { if (ok.every(Boolean) && window.AtlasEmbed && window.AtlasEmbed.warm && !lightMode() && !onCellular() && current.name !== "map") window.AtlasEmbed.warm({ host: {} }, 60000); });
     ensureData("atlas2cards");
   });
@@ -62246,14 +62717,14 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      artefacts together, and an artwork card's background IS that round's reveal. It is 0.04 MB across
      ten cards — the whole collection — so warming it for everybody costs less than the branch that
      would avoid it. The artefacts' own half is warmed on the line above for the same reason. */
-  whenIdleAfterGlobe(() => { if (!lightMode()) ensureCardExtra("art-000"); });
+  whenIdleAfterGlobe(() => { if (!lightMode() && !compactHome()) ensureCardExtra("art-000"); });
   /* …and the artefact pool's descriptions, citations and pictures (artefacts-extra.js), which used to
      sit on the EAGER path inside artefacts.js and were 94% of it. Same bargain as the line above: a
      chest arrives unasked, in the middle of a study session, and the reader should not watch a spinner
      at the one moment the site is congratulating them — but it has no business blocking first paint
      either. The four surfaces that render an artefact's prose or picture await the bundle for the
      reader who beats the warm. Skipped under Save-Data. */
-  whenIdleAfterGlobe(() => { if (!lightMode()) ensureData("artefactExtra"); });
+  whenIdleAfterGlobe(() => { if (!lightMode() && !compactHome()) ensureData("artefactExtra"); });
   // the daily games' pools (Nov 2026): off the eager path, warmed here so a tile opens on a ready game; the game pages wait on them otherwise
   whenIdleAfterGlobe(() => { if (!lightMode()) [["truefalse", "truefalse"], ["quotegame", "whosaid"], ["crossword", "crossword"], ["whatyear", "whatyear"]].forEach((b) => { if (!gameDormant(b[1])) ensureData(b[0]); }); });   // a dormant game's pool is not warmed (see DORMANT_GAMES)
 
