@@ -35027,6 +35027,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               asking to be trusted. It is drawn only when there is really something to carry on with. */""}
         ${handoffRowHTML()}
         ${reviewGroup}
+        ${spark ? homeWeekHTML(true) + homeWeekHTML() : ""}
         ${/* CARDS THIS READER KEEPS MIXING UP (Sep 2026) — see noteConfusion. It is the only row on this
               page that is personal: everything else here would look the same for anybody with the same
               decks. It appears only once a pair has actually happened CONFUSE_MIN times, and disappears
@@ -35045,10 +35046,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
           ${isAdmin() ? '<a class="games-archive-link" href="#gamearchive">Games archive <span>— play a past day, not recorded</span></a>' : ""}
         </section>
-        ${spark ? homeWeekHTML(true) + dailyQuoteHTML() : ""}
+        ${spark ? dailyQuoteHTML() : ""}
         ${/* ON THIS DAY sits directly under the minigames, above Suggested reading (Nov 2026, on request) */""}
         ${homeOnThisDayHTML()}
-        <div class="home-two">${homeTermHTML()}${homeWeekHTML()}${homeReadingHTML()}</div>
+        <div class="home-two">${homeTermHTML()}${spark ? "" : homeWeekHTML()}${homeReadingHTML()}</div>
         <footer class="home-foot">${aboutLink}<button class="home-about" id="b-changelog" type="button">Changelog</button><button class="home-about" id="b-credits" type="button">Credits</button>${/* the phone's way into the games archive (2026-12-19, on request: moved from under the grid to the foot; .home-archive is phone-only) */""}${isAdmin() ? '<a class="home-about home-archive" href="#gamearchive">Games archive</a>' : ""}${versionLineHTML()}</footer>
         ${/* ADMIN ONLY (Oct 2026, on request): a small refresh at the bottom left of the home page that brings the page to the latest deploy — it empties Folio's caches and the service worker, then reloads. */""}
         ${isAdmin() ? '<div class="home-admin-row"><button class="home-refresh" id="b-refresh" type="button" title="Refresh to the latest version" aria-label="Refresh to the latest version"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><polyline points="20 4 20 11 13 11"/></svg></button></div>' : ""}
