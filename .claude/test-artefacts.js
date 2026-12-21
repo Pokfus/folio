@@ -193,6 +193,38 @@ function syntheticPool() {
     check("a level-1 reader may add every live collection", added.asked > 1 && added.on === added.asked, added.on + " of " + added.asked);
   }
 
+  // Spark keeps both rewards in the home chips. Looking at either bar must not claim a chest.
+  {
+    const spark = await browser.newPage({ viewport: { width: 360, height: 800 }, reducedMotion: "reduce", timezoneId: "UTC" });
+    spark.on("pageerror", (e) => errs.push(String(e)));
+    await spark.route((u) => !u.href.startsWith(base), (r) => r.abort());
+    await spark.addInitScript(() => {
+      localStorage.folio_v1 = JSON.stringify({
+        settings: { theme: "spark", dayEnd: 0 }, active: ["egypt"],
+        streak: { last: new Date().toISOString().slice(0, 10), count: 7 }, streakChest: 0,
+        chests: 1, levelChests: 1, chestSrc: { level: 1 }
+      });
+    });
+    await spark.goto(base + "#home", { waitUntil: "domcontentloaded" });
+    await spark.waitForSelector(".spark-chip");
+    check("Spark shows a chest on each chip when both rewards are ready", await spark.locator(".spark-chip .chest-svg:visible").count() === 2);
+    check("the quote comes first and the study banner has no duplicate progress bars",
+      await spark.locator(".daily-quote + .banners").count() === 1 && await spark.locator(".streak-ribbon, #b-review .xp").count() === 0);
+    await spark.click(".spark-streak");
+    check("the streak chip reveals a completed week and its reward",
+      await spark.locator(".sr-wk i.b:visible").count() === 7 && await spark.isVisible("#streakChest.ready"));
+    await spark.click(".spark-level");
+    check("the level chip switches to the level bar and its own reward",
+      !await spark.isVisible("#streakChest") && await spark.isVisible(".spark-bubble .xp-track") && await spark.isVisible("#lvlChest.ready"));
+    await spark.keyboard.press("Escape");
+    check("Escape closes the bubble and returns focus to the chip", !await spark.isVisible(".spark-bubble:visible") && await spark.isVisible(".spark-level:focus"));
+    check("both chests still await a press", await spark.evaluate(() => {
+      const state = JSON.parse(localStorage.folio_v1);
+      return state.streakChest === 0 && state.levelChests === 1;
+    }));
+    await spark.close();
+  }
+
   /* ================= 3. the roll ================= */
   {
     // one argument only — `page.evaluate` refuses a second, so the pair travels as an object
