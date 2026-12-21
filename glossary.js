@@ -16533,7 +16533,11 @@ window.GLOSSARY = {
 "Mount_Nantai": "",
 "Mount_Tanigawa": "",
 "Nōbi_Plain": "",
-"Cytoplasm": ""
+"Cytoplasm": "",
+"Algonquian_peoples": "",
+"Pre-Columbian_era": "",
+"Indigenous_peoples_of_the_Pacific_Northwest_Coast": "",
+"Indigenous_peoples_of_California": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -17957,15 +17961,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hopewell_tradition": "c. 1 – 400 CE",
 "Mississippian_culture": "c. 1000 – 1600 CE",
 "Ancestral_Puebloan_migrations": "c. 1200 – 1300 CE",
-"Ancestral_Puebloans": "500 – 1300 CE",
-"Athabaskan_migration": "by c. 1500 CE",
+"Ancestral_Puebloans": "c. 300 BCE – 1300 CE",
+"Athabaskan_migration": "c. 800 – 1541 CE",
 "Chaco_Canyon": "c. 850 – 1150 CE",
 "Great_house_(Chacoan)": "c. 850 – 1150 CE",
 "Hohokam": "c. 450 – 1450 CE",
-"Mesa_Verde": "c. 1180 – 1300 CE",
-"Mogollon": "c. 200 – 1400 CE",
-"Moundville": "c. 1120 – 1450 CE",
-"Great_Basin_peoples": "over 12,000 years",
+"Mesa_Verde": "c. 550 – 1280 CE",
+"Mogollon": "c. 200 – 1450 CE",
+"Moundville": "c. 1120 – 1500 CE",
+"Great_Basin_peoples": "over 14,000 years ago – today",
 "Columbian_exchange": "from 1492",
 "Comancheria": "c. 1750 – 1875",
 "Great_Dying_(Americas)": "c. 1492 – 1600",
@@ -24312,7 +24316,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hayao_Miyazaki": "1941–",
 "Manga": "1814–",
 "Minos_Kalokairinos": "1843 – 1907",
-"Monks_Mound": "c. 1050 – 1150 CE"
+"Monks_Mound": "c. 1050 – 1150 CE",
+"Indigenous_peoples_of_California": "over 13,000 years ago – today"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35693,7 +35698,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mount_Miyanoura": ["Miyanoura-dake","Miyanouradake","Mt. Miyanoura"],
 "Mount_Nantai": ["Nantaisan","Nantai-zan","Mt. Nantai"],
 "Mount_Tanigawa": ["Tanigawadake","Tanigawa-dake","Mt. Tanigawa"],
-"Nōbi_Plain": ["Nobi Plain","Nōbi-heiya","Nobi heiya"]
+"Nōbi_Plain": ["Nobi Plain","Nōbi-heiya","Nobi heiya"],
+"Algonquian_peoples": ["Algonquian people","Algonquian nations","Algonquians"],
+"Pre-contact_population": ["pre-Columbian population"],
+"Pre-Columbian_era": ["pre-Columbian","pre-Columbian America","pre-Columbian period"],
+"Indigenous_peoples_of_the_Pacific_Northwest_Coast": ["Northwest Coast peoples","peoples of the Northwest Coast","Northwest Coast nations"],
+"Indigenous_peoples_of_California": ["Indigenous peoples of California","Native Californians","California Indians"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -39223,7 +39233,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Chaco_Canyon": ["place","archaeology","north america","history"],
 "Great_house_(Chacoan)": ["building","archaeology","north america","history"],
 "Hohokam": ["culture","agriculture","archaeology","north america","history"],
-"Mesa_Verde": ["place","building","archaeology","north america","history"],
+"Mesa_Verde": ["place","archaeology","north america","history"],
 "Mogollon": ["culture","archaeology","north america","history"],
 "Moundville": ["place","city","archaeology","north america","history"],
 "Pueblo_peoples": ["people","place","north america","history"],
@@ -52589,7 +52599,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mount_Nantai": ["place","geography","japan","volcano","mountain","religion"],
 "Mount_Tanigawa": ["place","geography","japan","mountain","mountaineering"],
 "Nōbi_Plain": ["place","geography","japan","plain","rivers"],
-"Cytoplasm": ["concept","science","biology","cell biology"]
+"Cytoplasm": ["concept","science","biology","cell biology"],
+"Algonquian_peoples": ["people","north america","united states","history"],
+"Pre-Columbian_era": ["era","concept","north america","history"],
+"Indigenous_peoples_of_the_Pacific_Northwest_Coast": ["people","north america","history"],
+"Indigenous_peoples_of_California": ["people","north america","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

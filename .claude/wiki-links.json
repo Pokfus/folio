@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T14:28Z",
+ "generated": "2026-12-21T22:35Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10507,
+  "ok": 10508,
   "redirect-broader": 973,
   "redirect-variant": 561,
   "section-redirect": 207,
-  "none": 1217,
+  "none": 1216,
   "disambig-resolved": 118,
   "disambiguation": 135,
   "list-page": 5,
@@ -21390,18 +21390,11 @@
    "status": "ok"
   },
   "us-009": {
-   "answer": "North American Archaic",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Midwestern United States",
-    "United States",
-    "Beer in the United States",
-    "North America",
-    "Archaic Dog Burials in the Midwest United States"
-   ]
+   "answer": "Archaic period",
+   "title": "Archaic period (North America)",
+   "url": "https://en.wikipedia.org/wiki/Archaic_period_(North_America)",
+   "via": "glossary",
+   "status": "ok"
   },
   "us-010": {
    "answer": "maize",
