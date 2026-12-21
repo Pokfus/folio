@@ -4744,7 +4744,7 @@
   const GLOSS_REDIRECT_IN = {
     egypt: { Egypt: "Ancient_Egypt" },
     /* 2026-12-10, on request (us-515): in the United States collection, "Independence Day" is the Fourth of July, not India's */
-    "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)" },
+    "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)", "Archaic_period": "Archaic_period_(North_America)" },
     /* 2026-12-04, on request: "in the Ancient Rome collection, gloss words like 'Rome' or 'Roman' refer to the 'Ancient Rome' gloss
        rather than the modern city" ("Roman" and "Romans" are Ancient_Rome's own aliases, bound to this collection by GLOSS_SURFACE_ONLY_IN) */
     /* 2026-12-20, on request (the Ancient Rome full audit, docs/full-audits/rm-full-audit.md §3): in a Roman card "Spain" is Hispania, "Syria" Roman
