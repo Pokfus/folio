@@ -273,6 +273,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Old Kingdom, 3rd to 8th Dynasties / ended with the 6th | c. 2686 – 2160 BCE / c. 2686 – 2181 BCE | the Art Institute of Chicago, after Shaw; Müller-Wollermann 2014 (`eg-091`) |
 | the Third Dynasty (conventional) / Wilkinson's dates | c. 2686 – 2613 BCE / c. 2670 – 2600 BCE | the Art Institute of Chicago, after Shaw (`eg-092`) |
 | Djoser's reign on Shaw's table (beside the protected line's c. 2686 – 2667) | c. 2667 – 2648 BCE | the Art Institute of Chicago (`eg-093`, `eg-095`, in prose) |
+| Sekhemkhet's accession, at the end of Djoser's reign | c. 2648 BCE | the Art Institute of Chicago, after Shaw (`eg-097`) |
 | the Fourth Dynasty (conventional) | c. 2613 – 2494 BCE | the Art Institute of Chicago, after Shaw (`eg-098`) |
 | the Meidum Pyramid built (the ministry's date) | c. 2613 – 2589 BCE | the Ministry of Tourism and Antiquities (`eg-100`) |
 | the Giza pyramids built (AERA's historical range, not Shaw's) | c. 2551 – 2472 BCE | AERA (`eg-105`) |
@@ -311,7 +312,7 @@ eg-062: 2989; 2941
 eg-068: 2700
 eg-093: 2686; 2667
 eg-095: 2686; 2667
-eg-097: 2667
+eg-097: 2648
 eg-099: 2613; 2589
 eg-103: 2589; 2566
 eg-104: 2589; 2566
