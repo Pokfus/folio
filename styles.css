@@ -447,61 +447,21 @@ body[data-theme="folio"] .page-head h1{font-family:var(--display); font-weight:7
   transition:color .18s var(--ease), background .18s var(--ease);
 }
 .tab .tab-ic{width:16px; height:16px; flex:none;}
-/* THE LABEL IS ALWAYS OPEN (Aug 2026, on request). These tabs used to be icon-only, the name unfolding
-   beside the icon on hover / keyboard focus and staying open on the page currently shown — which meant a
-   reader had to point at four icons to find out what they were, and the one name on screen belonged to the
-   page they were already on. There are only four destinations and the bar has room for all four, so the
-   name is simply there; `.active` still says which page you are on, in the indigo and the underline.
-   The colour transition is kept and the width one goes with the collapse: nothing animates any more. */
 .tab .tab-label{
   display:block; overflow:hidden; white-space:nowrap; margin-inline-start:8px;
 }
 .tab:hover{color:var(--ink-soft); background:color-mix(in srgb, var(--ink) 5%, transparent);}
 .tab.active{color:var(--indigo);}
 
-/* ---------- SEVEN TABS, AND THE BAR IS NARROWER THAN THEY ARE BETWEEN 641 AND 900px ----------
-   (Sep 2026, with the Collections tab.) The top bar is desktop-only — below 640px it is `display:none`
-   and the bottom bar takes over — so the band this has to answer for is 641px to about 900px, a small
-   laptop or a tablet in landscape. Measured with the seventh tab in: 0px of overflow at 900px and above,
-   76px at 760 and 134px at 700, all of it in the tabs' own padding and tracking rather than in the words.
-   SO THE PADDING AND THE TRACKING COME IN, AND EVERY NAME STAYS. That order is deliberate and is the
-   Aug 2026 request's own: the labels were put there because a row of unnamed icons is a row a reader has
-   to point at one by one, so the last thing to give is the word. Padding 13px -> 7px and tracking .16em ->
-   .06em across seven tabs, with the bar's own gap and side padding in with them.
-   The `--fs` scale is what makes this a band rather than a breakpoint - at Very large text the words are a
-   third wider - so it is written to hold at the largest of them rather than at Medium. */
-@media (min-width:641px) and (max-width:900px){
+/* Tablet navigation keeps only the current page's name beside its icon.
+   Clipping the other labels preserves their accessible names. */
+@media (min-width:641px) and (max-width:1024px){
   .topbar{gap:12px; padding:0 clamp(10px,2vw,20px);}
-  .nav{gap:2px;}
-  .topbar .tab{padding:10px 7px; letter-spacing:.06em;}
+  .topbar .tab{justify-content:center; min-width:44px; min-height:44px; padding:10px; letter-spacing:.06em;}
   .topbar .tab .tab-label{margin-inline-start:6px;}
-  /* …AND THE EIGHTH TAB GIVES UP ITS WORD, WHICH IS THE ONE THAT CAN (Sep 2026, with Search).
-     Measured with eight tabs in: the tightening above holds to 768px and then runs out — 28px of
-     overflow at 700 and 86px at 641 — so something has to go, and the rule above says the last thing
-     to give is a name. A MAGNIFIER IS THE EXCEPTION AND ONLY THE MAGNIFIER: it is the one icon in the
-     bar that names itself, universally, without a word beside it — which is exactly what could not be
-     said of a house, a globe or a stack of cards, and why the other seven keep theirs. The name is
-     CLIPPED rather than removed, so it still reaches a screen reader; `aria-label` would be the
-     alternative and would mean the markup carrying the word twice. */
-  .topbar .tab-search .tab-label{
-    position:absolute; width:1px; height:1px; overflow:hidden;
-    clip-path:inset(50%); white-space:nowrap; margin:0;
+  .topbar .tab:not(.active) .tab-label{
+    position:absolute; width:1px; height:1px; clip-path:inset(50%); margin:0;
   }
-  .topbar .tab-search{padding-inline:9px;}
-}
-/* THE NARROW END OF THE BAND NEEDED ONE MORE TURN (Sep 2026, measured at every width from 641 to 1440).
-   Two things were found there and only one of them is new. With the Search tab in, 641px overflowed by
-   39px; WITHOUT it, by 3 — so the bar has been three pixels too wide at its narrowest supported width
-   all along, and nobody could see it because until the fonts were self-hosted a sandbox run had no
-   webfonts at all and the fallback stack is narrower. (It is what `test-layout`'s Atlas-sheet assertion
-   was reporting as `horiz: 3`.)
-   Both are closed by the same turn of the screw, and it stays in the padding rather than the words:
-   7px -> 4px each side across eight tabs is 48px, against 39 needed. Measured after: 0 at every width
-   tested, with the Admin tab shown, which is the widest the bar ever gets. */
-@media (min-width:641px) and (max-width:720px){
-  .topbar{gap:8px; padding:0 8px;}
-  .topbar .tab{padding:10px 4px;}
-  .topbar .tab .tab-label{margin-inline-start:5px;}
 }
 /* …and an admin-only tab wears --admin instead, in every state. It is the colour that says so and not a
    badge: the nav is icons and one word each, and a second mark on two of six tabs would be more furniture
@@ -1658,7 +1618,26 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
    STUDY / FLASHCARD  (mirrors the source collection card CSS)
    ============================================================ */
 .study-shell{max-width:720px; margin:0 auto;}
-.study-bar{display:flex; align-items:center; gap:14px; margin-bottom:20px; flex-wrap:wrap;}
+.study-bar{display:flex; align-items:center; gap:10px 14px; margin-bottom:20px; flex-wrap:wrap;}
+.study-actions{display:flex; flex:0 0 100%; gap:8px; flex-wrap:wrap;}
+.study-actions .backbtn{flex:1 0 auto; justify-content:center; min-height:40px; margin:0; padding-inline:8px;}
+@media(max-width:800px){
+  .study-actions{gap:5px;}
+  .study-actions .backbtn{
+    flex-direction:column; gap:4px; padding:6px 3px; min-width:44px; min-height:48px;
+    font-size:calc(11px * var(--fs)); letter-spacing:0;
+  }
+  .study-actions .backbtn svg{width:16px; height:16px;}
+  .study-bar .cram-badge{margin-right:auto;}
+}
+@media(max-width:640px){
+  /* The floating Edit button occupies the top-right corner on editable cards. */
+  body:has(.admin-edit-fab) .study-bar{padding-top:40px;}
+}
+@media(max-width:374px){
+  /* With Undo and Suspend, use two rows of three on narrow phones. */
+  body:not(.grading) .study-actions:has(.undobtn):has(.suspendbtn) .backbtn{flex-basis:26%;}
+}
 .backbtn{
   appearance:none; border:1px solid var(--rule); background:var(--card); cursor:pointer;
   font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft);
@@ -1676,7 +1655,7 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
    the end of the line, hence `min-width:0` and the ellipsis. The counts keep their own place because they
    are `flex:none` in the row, and this is the only part of the bar with a shorter form. */
 .study-where{font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
-  min-width:0; flex:0 1 auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+  min-width:0; flex:1 1 0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
 .counts{margin-left:auto; display:flex; gap:14px; align-items:center;}
 /* CRAM (Nov 2026): the study bar says, for the whole run, that these grades schedule nothing (startCram).
    Ochre rather than indigo, so it reads as a state of the session and not as one more button. */
@@ -6555,7 +6534,7 @@ button.game-tile .gt-glyph{opacity:.14;}
   .wb-tools.on-atlas{right:62px; bottom:calc(var(--tabbar-h) + var(--timebar-h) + 10px);}
   .collection-row{padding:18px 16px; gap:14px;}
   .collection-title{font-size:calc(20px * var(--fs));}
-  .counts{width:100%; margin-left:0; margin-top:4px;}
+  .counts:has(.crit-row){width:100%; margin-left:0;}
   body{--crit-slot:bar;}
   .dp-name{width:120px;}
   .profile{flex-direction:column; text-align:center;}
@@ -10232,6 +10211,11 @@ body.night .games-sec .game-tile.done, body.night .games-sec .game-tile.won{
 /* the term box wears the Suggested reading box's template (2026-11-19, on request): `.hb-book` / `.hb-body` / `.hb-next`,
    the picture standing where the book's spine does, at the spine's height */
 .ht-img{width:62px; height:62px; flex:none; object-fit:cover; border-radius:4px 7px 7px 4px; background:var(--paper-2); box-shadow:var(--shadow-md);}
+/* Only desktop shows the reading, term and history boxes. */
+@media (max-width:1024px){
+  .home-two > .home-term, .home-two > .home-reading, .home-box.home-otd{display:none;}
+  .home-two{display:contents;}
+}
 /* a tablet: the same three cells, the middle one a little narrower and the type a step smaller, so 641–1024px holds them */
 @media (min-width:641px) and (max-width:1024px){
   .home-trio{grid-template-columns:1fr 1.2fr 1fr; gap:12px;}
@@ -10324,7 +10308,8 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
 .home-foot .site-ver{margin:0 0 0 auto; font-size:calc(10.5px * var(--fs)); letter-spacing:.14em; text-transform:uppercase;}
 @media (min-width:641px){ .home-foot .home-about{padding-top:0;} }
 .home-foot .home-archive{text-decoration:none;}
-@media (min-width:641px){ .home-foot .home-archive{display:none;} }   /* the phone's alone; wider, the link stays under the grid */
+@media (max-width:1024px){ .games-sec .games-archive-link{display:none;} }
+@media (min-width:1025px){ .home-foot .home-archive{display:none;} }
 /* the middle column is the flexible one (Oct 2026, on request: the gap after the number was too wide) — with
    `auto auto 1fr` the week of dots spanning the first two columns stretched the number's column to fit */
 /* ONE ROW (Oct 2026, on request, with the ribbon cut to the current week): the count and its label, then the
@@ -10499,22 +10484,19 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
      title … and replace the four point list by a 2x2 grid of minigame tiles"). The day's four games stood as four
      full-width rows; they are four square-ish tiles now, the icon disc over the name, centred. The chest rail stays as
      the section's top line, and the games archive link moves to the page's foot (.home-archive). */
-  .games-sec .games-head, .games-sec .games-archive-link{display:none;}
+  .games-sec .games-head{display:none;}
   .games-sec .game-grid{grid-template-columns:repeat(2, minmax(0, 1fr));}
   /* the tiles' own look on a phone, theme by theme, is the PHONE GAME TILES block at the end of this file */
-  .home-two{grid-template-columns:1fr;}
   /* THE TODAY / THIS WEEK BOX SITS BETWEEN THE ACTIVE COLLECTIONS AND THE MINIGAMES on a phone (Oct 2026, on request): `.home-two` stops being a box
      of its own so its two children join `.banners`' flex column and `order` can place them — the week box first (order 1, after everything
      at the default 0), then the games, then Continue reading and the foot, which keep their old place at the end. */
-  .home-two{display:contents;}
-  .home-trio{display:none;}   /* the Term of the day stays on a phone too, directly ABOVE Suggested reading since 2026-11-18 (source order in .home-two; below it 2026-11-16) */
+  .home-trio{display:none;}
   .home-two > .home-week{display:flex;}
   .home-two > .home-week{order:1;}
   /* THE MINIGAMES OPEN THE PHONE'S PAGE (2026-12-18, on request): first in `.banners`, so directly under the daily quote and
      above the daily-study banner. The term of the day, Suggested / Continue reading and On this day are not shown on a phone. */
   .games-sec{order:-1;}
   .banners > .rv-week{order:2;}   /* the week ahead: after the week box (it precedes it in the markup) */
-  .home-two > .home-term, .home-two > .home-reading, .home-otd{display:none;}
   .home-foot{order:4;}
   .home-foot{justify-content:center; text-align:center;}
   .home-foot .home-about{text-align:center;}
@@ -12487,6 +12469,13 @@ body[data-theme="spark"] .tab[data-route="home"].active .tab-ic path:first-child
   body[data-theme="spark"] .topbar{padding:0 max(3.2vw, (100vw - 1200px) / 2); gap:clamp(20px,3vw,54px);}
   body[data-theme="spark"] .topbar .brand{display:flex;}
   body[data-theme="spark"] .topbar .nav{gap:4px;}
+  body[data-theme="spark"] .topbar .tab[data-route="account"]{padding:6px 10px;}
+  body[data-theme="spark"] .topbar .tab[data-route="account"] .tab-ic{
+    width:32px; height:32px; padding:6px; border-radius:50%; background:var(--indigo-wash); color:var(--indigo);
+  }
+  body[data-theme="spark"] .home-brand{display:none;}
+}
+@media (min-width:1025px){
   body[data-theme="spark"] .topbar .nav.right .tab:not([data-route="account"]){
     justify-content:center; width:42px; padding-inline:0;
   }
@@ -12497,11 +12486,6 @@ body[data-theme="spark"] .tab[data-route="home"].active .tab-ic path:first-child
     top:calc(100% + 6px); right:0; width:auto; height:auto; clip-path:none; pointer-events:none;
     background:var(--ink); color:var(--card); padding:7px 12px; border-radius:10px;
   }
-  body[data-theme="spark"] .topbar .tab[data-route="account"]{padding:6px 10px;}
-  body[data-theme="spark"] .topbar .tab[data-route="account"] .tab-ic{
-    width:32px; height:32px; padding:6px; border-radius:50%; background:var(--indigo-wash); color:var(--indigo);
-  }
-  body[data-theme="spark"] .home-brand{display:none;}
 }
 @media (min-width:641px) and (max-width:1099px){
   body[data-theme="spark"] .topbar{gap:14px; padding-inline:2vw;}
@@ -12509,11 +12493,11 @@ body[data-theme="spark"] .tab[data-route="home"].active .tab-ic path:first-child
   body[data-theme="spark"] .topbar .tab{padding-inline:9px; font-size:calc(12.5px * var(--fs));}
   body[data-theme="spark"] .topbar .tab .tab-label{margin-inline-start:5px;}
   body[data-theme="spark"] .topbar .brand .mark{font-size:calc(22px * var(--fs));}
+}
+@media (min-width:1025px) and (max-width:1099px){
   body[data-theme="spark"] .topbar .tab[data-route="account"] .tab-label{position:absolute; width:1px; height:1px; clip-path:inset(50%);}
 }
 @media (min-width:641px) and (max-width:920px){
-  body[data-theme="spark"] .topbar .tab{flex-direction:column; gap:4px; padding:7px;}
-  body[data-theme="spark"] .topbar .tab .tab-label{font-size:calc(10px * var(--fs)); margin:0;}
   body[data-theme="spark"] .topbar .tab[data-route="account"]{padding:4px;}
   body[data-theme="spark"] .topbar .brand .mark{font-size:calc(19px * var(--fs));}
 }
@@ -12608,8 +12592,13 @@ body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
 body[data-theme="spark"] .page .rv-banner .body{max-width:54%; flex:auto;}
 body[data-theme="spark"] .page .rv-banner .hero-eyebrow{
   display:flex; align-items:center; gap:8px; margin:0 0 8px; color:#FFF;
-  font-size:calc(11px * var(--fs)); font-weight:800; letter-spacing:.13em;
 }
+body[data-theme="spark"] .page .rv-banner .hero-eyebrow,
+body[data-theme="spark"] .games-sec .games-head{
+  font-family:var(--mono); font-size:calc(11px * var(--fs)); font-weight:800;
+  letter-spacing:.13em; text-transform:uppercase;
+}
+body[data-theme="spark"] .games-sec .games-head{color:var(--ink);}
 body[data-theme="spark"] .hero-eyebrow::before{
   content:""; width:20px; height:20px;
   background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffe255'%3E%3Cpath d='M10 2Q11 12 19 13Q11 14 10 24Q9 14 1 13Q9 12 10 2M19 0Q20 5 24 6Q20 7 19 12Q18 7 14 6Q18 5 19 0'/%3E%3C/svg%3E");
@@ -12642,7 +12631,7 @@ body[data-theme="spark"] .page .rv-banner .meta{gap:10px; justify-content:space-
   body[data-theme="spark"] .page .rv-banner:not(.hero) .rv-stack{margin-top:22px;}
 }
 body[data-theme="spark"] .rv-sec-h{margin:32px 0 14px; letter-spacing:0; text-transform:none;}
-body[data-theme="spark"] :is(.rv-sec-h .rv-sec-l,.games-sec .games-head){
+body[data-theme="spark"] .rv-sec-h .rv-sec-l{
   color:var(--ink); margin:0; font:700 calc(21px * var(--fs))/1.35 var(--display);
   text-transform:none; letter-spacing:-.035em;
 }
@@ -12874,9 +12863,11 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .spark-chip{padding:6px;}
   body[data-theme="spark"] .page .rv-banner .body{max-width:64%;}
 }
-@media (min-width:641px) and (max-width:980px){
+@media (min-width:641px) and (max-width:1024px){
+  /* Keep the wizard centred in the space beside the counts. Crop the outer scenery. */
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
-    width:53%;
+    width:min(80%,617px); right:clamp(20%,50% - 220px,26%); transform:translateX(45%);
+    mask-image:linear-gradient(83deg,transparent 23%,rgb(0 0 0 / .08) 33%,black 42%);
   }
 }
 @media (max-width:640px){
@@ -12928,7 +12919,7 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .rv-sec-h{margin:24px 0 12px; gap:6px;}
   body[data-theme="spark"] .review-group .active-deck{gap:6px; padding-right:6px;}
   body[data-theme="spark"] .review-group .active-deck .dk-counts{grid-template-columns:repeat(3,25px); gap:2px;}
-  body[data-theme="spark"] :is(.rv-sec-h .rv-sec-l,.games-sec .games-head){font-size:calc(18px * var(--fs));}
+  body[data-theme="spark"] .rv-sec-h .rv-sec-l{font-size:calc(18px * var(--fs));}
   body[data-theme="spark"] .spark-all{font-size:calc(13px * var(--fs)); gap:4px; padding-right:0;}
   body[data-theme="spark"] .spark-samples{grid-template-columns:minmax(0,1fr); gap:10px;}
   body[data-theme="spark"] .spark-sample{grid-template-columns:30% 1fr auto; border-radius:15px; box-shadow:var(--shadow-sm);}
@@ -13250,6 +13241,12 @@ body[data-theme="spark"] .study-card .answer{
   --card:var(--folio-card); --ink-soft:var(--folio-ink-soft);
 }
 body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
+body[data-theme="spark"] .study-card .answer .val{color:#B41419;}
+body[data-theme="spark"].night .study-card .answer .val{color:#FF8580;}
+body[data-theme="spark"] .study-card .ans-side{background:#00000014;}
+body[data-theme="spark"] .study-card .card-quote{
+  background:linear-gradient(to left,var(--ice),transparent); border-inline-start-color:var(--ocean);
+}
 body.night .study-card .answer{
   --zh:#FFD4DE; --indigo:#D1E6FF; --ink-soft:#E0ECFF; --ink-faint:#D1E6FF;
 }

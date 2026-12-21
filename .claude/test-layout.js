@@ -372,6 +372,12 @@ function scrimCheck() {
     const page = await browser.newPage({ viewport: vp });
     await watch(page);
     await studyEasy(page, base, 1);            // one graded card is what makes Undo exist at all
+    const actions = await page.evaluate(() => {
+      const buttons = [...document.querySelectorAll(".study-bar .backbtn")].filter(b => b.checkVisibility());
+      return buttons.map(b => ({ id: b.id, top: b.offsetTop, fits: b.scrollWidth <= b.clientWidth }));
+    });
+    check("[" + vp.width + "px] the study buttons fit one row with Undo and Suspend",
+      actions.length === 6 && actions.every(b => b.top === actions[0].top && b.fits), JSON.stringify(actions));
     await page.evaluate(() => { const r = document.querySelector("#reveal-btn"); if (r) r.click(); });
     await page.waitForTimeout(700);
     const u = await page.evaluate(() => {
