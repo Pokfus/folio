@@ -107,7 +107,7 @@ Filled batch by batch, from the source each row names.
 | oldest dated cave painting (Muna, Sulawesi) | before 67,800 BP (a minimum) | Nature, January 2026 (`wh-075`) |
 | Chauvet Cave visits | c. 37,000 – 33,500 BP and c. 31,000 – 28,000 BP | `wh-076` |
 | Lascaux occupation | c. 21,500 – 21,000 BP (the paintings' age still argued) | `wh-077` |
-| Altamira painting | c. 35,550 – 15,200 BP (uranium-series minimums) | `wh-078` |
+| Altamira painting | from at least 35,550 (uranium-series minimum, one red sign) to c. 15,200 BP (radiocarbon on charcoal, Magdalenian) | `wh-078` |
 | Swabian flutes / Marsoulas shell horn | c. 43,000 – 35,000 / c. 18,000 years ago | `wh-080` |
 | spear-thrower: earliest trace / oldest hooks | c. 31,000 / c. 20,000 years ago | `wh-081` |
 | bow and arrow: earliest claim / oldest arrows (Stellmoor) | c. 64,000 years ago / 12,200 – 11,400 BP | `wh-082` |
