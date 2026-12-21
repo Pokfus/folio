@@ -302,22 +302,22 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | the Xia opens in the received systems (protected line) | 2205 BCE / 1989 BCE | `cnh-012` |
 | Kuafu recorded in the *Shanhaijing* | c. 100 BCE | Dorofeeva-Lichtmann 1995 (`cnh-016`); a year in the Yellow Emperor's age is no longer given |
 | Penglai first attested (the *Shiji* finished) | c. 91 BCE | Mayers (`cnh-021`) |
-| the Eight Immortals grouped: the Yuan / also dated, the late Southern Song | 1271 – 1368 / c. 1250 – 1279 | Hu Yinglin, via the sources of `cnh-022` |
+| the Eight Immortals grouped (Yuan plays) | 1271 – 1368 CE | Zhang 2019; Yetts 1922 (`cnh-022`) |
 | the Xishuipo clamshell dragon | c. 6,400 years ago | `cnh-023` |
 | the fenghuang: official cult (Huo Guang) / last reported | 84 BCE / 1368 | `cnh-024` |
-| the lin caught: the last entry of the *Spring and Autumn Annals* / the *Shuowen* | 481 BCE / c. 100 CE | Chavannes; Legge (`cnh-025`) |
+| the lin caught: the last entry of the *Spring and Autumn Annals* / the giraffe of the Ming court | 481 BCE / 1414 CE | Chavannes; Legge; Laufer 1928 (`cnh-025`) |
 | the Four Symbols: the Zeng Hou Yi lacquer box / the full set | c. 433 BCE / c. 200 – 100 BCE | Hubei Museum; the *Huainanzi* (`cnh-026`) |
 | the taotie face first cast (Erligang) | c. 1500 – 1300 BCE | Bagley 2006 (`cnh-027`) |
-| the *Shanhaijing* begun (one view) | c. 300 – 200 BCE | `cnh-028` |
-| the *Chuci*: the core poems / gathered by Liu Xiang | c. 300 BCE / c. 77 – 6 BCE | `cnh-029` |
-| the Jade Emperor: the cult founded / also dated | 1012 / 1116 | `cnh-030` |
+| the *Shanhaijing* begun (one view) / existing | c. 300 – 200 BCE / c. 100 BCE | Allan 1981; Dorofeeva-Lichtmann 1995 (`cnh-028`) |
+| the *Chuci*: the core poems / gathered by Liu Xiang (his life, not the date of the book) / Wang Yi’s edition (his life) | c. 300 BCE / 77 – 6 BCE / c. 89 – 158 CE | Zikpi 2014 (`cnh-029`) |
+| the Jade Emperor: the state cult promoted / merged with Shangdi | from 1012 / 1116 CE | Gesterkamp 2008; Doré (`cnh-030`) |
 | the ten courts take shape (the *Scripture on the Ten Kings*) | c. 800 – 1000 CE | the Met record; Zhang 2008 (`cnh-032`) |
 | the first court sacrifice to the stove | c. 133 BCE | Chavannes (`cnh-033`) |
 | the door gods attested (the *Lunheng*) | 76 – 84 CE | Forke (`cnh-034`) |
 | the zodiac animals attested (Shuihudi daybook) / years named by animals | c. 217 BCE / c. 100 CE | the Shuihudi daybook project; Hong Kong Observatory (`cnh-035`) |
-| the Cowherd and the Weaver Girl: the stars / the lovers | c. 800 BCE / c. 100 – 200 CE | Laing; Ouyang (`cnh-036`) |
-| the White Snake: the earliest tale / printed / the first play | c. 1200 – 1400 / 1624 / 1738 | `cnh-037` |
-| Mazu: traditional life / first honoured / named Tianfei / UNESCO listing | 960 – 987 CE / 1122 / 1281 / 30 September 2009 | the *Tianfei xiansheng lu*; Yao 2015 (`cnh-038`) |
+| the Cowherd and the Weaver Girl: the stars named / the couple in the Shuihudi daybook | c. 900 – 800 BCE / 217 BCE | Zhao 2018; Harkness 2019 (`cnh-036`) |
+| the White Snake: the earliest version (Feng Menglong) / the oldest surviving play | 1624 / 1738 CE | Idema 2012; Balivet 2020 (`cnh-037`) |
+| Mazu: traditional life / first honoured / named Tianfei / named Tianhou / UNESCO listing | 960 – 987 CE / 1123 / 1278 / 1737 / 2009 | Zhang 2019, 2020 (`cnh-038`); 1122 and 1281 are a 17th-century miracle collection’s |
 | Guan Yu dies / made a god / named a sage (protected line) | 219 CE / 1594 / 1856 | `cnh-039`; one study dates the Wanli title 1614 |
 | the legendary period: Fuxi's traditional year / the first sure year | 2852 BCE / 841 BCE | Mayers (`cnh-040`) |
 
@@ -1149,6 +1149,7 @@ records what the other thread wrote, so a draft that drops one of its figures fr
 ```chronology-pins
 cnh-001: 900; 800; 200; 300
 cnh-007: 2697; 357; 100
+cnh-031: 900; 1000
 cnh-837: 604
 cnh-834: 372; 289
 cnh-963: 310; 616; 1103; 1734
@@ -1171,14 +1172,14 @@ cnh-018: 139
 cnh-019: 300; 100; 141; 87
 cnh-020: 400; 300
 cnh-021: 91
-cnh-022: 1271; 1368; 1250; 1279
+cnh-022: 1271
 cnh-023: 6,400
 cnh-024: 84; 1368
-cnh-025: 481; 100
+cnh-025: 481
 cnh-026: 433; 200; 100
-cnh-027: 1500; 1300
-cnh-028: 300; 200
-cnh-029: 300; 77; 6
+cnh-027: 1500; 1300; 239; 1092
+cnh-028: 300; 200; 100
+cnh-029: 300; 77; 89; 158
 cnh-030: 1012; 1116
 cnh-032: 800; 1000
 cnh-033: 133

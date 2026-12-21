@@ -17068,15 +17068,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kunlun": "Texts of c. 300–100 BCE",
 "Queen_Mother_of_the_West": "First recorded c. 400–300 BCE",
 "Penglai": "Attested c. 91 BCE",
-"Eight_Immortals": "Dated 1271 – 1368",
-"Chinese_dragon": "Earliest image c. 6,400 years ago",
-"Fenghuang": "Official cult from 84 BCE",
-"Qilin": "Annals entry 481 BCE",
+"Eight_Immortals": "Grouped 1271 – 1368",
+"Chinese_dragon": "Early image c. 6,400 years ago",
+"Fenghuang": "First offerings 84 BCE",
+"Qilin": "Capture in Lu 481 BCE",
 "Four_Symbols": "Earliest image c. 433 BCE",
 "Taotie": "First cast c. 1500 – 1300 BCE",
-"Classic_of_Mountains_and_Seas": "Begun c. 300 – 200 BCE, by one account",
-"Chuci": "Poems c. 300 BCE; compiled 1st century BCE",
-"Jade_Emperor": "State cult from 1012 or 1116",
+"Classic_of_Mountains_and_Seas": "Begun c. 300 – 200 BCE, by one view",
+"Chuci": "Core poems c. 300 BCE; first gathered 1st century BCE",
+"Jade_Emperor": "State cult promoted from 1012; merged with Shangdi 1116",
 "John_Napier": "1917–1987",
 "Early_Minoan_I": "c. 3100/3000 – 2700/2650 BCE",
 "Early_Minoan_II": "c. 2700/2650 – 2150 BCE",
@@ -35693,7 +35693,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mount_Nantai": ["Nantaisan","Nantai-zan","Mt. Nantai"],
 "Mount_Tanigawa": ["Tanigawadake","Tanigawa-dake","Mt. Tanigawa"],
 "Nōbi_Plain": ["Nobi Plain","Nōbi-heiya","Nobi heiya"],
-"Chinese_flood_myth": ["Great Flood of China","Gun-Yu flood myth"]
+"Chinese_flood_myth": ["Great Flood of China","Gun-Yu flood myth"],
+"Chinese_dragon": ["Loong"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
