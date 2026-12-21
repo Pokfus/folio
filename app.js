@@ -30027,9 +30027,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       '<div class="xp-head"><span class="xp-lvl">Studied</span><span class="xp-count">' + studied.toLocaleString() + ' / ' + total.toLocaleString() + ' cards</span></div>' +
       '<div class="xp-track"><div class="xp-fill"></div></div></div>';
   }
-  /* The XP bar toward the next Folio level. ONE caller now — the home Daily-study banner — since
-     collections show progress instead (deckProgMarkup above); its old `zh` argument, which tinted the
-     fill vermilion for the China collection, went with them. */
+  /* The home XP bar sits in the Level bubble in Spark and the Daily study banner in other themes. */
   function xpBarMarkup(xp, opts) {
     const info = levelFromXP(xp);
     const pct = info.need > 0 ? Math.min(100, (info.into / info.need) * 100) : 0;
@@ -32247,6 +32245,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const m = Math.max(1, Math.round(ms / 60000));
     return m >= 60 ? "\u2248 " + Math.floor(m / 60) + " h" + (m % 60 ? " " + (m % 60) + " min" : "") : "\u2248 " + m + " min";
   }
+  // The chip and the weekly rail both roll over at the reader's chosen end of day.
+  function homeStreak() {
+    const st = S.streak || {}, today = st.last === todayStr();
+    const live = today || st.last === dayKey(Date.now() - DAY);
+    return { today, n: live ? (st.count | 0) : 0, owed: owedStreakChests() };
+  }
   /* THE STREAK RIBBON. It took over the banner's fire chip AND the Account page's "Next streak chest" box,
      so the chest is said once. The run is shown in weeks: each week's seven days end in the chest they earn
      (STREAK_CHEST_EVERY), quiet behind a padlock while being earned, gold and pressable once the week is
@@ -32257,11 +32261,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      ONE WEEK AT EVERY WIDTH (Oct 2026, on request: "the weekly streak banner should never depict more than
      one week on any of the website formats") — the current week and its chest only, so the ribbon is a single
      row: the count, the week, then Longest over the note at the right. */
-  function streakRibbonHTML() {
+  function streakRibbonHTML({ today, n, owed } = homeStreak()) {
     const st = S.streak || {};
-    const today = st.last === todayStr();
-    const live = today || st.last === dayKey(Date.now() - DAY);
-    const n = live ? (st.count | 0) : 0;
     const p = streakChestProgress(S), every = STREAK_CHEST_EVERY;
     /* TODAY IS GREEN THE MOMENT A CARD IS STUDIED (Oct 2026, on request: "as soon as one card has been
        studied on a day, that day should turn green"). The ring used to mark the LAST day of the run, so a
@@ -32277,7 +32278,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        a week completed once its chest has been pressed, and otherwise locked — a disabled button wearing the
        padlock. `owed` reads the raw count rather than the live one, so a chest earned on the last day of a
        run that has since lapsed stays pressable until the next study pays it into the account anyway. */
-    const owed = owedStreakChests(), count = (st.count | 0);
+    const count = st.count | 0;
     const claimed = !owed && n > 0 && n % every === 0;
     const art = /^(8|11|18|8\d|8\d\d)$/.test(String(count)) ? "an " : "a ";   // "an 8-day streak"
     const chestLabel = owed ? (owed === 1 ? "Open the chest for " + art + count + "-day streak" : "Open " + owed + " chests for " + art + count + "-day streak")
@@ -32303,6 +32304,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       : p.left === 0 ? "Seven more earns " + esc(prize) + "."
       : p.left + (p.left === 1 ? " more day" : " more days") + " for <b>" + esc(prize) + "</b>";
     const best = Math.max(st.best | 0, n);
+    if (S.settings.theme === "spark") {
+      const hint = owed ? (owed === 1 ? "Chest ready" : owed + " chests ready")
+        : n === 0 ? "Study " + every + " days in a row to earn a chest"
+        : claimed ? "Chest opened" : note;
+      return `<div class="xp-head"><b class="xp-lvl">${n} day streak</b>
+        <span class="xp-count">Best · ${best} ${best === 1 ? "day" : "days"}</span></div>
+        <div class="sr-days" role="group" aria-label="${lit} of ${every} days towards a streak chest">${days}</div>
+        <div class="spark-hint">${hint}</div>`;
+    }
     return '<div class="streak-ribbon" role="group" aria-label="' + n + ' day streak">' +
       '<b class="sr-n">' + n + '</b><span class="sr-t">day streak</span>' +
       '<span class="sr-days" role="group" aria-label="' + esc(p.into + " of " + p.need + " days towards the next streak chest") + '">' + days + "</span>" +
@@ -33824,6 +33834,45 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       <div class="spark-samples">${cards}</div>`;
   }
 
+  // Keep the real reward buttons inside the disclosures. Opening a chip
+  // only shows progress, leaving the reward untouched until it is pressed.
+  function sparkProgressHTML() {
+    const streak = homeStreak(), xp = folioXP(), { level, into, need } = levelFromXP(xp);
+    const earned = levelChestCount(), left = need - into;
+    const hint = earned ? (earned === 1 ? "Chest ready" : earned + " chests ready")
+      : left + (left === 1 ? " new card" : " new cards") + " to level " + (level + 1);
+    return `<div class="spark-stats" id="sparkStats">
+      <details name="spark-progress">
+        <summary class="spark-chip spark-streak" aria-label="${streak.n} day streak${streak.owed ? ", chest ready" : ""}">
+          ${streak.owed ? chestSVG() : streak.n}<span>day streak</span>
+        </summary>
+        <div class="spark-bubble">${streakRibbonHTML(streak)}</div>
+      </details>
+      <details name="spark-progress">
+        <summary class="spark-chip spark-level" aria-label="Level ${level}${earned ? ", chest ready" : ""}">
+          ${earned ? chestSVG() : "Level " + level}
+        </summary>
+        <div class="spark-bubble">
+          ${xpBarMarkup(xp, { chest: true })}
+          <div class="spark-hint">${hint}</div>
+        </div>
+      </details>
+    </div>`;
+  }
+  function dismissSparkProgress(e) {
+    if (e.type === "keydown" && e.key !== "Escape") return;
+    const stats = document.getElementById("sparkStats");
+    const panel = stats && stats.querySelector("details[open]");
+    if (!panel) return;
+    if (e.key === "Escape") {
+      panel.open = false;
+      panel.querySelector("summary").focus();
+    } else if (!panel.contains(e.target)) panel.open = false;
+  }
+  document.addEventListener("click", dismissSparkProgress, true);
+  document.addEventListener("focusin", dismissSparkProgress);
+  document.addEventListener("keydown", dismissSparkProgress);
+
   PAGES.home = function (root) {
     // boot has not settled yet: a placard, not a page that will be repainted under the reader (see homeBootSettle)
     if (!_homeBootSettled) {
@@ -34842,7 +34891,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             ${/* the level bar and the piles share one column (`.rv-stack`), so the bar is exactly as wide as
                   the pile row and the Start button under it (Oct 2026, on request) */""}
             <div class="rv-stack">
-            ${xpBarMarkup(folioXP(), { chest: true })}
+            ${spark ? "" : xpBarMarkup(folioXP(), { chest: true })}
             <div class="meta">
               ${/* Anki's three piles, in Anki's order and Anki's colours: blue new, red learning, green
                     review. They are ALWAYS all three, coloured whether or not they are zero — a pile that
@@ -34965,7 +35014,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
            <button class="btn rv-empty-go" id="b-empty-go" type="button">${esc(t("Browse the collections"))}</button>`;
     const reviewGroup = `<div class="review-group ${activeIds.length && !fresh ? "has-active" : ""}${reviewDone ? " rv-done" : ""}${reviewWon ? " rv-won" : ""}">
             ${bannerHTML}
-            ${fresh ? "" : streakRibbonHTML()}
+            ${fresh || spark ? "" : streakRibbonHTML()}
             ${/* The Ordered/Random pill lived here until Aug 2026 and is now in the banner's own
                   long-press sheet (openReviewMenu, gone since Oct 2026) — see the comment there. Its old corner is where the
                   Edit button sits now, and the `padding-right` it left on the title is what keeps the two
@@ -34990,10 +35039,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ${spark ? `<div class="spark-head">
         ${homeBrandHTML()}
         <h1>${greeting}, ${esc(S.user.name)}!</h1>
-        <a class="spark-stats" href="#account" title="Your study progress">
-          <span class="spark-streak">${streakLive(S)}<span>day streak</span></span>
-          <span class="spark-level">Level ${levelFromXP(folioXP()).level}</span>
-        </a>
+        ${sparkProgressHTML()}
       </div>` : `${homeBrandHTML()}
       <div class="page-head">
         <span class="eyebrow">${greeting}, ${esc(S.user.name)}</span>
@@ -35006,7 +35052,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
              and is not the answer asked for. As a SIBLING of `.banners` it needs no ordering rule at
              all: `order` only sorts siblings, and the games live inside that column, so a rule that
              moved the quote past the banner moved it past the whole grid too. Left where it stands. */""}
-      ${spark ? "" : dailyQuoteHTML()}
+      ${dailyQuoteHTML()}
       <div class="banners">
         ${/* The walkthrough is OFFERED, never raised over the page unasked — see the GUIDED TOUR block. It
               sits above the review with the first-run hero, which is first-run-only for the same reason,
@@ -35046,7 +35092,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           ${/* ADMIN ONLY (Nov 2026): the way into the games archive, which plays past days and records nothing (PAGES.gamearchive) */""}
           ${isAdmin() ? '<a class="games-archive-link" href="#gamearchive">Games archive <span>— play a past day, not recorded</span></a>' : ""}
         </section>
-        ${spark ? dailyQuoteHTML() : ""}
         ${/* ON THIS DAY sits directly under the minigames, above Suggested reading (Nov 2026, on request) */""}
         ${homeOnThisDayHTML()}
         <div class="home-two">${homeTermHTML()}${spark ? "" : homeWeekHTML()}${homeReadingHTML()}</div>
