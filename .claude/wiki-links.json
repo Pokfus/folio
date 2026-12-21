@@ -730,17 +730,11 @@
   },
   "gr-010": {
    "answer": "Throne Room at Knossos",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Throne Room, Knossos",
-    "Knossos",
-    "Modern history of Knossos",
-    "Bull-Leaping Fresco",
-    "Émile Gilliéron"
-   ]
+   "title": "Throne Room, Knossos",
+   "url": "https://en.wikipedia.org/wiki/Throne_Room,_Knossos",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-011": {
    "answer": "Phaistos",
@@ -751,11 +745,11 @@
   },
   "gr-012": {
    "answer": "Malia",
-   "title": "Malia, Crete",
-   "url": "https://en.wikipedia.org/wiki/Malia,_Crete",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Malia"
+   "title": "Malia (archaeological site)",
+   "url": "https://en.wikipedia.org/wiki/Malia_(archaeological_site)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-013": {
    "answer": "Zakros",
@@ -867,17 +861,11 @@
   },
   "gr-024": {
    "answer": "Snake Goddess figurines",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Minoan snake goddess figurines",
-    "Snake goddess",
-    "Great Goddess",
-    "Nyx",
-    "Demeter"
-   ]
+   "title": "Minoan snake goddess figurines",
+   "url": "https://en.wikipedia.org/wiki/Minoan_snake_goddess_figurines",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-025": {
    "answer": "Kamares ware",
@@ -954,16 +942,11 @@
   },
   "gr-033": {
    "answer": "Ayia Triada sarcophagus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Hagia Triada Sarcophagus",
-    "Hagia Triada",
-    "Minoan religion",
-    "Phaistos"
-   ]
+   "title": "Hagia Triada Sarcophagus",
+   "url": "https://en.wikipedia.org/wiki/Hagia_Triada_Sarcophagus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-034": {
    "answer": "Larnax",
@@ -1044,11 +1027,11 @@
   },
   "gr-042": {
    "answer": "Akrotiri",
-   "title": "Akrotiri, Crete",
-   "url": "https://en.wikipedia.org/wiki/Akrotiri,_Crete",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Akrotiri"
+   "title": "Akrotiri (prehistoric city)",
+   "url": "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-043": {
    "answer": "Thera eruption",
@@ -1200,11 +1183,11 @@
   },
   "gr-055": {
    "answer": "Idaean Cave",
-   "title": "Psychro Cave",
-   "url": "https://en.wikipedia.org/wiki/Psychro_Cave",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Idaean Cave"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "gr-056": {
    "answer": "Mycenaean civilisation",
