@@ -226,12 +226,12 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | Merimde Beni Salama | c. 5000 – 4100 BCE | Tristant 2017 (`eg-019`) |
 | Kom K and Kom W | c. 4850 – 4250 BCE | Linseele and others 2014 (`eg-020`) |
 | barley first domesticated (south-west Asia) | c. 10,000 BP | Guo and others 2025 (`eg-021`) |
-| the donkey domesticated (north-east Africa, ancient DNA) | c. 7000 – 5000 BP | Zhu and others 2025 (`eg-022`) |
-| the Levantine corridor: Skhul / the Early Ahmarian / livestock reach north-east Africa | c. 120,000 – 90,000 years ago / 45,000 – 37,000 BP / c. 6000 BCE | Groucutt 2015; Richter 2020; Linseele 2014 (`eg-024`) |
+| the donkey domesticated (a single domestication in Africa, by 207 modern and 31 ancient genomes) / the donkey burials at Abydos | c. 5000 BCE / c. 3000 BCE | Todd and others 2022; Rossel and others 2008 (`eg-022`) |
+| the Levantine corridor: Misliya Cave / Skhul and Qafzeh / livestock reach north-east Africa | c. 194,000 – 177,000 years ago / c. 120,000 – 90,000 years ago / c. 6000 BCE | Hershkovitz and others 2018; Linseele 2014 (`eg-024`) |
 | state formation: the Badarian's end / Aha's accession (Dee and colleagues' model, 68%) | c. 3800 – 3667 BCE / c. 3111 – 3045 BCE | Dee and others 2013 (`eg-025`) |
-| the Predynastic: the Badarian's start / Aha's accession (the same model, 68%) | c. 4407 – 4308 BCE / c. 3111 – 3045 BCE | Dee and others 2013 (`eg-026`) |
+| the Predynastic: the Badarian's start / the end (the model's 68% ranges, 4407 – 4308 and 3111 – 3045 BCE, rounded) | c. 4400 BCE / c. 3100 – 3000 BCE | Stevenson 2016; Köhler 2011; Dee and others 2013 (`eg-026`) |
 | the Badarian (Wengrow and colleagues' model) / Hendrickx's calibrated range | c. 4400 – 3800 BCE / c. 4400 – 4000 BCE | Wengrow 2014; Köhler 2011 (`eg-027`) |
-| the Naqada expansion (Naqada IIC–D, Dee's model) | c. 3450 – 3325 BCE | Stevenson 2015's table (`eg-028`) |
+| the Naqada culture (the usual dates; newer radiocarbon work starts it near 3800 BCE) / its expansion (Naqada IIC–D) | c. 4000 – 3100 BCE / c. 3450 – 3325 BCE | the Ministry of Antiquities; Stevenson 2016 (`eg-028`) |
 | Naqada I / Naqada II (conventional) | c. 4000 – 3500 BCE / c. 3500 – 3200 BCE | Ministry of Tourism and Antiquities (`eg-029`, `eg-030`) |
 | Naqada III (conventional) | c. 3200 – 3000 BCE | the Cleveland Museum of Art's record 1920.1983 (`eg-031`) |
 | black-topped pottery made / ended (the Oriental Institute catalogue's dating) | c. 4400 – 3300 BCE / c. 3200 – 3100 BCE | Teeter in *Before the Pyramids* (`eg-033`) |
@@ -351,12 +351,12 @@ eg-018: 5400; 4400
 eg-019: 5000; 4100
 eg-020: 4850; 4250
 eg-021: 10,000; 5000; 4000
-eg-022: 7000; 5000; 6800; 6500
-eg-024: 120,000; 90,000; 45,000; 37,000; 6000
+eg-022: 5000; 3000
+eg-024: 194,000; 177,000; 6000
 eg-025: 3800; 3667; 3111; 3045
-eg-026: 4407; 4308; 3111; 3045
+eg-026: 4400; 3100; 3000
 eg-027: 4400; 3800
-eg-028: 3450; 3325
+eg-028: 4000; 3100
 eg-029: 4000; 3500
 eg-030: 3500; 3200
 eg-031: 3200; 3000
@@ -423,7 +423,7 @@ eg-181: 1807; 1798
 eg-194: 1860
 eg-200: 1773; 1650
 eg-006: 5400
-eg-037: 3498; 3413; 1899
+eg-037: 3498; 3413
 eg-075: 3000; 2890
 eg-076: 3000; 2890
 eg-113: 2600

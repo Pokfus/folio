@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10507 | the title is the article |
+| `ok` | 10509 | the title is the article |
 | `redirect-variant` | 562 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 973 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 972 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 134 | only a disambiguation page; no link could be chosen |
-| `none` | 1217 | nothing matched; no link |
+| `none` | 1216 | nothing matched; no link |
 
-**12178 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12179 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (973)
+## Redirected to a differently named article — check each (972)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -164,7 +164,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ec-085` **strong sustainability** → [Weak and strong sustainability](https://en.wikipedia.org/wiki/Weak_and_strong_sustainability) (from `Strong sustainability`)
 - `ec-096` **supply curve** → [Supply (economics)](https://en.wikipedia.org/wiki/Supply_(economics)) (from `Supply curve`)
 - `ec-098` **market equilibrium** → [Economic equilibrium](https://en.wikipedia.org/wiki/Economic_equilibrium) (from `Market equilibrium`)
-- `eg-003` **inundation** → [Flood](https://en.wikipedia.org/wiki/Flood) (from `Inundation`)
 - `eg-004` **Two Lands** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Two Lands`)
 - `eg-063` **Umm el-Qa'ab** → [Umm El Qa'ab](https://en.wikipedia.org/wiki/Umm_El_Qa'ab) (from `Umm el-Qa'ab`)
 - `eg-064` **retainer sacrifice** → [Human sacrifice](https://en.wikipedia.org/wiki/Human_sacrifice) (from `Retainer sacrifice`)
@@ -1518,7 +1517,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1217)
+## No article found (1216)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1714,7 +1713,6 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ec-097` **change in supply** — search suggests `Elasticity (economics)`, `Supply (economics)`, `Supply-side economics`, `Price elasticity of supply`, `Supply`
 - `eg-016` **African cattle pastoralism** — search suggests `Pastoral period`, `Sanga cattle`, `Ancient Egyptian race controversy`, `Zebu`, `Nomadic pastoralism`
 - `eg-026` **Predynastic period** — search suggests `Prehistoric Egypt`, `Predynastic Egyptian mummies`, `Naqada III`, `Gebelein predynastic mummies`, `Ancient Egypt`
-- `eg-028` **Naqada expansion** — search suggests `Naqada III`, `Naqada II`, `Naqada culture`, `Prehistoric Egypt`, `Ancient Egypt`
 - `eg-032` **contracted burial** — search suggests `Ancient Egyptian funerary practices`, `Burial`, `Discovery of the tomb of Tutankhamun`, `Egypt`, `Predynastic Egyptian mummies`
 - `eg-034` **Predynastic figurines** — search suggests `Naqada III`, `Prehistoric Egypt`, `Ancient Egypt`, `Egypt`, `Venus figurine`
 - `eg-037` **Tomb 100** — search suggests `List of Theban tombs`, `Discovery of the tomb of Tutankhamun`, `Tomb`, `Hierakonpolis`, `Tomb of Tutankhamun`

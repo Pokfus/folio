@@ -64,7 +64,8 @@ Each was changed here in the same commit as the card that changed it.
 `eg-014` is now *Saharan rock art*;
 `eg-015` is now *Nabta Playa*;
 `eg-016` is now *African cattle pastoralism*;
-`eg-017` is now *The Neolithic in Egypt*. The older notes below record why each was once steered away.
+`eg-017` is now *The Neolithic in Egypt*;
+`eg-028` is now *The Naqada culture*. The older notes below record why each was once steered away.
 `eg-021` stays *Barley*, because `eg-873` teaches emmer.
 
 **`eg-001` Ancient Egypt → Kemet, the Black Land (taken back, above).** `Ancient_Egypt` has been a cited glossary term since
@@ -663,7 +664,7 @@ safe.
 
     eg-026  The Predynastic period
     eg-027  Badarian culture
-    eg-028  The Naqada expansion
+    eg-028  The Naqada culture
     eg-029  Naqada I
     eg-030  Naqada II
     eg-031  Naqada III

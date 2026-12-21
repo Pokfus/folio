@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T22:37Z",
+ "generated": "2026-12-21T22:47Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10507,
-  "redirect-broader": 973,
+  "ok": 10509,
+  "redirect-broader": 972,
   "redirect-variant": 562,
   "section-redirect": 207,
-  "none": 1217,
+  "none": 1216,
   "disambig-resolved": 118,
   "disambiguation": 134,
   "list-page": 5,
@@ -41693,18 +41693,11 @@
    "status": "ok"
   },
   "eg-028": {
-   "answer": "Naqada expansion",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Naqada III",
-    "Naqada II",
-    "Naqada culture",
-    "Prehistoric Egypt",
-    "Ancient Egypt"
-   ]
+   "answer": "Naqada culture",
+   "title": "Naqada culture",
+   "url": "https://en.wikipedia.org/wiki/Naqada_culture",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-029": {
    "answer": "Naqada I",

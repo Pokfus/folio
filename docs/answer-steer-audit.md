@@ -198,7 +198,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-016 African cattle pastoralism → Bir Kiseiba (wh-153) — **rewritten to African cattle pastoralism, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-017 Neolithic → El Omari (wh-111) — **rewritten to Neolithic, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-021 emmer → barley (wh-202) — kept: `eg-873` answers emmer in the same collection
-- eg-028 Naqada culture → Naqada expansion (wh-203)
+- eg-028 Naqada culture → Naqada expansion (wh-203) — **rewritten to Naqada culture, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-046 Egyptian hieroglyphs → Tomb U-j (wh-206) — one of, with eg-892 Ptolemaic hieroglyphs
 - eg-052 unification → Menes (wh-205)
 - eg-070 Memphis → Inebu-hedj (gr-719)
