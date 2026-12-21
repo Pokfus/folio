@@ -66,8 +66,9 @@
 
 /* ---------- tokens ---------- */
 :root{
-  --paper:#F7F6FB; --paper-2:#EBE9F5; --card:#FDFDFF;
-  --ink:#1D1B29; --ink-soft:#514D68; --ink-faint:#918CA8; --rule:#DEDAEE;
+  --folio-card:#FDFDFF; --folio-ink-soft:#514D68; --folio-indigo:#45549C; --folio-indigo-wash:#E9ECFA; --folio-zh:#AE3350;
+  --paper:#F7F6FB; --paper-2:#EBE9F5; --card:var(--folio-card);
+  --ink:#1D1B29; --ink-soft:var(--folio-ink-soft); --ink-faint:#918CA8; --rule:#DEDAEE;
   /* --ink-quiet: QUIET, BUT NOT BELOW THE BAR. See the CONTRAST block below. --ink-faint is
      3.0-3.5:1 and is right for what it was written for — an eyebrow, a caption, a source line —
      but it had spread to things that are not captions at all: the primary nav labels, a page's
@@ -86,7 +87,7 @@
      same chroma, deep enough to clear 4.5 on all three papers: --indigo 6.89 / 6.51 / 5.83 and 7.0 for
      white on it, --indigo-bright 5.48 / 5.18 / 4.64. Night needs none of this — reversed out of a dark
      card the stone's own values are already 8.44 and 10.84 — so it keeps them exactly. */
-  --indigo:#45549C; --indigo-bright:#5263B0; --indigo-wash:#E9ECFA; --ochre:#9A7C55;
+  --indigo:var(--folio-indigo); --indigo-bright:#5263B0; --indigo-wash:var(--folio-indigo-wash); --ochre:#9A7C55;
   /* THE ANSWER TERM'S RED IS A DEEP ROSE, NOT THE STONE'S OWN PINK (Sep 2026, on request: "red text
      should have a deeper red color so there's more contrast"). Opalite wore #C081A8, which is the
      milky pink an opal actually flashes and measures 2.98:1 on --card, 2.52 on --paper-2 — a long way
@@ -95,7 +96,7 @@
      5.17 on --paper-2, against the OLD default folio vermilion's 4.73 / 4.47 / 4.00. It is measurably
      the highest-contrast red Folio has ever shipped as a default, and still an opal's rose rather than
      a pillar-box red. Keep any replacement above 4.5 on --paper-2, which is the darkest of the three. */
-  --zh:#AE3350; --zh-wash:#F9E9EC; --geo:#5FA5A8; --good:#4E9B7E;
+  --zh:var(--folio-zh); --zh-wash:#F9E9EC; --geo:#5FA5A8; --good:#4E9B7E;
   /* an UNDISCOVERED glossary term (Aug 2026, on request). This teal began life as --bknote, the Library
      books' own note colour, and the two roles were SWAPPED: a book's markers now take the card's
      vermilion (--zh) like every other citation on the site, and the hue that distinguished them moved
@@ -147,15 +148,16 @@
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 body.night{
-  --paper:#131220; --paper-2:#0C0B16; --card:#1C1A2C;
-  --ink:#EFEDFA; --ink-soft:#B6B1D0; --ink-faint:#827CA0; --rule:#302C48;
+  --folio-card:#1C1A2C; --folio-ink-soft:#B6B1D0; --folio-indigo:#A6B4F0; --folio-indigo-wash:#20203A; --folio-zh:#EFA8B8;
+  --paper:#131220; --paper-2:#0C0B16; --card:var(--folio-card);
+  --ink:#EFEDFA; --ink-soft:var(--folio-ink-soft); --ink-faint:#827CA0; --rule:#302C48;
   --ink-quiet:#8C87A8;   /* see the light value — night's own hc figure, 4.98:1 on --card */
-  --indigo:#A6B4F0; --indigo-bright:#C2CCFF; --indigo-wash:#20203A; --ochre:#C3A47A;
+  --indigo:var(--folio-indigo); --indigo-bright:#C2CCFF; --indigo-wash:var(--folio-indigo-wash); --ochre:#C3A47A;
   /* the red walks the OTHER way at night — see the light value. Reversed out of a dark card the
      stone's #E4A9CC already measured 8.79:1, so deepening it would have COST contrast; what it
      lacked was red, sitting at hue ~320 where the light value is ~345. This is that hue at the
      same weight: 8.89:1 on --card, so it reads as a red and is a shade clearer than before. */
-  --zh:#EFA8B8; --zh-wash:#32202A; --geo:#7FCACD; --good:#75C6A4;
+  --zh:var(--folio-zh); --zh-wash:#32202A; --geo:#7FCACD; --good:#75C6A4;
   --newterm:#5FC2CE; --admin:#CF93DC; --seenterm:#C4A6F0;
   --shadow-sm:none; --shadow-md:0 10px 30px rgba(0,0,0,.35);
   --shadow-lg:0 20px 60px rgba(0,0,0,.5);
@@ -13284,12 +13286,14 @@ body[data-theme="spark"] .study-card .q-head{
   padding:10px 14px; border-radius:13px; margin-bottom:18px; background:var(--ice);
 }
 body[data-theme="spark"] .study-card .question{font-size:calc(20px * var(--fs)); line-height:1.55;}
-body[data-theme="spark"] .study-card .answer{--answer-ink:#A02C30; --answer-wash:#FFE9E6; background:var(--answer-wash);}
-body.night[data-theme="spark"] .study-card .answer{--answer-ink:#FFABA5; --answer-wash:#492329;}
-body[data-theme="spark"] .study-card .answer-main{background:transparent;}
+/* Keep the answer panel on Folio's palette in both modes. */
+body[data-theme="spark"] .study-card .answer{
+  --indigo:var(--folio-indigo); --indigo-wash:var(--folio-indigo-wash); --zh:var(--folio-zh);
+  --card:var(--folio-card); --ink-soft:var(--folio-ink-soft);
+}
 body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
-body[data-theme="spark"] .study-card .answer :is(.label,.val,.dt-k){color:var(--answer-ink);}
-body[data-theme="spark"] .study-card .answer .ans-side{background:color-mix(in srgb,var(--answer-wash) 56%,var(--card)); border-color:color-mix(in srgb,var(--answer-ink) 18%,transparent);}
+body[data-theme="spark"] .study-card .answer .label{opacity:.5;}
+body[data-theme="spark"] .study-card .answer .dt-k{opacity:.55;}
 body[data-theme="spark"] .reveal-cta #reveal-btn{
   width:min(100%,380px); background:var(--mint); border:0; color:#103C32; box-shadow:0 5px 0 #16AD74;
 }
