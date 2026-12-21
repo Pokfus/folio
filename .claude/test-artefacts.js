@@ -315,8 +315,8 @@ function syntheticPool() {
        actually found something and that `folio` is not in the collectible set — a regex that silently
        matched nothing would make every "owns the lot" fixture own nothing, and every assertion resting
        on an exhausted pool would fail for a reason nowhere near the theme it was really about. */
-    check("the collectible themes exclude all built-in choices",
-      COLLECTIBLE.length >= 5 && ["folio", "default2", "spark"].every((t) => THEME_LIST.includes(t) && !COLLECTIBLE.includes(t)),
+    check("the collectible themes exclude both built-in choices",
+      COLLECTIBLE.length >= 5 && ["folio", "spark"].every((t) => THEME_LIST.includes(t) && !COLLECTIBLE.includes(t)),
       COLLECTIBLE.length + " collectible: " + COLLECTIBLE.join(","));
     await page.reload({ waitUntil: "domcontentloaded" });
     await page.waitForTimeout(700);

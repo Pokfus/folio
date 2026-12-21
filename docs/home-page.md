@@ -7,28 +7,6 @@ means, where the quote's data lives, and which suites guard it. This file carrie
 page retreated to one column at every width, what was removed from it and why, and the faults that made
 a working page look broken.
 
-## Default 2
-
-Select **Default 2** in Settings under Appearance. The theme is free and the original Folio remains
-the default. The stored theme ID is `default2`. Home uses source order for reading and keyboard focus.
-On phones the top of Home carries the wordmark and Search. Settings is inside Account.
-
-- `d2WelcomeHTML` offers three starter collections. The first choice adds that collection and opens a
-  real session with the reader's daily limit. How it works guides the first three actions. The full
-  walkthrough remains in Settings.
-- `d2DeckPlan` uses each top-level allowance once. Folding a row changes the visible detail, leaving the
-  goal intact. Decks under a completed collection offer optional practice. Resume uses the current
-  session when its cards still match, then falls back to the most recently studied unfinished collection.
-- `d2ProgressHTML` groups levels, streaks and study activity. A returning reader can jump to Daily games
-  from the greeting. Game records turns over all four tiles. Long press still turns over just one.
-- The quotation follows the games. Its controls let readers pause rotation or show an original. On larger
-  screens the reading and glossary previews each have explicit links to open the full text.
-
-Run `node .claude/test-default2.js` after changing the theme. The historical notes below describe the
-original home layout.
-
-## Original home page
-
 The two bullets below are as they stood in CLAUDE.md, verbatim.
 
 - **Home page** (`PAGES.home`): greeting → daily quote (`QUOTES` — world sources East and West, standard published
