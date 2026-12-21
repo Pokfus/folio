@@ -13287,6 +13287,7 @@ body[data-theme="spark"] .study-card .question{font-size:calc(20px * var(--fs));
 body[data-theme="spark"] .study-card .answer{--answer-ink:#A02C30; --answer-wash:#FFE9E6; background:var(--answer-wash);}
 body.night[data-theme="spark"] .study-card .answer{--answer-ink:#FFABA5; --answer-wash:#492329;}
 body[data-theme="spark"] .study-card .answer-main{background:transparent;}
+body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
 body[data-theme="spark"] .study-card .answer :is(.label,.val,.dt-k){color:var(--answer-ink);}
 body[data-theme="spark"] .study-card .answer .ans-side{background:color-mix(in srgb,var(--answer-wash) 56%,var(--card)); border-color:color-mix(in srgb,var(--answer-ink) 18%,transparent);}
 body[data-theme="spark"] .reveal-cta #reveal-btn{
