@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" preserveAspectRatio="none">
+  <!-- Distant layers span the container independently of the foreground artwork. -->
+  <g fill="#fff">
+    <path opacity=".075" d="M0 0H182L0 46ZM0 78L432 0H545Z"/>
+    <path opacity=".09" d="M0 180Q70 146 144 191Q197 167 236 191Q301 155 381 192Q468 129 530 173Q564 146 610 163Q702 82 770 156L1000 86V240H0Z"/>
+    <path opacity=".12" d="M0 210Q137 170 291 220C379 206 417 175 516 194Q593 130 657 165L870 135L1000 110V240H0Z"/>
+  </g>
+  <path fill="#240e5a" opacity=".19" d="M0 183Q94 224 223 214Q342 197 435 217Q528 226 648 183L1000 137V240H0Z"/>
+  <path fill="#23084c" opacity=".20" d="M0 206C130 235 348 245 465 216Q552 187 718 208L1000 178V240H0Z"/>
+</svg>

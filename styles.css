@@ -12613,14 +12613,15 @@ body[data-theme="spark"] .banners{gap:30px;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
   --sky:#0A42B5; --sky-2:#0860D5; --sky-rose:#FFB4CC; --sky-blue:#85EBFF; --sky-green:#89FFBB;
   --wizard:url("spark/greeting.webp"); --scene:url("spark/flight.svg");
-  background:linear-gradient(112deg,var(--sky),var(--sky-2) 53%,#30C5FA);
+  --horizon:linear-gradient(112deg,var(--sky),var(--sky-2) 53%,#30C5FA);
+  background:var(--landscape), var(--horizon);
   border:0; box-shadow:0 5px 0 var(--spark-depth); color:#FFF;
   padding:28px 3.7% 32px; border-radius:26px; min-height:256px;
   align-items:center; overflow:hidden; transform:none;
 }
 body[data-theme="spark"]:is(.night,.hc) .page .review-group > #b-review.rv-banner{--sky:#092976; --sky-2:#1244A4;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
-  inset:auto 0 0 auto; width:min(51%,498px); mask:none; opacity:1;
+  inset:auto 0 0 auto; width:min(63%,617px); mask:none; opacity:1;
 }
 body[data-theme="spark"] .page .rv-banner .body{max-width:54%; flex:auto;}
 body[data-theme="spark"] .page .rv-banner .hero-eyebrow{
@@ -12783,10 +12784,50 @@ body[data-theme="spark"] .page :is(.collection-add,.node-add).added{color:var(--
 body[data-theme="spark"] .page .collection-add:hover{filter:brightness(1.13);}
 body[data-theme="spark"] .page .collection-add:active{transform:translateY(2px); box-shadow:none;}
 body[data-theme="spark"] .page .collection .chev{background:var(--paper); color:var(--ink-soft); border-radius:11px;}
-body[data-theme="spark"] .review-group .active-deck:not(.dk-att){
-  box-shadow:var(--shadow-sm); border-left-width:2px; border-left-color:var(--rule);
+/* Use each collection's own hue in both places a reader can see it.
+   Keep the title end dark enough for white lettering. */
+body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
+  --band:var(--coll-bg,#1557C4);
+  --light:color-mix(in srgb,var(--band),#2588FA);
+  --study-bg:radial-gradient(ellipse 20% 200% at 75% 180%,#ffffff18 49%,transparent 50%),
+    radial-gradient(ellipse 12% 200% at 28% -85%,#ffffff12 49%,transparent 50%),
+    linear-gradient(110deg,var(--band) 28%,var(--light));
 }
-body[data-theme="spark"] .review-group .active-deck:hover{border-color:var(--dk-accent);}
+@supports (color:oklch(from red l c calc(h - 29 * cos(h * 1deg)))){
+  body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
+    /* Nudge earthy tones towards orange and green tones towards teal.
+       Preserve lightness across hues so the text has comparable contrast. */
+    --band:oklch(from var(--coll-bg,#1557C4) .50 .20 calc(h - 29 * cos(h * 1deg)));
+    --light:oklch(from var(--coll-bg,#1557C4) .71 .21 calc(h - 14 * cos(h * 1deg)));
+  }
+}
+body[data-theme="spark"] .review-group .active-deck.dk-done{--band:#007448; --light:#15C775;}
+body[data-theme="spark"] .review-group .active-deck.dk-won,
+body[data-theme="spark"] .collection-row:has(.xp.prog-done){--band:#A95700; --light:#FFBD14;}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"]:not(.dk-into,.dk-pending){
+  background:var(--study-bg);
+  border:1px solid var(--band); box-shadow:0 3px 0 color-mix(in srgb,var(--band) 82%,#101C40);
+  padding-block:9px; color:white;
+}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"].dk-cont{box-shadow:none;}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"][data-review]:hover{filter:brightness(1.07);}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"]:focus-visible{outline:3px solid var(--ink); outline-offset:2px;}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"]:not(.dk-into,.dk-pending) :is(.dk-title,.dk-sup,.dk-ic,.dk-chev,.dk-grip){
+  color:white;
+}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-chev{background:#10235238; border-radius:50%;}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-chev:hover{background:#10235270;}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-counts{
+  background:var(--card); border-radius:10px; padding-inline:3px; box-shadow:0 2px 0 #15285130;
+}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"].dk-done::after{background:white; opacity:.52;}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-prog .fill{background:#10225138; border-bottom:4px solid #FFFFFF82;}
+body[data-theme="spark"] .review-group .active-deck[data-depth="0"] .dk-prog .fill-l{background:#10225161; border-bottom:4px solid #FFDF3B;}
+body[data-theme="spark"] .review-group .active-deck.dk-att:not(.dk-into){
+  border-color:color-mix(in srgb,var(--light) 44%,var(--card));
+  background:color-mix(in srgb,var(--light) 19%,var(--card));
+}
+body[data-theme="spark"] .review-group .active-deck.dk-att[data-review]:not(.dk-into):hover{background:color-mix(in srgb,var(--light) 29%,var(--card));}
 body[data-theme="spark"] .review-group .dk-title{white-space:normal; overflow-wrap:anywhere; line-height:1.3;}
 body[data-theme="spark"] .review-group .dk-counts .dkc{font-weight:800;}
 body[data-theme="spark"] .rv-legend{font-size:calc(12px * var(--fs)); letter-spacing:0;}
@@ -12844,7 +12885,7 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
 }
 @media (min-width:641px) and (max-width:980px){
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
-    width:46%; mask-image:linear-gradient(to right,transparent 25%,black 46%);
+    width:53%; mask-image:linear-gradient(to right,transparent 29%,black 37%);
   }
   body[data-theme="spark"] .streak-ribbon .sr-note{max-width:23ch;}
   body[data-theme="spark"] .streak-ribbon .sr-wk i{margin:0; min-width:8px; border-radius:5px;}
@@ -12866,7 +12907,7 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
     align-items:flex-start; justify-content:center; border-radius:21px;
     min-height:0; padding:20px;
   }
-  body[data-theme="spark"] .page .review-group > #b-review.rv-banner.hero::before{width:min(58%,260px);}
+  body[data-theme="spark"] .page .review-group > #b-review.rv-banner.hero::before{width:min(62%,279px);}
   body[data-theme="spark"] .page .rv-banner .body{max-width:none; width:100%;}
   body[data-theme="spark"] .page .rv-banner h2.review-title{font-size:calc(25px * var(--fs));}
   body[data-theme="spark"] .page .rv-banner .desc{max-width:36ch; margin-bottom:18px;}
@@ -12875,16 +12916,25 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   }
   body[data-theme="spark"] .page .rv-banner.hero .meta{min-height:clamp(80px,25vw,117px); align-items:flex-start;}
   /* For returning readers the illustration sits on the top edge of the progress panel. */
-  body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){padding:0;}
+  body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){padding:0; background:var(--horizon);}
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero)::before{display:none;}
-  body[data-theme="spark"] .page .rv-banner:not(.hero) .body{padding-top:18px;}
+  body[data-theme="spark"] .page .rv-banner:not(.hero) .body{
+    padding-top:18px; isolation:isolate;
+  }
   body[data-theme="spark"] .page .rv-banner:not(.hero) :is(.hero-eyebrow,.review-title,.desc){margin-inline:17px 37%;}
   body[data-theme="spark"] .page .rv-banner:not(.hero) .review-title{font-size:calc(23px * var(--fs)); min-height:42px;}
   body[data-theme="spark"] .page .rv-banner:not(.hero) .desc{font-size:calc(13px * var(--fs)); margin-bottom:0;}
   body[data-theme="spark"] .page .rv-banner .rv-stack{
     position:relative; width:100%; margin-top:16px; padding:7px 17px 15px; background:#0B43AA;
   }
-  body[data-theme="spark"] .page .rv-banner .rv-stack::before{bottom:100%; width:min(50%,185px); mask-image:linear-gradient(to right,transparent 24%,black 42%);}
+  body[data-theme="spark"] .page .rv-banner .rv-stack::after{
+    content:""; position:absolute; inset:auto 0 100%; height:110px; pointer-events:none; z-index:-1;
+    background:var(--landscape);
+  }
+  body[data-theme="spark"] .page .rv-banner .rv-stack::before{
+    bottom:100%; width:min(54%,200px);
+    mask-image:linear-gradient(to right,transparent 24%,black 40%);
+  }
   body[data-theme="spark"] .page .rv-banner .stat b{font-size:calc(17px * var(--fs));}
   body[data-theme="spark"] .page .rv-banner .stat span{font-size:calc(9px * var(--fs)); letter-spacing:.06em;}
   body[data-theme="spark"] .page .rv-banner .stat.st-est{padding-left:8px;}
@@ -12955,25 +13005,37 @@ body[data-theme="spark"] .page .rv-banner .xp-fill{background:#FFDB3F;}
 body[data-theme="spark"] .games-sec .game-tile.g-findit{--game:#008547;}
 body[data-theme="spark"] .games-sec .game-tile.g-thread{--game:#1466E1;}
 body[data-theme="spark"] .games-sec .game-tile.g-howfar{--game:#D92742;}
-body[data-theme="spark"] .games-sec .game-tile.g-pie{--game:#FFCF15; --game-ink:#523208; --symbol:#BF7100;}
+body[data-theme="spark"] .games-sec .game-tile.g-pie{--game:#FFBF00; --symbol:#BF7100;}
 body[data-theme="spark"] .games-sec button.game-tile:not(.done,.gt-flipped){
   background:radial-gradient(circle at 96% 120%,#ffffff20 0 29%,transparent 29.5%),
     radial-gradient(circle at 10% -40%,#ffffff14 0 36%,transparent 36.5%),var(--game,var(--tile));
   border-color:transparent; box-shadow:0 5px 0 color-mix(in srgb,var(--game,var(--tile)) 74%,#0B1C3C);
 }
-body[data-theme="spark"] .games-sec button.game-tile:not(.done) .gt-title{color:var(--game-ink,white);}
+body[data-theme="spark"] .games-sec button.game-tile:not(.done) .gt-title{color:white;}
+body[data-theme="spark"] .games-sec button.game-tile.g-pie:not(.done) .gt-title{
+  text-shadow:0 1px 2px #884800,0 0 4px #A35400;
+}
 body[data-theme="spark"] .games-sec button.game-tile:not(.done) .gt-glyph{color:var(--symbol,var(--game,var(--tile))); background:white; box-shadow:0 3px 0 #10244526;}
 body[data-theme="spark"] .home-trio .ht-cell:nth-child(odd),body[data-theme="spark"] .home-term{background:var(--meadow);}
 body[data-theme="spark"] .home-trio .ht-cell:nth-child(even),body[data-theme="spark"] .home-reading{background:var(--ice);}
 body[data-theme="spark"] .home-otd{border-top:6px solid #FF7648;}
 body[data-theme="spark"] .daily-quote{margin:0 auto; padding:24px; background:var(--lilac); width:100%; border-radius:22px;}
 
-/* Each illustration uses one 420 × 216 coordinate system. The wizard's
-   feet meet the landscape at y=190, even on a narrow phone. */
+/* Let the distant hills stretch edge to edge, but keep the sky and the
+   wizard in proportion. The foreground is cropped on phones. */
+body[data-theme="spark"] #b-review, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){
+  --scene-width:520;
+  --landscape:url("spark/sky.svg") left center / auto min(100%,255px) repeat-x,
+    url("spark/horizon.svg") center / 100% 100% no-repeat;
+}
 body[data-theme="spark"] #b-review::before, body[data-theme="spark"] .rv-stack::before, :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{
-  content:""; position:absolute; right:0; bottom:0; pointer-events:none; aspect-ratio:420/216;
-  background:var(--wizard) right 19% bottom 49% / 43% auto no-repeat,
-    var(--scene) center / contain no-repeat;
+  /* The wizard spans x=194 to 375 in the 520 × 216 foreground. On a
+     phone, crop the far edge of the view without enlarging the page. */
+  content:""; position:absolute; right:0; bottom:0; pointer-events:none;
+  aspect-ratio:var(--scene-width)/216;
+  background:var(--wizard) left calc(100% * 194 / (var(--scene-width) - 181)) bottom 49%
+      / calc(100% * 181 / var(--scene-width)) auto no-repeat,
+    var(--scene) left bottom / auto 100% no-repeat;
 }
 body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .srch-bar){
   --wizard:url("spark/telescope.webp"); --scene:url("spark/summit.svg");
@@ -12991,9 +13053,9 @@ body[data-theme="spark"] .page-head:has(~ .auth-split), body:has(.theme-opt.acti
 :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)){
   position:relative; isolation:isolate; overflow:hidden; min-height:192px; padding:24px min(39%,360px) 25px 28px;
   display:flex; flex-direction:column; justify-content:center; align-items:flex-start;
-  background:var(--horizon); color:white; box-shadow:0 5px 0 var(--ridge); border-radius:24px;
+  background:var(--landscape), var(--horizon); color:white; box-shadow:0 5px 0 var(--ridge); border-radius:24px;
 }
-:is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{width:min(44%,374px); z-index:-1;}
+:is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{width:min(54%,462px); z-index:-1;}
 :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) :is(h1,p,.sa-link){color:white; text-align:left;}
 :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) p{margin:8px 0 0; max-width:42ch; font-weight:600; line-height:1.42;}
 :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) .eyebrow{color:#FFEE98; margin:0;}
@@ -13024,13 +13086,8 @@ body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.co
 /* The subject strip, name, study count and buttons keep their columns when
    a reader adds a collection or opens the nested list. */
 body[data-theme="spark"] .page .collection-group-fold:not(.community-group) .collection.open{grid-column:1/-1;}
-body[data-theme="spark"] .collection-list > .collection{--badge:#1673E6;}
-body[data-theme="spark"] .collection-list > .collection:nth-child(6n+2){--badge:#E56C16;}
-body[data-theme="spark"] .collection-list > .collection:nth-child(6n+3){--badge:#8A45E2;}
-body[data-theme="spark"] .collection-list > .collection:nth-child(6n+4){--badge:#008E77;}
-body[data-theme="spark"] .collection-list > .collection:nth-child(6n+5){--badge:#DE364F;}
-body[data-theme="spark"] .collection-list > .collection:nth-child(6n){--badge:#0A92C0;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row{
+  --badge:color-mix(in srgb,var(--band) 35%,var(--light));
   display:grid; grid-template-columns:66px minmax(0,1fr); align-content:center; gap:9px 14px; padding:13px 14px 14px 0;
 }
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .coll-ic{
@@ -13054,10 +13111,19 @@ body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.co
 /* The progress line starts under the count, clear of the coloured icon strip. */
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row > .collection-deco{display:none;}
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not([data-pct="0.00"]) .xp-track{
-  display:block; height:5px; background:var(--rule); border:none; margin-top:5px;
+  display:block; height:5px; background:var(--study-track,var(--rule)); border:none; margin-top:5px;
 }
 body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row .xp:not(.prog-done) .xp-fill{min-width:3px; background:var(--badge);}
 body[data-theme="spark"] .page .collection-row .collection-title{overflow-wrap:anywhere; line-height:1.25;}
+/* Only the added card gets a full band. Keep its controls and the
+   children below it distinct, including when a collection is expanded. */
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added){
+  background:var(--study-bg); --badge:white; --study-track:#10235266;
+}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) .coll-ic{background:none;}
+body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row:has(.collection-add.added) :is(.collection-title,.collection-span,.xp-lvl,.xp-count,.coll-reach.is-done){
+  color:white; font-weight:700;
+}
 @media(max-width:640px){
   body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-list{gap:12px;}
   body[data-theme="spark"] .page:not(.coll-compact) .collection-group-fold:not(.community-group) .collection-row{grid-template-columns:56px minmax(0,1fr); gap:8px 12px; padding-right:11px;}
@@ -13170,10 +13236,13 @@ body[data-theme="spark"] .th-tile.on{background:#087550; border-color:#065036; c
 body[data-theme="spark"] .th-dot:not(.gone){background:var(--leaf);}
 
 @media(max-width:640px){
+  body[data-theme="spark"] #b-review, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){--scene-width:450;}
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)){
     padding:17px min(39%,180px) 18px 17px; min-height:clamp(128px,36vw,162px); text-align:left; border-radius:19px;
   }
-  :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{width:min(61%,298px); mask-image:linear-gradient(to right,transparent 35%,black 48%);}
+  :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{
+    width:min(64%,318px); mask-image:linear-gradient(to right,transparent 32%,black 45%);
+  }
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) h1{font-size:calc(24px * var(--fs)); letter-spacing:-.04em;}
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) p{font-size:calc(13px * var(--fs));}
   body[data-theme="spark"] .page-head:has(~ .coll-tabrow) .coll-own{display:block;}

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 216">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 216">
   <defs>
     <path id="star" d="M0-12Q1-2 10 0Q1 2 0 12Q-1 2-10 0Q-1-2 0-12"/>
     <path id="cloud" d="M0 28q4-18 25-16C34-6 65-4 71 16q27-3 31 12Z"/>
@@ -22,4 +22,10 @@
   <path fill="#db97ff" d="M324 216Q337 193 365 200Q337 164 377 179Q380 132 403 175Q399 134 420 136V216Z"/>
   <path fill="#986aff" d="M332 216Q354 190 380 205Q379 168 396 191L420 164V216Z"/>
   <use href="#star" x="359" y="169" fill="#ffee83"/>
+  <use href="#star" x="469" y="54" fill="#ffe572"/>
+  <circle cx="489" cy="96" r="3" fill="white"/>
+  <path fill="#8161ed" d="M419 112Q473 123 520 84V216H419Z"/>
+  <path fill="#472b9a" d="M419 151L520 120V216H419Z"/>
+  <path fill="#db97ff" d="M419 136Q444 127 449 187Q471 140 483 179Q495 105 520 134V216H419Z"/>
+  <path fill="#986aff" d="M419 164Q444 144 455 204Q493 148 520 171V216H419Z"/>
 </svg>

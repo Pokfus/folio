@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 216">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 216">
   <defs>
     <path id="light" fill="#ffff82" d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12"/>
     <g id="bubble"><circle r="14" fill="#9affc4" fill-opacity=".29" stroke="#88ffe4" stroke-width="2"/><circle cx="-5" cy="-6" r="3" fill="white"/></g>
@@ -18,4 +18,10 @@
   <path fill="#43df95" d="M81 216Q62 188 125 205Q115 161 141 189Q170 171 162 201L192 216ZM368 216Q345 179 396 198Q372 150 411 180L420 152V216Z"/>
   <path fill="#ff70b6" d="M132 212Q100 206 96 178L119 186L130 162L145 187L169 179Q165 209 132 212"/>
   <path fill="#ffd6bc" d="M132 211Q112 197 130 173Q148 196 132 211"/>
+  <use href="#bubble" x="470" y="55"/>
+  <use href="#light" x="498" y="91"/>
+  <path fill="#009d91" d="M419 96Q455 98 465 148Q492 103 520 112V216H419Z"/>
+  <path fill="#064e55" d="M419 129Q451 120 446 180Q482 141 490 170Q497 128 520 134V216H419Z"/>
+  <path fill="#43df95" d="M419 152Q443 143 455 204Q492 165 488 192Q496 153 520 157V216H419Z"/>
+  <path fill="#ff84c4" d="M480 216Q449 211 451 186L470 193L481 172L496 193L509 186Q514 204 480 216"/>
 </svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 216">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 216">
   <defs>
     <path id="cloud" d="M0 25q1-12 19-11C24-4 52-5 59 11q23-5 26 14Z"/>
     <path id="spark" d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12"/>
@@ -31,4 +31,11 @@
   <path fill="#ff4161" d="M150 189Q154 161 176 161Q197 160 204 187Q176 194 150 189"/>
   <g fill="#fff9cd"><circle cx="174" cy="170" r="6"/><circle cx="191" cy="180" r="4"/><circle cx="161" cy="182" r="4"/></g>
   <path fill="#01ab72" d="M116 216Q126 187 154 207Q169 187 188 208Q207 194 225 216"/>
+  <use href="#spark" transform="translate(474 53) scale(.8)" fill="#fff492"/>
+  <circle cx="450" cy="90" r="3" fill="white"/>
+  <path fill="#50cdf6" d="M419 112L493 73L520 94V216H419Z"/>
+  <path fill="#0862bb" d="M419 133L520 91V216H419Z"/>
+  <path fill="#01897c" d="M419 113Q446 112 438 168Q503 109 520 156V216H419Z"/>
+  <path fill="#12d48f" d="M419 158Q449 142 462 191Q470 117 520 120V216H419Z"/>
+  <path fill="#c7fe60" d="M403 216Q430 175 446 199Q464 164 475 210Q494 162 520 170V216Z"/>
 </svg>

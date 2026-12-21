@@ -60,6 +60,8 @@ const SHELL = [
   "./spark/summit.svg",
   "./spark/starlight.svg",
   "./spark/marsh.svg",
+  "./spark/sky.svg",
+  "./spark/horizon.svg",
   "./spark/flight.svg",
   "./spark/greeting.webp",
   "./spark/telescope.webp",
