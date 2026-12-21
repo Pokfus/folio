@@ -5169,9 +5169,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     hand a browsing reader levels and chests for reading ten cards. **The ten are the collection's OWN
     first ten**, unstudied ones skipped: a plan is a running order and the opening cards are where a
     collection introduces itself.
-  · **UNDO NAMES THE CARD IT WILL GIVE BACK** (`undoLabel`), and **THE FOUR GRADE BUTTONS SAY WHAT "4d"
-    MEANS** (`gradeExplainHTML`) — one line in the `?` bubble keyed to the card in hand and derived from
-    the same `preview` the buttons are drawn from, so the sentence and the numbers cannot disagree.
+  · **UNDO NAMES THE CARD IT WILL GIVE BACK** (`undoLabel`). The grade buttons show their intervals directly.
   · **THE SHORTCUTS ARE WRITTEN DOWN, AND `?` IS WHERE** (`KEY_SHEET` / `openKeySheet` / `closeKeySheet`
     / `.key-sheet`). **The table is keyed by PAGE and prints the current page's keys under the ones that
     work anywhere**, because a list of every shortcut on the site is a list in which the four that apply
@@ -5281,25 +5279,18 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   cannot see letter-spacing. It must be `position:absolute` and `visibility:hidden` and **never
   `display:none`**, a box with no layout having no width to read; the empty field falls back to the CSS
   `min-width`; and **`gradeCloze` removes the sizers** with the fields they were measuring.
-  **The shortcuts are written down in the grade bar's `?` bubble** (`.ghb-keys`) — Space reveals, 1–4
-  grade, Enter is Good, Ctrl+Z takes the last one back. **…AND NEITHER THE BUBBLE'S KEYS NOR THE BUTTONS'
-  DIGITS ARE SHOWN ON A PHONE**: `.grade .gk` and `.grade-help-bubble .ghb-keys` are both `display:none`
-  in the ≤640px block, since they describe a keyboard a phone has not got. **Hidden, not removed from the
-  markup**, because the same markup is what a desktop reader gets. The `.gk` rule covers the whole phone
-  range, so the two cannot disagree about where a phone starts.
+  The keyboard shortcuts sheet lists the study keys. CSS hides the grade digits on phones and tablets up to 1024px wide.
   **📖 `docs/study-page.md` also carries this bullet's account, moved out of here.**
 - **The grade bar is ONE row below 430px** (Aug 2026). Two rows of two plus a help/suspend row took about a
   quarter of a phone screen, over a card whose background already runs several screens. Four columns fit once
   `.gk` goes — those digits name keys a phone does not have — and `body.grading .stage`'s bottom padding drops
   from 206px to 150px to match.
-- **The grade bar's fold chevron and its short state were REMOVED (Oct 2026, on request).** The bar has one
-  height; below the four grades the phone's row is two equal halves, the `?` as wide as the two left grades and
-  Suspend as wide as the two right (`.grade-wrap` `1fr 1fr`; with an Undo to offer, three equal thirds with Undo between `?` and Suspend). The history is in
+- **Suspend sits beside Flag in the study bar** before and after reveal, except during cram. The grade bar has no help button or fold control. See
   `docs/study-page.md`. **📖 `docs/study-page.md` — READ BEFORE CHANGING THE GRADE BAR, THE UNDO OR THE GLOSS POPUP.**
 - **Undo is repeated INSIDE the grade bar on a phone** (`#undoGradeBar`, `.gb-undo` — Aug 2026, on request).
   The study bar's `#undoGrade` sits at the top of a card that runs several screens, so on a phone the one way
   back from a misclicked grade was scrolled off screen at exactly the moment it was wanted. The grade bar's copy
-  takes the `undo` cell of `.grade-wrap`'s phone grid (`"help undo suspend"` in thirds, via `.grade-wrap:has(.gb-undo)`), between the `?` and Suspend. It is a SECOND button rather than a moved one because the grade
+  spans the row beneath the grades. Both copies are needed because the grade
   bar only exists once the answer is revealed, and the study bar's copy still has to be there before that;
   `body.grading .study-shell .undobtn{display:none}` is what keeps a revealed card from showing two, and
   `.grade-wrap .gb-undo{display:none}` keeps the desktop on the study bar's single copy. Both halves are

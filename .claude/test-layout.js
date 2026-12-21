@@ -352,22 +352,13 @@ function scrimCheck() {
     // the card's last line must not end underneath it
     check("the study page's bottom padding clears the bar", gb.pad >= gb.h, JSON.stringify({ pad: gb.pad, bar: gb.h }));
 
-    /* The grade bar has ONE height (the fold chevron and its short state were removed, Oct 2026), and the
-       row under the four grades is two equal halves: the ? as wide as the two grades above it on the left,
-       Suspend as wide as the two on the right. */
-    const row2 = await page.evaluate(() => {
-      const r = (s) => { const e = document.querySelector(s); return e && e.checkVisibility() ? e.getBoundingClientRect() : null; };
-      const g = [...document.querySelectorAll(".grade")].map((e) => e.getBoundingClientRect());
-      return { help: r(".grade-help"), sus: r(".suspendbtn"), g, chev: !!document.querySelector(".gb-fold"), compact: document.body.classList.contains("gb-compact") };
-    });
-    check("the grade bar has no fold chevron and no short state", !row2.chev && !row2.compact);
-    if (row2.help && row2.sus && row2.g.length === 4) {
-      const close = (a, b) => Math.abs(a - b) <= 1.5;
-      check("the ? is as wide as the two left grades, and under them",
-        close(row2.help.left, row2.g[0].left) && close(row2.help.right, row2.g[1].right), JSON.stringify({ help: [row2.help.left, row2.help.right], g: [row2.g[0].left, row2.g[1].right] }));
-      check("...and Suspend as wide as the two right grades, and under them",
-        close(row2.sus.left, row2.g[2].left) && close(row2.sus.right, row2.g[3].right), JSON.stringify({ sus: [row2.sus.left, row2.sus.right], g: [row2.g[2].left, row2.g[3].right] }));
-    } else check("the ? and Suspend are on the phone's grade bar", false, JSON.stringify(row2));
+    const controls = await page.evaluate(() => ({
+      folded: !!document.querySelector(".gb-fold") || document.body.classList.contains("gb-compact"),
+      suspend: document.querySelector(".study-bar #suspendBtn")?.checkVisibility(),
+      extra: !!document.querySelector(".grade-help, #gradebar .suspendbtn"),
+    }));
+    check("the grade bar has no fold chevron and no short state", !controls.folded);
+    check("Suspend stays above the card and the grade bar has no help or Suspend button", controls.suspend && !controls.extra);
     await page.close();
   }
 
@@ -375,32 +366,34 @@ function scrimCheck() {
   /* ================= 5b. Undo, in the grade bar on a phone =================
      The study bar sits above a card that runs several screens, so on a phone the one way back from a
      misclicked grade was scrolled off the top at exactly the moment it was wanted. It is repeated in the
-     grade bar beside the ? that explains it — and the study bar's copy steps aside while it is there, so
+     grade bar, and the study bar's copy steps aside while it is there, so
      a card never shows two. Both halves have to hold, or a reader gets a duplicate or nothing at all. */
   for (const vp of [PHONE, DESKTOP]) {
     const page = await browser.newPage({ viewport: vp });
     await watch(page);
     await studyEasy(page, base, 1);            // one graded card is what makes Undo exist at all
+    const actions = await page.evaluate(() => {
+      const buttons = [...document.querySelectorAll(".study-bar .backbtn")].filter(b => b.checkVisibility());
+      return buttons.map(b => ({ id: b.id, top: b.offsetTop, fits: b.scrollWidth <= b.clientWidth }));
+    });
+    check("[" + vp.width + "px] the study buttons fit one row with Undo and Suspend",
+      actions.length === 6 && actions.every(b => b.top === actions[0].top && b.fits), JSON.stringify(actions));
     await page.evaluate(() => { const r = document.querySelector("#reveal-btn"); if (r) r.click(); });
     await page.waitForTimeout(700);
     const u = await page.evaluate(() => {
       const gbU = document.querySelector("#undoGradeBar"), sbU = document.querySelector("#undoGrade");
-      const help = document.querySelector(".grade-help");
       const r = (e) => { const b = e.getBoundingClientRect(); return { l: Math.round(b.left), t: Math.round(b.top), w: Math.round(b.width) }; };
       return {
         inBar: !!gbU && gbU.checkVisibility(), inStudyBar: !!sbU && sbU.checkVisibility(),
-        pos: gbU && gbU.checkVisibility() ? r(gbU) : null, help: r(help), susp: r(document.querySelector(".grade-wrap .suspendbtn")),
+        pos: gbU && gbU.checkVisibility() ? r(gbU) : null,
         grades: r(document.querySelector(".grades")),
       };
     });
     const tag = vp.width + "px";
     if (vp === PHONE) {
       check("[" + tag + "] Undo is in the grade bar", u.inBar);
-      check("[" + tag + "] ...between the ? and Suspend, on the row under the four grades",
-        !!u.pos && u.pos.t > u.grades.t && Math.abs(u.pos.t - u.help.t) <= 1 && Math.abs(u.pos.t - u.susp.t) <= 1
-          && u.help.l < u.pos.l && u.pos.l < u.susp.l, JSON.stringify(u));
-      check("[" + tag + "] ...all three the same width",
-        !!u.pos && Math.abs(u.pos.w - u.help.w) <= 1 && Math.abs(u.pos.w - u.susp.w) <= 1, JSON.stringify(u));
+      check("[" + tag + "] Undo spans the row below the grades",
+        !!u.pos && u.pos.t > u.grades.t && Math.abs(u.pos.l - u.grades.l) <= 1 && Math.abs(u.pos.w - u.grades.w) <= 1, JSON.stringify(u));
       check("[" + tag + "] ...and the study bar's copy has stepped aside", !u.inStudyBar);
     } else {
       check("[" + tag + "] the grade bar carries no second Undo", !u.inBar);
@@ -1956,7 +1949,7 @@ function scrimCheck() {
     check("Show answer still works under the ink", await page.evaluate(() => !!document.querySelector("#gradebar.show")));
     const reach = await page.evaluate(() => {
       const out = {};
-      [".grade.again", ".grade.easy", ".grade-help", "#gradebar .suspendbtn"].forEach((s) => {
+      [".grade.again", ".grade.hard", ".grade.good", ".grade.easy"].forEach((s) => {
         const el = document.querySelector(s);
         if (!el) { out[s] = "missing"; return; }
         const b = el.getBoundingClientRect();
@@ -1965,7 +1958,7 @@ function scrimCheck() {
       });
       return out;
     });
-    check("...as do the grades and the row under them", Object.keys(reach).every((k) => reach[k] === "reachable"), JSON.stringify(reach));
+    check("...as do all four grades", Object.keys(reach).every((k) => reach[k] === "reachable"), JSON.stringify(reach));
     await page.close();
   }
 

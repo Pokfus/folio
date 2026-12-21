@@ -35,17 +35,29 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2043", released: "2026-12-21T21:07Z" };
+window.FOLIO_VERSION = { v: "1.2063", released: "2026-12-21T21:10Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-21",
     t: "The Spark theme and a new Biology card",
     items: [
+      "In <b>Spark</b>, the main answer and citation numbers on study cards share the same red as the Background citations.",
+      "On tablets, only the current page has a label in the top menu, to the right of its icon.",
+      "On tablets, Games archive moves to the footer and the <b>Spark</b> Daily Study wizard fills more of the banner.",
+      "In <b>Spark</b>, Daily games uses the same lettering as Daily Study.",
+      "Tablets now hide the reading, Term of the day and On this day boxes on Home, just like phones.",
+      "Study buttons now sit together above the deck name and counts, with larger tap targets on phones.",
+      "In <b>Spark</b>, book quotes fade to the left in blue, main answer terms use a stronger red and data panels are darker.",
+      "Removed the <b>Default 2</b> theme and returned its users to Folio.",
       "Added one card and one glossary entry to <b>Biology</b> in Cells and cell theory.",
-      "In <b>Spark</b>, daily games follow the quote, the Streak and Level chips show rewards, and study progress fills Home banners from left to right.",
-      "The <b>Spark</b> theme now has twice as much space above and below the daily quote on Home at every screen size.",
-      "In <b>Spark</b>, the main answer and citation numbers on study cards share the same red as the Background citations."
+      "In <b>Spark</b>, waiting chests appear below the greeting, daily game title shadows sit half as far below the letters, and deck counts blend into Home banners until progress reaches them.",
+      "In <b>Spark</b>, the daily quote has more space above and below, and study cards use Folio’s default header layout without the category tag.",
+      "Study card answer boxes now use a lighter shade of the blue from Spark’s Daily Study banner.",
+      "In <b>Spark</b>, the four study buttons now match the bright colors of the daily game tiles.",
+      "The scenery in <b>Spark</b> banners now blends more smoothly into the frog wizard illustrations.",
+      "Study cards now show Suspend above the question, drop the ? button and give answers and book quotes clearer backgrounds, especially at night.",
+      "Removed the drop shadow from Atlas windows on study cards."
     ]
   },
   {

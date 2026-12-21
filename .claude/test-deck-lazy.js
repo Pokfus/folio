@@ -225,7 +225,7 @@ async function importDeck(page, base, file) {
      warm whatever it is about to draw. The refill joins at the BACK, so five of the day's five are
      suspended: the first refill (card 6) is then at the head of the queue, on screen. */
   for (let k = 0; k < 5; k++) {
-    await page.evaluate(() => { const b = document.querySelector("#reveal-btn"); if (b) b.click(); });   // Suspend is on the grade bar
+    await page.evaluate(() => { const b = document.querySelector("#reveal-btn"); if (b) b.click(); });   // Exercise suspension after reveal too.
     await page.waitForTimeout(400);
     await page.evaluate(() => { const b = document.querySelector("#suspendBtn"); if (b) b.click(); });
     await page.waitForTimeout(1200);
@@ -235,7 +235,7 @@ async function importDeck(page, base, file) {
     placard: !!document.querySelector(".data-loading"),
     q: (document.querySelector(".question") || {}).textContent || "",
   }));
-  check("five cards were suspended from the grade bar", refill.suspended === 5, String(refill.suspended));
+  check("five cards were suspended from the study bar", refill.suspended === 5, String(refill.suspended));
   check("after Suspend, the card that tops the queue up has its words", /The word for number/.test(refill.q),
     JSON.stringify(refill.q).slice(0, 120));
   check("…with no loading placard left on screen", !refill.placard);

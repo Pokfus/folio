@@ -66,8 +66,10 @@
 
 /* ---------- tokens ---------- */
 :root{
-  --paper:#F7F6FB; --paper-2:#EBE9F5; --card:#FDFDFF;
-  --ink:#1D1B29; --ink-soft:#514D68; --ink-faint:#918CA8; --rule:#DEDAEE;
+  --daily-blue:#0860D5;
+  --folio-card:#FDFDFF; --folio-ink-soft:#514D68; --folio-indigo:#45549C; --folio-indigo-wash:#E9ECFA; --folio-zh:#AE3350;
+  --paper:#F7F6FB; --paper-2:#EBE9F5; --card:var(--folio-card);
+  --ink:#1D1B29; --ink-soft:var(--folio-ink-soft); --ink-faint:#918CA8; --rule:#DEDAEE;
   /* --ink-quiet: QUIET, BUT NOT BELOW THE BAR. See the CONTRAST block below. --ink-faint is
      3.0-3.5:1 and is right for what it was written for — an eyebrow, a caption, a source line —
      but it had spread to things that are not captions at all: the primary nav labels, a page's
@@ -86,7 +88,7 @@
      same chroma, deep enough to clear 4.5 on all three papers: --indigo 6.89 / 6.51 / 5.83 and 7.0 for
      white on it, --indigo-bright 5.48 / 5.18 / 4.64. Night needs none of this — reversed out of a dark
      card the stone's own values are already 8.44 and 10.84 — so it keeps them exactly. */
-  --indigo:#45549C; --indigo-bright:#5263B0; --indigo-wash:#E9ECFA; --ochre:#9A7C55;
+  --indigo:var(--folio-indigo); --indigo-bright:#5263B0; --indigo-wash:var(--folio-indigo-wash); --ochre:#9A7C55;
   /* THE ANSWER TERM'S RED IS A DEEP ROSE, NOT THE STONE'S OWN PINK (Sep 2026, on request: "red text
      should have a deeper red color so there's more contrast"). Opalite wore #C081A8, which is the
      milky pink an opal actually flashes and measures 2.98:1 on --card, 2.52 on --paper-2 — a long way
@@ -95,7 +97,7 @@
      5.17 on --paper-2, against the OLD default folio vermilion's 4.73 / 4.47 / 4.00. It is measurably
      the highest-contrast red Folio has ever shipped as a default, and still an opal's rose rather than
      a pillar-box red. Keep any replacement above 4.5 on --paper-2, which is the darkest of the three. */
-  --zh:#AE3350; --zh-wash:#F9E9EC; --geo:#5FA5A8; --good:#4E9B7E;
+  --zh:var(--folio-zh); --zh-wash:#F9E9EC; --geo:#5FA5A8; --good:#4E9B7E;
   /* an UNDISCOVERED glossary term (Aug 2026, on request). This teal began life as --bknote, the Library
      books' own note colour, and the two roles were SWAPPED: a book's markers now take the card's
      vermilion (--zh) like every other citation on the site, and the hue that distinguished them moved
@@ -126,8 +128,10 @@
   --han:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
   --serif:"Folio Script Sans","Lora", Georgia, "Times New Roman", serif;
   --display:"Folio Script Sans","Nunito Sans", system-ui, sans-serif;
-  --mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
-  --sans:"Nunito Sans", ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono:var(--folio-mono);
+  --folio-mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --sans:var(--folio-sans);
+  --folio-sans:"Nunito Sans", ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
   --shadow-sm:0 1px 2px rgba(29,27,41,.05);
   --shadow-md:0 1px 2px rgba(29,27,41,.05), 0 8px 28px rgba(29,27,41,.06);
   --shadow-lg:0 2px 4px rgba(29,27,41,.06), 0 18px 50px rgba(29,27,41,.10);
@@ -147,15 +151,16 @@
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 body.night{
-  --paper:#131220; --paper-2:#0C0B16; --card:#1C1A2C;
-  --ink:#EFEDFA; --ink-soft:#B6B1D0; --ink-faint:#827CA0; --rule:#302C48;
+  --folio-card:#1C1A2C; --folio-ink-soft:#B6B1D0; --folio-indigo:#A6B4F0; --folio-indigo-wash:#20203A; --folio-zh:#EFA8B8;
+  --paper:#131220; --paper-2:#0C0B16; --card:var(--folio-card);
+  --ink:#EFEDFA; --ink-soft:var(--folio-ink-soft); --ink-faint:#827CA0; --rule:#302C48;
   --ink-quiet:#8C87A8;   /* see the light value — night's own hc figure, 4.98:1 on --card */
-  --indigo:#A6B4F0; --indigo-bright:#C2CCFF; --indigo-wash:#20203A; --ochre:#C3A47A;
+  --indigo:var(--folio-indigo); --indigo-bright:#C2CCFF; --indigo-wash:var(--folio-indigo-wash); --ochre:#C3A47A;
   /* the red walks the OTHER way at night — see the light value. Reversed out of a dark card the
      stone's #E4A9CC already measured 8.79:1, so deepening it would have COST contrast; what it
      lacked was red, sitting at hue ~320 where the light value is ~345. This is that hue at the
      same weight: 8.89:1 on --card, so it reads as a red and is a shade clearer than before. */
-  --zh:#EFA8B8; --zh-wash:#32202A; --geo:#7FCACD; --good:#75C6A4;
+  --zh:var(--folio-zh); --zh-wash:#32202A; --geo:#7FCACD; --good:#75C6A4;
   --newterm:#5FC2CE; --admin:#CF93DC; --seenterm:#C4A6F0;
   --shadow-sm:none; --shadow-md:0 10px 30px rgba(0,0,0,.35);
   --shadow-lg:0 20px 60px rgba(0,0,0,.5);
@@ -442,61 +447,21 @@ body[data-theme="folio"] .page-head h1{font-family:var(--display); font-weight:7
   transition:color .18s var(--ease), background .18s var(--ease);
 }
 .tab .tab-ic{width:16px; height:16px; flex:none;}
-/* THE LABEL IS ALWAYS OPEN (Aug 2026, on request). These tabs used to be icon-only, the name unfolding
-   beside the icon on hover / keyboard focus and staying open on the page currently shown — which meant a
-   reader had to point at four icons to find out what they were, and the one name on screen belonged to the
-   page they were already on. There are only four destinations and the bar has room for all four, so the
-   name is simply there; `.active` still says which page you are on, in the indigo and the underline.
-   The colour transition is kept and the width one goes with the collapse: nothing animates any more. */
 .tab .tab-label{
   display:block; overflow:hidden; white-space:nowrap; margin-inline-start:8px;
 }
 .tab:hover{color:var(--ink-soft); background:color-mix(in srgb, var(--ink) 5%, transparent);}
 .tab.active{color:var(--indigo);}
 
-/* ---------- SEVEN TABS, AND THE BAR IS NARROWER THAN THEY ARE BETWEEN 641 AND 900px ----------
-   (Sep 2026, with the Collections tab.) The top bar is desktop-only — below 640px it is `display:none`
-   and the bottom bar takes over — so the band this has to answer for is 641px to about 900px, a small
-   laptop or a tablet in landscape. Measured with the seventh tab in: 0px of overflow at 900px and above,
-   76px at 760 and 134px at 700, all of it in the tabs' own padding and tracking rather than in the words.
-   SO THE PADDING AND THE TRACKING COME IN, AND EVERY NAME STAYS. That order is deliberate and is the
-   Aug 2026 request's own: the labels were put there because a row of unnamed icons is a row a reader has
-   to point at one by one, so the last thing to give is the word. Padding 13px -> 7px and tracking .16em ->
-   .06em across seven tabs, with the bar's own gap and side padding in with them.
-   The `--fs` scale is what makes this a band rather than a breakpoint - at Very large text the words are a
-   third wider - so it is written to hold at the largest of them rather than at Medium. */
-@media (min-width:641px) and (max-width:900px){
+/* Tablet navigation keeps only the current page's name beside its icon.
+   Clipping the other labels preserves their accessible names. */
+@media (min-width:641px) and (max-width:1024px){
   .topbar{gap:12px; padding:0 clamp(10px,2vw,20px);}
-  .nav{gap:2px;}
-  .topbar .tab{padding:10px 7px; letter-spacing:.06em;}
+  .topbar .tab{justify-content:center; min-width:44px; min-height:44px; padding:10px; letter-spacing:.06em;}
   .topbar .tab .tab-label{margin-inline-start:6px;}
-  /* …AND THE EIGHTH TAB GIVES UP ITS WORD, WHICH IS THE ONE THAT CAN (Sep 2026, with Search).
-     Measured with eight tabs in: the tightening above holds to 768px and then runs out — 28px of
-     overflow at 700 and 86px at 641 — so something has to go, and the rule above says the last thing
-     to give is a name. A MAGNIFIER IS THE EXCEPTION AND ONLY THE MAGNIFIER: it is the one icon in the
-     bar that names itself, universally, without a word beside it — which is exactly what could not be
-     said of a house, a globe or a stack of cards, and why the other seven keep theirs. The name is
-     CLIPPED rather than removed, so it still reaches a screen reader; `aria-label` would be the
-     alternative and would mean the markup carrying the word twice. */
-  .topbar .tab-search .tab-label{
-    position:absolute; width:1px; height:1px; overflow:hidden;
-    clip-path:inset(50%); white-space:nowrap; margin:0;
+  .topbar .tab:not(.active) .tab-label{
+    position:absolute; width:1px; height:1px; clip-path:inset(50%); margin:0;
   }
-  .topbar .tab-search{padding-inline:9px;}
-}
-/* THE NARROW END OF THE BAND NEEDED ONE MORE TURN (Sep 2026, measured at every width from 641 to 1440).
-   Two things were found there and only one of them is new. With the Search tab in, 641px overflowed by
-   39px; WITHOUT it, by 3 — so the bar has been three pixels too wide at its narrowest supported width
-   all along, and nobody could see it because until the fonts were self-hosted a sandbox run had no
-   webfonts at all and the fallback stack is narrower. (It is what `test-layout`'s Atlas-sheet assertion
-   was reporting as `horiz: 3`.)
-   Both are closed by the same turn of the screw, and it stays in the padding rather than the words:
-   7px -> 4px each side across eight tabs is 48px, against 39 needed. Measured after: 0 at every width
-   tested, with the Admin tab shown, which is the widest the bar ever gets. */
-@media (min-width:641px) and (max-width:720px){
-  .topbar{gap:8px; padding:0 8px;}
-  .topbar .tab{padding:10px 4px;}
-  .topbar .tab .tab-label{margin-inline-start:5px;}
 }
 /* …and an admin-only tab wears --admin instead, in every state. It is the colour that says so and not a
    badge: the nav is icons and one word each, and a second mark on two of six tabs would be more furniture
@@ -1653,7 +1618,26 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
    STUDY / FLASHCARD  (mirrors the source collection card CSS)
    ============================================================ */
 .study-shell{max-width:720px; margin:0 auto;}
-.study-bar{display:flex; align-items:center; gap:14px; margin-bottom:20px; flex-wrap:wrap;}
+.study-bar{display:flex; align-items:center; gap:10px 14px; margin-bottom:20px; flex-wrap:wrap;}
+.study-actions{display:flex; flex:0 0 100%; gap:8px; flex-wrap:wrap;}
+.study-actions .backbtn{flex:1 0 auto; justify-content:center; min-height:40px; margin:0; padding-inline:8px;}
+@media(max-width:800px){
+  .study-actions{gap:5px;}
+  .study-actions .backbtn{
+    flex-direction:column; gap:4px; padding:6px 3px; min-width:44px; min-height:48px;
+    font-size:calc(11px * var(--fs)); letter-spacing:0;
+  }
+  .study-actions .backbtn svg{width:16px; height:16px;}
+  .study-bar .cram-badge{margin-right:auto;}
+}
+@media(max-width:640px){
+  /* The floating Edit button occupies the top-right corner on editable cards. */
+  body:has(.admin-edit-fab) .study-bar{padding-top:40px;}
+}
+@media(max-width:374px){
+  /* With Undo and Suspend, use two rows of three on narrow phones. */
+  body:not(.grading) .study-actions:has(.undobtn):has(.suspendbtn) .backbtn{flex-basis:26%;}
+}
 .backbtn{
   appearance:none; border:1px solid var(--rule); background:var(--card); cursor:pointer;
   font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft);
@@ -1671,21 +1655,14 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
    the end of the line, hence `min-width:0` and the ellipsis. The counts keep their own place because they
    are `flex:none` in the row, and this is the only part of the bar with a shorter form. */
 .study-where{font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint);
-  min-width:0; flex:0 1 auto; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+  min-width:0; flex:1 1 0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
 .counts{margin-left:auto; display:flex; gap:14px; align-items:center;}
 /* CRAM (Nov 2026): the study bar says, for the whole run, that these grades schedule nothing (startCram).
    Ochre rather than indigo, so it reads as a state of the session and not as one more button. */
 .cram-badge{font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; font-weight:600;
   color:var(--ochre); border:1px dashed var(--ochre); border-radius:999px; padding:5px 11px; white-space:nowrap; flex:none;}
-.suspendbtn{
-  display:inline-flex; align-items:center; gap:6px; appearance:none;
-  border:1px solid var(--rule); background:var(--card); border-radius:8px; padding:5px 11px; cursor:pointer;
-  font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; font-weight:600;
-  color:var(--ink-faint); transition:color .18s, border-color .18s, background .18s, transform .12s;
-}
 .suspendbtn svg{width:14px; height:14px;}
 .suspendbtn:hover{color:var(--zh); border-color:color-mix(in srgb,var(--zh) 40%,var(--rule)); background:var(--zh-wash);}
-.suspendbtn:active{transform:scale(.97);}
 .suspendbtn:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:2px;}
 .cnt{font-family:var(--mono); font-size:calc(12.5px * var(--fs)); font-weight:600; display:flex; align-items:center; gap:5px;}
 .cnt::before{content:""; width:8px; height:8px; border-radius:50%; display:inline-block;}
@@ -1859,6 +1836,10 @@ body.wb-down .study-card .scratch{display:block; height:9em; margin:0 0 20px; bo
 .night .study-card .ch-bad{color:#ff6155;}
 
 .answer{background:var(--indigo-wash); border-radius:8px; padding:15px 20px; margin:0 0 22px; display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:nowrap;}
+.study-card .answer{background:color-mix(in srgb, var(--daily-blue) 17%, var(--card));}
+.night .study-card .answer{
+  background:#284F83; box-shadow:inset 0 0 0 1px #5585BD;
+}
 .answer-main{display:flex; flex-direction:column; align-items:flex-start; gap:4px; flex:0 1 auto; min-width:0;}
 .answer-main .label{margin:0; line-height:1.5; padding-top:0;}
 .answer-av{min-width:0;}
@@ -1878,6 +1859,7 @@ body.wb-down .study-card .scratch{display:block; height:9em; margin:0 0 20px; bo
 .ans-kind svg{width:calc(12px * var(--fs)); height:calc(12px * var(--fs)); flex:none;}
 .ans-side{display:flex; flex-direction:column; justify-content:center; min-width:0; padding:15px 18px 16px;
   border-left:1px solid color-mix(in srgb, var(--indigo) 18%, transparent); background:color-mix(in srgb, var(--card) 45%, transparent); border-radius:0 8px 8px 0;}
+.night .study-card .ans-side{background:transparent;}
 .ans-side .av-row{margin-top:0;}
 .ans-side .dt{row-gap:4px;}
 .ans-side .dt-v{color:var(--ink-soft);}
@@ -2078,6 +2060,7 @@ body.no-tts .ans-cn .ac-say{display:none;}
   position:relative; margin:2px 0 16px; border-radius:10px; overflow:hidden;
   border:1px solid var(--rule); background:var(--paper-2); box-shadow:var(--shadow-sm);
 }
+.study-card .map-card{box-shadow:none;}
 .mc-canvas{
   display:block; width:100%; height:clamp(210px, 42vh, 340px);
   touch-action:none; cursor:grab; background:var(--paper-2);
@@ -2607,6 +2590,14 @@ body.night .gloss-book{background:linear-gradient(105deg, color-mix(in srgb, var
   border-inline-start:2px solid color-mix(in srgb, var(--indigo) 42%, transparent);
   background:linear-gradient(90deg, color-mix(in srgb, var(--indigo) 5%, transparent), transparent 70%);
 }
+.study-card .card-quote{
+  padding-inline-end:16px; border-radius:0 10px 10px 0;
+  background:color-mix(in srgb, var(--indigo) 12%, var(--card));
+}
+.night .study-card .card-quote{
+  background:#493A68; border-inline-start-color:#C2A3FF;
+  --ink-soft:#F4EEFF; --ink-faint:#DBCCF6; --indigo:#E1D2FF;
+}
 /* the block CENTRED, its lines left (2026-12-12, on request, wh-001's verse): a short-lined passage sat against the rule, far from
    its attribution at the right; fit-content leaves a prose passage, which fills the measure, exactly where it was */
 .card-quote blockquote{
@@ -2748,34 +2739,11 @@ body.night .gloss-book{background:linear-gradient(105deg, color-mix(in srgb, var
 .actions{margin-top:22px;}
 .reveal-cta{display:flex; justify-content:center;}
 .grades{display:grid; grid-template-columns:repeat(4,1fr); gap:10px;}
-/* help (?) icon to the left of the grade buttons, with hover tooltip */
-.grade-wrap{display:grid; grid-template-columns:1fr auto 1fr; align-items:stretch; gap:12px;}
-.grade-wrap .grade-help{justify-self:end;}
+.grade-wrap{display:grid; gap:12px;}
 .grade-wrap .grades{justify-self:center; grid-template-columns:repeat(4, minmax(96px, 132px));}
-.grade-wrap .suspendbtn{justify-self:end; align-self:center; border-radius:9px; padding:7px 11px; font-size:calc(9.5px * var(--fs)); gap:5px; white-space:nowrap;}
-.grade-wrap .suspendbtn svg{width:12px; height:12px;}
-/* Undo, repeated inside the grade bar. On a PHONE the study bar is a scroll away above a card that runs
-   several screens, so the one control for a misclicked grade sat off screen at exactly the moment it was
-   wanted; down here it is beside the ? that explains it. Desktop keeps it in the study bar only — the two
-   are within a glance of each other there — so this copy is hidden above the phone breakpoint. */
+/* On phones, keep Undo within reach below the grades on long cards. */
 .grade-wrap .gb-undo{display:none;}
-.grade-help{position:relative; flex:0 0 auto; width:30px; height:30px; align-self:center; display:flex; align-items:center; justify-content:center; background:none; border:1px solid var(--rule); border-radius:50%; color:var(--ink-faint); font-family:var(--mono); font-weight:700; font-size:calc(18px * var(--fs)); line-height:1; cursor:help; transition:color .18s, border-color .18s;}
-.grade-help:hover{color:var(--indigo); border-color:var(--indigo);}
-.grade-help:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:2px;}
-.grade-help-bubble{position:absolute; bottom:calc(100% + 11px); left:0; width:262px; background:#1B1A17; color:rgba(255,255,255,.88); padding:11px 13px; border-radius:9px; font-family:var(--sans); font-size:calc(12px * var(--fs)); line-height:1.5; text-align:left; box-shadow:var(--shadow-md); opacity:0; visibility:hidden; transform:translateY(5px); transition:opacity .18s var(--ease), transform .18s var(--ease), visibility .18s; pointer-events:none; z-index:5;}
-.grade-help:hover .grade-help-bubble, .grade-help:focus-visible .grade-help-bubble{opacity:1; visibility:visible; transform:translateY(0);}
-.grade-help-bubble::after{content:""; position:absolute; top:100%; left:13px; border:6px solid transparent; border-top-color:#1B1A17;}
-.night .grade-help-bubble{background:#34343C;}
-.night .grade-help-bubble::after{border-top-color:#34343C;}
-.grade-help-bubble .ghb-title{display:block; font-weight:600; color:#fff; margin-bottom:7px; font-size:calc(10.5px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; opacity:.82;}
-.grade-help-bubble .ghb-row{display:block;}
-.grade-help-bubble .ghb-row + .ghb-row{margin-top:5px;}
-.grade-help-bubble .ghb-row b{color:#fff; font-weight:700; margin-right:5px;}
-/* the shortcuts. They existed and nothing said so — this bubble is where a reader already comes to ask
-   what the buttons do, so it is where the keys that press them belong. */
-.grade-help-bubble .ghb-keys{display:block; margin-top:9px; padding-top:8px; border-top:1px solid rgba(255,255,255,.16); font-size:calc(11px * var(--fs)); color:rgba(255,255,255,.7);}
 kbd{font-family:var(--mono); font-size:.86em; line-height:1; padding:1.5px 5px; border-radius:4px; border:1px solid currentColor; opacity:.9; white-space:nowrap;}
-.grade-help-bubble kbd{color:#fff; border-color:rgba(255,255,255,.4); background:rgba(255,255,255,.09);}
 .ah-tip kbd{color:var(--ink-soft); border-color:var(--rule); background:var(--paper-2);}
 .grade{
   appearance:none; cursor:pointer; border:1px solid transparent;
@@ -6474,24 +6442,19 @@ button.game-tile .gt-glyph{opacity:.14;}
   .answer.ans-ledger{grid-template-columns:1fr;}
   .ans-side{border-left:0; border-top:1px solid color-mix(in srgb, var(--indigo) 18%, transparent); border-radius:0 0 8px 8px;}
   .grades{grid-template-columns:repeat(2,1fr);}
-  /* Two equal columns: the ? is as wide as the grades above it on the left, Suspend as wide as the ones on the
-     right. When there is something to undo, Undo sits between them and the three share the row in equal thirds. */
-  .grade-wrap{grid-template-columns:1fr 1fr; grid-template-areas:"grades grades" "help suspend"; gap:10px;}
-  .grade-wrap:has(.gb-undo){grid-template-columns:repeat(3,minmax(0,1fr)); grid-template-areas:"grades grades grades" "help undo suspend";}
-  .grade-wrap .grades{grid-area:grades; justify-self:stretch; grid-template-columns:repeat(2,1fr);}
-  .grade-wrap .grade-help{grid-area:help; justify-self:stretch; width:auto; height:auto; min-height:44px; border-radius:9px; align-self:stretch;}
-  .grade-wrap .gb-undo{grid-area:undo; justify-self:stretch; justify-content:center; align-self:stretch; min-height:44px;
+  .grade-wrap{gap:10px;}
+  .grade-wrap .grades{justify-self:stretch; grid-template-columns:repeat(2,1fr);}
+  .grade-wrap .gb-undo{justify-content:center; min-height:44px;
     display:inline-flex; align-items:center; gap:5px; white-space:nowrap;
     border:1px dashed var(--rule); background:var(--card); border-radius:9px; padding:7px 11px; margin:0;
     font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; font-weight:600;
     color:var(--ink-faint);}
   .grade-wrap .gb-undo svg{width:12px; height:12px;}
-  .grade-wrap .suspendbtn{grid-area:suspend; justify-self:stretch; align-self:stretch; justify-content:center; min-height:44px;}
   /* the study bar's copy steps aside while the grade bar carries one, so a card never shows two Undos */
   body.grading .study-shell .undobtn{display:none;}
   .study-shell .undobtn{margin-left:0;}
 
-  /* (The shortcut digits and the ? bubble's key line are hidden across the whole TOUCH range — phone and
+  /* (The shortcut digits are hidden across the whole TOUCH range — phone and
      tablet alike — in the ≤1024px block below this one. They used to be hidden here; a tablet has no
      keyboard either, so the rule had to widen, and it lives in ONE place so the two cannot disagree.) */
 
@@ -6571,7 +6534,7 @@ button.game-tile .gt-glyph{opacity:.14;}
   .wb-tools.on-atlas{right:62px; bottom:calc(var(--tabbar-h) + var(--timebar-h) + 10px);}
   .collection-row{padding:18px 16px; gap:14px;}
   .collection-title{font-size:calc(20px * var(--fs));}
-  .counts{width:100%; margin-left:0; margin-top:4px;}
+  .counts:has(.crit-row){width:100%; margin-left:0;}
   body{--crit-slot:bar;}
   .dp-name{width:120px;}
   .profile{flex-direction:column; text-align:center;}
@@ -6597,11 +6560,7 @@ button.game-tile .gt-glyph{opacity:.14;}
 
 /* ---- NOTHING TOUCH-SIZED NAMES A KEY IT HAS NOT GOT (Aug 2026, on request; widened to tablets Sep 2026,
    on request: "on tablet, ensure the grading buttons don't mention their keyboard shortcuts") ----
-   The digit under each grade and the shortcut line in the ? bubble both describe a keyboard. A phone has
-   none and a tablet has none either, so on both they are furniture explaining a control that cannot be
-   reached: the digits cost the four buttons a line of height each, and the shortcut line costs the bubble
-   a third of its own. They are hidden rather than dropped from the markup, because the same markup is what
-   a desktop reader gets — and there the keys are real and worth saying.
+   Hide the grade shortcuts on phones and tablets.
 
    THE BREAKPOINT IS 1024px, WHICH IS THE SITE'S OWN TABLET LINE — the width `--cp-sheet` already uses to
    decide that the Atlas place panel is a sheet rather than a desktop column, so a tablet is one thing here
@@ -6610,7 +6569,6 @@ button.game-tile .gt-glyph{opacity:.14;}
    decision come to disagree. */
 @media (max-width:1024px){
   .grade .gk{display:none;}
-  .grade-help-bubble .ghb-keys{display:none;}
 }
 
 /* ---- narrow phones: the grade bar in ONE row ----
@@ -6626,7 +6584,7 @@ button.game-tile .gt-glyph{opacity:.14;}
   .gt-sub{font-size:calc(11px * var(--fs)); line-height:1.3; margin-top:3px;}
   .gt-eyebrow{margin-bottom:5px;}
   .grade-wrap .grades{grid-template-columns:repeat(4,1fr); gap:6px;}
-  .grade-wrap{gap:8px 6px;}   /* a 6px column gap makes each half exactly the width of two grades and the gap between them */
+  .grade-wrap{gap:8px;}
   .grade{padding:9px 3px 8px; border-radius:9px;}
   .grade .gl{font-size:calc(10px * var(--fs)); letter-spacing:.02em;}
   .grade .gi{font-size:calc(9px * var(--fs)); margin-top:4px;}
@@ -10253,6 +10211,11 @@ body.night .games-sec .game-tile.done, body.night .games-sec .game-tile.won{
 /* the term box wears the Suggested reading box's template (2026-11-19, on request): `.hb-book` / `.hb-body` / `.hb-next`,
    the picture standing where the book's spine does, at the spine's height */
 .ht-img{width:62px; height:62px; flex:none; object-fit:cover; border-radius:4px 7px 7px 4px; background:var(--paper-2); box-shadow:var(--shadow-md);}
+/* Only desktop shows the reading, term and history boxes. */
+@media (max-width:1024px){
+  .home-two > .home-term, .home-two > .home-reading, .home-box.home-otd{display:none;}
+  .home-two{display:contents;}
+}
 /* a tablet: the same three cells, the middle one a little narrower and the type a step smaller, so 641–1024px holds them */
 @media (min-width:641px) and (max-width:1024px){
   .home-trio{grid-template-columns:1fr 1.2fr 1fr; gap:12px;}
@@ -10345,7 +10308,8 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
 .home-foot .site-ver{margin:0 0 0 auto; font-size:calc(10.5px * var(--fs)); letter-spacing:.14em; text-transform:uppercase;}
 @media (min-width:641px){ .home-foot .home-about{padding-top:0;} }
 .home-foot .home-archive{text-decoration:none;}
-@media (min-width:641px){ .home-foot .home-archive{display:none;} }   /* the phone's alone; wider, the link stays under the grid */
+@media (max-width:1024px){ .games-sec .games-archive-link{display:none;} }
+@media (min-width:1025px){ .home-foot .home-archive{display:none;} }
 /* the middle column is the flexible one (Oct 2026, on request: the gap after the number was too wide) — with
    `auto auto 1fr` the week of dots spanning the first two columns stretched the number's column to fit */
 /* ONE ROW (Oct 2026, on request, with the ribbon cut to the current week): the count and its label, then the
@@ -10520,22 +10484,19 @@ button.home-box:focus-visible{outline:2px solid var(--indigo-bright); outline-of
      title … and replace the four point list by a 2x2 grid of minigame tiles"). The day's four games stood as four
      full-width rows; they are four square-ish tiles now, the icon disc over the name, centred. The chest rail stays as
      the section's top line, and the games archive link moves to the page's foot (.home-archive). */
-  .games-sec .games-head, .games-sec .games-archive-link{display:none;}
+  .games-sec .games-head{display:none;}
   .games-sec .game-grid{grid-template-columns:repeat(2, minmax(0, 1fr));}
   /* the tiles' own look on a phone, theme by theme, is the PHONE GAME TILES block at the end of this file */
-  .home-two{grid-template-columns:1fr;}
   /* THE TODAY / THIS WEEK BOX SITS BETWEEN THE ACTIVE COLLECTIONS AND THE MINIGAMES on a phone (Oct 2026, on request): `.home-two` stops being a box
      of its own so its two children join `.banners`' flex column and `order` can place them — the week box first (order 1, after everything
      at the default 0), then the games, then Continue reading and the foot, which keep their old place at the end. */
-  .home-two{display:contents;}
-  .home-trio{display:none;}   /* the Term of the day stays on a phone too, directly ABOVE Suggested reading since 2026-11-18 (source order in .home-two; below it 2026-11-16) */
+  .home-trio{display:none;}
   .home-two > .home-week{display:flex;}
   .home-two > .home-week{order:1;}
   /* THE MINIGAMES OPEN THE PHONE'S PAGE (2026-12-18, on request): first in `.banners`, so directly under the daily quote and
      above the daily-study banner. The term of the day, Suggested / Continue reading and On this day are not shown on a phone. */
   .games-sec{order:-1;}
   .banners > .rv-week{order:2;}   /* the week ahead: after the week box (it precedes it in the markup) */
-  .home-two > .home-term, .home-two > .home-reading, .home-otd{display:none;}
   .home-foot{order:4;}
   .home-foot{justify-content:center; text-align:center;}
   .home-foot .home-about{text-align:center;}
@@ -12441,6 +12402,7 @@ body[data-theme="spark"]{
   --seal-hi:#FFF6AA; --seal:#FFCD2E; --seal-lo:#FF950A; --seal-mid:#FFB420; --seal-ink:#59340A;
   --sans:"Nunito Sans",system-ui,sans-serif; --serif:"Folio Script Sans","Nunito Sans",system-ui,sans-serif;
   --display:"Folio Script Sans","Sora","Nunito Sans",system-ui,sans-serif; --mono:"Nunito Sans",system-ui,sans-serif;
+  --spark-red:#D92742; --spark-yellow:#FFBF00; --spark-green:#008547; --spark-tile-blue:#1466E1;
   --spark-edge:#D4DFEE; --spark-blue:#1464DE; --spark-depth:#0E45B0;
   --shadow-sm:0 2px 0 var(--spark-edge);
   --shadow-md:0 3px 0 var(--spark-edge), 0 6px 16px #22215A06;
@@ -12507,6 +12469,13 @@ body[data-theme="spark"] .tab[data-route="home"].active .tab-ic path:first-child
   body[data-theme="spark"] .topbar{padding:0 max(3.2vw, (100vw - 1200px) / 2); gap:clamp(20px,3vw,54px);}
   body[data-theme="spark"] .topbar .brand{display:flex;}
   body[data-theme="spark"] .topbar .nav{gap:4px;}
+  body[data-theme="spark"] .topbar .tab[data-route="account"]{padding:6px 10px;}
+  body[data-theme="spark"] .topbar .tab[data-route="account"] .tab-ic{
+    width:32px; height:32px; padding:6px; border-radius:50%; background:var(--indigo-wash); color:var(--indigo);
+  }
+  body[data-theme="spark"] .home-brand{display:none;}
+}
+@media (min-width:1025px){
   body[data-theme="spark"] .topbar .nav.right .tab:not([data-route="account"]){
     justify-content:center; width:42px; padding-inline:0;
   }
@@ -12517,11 +12486,6 @@ body[data-theme="spark"] .tab[data-route="home"].active .tab-ic path:first-child
     top:calc(100% + 6px); right:0; width:auto; height:auto; clip-path:none; pointer-events:none;
     background:var(--ink); color:var(--card); padding:7px 12px; border-radius:10px;
   }
-  body[data-theme="spark"] .topbar .tab[data-route="account"]{padding:6px 10px;}
-  body[data-theme="spark"] .topbar .tab[data-route="account"] .tab-ic{
-    width:32px; height:32px; padding:6px; border-radius:50%; background:var(--indigo-wash); color:var(--indigo);
-  }
-  body[data-theme="spark"] .home-brand{display:none;}
 }
 @media (min-width:641px) and (max-width:1099px){
   body[data-theme="spark"] .topbar{gap:14px; padding-inline:2vw;}
@@ -12529,11 +12493,11 @@ body[data-theme="spark"] .tab[data-route="home"].active .tab-ic path:first-child
   body[data-theme="spark"] .topbar .tab{padding-inline:9px; font-size:calc(12.5px * var(--fs));}
   body[data-theme="spark"] .topbar .tab .tab-label{margin-inline-start:5px;}
   body[data-theme="spark"] .topbar .brand .mark{font-size:calc(22px * var(--fs));}
+}
+@media (min-width:1025px) and (max-width:1099px){
   body[data-theme="spark"] .topbar .tab[data-route="account"] .tab-label{position:absolute; width:1px; height:1px; clip-path:inset(50%);}
 }
 @media (min-width:641px) and (max-width:920px){
-  body[data-theme="spark"] .topbar .tab{flex-direction:column; gap:4px; padding:7px;}
-  body[data-theme="spark"] .topbar .tab .tab-label{font-size:calc(10px * var(--fs)); margin:0;}
   body[data-theme="spark"] .topbar .tab[data-route="account"]{padding:4px;}
   body[data-theme="spark"] .topbar .brand .mark{font-size:calc(19px * var(--fs));}
 }
@@ -12564,7 +12528,7 @@ body[data-theme="spark"] .btn.zh{box-shadow:0 4px 0 color-mix(in srgb,var(--zh) 
 body[data-theme="spark"] .btn:not(:disabled):active{transform:translateY(3px); box-shadow:none;}
 body[data-theme="spark"] :is(.card,.home-box,.streak-ribbon,.set-card,.profile,.auth-card,.acct-panel,.friends-box,.badges-box,.statcard,.yr-fig,
   .mg-card,.ah-card,.oi-panel,.ks-card,.rs-card,.race,.dc-q,.lr-list,.lr-det,.lib-new,.ld-hero,.ld-also,.ls-strip,.ls-desk,.gl-list,.gl-meter,
-  .srch-open,.ds-panel,.studio-settings,.studio-cardlist,.studio-publish,.cdeck-list,.deckprog,.tour-card,.placard,.chest-banner,.study-card){
+  .srch-open,.ds-panel,.studio-settings,.studio-cardlist,.studio-publish,.cdeck-list,.deckprog,.tour-card,.placard,.chest-banner){
   border:2px solid var(--rule); border-radius:20px; box-shadow:var(--shadow-md);
 }
 body[data-theme="spark"] :is(.gloss-box,.wb-panel,.ip-box,.avc-box,.dm-box,.chest-stage,.ach-stage,.ds-empty,.ls-pop,.bw-helpbox,.sd-wrap,
@@ -12613,7 +12577,7 @@ body[data-theme="spark"] .spark-stats .spark-level::before{
 }
 body[data-theme="spark"] .banners{gap:30px;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
-  --sky:#0A42B5; --sky-2:#0860D5; --sky-rose:#FFB4CC; --sky-blue:#85EBFF; --sky-green:#89FFBB;
+  --sky:#0A42B5; --sky-2:var(--daily-blue); --sky-rose:#FFB4CC; --sky-blue:#85EBFF; --sky-green:#89FFBB;
   --wizard:url("spark/greeting.webp"); --scene:url("spark/flight.svg");
   --horizon:linear-gradient(112deg,var(--sky),var(--sky-2) 53%,#30C5FA);
   background:var(--landscape), var(--horizon);
@@ -12623,13 +12587,18 @@ body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
 }
 body[data-theme="spark"]:is(.night,.hc) .page .review-group > #b-review.rv-banner{--sky:#092976; --sky-2:#1244A4;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
-  inset:auto 0 0 auto; width:min(63%,617px); mask:none; opacity:1;
+  inset:auto 0 0 auto; width:min(63%,617px); opacity:1;
 }
 body[data-theme="spark"] .page .rv-banner .body{max-width:54%; flex:auto;}
 body[data-theme="spark"] .page .rv-banner .hero-eyebrow{
   display:flex; align-items:center; gap:8px; margin:0 0 8px; color:#FFF;
-  font-size:calc(11px * var(--fs)); font-weight:800; letter-spacing:.13em;
 }
+body[data-theme="spark"] .page .rv-banner .hero-eyebrow,
+body[data-theme="spark"] .games-sec .games-head{
+  font-family:var(--mono); font-size:calc(11px * var(--fs)); font-weight:800;
+  letter-spacing:.13em; text-transform:uppercase;
+}
+body[data-theme="spark"] .games-sec .games-head{color:var(--ink);}
 body[data-theme="spark"] .hero-eyebrow::before{
   content:""; width:20px; height:20px;
   background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffe255'%3E%3Cpath d='M10 2Q11 12 19 13Q11 14 10 24Q9 14 1 13Q9 12 10 2M19 0Q20 5 24 6Q20 7 19 12Q18 7 14 6Q18 5 19 0'/%3E%3C/svg%3E");
@@ -12662,7 +12631,7 @@ body[data-theme="spark"] .page .rv-banner .meta{gap:10px; justify-content:space-
   body[data-theme="spark"] .page .rv-banner:not(.hero) .rv-stack{margin-top:22px;}
 }
 body[data-theme="spark"] .rv-sec-h{margin:32px 0 14px; letter-spacing:0; text-transform:none;}
-body[data-theme="spark"] :is(.rv-sec-h .rv-sec-l,.games-sec .games-head){
+body[data-theme="spark"] .rv-sec-h .rv-sec-l{
   color:var(--ink); margin:0; font:700 calc(21px * var(--fs))/1.35 var(--display);
   text-transform:none; letter-spacing:-.035em;
 }
@@ -12706,12 +12675,6 @@ body[data-theme="spark"] .spark-sample:active{transform:translateY(2px); box-sha
 
 /* The four daily games retain the tap, hold-to-flip, green completion and gold seal. */
 body[data-theme="spark"] .games-sec{order:0; gap:15px;}
-body[data-theme="spark"] .games-sec .sweep-row{flex:0 1 270px;}
-body[data-theme="spark"] .games-sec .sr-count{
-  font-family:var(--sans); font-size:calc(13px * var(--fs)); letter-spacing:0; font-weight:700; color:var(--ink-quiet); text-transform:none;
-}
-body[data-theme="spark"] .games-sec .sr-steps{gap:5px;}
-body[data-theme="spark"] .games-sec .sr-step{height:10px;}
 /* The same treasure chest runs from the progress bars to the animated reveal. */
 body[data-theme="spark"] .chest-svg{fill:url(#spark-red);}
 body[data-theme="spark"] :is(.lvl-chest,.sweep-chest,.sr-chest){opacity:1;}
@@ -12728,6 +12691,7 @@ body[data-theme="spark"] :is(.sweep-chest,.sr-chest).claimed .chest-svg{
 }
 body[data-theme="spark"] .games-sec .game-grid{grid-template-columns:repeat(4,minmax(0,1fr)); grid-auto-rows:auto; gap:16px;}
 body[data-theme="spark"] .games-sec button.game-tile{
+  --tile-shadow:0 3px 0 #10244526;
   background:var(--card); padding:10px 14px; border:2px solid var(--rule); border-radius:16px;
   min-height:68px; box-shadow:var(--shadow-md);
 }
@@ -12737,10 +12701,10 @@ body[data-theme="spark"] .games-sec button.game-tile .gt-glyph{
 }
 body[data-theme="spark"] .games-sec button.game-tile .gt-glyph svg{width:24px; height:24px; stroke-width:2.3;}
 body[data-theme="spark"] .games-sec button.game-tile .gt-title{
-  font-weight:700; font-size:calc(14px * var(--fs)); letter-spacing:-.025em; color:var(--ink); overflow-wrap:anywhere;
+  font-weight:700; font-size:calc(14px * var(--fs)); letter-spacing:-.025em; color:white; text-shadow:0 1.5px 0 #10244526; overflow-wrap:anywhere;
 }
 body[data-theme="spark"] .games-sec button.game-tile.done{
-  border-color:color-mix(in srgb,var(--gt-accent) 60%,var(--rule)); background:color-mix(in srgb,var(--gt-accent) 10%,var(--card));
+  border-color:color-mix(in srgb,var(--gt-accent) 60%,var(--rule)); background:color-mix(in srgb,var(--game,var(--tile)) 38%,#192C4A);
 }
 body[data-theme="spark"] .games-sec button.game-tile:hover{transform:translateY(-2px); border-color:var(--game,var(--tile));}
 body[data-theme="spark"] .games-sec button.game-tile:active{transform:translateY(2px); box-shadow:none;}
@@ -12832,8 +12796,7 @@ body[data-theme="spark"] .review-group .active-deck.dk-done:has(.dk-prog)::after
   z-index:2; height:100%; background:var(--ink); opacity:.27;
 }
 body[data-theme="spark"] .review-group .active-deck .dk-counts{
-  background:color-mix(in srgb,var(--card) 86%,transparent); border-radius:10px;
-  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 14%,transparent);
+  background-color:inherit; border-radius:10px;
 }
 /* The standard Home track spans the row. Its two widths come from the
    studied and learned counts, with unstudied cards left on plain paper. */
@@ -12850,14 +12813,13 @@ body[data-theme="spark"] .review-group .dk-title{white-space:normal; overflow-wr
 body[data-theme="spark"] .review-group .dk-counts .dkc{font-weight:800;}
 body[data-theme="spark"] .rv-legend{font-size:calc(12px * var(--fs)); letter-spacing:0;}
 body[data-theme="spark"] .study-card{
-  border-radius:24px; box-shadow:0 5px 0 var(--spark-edge),0 14px 28px #20105208;
+  border-radius:20px; box-shadow:0 5px 0 var(--spark-edge),0 14px 28px #20105208;
 }
-body[data-theme="spark"] .study-bar .backbtn{
-  font-weight:700; text-transform:none; letter-spacing:0; border-radius:11px; box-shadow:var(--shadow-sm);
+/* Use Folio's toolbar and question header layout, including its type metrics. */
+body[data-theme="spark"] :is(.study-bar,.study-card .q-head){
+  --mono:var(--folio-mono); --sans:var(--folio-sans);
 }
-body[data-theme="spark"] .study-card .label{letter-spacing:.08em; color:var(--indigo); font-weight:800; opacity:1;}
-body[data-theme="spark"] .card-stars :is(.cs-lbl,.cs-pct){color:var(--ink-quiet); font-weight:700; opacity:1;}
-body[data-theme="spark"] .card-stars .cs-star.on svg{opacity:1; fill:var(--gold);}
+body[data-theme="spark"] .study-card .label:where(:not(.q-head .label)){letter-spacing:.08em; color:var(--indigo); font-weight:800; opacity:1;}
 body[data-theme="spark"] .study-card .blank-input{background:var(--indigo-wash); border-bottom:3px solid var(--indigo); border-radius:6px;}
 body[data-theme="spark"] .study-card .blank-input:focus{outline:2px solid var(--indigo); outline-offset:2px;}
 body[data-theme="spark"] .reveal-cta #reveal-btn{font-size:calc(15px * var(--fs)); padding:16px 30px;}
@@ -12865,16 +12827,17 @@ body[data-theme="spark"] .study-card .answer{border-radius:16px;}
 body[data-theme="spark"] .study-card .answer .val{font-weight:700; letter-spacing:-.03em;}
 body[data-theme="spark"] .study-card .dt-k{opacity:1; font-weight:700; letter-spacing:.04em;}
 body[data-theme="spark"] #gradebar{background:var(--card); border-top:2px solid var(--rule); box-shadow:none;}
-body[data-theme="spark"] .grade.again{--grade:#CA2E55;}
-body[data-theme="spark"] .grade.hard{--grade:#A95900;}
-body[data-theme="spark"] .grade.good{--grade:#008061;}
-body[data-theme="spark"] .grade.easy{--grade:#2761D9;}
+body[data-theme="spark"] .grade.again{--grade:var(--spark-red);}
+body[data-theme="spark"] .grade.hard{--grade:var(--spark-yellow);}
+body[data-theme="spark"] .grade.good{--grade:var(--spark-green);}
+body[data-theme="spark"] .grade.easy{--grade:var(--spark-tile-blue);}
 body[data-theme="spark"] #gradebar .grade{
   border-radius:14px; background:var(--grade); box-shadow:0 4px 0 color-mix(in srgb,var(--grade) 70%,#1F1546);
 }
 body[data-theme="spark"] #gradebar .grade:active{transform:translateY(3px); box-shadow:none;}
 body[data-theme="spark"] .grade .gl{font-weight:800; letter-spacing:0; text-transform:none;}
-body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
+body[data-theme="spark"] #gradebar .grade.hard{color:#1F1546;}
+body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
 
 @media (min-width:641px){
   body[data-theme="spark"] .banners > .home-week{display:none;}
@@ -12900,9 +12863,11 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   body[data-theme="spark"] .spark-chip{padding:6px;}
   body[data-theme="spark"] .page .rv-banner .body{max-width:64%;}
 }
-@media (min-width:641px) and (max-width:980px){
+@media (min-width:641px) and (max-width:1024px){
+  /* Keep the wizard centred in the space beside the counts. Crop the outer scenery. */
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
-    width:53%; mask-image:linear-gradient(to right,transparent 29%,black 37%);
+    width:min(80%,617px); right:clamp(20%,50% - 220px,26%); transform:translateX(45%);
+    mask-image:linear-gradient(83deg,transparent 23%,rgb(0 0 0 / .08) 33%,black 42%);
   }
 }
 @media (max-width:640px){
@@ -12946,7 +12911,6 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   }
   body[data-theme="spark"] .page .rv-banner .rv-stack::before{
     bottom:100%; width:min(54%,200px);
-    mask-image:linear-gradient(to right,transparent 24%,black 40%);
   }
   body[data-theme="spark"] .page .rv-banner .stat b{font-size:calc(17px * var(--fs));}
   body[data-theme="spark"] .page .rv-banner .stat span{font-size:calc(9px * var(--fs)); letter-spacing:.06em;}
@@ -12955,7 +12919,7 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   body[data-theme="spark"] .rv-sec-h{margin:24px 0 12px; gap:6px;}
   body[data-theme="spark"] .review-group .active-deck{gap:6px; padding-right:6px;}
   body[data-theme="spark"] .review-group .active-deck .dk-counts{grid-template-columns:repeat(3,25px); gap:2px;}
-  body[data-theme="spark"] :is(.rv-sec-h .rv-sec-l,.games-sec .games-head){font-size:calc(18px * var(--fs));}
+  body[data-theme="spark"] .rv-sec-h .rv-sec-l{font-size:calc(18px * var(--fs));}
   body[data-theme="spark"] .spark-all{font-size:calc(13px * var(--fs)); gap:4px; padding-right:0;}
   body[data-theme="spark"] .spark-samples{grid-template-columns:minmax(0,1fr); gap:10px;}
   body[data-theme="spark"] .spark-sample{grid-template-columns:30% 1fr auto; border-radius:15px; box-shadow:var(--shadow-sm);}
@@ -12971,15 +12935,10 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   body[data-theme="spark"] .games-sec button.game-tile .gt-glyph{width:34px; height:34px; border-radius:10px;}
   body[data-theme="spark"] .games-sec button.game-tile .gt-glyph svg{width:21px; height:21px;}
   body[data-theme="spark"] .games-sec button.game-tile .gt-title{font-size:calc(13px * var(--fs));}
-  body[data-theme="spark"] .games-sec .sweep-row{flex:1 1 130px; max-width:225px; gap:6px;}
-  body[data-theme="spark"] .games-sec .sr-steps{gap:3px;}
-  body[data-theme="spark"] .games-sec .sr-step{height:7px;}
   body[data-theme="spark"] .page .collection-group > .group-head{padding-block:9px;}
   body[data-theme="spark"] .page .collection .collection-row > .collection-deco{border:0; background:var(--coll-bg,var(--indigo));}
   body[data-theme="spark"] .coll-tabrow{align-items:flex-start; margin-bottom:15px;}
   body[data-theme="spark"] .page :is(.coll-tab,.coll-dense,.collection-try){padding:7px 9px; font-size:calc(11px * var(--fs));}
-  body[data-theme="spark"] .study-bar{gap:12px 8px; margin-bottom:15px;}
-  body[data-theme="spark"] .study-bar .counts{width:auto; margin:0 0 0 auto;}
   body[data-theme="spark"] .grade .gl{font-size:calc(12px * var(--fs));}
   body[data-theme="spark"] .grade .gi{font-size:calc(10px * var(--fs));}
   body[data-theme="spark"].grading .wb-tools{bottom:calc(138px + env(safe-area-inset-bottom));}
@@ -13064,20 +13023,16 @@ body[data-theme="spark"] .spark-bubble .lvl-chest-n{
 }
 body[data-theme="spark"] .review-group .active-deck .dk-ic{background:none; box-shadow:none; width:28px; height:32px;}
 body[data-theme="spark"] .review-group .active-deck .dk-ic svg{stroke-width:1.9;}
-body[data-theme="spark"] .games-sec .game-tile.g-findit{--game:#008547;}
-body[data-theme="spark"] .games-sec .game-tile.g-thread{--game:#1466E1;}
-body[data-theme="spark"] .games-sec .game-tile.g-howfar{--game:#D92742;}
-body[data-theme="spark"] .games-sec .game-tile.g-pie{--game:#FFBF00; --symbol:#BF7100;}
+body[data-theme="spark"] .games-sec .game-tile.g-findit{--game:var(--spark-green);}
+body[data-theme="spark"] .games-sec .game-tile.g-thread{--game:var(--spark-tile-blue);}
+body[data-theme="spark"] .games-sec .game-tile.g-howfar{--game:var(--spark-red);}
+body[data-theme="spark"] .games-sec .game-tile.g-pie{--game:var(--spark-yellow); --symbol:#BF7100;}
 body[data-theme="spark"] .games-sec button.game-tile:not(.done,.gt-flipped){
   background:radial-gradient(circle at 96% 120%,#ffffff20 0 29%,transparent 29.5%),
     radial-gradient(circle at 10% -40%,#ffffff14 0 36%,transparent 36.5%),var(--game,var(--tile));
   border-color:transparent; box-shadow:0 5px 0 color-mix(in srgb,var(--game,var(--tile)) 74%,#0B1C3C);
 }
-body[data-theme="spark"] .games-sec button.game-tile:not(.done) .gt-title{color:white;}
-body[data-theme="spark"] .games-sec button.game-tile.g-pie:not(.done) .gt-title{
-  text-shadow:0 1px 2px #884800,0 0 4px #A35400;
-}
-body[data-theme="spark"] .games-sec button.game-tile:not(.done) .gt-glyph{color:var(--symbol,var(--game,var(--tile))); background:white; box-shadow:0 3px 0 #10244526;}
+body[data-theme="spark"] .games-sec button.game-tile:not(.done) .gt-glyph{color:var(--symbol,var(--game,var(--tile))); background:white; box-shadow:var(--tile-shadow);}
 body[data-theme="spark"] .home-trio .ht-cell:nth-child(odd),body[data-theme="spark"] .home-term{background:var(--meadow);}
 body[data-theme="spark"] .home-trio .ht-cell:nth-child(even),body[data-theme="spark"] .home-reading{background:var(--ice);}
 body[data-theme="spark"] .home-otd{border-top:6px solid #FF7648;}
@@ -13098,6 +13053,9 @@ body[data-theme="spark"] #b-review::before, body[data-theme="spark"] .rv-stack::
      phone, crop the far edge of the view without enlarging the page. */
   content:""; position:absolute; right:0; bottom:0; pointer-events:none;
   aspect-ratio:var(--scene-width)/216;
+  /* Blend the foothills farther left than the sky above the text.
+     Keep the fade inside the scenery to preserve the wizard's colours. */
+  mask-image:linear-gradient(75deg,transparent 4%,rgb(0 0 0 / .15) 13%,rgb(0 0 0 / .85) 28%,black 37%);
   background:var(--wizard) left calc(100% * 194 / (var(--scene-width) - 181)) bottom 49%
       / calc(100% * 181 / var(--scene-width)) auto no-repeat,
     var(--scene) left bottom / auto 100% no-repeat;
@@ -13275,28 +13233,22 @@ body[data-theme="spark"] .auth-card .auth-tabs{background:var(--ice); padding:8p
 body[data-theme="spark"] .auth-card .auth-tab{border:0; font-weight:800; letter-spacing:0; border-radius:11px; text-transform:none;}
 body[data-theme="spark"] .auth-card .auth-tab.active{background:var(--spark-blue); color:white;}
 
-/* A single study toolbar above the question and a separate mint answer panel. */
-body[data-theme="spark"] .study-shell{max-width:820px;}
-body[data-theme="spark"] .study-bar{
-  padding:14px; border-radius:19px; background:linear-gradient(110deg,#123CA4,#1683E3); gap:10px;
-  box-shadow:0 4px 0 #143F8B; margin-bottom:24px;
-}
-body[data-theme="spark"] .study-shell .study-where{order:-2; flex:1 1 145px; color:white; font:700 calc(16px * var(--fs))/1.4 var(--display); text-transform:none; letter-spacing:-.02em;}
-body[data-theme="spark"] .study-bar .counts{order:1; background:var(--card); padding:8px 14px; border-radius:30px;}
-body[data-theme="spark"] .study-bar .backbtn{box-shadow:0 3px 0 #28134277;}
-@media(max-width:849px){
-  body[data-theme="spark"] .study-shell .study-where{flex-basis:65%;}
-  body[data-theme="spark"] .study-bar .counts{order:-1;}
-}
 body[data-theme="spark"] .study-card{border-color:color-mix(in srgb,var(--indigo) 31%,var(--card));}
-body[data-theme="spark"] .study-card .q-head{
-  padding:10px 14px; border-radius:13px; margin-bottom:18px; background:var(--ice);
-}
 body[data-theme="spark"] .study-card .question{font-size:calc(20px * var(--fs)); line-height:1.55;}
-body[data-theme="spark"] .study-card .answer{background:var(--meadow);}
-body[data-theme="spark"] .study-card .answer-main{background:transparent;}
-body[data-theme="spark"] .study-card .answer :is(.label,.dt-k){color:var(--fern);}
-body[data-theme="spark"] .study-card .answer .ans-side{background:color-mix(in srgb,var(--meadow) 56%,var(--card));}
+/* Keep Folio's text colors and card base under the blue tint. */
+body[data-theme="spark"] .study-card .answer{
+  --indigo:var(--folio-indigo); --indigo-wash:var(--folio-indigo-wash);
+  --card:var(--folio-card); --ink-soft:var(--folio-ink-soft);
+}
+body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
+body[data-theme="spark"] .study-card .ans-side{background:#00000014;}
+body[data-theme="spark"] .study-card .card-quote{
+  background:linear-gradient(to left,var(--ice),transparent); border-inline-start-color:var(--ocean);
+}
+body.night .study-card .answer{
+  --zh:#FFD4DE; --indigo:#D1E6FF; --ink-soft:#E0ECFF; --ink-faint:#D1E6FF;
+}
+body[data-theme="spark"] .study-card .answer{--zh:inherit;}
 body[data-theme="spark"] .reveal-cta #reveal-btn{
   width:min(100%,380px); background:var(--mint); border:0; color:#103C32; box-shadow:0 5px 0 #16AD74;
 }
@@ -13308,10 +13260,11 @@ body[data-theme="spark"] .th-dot:not(.gone){background:var(--leaf);}
 @media(max-width:640px){
   body[data-theme="spark"] #b-review, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){--scene-width:450;}
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)){
-    padding:17px min(39%,180px) 18px 17px; min-height:clamp(128px,36vw,162px); text-align:left; border-radius:19px;
+    padding:17px min(45%,224px) 18px 17px; min-height:clamp(128px,36vw,162px); text-align:left; border-radius:19px;
   }
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{
-    width:min(64%,318px); mask-image:linear-gradient(to right,transparent 32%,black 45%);
+    width:min(64%,318px);
+    mask-image:linear-gradient(75deg,transparent 14%,rgb(0 0 0 / .15) 23%,rgb(0 0 0 / .85) 35%,black 43%);
   }
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) h1{font-size:calc(24px * var(--fs)); letter-spacing:-.04em;}
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) p{font-size:calc(13px * var(--fs));}
@@ -13329,10 +13282,6 @@ body[data-theme="spark"] .th-dot:not(.gone){background:var(--leaf);}
   body[data-theme="spark"] .ln-list{gap:10px;}
   body[data-theme="spark"] .ln-book{padding:12px 7px 12px 16px;}
   body[data-theme="spark"] .ln-book .ln-t{font-size:calc(14px * var(--fs));}
-  body[data-theme="spark"] .study-shell .study-bar{gap:10px 6px; padding:12px;}
-  body[data-theme="spark"] .study-bar .backbtn{padding:9px; gap:4px;}
-  body[data-theme="spark"] .study-shell .study-where{font-size:calc(14px * var(--fs)); flex-basis:46%;}
-  body[data-theme="spark"] .study-card .q-head{padding:8px; gap:4px;}
   body[data-theme="spark"] .study-card .question{font-size:calc(17px * var(--fs));}
 }
 @media(max-width:379px){
