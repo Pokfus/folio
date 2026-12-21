@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a144051bdb836e8d","counts":{"terms":1816,"points":1580,"countries":236,"windows":2915,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7682acfd51fd11e3","counts":{"terms":1818,"points":1582,"countries":236,"windows":2917,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -644,6 +644,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a144051bdb836e8d","counts":
 "Indianapolis":"city:1159149289",
 "Indo-Gangetic_Plain":"reg:1159104223",
 "Indonesia":"adm0:idn",
+"Inebu-hedj":"pl:q5715",
 "Ingushetia":"adm1:rus:ru-in",
 "Inner_Mongolia":"adm1:chn:cn-nm",
 "Inner_Niger_Delta":"pl:q1426627",
@@ -1622,6 +1623,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a144051bdb836e8d","counts":
 "Tokushima_(city)":"city:1159130271",
 "Tokyo":"city:1159151609",
 "Tomakomai":"city:1159141281",
+"Tomb_U-j":"pl:q853955",
 "Tomb_of_Aegisthus":"pl:q16611485",
 "Tomb_of_Clytemnestra":"pl:q16831618",
 "Tomsk":"city:1159150685",
@@ -2839,6 +2841,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a144051bdb836e8d","counts":
 "Indo-Greek_Kingdom":[72,32.323,"polity","pol:indo_greeks",-126,4.35,60.874,26.644,79.424,37.255],
 "Indonesia":[101.89,-0.95,"country","adm0:idn",0,2.13,95.01,-10.92,127.26,5.91],
 "Indus_River":[67.431,23.994,"coord",0,0,0],
+"Inebu-hedj":[31.251,29.845,"site",0,0,0],
 "Ingushetia":[44.847,43.366,"admin1","adm1:rus:ru-in",0,40,44.498,42.61,45.18,43.619],
 "Inner_Mongolia":[111.623,41.594,"admin1","adm1:chn:cn-nm",0,3.38,97.191,37.39,126.056,53.324],
 "Inner_Niger_Delta":[-4.5,14.617,"region",0,0,0],
@@ -4419,6 +4422,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a144051bdb836e8d","counts":
 "Tolbachik":[160.326,55.831,"coord",0,0,0],
 "Tomakomai":[141.55,42.65,"town",0,0,0],
 "Tomb_100":[32.779,25.097,"coord",0,0,0],
+"Tomb_U-j":[31.908,26.175,"site",0,0,0],
 "Tomb_of_Aegisthus":[22.756,37.731,"site",0,0,0],
 "Tomb_of_Alexander_the_Great":[29.893,31.198,"coord",0,0,0],
 "Tomb_of_Amenhotep_II":[32.61,25.721,"coord",0,0,0],
