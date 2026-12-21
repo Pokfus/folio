@@ -69,6 +69,8 @@ Filled batch by batch, from the source each row names.
 | Levallois spread / Mousterian | c. 400,000 – 200,000 / c. 300,000 – 40,000 years ago | `wh-036`, `wh-037` |
 | Mousterian's end at Le Moustier and across Europe | 41,030 – 39,260 cal BP | Higham et al. 2014 (`wh-037`) |
 | Denisovans diverged / oldest remains | more than 390,000 / c. 200,000 years ago | `wh-038` |
+| Denisovan / Neanderthal DNA in the living | 2 – 6% in Melanesians (Reich 2010: 4 – 6%; Vernot 2016: 1.9 – 3.4%) / about 1 – 2% outside Africa (Iasi et al. 2024; the 1 – 4% of 2010 is superseded) | `wh-038`, `wh-035` |
+| Schöningen spears | c. 200,000 years ago, Neanderthal times — not *H. heidelbergensis* | Hutson et al. 2025 (`wh-034`) |
 | Homo floresiensis skeletons / tools | c. 100,000 – 60,000 / c. 190,000 – 50,000 years ago | Sutikna et al. 2016 (`wh-040`) |
 | Homo naledi (Dinaledi fossils) | 335,000 – 236,000 years ago | `wh-041` |
 | Homo sapiens, oldest fossils (Jebel Irhoud) | c. 315,000 years ago; the species "c. 300,000 years ago" | Hublin et al. 2017 (`wh-042`, `wh-043`) |
