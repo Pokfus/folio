@@ -121,7 +121,7 @@ Filled batch by batch, from the source each row names.
 | Madjedbebe first occupied | c. 65,000 years ago (disputed) | `wh-093` |
 | Lake Mungo burials | c. 40,000 years ago | `wh-094` |
 | Europe: first arrivals / farmers / steppe migration | more than 45,000 / c. 8,500 (Germany, Hungary, Spain by 8,000 – 7,000) / c. 4,500 years ago | `wh-095` |
-| Mal'ta camps | c. 26,500 – 24,500 years ago | Shichi et al. 2023 (`wh-096`) |
+| Mal'ta camp, peak of its dates | c. 26,000 – 25,000 years ago (boy buried c. 24,000) | Shichi et al. 2023 (`wh-096`) |
 | last Bering land bridge | c. 35,700 – 11,000 BP | Hoffecker (`wh-097`) |
 | Americas: split from Asia / White Sands footprints / Clovis | c. 36,000 – 24,000 BP / c. 23,000 – 21,000 BP / 13,050 – 12,750 BP | `wh-098`, `wh-100` |
 | Monte Verde main layer | c. 14,500 BP (challenged 2026) | `wh-099` |
@@ -996,11 +996,11 @@ wh-092: 50,000; 65,000; 9,000
 wh-093: 65,000; 1973; 1989; 2012; 2015
 wh-094: 40,000; 1968; 1974
 wh-095: 45,000; 40,000; 8,500; 4,500
-wh-096: 26,500; 24,500; 24,000
+wh-096: 26,000; 25,000; 24,000
 wh-097: 35,700; 11,000; 33,000; 1937
 wh-098: 36,000; 24,000; 23,000; 21,000; 13,050; 12,750
 wh-099: 14,500; 1997
-wh-100: 14,000; 13,050; 12,750; 9000; 8000
+wh-100: 14,000; 23,000; 13,050; 12,750; 9000; 8000
 wh-101: 13,050; 12,750
 wh-102: 13,050; 12,750
 wh-103: 12,845; 12,255
