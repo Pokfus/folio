@@ -97,7 +97,7 @@ Filled batch by batch, from the source each row names.
 | oldest shell beads (Bizmoune) | c. 142,000 years ago | `wh-062` |
 | burials: Qafzeh / Panga ya Saidi / Sunghir | c. 100,000 / c. 78,300 / c. 34,000 years ago | `wh-063` |
 | Toba eruption | c. 74,000 years ago | `wh-064` |
-| Neanderthals disappear (Europe) | c. 41,000 – 39,000 BP | Higham et al. 2014 (`wh-065`; also `wh-037`, `wh-048`) |
+| Neanderthals disappear (Europe) | c. 41,000 – 39,000 BP; overlap 2,600 – 5,400 years, perhaps longer (modern humans in north-western Europe from c. 47,000) | Higham et al. 2014; Bossoms Mesa et al. 2026 (`wh-065`; also `wh-037`, `wh-048`) |
 | Châtelperronian / Aurignacian / Gravettian | c. 44,000 – 40,000 BP / c. 42,000 – 33,000 BP / c. 34,000 – 24,000 years ago | `wh-066`, `wh-067`, `wh-070` |
 | Cro-Magnon burials | c. 32,000 – 31,000 years ago (early Gravettian) | `wh-068` |
 | Lion-man carved | c. 40,000 – 35,000 years ago | Museum Ulm (`wh-069`) |
@@ -963,7 +963,7 @@ wh-058: 100,000; 77,000; 75,000; 73,000
 wh-059: 64,800; 59,500
 wh-060: 145,000; 30,000
 wh-061: 300,000; 50,000; 40,000
-wh-062: 142,000; 120,000; 74,000
+wh-062: 142,000; 120,000; 92,000; 74,000
 wh-063: 100,000; 78,300; 34,000
 wh-064: 74,000; 1998
 wh-065: 40,000
