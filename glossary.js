@@ -3222,7 +3222,6 @@ window.GLOSSARY = {
 "California_genocide": "",
 "Carlisle_Indian_Industrial_School": "",
 "Dawes_Act": "",
-"End_of_treaty-making": "",
 "Indian_Territory": "",
 "Indian_agent": "",
 "Indian_boarding_school": "",
@@ -16537,7 +16536,8 @@ window.GLOSSARY = {
 "Algonquian_peoples": "",
 "Pre-Columbian_era": "",
 "Indigenous_peoples_of_the_Pacific_Northwest_Coast": "",
-"Indigenous_peoples_of_California": ""
+"Indigenous_peoples_of_California": "",
+"Indian_Appropriations_Act_of_1871": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -18008,7 +18008,6 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "California_genocide": "1846 – 1873",
 "Carlisle_Indian_Industrial_School": "1879 – 1918",
 "Dawes_Act": "8 February 1887",
-"End_of_treaty-making": "1871",
 "Indian_Territory": "1834 – 1907",
 "Indian_agent": "1791 – 1908",
 "Indian_boarding_school": "1819 – 1969",
@@ -24318,7 +24317,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Minos_Kalokairinos": "1843 – 1907",
 "Monks_Mound": "c. 1050 – 1150 CE",
 "Indigenous_peoples_of_California": "over 13,000 years ago – today",
-"Plains_horse_culture": "c. 1650 – 1883"
+"Plains_horse_culture": "c. 1650 – 1883",
+"Indian_Appropriations_Act_of_1871": "3 March 1871"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -26272,7 +26272,6 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Allotment": ["allotment policy"],
 "Carlisle_Indian_Industrial_School": ["Carlisle Indian School"],
 "Dawes_Act": ["General Allotment Act","Dawes Severalty Act"],
-"End_of_treaty-making": ["Indian Appropriations Act of 1871"],
 "Indian_agent": ["Indian agents"],
 "Indian_boarding_school": ["Indian boarding schools","American Indian boarding school"],
 "Indian_reservation": ["reservation","Indian reservations"],
@@ -35715,7 +35714,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ghost_Dance": ["Ghost Dance religion","Ghost Dance movement"],
 "Wounded_Knee_Massacre": ["Massacre at Wounded Knee","Battle of Wounded Knee"],
 "Choctaw_code_talkers": ["Choctaw Code Talkers","Choctaw code talker"],
-"Indian_Citizenship_Act": ["Snyder Act","Indian Citizenship Act of 1924"]
+"Indian_Citizenship_Act": ["Snyder Act","Indian Citizenship Act of 1924"],
+"Indian_Appropriations_Act_of_1871": ["end of treaty-making"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -39300,7 +39300,6 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "California_genocide": ["event","history","north america","genocide"],
 "Carlisle_Indian_Industrial_School": ["institution","history","north america","education"],
 "Dawes_Act": ["text","history","north america","law"],
-"End_of_treaty-making": ["event","history","north america","law"],
 "Indian_Territory": ["place","history","north america","geography"],
 "Indian_agent": ["title","history","north america","institution"],
 "Indian_boarding_school": ["institution","history","north america","education"],
@@ -52615,7 +52614,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Algonquian_peoples": ["people","north america","united states","history"],
 "Pre-Columbian_era": ["era","concept","north america","history"],
 "Indigenous_peoples_of_the_Pacific_Northwest_Coast": ["people","north america","history"],
-"Indigenous_peoples_of_California": ["people","north america","history"]
+"Indigenous_peoples_of_California": ["people","north america","history"],
+"Indian_Appropriations_Act_of_1871": ["event","history","north america","law"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
