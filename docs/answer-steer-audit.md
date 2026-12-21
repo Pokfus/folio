@@ -191,13 +191,13 @@ session), and none of the cards carries one. Two existing glossary dates now dis
 Steered off World History, Greece, Rome and Visual Art cards, from the "already taken" lists in
 `docs/egypt-card-plan.md`. Format: id, plan subject → current answer (the card that caused it).
 
-- eg-001 Ancient Egypt → Kemet (wh-201)
-- eg-012 Palaeolithic → Wadi Kubbaniya (wh-046)
-- eg-014 Saharan rock art → Gilf Kebir (wh-152)
-- eg-015 Nabta Playa → Gebel Ramlah (wh-154)
-- eg-016 African cattle pastoralism → Bir Kiseiba (wh-153)
-- eg-017 Neolithic → El Omari (wh-111)
-- eg-021 emmer → barley (wh-202)
+- eg-001 Ancient Egypt → Kemet (wh-201) — **rewritten to Ancient Egypt, Dec 2026** (`docs/full-audits/eg-001-100.md`)
+- eg-012 Palaeolithic → Wadi Kubbaniya (wh-046) — **rewritten to Palaeolithic, Dec 2026** (`docs/full-audits/eg-001-100.md`)
+- eg-014 Saharan rock art → Gilf Kebir (wh-152) — **rewritten to Saharan rock art, Dec 2026** (`docs/full-audits/eg-001-100.md`)
+- eg-015 Nabta Playa → Gebel Ramlah (wh-154) — **rewritten to Nabta Playa, Dec 2026** (`docs/full-audits/eg-001-100.md`)
+- eg-016 African cattle pastoralism → Bir Kiseiba (wh-153) — **rewritten to African cattle pastoralism, Dec 2026** (`docs/full-audits/eg-001-100.md`)
+- eg-017 Neolithic → El Omari (wh-111) — **rewritten to Neolithic, Dec 2026** (`docs/full-audits/eg-001-100.md`)
+- eg-021 emmer → barley (wh-202) — kept: `eg-873` answers emmer in the same collection
 - eg-028 Naqada culture → Naqada expansion (wh-203)
 - eg-046 Egyptian hieroglyphs → Tomb U-j (wh-206) — one of, with eg-892 Ptolemaic hieroglyphs
 - eg-052 unification → Menes (wh-205)

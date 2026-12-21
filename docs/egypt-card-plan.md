@@ -58,7 +58,16 @@ order rather than a claim about dates.
 A line is a subject to research, and three of the first ten turned out to want a different answer term.
 Each was changed here in the same commit as the card that changed it.
 
-**`eg-001` Ancient Egypt → Kemet, the Black Land.** `Ancient_Egypt` has been a cited glossary term since
+**The full audit of Dec 2026 took the famous term back** (an answer is unique within its collection only, `docs/answer-steer-audit.md`):
+`eg-001` is now *Ancient Egypt*;
+`eg-012` is now *The Palaeolithic in Egypt*;
+`eg-014` is now *Saharan rock art*;
+`eg-015` is now *Nabta Playa*;
+`eg-016` is now *African cattle pastoralism*;
+`eg-017` is now *The Neolithic in Egypt*. The older notes below record why each was once steered away.
+`eg-021` stays *Barley*, because `eg-873` teaches emmer.
+
+**`eg-001` Ancient Egypt → Kemet, the Black Land (taken back, above).** `Ancient_Egypt` has been a cited glossary term since
 Phase 3 of the citation pass and `wh-201` already cards it at survey altitude, so the line had no term of
 its own left to teach. **Kemet** is the word the Egyptians used for their own country, and it sets up the
 Black Land / Red Land frame the whole deck rests on — which is the `ww2-133` reason: a line named after
@@ -624,7 +633,7 @@ safe.
 
 ### The Nile before the pharaohs — `eg-prehistory`
 
-    eg-001  Kemet, the Black Land
+    eg-001  Ancient Egypt
     eg-002  The Nile
     eg-003  The Nile flood
     eg-004  Upper and Lower Egypt
@@ -635,12 +644,12 @@ safe.
     eg-009  Kharga Oasis and the oasis chain
     eg-010  The African Humid Period
     eg-011  The Sahara
-    eg-012  Wadi Kubbaniya
+    eg-012  The Palaeolithic in Egypt
     eg-013  Nazlet Khater
-    eg-014  The Gilf Kebir
-    eg-015  Gebel Ramlah
-    eg-016  Bir Kiseiba
-    eg-017  El Omari
+    eg-014  Saharan rock art
+    eg-015  Nabta Playa
+    eg-016  African cattle pastoralism
+    eg-017  The Neolithic in Egypt
     eg-018  Faiyum A culture
     eg-019  Merimde Beni Salama
     eg-020  Kom K and Kom W

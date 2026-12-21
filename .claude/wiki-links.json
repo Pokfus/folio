@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-21T14:28Z",
+ "generated": "2026-12-21T22:37Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 10507,
   "redirect-broader": 973,
-  "redirect-variant": 561,
+  "redirect-variant": 562,
   "section-redirect": 207,
   "none": 1217,
   "disambig-resolved": 118,
-  "disambiguation": 135,
+  "disambiguation": 134,
   "list-page": 5,
   "search-match": 11,
   "no-article": 8
@@ -31227,17 +31227,11 @@
    "status": "ok"
   },
   "eg-001": {
-   "answer": "Kemet",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Kemet",
-   "suggestions": [
-    "Sons of Kemet",
-    "Km and Km.t (Kemet) (hieroglyphs)",
-    "KEMET Corporation"
-   ]
+   "answer": "Ancient Egypt",
+   "title": "Ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-002": {
    "answer": "Nile",
@@ -31248,11 +31242,12 @@
   },
   "eg-003": {
    "answer": "inundation",
-   "title": "Flood",
-   "url": "https://en.wikipedia.org/wiki/Flood",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Inundation"
+   "title": "Flooding of the Nile",
+   "url": "https://en.wikipedia.org/wiki/Flooding_of_the_Nile",
+   "via": "manual",
+   "status": "ok",
+   "from": "Inundation",
+   "manual": true
   },
   "eg-004": {
    "answer": "Two Lands",
@@ -41569,11 +41564,12 @@
    "status": "ok"
   },
   "eg-012": {
-   "answer": "Wadi Kubbaniya",
-   "title": "Wadi Kubbaniya",
-   "url": "https://en.wikipedia.org/wiki/Wadi_Kubbaniya",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Palaeolithic",
+   "title": "Paleolithic",
+   "url": "https://en.wikipedia.org/wiki/Paleolithic",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Palaeolithic"
   },
   "eg-013": {
    "answer": "Nazlet Khater",
@@ -41583,39 +41579,39 @@
    "status": "ok"
   },
   "eg-014": {
-   "answer": "Gilf Kebir",
-   "title": "Gilf Kebir",
-   "url": "https://en.wikipedia.org/wiki/Gilf_Kebir",
+   "answer": "Saharan rock art",
+   "title": "Saharan rock art",
+   "url": "https://en.wikipedia.org/wiki/Saharan_rock_art",
    "via": "glossary",
    "status": "ok"
   },
   "eg-015": {
-   "answer": "Gebel Ramlah",
-   "title": "Gebel Ramlah",
-   "url": "https://en.wikipedia.org/wiki/Gebel_Ramlah",
+   "answer": "Nabta Playa",
+   "title": "Nabta Playa",
+   "url": "https://en.wikipedia.org/wiki/Nabta_Playa",
    "via": "glossary",
    "status": "ok"
   },
   "eg-016": {
-   "answer": "Bir Kiseiba",
-   "title": "Bir Kiseiba",
-   "url": "https://en.wikipedia.org/wiki/Bir_Kiseiba",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-017": {
-   "answer": "El Omari",
+   "answer": "African cattle pastoralism",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Prehistoric Egypt",
-    "Mohamed Atta",
-    "Al-Omari",
-    "Safia El Emari",
-    "Al-Omari Grand Mosque"
+    "Pastoral period",
+    "Sanga cattle",
+    "Ancient Egyptian race controversy",
+    "Zebu",
+    "Nomadic pastoralism"
    ]
+  },
+  "eg-017": {
+   "answer": "Neolithic",
+   "title": "Neolithic",
+   "url": "https://en.wikipedia.org/wiki/Neolithic",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-018": {
    "answer": "Faiyum A culture",

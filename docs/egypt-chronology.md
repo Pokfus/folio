@@ -215,12 +215,13 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | event | the collection says | source |
 |---|---|---|
 | the African humid period (palaeoclimate, not the conventional chronology) | c. 14,500 – 5,000 BP | Peeters and others 2026 (`eg-010`); agrees with `wh-151` |
-| Wadi Kubbaniya: the Kubbaniyan occupation / the latest radiocarbon results (WK26, uncalibrated) | c. 21,000 – 17,000 BP / 13,553 – 13,100 BP | Gambier 1992; Banks and others 2015 (`eg-012`) |
-| Nazlet Khater: the mining, weighted radiocarbon means (uncalibrated) | c. 33,370 – 31,980 BP | Vermeersch 1997 (`eg-013`) |
-| the Gilf Kebir: occupation / the Wadi Sora style / the herd paintings (Riemer's Gilf A–C, calibrated) | c. 8500 – 3500 BCE / c. 6500 – 4400 BCE / c. 4400 – 3500 BCE | Riemer 2013 (`eg-014`) |
-| Gebel Ramlah: the cemeteries | c. 4500 – 4300 BCE | Kabaciński and others 2020 (`eg-015`) |
-| Bir Kiseiba: the first camps (the El Adam phase, calibrated) | c. 8600 – 7800 BCE | Brass 2013 (`eg-016`) |
-| El Omari | c. 4600 – 4400 BCE | Köhler 2011 (`eg-017`); Dachy 2014's 4800 – 4500 BCE in prose |
+| the Palaeolithic in Egypt: first stone tools / the Taramsa child / the end | c. 500,000 years ago / c. 55,000 years ago / c. 10,000 years ago | Köhler 2011; Vermeersch and others 1998; Olszewski and others 2001 (`eg-012`) |
+| Nazlet Khater: the mining (uncalibrated) / the grave, by tooth enamel | c. 33,000 BP / c. 38,000 years ago, ± 6,000 | Vermeersch and others 1984; López-Rey and others 2025 (`eg-013`) |
+| Saharan rock art at the Gilf Kebir: the hunters' (Wadi Sura) style / the herd paintings (Riemer's Gilf B–C, calibrated) | c. 6500 – 4400 BCE / c. 4400 – 3500 BCE | Riemer 2013 (`eg-014`) |
+| Nabta Playa: the occupation / the first cattle mound | c. 8600 – 3300 BCE / c. 5400 BCE | Brass 2007 (`eg-015`) |
+| African cattle pastoralism: the disputed bones of Nabta Playa and Bir Kiseiba (the El Adam phase, calibrated) / clearly tame cattle | c. 8600 – 7800 BCE / c. 6100 – 5400 BCE | Brass 2013; Linseele and others 2014 (`eg-016`) |
+| the Neolithic in Egypt: the Faiyum's first herders / Merimde / the end | c. 5400 BCE / c. 5000 BCE / c. 4000 BCE | Köhler 2011 (`eg-017`) |
+| El Omari | c. 4600 – 4400 BCE | Köhler 2011 (`eg-017`, in prose); Dachy 2014's 4800 – 4500 BCE in prose |
 | the Faiyum A culture | c. 5400 – 4400 BCE | Köhler 2011, after Hendrickx (`eg-018`) |
 | Merimde Beni Salama | c. 5000 – 4100 BCE | Tristant 2017 (`eg-019`) |
 | Kom K and Kom W | c. 4850 – 4250 BCE | Linseele and others 2014 (`eg-020`) |
@@ -340,12 +341,12 @@ eg-190: 1919; 1840
 eg-196: 1855; 1808
 eg-199: 1782; 1778
 eg-010: 14,500; 5,000; 3550
-eg-012: 21,000; 17,000; 13,553; 13,100
-eg-013: 38,000; 33,370; 31,980
-eg-014: 8500; 3500; 6500; 4400
-eg-015: 6500; 4500; 4300
-eg-016: 8600; 7800; 6100; 3000
-eg-017: 4600; 4400
+eg-012: 55,000
+eg-013: 38,000; 33,000
+eg-014: 6500; 4400; 3500
+eg-015: 8600; 3300; 5400
+eg-016: 8600; 7800; 6100; 5400; 3000
+eg-017: 5400; 5000; 4000
 eg-018: 5400; 4400
 eg-019: 5000; 4100
 eg-020: 4850; 4250
@@ -421,7 +422,7 @@ eg-179: 1500; 550
 eg-181: 1807; 1798
 eg-194: 1860
 eg-200: 1773; 1650
-eg-006: 7350; 5400
+eg-006: 5400
 eg-037: 3498; 3413; 1899
 eg-075: 3000; 2890
 eg-076: 3000; 2890
