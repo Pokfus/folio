@@ -88,11 +88,11 @@ Filled batch by batch, from the source each row names.
 | Last Glacial Period | c. 115,000 – 11,700 BP | NEEM 2013; Walker et al. 2009 (`wh-052`) |
 | Last Glacial Maximum | c. 26,500 – 19,000 BP | Clark et al. 2009 (`wh-052`, `wh-053`) |
 | Middle Stone Age | c. 300,000 – 30,000 years ago (c. 40,000 in southern Africa) | Scerri et al. 2021 (`wh-055`) |
-| Later Stone Age | from c. 40,000 years ago | Villa et al. 2012 (`wh-056`) |
-| ochre, earliest use | c. 300,000 years ago | `wh-057` |
+| Later Stone Age | from c. 40,000 years ago in southern Africa; 60,000 – 30,000 elsewhere in Africa | Villa et al. 2012 (`wh-056`) |
+| ochre, earliest use | c. 500,000 years ago at a handful of African sites, habitual from c. 160,000 (Olorgesailie c. 300,000 was the older figure) | Dapschauskas et al. 2022 (`wh-057`) |
 | Blombos Cave MSA layers | c. 101,000 – 73,000 years ago | `wh-058` |
 | Howiesons Poort | c. 64,800 – 59,500 BP | `wh-059` |
-| Aterian | c. 145,000 – 30,000 BP | `wh-060` |
+| Aterian | c. 145,000 – 30,000 BP (the end is disputed: 60,000, 40,000 or 30,000); oldest shell beads, Bizmoune, at least 142,000 | `wh-060` |
 | behavioural modernity: gradual (Africa) / sudden (Europe) views | c. 300,000 / c. 50,000 – 40,000 years ago | `wh-061` |
 | oldest shell beads (Bizmoune) | c. 142,000 years ago | `wh-062` |
 | burials: Qafzeh / Panga ya Saidi / Sunghir | c. 100,000 / c. 78,300 / c. 34,000 years ago | `wh-063` |
@@ -958,7 +958,7 @@ wh-053: 26,500; 19,000; 21,000
 wh-054: 12,000
 wh-055: 300,000; 30,000; 1928
 wh-056: 40,000; 1929
-wh-057: 300,000; 200,000
+wh-057: 500,000; 200,000
 wh-058: 100,000; 77,000; 75,000; 73,000
 wh-059: 64,800; 59,500
 wh-060: 145,000; 30,000
