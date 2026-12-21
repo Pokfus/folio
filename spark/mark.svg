@@ -1,29 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="19 -2 252 230" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<g stroke="#28174f" stroke-width="6">
-  <!-- Soft pointed hat with a moon pin -->
-  <path fill="#6230bf" d="M56 115Q70 95 92 44Q98 31 116 25L199 5Q216 0 223 13L238 44Q236 53 224 47L201 36Q188 41 185 52L224 109Z"/>
-  <path stroke="none" fill="#8d50fa" d="M71 99L96 44Q101 33 119 28L208 7Q148 33 135 50Q126 63 126 86Z"/>
-  <path stroke="none" fill="#482496" d="M182 48L149 61L168 60L175 82L203 81Z"/>
-  <path d="M103 50Q105 41 119 38L144 31" stroke="#c794ff" stroke-width="5"/>
-  <path d="M153 31C129 48 158 71 170 46C160 55 146 46 153 31" stroke="none" fill="#ffdc54"/>
-  <path fill="#ffb434" d="M82 69Q141 56 201 70L211 94L69 96Z"/>
-  <path fill="#af80ff" d="M139 60L159 76L139 95L121 76Z" stroke-width="4"/>
-  <path fill="#68fbd0" stroke="none" d="M139 66L151 76L139 88L127 76Z"/>
-  <path fill="#41207e" d="M25 121C28 92 100 82 143 84S258 90 264 117Q268 145 146 144Q22 148 25 121Z"/>
-  <path d="M27 117C45 87 108 88 143 88Q246 89 260 115Q202 97 136 101Q62 102 27 117" stroke="none" fill="#945aff"/>
-  <circle cx="238" cy="50" r="10" fill="#ffd549" stroke-width="4"/>
-  <!-- Cheeks and round eye ridges -->
-  <path fill="#4abd52" d="M55 143C46 87 100 77 122 107Q143 102 163 107C187 78 237 91 230 144C277 206 187 222 142 222C78 222 12 198 55 143Z"/>
-  <path fill="#8ce842" stroke="none" d="M59 145Q54 103 85 97Q103 94 121 112Q143 106 164 112C194 79 234 110 223 145C264 181 192 208 140 208C66 208 28 174 59 145Z"/>
-  <path fill="#e1ff95" stroke="none" d="M72 182Q141 160 216 181C205 204 181 213 143 214Q94 213 72 182Z"/>
-  <g stroke="none" fill="#ff9072"><ellipse cx="76" cy="168" rx="14" ry="8"/><ellipse cx="210" cy="168" rx="14" ry="8"/></g>
-  <g fill="#ffffec" stroke-width="4"><ellipse cx="92" cy="134" rx="26" ry="29"/><ellipse cx="193" cy="134" rx="26" ry="29"/></g>
-  <g stroke="none">
-    <g fill="#241943"><ellipse cx="97" cy="137" rx="16" ry="21"/><ellipse cx="188" cy="137" rx="16" ry="21"/></g>
-    <g fill="white"><circle cx="91" cy="129" r="6"/><circle cx="182" cy="129" r="6"/><circle cx="103" cy="145" r="3"/><circle cx="194" cy="145" r="3"/></g>
-    <g fill="#38873d"><circle cx="135" cy="151" r="3"/><circle cx="150" cy="151" r="3"/></g>
-  </g>
-  <path fill="#471b46" stroke-width="4" d="M106 168Q142 178 179 168Q148 214 106 168Z"/>
-  <path fill="#ff7a91" stroke="none" d="M126 184Q145 170 160 184Q145 196 126 184"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 58">
+  <path fill="#461781" d="M1 49C-1 44 14 35 31 31S62 26 63 33 49 49 33 53 4 57 1 49Z"/>
+  <path fill="#8A34DE" d="M11 45 21 9 10 17Q5 21 7 15L18 2Q21-1 26 2Q43 13 54 34Z"/>
+  <path fill="#FFCD30" d="M13 36Q32 25 48 24L52 30Q31 33 11 43Z"/>
+  <path fill="#B341F2" d="M1 49Q0 39 30 31T63 33Q34 34 1 49"/>
+  <g fill="#FFDF53"><circle cx="27" cy="10" r="2.6"/><circle cx="34" cy="17" r="3.7"/><circle cx="24" cy="22" r="2"/></g>
 </svg>

@@ -12473,7 +12473,7 @@ body[data-theme="spark"] :is(.game-tile,.active-deck){--gt-gold:#E49804; --dk-go
 body[data-theme="spark"].night :is(.game-tile,.active-deck){--gt-gold:#FFD54A;}
 body[data-theme="spark"]::before{display:none;}
 .theme-opt[data-theme="spark"] .theme-name{font-family:"Sora",system-ui,sans-serif; font-weight:700;}
-.theme-opt[data-theme="spark"] .theme-mock{background:#6935E9 url("spark/flight.svg") center right / auto 100% no-repeat;}
+.theme-opt[data-theme="spark"] .theme-mock{background:#6935E9 url("spark/greeting.webp") center right 7% / auto 95% no-repeat;}
 .theme-opt[data-theme="spark"] .tm-line{background:#fff; width:33%;}
 .theme-opt[data-theme="spark"] .tm-line.short{width:24%;}
 .theme-opt[data-theme="spark"] .tm-bar{width:40%; background:#57F494;}
@@ -12618,16 +12618,18 @@ body[data-theme="spark"] .spark-stats .spark-level::before{
 body[data-theme="spark"] .banners{gap:30px;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
   --sky:#4D1BAC; --sky-2:#6322CD; --sky-rose:#FFB4CC; --sky-blue:#85EBFF; --sky-green:#89FFBB;
-  background:var(--sky-2) right bottom no-repeat;
-  background-image:url("spark/flight.svg"),linear-gradient(112deg,var(--sky) 0%, #702DEA 51%, #9158F8 100%);
-  background-size:min(54%,550px) auto, cover;
+  --wizard:url("spark/greeting.webp");
+  background:var(--sky-2) no-repeat;
+  background-position:right 7% bottom 44%,right bottom,center;
+  background-image:var(--wizard),url("spark/flight.svg"),linear-gradient(112deg,var(--sky) 0%, #702DEA 51%, #9158F8 100%);
+  background-size:min(23%,232px) auto,min(54%,550px) auto,cover;
   border:0; box-shadow:0 5px 0 var(--spark-plum); color:#FFF;
   padding:28px 3.7% 32px; border-radius:26px; min-height:256px;
   align-items:center; overflow:hidden; transform:none;
 }
 body[data-theme="spark"].night .page .review-group > #b-review.rv-banner,
 body[data-theme="spark"].hc .page .review-group > #b-review.rv-banner{
-  background-image:url("spark/flight.svg"),linear-gradient(110deg,#3E219A,#552ABD 50%,#6F4DD4);
+  background-image:var(--wizard),url("spark/flight.svg"),linear-gradient(110deg,#3E219A,#552ABD 50%,#6F4DD4);
 }
 body[data-theme="spark"] .page .rv-banner .body{max-width:54%; flex:auto;}
 body[data-theme="spark"] .page .rv-banner .hero-eyebrow{
@@ -12818,7 +12820,7 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   body[data-theme="spark"] .page:not(.coll-compact) .collection-row{padding-block:15px;}
 }
 @media (max-width:1160px){
-  body[data-theme="spark"] .page .review-group > #b-review.rv-banner{background-size:54% auto,cover;}
+  body[data-theme="spark"] .page .review-group > #b-review.rv-banner{background-size:23% auto,54% auto,cover;}
   body[data-theme="spark"] .games-sec .game-grid{gap:12px;}
   body[data-theme="spark"] .games-sec button.game-tile{padding:12px;}
   body[data-theme="spark"] .games-sec button.game-tile .gt-face{gap:9px;}
@@ -12837,7 +12839,7 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   body[data-theme="spark"] .spark-caption{padding-right:8px;}
   body[data-theme="spark"] .spark-stats > span{padding:6px;}
   body[data-theme="spark"] .page .rv-banner .body{max-width:64%;}
-  body[data-theme="spark"] .page .review-group > #b-review.rv-banner{background-size:47% auto,cover;}
+  body[data-theme="spark"] .page .review-group > #b-review.rv-banner{background-size:21% auto,47% auto,cover;}
 }
 @media (max-width:640px){
   body[data-theme="spark"] .stage:has(.spark-head){padding-top:calc(16px + env(safe-area-inset-top));}
@@ -12852,7 +12854,8 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   body[data-theme="spark"] .spark-stats > span::before{width:18px; height:18px;}
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
     align-items:flex-start; justify-content:center; border-radius:21px;
-    background-size:min(61%,220px) auto,cover; min-height:0; padding:20px;
+    background-position:right 7% bottom 6px,right bottom,center;
+    background-size:min(32%,104px) auto,min(61%,220px) auto,cover; min-height:0; padding:20px;
   }
   body[data-theme="spark"] .page .rv-banner .body{max-width:none; width:100%;}
   body[data-theme="spark"] .page .rv-banner h2.review-title{font-size:calc(25px * var(--fs));}
@@ -12862,7 +12865,7 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   }
   body[data-theme="spark"] .page .rv-banner.hero .meta{min-height:61px; align-items:flex-start;}
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){
-    background-image:url("spark/mark.svg"),linear-gradient(112deg,var(--sky),var(--sky-2));
+    background-image:url("spark/potion.webp"),linear-gradient(112deg,var(--sky),var(--sky-2));
     background-position:right 19px top 14px,center; background-size:74px,cover;
   }
   body[data-theme="spark"] .page .rv-banner:not(.hero) .review-title{max-width:calc(100% - 72px);}
@@ -12909,7 +12912,7 @@ body[data-theme="spark"] .grade :is(.gi,.gk){color:white;}
   body[data-theme="spark"] .spark-stats > span{padding-inline:6px; gap:2px;}
   body[data-theme="spark"] .spark-stats{gap:4px;}
   body[data-theme="spark"] .brand .mark{font-size:calc(20px * var(--fs));}
-  body[data-theme="spark"] .page .review-group > #b-review.rv-banner{padding:16px; background-size:56% auto,cover;}
+  body[data-theme="spark"] .page .review-group > #b-review.rv-banner{padding:16px; background-size:30% auto,56% auto,cover;}
   body[data-theme="spark"] .page .rv-banner.hero .cta .btn{padding-inline:10px;}
   body[data-theme="spark"] .page .rv-banner.hero .cta .btn::before{display:none;}
 }
@@ -12947,11 +12950,13 @@ body[data-theme="spark"] .home-trio .ht-cell:nth-child(even),body[data-theme="sp
 body[data-theme="spark"] .home-otd{border-top:6px solid #7945DD;}
 body[data-theme="spark"] .daily-quote{margin:0 auto; padding:24px; background:var(--mist); width:100%; border-radius:22px;}
 
+body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .srch-bar){--wizard:url("spark/telescope.webp");}
+
 /* Settings layout follows the saved tile. Hover previews change body[data-theme]
    and moving the grid under the pointer would cancel a click. */
 :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)){
   padding:22px min(34%,265px) 24px 28px; border-radius:24px;
-  background: url("spark/reading.svg") right 4% center / min(30%,217px) 94% no-repeat,
+  background: var(--wizard,url("spark/book.webp")) right 4% center / min(30%,217px) 90% no-repeat,
     radial-gradient(ellipse at 92% 112%,#33cd8766 0 31%,transparent 31.3%),
     linear-gradient(115deg,#064C42,#098658);
   color:white; box-shadow:0 5px 0 #073F38;
@@ -12959,7 +12964,7 @@ body[data-theme="spark"] .daily-quote{margin:0 auto; padding:24px; background:va
 :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) :is(h1,p,.sa-link){color:white;}
 :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) .eyebrow{color:#A8FFAC;}
 :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .srch-bar,~ .auth-split)){
-  background-image:url("spark/mark.svg"),radial-gradient(ellipse at 92% 112%,#bb91ff55 0 31%,transparent 31.3%),linear-gradient(115deg,#46209D,#7539D4);
+  background-image:var(--wizard,url("spark/potion.webp")),radial-gradient(ellipse at 92% 112%,#bb91ff55 0 31%,transparent 31.3%),linear-gradient(115deg,#46209D,#7539D4);
   background-size:min(23%,148px) 79%,auto,auto; box-shadow:0 5px 0 #35176C;
 }
 body[data-theme="spark"] .srch-open{background:var(--card); border-color:#A98AF3;}
