@@ -16659,7 +16659,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Aurignacian": "c. 42,000 – 33,000 BP",
 "Gravettian": "c. 34,000 – 24,000 cal BP",
 "Solutrean": "c. 25,000 – 19,000 BP",
-"Magdalenian": "c. 20,500 – 14,000 BP",
+"Magdalenian": "c. 19,000 – 14,000 BP",
 "Swabia": "duchy c. 915 – 1268",
 "Woolly_mammoth": "extinct c. 4,000 years ago",
 "Smilodon": "extinct c. 12,000 BP",
