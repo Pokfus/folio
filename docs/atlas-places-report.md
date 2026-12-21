@@ -1111,7 +1111,7 @@ Locator toponyms: 3122 distinct (name + coordinate) over 4770 locators — 1228 
 | Liu Song | region | 118.7789, 32.0608 | cnh-324 | no Wikidata item of that name within 300 km (380 items with an article there) |
 | Lodi dynasty | point | 77.22, 28.593 | in-336 | not fetched (run --fetch) |
 | Loess Plateau | point | 108.7167, 36.8833 | gc-913 | not fetched (run --fetch) |
-| Lomekwi 3 | point | 35.7508, 3.8742 | wh-014 | no Wikidata item of that name within 25 km (1 items with an article there) |
+| Lomekwi 3 | point | 35.8503, 3.9108 | wh-014 | not fetched (run --fetch: the search around the coordinate) |
 | Long Island Sound | point | -72.8811, 41.0967 | geo-832 | not fetched (run --fetch) |
 | Long Walls | point | 23.7, 37.95 | gr-488 | not fetched (run --fetch) |
 | Longquan | point | 119.1208, 28.075 | cnh-956 | not fetched (run --fetch) |
@@ -1287,7 +1287,7 @@ Locator toponyms: 3122 distinct (name + coordinate) over 4770 locators — 1228 
 | Napata | point | 31.84, 18.53 | eg-484 | not fetched (run --fetch) |
 | Naqada culture | region | 32.7167, 25.9 | wh-203 | the item Q753391 (Naqada culture) is a people or a culture (Phase 2c), not a place row (Q465299 (archaeological culture)) |
 | Narashino | point | 140.0265, 35.6804 | gjp-770 | not fetched (run --fetch) |
-| Nariokotome, West Turkana | point | 36.1167, 3.5833 | wh-021 | no Wikidata item of that name within 25 km (2 items with an article there) |
+| Nariokotome, West Turkana | point | 35.9, 4.1333 | wh-021 | not fetched (run --fetch: the search around the coordinate) |
 | Narnaul | point | 76.1056, 28.0444 | in-470 | not fetched (run --fetch) |
 | Narva | battle | 28.1961, 59.3758 | ru-288 | not fetched (run --fetch) |
 | Narvik | battle | 17.56, 68.4206 | ww2-166 | not fetched (run --fetch) |
@@ -1747,7 +1747,7 @@ Locator toponyms: 3122 distinct (name + coordinate) over 4770 locators — 1228 
 | Tonarigumi | point | 139.6922, 35.6897 | ww2-497 | not fetched (run --fetch) |
 | Tone River | river | 140.85194444, 35.74583333 | gjp-806 | not fetched (run --fetch) |
 | Torgau | point | 13.0056, 51.5603 | ww2-659 | not fetched (run --fetch) |
-| Toros-Menalla, Djurab Desert | point | 18, 17 | wh-006 | no Wikidata item of that name within 25 km (4 items with an article there) |
+| Toros-Menalla, Djurab Desert | point | 17.483, 16.25 | wh-006 | not fetched (run --fetch: the search around the coordinate) |
 | Torres Strait | point | 142.5, -9.8333 | wh-092 | not fetched (run --fetch) |
 | Torrington | point | -73.1167, 41.8 | us-529 | not fetched (run --fetch) |
 | Tottori Sand Dunes | point | 134.2275, 35.54 | gjp-929 | not fetched (run --fetch) |
