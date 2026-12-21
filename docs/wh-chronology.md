@@ -72,14 +72,14 @@ Filled batch by batch, from the source each row names.
 | Denisovan / Neanderthal DNA in the living | 2 – 6% in Melanesians (Reich 2010: 4 – 6%; Vernot 2016: 1.9 – 3.4%) / about 1 – 2% outside Africa (Iasi et al. 2024; the 1 – 4% of 2010 is superseded) | `wh-038`, `wh-035` |
 | Schöningen spears | c. 200,000 years ago, Neanderthal times — not *H. heidelbergensis* | Hutson et al. 2025 (`wh-034`) |
 | Homo floresiensis skeletons / tools | c. 100,000 – 60,000 / c. 190,000 – 50,000 years ago | Sutikna et al. 2016 (`wh-040`) |
-| Homo naledi (Dinaledi fossils) | 335,000 – 236,000 years ago | `wh-041` |
+| Homo naledi (Dinaledi fossils) | 335,000 – 241,000 years ago (236,000 until the flowstones were redated in 2021) | `wh-041` |
 | Homo sapiens, oldest fossils (Jebel Irhoud) | c. 315,000 years ago; the species "c. 300,000 years ago" | Hublin et al. 2017 (`wh-042`, `wh-043`) |
 | Omo I | minimum c. 233,000 years ago (overlying ash) | Vidal et al. 2022 (`wh-044`) |
 | Mitochondrial Eve | c. 200,000 – 100,000 years ago (studies range 99,000 – 197,000) | `wh-045` |
 | Palaeolithic | c. 2.6 Mya – 11,500 BP (end of Europe's final Palaeolithic phase) | `wh-046` |
-| Lower Palaeolithic ends | c. 400,000 – 250,000 years ago, by region | `wh-047` |
+| Lower Palaeolithic ends | c. 400,000 – 200,000 years ago, by region | `wh-047` |
 | Middle Palaeolithic | c. 300,000 – 40,000 years ago (nearer 50,000 in places) | Ruan et al. (`wh-048`) |
-| Upper Palaeolithic begins (Eurasia) | c. 45,000 years ago | Hublin 2020 (`wh-049`) |
+| Upper Palaeolithic begins (Eurasia) / ends | c. 45,000 / c. 11,500 years ago | Hublin 2020; Riede et al. 2024 (`wh-049`) |
 | Pleistocene | c. 2.58 Mya – 11,700 BP (base redefined 2009) | ICS (`wh-050`) |
 | ice age: Antarctic ice / northern ice / Cryogenian | from c. 34 Mya / from c. 2.7 Mya / c. 720 – 635 Mya | Hansen; Batchelor; Hoffman (`wh-051`) |
 | Last Glacial Period | c. 115,000 – 11,700 BP | NEEM 2013; Walker et al. 2009 (`wh-052`) |
@@ -939,15 +939,15 @@ wh-037: 300,000; 40,000; 1873
 wh-038: 390,000; 200,000; 2010
 wh-039: 300,000; 45,000; 2008
 wh-040: 700,000; 100,000; 60,000; 2003
-wh-041: 335,000; 236,000; 2015
+wh-041: 335,000; 241,000; 2015
 wh-042: 300,000; 55,000; 1758
 wh-043: 315,000; 1961
 wh-044: 233,000; 1967
 wh-045: 200,000; 100,000; 1987
 wh-046: 2.6; 11,500; 1865
-wh-047: 2.6; 400,000; 250,000
+wh-047: 2.6; 400,000; 200,000
 wh-048: 300,000; 40,000; 41,000; 39,000
-wh-049: 45,000; 19,000; 14,000
+wh-049: 45,000; 11,500; 19,000; 14,000
 wh-050: 2.58; 11,700; 2009
 wh-051: 2.4; 34; 1837
 wh-052: 115,000; 11,700; 26,500; 19,000
