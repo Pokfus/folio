@@ -678,7 +678,12 @@
      "Lady of Asia" read as the continent, and the sentences where "Greek" is the modern country or the language (Ancient_Greece, after the col-13
      redirect) and the three "earth"s that are not the goddess (Gaia, after the same redirect) */
   const GLOSS_OFF_CARD_GR = {
-    "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece"], "gr-880": ["Ancient_Greece"],
+    "gr-002": ["Somatosensory_system", "Mountain_fortress"], "gr-014": ["Chōnin"], "gr-029": ["Kamares_ware"],
+    "gr-031": ["United_States_House_of_Representatives"], "gr-032": ["Somatosensory_system"], "gr-036": ["Royal_Road"],
+    "gr-044": ["United_States_House_of_Representatives"], "gr-047": ["Mari_people"], "gr-054": ["Spoke"], "gr-056": ["Spoke"],
+    "gr-067": ["German_World_War_II_fortresses"], "gr-090": ["United_States_House_of_Representatives"], "gr-092": ["Scale_(zoology)"], "gr-094": ["Ear"],
+    "gr-096": ["Hippopotamus"],
+    "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece"],
     "gr-905": ["Ancient_Greece"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia"],
     "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)"],
     "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council"], "gr-319": ["Bird"], "gr-350": ["Aeolians"],
