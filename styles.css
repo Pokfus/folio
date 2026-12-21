@@ -12737,10 +12737,10 @@ body[data-theme="spark"] .games-sec button.game-tile .gt-glyph{
 }
 body[data-theme="spark"] .games-sec button.game-tile .gt-glyph svg{width:24px; height:24px; stroke-width:2.3;}
 body[data-theme="spark"] .games-sec button.game-tile .gt-title{
-  font-weight:700; font-size:calc(14px * var(--fs)); letter-spacing:-.025em; color:var(--ink); overflow-wrap:anywhere;
+  font-weight:700; font-size:calc(14px * var(--fs)); letter-spacing:-.025em; color:white; text-shadow:none; overflow-wrap:anywhere;
 }
 body[data-theme="spark"] .games-sec button.game-tile.done{
-  border-color:color-mix(in srgb,var(--gt-accent) 60%,var(--rule)); background:color-mix(in srgb,var(--gt-accent) 10%,var(--card));
+  border-color:color-mix(in srgb,var(--gt-accent) 60%,var(--rule)); background:color-mix(in srgb,var(--game,var(--tile)) 38%,#192C4A);
 }
 body[data-theme="spark"] .games-sec button.game-tile:hover{transform:translateY(-2px); border-color:var(--game,var(--tile));}
 body[data-theme="spark"] .games-sec button.game-tile:active{transform:translateY(2px); box-shadow:none;}
@@ -13072,10 +13072,6 @@ body[data-theme="spark"] .games-sec button.game-tile:not(.done,.gt-flipped){
   background:radial-gradient(circle at 96% 120%,#ffffff20 0 29%,transparent 29.5%),
     radial-gradient(circle at 10% -40%,#ffffff14 0 36%,transparent 36.5%),var(--game,var(--tile));
   border-color:transparent; box-shadow:0 5px 0 color-mix(in srgb,var(--game,var(--tile)) 74%,#0B1C3C);
-}
-body[data-theme="spark"] .games-sec button.game-tile:not(.done) .gt-title{color:white;}
-body[data-theme="spark"] .games-sec button.game-tile.g-pie:not(.done) .gt-title{
-  text-shadow:0 1px 2px #884800,0 0 4px #A35400;
 }
 body[data-theme="spark"] .games-sec button.game-tile:not(.done) .gt-glyph{color:var(--symbol,var(--game,var(--tile))); background:white; box-shadow:0 3px 0 #10244526;}
 body[data-theme="spark"] .home-trio .ht-cell:nth-child(odd),body[data-theme="spark"] .home-term{background:var(--meadow);}
