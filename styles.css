@@ -12740,7 +12740,7 @@ body[data-theme="spark"] .games-sec button.game-tile .gt-glyph{
 }
 body[data-theme="spark"] .games-sec button.game-tile .gt-glyph svg{width:24px; height:24px; stroke-width:2.3;}
 body[data-theme="spark"] .games-sec button.game-tile .gt-title{
-  font-weight:700; font-size:calc(14px * var(--fs)); letter-spacing:-.025em; color:white; text-shadow:var(--tile-shadow); overflow-wrap:anywhere;
+  font-weight:700; font-size:calc(14px * var(--fs)); letter-spacing:-.025em; color:white; text-shadow:0 1.5px 0 #10244526; overflow-wrap:anywhere;
 }
 body[data-theme="spark"] .games-sec button.game-tile.done{
   border-color:color-mix(in srgb,var(--gt-accent) 60%,var(--rule)); background:color-mix(in srgb,var(--game,var(--tile)) 38%,#192C4A);
