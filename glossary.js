@@ -17973,7 +17973,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Columbian_exchange": "from 1492",
 "Comancheria": "c. 1750 – 1875",
 "Great_Dying_(Americas)": "c. 1492 – 1600",
-"North_American_fur_trade": "c. 1731 – 1867",
+"North_American_fur_trade": "c. 1600 – 1850",
 "Smallpox": "eradicated 1980",
 "Virgin_soil_epidemic": "named 1976",
 "Beaver_Wars": "c. 1640 – 1701",
@@ -24317,7 +24317,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Manga": "1814–",
 "Minos_Kalokairinos": "1843 – 1907",
 "Monks_Mound": "c. 1050 – 1150 CE",
-"Indigenous_peoples_of_California": "over 13,000 years ago – today"
+"Indigenous_peoples_of_California": "over 13,000 years ago – today",
+"Plains_horse_culture": "c. 1650 – 1883"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35703,7 +35704,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pre-contact_population": ["pre-Columbian population"],
 "Pre-Columbian_era": ["pre-Columbian","pre-Columbian America","pre-Columbian period"],
 "Indigenous_peoples_of_the_Pacific_Northwest_Coast": ["Northwest Coast peoples","peoples of the Northwest Coast","Northwest Coast nations"],
-"Indigenous_peoples_of_California": ["Indigenous peoples of California","Native Californians","California Indians"]
+"Indigenous_peoples_of_California": ["Indigenous peoples of California","Native Californians","California Indians"],
+"Lakota": ["Lakotas","Teton Sioux"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -39249,7 +39251,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Comanche": ["people","history","warfare","north america"],
 "Comancheria": ["place","history","warfare","geography","north america"],
 "Great_Dying_(Americas)": ["event","history","climate","science"],
-"Lakota": ["people","history","north america","nature"],
+"Lakota": ["people","history","north america","united states"],
 "North_American_fur_trade": ["practice","history","north america","geography"],
 "Plains_horse_culture": ["practice","history","north america","technology"],
 "Smallpox": ["concept","science","history","nature"],
