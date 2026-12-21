@@ -117,7 +117,7 @@ Filled batch by batch, from the source each row names.
 | Apollo of Veii made / found | c. 510 – 500 BCE / 1916 | `rm-039` |
 | Pontecagnano founded / Tabula Capuana / Capua taken by the Samnites | c. 900 BCE / c. 470 BCE / 423 BCE (the year of Livy 4.37's consuls) | `rm-040` |
 | Pyrgi plundered by Dionysius I of Syracuse | early 4th century BCE | Diodorus 15.14 (`rm-041`) |
-| Palatine huts | c. 900 – 600 BCE | *World Archaeology* 46 (`rm-049`) |
+| Palatine huts | c. 900 – 600 BCE | *World Archaeology* 46 (`rm-049`, `rm-051`) |
 | Etruscans defeated near Cumae | 524 BCE (on land) / 474 BCE (at sea) | Potts and Smith 2022 (`rm-040`) |
 | the fight off Alalia / also dated / Alalia founded / Velia's Athena temple | c. 540 – 535 BCE / c. 545 BCE (Colonna, via a BMCR review) / c. 565 BCE / c. 540 – 530 BCE | `rm-033`, `rm-041`, `rm-042` |
 | Giens wreck lost / defeat off Cumae | c. 500 – 475 BCE / 474 BCE | the excavators' report; a modern account, since Diodorus gives an archon year (`rm-041`) |
@@ -136,13 +136,15 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Forum Boarium's first temple / temples burnt / rebuilt | c. 600 – 550 BCE / 213 BCE / 212 BCE | `rm-047` |
 | Palatine wall (Carandini; disputed) / later wall remains | c. 775 – 750 BCE / c. 600 – 500 BCE | Lefkowitz's review (`rm-049`) |
 | Capitoline settled / temple of Jupiter dedicated / Gallic siege / temple burnt | c. 1500 – 600 BCE / 509 BCE (tradition) / 390 BCE (Varronian) / 83 BCE | `rm-050` |
-| Palatine hilltop villages / a hut of Romulus burnt / burnt again | c. 800 – 600 BCE / 38 BCE / 12 BCE | Cassius Dio (`rm-051`) |
+| a hut of Romulus burnt / burnt again | 38 BCE / 12 BCE | Cassius Dio (`rm-051`) |
 | the founding | 21 April 753 BCE by tradition (Varro); 751 BCE (Cato) | `rm-052`, `rm-053`, `rm-057`, `rm-058`, `rm-060` |
 | a single state at Rome | c. 700 – 600 BCE | `rm-052` |
-| wolf and twins first attested (the Ogulnii's group) | 296 BCE | Livy 10.23 (`rm-053`) |
-| the Capitoline Wolf | c. 500 – 400 BCE (the museum; Colonna) against c. 700 – 1400 CE (Carruba; Martini and Galli 2021) | `rm-054` |
-| Aeneas in Etruscan images / on Caesar's coin | c. 600 – 400 BCE / 47 – 46 BCE | `rm-055` |
-| Alba Longa: the Latin culture / its fall under Tullus (tradition) | c. 1050 – 950 BCE / c. 672 – 640 BCE | `rm-056` |
+| wolf and twins first attested (the Ogulnii's group) | 296 BCE (no source says it was bronze) | Livy 10.23 (`rm-053`) |
+| the Capitoline Wolf | c. 500 – 400 BCE (the museum; Colonna) against c. 700 – 1400 CE (thermoluminescence, Martini and Galli 2021), c. 1000 – 1200 CE by radiocarbon (Calcagnile et al. 2019, in Clemenza et al. 2025) | `rm-054` |
+| Aeneas in Etruscan images / on Caesar's coin / in the *Aeneid* | c. 600 – 400 BCE / 47 – 46 BCE / composed 29 – 19 BCE | `rm-055` |
+| Alba Longa: its fall under Tullus (tradition) | c. 672 – 640 BCE; the town has never been found, and 1050 – 950 BCE is the regional Latin culture's date, not the city's | `rm-056` |
+| the rape of the Sabine women (tradition) | the 4th month after the founding (Fabius), Romulus's 1st year, or his 4th (Gellius, preferred by Dionysius 2.31) | `rm-058` |
+| Titus Tatius's head on a coin of L. Titurius Sabinus | c. 89 BCE | `rm-059` |
 | Rome's 800th year (Claudius) / its 1000th | 47 CE / 248 CE | `rm-057` |
 | Numa's reign / his books found | 715 – 672 BCE (tradition; Foster's Loeb Livy, Fulminante; Dionysius 713) / 181 BCE | `rm-061`, `rm-062` |
 | the calendar of Antium / the Julian calendar from | 84 – 55 BCE / 1 January 45 BCE | `rm-062` |
@@ -981,7 +983,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Tiber's floods: first and last recorded by ancient writers | 414 BCE / 398 CE | `rm-003` |
 | the Claudian harbour basin finished / Trajan's basin (Salomon et al.) | c. 46 CE / c. 112 – 114 CE | `rm-003` |
 | the Tiber flood under Tiberius and the Senate's debate | 15 CE | `rm-003` |
-| burial grounds moved out to the Esquiline and Quirinal | c. 950 – 800 BCE (the 10th and 9th centuries) | `rm-048` |
+| burial grounds moved out to the Esquiline and Quirinal | c. 950 – 800 BCE (Alessandri 2026: phases IIA, 950 – 880, and IIB, 880 – 800) | `rm-048` |
 | Augustus's last census / Claudius's census | 14 CE / 48 CE | `rm-073` |
 | Cincinnatus: born (a later reckoning) / suffect consul / a candidate for the decemvirate | c. 519 BCE / 460 BCE / 450 BCE (tradition) | `rm-108` |
 | the dictatorship: first plebeian / Fabius Maximus after Trasimene | 356 BCE / 217 BCE | `rm-109` |
@@ -1057,7 +1059,7 @@ rm-052: 753; 751; 700; 600
 rm-053: 753; 296
 rm-054: 500; 400; 700; 1400
 rm-055: 600; 400; 47; 46
-rm-056: 1050; 950; 672; 640
+rm-056: 672; 640
 rm-057: 753; 47; 248
 rm-058: 753
 rm-060: 753
