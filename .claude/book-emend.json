@@ -2613,7 +2613,8 @@
   {"ch":8,"in":"text","from":"that of Me- Metius across","to":"that of Metius across","kind":"doubled word","why":"the first syllable printed twice across a line-break hyphen"},
   {"ch":25,"in":"text","from":"the corn which- had been","to":"the corn which had been","kind":"typo","why":"stray hyphen after a whole word"},
   {"re":"\\b(four-and|lieutenant|devoting|well|senate|twenty|first|body|commander-in|new|battering|scaling)- (twenty|general|laws|merited|house|two|fruits|politic|chief|raised|rams|ladders)\\b","to":"$1-$2","n":15,"kind":"line-break hyphen","why":"a real compound broken at a line end: the hyphen is the word's, only the space goes (15 when written)"},
-  {"re":"(?<=[a-z])(?<!Pop)- (?=[a-z])(?!(?:and|or|nor|to) )","to":"","n":615,"kind":"line-break hyphen","why":"a printed line ended inside the word and the transcription kept the hyphen and the space (obliter- ated, accus- tomed): 624 read, every one a fault (615 when written)"}
+  {"re":"(?<=[a-z])(?<!Pop)- (?=[a-z])(?!(?:and|or|nor|to) )","to":"","n":615,"kind":"line-break hyphen","why":"a printed line ended inside the word and the transcription kept the hyphen and the space (obliter- ated, accus- tomed): 624 read, every one a fault (615 when written)"},
+  {"ch":5,"in":"text","from":"eventually, fat now at length","to":"eventually, fate now at length","kind":"typo","why":"a letter lost; Livy 5.22 speaks of fate at last pressing on the ruin of Veii"}
  ],
  "locke-second-treatise": [
   {"ch":3,"in":"text","from":"Sect, 10. Besides","to":"Sect. 10. Besides","kind":"typo","why":"a comma for the stop in a section number; every other section reads 'Sect. N.'"},
