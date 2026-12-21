@@ -115,15 +115,21 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Tiryns: walls and fall | first wall 14th century BCE, last extension c. 1250 BCE, palace burnt c. 1200 BCE | Rutter, Lesson 21; an earthquake is not supported when tested (Maran 2022, p. 232; Hinojosa-Prieto 2020), so never state it as the cause (`gr-067`) |
 | Midea: wall and fall | wall c. 1250 BCE, burnt c. 1200 BCE, cause open | Demakopoulou 2007 (pottery in the foundation trenches); Hinojosa-Prieto 2020 against an earthquake (`gr-070`) |
 | Thebes: Mycenaean palace | c. 1400 – 1200 BCE; the House of Cadmus burnt early in the 13th century BCE | Rutter, Lesson 20; the Thebes museum; Dakouri-Hild 2001 (`gr-069`) |
-| Kopais dyke | c. 1250 BCE (mid-13th century); modern drainage 1882 – 1931 | Kountouri et al. 2013: pottery from the dyke is LH IIIB, "the middle of the 13th century BC"; AROURA for the French (1882) and British (1887 – 1931) companies. The old card's "reflooded c. 1100 BCE" traces to Mamassis's misreading of Strabo and is dropped; the card gives "perhaps between 1200 and 1100 BCE" after Lauffer (via AROURA) in prose only (`gr-099`) |
+| Kopais dyke | c. 1300 – 1250 BCE; modern drainage 1882 – 1931 | Kountouri et al. 2013: Gla and the works early 13th century (as `gr-071`); pottery from the dyke is LH IIIB, "the middle of the 13th century BC"; AROURA for the French (1882) and British (1887 – 1931) companies. The old card's "reflooded c. 1100 BCE" traces to Mamassis's misreading of Strabo and is dropped; the card gives "perhaps between 1200 and 1100 BCE" after Lauffer (via AROURA) in prose only (`gr-099`) |
 | Linear B tablets on the mainland | c. 1400 – 1200 BCE | the convention of the B8 cards on Linear B and Mycenaean institutions (`gr-074` – `gr-087`, `gr-095`, `gr-096`); Palaima 1999 gives "end of LM II (ca. 1400 B.C.) to the end of LH IIIB (ca. 1200 B.C.)" |
 | Fire of the Palace of Nestor; the Pylos tablets | c. 1200 – 1180 BCE | the beginning of LH IIIC (Judson 2022); older accounts say the end of LH IIIB, c. 1200 (`gr-068`, `gr-077`) |
 | Decipherment of Linear B | announced 1 July 1952; first paper 1953; *Documents* 1956 | the Cambridge Mycenaean Epigraphy Group and the British Academy memoir of Chadwick (`gr-075`) |
 | Dendra cuirass tomb (chamber tomb 12) | c. 1400 BCE; found 1960 | the Swedish Institute at Athens: "end of the 15th century BC"; the old "c. 1500 BCE" is dropped (`gr-088`) |
-| Vapheio tholos | 15th century BCE (c. 1500 – 1400 BCE); found 1889 | the Athens museum's date for the Vapheio amethyst seal; Tsountas and Manatt, p. 7, for the 1889 dig. No open source dates the cups themselves (`gr-092`) |
+| Boar's tusk helmet | oldest known c. 1850 – 1700 BCE, Kolonna on Aegina; most c. 1700 – 1200 BCE | Zarka 2026 (Middle Helladic II); the old Shaft Grave start is dropped (`gr-089`) |
+| Vapheio tholos | 15th century BCE (c. 1500 – 1400 BCE); found 1889 | the Athens museum's date for the Vapheio amethyst seal; Tsountas and Manatt, p. 7, and AJA 5 (1889), p. 380, for the 1889 dig (some modern works say 1888). No open source dates the cups themselves (`gr-092`) |
+| Stirrup jar | made on Crete by the 17th century BCE; widespread by the late 14th century; inscribed jars c. 1300 – 1200 BCE | Kardamaki et al. 2016, p. 148; Pratt 2014; Judson 2018 (`gr-091`) |
+| Baltic amber in Greece | from Grave Circle B, c. 1650 – 1550 BCE | Rutter's c. 1725 – 1675 is on the high chronology and is not used (`gr-093`) |
+| Ahhiyawa in Hittite texts | c. 1400 – 1200 BCE; the Tawagalawa letter c. 1250 BCE | Waal 2019; Kelder 2004 – 2005 (`gr-095`) |
 | Uluburun ship | sank c. 1320 BCE (c. 1335 – 1300 debated); excavated 1984 – 1994 | INA: ca. 1320 ± 15 BC; Smith 2023: ca. 1335 – 1305; Rutter ca. 1310; Bachhuber 2006: the 1305 dendro date was too early, the Nefertiti scarab sets the earliest limit (`gr-094`) |
 | Cape Gelidonya ship | c. 1200 BCE | INA ("late 13th c."; "about 1200 B.C."); Rutter "around 1200 B.C. or a little later" (`gr-093`) |
-| Mycenaean Miletus | Minoan from c. 1700 BCE; Mycenaean from c. 1400 BCE; Hittite conquests end of the 14th century and c. 1200 BCE | Gorman (via Smith's BMCR review) for 1700; Kelder 2010 for 1400; the Hamburg excavation's history page for the two conquests (`gr-098`) |
+| Mycenaean Miletus | Minoan c. 1700 – 1450 BCE; Mycenaean from c. 1400 BCE; destroyed by Mursili II c. 1315 BCE; fell again c. 1200 BCE | the Hamburg excavation, history and Temple of Athena pages; Kelder 2004 – 2005, pp. 71–74, and 2010; Barletta 2006 puts the last ruin as late as c. 1100 (`gr-098`) |
+| Mycenaean expansion in the Aegean | c. 1450 – 1200 BCE | first wave in the second half of the 15th century BCE (Kelder 2004 – 2005, pp. 71–73); chamber tombs on Rhodes and Kos from LH IIB/IIIA1 (Georgiadis 2020); Rutter, Lesson 18 (`gr-097`) |
+| Mycenaean road network | c. 1350 – 1200 BCE | the great roads, LH IIIA2/IIIB1 into IIIB (Brysbaert et al. 2020, p. 68); the Kazarma bridge has no close date, so "c. 1300 BCE" is dropped (`gr-100`) |
 | Petras | settled before 3000 BCE; palace c. 1850 – 1470 BCE, first destroyed c. 1750 BCE | built at the beginning of MM IIA on Kephala's lower hill, destroyed at the end of MM IIB, burnt in LM IB and reoccupied (Tsipopoulou 2012, MoDIA 16) |
 | Akrotiri, Thera | settled c. 4500 BCE; buried c. 1610 – 1540 BCE | Ephorate of Antiquities of the Cyclades for the start; the Thera section below for the end (`gr-042`) |
 | Kastri, Kythera | Cretan in culture c. 2000 – 1470 BCE | Kiriatzi and Broodbank 2021 for the start (Cretan ways first appear late in the 3rd millennium); the end is the collection's LM IB figure (`gr-049`) |
@@ -1353,20 +1359,20 @@ gr-083: 1400; 1200
 gr-084: 1400; 1200
 gr-085: 1400; 1200
 gr-086: 1400; 1200
-gr-087: 1400; 1200
+gr-087: 1650; 1500; 1400; 1200
 gr-088: 1400; 1960
-gr-089: 1600; 1500
-gr-090: 1600; 1500
+gr-089: 1850; 1700; 1200
+gr-090: 1600; 1500; 1450; 1400
 gr-091: 1300; 1200
 gr-092: 1500; 1400; 1889
-gr-093: 1725; 1675; 1200
+gr-093: 1600; 1200
 gr-094: 1320; 1984; 1994
 gr-095: 1400; 1200
 gr-096: 1400; 1200
-gr-097: 1375
-gr-098: 1700
-gr-099: 1250; 1882; 1931
-gr-100: 1300
+gr-097: 1450; 1200
+gr-098: 1400; 1315; 1200
+gr-099: 1300; 1250; 1200; 1100; 1931
+gr-100: 1350; 1200
 gr-101: 1250; 1200
 gr-102: 1750; 1200; 334
 gr-103: 1300
