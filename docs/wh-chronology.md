@@ -113,7 +113,7 @@ Filled batch by batch, from the source each row names.
 | bow and arrow: earliest claim / oldest arrows (Stellmoor) | c. 80,000 (Obi-Rakhmat, 2025, one team's claim) – 64,000 years ago (Sibudu) / 12,200 – 11,400 BP | `wh-082` |
 | woolly mammoth: arose / gone on the mainland / last on Wrangel | c. 800,000 – 600,000 / c. 10,000 / c. 4,000 years ago; Saint Paul Island c. 5,600 | `wh-084` |
 | Quaternary extinctions, main losses | c. 50,000 – 10,000 years ago | Koch and Barnosky (`wh-085`) |
-| main dispersal out of Africa | c. 60,000 years ago | `wh-086` |
+| main dispersal out of Africa | c. 60,000 – 50,000 years ago | Harvati 2022; Hallett et al. 2025 (`wh-086`) |
 | Skhul and Qafzeh | c. 130,000 – 90,000 years ago | Groucutt 2019 (`wh-087`) |
 | main Neanderthal mixing | c. 49,000 – 45,000 years ago | Sümer et al. 2025 (`wh-089`) |
 | Y-chromosomal Adam | c. 300,000 – 200,000 years ago (estimates 208,300 – 338,000) | `wh-091` |
@@ -986,7 +986,7 @@ wh-082: 80,000; 64,000; 54,000; 12,200; 11,400
 wh-083: 71,000
 wh-084: 800,000; 600,000; 10,000; 4,000
 wh-085: 50,000; 10,000
-wh-086: 300,000; 60,000; 1987
+wh-086: 300,000; 60,000; 50,000; 1987
 wh-087: 130,000; 90,000; 1931; 1933
 wh-088: 75,000; 50,000
 wh-089: 49,000; 45,000; 2010
