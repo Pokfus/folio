@@ -122,7 +122,13 @@ function seed() {
   await page.click('.theme-opt[data-theme="synth"]'); await page.mouse.move(2, 2); await page.waitForTimeout(150);
   const th1 = await page.evaluate(() => [...document.querySelectorAll(".theme-opt")].filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.dataset.theme));
   check("exactly one theme tile is aria-pressed, and it follows the choice", th0.join() === "folio" && th1.join() === "synth", th0.join() + " -> " + th1.join());
+  const spark = page.locator('.theme-opt[data-theme="spark"]');
+  check("Spark is available without a chest", await spark.count() === 1 && !(await spark.evaluate((b) => b.classList.contains("theme-locked"))));
+  await spark.click(); await page.mouse.move(2, 2);
+  check("choosing Spark keeps it after the preview ends", await page.getAttribute("body", "data-theme") === "spark" && (await st(page)).settings.theme === "spark");
+  check("a built-in theme does not count towards collecting themes", !("spark" in (await st(page)).themes));
   await page.click('.theme-opt[data-theme="folio"]'); await page.mouse.move(2, 2);
+  check("switching back restores Folio", await page.getAttribute("body", "data-theme") === "folio" && (await st(page)).settings.theme === "folio");
 
   // ---- 6. The day buttons draw a focus ring
   await page.focus("#reviewOrderSel");

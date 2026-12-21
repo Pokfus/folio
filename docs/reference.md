@@ -4508,8 +4508,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     that is the same answer by a different route for most of the day and NOT the same answer at the seam,
     so the meter and the tiles could disagree about which of nine had been played, which is exactly the
     arithmetic a meter exists to make checkable.
-  · **A CHEST MAY ALSO HOLD A THEME**: the five non-`folio` themes are locked until one drops, at
-    `THEME_DROP` (14%; since Nov 2026 `THEME_EVERY`, every tenth chest) while any are still locked. **`themeGrandfather` is the part not to remove** — a
+  · **A CHEST MAY ALSO HOLD A THEME**. Every tenth chest (`THEME_EVERY`) carries a collectible theme
+    while any are still locked. Folio and Spark are free. **`themeGrandfather` is the part not to remove** — a
     theme already worn is written into the register, once, or the change would silently strip five of the
     six from every existing reader. `setTheme` is the gate and stays one as a backstop. **BUT THE THEME
     ROW ITSELF IS ALWAYS DRAWN**, listing only what the reader owns: hiding the whole section took the
@@ -6346,8 +6346,8 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   the last in styles.css. Nothing of the retired "scroll" was reused.
   **Collection banners and all theme decorations are STATIC — no animated patterns** (removed on request).
   Themes register in `THEMES` plus the `THEME_OPTS` picker table, **both at module scope beside each other**
-  since the chest overlay, the friends list and the admin tab all draw a theme. **Five of the six are
-  COLLECTIBLE** — see the theme bullet under THE RELIQUARY (and `docs/reliquary.md`). **The one a reader
+  since the chest overlay, the friends list and the admin tab all draw a theme. **`FREE_THEMES` includes
+  Folio (default) and Spark.** All other choices are collectible (see `docs/reliquary.md`). **The one a reader
   wears is SYNCED, on `profiles` rather than in the progress blob** (`S.theme`, `themePushSoon`, schema
   section 14): `progress` is RLS-scoped to its owner, so a friends list would have to pull every friend's
   whole blob to read one string, where `profiles` is readable by any signed-in user. `themeSyncMissing`

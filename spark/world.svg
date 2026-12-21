@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 148" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#55d5ed"/><stop offset="1" stop-color="#b0ffdd"/></linearGradient>
+    <linearGradient id="sea" x1=".2" y1="0" x2=".8" y2=".8"><stop stop-color="#46dcff"/><stop offset=".6" stop-color="#1b99f9"/><stop offset="1" stop-color="#2667da"/></linearGradient>
+    <linearGradient id="land" x2=".4" y2="1"><stop stop-color="#dafa68"/><stop offset="1" stop-color="#48d66f"/></linearGradient>
+    <clipPath id="globe"><circle cx="200" cy="80" r="62"/></clipPath>
+    <path id="continents" d="M153 35l12 6l12-1l4 4l-3 7l-4 9l-10 1l-1 6l-5 4l-2 7l-4-3l-2-14l-11-6ZM180 25l8 13l6 1l13-12l-1-8l-11-6ZM214 50l-5 5l3 5l-7 3l2 5l6-1l4-7l5 4l4-1l6 5l7-1l7 3l3-6l12 5l-2-17l-15-21l-21 7l-10 8l5 4l6-4l-3 6ZM197 76l9-7l12 1l3 5l12-1l4 9l7 7l-8 9l1 10l-9 5l-3 9l-8 1l-3-7l-2-9l-3-8l-10-2l-7-7l1-8ZM164 84l10 5l3 4l7 4l-7 12l-4 11l-7 4l-4 10l-4-6l2-14l-5-9l-2-13l4-6ZM246 107l3-5l-1 9l-5 3Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H400V148H0Z"/>
+  <circle cx="200" cy="79" r="108" stroke="#dbffeb" opacity=".24" stroke-width="2"/>
+  <circle cx="200" cy="79" r="86" fill="#d0fffb" opacity=".34"/>
+  <path fill="#edfff8" d="M0 37Q18 19 43 38Q55 34 63 47Q80 49 81 53H0M272 78Q281 68 293 71Q300 58 314 62Q328 42 345 59Q359 55 370 67Q390 61 400 72V78M81 74Q87 67 95 69Q103 57 112 66Q123 63 131 74" opacity=".86"/>
+  <path d="M0 101L44 77L60 86L100 47L173 124L275 102L321 78L348 94L391 50L400 56V148H0" fill="#50c5c6"/>
+  <path d="M80 66L100 47L123 72L101 61L101 72L93 62ZM365 77L391 50L400 56V68L393 62L384 74L383 67Z" fill="#effffb"/>
+  <path d="M0 98Q55 69 151 121L267 127Q340 76 400 81V148H0" fill="#21b2a1"/>
+  <path d="M0 132Q51 76 152 125L275 131Q348 88 400 110V148H0" fill="#099794"/>
+  <g stroke="#fff" stroke-linecap="round">
+    <path d="M85 28C50 76 132 95 178 63S267 64 298 41" stroke-width="2.5" stroke-dasharray="5 6"/>
+    <path d="M120 25V35M115 30H125M273 58V70M267 64H279M63 93v10M58 98h10" stroke-width="3"/>
+  </g>
+  <path d="M283 36l49-15l-19 31l-11-10l-8 5l-1-7Z" fill="#fff"/>
+  <path d="M293 40l39-19l-30 21l-8 5Z" fill="#329edc"/>
+  <g clip-path="url(#globe)" transform="rotate(-15 200 80)">
+    <circle cx="200" cy="80" r="62" fill="url(#sea)"/>
+    <path d="M135 82Q193 96 265 82M141 51Q198 68 256 51M141 108Q194 128 256 108" stroke="#9dedff" stroke-width="2" opacity=".34"/>
+    <ellipse cx="198" cy="80" rx="33" ry="62" stroke="#9dedff" stroke-width="2" opacity=".38"/>
+    <use href="#continents" transform="translate(1 4)" fill="#0ba789" stroke="#0ba789" stroke-width="3" stroke-linejoin="round"/>
+    <use href="#continents" fill="url(#land)" stroke="#80e574" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M131 60Q155 140 219 120Q260 109 262 66L263 149H130" fill="#1448ae" opacity=".24"/>
+    <path d="M151 58Q166 25 203 26" stroke="#fff" stroke-linecap="round" stroke-width="7" opacity=".53"/>
+  </g>
+  <path d="M0 111Q35 98 72 139Q97 126 116 141Q155 124 183 148H0M400 100Q365 92 348 130Q301 111 282 135Q253 131 232 148H400" fill="#007482"/>
+  <path d="M0 148V133Q28 122 41 140Q62 126 78 148M400 129Q362 113 348 145L309 148H400" fill="#024e73"/>
+</svg>
