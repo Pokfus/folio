@@ -16532,7 +16532,8 @@ window.GLOSSARY = {
 "Mount_Miyanoura": "",
 "Mount_Nantai": "",
 "Mount_Tanigawa": "",
-"Nōbi_Plain": ""
+"Nōbi_Plain": "",
+"Cytoplasm": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -52586,7 +52587,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mount_Miyanoura": ["place","geography","japan","mountain","island"],
 "Mount_Nantai": ["place","geography","japan","volcano","mountain","religion"],
 "Mount_Tanigawa": ["place","geography","japan","mountain","mountaineering"],
-"Nōbi_Plain": ["place","geography","japan","plain","rivers"]
+"Nōbi_Plain": ["place","geography","japan","plain","rivers"],
+"Cytoplasm": ["concept","science","biology","cell biology"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

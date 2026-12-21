@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-17T23:49Z",
+ "generated": "2026-12-21T14:28Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10225,
-  "redirect-broader": 979,
+  "ok": 10507,
+  "redirect-broader": 973,
   "redirect-variant": 561,
-  "section-redirect": 208,
-  "disambiguation": 162,
-  "none": 1184,
+  "section-redirect": 207,
+  "none": 1217,
   "disambig-resolved": 118,
+  "disambiguation": 135,
   "list-page": 5,
   "search-match": 11,
   "no-article": 8
@@ -107266,6 +107266,13 @@
    "via": "manual",
    "status": "ok",
    "manual": true
+  },
+  "bio-091": {
+   "answer": "cytoplasm",
+   "title": "Cytoplasm",
+   "url": "https://en.wikipedia.org/wiki/Cytoplasm",
+   "via": "answer",
+   "status": "ok"
   }
  }
 }
