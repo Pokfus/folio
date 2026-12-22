@@ -75514,12 +75514,12 @@
    "status": "ok"
   },
   "eg-341": {
-   "answer": "KV17",
+   "answer": "Tomb of Seti I",
    "title": "Tomb of Seti I",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Seti_I",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "KV17"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-342": {
    "answer": "Shasu",
@@ -75529,18 +75529,20 @@
    "status": "ok"
   },
   "eg-343": {
-   "answer": "Ozymandias",
-   "title": "Ozymandias",
-   "url": "https://en.wikipedia.org/wiki/Ozymandias",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Ramesses II",
+   "title": "Ramesses II",
+   "url": "https://en.wikipedia.org/wiki/Ramesses_II",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-344": {
-   "answer": "Muwatalli II",
-   "title": "Muwatalli II",
-   "url": "https://en.wikipedia.org/wiki/Muwatalli_II",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Battle of Kadesh",
+   "title": "Battle of Kadesh",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-345": {
    "answer": "Kadesh inscriptions",

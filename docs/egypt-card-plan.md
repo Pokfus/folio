@@ -1023,10 +1023,10 @@ safe.
     eg-338  Seti I
     eg-339  Temple of Seti I at Abydos
     eg-340  Abydos King List
-    eg-341  KV17
+    eg-341  Tomb of Seti I
     eg-342  Shasu
-    eg-343  Ozymandias
-    eg-344  Muwatalli II
+    eg-343  Ramesses II
+    eg-344  Battle of Kadesh
     eg-345  Kadesh inscriptions
     eg-346  Egyptian–Hittite peace treaty
     eg-347  Maathorneferure
