@@ -791,6 +791,7 @@
     "gr-509": ["Alcibiades", "Acharnae", "Oiran", "Aeschines"],
     "gr-517": ["The_Few", "Acharnae"],
     "gr-534": ["Gorgias"],
+    "gr-502": ["Overseer"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
