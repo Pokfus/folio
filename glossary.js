@@ -20538,7 +20538,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dominion_of_New_England": "1686–1689",
 "1689_Boston_revolt": "18 April 1689",
 "Observations_Concerning_the_Increase_of_Mankind,_Peopling_of_Countries,_etc.": "1751",
-"Eliza_Lucas": "c. 1722–1793",
+"Eliza_Lucas": "1722–1793",
 "Molasses_Act": "1733",
 "Faneuil_Hall": "1742",
 "William_Byrd_II": "1674–1744",
