@@ -16679,7 +16679,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cycladic_figurines": "c. 3100 – 2000 BCE",
 "Keros": "c. 2750 – 2250 BCE",
 "Early_Minoan_Crete": "c. 3100 – 2050 BCE",
-"Minoan_civilisation": "c. 3100 – 1075 BCE",
+"Minoan_civilisation": "c. 3100 – 1050 BCE",
 "Arthur_Evans": "1851 – 1941",
 "Knossos": "c. 6900 – 1050 BCE",
 "Minoan_palace": "c. 1900 – 1470 BCE",
