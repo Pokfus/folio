@@ -351,7 +351,7 @@ Filled batch by batch, from the source each row names.
 | Etruscan civilisation: emerges / Veii falls / last war with Rome | c. 1000 BCE (as `rm-022`) / 396 BCE (the ancient date) / last war with Rome ended 264 BCE; made Roman citizens in the early 1st century BCE | Posth et al.; Potts and Smith (`wh-337`) |
 | founding of Rome: traditional / other ancient dates / one state / Palatine wall | 753 BCE (Varro) / 813 – 728 BCE (Timaeus to Cincius) / c. 700 – 600 BCE / c. 730 – 720 BCE (first dating), c. 775 – 750 BCE (the excavator's later dating) | Velleius; Dionysius; Forsythe; Walt (`wh-338`) |
 | Roman Kingdom (traditional) / Dionysius's own count | 753 – 509 BCE / 751 – 507 BCE | Diodato et al.; Bailey on Flower; Dionysius (`wh-339`) |
-| Roman Republic (traditional) / Caesar dictator | 509 – 27 BCE / from 49 BCE | Ravasini et al.; Bailey on Flower (`wh-340`) |
+| Roman Republic (traditional) / Caesar dictator | 509 – 27 BCE / first in 49 BCE, for life in 44 | Ravasini et al.; Bailey on Flower (`wh-340`) |
 | Twelve Tables: drafted / ratified | 451 – 450 BCE / 449 BCE (by tradition) | Johnson, Coleman-Norton and Bourne (`wh-342`) |
 | Conflict of the Orders (the tradition) / Licinian–Sextian law / last secession | 494 – 287 BCE / 367 BCE / 287 BCE | Koptev; Livy, *Periochae* (`wh-343`) |
 | Punic Wars: all / first / second / third | 264 – 146 / 264 – 241 / 218 – 201 / 149 – 146 BCE | Ringbauer et al.; Drogula (`wh-345`) |
