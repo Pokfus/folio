@@ -740,17 +740,29 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the Fogong pagoda | 1056, by a Ming gazetteer (begun; some modern studies say finished) | Architectura Sinica; Wang et al. 2024 (`cnh-418`) |
 | the Alliance Conducted at Sea: first Song envoy / terms / Yanjing handed over | 1118 / 1120 / 1123 | Wang 2000, 22–27; the Song shi 22 (`cnh-419`) |
 | Emperor Tianzuo of Liao: born / reigned / died | 1075 / 1101 – 1125 / probably 1128 (from his age in the Liao shi 30, which names no year) | Garcia 2012; Dugdale 2019, 22 (`cnh-420`) |
-| the Song / the north lost | 960 – 1279 CE / 1127 | `cnh-421` |
-| Kaifeng the Song capital / the great flood | 960 CE – 1127 / 1642 | Tsui; Storozum et al. (`cnh-425`) |
-| the Qingli Reforms proposed / abandoned | 1043 / 1045 | Zhang; Cordier (`cnh-426`) |
-| the palace examination made regular / abolished | 973 CE / 1905 | the *Songshi*; Theobald (`cnh-427`) |
-| the New Policies introduced / repealed | 1069 / 1085 – 1086 | Kojima; Theobald (`cnh-431`) |
-| the Zizhi Tongjian commissioned / named / completed / first printed | 1066 / 1067 / 1084 / 1086 | the Siku front matter; Strange (`cnh-433`) |
-| the Dongjing Meng Hua Lu's preface | 1147 | `cnh-435` |
-| the jiaozi: the state issue / renamed qianyin | 1023 / 1105 – 1107 | the *Songshi*; Theobald (`cnh-436`) |
-| Xuzhou: Xiang Yu's capital / Su Shi's iron memorial / coal found | 206 BCE / 1078 / 1079 | Chavannes; Wagner (`cnh-437`) |
-| the Quanzhou ship wrecked / Polo's book dictated | c. 1277 / 1298 | `cnh-438` |
-| the Kaibao Canon ordered / completed | 971 CE / 983 CE | the *Fozu tongji*; Jiang Wu (`cnh-440`) |
+| the Song / the north lost / the Northern Han taken | 960 – 1279 CE / 1127 / 979 CE | Lorge 2017, 270; Li, He and Ji 2024 (`cnh-421`) |
+| the inventions table: government paper money / movable type / the compass at sea / the fire lance | 1023 / between 1041 and 1048 / 1119 / 1132 | Horesh 2012; Asian Art Museum; Columbia; Andrade (`cnh-421`) |
+| Emperor Taizu of Song: born / reigned | 927 / 960 – 976 CE (no days) | Li Yang 2004; the Song shi 1 (`cnh-422`) |
+| Jingnan / Later Shu / Southern Han / Southern Tang taken | 963 / 965 / 971 / 975 CE (the capital in the winter of 975 – 976) | Li, He and Ji 2024 (`cnh-422`) |
+| Shi Shouxin: born / sent to Yunzhou / punished / died | 928 / 961 / 979 / 984 CE; the "wine banquet" is a disputed story (Li Tao puts it in 961, the Song shi in the early Qiande years) | CBDB; the Song shi 250; Li Yang 2004, 28, 150 (`cnh-423`) |
+| Emperor Renzong: born / reigned / the regency ends | 1010 / 1022 – 1063 / 1033 | McGrath 2009; Li Yang 2004, 160 (`cnh-424`) |
+| peace between the Song and the Western Xia | 1044 (the last month of the Chinese year, which may run into January 1045) | Canary 2017, 13; Smith 2025 (`cnh-424`) |
+| Kaifeng the Song capital / the Jin court moves there / the great flood | 960 CE – 1127 / 1214 / 1642 | Masini et al. 2017; Storozum et al. 2020 (`cnh-425`) |
+| the Qingli Reforms proposed / abandoned | 1043 / 1045 | Canary 2017, 14; Smith 2025, 117 (`cnh-426`) |
+| the palace examination made regular / nobody failed / abolished | 973 CE / from 1057 / 1905 | the Song shi 155; Theobald (`cnh-427`) |
+| Ouyang Xiu: born / to Yiling / to Chuzhou / died | 1007 / 1036 / 1045 / 1072 (no days) | Strassberg 1994, 160–62; Zhang 2019, 67–70 (`cnh-428`) |
+| Di Qing: born / beats Nong Zhigao / commissioner / died | 1008 / early 1053 / 1053 – 1056 / 1057 | the Song shi 12 and 290; Tsang 1997, 317–20 (`cnh-429`) |
+| Wang Anshi: born / the long memorial / leads the reforms / died | 1021 / 1058 (or 1059) / 1069 – 1076, chief councillor from the winter of 1070 – 71 to 1074 and 1075 – 76 / 1086 (no days) | Strassberg 1994, 174–76; the Song shi 327 (`cnh-430`) |
+| the New Policies begun / repealed / revived | 1069 / 1085 – 1086 / from 1094; crop loans 1069, hired service 1071, market law 1072 | de Pee 2022, 219–24; Strange 2014, 679–81 (`cnh-431`) |
+| Sima Guang: born / at Luoyang / chief minister / died | 17 November 1019 / 1071 – 1085 / 1086 / 11 October 1086 (the days are printed) | Strange 2014, 664–81 (`cnh-432`) |
+| the Zizhi Tongjian ordered / named / completed / first printed | 1066 / 1067 / 1084 (presented on 1 January 1085, by the Chinese year still 1084) / 1086 | de Crespigny, viii–xi; Strange 2014, 676 (`cnh-433`) |
+| Cai Jing: born / chief councillor / the blacklist of 309 names / died | 1047 (some print 1046) / from 1102, four times / 1104 / 1126 | the Song shi 472; De Weerdt et al. 2020 (`cnh-434`) |
+| the Dongjing Meng Hua Lu's preface | New Year's Eve of the Chinese year 1147, early in 1148 | its preface; de Pee 2022, 9 (`cnh-435`) |
+| the jiaozi: limited to 16 houses / the state office / renamed qianyin | 1005 / January 1024 (12 January, in the Chinese year mostly 1023) / 1107 | Horesh 2012, 70–72; the Song shi 9 and 181 (`cnh-436`) |
+| Xuzhou: Xiang Yu's capital / the flood / Su Shi's memorial on iron / coal found | 206 BCE / 1077 / 1078 / January 1079 | Major and Cook 2017, 199; de Pee 2022, 178; Wagner 2001 (`cnh-437`) |
+| the Quanzhou ship / Franklin's letter / the UNESCO listing | c. 1277 / 1785 / 2010 | Green 1997; Kimura 2011 (`cnh-438`) |
+| Bi Sheng's clay type / Zhou Bida prints with clay type | 1041 – 1048 / 1193; Bi Sheng's own dates uncertain (990 – 1051 in some modern works) | Shen Kuo in Wang et al. 2020; Huang Kuan-chung (`cnh-439`) |
+| the Kaibao Canon ordered / completed | 971 (or 972) CE / 983 CE | Wu Jiang 2021; Theobald (`cnh-440`) |
 | the Qingming scroll painted / Zhang Zhu's colophon / the Qing version | c. 1100 – 1200 / 1186 / 1736 | Hansen; the Palace Museum (`cnh-443`) |
 | the Jingkang sieges / the captives taken north | 1126 / 1127 | the *Songshi* (`cnh-446`) |
 | the Battle of Huangtiandang | 1130 | `cnh-447` |
@@ -2008,4 +2020,24 @@ cnh-417: 1005; 1042
 cnh-418: 1056
 cnh-419: 1118; 1120; 1123
 cnh-420: 1075; 1101; 1125; 1128
+cnh-421: 960; 1127; 1279
+cnh-422: 927; 960; 963; 975; 976
+cnh-423: 928; 961; 979; 984
+cnh-424: 1010; 1022; 1033; 1044; 1063
+cnh-425: 960; 1127; 1214; 1642
+cnh-426: 1043; 1045
+cnh-427: 973; 1905
+cnh-428: 1007; 1045; 1072
+cnh-429: 1008; 1053; 1056; 1057
+cnh-430: 1021; 1058; 1069; 1076; 1086
+cnh-431: 1069; 1085; 1086; 1094
+cnh-432: 1019; 1084; 1086
+cnh-433: 403; 959; 1066; 1084
+cnh-434: 1047; 1102; 1104; 1126
+cnh-435: 1148
+cnh-436: 1005; 1024; 1107
+cnh-437: 206; 1077; 1078; 1079
+cnh-438: 1277; 1785; 2010
+cnh-439: 1041; 1048; 1193
+cnh-440: 971; 972; 983
 ```

@@ -925,6 +925,7 @@
     "cnh-402": ["Eastern_Han"], "cnh-406": ["Yuan_dynasty"], "cnh-408": ["Empress_Dowager_Cixi"],
     "cnh-410": ["Eastern_Han", "Emperor_Taizong_of_Tang"], "cnh-414": ["Eastern_Han"],
     "cnh-416": ["Namgyeong", "Jin_dynasty_(266–420)", "Emperor_Taizong_of_Tang"],
+    "cnh-422": ["Jingnan_campaign", "Emperor_Taizong_of_Tang"], "cnh-423": ["Seogyeong"], "cnh-425": ["Eastern_Han"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];

@@ -19411,8 +19411,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sima_Guang": "1019–1086",
 "Zizhi_Tongjian": "1084",
 "Cai_Jing": "1047–1126",
-"Dongjing_Meng_Hua_Lu": "1147",
-"Jiaozi_(currency)": "1023–1107",
+"Dongjing_Meng_Hua_Lu": "1148",
+"Jiaozi_(currency)": "1005–1107",
 "Bi_Sheng": "11th century",
 "Kaibao_Canon": "971–983 CE",
 "Su_Shi": "1037–1101",
@@ -27551,7 +27551,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Jiaozi_(currency)": ["jiaozi","jiaozi notes","chiao-tzu","kiao-tsze"],
 "Xuzhou": ["Pengcheng","Hsü-chou","Hsuchow","P'eng-ch'eng"],
 "Compartment_(ship)": ["watertight compartment","watertight compartments","watertight bulkhead","watertight bulkheads"],
-"Bi_Sheng": ["Pi Sheng","Pi Shêng","Pi Shêng the smith"],
+"Bi_Sheng": ["Pi Sheng","Pi Shêng"],
 "Kaibao_Canon": ["Kaibao canon","Kaibao zang","K'ai-pao canon","Kaibao Tripitaka","Shu edition of the canon"],
 "Su_Shi": ["Su Dongpo","Su Tung-p'o","Su Shih","Su Tungpo"],
 "Li_Qingzhao": ["Li Ch'ing-chao","Li Qing-zhao","Yi'an Jushi"],
@@ -35882,7 +35882,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Persian_conquest_of_Ionia": ["Conquest of Ionia"],
 "Mortuary_Temple_of_Merneptah": ["Temple of Merneptah","Merneptah’s temple","Temple of Merenptah","Mortuary Temple of Merenptah"],
 "Harem_conspiracy": ["Harem plot against Ramesses III"],
-"Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"]
+"Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"],
+"Song_dynasty": ["Song","Sung dynasty"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
