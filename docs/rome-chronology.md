@@ -306,8 +306,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Third Punic War / Carthage breaks the treaty / Scipio Aemilianus in command | 149 – 146 BCE / 150 BCE / 147 BCE | `rm-234` |
 | the destruction of Carthage / the Gracchan colony attempted | 146 BCE / 122 BCE (Lendering); a lasting colony followed under Octavian (planned by Caesar, 44 BCE) | `rm-235` |
 | the Conference of Naupactus / the Social War | 217 BCE / 220 – 217 BCE | `rm-236` |
-| the Illyrian Wars: first / second | 229 – 228 BCE / 219 BCE (Holleaux; Polybius prints none) | `rm-237` |
-| the First Macedonian War: Hannibal's pact / the Aetolian pact / peace of Phoenice | 214 – 205 BCE / 215 BCE / 212 or 211 BCE / 205 BCE | `rm-238` |
+| the Illyrian Wars: first / Demetrius breaks the treaty / second | 229 – 228 BCE / 220 BCE / 219 BCE (Holleaux; Polybius prints none); a war of 168 BCE is sometimes counted as a third | `rm-237` |
+| the First Macedonian War: fought / Hannibal's pact / the Aetolian pact / the Aetolians' peace / peace of Phoenice | 214 – 205 BCE / 215 BCE / 212 or 211 BCE / 206 BCE (Holleaux; Lendering prints 207) / 205 BCE | `rm-238` |
 | Philip V: reigned / Hannibal pact / the Second Macedonian War | 221 – 179 BCE / 215 BCE / 200 – 197 BCE | `rm-239`, `rm-240` |
 | the Aous battle | 198 BCE | `rm-240` |
 | the Battle of Cynoscephalae | 197 BCE (modern reckoning; Polybius prints none) | `rm-241` |
