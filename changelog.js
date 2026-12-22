@@ -47,7 +47,8 @@ window.CHANGELOG = [
       "Fixed the <b>Atlas</b> in dark themes: countries take their dark grey from the start, and rivers stand out clearly from the land.",
       "Put back some missing glossary links on <b>Ancient Greece</b> and <b>Ancient Rome</b> cards, and added Wikipedia links to 27 <b>Japan</b> cards.",
       "More measurements convert to your units, including US gallons, short tons and bushels per hectare.",
-      "Undo no longer takes back two cards at once on a slow device."
+      "Undo no longer takes back two cards at once on a slow device.",
+      "Longer table headings on cards are no longer cut off mid-word."
     ]
   },
   {
