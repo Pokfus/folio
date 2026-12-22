@@ -161,7 +161,8 @@ const server = http.createServer((req, res) => {
   /* …and the UNrevealed one is not, which is the half that matters: the viewer's caption bar carries the
      title and the credit, and on this format both are the answer. */
   ok("…and the unrevealed one is not", !/[^.]\.art-shot[,"]/.test(openSel), openSel.slice(24));
-  ok("gameCardIdSet keeps artworks out of the text-only games", /difficultyOK\(c\) && !cardMapSpec\(c\) && !cardArtSpec\(c\)/.test(src));
+  // read off the function's own body, not off the order of its clauses: 2e6fa1b5 (2026-10-29) added `!cardLocatorFront(c)` between the two (2026-12-22)
+  ok("gameCardIdSet keeps artworks out of the text-only games", /if \(difficultyOK\(c\)[^;]*&& !cardArtSpec\(c\)[^;]*\) s\.add\(id\)/.test(slice("gameCardIdSet")));
   ok("picturePool takes them in", /const c = cardById\(id\), spec = cardArtSpec\(c\);/.test(src) && /const artIds = availableCardIdSet\(\);/.test(src));
   ok("serializeCardData carries `artwork` through", /o\.artwork = true/.test(slice("serializeCardData")));
   ok("revertCard restores it", /\.artwork = p\.artwork/.test(src));
@@ -374,7 +375,11 @@ const server = http.createServer((req, res) => {
   await page.waitForFunction(() => !!window.__folioPicturePool, null, { timeout: 20000 });
   /* The artefacts' prose is in the lazy `artefactExtra` bundle, warmed at idle; the pool is read after
      it lands so the two halves are counted against each other rather than against a warming race. */
-  await page.waitForTimeout(3000);
+  // waited for by name, not by a fixed 3 s: a busy runner warms both halves later than that (2026-12-22)
+  await page.waitForFunction(() => {
+    const p = window.__folioPicturePool(), of = (t) => p.filter((x) => x.tags[0] === t);
+    return of("artefact").length > 90 && of("artwork").length > 0 && of("artwork").every((x) => (x.note || "").length > 200);
+  }, null, { timeout: 60000, polling: 500 }).catch(() => {});
   const pool = await page.evaluate(() => window.__folioPicturePool().map((p) => ({ label: p.label, tag: p.tags[0], note: (p.note || "").length })));
   /* ONE ENTRY PER SUBJECT: picturePool keeps the first of two items sharing a label, and the artefacts
      are read first — so an artwork card whose subject is ALSO an artefact (the Venus of Willendorf is

@@ -105,7 +105,7 @@ function seedCards(page, src, abstract) {
         // a card that still carries its prose inline (a community card) is seeded here
         (next || []).forEach((c) => { if (c && c.abstract) { c.sources = s.slice(); c.abstract = a; } });
         // a locator's legend line cites the card's REAL list by number (cardLocator `note`, wh-001): with the seeded list it would point at the wrong entry
-        (next || []).forEach((c) => { if (c && c.locator && c.locator.note) c.locator.note = ""; });
+        (next || []).forEach((c) => { if (c && c.locator && c.locator.note) c.locator.note = ""; if (c) delete c.dateCites; });
       },
     });
     // …and every curated card, whose prose arrives later, is seeded on the way in
@@ -114,7 +114,12 @@ function seedCards(page, src, abstract) {
       arr.__seeded = true;
       arr.push = function (row) {
         const t = (row && row.CARD_EXTRA) || {};
-        Object.keys(t).forEach((id) => { if (t[id] && t[id].abstract) { t[id].sources = s.slice(); t[id].abstract = a; } });
+        Object.keys(t).forEach((id) => { if (t[id] && t[id].abstract) {
+          t[id].sources = s.slice(); t[id].abstract = a;
+          // the other fields that cite the REAL list by number go too: a worked reason or a battle's Overview (Dec 2026)
+          // marked source 1, which made a second back-link on the seeded card (2026-12-22)
+          ["why", "overview", "quote", "example"].forEach((k) => { delete t[id][k]; });
+        } });
         return Array.prototype.push.call(this, row);
       };
       return arr;
@@ -145,7 +150,8 @@ async function closeGloss(page) {
    the GLOSSARY mutations this file makes. The `.added` test makes a second call a no-op. */
 async function ensureReviewDeck(page) {
   await page.evaluate(() => { location.hash = "decks"; });
-  await page.waitForTimeout(700);
+  await page.waitForSelector("#collection-list-all .collection-add[data-id]", { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(300);
   await page.evaluate(() => {
     const b = document.querySelector("#collection-list-all .collection-add[data-id]");
     if (b && !b.classList.contains("added")) b.click();
@@ -155,12 +161,16 @@ async function ensureReviewDeck(page) {
 async function openStudyCard(page) {
   await ensureReviewDeck(page);
   await page.evaluate(() => { location.hash = "home"; });
-  await page.waitForTimeout(450);
+  await page.waitForSelector(".active-deck[data-review]", { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(300);
   // the banner starts nothing since Oct 2026 — a session begins from a deck's row, past the order picker
   await page.evaluate(() => { const b = document.querySelector(".active-deck[data-review]"); if (b) b.click(); });
-  await page.waitForTimeout(900);
+  // wait for the order picker and then for the card rather than for fixed pauses (2026-12-22)
+  await page.waitForSelector("#opSkip, #reveal-btn", { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(300);
   await page.evaluate(() => { const b = document.querySelector("#opSkip"); if (b) b.click(); });
-  await page.waitForTimeout(1000);
+  await page.waitForSelector("#reveal-btn", { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(600);
 }
 /* THE FIRST `.ttip` ON A REVEALED CARD IS NOT A CLICKABLE ONE, AND HAS NOT BEEN SINCE THE
    ELABORATION PROMPT SHIPPED. `elabPromptHTML` puts "Think it through" ABOVE the Background,
@@ -572,7 +582,9 @@ async function requireTerm(page) {
   await page.evaluate(() => { const t = document.querySelector('.admin-tab[data-atab="cards"]'); if (t) t.click(); });
   await page.waitForTimeout(600);
   await page.evaluate(() => { const r = document.querySelector(".admin-card-row .acr-open"); if (r) r.click(); });
-  await page.waitForTimeout(700);
+  // the form waits for the card's heavy half, so wait for the form rather than guess at it (2026-12-22)
+  await page.waitForSelector("#cesSrcList", { state: "attached", timeout: 60000 }).catch(() => {});
+  await page.waitForTimeout(300);
   const hasBox = await page.locator("#cesSrcList").count() === 1;
   check("the card editor has a sources list", hasBox);
   if (hasBox) {
@@ -614,7 +626,9 @@ async function requireTerm(page) {
       if (rows[1]) set(rows[1], "Epsilon Author, <i>A Fifth</i> (2007), 50.");
       for (let i = 2; i < rows.length; i++) set(rows[i], "");   // a blank row must not survive into the store
     });
-    await page.waitForTimeout(800);
+    // the write is debounced behind the editor's repaint: wait for it, not for a fixed 800 ms (2026-12-22)
+    await page.waitForFunction(() => Object.values(JSON.parse(localStorage.getItem("folio_admin_v1") || "{}").cards || {}).some((c) => c.sources),
+      null, { timeout: 20000, polling: 250 }).catch(() => {});
     /* Read the OVERLAY, not the rows: Chrome can restore field state across a same-URL navigation, so a
        reload-and-re-read of the rows alone would pass whether or not anything was ever stored. */
     const delta = await page.evaluate(() => {

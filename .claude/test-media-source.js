@@ -96,6 +96,13 @@ async function openCard(page, id) {
   await page.waitForSelector("#cesMediaSlot", { timeout: 20000 }).catch(() => {});
   await page.waitForTimeout(400);
 }
+/* A write to the overlay is debounced behind the editor's own repaint, so a check that EXPECTS a change waits for it
+   (2026-12-22); one that expects nothing to have been written still reads after the settle. */
+async function cardDeltaWhen(page, id, key, ok) {
+  let v = null;
+  for (let i = 0; i < 40; i++) { v = await cardDelta(page, id, key); if (ok(v)) break; await page.waitForTimeout(500); }
+  return v;
+}
 const cardDelta = (page, id, key) => page.evaluate((a) => {
   const c = (JSON.parse(localStorage.getItem("folio_admin_v1") || "{}").cards || {})[a.id];
   return c ? (c[a.key] || null) : null;
@@ -158,7 +165,7 @@ const cardDelta = (page, id, key) => page.evaluate((a) => {
   await page.locator(".inline-prompt .ip-input").fill("Wikimedia Commons, public domain");
   await page.locator(".inline-prompt .ip-ok").click();
   await page.waitForTimeout(SETTLE);
-  let img = await cardDelta(page, "wh-002", "image");
+  let img = await cardDeltaWhen(page, "wh-002", "image", (v) => v && v.src);
   check("answering saves the URL", !!(img && img.src === PIC), JSON.stringify(img));
   check("...together with its source", !!(img && img.credit === "Wikimedia Commons, public domain"));
   check("...and the answer lands in the source box too", (await page.locator('[data-mediafield="credit"]').inputValue()) === "Wikimedia Commons, public domain");
@@ -167,7 +174,7 @@ const cardDelta = (page, id, key) => page.evaluate((a) => {
 
   // and the rule holds in reverse: taking the source away takes the picture with it
   await typeInto(page, '[data-mediafield="credit"]', "");
-  img = await cardDelta(page, "wh-002", "image");
+  img = await cardDeltaWhen(page, "wh-002", "image", (v) => !(v && v.src));
   check("clearing the source takes the picture back out of the store", !(img && img.src), JSON.stringify(img));
   check("...and says so", await page.locator("#cesMediaPanel .af-reqnote").isVisible());
   await typeInto(page, '[data-mediafield="src"]', "");
@@ -190,7 +197,7 @@ const cardDelta = (page, id, key) => page.evaluate((a) => {
   check("...named as a video, not as an image", /video/i.test(await page.locator("#cesMediaPanel .afr-txt").textContent()));
   check("...and is absent from the store", (await cardDelta(page, "wh-003", "video")) === null);
   await typeInto(page, '[data-mediafield="credit"]', "An archive");
-  const vid = await cardDelta(page, "wh-003", "video");
+  const vid = await cardDeltaWhen(page, "wh-003", "video", (v) => v && v.src);
   check("crediting it saves it as a video", !!(vid && vid.src === YT && vid.credit === "An archive"), JSON.stringify(vid));
   await typeInto(page, '[data-mediafield="src"]', "");
   await page.waitForTimeout(300);
@@ -222,7 +229,8 @@ const cardDelta = (page, id, key) => page.evaluate((a) => {
   check("a term's uncredited picture is held back", await page.locator(".gloss-imgpanel .af-reqnote").first().isVisible());
   check("...and is absent from the glossaryImages overlay", (await glossImg()) === null);
   await typeInto(page, '[data-gimgfield="credit"]', "British Museum");
-  const gi = await glossImg();
+  let gi = null;
+  for (let i = 0; i < 40 && !(gi && gi.credit); i++) { gi = await glossImg(); if (!gi) await page.waitForTimeout(500); }
   check("crediting it saves it", !!(gi && gi.src === PIC && gi.credit === "British Museum"), JSON.stringify(gi));
   check("...and the term's popup preview shows it", await page.locator("#adminGlossPreview .gloss-imgslot .card-img").count() === 1);
   await typeInto(page, '[data-gimgfield="src"]', "");
