@@ -659,7 +659,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Arch of Titus: built / the triumph shown / rebuilt | after 81 CE / 71 CE / 1822 | `rm-474` |
 | the Colosseum: begun / dedicated / last hunts | c. 70 CE / 80 CE / 523 CE | `rm-475`, `rm-476` |
 | the Liber Spectaculorum: published | 80 CE (the usual view) or c. 83 – 85 CE, under Domitian (Buttrey) | `rm-476` |
-| the eruption of Vesuvius | 24 August 79 CE (the manuscripts) or 24 October 79 CE (the autumn case) | `rm-477` |
+| the eruption of Vesuvius | 24 August 79 CE (the best manuscripts) or autumn 79 CE (the wind, a charcoal note of 17 October; 24 October has no good manuscript behind it) | `rm-477` |
 | Pompeii: colony / earthquake / buried / found | 80 BCE / 62 CE (Tacitus; Seneca's consuls give 63) / 79 CE / 1748 | `rm-478` |
 | Herculaneum: buried / theatre found / dig began / papyri found | 79 CE / 1709 / 1738 / 1752 | `rm-479` |
 | Pliny the Elder: born / the Natural History published / died | 23 or 24 CE / 77 CE / 79 CE | `rm-480` |
