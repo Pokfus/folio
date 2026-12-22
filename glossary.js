@@ -44027,7 +44027,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ute_people": ["people","history","north america","united states"],
 "Penateka": ["people","history","north america","united states"],
 "Yamparika": ["people","history","north america","united states"],
-"Spanish_Texas": ["place","history","north america","united states","empire"],
+"Spanish_Texas": ["state","history","north america","united states","empire"],
 "Council_House_Fight": ["event","history","warfare","north america","united states"],
 "Comanche_Nation": ["people","history","north america","united states"],
 "New_Echota": ["place","history","north america","united states"],
