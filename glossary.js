@@ -17162,7 +17162,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Middle_Kingdom_of_Egypt": "c. 2055 – 1650 BCE",
 "Hyksos": "c. 1650 – 1550 BCE",
 "New_Kingdom_of_Egypt": "c. 1550 – 1069 BCE",
-"Hatshepsut": "c. 1479 – 1458 BCE",
+"Hatshepsut": "c. 1473–1458 BCE",
 "Thutmose_III": "c. 1479 – 1425 BCE",
 "Archaic_period_(North_America)": "c. 8500 – 1000 BCE, later in some regions",
 "Servian_Wall": "traditionally 6th century BCE, rebuilt in the 4th",
@@ -24329,7 +24329,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE",
 "Fourteenth_Dynasty_of_Egypt": "c. 1773–1650 BCE",
 "Sixteenth_Dynasty_of_Egypt": "c. 1650–1580 BCE",
-"Tombos_(Nubia)": "c. 1500–656 BCE"
+"Tombos_(Nubia)": "c. 1500–656 BCE",
+"Chapelle_Rouge": "c. 1473–1458 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
