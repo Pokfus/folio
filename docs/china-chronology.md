@@ -429,14 +429,14 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | Kuiqiu | 651 BCE (Legge's conversion prints 650: not a rival date) | Pankenier 1999 (`cnh-147`, `cnh-160`) |
 | Duke Huan of Qi / Guan Zhong's death / Chonger's exile / Duke Wen of Jin | 685 – 643 BCE / 645 BCE / 655 – 636 BCE / 636 – 628 BCE (birth years only estimated) | Major and Cook 2017 (`cnh-147`–`149`) |
 | Chengpu | 632 BCE | `cnh-150` |
-| Qi: founded / usurped / the old line ends / conquered | c. 1046 BCE / 386 BCE / 379 BCE / 221 BCE | `cnh-152` |
-| Jin: traditional founding / usurped by Quwo / split recognised / ended | 1106 BCE / 678 BCE / 403 BCE / 376 BCE | `cnh-153` |
-| Chu: kingship claimed / taken / Ying lost / conquered | c. 886 BCE / 703 BCE / 278 BCE / 223 BCE | `cnh-154` |
-| Qin: traditional Feizi / made a lord / capital moved / unification | 897 BCE / 770 BCE / 350 BCE / 221 BCE | `cnh-155` |
-| Lu: the chronicle / the duke exiled / destroyed | 722 – 481 BCE / 517 BCE / 249 BCE | `cnh-156` |
-| Song: the bid to lead / the peace meeting / destroyed | 641 – 637 BCE / 546 BCE / 286 BCE | `cnh-157` |
-| Yue: at war with Wu / overthrown by Chu | 510 – 473 BCE / 333 BCE | `cnh-158` |
-| covenants: Kuiqiu (Legge) / the Houma and Wenxian tablets | 650 BCE / c. 442 – 424 BCE | `cnh-160` |
+| Qi: founded / Duke Huan / Tian ruler recognised / the exiled last duke dies (the Shiji) / conquered | probably soon after 1046 BCE / 685 – 643 BCE / 386 BCE / 379 BCE / 221 BCE | `cnh-152` |
+| Jin: origin / Quwo's line wins the throne / Xintian the capital / split / recognised / last duke removed | early Western Zhou (1106 BCE is a later reckoning) / 678 BCE / 585 BCE / 453 BCE / 403 BCE / 376 BCE | Falkenhausen 2006; Eno 2010 (`cnh-153`) |
+| Chu: royal title taken / King Zhuang / Ying lost / conquered | 704 BCE / 613 – 591 BCE (Bi: 597 BCE) / 278 BCE / 223 BCE | Qiang 2021; Pines 2018 (`cnh-154`, `cnh-151`) |
+| Qin: Feizi's grant / made a lord / Xianyang the capital / unification | under King Xiao, by one estimate c. 891 – 886 BCE / 770 BCE / 350 BCE / 221 BCE | Pines et al. 2014 (`cnh-155`) |
+| Lu: the chronicle / the duke exiled / destroyed by Chu | 722 – 481 BCE / 517 BCE / 249 BCE (another Shiji chapter implies c. 255 BCE) | `cnh-156` |
+| Song: Duke Xiang / the assembly / the Hong battle / the peace covenant / title of king / destroyed | 650 – 637 BCE / 641 BCE / 638 BCE / 546 BCE / 318 BCE / 286 BCE | `cnh-157` |
+| Yue: at war with Wu / overthrown by Chu | 496 – 473 BCE / between c. 334 and 306 BCE (disputed; not a fixed 333) | `cnh-158` |
+| covenants: the peace covenant / the Houma and Wenxian tablets | 546 BCE / 5th century BCE (one study: c. 442 – 424 BCE for some) | `cnh-160` |
 | Spring and Autumn warfare | c. 770 – 475 BCE | `cnh-161` |
 | the partition of Jin: divided / recognised / dissolved | 453 BCE / 403 BCE / 376 BCE | `cnh-162` |
 | the Warring States: three openings | c. 475 / 453 / 403 – 221 BCE | `cnh-163` |
@@ -1266,8 +1266,8 @@ cnh-137: 781; 771
 cnh-147: 685; 643; 667; 651
 cnh-148: 685; 645
 cnh-149: 655; 636; 628; 632
-cnh-151: 613; 591; 606
-cnh-159: 496; 465; 473; 472
+cnh-151: 613; 591; 597
+cnh-159: 496; 465; 473
 cnh-166: 455; 407; 395
 cnh-167: 424; 387; 403
 cnh-168: 390; 340; 338
@@ -1491,14 +1491,14 @@ cnh-144: 722; 468; 300; 221
 cnh-145: 771; 707; 325; 256; 249
 cnh-146: 679; 667; 632
 cnh-150: 632
-cnh-152: 1046; 386; 379; 221
-cnh-153: 1106; 678; 403; 376
-cnh-154: 886; 703; 278; 223
-cnh-155: 897; 770; 350; 221
-cnh-156: 722; 481; 517; 249
-cnh-157: 641; 637; 546; 286
-cnh-158: 510; 473; 333
-cnh-160: 650; 442; 424
+cnh-152: 1046; 685; 643; 221
+cnh-153: 636; 628; 585; 376; 453
+cnh-154: 704; 278; 223
+cnh-155: 770; 350; 221
+cnh-156: 722; 481; 249
+cnh-157: 638; 546; 286
+cnh-158: 473; 334; 306
+cnh-160: 651; 546; 500; 400
 cnh-161: 770; 475
 cnh-162: 453; 403; 376
 cnh-163: 475; 453; 403; 221
