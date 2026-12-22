@@ -5198,27 +5198,21 @@
   },
   "cnh-010": {
    "answer": "Yao",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
+   "title": "Emperor Yao",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Yao",
+   "via": "manual",
+   "status": "ok",
    "from": "Yao",
-   "suggestions": [
-    "Andrew Yao",
-    "Emperor Yao",
-    "Yao, Chad",
-    "Yao, Osaka",
-    "Yao (Gnosticism)",
-    "Yao Ming"
-   ]
+   "manual": true
   },
   "cnh-011": {
    "answer": "Shun",
-   "title": "Shun dynasty",
-   "url": "https://en.wikipedia.org/wiki/Shun_dynasty",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Shun"
+   "title": "Emperor Shun",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Shun",
+   "via": "manual",
+   "status": "ok",
+   "from": "Shun",
+   "manual": true
   },
   "cnh-012": {
    "answer": "Yu the Great",
@@ -5272,11 +5266,12 @@
   },
   "cnh-019": {
    "answer": "Kunlun",
-   "title": "Kunlun Mountains",
-   "url": "https://en.wikipedia.org/wiki/Kunlun_Mountains",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Kunlun"
+   "title": "Kunlun (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Kunlun_(mythology)",
+   "via": "manual",
+   "status": "ok",
+   "from": "Kunlun",
+   "manual": true
   },
   "cnh-020": {
    "answer": "Queen Mother of the West",
@@ -5287,19 +5282,12 @@
   },
   "cnh-021": {
    "answer": "Penglai",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
+   "title": "Mount Penglai",
+   "url": "https://en.wikipedia.org/wiki/Mount_Penglai",
+   "via": "manual",
+   "status": "ok",
    "from": "Penglai",
-   "suggestions": [
-    "Mount Penglai",
-    "Penglai, Fujian",
-    "Penglai, Hainan",
-    "Penglai, Shandong",
-    "Penglai, Sichuan",
-    "Penglai Pagoda"
-   ]
+   "manual": true
   },
   "cnh-022": {
    "answer": "Eight Immortals",
