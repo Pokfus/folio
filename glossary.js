@@ -21360,7 +21360,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cotton_Kingdom": "c. 1800–1861",
 "Slave_trade_in_the_United_States": "1808–1865",
 "The_Impending_Crisis_of_the_South": "1857",
-"Cotton_Whigs": "c. 1840–1860",
+"Cotton_Whigs": "c. 1846–1860",
 "Lancashire_Cotton_Famine": "1861–1865",
 "Presidency_of_James_K._Polk": "1845–1849",
 "Oregon_boundary_dispute": "1818–1846",
