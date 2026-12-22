@@ -734,14 +734,14 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | City Dionysia | beginning disputed: third quarter of the 6th century BCE, or after 507/506 BCE; the traditional 534 BCE rests on a restored word; the Fasti's first preserved year 473/472 BCE | Delattre's review; Paleothodoros 2012; Lambert's review of Millis and Olson (`gr-588`) |
 | Tragic chorus | no line: an institution; Cleisthenes of Sicyon's transfer of the choruses and the chorus of the 4th century BCE in prose only | Herodotus 5.67; Hanink's review of Jackson (`gr-589`) |
 | Thespis | 6th century BCE; no year secure: 536 – 532 BCE (the 61st Olympiad) in the Suda; first performance between about 540 and 520 BCE on the Parian Marble, its number broken; the familiar 534 BCE is a modern reckoning | Suda On Line; Rotstein 2016; Poli Palladini's review; Paleothodoros 2012 (`gr-590`) |
-| Aeschylus | born about 525/524 BCE (prose only); first competed 499 BCE; Marathon 490 BCE; first won 484 BCE; Artemisium and Salamis 480 BCE (Pausanias), Plataea 479 BCE (Smith); the surviving plays 472 – 458 BCE, the *Persians* 472 BCE; the *Women of Aetna* 472 or 471 BCE (Smith); died at Gela 456/455 BCE | Suda On Line and its notes; Hammond 1972; Smith's *Dictionary* (`gr-591`) |
-| *Oresteia* | produced 458 BCE | Smith's *Dictionary*; Hammond 1972; Halleran's review (`gr-592`) |
-| *Prometheus Bound* | 460 – 450 BCE if Aeschylus wrote it; 440 – 430 BCE on a stylometric study that denies him the play (two rows, each said whose) | Sutton 1983; Barrios-Lech's review of Manousakis (`gr-593`) |
-| *Seven Against Thebes* | produced 467 BCE | Stama's review (in Italian); Hammond 1972 (`gr-594`) |
+| Aeschylus | born 525/524 BCE, reckoned back from the Parian Marble’s ages (35 at Marathon, 69 at death); first play about 499 BCE; Marathon 490 BCE; first victory 484 BCE; Artemisium and Salamis 480 BCE (Pausanias), Plataea 479 BCE (the ancient Life only); Persians 472 BCE; Women of Aetna about 470 BCE, an estimate; Oresteia 458 BCE; died at Gela 456/455 BCE; 13 or 28 victories, 70 to 90 plays | Rotstein 2016; Hammond 1972; Suda alphaiota 357; Life of Aeschylus (`gr-591`) |
+| *Oresteia* | produced 458 BCE, first prize; satyr play *Proteus* lost; reform of the Areopagus 462/461 BCE | Norwood 1920; Föllinger 2026; Shilo 2022; Macleod 1982 (`gr-592`) |
+| *Prometheus Bound* | date of production unknown; modern estimates 460 – 450 BCE (if Aeschylus wrote it) or 440 – 430 BCE (a computer study that denies him the play); authorship disputed | Sutton 1983; Barrios-Lech’s review of Manousakis; Mtvarelidze 2014 (`gr-593`) |
+| *Seven Against Thebes* | produced 467 BCE, first prize, last tragedy of its set, after the lost *Laius* and *Oedipus* and before the satyr play *The Sphinx*; the closing scene is suspected of being a later addition | Stama’s review (in Italian); Cameron 1968; Miola 2018 (`gr-594`) |
 | Sophocles | born about 497 BCE (the data section c. 497 BCE since 2026-12-15); first won 468 BCE; hellenotamias 443/442 BCE; general 441/440 BCE, and by Livius again 428 and 423/422 BCE; proboulos 413 BCE; died 406/405 BCE | Hammond 1988; Le Guen's review; Lendering, Livius; Hetrick's review (`gr-595`) |
 | *Oedipus Tyrannus* | no line: the 430s BCE on one edition, the 420s BCE on another (prose only) | Wallace's and Mahoney's reviews (`gr-596`; `gr-938` and `gr-939` still carry an unsourced "c. 429 BCE" row) |
 | *Antigone* | staged 442 – 441 BCE; a prize for old tragedies from 387/386 BCE | Jebb's introduction; Norwood; Gastaldi's review (in Spanish) (`gr-597`) |
-| *Ajax* | no line: undatable (probably the 440s BCE, prose only) | Norwood; Jebb (`gr-598`) |
+| *Ajax* | date unknown; among the earliest surviving plays of Sophocles, perhaps 460 – 440 BCE (style and politics, not a record) | Norwood 1920; Scodel 2003 (`gr-598`) |
 | *Philoctetes* | staged 409 BCE, first prize | Jebb's introduction (`gr-599`) |
 | Euripides | born 485 BCE on the Parian Marble, 480 BCE by the tradition (two rows); first staged 455 BCE; Alcestis 438, Medea 431, Hippolytus 428, Trojan Women 415, Orestes 408 BCE; died 406 BCE; Bacchae staged after his death, 405 BCE | Norwood; Suda; Lendering, Livius (`gr-600`) |
 
@@ -1985,12 +1985,13 @@ gr-586: 480; 431; 338
 gr-587: 405; 386; 338
 gr-588: 473
 gr-590: 540; 536
-gr-591: 525; 524; 499; 490; 456; 455
+gr-591: 525; 484; 458; 456
 gr-592: 458
-gr-593: 460; 450; 440; 430
+gr-593: 460; 440
 gr-594: 467
 gr-595: 497; 468; 441; 440; 406; 405
 gr-597: 442; 441
+gr-598: 460
 gr-599: 409
 gr-600: 480; 485; 455; 406
 gr-601: 431
