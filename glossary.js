@@ -17877,7 +17877,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gupta_Empire": "c. 320 – 550 CE",
 "Confucius": "c. 551 – 479 BCE",
 "Confucianism": "from the 5th century BCE",
-"Taoism": "from the 6th century BCE",
+"Taoism": "from the 4th century BCE",
 "Legalism_(Chinese_philosophy)": "4th – 3rd centuries BCE",
 "The_Art_of_War": "c. 475 – 221 BCE",
 "Terracotta_Army": "late 3rd century BCE",

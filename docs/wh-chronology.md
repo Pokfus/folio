@@ -409,10 +409,10 @@ Filled batch by batch, from the source each row names.
 | Qin Shi Huang: born / King of Qin / First Emperor / died | 259 / 247 / 221 / 210 BCE | Sima Qian (Chavannes) (`wh-404`) |
 | Qin dynasty / lordship (tradition) / revolts began | 221 – 207 BCE (206 also counted; `cnh-191`: 206) / 770 BCE / 209 BCE | Pines; Chavannes; Bevan et al. (`wh-405`) |
 | Terracotta Army / mausoleum begun / found | by 210 BCE / 247 or 246 BCE / 1974 | Quinn et al.; Ma et al. (`wh-406`) |
-| Great Wall: earliest walls / Qin river wall / Ming building / 2012 survey | c. 475 – 221 BCE / 214 BCE / 1465 – 1620 CE / 21,196 km | Li et al.; Chavannes; Yang et al.; Xinhua (`wh-407`) |
+| Great Wall: early walls (a Qi stretch of before 771 BCE was announced in 2025, not yet fully published) / Qin river wall / Ming building / 2012 survey | c. 475 – 221 BCE / 214 BCE / 1465 – 1620 CE / 21,196 km | Li et al.; Chavannes; Yang et al.; Xinhua (`wh-407`) |
 | Han dynasty: Western / Xin / Eastern / Emperor Wu | 206 BCE – 9 CE / 9 – 23 CE / 25 – 220 CE / 141 – 87 BCE (140 or 86 also given) | Asia for Educators; van Ess; Alfani et al. (`wh-408`) |
-| Silk Road: name coined / Zhang Qian returned / Xuanquanzhi relay station (`wh-409` is `undatable`) | 1877 / 126 BCE / 111 BCE – 109 CE | Waugh; Hirth; Yeh et al. (`wh-409`) |
-| Scholar-officials: Classics academicians / examinations ended | 136 BCE / 1905 | Liu; Theobald (`wh-410`) |
+| Silk Road: name in German print / defined more closely / Zhang Qian returned / regular caravans / Xuanquanzhi relay station (`wh-409` is `undatable`) | by 1838 / 1877 / 126 BCE / from c. 115 BCE / 111 BCE – 109 CE | Mertens; Waugh; Hirth; Major and Cook; Yeh et al. (`wh-409`) |
+| Scholar-officials: Classics academicians / examinations began under the Sui / opened to most literate men / ended | 136 BCE / 581 – 618 CE / c. 650 CE / 1905 | Major and Cook; Theobald; Wen et al. (`wh-410`) |
 | Sima Qian: born / castrated / letter to Ren An / died | c. 145 – 135 BCE / 98 BCE / 91 BCE / c. 86 – 74 BCE | Chavannes; Yang; Utah (`wh-411`) |
 | Papermaking: earliest finds / Cai Lun's report | c. 140 – 87 BCE / 105 CE | Drège; Hamburg CSMC; *Hou Han shu* via Carter (`wh-412`) |
 | Fall of the Han: Yellow Turbans / Dong Zhuo takes the capital / abdication | 184 / 189 / 220 CE | de Crespigny; Theobald (`wh-413`) |
@@ -1307,8 +1307,8 @@ wh-405: 221; 207; 210; 209
 wh-406: 210; 1974
 wh-407: 475; 221; 214; 1465; 1620
 wh-408: 206; 9; 23; 25; 220
-wh-409: 126; 111; 109; 1877
-wh-410: 136; 650; 1905
+wh-409: 126; 115; 1838; 1877
+wh-410: 136; 581; 618; 650; 1905
 wh-411: 145; 135; 98; 86; 74
 wh-412: 140; 87; 105; 1276
 wh-413: 184; 189; 220
