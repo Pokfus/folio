@@ -24488,7 +24488,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Plumb_bob": "4th Dynasty onwards",
 "Gebel_el-Silsila": "Middle Kingdom to Roman Period",
 "Unfinished_obelisk": "perhaps c. 1473–1458 BCE",
-"Royal_Cache": "10th century BCE; emptied 1881"
+"Royal_Cache": "10th century BCE; emptied 1881",
+"Djeme": "until the 9th century CE",
+"Mentuemhat": "7th century BCE",
+"Nitocris_I_(Divine_Adoratrice)": "adopted 656 BCE, died 580s BCE",
+"Thebaid": "3rd century BCE – 7th century CE",
+"El_Qurn": "sacred c. 1295–1069 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
