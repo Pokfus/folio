@@ -778,6 +778,17 @@
     "wh-148": ["Sangmin"], "wh-162": ["German_World_War_II_fortresses"], "wh-163": ["Sangmin"], "wh-164": ["Bastet"],
     "wh-169": ["Rashid", "Emirate"], "wh-173": ["Somatosensory_system"], "wh-174": ["Libu"], "wh-175": ["Libu"], "wh-179": ["Chōnin", "Sawonjeon"], "wh-184": ["Kali", "Sawonjeon"], "wh-185": ["Kali"],
     "wh-187": ["Overseer"], "wh-188": ["Successor_state"], "wh-198": ["Great_power"], "wh-200": ["Great_power"],
+    "wh-205": ["God"], "wh-209": ["Sense", "God"], "wh-215": ["Scale_(zoology)"], "wh-216": ["Pilgrims_(Plymouth_Colony)", "God"], "wh-217": ["Sangmin"],
+    "wh-219": ["State_of_Palestine"], "wh-222": ["God"], "wh-223": ["Battle_of_Midway", "Starets", "State_of_Palestine"], "wh-224": ["State_of_Palestine"],
+    "wh-226": ["Great_power"], "wh-227": ["The_Valley,_Anguilla"], "wh-231": ["Chōnin", "Millet_(Ottoman_Empire)"], "wh-238": ["Millet_(Ottoman_Empire)"],
+    "wh-240": ["Suda", "Spoke"], "wh-242": ["Ear", "Karma"], "wh-247": ["Sangmin"], "wh-250": ["Shu_(Egyptian_god)"], "wh-251": ["Buffer_solution"],
+    "wh-253": ["Sense"], "wh-256": ["Scale_(zoology)", "State_of_Palestine"], "wh-259": ["Spoke"], "wh-260": ["Somatosensory_system", "Spoke"],
+    "wh-265": ["Bronze_tripod_cauldron"], "wh-266": ["Starets", "Great_power"], "wh-267": ["Spoke", "Great_power"], "wh-268": ["Great_power"],
+    "wh-270": ["United_States_House_of_Representatives", "Spoke"], "wh-271": ["State_of_Palestine"], "wh-279": ["Great_power"],
+    "wh-282": ["Scale_(zoology)"], "wh-284": ["Starets"], "wh-285": ["Chōnin", "Spoke"], "wh-286": ["Ops"], "wh-288": ["Taste"],
+    "wh-290": ["United_States_House_of_Representatives", "Israel", "Cosmopolitan_distribution"], "wh-292": ["Spoke"], "wh-293": ["Taste"],
+    "wh-294": ["Spoke"], "wh-295": ["Menander"], "wh-296": ["Sense", "Assur"], "wh-297": ["Spoke"], "wh-298": ["Scale_(zoology)"], "wh-299": ["Spoke"],
+    "wh-300": ["Ops"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
@@ -810,10 +821,49 @@
     "us-190": ["United_States_Congress", "Starets"], "us-191": ["Madison", "Talent_(measurement)"], "us-192": ["King's_College,_Cambridge"],
     "us-193": ["Bishop", "Salem"], "us-194": ["Salem"], "us-195": ["Chōnin"], "us-196": ["New_York_City"], "us-197": ["Annapolis", "New_York_City"],
     "us-198": ["Ottawa"], "us-199": ["Ottawa"], "us-200": ["New_York_City", "Council", "United_States_Congress"],
+    "us-201": ["Tide"], "us-202": ["United_States_House_of_Representatives"], "us-204": ["United_States_Congress"],
+    "us-206": ["United_States_Congress", "United_States_House_of_Representatives"], "us-207": ["United_States_House_of_Representatives"],
+    "us-208": ["New_York_City"], "us-210": ["Julius_Caesar", "New_York_City", "United_States_House_of_Representatives"], "us-211": ["Sears"],
+    "us-213": ["United_States_House_of_Representatives"], "us-215": ["New_York_City"],
+    "us-218": ["Bernard_Montgomery", "Castle", "Chōnin", "United_States_House_of_Representatives"],
+    "us-219": ["Castle", "Isaac_Newton", "United_States_House_of_Representatives"], "us-224": ["Council", "Quebec_City"],
+    "us-225": ["Council", "United_States_Congress"], "us-226": ["New_York_City", "United_States_Congress"], "us-227": ["United_States_Congress"],
+    "us-228": ["New_York_City", "Quebec_City"], "us-229": ["Truth", "United_States_Congress"], "us-231": ["Cambridge"],
+    "us-233": ["United_States_Congress", "United_States_House_of_Representatives", "York"], "us-234": ["United_States_Congress"],
+    "us-235": ["United_States_Congress"], "us-236": ["New_York_City", "Savanna", "United_States_Congress"], "us-237": ["Chōnin", "New_York_City"],
+    "us-238": ["White_movement"], "us-239": ["United_States_Congress"], "us-240": ["New_York_City", "United_States_Congress"],
+    "us-241": ["Bernard_Montgomery", "New_York_City", "Quebec_City", "United_States_Congress"], "us-242": ["New_York_City", "United_States_Congress"],
+    "us-243": ["New_York_City", "United_States_Congress"], "us-244": ["Louisiana"], "us-245": ["New_York_City", "Ring_shout"], "us-247": ["Jamaica"],
+    "us-249": ["Princeton_University"], "us-250": ["Nassau", "Princeton_University"], "us-251": ["Mohawk_people", "New_York_City"],
+    "us-252": ["New_York_City"], "us-255": ["Raga"], "us-256": ["Lieutenant_general_(United_States)", "New_York_City"], "us-257": ["Savanna", "Tide"],
+    "us-258": ["Early_American_currency"], "us-260": ["Princeton_University", "Savanna", "United_States_House_of_Representatives"],
+    "us-262": ["Cherokee", "Early_American_currency", "United_States_House_of_Representatives"],
+    "us-263": ["Early_American_currency", "Wilmington_(Delaware)"], "us-264": ["Serapis", "United_States_Congress"], "us-265": ["Serapis"],
+    "us-266": ["United_States_Congress"], "us-269": ["United_States_Congress"], "us-270": ["New_York_City"], "us-271": ["Ethiopia"],
+    "us-272": ["New_York_City"], "us-273": ["Council", "Ottawa"], "us-274": ["United_States_Congress"],
+    "us-275": ["Council", "Roman_censor", "United_States_Congress"], "us-276": ["Senate", "United_States_Congress"],
+    "us-277": ["Princeton_University", "United_States_Congress"], "us-278": ["New_York_City", "United_States_Congress"],
+    "us-279": ["United_States_Congress"], "us-280": ["United_States_Congress"], "us-282": ["New_York_City", "United_States_Congress"],
+    "us-283": ["United_States_Congress", "United_States_House_of_Representatives"], "us-285": ["New_York_City", "United_States_Congress"],
+    "us-287": ["United_States_Congress"], "us-289": ["United_States_Congress"], "us-290": ["Madison", "New_York_City"],
+    "us-297": ["Somatosensory_system"], "us-298": ["Madison", "Montpelier", "United_States_Congress"], "us-300": ["Madison"]
+  };
+  /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
+     (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
+  const GLOSS_OFF_CARD_CNH = {
+    "cnh-205": ["Sui_dynasty", "Indirect_rule"], "cnh-206": ["Ming_Great_Wall"], "cnh-214": ["Hegemon_system"], "cnh-215": ["Hegemon_system"],
+    "cnh-216": ["Zhang_Liang_(Yellow_Turban)"], "cnh-217": ["Zhang_Liang_(Yellow_Turban)"], "cnh-218": ["Zhang_Liang_(Yellow_Turban)"],
+    "cnh-226": ["Great_power"], "cnh-231": ["Wu_wei"], "cnh-234": ["Xianyang"], "cnh-237": ["Starets"], "cnh-239": ["Yuan_dynasty"],
+    "cnh-244": ["Great_power"], "cnh-245": ["Earth"], "cnh-247": ["Liu_Ying_(prince)"], "cnh-248": ["Spoke"],
+    "cnh-254": ["Shu_(Egyptian_god)", "Starets"], "cnh-255": ["Shu_(Egyptian_god)"], "cnh-259": ["Four_Symbols"], "cnh-260": ["Yuan_dynasty"],
+    "cnh-261": ["Four_Books"], "cnh-262": ["Guiyang", "Raga"], "cnh-263": ["Academy"], "cnh-264": ["Shun", "Talent_(measurement)"],
+    "cnh-265": ["Shun", "Sun", "Great_power"], "cnh-268": ["Earth"], "cnh-269": ["Pax_Tokugawa"], "cnh-273": ["Shu_(Egyptian_god)"],
+    "cnh-278": ["Taste"], "cnh-279": ["Shu_(Egyptian_god)"], "cnh-284": ["Sun"], "cnh-285": ["Sun", "Starets"], "cnh-288": ["Landed_gentry_in_China"],
+    "cnh-290": ["Shu_(Egyptian_god)"], "cnh-296": ["Colony"], "cnh-300": ["Tao"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id]);
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id]);
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }

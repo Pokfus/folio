@@ -67609,18 +67609,19 @@
   },
   "eg-225": {
    "answer": "Tell el-Maskhuta",
-   "title": "Pithom",
-   "url": "https://en.wikipedia.org/wiki/Pithom",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Tell el-Maskhuta"
+   "title": "Tell el-Maschuta",
+   "url": "https://en.wikipedia.org/wiki/Tell_el-Maschuta",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-226": {
-   "answer": "Khyan",
-   "title": "Khyan",
-   "url": "https://en.wikipedia.org/wiki/Khyan",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Hyksos",
+   "title": "Hyksos",
+   "url": "https://en.wikipedia.org/wiki/Hyksos",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-227": {
    "answer": "Against Apion",
@@ -67730,19 +67731,20 @@
    "status": "ok"
   },
   "eg-232": {
-   "answer": "Egyptian chariot",
+   "answer": "chariot",
    "title": "Chariotry in ancient Egypt",
    "url": "https://en.wikipedia.org/wiki/Chariotry_in_ancient_Egypt",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Egyptian chariot"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-233": {
-   "answer": "recurve bow",
-   "title": "Recurve bow",
-   "url": "https://en.wikipedia.org/wiki/Recurve_bow",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "composite bow",
+   "title": "Composite bow",
+   "url": "https://en.wikipedia.org/wiki/Composite_bow",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-234": {
    "answer": "khopesh",
@@ -67864,11 +67866,12 @@
    "status": "ok"
   },
   "eg-251": {
-   "answer": "Ahhotep I",
-   "title": "Ahhotep I",
-   "url": "https://en.wikipedia.org/wiki/Ahhotep_I",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "New Kingdom",
+   "title": "New Kingdom of Egypt",
+   "url": "https://en.wikipedia.org/wiki/New_Kingdom_of_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-252": {
    "answer": "Eighteenth Dynasty of Egypt",
@@ -67913,11 +67916,12 @@
    "status": "ok"
   },
   "eg-258": {
-   "answer": "Speos Artemidos",
-   "title": "Speos Artemidos",
-   "url": "https://en.wikipedia.org/wiki/Speos_Artemidos",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Hatshepsut",
+   "title": "Hatshepsut",
+   "url": "https://en.wikipedia.org/wiki/Hatshepsut",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-259": {
    "answer": "Chapelle Rouge",
@@ -67969,11 +67973,12 @@
    ]
   },
   "eg-265": {
-   "answer": "Festival Hall of Thutmose III",
-   "title": "Festival Hall of Thutmose III",
-   "url": "https://en.wikipedia.org/wiki/Festival_Hall_of_Thutmose_III",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Thutmose III",
+   "title": "Thutmose III",
+   "url": "https://en.wikipedia.org/wiki/Thutmose_III",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-266": {
    "answer": "Battle of Megiddo",
@@ -67990,11 +67995,12 @@
    "status": "ok"
   },
   "eg-268": {
-   "answer": "Retjenu",
-   "title": "Retjenu",
-   "url": "https://en.wikipedia.org/wiki/Retjenu",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Canaan",
+   "title": "Canaan",
+   "url": "https://en.wikipedia.org/wiki/Canaan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-269": {
    "answer": "Djehuty",
@@ -68075,39 +68081,44 @@
    "status": "ok"
   },
   "eg-280": {
-   "answer": "Kadashman-Enlil I",
-   "title": "Kadashman-Enlil I",
-   "url": "https://en.wikipedia.org/wiki/Kadashman-Enlil_I",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Babylonia",
+   "title": "Babylonia",
+   "url": "https://en.wikipedia.org/wiki/Babylonia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-281": {
-   "answer": "Rib-Hadda",
-   "title": "Rib-Hadda",
-   "url": "https://en.wikipedia.org/wiki/Rib-Hadda",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Amarna letters",
+   "title": "Amarna letters",
+   "url": "https://en.wikipedia.org/wiki/Amarna_letters",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-282": {
-   "answer": "Tushratta",
-   "title": "Tushratta",
-   "url": "https://en.wikipedia.org/wiki/Tushratta",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Mitanni",
+   "title": "Mitanni",
+   "url": "https://en.wikipedia.org/wiki/Mitanni",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-283": {
-   "answer": "Suppiluliuma I",
-   "title": "Šuppiluliuma I",
-   "url": "https://en.wikipedia.org/wiki/%C5%A0uppiluliuma_I",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Hittites",
+   "title": "Hittites",
+   "url": "https://en.wikipedia.org/wiki/Hittites",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-284": {
-   "answer": "Menkheperraseneb I",
-   "title": "Menkheperraseneb I",
-   "url": "https://en.wikipedia.org/wiki/Menkheperraseneb_I",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Keftiu",
+   "title": "Keftiu",
+   "url": "https://en.wikipedia.org/wiki/Keftiu",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-285": {
    "answer": "Burna-Buriash II",
@@ -68181,17 +68192,11 @@
   },
   "eg-294": {
    "answer": "Tomb of Kheruef",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "List of Theban tombs",
-    "TT192",
-    "Akhenaten",
-    "Amenhotep III",
-    "TT407"
-   ]
+   "title": "TT192",
+   "url": "https://en.wikipedia.org/wiki/TT192",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-295": {
    "answer": "commemorative scarabs of Amenhotep III",
@@ -68201,11 +68206,12 @@
    "status": "ok"
   },
   "eg-296": {
-   "answer": "KV55",
-   "title": "KV55",
-   "url": "https://en.wikipedia.org/wiki/KV55",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Akhenaten",
+   "title": "Akhenaten",
+   "url": "https://en.wikipedia.org/wiki/Akhenaten",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-297": {
    "answer": "Tomb of Ramose",
@@ -68243,11 +68249,12 @@
    "status": "ok"
   },
   "eg-211": {
-   "answer": "Henenu",
-   "title": "Henenu (high steward)",
-   "url": "https://en.wikipedia.org/wiki/Henenu_(high_steward)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Punt",
+   "title": "Land of Punt",
+   "url": "https://en.wikipedia.org/wiki/Land_of_Punt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-212": {
    "answer": "Serabit el-Khadim",
@@ -68257,11 +68264,12 @@
    "status": "ok"
   },
   "eg-213": {
-   "answer": "Wah-Sut",
-   "title": "Wah-Sut",
-   "url": "https://en.wikipedia.org/wiki/Wah-Sut",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Abydos",
+   "title": "Abydos, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Abydos,_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-214": {
    "answer": "Heliopolis",
