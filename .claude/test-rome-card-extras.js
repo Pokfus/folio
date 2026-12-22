@@ -209,9 +209,18 @@ const srv = http.createServer((rq, rs) => {
   catch (e) { console.log("(playwright not on NODE_PATH — skipped)\n0 passed, 0 failed"); process.exit(0); }
   await new Promise((r) => srv.listen(8825, r));
   const b = await chromium.launch(process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {});
-  const page = await b.newPage({ viewport: { width: 900, height: 1000 } });
-  const errs = []; page.on("pageerror", (e) => errs.push(e.message));
+  /* A fresh page every 20 cards (2026-12-22): one page reloaded some 180 times over held 1.4 GB in its renderer, and Chromium was
+     killed for it part-way through ("Page crashed"), with every check before it green. The page-error guard goes onto each page. */
+  const errs = []; let page = null, opened = 0;
+  const freshPage = async () => {
+    if (page) await page.close();
+    page = await b.newPage({ viewport: { width: 900, height: 1000 } });
+    page.on("pageerror", (e) => errs.push(e.message));
+  };
+  await freshPage();
   const open = async (id) => {
+    if (opened && opened % 20 === 0) await freshPage();
+    opened++;
     await page.goto("http://127.0.0.1:8825/#card/" + id); await page.reload();
     await page.waitForFunction(() => document.querySelector("#cpgBack .abstract .ttip"), null, { timeout: 60000 });
     await page.waitForTimeout(600);
