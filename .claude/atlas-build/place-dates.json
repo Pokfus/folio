@@ -145,7 +145,7 @@
   "Q81248": {"name":"Cassandreia","id":"pl:q81248","card":[-600,"gr-526","Founded"],"use":"card","from":-600},
   "Q81788": {"name":"Giza","id":"city:1159146947","pleiades":[-2670,"442962448"],"use":"pleiades","from":-2670},
   "Q83285": {"name":"Durrës","id":"city:1159144543","card":[-627,"gr-524","Founding"],"use":"card","from":-627},
-  "Q83317": {"name":"Mosul","id":"city:1159150087","P1249":700,"guard":["wh-283",-1800]},
+  "Q83317": {"name":"Mosul","id":"city:1159150087","P1249":700,"guard":["wh-283",-705]},
   "Q99956": {"name":"Sarsina","id":"pl:q99956","pleiades":[-550,"413306"],"use":"pleiades","from":-550},
   "Q101583": {"name":"Thebes, Egypt","id":"pl:q101583","pleiades":[-2600000,"786017"]},
   "Q124281": {"name":"Antinoöpolis","id":"pl:q124281","card":[130,"eg-614","Founded"],"pleiades":[-30,"756518"],"guard":["rm-510",128]},
