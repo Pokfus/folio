@@ -26448,11 +26448,11 @@
   },
   "rm-372": {
    "answer": "will of Julius Caesar",
-   "title": "Assassination of Julius Caesar",
-   "url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Will of Julius Caesar"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "rm-373": {
    "answer": "War of Mutina",
