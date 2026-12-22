@@ -674,9 +674,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the siege of Jerusalem / the outer wall taken | April – September 70 CE / May 70 CE | `rm-469` |
 | the Second Temple: built / Herod's rebuilding / destroyed | 520 – 516 BCE / 20 – 19 BCE / 70 CE | `rm-470` |
 | Domitian: born / reigned / killed | 24 October 51 CE / 81 – 96 CE / 18 September 96 CE | `rm-481`, `rm-489`, `rm-490` |
-| the informers curbed by Nerva | 96 CE | `rm-482` |
-| Domitian's Dacian War / Tapae | 85 – 89 CE / 88 CE (Soria Molina) | `rm-483` |
-| Agricola: born / governor of Britain / died | 13 June 40 CE / 77 – 84 CE or 78 – 85 CE / 23 August 93 CE | `rm-484` |
+| the informers: punished by Titus / used by Domitian / curbed by Nerva | 79 – 81 CE / from 89 CE / 96 CE | `rm-482` |
+| Domitian's Dacian War / Tapae | 85 – 89 CE (Fuscus killed probably 86 CE) / 88 CE (Soria Molina) | `rm-483` |
+| Agricola: born / governor of Britain / died | 13 June 40 CE / 77 – 84 CE or 78 – 85 CE (Mons Graupius 83 or 84 CE) / 23 August 93 CE | `rm-484` |
 | the Battle of Mons Graupius | 83 CE (Breeze) or 84 CE (Burn, Woolliscroft) | `rm-485` |
 | Inchtuthil: in use / demolished | c. 83 – 87 CE / 86 or 87 CE | `rm-486` |
 | the Flavian Palace: begun / completed | c. 81 CE / c. 92 CE | `rm-487` |
