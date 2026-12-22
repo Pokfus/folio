@@ -437,11 +437,11 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | Song: Duke Xiang / the assembly / the Hong battle / the peace covenant / title of king / destroyed | 650 – 637 BCE / 641 BCE / 638 BCE / 546 BCE / 318 BCE / 286 BCE | `cnh-157` |
 | Yue: at war with Wu / overthrown by Chu | 496 – 473 BCE / between c. 334 and 306 BCE (disputed; not a fixed 333) | `cnh-158` |
 | covenants: the peace covenant / the Houma and Wenxian tablets | 546 BCE / 5th century BCE (one study: c. 442 – 424 BCE for some) | `cnh-160` |
-| Spring and Autumn warfare | c. 770 – 475 BCE | `cnh-161` |
-| the partition of Jin: divided / recognised / dissolved | 453 BCE / 403 BCE / 376 BCE | `cnh-162` |
-| the Warring States: three openings | c. 475 / 453 / 403 – 221 BCE | `cnh-163` |
-| the seven states formed / conquered | 403 – 386 BCE / 230 – 221 BCE | `cnh-164` |
-| Wei: ascendancy / recognised / destroyed | 424 – 340 BCE / 403 BCE / 225 BCE | `cnh-165` |
+| Spring and Autumn warfare | c. 770 – 476 BCE | `cnh-161` |
+| the partition of Jin: divided / recognised / last duke ousted | 453 BCE / 403 BCE / 376 BCE (another Shiji chapter still moves a ruler of Jin later) | `cnh-162` |
+| the Warring States: openings in use | c. 475 / 481 / 453 / 403 – 221 BCE | Falkenhausen 2006 (`cnh-163`) |
+| Han, Zhao, Wei recognised / the Tian of Qi / the seven stand out / Qin conquers the other six | 403 BCE / 386 BCE / by about 300 BCE / 230 – 221 BCE | `cnh-164` |
+| Wei: Marquis Wen / King Hui's league / Maling / destroyed | c. 445 – 396 BCE (424 – 387 in the Shiji) / 356 BCE / 341 BCE / 225 BCE | Milburn 2016; Eno 2010 (`cnh-165`, `cnh-167`) |
 | Shang Yang's reforms: first / second decrees | 356 BCE / 350 BCE | `cnh-169` |
 | Qin after Shang Yang / royal title / Shu taken | 338 – 221 BCE / 325 BCE / 316 BCE | `cnh-170` |
 | Warring States warfare / cavalry adopted in Zhao | c. 475 – 221 BCE / 307 BCE | `cnh-171` |
@@ -1499,11 +1499,11 @@ cnh-156: 722; 481; 249
 cnh-157: 638; 546; 286
 cnh-158: 473; 334; 306
 cnh-160: 651; 546; 500; 400
-cnh-161: 770; 475
+cnh-161: 770; 476; 632
 cnh-162: 453; 403; 376
 cnh-163: 475; 453; 403; 221
 cnh-164: 403; 386; 230; 221
-cnh-165: 424; 340; 403; 225
+cnh-165: 445; 396; 403; 356; 341
 cnh-169: 356; 350
 cnh-170: 338; 221; 325; 316
 cnh-171: 475; 221; 453; 307
