@@ -235,7 +235,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-366 Sea Peoples → Peleset (wh-278, gr-108) — **rewritten to Sea Peoples, Dec 2026** (`docs/full-audits/eg-301-400.md`)
 - eg-371 Late Bronze Age collapse → Alashiya (wh-279) — **rewritten to Late Bronze Age collapse, Dec 2026** (`docs/full-audits/eg-301-400.md`)
 - eg-383 Deir el-Medina absence register → Ostracon BM EA 5634 (not on the first list: a museum number no reader could be asked for) — **rewritten, Dec 2026** (`docs/full-audits/eg-301-400.md`)
-- eg-392 Karnak → Temple of Khonsu (wh-228)
+- eg-392 Karnak → Temple of Khonsu (wh-228) — **rewritten to Karnak, Dec 2026** (`docs/full-audits/eg-301-400.md`)
 - eg-325 Tomb of Tutankhamun → KV62 (not on the first list) — **rewritten to Tomb of Tutankhamun, Dec 2026** (`docs/full-audits/eg-301-400.md`)
 - eg-341 Tomb of Seti I → KV17 (not on the first list) — **rewritten to Tomb of Seti I, Dec 2026** (`docs/full-audits/eg-301-400.md`)
 - eg-352 Tomb of Nefertari → QV66 (not on the first list) — **rewritten to Tomb of Nefertari, Dec 2026** (`docs/full-audits/eg-301-400.md`)

@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"18ae821c85739409","counts":{"terms":1825,"points":1589,"countries":236,"windows":2927,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d9089b6424998ebd","counts":{"terms":1826,"points":1590,"countries":236,"windows":2926,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -909,6 +909,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"18ae821c85739409","counts":
 "Lusaka":"city:1159150571",
 "Luxembourg":"adm0:lux",
 "Luxembourg_(city)":"adm0:lux",
+"Luxor_Temple":"pl:q319841",
 "Lycopolis_(Delta)":"pl:q1878691",
 "Lyon":"city:1159150845",
 "Lüshunkou_District":"pl:q623329",
@@ -3280,7 +3281,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"18ae821c85739409","counts":
 "Lusaka":[28.281,-15.415,"capital",0,0,0],
 "Luxembourg":[6.08,49.73,"country","adm0:lux",0,40,5.72,49.44,6.5,50.17],
 "Luxembourg_(city)":[6.08,49.73,"country","adm0:lux",0,40,5.72,49.44,6.5,50.17],
-"Luxor_Temple":[32.61,25.721,"coord",0,0,0],
+"Luxor_Temple":[32.639,25.7,"site",0,0,0],
 "Luzon":[121,16,"coord",0,0,0],
 "Lycopolis_(Delta)":[31.056,30.909,"site",0,0,0],
 "Lydia":[28.04,38.488,"coord",0,0,0],
@@ -4375,7 +4376,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"18ae821c85739409","counts":
 "Temple_of_Isis_and_Serapis":[12.479,41.897,"site",0,0,0],
 "Temple_of_Jupiter_Optimus_Maximus":[12.481,41.898,"coord",0,0,0],
 "Temple_of_Kalabsha":[32.867,23.961,"site",0,0,0],
-"Temple_of_Khonsu":[32.658,25.718,"coord",0,0,0],
 "Temple_of_Kom_Ombo":[32.95,24.467,"coord",0,0,0],
 "Temple_of_Seti_I_(Abydos)":[31.919,26.185,"coord",0,0,0],
 "Temples_of_Wadi_es-Sebua":[32.545,22.793,"coord",0,0,0],

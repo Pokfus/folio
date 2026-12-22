@@ -75678,11 +75678,12 @@
    "status": "ok"
   },
   "eg-392": {
-   "answer": "Temple of Khonsu",
-   "title": "Temple of Khonsu",
-   "url": "https://en.wikipedia.org/wiki/Temple_of_Khonsu",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Karnak",
+   "title": "Karnak",
+   "url": "https://en.wikipedia.org/wiki/Karnak",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-393": {
    "answer": "Precinct of Amun-Re",

@@ -1077,7 +1077,7 @@ safe.
 ### Thebes, Karnak and the royal tombs — `eg-thebes`
 
     eg-391  Thebes
-    eg-392  Temple of Khonsu
+    eg-392  Karnak
     eg-393  Precinct of Amun-Re
     eg-394  Great Hypostyle Hall
     eg-395  Lateran Obelisk
