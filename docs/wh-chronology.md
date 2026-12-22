@@ -394,7 +394,7 @@ Filled batch by batch, from the source each row names.
 | Edicts of Ashoka: issued / deciphered / Maski find | c. 257 – 242 BCE (Dhammika; 259 in the older reckoning of Thomas) / 1837 / 1915 | Thomas; Prinsep (`wh-387`) |
 | Buddhism reaches Sri Lanka / China / Korea / Japan | c. 246 BCE / by c. 65 CE / 372 CE / 538 or 552 CE | Barnett; Hill; Muller (`wh-388`) |
 | Indo-Greek kingdoms / Menander | c. 200 BCE – c. 10 CE / c. 165 – 130 BCE (`gr-785`: c. 155 – 130) | Rapson; Bopearachchi (`wh-390`) |
-| Kushan Empire: Kujula in dated texts / Kanishka's year one / Sasanian vassals | c. 75 – 89 CE / 127 CE (most; 78 CE also held) / c. 224 – 270 CE | Falk; Rienjang and Stewart; Cribb (`wh-391`) |
+| Kushan Empire: Kujula Kadphises / Kanishka's year one / Bactria lost to the Sasanians | 1st century CE (dated texts c. 76 – 90 in Cribb) / 127 CE (most; 78 CE also held) / from c. 230 CE, the Kushan line in the south into the 4th century | Cribb 2018; Rienjang and Stewart (`wh-391`) |
 | Gandharan (Greco-Buddhist) art | c. 50 – 500 CE | Rienjang and Stewart (`wh-392`) |
 | Gupta Empire / Gupta era begins | c. 320 – 550 CE / 319 – 320 CE | Smith; Fleet (`wh-393`) |
 | Hindu–Arabic numerals: full system / Gwalior zero / Liber Abaci | c. 550 CE / 876 CE / 1202 | Plofker et al.; Casselman; Smith and Karpinski (`wh-394`) |
@@ -1289,7 +1289,7 @@ wh-387: 257; 242; 1837
 wh-388: 246; 65; 372; 538; 552
 wh-389: 100
 wh-390: 200; 10; 165; 130
-wh-391: 75; 89; 127; 78; 224; 270
+wh-391: 127; 78; 230
 wh-392: 50; 500
 wh-393: 319; 320; 550; 380; 415
 wh-394: 550; 876; 1202
