@@ -413,16 +413,16 @@ Filled batch by batch, from the source each row names.
 | Han dynasty: Western / Xin / Eastern / Emperor Wu | 206 BCE – 9 CE / 9 – 23 CE / 25 – 220 CE / 141 – 87 BCE (140 or 86 also given) | Asia for Educators; van Ess; Alfani et al. (`wh-408`) |
 | Silk Road: name in German print / defined more closely / Zhang Qian returned / regular caravans / Xuanquanzhi relay station (`wh-409` is `undatable`) | by 1838 / 1877 / 126 BCE / from c. 115 BCE / 111 BCE – 109 CE | Mertens; Waugh; Hirth; Major and Cook; Yeh et al. (`wh-409`) |
 | Scholar-officials: Classics academicians / examinations began under the Sui / opened to most literate men / ended | 136 BCE / 581 – 618 CE / c. 650 CE / 1905 | Major and Cook; Theobald; Wen et al. (`wh-410`) |
-| Sima Qian: born / castrated / letter to Ren An / died | c. 145 – 135 BCE / 98 BCE / 91 BCE / c. 86 – 74 BCE | Chavannes; Yang; Utah (`wh-411`) |
-| Papermaking: earliest finds / Cai Lun's report | c. 140 – 87 BCE / 105 CE | Drège; Hamburg CSMC; *Hou Han shu* via Carter (`wh-412`) |
+| Sima Qian: born / castrated / letter to Ren An / died | 145 or 135 BCE / c. 98 BCE / 91 BCE, authorship debated / unknown, often given as c. 86 BCE | Major and Cook; Fuehrer; Yang; Utah (`wh-411`) |
+| Papermaking: earliest finds / Cai Lun's report | c. 200 – 100 BCE, in early Western Han tombs (whether true paper is disputed) / 105 CE | Ma et al. 2025; Major and Cook; Hamburg CSMC; *Hou Han shu* via Carter (`wh-412`) |
 | Fall of the Han: Yellow Turbans / Dong Zhuo takes the capital / abdication | 184 / 189 / 220 CE | de Crespigny; Theobald (`wh-413`) |
 | Three Kingdoms: span / Wu's emperor / Shu fell / Wei ended | 220 – 280 CE / 229 / 263 / 266 CE (Theobald ends Wei in 265) | de Crespigny; Theobald (`wh-414`) |
 | Buddhism in China: first evidence / An Shigao / Yungang / persecution | by 65 CE / c. 148 – 170 CE / 460 – 524 CE / 845 CE | Theobald; Zacchetti (`wh-415`) |
-| Kush: Napatan / Meroitic / 25th Dynasty | c. 1070 – 300 BCE (one study; a late 9th century BCE start also given) / c. 300 BCE – 350 CE / c. 742 – 656 BCE | Peeters et al.; Adams; EBSCO (`wh-416`) |
-| Meroë: settled / capital / Roman war | c. 800 – 600 BCE / c. 300 BCE – 300 CE / c. 25 BCE | Humphris and Scheibner; Carey et al. (`wh-417`) |
-| Aksum: common frame / coinage / Ezana converts | c. 150 BCE – 700 CE (Hagos's frame) / c. 270 CE / c. 340 CE | Hagos; Phillipson (`wh-418`) |
-| Nok culture: began / figures made / first found | c. 1500 BCE / c. 900 – 400 BCE / 1928 | Breunig; Dunne et al.; Atwood (`wh-419`) |
-| Bantu expansion: began / forest crossing (one model) / Great Lakes | c. 6,000 – 4,000 / c. 4,420 / c. 2,600 years ago | Fortes-Lima et al.; Koile et al.; Semo et al. (`wh-420`) |
+| Kush: Napatan / Meroitic / 25th Dynasty | c. 1070 – 300 BCE (one study; a late 9th century BCE start also given) / c. 300 BCE – 350 CE / c. 747 – 656 BCE | Peeters et al.; Adams; Kendall (`wh-416`) |
+| Meroë: settled / capital / Roman war | c. 800 – 600 BCE / by c. 300 BCE, perhaps from c. 590 BCE, to the end of the kingdom c. 350 CE / c. 25 BCE | Humphris and Scheibner; Carey et al.; Kendall (`wh-417`) |
+| Aksum: Aksumite phases / coinage / Ezana converts | c. 80 BCE – 825 CE (radiocarbon sequence) / c. 270 CE / c. 340 CE | Harrower et al. 2019; Phillipson (`wh-418`) |
+| Nok culture: span / figures made / iron smelting / first found | c. 1500 – 1 BCE / c. 900 – 400 BCE / from c. 750 – 550 BCE / 1928 | Champion et al. 2023; Breunig (`wh-419`) |
+| Bantu expansion: began / forest crossing (one model) / forest widely settled | c. 6,000 – 4,000 / c. 4,400 / c. 2,700 years ago | Fortes-Lima et al.; Koile et al.; Seidensticker et al. (`wh-420`) |
 | Garamantes: phase frame / Balbus's campaign / Maternus | c. 1000 BCE – 700 CE (Fezzan Project) / c. 20 BCE / c. 88 – 92 CE | Mattingly et al. (`wh-421`) |
 | Trade with Punt (first mention in Sahure's annal to Ramesses III) | c. 2500 – 1170 BCE | Dominy et al.; Breasted (`wh-422`; `wh-423` is `undatable`) |
 | Olmec era / San Lorenzo peak / La Venta | c. 1500 – 400 BCE (one source 1500 – 600) / c. 1400 – 1000 BCE / c. 900 – 400 BCE | Stark and Stoner; Blomster and Salazar; Šprajc et al. (`wh-424`; `wh-425` is `undatable`) |
@@ -1309,16 +1309,16 @@ wh-407: 475; 221; 214; 1465; 1620
 wh-408: 206; 9; 23; 25; 220
 wh-409: 126; 115; 1838; 1877
 wh-410: 136; 581; 618; 650; 1905
-wh-411: 145; 135; 98; 86; 74
-wh-412: 140; 87; 105; 1276
+wh-411: 145; 135; 98; 86
+wh-412: 200; 100; 105
 wh-413: 184; 189; 220
 wh-414: 220; 280; 263; 266
 wh-415: 65; 402; 460; 524; 845
-wh-416: 1070; 300; 742; 656; 350
-wh-417: 800; 600; 300
-wh-418: 150; 700; 270; 340
-wh-419: 1500; 900; 400; 1928
-wh-420: 6,000; 4,000; 4,420; 2,600
+wh-416: 1070; 300; 747; 656; 350
+wh-417: 800; 600; 300; 590; 350
+wh-418: 80; 825; 270; 340
+wh-419: 1500; 1; 900; 400; 750; 550
+wh-420: 6,000; 4,000; 2,700
 wh-421: 1000; 700; 500; 400; 20
 wh-422: 2500; 1170
 wh-423: 500; 400; 700; 800
