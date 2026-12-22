@@ -250,6 +250,10 @@ body.hc .card-stars .cs-lbl, body.hc .card-stars .cs-pct{color:var(--ink); opaci
    strength in Sep 2026 and therefore inherits the same failure. Its `.done` state is the gold, which is
    re-toned by the rules beside it rather than here. */
 body.hc .crit-row:not(.done) .crit-lbl{color:var(--ink); opacity:1;}
+/* ...and the data section's labels, that indigo at .55; and the answer's kind ("Era", "Battle"), a quiet token over the answer box's
+   tint: 4.26 (2026-12-22, test-a11y.js). */
+body.hc .ans-kind{color:var(--ink-soft);}
+body.hc .dt-k{color:var(--ink); opacity:1;}
 /* THE GRADE BAR IS THE SAME CASE AGAIN AND IS THE SITE'S MOST-USED CONTROL (Aug 2026, found the day
    `test-a11y.js` first reached a study card — the route list deliberately has no `study`, so every one
    of these had been failing since the bar was built and nothing had ever measured them). All three of
@@ -7311,6 +7315,9 @@ select.af-sel{cursor:pointer; padding-right:30px; background-image:linear-gradie
 
 /* multi-select rows */
 .admin-card-row{display:flex; align-items:stretch; gap:0; padding:0;}
+/* The list draws every card and every term (17,000+ rows): without this each keystroke in the editor beside it
+   relaid all of them, seconds at a time (2026-12-22). */
+.admin-card-row{content-visibility:auto; contain-intrinsic-size:auto 58px;}
 .admin-card-row.selected{background:color-mix(in srgb, var(--indigo) 8%, transparent);}
 .acr-check{flex:none; display:flex; align-items:center; padding:0 5px 0 10px; cursor:pointer;}
 .acr-check input{position:absolute; opacity:0; width:0; height:0;}

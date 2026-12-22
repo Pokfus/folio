@@ -281,9 +281,12 @@ const PROBE = () => {
   await page.waitForTimeout(1400);
   // the banner starts nothing since Oct 2026 — a session begins from a deck's row, past the order picker
   await page.evaluate(() => { const b = document.querySelector(".active-deck[data-review]"); if (b) b.click(); });
-  await page.waitForTimeout(900);
+  // the picker and the card are waited for, not guessed at: a slow runner swept a page with no card on it (2026-12-22)
+  await page.waitForSelector("#opSkip, #reveal-btn", { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(300);
   await page.evaluate(() => { const b = document.querySelector("#opSkip"); if (b) b.click(); });
-  await page.waitForTimeout(1500);
+  await page.waitForSelector("#reveal-btn", { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(600);
   await page.evaluate(() => { const r = document.querySelector("#reveal-btn"); if (r) r.click(); });
   /* WAIT FOR THE BACK, DON'T GUESS AT IT. A card's heavy half is fetched per collection (see
      CARD_EXTRA_FIELDS), so on a cold deck the reveal completes one network round trip after the
@@ -364,10 +367,14 @@ const PROBE = () => {
     await hcPage.waitForTimeout(1400);
     // the banner starts nothing since Oct 2026 — a session begins from a deck's row, past the order picker
     await hcPage.evaluate(() => { const b = document.querySelector(".active-deck[data-review]"); if (b) b.click(); });
-    await hcPage.waitForTimeout(900);
+    // the picker and the card are waited for, not guessed at: a slow runner swept a page with no card on it (2026-12-22)
+    await hcPage.waitForSelector("#opSkip, #reveal-btn", { timeout: 30000 }).catch(() => {});
+    await hcPage.waitForTimeout(300);
     await hcPage.evaluate(() => { const b = document.querySelector("#opSkip"); if (b) b.click(); });
-    await hcPage.waitForTimeout(1500);
+    await hcPage.waitForSelector("#reveal-btn", { timeout: 30000 }).catch(() => {});
+    await hcPage.waitForTimeout(600);
     await hcPage.evaluate(() => { const r = document.querySelector("#reveal-btn"); if (r) r.click(); });
+    await hcPage.waitForSelector(".reveal .dt-k, .reveal .src-item", { timeout: 30000 }).catch(() => {});
     await hcPage.waitForTimeout(800);
     const seen = await hcPage.evaluate(() => ({
       card: !!document.querySelector(".study-card"),

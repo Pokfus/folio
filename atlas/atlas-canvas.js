@@ -150,7 +150,7 @@
         }
       }
       if (Wl) {
-        if (view.rivers && Wl.riverSegs) { ctx.lineWidth = 0.8; ctx.strokeStyle = css(palette.river); stats.riverSegments += strokeSegments(Wl.riverSegs, rot, cx, cy, r, () => true); }
+        if (view.rivers && Wl.riverSegs) { ctx.lineWidth = 1; /* 2026-12-22: at 0.8 a line between two pixels kept too little of its colour over the grey countries (2.8:1 at night) */ ctx.strokeStyle = css(palette.river); stats.riverSegments += strokeSegments(Wl.riverSegs, rot, cx, cy, r, () => true); }
       }
       if (view.graticule) { ctx.lineWidth = 0.5; ctx.strokeStyle = css(palette.grat, 0.45); ctx.setLineDash([2, 4]); graticule(rot, cx, cy, r); ctx.setLineDash([]); }
       ctx.lineWidth = 1.2; ctx.strokeStyle = css(palette.rim); ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.stroke(); stats.draws++;

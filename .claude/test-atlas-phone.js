@@ -108,6 +108,13 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
       // state 2: the card open (shut sheet on a phone), then expanded
       await page.evaluate(() => document.querySelector(".atlas2").__atlas2.select("adm0:fra", { open: true, fly: false, push: false })); await sleep(300);
       R = await rectsOf(page, phoneClass ? CONTROLS : DESK_CONTROLS); bad = pairs(R.rects);
+      /* 2026-12-10 (c5aa0a58, on request): a phone's sheet opens at its TAB, standing BEHIND the year rail with only its handle showing above it — so that one pair overlaps by design,
+         and what must hold instead is that the handle is clear of the rail and can be tapped and the rail is the one in front */
+      if (phoneClass) {
+        bad = bad.filter((b) => b !== ".atlas2-card × .atlas2-rail" && b !== ".atlas2-rail × .atlas2-card");
+        const tab = await page.evaluate(() => { const q = (s) => document.querySelector(s), g = q(".atlas2-grip").getBoundingClientRect(), r = q(".atlas2-rail").getBoundingClientRect(); const at = (b) => document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); return { snap: q(".atlas2").__atlas2.card().snap, gripBottom: Math.round(g.bottom), railTop: Math.round(r.top), gripHit: !!(at(g) && at(g).closest(".atlas2-grip")), railHit: !!(at(r) && at(r).closest(".atlas2-rail")) }; });
+        check(`${T.name}: card open — at its tab, the handle clear of the year rail and both can be tapped`, tab.snap === "tab" && tab.gripBottom <= tab.railTop + 1 && tab.gripHit && tab.railHit, JSON.stringify(tab));
+      }
       check(`${T.name}: card open — no overlap, nothing under the bar`, bad.length === 0 && underBar(R.rects, R.tabbar).length === 0, bad.concat(underBar(R.rects, R.tabbar)).join("; "));
       await page.screenshot({ path: path.join(OUT, `${V.name}-${T.name}-card.png`) });
       if (phoneClass) {
@@ -271,6 +278,7 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
   for (const V of VIEWPORTS.filter((v) => !v.tablet && v.width <= 640 && v.height > v.width)) {
     const context = await browser.newContext({ viewport: { width: V.width, height: V.height }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
     await context.addInitScript(seeded());
+    await context.addInitScript(() => { try { if (!localStorage.getItem("folio.atlas2.study")) localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the plain Map, as above: the Personal Atlas names studied places alone
     const page = await context.newPage();
     const errors = [];
     page.on("pageerror", (e) => errors.push("pageerror: " + String(e).slice(0, 200)));
@@ -325,10 +333,12 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
     // the menu: Map / Personal / Full, the count line, the layers and the legend, the help
     await page.tap(".atlas2-menu-btn"); await sleep(300);
     const mn = await page.evaluate(() => { const m = document.querySelector(".atlas2-menu").getBoundingClientRect(), b = (s) => { const e = document.querySelector(s); return e ? e.getBoundingClientRect() : null; }, sh = (e) => !!e && e.width > 1; return { open: !document.querySelector(".atlas2-menu").hidden, expanded: document.querySelector(".atlas2-menu-btn").getAttribute("aria-expanded"), modes: sh(b(".atlas2-study-modes")), sum: sh(b(".atlas2-study-sum")), sumText: document.querySelector(".atlas2-study-sum").textContent, layers: sh(b('[data-sec="layers"] .atlas2-menu-row')), help: sh(b('[data-sec="help"] .atlas2-menu-row')), top: m.top, b: m.bottom, tabTop: document.querySelector(".tabbar").getBoundingClientRect().top, focus: document.activeElement && document.activeElement.className, radios: [...document.querySelectorAll(".atlas2-study-modes button")].map((x) => Math.round(x.getBoundingClientRect().height)) }; });
-    check("the menu button opens a sheet holding the Map / Personal / Full switch, its count line, the layers and legend, and the help", mn.open && mn.expanded === "true" && mn.modes && mn.sum && /place/.test(mn.sumText) && mn.layers && mn.help && mn.b <= mn.tabTop + 0.5 && mn.radios.every((h) => h >= 44), `${JSON.stringify(mn.sumText)}; sheet ${Math.round(mn.top)}–${Math.round(mn.b)} (tab bar ${Math.round(mn.tabTop)}); focus on ${mn.focus}`);
+    check("the menu button opens a sheet holding the Map / Personal / Full switch, the layers and legend, and the help", mn.open && mn.expanded === "true" && mn.modes && mn.layers && mn.help && mn.b <= mn.tabTop + 0.5 && mn.radios.every((h) => h >= 44), `sheet ${Math.round(mn.top)}–${Math.round(mn.b)} (tab bar ${Math.round(mn.tabTop)}); focus on ${mn.focus}`);
     await page.screenshot({ path: path.join(OUT, `${V.name}-declutter-menu.png`) });
     await page.click('[data-mode="personal"]'); await sleep(900);
     check("the switch in the menu works: Personal marks the reader's places", (await page.evaluate(() => document.querySelector(".atlas2").__atlas2.study.view())) === "personal" && (await page.evaluate(() => document.querySelector(".atlas2").__atlas2.study.marks().length)) > 0);
+    const sumP = await page.evaluate(() => { const e = document.querySelector(".atlas2-study-sum"); return { w: e.getBoundingClientRect().width, t: e.textContent }; });
+    check("…and its count line then stands in the sheet (the plain Map has none to give)", sumP.w > 1 && /place/.test(sumP.t), JSON.stringify(sumP));
     await page.tap('[data-sec="layers"] .atlas2-menu-row'); await sleep(300);
     const lg = await page.evaluate(() => { const r = document.querySelector('input[data-layer="rivers"]'); const rb = r && r.getBoundingClientRect(); const body = document.querySelector(".atlas2-menu-body"); return { rivers: !!rb && rb.width > 0, scrolls: body.scrollHeight > body.clientHeight, expanded: document.querySelector('[data-sec="layers"] .atlas2-menu-row').getAttribute("aria-expanded"), menuTop: document.querySelector(".atlas2-menu").getBoundingClientRect().top }; });
     check("\"Layers and legend\" opens the layer switches inside the sheet (and the sheet scrolls inside itself)", lg.rivers && lg.expanded === "true" && lg.scrolls && lg.menuTop >= 60, JSON.stringify(lg));
@@ -368,6 +378,7 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
     // the largest Text size: nothing leaves the frame, the targets stay, the menu scrolls inside itself
     const ctx2 = await browser.newContext({ viewport: { width: V.width, height: V.height }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
     await ctx2.addInitScript(seeded("huge"));
+    await ctx2.addInitScript(() => { try { if (!localStorage.getItem("folio.atlas2.study")) localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the plain Map, as above: the Personal Atlas names studied places alone
     const pg = await ctx2.newPage();
     await pg.goto(base + "#map", { waitUntil: "load" });
     await pg.waitForSelector(".atlas2[data-ready='1']", { timeout: 180000 });
