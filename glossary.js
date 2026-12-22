@@ -17939,7 +17939,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Al-Azhar": "founded 970 CE",
 "Ibn_Battuta": "1304 – 1368 or 1369 CE",
 "Ibn_Khaldun": "1332 – 1406 CE",
-"Seljuk_Empire": "1040 – 1157 CE",
+"Seljuk_Empire": "1040 – 1194 CE",
 "Saladin": "1137 or 1138 – 1193 CE",
 "Mamluk_Sultanate": "1250 – 1517 CE",
 "Middle_Ages": "c. 500 – 1500 CE",

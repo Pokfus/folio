@@ -477,9 +477,9 @@ Filled batch by batch, from the source each row names.
 | Great Mosque of Córdoba: begun / mihrab wing / became a church / cathedral built | 785 or 786 CE / 961 – 971 CE / 1236 / 1523 – 1607 CE | González-Gutiérrez; Utrero Agudo; Arnold; Gámiz-Gordo et al. 2021 (`wh-477`) |
 | Fatimid Caliphate: founded / Egypt conquered / moved to Cairo / ended | 909 (proclaimed 910) / 969 / 973 / 1171 CE | Ashmolean; Ashtor (`wh-478`) |
 | al-Azhar: built / school / revived / reformed | 970 – 972 CE (972 on the Ashmolean's reckoning) / 988 CE / 1266 CE / 1961 | Qantara; Eccel and Reid (`wh-479`; `wh-480` is `undatable`) |
-| Ibn Battuta: born / travelled / Rihla finished / died | 1304 / 1325 – 1354 / December 1355 / 1368 or 1369 CE | Gibb; Dunn (`wh-481`) |
+| Ibn Battuta: born / travelled / Rihla finished / died | 25 February 1304 / 1325 – 1354 / December 1355 / 1368 or 1369 CE | Gibb; Dunn; Tresso (`wh-481`) |
 | Ibn Khaldun: born / Muqaddima draft / met Timur / died | 1332 / 1377 / 1401 / 1406 CE | Irwin; Alatas; Mahdi (`wh-482`) |
-| Seljuk Empire: Dandanqan / Baghdad / Malik-Shah / Sanjar died | 1040 / December 1055 / 1072 – 1092 / 1157 CE | Brett; Humphreys; Bosworth (`wh-483`) |
+| Seljuk Empire: Dandanqan / Baghdad / Malik-Shah / end in the east / end in the west | 1040 / December 1055 / 1072 – 1092 / 1157 / 1194 CE | Brett; Humphreys; Bosworth; Mecit 2009 (`wh-483`) |
 | Saladin: lived / vizier / Hattin / Jerusalem | 1137 or 1138 – 1193 / 1169 / 4 July 1187 / 2 October 1187 CE | Humphreys; Brett; Ibn Shaddad (`wh-484`) |
 | Mamluk Sultanate / Bahri / Burji | 1250 – 1517 / 1250 – 1382 / 1382 – 1517 CE | Lane-Poole; Troadec; Pradines (`wh-485`) |
 | Middle Ages: convention / Cellarius | c. 500 – 1500 CE / 1688 | Hallam; Shank and Lindberg (`wh-486`) |
@@ -1379,7 +1379,7 @@ wh-479: 970; 972; 988; 1266; 1961
 wh-480: 801; 922; 1273
 wh-481: 1304; 1325; 1354; 1355; 1368; 1369
 wh-482: 1332; 1377; 1382; 1406
-wh-483: 1040; 1055; 1072; 1092; 1157
+wh-483: 1040; 1055; 1072; 1092; 1157; 1194
 wh-484: 1137; 1138; 1169; 1187; 1193
 wh-485: 1250; 1517; 1260; 1291; 1382
 wh-486: 500; 1500; 1688
