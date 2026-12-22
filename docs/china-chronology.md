@@ -454,10 +454,10 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | the alliances: joint attacks on Qin / unification (the league of 333 BCE is only the Shiji's story of Su Qin) | 318, 296 and 287 BCE / 221 BCE | Pines 2020 (`cnh-178`) |
 | Zhang Yi: minister of Qin, died / Su Qin died | from 328, c. 309 BCE / 284 BCE (older books: d. 318) | Maspero; Pines 2020 (`cnh-179`) |
 | Maling: the Shiji / the Bamboo Annals | 341 BCE / 343 BCE | `cnh-180` |
-| Changping | 260 BCE | `cnh-181` |
-| the Jixia: active / peak (Meyer) | c. 356 – 221 BCE / 319 – 284 BCE | `cnh-183` |
-| the Four Lords active | c. 299 – 238 BCE | `cnh-184` |
-| the Zhanguo Ce compiled / the Song editions | c. 100 – 1 BCE / 1146 – 1147 | Chavannes (`cnh-185`) |
+| Changping / Bai Qi: Ying taken, death | 260 BCE / 278, 257 BCE (birth year unknown) | `cnh-181`, `cnh-182` |
+| the Jixia: founding / King Xuan's favour | unknown / 319 – 301 BCE | Weingarten 2015 (`cnh-183`) |
+| the Four Lords: Mengchang's alliance / Handan saved / Chunshen killed | 298 BCE / 257 BCE / 238 BCE | `cnh-184` |
+| the Zhanguo Ce: covers / compiled / restored by Zeng Gong | c. 453 – 221 BCE / after 26 BCE (Liu Xiang's lifetime is not the date) / 11th century | Pines 2020; Kim 2019 (`cnh-185`) |
 | Qu Yuan's rebuke / King Huai trapped / his death in Qin | 311 BCE / 299 BCE / 296 BCE | Chavannes (`cnh-186`) |
 | the Li Sao written / Liu Xiang (the collection) | c. 300 BCE / c. 77 – 6 BCE | `cnh-187` |
 | the conquest of the six states (Han 230, Zhao 228, Wei 225, Chu 223, Yan 222, Qi 221) | 230 – 221 BCE | Chavannes (`cnh-188`) |
@@ -1273,7 +1273,7 @@ cnh-166: 400
 cnh-167: 445; 396; 424; 387; 406; 403
 cnh-168: 390; 359; 340; 338
 cnh-174: 325; 299; 307; 296; 295
-cnh-182: 332; 280; 258
+cnh-182: 278; 260; 257
 cnh-186: 332; 314; 295
 cnh-189: 227
 cnh-192: 259; 247; 221; 210
@@ -1517,9 +1517,9 @@ cnh-178: 318; 296; 287; 221
 cnh-179: 328; 309; 284
 cnh-180: 341; 343
 cnh-181: 260
-cnh-183: 356; 221; 319; 284
-cnh-184: 299; 238
-cnh-185: 100; 1146; 1147
+cnh-183: 319; 301
+cnh-184: 257; 238
+cnh-185: 453; 221; 26
 cnh-187: 300; 77; 6
 cnh-188: 230; 221
 cnh-190: 256; 249; 250
