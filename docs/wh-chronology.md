@@ -547,7 +547,7 @@ Filled batch by batch, from the source each row names.
 | Indo-Islamic architecture: Delhi mosque begun / Alai Darwaza completed / Taj Mahal begun | 1190s / 1311 (15 Shawwal 710 AH) / 1632 CE | Agarwal; Bain; Dirlam (`wh-552`; `wh-553` is `undatable`) |
 | Srivijaya: Yijing / earliest stones / Chola raid | 671 / 680s (682 or 683 – 686) / 1025 CE; capital to Jambi late 11th century | Takakusu; Manguin; Kulke (`wh-554`) |
 | Majapahit: founded / Hayam Wuruk / falls to Demak | 1293 / 1350 / between about 1519 and 1527 CE (1478 is the fall of one king) | Hall; Gomperts; Tjahjono; Sunarso (`wh-555`) |
-| Khmer Empire: reported start / Jayavarman VII / conventional end | 802 / c. 1181 – 1218 / 1431 CE | Carter; Nietupski (`wh-556`) |
+| Khmer Empire: reported start / Jayavarman VII / conventional end (Angkor taken by Ayutthaya) | 802 / c. 1181 – 1218 / 1431 CE | Baker and Pasuk; Nietupski (`wh-556`) |
 | Angkor Wat: built / Japanese pilgrims’ texts | c. 1113 – 1150 / 1612 – 1632 CE | Univ. of Chicago DSAL; Ishizawa (`wh-557`) |
 | Pagan Kingdom: chronicle date of walls / usual dates / Thaton (tradition) / king flees (annals) | 849 / 1044 – 1287 / 1057 / 1284 CE | Mezzino; Aung-Thwin; Stadtner (`wh-558`) |
 | Đại Việt: independence / Đại Cồ Việt / named (annals) / Ming rule / Vijaya taken / name replaced | 938 – 939 / 968 / 1054 / 1407 – 1427 / 1471 / 1804 CE (last Ming troops leave January 1428; Lê dynasty 1428) | Ku; Trần Thị Xuân; Sun (`wh-559`; `wh-560` is `undatable`) |
