@@ -678,7 +678,12 @@
      "Lady of Asia" read as the continent, and the sentences where "Greek" is the modern country or the language (Ancient_Greece, after the col-13
      redirect) and the three "earth"s that are not the goddess (Gaia, after the same redirect) */
   const GLOSS_OFF_CARD_GR = {
-    "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece"], "gr-880": ["Ancient_Greece"],
+    "gr-002": ["Somatosensory_system", "Mountain_fortress"], "gr-014": ["Chōnin"], "gr-029": ["Kamares_ware"],
+    "gr-031": ["United_States_House_of_Representatives"], "gr-032": ["Somatosensory_system"], "gr-036": ["Royal_Road"],
+    "gr-044": ["United_States_House_of_Representatives"], "gr-047": ["Mari_people"], "gr-054": ["Spoke"], "gr-056": ["Spoke"],
+    "gr-067": ["German_World_War_II_fortresses"], "gr-090": ["United_States_House_of_Representatives"], "gr-092": ["Scale_(zoology)"], "gr-094": ["Ear"],
+    "gr-096": ["Hippopotamus"],
+    "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece"],
     "gr-905": ["Ancient_Greece"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia"],
     "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)"],
     "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council"], "gr-319": ["Bird"], "gr-350": ["Aeolians"],
@@ -742,9 +747,26 @@
     "wh-169": ["Rashid", "Emirate"], "wh-173": ["Somatosensory_system"], "wh-174": ["Libu"], "wh-175": ["Libu"], "wh-179": ["Chōnin", "Sawonjeon"], "wh-184": ["Kali", "Sawonjeon"], "wh-185": ["Kali"],
     "wh-187": ["Overseer"], "wh-188": ["Successor_state"], "wh-198": ["Great_power"], "wh-200": ["Great_power"],
   };
+  /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
+     reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
+     state of New York → the city, a "white house" → White_House, a "council" of a Native nation → Council). */
+  const GLOSS_OFF_CARD_US = {
+    "us-001": ["Latin"], "us-003": ["American_bison"], "us-009": ["Savanna"], "us-011": ["New_York_City"],
+    "us-016": ["Pilgrims_(Plymouth_Colony)"], "us-019": ["Council"], "us-021": ["Chōnin", "Wooden_wall_oracle"],
+    "us-025": ["United_States_House_of_Representatives"], "us-026": ["White_House"], "us-027": ["United_States_House_of_Representatives"],
+    "us-029": ["Santo_Domingo"], "us-031": ["Sangmin", "United_States_House_of_Representatives", "Great_Britain"], "us-032": ["Copper"],
+    "us-034": ["European_rabbit"], "us-036": ["Council"], "us-037": ["Council"],
+    "us-038": ["Ottawa", "Rice", "Powhatan_(Native_American_leader)"], "us-046": ["Council"], "us-048": ["Council", "Cheyenne"],
+    "us-052": ["Hector"], "us-053": ["Turkey", "New_York_City", "Council"], "us-054": ["New_York_City", "Council"], "us-055": ["Chōnin"],
+    "us-056": ["Moravia", "New_York_City"], "us-058": ["San_Juan"], "us-061": ["Ape"], "us-063": ["Savanna"], "us-064": ["Bern"],
+    "us-066": ["Augusta"], "us-067": ["Caesars_British_expeditions", "Marquis_de_Lafayette", "Augustus"], "us-069": ["New_York_City"],
+    "us-070": ["New_York_City", "Wyoming", "Burlington_(Vermont)"], "us-071": ["New_York_City", "Wyoming"], "us-073": ["Council"], "us-074": ["Council"],
+    "us-076": ["European_rabbit"], "us-087": ["New_York_City"], "us-095": ["New_York_City"],
+  };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const sh = (id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_WH[id] ? (GLOSS_OFF_CARD[id] || []).concat(GLOSS_OFF_CARD_GR[id] || [], GLOSS_OFF_CARD_RM[id] || [], GLOSS_OFF_CARD_WH[id] || []) : GLOSS_OFF_CARD[id])) || [];
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id]);
+    const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
   function setGlossOff(id, key, off) {
@@ -4752,7 +4774,7 @@
   const GLOSS_REDIRECT_IN = {
     egypt: { Egypt: "Ancient_Egypt" },
     /* 2026-12-10, on request (us-515): in the United States collection, "Independence Day" is the Fourth of July, not India's */
-    "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)" },
+    "col-41": { "Independence_Day_(India)": "Independence_Day_(United_States)", "Archaic_period": "Archaic_period_(North_America)" },
     /* 2026-12-04, on request: "in the Ancient Rome collection, gloss words like 'Rome' or 'Roman' refer to the 'Ancient Rome' gloss
        rather than the modern city" ("Roman" and "Romans" are Ancient_Rome's own aliases, bound to this collection by GLOSS_SURFACE_ONLY_IN) */
     /* 2026-12-20, on request (the Ancient Rome full audit, docs/full-audits/rm-full-audit.md §3): in a Roman card "Spain" is Hispania, "Syria" Roman
