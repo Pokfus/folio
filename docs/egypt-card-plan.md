@@ -1270,11 +1270,11 @@ safe.
 
 ### Ptolemaic Egypt — `eg-ptolemaic`
 
-    eg-561  Ptolemais Hermiou
-    eg-562  Cleomenes of Naucratis
-    eg-563  Siwa Oasis
-    eg-564  Rhakotis
-    eg-565  Alexander IV
+    eg-561  Ptolemaic Egypt
+    eg-562  Alexander the Great
+    eg-563  oracle of Ammon
+    eg-564  founding of Alexandria
+    eg-565  Ptolemy I Soter
     eg-566  Tomb of Alexander the Great
     eg-567  Ptolemaic cult of Alexander the Great
     eg-568  High Priest of Ptah

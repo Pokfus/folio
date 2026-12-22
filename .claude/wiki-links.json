@@ -81947,41 +81947,44 @@
    "status": "ok"
   },
   "eg-561": {
-   "answer": "Ptolemais Hermiou",
-   "title": "Ptolemais Hermiou",
-   "url": "https://en.wikipedia.org/wiki/Ptolemais_Hermiou",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Ptolemaic Egypt",
+   "title": "Ptolemaic Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Ptolemaic_Kingdom",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-562": {
-   "answer": "Cleomenes of Naucratis",
-   "title": "Cleomenes of Naucratis",
-   "url": "https://en.wikipedia.org/wiki/Cleomenes_of_Naucratis",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Alexander the Great",
+   "title": "Alexander the Great",
+   "url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-563": {
-   "answer": "Siwa Oasis",
+   "answer": "oracle of Ammon",
    "title": "Siwa Oasis",
    "url": "https://en.wikipedia.org/wiki/Siwa_Oasis",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-564": {
-   "answer": "Rhakotis",
-   "title": "Rhacotis",
-   "url": "https://en.wikipedia.org/wiki/Rhacotis",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Rhakotis"
+   "answer": "founding of Alexandria",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-565": {
-   "answer": "Alexander IV",
-   "title": "Alexander IV of Macedon",
-   "url": "https://en.wikipedia.org/wiki/Alexander_IV_of_Macedon",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Alexander IV"
+   "answer": "Ptolemy I Soter",
+   "title": "Ptolemy I Soter",
+   "url": "https://en.wikipedia.org/wiki/Ptolemy_I_Soter",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-566": {
    "answer": "Tomb of Alexander the Great",
