@@ -425,12 +425,12 @@ Filled batch by batch, from the source each row names.
 | Bantu expansion: began / forest crossing (one model) / forest widely settled | c. 6,000 – 4,000 / c. 4,400 / c. 2,700 years ago | Fortes-Lima et al.; Koile et al.; Seidensticker et al. (`wh-420`) |
 | Garamantes: phase frame / Balbus's campaign / Maternus | c. 1000 BCE – 700 CE (Fezzan Project) / c. 20 BCE / c. 88 – 92 CE | Mattingly et al. (`wh-421`) |
 | Trade with Punt (first mention in Sahure's annal to Ramesses III) | c. 2500 – 1170 BCE | Dominy et al.; Breasted (`wh-422`; `wh-423` is `undatable`) |
-| Olmec era / San Lorenzo peak / La Venta | c. 1500 – 400 BCE (one source 1500 – 600) / c. 1400 – 1000 BCE / c. 900 – 400 BCE | Stark and Stoner; Blomster and Salazar; Šprajc et al. (`wh-424`; `wh-425` is `undatable`) |
-| Ballgame: earliest court (Paso de la Amada) / rubber balls (El Manatí) / highland court (Etlatongo) | c. 1650 / c. 1600 / c. 1374 BCE (midpoint) | Blomster and Salazar (`wh-426`) |
-| Monte Albán: founded / Monte Albán I / Monte Albán II / fragmentation | c. 500 BCE / 500 – 100 BCE / 100 BCE – 200 CE / c. 700 – 800 CE | Nicholas and Feinman; Pacheco-Forés et al.; Hoyer et al. (`wh-427`) |
-| Maya: first cities / Classic / Terminal Classic / Postclassic | c. 700 BCE – 250 CE / 250 – 1000 CE / 800 – 1000 CE / 1000 – 1500 CE (Chase gives other limits) | McCool et al.; Sánchez-Morales et al. (`wh-428`) |
+| Olmec era / San Lorenzo peak / La Venta | c. 1500 – 400 BCE (one source 1500 – 600) / c. 1400 – 1000 BCE (lidar surveys end it by c. 1150) / c. 900 – 400 BCE (or from c. 800) | Stark and Stoner; Blomster and Salazar; Šprajc et al. (`wh-424`; `wh-425` is `undatable`) |
+| Ballgame: earliest court (Paso de la Amada) / rubber balls (El Manatí) / highland court (Etlatongo) | c. 1650 / c. 1600 / 1443 – 1305 BCE | Urbanus; Pérez et al.; Blomster and Salazar (`wh-426`) |
+| Monte Albán: founded / height / power breaks up / largely abandoned | c. 500 BCE / 450 – 600 CE / after 700 / c. 800 CE | Nicholas and Feinman; Rojas and Beccan Dávila; Joyce 2025 (`wh-427`) |
+| Maya: Aguada Fénix platform / first cities / Classic / Terminal Classic / southern decline / Postclassic / last kingdom falls | c. 1050 – 700 BCE / c. 700 BCE – 250 CE / c. 250 – 900 CE (some models run it to 1000) / 800 – 1000 CE / c. 750 – 1000 CE / 1000 – 1500 CE / 1697 | Inomata et al.; McCool et al.; Martin; Sánchez-Morales et al. (`wh-428`) |
 | Maya script: first attested (San Bartolo) / Classic texts | c. 300 – 200 BCE / c. 250 – 900 CE | Stuart et al.; Jobbová et al. (`wh-429`) |
-| Long Count: earliest firm date (Chiapa de Corzo; Tres Zapotes 32 BCE) / day zero (GMT, 584,283 or 584,285) | 36 BCE / 11 – 13 August 3114 BCE | Kennett et al.; Kettunen and Helmke; Stuart et al. (`wh-430`) |
+| Long Count: earliest dates (Chiapa de Corzo, partly restored; Tres Zapotes, complete) / first zero sign in one (Uaxactun) / day zero (GMT, 584,283 or 584,285) | 36 BCE; 32 BCE / 357 CE / 11 – 13 August 3114 BCE | Kennett et al.; Kettunen and Helmke; Stuart et al. (`wh-430`) |
 | Teotihuacan: rapid growth / apogee / collapse | c. 100 CE / c. 250 – 550 CE / c. 550 CE | Froese et al.; Sugiyama et al.; Manzanilla (`wh-431`) |
 | Chavín de Huántar: site in use / Janabarriu / temple ends / Gallery 3 | c. 950 – 400 BCE / c. 700 – 400 BCE / c. 500 BCE / c. 800 – 350 BCE | Burger; Rick et al. (`wh-432`) |
 | Nasca period / two Palpa sites / Paracas lines | c. 100 BCE – 650 CE / c. 400 – 650 CE / from c. 750 BCE | Sakai et al.; Rink and Bartoll; García Soto (`wh-433`) |
@@ -1321,12 +1321,12 @@ wh-419: 1500; 1; 900; 400; 750; 550
 wh-420: 6,000; 4,000; 2,700
 wh-421: 1000; 700; 500; 400; 20
 wh-422: 2500; 1170
-wh-423: 500; 400; 700; 800
+wh-423: 500; 400; 700; 800; 900; 1500
 wh-424: 1500; 400; 1400; 1000; 900
 wh-425: 2500; 1100; 750; 1519; 1521
-wh-426: 1650; 1600; 2300
-wh-427: 500; 100; 200; 700; 800
-wh-428: 700; 250; 1000; 780
+wh-426: 1650; 1600; 1,500
+wh-427: 500; 450; 600; 800
+wh-428: 700; 250; 900; 750
 wh-429: 300; 200; 250; 900; 1562
 wh-430: 3114; 36; 37
 wh-431: 100; 250; 550
