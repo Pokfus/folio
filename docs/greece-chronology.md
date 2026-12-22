@@ -531,13 +531,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Persian conquest of Ionia | c. 546 – 540 BCE (the pin says c. 540 BCE) | Özyiğit; Dandamayev, Iranica; Nudell (`gr-384`) |
 | Persian conquest of Egypt | 526 or 525 BCE (525 is the traditional date) | Quack’s redating, followed by Wijnsma 2023, 16; Klotz 2015; Bresciani 1998 (`gr-385`) |
 | Darius I | king 522 – 486 BCE; Behistun carved 521 – 519 BCE; Persepolis begun 520 – 515 BCE | Lendering, Livius; Altaweel and Squitieri 2018; Matthews and Fazeli 2022 (`gr-386` – `gr-388`) |
-| Persepolis Fortification travel texts | 509 – 493 BCE | Hallock 1969; Matthews and Fazeli 2022 (`gr-388`) |
+| Royal Road | Persepolis Fortification tablets 509 – 494 BCE (not 493) | Hallock 1969, 1 (`gr-388`) |
 | Persian army, Immortals | no year: the cards describe institutions (Herodotus's 1,700,000 only as his claim) | (`gr-389`, `gr-390`) |
 | Scythian campaign | most likely 513 BCE; dates from 520 to 507 BCE proposed | Ivantchik and Shahbazi, Iranica; Lendering (`gr-391`, `gr-393`) |
 | Ionian Revolt | broke out 499 BCE; Sardis burned 498 BCE (499 BCE in the Sardis Expedition essays); Aristagoras killed 497 BCE (497/496 BCE in Badian); Histiaeus sent west 497 BCE; Lade 494 BCE (495 BCE in Badian); Miletus taken 494 BCE; last resistance crushed and the settlement of Artaphernes 493 BCE | Badian, Iranica; Tozzi; Cahill and Greenewalt (`gr-392` – `gr-397`) |
-| Phrynichus | first victory 511 – 508 BCE; *Capture of Miletus* produced after 494 BCE (soon after 480 BCE on one view); last victory 476 BCE | Suda On Line; Badian; Plutarch (`gr-398`) |
-| Mardonius' expedition | 492 BCE | Herodotus 6.43 – 45 (`gr-399`) |
-| Earth and water | the Athenian embassy at Sardis c. 507 BCE; Darius' heralds 491 BCE, or 493/492 BCE on one view | Herodotus; Schmitt, Iranica; Rhodes on Marathon (`gr-400`) |
+| Phrynichus | first victory 511 – 508 BCE (Suda); last known victory 476 BCE; life c. 540 – 470 BCE is an estimate | Suda On Line phi 762 (`gr-398`) |
+| Mardonius’ campaign | 492 BCE | Schmitt, Mardonius; Badian 2004 (`gr-399`) |
+| Athenian embassy to Sardis | c. 507 BCE (Beckman c. 506 BCE) | Schmitt, Greece i; Beckman 2017 (`gr-400`) |
 
 ## The Persian Wars, Marathon to Salamis (confirmed by B43–B45, `gr-401` – `gr-430`)
 
@@ -1340,7 +1340,24 @@ sources when its batch comes round, and a disputed one given as a range.
 | Croesus | reigned c. 560 – 547 BCE by the usual dating; a recent view (Wallace 2016, accepted by Thonemann) puts his accession in the mid-580s BCE; Sardis taken 547 BCE, or 546 BCE | Thonemann 2016, 152 n. 1; Cahill 2010; Shahbazi 1993 (`gr-226`) |
 | Weight standards | mainland Greek coinage begins in the second half of the 6th century BCE; Euboea on the Aeginetan standard after 371 BCE, on a reduced Attic one from 357 BCE | Psoma 2015, 95 and 104 (`gr-227`) |
 | Cyrus II | c. 559 – 530 BCE (confirmed by B41, `gr-382`) |
-| Darius I | 522 – 486 BCE (confirmed by B41, `gr-386`) |
+| Darius I | king from 29 September 522, died October 486 BCE | Schmitt, Bisotun iii; Shahbazi, Darius iii (`gr-386`) |
+| Behistun | carving begun early 520 BCE, last additions c. 519 BCE or later (not 521 – 519) | Schmitt, Bisotun iii (`gr-386`) |
+| Persepolis | site chosen c. 518 BCE (not 520 – 515) | Shahbazi, Persepolis 2009 (`gr-386`) |
+| Satrapies | reform of Darius I c. 519 BCE; governors already under Cyrus | Dandamayev, Achaemenid Taxation; Herodotus 3.120 (`gr-387`) |
+| Persian army | Xerxes’ army of 480 BCE: 1,700,000 foot in Herodotus 7.60; 50,000–100,000 in recent estimates | Forisek 2023 (`gr-389`) |
+| Immortals | attested by name in Herodotus 7.83, 7.211, 8.113, Curtius 3.3.13 and Heracleides of Cyme | Schmitt 2004 (`gr-390`) |
+| Scythian campaign | c. 513 BCE; proposals run from 519 to 512 BCE, and general opinion centres on 513 BCE | Kaya and Yazgı 2021 (the pin’s range 520 – 507 rested on a page that no longer opens) (`gr-391`) |
+| Aristagoras | Naxian exiles 500 BCE; Naxos and revolt 499 BCE; death c. 497 BCE (497/496 in Badian) | Tozzi, Iranica; Badian, Iranica (`gr-392`) |
+| Histiaeus | Danube bridge c. 513 BCE; sent west c. 497 BCE; executed c. 493 BCE | Badian, Iranica; Nudell 2023, 16 (`gr-393`) |
+| Ionian Revolt | 499 – 493 BCE; Sardis 498; Cyprus regained 497; Lade and Miletus 494 (Badian puts Lade in 495); settlement 493; Mardonius in Ionia 492 BCE | Nudell 2023, 13–17; Badian, Iranica (`gr-394`) |
+| Burning of Sardis | 498 BCE (Badian; Nudell; Schmitt); 499 BCE in the Sardis Expedition essays | Badian, Iranica; Nudell 2023 (`gr-395`) |
+| Battle of Lade | 494 BCE usual (Schmitt: autumn 494 BCE); 495 BCE in Badian; the exact day on Livius (20 October 494) is given without evidence and is not used | Schmitt; Badian; Lendering (`gr-396`) |
+| Fleets at Lade | 353 Greek and 600 Persian, by Herodotus; 600 is his standard figure for a Persian fleet | Herodotus 6.8–9; Rhodes 2013, 8 (`gr-396`) |
+| sack of Miletus | 494 BCE, in the sixth year of the revolt | Herodotus 6.18; Badian (`gr-397`) |
+| burning of Didyma | 494 BCE by Herodotus, under Xerxes by Strabo; open, and one historian denies any burning | Masturzo 2025; Nawotka 2023 (`gr-397`) |
+| The Capture of Miletus | after 494 BCE: usually c. 493/492 BCE, after 480 BCE (478/477 BCE) in Badian and Ryan; no ancient date | Badian 1996, 57–60; Ryan 2006 (`gr-398`) |
+| Mardonius | marriage to a daughter of Darius attested in March 495 BCE, so “lately married” in 492 BCE is doubtful | Lendering, on Persepolis Fortification tablet 684 (`gr-399`) |
+| Darius’ heralds in Greece | 491 BCE usual; 493/492 BCE in Rhodes and Forrest; their historicity is disputed | Schmitt; Rhodes 2013, 8; Zahrnt 1992, 276–79 (`gr-400`) |
 | Xerxes I | 486 – 465 BCE (confirmed by B44, `gr-414`) |
 | Ionian Revolt | 499 – 494 BCE (Lade 494 BCE); the last resistance crushed 493 BCE (confirmed by B42, `gr-394`, `gr-396`; Badian dates Lade 495 BCE) |
 | Marathon | 490 BCE (confirmed by B43, `gr-403`) |
@@ -1751,17 +1768,19 @@ gr-382: 600; 559; 530; 539
 gr-383: 547; 546
 gr-384: 546; 540
 gr-385: 530; 522; 526; 525
-gr-386: 522; 486; 521; 519; 520; 515
-gr-387: 550; 330; 522; 486
-gr-388: 522; 486; 509; 493
+gr-386: 522; 490; 486
+gr-387: 519
+gr-388: 509; 494
+gr-389: 480
+gr-390: 480
 gr-391: 513
 gr-392: 499; 497
-gr-393: 513; 497
-gr-394: 499; 493
+gr-393: 513; 497; 493
+gr-394: 499; 498; 494; 493
 gr-395: 498; 499
 gr-396: 494; 495
 gr-397: 494
-gr-398: 511; 476
+gr-398: 511; 508; 476
 gr-399: 492
 gr-400: 507; 491; 493
 gr-401: 490; 480

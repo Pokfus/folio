@@ -17285,7 +17285,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cambyses_II": "reigned 530 – 522 BCE",
 "Darius_I": "reigned 522 – 486 BCE",
 "Satrapy": "c. 550 – 330 BCE",
-"Royal_Road": "recorded in use 509 – 493 BCE",
+"Royal_Road": "recorded in use 509 – 494 BCE",
 "Achaemenid_army": "c. 550 – 330 BCE",
 "Immortals": "c. 5th century BCE",
 "Scythian_campaign_of_Darius_I": "c. 513 BCE",
