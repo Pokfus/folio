@@ -16984,7 +16984,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Longshan_culture": "c. 2600 – 1900 BCE",
 "Jōmon_period": "c. 16,500 – 2,400 years ago",
 "Mehrgarh": "c. 8000 BCE (excavators); c. 5200 – 4900 BCE (redated)",
-"Herodotus": "c. 484 – after 429 BCE",
+"Herodotus": "c. 484 – after 430 BCE",
 "Thucydides": "c. 460 – c. 400 BCE",
 "Aristotle": "384 – 322 BCE",
 "Plato": "c. 428 – 348/347 BCE",
@@ -17845,7 +17845,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Marius_and_Sulla": "107 – 78 BCE",
 "Third_Servile_War": "73 – 71 BCE",
 "Julius_Caesar": "c. 100 – 44 BCE",
-"Gallic_Wars": "58 – 51 BCE",
+"Gallic_Wars": "58 – 50 BCE",
 "Caesars_civil_war": "49 – 45 BCE",
 "Assassination_of_Julius_Caesar": "15 March 44 BCE",
 "Augustus": "63 BCE – 14 CE",
@@ -17866,14 +17866,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Romulus_Augustulus": "deposed 476 CE",
 "Mahajanapadas": "c. 550 – 322 BCE",
 "Upanishads": "c. 700 – 100 BCE",
-"Gautama_Buddha": "c. 563 – 483 BCE",
+"Gautama_Buddha": "c. 563 – 483 BCE or c. 480 – 400 BCE",
 "Maurya_Empire": "c. 321 – 184 BCE",
 "Chandragupta_Maurya": "c. 321 – 297 BCE",
 "Ashoka": "c. 268 – 232 BCE",
-"Edicts_of_Ashoka": "c. 259 – 242 BCE",
+"Edicts_of_Ashoka": "c. 257 – 242 BCE",
 "Third_Buddhist_Council": "3rd century BCE",
-"Indo-Greek_Kingdom": "c. 190 – c. 10 BCE",
-"Kushan_Empire": "c. 75 – 270 CE",
+"Indo-Greek_Kingdom": "c. 200 BCE – c. 10 CE",
+"Kushan_Empire": "1st – 3rd century CE",
 "Gupta_Empire": "c. 320 – 550 CE",
 "Confucius": "c. 551 – 479 BCE",
 "Confucianism": "from the 5th century BCE",
@@ -24463,7 +24463,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nauri_Decree": "c. 1290 BCE",
 "Papyrus_Harris_I": "c. 1153 BCE",
 "Temple_of_Beit_el-Wali": "c. 1279–1213 BCE",
-"Turin_Papyrus_Map": "c. 1150 BCE"
+"Turin_Papyrus_Map": "c. 1150 BCE",
+"Athenian_democracy": "508/507 – 322 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

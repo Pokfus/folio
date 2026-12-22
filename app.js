@@ -816,6 +816,14 @@
     "wh-290": ["United_States_House_of_Representatives", "Israel", "Cosmopolitan_distribution"], "wh-292": ["Spoke"], "wh-293": ["Taste"],
     "wh-294": ["Spoke"], "wh-295": ["Menander"], "wh-296": ["Sense", "Assur"], "wh-297": ["Spoke"], "wh-298": ["Scale_(zoology)"], "wh-299": ["Spoke"],
     "wh-300": ["Ops"],
+    // wh-301 to 400 (Dec 2026): Thaïs, Plato's dialogues, the other Philips, Orestes the general…
+    "wh-301": ["Ethiopia"], "wh-302": ["Thailand"], "wh-306": ["Somatosensory_system"], "wh-307": ["Petroglyph"], "wh-310": ["Thailand"],
+    "wh-328": ["Republic", "Timaeus_(historian)", "Protagoras"], "wh-329": ["Metacom"], "wh-332": ["Alexander_II_of_Russia"], "wh-333": ["Metacom"],
+    "wh-342": ["Great_power"], "wh-347": ["Marcus_Terentius_Varro", "Lucius_Aemilius_Paullus_Macedonicus", "Sulla's_march_on_Rome"], "wh-351": ["Dictatorship"],
+    "wh-352": ["Fugitive_slaves_in_the_United_States"], "wh-354": ["Veneti"], "wh-355": ["Menander"], "wh-359": ["Quirinus"], "wh-362": ["Corinth"], "wh-363": ["Referendum"],
+    "wh-364": ["Latins"], "wh-367": ["Selinus"], "wh-371": ["Julius_Caesar"], "wh-372": ["St._Augustine,_Florida", "Jordan"],
+    "wh-374": ["Socrates", "Council"], "wh-375": ["Orestes"],
+    "wh-380": ["Symposium"], "wh-381": ["Turkey"], "wh-382": ["Somatosensory_system"], "wh-388": ["Council"], "wh-390": ["Menander"], "wh-394": ["Somatosensory_system"], "wh-399": ["Gongyang_of_Goryeo"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
