@@ -26936,7 +26936,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Capri": ["Capreae"],
 "Gnaeus_Calpurnius_Piso_(consul_7_BC)": ["Gnaeus Calpurnius Piso","Gnaeus Piso"],
 "Maiestas": ["crimen maiestatis"],
-"Naevius_Sutorius_Macro": ["Macro"],
+"Naevius_Sutorius_Macro": ["Macro","Quintus Naevius Cordus Sutorius Macro"],
 "Agrippina_the_Younger": ["Agrippina Minor","Julia Agrippina"],
 "Donativum": ["donative"],
 "Lyon_Tablet": ["Tabula Lugdunensis","Claudian Table"],
