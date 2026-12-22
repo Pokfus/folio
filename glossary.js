@@ -16851,7 +16851,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hero_cult": "from the 8th century BCE",
 "Homeric_Question": "since antiquity; modern debate from 1795",
 "Iliad": "c. 760 – 640 BCE, disputed",
-"Odyssey": "not much before 700 BCE",
+"Odyssey": "c. 760 – 630 BCE, disputed",
 "Ascra": "c. 700 BCE",
 "Greek_alphabet": "adopted c. 800 BCE",
 "Phoenician_alphabet": "c. 1000 BCE",
@@ -24311,7 +24311,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hayao_Miyazaki": "1941–",
 "Manga": "1814–",
 "Minos_Kalokairinos": "1843 – 1907",
-"Petras": "palace c. 1850 – 1470 BCE"
+"Petras": "palace c. 1850 – 1470 BCE",
+"Dactylic_hexameter": "earliest written examples c. 750 – 700 BCE",
+"Oral-formulaic_composition": "theory set out from 1928",
+"Rhapsode": "attested from the 6th century BCE",
+"Homeric_society": "disputed: 10th to early 7th century BCE",
+"Hesiod": "c. 700 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

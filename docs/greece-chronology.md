@@ -216,14 +216,15 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Geometric pottery | c. 900 – 700 BCE: Early to c. 850, Middle to c. 760, Late to c. 700 BCE; crowded figure scenes from c. 770 – 760 BCE | as the Geometric row; Banou and Bournias 2014 (`gr-125`) |
 | Hero cult at Bronze Age tombs | begun by the 10th century BCE at the latest; peak c. 800 – 600 BCE; at Menidi into c. 500 – 400 BCE; second peak c. 400 – 100 BCE | Souyoudzoglou-Haywood 2020, 223–24; Whitley 2002, 124; the West Attica ephorate for Menidi. Now usually called ‘tomb cult’ (`gr-126`) |
 | Lyre players in early art | Pylos fresco c. 1300 – 1200 BCE; Late Geometric jug from Athens c. 700 BCE | Sherratt 2017, 44–47 (`gr-127`) |
-| The Homeric poems composed | disputed, c. 760 – 640 BCE; "about 700 BCE" stands as a rough mean | Altschuler et al. 2013 for 760 – 710; M. L. West, in Ford's review, for 680 – 640 (`gr-128`, `gr-130`); others keep the text fluid into the 6th century BCE (Nagy 2001). Cards that say "about 700 BCE" or "not much before 700 BCE" (`gr-127`, the myth cards) need no change. Pre-eminent over the rest of epic by c. 500 BCE (Holmberg, `gr-128`) |
+| The Homeric poems composed | disputed, c. 760 – 640 BCE; "about 700 BCE" stands as a rough mean | Altschuler et al. 2013 for 760 – 710; M. L. West, in Ford's review, for 680 – 640 (`gr-128`, `gr-130`); for the Odyssey the range runs to c. 630, West's date for it (Powell, BMCR 2018.06.39; `gr-131`); others keep the text fluid into the 6th century BCE (Nagy 2001). Cards that say "about 700 BCE" or "not much before 700 BCE" (`gr-127`, the myth cards) need no change. Pre-eminent over the rest of epic by c. 500 BCE (Holmberg, `gr-128`) |
 | Iliad manuscripts | earliest papyri c. 400 – 200 BCE; Venetus A c. 900 – 1000 CE | Bird 2010; Blackwell and Dué 2009 (`gr-130`) |
 | The *Iliad*'s poet at work, one modern view | c. 680 – 640 BCE, revising a written text | Ford's review of West, *The Making of the Iliad* (2011); given as one reconstruction, not the convention (`gr-128`, `gr-130`) |
 | Nestor's Cup buried | c. 750 – 700 BCE | Gigante et al. 2021 (`gr-132`) |
-| Homeric Question, modern | Wolf's *Prolegomena* 1795; Parry's fieldwork 1933 – 1935; *The Singer of Tales* 1960; Parry's thesis 1928 | the reviews on `gr-129`; the Milman Parry Collection's own page (`gr-129`, `gr-133`) |
-| Rhapsodes at Athens and Syracuse | the Panathenaic rule c. 560 – 510 BCE; Cynaethus at Syracuse 504 – 501 BCE; Lycurgus's speech 330 BCE | Lycurgus, *Against Leocrates* 102, and Nagy for the rule; Collins for Cynaethus (`gr-134`) |
-| Homeric society: the Dark Age reading | c. 1100 – 800 BCE | one reading among several, as Elmer's and Papadopoulos's reviews give it (`gr-135`) |
-| basileus rises from palace headman to leading man | c. 1200 – 1000 BCE | Rutter, Lesson 25 (`gr-139`) |
+| Homeric Question, modern | Wolf's *Prolegomena* 1795; Parry's fieldwork 1933 – 1935; *The Singer of Tales* 1960; Parry's thesis 1928 | the reviews on `gr-129`; the Milman Parry Collection's own page (`gr-129`, `gr-133`); the oral explanation of the formulas dates from Parry's papers of the 1930s, not the thesis (Finkelberg 2004) |
+| Rhapsodes at Athens and Syracuse | the Homer-only law c. 560 – 510 BCE; the relay rule undated, credited to Hipparchus or to Solon; Cynaethus at Syracuse 504 – 501 BCE | the note on Lycurgus, *Against Leocrates* 102; Collins 2004 for the two authors of the rule, Collins 2001 for Cynaethus (`gr-134`) |
+| Homeric society | one reading c. 1000 – 800 BCE; others the 8th or the early 7th century BCE; others a mixture of ages | Snodgrass 1974 for the 10th and 9th centuries; Elmer 2017; van Wees in Lloyd 2014 (`gr-135`) |
+| basileus | *qa-si-re-u* in Linear B c. 1400 – 1200 BCE; the local chiefs the highest rulers after c. 1200 BCE; a royal title for Alexander's successors from 306 BCE | Palaima; Judson 2022; Plutarch, *Demetrius* 18 (`gr-080`, `gr-139`) |
+| Hesiod | c. 700 BCE; proposed dates for the Theogony c. 730 – 660 BCE | Clay and Vergados 2026, 2 (`gr-140`) |
 | Hesiod; *Theogony*; *Works and Days* | c. 700 BCE | Howe's review of Edwards and Scodel's of Koning for the poet; Cook's review of Latacz for the poems (`gr-140` – `gr-143`). Flores (via `gr-143`'s source 5) puts *Works and Days* in the 7th century; the collection keeps c. 700 |
 | Greek alphabet | adopted c. 800 BCE (the usual date); oldest finds c. 750 – 700 BCE | Lang's review of Powell; Waal 2018, who argues for an arrival by the 11th century BCE, which `gr-144` gives in prose only |
 | The earliest alphabetic writing | a flask from Gabii c. 825 BCE at the latest; Phrygian at Gordion c. 800 BCE; Methone and the Dipylon inscription 8th century BCE; Nestor's Cup c. 750 – 700 BCE; the Marsiliana tablet c. 700 BCE; left to right the rule from c. 500 BCE | Waal 2018 (`gr-144`, its table; the last from the card's own source 6) |
@@ -1399,19 +1400,20 @@ gr-119: 1015; 925; 700
 gr-120: 1200; 900
 gr-121: 1200; 1100; 1050; 1000; 760; 700
 gr-122: 2000; 1700; 1070
-gr-123: 500; 431; 430
+gr-123: 500; 431; 430; 1870
 gr-124: 760; 750
 gr-125: 900; 760; 700
 gr-126: 800; 600; 500; 400; 100
 gr-127: 1300; 1200; 700
 gr-128: 760; 640
+gr-129: 1795; 1933; 1935; 1960
 gr-130: 760; 640; 400; 200; 900; 1000
-gr-131: 700
+gr-131: 760; 630
 gr-132: 750; 700
-gr-133: 700; 1928; 1933; 1935
-gr-134: 560; 510; 504; 501; 330
-gr-135: 1100; 800; 700
-gr-139: 1200; 1000
+gr-133: 1928; 1933; 1935; 1960
+gr-134: 560; 510; 504; 501
+gr-135: 1000; 800
+gr-139: 1400; 1200; 306
 gr-140: 700
 gr-141: 700
 gr-142: 700
