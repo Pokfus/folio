@@ -244,9 +244,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of Heraclea / Asculum | 280 BCE / 279 BCE (modern histories; the sources conflict on who won at Asculum) | `rm-165`, `rm-166` |
 | the "one more such victory" remark | 279 BCE after Asculum (Plutarch) / 280 BCE after Heraclea (Dio, Zonaras, Orosius); the excerpt of Diodorus 22.6 names no battle | `rm-167` |
 | the Battle of Beneventum / the Latin colony | 275 BCE (Smith prints 274) / 268 BCE; Florus and Orosius place the Arusine plains in Lucania, Frontinus by Maleventum | `rm-168` |
-| the socii: burdens felt / status ended | 173 BCE (Livy 42.1, as Schmitz and Long give it) / 90 BCE | `rm-171` |
-| the formula togatorum: twelve colonies refuse / the senate's penalty / named in the land law | 209 BCE / 204 BCE / 111 BCE (Livy; the Lex Agraria) | `rm-172` |
-| the Via Flaminia / the Augustan work | 220 BCE (the modern date; a passage of Festus seems to give 223 BCE; the Periochae give no year) / 27 BCE (the arch at Ariminum) | `rm-173` |
+| the socii: burdens felt / status ended | 173 BCE (Livy 42.1, as Schmitz and Long give it) / laws of 90 and 89 BCE, during the Social War (91 – 88 BCE) | `rm-171` |
+| the formula togatorum: men called up after Cannae / twelve colonies refuse / the senate's penalty / named in the land law | 216 BCE (Livy 22.57) / 209 BCE / 204 BCE / 111 BCE (lines 21 and 50 of the law) | `rm-172` |
+| the Via Flaminia / the Augustan work / Vespasian's tunnel at Furlo | 220 BCE (the modern date; a passage of Festus seems to give 223 BCE; the Periochae give no year) / 27 BCE (Dio 53.22; the arch at Ariminum) / 76 – 77 CE | `rm-173` |
 | the Via Aemilia / the colonies on it | 187 BCE (modern accounts of Livy) / Bononia 189 BCE, Parma and Mutina 183 BCE | `rm-174` |
 | Roman roads: the Appian Way begun / oldest milestone | 312 BCE (gravel; footpath 296 BCE, paving to Bovillae 293 BCE) / c. 250 BCE | `rm-175`, `rm-138` |
 | the triumph: Romulus's (tradition) / Paullus's | 753 BCE / 167 BCE (November, per Plutarch's editor) | `rm-176` |
