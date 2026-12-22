@@ -81377,19 +81377,20 @@
    "status": "ok"
   },
   "eg-431": {
-   "answer": "KV35",
+   "answer": "Tomb of Amenhotep II",
    "title": "Tomb of Amenhotep II",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Amenhotep_II",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "KV35"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-432": {
-   "answer": "Pentawer",
+   "answer": "Pentawere",
    "title": "Pentawer",
    "url": "https://en.wikipedia.org/wiki/Pentawer",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-433": {
    "answer": "Sokar",
