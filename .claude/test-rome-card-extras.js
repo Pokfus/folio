@@ -398,7 +398,7 @@ const srv = http.createServer((rq, rs) => {
   const Ci = await facts();
   check("rm-336 has a new man's career, the quaestorship first and his death last", Ci.label === "A new man's career" && Ci.rows.length === 10 && /^106 BCE/.test(Ci.rows[0][0]) && /^Born/.test(Ci.rows[0][1]) && /^43 BCE/.test(Ci.rows[9][0]), JSON.stringify(Ci.rows.map((r) => r[0])));
   check("…its Dyrrachium is the town, not the battle", !Ci.cellLinks.some((x) => /=Battle_of_Dyrrhachium$/.test(x)), JSON.stringify(Ci.cellLinks));
-  check("rm-336 links Catiline's conspiracy, the Second Triumvirate and the proscription", ["Catiline's conspiracy=Catilinarian_conspiracy", "partners shared power=Second_Triumvirate", "list of their enemies=Proscription"].every((x) => Ci.links.includes(x)), JSON.stringify(Ci.links));
+  check("rm-336 links the new man, the Forum and Atticus, and not the three phrases the owner's own edit unlinked (baked 2026-12-17, 7e6cefca)", ["new man=Novus_homo", "Forum=Forum_Romanum", "Atticus=Titus_Pomponius_Atticus"].every((x) => Ci.links.includes(x)) && !["Catiline's conspiracy", "partners shared power", "list of their enemies"].some((t) => Ci.links.some((x) => x.startsWith(t + "="))), JSON.stringify(Ci.links));
   check("rm-336's picture is the 960px thumbnail", /\/960px-/.test(Ci.img), Ci.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
