@@ -458,10 +458,10 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | the Jixia: founding / King Xuan's favour | unknown / 319 – 301 BCE | Weingarten 2015 (`cnh-183`) |
 | the Four Lords: Mengchang's alliance / Handan saved / Chunshen killed | 298 BCE / 257 BCE / 238 BCE | `cnh-184` |
 | the Zhanguo Ce: covers / compiled / restored by Zeng Gong | c. 453 – 221 BCE / after 26 BCE (Liu Xiang's lifetime is not the date) / 11th century | Pines 2020; Kim 2019 (`cnh-185`) |
-| Qu Yuan's rebuke / King Huai trapped / his death in Qin | 311 BCE / 299 BCE / 296 BCE | Chavannes (`cnh-186`) |
-| the Li Sao written / Liu Xiang (the collection) | c. 300 BCE / c. 77 – 6 BCE | `cnh-187` |
+| Qu Yuan: usual dates / King Huai's death in Qin | c. 340 – 278 BCE (modern estimates; no source before the Han) / 296 BCE | Zikpi 2014; Williams (`cnh-186`) |
+| the Li Sao / the first Chuci / Wang Yi's edition | c. 300 BCE if by Qu Yuan / 1st century BCE, probably by Liu Xiang (his lifetime is not the date) / 2nd century CE | Zikpi 2014, 2018 (`cnh-187`) |
 | the conquest of the six states (Han 230, Zhao 228, Wei 225, Chu 223, Yan 222, Qi 221) | 230 – 221 BCE | Chavannes (`cnh-188`) |
-| the last Zhou king dies / the eastern lord annexed: Hirth / Chavannes | 256 BCE / 249 BCE / 250 BCE | `cnh-190` |
+| the end of the Zhou: West Zhou and King Nan / East Zhou | 256 BCE / 249 BCE (250 in Chavannes is a conversion, not a rival date) | Falkenhausen 2006 (`cnh-190`) |
 | the Qin dynasty: to the surrender / to the last ruler's year / the revolt | 221 – 206 BCE / 221 – 207 BCE / 209 BCE | `cnh-191` |
 | the unification / the title huangdi in use | 221 BCE / 221 BCE – 1912 | `cnh-193`, `cnh-194` |
 | fengjian abolished / counties formed in Qin / the edict restated | 221 BCE / 350 BCE / 209 BCE | `cnh-196`, `cnh-197`, `cnh-198` |
@@ -1274,7 +1274,7 @@ cnh-167: 445; 396; 424; 387; 406; 403
 cnh-168: 390; 359; 340; 338
 cnh-174: 325; 299; 307; 296; 295
 cnh-182: 278; 260; 257
-cnh-186: 332; 314; 295
+cnh-186: 340; 278
 cnh-189: 227
 cnh-192: 259; 247; 221; 210
 cnh-195: 280; 214; 208
@@ -1520,9 +1520,9 @@ cnh-181: 260
 cnh-183: 319; 301
 cnh-184: 257; 238
 cnh-185: 453; 221; 26
-cnh-187: 300; 77; 6
+cnh-187: 300; 100; 200
 cnh-188: 230; 221
-cnh-190: 256; 249; 250
+cnh-190: 256; 249
 cnh-191: 221; 206; 207; 209
 cnh-193: 221
 cnh-194: 221; 1912
