@@ -123,7 +123,7 @@ Filled batch by batch, from the source each row names.
 | Giens wreck lost / defeat off Cumae | c. 500 – 475 BCE / 474 BCE | the excavators' report; a modern account, since Diodorus gives an archon year (`rm-041`) |
 | Greek colonies in southern Italy / Tarentum falls to Rome | c. 750 – 443 BCE (Pithekoussai to Thurii) / 272 BCE | `rm-043` |
 | Cumae founded / Etruscans routed / taken by the Campanians / citizens without the vote | c. 750 – 720 BCE / 524 BCE / 421 – 420 BCE / 338 BCE | `rm-044`; `gr-215` gives 421 BCE, this card Livy's 420 as well (421: Evans's review; 420 and 338: the Loeb Livy, 4.44 and 8.14) |
-| Tarquinius Priscus king (Dionysius) / Etruscans made citizens | 614 BCE (tradition) / 90 – 88 BCE | `rm-045` |
+| Tarquinius Priscus king (Dionysius) / Etruscans made citizens | 614 BCE (tradition) / 90 – 88 BCE (the citizenship laws; the Social War itself ran 91 – 88) | `rm-045` |
 
 ## The regal period and the early Republic
 
@@ -228,14 +228,14 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Second Samnite War / the Caudine Forks | 326 – 304 BCE / 321 BCE (conventional) | `rm-153`, `rm-154` |
 | the battle of Lautulae | 315 BCE (conventional; a defeat in Diodorus 19.72, undecided in Livy 9.23) | `rm-153` |
 | the maniple: in use / Livy's setting | c. 350 – 100 BCE (Taylor, 2020; others late 5th century to c. 311 BCE) / described in the Latin War of 340 BCE, but Livy 8.8 does not date the change | `rm-155`, `rm-119`, `wh-344` |
-| the Battle of Sentinum | 295 BCE (conventional) | `rm-157`, `rm-156` |
+| the Battle of Sentinum / Aquilonia / the colony at Venusia | 295 BCE (conventional) / 293 BCE / 291 BCE | `rm-157`, `rm-156` |
 | Jupiter's temples: the Capitol dedicated / Stator vowed and built / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
 | Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | c. 500 BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
 | Venus's temples: Obsequens begun (her earliest attested worship at Rome, and since 2026-12-17, on request, the only row of the data section); Erycina vowed / dedicated; the Colline Erycina vowed / dedicated; Verticordia; Victrix with Pompey's theatre; Genetrix dedicated at Caesar's triumph | 295 BCE (Platner and Ashby, “Venus Obsequens”; Livy's page prints no year); 217 / 215 BCE; 184 / 181 BCE; 114 BCE; 55 BCE; 46 BCE | `rm-909` |
 | Saturn's temple: dedicated / portico to the Capitol / rebuilt by Plancus / restored after a fire; a shrine of Saturn at Thugga (ILAfr 558) | 498 BCE (Dionysius, Hülsen) or 497 BCE (Livy; the card's date) / 174 BCE / 42 BCE / the 4th century CE; 36 – 37 CE | `rm-912` |
-| the conquest of Etruria: Veii / the Ciminian forest / Volsinii | 396 BCE (tradition) / 310 BCE / 264 BCE | `rm-158` |
-| Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Firmum | 308 BCE (tradition) / 299 BCE (one modern account) / 268 BCE / 264 BCE | `rm-159` |
-| the Senones: Arretium / final defeat / the land shared | 284 BCE / 283 BCE (one recent study) / 232 BCE; Sena Gallica between 290 and 284 BCE in the sources | `rm-160` |
+| the conquest of Etruria: Veii / the Ciminian forest / the 40-year truces / Lake Vadimon / Volsinii | 396 BCE (tradition) / 310 BCE / 294 BCE / 283 BCE / 264 BCE | `rm-158` |
+| Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Sarsina, the last triumphs / Firmum | 308 BCE (tradition) / 299 BCE / 268 BCE / 266 BCE (Fasti) / 264 BCE | `rm-159` |
+| the Senones: Rome taken / Arretium / final defeat / the land shared | 390 BCE (Roman tradition) / 284 BCE (one reckoning; the battle perhaps early 283) / 283 BCE / 232 BCE; Sena Gallica about 290 – 288 BCE in the summary of Livy, after the victory in Polybius | `rm-160` |
 | the Battle of Telamon / Aemilius's triumph | 225 BCE / 224 BCE (firm: Polybius names both consuls; the lists of consuls and triumphs agree) | `rm-161` |
 | the conquest of Cisalpine Gaul: the war / the colonies Placentia and Cremona / the Boii beaten | 225 – 222 BCE / 218 BCE / 191 BCE; Marcellus's triumph 221 BCE (Smith) | `rm-162` |
 | Tarentum: the founding / the war began / surrendered | 706 BCE (Eusebius, via Dunbabin; Jerome has 708 BCE) / 282 – 281 BCE / 272 BCE | `rm-163`, `rm-169` |
@@ -1160,7 +1160,7 @@ rm-156: 298; 290
 rm-157: 295
 rm-158: 396; 310; 283; 264
 rm-159: 308; 299; 268; 264
-rm-160: 284; 283; 232
+rm-160: 284; 283; 232; 390
 rm-161: 225
 rm-162: 225; 223; 222; 218; 191
 rm-163: 706; 282; 272
