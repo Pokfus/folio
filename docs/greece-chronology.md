@@ -214,8 +214,10 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Kerameikos | burials from prehistoric times, about 120 graves of the 11th century BCE; public war cemetery from c. 500 BCE; city wall after 480 BCE; Pericles's speech winter 431 – 430 BCE; dug from 1870, by the German Institute from 1913 | Banou and Bournias 2014; Arrington 2010; Thucydides 2.34 (`gr-123`). The ministry's Odysseus page is dead |
 | Dipylon Amphora | c. 760 – 750 BCE (Late Geometric Ia); about 1.6 m tall | Banou and Bournias 2014; Alexandridou 2022; found not at the Dipylon but in a cemetery about 300 m away (Coulié 2012–13; `gr-124`) |
 | Geometric pottery | c. 900 – 700 BCE: Early to c. 850, Middle to c. 760, Late to c. 700 BCE; crowded figure scenes from c. 770 – 760 BCE | as the Geometric row; Banou and Bournias 2014 (`gr-125`) |
-| Hero cult at Bronze Age tombs | mainly c. 900 – 700 BCE; at Menidi into c. 500 – 400 BCE | the Geometric row; the West Attica ephorate for Menidi (`gr-126`) |
-| The Homeric poems composed | c. 700 BCE ("not much before 700") | Pisano's review of Graziosi; the convention of every card that dates the poems (`gr-127`, `gr-128`, `gr-130` – `gr-133`, `gr-135`). Pre-eminent over the rest of epic by c. 500 BCE (Holmberg, `gr-128`) |
+| Hero cult at Bronze Age tombs | begun by the 10th century BCE at the latest; peak c. 800 – 600 BCE; at Menidi into c. 500 – 400 BCE; second peak c. 400 – 100 BCE | Souyoudzoglou-Haywood 2020, 223–24; Whitley 2002, 124; the West Attica ephorate for Menidi. Now usually called ‘tomb cult’ (`gr-126`) |
+| Lyre players in early art | Pylos fresco c. 1300 – 1200 BCE; Late Geometric jug from Athens c. 700 BCE | Sherratt 2017, 44–47 (`gr-127`) |
+| The Homeric poems composed | disputed, c. 760 – 640 BCE; "about 700 BCE" stands as a rough mean | Altschuler et al. 2013 for 760 – 710; M. L. West, in Ford's review, for 680 – 640 (`gr-128`, `gr-130`); others keep the text fluid into the 6th century BCE (Nagy 2001). Cards that say "about 700 BCE" or "not much before 700 BCE" (`gr-127`, the myth cards) need no change. Pre-eminent over the rest of epic by c. 500 BCE (Holmberg, `gr-128`) |
+| Iliad manuscripts | earliest papyri c. 400 – 200 BCE; Venetus A c. 900 – 1000 CE | Bird 2010; Blackwell and Dué 2009 (`gr-130`) |
 | The *Iliad*'s poet at work, one modern view | c. 680 – 640 BCE, revising a written text | Ford's review of West, *The Making of the Iliad* (2011); given as one reconstruction, not the convention (`gr-128`, `gr-130`) |
 | Nestor's Cup buried | c. 750 – 700 BCE | Gigante et al. 2021 (`gr-132`) |
 | Homeric Question, modern | Wolf's *Prolegomena* 1795; Parry's fieldwork 1933 – 1935; *The Singer of Tales* 1960; Parry's thesis 1928 | the reviews on `gr-129`; the Milman Parry Collection's own page (`gr-129`, `gr-133`) |
@@ -1400,11 +1402,10 @@ gr-122: 2000; 1700; 1070
 gr-123: 500; 431; 430
 gr-124: 760; 750
 gr-125: 900; 760; 700
-gr-126: 900; 700; 500; 400
-gr-127: 700
-gr-128: 700; 500
-gr-129: 1795; 1933; 1935; 1960
-gr-130: 700
+gr-126: 800; 600; 500; 400; 100
+gr-127: 1300; 1200; 700
+gr-128: 760; 640
+gr-130: 760; 640; 400; 200; 900; 1000
 gr-131: 700
 gr-132: 750; 700
 gr-133: 700; 1928; 1933; 1935
