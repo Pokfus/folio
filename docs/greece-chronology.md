@@ -738,12 +738,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | *Oresteia* | produced 458 BCE, first prize; satyr play *Proteus* lost; reform of the Areopagus 462/461 BCE | Norwood 1920; Föllinger 2026; Shilo 2022; Macleod 1982 (`gr-592`) |
 | *Prometheus Bound* | date of production unknown; modern estimates 460 – 450 BCE (if Aeschylus wrote it) or 440 – 430 BCE (a computer study that denies him the play); authorship disputed | Sutton 1983; Barrios-Lech’s review of Manousakis; Mtvarelidze 2014 (`gr-593`) |
 | *Seven Against Thebes* | produced 467 BCE, first prize, last tragedy of its set, after the lost *Laius* and *Oedipus* and before the satyr play *The Sphinx*; the closing scene is suspected of being a later addition | Stama’s review (in Italian); Cameron 1968; Miola 2018 (`gr-594`) |
-| Sophocles | born about 497 BCE (the data section c. 497 BCE since 2026-12-15); first won 468 BCE; hellenotamias 443/442 BCE; general 441/440 BCE, and by Livius again 428 and 423/422 BCE; proboulos 413 BCE; died 406/405 BCE | Hammond 1988; Le Guen's review; Lendering, Livius; Hetrick's review (`gr-595`) |
-| *Oedipus Tyrannus* | no line: the 430s BCE on one edition, the 420s BCE on another (prose only) | Wallace's and Mahoney's reviews (`gr-596`; `gr-938` and `gr-939` still carry an unsourced "c. 429 BCE" row) |
-| *Antigone* | staged 442 – 441 BCE; a prize for old tragedies from 387/386 BCE | Jebb's introduction; Norwood; Gastaldi's review (in Spanish) (`gr-597`) |
+| Sophocles | born c. 497 BCE (from the Parian Marble’s age of 28 in 469/8; the ancient Life gives 495/494), first victory 468, treasurer 443/442, general 441/440, one of ten commissioners 413 (probably him), died 406 or 405 BCE | Rotstein, Parian Marble 56, 64; Tyrrell 2006; Finglass 2019 (`gr-595`) |
+| *Oedipus Tyrannus* | no year recorded: c. 440 – 420 BCE; the 430s BCE on one edition, the 420s BCE on another | Wallace’s and Mahoney’s reviews (`gr-596`, `gr-938`) |
+| Oedipus Tyrannus | first staged c. 440 – 420 BCE (editors divide between the 430s and the 420s), no recorded year; second prize behind Philocles, which does not help to date it | Finglass 2011 and 2019; Mahoney on March 2021; Wallace on Finglass 2020 (`gr-596`) |
+| Antigone | traditionally 442 or 441 BCE, resting only on the story that it won Sophocles the generalship of 441/440; 443 and 438 also argued | Hypothesis; Calder 1968; Lewis 1988; Finglass 2019 (`gr-597`) |
 | *Ajax* | date unknown; among the earliest surviving plays of Sophocles, perhaps 460 – 440 BCE (style and politics, not a record) | Norwood 1920; Scodel 2003 (`gr-598`) |
-| *Philoctetes* | staged 409 BCE, first prize | Jebb's introduction (`gr-599`) |
-| Euripides | born 485 BCE on the Parian Marble, 480 BCE by the tradition (two rows); first staged 455 BCE; Alcestis 438, Medea 431, Hippolytus 428, Trojan Women 415, Orestes 408 BCE; died 406 BCE; Bacchae staged after his death, 405 BCE | Norwood; Suda; Lendering, Livius (`gr-600`) |
+| Philoctetes | staged 409 BCE, first prize; Euripides’ lost play of the same name 431 BCE | Hypothesis, via Tyrrell 2006; Finglass 2019; Olson 1991 (`gr-599`) |
+| Euripides | born c. 485 (Parian Marble) or 480 BCE (synchronised with Salamis), first competed 455, first victory 441, died 406 BCE; the Bacchae posthumous | Rotstein, Parian Marble 50, 60, 63; Norwood 1920; Burges Watson 2016 (`gr-600`) |
 
 ## Classical arts and thought, tragedy to Prodicus (confirmed by B63–B65, `gr-601` – `gr-630`)
 
@@ -1989,11 +1990,12 @@ gr-591: 525; 484; 458; 456
 gr-592: 458
 gr-593: 460; 440
 gr-594: 467
-gr-595: 497; 468; 441; 440; 406; 405
-gr-597: 442; 441
+gr-595: 497; 468; 441; 406
+gr-596: 440; 430
+gr-597: 442
 gr-598: 460
-gr-599: 409
-gr-600: 480; 485; 455; 406
+gr-599: 409; 431
+gr-600: 485; 455; 441; 406
 gr-601: 431
 gr-602: 405
 gr-603: 415
