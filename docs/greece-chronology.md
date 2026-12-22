@@ -677,10 +677,12 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Revolt of Mytilene | revolt 428 BCE; surrender 427 BCE; just over 1,000 executed by Thucydides, a number one editor would change to 30 | Thucydides 3.2–50; Diodorus 12.55; Loeb Thucydides, vol. 2, 87n (`gr-536`) |
 | Mytilenean Debate | 427 BCE, the day after the first decree | Thucydides 3.36–50; Ostwald 1979 (`gr-537`) |
 | Siege of Plataea | 429 – 427 BCE; the breakout in the winter of 428/427 BCE; Plataea restored after the peace of 386 BCE | Thucydides 2.71–78, 3.20–24, 3.52–68; Konecny, Aravantinos and Marchese 2013 (`gr-538`) |
-| Pylos; Sphacteria | 425 BCE; Pylos held by Athens until 409/408 BCE | Thucydides 4.2–41; McAllister, Princeton Encyclopedia (`gr-539`, `gr-540`) |
-| Brasidas | saved Methone 431 BCE; marched north 424 BCE; killed at Amphipolis 422 BCE | Thucydides; Lendering, Livius (`gr-541`) |
+| Battle of Pylos | 425 BCE; Pylos held by Athens until the winter of 409/408 BCE | Thucydides 4.2–23; Kulesza 2022, 243 (`gr-539`) |
+| capture of the Spartans on Sphacteria | 425 BCE; prisoners held until the peace of 421 BCE | Thucydides 4.8, 4.26–41, 5.18; Kulesza 2022, 234 (`gr-540`) |
+| career of Brasidas | birth unknown; saved Methone 431 BCE; marched north and took Amphipolis 424 BCE; killed 422 BCE | Thucydides 2.25, 4.78–108, 5.10; Kulesza 2022, 168, 225 (`gr-541`) |
 | Amphipolis; Eion | the Nine Ways disaster 465 BCE; Amphipolis founded 437/436 BCE (437 BCE in the Princeton Encyclopedia, 438/437 BCE on Odysseus); taken by Brasidas 424 BCE; by Philip II 357 BCE; Eion taken by Cimon 476/475 BCE (`gr-456`), held by Thucydides 424 BCE, Cleon's base 422 BCE | Lendering, Livius; Princeton Encyclopedia; Thucydides (`gr-542`, `gr-544`) |
-| Battle of Amphipolis | the end of summer 422 BCE | Thucydides 5.6–11; Kulesza 2022 (`gr-543`) |
+| Amphipolis | Drabescus 465/464 BCE; founded 437/436 BCE; lost to Brasidas late 424 BCE; taken by Philip II 357/356 BCE | Thucydides 1.100, 4.102–108; Unz 1986; Lang 1967; Psoma 2014 (`gr-542`) |
+| Battle of Amphipolis | 422 BCE, at the end of summer | Thucydides 5.6–12; Kulesza 2022, 233 (`gr-543`) |
 | Peace of Nicias | sworn in the spring of 421 BCE, for 50 years | Thucydides 5.18–20; Kulesza 2022 (`gr-545`) |
 | Nicias | born about 470 BCE (prose only); took Minoa 427 BCE; Kythera 424 BCE; in Sicily 415 – 413 BCE; the eclipse 27 August 413 BCE; put to death 413 BCE | Lendering, Livius; Foster's review of Geske; Thucydides 7.50, 7.86 (`gr-546`) |
 | Alcibiades | born about 450 BCE (prose only); the Argive alliance 420 BCE; Olympia 416 BCE; recalled 415 BCE; back with the fleet 411 BCE; home 407 BCE; Notium 406 BCE; killed 404 BCE | Lendering, Livius; Plutarch; Thucydides (`gr-547`) |
@@ -1923,7 +1925,7 @@ gr-538: 429; 428; 427
 gr-539: 425
 gr-540: 425
 gr-541: 431; 424; 422
-gr-542: 437; 436
+gr-542: 437; 424; 357
 gr-543: 422
 gr-544: 476; 424; 422
 gr-545: 421
