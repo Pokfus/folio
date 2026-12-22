@@ -2557,17 +2557,11 @@
   },
   "gr-202": {
    "answer": "Artemision at Ephesus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Temple of Artemis",
-    "Ephesus",
-    "Artemision",
-    "Artemis",
-    "Ephesus (mythology)"
-   ]
+   "title": "Temple of Artemis",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Artemis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-203": {
    "answer": "Greek colonisation",
@@ -2578,14 +2572,11 @@
   },
   "gr-204": {
    "answer": "apoikia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Apoikia",
-   "suggestions": [
-    "Apoikia (genus)"
-   ]
+   "title": "Colonies in antiquity",
+   "url": "https://en.wikipedia.org/wiki/Colonies_in_antiquity",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-205": {
    "answer": "oikist",
@@ -2605,35 +2596,19 @@
   },
   "gr-207": {
    "answer": "Battus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Battus",
-   "suggestions": [
-    "Battus (mythology)",
-    "Battus of Malta",
-    "Battus III of Cyrene",
-    "Battus II of Cyrene",
-    "Battus IV of Cyrene",
-    "Battus I of Cyrene"
-   ]
+   "title": "Battus I of Cyrene",
+   "url": "https://en.wikipedia.org/wiki/Battus_I_of_Cyrene",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-208": {
    "answer": "Syracuse",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Syracuse",
-   "suggestions": [
-    "Count of Syracuse",
-    "Downtown Syracuse",
-    "Duke of Syracuse",
-    "Province of Syracuse",
-    "Sports in Syracuse",
-    "Syracuse, Indiana"
-   ]
+   "title": "Syracuse, Sicily",
+   "url": "https://en.wikipedia.org/wiki/Syracuse,_Sicily",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-209": {
    "answer": "Megara Hyblaea",
@@ -2673,35 +2648,19 @@
   },
   "gr-213": {
    "answer": "Croton",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Croton",
-   "suggestions": [
-    "Croton Aqueduct",
-    "Croton Creek",
-    "Croton Expressway",
-    "Croton Point",
-    "Croton River",
-    "Croton capitatus"
-   ]
+   "title": "Crotone",
+   "url": "https://en.wikipedia.org/wiki/Crotone",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-214": {
    "answer": "Taras",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Taras",
-   "suggestions": [
-    "Taras (ancient city)",
-    "Taraš",
-    "Taras, Iran",
-    "Taras, Kazakhstan",
-    "Taras (mythology)",
-    "Taras, Łódź Voivodeship"
-   ]
+   "title": "Taranto",
+   "url": "https://en.wikipedia.org/wiki/Taranto",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-215": {
    "answer": "Cumae",
@@ -3352,15 +3311,11 @@
   },
   "gr-224": {
    "answer": "coinage",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Coinage",
-   "suggestions": [
-    "COINage",
-    "Tin coinage"
-   ]
+   "title": "History of coins",
+   "url": "https://en.wikipedia.org/wiki/History_of_coins",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-225": {
    "answer": "Lydian electrum coinage",
@@ -3442,18 +3397,12 @@
    "from": "Lacedaemon"
   },
   "gr-234": {
-   "answer": "Herakleidai",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Return of the Herakleidai",
-    "Dorians",
-    "Greek tragedy",
-    "Children of Heracles",
-    "Dymas (eponymous hero)"
-   ]
+   "answer": "Heracleidae",
+   "title": "Heraclidae",
+   "url": "https://en.wikipedia.org/wiki/Heraclidae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-235": {
    "answer": "Messenian Wars",
@@ -3939,17 +3888,11 @@
   },
   "gr-262": {
    "answer": "Laconian pottery",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Laconian (dog)",
-    "Pottery of ancient Greece",
-    "Laconian vase painting",
-    "Archaic Greece",
-    "Doric Greek"
-   ]
+   "title": "Laconian vase painting",
+   "url": "https://en.wikipedia.org/wiki/Laconian_vase_painting",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-263": {
    "answer": "Alcman",
@@ -4028,17 +3971,11 @@
   },
   "gr-272": {
    "answer": "Battle of the Champions",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "The Battle of the Champions",
-   "suggestions": [
-    "Battle of Champions",
-    "Battle of the 300 Champions",
-    "The Battle of Champions (boxing)",
-    "Dance India Dance: Battle of the Champions"
-   ]
+   "title": "Battle of the 300 Champions",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_300_Champions",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-273": {
    "answer": "Battle of Sepeia",
@@ -4098,17 +4035,11 @@
   },
   "gr-278": {
    "answer": "Athenian autochthony",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Autochthon (ancient Greece)",
-    "Pericles",
-    "Greeks",
-    "Erechtheion",
-    "Menexenus (dialogue)"
-   ]
+   "title": "Autochthon (ancient Greece)",
+   "url": "https://en.wikipedia.org/wiki/Autochthon_(ancient_Greece)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-279": {
    "answer": "Archon",
@@ -4141,19 +4072,11 @@
   },
   "gr-283": {
    "answer": "Draco",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Draco",
-   "suggestions": [
-    "DRACO",
-    "DraCo",
-    "Dacian Draco",
-    "Dracaena draco",
-    "Draco (lawgiver)",
-    "Draco (lizard)"
-   ]
+   "title": "Draco (legislator)",
+   "url": "https://en.wikipedia.org/wiki/Draco_(legislator)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-284": {
    "answer": "Draco's homicide law",
@@ -4171,11 +4094,11 @@
   },
   "gr-285": {
    "answer": "Hektemoroi",
-   "title": "Seisachtheia",
-   "url": "https://en.wikipedia.org/wiki/Seisachtheia",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Hektemoroi"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "gr-286": {
    "answer": "Solon",
