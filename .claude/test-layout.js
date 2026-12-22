@@ -1794,15 +1794,16 @@ function scrimCheck() {
     check("the version line is the home page's alone", await page.evaluate(async () => {
       location.hash = "#decks";
       // the Collections page is waited for (2026-12-22): a slow render left the home page, and its line, still standing
-      for (let i = 0; i < 80 && !document.querySelector(".page .collection"); i++) await new Promise((r) => setTimeout(r, 100));
-      return !!document.querySelector(".page .collection") && !document.querySelector(".page .site-ver");
+      for (let i = 0; i < 80 && !document.querySelector(".page:not(.page-ghost) .collection"); i++) await new Promise((r) => setTimeout(r, 100));
+      return !!document.querySelector(".page:not(.page-ghost) .collection") && !document.querySelector(".page:not(.page-ghost) .site-ver");
     }));
     // read at RENDER, never captured at boot — see the section header
     const live = await page.evaluate(async () => {
       window.FOLIO_VERSION = { v: "9.9", released: "2031-01-02T03:04Z" };
       location.hash = "#home";
-      await new Promise((r) => setTimeout(r, 800));
-      const el = document.querySelector(".page .site-ver");
+      const ver = () => document.querySelector(".page:not(.page-ghost) .site-ver");
+      for (let i = 0; i < 80 && !ver(); i++) await new Promise((r) => setTimeout(r, 100));
+      const el = ver();
       return el ? el.textContent.trim() : "";
     });
     check("...and is read from FOLIO_VERSION at render, not captured at boot", /^v9\.9 · /.test(live) && /2031/.test(live), live);
@@ -1810,10 +1811,10 @@ function scrimCheck() {
     const none = await page.evaluate(async () => {
       delete window.FOLIO_VERSION;
       location.hash = "#decks";
-      await new Promise((r) => setTimeout(r, 500));
+      for (let i = 0; i < 80 && !document.querySelector(".page:not(.page-ghost) .collection"); i++) await new Promise((r) => setTimeout(r, 100));
       location.hash = "#home";
-      for (let i = 0; i < 80 && !document.querySelector(".page .home-foot"); i++) await new Promise((r) => setTimeout(r, 100));
-      return { ver: !!document.querySelector(".site-ver"), head: !!document.querySelector(".page-head h1") };
+      for (let i = 0; i < 80 && !document.querySelector(".page:not(.page-ghost) .home-foot"); i++) await new Promise((r) => setTimeout(r, 100));
+      return { ver: !!document.querySelector(".page:not(.page-ghost) .site-ver"), head: !!document.querySelector(".page-head h1") };
     });
     check("...printing nothing at all when the record is missing", !none.ver && none.head, JSON.stringify(none));
     await page.close();
