@@ -280,8 +280,8 @@ Filled batch by batch, from the source each row names.
 | Mycenaean shaft graves / collapse | c. 1650 – 1500 BCE / c. 1250 – 1050 BCE (`gr-056` ends c. 1100) | Rutter (`wh-263`) |
 | Minoan eruption | c. 1610 – 1540 BCE (radiocarbon now, as on `gr-042` to `gr-045`; the first result was 1627 – 1600) against c. 1540 – 1500 BCE (archaeology) | Karátson et al.; Pearson et al. (`wh-264`) |
 | Linear B in use / deciphered | c. 1400 – 1200 BCE (as `gr-074`) / 1952 | Palaima 2004; Mycenaean Epigraphy Group (`wh-265`) |
-| Hittite kingdom / Hattusa conquered / tablets found / language deciphered | c. 1650 – 1200 BCE / c. 1730 BCE (one genetic study) / 1906 / 1915 | Manning et al.; Lazaridis et al. 2025; Muhly (`wh-266`, `wh-267`) |
-| Ugarit at its height / destroyed / found | c. 1600 – 1200 BCE / c. 1192 – 1190 BCE / 1928 | Fuller et al.; Kaniewski et al.; Gordon (`wh-268`) |
+| Hittite kingdom / Hattush destroyed by Anitta / tablets found / language deciphered | c. 1650 – 1200 BCE / c. 1728 BCE; the city was emptied c. 1190 BCE / 1906 / 1915 | Manning et al.; Kloekhorst 2021; Diffey et al. 2026; Muhly (`wh-266`, `wh-267`) |
+| Ugarit at its height / destroyed / found | c. 1600 – 1200 BCE / c. 1200 – 1175 BCE (as `gr-107`; 1192 – 1190 is one contested radiocarbon study of Tell Tweini) / 1928 | Knapp and Manning 2016; Buck 2018 (`wh-268`) |
 | Proto-Sinaitic: Sinai texts / Wadi el-Hol / minority date | c. 1900 – 1800 / c. 1850 – 1700 / c. 1400 – 1300 BCE | Höflmayer et al.; Lam (`wh-269`) |
 | Amarna letters written / found | c. 1365 – 1330 BCE / 1887 | Aissaoui; Scoville (`wh-270`) |
 | Uluburun ship sank / found / excavated | c. 1320 BCE (± 15; others c. 1310 or 1300) / 1982 / 1984 – 1994 | Institute of Nautical Archaeology (`wh-271`) |
@@ -1168,7 +1168,7 @@ wh-264: 1610; 1540; 1500
 wh-265: 1400; 1200; 1952
 wh-266: 1650; 1200; 1915
 wh-267: 1650; 1200; 1906
-wh-268: 1600; 1200; 1192; 1190
+wh-268: 1600; 1200; 1175
 wh-269: 1900; 1800; 1850; 1700
 wh-270: 1365; 1330; 1887
 wh-271: 1320; 1982
