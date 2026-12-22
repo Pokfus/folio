@@ -17865,7 +17865,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Romulus_Augustulus": "deposed 476 CE",
 "Mahajanapadas": "c. 550 – 322 BCE",
 "Upanishads": "c. 700 – 100 BCE",
-"Gautama_Buddha": "c. 563 – 483 BCE",
+"Gautama_Buddha": "c. 563 – 483 BCE or c. 480 – 400 BCE",
 "Maurya_Empire": "c. 321 – 184 BCE",
 "Chandragupta_Maurya": "c. 321 – 297 BCE",
 "Ashoka": "c. 268 – 232 BCE",
