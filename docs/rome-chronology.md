@@ -615,11 +615,11 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | dies imperii: Vespasian's / Hadrian's | 1 July 69 CE (Tacitus) / 11 August 117 CE; Tiberius's disputed (17 September or early September 14 CE) | `rm-418` |
 | Germanicus: born / adopted / triumph / died | 24 May 15 BCE / 4 CE / 26 May 17 CE / 10 October 19 CE | `rm-419` |
 | the Pannonian mutiny / the eclipse | 14 CE / 27 September 14 CE, before dawn: the night of 26–27 September (NASA's catalogue) | `rm-420` |
-| Arminius: Varus defeated / Idistaviso / killed | 9 CE / 16 CE / 19 CE (the Cambridge Ancient History; Furneaux: 21 CE) | `rm-421` |
+| Arminius: Varus defeated / Idistaviso / killed | 9 CE / 16 CE / 19 CE (the Cambridge Ancient History; Furneaux: 21 CE); born c. 18 BCE, counted back from Tacitus's 37 years | `rm-421` |
 | Gnaeus Piso: consul / legate of Syria / the Senate's decree | 7 BCE / 17 CE / 10 December 20 CE | `rm-422` |
 | Sejanus: prefect / consul / executed | 14 – 31 CE / 31 CE / 18 October 31 CE (the Cambridge Ancient History) | `rm-423` |
 | Macro: prefect / died | 31 – 38 CE / 38 CE | `rm-424` |
-| Tiberius on Capreae | 27 – 37 CE | `rm-425` |
+| Capreae: taken by Augustus / Tiberius there | 29 BCE / 27 – 37 CE (he left Rome in 26, and died on the mainland) | `rm-425` |
 | maiestas: the lex Appuleia / revived / revived by Gaius | 100 BCE / 15 CE / 39 CE (the Loeb translator's margin) | `rm-426` |
 | Caligula: born / reigned / killed | 31 August 12 CE / 18 March 37 – 41 CE / 24 January 41 CE | `rm-427` |
 | Cassius Chaerea: the Rhine mutiny / executed | 14 CE (Tacitus's mention) / 41 CE | `rm-429` |
