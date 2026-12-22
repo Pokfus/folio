@@ -81,7 +81,9 @@ const warHash = crypto.createHash("sha256").update(JSON.stringify(warCards.map((
    event (1046 BCE, the Xia–Shang–Zhou Chronology Project's; 1040; the traditional 1122, Liu Xin's — its abstract says so), not a span, so the
    derived war ran 1122–1040 and drew the Zhou side at −1122, where history.bin's authored extent is not alive (it was built at −1046, the
    card's own timeline year; docs/atlas-v2-border-packs.md §5). The §5 override of docs/war-cards.md, as rm-152/158/159/162 took. Before it: fab869b6…. */
-const WAR_FIELD_SHA = "c1c7dd792c96474f4fb3a4ecf00a721f5f5d44c13baf13f05d069ae3ab28ce21";
+/* Re-pinned 2026-12-22 for ONE deliberate change: rm-153 carries `years: [-326, -304]`, the span its date line used to give, so that the audit's
+   reworded date line cannot move the war. What the map draws is unchanged. Before it: c1c7dd79…. */
+const WAR_FIELD_SHA = "1d7ec241a97526cdde90a81d79dfd96b223d272facf9634b190185fa6888cae0";
 check("the cards' `war` blocks are byte-identical to main's (v1 reads them until Phase 5)", warHash === WAR_FIELD_SHA, warHash.slice(0, 16));
 
 console.log("\n2) the table is derived\n");
