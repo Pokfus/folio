@@ -192,11 +192,11 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Verginia | 449 BCE (tradition; Varronian) | `rm-113` |
 | the Valerio-Horatian laws / said repeated | 449 BCE (tradition) / 339 BCE and 287 BCE | `rm-114` |
 | Lex Canuleia | 445 BCE (tradition) | `rm-115` |
-| consular tribunes | 444 – 367 BCE (tradition); Livy's plebeian tribune is in a year the list gives as 400 BCE, which Greenidge reports as disputed | `rm-116` |
-| the censorship: created / term limited / first plebeian / last censors | 443 BCE (tradition; 435 BCE is a rival view) / 434 BCE (Greenidge, Ramsay; Smith prints 433) / 351 BCE / 22 BCE | `rm-117`, `rm-073` |
-| the quaestorship: elected / opened to the plebs / first plebeians | 447 BCE (Tacitus's 63rd year after the kings, as modern books convert it) / 421 BCE / 409 BCE | `rm-118` |
-| the legion: change from phalanx to maniples / Livy's setting | c. 396 – 264 BCE (one modern summary) / 340 BCE (the Latin War) | `rm-119` |
-| the siege of Veii / winter quarters | 406 – 396 BCE (tradition) / 403 BCE | `rm-120` |
+| consular tribunes | 444 – 367 BCE (tradition; 51 boards by the usual count): three or four a year, six from 405 BCE; the first board out in its third month (Livy 4.7, *tertio mense*), after 73 days in Dionysius; Livy's plebeian of 400 BCE as the first is disputed | `rm-116` |
+| the censorship: created / term limited / first plebeian / last private censors | 443 BCE (tradition; 435 BCE is a rival view) / 434 BCE (Greenidge, Ramsay; Smith's 433 is a loose count) / 351 BCE / 22 BCE (Claudius and Vespasian revived the title) | `rm-117`, `rm-073` |
+| the quaestorship: elected / opened to the plebs / first plebeians / 20 under Sulla | 447 BCE (Tacitus's 63rd year after the kings, as modern books convert it; some give 446) / 421 BCE / 409 BCE / 81 BCE | `rm-118`, `rm-709` |
+| the legion: change from phalanx to maniples / maniples described | c. 396 – 264 BCE (one modern summary; Livy does not date the change) / in the Latin War, 340 BCE | `rm-119` |
+| the siege of Veii / winter quarters | 406 – 396 BCE (tradition; the city lay about 16 km from Rome in a straight line) / 403 BCE | `rm-120` |
 | the Veii spoils; Camillus's exile; the sack | 396 BCE / 391 BCE / 390 BCE (tradition; Lendering puts Veii's fall nearer 393) | `rm-121` |
 | the first pay for soldiers / the knights paid | 406 BCE (Forsythe and Smith's 1890 edition; the 1875 edition prints 405) / 403 BCE; Livy gives no BCE year | `rm-122` |
 | the Allia; the Gallic sack | 390 BCE (Varro) / 387 – 386 BCE (Polybius's Greek year, the Peace of Antalcidas) | `rm-123`, `rm-124`, `rm-125`, `rm-126` |
@@ -1116,9 +1116,9 @@ rm-112: 451; 450; 449
 rm-113: 449
 rm-114: 449; 339; 287
 rm-115: 445
-rm-116: 444; 367; 400
+rm-116: 444; 367; 400; 405
 rm-117: 443; 434; 351; 22
-rm-118: 447; 421; 409
+rm-118: 447; 421; 409; 81
 rm-119: 396; 264
 rm-120: 406; 396
 rm-121: 396; 391; 365
