@@ -208,7 +208,7 @@ Filled batch by batch, from the source each row names.
 | Nippur largely abandoned | c. 1720 BCE, for good c. 1630 (`wh-188`) | `wh-196` |
 | Gulf trade / Kanesh tablets | c. 2900 – 1700 BCE / 1930 – 1775 BCE | `wh-197` |
 | Kassites: first attested / Nippur archive / dynasty ends | 1770 / c. 1360 – 1220 / c. 1155 – 1150 BCE | `wh-198` |
-| Elam: Proto-Elamite / first named / Middle Elamite / Susa sacked | c. 3200 or 3050 – 2900 / c. 2650 / c. 1500 – 1100 / 646 BCE | `wh-199` |
+| Elam: Proto-Elamite / first surely named / Middle Elamite / Susa sacked | c. 3200 or 3050 – 2900 / c. 2600 – 2500 / c. 1500 – 1100 / 646 BCE | `wh-199` |
 | Mitanni empire | c. 1550 – 1350 BCE | `wh-200` |
 | maize: domesticated / in South America / Guilá Naquitz cobs / crossed with highland teosinte / a main food in Belize | c. 9,000 / by c. 7,000 / c. 6,250 years ago / some 4,000 years after domestication began / after c. 4,000 years ago | Matsuoka 2002; Kistler 2020; Piperno and Flannery; Yang et al. 2023; Kennett et al. 2020 (`wh-131`) |
 | Neolithic demographic transition, south-eastern Europe | from c. 8,500 years ago | Shennan et al. 2013 (`wh-133`) |
@@ -1100,7 +1100,7 @@ wh-195: 750; 75; 652; 61
 wh-196: 2000; 1600
 wh-197: 2900; 1700
 wh-198: 1770; 1155; 1150
-wh-199: 2650; 1500; 1100; 539
+wh-199: 2600; 2500; 1500; 1100; 539
 wh-200: 1550; 1350
 wh-201: 3100; 30; 2686; 2181; 1550; 1069
 wh-202: 5000

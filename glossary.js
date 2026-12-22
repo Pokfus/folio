@@ -17033,7 +17033,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Edubba": "Old Babylonian period, c. 2000 – 1600 BCE",
 "Mesopotamian_trade": "4th millennium BCE onwards",
 "Kassites": "16th – 12th century BCE",
-"Elam": "c. 2650 – 539 BCE",
+"Elam": "c. 2600 – 539 BCE",
 "Mitanni": "c. 1550 – 1350 BCE",
 "Etruscan_sea_power": "6th – early 5th century BCE",
 "Battle_of_Alalia": "c. 540 – 535 BCE",
