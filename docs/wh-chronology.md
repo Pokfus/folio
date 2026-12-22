@@ -527,7 +527,7 @@ Filled batch by batch, from the source each row names.
 | Compass: iron fish (Wujing zongyao) / Shen Kuo’s needle / at sea (Zhu Yu) / Neckam | 1044 / c. 1088 / 1119 / c. 1187 CE | IEEE; Schmidl 1996–97; Price 1959 (`wh-531`) |
 | movable type: Bi Sheng / Zhou Bida / Wang Zhen / Gutenberg Bible | 1041 – 1048 / 1193 / c. 1297 / c. 1455 | Cheng 2023; Asia for Educators; BnF (`wh-532`) |
 | Neo-Confucianism: masters lived / ban / Zhu Xi in the temple / exam text | 1017 – 1200 / 1196 – 1202 / 1241 / 1313 – 1905 | Berthrong; De Weerdt et al.; Tillman (`wh-533`) |
-| Porcelain: proto-porcelain / Eastern Han celadon / blue-and-white / Arita / Dresden and Meissen | c. 2070 – 1600 BCE / 25 – 220 CE / from about 1300 / 1610s / 1709 – 1710 CE | Li et al. 2015; Chen and Yang 2026; Warwick; Japan Tourism Agency; SFO Museum (`wh-534`) |
+| Porcelain: proto-porcelain / Eastern Han celadon / blue-and-white / Arita / Dresden and Meissen | by c. 1600 BCE / 25 – 220 CE / from about 1300 / 1610s / 1708 – 1710 CE | Li et al. 2015; Chen and Yang 2026; Warwick; Japan Tourism Agency; Heimann 2025; SFO Museum (`wh-534`) |
 | Yuan dynasty: north China conquered / proclaimed / all China / count / fell | 1211 – 1234 / 1271 / 1279 / 1290 / 1368 | Frank 2025; Theobald; Yuan shi 58 (`wh-535`) |
 | Marco Polo: born / in Asia / book dictated / will | c. 1254 / c. 1271 – 1295 / 1298 / 9 January 1324 (dead by June 1325) | Yule; Andreose; Barker (`wh-536`) |
 | Mongol invasions of Japan: letter reached Japan / fleets / claimed troops | 1268 / 1274 and 1281 / about 23,000 and 140,000 (chronicle totals) | National Archives of Japan; Conlan; Delgado (`wh-537`) |
@@ -1437,7 +1437,7 @@ wh-530: 800; 900; 1044; 1298
 wh-531: 1044; 1088; 1119; 1187
 wh-532: 1041; 1048; 1230; 1297; 1455
 wh-533: 1130; 1200; 1196; 1202; 1313; 1905
-wh-534: 25; 220; 1300; 1709; 1710
+wh-534: 25; 220; 1300; 1708; 1710
 wh-535: 1271; 1279; 58.8; 1290; 1368
 wh-536: 1254; 1271; 1295; 1298; 1324
 wh-537: 1274; 1281; 23,000; 140,000
