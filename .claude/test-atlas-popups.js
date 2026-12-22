@@ -550,7 +550,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
   console.log("\n\x1b[1m8) a stack of more than 8 places lists its places' names above the pager; a tap jumps to the place; the swipe, the arrows and \"n of N\" stay\x1b[0m\n");
   if (want(8)) {
     const ROME = "city:1159151593", VAT = "city:1159127243";
-    // THE FIXTURE: CARD_PLACES_MANY (see its note at the head of the file) — asserted here to be needed, and to do what it says
+    // THE FIXTURE: CARD_PLACES_MANY (see its note at the head of the file) — asserted here to have places to add, and to do what it says (Rome passed 8 of its own with the audits of 2026-12-22)
     const spare = SPARE_ROME;
     {
       const cities8 = [...REG.values()].filter((r) => /^(capital|city|town)$/.test(r.kind) && r.at);
@@ -558,7 +558,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
       const per8 = new Map(); for (const [, c] of AS.cityMembership(rows8, cities8, { km: 3 }).of) per8.set(c, (per8.get(c) || 0) + 1);
       const most = Math.max(...per8.values());
       const inRome = per8.get(ROME) || 0;
-      check("the fixture is needed: in the shipped data Rome's stack has no more than 8 places (it has " + inRome + "; the fullest city has " + most + "), and places.js has " + spare.length + " more of Rome's that no card links", inRome > 0 && inRome <= 8 && spare.length >= 2, spare.map((id) => REG.get(id).name).join(", "));
+      check("the fixture has something to add: Rome's stack has " + inRome + " places in the shipped data (the fullest city has " + most + "; the count grows with the cards), and places.js has " + spare.length + " more of Rome's that no card links", inRome > 0 && spare.length >= 2, spare.map((id) => REG.get(id).name).join(", "));
     }
     const { ctx, page, errors } = await open(browser, READER, { phone: true, cardPlaces: CARD_PLACES_MANY });
     await mode(page, "full"); await year(page, 2025); await view(page, 12.49, 41.89, 3);
