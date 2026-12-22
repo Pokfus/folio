@@ -591,22 +591,6 @@ only; ages, days and months left out), and are not rows of this table.
 
 | event | the collection says | source |
 |---|---|---|
-| the Northern and Southern dynasties (the convention) | 420 – 589 CE | Theobald (`cnh-323`) |
-| the Liu Song / the Yuanjia era | 420 – 479 CE / 424 – 453 CE | Theobald (`cnh-324`) |
-| the Southern Qi / the Yongming era | 479 – 502 CE / 483 – 493 CE | `cnh-325` |
-| the Liang / the Hou Jing rebellion | 502 – 557 CE / 548 – 552 CE | `cnh-326`, `cnh-328` |
-| the Hou Jing rebellion: Jiankang fell / the Han title | 549 CE / 551 CE | Giles; Theobald (`cnh-328`) |
-| the Chen / its founder's death | 557 – 589 CE / 559 CE | `cnh-329` |
-| the Northern Wei / the north united | 386 – 534 CE / 439 CE | `cnh-330` |
-| the Tuoba: the new seat at Shengle (the *Wei shu*'s count) / the Northern Wei house / the Gaxian inscription / renamed Yuan | 258 CE / 386 – 534 CE / 443 CE / 496 CE | Holmgren; Theobald (`cnh-331`) |
-| the equal-field system decreed / abandoned | 485 CE / 780 CE | `cnh-332` |
-| Pingcheng the capital | 398 – 494 CE | the *Wei shu* (`cnh-334`) |
-| the Yungang caves carved | c. 460 – 524 CE | `cnh-335` |
-| Longmen: begun / the imperial caves | c. 494 CE / 500 – 523 CE | Chavannes; the Nelson-Atkins (`cnh-336`) |
-| the Six Garrisons revolt | 523 – 529 CE | `cnh-337` |
-| the Eastern Wei | 534 – 550 CE | `cnh-338` |
-| the Northern Zhou / the conquest of the Qi | 557 – 581 CE / 577 CE | `cnh-339` |
-| the fubing: the six armies / hired guards | 542 CE / 722 CE | `cnh-340` |
 | the Wen Xuan compiled / Li Shan's commentary | c. 520 – 531 CE / 658 CE | `cnh-342` |
 | the Sui / reunification | 581 – 618 CE / 589 CE | `cnh-343` |
 | the Sui conquest of Chen / Jiankang taken | 588 – 589 CE / 589 CE | `cnh-345` |
@@ -667,6 +651,30 @@ only; ages, days and months left out), and are not rows of this table.
 | Huan Wen | 312–373; inspector of Jingzhou 345; Cheng-Han 346–347; Chang’an 354; Luoyang 356 (lost 365); Fangtou 369; deposed Sima Yi in the 11th month of the Chinese year 371 (January 372) | Theobald, “Huan Wen”; Balogh 2021, 151, 154; Liu 2018, 42 (`cnh-318`) |
 | Wang Xizhi | c. 303–361, or 307–365 (321–379 only in 19th-century works); Orchid Pavilion 353; left office 355 | Shin 2025, 95; Ng 2013, 2; Nylan and Hahn 2022, 89n6 (`cnh-319`) |
 | Tao Yuanming | 365 (usual; 352 also argued)–427; magistrate of Pengze, left in the 11th month of 405 (December) | Chen 2014, 36, 40, 111; Tähtinen 2023 (`cnh-320`) |
+| Gu Kaizhi’s dates | often given as c. 344–406 CE; others 345–406, 345–407, 345–411; the Jinshu gives only age 62 | Łakomska 107; Zhong; Hu 168; Zürcher 132 (`cnh-321`) |
+| Liu Yu born | 363 CE at Jingkou; family of Pengcheng | Theobald, Song Wudi; Tian ms 28 (`cnh-322`) |
+| Emperor An and Emperor Gong of Jin killed | early 419; 421 (13 November in Zürcher) | Zürcher 158; Theobald (`cnh-322`) |
+| Start of the Northern and Southern dynasties | south from 420; north from 386 or 439 | Theobald, Beichao and Nanchao; Tian ms 8 (`cnh-323`) |
+| Northern Wei splits | 534 | Theobald, Beichao (`cnh-323`) |
+| Northern Wei army reaches the Yangtze at Guabu | campaign from autumn 450; at Guabu 1 February 451 | Strange 132 (`cnh-324`) |
+| Emperor Wen of the Liu Song murdered | 453 (Theobald’s dynasty page says 454) | Song shu 5 (`cnh-324`) |
+| Tang Yuzhi’s revolt | 486 (4th Yongming year), in Fuyang, Tonglu and Qiantang | Nan Qi shu 3 (`cnh-325`) |
+| First city wall of Jiankang | ordered after New Year’s Day 480 | Tian ms 48–49 (`cnh-325`) |
+| The Tuoba: names, shrine and surname | first in dated Chinese records 275; Prince of Dai 315; Dai conquered 376; state revived 386; Gaxian shrine 443 (inscription found 1980); surname Yuan 496 | Theobald, “Tuoba”; Liu 2018, 32–40; Tseng 2012, 237–40 (`cnh-331`) |
+| Equal-field system | decreed 485; three heads and tax per couple 486; imposed at Turfan after 640; given up with the two-tax reform of 780 | Theobald, “juntianzhi”; Wei shu 110; Hansen and Rong 2013, 283, 286 (`cnh-332`) |
+| Emperor Xiaowen | born 467; reigned 471–499; regent Feng died 490; decided on Luoyang 493, court settled there 495; surname Yuan 496; crown prince deposed early 497; died 499 | Wei shu 7; Liu 2018, 40, 58–61; Theobald, “Northern Wei Dynasty” (`cnh-333`) |
+| Pingcheng | southern capital of Dai 313; Northern Wei capital 398–494; outer city planned 406; Bright Hall ordered 486; site = Datong | Tseng 2012, 45, 59–60; Liu 2018, 57–61; Wei shu 2; Holmgren 1982, 63 (`cnh-334`) |
+| Yungang Grottoes | ban on Buddhism 446–452; Tanyao's five caves from about 460; court left 494; carving to about 524; World Heritage 2001 | Knauer 1983; Zhang et al. 2026; UNESCO 1039; Wei shu 114 (`cnh-335`) |
+| the Longmen Grottoes: begun / the Binyang caves / the great Buddha finished | c. 493 – 494 CE / 500 – 523 CE / 675 or 676 CE | ICOMOS 2000, 66–67; Zhang 2025; the Weishu 114; Tseng 2012, 236 (`cnh-336`) |
+| the Six Garrisons: the revolt / the garrisons made provinces | 523 – 529 CE (the Woye rising 524 in the Weishu) / 524 CE | Theobald; the Weishu 9 (`cnh-337`) |
+| the Eastern Wei: ruled / Gao Huan died / Northern Qi founded | 534 – 550 CE / 547 CE / 550 CE | Theobald; the Weishu 12 (`cnh-338`) |
+| the Northern Zhou: ruled / Emperor Wu / the ban on Buddhism and Daoism / the Qi conquered | 557 – 581 CE / 560 – 578 CE / 574 CE / 577 CE | Theobald; Palumbo 2017, 142–43; the Zhoushu 6 (`cnh-339`) |
+| the fubing: the six armies / soldiers' families put on farmers' registers / paid guards proposed | 542 CE / 590 CE / 722 CE | Theobald; Graff 2017, 244–47 (`cnh-340`) |
+| the Liang / its founder's reign | 502 – 557 CE / 502 – 549 CE | Theobald; Liu 2018, 45–46; Strange 2008, 207 (Chen Baxian's accession 16 November 557) (`cnh-326`) |
+| Emperor Wu of Liang | 464 – 549 CE; reigned 502 – 549 CE; bodhisattva vows 519; gave himself to Tongtai Monastery 527, 529, 546 and 547 | Theobald; De Rauw 2008, 151; Cho 2025 (`cnh-327`) |
+| the Hou Jing rebellion: began / Jiankang fell / the Han title / ended | 27 September 548 CE / 24 April 549 CE / the 11th month of 551, about New Year 552 CE / 552 CE | Strange 2008, 207, 256; Theobald; the *Zizhi tongjian*'s day converted (`cnh-328`) |
+| the Chen: founded / its founder's death / fell | 16 November 557 CE / 559 CE / 589 CE | Strange 2008, 207; Theobald; the *Chen shu* 6 (`cnh-329`) |
+| the Northern Wei: founded / the emperor's title / the north united / the capital moved / split | 386 CE / 24 January 399 CE / 439 CE / 493 – 495 CE / 534 CE | Liu 2018, 37–40, 61; Theobald (`cnh-330`) |
 
 ## Five Dynasties to the Yuan (the fifth hundred)
 
@@ -1957,4 +1965,24 @@ cnh-317: 266; 313; 321
 cnh-318: 312; 347; 356; 373
 cnh-319: 303; 361; 307; 365; 353
 cnh-320: 365; 405; 427
+cnh-321: 344; 406
+cnh-322: 363; 417; 420; 422
+cnh-323: 420; 439; 534; 589
+cnh-324: 420; 424; 450; 451; 453; 479
+cnh-325: 479; 483; 493; 502
+cnh-331: 275; 386; 443; 496
+cnh-332: 485; 486; 780
+cnh-333: 467; 471; 499; 493; 495; 496
+cnh-334: 398; 494; 406
+cnh-335: 460; 524; 2001
+cnh-336: 500; 523
+cnh-337: 524
+cnh-338: 547
+cnh-339: 577
+cnh-340: 542; 722
+cnh-326: 502; 557
+cnh-327: 464; 502; 549
+cnh-328: 548; 549; 552
+cnh-329: 557; 589
+cnh-330: 386; 439; 534
 ```
