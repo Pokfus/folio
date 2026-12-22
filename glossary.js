@@ -24465,7 +24465,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Temple_of_Beit_el-Wali": "c. 1279–1213 BCE",
 "Turin_Papyrus_Map": "c. 1150 BCE",
 "Athenian_democracy": "508/507 – 322 BCE",
-"Phidias": "5th century BCE",
+"Phidias": "5th century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
