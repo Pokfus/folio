@@ -990,7 +990,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Cincinnatus: born (a later reckoning) / suffect consul / a candidate for the decemvirate | c. 519 BCE / 460 BCE / 450 BCE (tradition) | `rm-108` |
 | the dictatorship: first plebeian / Fabius Maximus after Trasimene | 356 BCE / 217 BCE | `rm-109` |
 | Manlius's house razed / the temple of Juno Moneta vowed / dedicated / the mint perhaps set up in it | 384 BCE / 345 BCE / 1 June 344 BCE / perhaps 269 BCE | `rm-126` |
-| Pyrrhus: at Ipsus / king of Epirus / Heraclea / Asculum / in Sicily | 301 BCE / 295 BCE / 280 BCE / 279 BCE / 278 – 276 BCE | `rm-164` |
+| Pyrrhus: at Ipsus / king of Epirus again / Heraclea / Asculum / in Sicily | 301 BCE / 297 BCE / 280 BCE / 279 BCE / 278 – 276 BCE | `rm-164` |
+| Pyrrhus: king of Epirus / part of Macedonia / Macedonia again | 306 – 302 and 297 – 272 BCE / 288 – c. 285 BCE / 273 BCE | `rm-164` |
 | Carthage in Sicily: Dorieus / Himera / treaty / Timoleon / Agathocles / Pyrrhus | c. 510 / 480 / 405 / 345–339 / 311–306 / 278 BCE (Livius) | `rm-182` |
 | First Punic War: Hiero's peace / Acragas / Mylae / Ecnomus / Regulus taken / Drepana | 263 / 261 / 260 / 256 / 255 / 249 BCE (Livius) | `rm-186` |
 | Second Punic War: Alps / Trasimene / Cannae / march on Rome / Metaurus / Spain won / Africa invaded / Zama | 218 / 217 / 216 / 211 / 207 / 206 / 204 / 202 BCE (Dickinson College Commentaries) | `rm-209` |
@@ -1165,7 +1166,7 @@ rm-160: 284; 283; 232; 390
 rm-161: 225
 rm-162: 225; 223; 222; 218; 191
 rm-163: 706; 282; 272; 209
-rm-164: 319; 318; 280; 275; 272
+rm-164: 319; 318; 280; 275; 272; 306; 302; 297
 rm-165: 280
 rm-166: 279
 rm-167: 280; 279
