@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T01:31Z",
+ "generated": "2026-12-22T03:07Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10527,
+  "ok": 10537,
   "redirect-broader": 971,
-  "redirect-variant": 564,
+  "redirect-variant": 563,
   "section-redirect": 207,
-  "none": 1207,
+  "none": 1198,
   "disambig-resolved": 112,
   "disambiguation": 130,
   "list-page": 5,
@@ -2557,17 +2557,11 @@
   },
   "gr-202": {
    "answer": "Artemision at Ephesus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Temple of Artemis",
-    "Ephesus",
-    "Artemision",
-    "Artemis",
-    "Ephesus (mythology)"
-   ]
+   "title": "Temple of Artemis",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Artemis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-203": {
    "answer": "Greek colonisation",
@@ -2578,14 +2572,11 @@
   },
   "gr-204": {
    "answer": "apoikia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Apoikia",
-   "suggestions": [
-    "Apoikia (genus)"
-   ]
+   "title": "Colonies in antiquity",
+   "url": "https://en.wikipedia.org/wiki/Colonies_in_antiquity",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-205": {
    "answer": "oikist",
@@ -2605,35 +2596,19 @@
   },
   "gr-207": {
    "answer": "Battus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Battus",
-   "suggestions": [
-    "Battus (mythology)",
-    "Battus of Malta",
-    "Battus III of Cyrene",
-    "Battus II of Cyrene",
-    "Battus IV of Cyrene",
-    "Battus I of Cyrene"
-   ]
+   "title": "Battus I of Cyrene",
+   "url": "https://en.wikipedia.org/wiki/Battus_I_of_Cyrene",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-208": {
    "answer": "Syracuse",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Syracuse",
-   "suggestions": [
-    "Count of Syracuse",
-    "Downtown Syracuse",
-    "Duke of Syracuse",
-    "Province of Syracuse",
-    "Sports in Syracuse",
-    "Syracuse, Indiana"
-   ]
+   "title": "Syracuse, Sicily",
+   "url": "https://en.wikipedia.org/wiki/Syracuse,_Sicily",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-209": {
    "answer": "Megara Hyblaea",
@@ -2673,35 +2648,19 @@
   },
   "gr-213": {
    "answer": "Croton",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Croton",
-   "suggestions": [
-    "Croton Aqueduct",
-    "Croton Creek",
-    "Croton Expressway",
-    "Croton Point",
-    "Croton River",
-    "Croton capitatus"
-   ]
+   "title": "Crotone",
+   "url": "https://en.wikipedia.org/wiki/Crotone",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-214": {
    "answer": "Taras",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Taras",
-   "suggestions": [
-    "Taras (ancient city)",
-    "Taraš",
-    "Taras, Iran",
-    "Taras, Kazakhstan",
-    "Taras (mythology)",
-    "Taras, Łódź Voivodeship"
-   ]
+   "title": "Taranto",
+   "url": "https://en.wikipedia.org/wiki/Taranto",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-215": {
    "answer": "Cumae",
@@ -3352,15 +3311,11 @@
   },
   "gr-224": {
    "answer": "coinage",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Coinage",
-   "suggestions": [
-    "COINage",
-    "Tin coinage"
-   ]
+   "title": "History of coins",
+   "url": "https://en.wikipedia.org/wiki/History_of_coins",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-225": {
    "answer": "Lydian electrum coinage",
@@ -3442,18 +3397,12 @@
    "from": "Lacedaemon"
   },
   "gr-234": {
-   "answer": "Herakleidai",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Return of the Herakleidai",
-    "Dorians",
-    "Greek tragedy",
-    "Children of Heracles",
-    "Dymas (eponymous hero)"
-   ]
+   "answer": "Heracleidae",
+   "title": "Heraclidae",
+   "url": "https://en.wikipedia.org/wiki/Heraclidae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-235": {
    "answer": "Messenian Wars",
@@ -3939,17 +3888,11 @@
   },
   "gr-262": {
    "answer": "Laconian pottery",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Laconian (dog)",
-    "Pottery of ancient Greece",
-    "Laconian vase painting",
-    "Archaic Greece",
-    "Doric Greek"
-   ]
+   "title": "Laconian vase painting",
+   "url": "https://en.wikipedia.org/wiki/Laconian_vase_painting",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-263": {
    "answer": "Alcman",
@@ -4028,17 +3971,11 @@
   },
   "gr-272": {
    "answer": "Battle of the Champions",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "The Battle of the Champions",
-   "suggestions": [
-    "Battle of Champions",
-    "Battle of the 300 Champions",
-    "The Battle of Champions (boxing)",
-    "Dance India Dance: Battle of the Champions"
-   ]
+   "title": "Battle of the 300 Champions",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_300_Champions",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-273": {
    "answer": "Battle of Sepeia",
@@ -4098,17 +4035,11 @@
   },
   "gr-278": {
    "answer": "Athenian autochthony",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Autochthon (ancient Greece)",
-    "Pericles",
-    "Greeks",
-    "Erechtheion",
-    "Menexenus (dialogue)"
-   ]
+   "title": "Autochthon (ancient Greece)",
+   "url": "https://en.wikipedia.org/wiki/Autochthon_(ancient_Greece)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-279": {
    "answer": "Archon",
@@ -4141,19 +4072,11 @@
   },
   "gr-283": {
    "answer": "Draco",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Draco",
-   "suggestions": [
-    "DRACO",
-    "DraCo",
-    "Dacian Draco",
-    "Dracaena draco",
-    "Draco (lawgiver)",
-    "Draco (lizard)"
-   ]
+   "title": "Draco (legislator)",
+   "url": "https://en.wikipedia.org/wiki/Draco_(legislator)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-284": {
    "answer": "Draco's homicide law",
@@ -4171,11 +4094,11 @@
   },
   "gr-285": {
    "answer": "Hektemoroi",
-   "title": "Seisachtheia",
-   "url": "https://en.wikipedia.org/wiki/Seisachtheia",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Hektemoroi"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "gr-286": {
    "answer": "Solon",
@@ -6005,17 +5928,11 @@
   },
   "rm-078": {
    "answer": "expulsion of the kings",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Expulsions and exoduses of Jews",
-    "Alhambra Decree",
-    "Hero of Rome",
-    "Overthrow of the Roman monarchy",
-    "History of Rome (Livy)"
-   ]
+   "title": "Overthrow of the Roman monarchy",
+   "url": "https://en.wikipedia.org/wiki/Overthrow_of_the_Roman_monarchy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-079": {
    "answer": "Lucius Junius Brutus",
@@ -12853,17 +12770,11 @@
   },
   "rm-122": {
    "answer": "stipendium",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Pay (Roman army)",
-    "Taxation in ancient Rome",
-    "Bernhard Cella",
-    "Johann Heinrich Wilhelm Tischbein",
-    "Tributum soli"
-   ]
+   "title": "Pay (Roman army)",
+   "url": "https://en.wikipedia.org/wiki/Pay_(Roman_army)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-123": {
    "answer": "battle of the Allia",
@@ -12910,31 +12821,19 @@
   },
   "rm-128": {
    "answer": "Licinio-Sextian laws",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Licinio-Sextian rogations",
-    "List of Roman laws",
-    "Marcus Furius Camillus",
-    "Roman consul",
-    "Plautia gens"
-   ]
+   "title": "Licinio-Sextian rogations",
+   "url": "https://en.wikipedia.org/wiki/Licinio-Sextian_rogations",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-129": {
    "answer": "Lex Genucia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Roman Republic",
-    "Patrician (ancient Rome)",
-    "Genucia gens",
-    "List of Roman laws",
-    "Licinio-Sextian rogations"
-   ]
+   "title": "Leges Genuciae",
+   "url": "https://en.wikipedia.org/wiki/Leges_Genuciae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-130": {
    "answer": "nobiles",
@@ -12968,17 +12867,11 @@
   },
   "rm-134": {
    "answer": "Lex Poetelia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Lex Poetelia Papiria",
-    "Poetelia gens",
-    "Index of ancient Rome–related articles",
-    "Sexuality in ancient Rome",
-    "Slavery in ancient Rome"
-   ]
+   "title": "Lex Poetelia Papiria",
+   "url": "https://en.wikipedia.org/wiki/Lex_Poetelia_Papiria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-135": {
    "answer": "Lex Hortensia",
@@ -13543,11 +13436,11 @@
   },
   "rm-202": {
    "answer": "provincia",
-   "title": "Province",
-   "url": "https://en.wikipedia.org/wiki/Province",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Provincia"
+   "title": "Roman province",
+   "url": "https://en.wikipedia.org/wiki/Roman_province",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-203": {
    "answer": "Mercenary War",
@@ -13572,17 +13465,11 @@
   },
   "rm-205": {
    "answer": "Barcid conquest of Spain",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Barcid conquest of Hispania",
-    "Barcids",
-    "Hannibal",
-    "Iberian Peninsula",
-    "Hamilcar Barca"
-   ]
+   "title": "Barcid conquest of Hispania",
+   "url": "https://en.wikipedia.org/wiki/Barcid_conquest_of_Hispania",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-206": {
    "answer": "New Carthage",
@@ -13747,17 +13634,11 @@
   },
   "rm-225": {
    "answer": "capture of New Carthage",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Capture of Carthage (439)",
-    "Battle of New Carthage",
-    "Roman Carthage",
-    "Treaties between Rome and Carthage",
-    "Siege of Carthage (Third Punic War)"
-   ]
+   "title": "Battle of New Carthage",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_New_Carthage",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-226": {
    "answer": "Battle of Ilipa",
@@ -13947,17 +13828,11 @@
   },
   "rm-246": {
    "answer": "Battle of Thermopylae, 191 BCE",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Fall of the Western Roman Empire",
-    "Battle of Magnesia",
-    "Sarissa",
-    "Greece in the Hellenistic period",
-    "191 BC"
-   ]
+   "title": "Battle of Thermopylae (191 BC)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae_(191_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-247": {
    "answer": "Battle of Magnesia",
@@ -14079,17 +13954,11 @@
   },
   "rm-260": {
    "answer": "revolt of Aristonicus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "War of Aristonicus",
-    "Ancient Rome",
-    "Eumenes III",
-    "Third Servile War",
-    "Siege of Jerusalem (70 CE)"
-   ]
+   "title": "War of Aristonicus",
+   "url": "https://en.wikipedia.org/wiki/War_of_Aristonicus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-261": {
    "answer": "Roman conquest of Spain",
