@@ -582,11 +582,11 @@ Filled batch by batch, from the source each row names.
 | Khazars: khaganate / Sarkel / letters printed | c. 660 – 965 / c. 833 / 1577 CE | Howard-Johnston; Bury; Dunlop (`wh-592`) |
 | Genghis Khan: born (tradition) / proclaimed khan / died | c. 1162 / 1206 / 1227 CE | Asia for Educators; Cleaves (`wh-593`) |
 | Mongol Empire: founded / civil war | 1206 / 1260 – 1264 CE | Rashid al-Din; Cambridge History of the Mongol Empire (`wh-594`) |
-| Mongol conquests: frame / Jin war / Kalka / Rus' | 1206 – 1279 / 1211 – 1234 / 31 May 1223 / 1237 – 1240 CE | Büntgen and Di Cosmo; Theobald (`wh-595`; `wh-596` is `undatable`) |
-| Siege of Baghdad: siege began / caliph killed / Cairo caliphs | January 1258 / 20 February 1258 / from 1261 CE | Le Strange; Rashid al-Din via Yule (`wh-597`) |
-| Golden Horde: state / Özbeg Khan / breakup | c. 1260 – 1502 / 1313 – 1341 / 1359 CE (`ru-100` has 1242) | Favereau and Pochekaev; Hautala; Schamiloglu (`wh-598`) |
-| Timur: born / ruled / Clavijo's visit | 1336 / 1370 – 1405 / 1404 CE | Clavijo; Milwright and Baboula (`wh-599`) |
-| Chinggisids: enthroned / Time of Troubles / Crimean Khanate / Kazakh charter | 1206 / 1359 – 1380 / 1441 – 1783 / 1822 CE | Munkh-Erdene; Landa; Başer (`wh-600`) |
+| Pax Mongolica: Rubruck / war cuts off the elder Polos / Pegolotti | 1253 – 1255 / 1260s / c. 1330 – 1340 CE | Rockhill; Yule; Yule and Cordier (`wh-596`, `undatable`) |
+| Siege of Baghdad: fighting began / caliph surrendered / caliph killed | 29 January / 10 February / 20 February 1258 CE | Rashid al-Din; De Re Militari; Yule (`wh-597`) |
+| Golden Horde: state / Özbeg Khan / civil war begins / Terek defeat / last remnant beaten | 1260s – 1502 / 1313 – 1341 / 1359 / 1395 / 1502 CE (`ru-100` counts Mongol rule over Rus’ from 1242) | Favereau and Pochekaev; Hautala; Schamiloglu; Landa; Bityukov (`wh-598`) |
+| Timur: born / ruled / Isfahan / Delhi / Baghdad / Ankara / died | 1336 / 1370 – 1405 / 1387 / December 1398 / 1401 / 1402 / February 1405 CE | Clavijo (ed. Markham); Browne; Ibn Arabshah; Allworth (`wh-599`) |
+| Chinggisids: title / Mongol great khans end / Crimean Khanate / Kazakh Middle Horde | 1206 / 1634 / 1441 – 1783 / 1822 CE | Munkh-Erdene; Başer; Beisembayeva (`wh-600`) |
 | Tikal: Classic era (one team's) / recorded arrival / last monument | 250 – 900 / 378 / 869 CE | Lentz et al. 2021; Houston et al.; Lentz et al. 2014 (`wh-601`) |
 | Classic Maya collapse: decline begins / fastest decline / Terminal Classic / stelae end | c. 750 / 750 – 850 / 800 – 1000 / by 998 CE | McCool et al.; Braun et al.; James et al. (`wh-602`) |
 | Chichen Itza: prominent / end (estimate) | c. 600 – 1000 / c. 1025 – 1050 CE | Barquera et al. 2024; James et al. 2025 (`wh-603`) |
@@ -1498,11 +1498,11 @@ wh-592: 660; 833; 965
 wh-593: 1162; 1206; 1227
 wh-594: 1206; 1260; 1264
 wh-595: 1206; 1223; 1240; 1279
-wh-596: 1280; 1340; 1360
+wh-596: 1253; 1255; 1330; 1340
 wh-597: 1258; 800,000
-wh-598: 1260; 1313; 1341; 1380; 1502
-wh-599: 1336; 1370; 1398; 1399; 1402; 1405
-wh-600: 1206; 1359; 1380; 1441; 1783; 1822
+wh-598: 1313; 1341; 1380; 1502
+wh-599: 1336; 1370; 1387; 70,000; 1398; 1402; 1405
+wh-600: 1206; 1441; 1783; 1822
 wh-601: 250; 378; 869; 40,000; 80,000
 wh-602: 750; 850; 998
 wh-603: 600; 900; 1025; 1050

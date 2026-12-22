@@ -18517,7 +18517,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mongol_conquests": "1206 – 1279 CE",
 "Siege_of_Baghdad": "1258 CE",
 "Golden_Horde": "c. 1260 – 1502 CE",
-"Pax_Mongolica": "c. 1280 – 1360 CE",
+"Pax_Mongolica": "c. 1250 – 1350 CE",
 "Timur": "1336 – 1405 CE",
 "Chinggisids": "from 1206 CE",
 "Tikal": "250 – 900 CE",
