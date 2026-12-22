@@ -285,7 +285,8 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Seventh and Eighth Dynasties together (conventional) / the Eighth alone (Hornung, Krauss and Warburton) | c. 2181 – 2160 BCE / c. 2150 – 2120 BCE | the Art Institute of Chicago, after Shaw; Bárta (`eg-142`, `eg-143`) |
 | the Ninth and Tenth Dynasties together (conventional) | c. 2160 – 2025 BCE | the Art Institute of Chicago, after Shaw (`eg-145`) |
 | the Eleventh Dynasty (conventional, two printed rows) / reunification | c. 2125 – 1985 BCE / c. 2055 BCE | the Art Institute of Chicago, after Shaw (`eg-147`) |
-| funerary texts first and last attested / the Coffin Texts first attested | c. 2350 BCE, c. 200 – 300 CE / c. 2170 BCE | the Oriental Institute's timeline, after Shaw (`eg-155`, `eg-156`) |
+| funerary texts first and last attested | c. 2350 BCE, c. 200 – 300 CE | the Oriental Institute's timeline, after Shaw (`eg-155`) |
+| the Coffin Texts, main age (the Middle Kingdom); when they began is debated | c. 2055 – 1650 BCE | the span after Shaw; Dorman; Smith (`eg-156`) |
 | Khakheperraseneb's earliest copies (the Second Intermediate Period) / the London board (the Eighteenth Dynasty) | c. 1650 – 1550 BCE / c. 1550 – 1295 BCE | Hagen 2019; the British Museum; spans after Shaw (`eg-159`) |
 | the Admonitions copied (the Leiden museum's Nineteenth Dynasty) | c. 1307 – 1196 BCE | the Rijksmuseum van Oudheden (`eg-160`) |
 | the Dispute's copy, P 3024 / the Eloquent Peasant's, P 3025 (the Berlin museum's dates) | c. 1853 – 1806 BCE / c. 1976 – 1794 BCE | the Staatliche Museen zu Berlin (`eg-161`, `eg-163`) |
@@ -419,7 +420,7 @@ eg-143: 2181; 2160; 2150; 2120
 eg-145: 2160; 2025
 eg-147: 2125; 1985; 2055
 eg-155: 2350; 200; 300
-eg-156: 2170
+eg-156: 2055; 1650
 eg-159: 1650; 1550; 1295
 eg-160: 1307; 1196
 eg-161: 1853; 1806
