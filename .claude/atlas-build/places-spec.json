@@ -16124,6 +16124,27 @@
     "via": "add-place"
    }
   },
+  "pl:q378253": {
+   "name": "Speos Artemidos",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q378253",
+   "at": [
+    30.8731,
+    27.9042
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Speos Artemidos",
+   "manual": true,
+   "reason": "Speos Artemidos: the glossary term's pin, once the locator of eg-258 (now Hatshepsut)",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q3792526": {
    "name": "Ikuvium",
    "kind": "site",
@@ -18919,6 +18940,30 @@
      "Q44539",
      "Q281132",
      "Q867143"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q522862": {
+   "name": "Karnak",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q522862",
+   "at": [
+    32.6583,
+    25.7183
+   ],
+   "within": "",
+   "aliases": [
+    "Karnak Temple Complex"
+   ],
+   "wiki": "Karnak",
+   "manual": true,
+   "reason": "Karnak: the temple precinct of eg-259 and eg-291",
+   "evidence": {
+    "classes": [
+     "Q44539",
+     "Q839954"
     ],
     "via": "add-place"
    }
