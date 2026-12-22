@@ -22342,7 +22342,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Truce_of_Deulino": "1618",
 "Imperial_Russian_Navy": "1696–1917",
 "Ivan_Mazepa": "1639–1709",
-"Cabinet_of_the_United_States": "founded 1789",
+"Cabinet_of_the_United_States": "first meeting 1791",
 "Northern_and_Southern_States_period": "698 – 926 CE",
 "Onjo_of_Baekje": "d. 28 CE",
 "Ivan_VI_of_Russia": "1740–1764",
