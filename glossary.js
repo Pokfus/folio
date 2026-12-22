@@ -17262,7 +17262,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ibycus": "6th century BCE",
 "Stesichorus": "c. 610 – 540 BCE",
 "Simonides": "c. 556 – 468 BCE",
-"Aesop": "c. 572 – 564 BCE",
+"Aesop": "6th century BCE",
 "Presocratic_philosophy": "c. 600 – 400 BCE",
 "Thales": "early 6th century BCE",
 "Anaximander": "c. 610 – 546 BCE",
