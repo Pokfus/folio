@@ -686,7 +686,7 @@
     "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece"],
     "gr-905": ["Ancient_Greece"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia"],
     "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)", "Truth"],
-    "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council", "Creon"], "gr-319": ["Bird"], "gr-350": ["Aeolians"],
+    "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council", "Creon"], "gr-319": ["Bird"], "gr-350": ["Aeolians", "Melos", "Republic"],
     "gr-392": ["Artaphernes_(nephew_of_Darius_I)"], "gr-393": ["Artaphernes_(nephew_of_Darius_I)"], "gr-394": ["Artaphernes_(nephew_of_Darius_I)"],
     "gr-395": ["Artaphernes_(nephew_of_Darius_I)"], "gr-400": ["Artaphernes_(nephew_of_Darius_I)"], "gr-454": ["Artaphernes_(nephew_of_Darius_I)"],
     "gr-436": ["Bronze"], "gr-484": ["Bird"], "gr-487": ["Republic"], "gr-614": ["Bird"], "gr-617": ["Ionians"], "gr-623": ["Truth"], "gr-626": ["Truth"],
@@ -724,6 +724,33 @@
     "gr-285": ["Black Earth", "Chernozem"],
     "gr-292": ["Constitution"],
     "gr-297": ["Golden Age"], "gr-300": ["Artaphernes"],
+    "gr-304": ["Alcmaeon_of_Croton"],
+    "gr-307": ["Constitution"],
+    "gr-309": ["Ion"],
+    "gr-312": ["Tholos_tomb"],
+    "gr-323": ["Frieze"],
+    "gr-340": ["Oikos"],
+    "gr-343": ["Cat"],
+    "gr-344": ["Via_Sacra"],
+    "gr-345": ["Via_Sacra"],
+    "gr-347": ["Europa_(moon)"],
+    "gr-645": ["Via_Sacra"],
+    "gr-991": ["Via_Sacra"],
+    "gr-359": ["Raga"],
+    "gr-357": ["Palace_of_Nestor"],
+    "gr-360": ["Parmenides"],
+    "gr-361": ["Battle_of_Himera", "Battle_of_the_Metaurus"],
+    "gr-362": ["Classic_of_Poetry"],
+    "gr-365": ["Battle_of_Himera", "Bird"],
+    "gr-367": ["Hippias_(tyrant)"],
+    "gr-379": ["Gaia"],
+    "gr-380": ["Helios"],
+    "gr-384": ["Desert"],
+    "gr-382": ["Ops"],
+    "gr-389": ["Ethiopia", "Libya"],
+    "gr-373": ["Ethiopia"],
+    "gr-314": ["Constitution"],
+    "gr-315": ["Constitution"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
@@ -856,9 +883,22 @@
     "us-287": ["United_States_Congress"], "us-289": ["United_States_Congress"], "us-290": ["Madison", "New_York_City"],
     "us-297": ["Somatosensory_system"], "us-298": ["Madison", "Montpelier", "United_States_Congress"], "us-300": ["Madison"]
   };
+  /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
+     (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
+  const GLOSS_OFF_CARD_CNH = {
+    "cnh-205": ["Sui_dynasty", "Indirect_rule"], "cnh-206": ["Ming_Great_Wall"], "cnh-214": ["Hegemon_system"], "cnh-215": ["Hegemon_system"],
+    "cnh-216": ["Zhang_Liang_(Yellow_Turban)"], "cnh-217": ["Zhang_Liang_(Yellow_Turban)"], "cnh-218": ["Zhang_Liang_(Yellow_Turban)"],
+    "cnh-226": ["Great_power"], "cnh-231": ["Wu_wei"], "cnh-234": ["Xianyang"], "cnh-237": ["Starets"], "cnh-239": ["Yuan_dynasty"],
+    "cnh-244": ["Great_power"], "cnh-245": ["Earth"], "cnh-247": ["Liu_Ying_(prince)"], "cnh-248": ["Spoke"],
+    "cnh-254": ["Shu_(Egyptian_god)", "Starets"], "cnh-255": ["Shu_(Egyptian_god)"], "cnh-259": ["Four_Symbols"], "cnh-260": ["Yuan_dynasty"],
+    "cnh-261": ["Four_Books"], "cnh-262": ["Guiyang", "Raga"], "cnh-263": ["Academy"], "cnh-264": ["Shun", "Talent_(measurement)"],
+    "cnh-265": ["Shun", "Sun", "Great_power"], "cnh-268": ["Earth"], "cnh-269": ["Pax_Tokugawa"], "cnh-273": ["Shu_(Egyptian_god)"],
+    "cnh-278": ["Taste"], "cnh-279": ["Shu_(Egyptian_god)"], "cnh-284": ["Sun"], "cnh-285": ["Sun", "Starets"], "cnh-288": ["Landed_gentry_in_China"],
+    "cnh-290": ["Shu_(Egyptian_god)"], "cnh-296": ["Colony"], "cnh-300": ["Tao"],
+  };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id]);
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id]);
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
