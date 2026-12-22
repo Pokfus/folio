@@ -8,7 +8,7 @@
    FOLDS ON WIKIDATA'S OWN WORD (Phase 2c, Task 0a, owner's decision of 2026-10-12): a period settlement folds into a modern one on
    P1366 replaced by, P1365 replaces, a shared Wikipedia article, or P460 "said to be the same as" — and P460 counts only when the
    two items are under 25 km apart and in the same kind family (both settlements). Never on distance alone. */
-window.ATLAS_PLACES = {"format":1,"generated":"2026-12-22","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":137,"town":182,"sea":1,"strait":3,"gulf":8,"lake":12,"river":42,"island":34,"island-group":6,"range":21,"region":166,"site":428,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
+window.ATLAS_PLACES = {"format":1,"generated":"2026-12-22","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":137,"town":182,"sea":1,"strait":3,"gulf":8,"lake":12,"river":42,"island":34,"island-group":6,"range":21,"region":166,"site":429,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
 ["pl:q380096","Adwa","city",0,380096,0,[38.9,14.1667],0,1],
 ["pl:q324293","Anyang","city",0,324293,0,[114.3461,36.0956],0,1],
 ["pl:q2749","Augsburg","city",0,2749,0,[10.8978,48.3689],0,1,[-15,null]],
@@ -1021,6 +1021,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-22","generator":"folio at
 ["Louvre Museum"],1],
 ["pl:q665","Lugdunum","site","site",665,0,[4.8194,45.7597],0,1,[-43,null]],
 ["pl:q270273","Lutetia","site","site",270273,0,[2.3475,48.8547],0,1,[-330,null]],
+["pl:q319841","Luxor Temple","site","building",319841,0,[32.6392,25.7],0,1],
 ["pl:q1878691","Lycopolis (Delta)","site","site",1878691,0,[31.0555,30.9087],
 ["Lycopolis"],1],
 ["pl:q1001533","Lyktos","site","site",1001533,0,[25.3703,35.2129],0,1,[-750,null]],
