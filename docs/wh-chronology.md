@@ -572,7 +572,7 @@ Filled batch by batch, from the source each row names.
 | Zagwe dynasty: began / Lalibela attested / overthrown | c. 1000 – 1137 (unknown) / c. 1204, 1225 / 1270 CE | Derat 2010; Piovanelli (`wh-581`) |
 | Lalibela: people at the site / king attested / main work | by the 10th or 11th century / c. 1204, 1225 / c. 1200 – 1300 CE | Derat 2010; CNRS News; Muehlbauer 2020 (`wh-582`) |
 | Griot: Ibn Battuta’s account / word first printed (undatable craft) | 1350s / 1637 CE | Hale 1997; Gibb and Beckingham (`wh-583`) |
-| Ajami: Swahili manuscript / Sokoto poems (undatable practice) | 1652 / c. 1800 CE | Samsom 2014; Bobboyi 2008 (`wh-584`) |
+| Ajami: Swahili manuscript / Borno Qur’an with notes / Sokoto poems (undatable practice) | 1652 / 1669 / c. 1800 CE | Samsom 2014; CSMC Hamburg 2025; Bobboyi 2008 (`wh-584`) |
 | Makuria: attack on Dongola / vassal of Egypt / throne hall a mosque / court leaves Dongola | 651 or 652 / 1276 / 29 May 1317 / c. 1365 CE | Jakobielski; Kropáček (*General History of Africa* III, IV) (`wh-585`) |
 | Eurasian Steppe: Yamnaya herders spread / modern horses spread / Virgin Lands | c. 3000 – 2500 / from c. 2200 BCE / 1954 – 1963 CE | Anthony; Librado 2024; Rolinski (`wh-586`, `undatable`) |
 | pastoral nomadism: early milk in Sudan / milking and riding in Mongolia | c. 4000 BCE / c. 3000 and c. 1200 BCE | Bleasdale; Wilkin (`wh-587`, `undatable`) |
