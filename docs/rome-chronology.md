@@ -456,7 +456,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of Dyrrhachium | 48 BCE | `rm-361` |
 | the Battle of Pharsalus | 9 August 48 BCE (the inscribed calendars' Roman date, usually given as 6 June Julian) | `rm-362` |
 | the death of Pompey | 28 September 48 BCE (a Roman date of the time) | `rm-363` |
-| the Alexandrian War | 48 – 47 BCE | `rm-364` |
+| the Alexandrian War | late 48 – 27 March 47 BCE (a Roman date; the Fasti Maffeiani, in Holmes) | `rm-364` |
 | the Battle of Thapsus | 6 April 46 BCE (pre-reform; modern historians put it in February) | `rm-365` |
 | the Battle of Munda | 17 March 45 BCE (after the Julian reform of 1 January 45) | `rm-366` |
 | Caesar's dictatorship: held / named again / for ten years / for life | 49 – 44 BCE / 48 BCE / 46 BCE / 44 BCE | `rm-367` |

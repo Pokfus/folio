@@ -25183,10 +25183,11 @@
   },
   "rm-363": {
    "answer": "death of Pompey",
-   "title": "The Death of Pompey",
-   "url": "https://en.wikipedia.org/wiki/The_Death_of_Pompey",
-   "via": "search",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "rm-364": {
    "answer": "Alexandrian War",
