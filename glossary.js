@@ -52596,7 +52596,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mount_Tanigawa": ["place","geography","japan","mountain","mountaineering"],
 "Nōbi_Plain": ["place","geography","japan","plain","rivers"],
 "Cytoplasm": ["concept","science","biology","cell biology"],
-"Egyptian_sun_temple": ["building","history","religion","egypt","old kingdom"]
+"Egyptian_sun_temple": ["architecture","history","religion","egypt","old kingdom"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

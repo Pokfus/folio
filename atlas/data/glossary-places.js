@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"5200cabf138f9983","counts":{"terms":1818,"points":1582,"countries":236,"windows":2917,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"ca06f96edf54e91c","counts":{"terms":1818,"points":1582,"countries":236,"windows":2917,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2621,7 +2621,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"5200cabf138f9983","counts":
 "Gitega":[29.925,-3.428,"city",0,0,0],
 "Giza":[31.19,30.01,"city",0,0,0],
 "Giza_East_Field":[31.137,29.978,"region",0,0,0],
-"Giza_West_Field":[31.133,29.976,"coord",0,0,0],
+"Giza_West_Field":[31.131,29.98,"coord",0,0,0],
 "Giza_pyramid_complex":[31.133,29.976,"coord",0,0,0],
 "Gla":[23.182,38.483,"site",0,0,0],
 "Gloucester":[-2.246,51.865,"coord",0,0,0],
