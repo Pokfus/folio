@@ -16538,7 +16538,8 @@ window.GLOSSARY = {
 "Indigenous_peoples_of_the_Pacific_Northwest_Coast": "",
 "Indigenous_peoples_of_California": "",
 "Indian_Appropriations_Act_of_1871": "",
-"Egyptian_sun_temple": ""
+"Egyptian_sun_temple": "",
+"Tombs_of_the_Nobles_(Luxor)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22441,10 +22442,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Semerkhet": "acceded c. 2912 – 2891 BCE",
 "Valley_of_the_Queens": "c. 1550–1069 BCE",
 "Mortuary_Temple_of_Amenhotep_III": "c. 1390–1352 BCE",
-"Sheikh_Abd_el-Qurna": "c. 1550–1295 BCE",
+"Sheikh_Abd_el-Qurna": "c. 1550–1069 BCE",
 "TT100": "c. 1479–1425 BCE",
 "TT52": "c. 1410–1370 BCE",
-"Autobiography_of_Ineni": "c. 1479–1458 BCE",
+"Autobiography_of_Ineni": "c. 1479–1473 BCE",
 "Deir_el-Medina": "c. 1504–1069 BCE",
 "Ramesses_XI": "c. 1099–1069 BCE",
 "Shoshenq_I": "c. 945–924 BCE",
@@ -24458,7 +24459,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nauri_Decree": "c. 1290 BCE",
 "Papyrus_Harris_I": "c. 1153 BCE",
 "Temple_of_Beit_el-Wali": "c. 1279–1213 BCE",
-"Turin_Papyrus_Map": "c. 1150 BCE"
+"Turin_Papyrus_Map": "c. 1150 BCE",
+"Montu": "worshipped from the late Old Kingdom to Roman times",
+"Theban_Necropolis": "Old Kingdom to Christian times",
+"KV2": "c. 1153 – 1147 BCE",
+"Servant_in_the_Place_of_Truth": "c. 1300–1069 BCE",
+"Precinct_of_Mut": "c. 1479 BCE onwards",
+"Mortuary_temple": "c. 2613–1069 BCE",
+"Deir_el-Bahari": "c. 2055 BCE–800 CE",
+"Tombs_of_the_Nobles_(Luxor)": "c. 1550–1069 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32013,7 +32022,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Book_of_Caverns": ["Book of Quererts","Book of the Caverns"],
 "KV20": ["Tomb of Hatshepsut","KV 20"],
 "Valley_of_the_Queens": ["Ta Set Neferu","Ta-set-neferu","Biban el-Harim","Biban el Malikat"],
-"Mortuary_temple": ["Mortuary temples","Funerary temple","Mansion of Millions of Years","House of Millions of Years"],
+"Mortuary_temple": ["Mortuary temples","Funerary temple","Mansion of Millions of Years","House of Millions of Years","Temple of Millions of Years"],
 "Mortuary_Temple_of_Amenhotep_III": ["Kom el-Hettan","Kom el Hetan","Mansion of Nebmaatre","Temple of Amenhotep III"],
 "Sheikh_Abd_el-Qurna": ["Sheikh Abd el-Gurna","Sheikh Abd el Kurneh","Shaikh Abd al-Qurna","Sheikh Abd el-Qurneh"],
 "TT100": ["Tomb of Rekhmire","Theban Tomb 100","Tomb of Rekhmara"],
@@ -35871,7 +35880,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Egyptian_sun_temple": ["Egyptian sun temples"],
 "Mortuary_Temple_of_Merneptah": ["Temple of Merneptah","Merneptah’s temple","Temple of Merenptah","Mortuary Temple of Merenptah"],
 "Harem_conspiracy": ["Harem plot against Ramesses III"],
-"Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"]
+"Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"],
+"Tombs_of_the_Nobles_(Luxor)": ["Tombs of the Nobles","Theban Tombs","Valley of the Nobles","Private tombs of Thebes"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52771,7 +52781,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Indigenous_peoples_of_the_Pacific_Northwest_Coast": ["people","north america","history"],
 "Indigenous_peoples_of_California": ["people","north america","history"],
 "Indian_Appropriations_Act_of_1871": ["event","history","north america","law"],
-"Egyptian_sun_temple": ["architecture","history","religion","egypt","old kingdom"]
+"Egyptian_sun_temple": ["architecture","history","religion","egypt","old kingdom"],
+"Tombs_of_the_Nobles_(Luxor)": ["place","history","art","egypt","thebes","new kingdom"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

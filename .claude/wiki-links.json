@@ -80875,18 +80875,20 @@
    "status": "ok"
   },
   "eg-404": {
-   "answer": "Meretseger",
-   "title": "Meretseger",
-   "url": "https://en.wikipedia.org/wiki/Meretseger",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Valley of the Kings",
+   "title": "Valley of the Kings",
+   "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-405": {
-   "answer": "KV2",
+   "answer": "Tomb of Ramesses IV",
    "title": "KV2",
    "url": "https://en.wikipedia.org/wiki/KV2",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-406": {
    "answer": "KV57",
@@ -80952,11 +80954,12 @@
    "status": "ok"
   },
   "eg-415": {
-   "answer": "Sheikh Abd el-Qurna",
-   "title": "Sheikh Abd el-Qurna",
-   "url": "https://en.wikipedia.org/wiki/Sheikh_Abd_el-Qurna",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Tombs of the Nobles",
+   "title": "Tombs of the Nobles (Luxor)",
+   "url": "https://en.wikipedia.org/wiki/Tombs_of_the_Nobles_(Luxor)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-416": {
    "answer": "Tomb of Rekhmire",
