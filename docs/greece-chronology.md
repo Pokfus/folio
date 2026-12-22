@@ -344,9 +344,11 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Ephorate | origin disputed, 8th – 6th century BCE; abolished by Cleomenes III 227 BCE; restored five years later (222 BCE) | Kulesza 2022; Figueira's review of Richer; Esu 2017; Lendering, Livius (`gr-248`) |
 | Apella | in the Great Rhetra, c. 650 BCE on one dating; war vote 432 BCE | Fragkaki 2015; Thucydides 1.87; Kulesza 2022 (`gr-249`) |
 | Agoge | began at an unknown date, by the 6th century BCE (7th or 8th on another view); the word from the 3rd century BCE; relaunched after 227 BCE; stopped 188 BCE; Roman form later, its return dated c. 183 – 178 or 146 BCE | Kulesza 2022; Larson's review; Keen's review (`gr-250`) |
+| Syssitia | classical form dated from the 7th to the end of the 5th century BCE; gone by the mid-3rd century BCE; revival planned by Agis IV, killed 241 BCE, and carried out by Cleomenes III after 227 BCE | Kulesza 2022 (`gr-251`) |
 | Spartan women | Cynisca's victories possibly 396 and 392 BCE; the Theban invasion 369 BCE (370/369 in full) | Kulesza 2022; Fornis 2014; Rackham's note to Aristotle (`gr-253`) |
 | Spartan austerity | painted cups still in use early 6th century BCE; story of the two dinners 479 BCE; the idealised image from the end of the 5th century BCE to Plutarch | Pavlides's and Millender's reviews; Herodotus 9.82 (`gr-254`) |
 | Plataea; Leuctra | 479 BCE; 371 BCE | Kulesza 2022 (`gr-255`, `gr-241`, `gr-256`, `gr-265`) |
+| Spartan army | Plataea 479 BCE; Sphacteria 425 BCE; Mantinea 418 BCE; Nemea 394 BCE; Leuctra 371 BCE, some 700 full citizens of about 2,500 in four morai | Herodotus 9.28; Hawkins 2011; Kulesza 2022 (`gr-255`) |
 | Mantinea; Lechaeum | 418 BCE; 390 BCE (Hawkins gives 391; the collection keeps 390 with Xenophon's Perseus edition and `gr-180`) | Thucydides 5.68–72; Xenophon, *Hellenica* 4.5 (`gr-181`, `gr-256`, `gr-257`) |
 | Hippeis of Sparta | Mantinea 418 BCE; arrest of Cinadon c. 399 BCE (Kulesza lists 401/400 to 397) | Thucydides 5.72; Kulesza 2022, 256 (`gr-257`) |
 | Spartan iron money | private coins banned 404 BCE, after Plutarch; first silver coins early 3rd century BCE, under Areus I | Kulesza 2022, 35, 254, 289; Cartledge 1975, 272 (`gr-258`) |
@@ -1555,6 +1557,7 @@ gr-247: 650
 gr-248: 227
 gr-249: 650; 432
 gr-250: 227
+gr-251: 241
 gr-252: 243; 227
 gr-253: 396; 392; 369
 gr-254: 479
