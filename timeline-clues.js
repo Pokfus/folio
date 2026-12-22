@@ -5154,7 +5154,7 @@ window.TIMELINE_CLUES = {
   "eg-392": "Vast temple complex near Luxor",
   "eg-393": "Chief god’s walled temple area",
   "eg-394": "Karnak’s forest of columns",
-  "eg-395": "Giant obelisk now in Rome",
+  "eg-395": "Egyptian giant now in Rome",
   "eg-396": "Holy water beside the shrine",
   "eg-397": "Ancestors seated in rows",
   "eg-398": "Southern home of Amun",
