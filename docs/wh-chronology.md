@@ -291,9 +291,9 @@ Filled batch by batch, from the source each row names.
 | Nebra sky disc made / buried / found | c. 1800 – 1700 / c. 1600 BCE / 1999 (an Iron Age date proposed in 2020, rebutted) | Dieck et al. (`wh-275`) |
 | Nordic Bronze Age / Period I | c. 1700 – 500 / c. 1700 – 1500 BCE; Trundholm sun chariot c. 1400 BCE | Díaz-Guardamino et al.; Frei et al. (`wh-276`) |
 | Oxus civilisation: Gonur North / final phase | c. 2200 – 1950 / c. 1800 – 1500 BCE | Berger et al.; Guarino-Vignon et al. (`wh-277`) |
-| Sea Peoples under Merneptah / battles claimed by Ramesses III | c. 1213 – 1203 BCE (his 5th year, 1208 on the usual count) / c. 1188 – 1176 BCE (datings differ) | Kaniewski et al. (`wh-278`) |
+| Sea Peoples under Merneptah / battles claimed by Ramesses III | c. 1208 BCE (his 5th year on the usual count; reign c. 1213 – 1203) / c. 1188 – 1176 BCE (datings differ) | Kaniewski et al. (`wh-278`) |
 | Late Bronze Age collapse / Hittite drought | c. 1250 – 1150 BCE / c. 1198 – 1196 BCE | Knapp and Manning; Manning et al. (`wh-279`) |
-| iron: first used / main metal in the southern Levant | before 2100 BCE / c. 1000 – 800 BCE | Mokrišová and Verčík; Yahalom-Mack and Eliyahu-Behar (`wh-280`) |
+| iron: oldest tested, meteoritic beads from Gerzeh, Egypt / smelted in Anatolia / main metal in the southern Levant | c. 3400 – 3100 BCE / a little after 2000 BCE (iron in use by 2100) / c. 1000 – 800 BCE | Erb-Satullo 2019; Mokrišová and Verčík; Yahalom-Mack and Eliyahu-Behar (`wh-280`) |
 | Iron Age by region: southern Levant / early Aegean / England and Wales / southern Africa (Early Iron Age) | c. 1200 – 586 BCE (Jerusalem burnt 587 or 586) / c. 1050 – 700 BCE / c. 800 BCE – 50 CE / c. 200 – 900 CE; Denmark from the 7th century BCE (Rose and Meadows 2024) | Regev et al.; Mokrišová and Verčík; Cassidy et al.; Mathoho et al. (`wh-281`) |
 | Neo-Assyrian Empire / Nineveh falls / Harran lost / last bid | c. 912 – 609 BCE / 612 / 610 / 609 BCE; eponym eclipse 15 June 763 BCE | Sinha et al.; Gadd 1923 (`wh-282`) |
 | Nineveh capital | c. 705 – 612 BCE (first attack 614); holy city by c. 1800 BCE, but a ‘man of Nineveh’ is already named c. 2035 BCE | Luckenbill; Ur (`wh-283`) |
@@ -1178,9 +1178,9 @@ wh-274: 2200; 1550; 1942
 wh-275: 1800; 1700; 1600; 1999
 wh-276: 1700; 500; 1100
 wh-277: 2200; 1950; 1800; 1500
-wh-278: 1213; 1203; 1188; 1176
+wh-278: 1208; 1188; 1176
 wh-279: 1250; 1150; 1198; 1196
-wh-280: 2100; 1000; 800
+wh-280: 3400; 3100; 1000; 800
 wh-281: 1200; 586; 1050; 700; 800; 50
 wh-282: 912; 609; 612
 wh-283: 1800; 705; 612
