@@ -408,11 +408,11 @@ Filled batch by batch, from the source each row names.
 | The Art of War: made / Yinqueshan tombs / slips found / first French version | c. 475 – 221 BCE / c. 140 – 118 BCE / 1972 / 1772 | Mair; Theobald (`wh-403`) |
 | Qin Shi Huang: born / King of Qin / First Emperor / died | 259 / 247 / 221 / 210 BCE | Sima Qian (Chavannes) (`wh-404`) |
 | Qin dynasty / lordship (tradition) / revolts began | 221 – 207 BCE (206 also counted; `cnh-191`: 206) / 770 BCE / 209 BCE | Pines; Chavannes; Bevan et al. (`wh-405`) |
-| Terracotta Army / mausoleum begun / found | by 210 BCE / 247 or 246 BCE / 1974 | Quinn et al.; Ma et al. (`wh-406`) |
+| Terracotta Army / mausoleum begun / found | c. 221 – 206 BCE (the emperor died in 210) / 247 or 246 BCE / 1974 | Sun 2009; Quinn et al.; Ma et al.; Yang 2025 (`wh-406`) |
 | Great Wall: early walls (a Qi stretch of before 771 BCE was announced in 2025, not yet fully published) / Qin river wall / Ming building / 2012 survey | c. 475 – 221 BCE / 214 BCE / 1465 – 1620 CE / 21,196 km | Li et al.; Chavannes; Yang et al.; Xinhua (`wh-407`) |
 | Han dynasty: Western / Xin / Eastern / Emperor Wu | 206 BCE – 9 CE / 9 – 23 CE / 25 – 220 CE / 141 – 87 BCE (140 or 86 also given) | Asia for Educators; van Ess; Alfani et al. (`wh-408`) |
 | Silk Road: name in German print / defined more closely / Zhang Qian returned / regular caravans / Xuanquanzhi relay station (`wh-409` is `undatable`) | by 1838 / 1877 / 126 BCE / from c. 115 BCE / 111 BCE – 109 CE | Mertens; Waugh; Hirth; Major and Cook; Yeh et al. (`wh-409`) |
-| Scholar-officials: Classics academicians / examinations began under the Sui / opened to most literate men / ended | 136 BCE / 581 – 618 CE / c. 650 CE / 1905 | Major and Cook; Theobald; Wen et al. (`wh-410`) |
+| Scholar-officials: Classics academicians / examinations began under the Sui / opened to most literate men / ended | 136 BCE / 581 – 618 CE / 622 or c. 650 CE / 1905 | Major and Cook; Theobald; Wen et al. 2024; Wang and Yang 2025 (`wh-410`) |
 | Sima Qian: born / castrated / letter to Ren An / died | 145 or 135 BCE / c. 98 BCE / 91 BCE, authorship debated / unknown, often given as c. 86 BCE | Major and Cook; Fuehrer; Yang; Utah (`wh-411`) |
 | Papermaking: earliest finds / Cai Lun's report | c. 200 – 100 BCE, in early Western Han tombs (whether true paper is disputed) / 105 CE | Ma et al. 2025; Major and Cook; Hamburg CSMC; *Hou Han shu* via Carter (`wh-412`) |
 | Fall of the Han: Yellow Turbans / Dong Zhuo takes the capital / abdication | 184 / 189 / 220 CE | de Crespigny; Theobald (`wh-413`) |
@@ -1306,11 +1306,11 @@ wh-402: 359; 338; 233
 wh-403: 475; 221; 140; 118
 wh-404: 259; 247; 221; 210
 wh-405: 221; 207; 210; 209
-wh-406: 210; 1974
+wh-406: 221; 206; 1974
 wh-407: 475; 221; 214; 1465; 1620
 wh-408: 206; 9; 23; 25; 220
 wh-409: 126; 115; 1838; 1877
-wh-410: 136; 581; 618; 650; 1905
+wh-410: 136; 581; 618; 622; 650; 1905
 wh-411: 145; 135; 98; 86
 wh-412: 200; 100; 105
 wh-413: 184; 189; 220
