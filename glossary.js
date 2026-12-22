@@ -24324,7 +24324,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Croatan": "16th–18th centuries",
 "Province_of_Georgia": "1732–1776",
 "Province_of_Pennsylvania": "1681–1776",
-"New_England_Confederation": "1643–1684"
+"New_England_Confederation": "1643–1684",
+"Navigation_Acts": "1651–1849"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -44221,7 +44222,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Province_of_New_Jersey": ["state","history","politics","united states","new jersey"],
 "Dominion_of_New_England": ["state","history","politics","united states","new england"],
 "1689_Boston_revolt": ["event","history","politics","united states","massachusetts"],
-"Navigation_Acts": ["event","history","economics","law","british empire"],
+"Navigation_Acts": ["law","history","economics","politics","british empire"],
 "Salutary_neglect": ["concept","history","politics","british empire","united states"],
 "Royal_governor": ["title","history","politics","government","british empire"],
 "Thirteen_Colonies": ["state","history","politics","geography","united states"],
