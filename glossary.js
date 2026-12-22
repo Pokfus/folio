@@ -24542,7 +24542,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Carchemish": "605 BCE",
 "Psamtik_II": "reigned 595–589 BCE",
 "Abu_Simbel_graffiti": "593–592 BCE",
-"Ancient_Egyptian_law": "c. 2500 BCE – 2nd century CE"
+"Ancient_Egyptian_law": "c. 2500 BCE – 2nd century CE",
+"Petition_of_Peteese": "513 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32216,7 +32217,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Amasis_II": ["Ahmose II"],
 "Neith": ["Neit"],
 "TT36": ["Tomb of Ibi","Tomb of Aba"],
-"Petition_of_Peteese": ["Petition of Peteesi","Papyrus Rylands 9"],
+"Petition_of_Peteese": ["Petition of Peteesi","Petition of Petiese","Papyrus Rylands 9"],
 "Buchis": ["Buchis bull"],
 "Tuna_el-Gebel": ["Tuna al-Gabal"],
 "Animal_mummy": ["Animal mummies"],
