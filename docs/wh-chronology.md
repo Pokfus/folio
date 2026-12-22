@@ -576,9 +576,9 @@ Filled batch by batch, from the source each row names.
 | Makuria: attack on Dongola / vassal of Egypt / throne hall a mosque / court leaves Dongola | 651 or 652 / 1276 / 29 May 1317 / c. 1365 CE | Jakobielski; Kropáček (*General History of Africa* III, IV) (`wh-585`) |
 | Eurasian Steppe: Yamnaya herders spread / modern horses spread / Virgin Lands | c. 3000 – 2500 / from c. 2200 BCE / 1954 – 1963 CE | Anthony; Librado 2024; Rolinski (`wh-586`, `undatable`) |
 | pastoral nomadism: early milk in Sudan / milking and riding in Mongolia | c. 4000 BCE / c. 3000 and c. 1200 BCE | Bleasdale; Wilkin (`wh-587`, `undatable`) |
-| the Xiongnu: empire founded / Baideng / split / the northern Xiongnu defeated | 209 BCE / 200 BCE / winter of 48 – 49 CE / 89 – 92 CE | <i>Shiji</i>; Major and Cook; de Crespigny (`wh-588`) |
+| the Xiongnu: empire founded / Baideng / a chanyu submits / split / the northern Xiongnu defeated | 209 BCE / 200 BCE / 51 BCE / winter of 48 – 49 CE / 89 – 92 CE | <i>Shiji</i>; Major and Cook; de Crespigny (`wh-588`) |
 | Huns: reached Europe / Goths on the Danube / Nedao / Dengizich killed | c. 370 / 376 / 454 / 469 CE | Hakenbeck and Büntgen; Maenchen-Helfen; Marcellinus (`wh-589`) |
-| Attila: born / joint rule began / Bleda killed / Gaul / Italy / died | by c. 400 / c. 434 / 445 / 451 / 452 / 453 CE | Maenchen-Helfen; Marcellinus (`wh-590`) |
+| Attila: born / joint rule began / Bleda killed / Gaul / Italy / died | unknown, perhaps c. 400 (another view: the 410s) / c. 434 / 445 / 451 / 452 / 453 CE | Maenchen-Helfen; Kulikowski; Marcellinus (`wh-590`) |
 | Göktürks: founded / divided / eastern half falls / second khaganate / Orkhon stones / overthrown | 552 / 583 / 630 / 680s – 745 / 732 and 735 / 745 CE | Erkoç; Mackerras; Thomsen; Ross (`wh-591`) |
 | Khazars: khaganate / Arab victory / Sarkel / defeat by the Rus’ | c. 660 – 965 / 737 / c. 833 / 965 CE | Howard-Johnston; Bury; Dunlop (`wh-592`) |
 | Genghis Khan: born (tradition) / proclaimed khan / took Zhongdu / died | 1162 / 1206 / 1215 / August 1227 CE | Asia for Educators; Cleaves; Theobald; Fidarov (`wh-593`) |
