@@ -16860,7 +16860,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nestor's_Cup": "c. 730 BCE",
 "Pithekoussai": "c. 760–750 BCE onwards",
 "Al_Mina": "c. 800 BCE onwards",
-"Cypriot_syllabary": "c. 800 – 200 BCE",
+"Cypriot_syllabary": "c. 800 – 300 BCE",
 "Polycrates": "d. 522 BCE",
 "Tunnel_of_Eupalinos": "c. 550 – 540 BCE",
 "Pheidon": "dated c. 800 – 600 BCE",

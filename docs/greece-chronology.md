@@ -241,9 +241,10 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Return of the Heracleidae | the story attested in the 7th century BCE (Tyrtaeus); the sharing out of the Peloponnese first in 462 BCE (Pindar); the ancient date 80 years after Troy | Luraghi 2014, 141–43; Möller 2005 (`gr-155`) |
 | Koine spreads | c. 400 – 300 BCE | Buck 1910 (`gr-156`) |
 | Opheltas spit | c. 1050 – 950 BCE; Megalopolis decree in Arcadian c. 200 BCE | Petrakis's review of Steele; Buck (`gr-157`) |
-| Cypriot city-kingdoms | first recorded c. 707 BCE (Sargon II); Kition's last king killed 312 BCE | Körner's and Gill's reviews (`gr-158`) |
-| Cypriot syllabary | c. 800 – 300 BCE; gone by the 1st century BCE | Willi's and Körner's reviews (`gr-159`) |
-| Synoecisms | Elis c. 471 BCE; Rhodes 408/7 BCE; Megalopolis 371 BCE | the reviews on `gr-160` (prose only; the card is undatable) |
+| Greek dialects | Mycenaean c. 1400 – 1200 BCE; the koine spreads c. 400 – 300 BCE | van Beek 2022; Buck (`gr-156`) |
+| Cypriot city-kingdoms | first recorded c. 707 BCE, seven kings (Sargon II); ten kings 673/2 BCE (Esarhaddon); nine c. 350 BCE; Kition's last king killed 312 BCE; all gone c. 310 BCE | Cannavò; Markou; Christodoulou (`gr-158`) |
+| Cypriot syllabary | c. 800 – 300 BCE; gone by the 1st century BCE | Willi's and Körner's reviews (`gr-159`); deciphered 1871 – 1876 with the help of a bilingual found in 1869 (Perna) |
+| Synoecisms | Elis c. 471 BCE, though already a town; Rhodes 408/7 BCE; Megalopolis after Leuctra, 371 BCE (`gr-674`: 371 or 368) | the sources of `gr-160`, whose data section dates only its examples |
 | Rise of the polis | c. 800 – 700 BCE on one view; the Copenhagen inventory covers c. 650 – 323 BCE | Vlassopoulos's review of Hall; the reviews of Hansen and Nielsen (`gr-161`) |
 | Olympia | cult from c. 900 BCE; first games 776 BCE by tradition; Elis in charge from at least 550 BCE; temple of Zeus 470 – 456 BCE | Giaccone's and Kennell's reviews; Odysseus (Vikatou) (`gr-163`) |
 | Delphi | first offerings just before 800 BCE, cult c. 800 – 700 BCE; first stone temple c. 600 BCE; burnt 548 BCE | Childs's and Kennell's reviews; Odysseus (Partida), whose "394 BC" for the precinct's destruction is a misprint and is not used (`gr-164`) |
@@ -1431,10 +1432,11 @@ gr-151: 920; 875; 800; 600
 gr-152: 1050
 gr-154: 1200; 1104
 gr-155: 462
-gr-156: 400; 300
+gr-156: 1400; 1200; 400; 300
 gr-157: 1050; 950; 200
-gr-158: 707; 312
-gr-159: 800; 300
+gr-158: 707; 673; 312; 310
+gr-159: 800; 300; 1871; 1876
+gr-160: 408; 371
 gr-161: 800; 700; 650; 323
 gr-163: 900; 776; 470; 456
 gr-164: 800; 700; 600; 548
