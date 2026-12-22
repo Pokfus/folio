@@ -203,12 +203,12 @@ Filled batch by batch, from the source each row names.
 | Hammurabi stele taken to Susa / found | c. 1150 BCE / 1901 – 1902 | `wh-190` |
 | Babylon: sacked by the Hittites / razed by Sennacherib / Nebuchadnezzar II / taken by Cyrus | 1595 / 689 / 605 – 562 / 539 BCE | `wh-191` |
 | Enuma Elish composed by / last dated copy | 1082 BCE / 495 BCE | `wh-193` |
-| Babylonian place value / mathematics, Old Babylonian | c. 2100 BCE / c. 2000 – 1600 BCE (c. 1900 – 1700 in one museum) | `wh-194` |
-| astronomy observed / diaries extant / Halley's Comet | c. 750 BCE – 75 CE / 652 – 61 BCE / 164 BCE | `wh-195` |
+| Babylonian place value / mathematics, Old Babylonian | c. 2100 BCE / c. 2000 – 1600 BCE | `wh-194` |
+| astronomy observed / diaries extant / Halley's Comet / moon and planets calculated / 12 equal zodiac signs | c. 750 BCE – 75 CE / 652 – 61 BCE / 164 BCE / from c. 500 BCE / late 5th century BCE | Steele 2018; de Jong 2019 (`wh-195`) |
 | Nippur largely abandoned | c. 1720 BCE, for good c. 1630 (`wh-188`) | `wh-196` |
 | Gulf trade / Kanesh tablets | c. 2900 – 1700 BCE / 1930 – 1775 BCE | `wh-197` |
 | Kassites: first attested / Nippur archive / dynasty ends | 1770 / c. 1360 – 1220 / c. 1155 – 1150 BCE | `wh-198` |
-| Elam: Proto-Elamite / first named / Middle Elamite / Susa sacked | c. 3050 – 2900 / c. 2650 / c. 1500 – 1100 / 646 BCE | `wh-199` |
+| Elam: Proto-Elamite / first named / Middle Elamite / Susa sacked | c. 3200 or 3050 – 2900 / c. 2650 / c. 1500 – 1100 / 646 BCE | `wh-199` |
 | Mitanni empire | c. 1550 – 1350 BCE | `wh-200` |
 | maize: domesticated / in South America / Guilá Naquitz cobs / crossed with highland teosinte / a main food in Belize | c. 9,000 / by c. 7,000 / c. 6,250 years ago / some 4,000 years after domestication began / after c. 4,000 years ago | Matsuoka 2002; Kistler 2020; Piperno and Flannery; Yang et al. 2023; Kennett et al. 2020 (`wh-131`) |
 | Neolithic demographic transition, south-eastern Europe | from c. 8,500 years ago | Shennan et al. 2013 (`wh-133`) |
@@ -1091,7 +1091,7 @@ wh-185: 2350; 2150
 wh-186: 2112; 2004; 2094; 2047
 wh-187: 2112; 1952
 wh-188: 2000; 1600; 1792; 1750
-wh-189: 1810; 1792; 1750
+wh-189: 1792; 1750
 wh-190: 1792; 1750; 1901; 1902
 wh-191: 1792; 1750; 605; 562; 539
 wh-193: 1082; 495
