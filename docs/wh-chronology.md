@@ -467,15 +467,15 @@ Filled batch by batch, from the source each row names.
 | Umayyad Caliphate / Abd al-Malik / coin reform | 661 – 750 CE (one book counts from 644) / 685 – 705 CE / 696 – 697 CE | Marsham 2022; Omar; Zając 2025 (`wh-465`) |
 | Damascus: first named / Roman / Umayyad capital / Great Mosque | c. 1500 – 1400 BCE / 64 BCE / 661 – 750 CE / 706 – 715 CE (705 is al-Walid's accession) | Lendering; Hitti; Le Strange; Fiorentino et al. 2021 (`wh-466`) |
 | Battle of Tours | October 732 CE (25 October best supported, 10 October also given; one source 733) | Watson; Brill; Palmer (`wh-467`) |
-| al-Andalus: conquest / emirate / caliphate / Granada falls | 711 / 756 / 929 CE / 2 January 1492 | Al-Tamimi (Chronicle of 754); Calvo Capilla; Drayson (`wh-468`) |
-| Abbasid Caliphate / Samarra the seat | 750 – 1258 CE / 836 – 892 CE | Marín-Guzmán; Muir; Brown (`wh-469`) |
+| al-Andalus: conquest / emirate / caliphate / Granada falls | 711 / 756 / 929 – 1031 CE / 2 January 1492 | Al-Tamimi (Chronicle of 754); Calvo Capilla; Oteo-Garcia et al. 2025; Drayson (`wh-468`) |
+| Abbasid Caliphate / Samarra the seat / Cairo line | 750 – 1258 CE / 836 – 892 CE / 1261 – 1517 | Marín-Guzmán; Brown; Berriah (`wh-469`) |
 | Baghdad: founded / Mongol sack / Ottoman capture | 762 CE / 1258 CE / 1534 CE | Le Strange; Petersen; Neggaz (`wh-470`; `wh-461` and `wh-466` are `undatable`) |
-| Islamic Golden Age: usual / narrow (a 1921 book) | c. 750 – 1258 CE / 750 – 850 CE (a modern label) | Qidwai; Browne (`wh-472`; `wh-471` is `undatable`) |
-| al-Khwarizmi lived | c. 780 – 850 CE | MacTutor; Karpinski (`wh-473`) |
-| Avicenna: born / Canon finished / died | c. 970 – 980 / c. 1025 / 1037 CE | Gutas; Chamsi-Pasha (`wh-474`) |
+| Islamic Golden Age: usual span | c. 750 – 1258 CE (a modern label; some use it for the 8th to 11th centuries only) | Qidwai; Brentjes 2022 (`wh-472`; `wh-471` is `undatable`) |
+| al-Khwarizmi lived / at Baghdad under al-Maʾmūn | c. 780 – 850 CE (both estimates) / 813 – 833 CE | Toomer; MacTutor (`wh-473`) |
+| Avicenna: born / died | c. 970 – 980 / 1037 CE (the year the Canon was finished is not recorded: before he left Hamadan, about 1024) | Gutas; Savage-Smith (`wh-474`) |
 | Islamic medicine: began / first hospital in Cairo / Mansuri finished | from c. 750 / 872 / 1284 CE | Savage-Smith; Browne (`wh-475`; `wh-476` is `undatable`) |
-| Great Mosque of Córdoba: begun / mihrab wing / cathedral built | 785 or 786 CE / 961 – 971 CE / from 1523 CE | González-Gutiérrez; Utrero Agudo; Arnold (`wh-477`) |
-| Fatimid Caliphate: founded / Egypt conquered / moved to Cairo / ended | 909 (proclaimed 910) / 969 / 973 / 1171 CE | Jiwa; Ashmolean (`wh-478`) |
+| Great Mosque of Córdoba: begun / mihrab wing / became a church / cathedral built | 785 or 786 CE / 961 – 971 CE / 1236 / 1523 – 1607 CE | González-Gutiérrez; Utrero Agudo; Arnold; Gámiz-Gordo et al. 2021 (`wh-477`) |
+| Fatimid Caliphate: founded / Egypt conquered / moved to Cairo / ended | 909 (proclaimed 910) / 969 / 973 / 1171 CE | Ashmolean; Ashtor (`wh-478`) |
 | al-Azhar: built / school / revived / reformed | 970 – 972 CE (972 on the Ashmolean's reckoning) / 988 CE / 1266 CE / 1961 | Qantara; Eccel and Reid (`wh-479`; `wh-480` is `undatable`) |
 | Ibn Battuta: born / travelled / Rihla finished / died | 1304 / 1325 – 1354 / December 1355 / 1368 or 1369 CE | Gibb; Dunn (`wh-481`) |
 | Ibn Khaldun: born / Muqaddima draft / met Timur / died | 1332 / 1377 / 1401 / 1406 CE | Irwin; Alatas; Mahdi (`wh-482`) |
@@ -1365,18 +1365,18 @@ wh-464: 632; 656; 661; 680; 2009
 wh-465: 661; 750; 680; 692; 685; 705
 wh-466: 1500; 1400; 64; 661; 750; 706; 715
 wh-467: 732
-wh-468: 711; 756; 929; 1492
-wh-469: 750; 1258; 762; 836; 892; 1261
+wh-468: 711; 756; 929; 1031; 1492
+wh-469: 750; 1258; 762; 836; 892; 1261; 1517
 wh-470: 762; 766; 1258
-wh-472: 750; 1258; 850; 751
-wh-473: 780; 813; 833; 820; 850
-wh-474: 970; 980; 1025; 1037
+wh-472: 750; 1258
+wh-473: 780; 813; 833; 850
+wh-474: 970; 980; 1037
 wh-475: 750; 872; 1284
-wh-476: 600
-wh-477: 785; 786; 848; 961; 971; 1523
+wh-476: 650
+wh-477: 785; 786; 961; 971; 1236; 1523
 wh-478: 909; 969; 973; 1171
 wh-479: 970; 972; 988; 1266; 1961
-wh-480: 728; 801; 922; 1095
+wh-480: 801; 922; 1273
 wh-481: 1304; 1325; 1354; 1355; 1368; 1369
 wh-482: 1332; 1377; 1382; 1406
 wh-483: 1040; 1055; 1072; 1092; 1157

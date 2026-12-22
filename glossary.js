@@ -17934,7 +17934,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Islamic_Golden_Age": "c. 750 – 1258 CE",
 "Al-Khwarizmi": "c. 780 – 850 CE",
 "Avicenna": "c. 970 – 1037 CE",
-"Great_Mosque_of_Córdoba": "begun 8th century CE",
+"Great_Mosque_of_Córdoba": "begun 785 or 786 CE",
 "Fatimid_Caliphate": "909 – 1171 CE",
 "Al-Azhar": "founded 970 CE",
 "Ibn_Battuta": "1304 – 1368 or 1369 CE",
@@ -24464,7 +24464,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Papyrus_Harris_I": "c. 1153 BCE",
 "Temple_of_Beit_el-Wali": "c. 1279–1213 BCE",
 "Turin_Papyrus_Map": "c. 1150 BCE",
-"Athenian_democracy": "508/507 – 322 BCE"
+"Athenian_democracy": "508/507 – 322 BCE",
+"Baghdad": "founded 762 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
