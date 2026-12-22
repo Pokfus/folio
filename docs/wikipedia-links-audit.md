@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10537 | the title is the article |
-| `redirect-variant` | 563 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10577 | the title is the article |
+| `redirect-variant` | 564 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 971 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 969 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 130 | only a disambiguation page; no link could be chosen |
-| `none` | 1198 | nothing matched; no link |
+| `section-redirect` | 208 | only a redirect into a section exists: no dedicated page, no link |
+| `disambiguation` | 122 | only a disambiguation page; no link could be chosen |
+| `none` | 1206 | nothing matched; no link |
 
-**12201 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12240 of 13782 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (971)
+## Redirected to a differently named article — check each (969)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -174,8 +174,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `eg-144` **9th Dynasty of Egypt** → [Ninth Dynasty of Egypt](https://en.wikipedia.org/wiki/Ninth_Dynasty_of_Egypt) (from `9th Dynasty of Egypt`)
 - `eg-160` **Admonitions of Ipuwer** → [Ipuwer Papyrus](https://en.wikipedia.org/wiki/Ipuwer_Papyrus) (from `Admonitions of Ipuwer`)
 - `eg-187` **Lahun Papyri** → [Kahun Papyri](https://en.wikipedia.org/wiki/Kahun_Papyri) (from `Lahun Papyri`)
-- `eg-225` **Tell el-Maskhuta** → [Pithom](https://en.wikipedia.org/wiki/Pithom) (from `Tell el-Maskhuta`)
-- `eg-232` **Egyptian chariot** → [Chariotry in ancient Egypt](https://en.wikipedia.org/wiki/Chariotry_in_ancient_Egypt) (from `Egyptian chariot`)
 - `eg-301` **Akhetaten** → [Amarna](https://en.wikipedia.org/wiki/Amarna) (from `Akhetaten`)
 - `eg-310` **Gempaaten** → [Temple of Amenhotep IV](https://en.wikipedia.org/wiki/Temple_of_Amenhotep_IV) (from `Gempaaten`)
 - `eg-325` **KV62** → [Tomb of Tutankhamun](https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun) (from `KV62`)
@@ -274,7 +272,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `gr-253` **Spartan women** → [Women in ancient Sparta](https://en.wikipedia.org/wiki/Women_in_ancient_Sparta) (from `Spartan women`)
 - `gr-261` **Artemis Orthia** → [Sanctuary of Artemis Orthia](https://en.wikipedia.org/wiki/Sanctuary_of_Artemis_Orthia) (from `Artemis Orthia`)
 - `gr-264` **Spartan mirage** → [Laconophilia](https://en.wikipedia.org/wiki/Laconophilia) (from `Spartan mirage`)
-- `gr-285` **Hektemoroi** → [Seisachtheia](https://en.wikipedia.org/wiki/Seisachtheia) (from `Hektemoroi`)
 - `gr-304` **Alcmaeonids** → [Alcmaeonidae](https://en.wikipedia.org/wiki/Alcmaeonidae) (from `Alcmaeonids`)
 - `gr-318` **Laurion** → [Lavrio](https://en.wikipedia.org/wiki/Lavrio) (from `Laurion`)
 - `gr-322` **Orientalising period** → [Orientalizing period](https://en.wikipedia.org/wiki/Orientalizing_period) (from `Orientalising period`)
@@ -490,6 +487,8 @@ The answer redirects to an article with another name. Most are the same subject 
 - `jp-489` **Katsushika Hokusai** → [Hokusai](https://en.wikipedia.org/wiki/Hokusai) (from `Katsushika Hokusai`)
 - `jp-491` **Utagawa Hiroshige** → [Hiroshige](https://en.wikipedia.org/wiki/Hiroshige) (from `Utagawa Hiroshige`)
 - `jp-525` **Harris Treaty** → [Treaty of Amity and Commerce (United States–Japan)](https://en.wikipedia.org/wiki/Treaty_of_Amity_and_Commerce_(United_States%E2%80%93Japan)) (from `Harris Treaty`)
+- `jp-554` **Haitōrei** → [Haitō Edict](https://en.wikipedia.org/wiki/Hait%C5%8D_Edict) (from `Haitōrei`)
+- `jp-564` **o-yatoi gaikokujin** → [Foreign government advisors in Meiji Japan](https://en.wikipedia.org/wiki/Foreign_government_advisors_in_Meiji_Japan) (from `O-yatoi gaikokujin`)
 - `jp-588` **Kigensetsu** → [National Foundation Day (Japan)](https://en.wikipedia.org/wiki/National_Foundation_Day_(Japan)) (from `Kigensetsu`)
 - `jp-602` **kokusui shugi** → [National essentialism](https://en.wikipedia.org/wiki/National_essentialism) (from `Kokusui shugi`)
 - `jp-629` **Ogasawara Islands** → [Bonin Islands](https://en.wikipedia.org/wiki/Bonin_Islands) (from `Ogasawara Islands`)
@@ -828,7 +827,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `us-042` **virgin soil epidemic** → [Virgin-soil epidemic](https://en.wikipedia.org/wiki/Virgin-soil_epidemic) (from `Virgin soil epidemic`)
 - `us-061` **Metacom** → [Metacomet](https://en.wikipedia.org/wiki/Metacomet) (from `Metacom`)
 - `us-062` **Indian slave trade** → [Slavery among Native Americans in the United States](https://en.wikipedia.org/wiki/Slavery_among_Native_Americans_in_the_United_States) (from `Indian slave trade`)
-- `us-108` **encomendero** → [Encomienda](https://en.wikipedia.org/wiki/Encomienda) (from `Encomendero`)
 - `us-136` **headright system** → [Headright](https://en.wikipedia.org/wiki/Headright) (from `Headright system`)
 - `us-171` **Observations Concerning the Increase of Mankind** → [Observations Concerning the Increase of Mankind, Peopling of Countries, etc.](https://en.wikipedia.org/wiki/Observations_Concerning_the_Increase_of_Mankind,_Peopling_of_Countries,_etc.) (from `Observations Concerning the Increase of Mankind`)
 - `us-173` **Eliza Lucas Pinckney** → [Eliza Lucas](https://en.wikipedia.org/wiki/Eliza_Lucas) (from `Eliza Lucas Pinckney`)
@@ -1149,7 +1147,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (130)
+## Disambiguation pages that could not be settled (122)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1193,15 +1191,7 @@ Pick the right article by hand, or leave the card without a link.
 - `gr-147` **Nestor's Cup** — `Nestor's Cup` is a disambiguation page; its links: `Nestor's Cup (Mycenae)`, `Nestor's Cup (Pithekoussai)`, `Nestor's Cup (mythology)`
 - `gr-162` **ethnos** — `Ethnos` is a disambiguation page; its links: `Ethnos (game)`, `Ethnos (newspaper)`
 - `gr-172` **chora** — `Chora` is a disambiguation page; its links: `Chora District`, `Chora, Afghanistan`, `Chora, Ios`, `Chora, Iran`, `Chora, Messenia`, `Chora (woreda)`
-- `gr-204` **apoikia** — `Apoikia` is a disambiguation page; its links: `Apoikia (genus)`
-- `gr-207` **Battus** — `Battus` is a disambiguation page; its links: `Battus (mythology)`, `Battus of Malta`, `Battus III of Cyrene`, `Battus II of Cyrene`, `Battus IV of Cyrene`, `Battus I of Cyrene`
-- `gr-208` **Syracuse** — `Syracuse` is a disambiguation page; its links: `Count of Syracuse`, `Downtown Syracuse`, `Duke of Syracuse`, `Province of Syracuse`, `Sports in Syracuse`, `Syracuse, Indiana`
-- `gr-213` **Croton** — `Croton` is a disambiguation page; its links: `Croton Aqueduct`, `Croton Creek`, `Croton Expressway`, `Croton Point`, `Croton River`, `Croton capitatus`
-- `gr-214` **Taras** — `Taras` is a disambiguation page; its links: `Taras (ancient city)`, `Taraš`, `Taras, Iran`, `Taras, Kazakhstan`, `Taras (mythology)`, `Taras, Łódź Voivodeship`
-- `gr-224` **coinage** — `Coinage` is a disambiguation page; its links: `COINage`, `Tin coinage`
 - `gr-270` **Socles** — `Socle` is a disambiguation page; its links: `Socle (architecture)`, `Socle (mathematics)`
-- `gr-272` **Battle of the Champions** — `The Battle of the Champions` is a disambiguation page; its links: `Battle of Champions`, `Battle of the 300 Champions`, `The Battle of Champions (boxing)`, `Dance India Dance: Battle of the Champions`
-- `gr-283` **Draco** — `Draco` is a disambiguation page; its links: `DRACO`, `DraCo`, `Dacian Draco`, `Dracaena draco`, `Draco (lawgiver)`, `Draco (lizard)`
 - `gr-352` **iambus** — `Iamb` is a disambiguation page; its links: `Dionysius Iambus`, `Iambus (genre)`
 - `gr-369` **Anaximenes** — `Anaximenes` is a disambiguation page; its links: `Anaximenes of Lampsacus`, `Anaximenes of Miletus`, `Anaximenes (crater)`
 - `gr-390` **Immortals** — `Immortal` is a disambiguation page; its links: `Immortal?`, `Eight Immortals`, `Immortal (Highlander)`, `Immortal (Immortal EP)`, `Immortal (MUD)`, `Immortal (trilogy)`
@@ -1294,7 +1284,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (207)
+## Section redirects — no dedicated page (208)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1390,6 +1380,7 @@ Wikipedia treats these as part of another article. No link.
 - `jp-267` **shugo daimyo** — `Shugo daimyō` only redirects into `Daimyo#Shugo-daimyō`
 - `jp-277` **Eiraku Tsuho** — `Eiraku Tsuho` only redirects into `Yongle Tongbao#In Japan`
 - `jp-455` **mabiki** — `Mabiki` only redirects into `Infanticide#Japan`
+- `jp-517` **Kansei Reforms** — `Kansei Reforms` only redirects into `Emperor Kōkaku#Kansei Reforms`
 - `jp-582` **Gakusei** — `Gakusei` only redirects into `History of education in Japan#Meiji period`
 - `ko-029` **Korean Bronze Age** — `Korean Bronze Age` only redirects into `Prehistoric Korea#Bronze Age`
 - `ko-038` **Early Iron Age** — `Early Iron Age` only redirects into `Iron Age#Beginning`
@@ -1506,7 +1497,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1198)
+## No article found (1206)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1715,7 +1706,6 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `eg-113` **Heit el-Ghurab** — search suggests `Fourth Dynasty of Egypt`, `Memphite Necropolis`, `Great Pyramid of Giza`, `List of Egyptian pyramidia`, `Kanefer`
 - `eg-264` **Seated Statue of Hatshepsut** — search suggests `Mortuary temple of Hatshepsut`, `Merytre-Hatshepsut`, `Thebes, Egypt`, `Grand Egyptian Museum`, `Deir el-Bahari`
 - `eg-287` **Amenemhab** — search suggests `TT44`, `TT25`, `TT85`, `Seti (Viceroy of Kush)`, `List of ancient Egyptians`
-- `eg-294` **Tomb of Kheruef** — search suggests `List of Theban tombs`, `TT192`, `Akhenaten`, `Amenhotep III`, `TT407`
 - `eg-297` **Tomb of Ramose** — search suggests `Ramose`, `Southern Tomb 11`, `Ramesses II`, `Ramose and Hatnofer`, `Ramose (TT55)`
 - `eg-315` **Amarna Workmen's Village** — search suggests `Workmen's village`, `Amarna`, `Workmen's Village, Amarna`, `Eighteenth Dynasty of Egypt`, `Art of ancient Egypt`
 - `eg-334` **Inscription of Mes** — search suggests `Graffito of Esmet-Akhom`, `Merneptah Stele`, `Behistun inscription`, `Proto-Sinaitic script`, `Darius the Great`
@@ -1891,25 +1881,22 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `gr-195` **Archaic Argos** — search suggests `Archaic Greece`, `Argos panoply`, `Archaic Greek alphabets`, `Argos, Peloponnese`, `Argus Panoptes`
 - `gr-197` **Chalcis and Eretria** — search suggests `Eretria`, `Chalcis`, `Euboea`, `Chalcis Province`, `First Persian invasion of Greece`
 - `gr-199` **Archaic Miletus** — search suggests `Miletus`, `Archaic Greek alphabets`, `Archaic Greece`, `List of ancient Greek historians`, `Archaic Torso of Apollo`
-- `gr-202` **Artemision at Ephesus** — search suggests `Temple of Artemis`, `Ephesus`, `Artemision`, `Artemis`, `Ephesus (mythology)`
 - `gr-210` **Gela and Acragas** — search suggests `Agrigento`, `Theron of Acragas`, `History of Greek Sicily`, `Greek colonisation`, `Akragas (metropolis)`
 - `gr-218` **Black Sea colonisation** — search suggests `Greek colonisation`, `Ionian Sea`, `Pontic Greeks`, `Diplomacy in the ancient northern Black Sea`, `List of ancient Greek cities`
 - `gr-222` **Greek mercenaries in Egypt** — search suggests `Egyptian Greeks`, `Ancient Greek mercenaries`, `Mercenary`, `Ten Thousand`, `Ptolemaic Kingdom`
 - `gr-225` **Lydian electrum coinage** — search suggests `Electrum`, `Ancient Greek coinage`, `Lydians`, `Lydia`, `History of coins`
 - `gr-227` **weight standard** — search suggests `Weight`, `Attic weight`, `List of ancient Greek monetary standards`, `Ancient Greek units of measurement`, `Ptolemaic coinage`
-- `gr-234` **Herakleidai** — search suggests `Return of the Herakleidai`, `Dorians`, `Greek tragedy`, `Children of Heracles`, `Dymas (eponymous hero)`
 - `gr-245` **Spartan dual kingship** — search suggests `Spartan constitution`, `Ancient Greece`, `Lycurgus`, `Battle of Thermopylae`, `List of kings of Sparta`
 - `gr-246` **Agiads and Eurypontids** — search suggests `Agiad dynasty`, `List of kings of Sparta`, `Classical Greece`, `Ancient Greece`, `Pleistarchus`
 - `gr-252` **kleros** — search suggests `Greek Dark Ages`, `Sparta`, `Kleros Politike`, `Cleruchy`, `Greco-Bactrian Kingdom`
 - `gr-254` **Spartan austerity** — search suggests `Laconic phrase`, `Spartan army`, `Laconophilia`, `Greece`, `New Democracy (Greece)`
 - `gr-258` **iron money** — search suggests `Iron currency`, `History of money`, `Hematite`, `Counterfeit money`, `Greek War of Independence`
-- `gr-262` **Laconian pottery** — search suggests `Laconian (dog)`, `Pottery of ancient Greece`, `Laconian vase painting`, `Archaic Greece`, `Doric Greek`
 - `gr-269` **Thornax** — search suggests `Buphagus (mythology)`, `Hera`, `Halieis`, `Zeus`
 - `gr-274` **Spartan burial custom** — search suggests `Sparta`, `Battle of Thermopylae`, `Ancient Greek warfare`, `Intramural burial`, `Herm (sculpture)`
 - `gr-275` **Spartan divination** — search suggests `Chilon of Sparta`, `List of Greek deities`, `Temple of Poseidon (Tainaron)`, `Outline of ancient Greece`, `List of oracular statements from Delphi`
 - `gr-277` **Synoecism of Attica** — search suggests `Synoecism`, `Archaic Greece`, `Polis`, `Synoikia`, `Index of ancient Greece-related articles`
-- `gr-278` **Athenian autochthony** — search suggests `Autochthon (ancient Greece)`, `Pericles`, `Greeks`, `Erechtheion`, `Menexenus (dialogue)`
 - `gr-284` **Draco's homicide law** — search suggests `Draco (legislator)`, `Manslaughter`, `Ancient Greek law`, `Draconian constitution`, `Adultery in Classical Athens`
+- `gr-285` **Hektemoroi**
 - `gr-288` **Solon's property classes** — search suggests `Solon`, `Seisachtheia`, `Ancient Greece`, `Solonian constitution`, `Slavery in ancient Greece`
 - `gr-294` **Solon's poems** — search suggests `Solon`, `Archaic Greece`, `Athens`, `Ancient Greek law`, `Seven Sages of Greece`
 - `gr-295` **Solon's travels** — search suggests `Solon`, `Anacharsis`, `Atlantis (newspaper)`, `Ancient Egyptian philosophy`, `Epaminondas`
@@ -2176,11 +2163,23 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `jp-469` **sekisho** — search suggests `Sekishō Line`, `Edo period`, `Kōsatsu`, `Rail transport in Japan`, `Yūbari, Hokkaido`
 - `jp-470` **okage mairi** — search suggests `Tourism in Japan`, `Japanese folklore`, `Ise Shrine`, `Kazunari Ninomiya`, `Ise, Mie`
 - `jp-484` **mokuhanga** — search suggests `Woodblock printing in Japan`, `List of traditional crafts of Japan`, `Yoshitomo Nara`, `Katie Baldwin`, `Baren (printing tool)`
+- `jp-520` **Phaeton incident** — search suggests `HMS Phaeton (1782)`, `HMS Phaeton`, `Hendrik Doeff`, `Sakoku`, `Imperial Japanese Navy`
 - `jp-539` **Taisei Hōkan** — search suggests `List of shoguns`, `Lèse-majesté in Japan`, `Meiji era`, `Ryōmaden`, `Tosa Domain`
 - `jp-543` **ōsei fukko** — search suggests `Meiji Restoration`, `Japanese nationalism`, `Tokugawa shogunate`, `Department of Divinities`, `Kyoto Imperial Palace`
+- `jp-553` **chitsuroku shobun** — search suggests `Saigō Takamori`, `Kōke`
+- `jp-555` **shizoku rebellions** — search suggests `Shizoku`, `Akizuki rebellion`, `Shinpūren rebellion`, `Saga Rebellion`, `Samurai`
+- `jp-558` **Conscription Ordinance**
+- `jp-562` **Beiō kairan jikki** — search suggests `Unexpected Destinations`
+- `jp-566` **Tōkyō tento** — search suggests `Capital of Japan`, `Tentō Station`, `Abashiri Prison`, `Japanese pitch accent`, `JASDAQ`
+- `jp-568` **Six Great Imperial Tours** — search suggests `Imperial Japanese Army`, `Hirohito`, `List of battleships of Japan`, `Katsura Imperial Villa`, `Shinjiro Yamamoto`
+- `jp-570` **Political Crisis of 1881** — search suggests `Peruvian political crisis (2016–present)`, `2025 Perlis political crisis`, `2020–2022 Malaysian political crisis`, `Great Eastern Crisis`, `Freedom and People's Rights Movement`
 - `jp-578` **Meiji Civil Code** — search suggests `Emperor Meiji`, `Meiji Constitution`, `Law of Japan`, `Meiji Restoration`, `Meiji era`
 - `jp-583` **Gakkōrei** — search suggests `Ryūzaburō Ōtomo`
 - `jp-587` **Modern shrine ranking system** — search suggests `Modern system of ranked Shinto shrines`, `Twenty-Two Shrines`, `Beppyo shrine`, `Ichinomiya`, `History of Japan`
+- `jp-594` **independence of the supreme command** — search suggests `South East Asia Command`, `Burma Independence Army`, `First Indian National Army`, `Japanese occupation of the Dutch East Indies`, `Chief of Defence Force (Malaysia)`
+- `jp-595` **sale of government enterprises**
+- `jp-596` **Matsukata deflation** — search suggests `Matsukata Masayoshi`, `Bank of Japan`, `Japanese yen`, `Japanese diaspora`, `Freedom and People's Rights Movement`
+- `jp-599` **Higher Civil Service Examination**
 - `jp-601` **bunmei kaika** — search suggests `Bunmei-kaika`, `Atarashii Bunmei Kaika`, `Kaika-e`, `Fukuzawa Yukichi`, `Japanese clothing during the Meiji period`
 - `jp-603` **yōfuku** — search suggests `Culture of Japan`, `Japanese clothing`, `Japanese clothing during the Meiji period`, `Nikaidō`, `INI (Japanese group)`
 - `jp-605` **Meiji industrial revolution** — search suggests `Sites of Japan's Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining`, `Meiji era`, `Emperor Meiji`, `Industrial Revolution`, `Meiji Restoration`

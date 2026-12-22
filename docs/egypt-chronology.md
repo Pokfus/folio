@@ -95,9 +95,9 @@ from a page that prints it**, and is marked so with the batch and the source.
 | First Intermediate Period | c. 2160 – 2055 BCE | confirmed B15 (the Art Institute of Chicago, after Shaw; `eg-150`, `eg-153`) |
 | Middle Kingdom | c. 2055 – 1650 BCE | confirmed B20 (the Art Institute of Chicago, after Shaw; `eg-147`, `eg-175`, `eg-200`) |
 | Second Intermediate Period | c. 1650 – 1550 BCE | confirmed B16 (the Art Institute of Chicago, after Shaw; `eg-159`) |
-| New Kingdom | c. 1550 – 1069 BCE | provisional |
-| Third Intermediate Period | c. 1069 – 664 BCE | provisional |
-| Late Period | 664 – 332 BCE | provisional |
+| New Kingdom | c. 1550 – 1069 BCE | confirmed Dec 2026 (the Bibliotheca Alexandrina's kings list, which names Shaw 2000 as its source: its 18th, 19th and 20th Dynasties, 1550 – 1069) |
+| Third Intermediate Period | c. 1069 – 664 BCE | confirmed Dec 2026 (the same list) |
+| Late Period | 664 – 332 BCE | confirmed Dec 2026 (the same list) |
 | Ptolemaic Period | 332 – 30 BCE | provisional |
 | Roman Egypt | 30 BCE – 395 CE | provisional |
 
@@ -296,6 +296,26 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Semna stela of Senusret III's year 16, ÄM 1157 (the Berlin museum's date) | c. 1860 BCE | the Staatliche Museen zu Berlin (`eg-194`) |
 | the Thirteenth Dynasty (conventional; "after 1650" in the prose) | c. 1773 – 1650 BCE | the Art Institute of Chicago, after Shaw (`eg-200`) |
 | Shaw's reigns king by king (where the Art Institute prints none) | — | the Bibliotheca Alexandrina's kings list, after Shaw 2000 (`eg-125`, `eg-126`, `eg-130`) |
+
+## The 21st to 25th Dynasties, king by king
+
+Added in Dec 2026 for `eg-401`–`eg-500`, from the Bibliotheca Alexandrina's *Ancient Egyptian Kings List*, whose only named source
+is Shaw's *Oxford History* (2000): https://antiquities.bibalex.org/Attachments/images/Ancient%20Egyptian%20Kings%20List%20-%20English(2).pdf.
+Every year before 664 BCE takes `c.`. The list spells the names its own way; the house forms stand here.
+
+| dynasty | c. BCE | kings |
+|---|---|---|
+| 21st | 1069 – 945 | Smendes 1069 – 1043; Amenemnisu 1043 – 1039; Psusennes I 1039 – 991; Amenemope 993 – 984; Osorkon the Elder 984 – 978; Siamun 978 – 959 (the list prints 987, a slip: it would overlap his two predecessors); Psusennes II 959 – 945 |
+| 22nd | 945 – 715 | Shoshenq I 945 – 924; Osorkon I 924 – 889; Shoshenq II c. 890; Takelot I 889 – 874; Osorkon II 874 – 850; Takelot II 850 – 825; Shoshenq III 825 – 773; Pimay 773 – 767; Shoshenq V 767 – 730; Osorkon IV 730 – 715 |
+| 23rd | 818 – 715 | kings in several cities at once, beside the later 22nd, the 24th and the early 25th: Pedubast I 818 – 793; Shoshenq IV c. 780; Osorkon III 777 – 749 |
+| 24th | 727 – 715 | Bakenranef 720 – 715 (Tefnakht before him: the list prints no years for him) |
+| 25th | 747 – 656 | Piye 747 – 716; Shabaka 716 – 702; Shebitku 702 – 690; Taharqa 690 – 664; Tantamani 664 – 656 |
+| 26th | 664 – 525 | Necho I, local ruler, 672 – 664; Psamtik I 664 – 610 |
+
+**Disputed, and said so in the prose.** (1) Many scholars now put Shebitku before Shabaka; the house keeps Shaw's order and years, and a card
+that turns on them says that the order is disputed. (2) Many now make Takelot II a king of the Theban line beside the 22nd Dynasty, not one of its kings.
+(3) The rulers and seat of the 23rd Dynasty are disputed. (4) Piye's campaign in Egypt is c. 727 BCE on the house's figures (`eg-488`, `eg-489`).
+(5) The Assyrian sack of Thebes is c. 663 BCE; 664 and 661 are also printed.
 
 ## Chronology pins
 
@@ -599,7 +619,8 @@ eg-388: 1279; 1213
 eg-389: 1150
 eg-390: 1279; 1213
 eg-401: 1479; 1425
-eg-403: 2345; 2181; 1504; 1069
+eg-403: 1504; 1069
+eg-404: 1504; 1069
 eg-405: 1153; 1147
 eg-406: 1323; 1295
 eg-407: 1479; 1425; 1069; 945
@@ -613,16 +634,16 @@ eg-414: 2055; 2004; 1473; 1458
 eg-415: 1550; 1295
 eg-416: 1479; 1425
 eg-417: 1410; 1370
-eg-418: 1479; 1458
+eg-418: 1479; 1473
 eg-419: 1504; 1492; 1069
-eg-420: 1550; 1069
-eg-441: 1099; 1069
+eg-420: 1300; 1069
+eg-441: 1069; 664
 eg-442: 1069; 945
 eg-443: 1069
 eg-444: 1069; 1043
 eg-445: 1069; 945
 eg-447: 1039; 991
-eg-448: 993; 984
+eg-448: 1039; 991
 eg-449: 1039; 991
 eg-450: 984; 978
 eg-421: 1279; 1213; 1886
@@ -630,9 +651,9 @@ eg-422: 1550; 1069
 eg-423: 1427; 1352
 eg-424: 1147; 1143
 eg-425: 1194; 1188
-eg-426: 2686; 2613
-eg-427: 1550; 715
-eg-428: 1500
+eg-426: 2613; 2494
+eg-427: 1550; 1069
+eg-428: 1473; 1458
 eg-430: 959; 945; 1881
 eg-431: 1427; 1400; 1069; 945
 eg-434: 2055; 2004
@@ -645,15 +666,15 @@ eg-455: 925
 eg-456: 874; 850; 853
 eg-457: 850; 825
 eg-458: 818; 715
-eg-461: 1070; 944
+eg-461: 1069; 945
 eg-463: 1069; 945
 eg-464: 945; 715
 eg-465: 1069; 945
-eg-466: 945; 715; 1829
+eg-466: 874; 825; 1830
 eg-467: 722
 eg-468: 924; 889
 eg-469: 853
-eg-470: 1038; 990
+eg-470: 1069; 1043; 1039
 eg-481: 1294; 1279
 eg-482: 1390; 1327
 eg-483: 900

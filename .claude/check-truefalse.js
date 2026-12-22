@@ -70,7 +70,8 @@ function slice(a, b, what) {
    a change made in a file nobody editing a statement pool has reason to open. */
 const spellSrc = slice("  const SPELLINGS =", "  function setSpelling(", "the spelling engine");
 const unitSrc = slice("  const UNIT_SYSTEMS =", "  function unitizeTree", "the units engine");
-const SP = new Function("S", spellSrc + "\nreturn { spellText: spellText };")({ settings: { spelling: "en-GB" } });
+// the slice also publishes window.FolioPlaceNames for the Atlas, so it needs a window to hang it on (2026-12-22)
+const SP = new Function("S", "window", spellSrc + "\nreturn { spellText: spellText };")({ settings: { spelling: "en-GB" } }, {});
 const UN = new Function("S", unitSrc + "\nreturn { unitizeText: unitizeText };")({ settings: { units: "metric" } });
 
 const win = {};

@@ -23,8 +23,9 @@
    · **AND THE WAY BACK.** The reader then shows "Back to card" (`bookHold`), which returns to the same
      study session on the same card, answer showing; a book opened any other way shows no such button.
 
-   The card it drives is `gr-254` (Spartan austerity), which quotes Thucydides 1.10 out of the Library's
-   own Crawley translation — the same edition its citation names. It is reached through the
+   The card it drives is `gr-254` (Spartan austerity), which quotes Thucydides 1.6 out of the Library's
+   own Crawley translation — the same edition its citation names. (2026-12-22: it quotes 1.6, the plain dress, since the
+   Greece audit of 2026-12-22, commit 05befbee; it quoted 1.10, Lacedaemon become desolate, before.) It is reached through the
    Card-of-the-day pseudo-entry, which is the one way to study exactly one named card: `S.cotd` holds the
    id and `S.active` has to hold `cotd:added` for the row to be drawn at all.
 
@@ -103,10 +104,10 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   });
   check("the card shows the passage it cites", q.there, JSON.stringify({ answer: q.answer }));
   if (q.there) {
-    check("...quoted from the Library's own edition", /Lacedaemon were to become desolate/.test(q.quote), q.quote.slice(0, 60));
+    check("...quoted from the Library's own edition", /a modest style of dressing/.test(q.quote), q.quote.slice(0, 60));
     check("...attributed to the book and its author, not its translator", /Peloponnesian War/i.test(q.cite) && /Thucydides/i.test(q.who) && !/Crawley/i.test(q.who), JSON.stringify({ cite: q.cite, who: q.who }));
     check("...and dated by when the book was written", /BCE/.test(q.when) && /\d/.test(q.when), q.when);
-    check("...and to the passage", /1\.10/.test(q.where), q.where);
+    check("...and to the passage", /1\.6\b/.test(q.where), q.where);
     check("...sitting BETWEEN the two blocks of the background", q.between && q.paras === 2, JSON.stringify({ between: q.between, paras: q.paras, order: q.order }));
     check("...clear of the floated illustration", q.clears === "both", q.clears);
     check("...with a way through to it: a book button named for the Library", /Read it in the Library/i.test(q.btn) && q.btnIcon && q.btnText === "", JSON.stringify({ label: q.btn, icon: q.btnIcon, text: q.btnText }));
@@ -132,7 +133,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     };
   });
   check("pressing it opens the book at that section and paragraph", !!went && /^#book\/thucydides-peloponnesian-war\/1\/\d+$/.test(went.hash), JSON.stringify(went && { hash: went.hash, scrolled: went.scrolled }));
-  check("...the paragraph holding the quotation, marked and in view", !!went && /Lacedaemon were to become desolate/.test(went.marked) && went.inView && went.scrolled > 200, JSON.stringify(went && { marked: went.marked.slice(0, 80), inView: went.inView, scrolled: went.scrolled }));
+  check("...the paragraph holding the quotation, marked and in view", !!went && /a modest style of dressing/.test(went.marked) && went.inView && went.scrolled > 200, JSON.stringify(went && { marked: went.marked.slice(0, 80), inView: went.inView, scrolled: went.scrolled }));
   check("...with a Back to card button", !!went && went.back);
 
   // Back returns to the same card in the same session, its answer showing

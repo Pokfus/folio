@@ -751,7 +751,8 @@
   {"ch":15,"in":"text","from":"huge caverns and get underground accumulations","to":"huge caverns and great underground accumulations","kind":"wrong word","why":"Perseus 15.49.5 'great underground accumulations'"},
   {"ch":15,"in":"text","from":"Indeed the two rivers in it which","to":"Indeed there are two rivers in it which","kind":"wrong word","why":"the sentence has no verb as shipped; Perseus 15.49.5 'Indeed there are two rivers in it which'"},
   {"ch":15,"in":"text","from":"cast shadows on the rather similar to those","to":"cast shadows on the earth similar to those","kind":"wrong word","why":"Perseus 15.50.3 'cast shadows on the earth similar to those cast by the moon'"},
-  {"ch":17,"in":"text","from":"The kings moved by his arguments","to":"The king was moved by his arguments","kind":"wrong word","why":"one king (Dareius) is in the scene and the clause needs its verb; Perseus 17.30.4 'The king was moved'"}
+  {"ch":17,"in":"text","from":"The kings moved by his arguments","to":"The king was moved by his arguments","kind":"wrong word","why":"one king (Dareius) is in the scene and the clause needs its verb; Perseus 17.30.4 'The king was moved'"},
+  {"ch":17,"in":"text","from":"against the acropolis of at Athens","to":"against the acropolis at Athens","kind":"typo","why":"two prepositions left side by side; 'of at' cannot be read"}
  ],
  "divine-comedy": [
   {"ch":7,"in":"text","from":"Now canst thou. Son, behold","to":"Now canst thou, Son, behold","kind":"scan misreading","why":"a full stop for a comma inside the vocative: 'Now canst thou, Son, behold the transient farce'; the sentence cannot break after 'thou'"},
@@ -1355,7 +1356,9 @@
   {"ch":7,"in":"text","from":"for what we now say. ”</p>","to":"for what we now say.”</p>","kind":"typo","why":"stray space before the closing quotation mark"},
   {"ch":8,"in":"text","from":"stature greater than human,they said,","to":"stature greater than human, they said,","kind":"run-together","why":"space lost after the comma"},
   {"ch":9,"in":"text","from":"handed over to to the Tyndaridae","to":"handed over to the Tyndaridae","kind":"doubled word","why":"dittography; 'to to' cannot stand"},
-  {"ch":9,"in":"note","from":"<i>nh=sos</i>","to":"<i>νῆσος</i>","kind":"garbage","why":"the Greek word is left in its source transliteration code (beta code) instead of Greek letters, as every other Greek word in the notes is"}
+  {"ch":9,"in":"note","from":"<i>nh=sos</i>","to":"<i>νῆσος</i>","kind":"garbage","why":"the Greek word is left in its source transliteration code (beta code) instead of Greek letters, as every other Greek word in the notes is"},
+  {"ch":7,"in":"text","from":"and it for this that they are preparing","to":"and it is for this that they are preparing","kind":"typo","why":"the verb is lost; 'it is for this that' is the only reading"},
+  {"ch":7,"in":"text","from":"run all risks with him, he told then to depart","to":"run all risks with him, he told them to depart","kind":"typo","why":"'then' for 'them': the sentence needs an object (7.220)"}
  ],
  "herzen-my-past-and-thoughts": [
   {"ch":1,"in":"text","from":"Elizaveta Alexeyevna Golobvastov’s footman","to":"Elizaveta Alexeyevna Golohvastov’s footman","kind":"scan misreading","why":"h read as b; Golohvastov 54 times in the book, the family of this aunt"},
@@ -2614,7 +2617,8 @@
   {"ch":25,"in":"text","from":"the corn which- had been","to":"the corn which had been","kind":"typo","why":"stray hyphen after a whole word"},
   {"re":"\\b(four-and|lieutenant|devoting|well|senate|twenty|first|body|commander-in|new|battering|scaling)- (twenty|general|laws|merited|house|two|fruits|politic|chief|raised|rams|ladders)\\b","to":"$1-$2","n":15,"kind":"line-break hyphen","why":"a real compound broken at a line end: the hyphen is the word's, only the space goes (15 when written)"},
   {"re":"(?<=[a-z])(?<!Pop)- (?=[a-z])(?!(?:and|or|nor|to) )","to":"","n":615,"kind":"line-break hyphen","why":"a printed line ended inside the word and the transcription kept the hyphen and the space (obliter- ated, accus- tomed): 624 read, every one a fault (615 when written)"},
-  {"ch":5,"in":"text","from":"eventually, fat now at length","to":"eventually, fate now at length","kind":"typo","why":"a letter lost; Livy 5.22 speaks of fate at last pressing on the ruin of Veii"}
+  {"ch":5,"in":"text","from":"eventually, fat now at length","to":"eventually, fate now at length","kind":"typo","why":"a letter lost; Livy 5.22 speaks of fate at last pressing on the ruin of Veii"},
+  {"ch":3,"in":"text","from":"Aulus Manlius Publius Sulpicius Camerinus","to":"Aulus Manlius, Publius Sulpicius Camerinus","kind":"typo","why":"a comma lost between two of the three envoys; the list is 'Albus, Manlius, Sulpicius'"}
  ],
  "locke-second-treatise": [
   {"ch":3,"in":"text","from":"Sect, 10. Besides","to":"Sect. 10. Besides","kind":"typo","why":"a comma for the stop in a section number; every other section reads 'Sect. N.'"},
@@ -3247,7 +3251,8 @@
   {"ch":21,"in":"text","from":"than learning foraman of my age","to":"than learning for a man of my age","kind":"run-together","why":"'for a man' run together into a non-word"},
   {"ch":8,"in":"text","from":"and when a hoard is desired","to":"and when a board is desired","kind":"scan misreading","why":"Statesman 311a: one president, or a board of several officials; 'hoard' makes no sense; b/h confusion"},
   {"ch":3,"in":"text","from":"let us take as the the starting point","to":"let us take as the starting point","kind":"doubled word","why":"dittography"},
-  {"ch":25,"in":"text","from":"the most beautiful of of statements","to":"the most beautiful of statements","kind":"doubled word","why":"dittography"}
+  {"ch":25,"in":"text","from":"the most beautiful of of statements","to":"the most beautiful of statements","kind":"doubled word","why":"dittography"},
+  {"ch":4,"in":"text","from":"closed his mouth and eyes.Such was the end","to":"closed his mouth and eyes. Such was the end","kind":"run-together","why":"the space between two sentences is lost"}
  ],
  "plato-republic": [
   {"ch":2,"in":"text","from":"and profitible to","to":"and profitable to","kind":"typo","why":"non-word; a data-entry slip in the Perseus transcription"},
@@ -3483,7 +3488,8 @@
   {"re":" +</q>","to":"</q>","n":0,"kind":"form","why":"a space inside the close of a quotation (250 when written)"},
   {"ch":30,"in":"text","from":"further side of the river Sins, he rode","to":"further side of the river Siris, he rode","kind":"scan misreading","why":"'Siris' read as 'Sins': the river of the battle of Heraclea, and the same translation in LacusCurtius's copy prints Siris"},
   {"ch":53,"in":"text","from":"three men were chosen or he survey and distribution","to":"three men were chosen for the survey and distribution","kind":"scan misreading","why":"'for the' lost its first and fourth letters: 'or he'; no sense can be made of it"},
-  {"ch":54,"in":"text","from":"and to the equestrian order The law of Gracchus","to":"and to the equestrian order. The law of Gracchus","kind":"missing stop","why":"the full stop between two sentences is lost; 'The' opens the next"}
+  {"ch":54,"in":"text","from":"and to the equestrian order The law of Gracchus","to":"and to the equestrian order. The law of Gracchus","kind":"missing stop","why":"the full stop between two sentences is lost; 'The' opens the next"},
+  {"ch":57,"in":"text","from":"a disconsolate lover, while his spirit he became","to":"a disconsolate lover, while in his spirit he became","kind":"missing word","why":"the preposition is lost and the clause has two subjects; the same translation in LacusCurtius's copy prints 'in his spirit'"}
  ],
  "poetic-edda": [
   {"ch":6,"in":"text","from":"fourth line of stan a 19","to":"fourth line of stanza 19","kind":"scan misreading","why":"'stan a' is 'stanza' with the z lost; the introduction is describing where the Harbarthsljoth begins in the second manuscript"},

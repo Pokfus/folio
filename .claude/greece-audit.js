@@ -138,9 +138,11 @@ const PLACE_KINDS = new Set(["place", "site", "city", "building", "battle", "isl
 const ALL_IMG = new Map();
 /* The file's own name: a Commons thumbnail's last segment is "1920px-<name>", or "1920px-thumbnail.jpg" for a long
    name, so a thumb URL is keyed by the segment before it (2026-12-20, World History full audit: four different
-   pictures matched as one "thumbnail.jpg"). */
+   pictures matched as one "thumbnail.jpg"). An IIIF address (Rijksmuseum, Art Institute of Chicago) ends
+   <id>/<region>/<size>/<rotation>/default.jpg for every picture, so it is keyed by the id. */
 const imgKey = (src) => {
   const seg = String(src).split("?")[0].split("/");
+  if (seg.length > 5 && /^default\.\w+$/.test(seg[seg.length - 1])) return seg[seg.length - 5].toLowerCase();
   const name = /\/thumb\//.test(src) && seg.length > 1 ? seg[seg.length - 2] : seg[seg.length - 1];
   return decodeURIComponent(name).replace(/^\d+px-/, "").replace(/_/g, " ").toLowerCase();
 };

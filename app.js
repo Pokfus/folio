@@ -689,7 +689,7 @@
     "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council", "Creon"], "gr-319": ["Bird"], "gr-350": ["Aeolians", "Melos", "Republic"],
     "gr-392": ["Artaphernes_(nephew_of_Darius_I)"], "gr-393": ["Artaphernes_(nephew_of_Darius_I)"], "gr-394": ["Artaphernes_(nephew_of_Darius_I)"],
     "gr-395": ["Artaphernes_(nephew_of_Darius_I)"], "gr-400": ["Artaphernes_(nephew_of_Darius_I)"], "gr-454": ["Artaphernes_(nephew_of_Darius_I)"],
-    "gr-436": ["Bronze"], "gr-484": ["Bird"], "gr-487": ["Republic"], "gr-614": ["Bird"], "gr-617": ["Ionians"], "gr-623": ["Truth"], "gr-626": ["Truth"],
+    "gr-436": ["Bronze", "Pausanias"], "gr-484": ["Bird", "Council"], "gr-487": ["Republic", "Kantharos"], "gr-614": ["Bird"], "gr-617": ["Ionians"], "gr-623": ["Truth"], "gr-626": ["Truth"],
     "gr-746": ["Vizier_(Ancient_Egypt)"], "gr-809": ["Hymn"], "gr-853": ["Dog"],
     "gr-993": ["Republic"], "gr-1000": ["Republic"],
     "gr-114": ["Black-figure_technique"],
@@ -751,6 +751,42 @@
     "gr-373": ["Ethiopia"],
     "gr-314": ["Constitution"],
     "gr-315": ["Constitution"],
+    "gr-418": ["Pausanias"],
+    "gr-419": ["Council", "Embassy"],
+    "gr-301": ["Taste"],
+    "gr-402": ["Truth"],
+    "gr-410": ["Constitution"],
+    "gr-411": ["Constitution"],
+    "gr-412": ["Lysimachus", "Pausanias"],
+    "gr-415": ["Abydos,_Egypt", "Nara_(city)", "Flagellation"],
+    "gr-422": ["Ephialtes"],
+    "gr-423": ["Palace_of_Nestor"],
+    "gr-424": ["Ephialtes"],
+    "gr-426": ["God"],
+    "gr-431": ["Council"],
+    "gr-433": ["Abydos,_Egypt"],
+    "gr-435": ["Pausanias"],
+    "gr-438": ["Pausanias"],
+    "gr-442": ["Taste", "Pausanias"],
+    "gr-444": ["Truth"],
+    "gr-446": ["Hamilcar_Barca"],
+    "gr-447": ["Hippocrates"],
+    "gr-448": ["Hamilcar_Barca", "Hannibal"],
+    "gr-457": ["Chōnin"],
+    "gr-451": ["Pausanias"],
+    "gr-464": ["Council"],
+    "gr-465": ["Council", "Constitution"],
+    "gr-466": ["Council", "Constitution"],
+    "gr-467": ["Overseer"],
+    "gr-468": ["Council"],
+    "gr-470": ["Council"],
+    "gr-471": ["Council"],
+    "gr-472": ["Council"],
+    "gr-491": ["Periander"],
+    "gr-497": ["Overseer"],
+    "gr-494": ["Overseer"],
+    "gr-495": ["Overseer"],
+    "gr-496": ["Overseer"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
@@ -816,6 +852,28 @@
     "wh-290": ["United_States_House_of_Representatives", "Israel", "Cosmopolitan_distribution"], "wh-292": ["Spoke"], "wh-293": ["Taste"],
     "wh-294": ["Spoke"], "wh-295": ["Menander"], "wh-296": ["Sense", "Assur"], "wh-297": ["Spoke"], "wh-298": ["Scale_(zoology)"], "wh-299": ["Spoke"],
     "wh-300": ["Ops"],
+    // wh-301 to 400 (Dec 2026): Thaïs, Plato's dialogues, the other Philips, Orestes the general…
+    "wh-301": ["Ethiopia"], "wh-302": ["Thailand"], "wh-306": ["Somatosensory_system"], "wh-307": ["Petroglyph"], "wh-310": ["Thailand"],
+    "wh-328": ["Republic", "Timaeus_(historian)", "Protagoras"], "wh-329": ["Metacom"], "wh-332": ["Alexander_II_of_Russia"], "wh-333": ["Metacom"],
+    "wh-342": ["Great_power"], "wh-347": ["Marcus_Terentius_Varro", "Lucius_Aemilius_Paullus_Macedonicus", "Sulla's_march_on_Rome"], "wh-351": ["Dictatorship"],
+    "wh-352": ["Fugitive_slaves_in_the_United_States"], "wh-354": ["Veneti"], "wh-355": ["Menander"], "wh-359": ["Quirinus"], "wh-362": ["Corinth"], "wh-363": ["Referendum"],
+    "wh-364": ["Latins"], "wh-367": ["Selinus"], "wh-371": ["Julius_Caesar"], "wh-372": ["St._Augustine,_Florida", "Jordan"],
+    "wh-374": ["Socrates", "Council"], "wh-375": ["Orestes"],
+    "wh-380": ["Symposium"], "wh-381": ["Turkey"], "wh-382": ["Somatosensory_system"], "wh-388": ["Council"], "wh-390": ["Menander"], "wh-394": ["Somatosensory_system"], "wh-399": ["Gongyang_of_Goryeo"],
+    // wh-401 to 500 (docs/full-audits/wh-401-500.md)
+    "wh-401": ["Earth_and_water"], "wh-402": ["Tao"], "wh-405": ["Ming_Great_Wall"], "wh-407": ["Earth"], "wh-410": ["Cell_(biology)"],
+    "wh-412": ["Truth"], "wh-413": ["Privy_purse_in_India"], "wh-418": ["Ancient_Egypt"], "wh-421": ["Ethiopia"], "wh-423": ["Chōnin"],
+    "wh-426": ["Somatosensory_system"], "wh-433": ["Hermit"], "wh-435": ["Potato"], "wh-436": ["Ancient_Egypt"], "wh-437": ["Green_armies"],
+    "wh-438": ["Green_armies", "Berber_languages", "Truth"], "wh-439": ["Truth"], "wh-440": ["Greek_altar"], "wh-441": ["Green_armies"],
+    "wh-442": ["Ancient_Egypt"], "wh-444": ["Council"], "wh-445": ["Nicholas_I_of_Russia", "Council"], "wh-446": ["Council"],
+    "wh-450": ["Turkmenistan"], "wh-453": ["Greek_altar", "Council"], "wh-455": ["Ancient_Egypt"], "wh-459": ["Somatosensory_system"],
+    "wh-463": ["Berber_languages"], "wh-465": ["Berber_languages"], "wh-466": ["Ancient_Egypt"], "wh-467": ["Berber_languages"],
+    "wh-468": ["Limes_(Roman_Empire)", "Metacom", "Berber_languages"], "wh-471": ["Raga"], "wh-472": ["Raga"], "wh-476": ["Compass"],
+    "wh-477": ["Somatosensory_system"], "wh-478": ["Berber_languages", "State_of_Palestine", "Ancient_Egypt"], "wh-479": ["Ancient_Egypt"],
+    "wh-481": ["Embassy"], "wh-483": ["Yamajiro", "Nizam_of_Hyderabad"], "wh-485": ["Qutb_ud-Din_Aibak"],
+    "wh-489": ["Clovis_culture", "Council"], "wh-491": ["Greek_altar", "Deben_(unit)", "St._Paul"],
+    "wh-492": ["Mark_Antony", "Peredvizhniki"], "wh-493": ["Great_power", "Prologue", "Council"], "wh-494": ["Council"],
+    "wh-497": ["Palatine_Hill"], "wh-500": ["Greek_altar"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
@@ -916,6 +974,18 @@
     "cnh-265": ["Shun", "Sun", "Great_power"], "cnh-268": ["Earth"], "cnh-269": ["Pax_Tokugawa"], "cnh-273": ["Shu_(Egyptian_god)"],
     "cnh-278": ["Taste"], "cnh-279": ["Shu_(Egyptian_god)"], "cnh-284": ["Sun"], "cnh-285": ["Sun", "Starets"], "cnh-288": ["Landed_gentry_in_China"],
     "cnh-290": ["Shu_(Egyptian_god)"], "cnh-296": ["Colony"], "cnh-300": ["Tao"],
+    "cnh-301": ["Yao", "Sangmin"], "cnh-302": ["Yao"], "cnh-303": ["Yuan_dynasty", "Yao", "Barbarian"],
+    "cnh-304": ["Yuan_dynasty", "Yao", "Federation"], "cnh-305": ["Yuan_dynasty", "Yao"], "cnh-306": ["Yuan_dynasty", "Yao", "Separate_system"],
+    "cnh-309": ["Tao", "Yao"], "cnh-312": ["Tao"], "cnh-314": ["Emperor_Wu_of_Han"], "cnh-316": ["House_of_Wang"], "cnh-318": ["Yao", "Sima_Yi"],
+    "cnh-320": ["Tao"], "cnh-321": ["Yao"], "cnh-322": ["Emperor_Wu_of_Han", "Xia_dynasty", "Lu_Xun"], "cnh-323": ["Barbarian"],
+    "cnh-325": ["Emperor_Wu_of_Han"], "cnh-326": ["Emperor_Wu_of_Han", "Eight_Immortals", "Yao"], "cnh-328": ["Eight_Immortals"],
+    "cnh-329": ["Eight_Immortals"], "cnh-331": ["Yuan_dynasty"], "cnh-333": ["Yuan_dynasty"], "cnh-334": ["Greek_altar"],
+    "cnh-338": ["Classic_of_Filial_Piety"], "cnh-339": ["Emperor_Wu_of_Han", "Sawonjeon"], "cnh-345": ["Later_Liang_(Five_Dynasties)"],
+    "cnh-350": ["Guo_Shoujing"], "cnh-352": ["Ming_Great_Wall"], "cnh-354": ["Desert"], "cnh-355": ["Cosmopolitan_distribution", "Great_power"],
+    "cnh-363": ["Academy"], "cnh-365": ["Shiji", "Iron"], "cnh-366": ["Turkey", "Helü_of_Wu"], "cnh-369": ["Turkey"],
+    "cnh-372": ["Phoenix_(mythology)"], "cnh-374": ["Yao"], "cnh-377": ["Mount_Lu"], "cnh-380": ["Wu_wei"], "cnh-381": ["Landed_gentry_in_China"],
+    "cnh-382": ["Yuan_dynasty"], "cnh-385": ["Kyrgyzstan"], "cnh-391": ["Academy", "Civil_service_entrance_examination"], "cnh-393": ["Yuan_dynasty"],
+    "cnh-397": ["Eastern_Han", "Jingnan_campaign"], "cnh-398": ["Seogyeong"], "cnh-400": ["Namgyeong"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
@@ -1972,16 +2042,8 @@
          no more study history than a flag is. Absent means no note; an emptied note deletes its key
          rather than storing "". */
       notes: {},
-      /* A SESSION HANDED BETWEEN DEVICES (Sep 2026). `STUDY_KEY` is sessionStorage — a session survives a
-         reload and dies with the tab, which is right for what it is — so a reader who starts ten cards on
-         a phone at breakfast and opens a laptop at lunch began again. Progress already syncs; the QUEUE
-         did not.
-         It is `{ scope, queue, id, qi, at, dev }` and it is deliberately SHORT-LIVED: a queue is a fact
-         about a sitting, so `HANDOFF_MAX_AGE` decides when it stops being offered rather than being kept
-         until it is used. Yesterday's queue resurrecting itself would be worse than no handoff at all —
-         the cards in it are no longer the cards the day has.
-         `dev` is this browser's own id, which is what makes it a HANDOFF rather than a second copy of the
-         same session: the device that wrote it already has the real thing in sessionStorage. */
+      /* RETIRED (2026-12-22): the queue the home page's "Carry on" banner offered to another device. Always null
+         now; the field stays in PROGRESS_FIELDS so an older synced queue is cleared rather than left behind. */
       handoff: null,
       /* Where the reader had got to in each Library book: bookId -> { ch, y, at }. A book runs to
          hundreds of screens, so "open it again where I left off" is not a convenience but the only way
@@ -2330,8 +2392,8 @@
      unbounded growth, and test-discovery.js demands that 20 % so a glossary batch cannot outgrow it again.
      Dec 2026: the glossary reached 14,376 terms (needs 17,252 with the 20 %) and the fast job went red at
      test-discovery again; raised to 18,000. Fully seen, glossSeen is then ~446 KB of the blob (31 bytes a
-     term), the price of a count that never goes backwards. */
-  const SEEN_CAP = 18000;
+     term), the price of a count that never goes backwards. Late Dec 2026: 16,538 terms (needs 19,846); raised to 24,000. */
+  const SEEN_CAP = 24000;
   function markSeen(field, key) {
     if (!key) return false;
     if (!S[field] || typeof S[field] !== "object") S[field] = {};   // back-fill for saves made before the register existed
@@ -5146,32 +5208,6 @@
     } catch (e) { return null; }
   }
   function clearStudySession() { try { sessionStorage.removeItem(STUDY_KEY); } catch (e) {} }
-  /* ---------- …AND THE SAME RECORD, SYNCED, FOR ANOTHER DEVICE (see S.handoff) ---------- */
-  const HANDOFF_MAX_AGE = 4 * 3600 * 1000;   // four hours: a sitting, not a day
-  const DEV_KEY = "folio_dev_v1";
-  function deviceId() {
-    let d = "";
-    try { d = localStorage.getItem(DEV_KEY) || ""; } catch (e) { return "nostore"; }
-    if (!d) { d = Math.random().toString(36).slice(2, 10); try { localStorage.setItem(DEV_KEY, d); } catch (e) {} }
-    return d;
-  }
-  function writeHandoff(rec) {
-    if (!rec || !Array.isArray(rec.queue) || !rec.queue.length) { S.handoff = null; return; }
-    S.handoff = { scope: rec.scope, queue: rec.queue.slice(0, 400), id: rec.id || null, qi: rec.qi, at: Date.now(), dev: deviceId() };
-  }
-  function clearHandoff() { S.handoff = null; }
-  /* Offered only to a device that is NOT the one that wrote it, only while it is fresh, and only when the
-     cards in it are still real, still unsuspended and still there — a queue is a list of ids and four
-     hours is long enough for a deck to have been removed. */
-  function handoffOffer() {
-    const h = S.handoff;
-    if (!h || !Array.isArray(h.queue) || !h.queue.length) return null;
-    if (Date.now() - (h.at || 0) > HANDOFF_MAX_AGE) return null;
-    if (h.dev === deviceId()) return null;
-    const ok = h.queue.filter((id) => cardById(id) && !isSuspended(id) && !isBuried(id));
-    if (!ok.length) return null;
-    return { scope: h.scope, queue: ok, id: h.id, qi: h.qi };
-  }
   /* …and ONE record held aside, so an admin can edit the card they are studying and come straight back to
      it (Aug 2026, on request: "when clicking the edit button while studying a card, there should be a button
      to take me back to my studies once edits are made"). The editor is a PAGE, so reaching it routes — and
@@ -23730,7 +23766,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const UNIT_SYSTEMS = ["metric", "imperial"];
   /* A FIGURE MAY CARRY A K / M / B SUFFIX (2026-12-10, on request: gc-804's fact "about 3.5M km² (1.35M sq mi)" showed both figures whatever the
      setting). The facts boxes abbreviate large figures that way; without the suffix the run stopped at "3.5" and the unit never followed it. */
-  const U_NW = "(?:\\d[\\d.,]*(?:[KMB](?![A-Za-z]))?|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)";
+  /* …and SUPERSCRIPTS, the exponent of a power of ten ("1.34 × 10¹⁶ kilometres (8.3 × 10¹⁵ miles)", 2026-12-22): without them the run stopped before the unit. */
+  const U_NW = "(?:\\d[\\d.,]*[⁰¹²³⁴-⁹]*(?:[KMB](?![A-Za-z]))?|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)";
   const U_NUM = "(?:" + U_NW + "(?:\\s+(?:hundred|thousand|million|billion|trillion))?)";
   // `by` joins the two figures of a plan or a court ("54 by 27 metres"), so the run has to survive it or
   // U_CONV_RX starts at the SECOND number and imperial mode renders "54 by 177 by 89 feet"
@@ -23762,7 +23799,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // …and the denominators U_RATE now knows, or a bracket reading "(4,860 feet per second)" is not an
   // imperial parenthetical as far as `isImperialParen` is concerned and the whole match is left alone
   const U_FILL = "(?:and|or|to|by|of|its|the|per|each|hours?|seconds?|minutes?|days?|weeks?|months?|years?|square|cubic|sq|cu|fluid|about|roughly|nearly|over|under|some|almost|just|in|mi|hundred|thousand|million|billion|trillion|–|—|−|-|,|×|/|\\s)";
-  const U_IMP = "(?:miles?|sq\\s*mi|feet|foot|ft|inch(?:es)?|yards?|yd|pounds?|lbs?|ounces?|oz|acres?|tons?|gallons?|°F)";
+  /* …and a unit NAMED BY ITS STANDARD, "(6,600 short tons)", "(10,600 US gallons)", "(2,000 nautical miles)", and the bushel (2026-12-22): 30 brackets
+     on cards and glossary terms showed both figures to every reader. The adjective belongs to the unit, never to U_FILL, where "long" would let "(16 feet long)" through. */
+  const U_IMP = "(?:(?:(?:short|long|US)\\s+)?tons?|(?:US\\s+)?(?:gallons?|bushels?)|nautical\\s+miles?|miles?|sq\\s*mi|feet|foot|ft|inch(?:es)?|yards?|yd|pounds?|lbs?|ounces?|oz|acres?|°F)";
   const U_ONLY_RX = new RegExp("^(?:" + U_NW + "|" + U_IMP + "|" + U_FILL + ")+$", "i");
   const U_HAS_IMP_RX = new RegExp("(?:^|[^A-Za-z])" + U_IMP + "(?![A-Za-z])", "i");
   const U_HAS_NUM_RX = /\d|\b(?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)\b/i;
@@ -23794,7 +23833,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      one did — which it must, since none of the 25 it newly understands carries a bracket yet. What it buys
      is that a bracket AUTHORED beside one now works; the 25 are a content pass of their own and are
      recorded in `docs/units-plan.md`. */
-  const U_RATE = "((?:\\s+(?:an?|per|each)\\s+(?:hour|second|minute|day|week|month|year)|\\s*/\\s*[hs])?)";
+  const U_RATE = "((?:\\s+(?:an?|per|each)\\s+(?:hour|second|minute|day|week|month|year|hectare)|\\s*/\\s*[hs])?)";
   const U_CONV_RX = new RegExp(U_RUN + "([\\s-]*" + U_DENOM + "(?:" + U_DIM + "[\\s-]+)?)(" + U_METRIC + ")" + U_RATE + "(\\s*)\\(([^()]{1,90})\\)", "gi");
   const U_BARE_RX = new RegExp(U_RUN + "(\\s*)\\(([^()]{1,90})\\)", "gi");
   function unitSystem() { return UNIT_SYSTEMS.includes(S.settings && S.settings.units) ? S.settings.units : "metric"; }
@@ -25235,7 +25274,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      every card it has — dealt through the ordinary study page with `params.cram` set. There a grade writes
      NOTHING: not `grade()` (S.cards, the review log, the per-review row, the streak, the new-card allowance,
      and the level-ups, chests and badges it announces), not the day's study time (the ticker's
-     `studyTimeAdd`), not the reload record or the synced handoff (`persistStudy`), not the Card of the day.
+     `studyTimeAdd`), not the reload record (`persistStudy`), not the Card of the day.
      Suspend and Undo are not offered, there being nothing to suspend from and no grade to take back.
      Again sends the card to the back of the cram queue; any other grade takes it out of the session. */
   function cramIds(id) {
@@ -26628,6 +26667,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     setTimeout(() => { if (tourEl && TOUR_STEPS[tourAt] === st) tourGo(tourAt + 1); }, 0);
   }
 
+  /* Where the stylesheet put the tour card, read back off the computed style. A newer Chromium reports `flex-end` as `flow-end`
+     (and `flex-start` as `flow-start`), so the exact word is never compared: the docked card was then nudged like a centred one,
+     and on a phone the "A game a day" step went off the foot of the screen with its Next button (2026-12-22). */
+  const flexAt = (v, side) => v === "flex-" + side || v === "flow-" + side || v === side;
   let tourEl = null, tourAt = 0, _tourKeys = null, _tourWatch = null, _tourShift = [0, 0];
   function tourRunning() { return !!tourEl; }
   function tourStart(at) {
@@ -26796,7 +26839,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const smooth = prefersReducedMotion() ? "auto" : "smooth";
     const ov = tourEl, cardEl = ov.querySelector(".tour-card"), ovCS = getComputedStyle(ov);
     const r = t.getBoundingClientRect();
-    if (ovCS.alignItems !== "flex-end") {
+    if (!flexAt(ovCS.alignItems, "end")) {
       if (t.scrollIntoView && (r.top < 0 || r.bottom > innerHeight)) t.scrollIntoView({ block: "center", behavior: smooth });
       return;
     }
@@ -26819,7 +26862,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const list = typeof st.target === "function" ? st.target() : st.target;
     const ov = tourEl, cardEl = ov && ov.querySelector(".tour-card");
     const ovCS = ov && getComputedStyle(ov);
-    const dockTop = cardEl && ovCS.alignItems === "flex-end"
+    const dockTop = cardEl && flexAt(ovCS.alignItems, "end")
       ? innerHeight - (parseFloat(ovCS.paddingBottom) || 0) - cardEl.offsetHeight : Infinity;
     const fixed = (el) => { for (let n = el; n && n !== document.body; n = n.parentElement) if (getComputedStyle(n).position === "fixed") return true; return false; };
     let first = null;
@@ -26876,11 +26919,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        screen and there is nowhere for the nudge to move it, so the target spent most of the walkthrough
        underneath it. */
     const ovCS = getComputedStyle(ov);
-    const dock = ovCS.alignItems === "flex-end";
+    const dock = flexAt(ovCS.alignItems, "end");
     /* …and a CORNER step (the study page's, on a wide screen) is set top right by the stylesheet, which is
        read back the same way: align-items:flex-start and justify-content:flex-end. Such a card is not
        nudged either; it is where it is so as to stay off the study card. */
-    const top = ovCS.alignItems === "flex-start", right = ovCS.justifyContent === "flex-end";
+    const top = flexAt(ovCS.alignItems, "start"), right = flexAt(ovCS.justifyContent, "end");
     const baseTop = dock
       ? Math.round(innerHeight - (parseFloat(ovCS.paddingBottom) || 0) - ch)
       : top ? Math.round(parseFloat(ovCS.paddingTop) || 0)
@@ -30862,16 +30905,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      chests" is a banner that reads as broken.
      `chest-banner` is `#chestBanner`, so refreshReliquary can take it away the moment the last one is
      opened without rebuilding the page under the reader. */
-  /* ---------- CARRY ON FROM ANOTHER DEVICE (Sep 2026) ---------- */
-  function handoffRowHTML() {
-    const h = handoffOffer();
-    if (!h) return "";
-    const where = h.scope && h.scope.type === "review" ? "your daily review" : (entryInfo(scopeEntryId(h.scope)) || {}).title || "a deck";
-    return '<button type="button" class="handoff-row" id="handoffGo">' +
-      '<span class="ho-lead">Carry on where you left off</span>' +
-      '<span class="ho-sub">' + esc(String(h.queue.length)) + " card" + (h.queue.length === 1 ? "" : "s") +
-      " left in " + esc(where) + ", started on another device.</span></button>";
-  }
   /* ---------- NOT SIGNED IN — SAID ON THE HOME PAGE, NOT ONLY ON THE ACCOUNT PAGE (Sep 2026, on request) ----------
      "The home page should make it clearer when a user is not logged in — I just studied for an hour
      without realising i wasnt logged in, and lost all my progress." Nothing on the page said so: the
@@ -35231,11 +35264,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${guestNoticeHTML()}
         ${/* THE "NEW HERE?" TOUR OFFER IS GONE from the page (2026-12-18, on request): the first-run hero's own button starts the tutorial. */""}
         ${spark ? "" : chestSlot}
-        ${/* A SESSION LEFT ON ANOTHER DEVICE (see S.handoff). ABOVE the day's review rather than below it,
-              because it is about work already begun and the banner is about work not begun; and it names
-              the deck and the count, since "carry on" without saying carry on with WHAT is a button
-              asking to be trusted. It is drawn only when there is really something to carry on with. */""}
-        ${handoffRowHTML()}
         ${reviewGroup}
         ${spark ? homeWeekHTML(true) + homeWeekHTML() : ""}
         ${/* CARDS THIS READER KEEPS MIXING UP (Sep 2026) — see noteConfusion. It is the only row on this
@@ -35310,18 +35338,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        inside the banner, so it needs no keydown handler of its own — which is the whole reason for
        getting it out of there. ("+ New group" was wired here too, and went with the control.) */
     wireChestBanner(root);
-    {
-      /* CARRY ON (see handoffOffer). It routes with the offer as `resume`, which is the same shape
-         PAGES.study already takes from sessionStorage — so a session handed between devices and one
-         resumed after a reload arrive by exactly one path, and the queue, the card and its phrasing
-         all come across without a second restore written for the occasion. */
-      const hb = root.querySelector("#handoffGo");
-      if (hb) hb.addEventListener("click", () => {
-        const h = handoffOffer();
-        if (!h) return void render();
-        route("study", { scope: h.scope, resume: { scope: h.scope, queue: h.queue, id: h.id, qi: h.qi, rev: false, studied: 0 } });
-      });
-    }
     // the Collections button under the review group and the About line under the games — both at every
     // width now, each being the only route to the page it names anywhere on the site
     { const ab = root.querySelector("#b-about"); if (ab) ab.addEventListener("click", () => route("mission")); }
@@ -44490,16 +44506,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        clock. */
     if (!resume && params && params.box > 0 && BOX_CHOICES.includes(params.box)) { boxMs = params.box * 60000; boxFrom = Date.now(); }
     function persistStudy() {
-      // a cram keeps its place on the params only: no reload record, and above all no synced handoff
+      // a cram keeps its place on the params only: no reload record
       if (cram) { cram.queue = queue.slice(); return; }
       const rec ={ scope: params.scope, queue: queue.slice(), id: queue[0] || null, qi: qIdx, rev: revealed, studied: studiedThisSession, box: boxMs, boxFrom: boxFrom };
       writeStudySession(rec);
-      /* …and the SYNCED half (see S.handoff). Written here rather than on a timer so the two records can
-         never say different things, and NOT saved from here: persistStudy runs on every render, and a
-         `save()` per render would queue a synced push per card turn. `grade()` saves anyway, which is the
-         cadence a handoff actually wants — the other device cares which cards are left, not which one is
-         on screen this second. */
-      writeHandoff(rec);
+      S.handoff = null;   // the "Carry on" banner is gone (2026-12-22): drop the queue an older version synced
     }
 
     /* ---------- the day's time on cards (Aug 2026, on request) ----------
@@ -44634,6 +44645,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       studyRevealId = null;
       qIdx = Number.isInteger(s.qi) ? s.qi : null;
       renderCard();
+      undoAt = Date.now();   // counted again from the end of the repaint, which on a slow device is longer than the window itself (2026-12-22)
       toast("Grade undone — here is the question again.");
     }
 
@@ -45436,10 +45448,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     function renderComplete(how) {
       detachKeys();
-      // the session is over — a reload from here starts a fresh one rather than resurrecting an empty queue,
-      // and no other device should be offered one either
-      // …except a cram, which wrote neither record and must not clear another device's handoff (see startCram)
-      if (!cram) { clearStudySession(); clearHandoff(); save(); }
+      // the session is over — a reload from here starts a fresh one rather than resurrecting an empty queue
+      // …except a cram, which wrote no record (see startCram)
+      if (!cram) { clearStudySession(); save(); }
       supaFlush();   // a finished session reaches the account at once, not after a quiet spell the closed tablet never has
       if (studiedThisSession > 0 || (how && how.timeUp)) sfx(how && how.timeUp ? "timeup" : "complete");
       hideGradeBar();
@@ -49856,9 +49867,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const prose = (s) => '<p class="ex-text">' + String(s).replace(/<(?!\/?(?:b|i|sup)\b)[^>]*>/g, "") + "</p>";
     /* …AND A LABEL OF ITS OWN AND FOOTNOTES IN ITS CELLS (2026-12-12, on request, wh-003: a table pairing Europe's divisions of the
-       Stone Age with Africa's). `label` replaces "Example" (plain text, 40 characters at most); a cell may carry b / i / br and the
+       Stone Age with Africa's). `label` replaces "Example" (plain text, 60 characters at most); a cell may carry b / i / br and the
        card's empty footnote markers, restored after escaping, so nothing else in a cell is ever markup. */
-    const label = typeof ex.label === "string" && ex.label.trim() ? ex.label.trim().slice(0, 40) : "Example";
+    const label = typeof ex.label === "string" && ex.label.trim() ? ex.label.trim().slice(0, 60) : "Example";   // 60 since 2026-12-22: at 40 the headings of 20 audited cards were cut mid-word (gr-254)
     const cell = (x) => esc(x).replace(/&lt;(\/?)(b|i)&gt;/g, "<$1$2>").replace(/&lt;br ?\/?&gt;/g, "<br>")
       .replace(/&lt;sup class="fn" data-fn="(\d+)"&gt;&lt;\/sup&gt;/g, '<sup class="fn" data-fn="$1"></sup>')
       /* and a hand-made glossary link (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state) */

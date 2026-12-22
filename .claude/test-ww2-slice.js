@@ -37,7 +37,7 @@ const MB = (n) => (n / 1e6).toFixed(2) + " MB";
 
 async function newPage(browser, o) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
-  await ctx.addInitScript(`localStorage.setItem("folio_tour_v1","1");localStorage.setItem("folio_atlas_tour_v1","1");`);
+  await ctx.addInitScript(`localStorage.setItem("folio_tour_v1","1");localStorage.setItem("folio_atlas_tour_v1","1");localStorage.setItem("folio_window_relief_v1","0");`);   // the windows' relief off (2026-12-22): on for a new reader since 2026-11-22, its L0 sheet (7.45 MB) is the terrain layer's budget, not the history's this suite counts
   const page = await ctx.newPage(), seen = [];
   page.on("pageerror", (e) => errors.push("pageerror: " + String(e).slice(0, 200)));
   page.on("console", (m) => { if (m.type() === "error" && !isNoise(m.text())) errors.push("console: " + m.text().slice(0, 200)); });
@@ -60,14 +60,14 @@ const fronts = (page) => page.evaluate(() => { const f = AtlasEmbed.hub().ctl.fr
   console.log("\n\x1b[1m1) the slice (Node)\x1b[0m\n");
   const have = fs.existsSync(SLICE);
   check("atlas/data/history-ww2.bin and its twin exist", have && fs.existsSync(SLICE + ".js"));
-  let plateDates = 0;
+  let plateDates = [];
   if (have) {
     const sliceBytes = fs.statSync(SLICE).size, fullBytes = fs.statSync(FULL).size;
     check("the slice is smaller than history.bin", sliceBytes < fullBytes, `${MB(sliceBytes)} of ${MB(fullBytes)}`);
     const A = F.read(new Uint8Array(fs.readFileSync(SLICE)), { headerOnly: true }).header, B = F.read(new Uint8Array(fs.readFileSync(FULL)), { headerOnly: true }).header;
     check("its header says it is the ww2 slice of this history.bin", A.history && A.history.slice === "ww2" && A.history.cards.join() === "ww2-001");
     check("it carries the plates whole (the same block as history.bin's)", JSON.stringify(A.fronts) === JSON.stringify(B.fronts), `${A.fronts.plates.length} plates`);
-    const dates = new Set(A.fronts.plates.map((p) => p.date)); plateDates = dates.size;
+    const dates = new Set(A.fronts.plates.map((p) => p.date)); plateDates = [...dates];
     check("every plate date is there, each with a month: 93 dates", dates.size === 93 && [...dates].every((d) => /^\d{4}-(0[1-9]|1[0-2])-\d{2}$/.test(d)), `${dates.size}`);
     const tw = fs.readFileSync(SLICE + ".js", "utf8");
     check("the twin is the gzip of the slice's bytes and declares the slice's size", /enc: "gzip"/.test(tw) && tw.includes("bytes: " + sliceBytes));
@@ -89,7 +89,12 @@ const fronts = (page) => page.evaluate(() => { const f = AtlasEmbed.hub().ctl.fr
     console.log("  \x1b[2m  fetched from atlas/data/: " + seen.slice().sort((a, b) => b.n - a.n).slice(0, 6).map((s) => s.u + " " + MB(s.n)).join(", ") + "\x1b[0m");
     check(`opening the card fetched ${MB(total)} from atlas/data/ (it was ${MB(total - sliceBytes + fullBytes)} with the whole history)`, have && total > 0 && total < total - sliceBytes + fullBytes - 4e6, `saved ${MB(fullBytes - sliceBytes)} on the history file`);
     const t = await tl(page), f = await fronts(page);
-    check("the rail has the front's 93 plate dates (each with a month), opening at the last", !!t && t.n === 93 && t.front === 93 && t.months === 93 && t.idx === 92 && /^[A-Z][a-z]{2} \d{4}$/.test(t.label), JSON.stringify(t));
+    /* CHANGED 2026-12-22: the pin ALWAYS opens at the halfway point of the rail (Oct 2026, on request; atlas-windows.js `startStep`, docs/atlas-v2-card-windows.md "UPDATE"), no longer
+       at the last step: the step nearest the midpoint of the war's first year and the year after its last. Worked out here from the card's years and the plate dates, not read back. */
+    const warY = await page.evaluate(() => window.ATLAS_WARS.wars["ww2-001"].y), mid = (warY[0] + warY[1] + 1) / 2;
+    const frac = (d) => { const [y, m, q] = d.split("-").map(Number); return (Date.UTC(y, m - 1, q) - Date.UTC(y, 0, 1)) / (Date.UTC(y + 1, 0, 1) - Date.UTC(y, 0, 1)) + y; };
+    const sorted = plateDates.slice().sort(), gaps = sorted.map((d) => Math.abs(frac(d) - mid)), half = gaps.indexOf(Math.min(...gaps));
+    check("the rail has the front's 93 plate dates (each with a month), opening at the halfway step", !!t && t.n === 93 && t.front === 93 && t.months === 93 && half > 0 && half < 92 && t.idx === half && t.date === sorted[half].replace(/-/g, "") && /^[A-Z][a-z]{2} \d{4}$/.test(t.label), JSON.stringify(t) + `; the war ${warY.join("–")}, its midpoint ${mid}, the nearest plate ${sorted[half]} (step ${half})`);
     check("the hub's history is the ww2 slice and the front line is drawn (three or four sets standing)", f.kind === "ww2" && f.on && f.drawn >= 3, JSON.stringify(f));
     // 4) another war after it
     await page.evaluate(() => { location.hash = "#card/rm-209"; });
@@ -115,7 +120,6 @@ const fronts = (page) => page.evaluate(() => { const f = AtlasEmbed.hub().ctl.fr
 
   check("no page errors", errors.length === 0, errors.slice(0, 3).join(" | "));
   await browser.close(); server.close();
-  void plateDates;
   console.log(`\n${pass} ok, ${fail} failed\n`);
   process.exit(fail ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });

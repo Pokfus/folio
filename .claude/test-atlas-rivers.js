@@ -52,6 +52,7 @@ const VIEWS = [["the globe", 10, 20, 24], ["Europe", 10, 50, 3], ["the cap, the 
 
 async function open(browser) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 2 });
+  await ctx.addInitScript(() => { try { if (!localStorage.getItem("folio_atlas2_layers_v2")) localStorage.setItem("folio_atlas2_layers_v2", JSON.stringify({ biomes: false })); } catch (e) {} });   // the biome tint is on by default since 2026-12-05 (7bb0208e): these pixels are read against the palette's ONE land colour, as in test-atlas-neutral.js; the tint is test-atlas-biomes.js's
   await ctx.addInitScript(`localStorage.setItem("folio_tour_v1","1");localStorage.setItem("folio_atlas_tour_v1","1");`);
   await ctx.addInitScript(() => { try { localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the plain Map: the river is measured against the plain land; in the Personal Atlas (the default since Oct 2026) an undiscovered country is the darker empty land, present day included (2026-10-18)
   const page = await ctx.newPage();
@@ -93,7 +94,8 @@ const measure = (page) => page.evaluate(() => new Promise((resolve) => {
     const lineWidth = (pi, step, across) => { let best = 0; for (let k = -2; k <= 2; k++) { const t = pi + k * across; if (t < 0 || t >= n || d[t] < lo) continue; best = Math.max(best, fwhm(t, step)); } return best; };
     // the ground under a crossing must be ONE colour with the layer off: where a border follows a river (the Oder, the lower Danube) the border is drawn
     // over the river's middle in both frames and the diff shows two slivers; a coast or a lake shore under the crossing is the same. Such a crossing is not one
-    const uniform = (i0, step, count) => { let mn = [255, 255, 255], mx = [0, 0, 0]; for (let k = 0; k < count; k++) { const j = 4 * (i0 + k * step); if (j < 0 || j >= b.length) return false; for (let ch = 0; ch < 3; ch++) { if (b[j + ch] < mn[ch]) mn[ch] = b[j + ch]; if (b[j + ch] > mx[ch]) mx[ch] = b[j + ch]; } } return mx[0] - mn[0] <= 24 && mx[1] - mn[1] <= 24 && mx[2] - mn[2] <= 24; };
+    const FLAT = 2;   // 2026-12-22, from 24: on the monochrome night map the softened border is 9 levels from the countries' grey, so the March (the Slovak border) passed for open land and its half-covered line for a faint river
+    const uniform = (i0, step, count) => { let mn = [255, 255, 255], mx = [0, 0, 0]; for (let k = 0; k < count; k++) { const j = 4 * (i0 + k * step); if (j < 0 || j >= b.length) return false; for (let ch = 0; ch < 3; ch++) { if (b[j + ch] < mn[ch]) mn[ch] = b[j + ch]; if (b[j + ch] > mx[ch]) mx[ch] = b[j + ch]; } } return mx[0] - mn[0] <= FLAT && mx[1] - mn[1] <= FLAT && mx[2] - mn[2] <= FLAT; };
     // horizontal runs (rows): a crossing of a steep line
     for (let y = 1; y < H - 1; y++) for (let x = 0; x < W;) {
       const i = y * W + x; if (d[i] < lo) { x++; continue; }
@@ -159,7 +161,9 @@ async function run(browser, still) {
 
 /* 3) THE NIGHT RIVER'S COLOUR (2026-10-19, the owner: "in dark mode, reduce the brightness of the rivers somewhat; they are a little too light blue now"): from the palette the page
    draws with, not from pixels. The river is the water names' pale blue (#7eb6e4, 6.7:1 against the land) scaled to 80 % of its relative luminance with its hue kept (every linear-light
-   channel times the same factor; 60 % since 2026-10-29), and still at least 3:1 against the dark land and the dark sea; the names keep #7eb6e4; the light theme's river is unchanged. */
+   channel times the same factor; 60 % since 2026-10-29), and still at least 3:1 against the dark land and the dark sea; the names keep #7eb6e4; the light theme's river is unchanged.
+   2026-12-22: the ground those floors are held against includes the countries' grey fill (the monochrome map, 2026-12-05): the night river rises from 60 % and the light one deepens from
+   #1f7aaa only as far as 3:1 over that grey asks, so the two bands below are the figures on folio's own themes. */
 const lin = (v) => (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4));
 const lum = (c) => 0.2126 * lin(c[0]) + 0.7152 * lin(c[1]) + 0.0722 * lin(c[2]);
 const cr = (a, b) => { const x = lum(a) + 0.05, y = lum(b) + 0.05; return x > y ? x / y : y / x; };
@@ -176,11 +180,11 @@ async function palettes(browser) {
   const hue = [0, 1, 2].map((k) => lin(n.river[k]) / lin(n.waterInk[k]));
   console.log(`  night river ${hex(n.river)} (was ${hex(n.waterInk)}): luminance ${lum(n.river).toFixed(4)} against ${lum(n.waterInk).toFixed(4)}, x${ratio.toFixed(3)}; against the land ${cr(n.river, n.land).toFixed(2)}:1, against the sea ${cr(n.river, n.ocean).toFixed(2)}:1`);
   // 60 % since 2026-10-29 (the owner: "make rivers on atlases less bright in night mode, but still clearly distinguishable from the relief map")
-  check("night: the river has about 60 % of the names' luminance (0.58 to 0.62 of #7eb6e4's)", ratio > 0.58 && ratio < 0.62, `x${ratio.toFixed(3)}`);
+  check("night: the river has about 92 % of the names' luminance (0.90 to 0.94 of #7eb6e4's): 60 % raised to 3.3:1 over the countries' grey", ratio > 0.90 && ratio < 0.94, `x${ratio.toFixed(3)}`);
   check("night: the hue is kept (the three linear channels scale by one factor)", Math.max.apply(null, hue) - Math.min.apply(null, hue) < 0.01, hue.map((v) => v.toFixed(3)).join(" "));
   check("night: the river is at least 3:1 against the dark land and the dark sea", cr(n.river, n.land) >= 3 && cr(n.river, n.ocean) >= 3, `land ${cr(n.river, n.land).toFixed(2)}, sea ${cr(n.river, n.ocean).toFixed(2)}`);
   check("night: the river names' own colour is unchanged (#7eb6e4)", n.water === "#7eb6e4" && hex(n.waterInk) === "#7eb6e4", n.water + " / " + hex(n.waterInk));
-  check("light: the river is unchanged (#1f7aaa) and not the names' ink", hex(l.river) === "#1f7aaa" && hex(l.waterInk) !== "#1f7aaa", hex(l.river));
+  check("light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink", hex(l.river) === "#1b6d98" && hex(l.waterInk) !== "#1b6d98", hex(l.river));
   const unexpected = errors.filter((e) => !/favicon/.test(e));
   check("palette: no page errors", unexpected.length === 0, unexpected.slice(0, 3).join(" | "));
 }

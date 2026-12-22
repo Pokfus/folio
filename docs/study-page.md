@@ -129,8 +129,8 @@ layer is cheap once and expensive by the dozen, and the desktop popups fade rath
 cards the reader has studied in the entry, shuffled (every card when none is studied), through `PAGES.study`
 with `params.cram`. **A cram grade writes nothing**: `doGrade` returns before the undo snapshot, `grade()`
 (S.cards, review log, per-review row, streak, new-card tally, level-ups/chests/badges) and the Card of the
-day; the ticker skips `studyTimeAdd`; `persistStudy` keeps the queue on the params only (no reload record,
-no synced handoff); `renderComplete` clears neither record. Again goes to the back of the run, any other grade
+day; the ticker skips `studyTimeAdd`; `persistStudy` keeps the queue on the params only (no reload
+record); `renderComplete` does not clear one. Again goes to the back of the run, any other grade
 takes the card out. Suspend and Undo are not offered; the bar shows `.cram-badge` and "End cram".
 - **The summary** (`sessionSummaryHTML`) — every completion screen, cram included: cards reviewed, accuracy
 (the share not Again), active time, and up to three cards with the most Agains linking to `#card/<id>`. From

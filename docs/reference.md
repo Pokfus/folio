@@ -5125,13 +5125,9 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
 - **TEN THINGS A READER COULD NOT DO, AND NOW CAN (Sep 2026, out of the field audit).** The scheduler and
   the session were sound; what was missing was everything a reader wants to do ABOUT a session. Each is
   small on its own and three of them carry a decision worth keeping.
-  · **A SESSION FOLLOWS THE READER BETWEEN DEVICES** (`S.handoff` / `HANDOFF_MAX_AGE` / `deviceId` /
-    `writeHandoff` / `handoffOffer` / `handoffRowHTML`). Progress already synced; the QUEUE did not. It
-    rides in the progress blob, is written by `persistStudy` (**and never SAVED from there** — that runs
-    on every render, and `grade()` saves anyway), and is **offered only to a device that is not the one
-    that wrote it**, which is what `dev` is for. **FOUR HOURS AND THEN IT IS GONE**: a queue is a fact
-    about a sitting, and yesterday's resurrecting itself would be worse than no handoff at all. It routes
-    with the offer as `resume`, so a handed-over session and a reloaded one arrive by exactly one path.
+  · **THE SESSION HANDOFF IS RETIRED (2026-12-22, on request)**: the home page's "Carry on where you left off"
+    banner and the synced queue behind it are gone. `S.handoff` stays in `PROGRESS_FIELDS`, always null, so an older
+    synced queue is cleared. A reload still restores a session from `STUDY_KEY` (sessionStorage).
   · **"I SIT THE EXAM ON THE 14TH"** (`deadlinePlan` / `openDeadline` / `REV_PER_NEW` / `LEAD_DAYS`; the
     **Ready by a date** row). **THE HONEST ANSWER INCLUDES "NO"** and that is the more useful half: it
     says the new cards a day needed, the REVIEW load that pace generates (a rule of thumb, labelled as
@@ -9843,7 +9839,7 @@ cells are DATA and are escaped (the intro and note keep only `<b>`, `<i>`, `<sup
 A cell may also carry a hand-made glossary link, `<span class="ttip" data-k="Key">text</span>`, restored after escaping like the footnote markers (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state).
 file. `serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
 lists or the `.card-example` rules: `node .claude/test-card-example.js`.
-**2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 40 characters), and a head or body cell may carry `<b>`, `<i>`, `<br>`
+**2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 60 characters, 40 until 2026-12-22), and a head or body cell may carry `<b>`, `<i>`, `<br>`
 and the card's empty footnote markers — restored after escaping, so nothing else in a cell is markup; the refinement audits count those markers
 (`greece-audit.js` `exMarks`). wh-003's "Two ways to divide it" pairs Europe's divisions of the Stone Age with Africa's; `test-card-page-extras.js` §5.
 Every head and body cell, the intro and the note are glossary-linked, ONE PASS EACH (`processAbstract`, after `linkOverviewGloss`), so a term the
