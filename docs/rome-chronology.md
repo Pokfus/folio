@@ -302,9 +302,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Masinissa: born / joined Scipio / Syphax taken / died | c. 238 BCE (Gsell and Hallward, from Polybius's 90 years; Lendering prints c. 241) / 204 BCE / 203 BCE / 148 BCE | `rm-230` |
 | the Battle of Zama | 202 BCE (Dodge, Hallward, Lendering; the season is disputed: spring, early autumn, or 19 October from a reported eclipse that Dodge rejects) | `rm-231` |
 | the peace of 201 BCE | 201 BCE (Hallward dates the earlier draft of 5,000 talents to autumn 203 BCE) | `rm-232` |
-| Italy after Hannibal: Capua taken / Toynbee's *Hannibal's Legacy* | 211 BCE / 1965 | `rm-233` |
-| the Third Punic War | 149 – 146 BCE | `rm-234` |
-| the destruction of Carthage / the Gracchan colony attempted | 146 BCE / 122 BCE (Lendering) | `rm-235` |
+| Italy after Hannibal: Capua taken / Toynbee's *Hannibal's Legacy* / Livy's two censuses | 211 BCE / 1965 / 137,108 (27.36) and 214,000 with the armies counted (29.37) | `rm-233` |
+| the Third Punic War / Carthage breaks the treaty / Scipio Aemilianus in command | 149 – 146 BCE / 150 BCE / 147 BCE | `rm-234` |
+| the destruction of Carthage / the Gracchan colony attempted | 146 BCE / 122 BCE (Lendering); a lasting colony followed under Octavian (planned by Caesar, 44 BCE) | `rm-235` |
 | the Conference of Naupactus / the Social War | 217 BCE / 220 – 217 BCE | `rm-236` |
 | the Illyrian Wars: first / second | 229 – 228 BCE / 219 BCE (Holleaux; Polybius prints none) | `rm-237` |
 | the First Macedonian War: Hannibal's pact / the Aetolian pact / peace of Phoenice | 214 – 205 BCE / 215 BCE / 212 or 211 BCE / 205 BCE | `rm-238` |
