@@ -648,10 +648,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Nymphidius Sabinus: prefect / turned the guard | 65 – 68 CE / June 68 CE | `rm-453` |
 | hostis: Marius (Sulla, the first use) / Catiline / Antony / Nero | 88 BCE / 63 BCE / 43 BCE / 68 CE (Nero died 9 June 68 CE, a modern day) | `rm-454` |
 | Verginius Rufus: born / consul / Vesontio / consul again / died | c. 14 CE (Levick: 13 or 14) / 63 CE / 68 CE / 69 and 97 CE / 97 CE | `rm-455` |
-| 69 CE: Galba killed / Otho died / Vitellius killed | 15 January / 16 April (Henderson) / 20 December 69 CE (the Cambridge Ancient History; Henderson: 21) | `rm-456`, `rm-457`, `rm-458`, `rm-460` |
-| Galba: born / hailed / reigned | 24 December 3 BCE (Livius's form of Suetonius's day) / 2 April 68 CE (Stevenson) / June 68 – January 69 CE | `rm-457` |
+| 69 CE: Galba killed / Otho died / Vitellius killed | 15 January / 16 April (Henderson) / 20 December 69 CE (the Cambridge Ancient History, Livius; Henderson: 21); Vespasian hailed 1 July, confirmed by the senate the day after Vitellius died | `rm-456`, `rm-457`, `rm-458`, `rm-460` |
+| Galba: born / hailed / reigned | 24 December 3 BCE (Livius's form of Suetonius's day) / about 2 April 68 CE (Stevenson; Livius: c. 5 April) / June 68 – January 69 CE | `rm-457` |
 | Otho: born / hailed | 28 April 32 CE / 15 January 69 CE | `rm-458` |
-| the First Battle of Bedriacum / the camp surrendered | 15 April 69 CE / 16 April 69 CE (Henderson's days; Bellomo: 12 April) | `rm-459` |
+| the First Battle of Bedriacum / the camp surrendered | 14 April (Livius; Ramsay's note) or 15 April 69 CE (Henderson) / the day after | `rm-459` |
 | Vitellius: born / proclaimed | 15 CE / 2 January 69 CE | `rm-460` |
 | Titus: born / reigned / died | 30 December 39 CE (most scholars; Suetonius's year gives 41) / 24 June 79 – 13 September 81 CE / 13 September 81 CE | `rm-471` |
 | Masada: seized / fell | 66 CE / 73 CE (Schürer, Momigliano; others 74 CE) | `rm-472` |
@@ -662,11 +662,11 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Pompeii: colony / earthquake / buried / found | 80 BCE / 62 CE (Tacitus; Seneca's consuls give 63) / 79 CE / 1748 | `rm-478` |
 | Herculaneum: buried / theatre found / dig began / papyri found | 79 CE / 1709 / 1738 / 1752 | `rm-479` |
 | Pliny the Elder: born / the Natural History published / died | 23 or 24 CE / 77 CE / 79 CE | `rm-480` |
-| the Second Battle of Bedriacum / the sack of Cremona ended | October 69 CE / 31 October 69 CE (Henderson) | `rm-461` |
+| the Second Battle of Bedriacum / the sack of Cremona ended | from 24 October (Livius) or 27 October 69 CE (Henderson) / 31 October 69 CE (Henderson only) | `rm-461` |
 | Titus Flavius Sabinus killed | 19 December 69 CE (Henderson) | `rm-462` |
 | the arcanum imperii: the years / the Histories written | 68 – 69 CE / c. 104 – 109 CE (the Loeb editor) | `rm-463` |
 | the revolt of the Batavi | 69 – 70 CE | `rm-464` |
-| Vespasian: born / reigned / died | 17 November 9 CE / 69 – 79 CE / 23 June 79 CE | `rm-465` |
+| Vespasian: born / reigned / died | 17 November 9 CE / 69 – 79 CE / 23 June (Suetonius) or 24 June 79 CE (the Cambridge Ancient History) | `rm-465` |
 | the lex de imperio Vespasiani: the Senate's vote / shown by Cola di Rienzo / to the Capitol | 69 CE / 1347 / 1576 | `rm-466` |
 | the fiscus: a central chest / fiscal courts | 41 – 54 CE (one older view) / 53 CE | `rm-467` |
 | adlectio: Claudius censor / the Flavian censors / Domitian censor for life | 47 – 48 CE / 73 – 74 CE / 85 CE | `rm-468` |
