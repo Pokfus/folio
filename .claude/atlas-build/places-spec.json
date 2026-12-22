@@ -23681,6 +23681,31 @@
     "via": "add-place"
    }
   },
+  "pl:q80290": {
+   "name": "Forbidden City",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q80290",
+   "at": [
+    116.3908,
+    39.9158
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Forbidden City",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q6838244",
+     "Q1497364",
+     "Q33506",
+     "Q16560"
+    ],
+    "via": "title",
+    "km": 0.5
+   },
+   "cards": 5
+  },
   "pl:q80344": {
    "name": "Mount Olympus",
    "kind": "mountain",
@@ -24118,6 +24143,28 @@
    },
    "cards": 1,
    "kindWas": "region"
+  },
+  "pl:q83973": {
+   "name": "Tiananmen",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q83973",
+   "at": [
+    116.3912,
+    39.9074
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Tiananmen",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q53060"
+    ],
+    "via": "title",
+    "km": 0.2
+   },
+   "cards": 1
   },
   "pl:q841337": {
    "name": "Japanese archipelago",
