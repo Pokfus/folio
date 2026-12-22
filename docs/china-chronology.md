@@ -405,19 +405,21 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | the Mandate attested / the last dynasty to claim it falls | from c. 1046 BCE / 1911 | `cnh-117` |
 | fengjian practised / replaced by commanderies everywhere | from c. 1046 BCE / 221 BCE | `cnh-119` |
 | the eastern colonies under the kings / as rival states | c. 1046 – 771 BCE / 770 – 221 BCE | `cnh-120` |
-| Chengzhou founded (one reckoning) / the court moves east | c. 1036 BCE / 770 BCE | `cnh-121` |
-| Western Zhou royal ritual / bronze inscriptions cast / zongfa practised | c. 1046 – 771 BCE | `cnh-122`, `cnh-123`, `cnh-125` |
-| the ritual reform / its scale in force | c. 850 BCE / c. 850 – 600 BCE | `cnh-124` |
-| the Documents: oldest chapters / Fu Sheng's text at court / the stone classics cut / Mei Ze's Old Text | c. 1046 – 771 BCE / 179 – 157 BCE / 175 CE / 317 – 322 CE | Chavannes (`cnh-126`) |
-| the Shijing: Maspero / another dating / the Wu envoy hears it in Lu | c. 900 – 500 BCE / c. 1200 – 600 BCE / 543 BCE | `cnh-127` |
-| the "double dawn" (the Project's calculation) | 21 April 899 BCE | `cnh-128` |
-| the well-field attested (the Mencius) / Wang Mang's revival | c. 380 – 300 BCE / 9 CE | `cnh-129` |
+| Chengzhou founded: one modern reckoning / the traditional one / the court moves east | c. 1036 BCE / 1109 BCE / 770 BCE | Zhang 2023; Legge (`cnh-121`) |
+| Western Zhou royal ritual / bronze inscriptions made | c. 1046 – 771 BCE | `cnh-122`, `cnh-123` |
+| zongfa: described in the *Liji* / its principles seen in inscriptions | compiled c. 100 – 1 BCE / by about 900 BCE or a little later (not known for the dynasty's start) | Falkenhausen 2006 (`cnh-125`) |
+| the ritual reform / its standards in force | c. 850 BCE on one influential account (others: 10th – early 9th century BCE) / c. 850 – 600 BCE | Falkenhausen 2006 (`cnh-124`) |
+| the Documents: oldest speeches / the Xiping stones / the Old Text presented | often c. 1046 – 771 BCE, disputed / 175 – 183 CE / early 4th century CE | Meyer 2021 (`cnh-126`) |
+| the Shijing | c. 1000 – 600 BCE (some accounts to c. 400 BCE) | Meisterernst 2019 (`cnh-127`) |
+| the "double dawn" (one reading of the *Bamboo Annals*, disputed) | April 899 BCE (printed as the 19th and as the 21st) | Zhang 2023; Pang et al. 1998 (`cnh-128`) |
+| the well-field first described (the Mencius) / Wang Mang's ban on sales / lifted | c. 300 BCE / 9 CE / 12 CE | `cnh-129` |
 | Western Zhou warfare | c. 1046 – 771 BCE | `cnh-130` |
-| the Xianyun: the Duo You ding battle (one dating) / the capital sacked | 816 BCE / 771 BCE | Shaughnessy; Li Feng (`cnh-131`) |
-| the Gonghe regency: the Project / Zhang 2023 | 841 – 828 BCE / 850 – 837 BCE | `cnh-134` |
-| the sack of Haojing | 771 BCE | `cnh-138` |
-| the move east: the received date / Legge's conversion / King Ping's reign | 770 BCE / 769 BCE / 770 – 720 BCE | `cnh-139` |
-| the Western Zhou / the hoards buried | c. 1046 – 771 BCE / c. 771 BCE | `cnh-140` |
+| the Xianyun wars / the Duo You ding battle | mainly 9th – early 8th century BCE / perhaps 816 BCE (one study; others under King Li) | Shaughnessy 1985; Major and Cook 2017 (`cnh-131`) |
+| King Mu / King Li / his death / King Xuan / Qianmu / King You | c. 976 – 922 BCE (others from 957 or 956) / c. 877 – 841 BCE (others from 857 or 853) / 828 BCE / 827 – 782 BCE / 789 BCE / 781 – 771 BCE (one study: 790 – 780) | `cnh-132`, `cnh-133`, `cnh-135`, `cnh-136` |
+| the Gonghe regency | 841 – 828 BCE (one study moves it to 850 – 837; the usual dates are defended) | Shaughnessy 2023 (`cnh-134`) |
+| the sack of Haojing | 771 BCE, by the usual dates | `cnh-138` |
+| the move east: the usual date / on one reading of the Xinian / King Ping's reign | 770 BCE / 738 BCE / 770 – 720 BCE | Milburn 2016; Zhang 2023 (`cnh-139`) |
+| the Western Zhou | c. 1046 – 771 BCE (the hoards' burial about 771 BCE is probable, not dated) | `cnh-140` |
 | the Eastern Zhou: the king's end / the last lord's | 770 – 256 BCE / 770 – 249 BCE | `cnh-141` |
 | the Spring and Autumn period: two ends / the chronicle | c. 770 – 475 BCE / 770 – 453 BCE / 722 – 481 BCE | `cnh-142` |
 | the Spring and Autumn Annals: the Gongyang and Guliang end / the Zuo end | 481 BCE / 479 BCE | `cnh-143` |
@@ -1255,11 +1257,11 @@ cnh-102: 1046
 cnh-113: 1099; 1050
 cnh-114: 1049; 1043; 1046
 cnh-115: 1042; 1036
-cnh-132: 992; 976; 922
+cnh-132: 976; 922
 cnh-133: 877; 841; 828
-cnh-135: 827; 782
-cnh-136: 795; 781; 780; 771
-cnh-137: 781; 779; 771
+cnh-135: 827; 782; 789
+cnh-136: 781; 771
+cnh-137: 781; 771
 cnh-147: 685; 643; 650
 cnh-148: 720; 685; 645; 656
 cnh-149: 696; 654; 636; 632; 628
@@ -1466,20 +1468,20 @@ cnh-117: 1046
 cnh-118: 1046; 771
 cnh-119: 1046; 771; 221
 cnh-120: 1046; 770; 221
-cnh-121: 1036; 770
+cnh-121: 1036; 1109; 770
 cnh-122: 1046; 771
 cnh-123: 1046; 771
 cnh-124: 850; 600
-cnh-125: 1046; 771
-cnh-126: 1046; 771; 179; 157; 175; 317; 322
-cnh-127: 900; 500; 1200; 600
-cnh-128: 1046; 771; 899
-cnh-129: 380; 300; 9
+cnh-125: 1046; 771; 100; 1
+cnh-126: 1046; 771; 175; 183
+cnh-127: 1000; 600
+cnh-128: 841; 1046
+cnh-129: 300; 9; 12
 cnh-130: 1046; 771
-cnh-131: 816; 771
-cnh-134: 841; 828; 850; 837
+cnh-131: 816
+cnh-134: 841; 828
 cnh-138: 771
-cnh-139: 770; 769; 720
+cnh-139: 770; 720
 cnh-140: 1046; 771
 cnh-141: 770; 256; 249
 cnh-142: 770; 475; 453; 722; 481
