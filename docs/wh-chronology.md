@@ -491,11 +491,11 @@ Filled batch by batch, from the source each row names.
 | Christian monasticism: Antony in the desert / Pachomius / Life of Antony | c. 285 – 356 / c. 292 – 346 / 356 – 362 CE | Robertson; Gould (`wh-492`) |
 | Rule of Saint Benedict: written / made standard | c. 530 CE / 816 – 819 CE | Hagan; Gregory (`wh-493`; `wh-494` is `undatable`) |
 | Charlemagne: reigned / Saxon wars / took Lombardy / crowned emperor | 768 – 814 / 772 – 804 / 774 / 800 CE (born 742 or 748) | Einhard; Royal Frankish Annals (`wh-495`) |
-| Carolingian Renaissance: schools decree / Alcuin at Tours / Mars letters | 789 / 796 – 804 / 798 CE | Admonitio generalis; Alcuin (`wh-496`) |
-| Holy Roman Empire: Otto crowned / Charles crowned / dissolved | 2 February 962 / 800 / 6 August 1806 CE | Sulovsky; Lück (`wh-497`) |
-| Vikings: Viking Age / also dated | 793 – 1066 CE / c. 750 – 1050 CE | Ashby; Heen-Pettersen (`wh-498`) |
-| Lindisfarne raid | 793 CE (Chronicle's 8 January is a miscount; 8 June by Simeon of Durham and modern accounts) | Anglo-Saxon Chronicle; Simeon; English Heritage (`wh-499`) |
-| Alfred the Great: born (Asser) / reigned / Edington | 849 / 871 – 899 / 878 CE | Asser; Anglo-Saxon Chronicle (`wh-500`) |
+| Carolingian Renaissance: flourished / schools decree / Alcuin at Tours | c. 780 – 900 / 789 / 796 – 804 CE | Ganz; Carlson; Admonitio generalis (`wh-496`) |
+| Holy Roman Empire: Charles crowned / Otto crowned / Golden Bull / Westphalia / dissolved | 800 / 2 February 962 / 1356 / 1648 / 6 August 1806 CE | Koslofsky; Sulovsky; Lück (`wh-497`) |
+| Vikings: Viking Age / also dated / Iceland / L'Anse aux Meadows | 793 – 1066 CE / c. 750 – 1050 CE / from the 870s / 1021 CE | Jackson et al. 2018; Speidel et al. 2025; Schmid et al.; Kuitems et al. 2022 (`wh-498`) |
+| Lindisfarne: founded / raid / monks left | 635 / 793 (Chronicle's 8 January is a miscount; 8 June by Simeon of Durham and modern accounts) / 875 CE | Anglo-Saxon Chronicle; Simeon; Story, English Heritage (`wh-499`) |
+| Alfred the Great: born (Chronicle / Asser) / reigned / Edington / died | 848 / 849 / 871 – 899 / 878 / 26 October 899 CE | Anglo-Saxon Chronicle; Asser (`wh-500`) |
 | Vinland: wood felled / sagas date it / bishop's voyage | 1021 / c. 1000 / 1121 CE | Kuitems et al.; Wallace (`wh-501`; `wh-502` and `wh-503` are `undatable`) |
 | Norman Conquest: landed / Hastings / crowned | 28 September / 14 October / 25 December 1066 CE | Coad; Bayeux Museum (`wh-504`) |
 | Domesday Book: ordered / surveyed | Christmas 1085 / 1086 CE | The National Archives (`wh-505`) |
@@ -1392,11 +1392,11 @@ wh-492: 285; 292; 346; 356
 wh-493: 530; 816; 819
 wh-494: 100; 200; 800; 1077; 1378; 1417
 wh-495: 742; 748; 768; 774; 800; 814
-wh-496: 789; 796; 804; 798
-wh-497: 800; 1356; 1648; 1806
+wh-496: 780; 789; 796; 804; 900
+wh-497: 800; 962; 1356; 1648; 1806
 wh-498: 793; 870; 1021; 1066
-wh-499: 793
-wh-500: 849; 871; 878; 899
+wh-499: 635; 793; 875
+wh-500: 848; 849; 871; 878; 899
 wh-501: 1000; 1021; 1121
 wh-502: 900; 1300
 wh-504: 1066
