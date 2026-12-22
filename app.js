@@ -739,6 +739,10 @@
     "gr-359": ["Raga"],
     "gr-357": ["Palace_of_Nestor"],
     "gr-360": ["Parmenides"],
+    "gr-361": ["Battle_of_Himera", "Battle_of_the_Metaurus"],
+    "gr-362": ["Classic_of_Poetry"],
+    "gr-365": ["Battle_of_Himera", "Bird"],
+    "gr-367": ["Hippias_(tyrant)"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

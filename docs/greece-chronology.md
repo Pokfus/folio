@@ -491,15 +491,17 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Anacreon | second half of the 6th century BCE; no birth or death date; Teos taken c. 540 BCE (gr-384), not 545; Athens until 514 BCE | Cingano 2022; Baumbach and Dümmler 2014, 2 (`gr-359`) |
 | Anacreon | left Teos with its people for Abdera when Harpagus took it; no year, since Smyth's 545 BCE disagrees with the c. 540 BCE that `gr-384` gives the conquest | Smyth 1900; Dandamayev, "Harpagos" (`gr-359`, `gr-384`) |
 | Ibycus | 6th century BCE, disputed; Suda 564 – 561 BCE; Eusebius Ol. 60, 540/539 BCE (Cingano 2022; Ornaghi 2008), not 536 – 533 as Suda On Line's note has it; song for Polycrates c. 540 – 530 BCE | Cingano 2022 (`gr-360`) |
-| Stesichorus | the Suda's birth 632 – 629 BCE and death 556 – 553 BCE; his career in the first half of the 6th century BCE | Suda; D'Alessio's review of Davies and Finglass (`gr-361`) |
-| Simonides | the Suda's birth 556 – 553 BCE (or 532 – 529 BCE) and death 468 – 465 BCE; an elegy papyrus published 1992 CE | Suda; Nobili 2011 (`gr-362`) |
-| Symposium | no year: reclining at a feast known to Alcman in the 7th century BCE; the line is empty | Hamilton's review of Murray (`gr-363`) |
-| Skolion | the Harmodius song c. 500 BCE; the Attic collection shortly before 450 BCE | Smyth 1900 (`gr-364`) |
-| Aesop | no year: a semi-legendary figure; the *Life of Aesop* written between the 1st century BCE and the 2nd century CE. Konstantakos cites ancient dates — a prime of 572 – 569 BCE (Diogenes Laertius 1.72), death at Delphi 564 BCE (IG XIV 1297, Eusebius) — which the card gives as the ancient tradition since the Dec 2026 rework; the "c. 620 BCE" birth had no source and went | Herodotus 2.134; Konstantakos 2013 (`gr-365`) |
-| Presocratics | the 6th and 5th centuries BCE; no year | Curd, SEP (`gr-366`) |
-| Thales | the eclipse 585 BCE (28 May); named first of the Sages in the archonship of Damasias, 582/581 BCE | O'Grady, IEP; Herodotus 1.74 (`gr-367`) |
-| Anaximander | 64 in 547/546 BCE and died soon after (Apollodorus); one study redates him | Diogenes Laertius 2.2, with Hicks's note; Moore's review (`gr-368`) |
+| Stesichorus | active in some part of c. 610 – 540 BCE; the Suda’s 632 – 629 and 556 – 553 BCE are synchronisms without independent authority | Davies and Finglass 2014, 1–2 (`gr-361`) |
+| Simonides | c. 556 – 468 BCE by tradition only, fitted to the deaths of Stesichorus and Hieron I; one view places all his work in the 5th century BCE | Agócs and Prauscello 2020; Epstein, BMCR 2021.12.19 (`gr-362`) |
+| symposium | no founding date; Nestor’s cup, c. 750 – 700 BCE, is claimed as early evidence, and one view puts the origin by about 800 BCE | Gigante et al. 2021; Rabinowitz, BMCR 2015.10.42 (`gr-363`) |
+| skolion | the Harmodius songs were made after 514 BCE, probably c. 500 BCE as gr-313 has it; the date of the Attic collection, once put shortly before 450 BCE, is one 19th century view and not a pin | Collins 2004, chap. 9; Teegarden 2023, n. 21 (`gr-364`) |
+| Aesop | prime 572 – 569 BCE and death 564 BCE by ancient tradition only; existence unproven; Life of Aesop 1st century BCE – 2nd century CE; lost collection of Demetrius of Phalerum c. 300 BCE | Konstantakos 2013; Carlson, BMCR 2001.05.01 (`gr-365`) |
+| Presocratic philosophy | c. 600 – 400 BCE (6th and 5th centuries BCE); the label coined 1788 CE, standard after Diels’ collection of 1903 | Graham, NDPR 2018; Curd, SEP; Long 1999 (`gr-366`) |
+| Thales | c. 625 – 547 BCE only by Apollodorus’ reckoning (40 at the eclipse, death placed at 547/6); the eclipse of 28 May 585 BCE is secure as an event, the prediction is doubted; “named a Sage 582/581 BCE” is a story attached to Damasias’ archonship | Burnet 1908, § 4; Querejeta 2011; Curd, SEP (`gr-367`) |
+| Anaximander | c. 610 – c. 546 BCE only by Apollodorus (64 in 547/546 BCE); one recent study puts him half a century later | Diogenes Laertius 2.2; Moore, BMCR 2020.08.08 (`gr-368`) |
+| Anaximenes | fall of Sardis (546/5 BCE) and death 528 – 525 BCE are Apollodorus’ guesswork; one recent study puts him half a century later; otherwise only “before 494 BCE” | Burnet 1908, § 23; Moore, BMCR 2020.08.08 (`gr-369`) |
 | Anaximenes | died in the 63rd Olympiad, 528 – 525 BCE (Apollodorus); one study puts him half a century later | Diogenes Laertius 2.3; Moore's review (`gr-369`, `gr-370`) |
+| Milesian school | the 6th century BCE, about 600 – 500 BCE; the eclipse of 585 BCE and Anaximenes’ death in 528 – 525 BCE are not limits of the group; Miletus destroyed 494 BCE | Curd, SEP; Burnet 1908, §§ 1, 23 (`gr-370`) |
 | Pythagoras | born c. 570 BCE; to Croton c. 530 BCE; to Metapontum c. 510 BCE; died there c. 490 BCE (Huffman, SEP; the card's old "c. 495" had no source, Dec 2026); prime in the 60th Olympiad (Diogenes), 540 – 536 BCE in Hicks's note; 532 – 528 BCE (Clement) | Diogenes Laertius 8.45, with Hicks's notes (`gr-371`). Hicks converts the same Olympiad as 540 – 537 BCE for Xenophanes (`gr-373`); each card prints its own source's figure |
 | Pythagoreanism | the clubs attacked c. 450 BCE; the communities died out in the mid-4th century BCE | Huffman, SEP (`gr-372`) |
 | Xenophanes | prime 540 – 537 BCE (Diogenes) | Diogenes Laertius 9.20, with Hicks's note (`gr-373`) |
@@ -1714,15 +1716,16 @@ gr-357: 632; 629
 gr-358: 544; 541
 gr-359: 550; 500; 1554
 gr-360: 564; 561
-gr-361: 632; 629; 556; 553
-gr-362: 556; 553; 468; 465
-gr-364: 500
-gr-365: 572; 569; 564
-gr-366: 600; 400
-gr-367: 585; 582; 581
-gr-368: 547; 546
-gr-369: 528; 525
-gr-370: 585; 528; 525
+gr-361: 610; 540
+gr-362: 556; 468
+gr-363: 750; 700
+gr-364: 514
+gr-365: 572; 569; 564; 300
+gr-366: 600; 400; 1788
+gr-367: 625; 585; 547
+gr-368: 610; 546
+gr-369: 546; 528; 525
+gr-370: 600; 500
 gr-371: 570; 530; 510; 490
 gr-372: 450
 gr-373: 540; 537
