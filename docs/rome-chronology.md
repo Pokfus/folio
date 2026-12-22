@@ -596,25 +596,25 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Praetorian Guard: double pay / first prefects / abolished | 27 BCE / 2 BCE / 312 CE | `rm-399` |
 | the aerarium militare founded | 6 CE | `rm-400` |
 | the Temple of Apollo Palatinus: vowed / dedicated / burned | 36 BCE / 9 October 28 BCE (the stone calendars' day) / 363 CE (Ammianus: the night before 19 March) | `rm-401` |
-| the Forum of Augustus: vowed / dedicated | 42 BCE (Suetonius's and Ovid's vow at Philippi; one modern view: invented later) / 2 BCE (the day disputed: 1 August from Dio, 12 May from Ovid) | `rm-402` |
+| the Forum of Augustus: vowed / dedicated | 42 BCE (Suetonius's and Ovid's vow at Philippi; one modern view: invented later) / 2 BCE (the day disputed: 1 August from Dio, 12 May from Ovid and the only day in the inscribed calendars) | `rm-402` |
 | the Ara Pacis: decreed / dedicated | 4 July 13 BCE / 30 January 9 BCE (the calendars' days) | `rm-403` |
 | the Mausoleum of Augustus: begun / first burial / Augustus laid there | 28 BCE / 23 BCE / 14 CE | `rm-404` |
-| the Augustus of Prima Porta: the bronze original / the marble / found | c. 20 BCE / 15 CE (one museum's date; the Vatican: early 1st century CE) / 1863 | `rm-405` |
-| the ludi saeculares: Augustan / Claudian / last / the Acta found | 31 May – 3 June 17 BCE / 47 CE / 248 CE / 20 September 1890 | `rm-406` |
+| the Augustus of Prima Porta: the bronze original / the marble / found | c. 20 BCE / 15 CE (one museum's date; the Vatican: early 1st century CE; one older view: under Claudius) / 1863 | `rm-405` |
+| the ludi saeculares: Augustan / Claudian / last / the Acta found | 31 May – 3 June 17 BCE / 47 CE (also Domitian 88 CE, Severus 204 CE) / 248 CE / 20 September 1890 | `rm-406` |
 | the marriage laws: lex Julia / lex Papia Poppaea | 18 BCE / 9 CE | `rm-407` |
 | Julia the Elder: born / exiled / died | 39 BCE / 2 BCE / 14 CE | `rm-408` |
 | the ward reform / the Vicus Sandaliarius altar / the fire duty ended | 7 BCE / 2 BCE / 6 CE | `rm-409` |
-| principes iuventutis: Gaius named / Lucius named / Lucius died / Gaius died | 5 BCE / 2 BCE / 2 CE / 4 CE | `rm-410` |
-| Livia: born / married Octavian / died / deified | 58 BCE / 17 January 38 BCE / 29 CE / 42 CE (one modern chronology; the Cambridge Ancient History: 41) | `rm-411` |
-| Agrippa Postumus: born / adopted / banished / killed | 12 BCE / 27 June 4 CE (Velleius; one modern account 26 June) / 7 CE / 14 CE | `rm-412` |
-| Drusus the Elder: born / campaigns / died | 38 BCE / 12 – 9 BCE / 9 BCE | `rm-413` |
-| the Teutoburg Forest / the dead buried | 9 CE (September a modern reconstruction) / 15 CE | `rm-414` |
-| Augustus consecrated | 17 September 14 CE (the Fasti Amiternini) | `rm-415` |
+| principes iuventutis: Gaius named / Lucius named / Lucius died / Gaius died | 5 BCE / 2 BCE / 2 CE / 4 CE; Nero named in 51 CE | `rm-410` |
+| Livia: born / married Octavian / died / deified | 58 BCE, or perhaps 59 BCE / 17 January 38 BCE / 29 CE / 42 CE (17 January; the older Cambridge Ancient History: 41) | `rm-411` |
+| Agrippa Postumus: born / adopted / banished / killed | 12 BCE / 26 June 4 CE (the usual modern date; 27 June in Velleius), as Tiberius's own adoption / 7 CE / 14 CE | `rm-412` |
+| Drusus the Elder: born / the Raetian War / campaigns / died | 38 BCE (14 January in one account, spring in another) / 15 BCE / 12 – 9 BCE / 9 BCE | `rm-413` |
+| the Teutoburg Forest / the dead buried | 9 CE (September only probable; the site disputed, Kalkriese often proposed) / 15 CE | `rm-414` |
+| Augustus consecrated | 17 September 14 CE (the Fasti Amiternini); his temple dedicated 30 August 37 CE | `rm-415` |
 | the Julio-Claudians / also dated / Nero died | 27 BCE – 68 CE / 31 BCE – 68 CE / 9 June 68 CE (a modern day) | `rm-416` |
 | Tiberius: born / reigned / died | 16 November 42 BCE / 14 – 37 CE / 16 March 37 CE (the Arval acts; Dio ten days later) | `rm-417` |
-| dies imperii: Vespasian's | 1 July 69 CE (Tacitus); Tiberius's disputed (17 September or early September 14 CE) | `rm-418` |
+| dies imperii: Vespasian's / Hadrian's | 1 July 69 CE (Tacitus) / 11 August 117 CE; Tiberius's disputed (17 September or early September 14 CE) | `rm-418` |
 | Germanicus: born / adopted / triumph / died | 24 May 15 BCE / 4 CE / 26 May 17 CE / 10 October 19 CE | `rm-419` |
-| the Pannonian mutiny / the eclipse | 14 CE / 27 September 14 CE (NASA's catalogue; Furneaux: 26 September) | `rm-420` |
+| the Pannonian mutiny / the eclipse | 14 CE / 27 September 14 CE, before dawn: the night of 26–27 September (NASA's catalogue) | `rm-420` |
 | Arminius: Varus defeated / Idistaviso / killed | 9 CE / 16 CE / 19 CE (the Cambridge Ancient History; Furneaux: 21 CE) | `rm-421` |
 | Gnaeus Piso: consul / legate of Syria / the Senate's decree | 7 BCE / 17 CE / 10 December 20 CE | `rm-422` |
 | Sejanus: prefect / consul / executed | 14 – 31 CE / 31 CE / 18 October 31 CE (the Cambridge Ancient History) | `rm-423` |
