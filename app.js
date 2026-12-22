@@ -876,7 +876,7 @@
     "wh-497": ["Palatine_Hill"], "wh-500": ["Greek_altar"],
     // wh-501 to 600 (docs/full-audits/wh-501-600.md)
     "wh-506": ["Siege_of_Jerusalem_(70_CE)", "State_of_Palestine"], "wh-507": ["Council", "Tripoli"], "wh-508": ["Sōhei", "Metacom", "Council"],
-    "wh-509": ["Chōnin"], "wh-510": ["Taste", "Skeleton"], "wh-511": ["Chōnin"], "wh-512": ["Council"], "wh-515": ["Nanning"], "wh-517": ["Chōnin"],
+    "wh-509": ["Chōnin"], "wh-510": ["Taste", "Skeleton"], "wh-511": ["Chōnin"], "wh-512": ["Council"], "wh-515": ["Nanning", "Council"], "wh-517": ["Chōnin"],
     "wh-518": ["Tide"], "wh-519": ["Chōnin", "Cell_(biology)"], "wh-524": ["Oiran"], "wh-525": ["Cell_(biology)", "Truth"], "wh-527": ["Chōnin"],
     "wh-528": ["Jin_dynasty_(266–420)"], "wh-531": ["Peregrinus_(Roman)"], "wh-534": ["Augustus"], "wh-537": ["Kamikaze"],
     "wh-545": ["Nu_(mythology)", "Council"], "wh-549": ["Princely_state"], "wh-550": ["Devi"], "wh-554": ["I_Ching"], "wh-555": ["Madurai"],
