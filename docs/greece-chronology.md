@@ -543,44 +543,44 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Datis and Artaphernes | Datis carries a sealed document from Sardis early in 494 BCE; the expedition 490 BCE; Artaphernes and Datis' sons in Xerxes' army 480 BCE | Schmitt, "Datis", Iranica; Rhodes 2013; Lendering, Livius (`gr-401`) |
-| Sack of Eretria | 490 BCE, after a 6-day siege; the captives settled at Ardericca afterwards | Schmitt, "Arderikka", Iranica; Lendering, Livius (`gr-402`) |
-| Marathon | late summer 490 BCE; the day is disputed (mid-August or mid-September), so the line gives the year only (Dec 2026: a "12 September" had crept back into `gr-403` and went again) | Rhodes 2013; Lendering, Livius (`gr-403`, `gr-405` – `gr-408`) |
-| Miltiades | archon 524/523 BCE; tried for tyranny 493/492 BCE; condemned after Paros and died 489 BCE | Lendering, Livius; Loomis's review of Lavelle (`gr-404`) |
-| Callimachus | polemarch and killed at Marathon, 490 BCE | Herodotus; Acropolis Museum; Harrison 1971 (`gr-405`) |
-| The Soros | raised 490 BCE; dug 1890 – 1891 CE | Petrovic 2013; Frazer 1898 (`gr-407`) |
-| Themistocles | born about 525 BCE (prose only, an estimate); archon 493/492 BCE; ostracised 471 BCE (Perrin's note to Plutarch: about 472 BCE); died at Magnesia 459 BCE | Lendering, Livius; Steinbock's review of Blösel (`gr-409`) |
-| Laurion strike and naval bill | 483/482 BCE, the archonship of Nicodemus | *Constitution of the Athenians* 22; Vaxevanopoulos et al. 2023; Lendering, Livius (`gr-410`, `gr-411`) |
-| Aristides | ostracised 483/482 BCE; recalled 480 BCE; at Plataea 479 BCE; died 467 BCE | Lendering, "Ostracism"; Perrin's notes to Plutarch; Nudell 2023 (`gr-412`, `gr-413`) |
-| Xerxes I | king 486 BCE; Babylonia revolts 484 BCE; invades Greece 480 BCE; murdered August 465 BCE | Lendering, Livius; Waerzeggers 2018; Ossendrijver 2018 (`gr-414`) |
-| Preparations for 480 | from 483 BCE (the Athos canal begun, the Hellespont bridged); the army crosses in spring 480 BCE; the invasion ends 479 BCE | Schmitt, "Greece i", Iranica; Herodotus 7.22, 7.37 (`gr-415` – `gr-417`) |
-| Hellenic League | formed 481 BCE; Athens breaks off the alliance 463 – 461 BCE | Schmitt; Loomis (`gr-418`) |
+| Datis and Artaphernes | the expedition 490 BCE; Artaphernes and two sons of Datis serve under Xerxes 480 BCE; Datis' mission of 494 BCE rests on one tablet read by Lewis; 600 triremes is a stock figure | Herodotus; Lewis 1997; Rhodes 2013 (`gr-401`) |
+| Sack of Eretria | 490 BCE, betrayed on the seventh day; the captives settled at Ardericca; Eretrians fight Xerxes 480 – 479 BCE, so the city was not wiped out | Herodotus; Saggini (`gr-402`) |
+| Marathon | 490 BCE, in August or September: the day is disputed, so no line gives one | Rhodes 2013; Krentz 2013 (`gr-403`, `gr-405` – `gr-408`) |
+| Miltiades | archon 524/523 BCE, as is generally assumed; tried for tyranny 493/492 BCE and acquitted; fined over Paros 489 BCE | Herodotus; Olson; Carawan 1987; Rhodes 2013 (`gr-404`) |
+| Callimachus | polemarch and killed at Marathon, 490 BCE | Herodotus; Harrison 1971; Lanzillo 2019 (`gr-405`) |
+| The Soros | raised 490 BCE after the battle; dug 1890 – 1891 CE; that it is the Athenians' mound is the usual view, not proved | Frazer 1898; Whitley 1994; Rhodes 2013 (`gr-407`) |
+| Themistocles | born c. 525 BCE, an estimate; archon 493/492 BCE; ostracised about 470 BCE (as `gr-314`), no year certain; died c. 459 BCE at Magnesia | Thucydides 1.135–138; Forrest 1960; Barbato (`gr-409`) |
+| Laurion strike and naval bill | the vote 483/482 BCE by the usual dating; the strike then or shortly before; 200 ships in Herodotus, 100 in other writers | *Constitution of the Athenians* 22; Flament 2013; Davis et al. (`gr-410`, `gr-411`) |
+| Aristides | ostracised about 483/482 BCE; recalled 480 BCE; at Plataea 479 BCE; fixed the payments 478/477 BCE; died c. 467 BCE by Nepos' reckoning | *Constitution of the Athenians* 22–23; Nepos, *Aristides* 3; Figueira 1987 (`gr-412`, `gr-413`) |
+| Xerxes I | king 486 BCE; Babylonia revolts 484 BCE; invades Greece 480 BCE; murdered August 465 BCE, the killer disputed | Waerzeggers 2018; Ossendrijver 2018; Wijnsma 2019 (`gr-414`) |
+| Preparations for 480 | the Athos canal from c. 483 BCE, about 3 years beforehand; the crossing 480 BCE; the war in Greece 480 – 479 BCE | Herodotus 7.22, 7.37, 7.56; Jones et al.; Kulesza 2022 (`gr-415` – `gr-417`) |
+| Hellenic League | formed 481 BCE, in the autumn; Athens left 463 – 461 BCE, after Ithome | Kulesza 2022; Thucydides 1.102; Loomis (`gr-418`) |
 | Congress at the Isthmus | autumn 481 BCE; meeting again in spring 480 BCE | Kulesza 2022; Smith (`gr-419`) |
-| Wooden wall oracle | 481 BCE, or spring 480 BCE (two rows) | Evans, by Giangiulio's review (`gr-420`) |
-| Tempe expedition | 480 BCE (May, in Kulesza) | Kulesza 2022; Herodotus (`gr-421`) |
-| Thermopylae and Artemisium | 480 BCE; the days are disputed (12 – 14 August, or September), so the lines give the year only | Kulesza 2022; Lendering, Livius; Schmitt (`gr-422`, `gr-424` – `gr-426`) |
-| Leonidas I | king c. 490 – 480 BCE (the Suda On Line's editors; Livius gives 488 – 480 BCE); killed 480 BCE | Suda On Line; Herodotus (`gr-423`) |
-| Thespians | at the pass 480 BCE; survivors at Plataea 479 BCE | Herodotus; Lendering, Livius (`gr-425`) |
-| Evacuation of Athens; sack of the Acropolis | 480 BCE; the Acropolis stormed in September 480 BCE | Herodotus; Rous's review of Garland (`gr-427`, `gr-429`) |
-| Troezen decree | claims to be of 480 BCE (autumn 481 BCE, if genuine); the stone c. 300 BCE, or the 3rd century BCE | Lendering, Livius; Cristofani (`gr-428`) |
-| Salamis | late September 480 BCE | Tuplin, "Salamis", Iranica (`gr-430`) |
+| Wooden wall oracle | 481 BCE or spring 480 BCE; disputed, and one row says so | Giangiulio's review of Evans (`gr-420`) |
+| Tempe expedition | 480 BCE, perhaps in May | Kulesza 2022; Herodotus; Robertson 1976 (`gr-421`) |
+| Thermopylae and Artemisium | 480 BCE, in August or September, on 3 days running; the days are disputed, so no line gives one | Kulesza 2022; Forisek 2023; Grundy 1901 (`gr-422`, `gr-424` – `gr-426`) |
+| Leonidas I | king c. 490 – 480 BCE; birth unknown; killed 480 BCE | Suda On Line; Herodotus (`gr-423`) |
+| Thespians | 700 at the pass 480 BCE, who stayed and died; about 1,800 at Plataea 479 BCE | Herodotus (`gr-425`) |
+| Evacuation of Athens; sack of the Acropolis | 480 BCE: the move after Artemisium by Herodotus, begun earlier on another view; the Acropolis taken probably in September; Mardonius destroys the rest 479 BCE | Herodotus; Shear 1993; Rous's review of Garland (`gr-427`, `gr-429`) |
+| Troezen decree | claims to be of 480 BCE, before Artemisium; the stone c. 300 – 250 BCE by its lettering; published 1960 CE; most scholars now judge it a forgery | Jameson 1960, 1962; Johansson 2001 (`gr-428`) |
+| Salamis | 480 BCE, in late September | Shear 1993 (`gr-430`) |
 
 ## The Persian Wars, Salamis to the aftermath (confirmed by B46–B47, `gr-431` – `gr-450`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Eurybiades | admiral 480 BCE; replaced by Leotychidas in spring 479 BCE | Kulesza 2022 (`gr-431`) |
-| Artemisia I | at Salamis 480 BCE; her later years unknown | Schmitt, Iranica (`gr-432`) |
-| Persian retreat | 480 BCE, a few days after Salamis | Herodotus 8.113; Schmitt (`gr-433`) |
-| Mardonius in Greece | wintered in Thessaly 480/479 BCE; Athens retaken 479 BCE, 10 months after Xerxes took it | Schmitt, "Mardonius", Iranica; Kulesza 2022; Herodotus 9.3 (`gr-434`) |
-| Plataea | summer 479 BCE; the Oath of Plataea stele about 350 – 325 BCE | Maher's review of Cartledge; Kulesza 2022 (`gr-435`) |
-| Pausanias the regent | regent from 480 BCE; recalled 477 BCE; died probably about 471 BCE (dates from 474 to 466 BCE also proposed) | Lendering, Livius; Kulesza 2022 (`gr-436`) |
-| Mycale | 479 BCE; whether on the same day as Plataea is doubted | Herodotus; Lendering, Livius (`gr-437`) |
-| Serpent Column | dedicated 479 BCE; its gold taken by the Phocians 356 BCE; moved to Constantinople in the 4th century CE; heads lost 1700 CE | Herodotus 9.81; Bassett's review of Stephenson (`gr-438`) |
-| Herodotus | born 484 BCE (Gellius); went to Thurii 444 – 443 BCE; still writing 430/429 BCE; died before 413 BCE; the *Histories* published in the 420s BCE | Godley; Lendering, Livius; Rollinger, Iranica (`gr-439`, `gr-440`) |
-| Aeschylus' *Persians* | produced 472 BCE, with Pericles as choregos | the play's ancient summary, via Hammond 1988 (`gr-441`) |
-| Medism | Darius' heralds 491 BCE; Thebes besieged and punished 479 BCE | Schmitt, Iranica; Herodotus (`gr-442`) |
-| War epigrams | no line: a genre; the Agora fragments found 1932 CE, the Corinthian stone on Salamis 1895 CE | West 1970; Boegehold 1965 (`gr-443`) |
+| Eurybiades | commander 480 BCE; replaced by Leotychidas by spring 479 BCE; birth and death unknown | Herodotus; Kulesza 2022 (`gr-431`) |
+| Artemisia I | at Salamis 480 BCE; birth and death unknown | Herodotus (`gr-432`) |
+| Persian retreat | 480 BCE, a few days after Salamis; 45 days from Thessaly to the Hellespont | Herodotus 8.113–115; How and Wells 1912 (`gr-433`) |
+| Mardonius in Greece | wintered in Thessaly 480/479 BCE; Athens retaken summer 479 BCE, 10 months after Xerxes took it; killed at Plataea 479 BCE | Herodotus 9.3; Kulesza 2022 (`gr-434`) |
+| Plataea | August or September 479 BCE, the day disputed; the date of the Eleutheria is disputed too (5th, 4th or 3rd century BCE) | How and Wells 1912; Maher's review of Cartledge; Sakeshima 2024 (`gr-435`) |
+| Pausanias the regent | regent from c. 480 BCE; takes Byzantium 478 BCE; died c. 471 BCE, or somewhere in 474 – 466 BCE | Thucydides 1.94–134; Kulesza 2022 (`gr-436`) |
+| Mycale | 479 BCE; the same day as Plataea by Herodotus only | Herodotus; Evans; Vanotti's review (`gr-437`) |
+| Serpent Column | set up 479 or 478 BCE; its gold taken 356 BCE or later; moved to Constantinople in the 4th century CE; heads lost 1700 CE | Herodotus 9.81; Bassett's review of Stephenson (`gr-438`) |
+| Herodotus | born c. 484 BCE, an ancient estimate; to Thurii 444 – 443 BCE, or later; still writing 430/429 BCE; death year unknown, usually put before 413 BCE; the *Histories* published in the 420s BCE by most accounts | Gellius; Flower and Marincola 2002 (`gr-439`, `gr-440`) |
+| Aeschylus' *Persians* | staged 472 BCE, with Pericles as choregos | Prickard 1879; Hall 2007; Starkey's review (`gr-441`) |
+| Medism | Aegina accused 491 BCE; Thebes besieged 479 BCE | Herodotus; Rung 2005 (`gr-442`) |
+| Epigram | about 900 on stone 800 – 300 BCE; a genre, so undated | Mackail 1890; Baumbach et al. 2010 (`gr-443`) |
 | Themistoclean Wall | built 479/478 BCE | Thucydides 1.89 – 93; Ridgway's and Bäbler's reviews (`gr-444`) |
 | Piraeus wall | begun 493/492 BCE (Themistocles' archonship); 477 BCE in Diodorus; pulled down 404 BCE; razed by Sulla 87 – 86 BCE | Thucydides 1.93; Frazer; Buckler (`gr-445`) |
 | Himera; the Carthaginian invasion | 480 BCE | Lendering, Livius; Sorg; Barletta (`gr-446`, `gr-448`) |
@@ -1784,7 +1784,7 @@ gr-398: 511; 508; 476
 gr-399: 492
 gr-400: 507; 491; 493
 gr-401: 490; 480
-gr-402: 490
+gr-402: 490; 480; 479
 gr-403: 490
 gr-404: 524; 523; 493; 492; 490; 489
 gr-405: 490
@@ -1792,15 +1792,15 @@ gr-406: 490
 gr-407: 490; 1890; 1891
 gr-408: 490
 gr-409: 525; 493; 492; 480; 459
-gr-410: 483
-gr-411: 483
-gr-412: 483; 482; 479; 467
-gr-413: 483; 480
+gr-410: 483; 482
+gr-411: 483; 482
+gr-412: 483; 482; 480; 479; 478; 477; 467
+gr-413: 483; 482; 480
 gr-414: 486; 484; 480; 465
 gr-415: 480
 gr-416: 483; 480
 gr-417: 483; 480; 479
-gr-418: 481; 479; 463; 461
+gr-418: 481; 480; 479; 463; 461
 gr-419: 481; 480
 gr-420: 481; 480
 gr-421: 480
@@ -1809,24 +1809,24 @@ gr-423: 490; 480
 gr-424: 480
 gr-425: 480; 479
 gr-426: 480
-gr-427: 480
-gr-428: 480; 300
-gr-429: 480
+gr-427: 480; 479
+gr-428: 480; 300; 250; 1960
+gr-429: 480; 479
 gr-430: 480
 gr-431: 480; 479
 gr-432: 480
 gr-433: 480
 gr-434: 480; 479
 gr-435: 479
-gr-436: 480; 479; 471
+gr-436: 480; 479; 478; 471; 474; 466
 gr-437: 479
-gr-438: 479; 356; 1700
+gr-438: 479; 478; 356; 1700
 gr-439: 479
 gr-440: 484; 444; 443; 430; 429; 413
 gr-441: 472
 gr-442: 491; 479
 gr-444: 479
-gr-445: 493; 404; 87; 86
+gr-445: 493; 404; 394
 gr-446: 480
 gr-447: 491; 485; 480; 478
 gr-448: 480
