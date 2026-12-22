@@ -568,9 +568,11 @@ Filled batch by batch, from the source each row names.
 | Kilwa Kisiwani: first settled / first coral building and coins / Ibn Battuta / Portuguese sack | c. 800 – 900 / c. 980 – 1000 / 1331 / 1505 CE | Horton et al.; Mayr (`wh-578`) |
 | Great Zimbabwe: occupied / walls begun / height | c. 1000 – 1800 / c. 1200 / c. 1300 – 1500 CE | Chirikure et al. (`wh-579`) |
 | Kingdom of Kongo: founding / Portuguese come / king becomes Catholic / Afonso I / Mbwila | c. 1350 – 1400 / 1483 / 1491 / 1506 – 1543 / 1665 CE | Thornton; Royal Museum for Central Africa (`wh-580`) |
-| Zagwe dynasty: ruled (Piovanelli) | c. 1137 – 1270 CE (Derat: from the 11th century; Muehlbauer: 12th) | Piovanelli; Derat; Muehlbauer (`wh-581`) |
-| Lalibela: occupied from / UNESCO listing | c. 900 – 1000 CE / 1978 | Bosc-Tiessé et al.; UNESCO (`wh-582`; `wh-583`, `wh-584` are `undatable`) |
-| Makuria: royal tombs / baqt / throne hall a mosque | c. 450 – 550 / 651 – 652 / 29 May 1317 CE | Then-Obłuska; Khan (`wh-585`; `wh-586` and `wh-587` are `undatable`) |
+| Zagwe dynasty: began / Lalibela attested / overthrown | c. 1000 – 1137 (unknown) / c. 1204, 1225 / 1270 CE | Derat 2010; Piovanelli (`wh-581`) |
+| Lalibela: people at the site / king attested / main work | by the 10th or 11th century / c. 1204, 1225 / c. 1200 – 1300 CE | Derat 2010; CNRS News; Muehlbauer 2020 (`wh-582`) |
+| Griot: Ibn Battuta’s account / word first printed (undatable craft) | 1350s / 1637 CE | Hale 1997; Gibb and Beckingham (`wh-583`) |
+| Ajami: Swahili manuscript / Sokoto poems (undatable practice) | 1652 / c. 1800 CE | Samsom 2014; Bobboyi 2008 (`wh-584`) |
+| Makuria: attack on Dongola / vassal of Egypt / throne hall a mosque / court leaves Dongola | 651 or 652 / 1276 / 29 May 1317 / c. 1365 CE | Jakobielski; Kropáček (*General History of Africa* III, IV) (`wh-585`) |
 | the Xiongnu: empire founded / split / the northern Xiongnu defeated | 209 BCE / 48 CE / 89 – 91 CE | de Crespigny (`wh-588`) |
 | Huns: reached Europe / Nedao | c. 370 – 376 / 454 CE | Gnecchi-Ruscone et al.; Maenchen-Helfen (`wh-589`) |
 | Attila: joint rule began / Bleda killed / Gaul / died | c. 434 – 439 / 445 / 451 / 453 CE | Maenchen-Helfen (`wh-590`) |
@@ -1479,11 +1481,11 @@ wh-577: 600; 700; 1000; 1100; 1698
 wh-578: 800; 900; 980; 1000; 1331; 1505
 wh-579: 1000; 1200; 1300; 1500; 252
 wh-580: 1350; 1400; 1483; 1506; 1543; 1665
-wh-583: 1300; 1352; 1353; 1790
-wh-584: 1000; 1100; 1500; 1600; 1652
-wh-581: 1137; 1270
-wh-585: 450; 550; 651; 652; 1317
-wh-582: 900; 1000; 1200; 1300; 1978
+wh-583: 1350; 1637
+wh-584: 1652; 1800
+wh-581: 1000; 1137; 1204; 1225; 1270
+wh-585: 651; 652; 1276; 1317; 1365
+wh-582: 1204; 1225
 wh-586: 2500; 2000; 1954; 1963
 wh-587: 3500; 3000; 1200
 wh-589: 370; 376; 454; 469
