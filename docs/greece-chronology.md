@@ -664,14 +664,14 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Prophasis | no line: a word, not an event; its sense in Thucydides 1.23 is debated | LSJ s.v. πρόφασις; Noonan 1992; Heath 1986 (`gr-523`) |
 | Epidamnus | founded 627 BCE in Jerome’s version of Eusebius (“late 7th century BCE” is the safe form; 626/625 in others); besieged and taken by Corcyra 435 BCE (Diodorus files the affair under 439/438 – 438/437 BCE) | Davis et al. 2003; Castiglioni 2018; Oldfather’s note to Diodorus 12.30 (`gr-524`) |
 | Battle of Sybota | 433 BCE, perhaps in August; Diodorus files it under 436/435 BCE | IG I³ 364 (payments of 433/432 BCE); Parmeggiani 2016 (`gr-525`) |
-| Potidaea | founded about 600 BCE; revolted 432 BCE; surrendered in the winter of 430/429 BCE; taken by Philip II 356 BCE (Diodorus files the revolt under 435/434 BCE) | Alexander, Princeton Encyclopedia; Attic Inscriptions Online, IG I³ 1179; Hoffmann 1975 (`gr-526`) |
+| Potidaea | founded under Periander (no year given; “c. 600 BCE” only in a source that can no longer be opened); Persian siege winter 480/479 BCE; revolt 432 BCE; surrender winter 430/429 BCE; taken by Philip II 356 BCE | Coupar 2000; Herodotus 8.129; Thucydides 1.56–66, 2.70; Blamire 2001; note to Plutarch, Alexander 3 (`gr-526`) |
 | Megarian Decree | in force by summer 432 BCE, date of the vote unknown (views: 439, c. 434/433, shortly before 432 BCE); repeal refused 432/431 BCE; Megara’s defection 446 BCE | Thuc. 1.67, 1.114, 1.139–144; Stadter 1984; McDonald 1994 (`gr-527`) |
 | Spartan ultimatum | embassies between the allies’ vote for war (autumn 432 BCE) and the invasion of Attica (431 BCE); three demands, in Thucydides’ order | Thuc. 1.125–128, 1.139–145; Kulesza 2022, 223–225; Parmeggiani 2018 (`gr-528`) |
 | Archidamian War | 431–421 BCE; years only; five invasions of Attica 431–425 (none in 429 or 426); plague from 430; truce for one year 423; Peace of Nicias, spring 421 | Thucydides 2.2, 4.117, 5.20; Thorne 2001; Kulesza 2022 (`gr-529`) |
-| Archidamus II | reigned 469 – 427 BCE (perhaps from 475 BCE; death 426 BCE in Oldfather's note to Diodorus); the earthquake 464 BCE; invasions 431, 430 and 428 BCE; Plataea 429 BCE | Kulesza 2022; Lendering, Livius; Oldfather's note (`gr-530`) |
+| Archidamus II | reigned 469 – 427 BCE by the usual reckoning (Diodorus files the accession under 476 BCE with a reign of 42 years; death 426 BCE in Oldfather’s note); spoke against immediate war 432 BCE; invasions 431, 430 and 428 BCE; Plataea 429 BCE | Kulesza 2022; Bruzzone 2021; Diodorus 11.48, 12.35 with notes; Thucydides (`gr-530`) |
 | Periclean strategy | no line of its own; first tested by the invasion of 431 BCE; the figures 600 talents a year, 6,000 in reserve and 300 triremes are Thucydides’ | Thucydides 1.143–144, 2.13; Blamire 2001; Platias 1998 (`gr-531`) |
 | Acharnae | the first invasion camped there in midsummer 431 BCE; the Thirty's army camped near it 404 – 403 BCE | Thucydides 2.19–20; Trevett's review; Eliot, Princeton Encyclopedia (`gr-532`) |
-| Plague of Athens | broke out 430 BCE; returned 427/426 BCE | Thucydides 2.47, 3.87; Lendering, Livius; Kulesza 2022 (`gr-533`) |
+| Plague of Athens | broke out 430 BCE, lasted two years; returned in the winter of 427/426 BCE for at least a year; disease unknown | Thucydides 2.47, 3.87; Littman 2009; Papagrigorakis 2006 against Shapiro 2006 (`gr-533`) |
 | Pericles’ last year | fined 430 BCE and soon elected general again; died in the autumn of 429 BCE, 2 years and 6 months into the war | Thucydides 2.65; Perrin’s notes on *Pericles* 34, 37–38 (`gr-534`) |
 | Cleon | the Mytilene decree 427 BCE; Sphacteria 425 BCE; the *Knights* 424 BCE; killed at Amphipolis 422 BCE | Lendering, Livius; Thucydides (`gr-535`) |
 | Revolt of Mytilene; the debate | revolt 428 BCE; surrender and the debate 427 BCE (the spear butt from Lesbos 428/427 BCE) | Thucydides 3.2–50; Princeton Encyclopedia; Ostwald 1979; Attic Inscriptions Online (`gr-536`, `gr-537`) |
@@ -694,8 +694,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Battle of the Great Harbour | 413 BCE | Thucydides 7.59–71; Diodorus 13 (`gr-558`) |
 | Demosthenes the general | first named in command 426 BCE; Pylos 425 BCE; Megara and Delium 424 BCE; to Sicily and put to death 413 BCE | Thucydides; Lendering, Livius (`gr-559`) |
 | Assinarus | the army destroyed 413 BCE; the Asinaria kept on 27 Carneius | Thucydides 7.78–87; Plutarch, *Nicias* 28 (`gr-560`) |
-| Decelean War | 413 – 404 BCE; the fort at Decelea held to the end; Chios and Miletus revolted 412 BCE | Lendering, Livius; Kulesza 2022; Thucydides 7.19, 8 (`gr-561`) |
-| Epiteichismos | no line: a method (Pylos from 425 BCE and Decelea 413 – 404 BCE in prose) | Thucydides; Lendering, Livius (`gr-562`) |
+| Decelean War | 413–404 BCE; Decelea fortified in spring 413; revolts of Chios and Miletus 412; the Four Hundred 411; Cyzicus 410; Arginusae 406; Aegospotami 405; surrender in spring 404 (no exact day); dates of 410–406 disputed | Thucydides 7.19, 8; Xenophon, Hellenica 1–2; Kulesza 2022; Behrwald 1999 (`gr-561`) |
+| Epiteichismos | no date of its own; Atalante 431 BCE; Pylos 425; Decelea spring 413; the speeches set in 432 may reflect later events | Thucydides 1.122, 1.142, 4.3–41, 7.19; Westlake 1983; de Wet 1969 (`gr-562`) |
 | Amorges | took Iasus 413 BCE; captured 412 BCE (winter 412/411 BCE in Lendering's order); Pissuthnes' fall about 415 BCE (about 413 BCE in Schmitt) | Thucydides 8.28; Lendering, Livius; Shahbazi, Iranica (`gr-563`) |
 | Tissaphernes | satrap at Sardis from about 413 BCE; the first treaty with Sparta 412 BCE; Cunaxa 401 BCE; executed 395 BCE | Schmitt, Iranica; Thucydides 8.18 (`gr-564`) |
 | Pharnabazus | satrap at Dascylium from at least 413 BCE to 388/387 BCE; Cnidus 394 BCE | Weiskopf, Iranica; Xenophon (`gr-565`) |
@@ -1906,11 +1906,11 @@ gr-521: 431; 421; 413
 gr-522: 460; 424; 411; 404
 gr-524: 627; 435
 gr-525: 433
-gr-526: 600; 432; 430
+gr-526: 480; 432; 430; 356
 gr-527: 446; 432; 431
 gr-528: 432; 431
 gr-529: 431; 430; 423
-gr-530: 469; 427; 431; 426
+gr-530: 469; 431; 427
 gr-531: 431
 gr-532: 431; 404; 403
 gr-533: 430; 427
@@ -1941,7 +1941,8 @@ gr-557: 414; 413
 gr-558: 413
 gr-559: 426; 425; 413
 gr-560: 413
-gr-561: 413; 404
+gr-561: 413; 412; 405
+gr-562: 425; 413
 gr-563: 413; 412
 gr-564: 413; 412; 401; 395
 gr-565: 413; 387; 394
