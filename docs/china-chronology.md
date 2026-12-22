@@ -445,10 +445,10 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | Shang Yang's reforms: court debate / first / second decrees | 359 BCE / usually 356 BCE / 350 BCE | `cnh-169` |
 | Qin after Shang Yang / royal title / Shu taken | 338 – 221 BCE / 325 BCE / 316 BCE | `cnh-170` |
 | Li Kui / Shang Yang | fl. c. 400 BCE (c. 455 – 395 or 391 are estimates) / born c. 390 (estimate), Lord of Shang 340, killed 338 BCE | `cnh-166`, `cnh-168` |
-| Warring States warfare / cavalry adopted in Zhao | c. 475 – 221 BCE / 307 BCE | `cnh-171` |
-| the crossbow: first known / common / massed at Maling | c. 500 – 400 BCE / c. 400 – 300 BCE / 341 BCE | `cnh-172` |
-| mass infantry: Wu and Yue / in use / Yique and Changping | 506 – 476 BCE / 453 – 221 BCE / 293 BCE, 260 BCE | `cnh-173` |
-| iron: oldest casting / wide use | c. 500 BCE / c. 400 – 300 BCE | `cnh-175` |
+| Warring States warfare | c. 475 (or 453) – 221 BCE; cavalry is older than Zhao's dress order of 307 BCE | `cnh-171` |
+| the crossbow: oldest trigger dug up / the Shiji's massed crossbows at Maling | c. 600 – 500 BCE (Qufu) / 341 BCE | `cnh-172` |
+| mass infantry: Wu and Yue / in use / Changping | 506 – 476 BCE / 453 – 221 BCE / 260 BCE | `cnh-173` |
+| iron: oldest castings / annealing | c. 900 – 700 BCE (two scraps, perhaps accidental) / by c. 500 – 400 BCE | Han and Chen 2013 (`cnh-175`) |
 | coinage: the Guanzhuang mint / round coins / Qin's ban liang / after conquest | c. 640 – 550 BCE / from about 350 BCE / 336 BCE / 221 BCE | Zhao et al. 2021 (`cnh-176`) |
 | cities: the period / Han takes Zheng's capital / Linzi sacked | 453 – 221 BCE / 375 BCE / 284 BCE | `cnh-177` |
 | the alliances: joint attacks on Qin / unification (the league of 333 BCE is only the Shiji's story of Su Qin) | 318, 296 and 287 BCE / 221 BCE | Pines 2020 (`cnh-178`) |
@@ -1272,7 +1272,7 @@ cnh-159: 496; 465; 473
 cnh-166: 400
 cnh-167: 445; 396; 424; 387; 406; 403
 cnh-168: 390; 359; 340; 338
-cnh-174: 325; 299; 307; 295
+cnh-174: 325; 299; 307; 296; 295
 cnh-182: 332; 280; 258
 cnh-186: 332; 314; 295
 cnh-189: 227
@@ -1507,10 +1507,10 @@ cnh-164: 403; 386; 230; 221
 cnh-165: 445; 396; 403; 356; 341
 cnh-169: 356; 350
 cnh-170: 338; 221; 325; 316
-cnh-171: 475; 221; 453; 307
-cnh-172: 500; 400; 300; 341
-cnh-173: 506; 476; 453; 221; 293; 260
-cnh-175: 500; 400; 300
+cnh-171: 475; 453; 221
+cnh-172: 600; 500; 341
+cnh-173: 453; 221; 260
+cnh-175: 900; 700; 500; 400
 cnh-176: 640; 550; 336; 221
 cnh-177: 453; 221; 284
 cnh-178: 318; 296; 287; 221
