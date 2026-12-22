@@ -591,13 +591,6 @@ only; ages, days and months left out), and are not rows of this table.
 
 | event | the collection says | source |
 |---|---|---|
-| the Wen Xuan compiled / Li Shan's commentary | c. 520 – 531 CE / 658 CE | `cnh-342` |
-| the Sui / reunification | 581 – 618 CE / 589 CE | `cnh-343` |
-| the Sui conquest of Chen / Jiankang taken | 588 – 589 CE / 589 CE | `cnh-345` |
-| the Kaihuang Code issued | 581 CE | `cnh-346` |
-| the Three Departments set up / recast | 581 CE / 607 CE | `cnh-347` |
-| the jinshi founded (Giles) / the examinations ended | 606 CE / 1905 | `cnh-348` |
-| the Grand Canal: the first cut / the main works / the northern rebuild (Theobald) / World Heritage | 587 CE / 605 – 610 CE / 1283 – 1291 / 2014 | `cnh-350` |
 | the Goguryeo–Sui War / the great invasion | 598 – 614 CE / 612 CE | `cnh-351` |
 | the Sui walls: the Lingwu wall / the great levy / the further levy | 585 CE / 607 CE / 608 CE | Mailla; the *Sui shu* (`cnh-352`) |
 | the Wagang army | 617 – 618 CE | `cnh-353` |
@@ -675,6 +668,27 @@ only; ages, days and months left out), and are not rows of this table.
 | the Hou Jing rebellion: began / Jiankang fell / the Han title / ended | 27 September 548 CE / 24 April 549 CE / the 11th month of 551, about New Year 552 CE / 552 CE | Strange 2008, 207, 256; Theobald; the *Zizhi tongjian*'s day converted (`cnh-328`) |
 | the Chen: founded / its founder's death / fell | 16 November 557 CE / 559 CE / 589 CE | Strange 2008, 207; Theobald; the *Chen shu* 6 (`cnh-329`) |
 | the Northern Wei: founded / the emperor's title / the north united / the capital moved / split | 386 CE / 24 January 399 CE / 439 CE / 493 – 495 CE / 534 CE | Liu 2018, 37–40, 61; Theobald (`cnh-330`) |
+| Shen Yue: born / <i>Book of Song</i> ordered / presented / died | 441 / 487 / early 488 (Yongming 6, second month) / 513 CE | Wu 2022, 11; Liu 2018, 105; Songshu 100; Liangshu 13 (`cnh-341`) |
+| <i>Wen Xuan</i>: compiled / Li Shan’s commentary | c. 520 – 531 CE, probably the middle 520s / 658 CE | LoC; Jeong 2019, 1; Cheang 2014, 317–21; Theobald (`cnh-342`) |
+| Sui dynasty: ruled / reunited China / history completed | 581 – 618 CE / 589 CE / 636 CE | McGeary; Theobald; Wright 1979 (`cnh-343`) |
+| Emperor Wen of Sui: born / reigned / Chen conquered | 541 (at Tongzhou, not Chang’an) / 581 – 604 CE / 589 CE | Wei 2023, 164; Theobald; Suishu 2 (`cnh-344`) |
+| the Sui conquest of Chen / Later Liang taken / Jiankang taken and levelled | 588 – 589 CE / 587 CE / 589 CE | Suishu 2; McGeary; Holcombe 2017; Theobald (`cnh-345`) |
+| the Kaihuang Code issued | 581 CE | Sui shu 1, 25; Johnson 24 (`cnh-346`) |
+| the Kaihuang Code revised to 500 articles | 583 CE (third year of Kaihuang; month not given) | Sui shu 25 (`cnh-346`) |
+| the Sui central departments set up | from 581 CE | Sui shu 28 (`cnh-347`) |
+| ministries divided between two vice directors; revenue ministry renamed | 583 CE | Sui shu 28; Enomoto 7 (`cnh-347`) |
+| the jinshi examination introduced | 605–607 CE, disputed; some date the system from 622 | Wang and Yang sec. 2.2.4 (`cnh-348`) |
+| the examinations abolished | 1905 | Theobald; O’Sullivan and Cheng (`cnh-348`) |
+| the mingjing abolished | 1071 | Theobald, examination (`cnh-348`) |
+| Emperor Yang born / reigned / killed | 569 / 604–618 / 618 CE | Xiong 9; Yang 3; Sui shu 4 (`cnh-349`) |
+| Yang Guang made heir | 600 CE, eleventh month (Xiong 25), so probably December | Xiong 25 (`cnh-349`) |
+| Emperor Yang leaves for Jiangdu | 616 CE | Sui shu 4 (`cnh-349`) |
+| his tomb found at Yangzhou | March 2013 | Li et al. (`cnh-349`) |
+| the Han Canal dug | 486 BCE | Theobald, yunhe (`cnh-350`) |
+| the Shanyang Canal | 587 CE | Theobald, yunhe (`cnh-350`) |
+| the Tongji, Yongji and Jiangnan canals | 605 / 608 / by 610 CE | Sui shu 3; Lee (`cnh-350`) |
+| the Yuan route Beijing–Hangzhou | 1283–1293 (Tonghui Canal 1291) | Huang et al.; Theobald (`cnh-350`) |
+| World Heritage | 2014 | UNESCO (`cnh-350`) |
 
 ## Five Dynasties to the Yuan (the fifth hundred)
 
@@ -1985,4 +1999,14 @@ cnh-327: 464; 502; 549
 cnh-328: 548; 549; 552
 cnh-329: 557; 589
 cnh-330: 386; 439; 534
+cnh-341: 441; 488; 513
+cnh-342: 658
+cnh-343: 589
+cnh-344: 541; 589
+cnh-345: 589
+cnh-346: 581; 583
+cnh-347: 581; 583
+cnh-348: 1905
+cnh-349: 569; 618
+cnh-350: 486
 ```
