@@ -542,10 +542,10 @@ Filled batch by batch, from the source each row names.
 | Chola dynasty: Rajaraja I / Kadaram raid / Tanjore record | 985 / c. 1025 / 1030 – 1031 CE | Venkayya; Tran and Nguyen (`wh-547`) |
 | Delhi Sultanate: sultanate / Iltutmish / Alauddin Khalji / Timur | 1206 – 1526 / 1211 – 1236 / 1296 – 1316 / 1398 – 1399 CE | Hambly (`wh-548`) |
 | Vijayanagara Empire: founded (traditional) / Talikota | c. 1336 / 1565 CE | Sewell; Piotter (`wh-549`; `wh-550` is `undatable`) |
-| Islam in India: Sind / second Tarain | 711 – 713 / 1192 CE | Lapidus; Datta (`wh-551`) |
-| Indo-Islamic architecture: mosque dated / Alai Darwaza | 1191 – 1196 / 1310 – 1311 CE (sources differ) | Khan and Bila (`wh-552`; `wh-553` is `undatable`) |
-| Srivijaya: earliest stones / Chola raid | 682 – 686 / 1025 CE | Alnoza; Kulke (`wh-554`) |
-| Majapahit: founded / once read as end | c. 1293 / 1478 CE | Hall; Tjahjono (`wh-555`) |
+| Islam in India: Sind / second Tarain / Delhi independent / Muinuddin Chishti dies | 711 – 713 / 1192 / 1206 / 1236 CE | Lapidus; Haig; Jackson; Nath (`wh-551`) |
+| Indo-Islamic architecture: Delhi mosque begun / Alai Darwaza / Taj Mahal begun | 1190s / 1310 or 1311 / 1632 CE | Agarwal; Fergusson; Kapadia (`wh-552`; `wh-553` is `undatable`) |
+| Srivijaya: Yijing / earliest stones / Chola raid | 671 / 680s (682 or 683 – 686) / 1025 CE | Takakusu; Manguin; Kulke (`wh-554`) |
+| Majapahit: founded / Hayam Wuruk / Demak’s attack | 1293 / 1350 / 1519 CE (1478 once read as the end; others give c. 1527) | Hall; Gomperts; Tjahjono (`wh-555`) |
 | Khmer Empire: reported start / Jayavarman VII / conventional end | 802 / 1181 – 1218 / 1431 CE | Carter (`wh-556`) |
 | Angkor Wat: built / pilgrim texts | c. 1113 – 1150 / 1541 – 1747 CE | Univ. of Chicago DSAL; Carter (`wh-557`) |
 | Pagan Kingdom: usual dates / Thaton / king flees | 1044 – 1287 / 1057 / 1284 CE | Mezzino; Quaritch Wales (`wh-558`) |
@@ -1448,10 +1448,10 @@ wh-547: 900; 985; 1025; 1250; 1300
 wh-548: 1206; 1296; 1316; 1398; 1399; 1526
 wh-549: 1336; 1509; 1529; 1565
 wh-550: 200; 1469; 1539
-wh-551: 711; 713; 999; 1030; 1192; 1206
-wh-552: 1191; 1196; 1310; 1311; 1632; 72.5
-wh-553: 300; 400; 1000; 1200; 1400
-wh-554: 671; 682; 686; 1025
+wh-551: 711; 713; 1192; 1206; 1236
+wh-552: 1190; 1310; 1311; 1632; 72.5
+wh-553: 826; 1400
+wh-554: 671; 680; 1025
 wh-555: 1293; 1350; 1519
 wh-556: 802; 1181; 1218; 1431
 wh-557: 1113; 1150
