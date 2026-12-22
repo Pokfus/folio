@@ -889,6 +889,20 @@
     "us-375": ["New_York_City"], "us-376": ["Council", "Republican_Party_(United_States)"], "us-377": ["New_York_City"], "us-378": ["New_York_City"], "us-379": ["Clay"],
     "us-381": ["New_York_City"], "us-387": ["New_York_City"], "us-389": ["Greek_altar"], "us-391": ["Providence"], "us-395": ["New_York_City", "Carthage"],
     "us-396": ["Council"], "us-397": ["Austin", "Houston", "Kos"], "us-398": ["Kos"], "us-399": ["Houston"],
+    "us-402": ["San_Juan"], "us-404": ["Castle"], "us-408": ["Latin"], "us-412": ["Yuan_dynasty"], "us-420": ["Horse", "Council"],
+    "us-423": ["Arthur_Evans", "New_York_City", "Rome", "Utica,_Tunisia", "Troy"], "us-424": ["New_York_City", "Palmyra"],
+    "us-425": ["France", "New_York_City"], "us-427": ["Cell_(biology)", "New_York_City"], "us-428": ["Cambridge", "Cell_(biology)"],
+    "us-430": ["Antioch"], "us-431": ["New_York_City"], "us-432": ["New_York_City", "Pastoralism"],
+    "us-433": ["New_York_City", "Lucretia", "Battle_of_Waterloo"], "us-434": ["New_York_City", "Lucretia"],
+    "us-435": ["United_States_House_of_Representatives"], "us-439": ["Concord"], "us-446": ["New_York_City"], "us-447": ["Salem", "Philipsburg"],
+    "us-448": ["New_York_City"], "us-450": ["Savanna"], "us-455": ["Alexandria", "Cell_(biology)", "Iron"], "us-457": ["White_movement"],
+    "us-461": ["Savanna"], "us-462": ["Austin"], "us-463": ["Savanna"], "us-464": ["Anderson_shelter", "Dover"], "us-465": ["Lydia", "Mirabai"],
+    "us-466": ["Austin"], "us-471": ["European_rabbit", "Saint_Helena"], "us-472": ["United_States_House_of_Representatives"],
+    "us-473": ["Ring_shout"], "us-474": ["Saint_Helena"], "us-475": ["Flint"], "us-476": ["New_York_City"], "us-478": ["Savanna", "York"],
+    "us-479": ["European_rabbit"], "us-480": ["Cupid"], "us-482": ["United_States_House_of_Representatives"], "us-484": ["Lucretia"],
+    "us-485": ["Silver"], "us-486": ["Georgetown,_Guyana", "Israel"], "us-487": ["Saint_Helena"], "us-488": ["European_rabbit"],
+    "us-490": ["Savanna"], "us-494": ["Truth"], "us-498": ["Jerusalem"], "us-499": ["United_States_House_of_Representatives"],
+    "us-500": ["New_York_City", "Iron"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
