@@ -189,7 +189,7 @@ Filled batch by batch, from the source each row names.
 | Mesopotamian civilisation, first cities to Alexander | c. 3200 – 331 BCE | Getty (`wh-171`) |
 | Third Dynasty of Ur | 2112 – 2004 BCE | `wh-172` |
 | Uruk period / Uruk writing | c. 4000 – 3200 BCE / from c. 3300 BCE | `wh-173`; agrees with `wh-170` |
-| cuneiform in use / proto-cuneiform | c. 3300 BCE – 75 CE / c. 3300 – 2900 BCE | Ottaviano et al. 2026; Gutherz et al. 2023 (`wh-174`) |
+| cuneiform in use / proto-cuneiform | c. 3300 BCE – 80 CE (latest datable tablet 79/80 CE) / c. 3300 – 2900 BCE | Hunger & de Jong 2014; Ottaviano et al. 2026; Gutherz et al. 2023 (`wh-174`) |
 | Ur ziggurat begun / Chogha Zanbil / Ur ziggurat rebuilt | c. 2100 BCE / c. 1250 BCE / 6th century BCE | `wh-177` |
 | Eridu first settled | c. 6000 – 5000 BCE (the 6th millennium) | Quenet et al. 2025 (`wh-178`) |
 | Early Dynastic period | c. 2900 – 2334 BCE | `wh-179` |
@@ -204,7 +204,7 @@ Filled batch by batch, from the source each row names.
 | Babylon: sacked by the Hittites / razed by Sennacherib / Nebuchadnezzar II / taken by Cyrus | 1595 / 689 / 605 – 562 / 539 BCE | `wh-191` |
 | Enuma Elish composed by / last dated copy | 1082 BCE / 495 BCE | `wh-193` |
 | Babylonian place value / mathematics, Old Babylonian | c. 2100 BCE / c. 2000 – 1600 BCE | `wh-194` |
-| astronomy observed / diaries extant / Halley's Comet / moon and planets calculated / 12 equal zodiac signs | c. 750 BCE – 75 CE / 652 – 61 BCE / 164 BCE / from c. 500 BCE / late 5th century BCE | Steele 2018; de Jong 2019 (`wh-195`) |
+| astronomy observed / diaries extant / Halley's Comet / moon and planets calculated / 12 equal zodiac signs | c. 750 BCE – 80 CE / 652 – 61 BCE / 164 BCE / from c. 500 BCE / late 5th century BCE | Steele 2018; de Jong 2019 (`wh-195`) |
 | Nippur largely abandoned | c. 1720 BCE, for good c. 1630 (`wh-188`) | `wh-196` |
 | Gulf trade / Kanesh tablets | c. 2900 – 1700 BCE / 1930 – 1775 BCE | `wh-197` |
 | Kassites: first attested / Nippur archive / dynasty ends | 1770 / c. 1360 – 1220 / c. 1155 – 1150 BCE | `wh-198` |
@@ -1078,7 +1078,7 @@ wh-165: 5100; 4700; 3384; 3370
 wh-166: 3500; 3300; 3350; 3100; 2000
 wh-171: 3200; 331
 wh-172: 3200; 2112; 2004
-wh-174: 3300; 75; 2900
+wh-174: 3300; 80; 2900
 wh-177: 2100
 wh-178: 6000; 5000
 wh-179: 2900; 2334
@@ -1096,7 +1096,7 @@ wh-190: 1792; 1750; 1901; 1902
 wh-191: 1792; 1750; 605; 562; 539
 wh-193: 1082; 495
 wh-194: 2100; 2000; 1600
-wh-195: 750; 75; 652; 61
+wh-195: 750; 80; 652; 61
 wh-196: 2000; 1600
 wh-197: 2900; 1700
 wh-198: 1770; 1155; 1150
