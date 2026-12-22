@@ -407,12 +407,12 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 |---|---|---|
 | Hipparchus killed by Harmodius and Aristogeiton | 514 BCE, at the Panathenaia | Lateiner's review of Azoulay; AIO, IG I³ 1023 (`gr-301`, `gr-302`) |
 | The Hipparchan herm from Koropi | c. 525 – 514 BCE | AIO, IG I³ 1023 (`gr-301`) |
-| Tyrant-slayer statues | Antenor's pair soon after 510 BCE on the usual view, after Marathon on one; carried off by Xerxes 480 BCE; Critius and Nesiotes' pair 477/476 BCE | AIO, IG I³ 502; Keesling's review of Azoulay (`gr-303`) |
+| Tyrant-slayer statues | Antenor's pair soon after 510 BCE on the usual view, after Marathon on one; carried off by Xerxes 480 BCE; Kritios and Nesiotes' pair 477/476 BCE | AIO, IG I³ 502; Keesling's review of Azoulay (`gr-303`) |
 | Cleisthenes archon under the tyrants | 525/524 BCE | Loomis's review of Lavelle; Lavelle 2014 (`gr-304`) |
 | Cylon's coup | the 7th century BCE in prose; about 632 BCE, or perhaps 636 BCE, on the card itself | `gr-282`; `gr-173` and `gr-304` agree |
 | Cylon | Olympic victor 640 BCE; coup about 632 BCE, or perhaps 636 BCE | Rhodes’s review of Sève; Harris-Cline 1999; Sagstetter 2013; Thür 2018 (`gr-282`). Replaces the bare “636 BCE” |
 | The Athenian Acropolis | Neolithic traces; the ancient sanctuary ends in the late 5th century CE; Morosini's assault 1687; an archaeological site from 1834 | Rotroff's review of Hurwit (`gr-173`, its table) |
-| Fall of the Peisistratids | 510 BCE; the archon year of Harpactides 511/510 BCE | Forrest 1969; Ruebel 1973 (`gr-305`) |
+| Fall of the Peisistratids | 510 BCE; the archon year of Harpactides 511/510 BCE; the first Spartan attack possibly 511 BCE; Munychia (so spelled) fortified in about the fourth year after Hipparchus’ murder; the family’s rule 36 years in Herodotus, 49 in the *Constitution of the Athenians* | Forrest 1969; Ruebel 1973; Kulesza 2022; *Constitution of the Athenians* 19 (`gr-305`) |
 | Cleomenes and Isagoras besieged on the Acropolis | 508/507 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
 | Peloponnesian army at Eleusis | spring 506 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
 | Cleisthenes' reforms: tribes, demes, trittyes, Council of 500 | 508/507 BCE | Pritchard's review of Anderson; Rhodes's review of Raaflaub, Ober and Wallace (`gr-308` – `gr-312`) |
@@ -1626,22 +1626,22 @@ gr-301: 525; 514
 gr-302: 514
 gr-303: 480; 477
 gr-304: 525; 510
-gr-305: 510; 511
+gr-305: 511; 510
 gr-306: 508; 506
-gr-307: 508; 507
-gr-308: 508; 507
-gr-309: 508
+gr-307: 508; 506
+gr-308: 525; 508
+gr-309: 508; 307
 gr-310: 508
 gr-311: 508
 gr-312: 508; 501
 gr-313: 500; 450
 gr-314: 508; 488; 471; 416
 gr-315: 500
-gr-316: 515; 510
+gr-316: 530; 510; 522
 gr-317: 525; 500; 480; 406
-gr-318: 483; 1870
-gr-319: 520; 515; 510
-gr-320: 506; 481; 431
+gr-318: 483; 1864; 1977
+gr-319: 483; 480
+gr-320: 700; 590; 506; 481; 431
 gr-321: 800; 479; 700
 gr-322: 700; 600
 gr-323: 720; 550
