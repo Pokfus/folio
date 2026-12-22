@@ -18382,7 +18382,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Srivijaya": "c. 682 – 1025 CE",
 "Sui_dynasty": "581 – 618 CE",
 "Tang_dynasty": "618 – 907 CE",
-"The_Tale_of_Genji": "diary covers 1008 CE",
+"The_Tale_of_Genji": "by 1008 – 1020 CE",
 "Thomas_Aquinas": "c. 1225 – 1274",
 "Vijayanagara_Empire": "c. 1336 – c. 1614 CE",
 "Vinland": "c. 1000 CE",

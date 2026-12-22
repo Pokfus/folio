@@ -533,11 +533,11 @@ Filled batch by batch, from the source each row names.
 | Mongol invasions of Japan: letter reached Japan / fleets / claimed troops | 1268 / 1274 and 1281 / about 23,000 and 140,000 (chronicle totals) | National Archives of Japan; Conlan; Delgado (`wh-537`) |
 | Zen: took shape in China / Eisai returned / Dogen in China | c. 500 – 1000 CE / 1191 / 1223 – 1227 | Hershock (SEP); Rinnou.net; Heine (`wh-539`) |
 | Goryeo: kingdom / peninsula united / Mongol invasions | 918 – 1392 / 936 CE / 1231 – 1259 | Heo; Song; Robinson; Encyclopedia of Korean Culture (`wh-540`) |
-| metal movable type: earliest record / oldest surviving / Joseon foundry / Gabin fount | 1234 / 1377 / 1403 / 1434 | Lee Jae-jeong; BnF; Chon (`wh-541`) |
-| Heian period: capital moved / period / Genpei War | 794 / 794 – 1185 / 1180 – 1185 CE | Princeton University Art Museum; Asia for Educators (`wh-542`) |
-| the Tale of Genji: diary covers / complete by / first English version / Waley's English | 1008 / 1020 CE / 1882 / 1925 – 1933 | Tyler; McCormick; Henitiuk (`wh-543`) |
-| samurai: levies ended / Gempei War / swords banned | 792 / 1180 – 1185 / 1876 CE | Friday; Culeddu; Yamada (`wh-544`) |
-| Kamakura shogunate: founded (by whose count) / Jōkyū / Jōei Code / ended | 1180 – 1192 / 1221 / 1232 / 1333 CE | Kamakura Citizen Net; Brinkley (`wh-545`) |
+| metal movable type: earliest record / oldest accepted survivor / first Joseon type / Gutenberg Bible | 1234 – 1241 / 1377 / 1403 / c. 1455 | Encyclopedia of Korean Culture; Ok; Shin et al.; University of Utah (`wh-541`) |
+| Heian period: capital moved / Fujiwara regency / retired emperors / end | 794 / 858 / 1086 / 1185 CE | Cambridge History of Japan 2; Princeton University Art Museum; Hurst (`wh-542`) |
+| the Tale of Genji: partly written by / read (‘fifty-some’ chapters) / first English version | 1008 / 1020 CE / 1882 | Tyler; McCormick; Henitiuk (`wh-543`) |
+| samurai: levies ended / first warrior government / Korean invasions / Tokugawa period / swords banned / Satsuma | 792 / 1180s / 1592 – 1598 / 1600 – 1868 / 1876 / 1877 CE | Friday; Matsui; Yamada (`wh-544`) |
+| Kamakura shogunate: founded (by whose count) / Jōkyū / Jōei Code / Mongol invasions / ended | 1180, 1185 or 1192 / 1221 / 1232 / 1274, 1281 / 1333 CE | Kamakura Citizen Net; Country Studies; Friday (`wh-545`) |
 | Harsha: reigned / Kanauj assembly | 606 – 647 / 643 CE | Lee (`wh-546`) |
 | Chola dynasty: Rajaraja I / Kadaram raid / Tanjore record | 985 / c. 1025 / 1030 – 1031 CE | Venkayya; Tran and Nguyen (`wh-547`) |
 | Delhi Sultanate: sultanate / Iltutmish / Alauddin Khalji / Timur | 1206 – 1526 / 1211 – 1236 / 1296 – 1316 / 1398 – 1399 CE | Hambly (`wh-548`) |
@@ -1438,10 +1438,10 @@ wh-537: 1274; 1281; 23,000; 140,000
 wh-538: 1336; 1338; 1392; 1467; 1477; 1573
 wh-539: 500; 1000; 1191; 1223; 1227
 wh-540: 918; 936; 1231; 1259; 1392
-wh-541: 1234; 1377; 1403; 1434
-wh-542: 794; 858; 1180; 1185
-wh-543: 1008; 1020; 795
-wh-544: 792; 1180; 1185; 1876
+wh-541: 1234; 1241; 1377; 1403; 1455
+wh-542: 794; 858; 1086; 1185
+wh-543: 1008; 1020; 54; 795
+wh-544: 1600; 1868; 1876
 wh-545: 1180; 1185; 1192; 1221; 1232; 1333
 wh-546: 590; 606; 643; 647
 wh-547: 900; 985; 1025; 1250; 1300
