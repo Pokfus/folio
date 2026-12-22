@@ -260,11 +260,11 @@ Filled batch by batch, from the source each row names.
 | Erlitou culture / the site at its height / found | c. 1800 – 1530 BCE (older accounts c. 1900 – 1500) / c. 1750 – 1530 BCE / 1959 | Xie et al. 2020 (`wh-243`) |
 | Xia dynasty, three reckonings | 2205 – 1767 BCE (later imperial annals) / from 1989 BCE (Bamboo Annals) / c. 2070 – 1600 BCE (chronology project) | Chavannes; Chen (`wh-244`) |
 | Shang dynasty / at Anyang | c. 1600 – 1046 BCE (chronology project) / c. 1250 – 1046 BCE | Tang et al.; Zhang et al. (`wh-245`) |
-| oracle bone script / found | c. 1250 – 1046 BCE / 1899; eclipses fix c. 1201 – 1181 BCE | Ottaviano et al. (`wh-246`) |
-| Yinxu occupied | c. 1250 – 1045 BCE (the Zhou conquest 1046 on the standard chronology) | Liu et al. (`wh-247`) |
+| oracle bone script / found | c. 1250 – 1046 BCE / 1899; eclipses and radiocarbon date Wu Ding c. 1250 – 1192 / c. 1254 – 1197 BCE (the eclipse years are disputed) | Liu et al. 2021 (`wh-246`) |
+| Yinxu occupied | c. 1250 – 1046 BCE (one study writes 1045) | Liu et al. (`wh-247`) |
 | Chinese ritual bronzes | c. 1600 – 221 BCE (Shang and Zhou) | Liu et al. (`wh-248`) |
-| Wu Ding's reign (Fu Hao) | c. 1250 – 1192 BCE | Lee 2002 (`wh-249`) |
-| Sanxingdui centre / pits / found | c. 1700 – 1000 BCE / c. 1200 – 1000 BCE (Pit 4 1199 – 1017) / 1929 | Yan et al. (`wh-250`) |
+| Wu Ding's reign (Fu Hao) | c. 1250 – 1192 BCE | Major and Cook 2017; Liu et al. 2021 (`wh-249`) |
+| Sanxingdui centre / pits / found | c. 1700 – 1000 BCE / c. 1200 – 1000 BCE (Pit 4 1260 – 924 in the excavators' paper; 1199 – 1017 was an early press figure) / 1929 | Yan et al. (`wh-250`) |
 | Western Zhou / firm year-by-year dates | c. 1046 – 771 BCE (the project also gave 1044 and 1027; others 1045 or 1047) / from 841 BCE | Lee 2002 (`wh-251`) |
 | Mandate of Heaven, earliest texts | c. 1046 – 771 BCE (Western Zhou bronzes and Documents chapters) | Kosec; Schaberg; Poo (`wh-252`) |
 | Chinese characters: first attested / Qin standard / simplified | c. 1250 BCE / 221 BCE / 1956 | Ottaviano et al.; Han et al.; Wang et al. (`wh-253`) |
@@ -1147,7 +1147,7 @@ wh-243: 1800; 1530; 1959
 wh-244: 2205; 1767; 2070; 1600
 wh-245: 1600; 1046; 1250
 wh-246: 1250; 1046; 1899
-wh-247: 1250; 1045; 1928
+wh-247: 1250; 1046; 1928
 wh-248: 1600; 221
 wh-249: 1250; 1192; 1200
 wh-250: 1700; 1000; 1200
