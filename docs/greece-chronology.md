@@ -292,8 +292,8 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Lelantine War | proposed dates c. 750 – 550 BCE; one reconstruction c. 710 – 650 BCE; outcome unknown, and doubted altogether by some; only one building at Lefkandi is known to have burned; West Gate graves at Eretria c. 710 – 680 BCE; Chalcis beaten by Athens 506 BCE; Eretria sacked 490 BCE | Domínguez's review of Parker; Lloyd 2014; Knodell 2021; Bershadsky (`gr-197`, `gr-198`) |
 | Archaic Miletus | Ionians settle c. 1050 BCE (as `gr-152`); leading city of Ionia by 700 BCE; revolt 499 BCE, sacked 494 BCE | Smith's review of Gorman; Badian, *Encyclopaedia Iranica* (`gr-199`) |
 | Ionia | settled c. 1000 BCE; Cyrus defeats Lydia probably 547 BCE; revolt 499 – 493 BCE; the league's date is open | Badian and Dandamayev, *Encyclopaedia Iranica*; Mac Sweeney 2017 (`gr-200`) |
-| Panionion | founding of the Ionian League unknown: late 8th or early 7th century BCE (Vujčić), c. 600 BCE only if Çatallar Tepe is the site (rejected by Ateşlier and Erön 2022); meetings c. 550 – 494 BCE; council before Lade 494 BCE; festival to the mid-3rd century CE | Nudell 2023, 211–18; Vujčić 2009; Demetriou's review (`gr-201`) |
-| Artemision at Ephesus | first temple 8th century BCE; marble (‘Croesus’) temple begun c. 580 – 570 BCE, before Croesus’s reign (c. 560 – 547 BCE), and perhaps 120 years in building; burned 356 BCE; Goths 262 CE; found 1870 CE | Leloux 2018; Ohnesorg 2007; Nudell 2023; Wendt’s and Naerebout’s reviews (`gr-202`) |
+| Panionion | founding of the Ionian League unknown: late 8th or early 7th century BCE (Vujčić), c. 600 BCE only if Çatallar Tepe is the site (rejected by Ateşlier and Erön 2022); meetings c. 550 – 494 BCE; council before Lade 494 BCE; festival at least to the mid-3rd century CE | Nudell 2023, 211–18; Vujčić 2009; Demetriou's review (`gr-201`) |
+| Artemision at Ephesus | first ringed temple 7th century BCE (second quarter; once dated to the 8th century BCE); marble (‘Croesus’) temple begun c. 580 – 570 BCE, before Croesus’s reign (c. 560 – 547 BCE), and perhaps 120 years in building; burned 356 BCE; Goths 262 CE; found on the last day of 1869 CE | Kerschner 2022; Leloux 2018; Ohnesorg 2007; Nudell 2023; Wendt’s and Naerebout’s reviews (`gr-202`) |
 | Greek colonisation | mostly 8th – 6th century BCE; Pithekoussai first in the west, 8th century BCE; Corcyra 733 BCE; most Black Sea cities 7th – 6th century BCE | Knight 2019; Momrak 2007; Petropoulos’s and Baebler’s reviews; Scheidel 2003 for population (`gr-203`, `gr-218`) |
 | Apoikia | word first attested late 6th century BCE; Brea decree c. 440 – 432 BCE (uncertain); Kamarina founded 598 BCE, destroyed by Syracuse 553/552 BCE | Knight 2019; Attic Inscriptions Online, IG I³ 46; Morakis 2024 (`gr-204`) |
 | Oikist | Archias, Syracuse c. 733 BCE; Battus, Cyrene c. 630 BCE (as `gr-206` – `gr-208`) | Mele 2007; Momrak 2007 (`gr-205`) |
@@ -312,14 +312,20 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Berezan | 647 BCE in Eusebius; c. 625 – 600 BCE by its finds. Black Sea colonisation mostly 7th – 6th centuries BCE; Black Sea grain at Athens in quantity only from the end of the 5th century BCE | Baebler's reviews; Braund 2007 (`gr-218`) |
 | Byzantium | founded c. 660 BCE, mainly from Megara; left Athens 411 BCE; war with Rhodes 220 BCE; Constantine's new bounds 11 May 330 CE | Gabrielsen 2007, 287; Polybius 4.47; Feeney's review (`gr-219`) |
 | Olbia | founded c. 620 – 580 BCE (older view: second quarter of the 6th century BCE); rampart end of the 6th or beginning of the 5th century BCE; sole centre of its area by the mid-5th century BCE; sacked by the Getae mid-1st century BCE | Fornasier, Buiskykh and Kuzmishchev 2022, 88; Rusjaeva 2003; Baebler; Krapivina 2005 (`gr-220`) |
-| Naucratis | occupied from c. 615 – 610 BCE; Amasis 570 – 526 BCE | Bozkuş 2023 (`gr-221`) |
-| Greek mercenaries in Egypt | Psammetichus I 664 – 610 BCE; Abu Simbel 593 – 592 BCE | Nadig's review; Struffolino (`gr-222`) |
-| Coinage | invented c. 660 – 630 BCE; Athens minting c. 525 – 500 BCE; the Ephesus deposit c. 640 – 620 BCE | Meadows 2021; Monson's review of van Wees (`gr-224`, `gr-225`) |
-| Olympic Games and truce | first games 776 BCE by tradition; Hippias's list c. 400 BCE; Sparta barred 420 BCE; still held 385 CE; ended c. 408 – 450 CE, not 393 | Brunet's review of Christesen; Thucydides 5.49–50; Kennell's review of Remijsen (`gr-229`, `gr-230`) |
-| Olympic events added | by festival, after Pausanias 5.8: double race 14th, long race 15th, pentathlon and wrestling 18th, boxing 23rd, four-horse chariot 25th, pankration and horse race 33rd, boys' running and wrestling 37th, race in armour 65th, two-horse chariot 93rd | Pausanias 5.8; the years (724 … 408 BCE) are counted from the traditional 776 BCE, and the table says so (`gr-229`, its table) |
-| Pythian games | founded 586 or 582 BCE | Childs's review (`gr-228`) |
-| Sparta | state formed in the 8th century BCE; led the Peloponnesian League by c. 500 BCE; empire 404 – 371 BCE; Messenia freed 370 – 369 BCE; independence ended 192 BCE; taken by Alaric 396 CE | Larson's review; Smith's review of Matyszak; Humble's review (`gr-231`) |
+| Naucratis | earliest pottery c. 615 – 610 BCE (usual dating); Amasis 570 – 526 BCE, who reorganised rather than founded it | Chaniotis 1997; Pfeiffer 2013 (`gr-221`) |
+| Greek mercenaries in Egypt | Psammetichus I 664 – 610 BCE; Nubian campaign 593 – 592 BCE; Amasis overthrows Apries 570 BCE; Persian conquest 526 BCE (525 on the older dating) | Pfeiffer 2013; Struffolino 2018; Luraghi 2026 (`gr-222`) |
+| Magna Graecia | Pithekoussai mid-8th century BCE; Thurii 444 – 443 BCE; Tarentum defeated by Rome 272 BCE; Greek still used at Naples, Velia and Rhegium in the 2nd century CE | Evans 2005; Fronda 2003; Owens 1995 (`gr-223`) |
+| Lydian electrum coinage | first struck c. 660 – 630 BCE; lion heads under the Ephesus shrine of c. 640 – 620 BCE; replaced by Croesus mid-6th century BCE | Meadows 2021; Rutter 2021; Kroll 2010 (`gr-225`) |
+| Coinage | begins c. 660 – 630 BCE; Croesus’s gold and silver mid-6th century BCE; Athens’s first silver coins c. 540 – 500 BCE | Meadows 2021; Kroll 2010; Davis et al. 2025 (`gr-224`) |
+| Olympic truce | origin legendary (Iphitus and Lycurgus); Sparta barred 420 BCE; battle at Olympia 364 BCE; modern revival 1993 – 1994 CE | Nielsen 2014, 137; Thucydides 5.49–50; Xenophon, Hellenica 7.4.28–29; Chernykh 2025 (`gr-230`) |
+| Olympic Games | first games 776 BCE, by tradition; victor list compiled c. 400 BCE; last recorded 385 CE; end placed by Remijsen under Theodosius II, 408 – 450 CE, not in 393 CE | Papakonstantinou, BMCR 2000.06.24; Brunet, BMCR 2009.04.67; Kennell, BMCR 2016.04.11 (`gr-229`) |
+| Panhellenic games | Olympia 776 BCE, Isthmia 582 BCE, Nemea 573 BCE, all by tradition; Delphi 586 or 582 BCE | Haberstroh 2022, 45 and 60; Childs, BMCR 2004.02.26 (`gr-228`) |
+| Sparta | settled c. 950 BCE after a gap in occupation; little certain before the 7th century BCE; Thermopylae 480 BCE; earthquake and helot revolt 464 BCE; empire 404 – 371 BCE; Laconia invaded and Messenia freed 370 – 369 BCE; independence lost 192 BCE; taken by Alaric 396 CE | Beck 2026; Madsen; Smith; Pagkalos (`gr-231`) |
+| Laconia | thinly peopled in the 8th century BCE; 87 survey sites in the 6th century BCE; coastal towns lost 195 BCE; the name late Roman or medieval | Madsen; Hodkinson 2003; Kennell 2003; Cartledge 1975 (`gr-232`) |
 | Messenia | conquered in the 8th – 7th centuries BCE; freed 370 – 369 BCE | Lafond's and Roy's reviews of Luraghi (`gr-233`, `gr-235`, `gr-239`, `gr-240`) |
+| Messenian Wars | conquest in the 8th – 7th centuries BCE; Pausanias ends the wars in 724 and 668 BCE; modern: first conquest early 7th century BCE, end c. 600 BCE; revolt of the 460s BCE; freed 370 – 369 BCE | Lafond; van Wees 2003; Pausanias 4.13, 4.23; Roy (`gr-235`) |
+| Lacedaemon | a ‘Lacedaemonian’ on Bronze Age Linear B tablets from Thebes; Sphacteria 425 BCE; Messenia lost 370 – 369 BCE | Beck 2026; Hawkins 2011; Roy (`gr-233`) |
+| Herakleidai of Sparta | sung of by Tyrtaeus in the 7th century BCE; the claim used for Messenia in the 360s BCE and before the Roman Senate in 25 CE; pin to delete: “c. 700 BCE”, an earliest limit | Luraghi 2003, 2014; Hall 2003 (`gr-234`) |
 | First and Second Messenian Wars | traditionally 743 – 724 and 685 – 668 BCE (Pausanias, by the Loeb notes); lowered to c. 690 – 670 and c. 640 – 600 BCE on one reconstruction | Pausanias 4.5, 4.13, 4.15, 4.23; van Wees's review of Meier (`gr-236`, `gr-237`) |
 | Tyrtaeus | prime 640 – 637 BCE (the Suda's 35th Olympiad) | Edmonds, *Elegy and Iambus* (`gr-238`) |
 | Perioikic towns | defected 370 – 369 BCE; freed from Sparta c. 195 BCE | Hawkins; Shipley's review (`gr-240`) |
@@ -1253,7 +1259,8 @@ sources when its batch comes round, and a disputed one given as a range.
 | Hipparchus killed by Harmodius and Aristogeiton | 514 BCE (confirmed for `gr-300` by Forrest 1969) |
 | Hippias expelled | 510 BCE (confirmed by `gr-300` and `gr-305`; Ruebel gives the archon year of Harpactides as 511/510 BCE) |
 | Cleisthenes' reforms | 508/507 BCE (confirmed by B32–B34, `gr-306` – `gr-314`) |
-| Croesus king of Lydia | from c. 560 BCE; Sardis taken 547 BCE by the Nabonidus Chronicle, 546 BCE in Eusebius (confirmed by B24: Cahill, `gr-226`; `gr-269` gives his reign as c. 560 – 546 BCE after Jones's note to Pausanias) |
+| Croesus | reigned c. 560 – 547 BCE by the usual dating; a recent view (Wallace 2016, accepted by Thonemann) puts his accession in the mid-580s BCE; Sardis taken 547 BCE, or 546 BCE | Thonemann 2016, 152 n. 1; Cahill 2010; Shahbazi 1993 (`gr-226`) |
+| Weight standards | mainland Greek coinage begins in the second half of the 6th century BCE; Euboea on the Aeginetan standard after 371 BCE, on a reduced Attic one from 357 BCE | Psoma 2015, 95 and 104 (`gr-227`) |
 | Cyrus II | c. 559 – 530 BCE (confirmed by B41, `gr-382`) |
 | Darius I | 522 – 486 BCE (confirmed by B41, `gr-386`) |
 | Xerxes I | 486 – 465 BCE (confirmed by B44, `gr-414`) |
@@ -1489,7 +1496,7 @@ gr-198: 710; 650
 gr-199: 1050; 499; 494
 gr-200: 1000; 499; 493
 gr-201: 494
-gr-202: 580; 570; 356; 1870
+gr-202: 580; 570; 356; 1869
 gr-203: 733
 gr-205: 733; 630
 gr-206: 630; 440; 96
@@ -1506,20 +1513,19 @@ gr-216: 600; 49
 gr-217: 575; 550; 218
 gr-218: 647; 625; 600
 gr-219: 660; 411; 220; 330
-gr-220: 620; 580
-gr-221: 615; 610
-gr-222: 664; 610; 593; 592
-gr-223: 730; 720; 444; 443
-gr-224: 660; 630; 525; 500
-gr-225: 660; 630; 640; 620
+gr-220: 620; 580; 70; 500
+gr-221: 615; 610; 570; 526
+gr-222: 664; 610; 593; 592; 525
+gr-223: 444; 443; 272
+gr-224: 660; 630; 540; 500
+gr-225: 660; 630
 gr-226: 560; 547; 546
-gr-228: 776; 586; 582
-gr-229: 776; 400; 385; 408; 450
-gr-230: 776; 420
-gr-231: 404; 371; 192; 396
+gr-228: 776; 586; 582; 573
+gr-229: 776; 385
+gr-230: 420; 364; 1993; 1994
+gr-231: 950; 404; 371; 192
 gr-233: 370; 369
-gr-234: 700
-gr-235: 370; 369
+gr-235: 724; 668; 370; 369
 gr-236: 743; 724
 gr-237: 685; 668
 gr-238: 640; 637

@@ -16905,8 +16905,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Black_Sea_colonisation": "Mostly 7th – 6th centuries BCE",
 "Byzantium": "Founded c. 660 BCE<br>Became Constantinople 330 CE",
 "Olbia": "Founded c. 620 – 580 BCE<br>Sacked mid-1st century BCE",
-"Naucratis": "Occupied from c. 615 – 610 BCE",
-"Greek_mercenaries_in_Egypt": "Attested from the reign of Psammetichus I<br>664 – 610 BCE",
+"Naucratis": "Settled by c. 615 – 610 BCE<br>Under Amasis 570 – 526 BCE",
+"Greek_mercenaries_in_Egypt": "First hired under Psammetichus I, 664 – 610 BCE<br>Persian conquest 525 BCE",
 "Ancient_Italy": "c. 1000 – 49 BCE",
 "Terramare_culture": "c. 1650 – 1150 BCE",
 "Villanovan_culture": "c. 900 – 700 BCE",
@@ -16938,12 +16938,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bucchero": "c. 700 – 400 BCE",
 "Apollo_of_Veii": "c. 510 – 500 BCE",
 "Etruscan_Campania": "c. 900 – 423 BCE",
-"Magna_Graecia": "Settlement c. 750 – 443 BCE<br>Tarentum falls to Rome 272 BCE",
-"Coinage": "First coins c. 700 – 600 BCE<br>At Athens c. 525 – 500 BCE",
-"Electrum": "Struck as coin c. 640 – 550 BCE<br>Croesus reform c. 550 BCE",
+"Magna_Graecia": "Settled mid-8th century – 443 BCE<br>Tarentum falls to Rome 272 BCE",
+"Coinage": "First western coins c. 660 – 630 BCE<br>First Athenian silver c. 540 – 500 BCE",
+"Electrum": "Struck as coin from c. 660 – 630 BCE<br>Croesus’s reform mid-6th century BCE",
 "Croesus": "Reigned c. 560 – 547 BCE<br>Sardis sacked 547 BCE",
 "Olympic_Games": "Traditionally from 776 BCE<br>Held until at least 385 CE",
-"Messenian_Wars": "Conquest c. 800 – 600 BCE<br>Liberation 370 – 369 BCE",
+"Messenian_Wars": "Conquest 8th – 7th century BCE<br>Messenia freed 370 – 369 BCE",
 "First_Messenian_War": "traditionally 743 – 724 BCE\nor c. 690 – 670 BCE",
 "Second_Messenian_War": "traditionally 685 – 668 BCE\nor c. 635 – 600 BCE",
 "Tyrtaeus": "flourished c. 640 – 633 BCE",
@@ -24362,7 +24362,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE",
 "Greek_colonisation": "Mostly 8th – 6th century BCE",
 "Apoikia": "Word first attested late 6th century BCE",
-"Acragas": "Founded c. 580 BCE<br>Sacked 406 BCE"
+"Acragas": "Founded c. 580 BCE<br>Sacked 406 BCE",
+"Sparta": "Empire 404 – 371 BCE<br>Lost independence 192 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -24910,7 +24911,6 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Magna_Graecia": ["Megale Hellas"],
 "Coinage": ["coin"],
 "Electrum": ["Lydian electrum coinage","electrum coinage"],
-"Croesus": [],
 "Weight_standard": ["weight standards","monetary standard"],
 "Panhellenic_sanctuary": ["Panhellenic sanctuaries"],
 "Olympic_Games": ["Olympics","ancient Olympic Games","Olympic games"],
