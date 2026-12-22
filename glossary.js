@@ -21069,7 +21069,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Embargo_Act_of_1807": "1807–1809",
 "Presidency_of_James_Madison": "1809–1817",
 "Orders_in_Council_(1807)": "1807–1812",
-"Siege_of_Detroit": "1812",
+"Siege_of_Detroit": "15–16 August 1812",
 "Battle_of_Lake_Erie": "1813",
 "Burning_of_Washington": "1814",
 "Battle_of_Baltimore": "1814",
@@ -24424,7 +24424,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Peisistratus'_three_bids_for_power": "First bid 561/560 BCE<br>Pallene 546/545 BCE",
 "Peisistratid_Athens": "Under tyrants c. 560 – 510 BCE",
 "Hippias_(tyrant)": "Tyrant 528/527 – 510 BCE<br>At Marathon 490 BCE",
-"Strict_constructionism": "1791 onwards"
+"Strict_constructionism": "1791 onwards",
+"Impressment": "18th century–1815",
+"War_hawk": "1792–1812"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -30290,9 +30292,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Strict_constructionism": ["strict construction","strict constructionist"],
 "Lewis_and_Clark_Expedition": ["Corps of Discovery","Lewis and Clark expedition"],
 "Sacagawea": ["Sacajawea","Sakakawea"],
-"Orders_in_Council_(1807)": ["Orders in Council"],
-"War_hawk": ["War Hawks","War Hawk"],
-"Siege_of_Detroit": ["Capture of Detroit","Surrender of Detroit"],
+"Orders_in_Council_(1807)": ["Orders in Council","Orders-in-Council","British Orders in Council"],
+"War_hawk": ["War Hawks","War Hawk","War hawks"],
+"Siege_of_Detroit": ["Capture of Detroit","Surrender of Detroit","Fall of Detroit","Battle of Detroit","Battle of Fort Detroit"],
 "Creek_War": ["Red Stick War"],
 "New_Orleans_(steamboat)": ["New Orleans steamboat"],
 "Baltimore_and_Ohio_Railroad": ["B&O Railroad"],
@@ -35834,7 +35836,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Indian_Reorganization_Act": ["Wheeler-Howard Act"],
 "American_Indian_Movement": ["AIM"],
 "Tribal_sovereignty": ["tribal self-government"],
-"Egyptian_sun_temple": ["Egyptian sun temples"]
+"Egyptian_sun_temple": ["Egyptian sun temples"],
+"Impressment": ["Press gang","Press gangs","Impressed","Impressment of sailors"],
+"War_of_1812": ["Second War of Independence","American War of 1812"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -43831,7 +43835,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tiglath-Pileser_III": ["ruler","person","history","iron age","iraq"],
 "Tropical_cyclone": ["concept","science","nature","climate","geography"],
 "Tumen_River": ["place","geography","river","korea","asia"],
-"War_of_1812": ["war","event","united states","britain","north america","19th century"],
+"War_of_1812": ["war","warfare","history","united states","canada","britain"],
 "Vistula–Oder_offensive": ["battle","history","warfare","germany","poland","russia"],
 "East_Pomeranian_offensive": ["battle","history","warfare","germany","poland","russia"],
 "Evacuation_of_East_Prussia": ["event","history","warfare","germany","russia"],
@@ -45443,10 +45447,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Burr_conspiracy": ["event","politics","law","history","united states"],
 "Embargo_Act_of_1807": ["text","law","economics","history","united states"],
 "Presidency_of_James_Madison": ["era","politics","history","united states"],
-"Orders_in_Council_(1807)": ["text","law","economics","history","britain"],
+"Orders_in_Council_(1807)": ["law","economics","history","britain","war of 1812"],
 "Impressment": ["practice","warfare","law","history","britain"],
-"War_hawk": ["people","politics","history","united states"],
-"Siege_of_Detroit": ["battle","warfare","history","united states","canada"],
+"War_hawk": ["people","politics","history","united states","war of 1812"],
+"Siege_of_Detroit": ["battle","warfare","history","united states","war of 1812","canada"],
 "Battle_of_Lake_Erie": ["battle","warfare","navy","history","united states"],
 "Burning_of_Washington": ["event","warfare","history","united states"],
 "Battle_of_Baltimore": ["battle","warfare","history","united states"],
