@@ -425,8 +425,9 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | the Spring and Autumn Annals: the Gongyang and Guliang end / the Zuo end | 481 BCE / 479 BCE | `cnh-143` |
 | the Zuo Zhuan: last entry / completed | 468 BCE / c. 300 BCE by the usual view, disputed | Falkenhausen 2006; Pines 2009 (`cnh-144`) |
 | King Huan beaten by Zheng at Xuge | 707 BCE (Legge’s conversion prints 706: not a rival date) | Major and Cook 2017 (`cnh-145`) |
-| the first hegemony: the Juan meeting / the Shiji / the royal grant | 680 BCE / 679 BCE / 667 BCE | `cnh-146` |
-| Kuiqiu: the Shiji / Legge (cnh-147's protected line) | 651 BCE / 650 BCE | `cnh-147` |
+| the first hegemony: the Zuo Zhuan's and Sima Qian's year / the meeting preferred by some modern accounts / the royal grant | 679 BCE / 680 BCE / 667 BCE | Legge; Eno 2010; Maspero (`cnh-146`) |
+| Kuiqiu | 651 BCE (Legge's conversion prints 650: not a rival date) | Pankenier 1999 (`cnh-147`, `cnh-160`) |
+| Duke Huan of Qi / Guan Zhong's death / Chonger's exile / Duke Wen of Jin | 685 – 643 BCE / 645 BCE / 655 – 636 BCE / 636 – 628 BCE (birth years only estimated) | Major and Cook 2017 (`cnh-147`–`149`) |
 | Chengpu | 632 BCE | `cnh-150` |
 | Qi: founded / usurped / the old line ends / conquered | c. 1046 BCE / 386 BCE / 379 BCE / 221 BCE | `cnh-152` |
 | Jin: traditional founding / usurped by Quwo / split recognised / ended | 1106 BCE / 678 BCE / 403 BCE / 376 BCE | `cnh-153` |
@@ -1262,9 +1263,9 @@ cnh-133: 877; 841; 828
 cnh-135: 827; 782; 789
 cnh-136: 781; 771
 cnh-137: 781; 771
-cnh-147: 685; 643; 650
-cnh-148: 720; 685; 645; 656
-cnh-149: 696; 654; 636; 632; 628
+cnh-147: 685; 643; 667; 651
+cnh-148: 685; 645
+cnh-149: 655; 636; 628; 632
 cnh-151: 613; 591; 606
 cnh-159: 496; 465; 473; 472
 cnh-166: 455; 407; 395
@@ -1488,7 +1489,7 @@ cnh-142: 770; 476; 453; 722; 481
 cnh-143: 722; 481; 479
 cnh-144: 722; 468; 300; 221
 cnh-145: 771; 707; 325; 256; 249
-cnh-146: 680; 679; 667
+cnh-146: 679; 667; 632
 cnh-150: 632
 cnh-152: 1046; 386; 379; 221
 cnh-153: 1106; 678; 403; 376
