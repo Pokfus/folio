@@ -24314,7 +24314,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Minos_Kalokairinos": "1843 – 1907",
 "Scorpion_Macehead": "c. 3100 BCE",
 "Petras": "palace c. 1850 – 1470 BCE",
-"Egyptian_sun_temple": "c. 2494 – 2345 BCE"
+"Egyptian_sun_temple": "c. 2494 – 2345 BCE",
+"Westcar_Papyrus": "c. 1645–1550 BCE",
+"Sahure": "c. 2487–2475 BCE",
+"Nyuserre_Ini": "c. 2445–2421 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
