@@ -80891,11 +80891,12 @@
    "manual": true
   },
   "eg-406": {
-   "answer": "KV57",
+   "answer": "Tomb of Horemheb",
    "title": "KV57",
    "url": "https://en.wikipedia.org/wiki/KV57",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-407": {
    "answer": "Amduat",
@@ -80919,11 +80920,12 @@
    "status": "ok"
   },
   "eg-410": {
-   "answer": "KV20",
+   "answer": "Tomb of Hatshepsut",
    "title": "KV20",
    "url": "https://en.wikipedia.org/wiki/KV20",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-411": {
    "answer": "Valley of the Queens",

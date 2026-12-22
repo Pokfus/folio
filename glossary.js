@@ -24467,7 +24467,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Precinct_of_Mut": "c. 1479 BCE onwards",
 "Mortuary_temple": "c. 2613–1069 BCE",
 "Deir_el-Bahari": "c. 2055 BCE–800 CE",
-"Tombs_of_the_Nobles_(Luxor)": "c. 1550–1069 BCE"
+"Tombs_of_the_Nobles_(Luxor)": "c. 1550–1069 BCE",
+"KV57": "c. 1323 – 1295 BCE",
+"Amduat": "c. 1504 – 945 BCE",
+"Book_of_Gates": "c. 1323 – 1069 BCE",
+"Book_of_Caverns": "c. 1213 – 600 BCE",
+"KV20": "c. 1504 – 1458 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
