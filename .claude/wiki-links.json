@@ -75411,11 +75411,12 @@
    "status": "ok"
   },
   "eg-307": {
-   "answer": "Thutmose",
-   "title": "Thutmose (sculptor)",
-   "url": "https://en.wikipedia.org/wiki/Thutmose_(sculptor)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Nefertiti Bust",
+   "title": "Nefertiti Bust",
+   "url": "https://en.wikipedia.org/wiki/Nefertiti_Bust",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-308": {
    "answer": "Meritaten",

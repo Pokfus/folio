@@ -986,7 +986,7 @@ safe.
     eg-304  North Riverside Palace
     eg-305  Great Temple of the Aten
     eg-306  Nefertiti
-    eg-307  Thutmose
+    eg-307  Nefertiti Bust
     eg-308  Meritaten
     eg-309  Amarna art
     eg-310  Gempaaten

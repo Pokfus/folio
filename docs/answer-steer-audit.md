@@ -227,7 +227,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-268 Canaan → Retjenu (not on the first list) — **rewritten to Canaan, Dec 2026** (`docs/full-audits/eg-201-300.md`)
 - eg-280 Babylonia → Kadashman-Enlil I (not on the first list) — **rewritten to Babylonia, Dec 2026** (`docs/full-audits/eg-201-300.md`)
 - eg-284 Keftiu → Menkheperraseneb I (not on the first list) — **rewritten to Keftiu, Dec 2026** (`docs/full-audits/eg-201-300.md`)
-- eg-307 Nefertiti Bust → Thutmose (art-065)
+- eg-307 Nefertiti Bust → Thutmose (art-065) — **rewritten to Nefertiti Bust, Dec 2026** (`docs/full-audits/eg-301-400.md`)
 - eg-321 Tutankhamun → Ankhesenamun (wh-224)
 - eg-327 the mask of Tutankhamun → Tutankhamun's meteoric iron dagger (art-066)
 - eg-343 Ramesses II → Ozymandias (wh-225)

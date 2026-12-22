@@ -21189,7 +21189,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nesiotes": "active c. 480 – 470 BCE",
 "Nebamun_Hunting_in_the_Marshes": "c. 1350 BCE",
 "Akhenaten,_Nefertiti_and_Three_Daughters": "c. 1351 – 1334 BCE",
-"Nefertiti_Bust": "c. 1351 – 1334 BCE",
+"Nefertiti_Bust": "c. 1352–1336 BCE",
 "Mask_of_Tutankhamun": "c. 1327 – 1323 BCE",
 "Hunefer": "c. 1300 – 1275 BCE",
 "Abu_Simbel": "c. 1264 BCE",
@@ -21649,11 +21649,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Baddeley's_model_of_working_memory": "1974",
 "Episodic_memory": "1972",
 "Semantic_memory": "1972",
-"Boundary_Stelae_of_Akhenaten": "c. 1348–1345 BCE",
+"Boundary_Stelae_of_Akhenaten": "c. 1352–1336 BCE",
 "North_Riverside_Palace": "c. 1347–1332 BCE",
 "Great_Temple_of_the_Aten": "c. 1347–1332 BCE",
 "Amarna_art": "c. 1352–1336 BCE",
-"Temple_of_Amenhotep_IV": "c. 1352–1348 BCE",
+"Temple_of_Amenhotep_IV": "c. 1352–1336 BCE",
 "Tomb_of_Seti_I": "c. 1294–1279 BCE",
 "Muwatalli_II": "c. 1295–1272 BCE",
 "Egyptian–Hittite_peace_treaty": "c. 1259 BCE",
@@ -24420,7 +24420,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Athenian_party_strife_after_Solon": "Archonship vacant 590/589 BCE<br>Peisistratus tyrant 561/560 BCE",
 "Peisistratus'_three_bids_for_power": "First bid 561/560 BCE<br>Pallene 546/545 BCE",
 "Peisistratid_Athens": "Under tyrants c. 560 – 510 BCE",
-"Hippias_(tyrant)": "Tyrant 528/527 – 510 BCE<br>At Marathon 490 BCE"
+"Hippias_(tyrant)": "Tyrant 528/527 – 510 BCE<br>At Marathon 490 BCE",
+"Amarna": "c. 1347–1332 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -25657,7 +25658,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Magnetostratigraphy": ["magnetostratigraphic"],
 "Little_Foot": ["StW 573"],
 "Nile": ["River Nile"],
-"Amarna": ["Tell el-Amarna","Akhetaten"],
+"Amarna": ["Tell el-Amarna","El-Amarna","Akhetaten"],
 "Amun": ["Amun-Ra","Amun-Re"],
 "Demotic": ["demotic script"],
 "Florence": ["Firenze"],
