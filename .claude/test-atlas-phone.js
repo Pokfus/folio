@@ -278,6 +278,7 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
   for (const V of VIEWPORTS.filter((v) => !v.tablet && v.width <= 640 && v.height > v.width)) {
     const context = await browser.newContext({ viewport: { width: V.width, height: V.height }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
     await context.addInitScript(seeded());
+    await context.addInitScript(() => { try { if (!localStorage.getItem("folio.atlas2.study")) localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the plain Map, as above: the Personal Atlas names studied places alone
     const page = await context.newPage();
     const errors = [];
     page.on("pageerror", (e) => errors.push("pageerror: " + String(e).slice(0, 200)));
@@ -375,6 +376,7 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
     // the largest Text size: nothing leaves the frame, the targets stay, the menu scrolls inside itself
     const ctx2 = await browser.newContext({ viewport: { width: V.width, height: V.height }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
     await ctx2.addInitScript(seeded("huge"));
+    await ctx2.addInitScript(() => { try { if (!localStorage.getItem("folio.atlas2.study")) localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the plain Map, as above: the Personal Atlas names studied places alone
     const pg = await ctx2.newPage();
     await pg.goto(base + "#map", { waitUntil: "load" });
     await pg.waitForSelector(".atlas2[data-ready='1']", { timeout: 180000 });

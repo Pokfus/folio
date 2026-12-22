@@ -184,7 +184,7 @@ async function palettes(browser) {
   check("night: the hue is kept (the three linear channels scale by one factor)", Math.max.apply(null, hue) - Math.min.apply(null, hue) < 0.01, hue.map((v) => v.toFixed(3)).join(" "));
   check("night: the river is at least 3:1 against the dark land and the dark sea", cr(n.river, n.land) >= 3 && cr(n.river, n.ocean) >= 3, `land ${cr(n.river, n.land).toFixed(2)}, sea ${cr(n.river, n.ocean).toFixed(2)}`);
   check("night: the river names' own colour is unchanged (#7eb6e4)", n.water === "#7eb6e4" && hex(n.waterInk) === "#7eb6e4", n.water + " / " + hex(n.waterInk));
-  check("light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6f9b, from #1f7aaa) and not the names' ink", hex(l.river) === "#1b6f9b" && hex(l.waterInk) !== "#1b6f9b", hex(l.river));
+  check("light: the river is v1's blue deepened to 3:1 over the countries' grey (#1b6d98, from #1f7aaa) and not the names' ink", hex(l.river) === "#1b6d98" && hex(l.waterInk) !== "#1b6d98", hex(l.river));
   const unexpected = errors.filter((e) => !/favicon/.test(e));
   check("palette: no page errors", unexpected.length === 0, unexpected.slice(0, 3).join(" | "));
 }
