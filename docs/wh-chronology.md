@@ -551,12 +551,13 @@ Filled batch by batch, from the source each row names.
 | Pagan Kingdom: chronicle date of walls / usual dates / Thaton (tradition) / king flees (annals) | 849 / 1044 – 1287 / 1057 / 1284 CE | Mezzino; Aung-Thwin; Stadtner (`wh-558`) |
 | Đại Việt: independence / Đại Cồ Việt / named (annals) / Ming rule / Vijaya taken / name replaced | 938 – 939 / 968 / 1054 / 1407 – 1427 / 1471 / 1804 CE (last Ming troops leave January 1428; Lê dynasty 1428) | Ku; Trần Thị Xuân; Sun (`wh-559`; `wh-560` is `undatable`) |
 | Borobudur: built / cleared / van Erp / UNESCO project | c. 780 – 850 / 1814 / 1907 – 1911 / 1973 – 1983 CE | Iwamoto; Krom (`wh-561`) |
-| Anuradhapura: village / Chola conquest | c. 800 – 700 BCE / 993 – 1017 CE | Coningham et al.; Sastri; Geiger (`wh-562`; `wh-563` and `wh-564` are `undatable`) |
-| Malacca Sultanate: first recorded / ruler made king / Portuguese took | 1403 / 1405 / 1511 CE | Wade (Ming Shilu); Pires (`wh-565`) |
-| Ghana Empire: Awdaghust / al-Bakri wrote / conquest claim | 1054 / c. 1067 / 1076 (disputed) CE | Masonen and Fisher; Conrad and Fisher (`wh-566`) |
-| Sijilmasa: founded (tradition) / Ibn Battuta leaves / revolt / Leo sees ruins | c. 757 – 758 / 14 February 1352 / c. 1393 / c. 1510 CE | Villar; Gibb and Beckingham (`wh-567`) |
-| Mali Empire: Kirina (one reckoning) / Ibn Battuta at Mali / Timbuktu lost / Gambia held | c. 1235 / 1352 – 1353 / c. 1433 / 1594 CE | Niane; Gibb and Beckingham; Ly-Tall (`wh-568`; `wh-569` is `""`) |
-| Mansa Musa: reigned / pilgrimage | c. 1312 – 1337 / 1324 – 1325 CE | British Library; Northwestern University (`wh-570`) |
+| Anuradhapura: village / capital / Chola conquest | c. 900 – 800 BCE / c. 400 – 300 BCE / 993 – 1017 CE | FU Berlin; Bebermeier et al.; Lucero et al.; Strickland; Sastri; Geiger (`wh-562`; `wh-563` and `wh-564` are `undatable`) |
+| Malacca Sultanate: founded / ruler made king / Portuguese took | c. 1400 / 1405 / August 1511 CE | OpenStax; Wade (Ming Shilu); Pires; Commentaries of Dalboquerque (`wh-565`) |
+| Ghana Empire: Awdaghust destroyed / al-Bakri wrote / Soso overtake it | 1054 or 1055 / c. 1068 / c. 1200 CE | de Medeiros; OpenStax; Niane (`wh-566`; the conquest of 1076 is not a date: Conrad and Fisher) |
+| Sijilmasa: founded (tradition) / Marinid siege / Ibn Battuta leaves / revolt / Leo sees ruins | 757 or 758 / 1274 / February 1352 / c. 1393 / c. 1510 CE | Villar Iglesias; Gibb and Beckingham; Godener (`wh-567`) |
+| Mali Empire: Kirina (one reckoning) / height under Musa and Sulayman / Ibn Battuta at Mali / Timbuktu lost / Gambia held / broke up | c. 1235 / c. 1312 – 1360 / 1352 – 1353 / c. 1433 / 1594 / after c. 1600 CE | Niane; Gibb and Beckingham; Ly-Tall; Jansen (`wh-568`) |
+| Sundiata Keita: Kirina / reigned / died (estimates) | c. 1235 / c. 1235 – 1255 / c. 1255 CE | Niane; Gibb and Beckingham (`wh-569`; Delafosse’s reckoning has 1230 – 1255) |
+| Mansa Musa: reigned / pilgrimage | c. 1312 – 1337 (or 1307 – 1332) / 1324 – 1325 CE | British Library; Collet; Niane (`wh-570`) |
 | Timbuktu: said founded (al-Sa'di) / Musa's visit / Songhai takes / Moroccans take | c. 1100 / c. 1325 / 1468 / 1591 CE | al-Sa'di; Cissoko (`wh-571`) |
 | Songhai Empire: Sonni Ali / Askia Muhammad / Tondibi | 1464 – 1492 / 1493 – 1528 / March 1591 CE (12 April in the *Tarikh es-Soudan*) | Cissoko; Kaba (`wh-572`) |
 | Kanem–Bornu: first Muslim mai / letter to Cairo / court to Bornu | c. 1086 – 1097 / 1391 – 1392 / c. 1400 CE (Barth, Palmer; al-Qalqashandi) | Barth; Palmer; Fisher (`wh-573`) |
@@ -1458,16 +1459,16 @@ wh-557: 1113; 1150
 wh-558: 849; 1044; 1287; 3,000
 wh-559: 938; 939; 1054; 1407; 1427; 1471; 1804
 wh-560: 400; 300; 500; 1944
-wh-561: 780; 1814; 1973; 1983
-wh-562: 800; 700; 377; 993; 160
-wh-563: 1700; 3,500; 1512
-wh-564: 100; 800; 900
-wh-565: 1403; 1405; 1511
-wh-566: 1054; 1067; 1076
+wh-561: 780; 850; 1814; 1973; 1983; 123; 72
+wh-562: 900; 800; 400; 300; 993; 1017; 122
+wh-563: 1498; 1621
+wh-564: 800; 900; 1700s
+wh-565: 1400; 1405; 1511
+wh-566: 1054; 1055; 1068; 1200
 wh-567: 757; 758; 1274; 1393; 1510
-wh-568: 1235; 1352; 1353; 1433
-wh-569: 1217; 1235; 1255
-wh-570: 1280; 1312; 1324; 1325; 1337
+wh-568: 1235; 1312; 1360; 1433; 1600
+wh-569: 1235; 1255
+wh-570: 1312; 1324; 1325; 1337
 wh-571: 1100; 1325; 1468; 1591
 wh-572: 1464; 1492; 1493; 1528; 1591
 wh-573: 1086; 1097; 1391; 1392; 1400
