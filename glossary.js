@@ -17844,7 +17844,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Marius_and_Sulla": "107 – 78 BCE",
 "Third_Servile_War": "73 – 71 BCE",
 "Julius_Caesar": "c. 100 – 44 BCE",
-"Gallic_Wars": "58 – 51 BCE",
+"Gallic_Wars": "58 – 50 BCE",
 "Caesars_civil_war": "49 – 45 BCE",
 "Assassination_of_Julius_Caesar": "15 March 44 BCE",
 "Augustus": "63 BCE – 14 CE",

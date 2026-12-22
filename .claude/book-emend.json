@@ -721,6 +721,7 @@
   {"ch":184,"in":"text","from":"one of the brigantiues with","to":"one of the brigantines with","kind":"scan misreading","why":"n read as u; non-word, 'brigantines' 128 times in the book"}
  ],
  "diodorus-library": [
+  {"ch":17,"in":"text","from":"against the acropolis of at Athens","to":"against the acropolis at Athens","kind":"typo","why":"two prepositions left side by side; 'of at' cannot be read"},
   {"ch":12,"in":"text","from":"usual punishment, fledfor refuge","to":"usual punishment, fled for refuge","kind":"run-together","why":"'fled for' run together"},
   {"ch":15,"in":"text","from":"were unworthy offirst rank","to":"were unworthy of first rank","kind":"run-together","why":"'of first' run together"},
   {"ch":3,"in":"text","from":"as large as the stone offruit,","to":"as large as the stone of fruit,","kind":"run-together","why":"'of fruit' run together"},
@@ -1326,6 +1327,7 @@
   {"ch":12,"in":"note","from":"covered with scales,, and","to":"covered with scales, and","kind":"typo","why":"a stray mark after the comma, printed so (vol. II p. 75)"}
  ],
  "herodotus-histories": [
+  {"ch":7,"in":"text","from":"and it for this that they are preparing","to":"and it is for this that they are preparing","kind":"typo","why":"the verb is lost; 'it is for this that' is the only reading"},
   {"ch":1,"in":"text","from":"who set it up in the the temple of Hera","to":"who set it up in the temple of Hera","kind":"doubled word","why":"dittography; 'the the' cannot stand"},
   {"ch":1,"in":"text","from":"not a man of no ambitition,","to":"not a man of no ambition,","kind":"typo","why":"syllable doubled"},
   {"ch":1,"in":"text","from":"had led them there.The Lydians","to":"had led them there. The Lydians","kind":"run-together","why":"space lost after the full stop"},
@@ -3229,6 +3231,7 @@
   {"ch":6,"in":"text","from":"top of the desert hills. .</p>","to":"top of the desert hills.</p>","kind":"garbage","why":"a second, spaced full stop at the end of the paragraph"}
  ],
  "plato-dialogues": [
+  {"ch":4,"in":"text","from":"closed his mouth and eyes.Such was the end","to":"closed his mouth and eyes. Such was the end","kind":"run-together","why":"the space between two sentences is lost"},
   {"ch":7,"in":"text","from":"there is, accorling to my reckoning","to":"there is, according to my reckoning","kind":"typo","why":"non-word; 'according' is the only reading"},
   {"ch":7,"in":"note","from":"disprove our arguuents respecting","to":"disprove our arguments respecting","kind":"typo","why":"non-word; 'arguments'"},
   {"ch":7,"in":"text","from":"let us asume that this","to":"let us assume that this","kind":"typo","why":"non-word; 'assume'"},
