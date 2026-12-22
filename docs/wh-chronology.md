@@ -563,11 +563,11 @@ Filled batch by batch, from the source each row names.
 | Kanem–Bornu: Sayfawa dynasty / court to Bornu / Idris Alooma | c. 1075 – 1846 / c. 1382 – 1387 / c. 1564 – 1596 CE | Lange; Barkindo; Magnavita (`wh-573`) |
 | Hausa Kingdoms: Rumfa of Kano / jihad of Uthman dan Fodio | c. 1463 – 1499 / 1804 – 1808 CE | Adamu; Last (`wh-574`) |
 | Kingdom of Benin: royal line begins (estimates) / Portuguese reach / British take the city | c. 1200 – 1300 / 1486 / February 1897 CE | Ryder; Bondarenko and Roese; Igbafe (`wh-575`) |
-| Benin Bronzes: plaques made / looted / returns began | c. 1500 – 1700 / 1897 / 2022 CE | Cleveland Museum of Art; Staatliche Museen zu Berlin (`wh-576`) |
-| Swahili coast: culture begins / stone towns / autonomy wanes | c. 600 – 700 / c. 1000 – 1100 / c. 1500 – 1600 CE | Brielle et al. (`wh-577`) |
-| Kilwa Kisiwani: first settled / first coins / Ibn Battuta / Portuguese fort | c. 800 – 900 / c. 980 – 1000 / 1331 / 1505 – 1507 CE | Horton et al.; Barbosa (`wh-578`) |
-| Great Zimbabwe: occupied / walls begun / older peak view | c. 1000 – 1800 / c. 1200 / 1300 – 1450 CE | Chirikure (`wh-579`) |
-| Kingdom of Kongo: founding story / Portuguese come / king baptised / Afonso | c. 1350 / 1482 – 1483 / 1491 / 1506 – 1543 CE | Thornton (`wh-580`) |
+| Benin Bronzes: plaques made / looted / returns | c. 1500 – 1700 / 1897 / 2022 and 2025 CE | Cleveland Museum of Art; Pitt Rivers Museum; Staatliche Museen zu Berlin; NPR (`wh-576`) |
+| Swahili coast: culture begins / coral mosques / Oman takes over | c. 600 – 700 / c. 1000 – 1100 / 1698 CE | Brielle et al.; Vernet (`wh-577`) |
+| Kilwa Kisiwani: first settled / first coral building and coins / Ibn Battuta / Portuguese sack | c. 800 – 900 / c. 980 – 1000 / 1331 / 1505 CE | Horton et al.; Mayr (`wh-578`) |
+| Great Zimbabwe: occupied / walls begun / height | c. 1000 – 1800 / c. 1200 / c. 1300 – 1500 CE | Chirikure et al. (`wh-579`) |
+| Kingdom of Kongo: founding / Portuguese come / king becomes Catholic / Afonso I / Mbwila | c. 1350 – 1400 / 1483 / 1491 / 1506 – 1543 / 1665 CE | Thornton; Royal Museum for Central Africa (`wh-580`) |
 | Zagwe dynasty: ruled (Piovanelli) | c. 1137 – 1270 CE (Derat: from the 11th century; Muehlbauer: 12th) | Piovanelli; Derat; Muehlbauer (`wh-581`) |
 | Lalibela: occupied from / UNESCO listing | c. 900 – 1000 CE / 1978 | Bosc-Tiessé et al.; UNESCO (`wh-582`; `wh-583`, `wh-584` are `undatable`) |
 | Makuria: royal tombs / baqt / throne hall a mosque | c. 450 – 550 / 651 – 652 / 29 May 1317 CE | Then-Obłuska; Khan (`wh-585`; `wh-586` and `wh-587` are `undatable`) |
@@ -1475,10 +1475,10 @@ wh-573: 1075; 1846; 1382; 1387; 1564; 1596
 wh-574: 1463; 1499; 1804; 1808
 wh-575: 1200; 1300; 1486; 1897
 wh-576: 1500; 1700; 1897; 2022; 512
-wh-577: 600; 700; 1000; 1100; 1500; 1600
+wh-577: 600; 700; 1000; 1100; 1698
 wh-578: 800; 900; 980; 1000; 1331; 1505
 wh-579: 1000; 1200; 1300; 1500; 252
-wh-580: 1350; 1482; 1483; 1491; 1506; 1543
+wh-580: 1350; 1400; 1483; 1506; 1543; 1665
 wh-583: 1300; 1352; 1353; 1790
 wh-584: 1000; 1100; 1500; 1600; 1652
 wh-581: 1137; 1270
