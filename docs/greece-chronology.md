@@ -659,10 +659,10 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Peloponnesian War | 431 – 404 BCE; the Corcyra alliance 433 BCE; the Peace of Nicias 421 BCE; the Sicilian expedition sailed 415 BCE; Sparta renewed the war 413 BCE; Aegospotami 405 BCE; Athens surrendered in the spring of 404 BCE | Lendering, Livius (`gr-521`) |
-| Thucydides | born c. 460 BCE and died c. 395 BCE on Livius's reckoning (an estimate, on the date line since 2026-10-23; no ancient source fixes them); general in Thrace when Amphipolis fell 424 BCE; banished for 20 years (423 BCE on one reckoning); the history breaks off in 411 BCE | Thucydides 4.104–106, 5.26; Lendering, Livius (including the "Thucydides (historian)" stub for the life dates); Stronk's review (`gr-522`) |
+| Peloponnesian War | 431–404 BCE, 27 years; years only, as the day of the attack on Plataea is disputed (new moon of 8 March or 7 April 431); Peace of Nicias 421; Decelea and the loss in Sicily 413; surrender in spring 404 | Thucydides 2.2, 5.20, 5.26; Xenophon, Hellenica 2.2; Munro 1937; Kulesza 2022 (`gr-521`) |
+| Thucydides | born c. 460 BCE (modern estimate, no ancient source); general 424 BCE; exiled for 20 years; history breaks off 411; alive in 404; year of death unknown | Thucydides 2.48, 4.104–107, 5.26, 8.109; Mynott 2013; Low 2023 (`gr-522`) |
 | Prophasis | no line: a word, not an event; its sense in Thucydides 1.23 is debated | LSJ s.v. πρόφασις; Noonan 1992; Heath 1986 (`gr-523`) |
-| Epidamnus | founded 627 BCE; the war with Corcyra 435 BCE (436 BCE on Lendering's dating, used on no card) | Sestieri, Princeton Encyclopedia; Oldfather's note to Diodorus 12.30 (`gr-524`) |
+| Epidamnus | founded 627 BCE in Jerome’s version of Eusebius (“late 7th century BCE” is the safe form; 626/625 in others); besieged and taken by Corcyra 435 BCE (Diodorus files the affair under 439/438 – 438/437 BCE) | Davis et al. 2003; Castiglioni 2018; Oldfather’s note to Diodorus 12.30 (`gr-524`) |
 | Battle of Sybota | 433 BCE | Lendering, Livius; Sferruzza's review (`gr-525`) |
 | Potidaea | founded about 600 BCE; revolted 432 BCE; surrendered in the winter of 430/429 BCE; taken by Philip II 356 BCE (Diodorus files the revolt under 435/434 BCE) | Alexander, Princeton Encyclopedia; Attic Inscriptions Online, IG I³ 1179; Hoffmann 1975 (`gr-526`) |
 | Megarian Decree | in force by summer 432 BCE, date of the vote unknown (views: 439, c. 434/433, shortly before 432 BCE); repeal refused 432/431 BCE; Megara’s defection 446 BCE | Thuc. 1.67, 1.114, 1.139–144; Stadter 1984; McDonald 1994 (`gr-527`) |
@@ -1902,9 +1902,9 @@ gr-517: 444
 gr-518: 431; 413; 1897
 gr-519: 434; 433; 405
 gr-520: 425
-gr-521: 431; 404; 421; 413
-gr-522: 460; 424; 411; 395
-gr-524: 627
+gr-521: 431; 421; 413
+gr-522: 460; 424; 411; 404
+gr-524: 627; 435
 gr-525: 433
 gr-526: 600; 432; 430
 gr-527: 446; 432; 431

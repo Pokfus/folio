@@ -16985,7 +16985,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jōmon_period": "c. 16,500 – 2,400 years ago",
 "Mehrgarh": "c. 8000 BCE (excavators); c. 5200 – 4900 BCE (redated)",
 "Herodotus": "c. 484 – after 430 BCE",
-"Thucydides": "c. 460 – c. 400 BCE",
+"Thucydides": "c. 460 BCE – after 404 BCE",
 "Aristotle": "384 – 322 BCE",
 "Plato": "c. 428 – 348/347 BCE",
 "Plutarch": "c. 45 – after 119 CE",
