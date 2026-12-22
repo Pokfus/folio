@@ -384,82 +384,89 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 
 Filled batch by batch from `cnh-101` (B11 on). **The protected lines** of the second hundred's individuals
 (`cnh-102`, `113`–`115`, `132`, `133`, `135`–`137`, `147`–`149`, `151`, `159`, `166`–`168`, `174`, `182`, `186`, `189`,
-`192`, `195`) are pinned below to their lines as they stood on main on 2026-11-12, and are not rows of this table.
+`192`, `195`) are pinned below and are not rows of this table. *(Dec 2026: the protection is void for `cnh-101`–`200`:
+the full audit rewrote every data section to four checked rows, and the pins below follow it; `docs/full-audits/cnh-101-200.md`.)*
 
 | event | the collection says | source |
 |---|---|---|
 | Shang royal women attested (Wu Ding to the conquest) | c. 1250 – 1046 BCE | Lee 2002 (`cnh-101`) |
-| the fall of the Shang: the Project / Nivison / Liu Xin | 1046 BCE / 1040 BCE / 1122 BCE | `cnh-103` |
-| Muye: the Project / one reading of the Li gui / traditional | 1046 BCE / 1044 BCE / 1122 BCE | Lee 2002 (`cnh-104`) |
-| the Zhou account composed (the Western Zhou chapters) | c. 1046 – 771 BCE | Schaberg; Lee (`cnh-105`) |
-| the Shang in later memory: the Shiji / the bones identified | c. 100 BCE / 1899 | `cnh-106` |
+| the fall of the Shang: usual / also used / Liu Xin / the spread of at least 44 proposals | 1046 BCE / 1045 BCE / 1122 BCE / 1130 – 1018 BCE | Liu et al. 2021 (`cnh-103`, `cnh-065`) |
+| Muye: usual / one 2023 study (1046 a first march, 1044 the battle) / traditional | 1046 BCE / 1044 BCE / 1122 BCE | Liu et al. 2021; Zhang 2023 (`cnh-104`) |
+| the Zhou account composed (the Western Zhou chapters) | c. 1046 – 771 BCE | `cnh-105` (some chapters are dated later) |
+| the Shang in later memory: the fall / the Shiji / the bones recognised as writing | 1046 BCE / c. 100 BCE / 1899 | `cnh-106` |
 | the oracle-bone archives inscribed | c. 1250 – 1046 BCE | `cnh-107` |
-| Shang chronology: conventional / Liu Xin's end / the eclipses | c. 1600 – 1046 BCE / 1122 BCE / 1201 – 1181 BCE | Pankenier (`cnh-108`) |
-| first chariots beyond the Urals / wheat in central China / the chariot in China | c. 2000 – 1800 BCE / c. 1500 BCE / c. 1200 BCE | `cnh-109` |
-| the first securely dated year | 841 BCE | `cnh-110` |
+| Shang chronology: traditional / usual today / the lunar eclipses / the yearly record begins | 1766 – 1122 BCE / c. 1600 – 1046 BCE / often placed around 1200 BCE (one study: 1322 – 1278) / 841 BCE | Liu et al. 2021; Fracasso 2013; Pang et al. 1998 (`cnh-108`, `cnh-093`) |
+| steppe chariots east of the Urals / wheat in central China / the chariot at Anyang | c. 2000 – 1800 BCE / by the late 2nd millennium BCE / by c. 1200 BCE | `cnh-109` |
+| the yearly record of Chinese history begins | 841 BCE | `cnh-110` |
 | the Zhou dynasty / Western / Eastern | c. 1046 – 256 BCE / c. 1046 – 771 BCE / 770 – 256 BCE | `cnh-111` |
-| the Western Zhou / the first dated year / the capital lost | c. 1046 – 771 BCE / 841 BCE / 771 BCE | `cnh-112` |
-| the Three Guards rise | c. 1042 BCE (no end year in any source read) | `cnh-116` |
-| the Mandate attested / recast under the Western Han | c. 1046 – 771 BCE / 206 BCE – 8 CE | `cnh-117` |
-| the Shuowen's definition of tian / presented | 100 CE / 121 CE | Legge (`cnh-118`) |
-| fengjian practised | c. 1046 – 771 BCE | `cnh-119` |
+| the Western Zhou / the yearly record begins / the capital lost | c. 1046 – 771 BCE / 841 BCE / 771 BCE | `cnh-112` |
+| King Wen leads the Zhou / King Wu reigns / the Duke of Zhou's regency | c. 1099 – 1050 BCE / c. 1049 – 1043 BCE / c. 1042 – 1036 BCE (modern estimates; no birth year in any source read) | Major and Cook 2017 (`cnh-113`–`115`) |
+| the Three Guards rise | c. 1042 BCE (no end year in any source read; the *Hanshu*'s three overseers include Wugeng) | `cnh-116` |
+| the Mandate attested / the last dynasty to claim it falls | from c. 1046 BCE / 1911 | `cnh-117` |
+| fengjian practised / replaced by commanderies everywhere | from c. 1046 BCE / 221 BCE | `cnh-119` |
 | the eastern colonies under the kings / as rival states | c. 1046 – 771 BCE / 770 – 221 BCE | `cnh-120` |
-| Chengzhou founded (one reckoning) / the court moves east | c. 1036 BCE / 770 BCE | `cnh-121` |
-| Western Zhou royal ritual / bronze inscriptions cast / zongfa practised | c. 1046 – 771 BCE | `cnh-122`, `cnh-123`, `cnh-125` |
-| the ritual reform / its scale in force | c. 850 BCE / c. 850 – 600 BCE | `cnh-124` |
-| the Documents: oldest chapters / Fu Sheng's text at court / the stone classics cut / Mei Ze's Old Text | c. 1046 – 771 BCE / 179 – 157 BCE / 175 CE / 317 – 322 CE | Chavannes (`cnh-126`) |
-| the Shijing: Maspero / another dating / the Wu envoy hears it in Lu | c. 900 – 500 BCE / c. 1200 – 600 BCE / 543 BCE | `cnh-127` |
-| the "double dawn" (the Project's calculation) | 21 April 899 BCE | `cnh-128` |
-| the well-field attested (the Mencius) / Wang Mang's revival | c. 380 – 300 BCE / 9 CE | `cnh-129` |
+| Chengzhou founded: one modern reckoning / the traditional one / the court moves east | c. 1036 BCE / 1109 BCE / 770 BCE | Zhang 2023; Legge (`cnh-121`) |
+| Western Zhou royal ritual / bronze inscriptions made | c. 1046 – 771 BCE | `cnh-122`, `cnh-123` |
+| zongfa: described in the *Liji* / its principles seen in inscriptions | compiled c. 100 – 1 BCE / by about 900 BCE or a little later (not known for the dynasty's start) | Falkenhausen 2006 (`cnh-125`) |
+| the ritual reform / its standards in force | c. 850 BCE on one influential account (others: 10th – early 9th century BCE) / c. 850 – 600 BCE | Falkenhausen 2006 (`cnh-124`) |
+| the Documents: oldest speeches / the Xiping stones / the Old Text presented | often c. 1046 – 771 BCE, disputed / 175 – 183 CE / early 4th century CE | Meyer 2021 (`cnh-126`) |
+| the Shijing | c. 1000 – 600 BCE (some accounts to c. 400 BCE) | Meisterernst 2019 (`cnh-127`) |
+| the "double dawn" (one reading of the *Bamboo Annals*, disputed) | April 899 BCE (printed as the 19th and as the 21st) | Zhang 2023; Pang et al. 1998 (`cnh-128`) |
+| the well-field first described (the Mencius) / Wang Mang's ban on sales / lifted | c. 300 BCE / 9 CE / 12 CE | `cnh-129` |
 | Western Zhou warfare | c. 1046 – 771 BCE | `cnh-130` |
-| the Xianyun: the Duo You ding battle (one dating) / the capital sacked | 816 BCE / 771 BCE | Shaughnessy; Li Feng (`cnh-131`) |
-| the Gonghe regency: the Project / Zhang 2023 | 841 – 828 BCE / 850 – 837 BCE | `cnh-134` |
-| the sack of Haojing | 771 BCE | `cnh-138` |
-| the move east: the received date / Legge's conversion / King Ping's reign | 770 BCE / 769 BCE / 770 – 720 BCE | `cnh-139` |
-| the Western Zhou / the hoards buried | c. 1046 – 771 BCE / c. 771 BCE | `cnh-140` |
-| the Eastern Zhou: the king's end / the last lord's | 770 – 256 BCE / 770 – 249 BCE | `cnh-141` |
-| the Spring and Autumn period: two ends / the chronicle | c. 770 – 475 BCE / 770 – 453 BCE / 722 – 481 BCE | `cnh-142` |
+| the Xianyun wars / the Duo You ding battle | mainly 9th – early 8th century BCE / perhaps 816 BCE (one study; others under King Li) | Shaughnessy 1985; Major and Cook 2017 (`cnh-131`) |
+| King Mu / King Li / his death / King Xuan / Qianmu / King You | c. 976 – 922 BCE (others from 957 or 956) / c. 877 – 841 BCE (others from 857 or 853) / 828 BCE / 827 – 782 BCE / 789 BCE / 781 – 771 BCE (one study: 790 – 780) | `cnh-132`, `cnh-133`, `cnh-135`, `cnh-136` |
+| the Gonghe regency | 841 – 828 BCE (one study moves it to 850 – 837; the usual dates are defended) | Shaughnessy 2023 (`cnh-134`) |
+| the sack of Haojing | 771 BCE, by the usual dates | `cnh-138` |
+| the move east: the usual date / on one reading of the Xinian / King Ping's reign | 770 BCE / 738 BCE / 770 – 720 BCE | Milburn 2016; Zhang 2023 (`cnh-139`) |
+| the Western Zhou | c. 1046 – 771 BCE (the hoards' burial about 771 BCE is probable, not dated) | `cnh-140` |
+| the Eastern Zhou / the last king dies / the last lord falls | 770 – 256 BCE / 256 BCE / 249 BCE (two events, not rival dates) | Falkenhausen 2006 (`cnh-141`, `cnh-145`) |
+| the Spring and Autumn period / other ends in use / the chronicle | c. 770 – 476 BCE / 481, 479, 453 BCE / 722 – 481 BCE | Falkenhausen 2006 (`cnh-142`) |
 | the Spring and Autumn Annals: the Gongyang and Guliang end / the Zuo end | 481 BCE / 479 BCE | `cnh-143` |
-| the Zuo Zhuan completed | c. 300 BCE | `cnh-144` |
-| the king wounded at Xuge: the Shiji (Chavannes) / Legge | 707 BCE / 706 BCE | `cnh-145` |
-| the first hegemony: the Juan meeting / the Shiji / the royal grant | 680 BCE / 679 BCE / 667 BCE | `cnh-146` |
-| Kuiqiu: the Shiji / Legge (cnh-147's protected line) | 651 BCE / 650 BCE | `cnh-147` |
+| the Zuo Zhuan: last entry / completed | 468 BCE / c. 300 BCE by the usual view, disputed | Falkenhausen 2006; Pines 2009 (`cnh-144`) |
+| King Huan beaten by Zheng at Xuge | 707 BCE (Legge’s conversion prints 706: not a rival date) | Major and Cook 2017 (`cnh-145`) |
+| the first hegemony: the Zuo Zhuan's and Sima Qian's year / the meeting preferred by some modern accounts / the royal grant | 679 BCE / 680 BCE / 667 BCE | Legge; Eno 2010; Maspero (`cnh-146`) |
+| Kuiqiu | 651 BCE (Legge's conversion prints 650: not a rival date) | Pankenier 1999 (`cnh-147`, `cnh-160`) |
+| Duke Huan of Qi / Guan Zhong's death / Chonger's exile / Duke Wen of Jin | 685 – 643 BCE / 645 BCE / 655 – 636 BCE / 636 – 628 BCE (birth years only estimated) | Major and Cook 2017 (`cnh-147`–`149`) |
 | Chengpu | 632 BCE | `cnh-150` |
-| Qi: founded / usurped / the old line ends / conquered | c. 1046 BCE / 386 BCE / 379 BCE / 221 BCE | `cnh-152` |
-| Jin: traditional founding / usurped by Quwo / split recognised / ended | 1106 BCE / 678 BCE / 403 BCE / 376 BCE | `cnh-153` |
-| Chu: kingship claimed / taken / Ying lost / conquered | c. 886 BCE / 703 BCE / 278 BCE / 223 BCE | `cnh-154` |
-| Qin: traditional Feizi / made a lord / capital moved / unification | 897 BCE / 770 BCE / 350 BCE / 221 BCE | `cnh-155` |
-| Lu: the chronicle / the duke exiled / destroyed | 722 – 481 BCE / 517 BCE / 249 BCE | `cnh-156` |
-| Song: the bid to lead / the peace meeting / destroyed | 641 – 637 BCE / 546 BCE / 286 BCE | `cnh-157` |
-| Yue: at war with Wu / overthrown by Chu | 510 – 473 BCE / 333 BCE | `cnh-158` |
-| covenants: Kuiqiu (Legge) / the Houma and Wenxian tablets | 650 BCE / c. 442 – 424 BCE | `cnh-160` |
-| Spring and Autumn warfare | c. 770 – 475 BCE | `cnh-161` |
-| the partition of Jin: divided / recognised / dissolved | 453 BCE / 403 BCE / 376 BCE | `cnh-162` |
-| the Warring States: three openings | c. 475 / 453 / 403 – 221 BCE | `cnh-163` |
-| the seven states formed / conquered | 403 – 386 BCE / 230 – 221 BCE | `cnh-164` |
-| Wei: ascendancy / recognised / destroyed | 424 – 340 BCE / 403 BCE / 225 BCE | `cnh-165` |
-| Shang Yang's reforms: first / second decrees | 356 BCE / 350 BCE | `cnh-169` |
+| Qi: founded / Duke Huan / Tian ruler recognised / the exiled last duke dies (the Shiji) / conquered | probably soon after 1046 BCE / 685 – 643 BCE / 386 BCE / 379 BCE / 221 BCE | `cnh-152` |
+| Jin: origin / Quwo's line wins the throne / Xintian the capital / split / recognised / last duke removed | early Western Zhou (1106 BCE is a later reckoning) / 678 BCE / 585 BCE / 453 BCE / 403 BCE / 376 BCE | Falkenhausen 2006; Eno 2010 (`cnh-153`) |
+| Chu: royal title taken / King Zhuang / Ying lost / conquered | 704 BCE / 613 – 591 BCE (Bi: 597 BCE) / 278 BCE / 223 BCE | Qiang 2021; Pines 2018 (`cnh-154`, `cnh-151`) |
+| Qin: Feizi's grant / made a lord / Xianyang the capital / unification | under King Xiao, by one estimate c. 891 – 886 BCE / 770 BCE / 350 BCE / 221 BCE | Pines et al. 2014 (`cnh-155`) |
+| Lu: the chronicle / the duke exiled / destroyed by Chu | 722 – 481 BCE / 517 BCE / 249 BCE (another Shiji chapter implies c. 255 BCE) | `cnh-156` |
+| Song: Duke Xiang / the assembly / the Hong battle / the peace covenant / title of king / destroyed | 650 – 637 BCE / 641 BCE / 638 BCE / 546 BCE / 318 BCE / 286 BCE | `cnh-157` |
+| Yue: at war with Wu / overthrown by Chu | 496 – 473 BCE / between c. 334 and 306 BCE (disputed; not a fixed 333) | `cnh-158` |
+| covenants: the peace covenant / the Houma and Wenxian tablets | 546 BCE / 5th century BCE (one study: c. 442 – 424 BCE for some) | `cnh-160` |
+| Spring and Autumn warfare | c. 770 – 476 BCE | `cnh-161` |
+| the partition of Jin: divided / recognised / last duke ousted | 453 BCE / 403 BCE / 376 BCE (another Shiji chapter still moves a ruler of Jin later) | `cnh-162` |
+| the Warring States: openings in use | c. 475 / 481 / 453 / 403 – 221 BCE | Falkenhausen 2006 (`cnh-163`) |
+| Han, Zhao, Wei recognised / the Tian of Qi / the seven stand out / Qin conquers the other six | 403 BCE / 386 BCE / by about 300 BCE / 230 – 221 BCE | `cnh-164` |
+| Wei: Marquis Wen / King Hui's league / Maling / destroyed | c. 445 – 396 BCE (424 – 387 in the Shiji) / 356 BCE / 341 BCE / 225 BCE | Milburn 2016; Eno 2010 (`cnh-165`, `cnh-167`) |
+| Shang Yang's reforms: court debate / first / second decrees | 359 BCE / usually 356 BCE / 350 BCE | `cnh-169` |
 | Qin after Shang Yang / royal title / Shu taken | 338 – 221 BCE / 325 BCE / 316 BCE | `cnh-170` |
-| Warring States warfare / cavalry adopted in Zhao | c. 475 – 221 BCE / 307 BCE | `cnh-171` |
-| the crossbow: first known / common / massed at Maling | c. 500 – 400 BCE / c. 400 – 300 BCE / 341 BCE | `cnh-172` |
-| mass infantry: Wu and Yue / in use / Yique and Changping | 506 – 476 BCE / 453 – 221 BCE / 293 BCE, 260 BCE | `cnh-173` |
-| iron: oldest casting / wide use | c. 500 BCE / c. 400 – 300 BCE | `cnh-175` |
-| coinage: the Guanzhuang mint / unified | c. 640 – 550 BCE / 221 BCE | Zhao et al. 2021 (`cnh-176`) |
-| cities: the period / Zhao's capital moved / Linzi sacked | 453 – 221 BCE / 386 BCE / 284 BCE | `cnh-177` |
-| the alliances: the league / the joint attack / unification | 333 BCE / 318 BCE / 221 BCE | `cnh-178` |
-| Zhang Yi in office in Qin | 328 – 312 BCE | Maspero (`cnh-179`) |
+| Li Kui / Shang Yang | fl. c. 400 BCE (c. 455 – 395 or 391 are estimates) / born c. 390 (estimate), Lord of Shang 340, killed 338 BCE | `cnh-166`, `cnh-168` |
+| Warring States warfare | c. 475 (or 453) – 221 BCE; cavalry is older than Zhao's dress order of 307 BCE | `cnh-171` |
+| the crossbow: oldest trigger dug up / the Shiji's massed crossbows at Maling | c. 600 – 500 BCE (Qufu) / 341 BCE | `cnh-172` |
+| mass infantry: Wu and Yue / in use / Changping | 506 – 476 BCE / 453 – 221 BCE / 260 BCE | `cnh-173` |
+| iron: oldest castings / annealing | c. 900 – 700 BCE (two scraps, perhaps accidental) / by c. 500 – 400 BCE | Han and Chen 2013 (`cnh-175`) |
+| coinage: the Guanzhuang mint / round coins / Qin's ban liang / after conquest | c. 640 – 550 BCE / from about 350 BCE / 336 BCE / 221 BCE | Zhao et al. 2021 (`cnh-176`) |
+| cities: the period / Han takes Zheng's capital / Linzi sacked | 453 – 221 BCE / 375 BCE / 284 BCE | `cnh-177` |
+| the alliances: joint attacks on Qin / unification (the league of 333 BCE is only the Shiji's story of Su Qin) | 318, 296 and 287 BCE / 221 BCE | Pines 2020 (`cnh-178`) |
+| Zhang Yi: minister of Qin, died / Su Qin died | from 328, c. 309 BCE / 284 BCE (older books: d. 318) | Maspero; Pines 2020 (`cnh-179`) |
 | Maling: the Shiji / the Bamboo Annals | 341 BCE / 343 BCE | `cnh-180` |
-| Changping | 260 BCE | `cnh-181` |
-| the Jixia: active / peak (Meyer) | c. 356 – 221 BCE / 319 – 284 BCE | `cnh-183` |
-| the Four Lords active | c. 299 – 238 BCE | `cnh-184` |
-| the Zhanguo Ce compiled / the Song editions | c. 100 – 1 BCE / 1146 – 1147 | Chavannes (`cnh-185`) |
-| Qu Yuan's rebuke / King Huai trapped / his death in Qin | 311 BCE / 299 BCE / 296 BCE | Chavannes (`cnh-186`) |
-| the Li Sao written / Liu Xiang (the collection) | c. 300 BCE / c. 77 – 6 BCE | `cnh-187` |
+| Changping / Bai Qi: Ying taken, death | 260 BCE / 278, 257 BCE (birth year unknown) | `cnh-181`, `cnh-182` |
+| the Jixia: founding / King Xuan's favour | unknown / 319 – 301 BCE | Weingarten 2015 (`cnh-183`) |
+| the Four Lords: Mengchang's alliance / Handan saved / Chunshen killed | 298 BCE / 257 BCE / 238 BCE | `cnh-184` |
+| the Zhanguo Ce: covers / compiled / restored by Zeng Gong | c. 453 – 221 BCE / after 26 BCE (Liu Xiang's lifetime is not the date) / 11th century | Pines 2020; Kim 2019 (`cnh-185`) |
+| Qu Yuan: usual dates / King Huai's death in Qin | c. 340 – 278 BCE (modern estimates; no source before the Han) / 296 BCE | Zikpi 2014; Williams (`cnh-186`) |
+| the Li Sao / the first Chuci / Wang Yi's edition | c. 300 BCE if by Qu Yuan / 1st century BCE, probably by Liu Xiang (his lifetime is not the date) / 2nd century CE | Zikpi 2014, 2018 (`cnh-187`) |
 | the conquest of the six states (Han 230, Zhao 228, Wei 225, Chu 223, Yan 222, Qi 221) | 230 – 221 BCE | Chavannes (`cnh-188`) |
-| the last Zhou king dies / the eastern lord annexed: Hirth / Chavannes | 256 BCE / 249 BCE / 250 BCE | `cnh-190` |
-| the Qin dynasty: to the surrender / to the last ruler's year / the revolt | 221 – 206 BCE / 221 – 207 BCE / 209 BCE | `cnh-191` |
+| the end of the Zhou: West Zhou and King Nan / East Zhou | 256 BCE / 249 BCE (250 in Chavannes is a conversion, not a rival date) | Falkenhausen 2006 (`cnh-190`) |
+| the Qin dynasty: Ziying's surrender (one event, late 207 by the Western calendar, usually counted as 206) / the revolt | 221 – 206 BCE (some count to 207) / 209 BCE | Major and Cook 2017 (`cnh-191`) |
+| Qin Shi Huang: life / king / emperor; books burned / scholars killed | 259 – 210 BCE / 247 / 221 BCE; 213 / 212 BCE | `cnh-192` |
+| Li Si: life / chancellor | c. 280 (estimate) – 208 BCE / after 221, by 213 BCE (214 is Giles's alone) | `cnh-195` |
 | the unification / the title huangdi in use | 221 BCE / 221 BCE – 1912 | `cnh-193`, `cnh-194` |
-| fengjian abolished / counties formed in Qin / the edict restated | 221 BCE / 350 BCE / 209 BCE | `cnh-196`, `cnh-197`, `cnh-198` |
+| fengjian abolished / small towns merged into counties in Qin (counties are older, in Chu) / pint measure / second edict | 221 BCE / 350 BCE / 344 BCE / 209 BCE | `cnh-196`, `cnh-197`, `cnh-198` |
 | the script ordered uniform | 221 BCE | `cnh-199` |
 | Qin law: the Yuelu cases / empire-wide / the Shuihudi tomb | 246 – 222 BCE / 221 – 206 BCE / 217 BCE | `cnh-200` |
 
@@ -1250,29 +1257,29 @@ cnh-097: 3300; 2000
 cnh-098: 1250; 1046
 cnh-099: 1250; 1046
 cnh-100: 1250; 1046
-cnh-102: 1105; 1075; 1046
-cnh-113: 1112; 1100; 1050
-cnh-114: 1097; 1046; 1043
-cnh-115: 1042; 1035
-cnh-132: 992; 976; 922
+cnh-102: 1046
+cnh-113: 1099; 1050
+cnh-114: 1049; 1043; 1046
+cnh-115: 1042; 1036
+cnh-132: 976; 922
 cnh-133: 877; 841; 828
-cnh-135: 827; 782
-cnh-136: 795; 781; 780; 771
-cnh-137: 781; 779; 771
-cnh-147: 685; 643; 650
-cnh-148: 720; 685; 645; 656
-cnh-149: 696; 654; 636; 632; 628
-cnh-151: 613; 591; 606
-cnh-159: 496; 465; 473; 472
-cnh-166: 455; 407; 395
-cnh-167: 424; 387; 403
-cnh-168: 390; 340; 338
-cnh-174: 325; 299; 307; 295
-cnh-182: 332; 280; 258
-cnh-186: 332; 314; 295
+cnh-135: 827; 782; 789
+cnh-136: 781; 771
+cnh-137: 781; 771
+cnh-147: 685; 643; 667; 651
+cnh-148: 685; 645
+cnh-149: 655; 636; 628; 632
+cnh-151: 613; 591; 597
+cnh-159: 496; 465; 473
+cnh-166: 400
+cnh-167: 445; 396; 424; 387; 406; 403
+cnh-168: 390; 359; 340; 338
+cnh-174: 325; 299; 307; 296; 295
+cnh-182: 278; 260; 257
+cnh-186: 340; 278
 cnh-189: 227
-cnh-192: 259; 247; 221; 210
-cnh-195: 280; 214; 208
+cnh-192: 259; 210; 247; 221
+cnh-195: 280; 208
 cnh-206: 250; 221; 209; 215
 cnh-210: 219; 210
 cnh-215: 233; 207; 206; 202
@@ -1450,82 +1457,82 @@ cnh-991: 403; 387
 cnh-993: 31; 38
 cnh-1000: 1930; 1971; 2015
 cnh-101: 1250; 1046
-cnh-103: 1046; 1040; 1122
-cnh-104: 1046; 1044; 1122
+cnh-103: 1046
+cnh-104: 1046
 cnh-105: 1046; 771
-cnh-106: 1046; 100; 1899
+cnh-106: 1046; 1899
 cnh-107: 1250; 1046
-cnh-108: 1600; 1046; 1122; 1201; 1181
-cnh-109: 1250; 1046; 2000; 1800; 1500; 1200
-cnh-110: 1250; 1046; 100; 841
+cnh-108: 1766; 1122; 1600; 1046; 1200; 841
+cnh-109: 2000; 1800; 1250; 1046; 1200
+cnh-110: 1250; 1046; 841; 100
 cnh-111: 1046; 256; 771; 770
-cnh-112: 1046; 771; 841
+cnh-112: 1046; 771
 cnh-116: 1042
-cnh-117: 1046; 771; 206; 8
-cnh-118: 1046; 771; 100
-cnh-119: 1046; 771
-cnh-120: 1046; 771; 770; 221
-cnh-121: 1036; 770
+cnh-117: 1046
+cnh-118: 1046; 771
+cnh-119: 1046; 771; 221
+cnh-120: 1046
+cnh-121: 1036; 1109; 770
 cnh-122: 1046; 771
 cnh-123: 1046; 771
 cnh-124: 850; 600
-cnh-125: 1046; 771
-cnh-126: 1046; 771; 179; 157; 175; 317; 322
-cnh-127: 900; 500; 1200; 600
-cnh-128: 1046; 771; 899
-cnh-129: 380; 300; 9
+cnh-125: 1046; 771; 100; 1
+cnh-126: 1046; 771; 175; 183
+cnh-127: 1000; 600
+cnh-128: 841; 1046
+cnh-129: 300; 9; 12
 cnh-130: 1046; 771
-cnh-131: 816; 771
-cnh-134: 841; 828; 850; 837
+cnh-131: 816
+cnh-134: 841; 828
 cnh-138: 771
-cnh-139: 770; 769; 720
+cnh-139: 770; 720
 cnh-140: 1046; 771
 cnh-141: 770; 256; 249
-cnh-142: 770; 475; 453; 722; 481
+cnh-142: 770; 476; 453; 722; 481
 cnh-143: 722; 481; 479
-cnh-144: 722; 479; 300
-cnh-145: 771; 707; 706; 256
-cnh-146: 680; 679; 667
+cnh-144: 722; 468; 300; 221
+cnh-145: 771; 707; 325; 256; 249
+cnh-146: 679; 667; 632
 cnh-150: 632
-cnh-152: 1046; 386; 379; 221
-cnh-153: 1106; 678; 403; 376
-cnh-154: 886; 703; 278; 223
-cnh-155: 897; 770; 350; 221
-cnh-156: 722; 481; 517; 249
-cnh-157: 641; 637; 546; 286
-cnh-158: 510; 473; 333
-cnh-160: 650; 442; 424
-cnh-161: 770; 475
+cnh-152: 1046; 685; 643; 221
+cnh-153: 636; 628; 585; 376; 453
+cnh-154: 704; 278; 223
+cnh-155: 770; 350; 221
+cnh-156: 722; 481; 249
+cnh-157: 638; 546; 286
+cnh-158: 473; 334; 306
+cnh-160: 651; 546; 500; 400
+cnh-161: 770; 476; 632
 cnh-162: 453; 403; 376
 cnh-163: 475; 453; 403; 221
 cnh-164: 403; 386; 230; 221
-cnh-165: 424; 340; 403; 225
+cnh-165: 445; 396; 403; 356; 341
 cnh-169: 356; 350
 cnh-170: 338; 221; 325; 316
-cnh-171: 475; 221; 453; 307
-cnh-172: 500; 400; 300; 341
-cnh-173: 506; 476; 453; 221; 293; 260
-cnh-175: 500; 400; 300
-cnh-176: 640; 550; 221
-cnh-177: 453; 221; 386; 284
-cnh-178: 333; 318; 221
-cnh-179: 328; 312
+cnh-171: 475; 453; 221
+cnh-172: 600; 500; 341
+cnh-173: 453; 221; 260
+cnh-175: 900; 700; 500; 400
+cnh-176: 640; 550; 336
+cnh-177: 453; 221; 284
+cnh-178: 318; 296; 287; 221
+cnh-179: 328; 309; 284
 cnh-180: 341; 343
 cnh-181: 260
-cnh-183: 356; 221; 319; 284
-cnh-184: 299; 238
-cnh-185: 100; 1146; 1147
-cnh-187: 300; 77; 6
+cnh-183: 319; 301
+cnh-184: 257; 238
+cnh-185: 453; 26
+cnh-187: 300; 100; 200
 cnh-188: 230; 221
-cnh-190: 256; 249; 250
-cnh-191: 221; 206; 207; 209
-cnh-193: 221
-cnh-194: 221; 1912
+cnh-190: 256; 249
+cnh-191: 221; 206; 207
+cnh-193: 230; 221
+cnh-194: 221
 cnh-196: 221
 cnh-197: 350; 221
-cnh-198: 221; 209
+cnh-198: 344; 221; 209
 cnh-199: 221
-cnh-200: 246; 222; 221; 206
+cnh-200: 246; 222; 217; 1975
 cnh-201: 244; 217; 1975
 cnh-202: 213; 212
 cnh-203: 220; 212
