@@ -21408,7 +21408,6 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pacific_Railroad_Surveys": "1853–1855",
 "Great_American_Desert": "1810–1870s",
 "Treaty_of_Fort_Laramie_(1851)": "1851",
-"Fugitive_slaves_in_the_United_States": "1643–1865",
 "Great_Dismal_Swamp_maroons": "c. 1680–1865",
 "Stono_Rebellion": "1739",
 "Gabriel's_Rebellion": "1800",
