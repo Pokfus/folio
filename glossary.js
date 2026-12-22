@@ -22451,9 +22451,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Deir_el-Medina": "c. 1504–1069 BCE",
 "Ramesses_XI": "c. 1099 – 1069 BCE",
 "Shoshenq_I": "c. 945–924 BCE",
-"High_Priest_of_Amun": "c. 1070–944 BCE (as rulers of Thebes)",
-"Bab_el-Gasus": "c. 1069–945 BCE",
-"Greenfield_Papyrus": "c. 1069–945 BCE",
+"High_Priest_of_Amun": "New Kingdom to 25th Dynasty; governed the south c. 1069–945 BCE",
+"Bab_el-Gasus": "c. 1069–945 BCE; opened 1891",
+"Greenfield_Papyrus": "c. 1069–945 BCE, probably near the end",
 "Statue_of_Karomama,_the_Divine_Adoratrice_of_Amun": "c. 945–715 BCE",
 "Hoshea": "c. 732–722 BCE",
 "Osorkon_Bust": "c. 924–889 BCE",
@@ -24505,7 +24505,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pinedjem_I": "11th century BCE",
 "Psusennes_I": "c. 1039–991 BCE",
 "Royal_tombs_of_Tanis": "c. 1039–773 BCE",
-"Silver_coffin_of_Psusennes_I": "c. 991 BCE"
+"Silver_coffin_of_Psusennes_I": "c. 991 BCE",
+"Sons_of_Horus": "Old Kingdom to Roman Period",
+"Cartonnage": "First Intermediate Period to Roman Period"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32087,7 +32089,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Shepenupet_I": ["Shepenwepet I","Shepnupet I"],
 "High_Priest_of_Amun": ["High Priests of Amun","First Prophet of Amun","First Priest of Amun","High Priest of Amun-Re"],
 "Sons_of_Horus": ["Four Sons of Horus","sons of Horus"],
-"Bab_el-Gasus": ["Bab el-Gassus","Bab el Gasus","Second Cache","Tomb of the Priests of Amun"],
+"Bab_el-Gasus": ["Bab el-Gassus","Bab el Gasus","Bab el-Gusus","Second Cache","Tomb of the Priests of Amun"],
 "Cartonnage": ["cartonnage"],
 "Greenfield_Papyrus": ["Papyrus Greenfield","Papyrus of Nesitanebetisheru","Papyrus of Nesitanebtashru"],
 "Statue_of_Karomama,_the_Divine_Adoratrice_of_Amun": ["Statue of Karomama","Karomama statue","Statue of Karomama, the Divine Adoratrice of Amun","bronze of Karomama"],
