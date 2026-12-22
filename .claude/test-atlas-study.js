@@ -507,8 +507,8 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     const table = GP.ATLAS_GLOSSARY_PLACES.ids;
     const popup = async (page, key) => {
       await page.goto(`http://127.0.0.1:${PORT}/#card/wh-016`, { waitUntil: "load" });
-      await page.waitForSelector(`[data-k="${key}"]`, { timeout: 60000 });
-      await page.click(`[data-k="${key}"]`); await sleep(500);
+      await page.waitForSelector(`[data-k="${key}"]:visible`, { timeout: 60000 });   // the first link on the card may sit in a closed fold
+      await page.click(`[data-k="${key}"]:visible`); await sleep(500);
       return page.$(`.gloss-win[data-k="${key}"] .gloss-map`);
     };
     // the registry place opens, flown to, with its card (Phase 5: always — the preview switch is gone)
