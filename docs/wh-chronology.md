@@ -418,7 +418,7 @@ Filled batch by batch, from the source each row names.
 | Fall of the Han: Yellow Turbans / Dong Zhuo takes the capital / abdication | 184 / 189 / 220 CE | de Crespigny; Theobald (`wh-413`) |
 | Three Kingdoms: span / Wu's emperor / Shu fell / Wei ended | 220 – 280 CE / 229 / 263 / 266 CE (Theobald ends Wei in 265) | de Crespigny; Theobald (`wh-414`) |
 | Buddhism in China: first evidence / An Shigao / Yungang / persecution | by 65 CE / c. 148 – 170 CE / 460 – 524 CE / 845 CE | Theobald; Zacchetti (`wh-415`) |
-| Kush: Napatan / Meroitic / 25th Dynasty | c. 1070 – 300 BCE (one study; a late 9th century BCE start also given) / c. 300 BCE – 350 CE / c. 747 – 656 BCE | Peeters et al.; Adams; Kendall (`wh-416`) |
+| Kush: Napatan / Meroitic / 25th Dynasty | from c. 900 – 700 to c. 300 BCE (one study counts from c. 1070) / c. 300 BCE – 350 CE / c. 747 – 656 BCE | Kuckertz 2021; Pope 2020; Peeters et al.; Kendall (`wh-416`) |
 | Meroë: settled / capital / Roman war | c. 800 – 600 BCE / by c. 300 BCE, perhaps from c. 590 BCE, to the end of the kingdom c. 350 CE / c. 25 BCE | Humphris and Scheibner; Carey et al.; Kendall (`wh-417`) |
 | Aksum: Aksumite phases / coinage / Ezana converts | c. 80 BCE – 825 CE (radiocarbon sequence) / c. 270 CE / c. 340 CE | Harrower et al. 2019; Phillipson (`wh-418`) |
 | Nok culture: span / figures made / iron smelting / first found | c. 1500 – 1 BCE / c. 900 – 400 BCE / from c. 750 – 550 BCE / 1928 | Champion et al. 2023; Breunig (`wh-419`) |
@@ -1316,7 +1316,7 @@ wh-412: 200; 100; 105
 wh-413: 184; 189; 220
 wh-414: 220; 280; 263; 266
 wh-415: 65; 402; 460; 524; 845
-wh-416: 1070; 300; 747; 656; 350
+wh-416: 900; 700; 300; 747; 656; 350
 wh-417: 800; 600; 300; 590; 350
 wh-418: 80; 825; 270; 340
 wh-419: 1500; 1; 900; 400; 750; 550

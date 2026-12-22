@@ -17884,7 +17884,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Han_dynasty": "206 BCE – 220 CE",
 "End_of_the_Han_dynasty": "184 – 220 CE",
 "Three_Kingdoms": "220 – 280 CE",
-"Kingdom_of_Kush": "c. 1070 BCE – 350 CE",
+"Kingdom_of_Kush": "c. 900 – 700 BCE to c. 350 CE",
 "Kingdom_of_Aksum": "c. 80 BCE – 825 CE",
 "Nok_culture": "c. 1500 – 1 BCE",
 "Bantu_expansion": "c. 6,000 – 4,000 years ago",
