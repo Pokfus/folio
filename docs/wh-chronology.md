@@ -193,7 +193,7 @@ Filled batch by batch, from the source each row names.
 | Ur ziggurat begun / Chogha Zanbil / Ur ziggurat rebuilt | c. 2100 BCE / c. 1250 BCE / 6th century BCE | `wh-177` |
 | Eridu first settled | c. 6000 – 5000 BCE (the 6th millennium) | Quenet et al. 2025 (`wh-178`) |
 | Early Dynastic period | c. 2900 – 2334 BCE | `wh-179` |
-| Ur: first village / last dated tablets | c. 5500 BCE / c. 500 – 400 BCE | `wh-180` |
+| Ur: first village / late dated tablet | c. 5500 BCE / 317 BCE (UET 4, 43; Woolley saw them end c. 450 BCE) | `wh-180` |
 | Royal Cemetery at Ur, royal tombs | c. 2600 – 2450 BCE (c. 2600 – 2500 by layers; Puabi c. 2450 in one account; one ox tooth, radiocarbon, c. 2580 – 2450) | Wencel 2018 (`wh-181`) |
 | Gilgamesh: possible reign (his existence is uncertain) / deified by | c. 2600 BCE / c. 2500 BCE | Kramer 1963; Steinkeller 2026 (`wh-182`) |
 | Epic of Gilgamesh: oldest copies / Standard version current | c. 1800 – 1500 BCE / c. 800 – 100 BCE | Robson (`wh-183`) |
@@ -1082,7 +1082,7 @@ wh-174: 3300; 75; 2900
 wh-177: 2100
 wh-178: 6000; 5000
 wh-179: 2900; 2334
-wh-180: 5500; 2100; 500; 400
+wh-180: 5500; 2100; 317
 wh-181: 2600; 2500; 1926
 wh-182: 2600; 2500
 wh-183: 1800; 1500; 800; 100
