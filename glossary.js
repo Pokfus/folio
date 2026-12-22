@@ -24385,7 +24385,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cleomenes_I": "Reigned c. 520 – 489 BCE",
 "Demaratus": "Reigned c. 515 – 491 BCE",
 "Socles": "Spoke at Sparta c. 504 BCE",
-"Battle_of_the_Champions": "Fought c. 546 BCE<br>Rematch sought 420 BCE"
+"Battle_of_the_Champions": "Fought c. 546 BCE<br>Rematch sought 420 BCE",
+"Attica": "Evacuated 480 BCE<br>Evacuated again 479 BCE",
+"Areopagus": "Lost powers 462/461 BCE<br>Last inscription early 390s CE",
+"Cylon": "Olympic victory 640 BCE<br>Coup c. 632 BCE",
+"Draco": "Laws given 621 BCE",
+"Draco's_homicide_law": "Enacted 621/620 BCE<br>Republished 409/408 BCE",
+"Hektemoroi": "Freed by Solon 594/593 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

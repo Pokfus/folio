@@ -381,13 +381,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | period or event | the collection says | source |
 |---|---|---|
-| Evacuation of Attica | 480 BCE, before Xerxes' army; again 479 BCE, when Mardonius's army crossed into it | Rous's review of Garland (`gr-276`) |
-| Synoecism of Attica | no date: an 8th-century BCE union on one reading, Cleisthenes' reforms of 508/507 BCE on another; both in prose, the line empty | Rönnberg's review of Osborne; Pritchard's review of Anderson (`gr-277`) |
-| Archons chosen by lot | from 487 BCE | Ambrose's review of Braun (`gr-279`) |
-| Areopagus | powers cut by Ephialtes 462/461 BCE; last inscription early 390s CE; perhaps stopped meeting after 396 CE | Carawan 1985; Rohmann 2023 (`gr-280`) |
-| Cylon | Olympic victor 640 BCE; coup attempt 636 BCE | Rhodes's review of Sève; Papakonstantinou's review of Gagarin (`gr-282`, `gr-283`). The old "c. 632" rested on a translator's note to Pausanias and is not used |
+| Attica | evacuated 480 BCE and again 479 BCE; about 2,600 km²; 139 demes from the end of the 6th century BCE | Rous’s review of Garland; Rhodes 2015 (`gr-276`, as `gr-172`) |
+| Synoecism of Attica | no agreed date: first told by Thucydides, late 5th century BCE; suggested dates 13th century BCE (Padgug), 8th century BCE (Osborne), completed 508/507 BCE (Anderson); Eleusis perhaps 7th century BCE or later | Papadimitriou 2017; Knodell 2021; the reviews of Osborne and Anderson (`gr-277`) |
+| Athenian autochthony | the claim for the whole people grows in the first half of the 5th century BCE; citizenship law 451/450 BCE | LaForse’s review of Lape; Leão 2012 (`gr-278`) |
+| Archons | list carved c. 425 BCE, beginning with Creon, 683/682 or 682/681 BCE; chosen by lot from 487 BCE; open to the zeugitai from 457 BCE (FHW prints 457/6) | Bradeen 1963; Carawan 1985; FHW, “Nine Archons” (`gr-279`, `gr-290`) |
+| Areopagus | powers cut by Ephialtes 462/461 BCE, a reform first described in the late 4th century BCE and doubted by Zaccarini 2018; Gallienus c. 265 CE; last inscription early 390s CE | *Constitution of the Athenians* 25; Zaccarini 2018; Rohmann 2023 (`gr-280`, as `gr-465`) |
 | Draco's laws | 621 BCE (621/620 BCE as an archon year) | Joyce's review of Schmitz (`gr-283`); Attic Inscriptions Online, IG I³ 104 (`gr-284`) |
-| Draco's homicide law republished | 409/408 BCE | IG I³ 104 (`gr-284`) |
+| Draco’s homicide law | enacted 621/620 BCE; republished on stone 409/408 BCE | Attic Inscriptions Online, IG I³ 104; Westbrook 2008 (`gr-284`) |
 | Solon's archonship and laws | 594/593 BCE; a minority dates the reforms to the 570s BCE | Whitehead's review of de Ste. Croix; Joyce's review of Schmitz; Domínguez's review of Almeida (`gr-281` – `gr-296`) |
 | Zeugitai | on the council from 508/507 BCE; archonship from 457 BCE (not 457/456); Brea colonists 445 BCE | Schmitz's review of Campa; Valdés Guía 2022 and Valdés Guía and Gallego 2010 (`gr-290`) |
 | Top two classes exempt from a fleet levy | 428 BCE | Valdés Guía and Gallego 2010 (`gr-289`) |
@@ -405,7 +405,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | The Hipparchan herm from Koropi | c. 525 – 514 BCE | AIO, IG I³ 1023 (`gr-301`) |
 | Tyrant-slayer statues | Antenor's pair soon after 510 BCE on the usual view, after Marathon on one; carried off by Xerxes 480 BCE; Critius and Nesiotes' pair 477/476 BCE | AIO, IG I³ 502; Keesling's review of Azoulay (`gr-303`) |
 | Cleisthenes archon under the tyrants | 525/524 BCE | Loomis's review of Lavelle; Lavelle 2014 (`gr-304`) |
-| Cylon's coup | the 7th century BCE (prose; `gr-282` keeps 636 BCE from its own sources) | Nakassis 2011 (`gr-304`); `gr-173`'s "about 632 BCE", from Papadopoulos's review of Frederiksen, brought to the same convention (2026-12-15) |
+| Cylon's coup | the 7th century BCE in prose; about 632 BCE, or perhaps 636 BCE, on the card itself | `gr-282`; `gr-173` and `gr-304` agree |
+| Cylon | Olympic victor 640 BCE; coup about 632 BCE, or perhaps 636 BCE | Rhodes’s review of Sève; Harris-Cline 1999; Sagstetter 2013; Thür 2018 (`gr-282`). Replaces the bare “636 BCE” |
 | The Athenian Acropolis | Neolithic traces; the ancient sanctuary ends in the late 5th century CE; Morosini's assault 1687; an archaeological site from 1834 | Rotroff's review of Hurwit (`gr-173`, its table) |
 | Fall of the Peisistratids | 510 BCE; the archon year of Harpactides 511/510 BCE | Forrest 1969; Ruebel 1973 (`gr-305`) |
 | Cleomenes and Isagoras besieged on the Acropolis | 508/507 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
@@ -1273,7 +1274,10 @@ sources when its batch comes round, and a disputed one given as a range.
 | event or person | date |
 |---|---|
 | Draco's laws | 621 BCE (621/620 BCE as an archon year; confirmed by B30–B32, `gr-283`, `gr-284`) |
+| Draco’s laws | 621 BCE (621/620 BCE as an archon year); replaced by Solon 594/593 BCE except on killing | Joyce 2024 (review); Rackham’s note to Politics 1274b; Attic Inscriptions Online (`gr-283`, `gr-284`) |
+| Hektemoroi | freed by Solon, probably 594/593 BCE | Whitehead 2004 (review); Sagstetter 2013 (`gr-285`) |
 | Solon's archonship | 594/593 BCE (confirmed by B30–B32, `gr-281` – `gr-296`) |
+| Eupatridae | Solon’s reform 594/593 BCE; the ten archons after Damasias about 580 BCE (Figueira: 579/578 BCE) | Whitehead 2004 (review); Figueira 1984 (`gr-281`) |
 | Peisistratus tyrant | 561/560 – 528/527 BCE, with two exiles (confirmed by B30–B32, `gr-297`) |
 | Hipparchus killed by Harmodius and Aristogeiton | 514 BCE (confirmed for `gr-300` by Forrest 1969) |
 | Hippias expelled | 510 BCE (confirmed by `gr-300` and `gr-305`; Ruebel gives the archon year of Harpactides as 511/510 BCE) |
@@ -1585,11 +1589,11 @@ gr-275: 479; 419
 gr-276: 480; 479
 gr-277: 508
 gr-278: 451
-gr-279: 594; 487
+gr-279: 594; 487; 457
 gr-280: 462; 390
-gr-281: 594
-gr-282: 640; 636
-gr-283: 636; 621; 594
+gr-281: 594; 580
+gr-282: 640; 632; 636
+gr-283: 621; 594
 gr-284: 621; 409
 gr-285: 594
 gr-286: 594
