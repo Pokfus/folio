@@ -52777,7 +52777,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               "NKVD",                                 // a secret police
               "Marius_and_Sulla", "Scythians", "Goths", "Vikings", "Huns", "Varangians"],
                                                       // two generals and peoples, tagged for fighting
-    religion: ["Goths", "Mongol_conquests", "Capitoline_geese",   // (Sep 2026)
+    religion: ["Goths", "Capitoline_geese",   // (Sep 2026)
                "Olympic_Games", "Founding_of_Rome", "Pueblo_Revolt", "Yellow_Turban_Rebellion", "Boxer_Rebellion",
                "Thirty_Years'_War", "Peace_of_Westphalia", "First_Jewish–Roman_War", "Sack_of_Rome_(410)",
                                                       // events with a religious side, not religious events
