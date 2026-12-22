@@ -18372,7 +18372,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Marco_Polo": "c. 1254 – 1324",
 "Medieval_university": "12th – 15th century",
 "Mongol_invasions_of_Japan": "1274 and 1281 CE",
-"Muromachi_period": "1338 – 1573 CE",
+"Muromachi_period": "1336 – 1573 CE",
 "Neo-Confucianism": "1017–1200",
 "Norman_Conquest": "1066 CE",
 "Pagan_Kingdom": "1044 – 1287",
