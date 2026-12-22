@@ -11668,6 +11668,28 @@
     "via": "add-place"
    }
   },
+  "pl:q23069794": {
+   "name": "Menelaion",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q23069794",
+   "at": [
+    22.4535,
+    37.0658
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Menelaion",
+   "manual": true,
+   "reason": "the Menelaion (gr-260)",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q1356770"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q2307647": {
    "name": "Palace of Facets",
    "kind": "site",
