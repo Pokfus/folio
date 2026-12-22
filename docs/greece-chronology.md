@@ -714,8 +714,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Decree of Demophantus | 410/409 BCE on the usual dating (the first sitting of the new Council, Cleigenes secretary); after the overthrow of the Thirty in 403 BCE on Harris’s; read out in court 400 BCE | Andocides 1.95–99; IG I³ 375 (AIO); Hansen 2015, 898–900; Harris 2014 (`gr-573`) |
 | Arginusae | 406 BCE (year only; Xenophon 120 Spartan ships, Diodorus 140; Athenian loss 25 ships, Spartan side over 69 or 77); Spartan peace offer after it accepted by Kulesza, on *Constitution of the Athenians* 34 | Xenophon, *Hellenica* 1.6; Diodorus 13.97–100; Kulesza 2022, 243–244 (`gr-574`) |
 | Trial of the generals | 406 BCE, a few weeks to months after Arginusae, around the festival of the Apaturia (no exact day); eight condemned, six executed; Plato and *Constitution of the Athenians* 34 say ten | Xenophon, *Hellenica* 1.7; Diodorus 13.101–103; Plato, *Apology* 32b; Carawan 2007 (`gr-575`) |
-| Lysander | Notium 406 BCE; Aegospotami 405 BCE; Athens taken 404 BCE; killed at Haliartus 395 BCE | Plutarch, *Lysander*; Kulesza 2022 (`gr-576`) |
-| Aegospotami; the siege; the surrender; the walls | Aegospotami 405 BCE; the siege 405 – 404 BCE (Piraeus closed in November 405 BCE on Kulesza's dating); surrender and the walls pulled down in the spring of 404 BCE | Xenophon, *Hellenica* 2.1–2; Plutarch, *Lysander*; Kulesza 2022 (`gr-577` – `gr-580`) |
+| Lysander | birth unknown (“c. 454 BCE” dropped, no source); Notium 406 BCE; Aegospotami 405 BCE; Athens 404 BCE; killed at Haliartus 395 BCE | Xenophon, *Hellenica* 1.5, 2.1–2.3, 3.5; Kulesza 2022, 247 (`gr-576`) |
+| Battle of Aegospotami | 405 BCE (no day or month in the sources); 180 Athenian ships; nine (Xenophon) or ten (Diodorus) escaped; 3,000 prisoners killed by Plutarch, 4,000 by Pausanias, no number in Xenophon | Xenophon, *Hellenica* 2.1.18–32; Diodorus 13.105–106; Plutarch, *Lysander* 9–13 (`gr-577`) |
+| Siege of Athens | late 405 BCE (Piraeus closed in November 405 on Kulesza’s dating) to spring 404 BCE; no month given flatly for the surrender (April on the usual modern view; 16 Munychion in Plutarch alone) | Xenophon, *Hellenica* 2.2; Kulesza 2022, 244–246 (`gr-578`) |
+| Surrender of Athens | spring 404 BCE; “April 404” is the usual modern month; Plutarch alone gives a day for Lysander’s takeover, 16 Munychion | Xenophon, *Hellenica* 2.2.19–23; Plutarch, *Lysander* 15; Kulesza 2022, 246 (`gr-579`) |
+| Demolition of the Long Walls | begun spring 404 BCE, not finished by the agreed date (Plutarch, Diodorus); Piraeus walls under repair June/July 394 BCE; Long Walls rebuilt between 394/393 and 392/391 BCE; Conon at Athens from spring 393 BCE | Xenophon, *Hellenica* 2.2.23; Matijašić 2026; IG II² 1656 (`gr-580`) |
 | Thirty Tyrants; Critias | ruled 404 – 403 BCE, about 8 months; Critias killed at Munychia 403 BCE | Xenophon, *Hellenica* 2.3–4; *Constitution of the Athenians* 34–38 (`gr-581`, `gr-582`) |
 | Thrasybulus | seized Phyle 404/403 BCE; moved the Theban alliance 395 BCE; killed at Aspendus 389 BCE (the glossary entry agrees) | Nudell 2023; Brownson's note to Xenophon 4.8.30; Princeton Encyclopedia (`gr-583`) |
 | Munychia; the amnesty | Munychia 403 BCE (May 403 BCE in the IEP); the amnesty sworn 403 BCE, with Xenophon mentioning the oaths only after Eleusis was retaken in 401 BCE | Xenophon, *Hellenica* 2.4; *Constitution of the Athenians* 39–40 (`gr-584`, `gr-585`) |
@@ -1966,11 +1969,11 @@ gr-572: 410
 gr-573: 410; 400
 gr-574: 406
 gr-575: 406
-gr-576: 405; 404; 395
+gr-576: 406; 405; 404; 395
 gr-577: 405
 gr-578: 405; 404
 gr-579: 404
-gr-580: 404
+gr-580: 404; 394
 gr-581: 404; 403
 gr-582: 415; 404; 403
 gr-583: 404; 403; 395; 389
