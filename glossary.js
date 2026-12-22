@@ -20723,15 +20723,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Land_Ordinance_of_1785": "20 May 1785",
 "Northwest_Ordinance": "13 July 1787",
 "Shays's_Rebellion": "1786–1787",
-"Annapolis_Convention_(1786)": "1786",
-"Constitutional_Convention_(United_States)": "1787",
-"Virginia_Plan": "1787",
-"New_Jersey_Plan": "1787",
+"Annapolis_Convention_(1786)": "11–14 September 1786",
+"Constitutional_Convention_(United_States)": "25 May – 17 September 1787",
+"Virginia_Plan": "29 May 1787",
+"New_Jersey_Plan": "15 June 1787",
 "Connecticut_Compromise": "16 July 1787",
 "Three-fifths_Compromise": "12 July 1787",
 "Fugitive_Slave_Clause": "29 August 1787",
 "Federalist_No._51": "6 February 1788",
-"Alexander_Hamilton": "c. 1755–1804",
+"Alexander_Hamilton": "1755 or 1757 – 1804",
 "Treaty_of_Amity_and_Commerce_(France–United_States)": "6 February 1778",
 "Decade_of_the_Brain": "1990–1999",
 "Scientist–practitioner_model": "1949",
@@ -24378,7 +24378,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Article_One_of_the_United_States_Constitution": "1787",
 "Article_Two_of_the_United_States_Constitution": "1787",
 "United_States_Electoral_College": "1787",
-"Article_Three_of_the_United_States_Constitution": "1787"
+"Article_Three_of_the_United_States_Constitution": "1787",
+"Supremacy_Clause": "1787",
+"Article_Five_of_the_United_States_Constitution": "1787",
+"The_Federalist_Papers": "1787–1788"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
