@@ -17160,7 +17160,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Book_of_the_Dead": "c. 1773 BCE – 2nd century CE",
 "First_Intermediate_Period": "c. 2160 – 2055 BCE",
 "Middle_Kingdom_of_Egypt": "c. 2055 – 1650 BCE",
-"Hyksos": "c. 1638 – 1530 BCE",
+"Hyksos": "c. 1650 – 1550 BCE",
 "New_Kingdom_of_Egypt": "c. 1550 – 1069 BCE",
 "Hatshepsut": "c. 1479 – 1458 BCE",
 "Thutmose_III": "c. 1479 – 1425 BCE",
@@ -24326,7 +24326,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Westcar_Papyrus": "c. 1645–1550 BCE",
 "Sahure": "c. 2487–2475 BCE",
 "Nyuserre_Ini": "c. 2445–2421 BCE",
-"Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE"
+"Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE",
+"Fourteenth_Dynasty_of_Egypt": "c. 1773–1650 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
