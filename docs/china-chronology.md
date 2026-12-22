@@ -480,18 +480,6 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | event | the collection says | source |
 |---|---|---|
 | the fall of the Qin: the revolt / the surrender / also dated | 209 BCE / 206 BCE / 207 BCE | `cnh-212`, as `cnh-191` |
-| the Shiji written / Chu Shaosun's additions | c. 100 BCE / 48 – 7 BCE | Chavannes (`cnh-241`) |
-| Weiyang Palace built / stormed / World Heritage | 199 – 198 BCE / 23 CE / 2014 | the *Shiji*; Gao et al. (`cnh-242`) |
-| regional inspectors / governors / inspectors again / governors again | 106 BCE / 7 BCE / 42 CE / 188 CE | de Crespigny (`cnh-243`) |
-| the consort clans: the earliest case / the last Han case | 188 – 180 BCE / 189 CE | Theobald (`cnh-244`) |
-| the Xin dynasty (Theobald: 8 CE) | 9 – 23 CE | Petersen; Giles (`cnh-245`) |
-| the Red Eyebrows rise / surrender | 18 CE / 27 CE | Theobald (`cnh-251`) |
-| Kunyang | 23 CE | `cnh-252` |
-| the Eastern Han | 25 – 220 CE | Theobald (`cnh-253`) |
-| Chengjia proclaimed / fell | 25 CE / 36 CE | the *Hou Hanshu* (`cnh-255`) |
-| Luoyang the Han capital | 25 – 190 CE | Bielenstein (`cnh-256`) |
-| the Protectorate: Cordier / Yu / revived / abandoned | 60 BCE / 59 BCE / 74 CE / 107 CE | `cnh-258` |
-| the Book of Han compiled | c. 54 – 80 CE | Theobald (`cnh-260`) |
 | the Filial and Incorrupt instituted / the quota reformed / tests added | 134 BCE / 92 CE / 132 CE | the *Hanshu*; de Crespigny (`cnh-264`) |
 | the Partisan Prohibitions: the first arrests / revived / lifted | 166 – 167 CE / 169 CE / 184 CE | `cnh-266` |
 | the White Horse Temple (traditional) | 68 CE | `cnh-267` |
@@ -560,6 +548,21 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | wangtian decreed / sales allowed again | 9 CE / 12 CE | the *Hanshu* chaps. 24, 99; Wilbur 1943 (`cnh-248`, `cnh-129`) |
 | the Yellow River: flood and split / breach and new northern channel / its great flood by the Sanyangzhuang excavators / Wang Jing’s works | soon after 2 CE / 11 CE / c. 14 – 17 CE / 69 – 70 CE | Major and Cook; the *Hanshu* chap. 99; Kidder and Liu; Ma et al. (`cnh-250`) |
 | the wuzhu first issued / abolished / issued again / replaced | 118 BCE / 9 CE / 40 CE / 621 CE | the *Hanshu* chaps. 6, 24; the British Museum; Lacouperie (`cnh-249`) |
+| Luoyang, Eastern Han capital | 25–190 CE; rebuilt as Wei capital 220 | Bielenstein 1976, 5, 89; UNESCO dossier 431 (`cnh-256`) |
+| Ban Chao | 32–102 CE; in the west 73–102; protector general 91; Gan Ying 97 | Hou Hanshu 47; de Crespigny 2025, 8–13, 21 (`cnh-257`) |
+| Protectorate of the Western Regions | 60 or 59 BCE–c. 16 CE; 74–75; 91–107 CE | Hanshu 96A; Yu 2004, 8, 97; de Crespigny 2025, 6–13 (`cnh-258`) |
+| Ban Gu | 32–92 CE; White Tiger Hall 79; inscription 89 | Hou Hanshu 40; de Crespigny 2003, 13–15 (`cnh-259`) |
+| Book of Han | from 54 CE, mostly done by c. 80, continued after 92 | Theobald; de Crespigny 2006, 65 (`cnh-260`) |
+| *Shiji* written | c. 100 BCE (Yang: about 94 BCE) | Major and Cook 2017; Yang (`cnh-241`) |
+| Weiyang Palace built | c. 200 – 198 BCE | *Hanshu* chap. 1 (200); *Shiji* chap. 8 (told under 199, finished 198) (`cnh-242`) |
+| Inspectors appointed / governors / inspectors / governors / inspectors / some governors | 106 / 7 / 5 / 1 BCE / 42 / 188 CE | *Hanshu* chaps. 10 and 19; de Crespigny 1981, 5–21 (`cnh-243`) |
+| Consort clans: Lü / Huo / Wang / Liang / He | 188–180 BCE / to 66 BCE / to 9 CE / to 159 CE / to 189 CE | Major and Cook 2017, 232–56; Theobald (`cnh-244`) |
+| Xin dynasty | 9 – 23 CE (some print 8) | Major and Cook 2017, 236–44; *Hanshu* chap. 99 (`cnh-245`) |
+| the Red Eyebrows rise / rout Lian Dan / enthrone Liu Penzi and take Chang’an / surrender | 18 CE / 22 CE / 25 CE / early 27 CE | the *Hou Hanshu* 11 and 1; Theobald; Major & Cook 243–50 (`cnh-251`) |
+| Kunyang | summer 23 CE (the sixth month) | *Hanshu* 99C; *Hou Hanshu* 1; de Crespigny (`cnh-252`) |
+| Eastern (Later) Han | 25–220 CE; court moved to Chang’an 190 CE | Major & Cook 249–57; de Crespigny (`cnh-253`) |
+| Emperor Guangwu (Liu Xiu) | b. 5 BCE; r. 25–57 CE; academy 29; civil war won 36 | Li 2026; de Crespigny 2006, 57; *Hou Hanshu* 1 (`cnh-254`) |
+| Chengjia (Gongsun Shu) | king 24, emperor 25, fell late 36 CE | *Hou Hanshu* 13; Major & Cook 250; Farmer 2020 (`cnh-255`) |
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
@@ -1318,6 +1321,15 @@ cnh-247: 6; 9
 cnh-248: 9; 12
 cnh-250: 11; 69
 cnh-249: 118; 621
+cnh-256: 190
+cnh-257: 73; 91; 102
+cnh-258: 60; 74; 91; 107
+cnh-259: 79; 92
+cnh-251: 18; 25; 27
+cnh-252: 23
+cnh-253: 25; 220
+cnh-254: 25; 57
+cnh-255: 25; 36
 cnh-302: 300; 313; 316; 317
 cnh-309: 337; 357; 385; 383
 cnh-312: 232; 310; 349

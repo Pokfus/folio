@@ -18223,7 +18223,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Regional_inspector": "From 106 BCE",
 "Wang_Mang": "45 BCE – 23 CE",
 "Wangtian": "9 – 12 CE",
-"Weiyang_Palace": "Built 199 – 198 BCE",
+"Weiyang_Palace": "Built c. 200 – 198 BCE",
 "Wuzhu": "118 BCE – 621 CE",
 "Xin_dynasty": "9 – 23 CE",
 "Accession_of_Alexander": "336 BCE",
@@ -24371,7 +24371,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sahure": "c. 2487–2475 BCE",
 "Nyuserre_Ini": "c. 2445–2421 BCE",
 "Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE",
-"Nanyue": "203–111 BCE"
+"Nanyue": "203–111 BCE",
+"Shiji": "Written c. 100 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
