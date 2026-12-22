@@ -776,6 +776,12 @@
     "gr-451": ["Pausanias"],
     "gr-464": ["Council"],
     "gr-465": ["Council", "Constitution"],
+    "gr-466": ["Council", "Constitution"],
+    "gr-467": ["Overseer"],
+    "gr-468": ["Council"],
+    "gr-470": ["Council"],
+    "gr-471": ["Council"],
+    "gr-472": ["Council"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

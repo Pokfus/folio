@@ -17496,10 +17496,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Dismissal_from_Ithome": "c. 462 BCE",
 "Ostracism_of_Cimon": "461 BCE",
 "Ephialtes": "d. c. 461 BCE",
-"Reform_of_the_Areopagus": "462 BCE",
+"Reform_of_the_Areopagus": "462/461 BCE",
 "Pericles": "c. 495 – 429 BCE",
-"Pericles'_citizenship_law": "451 BCE",
-"First_Peloponnesian_War": "c. 460 – 446 BCE",
+"Pericles'_citizenship_law": "451/450 BCE",
+"First_Peloponnesian_War": "c. 460 – 446/445 BCE",
 "Battle_of_Tanagra": "c. 457 BCE",
 "Battle_of_Oenophyta": "c. 457 BCE",
 "Egyptian_expedition": "c. 460 – 454 BCE",
@@ -24460,7 +24460,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nauri_Decree": "c. 1290 BCE",
 "Papyrus_Harris_I": "c. 1153 BCE",
 "Temple_of_Beit_el-Wali": "c. 1279–1213 BCE",
-"Turin_Papyrus_Map": "c. 1150 BCE"
+"Turin_Papyrus_Map": "c. 1150 BCE",
+"Athenian_democracy": "508/507 – 322 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
