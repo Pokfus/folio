@@ -535,9 +535,9 @@ Filled batch by batch, from the source each row names.
 | Goryeo: kingdom / peninsula united / Mongol invasions | 918 – 1392 / 936 CE / 1231 – 1259 | Heo; Song; Robinson; Encyclopedia of Korean Culture (`wh-540`) |
 | metal movable type: earliest record / oldest accepted survivor / first Joseon type / Gutenberg Bible | 1234 – 1241 / 1377 / 1403 / c. 1455 | Encyclopedia of Korean Culture; Ok; Shin et al.; University of Utah (`wh-541`) |
 | Heian period: capital moved / Fujiwara regency / retired emperors / end | 794 / 858 / 1086 / 1185 CE | Cambridge History of Japan 2; Princeton University Art Museum; Hurst (`wh-542`) |
-| the Tale of Genji: partly written by / read (‘fifty-some’ chapters) / first English version | 1008 / 1020 CE / 1882 | Tyler; McCormick; Henitiuk (`wh-543`) |
+| the Tale of Genji: partly written by / read (‘fifty-odd’ chapters) / first partial English version | 1008 / early 1020s CE / 1882 | Tyler; McCormick; World History Commons; Henitiuk (`wh-543`) |
 | samurai: levies ended / first warrior government / Korean invasions / Tokugawa period / swords banned / Satsuma | 792 / 1180s / 1592 – 1598 / 1600 – 1868 / 1876 / 1877 CE | Friday; Matsui; Yamada (`wh-544`) |
-| Kamakura shogunate: founded (by whose count) / Jōkyū / Jōei Code / Mongol invasions / ended | 1180, 1185 or 1192 / 1221 / 1232 / 1274, 1281 / 1333 CE | Kamakura Citizen Net; Country Studies; Friday (`wh-545`) |
+| Kamakura shogunate: founded (by whose count) / Jōkyū / Jōei Code / Mongol invasions / ended | 1180, 1185 or 1192 (the older schoolbook date) / 1221 / 1232 / 1274, 1281 / 1333 CE | McCarty; Mochida; Jinno; Friday (`wh-545`) |
 | Harsha: reigned / defeated by Pulakeshin II / Kanauj assembly | 606 – 647 / before 635 / 643 CE | Lee; Aihole inscription (`wh-546`) |
 | Chola dynasty: revival / Rajaraja I / Srivijaya raid / last record | c. 850 – 900 / 985 / 1025 / 1279 CE | Krishna Sastri; Venkayya; Kulke; Balasubrahmanyam (`wh-547`) |
 | Delhi Sultanate: sultanate / Alauddin Khalji / Timur sacks Delhi | 1206 – 1526 / 1296 – 1316 / 1398 CE | Hambly; Library of Congress (`wh-548`) |
