@@ -21233,7 +21233,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tell_el-Yahudiyeh_Ware": "c. 1750–1550 BCE",
 "Seqenenre_Tao": "before c. 1550 BCE",
 "Kamose": "c. 1555–1550 BCE",
-"Carnarvon_Tablet": "c. 1555–1550 BCE",
+"Carnarvon_Tablet": "c. 1550 BCE",
 "Kerma_culture": "c. 2450–1480 BCE",
 "Ahmose_I": "reigned c. 1550–1525 BCE",
 "Amenhotep_I": "c. 1525–1504 BCE",
@@ -24328,7 +24328,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nyuserre_Ini": "c. 2445–2421 BCE",
 "Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE",
 "Fourteenth_Dynasty_of_Egypt": "c. 1773–1650 BCE",
-"Sixteenth_Dynasty_of_Egypt": "c. 1650–1580 BCE"
+"Sixteenth_Dynasty_of_Egypt": "c. 1650–1580 BCE",
+"Tombos_(Nubia)": "c. 1500–656 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -30434,7 +30435,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Western_Deffufa": ["Lower Deffufa"],
 "Cusae": ["Qis","el-Qusiya","Kusae"],
 "Ahmose_I": ["Ahmosis I","Amosis I","Nebpehtire","Nebpehtyre"],
-"Tjaru": ["Tharu","Zaru","Hebua"],
+"Tjaru": ["Tharu","Zaru","Sile","Hebua"],
 "Ahmose,_son_of_Ebana": ["Ahmose son of Ebana","Ahmose, son of Abana","Ahmose son of Abana","Ahmose son of Ibana"],
 "Pyramid_of_Ahmose": ["Ahmose pyramid"],
 "Ahhotep_I": ["Aahhotep I","Queen Ahhotep","Ahhotpu"],
