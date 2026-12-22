@@ -835,61 +835,65 @@ single whip 1581 (`cnh-381`), the examinations ended 1905 (`cnh-348`, `cnh-427`)
 
 | event | the collection says | source |
 |---|---|---|
-| the Red Turban Rebellions | 1351 – 1368 | Karaseva (`cnh-501`) |
-| the Northern Yuan (Theobald's ruler list / his Yuan history) | 1368 – 1388 / 1368 – 1402 | Theobald (`cnh-502`) |
+| the Red Turban Rebellions: the rising / the rebel Song state / ended | May 1351 / 1355 / 1368 | Dardess; Karaseva (`cnh-501`) |
+| the Northern Yuan: from / the great defeat / its end (three definitions) | 1368 / 1388 / 1388, 1402 or 1635 | Theobald; Robinson; Taupier (`cnh-502`) |
 | the Ming | 1368 – 1644 | the *Mingshi* (`cnh-503`) |
-| the lijia tried / ordered everywhere | 1370 / 1381 | Theobald; Hucker (`cnh-505`) |
+| the lijia: early versions / ordered everywhere | 1369 – 1370 / 1381 | Tsurumi; the *Mingshi* (`cnh-505`) |
 | the Hu Weiyong case: Hu executed / Li Shanchang reached / closed with a pardon | 1380 / 1390 / 1393 | Hucker (`cnh-506`) |
 | the Central Secretariat created / adopted by the Yuan / abolished | 220 – 226 CE / 1260 / 1380 | Theobald (`cnh-507`) |
-| the Grand Secretariat formed / abolished | 1402 / 8 May 1911 | Dardess; Brunnert and Hagelstrom (`cnh-508`) |
-| the Jingnan campaign | 1399 – 1402 | Chan (`cnh-509`) |
-| Beijing renamed / made capital / confirmed / its outer wall | 1403 / 1421 / 1441 / 1553 | Sirén; Campbell; Theobald; Cho (`cnh-511`) |
+| the Grand Secretariat formed / set up by the Qing / abolished | 1402 / 1658 / May 1911 | Theobald; Tsai; Brunnert and Hagelstrom (`cnh-508`) |
+| the Jingnan campaign: began / Nanjing opened its gate | August 1399 / July 1402 | the *Mingshi*; Tsai (`cnh-509`) |
+| Beijing: named Dadu / renamed / Ming capital (confirmed 1441) / capital again | 1272 / 1403 / 1421 / 1949 | Campbell; the *Mingshi* (`cnh-511`) |
 | the Forbidden City ordered / finished / the court moved in / the museum | 1406 / 1420 / 1421 / 1925 | Campbell; the Palace Museum (`cnh-512`) |
-| the Yongle Encyclopedia ordered / finished / recopied / burned | 1403 / 1408 / 1562 – 1567 / 1900 | the Library of Congress (`cnh-513`) |
-| the treasure voyages: the first order / the span / the last order | 11 July 1405 / 1405 – 1433 / 29 June 1430 | Wade's *Ming Shi-lu* (`cnh-515`) |
-| the Tumu Crisis: the army out / the battle / the captive returned | 4 August 1449 / 1 September 1449 / 29 September 1450 | İzbasar (`cnh-517`) |
-| the Ming Great Wall: early walls / main building / the hollow towers | 1436 – 1464 / 1465 – 1620 / 1569 – 1571 | Yang, Zhang and Li (`cnh-518`) |
-| the wokou's worst raids | 1552 – 1557 | Liu (`cnh-520`) |
-| the haijin first ordered / partly lifted | 1371 / 1567 | Zurndorfer (`cnh-521`; Kung and Ma 1368) |
+| the Yongle Encyclopedia ordered / finished (sources differ) / recopied | 1403 / 1407 or 1408 / 1562 – 1567 | Li Zhengfen; Theobald; the Library of Congress (`cnh-513`) |
+| the treasure voyages: the first order / the seventh fleet home | 11 July 1405 / 1433 | Wade's *Ming Shi-lu* (`cnh-515`) |
+| the Tumu Crisis: the battle / the captive home / enthroned again | 1 September 1449 / 1450 / 1457 | İzbasar (`cnh-517`) |
+| the Ming Great Wall: the first long wall / large-scale work / the hollow towers | 1437 / from 1466 / 1569 – 1571 | Yang, Zhang and Li (Theobald later) (`cnh-518`) |
+| the wokou: the early wave on Korea / the worst raids on China | 1350 – 1419 / 1552 – 1557 | Peladan; Liu (`cnh-520`) |
+| the haijin first ordered / the crackdown / partly lifted | 1371 / 1548 – 1550 / 1567 | the *Mingshi*; Zurndorfer (`cnh-521`) |
 | the single whip first named / empire-wide | 1531 / 1581 | Theobald (`cnh-522`; agrees with `cnh-381`) |
-| the silver tax commutation / the tael abolished | 1436 / 1933 | Theobald; Ma and Zhao (`cnh-523`) |
-| Kraak ware developed / output collapsed | c. 1580 / 1644 | the V&A (`cnh-525`) |
-| the Jesuits' first residence / tolerated / suppressed | 1583 / 1692 / 1773 | Brucker; Cordier; Parr (`cnh-526`) |
+| the silver tax commutation / the tael abolished as money | 1436 / 1933 | the *Mingshi*; Ma and Zhao (`cnh-523`) |
+| Kraak ware first made (sources differ) / output collapsed | c. 1570 – 1580 / 1644 | the V&A; Canepa (`cnh-525`) |
+| the Jesuits' first house / tolerated / banned in the provinces / the order dissolved | 1583 / 1692 / 1724 / 1773 | Dunne; Hu (`cnh-526`) |
 | the Sanyan's three books | 1620 / 1624 / 1627 | Yang; Leggieri (`cnh-529`) |
 | the Imjin War / renewed / ended | 1592 / 1597 / 1598 | Batts and Noordam (`cnh-530`) |
 | the Donglin statutes / Yang Lian's impeachment / the purge | 1604 / 1624 / 1625 – 1626 | Theobald; Hucker (`cnh-531`) |
 | the Qing named / Beijing taken / the abdication | 1636 / 6 June 1644 / 12 February 1912 | Fang; Theobald; Couling (`cnh-535`) |
-| the banners: four / eight / the Mongol eight / the Chinese eight | 1601 / 1615 / 1635 / 1642 | Porter (`cnh-537`; Theobald 1591 for the first four) |
-| the Southern Ming's first court / last court | 1644 – 1645 / 1646 – 1662 | Kennedy and Yang in Hummel (`cnh-539`) |
-| the queue first ordered / enforced / widely cut off | 5 June 1644 / 1645 / 1911 | Unno-Yamazaki (`cnh-541`) |
-| the Yangzhou siege / the killing | 13 May 1645 / 20 – 29 May 1645 | Hummel (`cnh-542`) |
-| the Revolt of the Three Feudatories | 1673 – 1681 | Fang (`cnh-543`) |
-| the Battle of Penghu | July 1683 | the Penghu platform; Swisher (`cnh-544`) |
+| the banners: created / the Mongol and Chinese sets / abolished (two reckonings) | 1601 – 1615 / 1635 – 1642 / 1912 or the late 1920s | Porter; Theobald (1591 for the first four) (`cnh-537`) |
+| the Southern Ming | 1644 – 1662 | Theobald; Zhang (`cnh-539`) |
+| the queue first ordered / enforced / made optional | 1644 / 1645 / December 1911 | Unno-Yamazaki; Rhoads (`cnh-541`) |
+| Yangzhou stormed / the killing ended | 20 May 1645 / 29 May 1645 | Hummel; Yin (`cnh-542`) |
+| the Revolt of the Three Feudatories: began / ended | December 1673 / December 1681 | Hummel (`cnh-543`) |
+| the Battle of Penghu | 10 – 16 July 1683 | Po; Platform (`cnh-544`) |
 | the Treaty of Nerchinsk signed | 1689 (7 September; 27 August Old Style) | Hummel (`cnh-546`) |
-| the Dzungars invaded / destroyed | 1755 / 1757 – 1758 | Theobald; Hummel (`cnh-547`) |
-| the amban in Lhasa set (two datings) / reorganised / the reforms | 1727, or 1725 / 1751 / 1793 | Mayers; Theobald (`cnh-548`) |
-| the Grand Council founded / renamed / abolished | 1729 / 1732 / 8 May 1911 | Brunnert and Hagelstrom (`cnh-550`) |
-| the Siku Quanshu ordered / named / the first set / the last sets | 1772 / 1773 / 1782 / 1787 | the *Siku* page; the Library of Congress (`cnh-552`) |
-| the literary inquisition's recorded cases | 1647 – 1788 | Wang, Yu and Niu (`cnh-553`) |
-| the Macartney embassy sailed / landed / the audience / departed | 26 September 1792 / 5 August 1793 / 14 September 1793 / 7 October 1793 | Morse; Macartney (`cnh-556`) |
-| the one-port rule / the regulations / ended | 1757 / 1760 / 1842 | Morse and Hummel; Liu Yong (`cnh-557`) |
-| the White Lotus Rebellion | 1796 – 1804 | Hummel; Theobald (`cnh-558`) |
-| opium: the first edict / the Company's monopoly / imports banned / the offshore depot | 1729 / 1773 / 1800 / 1821 – 1839 | Morse (`cnh-559`) |
-| the First Opium War | 4 September 1839 – 29 August 1842 | Perdue; Theobald (`cnh-561`) |
-| the Treaty of Nanking signed / ratifications exchanged | 29 August 1842 / 26 June 1843 | Mayers (`cnh-562`) |
-| "unequal treaties": abrogation vowed / extraterritoriality given up | 7 July 1928 / 11 January 1943 | FRUS; Ma (`cnh-563`) |
-| the Taiping: began (two datings) / the capital fell | 1850, or 11 January 1851 / 19 July 1864 | Theobald; Morse (`cnh-564`) |
-| the Nian (two datings) | 1853 – 1868, or 1851 – 1868 | Orlandi et al. (`cnh-566`) |
-| the Second Opium War | 8 October 1856 – 24 October 1860 | Morse (`cnh-567`) |
+| the Dzungars: the usual founding date / in central Tibet / destroyed (sources differ) | 1635 / 1717 – 1720 / 1757 or 1758 | Theobald; Shim; Pilkington (`cnh-547`) |
+| the first resident ministers in Tibet (sources differ) / the reforms | 1727 or 1728 / 1751 and 1793 | Dabringhaus; Yu; the *Qingshi gao* (`cnh-548`) |
+| the Grand Council's war office (sources differ) / named Junjichu / abolished | 1729, 1730 or 1733 / 1732 / 8 May 1911 | Theobald; Dai; the *Qingshi gao*; Brunnert and Hagelstrom (`cnh-550`) |
+| the Siku Quanshu ordered / named / the first set / all seven sets | 1772 / 1773 / 1782 / 1787 | Hummel; Theobald (`cnh-552`) |
+| literary inquisition: Su Shi banished / the Zhuang case / the peak | 1079 / 1661 – 1663 / 1735 – 1796 | Koyama; Tangyuenyong (`cnh-553`) |
+| the Macartney embassy sailed / the audience | 26 September 1792 / 14 September 1793 | Harrison; Stevenson; Macartney (`cnh-556`) |
+| the one-port rule / the regulations / ended | 1757 / 1760 / 1842 | Grant; Liu Yong (`cnh-557`) |
+| the White Lotus Rebellion (the end: sources differ) | 1796 – 1804, or 1805 | He Hanwei on Dai; Theobald (`cnh-558`) |
+| opium: the first edict / the Company's control / imports banned / a legal import | 1729 / 1773 / 1796 and 1800 / 1858 | Tu; Connelly; UNODC (`cnh-559`) |
+| the First Opium War (some count from 1840) | 4 September 1839 – 29 August 1842 | Perdue; Theobald (`cnh-561`) |
+| the Treaty of Nanking signed / the agreements that added consular courts | 29 August 1842 / 1843 | Mayers; Stern (`cnh-562`) |
+| "unequal treaties": the slogan / all to be replaced / extraterritoriality given up | 1923 / 7 July 1928 / 11 January 1943 | Tse; FRUS; Ma (`cnh-563`) |
+| the Taiping: began (sources differ) / Nanjing taken / Nanjing fell | 1850 or 1851 / 19 March 1853 / 19 July 1864 | Theobald; Têng (`cnh-564`) |
+| Hong Xiuquan: born / Heavenly King / died | 1814 / 1851 / 1 June 1864 | Têng (1813 for the birth); Harrell-Washington (`cnh-565`) |
+| the Nian: began (sources differ) / the alliance / ended | 1851 or 1853 / September 1855 / August 1868 | Theobald; Zhang; Orlandi et al. (`cnh-566`) |
+| the Second Opium War / the palace burned | 8 October 1856 – 24 October 1860 / 18 – 19 October 1860 | Perdue and Sebring; Li; Morse (`cnh-567`) |
 | the foreign office / the Fuzhou yard / the study mission / the fleet sunk | 1861 / 1866 / 1872 – 1881 / 1884 | Theobald (`cnh-568`) |
-| the First Sino-Japanese War: began / declared / ended | 25 July 1894 / 1 August 1894 / 17 April 1895 | MacMurray; Hail (`cnh-570`) |
-| the Hundred Days: the first decree / the coup / the executions | 11 June 1898 / 21 September 1898 / 28 September 1898 | Morse; Hummel (`cnh-571`) |
-| the Boxers: began / the legations' siege / the protocol | 1899 / 20 June – 14 August 1900 / 7 September 1901 | Klein; the Office of the Historian (`cnh-572`) |
-| the late Qing reforms: the edict / the examinations ended / the programme / the cabinet | 29 January 1901 / 1905 / 27 August 1908 / 8 May 1911 | de Bary–Lufrano; Theobald (`cnh-573`) |
-| the Xinhai Revolution: began / the Republic founded / the abdication | 10 October 1911 / 1 January 1912 / 12 February 1912 | Theobald; the *Qingshi gao* (`cnh-574`; Morse 11 October) |
-| the Republic proclaimed / its constitution / the government moved | 1 January 1912 / 1 January 1947 / December 1949 | Hummel; the Ministry of Justice (`cnh-577`) |
-| the Empire of China: the votes / the throne accepted / the revolt / cancelled | 11 December 1915 / 12 December 1915 / December 1915 / 22 March 1916 | the *China Year Book*; Putnam Weale (`cnh-579`) |
-| the Warlord Era / the clique wars | 1916 – 1928 / 1920 – 1924 | McCord; Theobald (`cnh-580`) |
+| Cixi's regencies / her death | 1861 – 1873, 1875 – 1889 and from 1898 / 15 November 1908 | Fang; Rhoads (`cnh-569`) |
+| the First Sino-Japanese War: began / declared / ended | 25 July 1894 / 1 August 1894 / 17 April 1895 | JACAR; the treaty text (`cnh-570`) |
+| the Hundred Days: the first decree / the coup (Hummel and Rhoads 22 September for the regency) / the executions | 11 June 1898 / 21 September 1898 / 28 September 1898 | Rhoads; Morse; Hummel (`cnh-571`) |
+| the Boxers: began / the legations' siege / the protocol | 1899 / 20 June – 14 August 1900 / 7 September 1901 | Klein; Perdue and Sebring (`cnh-572`) |
+| the late Qing reforms: the edict / the examinations ended / the assemblies / the cabinet | 29 January 1901 / 1905 / 1909 and 1910 / 8 May 1911 | Rhoads; Yeung (`cnh-573`) |
+| the Xinhai Revolution: began / the Republic founded / the abdication | 10 October 1911 / 1 January 1912 / 12 February 1912 | Rhoads; Fung (`cnh-574`) |
+| Puyi: reigned / left the palace / emperor of Manchukuo / died | 1908 – 12 February 1912 / 5 November 1924 / 1934 – 1945 / 17 October 1967 | Rhoads (`cnh-576`) |
+| the Republic proclaimed / on Taiwan from / the government moved | 1 January 1912 / 1945 / December 1949 | FRUS; the Office of the Historian (`cnh-577`) |
+| Yuan Shikai's presidency, to his death | 10 March 1912 – 6 June 1916 | McCord; Rhoads (`cnh-578`) |
+| the Empire of China: the vote / accepted / its first day / cancelled | 11 December 1915 / 12 December 1915 / 1 January 1916 / 22 March 1916 | McCord; DiMarco; Rhoads (`cnh-579`) |
+| the Warlord Era (a convention) / the clique wars | 1916 – 1928 / 1920, 1922 and 1924 | McCord; Portwood and Dunn (`cnh-580`) |
 | the Beiyang government / recognised by the United States / its constitution | 1912 – 1928 / 2 May 1913 / 10 October 1923 | the Office of the Historian; the *China Year Book* (`cnh-581`) |
 | the Labour Corps recruited / repatriated | 1916 – 1918 / 1919 – 1920 | Bailey (`cnh-582`) |
 | the Twenty-One Demands presented / the ultimatum / the treaties | 18 January 1915 / 7 May 1915 / 25 May 1915 | FRUS; Zang (`cnh-583`) |

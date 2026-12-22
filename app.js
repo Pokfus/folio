@@ -1045,6 +1045,8 @@
     "cnh-555": ["Republic"], "cnh-557": ["Flint"], "cnh-558": ["Yao"], "cnh-561": ["Charles_Cornwallis,_1st_Marquess_Cornwallis"],
     "cnh-562": ["Charles_Cornwallis,_1st_Marquess_Cornwallis"], "cnh-564": ["Pax_Tokugawa"], "cnh-571": ["Yuan_dynasty"],
     "cnh-573": ["New_Policies_(Song_dynasty)"], "cnh-574": ["Yuan_dynasty"], "cnh-579": ["Yuan_dynasty"], "cnh-580": ["Republic"],
+    "cnh-581": ["Yuan_dynasty"], "cnh-583": ["Yuan_dynasty"], "cnh-584": ["Wellington"], "cnh-595": ["Council"],
+    "cnh-597": ["Yuan_dynasty"], "cnh-598": ["Yuan_dynasty"], "cnh-599": ["Council"], "cnh-600": ["Council"],
     "cnh-484": ["Impressment"], "cnh-486": ["Impressment"], "cnh-490": ["Sangmin", "Tao"],
     "cnh-427": ["Academy"], "cnh-459": ["Academy"], "cnh-483": ["Overseer"], "cnh-429": ["Kunlun"], "cnh-495": ["Prologue"],
     "cnh-474": ["Water"],
