@@ -778,6 +778,17 @@
     "wh-148": ["Sangmin"], "wh-162": ["German_World_War_II_fortresses"], "wh-163": ["Sangmin"], "wh-164": ["Bastet"],
     "wh-169": ["Rashid", "Emirate"], "wh-173": ["Somatosensory_system"], "wh-174": ["Libu"], "wh-175": ["Libu"], "wh-179": ["Chōnin", "Sawonjeon"], "wh-184": ["Kali", "Sawonjeon"], "wh-185": ["Kali"],
     "wh-187": ["Overseer"], "wh-188": ["Successor_state"], "wh-198": ["Great_power"], "wh-200": ["Great_power"],
+    "wh-205": ["God"], "wh-209": ["Sense", "God"], "wh-215": ["Scale_(zoology)"], "wh-216": ["Pilgrims_(Plymouth_Colony)", "God"], "wh-217": ["Sangmin"],
+    "wh-219": ["State_of_Palestine"], "wh-222": ["God"], "wh-223": ["Battle_of_Midway", "Starets", "State_of_Palestine"], "wh-224": ["State_of_Palestine"],
+    "wh-226": ["Great_power"], "wh-227": ["The_Valley,_Anguilla"], "wh-231": ["Chōnin", "Millet_(Ottoman_Empire)"], "wh-238": ["Millet_(Ottoman_Empire)"],
+    "wh-240": ["Suda", "Spoke"], "wh-242": ["Ear", "Karma"], "wh-247": ["Sangmin"], "wh-250": ["Shu_(Egyptian_god)"], "wh-251": ["Buffer_solution"],
+    "wh-253": ["Sense"], "wh-256": ["Scale_(zoology)", "State_of_Palestine"], "wh-259": ["Spoke"], "wh-260": ["Somatosensory_system", "Spoke"],
+    "wh-265": ["Bronze_tripod_cauldron"], "wh-266": ["Starets", "Great_power"], "wh-267": ["Spoke", "Great_power"], "wh-268": ["Great_power"],
+    "wh-270": ["United_States_House_of_Representatives", "Spoke"], "wh-271": ["State_of_Palestine"], "wh-279": ["Great_power"],
+    "wh-282": ["Scale_(zoology)"], "wh-284": ["Starets"], "wh-285": ["Chōnin", "Spoke"], "wh-286": ["Ops"], "wh-288": ["Taste"],
+    "wh-290": ["United_States_House_of_Representatives", "Israel", "Cosmopolitan_distribution"], "wh-292": ["Spoke"], "wh-293": ["Taste"],
+    "wh-294": ["Spoke"], "wh-295": ["Menander"], "wh-296": ["Sense", "Assur"], "wh-297": ["Spoke"], "wh-298": ["Scale_(zoology)"], "wh-299": ["Spoke"],
+    "wh-300": ["Ops"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the

@@ -15336,7 +15336,7 @@
 "Unfinished_obelisk":{"s":"ok"},
 "Ungjin":{"s":"ok"},
 "Unification_of_221_BCE":{"s":"missing"},
-"Unification_of_Egypt":{"s":"broader","t":"Upper and Lower Egypt","rc":"none"},
+"Unification_of_Egypt":{"s":"broader","t":"Upper and Lower Egypt","rc":"sub"},
 "Unification_of_Germany":{"s":"ok"},
 "Unification_of_Italy":{"s":"ok"},
 "Unification_of_Japan":{"s":"disambig"},
