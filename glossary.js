@@ -24439,7 +24439,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Late_Ramesside_Letters": "c. 1099–1069 BCE",
 "Ostracon_BM_EA_5634": "c. 1240 BCE",
 "Younger_Memnon": "c. 1279–1213 BCE",
-"Temples_of_Wadi_es-Sebua": "c. 1279–1213 BCE"
+"Temples_of_Wadi_es-Sebua": "c. 1279–1213 BCE",
+"Nauri_Decree": "c. 1290 BCE",
+"Papyrus_Harris_I": "c. 1153 BCE",
+"Temple_of_Beit_el-Wali": "c. 1279–1213 BCE",
+"Turin_Papyrus_Map": "c. 1150 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
