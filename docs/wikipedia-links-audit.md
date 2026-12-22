@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10511 | the title is the article |
-| `redirect-variant` | 565 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 117 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 10527 | the title is the article |
+| `redirect-variant` | 564 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 972 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 971 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 134 | only a disambiguation page; no link could be chosen |
-| `none` | 1212 | nothing matched; no link |
+| `disambiguation` | 130 | only a disambiguation page; no link could be chosen |
+| `none` | 1207 | nothing matched; no link |
 
-**12183 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12192 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (972)
+## Redirected to a differently named article — check each (971)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -1017,7 +1017,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (117)
+## Settled from a disambiguation page (112)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1155,7 +1155,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (134)
+## Disambiguation pages that could not be settled (130)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1516,7 +1516,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1212)
+## No article found (1207)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2641,7 +2641,6 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ru-940` **Russian realism** — search suggests `Russian literature`, `Culture of Russia`, `Russia`, `Magical realism`, `Russians`
 - `ru-971` **Russian Empire style** — search suggests `Russian Empire`, `Coat of arms of Russia`, `Pogroms in the Russian Empire`, `Emperor of Russia`, `Antisemitism in the Russian Empire`
 - `us-004` **coastal migration route** — search suggests `Peopling of the Americas`, `Coastal Georgia`, `Monarch butterfly migration`, `Recent African origin of modern humans`, `Migrants' African routes`
-- `us-009` **North American Archaic** — search suggests `Midwestern United States`, `United States`, `Beer in the United States`, `North America`, `Archaic Dog Burials in the Midwest United States`
 - `us-016` **Hopewell interaction sphere** — search suggests `Hopewell Ceremonial Earthworks`, `Hopewell tradition`, `Great Hopewell Road`, `Point Peninsula complex`, `Laurel complex`
 - `us-020` **abandonment of Cahokia** — search suggests `Cahokia`, `Native Americans in the United States`, `Midwestern United States`, `Mississippian period (archaeology)`, `American Revolutionary War`
 - `us-026` **Ancestral Puebloan migrations** — search suggests `Ancestral Puebloans`, `United States`, `Pueblo pottery`, `History of Native Americans in the United States`, `Immigration to the United States`
