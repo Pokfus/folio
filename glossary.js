@@ -24366,7 +24366,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sparta": "Empire 404 – 371 BCE<br>Lost independence 192 BCE",
 "Ephors": "Abolished 227 BCE<br>Restored 222 BCE",
 "Apella": "War vote 432 BCE",
-"Agiads_and_Eurypontids": "Kingship ended 207 – 192 BCE",
+"Agiads_and_Eurypontids": "Two kings ended 207 – 192 BCE",
 "Gerousia": "In the Great Rhetra c. 650 BCE",
 "Agoge": "Relaunched after 227 BCE<br>Stopped 188 BCE",
 "Perioikoi": "Fought at Plataea 479 BCE<br>Coastal towns lost 195 BCE"
