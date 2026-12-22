@@ -519,16 +519,17 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Hecataeus born | probably before 545 BCE | Wiesehöfer 2003 (`gr-379`) |
 | Advice against the revolt | 499 BCE | Hdt. 5.36; Wiesehöfer (`gr-379`) |
 | Alcmaeon’s book | c. 500–450 BCE, disputed | Huffman, SEP “Alcmaeon” (`gr-380`) |
+| Achaemenid Empire | c. 550 – 330 BCE, unchanged; Darius I took the throne in 522 BCE | Jacobs, Iranica; Schmitt, Iranica (`gr-381`) |
 
 ## The Persian Wars (confirmed by B41–B42, `gr-381` – `gr-400`)
 
 | event or person | the collection says | source |
 |---|---|---|
 | Achaemenid Empire | c. 550 – 330 BCE; Astyages defeated 550 BCE | Draycott's review of Waters; Dandamayev, Iranica (`gr-381`, `gr-382`) |
-| Cyrus II | born c. 600 BCE; king c. 559 BCE; took Babylon 539 BCE; died 530 BCE | Dandamayev, Iranica; Babylonian chronicles (`gr-382`) |
-| Sardis taken | 547 BCE (Nabonidus Chronicle) or 546 BCE (later chronographers), two rows | Cahill 2010; Shahbazi, Iranica; Grayson (`gr-383`) |
-| Harpagus subdues Ionia | c. 540 BCE | Dandamayev, "Harpagos" (`gr-384`) |
-| Cambyses II | king 530 – 522 BCE; took Egypt 525 BCE | Jacobs, Iranica; Papalas's review of Ruzicka (`gr-385`) |
+| Cyrus the Great | born c. 600, reigned c. 559 – 530 BCE, Babylon October 539 BCE; the manner of his death disputed | Dandamayev, Iranica (`gr-382`) |
+| Fall of Sardis | 547 or 546 BCE, disputed (chronicle reading broken; one study argues c. 542 BCE) | Cahill; Kokkinos, SCI 28 (`gr-383`) |
+| Persian conquest of Ionia | c. 546 – 540 BCE (the pin says c. 540 BCE) | Özyiğit; Dandamayev, Iranica; Nudell (`gr-384`) |
+| Persian conquest of Egypt | 526 or 525 BCE (525 is the traditional date) | Quack’s redating, followed by Wijnsma 2023, 16; Klotz 2015; Bresciani 1998 (`gr-385`) |
 | Darius I | king 522 – 486 BCE; Behistun carved 521 – 519 BCE; Persepolis begun 520 – 515 BCE | Lendering, Livius; Altaweel and Squitieri 2018; Matthews and Fazeli 2022 (`gr-386` – `gr-388`) |
 | Persepolis Fortification travel texts | 509 – 493 BCE | Hallock 1969; Matthews and Fazeli 2022 (`gr-388`) |
 | Persian army, Immortals | no year: the cards describe institutions (Herodotus's 1,700,000 only as his claim) | (`gr-389`, `gr-390`) |
@@ -1746,10 +1747,10 @@ gr-378: 492
 gr-379: 545; 499
 gr-380: 500; 450
 gr-381: 550; 330
-gr-382: 600; 559; 539; 530
+gr-382: 600; 559; 530; 539
 gr-383: 547; 546
-gr-384: 540
-gr-385: 530; 525; 522
+gr-384: 546; 540
+gr-385: 530; 522; 526; 525
 gr-386: 522; 486; 521; 519; 520; 515
 gr-387: 550; 330; 522; 486
 gr-388: 522; 486; 509; 493

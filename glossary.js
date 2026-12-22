@@ -16538,7 +16538,8 @@ window.GLOSSARY = {
 "Indigenous_peoples_of_the_Pacific_Northwest_Coast": "",
 "Indigenous_peoples_of_California": "",
 "Indian_Appropriations_Act_of_1871": "",
-"Egyptian_sun_temple": ""
+"Egyptian_sun_temple": "",
+"Persian_conquest_of_Ionia": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -17279,9 +17280,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Alcmaeon_of_Croton": "active c. 500 – 450 BCE",
 "Achaemenid_Empire": "c. 550 – 330 BCE",
 "Cyrus_the_Great": "reigned c. 559 – 530 BCE",
-"Lydia": "c. 680 – 547 BCE",
+"Lydia": "c. 680 – 540s BCE",
 "Phocaea": "Ionian city, from c. 600 BCE",
-"Cambyses_II": "reigned c. 530 – 522 BCE",
+"Cambyses_II": "reigned 530 – 522 BCE",
 "Darius_I": "reigned 522 – 486 BCE",
 "Satrapy": "c. 550 – 330 BCE",
 "Royal_Road": "recorded in use 509 – 493 BCE",
@@ -24412,7 +24413,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Athenian_party_strife_after_Solon": "Archonship vacant 590/589 BCE<br>Peisistratus tyrant 561/560 BCE",
 "Peisistratus'_three_bids_for_power": "First bid 561/560 BCE<br>Pallene 546/545 BCE",
 "Peisistratid_Athens": "Under tyrants c. 560 – 510 BCE",
-"Hippias_(tyrant)": "Tyrant 528/527 – 510 BCE<br>At Marathon 490 BCE"
+"Hippias_(tyrant)": "Tyrant 528/527 – 510 BCE<br>At Marathon 490 BCE",
+"Persian_conquest_of_Ionia": "c. 546 – 540 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35824,7 +35826,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tribal_sovereignty": ["tribal self-government"],
 "Egyptian_sun_temple": ["Egyptian sun temples"],
 "Temple_of_Artemis,_Corfu": ["Temple of Artemis at Corfu","Temple of Artemis at Corcyra","Artemision of Corfu"],
-"Siphnian_Treasury": ["Treasury of the Siphnians","treasury of Siphnos"]
+"Siphnian_Treasury": ["Treasury of the Siphnians","treasury of Siphnos"],
+"Persian_conquest_of_Ionia": ["Conquest of Ionia"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52724,7 +52727,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Indigenous_peoples_of_the_Pacific_Northwest_Coast": ["people","north america","history"],
 "Indigenous_peoples_of_California": ["people","north america","history"],
 "Indian_Appropriations_Act_of_1871": ["event","history","north america","law"],
-"Egyptian_sun_temple": ["architecture","history","religion","egypt","old kingdom"]
+"Egyptian_sun_temple": ["architecture","history","religion","egypt","old kingdom"],
+"Persian_conquest_of_Ionia": ["event","history","warfare","greece","iran"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
