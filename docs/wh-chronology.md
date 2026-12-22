@@ -447,7 +447,7 @@ Filled batch by batch, from the source each row names.
 | Greek fire: first use (Theophanes's Kallinikos entry; long siege doubted) / second siege / gone by | c. 672 – 678 CE / 717 – 718 CE / 1204 CE | Theophanes; Haldon; Theotokis (`wh-443`) |
 | Byzantine Iconoclasm: first phase / Hieria / second phase / images restored | c. 730 – 787 CE (726 doubted) / 754 CE / 815 – 843 CE / 843 CE | Barber; McMichael (`wh-444`) |
 | East–West Schism: Photian rift / legates' bull / failed unions / bans lifted | 858 – 880 CE / 16 July 1054 CE / 1274 and 1439 CE / 7 December 1965 | Carcione; Whalen; Holy See (`wh-445`; `wh-446` is `undatable`) |
-| Cyril and Methodius: mission begins / Cyril died / Methodius died | 863 CE / 14 February 869 CE / 885 CE | Jakobson; Dostal (`wh-447`) |
+| Cyril and Methodius: mission begins / Cyril died / Methodius died | 863 CE / 14 February 869 CE / 6 April 885 CE | Dostal; Slavorum apostoli (`wh-447`) |
 | Kievan Rus': Kyiv the seat / baptism / Yaroslav ruled / Mongol sack | c. 880 CE / 988 or 989 CE / 1036 – 1054 CE / 1240 CE | Zhdan; Obolensky; Hillerdal (`wh-448`) |
 | First Bulgarian Empire: founded / Boris baptised / Symeon reigned / ends | 681 CE / 864 – 865 CE / 893 – 927 CE / 1018 CE | Antonov; Bury; Marinow (`wh-449`) |
 | Battle of Manzikert | 26 August 1071 CE | Shliakhtin; Theotokis (`wh-450`) |
@@ -456,16 +456,17 @@ Filled batch by batch, from the source each row names.
 | Christianisation of Armenia: conversion (tradition 301; Toumanoff and most 314; Hakobyan 2026 has the king in 311) / alphabet | c. 301 – 314 CE / c. 405 CE | Thomson; Toumanoff; Garsoïan; Hakobyan (`wh-453`) |
 | Kingdom of Georgia: united / at its height / divided / eastern kingdom annexed | 1008 / 1089 – 1213 / 1490 / 1801 CE | Toumanoff; Rayfield; Morkva (`wh-454`) |
 | Ethiopian Orthodox Church: king converts / own patriarch | c. 340 CE / 1959 | Phillipson; Butts; Erlich (`wh-455`) |
-| Pre-Islamic Arabia: Saba attested / Himyar leads / Abraha's raid | c. 800 BCE – 275 CE / c. 350 – 570 CE / 552 CE | Schiettecatte; Robin; Hatke (`wh-456`) |
+| Pre-Islamic Arabia: Saba attested / Nabataea annexed / Himyar leads / Islam begins | c. 800 BCE – 275 CE / 106 CE / c. 350 – 570 CE / c. 610 CE (Abraha's campaign of 552 in the background only) | Schiettecatte; Lendering; Robin; Conrad (`wh-456`) |
 | Muhammad: lived (birth by later reckoning) / revelation begins / Hijra | c. 570 – 632 CE / from c. 610 CE / 622 CE | Watt; Lindstedt; Donner (`wh-457`) |
-| Hijra: emigration / era begins (calendar introduced AH 16, 17 or 18) | 622 CE / 16 July 622 CE | Watt; Donner; al-Tabari (`wh-458`) |
+| Hijra: journey / era begins / calendar introduced (usually AH 16; also 17 or 18) | June or September 622 CE / 16 July 622 CE / c. 637 CE | Watt; Utrecht University calendar page; Donner (`wh-458`) |
 | Quran: revealed (tradition) / standard text (Uthman) | c. 610 – 632 CE / c. 650 CE | Wheeler; van Putten; Albayrak (`wh-459`) |
-| Islam: revelations / early expansion | c. 610 – 632 CE / 632 – 751 CE | Wheeler; Calder; Pew 2009 (`wh-460`) |
+| Islam: revelations / early conquests / followers counted | c. 610 – 632 CE / 632 – 751 CE / 2020 (the Sunni and Shia shares are a 2009 estimate) | Watt; Demichelis; Hackett et al. (Pew, 2025) (`wh-460`) |
 | Rashidun Caliphate: span / Uthman | 632 – 661 CE / 644 – 656 CE | Dale; Hawting (`wh-462`) |
-| Early Muslim conquests: counted / Yarmuk / Egypt | 632 – 711 CE / 636 CE / 639 – 642 CE (December 639 entry, April 641 Babylon, September 642 Alexandria on one reconstruction) | Cory; Ehrlich; Butler (`wh-463`) |
+| Early Muslim conquests: counted / Yarmuk / Egypt / last Sasanian king killed | 632 – 711 CE / 636 CE / 639 – 642 CE / 651 CE | Cory; Rouighi; Bruning; Rezakhani (`wh-463`) |
 | Sunni–Shia split: succession / Ali caliph / Karbala | 632 CE / 656 – 661 CE / 680 CE | Amir-Moezzi; Cory; Ayoub (`wh-464`) |
-| Umayyad Caliphate / Abd al-Malik / coin reform | 661 – 750 CE (one book counts from 644) / 685 – 705 CE / 696 – 697 CE | Wellhausen; Marsham; Erkoçoğlu (`wh-465`) |
-| Battle of Tours | October 732 CE (10 or 25 October; one source 733) | Watson; Brill; Hailon (`wh-467`) |
+| Umayyad Caliphate / Abd al-Malik / coin reform | 661 – 750 CE (one book counts from 644) / 685 – 705 CE / 696 – 697 CE | Marsham 2022; Omar; Zając 2025 (`wh-465`) |
+| Damascus: first named / Roman / Umayyad capital / Great Mosque | c. 1500 – 1400 BCE / 64 BCE / 661 – 750 CE / 706 – 715 CE (705 is al-Walid's accession) | Lendering; Hitti; Le Strange; Fiorentino et al. 2021 (`wh-466`) |
+| Battle of Tours | October 732 CE (25 October best supported, 10 October also given; one source 733) | Watson; Brill; Palmer (`wh-467`) |
 | al-Andalus: conquest / emirate / caliphate / Granada falls | 711 / 756 / 929 CE / 2 January 1492 | Al-Tamimi (Chronicle of 754); Calvo Capilla; Drayson (`wh-468`) |
 | Abbasid Caliphate / Samarra the seat | 750 – 1258 CE / 836 – 892 CE | Marín-Guzmán; Muir; Brown (`wh-469`) |
 | Baghdad: founded / Mongol sack / Ottoman capture | 762 CE / 1258 CE / 1534 CE | Le Strange; Petersen; Neggaz (`wh-470`; `wh-461` and `wh-466` are `undatable`) |
@@ -1353,16 +1354,16 @@ wh-452: 1453
 wh-453: 301; 314; 405
 wh-454: 1008; 1121; 1184; 1213; 1490
 wh-455: 340; 1959
-wh-456: 800; 275; 106; 350; 570; 552
+wh-456: 800; 275; 106; 350; 570; 610
 wh-457: 570; 610; 622; 632
-wh-458: 622
+wh-458: 622; 637
 wh-459: 610; 632; 650
-wh-460: 610; 632; 751; 2009
+wh-460: 610; 632; 751; 2020
 wh-462: 632; 661; 644; 656
-wh-463: 632; 711; 634; 636; 639; 642
+wh-463: 632; 711; 636; 639; 642; 651
 wh-464: 632; 656; 661; 680; 2009
 wh-465: 661; 750; 680; 692; 685; 705
-wh-466: 1500; 1400; 64; 661; 750; 705; 715
+wh-466: 1500; 1400; 64; 661; 750; 706; 715
 wh-467: 732
 wh-468: 711; 756; 929; 1492
 wh-469: 750; 1258; 762; 836; 892; 1261
