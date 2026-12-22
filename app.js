@@ -13000,7 +13000,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         // an id the index does not carry is NOT resurrected: the index is what decides the pool, and a
         // row left behind by a retired artefact must not walk back in carrying only prose
         if (!by[id]) return;
-        ["desc", "sources", "image"].forEach((k) => { if (t[id][k] !== undefined) by[id][k] = t[id][k]; });
+        ["desc", "sources", "image", "illustration"].forEach((k) => { if (t[id][k] !== undefined) by[id][k] = t[id][k]; });
       });
     });
     refreshArtefacts();   // rebuilds from the enriched base, re-applying ADMIN_EDITS on top
@@ -30434,6 +30434,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          any signed-in admin can PATCH). normSources then trims, de-duplicates and caps the list. */
       sources: normSources((Array.isArray(a.sources) ? a.sources : []).map((s) => sanitizeHTML(String(s == null ? "" : s)))),
     };
+    if (a.illustration) out.illustration = sanitizePlain(String(a.illustration)).trim().slice(0, 400);
     const im = a.image;
     if (im && typeof im === "object" && im.src) {
       const src = sanitizeUrl(String(im.src), ["http", "https"]);
@@ -30446,7 +30447,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         src,
         title: sanitizePlain(String(im.title || "")).trim().slice(0, 200),
         desc: sanitizePlain(String(im.desc || "")).trim().slice(0, 600),
-        credit: sanitizePlain(String(im.credit || "")).trim().slice(0, 300),
+        credit: sanitizePlain(String(im.credit || "")).trim().slice(0, 1000),
         alt: sanitizePlain(String(im.alt || "")).trim().slice(0, 300),
       };
     }
@@ -30899,11 +30900,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
 
   /* ---------- rendering ---------- */
+  // The illustration caption also marks a shipped square. Keep the catalogue image and its
+  // attribution intact for the reference photo, picture quizzes and entries awaiting artwork.
+  function artefactCover(a) {
+    if (!a.illustration) return a.image;
+    return { src: "artefacts/" + a.id + ".webp", alt: a.illustration, desc: a.illustration, credit: "Folio illustration" };
+  }
   // no picture yet → the rarity's own initial on a wash of its colour, rather than an empty frame
   function artefactArtHTML(a, cls) {
     const r = rarityId(a);
-    if (a.image && a.image.src) {
-      return '<img class="ar-img ' + (cls || "") + '" src="' + esc(a.image.src) + '" alt="' + esc(a.image.alt || a.name) + '" loading="lazy">';
+    const img = artefactCover(a);
+    if (img && img.src) {
+      return '<img class="ar-img ' + (cls || "") + '" src="' + esc(img.src) + '" alt="' + esc(img.alt || a.name) + '" loading="lazy">';
     }
     return '<div class="ar-img ar-noimg ' + (cls || "") + '" data-rar="' + r + '" aria-hidden="true"><span>' + esc(a.name.slice(0, 1).toUpperCase()) + '</span></div>';
   }
@@ -30919,7 +30927,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      caption for somebody else's photograph is the one thing this must not do. The credit becomes the
      viewer's "Source:" line exactly as a card's does. */
   function artefactPlateArtHTML(a) {
-    const img = a.image;
+    const img = artefactCover(a);
     if (!img || !img.src) return artefactArtHTML(a, "ar-big");
     /* IT OPENS IN ITS LOADING STATE (Sep 2026, on request: "when artefact images are loading, show a
        rotating loading icon"). An artefact's picture is a link to somebody else's file and the plate is a
@@ -31116,7 +31124,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         '<span class="ar-chip" data-rar="' + r + '">' + esc(rarityLabel(r)) + "</span></div>" +
         (a.date ? '<div class="ar-wmeta">' + esc(a.date) + '</div>' : "") +
         (a.origin ? '<div class="ar-wmeta">' + esc(a.origin) + '</div>' : "") +
-        '<div class="ar-wdesc">' + (a.desc || "") + '</div>' +
+        '<div class="ar-wdesc">' +
+          (a.illustration && a.image && a.image.src
+            ? '<div class="gloss-imgslot ar-reference">' + cardImageHTML(a.image) + '</div>' : "") +
+          (a.desc || "") + '</div>' +
         /* THE PICTURE'S CREDIT IS NOT REPEATED HERE (Aug 2026, on request). The plate's frame is the
            site's own `.card-img`, so tapping the picture opens the fullscreen viewer and the viewer's
            caption bar carries the credit in full — the attribution is one tap from the picture it belongs
@@ -31579,7 +31590,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      An artefact with no picture is fine as it is — it is drawn as the rarity's initial on a wash. */
   const CHEST_IMG_WAIT_MS = 8000, CHEST_IMG_TRIES = 4;
   function preloadArtefactImage(a) {
-    if (!a.image || !a.image.src) return Promise.resolve(true);
+    const img = artefactCover(a);
+    if (!img || !img.src) return Promise.resolve(true);
     return new Promise((resolve) => {
       const im = new Image();
       let done = false, t = 0;
@@ -31587,7 +31599,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       im.onload = () => fin(true);
       im.onerror = () => fin(false);
       t = setTimeout(() => fin(false), CHEST_IMG_WAIT_MS);
-      im.src = a.image.src;
+      im.src = img.src;
     });
   }
   async function settleChestItem(item) {
@@ -31762,7 +31774,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const lede = artefactLede(a);
           rev.innerHTML =
             '<span class="ar-chip" data-rar="' + r + '">' + esc(rarityLabel(r)) + '</span>' +
-            '<div class="chest-art">' + artefactArtHTML(fin.noPic ? Object.assign({}, a, { image: null }) : a, "ar-big") + '</div>' +
+            '<div class="chest-art">' + artefactArtHTML(fin.noPic ? Object.assign({}, a, { image: null, illustration: "" }) : a, "ar-big") + '</div>' +
             '<h3 class="chest-name">' + esc(a.name) + '</h3>' +
             (a.date ? '<div class="chest-meta">' + esc(a.date) + '</div>' : "") +
             (a.origin ? '<div class="chest-meta">' + esc(a.origin) + '</div>' : "") +
@@ -31852,7 +31864,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           }
           const a = f.artefact, ar = rarityId(a);
           return '<button type="button" class="cb-find" data-rar="' + ar + '" data-find="' + esc(a.id) + '" title="' + esc("Read about " + a.name) + '">' +
-            '<div class="cb-art">' + artefactArtHTML(f.noPic ? Object.assign({}, a, { image: null }) : a) + '</div>' +
+            '<div class="cb-art">' + artefactArtHTML(f.noPic ? Object.assign({}, a, { image: null, illustration: "" }) : a) + '</div>' +
             '<span class="cb-name">' + esc(a.name) + '</span><span class="ar-trar">' + esc(rarityLabel(ar)) + '</span>' +
             (sw ? '<span class="cb-src">' + esc(sw) + '</span>' : "") + "</button>";
         }).join("") + "</div>" + setLines.join("");
@@ -57083,6 +57095,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const s = (v) => JSON.stringify(String(v == null ? "" : v));
     const rows = ARTEFACTS.map((a) => {
       let out = "";
+      if (a.illustration) out += "  illustration: " + s(a.illustration) + ",\n";
       if (a.image && a.image.src) out += "  image: { src: " + s(a.image.src) +
         (a.image.title ? ", title: " + s(a.image.title) : "") +
         (a.image.desc ? ", desc: " + s(a.image.desc) : "") +
@@ -57105,10 +57118,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       " * file lands AFTER boot, where refreshArtefacts() has already built the pool from the index alone\n" +
       " * and applyAdminEdits() has already run — so a plain assignment would leave Admin → Artefacts'\n" +
       " * Revert comparing a real description against nothing and DELETING it rather than restoring it.\n" +
-      " * The bundle's `after` hook (artefactExtraIngest) drains the queue, merges the three fields back\n" +
+      " * The bundle's `after` hook (artefactExtraIngest) drains the queue, merges the lazy fields back\n" +
       " * into window.ARTEFACTS and rebuilds the pool, which re-applies the admin overlay on top.\n" +
       " *\n" +
       " * The key is the artefact's `id`, which is the join to the index and is never renamed.\n" +
+      " *\n" +
+      " * The optional illustration caption names the local cover at artefacts/<id>.webp. The original\n" +
+      " * picture and its credit stay together in image for the description and picture rounds.\n" +
       " *\n" +
       " * GENERATED — do not hand-edit. Written by .claude/artefact-io.js (the helper scripts) and by\n" +
       " * app.js's serializeArtefactsExtra (the in-app editor). `node .claude/split-artefacts.js --check`\n" +
@@ -61859,7 +61875,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             date: val("aDate"), origin: val("aOrigin"),
             desc: ta.value.trim(), sources: srcLines(),
           };
-          if (val("aImg")) o.image = { src: val("aImg"), credit: val("aCredit"), alt: val("aAlt") };
+          const current = ARTEFACT_BY_ID[_aEditing];
+          if (current && current.illustration) o.illustration = current.illustration;
+          if (val("aImg")) {
+            const original = current && current.image;
+            o.image = Object.assign({}, original && original.src === val("aImg") ? original : {},
+              { src: val("aImg"), credit: val("aCredit"), alt: val("aAlt") });
+          }
           return o;
         };
         // live word / sentence counter, so a description drifting long is visible as it is written,

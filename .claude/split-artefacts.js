@@ -37,7 +37,7 @@ function loadOne(file) {
 }
 const norm = (a) => JSON.stringify({
   id: a.id, name: a.name, rarity: a.rarity, date: a.date || "", origin: a.origin || "",
-  desc: a.desc || "", sources: a.sources || [], image: a.image || null,
+  desc: a.desc || "", sources: a.sources || [], image: a.image || null, illustration: a.illustration || "",
 });
 
 if (CHECK) {
