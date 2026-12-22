@@ -22525,7 +22525,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kerkeosiris": "c. 120 – 111 BCE",
 "Great_Mendes_Stela": "c. 264 BCE",
 "Battle_of_Panium": "200 BCE",
-"Ptolemy_III_Euergetes": "c. 280 – 222 BCE",
+"Ptolemy_III_Euergetes": "reigned 246 – 222 BCE",
 "Decree_of_Canopus": "238 BCE",
 "Ptolemy_IV_Philopator": "244 – 204 BCE",
 "Horwennefer": "c. 206 – 200 BCE",
@@ -24543,7 +24543,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Psamtik_II": "reigned 595–589 BCE",
 "Abu_Simbel_graffiti": "593–592 BCE",
 "Ancient_Egyptian_law": "c. 2500 BCE – 2nd century CE",
-"Petition_of_Peteese": "513 BCE"
+"Petition_of_Peteese": "513 BCE",
+"Ptolemy_II_Philadelphus": "reigned 285 – 246 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -38145,7 +38146,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Transfer_of_the_treasury": ["event","history","greece","athens","politics"],
 "Peace_of_Callias": ["event","history","greece","athens","politics"],
 "Thirty_Years'_Peace": ["event","history","greece","athens","politics"],
-"Cleruchy": ["institution","history","greece","athens","politics"],
+"Cleruchy": ["institution","history","greece","athens","politics","egypt"],
 "Athenian_tribute_lists": ["text","history","greece","athens","politics"],
 "Coinage_Decree": ["text","history","greece","athens","politics"],
 "Revolt_of_Samos": ["event","history","greece","athens","warfare"],
@@ -48296,7 +48297,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Aristophanes_of_Byzantium": ["person","literature","history","egypt","ptolemaic"],
 "Sostratus_of_Cnidus": ["person","architecture","history","egypt","ptolemaic"],
 "Agathocles_of_Egypt": ["person","politics","history","egypt","ptolemaic"],
-"Machimoi": ["people","warfare","history","egypt","ptolemaic"],
+"Machimoi": ["people","warfare","history","egypt","ptolemaic","society"],
 "Menches": ["person","politics","history","egypt","ptolemaic"],
 "Papyrus_Revenue_Laws": ["text","economy","history","egypt","ptolemaic"],
 "Ptolemaic_coinage": ["object","economy","history","egypt","ptolemaic"],

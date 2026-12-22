@@ -254,11 +254,11 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-564 the founding of Alexandria → Rhakotis (gr-720) — **rewritten to founding of Alexandria, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-565 Ptolemy I Soter → Alexander IV (gr-766) — **rewritten to Ptolemy I Soter, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-567 Hellenistic kingship → Ptolemaic cult of Alexander the Great (gr-773) — **rewritten to Hellenistic kingship, Dec 2026** (`docs/full-audits/eg-501-600.md`)
-- eg-571 Alexandria → Lake Mareotis (rm-766) — one of, with eg-615 Letter of Claudius
-- eg-572 Library of Alexandria → Aristophanes of Byzantium (gr-802)
-- eg-573 Lighthouse of Alexandria → Sostratus of Cnidus (gr-804)
-- eg-581 cleruchy → Kerkeosiris (gr-482)
-- eg-583 Arsinoe II → Great Mendes Stela (gr-776)
+- eg-571 Alexandria → Lake Mareotis (rm-766) — one of, with eg-615 Letter of Claudius — **rewritten to Alexandria, Dec 2026** (`docs/full-audits/eg-501-600.md`)
+- eg-572 Library of Alexandria → Aristophanes of Byzantium (gr-802) — **rewritten to Library of Alexandria, Dec 2026** (`docs/full-audits/eg-501-600.md`)
+- eg-573 Lighthouse of Alexandria → Sostratus of Cnidus (gr-804) — **rewritten to Lighthouse of Alexandria, Dec 2026** (`docs/full-audits/eg-501-600.md`)
+- eg-581 cleruchy → Kerkeosiris (gr-482) — **rewritten to cleruchy, Dec 2026** (`docs/full-audits/eg-501-600.md`)
+- eg-583 Arsinoe II → Great Mendes Stela (gr-776) — **rewritten to Arsinoe II, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-405 Tomb of Ramesses IV → KV2 (not on the first list) — **rewritten to Tomb of Ramesses IV, Dec 2026** (`docs/full-audits/eg-401-500.md`)
 - eg-406 Tomb of Horemheb → KV57 (not on the first list) — **rewritten to Tomb of Horemheb, Dec 2026** (`docs/full-audits/eg-401-500.md`)
 - eg-410 Tomb of Hatshepsut → KV20 (not on the first list) — **rewritten to Tomb of Hatshepsut, Dec 2026** (`docs/full-audits/eg-401-500.md`)
@@ -273,7 +273,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-525 donation stela → Pefnefdineit (not on the first list) — **rewritten to donation stela, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-536 ancient Egyptian law → Demotic Chronicle (not on the first list) — **rewritten to ancient Egyptian law, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-579 Crocodilopolis → Arsinoite nome (not on the first list) — **rewritten to Crocodilopolis, Dec 2026** (`docs/full-audits/eg-501-600.md`)
-- eg-584 Syrian Wars → Battle of Panium (gr-793)
+- eg-584 Syrian Wars → Battle of Panium (gr-793) — **rewritten to Syrian Wars, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-587 Battle of Raphia → Ptolemy IV Philopator (gr-794)
 - eg-590, eg-591 Rosetta Stone → Ptolemy V Epiphanes, Raphia Decree (wh-207) — one of
 - eg-603, eg-604 Cleopatra VII → Ptolemy XIII, Papyrus Bingen 45 (gr-876, rm-384) — one of

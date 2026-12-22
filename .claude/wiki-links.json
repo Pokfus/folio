@@ -82023,11 +82023,12 @@
    "status": "ok"
   },
   "eg-581": {
-   "answer": "Kerkeosiris",
-   "title": "Kerkeosiris",
-   "url": "https://en.wikipedia.org/wiki/Kerkeosiris",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "cleruchy",
+   "title": "Cleruchy",
+   "url": "https://en.wikipedia.org/wiki/Cleruchy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-582": {
    "answer": "Ptolemy II Philadelphus",
@@ -82037,18 +82038,20 @@
    "status": "ok"
   },
   "eg-583": {
-   "answer": "Great Mendes Stela",
-   "title": "Great Mendes Stela",
-   "url": "https://en.wikipedia.org/wiki/Great_Mendes_Stela",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Arsinoe II",
+   "title": "Arsinoe II",
+   "url": "https://en.wikipedia.org/wiki/Arsinoe_II",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-584": {
-   "answer": "Battle of Panium",
-   "title": "Battle of Panium",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_Panium",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Syrian Wars",
+   "title": "Syrian Wars",
+   "url": "https://en.wikipedia.org/wiki/Syrian_Wars",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-585": {
    "answer": "Ptolemy III Euergetes",
@@ -82166,26 +82169,28 @@
    "status": "ok"
   },
   "eg-571": {
-   "answer": "Lake Mareotis",
-   "title": "Lake Mariout",
-   "url": "https://en.wikipedia.org/wiki/Lake_Mariout",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Lake Mareotis"
+   "answer": "Alexandria",
+   "title": "Alexandria",
+   "url": "https://en.wikipedia.org/wiki/Alexandria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-572": {
-   "answer": "Aristophanes of Byzantium",
-   "title": "Aristophanes of Byzantium",
-   "url": "https://en.wikipedia.org/wiki/Aristophanes_of_Byzantium",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Library of Alexandria",
+   "title": "Library of Alexandria",
+   "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-573": {
-   "answer": "Sostratus of Cnidus",
-   "title": "Sostratus of Cnidus",
-   "url": "https://en.wikipedia.org/wiki/Sostratus_of_Cnidus",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Lighthouse of Alexandria",
+   "title": "Lighthouse of Alexandria",
+   "url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-574": {
    "answer": "Agathocles of Egypt",

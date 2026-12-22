@@ -296,6 +296,7 @@ eg-565 Ptolemy I Soter         (ruler since December 2026; the line is that audi
 eg-574 Agathocles of Egypt    (individual)
 eg-576 Menches                (individual)
 eg-582 Ptolemy II Philadelphus(ruler; person-cards misses it)
+eg-583 Arsinoe II              (ruler since December 2026; the line is that audit’s)
 eg-585 Ptolemy III Euergetes  (ruler; person-cards misses it)
 eg-589 Horwennefer            (ruler; person-cards misses it)
 eg-598 Manetho                (individual)

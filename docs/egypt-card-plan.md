@@ -1280,9 +1280,9 @@ safe.
     eg-568  High Priest of Ptah
     eg-569  Serapis
     eg-570  Serapeum of Alexandria
-    eg-571  Lake Mareotis
-    eg-572  Aristophanes of Byzantium
-    eg-573  Sostratus of Cnidus
+    eg-571  Alexandria
+    eg-572  Library of Alexandria
+    eg-573  Lighthouse of Alexandria
     eg-574  Agathocles of Egypt
     eg-575  Machimoi
     eg-576  Menches
@@ -1290,10 +1290,10 @@ safe.
     eg-578  Ptolemaic coinage
     eg-579  Crocodilopolis
     eg-580  Zenon Archive
-    eg-581  Kerkeosiris
+    eg-581  cleruchy
     eg-582  Ptolemy II Philadelphus
-    eg-583  Great Mendes Stela
-    eg-584  Battle of Panium
+    eg-583  Arsinoe II
+    eg-584  Syrian Wars
     eg-585  Ptolemy III Euergetes
     eg-586  Canopus Decree
     eg-587  Ptolemy IV Philopator
