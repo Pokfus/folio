@@ -323,15 +323,15 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the settlement of Macedonia / the mines reopened | 167 BCE (the modern year; no ancient source prints one) / 158 BCE; the four districts survived in some form after 148 BCE (Kallet-Marx 14) | `rm-253` |
 | the Day of Eleusis | 168 BCE (Benecke, Bevan; no ancient author prints it) | `rm-254` |
 | the Achaean War / the sack of Corinth | 146 BCE (no year given for Caesar's colony: sources give 46 and 44 BCE) | `rm-255`, `rm-256` |
-| the province of Macedonia: organised / the Andriscus rising | 148 BCE (the Macedonian era; Mommsen puts the organisation two years after the victory) / 149 BCE | `rm-257` |
-| the province of Asia: organised / the tax law / Phrygia added | c. 129 – 126 BCE / 123 BCE (some argue the companies reached Asia only about 100 BCE) / 116 BCE | `rm-258` |
-| the bequest of Attalus III: died / reigned / envoys sent to Rome | 133 BCE / 138 – 133 BCE / 132 BCE | `rm-259` |
+| the province of Macedonia: began / the Andriscus rising / Metellus left / tribute first paid | 148 BCE (the usual date and the start of the era; one study finds no act of foundation, and the four districts lived on) / 149 BCE / 146 BCE / 167 BCE | `rm-257` |
+| the province of Asia: organised / the tax law / Phrygia added / the massacre | c. 129 – 126 BCE / 123 BCE (no complaint against the companies until about 100 BCE) / c. 116 BCE on the usual view, disputed / 88 BCE | `rm-258` |
+| the bequest of Attalus III: died / reigned / five Roman envoys sent to Asia | 133 BCE / 138 – 133 BCE / 132 BCE | `rm-259` |
 | the revolt of Aristonicus: began / Crassus killed / Aquillius / his triumph | 133 or 132 BCE / 130 BCE (not 131, the year he was consul) / 129 BCE / 126 BCE | `rm-260` |
-| the Roman conquest of Spain: the Scipios land / the two provinces / Numantia falls / the Cantabrian wars | 218 BCE / 197 BCE (Schulten prints it for the boundary, not for the provinces' origin) / 133 BCE / 29 – 19 BCE | `rm-261` |
-| the Celtiberian Wars: first / second / Nobilior beaten | 181 – 179 BCE / 153 – 151 BCE (a modern numbering) / 23 August 153 BCE (Schulten) | `rm-262` |
-| the Lusitanian War / Galba's massacre | c. 155 – 139 BCE / 150 BCE | `rm-263` |
-| Viriathus: his leadership | c. 146 – 138 BCE (Schulten; the ancient authors give eight, eleven and fourteen years) | `rm-264` |
-| the Numantine War: fought / Mancinus yields / Scipio arrives | 143 – 133 BCE / 137 BCE / 134 BCE (Schulten) | `rm-265` |
+| the Roman conquest of Spain: Gnaeus Scipio lands (Polybius 3.76; Publius came later) / the two provinces / Numantia falls / the Cantabrian wars | 218 BCE / 197 BCE (Schulten prints it for the boundary, not for the provinces' origin) / 133 BCE / 29 – 19 BCE | `rm-261` |
+| the Celtiberian Wars: first / second / third (the Numantine War) / Nobilior beaten | 181 – 179 BCE / 153 – 151 BCE / 143 – 133 BCE (a modern numbering) / 23 August 153 BCE (Schulten) | `rm-262` |
+| the Lusitanian War / Galba's massacre / treaty with Viriathus | c. 155 – 139 BCE (one older survey: 154 – 138) / 150 BCE / c. 141 BCE | `rm-263` |
+| Viriathus: his leadership | c. 147 – 139 BCE (most modern accounts; Schulten 146 – 138; the ancient authors give eight, eleven and fourteen years) | `rm-264` |
+| the Numantine War: fought / Mancinus yields / Scipio arrives | 143 – 133 BCE (the Celtiberians rose again in the 90s BCE) / 137 BCE / 134 BCE (Schulten) | `rm-265` |
 | Scipio Aemilianus: consul / took Carthage / took Numantia / died | 147 BCE / 146 BCE / 133 BCE / 129 BCE | `rm-266` |
 | the provincial system: the island praetors / the Sempronian law | 227 BCE / c. 123 BCE | `rm-267` |
 | the publicani: Traditional / the army contract | 493 BCE (Dionysius's date, as Malmendier reports it) / 216 BCE | `rm-268` |
@@ -1259,13 +1259,13 @@ rm-254: 168
 rm-255: 146
 rm-256: 146
 rm-257: 148
-rm-258: 129; 126; 123; 116
+rm-258: 129; 126; 123; 116; 88
 rm-259: 133; 132
 rm-260: 133; 132; 130; 129
-rm-261: 218; 197; 133; 29; 19
-rm-262: 181; 179; 153; 151
-rm-263: 155; 154; 150; 139; 138
-rm-264: 146; 138
+rm-261: 218; 209; 206; 197; 195; 179; 139; 133; 82; 45; 29; 19
+rm-262: 181; 179; 153; 151; 143; 133
+rm-263: 155; 154; 150; 147; 141; 139; 138
+rm-264: 147; 139; 146; 138
 rm-265: 143; 134; 133
 rm-266: 185; 147; 134; 146; 133; 129
 rm-267: 227; 123
