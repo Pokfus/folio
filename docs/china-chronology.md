@@ -449,10 +449,10 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | the crossbow: first known / common / massed at Maling | c. 500 – 400 BCE / c. 400 – 300 BCE / 341 BCE | `cnh-172` |
 | mass infantry: Wu and Yue / in use / Yique and Changping | 506 – 476 BCE / 453 – 221 BCE / 293 BCE, 260 BCE | `cnh-173` |
 | iron: oldest casting / wide use | c. 500 BCE / c. 400 – 300 BCE | `cnh-175` |
-| coinage: the Guanzhuang mint / unified | c. 640 – 550 BCE / 221 BCE | Zhao et al. 2021 (`cnh-176`) |
-| cities: the period / Zhao's capital moved / Linzi sacked | 453 – 221 BCE / 386 BCE / 284 BCE | `cnh-177` |
-| the alliances: the league / the joint attack / unification | 333 BCE / 318 BCE / 221 BCE | `cnh-178` |
-| Zhang Yi in office in Qin | 328 – 312 BCE | Maspero (`cnh-179`) |
+| coinage: the Guanzhuang mint / round coins / Qin's ban liang / after conquest | c. 640 – 550 BCE / from about 350 BCE / 336 BCE / 221 BCE | Zhao et al. 2021 (`cnh-176`) |
+| cities: the period / Han takes Zheng's capital / Linzi sacked | 453 – 221 BCE / 375 BCE / 284 BCE | `cnh-177` |
+| the alliances: joint attacks on Qin / unification (the league of 333 BCE is only the Shiji's story of Su Qin) | 318, 296 and 287 BCE / 221 BCE | Pines 2020 (`cnh-178`) |
+| Zhang Yi: minister of Qin, died / Su Qin died | from 328, c. 309 BCE / 284 BCE (older books: d. 318) | Maspero; Pines 2020 (`cnh-179`) |
 | Maling: the Shiji / the Bamboo Annals | 341 BCE / 343 BCE | `cnh-180` |
 | Changping | 260 BCE | `cnh-181` |
 | the Jixia: active / peak (Meyer) | c. 356 – 221 BCE / 319 – 284 BCE | `cnh-183` |
@@ -1511,10 +1511,10 @@ cnh-171: 475; 221; 453; 307
 cnh-172: 500; 400; 300; 341
 cnh-173: 506; 476; 453; 221; 293; 260
 cnh-175: 500; 400; 300
-cnh-176: 640; 550; 221
-cnh-177: 453; 221; 386; 284
-cnh-178: 333; 318; 221
-cnh-179: 328; 312
+cnh-176: 640; 550; 336; 221
+cnh-177: 453; 221; 284
+cnh-178: 318; 296; 287; 221
+cnh-179: 328; 309; 284
 cnh-180: 341; 343
 cnh-181: 260
 cnh-183: 356; 221; 319; 284
