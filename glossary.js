@@ -18624,7 +18624,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Qianlong_Emperor": "1711–1799",
 "Canton_System": "1757–1842",
 "Macartney_Embassy": "1793",
-"Atlantic_slave_trade": "1514 – 1866",
+"Atlantic_slave_trade": "1501–1866",
 "Hangul": "Announced 1443",
 "Middle_Passage": "16th to 19th century",
 "Plantation_economy": "From the 17th century",
