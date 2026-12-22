@@ -591,13 +591,6 @@ only; ages, days and months left out), and are not rows of this table.
 
 | event | the collection says | source |
 |---|---|---|
-| the Goguryeo–Sui War / the great invasion | 598 – 614 CE / 612 CE | `cnh-351` |
-| the Sui walls: the Lingwu wall / the great levy / the further levy | 585 CE / 607 CE / 608 CE | Mailla; the *Sui shu* (`cnh-352`) |
-| the Wagang army | 617 – 618 CE | `cnh-353` |
-| the Tang / the Wu Zhou interruption | 618 – 907 CE / 690 – 705 CE | `cnh-355` |
-| the Xuanwu Gate ambush / the abdication | 2 July 626 CE / 4 September 626 CE | Cordier (`cnh-358`) |
-| the Zhenguan era | 627 – 649 CE | `cnh-359` |
-| the Tang Code: revision ordered / revised / commentary | 627 CE / 651 CE / 653 CE | `cnh-360` |
 | koufentian: fixed / restated / abandoned | 624 CE / 737 CE / 780 CE | Chen; Ikeda (`cnh-361`) |
 | zuyongdiao fixed / replaced | 624 CE / 780 CE | `cnh-362` |
 | the mingjing: tiejing added / law added / abolished | 680 CE / 786 CE / 1071 | Wong; Theobald (`cnh-364`) |
@@ -689,6 +682,16 @@ only; ages, days and months left out), and are not rows of this table.
 | the Tongji, Yongji and Jiangnan canals | 605 / 608 / by 610 CE | Sui shu 3; Lee (`cnh-350`) |
 | the Yuan route Beijing–Hangzhou | 1283–1293 (Tonghui Canal 1291) | Huang et al.; Theobald (`cnh-350`) |
 | World Heritage | 2014 | UNESCO (`cnh-350`) |
+| the Goguryeo–Sui War: the four invasions / the Salsu rout | 598, 612, 613 and 614 CE / 612 CE; 305,000 sent and 2,700 returned are the Suishu’s figures | Yang 2023, 5; Xiong 2006, 21; the Suishu 4, 61 (`cnh-351`) |
+| the Sui walls: first work / repairs / the great levy / the later levy | 581 CE / 586 and 587 CE / 607 CE / 608 CE (585 for Cui Zhongfang’s wall is not in the Suishu) | the Suishu 1, 3, 60; McGeary 2022 (`cnh-352`) |
+| the Wagang army: the Xingluo granary taken / routed by Wang Shichong | spring 617 CE / 9th month of 618 CE; Li Mi killed soon after (his dates given as 582–619) | the Jiu Tangshu 53; Yang 2023, 7 (`cnh-353`) |
+| Yuwen Huaji: the Jiangdu coup / emperor of Xu / killed | April 618 CE / late 618 CE / early 619 CE; no exact day; birth unknown | Yang 2023, 6–7; the Suishu 85 (`cnh-354`) |
+| the Tang dynasty / Zhou interruption / An Lushan rebellion / Huang Chao | 618 – 907 CE / 690 – 705 CE / 755 – 763 CE / 875 – 884 CE | Theobald, tang-event; Yang 2023 (Late Tang), 1–5 (`cnh-355`) |
+| Emperor Gaozu of Tang (Li Yuan) | b. 566; rebelled at Taiyuan 617; r. 618–626; d. 635 | Wechsler, Cambridge History of China 3; Yin 2022, 28 (`cnh-356`) |
+| Emperor Taizong of Tang (Li Shimin) | b. 599 (McMullen; Old Book of Tang) or 600 (Wechsler); r. 626–649; title Celestial Khagan 630; d. 649 | McMullen 2013, 299; Wechsler, Cambridge History of China 3; Yang 2023, 1 (`cnh-357`) |
+| Xuanwu Gate Incident | 626 (4th day of the 6th month, Wude 9); Gaozu abdicates about two months later | Ngo 2024, 16; Luo 2025, 48 (`cnh-358`) |
+| Zhenguan era | 627–649; Eastern Turks destroyed 630; Zhenguan code issued 637 (1st month of Zhenguan 11); Zhenguan zhengyao dated 729 | McMullen 2013, 299, 303; Jiu Tang shu 3 (`cnh-359`) |
+| Tang Code | revision ordered 627; Zhenguan code issued 637 (Old Book) or 639 (Theobald); Yonghui code 651; commentary decreed 652, issued 653; 502 articles in 12 sections | Theobald, Tanglü shuyi; Ho 2015, 146; Jiu Tang shu 50 (`cnh-360`) |
 
 ## Five Dynasties to the Yuan (the fifth hundred)
 
@@ -2009,4 +2012,14 @@ cnh-347: 581; 583
 cnh-348: 1905
 cnh-349: 569; 618
 cnh-350: 486
+cnh-351: 598; 612; 614; 618
+cnh-352: 581; 607; 608
+cnh-353: 617; 618
+cnh-354: 618; 619
+cnh-355: 618; 907; 690; 705
+cnh-356: 566; 617; 635
+cnh-357: 630; 649
+cnh-358: 626
+cnh-359: 630; 637; 729
+cnh-360: 627; 651; 653
 ```
