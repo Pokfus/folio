@@ -583,7 +583,7 @@ Filled batch by batch, from the source each row names.
 | Khazars: khaganate / Arab victory / Sarkel / defeat by the Rus’ | c. 660 – 965 / 737 / c. 833 / 965 CE | Howard-Johnston; Bury; Dunlop (`wh-592`) |
 | Genghis Khan: born (tradition) / proclaimed khan / took Zhongdu / died | 1162 / 1206 / 1215 / August 1227 CE | Asia for Educators; Cleaves; Theobald; Fidarov (`wh-593`) |
 | Mongol Empire: founded / civil war | 1206 / 1260 – 1264 CE | Rashid al-Din; Cambridge History of the Mongol Empire; Theobald (`wh-594`) |
-| Pax Mongolica: Rubruck / war cuts off the elder Polos / Pegolotti | 1253 – 1255 / 1260s / c. 1330 – 1340 CE | Rockhill; Yule; Yule and Cordier (`wh-596`, `undatable`) |
+| Mongol conquests: frame / Western Xia submits / Jin war / Kalka / Rus’ / Baghdad / Ain Jalut / Song war ends | 1206 – 1279 / 1209 / 1211 – 1234 / 1223 / 1237 – 1240 / 1258 / 3 September 1260 / 1279 CE | Büntgen and Di Cosmo; Wright; Theobald; Maiorov; Di Cosmo et al. (`wh-595`) |
 | Pax Mongolica: Rubruck / war cuts off the elder Polos / Pegolotti | 1253 – 1255 / 1260s / c. 1330 – 1340 CE | Rockhill; Yule; Yule and Cordier (`wh-596`, `undatable`) |
 | Siege of Baghdad: fighting began / caliph surrendered / caliph killed | 29 January / 10 February / 20 February 1258 CE | Rashid al-Din; De Re Militari; Yule (`wh-597`) |
 | Golden Horde: state / Özbeg Khan / civil war begins / Terek defeat / last remnant beaten | 1260s – 1502 / 1313 – 1341 / 1359 / 1395 / 1502 CE (`ru-100` counts Mongol rule over Rus’ from 1242) | Favereau and Pochekaev; Hautala; Schamiloglu; Landa; Bityukov (`wh-598`) |
