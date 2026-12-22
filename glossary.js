@@ -24323,7 +24323,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Spanish_missions_in_Florida": "1573–1706",
 "Croatan": "16th–18th centuries",
 "Province_of_Georgia": "1732–1776",
-"Province_of_Pennsylvania": "1681–1776"
+"Province_of_Pennsylvania": "1681–1776",
+"New_England_Confederation": "1643–1684"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
