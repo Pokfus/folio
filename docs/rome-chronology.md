@@ -274,22 +274,22 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Hamilcar Barca: at Hercte / at Eryx / landed in Iberia / died | c. 247 – 244 BCE (Scullard, Frank; Polybius gives only durations) / c. 244 – 241 BCE / 237 BCE (Schulten) / 229 – 228 BCE (disputed: Schulten 229/8; Frank 229) | `rm-198` |
 | the Battle of the Aegates Islands | 10 March 241 BCE (the day from Eutropius, accepted by Walbank and Morgan; the Egadi survey prints it) | `rm-199` |
 | the Treaty of Lutatius | 241 BCE (the first draft; the commissioners' revision the same year) | `rm-200` |
-| the annexation of Sicily: the peace / the first resident praetor | 241 BCE / 227 BCE (Frank, the only source read that prints it; no ancient source gives a year for the first province) | `rm-201`, `rm-202` |
-| the Mercenary War | 241 – 237 BCE (Mulligan and Hoyos's title; Polybius gives only 3 years 4 months) | `rm-203` |
-| the seizure of Sardinia and Corsica / its own praetor | 237 BCE (Hoyos, via Drogula's review) or 238 BCE (Enciclopedia Italiana; Bouchier) / 227 BCE (Frank, Bouchier; the Enciclopedia Italiana says 226) | `rm-204` |
+| the annexation of Sicily: the peace / the first resident praetor / Hiero's kingdom added / regular tithes recorded | 241 BCE / 227 BCE (Frank, Prag; no ancient source gives a year for the first province) / after Syracuse fell in 212 BCE / from the 190s BCE (Quinn) | `rm-201`, `rm-202` |
+| the Mercenary War | 241 – 237 BCE (Mulligan and Hoyos's title; Polybius gives only 3 years 4 months, Diodorus 25.6 4 years 4 months) | `rm-203` |
+| the seizure of Sardinia and Corsica / its own praetor | 237 BCE (Hoyos, via Drogula's review; Rosselló Calafell 2025) or 238 BCE (Enciclopedia Italiana; Bouchier) / 227 BCE (Frank, Bouchier; the Enciclopedia Italiana says 226) | `rm-204` |
 | the Barcid conquest of Spain: landed / Hamilcar died / Hasdrubal in command | 237 BCE / 229 BCE (Lendering) / 228 – 221 BCE | `rm-205` |
 | New Carthage: founded / Hasdrubal killed / taken by Rome | c. 229 – 227 BCE (the spread of modern dates) / 221 BCE / 209 BCE | `rm-206` |
 | the Ebro treaty / the Roman embassy at Carthage | c. 226 BCE (Schulten; Hallward 226 or 225; Polybius gives no year) / 218 BCE | `rm-207` |
-| Saguntum: besieged / retaken by Rome | 219 BCE (Polybius's eight months; Livy gives it only as "some writers") / 212 BCE (Hallward) | `rm-208` |
+| Saguntum: besieged / retaken by Rome | 219 BCE (Polybius's eight months; Livy gives it only as "some writers") / 212 BCE (Hallward; Hoyos, in Burton's review), under 214 BCE in Livy 24.42 | `rm-208` |
 | the Second Punic War | 218 – 201 BCE (the siege of Saguntum 219 BCE) | `rm-209` |
-| Hannibal: born / to Spain / exiled / died | c. 247 BCE / 237 BCE / 195 BCE / 183 – 181 BCE (Atticus 183, Polybius 182, Sulpicius Blitho 181, in Nepos 13) | `rm-210` |
+| Hannibal: born / to Spain / Alps / Cannae / Zama / exiled / died | c. 247 BCE / 237 BCE / 218 BCE / 216 BCE / 202 BCE / 195 BCE /  183 – 181 BCE (Atticus 183, Polybius 182, Sulpicius Blitho 181, in Nepos 13) | `rm-210` |
 | Hannibal's crossing of the Alps | 218 BCE (Polybius prints no year; Berti and Vollrath, Hunt and Bainbridge and Cracolici do) | `rm-211` |
 | war elephants: first met by Rome at Heraclea / Raphia / Zama / Thapsus | 280 BCE / 217 BCE / 202 BCE / 46 BCE | `rm-212` |
 | the Battle of the Ticinus / the Trebia | 218 BCE (Dodge: mid-November) / 218 BCE (Dodge: December; Polybius gives the winter solstice) | `rm-213`, `rm-214` |
-| the Battle of Lake Trasimene | 217 BCE (no ancient source gives the day) | `rm-215` |
-| Quintus Fabius Maximus: first consul / dictator / died | 233 BCE / 217 BCE / 203 BCE (Feig Vishnia) | `rm-216` |
+| the Battle of Lake Trasimene | 217 BCE; Ovid, Fasti 6.763–68, gives the tenth day from the end of June (21 or 22 June, Roman calendar; April by the Julian calendar in one modern account; Lendering prints 24 June) | `rm-215` |
+| Quintus Fabius Maximus: born / first consul / dictator / retook Tarentum / died | c. 292 – 265 BCE (Feig Vishnia argues 292 or earlier, others 283 – 265) / 233 BCE / 217 BCE / 209 BCE / 203 BCE (Feig Vishnia) | `rm-216` |
 | the Fabian strategy / the Fabian Society founded | 217 BCE (the dictatorship) / 1884 | `rm-217` |
-| the Battle of Cannae / Rome's response | 216 BCE (Polybius prints no day; a calendar day is a modern deduction and not printed) | `rm-218`, `rm-220` |
+| the Battle of Cannae / Rome's response | 216 BCE, 2 August by the Roman calendar (Claudius Quadrigarius in Gellius 5.17; Polybius prints no day, and the solar date is uncertain) | `rm-218`, `rm-220` |
 | the defection of Capua / its recapture | 216 BCE / 211 BCE (Lendering) | `rm-221` |
 | the siege of Syracuse / Hieronymus died | 213 – 212 BCE (Rorres, Hallward; Polybius's eight months, Hallward's two and a half years) / 214 BCE (`rm-271` printed 211 BCE for the capture; it now prints no year) | `rm-222` |
 | the Spanish campaigns of the Scipios / the Ebro battle | 218 – 211 BCE / 215 BCE (each year from a modern source) | `rm-223` |
@@ -1210,16 +1210,16 @@ rm-204: 238; 237; 236; 231; 227
 rm-205: 237; 228; 221
 rm-206: 229; 227; 209
 rm-207: 226; 218
-rm-208: 219; 212
+rm-208: 219; 212; 214
 rm-209: 218; 201
-rm-210: 247; 221; 218; 196; 183; 182; 181
+rm-210: 247; 221; 218; 216; 202; 183; 182; 181
 rm-211: 218
 rm-212: 280; 217; 202; 46
 rm-213: 218
 rm-214: 218
 rm-215: 217
-rm-216: 280; 233; 217; 203
-rm-217: 217; 1884
+rm-216: 292; 265; 233; 217; 209; 203
+rm-217: 217; 1776; 1884
 rm-218: 216
 rm-220: 216
 rm-221: 216; 211

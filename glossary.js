@@ -17375,7 +17375,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_the_Aegates_Islands": "241 BCE",
 "Treaty_of_Lutatius": "241 BCE",
 "Roman_annexation_of_Sicily": "from 241 BCE",
-"Provincia": "from 227 BCE",
+"Provincia": "territorial use from the 3rd century BCE",
 "Mercenary_War": "241 – 237 BCE",
 "Seizure_of_Sardinia_and_Corsica": "237 BCE",
 "Barcid_conquest_of_Spain": "from 237 BCE",

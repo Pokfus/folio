@@ -13543,11 +13543,9 @@
   },
   "rm-202": {
    "answer": "provincia",
-   "title": "Province",
-   "url": "https://en.wikipedia.org/wiki/Province",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Provincia"
+   "title": "Roman province",
+   "url": "https://en.wikipedia.org/wiki/Roman_province",
+   "manual": true
   },
   "rm-203": {
    "answer": "Mercenary War",
