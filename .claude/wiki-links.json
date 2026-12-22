@@ -65583,11 +65583,11 @@
   },
   "us-484": {
    "answer": "invisible church",
-   "title": "Church invisible",
-   "url": "https://en.wikipedia.org/wiki/Church_invisible",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Invisible church"
+   "title": "Hush harbor",
+   "url": "https://en.wikipedia.org/wiki/Hush_harbor",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-485": {
    "answer": "Black church",
