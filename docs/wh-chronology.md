@@ -289,20 +289,20 @@ Filled batch by batch, from the source each row names.
 | Bell Beaker: spread / fades | c. 2750 – 2500 BCE / 2200 – 1800 BCE; Britain from c. 2450 | Olalde et al. 2018 and 2026 (replacement in Britain now 90 – 100%, source the Lower Rhine and Meuse) (`wh-273`) |
 | Únětice culture (central Germany) | c. 2200 – 1550 BCE; Leubingen oak 1942 ± 10 BCE | Penske et al. (`wh-274`) |
 | Nebra sky disc made / buried / found | c. 1800 – 1700 / c. 1600 BCE / 1999 (an Iron Age date proposed in 2020, rebutted) | Dieck et al. (`wh-275`) |
-| Nordic Bronze Age / Period I | c. 1700 – 500 / c. 1700 – 1500 BCE | Díaz-Guardamino et al.; Frei et al. (`wh-276`) |
+| Nordic Bronze Age / Period I | c. 1700 – 500 / c. 1700 – 1500 BCE; Trundholm sun chariot c. 1400 BCE | Díaz-Guardamino et al.; Frei et al. (`wh-276`) |
 | Oxus civilisation: Gonur North / final phase | c. 2200 – 1950 / c. 1800 – 1500 BCE | Berger et al.; Guarino-Vignon et al. (`wh-277`) |
-| Sea Peoples under Merneptah / Ramesses III's Delta battle | c. 1213 – 1203 BCE / c. 1188 – 1176 BCE (datings differ) | Kaniewski et al. (`wh-278`) |
+| Sea Peoples under Merneptah / battles claimed by Ramesses III | c. 1213 – 1203 BCE (his 5th year, 1208 on the usual count) / c. 1188 – 1176 BCE (datings differ) | Kaniewski et al. (`wh-278`) |
 | Late Bronze Age collapse / Hittite drought | c. 1250 – 1150 BCE / c. 1198 – 1196 BCE | Knapp and Manning; Manning et al. (`wh-279`) |
 | iron: first used / main metal in the southern Levant | before 2100 BCE / c. 1000 – 800 BCE | Mokrišová and Verčík; Yahalom-Mack and Eliyahu-Behar (`wh-280`) |
-| Iron Age by region: southern Levant / early Aegean / England and Wales / southern Africa (Early Iron Age) | c. 1200 – 586 BCE / c. 1050 – 700 BCE / c. 800 BCE – 50 CE / c. 200 – 900 CE | Regev et al.; Mokrišová and Verčík; Cassidy et al.; Mathoho et al. (`wh-281`) |
+| Iron Age by region: southern Levant / early Aegean / England and Wales / southern Africa (Early Iron Age) | c. 1200 – 586 BCE (Jerusalem burnt 587 or 586) / c. 1050 – 700 BCE / c. 800 BCE – 50 CE / c. 200 – 900 CE; Denmark from the 7th century BCE (Rose and Meadows 2024) | Regev et al.; Mokrišová and Verčík; Cassidy et al.; Mathoho et al. (`wh-281`) |
 | Neo-Assyrian Empire / Nineveh falls / Harran lost / last bid | c. 912 – 609 BCE / 612 / 610 / 609 BCE; eponym eclipse 15 June 763 BCE | Sinha et al.; Gadd 1923 (`wh-282`) |
-| Nineveh capital | c. 705 – 612 BCE (first attack 614) | Luckenbill; Ur (`wh-283`) |
+| Nineveh capital | c. 705 – 612 BCE (first attack 614); holy city by c. 1800 BCE, but a ‘man of Nineveh’ is already named c. 2035 BCE | Luckenbill; Ur (`wh-283`) |
 | Ashurbanipal's reign | 668 – 631 BCE (older works 626); civil war 652 – 648 | Bach (RINAP 5); Zaia (`wh-284`) |
 | Assyrian mass deportation / Judah | c. 850 – 612 BCE (systematic from Tiglath-pileser III, 745 – 727) / 701 BCE | Sazonov; Tsakanyan; Vaknin et al. (`wh-285`) |
 | Neo-Babylonian Empire | 626 – 539 BCE | Novotny and Weiershäuser (`wh-286`) |
-| Nebuchadnezzar II / Carchemish / Jerusalem burned | 605 – 562 BCE (604 counting the first full year) / 605 / 586 BCE (`wh-289`: 587 or 586) | Regev et al.; ABC 5 (`wh-287`) |
+| Nebuchadnezzar II / Carchemish / Jerusalem burned | 605 – 562 BCE (604 counting the first full year) / 605 / 587 or 586 BCE; birth year unknown (c. 642, 634 and 630 are guesses) | Novotny and Weiershäuser 2024 (mid 587); Regev et al. (586); ABC 5 (`wh-287`) |
 | Babylonian captivity: deportations / conventional end / Al-Yahudu tablets | 597 – 582 / 539 BCE / 572 – 477 BCE | Makuwa; Alstola (`wh-289`) |
-| Israel and Judah / Samaria falls / Jerusalem falls | c. 950 – 586 BCE / 722 or 720 BCE / 586 BCE; Qarqar 853 BCE | Vishne et al.; Nissinen; Vaknin et al. (`wh-290`) |
+| Israel and Judah / Samaria falls / Jerusalem falls | c. 950 – 586 BCE / 722 or 720 BCE / 587 or 586 BCE; Qarqar 853 BCE | Vishne et al.; Nissinen; Vaknin et al. (`wh-290`) |
 | Hebrew Bible: composition / Ketef Hinnom amulets / in Greek | c. 800 – 160 BCE (scholars' reconstructions) / c. 600 BCE (most; one later) / by 132 BCE | Faigenbaum-Golovin et al.; Popović et al.; Waaler; Swete (`wh-291`) |
 | Judaism: Elephantine temple destroyed / Second Temple destroyed | 411 BCE / 70 CE (`wh-292` is `undatable`) | Cowley (`wh-292`) |
 | Phoenicia takes shape / Tyre falls to Alexander | c. 1200 – 1150 BCE / 332 BCE | Clark; MacDonald (`wh-293`) |
@@ -1186,11 +1186,11 @@ wh-282: 912; 609; 612
 wh-283: 1800; 705; 612
 wh-284: 685; 668; 631
 wh-285: 850; 612; 701
-wh-286: 626; 539; 612; 586
-wh-287: 642; 605; 562; 586
+wh-286: 626; 539; 612; 587; 586
+wh-287: 605; 562; 597; 587; 586
 wh-288: 605; 562
 wh-289: 597; 582; 587; 586; 539
-wh-290: 950; 586; 722; 720
+wh-290: 950; 587; 586; 722; 720
 wh-291: 800; 160; 132; 1947
 wh-292: 70; 2020
 wh-293: 1200; 1150; 332
