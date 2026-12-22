@@ -24372,7 +24372,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nyuserre_Ini": "c. 2445–2421 BCE",
 "Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE",
 "Nanyue": "203–111 BCE",
-"Shiji": "Written c. 100 BCE"
+"Shiji": "Written c. 100 BCE",
+"Cai_Lun": "d. 121 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -27008,7 +27009,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Seated_Woman_of_Çatalhöyük": ["Seated Woman of Çatal Höyük","Seated Woman of Catalhoyuk"],
 "Great_God_of_Sefar": ["Grand Dieu de Sefar"],
 "Thinker_of_Hamangia": ["Thinker of Cernavodă","Thinker of Cernavoda"],
-"Cai_Lun": ["paper of Lord Cai"],
+"Cai_Lun": ["paper of Lord Cai","paper of Marquis Cai"],
 "Disasters_of_the_Partisan_Prohibitions": ["Partisan Prohibitions","Great Proscription"],
 "Xiaolian": ["Filial and Incorrupt"],
 "Yellow_Turban_Rebellion": ["Yellow Turbans","Yellow Turban rising","Yellow Turban rebels"],

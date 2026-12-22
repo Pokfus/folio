@@ -480,7 +480,6 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | event | the collection says | source |
 |---|---|---|
 | the fall of the Qin: the revolt / the surrender / also dated | 209 BCE / 206 BCE / 207 BCE | `cnh-212`, as `cnh-191` |
-| the Filial and Incorrupt instituted / the quota reformed / tests added | 134 BCE / 92 CE / 132 CE | the *Hanshu*; de Crespigny (`cnh-264`) |
 | the Partisan Prohibitions: the first arrests / revived / lifted | 166 – 167 CE / 169 CE / 184 CE | `cnh-266` |
 | the White Horse Temple (traditional) | 68 CE | `cnh-267` |
 | the Yellow Turbans rise / remnants active | 184 CE / 184 – 207 CE | Theobald (`cnh-268`) |
@@ -563,6 +562,11 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | Eastern (Later) Han | 25–220 CE; court moved to Chang’an 190 CE | Major & Cook 249–57; de Crespigny (`cnh-253`) |
 | Emperor Guangwu (Liu Xiu) | b. 5 BCE; r. 25–57 CE; academy 29; civil war won 36 | Li 2026; de Crespigny 2006, 57; *Hou Hanshu* 1 (`cnh-254`) |
 | Chengjia (Gongsun Shu) | king 24, emperor 25, fell late 36 CE | *Hou Hanshu* 13; Major & Cook 250; Farmer 2020 (`cnh-255`) |
+| Ban Zhao | c. 45 – c. 117 CE, both estimated; 92 Ban Gu’s death | Theobald; *Hou Hanshu* 84 gives only ‘over 70’ (`cnh-261`) |
+| Cai Lun | paper reported 105; marquis 114; d. 121 CE; birth unrecorded | *Hou Hanshu* 78; Theobald 2016 (`cnh-262`) |
+| Zhang Heng | 78–139 CE; seismoscope 132; Longxi earthquake 134 (one study; formerly 138) | *Hou Hanshu* 59; Hsiao and Yan 2009; Feng and Yu 2006 (`cnh-263`) |
+| *Xiaolian* recommendations | 134 BCE begun; 92 CE one per 200,000 people a year; 132 CE tests and age 40 | *Hanshu* 6; *Hou Hanshu* 37 and 61; de Crespigny 2008, 15–17 (`cnh-264`) |
+| Liang Ji | General-in-Chief 141; Emperor Zhi d. 146; suicide 9 September 159 CE | de Crespigny, *Huan and Ling*, xxiv, 23–31; *Hou Hanshu* 34 (`cnh-265`) |
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
@@ -1330,6 +1334,11 @@ cnh-252: 23
 cnh-253: 25; 220
 cnh-254: 25; 57
 cnh-255: 25; 36
+cnh-261: 45; 117
+cnh-262: 105; 121
+cnh-263: 78; 132; 139
+cnh-264: 134; 92; 132
+cnh-265: 141; 159
 cnh-302: 300; 313; 316; 317
 cnh-309: 337; 357; 385; 383
 cnh-312: 232; 310; 349
