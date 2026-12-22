@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-21T14:28Z",
+ "generated": "2026-12-21T23:25Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10507,
-  "redirect-broader": 973,
-  "redirect-variant": 561,
+  "ok": 10526,
+  "redirect-broader": 970,
+  "redirect-variant": 564,
   "section-redirect": 207,
-  "none": 1217,
-  "disambig-resolved": 118,
-  "disambiguation": 135,
+  "none": 1207,
+  "disambig-resolved": 112,
+  "disambiguation": 132,
   "list-page": 5,
   "search-match": 11,
   "no-article": 8
@@ -730,17 +730,11 @@
   },
   "gr-010": {
    "answer": "Throne Room at Knossos",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Throne Room, Knossos",
-    "Knossos",
-    "Modern history of Knossos",
-    "Bull-Leaping Fresco",
-    "Émile Gilliéron"
-   ]
+   "title": "Throne Room, Knossos",
+   "url": "https://en.wikipedia.org/wiki/Throne_Room,_Knossos",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-011": {
    "answer": "Phaistos",
@@ -751,11 +745,11 @@
   },
   "gr-012": {
    "answer": "Malia",
-   "title": "Malia, Crete",
-   "url": "https://en.wikipedia.org/wiki/Malia,_Crete",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Malia"
+   "title": "Malia (archaeological site)",
+   "url": "https://en.wikipedia.org/wiki/Malia_(archaeological_site)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-013": {
    "answer": "Zakros",
@@ -867,17 +861,11 @@
   },
   "gr-024": {
    "answer": "Snake Goddess figurines",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Minoan snake goddess figurines",
-    "Snake goddess",
-    "Great Goddess",
-    "Nyx",
-    "Demeter"
-   ]
+   "title": "Minoan snake goddess figurines",
+   "url": "https://en.wikipedia.org/wiki/Minoan_snake_goddess_figurines",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-025": {
    "answer": "Kamares ware",
@@ -954,16 +942,11 @@
   },
   "gr-033": {
    "answer": "Ayia Triada sarcophagus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Hagia Triada Sarcophagus",
-    "Hagia Triada",
-    "Minoan religion",
-    "Phaistos"
-   ]
+   "title": "Hagia Triada Sarcophagus",
+   "url": "https://en.wikipedia.org/wiki/Hagia_Triada_Sarcophagus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-034": {
    "answer": "Larnax",
@@ -1044,11 +1027,11 @@
   },
   "gr-042": {
    "answer": "Akrotiri",
-   "title": "Akrotiri, Crete",
-   "url": "https://en.wikipedia.org/wiki/Akrotiri,_Crete",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Akrotiri"
+   "title": "Akrotiri (prehistoric city)",
+   "url": "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-043": {
    "answer": "Thera eruption",
@@ -1200,11 +1183,11 @@
   },
   "gr-055": {
    "answer": "Idaean Cave",
-   "title": "Psychro Cave",
-   "url": "https://en.wikipedia.org/wiki/Psychro_Cave",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Idaean Cave"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "gr-056": {
    "answer": "Mycenaean civilisation",
@@ -5215,27 +5198,21 @@
   },
   "cnh-010": {
    "answer": "Yao",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
+   "title": "Emperor Yao",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Yao",
+   "via": "manual",
+   "status": "ok",
    "from": "Yao",
-   "suggestions": [
-    "Andrew Yao",
-    "Emperor Yao",
-    "Yao, Chad",
-    "Yao, Osaka",
-    "Yao (Gnosticism)",
-    "Yao Ming"
-   ]
+   "manual": true
   },
   "cnh-011": {
    "answer": "Shun",
-   "title": "Shun dynasty",
-   "url": "https://en.wikipedia.org/wiki/Shun_dynasty",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Shun"
+   "title": "Emperor Shun",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Shun",
+   "via": "manual",
+   "status": "ok",
+   "from": "Shun",
+   "manual": true
   },
   "cnh-012": {
    "answer": "Yu the Great",
@@ -5289,11 +5266,12 @@
   },
   "cnh-019": {
    "answer": "Kunlun",
-   "title": "Kunlun Mountains",
-   "url": "https://en.wikipedia.org/wiki/Kunlun_Mountains",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Kunlun"
+   "title": "Kunlun (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Kunlun_(mythology)",
+   "via": "manual",
+   "status": "ok",
+   "from": "Kunlun",
+   "manual": true
   },
   "cnh-020": {
    "answer": "Queen Mother of the West",
@@ -5304,19 +5282,12 @@
   },
   "cnh-021": {
    "answer": "Penglai",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
+   "title": "Mount Penglai",
+   "url": "https://en.wikipedia.org/wiki/Mount_Penglai",
+   "via": "manual",
+   "status": "ok",
    "from": "Penglai",
-   "suggestions": [
-    "Mount Penglai",
-    "Penglai, Fujian",
-    "Penglai, Hainan",
-    "Penglai, Shandong",
-    "Penglai, Sichuan",
-    "Penglai Pagoda"
-   ]
+   "manual": true
   },
   "cnh-022": {
    "answer": "Eight Immortals",
@@ -21349,17 +21320,11 @@
   },
   "us-004": {
    "answer": "coastal migration route",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Peopling of the Americas",
-    "Coastal Georgia",
-    "Monarch butterfly migration",
-    "Recent African origin of modern humans",
-    "Migrants' African routes"
-   ]
+   "title": "Coastal migration (Americas)",
+   "url": "https://en.wikipedia.org/wiki/Coastal_migration_(Americas)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-005": {
    "answer": "Paleo-Indians",
@@ -21390,18 +21355,12 @@
    "status": "ok"
   },
   "us-009": {
-   "answer": "North American Archaic",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Midwestern United States",
-    "United States",
-    "Beer in the United States",
-    "North America",
-    "Archaic Dog Burials in the Midwest United States"
-   ]
+   "answer": "Archaic period",
+   "title": "Archaic period (North America)",
+   "url": "https://en.wikipedia.org/wiki/Archaic_period_(North_America)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-010": {
    "answer": "maize",
@@ -21497,11 +21456,11 @@
   },
   "us-021": {
    "answer": "Moundville",
-   "title": "Moundville, Alabama",
-   "url": "https://en.wikipedia.org/wiki/Moundville,_Alabama",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Moundville"
+   "title": "Moundville Archaeological Site",
+   "url": "https://en.wikipedia.org/wiki/Moundville_Archaeological_Site",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-022": {
    "answer": "Ancestral Puebloans",
@@ -21520,10 +21479,11 @@
   },
   "us-024": {
    "answer": "great house",
-   "title": "Great house",
-   "url": "https://en.wikipedia.org/wiki/Great_house",
-   "via": "answer",
-   "status": "ok"
+   "title": "Great house (pueblo)",
+   "url": "https://en.wikipedia.org/wiki/Great_house_(pueblo)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-025": {
    "answer": "Mesa Verde",
@@ -21556,11 +21516,11 @@
   },
   "us-028": {
    "answer": "Mogollon",
-   "title": "Mogollon, New Mexico",
-   "url": "https://en.wikipedia.org/wiki/Mogollon,_New_Mexico",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Mogollon"
+   "title": "Mogollon culture",
+   "url": "https://en.wikipedia.org/wiki/Mogollon_culture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-029": {
    "answer": "Pueblo peoples",
@@ -21584,12 +21544,12 @@
    ]
   },
   "us-031": {
-   "answer": "Northwest Coast",
+   "answer": "Northwest Coast peoples",
    "title": "Indigenous peoples of the Pacific Northwest Coast",
    "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Pacific_Northwest_Coast",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Northwest Coast"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-032": {
    "answer": "potlatch",
@@ -21599,11 +21559,12 @@
    "status": "ok"
   },
   "us-033": {
-   "answer": "California",
-   "title": "California",
-   "url": "https://en.wikipedia.org/wiki/California",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Indigenous peoples of California",
+   "title": "Indigenous peoples of California",
+   "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_of_California",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-034": {
    "answer": "Great Basin peoples",
@@ -21636,46 +21597,28 @@
    "status": "ok"
   },
   "us-038": {
-   "answer": "Algonquian",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Algonquin",
-   "suggestions": [
-    "Algonquian languages",
-    "Algonquian peoples",
-    "Algonquian language (disambiguation)",
-    "Virginia Algonquian (disambiguation)"
-   ]
+   "answer": "Algonquian peoples",
+   "title": "Algonquian peoples",
+   "url": "https://en.wikipedia.org/wiki/Algonquian_peoples",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-039": {
    "answer": "pre-contact population",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Pre-Columbian transoceanic contact theories",
-    "United States",
-    "Timeline of pre–United States history",
-    "Historical racial and ethnic demographics of the United States",
-    "Population history of the Indigenous peoples of the Americas"
-   ]
+   "title": "Population history of the Indigenous peoples of the Americas",
+   "url": "https://en.wikipedia.org/wiki/Population_history_of_the_Indigenous_peoples_of_the_Americas",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-040": {
-   "answer": "pre-contact America",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "United States",
-    "Pre-Columbian transoceanic contact theories",
-    "Timeline of pre–United States history",
-    "Pre-Columbian era",
-    "Korean Americans"
-   ]
+   "answer": "pre-Columbian era",
+   "title": "Pre-Columbian era",
+   "url": "https://en.wikipedia.org/wiki/Pre-Columbian_era",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-041": {
    "answer": "Columbian exchange",
@@ -21694,11 +21637,11 @@
   },
   "us-043": {
    "answer": "Great Dying",
-   "title": "Permian–Triassic extinction event",
-   "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Great Dying"
+   "title": "Native American disease and epidemics",
+   "url": "https://en.wikipedia.org/wiki/Native_American_disease_and_epidemics",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-044": {
    "answer": "smallpox",
@@ -21979,15 +21922,11 @@
   },
   "us-080": {
    "answer": "Five Tribes",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Five Tribes",
-   "suggestions": [
-    "Five Civilized Tribes",
-    "Five Tribes (board game)"
-   ]
+   "title": "Five Civilized Tribes",
+   "url": "https://en.wikipedia.org/wiki/Five_Civilized_Tribes",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-081": {
    "answer": "Indian Territory",
@@ -22025,18 +21964,12 @@
    "status": "ok"
   },
   "us-086": {
-   "answer": "end of treaty-making",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "List of the United States treaties",
-    "End of slavery in the United States",
-    "United States",
-    "Mutual Defense Treaty (United States–South Korea)",
-    "Antarctic Treaty System"
-   ]
+   "answer": "Indian Appropriations Act of 1871",
+   "title": "Indian Appropriations Act",
+   "url": "https://en.wikipedia.org/wiki/Indian_Appropriations_Act",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-087": {
    "answer": "Dawes Act",
@@ -22117,12 +22050,12 @@
    "status": "ok"
   },
   "us-097": {
-   "answer": "termination",
+   "answer": "Indian termination policy",
    "title": "Indian termination policy",
    "url": "https://en.wikipedia.org/wiki/Indian_termination_policy",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Termination"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-098": {
    "answer": "American Indian Movement",
@@ -31227,17 +31160,11 @@
    "status": "ok"
   },
   "eg-001": {
-   "answer": "Kemet",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Kemet",
-   "suggestions": [
-    "Sons of Kemet",
-    "Km and Km.t (Kemet) (hieroglyphs)",
-    "KEMET Corporation"
-   ]
+   "answer": "Ancient Egypt",
+   "title": "Ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-002": {
    "answer": "Nile",
@@ -31248,11 +31175,12 @@
   },
   "eg-003": {
    "answer": "inundation",
-   "title": "Flood",
-   "url": "https://en.wikipedia.org/wiki/Flood",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Inundation"
+   "title": "Flooding of the Nile",
+   "url": "https://en.wikipedia.org/wiki/Flooding_of_the_Nile",
+   "via": "manual",
+   "status": "ok",
+   "from": "Inundation",
+   "manual": true
   },
   "eg-004": {
    "answer": "Two Lands",
@@ -41569,11 +41497,12 @@
    "status": "ok"
   },
   "eg-012": {
-   "answer": "Wadi Kubbaniya",
-   "title": "Wadi Kubbaniya",
-   "url": "https://en.wikipedia.org/wiki/Wadi_Kubbaniya",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Palaeolithic",
+   "title": "Paleolithic",
+   "url": "https://en.wikipedia.org/wiki/Paleolithic",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Palaeolithic"
   },
   "eg-013": {
    "answer": "Nazlet Khater",
@@ -41583,39 +41512,39 @@
    "status": "ok"
   },
   "eg-014": {
-   "answer": "Gilf Kebir",
-   "title": "Gilf Kebir",
-   "url": "https://en.wikipedia.org/wiki/Gilf_Kebir",
+   "answer": "Saharan rock art",
+   "title": "Saharan rock art",
+   "url": "https://en.wikipedia.org/wiki/Saharan_rock_art",
    "via": "glossary",
    "status": "ok"
   },
   "eg-015": {
-   "answer": "Gebel Ramlah",
-   "title": "Gebel Ramlah",
-   "url": "https://en.wikipedia.org/wiki/Gebel_Ramlah",
+   "answer": "Nabta Playa",
+   "title": "Nabta Playa",
+   "url": "https://en.wikipedia.org/wiki/Nabta_Playa",
    "via": "glossary",
    "status": "ok"
   },
   "eg-016": {
-   "answer": "Bir Kiseiba",
-   "title": "Bir Kiseiba",
-   "url": "https://en.wikipedia.org/wiki/Bir_Kiseiba",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-017": {
-   "answer": "El Omari",
+   "answer": "African cattle pastoralism",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Prehistoric Egypt",
-    "Mohamed Atta",
-    "Al-Omari",
-    "Safia El Emari",
-    "Al-Omari Grand Mosque"
+    "Pastoral period",
+    "Sanga cattle",
+    "Ancient Egyptian race controversy",
+    "Zebu",
+    "Nomadic pastoralism"
    ]
+  },
+  "eg-017": {
+   "answer": "Neolithic",
+   "title": "Neolithic",
+   "url": "https://en.wikipedia.org/wiki/Neolithic",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-018": {
    "answer": "Faiyum A culture",
@@ -41697,18 +41626,11 @@
    "status": "ok"
   },
   "eg-028": {
-   "answer": "Naqada expansion",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Naqada III",
-    "Naqada II",
-    "Naqada culture",
-    "Prehistoric Egypt",
-    "Ancient Egypt"
-   ]
+   "answer": "Naqada culture",
+   "title": "Naqada culture",
+   "url": "https://en.wikipedia.org/wiki/Naqada_culture",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-029": {
    "answer": "Naqada I",
@@ -41865,18 +41787,11 @@
    "status": "ok"
   },
   "eg-046": {
-   "answer": "Tomb U-j",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Scorpion I",
-    "Umm El Qa'ab",
-    "Ancient Egyptian funerary practices",
-    "House of Eternity (Ancient Egypt)",
-    "Ancient Egyptian afterlife beliefs"
-   ]
+   "answer": "Egyptian hieroglyphs",
+   "title": "Egyptian hieroglyphs",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-047": {
    "answer": "year label",
@@ -41928,11 +41843,12 @@
    "status": "ok"
   },
   "eg-052": {
-   "answer": "Menes",
-   "title": "Menes",
-   "url": "https://en.wikipedia.org/wiki/Menes",
+   "answer": "unification of Egypt",
+   "title": "Upper and Lower Egypt",
+   "url": "https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt",
    "via": "glossary",
-   "status": "ok"
+   "status": "redirect-broader",
+   "from": "Unification of Egypt"
   },
   "eg-053": {
    "answer": "Dynasty 0",
@@ -42014,11 +41930,11 @@
   },
   "eg-064": {
    "answer": "retainer sacrifice",
-   "title": "Human sacrifice",
-   "url": "https://en.wikipedia.org/wiki/Human_sacrifice",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Retainer sacrifice"
+   "title": "Ancient Egyptian retainer sacrifices",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_retainer_sacrifices",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-065": {
    "answer": "mastaba",
@@ -42058,11 +41974,12 @@
    "from": "Shunet el-Zebib"
   },
   "eg-070": {
-   "answer": "Inebu-hedj",
-   "title": "Inebu-hedj",
-   "url": "https://en.wikipedia.org/wiki/Inebu-hedj",
+   "answer": "Memphis",
+   "title": "Memphis, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
    "via": "glossary",
-   "status": "ok"
+   "status": "redirect-variant",
+   "from": "Memphis (Egypt)"
   },
   "eg-071": {
    "answer": "Sema-tawy",
@@ -42130,18 +42047,11 @@
    ]
   },
   "eg-078": {
-   "answer": "jar sealing",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Early Dynastic Period of Egypt",
-    "Narmer",
-    "Egypt–Mesopotamia relations",
-    "Mausoleum at Halicarnassus",
-    "Baghdad Battery"
-   ]
+   "answer": "cylinder seal",
+   "title": "Cylinder seal",
+   "url": "https://en.wikipedia.org/wiki/Cylinder_seal",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-079": {
    "answer": "nome",
@@ -42187,11 +42097,11 @@
   },
   "eg-084": {
    "answer": "epagomenal days",
-   "title": "Intercalation (timekeeping)",
-   "url": "https://en.wikipedia.org/wiki/Intercalation_(timekeeping)",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Epagomenal days"
+   "title": "Intercalary month (Egypt)",
+   "url": "https://en.wikipedia.org/wiki/Intercalary_month_(Egypt)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-085": {
    "answer": "nilometer",
@@ -42236,11 +42146,12 @@
    "status": "ok"
   },
   "eg-091": {
-   "answer": "Egyptian pyramids",
-   "title": "Egyptian pyramids",
-   "url": "https://en.wikipedia.org/wiki/Egyptian_pyramids",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Old Kingdom",
+   "title": "Old Kingdom of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Old_Kingdom_of_Egypt",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Old Kingdom"
   },
   "eg-092": {
    "answer": "Third Dynasty of Egypt",
@@ -42257,11 +42168,12 @@
    "status": "ok"
   },
   "eg-094": {
-   "answer": "serdab",
-   "title": "Serdab",
-   "url": "https://en.wikipedia.org/wiki/Serdab",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Step Pyramid of Djoser",
+   "title": "Pyramid of Djoser",
+   "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Step Pyramid of Djoser"
   },
   "eg-095": {
    "answer": "Imhotep",
