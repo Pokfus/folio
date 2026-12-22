@@ -24312,6 +24312,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Manga": "1814–",
 "Minos_Kalokairinos": "1843 – 1907",
 "Shang_jade": "c. 1600 – 1046 BCE",
+"Scorpion_Macehead": "c. 3100 BCE",
 "Petras": "palace c. 1850 – 1470 BCE"
 });
 

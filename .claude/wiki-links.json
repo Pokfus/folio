@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-21T14:28Z",
+ "generated": "2026-12-21T23:25Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10507,
+  "ok": 10508,
   "redirect-broader": 973,
-  "redirect-variant": 561,
+  "redirect-variant": 564,
   "section-redirect": 207,
-  "none": 1217,
+  "none": 1214,
   "disambig-resolved": 118,
-  "disambiguation": 135,
+  "disambiguation": 134,
   "list-page": 5,
   "search-match": 11,
   "no-article": 8
@@ -31198,17 +31198,11 @@
    "status": "ok"
   },
   "eg-001": {
-   "answer": "Kemet",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Kemet",
-   "suggestions": [
-    "Sons of Kemet",
-    "Km and Km.t (Kemet) (hieroglyphs)",
-    "KEMET Corporation"
-   ]
+   "answer": "Ancient Egypt",
+   "title": "Ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-002": {
    "answer": "Nile",
@@ -31219,11 +31213,12 @@
   },
   "eg-003": {
    "answer": "inundation",
-   "title": "Flood",
-   "url": "https://en.wikipedia.org/wiki/Flood",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Inundation"
+   "title": "Flooding of the Nile",
+   "url": "https://en.wikipedia.org/wiki/Flooding_of_the_Nile",
+   "via": "manual",
+   "status": "ok",
+   "from": "Inundation",
+   "manual": true
   },
   "eg-004": {
    "answer": "Two Lands",
@@ -41540,11 +41535,12 @@
    "status": "ok"
   },
   "eg-012": {
-   "answer": "Wadi Kubbaniya",
-   "title": "Wadi Kubbaniya",
-   "url": "https://en.wikipedia.org/wiki/Wadi_Kubbaniya",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Palaeolithic",
+   "title": "Paleolithic",
+   "url": "https://en.wikipedia.org/wiki/Paleolithic",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Palaeolithic"
   },
   "eg-013": {
    "answer": "Nazlet Khater",
@@ -41554,39 +41550,39 @@
    "status": "ok"
   },
   "eg-014": {
-   "answer": "Gilf Kebir",
-   "title": "Gilf Kebir",
-   "url": "https://en.wikipedia.org/wiki/Gilf_Kebir",
+   "answer": "Saharan rock art",
+   "title": "Saharan rock art",
+   "url": "https://en.wikipedia.org/wiki/Saharan_rock_art",
    "via": "glossary",
    "status": "ok"
   },
   "eg-015": {
-   "answer": "Gebel Ramlah",
-   "title": "Gebel Ramlah",
-   "url": "https://en.wikipedia.org/wiki/Gebel_Ramlah",
+   "answer": "Nabta Playa",
+   "title": "Nabta Playa",
+   "url": "https://en.wikipedia.org/wiki/Nabta_Playa",
    "via": "glossary",
    "status": "ok"
   },
   "eg-016": {
-   "answer": "Bir Kiseiba",
-   "title": "Bir Kiseiba",
-   "url": "https://en.wikipedia.org/wiki/Bir_Kiseiba",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-017": {
-   "answer": "El Omari",
+   "answer": "African cattle pastoralism",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
    "suggestions": [
-    "Prehistoric Egypt",
-    "Mohamed Atta",
-    "Al-Omari",
-    "Safia El Emari",
-    "Al-Omari Grand Mosque"
+    "Pastoral period",
+    "Sanga cattle",
+    "Ancient Egyptian race controversy",
+    "Zebu",
+    "Nomadic pastoralism"
    ]
+  },
+  "eg-017": {
+   "answer": "Neolithic",
+   "title": "Neolithic",
+   "url": "https://en.wikipedia.org/wiki/Neolithic",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-018": {
    "answer": "Faiyum A culture",
@@ -41668,18 +41664,11 @@
    "status": "ok"
   },
   "eg-028": {
-   "answer": "Naqada expansion",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Naqada III",
-    "Naqada II",
-    "Naqada culture",
-    "Prehistoric Egypt",
-    "Ancient Egypt"
-   ]
+   "answer": "Naqada culture",
+   "title": "Naqada culture",
+   "url": "https://en.wikipedia.org/wiki/Naqada_culture",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-029": {
    "answer": "Naqada I",
@@ -41836,18 +41825,11 @@
    "status": "ok"
   },
   "eg-046": {
-   "answer": "Tomb U-j",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Scorpion I",
-    "Umm El Qa'ab",
-    "Ancient Egyptian funerary practices",
-    "House of Eternity (Ancient Egypt)",
-    "Ancient Egyptian afterlife beliefs"
-   ]
+   "answer": "Egyptian hieroglyphs",
+   "title": "Egyptian hieroglyphs",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-047": {
    "answer": "year label",
@@ -41899,11 +41881,12 @@
    "status": "ok"
   },
   "eg-052": {
-   "answer": "Menes",
-   "title": "Menes",
-   "url": "https://en.wikipedia.org/wiki/Menes",
+   "answer": "unification of Egypt",
+   "title": "Upper and Lower Egypt",
+   "url": "https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt",
    "via": "glossary",
-   "status": "ok"
+   "status": "redirect-broader",
+   "from": "Unification of Egypt"
   },
   "eg-053": {
    "answer": "Dynasty 0",
@@ -41985,11 +41968,11 @@
   },
   "eg-064": {
    "answer": "retainer sacrifice",
-   "title": "Human sacrifice",
-   "url": "https://en.wikipedia.org/wiki/Human_sacrifice",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Retainer sacrifice"
+   "title": "Ancient Egyptian retainer sacrifices",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_retainer_sacrifices",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-065": {
    "answer": "mastaba",
@@ -42029,11 +42012,12 @@
    "from": "Shunet el-Zebib"
   },
   "eg-070": {
-   "answer": "Inebu-hedj",
-   "title": "Inebu-hedj",
-   "url": "https://en.wikipedia.org/wiki/Inebu-hedj",
+   "answer": "Memphis",
+   "title": "Memphis, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
    "via": "glossary",
-   "status": "ok"
+   "status": "redirect-variant",
+   "from": "Memphis (Egypt)"
   },
   "eg-071": {
    "answer": "Sema-tawy",
@@ -42101,18 +42085,11 @@
    ]
   },
   "eg-078": {
-   "answer": "jar sealing",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Early Dynastic Period of Egypt",
-    "Narmer",
-    "Egypt–Mesopotamia relations",
-    "Mausoleum at Halicarnassus",
-    "Baghdad Battery"
-   ]
+   "answer": "cylinder seal",
+   "title": "Cylinder seal",
+   "url": "https://en.wikipedia.org/wiki/Cylinder_seal",
+   "via": "glossary",
+   "status": "ok"
   },
   "eg-079": {
    "answer": "nome",
@@ -42158,11 +42135,11 @@
   },
   "eg-084": {
    "answer": "epagomenal days",
-   "title": "Intercalation (timekeeping)",
-   "url": "https://en.wikipedia.org/wiki/Intercalation_(timekeeping)",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Epagomenal days"
+   "title": "Intercalary month (Egypt)",
+   "url": "https://en.wikipedia.org/wiki/Intercalary_month_(Egypt)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-085": {
    "answer": "nilometer",
@@ -42207,11 +42184,12 @@
    "status": "ok"
   },
   "eg-091": {
-   "answer": "Egyptian pyramids",
-   "title": "Egyptian pyramids",
-   "url": "https://en.wikipedia.org/wiki/Egyptian_pyramids",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Old Kingdom",
+   "title": "Old Kingdom of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Old_Kingdom_of_Egypt",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Old Kingdom"
   },
   "eg-092": {
    "answer": "Third Dynasty of Egypt",
@@ -42228,11 +42206,12 @@
    "status": "ok"
   },
   "eg-094": {
-   "answer": "serdab",
-   "title": "Serdab",
-   "url": "https://en.wikipedia.org/wiki/Serdab",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Step Pyramid of Djoser",
+   "title": "Pyramid of Djoser",
+   "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Step Pyramid of Djoser"
   },
   "eg-095": {
    "answer": "Imhotep",

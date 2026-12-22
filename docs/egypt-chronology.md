@@ -215,22 +215,23 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | event | the collection says | source |
 |---|---|---|
 | the African humid period (palaeoclimate, not the conventional chronology) | c. 14,500 – 5,000 BP | Peeters and others 2026 (`eg-010`); agrees with `wh-151` |
-| Wadi Kubbaniya: the Kubbaniyan occupation / the latest radiocarbon results (WK26, uncalibrated) | c. 21,000 – 17,000 BP / 13,553 – 13,100 BP | Gambier 1992; Banks and others 2015 (`eg-012`) |
-| Nazlet Khater: the mining, weighted radiocarbon means (uncalibrated) | c. 33,370 – 31,980 BP | Vermeersch 1997 (`eg-013`) |
-| the Gilf Kebir: occupation / the Wadi Sora style / the herd paintings (Riemer's Gilf A–C, calibrated) | c. 8500 – 3500 BCE / c. 6500 – 4400 BCE / c. 4400 – 3500 BCE | Riemer 2013 (`eg-014`) |
-| Gebel Ramlah: the cemeteries | c. 4500 – 4300 BCE | Kabaciński and others 2020 (`eg-015`) |
-| Bir Kiseiba: the first camps (the El Adam phase, calibrated) | c. 8600 – 7800 BCE | Brass 2013 (`eg-016`) |
-| El Omari | c. 4600 – 4400 BCE | Köhler 2011 (`eg-017`); Dachy 2014's 4800 – 4500 BCE in prose |
+| the Palaeolithic in Egypt: first stone tools / the Taramsa child / the end | c. 500,000 years ago / c. 55,000 years ago / c. 10,000 years ago | Köhler 2011; Vermeersch and others 1998; Olszewski and others 2001 (`eg-012`) |
+| Nazlet Khater: the mining (uncalibrated) / the grave, by tooth enamel | c. 33,000 BP / c. 38,000 years ago, ± 6,000 | Vermeersch and others 1984; López-Rey and others 2025 (`eg-013`) |
+| Saharan rock art at the Gilf Kebir: the hunters' (Wadi Sura) style / the herd paintings (Riemer's Gilf B–C, calibrated) | c. 6500 – 4400 BCE / c. 4400 – 3500 BCE | Riemer 2013 (`eg-014`) |
+| Nabta Playa: the occupation / the first cattle mound | c. 8600 – 3300 BCE / c. 5400 BCE | Brass 2007 (`eg-015`) |
+| African cattle pastoralism: the disputed bones of Nabta Playa and Bir Kiseiba (the El Adam phase, calibrated) / clearly tame cattle | c. 8600 – 7800 BCE / c. 6100 – 5400 BCE | Brass 2013; Linseele and others 2014 (`eg-016`) |
+| the Neolithic in Egypt: the Faiyum's first herders / Merimde / the end | c. 5400 BCE / c. 5000 BCE / c. 4000 BCE | Köhler 2011 (`eg-017`) |
+| El Omari | c. 4600 – 4400 BCE | Köhler 2011 (`eg-017`, in prose); Dachy 2014's 4800 – 4500 BCE in prose |
 | the Faiyum A culture | c. 5400 – 4400 BCE | Köhler 2011, after Hendrickx (`eg-018`) |
 | Merimde Beni Salama | c. 5000 – 4100 BCE | Tristant 2017 (`eg-019`) |
 | Kom K and Kom W | c. 4850 – 4250 BCE | Linseele and others 2014 (`eg-020`) |
 | barley first domesticated (south-west Asia) | c. 10,000 BP | Guo and others 2025 (`eg-021`) |
-| the donkey domesticated (north-east Africa, ancient DNA) | c. 7000 – 5000 BP | Zhu and others 2025 (`eg-022`) |
-| the Levantine corridor: Skhul / the Early Ahmarian / livestock reach north-east Africa | c. 120,000 – 90,000 years ago / 45,000 – 37,000 BP / c. 6000 BCE | Groucutt 2015; Richter 2020; Linseele 2014 (`eg-024`) |
+| the donkey domesticated (a single domestication in Africa, by 207 modern and 31 ancient genomes) / the donkey burials at Abydos | c. 5000 BCE / c. 3000 BCE | Todd and others 2022; Rossel and others 2008 (`eg-022`) |
+| the Levantine corridor: Misliya Cave / Skhul and Qafzeh / livestock reach north-east Africa | c. 194,000 – 177,000 years ago / c. 120,000 – 90,000 years ago / c. 6000 BCE | Hershkovitz and others 2018; Linseele 2014 (`eg-024`) |
 | state formation: the Badarian's end / Aha's accession (Dee and colleagues' model, 68%) | c. 3800 – 3667 BCE / c. 3111 – 3045 BCE | Dee and others 2013 (`eg-025`) |
-| the Predynastic: the Badarian's start / Aha's accession (the same model, 68%) | c. 4407 – 4308 BCE / c. 3111 – 3045 BCE | Dee and others 2013 (`eg-026`) |
+| the Predynastic: the Badarian's start / the end (the model's 68% ranges, 4407 – 4308 and 3111 – 3045 BCE, rounded) | c. 4400 BCE / c. 3100 – 3000 BCE | Stevenson 2016; Köhler 2011; Dee and others 2013 (`eg-026`) |
 | the Badarian (Wengrow and colleagues' model) / Hendrickx's calibrated range | c. 4400 – 3800 BCE / c. 4400 – 4000 BCE | Wengrow 2014; Köhler 2011 (`eg-027`) |
-| the Naqada expansion (Naqada IIC–D, Dee's model) | c. 3450 – 3325 BCE | Stevenson 2015's table (`eg-028`) |
+| the Naqada culture (the usual dates; newer radiocarbon work starts it near 3800 BCE) / its expansion (Naqada IIC–D) | c. 4000 – 3100 BCE / c. 3450 – 3325 BCE | the Ministry of Antiquities; Stevenson 2016 (`eg-028`) |
 | Naqada I / Naqada II (conventional) | c. 4000 – 3500 BCE / c. 3500 – 3200 BCE | Ministry of Tourism and Antiquities (`eg-029`, `eg-030`) |
 | Naqada III (conventional) | c. 3200 – 3000 BCE | the Cleveland Museum of Art's record 1920.1983 (`eg-031`) |
 | black-topped pottery made / ended (the Oriental Institute catalogue's dating) | c. 4400 – 3300 BCE / c. 3200 – 3100 BCE | Teeter in *Before the Pyramids* (`eg-033`) |
@@ -241,35 +242,38 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | Tell es-Sakan occupied | c. 3300 – 3000 BCE | de Miroschedji and others 2001 (`eg-042`) |
 | the Gebel el-Arak Knife made (the Louvre's stylistic date) | c. 3600 – 3200 BCE | the Louvre's record (`eg-043`) |
 | ripple-flaked knives made (the Oriental Institute catalogue) | c. 3400 – 3100 BCE | Hikade in *Before the Pyramids* (`eg-044`) |
-| Tomb U-j: the excavator's radiocarbon / Wengrow's date | c. 3200 – 3150 BCE / c. 3300 BCE | Dreyer; Wengrow, both in *Before the Pyramids* (`eg-046`) |
+| Egyptian hieroglyphs: the earliest, in Tomb U-j (the excavator's radiocarbon c. 3200 – 3150 BCE, Wengrow's c. 3300 BCE) / the last dated / the decipherment | c. 3320 BCE / 24 August 394 CE / 1822 CE | Stauder 2010; Dreyer 2011; Kockelmann 2012; Uljas 2025 (`eg-046`) |
 | year labels in use (Naqada IIIC to early IIID) | c. 3085 – 2867 BCE | Piquette 2018 (`eg-047`) |
 | a carved ceremonial palette (the Met's date for 28.9.8) | c. 3200 – 3100 BCE | the Met's record (`eg-049`) |
 | the Narmer Palette: Anđelković's date / O'Connor's | c. 3150 BCE / c. 3000 BCE | *Before the Pyramids* (`eg-050`) |
+| the unification of Egypt, a process complete about the time of Narmer | c. 3100 BCE | Köhler 2011; Campagno 2013 (`eg-052`) |
 | "Dynasty 0" (Naqada IIIa–b) / its end at Aha's accession (Dee's model) | c. 3200 – 3050 BCE / c. 3111 – 3045 BCE | Campagno; Dee and others 2013 (`eg-053`) |
 | the Turin King List papyrus (the Museo Egizio's date) | c. 1279 – 1213 BCE | the Museo Egizio's record Cat. 1874 (`eg-054`) |
 | the *Aegyptiaca* written: the Museo Egizio / Moyer | c. 282 – 246 BCE / c. 255 – 240 BCE | `eg-055` |
 | the Early Dynastic Period (conventional) | c. 3000 – 2686 BCE | the Art Institute of Chicago, after Shaw (`eg-056`) |
-| the First Dynasty (conventional) / Aha's accession / Qaa's accession (Dee's model, 68%) | c. 3000 – 2890 BCE / c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Hodgman 2022, after Shaw; Dee and others 2013 (`eg-057`) |
+| the First Dynasty (conventional) / Aha's accession / Qa'a's accession (Dee's model, 68%) | c. 3000 – 2890 BCE / c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Hodgman 2022, after Shaw; Dee and others 2013 (`eg-057`) |
 | Umm el-Qa'ab in use (the German project's figure) | c. 3900 – 2700 BCE | the DAI project page (`eg-063`) |
 | retainer sacrifice: the first and last practising kings' accessions (Dee's model, 68%) | c. 3111 – 3045 BCE / c. 2906 – 2886 BCE | Dee and others 2013 (`eg-064`) |
 | the oldest known mastaba (Tell el-Farkha, Ciałowicz) | c. 3200 – 3100 BCE | `eg-065` |
 | the Second Dynasty (conventional) / Wilkinson's dates | c. 2890 – 2686 BCE / c. 2800 – 2670 BCE | Muhs 2016, after Shaw (`eg-067`) |
 | the Shunet el-Zebib built / reused for animal burials (the excavators) | c. 2700 – 2680 BCE / c. 1070 BCE | Adams and Doyon, ARCE (`eg-069`) |
-| Inebu-hedj (Memphis) as capital (one survey's round figures) | c. 3100 – 2100 BCE | Lopes 2016 (`eg-070`) |
-| a second royal title first shown (the Den label, the catalogue's date) | c. 2950 BCE | the Oriental Institute catalogue (`eg-072`) |
+| Memphis, first called Inebu-hedj, as capital (one survey's round figures) | c. 3100 – 2100 BCE | Lopes 2016 (`eg-070`) |
+| a second royal title first shown, and the double crown pictured (labels of King Den, the catalogue's date) | c. 2950 BCE | the Oriental Institute catalogue (`eg-072`, `eg-075`) |
 | the serekh first attested (Naqada IIIa–b) / late serekh amulets | c. 3200 – 3050 BCE / 525 – 30 BCE | Campagno, after Bard; the Met (`eg-073`) |
 | the Horus name first attested (Naqada IIIa–b) | c. 3200 – 3050 BCE | Campagno (`eg-074`) |
-| jar sealings: the earliest (Tomb U-j) / legible (Iry-Hor) | c. 3320 BCE / c. 3200 BCE | MacArthur (`eg-078`) |
+| the cylinder seal reaches Egypt / the first impressions there (Tomb U-j) / legible signs (Iry-Hor) | c. 3500 – 3300 BCE / c. 3320 BCE / c. 3200 BCE | MacArthur (`eg-078`) |
 | an early stone vessel (a Naqada I basalt jar) | c. 4000 – 3800 BCE | a catalogue entry in *Before the Pyramids* (`eg-080`) |
-| Tell el-Farkha occupied / at its height | c. 3700 – 2600 BCE / c. 3200 – 2950 BCE | Ciałowicz 2010, 2011 (`eg-081`) |
+| Tell el-Farkha occupied / its oldest brewery / flourishing from | c. 3700 – 2600 BCE / c. 3600 – 3500 BCE / c. 3350 BCE | Ciałowicz 2022; Heiss et al. 2020 (`eg-081`) |
 | the Palermo Stone carved (the Fifth Dynasty, conventional) | c. 2494 – 2345 BCE | the Art Institute of Chicago, after Shaw (`eg-082`) |
-| the civil calendar introduced (Parker's reconstruction) | c. 2937 – 2821 BCE | Parker 1950 (`eg-084`) |
-| the Edfu nilometer's temple built / the Islamic annual record | 237 – 57 BCE / 622 – 1902 CE | Bonneau 1986; Manning 2017 (`eg-085`) |
+| the civil calendar in use by (first half of the 3rd millennium; Parker's c. 2937 – 2821 is one reconstruction) | c. 2500 BCE | Gautschy 2024 (`eg-084`) |
+| the oldest known nilometer, Elephantine / Roda's rebuilt / the Islamic annual record, with gaps | c. 664 – 332 BCE / 861 CE / 622 – 1902 CE | Klinger 2024; Manning 2017 (`eg-085`) |
 | the Abydos boats built (the excavators) | c. 2950 – 2775 BCE | O'Connor and Adams 2001 (`eg-087`) |
 | the Wadi Hammamat quarry worked | c. 3000 BCE – 400 CE | Harrell (`eg-088`) |
-| the first pyramid (the Step Pyramid, the ministry's date) / the last royal one (Ahmose's) | c. 2686 – 2667 BCE / c. 1550 – 1525 BCE | the Ministry of Tourism and Antiquities (`eg-091`, `eg-094`, `eg-096`) |
+| the first pyramid (the Step Pyramid, the ministry's date) / the last royal one (Ahmose's) | c. 2686 – 2667 BCE / c. 1550 – 1525 BCE | the Ministry of Tourism and Antiquities (`eg-094`, `eg-096`) |
+| the Old Kingdom, 3rd to 8th Dynasties / ended with the 6th | c. 2686 – 2160 BCE / c. 2686 – 2181 BCE | the Art Institute of Chicago, after Shaw; Müller-Wollermann 2014 (`eg-091`) |
 | the Third Dynasty (conventional) / Wilkinson's dates | c. 2686 – 2613 BCE / c. 2670 – 2600 BCE | the Art Institute of Chicago, after Shaw (`eg-092`) |
 | Djoser's reign on Shaw's table (beside the protected line's c. 2686 – 2667) | c. 2667 – 2648 BCE | the Art Institute of Chicago (`eg-093`, `eg-095`, in prose) |
+| Sekhemkhet's accession, at the end of Djoser's reign | c. 2648 BCE | the Art Institute of Chicago, after Shaw (`eg-097`) |
 | the Fourth Dynasty (conventional) | c. 2613 – 2494 BCE | the Art Institute of Chicago, after Shaw (`eg-098`) |
 | the Meidum Pyramid built (the ministry's date) | c. 2613 – 2589 BCE | the Ministry of Tourism and Antiquities (`eg-100`) |
 | the Giza pyramids built (AERA's historical range, not Shaw's) | c. 2551 – 2472 BCE | AERA (`eg-105`) |
@@ -308,7 +312,7 @@ eg-062: 2989; 2941
 eg-068: 2700
 eg-093: 2686; 2667
 eg-095: 2686; 2667
-eg-097: 2667
+eg-097: 2648
 eg-099: 2613; 2589
 eg-103: 2589; 2566
 eg-104: 2589; 2566
@@ -340,22 +344,22 @@ eg-190: 1919; 1840
 eg-196: 1855; 1808
 eg-199: 1782; 1778
 eg-010: 14,500; 5,000; 3550
-eg-012: 21,000; 17,000; 13,553; 13,100
-eg-013: 38,000; 33,370; 31,980
-eg-014: 8500; 3500; 6500; 4400
-eg-015: 6500; 4500; 4300
-eg-016: 8600; 7800; 6100; 3000
-eg-017: 4600; 4400
+eg-012: 55,000
+eg-013: 38,000; 33,000
+eg-014: 6500; 4400; 3500
+eg-015: 8600; 3300; 5400
+eg-016: 8600; 7800; 6100; 5400; 3000
+eg-017: 5400; 5000; 4000
 eg-018: 5400; 4400
 eg-019: 5000; 4100
 eg-020: 4850; 4250
 eg-021: 10,000; 5000; 4000
-eg-022: 7000; 5000; 6800; 6500
-eg-024: 120,000; 90,000; 45,000; 37,000; 6000
+eg-022: 5000; 3000
+eg-024: 194,000; 177,000; 6000
 eg-025: 3800; 3667; 3111; 3045
-eg-026: 4407; 4308; 3111; 3045
+eg-026: 4400; 3100; 3000
 eg-027: 4400; 3800
-eg-028: 3450; 3325
+eg-028: 4000; 3100
 eg-029: 4000; 3500
 eg-030: 3500; 3200
 eg-031: 3200; 3000
@@ -367,10 +371,11 @@ eg-041: 3900; 3400; 3700; 3500
 eg-042: 3300; 3000
 eg-043: 3600; 3200; 1914
 eg-044: 3400; 3100
-eg-046: 3300; 3200; 3150
+eg-046: 3320; 394; 1822
 eg-047: 3085; 2867
 eg-049: 3200; 3100
 eg-050: 3150; 3000
+eg-052: 3100
 eg-053: 3200; 3050; 3111; 3045
 eg-054: 1279; 1213
 eg-055: 282; 246; 255; 240
@@ -383,17 +388,17 @@ eg-067: 2890; 2686; 2800; 2670
 eg-069: 2700; 2680; 1070
 eg-070: 3100; 2100
 eg-072: 2950
-eg-073: 3200; 3050; 525; 30
+eg-073: 3200; 3050
 eg-074: 3200; 3050
-eg-078: 3320; 3200
+eg-078: 3500; 3300
 eg-080: 4000; 3800
-eg-081: 3700; 2600; 3200; 2950
+eg-081: 3700; 2600; 3600; 3500
 eg-082: 2494; 2345
-eg-084: 2937; 2821
-eg-085: 237; 57; 622; 1902
+eg-084: 2500
+eg-085: 664; 332; 622; 1902; 861
 eg-087: 2950; 2775
 eg-088: 3000; 400
-eg-091: 2686; 2667; 1550; 1525
+eg-091: 2686; 2160
 eg-092: 2686; 2613; 2670; 2600
 eg-094: 2686; 2667
 eg-096: 2686; 2667
@@ -421,9 +426,9 @@ eg-179: 1500; 550
 eg-181: 1807; 1798
 eg-194: 1860
 eg-200: 1773; 1650
-eg-006: 7350; 5400
-eg-037: 3498; 3413; 1899
-eg-075: 3000; 2890
+eg-006: 5400
+eg-037: 3498; 3413
+eg-075: 2950
 eg-076: 3000; 2890
 eg-113: 2600
 eg-127: 2345; 2184
