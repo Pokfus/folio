@@ -151,9 +151,9 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Lower city of Troy: the ditches | inner ditch c. 1500 – 1400 BCE; outer ditch c. 1250 – 1175 BCE (Troy VIIa) | Jablonka and Rose 2004 (`gr-104`) |
 | Beşik Bay graves | c. 1360 – 1320 BCE | Rutter, Lesson 23, and Kolb 2004 (`gr-105`) |
 | Wilusa in Hittite texts | c. 1400 – 1209 BCE; the Alaksandu treaty c. 1280 BCE | Hope Simpson: from Tudhaliya I/II, c. 1400, to the end of Tudhaliya IV, c. 1209; Rose and Kolb for Muwatalli II's treaty (`gr-106`) |
-| Late Bronze Age collapse | c. 1250 – 1150 BCE; Ugarit burned c. 1200 – 1175 BCE | Knapp and Manning 2016 (`gr-107`) |
-| Ramesses III's war with the Sea Peoples | his 8th year, 1177 BCE, or 1188 BCE on a revised chronology | Breasted's *Ancient Records* for the year; Knapp and Manning for the two chronologies. A date line gives the range c. 1188 – 1177 BCE (`gr-108`) |
-| Destruction of the Palace of Nestor | c. 1200 – 1180 BCE | early LH IIIC: Van Damme's review of Jung and Kardamaki, and Judson 2023 (`gr-109`; agrees with the "Fall of the mainland palaces" row) |
+| Late Bronze Age collapse | c. 1250 – 1150 BCE; Ugarit burned c. 1200 – 1175 BCE | Knapp and Manning 2016 (`gr-107`); three dry years in central Anatolia c. 1198 – 1196 BCE (Manning et al. 2023); 94 of 153 claimed destructions do not stand and only 23 of the other 59 were large (reviews of Millek: Middleton 2024; Guidi, BMCR 2026.11.20) |
+| Ramesses III's war with the Sea Peoples | his 8th year, 1177 BCE, or 1188 BCE on a revised chronology | Breasted's *Ancient Records* for the year; Knapp and Manning for the two chronologies. A date line gives the range c. 1188 – 1177 BCE (`gr-108`); Merneptah's fifth year, the Libyan attack, is 1219 BCE or 1208 BCE on the same two chronologies (Kopanias 2017, 115), and the line now writes each pair with ‘or’ |
+| Destruction of the Palace of Nestor | c. 1200 – 1180 BCE | early LH IIIC: Van Damme's review of Jung and Kardamaki, and Judson 2023 (`gr-109`; agrees with the "Fall of the mainland palaces" row); the excavators' 2024 paper (Davis et al.) keeps LH IIIC Early 1 and rejects a proposal of c. 1250 BCE |
 | Postpalatial Greece (LH IIIC) | c. 1200 – 1050 BCE; Mycenae burnt again c. 1150 – 1125 BCE | Rutter, Lesson 29; Mikrakis's review of Middleton for the regional patchwork (`gr-110`) |
 | Depopulation of southern Greece | steepest c. 1200 – 1100 BCE | Rutter, Lesson 28 (`gr-115`); one estimate has 500,000 – 700,000 people falling to 250,000 – 350,000 by c. 1000 BCE (Murray 2017, 237–38), which Dickinson 2021 thinks beyond the evidence |
 
@@ -1379,8 +1379,8 @@ gr-103: 1300
 gr-104: 1500; 1400
 gr-105: 1360; 1320
 gr-106: 1400; 1209; 1280
-gr-107: 1250; 1150; 1200; 1175
-gr-108: 1188; 1177
+gr-107: 1250; 1150; 1200; 1175; 1198; 1196
+gr-108: 1219; 1208; 1188; 1177
 gr-109: 1200; 1180
 gr-110: 1200; 1050; 1150; 1125
 gr-111: 1050; 700; 900; 1000
