@@ -531,7 +531,7 @@ Filled batch by batch, from the source each row names.
 | Yuan dynasty: north China conquered / proclaimed / all China / count / fell | 1211 – 1234 / 1271 / 1279 / 1290 / 1368 | Frank 2025; Theobald; Yuan shi 58 (`wh-535`) |
 | Marco Polo: born / in Asia / book dictated / will | c. 1254 / c. 1271 – 1295 / 1298 / 9 January 1324 (dead by June 1325) | Yule; Andreose; Barker (`wh-536`) |
 | Mongol invasions of Japan: letter reached Japan / fleets / claimed troops | 1268 / 1274 and 1281 / 23,000 to 33,000 and 140,000 (chronicle totals) | National Archives of Japan; Conlan; Delgado; Goryeosa 28 (`wh-537`) |
-| Zen: took shape in China / Eisai returned / Dogen in China | c. 500 – 1000 CE / 1191 / 1223 – 1227 | Hershock (SEP); Rinnou.net; Heine (`wh-539`) |
+| Muromachi period: period / courts reunited / Ōnin War | 1336 or 1338 – 1573 / 1392 / 1467 – 1477 | Hall; Segal (`wh-538`) |
 | Zen: took shape in China / Eisai returned / Dogen in China | c. 500 – 1000 CE / 1191 / 1223 – 1227 | Hershock (SEP); Rinnou.net; Heine (`wh-539`) |
 | Goryeo: kingdom / peninsula united / Mongol invasions | 918 – 1392 / 936 CE / 1231 – 1259 | Heo; Song; Robinson; Encyclopedia of Korean Culture (`wh-540`) |
 | metal movable type: earliest record / oldest accepted survivor / first Joseon type / Gutenberg Bible | 1234 – 1241 / 1377 / 1403 / c. 1455 | Encyclopedia of Korean Culture; Ok; Shin et al.; University of Utah (`wh-541`) |
