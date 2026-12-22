@@ -167,7 +167,7 @@ Filled batch by batch, from the source each row names.
 | Jōmon period / rice in Kyushu | c. 16,500 – 2,400 years ago / c. 1251 – 872 BCE (the `jp-` cards differ) | `wh-149` |
 | Mehrgarh: excavators' date / redated | c. 8000 BCE / c. 5200 – 4900 BCE | `wh-150` |
 | African humid period / peak rains | c. 14,500 – 5,000 BP / c. 11,000 – 6,000 BP | Tierney et al. 2017 (`wh-151`) |
-| Saharan rock art: earliest / Round Heads / Pastoral / Camel | c. 12,000 / 9,500 – 7,000 / 7,200 – 3,000 / from 2,000 BP (disputed) | `wh-152` |
+| Saharan rock art: earliest / Round Heads / Pastoral / Camel | perhaps 12,000 (the long estimate; sand-grain dates say only younger than 9,000 – 10,000) / 9,500 – 7,000 / 7,200 – 3,000 / from 2,000 BP (disputed) | `wh-152` |
 | African cattle: first livestock / Lake Turkana / first zebu / southern Africa | c. 8,000 / c. 5,000 / c. 2,200 / c. 2,000 BP (separate African taming c. 10,000 BP claimed at Letti, Sudan, disputed) | `wh-153`; Bitew et al. 2026; Osypińska et al. 2025 |
 | Nabta Playa occupied / cattle mounds / standing stones | c. 9300 – 3600 / c. 5500 – 4650 / c. 4600 – 3600 BCE | Schild, Czekaj-Zastawny and Królik 2025, the final report (`wh-154`) |
 | Kuk: first phase / mounds / ditches | c. 10,000 BP / c. 6950 – 6440 BP / c. 4350 – 3980 BP | `wh-155` |
