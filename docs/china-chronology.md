@@ -853,7 +853,7 @@ single whip 1581 (`cnh-381`), the examinations ended 1905 (`cnh-348`, `cnh-427`)
 | the haijin first ordered / the crackdown / partly lifted | 1371 / 1548 – 1550 / 1567 | the *Mingshi*; Zurndorfer (`cnh-521`) |
 | the single whip first named / empire-wide | 1531 / 1581 | Theobald (`cnh-522`; agrees with `cnh-381`) |
 | the silver tax commutation / the tael abolished as money | 1436 / 1933 | the *Mingshi*; Ma and Zhao (`cnh-523`) |
-| Kraak ware first made (sources differ) / output collapsed | c. 1570 – 1580 / 1644 | the V&A; Canepa (`cnh-525`) |
+| Kraak ware first made (sources differ) / exports collapsed after | c. 1570 – 1580 / 1644 | the V&A; Canepa (`cnh-525`) |
 | the Jesuits' first house / tolerated / banned in the provinces / the order dissolved | 1583 / 1692 / 1724 / 1773 | Dunne; Hu (`cnh-526`) |
 | the Sanyan's three books | 1620 / 1624 / 1627 | Yang; Leggieri (`cnh-529`) |
 | the Imjin War / renewed / ended | 1592 / 1597 / 1598 | Batts and Noordam (`cnh-530`) |
@@ -894,22 +894,24 @@ single whip 1581 (`cnh-381`), the examinations ended 1905 (`cnh-348`, `cnh-427`)
 | Yuan Shikai's presidency, to his death | 10 March 1912 – 6 June 1916 | McCord; Rhoads (`cnh-578`) |
 | the Empire of China: the vote / accepted / its first day / cancelled | 11 December 1915 / 12 December 1915 / 1 January 1916 / 22 March 1916 | McCord; DiMarco; Rhoads (`cnh-579`) |
 | the Warlord Era (a convention) / the clique wars | 1916 – 1928 / 1920, 1922 and 1924 | McCord; Portwood and Dunn (`cnh-580`) |
-| the Beiyang government / recognised by the United States / its constitution | 1912 – 1928 / 2 May 1913 / 10 October 1923 | the Office of the Historian; the *China Year Book* (`cnh-581`) |
-| the Labour Corps recruited / repatriated | 1916 – 1918 / 1919 – 1920 | Bailey (`cnh-582`) |
-| the Twenty-One Demands presented / the ultimatum / the treaties | 18 January 1915 / 7 May 1915 / 25 May 1915 | FRUS; Zang (`cnh-583`) |
-| the Shandong leasehold taken / the Paris ruling / the treaty / in force | November 1914 / 30 April 1919 / 4 February 1922 / 2 June 1922 | the National Diet Library; FRUS (`cnh-584`) |
-| May Fourth: began / the dismissals / the treaty unsigned | 4 May 1919 / 10 June 1919 / 28 June 1919 | Ouyang (`cnh-585`) |
-| *New Youth*'s first issue / the literary reform / the label coined | 15 September 1915 / January 1917 / 1919 | Li Yilu; Ciaudo (`cnh-586`) |
-| the CCP's First Congress opened / closed / its anniversary set | 23 July 1921 / c. 31 July 1921 / 1941 | Saich (`cnh-590`) |
-| the First United Front: the joint statement / the party congress / the break | 26 January 1923 / January 1924 / April – July 1927 | Isaacs (`cnh-591`) |
-| Whampoa: founding voted / opened / first action / first campaign | January 1924 / 16 June 1924 / October 1924 / 1925 | the Memorial Hall; Isaacs (`cnh-592`) |
+| the Beiyang government / recognised by the United States | 1912 – June 1928 / 2 May 1913 | Theobald; the Office of the Historian (`cnh-581`) |
+| the Labour Corps sought / its first ship | from October 1916 / 18 January 1917 | the Commonwealth War Graves Commission (`cnh-582`) |
+| the Twenty-One Demands presented / the ultimatum / accepted / the treaties | 18 January 1915 / 7 May 1915 / 9 May 1915 / 25 May 1915 | FRUS; Naraoka (`cnh-583`) |
+| Qingdao taken / the Paris ruling / the treaty / handed back | November 1914 / 30 April 1919 / 4 February 1922 / December 1922 | the National Diet Library; FRUS (`cnh-584`) |
+| May Fourth: began / the Shanghai strike / the dismissals / the treaty unsigned | 4 May 1919 / 5 June 1919 / 10 June 1919 / 28 June 1919 | Ouyang; Wu (`cnh-585`) |
+| *New Youth*'s first issue / the literary reform / the label coined | September 1915 / January 1917 / summer 1919 | Li Yilu; Forster; Ciaudo (`cnh-586`) |
+| Chen Duxiu led the party / was expelled | 1921 – 1927 / November 1929 | Chevrier; Durand (`cnh-587`) |
+| the CCP's First Congress opened / closed (not firmly fixed) / its anniversary set | 23 July 1921 / about a week later / 1941 | Saich (`cnh-590`) |
+| the First United Front: the joint statement / the party congress / the break | 26 January 1923 / January 1924 / April – July 1927 | Liu; Zhao; Smith (`cnh-591`) |
+| Whampoa: its commandant named / opened / closed | 2 May 1924 / 16 June 1924 / 1929 | Lim; the Academy of Chinese Studies (`cnh-592`) |
+| Chiang Kai-shek: head of the government on the mainland, with breaks / president on Taiwan to his death | 1928 – 1949 / March 1950 – 5 April 1975 | the Office of the President (`cnh-593`) |
 | the Northern Expedition | 9 July 1926 – 29 December 1928 | Jordan (`cnh-594`) |
-| the Shanghai coup | 12 April 1927 | Eastman (`cnh-595`) |
-| the Nanjing decade (two countings) | 1927 – 1937, or 1928 – 1937 | Eastman; Lary (`cnh-596`) |
-| the Nationalist government founded / reorganised / tutelage ended | 1 July 1925 / 10 October 1928 / 25 December 1947 | FRUS; Tyau (`cnh-597`) |
-| the Kuomintang founded / renamed / reorganised / tutelage began | 25 August 1912 / 10 October 1919 / 20 January 1924 / 3 October 1928 | the party's chronology (`cnh-598`) |
-| the treaty ports: the first treaty / the factory right / given up | 1842 / 1895 / 1943 | the Office of the Historian; Ma (`cnh-599`) |
-| the International Settlement formed / given up | 1863 / 11 January 1943 | Pott; Ma (`cnh-600`) |
+| the Shanghai coup | 12 April 1927 | Martin; Jordan (`cnh-595`) |
+| the Nanjing decade (two countings) | 1927 – 1937, or 1928 – 1937 | Moazzin; Boecking; Ma (`cnh-596`) |
+| the Nationalist government formed / at Nanjing / its five yuan by law / replaced | 1 July 1925 / 18 April 1927 / October 1928 / May 1948 | FRUS; Theobald; the party's chronology (`cnh-597`) |
+| the Kuomintang founded / renamed / reorganised | August 1912 / October 1919 / January 1924 | the *Biographical Dictionary of Chinese Christianity*; Bowles; the party's chronology (`cnh-598`) |
+| the treaty ports: the first treaty / the factory right / given up | 1842 / 1895 / 11 January 1943 | Nield; Debin Ma; Xiaohua Ma (`cnh-599`) |
+| the International Settlement: first land rules / formed / occupied / handed over | 1845 / 1863 / December 1941 / August 1943 | Cong and Mégret; Zhao; Nield (`cnh-600`) |
 
 ## The Republic at war to Taiwan (the seventh hundred)
 
