@@ -253,7 +253,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-563 the oracle of Ammon → Siwa Oasis (gr-721) — **rewritten to oracle of Ammon, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-564 the founding of Alexandria → Rhakotis (gr-720) — **rewritten to founding of Alexandria, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-565 Ptolemy I Soter → Alexander IV (gr-766) — **rewritten to Ptolemy I Soter, Dec 2026** (`docs/full-audits/eg-501-600.md`)
-- eg-567 Hellenistic kingship → Ptolemaic cult of Alexander the Great (gr-773)
+- eg-567 Hellenistic kingship → Ptolemaic cult of Alexander the Great (gr-773) — **rewritten to Hellenistic kingship, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-571 Alexandria → Lake Mareotis (rm-766) — one of, with eg-615 Letter of Claudius
 - eg-572 Library of Alexandria → Aristophanes of Byzantium (gr-802)
 - eg-573 Lighthouse of Alexandria → Sostratus of Cnidus (gr-804)

@@ -22518,7 +22518,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mentor_of_Rhodes": "c. 385–340 BCE",
 "Boston_Green_Head": "c. 380–332 BCE",
 "Metternich_Stela": "360–343 BCE",
-"Khabash": "c. 338–335 BCE",
+"Khabash": "c. 338–336 BCE",
 "Mazaces": "satrap 333–332 BCE",
 "Cleomenes_of_Naucratis": "fl. 331 BCE",
 "Alexander_IV_of_Macedon": "323 – 311 BCE",

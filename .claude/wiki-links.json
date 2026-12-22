@@ -81994,11 +81994,12 @@
    "status": "ok"
   },
   "eg-567": {
-   "answer": "Ptolemaic cult of Alexander the Great",
-   "title": "Ptolemaic cult of Alexander the Great",
-   "url": "https://en.wikipedia.org/wiki/Ptolemaic_cult_of_Alexander_the_Great",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Hellenistic kingship",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-568": {
    "answer": "High Priest of Ptah",

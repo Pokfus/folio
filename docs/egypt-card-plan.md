@@ -1276,7 +1276,7 @@ safe.
     eg-564  founding of Alexandria
     eg-565  Ptolemy I Soter
     eg-566  Tomb of Alexander the Great
-    eg-567  Ptolemaic cult of Alexander the Great
+    eg-567  Hellenistic kingship
     eg-568  High Priest of Ptah
     eg-569  Serapis
     eg-570  Serapeum of Alexandria
