@@ -2214,5 +2214,12 @@
  },
  "us-450": {
   "Northup": "ACTOR: traveller, writer or participant"
+ },
+ "us-451": {
+  "Northup": "ACTOR: traveller, writer or participant",
+  "Olmsted": "ACTOR: traveller, writer or participant"
+ },
+ "us-452": {
+  "Christy": "ACTOR: traveller, writer or participant"
  }
 }
