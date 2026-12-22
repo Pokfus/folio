@@ -832,7 +832,7 @@ safe.
 
 ### The Middle Kingdom — `eg-middle-kingdom`
 
-    eg-171  Prophecy of Neferti
+    eg-171  Middle Kingdom
     eg-172  Meketre
     eg-173  Kawit
     eg-174  Mentuhotep IV

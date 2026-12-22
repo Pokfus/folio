@@ -26,9 +26,9 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10512 | the title is the article |
+| `ok` | 10511 | the title is the article |
 | `redirect-variant` | 565 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 116 | chosen from a disambiguation page by hint words — listed below |
+| `disambig-resolved` | 117 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 972 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
@@ -1017,7 +1017,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (116)
+## Settled from a disambiguation page (117)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1035,6 +1035,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `cnh-373` **Emperor Xuanzong** → [Emperor Xuanzong of Tang](https://en.wikipedia.org/wiki/Emperor_Xuanzong_of_Tang) (via the disambiguation page `Xuanzong`)
 - `cnh-948` **Huang Quan** → [Huang Quan (painter)](https://en.wikipedia.org/wiki/Huang_Quan_(painter)) (via the disambiguation page `Huang Quan`)
 - `ec-032` **specialisation** → [Division of labour](https://en.wikipedia.org/wiki/Division_of_labour) (via the disambiguation page `Specialization`)
+- `eg-171` **Middle Kingdom** → [Middle Kingdom of Egypt](https://en.wikipedia.org/wiki/Middle_Kingdom_of_Egypt) (via the disambiguation page `Middle Kingdom`)
 - `eg-527` **Demotic** → [Demotic Egyptian language](https://en.wikipedia.org/wiki/Demotic_Egyptian_language) (via the disambiguation page `Demotic`)
 - `eg-565` **Alexander IV** → [Alexander IV of Macedon](https://en.wikipedia.org/wiki/Alexander_IV_of_Macedon) (via the disambiguation page `Alexander IV`)
 - `eg-743` **ka** → [Ka (pharaoh)](https://en.wikipedia.org/wiki/Ka_(pharaoh)) (via the disambiguation page `Ka`)

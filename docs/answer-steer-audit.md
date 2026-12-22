@@ -208,7 +208,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-104 Great Pyramid → Hemiunu (wh-212) — **rewritten to Great Pyramid of Giza, Dec 2026** (`docs/full-audits/eg-101-200.md`)
 - eg-110 Great Sphinx → Khafre Enthroned (wh-213) — **rewritten to Great Sphinx of Giza, Dec 2026** (`docs/full-audits/eg-101-200.md`)
 - eg-141 First Intermediate Period → Heracleopolis Magna (wh-217) — **rewritten to First Intermediate Period, Dec 2026** (`docs/full-audits/eg-101-200.md`)
-- eg-171 Middle Kingdom → Prophecy of Neferti (wh-218)
+- eg-171 Middle Kingdom → Prophecy of Neferti (wh-218) — **rewritten to Middle Kingdom, Dec 2026** (`docs/full-audits/eg-101-200.md`)
 - eg-120 Egyptian sun temple → Abu Gorab (not on the first list) — **rewritten to Egyptian sun temple, Dec 2026** (`docs/full-audits/eg-101-200.md`)
 - eg-144 Ninth Dynasty of Egypt → Meryibre Khety (not on the first list) — **rewritten to Ninth Dynasty of Egypt, Dec 2026** (`docs/full-audits/eg-101-200.md`)
 - eg-151 Asyut → Khety I (not on the first list) — **rewritten to Asyut, Dec 2026** (`docs/full-audits/eg-101-200.md`)

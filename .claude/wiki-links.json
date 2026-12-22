@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-22T01:25Z",
+ "generated": "2026-12-22T01:31Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10512,
+  "ok": 10511,
   "redirect-broader": 972,
   "redirect-variant": 565,
   "section-redirect": 207,
   "none": 1212,
-  "disambig-resolved": 116,
+  "disambig-resolved": 117,
   "disambiguation": 134,
   "list-page": 5,
   "search-match": 11,
@@ -43537,11 +43537,12 @@
    "status": "ok"
   },
   "eg-171": {
-   "answer": "Prophecy of Neferti",
-   "title": "Prophecy of Neferti",
-   "url": "https://en.wikipedia.org/wiki/Prophecy_of_Neferti",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Middle Kingdom",
+   "title": "Middle Kingdom of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Middle_Kingdom_of_Egypt",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Middle Kingdom"
   },
   "eg-172": {
    "answer": "Meketre",

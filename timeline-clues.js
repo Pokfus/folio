@@ -4930,7 +4930,7 @@ window.TIMELINE_CLUES = {
   "eg-168": "Theban pharaoh who reunited Egypt",
   "eg-169": "Upper Egyptian nome and city",
   "eg-170": "Egyptian alabaster quarry",
-  "eg-171": "Egyptian text foretelling ruin",
+  "eg-171": "Egypt reunited again",
   "eg-172": "Theban official with tomb models",
   "eg-173": "Royal wife of Mentuhotep II",
   "eg-174": "Obscure Theban pharaoh",
