@@ -237,12 +237,13 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Sarsina, the last triumphs / Firmum | 308 BCE (tradition) / 299 BCE / 268 BCE / 266 BCE (Fasti) / 264 BCE | `rm-159` |
 | the Senones: Rome taken / Arretium / final defeat / the land shared | 390 BCE (Roman tradition) / 284 BCE (one reckoning; the battle perhaps early 283) / 283 BCE / 232 BCE; Sena Gallica about 290 – 288 BCE in the summary of Livy, after the victory in Polybius | `rm-160` |
 | the Battle of Telamon / Aemilius's triumph | 225 BCE / 224 BCE (firm: Polybius names both consuls; the lists of consuls and triumphs agree) | `rm-161` |
-| the conquest of Cisalpine Gaul: the war / the colonies Placentia and Cremona / the Boii beaten | 225 – 222 BCE / 218 BCE / 191 BCE; Marcellus's triumph 221 BCE (Smith) | `rm-162` |
-| Tarentum: the founding / the war began / surrendered | 706 BCE (Eusebius, via Dunbabin; Jerome has 708 BCE) / 282 – 281 BCE / 272 BCE | `rm-163`, `rm-169` |
+| two Gauls and two Greeks buried alive in the Forum Boarium | 228 BCE (Pérez Rubio 2025; Plutarch gives no year) | `rm-161` |
+| the conquest of Cisalpine Gaul: the war / the colonies Placentia and Cremona / Placentia sacked / the Boii beaten | 225 – 222 BCE / 218 BCE / 200 BCE (Livy 31.10) / 191 BCE; Marcellus's triumph 221 BCE (Smith) | `rm-162` |
+| Tarentum: the founding / the war began / surrendered / taken by Hannibal / retaken | 706 BCE (Eusebius, via Dunbabin; Jerome has 708 BCE; one modern view c. 630) / 282 – 281 BCE / 272 BCE / 212 BCE (213 in some accounts) / 209 BCE | `rm-163`, `rm-169` |
 | Pyrrhus: lived / in Italy | c. 319 – 272 BCE / 280 – 275 BCE | `rm-164` |
 | the Battle of Heraclea / Asculum | 280 BCE / 279 BCE (modern histories; the sources conflict on who won at Asculum) | `rm-165`, `rm-166` |
-| the "one more such victory" remark | 279 BCE after Asculum (Plutarch) / 280 BCE after Heraclea (Diodorus, Dio) | `rm-167` |
-| the Battle of Beneventum / the Latin colony | 275 BCE (Smith prints 274) / 268 BCE | `rm-168` |
+| the "one more such victory" remark | 279 BCE after Asculum (Plutarch) / 280 BCE after Heraclea (Dio, Zonaras, Orosius); the excerpt of Diodorus 22.6 names no battle | `rm-167` |
+| the Battle of Beneventum / the Latin colony | 275 BCE (Smith prints 274) / 268 BCE; Florus and Orosius place the Arusine plains in Lucania, Frontinus by Maleventum | `rm-168` |
 | the socii: burdens felt / status ended | 173 BCE (Livy 42.1, as Schmitz and Long give it) / 90 BCE | `rm-171` |
 | the formula togatorum: twelve colonies refuse / the senate's penalty / named in the land law | 209 BCE / 204 BCE / 111 BCE (Livy; the Lex Agraria) | `rm-172` |
 | the Via Flaminia / the Augustan work | 220 BCE (the modern date; a passage of Festus seems to give 223 BCE; the Periochae give no year) / 27 BCE (the arch at Ariminum) | `rm-173` |
@@ -1163,7 +1164,7 @@ rm-159: 308; 299; 268; 264
 rm-160: 284; 283; 232; 390
 rm-161: 225
 rm-162: 225; 223; 222; 218; 191
-rm-163: 706; 282; 272
+rm-163: 706; 282; 272; 209
 rm-164: 319; 318; 280; 275; 272
 rm-165: 280
 rm-166: 279
