@@ -81013,11 +81013,12 @@
    "status": "ok"
   },
   "eg-441": {
-   "answer": "Ramesses XI",
-   "title": "Ramesses XI",
-   "url": "https://en.wikipedia.org/wiki/Ramesses_XI",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Third Intermediate Period",
+   "title": "Third Intermediate Period of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-442": {
    "answer": "21st Dynasty of Egypt",
