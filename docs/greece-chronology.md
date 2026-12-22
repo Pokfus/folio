@@ -272,10 +272,11 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Citizen numbers | Athens c. 60,000 in 431 BCE and c. 30,000 in the later 4th century BCE, both estimates; Spartan homoioi about 8,000 in 480 BCE | van Wees 2018 and Lape 2000, for Hansen; Doran 2011 (`gr-175`) |
 | Hoplite panoply | bell cuirass from c. 725 BCE (Argos); the kit widespread by c. 650 BCE; the load perhaps 18 – 22 kg, not 32 kg or more; Lechaeum 390 BCE | Howe's review of Snodgrass; Krentz through Webb 2018; Sears 2010 (`gr-180`) |
 | Phylai, phratries and gene at Athens | ten tribes from 508/507 BCE, 12 from 307/306, 13 from c. 224 BCE; Draco's law 621/620 BCE; the Dekeleia decrees 396/395 BCE; the Salaminioi 363/362 BCE | Lambert; Attic Inscriptions Online, RO 5 and RO 37 (`gr-176` – `gr-178`) |
-| Massed phalanx | by 700 BCE | Lanphier 2025 (`gr-181`) |
-| Double-grip shield | emerged c. 720 – 700 BCE | Daly's review of van Wees (`gr-182`) |
-| Hoplite reform | arms visible c. 700 BCE; decisive change c. 650 – 640 BCE on one view; the orthodox account from 1947 | Lloyd 2014; Sears's review (`gr-184`) |
-| Chigi vase | painted c. 650 – 640 BCE; excavated 1882 | Powell's review of Giuliani; Rasmussen 2013 (`gr-185`) |
+| Massed phalanx | disputed: by 700 BCE at the latest on one view, closed ranks only c. 500 BCE on another; Mantinea 418 BCE; Leuctra 371 BCE, Thebans 50 deep against 12 | Lanphier 2025; Daly's review of van Wees; Xenophon, *Hellenica* 6.4.12 (`gr-181`) |
+| Double-grip shield | emerged c. 720 – 700 BCE | Daly's review of van Wees (`gr-182`); first known picture of its inside c. 690 – 670 BCE (D'Acunto 2013, 90) |
+| Corinthian helmet | invented c. 700 BCE; in most vase pictures c. 580 – 500 BCE; fading c. 500 – 475 BCE | Prag et al. 2008; Lanphier 2025 (`gr-183`) |
+| Hoplite reform (a modern theory, doubted) | supposed change c. 700 – 650 BCE; the shield c. 720 – 700 BCE; closed ranks c. 500 BCE on the gradual view; the classic article 1947 | Sears's and Daly's reviews; Taylor 2017 (`gr-184`) |
+| Chigi vase | painted c. 650 – 640 BCE; found January 1882 (Hurwit says 1881) | D'Acunto 2013; Rasmussen 2013 (`gr-185`) |
 | Orthagorids of Sicyon; Cypselids of Corinth | from c. 670 BCE; from c. 655 BCE | Rackham's notes to Aristotle, *Politics* 1315b (`gr-186`, `gr-187`) |
 | Periander | ruled c. 626 – 585 BCE; a lower chronology ends the dynasty c. 550 – 540 BCE | Rackham's note to *Politics* 1284a; Mosshammer's review of Lapini (`gr-188`) |
 | Corinth | Neolithic c. 6500 – 3250 BCE; temple of Apollo c. 560 BCE; razed 146 BCE; refounded 44 BCE (Strabo 8.6.23 for the razing by Mummius and the refounding by Caesar) | Koursoumis (Odysseus); Strabo (`gr-189`) |
@@ -1462,10 +1463,10 @@ gr-177: 621; 396
 gr-178: 363
 gr-179: 594
 gr-180: 725; 650
-gr-181: 700; 418; 371
-gr-182: 720; 700; 425
-gr-183: 725; 580; 500; 475
-gr-184: 700; 650; 640; 1947
+gr-181: 700; 500; 418; 371
+gr-182: 720; 700
+gr-183: 700; 580; 500; 475
+gr-184: 720; 700; 500; 1947
 gr-185: 650; 640; 1882
 gr-186: 670; 655
 gr-187: 655

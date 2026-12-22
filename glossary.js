@@ -24333,7 +24333,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Chora": "Archaic to Hellenistic Greece",
 "Acropolis": "Bronze Age to Roman period",
 "Agora": "8th century BCE onwards",
-"Polites": "Archaic to Hellenistic Greece"
+"Polites": "Archaic to Hellenistic Greece",
+"Phalanx": "from c. 700 BCE at the earliest",
+"Aspis": "from c. 720–700 BCE",
+"Corinthian_helmet": "from c. 700 BCE",
+"Hoplite_reform": "theory; supposed change c. 700–650 BCE",
+"Chigi_vase": "c. 650–640 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -24808,7 +24813,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Phyle": ["phylai"],
 "Phratry": ["phratria","phratries"],
 "Hoplite_reform": ["hoplite revolution"],
-"Chigi_vase": ["Chigi olpe"],
+"Chigi_vase": ["Chigi olpe","Chigi jug"],
 "Tyrannos": ["tyrannoi"],
 "Cypselus": ["Kypselos"],
 "Periander": ["Periandros"],
@@ -35720,7 +35725,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Eighth-century_revival": ["Greek renaissance"],
 "Dreros": ["Drerus"],
 "Genos": ["gennetai"],
-"Hoplite": ["hoplites"]
+"Hoplite": ["hoplites"],
+"Phalanx": ["hoplite phalanx"],
+"Aspis": ["hoplite shield","Argive shield"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
