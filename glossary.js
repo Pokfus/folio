@@ -17479,7 +17479,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Mycale": "479 BCE",
 "Serpent_Column": "479 BCE",
 "Persians_(play)": "472 BCE",
-"Themistoclean_Wall": "479 BCE",
+"Themistoclean_Wall": "479/478 BCE",
 "Battle_of_Himera": "480 BCE",
 "Carthaginian_invasion_of_Sicily": "480 BCE",
 "Delian_League": "478/477 – 404 BCE",
