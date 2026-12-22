@@ -24325,7 +24325,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Province_of_Georgia": "1732–1776",
 "Province_of_Pennsylvania": "1681–1776",
 "New_England_Confederation": "1643–1684",
-"Navigation_Acts": "1651–1849"
+"Navigation_Acts": "1651–1849",
+"Newport,_Rhode_Island": "founded 1639",
+"Warning_out_of_town": "17th – early 19th century",
+"Pennsylvania_Dutch": "from 1683"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
