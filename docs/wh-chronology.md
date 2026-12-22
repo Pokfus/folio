@@ -530,7 +530,8 @@ Filled batch by batch, from the source each row names.
 | Porcelain: proto-porcelain / Eastern Han celadon / blue-and-white / Arita / Dresden and Meissen | by c. 1600 BCE / 25 – 220 CE / from about 1300 / 1610s / 1708 – 1710 CE | Li et al. 2015; Chen and Yang 2026; Warwick; Japan Tourism Agency; Heimann 2025; SFO Museum (`wh-534`) |
 | Yuan dynasty: north China conquered / proclaimed / all China / count / fell | 1211 – 1234 / 1271 / 1279 / 1290 / 1368 | Frank 2025; Theobald; Yuan shi 58 (`wh-535`) |
 | Marco Polo: born / in Asia / book dictated / will | c. 1254 / c. 1271 – 1295 / 1298 / 9 January 1324 (dead by June 1325) | Yule; Andreose; Barker (`wh-536`) |
-| Mongol invasions of Japan: letter reached Japan / fleets / claimed troops | 1268 / 1274 and 1281 / about 23,000 and 140,000 (chronicle totals) | National Archives of Japan; Conlan; Delgado (`wh-537`) |
+| Mongol invasions of Japan: letter reached Japan / fleets / claimed troops | 1268 / 1274 and 1281 / 23,000 to 33,000 and 140,000 (chronicle totals) | National Archives of Japan; Conlan; Delgado; Goryeosa 28 (`wh-537`) |
+| Zen: took shape in China / Eisai returned / Dogen in China | c. 500 – 1000 CE / 1191 / 1223 – 1227 | Hershock (SEP); Rinnou.net; Heine (`wh-539`) |
 | Zen: took shape in China / Eisai returned / Dogen in China | c. 500 – 1000 CE / 1191 / 1223 – 1227 | Hershock (SEP); Rinnou.net; Heine (`wh-539`) |
 | Goryeo: kingdom / peninsula united / Mongol invasions | 918 – 1392 / 936 CE / 1231 – 1259 | Heo; Song; Robinson; Encyclopedia of Korean Culture (`wh-540`) |
 | metal movable type: earliest record / oldest accepted survivor / first Joseon type / Gutenberg Bible | 1234 – 1241 / 1377 / 1403 / c. 1455 | Encyclopedia of Korean Culture; Ok; Shin et al.; University of Utah (`wh-541`) |
@@ -1440,7 +1441,7 @@ wh-533: 1130; 1200; 1196; 1202; 1313; 1905
 wh-534: 25; 220; 1300; 1708; 1710
 wh-535: 1271; 1279; 58.8; 1290; 1368
 wh-536: 1254; 1271; 1295; 1298; 1324
-wh-537: 1274; 1281; 23,000; 140,000
+wh-537: 1274; 1281; 23,000; 33,000; 140,000
 wh-538: 1336; 1338; 1392; 1467; 1477; 1573
 wh-539: 500; 1000; 1191; 1223; 1227
 wh-540: 918; 936; 1231; 1259; 1392
