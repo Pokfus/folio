@@ -358,8 +358,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Jugurtha: at Numantia / Micipsa died / the siege of Cirta / led in triumph | 134 BCE / 118 BCE / 112 BCE / 104 BCE (the modern sources disagree on his visit to Rome and the handing-over, so no row) | `rm-293` |
 | Gaius Marius: born / tribune / took command / died | c. 157 BCE / 119 BCE / 107 BCE / 86 BCE | `rm-294` |
 | Marius's levy of the poorest | 107 BCE (modern accounts; Sallust gives the consulship, not a BCE year; `rm-664` prints 104 BCE for the eagle standard, which Pliny does not give) | `rm-295` |
-| the Cimbri and Teutones: set out / first clash / last battle | c. 120 BCE / 113 BCE / 101 BCE (all from Last) | `rm-297` |
-| the Battle of Arausio / Aquae Sextiae / Vercellae | 6 October 105 BCE (Last) / 102 BCE / 101 BCE (30 July is a modern conversion of Plutarch's Roman day) | `rm-298`, `rm-299`, `rm-300` |
+| the Cimbri and Teutones: set out / first clash / last battles | c. 120 BCE (the usual estimate; Martens 2025 argues for much earlier) / 113 BCE / 102 BCE (Teutones) and 101 BCE (Cimbri) | `rm-297` |
+| the Battle of Arausio / Aquae Sextiae / Vercellae | 6 October 105 BCE (the day is Plutarch, Lucullus 27; the year is Last) / 102 BCE / 101 BCE (30 July is a modern conversion of Plutarch's Roman day) | `rm-298`, `rm-299`, `rm-300` |
 | the comitia tributa: quaestors first elected by the tribes (tradition) | 447 BCE | `rm-701` |
 | ambitus: Livy's first law (tradition) | 432 BCE | `rm-704` |
 | the praetorship created (tradition) | 366 BCE | `rm-707` |
