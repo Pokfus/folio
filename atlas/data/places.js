@@ -8,7 +8,7 @@
    FOLDS ON WIKIDATA'S OWN WORD (Phase 2c, Task 0a, owner's decision of 2026-10-12): a period settlement folds into a modern one on
    P1366 replaced by, P1365 replaces, a shared Wikipedia article, or P460 "said to be the same as" — and P460 counts only when the
    two items are under 25 km apart and in the same kind family (both settlements). Never on distance alone. */
-window.ATLAS_PLACES = {"format":1,"generated":"2026-12-22","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":137,"town":182,"sea":1,"strait":3,"gulf":8,"lake":12,"river":42,"island":34,"island-group":6,"range":21,"region":166,"site":426,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
+window.ATLAS_PLACES = {"format":1,"generated":"2026-12-22","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":137,"town":182,"sea":1,"strait":3,"gulf":8,"lake":12,"river":42,"island":34,"island-group":6,"range":21,"region":166,"site":428,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
 ["pl:q380096","Adwa","city",0,380096,0,[38.9,14.1667],0,1],
 ["pl:q324293","Anyang","city",0,324293,0,[114.3461,36.0956],0,1],
 ["pl:q2749","Augsburg","city",0,2749,0,[10.8978,48.3689],0,1,[-15,null]],
@@ -978,6 +978,8 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-22","generator":"folio at
 ["pl:q10904104","Jallianwala Bagh","site","building",10904104,0,[74.8806,31.6205],0,1],
 ["pl:q1688860","Jiahu","site","site",1688860,0,[113.6614,33.6144],0,1,[null,-5801]],
 ["pl:q62677","Karakorum","site","site",62677,0,[102.8238,47.1975],0,1],
+["pl:q522862","Karnak","site","building",522862,0,[32.6583,25.7183],
+["Karnak Temple Complex"],1],
 ["pl:q1738167","Kelenderis","site","site",1738167,0,[33.3181,36.1425],
 ["Celenderis"],0,[-750,null]],
 ["pl:q630974","Kerameikos","site","site",630974,0,[23.7186,37.9783],0,1],
@@ -1180,6 +1182,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-22","generator":"folio at
 ["pl:q5690","Sparta","site","site",5690,0,[22.4236,37.0819],
 ["Lacedaemon"],1,[-910,null]],
 ["pl:q2416732","Spasskaya Tower","site","building",2416732,0,[37.6214,55.7525],0,1],
+["pl:q378253","Speos Artemidos","site","building",378253,0,[30.8731,27.9042],0,1],
 ["pl:q7593137","St George's Church, Gravesend","site","building",7593137,0,[0.3684,51.4441],0,1],
 ["pl:q3495342","St Mary's Hospital, London","site","building",3495342,0,[-0.1731,51.5172],
 ["St Mary's Hospital"],1],
