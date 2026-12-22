@@ -2268,7 +2268,7 @@ window.TIMELINE_CLUES = {
   "cnh-146": "Chinese leading-state system",
   "cnh-147": "Chinese hegemon ruler",
   "cnh-148": "Chief minister of Qi",
-  "cnh-149": "Exiled Chinese duke turned hegemon",
+  "cnh-149": "Exiled Chinese prince turned hegemon",
   "cnh-150": "Jin victory over Chu",
   "cnh-151": "Southern Chinese king",
   "cnh-152": "Eastern Chinese state",

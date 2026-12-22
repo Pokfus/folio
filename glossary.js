@@ -17768,7 +17768,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Guan_Zhong": "died 645 BCE",
 "Hegemon_system": "680 BCE",
 "Spring_and_Autumn_Annals": "entries 722 – 481 BCE",
-"Spring_and_Autumn_period": "c. 770 – 475 BCE",
+"Spring_and_Autumn_period": "c. 770 – 476 BCE",
 "Western_Zhou_legacy": "c. 1046 – 771 BCE",
 "Zuo_Zhuan": "completed c. 300 BCE",
 "Battle_of_Chengpu": "632 BCE",

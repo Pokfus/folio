@@ -420,11 +420,11 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | the sack of Haojing | 771 BCE, by the usual dates | `cnh-138` |
 | the move east: the usual date / on one reading of the Xinian / King Ping's reign | 770 BCE / 738 BCE / 770 – 720 BCE | Milburn 2016; Zhang 2023 (`cnh-139`) |
 | the Western Zhou | c. 1046 – 771 BCE (the hoards' burial about 771 BCE is probable, not dated) | `cnh-140` |
-| the Eastern Zhou: the king's end / the last lord's | 770 – 256 BCE / 770 – 249 BCE | `cnh-141` |
-| the Spring and Autumn period: two ends / the chronicle | c. 770 – 475 BCE / 770 – 453 BCE / 722 – 481 BCE | `cnh-142` |
+| the Eastern Zhou / the last king dies / the last lord falls | 770 – 256 BCE / 256 BCE / 249 BCE (two events, not rival dates) | Falkenhausen 2006 (`cnh-141`, `cnh-145`) |
+| the Spring and Autumn period / other ends in use / the chronicle | c. 770 – 476 BCE / 481, 479, 453 BCE / 722 – 481 BCE | Falkenhausen 2006 (`cnh-142`) |
 | the Spring and Autumn Annals: the Gongyang and Guliang end / the Zuo end | 481 BCE / 479 BCE | `cnh-143` |
-| the Zuo Zhuan completed | c. 300 BCE | `cnh-144` |
-| the king wounded at Xuge: the Shiji (Chavannes) / Legge | 707 BCE / 706 BCE | `cnh-145` |
+| the Zuo Zhuan: last entry / completed | 468 BCE / c. 300 BCE by the usual view, disputed | Falkenhausen 2006; Pines 2009 (`cnh-144`) |
+| King Huan beaten by Zheng at Xuge | 707 BCE (Legge’s conversion prints 706: not a rival date) | Major and Cook 2017 (`cnh-145`) |
 | the first hegemony: the Juan meeting / the Shiji / the royal grant | 680 BCE / 679 BCE / 667 BCE | `cnh-146` |
 | Kuiqiu: the Shiji / Legge (cnh-147's protected line) | 651 BCE / 650 BCE | `cnh-147` |
 | Chengpu | 632 BCE | `cnh-150` |
@@ -1484,10 +1484,10 @@ cnh-138: 771
 cnh-139: 770; 720
 cnh-140: 1046; 771
 cnh-141: 770; 256; 249
-cnh-142: 770; 475; 453; 722; 481
+cnh-142: 770; 476; 453; 722; 481
 cnh-143: 722; 481; 479
-cnh-144: 722; 479; 300
-cnh-145: 771; 707; 706; 256
+cnh-144: 722; 468; 300; 221
+cnh-145: 771; 707; 325; 256; 249
 cnh-146: 680; 679; 667
 cnh-150: 632
 cnh-152: 1046; 386; 379; 221
