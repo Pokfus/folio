@@ -24396,7 +24396,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Seisachtheia": "Probably enacted 594/593 BCE",
 "Solon's_property_classes": "Probably set up 594/593 BCE<br>Archonship widened 457 BCE",
 "Pentakosiomedimnoi": "Excused from fleet 428 BCE",
-"Zeugitai": "First archon 457 BCE<br>Served in fleet 428 BCE"
+"Zeugitai": "First archon 457 BCE<br>Served in fleet 428 BCE",
+"Council_of_Four_Hundred": "Said to begin 594/593 BCE<br>Replaced 508/507 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

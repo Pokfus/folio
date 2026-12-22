@@ -390,9 +390,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Draco’s homicide law | enacted 621/620 BCE; republished on stone 409/408 BCE | Attic Inscriptions Online, IG I³ 104; Westbrook 2008 (`gr-284`) |
 | Solon's archonship and laws | 594/593 BCE; a minority dates the reforms to the 570s BCE | Whitehead's review of de Ste. Croix; Joyce's review of Schmitz; Domínguez's review of Almeida (`gr-281` – `gr-296`) |
 | Zeugitai | archonship 457 BCE (Mnesitheides); settlers for Brea 445 BCE (Valdés Guía) or 440–432 BCE? (Attic Inscriptions Online); in the fleet 428 BCE | Constitution of the Athenians 26; Valdés Guía 2022, 49–50; IG I³ 46; Thucydides 3.16 (`gr-290`) |
+| Thetes | rated by Solon, probably 594/593 BCE; 700 serve as marines in the Sicilian fleet, 415 BCE | Whitehead 2004 (review); Thucydides 6.43; Valdés Guía 2023 (`gr-291`) |
 | Pentakosiomedimnoi | excused from the fleet with the hippeis 428 BCE; shared the archonship with the hippeis alone until 457 BCE | Thucydides 3.16; Okada 2017; Valdés Guía 2022, 49 (`gr-289`) |
-| Councillors' oath | 501/500 BCE (prose only) | Bartzoka 2012, after the *Constitution of the Athenians* (`gr-292`) |
+| Council of Four Hundred | said to begin with Solon’s reforms, probably 594/593 BCE; replaced by the Five Hundred 508/507 BCE; existence disputed | Whitehead 2004 (review); Bartzoka 2012 (`gr-292`) |
+| Oligarchs’ council of 400 | 411 BCE | Bartzoka 2012 (`gr-292`) |
 | Croesus | came to the throne c. 560 BCE | Bremer's review (`gr-295`), confirming the Croesus row below. Branscome gives Amasis c. 569 – 525 BCE against the 570 – 526 BCE of `gr-221`; `gr-295` prints no year for him |
+| Solon’s travels | after his archonship, probably 594/593 BCE; ten years in the ancient accounts | Leão 2022 (`gr-295`) |
+| Croesus’ accession | 560 BCE by the usual dating; already ruling in the 580s BCE in one view | Wallace 2016 (`gr-295`; gr-226 has c. 560 BCE) |
 | Peisistratus | first seized power 561/560 BCE; final return after Pallene 546/545 BCE, or c. 534/533 BCE on one reconstruction; died 528/527 BCE | Anderson's and Loomis's reviews of Lavelle; Ruebel 1973 (`gr-296` – `gr-299`) |
 | Peisistratid Athens | c. 560 – 510 BCE | Lavelle's book, as Loomis's review gives it (`gr-299`) |
 | Hippias | tyrant 528/527 – 510 BCE; archon 526/525 BCE; at Marathon 490 BCE | Ruebel 1973; Forrest 1969; Pritchard's review of Anderson (`gr-300`) |
@@ -413,6 +417,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Peloponnesian army at Eleusis | spring 506 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
 | Cleisthenes' reforms: tribes, demes, trittyes, Council of 500 | 508/507 BCE | Pritchard's review of Anderson; Rhodes's review of Raaflaub, Ober and Wallace (`gr-308` – `gr-312`) |
 | Councillors' oath first imposed | 501/500 BCE (now on `gr-312`'s line as well as in `gr-292`'s prose) | AIO, IG I³ 105; *Constitution of the Athenians* 22 (`gr-312`) |
+| Heliaia | traced to Solon’s laws, usually 594/593 BCE; powers gained through Ephialtes 462/461 BCE | Joyce 2024 (review); Boegehold 1995 (`gr-293`) |
+| Solon’s poems | early 6th century BCE; the texts perhaps altered before the 4th century BCE | Papakonstantinou 2007 (review); Lavelle 2007 (review) (`gr-294`) |
 | Ostracism | law 508/507 BCE or soon after; first used 488/487 BCE (Hipparchus son of Charmus); Xanthippus 484 BCE; the Kerameikos vote against Megacles spring 471 BCE; last used c. 416 BCE (Hyperbolus) | Hooper's review of Węcowski; Hunt's review of Forsdyke; Sickinger's review of Brenne (`gr-314`, `gr-315`) |
 | Olympieion | begun 515 BCE on one account; abandoned 510 BCE; resumed 174 BCE; finished 124/125 CE | Kyriakou (Odysseus); Wycherley 1964 (`gr-316`) |
 | Old Temple of Athena | built c. 525 – 500 BCE (the last quarter of the 6th century BCE); burned 480 BCE; the "old temple" burned again 406 BCE | Acropolis Museum; D'Ooge 1908; Xenophon, *Hellenica* 1.6.1 (`gr-317`) |
@@ -1605,10 +1611,10 @@ gr-287: 594
 gr-288: 594; 457
 gr-289: 428
 gr-290: 457; 428
-gr-291: 594
-gr-292: 594
-gr-293: 594
-gr-294: 600; 575
+gr-291: 594; 700; 415
+gr-292: 594; 508; 411
+gr-293: 594; 462
+gr-294: 594
 gr-295: 594; 560
 gr-296: 594; 561
 gr-297: 561; 560; 546; 545; 528; 527
