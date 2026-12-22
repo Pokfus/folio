@@ -125,6 +125,9 @@ shows the term each card answers. The same four kinds again:
   is `eg-391`) → Intef the Elder; the mortuary temple of Mentuhotep II (Deir el-Bahari is `eg-414`) →
   Kawit, buried inside it. The Instruction of Amenemhat moved up to `eg-178`, which had no term of its
   own for the assassination it tells, and `eg-179` took the Satire of the Trades beside it.
+  **Put back to the plan's own term in Dec 2026** (`docs/full-audits/eg-101-200.md`): `eg-104` Great Pyramid of
+  Giza, `eg-110` Great Sphinx of Giza, `eg-120` Egyptian sun temple (was Abu Gorab), `eg-141` First Intermediate
+  Period, `eg-144` 9th Dynasty of Egypt, `eg-151` Asyut and `eg-171` Middle Kingdom.
 - **The line named an area**: `eg-113`, `eg-114`, `eg-117`, `eg-135`–`eg-138`, `eg-140`, `eg-142`,
   `eg-144`, `eg-148`, `eg-149`, `eg-151`–`eg-155`, `eg-157`–`eg-159`, `eg-164`–`eg-166`, `eg-169`,
   `eg-170`, `eg-172`, `eg-185`, `eg-189`–`eg-192`, `eg-198`.
@@ -754,13 +757,13 @@ safe.
     eg-101  Bent Pyramid
     eg-102  Red Pyramid
     eg-103  Khufu
-    eg-104  Hemiunu
+    eg-104  Great Pyramid of Giza
     eg-105  Giza pyramid complex
     eg-106  Khufu ship
     eg-107  Djedefre
     eg-108  Khafre
     eg-109  Pyramid of Khafre
-    eg-110  Khafre Enthroned
+    eg-110  Great Sphinx of Giza
     eg-111  Menkaure
     eg-112  Pyramid of Menkaure
     eg-113  Heit el-Ghurab
@@ -770,7 +773,7 @@ safe.
     eg-117  Khentkaus I
     eg-118  Fifth Dynasty of Egypt
     eg-119  Userkaf
-    eg-120  Abu Gorab
+    eg-120  Egyptian sun temple
     eg-121  Westcar Papyrus
     eg-122  Sahure
     eg-123  Abusir

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T23:25Z",
+ "generated": "2026-12-22T00:32Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10508,
-  "redirect-broader": 973,
+  "ok": 10514,
+  "redirect-broader": 971,
   "redirect-variant": 564,
   "section-redirect": 207,
-  "none": 1214,
-  "disambig-resolved": 118,
+  "none": 1212,
+  "disambig-resolved": 116,
   "disambiguation": 134,
   "list-page": 5,
   "search-match": 11,
@@ -43056,9 +43056,9 @@
    "status": "ok"
   },
   "eg-104": {
-   "answer": "Hemiunu",
-   "title": "Hemiunu",
-   "url": "https://en.wikipedia.org/wiki/Hemiunu",
+   "answer": "Great Pyramid of Giza",
+   "title": "Great Pyramid of Giza",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
    "via": "glossary",
    "status": "ok"
   },
@@ -43098,9 +43098,9 @@
    "status": "ok"
   },
   "eg-110": {
-   "answer": "Khafre Enthroned",
-   "title": "Khafre Enthroned",
-   "url": "https://en.wikipedia.org/wiki/Khafre_Enthroned",
+   "answer": "Great Sphinx of Giza",
+   "title": "Great Sphinx of Giza",
+   "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
    "via": "glossary",
    "status": "ok"
   },
@@ -43175,10 +43175,10 @@
    "status": "ok"
   },
   "eg-120": {
-   "answer": "Abu Gorab",
-   "title": "Abu Gorab",
-   "url": "https://en.wikipedia.org/wiki/Abu_Gorab",
-   "via": "glossary",
+   "answer": "Egyptian sun temple",
+   "title": "Egyptian sun temple",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_sun_temple",
+   "via": "answer",
    "status": "ok"
   },
   "eg-121": {

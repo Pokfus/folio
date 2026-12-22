@@ -205,10 +205,11 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-078 cylinder seal → jar sealing (wh-176) — **rewritten to cylinder seal, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-091 Old Kingdom → Egyptian pyramids (wh-210) — **rewritten to Old Kingdom, Dec 2026** (`docs/full-audits/eg-001-100.md`)
 - eg-094 Step Pyramid → serdab (wh-211) — **rewritten to Step Pyramid of Djoser, Dec 2026** (`docs/full-audits/eg-001-100.md`)
-- eg-104 Great Pyramid → Hemiunu (wh-212)
-- eg-110 Great Sphinx → Khafre Enthroned (wh-213)
+- eg-104 Great Pyramid → Hemiunu (wh-212) — **rewritten to Great Pyramid of Giza, Dec 2026** (`docs/full-audits/eg-101-200.md`)
+- eg-110 Great Sphinx → Khafre Enthroned (wh-213) — **rewritten to Great Sphinx of Giza, Dec 2026** (`docs/full-audits/eg-101-200.md`)
 - eg-141 First Intermediate Period → Heracleopolis Magna (wh-217)
 - eg-171 Middle Kingdom → Prophecy of Neferti (wh-218)
+- eg-120 Egyptian sun temple → Abu Gorab (not on the first list) — **rewritten to Egyptian sun temple, Dec 2026** (`docs/full-audits/eg-101-200.md`)
 - eg-211 Punt → Henenu (wh-422) — one of, with eg-888 Mersa Gawasis
 - eg-226 Hyksos → Khyan (wh-219)
 - eg-232 chariot → Egyptian chariot (wh-261)

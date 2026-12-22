@@ -16532,7 +16532,8 @@ window.GLOSSARY = {
 "Mount_Nantai": "",
 "Mount_Tanigawa": "",
 "Nōbi_Plain": "",
-"Cytoplasm": ""
+"Cytoplasm": "",
+"Egyptian_sun_temple": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -19441,7 +19442,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Red_Turban_Rebellions": "1351–1368",
 "Khufu": "c. 2589–2566 BCE",
 "Hemiunu": "fl. c. 2589–2566 BCE",
-"Khufu_ship": "c. 2500 BCE",
+"Khufu_ship": "c. 2566 BCE",
 "Djedefre": "c. 2566–2558 BCE",
 "Khafre": "c. 2558–2532 BCE",
 "Unas": "c. 2375–2345 BCE",
@@ -24312,7 +24313,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Manga": "1814–",
 "Minos_Kalokairinos": "1843 – 1907",
 "Scorpion_Macehead": "c. 3100 BCE",
-"Petras": "palace c. 1850 – 1470 BCE"
+"Petras": "palace c. 1850 – 1470 BCE",
+"Egyptian_sun_temple": "c. 2494 – 2345 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35693,7 +35695,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mount_Nantai": ["Nantaisan","Nantai-zan","Mt. Nantai"],
 "Mount_Tanigawa": ["Tanigawadake","Tanigawa-dake","Mt. Tanigawa"],
 "Nōbi_Plain": ["Nobi Plain","Nōbi-heiya","Nobi heiya"],
-"Vapheio_cups": ["Vaphio Cups"]
+"Vapheio_cups": ["Vaphio Cups"],
+"Egyptian_sun_temple": ["Egyptian sun temples"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52588,7 +52591,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mount_Nantai": ["place","geography","japan","volcano","mountain","religion"],
 "Mount_Tanigawa": ["place","geography","japan","mountain","mountaineering"],
 "Nōbi_Plain": ["place","geography","japan","plain","rivers"],
-"Cytoplasm": ["concept","science","biology","cell biology"]
+"Cytoplasm": ["concept","science","biology","cell biology"],
+"Egyptian_sun_temple": ["building","history","religion","egypt","old kingdom"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -276,8 +276,8 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | Sekhemkhet's accession, at the end of Djoser's reign | c. 2648 BCE | the Art Institute of Chicago, after Shaw (`eg-097`) |
 | the Fourth Dynasty (conventional) | c. 2613 – 2494 BCE | the Art Institute of Chicago, after Shaw (`eg-098`) |
 | the Meidum Pyramid built (the ministry's date) | c. 2613 – 2589 BCE | the Ministry of Tourism and Antiquities (`eg-100`) |
-| the Giza pyramids built (AERA's historical range, not Shaw's) | c. 2551 – 2472 BCE | AERA (`eg-105`) |
-| Khufu's first boat (the INA's date) / found | c. 2500 BCE / 1954 | the Institute of Nautical Archaeology (`eg-106`) |
+| the three Giza pyramids built (conventional; AERA prints the same span) | c. 2589 – 2504 BCE | AERA (`eg-105`) |
+| Khufu's first boat buried, probably at the king's funeral / found | c. 2566 BCE / 1954 | the house date of Khufu's death, with the pit graffiti (`eg-106`) |
 | the Fifth Dynasty (conventional) | c. 2494 – 2345 BCE | the Art Institute of Chicago, after Shaw (`eg-118`) |
 | the Westcar Papyrus copied (the Berlin museum's date) | c. 1645 – 1550 BCE | the Staatliche Museen zu Berlin (`eg-121`) |
 | the Sixth Dynasty (conventional) | c. 2345 – 2181 BCE | the Art Institute of Chicago, after Shaw (`eg-128`) |
@@ -318,8 +318,11 @@ eg-103: 2589; 2566
 eg-104: 2589; 2566
 eg-107: 2566; 2558
 eg-108: 2558; 2532
+eg-109: 2558; 2532
+eg-110: 2613; 2494
 eg-111: 2532
 eg-119: 2494; 2487
+eg-120: 2494; 2345
 eg-122: 2487; 2475
 eg-125: 2445; 2421
 eg-126: 2375; 2345
@@ -404,8 +407,8 @@ eg-094: 2686; 2667
 eg-096: 2686; 2667
 eg-098: 2613; 2494
 eg-100: 2613; 2589
-eg-105: 2551; 2472
-eg-106: 2500; 1954
+eg-105: 2589; 2504
+eg-106: 2566; 1954
 eg-118: 2494; 2345
 eg-121: 1645; 1550
 eg-128: 2345; 2181
@@ -430,7 +433,7 @@ eg-006: 5400
 eg-037: 3498; 3413
 eg-075: 2950
 eg-076: 3000; 2890
-eg-113: 2600
+eg-113: 2558; 2503
 eg-127: 2345; 2184
 eg-158: 1961; 1917
 eg-182: 1956; 1911
