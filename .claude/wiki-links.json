@@ -81493,11 +81493,12 @@
    "status": "ok"
   },
   "eg-476": {
-   "answer": "Nubians",
-   "title": "Nubians",
-   "url": "https://en.wikipedia.org/wiki/Nubians",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Nubia",
+   "title": "Nubia",
+   "url": "https://en.wikipedia.org/wiki/Nubia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-477": {
    "answer": "Lower Nubia",

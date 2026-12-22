@@ -24484,7 +24484,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Seked": "recorded c. 1650–1550 BCE",
 "Tomb_of_Amenhotep_II": "c. 1427 – 1400 BCE",
 "Pentawer": "c. 1184 – 1153 BCE",
-"Beautiful_Festival_of_the_Valley": "c. 2055 – 1069 BCE",
+"Beautiful_Festival_of_the_Valley": "c. 2055 BCE – Greco-Roman period",
 "Migdol": "c. 1550 – 1069 BCE",
 "Plumb_bob": "4th Dynasty onwards",
 "Gebel_el-Silsila": "Middle Kingdom to Roman Period",
@@ -24507,7 +24507,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Royal_tombs_of_Tanis": "c. 1039–773 BCE",
 "Silver_coffin_of_Psusennes_I": "c. 991 BCE",
 "Sons_of_Horus": "Old Kingdom to Roman Period",
-"Cartonnage": "First Intermediate Period to Roman Period"
+"Cartonnage": "First Intermediate Period to Roman Period",
+"Nubia": "c. 3800 BCE onwards",
+"Lower_Nubia": "c. 3800 BCE onwards",
+"A-Group_culture": "c. 3800 – 2900 BCE",
+"Ta-Seti": "from c. 3100 BCE",
+"Kerma": "c. 2500 – 1450 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -29213,7 +29218,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tell_es-Safi": ["Tell es-Safi/Gath","Tell eṣ-Ṣâfi","Tel Zafit"],
 "Tomb_of_Alexander_the_Great": ["Soma of Alexandria"],
 "Zythos": ["zythum","zythus"],
-"Nubia": ["Nubian"],
+"Nubia": ["Land of Nubia"],
 "Oka_(river)": ["Oka River"],
 "Moskva_(river)": ["Moskva River","Moskva river"],
 "Kama_(river)": ["Kama River"],
@@ -35923,7 +35928,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"],
 "Tombs_of_the_Nobles_(Luxor)": ["Tombs of the Nobles","Theban Tombs","Valley of the Nobles","Private tombs of Thebes"],
 "Deir_el-Medina_ostraca": ["Ostraca of Deir el-Medina","Deir el-Medineh ostraca"],
-"Royal_tombs_of_Tanis": ["Tanis royal necropolis","royal necropolis of Tanis","Tanis royal tombs"]
+"Royal_tombs_of_Tanis": ["Tanis royal necropolis","royal necropolis of Tanis","Tanis royal tombs"],
+"Lower_Nubia": ["Northern Nubia"],
+"Kerma": ["Kerma (city)"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -37594,7 +37601,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Battle_of_Kadesh": ["battle","history","warfare","egypt","new kingdom","hittites","syria"],
 "Valley_of_the_Kings": ["place","history","egypt","religion","bronze age"],
 "Karnak": ["place","history","egypt","religion","building","thebes","bronze age"],
-"Nubia": ["place","history","egypt","geography","bronze age"],
+"Nubia": ["place","geography","history","nubia","africa"],
 "Third_Intermediate_Period": ["era","history","egypt","monarchy","iron age"],
 "Indus_Valley_Civilisation": ["culture","history","archaeology","bronze age","india","pakistan"],
 "Harappa": ["place","history","archaeology","bronze age","pakistan"],
