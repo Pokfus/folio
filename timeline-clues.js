@@ -90,7 +90,7 @@ window.TIMELINE_CLUES = {
   "wh-103": "Paleo-Indian hunting culture",
   "wh-104": "Sudden cold climate spell",
   "wh-105": "Current geological epoch",
-  "wh-106": "Middle Stone Age",
+  "wh-106": "Foragers after the Ice Age",
   "wh-107": "Late hunter-gatherer stage",
   "wh-108": "Drowned North Sea land",
   "wh-113": "Warm climate interval",
