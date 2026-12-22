@@ -356,7 +356,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Gracchan laws / Cicero's speech defining optimates and populares | 133 – 123 BCE / 56 BCE | `rm-291` |
 | the Jugurthine War / Marius's triumph | 112 – 105 BCE / 104 BCE (Lendering's own bracket for the capture reads 106 against his article's 105) | `rm-292` |
 | Jugurtha: at Numantia / Micipsa died / the siege of Cirta / led in triumph | 134 BCE / 118 BCE / 112 BCE / 104 BCE (the modern sources disagree on his visit to Rome and the handing-over, so no row) | `rm-293` |
-| Gaius Marius: born / tribune / took command / died | c. 157 BCE / 119 BCE / 107 BCE / 86 BCE | `rm-294` |
+| Gaius Marius: born / tribune / took command / beat the Teutones / the Cimbri / sixth consulship / died | c. 157 BCE / 119 BCE / 107 BCE / 102 BCE / 101 BCE / 100 BCE / 86 BCE | `rm-294` |
 | Marius's levy of the poorest | 107 BCE (modern accounts; Sallust gives the consulship, not a BCE year; `rm-664` prints 104 BCE for the eagle standard, which Pliny does not give) | `rm-295` |
 | the Cimbri and Teutones: set out / first clash / last battles | c. 120 BCE (the usual estimate; Martens 2025 argues for much earlier) / 113 BCE / 102 BCE (Teutones) and 101 BCE (Cimbri) | `rm-297` |
 | the Battle of Arausio / Aquae Sextiae / Vercellae | 6 October 105 BCE (the day is Plutarch, Lucullus 27; the year is Last) / 102 BCE / 101 BCE, 30 July in the Roman calendar (Plutarch, Marius 26) | `rm-298`, `rm-299`, `rm-300` |

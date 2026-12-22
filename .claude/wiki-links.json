@@ -1,16 +1,17 @@
 {
- "generated": "2026-12-21T23:25Z",
+ "generated": "2026-12-22T03:03Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10526,
+  "ok": 10530,
   "redirect-broader": 970,
-  "redirect-variant": 564,
+  "redirect-variant": 562,
   "section-redirect": 207,
   "none": 1207,
-  "disambig-resolved": 112,
-  "disambiguation": 132,
+  "disambig-resolved": 111,
+  "disambiguation": 130,
   "list-page": 5,
   "search-match": 11,
+  "undefined": 1,
   "no-article": 8
  },
  "cards": {
