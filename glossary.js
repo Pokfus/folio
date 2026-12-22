@@ -22137,7 +22137,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Maxim_Litvinov": "1876–1951",
 "NKVD": "1934–1946",
 "Polish_government-in-exile": "1939–1990",
-"White_Horse_Temple": "built 68 CE",
+"White_Horse_Temple": "traditionally 68 CE",
 "Vandal_Kingdom": "435 – 534 CE",
 "Bolsheviks": "founded 1903",
 "Holodomor": "1932–1933",

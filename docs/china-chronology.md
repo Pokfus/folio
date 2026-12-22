@@ -480,9 +480,6 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | event | the collection says | source |
 |---|---|---|
 | the fall of the Qin: the revolt / the surrender / also dated | 209 BCE / 206 BCE / 207 BCE | `cnh-212`, as `cnh-191` |
-| the Partisan Prohibitions: the first arrests / revived / lifted | 166 – 167 CE / 169 CE / 184 CE | `cnh-266` |
-| the White Horse Temple (traditional) | 68 CE | `cnh-267` |
-| the Yellow Turbans rise / remnants active | 184 CE / 184 – 207 CE | Theobald (`cnh-268`) |
 | the Three Kingdoms / three emperors at once | 220 – 280 CE / 229 CE | `cnh-273` |
 | Guandu | 200 CE | `cnh-275` |
 | Red Cliffs | 208 CE | `cnh-276` |
@@ -514,7 +511,6 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | Xiang Yu born | c. 232 BCE (233 by plain subtraction) | Shiji 7; Nánai p. 7 (`cnh-215`) |
 | Emperor Gaozu of Han | b. 256 (Huangfu Mi) or c. 247 BCE; King of Han 206, emperor 202–195 BCE | Shiji ch. 8 commentary; Major & Cook 198–201 (`cnh-216`) |
 | Feast at Hong Gate | 206 BCE (12th month: 11 Jan–9 Feb, Chavannes) | Chavannes 355; Shiji ch. 7, 8, 55, 95 (`cnh-217`) |
-| Battle of Gaixia | 202 BCE, early in the year | Eno 4.3, 3; Major & Cook 199 has ‘at the end of 202’ (`cnh-218`) |
 | Han founding settlement | 202 BCE; allied kings replaced by 195 BCE, except Changsha | Major & Cook 200–201; Loewe (`cnh-219`) |
 | Empress Lü | regent 188–180 BCE; d. 180 BCE; birth unknown | Major & Cook 200, 203 (`cnh-220`) |
 | the Shuihudi texts: buried / found | c. 217 BCE / 1975 | Harkness; Liang Ting (`cnh-201`) |
@@ -524,7 +520,6 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | the conquest of the south | 220 – 214 BCE (de Crespigny) / begun 221 BCE (Yan and Li) / the mountains crossed 214 BCE (Korolkov); commanderies 214 BCE | `cnh-205` |
 | Equable transport: first offices; empire-wide | 115 BCE; 110 BCE | Schefold 2017, 3; Tanrıkut 2023, 183; Shiji 30 (`cnh-236`) |
 | Dong Zhongshu | c. 179–104 BCE or c. 195–115 BCE (also c. 198–107); memorials 140, 134 or 124 BCE, disputed | Buljan 2020, 3; Major and Cook 2017, 208; Liu 2024, 97–98; Eno 2010, 13 (`cnh-237`) |
-| ‘Supremacy of Confucianism’ | Five Classics posts 136 BCE; official pupils 124 BCE; the ‘victory’ itself disputed (after 91–87 BCE, or under Emperor Cheng) | Hanshu 6 and 88; Major and Cook 2017, 207; van Ess 2022; Liu 2024 (`cnh-238`) |
 | Taixue | official pupils 124 BCE; rebuilt at Luoyang 29 CE; restored 131 CE; ‘30,000 students’ claimed under Emperor Huan (r. 146–168 CE) | Hanshu 6, 88; de Crespigny 2006, 57–58, and 2008, 35–38; Zhao Lu 2013, 197–99 (`cnh-239`) |
 | Sima Qian | born c. 145 or 135 BCE; grand astrologer 108 or 107 BCE; castrated c. 98 BCE; death unknown, perhaps c. 86 BCE | Theobald; Utah; Chavannes 1895, xxiv, xl, xliv; Shiji 130 (`cnh-240`) |
 | Modu Chanyu | reigned 209–174 BCE; Pingcheng 200 BCE; treaty 198 BCE | Theobald; Markley 2021; Wang 2015 (`cnh-226`) |
@@ -566,7 +561,14 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | Cai Lun | paper reported 105; marquis 114; d. 121 CE; birth unrecorded | *Hou Hanshu* 78; Theobald 2016 (`cnh-262`) |
 | Zhang Heng | 78–139 CE; seismoscope 132; Longxi earthquake 134 (one study; formerly 138) | *Hou Hanshu* 59; Hsiao and Yan 2009; Feng and Yu 2006 (`cnh-263`) |
 | *Xiaolian* recommendations | 134 BCE begun; 92 CE one per 200,000 people a year; 132 CE tests and age 40 | *Hanshu* 6; *Hou Hanshu* 37 and 61; de Crespigny 2008, 15–17 (`cnh-264`) |
+| Battle of Gaixia | 202 BCE, early in the year | Eno 4.3, 3; Major & Cook 199 has ‘at the end of 202’ (`cnh-218`) |
+| ‘Supremacy of Confucianism’ | Five Classics posts 136 BCE; official pupils 124 BCE; the ‘victory’ itself disputed (after 91–87 BCE, or under Emperor Cheng) | Hanshu 6 and 88; Major and Cook 2017, 207; van Ess 2022; Liu 2024 (`cnh-238`) |
 | Liang Ji | General-in-Chief 141; Emperor Zhi d. 146; suicide 9 September 159 CE | de Crespigny, *Huan and Ling*, xxiv, 23–31; *Hou Hanshu* 34 (`cnh-265`) |
+| the Partisan Prohibitions: the first arrests / renewed / widened / lifted | winter 166–167 CE / 169 CE / 176 CE / 5 April 184 CE | de Crespigny 2024, 6–17 (`cnh-266`) |
+| White Horse Temple | by tradition 68 CE; early dated mention 289 CE; story of the dream no earlier than the late 3rd or 4th century CE | Shmushko 2023; Duan 2023, 48; Chu sanzang ji ji 7 (`cnh-267`) |
+| the Yellow Turban Rebellion breaks out / Guangzong / Wan stormed / a late band kills the king of Ji'nan | second month (March) 184 CE / tenth month 184 / 11 January 185 / 24 November 207 | Emperor Huan and Emperor Ling 349–71; To Establish Peace 362 (`cnh-268`) |
+| Zhang Jue | no birth date recorded; active over ten years before 184; d. 184 CE | Hou Hanshu 71; Emperor Huan and Emperor Ling 346–65 (`cnh-269`) |
+| Dong Zhuo | seizes the court Sept. 189; Chancellor of State Nov. 189; court moved and Luoyang burned spring 190; Grand Preceptor 191; killed 22 May 192 | To Establish Peace; Bielenstein 1976, 89 (`cnh-270`) |
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
@@ -1339,6 +1341,10 @@ cnh-262: 105; 121
 cnh-263: 78; 132; 139
 cnh-264: 134; 92; 132
 cnh-265: 141; 159
+cnh-267: 289
+cnh-268: 184; 185
+cnh-269: 184
+cnh-270: 189; 190; 192
 cnh-302: 300; 313; 316; 317
 cnh-309: 337; 357; 385; 383
 cnh-312: 232; 310; 349
