@@ -18361,7 +18361,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Harsha": "Reigned 606 – 647 CE",
 "Heian_period": "794 – 1185 CE",
 "Hundred_Years'_War": "1337 – 1453",
-"Imperial_examination": "c. 605 – 1905 CE",
+"Imperial_examination": "581 – 618 CE to 1905",
 "Joan_of_Arc": "died 30 May 1431",
 "Kamakura_shogunate": "1180 – 1333 CE",
 "Khmer_Empire": "802 – 1431",

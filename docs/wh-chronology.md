@@ -517,20 +517,20 @@ Filled batch by batch, from the source each row names.
 | Sui dynasty: ruled / reunified / Daxing / Goguryeo wars | 581 – 618 / 589 / 582 – 583 / 612 – 614 CE | Theobald; Xiong (`wh-521`) |
 | Grand Canal: Sui works / oldest section / Yuan works / World Heritage | 587 – 610 CE / 486 BCE / 1276 – 1291 CE / 2014 | Theobald; Dong (`wh-522`) |
 | Tang dynasty: ruled / Zhou interregnum / revolt / dated print | 618 – 907 / 690 – 705 / 755 / 868 CE | Theobald; Linda Hall Library (`wh-523`) |
-| Chang'an: Daxing / capital / rebels / Tibetan sack | 582 / 583 – 904 / 756 / 763 CE | Hsueh; Theobald; Kempf et al. (`wh-524`) |
-| imperial examination: often dated / Ming form / abolished | c. 605 CE / 1384 CE / 2 September 1905 | Bai and Jia; Theobald; Nylan (`wh-525`) |
+| Chang'an: Daxing / capital / rebels / Tibetan sack / Huang Chao / wards | 582 / 583 – 904 / 756 / 763 / 881 – 883 CE / about 110 wards | Xiong; Hsueh; Theobald; Kempf et al. (`wh-524`) |
+| imperial examination: took shape / often dated / self-nomination / Ming form / abolished | 581 – 618 CE / 605 / 622 / 1384 / 2 September 1905 | Wang and Yang; Bai and Jia; Theobald (`wh-525`) |
 | woodblock printing: Japanese dharani / dated book / classics cut | 764 – 770 / 868 / 932 – 953 CE | Kornicki; Wolfson-Ford (`wh-526`) |
 | An Lushan Rebellion: fought / began / Chang'an lost / retaken | 755 – 763 / December 755 / 756 / 757 CE | Larson; Theobald; Deng (`wh-527`) |
 | Song dynasty: ruled / Northern Song / Southern Song | 960 – 1279 / 960 – 1127 (or 1126) / 1127 – 1279 CE | Lorge; Theobald (`wh-528`) |
 | paper money: private notes / state office / huizi / Yuan notes | c. 990 – 1023 / 1023 / 1161 / 1260 CE | von Glahn; Theobald (`wh-529`) |
 | gunpowder: earliest recipes / fire lance / Kaifeng bombs | 1044 / 1132 / 1232 CE | Lorge; Andrade (`wh-530`) |
-| compass: needle / sea use written / Europe | c. 1087 / c. 1119 / c. 1187 | Di Domenico et al.; Price (`wh-531`) |
+| Compass: iron fish (Wujing zongyao) / Shen Kuo’s needle / at sea (Zhu Yu) / Neckam | 1044 / c. 1088 / 1119 / c. 1187 CE | IEEE; Schmidl 1996–97; Price 1959 (`wh-531`) |
 | movable type: reported made / wooden type | 1041 – 1048 / c. 1297 | Di Domenico et al.; Asia for Educators (`wh-532`) |
 | Neo-Confucianism: masters lived / ban / exam text | 1011 – 1200 / 1196 / 1313 | Berthrong; Gordley (`wh-533`) |
 | porcelain: Tang white ware / Meissen / Jesuit letters | 618 – 907 CE / 1710 / 1712 and 1722 | Krahl; Finlay (`wh-534`) |
 | Yuan dynasty: dynasty / all China / Dadu begun | 1271 – 1368 / 1279 – 1368 / 1267 | Theobald (`wh-535`) |
-| Marco Polo: born / in Asia / book dictated / will | c. 1254 / c. 1271 – 1295 / 1298 / 1324 | Yule; Andreose (`wh-536`) |
-| Mongol invasions of Japan: letter dated / reached / fleets | 1266 / 1268 / 1274 and 1281 | Chase; Delgado; Ikeda (`wh-537`) |
+| Marco Polo: born / in Asia / book dictated / will | c. 1254 / c. 1271 – 1295 / 1298 / 9 January 1324 (dead by June 1325) | Yule; Andreose; Barker (`wh-536`) |
+| Mongol invasions of Japan: letter reached Japan / fleets / claimed troops | 1268 / 1274 and 1281 / about 23,000 and 140,000 (chronicle totals) | National Archives of Japan; Conlan; Delgado (`wh-537`) |
 | Muromachi period: period / courts reunited / Ōnin War | 1338 – 1573 / 1392 / 1467 – 1477 | Conlan; Segal (`wh-538`; `wh-539` is `undatable`) |
 | Goryeo: kingdom / Gaegyeong / peninsula united | 918 – 1392 / 919 / 936 CE | Heo; Shin; Song (`wh-540`) |
 | metal movable type: earliest record / oldest surviving / Joseon foundry / Gabin fount | 1234 / 1377 / 1403 / 1434 | Lee Jae-jeong; BnF; Chon (`wh-541`) |
@@ -1421,20 +1421,20 @@ wh-520: 711; 1085; 1212; 1492
 wh-521: 581; 589; 605; 610; 618
 wh-522: 486; 587; 610; 1276; 1291; 1,794
 wh-523: 618; 690; 705; 755; 907
-wh-524: 582; 904; 108
-wh-525: 605; 1384; 1905
+wh-524: 582; 904; 110
+wh-525: 581; 618; 1384; 1905
 wh-526: 600; 700; 764; 770; 868
-wh-527: 755; 756; 763
+wh-527: 755; 756; 757; 763
 wh-528: 960; 1126; 1127; 1279
 wh-529: 990; 1000; 1023; 1161; 1260
 wh-530: 800; 900; 1044; 1132
-wh-531: 1087; 1119; 1187
+wh-531: 1044; 1088; 1119; 1187
 wh-532: 1041; 1048; 1230; 1297
 wh-533: 1196; 1200; 1313; 1905
 wh-534: 2070; 1600; 618; 907; 1709; 1,300
 wh-535: 1271; 1279; 1368
 wh-536: 1254; 1271; 1295; 1298; 1324
-wh-537: 1274; 1281; 900; 23,000
+wh-537: 1274; 1281; 23,000; 140,000
 wh-538: 1336; 1338; 1392; 1467; 1477; 1573
 wh-539: 500; 550; 1191; 1223; 1227
 wh-540: 918; 919; 936; 1392
