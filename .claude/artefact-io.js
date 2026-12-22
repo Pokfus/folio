@@ -30,7 +30,7 @@ const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..");
 const MAIN = path.join(ROOT, "artefacts.js");
 const EXTRA = path.join(ROOT, "artefacts-extra.js");
-const HEAVY = ["desc", "sources", "image"];
+const HEAVY = ["desc", "sources", "image", "illustration"];
 
 /* Load both files into one window and merge, draining the staging queue the way app.js's
    artefactExtraIngest does. Returns the ARTEFACTS array, each entry whole. */
@@ -98,10 +98,11 @@ function serializeIndex(list) {
 
 /* Kept in step with app.js's serializeArtefactsExtra by hand; both write this file, and
    `node .claude/split-artefacts.js --check` verifies the result loads and carries every id's
-   three fields whichever wrote it. */
+   lazy fields whichever wrote it. */
 function serializeExtra(list) {
   const rows = list.map((a) => {
     let out = "";
+    if (a.illustration) out += "  illustration: " + s(a.illustration) + ",\n";
     if (a.image && a.image.src) out += "  image: { src: " + s(a.image.src) +
       (a.image.title ? ", title: " + s(a.image.title) : "") +
       (a.image.desc ? ", desc: " + s(a.image.desc) : "") +
@@ -124,10 +125,13 @@ function serializeExtra(list) {
     " * file lands AFTER boot, where refreshArtefacts() has already built the pool from the index alone\n" +
     " * and applyAdminEdits() has already run — so a plain assignment would leave Admin → Artefacts'\n" +
     " * Revert comparing a real description against nothing and DELETING it rather than restoring it.\n" +
-    " * The bundle's `after` hook (artefactExtraIngest) drains the queue, merges the three fields back\n" +
+    " * The bundle's `after` hook (artefactExtraIngest) drains the queue, merges the lazy fields back\n" +
     " * into window.ARTEFACTS and rebuilds the pool, which re-applies the admin overlay on top.\n" +
     " *\n" +
     " * The key is the artefact's `id`, which is the join to the index and is never renamed.\n" +
+    " *\n" +
+    " * The optional illustration caption names the local cover at artefacts/<id>.webp. The original\n" +
+    " * picture and its credit stay together in image for the description and picture rounds.\n" +
     " *\n" +
     " * GENERATED — do not hand-edit. Written by .claude/artefact-io.js (the helper scripts) and by\n" +
     " * app.js's serializeArtefactsExtra (the in-app editor). `node .claude/split-artefacts.js --check`\n" +
