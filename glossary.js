@@ -16829,7 +16829,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Drainage_of_Lake_Copais": "c. 1300 – 1100 BCE",
 "Mycenaean_road_network": "c. 1350 – 1200 BCE",
 "Isthmian_wall": "c. 1200 BCE",
-"Troy": "c. 3000 BCE – 500 CE",
+"Troy": "from c. 3000 BCE",
 "Troy_VIIa": "c. 1300 – 1180 BCE",
 "Lower_city_of_Troy": "c. 1500 – 1175 BCE",
 "Wilusa": "c. 1400 – 1209 BCE",

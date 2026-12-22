@@ -144,12 +144,13 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Hilltop refuge settlements | from c. 1200 BCE; Karphi c. 1200 – 1000 BCE | the Kavousi Kastro founded at the start of LM IIIC and Vronda's settlement LM IIIC, c. 1200 – 1100 (INSTAP Study Center); Karphi after Wallace, as Antoniadis's BMCR review gives it; `gr-053` |
 | Eteocretan inscriptions | c. 650 BCE to the 3rd century BCE | the Dreros text mid-7th century, the five from Praisos 6th – 3rd century (Zitelli 2024, after Duhoux 1982); Mnamon gives 7th – 3rd century |
 | Praisos destroyed by Hierapytna | 145 – 140 BCE | Whitley 2023, between the death of Ptolemy Philometor and the consulship of C. Laelius (Strabo 10.4.12 for the event) |
-| Isthmian wall | c. 1250 – 1200 BCE | Rutter, Lessons 21 and 28: of the age of the last Argolid circuits, c. 1250 BCE, and apparently unfinished when the palaces fell c. 1200 BCE (`gr-101`) |
-| Troy VI; Troy VIIa | Troy VI from c. 1750 BCE, wrecked c. 1300 BCE; Troy VIIa destroyed c. 1230 – 1180 BCE (the general figure c. 1200 BCE) | Easton and Weninger and Rutter, Lesson 23, for the start; Hope Simpson for the earthquake c. 1300 and the sack c. 1200; Rutter, Lesson 27, for 1230 – 1180, adding that Blegen came to put it a generation earlier (`gr-102`, `gr-103`) |
+| Isthmian wall | c. 1200 BCE, the excavator's date, but disputed | Broneer 1966 (pottery of the LH IIIB/IIIC transition), 1968; Loader 1995, 166–68, doubts that the stretches are one structure or all of Bronze Age date; the old c. 1250 – 1200 BCE is dropped (`gr-101`) |
+| Troy VI; Troy VIIa | Troy VI from c. 1750 BCE, wrecked c. 1300 BCE; Troy VIIa destroyed c. 1230 – 1180 BCE (the general figure c. 1200 BCE) | Easton and Weninger and Rutter, Lesson 23, for the start; Hope Simpson for the earthquake c. 1300 and the sack c. 1200; Rutter, Lesson 27, for 1230 – 1180, adding that Blegen came to put it a generation earlier (`gr-102`, `gr-103`); most scholars blame an earthquake for the end of Troy VI, others the settling of the ground (Nur and Cline 2000, 56) |
 | Troy made a city | 334 BCE | Strabo 13.1.26: Alexander's visit (`gr-102`) |
-| Troy III – V; Troy VIIb; Ilion | Troy III c. 2270 – 2170 BCE; a gap ("Proto-IV"?) of about 110 years; Troy IV from c. 2060 BCE, Troy V ends c. 1750 BCE; Troy VIIb c. 1200 – 1050 BCE or later; Aeolic Greeks resettle the late 8th century BCE; Fimbria takes Ilion in the Mithridatic war | Easton and Weninger 2023 (Troy III begins 2267±10, ends 2170±10 cal BC; a 110±20-year gap; Troy IV begins 2060±10 cal BC); Rutter, Lesson 27 (VIIb1 c. 1230/1180 – 1150, VIIb2 c. 1150 – 1050 or later; the late 8th-century resettlement); Strabo 13.1.27 (Fimbria, Sulla, Caesar) (`gr-102`, its table) |
-| Lower city of Troy: the ditches | inner ditch c. 1500 – 1400 BCE; outer ditch c. 1250 – 1175 BCE (Troy VIIa) | Jablonka and Rose 2004 (`gr-104`) |
+| Troy III – V; Troy VIIb; Ilion | Troy III c. 2270 – 2170 BCE; a gap ("Proto-IV"?) of about 110 years; Troy IV from c. 2060 BCE, Troy V ends c. 1750 BCE; Troy VIIb c. 1200 – 1050 BCE or later; Aeolic Greeks resettle the late 8th century BCE; Fimbria takes Ilion in the Mithridatic war | Easton and Weninger 2023 (Troy III begins 2267±10, ends 2170±10 cal BC; a 110±20-year gap; Troy IV begins 2060±10 cal BC); Rutter, Lesson 27 (VIIb1 c. 1230/1180 – 1150, VIIb2 c. 1150 – 1050 or later; the late 8th-century resettlement); Strabo 13.1.27 (Fimbria, Sulla, Caesar) (`gr-102`, its table); **corrected Dec 2026**: after VIIb the excavators find small but probably continuous settlement and cult, not an empty site resettled by Aeolic Greeks in the late 8th century BCE; Greeks took the ruins for Homer's city by c. 700 BCE (Rose, The Archaeology of Greek and Roman Troy, 2013, 44–71) |
+| Lower city of Troy: the ditches | inner ditch c. 1500 – 1400 BCE; outer ditch c. 1250 – 1175 BCE (Troy VIIa) | Jablonka and Rose 2004 (`gr-104`); 25 – 35 ha and 5,000 – 6,000 people for the excavators, about 11 ha and at most 2,000 for Kolb 2004; ditch followed for almost 1 km with two gates; no Bronze Age wall proved |
 | Beşik Bay graves | c. 1360 – 1320 BCE | Rutter, Lesson 23, and Kolb 2004 (`gr-105`) |
+| Dardanelles (Hellespont) | bridged by Xerxes 480 BCE; crossed by Alexander 334 BCE; about 61 km long, 1.2 – 7 km wide, mean depth 55 m | Saçu et al. 2024; Jarosz et al. 2012 for the currents; the Beşik Bay graves are no longer on the card (`gr-105`) |
 | Wilusa in Hittite texts | c. 1400 – 1209 BCE; the Alaksandu treaty c. 1280 BCE | Hope Simpson: from Tudhaliya I/II, c. 1400, to the end of Tudhaliya IV, c. 1209; Rose and Kolb for Muwatalli II's treaty (`gr-106`) |
 | Late Bronze Age collapse | c. 1250 – 1150 BCE; Ugarit burned c. 1200 – 1175 BCE | Knapp and Manning 2016 (`gr-107`); three dry years in central Anatolia c. 1198 – 1196 BCE (Manning et al. 2023); 94 of 153 claimed destructions do not stand and only 23 of the other 59 were large (reviews of Millek: Middleton 2024; Guidi, BMCR 2026.11.20) |
 | Ramesses III's war with the Sea Peoples | his 8th year, 1177 BCE, or 1188 BCE on a revised chronology | Breasted's *Ancient Records* for the year; Knapp and Manning for the two chronologies. A date line gives the range c. 1188 – 1177 BCE (`gr-108`); Merneptah's fifth year, the Libyan attack, is 1219 BCE or 1208 BCE on the same two chronologies (Kopanias 2017, 115), and the line now writes each pair with ‘or’ |
@@ -1373,11 +1374,11 @@ gr-097: 1450; 1200
 gr-098: 1400; 1315; 1200
 gr-099: 1300; 1250; 1200; 1100; 1931
 gr-100: 1350; 1200
-gr-101: 1250; 1200
-gr-102: 1750; 1200; 334
-gr-103: 1300
-gr-104: 1500; 1400
-gr-105: 1360; 1320
+gr-101: 1200
+gr-102: 3000; 1750; 1200; 334
+gr-103: 1300; 1230; 1180
+gr-104: 1500; 1400; 1250; 1175
+gr-105: 480; 334
 gr-106: 1400; 1209; 1280
 gr-107: 1250; 1150; 1200; 1175; 1198; 1196
 gr-108: 1219; 1208; 1188; 1177
