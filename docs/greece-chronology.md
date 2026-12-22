@@ -448,15 +448,24 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Kore | Nikandre's statue dated from just before 650 to c. 640 – 630 BCE (write c. 650 – 630); Phrasikleia c. 540 BCE; Euthydikos Kore c. 490 – 480 BCE; mortal or goddess disputed | Kokkorou-Alevras 2024; Perseus; Estrin 2016 (`gr-333`) |
 | Archaic smile | seen at least c. 550 – 500 BCE (early example c. 560); last traces 470s BCE (Tyrannicides 477/476; Akragas giants, late 470s or later); intention and meaning disputed; no ancient reference | Kindi et al. 2008 (Ridgway, Halliwell); Stewart 2008 (`gr-334`) |
 | Peplos Kore | c. 530 – 525 BCE (others c. 530); found February 1886 CE; dress (peplos or ependytes), colours and identity (Artemis, Athena, mortal) disputed | Perseus; Cambridge Museum of Classical Archaeology; Ridgway 2004 (`gr-335`) |
-| Anavysos Kouros | c. 530 – 520 BCE; smuggled out 1932 CE; returned 1937 CE | Perseus; Thompson's review essay; Philadelpheus 1936 (`gr-336`) |
-| Moschophoros | c. 570 – 560 BCE; statue found 1864 CE, base 1887 CE | Acropolis Museum; Dickins 1912 (`gr-337`) |
-| Archaic temple | earliest known the 8th century BCE (Dreros, Samos, Thermos); first monumental c. 700 BCE (Isthmia); the Thermos temple c. 630 – 610 BCE; Isthmia burned c. 470 BCE | Princeton Encyclopedia; Townsend's review of Barletta (`gr-338`) |
+| Anavysos Kouros | c. 530 – 520 BCE; the link with the Kroisos base is an attribution, not proven; back in Greece 1937 CE | Perseus; Robinson, Stevens and Vanderpool 1949, 361–64 (`gr-336`) |
+| Moschophoros | c. 570 – 560 BCE; statue found 1864 CE, base 1887 CE (Perseus’s “three years later” is wrong) | Dickins 1912, 156; Perseus (`gr-337`) |
+| Archaic temple | Dreros early 8th century BCE, its bronzes c. 700 BCE; Samos c. 680 BCE; Corinth c. 680 BCE or the second quarter of the 7th century; Isthmia c. 690 – 650 BCE (not “c. 700”); Ephesus c. 660 – 640 BCE; Thermos, the temple of Apollo c. 630 BCE, the older hall (Megaron B) 11th century to c. 800 BCE and probably no temple | Morgan 2024; Papalexandrou; Sapirstein 2009; Gebhard and Hemans 1992; Voyatzis (`gr-338`) |
+| Doric order | first features late 7th century BCE (others: second half of the 7th century); fully formed c. 580 – 570 BCE; the wooden origin is Vitruvius’s theory, much doubted | Townsend’s review of Barletta; Wilson Jones 2002 (`gr-339`) |
 | Doric and Ionic orders | first Doric features late in the 7th century BCE; both orders settled c. 580 – 570 BCE (the Ionic temple at Yria on Naxos) | Townsend's review of Barletta; Barletta's review of Gruben (`gr-339`, `gr-340`) |
+| Ionic order | first confirmed in a temple at Yria on Naxos, c. 580 – 570 BCE; free-standing votive columns from the early 6th century BCE; three-banded architrave at Didyma c. 540 BCE; an Athenian version by 450 BCE | Townsend’s review of Barletta; Barletta’s review of Gruben; McGowan 1997 (`gr-340`) |
+| first ringed temple at Ephesus | second quarter of the 7th century BCE (c. 675 – 650) in one study, c. 660 – 640 in another: write c. 675 – 640; once dated to the 8th | Weißl 2002, 313–46; Morgan 2024, 159–61 (`gr-338`, `gr-341`) |
 | Temple of Zeus at Olympia, Parthenon | 470 – 456 BCE; 447 – 432 BCE (prose on `gr-341`; the Classical cards own them) | Perseus building records (`gr-341`) |
-| Heraion of Olympia | c. 600 BCE, built in one campaign (an older view c. 650 BCE, in prose) | Yalouris, Princeton Encyclopedia (`gr-342`) |
-| Temple of Artemis at Corfu | c. 580 BCE | Perseus; Cambridge cast gallery (`gr-343`) |
-| Siphnian Treasury | c. 530 – 525 BCE; the Samian raid 525 BCE | Delphi site; Odysseus; Herodotus 3.57–58 (`gr-344`) |
-| Treasuries at Delphi | the earliest (Corinth's) at the end of the 7th century BCE; the Athenian after 490 BCE (or the late 6th century BCE, disputed); the Theban after 371 BCE | Roux, Princeton Encyclopedia; Pausanias 10.11; Odysseus (`gr-345`) |
+| Archaic temple of Poseidon at Isthmia | 690 – 650 BCE, 7 × 18 columns as restored | Gebhard and Hemans 1992 (`gr-341`) |
+| Heraion of Olympia | built c. 600 BCE; columns very probably stone from the start; the wooden phase is a 19th-century theory | Sapirstein 2016, 565–601 (`gr-342`) |
+| Heraion of Olympia, first owner | possibly Zeus, Hera later; disputed | Childs, BMCR 2004.02.26 (`gr-342`) |
+| Temple of Artemis at Corfu | c. 580 BCE; pseudodipteral, 8 × 17 | Perseus building record after Dinsmoor (`gr-343`) |
+| roof of the temple at Mon Repos, Corfu | c. 610 BCE, with gorgoneia | Sapirstein 2012, 31–91 (`gr-343`) |
+| Siphnian Treasury | c. 530 – 525 BCE, from Herodotus 3.57–58; a 470s BCE date was argued in 1983 and rejected | Boardman 1984 (`gr-344`) |
+| first marble building at Delphi | the Cnidian treasury, c. 550 BCE, as far as known | Barringer 2025, 171–72 (`gr-344`) |
+| Theban Treasury at Delphi | after 371 BCE (Leuctra) | Pausanias 10.11 (`gr-345`) |
+| Corinthian treasury at Delphi | 7th century BCE; the first half of it in one table, the late 7th in another | Barringer 2025, Table 1; Yıldırımtürk and Kortanoğlu 2022 (`gr-345`) |
+| Athenian Treasury | c. 490 BCE or soon after (majority), late 6th century BCE (minority) | van Wijk 2024, 283n6 (`gr-345`) |
 | Pediment sculpture | the Hekatompedon gable c. 570 BCE; the Aegina gables c. 500 – 480 BCE | Acropolis Museum; Perseus (`gr-346`) |
 | Selinus metopes | small metopes c. 550 – 540 BCE; Temple C's c. 540 – 530 BCE | Barletta's review of Marconi (`gr-347`) |
 | Aeolic capital | the Old Smyrna temple of Athena c. 610 – 600 BCE; most of the group the second half of the 6th century BCE | Miles's review; des Courtils 2011 (`gr-348`) |
@@ -1668,16 +1677,16 @@ gr-332: 650; 625; 500; 490
 gr-333: 650; 630; 540; 490; 480
 gr-334: 560; 550; 500
 gr-335: 530; 525; 1886
-gr-336: 530; 520; 1932; 1937
+gr-336: 530; 520; 1937
 gr-337: 570; 560; 1864; 1887
-gr-338: 700; 630; 610
+gr-338: 690; 650; 680; 675; 640
 gr-339: 580; 570
 gr-340: 580; 570
-gr-341: 600; 6; 16; 447; 432; 8; 17
+gr-341: 675; 640; 600; 447; 432
 gr-342: 600
 gr-343: 580
 gr-344: 530; 525
-gr-345: 490; 371
+gr-345: 700; 600; 490; 371
 gr-346: 570; 500; 480
 gr-347: 550; 540; 530
 gr-348: 610; 600

@@ -729,6 +729,10 @@
     "gr-309": ["Ion"],
     "gr-312": ["Tholos_tomb"],
     "gr-323": ["Frieze"],
+    "gr-340": ["Oikos"],
+    "gr-343": ["Cat"],
+    "gr-344": ["Via_Sacra"],
+    "gr-345": ["Via_Sacra"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

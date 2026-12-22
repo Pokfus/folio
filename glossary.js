@@ -17138,12 +17138,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Archaic_smile": "c. 560 – 475 BCE",
 "Peplos_Kore": "c. 530 – 525 BCE",
 "Anavysos_Kouros": "c. 530 – 520 BCE",
-"Moschophoros": "c. 570 BCE",
-"Archaic_temple": "c. 775 – 480 BCE",
+"Moschophoros": "c. 570 – 560 BCE",
+"Archaic_temple": "c. 800 – 479 BCE",
 "Temple_of_Hera,_Olympia": "c. 600 BCE",
 "Temple_of_Artemis,_Corfu": "c. 580 BCE",
-"Siphnian_Treasury": "c. 550 - 500 BCE",
-"Treasuries_at_Delphi": "c. 700 - c. 350 BCE",
+"Siphnian_Treasury": "c. 530 – 525 BCE",
+"Treasuries_at_Delphi": "c. 700 – 350 BCE",
 "Aeolic_capital": "c. 550 – 500 BCE",
 "Ancient_Egypt": "c. 3100 – 30 BCE",
 "Emmer": "from c. 9700 BCE",
@@ -35822,7 +35822,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Indian_Reorganization_Act": ["Wheeler-Howard Act"],
 "American_Indian_Movement": ["AIM"],
 "Tribal_sovereignty": ["tribal self-government"],
-"Egyptian_sun_temple": ["Egyptian sun temples"]
+"Egyptian_sun_temple": ["Egyptian sun temples"],
+"Temple_of_Artemis,_Corfu": ["Temple of Artemis at Corfu","Temple of Artemis at Corcyra","Artemision of Corfu"],
+"Siphnian_Treasury": ["Treasury of the Siphnians","treasury of Siphnos"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
