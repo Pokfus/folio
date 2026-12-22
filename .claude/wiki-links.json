@@ -75850,11 +75850,12 @@
    "status": "ok"
   },
   "eg-366": {
-   "answer": "Peleset",
-   "title": "Peleset",
-   "url": "https://en.wikipedia.org/wiki/Peleset",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Sea Peoples",
+   "title": "Sea Peoples",
+   "url": "https://en.wikipedia.org/wiki/Sea_Peoples",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-367": {
    "answer": "Libu",
@@ -75955,11 +75956,12 @@
    "status": "ok"
   },
   "eg-371": {
-   "answer": "Alashiya",
-   "title": "Alashiya",
-   "url": "https://en.wikipedia.org/wiki/Alashiya",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Late Bronze Age collapse",
+   "title": "Late Bronze Age collapse",
+   "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-372": {
    "answer": "Beth Shean",

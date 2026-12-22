@@ -21679,8 +21679,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ramesses_VI": "c. 1143–1136 BCE",
 "Abbott_Papyrus": "c. 1126–1108 BCE",
 "Herihor": "fl. c. 1099–1069 BCE",
-"Story_of_Wenamun": "c. 1099–1069 BCE",
-"Tale_of_Two_Brothers": "before c. 1200 BCE",
+"Story_of_Wenamun": "set c. 1099–1069 BCE",
+"Tale_of_Two_Brothers": "c. 1200 BCE",
 "Mayer_Papyri": "c. 1099–1069 BCE",
 "Council_at_Fili": "1812",
 "Fire_of_Moscow_(1812)": "1812",
@@ -24433,7 +24433,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Statue_of_Ramesses_II": "c. 1279–1213 BCE",
 "Maathorneferure": "c. 1245 BCE",
 "Mortuary_Temple_of_Merneptah": "c. 1213–1203 BCE",
-"Merneptah_Stele": "carved c. 1208 BCE"
+"Merneptah_Stele": "carved c. 1208 BCE",
+"Deir_el-Medina_strikes": "c. 1156 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31431,16 +31432,16 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Royal_Tomb_of_Akhenaten": ["Amarna royal tomb"],
 "Smenkhkare": ["Smenkhkara","Ankhkheperure Smenkhkare"],
 "Neferneferuaten": ["Ankhkheperure Neferneferuaten","Nefernefruaten"],
-"Beit_She'an": ["Beth Shean","Beth-Shean","Bethshan","Beth Shan","Beth-shan","Scythopolis","Tel Beth-Shean"],
-"Abbott_Papyrus": ["Papyrus Abbott","Abbott papyrus"],
+"Beit_She'an": ["Beth Shean","Beth-Shean","Beit She’an","Beit Shean","Bethshan","Beth Shan","Beth-shan","Beisan","Scythopolis","Tel Beth-Shean","Tel Beth Shean"],
+"Abbott_Papyrus": ["Papyrus Abbott","Abbott papyrus","P. Abbott","Papyrus BM EA 10221","Abbott Dockets"],
 "Ramessesnakht": ["Ramesses-nakht","Ramessenakht","Ramsesnakht","Ramesesnakht","Rameses-nakht","Ramses-nakht"],
 "Herihor": ["Hrihor","Herhor","Heri-Hor"],
 "Story_of_Wenamun": ["Report of Wenamun","Wenamun","Voyage of Unamun","Wenamon","Unamun","Journey of Wenamun"],
 "Piankh": ["Paiankh","Payankh","Payonekh"],
 "Papyrus_Anastasi_I": ["Anastasi I","Pap. Anastasi I","Papyrus BM 10247"],
-"Tale_of_Two_Brothers": ["Tale of the Two Brothers","Story of the Two Brothers","Papyrus d'Orbiney","Papyrus D'Orbiney","Anpu and Bata"],
+"Tale_of_Two_Brothers": ["Tale of the Two Brothers","Story of the Two Brothers","Papyrus d’Orbiney","Papyrus D’Orbiney","Anpu and Bata"],
 "Meryre": ["Meryra","Merire","Meryre I"],
-"Mayer_Papyri": ["Papyrus Mayer A","Papyrus Mayer B","Mayer A","Mayer B","Mayer papyri"],
+"Mayer_Papyri": ["Papyrus Mayer A","Papyrus Mayer B","Mayer A","Mayer B","Mayer papyri","P. Mayer A","P. Mayer B"],
 "Papyrus_Harris_500": ["Harris 500","Harris Papyrus 500","Harris Papyrus No. 500"],
 "Late_Ramesside_Letters": ["Late Ramesside letters","LRL"],
 "Ostracon_BM_EA_5634": ["O. BM 5634","BM EA 5634","Ostracon BM 5634"],
@@ -35844,7 +35845,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "American_Indian_Movement": ["AIM"],
 "Tribal_sovereignty": ["tribal self-government"],
 "Egyptian_sun_temple": ["Egyptian sun temples"],
-"Mortuary_Temple_of_Merneptah": ["Temple of Merneptah","Merneptah’s temple","Temple of Merenptah","Mortuary Temple of Merenptah"]
+"Mortuary_Temple_of_Merneptah": ["Temple of Merneptah","Merneptah’s temple","Temple of Merenptah","Mortuary Temple of Merenptah"],
+"Harem_conspiracy": ["Harem plot against Ramesses III"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

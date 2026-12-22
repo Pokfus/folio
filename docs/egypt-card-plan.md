@@ -1048,12 +1048,12 @@ safe.
     eg-363  Setnakhte
     eg-364  Ramesses III
     eg-365  Medinet Habu
-    eg-366  Peleset
+    eg-366  Sea Peoples
     eg-367  Libu
     eg-368  Deir el-Medina strikes
     eg-369  Harem conspiracy
     eg-370  Ramesses VI
-    eg-371  Alashiya
+    eg-371  Late Bronze Age collapse
     eg-372  Beth Shean
     eg-373  Abbott Papyrus
     eg-374  Mayer Papyri
