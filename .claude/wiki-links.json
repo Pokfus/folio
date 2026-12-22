@@ -2,13 +2,13 @@
  "generated": "2026-12-21T23:25Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10508,
-  "redirect-broader": 973,
+  "ok": 10526,
+  "redirect-broader": 970,
   "redirect-variant": 564,
   "section-redirect": 207,
-  "none": 1214,
-  "disambig-resolved": 118,
-  "disambiguation": 134,
+  "none": 1207,
+  "disambig-resolved": 112,
+  "disambiguation": 132,
   "list-page": 5,
   "search-match": 11,
   "no-article": 8
@@ -21320,17 +21320,11 @@
   },
   "us-004": {
    "answer": "coastal migration route",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Peopling of the Americas",
-    "Coastal Georgia",
-    "Monarch butterfly migration",
-    "Recent African origin of modern humans",
-    "Migrants' African routes"
-   ]
+   "title": "Coastal migration (Americas)",
+   "url": "https://en.wikipedia.org/wiki/Coastal_migration_(Americas)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-005": {
    "answer": "Paleo-Indians",
@@ -21361,18 +21355,12 @@
    "status": "ok"
   },
   "us-009": {
-   "answer": "North American Archaic",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Midwestern United States",
-    "United States",
-    "Beer in the United States",
-    "North America",
-    "Archaic Dog Burials in the Midwest United States"
-   ]
+   "answer": "Archaic period",
+   "title": "Archaic period (North America)",
+   "url": "https://en.wikipedia.org/wiki/Archaic_period_(North_America)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-010": {
    "answer": "maize",
@@ -21468,11 +21456,11 @@
   },
   "us-021": {
    "answer": "Moundville",
-   "title": "Moundville, Alabama",
-   "url": "https://en.wikipedia.org/wiki/Moundville,_Alabama",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Moundville"
+   "title": "Moundville Archaeological Site",
+   "url": "https://en.wikipedia.org/wiki/Moundville_Archaeological_Site",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-022": {
    "answer": "Ancestral Puebloans",
@@ -21491,10 +21479,11 @@
   },
   "us-024": {
    "answer": "great house",
-   "title": "Great house",
-   "url": "https://en.wikipedia.org/wiki/Great_house",
-   "via": "answer",
-   "status": "ok"
+   "title": "Great house (pueblo)",
+   "url": "https://en.wikipedia.org/wiki/Great_house_(pueblo)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-025": {
    "answer": "Mesa Verde",
@@ -21527,11 +21516,11 @@
   },
   "us-028": {
    "answer": "Mogollon",
-   "title": "Mogollon, New Mexico",
-   "url": "https://en.wikipedia.org/wiki/Mogollon,_New_Mexico",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Mogollon"
+   "title": "Mogollon culture",
+   "url": "https://en.wikipedia.org/wiki/Mogollon_culture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-029": {
    "answer": "Pueblo peoples",
@@ -21555,12 +21544,12 @@
    ]
   },
   "us-031": {
-   "answer": "Northwest Coast",
+   "answer": "Northwest Coast peoples",
    "title": "Indigenous peoples of the Pacific Northwest Coast",
    "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Pacific_Northwest_Coast",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Northwest Coast"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-032": {
    "answer": "potlatch",
@@ -21570,11 +21559,12 @@
    "status": "ok"
   },
   "us-033": {
-   "answer": "California",
-   "title": "California",
-   "url": "https://en.wikipedia.org/wiki/California",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Indigenous peoples of California",
+   "title": "Indigenous peoples of California",
+   "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_of_California",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-034": {
    "answer": "Great Basin peoples",
@@ -21607,46 +21597,28 @@
    "status": "ok"
   },
   "us-038": {
-   "answer": "Algonquian",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Algonquin",
-   "suggestions": [
-    "Algonquian languages",
-    "Algonquian peoples",
-    "Algonquian language (disambiguation)",
-    "Virginia Algonquian (disambiguation)"
-   ]
+   "answer": "Algonquian peoples",
+   "title": "Algonquian peoples",
+   "url": "https://en.wikipedia.org/wiki/Algonquian_peoples",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-039": {
    "answer": "pre-contact population",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Pre-Columbian transoceanic contact theories",
-    "United States",
-    "Timeline of pre–United States history",
-    "Historical racial and ethnic demographics of the United States",
-    "Population history of the Indigenous peoples of the Americas"
-   ]
+   "title": "Population history of the Indigenous peoples of the Americas",
+   "url": "https://en.wikipedia.org/wiki/Population_history_of_the_Indigenous_peoples_of_the_Americas",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-040": {
-   "answer": "pre-contact America",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "United States",
-    "Pre-Columbian transoceanic contact theories",
-    "Timeline of pre–United States history",
-    "Pre-Columbian era",
-    "Korean Americans"
-   ]
+   "answer": "pre-Columbian era",
+   "title": "Pre-Columbian era",
+   "url": "https://en.wikipedia.org/wiki/Pre-Columbian_era",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-041": {
    "answer": "Columbian exchange",
@@ -21665,11 +21637,11 @@
   },
   "us-043": {
    "answer": "Great Dying",
-   "title": "Permian–Triassic extinction event",
-   "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Great Dying"
+   "title": "Native American disease and epidemics",
+   "url": "https://en.wikipedia.org/wiki/Native_American_disease_and_epidemics",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-044": {
    "answer": "smallpox",
@@ -21950,15 +21922,11 @@
   },
   "us-080": {
    "answer": "Five Tribes",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Five Tribes",
-   "suggestions": [
-    "Five Civilized Tribes",
-    "Five Tribes (board game)"
-   ]
+   "title": "Five Civilized Tribes",
+   "url": "https://en.wikipedia.org/wiki/Five_Civilized_Tribes",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-081": {
    "answer": "Indian Territory",
@@ -21996,18 +21964,12 @@
    "status": "ok"
   },
   "us-086": {
-   "answer": "end of treaty-making",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "List of the United States treaties",
-    "End of slavery in the United States",
-    "United States",
-    "Mutual Defense Treaty (United States–South Korea)",
-    "Antarctic Treaty System"
-   ]
+   "answer": "Indian Appropriations Act of 1871",
+   "title": "Indian Appropriations Act",
+   "url": "https://en.wikipedia.org/wiki/Indian_Appropriations_Act",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-087": {
    "answer": "Dawes Act",
@@ -22088,12 +22050,12 @@
    "status": "ok"
   },
   "us-097": {
-   "answer": "termination",
+   "answer": "Indian termination policy",
    "title": "Indian termination policy",
    "url": "https://en.wikipedia.org/wiki/Indian_termination_policy",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Termination"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-098": {
    "answer": "American Indian Movement",

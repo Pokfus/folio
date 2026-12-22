@@ -423,17 +423,24 @@ matters.
     us-030  The Athabaskan migration and the Diné and Apache
     us-031  The peoples of the Northwest Coast
     us-032  The potlatch
-    us-033  The peoples of California before contact
+    us-033  The Indigenous peoples of California
     us-034  The Great Basin peoples
     us-035  The Great Plains before the horse
     us-036  Haudenosaunee Confederacy
     us-037  The Great Law of Peace
-    us-038  The Algonquian peoples of the eastern woodlands
+    us-038  The Algonquian peoples
     us-039  Estimating the pre-contact population of North America
-    us-040  How pre-contact America is known
+    us-040  The pre-Columbian era
 
 **Twenty-nine decisions made while writing `us-001`–`us-100` (Sep 2026), recorded here because the
 lines above no longer describe them exactly.**
+
+**December 2026, the combined audit of `us-001`–`100`** (`docs/full-audits/us-001-100.md`) retitled five of these
+lines and put seven cards on their famous term: `us-009` *Archaic period*, `us-031` *Northwest Coast peoples*, `us-033`
+*Indigenous peoples of California*, `us-038` *Algonquian peoples*, `us-040` *pre-Columbian era*, `us-086` *Indian
+Appropriations Act of 1871*, `us-097` *Indian termination policy*. Where a note below says otherwise, this one wins: in
+this collection the linker opens *Archaic period* on the North American term (`GLOSS_REDIRECT_IN`), and `us-040` is an
+era with dates, no longer undatable.
 
 **`us-010` was renamed** from *The domestication of maize* to *Maize and its spread into North
 America*. The domestication itself is already carded at exactly that altitude in World History
@@ -695,7 +702,7 @@ pursuit of a policy of cultural assimilation that coincided with Indian territor
     us-083  The California genocide
     us-084  The Indian reservation
     us-085  The Indian agent
-    us-086  The end of treaty-making
+    us-086  The Indian Appropriations Act of 1871, which ended treaty-making
     us-087  Dawes Act
     us-088  Allotment
     us-089  The Indian boarding school
@@ -706,7 +713,7 @@ pursuit of a policy of cultural assimilation that coincided with Indian territor
     us-094  The Choctaw code talkers
     us-095  Indian Citizenship Act
     us-096  Indian Reorganization Act
-    us-097  Termination
+    us-097  The Indian termination policy
     us-098  American Indian Movement
     us-099  Wounded Knee Occupation
     us-100  Tribal sovereignty
