@@ -30483,17 +30483,11 @@
   },
   "rm-445": {
    "answer": "Rhandeia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Battle of Rhandeia",
-    "Treaty of Rhandeia",
-    "Roman–Parthian War of 58–63",
-    "Tiridates I of Armenia",
-    "Index of ancient Rome–related articles"
-   ]
+   "title": "Battle of Rhandeia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Rhandeia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-446": {
    "answer": "Great Fire of Rome",
@@ -30597,12 +30591,11 @@
   },
   "rm-459": {
    "answer": "First Battle of Bedriacum",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "First Battle of Bedriacum",
-   "target": "Battle of Bedriacum#First Battle of Bedriacum"
+   "title": "Battle of Bedriacum",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bedriacum",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-460": {
    "answer": "Vitellius",
@@ -30613,12 +30606,11 @@
   },
   "rm-461": {
    "answer": "Second Battle of Bedriacum",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Second Battle of Bedriacum",
-   "target": "Battle of Bedriacum#Second Battle of Bedriacum"
+   "title": "Battle of Bedriacum",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bedriacum",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-462": {
    "answer": "Titus Flavius Sabinus",
