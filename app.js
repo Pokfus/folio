@@ -734,9 +734,16 @@
     "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
     "rm-979": ["Romani_people"], "rm-987": ["Romani_people"], "rm-997": ["Hikeshi"], "rm-1000": ["Hispania"],
   };
+  /* …and World History's (2026-12-22, docs/full-audits/wh-101-200.md "Glossary links"): an ordinary word read as another collection's term
+     (bast fibres → the goddess Bastet, rebus → Libu, midway → the battle, grain steamers → Steamship, commoners → Korea's Sangmin) */
+  const GLOSS_OFF_CARD_WH = {
+    "wh-104": ["Battle_of_Midway"], "wh-130": ["Bronze_tripod_cauldron", "Steamship", "Taste"], "wh-136": ["Bastet"], "wh-140": ["Bastet"],
+    "wh-148": ["Sangmin"], "wh-162": ["German_World_War_II_fortresses"], "wh-163": ["Sangmin"], "wh-164": ["Bastet"],
+    "wh-169": ["Rashid", "Emirate"], "wh-173": ["Somatosensory_system"], "wh-174": ["Libu"], "wh-175": ["Libu"], "wh-179": ["Chōnin", "Sawonjeon"], "wh-184": ["Sawonjeon"],
+  };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const sh = (id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] ? (GLOSS_OFF_CARD[id] || []).concat(GLOSS_OFF_CARD_GR[id] || [], GLOSS_OFF_CARD_RM[id] || []) : GLOSS_OFF_CARD[id])) || [];
+    const sh = (id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_WH[id] ? (GLOSS_OFF_CARD[id] || []).concat(GLOSS_OFF_CARD_GR[id] || [], GLOSS_OFF_CARD_RM[id] || [], GLOSS_OFF_CARD_WH[id] || []) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
   function setGlossOff(id, key, off) {

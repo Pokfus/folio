@@ -194,7 +194,7 @@ Filled batch by batch, from the source each row names.
 | Eridu first settled | c. 6000 – 5000 BCE (the 6th millennium) | Quenet et al. 2025 (`wh-178`) |
 | Early Dynastic period | c. 2900 – 2334 BCE | `wh-179` |
 | Ur: first village / last dated tablets | c. 5500 BCE / c. 500 – 400 BCE | `wh-180` |
-| Royal Cemetery at Ur, royal tombs | c. 2600 – 2450 BCE (c. 2600 – 2500; Puabi c. 2450) | `wh-181` |
+| Royal Cemetery at Ur, royal tombs | c. 2600 – 2450 BCE (c. 2600 – 2500 by layers; Puabi c. 2450 in one account; one ox tooth, radiocarbon, c. 2580 – 2450) | Wencel 2018 (`wh-181`) |
 | Gilgamesh: probable reign / deified by | c. 2600 BCE / c. 2500 BCE | Kramer 1963 (`wh-182`) |
 | Epic of Gilgamesh: oldest copies / Standard version current | c. 1800 – 1500 BCE / c. 800 – 100 BCE | Robson (`wh-183`) |
 | Sargon of Akkad / Akkadian period | c. 2334 – 2279 BCE / c. 2350 – 2150 BCE | Louvre; Williams et al. 2026 (`wh-184`, `wh-185`) |
