@@ -16845,7 +16845,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Toumba_building": "c. 950 BCE",
 "Nichoria": "c. 1600 – 750 BCE",
 "Zagora": "10th century – c. 700 BCE",
-"Kerameikos": "from c. 1100 BCE",
+"Kerameikos": "cemetery from prehistoric times; public cemetery from c. 500 BCE",
 "Dipylon_Amphora": "c. 760 – 750 BCE",
 "Geometric_pottery": "c. 900 – 700 BCE",
 "Hero_cult": "from the 8th century BCE",

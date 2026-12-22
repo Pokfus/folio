@@ -699,6 +699,8 @@
     "gr-105": ["Heptastadion"],
     "gr-119": ["First_settlement_of_27_BCE"],
     "gr-120": ["Cast_iron"],
+    "gr-123": ["Via_Sacra"],
+    "gr-125": ["Black-figure_technique"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
