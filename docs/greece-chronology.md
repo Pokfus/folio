@@ -466,10 +466,18 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Theban Treasury at Delphi | after 371 BCE (Leuctra) | Pausanias 10.11 (`gr-345`) |
 | Corinthian treasury at Delphi | 7th century BCE; the first half of it in one table, the late 7th in another | Barringer 2025, Table 1; Yıldırımtürk and Kortanoğlu 2022 (`gr-345`) |
 | Athenian Treasury | c. 490 BCE or soon after (majority), late 6th century BCE (minority) | van Wijk 2024, 283n6 (`gr-345`) |
-| Pediment sculpture | the Hekatompedon gable c. 570 BCE; the Aegina gables c. 500 – 480 BCE | Acropolis Museum; Perseus (`gr-346`) |
-| Selinus metopes | small metopes c. 550 – 540 BCE; Temple C's c. 540 – 530 BCE | Barletta's review of Marconi (`gr-347`) |
-| Aeolic capital | the Old Smyrna temple of Athena c. 610 – 600 BCE; most of the group the second half of the 6th century BCE | Miles's review; des Courtils 2011 (`gr-348`) |
-| Lost-wax casting | no year: large hollow bronzes by the 6th century BCE | Gardner 1915; Grossman's review (`gr-349`) |
+| Hekatompedon gable, Acropolis | c. 570 BCE | Acropolis Museum (`gr-346`) |
+| Aegina, Aphaia pediments | date disputed, c. 500 – 470 BCE (traditional c. 510 – 480; one study puts all in the 470s) | Stewart, AJA 112 (2008), 593–97; Peixoto 2022, 13 (`gr-346`) |
+| Parthenon pediments | carved c. 438 – 432 BCE (quarrying from 439/8, finished by 433/2) | Palagia 2005, 230 (`gr-346`) |
+| Selinus metopes | c. 550 – 510 BCE (small metopes c. 550 – 540) | Barletta's review of Marconi (`gr-347`) |
+| Thermos, temple of Apollo | c. 630 – 610 BCE; painted clay panels, no triglyphs found | Perseus Digital Library; Wilson Jones 2002 (`gr-347`) |
+| Parthenon metopes | 447 – 438 BCE, 92 panels | Perseus Digital Library; Reed College (`gr-347`) |
+| Aeolic capitals | from c. 610 – 600 BCE (Old Smyrna), most c. 550 – 500 BCE | Miles 2006; des Courtils 2011; Türker 2023 (`gr-348`) |
+| Klopedi, temple B | end of the 6th century BCE, 8 by 17 columns | Türker 2023 (`gr-348`) |
+| Piraeus Apollo | date disputed, c. 530 – 480 BCE | Perseus Digital Library; Mattusch 2022, on Dafas (`gr-349`) |
+| Rhoecus and Theodorus | “first casters” only in legend; never say they invented lost-wax or hollow casting | Pausanias 8.14.8; Getty Guidelines 2025 (`gr-349`) |
+| Lyric, the word | lyrikos first attested 2nd century BCE, melikos 1st century BCE; the poets said melos | Budelmann 2009, 2–3 (`gr-350`) |
+| The nine lyric poets | c. 650 – 450 BCE, none Athenian | Nagy 2021 (`gr-350`) |
 | Lyric poetry | Terpander's Carneia victory 676 BCE; the Bacchylides papyrus reaches London 1896 CE | Smyth 1900; Kowerski's review (`gr-350`, `gr-356`) |
 | Elegy | first poets early in the 7th century BCE; Echembrotus at the first Pythian music contest 586 BCE | Hardie 1920; Nobili 2011 (`gr-351`) |
 | Iambus | the trimeter appears in the mid-7th century BCE; abuse its main sense from the mid-6th; Hipponax in the 60th Olympiad, 540 – 537 BCE | Hardie 1920; Lomiento's review; Pliny 36.4 (`gr-352`) |
@@ -1687,11 +1695,11 @@ gr-342: 600
 gr-343: 580
 gr-344: 530; 525
 gr-345: 700; 600; 490; 371
-gr-346: 570; 500; 480
-gr-347: 550; 540; 530
-gr-348: 610; 600
-gr-349: 600; 500
-gr-350: 676; 1896
+gr-346: 580; 500; 470; 438; 432
+gr-347: 630; 610; 550; 510; 447; 438
+gr-348: 610; 600; 550; 500
+gr-349: 4000; 550; 530; 480
+gr-350: 650; 450; 200; 100
 gr-351: 586
 gr-352: 540; 537
 gr-353: 648; 35; 1974

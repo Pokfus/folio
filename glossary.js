@@ -17144,7 +17144,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Temple_of_Artemis,_Corfu": "c. 580 BCE",
 "Siphnian_Treasury": "c. 530 – 525 BCE",
 "Treasuries_at_Delphi": "c. 700 – 350 BCE",
-"Aeolic_capital": "c. 550 – 500 BCE",
+"Aeolic_capital": "c. 610 – 500 BCE",
 "Ancient_Egypt": "c. 3100 – 30 BCE",
 "Emmer": "from c. 9700 BCE",
 "Naqada_culture": "c. 4000 – 3100 BCE",
