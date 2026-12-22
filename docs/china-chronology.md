@@ -591,17 +591,6 @@ only; ages, days and months left out), and are not rows of this table.
 
 | event | the collection says | source |
 |---|---|---|
-| the two-tax system introduced / superseded by the single whip | 780 CE / 1581 | `cnh-381` |
-| the Tibetan Empire / Wencheng sent / Chang'an taken / the sworn treaty | c. 618 – 842 CE / 641 CE / 763 CE / 821 – 822 CE | `cnh-384` |
-| the Uyghur Khaganate: founded / the capitals retaken / fell | 744 CE / 757 CE / 840 CE | `cnh-385` |
-| Nanzhao: traditional founding / recognised / beat the Tang / fell | 649 CE / 738 CE / 751 CE / 902 CE | `cnh-386` |
-| the Famen relic in the capital / the last procession / the crypt sealed | 819 CE / 873 CE / 874 CE | `cnh-387` |
-| the Huichang persecution: the decree / eased | 845 CE / 846 CE | `cnh-389` |
-| the Huang Chao rebellion / Chang'an held | 875 – 884 CE / 881 – 883 CE | `cnh-395` |
-| the Five Dynasties / the Ten Kingdoms | 907 – 960 CE / 902 – 979 CE | `cnh-397` |
-| the Later Liang / its founder killed | 907 – 923 CE / 912 CE | `cnh-398` |
-| the Later Tang / its founder killed | 923 – 936 CE / 926 CE | `cnh-399` |
-| the Sixteen Prefectures promised / handed over | 936 CE / 938 CE | the *Liao shi*; Theobald (`cnh-400`) |
 | the Disaster of Yongjia: Luoyang fell / Emperor Huai killed | 13 July 311 CE / 313 CE | de Crespigny 1991, 160; the *Jinshu* 5; Theobald (`cnh-301`) |
 | Emperor Min of Jin: born / reigned / surrendered / killed | 300 CE / 313 – 316 CE / December 316 / February 318 (often 317) | de Crespigny 1991, 160; Holmgren 1982, 87; the *Jinshu* 5 (`cnh-302`) |
 | the Sixteen Kingdoms / the Battle of Fei River / the north reunited | 304 – 439 CE / 383 CE / 439 CE | Cheng 2018, 1; Theobald; Holcombe 2019 (`cnh-303`) |
@@ -700,6 +689,27 @@ only; ages, days and months left out), and are not rows of this table.
 | Emperor Xuanzong | born 685; reigned 712 – 756; died 762 | Beauchamp 2009, 35; Twitchett 1979, 333 (`cnh-373`) |
 | Kaiyuan era | 713 – 741; registers of 726: 7,069,565 households, 41,419,712 people | Jiu Tang shu 8 (`cnh-374`) |
 | Yang Guifei | born 719 (usually given); guifei 745; killed at Mawei 756 | Beauchamp 2009, 35; Cao and Dong 2026, 21 (`cnh-375`) |
+| Nanzhao: united / broke with the Tang / beat the Tang / back to the Tang / held Annan / fell | 738 / 750 / 751 / 794 / 863 – 866 / 902 CE | Theobald; Evans 235; Lu 2025, 666–67 (`cnh-386`) |
+| the Famen relic: returned by the empress / Han Yu’s protest / refound / last procession / crypt sealed / crypt found | 662 / 819 / 871 / 873 / 874 CE / 1987 | Barrett 2001, 16; Humble; Wu 2025; Jiu Tang shu 19A; Tan 2021; Wang 1989, 127 (`cnh-387`) |
+| Xuanzang: born / left / returned / died | c. 602 (also c. 600, 596) / 629 (also 627) / 645 / 664 CE | Keyworth 2020, 259; Chen 2026; Sen 2006, 28–29 (`cnh-388`) |
+| the Huichang persecution: began / Manichaeans struck / height and edict / ended | 842 / 843 / 845 / 846 CE | McRae 2003, 104; Xiong 1988, 241; Jiu Tang shu 18A (`cnh-389`) |
+| regulated verse: Yongming roots / the poets credited | 483 – 493 CE / Shen Quanqi c. 656 – 715 and Song Zhiwen 656 – 712 CE; no year is given for the form itself | Wu 2022, 11, 40 (`cnh-390`) |
+| the two-tax system adopted; first collections above all revenue of the previous year | 780 CE | Theobald, “liangshuifa”; O’Byrne 1982, 256 (`cnh-381`) |
+| Yang Yan: born / chief minister / Liu Yan put to death / banished and ordered to die | 727 CE / 779–781 CE / 780 CE / late 781 CE (10th month) | O’Byrne 1982, 256–57; Old Book of Tang 118 (`cnh-382`) |
+| Liu Yan: born / first salt commissioner / eastern sector / put to death | 715 or 716 CE / 760 CE / 765–779 CE / 780 CE (7th month) | Chien 2004, 8–9; Hino 1963, 26–27; New Book of Tang 149 (`cnh-383`) |
+| Tibetan Empire: conventional span / Chang’an held / treaty oaths / pillar | c. 618–842 CE / 763 CE / 821 and 822 CE / 823 CE | Zou et al. 2024; Li 1956, 4–7 (`cnh-384`) |
+| Uyghur Khaganate: founded / helped retake the capitals / Manichaeism / destroyed | 744 CE / 757 and 762 CE / 762–763 CE / 840 CE | Theobald; Mackerras 2004, 94–97; Gezer 2026, 77 (`cnh-385`) |
+| Li Bai: birth, court, death | 701; Hanlin Academy 742–744; ordination 744; death 762 | Chen 2025; Qin 2026; Ha Jin 2019 (`cnh-391`) |
+| Du Fu: birth, court, death | 712; Reminder 757, Huazhou 758; leaves office 759; dies autumn–winter 770 | Hsieh 2025, chronology (`cnh-392`) |
+| Bai Juyi: birth, banishment, death | 772; examination 800; Jiangzhou 815; works in Japan 838; death 846 (Old Book of Tang: 847) | Renditions; Beauchamp 2009; Jiu Tang shu 166 (`cnh-393`) |
+| Han Yu: birth, relic protest, death | 768; jinshi 792; memorial 819; recall 820; death in the 12th month of 824 | Manley 1986 (`cnh-394`) |
+| Huang Chao rebellion | 875–884; Huang leads from 878; Guangzhou 879; Chang’an January 881 to spring 883; death summer 884 | Graff 2017; Chaffee 2018; Theobald 2017; Xiong 1988 (`cnh-395`) |
+| Zhu Wen: born / made governor at Bianzhou / emperor / killed at Luoyang | 852 / 883 / 907 / 912 CE | the <i>Xin Wudai shi</i> 1–2; Lorge 2017 (`cnh-396`) |
+| the eunuchs of Chang’an killed / Emperor Zhaozong moved and murdered | early 903 / 904 CE | the <i>Xin Wudai shi</i> 1; Lorge 2017 (`cnh-396`) |
+| the Five Dynasties / the Song founded / the Northern Han, last of the Ten Kingdoms, falls | 907 – 960 / 960 / 979 CE | Standen; Li, He and Ji 2024 (`cnh-397`) |
+| the Later Liang: founded / Weibo goes over to Jin / Kaifeng taken | 907 / 915 / 923 CE | Theobald; Tsang 1997, 44, 52 (`cnh-398`) |
+| the Later Tang: founded / Former Shu overrun / Li Cunxu killed / Li Siyuan’s reign / overthrown | 923 / 925 / 926 / 926 – 933 / 936 CE | Barenghi 2017, 6–12; Tsang 1997, 52–57 (`cnh-399`) |
+| the Sixteen Prefectures: promised / handed over / two retaken by the Later Zhou / Song attacks fail | 936 / 938 / 959 / 979 and 986 CE | Barenghi 2014, 168; the <i>Liao shi</i> 4; Tsang 1997; Chen 2026 (`cnh-400`) |
 
 ## Five Dynasties to the Yuan (the fifth hundred)
 
@@ -2050,4 +2060,23 @@ cnh-372: 690; 705
 cnh-373: 685; 712; 756; 713; 741; 762
 cnh-374: 713; 741; 726
 cnh-375: 719; 745; 756
+cnh-386: 738; 902
+cnh-387: 873; 874; 1987
+cnh-388: 602; 629; 645; 664
+cnh-389: 842; 845; 846
+cnh-381: 780
+cnh-382: 727; 780; 781
+cnh-383: 760; 780
+cnh-384: 618; 763; 842
+cnh-385: 744; 840
+cnh-391: 701; 742; 744; 762
+cnh-392: 712; 757; 758; 770
+cnh-393: 772; 815; 846
+cnh-394: 768; 819; 824
+cnh-395: 875; 879; 881; 883; 884
+cnh-396: 852; 907; 912
+cnh-397: 907; 960; 979
+cnh-398: 907; 912; 923
+cnh-399: 923; 926; 936
+cnh-400: 936; 938; 979; 986
 ```

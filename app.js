@@ -869,7 +869,9 @@
     "cnh-338": ["Classic_of_Filial_Piety"], "cnh-339": ["Emperor_Wu_of_Han", "Sawonjeon"], "cnh-345": ["Later_Liang_(Five_Dynasties)"],
     "cnh-350": ["Guo_Shoujing"], "cnh-352": ["Ming_Great_Wall"], "cnh-354": ["Desert"], "cnh-355": ["Cosmopolitan_distribution", "Great_power"],
     "cnh-363": ["Academy"], "cnh-365": ["Shiji", "Iron"], "cnh-366": ["Turkey", "Helü_of_Wu"], "cnh-369": ["Turkey"],
-    "cnh-372": ["Phoenix_(mythology)"], "cnh-374": ["Yao"], "cnh-377": ["Mount_Lu"], "cnh-380": ["Wu_wei"],
+    "cnh-372": ["Phoenix_(mythology)"], "cnh-374": ["Yao"], "cnh-377": ["Mount_Lu"], "cnh-380": ["Wu_wei"], "cnh-381": ["Landed_gentry_in_China"],
+    "cnh-382": ["Yuan_dynasty"], "cnh-385": ["Kyrgyzstan"], "cnh-391": ["Academy", "Civil_service_entrance_examination"], "cnh-393": ["Yuan_dynasty"],
+    "cnh-397": ["Eastern_Han", "Jingnan_campaign"], "cnh-398": ["Seogyeong"], "cnh-400": ["Namgyeong"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
