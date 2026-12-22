@@ -54379,12 +54379,11 @@
    "status": "ok"
   },
   "us-108": {
-   "answer": "encomendero",
+   "answer": "encomienda",
    "title": "Encomienda",
    "url": "https://en.wikipedia.org/wiki/Encomienda",
    "via": "answer",
-   "status": "redirect-broader",
-   "from": "Encomendero"
+   "status": "ok"
   },
   "us-109": {
    "answer": "Spanish missions in Florida",
