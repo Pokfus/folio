@@ -719,6 +719,8 @@
     "gr-201": ["Battle_of_Mycale"], "gr-203": ["Naxos"], "gr-204": ["Battle_of_Himera"], "gr-206": ["Gaia"], "gr-209": ["Battle_of_Thapsus"], "gr-210": ["Hippocrates"], "gr-213": ["Titus_Annius_Milo", "Stadion_(unit)"],
     "gr-227": ["Egypt"], "gr-229": ["Water", "Pisa"],
     "gr-259": ["Polycrates"],
+    "gr-262": ["Somatosensory_system"],
+    "gr-269": ["Guild"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

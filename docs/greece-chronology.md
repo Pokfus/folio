@@ -356,15 +356,16 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | delete the pins 1025 and 725: they date feasting at the sanctuary, not the festival | the sources of `gr-259` (`gr-259`) |  |
 | Mora | first recorded 403 BCE, perhaps created 418 – 403 BCE; Lechaeum 390 BCE; Leuctra 371 BCE; 12 lochoi in the 360s BCE | Kulesza 2022, 162–64; Christesen 2025, 201–2; Hawkins 2011 (`gr-256`) |
 | Menelaion | mansion c. 1450 – 1400 BCE; final ruin c. 1200 BCE; worship from c. 700 BCE; first stone shrine c. 630 BCE; present shrine mid-6th century BCE; offerings to the 3rd century BCE | Rutter, Lesson 20; Pavlides 2011, 36–42; Kulesza 2022, 12 (`gr-260`) |
-| Artemis Orthia | first temple c. 700 BCE at the earliest; rebuilt in the 6th century BCE; amphitheatre 3rd century CE | Kulesza 2022 (`gr-261`) |
-| Laconian black-figure | c. 580 – 530 BCE; peak c. 575 – 550 BCE | Pavlides's review; Bergeron (`gr-262`) |
-| Alcman | born 672 – 669 BCE in the Suda, a disputed date; active in the 7th century BCE | Suda On Line (`gr-263`) |
-| Spartan mirage | the term from 1933 | Doran's review of Thommen; Kulesza 2022 (`gr-264`) |
-| Peloponnesian League | took shape in the 6th century BCE; against Samos c. 525 BCE; decayed after Leuctra | Kulesza 2022 (`gr-265`) |
-| Chilon | c. 560 BCE | Hicks's Diogenes Laertius (`gr-266`) |
-| Cleomenes I | reigned c. 520 – 489 BCE; to Aegina 491 BCE | Papalas's review; Pausanias 3.4 (`gr-267`) |
-| Demaratus | Eleusis 506 BCE; with Xerxes 480 BCE | Domínguez's review; Herodotus (`gr-268`) |
-| Socles' speech | c. 504 BCE | DeVore's review (`gr-270`) |
+| Artemis Orthia | in use from the 10th century BCE; first temple c. 700 BCE at the earliest (c. 725 BCE on another dating); rebuilt 6th century BCE; theatre 3rd century CE | Kulesza 2022, 12; Braun and Engstrom 2022; Rosenberg 2015, n. 1 (`gr-261`) |
+| Laconian black-figure | c. 580 – 530 BCE; peak of the fine ware c. 575 – 550 BCE; Arkesilas cup c. 560 BCE | Pavlides 2011 (review); Bergeron; BnF (`gr-262`) |
+| Alcman | 7th century BCE; born 672 – 669 BCE in the Suda, disputed; a king he seems to name points to the last decades of the century | Suda On Line; Miller 2009, 6–15 (`gr-263`) |
+| Spartan mirage | the term from 1933; Sparta idealised 6th – 4th century BCE | David 2012, Doran 2015 (reviews); Kulesza 2022, 301 (`gr-264`) |
+| Peloponnesian League | took shape in the 6th century BCE; against Samos c. 525 BCE; first recorded congress c. 504 BCE; vote for war 432 BCE; fell apart in the 360s BCE | Kulesza 2022, 175–77, 181, 223, 284 (`gr-265`) |
+| Chilon | ephor c. 556/555 BCE (55th or 56th Olympiad); Hicks's c. 560 BCE is a floruit | Pavlides 2011, 102; Kulesza 2022, 463, ephor list after Richer (`gr-266`) |
+| Cleomenes I | reigned c. 520 – 489 BCE (Kulesza c. 521 – 490; Livius c. 520 – 488); Hippias expelled 510 BCE; Eleusis 506 BCE; Aristagoras refused 499 BCE; Sepeia c. 494 BCE; Demaratus deposed 491 BCE | Papalas; Kulesza 2022, 178–85; Lendering, Livius (`gr-267`) |
+| Demaratus | reigned c. 515 – 491 BCE; Eleusis 506 BCE; with Xerxes 480 BCE; descendants ruling Teuthrania and Halisarna 399 BCE | Kulesza 2022, 178–83; Schmitt 1994; Xenophon, Hellenica 3.1.6 (`gr-268`) |
+| Croesus's gift to Sparta (Thornax) | undated; before the fall of Sardis, 547 or 546 BCE | Thonemann 2016, 152 n. 1; Herodotus 1.69 (`gr-269`) |
+| Socles' speech | c. 504 BCE, the first recorded meeting of the Peloponnesian League | Kulesza 2022, 181; Buxton 2012, 560–61 (`gr-270`) |
 | Battle of the Fetters | c. 575 – 560 BCE (the reigns of Leon and Agasicles, in which Herodotus sets it) | Kulesza 2022 (`gr-271`) |
 | Battle of the Champions | c. 546 BCE (Herodotus's tie to Croesus's appeal); the replay clause 420 BCE | Bershadsky 2012; Thucydides 5.41, Franchi 2025 (`gr-272`). Kulesza gives 545 BCE, not used |
 | Battle of Sepeia | usually 494 BCE; c. 520 BCE by Pausanias's placing at the start of Cleomenes' reign | Kulesza 2022, Kierstead's review; Franchi 2025 (`gr-273`), confirming the Archaic Argos row above |
@@ -1569,12 +1570,11 @@ gr-259: 479; 421
 gr-260: 1450; 1400; 700
 gr-261: 700
 gr-262: 580; 530; 575; 550
-gr-263: 672; 669
-gr-265: 525; 371
-gr-266: 560
-gr-267: 520; 489; 491
-gr-268: 506; 480
-gr-269: 560; 546
+gr-265: 432; 360
+gr-266: 556
+gr-267: 520; 489; 510; 494
+gr-268: 515; 491; 506; 480
+gr-269: 547; 546
 gr-270: 504
 gr-271: 575; 560
 gr-272: 546

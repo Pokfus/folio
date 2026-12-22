@@ -24366,7 +24366,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sparta": "Empire 404 – 371 BCE<br>Lost independence 192 BCE",
 "Ephors": "Abolished 227 BCE<br>Restored 222 BCE",
 "Apella": "War vote 432 BCE",
-"Agiads_and_Eurypontids": "Two kings ended 207 – 192 BCE",
+"Agiads_and_Eurypontids": "Kingship abolished 207 – 192 BCE",
 "Gerousia": "In the Great Rhetra c. 650 BCE",
 "Agoge": "Relaunched after 227 BCE<br>Stopped 188 BCE",
 "Perioikoi": "Fought at Plataea 479 BCE<br>Coastal towns lost 195 BCE",
@@ -24375,7 +24375,16 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Iron_money": "Private coins banned 404 BCE<br>First silver coins early 3rd century BCE",
 "Hyacinthia": "Delayed Spartan army 479 BCE<br>In treaty with Athens 421 BCE",
 "Menelaion": "Worship began c. 700 BCE<br>Present shrine mid-6th century BCE",
-"Spartan_army": "Won at Plataea 479 BCE<br>Lost at Leuctra 371 BCE"
+"Spartan_army": "Won at Plataea 479 BCE<br>Lost at Leuctra 371 BCE",
+"Artemis_Orthia": "First temple c. 700 BCE<br>Theatre 3rd century CE",
+"Laconian_pottery": "Black-figure c. 580 – 530 BCE",
+"Alcman": "Active 7th century BCE",
+"Spartan_mirage": "Term coined 1933",
+"Peloponnesian_League": "Voted for war 432 BCE<br>Fell apart 360s BCE",
+"Chilon_of_Sparta": "Ephor c. 556/555 BCE",
+"Cleomenes_I": "Reigned c. 520 – 489 BCE",
+"Demaratus": "Reigned c. 515 – 491 BCE",
+"Socles": "Spoke at Sparta c. 504 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -37035,7 +37044,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Chilon_of_Sparta": ["person","history","greece","concept","archaic"],
 "Cleomenes_I": ["person","ruler","history","greece","warfare","archaic"],
 "Demaratus": ["person","ruler","history","greece","warfare","archaic"],
-"Thornax": ["place","mountain","geography","greece","religion","archaic"],
+"Thornax": ["place","geography","greece","religion","archaic"],
 "Socles": ["person","history","greece","concept","archaic"],
 "Battle_of_the_Fetters": ["event","battle","history","greece","warfare","archaic"],
 "Battle_of_the_Champions": ["event","battle","history","greece","warfare","archaic"],
