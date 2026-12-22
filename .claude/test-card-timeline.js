@@ -132,6 +132,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...switching it off hides the date boxes", sw.off.atHidden);
     check("...a period shows both boxes and marks a date that does not parse", sw.bad.toShown && sw.bad.invalid === "true", JSON.stringify(sw.bad));
     check("...and clears the mark once it does", sw.good.invalid === "false", JSON.stringify(sw.good));
+    await ad.waitForFunction(() => Object.keys(localStorage).some((k) => (localStorage.getItem(k) || "").includes("1920-01-10")), null, { timeout: 15000 }).catch(() => {});   // the editor stores 350 ms after the last key (queueAdminSave)
     await ad.goto(base + "#card/" + (sw.before.id || "ww2-004"), { waitUntil: "load" }); await ad.reload({ waitUntil: "load" }); await ad.waitForSelector(".tl .tl-it.self", { state: "attached", timeout: 60000 }).catch(() => {});   // the section is drawn once the card's lazy half is in
     const onCard = await ad.evaluate(() => { const li = document.querySelector(".tl .tl-it.self"); return li ? { period: li.classList.contains("period"), when: li.querySelector(".tl-w").textContent } : null; });
     check("...and the card page draws the edited period, from the stored delta", !!onCard && onCard.period && /28 June 1919 – 10 January 1920/.test(onCard.when), JSON.stringify(onCard));
