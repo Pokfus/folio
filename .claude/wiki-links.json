@@ -68371,17 +68371,11 @@
   },
   "eg-294": {
    "answer": "Tomb of Kheruef",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "List of Theban tombs",
-    "TT192",
-    "Akhenaten",
-    "Amenhotep III",
-    "TT407"
-   ]
+   "title": "TT192",
+   "url": "https://en.wikipedia.org/wiki/TT192",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-295": {
    "answer": "commemorative scarabs of Amenhotep III",
