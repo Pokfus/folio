@@ -17296,7 +17296,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mandate_of_Heaven": "c. 1046 – 771 BCE",
 "Chinese_characters": "from c. 1250 BCE",
 "Silk": "earliest evidence c. 8500 BP",
-"Jade": "worked from c. 6200 BCE",
+"Jade": "worked from c. 7200 BCE",
 "Yamnaya_culture": "c. 3300 – 2500 BCE",
 "Horse_domestication": "c. 3500 – 2200 BCE",
 "Chariot": "from c. 2000 BCE",
