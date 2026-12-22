@@ -81313,11 +81313,12 @@
    "status": "ok"
   },
   "eg-422": {
-   "answer": "Medical Ostraca of Deir el-Medina",
-   "title": "Medical Ostraca of Deir el-Medina",
-   "url": "https://en.wikipedia.org/wiki/Medical_Ostraca_of_Deir_el-Medina",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Deir el-Medina ostraca",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-423": {
    "answer": "Tomb of Kha and Merit",

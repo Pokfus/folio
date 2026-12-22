@@ -16539,7 +16539,8 @@ window.GLOSSARY = {
 "Indigenous_peoples_of_California": "",
 "Indian_Appropriations_Act_of_1871": "",
 "Egyptian_sun_temple": "",
-"Tombs_of_the_Nobles_(Luxor)": ""
+"Tombs_of_the_Nobles_(Luxor)": "",
+"Deir_el-Medina_ostraca": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24472,7 +24473,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Amduat": "c. 1504 – 945 BCE",
 "Book_of_Gates": "c. 1323 – 1069 BCE",
 "Book_of_Caverns": "c. 1213 – 600 BCE",
-"KV20": "c. 1504 – 1458 BCE"
+"KV20": "c. 1504 – 1458 BCE",
+"Sennedjem": "c. 1279–1213 BCE",
+"Deir_el-Medina_ostraca": "c. 1550–1069 BCE",
+"Medical_Ostraca_of_Deir_el-Medina": "c. 1550–1069 BCE",
+"Tomb_of_Kha_and_Merit": "c. 1427–1352 BCE",
+"Naunakhte": "c. 1147–1143 BCE",
+"Papyrus_Salt_124": "c. 1194–1188 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35886,7 +35893,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mortuary_Temple_of_Merneptah": ["Temple of Merneptah","Merneptah’s temple","Temple of Merenptah","Mortuary Temple of Merenptah"],
 "Harem_conspiracy": ["Harem plot against Ramesses III"],
 "Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"],
-"Tombs_of_the_Nobles_(Luxor)": ["Tombs of the Nobles","Theban Tombs","Valley of the Nobles","Private tombs of Thebes"]
+"Tombs_of_the_Nobles_(Luxor)": ["Tombs of the Nobles","Theban Tombs","Valley of the Nobles","Private tombs of Thebes"],
+"Deir_el-Medina_ostraca": ["Ostraca of Deir el-Medina","Deir el-Medineh ostraca"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52787,7 +52795,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Indigenous_peoples_of_California": ["people","north america","history"],
 "Indian_Appropriations_Act_of_1871": ["event","history","north america","law"],
 "Egyptian_sun_temple": ["architecture","history","religion","egypt","old kingdom"],
-"Tombs_of_the_Nobles_(Luxor)": ["place","history","art","egypt","thebes","new kingdom"]
+"Tombs_of_the_Nobles_(Luxor)": ["place","history","art","egypt","thebes","new kingdom"],
+"Deir_el-Medina_ostraca": ["text","history","society","egypt","deir el-medina","new kingdom"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
