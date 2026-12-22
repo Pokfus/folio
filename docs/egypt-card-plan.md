@@ -145,6 +145,13 @@ Two answer terms collided between batches before import and were moved: Wawat st
 `Naqada_culture` gave up its bare `Naqada`, `Amratian` and `Gerzean` aliases in the same commit, to the
 new `Naqada` (the site), `Naqada_I` and `Naqada_II` terms.
 
+**Put back to the line's plain term in December 2026** (`docs/full-audits/eg-201-300.md`), so the notes below
+are history for these 15: `eg-211` Punt, `eg-213` Abydos, `eg-226` Hyksos, `eg-232` chariot, `eg-233` composite
+bow, `eg-251` New Kingdom, `eg-258` Hatshepsut, `eg-265` Thutmose III, `eg-268` Canaan, `eg-280` Babylonia,
+`eg-281` Amarna letters, `eg-282` Mitanni, `eg-283` Hittites, `eg-284` Keftiu, `eg-296` Akhenaten. The terms they
+gave up (Henenu, Khyan, Ahhotep I, the Speos Artemidos, Rib-Hadda, Tushratta, KV55 and the rest) stay in the glossary
+and are free for a later card. `eg-888` and `eg-821` keep Mersa Gawasis and Gilukhipa.
+
 **`eg-201`–`eg-300` (written together, in ten parallel batches) retitled 66 lines**, and the list below
 shows the term each card answers. The same kinds again:
 
@@ -872,9 +879,9 @@ safe.
     eg-208  Sebek-khu Stele
     eg-209  Execration texts
     eg-210  Royal necropolis of Byblos
-    eg-211  Henenu
+    eg-211  Punt
     eg-212  Serabit el-Khadim
-    eg-213  Wah-Sut
+    eg-213  Abydos
     eg-214  Heliopolis
     eg-215  Ikhernofret
     eg-216  Mysteries of Osiris
@@ -890,14 +897,14 @@ safe.
     eg-223  Fourteenth Dynasty of Egypt
     eg-224  Avaris
     eg-225  Tell el-Maskhuta
-    eg-226  Khyan
+    eg-226  Hyksos
     eg-227  Against Apion
     eg-228  Fifteenth Dynasty of Egypt
     eg-229  Apepi
     eg-230  Salitis
     eg-231  Tell el-Yahudiyeh Ware
-    eg-232  Egyptian chariot
-    eg-233  Recurve bow
+    eg-232  Chariot
+    eg-233  Composite bow
     eg-234  Khopesh
     eg-235  Sixteenth Dynasty of Egypt
     eg-236  Seventeenth Dynasty of Egypt
@@ -920,24 +927,24 @@ safe.
 
 ### The early Eighteenth Dynasty — `eg-early-18th`
 
-    eg-251  Ahhotep I
+    eg-251  New Kingdom
     eg-252  Eighteenth Dynasty of Egypt
     eg-253  Ahmose-Nefertari
     eg-254  Amenhotep I
     eg-255  Thutmose I
     eg-256  Autobiography of Ahmose Pen-Nekhebet
     eg-257  Thutmose II
-    eg-258  Speos Artemidos
+    eg-258  Hatshepsut
     eg-259  Chapelle Rouge
     eg-260  Mortuary Temple of Hatshepsut
     eg-261  Myrrh
     eg-262  Senenmut
     eg-263  Obelisk ship
     eg-264  Seated Statue of Hatshepsut
-    eg-265  Festival Hall of Thutmose III
+    eg-265  Thutmose III
     eg-266  Battle of Megiddo
     eg-267  The Annals of Thutmose III
-    eg-268  Retjenu
+    eg-268  Canaan
     eg-269  Djehuty
     eg-270  Kurgus
     eg-271  Viceroy of Kush
@@ -949,11 +956,11 @@ safe.
     eg-277  Colossi of Memnon
     eg-278  Tiye
     eg-279  Amenhotep, son of Hapu
-    eg-280  Kadashman-Enlil I
-    eg-281  Rib-Hadda
-    eg-282  Tushratta
-    eg-283  Suppiluliuma I
-    eg-284  Menkheperraseneb I
+    eg-280  Babylonia
+    eg-281  Amarna letters
+    eg-282  Mitanni
+    eg-283  Hittites
+    eg-284  Keftiu
     eg-285  Burna-Buriash II
     eg-286  Yuya
     eg-287  Amenemhab
@@ -968,7 +975,7 @@ safe.
 
 ### Akhenaten and Amarna — `eg-amarna`
 
-    eg-296  KV55
+    eg-296  Akhenaten
     eg-297  Tomb of Ramose
     eg-298  Aten
     eg-299  Atenism
