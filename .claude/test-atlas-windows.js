@@ -225,6 +225,10 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
       await windowReady(page); await windowSettled(page).catch(() => {});
       await page.waitForTimeout(500);
       const info = await page.evaluate(() => { const hub = AtlasEmbed.hub(); const rv = hub.ctl.palette().river, l = hub.last; return { bias: hub.ctl.view.riverLevelBias, river: rv.map((v) => Math.round(v * 255)), level: l && l.level, kmpp: l && l.kmpp, stats: hub.ctl.renderer.stats ? hub.ctl.renderer.stats().riverSegments : null }; });
+      /* CHANGED 2026-12-22: the Tiber's window frames the Tiber alone (its `frame` 10.6–14° E, 5a8206a9, 2026-12-18, and the just-fitting view of 2026-12-10), and in that frame the
+         only OTHER river the data holds is the Ofanto's mouth (~22 px; the Tiber itself is under the card's gold): the count is taken after three presses of "−", over Italy, where the
+         rivers it was written for are in view again. The level and the bias are read at the opening view, as before. */
+      if (id === "rm-003") { for (let k = 0; k < 3; k++) await page.click('.map-card [data-mc="out"]'); await page.waitForTimeout(700); await windowSettled(page).catch(() => {}); await page.waitForTimeout(500); }
       const n = await count(page, ".map-card .mc-canvas", `Math.abs(r - ${info.river[0]}) < 26 && Math.abs(g - ${info.river[1]}) < 26 && Math.abs(b - ${info.river[2]}) < 26 && a > 200`);
       check(what + " draws rivers (pixels in the engine's river colour; Texas at the Atlas's own density for its zoom: 719 px, against 3,077 one level finer)", n > (id === "geo-002" ? 400 : id === "wh-064" ? 60 : 150),   /* wh-064: since 2026-12-04 (b6d40f9a, an area shaded by its own outline) the window frames Lake Toba itself at ~0.74 km/px, where one river, the Asahan, is in view (~90 px); it was framed round a dot, far wider, when 150 was set */ JSON.stringify({ px: n, level: info.level, kmpp: info.kmpp && +info.kmpp.toFixed(2), riverSegmentsDrawn: info.stats }));
       check("...from the engine's water file, fetched after the land (water.bin was requested)", requests.slice(reqs0).some((u) => /water\.bin/.test(u)));
@@ -376,24 +380,37 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
     sect("8) the collection's other places: red where studied, none where not, the home city always");
     const rec = (n) => n;
     const studied = ["gr-001", "gr-004", "gr-008", "gr-011", "gr-012", "gr-013", "gr-042", "gr-049", "gr-058", "gr-067", "gr-069", "gr-163", "gr-164", "gr-189", "gr-119"];
+    const toCollection = async (page, sel) => { await page.click(sel + " .mc-scope [data-scope=col]"); await windowSettled(page, sel); await page.waitForTimeout(800); };
     const redOf = (page, id) => count(page, ".map-card.map-loc .mc-canvas", "r > 150 && r - g > 60 && r - b > 60");
     {   // a reader who has studied fourteen Greek cards, on the Cyclades
       const { ctx, page } = await newPage(browser, { viewport: { width: 1200, height: 1000 }, studied });
       await page.goto(url("#card/gr-002"), { waitUntil: "load" }); await page.reload({ waitUntil: "load" });
       await windowReady(page, ".map-card.map-loc"); await windowSettled(page, ".map-card.map-loc"); await page.waitForTimeout(600);
+      /* CHANGED 2026-12-22: a window opens on "Card", the card's own places alone (the scope switch, 2026-12-13, Card always the default since 2026-12-15, on request; docs/atlas-v2-card-windows.md):
+       the collection's places are the "Collection" button's, so the suite presses it, as a reader does */
+      const before = await page.evaluate(() => document.querySelector(".map-card.map-loc")._folioMap.boxes().marks.length);
+      await toCollection(page, ".map-card.map-loc");
+      const after = await page.evaluate(() => document.querySelector(".map-card.map-loc")._folioMap.boxes().marks.length);
+      check("the window opens on the card's own place, and Collection adds the studied ones", after >= before + 5, before + " marks → " + after);
       const red = await redOf(page), ink = await count(page, ".map-card.map-loc .mc-canvas", "r < 90 && g < 90 && b < 90 && a > 200"), gold = await count(page, ".map-card.map-loc .mc-canvas", "r > 200 && g > 180 && r - b > 30");
       check("the collection's other studied places are on the map, in red", red > 60, "red px " + red);
       check("...with the card's own place still marked in the answer's gold", gold > 30, "gold/tint px " + gold);
       check("...and named, not left as bare dots", ink > 250, "ink px " + ink);
       await ctx.close();
     }
-    {   // a reader who has studied nothing, on the Apennines: no earned place, but Rome as a small red square
+    {   // a reader who has studied nothing: no earned place, but Rome as a small red square
+      /* CHANGED 2026-12-22: read on Etruria (rm-023), a Roman card with no further places of its own. The Apennines (rm-002) now carry seven in `locator.also` (Rome, Cannae, Amatrice …, the
+     "places in the chain's history" its legend names), red dots that are the card's own and no earned place; there it is asserted that nothing but those is named. Read under Card AND
+     under Collection, which is where an earned place would be (the scope switch, 2026-12-13) (test-card-locator.js asserts the Apennines' own names). */
       const { ctx, page } = await newPage(browser, { viewport: { width: 1200, height: 1000 } });
-      await page.goto(url("#card/rm-002"), { waitUntil: "load" }); await page.reload({ waitUntil: "load" });
+      await page.goto(url("#card/rm-023"), { waitUntil: "load" }); await page.reload({ waitUntil: "load" });
       await windowReady(page, ".map-card.map-loc"); await windowSettled(page, ".map-card.map-loc"); await page.waitForTimeout(600);
+      for (const scope of ["Card", "Collection"]) {
+      if (scope === "Collection") await toCollection(page, ".map-card.map-loc");
       const r = await page.evaluate(() => { const cv = document.querySelector(".map-card.map-loc .mc-canvas"), d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data; let n = 0, x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; for (let i = 0; i < d.length; i += 4) { const R = d[i], G = d[i + 1], B = d[i + 2]; if (R > 150 && R - G > 60 && R - B > 60) { n++; const p = i / 4, x = p % cv.width, y = (p / cv.width) | 0; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } } return { n, w: x1 - x0, h: y1 - y0, dpr: cv.width / cv.getBoundingClientRect().width }; });
-      check("a reader who has studied nothing sees none of the collection's EARNED places (the only red is one compact mark)", r.w < 16 * r.dpr && r.h < 16 * r.dpr, JSON.stringify(r));
-      check("...but the collection's home city is always on the map, as a square", r.n > 30 && r.n < 130, JSON.stringify(r));
+      check(scope + ": a reader who has studied nothing sees none of the collection's EARNED places (the only red is one compact mark)", r.w < 16 * r.dpr && r.h < 16 * r.dpr, JSON.stringify(r));
+      check(scope + ": ...but the collection's home city is always on the map, as a square", r.n > 30 && r.n < 130, JSON.stringify(r));
+      }
       await ctx.close();
     }
   }
@@ -405,6 +422,9 @@ const count = (page, sel, fnSrc, box) => page.evaluate(([s, src, b]) => { const 
       const { ctx, page } = await newPage(browser, { viewport: { width: 1200, height: 1000 }, studied });
       await page.goto(url("#card/" + id), { waitUntil: "load" }); await page.reload({ waitUntil: "load" });
       await windowReady(page); await windowSettled(page); await page.waitForTimeout(600);
+      const card = await page.evaluate(() => document.querySelector(".map-card")._folioMap.boxes());   // the window opens on Card (2026-12-15): no sibling until Collection is pressed (CHANGED 2026-12-22)
+      check(id + ": the window opens on Card, naming no sibling", card.names.filter((q) => !q.own).length === 0 && card.marks.length === 0, JSON.stringify(card.names.map((q) => q.text)));
+      await page.click(".map-card .mc-scope [data-scope=col]"); await windowSettled(page); await page.waitForTimeout(800);
       const b = await page.evaluate(() => document.querySelector(".map-card")._folioMap.boxes());
       await ctx.close();
       return { names: b.names.filter((q) => !q.own).map((q) => q.text), marks: b.marks.length, dropped: b.dropped };   // the card's own name (the route shows the answer) is not a sibling
