@@ -30769,7 +30769,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "North_Carolina_v._Mann": ["State v. Mann","State v. John Mann"],
 "Slave_patrol": ["slave patrols","patrollers","patterollers"],
 "Proslavery_thought": ["proslavery","proslavery argument","positive good"],
-"Slave_schedule": ["slave schedules","Schedule 2, Slave Inhabitants"],
+"Slave_schedule": ["slave schedules","\"Schedule 2, Slave Inhabitants\""],
 "WPA_Slave_Narrative_Collection": ["Slave Narrative Collection","WPA slave narratives","Born in Slavery"],
 "Sick_house": ["sick house","slave hospital","plantation hospital"],
 "Flagellation": ["whipping","flogging"],
