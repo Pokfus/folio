@@ -697,13 +697,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Siege of Syracuse | 414 – 413 BCE; the night attack on Epipolae 413 BCE; Dionysius' walls 402 – 397 BCE | Thucydides 6–7; Diodorus 13; Princeton Encyclopedia (`gr-556`) |
 | Gylippus | in Sicily 414 – 413 BCE; his theft of Lysander's silver after Aegospotami (no year: 405/404 BCE in Diodorus, after the fall of Athens in Plutarch) | Thucydides 6–7; Kulesza 2022; Diodorus 13.106 (`gr-557`) |
 | Battle of the Great Harbour | 413 BCE | Thucydides 7.59–71; Diodorus 13 (`gr-558`) |
-| Demosthenes the general | first named in command 426 BCE; Pylos 425 BCE; Megara and Delium 424 BCE; to Sicily and put to death 413 BCE | Thucydides; Lendering, Livius (`gr-559`) |
-| Assinarus | the army destroyed 413 BCE; the Asinaria kept on 27 Carneius | Thucydides 7.78–87; Plutarch, *Nicias* 28 (`gr-560`) |
+| Demosthenes the general | birth unknown; first named in command 426 BCE (Aetolia, then Olpae and Idomene that winter); Pylos and Sphacteria 425 BCE; to Sicily and put to death 413 BCE (Timaeus: suicide) | Thucydides 3.91–114, 4.3–40, 7.42–86; Plutarch, *Nicias* 28; Brun 1994 (`gr-559`) |
+| Slaughter at the Assinarus | 413 BCE, late summer; Plutarch’s day is the 26th of Carneius, not the 27th, and is not turned into a modern date | Thucydides 7.84–85; Plutarch, *Nicias* 28 (`gr-560`) |
 | Decelean War | 413–404 BCE; Decelea fortified in spring 413; revolts of Chios and Miletus 412; the Four Hundred 411; Cyzicus 410; Arginusae 406; Aegospotami 405; surrender in spring 404 (no exact day); dates of 410–406 disputed | Thucydides 7.19, 8; Xenophon, Hellenica 1–2; Kulesza 2022; Behrwald 1999 (`gr-561`) |
 | Epiteichismos | no date of its own; Atalante 431 BCE; Pylos 425; Decelea spring 413; the speeches set in 432 may reflect later events | Thucydides 1.122, 1.142, 4.3–41, 7.19; Westlake 1983; de Wet 1969 (`gr-562`) |
-| Amorges | took Iasus 413 BCE; captured 412 BCE (winter 412/411 BCE in Lendering's order); Pissuthnes' fall about 415 BCE (about 413 BCE in Schmitt) | Thucydides 8.28; Lendering, Livius; Shahbazi, Iranica (`gr-563`) |
-| Tissaphernes | satrap at Sardis from about 413 BCE; the first treaty with Sparta 412 BCE; Cunaxa 401 BCE; executed 395 BCE | Schmitt, Iranica; Thucydides 8.18 (`gr-564`) |
-| Pharnabazus | satrap at Dascylium from at least 413 BCE to 388/387 BCE; Cnidus 394 BCE | Weiskopf, Iranica; Xenophon (`gr-565`) |
+| Amorges | in revolt by winter 413/412 BCE; taken at Iasus in late summer 412 BCE; date of the seizure of Iasus and date of death both unknown | Thucydides 8.5, 8.28 (`gr-563`) |
+| Tissaphernes | satrap at Sardis c. 413 BCE; three treaties with Sparta 412–411 BCE; Cyrus takes over the west 408/407 BCE (sources differ); Cunaxa 401 BCE; beheaded at Colossae 395 BCE | Thucydides 8.5–58; Xenophon, *Hellenica* 3.4.25; Diodorus 14.26, 14.80; Nudell 2023 (`gr-564`) |
+| Pharnabazus | satrap at Dascylium by winter 413/412 BCE, to about 388 BCE (dates of the office approximate); Cnidus 394 BCE; raid on Laconia and Cythera 393 BCE; failed invasion of Egypt 373 BCE; birth and death unknown | Thucydides 8.6; Xenophon, *Hellenica* 1.1, 4.1; Rop 2019; Matijašić 2026 (`gr-565`) |
 | Lichas; the treaties with Persia | his Olympic victory 420 BCE; the 3 treaties 412 – 411 BCE; his rebuke of Miletus 411 BCE | Thucydides 5.50, 8.18, 8.37, 8.58, 8.84 (`gr-566`) |
 | Colonus; the Four Hundred; the Five Thousand | the assembly at Colonus 411 BCE; the Four Hundred ruled about 4 months of 411 BCE, deposed in September; the Five Thousand from September 411 BCE to June 410 BCE | Thucydides 8.67–97; *Constitution of the Athenians* 29–34; Kulesza 2022 (`gr-567` – `gr-569`) |
 | Fleet at Samos; Cynossema; Cyzicus | the fleet defied the city 411 BCE; Cynossema 411 BCE; Cyzicus 410 BCE | Thucydides 8.73–106; Xenophon, *Hellenica* 1.1 (`gr-570` – `gr-572`) |
@@ -1950,7 +1950,7 @@ gr-561: 413; 412; 405
 gr-562: 425; 413
 gr-563: 413; 412
 gr-564: 413; 412; 401; 395
-gr-565: 413; 387; 394
+gr-565: 413; 394; 373
 gr-566: 420; 411
 gr-567: 411
 gr-568: 411

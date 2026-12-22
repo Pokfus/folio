@@ -22403,18 +22403,11 @@
   },
   "gr-565": {
    "answer": "Pharnabazus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Pharnabazus",
-   "suggestions": [
-    "Pharnabazus I",
-    "Pharnabazus II",
-    "Pharnabazus III",
-    "Pharnabazus I of Iberia",
-    "Pharnabazus II of Iberia"
-   ]
+   "title": "Pharnabazus II",
+   "url": "https://en.wikipedia.org/wiki/Pharnabazus_II",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-566": {
    "answer": "Lichas",

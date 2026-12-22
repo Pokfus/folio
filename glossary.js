@@ -18069,7 +18069,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Five_Thousand": "411 – 410 BCE",
 "Four_Hundred": "411 BCE",
 "Pharnabazus": "fl. 413 – 373 BCE",
-"Tissaphernes": "d. c. 395 BCE",
+"Tissaphernes": "d. 395 BCE",
 "Battle_of_Aegospotami": "405 BCE",
 "Battle_of_Arginusae": "406 BCE",
 "Battle_of_Cynossema": "411 BCE",
