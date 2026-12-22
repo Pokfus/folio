@@ -12416,7 +12416,7 @@ body[data-theme="spark"]{
   --shadow-lg:0 10px 38px #23175322;
   --mint:#53EE96; --leaf:#067451; --fern:#07533F; --meadow:#DFF9EA;
   --honey:#FFF2CF; --honey-ink:#963C0D; --lilac:#F1E8FF; --iris:#6832C1;
-  --ice:#E0F2FF; --ocean:#0D519E;
+  --ice:#E0F2FF; --ocean:#0D519E; --data-blue:#C9EDFD;
   background-image:radial-gradient(#2163D50F 1px, transparent 1px);
   background-size:21px 21px;
   scrollbar-color:var(--spark-edge) var(--paper);
@@ -13262,6 +13262,17 @@ body[data-theme="spark"] .study-card .answer{
 }
 body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
 body[data-theme="spark"] .study-card .ans-side{background:#00000014;}
+body[data-theme="spark"]:not(.night) .study-card .ans-side{background:var(--data-blue);}
+/* The panel shares the 16px corners of the answer box behind it. */
+body[data-theme="spark"] .study-card .ans-side{border-radius:0 16px 16px 0;}
+@media(max-width:640px){ body[data-theme="spark"] .study-card .ans-side{border-radius:0 0 16px 16px;} }
+/* "Up for review" and "Learned" share the bright green of Reveal answer and Good. By day the count's
+   figure keeps the deep green, as bright green text cannot be read on white; so do all of them in
+   high contrast by day. */
+body[data-theme="spark"]:is(.night,:not(.hc)) .cnt.due::before,
+body[data-theme="spark"]:is(.night,:not(.hc)) .crit-row.done .crit-pip{background:var(--mint); border-color:var(--mint);}
+body[data-theme="spark"].night .cnt.due{color:var(--mint);}
+body[data-theme="spark"]:is(.night,:not(.hc)) .study-card .q-dot.q-review{--qd:var(--mint); background:var(--qd); color:#103C32;}
 body[data-theme="spark"] .study-card .card-quote{
   background:linear-gradient(to left,var(--ice),transparent); border-inline-start-color:var(--ocean);
 }
