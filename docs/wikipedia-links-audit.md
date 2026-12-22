@@ -26,17 +26,17 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10527 | the title is the article |
-| `redirect-variant` | 564 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10537 | the title is the article |
+| `redirect-variant` | 563 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 971 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 130 | only a disambiguation page; no link could be chosen |
-| `none` | 1207 | nothing matched; no link |
+| `none` | 1198 | nothing matched; no link |
 
-**12192 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12201 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
@@ -826,7 +826,6 @@ The answer redirects to an article with another name. Most are the same subject 
 - `us-034` **Great Basin peoples** → [Indigenous peoples of the Great Basin](https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Great_Basin) (from `Great Basin peoples`)
 - `us-036` **Haudenosaunee Confederacy** → [Haudenosaunee](https://en.wikipedia.org/wiki/Haudenosaunee) (from `Haudenosaunee Confederacy`)
 - `us-042` **virgin soil epidemic** → [Virgin-soil epidemic](https://en.wikipedia.org/wiki/Virgin-soil_epidemic) (from `Virgin soil epidemic`)
-- `us-043` **Great Dying** → [Permian–Triassic extinction event](https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event) (from `Great Dying`)
 - `us-061` **Metacom** → [Metacomet](https://en.wikipedia.org/wiki/Metacomet) (from `Metacom`)
 - `us-062` **Indian slave trade** → [Slavery among Native Americans in the United States](https://en.wikipedia.org/wiki/Slavery_among_Native_Americans_in_the_United_States) (from `Indian slave trade`)
 - `us-108` **encomendero** → [Encomienda](https://en.wikipedia.org/wiki/Encomienda) (from `Encomendero`)
@@ -1025,7 +1024,6 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `bio-035` **buffer** → [Buffer solution](https://en.wikipedia.org/wiki/Buffer_solution) (via the disambiguation page `Buffer`)
 - `bio-112` **nucleus** → [Cell nucleus](https://en.wikipedia.org/wiki/Cell_nucleus) (via the disambiguation page `Nucleus`)
 - `bio-135` **compartmentalisation** → [Cellular compartment](https://en.wikipedia.org/wiki/Cellular_compartment) (via the disambiguation page `Compartmentalization`)
-- `cnh-011` **Shun** → [Shun dynasty](https://en.wikipedia.org/wiki/Shun_dynasty) (via the disambiguation page `Shun`)
 - `cnh-113` **King Wen** → [King Wen of Zhou](https://en.wikipedia.org/wiki/King_Wen_of_Zhou) (via the disambiguation page `King Wen`)
 - `cnh-114` **King Wu** → [King Wu of Zhou](https://en.wikipedia.org/wiki/King_Wu_of_Zhou) (via the disambiguation page `Wu Wang`)
 - `cnh-132` **King Mu** → [King Mu of Zhou](https://en.wikipedia.org/wiki/King_Mu_of_Zhou) (via the disambiguation page `King Mu`)
@@ -1112,11 +1110,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `ru-644` **special settlements** → [Special settlements in the Soviet Union](https://en.wikipedia.org/wiki/Special_settlements_in_the_Soviet_Union) (via the disambiguation page `Special settlement`)
 - `ru-746` **annexation of Crimea** → [2014 Russian annexation of Crimea](https://en.wikipedia.org/wiki/2014_Russian_annexation_of_Crimea) (via the disambiguation page `Russian annexation of Crimea`)
 - `ru-887` **selo** → [Selo, Russia](https://en.wikipedia.org/wiki/Selo,_Russia) (via the disambiguation page `Selo`)
-- `us-021` **Moundville** → [Moundville, Alabama](https://en.wikipedia.org/wiki/Moundville,_Alabama) (via the disambiguation page `Moundville`)
-- `us-028` **Mogollon** → [Mogollon, New Mexico](https://en.wikipedia.org/wiki/Mogollon,_New_Mexico) (via the disambiguation page `Mogollon`)
-- `us-031` **Northwest Coast** → [Indigenous peoples of the Pacific Northwest Coast](https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Pacific_Northwest_Coast) (via the disambiguation page `Northwest Coast`)
 - `us-048` **Lakota** → [Lakota people](https://en.wikipedia.org/wiki/Lakota_people) (via the disambiguation page `Lakota`)
-- `us-097` **termination** → [Indian termination policy](https://en.wikipedia.org/wiki/Indian_termination_policy) (via the disambiguation page `Termination`)
 - `us-181` **Scotch-Irish** → [Scotch-Irish Americans](https://en.wikipedia.org/wiki/Scotch-Irish_Americans) (via the disambiguation page `Scotch-Irish`)
 - `us-308` **Fifth Amendment** → [Fifth Amendment to the United States Constitution](https://en.wikipedia.org/wiki/Fifth_Amendment_to_the_United_States_Constitution) (via the disambiguation page `Fifth Amendment`)
 - `us-310` **Ninth Amendment** → [Ninth Amendment to the United States Constitution](https://en.wikipedia.org/wiki/Ninth_Amendment_to_the_United_States_Constitution) (via the disambiguation page `Ninth Amendment`)
@@ -1163,8 +1157,6 @@ Pick the right article by hand, or leave the card without a link.
 - `astro-095` **volatiles** — `Volatility` is a disambiguation page; its links: `Volatile (astrogeology)`, `Volatile acid`, `Volatile anaesthetic`, `Volatile memory`, `Volatile variable`, `Volatile organic compound`
 - `bio-012` **resolution** — `Resolution` is a disambiguation page; its links: `Resolutions (Not Going Out)`, `Resolution (debate)`, `Resolution (law)`, `Dispute resolution`, `Resolution (algebra)`, `Resolution (logic)`
 - `bio-072` **ATP** — `ATP` is a disambiguation page; its links: `ATP Tour`, `ATP Recordings`, `ATP (treaty)`, `ATP architects engineers`, `ATP Oil and Gas`, `British Aerospace ATP`
-- `cnh-010` **Yao** — `Yao` is a disambiguation page; its links: `Andrew Yao`, `Emperor Yao`, `Yao, Chad`, `Yao, Osaka`, `Yao (Gnosticism)`, `Yao Ming`
-- `cnh-021` **Penglai** — `Penglai` is a disambiguation page; its links: `Mount Penglai`, `Penglai, Fujian`, `Penglai, Hainan`, `Penglai, Shandong`, `Penglai, Sichuan`, `Penglai Pagoda`
 - `cnh-052` **Central Plain** — `Central Plain` is a disambiguation page; its links: `Central Plain (Antigua)`, `Central Plain (Wisconsin)`, `Central Plains Region`, `Central Plains Water`, `Central Plains Economic Zone`, `Central Plains USD 112`
 - `cnh-153` **Jin** — `Jin` is a disambiguation page; its links: `Jin dynasty (266–420)`, `Jin dynasty (1115–1234)`, `Jin (Later Tang precursor)`, `Later Jin (Five Dynasties)`, `Jin (Chinese state)`, `Jîn`
 - `cnh-166` **Li Kui** — `Li Kui` is a disambiguation page; its links: `Li Kui (legalist)`, `Li Kui (chancellor)`, `Li Kui (Water Margin)`
@@ -1281,8 +1273,6 @@ Pick the right article by hand, or leave the card without a link.
 - `ru-794` **Chuvash** — `Chuvash` is a disambiguation page; its links: `Chuvash language`, `Chuvash people`, `Chuvash Autonomous Soviet Socialist Republic`, `Chuvash Autonomous Oblast`
 - `ru-881` **Yuri's Day** — `Yuri's Day` is a disambiguation page; its links: `Yuri's Day in Autumn`, `Yuri's Day in Spring`, `Yuri's Day (film)`
 - `ru-903` **byt** — `Byt` is a disambiguation page
-- `us-038` **Algonquian** — `Algonquin` is a disambiguation page; its links: `Algonquian languages`, `Algonquian peoples`, `Algonquian language (disambiguation)`, `Virginia Algonquian (disambiguation)`
-- `us-080` **Five Tribes** — `Five Tribes` is a disambiguation page; its links: `Five Civilized Tribes`, `Five Tribes (board game)`
 - `us-088` **allotment** — `Allotment` is a disambiguation page; its links: `Allotment (finance)`, `Allotment (gardening)`, `Allotment (Dawes Act)`, `Allotment (travel industry)`
 - `us-169` **Royal governor** — `Royal governor` is a disambiguation page; its links: `Royal Governor of Hawaii`, `Royal Governor of Kauai`, `Royal Governor of Maui`, `Royal Governor of Oahu`
 - `us-410` **forty-niners** — `49er` is a disambiguation page; its links: `Forty-Niner (passenger train)`, `The Forty-Niners (1932 film)`, `The Forty-Niners (1954 film)`, `Top 10: The Forty-Niners`
@@ -1516,7 +1506,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1207)
+## No article found (1198)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2449,13 +2439,8 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `rm-041` **Etruscan sea power** — search suggests `Etruscan civilization`, `Etruscan history`, `Roman Kingdom`, `History of Rome`, `Etruria`
 - `rm-045` **Etruscan influence on Rome** — search suggests `Etruscan civilization`, `History of Rome`, `Etruscan architecture`, `Etruscan art`, `Etruscan language`
 - `rm-062` **calendar of Numa** — search suggests `Numa Pompilius`, `Roman calendar`, `Roman Kingdom`, `Julian calendar`, `Ancient Rome`
-- `rm-078` **expulsion of the kings** — search suggests `Expulsions and exoduses of Jews`, `Alhambra Decree`, `Hero of Rome`, `Overthrow of the Roman monarchy`, `History of Rome (Livy)`
 - `rm-1000` **Four Books of Architecture** — search suggests `I quattro libri dell'architettura`, `Ancient Roman architecture`, `Rome`, `Biblical canon`, `Etruscan architecture`
-- `rm-122` **stipendium** — search suggests `Pay (Roman army)`, `Taxation in ancient Rome`, `Bernhard Cella`, `Johann Heinrich Wilhelm Tischbein`, `Tributum soli`
 - `rm-126` **geese of the Capitol** — search suggests `Capitoline Hill`, `Sack of Rome (390 BC)`, `Roman goose`, `Guard goose`, `Juno (mythology)`
-- `rm-128` **Licinio-Sextian laws** — search suggests `Licinio-Sextian rogations`, `List of Roman laws`, `Marcus Furius Camillus`, `Roman consul`, `Plautia gens`
-- `rm-129` **Lex Genucia** — search suggests `Roman Republic`, `Patrician (ancient Rome)`, `Genucia gens`, `List of Roman laws`, `Licinio-Sextian rogations`
-- `rm-134` **Lex Poetelia** — search suggests `Lex Poetelia Papiria`, `Poetelia gens`, `Index of ancient Rome–related articles`, `Sexuality in ancient Rome`, `Slavery in ancient Rome`
 - `rm-158` **Roman conquest of Etruria** — search suggests `Ancient Rome`, `Roman–Etruscan Wars`, `History of Rome`, `Duchy of Rome`, `Religion in ancient Rome`
 - `rm-159` **Roman conquest of Umbria and Picenum** — search suggests `Roman Italy`, `Roman province`, `Pompey`, `Roman expansion in Italy`, `Colonia (Roman)`
 - `rm-162` **Roman conquest of Cisalpine Gaul** — search suggests `Cisalpine Gaul`, `Gallic Wars`, `Roman expansion in Italy`, `Boii (Cisalpine Gaul)`, `Sack of Rome (390 BC)`
@@ -2467,22 +2452,18 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `rm-195` **African expedition of 256 BCE** — search suggests `Ancient Africa`, `March on Rome (88 BC)`, `Ships of ancient Rome`, `List of conflicts in Europe`, `Tell es-Sultan`
 - `rm-201` **Roman annexation of Sicily** — search suggests `Ancient Rome`, `Sicily`, `Greece in the Roman era`, `History of Rome`, `History of Sicily`
 - `rm-204` **seizure of Sardinia and Corsica** — search suggests `Rome`, `Treaty of Lutatius`, `Republic of Genoa`, `Hamilcar Barca`, `Punic Wars`
-- `rm-205` **Barcid conquest of Spain** — search suggests `Barcid conquest of Hispania`, `Barcids`, `Hannibal`, `Iberian Peninsula`, `Hamilcar Barca`
 - `rm-220` **Rome after Cannae** — search suggests `Battle of Cannae`, `Cannae`, `Legate (ancient Rome)`, `The History of Rome (podcast)`, `Fall of the Western Roman Empire`
 - `rm-221` **defection of Capua** — search suggests `Siege of Capua (211 BC)`, `Hannibal`, `Second Punic War`, `Battle of Cannae`, `Roman Republic`
 - `rm-223` **Spanish campaigns of the Scipios** — search suggests `Scipio Africanus`, `Roman Republic`, `Scipio Aemilianus`, `Santiago Posteguillo`, `Pantheon, Rome`
-- `rm-225` **capture of New Carthage** — search suggests `Capture of Carthage (439)`, `Battle of New Carthage`, `Roman Carthage`, `Treaties between Rome and Carthage`, `Siege of Carthage (Third Punic War)`
 - `rm-227` **Hasdrubal's march into Italy** — search suggests `Hasdrubal Barca`, `Battle of the Metaurus`, `Roman Republic`, `Socii`, `Hasdrubal Gisco`
 - `rm-229` **Scipio's African campaign** — search suggests `Scipio Africanus`, `Scipio Aemilianus`, `Roman Republic`, `Publius Cornelius Lentulus Scipio`, `Siege of Carthage (Third Punic War)`
 - `rm-232` **Peace of 201 BCE** — search suggests `201 BC`, `Roman triumph`, `Hellenistic Palestine`, `List of conflicts in Europe`, `Ships of ancient Rome`
 - `rm-233` **Italy after Hannibal** — search suggests `Hannibal`, `Hannibal's crossing of the Alps`, `Hannibal's March on Rome`, `Battle of Zama`, `Quintus Fabius Maximus Verrucosus`
 - `rm-236` **Conference of Naupactus** — search suggests `Roman Empire`, `Battle of Naupactus`, `Ships of ancient Rome`, `First Macedonian War`, `Philip V of Macedon`
 - `rm-243` **Freedom of the Greeks** — search suggests `Greece in the Roman era`, `Greece in the Hellenistic period`, `Roman–Seleucid war`, `Pontic Greeks`, `Greeks`
-- `rm-246` **Battle of Thermopylae, 191 BCE** — search suggests `Fall of the Western Roman Empire`, `Battle of Magnesia`, `Sarissa`, `Greece in the Hellenistic period`, `191 BC`
 - `rm-253` **settlement of Macedonia** — search suggests `Fourth Macedonian War`, `Rome`, `Macedonia (ancient kingdom)`, `Macedonia (Roman province)`, `North Macedonia`
 - `rm-254` **Day of Eleusis** — search suggests `Eleusinian Mysteries`, `Cyclopes`, `Greco-Roman mysteries`, `Palais d'Antoniadis`, `Attica`
 - `rm-259` **bequest of Attalus III** — search suggests `Eumenes III`, `Caligula`, `Capitoline Museums`, `Asia (Roman province)`, `Lex Sempronia agraria`
-- `rm-260` **revolt of Aristonicus** — search suggests `War of Aristonicus`, `Ancient Rome`, `Eumenes III`, `Third Servile War`, `Siege of Jerusalem (70 CE)`
 - `rm-267` **Roman provincial system** — search suggests `Roman Empire`, `Roman Republic`, `Ancient Rome`, `Roman province`, `Political institutions of ancient Rome`
 - `rm-269` **provincial taxation** — search suggests `Taxation in ancient Rome`, `Roman Empire`, `Roman province`, `Mithridatic Wars`, `Ancient Rome`
 - `rm-270` **wealth of empire** — search suggests `Roman Empire`, `Fall of the Western Roman Empire`, `The History of the Decline and Fall of the Roman Empire`, `Byzantine Empire`, `Succession of the Roman Empire`
@@ -2640,17 +2621,13 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ru-892` **meshchane** — search suggests `Moscow`, `Tsarist Russia`, `The Philistines`, `Private Committee`, `Merchant guild (Russian Empire)`
 - `ru-940` **Russian realism** — search suggests `Russian literature`, `Culture of Russia`, `Russia`, `Magical realism`, `Russians`
 - `ru-971` **Russian Empire style** — search suggests `Russian Empire`, `Coat of arms of Russia`, `Pogroms in the Russian Empire`, `Emperor of Russia`, `Antisemitism in the Russian Empire`
-- `us-004` **coastal migration route** — search suggests `Peopling of the Americas`, `Coastal Georgia`, `Monarch butterfly migration`, `Recent African origin of modern humans`, `Migrants' African routes`
 - `us-016` **Hopewell interaction sphere** — search suggests `Hopewell Ceremonial Earthworks`, `Hopewell tradition`, `Great Hopewell Road`, `Point Peninsula complex`, `Laurel complex`
 - `us-020` **abandonment of Cahokia** — search suggests `Cahokia`, `Native Americans in the United States`, `Midwestern United States`, `Mississippian period (archaeology)`, `American Revolutionary War`
 - `us-026` **Ancestral Puebloan migrations** — search suggests `Ancestral Puebloans`, `United States`, `Pueblo pottery`, `History of Native Americans in the United States`, `Immigration to the United States`
 - `us-030` **Athabaskan migration** — search suggests `Great Migration (African American)`, `Na-Dene languages`, `Athabaskan languages`, `Immigration to the United States`, `Race and ethnicity in the United States census`
-- `us-039` **pre-contact population** — search suggests `Pre-Columbian transoceanic contact theories`, `United States`, `Timeline of pre–United States history`, `Historical racial and ethnic demographics of the United States`, `Population history of the Indigenous peoples of the Americas`
-- `us-040` **pre-contact America** — search suggests `United States`, `Pre-Columbian transoceanic contact theories`, `Timeline of pre–United States history`, `Pre-Columbian era`, `Korean Americans`
 - `us-049` **Plains horse culture** — search suggests `Horses in the United States`, `Plains Indians`, `Midwestern United States`, `Great Plains`, `Prehistoric agriculture on the Great Plains`
 - `us-056` **Native American Christianity** — search suggests `Native Americans in the United States`, `Christianity in the United States`, `Native American cultures in the United States`, `History of Native Americans in the United States`, `Native American identity in the United States`
 - `us-059` **reconquest of New Mexico** — search suggests `Santa Fe, New Mexico`, `Spanish attempts to reconquer Mexico`, `First Mexican Republic`, `Reconquista (Mexico)`, `Spanish reconquest of New Granada`
-- `us-086` **end of treaty-making** — search suggests `List of the United States treaties`, `End of slavery in the United States`, `United States`, `Mutual Defense Treaty (United States–South Korea)`, `Antarctic Treaty System`
 - `us-376` **New York Constitutional Convention of 1821** — search suggests `Constitutional Convention (United States)`, `1862 New York gubernatorial election`, `List of United States political families (B)`, `2026 United States Senate election in Maine`, `Founding Fathers of the United States`
 - `us-389` **Appeal of Forty Thousand Citizens**
 - `us-427` **Pennsylvania system** — search suggests `United States Numbered Highway System`, `List of United States rapid transit systems`, `University of Pennsylvania Health System`, `List of courts of the United States`, `List of United States light rail systems`
