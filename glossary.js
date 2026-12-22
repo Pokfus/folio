@@ -17186,7 +17186,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indus_script": "c. 2600 – 1900 BCE",
 "Indus_urban_planning": "c. 2600 – 1900 BCE",
 "Dholavira": "c. 3000 – 1500 BCE",
-"Lothal": "c. 2500 – 1000 BCE",
+"Lothal": "c. 2450 – 1700 BCE",
 "Decline_of_the_Indus_civilisation": "c. 1900 – 1300 BCE",
 "Indo-Aryan_migrations": "c. 2100 – 1500 BCE",
 "Vedic_period": "c. 1500 – 500 BCE",
