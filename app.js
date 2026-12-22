@@ -803,9 +803,15 @@
     "us-193": ["Bishop", "Salem"], "us-194": ["Salem"], "us-195": ["Chōnin"], "us-196": ["New_York_City"], "us-197": ["Annapolis", "New_York_City"],
     "us-198": ["Ottawa"], "us-199": ["Ottawa"], "us-200": ["New_York_City", "Council", "United_States_Congress"],
   };
+  /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
+     (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
+  const GLOSS_OFF_CARD_CNH = {
+    "cnh-205": ["Sui_dynasty", "Indirect_rule"], "cnh-206": ["Ming_Great_Wall"], "cnh-216": ["Zhang_Liang_(Yellow_Turban)"],
+    "cnh-217": ["Zhang_Liang_(Yellow_Turban)"], "cnh-218": ["Zhang_Liang_(Yellow_Turban)"],
+  };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id]);
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id]);
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }

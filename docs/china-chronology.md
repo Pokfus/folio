@@ -479,21 +479,7 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 
 | event | the collection says | source |
 |---|---|---|
-| the Shuihudi texts: copied (Chen Wei) / buried / found | c. 244 – 217 BCE / c. 217 BCE / 1975 | Wang Xiao; Harkness (`cnh-201`) |
-| the burning of the books / the killing of the scholars | 213 BCE / 212 BCE | the *Shiji* (`cnh-202`) |
-| the imperial highways / the Straight Road | 220 BCE / 212 BCE | the *Shiji* (`cnh-203`) |
-| the Lingqu canal: Aurousseau / completed | c. 219 BCE / 214 BCE | `cnh-204` |
-| the conquest of the south / the commanderies | c. 221 – 214 BCE / 214 BCE | `cnh-205` |
-| Qin's state wall / Meng Tian's campaign / the imperial wall | 306 – 251 BCE / 215 BCE / 214 BCE | Li et al. 2025; Chavannes (`cnh-207`) |
-| the mausoleum begun / the burial / works ended | 246 BCE / 210 BCE / 208 BCE | Zhao et al. 2020; Ma et al. 2016 (`cnh-208`) |
-| the Terracotta Army made / found | c. 247 – 210 BCE / 1974 | Quinn et al. (`cnh-209`) |
-| the Shaqiu plot | 210 BCE | the *Shiji* (`cnh-211`) |
 | the fall of the Qin: the revolt / the surrender / also dated | 209 BCE / 206 BCE / 207 BCE | `cnh-212`, as `cnh-191` |
-| the Han dynasty / the throne taken / the Xin interregnum | 206 BCE – 220 CE / 202 BCE / 9 – 23 CE | `cnh-213` |
-| the Chu–Han Contention / the Hong Canal treaty | 206 – 202 BCE / 203 BCE | Chavannes (`cnh-214`) |
-| the Feast at Hong Gate | 206 BCE | Chavannes (`cnh-217`) |
-| Gaixia | 202 BCE | Chavannes (`cnh-218`) |
-| the founding settlement | 202 BCE | `cnh-219` |
 | the Rule of Wen and Jing / Wen / Jing | 180 – 141 BCE / 180 – 157 BCE / 157 – 141 BCE | Chavannes (`cnh-221`) |
 | the Rebellion of the Seven States | 154 BCE | `cnh-222` |
 | the Han–Xiongnu wars (the first round) | 133 – 119 BCE | `cnh-224` |
@@ -547,6 +533,26 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | the great families dominant | c. 220 – 589 CE | `cnh-298` |
 | qingtan flourished | c. 240 – 420 CE | Spiro (`cnh-299`) |
 | the Seven Sages lived / Ji Kang executed / also dated | 205 – 305 CE / 262 CE / 263 CE | `cnh-300` |
+| Shaqiu plot | 210 BCE, seventh month (summer) | Shiji 6, 87 (`cnh-211`) |
+| Revolt of Chen Sheng | 209 BCE | Shiji 48; Eno (`cnh-212`) |
+| Han dynasty | 206 (or 202) BCE – 220 CE, Xin 9–23 CE | Eno 4.4 p. 1; Major & Cook pp. 197, 232 (`cnh-213`) |
+| Battle of Pengcheng | 205 BCE | Page p. 38 (`cnh-214`) |
+| Meng Tian: neishi / Ordos campaign / wall begun / death | 221 BCE / 215 BCE / 214 BCE / after the emperor’s death in 210 BCE (year not given by the Shiji; 210 or 209 in modern works) | Shiji 6, 87, 88, 110; Pulleyblank 1999; Li et al. 2025 (`cnh-206`) |
+| Qin’s state wall / Meng Tian’s campaign / the imperial wall | after 272 BCE, under King Zhaoxiang / 215 BCE / begun 214 BCE | Li Xingyi et al. 2025; Li Zehao et al. 2025; Shiji 6, 88, 110 (`cnh-207`) |
+| the mausoleum begun / the burial | 247 BCE (Major & Cook; Quinn et al.) or 246 BCE (Zhao et al.; Ma et al.) / 210 BCE | `cnh-208` |
+| the Terracotta Army made / found | late 3rd century BCE, probably near the end of the tomb project (to 210 BCE) / 1974 | Yang et al. 2025; Hu et al. 2022; Sun 2009 (`cnh-209`) |
+| Xu Fu sent to sea / the great fish / the landing in Japan first written down | 219 BCE / 210 BCE / 955 CE (Yichu) | Shiji 6 and 118 (Chavannes); Wu 2014 (`cnh-210`) |
+| Xiang Yu born | c. 232 BCE (233 by plain subtraction) | Shiji 7; Nánai p. 7 (`cnh-215`) |
+| Emperor Gaozu of Han | b. 256 (Huangfu Mi) or c. 247 BCE; King of Han 206, emperor 202–195 BCE | Shiji ch. 8 commentary; Major & Cook 198–201 (`cnh-216`) |
+| Feast at Hong Gate | 206 BCE (12th month: 11 Jan–9 Feb, Chavannes) | Chavannes 355; Shiji ch. 7, 8, 55, 95 (`cnh-217`) |
+| Battle of Gaixia | 202 BCE, early in the year | Eno 4.3, 3; Major & Cook 199 has ‘at the end of 202’ (`cnh-218`) |
+| Han founding settlement | 202 BCE; allied kings replaced by 195 BCE, except Changsha | Major & Cook 200–201; Loewe (`cnh-219`) |
+| Empress Lü | regent 188–180 BCE; d. 180 BCE; birth unknown | Major & Cook 200, 203 (`cnh-220`) |
+| the Shuihudi texts: buried / found | c. 217 BCE / 1975 | Harkness; Liang Ting (`cnh-201`) |
+| the burning of the books / the killing of the scholars | 213 BCE / 212 BCE (the *Shiji*’s; doubted) | the *Shiji* chaps. 6, 118, 121; Major and Cook 187–88; Li Kaiyuan (`cnh-202`) |
+| the imperial highways / the Straight Road | 220 BCE / ordered 212 BCE, used 210 BCE though “not finished” | the *Shiji* chaps. 6 and 88 (`cnh-203`) |
+| the Lingqu canal | ordered for the invasion of 214 BCE (Korolkov) / finished 214 BCE (Major and Cook) / begun 218 BCE (Yan and Li) | `cnh-204`, `cnh-191` |
+| the conquest of the south | 220 – 214 BCE (de Crespigny) / begun 221 BCE (Yan and Li) / the mountains crossed 214 BCE (Korolkov); commanderies 214 BCE | `cnh-205` |
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
@@ -1280,6 +1286,16 @@ cnh-186: 340; 278
 cnh-189: 227
 cnh-192: 259; 210; 247; 221
 cnh-195: 280; 208
+cnh-206: 221; 215; 214; 210
+cnh-207: 272; 214
+cnh-208: 247; 246; 210
+cnh-209: 1974
+cnh-210: 219; 210; 955
+cnh-201: 217; 1975
+cnh-202: 213; 212
+cnh-203: 220; 212
+cnh-204: 214
+cnh-205: 220; 214
 cnh-302: 300; 313; 316; 317
 cnh-309: 337; 357; 385; 383
 cnh-312: 232; 310; 349
