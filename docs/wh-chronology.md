@@ -297,21 +297,21 @@ Filled batch by batch, from the source each row names.
 | Iron Age by region: southern Levant / early Aegean / England and Wales / southern Africa (Early Iron Age) | c. 1200 – 586 BCE (Jerusalem burnt 587 or 586) / c. 1050 – 700 BCE / c. 800 BCE – 50 CE / c. 200 – 900 CE; Denmark from the 7th century BCE (Rose and Meadows 2024) | Regev et al.; Mokrišová and Verčík; Cassidy et al.; Mathoho et al. (`wh-281`) |
 | Neo-Assyrian Empire / Nineveh falls / Harran lost / last bid | c. 912 – 609 BCE / 612 / 610 / 609 BCE; eponym eclipse 15 June 763 BCE | Sinha et al.; Gadd 1923 (`wh-282`) |
 | Nineveh capital | c. 705 – 612 BCE (first attack 614); holy city by c. 1800 BCE, but a ‘man of Nineveh’ is already named c. 2035 BCE | Luckenbill; Ur (`wh-283`) |
-| Ashurbanipal's reign | 668 – 631 BCE (older works 626); civil war 652 – 648 | Bach (RINAP 5); Zaia (`wh-284`) |
-| Assyrian mass deportation / Judah | c. 850 – 612 BCE (systematic from Tiglath-pileser III, 745 – 727) / 701 BCE | Sazonov; Tsakanyan; Vaknin et al. (`wh-285`) |
+| Ashurbanipal's reign | 668 – 631 BCE (older works 626); civil war 652 – 648; no source for a birth year | Bach (RINAP 5); Zaia (`wh-284`) |
+| Assyrian mass deportation / Judah | c. 883 – 612 BCE (13 cases under Ashurnasirpal II, 883 – 859; largest from Tiglath-pileser III, 745 – 727) / 701 BCE | Sazonov; Tsakanyan; Vaknin et al. (`wh-285`) |
 | Neo-Babylonian Empire | 626 – 539 BCE | Novotny and Weiershäuser (`wh-286`) |
 | Nebuchadnezzar II / Carchemish / Jerusalem burned | 605 – 562 BCE (604 counting the first full year) / 605 / 587 or 586 BCE; birth year unknown (c. 642, 634 and 630 are guesses) | Novotny and Weiershäuser 2024 (mid 587); Regev et al. (586); ABC 5 (`wh-287`) |
 | Babylonian captivity: deportations / conventional end / Al-Yahudu tablets | 597 – 582 / 539 BCE / 572 – 477 BCE | Makuwa; Alstola (`wh-289`) |
 | Israel and Judah / Samaria falls / Jerusalem falls | c. 950 – 586 BCE / 722 or 720 BCE / 587 or 586 BCE; Qarqar 853 BCE | Vishne et al.; Nissinen; Vaknin et al. (`wh-290`) |
 | Hebrew Bible: composition / Ketef Hinnom amulets / in Greek | c. 800 – 160 BCE (scholars' reconstructions) / c. 600 BCE (most; one later) / by 132 BCE | Faigenbaum-Golovin et al.; Popović et al.; Waaler; Swete (`wh-291`) |
-| Judaism: Elephantine temple destroyed / Second Temple destroyed | 411 BCE / 70 CE (`wh-292` is `undatable`) | Cowley (`wh-292`) |
+| Judaism: Elephantine temple destroyed / Second Temple destroyed | 410 BCE (Cowley's 411 is an old equation) / 70 CE (`wh-292` is `undatable`) | Barnea 2023; Cowley (`wh-292`) |
 | Phoenicia takes shape / Tyre falls to Alexander | c. 1200 – 1150 BCE / 332 BCE | Clark; Marriner et al. 2007 (`wh-293`) |
 | Phoenician alphabet fixed / Ahiram epitaph | c. 1000 BCE | Lam (`wh-294`) |
 | Carthage founded | 814/813 BCE (Timaeus) against radiocarbon c. 895 – 795 BCE (disputed); oldest undisturbed layers first half of the 8th century BCE, perhaps late 9th; destroyed 146 BCE | van der Plicht et al.; Fantalkin et al. (`wh-295`) |
 | Urartu / Sargon's eighth campaign | c. 840 – 640 BCE, end debated (some let it fade into the 6th century) / 714 BCE | Tarhan (Sarduri c. 840 – 830); Fishman, after Kroll et al. 2012 (violent end c. 640); 800 – 550 in Matthews et al. is Iranian Iron Age III, not Urartu (`wh-296`) |
 | Lydia: Mermnad kings / Sardis taken | c. 680 – 547 BCE / 547 BCE (Nabonidus Chronicle, if read as Lydia) or 546 (Eusebius); c. 544 – 540 if the chronicle names Urartu | Greenewalt; Cahill (`wh-297`) |
 | first coins (Lydia and Ionia) / China (Guanzhuang) / India (punch-marked) | c. 660 – 630 BCE (Artemision deposit before c. 640 – 620) / c. 640 – 550 / c. 600 – 400 BCE | Meadows; Zhao et al.; Upadhyay (`wh-298`) |
-| Medes in Assyrian records / Nineveh falls / Astyages falls | c. 858 – 656 BCE / 612 / 550 BCE | Lendering; Radner; Gadd; Nabonidus Chronicle (`wh-299`) |
+| Medes in Assyrian records / Nineveh falls / Astyages falls | c. 835 – 656 BCE (first met in Shalmaneser III's campaign of 835; some say 834 or 836) / 612 / 550 BCE | Farrokh et al. 2022; Radner; Gadd; Nabonidus Chronicle (`wh-299`) |
 | Cyrus the Great: reign / Ecbatana / Babylon | c. 559 – 530 BCE (559 is counted back from Herodotus's 29 years) / 550 / 539 BCE | Waerzeggers; Nabonidus Chronicle (`wh-300`) |
 | Achaemenid Empire | c. 550 – 330 BCE | Matthews and Fazeli Nashli (`wh-301`) |
 | Persepolis founded / fortification tablets / treasury tablets / burned | c. 520 – 515 BCE / 509 – 493 / 492 – 457 / 330 BCE | Shahbazi; Matthews et al.; Dandamayev (`wh-302`) |
@@ -1184,8 +1184,8 @@ wh-280: 3400; 3100; 1000; 800
 wh-281: 1200; 586; 1050; 700; 800; 50
 wh-282: 912; 609; 612
 wh-283: 1800; 705; 612
-wh-284: 685; 668; 631
-wh-285: 850; 612; 701
+wh-284: 668; 631
+wh-285: 883; 612; 701
 wh-286: 626; 539; 612; 587; 586
 wh-287: 605; 562; 597; 587; 586
 wh-288: 605; 562
@@ -1199,7 +1199,7 @@ wh-295: 895; 795; 814; 813
 wh-296: 840; 640; 714
 wh-297: 680; 547; 546
 wh-298: 660; 630; 640; 550; 600; 400
-wh-299: 858; 656; 612; 550
+wh-299: 835; 656; 612; 550
 wh-300: 600; 559; 530; 539
 wh-301: 550; 330; 539
 wh-302: 520; 515; 330
