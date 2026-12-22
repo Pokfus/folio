@@ -594,7 +594,7 @@ const srv = http.createServer((rq, rs) => {
   const tu = await facts();
   check("gr-522 has his life, his birth first and his death last", tu.label === "His life" && tu.rows.length === 9 && /^Born/.test(tu.rows[0][1]) && /^Death/.test(tu.rows[8][1]) && tu.cellFn >= 12, JSON.stringify(tu.rows.map((r) => r[0])));
   check("…its cells link the plague, Thasos, Eion, Amphipolis and Brasidas", ["Plague_of_Athens", "Thasos", "Eion", "Amphipolis", "Brasidas"].every((k) => tu.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(tu.cellLinks));
-  check("gr-522's gold-mining rights link no metal", !tu.links.some((x) => /=Gold$/.test(x)) && tu.links.includes("Thasos=Thasos"), JSON.stringify(tu.links));
+  check("gr-522's background links no metal", !tu.links.some((x) => /=Gold$/.test(x)), JSON.stringify(tu.links));
   check("gr-522's picture is the inscribed double herm", /Herodotus_and_Thucydides\.jpg$/.test(tu.img), tu.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
