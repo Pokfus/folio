@@ -601,20 +601,20 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Eurymedon | c. 469 – 466 BCE, disputed: 470/469 BCE in one study, 467 or 466 BCE in Diodorus' editor | Girella's review of Di Cesare; Oldfather on Diodorus 11.60 (`gr-458`) |
 | Revolt of Naxos | c. 470 – 467 BCE, disputed; Thucydides names no year, and one study puts it after the Eurymedon | Thucydides 1.98, 1.137; Unz 1986 (`gr-459`) |
 | Revolt of Thasos | c. 465 – 463 BCE, surrendering in the third year; 464 BCE in Diodorus; one study starts it in 469 BCE | Pébarthe 1999; Diodorus 11.70; Lang 1967 (`gr-460`) |
-| Spartan earthquake; Third Messenian War | earthquake 464 BCE (469 BCE in Diodorus); the revolt from 464 BCE (469/468 BCE in Diodorus); surrender 455 BCE, or 458/457 BCE on another reckoning | Kulesza 2022; Cole 1974; Lang 1967 (`gr-461`, `gr-462`) |
-| Dismissal from Ithome; ostracism of Cimon | dismissed 462 BCE; Cimon ostracised 461 BCE; his trial over Thasos 463 BCE; recalled after Tanagra (no year) | Cole 1974; Goušchin 2019; Plutarch (`gr-463`, `gr-464`) |
-| Ephialtes and the Areopagus | the reform 462/461 BCE, the archonship of Conon; the *Eumenides* 458 BCE | *Constitution of the Athenians* 25; Wallace 1974; Ambrose's review (`gr-465`, `gr-466`) |
-| Pericles | born about 495 BCE (prose only, an estimate); choregos 472 BCE; general 448/447 – 429/428 BCE; deposed and fined 430 BCE; died 429 BCE; Alcibiades his ward from 447/446 BCE; his son Pericles the Younger executed after Arginusae 406 BCE | Lendering, Livius; Payen's review of Azoulay; Thucydides 2.65; Cromey 1982; Plutarch 37, Xenophon, *Hellenica* 1.6–1.7 (`gr-467`) |
-| Radical democracy | from 462/461 BCE; restored 403 BCE | Rhodes's review; Correa 2022 (`gr-468`) |
-| Pnyx; Tholos | the Pnyx auditorium c. 500 BCE, or c. 460 BCE on a later dating; the Tholos 470 BCE; the last prytany decrees c. 120 – 130 CE | Hansen 1982; Odysseus; Attic Inscriptions Online (`gr-469`, `gr-470`) |
-| Courts and pay | jury pay from the 450s BCE; 3 obols from 425 BCE; allotment machines soon after 388 BCE; assembly pay soon after 403 BCE | Pritchard 2014; Gkikaki 2023; Kierstead 2023; Kroll 2023 (`gr-471`, `gr-472`) |
-| Board of generals | 501/500 BCE | *Constitution of the Athenians* 22, with Attic Inscriptions Online's dating (`gr-473`) |
-| Citizenship law | 451/450 BCE; the grain scrutiny 445 BCE; Pericles' son enrolled about 429 BCE | LaForse's and Phelan's reviews; Tritle's review; Cromey 1982 (`gr-474`) |
-| First Peloponnesian War | c. 460 – 445 BCE, or 458 – 446 BCE in one study; Coronea 446 BCE | Lendering, Livius; Joyce's review of van Wijk (`gr-475`, `gr-477`) |
-| Tanagra; Oenophyta | 457 BCE (August 457 BCE for Oenophyta, 62 days after Tanagra), or 458 BCE | Kulesza 2022; Attic Inscriptions Online; Joyce's review (`gr-476`, `gr-477`) |
-| Egyptian expedition | c. 460 – 454 BCE, or 465 – 457 BCE on Kahn's dating | Bresciani, Iranica; Nudell 2023 (`gr-478`) |
-| Treasury moved to Athens | 454 BCE; the first quota list 454/453 BCE | Nudell 2023; Attic Inscriptions Online, IG I³ 259 (`gr-479`) |
-| Peace of Callias | 449 BCE; an earlier peace about 465 BCE on one view | Schmitt, Iranica; Badian, Iranica (`gr-480`) |
+| Spartan earthquake; Third Messenian War | earthquake c. 464 BCE (469/468 BCE in Diodorus); the revolt from c. 464 BCE; surrender c. 460 – 455 BCE, disputed | Thucydides 1.101–103; Diodorus 11.63–64; Kulesza 2022 (`gr-461`, `gr-462`) |
+| Dismissal from Ithome; ostracism of Cimon | dismissed c. 462 BCE; Cimon ostracised 461 BCE; recalled after Tanagra, says Plutarch | Thucydides 1.102; Plutarch, *Cimon* 17 (`gr-463`, `gr-464`) |
+| Ephialtes and the Areopagus | the reform 462/461 BCE, the archonship of Conon, though a study of 2018 thinks much of the story invented; the *Eumenides* 458 BCE | *Constitution of the Athenians* 25; Zaccarini 2018 (`gr-465`, `gr-466`) |
+| Pericles | born c. 495 BCE (an estimate); choregos 472 BCE; general every year for at least 15 years, says Plutarch; fined 430 BCE; died 429 BCE; his son by Aspasia executed after Arginusae, 406 BCE | Plutarch, *Pericles*; Martin 2016; Thucydides 2.65; Cromey 1982 (`gr-467`) |
+| Radical democracy | taking shape from 462/461 BCE by the usual account, or the name for all of 508 – 322 BCE; restored 403 BCE | Blackwell; Rhodes's review; Correa 2022 (`gr-468`) |
+| Pnyx; Tholos | the Pnyx auditorium c. 500 BCE, or c. 460 BCE on a later dating; the Tholos c. 470 BCE; the late prytany decree c. 120 – 130 CE | Hansen 1982; Stanton and Bicknell 1987; Thompson 1940; Attic Inscriptions Online (`gr-469`, `gr-470`) |
+| Courts and pay | jury pay probably soon after 462/461 BCE (no ancient date); 3 obols from 425 BCE; assembly pay from the 390s BCE | Boegehold 1995; Lanni 2026; Hansen 2014 (`gr-471`, `gr-472`) |
+| Board of generals | 501/500 BCE by tradition; one from each tribe no longer the rule by the mid-4th century BCE | *Constitution of the Athenians* 22, 61; Zaccarini (`gr-473`) |
+| Citizenship law | 451/450 BCE; the grain check 445/444 BCE, 14,040 men approved (not a census); Pericles' son enrolled c. 429 BCE | *Constitution of the Athenians* 26; Plutarch, *Pericles* 37; Blok 2025 (`gr-474`) |
+| First Peloponnesian War | c. 460 – 446/445 BCE; Coronea 446 BCE | Thucydides 1.103–115; Holladay 1977 (`gr-475`, `gr-477`) |
+| Tanagra; Oenophyta | 457 BCE, or 458 BCE; Oenophyta 62 days after Tanagra | Thucydides 1.107–108; Kulesza 2022; Attic Inscriptions Online (`gr-476`, `gr-477`) |
+| Egyptian expedition | c. 460 – 454 BCE, or ending 457 BCE in one study | Thucydides 1.104, 109–110; Kahn 2008 (`gr-478`) |
+| Treasury moved to Athens | probably 454 BCE; the first quota list 454/453 BCE | Attic Inscriptions Online, IG I³ 259; Nudell 2023 (`gr-479`) |
+| Peace of Callias | 449 BCE in Diodorus, the 460s BCE in Plutarch; doubted since the 4th century BCE | Diodorus 12.4; Plutarch, *Cimon* 13 (`gr-480`) |
 | Thirty Years' Peace | sworn 446/445 BCE; voted broken at Sparta 432 BCE; ended 431 BCE | Pausanias 5.23 with Jones's note; Thucydides; Lendon 1994 (`gr-481`) |
 | Cleruchies | the first known, at Chalcis, 507 – 506 BCE; the Chersonese 447 BCE; renounced 378/377 BCE; Samos settled 365 BCE | Munn's review; Perrin's note to Plutarch; Attic Inscriptions Online (`gr-482`) |
 | Tribute lists | first stone 454/453 – 440/439 BCE; regional headings from 443/442 BCE; second stone 439/438 – 432/431 BCE | Attic Inscriptions Online, IG I³ 259 and 270 (`gr-483`) |
