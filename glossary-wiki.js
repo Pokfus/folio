@@ -19,7 +19,6 @@ window.GLOSSARY_WIKI = {
 "Al-Azhar": "Al-Azhar Mosque",
 "Al_Mina": "Al-Mina",
 "Albuquerque": "Albuquerque, New Mexico",
-"Alexandrian_War": "Alexandrian war",
 "Allied_Military_Government_for_Occupied_Territories": "Allied Military Government of Occupied Territories",
 "Americo-Liberians": "Americo-Liberian people",
 "An_Lushan_Rebellion": "An Lushan rebellion",

@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-22T03:07Z",
+ "generated": "2026-12-22T09:02Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10537,
-  "redirect-broader": 971,
-  "redirect-variant": 563,
-  "section-redirect": 207,
-  "none": 1198,
+  "ok": 10577,
+  "redirect-broader": 969,
+  "redirect-variant": 564,
+  "section-redirect": 208,
+  "none": 1206,
   "disambig-resolved": 112,
-  "disambiguation": 130,
+  "disambiguation": 122,
   "list-page": 5,
   "search-match": 11,
   "no-article": 8
@@ -11880,11 +11880,11 @@
   },
   "wh-458": {
    "answer": "Hijra",
-   "title": "Hijra (South Asia)",
-   "url": "https://en.wikipedia.org/wiki/Hijra_(South_Asia)",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Hijra"
+   "title": "Hijrah",
+   "url": "https://en.wikipedia.org/wiki/Hijrah",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "wh-459": {
    "answer": "Quran",
@@ -15843,17 +15843,11 @@
   },
   "gr-402": {
    "answer": "sack of Eretria",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Eretria",
-    "Greco-Persian Wars",
-    "Greece in the Roman era",
-    "Timeline of ancient Greece",
-    "Macedonia (ancient kingdom)"
-   ]
+   "title": "Siege of Eretria",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Eretria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-403": {
    "answer": "Battle of Marathon",
@@ -15871,14 +15865,11 @@
   },
   "gr-405": {
    "answer": "Callimachus of Aphidnae",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Macedonia (ancient kingdom)",
-    "Afidnes"
-   ]
+   "title": "Callimachus (polemarch)",
+   "url": "https://en.wikipedia.org/wiki/Callimachus_(polemarch)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-406": {
    "answer": "Pheidippides",
@@ -15889,11 +15880,11 @@
   },
   "gr-407": {
    "answer": "Soros",
-   "title": "George Soros",
-   "url": "https://en.wikipedia.org/wiki/George_Soros",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Soros"
+   "title": "Marathon tumuli",
+   "url": "https://en.wikipedia.org/wiki/Marathon_tumuli",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-408": {
    "answer": "shield signal",
@@ -15974,17 +15965,11 @@
   },
   "gr-415": {
    "answer": "Hellespont bridges",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Xerxes's pontoon bridges",
-    "Abydos (Hellespont)",
-    "Classical Greece",
-    "Dardanelles",
-    "Xerxes I"
-   ]
+   "title": "Xerxes's pontoon bridges",
+   "url": "https://en.wikipedia.org/wiki/Xerxes's_pontoon_bridges",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-416": {
    "answer": "Athos canal",
@@ -15996,17 +15981,11 @@
   },
   "gr-417": {
    "answer": "invasion of 480",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Greco-Persian Wars",
-    "Second Persian invasion of Greece",
-    "Battle of Thermopylae",
-    "Leonidas I",
-    "Lydia (satrapy)"
-   ]
+   "title": "Second Persian invasion of Greece",
+   "url": "https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-418": {
    "answer": "Hellenic League",
@@ -16117,31 +16096,19 @@
   },
   "gr-428": {
    "answer": "Troezen decree",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Troezen",
-    "Decree of Themistocles",
-    "Ioannis Kapodistrias",
-    "Theseus",
-    "Doric Greek"
-   ]
+   "title": "Decree of Themistocles",
+   "url": "https://en.wikipedia.org/wiki/Decree_of_Themistocles",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-429": {
    "answer": "sack of the Acropolis",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Acropolis of Athens",
-    "Greco-Persian Wars",
-    "Parthenon",
-    "Siege of Athens",
-    "Athens"
-   ]
+   "title": "Achaemenid destruction of Athens",
+   "url": "https://en.wikipedia.org/wiki/Achaemenid_destruction_of_Athens",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-430": {
    "answer": "Battle of Salamis",
@@ -16236,10 +16203,11 @@
   },
   "gr-441": {
    "answer": "Persians",
-   "title": "Persians",
-   "url": "https://en.wikipedia.org/wiki/Persians",
-   "via": "answer",
-   "status": "ok"
+   "title": "The Persians",
+   "url": "https://en.wikipedia.org/wiki/The_Persians",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-442": {
    "answer": "Medism",
@@ -16402,17 +16370,11 @@
   },
   "gr-460": {
    "answer": "revolt of Thasos",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Thasos",
-    "Thasos (disambiguation)",
-    "Delian League",
-    "Greece",
-    "Cimon"
-   ]
+   "title": "Thasian rebellion",
+   "url": "https://en.wikipedia.org/wiki/Thasian_rebellion",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-461": {
    "answer": "Third Messenian War",
@@ -16425,17 +16387,11 @@
   },
   "gr-462": {
    "answer": "Spartan earthquake",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "464 BC Sparta earthquake",
-    "Sparta",
-    "Spartan army",
-    "Women in ancient Sparta",
-    "List of earthquakes in Greece"
-   ]
+   "title": "464 BC Sparta earthquake",
+   "url": "https://en.wikipedia.org/wiki/464_BC_Sparta_earthquake",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-463": {
    "answer": "dismissal from Ithome",
@@ -16493,10 +16449,11 @@
   },
   "gr-468": {
    "answer": "radical democracy",
-   "title": "Radical democracy",
-   "url": "https://en.wikipedia.org/wiki/Radical_democracy",
-   "via": "answer",
-   "status": "ok"
+   "title": "Athenian democracy",
+   "url": "https://en.wikipedia.org/wiki/Athenian_democracy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-469": {
    "answer": "ecclesia",
@@ -16564,15 +16521,11 @@
   },
   "gr-476": {
    "answer": "Battle of Tanagra",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Battle of Tanagra",
-   "suggestions": [
-    "Battle of Tanagra (457 BC)",
-    "Battle of Tanagra (426 BC)"
-   ]
+   "title": "Battle of Tanagra (457 BC)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tanagra_(457_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-477": {
    "answer": "Battle of Oenophyta",
@@ -16640,31 +16593,19 @@
   },
   "gr-484": {
    "answer": "Coinage Decree",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Athenian coinage decree",
-    "Judaea Capta coinage",
-    "Coins of the pound sterling",
-    "Pixodarus",
-    "2 euro commemorative coins"
-   ]
+   "title": "Athenian coinage decree",
+   "url": "https://en.wikipedia.org/wiki/Athenian_coinage_decree",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-485": {
    "answer": "revolt of Samos",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Samos",
-    "Principality of Samos",
-    "Military-Political System of Samos",
-    "Greece",
-    "Ionian Revolt"
-   ]
+   "title": "Samian War",
+   "url": "https://en.wikipedia.org/wiki/Samian_War",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-486": {
    "answer": "Athenian empire",
@@ -24736,17 +24677,11 @@
   },
   "rm-313": {
    "answer": "Sulla's march on Rome",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "March on Rome (88 BC)",
-    "Sulla",
-    "Rome Metro",
-    "Sulla's civil war",
-    "Sulla's proscription"
-   ]
+   "title": "March on Rome (88 BC)",
+   "url": "https://en.wikipedia.org/wiki/March_on_Rome_(88_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-314": {
    "answer": "Cinna",
@@ -24772,17 +24707,11 @@
   },
   "rm-316": {
    "answer": "civil war of 83 BCE",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Military campaigns of Tigranes the Great",
-    "March on Rome (88 BC)",
-    "Timeline of the Second Temple period",
-    "Wives of Pompey the Great",
-    "Hasmonean Judea"
-   ]
+   "title": "Sulla's civil war",
+   "url": "https://en.wikipedia.org/wiki/Sulla's_civil_war",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-317": {
    "answer": "Battle of the Colline Gate",
@@ -24814,17 +24743,11 @@
   },
   "rm-320": {
    "answer": "Sullan constitution",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Roman Republic",
-    "Constitution of the Roman Republic",
-    "Proscription in ancient Rome",
-    "Cicero",
-    "Political institutions of ancient Rome"
-   ]
+   "title": "Constitutional reforms of Sulla",
+   "url": "https://en.wikipedia.org/wiki/Constitutional_reforms_of_Sulla",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-321": {
    "answer": "fall of the Roman Republic",
@@ -24916,17 +24839,11 @@
   },
   "rm-331": {
    "answer": "Cilician piracy",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Cilician pirates",
-    "Piracy",
-    "Pompey",
-    "Roman Empire",
-    "Ancient Mediterranean piracy"
-   ]
+   "title": "Cilician pirates",
+   "url": "https://en.wikipedia.org/wiki/Cilician_pirates",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-332": {
    "answer": "lex Gabinia",
@@ -24952,17 +24869,11 @@
   },
   "rm-335": {
    "answer": "Pompey's settlement of the East",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Pompey",
-    "Cato the Younger",
-    "Mark Antony",
-    "Marcus Junius Brutus",
-    "Mithridatic Wars"
-   ]
+   "title": "Pompey's eastern settlement",
+   "url": "https://en.wikipedia.org/wiki/Pompey's_eastern_settlement",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-336": {
    "answer": "Cicero",
@@ -24973,17 +24884,11 @@
   },
   "rm-337": {
    "answer": "trial of Verres",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Gaius Verres",
-    "Sexuality in ancient Rome",
-    "Cicero",
-    "Slavery in ancient Rome",
-    "Imperium (Harris novel)"
-   ]
+   "title": "In Verrem",
+   "url": "https://en.wikipedia.org/wiki/In_Verrem",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-338": {
    "answer": "consulship of Cicero",
@@ -25135,17 +25040,11 @@
   },
   "rm-354": {
    "answer": "British expeditions",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Expeditions: Viking",
-    "British Alpine Hannibal Expedition",
-    "Roman conquest of Britain",
-    "Ancient Rome",
-    "Romans in sub-Saharan Africa"
-   ]
+   "title": "Julius Caesar's invasions of Britain",
+   "url": "https://en.wikipedia.org/wiki/Julius_Caesar's_invasions_of_Britain",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-355": {
    "answer": "Parthian campaign",
@@ -25221,10 +25120,11 @@
   },
   "rm-363": {
    "answer": "death of Pompey",
-   "title": "The Death of Pompey",
-   "url": "https://en.wikipedia.org/wiki/The_Death_of_Pompey",
-   "via": "search",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "rm-364": {
    "answer": "Alexandrian War",
@@ -26485,11 +26385,11 @@
   },
   "rm-372": {
    "answer": "will of Julius Caesar",
-   "title": "Assassination of Julius Caesar",
-   "url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Will of Julius Caesar"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "rm-373": {
    "answer": "War of Mutina",
@@ -26507,17 +26407,11 @@
   },
   "rm-375": {
    "answer": "triumviral proscription",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Proscription in ancient Rome",
-    "Proscriptions of the Second Triumvirate",
-    "Augustus",
-    "Sulla's proscription",
-    "Ancient Rome"
-   ]
+   "title": "Proscriptions of the Second Triumvirate",
+   "url": "https://en.wikipedia.org/wiki/Proscriptions_of_the_Second_Triumvirate",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-376": {
    "answer": "death of Cicero",
@@ -80871,25 +80765,28 @@
    "status": "ok"
   },
   "eg-404": {
-   "answer": "Meretseger",
-   "title": "Meretseger",
-   "url": "https://en.wikipedia.org/wiki/Meretseger",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Valley of the Kings",
+   "title": "Valley of the Kings",
+   "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-405": {
-   "answer": "KV2",
+   "answer": "Tomb of Ramesses IV",
    "title": "KV2",
    "url": "https://en.wikipedia.org/wiki/KV2",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-406": {
-   "answer": "KV57",
+   "answer": "Tomb of Horemheb",
    "title": "KV57",
    "url": "https://en.wikipedia.org/wiki/KV57",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-407": {
    "answer": "Amduat",
@@ -80913,11 +80810,12 @@
    "status": "ok"
   },
   "eg-410": {
-   "answer": "KV20",
+   "answer": "Tomb of Hatshepsut",
    "title": "KV20",
    "url": "https://en.wikipedia.org/wiki/KV20",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-411": {
    "answer": "Valley of the Queens",
@@ -80948,11 +80846,12 @@
    "status": "ok"
   },
   "eg-415": {
-   "answer": "Sheikh Abd el-Qurna",
-   "title": "Sheikh Abd el-Qurna",
-   "url": "https://en.wikipedia.org/wiki/Sheikh_Abd_el-Qurna",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Tombs of the Nobles",
+   "title": "Tombs of the Nobles (Luxor)",
+   "url": "https://en.wikipedia.org/wiki/Tombs_of_the_Nobles_(Luxor)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-416": {
    "answer": "Tomb of Rekhmire",
@@ -81004,11 +80903,12 @@
    "status": "ok"
   },
   "eg-441": {
-   "answer": "Ramesses XI",
-   "title": "Ramesses XI",
-   "url": "https://en.wikipedia.org/wiki/Ramesses_XI",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Third Intermediate Period",
+   "title": "Third Intermediate Period of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-442": {
    "answer": "21st Dynasty of Egypt",
@@ -81054,11 +80954,12 @@
    "status": "ok"
   },
   "eg-448": {
-   "answer": "Amenemope",
-   "title": "Amenemope (pharaoh)",
-   "url": "https://en.wikipedia.org/wiki/Amenemope_(pharaoh)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "royal tombs of Tanis",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-449": {
    "answer": "silver coffin of Psusennes I",
@@ -81240,11 +81141,12 @@
    "status": "ok"
   },
   "eg-483": {
-   "answer": "El-Kurru",
-   "title": "El-Kurru",
-   "url": "https://en.wikipedia.org/wiki/El-Kurru",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Kingdom of Kush",
+   "title": "Kingdom of Kush",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-484": {
    "answer": "Napata",
@@ -81304,11 +81206,12 @@
    "status": "ok"
   },
   "eg-422": {
-   "answer": "Medical Ostraca of Deir el-Medina",
-   "title": "Medical Ostraca of Deir el-Medina",
-   "url": "https://en.wikipedia.org/wiki/Medical_Ostraca_of_Deir_el-Medina",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Deir el-Medina ostraca",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-423": {
    "answer": "Tomb of Kha and Merit",
@@ -81367,19 +81270,20 @@
    "status": "ok"
   },
   "eg-431": {
-   "answer": "KV35",
+   "answer": "Tomb of Amenhotep II",
    "title": "Tomb of Amenhotep II",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Amenhotep_II",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "KV35"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-432": {
-   "answer": "Pentawer",
+   "answer": "Pentawere",
    "title": "Pentawer",
    "url": "https://en.wikipedia.org/wiki/Pentawer",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-433": {
    "answer": "Sokar",
@@ -81480,11 +81384,12 @@
    "status": "ok"
   },
   "eg-476": {
-   "answer": "Nubians",
-   "title": "Nubians",
-   "url": "https://en.wikipedia.org/wiki/Nubians",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Nubia",
+   "title": "Nubia",
+   "url": "https://en.wikipedia.org/wiki/Nubia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-477": {
    "answer": "Lower Nubia",
@@ -81565,19 +81470,20 @@
    "status": "ok"
   },
   "eg-498": {
-   "answer": "Sphinx of Taharqo",
+   "answer": "Sphinx of Taharqa",
    "title": "Sphinx of Taharqo",
    "url": "https://en.wikipedia.org/wiki/Sphinx_of_Taharqo",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-499": {
-   "answer": "Eltekeh",
-   "title": "Ge'alya",
-   "url": "https://en.wikipedia.org/wiki/Ge'alya",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Eltekeh"
+   "answer": "Battle of Eltekeh",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-500": {
    "answer": "Esarhaddon",
@@ -107067,6 +106973,350 @@
    "title": "Cytoplasm",
    "url": "https://en.wikipedia.org/wiki/Cytoplasm",
    "via": "answer",
+   "status": "ok"
+  },
+  "jp-551": {
+   "answer": "prefectures of Japan",
+   "title": "Prefectures of Japan",
+   "url": "https://en.wikipedia.org/wiki/Prefectures_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-552": {
+   "answer": "shizoku",
+   "title": "Shizoku",
+   "url": "https://en.wikipedia.org/wiki/Shizoku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-553": {
+   "answer": "chitsuroku shobun",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Saigō Takamori",
+    "Kōke"
+   ]
+  },
+  "jp-554": {
+   "answer": "Haitōrei",
+   "title": "Haitō Edict",
+   "url": "https://en.wikipedia.org/wiki/Hait%C5%8D_Edict",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Haitōrei"
+  },
+  "jp-555": {
+   "answer": "shizoku rebellions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Shizoku",
+    "Akizuki rebellion",
+    "Shinpūren rebellion",
+    "Saga Rebellion",
+    "Samurai"
+   ]
+  },
+  "jp-556": {
+   "answer": "Satsuma Rebellion",
+   "title": "Satsuma Rebellion",
+   "url": "https://en.wikipedia.org/wiki/Satsuma_Rebellion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-557": {
+   "answer": "Battle of Shiroyama",
+   "title": "Battle of Shiroyama",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Shiroyama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-558": {
+   "answer": "Conscription Ordinance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-559": {
+   "answer": "Land Tax Reform",
+   "title": "Land Tax Reform",
+   "url": "https://en.wikipedia.org/wiki/Land_Tax_Reform",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-560": {
+   "answer": "yen",
+   "title": "Japanese yen",
+   "url": "https://en.wikipedia.org/wiki/Japanese_yen",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yen"
+  },
+  "jp-511": {
+   "answer": "Kaitai Shinsho",
+   "title": "Kaitai Shinsho",
+   "url": "https://en.wikipedia.org/wiki/Kaitai_Shinsho",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-512": {
+   "answer": "wasan",
+   "title": "Wasan",
+   "url": "https://en.wikipedia.org/wiki/Wasan",
+   "via": "answer",
+   "status": "ok"
+  },
+  "jp-513": {
+   "answer": "Hiraga Gennai",
+   "title": "Hiraga Gennai",
+   "url": "https://en.wikipedia.org/wiki/Hiraga_Gennai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-514": {
+   "answer": "bushidō",
+   "title": "Bushido",
+   "url": "https://en.wikipedia.org/wiki/Bushido",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-515": {
+   "answer": "Hagakure",
+   "title": "Hagakure",
+   "url": "https://en.wikipedia.org/wiki/Hagakure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-516": {
+   "answer": "Bakumatsu",
+   "title": "Bakumatsu",
+   "url": "https://en.wikipedia.org/wiki/Bakumatsu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-517": {
+   "answer": "Kansei Reforms",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Kansei Reforms",
+   "target": "Emperor Kōkaku#Kansei Reforms"
+  },
+  "jp-518": {
+   "answer": "Tenpō Reforms",
+   "title": "Tenpō Reforms",
+   "url": "https://en.wikipedia.org/wiki/Tenp%C5%8D_Reforms",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-519": {
+   "answer": "Mizuno Tadakuni",
+   "title": "Mizuno Tadakuni",
+   "url": "https://en.wikipedia.org/wiki/Mizuno_Tadakuni",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-520": {
+   "answer": "Phaeton incident",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "HMS Phaeton (1782)",
+    "HMS Phaeton",
+    "Hendrik Doeff",
+    "Sakoku",
+    "Imperial Japanese Navy"
+   ]
+  },
+  "jp-561": {
+   "answer": "Iwakura Mission",
+   "title": "Iwakura Mission",
+   "url": "https://en.wikipedia.org/wiki/Iwakura_Mission",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-562": {
+   "answer": "Beiō kairan jikki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Unexpected Destinations"
+   ]
+  },
+  "jp-563": {
+   "answer": "Guido Verbeck",
+   "title": "Guido Verbeck",
+   "url": "https://en.wikipedia.org/wiki/Guido_Verbeck",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-564": {
+   "answer": "o-yatoi gaikokujin",
+   "title": "Foreign government advisors in Meiji Japan",
+   "url": "https://en.wikipedia.org/wiki/Foreign_government_advisors_in_Meiji_Japan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "O-yatoi gaikokujin"
+  },
+  "jp-565": {
+   "answer": "Seikanron",
+   "title": "Seikanron",
+   "url": "https://en.wikipedia.org/wiki/Seikanron",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-566": {
+   "answer": "Tōkyō tento",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Capital of Japan",
+    "Tentō Station",
+    "Abashiri Prison",
+    "Japanese pitch accent",
+    "JASDAQ"
+   ]
+  },
+  "jp-567": {
+   "answer": "Gregorian calendar",
+   "title": "Gregorian calendar",
+   "url": "https://en.wikipedia.org/wiki/Gregorian_calendar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-568": {
+   "answer": "Six Great Imperial Tours",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Imperial Japanese Army",
+    "Hirohito",
+    "List of battleships of Japan",
+    "Katsura Imperial Villa",
+    "Shinjiro Yamamoto"
+   ]
+  },
+  "jp-569": {
+   "answer": "Freedom and People's Rights Movement",
+   "title": "Freedom and People's Rights Movement",
+   "url": "https://en.wikipedia.org/wiki/Freedom_and_People's_Rights_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-570": {
+   "answer": "Political Crisis of 1881",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Peruvian political crisis (2016–present)",
+    "2025 Perlis political crisis",
+    "2020–2022 Malaysian political crisis",
+    "Great Eastern Crisis",
+    "Freedom and People's Rights Movement"
+   ]
+  },
+  "jp-591": {
+   "answer": "Imperial Japanese Navy",
+   "title": "Imperial Japanese Navy",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Japanese_Navy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-592": {
+   "answer": "Jakob Meckel",
+   "title": "Jakob Meckel",
+   "url": "https://en.wikipedia.org/wiki/Jakob_Meckel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-593": {
+   "answer": "Yamagata Aritomo",
+   "title": "Yamagata Aritomo",
+   "url": "https://en.wikipedia.org/wiki/Yamagata_Aritomo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-594": {
+   "answer": "independence of the supreme command",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "South East Asia Command",
+    "Burma Independence Army",
+    "First Indian National Army",
+    "Japanese occupation of the Dutch East Indies",
+    "Chief of Defence Force (Malaysia)"
+   ]
+  },
+  "jp-595": {
+   "answer": "sale of government enterprises",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-596": {
+   "answer": "Matsukata deflation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Matsukata Masayoshi",
+    "Bank of Japan",
+    "Japanese yen",
+    "Japanese diaspora",
+    "Freedom and People's Rights Movement"
+   ]
+  },
+  "jp-597": {
+   "answer": "zaibatsu",
+   "title": "Zaibatsu",
+   "url": "https://en.wikipedia.org/wiki/Zaibatsu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-598": {
+   "answer": "Iwasaki Yatarō",
+   "title": "Iwasaki Yatarō",
+   "url": "https://en.wikipedia.org/wiki/Iwasaki_Yatar%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-599": {
+   "answer": "Higher Civil Service Examination",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-600": {
+   "answer": "fukoku kyōhei",
+   "title": "Fukoku kyōhei",
+   "url": "https://en.wikipedia.org/wiki/Fukoku_ky%C5%8Dhei",
+   "via": "glossary",
    "status": "ok"
   }
  }

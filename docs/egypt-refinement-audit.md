@@ -136,7 +136,7 @@ cards leaned on what is not open. The rule:
 That thread covers `eg-`: `node .claude/person-cards.js --list` lists 136 Egyptian individuals, 45 of them
 already carrying the person template (checked 2026-11-29). The list is the tool's `individual` and `legendary`
 rows plus every card tagged `ruler` or `person` it does not catch, confirmed against main on 2026-11-29 for the
-first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) and on 2026-12-22 for the third (30 more; `eg-211`, `226`, `251`, `280`–`284` were individuals until their answers were put back to the plain term) and again that day for the fourth (28 more; `eg-321` and `eg-343` became rulers when their answers were put back) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
+first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) and on 2026-12-22 for the third (30 more; `eg-211`, `226`, `251`, `280`–`284` were individuals until their answers were put back to the plain term) and again that day for the fourth (28 more; `eg-321` and `eg-343` became rulers when their answers were put back) and for the fifth (25 more: 8 `individual` rows and 17 rulers it misses; `eg-441` and `eg-448` were kings until their answers went back to the Third Intermediate Period and the royal tombs of Tanis) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
 these cards it sets the date line's own findings aside (one `P.protected` note counts them) but still checks
 that the background carries every year on the line (`D.not-in-prose`) and the pins; `precheck.js` fails a
 draft whose patch carries `answerDate`, `undatable` or `timeline` for one of them.
@@ -242,6 +242,31 @@ eg-370 Ramesses VI            (ruler; person-cards misses it)
 eg-375 Ramessesnakht          (individual)
 eg-376 Herihor                (individual)
 eg-378 Piankh                 (individual)
+eg-421 Sennedjem              (individual)
+eg-424 Naunakhte              (individual)
+eg-432 Pentawere              (individual)
+eg-437 Mentuemhat             (individual)
+eg-438 Nitocris I             (individual)
+eg-444 Smendes                (ruler; person-cards misses it)
+eg-446 Pinedjem I             (ruler; person-cards misses it)
+eg-447 Psusennes I            (ruler; person-cards misses it)
+eg-450 Osorkon the Elder      (ruler; person-cards misses it)
+eg-453 Shoshenq I             (ruler; person-cards misses it)
+eg-454 Rehoboam               (ruler; person-cards misses it)
+eg-456 Osorkon II             (ruler; person-cards misses it)
+eg-457 Takelot II             (ruler; person-cards misses it)
+eg-459 Tefnakht               (ruler; person-cards misses it)
+eg-460 Shepenupet I           (individual)
+eg-467 Hoshea                 (ruler; person-cards misses it)
+eg-475 Nimlot of Hermopolis   (ruler; person-cards misses it)
+eg-482 Heqanefer              (individual)
+eg-487 Kashta                 (ruler; person-cards misses it)
+eg-488 Piye                   (ruler; person-cards misses it)
+eg-490 Bakenranef             (ruler; person-cards misses it)
+eg-492 Shabaka                (ruler; person-cards misses it)
+eg-494 Taharqa                (ruler; person-cards misses it)
+eg-496 Abar                   (individual)
+eg-500 Esarhaddon             (ruler; person-cards misses it)
 ```
 
 - The draft's patch omits `answerDate`, `undatable` and `timeline`; its `pins` and `chronology` are read from

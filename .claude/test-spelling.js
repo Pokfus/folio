@@ -332,11 +332,11 @@ const srv = http.createServer((rq, rs) => {
     check("…and does NOT fire on English, in any casing", !sel.en && !sel.enGB && !sel.ENgb && !sel.none, JSON.stringify(sel));
   }
 
-  const deckSrc = path.join(ROOT, "decks", "Spanish-Phrases.folio-deck.json");
+  const deckSrc = path.join(ROOT, "decks", "DELE-A1-Spanish.folio-deck.json")   /* the phrases deck until 2026-12-22: the Spanish beginner pass (2e453776, 2026-11-16) moved `por favor` into A1 */;
   if (fs.existsSync(deckSrc)) {
     const full = JSON.parse(fs.readFileSync(deckSrc, "utf8"));
     const porFavor = (full.cards || []).find((c) => (c.fields || {}).Spanish === "por favor");
-    check("the shipped Spanish deck still leads on `por favor`", !!porFavor);
+    check("the shipped Spanish deck still teaches `por favor`", !!porFavor);
     check("…and its type declares the language it speaks", Object.values(full.meta.types || {}).every((t) => !!t.speechLang),
       JSON.stringify(Object.values(full.meta.types || {}).map((t) => t.speechLang)));
     if (porFavor) {

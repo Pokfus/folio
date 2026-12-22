@@ -50,21 +50,20 @@ const tapCentre = async (page) => { const box = await (await page.$(".atlas2-can
     const browser = await chromium.launch(EXE);
     const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
     await page.addInitScript(() => { try { localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the Map view: this suite taps places with no cards seeded, and the Atlas opens on Personal by default since Oct 2026
+    // every line the reader is shown, recorded in the page: the shim holds the main thread, so a poll from out here is answered only between its slices and a quick machine left two readings of six (2026-12-22)
+    await page.addInitScript(() => { window.__steps = []; const note = () => { const n = document.querySelector(".atlas2-note"), b = document.querySelector(".atlas2-bar i"); if (!n || !b) return; const v = n.textContent + " | " + b.style.width; if (window.__steps[window.__steps.length - 1] !== v) window.__steps.push(v); }; new MutationObserver(note).observe(document, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ["style"] }); });
     const errors = errorsOf(page);
     const t0 = Date.now();
     await page.goto("file://" + path.join(ROOT, "index.html") + "#map", { waitUntil: "load" });
     await page.waitForSelector(".atlas2", { timeout: 60000 });
     await watchTasks(page);
-    const seen = [];
-    const poll = setInterval(async () => { try { seen.push(await page.evaluate(() => document.querySelector(".atlas2-note").textContent + " | " + document.querySelector(".atlas2-bar i").style.width)); } catch (e) {} }, 300);
     await ready(page, 240000);
-    clearInterval(poll);
     const readyMs = Date.now() - t0;
     await labelsUp(page);
     const m = await page.evaluate(() => document.querySelector(".atlas2").__atlas2.mode());
     check("the page knows it was opened from a file and runs the shim, no worker", m.file && m.shim && !m.worker, JSON.stringify(m));
     check("the topology twin was decoded and sha256-verified", m.twinVerified >= 1, m.twinVerified + " twins verified");
-    const steps = [...new Set(seen)];
+    const steps = [...new Set(await page.evaluate(() => window.__steps))];
     check("the status line moved while the shim worked (progress indication)", steps.length >= 3, steps.slice(0, 6).join(" → "));
     const lt = await page.evaluate(() => window.__lt);
     check(`no main-thread task after the mount ran past ${LONG_TASK_MS} ms (the shim yields)`, lt === null || !lt.some((d) => d > LONG_TASK_MS), lt === null ? "longtask not observable" : `${lt.length} long tasks, worst ${lt.length ? Math.max(...lt) : 0} ms, over 50: ${lt.filter((d) => d > 50).join(" ")}`);

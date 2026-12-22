@@ -188,6 +188,9 @@
      rm-966 Tacitus: books table, Asia off, the Vienna statue at 960px
   2026-12-14, on request: a person's life table that runs to their death opens with their birth (rm-325, 336, 343, 383, 427, 439, 515);
         rm-577's Naissus and Nicomedia are red dots.
+   RE-PINNED 2026-12-22 to the four-tidbit data sections (docs/date-lines.md, asked for on 2026-12-19) and the combined audit of rm-001 to rm-300
+     (docs/full-audits/rm-*.md, 2026-12-20 to 22), which rewrote rows, tables and wording on purpose; what each check guards is unchanged. Hand-made links
+     dropped while their words stayed (rm-046, 049, 060, 084, 103, 138, 167, 182, 186, 336) were put back on the cards, not re-pinned.
    Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -206,9 +209,18 @@ const srv = http.createServer((rq, rs) => {
   catch (e) { console.log("(playwright not on NODE_PATH — skipped)\n0 passed, 0 failed"); process.exit(0); }
   await new Promise((r) => srv.listen(8825, r));
   const b = await chromium.launch(process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {});
-  const page = await b.newPage({ viewport: { width: 900, height: 1000 } });
-  const errs = []; page.on("pageerror", (e) => errs.push(e.message));
+  /* A fresh page every 20 cards (2026-12-22): one page reloaded some 180 times over held 1.4 GB in its renderer, and Chromium was
+     killed for it part-way through ("Page crashed"), with every check before it green. The page-error guard goes onto each page. */
+  const errs = []; let page = null, opened = 0;
+  const freshPage = async () => {
+    if (page) await page.close();
+    page = await b.newPage({ viewport: { width: 900, height: 1000 } });
+    page.on("pageerror", (e) => errs.push(e.message));
+  };
+  await freshPage();
   const open = async (id) => {
+    if (opened && opened % 20 === 0) await freshPage();
+    opened++;
     await page.goto("http://127.0.0.1:8825/#card/" + id); await page.reload();
     await page.waitForFunction(() => document.querySelector("#cpgBack .abstract .ttip"), null, { timeout: 60000 });
     await page.waitForTimeout(600);
@@ -268,7 +280,7 @@ const srv = http.createServer((rq, rs) => {
   await open("rm-060");
   const h = await facts();
   check("rm-060 has its table of Romulus's Rome, the asylum first and the first triumph last", h.label === "Romulus's Rome, as tradition built it" && h.rows.length === 7 && /^The asylum/.test(h.rows[0][0]) && /^The first triumph/.test(h.rows[6][0]), JSON.stringify(h.rows.map((r) => r[0])));
-  check("rm-060's Senate opens the Roman Senate", h.links.includes("Senate=Roman_Senate") && !h.links.includes("Senate=Senate"), JSON.stringify(h.links.filter((x) => /Senate/.test(x))));
+  check("rm-060's Senate (in its table since the December 2026 audit) opens the Roman Senate", h.cellLinks.includes("Senate=Roman_Senate") && !h.links.concat(h.cellLinks).includes("Senate=Senate"), JSON.stringify(h.links.concat(h.cellLinks).filter((x) => /Senate/.test(x))));
   check("…and its table links no everyday birds or horses", !h.cellLinks.some((x) => /=(Bird|Horse)$/.test(x)), JSON.stringify(h.cellLinks));
   check("rm-060's picture is the 960px thumbnail", /\/960px-/.test(h.img), h.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -290,8 +302,8 @@ const srv = http.createServer((rq, rs) => {
   await open("rm-119");
   const L = await facts();
   check("rm-119 has the legion over time, Romulus first and the Late Empire last", L.label === "The legion over time" && L.rows.length === 8 && /^Romulus/.test(L.rows[0][0]) && /^Late Empire/.test(L.rows[7][0]), JSON.stringify(L.rows.map((r) => r[0])));
-  check("…its cells link hastati, triarii, velites and pilum, and no horse, republic or Greece", ["hastati=Hastati", "triarii=Triarii", "velites=Velites", "pilum=Pilum"].every((x) => L.cellLinks.includes(x)) && !L.cellLinks.some((x) => /=(Horse|Republic|Ancient_Greece)$/.test(x)), JSON.stringify(L.cellLinks));
-  check("rm-119's data section gives the strength", await page.evaluate(() => /Strength given/.test(document.querySelector("#cpgBack").textContent)));
+  check("…its cells link hastati, triarii, velites and maniples, and no horse, republic or Greece", ["hastati=Hastati", "triarii=Triarii", "velites=Velites", "maniples=Maniple_(military_unit)"].every((x) => L.cellLinks.includes(x)) && !L.cellLinks.some((x) => /=(Horse|Republic|Ancient_Greece)$/.test(x)), JSON.stringify(L.cellLinks));
+  check("rm-119's data section gives the strength", await page.evaluate(() => /Strength\s*3,000 – 5,000 foot/.test(document.querySelector("#cpgBack .dt").textContent)));
   check("rm-119's 300 horse is not the animal", !L.links.includes("horse=Horse"), JSON.stringify(L.links));
 
   await open("rm-175");
@@ -346,7 +358,7 @@ const srv = http.createServer((rq, rs) => {
   const Ca = await facts();
   check("rm-181 has the three wars with Rome", Ca.label === "Three wars with Rome" && Ca.rows.map((r) => r[0]).join() === "First,Second,Third", JSON.stringify(Ca.rows.map((r) => r[0])));
   check("…its cells open the battle of Mylae and link no emperor Claudius", Ca.cellLinks.includes("battle of Mylae=Battle_of_Mylae") && !Ca.cellLinks.some((x) => /=Claudius$/.test(x)), JSON.stringify(Ca.cellLinks));
-  check("rm-181 quotes Livy 21.1 on the most memorable of wars", /most memorable of all wars/.test(Ca.quote), Ca.quote.slice(0, 80));
+  check("rm-181 quotes Virgil on Carthage, the ancient city (Aeneid 1; Livy 21.1 on the war until the December 2026 audit)", /an ancient city stood— Carthage/.test(Ca.quote), Ca.quote.slice(0, 80));
   check("rm-181's data section gives the destruction, 146 BCE", await page.evaluate(() => /Destroyed\s*146 BCE/.test(document.querySelector("#cpgBack .dt").textContent)));
   check("rm-181's picture is the 960px thumbnail", /\/960px-/.test(Ca.img), Ca.img);
   const cw = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-groups]"); return h ? { g: h.getAttribute("data-map-groups"), span: h.getAttribute("data-map-span"), year: h.getAttribute("data-map-year") } : null; });
@@ -384,7 +396,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-327's rising opens the Third Servile War", Sp.links.includes("the rising=Third_Servile_War"), JSON.stringify(Sp.links));
   check("rm-327's picture is Vogel's Death of Spartacus at 960px", /960px-Tod_des_Spartacus/.test(Sp.img), Sp.img);
   check("rm-327's data section gives his largest army, 120,000 foot, and no crucified row", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Largest army\s*120,000 foot/.test(t) && !/Crucified/.test(t); }));
-  check("rm-327's background states the army at its largest", await page.evaluate(() => /120,000 foot soldiers, his army at its largest/.test(document.querySelector("#cpgBack").textContent)));
+  check("rm-327's background gives Appian's 120,000 foot soldiers", await page.evaluate(() => /Appian says, Spartacus marched on Rome with 120,000 foot soldiers/.test(document.querySelector("#cpgBack").textContent)));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const sm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card"); return { routes: h ? h.getAttribute("data-map-routes").split(";").length : 0, styles: h ? h.getAttribute("data-map-route-styles") : null, names: m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : [] }; });
@@ -395,7 +407,7 @@ const srv = http.createServer((rq, rs) => {
   const Ci = await facts();
   check("rm-336 has a new man's career, the quaestorship first and his death last", Ci.label === "A new man's career" && Ci.rows.length === 10 && /^106 BCE/.test(Ci.rows[0][0]) && /^Born/.test(Ci.rows[0][1]) && /^43 BCE/.test(Ci.rows[9][0]), JSON.stringify(Ci.rows.map((r) => r[0])));
   check("…its Dyrrachium is the town, not the battle", !Ci.cellLinks.some((x) => /=Battle_of_Dyrrhachium$/.test(x)), JSON.stringify(Ci.cellLinks));
-  check("rm-336 links Catiline's conspiracy, the Second Triumvirate and the proscription", ["Catiline's conspiracy=Catilinarian_conspiracy", "partners shared power=Second_Triumvirate", "list of their enemies=Proscription"].every((x) => Ci.links.includes(x)), JSON.stringify(Ci.links));
+  check("rm-336 links the new man, the Forum and Atticus, and not the three phrases the owner's own edit unlinked (baked 2026-12-17, 7e6cefca)", ["new man=Novus_homo", "Forum=Forum_Romanum", "Atticus=Titus_Pomponius_Atticus"].every((x) => Ci.links.includes(x)) && !["Catiline's conspiracy", "partners shared power", "list of their enemies"].some((t) => Ci.links.some((x) => x.startsWith(t + "="))), JSON.stringify(Ci.links));
   check("rm-336's picture is the 960px thumbnail", /\/960px-/.test(Ci.img), Ci.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
@@ -434,7 +446,7 @@ const srv = http.createServer((rq, rs) => {
   const Rb = await facts();
   check("rm-359 compares the three accounts of the crossing", Rb.label === "Three accounts of the crossing" && Rb.rows.map((r) => r[0]).join() === "Suetonius,Plutarch,Caesar", JSON.stringify(Rb.rows.map((r) => r[0])));
   check("rm-359's Sulla, senate and the senate's decree open the dictator, the Roman Senate and the final decree", ["Sulla=Lucius_Cornelius_Sulla", "senate=Roman_Senate", "the senate armed the magistrates against him=Senatus_consultum_ultimum"].every((x) => Rb.links.includes(x)) && !Rb.links.some((x) => /=(Marius_and_Sulla|Senate|Gaul|Ancient_Greece|Horse)$/.test(x)), JSON.stringify(Rb.links));
-  check("rm-359's data section gives the senate's decree and the 5,000 foot soldiers", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Senate decree\s*7 January 49 BCE/.test(t) && /Foot soldiers\s*5,000/.test(t); }));
+  check("rm-359's data section gives the night of the crossing and Plutarch's 5,000 foot", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Crossed\s*night of 10 to 11 January 49 BCE/.test(t) && /Army\s*5,000 foot/.test(t); }));
   check("rm-359's picture is the 960px thumbnail", /\/960px-/.test(Rb.img), Rb.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
@@ -450,9 +462,10 @@ const srv = http.createServer((rq, rs) => {
   check("rm-360 quotes Plutarch on Munda from the Library", /now first for his life/.test(Cw.quote), Cw.quote.slice(0, 80));
   check("rm-360's picture is Caesar's elephant denarius", /CaesarElephant\.jpg$/.test(Cw.img), Cw.img);
   const cwo = await page.evaluate(() => { const o = document.querySelector("#cpgBack .card-overview"), t = document.querySelector("#cpgBack .dt").textContent, tl = document.querySelector("#cpgBack .tl-key");
-    return { ov: !!o, after: !!(o && tl && (tl.compareDocumentPosition(o) & Node.DOCUMENT_POSITION_FOLLOWING)), text: o ? o.textContent : "", links: o ? [...o.querySelectorAll(".ttip")].map((s) => s.dataset.k) : [], dt: t }; });
-  check("rm-360 has an overview below its timeline: Caesarians against Pompeians, ended at Munda (2026-12-13, on request)", cwo.ov && cwo.after && /Caesarians/.test(cwo.text) && /Pompeians/.test(cwo.text) && /No treaty/.test(cwo.text) && !cwo.links.some((k) => /^(Juba|Starets|Horse|Treaty|Republic)$/.test(k)), JSON.stringify(cwo.links));
-  check("rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row", /Start\s*January 49 BCE/.test(cwo.dt) && /Pharsalus\s*9 August 48 BCE/.test(cwo.dt) && /Thapsus\s*6 April 46 BCE/.test(cwo.dt) && !/10 January/.test(cwo.dt) && !/Result/.test(cwo.dt), cwo.dt);
+    const ab = document.querySelector("#cpgBack .abstract");   // the Overview moved up between the answer box and the Background, the timeline staying below (renderBack's own comment; re-pinned 2026-12-22)
+    return { ov: !!o, after: !!(o && ab && tl && (o.compareDocumentPosition(ab) & Node.DOCUMENT_POSITION_FOLLOWING) && (ab.compareDocumentPosition(tl) & Node.DOCUMENT_POSITION_FOLLOWING)), text: o ? o.textContent : "", links: o ? [...o.querySelectorAll(".ttip")].map((s) => s.dataset.k) : [], dt: t }; });
+  check("rm-360 has an overview above its Background, the timeline below it: Caesarians against Pompeians, ended at Munda (2026-12-13, on request)", cwo.ov && cwo.after && /Caesarians/.test(cwo.text) && /Pompeians/.test(cwo.text) && /No treaty/.test(cwo.text) && !cwo.links.some((k) => /^(Juba|Starets|Horse|Treaty|Republic)$/.test(k)), JSON.stringify(cwo.links));
+  check("rm-360's data section starts in January 49 BCE (rm-359's month) and gives Pharsalus and Thapsus, with no Result row", /Start\s*January 49 BCE/.test(cwo.dt) && /Pharsalus\s*48 BCE/.test(cwo.dt) && /Thapsus\s*46 BCE/.test(cwo.dt) && !/10 January/.test(cwo.dt) && !/Result/.test(cwo.dt), cwo.dt);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const cwm = await page.evaluate(() => { const h = document.querySelector("#cpgBack .card-loc [data-map-routes]"), m = document.querySelector(".card-loc .map-card");
@@ -464,7 +477,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-369's Marcus Brutus, senate and theatre open Brutus, the Roman Senate and Pompey's theatre; Largo Argentina and the Greek words link nothing", ["Marcus Brutus=Marcus_Junius_Brutus", "senate=Roman_Senate", "theatre=Theatre_of_Pompey"].every((x) => Im.links.includes(x)) && !Im.links.some((x) => /=(Argentina|Ancient_Greece|Senate)$/.test(x)) && Im.cellLinks.includes("Marcus Brutus=Marcus_Junius_Brutus"), JSON.stringify(Im.links));
   check("rm-369 quotes Suetonius on the death itself (Julius 82)", /Thou, my son!/.test(Im.quote) && /three and twenty wounds/.test(Im.quote), Im.quote.slice(0, 80));
   check("rm-369's picture is the 960px thumbnail", /\/960px-/.test(Im.img), Im.img);
-  check("rm-369's data section gives the killing, the amnesty, the funeral and Philippi, and the card has no map (2026-12-13, on request)", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Caesar killed\s*15 March 44 BCE/.test(t) && /Amnesty\s*17 March 44 BCE/.test(t) && /Funeral\s*20 March 44 BCE/.test(t) && /Philippi\s*October 42 BCE/.test(t) && !document.querySelector("#cpgBack .card-loc"); }));
+  check("rm-369's data section gives the killing, the amnesty, the funeral and the 23 wounds, and the card has no map (2026-12-13, on request)", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Caesar killed\s*15 March 44 BCE/.test(t) && /Amnesty\s*17 March 44 BCE/.test(t) && /Funeral\s*20 March 44 BCE/.test(t) && /Wounds\s*23/.test(t) && !document.querySelector("#cpgBack .card-loc"); }));
 
   await open("rm-371");
   const Au = await facts();
@@ -472,7 +485,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-371's Actium, senate and republic open the battle, the Roman Senate and the Roman Republic; the table's wars open their battles", ["Actium=Battle_of_Actium", "senate=Roman_Senate", "republic=Roman_Republic"].every((x) => Au.links.includes(x)) && !Au.links.some((x) => /=(Actium|Senate|Republic|Chronology)$/.test(x)) && ["Philippi=Battle_of_Philippi", "Perusia=Perusine_War", "Naulochus=Battle_of_Naulochus"].every((x) => Au.cellLinks.includes(x)), JSON.stringify(Au.links));
   check("rm-371 quotes Augustus's own Res Gestae 34 from the Library", /transferred the republic from my own control/.test(Au.quote), Au.quote.slice(0, 80));
   check("rm-371's picture is the 960px thumbnail", /\/960px-/.test(Au.img), Au.img);
-  check("rm-371's data section adds Actium and keeps four rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Actium\s*2 September 31 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 4; }));
+  check("rm-371's data section has Actium among five rows, the tribune's power of 23 BCE added", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Actium\s*2 September 31 BCE/.test(t.textContent) && /Tribune.s power\s*23 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 5; }));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const aum = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -483,7 +496,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-383 has Antony's career, Gaul to his death at Alexandria", An.label === "Antony's career, step by step" && An.rows.length === 14 && An.rows[0][0] === "83 BCE" && An.rows[0][1] === "Born" && An.rows[13][0] === "30 BCE" && An.cellFn >= 14, JSON.stringify(An.rows.map((r) => r[0])));
   check("rm-383's senate, Philippi and Actium open the Roman Senate and the battles; chronologies, horse, propaganda and Media link nothing", ["senate=Roman_Senate", "Philippi=Battle_of_Philippi", "Actium=Battle_of_Actium"].every((x) => An.links.includes(x)) && !An.links.some((x) => /=(Senate|Chronology|Horse|Propaganda|Medes|Spoke|Armenia)$/.test(x)) && ["Octavia=Octavia_the_Younger", "senate=Roman_Senate"].every((x) => An.cellLinks.includes(x)), JSON.stringify(An.links));
   check("rm-383's picture is the 960px thumbnail", /\/960px-/.test(An.img), An.img);
-  check("rm-383's data section is birth, triumvir, Actium and death, four rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Triumvir\s*43 BCE/.test(t.textContent) && /Actium\s*2 September 31 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 4; }));
+  check("rm-383's data section is birth, triumvir, Actium and death, four rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Triumvir\s*43 BCE/.test(t.textContent) && /Actium\s*31 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 4; }));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const anm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -504,11 +517,11 @@ const srv = http.createServer((rq, rs) => {
   await open("rm-387");
   const Ac = await facts();
   check("rm-387 has the battle line, Antony's right to the armies on land", Ac.label === "The battle line" && Ac.rows.map((r) => r[0]).join() === "Antony's right,Centre,Antony's left,The rear,On land" && Ac.cellFn >= 5, JSON.stringify(Ac.rows.map((r) => r[0])));
-  check("rm-387 has an Overview below the Timeline, Octavian against Antony and Cleopatra", await page.evaluate(() => { const o = document.querySelector("#cpgBack .card-overview"); return !!o && /Octavian/.test(o.textContent) && /Antony and Cleopatra/.test(o.textContent) && /5,000/.test(o.textContent); }));
+  check("rm-387 has an Overview, Octavian against Antony and Cleopatra", await page.evaluate(() => { const o = document.querySelector("#cpgBack .card-overview"); return !!o && /Octavian/.test(o.textContent) && /Antony and Cleopatra/.test(o.textContent) && /5,000/.test(o.textContent); }));
   check("rm-387's horse, treaty and water link nothing", !Ac.links.concat(Ac.cellLinks).some((x) => /=(Horse|Treaty|Water)$/.test(x)) && Ac.cellLinks.includes("Agrippa=Marcus_Agrippa"), JSON.stringify(Ac.links));
   check("rm-387 quotes Plutarch on the walled town and Cleopatra's flight (Antony 66)", /storming of a walled town/.test(Ac.quote) && /hoisting their sails for flight/.test(Ac.quote), Ac.quote.slice(0, 80));
   check("rm-387's picture is the 960px thumbnail", /\/960px-/.test(Ac.img), Ac.img);
-  check("rm-387's data section keeps the date and the place, no Ships or Result row", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /2 September 31 BCE/.test(t.textContent) && !/Ships|Result/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 2; }));
+  check("rm-387's data section is the date, the place, Antony's fleet and the result (a battle's four tidbits)", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /2 September 31 BCE/.test(t.textContent) && [...t.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()).join("|") === "Date|Location|Antony's fleet|Result"; }));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const acm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -544,7 +557,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-439's table links the Golden House, Piso's conspiracy, Vindex and the Roman Senate; Greek, coins, gold, silver and Naples link nothing", ["Golden House=Domus_Aurea", "Piso's conspiracy=Pisonian_conspiracy", "Vindex=Gaius_Julius_Vindex", "Senate=Roman_Senate"].every((x) => Ne.cellLinks.includes(x)) && !Ne.links.concat(Ne.cellLinks).some((x) => /=(Ancient_Greece|Coinage|Gold|Silver|Senate|Chronology|Naples)$/.test(x)), JSON.stringify(Ne.cellLinks));
   check("rm-439 quotes Suetonius on his last hours (Nero 49)", /What an artist is now about to perish/.test(Ne.quote), Ne.quote.slice(0, 80));
   check("rm-439's picture is the 960px thumbnail", /\/960px-/.test(Ne.img), Ne.img);
-  check("rm-439's data section has the Great Fire and four rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Great Fire\s*19 July 64 CE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 4; }));
+  check("rm-439's data section is birth, reign, death and the name he was born with", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Reigned\s*54 – 68 CE/.test(t.textContent) && [...t.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()).join("|") === "Birth|Reigned|Death|Born as"; }));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const nem = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -556,7 +569,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-443's Britain opens Roman Britain; Suetonius Paulinus, coins, Greek and colony link nothing", Bo.links.includes("Britain=Roman_Britain") && !Bo.links.concat(Bo.cellLinks).some((x) => /=(Great_Britain|Coinage|Ancient_Greece|Suetonius|Colony)$/.test(x)) && ["Camulodunum=Camulodunum", "Londinium=Londinium"].every((x) => Bo.cellLinks.includes(x)), JSON.stringify(Bo.cellLinks));
   check("rm-443 keeps her speech (Annals 14.35)", /avenging lost freedom/.test(Bo.quote), Bo.quote.slice(0, 80));
   check("rm-443's picture is the 960px thumbnail", /\/960px-/.test(Bo.img), Bo.img);
-  check("rm-443's data section gives the rising, Tacitus's 70,000 and her death", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Rising\s*60 or 61 CE/.test(t) && /70,000/.test(t) && /Death/.test(t); }));
+  check("rm-443's data section gives the rising, her death, her husband and her name", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Rising\s*60 or 61 CE/.test(t) && /Death\s*60 or 61 CE/.test(t) && /Husband\s*Prasutagus/.test(t) && /Name/.test(t); }));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const bom = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -580,7 +593,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-475's table links Elagabalus, Severus Alexander and the venationes", ["Elagabalus=Elagabalus", "Severus Alexander=Severus_Alexander", "venationes=Venatio"].every((x) => Co.cellLinks.includes(x)), JSON.stringify(Co.cellLinks));
   check("rm-475 quotes Dio on the opening games (66.25)", /nine thousand/.test(Co.quote), Co.quote.slice(0, 80));
   check("rm-475's picture is the 960px thumbnail", /\/960px-/.test(Co.img), Co.img);
-  check("rm-475's data section gives begun, dedicated, last hunts and seating", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Begun\s*c\. 70 CE/.test(t) && /Dedicated\s*80 CE/.test(t) && /Last hunts\s*523 CE/.test(t) && /45,000/.test(t) && !/Height/.test(t); }));
+  check("rm-475's data section gives begun, dedicated, size and seating", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Begun\s*c\. 70 CE/.test(t) && /Dedicated\s*80 CE/.test(t) && /Size\s*188 m/.test(t) && /45,000/.test(t) && !/Height/.test(t); }));
 
   await open("rm-478");
   const Pm = await facts();
@@ -588,7 +601,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-478 links Sulla and the Roman colony by hand; Regulus and tastes link nothing", Pm.links.includes("Sulla=Lucius_Cornelius_Sulla") && Pm.links.includes("colony=Colonia_(Roman)") && !Pm.links.some((x) => /=(Marcus_Atilius_Regulus|Taste|Marius_and_Sulla)$/.test(x)), JSON.stringify(Pm.links));
   check("rm-478 keeps Dio on the two cities buried (Roman History 66.23)", /Herculaneum and Pompeii/.test(Pm.quote), Pm.quote.slice(0, 80));
   check("rm-478's picture is the 960px thumbnail", /\/960px-/.test(Pm.img), Pm.img);
-  check("rm-478's data section gives the colony, the earthquake, the burial and the excavation", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Roman colony\s*80 BCE/.test(t) && /62 or 63 CE/.test(t) && /Buried\s*79 CE/.test(t) && /1748/.test(t); }));
+  check("rm-478's data section gives the colony, the burial, the excavation and the population", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Roman colony\s*80 BCE/.test(t) && /Buried\s*79 CE/.test(t) && /1748/.test(t) && /Population\s*10,000 to 15,000/.test(t); }));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const pom = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -600,7 +613,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-506's Britain opens Roman Britain, never Great Britain; the table links the Antonine Wall and Severus", Hw.links.includes("Britain=Roman_Britain") && !Hw.links.concat(Hw.cellLinks).some((x) => /=Great_Britain$/.test(x)) && ["Antonine Wall=Antonine_Wall", "Septimius Severus=Septimius_Severus"].every((x) => Hw.cellLinks.includes(x)), JSON.stringify(Hw.cellLinks));
   check("rm-506 keeps Dio on the crossing (Roman History 73.8)", /crossing the wall/.test(Hw.quote), Hw.quote.slice(0, 80));
   check("rm-506's picture is the 960px thumbnail", /\/960px-/.test(Hw.img), Hw.img);
-  check("rm-506's data section gives begun, complete by and garrisons left, no length", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Begun\s*c\. 122 CE/.test(t) && /138 CE/.test(t) && /407/.test(t) && !/Length/.test(t); }));
+  check("rm-506's data section gives begun, the garrison, the garrisons' leaving and the length", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Begun\s*c\. 122 CE/.test(t) && /138 CE/.test(t) && /407/.test(t) && /Length\s*80 miles/.test(t); }));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const hwm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -734,7 +747,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-766 has Claudius's answers to Alexandria, honours to the Jews", Ax.label === "Claudius's answers to Alexandria" && Ax.rows.length === 8 && /birthday/.test(Ax.rows[0][0]) && /Jews/.test(Ax.rows[7][0]) && Ax.cellFn >= 16, JSON.stringify(Ax.rows.map((r) => r[0].slice(0, 30))));
   check("rm-766's table links Pharos, Pelusium, the ephebes and Roman Syria", ["Pharos=Pharos_(island)", "Pelusium=Pelusium", "ephebes=Ephebos", "Syria=Roman_Syria"].every((x) => Ax.cellLinks.includes(x)), JSON.stringify(Ax.cellLinks));
   check("rm-766 links Roman Egypt, the Indian trade, the letter, Theophilus, the Serapeum and Cyril; no river delta, horse, generic treaty, senate, envoy or citizenship", ["Egypt=Roman_Egypt", "India=Indo-Roman_trade_relations", "letter=Letter_of_Claudius_to_the_Alexandrians", "Theophilus=Theophilus_I_of_Alexandria", "Serapeum=Serapeum_of_Alexandria", "Cyril=Cyril_of_Alexandria"].every((x) => Ax.links.includes(x)) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(River_delta|Horse|Treaty|Senate|Envoy|Citizenship|Ancient_Egypt)$/.test(s.dataset.k))), JSON.stringify(Ax.links));
-  check("rm-766's data section is founding, Roman rule and the Arab treaty (Claudius writes left it, 2026-12-17, on request)", await page.evaluate(() => [...document.querySelectorAll(".dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Founded|Roman rule from|Arab treaty"));
+  check("rm-766's data section is founding, Octavian's arrival, the Arab treaty and its free residents (Claudius writes left it, 2026-12-17, on request)", await page.evaluate(() => [...document.querySelectorAll(".dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Founded|Octavian arrived|Arab treaty|Free residents"));
   check("rm-766 cites sources 6 and 8 in its background", await page.evaluate(() => !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="6"]') && !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="8"]')));
   check("rm-766 keeps Dio's cross-wall (78.23)", /cross-wall/.test(Ax.quote), Ax.quote.slice(0, 60));
   check("rm-766's picture is the 960px Kom el-Dikka theatre", /\/960px-Alexandria%2C_Kom_el-Dikka/.test(Ax.img), Ax.img);
@@ -759,7 +772,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-904 has Jupiter's titles and temples, Optimus Maximus to Tonans", Jp.label === "Jupiter's titles and temples" && Jp.rows.length === 5 && Jp.rows[0][0] === "Optimus Maximus" && Jp.rows[4][0] === "Tonans" && /22 BCE/.test(Jp.rows[4][2]) && Jp.cellFn >= 10, JSON.stringify(Jp.rows.map((r) => r[0])));
   check("rm-904's table links the four temples and the fetials", ["on the Capitol=Temple_of_Jupiter_Optimus_Maximus", "built=Temple_of_Jupiter_Stator_(3rd_century_BC)", "restored=Temple_of_Jupiter_Feretrius", "fetials=Fetial", "on the Capitol=Temple_of_Jupiter_Tonans"].every((x) => Jp.cellLinks.includes(x)), JSON.stringify(Jp.cellLinks));
   check("rm-904's senate is Rome's; the First Punic War's Regulus, modern Spain and the generic treaty link nothing", Jp.links.includes("senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Marcus_Atilius_Regulus|Spain|Treaty)$/.test(s.dataset.k))), JSON.stringify(Jp.links));
-  check("rm-904's data section ends with Jupiter Tonans, 22 BCE", await page.evaluate(() => [...document.querySelectorAll(".dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Worship attested|Capitol temple|Jupiter Stator|Jupiter Tonans"));
+  check("rm-904's data section is aspect, counterpart, main temple and epithets, Tonans among them", await page.evaluate(() => [...document.querySelectorAll(".dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Aspect|Counterpart|Main temple|Epithets"));
   check("rm-904 keeps 15 sources of its own; its family's come after them", require(__dirname + "/card-io.js").loadCards().cards.find((x) => x.id === "rm-904").sources.length === 15);
   check("rm-904 keeps Livy on the Capitol temple (2.8)", /Capitol had not yet been dedicated/.test(Jp.quote), Jp.quote.slice(0, 60));
   check("rm-904's picture is the 960px Jupiter of Smyrna", /\/960px-Jupiter_Smyrna/.test(Jp.img), Jp.img);
@@ -769,7 +782,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-908 has Mars in the calendar, 27 February to 19 October", Ms.label === "Mars in the calendar" && Ms.rows.length === 7 && Ms.rows[0][0] === "27 February" && Ms.rows[6][0] === "19 October" && Ms.cellFn >= 7, JSON.stringify(Ms.rows.map((r) => r[0])));
   check("rm-908's table links the Salii, the ancilia and the Campus Martius", ["Salii", "Ancile", "Campus_Martius"].every((k) => Ms.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Ms.cellLinks));
   check("rm-908's new forum is Augustus's; altar, crops, cattle and hymns link nothing", Ms.links.includes("new forum=Forum_of_Augustus") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Greek_altar|Crop|Cattle|Hymn)$/.test(s.dataset.k))), JSON.stringify(Ms.links));
-  check("rm-908's data section is his earliest attested worship, c. 500 BCE", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /Worship attested\s*c\. 500 BCE/.test(t.textContent) && t.querySelectorAll(".dt-k").length === 1; }));
+  check("rm-908's data section opens with his earliest attested worship, c. 500 BCE, then aspect, temple and sons", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt"); return /^\s*First attested\s*c\. 500 BCE/.test(t.textContent) && [...t.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()).join("|") === "First attested|Aspect|Main temple|Sons"; }));
   check("rm-908 keeps Livy on the twelve Salii (1.20)", /twelve Salii/.test(Ms.quote), Ms.quote.slice(0, 60));
   check("rm-908's picture is Carole Raddato's 960px colossal Mars", /\/960px-Colossal_statue_of_Mars%2C_end_of_1st_century/.test(Ms.img), Ms.img);
 
@@ -778,7 +791,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-909 has Venus's temples at Rome, Obsequens to Venus and Roma", Vn.label === "Venus's temples at Rome" && Vn.rows.length === 7 && /^Venus Obsequens/.test(Vn.rows[0][0]) && /^Venus and Roma/.test(Vn.rows[6][0]) && Vn.cellFn >= 9, JSON.stringify(Vn.rows.map((r) => r[0])));
   check("rm-909's table links the Capitol, the Ligurians, Pompey's theatre and Hadrian", ["Capitoline_Hill", "Ligurians", "Theatre_of_Pompey", "Hadrian"].every((k) => Vn.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Vn.cellLinks));
   check("rm-909's Greek is ancient Greece and Mars Ultor the temple; the battle of the Colline Gate, the Romani and Venus herself link nothing", Vn.links.includes("Greek=Ancient_Greece") && Vn.links.includes("Mars Ultor=Temple_of_Mars_Ultor") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Greece|Battle_of_the_Colline_Gate|Romani_people|Venus_\(mythology\))$/.test(s.dataset.k))), JSON.stringify(Vn.links));
-  check("rm-909's data section is only her earliest attested worship, 295 BCE (2026-12-17, on request)", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Worship attested" && /295 BCE/.test(document.querySelector("#cpgBack .dt").textContent)));
+  check("rm-909's data section opens with her earliest attested worship, the temple of 295 BCE, then aspect, Greek match and son (four tidbits, 2026-12-19, on request; one row before)", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "First temple|Aspect|Greek match|Son" && /295 BCE/.test(document.querySelector("#cpgBack .dt").textContent)));
   check("rm-909 keeps Livy on the matrons' fines (10.31)", /fines which they were condemned to pay/.test(Vn.quote), Vn.quote.slice(0, 60));
   check("rm-909's picture is the 960px Capitoline Venus", /\/960px-Capitoline_Venus/.test(Vn.img), Vn.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -791,7 +804,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-912 has Saturn's temple in the Forum, the legend to 1440", Sa.label === "Saturn's temple in the Forum" && Sa.rows.length === 7 && Sa.rows[0][0] === "Legend" && Sa.rows[6][0] === "1440" && Sa.cellFn >= 9, JSON.stringify(Sa.rows.map((r) => r[0])));
   check("rm-912's table links Hercules, the Capitol, the Alps and the senate", ["Hercules", "Capitoline_Hill", "Alps", "Roman_Senate"].every((k) => Sa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Sa.cellLinks));
   check("rm-912's Greek is ancient Greece and the temple and treasury are linked; modern Greece, the Greek altar, Truth and the emperor Titus link nothing", Sa.links.includes("Greek=Ancient_Greece") && Sa.links.includes("his temple=Temple_of_Saturn") && Sa.links.includes("state treasury=Aerarium") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Greece|Greek_altar|Truth|Titus)$/.test(s.dataset.k))), JSON.stringify(Sa.links));
-  check("rm-912's data section is the temple, its rebuilding and Thugga's shrine", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Temple dedicated|Rebuilt|Thugga shrine"));
+  check("rm-912's data section is aspect, Greek match, festival and temple", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Aspect|Greek match|Festival|Temple held"));
   check("rm-912 keeps Virgil on Saturn's golden age (Aeneid 8)", /an exiled King/.test(Sa.quote), Sa.quote.slice(0, 60));
   check("rm-912's picture is the 960px Pompeii fresco", /\/960px-Saturn_with_head_protected/.test(Sa.img), Sa.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -815,9 +828,9 @@ const srv = http.createServer((rq, rs) => {
   check("rm-001 has the languages of ancient Italy, Etruscan to Greek", It.label === "The languages of ancient Italy" && It.rows.length === 7 && It.rows[0][0] === "Etruscan" && It.rows[6][0] === "Greek" && It.cellFn >= 8, JSON.stringify(It.rows.map((r) => r[0])));
   check("rm-001's table links Capua, Latium, Campania, Padua and Magna Graecia", ["Capua", "Latium", "Campania", "Padua", "Magna_Graecia"].every((k) => It.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(It.cellLinks));
   check("rm-001's citizenship is Rome's and its Gauls Cisalpine; peninsula, Roman Italy, Roman law, gene, spoke and colony link nothing", It.links.includes("citizenship=Roman_citizenship") && It.links.includes("Gauls=Cisalpine_Gaul") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Peninsula|Roman_Italy|Roman_law|Gene|Citizenship|Spoke|Colony|Alphabet)$/.test(s.dataset.k))), JSON.stringify(It.links));
-  check("rm-001's data section is the Iron Age, the Social War and the Lex Roscia", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Iron Age begins|Social War|Lex Roscia"));
+  check("rm-001's data section is the span, the Social War, the peoples and the mountains between", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Span|Social War|Peoples|Divided by"));
   check("rm-001 keeps Strabo on Oenotria (5.1.1)", /merely understood Oenotria/.test(It.quote), It.quote.slice(0, 60));
-  check("rm-001's picture is the 960px hut urn", /\/960px-Urn_in_the_form_of_a_hut/.test(It.img), It.img);
+  check("rm-001's picture is Havell's map of central Italy, naming the regions (the hut urn until the December 2026 audit)", /\/1280px-Republican_Rome/.test(It.img), It.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const itm = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -826,8 +839,8 @@ const srv = http.createServer((rq, rs) => {
   const Ap = await facts();
   check("rm-002 has the Apennines in Rome's story, Polybius to the 2016 earthquakes", Ap.label === "The Apennines in Rome's story" && Ap.rows.length === 6 && Ap.rows[1][0] === "321 BCE" && Ap.rows[5][0] === "2016" && Ap.cellFn >= 6, JSON.stringify(Ap.rows.map((r) => r[0])));
   check("rm-002's table links the Caudine Forks, the Samnites, Cannae, Varro and Saepinum", ["Caudine_Forks", "Samnites", "Battle_of_Cannae", "Marcus_Terentius_Varro", "Saepinum"].every((k) => Ap.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Ap.cellLinks));
-  check("rm-002's Aufidus names Cannae; Roman Italy, peninsula, clay and sheep link nothing", Ap.links.includes("Cannae=Battle_of_Cannae") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Roman_Italy|Peninsula|Clay|Sheep)$/.test(s.dataset.k))), JSON.stringify(Ap.links));
-  check("rm-002's data section is Cannae, the Saepinum order and the earthquakes", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Cannae|Saepinum order|Earthquakes"));
+  check("rm-002's table names Cannae; Roman Italy, peninsula, clay and sheep link nothing", Ap.cellLinks.some((x) => x.endsWith("=Battle_of_Cannae")) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Roman_Italy|Peninsula|Clay|Sheep)$/.test(s.dataset.k))), JSON.stringify(Ap.links));
+  check("rm-002's data section is length, highest massif, direction and the watershed", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Length|Highest massif|Runs|Divides"));
   check("rm-002 keeps Polybius on the Aufidus (3.110)", /pierced by the Aufidus/.test(Ap.quote), Ap.quote.slice(0, 60));
   check("rm-002's picture is the 960px Campo Imperatore", /\/960px-Campo_Imperatore/.test(Ap.img), Ap.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -836,10 +849,10 @@ const srv = http.createServer((rq, rs) => {
   check("rm-002's map marks Rome, the Caudine Forks, Cannae, Reate, Saepinum, Amatrice and Norcia", ["Rome", "Caudine Forks", "Cannae", "Reate", "Saepinum", "Amatrice", "Norcia"].every((x) => apm.includes(x)), JSON.stringify(apm));
   await open("rm-003");
   const Tb = await facts();
-  check("rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE", Tb.label === "The Tiber through Rome's history" && Tb.rows.length === 8 && Tb.rows[0][0] === "414 BCE" && Tb.rows[7][0] === "398 CE" && Tb.cellFn >= 8, JSON.stringify(Tb.rows.map((r) => r[0])));
+  check("rm-003 has the Tiber through Rome's history, 414 BCE to 398 CE, then the flood of 1870", Tb.label === "The Tiber through Rome's history" && Tb.rows.length === 9 && Tb.rows[0][0] === "414 BCE" && Tb.rows[7][0] === "398 CE" && Tb.rows[8][0] === "1870" && Tb.cellFn >= 8, JSON.stringify(Tb.rows.map((r) => r[0])));
   check("rm-003's table links the Aqua Appia, the Campus Martius, Claudius, Ostia and Portus", ["Aqua_Appia", "Campus_Martius", "Claudius", "Ostia_Antica", "Portus"].every((k) => Tb.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Tb.cellLinks));
   check("rm-003's Senate is Rome's; Roman Italy, Vatican City and water link nothing", Tb.links.includes("Senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Roman_Italy|Vatican_City|Water|Senate)$/.test(s.dataset.k))), JSON.stringify(Tb.links));
-  check("rm-003's data section is the first flood, the first aqueduct, the Claudian harbour and the last flood", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "First flood|First aqueduct|Claudian harbour|Last flood"));
+  check("rm-003's data section is length, source, mouth and ancient names", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Length|Rises|Flows into|Ancient names"));
   check("rm-003 keeps Tacitus on the flood under Tiberius (Annals 1.76)", /swollen by continuous rains/.test(Tb.quote), Tb.quote.slice(0, 60));
   check("rm-003's picture is the 960px Ponte Cestio", /\/960px-Roma%2C_Tevere_e_Ponte_Cestio/.test(Tb.img), Tb.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -848,7 +861,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-003's map marks Rome, Monte Fumaiolo, Ostia and Portus", ["Rome", "Monte Fumaiolo", "Ostia", "Portus"].every((x) => tbm.includes(x)), JSON.stringify(tbm));
   await open("rm-022");
   const Et = await facts();
-  check("rm-022 has Etruria's 12 cities by their three names, Veii to Faesulae", Et.label === "Etruria's cities, by their three names" && Et.rows.length === 12 && Et.rows[0][0] === "Veii" && Et.rows[11][0] === "Faesulae" && Et.rows[4][2] === "Orvieto", JSON.stringify(Et.rows.map((r) => r[0])));
+  check("rm-022 has 11 of Etruria's cities (12 until the December 2026 audit) by their three names, Veii to Faesulae", Et.label === "Etruria's cities, by their three names" && Et.rows.length === 11 && Et.rows[0][0] === "Veii" && Et.rows[10][0] === "Faesulae" && /^Orvieto/.test(Et.rows[4][2]), JSON.stringify(Et.rows.map((r) => r[0])));
   check("rm-022's table links Veii, Caere, Tarquinia and Vulci", ["Veii", "Caere", "Tarquinia", "Vulci"].every((k) => Et.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Et.cellLinks));
   check("rm-022 links Dionysius, Hiero and the Social War; Roman Italy, gene and colony link nothing", ["Dionysius=Dionysius_of_Halicarnassus", "Hiero=Hiero_I_of_Syracuse", "Social War=Social_War_(91–87_BCE)"].every((x) => Et.links.includes(x)) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Roman_Italy|Gene|Colony)$/.test(s.dataset.k))), JSON.stringify(Et.links));
   check("rm-022 keeps Livy on the Tuscans' sway (5.33)", /sway of the Tuscans/.test(Et.quote), Et.quote.slice(0, 60));
@@ -872,7 +885,7 @@ const srv = http.createServer((rq, rs) => {
   const Sh = await facts();
   check("rm-048 has seven hills in two ancient accounts, Palatine to Viminal", Sh.label === "Seven hills, two ancient accounts" && Sh.rows.length === 7 && Sh.rows[0][0] === "Palatine" && Sh.rows[6][0] === "Viminal" && /Tullus Hostilius/.test(Sh.rows[3][2]) && Sh.cellFn >= 14, JSON.stringify(Sh.rows.map((r) => r[0])));
   check("rm-048's table links the Palatine, the Capitoline, the Aventine and the kings", ["Palatine_Hill", "Capitoline_Hill", "Aventine_Hill", "Ancus_Marcius", "Tullus_Hostilius", "Servius_Tullius"].every((k) => Sh.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Sh.cellLinks));
-  check("rm-048's data section is the burials moved, c. 1000 – 800 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Burials moved" && /c. 1000 – 800 BCE/.test(document.querySelector("#cpgBack .dt .dt-v").textContent)));
+  check("rm-048's data section is the settlement's growth, c. 950 – 800 BCE, the hills walled first and later, and the rock", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Settlement grows|Walled first|Walled later|Rock" && /c. 950 – 800 BCE/.test(document.querySelector("#cpgBack .dt .dt-v").textContent)));
   check("rm-048 keeps Livy on Servius's hills (1.44)", /Quirinal and Viminal/.test(Sh.quote), Sh.quote.slice(0, 60));
   check("rm-048's picture is the 960px plan of the seven hills", /\/960px-Seven_Hills_of_Rome\.svg\.png/.test(Sh.img), Sh.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -881,7 +894,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-048's map marks the hills between the Monti Sabatini and the Alban Hills", ["Seven Hills of Rome", "Monti Sabatini", "Alban Hills"].every((x) => shm.includes(x)), JSON.stringify(shm));
   await open("rm-049");
   const Pl = await facts();
-  check("rm-049 has the Palatine through the centuries, the Iron Age to the empire", Pl.label === "The Palatine through the centuries" && Pl.rows.length === 7 && Pl.rows[0][0] === "Iron Age" && Pl.rows[6][0] === "the empire" && Pl.cellFn >= 9, JSON.stringify(Pl.rows.map((r) => r[0])));
+  check("rm-049 has the Palatine through the centuries, the Iron Age to the empire", Pl.label === "The Palatine through the centuries" && Pl.rows.length === 8 && Pl.rows[0][0] === "Iron Age" && Pl.rows[7][0] === "the empire" && Pl.cellFn >= 9, JSON.stringify(Pl.rows.map((r) => r[0])));
   check("rm-049's table links the temple of Apollo Palatinus and Nero", ["Temple_of_Apollo_Palatinus", "Nero"].every((k) => Pl.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Pl.cellLinks));
   check("rm-049's first settlement never opens Augustus's settlement of 27 BCE", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => s.dataset.k === "First_settlement_of_27_BCE")));
   check("rm-049 keeps Livy on the augury (1.7)", /Romulus chose the Palatine/.test(Pl.quote), Pl.quote.slice(0, 60));
@@ -894,14 +907,14 @@ const srv = http.createServer((rq, rs) => {
   check("rm-050 keeps Livy on the head in the foundations (1.55)", /head of the world/.test(Cp.quote), Cp.quote.slice(0, 60));
   await open("rm-054");
   const Wf = await facts();
-  check("rm-054 has the wolf and twins in statues and coins, 296 BCE to the 15th century", Wf.label === "The wolf and twins, statues and coins" && Wf.rows.length === 6 && Wf.rows[0][0] === "296 BCE" && Wf.rows[5][0] === "15th century" && Wf.cellFn >= 8, JSON.stringify(Wf.rows.map((r) => r[0])));
+  check("rm-054 has the wolf and twins in statues and coins, 296 BCE to 1471 and after", Wf.label === "The wolf and twins, statues and coins" && Wf.rows.length === 6 && Wf.rows[0][0] === "296 BCE" && Wf.rows[5][0] === "1471 and after" && Wf.cellFn >= 8, JSON.stringify(Wf.rows.map((r) => r[0])));
   check("rm-054's table links the Lupercal", Wf.cellLinks.some((x) => x.endsWith("=Lupercal")), JSON.stringify(Wf.cellLinks));
   check("rm-054 names no modern scholar but the restorer, links Dionysius and the Roman Republic, and links no bronze, wolf, clay, coins or Asia", !/Colonna/.test(await page.evaluate(() => document.querySelector("#cpgBack .abstract").textContent)) && Wf.links.includes("Republic=Roman_Republic") && Wf.links.includes("Dionysius=Dionysius_of_Halicarnassus") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Bronze|Wolf|Roman_Italy|Republic|Clay|Coinage|Asia)$/.test(s.dataset.k))), JSON.stringify(Wf.links));
   check("rm-054 keeps Livy on the Ogulnii's wolf (10.23)", /teats of the wolf/.test(Wf.quote), Wf.quote.slice(0, 60));
   check("rm-054's picture is the 960px Capitoline she-wolf", /\/960px-Capitoline_she-wolf/.test(Wf.img), Wf.img);
   await open("rm-058");
   const Sb = await facts();
-  check("rm-058 has the seizure by whose account, Livy to the 30 of another version", Sb.label === "The seizure, by whose account" && Sb.rows.length === 6 && /^Livy/.test(Sb.rows[0][0]) && /^683/.test(Sb.rows[2][2]) && /^527/.test(Sb.rows[4][2]) && /^30/.test(Sb.rows[5][2]), JSON.stringify(Sb.rows.map((r) => r[0])));
+  check("rm-058 has the seizure by whose account, Livy to the 30 of another version", Sb.label === "The seizure, by whose account" && Sb.rows.length === 6 && /^Livy/.test(Sb.rows[0][0]) && /^683/.test(Sb.rows[2][2]) && /^527/.test(Sb.rows[3][2]) && /^30/.test(Sb.rows[5][2]), JSON.stringify(Sb.rows.map((r) => r[0])));
   check("rm-058's table links Fabius Pictor; envoys and the Umbrian language link nothing", Sb.cellLinks.some((x) => x.endsWith("=Quintus_Fabius_Pictor")) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Envoy|Umbrian_language)$/.test(s.dataset.k))), JSON.stringify(Sb.cellLinks));
   check("rm-058 keeps Livy on the signal (1.9)", /carry off the virgins/.test(Sb.quote), Sb.quote.slice(0, 60));
   check("rm-058's picture is the 960px Basilica Aemilia frieze", /\/960px-Fregio_della_basilica_emilia/.test(Sb.img), Sb.img);
@@ -913,29 +926,29 @@ const srv = http.createServer((rq, rs) => {
   const Cm = await facts();
   check("rm-068 has the Circus Maximus stage by stage, legend to 103 CE", Cm.label === "The Circus Maximus, stage by stage" && Cm.rows.length === 8 && Cm.rows[0][0] === "legend" && Cm.rows[2][0] === "329 BCE" && Cm.rows[7][0] === "103 CE" && /obelisk/.test(Cm.rows[5][1]) && Cm.cellFn >= 9, JSON.stringify(Cm.rows.map((r) => r[0])));
   check("rm-068's table links Tarquinius Priscus, Caesar, the great fire and Trajan", ["Tarquinius_Priscus", "Julius_Caesar", "Great_Fire_of_Rome", "Trajan"].every((k) => Cm.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Cm.cellLinks));
-  check("rm-068's chariot races open chariot racing; the chariot, the Greek altar and water link nothing", Cm.links.includes("Chariot races=Chariot_racing") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Chariot|Greek_altar|Water|Consus)$/.test(s.dataset.k))), JSON.stringify(Cm.links));
-  check("rm-068's data section is the gates, the enlargement, the great fire and the reopening, no size", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Starting gates|Enlarged|Great fire|Reopened"));
+  check("rm-068's chariot races open chariot racing; the chariot, the Greek altar and water link nothing", Cm.links.some((x) => x.endsWith("=Chariot_racing")) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Chariot|Greek_altar|Water|Consus)$/.test(s.dataset.k))), JSON.stringify(Cm.links));
+  check("rm-068's data section is the gates, the enlargement, the reopening and the length", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Starting gates|Enlarged|Reopened|Length"));
   check("rm-068 keeps Livy on the first stands (1.35)", /now called Maximus/.test(Cm.quote), Cm.quote.slice(0, 60));
   check("rm-068's picture is the 960px valley of the circus", /\/960px-Rome_%28IT%29%2C_Palatin_--_2013/.test(Cm.img), Cm.img);
   await open("rm-073");
   const Cen = await facts();
-  check("rm-073 has the citizen counts, tradition to 74 CE", Cen.label === "The citizen counts the sources record" && Cen.rows.length === 6 && Cen.rows[0][0] === "the first, by tradition" && Cen.rows[1][2].startsWith("4,063,000") && Cen.rows[4][2].startsWith("5,984,072") && Cen.rows[5][0] === "74 CE" && Cen.cellFn >= 7, JSON.stringify(Cen.rows.map((r) => r[0])));
+  check("rm-073 has the citizen counts, tradition to 74 CE", Cen.label === "Citizen counts the sources record" && Cen.rows.length === 7 && Cen.rows[0][0] === "the first, by tradition" && Cen.rows[3][2].startsWith("4,063,000") && Cen.rows[5][2].startsWith("5,984,072") && Cen.rows[6][0] === "74 CE" && Cen.cellFn >= 7, JSON.stringify(Cen.rows.map((r) => r[0])));
   check("rm-073's table links Servius, Agrippa, Tiberius, Claudius and Vespasian", ["Servius_Tullius", "Marcus_Agrippa", "Tiberius", "Claudius", "Vespasian"].every((k) => Cen.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Cen.cellLinks));
   check("rm-073's Republic is the Roman Republic, not the bare word", Cen.links.includes("Republic=Roman_Republic") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => s.dataset.k === "Republic")), JSON.stringify(Cen.links));
-  check("rm-073's data section adds the last Augustan census", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Censors from|Augustan census|Last of Augustus|Last lustrum"));
+  check("rm-073's data section is the first censors, Augustus's first census, the last lustrum and King Servius", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Censors from|Augustus's first|Last lustrum|Credited to"));
   check("rm-073's picture is the 960px census frieze", /\/960px-Altar_Domitius_Ahenobarbus_Louvre_n3/.test(Cen.img), Cen.img);
   await open("rm-083");
   const Pt = await facts();
   check("rm-083 has the patrician order from Romulus to Claudius", Pt.label === "The patrician order across the centuries" && Pt.rows.length === 7 && /Romulus/.test(Pt.rows[0][0]) && Pt.rows[3][0] === "445 BCE" && Pt.rows[5][0] === "300 BCE" && Pt.rows[6][0] === "Caesar to 48 CE" && Pt.cellFn >= 8, JSON.stringify(Pt.rows.map((r) => r[0])));
   check("rm-083's table links Romulus, Tullus Hostilius, the Ogulnian law and the three who made new patricians", ["Romulus", "Tullus_Hostilius", "Lex_Ogulnia", "Julius_Caesar", "Augustus", "Claudius"].every((k) => Pt.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Pt.cellLinks));
-  check("rm-083's Republic and senate are Rome's; no caste, no birds", Pt.links.includes("Republic=Roman_Republic") && Pt.links.includes("senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Republic|Senate|Caste_system_in_India|Bird)$/.test(s.dataset.k))), JSON.stringify(Pt.links));
+  check("rm-083's Republic is Rome's, and no generic senate; no caste, no birds", Pt.links.includes("Republic=Roman_Republic") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Republic|Senate|Caste_system_in_India|Bird)$/.test(s.dataset.k))), JSON.stringify(Pt.links));
   check("rm-083's background names no modern scholar", await page.evaluate(() => !/Cornell|Forsythe|Lanfranchi/.test(document.querySelector("#cpgBack .abstract").textContent)));
   check("rm-083's picture is the 960px Ara Pacis procession", /\/960px-thumbnail\.jpg$/.test(Pt.img) && /Ara_Pacis/.test(Pt.img), Pt.img);
   await open("rm-084");
   const Pleb = await facts();
   check("rm-084 has the quarrel of the orders, 494 to 27 BCE", Pleb.label === "The quarrel of the orders, step by step" && Pleb.rows.length === 7 && Pleb.rows[0][0] === "494 BCE" && Pleb.rows[5][0] === "287 BCE" && Pleb.rows[6][0] === "133 – 27 BCE" && Pleb.cellFn >= 7, JSON.stringify(Pleb.rows.map((r) => r[0])));
   check("rm-084's table links the secession, the tribunes, the Twelve Tables, the praetorship, the Hortensian law and Tiberius Gracchus", ["Secessio_plebis", "Tribune_of_the_plebs", "Twelve_Tables", "Praetor", "Lex_Hortensia", "Tiberius_Gracchus"].every((k) => Pleb.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Pleb.cellLinks));
-  check("rm-084's Senate is Rome's and its tribune Licinius is not the emperor", Pleb.links.includes("Senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Senate|Licinius)$/.test(s.dataset.k))), JSON.stringify(Pleb.links));
+  check("rm-084's Senate is Rome's and its tribune Licinius is not the emperor", Pleb.links.includes("senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Senate|Licinius)$/.test(s.dataset.k))), JSON.stringify(Pleb.links));
   check("rm-084's background names no modern scholar", await page.evaluate(() => !/Cornell|Forsythe|Momigliano|Christopher Smith/.test(document.querySelector("#cpgBack .abstract").textContent)));
   check("rm-084 quotes Livy on the retreat to the sacred mount (2.32)", /sacred mount, beyond the river Anio/.test(Pleb.quote), Pleb.quote.slice(0, 60));
   check("rm-084's picture is the 960px Vernet drawing", /\/960px-View_of_the_Caelian_Hill/.test(Pleb.img), Pleb.img);
@@ -943,13 +956,13 @@ const srv = http.createServer((rq, rs) => {
   const Fr = await facts();
   check("rm-088 has the Forum through the ages, landfill to 1803", Fr.label === "The Forum through the ages" && Fr.rows.length === 8 && Fr.rows[0][0] === "c. 650 – 600 BCE" && Fr.rows[2][0] === "145 BCE" && Fr.rows[6][0] === "847 CE" && Fr.rows[7][0] === "1803" && Fr.cellFn >= 8, JSON.stringify(Fr.rows.map((r) => r[0])));
   check("rm-088's table links the Basilica Aemilia, the Comitium, Diocletian, the sack of 410 and Severus's arch", ["Basilica_Aemilia", "Comitium", "Diocletian", "Sack_of_Rome_(410)", "Arch_of_Septimius_Severus"].every((k) => Fr.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Fr.cellLinks));
-  check("rm-088's Capitol and speakers' platform are linked by hand", Fr.links.includes("Capitol=Capitoline_Hill") && Fr.links.includes("speakers' platform=Rostra"), JSON.stringify(Fr.links));
+  check("rm-088's Capitol and speakers' platform are linked by hand", Fr.links.includes("Capitol=Capitoline_Hill") && Fr.links.includes("speakers’ platform=Rostra"), JSON.stringify(Fr.links));
   check("rm-088's picture is the 960px Forum from the Capitoline", /\/960px-Foro_Romano_visto_dai_Musei_Capitolini_Roma/.test(Fr.img), Fr.img);
   await open("rm-092");
   const Cs = await facts();
   check("rm-092 has the consulship from 509 BCE to late antiquity", Cs.label === "The consulship, from tradition to empire" && Cs.rows.length === 8 && Cs.rows[0][0] === "509 BCE, by tradition" && Cs.rows[3][0] === "153 BCE" && Cs.rows[6][0] === "190 CE" && Cs.rows[7][0] === "late antiquity" && Cs.cellFn >= 8, JSON.stringify(Cs.rows.map((r) => r[0])));
   check("rm-092's table links Marius, Trajan and Frontinus", ["Gaius_Marius", "Trajan", "Frontinus"].every((k) => Cs.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Cs.cellLinks));
-  check("rm-092's Republic, senate, tribunes and Spain are Rome's; no embassy link", Cs.links.includes("Republic=Roman_Republic") && Cs.links.includes("senate=Roman_Senate") && Cs.links.includes("tribunes=Tribune_of_the_plebs") && Cs.links.includes("Spain=Hispania") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Republic|Senate|Embassy|Spain)$/.test(s.dataset.k))), JSON.stringify(Cs.links));
+  check("rm-092's Republic, senate, tribunes and Spain are Rome's; no embassy link", Cs.links.includes("Roman Republic=Roman_Republic") && Cs.links.includes("senate=Roman_Senate") && Cs.links.includes("tribunes=Tribune_of_the_plebs") && Cs.links.includes("Spain=Hispania") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Republic|Senate|Embassy|Spain)$/.test(s.dataset.k))), JSON.stringify(Cs.links));
   check("rm-092's picture is the 960px Brutus denarius", /\/960px-M\._Iunius_Brutus_Cr433-1/.test(Cs.img), Cs.img);
   await open("rm-095");
   const Fs = await facts();
@@ -959,8 +972,8 @@ const srv = http.createServer((rq, rs) => {
   check("rm-095's picture is the 960px Osimo relief", /\/960px-Osimo%2C_municipio/.test(Fs.img), Fs.img);
   await open("rm-103");
   const Trb = await facts();
-  check("rm-103 has the tribunate from the secession to Augustus", Trb.label === "The tribunate from secession to empire" && Trb.rows.length === 8 && Trb.rows[0][0] === "494 BCE, by tradition" && Trb.rows[4][0] === "133 BCE" && /Augustus/.test(Trb.rows[7][0]) && Trb.cellFn >= 8, JSON.stringify(Trb.rows.map((r) => r[0])));
-  check("rm-103's table links the secession, the Second Punic War, Tiberius Gracchus, Sulla, Pompey, Augustus and the tribunician power", ["Secessio_plebis", "Second_Punic_War", "Tiberius_Gracchus", "Lucius_Cornelius_Sulla", "Pompey", "Augustus", "Tribunicia_potestas"].every((k) => Trb.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Trb.cellLinks));
+  check("rm-103 has the tribunate from the secession to Augustus", Trb.label === "The tribunate from secession to empire" && Trb.rows.length === 7 && Trb.rows[0][0] === "494 BCE, by tradition" && Trb.rows[3][0] === "133 BCE" && /Augustus/.test(Trb.rows[6][0]) && Trb.cellFn >= 7, JSON.stringify(Trb.rows.map((r) => r[0])));
+  check("rm-103's table links the secession, Tiberius Gracchus, Sulla, Pompey, Augustus and the tribunician power", ["Secessio_plebis", "Tiberius_Gracchus", "Lucius_Cornelius_Sulla", "Pompey", "Augustus", "Tribunicia_potestas"].every((k) => Trb.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(Trb.cellLinks));
   check("rm-103's Ceres, Republic and Senate are linked to Rome's", Trb.links.includes("Ceres=Ceres_(mythology)") && Trb.links.includes("Republic=Roman_Republic") && Trb.links.includes("Senate=Roman_Senate") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Republic|Senate)$/.test(s.dataset.k))), JSON.stringify(Trb.links));
   await open("rm-107");
   const Cor = await facts();
@@ -1012,7 +1025,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-124's map marks the Allia, Rome, Veii and Caere", ["Allia", "Rome", "Veii", "Caere"].every((x) => sackMap.includes(x)), JSON.stringify(sackMap));
   await open("rm-126");
   const Gse = await facts();
-  check("rm-126 has the geese in Roman memory, 390 BCE to Pliny", Gse.label === "The geese in Roman memory" && Gse.rows.length === 6 && Gse.rows[0][0] === "390 BCE, by tradition" && Gse.rows[3][0] === "344 BCE" && Gse.rows[5][0] === "1st century CE" && Gse.cellFn >= 7, JSON.stringify(Gse.rows.map((r) => r[0])));
+  check("rm-126 has the geese in Roman memory, 390 BCE to Pliny and Plutarch", Gse.label === "The geese in Roman memory" && Gse.rows.length === 7 && Gse.rows[0][0] === "390 BCE, by tradition" && Gse.rows[3][0] === "344 BCE" && Gse.rows[5][0] === "1st century CE" && Gse.rows[6][0] === "about 100 CE" && Gse.cellFn >= 7, JSON.stringify(Gse.rows.map((r) => r[0])));
   check("rm-126's Gauls are the Senones and its hill the Capitoline; no elder monks, birds, dogs, citadel or region of Gaul", Gse.links.includes("Gauls=Senones") && Gse.links.includes("Capitoline hill=Capitoline_Hill") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Gaul|Citadel|Bird|Dog|Starets)$/.test(s.dataset.k))), JSON.stringify(Gse.links));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(1500);
@@ -1020,7 +1033,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-126's map marks Veii, Rome and Ardea, not a close-up of the Capitol", ["Veii", "Rome", "Ardea"].every((x) => gseMap.includes(x)), JSON.stringify(gseMap));
   await open("rm-138");
   const Apa = await facts();
-  check("rm-138 has the road stage by stage, 312 BCE to Procopius", Apa.label === "The road, stage by stage" && Apa.rows.length === 7 && Apa.rows[0][0] === "312 BCE" && Apa.rows[2][0] === "293 BCE" && Apa.rows[5][0] === "264 BCE" && Apa.rows[6][0] === "6th century CE" && Apa.cellFn >= 8, JSON.stringify(Apa.rows.map((r) => r[0])));
+  check("rm-138 has the road stage by stage, 312 BCE to Procopius", Apa.label === "The road, stage by stage" && Apa.rows.length === 7 && Apa.rows[0][0] === "312 BCE" && Apa.rows[2][0] === "293 BCE" && Apa.rows[3][0] === "264 or c. 240 BCE" && Apa.rows[5][0] === "109 CE" && Apa.rows[6][0] === "6th century CE" && Apa.cellFn >= 8, JSON.stringify(Apa.rows.map((r) => r[0])));
   check("rm-138's Appius Claudius is the censor, not the emperor; no water link", Apa.links.includes("Appius Claudius=Appius_Claudius_Caecus") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Claudius|Water)$/.test(s.dataset.k))), JSON.stringify(Apa.links));
   check("rm-138's picture is the 960px paving, not the glossary's photograph", /\/960px-Appian_Way_medieval_and_roman/.test(Apa.img), Apa.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -1038,7 +1051,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-164's map marks Dodona, Rome, Tarentum, Heraclea, Asculum, Beneventum, Syracuse and Argos", ["Dodona", "Rome", "Tarentum", "Heraclea", "Asculum", "Beneventum", "Syracuse", "Argos"].every((x) => pyrMap.includes(x)), JSON.stringify(pyrMap));
   await open("rm-167");
   const PyV = await facts();
-  check("rm-167 sets the remark in Plutarch, Diodorus and Dio side by side", PyV.label === "The remark in three writers" && PyV.rows.length === 4 && /^Asculum, 279 BCE/.test(PyV.rows[0][1]) && /^Heraclea, 280 BCE/.test(PyV.rows[0][2]) && /Cadmean/.test(PyV.rows[3][2]) && PyV.cellFn >= 12, JSON.stringify(PyV.rows.map((r) => r[0])));
+  check("rm-167 sets the remark in Plutarch, Diodorus and Dio side by side", PyV.label === "The remark in three writers" && PyV.rows.length === 4 && /^Asculum, 279 BCE/.test(PyV.rows[0][1]) && /^Heraclea, 280 BCE/.test(PyV.rows[0][3]) && /Cadmean/.test(PyV.rows[3][2]) && PyV.cellFn >= 12, JSON.stringify(PyV.rows.map((r) => r[0])));
   check("rm-167's table links both battles; no Roman Italy", ["Battle_of_Asculum", "Battle_of_Heraclea"].every((k) => PyV.cellLinks.some((x) => x.endsWith("=" + k))) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => s.dataset.k === "Roman_Italy")), JSON.stringify(PyV.cellLinks));
   check("rm-167 has a picture at last: Pyrrhus's 960px gold stater, and numerals for his 20 elephants", /\/960px-Epeiros_-_king_Pyrrhos_-_278-276/.test(PyV.img) && await page.evaluate(() => /20 elephants/.test(document.querySelector("#cpgBack .abstract").textContent)), PyV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -1059,7 +1072,7 @@ const srv = http.createServer((rq, rs) => {
   const ItV = await facts();
   check("rm-180 lists Augustus's 11 regions from Smith", ItV.label === "The 11 regions of Augustus" && ItV.rows.length === 11 && ItV.rows[0][0] === "I" && ItV.rows[10][0] === "XI" && /Transpadana/.test(ItV.rows[10][1]) && ItV.cellFn >= 11, JSON.stringify(ItV.rows.map((r) => r[0])));
   check("rm-180 links Etruria and the two Gallias to their terms; no emperor Claudius, Gaul or Victorian era", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ks.includes("Etruscan_civilisation") && ks.filter((k) => k === "Cisalpine_Gaul").length >= 3 && !ks.some((k) => ["Claudius", "Gaul", "Victorian_era"].includes(k)); }), JSON.stringify(ItV.cellLinks));
-  check("rm-180 has a picture at last: the 960px map of Augustan Italy, and numerals for the 11 regions", /\/960px-Regioni_dell%27Italia_Augustea/.test(ItV.img) && await page.evaluate(() => /listing 11\s*regions/.test([...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "))), ItV.img);
+  check("rm-180 has a picture at last: the 960px map of Augustan Italy, and numerals for the 11 regions", /\/960px-Regioni_dell%27Italia_Augustea/.test(ItV.img) && await page.evaluate(() => /form in 11\s*regions/.test([...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "))), ItV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(1500);
   const itMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -1085,17 +1098,17 @@ const srv = http.createServer((rq, rs) => {
   check("rm-186's map marks Messana, Mylae, Agrigentum, Panormus, Drepana, the Aegates Islands and Carthage", ["Messana", "Mylae", "Agrigentum", "Panormus", "Drepana", "Aegates Islands", "Carthage"].every((x) => fpMap.includes(x)), JSON.stringify(fpMap));
   await open("rm-209");
   const SpV = await facts();
-  check("rm-209 sets out the Second Punic War year by year, 219 to 202 BCE", SpV.label === "The war year by year" && SpV.rows.length === 9 && SpV.rows[0][0] === "219 BCE" && SpV.rows[8][0] === "202 BCE" && /Cannae/.test(SpV.rows[3][1]) && /not fought at Zama/.test(SpV.rows[8][1]) && SpV.cellFn >= 9, JSON.stringify(SpV.rows.map((r) => r[0])));
+  check("rm-209 sets out the Second Punic War year by year, 219 to 202 BCE", SpV.label === "The war year by year" && SpV.rows.length === 10 && SpV.rows[0][0] === "219 BCE" && SpV.rows[9][0] === "202 BCE" && /Cannae/.test(SpV.rows[3][1]) && /not fought at Zama/.test(SpV.rows[9][1]) && SpV.cellFn >= 9, JSON.stringify(SpV.rows.map((r) => r[0])));
   check("rm-209 links its battles, Hannibal and the Roman senate; no horse, Senate, Spain or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Battle_of_the_Trebia", "Battle_of_Lake_Trasimene", "Battle_of_Cannae", "Battle_of_the_Metaurus", "Battle_of_Zama", "Hannibal", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Horse", "Senate", "Spain", "Roman_Italy"].includes(k)); }), JSON.stringify(SpV.cellLinks));
   check("rm-209's picture is Rothert's 1906 map of the war at 960px, not a coin", /\/960px-Rothert%2C_Bd1Bl19K1%2B2/.test(SpV.img), SpV.img);
   check("rm-209 cites every source, the Hoyos review among them", await page.evaluate(() => !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="6"]')));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
-  await page.waitForTimeout(1500);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"), n = m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; return ["Trebia", "Cannae"].every((x) => n.includes(x)); }, null, { timeout: 30000 }).catch(() => {});   // the names come in one by one on a busy machine
   const spMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-209's map marks Saguntum, Trebia, Lake Trasimene, Cannae, Capua, Metaurus, Zama, Rome and Carthage", ["Saguntum", "Trebia", "Lake Trasimene", "Cannae", "Capua", "Metaurus", "Zama", "Rome", "Carthage"].every((x) => spMap.includes(x)), JSON.stringify(spMap));
   await open("rm-211");
   const AlV = await facts();
-  check("rm-211 sets out the march in Polybius's stades, about 9,000 in all", AlV.label === "The march as Polybius measured it" && AlV.rows.length === 6 && /^2,600 stades/.test(AlV.rows[0][1]) && /15 days/.test(AlV.rows[4][1]) && /9,000 stades, or 1,125 Roman miles/.test(AlV.rows[5][1]) && AlV.cellFn >= 6, JSON.stringify(AlV.rows.map((r) => r[1])));
+  check("rm-211 sets out the march in Polybius's stades, about 9,000 in all", AlV.label === "The march as Polybius measured it" && AlV.rows.length === 7 && /^2,600 stades/.test(AlV.rows[0][1]) && /15 days/.test(AlV.rows[5][1]) && /9,000 stades, or 1,125 Roman miles/.test(AlV.rows[6][1]) && AlV.cellFn >= 6, JSON.stringify(AlV.rows.map((r) => r[1])));
   check("rm-211 links stades, Emporium and the Po; no horse or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Stadion_(unit)", "Emporion", "Po_(river)"].every((k) => ks.includes(k)) && !ks.some((k) => ["Horse", "Roman_Italy"].includes(k)); }), JSON.stringify(AlV.cellLinks));
   check("rm-211 cites Torr on the passes, and its Turner is at 960px", /\/960px-Joseph_Mallord_William_Turner_-_Snow_Storm/.test(AlV.img) && await page.evaluate(() => !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="5"]')), AlV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -1104,7 +1117,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-211's map marks New Carthage, Emporium and two proposed passes", ["New Carthage", "Emporium", "Col de la Traversette"].every((x) => alMap.includes(x)) && alMap.some((x) => /Little Saint Bernard|Little St Bernard/.test(x)), JSON.stringify(alMap));
   await open("rm-212");
   const ElV = await facts();
-  check("rm-212 sets out the elephants in six battles, Heraclea to Thapsus", ElV.label === "Elephants in six battles" && ElV.rows.length === 6 && /^Heraclea, 280 BCE/.test(ElV.rows[0][0]) && /^Thapsus, 46 BCE/.test(ElV.rows[5][0]) && /73 elephants/.test(ElV.rows[1][1]) && ElV.cellFn >= 6, JSON.stringify(ElV.rows.map((r) => r[0])));
+  check("rm-212 sets out the elephants in six battles, Heraclea to Thapsus", ElV.label === "Elephants in six battles" && ElV.rows.length === 6 && /^Heraclea, 280 BCE/.test(ElV.rows[0][0]) && /^Thapsus, 46 BCE/.test(ElV.rows[5][0]) && /73 elephants/.test(ElV.rows[2][1]) && ElV.cellFn >= 6, JSON.stringify(ElV.rows.map((r) => r[0])));
   check("rm-212 links the six battles and Ptolemy, Antiochus and Scipio; no horse or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Battle_of_Heraclea", "Battle_of_Raphia", "Battle_of_the_Trebia", "Battle_of_the_Metaurus", "Battle_of_Zama", "Battle_of_Thapsus", "Ptolemy_IV_Philopator", "Antiochus_III_the_Great", "Scipio_Africanus"].every((k) => ks.includes(k)) && !ks.some((k) => ["Horse", "Roman_Italy"].includes(k)); }), JSON.stringify(ElV.cellLinks));
   check("rm-212's picture is a Carthaginian elephant shekel at 960px, and numerals for Pyrrhus's 20 elephants", /\/960px-Carthago_-_213-210_BC_-_silver_shekel/.test(ElV.img) && await page.evaluate(() => /20 elephants/.test([...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "))), ElV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -1113,8 +1126,8 @@ const srv = http.createServer((rq, rs) => {
   check("rm-212's map marks Heraclea, Raphia, Trebia, Metaurus, Zama, Thapsus and Rome", ["Heraclea", "Raphia", "Trebia", "Metaurus", "Zama", "Thapsus", "Rome"].every((x) => elMap.includes(x)), JSON.stringify(elMap));
   await open("rm-218");
   const CnV = await facts();
-  check("rm-218 sets the toll in Polybius and Livy side by side", CnV.label === "The toll in Polybius and Livy" && CnV.rows.length === 4 && /about 70,000/.test(CnV.rows[0][1]) && /45,500 foot and 2,700 horse/.test(CnV.rows[0][2]) && /8,000/.test(CnV.rows[3][2]) && CnV.cellFn >= 8, JSON.stringify(CnV.rows.map((r) => r[0])));
-  check("rm-218's data section prints the year alone, no modern calendar day and no place row", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /216 BCE/.test(t) && !/August/.test(t) && !/Location/.test(t); }));
+  check("rm-218 sets the toll in Polybius and Livy side by side", CnV.label === "The figures in Polybius and Livy" && CnV.rows.length === 5 && /about 70,000/.test(CnV.rows[1][1]) && /45,500 foot and 2,700 horse/.test(CnV.rows[1][2]) && /8,000/.test(CnV.rows[4][2]) && CnV.cellFn >= 8, JSON.stringify(CnV.rows.map((r) => r[0])));
+  check("rm-218's data section gives the day as the Roman calendar's own, never a modern one, and says that the field is uncertain", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /2 August 216 BCE, Roman calendar/.test(t) && /Location\s*Apulia, exact field uncertain/.test(t); }));
   check("rm-218 links the Roman senate; not the later Paullus, the scholar Varro, horse, Spain, Libya or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ks.includes("Roman_Senate") && !ks.some((k) => ["Lucius_Aemilius_Paullus_Macedonicus", "Marcus_Terentius_Varro", "Senate", "Horse", "Spain", "Libya", "Roman_Italy"].includes(k)); }), JSON.stringify(CnV.cellLinks));
   check("rm-218's engraving of the field is at 960px", /\/960px-Punti_storici/.test(CnV.img), CnV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -1123,7 +1136,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-218's map marks Cannae, Canusium, Venusia, Tarentum and Capua", ["Cannae", "Canusium", "Venusia", "Tarentum", "Capua"].every((x) => cnMap.includes(x)), JSON.stringify(cnMap));
   await open("rm-220");
   const RcV = await facts();
-  check("rm-220 lists Rome's emergency measures after Cannae", RcV.label === "The emergency measures" && RcV.rows.length === 6 && /30 days/.test(RcV.rows[0][1]) && /8,000 young slaves/.test(RcV.rows[2][1]) && /6,000 men/.test(RcV.rows[3][1]) && RcV.cellFn >= 6, JSON.stringify(RcV.rows.map((r) => r[0])));
+  check("rm-220 lists Rome's emergency measures after Cannae", RcV.label === "The emergency measures" && RcV.rows.length === 7 && /30 days/.test(RcV.rows[0][1]) && /8,000 young slaves/.test(RcV.rows[2][1]) && /6,000 men/.test(RcV.rows[3][1]) && RcV.cellFn >= 6, JSON.stringify(RcV.rows.map((r) => r[0])));
   check("rm-220 links Ceres, the Roman senate, the Latins and the Roman Republic; no Latin language, generic republic, Senate or horse", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Ceres_(mythology)", "Roman_Senate", "Latins", "Roman_Republic", "Quintus_Fabius_Pictor"].every((k) => ks.includes(k)) && !ks.some((k) => ["Latin", "Republic", "Senate", "Horse"].includes(k)); }), JSON.stringify(RcV.cellLinks));
   check("rm-220's engraving is at 960px and its description no longer quotes its file name", /\/960px-Lodovico_Pogliaghi/.test(RcV.img) && await page.evaluate(() => !/file name/.test(document.querySelector("#cpgBack").textContent)), RcV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -1143,7 +1156,7 @@ const srv = http.createServer((rq, rs) => {
   const ZaV = await facts();
   check("rm-231 sets the two battle lines side by side from Polybius", ZaV.label === "The two armies in line" && ZaV.rows.length === 5 && /more than 80 elephants/.test(ZaV.rows[0][1]) && /12,000 mercenaries/.test(ZaV.rows[1][1]) && /Masinissa/.test(ZaV.rows[4][2]) && ZaV.cellFn >= 10, JSON.stringify(ZaV.rows.map((r) => r[0])));
   check("rm-231 links the velites, hastati, principes and triarii; no Roman Italy, Spain, Libya or horse", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Velites", "Hastati", "Principes_(Roman_army)", "Triarii", "Masinissa"].every((k) => ks.includes(k)) && !ks.some((k) => ["Roman_Italy", "Spain", "Libya", "Horse"].includes(k)); }), JSON.stringify(ZaV.cellLinks));
-  check("rm-231's data section prints the year alone and its painting is at 960px", /\/960px-Schlacht_bei_Zama/.test(ZaV.img) && await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /202 BCE/.test(t) && !/Location/.test(t); }), ZaV.img);
+  check("rm-231's data section prints the year alone, the site as uncertain, and its painting is at 960px", /\/960px-Schlacht_bei_Zama/.test(ZaV.img) && await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Date\s*202 BCE/.test(t) && /Location\s*west of Carthage, site uncertain/.test(t); }), ZaV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(1500);
   const zaMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -1151,7 +1164,7 @@ const srv = http.createServer((rq, rs) => {
   await open("rm-234");
   const TpV = await facts();
   check("rm-234 sets out Rome's demands of 149 BCE one after another", TpV.label === "Rome’s demands, one after another" && TpV.rows.length === 4 && /300 children/.test(TpV.rows[1][0]) && /200,000 suits of armour and 2,000 catapults/.test(TpV.rows[2][1]) && /15 kilometres/.test(TpV.rows[3][0]) && TpV.cellFn >= 4, JSON.stringify(TpV.rows.map((r) => r[0])));
-  check("rm-234 links Cato and the Roman senate; no Senate, Libya or treaty", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Cato_the_Elder", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Senate", "Libya", "Treaty"].includes(k)); }), JSON.stringify(TpV.cellLinks));
+  check("rm-234 links Cato; no Senate, Libya or treaty", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ks.includes("Cato_the_Elder") && !ks.some((k) => ["Senate", "Libya", "Treaty"].includes(k)); }), JSON.stringify(TpV.cellLinks));
   check("rm-234's picture is the naval harbour at 960px, no longer the siege plan", /\/960px-Carthage_-_Punic_port\.jpg/.test(TpV.img), TpV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(1500);
@@ -1168,7 +1181,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-235's map marks Carthage and Utica", ["Carthage", "Utica"].every((x) => dcMap.includes(x)), JSON.stringify(dcMap));
   await open("rm-271");
   const GiV = await facts();
-  check("rm-271 sets out what Rome took from the Greeks, field by field", GiV.label === "What Rome took from the Greeks" && GiV.rows.length === 5 && /Bacchis Sisters/.test(GiV.rows[2][2]) && /155 BCE/.test(GiV.rows[4][1]) && GiV.cellFn >= 6, JSON.stringify(GiV.rows.map((r) => r[0])));
+  check("rm-271 sets out what Rome took from the Greeks, field by field", GiV.label === "What Rome took from the Greeks" && GiV.rows.length === 6 && /Bacchis Sisters/.test(GiV.rows[3][2]) && /155 BCE/.test(GiV.rows[5][1]) && GiV.cellFn >= 6, JSON.stringify(GiV.rows.map((r) => r[0])));
   check("rm-271 links Livius, Marcellus, Cato and the Roman senate; no Senate or Roman Italy", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Livius_Andronicus", "Marcus_Claudius_Marcellus", "Cato_the_Elder", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Senate", "Roman_Italy"].includes(k)); }), JSON.stringify(GiV.cellLinks));
   check("rm-271's picture is Dioscurides' comic mosaic at 960px", /\/960px-Consultation_with_a_witch_MAN_Napoli_Inv9987\.jpg/.test(GiV.img), GiV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -1213,9 +1226,9 @@ const srv = http.createServer((rq, rs) => {
   check("rm-285's map marks Rome and Carthage", ["Rome", "Carthage"].every((x) => ggMap.includes(x)), JSON.stringify(ggMap));
   await open("rm-294");
   const MarV = await facts();
-  check("rm-294's life table opens with Marius's birth and ends with his seventh consulship and death", MarV.label === "Marius’s life and seven consulships" && MarV.rows.length === 7 && MarV.rows[0][0] === "c. 157 BCE" && /^born/.test(MarV.rows[0][1]) && /Jugurtha/.test(MarV.rows[3][1]) && /seventh time/.test(MarV.rows[6][1]) && MarV.cellFn >= 12, JSON.stringify(MarV.rows.map((r) => r[0])));
+  check("rm-294's life table opens with Marius's birth and ends with his seventh consulship and death", MarV.label === "Marius’s life and seven consulships" && MarV.rows.length === 9 && MarV.rows[0][0] === "c. 157 BCE" && /^born/.test(MarV.rows[0][1]) && /Jugurtha/.test(MarV.rows[3][1]) && /Vercellae/.test(MarV.rows[5][1]) && /seventh time/.test(MarV.rows[8][1]) && MarV.cellFn >= 12, JSON.stringify(MarV.rows.map((r) => r[0])));
   check("rm-294 links Sulla, Julia, Roman Africa, the Cimbri and the Roman senate; no Senate, continent of Africa or Marius_and_Sulla", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Lucius_Cornelius_Sulla", "Julia_(wife_of_Marius)", "Africa_(Roman_province)", "Cimbri_and_the_Teutones", "Roman_Senate"].every((k) => ks.includes(k)) && !ks.some((k) => ["Senate", "Africa", "Marius_and_Sulla"].includes(k)); }), JSON.stringify(MarV.links));
-  check("rm-294 writes his age as a numeral", await page.evaluate(() => { const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return /age of 70/.test(t) && !/seventy/.test(t); }));
+  check("rm-294 dates his death in his seventh consulship and spells out no age (the disputed age left in the December 2026 audit)", await page.evaluate(() => { const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return /January 86 BCE, days into his seventh consulship/.test(t) && !/seventy/.test(t); }));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(1500);
   const marMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -1241,7 +1254,7 @@ const srv = http.createServer((rq, rs) => {
   const CrsV = await facts();
   check("rm-326's life table opens with Crassus's birth and ends at Carrhae", CrsV.label === "Crassus’s life and offices" && CrsV.rows.length === 7 && CrsV.rows[0][0] === "c. 115 BCE" && /^born/.test(CrsV.rows[0][1]) && /Colline Gate/.test(CrsV.rows[2][1]) && CrsV.rows[6][0] === "53 BCE" && CrsV.cellFn >= 10, JSON.stringify(CrsV.rows.map((r) => r[0])));
   check("rm-326 links the Roman Republic, Sulla and Hispania; no Republic, Marius_and_Sulla, Spain or gold", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return ["Roman_Republic", "Lucius_Cornelius_Sulla", "Hispania"].every((k) => ks.includes(k)) && !ks.some((k) => ["Republic", "Marius_and_Sulla", "Spain", "Gold"].includes(k)); }), JSON.stringify(CrsV.links));
-  check("rm-326 names 115 and 71 BCE in the background, hedges the birth, and shows the Louvre head at 960px", /\/960px-Head_of_Marcus_Licinius_Crassus/.test(CrsV.img) && await page.evaluate(() => { const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return /about 115 BCE/.test(t) && /71 BCE/.test(t); }) && /c\. 115 BCE/.test(await page.evaluate(() => (document.querySelector("#cpgBack .dt") || {}).textContent || "")), CrsV.img);
+  check("rm-326 names 115 and 71 BCE in the background, hedges the birth, and shows the Louvre head at 960px", /\/960px-Head_of_Marcus_Licinius_Crassus/.test(CrsV.img) && await page.evaluate(() => { const t = [...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "); return /about 115 BCE/.test(t) && /71 BCE/.test(t); }) && /Beat Spartacus\s*71 BCE/.test(await page.evaluate(() => (document.querySelector("#cpgBack .dt") || {}).textContent || "")), CrsV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(1500);
   const crsMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -1447,7 +1460,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-474 sets out what the arch shows, part by part", AtV.label === "What the arch shows" && AtV.rows.length === 5 && /^the attic/.test(AtV.rows[0][0]) && /lampstand/.test(AtV.rows[2][1]) && /eagle/.test(AtV.rows[4][1]) && AtV.cellFn >= 9, JSON.stringify(AtV.rows.map((r) => r[0])));
   check("rm-474 quotes Josephus's spoils in one unbroken passage", /golden table/.test(AtV.quote) && /Law of the Jews/.test(AtV.quote) && !/…/.test(AtV.quote), AtV.quote.slice(0, 80));
   check("rm-474 drops Attica for the attic, taste, and the modern Jordan", await page.evaluate(() => { const ks = [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k); return !ks.some((k) => ["Attica", "Taste", "Jordan"].includes(k)) && ks.includes("Via_Sacra"); }), JSON.stringify(AtV.links));
-  check("rm-474's data section has only dates: the triumph, the building, the rebuilding", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Triumph shown71 CE/.test(t) && /1822/.test(t) && !/15\.40/.test(t); }), "");
+  check("rm-474's data section is the building, the rebuilding, the size and the material", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Builtafter 81 CE/.test(t) && /1822/.test(t) && /Size15\.40 m/.test(t) && /Pentelic marble/.test(t); }), "");
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(1500);
   const atMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -1455,7 +1468,7 @@ const srv = http.createServer((rq, rs) => {
   await open("rm-479");
   const HcV = await facts();
   check("rm-479 sets out how the town was buried and found", HcV.label === "How the town was buried and found" && HcV.rows.length === 6 && /pumice/.test(HcV.rows[0][1]) && /^1709/.test(HcV.rows[3][0]) && /^1752/.test(HcV.rows[5][0]) && HcV.cellFn >= 9, JSON.stringify(HcV.rows.map((r) => r[0])));
-  check("rm-479's data section gives the burial and the three finds, no undated rows", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Buried79 CE/.test(t) && /Theatre found1709/.test(t) && /Papyri found1752/.test(t) && !/5,000/.test(t) && !/700/.test(t); }), "");
+  check("rm-479's data section gives the burial, the finds of 1709 and 1752 and the ash", await page.evaluate(() => { const t = document.querySelector("#cpgBack .dt").textContent; return /Buried79 CE/.test(t) && /Theatre found1709/.test(t) && /Papyri found1752/.test(t) && /Ash depthc\. 15 m, per one estimate/.test(t) && !/5,000/.test(t); }), "");
   check("rm-479's picture is at 960px", /\/960px-Herculaneum_Boat_Houses/.test(HcV.img), HcV.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(1500);
@@ -1492,7 +1505,7 @@ const srv = http.createServer((rq, rs) => {
   const TcV = await facts();
   check("rm-497 sets out the column in figures", TcV.label === "The column in figures" && TcV.rows.length === 8 && /29\.77 m/.test(TcV.rows[0][1]) && /185 steps/.test(TcV.rows[4][1]) && /144 feet/.test(TcV.rows[7][1]), JSON.stringify(TcV.rows));
   const tcDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
-  check("rm-497's data section holds dates only", JSON.stringify(tcDate) === JSON.stringify(["Dedicated", "Saint Peter set"]), JSON.stringify(tcDate));
+  check("rm-497's data section is its two dates, height and relief", JSON.stringify(tcDate) === JSON.stringify(["Dedicated", "Saint Peter set", "Height", "Relief"]), JSON.stringify(tcDate));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const tcMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-497 map marks the column, Rome, Drobeta and Sarmizegetusa Regia", ["Trajan's Column", "Rome", "Drobeta", "Sarmizegetusa Regia"].every((x) => tcMap.includes(x)), JSON.stringify(tcMap));
@@ -1500,7 +1513,7 @@ const srv = http.createServer((rq, rs) => {
   const FtV = await facts();
   check("rm-498 walks the forum from front to back", FtV.label === "The forum from front to back" && FtV.rows.length === 8 && /^Entrance/.test(FtV.rows[0][0]) && /96 columns/.test(FtV.rows[3][1]) && /310 by 185 m/.test(FtV.rows[7][1]) && JSON.stringify(FtV.cellLinks).includes("Trajan's_Column"), JSON.stringify(FtV.rows.map((r) => r[0])));
   const ftDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
-  check("rm-498's data section holds the dedication only", JSON.stringify(ftDate) === JSON.stringify(["Dedicated"]), JSON.stringify(ftDate));
+  check("rm-498's data section is the dedication, the hall, the libraries and the booty", JSON.stringify(ftDate) === JSON.stringify(["Dedicated", "Main hall", "Libraries", "Paid for"]), JSON.stringify(ftDate));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const ftMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-498 map marks the forum, Rome, Damascus and Sarmizegetusa Regia", ["Forum of Trajan", "Rome", "Damascus", "Sarmizegetusa Regia"].every((x) => ftMap.includes(x)), JSON.stringify(ftMap));
@@ -1509,7 +1522,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-503 life and travels table", HaV.label === "Hadrian's life and travels" && HaV.rows.length === 8 && /^24 January 76/.test(HaV.rows[0][0]) && /Britain/.test(HaV.rows[4][1]) && /Baiae/.test(HaV.rows[7][1]), JSON.stringify(HaV.rows.map((r) => r[0])));
   check("rm-503 links the title Caesar and the heirs, not Julius Caesar or the later Commodus", HaV.links.includes("Caesar=Caesar_(title)") && HaV.links.includes("Antoninus=Antoninus_Pius") && HaV.links.includes("Marcus=Marcus_Aurelius") && !HaV.links.some((x) => /=(Julius_Caesar|Commodus)$/.test(x)) && ["Roman_Syria", "Africa_(Roman_province)", "Province_of_Asia"].every((k) => JSON.stringify(HaV.cellLinks).includes(k)), JSON.stringify([HaV.links, HaV.cellLinks]));
   const haDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
-  check("rm-503's data section drops the unsourced wall row", !haDate.includes("Wall begun") && haDate.length === 3, JSON.stringify(haDate));
+  check("rm-503's data section drops the unsourced wall row", !haDate.includes("Wall begun") && haDate.length === 4, JSON.stringify(haDate));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const haMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-503 map marks Italica, Baiae, Rome, Athens, Jerusalem and Antinoopolis", ["Italica", "Baiae", "Rome", "Athens", "Jerusalem", "Antinoopolis"].every((x) => haMap.includes(x)), JSON.stringify(haMap));
@@ -1517,7 +1530,7 @@ const srv = http.createServer((rq, rs) => {
   const PaV = await facts();
   check("rm-508 sets out the Pantheon through time", PaV.label === "The Pantheon through time" && PaV.rows.length === 7 && /^27 BCE/.test(PaV.rows[0][0]) && /^118–125 CE/.test(PaV.rows[4][0]) && /^609 CE/.test(PaV.rows[6][0]), JSON.stringify(PaV.rows.map((r) => r[0])));
   const paDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
-  check("rm-508's data section holds dates only", !paDate.includes("Dome") && paDate.length === 3, JSON.stringify(paDate));
+  check("rm-508's data section is its three dates and the inner diameter", JSON.stringify(paDate) === JSON.stringify(["Agrippa's temple", "Rebuilt", "Made a church", "Inner diameter"]), JSON.stringify(paDate));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const paMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-508 map marks the Pantheon, Rome and Mount Pentelicus", ["Pantheon", "Rome", "Mount Pentelicus"].every((x) => paMap.includes(x)), JSON.stringify(paMap));
@@ -1551,7 +1564,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-562 sets four ancient endings side by side", ZeV.label === "Four endings for Zenobia" && ZeV.rows.length === 4 && /^Zosimus/.test(ZeV.rows[0][0]) && /Tibur/.test(ZeV.rows[2][1]) && /^Malalas/.test(ZeV.rows[3][0]), JSON.stringify(ZeV.rows));
   check("rm-562 links neither Augusta, Maine, nor the emperor Augustus", !ZeV.links.some((x) => /=(Augusta|Augustus)$/.test(x)), JSON.stringify(ZeV.links));
   const zeDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
-  check("rm-562's data section drops the unsourced birth and death", JSON.stringify(zeDate) === JSON.stringify(["Ruled", "Captured"]), JSON.stringify(zeDate));
+  check("rm-562's data section drops the unsourced birth and death", JSON.stringify(zeDate) === JSON.stringify(["Ruled", "Title", "Captured", "Aramaic name"]), JSON.stringify(zeDate));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const zeMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-562 map marks Palmyra, Emesa and Antioch", ["Palmyra", "Emesa", "Antioch"].every((x) => zeMap.includes(x)), JSON.stringify(zeMap));
@@ -1560,7 +1573,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-566 reign table", DiV.label === "Diocletian's reign" && DiV.rows.length === 9 && /^20 November 284/.test(DiV.rows[0][0]) && /^301/.test(DiV.rows[4][0]) && /^311 or 313/.test(DiV.rows[8][0]), JSON.stringify(DiV.rows.map((r) => r[0])));
   check("rm-566 links the title Caesar, never Julius Caesar", DiV.cellLinks.filter((x) => /=Caesar_\(title\)$/.test(x)).length === 2 && !DiV.cellLinks.some((x) => /=Julius_Caesar$/.test(x)), JSON.stringify(DiV.cellLinks));
   const diDate = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
-  check("rm-566's data section drops the unsourced birth", !diDate.includes("Birth") && diDate.length === 3, JSON.stringify(diDate));
+  check("rm-566's data section gives the birth only with its source beside it in the background (22 December 245 CE, one modern list, footnote 3)", JSON.stringify(diDate) === JSON.stringify(["Birth", "Reigned", "Death", "Birth name"]) && await page.evaluate(() => /one modern list dates his birth to 22\s*December 245\s*CE/.test([...document.querySelectorAll("#cpgBack .abstract")].map((e) => e.textContent).join(" "))), JSON.stringify(diDate));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
   const diMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-566 map marks Nicomedia, Rome, Margum and Aspalathos", ["Nicomedia", "Rome", "Margum", "Aspalathos"].every((x) => diMap.includes(x)), JSON.stringify(diMap));
@@ -1589,7 +1602,7 @@ const srv = http.createServer((rq, rs) => {
   await open("rm-586");
   const CpC = await facts();
   check("rm-586 sets five ancient voices side by side", CpC.label === "Ancient voices on the new city" && CpC.rows.length === 5 && /Troy/.test(CpC.rows[0][1]) && /New Rome/.test(CpC.rows[2][1]), JSON.stringify(CpC.rows));
-  check("rm-586 data section holds dates only", JSON.stringify(await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()))) === JSON.stringify(["Consecrated", "Dedicated", "Taken"]));
+  check("rm-586 data section is the consecration, the dedication, the city prefect and the fall", JSON.stringify(await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()))) === JSON.stringify(["Consecrated", "Dedicated", "City prefect", "Taken"]));
   check("rm-586 quotes Gibbon on New Rome", CpC.quote && /Second or New Rome/.test(CpC.quote), CpC.quote);
   check("rm-586 links the church historian Socrates", CpC.links.includes("Socrates=Socrates_of_Constantinople"), JSON.stringify(CpC.links));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 30000 }).catch(() => {});
@@ -1599,7 +1612,7 @@ const srv = http.createServer((rq, rs) => {
   const AcD = await facts();
   check("rm-594 lists where each set of carvings came from", AcD.label === "Its sculpture, piece by piece" && AcD.rows.length === 5 && /176 CE/.test(AcD.rows[3][1]) && /Hadrian/.test(AcD.rows[2][1]), JSON.stringify(AcD.rows));
   const acdKeys = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
-  check("rm-594 data section holds the date only", JSON.stringify(acdKeys) === JSON.stringify(["Dedicated"]), JSON.stringify(acdKeys));
+  check("rm-594 data section is the date, the width, the passages and the senate", JSON.stringify(acdKeys) === JSON.stringify(["Dedicated", "Width", "Passages", "Raised by"]), JSON.stringify(acdKeys));
   check("rm-594 attic no longer links Attica", !/=Attica"/.test(JSON.stringify(AcD.links)), JSON.stringify(AcD.links));
   await open("rm-615");
   const AugHip = await facts();
@@ -1702,7 +1715,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-758 links a Roman colonia, not Augusta in Maine or the biographer", lnd758.links.includes("colony=Colonia_(Roman)") && !/=Augusta"|=Suetonius"|=Colony"/.test(JSON.stringify(lnd758.links)), JSON.stringify(lnd758.links));
   check("rm-758 shows the Roman wall at Tower Hill", /Roman_Wall_at_Tower_Hill_1/.test(lnd758.img || ""), lnd758.img);
   const lnd758Keys = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
-  check("rm-758 data section holds dates only", JSON.stringify(lnd758Keys) === JSON.stringify(["Earliest growth", "Earliest tablet", "Burned"]), JSON.stringify(lnd758Keys));
+  check("rm-758 data section is its two dates, area and people", JSON.stringify(lnd758Keys) === JSON.stringify(["Earliest growth", "Burned", "Area", "People"]), JSON.stringify(lnd758Keys));
   await open("rm-765");
   const egr765 = await facts();
   check("rm-765 lists who ran the province", egr765.label === "Who ran the province" && egr765.rows.length === 5 && /568/.test(egr765.rows[4][1]), JSON.stringify(egr765.rows));
@@ -1717,7 +1730,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-769 links Roman Syria and Parthia, not modern Greece", JSON.stringify(plm769.links).includes("=Roman_Syria") && plm769.links.includes("Parthia=Parthian_Empire") && !/=Greece"|=Ancient_Greece"/.test(JSON.stringify(plm769.links)), JSON.stringify(plm769.links));
   check("rm-769 shows the tax law", /Palmyra_Tariff_col\._1/.test(plm769.img || ""), plm769.img);
   const plm769Keys = await page.evaluate(() => [...document.querySelectorAll(".dt-k")].map((e) => e.textContent.trim()));
-  check("rm-769 data section holds four dates", JSON.stringify(plm769Keys) === JSON.stringify(["Antony's raid", "Tax law", "Made a colony", "Sacked"]), JSON.stringify(plm769Keys));
+  check("rm-769 data section holds four dates", JSON.stringify(plm769Keys) === JSON.stringify(["Antony's raid", "Tax law", "Roman colony", "Razed"]), JSON.stringify(plm769Keys));
   await open("rm-770");
   const jud770 = await facts();
   check("rm-770 lists who ruled Judaea in six rows", jud770.label === "Who ruled Judaea" && jud770.rows.length === 6 && /63 BCE/.test(jud770.rows[0][0]) && /Pilate/.test(jud770.rows[2][1]), JSON.stringify(jud770.rows));

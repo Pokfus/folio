@@ -370,6 +370,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
     let p0 = await pg();
     check("a tap on it opens the popup titled for the city: \"Rome — N places\"", p0.cardOpen && p0.title === "Rome — " + sm.count + " places" && !p0.hidden, JSON.stringify(p0));
     check("…on page 1 of N: the first place's name, its cards as rows", p0.n === "1 of " + sm.count && p0.stack && p0.sel === p0.stack.ids[0] && REG.get(p0.sel).name === p0.name && p0.rows >= 1, JSON.stringify(p0));
+    await A(page, (c) => c.sheetSnap("peek")); await sleep(400);   // a phone's sheet opens at its tab since 2026-12-10, the pager under the year rail until it is lifted
     await page.click(".atlas2-pager-next"); await sleep(300); let p1 = await pg();
     check("the › button turns to page 2: another place, its own cards", p1.n === "2 of " + sm.count && p1.sel === p0.stack.ids[1] && p1.sel !== p0.sel && REG.get(p1.sel).name === p1.name, JSON.stringify(p1));
     await page.focus(".atlas2-card-title"); await page.keyboard.press("ArrowRight"); await sleep(300); let p2 = await pg();
@@ -549,14 +550,15 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
   console.log("\n\x1b[1m8) a stack of more than 8 places lists its places' names above the pager; a tap jumps to the place; the swipe, the arrows and \"n of N\" stay\x1b[0m\n");
   if (want(8)) {
     const ROME = "city:1159151593", VAT = "city:1159127243";
-    // THE FIXTURE: CARD_PLACES_MANY (see its note at the head of the file) — asserted here to be needed, and to do what it says
+    // THE FIXTURE: CARD_PLACES_MANY (see its note at the head of the file) — asserted here to have places to add, and to do what it says (Rome passed 8 of its own with the audits of 2026-12-22)
     const spare = SPARE_ROME;
     {
       const cities8 = [...REG.values()].filter((r) => /^(capital|city|town)$/.test(r.kind) && r.at);
       const rows8 = IDX.ids.filter((id) => !id.startsWith("pol:") && REG.has(id)).map((id) => { const r = REG.get(id), p = r.src === "places" && r.within ? REG.get(r.within) : null; return { id, kind: r.kind, within: p ? p.id : "", pk: p ? p.kind : "", at: r.at }; });
       const per8 = new Map(); for (const [, c] of AS.cityMembership(rows8, cities8, { km: 3 }).of) per8.set(c, (per8.get(c) || 0) + 1);
       const most = Math.max(...per8.values());
-      check("the fixture is needed: in the shipped data no city's stack has more than 8 places (the fullest has " + most + "), and places.js has " + spare.length + " more of Rome's that no card links", most <= 8 && spare.length >= 2, spare.map((id) => REG.get(id).name).join(", "));
+      const inRome = per8.get(ROME) || 0;
+      check("the fixture has something to add: Rome's stack has " + inRome + " places in the shipped data (the fullest city has " + most + "; the count grows with the cards), and places.js has " + spare.length + " more of Rome's that no card links", inRome > 0 && spare.length >= 2, spare.map((id) => REG.get(id).name).join(", "));
     }
     const { ctx, page, errors } = await open(browser, READER, { phone: true, cardPlaces: CARD_PLACES_MANY });
     await mode(page, "full"); await year(page, 2025); await view(page, 12.49, 41.89, 3);
@@ -564,6 +566,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
     check("with them linked, Rome's stack in the Full Atlas holds more than 8 places", !!sm && sm.count > 8 && spare.filter((id) => sm.members.includes(id)).length >= 2, sm ? sm.count + " places, " + spare.filter((id) => sm.members.includes(id)).length + " of the " + spare.length + " linked by the fixture" : "no stack");
     const b = await box(page);
     await page.touchscreen.tap(b.x + sm.x, b.y + sm.y); await sleep(600);
+    await A(page, (c) => c.sheetSnap("peek")); await sleep(400);   // as in §4: the sheet opens at its tab, the pager under the year rail until it is lifted
     const st = async () => page.evaluate(() => { const c = document.querySelector(".atlas2").__atlas2, ul = document.querySelector(".atlas2-pager-list"), rows = [...ul.querySelectorAll("button[data-i]")]; return { hidden: ul.hidden, n: rows.length, names: rows.map((r) => r.firstChild.textContent), current: rows.findIndex((r) => r.getAttribute("aria-current") === "true"), scrolls: ul.scrollHeight > ul.clientHeight + 2, h: ul.getBoundingClientRect().height, pagerN: document.querySelector(".atlas2-pager-n").textContent, pagerHidden: document.querySelector(".atlas2-pager").hidden, sel: c.selectedId(), stack: c.study.stack(), listBottom: ul.getBoundingClientRect().bottom, rowTop: document.querySelector(".atlas2-pager-row").getBoundingClientRect().top }; });
     let s = await st();
     check(`the popup shows a list of the stack's ${sm.count} names, the first marked current, above the pager row`, !s.hidden && s.n === sm.count && s.current === 0 && s.listBottom <= s.rowTop + 1, JSON.stringify({ hidden: s.hidden, n: s.n, current: s.current }));
@@ -685,9 +688,12 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
     await drag(".atlas2-grip", hs.half - hs.peek + 10, 8, 40); g = await geo();
     check("…and down again at the peek", g.card.snap === "peek", g.card.snap);
     await drag(".atlas2-grip", 90, 3, 8); g = await geo();
-    check("a flick down from the peek closes the sheet and clears the selection", !g.card.open && g.sel === null, JSON.stringify({ open: g.card.open, sel: g.sel }));
+    // CHANGED: the tab (2026-12-10, on request) is a height under the peek, so a flick from the peek lands there and the next one closes
+    check("a flick down from the peek drops the sheet to its tab, still open on the place", g.card.open && g.card.snap === "tab" && g.sel === "pol:rome", JSON.stringify({ open: g.card.open, snap: g.card.snap, sel: g.sel }));
+    await drag(".atlas2-grip", 40, 3, 8); g = await geo();
+    check("a flick down from the tab closes the sheet, and the state stays highlighted (2026-12-05, the owner: closing keeps the selection)", !g.card.open && g.sel === "pol:rome", JSON.stringify({ open: g.card.open, sel: g.sel }));
     // the body: pulled up it raises the sheet; once the sheet is full the body scrolls instead
-    await A(page, (c) => c.select("pol:rome", { open: true })); await sleep(400);
+    await A(page, (c) => c.select("pol:rome", { open: true })); await sleep(400); await A(page, (c) => c.sheetSnap("peek")); await sleep(400);   // it opens at its tab, where the body is not shown
     await drag(".atlas2-card-body", -(hs.full - hs.peek + 10), 8, 40); g = await geo();
     check("a pull up on the body raises the sheet to full", g.card.snap === "full", g.card.snap);
     const st0 = g.scrollTop; await drag(".atlas2-card-body", -160, 8, 40); g = await geo();
@@ -719,7 +725,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
     await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.historyOK && c.historyOK(); }, null, { timeout: 120000 }); await settle(page);
     // a point of empty land: clear of marks, names and controls, inside the face alone — and not on a river's pixel (the Tiber, 1.5–2.4 CSS px wide since
     // 2026-10-18 decision b, is drawn over the fills, so its pixel does not take the gold; the ground is read before the tap and a blue pixel is passed over)
-    const findClear = (want, skip) => A(page, (c, a) => { const [W, H] = c.frame(), ch = c.chromeRects(); const inChrome = (x, y) => ch.some((r) => x >= r[0] - 8 && x <= r[2] + 8 && y >= r[1] - 8 && y <= r[3] + 8); const skipped = new Set(a.skip.map((q) => q.join(","))); for (let y = 80; y < H * 0.6; y += 10) for (let x = 20; x < W - 20; x += 10) { if (skipped.has(x + "," + y) || inChrome(x, y) || c.study.near(x, y, a.touch).length || c.hitAt(x, y).length) continue; const s = c.stackAt(x, y); if (s.length === 1 && s[0] === a.want) { const px = c.pixelAt(x, y); if (px && px[2] - px[0] > 40) continue; return [x, y]; } } return null; }, { want, touch: phone, skip: skip || [] });
+    const findClear = (want, skip) => A(page, (c, a) => { const [W, H] = c.frame(), ch = c.chromeRects(); const inChrome = (x, y) => ch.some((r) => x >= r[0] - 8 && x <= r[2] + 8 && y >= r[1] - 8 && y <= r[3] + 8); const skipped = new Set(a.skip.map((q) => q.join(","))); for (let y = 80; y < H * 0.6; y += 10) for (let x = 20; x < W - 20; x += 10) { if (skipped.has(x + "," + y) || inChrome(x, y) || c.study.near(x, y, a.touch).length || c.hitAt(x, y).length) continue; const s = c.stackAt(x, y); if (s.length === 1 && s[0] === a.want) { const px = c.pixelAt(x, y); if (px && px[2] - px[0] > 40) continue; let edge = false; for (let dy = -2; dy <= 2 && !edge; dy++) for (let dx = -2; dx <= 2; dx++) { const q = c.pixelAt(x + dx, y + dy); if (!q || !px || Math.abs(q[0] - px[0]) + Math.abs(q[1] - px[1]) + Math.abs(q[2] - px[2]) > 6) { edge = true; break; } } if (edge) continue;   /* the soft edge of a river or a border: a pixel that is neither */ return [x, y]; } } return null; }, { want, touch: phone, skip: skip || [] });
     const clear = await findClear("pol:rome");
     check(`${who}: a point of empty land inside Rome's face, clear of every mark, name and control`, !!clear, JSON.stringify(clear));
     if (!clear) { allErrors.push(...errors); await ctx.close(); continue; }
@@ -874,7 +880,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
     {   // the "Also here" selector: only with two or more states under the tap, names only
       const { ctx, page, errors } = await open(browser, READER14);
       await mode(page, "full"); await year(page, -100); await view(page, 12.5, 41.9, 40);
-      const two = await A(page, (c) => { const [W, H] = c.frame(); for (let y = 90; y < H * 0.7; y += 14) for (let x = 20; x < W - 20; x += 14) { const s = c.stackAt(x, y); if (s.length >= 2) return { at: [x, y], ids: s.map((r) => r.id) }; } return null; });
+      const two = await A(page, (c) => { const [W, H] = c.frame(); for (let y = 90; y < H * 0.7; y += 14) for (let x = 20; x < W - 20; x += 14) { if (c.study.near(x, y, false).length || c.hitAt(x, y).length) continue; const s = c.stackAt(x, y); if (s.length >= 2) return { at: [x, y], ids: s }; } return null; });   // clear of marks and names, which a tap answers first (pickAt)
       if (two) {
         await A(page, (c, p) => c.pickAt(p[0], p[1], false), two.at); await sleep(500);
         const pr = await probe(page), names = await page.$$eval(".atlas2-card-here button", (bs) => bs.map((b) => b.textContent));

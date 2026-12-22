@@ -56,6 +56,7 @@ const seed = (ids) => `try { if (!localStorage.getItem("folio_v1_seeded")) { loc
 const A = (page, fn, arg) => page.evaluate(`(() => { const c = document.querySelector(".atlas2").__atlas2; return (${fn.toString()})(c, ${JSON.stringify(arg === undefined ? null : arg)}); })()`);
 async function open(browser, ids, withUP) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
+  await ctx.addInitScript(() => { try { if (!localStorage.getItem("folio_atlas2_layers_v2")) localStorage.setItem("folio_atlas2_layers_v2", JSON.stringify({ biomes: false })); } catch (e) {} });   // the biome tint is on by default since 2026-12-05 (7bb0208e): these pixels are read against the palette's ONE land colour, as in test-atlas-neutral.js; the tint is test-atlas-biomes.js's
   await ctx.addInitScript(seed(ids));
   await ctx.addInitScript(`localStorage.setItem("folio_tour_v1","1");localStorage.setItem("folio_atlas_tour_v1","1");localStorage.setItem("folio.atlas2.intro","1");`);
   if (withUP) { const body = cardPlacesWithUP(); await ctx.route(/atlas\/data\/card-places\.js/, (r) => r.fulfill({ status: 200, contentType: "text/javascript", body })); }
