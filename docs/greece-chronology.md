@@ -728,7 +728,6 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 ## Classical arts (confirmed by B62–B63, `gr-586` – `gr-600`)
 
 | event or person | the collection says | source |
-|---|---|---|
 | Classical period | 480 – 323 BCE by convention; 479 BCE in other histories; the Peloponnesian War 431 – 404 BCE and Chaeronea 338 BCE in the data section | Hansen's review of Robinson; Waterfield 2018; Martin, *Overview* (`gr-586`) |
 | Greek tragedy | a genre; its data section the three dates of the prose: *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' official texts after 338 BCE, now with its three poets as a fourth row; beginnings unknown | Lambert's review of Hanink; Scullion 2002 (`gr-587`) |
 | City Dionysia | beginning disputed: third quarter of the 6th century BCE, or after 507/506 BCE; the traditional 534 BCE rests on a restored word; the Fasti's first preserved year 473/472 BCE | Delattre's review; Paleothodoros 2012; Lambert's review of Millis and Olson (`gr-588`) |
@@ -1991,10 +1990,10 @@ gr-592: 458
 gr-593: 460; 440
 gr-594: 467
 gr-595: 497; 468; 441; 406
-gr-596: 440; 430
+gr-596: 440; 420
 gr-597: 442
 gr-598: 460
-gr-599: 409; 431
+gr-599: 409
 gr-600: 485; 455; 441; 406
 gr-601: 431
 gr-602: 405
