@@ -15843,17 +15843,11 @@
   },
   "gr-402": {
    "answer": "sack of Eretria",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Eretria",
-    "Greco-Persian Wars",
-    "Greece in the Roman era",
-    "Timeline of ancient Greece",
-    "Macedonia (ancient kingdom)"
-   ]
+   "title": "Siege of Eretria",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Eretria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-403": {
    "answer": "Battle of Marathon",
@@ -15871,14 +15865,11 @@
   },
   "gr-405": {
    "answer": "Callimachus of Aphidnae",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Macedonia (ancient kingdom)",
-    "Afidnes"
-   ]
+   "title": "Callimachus (polemarch)",
+   "url": "https://en.wikipedia.org/wiki/Callimachus_(polemarch)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-406": {
    "answer": "Pheidippides",
@@ -15889,11 +15880,11 @@
   },
   "gr-407": {
    "answer": "Soros",
-   "title": "George Soros",
-   "url": "https://en.wikipedia.org/wiki/George_Soros",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Soros"
+   "title": "Marathon tumuli",
+   "url": "https://en.wikipedia.org/wiki/Marathon_tumuli",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-408": {
    "answer": "shield signal",
@@ -15974,17 +15965,11 @@
   },
   "gr-415": {
    "answer": "Hellespont bridges",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Xerxes's pontoon bridges",
-    "Abydos (Hellespont)",
-    "Classical Greece",
-    "Dardanelles",
-    "Xerxes I"
-   ]
+   "title": "Xerxes's pontoon bridges",
+   "url": "https://en.wikipedia.org/wiki/Xerxes's_pontoon_bridges",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-416": {
    "answer": "Athos canal",
@@ -15996,17 +15981,11 @@
   },
   "gr-417": {
    "answer": "invasion of 480",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Greco-Persian Wars",
-    "Second Persian invasion of Greece",
-    "Battle of Thermopylae",
-    "Leonidas I",
-    "Lydia (satrapy)"
-   ]
+   "title": "Second Persian invasion of Greece",
+   "url": "https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-418": {
    "answer": "Hellenic League",
@@ -16117,31 +16096,19 @@
   },
   "gr-428": {
    "answer": "Troezen decree",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Troezen",
-    "Decree of Themistocles",
-    "Ioannis Kapodistrias",
-    "Theseus",
-    "Doric Greek"
-   ]
+   "title": "Decree of Themistocles",
+   "url": "https://en.wikipedia.org/wiki/Decree_of_Themistocles",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-429": {
    "answer": "sack of the Acropolis",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Acropolis of Athens",
-    "Greco-Persian Wars",
-    "Parthenon",
-    "Siege of Athens",
-    "Athens"
-   ]
+   "title": "Achaemenid destruction of Athens",
+   "url": "https://en.wikipedia.org/wiki/Achaemenid_destruction_of_Athens",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-430": {
    "answer": "Battle of Salamis",
@@ -16236,10 +16203,11 @@
   },
   "gr-441": {
    "answer": "Persians",
-   "title": "Persians",
-   "url": "https://en.wikipedia.org/wiki/Persians",
-   "via": "answer",
-   "status": "ok"
+   "title": "The Persians",
+   "url": "https://en.wikipedia.org/wiki/The_Persians",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-442": {
    "answer": "Medism",
@@ -16402,17 +16370,11 @@
   },
   "gr-460": {
    "answer": "revolt of Thasos",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Thasos",
-    "Thasos (disambiguation)",
-    "Delian League",
-    "Greece",
-    "Cimon"
-   ]
+   "title": "Thasian rebellion",
+   "url": "https://en.wikipedia.org/wiki/Thasian_rebellion",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-461": {
    "answer": "Third Messenian War",
@@ -16425,17 +16387,11 @@
   },
   "gr-462": {
    "answer": "Spartan earthquake",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "464 BC Sparta earthquake",
-    "Sparta",
-    "Spartan army",
-    "Women in ancient Sparta",
-    "List of earthquakes in Greece"
-   ]
+   "title": "464 BC Sparta earthquake",
+   "url": "https://en.wikipedia.org/wiki/464_BC_Sparta_earthquake",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-463": {
    "answer": "dismissal from Ithome",
@@ -16493,10 +16449,11 @@
   },
   "gr-468": {
    "answer": "radical democracy",
-   "title": "Radical democracy",
-   "url": "https://en.wikipedia.org/wiki/Radical_democracy",
-   "via": "answer",
-   "status": "ok"
+   "title": "Athenian democracy",
+   "url": "https://en.wikipedia.org/wiki/Athenian_democracy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-469": {
    "answer": "ecclesia",
@@ -16564,15 +16521,11 @@
   },
   "gr-476": {
    "answer": "Battle of Tanagra",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Battle of Tanagra",
-   "suggestions": [
-    "Battle of Tanagra (457 BC)",
-    "Battle of Tanagra (426 BC)"
-   ]
+   "title": "Battle of Tanagra (457 BC)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tanagra_(457_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-477": {
    "answer": "Battle of Oenophyta",
@@ -16640,31 +16593,19 @@
   },
   "gr-484": {
    "answer": "Coinage Decree",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Athenian coinage decree",
-    "Judaea Capta coinage",
-    "Coins of the pound sterling",
-    "Pixodarus",
-    "2 euro commemorative coins"
-   ]
+   "title": "Athenian coinage decree",
+   "url": "https://en.wikipedia.org/wiki/Athenian_coinage_decree",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-485": {
    "answer": "revolt of Samos",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Samos",
-    "Principality of Samos",
-    "Military-Political System of Samos",
-    "Greece",
-    "Ionian Revolt"
-   ]
+   "title": "Samian War",
+   "url": "https://en.wikipedia.org/wiki/Samian_War",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-486": {
    "answer": "Athenian empire",
@@ -80824,25 +80765,28 @@
    "status": "ok"
   },
   "eg-404": {
-   "answer": "Meretseger",
-   "title": "Meretseger",
-   "url": "https://en.wikipedia.org/wiki/Meretseger",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Valley of the Kings",
+   "title": "Valley of the Kings",
+   "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-405": {
-   "answer": "KV2",
+   "answer": "Tomb of Ramesses IV",
    "title": "KV2",
    "url": "https://en.wikipedia.org/wiki/KV2",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-406": {
-   "answer": "KV57",
+   "answer": "Tomb of Horemheb",
    "title": "KV57",
    "url": "https://en.wikipedia.org/wiki/KV57",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-407": {
    "answer": "Amduat",
@@ -80866,11 +80810,12 @@
    "status": "ok"
   },
   "eg-410": {
-   "answer": "KV20",
+   "answer": "Tomb of Hatshepsut",
    "title": "KV20",
    "url": "https://en.wikipedia.org/wiki/KV20",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-411": {
    "answer": "Valley of the Queens",
@@ -80901,11 +80846,12 @@
    "status": "ok"
   },
   "eg-415": {
-   "answer": "Sheikh Abd el-Qurna",
-   "title": "Sheikh Abd el-Qurna",
-   "url": "https://en.wikipedia.org/wiki/Sheikh_Abd_el-Qurna",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Tombs of the Nobles",
+   "title": "Tombs of the Nobles (Luxor)",
+   "url": "https://en.wikipedia.org/wiki/Tombs_of_the_Nobles_(Luxor)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-416": {
    "answer": "Tomb of Rekhmire",
@@ -80957,11 +80903,12 @@
    "status": "ok"
   },
   "eg-441": {
-   "answer": "Ramesses XI",
-   "title": "Ramesses XI",
-   "url": "https://en.wikipedia.org/wiki/Ramesses_XI",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Third Intermediate Period",
+   "title": "Third Intermediate Period of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-442": {
    "answer": "21st Dynasty of Egypt",
@@ -81007,11 +80954,12 @@
    "status": "ok"
   },
   "eg-448": {
-   "answer": "Amenemope",
-   "title": "Amenemope (pharaoh)",
-   "url": "https://en.wikipedia.org/wiki/Amenemope_(pharaoh)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "royal tombs of Tanis",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-449": {
    "answer": "silver coffin of Psusennes I",
@@ -81193,11 +81141,12 @@
    "status": "ok"
   },
   "eg-483": {
-   "answer": "El-Kurru",
-   "title": "El-Kurru",
-   "url": "https://en.wikipedia.org/wiki/El-Kurru",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Kingdom of Kush",
+   "title": "Kingdom of Kush",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-484": {
    "answer": "Napata",
@@ -81257,11 +81206,12 @@
    "status": "ok"
   },
   "eg-422": {
-   "answer": "Medical Ostraca of Deir el-Medina",
-   "title": "Medical Ostraca of Deir el-Medina",
-   "url": "https://en.wikipedia.org/wiki/Medical_Ostraca_of_Deir_el-Medina",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Deir el-Medina ostraca",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-423": {
    "answer": "Tomb of Kha and Merit",
@@ -81320,19 +81270,20 @@
    "status": "ok"
   },
   "eg-431": {
-   "answer": "KV35",
+   "answer": "Tomb of Amenhotep II",
    "title": "Tomb of Amenhotep II",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Amenhotep_II",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "KV35"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-432": {
-   "answer": "Pentawer",
+   "answer": "Pentawere",
    "title": "Pentawer",
    "url": "https://en.wikipedia.org/wiki/Pentawer",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-433": {
    "answer": "Sokar",
@@ -81433,11 +81384,12 @@
    "status": "ok"
   },
   "eg-476": {
-   "answer": "Nubians",
-   "title": "Nubians",
-   "url": "https://en.wikipedia.org/wiki/Nubians",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Nubia",
+   "title": "Nubia",
+   "url": "https://en.wikipedia.org/wiki/Nubia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-477": {
    "answer": "Lower Nubia",
@@ -81518,19 +81470,20 @@
    "status": "ok"
   },
   "eg-498": {
-   "answer": "Sphinx of Taharqo",
+   "answer": "Sphinx of Taharqa",
    "title": "Sphinx of Taharqo",
    "url": "https://en.wikipedia.org/wiki/Sphinx_of_Taharqo",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-499": {
-   "answer": "Eltekeh",
-   "title": "Ge'alya",
-   "url": "https://en.wikipedia.org/wiki/Ge'alya",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Eltekeh"
+   "answer": "Battle of Eltekeh",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-500": {
    "answer": "Esarhaddon",

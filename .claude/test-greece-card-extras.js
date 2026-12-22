@@ -471,18 +471,18 @@ const srv = http.createServer((rq, rs) => {
   check("gr-403 has the campaign step by step, Eretria first and the Spartans last", ma.label === "The campaign, step by step" && ma.rows.length === 8 && /^Eretria/.test(ma.rows[0][1]) && /^2,000 Spartans/.test(ma.rows[7][2]) && ma.cellFn >= 8, JSON.stringify(ma.rows.map((r) => r[1])));
   check("…Datis and Artaphernes are two links, Artaphernes the nephew of Darius", ma.links.some((x) => /=Artaphernes_\(nephew_of_Darius_I\)$/.test(x)) && ma.cellLinks.some((x) => /=Artaphernes_\(nephew_of_Darius_I\)$/.test(x)), JSON.stringify(ma.cellLinks));
   const maDt = await page.evaluate(() => [...document.querySelectorAll(".dt .dt-v")].map((e) => e.textContent.replace(/\d+$/, "").trim()));
-  check("gr-403's data section gives late summer 490 BCE, not a day", JSON.stringify(maDt) === JSON.stringify(["late summer 490 BCE"]), JSON.stringify(maDt));
+  check("gr-403's data section is four rows and its date is no day", maDt.length === 4 && /490 BCE/.test(maDt[0]) && !/\d (August|September)/.test(maDt[0]), JSON.stringify(maDt));
   check("gr-403's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Plain_of_Marathon_4/.test(ma.img), ma.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const maMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
-  check("gr-403's map names Marathon, Eretria, Athens, Plataea, Cape Sunium and Sparta", ["Marathon", "Eretria", "Athens", "Plataea", "Cape Sunium", "Sparta"].every((x) => maMap.includes(x)), JSON.stringify(maMap));
+  check("gr-403's map names Marathon, Eretria, Athens, Plataea, Cape Sounion and Sparta", ["Marathon", "Eretria", "Athens", "Plataea", "Cape Sounion", "Sparta"].every((x) => maMap.includes(x)), JSON.stringify(maMap));
 
   await open("gr-422");
   const th = await facts();
   check("gr-422 has the seven days, Xerxes waiting first and the last fight last", th.label === "The seven days" && th.rows.length === 7 && th.rows[0][0] === "Days 1–4" && th.rows[6][0] === "Day 7" && th.cellFn >= 7, JSON.stringify(th.rows.map((r) => r[0])));
   const thDt = await page.evaluate(() => [...document.querySelectorAll(".dt .dt-v")].map((e) => e.textContent.replace(/\d+$/, "").trim()));
-  check("gr-422's data section gives the year only (the days are disputed)", JSON.stringify(thDt) === JSON.stringify(["480 BCE"]), JSON.stringify(thDt));
+  check("gr-422's data section is four rows and its date is no day (the days are disputed)", thDt.length === 4 && /480 BCE/.test(thDt[0]) && !/\d (August|September)/.test(thDt[0]), JSON.stringify(thDt));
   check("gr-422's arrowheads link nothing", !th.links.some((x) => /=Arrowhead$/.test(x)), JSON.stringify(th.links));
   check("gr-422 quotes the epitaphs (Herodotus 7.228)", /go tell the Spartans/.test(th.quote), th.quote.slice(0, 60));
   check("gr-422's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Thermopylae_panorama_1/.test(th.img), th.img);
@@ -514,7 +514,7 @@ const srv = http.createServer((rq, rs) => {
   check("gr-430 has the battle step by step, Athens taken first and the fleet sent home last", sa.label === "The battle, step by step" && sa.rows.length === 9 && sa.rows[0][0] === "Athens taken" && sa.rows[8][0] === "Afterwards" && sa.cellFn >= 11, JSON.stringify(sa.rows.map((r) => r[0])));
   check("…its cells link Siris, Phalerum, Ameinias, Mount Aegaleus and the sack of the Acropolis", ["Siris,_Magna_Graecia", "Phalerum", "Ameinias_of_Athens", "Mount_Aigaleo", "Sack_of_the_Acropolis", "Aristides"].every((k) => sa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sa.cellLinks));
   check("gr-430's Italy opens Magna Graecia, not today's country; democrats and poorer citizens are linked", sa.links.includes("Italy=Magna_Graecia") && !sa.links.some((x) => /=Italy$/.test(x)) && sa.links.includes("Athenian democrats=Athenian_democracy") && sa.links.includes("poorer citizens=Thetes"), JSON.stringify(sa.links));
-  check("gr-430's data section is one row, late September 480 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Battle" && /late September 480 BCE/.test(document.querySelector("#cpgBack .dt .dt-v").textContent)));
+  check("gr-430's data section is the date, the two fleets and the outcome, late September 480 BCE", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Date|Greek fleet|Persian fleet|Outcome" && /480 BCE, in late September/.test(document.querySelector("#cpgBack .dt .dt-v").textContent)));
   check("gr-430 quotes Plutarch's sea breeze (Themistocles 14)", /breeze fresh from the sea/.test(sa.quote), sa.quote.slice(0, 60));
   check("gr-430's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Battle_of_Salamis_battle_order/.test(sa.img), sa.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -527,7 +527,7 @@ const srv = http.createServer((rq, rs) => {
   check("gr-440 has the places he says he saw, Memphis first and Exampaeus last", he.label === "Where he says he went" && he.rows.length === 7 && he.rows[0][0] === "Memphis" && /^Exampaeus/.test(he.rows[6][0]) && he.cellFn >= 7, JSON.stringify(he.rows.map((r) => r[0])));
   check("…its cells link Memphis, Theban Thebes, Elephantine, Papremis and Scythia; skulls and bronze link nothing", ["Memphis_(Egypt)", "Thebes,_Egypt", "Elephantine", "Papremis", "Scythia"].every((k) => he.cellLinks.some((x) => x.endsWith("=" + k))) && !he.cellLinks.some((x) => /=(Skull|Bronze)$/.test(x)), JSON.stringify(he.cellLinks));
   check("gr-440 links Halicarnassus, Caria, Lygdamis, Artemisia, Thurii and his book; Italy is Magna Graecia, democracy Athens's", ["Halicarnassus=Halicarnassus", "Caria=Caria", "Lygdamis=Lygdamis_II_of_Halicarnassus", "Queen Artemisia=Artemisia_I_of_Caria", "Thurii=Thurii", "his book=Histories_(Herodotus)", "Italy=Magna_Graecia", "democracy=Athenian_democracy"].every((x) => he.links.includes(x)) && !he.links.some((x) => /=Envoy$/.test(x)), JSON.stringify(he.links));
-  check("gr-440's data section is birth, Thurii, still writing and death", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Birth|To Thurii|Still writing|Death" && /between 429 and 413 BCE/.test(document.querySelector("#cpgBack .dt").textContent)));
+  check("gr-440's data section is birth, Thurii, still writing and death", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Birth|To Thurii|Still writing|Death" && /before 413 BCE/.test(document.querySelector("#cpgBack .dt").textContent)));
   check("gr-440 keeps the opening of the Histories (1.1)", /This is the display of the inquiry of Herodotus/.test(he.quote), he.quote.slice(0, 60));
   check("gr-440's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Erodoto/.test(he.img), he.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -539,7 +539,7 @@ const srv = http.createServer((rq, rs) => {
   const ba = await facts();
   check("gr-450 has the word's growth as Strabo tells it, a sound first and his answer to Thucydides last", ba.label === "How the word grew, as Strabo tells it" && ba.rows.length === 6 && ba.rows[0][0] === "A sound" && ba.rows[5][0] === "Against Thucydides" && ba.cellFn >= 7, JSON.stringify(ba.rows.map((r) => r[0])));
   check("…its cells link the Carians, Homer, Thucydides and Apollodorus", ["Carians", "Homer", "Thucydides", "Apollodorus_of_Athens"].every((k) => ba.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ba.cellLinks));
-  check("gr-450's Persians is the play, its Romans and Greek linked; the elders and today's Greece link nothing", ba.links.includes("Persians=Persians_(play)") && ba.links.includes("Romans=Ancient_Rome") && ba.links.includes("Greek=Ancient_Greece") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Starets|Greece)$/.test(s.dataset.k))), JSON.stringify(ba.links));
+  check("gr-450's Persian Wars, Carians and Gauls are linked, no Persians as the play; today's Greece links nothing", ba.links.includes("Persian Wars=Greco-Persian_Wars") && ba.links.includes("Carians=Carians") && ba.links.includes("Gauls=Gaul") && !ba.links.some((x) => x.endsWith("=Persians_(play)")) && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].some((s) => /^(Starets|Greece)$/.test(s.dataset.k))), JSON.stringify(ba.links));
   check("gr-450 quotes the kinship of all Greeks (Herodotus 8.144)", /kinship of all Greeks in blood and speech/.test(ba.quote), ba.quote.slice(0, 60));
   check("gr-450's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Greek-Persian_duel_1/.test(ba.img), ba.img);
 

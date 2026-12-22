@@ -239,10 +239,10 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-325 Tomb of Tutankhamun → KV62 (not on the first list) — **rewritten to Tomb of Tutankhamun, Dec 2026** (`docs/full-audits/eg-301-400.md`)
 - eg-341 Tomb of Seti I → KV17 (not on the first list) — **rewritten to Tomb of Seti I, Dec 2026** (`docs/full-audits/eg-301-400.md`)
 - eg-352 Tomb of Nefertari → QV66 (not on the first list) — **rewritten to Tomb of Nefertari, Dec 2026** (`docs/full-audits/eg-301-400.md`)
-- eg-404 Valley of the Kings → Meretseger (wh-227)
-- eg-441 Third Intermediate Period → Ramesses XI (wh-230)
-- eg-476 Nubia → Nubians (wh-229)
-- eg-483 Kingdom of Kush → El-Kurru (wh-416)
+- eg-404 Valley of the Kings → Meretseger (wh-227) — **rewritten to Valley of the Kings, Dec 2026** (`docs/full-audits/eg-401-500.md`)
+- eg-441 Third Intermediate Period → Ramesses XI (wh-230) — **rewritten to Third Intermediate Period, Dec 2026** (`docs/full-audits/eg-401-500.md`)
+- eg-476 Nubia → Nubians (wh-229) — **rewritten to Nubia, Dec 2026** (`docs/full-audits/eg-401-500.md`)
+- eg-483 Kingdom of Kush → El-Kurru (wh-416) — **rewritten to Kingdom of Kush, Dec 2026** (`docs/full-audits/eg-401-500.md`)
 - eg-503 Meroë → Arakamani (wh-417)
 - eg-512 Naucratis → Hellenion (gr-221)
 - eg-532 Cambyses II → Psamtik III (gr-385)
@@ -259,6 +259,13 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-573 Lighthouse of Alexandria → Sostratus of Cnidus (gr-804)
 - eg-581 cleruchy → Kerkeosiris (gr-482)
 - eg-583 Arsinoe II → Great Mendes Stela (gr-776)
+- eg-405 Tomb of Ramesses IV → KV2 (not on the first list) — **rewritten to Tomb of Ramesses IV, Dec 2026** (`docs/full-audits/eg-401-500.md`)
+- eg-406 Tomb of Horemheb → KV57 (not on the first list) — **rewritten to Tomb of Horemheb, Dec 2026** (`docs/full-audits/eg-401-500.md`)
+- eg-410 Tomb of Hatshepsut → KV20 (not on the first list) — **rewritten to Tomb of Hatshepsut, Dec 2026** (`docs/full-audits/eg-401-500.md`)
+- eg-415 Tombs of the Nobles → Sheikh Abd el-Qurna (not on the first list) — **rewritten to Tombs of the Nobles, Dec 2026** (`docs/full-audits/eg-401-500.md`)
+- eg-431 Tomb of Amenhotep II → KV35 (not on the first list) — **rewritten to Tomb of Amenhotep II, Dec 2026** (`docs/full-audits/eg-401-500.md`)
+- eg-448 royal tombs of Tanis → Amenemope (not on the first list) — **rewritten to royal tombs of Tanis, Dec 2026** (`docs/full-audits/eg-401-500.md`)
+- eg-499 Battle of Eltekeh → Eltekeh (not on the first list) — **rewritten to Battle of Eltekeh, Dec 2026** (`docs/full-audits/eg-401-500.md`)
 - eg-584 Syrian Wars → Battle of Panium (gr-793)
 - eg-587 Battle of Raphia → Ptolemy IV Philopator (gr-794)
 - eg-590, eg-591 Rosetta Stone → Ptolemy V Epiphanes, Raphia Decree (wh-207) — one of
@@ -279,7 +286,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-692 oracle → Dakhla Stela (gr-977)
 - eg-694 votive offering → ear stela (gr-976)
 - eg-753 mummification → per-nefer (wh-214)
-- eg-764 Book of the Dead → Papyrus of Ani (wh-215) — one of, with eg-465 Greenfield Papyrus
+- eg-764 Book of the Dead → Papyrus of Ani (wh-215) — **decided Dec 2026: the Book of the Dead goes here, still to be rewritten** (this line names it; eg-465 keeps the Greenfield Papyrus, its own subject; `docs/full-audits/eg-401-500.md`)
 - eg-791, eg-825 pharaoh → prenomen, netjer nefer (wh-209) — one of
 - eg-901 papyrus → Prisse Papyrus (wh-208)
 
