@@ -21098,7 +21098,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "New_York_Constitutional_Convention_of_1821": "1821",
 "Second_Party_System": "c. 1828–1854",
 "Democratic_Party_(United_States)": "1828–",
-"Whig_Party_(United_States)": "1834–1854",
+"Whig_Party_(United_States)": "1834–1856",
 "Presidency_of_Andrew_Jackson": "1829–1837",
 "Spoils_system": "c. 1828–1883",
 "Nullification_crisis": "1828–1834",
