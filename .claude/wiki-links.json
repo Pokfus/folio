@@ -24740,17 +24740,11 @@
   },
   "rm-313": {
    "answer": "Sulla's march on Rome",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "March on Rome (88 BC)",
-    "Sulla",
-    "Rome Metro",
-    "Sulla's civil war",
-    "Sulla's proscription"
-   ]
+   "title": "March on Rome (88 BC)",
+   "url": "https://en.wikipedia.org/wiki/March_on_Rome_(88_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-314": {
    "answer": "Cinna",
@@ -24776,17 +24770,11 @@
   },
   "rm-316": {
    "answer": "civil war of 83 BCE",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Military campaigns of Tigranes the Great",
-    "March on Rome (88 BC)",
-    "Timeline of the Second Temple period",
-    "Wives of Pompey the Great",
-    "Hasmonean Judea"
-   ]
+   "title": "Sulla's civil war",
+   "url": "https://en.wikipedia.org/wiki/Sulla's_civil_war",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-317": {
    "answer": "Battle of the Colline Gate",
@@ -24818,17 +24806,11 @@
   },
   "rm-320": {
    "answer": "Sullan constitution",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Roman Republic",
-    "Constitution of the Roman Republic",
-    "Proscription in ancient Rome",
-    "Cicero",
-    "Political institutions of ancient Rome"
-   ]
+   "title": "Constitutional reforms of Sulla",
+   "url": "https://en.wikipedia.org/wiki/Constitutional_reforms_of_Sulla",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-321": {
    "answer": "fall of the Roman Republic",
@@ -24920,17 +24902,11 @@
   },
   "rm-331": {
    "answer": "Cilician piracy",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Cilician pirates",
-    "Piracy",
-    "Pompey",
-    "Roman Empire",
-    "Ancient Mediterranean piracy"
-   ]
+   "title": "Cilician pirates",
+   "url": "https://en.wikipedia.org/wiki/Cilician_pirates",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-332": {
    "answer": "lex Gabinia",
@@ -24956,17 +24932,11 @@
   },
   "rm-335": {
    "answer": "Pompey's settlement of the East",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Pompey",
-    "Cato the Younger",
-    "Mark Antony",
-    "Marcus Junius Brutus",
-    "Mithridatic Wars"
-   ]
+   "title": "Pompey's eastern settlement",
+   "url": "https://en.wikipedia.org/wiki/Pompey's_eastern_settlement",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-336": {
    "answer": "Cicero",
@@ -24977,17 +24947,11 @@
   },
   "rm-337": {
    "answer": "trial of Verres",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Gaius Verres",
-    "Sexuality in ancient Rome",
-    "Cicero",
-    "Slavery in ancient Rome",
-    "Imperium (Harris novel)"
-   ]
+   "title": "In Verrem",
+   "url": "https://en.wikipedia.org/wiki/In_Verrem",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-338": {
    "answer": "consulship of Cicero",
@@ -25139,17 +25103,11 @@
   },
   "rm-354": {
    "answer": "British expeditions",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Expeditions: Viking",
-    "British Alpine Hannibal Expedition",
-    "Roman conquest of Britain",
-    "Ancient Rome",
-    "Romans in sub-Saharan Africa"
-   ]
+   "title": "Julius Caesar's invasions of Britain",
+   "url": "https://en.wikipedia.org/wiki/Julius_Caesar's_invasions_of_Britain",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-355": {
    "answer": "Parthian campaign",
@@ -26511,17 +26469,11 @@
   },
   "rm-375": {
    "answer": "triumviral proscription",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Proscription in ancient Rome",
-    "Proscriptions of the Second Triumvirate",
-    "Augustus",
-    "Sulla's proscription",
-    "Ancient Rome"
-   ]
+   "title": "Proscriptions of the Second Triumvirate",
+   "url": "https://en.wikipedia.org/wiki/Proscriptions_of_the_Second_Triumvirate",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-376": {
    "answer": "death of Cicero",
@@ -88971,7 +88923,7 @@
   "ru-870": {
    "answer": "Bishops' Council of 1943",
    "title": "1943 Bishops' Council of the Russian Orthodox Church",
-   "url": "https://en.wikipedia.org/wiki/1943_Bishops%27_Council_of_the_Russian_Orthodox_Church",
+   "url": "https://en.wikipedia.org/wiki/1943_Bishops'_Council_of_the_Russian_Orthodox_Church",
    "via": "manual",
    "status": "ok",
    "manual": true
@@ -88994,7 +88946,7 @@
   "ru-873": {
    "answer": "Millennium of the Christianization of Rus'",
    "title": "1000th anniversary of the Christianization of Rus'",
-   "url": "https://en.wikipedia.org/wiki/1000th_anniversary_of_the_Christianization_of_Rus%27",
+   "url": "https://en.wikipedia.org/wiki/1000th_anniversary_of_the_Christianization_of_Rus'",
    "via": "manual",
    "status": "ok",
    "manual": true
