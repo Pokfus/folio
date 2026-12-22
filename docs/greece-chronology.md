@@ -188,7 +188,7 @@ and each card's prose gives both ends, with the 1540 BCE end resting on Rutter's
 | Protogeometric | c. 1050 – 900 BCE; start c. 1020 – 1000 BCE by radiocarbon |
 | Geometric | c. 900 – 700 BCE |
 | Orientalising | the end of the 8th century BCE through the 7th (corrected by B35, `gr-322`: no reachable source gives the old c. 720 – 620 BCE, so the card's line is empty and its prose says the centuries) |
-| Archaic period | c. 800 – 479 BCE; the older start 700 BCE (corrected by B35, `gr-321`: its histories end at 479 BCE, the year of Plataea and Mycale; from 776 BCE where a card counts from the first Olympiad) |
+| Archaic period | c. 800 – 479 BCE by convention; other starts 776 BCE (called a ‘fragile peg’) and 700 BCE | Shapiro 2007; Davies 2009; Kühr 2008 (`gr-321`) |
 | First Olympic Games (traditional) | 776 BCE |
 | Classical period | 480 – 323 BCE (confirmed by B62, `gr-586`: some histories start at 479 BCE, and one ends it at Philip's murder in 336 BCE, both in prose only) |
 | Hellenistic period | 323 – 31 BCE (Actium); the sources of `gr-845` and `gr-801` print 323 – 30 BCE, the death of Cleopatra and the end of Ptolemaic rule |
@@ -405,103 +405,139 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | period or event | the collection says | source |
 |---|---|---|
-| Hipparchus killed by Harmodius and Aristogeiton | 514 BCE, at the Panathenaia | Lateiner's review of Azoulay; AIO, IG I³ 1023 (`gr-301`, `gr-302`) |
+| Harmodius and Aristogeiton | killed Hipparchus 514 BCE; the tyranny lasted 4 years more, to 510 BCE; public dining for their nearest descendants, decree of 429 – 424 BCE? | Lateiner’s review of Azoulay; Herodotus 5.55; AIO 1137 (`gr-302`) |
 | The Hipparchan herm from Koropi | c. 525 – 514 BCE | AIO, IG I³ 1023 (`gr-301`) |
-| Tyrant-slayer statues | Antenor's pair soon after 510 BCE on the usual view, after Marathon on one; carried off by Xerxes 480 BCE; Critius and Nesiotes' pair 477/476 BCE | AIO, IG I³ 502; Keesling's review of Azoulay (`gr-303`) |
-| Cleisthenes archon under the tyrants | 525/524 BCE | Loomis's review of Lavelle; Lavelle 2014 (`gr-304`) |
+| Tyrannicides (statues) | Antenor’s pair a few years after 511/510 BCE, or after Marathon; taken 480 BCE; Kritios and Nesiotes 477/476 BCE; Conon’s statue, the next in the Agora, 394 BCE | AIO, IG I³ 502; Keesling 2015 (review); Teegarden 2023 (`gr-303`) |
+| Alcmaeonids | curse from Cylon’s coup, 7th century BCE (632 – 624 BCE in Fornara and Samons); Alcmaeon in the Sacred War c. 591 BCE; Cleisthenes archon 525/524 BCE; exile probably from 514 BCE; Hippias expelled 510 BCE | Fornara and Samons 1991, 4–22; Lavelle 2014; Forrest 1969 (`gr-304`) |
 | Cylon's coup | the 7th century BCE in prose; about 632 BCE, or perhaps 636 BCE, on the card itself | `gr-282`; `gr-173` and `gr-304` agree |
 | Cylon | Olympic victor 640 BCE; coup about 632 BCE, or perhaps 636 BCE | Rhodes’s review of Sève; Harris-Cline 1999; Sagstetter 2013; Thür 2018 (`gr-282`). Replaces the bare “636 BCE” |
 | The Athenian Acropolis | Neolithic traces; the ancient sanctuary ends in the late 5th century CE; Morosini's assault 1687; an archaeological site from 1834 | Rotroff's review of Hurwit (`gr-173`, its table) |
-| Fall of the Peisistratids | 510 BCE; the archon year of Harpactides 511/510 BCE | Forrest 1969; Ruebel 1973 (`gr-305`) |
+| Fall of the Peisistratids | 510 BCE; first Spartan attack possibly 511 BCE; Munychia fortified in about the fourth year after Hipparchus’ murder (ἔτει δὲ τετάρτῳ μάλιστα); the family’s rule 36 years (Herodotus) or 49 (Constitution of the Athenians) | Constitution of the Athenians 19; Herodotus 5.65; Kulesza 2022, 180 (`gr-305`) |
 | Cleomenes and Isagoras besieged on the Acropolis | 508/507 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
 | Peloponnesian army at Eleusis | spring 506 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
-| Cleisthenes' reforms: tribes, demes, trittyes, Council of 500 | 508/507 BCE | Pritchard's review of Anderson; Rhodes's review of Raaflaub, Ober and Wallace (`gr-308` – `gr-312`) |
+| Cleisthenes of Athens | archon 525/524 BCE (restored fragment of the archon list); reforms 508/507 BCE, traditional date | Fornara and Samons 1991, 17, 38 (`gr-308`) |
+| Council of Five Hundred | 508/507 BCE by the usual dating; oath 501/500 BCE; old council house probably early 5th century BCE | Demont 2010; AIO, IG I³ 105; Thompson and Wycherley 1972 (`gr-312`) |
 | Councillors' oath first imposed | 501/500 BCE (now on `gr-312`'s line as well as in `gr-292`'s prose) | AIO, IG I³ 105; *Constitution of the Athenians* 22 (`gr-312`) |
 | Heliaia | traced to Solon’s laws, usually 594/593 BCE; powers gained through Ephialtes 462/461 BCE | Joyce 2024 (review); Boegehold 1995 (`gr-293`) |
 | Solon’s poems | early 6th century BCE; the texts perhaps altered before the 4th century BCE | Papakonstantinou 2007 (review); Lavelle 2007 (review) (`gr-294`) |
 | Ostracism | law 508/507 BCE or soon after; first used 488/487 BCE (Hipparchus son of Charmus); Xanthippus 484 BCE; the Kerameikos vote against Megacles spring 471 BCE; last used c. 416 BCE (Hyperbolus) | Hooper's review of Węcowski; Hunt's review of Forsdyke; Sickinger's review of Brenne (`gr-314`, `gr-315`) |
-| Olympieion | begun 515 BCE on one account; abandoned 510 BCE; resumed 174 BCE; finished 124/125 CE | Kyriakou (Odysseus); Wycherley 1964 (`gr-316`) |
-| Old Temple of Athena | built c. 525 – 500 BCE (the last quarter of the 6th century BCE); burned 480 BCE; the "old temple" burned again 406 BCE | Acropolis Museum; D'Ooge 1908; Xenophon, *Hellenica* 1.6.1 (`gr-317`) |
-| Laurion | mined from the 4th millennium BCE (silver only from the mid-1st millennium BCE on one study); the third-contact strike 483/482 BCE; mines reopened 1870 CE | Vaxevanopoulos et al. 2023; Wood, Hsu and Bell 2021; Lohmann 2023 (`gr-318`) |
-| Athenian owls | usually c. 520 – 515 BCE; after 510 BCE on one study | Davis et al. 2025 (`gr-319`) |
-| Athens and Aegina | first war c. 595 – 590 BCE on one study; undeclared war c. 506 – 481 BCE; walls and fleet surrendered after c. 456 BCE; the islanders expelled 431 BCE | Loomis's and Crane's reviews of Figueira; Herodotus; Thucydides (`gr-320`) |
+| naukrary | 48 before Cleisthenes; replaced by demes 508/507 BCE (Constitution) or raised to 50 (Cleidemus); purpose disputed | Figueira 2011; Piekosz 2026; Eckert 2025 (review) (`gr-315`) |
+| Olympieion | begun under the Peisistratids, c. 530 – 515 BCE (515 BCE is one scholar’s earliest possible start, not the date); abandoned 510 BCE; resumed under Antiochus IV (175 – 164 BCE); dedicated by Hadrian 131/132 CE | Wycherley 1964 (`gr-316`) |
+| Southeast Fountain House, Agora | long called Peisistratid; early democracy on Paga’s study | Paga 2015 (`gr-316`) |
+| Old Temple of Athena | sculpture c. 525 – 500 BCE; builder disputed (Peisistratids or the democracy after 510 BCE); burnt 480 BCE; the fire of 406 BCE may be this temple or the Erechtheion | Stewart 2008; Linders 2007; D’Ooge 1908 (`gr-317`) |
+| Laurion | mined from the 4th (indirect evidence) or 3rd (direct) millennium BCE; Maroneia strike 483/482 BCE; the third contact reached between the late 6th century and 483 BCE; modern mining 1864 – 1977 CE | Voudouris et al. 2021; Andrikou 2020; Kenyon’s Athenian Constitution 22 (`gr-318`) |
+| Athenian owls | first struck late 6th century BCE, whether under Hippias or the democracy cannot be proved; mass issue 483 – 480 BCE; c. 520 – 515 BCE is one scholar’s date for the rich Laurion mines, not for the coins | Davis et al. 2025; Stewart 2008 (`gr-319`) |
+| Athens and Aegina | first war c. 700 – 590 BCE, disputed (early 7th century usual; c. 595 – 590 BCE on one study; late 7th on another); “truceless” war c. 506 – 481 BCE; walls and fleet surrendered c. 456 BCE; islanders expelled 431 BCE | Loomis 1995; Valdés Guía 2013; Figueira 1988, 2020 (`gr-320`) |
 
 ## Archaic art, verse and thought (confirmed by B35–B40, `gr-321` – `gr-380`)
 
 | period or work | the collection says | source |
 |---|---|---|
 | Archaic period | c. 800 – 479 BCE; the traditional start 700 BCE | Rönnberg's review of Osborne; King's review of Osborne (`gr-321`) |
-| Orientalising period | the end of the 8th century BCE through the 7th (no year) | López-Ruiz's review of Brisart (`gr-322`) |
-| Corinthian pottery | c. 720 – 550 BCE; Early and Middle Corinthian to c. 590/580 BCE | Belfiore et al. 2022; Moore's reviews (`gr-323`) |
-| Black-figure | invented at Corinth early in the 7th century BCE; early Attic c. 630 – 570 BCE; overtaken by c. 500 BCE | Beazley 1986; Stissi's review of Alexandridou (`gr-324`) |
-| Exekias | the third quarter of the 6th century BCE; the Vatican amphora c. 540 BCE, the Munich cup c. 530 BCE | Beazley 1986; Perseus (`gr-325`) |
-| François Vase | made c. 570 BCE; found 1844 – 1845 CE; smashed 1900 CE | Moore's review; Bianco 2018 (`gr-326`, `gr-327`) |
-| Gordion cup by Kleitias and Ergotimos | c. 565 – 560 BCE | Perseus, Berlin V.I. 4604 (`gr-327`) |
-| Amasis Painter | the mid-6th century BCE; the Agora alabastron c. 560 BCE, the Boston amphora c. 525 – 515 BCE | Whitley 2018; Moore's review; Perseus (`gr-328`) |
-| Attic pottery trade | Athenian ware ousts Corinthian c. 550 BCE; the Vulci tombs yield 3,000 vases in 1829 CE | Moore's review of Boardman; Walters 1905 (`gr-329`) |
-| Red-figure | invented at Athens c. 530 BCE; declines c. 330 BCE | Neils's review of Robertson; Moore's review of Boardman (`gr-330`) |
-| Andokides Painter | the first regular red-figure painter; his Louvre amphora c. 530 – 520 BCE, Munich bilingual c. 530 – 510 BCE, Berlin amphora c. 525 BCE; the potters' Acropolis dedication about 525 BCE | Perseus; AIO, IG I³ 620 (`gr-331`) |
-| Kouros | earliest examples c. 610 – 600 BCE (the New York kouros); late c. 500 – 490 BCE (the Aristodikos); Kleobis and Biton c. 580 BCE | Perseus; Ridgway's review of Niemeier (`gr-332`) |
-| Kore | Nikandre's c. 640 – 630 BCE; Euthydikos Kore c. 490 – 480 BCE; Phrasikleia found 1972 CE | Perseus; Ridgway's reviews (`gr-333`) |
-| Archaic smile | Acropolis 654 c. 560 BCE; faded by c. 490 – 480 BCE | Perseus (`gr-334`) |
-| Peplos Kore | c. 530 – 525 BCE; found February 1886 CE | Perseus; Dickins 1912 (`gr-335`) |
-| Anavysos Kouros | c. 530 – 520 BCE; smuggled out 1932 CE; returned 1937 CE | Perseus; Thompson's review essay; Philadelpheus 1936 (`gr-336`) |
-| Moschophoros | c. 570 – 560 BCE; statue found 1864 CE, base 1887 CE | Acropolis Museum; Dickins 1912 (`gr-337`) |
-| Archaic temple | earliest known the 8th century BCE (Dreros, Samos, Thermos); first monumental c. 700 BCE (Isthmia); the Thermos temple c. 630 – 610 BCE; Isthmia burned c. 470 BCE | Princeton Encyclopedia; Townsend's review of Barletta (`gr-338`) |
+| Orientalising period | end of the 8th century BCE through the 7th (700 – 600 BCE); first orientalising ornament on Cretan pottery late 9th century BCE; one account mid-8th to mid-7th; also called Protoarchaic | López-Ruiz 2012; Diener 2016; Univ. of Colorado 2018 (`gr-322`) |
+| Corinthian pottery | c. 720 – 550 BCE, Protocorinthian to soon after 650; calendar dates conventional, tied partly to Thucydides’ colony dates | Belfiore et al. 2022; Green; Shanks 1996; Cook 1969 (`gr-323`) |
+| Black-figure technique | Corinth, early 7th century BCE; full form at Athens late 7th; overtaken c. 500 BCE; Panathenaic prize amphorae still black-figure in the 2nd century BCE | Beazley 1986, chs. 1, 8 (`gr-324`) |
+| Exekias | name on 14 vases, three as potter and painter (Berlin 1720, Vatican 344, Taranto); Vatican amphora c. 540 – 530 BCE; Munich cup c. 530 BCE; calyx-krater attribution disputed | Beazley 1986; Moore 2001, 2010; Mangieri 2024; Perseus (`gr-325`) |
+| François Vase | c. 570 BCE (Perseus gives c. 570 – 560 BCE); found 1844 – 1845 (one archive study puts the first fragments in 1843); smashed 9 September 1900; restored by 1902 and in 1973 | Beazley 1986, ch. 3; Moore, BMCR 2014.04.32; Bianco 2018 (`gr-326`) |
+| Kleitias | active c. 575 – 550 BCE (was c. 570 – 560 BCE); Sophilos signs about 580 BCE; Gordion cup c. 565 – 560 BCE unchanged | Kerameikos.org; Moore 2001, 19; Perseus, Berlin V.I. 4604 (`gr-327`) |
+| Amasis Painter | active c. 560 – 515 BCE; potter = painter unproven; around 140 vases (92 in Beazley 1956, 78 in Karouzou 1956, at most 145 in Sapirstein) | Clark 1981, 35; Kerameikos.org; Whitley 2018, 179 (`gr-328`) |
+| Attic pottery trade | begins late 7th century BCE; Attic dominant by c. 550 BCE; Vulci over 3,000 painted vases reckoned for 1829; Pointe Lequin 1A wreck, late 6th century BCE, at least 800 Attic and about 1,600 Ionian cups | Stissi 2002, 300–304, 328–31; Moore, BMCR 2007.04.23; Walters 1905 (`gr-329`) |
+| Red-figure | invented at Athens c. 530 – 520 BCE (was c. 530 BCE), inventor uncertain; leads by c. 500 BCE; ends at Athens by c. 300 BCE (one history closes c. 330 BCE) | Kerameikos.org; Beazley 1986, chs. 1, 7 (`gr-330`) |
+| Andokides Painter | active c. 530 – 515 BCE; often named as the inventor of red-figure, which is a hypothesis (Psiax is the rival); one or two hands with the Lysippides Painter still debated; signed jars are 4 amphorae, incl. Louvre F 203, whose figures are painted white | Moore 2001; Breckenridge 1997; Beazley 1986 (`gr-331`) |
+| Kouros | type created c. 650 BCE (Naxos); series on Delos from c. 650 – 625 BCE, not c. 610 – 600; late example Aristodikos c. 500 – 490 BCE; Kleobis and Biton c. 580 BCE; Egyptian proportions not demonstrated | Kokkorou-Alevras 2024; Carter and Steinberg 2010 (`gr-332`) |
+| Kore | Nikandre's statue dated from just before 650 to c. 640 – 630 BCE (write c. 650 – 630); Phrasikleia c. 540 BCE; Euthydikos Kore c. 490 – 480 BCE; mortal or goddess disputed | Kokkorou-Alevras 2024; Perseus; Estrin 2016 (`gr-333`) |
+| Archaic smile | seen at least c. 550 – 500 BCE (early example c. 560); last traces 470s BCE (Tyrannicides 477/476; Akragas giants, late 470s or later); intention and meaning disputed; no ancient reference | Kindi et al. 2008 (Ridgway, Halliwell); Stewart 2008 (`gr-334`) |
+| Peplos Kore | c. 530 – 525 BCE (others c. 530); found February 1886 CE; dress (peplos or ependytes), colours and identity (Artemis, Athena, mortal) disputed | Perseus; Cambridge Museum of Classical Archaeology; Ridgway 2004 (`gr-335`) |
+| Anavysos Kouros | c. 530 – 520 BCE; the link with the Kroisos base is an attribution, not proven; back in Greece 1937 CE | Perseus; Robinson, Stevens and Vanderpool 1949, 361–64 (`gr-336`) |
+| Moschophoros | c. 570 – 560 BCE; statue found 1864 CE, base 1887 CE (Perseus’s “three years later” is wrong) | Dickins 1912, 156; Perseus (`gr-337`) |
+| Archaic temple | Dreros early 8th century BCE, its bronzes c. 700 BCE; Samos c. 680 BCE; Corinth c. 680 BCE or the second quarter of the 7th century; Isthmia c. 690 – 650 BCE (not “c. 700”); Ephesus c. 660 – 640 BCE; Thermos, the temple of Apollo c. 630 BCE, the older hall (Megaron B) 11th century to c. 800 BCE and probably no temple | Morgan 2024; Papalexandrou; Sapirstein 2009; Gebhard and Hemans 1992; Voyatzis (`gr-338`) |
+| Doric order | first features late 7th century BCE (others: second half of the 7th century); fully formed c. 580 – 570 BCE; the wooden origin is Vitruvius’s theory, much doubted | Townsend’s review of Barletta; Wilson Jones 2002 (`gr-339`) |
 | Doric and Ionic orders | first Doric features late in the 7th century BCE; both orders settled c. 580 – 570 BCE (the Ionic temple at Yria on Naxos) | Townsend's review of Barletta; Barletta's review of Gruben (`gr-339`, `gr-340`) |
+| Ionic order | first confirmed in a temple at Yria on Naxos, c. 580 – 570 BCE; free-standing votive columns from the early 6th century BCE; three-banded architrave at Didyma c. 540 BCE; an Athenian version by 450 BCE | Townsend’s review of Barletta; Barletta’s review of Gruben; McGowan 1997 (`gr-340`) |
+| first ringed temple at Ephesus | second quarter of the 7th century BCE (c. 675 – 650) in one study, c. 660 – 640 in another: write c. 675 – 640; once dated to the 8th | Weißl 2002, 313–46; Morgan 2024, 159–61 (`gr-338`, `gr-341`) |
 | Temple of Zeus at Olympia, Parthenon | 470 – 456 BCE; 447 – 432 BCE (prose on `gr-341`; the Classical cards own them) | Perseus building records (`gr-341`) |
-| Heraion of Olympia | c. 600 BCE, built in one campaign (an older view c. 650 BCE, in prose) | Yalouris, Princeton Encyclopedia (`gr-342`) |
-| Temple of Artemis at Corfu | c. 580 BCE | Perseus; Cambridge cast gallery (`gr-343`) |
-| Siphnian Treasury | c. 530 – 525 BCE; the Samian raid 525 BCE | Delphi site; Odysseus; Herodotus 3.57–58 (`gr-344`) |
-| Treasuries at Delphi | the earliest (Corinth's) at the end of the 7th century BCE; the Athenian after 490 BCE (or the late 6th century BCE, disputed); the Theban after 371 BCE | Roux, Princeton Encyclopedia; Pausanias 10.11; Odysseus (`gr-345`) |
-| Pediment sculpture | the Hekatompedon gable c. 570 BCE; the Aegina gables c. 500 – 480 BCE | Acropolis Museum; Perseus (`gr-346`) |
-| Selinus metopes | small metopes c. 550 – 540 BCE; Temple C's c. 540 – 530 BCE | Barletta's review of Marconi (`gr-347`) |
-| Aeolic capital | the Old Smyrna temple of Athena c. 610 – 600 BCE; most of the group the second half of the 6th century BCE | Miles's review; des Courtils 2011 (`gr-348`) |
-| Lost-wax casting | no year: large hollow bronzes by the 6th century BCE | Gardner 1915; Grossman's review (`gr-349`) |
+| Archaic temple of Poseidon at Isthmia | 690 – 650 BCE, 7 × 18 columns as restored | Gebhard and Hemans 1992 (`gr-341`) |
+| Heraion of Olympia | built c. 600 BCE; columns very probably stone from the start; the wooden phase is a 19th-century theory | Sapirstein 2016, 565–601 (`gr-342`) |
+| Heraion of Olympia, first owner | possibly Zeus, Hera later; disputed | Childs, BMCR 2004.02.26 (`gr-342`) |
+| Temple of Artemis at Corfu | c. 580 BCE; pseudodipteral, 8 × 17 | Perseus building record after Dinsmoor (`gr-343`) |
+| roof of the temple at Mon Repos, Corfu | c. 610 BCE, with gorgoneia | Sapirstein 2012, 31–91 (`gr-343`) |
+| Siphnian Treasury | c. 530 – 525 BCE, from Herodotus 3.57–58; a 470s BCE date was argued in 1983 and rejected | Boardman 1984 (`gr-344`) |
+| first marble building at Delphi | the Cnidian treasury, c. 550 BCE, as far as known | Barringer 2025, 171–72 (`gr-344`) |
+| Theban Treasury at Delphi | after 371 BCE (Leuctra) | Pausanias 10.11 (`gr-345`) |
+| Corinthian treasury at Delphi | 7th century BCE; the first half of it in one table, the late 7th in another | Barringer 2025, Table 1; Yıldırımtürk and Kortanoğlu 2022 (`gr-345`) |
+| Athenian Treasury | c. 490 BCE or soon after (majority), late 6th century BCE (minority) | van Wijk 2024, 283n6 (`gr-345`) |
+| Hekatompedon gable, Acropolis | c. 570 BCE | Acropolis Museum (`gr-346`) |
+| Aegina, Aphaia pediments | date disputed, c. 500 – 470 BCE (traditional c. 510 – 480; one study puts all in the 470s) | Stewart, AJA 112 (2008), 593–97; Peixoto 2022, 13 (`gr-346`) |
+| Parthenon pediments | carved c. 438 – 432 BCE (quarrying from 439/8, finished by 433/2) | Palagia 2005, 230 (`gr-346`) |
+| Selinus metopes | c. 550 – 510 BCE (small metopes c. 550 – 540) | Barletta's review of Marconi (`gr-347`) |
+| Thermos, temple of Apollo | c. 630 – 610 BCE; painted clay panels, no triglyphs found | Perseus Digital Library; Wilson Jones 2002 (`gr-347`) |
+| Parthenon metopes | 447 – 438 BCE, 92 panels | Perseus Digital Library; Reed College (`gr-347`) |
+| Aeolic capitals | from c. 610 – 600 BCE (Old Smyrna), most c. 550 – 500 BCE | Miles 2006; des Courtils 2011; Türker 2023 (`gr-348`) |
+| Klopedi, temple B | end of the 6th century BCE, 8 by 17 columns | Türker 2023 (`gr-348`) |
+| Piraeus Apollo | date disputed, c. 530 – 480 BCE | Perseus Digital Library; Mattusch 2022, on Dafas (`gr-349`) |
+| Rhoecus and Theodorus | “first casters” only in legend; never say they invented lost-wax or hollow casting | Pausanias 8.14.8; Getty Guidelines 2025 (`gr-349`) |
+| Lyric, the word | lyrikos first attested 2nd century BCE, melikos 1st century BCE; the poets said melos | Budelmann 2009, 2–3 (`gr-350`) |
+| The nine lyric poets | c. 650 – 450 BCE, none Athenian | Nagy 2021 (`gr-350`) |
 | Lyric poetry | Terpander's Carneia victory 676 BCE; the Bacchylides papyrus reaches London 1896 CE | Smyth 1900; Kowerski's review (`gr-350`, `gr-356`) |
-| Elegy | first poets early in the 7th century BCE; Echembrotus at the first Pythian music contest 586 BCE | Hardie 1920; Nobili 2011 (`gr-351`) |
-| Iambus | the trimeter appears in the mid-7th century BCE; abuse its main sense from the mid-6th; Hipponax in the 60th Olympiad, 540 – 537 BCE | Hardie 1920; Lomiento's review; Pliny 36.4 (`gr-352`) |
-| Archilochus | the eclipse usually dated 648 BCE (647 and 660 also proposed); Mnesiepes inscription 3rd century BCE; Cologne epode published 1974 CE | Edmonds 1931; MacPhail's review; Marcovich 1975 (`gr-353`) |
-| Sappho and Alcaeus | the Suda's 42nd Olympiad, 612 – 609 BCE (Sappho's date; the fall of Melanchrus); Sappho's exile in Sicily 598 BCE (Parian Chronicle); Pittacus rules 587 – 579 BCE | Suda; Edmonds 1922; Rackham's note to Aristotle, *Politics* (`gr-354`, `gr-355`) |
-| Mimnermus | the Suda's floruit, 37th Olympiad, 632 – 629 BCE; one edition prefers the mid-7th century BCE | Suda; Brown's review of Allen (`gr-357`) |
-| Theognis | the Suda's date 544 – 541 BCE; poems reaching back to the later 7th century BCE and forward to the Persian invasion | Suda; De Martin 2022 (`gr-358`) |
+| Elegy | first known poets early 7th century BCE; Echembrotus 586 BCE | Hardie 1920; Pausanias 10.7 (`gr-351`) |
+| Iambus | first masters 7th century BCE; abuse its main sense from the mid-6th; Hipponax 540 – 537 BCE per Pliny | Lomiento’s review; Pliny 36.4 (`gr-352`) |
+| Archilochus | 7th century BCE; the eclipse is usually 648 BCE but 660 and 647 are also proposed, and the lines were spoken by a character, so it does not date his life | Edmonds 1931, 135; Aristotle, Rhetoric 3.17; Lavigne (`gr-353`) |
+| Sappho | exile in Sicily c. 602 – 592 BCE: the Parian Marble’s year is lost, so “598 BCE” should go | Sir 2020, 162 n. 564 (`gr-354`) |
+| Sappho | the Suda’s 612 – 609 BCE may be a birth or a prime; no birth or death year is attested | Suda sigma 107; Sir 2020, 163 (`gr-354`) |
+| Pittacus | about 10 years’ rule: 597/6–588/7 BCE from Diogenes’ figures, 589–579 or 587–579 BCE in modern reckonings; “587 – 579” should not stand as a fact | Sir 2020, 113 n. 368, 163; Rackham’s note on Politics 1285a (`gr-355`) |
+| Lesbos | five cities in Herodotus 1.151 (Arisba the sixth, enslaved); revolt of Mytilene 428 – 427 BCE, as gr-536/537 | Herodotus; Hansen 2010, 500; Sir 2020, 158 (`gr-356`) |
+| Mimnermus | 7th c. BCE; Suda's floruit 632 – 629 BCE; majority view now births him c. 670 – 660 BCE; Smyrna preferred to Colophon | Emiliani 2020, 4–10 (`gr-357`) |
+| Theognis | Suda's date 544 – 541 BCE, a probable ancient guess; later 7th to 6th century BCE, disputed; mainland Megara the likelier | Figueira 1985; Suda On Line theta 136; Spelman 2021, 136 (`gr-358`) |
+| Anacreon | second half of the 6th century BCE; no birth or death date; Teos taken c. 540 BCE (gr-384), not 545; Athens until 514 BCE | Cingano 2022; Baumbach and Dümmler 2014, 2 (`gr-359`) |
 | Anacreon | left Teos with its people for Abdera when Harpagus took it; no year, since Smyth's 545 BCE disagrees with the c. 540 BCE that `gr-384` gives the conquest | Smyth 1900; Dandamayev, "Harpagos" (`gr-359`, `gr-384`) |
-| Ibycus | the Suda's 54th Olympiad, 564 – 561 BCE; Eusebius's 536 – 533 BCE | Suda On Line (`gr-360`) |
-| Stesichorus | the Suda's birth 632 – 629 BCE and death 556 – 553 BCE; his career in the first half of the 6th century BCE | Suda; D'Alessio's review of Davies and Finglass (`gr-361`) |
-| Simonides | the Suda's birth 556 – 553 BCE (or 532 – 529 BCE) and death 468 – 465 BCE; an elegy papyrus published 1992 CE | Suda; Nobili 2011 (`gr-362`) |
-| Symposium | no year: reclining at a feast known to Alcman in the 7th century BCE; the line is empty | Hamilton's review of Murray (`gr-363`) |
-| Skolion | the Harmodius song c. 500 BCE; the Attic collection shortly before 450 BCE | Smyth 1900 (`gr-364`) |
-| Aesop | no year: a semi-legendary figure; the *Life of Aesop* written between the 1st century BCE and the 2nd century CE. Konstantakos cites ancient dates — a prime of 572 – 569 BCE (Diogenes Laertius 1.72), death at Delphi 564 BCE (IG XIV 1297, Eusebius) — which the card gives as the ancient tradition since the Dec 2026 rework; the "c. 620 BCE" birth had no source and went | Herodotus 2.134; Konstantakos 2013 (`gr-365`) |
-| Presocratics | the 6th and 5th centuries BCE; no year | Curd, SEP (`gr-366`) |
-| Thales | the eclipse 585 BCE (28 May); named first of the Sages in the archonship of Damasias, 582/581 BCE | O'Grady, IEP; Herodotus 1.74 (`gr-367`) |
-| Anaximander | 64 in 547/546 BCE and died soon after (Apollodorus); one study redates him | Diogenes Laertius 2.2, with Hicks's note; Moore's review (`gr-368`) |
+| Ibycus | 6th century BCE, disputed; Suda 564 – 561 BCE; Eusebius Ol. 60, 540/539 BCE (Cingano 2022; Ornaghi 2008), not 536 – 533 as Suda On Line's note has it; song for Polycrates c. 540 – 530 BCE | Cingano 2022 (`gr-360`) |
+| Stesichorus | active in some part of c. 610 – 540 BCE; the Suda’s 632 – 629 and 556 – 553 BCE are synchronisms without independent authority | Davies and Finglass 2014, 1–2 (`gr-361`) |
+| Simonides | c. 556 – 468 BCE by tradition only, fitted to the deaths of Stesichorus and Hieron I; one view places all his work in the 5th century BCE | Agócs and Prauscello 2020; Epstein, BMCR 2021.12.19 (`gr-362`) |
+| symposium | no founding date; Nestor’s cup, c. 750 – 700 BCE, is claimed as early evidence, and one view puts the origin by about 800 BCE | Gigante et al. 2021; Rabinowitz, BMCR 2015.10.42 (`gr-363`) |
+| skolion | the Harmodius songs were made after 514 BCE, probably c. 500 BCE as gr-313 has it; the date of the Attic collection, once put shortly before 450 BCE, is one 19th century view and not a pin | Collins 2004, chap. 9; Teegarden 2023, n. 21 (`gr-364`) |
+| Aesop | prime 572 – 569 BCE and death 564 BCE by ancient tradition only; existence unproven; Life of Aesop 1st century BCE – 2nd century CE; lost collection of Demetrius of Phalerum c. 300 BCE | Konstantakos 2013; Carlson, BMCR 2001.05.01 (`gr-365`) |
+| Presocratic philosophy | c. 600 – 400 BCE (6th and 5th centuries BCE); the label coined 1788 CE, standard after Diels’ collection of 1903 | Graham, NDPR 2018; Curd, SEP; Long 1999 (`gr-366`) |
+| Thales | c. 625 – 547 BCE only by Apollodorus’ reckoning (40 at the eclipse, death placed at 547/6); the eclipse of 28 May 585 BCE is secure as an event, the prediction is doubted; “named a Sage 582/581 BCE” is a story attached to Damasias’ archonship | Burnet 1908, § 4; Querejeta 2011; Curd, SEP (`gr-367`) |
+| Anaximander | c. 610 – c. 546 BCE only by Apollodorus (64 in 547/546 BCE); one recent study puts him half a century later | Diogenes Laertius 2.2; Moore, BMCR 2020.08.08 (`gr-368`) |
+| Anaximenes | fall of Sardis (546/5 BCE) and death 528 – 525 BCE are Apollodorus’ guesswork; one recent study puts him half a century later; otherwise only “before 494 BCE” | Burnet 1908, § 23; Moore, BMCR 2020.08.08 (`gr-369`) |
 | Anaximenes | died in the 63rd Olympiad, 528 – 525 BCE (Apollodorus); one study puts him half a century later | Diogenes Laertius 2.3; Moore's review (`gr-369`, `gr-370`) |
+| Milesian school | the 6th century BCE, about 600 – 500 BCE; the eclipse of 585 BCE and Anaximenes’ death in 528 – 525 BCE are not limits of the group; Miletus destroyed 494 BCE | Curd, SEP; Burnet 1908, §§ 1, 23 (`gr-370`) |
+| Pythagoras | no change of dates: born c. 570, to Croton c. 530, to Metapontum c. 510, died c. 490 BCE; the prime in the 60th or 62nd Olympiad is no longer printed on the card | Huffman, SEP (`gr-371`) |
 | Pythagoras | born c. 570 BCE; to Croton c. 530 BCE; to Metapontum c. 510 BCE; died there c. 490 BCE (Huffman, SEP; the card's old "c. 495" had no source, Dec 2026); prime in the 60th Olympiad (Diogenes), 540 – 536 BCE in Hicks's note; 532 – 528 BCE (Clement) | Diogenes Laertius 8.45, with Hicks's notes (`gr-371`). Hicks converts the same Olympiad as 540 – 537 BCE for Xenophanes (`gr-373`); each card prints its own source's figure |
-| Pythagoreanism | the clubs attacked c. 450 BCE; the communities died out in the mid-4th century BCE | Huffman, SEP (`gr-372`) |
-| Xenophanes | prime 540 – 537 BCE (Diogenes) | Diogenes Laertius 9.20, with Hicks's note (`gr-373`) |
+| Pythagoreanism | no change: attack c. 450 BCE; communities died out in the mid-4th century BCE | Huffman, SEP (`gr-372`) |
+| Xenophanes | born c. 570 – 560 BCE, died after c. 478 BCE (reckoned from his own verses); the prime of 540 – 537 BCE is Diogenes’ Olympiad only and is no longer the card’s date line | Patzia, IEP; Lesher, SEP (`gr-373`) |
+| Heraclitus | active c. 500 BCE; the prime of 504 – 500 BCE is Diogenes’ Olympiad and is no longer printed on the card; no birth or death date is known | Graham, SEP; Diogenes Laertius 9.1 (`gr-374`) |
+| Parmenides | born c. 540 (from Diogenes’ Olympiad) or c. 515 BCE (from Plato), disputed; active early to mid-5th century BCE; the prime of 504 – 500 BCE is no longer printed on the card | Palmer, SEP; DeLong, IEP; Folit-Weinberg 2022 (`gr-375`) |
 | Heraclitus, Parmenides | prime 504 – 500 BCE (Diogenes, 69th Olympiad); Parmenides active in the early 5th century BCE on the modern view | Diogenes Laertius 9.1, 9.23; Palmer, SEP (`gr-374`, `gr-375`, `gr-377`) |
-| Zeno of Elea | prime 464 – 460 BCE (Diogenes, 79th Olympiad) | Diogenes Laertius 9.29 (`gr-376`) |
+| Zeno born | c. 490 BCE | Palmer, SEP “Zeno of Elea” (`gr-376`) |
+| Zeno prime | 464–460 BCE (79th Ol.) | Diogenes 9.29; Burnet (`gr-376`) |
+| Eleatic school | c. 500–440 BCE | Palmer SEP; Curd SEP (Melissus fl. c. 440) (`gr-377`) |
+| Melissus defeats the Athenians | 441 BCE | Harriman 2018 (`gr-377`) |
 | Melissus, Empedocles | the 84th Olympiad: 444 – 440 BCE in Hicks's note for Melissus, 444 – 441 BCE in his note for Empedocles; each card prints its own note's figure | Diogenes Laertius 9.24, 8.74 (`gr-377`, `gr-378`) |
-| Hecataeus | the Suda's 65th Olympiad, 520 – 516 BCE | Suda (`gr-379`) |
-| Alcmaeon | his book between 500 and 450 BCE | Huffman, SEP (`gr-380`) |
+| Empedocles born | c. 492 BCE | Campbell, IEP (`gr-378`) |
+| Grandfather’s Olympic victory | 496 BCE | Campbell, IEP; DL 8.51 (`gr-378`) |
+| Hecataeus born | probably before 545 BCE | Wiesehöfer 2003 (`gr-379`) |
+| Advice against the revolt | 499 BCE | Hdt. 5.36; Wiesehöfer (`gr-379`) |
+| Alcmaeon’s book | c. 500–450 BCE, disputed | Huffman, SEP “Alcmaeon” (`gr-380`) |
+| Achaemenid Empire | c. 550 – 330 BCE, unchanged; Darius I took the throne in 522 BCE | Jacobs, Iranica; Schmitt, Iranica (`gr-381`) |
 
 ## The Persian Wars (confirmed by B41–B42, `gr-381` – `gr-400`)
 
 | event or person | the collection says | source |
 |---|---|---|
 | Achaemenid Empire | c. 550 – 330 BCE; Astyages defeated 550 BCE | Draycott's review of Waters; Dandamayev, Iranica (`gr-381`, `gr-382`) |
-| Cyrus II | born c. 600 BCE; king c. 559 BCE; took Babylon 539 BCE; died 530 BCE | Dandamayev, Iranica; Babylonian chronicles (`gr-382`) |
-| Sardis taken | 547 BCE (Nabonidus Chronicle) or 546 BCE (later chronographers), two rows | Cahill 2010; Shahbazi, Iranica; Grayson (`gr-383`) |
-| Harpagus subdues Ionia | c. 540 BCE | Dandamayev, "Harpagos" (`gr-384`) |
-| Cambyses II | king 530 – 522 BCE; took Egypt 525 BCE | Jacobs, Iranica; Papalas's review of Ruzicka (`gr-385`) |
+| Cyrus the Great | born c. 600, reigned c. 559 – 530 BCE, Babylon October 539 BCE; the manner of his death disputed | Dandamayev, Iranica (`gr-382`) |
+| Fall of Sardis | 547 or 546 BCE, disputed (chronicle reading broken; one study argues c. 542 BCE) | Cahill; Kokkinos, SCI 28 (`gr-383`) |
+| Persian conquest of Ionia | c. 546 – 540 BCE (the pin says c. 540 BCE) | Özyiğit; Dandamayev, Iranica; Nudell (`gr-384`) |
+| Persian conquest of Egypt | 526 or 525 BCE (525 is the traditional date) | Quack’s redating, followed by Wijnsma 2023, 16; Klotz 2015; Bresciani 1998 (`gr-385`) |
 | Darius I | king 522 – 486 BCE; Behistun carved 521 – 519 BCE; Persepolis begun 520 – 515 BCE | Lendering, Livius; Altaweel and Squitieri 2018; Matthews and Fazeli 2022 (`gr-386` – `gr-388`) |
-| Persepolis Fortification travel texts | 509 – 493 BCE | Hallock 1969; Matthews and Fazeli 2022 (`gr-388`) |
+| Royal Road | Persepolis Fortification tablets 509 – 494 BCE (not 493) | Hallock 1969, 1 (`gr-388`) |
 | Persian army, Immortals | no year: the cards describe institutions (Herodotus's 1,700,000 only as his claim) | (`gr-389`, `gr-390`) |
 | Scythian campaign | most likely 513 BCE; dates from 520 to 507 BCE proposed | Ivantchik and Shahbazi, Iranica; Lendering (`gr-391`, `gr-393`) |
 | Ionian Revolt | broke out 499 BCE; Sardis burned 498 BCE (499 BCE in the Sardis Expedition essays); Aristagoras killed 497 BCE (497/496 BCE in Badian); Histiaeus sent west 497 BCE; Lade 494 BCE (495 BCE in Badian); Miletus taken 494 BCE; last resistance crushed and the settlement of Artaphernes 493 BCE | Badian, Iranica; Tozzi; Cahill and Greenewalt (`gr-392` – `gr-397`) |
-| Phrynichus | first victory 511 – 508 BCE; *Capture of Miletus* produced after 494 BCE (soon after 480 BCE on one view); last victory 476 BCE | Suda On Line; Badian; Plutarch (`gr-398`) |
-| Mardonius' expedition | 492 BCE | Herodotus 6.43 – 45 (`gr-399`) |
-| Earth and water | the Athenian embassy at Sardis c. 507 BCE; Darius' heralds 491 BCE, or 493/492 BCE on one view | Herodotus; Schmitt, Iranica; Rhodes on Marathon (`gr-400`) |
+| Phrynichus | first victory 511 – 508 BCE (Suda); last known victory 476 BCE; life c. 540 – 470 BCE is an estimate | Suda On Line phi 762 (`gr-398`) |
+| Mardonius’ campaign | 492 BCE | Schmitt, Mardonius; Badian 2004 (`gr-399`) |
+| Athenian embassy to Sardis | c. 507 BCE (Beckman c. 506 BCE) | Schmitt, Greece i; Beckman 2017 (`gr-400`) |
 
 ## The Persian Wars, Marathon to Salamis (confirmed by B43–B45, `gr-401` – `gr-430`)
 
@@ -1291,12 +1327,37 @@ sources when its batch comes round, and a disputed one given as a range.
 | Eupatridae | Solon’s reform 594/593 BCE; the ten archons after Damasias about 580 BCE (Figueira: 579/578 BCE) | Whitehead 2004 (review); Figueira 1984 (`gr-281`) |
 | Peisistratus | first seized power 561/560 BCE; final return usually 546/545 BCE; died 528/527 BCE | Anderson 2006 (review); Ruebel 1973 (`gr-297`) |
 | Peisistratus’ three bids for power | 561/560 BCE; second 556/555 BCE (Lavelle) or 550/549 BCE (Ruebel); Pallene 546/545 BCE, or c. 534/533 BCE (Ruebel) | Ruebel 1973; Anderson 2006 (review) (`gr-298`) |
+| Hipparchus | killed 514 BCE; the surviving Koropi herm c. 525 – 514 BCE; year of birth unknown; Hippias, not he, the ruling tyrant | AIO, IG I³ 1023; Thucydides 6.54–55 (`gr-301`) |
+| Spartan intervention at Athens | siege 508/507 BCE (one history puts Cleomenes' arrival shortly before midsummer 507 BCE); Eleusis spring 506 BCE | Kulesza 2022, 180–81 (`gr-306`) |
+| Isagoras | archon 508/507 BCE; Eleusis 506 BCE | Develin 1989, 49–60; Kulesza 2022, 180–81 (`gr-307`) |
+| Cleisthenic tribes | created 508/507 BCE; two Macedonian tribes added 307/306 BCE and abolished 200 BCE | Shear 1970, 145–222 (`gr-309`) |
+| Deme | made a unit of the state 508/507 BCE; 139 demes is the usual modern count for classical times, disputed; Strabo gives 170 or 174 | Cecchet 2017, 52 n. 9 (`gr-310`) |
+| trittys | 30 groups, 508/507 BCE; equal or unequal size disputed; system usually held to last unchanged to 307/306 BCE | Traill 1978; AIO, IG II³ 4, 26; Hansen 1983 (`gr-311`) |
+| isonomia | earliest trace the Harmodius song, c. 500 BCE; Alcmaeon c. 500 – 450 BCE, attribution of the word disputed | Smyth 1900; Huffman, SEP (`gr-313`) |
 | Hippias expelled | 510 BCE (confirmed by `gr-300` and `gr-305`; Ruebel gives the archon year of Harpactides as 511/510 BCE) |
 | Cleisthenes' reforms | 508/507 BCE (confirmed by B32–B34, `gr-306` – `gr-314`) |
+| ostracism | law 508/507 BCE or soon after, or 488/487 BCE on Androtion’s account; first used 488/487 BCE; last used c. 416 BCE | Barbato 2021; Hooper 2023 (review) (`gr-314`) |
 | Croesus | reigned c. 560 – 547 BCE by the usual dating; a recent view (Wallace 2016, accepted by Thonemann) puts his accession in the mid-580s BCE; Sardis taken 547 BCE, or 546 BCE | Thonemann 2016, 152 n. 1; Cahill 2010; Shahbazi 1993 (`gr-226`) |
 | Weight standards | mainland Greek coinage begins in the second half of the 6th century BCE; Euboea on the Aeginetan standard after 371 BCE, on a reduced Attic one from 357 BCE | Psoma 2015, 95 and 104 (`gr-227`) |
 | Cyrus II | c. 559 – 530 BCE (confirmed by B41, `gr-382`) |
-| Darius I | 522 – 486 BCE (confirmed by B41, `gr-386`) |
+| Darius I | king from 29 September 522, died October 486 BCE | Schmitt, Bisotun iii; Shahbazi, Darius iii (`gr-386`) |
+| Behistun | carving begun early 520 BCE, last additions c. 519 BCE or later (not 521 – 519) | Schmitt, Bisotun iii (`gr-386`) |
+| Persepolis | site chosen c. 518 BCE (not 520 – 515) | Shahbazi, Persepolis 2009 (`gr-386`) |
+| Satrapies | reform of Darius I c. 519 BCE; governors already under Cyrus | Dandamayev, Achaemenid Taxation; Herodotus 3.120 (`gr-387`) |
+| Persian army | Xerxes’ army of 480 BCE: 1,700,000 foot in Herodotus 7.60; 50,000–100,000 in recent estimates | Forisek 2023 (`gr-389`) |
+| Immortals | attested by name in Herodotus 7.83, 7.211, 8.113, Curtius 3.3.13 and Heracleides of Cyme | Schmitt 2004 (`gr-390`) |
+| Scythian campaign | c. 513 BCE; proposals run from 519 to 512 BCE, and general opinion centres on 513 BCE | Kaya and Yazgı 2021 (the pin’s range 520 – 507 rested on a page that no longer opens) (`gr-391`) |
+| Aristagoras | Naxian exiles 500 BCE; Naxos and revolt 499 BCE; death c. 497 BCE (497/496 in Badian) | Tozzi, Iranica; Badian, Iranica (`gr-392`) |
+| Histiaeus | Danube bridge c. 513 BCE; sent west c. 497 BCE; executed c. 493 BCE | Badian, Iranica; Nudell 2023, 16 (`gr-393`) |
+| Ionian Revolt | 499 – 493 BCE; Sardis 498; Cyprus regained 497; Lade and Miletus 494 (Badian puts Lade in 495); settlement 493; Mardonius in Ionia 492 BCE | Nudell 2023, 13–17; Badian, Iranica (`gr-394`) |
+| Burning of Sardis | 498 BCE (Badian; Nudell; Schmitt); 499 BCE in the Sardis Expedition essays | Badian, Iranica; Nudell 2023 (`gr-395`) |
+| Battle of Lade | 494 BCE usual (Schmitt: autumn 494 BCE); 495 BCE in Badian; the exact day on Livius (20 October 494) is given without evidence and is not used | Schmitt; Badian; Lendering (`gr-396`) |
+| Fleets at Lade | 353 Greek and 600 Persian, by Herodotus; 600 is his standard figure for a Persian fleet | Herodotus 6.8–9; Rhodes 2013, 8 (`gr-396`) |
+| sack of Miletus | 494 BCE, in the sixth year of the revolt | Herodotus 6.18; Badian (`gr-397`) |
+| burning of Didyma | 494 BCE by Herodotus, under Xerxes by Strabo; open, and one historian denies any burning | Masturzo 2025; Nawotka 2023 (`gr-397`) |
+| The Capture of Miletus | after 494 BCE: usually c. 493/492 BCE, after 480 BCE (478/477 BCE) in Badian and Ryan; no ancient date | Badian 1996, 57–60; Ryan 2006 (`gr-398`) |
+| Mardonius | marriage to a daughter of Darius attested in March 495 BCE, so “lately married” in 492 BCE is doubtful | Lendering, on Persepolis Fortification tablet 684 (`gr-399`) |
+| Darius’ heralds in Greece | 491 BCE usual; 493/492 BCE in Rhodes and Forrest; their historicity is disputed | Schmitt; Rhodes 2013, 8; Zahrnt 1992, 276–79 (`gr-400`) |
 | Xerxes I | 486 – 465 BCE (confirmed by B44, `gr-414`) |
 | Ionian Revolt | 499 – 494 BCE (Lade 494 BCE); the last resistance crushed 493 BCE (confirmed by B42, `gr-394`, `gr-396`; Badian dates Lade 495 BCE) |
 | Marathon | 490 BCE (confirmed by B43, `gr-403`) |
@@ -1626,97 +1687,100 @@ gr-301: 525; 514
 gr-302: 514
 gr-303: 480; 477
 gr-304: 525; 510
-gr-305: 510; 511
+gr-305: 511; 510
 gr-306: 508; 506
-gr-307: 508; 507
-gr-308: 508; 507
-gr-309: 508
+gr-307: 508; 506
+gr-308: 525; 508
+gr-309: 508; 307
 gr-310: 508
 gr-311: 508
 gr-312: 508; 501
 gr-313: 500; 450
-gr-314: 508; 488; 471; 416
-gr-315: 500
-gr-316: 515; 510
+gr-314: 508; 488; 416
+gr-315: 508
+gr-316: 530; 515; 510; 522
 gr-317: 525; 500; 480; 406
-gr-318: 483; 1870
-gr-319: 520; 515; 510
-gr-320: 506; 481; 431
-gr-321: 800; 479; 700
+gr-318: 483; 1864; 1977
+gr-319: 483; 480
+gr-320: 700; 590; 506; 481; 431
+gr-321: 800; 479; 776; 700
 gr-322: 700; 600
-gr-323: 720; 550
-gr-324: 630; 570; 500
+gr-323: 700; 550
+gr-324: 500
 gr-325: 540; 530
 gr-326: 570; 1844; 1845; 1900
-gr-327: 570; 560; 565
-gr-328: 560; 525; 515
+gr-327: 575; 550; 565; 560
+gr-328: 560; 515; 525
 gr-329: 550; 1829
-gr-330: 530; 330
-gr-331: 530; 520; 510; 525
-gr-332: 610; 600; 500; 490
-gr-333: 640; 630; 490; 480
-gr-334: 560; 490; 480
+gr-330: 530; 520; 500; 300
+gr-331: 530; 515
+gr-332: 650; 625; 500; 490
+gr-333: 650; 630; 540; 490; 480
+gr-334: 560; 550; 500
 gr-335: 530; 525; 1886
-gr-336: 530; 520; 1932; 1937
+gr-336: 530; 520; 1937
 gr-337: 570; 560; 1864; 1887
-gr-338: 700; 630; 610
+gr-338: 690; 650; 680; 675; 640
 gr-339: 580; 570
 gr-340: 580; 570
-gr-341: 600; 6; 16; 447; 432; 8; 17
+gr-341: 675; 640; 600; 447; 432
 gr-342: 600
 gr-343: 580
 gr-344: 530; 525
-gr-345: 490; 371
-gr-346: 570; 500; 480
-gr-347: 550; 540; 530
-gr-348: 610; 600
-gr-349: 600; 500
-gr-350: 676; 1896
-gr-351: 586
-gr-352: 540; 537
-gr-353: 648; 35; 1974
-gr-354: 612; 609; 598
-gr-355: 612; 609; 587; 579
-gr-356: 676
+gr-345: 700; 600; 490; 371
+gr-346: 580; 500; 470; 438; 432
+gr-347: 630; 610; 550; 510; 447; 438
+gr-348: 610; 600; 550; 500
+gr-349: 4000; 550; 530; 480
+gr-350: 650; 450; 200; 100
+gr-351: 700; 650; 586
+gr-352: 700; 600; 540; 537
+gr-353: 700; 600; 648; 647; 300; 200; 1974
+gr-354: 612; 609; 602; 592
+gr-355: 612; 609; 597; 579
+gr-356: 428; 427
 gr-357: 632; 629
 gr-358: 544; 541
-gr-359: 1554
-gr-360: 564; 561; 536; 533
-gr-361: 632; 629; 556; 553
-gr-362: 556; 553; 468; 465
-gr-364: 500
-gr-365: 572; 569; 564
-gr-366: 600; 400
-gr-367: 585; 582; 581
-gr-368: 547; 546
-gr-369: 528; 525
-gr-370: 585; 528; 525
-gr-371: 570; 530; 510; 490
+gr-359: 550; 500; 1554
+gr-360: 564; 561
+gr-361: 610; 540
+gr-362: 556; 468
+gr-363: 750; 700
+gr-364: 514
+gr-365: 572; 569; 564; 300
+gr-366: 600; 400; 1788
+gr-367: 625; 585; 547
+gr-368: 610; 546
+gr-369: 546; 528; 525
+gr-370: 600; 500
+gr-371: 570; 530; 490
 gr-372: 450
-gr-373: 540; 537
-gr-374: 504; 500
-gr-375: 504; 500
-gr-376: 464; 460
-gr-377: 504; 500; 444; 440
-gr-378: 444; 441; 1999
-gr-379: 520; 516
+gr-373: 570; 560; 478
+gr-374: 500
+gr-375: 515
+gr-376: 490; 464; 460
+gr-377: 500; 440
+gr-378: 492
+gr-379: 545; 499
 gr-380: 500; 450
 gr-381: 550; 330
-gr-382: 600; 559; 539; 530
+gr-382: 600; 559; 530; 539
 gr-383: 547; 546
-gr-384: 540
-gr-385: 530; 525; 522
-gr-386: 522; 486; 521; 519; 520; 515
-gr-387: 550; 330; 522; 486
-gr-388: 522; 486; 509; 493
+gr-384: 546; 540
+gr-385: 530; 522; 526; 525
+gr-386: 522; 490; 486
+gr-387: 519
+gr-388: 509; 494
+gr-389: 480
+gr-390: 480
 gr-391: 513
 gr-392: 499; 497
-gr-393: 513; 497
-gr-394: 499; 493
+gr-393: 513; 497; 493
+gr-394: 499; 498; 494; 493
 gr-395: 498; 499
 gr-396: 494; 495
 gr-397: 494
-gr-398: 511; 476
+gr-398: 511; 508; 476
 gr-399: 492
 gr-400: 507; 491; 493
 gr-401: 490; 480

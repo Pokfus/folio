@@ -4273,11 +4273,9 @@
   },
   "gr-303": {
    "answer": "Tyrannicides",
-   "title": "Tyrannicide",
-   "url": "https://en.wikipedia.org/wiki/Tyrannicide",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Tyrannicides"
+   "title": "Harmodius and Aristogeiton (sculpture)",
+   "url": "https://en.wikipedia.org/wiki/Harmodius_and_Aristogeiton_(sculpture)",
+   "manual": true
   },
   "gr-304": {
    "answer": "Alcmaeonids",
@@ -4878,11 +4876,9 @@
   },
   "gr-318": {
    "answer": "Laurion",
-   "title": "Lavrio",
-   "url": "https://en.wikipedia.org/wiki/Lavrio",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Laurion"
+   "title": "Mines of Laurion",
+   "url": "https://en.wikipedia.org/wiki/Mines_of_Laurion",
+   "manual": true
   },
   "gr-319": {
    "answer": "Athenian owls",
@@ -75310,11 +75306,12 @@
    "status": "ok"
   },
   "eg-307": {
-   "answer": "Thutmose",
-   "title": "Thutmose (sculptor)",
-   "url": "https://en.wikipedia.org/wiki/Thutmose_(sculptor)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Nefertiti Bust",
+   "title": "Nefertiti Bust",
+   "url": "https://en.wikipedia.org/wiki/Nefertiti_Bust",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-308": {
    "answer": "Meritaten",
@@ -75339,11 +75336,12 @@
    "from": "Gempaaten"
   },
   "eg-321": {
-   "answer": "Ankhesenamun",
-   "title": "Ankhesenamun",
-   "url": "https://en.wikipedia.org/wiki/Ankhesenamun",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Tutankhamun",
+   "title": "Tutankhamun",
+   "url": "https://en.wikipedia.org/wiki/Tutankhamun",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-322": {
    "answer": "Restoration Stela",
@@ -75367,12 +75365,12 @@
    "status": "ok"
   },
   "eg-325": {
-   "answer": "KV62",
+   "answer": "Tomb of Tutankhamun",
    "title": "Tomb of Tutankhamun",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "KV62"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-326": {
    "answer": "Anubis Shrine",
@@ -75382,11 +75380,12 @@
    "status": "ok"
   },
   "eg-327": {
-   "answer": "Tutankhamun's meteoric iron dagger",
-   "title": "Tutankhamun's meteoric iron dagger",
-   "url": "https://en.wikipedia.org/wiki/Tutankhamun's_meteoric_iron_dagger",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "mask of Tutankhamun",
+   "title": "Mask of Tutankhamun",
+   "url": "https://en.wikipedia.org/wiki/Mask_of_Tutankhamun",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-328": {
    "answer": "Chariots of Tutankhamun",
@@ -75410,12 +75409,12 @@
    "status": "ok"
   },
   "eg-341": {
-   "answer": "KV17",
+   "answer": "Tomb of Seti I",
    "title": "Tomb of Seti I",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Seti_I",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "KV17"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-342": {
    "answer": "Shasu",
@@ -75425,18 +75424,20 @@
    "status": "ok"
   },
   "eg-343": {
-   "answer": "Ozymandias",
-   "title": "Ozymandias",
-   "url": "https://en.wikipedia.org/wiki/Ozymandias",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Ramesses II",
+   "title": "Ramesses II",
+   "url": "https://en.wikipedia.org/wiki/Ramesses_II",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-344": {
-   "answer": "Muwatalli II",
-   "title": "Muwatalli II",
-   "url": "https://en.wikipedia.org/wiki/Muwatalli_II",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Battle of Kadesh",
+   "title": "Battle of Kadesh",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-345": {
    "answer": "Kadesh inscriptions",
@@ -75572,11 +75573,12 @@
    "status": "ok"
   },
   "eg-392": {
-   "answer": "Temple of Khonsu",
-   "title": "Temple of Khonsu",
-   "url": "https://en.wikipedia.org/wiki/Temple_of_Khonsu",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Karnak",
+   "title": "Karnak",
+   "url": "https://en.wikipedia.org/wiki/Karnak",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-393": {
    "answer": "Precinct of Amun-Re",
@@ -75644,12 +75646,12 @@
    "status": "ok"
   },
   "eg-352": {
-   "answer": "QV66",
+   "answer": "Tomb of Nefertari",
    "title": "Tomb of Nefertari",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Nefertari",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "QV66"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-353": {
    "answer": "Khaemweset",
@@ -75744,11 +75746,12 @@
    "status": "ok"
   },
   "eg-366": {
-   "answer": "Peleset",
-   "title": "Peleset",
-   "url": "https://en.wikipedia.org/wiki/Peleset",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Sea Peoples",
+   "title": "Sea Peoples",
+   "url": "https://en.wikipedia.org/wiki/Sea_Peoples",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-367": {
    "answer": "Libu",
@@ -75849,11 +75852,12 @@
    "status": "ok"
   },
   "eg-371": {
-   "answer": "Alashiya",
-   "title": "Alashiya",
-   "url": "https://en.wikipedia.org/wiki/Alashiya",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Late Bronze Age collapse",
+   "title": "Late Bronze Age collapse",
+   "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-372": {
    "answer": "Beth Shean",

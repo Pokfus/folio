@@ -14673,6 +14673,29 @@
     "via": "add-place"
    }
   },
+  "pl:q319841": {
+   "name": "Luxor Temple",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q319841",
+   "at": [
+    32.6392,
+    25.7
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Luxor Temple",
+   "manual": true,
+   "reason": "Luxor Temple: eg-398's own monument, on the east bank at Thebes",
+   "evidence": {
+    "classes": [
+     "Q44539",
+     "Q839954",
+     "Q855747"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q320210": {
    "name": "Caesar's Rhine bridges",
    "kind": "site",
