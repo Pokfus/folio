@@ -803,18 +803,26 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the meng'an mouke: sizes fixed / the count of 202 and 1,878 | 1114 / the 1180s | the Jin shi 44 (`cnh-478`) |
 | the Jurchen large script / the small script / the last monument | 1119 / 1138 / 1413 | West 2023; Zaytsev and West 2025 (`cnh-479`) |
 | Emperor Shizong of Jin: born / reigned / peace / the examination / the dress ban | 1123 / 1161 – 1189 / 1165 / 1173 / 1188 | Schneider 2011, 382–95 (`cnh-480`) |
-| the Battle of Yehuling | 1211 | the *Jinshi* (`cnh-481`) |
-| the siege of Caizhou / its fall | 1233 – 1234 / 1234 | `cnh-482` |
-| the Yuan proclaimed / the conquest ended / driven north | 1271 / 1279 / 1368 | `cnh-483` |
-| Khanbaliq founded / named Dadu / taken | 1267 / 1271 / 1368 | the *Yuanshi* (`cnh-487`) |
-| the examinations restored (the four groups' quotas) | 1315 | the *Yuanshi* (`cnh-488`) |
-| the xingsheng set up | 1260 | `cnh-489` |
-| the jiaochao: the first issue / the Zhiyuan notes / the Zhizheng notes | 1260 / 1287 / 1350 | Theobald (`cnh-492`) |
-| the Java expedition ordered / fought | 1292 / 1293 | the *Yuanshi* (`cnh-494`) |
-| Polo's book dictated | 1298 | `cnh-495` |
-| Zhong Sicheng's catalogue / Zang Maoxun's anthology | 1330 / 1615 | `cnh-498` |
-| the Western Chamber written / its earliest edition / Julien's translation | c. 1300 / 1498 / 1872 – 1880 | `cnh-499` |
-| the David Vases dated / first published | 1351 / 1929 | Pope (`cnh-500`) |
+cnh-481: 1211; 1212; 1215
+cnh-482: 1233; 1234
+cnh-483: 1271; 1279; 1368
+cnh-484: 1189; 1190; 1218; 1230; 1243; 1244
+cnh-485: 1215; 1260; 1271; 1279; 1294
+cnh-486: 1236; 1265; 1276; 1295
+cnh-487: 1267; 1272; 1368
+cnh-488:
+cnh-489: 1260; 1299
+cnh-490: 1282; 1290
+cnh-491: 1285; 1311; 1313; 1320
+cnh-492: 1154; 1260; 1287; 1350
+cnh-493: 1231; 1280; 1291; 1293; 1316
+cnh-494: 1292; 1293
+cnh-495: 1298
+cnh-496: 1247; 1294; 1307; 1328
+cnh-497: 1235; 1269; 1270; 1280
+cnh-498: 100; 152; 400; 1330; 1615; 1616
+cnh-499: 1300; 1498
+cnh-500: 1351
 
 ## Ming to the early Republic (the sixth hundred)
 
@@ -2092,4 +2100,24 @@ cnh-477: 1130; 1132; 1137
 cnh-478: 202; 300; 1114
 cnh-479: 1119; 1138; 1413
 cnh-480: 1123; 1161; 1165; 1173; 1189
+cnh-481: 1211; 1212; 1215
+cnh-482: 1233; 1234
+cnh-483: 1271; 1279; 1368
+cnh-484: 1189; 1190; 1218; 1230; 1243; 1244
+cnh-485: 1215; 1260; 1271; 1279; 1294
+cnh-486: 1236; 1265; 1276; 1295
+cnh-487: 1267; 1272; 1368
+cnh-488:
+cnh-489: 1260; 1299
+cnh-490: 1282; 1290
+cnh-491: 1285; 1311; 1313; 1320
+cnh-492: 1154; 1260; 1287; 1350
+cnh-493: 1231; 1280; 1291; 1293; 1316
+cnh-494: 1292; 1293
+cnh-495: 1298
+cnh-496: 1247; 1294; 1307; 1328
+cnh-497: 1235; 1269; 1270; 1280
+cnh-498: 100; 152; 400; 1330; 1615; 1616
+cnh-499: 1300; 1498
+cnh-500: 1351
 ```
