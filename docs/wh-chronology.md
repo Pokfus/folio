@@ -224,7 +224,7 @@ Filled batch by batch, from the source each row names.
 | Naqada culture / Naqada I / Naqada II | c. 4000 – 3100 / c. 4000 – 3500 / c. 3500 – 3200 BCE (eg- cards give a radiocarbon c. 3800 – 3085) | Egyptian Ministry (`wh-203`) |
 | Narmer Palette dedicated / found | c. 3150 – 3000 BCE (two scholars' figures) / 1898 | Anđelković; O'Connor (`wh-204`) |
 | unification of Egypt: the process / the usual date | c. 3350 – 3050 BCE / c. 3100 BCE | Campagno; Egyptian Ministry (`wh-205`) |
-| hieroglyphs: Tomb U-j / last inscription / deciphered | c. 3320 BCE (radiocarbon: some 150 years before the 1st Dynasty; c. 3200 in another account) / 394 CE / 1822 | Visible Language; Dreyer 2011 (`wh-206`) |
+| hieroglyphs: Tomb U-j / last inscription / deciphered | c. 3320 BCE (itself the calibrated radiocarbon date; other scholars prefer c. 3200) / 394 CE / 1822 | Visible Language; Dreyer 2011 (`wh-206`) |
 | Rosetta Stone: decree / found | 27 March 196 BCE / July 1799 | Bevan 1927; Leclant 1999 (`wh-207`) |
 | papyrus: Hemaka roll / Merer's logbook | c. 2900 BCE, reign of Den, or up to two centuries earlier (corrected Dec 2026 from c. 3200, a passing remark in a pigment study) / c. 2600 BCE | Fournet 2021; Bausch et al. 2022; Tallet 2017 (`wh-208`) |
 | Step Pyramid of Djoser built | c. 2686 – 2667 BCE (Djoser's reign) | Egyptian Ministry (`wh-211`) |
@@ -305,14 +305,14 @@ Filled batch by batch, from the source each row names.
 | Israel and Judah / Samaria falls / Jerusalem falls | c. 950 – 586 BCE / 722 or 720 BCE / 587 or 586 BCE; Qarqar 853 BCE | Vishne et al.; Nissinen; Vaknin et al. (`wh-290`) |
 | Hebrew Bible: composition / Ketef Hinnom amulets / in Greek | c. 800 – 160 BCE (scholars' reconstructions) / c. 600 BCE (most; one later) / by 132 BCE | Faigenbaum-Golovin et al.; Popović et al.; Waaler; Swete (`wh-291`) |
 | Judaism: Elephantine temple destroyed / Second Temple destroyed | 411 BCE / 70 CE (`wh-292` is `undatable`) | Cowley (`wh-292`) |
-| Phoenicia takes shape / Tyre falls to Alexander | c. 1200 – 1150 BCE / 332 BCE | Clark; MacDonald (`wh-293`) |
+| Phoenicia takes shape / Tyre falls to Alexander | c. 1200 – 1150 BCE / 332 BCE | Clark; Marriner et al. 2007 (`wh-293`) |
 | Phoenician alphabet fixed / Ahiram epitaph | c. 1000 BCE | Lam (`wh-294`) |
-| Carthage founded | 814/813 BCE (Timaeus) against radiocarbon c. 895 – 795 BCE (disputed); destroyed 146 BCE | van der Plicht et al.; Fantalkin et al. (`wh-295`) |
-| Urartu at its height / Sargon's eighth campaign | c. 800 – 550 BCE / 714 BCE | Matthews et al. 2025 (`wh-296`) |
-| Lydia: Mermnad kings / Sardis taken | c. 680 – 547 BCE / 547 BCE (Nabonidus Chronicle, if read as Lydia) or 546 (Eusebius) | Greenewalt; Cahill (`wh-297`) |
+| Carthage founded | 814/813 BCE (Timaeus) against radiocarbon c. 895 – 795 BCE (disputed); oldest undisturbed layers first half of the 8th century BCE, perhaps late 9th; destroyed 146 BCE | van der Plicht et al.; Fantalkin et al. (`wh-295`) |
+| Urartu / Sargon's eighth campaign | c. 840 – 640 BCE, end debated (some let it fade into the 6th century) / 714 BCE | Tarhan (Sarduri c. 840 – 830); Fishman, after Kroll et al. 2012 (violent end c. 640); 800 – 550 in Matthews et al. is Iranian Iron Age III, not Urartu (`wh-296`) |
+| Lydia: Mermnad kings / Sardis taken | c. 680 – 547 BCE / 547 BCE (Nabonidus Chronicle, if read as Lydia) or 546 (Eusebius); c. 544 – 540 if the chronicle names Urartu | Greenewalt; Cahill (`wh-297`) |
 | first coins (Lydia and Ionia) / China (Guanzhuang) / India (punch-marked) | c. 660 – 630 BCE (Artemision deposit before c. 640 – 620) / c. 640 – 550 / c. 600 – 400 BCE | Meadows; Zhao et al.; Upadhyay (`wh-298`) |
 | Medes in Assyrian records / Nineveh falls / Astyages falls | c. 858 – 656 BCE / 612 / 550 BCE | Lendering; Radner; Gadd; Nabonidus Chronicle (`wh-299`) |
-| Cyrus the Great: reign / Ecbatana / Babylon | 559 – 530 BCE / 550 / 539 BCE | Lendering; Nabonidus Chronicle (`wh-300`) |
+| Cyrus the Great: reign / Ecbatana / Babylon | c. 559 – 530 BCE (559 is counted back from Herodotus's 29 years) / 550 / 539 BCE | Waerzeggers; Nabonidus Chronicle (`wh-300`) |
 | Achaemenid Empire | c. 550 – 330 BCE | Matthews and Fazeli Nashli (`wh-301`) |
 | Persepolis founded / fortification tablets / treasury tablets / burned | c. 520 – 515 BCE / 509 – 493 / 492 – 457 / 330 BCE | Shahbazi; Matthews et al.; Dandamayev (`wh-302`) |
 | Darius I's reign / Marathon | 522 – 486 BCE / 490 BCE | Lendering; Altaweel and Squitieri (`wh-303`) |
@@ -1196,7 +1196,7 @@ wh-292: 70; 2020
 wh-293: 1200; 1150; 332
 wh-294: 1000
 wh-295: 895; 795; 814; 813
-wh-296: 800; 550; 714
+wh-296: 840; 640; 714
 wh-297: 680; 547; 546
 wh-298: 660; 630; 640; 550; 600; 400
 wh-299: 858; 656; 612; 550
