@@ -670,7 +670,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Archidamian War | 431–421 BCE; years only; five invasions of Attica 431–425 (none in 429 or 426); plague from 430; truce for one year 423; Peace of Nicias, spring 421 | Thucydides 2.2, 4.117, 5.20; Thorne 2001; Kulesza 2022 (`gr-529`) |
 | Archidamus II | reigned 469 – 427 BCE by the usual reckoning (Diodorus files the accession under 476 BCE with a reign of 42 years; death 426 BCE in Oldfather’s note); spoke against immediate war 432 BCE; invasions 431, 430 and 428 BCE; Plataea 429 BCE | Kulesza 2022; Bruzzone 2021; Diodorus 11.48, 12.35 with notes; Thucydides (`gr-530`) |
 | Periclean strategy | no line of its own; first tested by the invasion of 431 BCE; the figures 600 talents a year, 6,000 in reserve and 300 triremes are Thucydides’ | Thucydides 1.143–144, 2.13; Blamire 2001; Platias 1998 (`gr-531`) |
-| Acharnae | the first invasion camped there in midsummer 431 BCE; the Thirty's army camped near it 404 – 403 BCE | Thucydides 2.19–20; Trevett's review; Eliot, Princeton Encyclopedia (`gr-532`) |
+| Acharnae | the first invasion camped there in summer 431 BCE; the Thirty’s army camped near it 404/403 BCE; theatre built in the 4th century BCE | Thucydides 2.19–23; Diodorus 14.32–33; Ephorate of Antiquities of East Attica (`gr-532`) |
 | Plague of Athens | broke out 430 BCE, lasted two years; returned in the winter of 427/426 BCE for at least a year; disease unknown | Thucydides 2.47, 3.87; Littman 2009; Papagrigorakis 2006 against Shapiro 2006 (`gr-533`) |
 | Pericles’ last year | fined 430 BCE and soon elected general again; died in the autumn of 429 BCE, 2 years and 6 months into the war | Thucydides 2.65; Perrin’s notes on *Pericles* 34, 37–38 (`gr-534`) |
 | Cleon | the Mytilene decree 427 BCE; Sphacteria 425 BCE; the *Knights* 424 BCE; killed at Amphipolis 422 BCE | Lendering, Livius; Thucydides (`gr-535`) |
@@ -1912,7 +1912,7 @@ gr-528: 432; 431
 gr-529: 431; 430; 423
 gr-530: 469; 431; 427
 gr-531: 431
-gr-532: 431; 404; 403
+gr-532: 431; 404
 gr-533: 430; 427
 gr-534: 430; 429
 gr-535: 427; 425; 422
