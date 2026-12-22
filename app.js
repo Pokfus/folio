@@ -796,7 +796,7 @@
     "wh-352": ["Fugitive_slaves_in_the_United_States"], "wh-354": ["Veneti"], "wh-355": ["Menander"], "wh-359": ["Quirinus"], "wh-362": ["Corinth"], "wh-363": ["Referendum"],
     "wh-364": ["Latins"], "wh-367": ["Selinus"], "wh-371": ["Julius_Caesar"], "wh-372": ["St._Augustine,_Florida", "Jordan"],
     "wh-374": ["Socrates", "Council"], "wh-375": ["Orestes"],
-    "wh-380": ["Symposium"], "wh-381": ["Turkey"], "wh-382": ["Somatosensory_system"],
+    "wh-380": ["Symposium"], "wh-381": ["Turkey"], "wh-382": ["Somatosensory_system"], "wh-388": ["Council"], "wh-390": ["Menander"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
