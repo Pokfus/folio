@@ -371,12 +371,12 @@ Filled batch by batch, from the source each row names.
 | Roman roads: the Appian Way begun | 312 BCE | Livy (`wh-360`) |
 | aqueducts at Rome: first / last | 312 BCE (Aqua Appia) / 226 CE (Aqua Alexandrina) | Deming (`wh-361`) |
 | Colosseum: begun / opened / last hunts | c. 70 CE / 80 CE / 523 CE | Podestà et al.; Platner and Ashby (`wh-362`) |
-| Pompeii: first walls / Roman colony / buried | c. 600 – 500 BCE / 80 BCE / 79 CE (24 August in Pliny; 24 October argued from a 2018 find) | Anguissola; Lendering (`wh-365`) |
+| Pompeii: first walls / Roman colony / buried | c. 600 – 500 BCE / 80 BCE / 79 CE (24 August in Pliny; an autumn date argued from a 2018 find; the park’s 2024 tests left August possible) | Anguissola; Lendering (`wh-365`) |
 | Nero: born / emperor / died | 15 December 37 CE / 54 – 68 CE / 9 June 68 CE | Lendering (`wh-366`) |
 | Trajan: born / emperor / died | 18 September 53 CE / 98 – 117 CE / August 117 CE (7 or 9 August) | Benario (`wh-367`) |
 | Hadrian's Wall: begun / latest coins | c. 122 CE / 403 – 406 CE | Breeze (`wh-368`) |
 | Marcus Aurelius: born / reigned / died | 26 April 121 CE / 161 – 180 CE / 17 March 180 CE | Benario (`wh-369`) |
-| Crisis of the Third Century (a convention) / crisis proper / Plague of Cyprian | 235 – 284 CE / 249 – 268 CE (de Blois) / c. 251 – 266 CE | Marussi et al.; Sancinito on de Blois; Zonneveld et al. (`wh-370`) |
+| Crisis of the Third Century (a convention) / crisis proper / Plague of Cyprian / Valerian taken | 235 – 284 CE / 249 – 268 CE (de Blois) / c. 251 – 266 CE / 260 CE (as `rm-555`) | Marussi et al.; Sancinito on de Blois; Zonneveld et al. (`wh-370`) |
 | Diocletian: born / reigned / died | c. 236 – 245 CE / 284 – 305 CE / 313 or 316 CE | Mathisen; Lendering (`wh-371`) |
 | Constantine: born / reigned / died | c. 271 – 273 CE / 306 – 337 CE / 22 May 337 CE | Pohlsander (`wh-372`) |
 | Christianity in the empire: Pilate's prefecture / Great Persecution / Nicene law / pagan cults banned | 26 – 36 CE / 303 – 313 / 380 / 391 – 392 CE | Lendering; DeVore (`wh-373`) |
@@ -1270,7 +1270,7 @@ wh-366: 37; 54; 68; 59; 64
 wh-367: 53; 98; 117; 106
 wh-368: 122; 403; 406
 wh-369: 121; 161; 180
-wh-370: 235; 284; 249; 268; 259
+wh-370: 235; 284; 249; 268; 260
 wh-371: 236; 245; 284; 305; 293; 303; 313; 316
 wh-372: 271; 273; 306; 337; 312; 330
 wh-373: 26; 36; 303; 313; 380; 391; 392
