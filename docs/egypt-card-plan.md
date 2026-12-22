@@ -140,7 +140,7 @@ shows the term each card answers. The same four kinds again:
   the excavators' name for the site.
 
 Two answer terms collided between batches before import and were moved: Wawat stays at `eg-191`, so
-`eg-166` took the Medjay; the Prophecy of Neferti stays at `eg-171`, so `eg-170` took Hatnub.
+`eg-166` took the Medjay; `eg-171`, then the Prophecy of Neferti, was put back to the Middle Kingdom in December 2026; `eg-170` took Hatnub.
 
 `Naqada_culture` gave up its bare `Naqada`, `Amratian` and `Gerzean` aliases in the same commit, to the
 new `Naqada` (the site), `Naqada_I` and `Naqada_II` terms.
