@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"9893877dca262ad6","counts":{"terms":1826,"points":1590,"countries":236,"windows":2926,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a234f354bfa8baa4","counts":{"terms":1826,"points":1590,"countries":236,"windows":2926,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3033,7 +3033,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"9893877dca262ad6","counts":
 "Khambhāt":[72.62,22.3,"coord",0,0,0],
 "Khanty-Mansi_Autonomous_Okrug":[71.381,61.432,"admin1","adm1:rus:ru-khm",0,5.48,59.223,58.589,85.974,65.717],
 "Khanty-Mansiysk":[71.381,61.432,"admin1","adm1:rus:ru-khm",0,5.48,59.223,58.589,85.974,65.717],
-"Khara-Khoto":[100.318,41.746,"coord",0,0,0],
 "Kharga_Oasis":[30.55,25.25,"region",0,0,0],
 "Khartoum":[32.532,15.59,"capital",0,0,0],
 "Khazars":[44.594,45.882,"people","pol:khazaria",763,4.29,31.832,40.355,54.521,50.18],
@@ -4719,6 +4718,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"9893877dca262ad6","counts":
 "Yoshino_River":[134.601,34.078,"coord",0,0,0],
 "Yoshiwara":[139.795,35.724,"coord",0,0,0],
 "Yoshkar-Ola":[47.875,56.635,"town",0,0,0],
+"Youzhou_(ancient_China)":[116.382,39.894,"coord",0,0,0],
 "Ypres":[2.885,50.851,"city",0,0,0],
 "Yuan_dynasty":[106.016,43.469,"polity","pol:yuan",1352,1.42,78.458,18.222,141.525,61.548],
 "Yue_(state)":[120.583,30,"coord",0,0,0],

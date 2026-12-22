@@ -35886,7 +35886,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mortuary_Temple_of_Merneptah": ["Temple of Merneptah","Merneptah’s temple","Temple of Merenptah","Mortuary Temple of Merenptah"],
 "Harem_conspiracy": ["Harem plot against Ramesses III"],
 "Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"],
-"Song_dynasty": ["Song","Sung dynasty"]
+"Song_dynasty": ["Sung dynasty"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
