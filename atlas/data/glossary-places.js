@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"60d5f777e45ac523","counts":{"terms":1818,"points":1582,"countries":236,"windows":2924,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"da9a594d0224fe2d","counts":{"terms":1818,"points":1582,"countries":236,"windows":2925,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3412,7 +3412,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"60d5f777e45ac523","counts":
 "Minoan_water_management":[24.91,35.21,"coord",0,0,0],
 "Minsk":[27.565,53.902,"capital",0,0,0],
 "Mireuksa":[126.954,35.944,"coord",0,0,0],
-"Mirgissa":[30.97,21.48,"coord",0,0,0],
+"Mirgissa":[31.2,21.8,"coord",0,0,0],
 "Mission_San_José_(Texas)":[-98.48,29.362,"site",0,0,0],
 "Mississippi_(state)":[-89.719,32.866,"admin1","adm1:usa:us-ms",0,14.22,-91.657,30.182,-88.088,35],
 "Mississippi_River":[-89.253,29.151,"coord",0,0,0],
@@ -4612,6 +4612,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"60d5f777e45ac523","counts":
 "Warsaw_Ghetto":[20.998,52.252,"coord",0,0,0],
 "Washington,_D.C.":[-77.011,38.901,"capital",0,0,0],
 "Washington_(state)":[-120.361,47.487,"admin1","adm1:usa:us-wa",0,12.85,-124.735,45.566,-116.879,48.993],
+"Wawat":[32.3,22.8,"coord",0,0,0],
 "Wei_River":[110.289,34.612,"river",0,0,0],
 "Weimar_Republic":[11.757,51.579,"polity","pol:weimar",1932,6.5,5.938,47.335,22.813,55.299],
 "Weiyang_Palace":[108.858,34.308,"coord",0,0,0],
