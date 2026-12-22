@@ -245,10 +245,11 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Cypriot city-kingdoms | first recorded c. 707 BCE, seven kings (Sargon II); ten kings 673/2 BCE (Esarhaddon); nine c. 350 BCE; Kition's last king killed 312 BCE; all gone c. 310 BCE | Cannavò; Markou; Christodoulou (`gr-158`) |
 | Cypriot syllabary | c. 800 – 300 BCE; gone by the 1st century BCE | Willi's and Körner's reviews (`gr-159`); deciphered 1871 – 1876 with the help of a bilingual found in 1869 (Perna) |
 | Synoecisms | Elis c. 471 BCE, though already a town; Rhodes 408/7 BCE; Megalopolis after Leuctra, 371 BCE (`gr-674`: 371 or 368) | the sources of `gr-160`, whose data section dates only its examples |
-| Rise of the polis | c. 800 – 700 BCE on one view; the Copenhagen inventory covers c. 650 – 323 BCE | Vlassopoulos's review of Hall; the reviews of Hansen and Nielsen (`gr-161`) |
-| Olympia | cult from c. 900 BCE; first games 776 BCE by tradition; Elis in charge from at least 550 BCE; temple of Zeus 470 – 456 BCE | Giaccone's and Kennell's reviews; Odysseus (Vikatou) (`gr-163`) |
-| Delphi | first offerings just before 800 BCE, cult c. 800 – 700 BCE; first stone temple c. 600 BCE; burnt 548 BCE | Childs's and Kennell's reviews; Odysseus (Partida), whose "394 BC" for the precinct's destruction is a misprint and is not used (`gr-164`) |
-| Heraion of Samos | Rhoikos temple c. 570 – 560 BCE; great altar c. 560 BCE; Polycrates' temple 538 – 522 BCE | Viglaki-Sofianou (Odysseus) and Herodotus 3.60 (`gr-165`) |
+| Rise of the polis | c. 800 – 700 BCE on the usual view, slow growth before and firm institutions from shortly after 700 BCE on another; the Copenhagen inventory of 1,035 covers c. 650 – 323 BCE | Vlassopoulos's review of Hall; Ma 2016; the reviews of Hansen and Nielsen (`gr-161`) |
+| Aetolian defeat of Athens | 426 BCE; about 120 Athenian heavy infantry killed, not 300 | Thucydides 3.98 (`gr-162`) |
+| Olympia | cult from the late 11th century BCE; first games 776 BCE by tradition (Hippias of Elis, c. 400 BCE); wells from the early 7th century BCE; Elis in charge from at least 550 BCE; temple of Zeus c. 470 – 456 BCE; Phidias's Zeus c. 430 BCE; the games end in the early 5th century CE, not in 393 | Childs's, Giaccone's, Brunet's and the Kennells' reviews (`gr-163`) |
+| Delphi | earliest offerings late 9th century BCE; Pythian Games from 586 or 582 BCE; temple burnt 548/547 BCE and ruined by a landslide c. 373 BCE; the First Sacred War (c. 590 BCE) doubted | Childs's and Kennell's reviews; Vanden Broeck-Parant 2021; Bowden 2020 (`gr-164`) |
+| Heraion of Samos | cult from c. 1700 BCE; first temple c. 680 BCE, no longer the 8th century BCE; Rhoikos temple c. 570 BCE; Polycrates' temple from c. 530 BCE, never finished | Papalexandrou's and Sapirstein's reviews; Scott 2015 (`gr-165`) |
 | Perachora | first temple c. 800 BCE; new harbour temple c. 525 – 500 BCE; almost dies out after 146 BCE; one sanctuary, of Hera Akraia; Megara's early ownership is only a theory | the official site page; Salmon 1972; Økland 2023 (`gr-166`) |
 | Wealth moves from graves to sanctuaries | c. 750 BCE (the Corinthia) | Owen's review (`gr-167`, `gr-170`) |
 | Mantiklos "Apollo" | c. 700 – 675 BCE | Preiswerk 2024, 178 (`gr-167`) |
@@ -1438,9 +1439,10 @@ gr-158: 707; 673; 312; 310
 gr-159: 800; 300; 1871; 1876
 gr-160: 408; 371
 gr-161: 800; 700; 650; 323
-gr-163: 900; 776; 470; 456
-gr-164: 800; 700; 600; 548
-gr-165: 570; 560; 538; 522
+gr-162: 426
+gr-163: 776; 470; 456; 430
+gr-164: 586; 582; 548; 373
+gr-165: 1700; 680; 570; 530
 gr-166: 800; 525; 500; 146
 gr-167: 800; 700; 675
 gr-168: 900; 700; 600

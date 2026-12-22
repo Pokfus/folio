@@ -705,6 +705,8 @@
     "gr-152": ["Battle_of_Mycale"],
     "gr-157": ["Ka_(Egyptian_soul)"],
     "gr-158": ["Salamis"],
+    "gr-163": ["Hippias_(tyrant)"],
+    "gr-162": ["Common_descent"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
