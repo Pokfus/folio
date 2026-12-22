@@ -543,97 +543,97 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Datis and Artaphernes | Datis carries a sealed document from Sardis early in 494 BCE; the expedition 490 BCE; Artaphernes and Datis' sons in Xerxes' army 480 BCE | Schmitt, "Datis", Iranica; Rhodes 2013; Lendering, Livius (`gr-401`) |
-| Sack of Eretria | 490 BCE, after a 6-day siege; the captives settled at Ardericca afterwards | Schmitt, "Arderikka", Iranica; Lendering, Livius (`gr-402`) |
-| Marathon | late summer 490 BCE; the day is disputed (mid-August or mid-September), so the line gives the year only (Dec 2026: a "12 September" had crept back into `gr-403` and went again) | Rhodes 2013; Lendering, Livius (`gr-403`, `gr-405` – `gr-408`) |
-| Miltiades | archon 524/523 BCE; tried for tyranny 493/492 BCE; condemned after Paros and died 489 BCE | Lendering, Livius; Loomis's review of Lavelle (`gr-404`) |
-| Callimachus | polemarch and killed at Marathon, 490 BCE | Herodotus; Acropolis Museum; Harrison 1971 (`gr-405`) |
-| The Soros | raised 490 BCE; dug 1890 – 1891 CE | Petrovic 2013; Frazer 1898 (`gr-407`) |
-| Themistocles | born about 525 BCE (prose only, an estimate); archon 493/492 BCE; ostracised 471 BCE (Perrin's note to Plutarch: about 472 BCE); died at Magnesia 459 BCE | Lendering, Livius; Steinbock's review of Blösel (`gr-409`) |
-| Laurion strike and naval bill | 483/482 BCE, the archonship of Nicodemus | *Constitution of the Athenians* 22; Vaxevanopoulos et al. 2023; Lendering, Livius (`gr-410`, `gr-411`) |
-| Aristides | ostracised 483/482 BCE; recalled 480 BCE; at Plataea 479 BCE; died 467 BCE | Lendering, "Ostracism"; Perrin's notes to Plutarch; Nudell 2023 (`gr-412`, `gr-413`) |
-| Xerxes I | king 486 BCE; Babylonia revolts 484 BCE; invades Greece 480 BCE; murdered August 465 BCE | Lendering, Livius; Waerzeggers 2018; Ossendrijver 2018 (`gr-414`) |
-| Preparations for 480 | from 483 BCE (the Athos canal begun, the Hellespont bridged); the army crosses in spring 480 BCE; the invasion ends 479 BCE | Schmitt, "Greece i", Iranica; Herodotus 7.22, 7.37 (`gr-415` – `gr-417`) |
-| Hellenic League | formed 481 BCE; Athens breaks off the alliance 463 – 461 BCE | Schmitt; Loomis (`gr-418`) |
+| Datis and Artaphernes | the expedition 490 BCE; Artaphernes and two sons of Datis serve under Xerxes 480 BCE; Datis' mission of 494 BCE rests on one tablet read by Lewis; 600 triremes is a stock figure | Herodotus; Lewis 1997; Rhodes 2013 (`gr-401`) |
+| Sack of Eretria | 490 BCE, betrayed on the seventh day; the captives settled at Ardericca; Eretrians fight Xerxes 480 – 479 BCE, so the city was not wiped out | Herodotus; Saggini (`gr-402`) |
+| Marathon | 490 BCE, in August or September: the day is disputed, so no line gives one | Rhodes 2013; Krentz 2013 (`gr-403`, `gr-405` – `gr-408`) |
+| Miltiades | archon 524/523 BCE, as is generally assumed; tried for tyranny 493/492 BCE and acquitted; fined over Paros 489 BCE | Herodotus; Olson; Carawan 1987; Rhodes 2013 (`gr-404`) |
+| Callimachus | polemarch and killed at Marathon, 490 BCE | Herodotus; Harrison 1971; Lanzillo 2019 (`gr-405`) |
+| The Soros | raised 490 BCE after the battle; dug 1890 – 1891 CE; that it is the Athenians' mound is the usual view, not proved | Frazer 1898; Whitley 1994; Rhodes 2013 (`gr-407`) |
+| Themistocles | born c. 525 BCE, an estimate; archon 493/492 BCE; ostracised about 470 BCE (as `gr-314`), no year certain; died c. 459 BCE at Magnesia | Thucydides 1.135–138; Forrest 1960; Barbato (`gr-409`) |
+| Laurion strike and naval bill | the vote 483/482 BCE by the usual dating; the strike then or shortly before; 200 ships in Herodotus, 100 in other writers | *Constitution of the Athenians* 22; Flament 2013; Davis et al. (`gr-410`, `gr-411`) |
+| Aristides | ostracised about 483/482 BCE; recalled 480 BCE; at Plataea 479 BCE; fixed the payments 478/477 BCE; died c. 467 BCE by Nepos' reckoning | *Constitution of the Athenians* 22–23; Nepos, *Aristides* 3; Figueira 1987 (`gr-412`, `gr-413`) |
+| Xerxes I | king 486 BCE; Babylonia revolts 484 BCE; invades Greece 480 BCE; murdered August 465 BCE, the killer disputed | Waerzeggers 2018; Ossendrijver 2018; Wijnsma 2019 (`gr-414`) |
+| Preparations for 480 | the Athos canal from c. 483 BCE, about 3 years beforehand; the crossing 480 BCE; the war in Greece 480 – 479 BCE | Herodotus 7.22, 7.37, 7.56; Jones et al.; Kulesza 2022 (`gr-415` – `gr-417`) |
+| Hellenic League | formed 481 BCE, in the autumn; Athens left 463 – 461 BCE, after Ithome | Kulesza 2022; Thucydides 1.102; Loomis (`gr-418`) |
 | Congress at the Isthmus | autumn 481 BCE; meeting again in spring 480 BCE | Kulesza 2022; Smith (`gr-419`) |
-| Wooden wall oracle | 481 BCE, or spring 480 BCE (two rows) | Evans, by Giangiulio's review (`gr-420`) |
-| Tempe expedition | 480 BCE (May, in Kulesza) | Kulesza 2022; Herodotus (`gr-421`) |
-| Thermopylae and Artemisium | 480 BCE; the days are disputed (12 – 14 August, or September), so the lines give the year only | Kulesza 2022; Lendering, Livius; Schmitt (`gr-422`, `gr-424` – `gr-426`) |
-| Leonidas I | king c. 490 – 480 BCE (the Suda On Line's editors; Livius gives 488 – 480 BCE); killed 480 BCE | Suda On Line; Herodotus (`gr-423`) |
-| Thespians | at the pass 480 BCE; survivors at Plataea 479 BCE | Herodotus; Lendering, Livius (`gr-425`) |
-| Evacuation of Athens; sack of the Acropolis | 480 BCE; the Acropolis stormed in September 480 BCE | Herodotus; Rous's review of Garland (`gr-427`, `gr-429`) |
-| Troezen decree | claims to be of 480 BCE (autumn 481 BCE, if genuine); the stone c. 300 BCE, or the 3rd century BCE | Lendering, Livius; Cristofani (`gr-428`) |
-| Salamis | late September 480 BCE | Tuplin, "Salamis", Iranica (`gr-430`) |
+| Wooden wall oracle | 481 BCE or spring 480 BCE; disputed, and one row says so | Giangiulio's review of Evans (`gr-420`) |
+| Tempe expedition | 480 BCE, perhaps in May | Kulesza 2022; Herodotus; Robertson 1976 (`gr-421`) |
+| Thermopylae and Artemisium | 480 BCE, in August or September, on 3 days running; the days are disputed, so no line gives one | Kulesza 2022; Forisek 2023; Grundy 1901 (`gr-422`, `gr-424` – `gr-426`) |
+| Leonidas I | king c. 490 – 480 BCE; birth unknown; killed 480 BCE | Suda On Line; Herodotus (`gr-423`) |
+| Thespians | 700 at the pass 480 BCE, who stayed and died; about 1,800 at Plataea 479 BCE | Herodotus (`gr-425`) |
+| Evacuation of Athens; sack of the Acropolis | 480 BCE: the move after Artemisium by Herodotus, begun earlier on another view; the Acropolis taken probably in September; Mardonius destroys the rest 479 BCE | Herodotus; Shear 1993; Rous's review of Garland (`gr-427`, `gr-429`) |
+| Troezen decree | claims to be of 480 BCE, before Artemisium; the stone c. 300 – 250 BCE by its lettering; published 1960 CE; most scholars now judge it a forgery | Jameson 1960, 1962; Johansson 2001 (`gr-428`) |
+| Salamis | 480 BCE, in late September | Shear 1993 (`gr-430`) |
 
 ## The Persian Wars, Salamis to the aftermath (confirmed by B46–B47, `gr-431` – `gr-450`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Eurybiades | admiral 480 BCE; replaced by Leotychidas in spring 479 BCE | Kulesza 2022 (`gr-431`) |
-| Artemisia I | at Salamis 480 BCE; her later years unknown | Schmitt, Iranica (`gr-432`) |
-| Persian retreat | 480 BCE, a few days after Salamis | Herodotus 8.113; Schmitt (`gr-433`) |
-| Mardonius in Greece | wintered in Thessaly 480/479 BCE; Athens retaken 479 BCE, 10 months after Xerxes took it | Schmitt, "Mardonius", Iranica; Kulesza 2022; Herodotus 9.3 (`gr-434`) |
-| Plataea | summer 479 BCE; the Oath of Plataea stele about 350 – 325 BCE | Maher's review of Cartledge; Kulesza 2022 (`gr-435`) |
-| Pausanias the regent | regent from 480 BCE; recalled 477 BCE; died probably about 471 BCE (dates from 474 to 466 BCE also proposed) | Lendering, Livius; Kulesza 2022 (`gr-436`) |
-| Mycale | 479 BCE; whether on the same day as Plataea is doubted | Herodotus; Lendering, Livius (`gr-437`) |
-| Serpent Column | dedicated 479 BCE; its gold taken by the Phocians 356 BCE; moved to Constantinople in the 4th century CE; heads lost 1700 CE | Herodotus 9.81; Bassett's review of Stephenson (`gr-438`) |
-| Herodotus | born 484 BCE (Gellius); went to Thurii 444 – 443 BCE; still writing 430/429 BCE; died before 413 BCE; the *Histories* published in the 420s BCE | Godley; Lendering, Livius; Rollinger, Iranica (`gr-439`, `gr-440`) |
-| Aeschylus' *Persians* | produced 472 BCE, with Pericles as choregos | the play's ancient summary, via Hammond 1988 (`gr-441`) |
-| Medism | Darius' heralds 491 BCE; Thebes besieged and punished 479 BCE | Schmitt, Iranica; Herodotus (`gr-442`) |
-| War epigrams | no line: a genre; the Agora fragments found 1932 CE, the Corinthian stone on Salamis 1895 CE | West 1970; Boegehold 1965 (`gr-443`) |
-| Themistoclean Wall | built 479/478 BCE | Thucydides 1.89 – 93; Ridgway's and Bäbler's reviews (`gr-444`) |
-| Piraeus wall | begun 493/492 BCE (Themistocles' archonship); 477 BCE in Diodorus; pulled down 404 BCE; razed by Sulla 87 – 86 BCE | Thucydides 1.93; Frazer; Buckler (`gr-445`) |
-| Himera; the Carthaginian invasion | 480 BCE | Lendering, Livius; Sorg; Barletta (`gr-446`, `gr-448`) |
-| Gelon | tyrant of Gela 491 BCE; Olympic victory 488 BCE; took Syracuse 485 BCE; Himera 480 BCE; died 478 BCE | Castiglioni; Fialho 2022 (`gr-447`) |
-| Marathon trophy | 490 BCE | Rhodes 2013 (`gr-449`) |
+| Eurybiades | commander 480 BCE; replaced by Leotychidas by spring 479 BCE; birth and death unknown | Herodotus; Kulesza 2022 (`gr-431`) |
+| Artemisia I | at Salamis 480 BCE; birth and death unknown | Herodotus (`gr-432`) |
+| Persian retreat | 480 BCE, a few days after Salamis; 45 days from Thessaly to the Hellespont | Herodotus 8.113–115; How and Wells 1912 (`gr-433`) |
+| Mardonius in Greece | wintered in Thessaly 480/479 BCE; Athens retaken summer 479 BCE, 10 months after Xerxes took it; killed at Plataea 479 BCE | Herodotus 9.3; Kulesza 2022 (`gr-434`) |
+| Plataea | August or September 479 BCE, the day disputed; the date of the Eleutheria is disputed too (5th, 4th or 3rd century BCE) | How and Wells 1912; Maher's review of Cartledge; Sakeshima 2024 (`gr-435`) |
+| Pausanias the regent | regent from c. 480 BCE; takes Byzantium 478 BCE; died c. 471 BCE, or somewhere in 474 – 466 BCE | Thucydides 1.94–134; Kulesza 2022 (`gr-436`) |
+| Mycale | 479 BCE; the same day as Plataea by Herodotus only | Herodotus; Evans; Vanotti's review (`gr-437`) |
+| Serpent Column | set up 479 or 478 BCE; its gold taken 356 BCE or later; moved to Constantinople in the 4th century CE; heads lost 1700 CE | Herodotus 9.81; Bassett's review of Stephenson (`gr-438`) |
+| Herodotus | born c. 484 BCE, an ancient estimate; to Thurii 444 – 443 BCE, or later; still writing 430/429 BCE; death year unknown, usually put before 413 BCE; the *Histories* published in the 420s BCE by most accounts | Gellius; Flower and Marincola 2002 (`gr-439`, `gr-440`) |
+| Aeschylus' *Persians* | staged 472 BCE, with Pericles as choregos | Prickard 1879; Hall 2007; Starkey's review (`gr-441`) |
+| Medism | Aegina accused 491 BCE; Thebes besieged 479 BCE | Herodotus; Rung 2005 (`gr-442`) |
+| Epigram | about 900 on stone 800 – 300 BCE; a genre, so undated | Mackail 1890; Baumbach et al. 2010 (`gr-443`) |
+| Themistoclean Wall | built 479/478 BCE; about 6.4 km round; the 10 m height belongs to the later all-stone wall | Thucydides 1.89–93; Theocharaki 2011 (`gr-444`) |
+| Piraeus wall | begun usually 493/492 BCE, though 483 BCE is argued; resumed about 479 – 477 BCE; pulled down 404 BCE, being rebuilt by 394 BCE, before Conon came home; destroyed by Sulla after the siege of 87 – 86 BCE | Thucydides 1.93; Lovén; Nielsen; Frazer 1898 (`gr-445`) |
+| Himera; the Carthaginian invasion | 480 BCE, the day unknown: neither Salamis' nor Thermopylae's day is accepted; Himera destroyed 409 BCE | Griffin 2005; Reinberger et al. 2021 (`gr-446`, `gr-448`) |
+| Gelon | tyrant of Gela c. 491 BCE; Olympic victory 488 BCE; took Syracuse 485 BCE; Himera 480 BCE; died 478 BCE | Griffin 2005; Lewis 2019 (`gr-447`) |
+| Marathon trophy | the battle 490 BCE; the marble column about 30 years later, by its capital; the word *tropaion* first in 467 BCE | Vanderpool 1966; Marciniak 2024 (`gr-449`) |
 | Barbarian | no line: an idea | (`gr-450`) |
 
 ## The Athenian Empire (confirmed by B48–B54, `gr-451` – `gr-520`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Delian League | founded 478/477 BCE; treasury moved to Athens 454 BCE; ended with Athens' fall in 404 BCE | Attic Inscriptions Online, IG I³ 259; Schmitt, Iranica; Nudell 2023 (`gr-451`) |
-| Hellenotamiai | created 478/477 BCE; at Athens from 454 BCE; outlived the tribute after 413 BCE | Thucydides 1.96; AIO, IG I³ 375 and 259 (`gr-452`) |
-| Phoros | first fixed 478/477 BCE; reassessed 425/424 BCE; replaced by a harbour tax 413 BCE | AIO, IG I³ 259 and 71; Nudell 2023; Thucydides 7.28 (`gr-453`) |
-| Assessment of Aristides | 478/477 BCE, the archonship of Timosthenes | *Constitution of the Athenians* 23; Blackman 1969; AIO, IG I³ 71 (`gr-454`) |
-| Cimon | first general 478 BCE; ostracised 461 BCE; died besieging Citium about 450 BCE | Girella's review of Di Cesare; Blackman 1969 (`gr-455`) |
-| Eion and Scyros | taken 476/475 BCE (477/476 BCE by Di Cesare); Scyros still Athenian under the grain-tax law of 374/373 BCE | Lendering, Livius; Girella's review; Rhodes's review of Stroud (`gr-456`, `gr-457`) |
-| Eurymedon | 466 BCE (Schmitt); 470/469 BCE (Di Cesare); about 468 BCE (Lendering) | Schmitt, Iranica; Girella's review; Lendering, Livius (`gr-458`) |
-| Revolt of Naxos | put down 470 BCE | Lendering, Livius (`gr-459`) |
-| Revolt of Thasos | 465 BCE, or 464 BCE in Oldfather's note to Diodorus; surrendered in the third year | Blackman 1969; Diodorus 11.70 (`gr-460`) |
-| Spartan earthquake; Third Messenian War | earthquake 464 BCE (469 BCE in Diodorus); the revolt from 464 BCE (469/468 BCE in Diodorus); surrender 455 BCE, or 458/457 BCE on another reckoning | Kulesza 2022; Cole 1974; Lang 1967 (`gr-461`, `gr-462`) |
-| Dismissal from Ithome; ostracism of Cimon | dismissed 462 BCE; Cimon ostracised 461 BCE; his trial over Thasos 463 BCE; recalled after Tanagra (no year) | Cole 1974; Goušchin 2019; Plutarch (`gr-463`, `gr-464`) |
-| Ephialtes and the Areopagus | the reform 462/461 BCE, the archonship of Conon; the *Eumenides* 458 BCE | *Constitution of the Athenians* 25; Wallace 1974; Ambrose's review (`gr-465`, `gr-466`) |
-| Pericles | born about 495 BCE (prose only, an estimate); choregos 472 BCE; general 448/447 – 429/428 BCE; deposed and fined 430 BCE; died 429 BCE; Alcibiades his ward from 447/446 BCE; his son Pericles the Younger executed after Arginusae 406 BCE | Lendering, Livius; Payen's review of Azoulay; Thucydides 2.65; Cromey 1982; Plutarch 37, Xenophon, *Hellenica* 1.6–1.7 (`gr-467`) |
-| Radical democracy | from 462/461 BCE; restored 403 BCE | Rhodes's review; Correa 2022 (`gr-468`) |
-| Pnyx; Tholos | the Pnyx auditorium c. 500 BCE, or c. 460 BCE on a later dating; the Tholos 470 BCE; the last prytany decrees c. 120 – 130 CE | Hansen 1982; Odysseus; Attic Inscriptions Online (`gr-469`, `gr-470`) |
-| Courts and pay | jury pay from the 450s BCE; 3 obols from 425 BCE; allotment machines soon after 388 BCE; assembly pay soon after 403 BCE | Pritchard 2014; Gkikaki 2023; Kierstead 2023; Kroll 2023 (`gr-471`, `gr-472`) |
-| Board of generals | 501/500 BCE | *Constitution of the Athenians* 22, with Attic Inscriptions Online's dating (`gr-473`) |
-| Citizenship law | 451/450 BCE; the grain scrutiny 445 BCE; Pericles' son enrolled about 429 BCE | LaForse's and Phelan's reviews; Tritle's review; Cromey 1982 (`gr-474`) |
-| First Peloponnesian War | c. 460 – 445 BCE, or 458 – 446 BCE in one study; Coronea 446 BCE | Lendering, Livius; Joyce's review of van Wijk (`gr-475`, `gr-477`) |
-| Tanagra; Oenophyta | 457 BCE (August 457 BCE for Oenophyta, 62 days after Tanagra), or 458 BCE | Kulesza 2022; Attic Inscriptions Online; Joyce's review (`gr-476`, `gr-477`) |
-| Egyptian expedition | c. 460 – 454 BCE, or 465 – 457 BCE on Kahn's dating | Bresciani, Iranica; Nudell 2023 (`gr-478`) |
-| Treasury moved to Athens | 454 BCE; the first quota list 454/453 BCE | Nudell 2023; Attic Inscriptions Online, IG I³ 259 (`gr-479`) |
-| Peace of Callias | 449 BCE; an earlier peace about 465 BCE on one view | Schmitt, Iranica; Badian, Iranica (`gr-480`) |
-| Thirty Years' Peace | sworn 446/445 BCE; voted broken at Sparta 432 BCE; ended 431 BCE | Pausanias 5.23 with Jones's note; Thucydides; Lendon 1994 (`gr-481`) |
-| Cleruchies | the first known, at Chalcis, 507 – 506 BCE; the Chersonese 447 BCE; renounced 378/377 BCE; Samos settled 365 BCE | Munn's review; Perrin's note to Plutarch; Attic Inscriptions Online (`gr-482`) |
-| Tribute lists | first stone 454/453 – 440/439 BCE; regional headings from 443/442 BCE; second stone 439/438 – 432/431 BCE | Attic Inscriptions Online, IG I³ 259 and 270 (`gr-483`) |
-| Coinage Decree | the mid-440s BCE (the older view), the 420s BCE, or c. 415 – 414 BCE (now favoured); three rows | Nudell 2023; Figueira's review; Attic Inscriptions Online (`gr-484`) |
-| Revolt of Samos | 440 – 439 BCE, or 441 – 439 BCE; surrender 439 BCE | Perrin's notes; Eddy 1968; Nudell 2023; Attic Inscriptions Online (`gr-485`) |
-| Athenian empire | took shape 454 – 449 BCE; the Chalcis decree 446/445 BCE (or 424/423 BCE); ended 404 BCE | Nudell 2023; Attic Inscriptions Online (`gr-486`) |
-| Piraeus | port begun 493/492 BCE; 372 ship-sheds counted 330/329 BCE; taken by Sulla 86 BCE (the siege 87 – 86 BCE) | Princeton Encyclopedia; Frazer; Di Nicuolo's review (`gr-487`) |
-| Long Walls | begun c. 460 BCE; pulled down 404 BCE; rebuilt 394/393 – 392/391 BCE | Frazer; Matijašić 2026 (`gr-488`) |
-| Hippodamus | Miletus rebuilt from 479 BCE; Thurii founded 443 BCE (inside the 444 – 443 BCE of `gr-440`); Rhodes founded 408 BCE | Princeton Encyclopedia; Coulson (`gr-489`) |
-| Trireme | the first great war fleets 525 BCE | Potter's review of Wallinga (`gr-490`) |
-| Trierarchy | law on handing over gear 410 – 404 BCE; joint trierarchs by 405 BCE; Periander's law 357 BCE; Demosthenes' law 340 BCE | Attic Inscriptions Online; Cecchet 2023 (`gr-491`) |
-| Liturgies | the Anagyrous choregic base after c. 440 BCE; Lysias' speaker's choruses 411/410 BCE | Attic Inscriptions Online, IG I³ 969; Lysias 21 (`gr-492`) |
+| Delian League | founded 478/477 BCE; treasury moved by 454/453 BCE; ended with Athens' fall in 404 BCE; 460 talents is Thucydides' disputed figure | Attic Inscriptions Online, IG I³ 259; Figueira 2023; Nudell 2023; Kulesza 2022 (`gr-451`) |
+| Hellenotamiai | created 478/477 BCE, as Thucydides implies; at Athens by 454/453 BCE; a board of 20 by 410/409 BCE; probably abolished 404 BCE | Thucydides 1.96; AIO, IG I³ 375 and 259; Blamire 2001 (`gr-452`) |
+| Phoros | first fixed 478/477 BCE; on stone from 454/453 BCE; raised 425/424 BCE (960+ or 1,460+ talents); replaced by a harbour tax 413 BCE | AIO, IG I³ 259 and 71; Nudell 2023; Thucydides 7.28 (`gr-453`) |
+| Assessment of Aristides | 478/477 BCE, the archonship of Timosthenes; its rates named again in the Peace of Nicias, 421 BCE | *Constitution of the Athenians* 23; Thucydides 5.18; Figueira 2023 (`gr-454`) |
+| Cimon | born c. 510 BCE by tradition; general from 478 BCE; ostracised 461 BCE; died c. 450 BCE besieging Citium | Zaccarini, *Studi su Cimone*; Girella's review of Di Cesare (`gr-455`) |
+| Eion and Scyros | Eion 476/475 BCE, or 477/476 BCE; Scyros usually 476/475 BCE, which is Plutarch's year for an oracle, or 470/469 BCE by Diodorus | Zaccarini 2015; Podlecki 1971; Girella's review (`gr-456`, `gr-457`) |
+| Eurymedon | c. 469 – 466 BCE, disputed: 470/469 BCE in one study, 467 or 466 BCE in Diodorus' editor | Girella's review of Di Cesare; Oldfather on Diodorus 11.60 (`gr-458`) |
+| Revolt of Naxos | c. 470 – 467 BCE, disputed; Thucydides names no year, and one study puts it after the Eurymedon | Thucydides 1.98, 1.137; Unz 1986 (`gr-459`) |
+| Revolt of Thasos | c. 465 – 463 BCE, surrendering in the third year; 464 BCE in Diodorus; one study starts it in 469 BCE | Pébarthe 1999; Diodorus 11.70; Lang 1967 (`gr-460`) |
+| Spartan earthquake; Third Messenian War | earthquake c. 464 BCE (469/468 BCE in Diodorus); the revolt from c. 464 BCE; surrender c. 460 – 455 BCE, disputed | Thucydides 1.101–103; Diodorus 11.63–64; Kulesza 2022 (`gr-461`, `gr-462`) |
+| Dismissal from Ithome; ostracism of Cimon | dismissed c. 462 BCE; Cimon ostracised 461 BCE; recalled after Tanagra, says Plutarch | Thucydides 1.102; Plutarch, *Cimon* 17 (`gr-463`, `gr-464`) |
+| Ephialtes and the Areopagus | the reform 462/461 BCE, the archonship of Conon, though a study of 2018 thinks much of the story invented; the *Eumenides* 458 BCE | *Constitution of the Athenians* 25; Zaccarini 2018 (`gr-465`, `gr-466`) |
+| Pericles | born c. 495 BCE (an estimate); choregos 472 BCE; general every year for at least 15 years, says Plutarch; fined 430 BCE; died 429 BCE; his son by Aspasia executed after Arginusae, 406 BCE | Plutarch, *Pericles*; Martin 2016; Thucydides 2.65; Cromey 1982 (`gr-467`) |
+| Radical democracy | taking shape from 462/461 BCE by the usual account, or the name for all of 508 – 322 BCE; restored 403 BCE | Blackwell; Rhodes's review; Correa 2022 (`gr-468`) |
+| Pnyx; Tholos | the Pnyx auditorium c. 500 BCE, or c. 460 BCE on a later dating; the Tholos c. 470 BCE; the late prytany decree c. 120 – 130 CE | Hansen 1982; Stanton and Bicknell 1987; Thompson 1940; Attic Inscriptions Online (`gr-469`, `gr-470`) |
+| Courts and pay | jury pay probably soon after 462/461 BCE (no ancient date); 3 obols from 425 BCE; assembly pay from the 390s BCE | Boegehold 1995; Lanni 2026; Hansen 2014 (`gr-471`, `gr-472`) |
+| Board of generals | 501/500 BCE by tradition; one from each tribe no longer the rule by the mid-4th century BCE | *Constitution of the Athenians* 22, 61; Zaccarini (`gr-473`) |
+| Citizenship law | 451/450 BCE; the grain check 445/444 BCE, 14,040 men approved (not a census); Pericles' son enrolled c. 429 BCE | *Constitution of the Athenians* 26; Plutarch, *Pericles* 37; Blok 2025 (`gr-474`) |
+| First Peloponnesian War | c. 460 – 446/445 BCE; Coronea 446 BCE | Thucydides 1.103–115; Holladay 1977 (`gr-475`, `gr-477`) |
+| Tanagra; Oenophyta | 457 BCE, or 458 BCE; Oenophyta 62 days after Tanagra | Thucydides 1.107–108; Kulesza 2022; Attic Inscriptions Online (`gr-476`, `gr-477`) |
+| Egyptian expedition | c. 460 – 454 BCE, or ending 457 BCE in one study | Thucydides 1.104, 109–110; Kahn 2008 (`gr-478`) |
+| Treasury moved to Athens | probably 454 BCE; the first quota list 454/453 BCE | Attic Inscriptions Online, IG I³ 259; Nudell 2023 (`gr-479`) |
+| Peace of Callias | 449 BCE in Diodorus, the 460s BCE in Plutarch; doubted since the 4th century BCE | Diodorus 12.4; Plutarch, *Cimon* 13 (`gr-480`) |
+| Thirty Years' Peace | sworn 446/445 BCE, in winter; voted broken at Sparta 432 BCE; ended 431 BCE | Thucydides 1.115, 2.2; Pausanias 5.23; Kulesza 2022 (`gr-481`) |
+| Cleruchies | the first known at Chalcis, 506 BCE, unless Salamis (c. 508 – 500 BCE) was earlier; renounced 378/377 BCE in the lands of allies; Samos settled c. 365 BCE | Herodotus 5.77; Attic Inscriptions Online; Nudell 2023 (`gr-482`) |
+| Tribute lists | first list 454/453 BCE; grouped by region from 443/442 BCE; the last datable 418/417 BCE; the end dates of the two great slabs differ by a year between editors | Attic Inscriptions Online, IG I³ 259 and 270; Paarmann 2007 (`gr-483`) |
+| Coinage Decree | the 440s BCE, the 420s BCE or c. 414 BCE, disputed | Attic Inscriptions Online, IG I³ 1453; Willocx 2024; Nudell 2023 (`gr-484`) |
+| Revolt of Samos | 440 – 439 BCE, or from 441 BCE; surrender in the ninth month | Thucydides 1.115–117; Nudell 2023 (`gr-485`) |
+| Athenian empire | the turning point often put at 454 – 449 BCE, by others in the 460s BCE; the Chalcis decree 446/445 BCE (or 424/423 BCE); ended 404 BCE | Nudell 2023; Attic Inscriptions Online (`gr-486`) |
+| Piraeus | port begun usually 493/492 BCE; 372 ship-sheds listed 330/329 BCE; sacked by Sulla 86 BCE | Pausanias 1.1; Lovén 2011; Frazer 1898 (`gr-487`) |
+| Long Walls | begun about 460 BCE (462/461 – 458/457 BCE on one study); pulled down 404 BCE; rebuilt 394/393 – 392/391 BCE | Thucydides 1.107–108; Hülden's review of Conwell; Matijašić 2026 (`gr-488`) |
+| Hippodamus | born perhaps about 500 – 480 BCE; active in the middle of the 5th century BCE; his part at Thurii (444/443 BCE) and Rhodes (408 BCE) doubtful | Aristotle, *Politics* 2.8; Sørensen 2018; Kirkpatrick 2015 (`gr-489`) |
+| Trireme | the first great fleets for the war on Egypt, 526 or 525 BCE, on one historian's view | Potter's review of Wallinga; Luraghi 2019 (`gr-490`) |
+| Trierarchy | law on handing over gear 410 – 404 BCE; two men to a ship from c. 407 BCE; Periander's law 358/357 or 357 BCE; Demosthenes' law 340 BCE | Attic Inscriptions Online, IG I³ 236a; Gabrielsen 2026; Cecchet 2023 (`gr-491`) |
+| Liturgies | the Anagyrous choregic base after c. 440 BCE; Lysias' speaker's choruses 411/410 BCE; 97 or 118 festival liturgies a year in the 350s BCE | Attic Inscriptions Online, IG I³ 969; Lysias 21; Pritchard 2016 (`gr-492`) |
 | Navy and the thetes | no line: an idea | (`gr-493`) |
-| Periclean building programme; Parthenon | accounts from c. 450 BCE; the Parthenon 447 – 438 BCE, its gables finished 432 BCE; the Propylaea 437 – 432 BCE; the Parthenon blown up 1687 CE, Elgin's removals from 1801 CE, restored 1896 – 1902 and 1923 – 1933 CE | Attic Inscriptions Online; Acropolis Museum; YSMA; St Clair 2022 (`gr-494`, `gr-495`) |
-| Phidias | overseer of the works from 447 BCE; to Olympia 438 BCE; the Zeus set up 430 BCE; no birth or death year | Acropolis Museum; Bauer 2024; Princeton Encyclopedia (`gr-496`) |
-| Athena Parthenos | installed 438/437 BCE | Attic Inscriptions Online, IG I³ 460 (`gr-497`) |
-| Parthenon frieze | set in place 443 – 438 BCE; Elgin's removal 1802; the west end taken indoors 1993 | YSMA (`gr-498`) |
-| Parthenon metopes | carved 445 – 440 BCE; bombarded 1687; the east side taken down 1987 – 1989 | Acropolis Museum (`gr-499`) |
-| Ictinus and Callicrates | the Parthenon built 447 – 438 BCE (its gables finished 432 BCE, `gr-495`); the Nike decree c. 450 BCE or c. 438 BCE | YSMA; Attic Inscriptions Online (`gr-500`) |
+| Periclean building programme; Parthenon | accounts from c. 450 BCE; the Parthenon 447 – 438 BCE, its sculpture finished 432 BCE; the Propylaea 437 – 432 BCE; a church probably in the 5th century CE, a mosque most likely in 1458 CE; blown up 1687 CE; Elgin's removals from 1801 CE; restored 1896 – 1902 and 1923 – 1933 CE | Attic Inscriptions Online, IG I³ 449; YSMA; Fowden 2019; St Clair 2022 (`gr-494`, `gr-495`) |
+| Phidias | active probably from the 460s BCE; the Parthenos set up 438/437 BCE; the Zeus probably after 438 BCE; no birth or death year is recorded, and his end is told in two ways | Philochorus, fragment 121; Plutarch, *Pericles* 31; Vasić 1968; Holloway (`gr-496`) |
+| Athena Parthenos | set up 438/437 BCE | Philochorus, fragment 121; Attic Inscriptions Online, IG I³ 458 and 460 (`gr-497`) |
+| Parthenon frieze | set in place c. 443 – 438 BCE; Elgin's removal 1802; 14 blocks of the west end taken indoors 1993 | YSMA (`gr-498`) |
+| Parthenon metopes | carved between 447 and 438 BCE, the only limits the evidence gives; some destroyed 1687 CE | Perseus; YSMA; Anderson 2017 (`gr-499`, `gr-347`) |
+| Ictinus and Callicrates | the Parthenon built 447 – 438 BCE, its sculptures finished 432 BCE; the Nike decree c. 450 or c. 438 BCE | Plutarch, *Pericles* 13; YSMA; Attic Inscriptions Online (`gr-500`) |
 | Propylaea | built 437 – 432 BCE; an older gateway in place by 485 BCE; blown up 1645 CE; restored 1909 – 1917 CE | YSMA; Travlos, Princeton Encyclopedia (`gr-501`) |
 | Erechtheion | begun 421 BCE (425/424 BCE on Shear's dating); work resumed 409/408 BCE; finished 406 BCE, accounts to 405/404 BCE; restored 1902 – 1909 CE | YSMA; Acropolis Museum; Attic Inscriptions Online, IG I³ 474; Closterman's review (`gr-502`) |
 | Caryatids | in place by 409/408 BCE (the survey's "maidens"); one taken by Elgin 1804 CE; the rest indoors 1979 CE, in the new museum 2009 CE | Attic Inscriptions Online, IG I³ 474; Acropolis Museum (`gr-503`) |
@@ -1784,7 +1784,7 @@ gr-398: 511; 508; 476
 gr-399: 492
 gr-400: 507; 491; 493
 gr-401: 490; 480
-gr-402: 490
+gr-402: 490; 480; 479
 gr-403: 490
 gr-404: 524; 523; 493; 492; 490; 489
 gr-405: 490
@@ -1792,15 +1792,15 @@ gr-406: 490
 gr-407: 490; 1890; 1891
 gr-408: 490
 gr-409: 525; 493; 492; 480; 459
-gr-410: 483
-gr-411: 483
-gr-412: 483; 482; 479; 467
-gr-413: 483; 480
+gr-410: 483; 482
+gr-411: 483; 482
+gr-412: 483; 482; 480; 479; 478; 477; 467
+gr-413: 483; 482; 480
 gr-414: 486; 484; 480; 465
 gr-415: 480
 gr-416: 483; 480
 gr-417: 483; 480; 479
-gr-418: 481; 479; 463; 461
+gr-418: 481; 480; 479; 463; 461
 gr-419: 481; 480
 gr-420: 481; 480
 gr-421: 480
@@ -1808,78 +1808,79 @@ gr-422: 480
 gr-423: 490; 480
 gr-424: 480
 gr-425: 480; 479
-gr-426: 21; 480
-gr-427: 480
-gr-428: 480; 300
-gr-429: 480
+gr-426: 480
+gr-427: 480; 479
+gr-428: 480; 300; 250; 1960
+gr-429: 480; 479
 gr-430: 480
 gr-431: 480; 479
 gr-432: 480
 gr-433: 480
 gr-434: 480; 479
 gr-435: 479
-gr-436: 480; 479; 471
+gr-436: 480; 479; 478; 471; 474; 466
 gr-437: 479
-gr-438: 479; 356; 1700
+gr-438: 479; 478; 356; 1700
 gr-439: 479
 gr-440: 484; 444; 443; 430; 429; 413
-gr-441: 472
+gr-441: 480; 472
 gr-442: 491; 479
-gr-444: 479
-gr-445: 493; 404; 87; 86
+gr-443: 800; 300
+gr-444: 479; 478
+gr-445: 493; 492; 479; 477; 404; 394
 gr-446: 480
 gr-447: 491; 485; 480; 478
 gr-448: 480
 gr-449: 490
-gr-451: 478; 454; 404
-gr-452: 478; 454; 413
-gr-453: 478; 425; 413
-gr-454: 478
-gr-455: 478; 461; 450
+gr-451: 478; 477; 454; 453; 404
+gr-452: 478; 477; 454; 453; 413
+gr-453: 478; 477; 454; 453; 425; 424; 413
+gr-454: 478; 477; 421
+gr-455: 510; 478; 461; 450
 gr-456: 476; 475; 477
-gr-457: 476; 374
-gr-458: 466; 469
-gr-459: 470
-gr-460: 465
-gr-461: 464; 455; 458; 457
-gr-462: 464; 469
+gr-457: 476; 475; 470; 469; 374; 373
+gr-458: 469; 466
+gr-459: 470; 467
+gr-460: 465; 463
+gr-461: 464; 469; 468; 460; 455
+gr-462: 464; 469; 468
 gr-463: 462; 461
-gr-464: 461
+gr-464: 461; 457
 gr-465: 462; 461
-gr-466: 462; 458
-gr-467: 495; 472; 448; 429
-gr-468: 462; 403
+gr-466: 462; 461; 458
+gr-467: 495; 429
+gr-468: 462; 461; 403
 gr-469: 500; 460
-gr-470: 470; 120; 130
-gr-471: 388
-gr-472: 425; 403
-gr-473: 501
-gr-474: 451; 445; 429
-gr-475: 460; 445
+gr-470: 470; 406
+gr-471: 462; 461
+gr-472: 462; 461; 425
+gr-473: 501; 500
+gr-474: 451; 450; 445; 444; 429
+gr-475: 460; 446; 445
 gr-476: 457; 458
-gr-477: 457; 458
-gr-478: 460; 454
-gr-479: 454
-gr-480: 449; 465
-gr-481: 446; 432; 431
-gr-482: 507; 506; 447; 378; 365
-gr-483: 454; 440; 443; 439; 432
-gr-484: 415; 414
-gr-485: 440; 439; 1
-gr-486: 454; 449; 446; 404
-gr-487: 493; 330; 86
-gr-488: 460; 404; 394; 392
-gr-489: 443
-gr-490: 525
-gr-491: 410; 404; 405; 357; 340
-gr-492: 440; 411
+gr-477: 457; 458; 446
+gr-478: 460; 454; 457
+gr-479: 454; 453
+gr-480: 449
+gr-481: 446; 445; 431
+gr-482: 506; 378; 377; 365
+gr-483: 454; 453; 418; 417
+gr-484: 414
+gr-485: 440; 439; 441
+gr-486: 478; 477; 454; 449; 404
+gr-487: 493; 492; 330; 329
+gr-488: 460; 404; 394; 393; 392; 391
+gr-489: 500; 480
+gr-490: 526; 525
+gr-491: 407; 358; 357; 340
+gr-492: 411; 410
 gr-494: 450; 447; 432; 437
-gr-495: 447; 432; 1687; 1801; 1896; 1902; 1923; 1933
-gr-496: 447; 430
-gr-497: 438
-gr-498: 443; 438; 1802; 1993
-gr-499: 445; 440; 1687; 1987; 1989
-gr-500: 450; 438; 447
+gr-495: 447; 432
+gr-496: 438; 437
+gr-497: 438; 437
+gr-498: 443; 438; 1802
+gr-499: 447; 438; 1687
+gr-500: 450; 438; 447; 432
 gr-501: 437; 432; 1645; 1909; 1917
 gr-502: 421; 425; 409; 406
 gr-503: 409; 1804; 1979
