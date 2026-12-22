@@ -986,6 +986,17 @@
     "cnh-372": ["Phoenix_(mythology)"], "cnh-374": ["Yao"], "cnh-377": ["Mount_Lu"], "cnh-380": ["Wu_wei"], "cnh-381": ["Landed_gentry_in_China"],
     "cnh-382": ["Yuan_dynasty"], "cnh-385": ["Kyrgyzstan"], "cnh-391": ["Academy", "Civil_service_entrance_examination"], "cnh-393": ["Yuan_dynasty"],
     "cnh-397": ["Eastern_Han", "Jingnan_campaign"], "cnh-398": ["Seogyeong"], "cnh-400": ["Namgyeong"],
+    "cnh-402": ["Eastern_Han"], "cnh-406": ["Yuan_dynasty"], "cnh-408": ["Empress_Dowager_Cixi"],
+    "cnh-410": ["Eastern_Han", "Emperor_Taizong_of_Tang"], "cnh-414": ["Eastern_Han"],
+    "cnh-416": ["Namgyeong", "Jin_dynasty_(266–420)", "Emperor_Taizong_of_Tang"],
+    "cnh-422": ["Jingnan_campaign", "Emperor_Taizong_of_Tang"], "cnh-423": ["Seogyeong"], "cnh-425": ["Eastern_Han"],
+    "cnh-442": ["Impressment"], "cnh-456": ["Greek_altar"], "cnh-454": ["Hui_Shi"],
+    "cnh-477": ["Emperor_Wu_of_Song"],
+    "cnh-472": ["Xia_dynasty"],
+    "cnh-497": ["Shakya"],
+    "cnh-484": ["Impressment"], "cnh-486": ["Impressment"], "cnh-490": ["Sangmin", "Tao"],
+    "cnh-427": ["Academy"], "cnh-459": ["Academy"], "cnh-483": ["Overseer"], "cnh-429": ["Kunlun"], "cnh-495": ["Prologue"],
+    "cnh-474": ["Water"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
