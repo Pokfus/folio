@@ -50,7 +50,8 @@
   {"ch":9,"in":"text","from":"the archbishop ot Vienne","to":"the archbishop of Vienne","kind":"scan misreading","why":"'ot' for 'of'"},
   {"ch":9,"in":"text","from":"and of the flood queen Margaret","to":"and of the good queen Margaret","kind":"scan misreading","why":"'Maud the daughter of Malcolm king of Scotland and of the good queen Margaret'; 'flood queen' is senseless"},
   {"ch":9,"in":"text","from":"three nights old. with the stars","to":"three nights old, with the stars","kind":"scan misreading","why":"comma read as full stop in mid-sentence"},
-  {"ch":9,"in":"note","from":"signifying only a sleep, loity, or","to":"signifying only a steep, lofty, or","kind":"scan misreading","why":"Ingram's note on 'stepel': 'a steep, lofty, or perpendicular structure'; t read as l and f as i"}
+  {"ch":9,"in":"note","from":"signifying only a sleep, loity, or","to":"signifying only a steep, lofty, or","kind":"scan misreading","why":"Ingram's note on 'stepel': 'a steep, lofty, or perpendicular structure'; t read as l and f as i"},
+  {"ch":9,"in":"text","from":"they filed the land full of castles","to":"they filled the land full of castles","kind":"typo","why":"'filled' (Old English 'fylden'): the rich men filled the land with castles; 'filed' makes no sense"}
  ],
  "apollodorus-library": [
   {"ch":1,"in":"text","from":"from laas, “ a stone. ”<sup","to":"from laas, “a stone.”<sup","kind":"typo","why":"stray spaces inside the quotation marks"},
