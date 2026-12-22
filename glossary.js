@@ -21231,7 +21231,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Khyan": "c. 1620–1581 BCE",
 "Apepi": "c. 1581–1541 BCE",
 "Tell_el-Yahudiyeh_Ware": "c. 1750–1550 BCE",
-"Seqenenre_Tao": "c. 1560–1555 BCE",
+"Seqenenre_Tao": "before c. 1550 BCE",
 "Kamose": "c. 1555–1550 BCE",
 "Carnarvon_Tablet": "c. 1555–1550 BCE",
 "Kerma_culture": "c. 2450–1480 BCE",
@@ -24327,7 +24327,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sahure": "c. 2487–2475 BCE",
 "Nyuserre_Ini": "c. 2445–2421 BCE",
 "Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE",
-"Fourteenth_Dynasty_of_Egypt": "c. 1773–1650 BCE"
+"Fourteenth_Dynasty_of_Egypt": "c. 1773–1650 BCE",
+"Sixteenth_Dynasty_of_Egypt": "c. 1650–1580 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -30422,7 +30423,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tell_el-Yahudiyeh_Ware": ["Tell el-Yahudiyeh ware","Tell el-Yahudiya ware","Tell el Yahudiyeh ware"],
 "Chariotry_in_ancient_Egypt": ["Egyptian chariot","Egyptian chariots","Egyptian chariotry"],
 "Recurve_bow": ["recurve bows","reflex bow"],
-"Khopesh": ["khepesh"],
+"Khopesh": ["khepesh","khopesh sword"],
 "The_Quarrel_of_Apophis_and_Seqenenre": ["Quarrel of Apophis and Seqenenre","Quarrel of Apepi and Seqenenre","Papyrus Sallier I"],
 "Seqenenre_Tao": ["Seqenenre Taa","Seqenenre Tao II","Sekenenre","Tao the Brave"],
 "Dra'_Abu_el-Naga": ["Dra Abu el-Naga","Dra' Abu el-Naga'","Dira Abu'n Naga"],
