@@ -769,7 +769,7 @@ found by fetching a range and reading the headings; the relevant ones are 374, 3
     us-105  Coronado expedition
     us-106  Santa Fe de Nuevo México
     us-107  Palace of the Governors
-    us-108  Encomendero
+    us-108  Encomienda
     us-109  Spanish missions in Florida
     us-110  Spanish missions in California
     us-111  Junípero Serra and the argument about the missions
