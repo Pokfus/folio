@@ -249,14 +249,16 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Via Flaminia / the Augustan work / Vespasian's tunnel at Furlo | 220 BCE (the modern date; a passage of Festus seems to give 223 BCE; the Periochae give no year) / 27 BCE (Dio 53.22; the arch at Ariminum) / 76 – 77 CE | `rm-173` |
 | the Via Aemilia / the colonies on it / the branch to Aquileia | 187 BCE (modern accounts of Livy) / Placentia 218 BCE and Bononia 189 BCE (both before the road), Parma and Mutina 183 BCE, Regium Lepidi probably 175 BCE / 175 or 153 BCE | `rm-174` |
 | Roman roads: the Appian Way begun / oldest milestone | 312 BCE (gravel; footpath 296 BCE, paving to Bovillae 293 BCE) / c. 250 BCE | `rm-175`, `rm-138` |
-| the triumph: Romulus's (tradition) / Paullus's | 753 BCE / 167 BCE (November, per Plutarch's editor) | `rm-176` |
+| the triumph: Romulus's (tradition, the Fasti Triumphales: 1 March of year 1) / Paullus's | 752 BCE / 167 BCE (27–29 November, Roman calendar; about September by the sun) | `rm-176` |
 | evocatio: Juno vowed at Veii / her temple dedicated / Carthage / Isaura | 396 BCE / 392 BCE (both tradition; Platner and Ashby print both) / 146 BCE / 75 BCE | `rm-177` |
-| the Romanisation of Italy: Livy's settlement / Haverfield's essay | 338 BCE / 1905 | `rm-178` |
+| the Romanisation of Italy: Livy's settlement / citizenship offered to loyal allies (lex Julia) / Haverfield's paper | 338 BCE / 90 BCE / 1905 | `rm-178` |
 | Rhegium retaken | 271 BCE (the marginal date in Shuckburgh's Polybius) / 270 BCE (Smith) | `rm-180` |
-| Carthage: traditional founding / oldest excavated levels / destroyed | 814 – 813 BCE (Timaeus' count, as later authors report it; Velleius' "65 years before Rome") / c. 800 – 750 BCE / 146 BCE | `rm-181` |
-| the Carthaginian empire: dominant / Sicily lost / ended | c. 550 BCE / 241 BCE / 146 BCE | `rm-182` |
+| Roman Italy: conquest reckoned complete / citizenship north of the Po / Cisalpine Gaul joined to Italy | 264 BCE / 49 BCE / 42 BCE | `rm-180` |
+| Praeneste brooch / Lapis Niger stone / first Latin play (Cicero: 514th year of the city) | about the 7th century BCE / second quarter of the 6th century BCE / 240 BCE | `rm-179` |
+| Carthage: traditional founding / oldest excavated levels / destroyed | 814 – 813 BCE (Timaeus' count, as later authors report it; Velleius' "65 years before Rome") / c. 800 – 750 BCE, perhaps reaching into the 9th century (the 2020 Byrsa sequence; the radiocarbon dates on bones from mixed deposits are disputed) / 146 BCE | `rm-181`, `rm-763` |
+| the Carthaginian empire: dominant / Sicily lost / Spain won, then lost / ended | c. 550 BCE / 241 BCE / from 237 BCE, by 201 BCE / 146 BCE (no "c. 585 BCE, after Tyre fell": Tyre stood a 13-year siege, Josephus, Against Apion 1.21) | `rm-182` |
 | the Carthaginian constitution: Aristotle's Politics (Gsell) / Hannibal's reform | c. 335 BCE / 196 BCE (a modern summary of Livy) | `rm-183` |
-| the Carthaginian navy: the First Punic War / the fleet limited | 264 – 241 BCE / 201 BCE | `rm-184` |
+| the Carthaginian navy: off Corsica (Alalia) / the First Punic War / the fleet limited | c. 535 BCE / 264 – 241 BCE / 201 BCE; the war harbour's date is disputed | `rm-184` |
 | the Roman–Carthaginian treaties: the first / Diodorus's and Livy's / renewals | 509 BCE (Varro's reckoning of Polybius's "first consuls") / 348 BCE / 306 BCE and 279 BCE (Livy) | `rm-185` |
 | the First Punic War | 264 – 241 BCE | `rm-186`, `wh-345` |
 | the Mamertines: Agathocles died / Rhegium retaken / the consul crosses | 289 BCE / 271 or 270 BCE (the marginal date in Shuckburgh; Smith) / 264 BCE; the Longanus 268 BCE (Frank) or 265 BCE (Giannelli; Livius.org) | `rm-187`, `rm-189` |
@@ -1176,15 +1178,15 @@ rm-170: 338; 225; 90; 700
 rm-173: 220; 27
 rm-174: 187
 rm-175: 312; 250
-rm-176: 753; 167; 19
+rm-176: 752; 167; 19
 rm-177: 396; 392; 146; 75
-rm-178: 338; 1905
+rm-178: 338; 90; 1905
 rm-179: 240; 1962
-rm-180: 264
+rm-180: 264; 42
 rm-181: 814; 813; 146
-rm-182: 585; 550; 241; 146
+rm-182: 550; 241; 237; 201; 146
 rm-183: 335; 196
-rm-184: 264; 241; 201
+rm-184: 264; 241; 201; 500
 rm-185: 509; 348; 306; 279
 rm-186: 264; 241
 rm-187: 289; 268; 265; 264
