@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2089", released: "2026-12-22T11:52Z" };
+window.FOLIO_VERSION = { v: "1.2090", released: "2026-12-22T11:59Z" };
 
 window.CHANGELOG = [
   {
@@ -43,7 +43,13 @@ window.CHANGELOG = [
     t: "Rome, Greece, Egypt, US, China and World History cards rechecked",
     items: [
       "Rechecked 2,100 cards in <b>Ancient Rome</b>, <b>Greece</b>, <b>Egypt</b>, <b>United States</b>, <b>China</b> and <b>World History</b> against their sources, correcting errors and rewriting backgrounds and captions.",
-      "Added or replaced 392 pictures on <b>Ancient Egypt</b>, <b>United States</b>, <b>World History</b> and <b>China</b> cards."
+      "Added or replaced 392 pictures on <b>Ancient Egypt</b>, <b>United States</b>, <b>World History</b> and <b>China</b> cards.",
+      "Fixed the <b>Atlas</b> in dark themes: countries take their dark grey from the start, and rivers stand out clearly from the land.",
+      "Put back some missing glossary links on <b>Ancient Greece</b> and <b>Ancient Rome</b> cards, and added Wikipedia links to 27 <b>Japan</b> cards.",
+      "More measurements convert to your units, including US gallons, short tons and bushels per hectare.",
+      "Undo no longer takes back two cards at once on a slow device.",
+      "Longer table headings on cards are no longer cut off mid-word.",
+      "The site tour's daily-games step no longer runs off the bottom of a phone screen, and High contrast darkens the answer's label."
     ]
   },
   {

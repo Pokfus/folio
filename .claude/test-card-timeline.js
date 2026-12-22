@@ -51,7 +51,8 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       }
       const after = (a, b) => !!(a && b) && !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_PRECEDING);   // a comes after b
       const loc = document.querySelector(".card-loc"), kin = document.querySelector(".kin"), lt = document.querySelector(".leadsto");
-      return { laid: ol.classList.contains("laid"), items, overlaps, axis: !!ol.querySelector(".tl-axis"), spine: !!ol.querySelector(".tl-spine"),
+      return { fs: parseFloat(getComputedStyle(document.body).getPropertyValue("--fs")) || 1,   // Large (1.14) is the default text size now, so a height is read at the Medium scale (2026-12-22)
+        laid: ol.classList.contains("laid"), items, overlaps, axis: !!ol.querySelector(".tl-axis"), spine: !!ol.querySelector(".tl-spine"),
         order: { hasLoc: !!loc, prev: (tl.previousElementSibling || {}).className || "", prev2: ((tl.previousElementSibling || {}).previousElementSibling || {}).className || "", aboveLoc: !loc || after(loc, tl), belowLoc: !loc || after(tl, loc), locPrev: !loc || tl.previousElementSibling === loc, aboveLeads: !lt || after(lt, tl), aboveKin: !kin || after(kin, tl) },
         terms: [...ol.querySelectorAll("[data-tlterm]")].map((b) => b.dataset.tlterm),
         ticks: [...ol.querySelectorAll(".tl-tick-l, .tl-ytick")].map((t) => t.textContent), height: ol.getBoundingClientRect().height,
@@ -79,7 +80,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     const rev = v.items.find((i) => i.id === "ww2-003"), arm = v.items.find((i) => i.id === "ww2-031");
     check("...the Paris Peace Conference is a period: a bar wider than it is tall", rev && rev.period && rev.mark.w > 20 && rev.mark.h <= 8, rev && JSON.stringify(rev.mark));
     check("...the racial equality proposal is an event: a dash taller than it is wide", arm && !arm.period && arm.mark.w <= 3 && arm.mark.h >= 12, arm && JSON.stringify(arm.mark));
-    check("...the date stands behind the name on one line", v.items.every((i) => i.box.h < 24) && /28 June 1919/.test(v.items[3].when), v.items[3].when);
+    check("...the date stands behind the name on one line", v.items.every((i) => i.box.h / v.fs < 24) && /28 June 1919/.test(v.items[3].when), v.items[3].when);
     check("...no two names overlap", v.overlaps === 0, String(v.overlaps));
     check("...the axis has year ticks across the seven", v.ticks.some((t) => /^\d{4}$/.test(t)), v.ticks.join(", "));
     check("...and nothing runs past the box", v.wider);
@@ -131,7 +132,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...switching it off hides the date boxes", sw.off.atHidden);
     check("...a period shows both boxes and marks a date that does not parse", sw.bad.toShown && sw.bad.invalid === "true", JSON.stringify(sw.bad));
     check("...and clears the mark once it does", sw.good.invalid === "false", JSON.stringify(sw.good));
-    await ad.goto(base + "#card/" + (sw.before.id || "ww2-004"), { waitUntil: "load" }); await ad.reload({ waitUntil: "load" }); await ad.waitForTimeout(600);
+    await ad.goto(base + "#card/" + (sw.before.id || "ww2-004"), { waitUntil: "load" }); await ad.reload({ waitUntil: "load" }); await ad.waitForSelector(".tl .tl-it.self", { state: "attached", timeout: 60000 }).catch(() => {});   // the section is drawn once the card's lazy half is in
     const onCard = await ad.evaluate(() => { const li = document.querySelector(".tl .tl-it.self"); return li ? { period: li.classList.contains("period"), when: li.querySelector(".tl-w").textContent } : null; });
     check("...and the card page draws the edited period, from the stored delta", !!onCard && onCard.period && /28 June 1919 – 10 January 1920/.test(onCard.when), JSON.stringify(onCard));
     await ad.evaluate(() => { try { Object.keys(localStorage).filter((k) => /admin/i.test(k)).forEach((k) => localStorage.removeItem(k)); } catch (e) {} });   // leave no delta behind for the next suite

@@ -20,7 +20,7 @@
 
    WHAT IT PROVES (the daily quote on a FIXED CLOCK, the pool reduced to the quotations under test through the overlay `ADMIN_EDITS.quotes`):
      A  (static) the templates above, and that no per-quote branch is left
-     B  a BRITISH and an AMERICAN reader: King's and Du Bois's "color" is printed as stored, over two consecutive days
+     B  a BRITISH and an AMERICAN reader: King's and Du Bois's "color" (fixtures) is printed as stored, over two consecutive days
      C  one synthetic line ("The color of 10 km (6 miles) and a labour of honor."), with an `o` and without one, for both readers: the quotation reaches both exactly as stored, while a Folio-authored sentence
         with the same words beside it IS converted (British: bracket dropped; American: "labor", "6 miles")
      D  the shipped Confucius (Legge: "labour lost") and Bacon reach a British AND an American reader exactly as stored
@@ -48,9 +48,11 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const errors = [];
 const APP = fs.readFileSync(path.join(ROOT, "app.js")).toString("utf8");
 
-/* the quotations: King's and Du Bois's, as stored in quotes.js */
+/* the quotations: King's and Du Bois's, both printing "color". FIXTURES since 2026-12-22: the owner retired both from Who said it? (b1d7a7eb, 2026-11-28),
+   and no shipped quotation carries the word now, so the two are kept here word for word as quotes.js had them; they reach the page through the overlay, as before. */
 const QG = (() => { const w = {}; new Function("window", fs.readFileSync(path.join(ROOT, "quotes.js"), "utf8"))(w); return w.QUOTEGAME; })();
-const KING = QG.find((x) => /judged by the color of their skin/.test(x.q)), DUBOIS = QG.find((x) => /problem of the color line/.test(x.q));
+const KING = { q: "I have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin but by the content of their character.", who: "Martin Luther King Jr." };
+const DUBOIS = { q: "The problem of the twentieth century is the problem of the color line.", who: "W. E. B. Du Bois" };
 /* the daily pool's shipped keys (the English text of each quote), read out of app.js */
 const SHIPPED = (() => { const i = APP.indexOf("const SHIPPED_QUOTES = ["), j = APP.indexOf("\n  ];", i); return new Function("return " + APP.slice(APP.indexOf("[", i), j + 4))(); })();
 
@@ -62,8 +64,8 @@ const SHIPPED = (() => { const i = APP.indexOf("const SHIPPED_QUOTES = ["), j = 
   check("Who said it?'s round and its results are `.verbatim` (as since October)", /<blockquote class="ws-quote verbatim">/.test(APP) && /<p class="tf-sum-q verbatim">/.test(APP));
   check("both of the admin's quotation lists (Who said it?, the daily pool) are `.verbatim`, with no per-quote branch", (APP.match(/<span class="q-text verbatim">/g) || []).length === 2 && !/<span class="q-text' \+ \(q\.o/.test(APP));
   check("the admin's daily-quote form says the quote is shown exactly as typed, in the translator's spelling", /Shown exactly as typed, in the translator.s spelling/.test(APP));
-  check("the units pass skips `.verbatim` (unitSkip) and so does the spelling pass (spellSkip)", /function unitSkip[\s\S]{0,400}\.notranslate, \.verbatim/.test(APP) && /spellSkip[\s\S]{0,2600}closest\("\.verbatim"\)/.test(APP));
-  check("the two quotations are in quotes.js and the daily pool has none with 'color'", !!KING && !!DUBOIS && !SHIPPED.some((q) => /\bcolou?r/i.test(q.t)), `${SHIPPED.length} shipped daily quotes`);
+  check("the units pass skips `.verbatim` (unitSkip) and so does the spelling pass (spellSkip)", /function unitSkip[\s\S]{0,400}\.notranslate, \.verbatim/.test(APP) && /spellSkip[\s\S]{0,2600}closest\("\.verbatim(?:, \.keep-name)?"\)/.test(APP));
+  check("quotes.js still loads its pool, and the shipped daily pool has no 'color' of its own to stand in for the two fixtures", QG.length > 100 && !SHIPPED.some((q) => /\bcolou?r/i.test(q.t)), `${SHIPPED.length} shipped daily quotes`);
 
   const browser = await chromium.launch(LAUNCH);
   await new Promise((r) => server.listen(PORT, r));
@@ -167,7 +169,10 @@ const SHIPPED = (() => { const i = APP.indexOf("const SHIPPED_QUOTES = ["), j = 
     const { ctx, page } = await newPage(`localStorage.setItem("folio_tour_v1","1"); localStorage.setItem("folio_v1", JSON.stringify({ active: ["cotd:added"], cotd: ["wh-399"], cards: {}, settings: ${JSON.stringify(settings)} }));`);
     await page.route("**/data-extra/wh.js", async (route) => {
       const r = await route.fetch(); let body = await r.text();
-      body = body.replace("Learning without thought is labour lost; thought without", "Learning without thought is " + expect.quote.replace("; thought without learning is perilous", "; thought without"));
+      /* wh-399 quotes Analects 15.23 since the World History refinement (it quoted 2.15, "labour lost"); the probe goes in front of its own words (2026-12-22) */
+      const AT = "What you do not want done to yourself, do not do to others.";
+      check(`${who}: wh-399 still quotes the passage the probe is written into`, body.includes(AT));
+      body = body.replace(AT, "Learning without thought is " + expect.quote + ". " + AT);
       await route.fulfill({ response: r, body });
     });
     await page.goto(`http://127.0.0.1:${PORT}/#home`, { waitUntil: "load" }); await page.reload({ waitUntil: "load" });

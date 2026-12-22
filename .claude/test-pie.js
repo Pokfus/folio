@@ -52,6 +52,8 @@ function serve() {
   const answers = (page) => page.evaluate(() => document.querySelector("#pieChart").closest(".pie-game").parentElement._pieApi.answers());
   const read = (page) => page.evaluate(() => ({ val: document.querySelector("#pieRead").textContent, aria: document.querySelector("#pieChart").getAttribute("aria-valuenow"), round: document.querySelector(".page-head h1").textContent.replace(/\s+/g, " ").trim() }));
   async function pointAt(page, pct, rFrac) {
+    // the disc must have stopped moving (a late font shifts it a few pixels, and the press then read 26 %): the same box over three looks
+    await page.evaluate(async () => { await document.fonts.ready; let last = "", same = 0; for (let i = 0; i < 60 && same < 3; i++) { await new Promise((r) => setTimeout(r, 50)); const r = document.querySelector("#pieChart").getBoundingClientRect(), k = [r.left, r.top, r.width].join(); same = k === last ? same + 1 : 0; last = k; } });
     const b = await page.evaluate(() => { const r = document.querySelector("#pieChart").getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, r: r.width / 2 }; });
     const a = (pct / 100) * Math.PI * 2, rr = b.r * (rFrac || 0.6);
     return { x: b.x + rr * Math.sin(a), y: b.y - rr * Math.cos(a) };
