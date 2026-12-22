@@ -584,81 +584,131 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
-Filled batch by batch from `cnh-301` (B31 on). **The protected lines** of the fourth hundred's individuals
-(`cnh-302`, `309`, `312`, `316`–`322`, `327`, `333`, `341`, `344`, `349`, `354`, `356`, `357`, `371`, `373`, `375`, `377`,
-`382`, `383`, `388`, `391`–`394`, `396`) are pinned below to their lines as they stood on main on 2026-11-13 (the years
-only; ages, days and months left out), and are not rows of this table.
+Filled batch by batch from `cnh-301` (B31 on), and rebuilt card by card in the combined audit of December 2026
+(`docs/full-audits/cnh-301-400.md`). **No line of this hundred is protected any more**: the individuals' cards are pinned
+below like the others, to the years that a source opened for the audit prints.
 
 | event | the collection says | source |
 |---|---|---|
-| the Disaster of Yongjia: Luoyang fell / Emperor Huai killed | 13 July 311 CE / 313 CE | de Crespigny; Theobald (`cnh-301`) |
-| the Sixteen Kingdoms | 304 – 439 CE | Theobald; Holcombe (`cnh-303`) |
-| the states of the Five Barbarians founded | 304 – 439 CE | Theobald (`cnh-304`) |
-| Han-Zhao: founded / imperial title / renamed Zhao / ended | 304 CE / 308 CE / 319 CE / 329 CE | `cnh-305` |
-| the Later Zhao (Theobald's table / his heading) / imperial title | 319 – 351 CE / 319 – 350 CE / 330 CE | `cnh-306` |
-| the Former Yan: founded / imperial title / conquered | 337 CE / 352 CE / 370 CE | `cnh-307` |
-| the Former Qin: founded / Fei River / ended | 351 CE / 383 CE / 394 CE | `cnh-308` |
-| the Battle of Fei River | 383 CE | the *Jinshu* (`cnh-310`) |
-| the lodged commanderies: in use / the tuduan act / the registers merged | c. 317 – 589 CE / 364 CE / 413 CE | Theobald (`cnh-311`) |
-| the Eastern Jin / Sima Rui takes the throne | 317 – 420 CE / 318 CE | `cnh-313` |
-| Jiankang: Jianye founded / renamed / capital | 212 CE / 313 CE / 317 – 589 CE | the *Jinshu*; Chittick (`cnh-314`) |
-| the Xie: Xie An / Fei River / Xie Lingyun | 320 – 385 CE / 383 CE / 385 – 433 CE | `cnh-315` |
-| the Northern and Southern dynasties (the convention) | 420 – 589 CE | Theobald (`cnh-323`) |
-| the Liu Song / the Yuanjia era | 420 – 479 CE / 424 – 453 CE | Theobald (`cnh-324`) |
-| the Southern Qi / the Yongming era | 479 – 502 CE / 483 – 493 CE | `cnh-325` |
-| the Liang / the Hou Jing rebellion | 502 – 557 CE / 548 – 552 CE | `cnh-326`, `cnh-328` |
-| the Hou Jing rebellion: Jiankang fell / the Han title | 549 CE / 551 CE | Giles; Theobald (`cnh-328`) |
-| the Chen / its founder's death | 557 – 589 CE / 559 CE | `cnh-329` |
-| the Northern Wei / the north united | 386 – 534 CE / 439 CE | `cnh-330` |
-| the Tuoba: the new seat at Shengle (the *Wei shu*'s count) / the Northern Wei house / the Gaxian inscription / renamed Yuan | 258 CE / 386 – 534 CE / 443 CE / 496 CE | Holmgren; Theobald (`cnh-331`) |
-| the equal-field system decreed / abandoned | 485 CE / 780 CE | `cnh-332` |
-| Pingcheng the capital | 398 – 494 CE | the *Wei shu* (`cnh-334`) |
-| the Yungang caves carved | c. 460 – 524 CE | `cnh-335` |
-| Longmen: begun / the imperial caves | c. 494 CE / 500 – 523 CE | Chavannes; the Nelson-Atkins (`cnh-336`) |
-| the Six Garrisons revolt | 523 – 529 CE | `cnh-337` |
-| the Eastern Wei | 534 – 550 CE | `cnh-338` |
-| the Northern Zhou / the conquest of the Qi | 557 – 581 CE / 577 CE | `cnh-339` |
-| the fubing: the six armies / hired guards | 542 CE / 722 CE | `cnh-340` |
-| the Wen Xuan compiled / Li Shan's commentary | c. 520 – 531 CE / 658 CE | `cnh-342` |
-| the Sui / reunification | 581 – 618 CE / 589 CE | `cnh-343` |
-| the Sui conquest of Chen / Jiankang taken | 588 – 589 CE / 589 CE | `cnh-345` |
-| the Kaihuang Code issued | 581 CE | `cnh-346` |
-| the Three Departments set up / recast | 581 CE / 607 CE | `cnh-347` |
-| the jinshi founded (Giles) / the examinations ended | 606 CE / 1905 | `cnh-348` |
-| the Grand Canal: the first cut / the main works / the northern rebuild (Theobald) / World Heritage | 587 CE / 605 – 610 CE / 1283 – 1291 / 2014 | `cnh-350` |
-| the Goguryeo–Sui War / the great invasion | 598 – 614 CE / 612 CE | `cnh-351` |
-| the Sui walls: the Lingwu wall / the great levy / the further levy | 585 CE / 607 CE / 608 CE | Mailla; the *Sui shu* (`cnh-352`) |
-| the Wagang army | 617 – 618 CE | `cnh-353` |
-| the Tang / the Wu Zhou interruption | 618 – 907 CE / 690 – 705 CE | `cnh-355` |
-| the Xuanwu Gate ambush / the abdication | 2 July 626 CE / 4 September 626 CE | Cordier (`cnh-358`) |
-| the Zhenguan era | 627 – 649 CE | `cnh-359` |
-| the Tang Code: revision ordered / revised / commentary | 627 CE / 651 CE / 653 CE | `cnh-360` |
-| koufentian: fixed / restated / abandoned | 624 CE / 737 CE / 780 CE | Chen; Ikeda (`cnh-361`) |
-| zuyongdiao fixed / replaced | 624 CE / 780 CE | `cnh-362` |
-| the mingjing: tiejing added / law added / abolished | 680 CE / 786 CE / 1071 | Wong; Theobald (`cnh-364`) |
-| the Battle of Yinshan | 630 CE | `cnh-365` |
-| the Anxi Protectorate: founded / seat moved / retaken / lost | 640 CE / 658 CE / 692 CE / c. 787 – 791 CE | Stein; Chavannes (`cnh-366`) |
-| Chang'an (Daxing): founded / capital / renamed Xi'an | 582 CE / 583 – 904 CE / 1369 | `cnh-367` |
-| the West Market: planned / abandoned / the dig report | 582 CE / 904 CE / 1961 | `cnh-368` |
-| the sabao tombs of An Jia and Shi Jun | 579 – 580 CE | `cnh-369` |
-| the Sogdian Whirl dancers sent as tribute (Mair) | 718 – 729 CE | `cnh-370` |
-| the Wu Zhou proclaimed / ended | 690 CE / 705 CE | `cnh-372` |
-| the Kaiyuan era | 713 – 741 CE | `cnh-374` |
-| the Battle of Talas | 751 CE | `cnh-376` |
-| the An Lushan Rebellion | 755 – 763 CE | `cnh-378` |
-| the Hebei provinces: settled / the war over succession / submitted | 763 CE / 781 – 785 CE / 819 CE | O'Byrne; Theobald (`cnh-379`) |
-| the jiedushi: first appointed / also dated (Sima Guang) / curbed by the Song | 711 CE / 710 CE / 965 CE | `cnh-380` |
-| the two-tax system introduced / superseded by the single whip | 780 CE / 1581 | `cnh-381` |
-| the Tibetan Empire / Wencheng sent / Chang'an taken / the sworn treaty | c. 618 – 842 CE / 641 CE / 763 CE / 821 – 822 CE | `cnh-384` |
-| the Uyghur Khaganate: founded / the capitals retaken / fell | 744 CE / 757 CE / 840 CE | `cnh-385` |
-| Nanzhao: traditional founding / recognised / beat the Tang / fell | 649 CE / 738 CE / 751 CE / 902 CE | `cnh-386` |
-| the Famen relic in the capital / the last procession / the crypt sealed | 819 CE / 873 CE / 874 CE | `cnh-387` |
-| the Huichang persecution: the decree / eased | 845 CE / 846 CE | `cnh-389` |
-| the Huang Chao rebellion / Chang'an held | 875 – 884 CE / 881 – 883 CE | `cnh-395` |
-| the Five Dynasties / the Ten Kingdoms | 907 – 960 CE / 902 – 979 CE | `cnh-397` |
-| the Later Liang / its founder killed | 907 – 923 CE / 912 CE | `cnh-398` |
-| the Later Tang / its founder killed | 923 – 936 CE / 926 CE | `cnh-399` |
-| the Sixteen Prefectures promised / handed over | 936 CE / 938 CE | the *Liao shi*; Theobald (`cnh-400`) |
+| the Disaster of Yongjia: Luoyang fell / Emperor Huai killed | 13 July 311 CE / 313 CE | de Crespigny 1991, 160; the *Jinshu* 5; Theobald (`cnh-301`) |
+| Emperor Min of Jin: born / reigned / surrendered / killed | 300 CE / 313 – 316 CE / December 316 / February 318 (often 317) | de Crespigny 1991, 160; Holmgren 1982, 87; the *Jinshu* 5 (`cnh-302`) |
+| the Sixteen Kingdoms / the Battle of Fei River / the north reunited | 304 – 439 CE / 383 CE / 439 CE | Cheng 2018, 1; Theobald; Holcombe 2019 (`cnh-303`) |
+| the Five Barbarians: removal urged / states founded | 280 and 299 CE / 304 – 439 CE | de Crespigny 1991, 159; Theobald (`cnh-304`) |
+| Han-Zhao: founded / imperial title / renamed Zhao / ended | 304 CE / 308 CE / 319 CE / 329 CE | Theobald; Xiao et al. 2025, 15–21; de Crespigny 1991, 159–60 (`cnh-305`) |
+| Wang Xizhi | c. 303–361, or 307–365 (321–379 only in 19th-century works); Orchid Pavilion 353; left office 355 | Shin 2025, 95; Ng 2013, 2; Nylan and Hahn 2022, 89n6 (`cnh-319`) |
+| Tao Yuanming | 365 (usual; 352 also argued)–427; magistrate of Pengze, left in the 11th month of 405 (December) | Chen 2014, 36, 40, 111; Tähtinen 2023 (`cnh-320`) |
+| Gu Kaizhi’s dates | often given as c. 344–406 CE; others 345–406, 345–407, 345–411; the Jinshu gives only age 62 | Łakomska 107; Zhong; Hu 168; Zürcher 132 (`cnh-321`) |
+| the Chen: founded / its founder's death / fell | 16 November 557 CE / 559 CE / 589 CE | Strange 2008, 207; Theobald; the *Chen shu* 6 (`cnh-329`) |
+| the Northern Wei: founded / the emperor's title / the north united / the capital moved / split | 386 CE / 24 January 399 CE / 439 CE / 493 – 495 CE / 534 CE | Liu 2018, 37–40, 61; Theobald (`cnh-330`) |
+| The Tuoba: names, shrine and surname | first in dated Chinese records 275; Prince of Dai 315; Dai conquered 376; state revived 386; Gaxian shrine 443 (inscription found 1980); surname Yuan 496 | Theobald, “Tuoba”; Liu 2018, 32–40; Tseng 2012, 237–40 (`cnh-331`) |
+| Equal-field system | decreed 485; three heads and tax per couple 486; imposed at Turfan after 640; given up with the two-tax reform of 780 | Theobald, “juntianzhi”; Wei shu 110; Hansen and Rong 2013, 283, 286 (`cnh-332`) |
+| Emperor Xiaowen | born 467; reigned 471–499; regent Feng died 490; decided on Luoyang 493, court settled there 495; surname Yuan 496; crown prince deposed early 497; died 499 | Wei shu 7; Liu 2018, 40, 58–61; Theobald, “Northern Wei Dynasty” (`cnh-333`) |
+| Pingcheng | southern capital of Dai 313; Northern Wei capital 398–494; outer city planned 406; Bright Hall ordered 486; site = Datong | Tseng 2012, 45, 59–60; Liu 2018, 57–61; Wei shu 2; Holmgren 1982, 63 (`cnh-334`) |
+| Yungang Grottoes | ban on Buddhism 446–452; Tanyao's five caves from about 460; court left 494; carving to about 524; World Heritage 2001 | Knauer 1983; Zhang et al. 2026; UNESCO 1039; Wei shu 114 (`cnh-335`) |
+| the Longmen Grottoes: begun / the Binyang caves / the great Buddha finished | c. 493 – 494 CE / 500 – 523 CE / 675 or 676 CE | ICOMOS 2000, 66–67; Zhang 2025; the Weishu 114; Tseng 2012, 236 (`cnh-336`) |
+| the Six Garrisons: the revolt / the garrisons made provinces | 523 – 529 CE (the Woye rising 524 in the Weishu) / 524 CE | Theobald; the Weishu 9 (`cnh-337`) |
+| the Eastern Wei: ruled / Gao Huan died / Northern Qi founded | 534 – 550 CE / 547 CE / 550 CE | Theobald; the Weishu 12 (`cnh-338`) |
+| the Northern Zhou: ruled / Emperor Wu / the ban on Buddhism and Daoism / the Qi conquered | 557 – 581 CE / 560 – 578 CE / 574 CE / 577 CE | Theobald; Palumbo 2017, 142–43; the Zhoushu 6 (`cnh-339`) |
+| the fubing: the six armies / soldiers' families put on farmers' registers / paid guards proposed | 542 CE / 590 CE / 722 CE | Theobald; Graff 2017, 244–47 (`cnh-340`) |
+| Shen Yue: born / <i>Book of Song</i> ordered / presented / died | 441 / 487 / early 488 (Yongming 6, second month) / 513 CE | Wu 2022, 11; Liu 2018, 105; Songshu 100; Liangshu 13 (`cnh-341`) |
+| <i>Wen Xuan</i>: compiled / Li Shan’s commentary | c. 520 – 531 CE, probably the middle 520s / 658 CE | LoC; Jeong 2019, 1; Cheang 2014, 317–21; Theobald (`cnh-342`) |
+| Sui dynasty: ruled / reunited China / history completed | 581 – 618 CE / 589 CE / 636 CE | McGeary; Theobald; Wright 1979 (`cnh-343`) |
+| Emperor Wen of Sui: born / reigned / Chen conquered | 541 (at Tongzhou, not Chang’an) / 581 – 604 CE / 589 CE | Wei 2023, 164; Theobald; Suishu 2 (`cnh-344`) |
+| the Sui conquest of Chen / Later Liang taken / Jiankang taken and levelled | 588 – 589 CE / 587 CE / 589 CE | Suishu 2; McGeary; Holcombe 2017; Theobald (`cnh-345`) |
+| the Kaihuang Code issued | 581 CE | Sui shu 1, 25; Johnson 24 (`cnh-346`) |
+| the Kaihuang Code revised to 500 articles | 583 CE (third year of Kaihuang; month not given) | Sui shu 25 (`cnh-346`) |
+| the Sui central departments set up | from 581 CE | Sui shu 28 (`cnh-347`) |
+| ministries divided between two vice directors; revenue ministry renamed | 583 CE | Sui shu 28; Enomoto 7 (`cnh-347`) |
+| the jinshi examination introduced | 605–607 CE, disputed; some date the system from 622 | Wang and Yang sec. 2.2.4 (`cnh-348`) |
+| the examinations abolished | 1905 | Theobald; O’Sullivan and Cheng (`cnh-348`) |
+| the mingjing abolished | 1071 | Theobald, examination (`cnh-348`) |
+| Emperor Yang born / reigned / killed | 569 / 604–618 / 618 CE | Xiong 9; Yang 3; Sui shu 4 (`cnh-349`) |
+| Yang Guang made heir | 600 CE, eleventh month (Xiong 25), so probably December | Xiong 25 (`cnh-349`) |
+| Emperor Yang leaves for Jiangdu | 616 CE | Sui shu 4 (`cnh-349`) |
+| his tomb found at Yangzhou | March 2013 | Li et al. (`cnh-349`) |
+| the Han Canal dug | 486 BCE | Theobald, yunhe (`cnh-350`) |
+| the Shanyang Canal | 587 CE | Theobald, yunhe (`cnh-350`) |
+| the Tongji, Yongji and Jiangnan canals | 605 / 608 / by 610 CE | Sui shu 3; Lee (`cnh-350`) |
+| the Yuan route Beijing–Hangzhou | 1283–1293 (Tonghui Canal 1291) | Huang et al.; Theobald (`cnh-350`) |
+| World Heritage | 2014 | UNESCO (`cnh-350`) |
+| the Goguryeo–Sui War: the four invasions / the Salsu rout | 598, 612, 613 and 614 CE / 612 CE; 305,000 sent and 2,700 returned are the Suishu’s figures | Yang 2023, 5; Xiong 2006, 21; the Suishu 4, 61 (`cnh-351`) |
+| the Sui walls: first work / repairs / the great levy / the later levy | 581 CE / 586 and 587 CE / 607 CE / 608 CE (585 for Cui Zhongfang’s wall is not in the Suishu) | the Suishu 1, 3, 60; McGeary 2022 (`cnh-352`) |
+| the Wagang army: the Xingluo granary taken / routed by Wang Shichong | spring 617 CE / 9th month of 618 CE; Li Mi killed soon after (his dates given as 582–619) | the Jiu Tangshu 53; Yang 2023, 7 (`cnh-353`) |
+| Yuwen Huaji: the Jiangdu coup / emperor of Xu / killed | April 618 CE / late 618 CE / early 619 CE; no exact day; birth unknown | Yang 2023, 6–7; the Suishu 85 (`cnh-354`) |
+| the Tang dynasty / Zhou interruption / An Lushan rebellion / Huang Chao | 618 – 907 CE / 690 – 705 CE / 755 – 763 CE / 875 – 884 CE | Theobald, tang-event; Yang 2023 (Late Tang), 1–5 (`cnh-355`) |
+| Emperor Gaozu of Tang (Li Yuan) | b. 566; rebelled at Taiyuan 617; r. 618–626; d. 635 | Wechsler, Cambridge History of China 3; Yin 2022, 28 (`cnh-356`) |
+| Emperor Taizong of Tang (Li Shimin) | b. 599 (McMullen; Old Book of Tang) or 600 (Wechsler); r. 626–649; title Celestial Khagan 630; d. 649 | McMullen 2013, 299; Wechsler, Cambridge History of China 3; Yang 2023, 1 (`cnh-357`) |
+| Xuanwu Gate Incident | 626 (4th day of the 6th month, Wude 9); Gaozu abdicates about two months later | Ngo 2024, 16; Luo 2025, 48 (`cnh-358`) |
+| Zhenguan era | 627–649; Eastern Turks destroyed 630; Zhenguan code issued 637 (1st month of Zhenguan 11); Zhenguan zhengyao dated 729 | McMullen 2013, 299, 303; Jiu Tang shu 3 (`cnh-359`) |
+| Tang Code | revision ordered 627; Zhenguan code issued 637 (Old Book) or 639 (Theobald); Yonghui code 651; commentary decreed 652, issued 653; 502 articles in 12 sections | Theobald, Tanglü shuyi; Ho 2015, 146; Jiu Tang shu 50 (`cnh-360`) |
+| Tang land statute | 624, restated 719 and 737; system abandoned 780 | Ikeda 1964, English summary; Theobald juntianzhi (`cnh-361`) |
+| Zuyongdiao rates | 624; replaced 780; in Turfan 640 to 755 | Theobald; Jiu Tang shu 48; Hansen and Rong 2013, 283 (`cnh-362`) |
+| Zhengshitang renamed Secretariat-Chancellery | 723 (Kaiyuan 11), on Zhang Yue's proposal | Tongdian 21; Zizhi tongjian 212 (`cnh-363`) |
+| Hall moved to the Secretariat by Pei Yan | 680s; Tongdian “Yongchun 3, 7th month”, Zizhi tongjian 203 the last month of Hongdao 1 (January 684), Hu Sanxing's note Yongchun 1 (682) | as named (`cnh-363`) |
+| Covered-text test (tiejing) | 680; six right in ten required from 681 | Wong 1979, 28; Tongdian 15 (`cnh-364`) |
+| Mingjing abolished | 1071 | Theobald, mingjing (`cnh-364`) |
+| Battle of Yinshan | 630 (Zhenguan 4, 2nd month); Jieli reached Chang’an in the 3rd month | Zizhi tongjian 193 (`cnh-365`) |
+| Anxi Protectorate | founded 640 near Turpan; at Kucha late 640s to 650 and from 658; to Tibet after 670; retaken 692; envoys 781; Jiu Tang shu fall 787; last news c. 791 CE | Stein 1907, 59–65; Jiu Tang shu 40 (`cnh-366`) |
+| Sui–Tang Chang'an | ordered 582, occupied 583, curfew system, abandoned and dismantled 904, renamed Xi'an 1369 | Xiong 1988, 2, 279–80; Hsueh 2016, 112 (`cnh-367`) |
+| West Market, Chang'an | planned 582, in use until 904; Wang Ya executed there 835 | Xiong 1988, 127, 144–45 (`cnh-368`) |
+| Shi Jun (Wirkak), sabao of Liangzhou | appointed probably 539, died 579, buried 580 CE | Dien 2009, 42–45; Sims-Williams 2021 (`cnh-369`) |
+| An Jia, sabao | died 579 CE | Dien 2009, 44 (`cnh-369`) |
+| Sogdian Whirl dancers at the Tang court | tribute in 718, 719, 727 and 729 CE; tomb painting 745 | Beauchamp 2009, 38–39 (`cnh-370`) |
+| Wu Zetian | born 624 (most scholars; 623 and 625 in other histories); empress 655; emperor 690 – 705; died December 705 | Kong 2025, 68, 328–29 (`cnh-371`) |
+| Wu Zhou dynasty | 690 – 705; Bright Hall completed 688, burnt and rebuilt | Kong 2025, 280, 314; Wang 2024, 1–2 (`cnh-372`) |
+| Emperor Xuanzong | born 685; reigned 712 – 756; died 762 | Beauchamp 2009, 35; Twitchett 1979, 333 (`cnh-373`) |
+| Kaiyuan era | 713 – 741; registers of 726: 7,069,565 households, 41,419,712 people | Jiu Tang shu 8 (`cnh-374`) |
+| Yang Guifei | born 719 (usually given); guifei 745; killed at Mawei 756 | Beauchamp 2009, 35; Cao and Dong 2026, 21 (`cnh-375`) |
+| the Battle of Talas | 751 CE (summer; July by Barthold); 30,000 on the Tang side is the Zizhi tongjian’s figure | Yang 2023, 5; Vieira Pinto 2019, 260; Barthold 1928, 195 (`cnh-376`) |
+| An Lushan: born / rebelled / emperor of Yan / killed | c. 703 CE / December 755 CE / early 756 CE / early 757 CE | Pulleyblank 1989; Theobald; the Jiu Tang shu 200A (`cnh-377`) |
+| the An Lushan Rebellion: fought / Chang’an lost / retaken / the registers of 754 and 764 | 755 – 763 CE / 756 CE / 757 CE / 52,880,488 and over 16.9 million registered people | Theobald; the Zizhi tongjian 217, 223 (`cnh-378`) |
+| the three provinces of Hebei: formed / war with the court / submission | 763 CE / 781 – 785 CE / 819 CE | Theobald; O’Byrne 1982, 154, 267, 270; the Jiu Tang shu 141 (`cnh-379`) |
+| the jiedushi: first regular post / ten frontier commands / best troops taken by the Song | 710 or 711 CE / by 742 CE / 965 CE | O’Byrne 1982, 48, 320–21; Theobald; Graff 2017, 247 (`cnh-380`) |
+| Li Bai: birth, court, death | 701; Hanlin Academy 742–744; ordination 744; death 762 | Chen 2025; Qin 2026; Ha Jin 2019 (`cnh-391`) |
+| Du Fu: birth, court, death | 712; Reminder 757, Huazhou 758; leaves office 759; dies autumn–winter 770 | Hsieh 2025, chronology (`cnh-392`) |
+| Bai Juyi: birth, banishment, death | 772; examination 800; Jiangzhou 815; works in Japan 838; death 846 (Old Book of Tang: 847) | Renditions; Beauchamp 2009; Jiu Tang shu 166 (`cnh-393`) |
+| Han Yu: birth, relic protest, death | 768; jinshi 792; memorial 819; recall 820; death in the 12th month of 824 | Manley 1986 (`cnh-394`) |
+| Huang Chao rebellion | 875–884; Huang leads from 878; Guangzhou 879; Chang’an January 881 to spring 883; death summer 884 | Graff 2017; Chaffee 2018; Theobald 2017; Xiong 1988 (`cnh-395`) |
+| Zhu Wen: born / made governor at Bianzhou / emperor / killed at Luoyang | 852 / 883 / 907 / 912 CE | the <i>Xin Wudai shi</i> 1–2; Lorge 2017 (`cnh-396`) |
+| the eunuchs of Chang’an killed / Emperor Zhaozong moved and murdered | early 903 / 904 CE | the <i>Xin Wudai shi</i> 1; Lorge 2017 (`cnh-396`) |
+| the Five Dynasties / the Song founded / the Northern Han, last of the Ten Kingdoms, falls | 907 – 960 / 960 / 979 CE | Standen; Li, He and Ji 2024 (`cnh-397`) |
+| the Later Liang: founded / Weibo goes over to Jin / Kaifeng taken | 907 / 915 / 923 CE | Theobald; Tsang 1997, 44, 52 (`cnh-398`) |
+| the Later Tang: founded / Former Shu overrun / Li Cunxu killed / Li Siyuan’s reign / overthrown | 923 / 925 / 926 / 926 – 933 / 936 CE | Barenghi 2017, 6–12; Tsang 1997, 52–57 (`cnh-399`) |
+| the Sixteen Prefectures: promised / handed over / two retaken by the Later Zhou / Song attacks fail | 936 / 938 / 959 / 979 and 986 CE | Barenghi 2014, 168; the <i>Liao shi</i> 4; Tsang 1997; Chen 2026 (`cnh-400`) |
+| the two-tax system adopted; first collections above all revenue of the previous year | 780 CE | Theobald, “liangshuifa”; O’Byrne 1982, 256 (`cnh-381`) |
+| Yang Yan: born / chief minister / Liu Yan put to death / banished and ordered to die | 727 CE / 779–781 CE / 780 CE / late 781 CE (10th month) | O’Byrne 1982, 256–57; Old Book of Tang 118 (`cnh-382`) |
+| Liu Yan: born / first salt commissioner / eastern sector / put to death | 715 or 716 CE / 760 CE / 765–779 CE / 780 CE (7th month) | Chien 2004, 8–9; Hino 1963, 26–27; New Book of Tang 149 (`cnh-383`) |
+| Tibetan Empire: conventional span / Chang’an held / treaty oaths / pillar | c. 618–842 CE / 763 CE / 821 and 822 CE / 823 CE | Zou et al. 2024; Li 1956, 4–7 (`cnh-384`) |
+| Uyghur Khaganate: founded / helped retake the capitals / Manichaeism / destroyed | 744 CE / 757 and 762 CE / 762–763 CE / 840 CE | Theobald; Mackerras 2004, 94–97; Gezer 2026, 77 (`cnh-385`) |
+| Nanzhao: united / broke with the Tang / beat the Tang / back to the Tang / held Annan / fell | 738 / 750 / 751 / 794 / 863 – 866 / 902 CE | Theobald; Evans 235; Lu 2025, 666–67 (`cnh-386`) |
+| the Famen relic: returned by the empress / Han Yu’s protest / refound / last procession / crypt sealed / crypt found | 662 / 819 / 871 / 873 / 874 CE / 1987 | Barrett 2001, 16; Humble; Wu 2025; Jiu Tang shu 19A; Tan 2021; Wang 1989, 127 (`cnh-387`) |
+| Xuanzang: born / left / returned / died | c. 602 (also c. 600, 596) / 629 (also 627) / 645 / 664 CE | Keyworth 2020, 259; Chen 2026; Sen 2006, 28–29 (`cnh-388`) |
+| the Huichang persecution: began / Manichaeans struck / height and edict / ended | 842 / 843 / 845 / 846 CE | McRae 2003, 104; Xiong 1988, 241; Jiu Tang shu 18A (`cnh-389`) |
+| regulated verse: Yongming roots / the poets credited | 483 – 493 CE / Shen Quanqi c. 656 – 715 and Song Zhiwen 656 – 712 CE; no year is given for the form itself | Wu 2022, 11, 40 (`cnh-390`) |
+| the Later Zhao: founded / imperial title / capital at Ye / last Shi ruler killed | 319 CE / 330 CE / from 335 CE / 351 CE | Theobald; He 2013, 4; the Jinshu 107 (`cnh-306`) |
+| the Former Yan: kingdom / empire / Luoyang taken / conquered | 337 CE / 352 or 353 CE / 365 CE / 370 CE | Balogh 2021, 149–56; Theobald; Holmgren 1982, 70 (`cnh-307`) |
+| the Former Qin: founded / Fu Jian’s reign / the whole north / Fei River / ended | 351 CE / 357 – 385 CE / from 376 CE / 383 CE / 394 CE | Theobald; Pan 2025, 352; Balogh 2021, 141, 156 (`cnh-308`) |
+| Fu Jian: born / reign / killed | 338 CE / 357 – 385 CE / 385 CE | Liu 2018, 90; Pan 2025, 352; the Jinshu 113–14 (`cnh-309`) |
+| the Battle of Fei River / Fu Jian killed | 383 CE / 385 CE | Theobald; the Jinshu 114 (`cnh-310`) |
+| the lodged commanderies: land reform / white registers ended / migrants | 364 CE / 413 CE / about 900,000 by 479 CE (an estimate) | Theobald (qiaozhou, jin-event); Guo et al. 2025 (`cnh-311`) |
+| Fotudeng reaches Luoyang / dies at Ye | 310 CE / 349 CE (12th month of Yonghe 4, 348); birth unknown | Huijiao, juan 9; Zürcher 2007, 181 (`cnh-312`) |
+| the Eastern Jin / Sima Rui king and emperor / Fei River | 317 – 420 CE / 317 and 318 CE / 383 CE | de Crespigny 1991, 160; Zürcher 2007, 84–86; Jinshu 6 (`cnh-313`) |
+| Jiankang: fortified as Jianye / renamed / capital / levelled | 212 CE / 313 CE / 317 – 589 CE / 589 CE | de Crespigny 2018, 249–50; Liu 2018, 86–87; Suishu 31 (`cnh-314`) |
+| the Xie: Xie An / leading the court / Fei River / Xie Lingyun | 320 – 385 CE / 373 – 385 CE / 383 CE / 385 – 433 CE | Theobald; Zürcher 2007, 86, 112; Wang 2021; Huang 2010 (`cnh-315`) |
+| Wang Dao | 276–339; Sima Rui prince of Jin 317, emperor 318; regent with Yu Liang for Emperor Cheng from 325; no exact day | Theobald, “Wang Dao”; Liu 2018, 42, 86 (`cnh-316`) |
+| Zu Ti | 266–321; south after Luoyang fell, 311; appeal to Sima Rui 313 (Zizhi tongjian's date); died at Yongqiu | Theobald, “Zu Ti”, “Huan Wen”; Strange 2008, 97n88 (`cnh-317`) |
+| Huan Wen | 312–373; inspector of Jingzhou 345; Cheng-Han 346–347; Chang’an 354; Luoyang 356 (lost 365); Fangtou 369; deposed Sima Yi in the 11th month of the Chinese year 371 (January 372) | Theobald, “Huan Wen”; Balogh 2021, 151, 154; Liu 2018, 42 (`cnh-318`) |
+| Liu Yu born | 363 CE at Jingkou; family of Pengcheng | Theobald, Song Wudi; Tian ms 28 (`cnh-322`) |
+| Emperor An and Emperor Gong of Jin killed | early 419; 421 (13 November in Zürcher) | Zürcher 158; Theobald (`cnh-322`) |
+| Start of the Northern and Southern dynasties | south from 420; north from 386 or 439 | Theobald, Beichao and Nanchao; Tian ms 8 (`cnh-323`) |
+| Northern Wei splits | 534 | Theobald, Beichao (`cnh-323`) |
+| Northern Wei army reaches the Yangtze at Guabu | campaign from autumn 450; at Guabu 1 February 451 | Strange 132 (`cnh-324`) |
+| Emperor Wen of the Liu Song murdered | 453 (Theobald’s dynasty page says 454) | Song shu 5 (`cnh-324`) |
+| Tang Yuzhi’s revolt | 486 (4th Yongming year), in Fuyang, Tonglu and Qiantang | Nan Qi shu 3 (`cnh-325`) |
+| First city wall of Jiankang | ordered after New Year’s Day 480 | Tian ms 48–49 (`cnh-325`) |
+| the Liang / its founder's reign | 502 – 557 CE / 502 – 549 CE | Theobald; Liu 2018, 45–46; Strange 2008, 207 (Chen Baxian's accession 16 November 557) (`cnh-326`) |
+| Emperor Wu of Liang | 464 – 549 CE; reigned 502 – 549 CE; bodhisattva vows 519; gave himself to Tongtai Monastery 527, 529, 546 and 547 | Theobald; De Rauw 2008, 151; Cho 2025 (`cnh-327`) |
+| the Hou Jing rebellion: began / Jiankang fell / the Han title / ended | 27 September 548 CE / 24 April 549 CE / the 11th month of 551, about New Year 552 CE / 552 CE | Strange 2008, 207, 256; Theobald; the *Zizhi tongjian*'s day converted (`cnh-328`) |
 
 ## Five Dynasties to the Yuan (the fifth hundred)
 
@@ -741,7 +791,7 @@ Filled batch by batch from `cnh-501` (B51 on). **The protected lines** of the si
 `565`, `569`, `575`, `576`, `578`, `587`–`589`, `593`) are pinned below to their lines as they stood on main on 2026-11-14
 (the years only, both years of an "X, or Y" death; ages, days and months left out), and are not rows of this table.
 Dates already set elsewhere that this hundred must agree with: the Yuan driven north 1368 (`cnh-483`), Khanbaliq taken
-1368 (`cnh-487`), the Grand Canal's northern rebuild 1283 – 1291 (`cnh-350`), the two-tax system superseded by the
+1368 (`cnh-487`), the Grand Canal's northern rebuild 1283 – 1293 (`cnh-350`), the two-tax system superseded by the
 single whip 1581 (`cnh-381`), the examinations ended 1905 (`cnh-348`, `cnh-427`).
 
 | event | the collection says | source |
@@ -1019,7 +1069,7 @@ across several dynasties, and a text is dated by its making or its first attesta
 (the years only; ages, days and months left out), and are not rows of this table. Dates already set elsewhere that this hundred
 must agree with: the Qin unification 221 BCE (`cnh-191`); the supremacy of Confucianism 136 BCE (`cnh-238`) and Dong Zhongshu
 (`cnh-237`); the White Horse Temple's traditional 68 CE (`cnh-267`); the Northern Wei 386 – 534 CE (`cnh-330`); the Grand Canal's
-main works 605 – 610 CE (`cnh-350`); Wu Zetian emperor from 16 October 690 CE (`cnh-371`); Xuanzang's journey 629 – 645 CE
+main works 605 – 610 CE (`cnh-350`); Wu Zetian emperor from 690 CE (`cnh-371`); Xuanzang's journey 629 – 645 CE
 (`cnh-388`); the persecution of 845 CE (`cnh-389`); the Song 960 – 1279 (`cnh-421`); the jiaozi's state issue 1023 (`cnh-436`);
 Zhu Xi 1130 – 1200 and the Neo-Confucian masters 1017 – 1200 (`cnh-459`, `cnh-460`); Matteo Ricci in China 1582 – 1610 (`cnh-527`);
 Wang Yangming (`cnh-528`); the Treaty of Nanking 29 August 1842 (`cnh-562`); the kaizhong 1370 / 1492 (`cnh-718`, `cnh-747`).
@@ -1382,36 +1432,6 @@ cnh-297: 291; 301; 306
 cnh-298: 220; 589; 907
 cnh-299: 240; 249; 420
 cnh-300: 205; 262; 305
-cnh-302: 300; 313; 316; 317
-cnh-309: 337; 357; 385; 383
-cnh-312: 232; 310; 349
-cnh-316: 276; 317; 339
-cnh-317: 266; 313; 321
-cnh-318: 312; 347; 373
-cnh-319: 303; 353; 361
-cnh-320: 365; 405; 427
-cnh-321: 344; 364; 406
-cnh-322: 363; 417; 420; 422
-cnh-327: 464; 502; 549; 527
-cnh-333: 467; 471; 499; 496
-cnh-341: 441; 488; 513
-cnh-344: 541; 581; 604; 589
-cnh-349: 569; 589; 604; 618
-cnh-354: 618; 619
-cnh-356: 566; 617; 618; 626; 635
-cnh-357: 598; 626; 649
-cnh-371: 624; 690; 705
-cnh-373: 685; 712; 756; 713; 762
-cnh-375: 719; 745; 756
-cnh-377: 703; 755; 756; 757
-cnh-382: 727; 779; 781
-cnh-383: 715; 716; 763; 780
-cnh-388: 602; 629; 645; 664
-cnh-391: 701; 742; 762
-cnh-392: 712; 758; 770
-cnh-393: 772; 815; 846
-cnh-394: 768; 819; 824
-cnh-396: 852; 904; 907; 912
 cnh-401: 892; 936; 942
 cnh-403: 921; 954; 959
 cnh-407: 937; 961; 976; 978
@@ -1603,74 +1623,6 @@ cnh-197: 350; 221
 cnh-198: 344; 221; 209
 cnh-199: 221
 cnh-200: 246; 222; 217; 1975
-cnh-301: 311; 313
-cnh-303: 304; 439
-cnh-304: 304; 439
-cnh-305: 304; 308; 319; 329
-cnh-306: 319; 351; 350; 330
-cnh-307: 337; 352; 370
-cnh-308: 351; 383; 394
-cnh-310: 383
-cnh-311: 317; 589; 364; 413
-cnh-313: 317; 420; 318
-cnh-314: 212; 313; 317; 589
-cnh-315: 320; 385; 383; 433
-cnh-323: 420; 589
-cnh-324: 420; 479; 424; 453
-cnh-325: 479; 502; 483; 493
-cnh-326: 502; 557; 548; 552
-cnh-328: 548; 552; 549; 551
-cnh-329: 557; 589; 559
-cnh-330: 386; 534; 439
-cnh-331: 258; 386; 534; 443; 496
-cnh-332: 485; 780
-cnh-334: 398; 494
-cnh-335: 460; 524
-cnh-336: 494; 500; 523
-cnh-337: 523; 529
-cnh-338: 534; 550
-cnh-339: 557; 581; 577
-cnh-340: 542; 722
-cnh-342: 520; 531; 658
-cnh-343: 581; 618; 589
-cnh-345: 588; 589
-cnh-346: 581
-cnh-347: 581; 607
-cnh-348: 606; 1905
-cnh-350: 587; 605; 610; 1283; 1291; 2014
-cnh-351: 598; 614; 612
-cnh-352: 585; 607; 608
-cnh-353: 617; 618
-cnh-355: 618; 907; 690; 705
-cnh-358: 626
-cnh-359: 627; 649
-cnh-360: 627; 651; 653
-cnh-361: 624; 737; 780
-cnh-362: 624; 780
-cnh-364: 680; 786; 1071
-cnh-365: 630
-cnh-366: 640; 658; 692; 787; 791
-cnh-367: 582; 583; 904; 1369
-cnh-368: 582; 904; 1961
-cnh-369: 579; 580
-cnh-370: 718; 729
-cnh-372: 690; 705
-cnh-374: 713; 741
-cnh-376: 751
-cnh-378: 755; 763
-cnh-379: 763; 781; 785; 819
-cnh-380: 711; 710; 965
-cnh-381: 780; 1581
-cnh-384: 618; 842; 641; 763; 821; 822
-cnh-385: 744; 757; 840
-cnh-386: 649; 738; 751; 902
-cnh-387: 819; 873; 874
-cnh-389: 845; 846
-cnh-395: 875; 884; 881; 883
-cnh-397: 907; 960; 902; 979
-cnh-398: 907; 923; 912
-cnh-399: 923; 936; 926
-cnh-400: 936; 938
 cnh-402: 951; 960; 954
 cnh-404: 907; 925
 cnh-405: 907; 978; 902
@@ -2027,4 +1979,103 @@ cnh-896: 690
 cnh-898: 1596; 1603; 1607
 cnh-899: 781; 1623; 1625; 1907
 cnh-900: 1629; 1652; 1839
+cnh-301: 311; 313
+cnh-302: 300; 313; 316; 318
+cnh-303: 304; 439; 383
+cnh-304: 280; 299; 304; 439
+cnh-305: 304; 308; 319; 329
+cnh-319: 303; 361; 307; 365; 353
+cnh-320: 365; 405; 427
+cnh-321: 344; 406
+cnh-329: 557; 589
+cnh-330: 386; 439; 534
+cnh-331: 275; 386; 443; 496
+cnh-332: 485; 486; 780
+cnh-333: 467; 471; 499; 493; 495; 496
+cnh-334: 398; 494; 406
+cnh-335: 460; 524; 2001
+cnh-336: 500; 523
+cnh-337: 524
+cnh-338: 547
+cnh-339: 577
+cnh-340: 542; 722
+cnh-341: 441; 488; 513
+cnh-342: 658
+cnh-343: 589
+cnh-344: 541; 589
+cnh-345: 589
+cnh-346: 581; 583
+cnh-347: 581; 583
+cnh-348: 1905
+cnh-349: 569; 618
+cnh-350: 486
+cnh-351: 598; 612; 614; 618
+cnh-352: 581; 607; 608
+cnh-353: 617; 618
+cnh-354: 618; 619
+cnh-355: 618; 907; 690; 705
+cnh-356: 566; 617; 635
+cnh-357: 630; 649
+cnh-358: 626
+cnh-359: 630; 637; 729
+cnh-360: 627; 651; 653
+cnh-361: 624; 780
+cnh-362: 624; 780
+cnh-363: 723
+cnh-364: 680; 1071
+cnh-365: 630
+cnh-366: 640; 658; 692; 787; 791
+cnh-367: 582; 583; 904; 1369
+cnh-368: 582; 904
+cnh-369: 539; 579
+cnh-370: 745
+cnh-371: 624; 655; 690; 705
+cnh-372: 690; 705
+cnh-373: 685; 712; 756; 713; 741; 762
+cnh-374: 713; 741; 726
+cnh-375: 719; 745; 756
+cnh-376: 751
+cnh-377: 703; 755; 756; 757
+cnh-378: 755; 763; 756; 757
+cnh-379: 763; 781; 785; 819
+cnh-380: 710; 711; 742; 965
+cnh-391: 701; 742; 744; 762
+cnh-392: 712; 757; 758; 770
+cnh-393: 772; 815; 846
+cnh-394: 768; 819; 824
+cnh-395: 875; 879; 881; 883; 884
+cnh-396: 852; 907; 912
+cnh-397: 907; 960; 979
+cnh-398: 907; 912; 923
+cnh-399: 923; 926; 936
+cnh-400: 936; 938; 979; 986
+cnh-381: 780
+cnh-382: 727; 780; 781
+cnh-383: 760; 780
+cnh-384: 618; 763; 842
+cnh-385: 744; 840
+cnh-386: 738; 902
+cnh-387: 873; 874; 1987
+cnh-388: 602; 629; 645; 664
+cnh-389: 842; 845; 846
+cnh-306: 319; 330; 335; 351
+cnh-307: 337; 352; 353; 357; 370
+cnh-308: 351; 357; 385; 376; 394
+cnh-309: 338; 357; 385; 370; 376
+cnh-310: 383; 385
+cnh-311: 364; 413; 479
+cnh-312: 310; 349
+cnh-313: 317; 318; 383; 420
+cnh-314: 212; 313; 317; 589
+cnh-315: 320; 373; 383; 385; 433
+cnh-316: 276; 317; 325; 339
+cnh-317: 266; 313; 321
+cnh-318: 312; 347; 356; 373
+cnh-322: 363; 417; 420; 422
+cnh-323: 420; 439; 534; 589
+cnh-324: 420; 424; 450; 451; 453; 479
+cnh-325: 479; 483; 493; 502
+cnh-326: 502; 557
+cnh-327: 464; 502; 549
+cnh-328: 548; 549; 552
 ```

@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"9e317f0b187a7134","counts":{"terms":1826,"points":1590,"countries":236,"windows":2930,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7d282c95a1a18c46","counts":{"terms":1826,"points":1590,"countries":236,"windows":2927,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -4174,8 +4174,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"9e317f0b187a7134","counts":
 "Siphnian_Treasury":[22.502,38.482,"coord",0,0,0],
 "Sistan":[62,31,"region",0,0,0],
 "Siwa_Oasis":[25.519,29.205,"region",0,0,0],
-"Six_Garrisons":[108.268,41.088,"coord",0,0,0],
-"Six_Garrisons_of_Joseon":[108.268,41.088,"coord",0,0,0],
 "Sixteen_Prefectures":[116.398,39.907,"coord",0,0,0],
 "Skara_Brae":[-3.342,59.049,"site",0,0,0],
 "Skarkos":[25.282,36.732,"site",0,0,0],
@@ -4263,7 +4261,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"9e317f0b187a7134","counts":
 "Suez_Canal":[32.306,31.263,"coord",0,0,0],
 "Sugar_plantations_in_the_Caribbean":[-59.613,13.097,"coord",0,0,0],
 "Sui_dynasty":[111.802,34.361,"polity","pol:sui",612,2.37,93.091,17.751,126.355,41.912],
-"Sui_long_walls":[109.734,38.286,"coord",0,0,0],
 "Suita":[135.517,34.759,"coord",0,0,0],
 "Sula_(Dnieper)":[33.017,49.183,"river",0,0,0],
 "Sulawesi":[120.167,-2.015,"island",0,0,0],
