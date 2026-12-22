@@ -442,20 +442,20 @@ Filled batch by batch, from the source each row names.
 | Justinian I: born / reigned / Vandal War / Gothic War | c. 482 CE / 527 – 565 CE / 533 – 534 CE / 535 – 552 CE | Main; Ristov et al.; the war years from Evans, whose page no longer opens (Dec 2026) (`wh-438`) |
 | Corpus Juris Civilis: compiled / Code (revised) / Digest and Institutes / printed whole under one title | 528 – 534 CE / 529 CE (534) / 533 CE / 1583 | Atzeri; Weber; Hanstein (`wh-439`) |
 | Hagia Sophia: built / dome fell / reconsecrated / mosque | 532 – 537 CE / 7 May 558 CE / 24 December 562 CE / 1453 CE | Mango (Agathias, Theophanes); ASCE; Tarhan et al. (`wh-440`) |
-| Theodora: empress / died (marriage 521 or 522 on one biography) | 527 – 548 CE / 548 CE | Holum; Evans (`wh-441`) |
-| Plague of Justinian: first outbreak / Constantinople / First Pandemic / DNA confirmed | 541 – 544 CE / 542 CE / 541 – 750 CE / 2013 | Keller et al.; Harbeck et al. (`wh-442`) |
+| Theodora: born / married (521 – 522, 523 and 525 are all given) / empress / died | c. 495 CE, one estimate / c. 521 – 525 CE / 527 – 548 CE / 548 CE | Holum; Harvey; Urbaniec (`wh-441`) |
+| Plague of Justinian: first outbreak / Constantinople / First Pandemic / DNA confirmed | 541 – 544 CE / 542 CE / 541 – 750 CE / 2013 | Keller et al.; Harbeck et al. (`wh-442`; some papers end the first wave in 543) |
 | Greek fire: first use (Theophanes's Kallinikos entry; long siege doubted) / second siege / gone by | c. 672 – 678 CE / 717 – 718 CE / 1204 CE | Theophanes; Haldon; Theotokis (`wh-443`) |
 | Byzantine Iconoclasm: first phase / Hieria / second phase / images restored | c. 730 – 787 CE (726 doubted) / 754 CE / 815 – 843 CE / 843 CE | Barber; McMichael (`wh-444`) |
 | East–West Schism: Photian rift / legates' bull / failed unions / bans lifted | 858 – 880 CE / 16 July 1054 CE / 1274 and 1439 CE / 7 December 1965 | Carcione; Whalen; Holy See (`wh-445`; `wh-446` is `undatable`) |
 | Cyril and Methodius: mission begins / Cyril died / Methodius died | 863 CE / 14 February 869 CE / 885 CE | Jakobson; Dostal (`wh-447`) |
-| Kievan Rus': Kyiv the seat / Yaroslav ruled / Mongol sack | c. 880 CE / 1036 – 1054 CE / 1240 CE | Zhdan; Hillerdal (`wh-448`) |
+| Kievan Rus': Kyiv the seat / baptism / Yaroslav ruled / Mongol sack | c. 880 CE / 988 or 989 CE / 1036 – 1054 CE / 1240 CE | Zhdan; Obolensky; Hillerdal (`wh-448`) |
 | First Bulgarian Empire: founded / Boris baptised / Symeon reigned / ends | 681 CE / 864 – 865 CE / 893 – 927 CE / 1018 CE | Antonov; Bury; Marinow (`wh-449`) |
-| Battle of Manzikert | 26 August 1071 CE | Shliakhtin; Lau (`wh-450`) |
-| Sack of Constantinople: first entered / stormed / Latin Empire | July 1203 / 12 April 1204 / 1204 – 1261 CE | Villehardouin; Bell; Barabanov (`wh-451`) |
+| Battle of Manzikert | 26 August 1071 CE | Shliakhtin; Theotokis (`wh-450`) |
+| Sack of Constantinople: first entered / stormed / Latin Empire | July 1203 / 12 – 13 April 1204 / 1204 – 1261 CE | Villehardouin; Harris; Barabanov (`wh-451`) |
 | Fall of Constantinople: siege began / city taken | early April (4 or 5) 1453 / 29 May 1453 CE | Sphrantzes; Barbaro (`wh-452`) |
-| Christianisation of Armenia: conversion (tradition 301; Toumanoff and Young 314) / alphabet | c. 301 – 314 CE / c. 405 CE | Young; Thomson; Toumanoff (`wh-453`) |
+| Christianisation of Armenia: conversion (tradition 301; Toumanoff and most 314; Hakobyan 2026 has the king in 311) / alphabet | c. 301 – 314 CE / c. 405 CE | Thomson; Toumanoff; Garsoïan; Hakobyan (`wh-453`) |
 | Kingdom of Georgia: united / at its height / divided / eastern kingdom annexed | 1008 / 1089 – 1213 / 1490 / 1801 CE | Toumanoff; Rayfield; Morkva (`wh-454`) |
-| Ethiopian Orthodox Church: Ezana reigns / own patriarch | c. 330 – 360 CE / 1959 | Butts; Ghali (`wh-455`) |
+| Ethiopian Orthodox Church: king converts / own patriarch | c. 340 CE / 1959 | Phillipson; Butts; Erlich (`wh-455`) |
 | Pre-Islamic Arabia: Saba attested / Himyar leads / Abraha's raid | c. 800 BCE – 275 CE / c. 350 – 570 CE / 552 CE | Schiettecatte; Robin; Hatke (`wh-456`) |
 | Muhammad: lived (birth by later reckoning) / revelation begins / Hijra | c. 570 – 632 CE / from c. 610 CE / 622 CE | Watt; Lindstedt; Donner (`wh-457`) |
 | Hijra: emigration / era begins (calendar introduced AH 16, 17 or 18) | 622 CE / 16 July 622 CE | Watt; Donner; al-Tabari (`wh-458`) |
@@ -1339,20 +1339,20 @@ wh-437: 700; 600; 330; 1204; 1453
 wh-438: 482; 527; 565; 532
 wh-439: 528; 529; 534; 533
 wh-440: 532; 537; 558; 1453
-wh-441: 490; 500; 521; 522; 527; 548
+wh-441: 495; 521; 525; 527; 548
 wh-442: 541; 544; 542; 750; 2013
 wh-443: 672; 678; 717; 718; 1204
 wh-444: 730; 787; 754; 815; 843
 wh-445: 858; 880; 1054; 1274; 1439; 1965
 wh-447: 863; 869; 885
-wh-448: 880; 1036; 1054; 1240
+wh-448: 880; 988; 989; 1036; 1054; 1240
 wh-449: 681; 864; 865; 893; 927; 1018
 wh-450: 1071
 wh-451: 1204; 1261
 wh-452: 1453
 wh-453: 301; 314; 405
 wh-454: 1008; 1121; 1184; 1213; 1490
-wh-455: 330; 360; 1959
+wh-455: 340; 1959
 wh-456: 800; 275; 106; 350; 570; 552
 wh-457: 570; 610; 622; 632
 wh-458: 622
