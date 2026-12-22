@@ -21086,7 +21086,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Market_Revolution": "c. 1815–1860",
 "Erie_Canal": "1817–1825",
 "New_Orleans_(steamboat)": "1811–1814",
-"Baltimore_and_Ohio_Railroad": "1827–1963",
+"Baltimore_and_Ohio_Railroad": "1827–1987",
 "Lowell_mill_girls": "1823–1850s",
 "American_System_(economic_plan)": "1816–1832",
 "Henry_Clay": "1777–1852",
