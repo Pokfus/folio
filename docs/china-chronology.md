@@ -763,18 +763,26 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the Quanzhou ship / Franklin's letter / the UNESCO listing | c. 1277 / 1785 / 2010 | Green 1997; Kimura 2011 (`cnh-438`) |
 | Bi Sheng's clay type / Zhou Bida prints with clay type | 1041 – 1048 / 1193; Bi Sheng's own dates uncertain (990 – 1051 in some modern works) | Shen Kuo in Wang et al. 2020; Huang Kuan-chung (`cnh-439`) |
 | the Kaibao Canon ordered / completed | 971 (or 972) CE / 983 CE | Wu Jiang 2021; Theobald (`cnh-440`) |
-| the Qingming scroll painted / Zhang Zhu's colophon / the Qing version | c. 1100 – 1200 / 1186 / 1736 | Hansen; the Palace Museum (`cnh-443`) |
-| the Jingkang sieges / the captives taken north | 1126 / 1127 | the *Songshi* (`cnh-446`) |
-| the Battle of Huangtiandang | 1130 | `cnh-447` |
-| the Southern Song court settled at Hangzhou / West Lake on the World Heritage list | 1138 / 2011 | Giles (`cnh-449`) |
-| the Treaty of Shaoxing agreed / sealed / broken | 1141 / 1142 / 1161 | the *Jinshi* (`cnh-452`) |
-| the Battle of Caishi | 1161 | `cnh-453` |
-| the huizi first issued / small notes | 1160 / 1163 | the *Songshi*; Theobald (`cnh-454`) |
-| Quanzhou a prefecture seat / named / World Heritage | 700 CE / 711 CE / 2021 | `cnh-455` |
-| Guan ware: the first kiln / the southern kilns | 1111 – 1117 / c. 1127 – 1279 | `cnh-456` |
-| Jian ware made | c. 960 CE – 1279 | Dejoie et al. (`cnh-457`) |
-| the Mengliang lu dated / also dated | 1274 / c. 1300 | Cordier; Strassberg (`cnh-458`) |
-| Neo-Confucianism: the masters / the ban / the enshrinement | 1017 – 1200 / 1196 – 1202 / 1241 | De Weerdt (`cnh-460`) |
+| Su Shi: born / arrested / at Huangzhou / the Red Cliff pieces / died | January 1037 (the twelfth month of the Chinese year 1036) / 1079 / 1080 – 1084 (not 1086) / 1082 / 1101 | Yang 2015, 11, 68; Strassberg 1994, 183–88 (`cnh-441`) |
+| Li Qingzhao: born / married / moved south / died | 1084 / 1101 / 1127 / c. 1155; the Afterword is 1132 or 1134 in the copies, so the card dates it not; the second marriage of 1132 is reported as disputed | Egan 2019 (`cnh-442`) |
+| the Qingming scroll painted / Zhang Zhu's note / the Qing version | 12th century, probably by Zhang Zeduan; the city usually taken to be Kaifeng / 1186 / 1736 | Hansen 1996; the Palace Museum (`cnh-443`) |
+| Guo Xi: born / Early Spring / died | c. 1000 – 1023 / 1072 / c. 1090 | Ma 2020, 73 (`cnh-444`) |
+| Emperor Huizong: born / reigned / captive / died | 1082 / 1100 – 1126 (he gave up the throne in January 1126, the last month of the Chinese year 1125) / 1127 / 1135 | Levine 2009; the Song shi 22 (`cnh-445`) |
+| the Jingkang incident: first siege / Kaifeng fell / the emperors led north | early 1126 / 9 January 1127 / spring 1127 | Hsu 2000, 124; Wang 2000, 29–32 (`cnh-446`) |
+| the Battle of Huangtiandang | 1130; over 40 days, 48 by the Song shi | Wang 2000, 121–31 (`cnh-447`) |
+| Emperor Gaozong of Song: born / reigned / settled at Hangzhou / died | 1107 / 1127 – 1162 / 1138 / 1187 | Tao 2009; De Weerdt 2007, 405; the Song shi 32 (`cnh-448`) |
+| West Lake: Bai Juyi's dredging / the Su Causeway / the Ten Scenes / World Heritage | 9th century / 1090 / 13th century / 2011 | ICOMOS 2011, 140–44 (`cnh-449`) |
+| Yue Fei: born / Yancheng / died / cleared | 1103 / 1140 / early 1142 (the end of the Chinese year 1141, so many works print 1141) / 1162 | Du 2024, 24–32; the Song shi 365 (`cnh-450`) |
+| Qin Hui: born / back in the south / chief councillor again / died | c. 1090 / 1130 / 1138 – 1155 / 1155; his title taken in 1206, restored in 1208 | the Song shi 473; Hsu 2000 (`cnh-451`) |
+| the Treaty of Shaoxing agreed / completed / broken / renewed | 1141 / 1142 / 1161 / 1165 (some works print 1164); a first peace of the winter of 1138–39 failed | Hsu 2000, 269–72; Schneider 2011, 383 (`cnh-452`) |
+| the Battle of Caishi | late 1161; a small clash that later accounts enlarged | Qiu 2026 (`cnh-453`) |
+| the huizi issued by the state / small notes / permanent / 329 million strings | 1160 / 1163 / 1168 / early 1230s (1231 in Theobald, 1232 in the Song shi) | von Glahn 2025; the Song shi 181 (`cnh-454`) |
+| Quanzhou a prefecture seat / named / trade office / World Heritage | 700 CE / 711 CE / 1087 / 2021 | the city's government; ICOMOS 2020 (`cnh-455`) |
+| Guan ware: the northern kiln / the Hangzhou kilns | 1111 – 1117 by Ye Zhi's account, the site unproved / after 1127 | Li, Deng and Xu 2001; Rastelli 2021 (`cnh-456`) |
+| Jian ware fired | from the Tang to the Yuan, mostly under the Song | Tao et al. 2022 (`cnh-457`) |
+| the Mengliang lu's preface | mid-autumn of a jiaxu year: probably 1274, 1334 also suggested | Duan 2014, 18–19 (`cnh-458`) |
+| Zhu Xi: born / White Deer Grotto / commentaries settled / died | 18 October 1130 / from 1179 / by 1189 / 23 April 1200 (days printed by Wittenborn) | Wittenborn 1979, 10–12; Liu 2014, 279–80 (`cnh-459`) |
+| Neo-Confucianism: the ban / the temple / the examinations | c. 1196 – 1202 / 1241 / 1313 – 1905 | De Weerdt 2020; Dai 2012; Berthrong (`cnh-460`) |
 | the Battle of Tangdao | 1161 | `cnh-461` |
 | the fire lance first recorded / used by the Jurchen Jin | 1132 / 1232 – 1233 | Andrade; the *Jinshi* (`cnh-462`) |
 | the siege of Xiangyang | 1268 – 1273 | the *Yuanshi*; Yule (`cnh-463`) |
@@ -2040,4 +2048,23 @@ cnh-437: 206; 1077; 1078; 1079
 cnh-438: 1277; 1785; 2010
 cnh-439: 1041; 1048; 1193
 cnh-440: 971; 972; 983
+cnh-441: 1037; 1079; 1082; 1101
+cnh-442: 1084; 1101; 1127; 1155
+cnh-443: 1186; 1736
+cnh-444: 1000; 1023; 1067; 1072; 1085; 1090
+cnh-445: 1082; 1100; 1126; 1127; 1135
+cnh-446: 1126; 1127
+cnh-447: 1130
+cnh-448: 1107; 1127; 1141; 1162; 1187
+cnh-449: 1090; 2011
+cnh-450: 1103; 1140; 1142; 1162
+cnh-451: 1090; 1130; 1138; 1155
+cnh-452: 1141; 1142; 1161
+cnh-453: 1161
+cnh-454: 1160; 1163; 1168
+cnh-455: 711; 1087; 2021
+cnh-456: 1111; 1117; 1127
+cnh-458: 1274
+cnh-459: 1130; 1179; 1189; 1200
+cnh-460: 1196; 1202; 1241; 1313
 ```

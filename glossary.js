@@ -18370,7 +18370,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Medieval_university": "12th – 15th century",
 "Mongol_invasions_of_Japan": "1274 and 1281 CE",
 "Muromachi_period": "1338 – 1573 CE",
-"Neo-Confucianism": "1017–1200",
+"Neo-Confucianism": "11th century CE onwards",
 "Norman_Conquest": "1066 CE",
 "Pagan_Kingdom": "1044 – 1287",
 "Paper_money": "state office 1023 CE",
@@ -22152,7 +22152,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Emperor_Tianzuo_of_Liao": "1075–1128",
 "Shi_Shouxin": "928 – 984 CE",
 "Di_Qing": "1008–1057",
-"Li_Qingzhao": "1084–1155",
+"Li_Qingzhao": "1084–c. 1155",
 "Emperor_Huizong_of_Song": "1082–1135",
 "Battle_of_Huangtiandang": "1130",
 "Emperor_Gaozong_of_Song": "1107–1187",
@@ -24464,7 +24464,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Papyrus_Harris_I": "c. 1153 BCE",
 "Temple_of_Beit_el-Wali": "c. 1279–1213 BCE",
 "Turin_Papyrus_Map": "c. 1150 BCE",
-"Athenian_democracy": "508/507 – 322 BCE"
+"Athenian_democracy": "508/507 – 322 BCE",
+"Along_the_River_During_the_Qingming_Festival": "12th century",
+"Guo_Xi": "c. 1000–c. 1090",
+"Mengliang_lu": "1274"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -27563,11 +27566,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Emperor_Gaozong_of_Song": ["Song Gaozong","Zhao Gou","Chao Kou"],
 "West_Lake": ["Xihu","Xi Hu","Si-hu","Hsi-hu"],
 "Yue_Fei": ["Yueh Fei","Yo Fei","Yue Pengju"],
-"Qin_Hui": ["Ch'in Kuei"],
+"Qin_Hui": ["Ch'in Kuei","Qin Gui"],
 "Treaty_of_Shaoxing": ["Shaoxing peace treaty","Peace of Shaoxing"],
 "Battle_of_Caishi": ["Battle of Ts'ai-shih"],
 "Huizi_(currency)": ["huizi","hui-tzu"],
-"Quanzhou": ["Zaytun","Zayton","Ch'üan-chou"],
+"Quanzhou": ["Zaitun","Zaytun","Zayton","Ch'üan-chou"],
 "Guan_ware": ["Kuan ware","guanyao"],
 "Jian_ware": ["Chien ware","Jianyao"],
 "Mengliang_lu": ["Meng-liang-lu","Meng-liang lu","Menglianglu","Record of a Millet Dream"],
@@ -39888,7 +39891,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mongol_invasions_of_Japan": ["event","history","japan","warfare","mongols"],
 "Movable_type": ["object","technology","history","writing","printing"],
 "Muromachi_period": ["era","history","japan","state","art"],
-"Neo-Confucianism": ["school of thought","philosophy","history","china","confucianism"],
+"Neo-Confucianism": ["school of thought","philosophy","history","china","song dynasty","confucianism"],
 "Norman_Conquest": ["event","history","europe","england","warfare","politics"],
 "Pagan_Kingdom": ["state","history","asia","religion","building"],
 "Paper_money": ["object","history","trade","technology","china"],
