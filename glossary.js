@@ -24338,7 +24338,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Aspis": "from c. 720–700 BCE",
 "Corinthian_helmet": "from c. 700 BCE",
 "Hoplite_reform": "theory; supposed change c. 700–650 BCE",
-"Chigi_vase": "c. 650–640 BCE"
+"Chigi_vase": "c. 650–640 BCE",
+"Tyrannos": "c. 650 BCE onwards",
+"Cypselus": "c. 657–627 BCE",
+"Periander": "c. 627–587 BCE",
+"Corinth": "c. 1000 BCE onwards",
+"Diolkos": "c. 600 BCE–66 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -24814,10 +24819,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Phratry": ["phratria","phratries"],
 "Hoplite_reform": ["hoplite revolution"],
 "Chigi_vase": ["Chigi olpe","Chigi jug"],
-"Tyrannos": ["tyrannoi"],
+"Tyrannos": ["tyrannoi","Greek tyrant","Greek tyrants"],
 "Cypselus": ["Kypselos"],
 "Periander": ["Periandros"],
-"Corinth": ["Korinth","Corinthian"],
+"Corinth": ["Korinth","Corinthian","Corinthians"],
 "Cleisthenes_of_Sicyon": ["Kleisthenes of Sicyon","Cleisthenes of Sikyon"],
 "Polycrates": ["Polycrates of Samos","Polykrates","Polykrates of Samos"],
 "Tunnel_of_Eupalinos": ["Eupalinian aqueduct","aqueduct of Eupalinos","Eupalinos tunnel"],
@@ -35727,7 +35732,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Genos": ["gennetai"],
 "Hoplite": ["hoplites"],
 "Phalanx": ["hoplite phalanx"],
-"Aspis": ["hoplite shield","Argive shield"]
+"Aspis": ["hoplite shield","Argive shield"],
+"Diolkos": ["Diolcus","Diolkos of Corinth"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

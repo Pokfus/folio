@@ -277,10 +277,10 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Corinthian helmet | invented c. 700 BCE; in most vase pictures c. 580 – 500 BCE; fading c. 500 – 475 BCE | Prag et al. 2008; Lanphier 2025 (`gr-183`) |
 | Hoplite reform (a modern theory, doubted) | supposed change c. 700 – 650 BCE; the shield c. 720 – 700 BCE; closed ranks c. 500 BCE on the gradual view; the classic article 1947 | Sears's and Daly's reviews; Taylor 2017 (`gr-184`) |
 | Chigi vase | painted c. 650 – 640 BCE; found January 1882 (Hurwit says 1881) | D'Acunto 2013; Rasmussen 2013 (`gr-185`) |
-| Orthagorids of Sicyon; Cypselids of Corinth | from c. 670 BCE; from c. 655 BCE | Rackham's notes to Aristotle, *Politics* 1315b (`gr-186`, `gr-187`) |
-| Periander | ruled c. 626 – 585 BCE; a lower chronology ends the dynasty c. 550 – 540 BCE | Rackham's note to *Politics* 1284a; Mosshammer's review of Lapini (`gr-188`) |
-| Corinth | Neolithic c. 6500 – 3250 BCE; temple of Apollo c. 560 BCE; razed 146 BCE; refounded 44 BCE (Strabo 8.6.23 for the razing by Mummius and the refounding by Caesar) | Koursoumis (Odysseus); Strabo (`gr-189`) |
-| Diolkos | built in the 6th century BCE; Roman fleet hauled 102 BCE; Nero's canal 66 – 68 CE | the ministry's Diolkos page; Slane's review of Pettegrew (`gr-190`) |
+| Orthagorids of Sicyon; Cypselids of Corinth | Aristotle's 100 years for Sicyon, from c. 670 BCE by a translator's reckoning; Cypselus c. 657 – 627 BCE, conventional (counted from the mythical Return of the Heraclids; as late as c. 630 BCE possible); his chest at Olympia c. 580 – 570 BCE | Rackham's notes to Aristotle, *Politics* 1315b; the sources of `gr-187` (`gr-186`, `gr-187`) |
+| Periander | c. 627 – 587 BCE, conventional; 40 years in Diogenes Laertius, 44 in Aristotle; a low chronology ends the dynasty c. 550 – 540 BCE | the sources of `gr-188`; Mosshammer's review of Lapini |
+| Corinth | earliest finds c. 6500 – 5750 BCE, lasting settlement from c. 1000 BCE; Syracuse founded 733 BCE by tradition; standing temple of Apollo c. 560 – 540 BCE; sacked 146 BCE; refounded 44 BCE | American School excavation pages; Strabo 8.6.23 (`gr-189`) |
+| Diolkos | c. 600 BCE from pottery and letters, some stretches perhaps much later; fleets hauled 412, 220, 217, c. 207 and 102 BCE; cut 66 – 68 CE | Slane's review of Pettegrew and the other sources of `gr-190` |
 | Cleisthenes of Sicyon | ruled c. 600 – 569 BCE; Agariste married c. 575 BCE; the dynasty ended c. 520 – 505 BCE | Parker, *Tyche* 1992 (`gr-191`) |
 | Polycrates | tyrant of Samos 538 – 522 BCE | Viglaki-Sofianou (Odysseus), as `gr-165` (`gr-192`) |
 | Tunnel of Eupalinos | cut c. 550 – 540 BCE; rediscovered 1853 | Chatzidakis (Odysseus); Viglaki-Sofianou (`gr-193`) |
@@ -1468,11 +1468,11 @@ gr-182: 720; 700
 gr-183: 700; 580; 500; 475
 gr-184: 720; 700; 500; 1947
 gr-185: 650; 640; 1882
-gr-186: 670; 655
-gr-187: 655
-gr-188: 626; 585
-gr-189: 6500; 3250; 560; 146; 44
-gr-190: 102; 66; 68
+gr-186: 650
+gr-187: 657; 627
+gr-188: 627; 587
+gr-189: 733; 560; 540; 146; 44
+gr-190: 600; 207; 102; 66; 68
 gr-191: 600; 569; 575
 gr-192: 538; 522
 gr-193: 550; 540; 1853
