@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"03082ff60eb258f5","counts":{"terms":1826,"points":1590,"countries":236,"windows":2929,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"3c6224fd68ee2d56","counts":{"terms":1827,"points":1591,"countries":236,"windows":2930,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1394,6 +1394,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"03082ff60eb258f5","counts":
 "Samoa":"adm0:wsm",
 "Samos":"pl:q156882",
 "San_Antonio":"city:1159150503",
+"San_Francisco":"city:1159151479",
 "San_Francisco_Bay":"sea:1159120685",
 "San_José":"city:1159150849",
 "San_Juan":"city:1159151181",
@@ -4058,6 +4059,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"03082ff60eb258f5","counts":
 "Samoa":[-172.44,-13.64,"country","adm0:wsm",0,40,-172.78,-14.05,-171.44,-13.46],
 "Samos":[26.833,37.75,"island",0,0,0],
 "San_Antonio":[-98.509,29.489,"city",0,0,0],
+"San_Francisco":[-122.417,37.769,"city",0,0,0],
 "San_Francisco_Bay":[-122.386,38.061,"gulf",0,0,0],
 "San_José":[-84.086,9.937,"capital",0,0,0],
 "San_Juan":[-66.13,18.44,"city",0,0,0],
