@@ -591,18 +591,6 @@ only; ages, days and months left out), and are not rows of this table.
 
 | event | the collection says | source |
 |---|---|---|
-| the Disaster of Yongjia: Luoyang fell / Emperor Huai killed | 13 July 311 CE / 313 CE | de Crespigny; Theobald (`cnh-301`) |
-| the Sixteen Kingdoms | 304 – 439 CE | Theobald; Holcombe (`cnh-303`) |
-| the states of the Five Barbarians founded | 304 – 439 CE | Theobald (`cnh-304`) |
-| Han-Zhao: founded / imperial title / renamed Zhao / ended | 304 CE / 308 CE / 319 CE / 329 CE | `cnh-305` |
-| the Later Zhao (Theobald's table / his heading) / imperial title | 319 – 351 CE / 319 – 350 CE / 330 CE | `cnh-306` |
-| the Former Yan: founded / imperial title / conquered | 337 CE / 352 CE / 370 CE | `cnh-307` |
-| the Former Qin: founded / Fei River / ended | 351 CE / 383 CE / 394 CE | `cnh-308` |
-| the Battle of Fei River | 383 CE | the *Jinshu* (`cnh-310`) |
-| the lodged commanderies: in use / the tuduan act / the registers merged | c. 317 – 589 CE / 364 CE / 413 CE | Theobald (`cnh-311`) |
-| the Eastern Jin / Sima Rui takes the throne | 317 – 420 CE / 318 CE | `cnh-313` |
-| Jiankang: Jianye founded / renamed / capital | 212 CE / 313 CE / 317 – 589 CE | the *Jinshu*; Chittick (`cnh-314`) |
-| the Xie: Xie An / Fei River / Xie Lingyun | 320 – 385 CE / 383 CE / 385 – 433 CE | `cnh-315` |
 | the Northern and Southern dynasties (the convention) | 420 – 589 CE | Theobald (`cnh-323`) |
 | the Liu Song / the Yuanjia era | 420 – 479 CE / 424 – 453 CE | Theobald (`cnh-324`) |
 | the Southern Qi / the Yongming era | 479 – 502 CE / 483 – 493 CE | `cnh-325` |
@@ -659,6 +647,26 @@ only; ages, days and months left out), and are not rows of this table.
 | the Later Liang / its founder killed | 907 – 923 CE / 912 CE | `cnh-398` |
 | the Later Tang / its founder killed | 923 – 936 CE / 926 CE | `cnh-399` |
 | the Sixteen Prefectures promised / handed over | 936 CE / 938 CE | the *Liao shi*; Theobald (`cnh-400`) |
+| the Disaster of Yongjia: Luoyang fell / Emperor Huai killed | 13 July 311 CE / 313 CE | de Crespigny 1991, 160; the *Jinshu* 5; Theobald (`cnh-301`) |
+| Emperor Min of Jin: born / reigned / surrendered / killed | 300 CE / 313 – 316 CE / December 316 / February 318 (often 317) | de Crespigny 1991, 160; Holmgren 1982, 87; the *Jinshu* 5 (`cnh-302`) |
+| the Sixteen Kingdoms / the Battle of Fei River / the north reunited | 304 – 439 CE / 383 CE / 439 CE | Cheng 2018, 1; Theobald; Holcombe 2019 (`cnh-303`) |
+| the Five Barbarians: removal urged / states founded | 280 and 299 CE / 304 – 439 CE | de Crespigny 1991, 159; Theobald (`cnh-304`) |
+| Han-Zhao: founded / imperial title / renamed Zhao / ended | 304 CE / 308 CE / 319 CE / 329 CE | Theobald; Xiao et al. 2025, 15–21; de Crespigny 1991, 159–60 (`cnh-305`) |
+| the Later Zhao: founded / imperial title / capital at Ye / last Shi ruler killed | 319 CE / 330 CE / from 335 CE / 351 CE | Theobald; He 2013, 4; the Jinshu 107 (`cnh-306`) |
+| the Former Yan: kingdom / empire / Luoyang taken / conquered | 337 CE / 352 or 353 CE / 365 CE / 370 CE | Balogh 2021, 149–56; Theobald; Holmgren 1982, 70 (`cnh-307`) |
+| the Former Qin: founded / Fu Jian’s reign / the whole north / Fei River / ended | 351 CE / 357 – 385 CE / from 376 CE / 383 CE / 394 CE | Theobald; Pan 2025, 352; Balogh 2021, 141, 156 (`cnh-308`) |
+| Fu Jian: born / reign / killed | 338 CE / 357 – 385 CE / 385 CE | Liu 2018, 90; Pan 2025, 352; the Jinshu 113–14 (`cnh-309`) |
+| the Battle of Fei River / Fu Jian killed | 383 CE / 385 CE | Theobald; the Jinshu 114 (`cnh-310`) |
+| the lodged commanderies: land reform / white registers ended / migrants | 364 CE / 413 CE / about 900,000 by 479 CE (an estimate) | Theobald (qiaozhou, jin-event); Guo et al. 2025 (`cnh-311`) |
+| Fotudeng reaches Luoyang / dies at Ye | 310 CE / 349 CE (12th month of Yonghe 4, 348); birth unknown | Huijiao, juan 9; Zürcher 2007, 181 (`cnh-312`) |
+| the Eastern Jin / Sima Rui king and emperor / Fei River | 317 – 420 CE / 317 and 318 CE / 383 CE | de Crespigny 1991, 160; Zürcher 2007, 84–86; Jinshu 6 (`cnh-313`) |
+| Jiankang: fortified as Jianye / renamed / capital / levelled | 212 CE / 313 CE / 317 – 589 CE / 589 CE | de Crespigny 2018, 249–50; Liu 2018, 86–87; Suishu 31 (`cnh-314`) |
+| the Xie: Xie An / leading the court / Fei River / Xie Lingyun | 320 – 385 CE / 373 – 385 CE / 383 CE / 385 – 433 CE | Theobald; Zürcher 2007, 86, 112; Wang 2021; Huang 2010 (`cnh-315`) |
+| Wang Dao | 276–339; Sima Rui prince of Jin 317, emperor 318; regent with Yu Liang for Emperor Cheng from 325; no exact day | Theobald, “Wang Dao”; Liu 2018, 42, 86 (`cnh-316`) |
+| Zu Ti | 266–321; south after Luoyang fell, 311; appeal to Sima Rui 313 (Zizhi tongjian's date); died at Yongqiu | Theobald, “Zu Ti”, “Huan Wen”; Strange 2008, 97n88 (`cnh-317`) |
+| Huan Wen | 312–373; inspector of Jingzhou 345; Cheng-Han 346–347; Chang’an 354; Luoyang 356 (lost 365); Fangtou 369; deposed Sima Yi in the 11th month of the Chinese year 371 (January 372) | Theobald, “Huan Wen”; Balogh 2021, 151, 154; Liu 2018, 42 (`cnh-318`) |
+| Wang Xizhi | c. 303–361, or 307–365 (321–379 only in 19th-century works); Orchid Pavilion 353; left office 355 | Shin 2025, 95; Ng 2013, 2; Nylan and Hahn 2022, 89n6 (`cnh-319`) |
+| Tao Yuanming | 365 (usual; 352 also argued)–427; magistrate of Pengze, left in the 11th month of 405 (December) | Chen 2014, 36, 40, 111; Tähtinen 2023 (`cnh-320`) |
 
 ## Five Dynasties to the Yuan (the fifth hundred)
 
@@ -1382,36 +1390,6 @@ cnh-297: 291; 301; 306
 cnh-298: 220; 589; 907
 cnh-299: 240; 249; 420
 cnh-300: 205; 262; 305
-cnh-302: 300; 313; 316; 317
-cnh-309: 337; 357; 385; 383
-cnh-312: 232; 310; 349
-cnh-316: 276; 317; 339
-cnh-317: 266; 313; 321
-cnh-318: 312; 347; 373
-cnh-319: 303; 353; 361
-cnh-320: 365; 405; 427
-cnh-321: 344; 364; 406
-cnh-322: 363; 417; 420; 422
-cnh-327: 464; 502; 549; 527
-cnh-333: 467; 471; 499; 496
-cnh-341: 441; 488; 513
-cnh-344: 541; 581; 604; 589
-cnh-349: 569; 589; 604; 618
-cnh-354: 618; 619
-cnh-356: 566; 617; 618; 626; 635
-cnh-357: 598; 626; 649
-cnh-371: 624; 690; 705
-cnh-373: 685; 712; 756; 713; 762
-cnh-375: 719; 745; 756
-cnh-377: 703; 755; 756; 757
-cnh-382: 727; 779; 781
-cnh-383: 715; 716; 763; 780
-cnh-388: 602; 629; 645; 664
-cnh-391: 701; 742; 762
-cnh-392: 712; 758; 770
-cnh-393: 772; 815; 846
-cnh-394: 768; 819; 824
-cnh-396: 852; 904; 907; 912
 cnh-401: 892; 936; 942
 cnh-403: 921; 954; 959
 cnh-407: 937; 961; 976; 978
@@ -1603,74 +1581,6 @@ cnh-197: 350; 221
 cnh-198: 344; 221; 209
 cnh-199: 221
 cnh-200: 246; 222; 217; 1975
-cnh-301: 311; 313
-cnh-303: 304; 439
-cnh-304: 304; 439
-cnh-305: 304; 308; 319; 329
-cnh-306: 319; 351; 350; 330
-cnh-307: 337; 352; 370
-cnh-308: 351; 383; 394
-cnh-310: 383
-cnh-311: 317; 589; 364; 413
-cnh-313: 317; 420; 318
-cnh-314: 212; 313; 317; 589
-cnh-315: 320; 385; 383; 433
-cnh-323: 420; 589
-cnh-324: 420; 479; 424; 453
-cnh-325: 479; 502; 483; 493
-cnh-326: 502; 557; 548; 552
-cnh-328: 548; 552; 549; 551
-cnh-329: 557; 589; 559
-cnh-330: 386; 534; 439
-cnh-331: 258; 386; 534; 443; 496
-cnh-332: 485; 780
-cnh-334: 398; 494
-cnh-335: 460; 524
-cnh-336: 494; 500; 523
-cnh-337: 523; 529
-cnh-338: 534; 550
-cnh-339: 557; 581; 577
-cnh-340: 542; 722
-cnh-342: 520; 531; 658
-cnh-343: 581; 618; 589
-cnh-345: 588; 589
-cnh-346: 581
-cnh-347: 581; 607
-cnh-348: 606; 1905
-cnh-350: 587; 605; 610; 1283; 1291; 2014
-cnh-351: 598; 614; 612
-cnh-352: 585; 607; 608
-cnh-353: 617; 618
-cnh-355: 618; 907; 690; 705
-cnh-358: 626
-cnh-359: 627; 649
-cnh-360: 627; 651; 653
-cnh-361: 624; 737; 780
-cnh-362: 624; 780
-cnh-364: 680; 786; 1071
-cnh-365: 630
-cnh-366: 640; 658; 692; 787; 791
-cnh-367: 582; 583; 904; 1369
-cnh-368: 582; 904; 1961
-cnh-369: 579; 580
-cnh-370: 718; 729
-cnh-372: 690; 705
-cnh-374: 713; 741
-cnh-376: 751
-cnh-378: 755; 763
-cnh-379: 763; 781; 785; 819
-cnh-380: 711; 710; 965
-cnh-381: 780; 1581
-cnh-384: 618; 842; 641; 763; 821; 822
-cnh-385: 744; 757; 840
-cnh-386: 649; 738; 751; 902
-cnh-387: 819; 873; 874
-cnh-389: 845; 846
-cnh-395: 875; 884; 881; 883
-cnh-397: 907; 960; 902; 979
-cnh-398: 907; 923; 912
-cnh-399: 923; 936; 926
-cnh-400: 936; 938
 cnh-402: 951; 960; 954
 cnh-404: 907; 925
 cnh-405: 907; 978; 902
@@ -2027,4 +1937,24 @@ cnh-896: 690
 cnh-898: 1596; 1603; 1607
 cnh-899: 781; 1623; 1625; 1907
 cnh-900: 1629; 1652; 1839
+cnh-301: 311; 313
+cnh-302: 300; 313; 316; 318
+cnh-303: 304; 439; 383
+cnh-304: 280; 299; 304; 439
+cnh-305: 304; 308; 319; 329
+cnh-306: 319; 330; 335; 351
+cnh-307: 337; 352; 353; 357; 370
+cnh-308: 351; 357; 385; 376; 394
+cnh-309: 338; 357; 385; 370; 376
+cnh-310: 383; 385
+cnh-311: 364; 413; 479
+cnh-312: 310; 349
+cnh-313: 317; 318; 383; 420
+cnh-314: 212; 313; 317; 589
+cnh-315: 320; 373; 383; 385; 433
+cnh-316: 276; 317; 325; 339
+cnh-317: 266; 313; 321
+cnh-318: 312; 347; 356; 373
+cnh-319: 303; 361; 307; 365; 353
+cnh-320: 365; 405; 427
 ```
