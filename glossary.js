@@ -24518,7 +24518,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Apis_(deity)": "1st Dynasty – Roman period",
 "Nimlot_of_Hermopolis": "c. 727 BCE",
 "Taharqa": "690–664 BCE",
-"Shrine_of_Taharqa": "c. 680 BCE"
+"Shrine_of_Taharqa": "c. 680 BCE",
+"Abar_(queen)": "late 8th – early 7th century BCE",
+"Nubian_pyramids": "c. 700 BCE – c. 350 CE",
+"Sphinx_of_Taharqo": "c. 680 BCE",
+"Eltekeh": "701 BCE",
+"Esarhaddon": "reigned 680–669 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32147,10 +32152,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Shabaka_Stone": ["Shabako Stone","Shabaqo Stone"],
 "Taharqa": ["Taharqo","Taharka","Tirhakah"],
 "Shrine_of_Taharqa": ["Taharqa Shrine","Shrine of King Taharqa","Taharqo Shrine"],
-"Abar_(queen)": ["Abar","Queen Abar"],
+"Abar_(queen)": ["Abar","Queen Abar","Abalo"],
 "Nubian_pyramids": ["Kushite pyramids","Pyramids of Kush"],
-"Sphinx_of_Taharqo": ["Sphinx of Taharqa"],
-"Eltekeh": ["Battle of Eltekeh","Elteqeh","Altaqu"],
+"Sphinx_of_Taharqo": ["Sphinx of Taharqa","Sphinx of Taharqo"],
+"Eltekeh": ["Eltekeh","Battle of Eltekeh","Elteqeh","Altaqu"],
 "Esarhaddon": ["Ashur-aha-iddina"],
 "Semitic_languages": ["Semitic"],
 "Asceticism": ["ascetic"],
@@ -48134,7 +48139,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Abar_(queen)": ["person","history","kush","nubia","egypt"],
 "Nubian_pyramids": ["building","history","kush","nubia","sudan"],
 "Sphinx_of_Taharqo": ["object","art","kush","nubia","egypt"],
-"Eltekeh": ["place","battle","history","assyria","levant"],
+"Eltekeh": ["battle","place","history","assyria","levant"],
 "Esarhaddon": ["ruler","history","assyria","egypt","warfare"],
 "Semitic_languages": ["language","linguistics","near east"],
 "Alphabet": ["writing","language","linguistics"],

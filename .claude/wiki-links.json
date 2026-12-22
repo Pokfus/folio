@@ -81580,19 +81580,20 @@
    "status": "ok"
   },
   "eg-498": {
-   "answer": "Sphinx of Taharqo",
+   "answer": "Sphinx of Taharqa",
    "title": "Sphinx of Taharqo",
    "url": "https://en.wikipedia.org/wiki/Sphinx_of_Taharqo",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-499": {
-   "answer": "Eltekeh",
-   "title": "Ge'alya",
-   "url": "https://en.wikipedia.org/wiki/Ge'alya",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Eltekeh"
+   "answer": "Battle of Eltekeh",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-500": {
    "answer": "Esarhaddon",
