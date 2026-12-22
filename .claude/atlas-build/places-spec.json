@@ -5947,6 +5947,28 @@
    },
    "cards": 1
   },
+  "pl:q1571695": {
+   "name": "Mirgissa",
+   "kind": "town",
+   "sub": "",
+   "qid": "Q1571695",
+   "at": [
+    31.1667,
+    21.8167
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Mirgissa",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q486972"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q15757": {
    "name": "Suzdal",
    "kind": "town",
