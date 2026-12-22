@@ -234,9 +234,11 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Pithekoussai | Greek goods in Campania by c. 780 BCE; Euboeans at Cumae for a season c. 775 – 750 BCE; founded c. 760 – 750 BCE | D'Acunto et al. 2021; Turfa's review of Ridgway for 780 (`gr-148`, `gr-150`) |
 | Al Mina | first Aegean links c. 825 – 800 BCE; founded c. 800 BCE, certainly before 750; Unqi made an Assyrian province 738 BCE; Ionian pottery takes over by c. 670 BCE | Radner and Vacek 2020, 145 (`gr-149`) |
 | Phoenicians at Kommos | from c. 900 BCE; over before c. 600 BCE | Haggis's review of *Kommos IV*; Lamaze's review of Muñoz Sogas (`gr-151`) |
-| Ionian migration | Miletus settled c. 1050 BCE; Ephesus founded in the mid-11th century BCE | Smith's review of Gorman; Rzepka's review, reporting Kerschner (`gr-152`) |
-| Aeolian migration | no BCE date: Strabo dates it only as four generations before the Ionian migration | `gr-153` keeps an empty date line |
-| Return of the Heracleidae in Spartan genealogy | perhaps as early as c. 700 BCE (an earliest date, not "by") | Larson's review of Kõiv (`gr-155`); `gr-234` carried the same misreading as "by" and was corrected in B25 ("Earliest claim c. 700 BCE") |
+| Ionian migration | Eratosthenes: 140 years after Troy (1184/3 BCE), so 1044/3 BCE; pots like Athens' at Miletus c. 1050 BCE; the story first attested in the 6th century BCE; no single large migration in the finds | Möller 2005, 246–50; Smith's review of Gorman; Mac Sweeney 2017 (`gr-152`) |
+| Phoenicians in the Aegean | jars at Kommos from the late 10th century BCE; an inscribed bowl at Knossos 920 – 875 BCE; the pillar shrine c. 800 BCE; visits end before c. 600 BCE | Bourogiannis 2018; Haggis; Lamaze (`gr-151`) |
+| Aeolian migration | no BCE date: Strabo dates it only as four generations before the Ionian migration | Strabo 13.1.3; no trace of newcomers in the early 1st millennium BCE, Rose 2008 (`gr-153`) |
+| Dorian invasion (abandoned theory) | the palaces fall c. 1200 BCE; the ancient date 1104/3 BCE is Eratosthenes' Troy less 80 years | Möller 2005, 246–50; Hall 2003, 143–44 (`gr-154`) |
+| Return of the Heracleidae | the story attested in the 7th century BCE (Tyrtaeus); the sharing out of the Peloponnese first in 462 BCE (Pindar); the ancient date 80 years after Troy | Luraghi 2014, 141–43; Möller 2005 (`gr-155`) |
 | Koine spreads | c. 400 – 300 BCE | Buck 1910 (`gr-156`) |
 | Opheltas spit | c. 1050 – 950 BCE; Megalopolis decree in Arcadian c. 200 BCE | Petrakis's review of Steele; Buck (`gr-157`) |
 | Cypriot city-kingdoms | first recorded c. 707 BCE (Sargon II); Kition's last king killed 312 BCE | Körner's and Gill's reviews (`gr-158`) |
@@ -1425,10 +1427,10 @@ gr-147: 730; 720
 gr-148: 780; 760; 750
 gr-149: 800; 738; 539; 301
 gr-150: 950; 780
-gr-151: 900; 600
+gr-151: 920; 875; 800; 600
 gr-152: 1050
-gr-154: 1200
-gr-155: 700
+gr-154: 1200; 1104
+gr-155: 462
 gr-156: 400; 300
 gr-157: 1050; 950; 200
 gr-158: 707; 312

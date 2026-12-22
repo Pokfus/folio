@@ -16532,7 +16532,8 @@ window.GLOSSARY = {
 "Mount_Nantai": "",
 "Mount_Tanigawa": "",
 "Nōbi_Plain": "",
-"Cytoplasm": ""
+"Cytoplasm": "",
+"Dorian_invasion": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24774,7 +24775,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Aeolic_capital": ["proto-Aeolic","Aeolic order"],
 "Aeolians": ["Aeolian","Aeolis","Aeolic"],
 "Dorians": ["Dorian"],
-"Heracleidae": ["Heraclidae","Heraclids","Herakleidai"],
+"Heracleidae": ["Heraclidae","Heraclids","Herakleidai","Return of the Heracleidae"],
 "Ancient_Greek_dialects": ["Greek dialects","Greek dialect"],
 "Arcadocypriot": ["Arcado-Cypriot","Achaean dialects"],
 "Cypriot_city-kingdoms": ["Cypriot city-kingdom","city-kingdoms of Cyprus","Cypriot kingdoms"],
@@ -35699,7 +35700,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mount_Nantai": ["Nantaisan","Nantai-zan","Mt. Nantai"],
 "Mount_Tanigawa": ["Tanigawadake","Tanigawa-dake","Mt. Tanigawa"],
 "Nōbi_Plain": ["Nobi Plain","Nōbi-heiya","Nobi heiya"],
-"Vapheio_cups": ["Vaphio Cups"]
+"Vapheio_cups": ["Vaphio Cups"],
+"Dorian_invasion": ["Dorian migration","Dorian invasions"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52594,7 +52596,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mount_Nantai": ["place","geography","japan","volcano","mountain","religion"],
 "Mount_Tanigawa": ["place","geography","japan","mountain","mountaineering"],
 "Nōbi_Plain": ["place","geography","japan","plain","rivers"],
-"Cytoplasm": ["concept","science","biology","cell biology"]
+"Cytoplasm": ["concept","science","biology","cell biology"],
+"Dorian_invasion": ["event","history","greece","bronze age","iron age"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

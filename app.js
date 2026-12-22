@@ -685,7 +685,7 @@
     "gr-096": ["Hippopotamus"],
     "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece"],
     "gr-905": ["Ancient_Greece"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia"],
-    "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)"],
+    "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)", "Truth"],
     "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council"], "gr-319": ["Bird"], "gr-350": ["Aeolians"],
     "gr-392": ["Artaphernes_(nephew_of_Darius_I)"], "gr-393": ["Artaphernes_(nephew_of_Darius_I)"], "gr-394": ["Artaphernes_(nephew_of_Darius_I)"],
     "gr-395": ["Artaphernes_(nephew_of_Darius_I)"], "gr-400": ["Artaphernes_(nephew_of_Darius_I)"], "gr-454": ["Artaphernes_(nephew_of_Darius_I)"],
@@ -702,6 +702,7 @@
     "gr-123": ["Via_Sacra"],
     "gr-125": ["Black-figure_technique"],
     "gr-150": ["Jordan"],
+    "gr-152": ["Battle_of_Mycale"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
