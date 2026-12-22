@@ -247,7 +247,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-512 Naucratis → Hellenion (gr-221) — **rewritten to Naucratis, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-532 Cambyses II → Psamtik III (gr-385) — **rewritten to Cambyses II, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-535 Darius I → Statue of Darius (gr-386) — **rewritten to Darius I, Dec 2026** (`docs/full-audits/eg-501-600.md`)
-- eg-540, eg-541, eg-738 Herodotus → Sesostris, Rhampsinit, Diodorus Siculus (gr-440, wh-331) — one of
+- eg-540, eg-541, eg-738 Herodotus → Sesostris, Rhampsinit, Diodorus Siculus (gr-440, wh-331) — one of — **decided Dec 2026: eg-540 rewritten to Herodotus**; eg-541 keeps Rhampsinit and eg-738 Diodorus Siculus (`docs/full-audits/eg-501-600.md`)
 - eg-561 Ptolemaic Egypt → Ptolemais Hermiou (gr-767)
 - eg-562 Alexander the Great → Cleomenes of Naucratis (gr-701)
 - eg-563 the oracle of Ammon → Siwa Oasis (gr-721)
@@ -272,7 +272,6 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-534 satrap → Aryandes (not on the first list) — **rewritten to satrap, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-525 donation stela → Pefnefdineit (not on the first list) — **rewritten to donation stela, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-536 ancient Egyptian law → Demotic Chronicle (not on the first list) — **rewritten to ancient Egyptian law, Dec 2026** (`docs/full-audits/eg-501-600.md`)
-- eg-540 Herodotus → Sesostris (not on the first list) — **rewritten to Herodotus, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-584 Syrian Wars → Battle of Panium (gr-793)
 - eg-587 Battle of Raphia → Ptolemy IV Philopator (gr-794)
 - eg-590, eg-591 Rosetta Stone → Ptolemy V Epiphanes, Raphia Decree (wh-207) — one of

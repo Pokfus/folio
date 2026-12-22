@@ -1248,7 +1248,7 @@ safe.
     eg-541  Rhampsinit
     eg-542  Elephantine papyri
     eg-543  Mibtahiah
-    eg-544  Twenty-ninth Dynasty
+    eg-544  29th Dynasty of Egypt
     eg-545  Amyrtaeus
     eg-546  Thirtieth Dynasty
     eg-547  Nectanebo I

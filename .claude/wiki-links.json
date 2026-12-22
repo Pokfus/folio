@@ -81824,12 +81824,12 @@
    "status": "ok"
   },
   "eg-544": {
-   "answer": "Twenty-ninth Dynasty",
+   "answer": "29th Dynasty of Egypt",
    "title": "Twenty-ninth Dynasty of Egypt",
    "url": "https://en.wikipedia.org/wiki/Twenty-ninth_Dynasty_of_Egypt",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Twenty-ninth Dynasty"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-545": {
    "answer": "Amyrtaeus",
