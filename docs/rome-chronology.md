@@ -423,7 +423,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Third Servile War / both consuls beaten | 73 – 71 BCE / 72 BCE | `rm-328` |
 | the consulship of Pompey and Crassus | 70 BCE | `rm-329` |
 | the tribunate: partly restored / fully restored | 75 BCE / 70 BCE | `rm-330` |
-| Cilician piracy: Antonius's campaign / the Cretan command / the seas cleared | 102 BCE / 74 BCE / 67 BCE | `rm-331` |
+| Cilician piracy: Antonius's campaign / the sea command of the younger Antonius / the seas cleared | 102 BCE / 74 BCE / 67 BCE | `rm-331` |
 | the lex Gabinia | 67 BCE | `rm-332` |
 | the Third Mithridatic War / the lex Manilia | 74 – 63 BCE (Kallet-Marx and Lendering: 73 – 63) / 66 BCE | `rm-333` |
 | Lucullus: consul / eastern command / triumph | 74 BCE / 74 – 66 BCE / 63 BCE | `rm-334` |
