@@ -224,9 +224,9 @@ Filled batch by batch, from the source each row names.
 | Naqada culture / Naqada I / Naqada II | c. 4000 – 3100 / c. 4000 – 3500 / c. 3500 – 3200 BCE (eg- cards give a radiocarbon c. 3800 – 3085) | Egyptian Ministry (`wh-203`) |
 | Narmer Palette dedicated / found | c. 3150 – 3000 BCE (two scholars' figures) / 1898 | Anđelković; O'Connor (`wh-204`) |
 | unification of Egypt: the process / the usual date | c. 3350 – 3050 BCE / c. 3100 BCE | Campagno; Egyptian Ministry (`wh-205`) |
-| hieroglyphs: Tomb U-j / last inscription / deciphered | c. 3320 BCE (c. 3200 in another account) / 394 CE / 1822 | Visible Language (`wh-206`) |
+| hieroglyphs: Tomb U-j / last inscription / deciphered | c. 3320 BCE (radiocarbon: some 150 years before the 1st Dynasty; c. 3200 in another account) / 394 CE / 1822 | Visible Language; Dreyer 2011 (`wh-206`) |
 | Rosetta Stone: decree / found | 27 March 196 BCE / July 1799 | Bevan 1927; Leclant 1999 (`wh-207`) |
-| papyrus: Hemaka roll / Merer's logbook | c. 3200 BCE (one study; another "3rd millennium") / c. 2600 BCE | Autran et al.; Łojewska et al. (`wh-208`) |
+| papyrus: Hemaka roll / Merer's logbook | c. 2900 BCE, reign of Den, or up to two centuries earlier (corrected Dec 2026 from c. 3200, a passing remark in a pigment study) / c. 2600 BCE | Fournet 2021; Bausch et al. 2022; Tallet 2017 (`wh-208`) |
 | Step Pyramid of Djoser built | c. 2686 – 2667 BCE (Djoser's reign) | Egyptian Ministry (`wh-211`) |
 | Great Pyramid built | c. 2589 – 2566 BCE (Khufu's reign; other starts 2554 and later) | Egyptian Ministry (`wh-212`) |
 | Great Sphinx carved / Dream Stela | c. 2613 – 2494 BCE (Fourth Dynasty; usually given to Khafre, c. 2558 – 2532) / c. 1400 – 1390 BCE | Egyptian Ministry (`wh-213`) |
@@ -1109,7 +1109,7 @@ wh-204: 3150; 3000; 1898
 wh-205: 3350; 3200; 3100
 wh-206: 3320; 394; 1822
 wh-207: 196; 1799; 1802
-wh-208: 3200; 2600
+wh-208: 2900; 2600
 wh-209: 3100; 30
 wh-210: 2686; 2181
 wh-211: 2686; 2667

@@ -17152,7 +17152,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Unification_of_Egypt": "c. 3100 BCE",
 "Egyptian_hieroglyphs": "c. 3320 BCE – 394 CE",
 "Rosetta_Stone": "196 BCE",
-"Papyrus": "c. 3200 BCE",
+"Papyrus": "c. 2900 BCE",
 "Pharaoh": "c. 3100 – 30 BCE",
 "Old_Kingdom_of_Egypt": "c. 2686 – 2181 BCE",
 "Pyramid_of_Djoser": "c. 2686 – 2667 BCE",
