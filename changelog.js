@@ -48,7 +48,8 @@ window.CHANGELOG = [
       "Put back some missing glossary links on <b>Ancient Greece</b> and <b>Ancient Rome</b> cards, and added Wikipedia links to 27 <b>Japan</b> cards.",
       "More measurements convert to your units, including US gallons, short tons and bushels per hectare.",
       "Undo no longer takes back two cards at once on a slow device.",
-      "Longer table headings on cards are no longer cut off mid-word."
+      "Longer table headings on cards are no longer cut off mid-word.",
+      "The site tour's daily-games step no longer runs off the bottom of a phone screen, and High contrast darkens the answer's label."
     ]
   },
   {
