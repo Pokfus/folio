@@ -816,6 +816,14 @@
     "wh-290": ["United_States_House_of_Representatives", "Israel", "Cosmopolitan_distribution"], "wh-292": ["Spoke"], "wh-293": ["Taste"],
     "wh-294": ["Spoke"], "wh-295": ["Menander"], "wh-296": ["Sense", "Assur"], "wh-297": ["Spoke"], "wh-298": ["Scale_(zoology)"], "wh-299": ["Spoke"],
     "wh-300": ["Ops"],
+    // wh-301 to 400 (Dec 2026): Thaïs, Plato's dialogues, the other Philips, Orestes the general…
+    "wh-301": ["Ethiopia"], "wh-302": ["Thailand"], "wh-306": ["Somatosensory_system"], "wh-307": ["Petroglyph"], "wh-310": ["Thailand"],
+    "wh-328": ["Republic", "Timaeus_(historian)", "Protagoras"], "wh-329": ["Metacom"], "wh-332": ["Alexander_II_of_Russia"], "wh-333": ["Metacom"],
+    "wh-342": ["Great_power"], "wh-347": ["Marcus_Terentius_Varro", "Lucius_Aemilius_Paullus_Macedonicus", "Sulla's_march_on_Rome"], "wh-351": ["Dictatorship"],
+    "wh-352": ["Fugitive_slaves_in_the_United_States"], "wh-354": ["Veneti"], "wh-355": ["Menander"], "wh-359": ["Quirinus"], "wh-362": ["Corinth"], "wh-363": ["Referendum"],
+    "wh-364": ["Latins"], "wh-367": ["Selinus"], "wh-371": ["Julius_Caesar"], "wh-372": ["St._Augustine,_Florida", "Jordan"],
+    "wh-374": ["Socrates", "Council"], "wh-375": ["Orestes"],
+    "wh-380": ["Symposium"], "wh-381": ["Turkey"], "wh-382": ["Somatosensory_system"], "wh-388": ["Council"], "wh-390": ["Menander"], "wh-394": ["Somatosensory_system"], "wh-399": ["Gongyang_of_Goryeo"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
@@ -873,7 +881,22 @@
     "us-279": ["United_States_Congress"], "us-280": ["United_States_Congress"], "us-282": ["New_York_City", "United_States_Congress"],
     "us-283": ["United_States_Congress", "United_States_House_of_Representatives"], "us-285": ["New_York_City", "United_States_Congress"],
     "us-287": ["United_States_Congress"], "us-289": ["United_States_Congress"], "us-290": ["Madison", "New_York_City"],
-    "us-297": ["Somatosensory_system"], "us-298": ["Madison", "Montpelier", "United_States_Congress"], "us-300": ["Madison"]
+    "us-297": ["Somatosensory_system"], "us-298": ["Madison", "Montpelier", "United_States_Congress"], "us-300": ["Madison"],
+    "us-301": ["New_York_City", "Madison"], "us-302": ["New_York_City"],
+    "us-304": ["United_States_House_of_Representatives", "Academy", "New_York_City", "Madison"], "us-305": ["Madison"],
+    "us-306": ["Roman_censor"], "us-307": ["New_York_City"], "us-309": ["New_York_City"], "us-315": ["Madison"],
+    "us-320": ["Madison", "Louisiana", "Republican_Party_(United_States)"], "us-322": ["Louisiana"], "us-323": ["Diffusion"],
+    "us-327": ["Lyon"], "us-328": ["Madison", "United_States_House_of_Representatives", "United_States_Senate", "Senate"],
+    "us-329": ["New_York_City"], "us-331": ["Madison"], "us-333": ["New_York_City"], "us-336": ["Louisiana"], "us-337": ["Louisiana"],
+    "us-338": ["Louisiana"], "us-339": ["York", "Water"], "us-340": ["Bird"], "us-341": ["Philadelphia"],
+    "us-343": ["New_York_City", "Louisiana"], "us-344": ["Leopard"], "us-345": ["Madison"], "us-346": ["Council", "Berlin", "Madison"],
+    "us-347": ["Leopard", "Madison"], "us-348": ["Clay", "Bird", "New_York_City"], "us-352": ["United_States_House_of_Representatives"],
+    "us-353": ["Water"], "us-355": ["Council"], "us-356": ["Wellington"], "us-357": ["Madison"], "us-358": ["New_York_City"],
+    "us-360": ["Oregon"], "us-363": ["New_York_City"], "us-365": ["Rome", "New_York_City"], "us-366": ["Ohio", "Lydia", "Madrid"],
+    "us-367": ["New_York_City"], "us-369": ["Clay"], "us-370": ["Clay"], "us-372": ["Clay", "New_York_City"], "us-373": ["Clay"],
+    "us-375": ["New_York_City"], "us-376": ["Council", "Republican_Party_(United_States)"], "us-377": ["New_York_City"], "us-378": ["New_York_City"], "us-379": ["Clay"],
+    "us-381": ["New_York_City"], "us-387": ["New_York_City"], "us-389": ["Greek_altar"], "us-391": ["Providence"], "us-395": ["New_York_City", "Carthage"],
+    "us-396": ["Council"], "us-397": ["Austin", "Houston", "Kos"], "us-398": ["Kos"], "us-399": ["Houston"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
