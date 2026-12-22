@@ -18365,7 +18365,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Joan_of_Arc": "died 30 May 1431",
 "Kamakura_shogunate": "1180 – 1333 CE",
 "Khmer_Empire": "802 – 1431",
-"Knights_Templar": "1118 – 1312 CE",
+"Knights_Templar": "c. 1118 – 1312 CE",
 "Magna_Carta": "1215",
 "Majapahit": "1293 – early 16th century CE",
 "Manorialism": "c. 800 – 1500 CE",

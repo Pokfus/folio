@@ -502,9 +502,9 @@ Filled batch by batch, from the source each row names.
 | Domesday Book: ordered / surveyed | Christmas 1085 / 1086 CE | The National Archives (`wh-505`) |
 | Crusades: usual span / Jerusalem taken / lost / Acre | 1095 – 1291 CE / 15 July 1099 / 2 October 1187 / 1291 CE | Encyclopedia of Religion; Barber (`wh-506`) |
 | First Crusade: council of Clermont / call / Antioch / Jerusalem | 18 – 28 November 1095 / 27 November 1095 / 3 June 1098 / 15 July 1099 CE | Krey; Throop; Smith (`wh-507`) |
-| Knights Templar: founded / Rule / arrests / suppressed | 1118 or 1119 / January 1129 / 13 October 1307 / 22 March 1312 CE | Barber (1119), William of Tyre (1118) (`wh-508`) |
+| Knights Templar: founded / Rule / arrests / suppressed | c. 1118 – 1120 / January 1129 / 13 October 1307 / 22 March 1312 CE | William of Tyre (1118), Barber (1119), Burgtorf (1120) (`wh-508`) |
 | Castle: origins / into England / stone keeps / concentric | c. 800 – 1000 / 1066 / c. 1100 – 1200 / c. 1200 – 1300 CE | MacLean; English Heritage (`wh-509`) |
-| Gothic architecture: Saint-Denis choir / Canterbury fire / Beauvais collapse | 11 June 1144 / 1174 / 1284 CE | Mignon; Mondes normands; Rodríguez Elizalde (`wh-510`) |
+| Gothic architecture: Saint-Denis choir / Canterbury fire / Beauvais collapse | 11 June 1144 / 1174 / 1284 CE | Basilica of St Denis; Gervase; Rodríguez Elizalde (`wh-510`) |
 | medieval university: Bologna by custom / Paris statutes / Gregory IX | 1088 / 1215 / 13 April 1231 CE | University of Bologna; Courçon; Gregory IX (`wh-511`) |
 | Thomas Aquinas: born / Summa / died / canonised | c. 1224 – 1225 / c. 1265 – 1273 / 7 March 1274 / 18 July 1323 CE | Torrell (Marquette); Pasnau (`wh-512`) |
 | Magna Carta: sealed / annulled / confirmed | 15 June 1215 / 24 August 1215 / 1297 CE | Phillips; British Library (`wh-513`; `wh-514` is `undatable`) |
@@ -1410,7 +1410,7 @@ wh-504: 1066; 1067; 1071
 wh-505: 1085; 1086
 wh-506: 1095; 1099; 1187; 1270; 1291
 wh-507: 1095; 60,000; 100,000; 1098; 1099
-wh-508: 1118; 1119; 1129; 1307; 1312
+wh-508: 1118; 1120; 1129; 1307; 1312
 wh-509: 800; 1000; 1066; 1100; 1200; 1300
 wh-510: 1144; 1174; 1284
 wh-511: 1088; 1215; 1231
