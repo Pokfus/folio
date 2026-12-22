@@ -16539,7 +16539,8 @@ window.GLOSSARY = {
 "Indigenous_peoples_of_California": "",
 "Indian_Appropriations_Act_of_1871": "",
 "Egyptian_sun_temple": "",
-"Persian_conquest_of_Ionia": ""
+"Persian_conquest_of_Ionia": "",
+"Siege_of_Syracuse_(414–413_BCE)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24465,7 +24466,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Temple_of_Beit_el-Wali": "c. 1279–1213 BCE",
 "Turin_Papyrus_Map": "c. 1150 BCE",
 "Athenian_democracy": "508/507 – 322 BCE",
-"Phidias": "5th century BCE"
+"Phidias": "5th century BCE",
+"Siege_of_Syracuse_(414–413_BCE)": "414 – 413 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -26440,7 +26442,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mytilene": ["Mytilenaeans","Mitylene"],
 "Mytilenean_Debate": ["Mytilenaean Debate","Mytilene debate"],
 "Battle_of_Mantinea": ["Battle of Mantineia"],
-"Egesta": ["Segesta","Egestaeans"],
+"Egesta": ["Segesta","Egestaeans","Segestans"],
 "Mutilation_of_the_Herms": ["mutilation of the herms"],
 "Demosthenes_(general)": ["Demosthenes son of Alcisthenes"],
 "Athenian_fleet_at_Samos": ["fleet at Samos"],
@@ -35883,7 +35885,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Persian_conquest_of_Ionia": ["Conquest of Ionia"],
 "Mortuary_Temple_of_Merneptah": ["Temple of Merneptah","Merneptah’s temple","Temple of Merenptah","Mortuary Temple of Merenptah"],
 "Harem_conspiracy": ["Harem plot against Ramesses III"],
-"Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"]
+"Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"],
+"Siege_of_Syracuse_(414–413_BCE)": ["Athenian siege of Syracuse"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52784,7 +52787,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Indigenous_peoples_of_California": ["people","north america","history"],
 "Indian_Appropriations_Act_of_1871": ["event","history","north america","law"],
 "Egyptian_sun_temple": ["architecture","history","religion","egypt","old kingdom"],
-"Persian_conquest_of_Ionia": ["event","history","warfare","greece","iran"]
+"Persian_conquest_of_Ionia": ["event","history","warfare","greece","iran"],
+"Siege_of_Syracuse_(414–413_BCE)": ["battle","event","warfare","greece","sicily"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

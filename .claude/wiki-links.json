@@ -22298,9 +22298,10 @@
    "answer": "Egesta",
    "title": "Segesta",
    "url": "https://en.wikipedia.org/wiki/Segesta",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Egesta"
+   "via": "manual",
+   "status": "ok",
+   "from": "Segesta",
+   "manual": true
   },
   "gr-554": {
    "answer": "mutilation of the Herms",

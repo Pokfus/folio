@@ -690,15 +690,15 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Argive alliance (Athens, Argos, Mantinea, Elis) | sworn in 420 BCE for 100 years; broken up in the winter of 418/417 BCE | Thucydides 5.47, 5.76–81; IG I³ 83 (`gr-549`) |
 | Melian Dialogue | set in 416 BCE; written by Thucydides, in exile from 424 BCE for 20 years; its date of composition unknown | Thucydides 5.26, 5.84–113; James 2024 (`gr-550`) |
 | Melos | raided by Nicias 426 BCE; assessed for tribute 425/424 BCE; the dialogue and the siege 416 BCE; surrender in the winter of 416/415 BCE; the Melians restored 405 BCE | Thucydides 3.91, 5.84–116; Attic Inscriptions Online, IG I³ 71 and OR 170; Xenophon (`gr-551`) |
-| Sicilian Expedition | sailed 415 BCE; destroyed 413 BCE | Thucydides 6–7; Lendering, Livius (`gr-552`) |
-| Egesta | the treaty with Athens 418/417 BCE (now favoured) or 458 BCE; the appeal 415 BCE; Carthage's invasion 409 BCE; sacked by Agathocles 307 BCE | Attic Inscriptions Online, IG I³ 11; Figueira's review; Princeton Encyclopedia (`gr-553`) |
+| Sicilian Expedition | sailed 415 BCE with 134 triremes (Thucydides; 140 in Diodorus); siege of Syracuse 414 – 413 BCE; destroyed September 413 BCE | Thucydides 6–7; Diodorus 13.2–19; Pelling 2022; D’Earmo 2013 (`gr-552`) |
+| Segesta (Egesta) | the treaty with Athens 418/417 BCE (now favoured; 458/457 BCE on the older reading); the appeal 415 BCE; Carthage destroys Selinus 409 BCE; ravaged by Agathocles 307 BCE; the unfinished temple late 5th century BCE | Thatcher 2024; Attic Inscriptions Online, IG I³ 11; Diodorus 13.43–59, 20.71 (`gr-553`) |
 | Herms | mutilated in a single night in the spring or early summer of 415 BCE, the exact night disputed (full moon in Andocides 1.38, no moon in Plutarch, Alcibiades 20); Andocides’ defence about 400/399 BCE | Thucydides 6.27–61; Andocides 1; Swan’s review of Hamel (`gr-554`) |
 | Salaminia | with the Paralus off Ionia and at Corcyra 427 BCE; sent to Sicily 415 BCE; later replaced by the ship of Ammon (named in the Constitution of the Athenians 61.7); Antigonis and Demetrias added at the end of the 4th century BCE | Thucydides 3.33, 3.77, 6.53–61; Suda On Line sigma 47 and pi 390 (`gr-555`) |
-| Siege of Syracuse | 414 – 413 BCE; the night attack on Epipolae 413 BCE; Dionysius' walls 402 – 397 BCE | Thucydides 6–7; Diodorus 13; Princeton Encyclopedia (`gr-556`) |
-| Gylippus | in Sicily 414 – 413 BCE; his theft of Lysander's silver after Aegospotami (no year: 405/404 BCE in Diodorus, after the fall of Athens in Plutarch) | Thucydides 6–7; Kulesza 2022; Diodorus 13.106 (`gr-557`) |
-| Battle of the Great Harbour | 413 BCE | Thucydides 7.59–71; Diodorus 13 (`gr-558`) |
+| Siege of Syracuse by Athens | begun in summer 414 BCE; Gylippus arrives the same summer; Plemmyrium lost in spring 413 BCE; night attack on Epipolae in summer 413 BCE; ended September 413 BCE | Thucydides 6.96–7.87; Diodorus 13.7–19; Pelling 2022; D’Earmo 2013 (`gr-556`) |
+| Gylippus | birth and death unknown; sent to Sicily 414 BCE; Nicias surrenders to him 413 BCE; the theft after Aegospotami, 405 or 404 BCE (300 of 1,500 talents in Diodorus, 30 of 1,000 in Plutarch, Nicias 28); his end told in three ways | Thucydides 6.93–7.86; Diodorus 13.106; Plutarch, Nicias 28, Lysander 16–17; Athenaeus 6.234a (`gr-557`) |
+| Battle of the Great Harbour | September 413 BCE, exact day not recorded (after the lunar eclipse of 27–28 August); about 110 ships against 76 in Thucydides, 115 against 74 in Diodorus | Thucydides 7.50–75; Diodorus 13.13–17; NASA eclipse catalogue; D’Earmo 2013 (`gr-558`) |
 | Demosthenes the general | birth unknown; first named in command 426 BCE (Aetolia, then Olpae and Idomene that winter); Pylos and Sphacteria 425 BCE; to Sicily and put to death 413 BCE (Timaeus: suicide) | Thucydides 3.91–114, 4.3–40, 7.42–86; Plutarch, *Nicias* 28; Brun 1994 (`gr-559`) |
-| Slaughter at the Assinarus | 413 BCE, late summer; Plutarch’s day is the 26th of Carneius, not the 27th, and is not turned into a modern date | Thucydides 7.84–85; Plutarch, *Nicias* 28 (`gr-560`) |
+| Slaughter at the Assinarus | 413 BCE, late summer; Plutarch’s day, the fourth from the end of Carneius (the 26th in Perrin’s translation, the 27th in another copy of it), is not turned into a modern date | Thucydides 7.84–85; Plutarch, *Nicias* 28 (`gr-560`) |
 | Decelean War | 413–404 BCE; Decelea fortified in spring 413; revolts of Chios and Miletus 412; the Four Hundred 411; Cyzicus 410; Arginusae 406; Aegospotami 405; surrender in spring 404 (no exact day); dates of 410–406 disputed | Thucydides 7.19, 8; Xenophon, Hellenica 1–2; Kulesza 2022; Behrwald 1999 (`gr-561`) |
 | Epiteichismos | no date of its own; Atalante 431 BCE; Pylos 425; Decelea spring 413; the speeches set in 432 may reflect later events | Thucydides 1.122, 1.142, 4.3–41, 7.19; Westlake 1983; de Wet 1969 (`gr-562`) |
 | Amorges | in revolt by winter 413/412 BCE; taken at Iasus in late summer 412 BCE; date of the seizure of Iasus and date of death both unknown | Thucydides 8.5, 8.28 (`gr-563`) |
@@ -1938,7 +1938,7 @@ gr-549: 420; 418
 gr-550: 416
 gr-551: 416
 gr-552: 415; 413
-gr-553: 458; 418; 415; 409; 307
+gr-553: 418; 415; 307
 gr-554: 415
 gr-555: 427; 415
 gr-556: 414; 413

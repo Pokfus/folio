@@ -821,7 +821,7 @@ the alias are the same string.
     gr-550  The Melian Dialogue
     gr-551  The siege of Melos
     gr-552  The Sicilian Expedition
-    gr-553  Egesta
+    gr-553  Segesta   (Egesta in Thucydides)
     gr-554  The mutilation of the Herms
     gr-555  The recall of Alcibiades   (carded on the `Salaminia`, the ship sent to fetch him)
     gr-556  The siege of Syracuse

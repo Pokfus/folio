@@ -811,6 +811,9 @@
     "gr-555": ["Bird"],
     "gr-547": ["Castle"],
     "gr-559": ["Palace_of_Nestor", "Olpe"],
+    "gr-552": ["Battle_of_the_Eurymedon"],
+    "gr-556": ["Battle_of_the_Eurymedon"],
+    "gr-558": ["Menander"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
