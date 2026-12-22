@@ -226,7 +226,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Samnite Wars: first / second / third | 343 – 341 BCE / 326 – 304 BCE / 298 – 290 BCE (tradition: the numbering is modern, Stek; Varro's years before 300 BCE may run several years out) | `rm-151`, `rm-152`, `rm-153`, `rm-156` |
 | the earlier treaty with the Samnites | 354 BCE (tradition) | `rm-152` |
 | the Second Samnite War / the Caudine Forks | 326 – 304 BCE / 321 BCE (conventional) | `rm-153`, `rm-154` |
-| the maniple: in use / Livy's setting | c. 350 – 100 BCE (Taylor, 2020) / 340 BCE (the Latin War) | `rm-155` |
+| the battle of Lautulae | 315 BCE (conventional; a defeat in Diodorus 19.72, undecided in Livy 9.23) | `rm-153` |
+| the maniple: in use / Livy's setting | c. 350 – 100 BCE (Taylor, 2020; others late 5th century to c. 311 BCE) / described in the Latin War of 340 BCE, but Livy 8.8 does not date the change | `rm-155`, `rm-119`, `wh-344` |
 | the Battle of Sentinum | 295 BCE (conventional) | `rm-157`, `rm-156` |
 | Jupiter's temples: the Capitol dedicated / Stator vowed and built / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
 | Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | c. 500 BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
@@ -1150,9 +1151,9 @@ rm-147: 353; 338; 90
 rm-148: 338; 329; 80
 rm-149: 334; 181
 rm-150: 367; 338; 133; 111
-rm-151: 343; 290
+rm-151: 343; 290; 321; 295
 rm-152: 343; 341
-rm-153: 326; 304
+rm-153: 326; 304; 315
 rm-154: 321
 rm-155: 350; 100
 rm-156: 298; 290
