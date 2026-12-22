@@ -797,10 +797,10 @@ safe.
 
 ### The First Intermediate Period — `eg-first-intermediate`
 
-    eg-141  Heracleopolis Magna
+    eg-141  First Intermediate Period
     eg-142  Seventh Dynasty of Egypt
     eg-143  Eighth Dynasty of Egypt
-    eg-144  Meryibre Khety
+    eg-144  Ninth Dynasty of Egypt
     eg-145  Tenth Dynasty of Egypt
     eg-146  Intef the Elder
     eg-147  Eleventh Dynasty of Egypt

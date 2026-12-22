@@ -26,11 +26,11 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10514 | the title is the article |
-| `redirect-variant` | 564 | spelling / plural / qualifier differed; same subject |
+| `ok` | 10512 | the title is the article |
+| `redirect-variant` | 565 | spelling / plural / qualifier differed; same subject |
 | `disambig-resolved` | 116 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 971 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 972 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 134 | only a disambiguation page; no link could be chosen |
@@ -40,7 +40,7 @@ accepted only when the title IS the answer. Nothing is guessed.
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (971)
+## Redirected to a differently named article — check each (972)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -171,6 +171,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `eg-069` **Shunet el-Zebib** → [Shunet El Zebib](https://en.wikipedia.org/wiki/Shunet_El_Zebib) (from `Shunet el-Zebib`)
 - `eg-072` **royal titulary** → [Ancient Egyptian royal titulary](https://en.wikipedia.org/wiki/Ancient_Egyptian_royal_titulary) (from `Royal titulary`)
 - `eg-094` **Step Pyramid of Djoser** → [Pyramid of Djoser](https://en.wikipedia.org/wiki/Pyramid_of_Djoser) (from `Step Pyramid of Djoser`)
+- `eg-144` **9th Dynasty of Egypt** → [Ninth Dynasty of Egypt](https://en.wikipedia.org/wiki/Ninth_Dynasty_of_Egypt) (from `9th Dynasty of Egypt`)
 - `eg-160` **Admonitions of Ipuwer** → [Ipuwer Papyrus](https://en.wikipedia.org/wiki/Ipuwer_Papyrus) (from `Admonitions of Ipuwer`)
 - `eg-187` **Lahun Papyri** → [Kahun Papyri](https://en.wikipedia.org/wiki/Kahun_Papyri) (from `Lahun Papyri`)
 - `eg-225` **Tell el-Maskhuta** → [Pithom](https://en.wikipedia.org/wiki/Pithom) (from `Tell el-Maskhuta`)

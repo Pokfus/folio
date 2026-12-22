@@ -17154,7 +17154,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Great_Pyramid_of_Giza": "c. 2589 – 2566 BCE",
 "Great_Sphinx_of_Giza": "c. 2613 – 2494 BCE",
 "Book_of_the_Dead": "c. 1773 BCE – 2nd century CE",
-"First_Intermediate_Period": "c. 2181 – 2055 BCE",
+"First_Intermediate_Period": "c. 2160 – 2055 BCE",
 "Middle_Kingdom_of_Egypt": "c. 2055 – 1650 BCE",
 "Hyksos": "c. 1638 – 1530 BCE",
 "New_Kingdom_of_Egypt": "c. 1550 – 1069 BCE",
@@ -24317,7 +24317,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Egyptian_sun_temple": "c. 2494 – 2345 BCE",
 "Westcar_Papyrus": "c. 1645–1550 BCE",
 "Sahure": "c. 2487–2475 BCE",
-"Nyuserre_Ini": "c. 2445–2421 BCE"
+"Nyuserre_Ini": "c. 2445–2421 BCE",
+"Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
