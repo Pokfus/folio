@@ -24353,7 +24353,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indigenous_peoples_of_California": "over 13,000 years ago – today",
 "Plains_horse_culture": "c. 1650 – 1883",
 "Indian_Appropriations_Act_of_1871": "3 March 1871",
-"Scorpion_Macehead": "c. 3100 BCE",
+"Scorpion_Macehead": "c. 3100 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35764,7 +35764,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Indian_Appropriations_Act_of_1871": ["end of treaty-making"],
 "Indian_Reorganization_Act": ["Wheeler-Howard Act"],
 "American_Indian_Movement": ["AIM"],
-"Tribal_sovereignty": ["tribal self-government"],
+"Tribal_sovereignty": ["tribal self-government"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
