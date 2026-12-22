@@ -228,6 +228,41 @@ function syntheticPool() {
     await spark.close();
   }
 
+  // The cover and reference photo have different sources, credits and zoom targets.
+  {
+    const illustrated = require("./artefact-io.js").loadArtefacts().filter((a) => a.illustration);
+    check("every illustrated entry has a local cover", illustrated.length > 0 &&
+      illustrated.every((a) => fs.existsSync(path.join(ROOT, "artefacts", a.id + ".webp"))));
+    const item = illustrated.find((a) => a.image && a.image.src);
+    const cover = "artefacts/" + item.id + ".webp";
+    const detail = await browser.newPage({ viewport: { width: 320, height: 720 }, reducedMotion: "reduce" });
+    await detail.route((u) => !u.href.startsWith(base), (r) => r.request().resourceType() === "image"
+      ? r.fulfill({ contentType: "image/png", body: PNG }) : r.abort());
+    await detail.addInitScript((id) => {
+      localStorage.folio_v1 = JSON.stringify({ artefacts: { [id]: 1 }, settings: { theme: "spark" } });
+    }, item.id);
+    await detail.goto(base + "#reliquary", { waitUntil: "domcontentloaded" });
+    const tile = detail.locator("#rqGrid .ar-tile").first();
+    check("the tile uses the square illustration", await tile.locator("img").getAttribute("src") === cover);
+    await tile.click();
+    const art = detail.locator(".ar-winart .ar-frame");
+    const ref = detail.locator(".ar-wdesc .ar-reference .card-img");
+    await art.locator("img").evaluate((im) => im.decode());
+    check("the cover is square and has its own caption", await art.locator("img").evaluate((im) =>
+      im.naturalWidth === im.naturalHeight && !!im.alt) && await art.getAttribute("data-img-src") === cover);
+    check("the description floats the original photo on the right", await ref.evaluate((el) =>
+      getComputedStyle(el.parentElement).float === "right") && await ref.getAttribute("data-img-src") === item.image.src);
+    await ref.press("Enter");
+    check("the photo opens with the original credit", await detail.locator(".iv-img").getAttribute("src") === item.image.src &&
+      await ref.getAttribute("data-img-credit") === item.image.credit);
+    await detail.keyboard.press("Escape");
+    await art.click();
+    check("the illustration zooms independently", await detail.locator(".iv-img").getAttribute("src") === cover);
+    await detail.keyboard.press("Escape");
+    await detail.locator(".ar-close").click();
+    await detail.close();
+  }
+
   /* ================= 3. the roll ================= */
   {
     // one argument only — `page.evaluate` refuses a second, so the pair travels as an object
