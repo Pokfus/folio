@@ -23312,6 +23312,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      new one at all. The element-count guard stays: that one is about the cost of the clone, which a
      direction does not change. */
   const PAGE_GHOST_MS = 340;
+  /* The transition starts at the first frame it is DRAWN on, so its clean-up is counted from there: counted from the clone,
+     a page slow to render took the outgoing copy away before it had ever been seen, and the slide was a cut (2026-12-22). */
+  const afterFirstFrame = (fn) => { if (document.hidden) fn(); else requestAnimationFrame(fn); };
   function makePageGhost(dir) {
     if (prefersReducedMotion()) return null;
     const old = view.firstElementChild;
@@ -23337,7 +23340,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ghost.removeAttribute("id");
     ghost.classList.add("page-ghost");
     ghost.setAttribute("aria-hidden", "true");
-    setTimeout(() => ghost.remove(), PAGE_GHOST_MS + 60);
+    afterFirstFrame(() => setTimeout(() => ghost.remove(), PAGE_GHOST_MS + 60));
     return ghost;
   }
   /* A page travelling a whole screen width overflows the document while it does it, and an untamed
@@ -23357,7 +23360,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function clipStageFor(ms) {
     document.body.classList.add("stage-sliding");
     clearTimeout(_clipT);
-    _clipT = setTimeout(() => document.body.classList.remove("stage-sliding"), ms);
+    afterFirstFrame(() => { clearTimeout(_clipT); _clipT = setTimeout(() => document.body.classList.remove("stage-sliding"), ms); });
   }
   /* Motion the CSS `prefers-reduced-motion` block can't cover — JS scroll options, canvas camera moves,
      the page ghost, the sheets' exits. Read live rather than cached: the OS setting can change while the
@@ -26559,6 +26562,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     setTimeout(() => { if (tourEl && TOUR_STEPS[tourAt] === st) tourGo(tourAt + 1); }, 0);
   }
 
+  /* Where the stylesheet put the tour card, read back off the computed style. A newer Chromium reports `flex-end` as `flow-end`
+     (and `flex-start` as `flow-start`), so the exact word is never compared: the docked card was then nudged like a centred one,
+     and on a phone the "A game a day" step went off the foot of the screen with its Next button (2026-12-22). */
+  const flexAt = (v, side) => v === "flex-" + side || v === "flow-" + side || v === side;
   let tourEl = null, tourAt = 0, _tourKeys = null, _tourWatch = null, _tourShift = [0, 0];
   function tourRunning() { return !!tourEl; }
   function tourStart(at) {
@@ -26727,7 +26734,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const smooth = prefersReducedMotion() ? "auto" : "smooth";
     const ov = tourEl, cardEl = ov.querySelector(".tour-card"), ovCS = getComputedStyle(ov);
     const r = t.getBoundingClientRect();
-    if (ovCS.alignItems !== "flex-end") {
+    if (!flexAt(ovCS.alignItems, "end")) {
       if (t.scrollIntoView && (r.top < 0 || r.bottom > innerHeight)) t.scrollIntoView({ block: "center", behavior: smooth });
       return;
     }
@@ -26750,7 +26757,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const list = typeof st.target === "function" ? st.target() : st.target;
     const ov = tourEl, cardEl = ov && ov.querySelector(".tour-card");
     const ovCS = ov && getComputedStyle(ov);
-    const dockTop = cardEl && ovCS.alignItems === "flex-end"
+    const dockTop = cardEl && flexAt(ovCS.alignItems, "end")
       ? innerHeight - (parseFloat(ovCS.paddingBottom) || 0) - cardEl.offsetHeight : Infinity;
     const fixed = (el) => { for (let n = el; n && n !== document.body; n = n.parentElement) if (getComputedStyle(n).position === "fixed") return true; return false; };
     let first = null;
@@ -26807,11 +26814,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        screen and there is nowhere for the nudge to move it, so the target spent most of the walkthrough
        underneath it. */
     const ovCS = getComputedStyle(ov);
-    const dock = ovCS.alignItems === "flex-end";
+    const dock = flexAt(ovCS.alignItems, "end");
     /* …and a CORNER step (the study page's, on a wide screen) is set top right by the stylesheet, which is
        read back the same way: align-items:flex-start and justify-content:flex-end. Such a card is not
        nudged either; it is where it is so as to stay off the study card. */
-    const top = ovCS.alignItems === "flex-start", right = ovCS.justifyContent === "flex-end";
+    const top = flexAt(ovCS.alignItems, "start"), right = flexAt(ovCS.justifyContent, "end");
     const baseTop = dock
       ? Math.round(innerHeight - (parseFloat(ovCS.paddingBottom) || 0) - ch)
       : top ? Math.round(parseFloat(ovCS.paddingTop) || 0)
