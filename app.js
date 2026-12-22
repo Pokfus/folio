@@ -1037,6 +1037,7 @@
     "cnh-477": ["Emperor_Wu_of_Song"],
     "cnh-472": ["Xia_dynasty"],
     "cnh-497": ["Shakya"],
+    "cnh-507": ["Jin_dynasty_(266–420)"], "cnh-508": ["Academy", "Council"],
     "cnh-484": ["Impressment"], "cnh-486": ["Impressment"], "cnh-490": ["Sangmin", "Tao"],
     "cnh-427": ["Academy"], "cnh-459": ["Academy"], "cnh-483": ["Overseer"], "cnh-429": ["Kunlun"], "cnh-495": ["Prologue"],
     "cnh-474": ["Water"],

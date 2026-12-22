@@ -19506,7 +19506,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ancient_Egyptian_agriculture": "from c. 5000 BCE",
 "Bronze": "from c. 4650 BCE",
 "Ugarit": "c. 1600 – 1200 BCE",
-"Northern_Yuan": "1368–1402",
+"Northern_Yuan": "1368–1635",
 "Hongwu_Emperor": "1328–1398",
 "Hu_Weiyong_case": "1380–1393",
 "Zhongshu_Sheng": "220–1380",
