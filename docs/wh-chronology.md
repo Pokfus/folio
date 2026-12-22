@@ -515,7 +515,7 @@ Filled batch by batch, from the source each row names.
 | Joan of Arc: lived / Orléans / captured / annulled | c. 1412 – 30 May 1431 / 8 May 1429 / 23 May 1430 / 7 July 1456 CE (the 14 July 1430 summons was not the handover) | Murray; Barrett (`wh-519`) |
 | Reconquista: conquest / Covadonga (traditional) / Toledo / Las Navas / Granada / Moriscos expelled | 711 / 718 or 722 / 1085 / 16 July 1212 / 2 January 1492 / 1609–1614 CE | García Sanjuán; Chalmeta; Bernabé-Pons (`wh-520`) |
 | Sui dynasty: ruled / reunified / Daxing / Goguryeo wars | 581 – 618 / 589 / 582 – 583 / 612 – 614 CE | Theobald; Xiong (`wh-521`) |
-| Grand Canal: Sui works / oldest section / Yuan works / World Heritage | 587 – 610 CE / 486 BCE / 1276 – 1291 CE / 2014 | Theobald; Dong (`wh-522`) |
+| Grand Canal: Sui works / oldest section / Yuan works / World Heritage | 587 – 610 CE / 486 BCE / 1276 – 1293 CE / 2014 | Theobald; Huang; Tang; Dong (`wh-522`) |
 | Tang dynasty: ruled / Zhou interregnum / revolt / dated print | 618 – 907 / 690 – 705 / 755 / 868 CE | Theobald; Linda Hall Library (`wh-523`) |
 | Chang'an: Daxing / capital / rebels / Tibetan sack / Huang Chao / wards | 582 / 583 – 904 / 756 / 763 / 881 – 883 CE / about 110 wards | Xiong; Hsueh; Theobald; Kempf et al. (`wh-524`) |
 | imperial examination: took shape / often dated / self-nomination / Ming form / abolished | 581 – 618 CE / 605 / 622 / 1384 / 2 September 1905 | Wang and Yang; Bai and Jia; Theobald (`wh-525`) |
@@ -1425,7 +1425,7 @@ wh-518: 1337; 1415; 1453
 wh-519: 1412; 1429; 1430; 1431; 1920
 wh-520: 711; 1085; 1212; 1492
 wh-521: 581; 589; 605; 610; 618
-wh-522: 486; 587; 610; 1276; 1291; 1,794
+wh-522: 486; 587; 610; 1276; 1293; 1,794
 wh-523: 618; 690; 705; 755; 907
 wh-524: 582; 904; 110
 wh-525: 581; 618; 1384; 1905
