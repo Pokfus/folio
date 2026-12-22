@@ -20662,14 +20662,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gregorian_calendar": "1582",
 "Nice_model": "2005",
 "Age_of_the_Solar_System": "c. 4.57 Gya",
-"Battle_of_the_Plains_of_Abraham": "1759",
-"Treaty_of_Paris_(1763)": "1763",
+"Battle_of_the_Plains_of_Abraham": "13 September 1759",
+"Treaty_of_Paris_(1763)": "10 February 1763",
 "Province_of_Quebec_(1763–1791)": "1763–1791",
-"George_III": "1760–1820",
+"George_III": "1738–1820",
 "George_Grenville": "1712–1770",
 "Sugar_Act": "1764",
 "Stamp_Act_1765": "1765–1766",
-"Stamp_Act_Congress": "1765",
+"Stamp_Act_Congress": "7–25 October 1765",
 "Gaspee_affair": "1772–1773",
 "Committees_of_correspondence": "1772–1774",
 "Tea_Act": "1773",
@@ -22291,7 +22291,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Japanese_coup_d'état_in_French_Indochina": "1945",
 "Second_Philippine_Republic": "1943–1945",
 "Bernard_Montgomery": "1887–1976",
-"Boston_Massacre": "1770",
+"Boston_Massacre": "5 March 1770",
 "Continental_Navy": "1775–1785",
 "1st_Rhode_Island_Regiment": "founded 1775",
 "Combined_Bomber_Offensive": "1943–1945",
@@ -24370,7 +24370,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Westcar_Papyrus": "c. 1645–1550 BCE",
 "Sahure": "c. 2487–2475 BCE",
 "Nyuserre_Ini": "c. 2445–2421 BCE",
-"Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE"
+"Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE",
+"Declaratory_Act": "18 March 1766",
+"Townshend_Acts": "1767",
+"Boston_Non-importation_agreement": "1768–1770"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
