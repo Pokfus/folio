@@ -435,11 +435,11 @@ const srv = http.createServer((rq, rs) => {
 
   await open("gr-365");
   const ae = await facts();
-  check("gr-365 has Aesop in the ancient writers, Herodotus first and the Life of Aesop last", ae.label === "Aesop in the ancient writers" && ae.rows.length === 7 && /^Herodotus/.test(ae.rows[0][0]) && /^Anonymous/.test(ae.rows[6][0]) && ae.cellFn >= 7, JSON.stringify(ae.rows.map((r) => r[0])));
+  check("gr-365 has six fables told by Greek writers, Hesiod first and Aristotle last (2026-12-22)", ae.label === "Six fables told by Greek writers" && ae.rows.length === 6 && /^Hesiod/.test(ae.rows[0][0]) && /^Aristotle/.test(ae.rows[5][0]) && ae.cellFn >= 6, JSON.stringify(ae.rows.map((r) => r[0])));
   const aeDt = await page.evaluate(() => [...document.querySelectorAll(".dt .dt-k")].map((e) => e.textContent.trim()));
-  check("gr-365's data section is the ancient prime and death and the Life, no birth", JSON.stringify(aeDt) === JSON.stringify(["Prime (ancient)", "Death (ancient)", "Life of Aesop"]), JSON.stringify(aeDt));
+  check("gr-365's data section is the traditional prime and death, the lost collection and his status, no birth", JSON.stringify(aeDt) === JSON.stringify(["Prime", "Death", "Lost collection", "Status"]), JSON.stringify(aeDt));
   check("gr-365's Phrygian is not the language and Ethiopian not the modern country", !ae.links.some((x) => /=(Phrygian_language|Ethiopia)$/.test(x)), JSON.stringify(ae.links));
-  check("gr-365 quotes the whole Hare and the Tortoise, no cut", /comfortably dozing after her fatigue/.test(ae.quote) && !/…/.test(ae.quote), ae.quote.slice(0, 60));
+  check("gr-365 quotes the Hare and the Tortoise, its cut marked", /short feet and slow pace/.test(ae.quote) && / … /.test(ae.quote), ae.quote.slice(0, 60));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const aeMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
@@ -447,9 +447,9 @@ const srv = http.createServer((rq, rs) => {
 
   await open("gr-371");
   const py = await facts();
-  check("gr-371 has Pythagoras's life, the birth first and the death last", py.label === "Pythagoras's life" && py.rows.length === 5 && py.rows[0][0] === "c. 570 BCE" && /^Born/.test(py.rows[0][2]) && py.rows[4][0] === "c. 490 BCE" && py.cellFn >= 5, JSON.stringify(py.rows.map((r) => r[0])));
+  check("gr-371 weighs seven claims about Pythagoras, rebirth first and the hammers last (2026-12-22)", py.label === "Fact or legend?" && py.rows.length === 7 && /reborn/.test(py.rows[0][0]) && /hammers/.test(py.rows[6][0]) && py.cellFn >= 7, JSON.stringify(py.rows.map((r) => r[0])));
   const pyDt = await page.evaluate(() => [...document.querySelectorAll(".dt .dt-v")].map((e) => e.textContent.replace(/\d+$/, "").trim()));
-  check("gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495", pyDt.includes("c. 490 BCE") && !pyDt.some((x) => /495/.test(x)) && pyDt.includes("Metapontum"), JSON.stringify(pyDt));
+  check("gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495", pyDt.some((x) => /^c\. 490 BCE, at Metapontum/.test(x)) && !pyDt.some((x) => /495/.test(x)), JSON.stringify(pyDt));
   check("gr-371 quotes Xenophanes's puppy (Diogenes Laertius 8.36)", /belaboured whelp/.test(py.quote), py.quote.slice(0, 60));
   check("gr-371's picture is the 960px thumbnail", /\/960px-Pythagoras_in_the_Roman_Forum/.test(py.img), py.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -1505,16 +1505,16 @@ const srv = http.createServer((rq, rs) => {
   check("gr-286's map is Athens with Salamis and Cyprus, where he died", soloLoc && soloLoc.name === "Athens" && soloLoc.also.some((a) => a.name === "Salamis") && soloLoc.also.some((a) => a.name === "Cyprus" && a.role === "death"), JSON.stringify(soloLoc));
   await open("gr-314");
   const ostr = await facts();
-  check("gr-314 has ostracism from Hipparchus to Hyperbolus, before Athens first and Hyperbolus last", ostr.label === "Ostracism, from Hipparchus to Hyperbolus" && ostr.rows.length === 8 && ostr.rows[0][0] === "Before Athens" && ostr.rows[7][0] === "Hyperbolus" && ostr.cellFn >= 10 && !ostr.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(ostr.rows.map((r) => r[0])));
-  check("…with Syracuse, Cyrene, Marathon, Xanthippus, Aristides, Xerxes, Alcibiades and Nicias linked in its cells", ["Syracuse", "Cyrene", "Battle_of_Marathon", "Xanthippus_(father_of_Pericles)", "Aristides", "Xerxes_I", "Alcibiades", "Nicias"].every((k) => ostr.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ostr.cellLinks));
-  check("gr-314's Marathon is the battle and its ostrakon the ostracon; no Hipparchus or Hippocrates of another sense", ostr.links.includes("Marathon=Battle_of_Marathon") && ostr.links.includes("ostrakon=Ostracon") && await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Hipparchus_of_Nicaea|Hipparchus_\(son_of_Peisistratus\)|Hippocrates|Pottery)$/.test(s.dataset.k))), JSON.stringify(ostr.links));
-  check("gr-314's data section is the law, the first use, the Kerameikos vote and the last use", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Law passed|First used|Kerameikos vote|Last used"));
+  check("gr-314 has the men voted out, Hipparchus first and the other cities last (2026-12-22)", ostr.label === "Men voted out of Athens" && ostr.rows.length === 8 && ostr.rows[0][1] === "Hipparchus" && ostr.rows[6][1] === "Hyperbolus" && ostr.rows[7][0] === "Elsewhere" && ostr.cellFn >= 8 && !ostr.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(ostr.rows.map((r) => r[0])));
+  check("…with Pericles, Aristides, Aegina and Xerxes linked in its cells", ["Pericles", "Aristides", "Aegina", "Xerxes_I"].every((k) => ostr.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(ostr.cellLinks));
+  check("gr-314 links no Hipparchus or Hippocrates of another sense, and its Constitution is no modern one", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Hipparchus_of_Nicaea|Hipparchus_\(son_of_Peisistratus\)|Hippocrates|Pottery|Constitution)$/.test(s.dataset.k))), JSON.stringify(ostr.links));
+  check("gr-314's data section is the law, the first use, the last use and the length of exile", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Law passed|First used|Last used|Length of exile"));
   check("gr-314's picture is the 960px thumbnail of the ostraka naming Themistocles", /upload\.wikimedia\.org\/.*\/960px-Athen_Stoa_Ostrakismos_2\.jpg/.test(ostr.img), ostr.img);
   const ostrLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-314"); return c && c.locator; });
   check("gr-314's map is plain, Athens with Samos, Syracuse, Argos, Megara and Cyrene", ostrLoc && ostrLoc.plain === true && ostrLoc.name === "Athens" && ["Samos", "Syracuse", "Argos", "Megara", "Cyrene"].every((n) => ostrLoc.also.some((a) => a.name === n)), JSON.stringify(ostrLoc));
   await open("gr-321");
   const arch = await facts();
-  check("gr-321 has the Archaic period theme by theme, the Dark Age first and city walls last", arch.label === "The Archaic period, theme by theme" && arch.rows.length === 8 && arch.rows[0][0] === "Out of the Dark Age" && arch.rows[7][0] === "City walls" && arch.cellFn >= 8 && !arch.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(arch.rows.map((r) => r[0])));
+  check("gr-321 has the Archaic period theme by theme, the Dark Age first and temples last", arch.label === "The Archaic period, theme by theme" && arch.rows.length === 7 && arch.rows[0][0] === "Out of the Dark Age" && arch.rows[6][0] === "Temples" && arch.cellFn >= 7 && !arch.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(arch.rows.map((r) => r[0])));
   check("…with the Dark Ages, Lefkandi, Cyrene, the phalanx and the hoplites linked in its cells", ["Greek_Dark_Ages", "Lefkandi", "Cyrene", "Phalanx", "Hoplite"].every((k) => arch.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(arch.cellLinks));
   check("gr-321's Learn more link is Archaic Greece, never the North American period", await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-321"); return c && c.wiki === "Archaic Greece"; }) && await page.evaluate(() => !/North_America/.test(document.querySelector("#cpgBack").innerHTML)));
   check("gr-321's picture is the 960px thumbnail of the temple of Apollo at Syracuse", /upload\.wikimedia\.org\/.*\/960px-Syracuse%2C_Sicily_%E2%80%93_Temple_of_Apollo_wide_2024\.jpg/.test(arch.img), arch.img);
@@ -1522,10 +1522,10 @@ const srv = http.createServer((rq, rs) => {
   check("gr-321's map is plain, Corinth with Lefkandi, Samos, Miletus, Mantinea, Cyrene, Syracuse and Massalia", archLoc && archLoc.plain === true && archLoc.name === "Corinth" && ["Lefkandi", "Samos", "Miletus", "Mantinea", "Cyrene", "Syracuse", "Massalia"].every((n) => archLoc.also.some((a) => a.name === n)), JSON.stringify(archLoc));
   await open("gr-338");
   const atem = await facts();
-  check("gr-338 has early temples site by site, Samos first and colonnades last", atem.label === "Early temples, site by site" && atem.rows.length === 8 && atem.rows[0][0] === "Samos" && atem.rows[7][0] === "Colonnades" && atem.cellFn >= 8 && !atem.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(atem.rows.map((r) => r[0])));
-  check("…with the Heraion of Samos, Ephesus, Dreros, the Argive Heraion and Perseus linked in its cells", ["Heraion_of_Samos", "Ephesus", "Dreros", "Heraion_of_Argos", "Perseus_(mythology)"].every((k) => atem.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(atem.cellLinks));
+  check("gr-338 has early temples site by site, Dreros first and Thermos last (2026-12-22)", atem.label === "Early temples, site by site" && atem.rows.length === 7 && /^Dreros/.test(atem.rows[0][0]) && atem.rows[6][0] === "Thermos" && atem.cellFn >= 7 && !atem.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(atem.rows.map((r) => r[0])));
+  check("…with the Heraion of Samos, Ephesus, Dreros and Corinth linked in its cells", ["Heraion_of_Samos", "Ephesus", "Dreros", "Corinth"].every((k) => atem.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(atem.cellLinks));
   check("gr-338's bronze and clay link nothing", await page.evaluate(() => ![...document.querySelectorAll("#cpgBack .ttip")].some((s) => /^(Bronze|Clay)$/.test(s.dataset.k))));
-  check("gr-338's data section is the Isthmia and Thermos temples", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Isthmia temple|Thermos temple"));
+  check("gr-338's data section is the Isthmia, Samos and Ephesus temples and the stone columns", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).join("|") === "Isthmia temple|Samos temple|Ephesus temple|Stone columns"));
   check("gr-338's picture is the 960px thumbnail of the temple of Apollo at Corinth", /upload\.wikimedia\.org\/.*\/960px-Korinth_BW_2017-10-10_10-55-28\.jpg/.test(atem.img), atem.img);
   const atemLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-338"); return c && c.locator; });
   check("gr-338's map is plain, Isthmia with Corinth, Thermos, Dreros, Samos, Ephesus, the Argive Heraion and Ano Mazaraki", atemLoc && atemLoc.plain === true && atemLoc.name === "Isthmia" && ["Corinth", "Thermos", "Dreros", "Samos", "Ephesus", "Argive Heraion", "Ano Mazaraki"].every((n) => atemLoc.also.some((a) => a.name === n)), JSON.stringify(atemLoc));

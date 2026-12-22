@@ -4273,11 +4273,9 @@
   },
   "gr-303": {
    "answer": "Tyrannicides",
-   "title": "Tyrannicide",
-   "url": "https://en.wikipedia.org/wiki/Tyrannicide",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Tyrannicides"
+   "title": "Harmodius and Aristogeiton (sculpture)",
+   "url": "https://en.wikipedia.org/wiki/Harmodius_and_Aristogeiton_(sculpture)",
+   "manual": true
   },
   "gr-304": {
    "answer": "Alcmaeonids",
@@ -4878,11 +4876,9 @@
   },
   "gr-318": {
    "answer": "Laurion",
-   "title": "Lavrio",
-   "url": "https://en.wikipedia.org/wiki/Lavrio",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Laurion"
+   "title": "Mines of Laurion",
+   "url": "https://en.wikipedia.org/wiki/Mines_of_Laurion",
+   "manual": true
   },
   "gr-319": {
    "answer": "Athenian owls",
