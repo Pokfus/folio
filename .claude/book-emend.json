@@ -1350,6 +1350,7 @@
   {"ch":5,"in":"text","from":"he said, “ and bring back the men","to":"he said, “and bring back the men","kind":"typo","why":"stray space after the opening quotation mark"},
   {"ch":5,"in":"note","from":"recent research places them(but with","to":"recent research places them (but with","kind":"run-together","why":"space lost before the bracket"},
   {"ch":6,"in":"note","from":"<i>τετάρτη</i>“ is uncertain","to":"<i>τετάρτη</i>” is uncertain","kind":"typo","why":"an opening mark where the quotation “Laconian τετάρτη” closes"},
+  {"ch":7,"in":"text","from":"he told then to depart","to":"he told them to depart","kind":"typo","why":"'then' for 'them': the sentence needs an object (7.220)"},
   {"ch":7,"in":"text","from":"was sure to prevail. choosing that Greece","to":"was sure to prevail. Choosing that Greece","kind":"typo","why":"a new sentence ('Choosing that Greece should preserve her freedom, the Athenians roused ...') begins in lower case"},
   {"ch":7,"in":"text","from":"rather than “divine ” seeing that","to":"rather than “divine” seeing that","kind":"typo","why":"stray space before the closing quotation mark"},
   {"ch":7,"in":"text","from":"for what we now say. ”</p>","to":"for what we now say.”</p>","kind":"typo","why":"stray space before the closing quotation mark"},
