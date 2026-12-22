@@ -639,17 +639,17 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Caryatids | a pair on the Siphnian Treasury c. 530 – 525 BCE; the Erechtheion’s six in place by 409/408 BCE (the survey’s “maidens”); one taken by Elgin’s agents in the early 19th century CE; the rest indoors 1979 CE | Delphi site page; Attic Inscriptions Online, IG I³ 474; Vickers 2014; YSMA (`gr-503`) |
 | Temple of Athena Nike | cult by the 6th century BCE; the decree on the priestess and temple c. 450 or c. 438 BCE, which may mean the earlier shrine; built 427 – 424 BCE by the usual dating; parapet perhaps c. 410 BCE; pulled down 1686 or 1687 CE; rebuilt 1835 – 1845, 1935 – 1940 and 2000 – 2010 CE | YSMA; Attic Inscriptions Online, AIO 314; Perseus; D’Ooge 1908 (`gr-504`) |
 | Hephaisteion | date disputed: begun c. 449 BCE and finished after 421 BCE (the usual view), or foundations c. 480 BCE and superstructure c. 465 – 460 BCE (Miles and Lynch 2024); cult statues 421 – 415 BCE; a church probably from the early 7th century CE; a museum from 1834 CE | Agora XIV; *Hesperia* 93 (2024); Attic Inscriptions Online, IG I³ 82 (`gr-505`) |
-| Odeon of Pericles | the mid-5th century BCE (prose only); burned 86 BCE in Sulla's siege, then rebuilt by Ariobarzanes | Odysseus; Rogers's review of Parigi; Vitruvius 5.9.1 (`gr-506`) |
-| Telesterion | the Peisistratid hall 550 – 510 BCE; sacked by the Persians 480 – 479 BCE; the Periclean hall undated; destroyed by Alaric 395 CE | Mylonas, Princeton Encyclopedia (`gr-507`) |
+| Odeon of Pericles | 446 – 442 BCE or c. 440 – 430 BCE, two modern estimates; burned 86 BCE in Sulla’s siege (by Aristion, says Appian; by Sulla, says Pausanias), then rebuilt by Ariobarzanes | King’s Visualisation Lab; Palinkas 2008, 124; Appian, Mithridatic Wars 38; Pausanias 1.20.4; Vitruvius 5.9.1 (`gr-506`) |
+| Telesterion | halls of the early and later 6th century BCE, the last taken down shortly before 480 BCE on one study (sacked by the Persians on the older view); the classical hall begun c. 449 BCE on one estimate; burned 170 CE; ruin usually put in 395 CE with Alaric | Ephorate of West Attica; Palinkas 2008, 99–100, 123–27; Wright’s Eunapius (`gr-507`) |
 | Pericles’ funeral oration | winter of 431/430 BCE (the timeline keeps 431); the custom of the public burial with a speech: Persian Wars (Diodorus) or 465/464 BCE (Jacoby), disputed | Thucydides 2.34; Bosworth 2000; Jacoby 1944 (`gr-508`) |
 | Aspasia | no life dates; with Pericles from the 440s BCE (c. 447 on one reckoning, before 441 on another); mocked in the *Acharnians*, 425 BCE; with Lysicles after Pericles’ death in 429 BCE (Aeschines the Socratic, through Plutarch) | Cromey 1982; Fornara and Samons 1991; Wallace’s review (`gr-509`) |
 | Metics | Citizenship law 451/450 BCE closes the way to citizenship except by decree; at least 3,000 in the Megarid, 431 BCE (Thucydides); 10,000 counted in the late 4th century BCE (Ctesicles); status gone in the 3rd century BCE (262/1 or 229/8 proposed) | Akrigg 2019; Kears 2013; Thuc. 2.31 (`gr-510`) |
 | Slavery at Athens | Debt slavery ended early in the 6th century BCE (Solon); Kephisodoros’ 16 slaves sold 414 BCE; over 20,000 fled after 413 BCE (Thucydides); total unknown, modern estimates 20,000–115,000 | Vlassopoulos 2023; IG I³ 421; Thuc. 7.27; Akrigg 2019 (`gr-511`) |
 | Poletai | Said to exist under Solon (early 6th century BCE); Attic Stelai 414 BCE; earliest surviving mine leases 367/366 BCE, latest about 300 BCE; board still attested early 2nd century BCE | Ath. Pol. 7, 47; Langdon 1991; Agora XIX P5; IG I³ 421 (`gr-512`) |
 | Grain trade | Black Sea grain in quantity only from about the end of the Peloponnesian War; Antalcidas blocks it 387 BCE; grain-tax law 374/373 BCE; Demosthenes’ 400,000 medimnoi 355/354 BCE, not said to be yearly | Braund 2007; Xen. Hell. 5.1.28; RO 26; Dem. 20.31–32 (`gr-513`) |
-| Athenian Agora | public from the early 6th century BCE (prose); remodelled 508/507 – 490 BCE on one view; damaged by the Persians 480/479 BCE; excavated from 1931 CE | Odysseus; van Wijk's review of Paga (`gr-514`) |
-| Stoa Poikile | no building year; shields from Sphacteria 425 BCE and Scione 421 BCE hung there | Jones's notes to Pausanias 1.15.4 (`gr-515`) |
-| Polygnotus | the Delphi Lesche before 467 BCE (the usual view), or 458 – 447 BCE (Robert); no life dates | Frazer 1898 (`gr-516`) |
+| Athenian Agora | when it became the public square is disputed: early 6th century BCE, after 508/507 BCE, or after 480 BCE; Persian sack 480/479 BCE; Sulla 86 BCE; Heruli 267 CE; excavated from 1931 CE | Thompson 1993; van Wijk’s review of Paga; Papadopoulos 1996; Shear 1971; ASCSA (`gr-514`) |
+| Stoa Poikile | built c. 470 – 460 BCE by the pottery under its floor; shields from Sphacteria hung there after 425 BCE; paintings removed by c. 400 CE; demolished in the 6th century CE | Shear 1984, 5–19; Pausanias 1.15.1–4 (`gr-515`) |
+| Polygnotus | birth and death unknown; active from the 470s to the mid-5th century BCE; the date of the Delphi paintings disputed: within the lifetime of Simonides if his couplet is genuine, or 458 – 447 BCE on another view | Shear 1984, 18; Frazer 1898, 359–60; Ephorate of Phocis (`gr-516`) |
 | Thucydides son of Melesias | leader of the opposition to Pericles in the 440s BCE; ostracised 444, 443 or 442 BCE, no ancient writer gives the year; the return is undated here (433 BCE is one historian’s view) | Fornara and Samons 1991 (444); Vanderpool 1974 (443); Perrin’s note on *Pericles* 14 (442) (`gr-517`) |
 | Old Oligarch | written 425 – 424 BCE (Marr and Rhodes), or 431 – 413 BCE (the Bearzot volume); proposals run from the 440s BCE into the 4th century BCE | Leão's and Rhodes's reviews (`gr-518`) |
 | Treasury of the Other Gods | Decrees usually 434/433 BCE (422/421 and 418/417 also argued); 821 talents lent 433/432–423/422 BCE; merged with Athena’s board by 405/404 BCE | IG I³ 52, 369; Bradeen 1971; Mattingly 1975; Thompson 1970 (`gr-519`) |
@@ -1887,17 +1887,17 @@ gr-502: 421; 409
 gr-503: 530; 409; 1979
 gr-504: 427; 1686; 1835
 gr-505: 480; 449; 421; 415
-gr-506: 86
-gr-507: 550; 510; 480; 479; 395
+gr-506: 446; 440; 86
+gr-507: 449; 395
 gr-508: 431
 gr-509: 425
 gr-510: 451; 431
 gr-511: 6; 413
 gr-512: 6; 414; 367
 gr-513: 387; 374; 355
-gr-514: 508; 490; 480; 1931
-gr-515: 425; 421
-gr-516: 467; 458; 447
+gr-514: 480; 1931
+gr-515: 470; 425
+gr-516: 475; 450
 gr-517: 444
 gr-518: 425; 424; 431; 413
 gr-519: 434; 433; 405
