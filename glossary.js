@@ -16893,7 +16893,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Star_Carr": "In use c. 9300 – 8500 BCE",
 "Natufian_culture": "c. 15,000 – 11,700 BP",
 "Neolithic_founder_crops": "Domestic cereals c. 10,700 – 8300 BP",
-"Cereal_domestication": "Tough ears seen c. 10,000 BP",
+"Cereal_domestication": "Tough ears seen c. 10,700 – 10,000 BP",
 "Animal_domestication": "First livestock c. 11,000 – 10,000 BP",
 "Massalia": "Founded c. 600 BCE<br>Fell to Caesar 49 BCE",
 "Emporion": "Founded c. 575 – 550 BCE<br>Roman landing 218 BCE",
