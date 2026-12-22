@@ -323,17 +323,22 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Sparta | settled c. 950 BCE after a gap in occupation; little certain before the 7th century BCE; Thermopylae 480 BCE; earthquake and helot revolt 464 BCE; empire 404 – 371 BCE; Laconia invaded and Messenia freed 370 – 369 BCE; independence lost 192 BCE; taken by Alaric 396 CE | Beck 2026; Madsen; Smith; Pagkalos (`gr-231`) |
 | Laconia | thinly peopled in the 8th century BCE; 87 survey sites in the 6th century BCE; coastal towns lost 195 BCE; the name late Roman or medieval | Madsen; Hodkinson 2003; Kennell 2003; Cartledge 1975 (`gr-232`) |
 | Messenia | conquered in the 8th – 7th centuries BCE; freed 370 – 369 BCE | Lafond's and Roy's reviews of Luraghi (`gr-233`, `gr-235`, `gr-239`, `gr-240`) |
+| Helots | Messenia conquered probably from the early 7th century BCE; great revolt 464 BCE; Messenia freed 370 – 369 BCE; Laconian helots until about Roman rule | van Wees 2003, 34–36; Cartledge 2003; Kennell 2003 (`gr-239`) |
 | Messenian Wars | conquest in the 8th – 7th centuries BCE; Pausanias ends the wars in 724 and 668 BCE; modern: first conquest early 7th century BCE, end c. 600 BCE; revolt of the 460s BCE; freed 370 – 369 BCE | Lafond; van Wees 2003; Pausanias 4.13, 4.23; Roy (`gr-235`) |
 | Lacedaemon | a ‘Lacedaemonian’ on Bronze Age Linear B tablets from Thebes; Sphacteria 425 BCE; Messenia lost 370 – 369 BCE | Beck 2026; Hawkins 2011; Roy (`gr-233`) |
 | Herakleidai of Sparta | sung of by Tyrtaeus in the 7th century BCE; the claim used for Messenia in the 360s BCE and before the Roman Senate in 25 CE; pin to delete: “c. 700 BCE”, an earliest limit | Luraghi 2003, 2014; Hall 2003 (`gr-234`) |
-| First and Second Messenian Wars | traditionally 743 – 724 and 685 – 668 BCE (Pausanias, by the Loeb notes); lowered to c. 690 – 670 and c. 640 – 600 BCE on one reconstruction | Pausanias 4.5, 4.13, 4.15, 4.23; van Wees's review of Meier (`gr-236`, `gr-237`) |
-| Tyrtaeus | prime 640 – 637 BCE (the Suda's 35th Olympiad) | Edmonds, *Elegy and Iambus* (`gr-238`) |
-| Perioikic towns | defected 370 – 369 BCE; freed from Sparta c. 195 BCE | Hawkins; Shipley's review (`gr-240`) |
-| Great earthquake; Kinadon | 464 BCE; 399 BCE | Doran's review of Thommen; Xenophon, *Hellenica* 3.3 (`gr-241`) |
-| Krypteia | first named in the 4th century BCE; a unit at Sellasia c. 222 BCE | Newman 2021 (`gr-242`) |
+| Second Messenian War | 685 – 668 BCE by tradition (Pausanias); second half of the 7th century BCE from Tyrtaeus’s date; ended c. 600 BCE on one ancient view | Pausanias 4.15, 4.23; Cartledge 1975, 242–43; van Wees 2003, 35 (`gr-237`) |
+| First Messenian War | 743 – 724 BCE by tradition (Pausanias); probably early 7th century BCE on a modern view | Pausanias 4.5, 4.13; van Wees 2003, 34 (`gr-236`) |
+| Tyrtaeus | probably mid-7th century BCE or soon afterwards; 640 – 637 BCE is the Suda’s date | Luraghi 2003, 110; Cooley 2023, 29–30 (`gr-238`) |
+| Perioikoi | 5,000 hoplites at Plataea 479 BCE; some towns defected 370 – 369 BCE; most coastal towns lost 195 BCE | Herodotus 9.11; Figueira 2003, 195; Hawkins 2011; Cartledge 1975; Shipley 2000 (`gr-240`) |
+| Spartiates | about 8,000 in 480 BCE; some 700 at Leuctra, 371 BCE; fewer than 1,000 in Aristotle's day; great earthquake in the 460s BCE (usually 464); Cinadon's plot c. 399 BCE | Doran 2011; Aristotle, Politics 2.1270a (`gr-241`) |
+| Krypteia | first described in the 4th century BCE (Plato, Laws 633); possible reform after Messenia was lost, 369 BCE; an army unit at Sellasia, 222 BCE | Psoma 2024; Nafissi 2025 (`gr-242`) |
+| Lycurgus | no historical date; first named early 5th century BCE (Simonides); Aristotle c. 776 BCE, Ephorus about a century earlier; invoked by Agis IV, Cleomenes III and Nabis, 245 – 192 BCE | Kõiv 2000, 5–6; Pedersen (`gr-243`) |
 | Great Rhetra | 7th century BCE; c. 650 BCE on one reading | Fragkaki 2015 (`gr-244`, `gr-245`, `gr-247`, `gr-249`) |
+| Great Rhetra | usually first half or middle of the 7th century BCE; c. 650 BCE on one reading | Kõiv 2000, 4; Fragkaki 2015, 35 and 49 (`gr-244`, `gr-247`, `gr-249`) |
 | Gerousia | already in the Great Rhetra, c. 650 BCE on one dating; its power broken after the coup of 227 BCE, by Pausanias's account | Fragkaki 2015; Kulesza 2022 (`gr-247`) |
 | Spartan kingship | abolished under Nabis, 207 – 192 BCE; Agis IV 245 – 241 BCE; Cleomenes III 235 – 222 BCE | Pedersen's review of Michalopoulos (`gr-245`, `gr-246`, `gr-252`) |
+| Spartan kingship | law of one king per army after Eleusis, 506 BCE; no kings after Sellasia, 222 BCE; briefly two again from 219 BCE; Nabis sole ruler, 207 – 192 BCE | Domínguez; Kennell 2003, 88–89; Lendering 2019 (`gr-245`) |
 | Agiads and Eurypontids | reigns datable from the mid-6th century BCE; Leonidas 490 – 480 BCE; Agesilaus II c. 400 – 360 BCE; Agis IV executed 241 BCE; both thrones held by Agiads 227 – 222 BCE; kingship abolished under Nabis, 207 – 192 BCE | Lendering, Livius; Kulesza 2022; Pedersen (`gr-246`) |
 | Ephorate | origin disputed, 8th – 6th century BCE; abolished by Cleomenes III 227 BCE; restored five years later (222 BCE) | Kulesza 2022; Figueira's review of Richer; Esu 2017; Lendering, Livius (`gr-248`) |
 | Apella | in the Great Rhetra, c. 650 BCE on one dating; war vote 432 BCE | Fragkaki 2015; Thucydides 1.87; Kulesza 2022 (`gr-249`) |
@@ -1531,13 +1536,13 @@ gr-235: 724; 668; 370; 369
 gr-236: 743; 724
 gr-237: 685; 668
 gr-238: 640; 637
-gr-239: 370; 369
-gr-240: 370; 369; 195
-gr-241: 464; 399; 371
+gr-239: 464; 370; 369
+gr-240: 479; 195
+gr-241: 480; 371
 gr-242: 222
-gr-243: 245; 192
+gr-243: 776
 gr-244: 650
-gr-245: 650; 207; 192
+gr-245: 506; 222
 gr-246: 490; 480; 400; 360; 207; 192
 gr-247: 650
 gr-248: 227

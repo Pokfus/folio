@@ -16944,12 +16944,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Croesus": "Reigned c. 560 – 547 BCE<br>Sardis sacked 547 or 546 BCE",
 "Olympic_Games": "Traditionally from 776 BCE<br>Held until at least 385 CE",
 "Messenian_Wars": "Conquest 8th – 7th century BCE<br>Messenia freed 370 – 369 BCE",
-"First_Messenian_War": "traditionally 743 – 724 BCE\nor c. 690 – 670 BCE",
-"Second_Messenian_War": "traditionally 685 – 668 BCE\nor c. 635 – 600 BCE",
-"Tyrtaeus": "flourished c. 640 – 633 BCE",
-"Helots": "enslaved c. 800 – 600 BCE\nfreed in Messenia 369 BCE",
-"Lycurgus": "tradition from c. 700 – 600 BCE",
-"Great_Rhetra": "proposed dates 699 – 675 or 650 – 600 BCE",
+"First_Messenian_War": "Traditionally 743 – 724 BCE<br>Perhaps early 7th century BCE",
+"Second_Messenian_War": "Traditionally 685 – 668 BCE<br>Probably later 7th century BCE",
+"Tyrtaeus": "Active 7th century BCE",
+"Helots": "Great revolt 464 BCE<br>Messenia freed 370 – 369 BCE",
+"Lycurgus": "First named early 5th century BCE",
+"Great_Rhetra": "Probably 7th century BCE",
 "Skarkos": "c. 2700 – 2500 BCE",
 "Dhaskalio": "c. 2750 – 2250 BCE",
 "Kavos": "c. 2750 – 2250 BCE",
@@ -24368,7 +24368,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Apella": "War vote 432 BCE",
 "Agiads_and_Eurypontids": "Kingship ended 207 – 192 BCE",
 "Gerousia": "In the Great Rhetra c. 650 BCE",
-"Agoge": "Relaunched after 227 BCE<br>Stopped 188 BCE"
+"Agoge": "Relaunched after 227 BCE<br>Stopped 188 BCE",
+"Perioikoi": "Fought at Plataea 479 BCE<br>Coastal towns lost 195 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
