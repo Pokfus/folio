@@ -432,9 +432,9 @@ Filled batch by batch, from the source each row names.
 | Maya script: first attested (San Bartolo) / Classic texts | c. 300 – 200 BCE / c. 250 – 900 CE | Stuart et al.; Jobbová et al. (`wh-429`) |
 | Long Count: earliest dates (Chiapa de Corzo, partly restored; Tres Zapotes, complete) / first zero sign in one (Uaxactun) / day zero (GMT, 584,283 or 584,285) | 36 BCE; 32 BCE / 357 CE / 11 – 13 August 3114 BCE | Kennett et al.; Kettunen and Helmke; Stuart et al. (`wh-430`) |
 | Teotihuacan: rapid growth / apogee / collapse | c. 100 CE / c. 250 – 550 CE / c. 550 CE (c. 400 – 500 CE by magnetic dates of 2025) | Froese et al.; Sugiyama et al.; Manzanilla; Arreola Romero et al. (`wh-431`) |
-| Chavín culture: period / temple in ruins / Gallery 3 | c. 1200 – 400 BCE (Burger: settlement from c. 950) / c. 500 BCE / c. 800 – 350 BCE | Rick et al. 2025; Kembel; Burger (`wh-432`) |
+| Chavín culture: period / temple in ruins / Gallery 3 / wide spread of the style | c. 1200 – 400 BCE (Burger: settlement from c. 950) / c. 500 BCE / c. 800 – 350 BCE / c. 900 – 400 BCE | Rick et al. 2025; Kembel; Burger; Contreras 2024 (`wh-432`) |
 | Nasca period / two Palpa sites / Paracas lines | c. 100 BCE – 650 CE / c. 400 – 650 CE / from c. 500 BCE | Sakai et al.; Rink and Bartoll; Reindel et al. (`wh-433`) |
-| Moche: used here / radiocarbon / older books / later start | c. 200 – 850 CE / c. 200 – 900 CE / c. 100 – 800 CE / c. 350 CE | Quilter et al. 2024; Koons and Alex; Dumbarton Oaks; Lobell (`wh-434`) |
+| Moche: used here / earlier radiocarbon / older books / excavators at Pañamarca | c. 400 – 850 CE (start late 4th to early 6th century) / c. 200 – 900 CE / c. 100 – 800 CE / c. 350 – 850 CE | Koons et al. 2024; Koons and Alex; Dumbarton Oaks; Lobell (`wh-434`) |
 | Norte Chico (Late Archaic) / earliest Caral | c. 3000 – 1800 BCE / 2627 BCE | Haas, Creamer and Ruiz; Field Museum (`wh-435`) |
 | Byzantine Empire: often dated / capital lost | 11 May 330 – 29 May 1453 CE (395 and the 280s also given) / 12 April 1204 – 25 July 1261 CE (the days as on `wh-437` and `wh-451`; the recapture by Alexios Strategopoulos's force, 2026-11-15 on request) | Kaldellis via Neville; Pohlsander; Woods (`wh-436`) |
 | Constantinople: inaugurated / land walls / Latin rule / Ottoman assault | 11 May 330 CE / by 413 CE / 1204 – 1261 CE / 29 May 1453 CE | Berger; Van Millingen (`wh-437`) |
@@ -1334,7 +1334,7 @@ wh-430: 3114; 36; 37
 wh-431: 100; 250; 550
 wh-432: 1200; 400; 500
 wh-433: 500; 100; 650
-wh-434: 200; 850; 500; 600
+wh-434: 400; 850; 500; 600
 wh-435: 3000; 1800; 2627
 wh-436: 330; 1453; 527; 565; 1071; 1204; 1261
 wh-437: 700; 600; 330; 1204; 1453

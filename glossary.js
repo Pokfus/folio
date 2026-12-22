@@ -17897,7 +17897,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Teotihuacan": "c. 100 – 550 CE",
 "Chavín_culture": "c. 1200 – 400 BCE",
 "Nazca_Lines": "c. 500 BCE – 650 CE",
-"Moche_culture": "c. 200 – 850 CE",
+"Moche_culture": "c. 400 – 850 CE",
 "Norte_Chico_civilisation": "c. 3000 – 1800 BCE",
 "Byzantine_Empire": "330 – 1453 CE",
 "Constantinople": "330 – 1453 CE",
