@@ -398,7 +398,7 @@ Filled batch by batch, from the source each row names.
 | Gandharan (Greco-Buddhist) art | c. 50 – 500 CE | Rienjang and Stewart (`wh-392`) |
 | Gupta Empire / Gupta era begins | c. 320 – 550 CE / 319 – 320 CE | Smith; Fleet (`wh-393`) |
 | Hindu–Arabic numerals: full system / Gwalior zero / Liber Abaci | c. 550 CE / 876 CE / 1202 | Plofker et al.; Casselman; Smith and Karpinski (`wh-394`) |
-| Classical Sanskrit court poetry (Macdonell) / poets named in an inscription | c. 200 BCE – 1100 CE / 634 CE | Macdonell (`wh-395`) |
+| Classical Sanskrit court poetry (older histories) / Kalidasa / named in an inscription / *Shakuntala* in English | c. 200 BCE – 1100 CE / probably early 5th century CE / 634 CE / 1789 | Macdonell; Ollett 2017; Ryder (`wh-395`) |
 | Eastern Zhou / its halves divided / remnant annexed | 770 – 256 BCE / 481, 475, 453 or 403 BCE / 249 BCE | Wu et al.; Chavannes; Miller et al.; Pines; Hirth (`wh-396`) |
 | Spring and Autumn period / the Annals | c. 770 – 475 BCE (`cnh-142`: c. 476) / 722 – 481 BCE | Asia for Educators; Chavannes (`wh-397`) |
 | Warring States period / other starts | c. 475 – 221 BCE / 453 or 403 BCE (`cnh-163`: 480, 403 or 376) | Asia for Educators; Pines (`wh-398`) |
@@ -1293,7 +1293,7 @@ wh-391: 127; 78; 230
 wh-392: 50; 500
 wh-393: 319; 320; 550; 380; 415
 wh-394: 550; 876; 1202
-wh-395: 200; 1100; 600; 634
+wh-395: 200; 1100; 1789
 wh-396: 770; 256; 249
 wh-397: 770; 475; 722; 481
 wh-398: 475; 221; 260
