@@ -22,7 +22,8 @@
    ============================================================================ */
 (function () {
   "use strict";
-  const SEG = window.FolioSegment;
+  // asked for when used, never kept from load time: a bundle's files run in whatever order they land, and this one may land before segment.js
+  const segLib = () => window.FolioSegment;
   const KEY = "folio.listen.v1";
   const RATES = [0.8, 1, 1.25, 1.5, 2];
   const SLEEPS = [["off", "Off"], ["15", "15 m"], ["30", "30 m"], ["ch", "End of ch."]];
@@ -118,7 +119,7 @@
     });
   }
   function addBlock(el, raw, segs, lang) {
-    const pairs = SEG.sentences(raw, lang);
+    const pairs = segLib().sentences(raw, lang);
     if (!pairs.length) return;
     const bi = blocks.length, first = sents.length;
     const blk = { el, segs, first, last: first + pairs.length - 1, chars: 0, lang };
@@ -175,9 +176,9 @@
       sp = false; out += ch; idx.push(i);
     }
     if (sp) { out = out.slice(0, -1); idx.pop(); }
-    const r = s.lang === "en" && lex ? SEG.respell(out, lex) : { text: out, map: [] };
+    const r = s.lang === "en" && lex ? segLib().respell(out, lex) : { text: out, map: [] };
     let at = 0;
-    const parts = SEG.chunks(r.text).map((p) => {
+    const parts = segLib().chunks(r.text).map((p) => {
       const k = r.text.indexOf(p, at), o = k < 0 ? at : k;
       at = o + p.length;
       return { text: p, off: o };
@@ -305,7 +306,7 @@
   // a voice's word event, carried back through the chunk, the respelling and the whitespace map
   function word(s, ear, part, e) {
     if (!hasHL || typeof e.charIndex !== "number") return;
-    const src = SEG.toSource(ear.map, part.off + e.charIndex);
+    const src = segLib().toSource(ear.map, part.off + e.charIndex);
     const ri = ear.idx[Math.min(src, ear.idx.length - 1)];
     if (ri == null) return;
     let z = ri;
@@ -545,7 +546,7 @@
   }
   function bubble(hit, x, bar) {
     const el = dock.querySelector(".ls-bubble"), s = sents[hit.i];
-    const min = Math.round(SEG.secondsFor(charsBefore(hit.i), set.rate) / 60);
+    const min = Math.round(segLib().secondsFor(charsBefore(hit.i), set.rate) / 60);
     const label = blocks[hit.k].head ? "Title" : "¶" + paraNo(hit.k);
     el.innerHTML = `<div class="ls-bubble-h">${label} · ~${min} min · release to jump</div><div class="ls-bubble-t">${esc(s.text.replace(/\s+/g, " ").slice(0, 90))}${s.text.length > 90 ? "…" : ""}</div>`;
     el.hidden = false;
@@ -623,7 +624,7 @@
     const s = sents[cur], c = ctx.getCur();
     const total = sents.reduce((n, x) => n + x.e - x.s, 0) || 1;
     const before = charsBefore(cur);
-    const left = SEG.secondsFor(total - before, set.rate), done = SEG.secondsFor(before, set.rate);
+    const left = segLib().secondsFor(total - before, set.rate), done = segLib().secondsFor(before, set.rate);
     const chName = c ? (c.intro ? "Front matter" : ctx.b.chapterWord + " " + c.n) : "";
     const blk = s ? blocks[s.b] : null;
     const where = !s ? "" : blk.head ? chName : chName + " · ¶" + paraNo(s.b) + ", sentence " + (cur - blk.first + 1) + " of " + (blk.last - blk.first + 1);
@@ -753,7 +754,7 @@
     if (open && ctx && ctx.pageEl !== c.pageEl) stop();
     ctx = c;
     const pr = (window.FOLIO_PRON_IN || []).find((x) => x && x.id === ctx.b.id);
-    lex = SEG.compile(Object.assign({ "&c.": "et cetera" }, pr ? pr.words : null));
+    lex = segLib().compile(Object.assign({ "&c.": "et cetera" }, pr ? pr.words : null));
     const fresh = !open;
     if (fresh) {
       open = true; set = loadSet(); follow = set.follow; suspended = false;

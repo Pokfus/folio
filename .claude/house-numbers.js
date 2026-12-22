@@ -37,7 +37,7 @@ const LEDGER = path.join(__dirname, "house-numbers-ledger.json");
 const UNIT = "one|two|three|four|five|six|seven|eight|nine";
 const W11 = "eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety";
 const NUM_RE = new RegExp("(?<![\\p{L}-])(" + "(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(?:" + UNIT + ")|" + W11 + ")(?![\\p{L}])(-odd)?", "giu");
-const NAME_EXCLUDE = [/Twenty-Four Histories/gi, /Twenty-four Filial Exemplars/gi, /Twenty-One Demands/gi, /Sutra of Forty-two Sections/gi, /Ninety-five Theses/gi];
+const NAME_EXCLUDE = [/Twenty-Four Histories/gi, /Twenty-four Filial Exemplars/gi, /Twenty-One Demands/gi, /Sutra of Forty-two Sections/gi, /Ninety-five Theses/gi, /\b[Tt]he (?:Thirty|Eleven)\b/g];
 
 function plain(html) {
   return String(html || "")

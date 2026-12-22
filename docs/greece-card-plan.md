@@ -821,7 +821,7 @@ the alias are the same string.
     gr-550  The Melian Dialogue
     gr-551  The siege of Melos
     gr-552  The Sicilian Expedition
-    gr-553  Egesta
+    gr-553  Segesta   (Egesta in Thucydides)
     gr-554  The mutilation of the Herms
     gr-555  The recall of Alcibiades   (carded on the `Salaminia`, the ship sent to fetch him)
     gr-556  The siege of Syracuse
@@ -843,7 +843,7 @@ the alias are the same string.
     gr-572  Battle of Cyzicus
     gr-573  The restoration of the democracy   (carded on the decree of Demophantus, the oath it was secured with)
     gr-574  Battle of Arginusae
-    gr-575  The trial of the generals   (carded on the decree of Cannonus, the law the assembly set aside to hold it)
+    gr-575  The trial of the generals   (carded on it since Dec 2026; the decree of Cannonus, once the answer, is one part)
     gr-576  Lysander
     gr-577  Battle of Aegospotami
     gr-578  The siege of Athens

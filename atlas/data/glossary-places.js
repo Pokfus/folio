@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"5c5ece088eeef1a4","counts":{"terms":1830,"points":1594,"countries":236,"windows":2927,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"01bdce5417bb0058","counts":{"terms":1830,"points":1594,"countries":236,"windows":2929,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2761,6 +2761,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"5c5ece088eeef1a4","counts":
 "Hellenion":[30.617,30.9,"site",0,0,0],
 "Henan":[113.484,33.906,"admin1","adm1:chn:cn-ha",0,13.07,110.329,31.395,116.641,36.365],
 "Hengduan_Mountains":[99,27.5,"range",0,0,0],
+"Hephaisteion":[23.731,37.985,"coord",0,0,0],
 "Heptastadion":[29.885,31.199,"site",0,0,0],
 "Heracleopolis_Magna":[30.934,29.086,"site",0,0,0],
 "Heraion_of_Argos":[22.775,37.692,"site",0,0,0],
@@ -3387,6 +3388,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"5c5ece088eeef1a4","counts":
 "Meidum":[31.157,29.388,"coord",0,0,0],
 "Meir,_Egypt":[30.711,27.409,"coord",0,0,0],
 "Mekong":[101.803,18.886,"river",0,0,0],
+"Melos":[24.42,36.74,"coord",0,0,0],
 "Memorial_Hall_of_the_Victims_in_Nanjing_Massacre_by_Japanese_Invaders":[118.744,32.036,"coord",0,0,0],
 "Memphis_(Egypt)":[31.251,29.845,"site",0,0,0],
 "Menelaion":[22.454,37.066,"site",0,0,0],

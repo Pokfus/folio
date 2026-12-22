@@ -787,6 +787,49 @@
     "gr-494": ["Overseer"],
     "gr-495": ["Overseer"],
     "gr-496": ["Overseer"],
+    "gr-508": ["Constitution"],
+    "gr-509": ["Alcibiades", "Acharnae", "Oiran", "Aeschines"],
+    "gr-517": ["The_Few", "Acharnae"],
+    "gr-534": ["Gorgias"],
+    "gr-502": ["Overseer"],
+    "gr-514": ["Council", "Tholos_tomb"],
+    "gr-527": ["Fugitive_slaves_in_the_United_States"],
+    "gr-520": ["Council"],
+    "gr-524": ["Battle_of_Dyrrhachium"],
+    "gr-529": ["Palace_of_Nestor"],
+    "gr-562": ["Palace_of_Nestor", "Desert"],
+    "gr-561": ["Cyrus_the_Great"],
+    "gr-532": ["Council"],
+    "gr-535": ["Ring_shout"],
+    "gr-539": ["Palace_of_Nestor"],
+    "gr-540": ["Palace_of_Nestor"],
+    "gr-541": ["Palace_of_Nestor"],
+    "gr-545": ["Palace_of_Nestor"],
+    "gr-546": ["Palace_of_Nestor"],
+    "gr-548": ["Truth", "Orchomenos"],
+    "gr-551": ["Persia"],
+    "gr-555": ["Bird"],
+    "gr-547": ["Castle"],
+    "gr-559": ["Palace_of_Nestor", "Olpe"],
+    "gr-552": ["Battle_of_the_Eurymedon"],
+    "gr-556": ["Battle_of_the_Eurymedon"],
+    "gr-558": ["Menander"],
+    "gr-567": ["Council"],
+    "gr-568": ["Council"],
+    "gr-569": ["Council"],
+    "gr-571": ["Abydos,_Egypt"],
+    "gr-573": ["Hostis", "Phrynichus_(tragic_poet)", "Lycurgus"],
+    "gr-576": ["Pausanias", "Cyrus_the_Great"],
+    "gr-578": ["Pausanias"],
+    "gr-577": ["Menander", "Adeimantus_of_Collytus"],
+    "gr-581": ["Constitution"],
+    "gr-583": ["Phyle"],
+    "gr-584": ["Phyle", "Pausanias"],
+    "gr-585": ["Pausanias", "Forgetting"],
+    "gr-587": ["Truth", "Persia"],
+    "gr-589": ["Cleisthenes_of_Athens"],
+    "gr-592": ["Libation"],
+    "gr-600": ["Archelaus_(general)"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
@@ -50309,9 +50352,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     paint();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => paint());
-    /* the names settle after the first paint (footnote numbers, fonts): repaint whenever the grid's own size changes, not only the box's */
+    /* the names settle after the first paint (footnote numbers, fonts): repaint whenever the grid's own size changes, not only the box's —
+       or a name's, which moves its neighbours inside a grid that keeps its size (2026-12-22: the siblings' lines stood 1–2 px off their names) */
     const grid = stage.querySelector(".fx-grid");
-    if (grid && window.ResizeObserver) { let last = ""; const ro = new ResizeObserver(() => { if (!grid.isConnected) { ro.disconnect(); return; } const r = grid.getBoundingClientRect(), k = r.width.toFixed(1) + "x" + r.height.toFixed(1); if (k !== last) { last = k; paint(); } }); ro.observe(grid); }
+    if (grid && window.ResizeObserver) { let last = ""; const names = [...grid.querySelectorAll(".fx-n")]; const ro = new ResizeObserver(() => { if (!grid.isConnected) { ro.disconnect(); return; } const r = grid.getBoundingClientRect(), k = r.width.toFixed(1) + "x" + r.height.toFixed(1) + names.map((n) => { const q = n.getBoundingClientRect(); return " " + (q.left - r.left).toFixed(1) + "," + q.width.toFixed(1); }).join(""); if (k !== last) { last = k; paint(); } }); ro.observe(grid); names.forEach((n) => ro.observe(n)); }
     return paint;
   }
   function cardOverviewHTML(c) {

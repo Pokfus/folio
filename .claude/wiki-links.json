@@ -21960,10 +21960,12 @@
   },
   "gr-511": {
    "answer": "slavery",
-   "title": "Slavery",
-   "url": "https://en.wikipedia.org/wiki/Slavery",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Slavery in ancient Greece",
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Greece",
+   "via": "manual",
+   "status": "ok",
+   "from": "Slavery",
+   "manual": true
   },
   "gr-512": {
    "answer": "poletai",
@@ -22006,17 +22008,11 @@
   },
   "gr-517": {
    "answer": "Thucydides son of Melesias",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Thucydides, son of Melesias",
-    "Thucydides (disambiguation)",
-    "Ostracism",
-    "Alopece",
-    "Laches (dialogue)"
-   ]
+   "title": "Thucydides, son of Melesias",
+   "url": "https://en.wikipedia.org/wiki/Thucydides,_son_of_Melesias",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-518": {
    "answer": "Old Oligarch",
@@ -22255,16 +22251,11 @@
   },
   "gr-548": {
    "answer": "Battle of Mantinea",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Battle of Mantinea",
-   "suggestions": [
-    "Battle of Mantinea (418 BC)",
-    "Battle of Mantinea (362 BC)",
-    "Battle of Mantinea (207 BC)"
-   ]
+   "title": "Battle of Mantinea (418 BC)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Mantinea_(418_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-549": {
    "answer": "Argive alliance",
@@ -22307,9 +22298,10 @@
    "answer": "Egesta",
    "title": "Segesta",
    "url": "https://en.wikipedia.org/wiki/Segesta",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Egesta"
+   "via": "manual",
+   "status": "ok",
+   "from": "Segesta",
+   "manual": true
   },
   "gr-554": {
    "answer": "mutilation of the Herms",
@@ -22412,25 +22404,18 @@
   },
   "gr-565": {
    "answer": "Pharnabazus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Pharnabazus",
-   "suggestions": [
-    "Pharnabazus I",
-    "Pharnabazus II",
-    "Pharnabazus III",
-    "Pharnabazus I of Iberia",
-    "Pharnabazus II of Iberia"
-   ]
+   "title": "Pharnabazus II",
+   "url": "https://en.wikipedia.org/wiki/Pharnabazus_II",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-566": {
    "answer": "Lichas",
-   "title": null,
-   "url": null,
+   "title": "Lichas (Spartan)",
+   "url": "https://en.wikipedia.org/wiki/Lichas_(Spartan)",
    "via": "manual",
-   "status": "no-article",
+   "status": "ok",
    "manual": true
   },
   "gr-567": {
@@ -22510,9 +22495,9 @@
    "answer": "decree of Cannonus",
    "title": null,
    "url": null,
-   "via": null,
+   "via": "manual",
    "status": "none",
-   "suggestions": []
+   "manual": true
   },
   "gr-576": {
    "answer": "Lysander",
@@ -22623,12 +22608,11 @@
   },
   "gr-588": {
    "answer": "City Dionysia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "City Dionysia",
-   "target": "Dionysia#City Dionysia"
+   "title": "Dionysia",
+   "url": "https://en.wikipedia.org/wiki/Dionysia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-589": {
    "answer": "tragic chorus",

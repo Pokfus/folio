@@ -38,6 +38,8 @@ const NAME_STOP = new Set(["the", "of", "and", "von", "van", "de", "der", "la", 
 /* Read by hand over every match (2026-11-19): what the picture actually shows is not the person. */
 const EXCLUDE = {
   "gr-496": "the picture is the remains of Phidias's workshop at Olympia, not Phidias",
+  "gr-530": "a portrait imagined for a book of 1629, many centuries after Archidamus II",
+  "gr-565": "a satrap's head on a coin only attributed to Pharnabazus; the naming is uncertain",
   "gr-995": "Asclepius is a god, tagged person",
   "gr-876": "a coin with Mark Antony on the other face: two people, and Antony can be a decoy",
   "wh-384": "a punch-marked coin of the period; the caption says no likeness of him survives",

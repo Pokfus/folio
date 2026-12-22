@@ -571,7 +571,7 @@ const srv = http.createServer((rq, rs) => {
   const sl = await facts();
   check("gr-511 has Kephisodoros' 16 slaves, a Thracian woman first and a Lydian woman last", sl.label === "One owner's slaves, sold in 414 BCE" && sl.rows.length === 16 && /^Thracian woman/.test(sl.rows[0][0]) && /^Lydian woman/.test(sl.rows[15][0]) && sl.cellFn >= 16, JSON.stringify(sl.rows.map((r) => r[0])));
   check("…its cells link Thrace, Syria, the Carians, the Scythians, Colchis, Malta and Lydia", ["Thrace", "Syria", "Carians", "Scythians", "Colchis", "Malta", "Lydia"].every((k) => sl.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(sl.cellLinks));
-  check("gr-511 links the pamphlet, the auction, hubris and manumission; no benefit society", ["A hostile pamphlet=Constitution_of_the_Athenians", "one auction=Poletai", "hubris=Hubris", "slaves freed=Manumission"].every((x) => sl.links.includes(x)) && !sl.links.some((x) => /=Benefit_society$/.test(x)), JSON.stringify(sl.links));
+  check("gr-511 links the pamphlet, the auction, hubris and manumission; no benefit society", ["A hostile pamphlet=Old_Oligarch", "one auction=Poletai", "hubris=Hubris", "slaves freed=Manumission"].every((x) => sl.links.includes(x)) && !sl.links.some((x) => /=Benefit_society$/.test(x)), JSON.stringify(sl.links));
   check("gr-511 quotes Aristotle's animated instrument to the end of its sentence", /animated instrument/.test(sl.quote) && /or the master slaves\.\s*$/.test(sl.quote) && !/1254a/.test(sl.quote), sl.quote.slice(-60));
   check("gr-511's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-EPMA_6667/.test(sl.img), sl.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
@@ -594,7 +594,7 @@ const srv = http.createServer((rq, rs) => {
   const tu = await facts();
   check("gr-522 has his life, his birth first and his death last", tu.label === "His life" && tu.rows.length === 9 && /^Born/.test(tu.rows[0][1]) && /^Death/.test(tu.rows[8][1]) && tu.cellFn >= 12, JSON.stringify(tu.rows.map((r) => r[0])));
   check("…its cells link the plague, Thasos, Eion, Amphipolis and Brasidas", ["Plague_of_Athens", "Thasos", "Eion", "Amphipolis", "Brasidas"].every((k) => tu.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(tu.cellLinks));
-  check("gr-522's gold-mining rights link no metal", !tu.links.some((x) => /=Gold$/.test(x)) && tu.links.includes("Thasos=Thasos"), JSON.stringify(tu.links));
+  check("gr-522's background links no metal", !tu.links.some((x) => /=Gold$/.test(x)), JSON.stringify(tu.links));
   check("gr-522's picture is the inscribed double herm", /Herodotus_and_Thucydides\.jpg$/.test(tu.img), tu.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
