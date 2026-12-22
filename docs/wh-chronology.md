@@ -564,8 +564,8 @@ Filled batch by batch, from the source each row names.
 | Kanem–Bornu: Sayfawa dynasty / court to Bornu / Idris Alooma | c. 1075 – 1846 / c. 1382 – 1387 / c. 1564 – 1596 CE | Lange; Barkindo; Magnavita (`wh-573`) |
 | Hausa Kingdoms: Rumfa of Kano / jihad of Uthman dan Fodio | c. 1463 – 1499 / 1804 – 1808 CE | Adamu; Last (`wh-574`) |
 | Kingdom of Benin: royal line begins (estimates) / Portuguese reach / British take the city | c. 1200 – 1300 / 1486 / February 1897 CE | Ryder; Bondarenko and Roese; Igbafe (`wh-575`) |
-| Benin Bronzes: plaques made / looted / returns | c. 1500 – 1700 / 1897 / 2022 and 2025 CE | Cleveland Museum of Art; Pitt Rivers Museum; Staatliche Museen zu Berlin; NPR (`wh-576`) |
-| Swahili coast: culture begins / coral mosques / Oman takes over | c. 600 – 700 / c. 1000 – 1100 / 1698 CE | Brielle et al.; Vernet (`wh-577`) |
+| Benin Bronzes: plaques made / looted / returns | c. 1500 – 1700 / 1897 / 2022, 2025 and 2026 CE | Cleveland Museum of Art; Pitt Rivers Museum; Staatliche Museen zu Berlin; Euronews; University of Cambridge (`wh-576`) |
+| Swahili coast: culture begins / Islam spreads / Oman takes over | c. 600 – 700 / c. 780 – 1100 / 1698 CE | Brielle et al.; Wynne-Jones and Fleisher; Vernet (`wh-577`) |
 | Kilwa Kisiwani: first settled / first coral building and coins / Ibn Battuta / Portuguese sack | c. 800 – 900 / c. 980 – 1000 / 1331 / 1505 CE | Horton et al.; Mayr (`wh-578`) |
 | Great Zimbabwe: occupied / walls begun / height | c. 1000 – 1800 / c. 1200 / c. 1300 – 1500 CE | Chirikure et al. (`wh-579`) |
 | Kingdom of Kongo: founding / Portuguese come / king becomes Catholic / Afonso I / Mbwila | c. 1350 – 1400 / 1483 / 1491 / 1506 – 1543 / 1665 CE | Thornton; Royal Museum for Central Africa (`wh-580`) |
@@ -1481,7 +1481,7 @@ wh-573: 1075; 1846; 1382; 1387; 1564; 1596
 wh-574: 1463; 1499; 1804; 1808
 wh-575: 1200; 1300; 1486; 1897
 wh-576: 1500; 1700; 1897; 2022; 512
-wh-577: 600; 700; 1000; 1100; 1698
+wh-577: 600; 700; 780; 1100; 1698
 wh-578: 800; 900; 980; 1000; 1331; 1505
 wh-579: 1000; 1200; 1300; 1500; 252
 wh-580: 1350; 1400; 1483; 1506; 1543; 1665
