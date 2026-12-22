@@ -175,17 +175,17 @@ Filled batch by batch, from the source each row names.
 | Lapita: Bismarcks / Remote Oceania / Tonga | c. 3,350 – 3,150 / 3,000 – 2,800 / 2,850 – 2,700 BP | `wh-157` |
 | Eastern Agricultural Complex: first crop / complex / maize important | c. 5,025 / by 3,800 / after 1,100 BP (maize present earlier) | `wh-158`; Mueller 2025 |
 | Poverty Point built | c. 3,700 – 3,100 BP | `wh-159` |
-| Andes: farming system / alpaca / guinea pig / potato | by c. 8,600 BP / 7,000 – 6,000 BP / 6000 – 2000 BCE / 3400 – 1600 BCE | `wh-160` |
+| Andes: farming begins / full system / alpaca / guinea pig / potato | c. 10,000 BP / by c. 8,600 BP / 7,000 – 6,000 or 5,500 – 3,500 BP (accounts differ) / 6000 – 2000 BCE / 3400 – 1600 BCE | `wh-160`; Dillehay et al. 2007; Yacobaccio 2021 |
 | Chinchorro mummification | c. 7,000 – 3,500 BP | `wh-161` |
 | prehistoric violence: Sima skull / Jebel Sahaba / Potočani / Tollense battle | c. 430,000 / at least 13,400 years ago / c. 4200 BCE / c. 1300 – 1250 BCE | `wh-162` |
-| oldest cord (Abri du Maras) / Shizitan fibres | c. 52,000 – 41,000 / c. 28,000 – 18,000 BP | `wh-164` |
+| oldest cord (Abri du Maras) / Shizitan fibres / oldest woven cloth (Çatalhöyük) | c. 52,000 – 41,000 / c. 28,000 – 18,000 BP / c. 6700 – 6500 BCE | `wh-164`; Bender Jørgensen et al. 2023 |
 | Ubaid period / wide spread | c. 6000 – 4000 BCE / from c. 4500 BCE | `wh-169` |
 | urban revolution: Uruk period / named / ten criteria | c. 4000 – 3200 BCE / 1936 / 1950 | Childe (`wh-170`) |
 | first writing, Mesopotamia / China | c. 3300 – 3200 BCE (c. 3200 conventional) / c. 1200 BCE | `wh-175`; agrees with `wh-001` |
 | cylinder seals in use | c. 3500 – 330 BCE | `wh-176` |
 | Mesopotamian absolute dates before c. 1500 BCE | the middle chronology (Hammurabi 1792 – 1750 BCE) | Manning et al. 2016 (`wh-171`, `wh-173`) |
 | ard marks: oldest in Europe (Sion) / Arbon yoke | c. 5100 – 4700 BCE / 3384 – 3370 BCE | van Willigen et al. 2024; Pigière and Smyth 2023 (`wh-165`) |
-| wagon-mug culture (Boleráz) formed / Ljubljana wheel / spoked wheels | by 3600 BCE / 3350 – 3100 BCE / c. 2000 BCE | `wh-166` |
+| first wheeled vehicles / wagon-mug culture (Boleráz) formed / Ljubljana wheel / spoked wheels | 3500 – 3300 BCE / by 3600 BCE / 3350 – 3100 BCE / c. 2000 BCE | Bondár 2018 (`wh-166`) |
 | Mesopotamian civilisation, first cities to Alexander | c. 3200 – 331 BCE | Getty (`wh-171`) |
 | Third Dynasty of Ur | 2112 – 2004 BCE | `wh-172` |
 | Uruk period / Uruk writing | c. 4000 – 3200 BCE / from c. 3300 BCE | `wh-173`; agrees with `wh-170` |
@@ -1062,11 +1062,11 @@ wh-156: 5,500; 5,000; 4,200; 4,000; 900; 1025; 1290
 wh-157: 3,350; 3,150; 3,000; 2,800
 wh-158: 5,025; 3,800
 wh-159: 3,700; 3,100
-wh-160: 8,600; 7,000; 6,000
+wh-160: 10,000; 8,600; 7,000; 6,000
 wh-161: 7,000; 3,500; 4,500
 wh-162: 13,400; 10,000; 4200
 wh-163: 34,000; 11,000; 5,000
-wh-164: 52,000; 41,000
+wh-164: 52,000; 41,000; 6700; 6500
 wh-167: 3100; 4,500
 wh-168: 5000
 wh-169: 6000; 4000; 4500
@@ -1075,7 +1075,7 @@ wh-173: 4000; 3200; 3300
 wh-175: 3200; 3300; 1200
 wh-176: 3500; 330
 wh-165: 5100; 4700; 3384; 3370
-wh-166: 3600; 3350; 3100; 2000
+wh-166: 3500; 3300; 3350; 3100; 2000
 wh-171: 3200; 331
 wh-172: 3200; 2112; 2004
 wh-174: 3300; 75; 2900

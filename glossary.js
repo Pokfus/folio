@@ -16996,7 +16996,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lapita_culture": "from c. 3,350 BP",
 "Eastern_Agricultural_Complex": "c. 5,025 BP – European colonisation",
 "Poverty_Point": "c. 3,700 – 3,100 BP",
-"Andean_domestication": "c. 8,600 BP – 2000 BCE",
+"Andean_domestication": "c. 10,000 BP – 2000 BCE",
 "Chinchorro_mummies": "c. 7,000 – 3,500 BP",
 "Fibre_technology": "attested from c. 52,000 BP",
 "Plough": "from c. 5100 BCE",
