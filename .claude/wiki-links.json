@@ -81251,11 +81251,12 @@
    "status": "ok"
   },
   "eg-483": {
-   "answer": "El-Kurru",
-   "title": "El-Kurru",
-   "url": "https://en.wikipedia.org/wiki/El-Kurru",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Kingdom of Kush",
+   "title": "Kingdom of Kush",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-484": {
    "answer": "Napata",
