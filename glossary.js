@@ -20727,10 +20727,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Constitutional_Convention_(United_States)": "1787",
 "Virginia_Plan": "1787",
 "New_Jersey_Plan": "1787",
-"Connecticut_Compromise": "1787",
-"Three-fifths_Compromise": "1787",
-"Fugitive_Slave_Clause": "1787",
-"Federalist_No._51": "1788",
+"Connecticut_Compromise": "16 July 1787",
+"Three-fifths_Compromise": "12 July 1787",
+"Fugitive_Slave_Clause": "29 August 1787",
+"Federalist_No._51": "6 February 1788",
 "Alexander_Hamilton": "c. 1755–1804",
 "Treaty_of_Amity_and_Commerce_(France–United_States)": "6 February 1778",
 "Decade_of_the_Brain": "1990–1999",
@@ -24374,7 +24374,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Declaratory_Act": "18 March 1766",
 "Townshend_Acts": "1767",
 "Boston_Non-importation_agreement": "1768–1770",
-"Early_American_currency": "1690–1781"
+"Early_American_currency": "1690–1781",
+"Article_One_of_the_United_States_Constitution": "1787",
+"Article_Two_of_the_United_States_Constitution": "1787",
+"United_States_Electoral_College": "1787",
+"Article_Three_of_the_United_States_Constitution": "1787"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
