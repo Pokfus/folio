@@ -22132,7 +22132,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Marian_reforms": "107 BCE",
 "Henry_Cabot_Lodge": "1850–1924",
 "Punic_Wars": "264 – 146 BCE",
-"Pompey": "c. 106 – 48 BCE",
+"Pompey": "106 – 48 BCE",
 "Marcus_Licinius_Crassus": "c. 115 – 53 BCE",
 "Maxim_Litvinov": "1876–1951",
 "NKVD": "1934–1946",
