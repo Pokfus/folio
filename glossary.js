@@ -24551,7 +24551,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ptolemy_II_Philadelphus": "reigned 285 – 246 BCE",
 "Baghdad": "founded 762 CE",
 "Siege_of_Syracuse_(414–413_BCE)": "414 – 413 BCE",
-"Trial_of_the_generals": "406 BCE"
+"Trial_of_the_generals": "406 BCE",
+"Eight_Banners": "1601–1920s"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
