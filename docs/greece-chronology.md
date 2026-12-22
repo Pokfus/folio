@@ -581,26 +581,26 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Aeschylus' *Persians* | staged 472 BCE, with Pericles as choregos | Prickard 1879; Hall 2007; Starkey's review (`gr-441`) |
 | Medism | Aegina accused 491 BCE; Thebes besieged 479 BCE | Herodotus; Rung 2005 (`gr-442`) |
 | Epigram | about 900 on stone 800 – 300 BCE; a genre, so undated | Mackail 1890; Baumbach et al. 2010 (`gr-443`) |
-| Themistoclean Wall | built 479/478 BCE | Thucydides 1.89 – 93; Ridgway's and Bäbler's reviews (`gr-444`) |
-| Piraeus wall | begun 493/492 BCE (Themistocles' archonship); 477 BCE in Diodorus; pulled down 404 BCE; razed by Sulla 87 – 86 BCE | Thucydides 1.93; Frazer; Buckler (`gr-445`) |
-| Himera; the Carthaginian invasion | 480 BCE | Lendering, Livius; Sorg; Barletta (`gr-446`, `gr-448`) |
-| Gelon | tyrant of Gela 491 BCE; Olympic victory 488 BCE; took Syracuse 485 BCE; Himera 480 BCE; died 478 BCE | Castiglioni; Fialho 2022 (`gr-447`) |
-| Marathon trophy | 490 BCE | Rhodes 2013 (`gr-449`) |
+| Themistoclean Wall | built 479/478 BCE; about 6.4 km round; the 10 m height belongs to the later all-stone wall | Thucydides 1.89–93; Theocharaki 2011 (`gr-444`) |
+| Piraeus wall | begun usually 493/492 BCE, though 483 BCE is argued; resumed about 479 – 477 BCE; pulled down 404 BCE, being rebuilt by 394 BCE, before Conon came home; destroyed by Sulla after the siege of 87 – 86 BCE | Thucydides 1.93; Lovén; Nielsen; Frazer 1898 (`gr-445`) |
+| Himera; the Carthaginian invasion | 480 BCE, the day unknown: neither Salamis' nor Thermopylae's day is accepted; Himera destroyed 409 BCE | Griffin 2005; Reinberger et al. 2021 (`gr-446`, `gr-448`) |
+| Gelon | tyrant of Gela c. 491 BCE; Olympic victory 488 BCE; took Syracuse 485 BCE; Himera 480 BCE; died 478 BCE | Griffin 2005; Lewis 2019 (`gr-447`) |
+| Marathon trophy | the battle 490 BCE; the marble column about 30 years later, by its capital; the word *tropaion* first in 467 BCE | Vanderpool 1966; Marciniak 2024 (`gr-449`) |
 | Barbarian | no line: an idea | (`gr-450`) |
 
 ## The Athenian Empire (confirmed by B48–B54, `gr-451` – `gr-520`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Delian League | founded 478/477 BCE; treasury moved to Athens 454 BCE; ended with Athens' fall in 404 BCE | Attic Inscriptions Online, IG I³ 259; Schmitt, Iranica; Nudell 2023 (`gr-451`) |
-| Hellenotamiai | created 478/477 BCE; at Athens from 454 BCE; outlived the tribute after 413 BCE | Thucydides 1.96; AIO, IG I³ 375 and 259 (`gr-452`) |
-| Phoros | first fixed 478/477 BCE; reassessed 425/424 BCE; replaced by a harbour tax 413 BCE | AIO, IG I³ 259 and 71; Nudell 2023; Thucydides 7.28 (`gr-453`) |
-| Assessment of Aristides | 478/477 BCE, the archonship of Timosthenes | *Constitution of the Athenians* 23; Blackman 1969; AIO, IG I³ 71 (`gr-454`) |
-| Cimon | first general 478 BCE; ostracised 461 BCE; died besieging Citium about 450 BCE | Girella's review of Di Cesare; Blackman 1969 (`gr-455`) |
-| Eion and Scyros | taken 476/475 BCE (477/476 BCE by Di Cesare); Scyros still Athenian under the grain-tax law of 374/373 BCE | Lendering, Livius; Girella's review; Rhodes's review of Stroud (`gr-456`, `gr-457`) |
-| Eurymedon | 466 BCE (Schmitt); 470/469 BCE (Di Cesare); about 468 BCE (Lendering) | Schmitt, Iranica; Girella's review; Lendering, Livius (`gr-458`) |
-| Revolt of Naxos | put down 470 BCE | Lendering, Livius (`gr-459`) |
-| Revolt of Thasos | 465 BCE, or 464 BCE in Oldfather's note to Diodorus; surrendered in the third year | Blackman 1969; Diodorus 11.70 (`gr-460`) |
+| Delian League | founded 478/477 BCE; treasury moved by 454/453 BCE; ended with Athens' fall in 404 BCE; 460 talents is Thucydides' disputed figure | Attic Inscriptions Online, IG I³ 259; Figueira 2023; Nudell 2023; Kulesza 2022 (`gr-451`) |
+| Hellenotamiai | created 478/477 BCE, as Thucydides implies; at Athens by 454/453 BCE; a board of 20 by 410/409 BCE; probably abolished 404 BCE | Thucydides 1.96; AIO, IG I³ 375 and 259; Blamire 2001 (`gr-452`) |
+| Phoros | first fixed 478/477 BCE; on stone from 454/453 BCE; raised 425/424 BCE (960+ or 1,460+ talents); replaced by a harbour tax 413 BCE | AIO, IG I³ 259 and 71; Nudell 2023; Thucydides 7.28 (`gr-453`) |
+| Assessment of Aristides | 478/477 BCE, the archonship of Timosthenes; its rates named again in the Peace of Nicias, 421 BCE | *Constitution of the Athenians* 23; Thucydides 5.18; Figueira 2023 (`gr-454`) |
+| Cimon | born c. 510 BCE by tradition; general from 478 BCE; ostracised 461 BCE; died c. 450 BCE besieging Citium | Zaccarini, *Studi su Cimone*; Girella's review of Di Cesare (`gr-455`) |
+| Eion and Scyros | Eion 476/475 BCE, or 477/476 BCE; Scyros usually 476/475 BCE, which is Plutarch's year for an oracle, or 470/469 BCE by Diodorus | Zaccarini 2015; Podlecki 1971; Girella's review (`gr-456`, `gr-457`) |
+| Eurymedon | c. 469 – 466 BCE, disputed: 470/469 BCE in one study, 467 or 466 BCE in Diodorus' editor | Girella's review of Di Cesare; Oldfather on Diodorus 11.60 (`gr-458`) |
+| Revolt of Naxos | c. 470 – 467 BCE, disputed; Thucydides names no year, and one study puts it after the Eurymedon | Thucydides 1.98, 1.137; Unz 1986 (`gr-459`) |
+| Revolt of Thasos | c. 465 – 463 BCE, surrendering in the third year; 464 BCE in Diodorus; one study starts it in 469 BCE | Pébarthe 1999; Diodorus 11.70; Lang 1967 (`gr-460`) |
 | Spartan earthquake; Third Messenian War | earthquake 464 BCE (469 BCE in Diodorus); the revolt from 464 BCE (469/468 BCE in Diodorus); surrender 455 BCE, or 458/457 BCE on another reckoning | Kulesza 2022; Cole 1974; Lang 1967 (`gr-461`, `gr-462`) |
 | Dismissal from Ithome; ostracism of Cimon | dismissed 462 BCE; Cimon ostracised 461 BCE; his trial over Thasos 463 BCE; recalled after Tanagra (no year) | Cole 1974; Goušchin 2019; Plutarch (`gr-463`, `gr-464`) |
 | Ephialtes and the Areopagus | the reform 462/461 BCE, the archonship of Conon; the *Eumenides* 458 BCE | *Constitution of the Athenians* 25; Wallace 1974; Ambrose's review (`gr-465`, `gr-466`) |
@@ -1830,6 +1830,18 @@ gr-444: 479; 478
 gr-445: 493; 492; 479; 477; 404; 394
 gr-446: 480
 gr-447: 491; 485; 480; 478
+gr-448: 480
+gr-449: 490
+gr-451: 478; 477; 454; 453; 404
+gr-452: 478; 477; 454; 453; 413
+gr-453: 478; 477; 454; 453; 425; 424; 413
+gr-454: 478; 477; 421
+gr-455: 510; 478; 461; 450
+gr-456: 476; 475; 477
+gr-457: 476; 475; 470; 469; 374; 373
+gr-458: 469; 466
+gr-459: 470; 467
+gr-460: 465; 463
 gr-501: 437; 432; 1645; 1909; 1917
 gr-502: 421; 425; 409; 406
 gr-503: 409; 1804; 1979
