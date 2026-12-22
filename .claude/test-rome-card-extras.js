@@ -1103,7 +1103,7 @@ const srv = http.createServer((rq, rs) => {
   check("rm-209's picture is Rothert's 1906 map of the war at 960px, not a coin", /\/960px-Rothert%2C_Bd1Bl19K1%2B2/.test(SpV.img), SpV.img);
   check("rm-209 cites every source, the Hoyos review among them", await page.evaluate(() => !!document.querySelector('#cpgBack .abstract sup.fn[data-fn="6"]')));
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
-  await page.waitForTimeout(1500);
+  await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"), n = m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; return ["Trebia", "Cannae"].every((x) => n.includes(x)); }, null, { timeout: 30000 }).catch(() => {});   // the names come in one by one on a busy machine
   const spMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
   check("rm-209's map marks Saguntum, Trebia, Lake Trasimene, Cannae, Capua, Metaurus, Zama, Rome and Carthage", ["Saguntum", "Trebia", "Lake Trasimene", "Cannae", "Capua", "Metaurus", "Zama", "Rome", "Carthage"].every((x) => spMap.includes(x)), JSON.stringify(spMap));
   await open("rm-211");
