@@ -3369,10 +3369,6 @@ body.night .gshare-text{background:#ffffff0d;}
 /* high contrast: the key caps and the card's edge take the ink, as every other border does under body.hc */
 body.hc .ks-card, body.hc .ks-row kbd{border-color:var(--ink);}
 body.hc .ks-row span{color:var(--ink);}
-.handoff-row{display:block; width:100%; text-align:left; margin:0 0 12px; padding:12px 15px; border:1px solid color-mix(in srgb, var(--indigo) 34%, var(--rule)); border-radius:12px; background:var(--card); box-shadow:var(--shadow-sm); cursor:pointer;}
-.handoff-row:hover{border-color:var(--indigo);}
-.ho-lead{display:block; font-family:var(--display); font-weight:600; font-size:calc(14.5px * var(--fs)); color:var(--indigo);}
-.ho-sub{display:block; margin-top:2px; font-family:var(--sans); font-size:calc(12.5px * var(--fs)); color:var(--ink-soft);}
 .freerecall{margin:14px 0 2px; border-top:1px solid var(--rule); padding-top:12px;}
 .fr-lab{display:block; font-family:var(--sans); font-size:calc(10.5px * var(--fs)); letter-spacing:.09em; text-transform:uppercase; color:var(--ink-quiet); margin-bottom:6px;}
 .fr-ta{display:block; width:100%; box-sizing:border-box; font-family:var(--sans); font-size:calc(13.5px * var(--fs)); line-height:1.55; color:var(--ink); background:var(--paper-2); border:1px solid var(--rule); border-radius:8px; padding:9px 11px; resize:vertical;}
