@@ -462,7 +462,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Caesar's dictatorship: held / named again / for ten years / for life | 49 – 44 BCE / 48 BCE / 46 BCE / 44 BCE | `rm-367` |
 | the Julian calendar: the reform year / in force / the Gregorian reform | 46 BCE / 1 January 45 BCE / 1582 | `rm-368` |
 | the Ides of March / the amnesty / Caesar's funeral / Philippi | 15 March 44 BCE / 17 March 44 BCE / 20 March 44 BCE / October 42 BCE | `rm-369` (Lendering, Livius.org) |
-| Brutus: born / urban praetor / died | c. 85 BCE (disputed) / 44 BCE / 42 BCE | `rm-370` |
+| Brutus: born / urban praetor / died | 85 BCE, by the usual dating (Velleius's 37th year would make it c. 78) / 44 BCE / 42 BCE | `rm-370` |
 | the cohort in use (Polybius at Ilipa) | 206 BCE | `rm-643` |
 | the cohortal legion (a modern name): cohorts in use | 206 BCE | `rm-645` |
 | the sacramentum: the tribunes' oath before Cannae (Livy) | 216 BCE | `rm-648` |
