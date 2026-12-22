@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fa4772ca8e032fb1","counts":{"terms":1818,"points":1582,"countries":236,"windows":2924,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8bfeab4628d00ea9","counts":{"terms":1819,"points":1583,"countries":236,"windows":2925,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -989,6 +989,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fa4772ca8e032fb1","counts":
 "Minneapolis":"city:1159151219",
 "Minnesota":"adm1:usa:us-mn",
 "Minsk":"city:1159151149",
+"Mirgissa":"pl:q1571695",
 "Mission_San_José_(Texas)":"pl:q6878730",
 "Mississippi_(state)":"adm1:usa:us-ms",
 "Missouri_(state)":"adm1:usa:us-mo",
@@ -2621,7 +2622,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fa4772ca8e032fb1","counts":
 "Gitega":[29.925,-3.428,"city",0,0,0],
 "Giza":[31.19,30.01,"city",0,0,0],
 "Giza_East_Field":[31.137,29.978,"region",0,0,0],
-"Giza_West_Field":[31.133,29.976,"coord",0,0,0],
+"Giza_West_Field":[31.131,29.98,"coord",0,0,0],
 "Giza_pyramid_complex":[31.133,29.976,"coord",0,0,0],
 "Gla":[23.182,38.483,"site",0,0,0],
 "Gloucester":[-2.246,51.865,"coord",0,0,0],
@@ -3412,7 +3413,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fa4772ca8e032fb1","counts":
 "Minoan_water_management":[24.91,35.21,"coord",0,0,0],
 "Minsk":[27.565,53.902,"capital",0,0,0],
 "Mireuksa":[126.954,35.944,"coord",0,0,0],
-"Mirgissa":[30.97,21.48,"coord",0,0,0],
+"Mirgissa":[31.167,21.817,"town",0,0,0],
 "Mission_San_José_(Texas)":[-98.48,29.362,"site",0,0,0],
 "Mississippi_(state)":[-89.719,32.866,"admin1","adm1:usa:us-ms",0,14.22,-91.657,30.182,-88.088,35],
 "Mississippi_River":[-89.253,29.151,"coord",0,0,0],
@@ -4612,6 +4613,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fa4772ca8e032fb1","counts":
 "Warsaw_Ghetto":[20.998,52.252,"coord",0,0,0],
 "Washington,_D.C.":[-77.011,38.901,"capital",0,0,0],
 "Washington_(state)":[-120.361,47.487,"admin1","adm1:usa:us-wa",0,12.85,-124.735,45.566,-116.879,48.993],
+"Wawat":[32.3,22.8,"coord",0,0,0],
 "Wei_River":[110.289,34.612,"river",0,0,0],
 "Weimar_Republic":[11.757,51.579,"polity","pol:weimar",1932,6.5,5.938,47.335,22.813,55.299],
 "Weiyang_Palace":[108.858,34.308,"coord",0,0,0],
@@ -4630,7 +4632,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fa4772ca8e032fb1","counts":
 "Western_Europe":[2.537,47.409,"region",0,0,0],
 "Western_Sahara":[-12.63,23.97,"country","adm0:sah",0,8.92,-17.1,20.77,-8.68,27.66],
 "Western_United_States":[-113,40,"region",0,0,0],
-"White_Chapel":[32.61,25.721,"coord",0,0,0],
+"White_Chapel":[32.658,25.718,"coord",0,0,0],
 "White_Cloud_Temple":[116.36,39.91,"coord",0,0,0],
 "White_Horse_Temple":[112.468,34.682,"coord",0,0,0],
 "White_Mountains_(New_England)":[-71.31,44.27,"range",0,0,0],
