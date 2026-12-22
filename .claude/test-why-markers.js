@@ -32,7 +32,8 @@ function sliceConst(name) {
   if (!m) { console.error("ERROR: could not find const " + name + " in app.js"); process.exit(2); }
   return m[0];
 }
-const LIB = [sliceConst("WHY_MAX"), sliceConst("ELAB_CHEV"), sliceFn("cardWhy"), sliceFn("elabPromptHTML"), sliceFn("wireFootnotes")].join("\n");
+// escInline since 2026-12-22: the block's questions and answers keep their <i> and <b> through it (app.js, 2026-11-26)
+const LIB = [sliceConst("WHY_MAX"), sliceConst("ELAB_CHEV"), sliceFn("cardWhy"), sliceFn("escInline"), sliceFn("elabPromptHTML"), sliceFn("wireFootnotes")].join("\n");
 
 let pass = 0, fail = 0;
 const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? "  " + x : "")); } else { fail++; console.log("FAIL  " + n + (x ? "  " + x : "")); } };

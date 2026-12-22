@@ -304,7 +304,7 @@ const SETTINGS = {
        ANSWER BEFORE REVEALING, RECALL IN FULL and SCHEDULING went to the Settings page as one choice for every
        deck (same request) — so the list is the session rows, the browser, the allowance rows and Remove. */
     check("holding a deck's row opens its options",
-      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Browse your cards", "Custom study", "Cram", "Daily limits", "Ready by a date", "Skip today", "Remove"]),
+      menu.open && JSON.stringify(menu.items) === JSON.stringify(["Review order", "Browse your cards", "Custom study", "Cram", "Export for Anki", "Daily limits", "Ready by a date", "Skip today", "Remove"]),   // Export for Anki joined it in Nov 2026 (ankiExportEntry; 2026-12-22)
       JSON.stringify(menu.items));
 
     /* THE ORDER IS PER DECK, AND THE REVIEW'S IS THE GLOBAL. Asserted on both entries because they are
@@ -318,6 +318,10 @@ const SETTINGS = {
       document.querySelector('.dm-cycle[data-act="order"]').click();
       return { open: !!document.querySelector(".deck-menu"), chip: document.querySelector('.dm-cycle[data-act="order"] .dm-cyval').textContent };
     });
+    /* A deck with no order of its own opens in By difficulty now (changelog: "opens in By difficulty instead of Ordered"), so the
+       first step is Ordered and the second Random (2026-12-22). */
+    const first = await stepOrder();
+    check("...the first step from the default, By difficulty, is Ordered", first.open && first.chip === "Ordered", JSON.stringify(first));
     const flipped = await stepOrder();
     await page.waitForTimeout(300);
     const storedRandom = await page.evaluate(() => {

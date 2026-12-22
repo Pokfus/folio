@@ -8,7 +8,7 @@ const s=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split("?")[0]);
 fs.readFile(f,(e,d)=>{if(e){r.writeHead(404);r.end();return;}r.writeHead(200,{"Content-Type":T[path.extname(f)]||"application/octet-stream"});r.end(d);});});
 (async()=>{await new Promise(r=>s.listen(5603,r));
 const b=await chromium.launch({...(process.env.FOLIO_CHROMIUM?{executablePath:process.env.FOLIO_CHROMIUM}:{})});
-const p=await b.newPage();const errs=[];
+const p=await b.newPage();p.setDefaultNavigationTimeout(120000);const errs=[];
 /* THE ACCOUNT DATABASE IS HELD OPEN, AND THAT IS WHAT MAKES SECTION 4's LAST CHECK MEAN ANYTHING
    (Sep 2026, after this suite went red on CI and green here).  "…and inventing no figures before the
    database has answered" asserted that the People panel draws NO tiles, on the reasoning that a
@@ -36,7 +36,9 @@ await p.evaluate(()=>{const t=document.querySelector('.admin-tab[data-atab="card
 await p.waitForTimeout(600);
 check("admin page renders", await p.evaluate(()=>!!document.querySelector("#adminEditor, .admin-wrap, .admin-cols")));
 const opened=await p.evaluate(()=>{const r=document.querySelector(".admin-card-row .acr-open");if(r){r.click();return true;}return false;});
-await p.waitForTimeout(700);
+/* 2026-12-22: the card's heavy half is fetched before the form is drawn ("Loading this card…"), so wait for the FORM: a fixed
+   700 ms read the placeholder as "no live fields" on a busy machine. */
+await p.waitForSelector(".ces-field",{timeout:60000}).catch(()=>{}); await p.waitForTimeout(300);
 check("card opens in editor", opened);
 const ed=await p.evaluate(()=>({fields:document.querySelectorAll(".ces-field").length,
   linked:document.querySelectorAll('.ces-field[data-field="abstract"] .ttip[data-k]').length}));
@@ -133,7 +135,7 @@ check("...and inventing no figures before the database has answered", dash.peopl
 await p.evaluate(()=>{const t=document.querySelector('.admin-tab[data-atab="cards"]'); if(t) t.click();});
 await p.waitForTimeout(700);
 await p.evaluate(()=>{const r=document.querySelector("#adminListItems [data-open]"); if(r) r.click();});
-await p.waitForTimeout(900);
+await p.waitForSelector(".deck-pick-item",{state:"attached",timeout:60000}).catch(()=>{}); await p.waitForTimeout(300);   // the form, not a guess at it (2026-12-22)
 const dp=await p.evaluate(()=>({
   radios:document.querySelectorAll('.deck-pick-item input[type="radio"]').length,
   boxes:document.querySelectorAll('.deck-pick-item input[type="checkbox"]').length,

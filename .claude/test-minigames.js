@@ -522,8 +522,9 @@ function crosswordForPage(cells) {
         const summaries = [...document.querySelectorAll(".home-week, .home-trio")].filter((el) => el.offsetHeight);
         const tiles = [...document.querySelectorAll(".game-tile")];
         return {
-          ordered: summaries.length === 1 && box(document.querySelector(".active-decks")).bottom <= box(summaries[0]).top &&
-            box(summaries[0]).bottom <= box(document.querySelector(".games-sec")).top,
+          // the games stand directly below the quote and the totals close the collections: 6c13ef09, 2026-12-21, after 36fa2ac8 the same day put them the other way round (2026-12-22)
+          ordered: summaries.length === 1 && box(document.querySelector(".games-sec")).bottom <= box(document.querySelector(".active-decks")).top &&
+            box(document.querySelector(".active-decks")).bottom <= box(summaries[0]).top,
           inline: tiles.length > 0 && tiles.every((tile) => {
             const icon = box(tile.querySelector(".gt-glyph")), title = box(tile.querySelector(".gt-title"));
             return icon.right <= title.left && icon.top < title.bottom && title.top < icon.bottom &&
@@ -531,7 +532,7 @@ function crosswordForPage(cells) {
           }),
         };
       });
-      check("[spark] study summary between collections and games at " + width, layout.ordered);
+      check("[spark] games, then collections, then the study summary at " + width, layout.ordered);
       check("[spark] short tiles with icons beside their titles at " + width, layout.inline);
     }
     await ctx.close();

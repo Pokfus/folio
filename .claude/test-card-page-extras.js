@@ -31,6 +31,10 @@ const srv = http.createServer((rq, rs) => {
     await page.waitForFunction(() => document.querySelector("#cpgBack .abstract .ttip"), null, { timeout: 60000 });
     await page.waitForTimeout(600);
   };
+  /* how many sources a card carries, read off the card (2026-12-22): the World History audits of December 2026 (docs/full-audits/wh-001-100.md, wh-101-200.md) added
+     sources and moved markers, and a count typed here goes stale each time while the guard is that a table's marker points INSIDE the card's own list */
+  const nsrc = (id) => page.evaluate((id) => { const c = (window.CARD_DATA || []).find((x) => x.id === id); return (c && c.sources || []).length; }, id);
+  const inList = async (id, fns) => { const n = await nsrc(id); return n >= 5 && fns.every((x) => x >= 1 && x <= n); };
   const egypt = () => page.evaluate(() => [...document.querySelectorAll("#cpgBack .abstract .ttip")].filter((s) => s.textContent === "Egypt").map((s) => s.dataset.k));
 
   await open("wh-200");
@@ -96,7 +100,7 @@ const srv = http.createServer((rq, rs) => {
   check("…and its cells' footnote markers are numbered with the card's sources", t.fns.length === 8 && t.fns.every((x) => /^\d+$/.test(x)) && t.fns.includes("16"), JSON.stringify(t.fns));
   check("…with no markup shown as text", !t.escaped);
   check("wh-003 quotes Darwin from the Library", /grinding chipped flints/.test(t.quote), t.quote.slice(0, 60));
-  check("wh-003's Bronze Age row cites source 13 only (dateCites)", /3300 BCE\s*13$/.test(t.bronze.trim()), t.bronze);
+  check("wh-003's Ended row (the Bronze Age, c. 3300 BCE) cites source 13 only (dateCites)", /3300 BCE, region by region\s*13$/.test(t.bronze.trim()), t.bronze);
   /* 6. wh-004: the family table, the Skull link, the hand links, the Chimpanzee term, the data section's pinned citation */
   await open("wh-004");
   const h = await page.evaluate(() => {
@@ -110,13 +114,13 @@ const srv = http.createServer((rq, rs) => {
     };
   });
   check("wh-004's table: the human family, eight rows", h.label === "The human family, oldest first" && h.rows === 8, JSON.stringify(h).slice(0, 200));
-  check("…every footnote in it resolves to one of the card's 26 sources (more than 24 since SRC_MAX is 50)", h.fns.length > 20 && h.fns.includes(25) && h.fns.includes(26) && h.fns.every((n) => n >= 1 && n <= 26), JSON.stringify(h.fns));
+  check("…every footnote in it resolves to one of the card's own sources", h.fns.length > 20 && await inList("wh-004", h.fns), JSON.stringify(h.fns));
   check("wh-004 links Skull (now a general entry, 2026-12-12), Omo_remains, Lactase_persistence, Hominini and Chimpanzee", ["Skull", "Omo_remains", "Lactase_persistence", "Hominini", "Chimpanzee"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
   check("wh-004's 'Our species' row cites source 2 only", /years ago\s*2$/.test(h.sp.trim()), h.sp);
   /* 7. A TABLE'S CELLS ARE GLOSSARY-LINKED, one pass each (2026-12-12): every hominin of wh-004's table, even those the Background linked */
   const cells = await page.evaluate(() => [...document.querySelectorAll("#cpgBack .card-example td .ttip")].map((s) => s.dataset.k));
   check("wh-004's table links each hominin in its own cell", ["Sahelanthropus", "Ardipithecus", "Australopithecus", "Paranthropus", "Homo_habilis", "Homo_erectus", "Neanderthal", "Homo_sapiens"].every((k) => cells.includes(k)), JSON.stringify(cells));
-  check("wh-004's Background links the new terms Paleoanthropology, Great_ape and Gorilla", ["Paleoanthropology", "Great_ape", "Gorilla"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
+  check("wh-004's Background links the new terms Paleoanthropology, Great_ape and Bipedalism (the gorilla left the text in the December 2026 audit)", ["Paleoanthropology", "Great_ape", "Bipedalism"].every((k) => h.all.includes(k)), JSON.stringify(h.all));
   /* 8. wh-035 (2026-12-12): Neanderthals beside us, the Denisovans in the question, Darwin, the hand and alias links */
   await open("wh-035");
   const nd = await page.evaluate(() => {
@@ -163,10 +167,10 @@ const srv = http.createServer((rq, rs) => {
     };
   });
   check("wh-051's window: the ice sheets as shaded shelf rings", ia.area >= 8 && ia.kind === "shelf", JSON.stringify(ia).slice(0, 200));
-  check("wh-051's table: Earth's ice ages, six rows, every footnote one of its 18 sources", ia.label === "Earth's ice ages, oldest first" && ia.rows === 6 && ia.fns.length >= 12 && ia.fns.every((x) => x >= 1 && x <= 18), JSON.stringify(ia.fns));
+  check("wh-051's table: Earth's ice ages, six rows, every footnote one of its own sources", ia.label === "Earth's great ice ages, oldest first" && ia.rows === 6 && ia.fns.length >= 12 && await inList("wh-051", ia.fns), JSON.stringify(ia.fns));
   check("wh-051 quotes Darwin on the ruins of a house burnt by fire", /ruins of a house burnt by fire/.test(ia.quote), ia.quote.slice(0, 60));
   check("wh-051 links Glacial_erratic, Huronian_glaciation, Late_Paleozoic_icehouse, Gondwana and Last_Glacial_Maximum, not Water or Ice", ["Glacial_erratic", "Huronian_glaciation", "Late_Paleozoic_icehouse", "Gondwana", "Last_Glacial_Maximum"].every((k) => ia.all.includes(k)) && !ia.all.includes("Water") && !ia.all.includes("Ice"), JSON.stringify(ia.all));
-  check("wh-051's data section spells out 'million years ago'", /million years ago/.test(ia.dt) && !/Mya/.test(ia.dt), ia.dt);
+  check("wh-051's data section writes deep time in the compact notation, c. 34 Mya (docs/date-lines.md; spelt out until the December 2026 audit)", /c\. 34 Mya/.test(ia.dt) && !/million years ago/.test(ia.dt), ia.dt);
   /* 11. wh-054 (2026-12-12): how foragers lived, Lucretius on life before the plough, the foragers' map, the new terms, the Pacific coast's own link */
   await open("wh-054");
   const hg = await page.evaluate(() => {
@@ -180,10 +184,10 @@ const srv = http.createServer((rq, rs) => {
       map: !!host,
     };
   });
-  check("wh-054's table: how foragers lived, five rows, every footnote one of its 13 sources", hg.label === "How foragers lived" && hg.rows === 5 && hg.fns.length >= 10 && hg.fns.every((x) => x >= 1 && x <= 13), JSON.stringify(hg).slice(0, 200));
+  check("wh-054's table: how foragers lived, five rows, every footnote one of its own sources", hg.label === "How foragers lived" && hg.rows === 5 && hg.fns.length >= 10 && await inList("wh-054", hg.fns), JSON.stringify(hg).slice(0, 200));
   check("wh-054 quotes Lucretius on men before the plough", /roving habit of wild beasts/.test(hg.quote), hg.quote.slice(0, 60));
   check("wh-054 has a map window", hg.map);
-  check("wh-054 links Neolithic_Revolution, Pacific_Northwest_Coast, Ethnographic_analogy and Central_African_foragers, not Pacific_Ocean", ["Neolithic_Revolution", "Pacific_Northwest_Coast", "Ethnographic_analogy", "Central_African_foragers"].every((k) => hg.all.includes(k)) && !hg.all.includes("Pacific_Ocean"), JSON.stringify(hg.all));
+  check("wh-054 links Neolithic_Revolution, Pacific_Northwest_Coast, Ethnographic_analogy and Central_African_foragers, its Background's Pacific coast not the ocean", ["Neolithic_Revolution", "Pacific_Northwest_Coast", "Ethnographic_analogy", "Central_African_foragers"].every((k) => hg.all.includes(k)) && await page.evaluate(() => { const a = [...document.querySelectorAll("#cpgBack .abstract .ttip")]; return a.some((s) => s.dataset.k === "Pacific_Northwest_Coast" && /Pacific coast/.test(s.textContent)) && !a.some((s) => s.dataset.k === "Pacific_Ocean"); }), JSON.stringify(hg.all));
   /* 12. wh-075 (2026-12-12): the oldest cave paintings, Pliny on the shadow, the caves' map, the new terms, no wrong senses */
   await open("wh-075");
   const cv = await page.evaluate(() => {
@@ -212,10 +216,10 @@ const srv = http.createServer((rq, rs) => {
       map: !!document.querySelector("#cpgBack .card-loc .map-card"),
     };
   });
-  check("wh-082's table: the evidence for early archery, eight rows, every footnote one of its 14 sources", bw.label === "The evidence for early archery" && bw.rows === 8 && bw.fns.length >= 8 && bw.fns.every((x) => x >= 1 && x <= 14), JSON.stringify(bw).slice(0, 200));
+  check("wh-082's table: the evidence for early archery, eight rows, every footnote one of its own sources", bw.label === "The evidence for early archery" && bw.rows === 8 && bw.fns.length >= 8 && await inList("wh-082", bw.fns), JSON.stringify(bw).slice(0, 200));
   check("wh-082 quotes the Odyssey: Odysseus strings the great bow", /without effort did Odysseus string the great bow/.test(bw.quote), bw.quote.slice(0, 60));
   check("wh-082 has a map window", bw.map);
-  check("wh-082 links Fa-Hien_Lena, Grotte_Mandrin, Stellmoor, Sub-Saharan_Africa, Arrowhead and Yew, not Faxian or Sahara", ["Fa-Hien_Lena", "Grotte_Mandrin", "Stellmoor", "Sub-Saharan_Africa", "Arrowhead", "Yew"].every((k) => bw.all.includes(k)) && !["Faxian", "Sahara"].some((k) => bw.all.includes(k)), JSON.stringify(bw.all));
+  check("wh-082 links Fa-Hien_Lena, Grotte_Mandrin, Stellmoor, Sibudu_Cave, Arrowhead and Yew, not Faxian or Sahara", ["Fa-Hien_Lena", "Grotte_Mandrin", "Stellmoor", "Sibudu_Cave", "Arrowhead", "Yew"].every((k) => bw.all.includes(k)) && !["Faxian", "Sahara"].some((k) => bw.all.includes(k)), JSON.stringify(bw.all));
   /* 14. wh-084 (2026-12-12): the mammoth's dated steps, Jefferson on the mammoth, the fossil range on the map, the new terms, not the continents */
   await open("wh-084");
   const wm = await page.evaluate(() => {
@@ -229,7 +233,7 @@ const srv = http.createServer((rq, rs) => {
       area: host ? (host.getAttribute("data-map-area") || "").split(";").length : 0,
     };
   });
-  check("wh-084's table: from Beringia to Wrangel Island, eight rows, every footnote one of its 19 sources", wm.label === "From Beringia to Wrangel Island" && wm.rows === 8 && wm.fns.length >= 8 && wm.fns.every((x) => x >= 1 && x <= 19), JSON.stringify(wm).slice(0, 200));
+  check("wh-084's table: from Beringia to Wrangel Island, eight rows, every footnote one of its own sources", wm.label === "From Beringia to Wrangel Island" && wm.rows === 8 && wm.fns.length >= 8 && await inList("wh-084", wm.fns), JSON.stringify(wm).slice(0, 200));
   check("wh-084 quotes Jefferson asking why he inserts the mammoth", /why I insert the mammoth/.test(wm.quote), wm.quote.slice(0, 60));
   check("wh-084's map shades the fossil range in two rings split at the date line", wm.area === 2, String(wm.area));
   check("wh-084 links Mammoth_steppe, Wrangel_Island, Mezhyrich, Asian_elephant and African_bush_elephant, not Asia or Savanna", ["Mammoth_steppe", "Wrangel_Island", "Mezhyrich", "Asian_elephant", "African_bush_elephant"].every((k) => wm.all.includes(k)) && !["Asia", "Savanna"].some((k) => wm.all.includes(k)), JSON.stringify(wm.all));
@@ -247,7 +251,7 @@ const srv = http.createServer((rq, rs) => {
       area: host ? (host.getAttribute("data-map-area") || "").split(";").filter(Boolean).length : 0,
     };
   });
-  check("wh-117's table: where domestication began, eleven rows, every footnote one of its 16 sources", dm.label === "Where domestication began" && dm.rows === 11 && dm.fns.length >= 11 && dm.fns.every((x) => x >= 1 && x <= 16), JSON.stringify(dm).slice(0, 200));
+  check("wh-117's table: where domestication began, eleven rows, every footnote one of its own sources", dm.label === "Where domestication began" && dm.rows === 11 && dm.fns.length >= 11 && await inList("wh-117", dm.fns), JSON.stringify(dm).slice(0, 200));
   check("wh-117 quotes Darwin on unconscious selection", /which may be called Unconscious/.test(dm.quote), dm.quote.slice(0, 60));
   check("wh-117's map shades its ten centres as regions, not dots", dm.map && dm.area === 10, String(dm.area));
   check("wh-117 links Last_Glacial_Period, Selective_breeding, Capture_myopathy and Legume, not Netherlands, Germany, Ice_Age or the Ottoman millet", ["Last_Glacial_Period", "Selective_breeding", "Capture_myopathy", "Legume"].every((k) => dm.all.includes(k)) && !["Netherlands", "Germany", "Ice_Age", "Millet_(Ottoman_Empire)"].some((k) => dm.all.includes(k)), JSON.stringify(dm.all));
@@ -277,7 +281,7 @@ const srv = http.createServer((rq, rs) => {
       sites: (loc.also || []).filter((a) => a.role === "site").length,
     };
   });
-  check("wh-128's table: the first pots region by region, nine rows, every footnote one of its 15 sources", pt.label === "The first pots, region by region" && pt.rows === 9 && pt.fns.length >= 9 && pt.fns.every((x) => x >= 1 && x <= 15), JSON.stringify(pt).slice(0, 200));
+  check("wh-128's table: the first pots region by region, nine rows, every footnote one of its own sources", pt.label === "The first pots, region by region" && pt.rows === 9 && pt.fns.length >= 9 && await inList("wh-128", pt.fns), JSON.stringify(pt).slice(0, 200));
   check("wh-128 quotes Jeremiah at the potter's house", /went down to the potter.s house/.test(pt.quote), pt.quote.slice(0, 60));
   check("wh-128's map marks its sites in gold: Xianrendong and seven more", pt.map && pt.sites === 7, String(pt.sites));
   check("wh-128 links Tell_Sabi_Abyad, Yuchanyan_Cave, Boncuklu_Höyük, Pavlov's site, Potter's_wheel and Baltic_Sea, not Ivan_Pavlov, Sabi_(Korea), Baltic_states or Water", ["Tell_Sabi_Abyad", "Yuchanyan_Cave", "Boncuklu_Höyük", "Pavlov_(Břeclav_District)", "Potter's_wheel", "Baltic_Sea"].every((k) => pt.all.includes(k)) && !["Ivan_Pavlov", "Sabi_(Korea)", "Baltic_states", "Water"].some((k) => pt.all.includes(k)), JSON.stringify(pt.all));
@@ -295,7 +299,7 @@ const srv = http.createServer((rq, rs) => {
       roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
     };
   });
-  check("wh-139's table: what came to Stonehenge, five rows, every footnote one of its 13 sources", sh.label === "What came to Stonehenge" && sh.rows === 5 && sh.fns.length >= 5 && sh.fns.every((x) => x >= 1 && x <= 13), JSON.stringify(sh).slice(0, 200));
+  check("wh-139's table: what came to Stonehenge, five rows, every footnote one of its own sources", sh.label === "What came to Stonehenge" && sh.rows === 5 && sh.fns.length >= 5 && await inList("wh-139", sh.fns), JSON.stringify(sh).slice(0, 200));
   check("wh-139 quotes Franklin stopping to view Stonehenge", /to view Stonehenge on Salisbury Plain/.test(sh.quote), sh.quote.slice(0, 60));
   check("wh-139's map: Stonehenge alone in gold, its two other places red dots (no role)", sh.map && sh.roles === 0 && sh.dots === 2, JSON.stringify([sh.roles, sh.dots]));
   check("wh-139 links Durrington_Walls, Preseli_Hills, Sarsen, Salisbury_Plain and the Altar Stone, not Rus'_people or Greek_altar", ["Durrington_Walls", "Preseli_Hills", "Sarsen", "Salisbury_Plain", "Altar_Stone_(Stonehenge)"].every((k) => sh.all.includes(k)) && !["Rus'_people", "Greek_altar"].some((k) => sh.all.includes(k)), JSON.stringify(sh.all));
@@ -314,7 +318,7 @@ const srv = http.createServer((rq, rs) => {
       roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).length,
     };
   });
-  check("wh-165's table: early ploughing region by region, nine rows, every footnote one of its nine sources", pl.label === "Early ploughing, region by region" && pl.rows === 9 && pl.fns.length >= 9 && pl.fns.every((x) => x >= 1 && x <= 9), JSON.stringify(pl).slice(0, 200));
+  check("wh-165's table: early ploughing region by region, six rows (nine until the December 2026 audit), every footnote one of its own sources", pl.label === "Early ploughing, region by region" && pl.rows === 6 && pl.fns.length >= 9 && await inList("wh-165", pl.fns), JSON.stringify(pl).slice(0, 200));
   check("wh-165 quotes the Iliad's ploughers wheeling their yokes", /wheeling their yokes/.test(pl.quote), pl.quote.slice(0, 60));
   check("wh-165's map: no gold dot (a region with no area) and ten red sibling dots", pl.map && pl.kind === "region" && pl.roles === 0 && pl.dots === 10, JSON.stringify([pl.kind, pl.roles, pl.dots]));
   check("wh-165 links Sion, Arbon, Ox, Yoke, Ridge_and_furrow and The Farmer's Instructions", ["Sion,_Switzerland", "Arbon", "Ox", "Yoke", "Ridge_and_furrow", "The_Farmer's_Instructions"].every((k) => pl.all.includes(k)), JSON.stringify(pl.all));
@@ -333,7 +337,7 @@ const srv = http.createServer((rq, rs) => {
       elab: document.querySelectorAll("#cpgBack .elab .elab-a").length,
     };
   });
-  check("wh-166's table: early wheels, eight rows, every footnote one of its nine sources", wl.label === "Early wheels" && wl.rows === 8 && wl.fns.length >= 8 && wl.fns.every((x) => x >= 1 && x <= 9), JSON.stringify(wl).slice(0, 200));
+  check("wh-166's table: early wheels, eight rows, every footnote one of its own sources", wl.label === "Early wheels" && wl.rows === 8 && wl.fns.length >= 8 && await inList("wh-166", wl.fns), JSON.stringify(wl).slice(0, 200));
   check("wh-166 quotes the Iliad's eight-spoked wheels", /eight-spoked/.test(wl.quote), wl.quote.slice(0, 60));
   check("wh-166's map: no gold dot and five red sibling dots", wl.kind === "region" && wl.roles === 0 && wl.dots === 5, JSON.stringify([wl.kind, wl.roles, wl.dots]));
   check("wh-166 links Ljubljana_Marshes, Axle, Spoke, Kunga and Boleráz_culture", ["Ljubljana_Marshes", "Axle", "Spoke", "Kunga", "Boleráz_culture"].every((k) => wl.all.includes(k)), JSON.stringify(wl.all));
@@ -353,13 +357,13 @@ const srv = http.createServer((rq, rs) => {
       quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
       kind: (document.querySelector("#cpgBack .card-loc .map-card") || { getAttribute: () => "" }).getAttribute("data-map-kind"),
       roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
-      dated: !c.undatable && /Scorpion King/.test(c.answerDate || ""),
+      dated: /Scorpion King/.test(c.answerDate || "") && /c\. 3100 BCE/.test(c.answerDate || ""),
     };
   });
-  check("wh-167's table: ways to water a field, eight rows, every footnote one of its nine sources", ir.label === "Ways to water a field" && ir.rows === 8 && ir.fns.length >= 8 && ir.fns.every((x) => x >= 1 && x <= 9), JSON.stringify(ir).slice(0, 200));
+  check("wh-167's table: ways to water a field, eight rows, every footnote one of its own sources", ir.label === "Ways to water a field" && ir.rows === 8 && ir.fns.length >= 8 && await inList("wh-167", ir.fns), JSON.stringify(ir).slice(0, 200));
   check("wh-167 quotes Herodotus: the river rises of itself", /the river rises of itself/.test(ir.quote), ir.quote.slice(0, 60));
   check("wh-167's map: no gold dot and five red sibling dots", ir.kind === "region" && ir.roles === 0 && ir.dots === 5, JSON.stringify([ir.kind, ir.roles, ir.dots]));
-  check("wh-167 has a data section and is no longer undatable", ir.dated, String(ir.dated));
+  check("wh-167 has a data section, the Scorpion King dated (the card itself is marked undatable again since the December 2026 audit: the term is a practice)", ir.dated, String(ir.dated));
   check("wh-167 links Choga_Mami, Hydraulic_empire, Shivta and Scorpion_Macehead, not Water or Mace_(bludgeon)", ["Choga_Mami", "Hydraulic_empire", "Shivta", "Scorpion_Macehead"].every((k) => ir.all.includes(k)) && !["Water", "Mace_(bludgeon)"].some((k) => ir.all.includes(k)), JSON.stringify(ir.all));
   /* 22. wh-171 (2026-12-12): the five parts of the land, Herodotus on Assyria's rain, red city dots on the shaded region, four number rows, the new terms, not the battle at Arbela */
   await open("wh-171");
@@ -376,7 +380,7 @@ const srv = http.createServer((rq, rs) => {
       rowsDate: ((c.answerDate || "").match(/dt-k/g) || []).length,
     };
   });
-  check("wh-171's table: the five parts of the land, every footnote Livius (9)", me.label === "The five parts of the land" && me.rows === 5 && me.fns.length >= 5 && me.fns.every((x) => x === 9), JSON.stringify(me).slice(0, 200));
+  check("wh-171's table: the five parts of the land, every footnote Livius but one (the rain of Babylonia, corrected in the December 2026 audit)", me.label === "The five parts of the land" && me.rows === 5 && me.fns.length >= 5 && await (async () => { const lv = await page.evaluate(() => (window.CARD_DATA.find((x) => x.id === "wh-171").sources || []).findIndex((s) => /livius\.org\/articles\/place\/mesopotamia/.test(s)) + 1); return lv > 0 && me.fns.filter((x) => x !== lv).length === 1 && await inList("wh-171", me.fns); })(), JSON.stringify(me).slice(0, 200));
   check("wh-171 quotes Herodotus: little rain in Assyria", /There is little rain in Assyria/.test(me.quote), me.quote.slice(0, 60));
   check("wh-171's map keeps its shaded region and adds seven red city dots, the rivers as labels", me.area && me.roles === 0 && me.dots === 7 && me.labels.join() === "Euphrates,Tigris", JSON.stringify([me.area, me.roles, me.dots, me.labels]));
   check("wh-171 has four number rows", me.rowsDate === 4, String(me.rowsDate));
@@ -410,10 +414,10 @@ const srv = http.createServer((rq, rs) => {
       label: ex ? ex.querySelector(".label").textContent : "", rows: ex ? ex.querySelectorAll("tbody tr").length : 0,
       quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
       roles: (loc.also || []).filter((a) => a.role).length, dots: (loc.also || []).filter((a) => !a.label).length,
-      pinned: /1872/.test(c.answerDate || ""), five: /five Sumerian poems/.test(c.abstract || ""),
+      pinned: /announced in 1872/.test(c.abstract || ""), five: /five Sumerian poems/.test(c.abstract || ""),
     };
   });
-  check("wh-183's table: the twelve tablets, twelve rows", ep.label === "The twelve tablets" && ep.rows === 12, JSON.stringify([ep.label, ep.rows]));
+  check("wh-183's table: the story across the 12 tablets, six rows", ep.label === "The story across 12 tablets" && ep.rows === 6, JSON.stringify([ep.label, ep.rows]));
   check("wh-183 quotes the flood birds: I put forth a dove", /I put forth a dove/.test(ep.quote), ep.quote.slice(0, 60));
   check("wh-183's map: no gold dot and four red dots", ep.roles === 0 && ep.dots === 4, JSON.stringify([ep.roles, ep.dots]));
   check("wh-183 dates the flood tale's discovery and counts five Sumerian poems, as wh-182 does", ep.pinned && ep.five, JSON.stringify([ep.pinned, ep.five]));
@@ -427,13 +431,13 @@ const srv = http.createServer((rq, rs) => {
       all: [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k),
       quote: (document.querySelector("#cpgBack .card-quote blockquote") || {}).textContent || "",
       role: loc.role || "", year: m.year, ids: ((m.groups || [])[0] || {}).ids || [],
-      dates: ["1595", "689", "605", "539"].every((y) => (c.answerDate || "").includes(y)),
+      dates: ["1792", "1750", "605", "562", "539"].every((y) => (c.answerDate || "").includes(y)),
     };
   });
   check("wh-191's table: Babylon's great buildings, six rows", bb.label === "Babylon's great buildings" && bb.rows === 6, JSON.stringify([bb.label, bb.rows]));
   check("wh-191 quotes Daniel: Is not this great Babylon", /Is not this great Babylon/.test(bb.quote), bb.quote.slice(0, 60));
   check("wh-191's map: Babylon the capital's square on the Neo-Babylonian Empire of 575 BCE", bb.role === "capital" && bb.year === -575 && bb.ids.join() === "pol:neo_babylonia", JSON.stringify([bb.role, bb.year, bb.ids]));
-  check("wh-191's data section carries the four pinned dates", bb.dates, String(bb.dates));
+  check("wh-191's data section carries its pinned reigns and its fall", bb.dates, String(bb.dates));
   check("wh-191 links Ishtar_Gate, Processional_Way, Marduk, Esagila, Etemenanki, Amorites and Code_of_Hammurabi, not Inanna", ["Ishtar_Gate", "Processional_Way", "Marduk", "Esagila", "Etemenanki", "Amorites", "Code_of_Hammurabi"].every((k) => bb.all.includes(k)) && !bb.all.includes("Inanna"), JSON.stringify(bb.all));
   check("no page errors", !errs.length, errs.join(" | ").slice(0, 300));
   await b.close(); srv.close();

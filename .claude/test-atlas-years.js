@@ -79,8 +79,14 @@ async function open(browser, phone) {
 }
 async function view(page, year, at, kmpp) {
   await A(page, (c, v) => { c.setYear(v.year); c.setView(v.at[0], v.at[1], v.kmpp); }, { year, at, kmpp });
-  await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.tilesSettled() && c.waterSettled(); }, null, { timeout: 120000 }).catch(() => {});
-  for (let i = 0; i < 2; i++) { await page.evaluate(() => document.querySelector(".atlas2").__atlas2.layoutNow()); await sleep(350); }
+  await page.waitForFunction(() => { const c = document.querySelector(".atlas2").__atlas2; return c.tilesSettled() && c.waterSettled() && c.historySettled(); }, null, { timeout: 120000 }).catch(() => {});
+  /* 2026-12-22: laid out AND drawn — `liveMarks` is what the last frame painted, and on CI's software GL a frame can come later than the fixed 350 ms this waited. Read until three in a row agree. */
+  let was = "", same = 0;
+  for (let i = 0; i < 25 && same < 2; i++) {
+    await page.evaluate(() => document.querySelector(".atlas2").__atlas2.layoutNow()); await page.evaluate(() => { document.querySelector(".atlas2").__atlas2.invalidate(); return new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))); }); await sleep(250);
+    const now = await A(page, (c) => c.year() + "|" + c.study.liveMarks().map((m) => m.id).sort().join() + "|" + c.labels().filter((p) => p.text).map((p) => p.id).sort().join());
+    same = now === was ? same + 1 : 0; was = now;
+  }
   return A(page, (c) => ({
     year: c.year(), scale: c.labelScale(),
     marks: c.study.liveMarks(),

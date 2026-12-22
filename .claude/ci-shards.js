@@ -1,4 +1,4 @@
-/* ci-shards.js — splits CI's Playwright suites into SHARDS (six, Dec 2026) shards of about the same measured duration, and runs one shard.
+/* ci-shards.js — splits CI's Playwright suites into SHARDS (seven, Dec 2026) shards of about the same measured duration, and runs one shard.
 
      node .claude/ci-shards.js --plan            the shards, their suites and their predicted minutes
      node .claude/ci-shards.js --check           the gate (fast job): every Playwright suite is in exactly one shard, the plan fits the cap
@@ -24,24 +24,31 @@
 const fs = require("fs"), path = require("path"), cp = require("child_process");
 const DIR = __dirname;
 /* SIX SHARDS (Dec 2026): the suites had grown to ~131 predicted minutes, so four shards were 34.0 min each with setup, over the cap (the
-   fast job did not run between 2026-12-03 and 12-05 and nobody saw it). Five would fit by 0.6 min; six leave ~6 min of room. Nothing dropped. */
-const SHARDS = 6, SHARD_CAP_MIN = 28, SETUP_MIN = 1.2, DEFAULT_SEC = 120;   // SETUP_MIN: checkout + the Playwright and Chromium install, 55-67 s (1.1 min at most) in the twenty shard jobs of runs 3774, 3784, 3785 and 3787; 1.2 min is the longest seen, rounded up
+   fast job did not run between 2026-12-03 and 12-05 and nobody saw it). Five would fit by 0.6 min; six leave ~6 min of room. Nothing dropped.
+   SEVEN SHARDS (2026-12-22): re-measured, the suites take ~160 minutes, not the ~145 the October figures gave; shard 3 of six ran into the job's 40-minute ceiling. Nothing dropped. */
+const SHARDS = 7, SHARD_CAP_MIN = 28, SETUP_MIN = 1.2, DEFAULT_SEC = 120;   // SETUP_MIN: checkout + the Playwright and Chromium install, 55-67 s (1.1 min at most) in the twenty shard jobs of runs 3774, 3784, 3785 and 3787; 1.2 min is the longest seen, rounded up
 const EXCLUDE = new Set(["test-atlas-perf.js", "test-card-windows-fixes.js", "test-war-timeline.js", "test-atlas-no-wars.js", "test-ww2-slice.js", "test-atlas-capital-names.js", "test-quotes-verbatim.js", "test-atlas-relief-detail.js"]);   // each has a job of its own (the last six ride in the card-window job, 2026-10-19: the shards had 0.1 minute of room each, and two more suites put the heaviest one over its 28-minute cap)
-const MEASURED_FROM = "runs 3784, 3785 and 3787 (checks.yml, 2026-10-18 and 19), the mean of each suite's PASS lines on a GitHub runner (one suite varies by 30-70 % from runner to runner: zoom-layers 192-330 s, findit-pick 105-286 s); test-land-changes from run 3787 alone, the first on its faster code; test-tour from run 3774, its last PASS (it is red on main, and its 60 s wait for a passage that never arrives is not its weight); test-minigames from runs 3784 and 3785 (red since 2026-10-19)";
+const MEASURED_FROM = "CI runs 51018974094 and 51034214637 (2026-12-22), the mean of each suite's PASS and FAIL lines on a GitHub runner (one suite varies by 30-70 % from runner to runner)";
 const MEASURED = {   // seconds
-  "test-a11y": 49, "test-account-page": 12, "test-account-switch": 94, "test-admin-editor": 21, "test-artefacts": 46, "test-artwork-cards": 15, "test-atlas-a11y": 11,
-  "test-atlas-capital-stack": 52, "test-atlas-card": 20, "test-atlas-credits": 7, "test-atlas-dark-labels": 14, "test-atlas-embed": 134, "test-atlas-fallbacks": 69,
-  "test-atlas-first-globe": 39, "test-atlas-halos": 25, "test-atlas-labels": 157, "test-atlas-mark-outline": 42, "test-atlas-neutral": 161, "test-atlas-overlaps": 55,
-  "test-atlas-personal": 47, "test-atlas-phone": 391, "test-atlas-popups": 212, "test-atlas-redirects": 87, "test-atlas-relief": 16, "test-atlas-render": 104,
-  "test-atlas-review": 89, "test-atlas-rivers": 151, "test-atlas-search": 25, "test-atlas-session": 312, "test-atlas-stages": 59, "test-atlas-study": 211,
-  "test-atlas-time": 46, "test-atlas-undiscovered": 168, "test-atlas-windows": 321, "test-atlas-zoom-layers": 238, "test-avatar": 6, "test-card-locator": 45,
-  "test-card-quote": 11, "test-card-types": 78, "test-cards": 38, "test-char-network": 29, "test-community": 20, "test-csp": 31, "test-deck-glossary": 44,
-  "test-deck-authoring": 35 /* 23 s on a cloud session, 2026-11-16, not yet a CI run */, "test-deck-lazy": 35, "test-deck-trust": 7, "test-deck-update": 52, "test-deck-ux": 23, "test-draw-cards": 16, "test-feedback": 10, 
-  "test-findit-pick": 226, "test-howfar": 40 /* 24 s on a cloud session, 2026-10-30, not yet a CI run */, "test-pie": 20 /* estimated, 2026-10-31, not yet a CI run */, "test-whoisthis": 30 /* 25 s on a cloud session, 2026-11-19, not yet a CI run */, "test-settings-page": 15 /* 10 s on a cloud session, 2026-11-16, not yet a CI run */, "test-whatlang": 15 /* estimated, 2026-11-09, not yet a CI run */, "test-flag-cards": 15, "test-gloss-image": 29, "test-glossary-page": 10, "test-i18n-lang": 11, "test-land-changes": 244,
-  "test-lang-decks": 44, "test-layout": 350, "test-learning": 203, "test-library": 137, "test-library-sort": 20 /* 12 s on a cloud session, 2026-11-27, not yet a CI run */, "test-book-figures": 20 /* 10 s on a cloud session, 2026-12-03, not yet a CI run */, "test-library-room": 60 /* 40 s on a cloud session, 2026-11-27, not yet a CI run */, "test-listen": 60 /* 22 s on a cloud session, 2026-12-03, not yet a CI run */, "test-map-cards": 15, "test-media-source": 32, "test-minigames": 57,
-  "test-polity-names": 22, "test-progress-registers": 23, "test-publish": 193, "test-reset": 9, "test-review-decks": 176, "test-revlog": 28, "test-sanitize": 1,
-  "test-sources": 38, "test-speak": 63, "test-spelling": 23, "test-subdecks": 45, "test-tour": 65, "test-truefalse": 20, "test-units": 19, "test-video": 64,
-  "test-war-cards": 22, "test-whiteboard": 10, "test-why-markers": 1, "test-window-fallbacks": 218,
+  "test-a11y": 47, "test-account-page": 17, "test-account-switch": 140, "test-admin-editor": 100, "test-artefacts": 50, "test-artwork-cards": 15,
+  "test-atlas-a11y": 14, "test-atlas-admin1-page": 46, "test-atlas-biomes": 32, "test-atlas-capital-stack": 56, "test-atlas-card": 36, "test-atlas-credits": 8,
+  "test-atlas-dark-labels": 21, "test-atlas-embed": 148, "test-atlas-fallbacks": 106, "test-atlas-first-globe": 44, "test-atlas-halos": 44, "test-atlas-labels": 261,
+  "test-atlas-mark-outline": 41, "test-atlas-neutral": 228, "test-atlas-overlaps": 68, "test-atlas-personal": 73, "test-atlas-phone": 354, "test-atlas-popups": 137,
+  "test-atlas-redirects": 103, "test-atlas-relief": 34, "test-atlas-render": 128, "test-atlas-review": 89, "test-atlas-rivers": 356, "test-atlas-scope": 81,
+  "test-atlas-search": 31, "test-atlas-session": 308, "test-atlas-stages": 55, "test-atlas-study": 202, "test-atlas-time": 32, "test-atlas-undiscovered": 183,
+  "test-atlas-windows": 520, "test-atlas-years": 64, "test-atlas-zoom-layers": 381, "test-avatar": 5, "test-book-figures": 24, "test-book-gloss-rules": 7,
+  "test-card-example": 9, "test-card-graphs": 12, "test-card-locator": 70, "test-card-overview": 9, "test-card-page-extras": 55, "test-card-quote": 12,
+  "test-card-timeline": 49, "test-card-types": 72, "test-cards": 34, "test-char-network": 29, "test-community": 20, "test-csp": 36,
+  "test-daily-quote-gloss": 3, "test-deck-authoring": 22, "test-deck-glossary": 40, "test-deck-lazy": 43, "test-deck-trust": 8, "test-deck-update": 54,
+  "test-deck-ux": 24, "test-draw-cards": 16, "test-era": 12, "test-family-explorer": 38, "test-feedback": 16, "test-findit-pick": 314,
+  "test-flag-cards": 16, "test-gloss-atlas-window": 68, "test-gloss-image": 51, "test-glossary-page": 10, "test-greece-card-extras": 516, "test-howfar": 19,
+  "test-i18n-lang": 13, "test-land-changes": 357, "test-lang-decks": 47, "test-layout": 327, "test-learning": 222, "test-library": 140,
+  "test-library-room": 50, "test-library-sort": 24, "test-listen": 24, "test-map-cards": 19, "test-media-source": 54, "test-minigames": 115,
+  "test-past-states": 14, "test-pie": 9, "test-polity-names": 26, "test-progress-registers": 22, "test-publish": 190, "test-reset": 9,
+  "test-review-decks": 204, "test-revlog": 28, "test-rome-card-extras": 511, "test-sanitize": 0, "test-settings-page": 9, "test-sources": 43,
+  "test-speak": 68, "test-spelling": 17, "test-subdecks": 44, "test-tour": 102, "test-truefalse": 18, "test-units": 18,
+  "test-video": 100, "test-war-cards": 23, "test-whatlang": 5, "test-whiteboard": 30, "test-whoisthis": 12, "test-why-markers": 0,
+  "test-window-fallbacks": 351,
 };
 
 function units() {

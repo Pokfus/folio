@@ -370,6 +370,7 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
     let p0 = await pg();
     check("a tap on it opens the popup titled for the city: \"Rome — N places\"", p0.cardOpen && p0.title === "Rome — " + sm.count + " places" && !p0.hidden, JSON.stringify(p0));
     check("…on page 1 of N: the first place's name, its cards as rows", p0.n === "1 of " + sm.count && p0.stack && p0.sel === p0.stack.ids[0] && REG.get(p0.sel).name === p0.name && p0.rows >= 1, JSON.stringify(p0));
+    await A(page, (c) => c.sheetSnap("peek")); await sleep(400);   // a phone's sheet opens at its tab since 2026-12-10, the pager under the year rail until it is lifted
     await page.click(".atlas2-pager-next"); await sleep(300); let p1 = await pg();
     check("the › button turns to page 2: another place, its own cards", p1.n === "2 of " + sm.count && p1.sel === p0.stack.ids[1] && p1.sel !== p0.sel && REG.get(p1.sel).name === p1.name, JSON.stringify(p1));
     await page.focus(".atlas2-card-title"); await page.keyboard.press("ArrowRight"); await sleep(300); let p2 = await pg();
@@ -549,14 +550,15 @@ const want = (n) => { if (!ONLY.length || ONLY.includes(n)) return true; console
   console.log("\n\x1b[1m8) a stack of more than 8 places lists its places' names above the pager; a tap jumps to the place; the swipe, the arrows and \"n of N\" stay\x1b[0m\n");
   if (want(8)) {
     const ROME = "city:1159151593", VAT = "city:1159127243";
-    // THE FIXTURE: CARD_PLACES_MANY (see its note at the head of the file) — asserted here to be needed, and to do what it says
+    // THE FIXTURE: CARD_PLACES_MANY (see its note at the head of the file) — asserted here to have places to add, and to do what it says (Rome passed 8 of its own with the audits of 2026-12-22)
     const spare = SPARE_ROME;
     {
       const cities8 = [...REG.values()].filter((r) => /^(capital|city|town)$/.test(r.kind) && r.at);
       const rows8 = IDX.ids.filter((id) => !id.startsWith("pol:") && REG.has(id)).map((id) => { const r = REG.get(id), p = r.src === "places" && r.within ? REG.get(r.within) : null; return { id, kind: r.kind, within: p ? p.id : "", pk: p ? p.kind : "", at: r.at }; });
       const per8 = new Map(); for (const [, c] of AS.cityMembership(rows8, cities8, { km: 3 }).of) per8.set(c, (per8.get(c) || 0) + 1);
       const most = Math.max(...per8.values());
-      check("the fixture is needed: in the shipped data no city's stack has more than 8 places (the fullest has " + most + "), and places.js has " + spare.length + " more of Rome's that no card links", most <= 8 && spare.length >= 2, spare.map((id) => REG.get(id).name).join(", "));
+      const inRome = per8.get(ROME) || 0;
+      check("the fixture has something to add: Rome's stack has " + inRome + " places in the shipped data (the fullest city has " + most + "; the count grows with the cards), and places.js has " + spare.length + " more of Rome's that no card links", inRome > 0 && spare.length >= 2, spare.map((id) => REG.get(id).name).join(", "));
     }
     const { ctx, page, errors } = await open(browser, READER, { phone: true, cardPlaces: CARD_PLACES_MANY });
     await mode(page, "full"); await year(page, 2025); await view(page, 12.49, 41.89, 3);

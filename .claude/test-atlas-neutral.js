@@ -224,7 +224,7 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     };
     const winPixels = (page) => page.evaluate(() => { const c = document.querySelector(".map-card .mc-canvas"), d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data; return { w: c.width, h: c.height, d: Array.from(d) }; });
     const reliefReqs = (from) => requests.slice(from).filter((u) => /atlas\/data\/relief\//.test(u));
-    const differ = (a, b) => { let n = 0, sum = 0, tot = 0; for (let i = 0; i < a.d.length; i += 4) { if (a.d[i + 3] < 200 || b.d[i + 3] < 200) continue; tot++; const dd = Math.max(Math.abs(a.d[i] - b.d[i]), Math.abs(a.d[i + 1] - b.d[i + 1]), Math.abs(a.d[i + 2] - b.d[i + 2])); sum += dd; if (dd > 6) n++; } return { share: tot ? n / tot : 0, mean: tot ? sum / tot : 0, tot }; };
+    const differ = (a, b) => { let n = 0, sum = 0, tot = 0, s1 = 0, s2 = 0; for (let i = 0; i < a.d.length; i += 4) { if (a.d[i + 3] < 200 || b.d[i + 3] < 200) continue; tot++; const dd = Math.max(Math.abs(a.d[i] - b.d[i]), Math.abs(a.d[i + 1] - b.d[i + 1]), Math.abs(a.d[i + 2] - b.d[i + 2])); sum += dd; if (dd > 6) n++; const l = 0.2126 * (b.d[i] - a.d[i]) + 0.7152 * (b.d[i + 1] - a.d[i + 1]) + 0.0722 * (b.d[i + 2] - a.d[i + 2]); s1 += l; s2 += l * l; } return { share: tot ? n / tot : 0, mean: tot ? sum / tot : 0, spread: tot ? Math.sqrt(Math.max(0, s2 / tot - (s1 / tot) * (s1 / tot))) : 0, tot }; };
     const off1 = await openCard("geo-002", false, 0.7); const pOff1 = await winPixels(off1.page); const rOff1 = reliefReqs(off1.from);
     check(`relief off: the map card's window asks for none of the relief (${rOff1.length} requests under atlas/data/relief/)`, rOff1.length === 0, rOff1.slice(0, 3).join(" "));
     const off2 = await openCard("geo-002", false, 0.7); const pOff2 = await winPixels(off2.page); await off2.ctx.close();
@@ -236,14 +236,16 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     check(`...and its pixels carry the shade: ${(dOn.share * 100).toFixed(1)} % of the window differs from the relief-off draw by more than 6 (mean difference ${dOn.mean.toFixed(1)})`, dOn.share > 0.1);
     const on4 = await openCard("geo-002", true, 0.4); const pOn4 = await winPixels(on4.page); await on4.ctx.close();
     const dOn4 = differ(pOff1, pOn4);
-    check(`at strength 0.4 the shade is weaker (mean difference ${dOn4.mean.toFixed(1)} against ${dOn.mean.toFixed(1)} at 1)`, dOn4.mean > 0.5 && dOn4.mean < dOn.mean * 0.8);
+    /* 2026-12-22: the SHADE is the spread of the difference, not its mean. Since the fills are mapped over the relief (5660cb8b, 9781defd, 2026-12-05) every filled pixel also
+       moves by an amount that is the same at every strength, which kept the mean from falling by a fifth while the hillshade itself did fade */
+    check(`at strength 0.4 the shade is weaker (spread of the difference ${dOn4.spread.toFixed(1)} against ${dOn.spread.toFixed(1)} at 1; its mean ${dOn4.mean.toFixed(1)} against ${dOn.mean.toFixed(1)})`, dOn4.spread > 0.5 && dOn4.spread < dOn.spread * 0.8 && dOn4.mean < dOn.mean);
     await on.ctx.close();
     // a window that is open when the Atlas's setting changes follows it
     const fromLive = requests.length;
     await off1.page.evaluate((js) => { eval(js); window.dispatchEvent(new Event("atlas2:layers")); }, LAYERS(true, 0.8));
     await off1.page.waitForFunction(() => { const h = document.querySelector(".map-card"); return h && h._folioMap && h._folioMap.settled && h._folioMap.settled(); }, null, { timeout: 120000 }).catch(() => {});
-    await sleep(1500);
-    const pLive = await winPixels(off1.page); const dLive = differ(pOff1, pLive), rLive = reliefReqs(fromLive);
+    let pLive, dLive; for (let i = 0; i < 12; i++) { await sleep(1500); pLive = await winPixels(off1.page); dLive = differ(pOff1, pLive); if (dLive.share > 0.1) break; }   // the patches are fetched, decoded and drawn after the event: a slow machine had them on the way at 1.5 s
+    const rLive = reliefReqs(fromLive);
     check(`an open window follows the switch: after the Atlas's layers event it fetched the relief (${rLive.length} requests) and ${(dLive.share * 100).toFixed(1)} % of its pixels changed`, rLive.length >= 4 && dLive.share > 0.1);
     await off1.ctx.close();
     // Find it: never
@@ -293,18 +295,19 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
       const diff = (cx, cy, f, win) => { let worst = 0; for (let dy = -win; dy <= win; dy++) for (let dx = -win; dx <= win; dx++) { const i = 4 * ((cy + dy) * H.w + cx + dx); for (let j = 0; j < 3; j++) worst = Math.max(worst, Math.abs(H.d[i + j] - f(N.d[i + j]))); } return worst; };
       /* (monochrome, 2026-12-05: the threshold 24 → 12 — with every state the one grey, the softened border between two states no longer stands out at 24, and a border inside a 3 × 3 window read as a 23-level miss) a LINE within 4 device px in either frame — a border of 276 CE, a modern line or a coast edge of the present-day frame — is not what this compares: the second difference
          of a channel across one pixel (2 p − left − right, or up and down) is large only on a thin line; hillshade and the flat land are smooth */
-      const lineNear = (F, cx, cy) => { for (let dy = -4; dy <= 4; dy++) for (let dx = -4; dx <= 4; dx++) { const x = cx + dx, y = cy + dy; if (x < 1 || y < 1 || x >= F.w - 1 || y >= F.h - 1) continue; const i = 4 * (y * F.w + x); for (let j = 0; j < 3; j++) if (Math.abs(2 * F.d[i + j] - F.d[i - 4 + j] - F.d[i + 4 + j]) > 12 || Math.abs(2 * F.d[i + j] - F.d[i - 4 * F.w + j] - F.d[i + 4 * F.w + j]) > 12) return true; } return false; };
+      const LINE = relOn ? 12 : 3;   // 2026-12-22: with no relief and no tint nothing varies but a line, and folio night's softened border is only 9 levels from the state's grey
+      const lineNear = (F, cx, cy) => { for (let dy = -4; dy <= 4; dy++) for (let dx = -4; dx <= 4; dx++) { const x = cx + dx, y = cy + dy; if (x < 1 || y < 1 || x >= F.w - 1 || y >= F.h - 1) continue; const i = 4 * (y * F.w + x); for (let j = 0; j < 3; j++) if (Math.abs(2 * F.d[i + j] - F.d[i - 4 + j] - F.d[i + 4 + j]) > LINE || Math.abs(2 * F.d[i + j] - F.d[i - 4 * F.w + j] - F.d[i + 4 * F.w + j]) > LINE) return true; } return false; };
       // the empty land is compared at the point's own pixel (a 3 x 3 window straddles a relief edge, where the two frames' hillshade may sit a fraction of a pixel apart)
       // a people's cover grades the darkening over its fade width: an empty point counts only when its four grid neighbours (36 px) are empty land with no people too
       const key = new Map(rows.map((q) => [q.x + "," + q.y, q])), nbEmpty = (r) => [[36, 0], [-36, 0], [0, 36], [0, -36]].every(([a, b]) => { const q = key.get((r.x + a) + "," + (r.y + b)); return !q || !q.people; });
-      const st = { n: 0, bad: 0, worst: 0, shaded: 0 }, em = { n: 0, bad: 0, worst: 0, pts: [] }; let onLine = 0;
+      const st = { n: 0, bad: 0, worst: 0, shaded: 0, pts: [] }, em = { n: 0, bad: 0, worst: 0, pts: [] }; let onLine = 0;
       for (const r of rows) {
         const cx = Math.round(r.x * k), cy = Math.round(r.y * k); if (cx < 6 || cy < 6 || cx >= H.w - 6 || cy >= H.h - 6) continue;
         if (lineNear(H, cx, cy) || lineNear(N, cx, cy)) { onLine++; continue; }
         if (r.state && r.kind === "polity" && !r.people) {
           const col = slots4.col[r.state]; if (!col) continue;
           if (relOn) { const i = 4 * (cy * H.w + cx); if (N.d[i] > 30 && N.d[i + 1] > 30 && N.d[i + 2] > 30) { const q = mulPts.get(r.state) || []; q.push([cx, cy, [0, 1, 2].map((j) => H.d[i + j] / N.d[i + j])]); mulPts.set(r.state, q); } continue; }
-          let j = 0; const d = diff(cx, cy, (v) => { const w = v + (col[j % 3] - v) * slots4.a; j++; return w; }, 1); st.n++; st.worst = Math.max(st.worst, d); if (d > 3) st.bad++;
+          let j = 0; const d = diff(cx, cy, (v) => { const w = v + (col[j % 3] - v) * slots4.a; j++; return w; }, 1); st.n++; st.worst = Math.max(st.worst, d); if (d > 3) { st.bad++; st.pts.push(r.state + " " + r.x + "," + r.y + " hist " + [0, 1, 2].map((q) => H.d[4 * (cy * H.w + cx) + q]).join("/") + " now " + [0, 1, 2].map((q) => N.d[4 * (cy * H.w + cx) + q]).join("/")); }
         }
         else if (!r.state && !r.people && nbEmpty(r)) { const d = diff(cx, cy, (v) => v * EMPTY_K, 0); em.n++; em.worst = Math.max(em.worst, d); if (d > dimTol) { em.bad++; em.pts.push(r.x + "," + r.y + " hist " + [0, 1, 2].map((j) => H.d[4 * (cy * H.w + cx) + j]).join("/") + " now " + [0, 1, 2].map((j) => N.d[4 * (cy * H.w + cx) + j]).join("/")); } }
       }
@@ -319,7 +322,7 @@ const slotRaw = (page, ids) => A(page, (c, ids) => { const f = c.fillAudit(), ou
     const stRows = rows.filter((r) => r.state && r.kind === "polity" && !r.people);
     const shaded = await page.evaluate(([rows, land]) => { const N = window.__pxNow, c = document.querySelector(".atlas2").__atlas2, [W] = c.frame(), k = N.w / W; let n = 0, s = 0; for (const r of rows) { const cx = Math.round(r.x * k), cy = Math.round(r.y * k); if (cx < 2 || cy < 2 || cx >= N.w - 2 || cy >= N.h - 2) continue; const i = 4 * (cy * N.w + cx); n++; if (Math.max(Math.abs(N.d[i] - land[0]), Math.abs(N.d[i + 1] - land[1]), Math.abs(N.d[i + 2] - land[2])) > 8) s++; } return n ? s / n : 0; }, [stRows, land]);
     check(th + ": 276 CE, East Asia: states and empty land are both probed (" + cmp.st.n + " state points, " + cmp.em.n + " empty-land points; " + cmp.onLine + " more skipped, a line within 4 px)", cmp.st.n >= 10 && cmp.em.n >= 10);
-    check(th + (relief || biomes ? ": inside a state the pixels are the present-day pixels of the same place through one straight map per state — the " + (relief ? "relief" : "biome tint") + " shows through whole (every channel within 4 levels): " : ": inside a state the pixels are the present-day pixels of the same place under the state's slot colour at the slot alpha (every channel within 3 levels): ") + (cmp.st.n - cmp.st.bad) + " of " + cmp.st.n, cmp.st.n >= 10 && cmp.st.bad === 0, "worst difference " + cmp.st.worst + " levels");
+    check(th + (relief || biomes ? ": inside a state the pixels are the present-day pixels of the same place through one straight map per state — the " + (relief ? "relief" : "biome tint") + " shows through whole (every channel within 4 levels): " : ": inside a state the pixels are the present-day pixels of the same place under the state's slot colour at the slot alpha (every channel within 3 levels): ") + (cmp.st.n - cmp.st.bad) + " of " + cmp.st.n, cmp.st.n >= 10 && cmp.st.bad === 0, "worst difference " + cmp.st.worst + " levels" + (cmp.st.pts.length ? "; " + cmp.st.pts.slice(0, 3).join("; ") : ""));
     check(th + ": the empty land is " + EMPTY_K + " x the present-day pixel (every channel within 3 levels): " + (cmp.em.n - cmp.em.bad) + " of " + cmp.em.n, cmp.em.n >= 10 && cmp.em.bad === 0, "worst difference " + cmp.em.worst + " levels" + (cmp.em.pts.length ? "; " + cmp.em.pts.slice(0, 3).join("; ") : ""));
     if (relief) check(th + ": the view has relief inside its states (" + (shaded * 100).toFixed(0) + " % of the state windows differ from the flat land by more than 8 levels, >= 15 %)", shaded >= 0.15);
     await ctx.close();
