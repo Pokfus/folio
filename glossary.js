@@ -19399,7 +19399,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Liao_dynasty": "907–1125",
 "Abaoji": "872–926",
 "Battle_of_Gaoliang_River": "979",
-"Chanyuan_Treaty": "1004–1005",
+"Chanyuan_Treaty": "1005",
 "Pagoda_of_Fogong_Temple": "1056",
 "Alliance_Conducted_at_Sea": "1118–1120",
 "Emperor_Taizu_of_Song": "927–976",

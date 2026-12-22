@@ -712,27 +712,34 @@ below like the others, to the years that a source opened for the audit prints.
 
 ## Five Dynasties to the Yuan (the fifth hundred)
 
-Filled batch by batch from `cnh-401` (B41 on). **The protected lines** of the fifth hundred's individuals
-(`cnh-401`, `403`, `407`, `409`, `413`, `420`, `422`–`424`, `428`–`430`, `432`, `434`, `439`, `441`, `442`, `444`, `445`,
-`448`, `450`, `451`, `459`, `467`, `475`, `480`, `484`–`486`, `491`, `493`, `496`, `497`) are pinned below to their lines as
-they stood on main on 2026-11-13 (the years only, both years of an "X, or Y" death; ages, days and months left out), and
-are not rows of this table.
+Filled batch by batch from `cnh-401` (B41 on) and rewritten by the audit of December 2026
+(`docs/full-audits/cnh-401-500.md`). The individuals' lines of this hundred are no longer protected: every year below, the
+rulers' reigns included, rests on a page that was opened, and exact days stay off a card unless a page prints them.
 
 | event | the collection says | source |
 |---|---|---|
-| the Later Zhou / its founder's death | 951 – 960 CE / 954 CE | Cordier (`cnh-402`); Theobald and Giles 953 |
-| the Former Shu | 907 – 925 CE | Theobald (`cnh-404`) |
-| Wuyue (the title of 907 / of 902) | 907 – 978 CE / 902 – 978 CE | Chavannes; Clark (`cnh-405`) |
-| the Southern Tang | 937 – 975 CE | Theobald; Cordier (`cnh-406`) |
-| Yue ware made (the museum records read) | c. 265 – 1127 CE | the Art Institute; the Met (`cnh-408`) |
-| the Northern Han | 951 – 979 CE | Cordier; Theobald (`cnh-410`) |
-| the Liao (the *Liaoshi*'s founding / the *Zizhi Tongjian*'s) | 907 CE – 1125 / 916 CE – 1125 | Miao (`cnh-411`) |
-| the Liao Bureau of Military Affairs adopted | 947 CE | the *Liaoshi*; Theobald (`cnh-414`) |
-| the Khitan large script / suppressed by the Jurchen Jin | 920 CE / 1191 | the *Liaoshi*; Theobald (`cnh-415`) |
-| the Battle of Gaoliang River | 979 CE | Cordier; Parker (`cnh-416`) |
-| the Chanyuan Treaty sworn / revised | 1004 – 1005 / 1042 | `cnh-417` |
-| the Fogong pagoda built | 1056 | the Ming gazetteer (`cnh-418`) |
-| the Alliance Conducted at Sea: envoys / terms | 1118 / 1120 | Cordier; Theobald (`cnh-419`) |
+| Shi Jingtang: born / reigned / died | 892 / 936 – 942 / 942 CE | Barenghi 2014, 138; Tsang 1997, 57; Theobald (`cnh-401`) |
+| the Khitan take Kaifeng from the Later Jin | 947 CE | Dugdale 2019, 18 (`cnh-401`, `cnh-414`) |
+| the Later Zhou: founded / Gaoping / two prefectures won back / ended | 951 / 954 / 959 / 960 CE | Tsang 1997, 60–61; Li, He and Ji 2024 (`cnh-402`) |
+| Guo Wei, founder of the Later Zhou, dies | 954 CE (Theobald's event page prints 953) | Lorge 2017, 284; the Xin Wudai shi 11 (`cnh-402`) |
+| Chai Rong: born / reigned / the Southern Tang cedes 14 prefectures | 921 / 954 – 959 / 958 CE | Tsang 1997, 60–61; the Xin Wudai shi 12 (`cnh-403`) |
+| the Former Shu: Wang Jian takes Chengdu / founded / Wang Jian dies / ended | 891 / 907 / 918 / 925 CE | Theobald; Davis 2016, 211–12 (`cnh-404`) |
+| Wuyue: Qian Liu king of Yue / king of Wuyue / the seawall at Hangzhou / given up to the Song | 902 / 907 / 910 / 978 CE | Theobald; the Xin Wudai shi 67; Li et al. 2024 (`cnh-405`) |
+| the Southern Tang: founded / its capital falls | 937 / winter of 975 – 976 CE (Theobald prints 975 and 976; the Song shi's day is 1 January 976 by computation, printed on no card) | the Song shi 3; Theobald (`cnh-406`) |
+| Li Yu: born / reigned / died | 937 / 961 – winter of 975 – 976 / 978 CE (no day: the sources' days differ) | Theobald; the Song shi 478 (`cnh-407`) |
+| Yue ware: Shangyu the main centre / Shanglin Lake | 25 – 589 / 618 CE – 1127; decline around the 11th century | Hirzel and Chen 2026, 795; Krahl 2010, 186 (`cnh-408`) |
+| Feng Dao / the Nine Classics cut and printed | 882 – 954 CE / 932 – 953 CE | Davis 2014, 28; Carter 1925, 50–52 (`cnh-409`) |
+| the Northern Han / Taizu's siege / the surrender | 951 – 979 CE / 969 CE / 979 CE, at Jinyang near modern Taiyuan | Theobald; Tsang 1997, 74, 89 (`cnh-410`) |
+| the Liao: Abaoji khan / emperor / Shangjing begun / the name Liao / ended | 907 / 916 / 918 / c. 938 CE (sources differ: 926, 937, 938, 947) / 1125 | Miao 2023; Dugdale 2019, 14–22; Crossley 2024 (`cnh-411`) |
+| the Khitan first recorded | under 388 CE, in the Wei shu | Dugdale 2019, 11 (`cnh-412`) |
+| Abaoji: born / commander / Bohai conquered / died | 872 / 903 / 926 / 926 CE (no day) | Dugdale 2019, 13–15; Liu 2023 (`cnh-413`) |
+| the Bureau of Military Affairs: the Liao adopt it / it ends | 947 CE / 1368 | the Liao shi 47; Theobald (`cnh-414`) |
+| the Khitan scripts: large / small / suppressed | 920 / c. 925 CE / 1191 | the Liao shi 2; West et al. 2016; Róna-Tas 2026 (`cnh-415`) |
+| the Battle of Gaoliang River / the next great Song attack | 979 CE / 986 CE | Chen 2026; the Liao shi 9 (`cnh-416`) |
+| the Chanyuan Treaty sworn / the payments raised | January 1005 (the 12th month of a Chinese year that began in 1004) / 1042 | Smith 2025, 112; Wareham 2023, 113; Tsang 1997, 120, 230 (`cnh-417`) |
+| the Fogong pagoda | 1056, by a Ming gazetteer (begun; some modern studies say finished) | Architectura Sinica; Wang et al. 2024 (`cnh-418`) |
+| the Alliance Conducted at Sea: first Song envoy / terms / Yanjing handed over | 1118 / 1120 / 1123 | Wang 2000, 22–27; the Song shi 22 (`cnh-419`) |
+| Emperor Tianzuo of Liao: born / reigned / died | 1075 / 1101 – 1125 / probably 1128 (from his age in the Liao shi 30, which names no year) | Garcia 2012; Dugdale 2019, 22 (`cnh-420`) |
 | the Song / the north lost | 960 – 1279 CE / 1127 | `cnh-421` |
 | Kaifeng the Song capital / the great flood | 960 CE – 1127 / 1642 | Tsui; Storozum et al. (`cnh-425`) |
 | the Qingli Reforms proposed / abandoned | 1043 / 1045 | Zhang; Cordier (`cnh-426`) |
@@ -1981,4 +1988,24 @@ cnh-325: 479; 483; 493; 502
 cnh-326: 502; 557
 cnh-327: 464; 502; 549
 cnh-328: 548; 549; 552
+cnh-401: 892; 936; 942
+cnh-402: 951; 954; 960
+cnh-403: 921; 954; 959
+cnh-404: 907; 925
+cnh-405: 902; 907; 978
+cnh-406: 937; 945; 951; 975; 976
+cnh-407: 937; 961; 975; 976; 978
+cnh-408: 589; 618; 1127
+cnh-409: 882; 932; 953; 954
+cnh-410: 951; 969; 979
+cnh-411: 907; 916; 918; 938; 1125
+cnh-412: 388
+cnh-413: 872; 907; 916; 926
+cnh-414: 947; 1368
+cnh-415: 920; 925; 1191
+cnh-416: 979; 986
+cnh-417: 1005; 1042
+cnh-418: 1056
+cnh-419: 1118; 1120; 1123
+cnh-420: 1075; 1101; 1125; 1128
 ```

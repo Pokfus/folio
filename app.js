@@ -922,6 +922,9 @@
     "cnh-372": ["Phoenix_(mythology)"], "cnh-374": ["Yao"], "cnh-377": ["Mount_Lu"], "cnh-380": ["Wu_wei"], "cnh-381": ["Landed_gentry_in_China"],
     "cnh-382": ["Yuan_dynasty"], "cnh-385": ["Kyrgyzstan"], "cnh-391": ["Academy", "Civil_service_entrance_examination"], "cnh-393": ["Yuan_dynasty"],
     "cnh-397": ["Eastern_Han", "Jingnan_campaign"], "cnh-398": ["Seogyeong"], "cnh-400": ["Namgyeong"],
+    "cnh-402": ["Eastern_Han"], "cnh-406": ["Yuan_dynasty"], "cnh-408": ["Empress_Dowager_Cixi"],
+    "cnh-410": ["Eastern_Han", "Emperor_Taizong_of_Tang"], "cnh-414": ["Eastern_Han"],
+    "cnh-416": ["Namgyeong", "Jin_dynasty_(266–420)", "Emperor_Taizong_of_Tang"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
