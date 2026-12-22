@@ -16546,7 +16546,8 @@ window.GLOSSARY = {
 "Phoenician_circumnavigation_of_Africa": "",
 "Medo-Babylonian_conquest_of_the_Assyrian_Empire": "",
 "Abu_Simbel_graffiti": "",
-"Donation_stela": ""
+"Donation_stela": "",
+"Ancient_Egyptian_law": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24540,7 +24541,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Medo-Babylonian_conquest_of_the_Assyrian_Empire": "616–609 BCE",
 "Battle_of_Carchemish": "605 BCE",
 "Psamtik_II": "reigned 595–589 BCE",
-"Abu_Simbel_graffiti": "593–592 BCE"
+"Abu_Simbel_graffiti": "593–592 BCE",
+"Ancient_Egyptian_law": "c. 2500 BCE – 2nd century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35967,7 +35969,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kashta": ["Nimaatre Kashta"],
 "Phoenician_circumnavigation_of_Africa": ["circumnavigation of Africa"],
 "Medo-Babylonian_conquest_of_the_Assyrian_Empire": ["fall of Assyria","fall of the Assyrian Empire"],
-"Donation_stela": ["donation stelae","land donation stela"]
+"Donation_stela": ["donation stelae","land donation stela"],
+"Ancient_Egyptian_law": ["law of ancient Egypt","ancient Egyptian legal system"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48245,8 +48248,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Egyptian_statue_of_Darius_the_Great": ["object","art","history","egypt","persia"],
 "Demotic_Chronicle": ["text","history","politics","literature","egypt"],
 "Temple_of_Hibis": ["building","religion","history","egypt","persia"],
-"Udjahorresnet": ["person","history","politics","egypt","persia"],
-"Inaros_II": ["person","history","warfare","egypt","persia"],
+"Udjahorresnet": ["person","official","history","egypt","persia"],
+"Inaros_II": ["person","ruler","history","warfare","egypt","persia"],
 "Sesostris": ["ruler","history","legend","egypt"],
 "Rhampsinit": ["ruler","history","literature","egypt","herodotus"],
 "Elephantine_papyri_and_ostraca": ["text","history","religion","egypt","late period"],
@@ -52875,7 +52878,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Phoenician_circumnavigation_of_Africa": ["event","exploration","seafaring","history","egypt"],
 "Medo-Babylonian_conquest_of_the_Assyrian_Empire": ["event","warfare","history","assyria","babylonia"],
 "Abu_Simbel_graffiti": ["text","writing","warfare","history","egypt","nubia"],
-"Donation_stela": ["object","economy","religion","egypt","law"]
+"Donation_stela": ["object","economy","religion","egypt","law"],
+"Ancient_Egyptian_law": ["concept","law","history","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

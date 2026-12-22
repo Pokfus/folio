@@ -81765,11 +81765,12 @@
    "manual": true
   },
   "eg-536": {
-   "answer": "Demotic Chronicle",
-   "title": "Demotic Chronicle",
-   "url": "https://en.wikipedia.org/wiki/Demotic_Chronicle",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian law",
+   "title": "Law of ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Law_of_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-537": {
    "answer": "Temple of Hibis",
@@ -81793,11 +81794,12 @@
    "status": "ok"
   },
   "eg-540": {
-   "answer": "Sesostris",
-   "title": "Sesostris",
-   "url": "https://en.wikipedia.org/wiki/Sesostris",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Herodotus",
+   "title": "Herodotus",
+   "url": "https://en.wikipedia.org/wiki/Herodotus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-541": {
    "answer": "Rhampsinit",

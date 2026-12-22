@@ -1240,11 +1240,11 @@ safe.
     eg-533  27th Dynasty of Egypt
     eg-534  satrap
     eg-535  Darius I
-    eg-536  Demotic Chronicle
+    eg-536  ancient Egyptian law
     eg-537  Temple of Hibis
     eg-538  Udjahorresnet
     eg-539  Inaros II
-    eg-540  Sesostris
+    eg-540  Herodotus
     eg-541  Rhampsinit
     eg-542  Elephantine papyri
     eg-543  Mibtahiah

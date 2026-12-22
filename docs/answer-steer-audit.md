@@ -271,6 +271,8 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-520 Abu Simbel graffiti → Potasimto (not on the first list) — **rewritten to Abu Simbel graffiti, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-534 satrap → Aryandes (not on the first list) — **rewritten to satrap, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-525 donation stela → Pefnefdineit (not on the first list) — **rewritten to donation stela, Dec 2026** (`docs/full-audits/eg-501-600.md`)
+- eg-536 ancient Egyptian law → Demotic Chronicle (not on the first list) — **rewritten to ancient Egyptian law, Dec 2026** (`docs/full-audits/eg-501-600.md`)
+- eg-540 Herodotus → Sesostris (not on the first list) — **rewritten to Herodotus, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-584 Syrian Wars → Battle of Panium (gr-793)
 - eg-587 Battle of Raphia → Ptolemy IV Philopator (gr-794)
 - eg-590, eg-591 Rosetta Stone → Ptolemy V Epiphanes, Raphia Decree (wh-207) — one of
