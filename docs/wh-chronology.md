@@ -195,17 +195,17 @@ Filled batch by batch, from the source each row names.
 | Early Dynastic period | c. 2900 – 2334 BCE | `wh-179` |
 | Ur: first village / last dated tablets | c. 5500 BCE / c. 500 – 400 BCE | `wh-180` |
 | Royal Cemetery at Ur, royal tombs | c. 2600 – 2450 BCE (c. 2600 – 2500 by layers; Puabi c. 2450 in one account; one ox tooth, radiocarbon, c. 2580 – 2450) | Wencel 2018 (`wh-181`) |
-| Gilgamesh: probable reign / deified by | c. 2600 BCE / c. 2500 BCE | Kramer 1963 (`wh-182`) |
+| Gilgamesh: possible reign (his existence is uncertain) / deified by | c. 2600 BCE / c. 2500 BCE | Kramer 1963; Steinkeller 2026 (`wh-182`) |
 | Epic of Gilgamesh: oldest copies / Standard version current | c. 1800 – 1500 BCE / c. 800 – 100 BCE | Robson (`wh-183`) |
 | Sargon of Akkad / Akkadian period | c. 2334 – 2279 BCE / c. 2350 – 2150 BCE | Louvre; Williams et al. 2026 (`wh-184`, `wh-185`) |
 | Shulgi | c. 2094 – 2047 BCE | `wh-186` |
-| Old Babylonian period / Hammurabi | c. 2000 – 1500 BCE / 1792 – 1750 BCE | `wh-188`, `wh-189` |
+| Old Babylonian period / Hammurabi | c. 2000 – 1600 BCE / 1792 – 1750 BCE | `wh-188`, `wh-189` |
 | Hammurabi stele taken to Susa / found | c. 1150 BCE / 1901 – 1902 | `wh-190` |
 | Babylon: sacked by the Hittites / razed by Sennacherib / Nebuchadnezzar II / taken by Cyrus | 1595 / 689 / 605 – 562 / 539 BCE | `wh-191` |
 | Enuma Elish composed by / last dated copy | 1082 BCE / 495 BCE | `wh-193` |
 | Babylonian place value / mathematics, Old Babylonian | c. 2100 BCE / c. 2000 – 1600 BCE (c. 1900 – 1700 in one museum) | `wh-194` |
 | astronomy observed / diaries extant / Halley's Comet | c. 750 BCE – 75 CE / 652 – 61 BCE / 164 BCE | `wh-195` |
-| Nippur destroyed | 1722 BCE (chronology unnamed by its source) | `wh-196` |
+| Nippur largely abandoned | c. 1720 BCE, for good c. 1630 (`wh-188`) | `wh-196` |
 | Gulf trade / Kanesh tablets | c. 2900 – 1700 BCE / 1930 – 1775 BCE | `wh-197` |
 | Kassites: first attested / Nippur archive / dynasty ends | 1770 / c. 1360 – 1220 / c. 1155 – 1150 BCE | `wh-198` |
 | Elam: Proto-Elamite / first named / Middle Elamite / Susa sacked | c. 3050 – 2900 / c. 2650 / c. 1500 – 1100 / 646 BCE | `wh-199` |
@@ -1090,14 +1090,14 @@ wh-184: 2334; 2279
 wh-185: 2350; 2150
 wh-186: 2112; 2004; 2094; 2047
 wh-187: 2112; 1952
-wh-188: 2000; 1500; 1792; 1750
+wh-188: 2000; 1600; 1792; 1750
 wh-189: 1810; 1792; 1750
 wh-190: 1792; 1750; 1901; 1902
 wh-191: 1792; 1750; 605; 562; 539
 wh-193: 1082; 495
 wh-194: 2100; 2000; 1600
 wh-195: 750; 75; 652; 61
-wh-196: 2000; 1500
+wh-196: 2000; 1600
 wh-197: 2900; 1700
 wh-198: 1770; 1155; 1150
 wh-199: 2650; 1500; 1100; 539
