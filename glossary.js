@@ -24330,7 +24330,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Fourteenth_Dynasty_of_Egypt": "c. 1773–1650 BCE",
 "Sixteenth_Dynasty_of_Egypt": "c. 1650–1580 BCE",
 "Tombos_(Nubia)": "c. 1500–656 BCE",
-"Chapelle_Rouge": "c. 1473–1458 BCE"
+"Chapelle_Rouge": "c. 1473–1458 BCE",
+"Malkata": "c. 1390–1352 BCE",
+"Colossi_of_Memnon": "c. 1390–1352 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -45698,7 +45700,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Thutmose_IV": ["ruler","history","egypt","new kingdom"],
 "Dream_Stele": ["object","history","religion","egypt","new kingdom"],
 "Amenhotep_III": ["ruler","history","egypt","new kingdom"],
-"Malkata": ["place","archaeology","history","egypt","new kingdom"],
+"Malkata": ["place","palace","archaeology","history","egypt","new kingdom"],
 "Colossi_of_Memnon": ["object","art","history","egypt","new kingdom"],
 "Tiye": ["person","history","egypt","new kingdom"],
 "Amenhotep,_son_of_Hapu": ["person","history","religion","egypt","new kingdom"],
