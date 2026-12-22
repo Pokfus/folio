@@ -485,17 +485,17 @@ Filled batch by batch, from the source each row names.
 | Middle Ages: convention / Charlemagne crowned / Black Death / a usual end | c. 500 – 1500 CE / 800 / 1347 – 1352 / 1453 CE (the name in Cellarius, 1688) | Library of Congress; Max Planck Society 2022; Shank and Lindberg (`wh-486`) |
 | Migration Period: usual span / Danube crossed / Vandals landed in Africa / Lombards enter Italy | c. 375 – 568 / 376 / 429 / 568 CE | López Quiroga; Teeter; Kasperski (`wh-487`) |
 | Ostrogoths and Visigoths: Danube / Rome sacked / Ostrogothic Italy / Visigothic Spain | 376 / 24 August 410 / 493 – 552 (entered 489, Theoderic died 526) / 507 – 711 CE | Ammianus; Heydemann 2016; Cecconi (`wh-488`) |
-| Clovis I: lived / reigned / Syagrius beaten / Vouillé | c. 466 – 511 / 481 – 511 / 486 / 507 CE (baptism disputed, proposals from 495 to 509) | Gregory; Mathisen and Shanzer 2012; Hen (`wh-489`) |
+| Clovis I: lived / reigned / Syagrius beaten / Vouillé | c. 466 – 511 / 481 – 511 / 486 / 507 CE (baptism disputed: 496 by tradition, 508 a strong rival, proposals from 495 to 509) | Gregory; Mathisen and Shanzer 2012; Hen (`wh-489`) |
 | Anglo-Saxon England: traditional span / mission to Kent / Bede's last year / York taken | c. 449 – 1066 / 597 / 731 / 927 CE | Naismith; Bede; Max Planck Society 2022; University of Cambridge 2025 (`wh-490`) |
 | Sutton Hoo: latest coins / Rædwald died / excavated | c. 610 – 635 CE (richest graves c. 590 – 650) / 624 or 625 CE / 1939 | Grierson; Sutton Hoo Society; Carver (`wh-491`) |
 | Christian monasticism: Antony in the desert / Pachomius / Cluny / Cistercians | c. 285 – 356 / c. 292 – 346 / 910 / from 1098 CE | Robertson; Gould; Cluny charter; Newman 2021 (`wh-492`) |
-| Rule of Saint Benedict: written / made standard | c. 530 CE or later that century / 816 – 819 CE | Feiss 2019; Dunn 2026; Kramer 2019 (`wh-493`) |
+| Rule of Saint Benedict: written / set as the standard by the councils of Aachen (not fully carried out) | c. 530 CE or later that century / 816 – 819 CE | Feiss 2019; Dunn 2026; Kramer 2019 (`wh-493`) |
 | Papacy: Papal States / at Avignon / Western Schism / Leo XIV elected | 756 – 1870 / 1309 – 1377 / 1378 – 1417 / 2025 CE | Noble 2025; Beattie 2025; Vatican pages (`wh-494`, still `undatable`) |
 | Charlemagne: reigned / Saxon wars / took Lombardy / crowned emperor | 768 – 814 / 772 – 804 / 774 / 800 CE (born 742 or 748) | Einhard; Royal Frankish Annals (`wh-495`) |
 | Carolingian Renaissance: flourished / schools decree / Alcuin at Tours | c. 780 – 900 / 789 / 796 – 804 CE | Ganz; Carlson; Admonitio generalis (`wh-496`) |
 | Holy Roman Empire: Charles crowned / Otto crowned / Golden Bull / Westphalia / dissolved | 800 / 2 February 962 / 1356 / 1648 / 6 August 1806 CE | Koslofsky; Sulovsky; Lück (`wh-497`) |
 | Vikings: Viking Age / also dated / Iceland / L'Anse aux Meadows | 793 – 1066 CE / c. 750 – 1050 CE / from the 870s / 1021 CE | Jackson et al. 2018; Speidel et al. 2025; Schmid et al.; Kuitems et al. 2022 (`wh-498`) |
-| Lindisfarne: founded / raid / monks left | 635 / 793 (Chronicle's 8 January is a miscount; 8 June by Simeon of Durham and modern accounts) / 875 CE | Anglo-Saxon Chronicle; Simeon; Story, English Heritage (`wh-499`) |
+| Lindisfarne: founded / raid / monks left | 635 / 793 (Chronicle's 8 January is a miscount; Simeon's History of the Church of Durham has 7 June, modern accounts 8 June) / 875 CE | Anglo-Saxon Chronicle; Simeon; Story, English Heritage (`wh-499`) |
 | Alfred the Great: born (Chronicle / Asser) / reigned / Edington / died | 848 / 849 / 871 – 899 / 878 / 26 October 899 CE | Anglo-Saxon Chronicle; Asser (`wh-500`) |
 | Vinland: wood felled / sagas date it / bishop's voyage | 1021 / c. 1000 / 1121 CE | Kuitems et al.; Wallace (`wh-501`; `wh-502` and `wh-503` are `undatable`) |
 | Norman Conquest: landed / Hastings / crowned | 28 September / 14 October / 25 December 1066 CE | Coad; Bayeux Museum (`wh-504`) |
