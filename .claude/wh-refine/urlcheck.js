@@ -14,7 +14,7 @@ for (const id of process.argv.slice(2)) {
       let code = "000";
       for (let t = 0; t < 2 && !/^2/.test(code); t++) {
         const r = cp.spawnSync("curl", ["-sS", "-L", "-o", "/dev/null", "-w", "%{http_code}", "--max-time", "90",
-          "-A", "Mozilla/5.0 (compatible; FolioStudyResearch/1.0)", u], { encoding: "utf8" });
+          "-A", "research-reader/1.0", u], { encoding: "utf8" });
         code = (r.stdout || "000").trim();
       }
       seen.set(u, code);

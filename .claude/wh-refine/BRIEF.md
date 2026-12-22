@@ -16,7 +16,7 @@ culture); a figure no source gives. Drop or soften anything you cannot source. N
 name, figure, quote, DOI, URL, page number or author first name (read names off the work itself).
 
 ## Fetching
-- curl with `-sSL -A "Mozilla/5.0 (compatible; FolioStudyResearch/1.0)" --max-time 60`. Never put any
+- curl with `-sSL -A "research-reader/1.0" --max-time 60`. Never put any
   email in a User-Agent. Wikimedia (Commons/Wikipedia API) rate-limits hard: `sleep 3` between calls.
 - Good hosts: Smithsonian humanorigins.si.edu, Australian Museum, Europe PMC (full text:
   https://www.ebi.ac.uk/europepmc/webservices/rest/PMC<id>/fullTextXML), PMC, Nature open-access
