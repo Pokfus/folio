@@ -764,7 +764,7 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | Bi Sheng's clay type / Zhou Bida prints with clay type | 1041 – 1048 / 1193; Bi Sheng's own dates uncertain (990 – 1051 in some modern works) | Shen Kuo in Wang et al. 2020; Huang Kuan-chung (`cnh-439`) |
 | the Kaibao Canon ordered / completed | 971 (or 972) CE / 983 CE | Wu Jiang 2021; Theobald (`cnh-440`) |
 | Su Shi: born / arrested / at Huangzhou / the Red Cliff pieces / died | January 1037 (the twelfth month of the Chinese year 1036) / 1079 / 1080 – 1084 (not 1086) / 1082 / 1101 | Yang 2015, 11, 68; Strassberg 1994, 183–88 (`cnh-441`) |
-| Li Qingzhao: born / married / moved south / died | 1084 / 1101 / 1127 / c. 1155; the Afterword is 1132 or 1134 in the copies, so the card dates it not; the second marriage of 1132 is reported as disputed | Egan 2019 (`cnh-442`) |
+| Li Qingzhao: born / married / moved south / died | 1084 / 1101 / 1127 / c. 1155; the Afterword is 1132 or 1134 in the copies, so the card dates it not; the second marriage of 1132 is agreed by the Song sources and was denied only under the Qing | Egan 2019 (`cnh-442`) |
 | the Qingming scroll painted / Zhang Zhu's note / the Qing version | 12th century, probably by Zhang Zeduan; the city usually taken to be Kaifeng / 1186 / 1736 | Hansen 1996; the Palace Museum (`cnh-443`) |
 | Guo Xi: born / Early Spring / died | c. 1000 – 1023 / 1072 / c. 1090 | Ma 2020, 73 (`cnh-444`) |
 | Emperor Huizong: born / reigned / captive / died | 1082 / 1100 – 1126 (he gave up the throne in January 1126, the last month of the Chinese year 1125) / 1127 / 1135 | Levine 2009; the Song shi 22 (`cnh-445`) |
@@ -778,7 +778,7 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the Battle of Caishi | late 1161; a small clash that later accounts enlarged | Qiu 2026 (`cnh-453`) |
 | the huizi issued by the state / small notes / permanent / 329 million strings | 1160 / 1163 / 1168 / early 1230s (1231 in Theobald, 1232 in the Song shi) | von Glahn 2025; the Song shi 181 (`cnh-454`) |
 | Quanzhou a prefecture seat / named / trade office / World Heritage | 700 CE / 711 CE / 1087 / 2021 | the city's government; ICOMOS 2020 (`cnh-455`) |
-| Guan ware: the northern kiln / the Hangzhou kilns | 1111 – 1117 by Ye Zhi's account, the site unproved / after 1127 | Li, Deng and Xu 2001; Rastelli 2021 (`cnh-456`) |
+| Guan ware: the northern kiln / the Hangzhou kilns | 1111 – 1118 by Ye Zhi's account, the site unproved / after 1127 | Li, Deng and Xu 2001; Rastelli 2021 (`cnh-456`) |
 | Jian ware fired | from the Tang to the Yuan, mostly under the Song | Tao et al. 2022 (`cnh-457`) |
 | the Mengliang lu's preface | mid-autumn of a jiaxu year: probably 1274, 1334 also suggested | Duan 2014, 18–19 (`cnh-458`) |
 | Zhu Xi: born / White Deer Grotto / commentaries settled / died | 18 October 1130 / from 1179 / by 1189 / 23 April 1200 (days printed by Wittenborn) | Wittenborn 1979, 10–12; Liu 2014, 279–80 (`cnh-459`) |
@@ -793,7 +793,7 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the Tangut script / the Pearl in the Palm / the last dated use | 1036 (not 1037) / 1190 / 1502 | Arakawa 2023, 64; Dmitriev 2026 (`cnh-468`) |
 | the Tangut canon translated / its blocks carved | 1038 – 1090 / 1293 – 1302, at Hangzhou | Xie 2025; Hua 2016, 171–82 (`cnh-469`) |
 | the Battle of Haoshuichuan | spring 1041 (the second Chinese month: March, not February) | Tsang 1997, 225–33 (`cnh-470`) |
-| Khara-Khoto taken / the Yuan circuit seat / Kozlov's digs | 1226 / 1286 / 1908 – 1909 (Stein came in 1914); its end is put in 1374 by one account | Kovalev and Erdenebaatar 2021, 48; Zorin and Sizova 2019 (`cnh-471`) |
+| Khara-Khoto taken / the Yuan circuit seat / Kozlov's digs | 1226 / 1286 / 1908 – 1909 (Stein came in 1914); the Ming took it in 1372, or 1374 by another account | Kovalev and Erdenebaatar 2021, 48; Zorin and Sizova 2019 (`cnh-471`) |
 | the Mongol conquest of the Western Xia / the capital besieged | 1205 – 1227 / 1209 and 1227; the sources differ on whether Genghis Khan (d. August 1227) died before the surrender | Drobyshev 2021; Shi 2021 (`cnh-472`) |
 | the Jurchen Jin / Zhongdu / Kaifeng / Caizhou | 1115 – 1234 by the usual date, 1117 by one study / 1153 / 1214 / early 1234 | Schneider 2011; Qiu 2023 (`cnh-473`) |
 | the Jurchen renamed Manchu | 1635 | Sun 2017 (`cnh-474`) |
@@ -2076,7 +2076,7 @@ cnh-452: 1141; 1142; 1161
 cnh-453: 1161
 cnh-454: 1160; 1163; 1168
 cnh-455: 711; 1087; 2021
-cnh-456: 1111; 1117; 1127
+cnh-456: 1111; 1118; 1127
 cnh-458: 1274
 cnh-459: 1130; 1179; 1189; 1200
 cnh-460: 1196; 1202; 1241; 1313

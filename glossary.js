@@ -19433,7 +19433,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Emperor_Shizong_of_Jin": "r. 1161–1189",
 "Yehuling_Campaign": "1211",
 "Siege_of_Caizhou": "1233–1234",
-"Yelü_Chucai": "1190–1244",
+"Yelü_Chucai": "c. 1190–c. 1244",
 "Kublai_Khan": "1215–1294",
 "Bayan_of_the_Baarin": "1236–1295",
 "Dadu_(Beijing)": "1267–1368",
