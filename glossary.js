@@ -35971,7 +35971,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Phoenician_circumnavigation_of_Africa": ["circumnavigation of Africa"],
 "Medo-Babylonian_conquest_of_the_Assyrian_Empire": ["fall of Assyria","fall of the Assyrian Empire"],
 "Donation_stela": ["donation stelae","land donation stela"],
-"Ancient_Egyptian_law": ["law of ancient Egypt","ancient Egyptian legal system"]
+"Ancient_Egyptian_law": ["law of ancient Egypt","ancient Egyptian legal system"],
+"Crocodilopolis": ["Krokodilopolis","Shedet"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

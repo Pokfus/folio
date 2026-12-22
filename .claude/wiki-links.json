@@ -82223,12 +82223,12 @@
    "status": "ok"
   },
   "eg-579": {
-   "answer": "Arsinoite nome",
-   "title": "Faiyum",
-   "url": "https://en.wikipedia.org/wiki/Faiyum",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Arsinoite nome"
+   "answer": "Crocodilopolis",
+   "title": "Crocodilopolis",
+   "url": "https://en.wikipedia.org/wiki/Crocodilopolis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-580": {
    "answer": "Zenon Archive",

@@ -1288,7 +1288,7 @@ safe.
     eg-576  Menches
     eg-577  Papyrus Revenue Laws
     eg-578  Ptolemaic coinage
-    eg-579  Arsinoite nome
+    eg-579  Crocodilopolis
     eg-580  Zenon Archive
     eg-581  Kerkeosiris
     eg-582  Ptolemy II Philadelphus
