@@ -191,7 +191,7 @@ Filled batch by batch, from the source each row names.
 | Uruk period / Uruk writing | c. 4000 – 3200 BCE / from c. 3300 BCE | `wh-173`; agrees with `wh-170` |
 | cuneiform in use / proto-cuneiform | c. 3300 BCE – 75 CE / c. 3300 – 2900 BCE | Ottaviano et al. 2026; Gutherz et al. 2023 (`wh-174`) |
 | Ur ziggurat begun / Chogha Zanbil / Ur ziggurat rebuilt | c. 2100 BCE / c. 1250 BCE / 6th century BCE | `wh-177` |
-| Eridu occupied | c. 6000 – 1000 BCE | Quenet et al. 2025 (`wh-178`) |
+| Eridu first settled | c. 6000 – 5000 BCE (the 6th millennium) | Quenet et al. 2025 (`wh-178`) |
 | Early Dynastic period | c. 2900 – 2334 BCE | `wh-179` |
 | Ur: first village / last dated tablets | c. 5500 BCE / c. 500 – 400 BCE | `wh-180` |
 | Royal Cemetery at Ur, royal tombs | c. 2600 – 2450 BCE (c. 2600 – 2500; Puabi c. 2450) | `wh-181` |
@@ -1080,7 +1080,7 @@ wh-171: 3200; 331
 wh-172: 3200; 2112; 2004
 wh-174: 3300; 75; 2900
 wh-177: 2100
-wh-178: 6000; 1000
+wh-178: 6000; 5000
 wh-179: 2900; 2334
 wh-180: 5500; 2100; 500; 400
 wh-181: 2600; 2500; 1926
