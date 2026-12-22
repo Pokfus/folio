@@ -1038,7 +1038,7 @@
     "cnh-472": ["Xia_dynasty"],
     "cnh-497": ["Shakya"],
     "cnh-507": ["Jin_dynasty_(266–420)"], "cnh-508": ["Academy", "Council"], "cnh-511": ["Republic"], "cnh-513": ["Yao", "Academy"],
-    "cnh-516": ["Xia_dynasty"],
+    "cnh-516": ["Xia_dynasty"], "cnh-526": ["Accommodation_(vertebrate_eye)"], "cnh-529": ["Oiran"],
     "cnh-484": ["Impressment"], "cnh-486": ["Impressment"], "cnh-490": ["Sangmin", "Tao"],
     "cnh-427": ["Academy"], "cnh-459": ["Academy"], "cnh-483": ["Overseer"], "cnh-429": ["Kunlun"], "cnh-495": ["Prologue"],
     "cnh-474": ["Water"],

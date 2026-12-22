@@ -18627,7 +18627,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ming_dynasty": "1368–1644",
 "Zheng_He": "Voyages 1405–1433",
 "Forbidden_City": "1406 – 1420",
-"Haijin": "1371–1684",
+"Haijin": "1371–1567",
 "Fall_of_the_Ming_dynasty": "1644",
 "Qing_dynasty": "1644–1912",
 "Kangxi_Emperor": "1654–1722",
