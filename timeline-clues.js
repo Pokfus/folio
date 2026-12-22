@@ -5020,6 +5020,7 @@ window.TIMELINE_CLUES = {
   "eg-258": "Woman who reigned as pharaoh",
   "eg-259": "Red quartzite shrine at Karnak",
   "eg-260": "Terraced monument, Deir el-Bahari",
+  "eg-261": "Resin prized as temple incense",
   "eg-262": "Royal steward, tutor to Neferure",
   "eg-263": "Barge for giant granite shafts",
   "eg-264": "Female pharaoh in limestone",

@@ -16763,7 +16763,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Flotilla_fresco": "buried c. 1610 – 1540 BCE",
 "Theran_tephra": "c. 1610 – 1540 BCE",
 "Minoan_trade_with_Egypt": "3rd millennium – 15th century BCE",
-"Keftiu": "in Egyptian art c. 1479 – 1425 BCE",
+"Keftiu": "in Egyptian art c. 1473 – 1425 BCE",
 "Minoan_thalassocracy": "if historical, c. 1750 – 1375 BCE",
 "Minoan_Kythera": "c. 2000 – 1470 BCE",
 "Destruction_of_the_Minoan_palaces": "c. 1490 – 1470 BCE",
@@ -24332,7 +24332,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tombos_(Nubia)": "c. 1500–656 BCE",
 "Chapelle_Rouge": "c. 1473–1458 BCE",
 "Malkata": "c. 1390–1352 BCE",
-"Colossi_of_Memnon": "c. 1390–1352 BCE"
+"Colossi_of_Memnon": "c. 1390–1352 BCE",
+"Hittites": "c. 1650 – 1200 BCE",
+"Burna-Buriash_II": "c. 1359 – 1333 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
