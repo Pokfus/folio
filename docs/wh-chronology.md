@@ -157,7 +157,7 @@ Filled batch by batch, from the source each row names.
 | pottery: oldest (South China, contested) / Sahara / European foragers / potter's wheel, Levant / Mesopotamia | c. 20,000 – 17,000 years ago / c. 11,000 – 10,000 years ago / from c. 5900 BCE / mid-5th / 4th millennium BCE | `wh-128`; wheel: Baldi 2021, Baldi and Roux 2016 |
 | rice domestication, Lower Yangtze | c. 10,000 – 4400 BP (minority view: cultivated c. 13,000, domesticated c. 11,000 BP) | Wang et al. 2022; Zhang et al. 2024 (`wh-129`) |
 | millet domestication, northern China | c. 8300 – 4300 BCE (Cishan pits disputed) | Stevens et al. 2024 (`wh-130`) |
-| Neolithic Europe: era / farming spreads / south-east Italy / southern France / decline | c. 6500 – 2000 / c. 6600 – 4000 / c. 6000 / c. 5800 – 5600 / c. 3000 BCE | `wh-141`; Furholt 2021; Manen et al. 2019 |
+| Neolithic Europe: era / farming spreads / south-east Italy / southern France / decline | c. 6500 – 2000 / c. 6900 – 6600 (Knossos), western Anatolia by c. 6500, Britain c. 4000 / c. 6000 / c. 5800 – 5600 / c. 3000 BCE | `wh-141`; Furholt 2021; Manen et al. 2019 |
 | Skara Brae houses | c. 2900 – 2500 BCE | Historic Environment Scotland (`wh-142`) |
 | Newgrange built / pig feasts | c. 3200 BCE / c. 2600 – 2450 BCE | `wh-143` |
 | Varna necropolis in use / region abandoned | c. 4590 – 4340 BCE / c. 4250 – 4200 BCE | `wh-144` |
@@ -1043,7 +1043,7 @@ wh-136: 1981
 wh-137: 5500; 5000
 wh-139: 3000; 1500; 2500
 wh-140: 3350; 3120; 1991
-wh-141: 6600; 6500; 4000; 3000
+wh-141: 6900; 6600; 4000; 3000
 wh-142: 2900; 2500; 1850
 wh-143: 3200; 1699
 wh-144: 4590; 4340; 1972
