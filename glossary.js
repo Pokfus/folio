@@ -21243,7 +21243,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Seated_Statue_of_Hatshepsut": "c. 1473–1458 BCE",
 "Festival_Hall_of_Thutmose_III": "c. 1479–1425 BCE",
 "Battle_of_Megiddo_(15th_century_BC)": "c. 1457 BCE",
-"Djehuty_(general)": "fl. c. 1455 BCE",
+"Djehuty_(general)": "fl. 15th century BCE",
 "Amenhotep_II": "c. 1427–1400 BCE",
 "Thutmose_IV": "c. 1400–1390 BCE",
 "Amenhotep_III": "c. 1390–1352 BCE",
