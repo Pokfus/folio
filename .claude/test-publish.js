@@ -1534,7 +1534,9 @@ async function typeField(page, field, text) {
   // dispatched rather than pressed: the button is a plain click listener, and which + happens to be
   // scrolled into view on the Collections page is not what this is asserting
   const pressed = await slowDevice.page.evaluate(() => {
-    const b = document.querySelector(".node-add");
+    // a CURATED +: deck rows are drawn on a collection's first opening, so the first `.node-add` had become a language deck's, whose
+    // own `u:` entry then stood in the list compared below (2026-12-22)
+    const b = document.querySelector("#collection-list-all .collection-add[data-id]:not(.added)");
     if (b) b.click();
     return !!b;
   });
