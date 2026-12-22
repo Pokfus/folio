@@ -502,14 +502,23 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Anaximenes | fall of Sardis (546/5 BCE) and death 528 – 525 BCE are Apollodorus’ guesswork; one recent study puts him half a century later; otherwise only “before 494 BCE” | Burnet 1908, § 23; Moore, BMCR 2020.08.08 (`gr-369`) |
 | Anaximenes | died in the 63rd Olympiad, 528 – 525 BCE (Apollodorus); one study puts him half a century later | Diogenes Laertius 2.3; Moore's review (`gr-369`, `gr-370`) |
 | Milesian school | the 6th century BCE, about 600 – 500 BCE; the eclipse of 585 BCE and Anaximenes’ death in 528 – 525 BCE are not limits of the group; Miletus destroyed 494 BCE | Curd, SEP; Burnet 1908, §§ 1, 23 (`gr-370`) |
+| Pythagoras | no change of dates: born c. 570, to Croton c. 530, to Metapontum c. 510, died c. 490 BCE; the prime in the 60th or 62nd Olympiad is no longer printed on the card | Huffman, SEP (`gr-371`) |
 | Pythagoras | born c. 570 BCE; to Croton c. 530 BCE; to Metapontum c. 510 BCE; died there c. 490 BCE (Huffman, SEP; the card's old "c. 495" had no source, Dec 2026); prime in the 60th Olympiad (Diogenes), 540 – 536 BCE in Hicks's note; 532 – 528 BCE (Clement) | Diogenes Laertius 8.45, with Hicks's notes (`gr-371`). Hicks converts the same Olympiad as 540 – 537 BCE for Xenophanes (`gr-373`); each card prints its own source's figure |
-| Pythagoreanism | the clubs attacked c. 450 BCE; the communities died out in the mid-4th century BCE | Huffman, SEP (`gr-372`) |
-| Xenophanes | prime 540 – 537 BCE (Diogenes) | Diogenes Laertius 9.20, with Hicks's note (`gr-373`) |
+| Pythagoreanism | no change: attack c. 450 BCE; communities died out in the mid-4th century BCE | Huffman, SEP (`gr-372`) |
+| Xenophanes | born c. 570 – 560 BCE, died after c. 478 BCE (reckoned from his own verses); the prime of 540 – 537 BCE is Diogenes’ Olympiad only and is no longer the card’s date line | Patzia, IEP; Lesher, SEP (`gr-373`) |
+| Heraclitus | active c. 500 BCE; the prime of 504 – 500 BCE is Diogenes’ Olympiad and is no longer printed on the card; no birth or death date is known | Graham, SEP; Diogenes Laertius 9.1 (`gr-374`) |
+| Parmenides | born c. 540 (from Diogenes’ Olympiad) or c. 515 BCE (from Plato), disputed; active early to mid-5th century BCE; the prime of 504 – 500 BCE is no longer printed on the card | Palmer, SEP; DeLong, IEP; Folit-Weinberg 2022 (`gr-375`) |
 | Heraclitus, Parmenides | prime 504 – 500 BCE (Diogenes, 69th Olympiad); Parmenides active in the early 5th century BCE on the modern view | Diogenes Laertius 9.1, 9.23; Palmer, SEP (`gr-374`, `gr-375`, `gr-377`) |
-| Zeno of Elea | prime 464 – 460 BCE (Diogenes, 79th Olympiad) | Diogenes Laertius 9.29 (`gr-376`) |
+| Zeno born | c. 490 BCE | Palmer, SEP “Zeno of Elea” (`gr-376`) |
+| Zeno prime | 464–460 BCE (79th Ol.) | Diogenes 9.29; Burnet (`gr-376`) |
+| Eleatic school | c. 500–440 BCE | Palmer SEP; Curd SEP (Melissus fl. c. 440) (`gr-377`) |
+| Melissus defeats the Athenians | 441 BCE | Harriman 2018 (`gr-377`) |
 | Melissus, Empedocles | the 84th Olympiad: 444 – 440 BCE in Hicks's note for Melissus, 444 – 441 BCE in his note for Empedocles; each card prints its own note's figure | Diogenes Laertius 9.24, 8.74 (`gr-377`, `gr-378`) |
-| Hecataeus | the Suda's 65th Olympiad, 520 – 516 BCE | Suda (`gr-379`) |
-| Alcmaeon | his book between 500 and 450 BCE | Huffman, SEP (`gr-380`) |
+| Empedocles born | c. 492 BCE | Campbell, IEP (`gr-378`) |
+| Grandfather’s Olympic victory | 496 BCE | Campbell, IEP; DL 8.51 (`gr-378`) |
+| Hecataeus born | probably before 545 BCE | Wiesehöfer 2003 (`gr-379`) |
+| Advice against the revolt | 499 BCE | Hdt. 5.36; Wiesehöfer (`gr-379`) |
+| Alcmaeon’s book | c. 500–450 BCE, disputed | Huffman, SEP “Alcmaeon” (`gr-380`) |
 
 ## The Persian Wars (confirmed by B41–B42, `gr-381` – `gr-400`)
 
@@ -1726,15 +1735,15 @@ gr-367: 625; 585; 547
 gr-368: 610; 546
 gr-369: 546; 528; 525
 gr-370: 600; 500
-gr-371: 570; 530; 510; 490
+gr-371: 570; 530; 490
 gr-372: 450
-gr-373: 540; 537
-gr-374: 504; 500
-gr-375: 504; 500
-gr-376: 464; 460
-gr-377: 504; 500; 444; 440
-gr-378: 444; 441; 1999
-gr-379: 520; 516
+gr-373: 570; 560; 478
+gr-374: 500
+gr-375: 515
+gr-376: 490; 464; 460
+gr-377: 500; 440
+gr-378: 492
+gr-379: 545; 499
 gr-380: 500; 450
 gr-381: 550; 330
 gr-382: 600; 559; 539; 530
