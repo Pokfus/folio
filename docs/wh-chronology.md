@@ -348,8 +348,8 @@ Filled batch by batch, from the source each row names.
 | Hellenistic period / also dated | 323 – 30 BCE / 334 – 31 BCE (Green) | Kosmetatou; Bauschatz (`wh-334`) |
 | Library of Alexandria: founded / Caesar's fire / palace quarter wrecked / Serapeum razed | c. 304 – 282 BCE (disputed) / 48 BCE / early 270s CE (272 or 273) / 391 CE | Berti and Costa (`wh-335`) |
 | Ancient Rome: founded / emperors / west ends / east ends | 753 BCE (Varro's reckoning) / from 27 BCE / 476 CE (a convention) / 1453 CE | Lendering; Keegan; O'Donnell; Neville (`wh-336`) |
-| Etruscan civilisation: emerges / Veii falls / Roman conquest | c. 900 BCE (`rm-022`: c. 1000) / 396 BCE (the ancient date) / c. 300 – 100 BCE | Posth et al.; Potts and Smith (`wh-337`) |
-| founding of Rome: traditional / other ancient dates / one state / Palatine wall | 753 BCE (Varro) / 813 – 728 BCE (Timaeus to Cincius) / c. 700 – 600 BCE / c. 730 – 720 BCE (excavators' dating) | Velleius; Dionysius; Forsythe; Walt (`wh-338`) |
+| Etruscan civilisation: emerges / Veii falls / last war with Rome | c. 1000 BCE (as `rm-022`) / 396 BCE (the ancient date) / last war with Rome ended 264 BCE; made Roman citizens in the early 1st century BCE | Posth et al.; Potts and Smith (`wh-337`) |
+| founding of Rome: traditional / other ancient dates / one state / Palatine wall | 753 BCE (Varro) / 813 – 728 BCE (Timaeus to Cincius) / c. 700 – 600 BCE / c. 730 – 720 BCE (first dating), c. 775 – 750 BCE (the excavator's later dating) | Velleius; Dionysius; Forsythe; Walt (`wh-338`) |
 | Roman Kingdom (traditional) / Dionysius's own count | 753 – 509 BCE / 751 – 507 BCE | Diodato et al.; Bailey on Flower; Dionysius (`wh-339`) |
 | Roman Republic (traditional) / Caesar dictator | 509 – 27 BCE / from 49 BCE | Ravasini et al.; Bailey on Flower (`wh-340`) |
 | Twelve Tables: drafted / ratified | 451 – 450 BCE / 449 BCE (by tradition) | Johnson, Coleman-Norton and Bourne (`wh-342`) |
@@ -1237,7 +1237,7 @@ wh-333: 356; 336; 323; 334
 wh-334: 334; 31; 323; 30; 276
 wh-335: 304; 282; 48; 391
 wh-336: 753; 509; 27; 476
-wh-337: 900; 396; 300; 100
+wh-337: 1000; 396; 264
 wh-338: 813; 728; 753; 700; 600
 wh-339: 753; 509
 wh-340: 509; 27; 49
