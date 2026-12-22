@@ -24328,7 +24328,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Polis": "c. 800 – 700 BCE (rise, debated)",
 "Olympia": "from the late 11th century BCE",
 "Delphi": "from the late 9th century BCE",
-"Heraion_of_Samos": "from c. 1700 BCE"
+"Heraion_of_Samos": "from c. 1700 BCE",
+"Dreros": "8th century – c. 200 BCE",
+"Chora": "Archaic to Hellenistic Greece",
+"Acropolis": "Bronze Age to Roman period",
+"Agora": "8th century BCE onwards",
+"Polites": "Archaic to Hellenistic Greece"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -24799,7 +24804,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Chora": ["chorai"],
 "Acropolis": ["acropoleis"],
 "Agora": ["agorai"],
-"Polites": ["politai"],
+"Polites": ["politai","politis"],
 "Phyle": ["phylai"],
 "Phratry": ["phratria"],
 "Hoplite_reform": ["hoplite revolution"],
@@ -35712,7 +35717,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Vapheio_cups": ["Vaphio Cups"],
 "Dorian_invasion": ["Dorian migration","Dorian invasions"],
 "Perachora": ["Heraion of Perachora","Heraeum of Perachora"],
-"Eighth-century_revival": ["Greek renaissance"]
+"Eighth-century_revival": ["Greek renaissance"],
+"Dreros": ["Drerus"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

@@ -266,7 +266,10 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 
 | period or event | the collection says | source |
 |---|---|---|
-| Dreros law | inscribed c. 650 BCE | Youni; Papakonstantinou's review of Gagarin (`gr-171`) |
+| Dreros | temple of Apollo early 8th century BCE; its hammered bronzes c. 700 BCE; the law on the kosmos c. 650 – 600 BCE; destroyed by Lyttos c. 200 BCE; its agora is Hellenistic | Youni; Diener 2016; Kotsonas 2022; Morgan 2024 (`gr-171`) |
+| Chora, land divided by plan | Metapontum c. 450 BCE; Chersonesos c. 350 – 300 BCE | Attema 2025; Stolba and Andresen 2015 (`gr-172`) |
+| Agoras | Megara Hyblaia, public ground from the 8th century BCE; the famous square at Athens c. 600 – 500 BCE, by some after 500 (disputed) | Papadopoulos 1996; the sources of `gr-174` |
+| Citizen numbers | Athens c. 60,000 in 431 BCE and c. 30,000 in the later 4th century BCE, both estimates; Spartan homoioi about 8,000 in 480 BCE | van Wees 2018 and Lape 2000, for Hansen; Doran 2011 (`gr-175`) |
 | Hoplite panoply | common by the mid-7th century BCE; bronze panoply worn from c. 725 BCE; Corinthian helmet most worn c. 580 – 500 BCE, going out c. 500 – 475 BCE | Howe's review of Snodgrass (`gr-180`); Lanphier 2025 (`gr-183`) |
 | Massed phalanx | by 700 BCE | Lanphier 2025 (`gr-181`) |
 | Double-grip shield | emerged c. 720 – 700 BCE | Daly's review of van Wees (`gr-182`) |
@@ -1448,7 +1451,11 @@ gr-167: 800; 700; 675
 gr-168: 900; 700; 600
 gr-169: 950; 850; 750; 700; 710; 680
 gr-170: 800; 700; 750
-gr-171: 650
+gr-171: 650; 600; 200
+gr-172: 350; 300
+gr-173: 447; 438
+gr-174: 600; 500
+gr-175: 451; 431
 gr-180: 390
 gr-181: 700; 418; 371
 gr-182: 720; 700; 425
