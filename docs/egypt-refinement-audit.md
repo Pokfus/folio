@@ -136,7 +136,7 @@ cards leaned on what is not open. The rule:
 That thread covers `eg-`: `node .claude/person-cards.js --list` lists 136 Egyptian individuals, 45 of them
 already carrying the person template (checked 2026-11-29). The list is the tool's `individual` and `legendary`
 rows plus every card tagged `ruler` or `person` it does not catch, confirmed against main on 2026-11-29 for the
-first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) and on 2026-12-22 for the third (30 more; `eg-211`, `226`, `251`, `280`–`284` were individuals until their answers were put back to the plain term) and again that day for the fourth (28 more; `eg-321` and `eg-343` became rulers when their answers were put back) and for the fifth (25 more: 8 `individual` rows and 17 rulers it misses; `eg-441` and `eg-448` were kings until their answers went back to the Third Intermediate Period and the royal tombs of Tanis) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
+first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) and on 2026-12-22 for the third (30 more; `eg-211`, `226`, `251`, `280`–`284` were individuals until their answers were put back to the plain term) and again that day for the fourth (28 more; `eg-321` and `eg-343` became rulers when their answers were put back) and for the fifth (25 more: 8 `individual` rows and 17 rulers it misses; `eg-441` and `eg-448` were kings until their answers went back to the Third Intermediate Period and the royal tombs of Tanis) and for the sixth (33 more, among them six that became individuals when their answers were put back: `eg-532`, `535`, `540`, `562`, `565` and `583`, and `eg-587`, once Ptolemy IV, is now a battle and `eg-590`, once Ptolemy V, the Rosetta Stone) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
 these cards it sets the date line's own findings aside (one `P.protected` note counts them) but still checks
 that the background carries every year on the line (`D.not-in-prose`) and the pins; `precheck.js` fails a
 draft whose patch carries `answerDate`, `undatable` or `timeline` for one of them.
@@ -267,6 +267,40 @@ eg-492 Shabaka                (ruler; person-cards misses it)
 eg-494 Taharqa                (ruler; person-cards misses it)
 eg-496 Abar                   (individual)
 eg-500 Esarhaddon             (ruler; person-cards misses it)
+eg-502 Tantamani              (ruler; person-cards misses it)
+eg-504 Amanirenas             (ruler; person-cards misses it)
+eg-508 Psamtik I              (ruler; person-cards misses it)
+eg-509 Necho I                (ruler; person-cards misses it)
+eg-513 Rhodopis               (individual)
+eg-514 Necho II               (ruler; person-cards misses it)
+eg-519 Psamtik II             (ruler; person-cards misses it)
+eg-521 Apries                 (ruler; person-cards misses it)
+eg-522 Amasis II              (ruler; person-cards misses it)
+eg-532 Cambyses II             (ruler since December 2026; the line is that audit’s)
+eg-535 Darius I                (ruler since December 2026; the line is that audit’s)
+eg-538 Udjahorresnet          (individual)
+eg-539 Inaros II              (individual)
+eg-540 Herodotus               (individual since December 2026; the line is that audit’s)
+eg-541 Rhampsinit             (ruler, legend; person-cards misses it)
+eg-543 Mibtahiah              (individual)
+eg-545 Amyrtaeus              (ruler; person-cards misses it)
+eg-547 Nectanebo I            (ruler; person-cards misses it)
+eg-549 Nectanebo II           (ruler; person-cards misses it)
+eg-552 Mentor of Rhodes       (individual)
+eg-557 Khabash                (ruler; person-cards misses it)
+eg-558 Petosiris              (individual)
+eg-559 Sonchis of Sais        (individual)
+eg-560 Mazaces                (individual)
+eg-562 Alexander the Great     (ruler since December 2026; the line is that audit’s)
+eg-565 Ptolemy I Soter         (ruler since December 2026; the line is that audit’s)
+eg-574 Agathocles of Egypt    (individual)
+eg-576 Menches                (individual)
+eg-582 Ptolemy II Philadelphus(ruler; person-cards misses it)
+eg-583 Arsinoe II              (ruler since December 2026; the line is that audit’s)
+eg-585 Ptolemy III Euergetes  (ruler; person-cards misses it)
+eg-589 Horwennefer            (ruler; person-cards misses it)
+eg-598 Manetho                (individual)
+eg-600 Ptolemy VIII Physcon   (ruler; person-cards misses it)
 ```
 
 - The draft's patch omits `answerDate`, `undatable` and `timeline`; its `pins` and `chronology` are read from
