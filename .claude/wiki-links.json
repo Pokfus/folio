@@ -21960,10 +21960,12 @@
   },
   "gr-511": {
    "answer": "slavery",
-   "title": "Slavery",
-   "url": "https://en.wikipedia.org/wiki/Slavery",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Slavery in ancient Greece",
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Greece",
+   "via": "manual",
+   "status": "ok",
+   "from": "Slavery",
+   "manual": true
   },
   "gr-512": {
    "answer": "poletai",
@@ -22006,17 +22008,11 @@
   },
   "gr-517": {
    "answer": "Thucydides son of Melesias",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Thucydides, son of Melesias",
-    "Thucydides (disambiguation)",
-    "Ostracism",
-    "Alopece",
-    "Laches (dialogue)"
-   ]
+   "title": "Thucydides, son of Melesias",
+   "url": "https://en.wikipedia.org/wiki/Thucydides,_son_of_Melesias",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-518": {
    "answer": "Old Oligarch",
