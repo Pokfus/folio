@@ -332,10 +332,12 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Great earthquake; Kinadon | 464 BCE; 399 BCE | Doran's review of Thommen; Xenophon, *Hellenica* 3.3 (`gr-241`) |
 | Krypteia | first named in the 4th century BCE; a unit at Sellasia c. 222 BCE | Newman 2021 (`gr-242`) |
 | Great Rhetra | 7th century BCE; c. 650 BCE on one reading | Fragkaki 2015 (`gr-244`, `gr-245`, `gr-247`, `gr-249`) |
+| Gerousia | already in the Great Rhetra, c. 650 BCE on one dating; its power broken after the coup of 227 BCE, by Pausanias's account | Fragkaki 2015; Kulesza 2022 (`gr-247`) |
 | Spartan kingship | abolished under Nabis, 207 – 192 BCE; Agis IV 245 – 241 BCE; Cleomenes III 235 – 222 BCE | Pedersen's review of Michalopoulos (`gr-245`, `gr-246`, `gr-252`) |
-| Ephorate | in place by c. 700 BCE on one view, from the 6th century BCE on another; abolished 227 BCE | Figueira's review of Richer; Domínguez's review of Thommen (`gr-248`) |
-| Spartan war vote | 432 BCE | Thucydides 1.87; Fragkaki (`gr-249`) |
-| Agoge | basics by the 7th century BCE; the word not before the mid-3rd century BCE; lapsed 188 – 146 BCE | Larson's review; Keen's review of Kennell (`gr-250`) |
+| Agiads and Eurypontids | reigns datable from the mid-6th century BCE; Leonidas 490 – 480 BCE; Agesilaus II c. 400 – 360 BCE; Agis IV executed 241 BCE; both thrones held by Agiads 227 – 222 BCE; kingship abolished under Nabis, 207 – 192 BCE | Lendering, Livius; Kulesza 2022; Pedersen (`gr-246`) |
+| Ephorate | origin disputed, 8th – 6th century BCE; abolished by Cleomenes III 227 BCE; restored five years later (222 BCE) | Kulesza 2022; Figueira's review of Richer; Esu 2017; Lendering, Livius (`gr-248`) |
+| Apella | in the Great Rhetra, c. 650 BCE on one dating; war vote 432 BCE | Fragkaki 2015; Thucydides 1.87; Kulesza 2022 (`gr-249`) |
+| Agoge | began at an unknown date, by the 6th century BCE (7th or 8th on another view); the word from the 3rd century BCE; relaunched after 227 BCE; stopped 188 BCE; Roman form later, its return dated c. 183 – 178 or 146 BCE | Kulesza 2022; Larson's review; Keen's review (`gr-250`) |
 | Cynisca's Olympic wins | possibly 396 and 392 BCE; Laconia invaded 369 BCE | Kulesza 2022; Aristotle, *Politics* 2.1269b (`gr-253`) |
 | Plataea; Leuctra | 479 BCE; 371 BCE | Kulesza 2022 (`gr-255`, `gr-241`, `gr-256`, `gr-265`) |
 | Mantinea; Lechaeum | 418 BCE; 390 BCE (Hawkins gives 391; the collection keeps 390 with Xenophon's Perseus edition and `gr-180`) | Thucydides 5.68–72; Xenophon, *Hellenica* 4.5 (`gr-181`, `gr-256`, `gr-257`) |
@@ -1536,11 +1538,11 @@ gr-242: 222
 gr-243: 245; 192
 gr-244: 650
 gr-245: 650; 207; 192
-gr-246: 207; 192
+gr-246: 490; 480; 400; 360; 207; 192
 gr-247: 650
-gr-248: 700; 227
+gr-248: 227
 gr-249: 650; 432
-gr-250: 188; 146
+gr-250: 227
 gr-251: 700; 400
 gr-252: 244; 241
 gr-253: 396; 392; 369

@@ -24363,7 +24363,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Greek_colonisation": "Mostly 8th – 6th century BCE",
 "Apoikia": "Word first attested late 6th century BCE",
 "Acragas": "Founded c. 580 BCE<br>Sacked 406 BCE",
-"Sparta": "Empire 404 – 371 BCE<br>Lost independence 192 BCE"
+"Sparta": "Empire 404 – 371 BCE<br>Lost independence 192 BCE",
+"Ephors": "Abolished 227 BCE<br>Restored 222 BCE",
+"Apella": "War vote 432 BCE",
+"Agiads_and_Eurypontids": "Kingship ended 207 – 192 BCE",
+"Gerousia": "In the Great Rhetra c. 650 BCE",
+"Agoge": "Relaunched after 227 BCE<br>Stopped 188 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
