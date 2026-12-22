@@ -75441,11 +75441,12 @@
    "from": "Gempaaten"
   },
   "eg-321": {
-   "answer": "Ankhesenamun",
-   "title": "Ankhesenamun",
-   "url": "https://en.wikipedia.org/wiki/Ankhesenamun",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Tutankhamun",
+   "title": "Tutankhamun",
+   "url": "https://en.wikipedia.org/wiki/Tutankhamun",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-322": {
    "answer": "Restoration Stela",
@@ -75469,12 +75470,12 @@
    "status": "ok"
   },
   "eg-325": {
-   "answer": "KV62",
+   "answer": "Tomb of Tutankhamun",
    "title": "Tomb of Tutankhamun",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "KV62"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-326": {
    "answer": "Anubis Shrine",
@@ -75484,11 +75485,12 @@
    "status": "ok"
   },
   "eg-327": {
-   "answer": "Tutankhamun's meteoric iron dagger",
-   "title": "Tutankhamun's meteoric iron dagger",
-   "url": "https://en.wikipedia.org/wiki/Tutankhamun's_meteoric_iron_dagger",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "mask of Tutankhamun",
+   "title": "Mask of Tutankhamun",
+   "url": "https://en.wikipedia.org/wiki/Mask_of_Tutankhamun",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-328": {
    "answer": "Chariots of Tutankhamun",

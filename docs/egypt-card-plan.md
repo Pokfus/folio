@@ -1000,13 +1000,13 @@ safe.
     eg-318  Kiya
     eg-319  Smenkhkare
     eg-320  Neferneferuaten
-    eg-321  Ankhesenamun
+    eg-321  Tutankhamun
     eg-322  Restoration Stela
     eg-323  Maya
     eg-324  KV54
-    eg-325  KV62
+    eg-325  Tomb of Tutankhamun
     eg-326  Anubis Shrine
-    eg-327  Tutankhamun's meteoric iron dagger
+    eg-327  Mask of Tutankhamun
     eg-328  Chariots of Tutankhamun
     eg-329  Ay
     eg-330  Zannanza
