@@ -247,7 +247,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the socii: burdens felt / status ended | 173 BCE (Livy 42.1, as Schmitz and Long give it) / laws of 90 and 89 BCE, during the Social War (91 – 88 BCE) | `rm-171` |
 | the formula togatorum: men called up after Cannae / twelve colonies refuse / the senate's penalty / named in the land law | 216 BCE (Livy 22.57) / 209 BCE / 204 BCE / 111 BCE (lines 21 and 50 of the law) | `rm-172` |
 | the Via Flaminia / the Augustan work / Vespasian's tunnel at Furlo | 220 BCE (the modern date; a passage of Festus seems to give 223 BCE; the Periochae give no year) / 27 BCE (Dio 53.22; the arch at Ariminum) / 76 – 77 CE | `rm-173` |
-| the Via Aemilia / the colonies on it | 187 BCE (modern accounts of Livy) / Bononia 189 BCE, Parma and Mutina 183 BCE | `rm-174` |
+| the Via Aemilia / the colonies on it / the branch to Aquileia | 187 BCE (modern accounts of Livy) / Placentia 218 BCE and Bononia 189 BCE (both before the road), Parma and Mutina 183 BCE, Regium Lepidi probably 175 BCE / 175 or 153 BCE | `rm-174` |
 | Roman roads: the Appian Way begun / oldest milestone | 312 BCE (gravel; footpath 296 BCE, paving to Bovillae 293 BCE) / c. 250 BCE | `rm-175`, `rm-138` |
 | the triumph: Romulus's (tradition) / Paullus's | 753 BCE / 167 BCE (November, per Plutarch's editor) | `rm-176` |
 | evocatio: Juno vowed at Veii / her temple dedicated / Carthage / Isaura | 396 BCE / 392 BCE (both tradition; Platner and Ashby print both) / 146 BCE / 75 BCE | `rm-177` |
