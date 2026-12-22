@@ -437,7 +437,7 @@ Filled batch by batch, from the source each row names.
 | Moche: used here / radiocarbon / older books / later start | c. 200 – 850 CE / c. 200 – 900 CE / c. 100 – 800 CE / c. 350 CE | Quilter et al. 2024; Koons and Alex; Dumbarton Oaks; Lobell (`wh-434`) |
 | Norte Chico (Late Archaic) / earliest Caral | c. 3000 – 1800 BCE / 2627 BCE | Haas, Creamer and Ruiz; Field Museum (`wh-435`) |
 | Byzantine Empire: often dated / capital lost | 11 May 330 – 29 May 1453 CE (395 and the 280s also given) / 12 April 1204 – 25 July 1261 CE (the days as on `wh-437` and `wh-451`; the recapture by Alexios Strategopoulos's force, 2026-11-15 on request) | Kaldellis via Neville; Pohlsander; Woods (`wh-436`) |
-| Constantinople: inaugurated / land walls / Latin rule / Ottoman assault | 11 May 330 CE / 413 CE / 1204 – 1261 CE / 29 May 1453 CE | Berger; Van Millingen (`wh-437`) |
+| Constantinople: inaugurated / land walls / Latin rule / Ottoman assault | 11 May 330 CE / by 413 CE / 1204 – 1261 CE / 29 May 1453 CE | Berger; Van Millingen (`wh-437`) |
 | Byzantion founded (traditional) | later 7th century BCE — Eusebius 660/59, Jerome 659/58 or 657/56, John Lydus 628/25 BCE; written as a CENTURY on purpose, so the row does not become `wh-437`'s sort year (the card sorts by 330, the city's founding) | Lozanova-Stantcheva (`wh-437`) |
 | Justinian I: born / reigned / Vandal War / Gothic War | c. 482 CE / 527 – 565 CE / 533 – 534 CE / 535 – 552 CE | Main; Ristov et al.; the war years from Evans, whose page no longer opens (Dec 2026) (`wh-438`) |
 | Corpus Juris Civilis: compiled / Code (revised) / Digest and Institutes / printed whole under one title | 528 – 534 CE / 529 CE (534) / 533 CE / 1583 | Atzeri; Weber; Hanstein (`wh-439`) |
