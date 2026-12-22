@@ -41,6 +41,7 @@ async function newPage(browser, o) {
   if (o.session) await ctx.addInitScript((s) => { try { if (!sessionStorage.getItem("folio_study_v1")) sessionStorage.setItem("folio_study_v1", JSON.stringify(s)); } catch (e) {} }, o.session);
   if (o.refuse) await ctx.route(/\/atlas\/atlas-(embed|windows)\.js/, (r) => r.abort());
   const page = await ctx.newPage();
+  page.setDefaultTimeout(120000);   // 2026-12-22: the still renderer blocks the page for seconds a frame (Find it's board: 10–20 s a step on CI), so a click on a loaded runner outlasted Playwright's 30 s; a wait, not an assertion
   if (o.date) await page.clock.setFixedTime(new Date(o.date));
   page.on("pageerror", (e) => errors.push("pageerror: " + String(e).slice(0, 200)));
   page.on("console", (m) => { if (m.type() === "error" && !isNoise(m.text())) errors.push("console: " + m.text().slice(0, 200)); });
@@ -162,7 +163,9 @@ const zoomTrail = async (page, btn, n) => { const z = []; const b = await (await
     const h = await hostState(page);
     check("the window is a sentence: data-map-engine=none, class mc-plain, no canvas, no zoom buttons", h.eng === "none" && h.plain && h.canvasHidden && !h.zoomShown, JSON.stringify(h));
     check("...and the sentence is the honest one about WebGL2 and points at the key", h.note === "This browser cannot draw a war’s sides on the map (it needs WebGL2). The key above says who fought whom.", h.note);
-    const key = await page.$$eval(".war-key .wk-side", (els) => els.map((e) => e.textContent.replace(/\s+/g, " ").trim()));
+    /* CHANGED 2026-12-22: a war window's legend also ends with a "Historical borders" line carrying the footnote markers of the borders' sources (`cardBorderKey` in app.js,
+       2026-12-10, on request; docs/atlas-v2-card-windows.md "The borders' sources"). It is a `.wk-note`, not a side: the sides are still exactly two, and the note is asserted. */
+    const key = await page.$$eval(".war-key .wk-side:not(.wk-note)", (els) => els.map((e) => e.textContent.replace(/\s+/g, " ").trim()));
     check("the key above the window (cardWarKeyHTML) still names both sides and says which won", key.length === 2 && /Rome/.test(key[0]) && /victors/.test(key[0]) && /Carthage/.test(key[1]) && /defeated/.test(key[1]), key.join(" | "));
     check("...and it stands above the window, under the heading (2026-11-18)", await page.evaluate(() => !!document.querySelector(".card-loc > .war-key")));
     await ctx.close();
@@ -266,15 +269,21 @@ const zoomTrail = async (page, btn, n) => { const z = []; const b = await (await
     await openCard(page, "geo-002", "v2");
     const h = await hostState(page);
     check("the window is data-map-engine=v2, ready, not failed", h.eng === "v2" && h.ready && !h.failed && !h.plain, JSON.stringify(h));
-    /* RELIEF AND BIOMES ARE ON IN A NEW READER'S WINDOW, NEVER ON THE STILL RENDERER (relief: 2026-11-22, atlas-embed.js `reliefSetting`, "no window switch and no saved
-       Atlas layers at all → relief ON in the windows"; biomes: 2026-12-05, docs/atlas.md §2 "Biomes", on by default; since 2026-12-04 the shaded place is a multiply over
-       the hillshade, Spotlight (7)). The control compared the engine's window with the still renderer's by the FLAT colour of the land and of the tint over it; with the
-       biome tint and the hillshade under both, the two checks below read land 1103, tint 0. So the control first asserts the default it found (both window switches on,
-       the flat land colour and the flat tint all but gone from the canvas), then switches the windows' own Relief and Biomes off (`AtlasEmbed.setWindowRelief` /
-       `setWindowBiome`, the two buttons' own calls) and compares like with like, as strictly as before. */
-    const bio = await page.evaluate(() => { const e = document.querySelector(".map-card"), b = e.querySelector(".mc-biome"), M = e._folioMap; return { button: !!b, pressed: b ? b.getAttribute("aria-pressed") : null, on: window.AtlasEmbed.biomeSetting(), spec: M.probe && M.probe() ? !!M.probe().spec.layers.biome : null, relief: window.AtlasEmbed.reliefSetting().on, specRelief: M.probe && M.probe() ? !!M.probe().spec.layers.relief : null }; });
-    const pxBio = await classify(page);
-    check("by default (a new reader) the window's Relief and Biomes switches are on and the land is drawn shaded, in its biomes: the flat land colour and the flat tint are all but gone", bio.button && bio.pressed === "true" && bio.on === true && bio.spec === true && bio.relief === true && bio.specRelief === true && pxBio.sea > 2000 && pxBio.land < 5000 && pxBio.tint < 3000, JSON.stringify({ bio, sea: pxBio.sea, land: pxBio.land, tint: pxBio.tint }));
+    /* RELIEF IS ON AND BIOMES ARE OFF IN A NEW READER'S WINDOW, AND NEITHER IS EVER ON THE STILL RENDERER (relief: 2026-11-22, atlas-embed.js `reliefSetting`, "no window switch
+       and no saved Atlas layers at all → relief ON in the windows"; biomes: CHANGED 2026-12-22 — on by default from 2026-12-05, off since 2026-12-06, 0e08e6dd, atlas-embed.js
+       `BIOME_PREF_KEY`, the owner: "I do not like the colourfulness of the new biome layer"; the leaf button still turns them on). Since 2026-12-04 the shaded place is a multiply
+       over the hillshade, Spotlight (7), so its FLAT tint is gone while relief is on. The control compares the engine's window with the still renderer's by the flat colour of the
+       land and of the tint over it: it first asserts the default it found, then that the Biomes switch does draw the biomes (the flat land colour all but gone), then switches
+       Relief and Biomes off (`AtlasEmbed.setWindowRelief` / `setWindowBiome`, the two buttons' own calls) and compares like with like, as strictly as before. */
+    const layersNow = () => page.evaluate(() => { const e = document.querySelector(".map-card"), b = e.querySelector(".mc-biome"), M = e._folioMap; return { button: !!b, pressed: b ? b.getAttribute("aria-pressed") : null, on: window.AtlasEmbed.biomeSetting(), spec: M.probe && M.probe() ? !!M.probe().spec.layers.biome : null, relief: window.AtlasEmbed.reliefSetting().on, specRelief: M.probe && M.probe() ? !!M.probe().spec.layers.relief : null }; });
+    const def = await layersNow(), pxDef = await classify(page);
+    check("by default (a new reader) the window's Relief switch is on and its Biomes switch is there and off: the land pale, the tint shaded by the hillshade and not flat", def.button && def.pressed === "false" && def.on === false && def.spec === false && def.relief === true && def.specRelief === true && pxDef.sea > 2000 && pxDef.land > 5000 && pxDef.tint < 3000, JSON.stringify({ def, sea: pxDef.sea, land: pxDef.land, tint: pxDef.tint }));
+    await page.evaluate(() => { const b = document.querySelector(".map-card .mc-biome"); if (b) b.click(); });
+    await page.waitForTimeout(1200);
+    await page.waitForFunction(() => document.querySelector(".map-card")._folioMap.settled(), null, { timeout: 60000 }).catch(() => {});
+    await page.waitForTimeout(400);
+    const bio = await layersNow(), pxBio = await classify(page);
+    check("the Biomes button turns them on: the land is drawn in its biomes, the flat land colour all but gone", bio.pressed === "true" && bio.on === true && bio.spec === true && pxBio.sea > 2000 && pxBio.land < 5000 && pxBio.tint < 3000, JSON.stringify({ bio, sea: pxBio.sea, land: pxBio.land, tint: pxBio.tint }));
     const d0 = await page.evaluate(() => window.AtlasEmbed.stats().draws);
     await page.evaluate(() => { window.AtlasEmbed.setWindowBiome(false); window.AtlasEmbed.setWindowRelief(false); });
     await page.waitForFunction((n) => window.AtlasEmbed.stats().draws > n && document.querySelector(".map-card")._folioMap.settled(), d0, { timeout: 60000 }).catch(() => {});
