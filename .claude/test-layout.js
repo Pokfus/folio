@@ -1793,8 +1793,9 @@ function scrimCheck() {
     await page.waitForTimeout(1400);
     check("the version line is the home page's alone", await page.evaluate(async () => {
       location.hash = "#decks";
-      await new Promise((r) => setTimeout(r, 700));
-      return !document.querySelector(".page .site-ver");
+      // the Collections page is waited for (2026-12-22): a slow render left the home page, and its line, still standing
+      for (let i = 0; i < 80 && !document.querySelector(".page .collection"); i++) await new Promise((r) => setTimeout(r, 100));
+      return !!document.querySelector(".page .collection") && !document.querySelector(".page .site-ver");
     }));
     // read at RENDER, never captured at boot — see the section header
     const live = await page.evaluate(async () => {
@@ -1811,7 +1812,7 @@ function scrimCheck() {
       location.hash = "#decks";
       await new Promise((r) => setTimeout(r, 500));
       location.hash = "#home";
-      await new Promise((r) => setTimeout(r, 800));
+      for (let i = 0; i < 80 && !document.querySelector(".page .home-foot"); i++) await new Promise((r) => setTimeout(r, 100));
       return { ver: !!document.querySelector(".site-ver"), head: !!document.querySelector(".page-head h1") };
     });
     check("...printing nothing at all when the record is missing", !none.ver && none.head, JSON.stringify(none));
@@ -2031,23 +2032,24 @@ function scrimCheck() {
        nudged. `page-next` means the finger went left, so the arriving page starts to the RIGHT.
        MEASURED FROM THE LIBRARY, NOT HOME (Oct 2026): the page after Home is Collections again, whose
        render holds the main thread past the ghost's own lifetime, so a 60ms timer fires after the copy
-       is gone — a fact about that page's weight, not about the slide. */
-    await page.goto(base + "#library", { waitUntil: "load" });
+       is gone — a fact about that page's weight, not about the slide.
+       …AND FROM THE ACCOUNT PAGE SINCE 2026-12-22: the Library's shelf has grown past 2,000 elements, which
+       makePageGhost does not clone by its own rule, so that page now leaves without a copy. */
+    await page.goto(base + "#account", { waitUntil: "load" });
     await page.waitForTimeout(1400);
     const mid = await page.evaluate(async () => {
       const send = (t, x, y) => document.dispatchEvent(new PointerEvent(t, { pointerId: 8, pointerType: "touch", clientX: x, clientY: y, bubbles: true, cancelable: true }));
       send("pointerdown", 300, 340);
       await new Promise((r) => setTimeout(r, 40));
       send("pointerup", 160, 340);
-      /* Sampled frame by frame from the moment the new page is in, until the outgoing one has visibly moved: a fixed 60 ms
-         measured how long the arriving page took to render on a busy runner, not the slide (2026-12-22). */
+      // sampled frame by frame until the outgoing page has visibly moved, rather than once at 60 ms (2026-12-22)
       let pg, gh, left = 0;
       const t0 = performance.now();
       do {
         await new Promise((r) => requestAnimationFrame(r));
         pg = document.querySelector("#view > .page"); gh = document.querySelector(".page-ghost");
         if (pg && gh) left = Math.max(left, pg.getBoundingClientRect().left);
-      } while (performance.now() - t0 < 8000 && !(gh && gh.getBoundingClientRect().left < -10));
+      } while (performance.now() - t0 < 3000 && !(gh && gh.getBoundingClientRect().left < -10));
       return {
         dirClass: pg && pg.className,
         pageLeft: left,   // the furthest off it was seen

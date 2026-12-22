@@ -295,9 +295,18 @@ const srv = http.createServer((rq, rs) => {
   catch (e) { console.log("(playwright not on NODE_PATH — skipped)\n0 passed, 0 failed"); process.exit(0); }
   await new Promise((r) => srv.listen(8826, r));
   const b = await chromium.launch(process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {});
-  const page = await b.newPage({ viewport: { width: 900, height: 1000 } });
-  const errs = []; page.on("pageerror", (e) => errs.push(e.message));
+  /* A fresh page every 20 cards (2026-12-22): one page reloaded some 180 times over held 1.4 GB in its renderer, and Chromium was
+     killed for it part-way through ("Page crashed"), with every check before it green. The page-error guard goes onto each page. */
+  const errs = []; let page = null, opened = 0;
+  const freshPage = async () => {
+    if (page) await page.close();
+    page = await b.newPage({ viewport: { width: 900, height: 1000 } });
+    page.on("pageerror", (e) => errs.push(e.message));
+  };
+  await freshPage();
   const open = async (id) => {
+    if (opened && opened % 20 === 0) await freshPage();
+    opened++;
     await page.goto("http://127.0.0.1:8826/#card/" + id); await page.reload();
     await page.waitForFunction(() => document.querySelector("#cpgBack .abstract .ttip"), null, { timeout: 60000 });
     await page.waitForTimeout(600);
@@ -494,7 +503,7 @@ const srv = http.createServer((rq, rs) => {
   check("gr-423 has a map: Sparta, Thermopylae, Delphi and Thebes", ["Sparta", "Thermopylae", "Delphi", "Thebes"].every((x) => leMap.includes(x)), JSON.stringify(leMap));
 
   /* the names that had a glossary term but no link (2026-12-15, on request: every person, place and event linked) */
-  for (const [id, keys] of [["gr-102", ["Achaemenid_Empire", "Ancient_Rome"]], ["gr-128", ["Thucydides", "Hesiod"]], ["gr-131", ["Aristarchus_of_Samothrace"]], ["gr-144", ["Phoenicians", "Al_Mina"]], ["gr-173", ["Erechtheion", "Second_Persian_invasion_of_Greece"]], ["gr-229", ["Ancient_Greece", "Achaemenid_Empire", "Thebes,_Greece"]], ["gr-365", ["Amasis_II", "Delphi"]], ["gr-422", ["Thebes,_Greece"]], ["gr-423", ["Thebes,_Greece"]]]) {
+  for (const [id, keys] of [["gr-102", ["Achaemenid_Empire", "Ancient_Rome"]], ["gr-128", ["Thucydides", "Hesiod"]], ["gr-131", ["Aristarchus_of_Samothrace"]], ["gr-144", ["Phoenicians", "Al_Mina"]], ["gr-173", ["Erechtheion", "Second_Persian_invasion_of_Greece"]], ["gr-229", ["Ancient_Greece", "Achaemenid_Empire", "Thebes,_Greece"]], ["gr-365", ["Demetrius_of_Phalerum", "Delphi"]], ["gr-422", ["Thebes,_Greece"]], ["gr-423", ["Thebes,_Greece"]]]) {
     await open(id);
     const got = await page.evaluate(() => [...document.querySelectorAll("#cpgBack .ttip")].map((s) => s.dataset.k));
     check(id + " links " + keys.join(", "), keys.every((k) => got.includes(k)), JSON.stringify(got));
@@ -1530,7 +1539,7 @@ const srv = http.createServer((rq, rs) => {
   const atemLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-338"); return c && c.locator; });
   check("gr-338's map is plain, Isthmia with Corinth, Thermos, Dreros, Samos, Ephesus, the Argive Heraion and Ano Mazaraki", atemLoc && atemLoc.plain === true && atemLoc.name === "Isthmia" && ["Corinth", "Thermos", "Dreros", "Samos", "Ephesus", "Argive Heraion", "Ano Mazaraki"].every((n) => atemLoc.also.some((a) => a.name === n)), JSON.stringify(atemLoc));
   /* the names that had no glossary term until one was written for them (2026-12-15, on request) */
-  for (const [id, keys] of [["gr-102", ["Priam", "Gaius_Flavius_Fimbria"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
+  for (const [id, keys] of [["gr-102", ["Priam", "Wilusa", "Troy_VIIa"]], ["gr-130", ["Priam", "Menelaus", "Thetis", "Briseis", "Paris_(mythology)", "Andromache"]]]) {
     await open(id);
     const got = await page.evaluate(() => [...document.querySelectorAll("#cpgBack .abstract .ttip, #cpgBack .card-example .ttip")].map((s) => s.dataset.k));
     check(id + " links its new terms " + keys.join(", "), keys.every((k) => got.includes(k)), JSON.stringify(got));
