@@ -22109,7 +22109,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Zhou_Yu": "d. 210 CE",
 "Ziying": "d. 206 BCE",
 "Battle_of_Sepeia": "Fought c. 494 BCE",
-"Peisistratus": "c. 600 – 527 BCE",
+"Peisistratus": "First seized power 561/560 BCE<br>Died 528/527 BCE",
 "National_Archaeological_Museum,_Athens": "founded 1829",
 "Neues_Museum": "founded 1855",
 "Temple_of_Jupiter_Optimus_Maximus": "built c. 550 – 500 BCE; dedicated 509 BCE by tradition",
@@ -24397,7 +24397,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Solon's_property_classes": "Probably set up 594/593 BCE<br>Archonship widened 457 BCE",
 "Pentakosiomedimnoi": "Excused from fleet 428 BCE",
 "Zeugitai": "First archon 457 BCE<br>Served in fleet 428 BCE",
-"Council_of_Four_Hundred": "Said to begin 594/593 BCE<br>Replaced 508/507 BCE"
+"Council_of_Four_Hundred": "Said to begin 594/593 BCE<br>Replaced 508/507 BCE",
+"Athenian_party_strife_after_Solon": "Archonship vacant 590/589 BCE<br>Peisistratus tyrant 561/560 BCE",
+"Peisistratus'_three_bids_for_power": "First bid 561/560 BCE<br>Pallene 546/545 BCE",
+"Peisistratid_Athens": "Under tyrants c. 560 – 510 BCE",
+"Hippias_(tyrant)": "Tyrant 528/527 – 510 BCE<br>At Marathon 490 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

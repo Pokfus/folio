@@ -398,8 +398,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Solon’s travels | after his archonship, probably 594/593 BCE; ten years in the ancient accounts | Leão 2022 (`gr-295`) |
 | Croesus’ accession | 560 BCE by the usual dating; already ruling in the 580s BCE in one view | Wallace 2016 (`gr-295`; gr-226 has c. 560 BCE) |
 | Peisistratus | first seized power 561/560 BCE; final return after Pallene 546/545 BCE, or c. 534/533 BCE on one reconstruction; died 528/527 BCE | Anderson's and Loomis's reviews of Lavelle; Ruebel 1973 (`gr-296` – `gr-299`) |
-| Peisistratid Athens | c. 560 – 510 BCE | Lavelle's book, as Loomis's review gives it (`gr-299`) |
-| Hippias | tyrant 528/527 – 510 BCE; archon 526/525 BCE; at Marathon 490 BCE | Ruebel 1973; Forrest 1969; Pritchard's review of Anderson (`gr-300`) |
+| Peisistratid Athens | c. 560 – 510 BCE, secure from 546/545 BCE; altar of the Twelve Gods probably 522/521 BCE | Loomis 1994 (review); Anderson 2006 (review); Arnush 1995 (`gr-299`) |
+| Hippias | tyrant 528/527 – 510 BCE; archon 526/525 BCE; Spartan plan to restore him within a few years (c. 504 BCE on gr-270, c. 506 BCE in Arnush); at Marathon 490 BCE | Ruebel 1973; Forrest 1969; Arnush 1995; Evans 2006 (review) (`gr-300`) |
 
 ## Athens from the tyrant-slayers to Aegina (confirmed by B32–B34, `gr-301` – `gr-320`)
 
@@ -1287,9 +1287,10 @@ sources when its batch comes round, and a disputed one given as a range.
 | Seisachtheia | probably 594/593 BCE, Solon’s archonship | Blok and Krul 2017, 607 n. 1; Constitution of the Athenians 6 (`gr-287`) |
 | Solon’s property classes | “presumably” 594/593 BCE; archonship opened to the zeugitai 457 BCE | Okada 2017, 17; Valdés Guía 2022, 49 (`gr-288`) |
 | Solon's archonship | 594/593 BCE (confirmed by B30–B32, `gr-281` – `gr-296`) |
+| Athenian party strife after Solon | no archon 590/589 and 586/585 BCE; Damasias archon from 582/581 BCE; ten archons about 580 BCE (579/578 BCE in Figueira); Peisistratus’ first tyranny 561/560 BCE | Figueira 1984; Goušchin 2016 (`gr-296`) |
 | Eupatridae | Solon’s reform 594/593 BCE; the ten archons after Damasias about 580 BCE (Figueira: 579/578 BCE) | Whitehead 2004 (review); Figueira 1984 (`gr-281`) |
-| Peisistratus tyrant | 561/560 – 528/527 BCE, with two exiles (confirmed by B30–B32, `gr-297`) |
-| Hipparchus killed by Harmodius and Aristogeiton | 514 BCE (confirmed for `gr-300` by Forrest 1969) |
+| Peisistratus | first seized power 561/560 BCE; final return usually 546/545 BCE; died 528/527 BCE | Anderson 2006 (review); Ruebel 1973 (`gr-297`) |
+| Peisistratus’ three bids for power | 561/560 BCE; second 556/555 BCE (Lavelle) or 550/549 BCE (Ruebel); Pallene 546/545 BCE, or c. 534/533 BCE (Ruebel) | Ruebel 1973; Anderson 2006 (review) (`gr-298`) |
 | Hippias expelled | 510 BCE (confirmed by `gr-300` and `gr-305`; Ruebel gives the archon year of Harpactides as 511/510 BCE) |
 | Cleisthenes' reforms | 508/507 BCE (confirmed by B32–B34, `gr-306` – `gr-314`) |
 | Croesus | reigned c. 560 – 547 BCE by the usual dating; a recent view (Wallace 2016, accepted by Thonemann) puts his accession in the mid-580s BCE; Sardis taken 547 BCE, or 546 BCE | Thonemann 2016, 152 n. 1; Cahill 2010; Shahbazi 1993 (`gr-226`) |
@@ -1616,11 +1617,11 @@ gr-292: 594; 508; 411
 gr-293: 594; 462
 gr-294: 594
 gr-295: 594; 560
-gr-296: 594; 561
-gr-297: 561; 560; 546; 545; 528; 527
-gr-298: 561; 546; 534
-gr-299: 560; 510; 546
-gr-300: 528; 510; 526; 525; 490
+gr-296: 590; 586; 582; 580; 561
+gr-297: 561; 546; 528
+gr-298: 561; 556; 550; 546; 534
+gr-299: 560; 510; 546; 522
+gr-300: 528; 510; 526; 490
 gr-301: 525; 514
 gr-302: 514
 gr-303: 480; 477
