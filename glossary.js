@@ -18298,7 +18298,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Marian_terror": "87 – 86 BCE",
 "Civil_war_of_83_BCE": "83 – 82 BCE",
 "Battle_of_the_Colline_Gate": "1 November 82 BCE",
-"Sulla's_dictatorship": "from 82 BCE",
+"Sulla's_dictatorship": "82 – 79 BCE",
 "Sullan_constitution": "81 – 80 BCE",
 "Revolt_of_Lepidus": "78 – 77 BCE",
 "Quintus_Sertorius": "died 72 BCE",

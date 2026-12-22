@@ -393,15 +393,15 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 
 | event | the collection says | source |
 |---|---|---|
-| the consulships of Marius: in succession / the seventh | 104 – 100 BCE / 86 BCE (the law against iteration of about 151 BCE is Greenidge's and Mommsen's dating) | `rm-301` |
-| Saturninus: tribune / again / killed | 103 BCE / 100 BCE / 100 BCE | `rm-302` |
+| the consulships of Marius: first / in succession / the seventh / he died | 107 BCE / 104 – 100 BCE / 86 BCE / 13 January 86 BCE (Livy's summary; the law against iteration of about 151 BCE is Greenidge's and Mommsen's dating, Evans speaks of a ten-year rule) | `rm-301` |
+| Saturninus: tribune / again / killed | 103 BCE / 100 BCE / 10 December 100 BCE (the Cambridge Ancient History and Mommsen) | `rm-302` |
 | the Second Servile War / Aquillius's ovation | 104 – 100 BCE (the Cambridge Ancient History puts the turn in 101) / 99 BCE | `rm-303` |
-| Marcus Livius Drusus: tribune and killed | 91 BCE | `rm-304` |
+| Marcus Livius Drusus: born / tribune and killed | c. 124 – 122 BCE (Evans, after Sumner) / 91 BCE | `rm-304` |
 | the Social War / Asculum taken | 91 – 88 BCE (the Samnites and Lucanians still in arms in 87) / 89 BCE | `rm-305` |
-| the Italian demand: Flaccus's bill / Gracchus's bill / the expulsion law / Drusus's promise | 125 BCE / 122 BCE / 95 BCE / 91 BCE (all Heitland's) | `rm-306` |
+| the Italian demand: Flaccus's bill / Gracchus's bill / the law against false citizens (lex Licinia Mucia) / Drusus's promise | 125 BCE / 122 BCE / 95 BCE / 91 BCE (all Heitland's) | `rm-306` |
 | the lex Julia | 90 BCE | `rm-307` |
-| the enfranchisement of Italy: the laws / the vote by decree / the census | 90 – 89 BCE / 84 BCE / 70 BCE | `rm-308` |
-| Sulla: lived / quaestor / consul / dictator | c. 138 – 78 BCE / 107 BCE / 88 BCE / 82 – 79 BCE (the praetorship 93 BCE in Broughton, 97 BCE in Badian; no row) | `rm-309` |
+| the enfranchisement of Italy: the laws / the vote by decree / the censuses | 90 – 89 BCE / 84 BCE / 86 BCE (463,000) and 70 BCE (900,000) | `rm-308` |
+| Sulla: lived / quaestor / consul / dictator | c. 138 – 78 BCE / 107 BCE / 88 BCE / late 82 BCE to 80 or 79 BCE, the end disputed (the praetorship 93 BCE in Broughton, 97 BCE in Badian; no row) | `rm-309` |
 | the First Mithridatic War / Asia overrun / Athens taken / the peace of Dardanus | 89 – 85 BCE (some start it in 88) / 88 BCE / 86 BCE (1 March is the Cambridge Ancient History's conversion of Plutarch's Kalends of March) / 85 BCE | `rm-310` |
 | Mithridates VI: born / reigned / died | c. 135 – 132 BCE (Reinach and Magowska differ) / c. 120 – 63 BCE / 63 BCE (the Cambridge Ancient History, not Lendering's bracket) | `rm-311` |
 | the Asiatic Vespers | 88 BCE | `rm-312` |
@@ -412,7 +412,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of the Colline Gate | 1 November 82 BCE (Velleius's Kalends of November, pre-Julian) | `rm-317` |
 | Sulla's proscriptions / the lists closed | 82 – 81 BCE / 1 June 81 BCE (Cicero, pleading for Roscius) | `rm-318` |
 | Sulla's dictatorship / consul again / laid down by / died | 82 BCE / 80 BCE / 79 BCE (end of 81 in Badian; Vervaet has 79) / 78 BCE | `rm-319` |
-| Sulla's laws / largely undone | 81 – 80 BCE / 70 BCE | `rm-320` |
+| Sulla's laws / partly undone (the tribunes, the juries) | 81 – 80 BCE / 70 BCE | `rm-320` |
 | the fall of the Roman Republic: usual start / civil war / usual end | 133 BCE / 49 BCE / 27 BCE (each a convention; 88 Appian's, 60 Pollio's, 44 the first Cambridge Ancient History's) | `rm-321` |
 | the revolt of Lepidus: consul / revolt | 78 BCE / 78 – 77 BCE | `rm-322` |
 | Sertorius: born / to Spain / killed | c. 126 – 123 BCE / 83 BCE / 72 BCE (also dated 73) | `rm-323` |
