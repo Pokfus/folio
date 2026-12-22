@@ -81839,12 +81839,12 @@
    "status": "ok"
   },
   "eg-546": {
-   "answer": "Thirtieth Dynasty",
+   "answer": "30th Dynasty of Egypt",
    "title": "Thirtieth Dynasty of Egypt",
    "url": "https://en.wikipedia.org/wiki/Thirtieth_Dynasty_of_Egypt",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Thirtieth Dynasty"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-547": {
    "answer": "Nectanebo I",

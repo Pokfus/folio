@@ -1250,7 +1250,7 @@ safe.
     eg-543  Mibtahiah
     eg-544  29th Dynasty of Egypt
     eg-545  Amyrtaeus
-    eg-546  Thirtieth Dynasty
+    eg-546  30th Dynasty of Egypt
     eg-547  Nectanebo I
     eg-548  Behbeit el-Hagar
     eg-549  Nectanebo II
