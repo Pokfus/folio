@@ -198,7 +198,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the legion: change from phalanx to maniples / maniples described | c. 396 – 264 BCE (one modern summary; Livy does not date the change) / in the Latin War, 340 BCE | `rm-119` |
 | the siege of Veii / winter quarters | 406 – 396 BCE (tradition; the city lay about 16 km from Rome in a straight line) / 403 BCE | `rm-120` |
 | the Veii spoils; Camillus's exile; the sack | 396 BCE / 391 BCE / 390 BCE (tradition; Lendering puts Veii's fall nearer 393) | `rm-121` |
-| the first pay for soldiers / the knights paid | 406 BCE (Forsythe and Smith's 1890 edition; the 1875 edition prints 405) / 403 BCE; Livy gives no BCE year | `rm-122` |
+| the first pay for soldiers / the knights paid | 406 BCE (Bernard 2012, Soraci 2023; Smith's 1875 dictionary prints 405) / 403 BCE; Livy gives no BCE year, and Diodorus 14.16 joins the first pay to the same Anxur campaign | `rm-122` |
 | the Allia; the Gallic sack | 390 BCE (Varro) / 387 – 386 BCE (Polybius's Greek year, the Peace of Antalcidas) | `rm-123`, `rm-124`, `rm-125`, `rm-126` |
 | Aius Locutius: the voice / the altar ordered | 391 BCE / 390 BCE (tradition) | `rm-127` |
 | the Licinio-Sextian laws / the first plebeian consul | 367 BCE / 366 BCE (tradition; `wh-343` says the law "opened the consulship in 367", the year of the law) | `rm-128`, `rm-101`, `rm-106`, `rm-132` |
