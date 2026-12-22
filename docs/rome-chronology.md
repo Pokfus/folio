@@ -213,10 +213,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Via Appia: begun / stone laid by aediles / reached Brundisium | 312 BCE (Diodorus's count 311) / 296 BCE and 293 BCE (Livy), the first mile in 189 BCE / 264 BCE (Platner and Ashby, no source given) or c. 240 BCE (Amato 2026); the dictionary's 281 BCE for Tarentum is before Rome held the city, so it is not used | `rm-138` |
 | the Aqua Appia: built / repaired / Augustan repairs | 312 BCE (the date modern books give for the censorship) / 144 – 140 BCE / 11 – 4 BCE | `rm-139` |
 | aes grave: cast from / the prow series / the as halved / the as at 2 ounces, struck, with the denarius | c. 280 – 264 BCE (hoards: Termeer et al. 2025; Bernard 2018) / c. 225 BCE / c. 217 BCE / c. 211 BCE (Barbato 2018); Pliny's cut in the First Punic War is his version only | `rm-140`, `rm-852` |
-| the conquest of Italy: Polybius's start / the Pyrrhic War / Italy held | 387 – 386 BCE (Polybius's Greek year, the Peace of Antalcidas; Varro's is 390) / 280 – 275 BCE / 264 BCE | `rm-141` |
-| the Latin War | 340 – 338 BCE (tradition: the Varronian scheme; Forsythe and Lendering find Varro's years before 300 BCE several years out) | `rm-142` |
+| the conquest of Italy: Polybius's start / the Samnite Wars / the Pyrrhic War / Italy held | 387 – 386 BCE (Polybius's Greek year, the Peace of Antalcidas; Varro's is 390) / c. 343 – 290 BCE / 280 – 275 BCE / by about 264 BCE | `rm-141` |
+| the Latin War | 340 – 338 BCE (tradition: the Varronian scheme; Lendering finds Varro's years before 300 BCE several years out, and Boak 1921 moves the war to 338 – 336) | `rm-142` |
 | the Feriae Latinae: Tarquin's law / the list of dates begins / the leagues ended | 534 – 509 BCE (Tarquin's reign as the card's source prints it; `rm-074` prints Dionysius's 532 – 507 BCE) / 451 BCE / 338 BCE | `rm-143` |
-| prefects sent to Capua / Capua stripped of its council / the Lex Julia | 318 BCE (Livy 9.20, by the usual list) / 211 BCE / 90 BCE | `rm-144` |
+| prefects sent to Capua / Capua stripped of its council / the Lex Julia | 318 BCE (Livy 9.20, by the usual list; rejected by some historians) / 211 BCE / 90 BCE | `rm-144` |
 | Latin rights: the migration quarrel / Latin rights for the Gauls beyond the Po / Spain | 177 BCE (Livy 41.8) / 89 BCE / c. 74 CE (Pliny; Abbott) | `rm-145` |
 | municipium: Tusculum / Livy's grants / the lex Julia, for loyal allies only / the Salpensa charter | 381 BCE (conventional) / 338 BCE / 90 BCE / 81 – 84 CE | `rm-146` |
 | citizenship without the vote: Livy's grants / Velleius's year for the Campanians / the Sabines, then their full vote / Formiae, Fundi and Arpinum given the vote | 338 BCE / 334 BCE / 290 and 268 BCE / 188 BCE; Caere's grant is undated (353 BCE is one older reckoning: Livy has only a truce) and the status's end is not known | `rm-147` |
@@ -1141,7 +1141,7 @@ rm-137: 312; 307; 296; 280
 rm-138: 312; 296; 293; 264; 240
 rm-139: 312; 144; 140
 rm-140: 280; 264; 211
-rm-141: 387; 386; 340; 338; 280; 275; 264
+rm-141: 343; 290; 340; 338; 280; 275; 264
 rm-142: 340; 338
 rm-143: 534; 509; 451
 rm-144: 318; 211; 90
