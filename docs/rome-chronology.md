@@ -318,9 +318,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of Magnesia | 190 BCE (Shuckburgh) or 189 BCE (Holleaux: probably January) | `rm-247` |
 | the Third Macedonian War | 171 – 168 BCE | `rm-249` |
 | Perseus of Macedon: reigned | 179 – 168 BCE | `rm-250` |
-| the Battle of Pydna | 22 June 168 BCE (a modern conversion via the eclipse the night before; Livy gives the Roman date) | `rm-251` |
-| Aemilius Paullus: consul / triumph / censor / died | 182 BCE and 168 BCE / 167 BCE / 164 BCE / 160 BCE (the last two from the Loeb translator's footnotes, said so on the card) | `rm-252` |
-| the settlement of Macedonia / the mines reopened | 167 BCE (the modern year; no ancient source prints one) / 158 BCE | `rm-253` |
+| the Battle of Pydna (about 35,000 Romans against at least 33,000, by a modern estimate) | 22 June 168 BCE (a modern conversion via the eclipse the night before; Livy gives the Roman date) | `rm-251` |
+| Aemilius Paullus: Further Spain / consul / Ligurian triumph / triumph / censor / died | from 191 BCE / 182 BCE and 168 BCE / 181 BCE / 167 BCE / 164 BCE / 160 BCE (the last two from Smith's Dictionary) | `rm-252` |
+| the settlement of Macedonia / the mines reopened | 167 BCE (the modern year; no ancient source prints one) / 158 BCE; the four districts survived in some form after 148 BCE (Kallet-Marx 14) | `rm-253` |
 | the Day of Eleusis | 168 BCE (Benecke, Bevan; no ancient author prints it) | `rm-254` |
 | the Achaean War / the sack of Corinth | 146 BCE (no year given for Caesar's colony: sources give 46 and 44 BCE) | `rm-255`, `rm-256` |
 | the province of Macedonia: organised / the Andriscus rising | 148 BCE (the Macedonian era; Mommsen puts the organisation two years after the victory) / 149 BCE | `rm-257` |
