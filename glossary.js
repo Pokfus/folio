@@ -24328,7 +24328,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Navigation_Acts": "1651–1849",
 "Newport,_Rhode_Island": "founded 1639",
 "Warning_out_of_town": "17th – early 19th century",
-"Pennsylvania_Dutch": "from 1683"
+"Pennsylvania_Dutch": "from 1683",
+"Half-Way_Covenant": "1662",
+"First_Great_Awakening": "1730s–1770s"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
