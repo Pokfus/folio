@@ -15889,11 +15889,11 @@
   },
   "gr-407": {
    "answer": "Soros",
-   "title": "George Soros",
-   "url": "https://en.wikipedia.org/wiki/George_Soros",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Soros"
+   "title": "Marathon tumuli",
+   "url": "https://en.wikipedia.org/wiki/Marathon_tumuli",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-408": {
    "answer": "shield signal",
