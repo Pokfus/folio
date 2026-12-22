@@ -448,10 +448,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the siege of Alesia / re-excavated (background only) | 52 BCE / 1991 – 1997 | `rm-353` |
 | Caesar's crossings to Britain | 55 BCE and 54 BCE | `rm-354` |
 | Crassus's Parthian campaign: Syria voted / first crossing / Crassus killed | 55 BCE / 54 BCE / 53 BCE | `rm-355` |
-| the Battle of Carrhae / the standards returned | 53 BCE (9 June is Ovid's, which Holmes accepts) / 20 BCE | `rm-356` |
+| the Battle of Carrhae / the standards returned | 53 BCE (the day disputed: 9 June is Ovid's, which Holmes accepts; the Cambridge Ancient History gives 6 May) / 20 BCE | `rm-356` |
 | Milo: tribune / Clodius killed / condemned / died | 57 BCE / 18 January 52 BCE / 52 BCE / 48 BCE | `rm-357` |
-| Pompey's sole consulship | 52 BCE | `rm-358` |
-| the crossing of the Rubicon | January 49 BCE (7 January and the night of 10/11 January are modern reckonings) | `rm-359` |
+| Pompey's sole consulship | 52 BCE (Metellus Scipio colleague for the last 5 months) | `rm-358` |
+| the crossing of the Rubicon | January 49 BCE (7 January and the night of 10/11 January are modern reckonings; Holmes has 11 January) | `rm-359` |
 | Caesar's civil war / Pharsalus / Thapsus / Munda | 49 – 45 BCE / 48 BCE / 46 BCE / 45 BCE | `rm-360` |
 | the Battle of Dyrrhachium | 48 BCE | `rm-361` |
 | the Battle of Pharsalus | 9 August 48 BCE (the inscribed calendars' Roman date, usually given as 6 June Julian) | `rm-362` |
