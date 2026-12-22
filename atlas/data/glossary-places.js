@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8bfeab4628d00ea9","counts":{"terms":1819,"points":1583,"countries":236,"windows":2925,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"879ddda381d078ef","counts":{"terms":1820,"points":1584,"countries":236,"windows":2926,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -970,6 +970,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8bfeab4628d00ea9","counts":
 "Mehrgarh":"pl:q242148",
 "Mekong":"river:1159119517",
 "Memphis_(Egypt)":"pl:q5715",
+"Menelaion":"pl:q23069794",
 "Mesa_Verde":"pl:q49693597",
 "Mesopotamia":"reg:1159104115",
 "Messana":"pl:q13666",
@@ -2661,6 +2662,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8bfeab4628d00ea9","counts":
 "Great_Salt_Lake":[-112.533,41.167,"coord",0,0,0],
 "Great_Smoky_Mountains":[-83.499,35.563,"range",0,0,0],
 "Great_Temple_of_the_Aten":[30.896,27.645,"coord",0,0,0],
+"Great_Wagon_Road":[-78.167,39.183,"coord",0,0,0],
 "Great_Zimbabwe":[30.933,-20.27,"site",0,0,0],
 "Great_house_(Chacoan)":[-107.962,36.061,"coord",0,0,0],
 "Greater_Caucasus":[43.111,43.001,"range",0,0,0],
@@ -2928,7 +2930,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8bfeab4628d00ea9","counts":
 "Jiankang":[118.779,32.061,"coord",0,0,0],
 "Jiayu_County":[113.926,29.974,"region",0,0,0],
 "Jilin":[126.466,43.298,"admin1","adm1:chn:cn-jl",0,9.82,121.65,40.859,131.281,46.293],
-"Jin_(state)":[112.543,37.873,"coord",0,0,0],
+"Jin_(state)":[111.37,35.62,"coord",0,0,0],
 "Jin_dynasty_(266–420)":[103.431,31.461,"polity","pol:western_jin",283,1.46,73.099,16.936,127.023,42.759],
 "Jinan":[116.993,36.677,"city",0,0,0],
 "Jing_Province":[112.236,30.324,"city",0,0,0],
@@ -3377,7 +3379,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8bfeab4628d00ea9","counts":
 "Mekong":[101.803,18.886,"river",0,0,0],
 "Memorial_Hall_of_the_Victims_in_Nanjing_Massacre_by_Japanese_Invaders":[118.744,32.036,"coord",0,0,0],
 "Memphis_(Egypt)":[31.251,29.845,"site",0,0,0],
-"Menelaion":[22.424,37.082,"coord",0,0,0],
+"Menelaion":[22.454,37.066,"site",0,0,0],
 "Merimde_Beni_Salama":[30.85,30.316,"coord",0,0,0],
 "Meroë":[33.726,16.933,"coord",0,0,0],
 "Mersa_Gawasis":[34.036,26.557,"coord",0,0,0],
