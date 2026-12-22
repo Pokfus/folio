@@ -343,6 +343,7 @@ window.GLOSSARY_WIKI = {
 "Neptune_(planet)": "Neptune",
 "Neutrality_(international_relations)": "Neutral country",
 "Nevada_(state)": "Nevada",
+"New_Orleans_(steamboat)": "New Orleans (1811 steamboat)",
 "Newark_(New_Jersey)": "Newark, New Jersey",
 "Nicholas_II_of_Russia": "Nicholas II",
 "Night_Revels_of_Han_Xizai": "The Night Revels of Han Xizai",

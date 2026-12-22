@@ -650,7 +650,8 @@ for (const c of cards) {
        segment for a URL that is not a thumb. */
     const parts = String(c.image.src).split("/");
     const wIdx = parts.findIndex((p) => /^\d+px-/.test(p));
-    const file = decodeURIComponent(wIdx > 0 ? parts[wIdx - 1] : parts[parts.length - 1])
+    const iiif = parts.length > 5 && /^default\.\w+$/.test(parts[parts.length - 1]); // …/<id>/<region>/<size>/<rotation>/default.jpg
+    const file = decodeURIComponent(iiif ? parts[parts.length - 5] : wIdx > 0 ? parts[wIdx - 1] : parts[parts.length - 1])
       .replace(/^\d+px-/, "").toLowerCase();
     if (!imgByFile.has(file)) imgByFile.set(file, []);
     imgByFile.get(file).push(id);

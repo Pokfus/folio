@@ -48,6 +48,7 @@ function bare(src) {
      comparison is `check-cards.js`'s; it now is. */
   const parts = String(src || "").split("/");
   const wIdx = parts.findIndex((q) => /^\d+px-/.test(q));
+  if (parts.length > 5 && /^default\.\w+$/.test(parts[parts.length - 1])) return parts[parts.length - 5].toLowerCase(); // IIIF
   const f = decodeURIComponent(wIdx > 0 ? parts[wIdx - 1] : (parts[parts.length - 1] || ""));
   /* SPACE AND UNDERSCORE ARE THE SAME CHARACTER ON COMMONS, and forgetting it makes this checker
      answer "free" about a file that is already on a card — which is the one answer it must never get

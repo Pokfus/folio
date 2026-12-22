@@ -315,7 +315,7 @@ Filled batch by batch, from the source each row names.
 | Cyrus the Great: reign / Ecbatana / Babylon | c. 559 – 530 BCE (559 is counted back from Herodotus's 29 years) / 550 / 539 BCE | Waerzeggers; Nabonidus Chronicle (`wh-300`) |
 | Achaemenid Empire | c. 550 – 330 BCE | Matthews and Fazeli Nashli (`wh-301`) |
 | Persepolis founded / fortification tablets / treasury tablets / burned | c. 520 – 515 BCE / 509 – 493 / 492 – 457 / 330 BCE | Shahbazi; Matthews et al.; Dandamayev (`wh-302`) |
-| Darius I's reign / Marathon | 522 – 486 BCE / 490 BCE | Lendering; Altaweel and Squitieri (`wh-303`) |
+| Darius I's reign / Marathon | 522 – 486 BCE (dies between 17 November and 1 December 486) / 490 BCE | Lendering; Altaweel and Squitieri (`wh-303`) |
 | Royal Road: travel-ration tablets | 509 – 493 BCE (Hallock gives 509 – 494) | Matthews and Fazeli Nashli; Hallock (`wh-304`) |
 | Satraps' Revolt (Diodorus) / Parthia and Bactria break away | 362 – 361 BCE / around 250 BCE (`wh-305` is `undatable`; prose only) | Diodorus; Canali De Rossi (`wh-305`) |
 | Zoroaster's date / Sasanian state religion / Parsis reach Gujarat | c. 1200 BCE (most) to the 7th – 6th century BCE, disputed / 224 – 651 CE / 785 – 936 CE (estimates from a legend) (`wh-306` is `undatable`) | López et al.; Hall (`wh-306`) |
@@ -342,16 +342,16 @@ Filled batch by batch, from the source each row names.
 | Plato: born / Academy / died | c. 428 BCE (424/423 on one biography) / after 387 BCE / 348/347 BCE | Brickhouse and Smith; Kraut (`wh-328`) |
 | Aristotle: born / Lyceum / died | 384 / 335 / 322 BCE | Shields (`wh-329`) |
 | Peloponnesian War / Sicily / Aegospotami | 431 – 404 BCE / 415 – 413 BCE / 405 BCE | Lendering; Hughes (`wh-330`) |
-| Herodotus: born / still writing / died | c. 484 BCE (Gellius) / 429 BCE / before 413 BCE | Godley; Lendering (`wh-331`) |
+| Herodotus: born / still writing / died | c. 484 BCE (Gellius) / 430 BCE or later / before 413 BCE | Godley; Lendering (`wh-331`) |
 | Philip II: born / reigned / Chaeronea / killed | c. 382 BCE / 359 – 336 BCE / 338 / 336 BCE | Lendering; Bury (`wh-332`) |
 | Alexander the Great: born / king / died | 356 BCE / 336 – 323 BCE / June 323 BCE | Lendering (`wh-333`) |
 | Hellenistic period / also dated | 323 – 30 BCE / 334 – 31 BCE (Green) | Kosmetatou; Bauschatz (`wh-334`) |
-| Library of Alexandria: founded / Caesar's fire / palace quarter wrecked / Serapeum razed | c. 304 – 282 BCE (disputed) / 48 BCE / 273 CE / 391 CE | Berti and Costa; Bagnall; Encyclopaedia Romana (`wh-335`) |
+| Library of Alexandria: founded / Caesar's fire / palace quarter wrecked / Serapeum razed | c. 304 – 282 BCE (disputed) / 48 BCE / early 270s CE (272 or 273) / 391 CE | Berti and Costa (`wh-335`) |
 | Ancient Rome: founded / emperors / west ends / east ends | 753 BCE (Varro's reckoning) / from 27 BCE / 476 CE (a convention) / 1453 CE | Lendering; Keegan; O'Donnell; Neville (`wh-336`) |
-| Etruscan civilisation: emerges / Veii falls / Roman conquest | c. 900 BCE (`rm-022`: c. 1000) / 396 BCE (the ancient date) / c. 300 – 100 BCE | Posth et al.; Potts and Smith (`wh-337`) |
-| founding of Rome: traditional / other ancient dates / one state / Palatine wall | 753 BCE (Varro) / 813 – 728 BCE (Timaeus to Cincius) / c. 700 – 600 BCE / c. 730 – 720 BCE (excavators' dating) | Velleius; Dionysius; Forsythe; Walt (`wh-338`) |
+| Etruscan civilisation: emerges / Veii falls / last war with Rome | c. 1000 BCE (as `rm-022`) / 396 BCE (the ancient date) / last war with Rome ended 264 BCE; made Roman citizens in the early 1st century BCE | Posth et al.; Potts and Smith (`wh-337`) |
+| founding of Rome: traditional / other ancient dates / one state / Palatine wall | 753 BCE (Varro) / 813 – 728 BCE (Timaeus to Cincius) / c. 700 – 600 BCE / c. 730 – 720 BCE (first dating), c. 775 – 750 BCE (the excavator's later dating) | Velleius; Dionysius; Forsythe; Walt (`wh-338`) |
 | Roman Kingdom (traditional) / Dionysius's own count | 753 – 509 BCE / 751 – 507 BCE | Diodato et al.; Bailey on Flower; Dionysius (`wh-339`) |
-| Roman Republic (traditional) / Caesar dictator | 509 – 27 BCE / from 49 BCE | Ravasini et al.; Bailey on Flower (`wh-340`) |
+| Roman Republic (traditional) / Caesar dictator | 509 – 27 BCE / first in 49 BCE, for life in 44 | Ravasini et al.; Bailey on Flower (`wh-340`) |
 | Twelve Tables: drafted / ratified | 451 – 450 BCE / 449 BCE (by tradition) | Johnson, Coleman-Norton and Bourne (`wh-342`) |
 | Conflict of the Orders (the tradition) / Licinian–Sextian law / last secession | 494 – 287 BCE / 367 BCE / 287 BCE | Koptev; Livy, *Periochae* (`wh-343`) |
 | Punic Wars: all / first / second / third | 264 – 146 / 264 – 241 / 218 – 201 / 149 – 146 BCE | Ringbauer et al.; Drogula (`wh-345`) |
@@ -371,13 +371,13 @@ Filled batch by batch, from the source each row names.
 | Roman roads: the Appian Way begun | 312 BCE | Livy (`wh-360`) |
 | aqueducts at Rome: first / last | 312 BCE (Aqua Appia) / 226 CE (Aqua Alexandrina) | Deming (`wh-361`) |
 | Colosseum: begun / opened / last hunts | c. 70 CE / 80 CE / 523 CE | Podestà et al.; Platner and Ashby (`wh-362`) |
-| Pompeii: first walls / Roman colony / buried | c. 600 – 500 BCE / 80 BCE / 79 CE (24 August in Pliny; 24 October argued from a 2018 find) | Anguissola; Lendering (`wh-365`) |
+| Pompeii: first walls / Roman colony / buried | c. 600 – 500 BCE / 80 BCE / 79 CE (24 August in Pliny; an autumn date argued from a 2018 find; the park’s 2024 tests left August possible) | Anguissola; Lendering (`wh-365`) |
 | Nero: born / emperor / died | 15 December 37 CE / 54 – 68 CE / 9 June 68 CE | Lendering (`wh-366`) |
 | Trajan: born / emperor / died | 18 September 53 CE / 98 – 117 CE / August 117 CE (7 or 9 August) | Benario (`wh-367`) |
 | Hadrian's Wall: begun / latest coins | c. 122 CE / 403 – 406 CE | Breeze (`wh-368`) |
 | Marcus Aurelius: born / reigned / died | 26 April 121 CE / 161 – 180 CE / 17 March 180 CE | Benario (`wh-369`) |
-| Crisis of the Third Century (a convention) / crisis proper / Plague of Cyprian | 235 – 284 CE / 249 – 268 CE (de Blois) / c. 251 – 266 CE | Marussi et al.; Sancinito on de Blois; Zonneveld et al. (`wh-370`) |
-| Diocletian: born / reigned / died | c. 236 – 245 CE / 284 – 305 CE / 313 or 316 CE | Mathisen; Lendering (`wh-371`) |
+| Crisis of the Third Century (a convention) / crisis proper / Plague of Cyprian / Valerian taken | 235 – 284 CE / 249 – 268 CE (de Blois) / c. 251 – 266 CE / 260 CE (as `rm-555`) | Marussi et al.; Sancinito on de Blois; Zonneveld et al. (`wh-370`) |
+| Diocletian: born / reigned / died | c. 243 – 245 CE / 284 – 305 CE / c. 311 – 313 CE | Bowman, CAH 12; Lendering (`wh-371`) |
 | Constantine: born / reigned / died | c. 271 – 273 CE / 306 – 337 CE / 22 May 337 CE | Pohlsander (`wh-372`) |
 | Christianity in the empire: Pilate's prefecture / Great Persecution / Nicene law / pagan cults banned | 26 – 36 CE / 303 – 313 / 380 / 391 – 392 CE | Lendering; DeVore (`wh-373`) |
 | First Council of Nicaea opens | 20 May 325 CE | Pohlsander (`wh-374`) |
@@ -391,14 +391,14 @@ Filled batch by batch, from the source each row names.
 | Chandragupta Maurya: reign / meets Seleucus | c. 321 – 297 BCE / c. 305 – 303 BCE | Thomas; Jansari (`wh-384`) |
 | Arthashastra: composed / expanded / rediscovered | c. 50 BCE – 125 CE / c. 175 – 300 CE (Olivelle) / 1905 | Davis on Olivelle; Fleet (`wh-385`) |
 | Ashoka: born / reigned / Kalinga / died | c. 304 BCE / c. 268 – 232 BCE / c. 260 BCE / c. 232 BCE | Dhammika; Singh; Trautmann (`wh-386`) |
-| Edicts of Ashoka: issued / deciphered / Maski find | c. 259 – 242 BCE (Thomas; Hultzsch puts the coronation 264) / 1837 / 1915 | Thomas; Prinsep (`wh-387`) |
+| Edicts of Ashoka: issued / deciphered / Maski find | c. 257 – 242 BCE (Dhammika; 259 in the older reckoning of Thomas) / 1837 / 1915 | Thomas; Prinsep (`wh-387`) |
 | Buddhism reaches Sri Lanka / China / Korea / Japan | c. 246 BCE / by c. 65 CE / 372 CE / 538 or 552 CE | Barnett; Hill; Muller (`wh-388`) |
 | Indo-Greek kingdoms / Menander | c. 200 BCE – c. 10 CE / c. 165 – 130 BCE (`gr-785`: c. 155 – 130) | Rapson; Bopearachchi (`wh-390`) |
-| Kushan Empire: Kujula in dated texts / Kanishka's year one / Sasanian vassals | c. 75 – 89 CE / 127 CE (most; 78 CE also held) / c. 224 – 270 CE | Falk; Rienjang and Stewart; Cribb (`wh-391`) |
+| Kushan Empire: Kujula Kadphises / Kanishka's year one / Bactria lost to the Sasanians | 1st century CE (dated texts c. 76 – 90 in Cribb) / 127 CE (most; 78 CE also held) / from c. 230 CE, the Kushan line in the south into the 4th century | Cribb 2018; Rienjang and Stewart (`wh-391`) |
 | Gandharan (Greco-Buddhist) art | c. 50 – 500 CE | Rienjang and Stewart (`wh-392`) |
 | Gupta Empire / Gupta era begins | c. 320 – 550 CE / 319 – 320 CE | Smith; Fleet (`wh-393`) |
 | Hindu–Arabic numerals: full system / Gwalior zero / Liber Abaci | c. 550 CE / 876 CE / 1202 | Plofker et al.; Casselman; Smith and Karpinski (`wh-394`) |
-| Classical Sanskrit court poetry (Macdonell) / poets named in an inscription | c. 200 BCE – 1100 CE / 634 CE | Macdonell (`wh-395`) |
+| Classical Sanskrit court poetry (older histories) / Kalidasa / named in an inscription / *Shakuntala* in English | c. 200 BCE – 1100 CE / probably early 5th century CE / 634 CE / 1789 | Macdonell; Ollett 2017; Ryder (`wh-395`) |
 | Eastern Zhou / its halves divided / remnant annexed | 770 – 256 BCE / 481, 475, 453 or 403 BCE / 249 BCE | Wu et al.; Chavannes; Miller et al.; Pines; Hirth (`wh-396`) |
 | Spring and Autumn period / the Annals | c. 770 – 475 BCE (`cnh-142`: c. 476) / 722 – 481 BCE | Asia for Educators; Chavannes (`wh-397`) |
 | Warring States period / other starts | c. 475 – 221 BCE / 453 or 403 BCE (`cnh-163`: 480, 403 or 376) | Asia for Educators; Pines (`wh-398`) |
@@ -1231,13 +1231,13 @@ wh-327: 469; 399
 wh-328: 428; 387; 347
 wh-329: 384; 343; 335; 322
 wh-330: 431; 413; 404
-wh-331: 484; 429; 425
+wh-331: 484; 430; 425
 wh-332: 382; 359; 336; 338
 wh-333: 356; 336; 323; 334
 wh-334: 334; 31; 323; 30; 276
 wh-335: 304; 282; 48; 391
 wh-336: 753; 509; 27; 476
-wh-337: 900; 396; 300; 100
+wh-337: 1000; 396; 264
 wh-338: 813; 728; 753; 700; 600
 wh-339: 753; 509
 wh-340: 509; 27; 49
@@ -1270,8 +1270,8 @@ wh-366: 37; 54; 68; 59; 64
 wh-367: 53; 98; 117; 106
 wh-368: 122; 403; 406
 wh-369: 121; 161; 180
-wh-370: 235; 284; 249; 268; 259
-wh-371: 236; 245; 284; 305; 293; 303; 313; 316
+wh-370: 235; 284; 249; 268; 260
+wh-371: 243; 245; 284; 305; 293; 303; 311; 313
 wh-372: 271; 273; 306; 337; 312; 330
 wh-373: 26; 36; 303; 313; 380; 391; 392
 wh-374: 325
@@ -1282,18 +1282,18 @@ wh-380: 563; 480; 483; 400
 wh-381: 600; 400
 wh-382: 599; 527; 2011
 wh-383: 321; 184
-wh-384: 350; 340; 321; 297; 305; 303
+wh-384: 321; 297; 305; 303
 wh-385: 50; 125; 175; 300; 1905
 wh-386: 304; 268; 232; 260
-wh-387: 259; 242; 1837
+wh-387: 257; 242; 1837
 wh-388: 246; 65; 372; 538; 552
 wh-389: 100
 wh-390: 200; 10; 165; 130
-wh-391: 75; 89; 127; 78; 224; 270
+wh-391: 127; 78; 230
 wh-392: 50; 500
 wh-393: 319; 320; 550; 380; 415
 wh-394: 550; 876; 1202
-wh-395: 200; 1100; 600; 634
+wh-395: 200; 1100; 1789
 wh-396: 770; 256; 249
 wh-397: 770; 475; 722; 481
 wh-398: 475; 221; 260
