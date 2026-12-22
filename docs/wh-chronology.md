@@ -497,22 +497,23 @@ Filled batch by batch, from the source each row names.
 | Vikings: Viking Age / also dated / Iceland / L'Anse aux Meadows | 793 – 1066 CE / c. 750 – 1050 CE / from the 870s / 1021 CE | Jackson et al. 2018; Speidel et al. 2025; Schmid et al.; Kuitems et al. 2022 (`wh-498`) |
 | Lindisfarne: founded / raid / monks left | 635 / 793 (Chronicle's 8 January is a miscount; Simeon's History of the Church of Durham has 7 June, modern accounts 8 June) / 875 CE | Anglo-Saxon Chronicle; Simeon; Story, English Heritage (`wh-499`) |
 | Alfred the Great: born (Chronicle / Asser) / reigned / Edington / died | 848 / 849 / 871 – 899 / 878 / 26 October 899 CE | Anglo-Saxon Chronicle; Asser (`wh-500`) |
-| Vinland: wood felled / sagas date it / bishop's voyage | 1021 / c. 1000 / 1121 CE | Kuitems et al.; Wallace (`wh-501`; `wh-502` and `wh-503` are `undatable`) |
-| Norman Conquest: landed / Hastings / crowned | 28 September / 14 October / 25 December 1066 CE | Coad; Bayeux Museum (`wh-504`) |
+| Vinland: sagas date it / wood felled / first recorded / bishop's voyage | c. 1000 / 1021 / c. 1075 / 1121 CE | Wallace; Kuitems et al.; Olson (`wh-501`; `wh-502` and `wh-503` are `undatable`) |
+| Norman Conquest: Hastings / crowned / risings crushed | 14 October 1066 / 25 December 1066 / 1067 – 1071 CE (landed 28 or 29 September 1066) | *Anglo-Saxon Chronicle*; Coad; Bayeux Museum (`wh-504`) |
 | Domesday Book: ordered / surveyed | Christmas 1085 / 1086 CE | The National Archives (`wh-505`) |
-| Crusades: usual span | 1095 – 1291 CE | Encyclopedia of Religion (`wh-506`) |
-| First Crusade: Clermont / Antioch / Jerusalem | 18 – 28 November 1095 / 3 June 1098 / 15 July 1099 CE | Fordham Sourcebook; Riley-Smith (`wh-507`) |
-| Knights Templar: founded / rule / arrests / suppressed | 1118 – 1119 / January 1129 / 13 October 1307 / 22 March 1312 CE | William of Tyre; Barber (`wh-508`; `wh-509` is `undatable`) |
-| Gothic architecture: St-Denis choir / Canterbury fire | 11 June 1144 / 1174 CE | Suger; Canterbury Cathedral (`wh-510`) |
+| Crusades: usual span / Jerusalem taken / lost / Acre | 1095 – 1291 CE / 15 July 1099 / 2 October 1187 / 1291 CE | Encyclopedia of Religion; Barber (`wh-506`) |
+| First Crusade: council of Clermont / call / Antioch / Jerusalem | 18 – 28 November 1095 / 27 November 1095 / 3 June 1098 / 15 July 1099 CE | Krey; Throop; Smith (`wh-507`) |
+| Knights Templar: founded / Rule / arrests / suppressed | 1118 or 1119 / January 1129 / 13 October 1307 / 22 March 1312 CE | Barber (1119), William of Tyre (1118) (`wh-508`) |
+| Castle: origins / into England / stone keeps / concentric | c. 800 – 1000 / 1066 / c. 1100 – 1200 / c. 1200 – 1300 CE | MacLean; English Heritage (`wh-509`) |
+| Gothic architecture: Saint-Denis choir / Canterbury fire / Beauvais collapse | 11 June 1144 / 1174 / 1284 CE | Mignon; Mondes normands; Rodríguez Elizalde (`wh-510`) |
 | medieval university: Bologna by custom / Paris statutes / Gregory IX | 1088 / 1215 / 13 April 1231 CE | University of Bologna; Courçon; Gregory IX (`wh-511`) |
 | Thomas Aquinas: born / Summa / died / canonised | c. 1224 – 1225 / c. 1265 – 1273 / 7 March 1274 / 18 July 1323 CE | Torrell (Marquette); Pasnau (`wh-512`) |
 | Magna Carta: sealed / annulled / confirmed | 15 June 1215 / 24 August 1215 / 1297 CE | Phillips; British Library (`wh-513`; `wh-514` is `undatable`) |
-| Hanseatic League: first diet / Stralsund / last diet | c. 1356 – 1358 / 1370 / 1669 CE | Landesmuseum MV; Ewert and Selzer (`wh-515`) |
-| Black Death: pandemic / Chüy tombstones | 1346 – 1353 / 1338 – 1339 CE | Spyrou et al. (`wh-516`) |
-| peasant revolt: ordinance / Jacquerie / English rising | 1349 / 1358 / 1381 CE | McGlynn; London Museum (`wh-517`) |
+| Hanseatic League: general diets from / Stralsund / last diet | 1356, 1358 or 1379 (disputed) / 1370 / 1669 CE | Jahnke 2013; Union of Cities THE HANSA; Ewert and Selzer (`wh-515`) |
+| Black Death: pandemic / Chüy tombstones / toll | 1346 – 1353 / 1338 – 1339 CE / c. 30 – 60% of people, disputed | Spyrou et al.; Klunk et al.; Izdebski et al. (`wh-516`) |
+| peasant revolt: Jacquerie / English rising / Catalan war / German war | 28 May 1358 / June 1381 / 1462 – 1486 / 1525 CE | Firnhaber-Baker; People of 1381; Freedman; Roper (`wh-517`) |
 | Hundred Years' War: usual dating / Brétigny / Troyes | 1337 – 1453 / 1360 / 1420 CE | Runyan; IHR (`wh-518`) |
 | Joan of Arc: lived / Orléans / captured / annulled | c. 1412 – 30 May 1431 / 8 May 1429 / 23 May 1430 / 7 July 1456 CE (the 14 July 1430 summons was not the handover) | Murray; Barrett (`wh-519`) |
-| Reconquista: conquest to Granada / Las Navas / dictionary sense | 711 – 2 January 1492 / 16 July 1212 / 1936 CE | Drayson; García Sanjuán (`wh-520`) |
+| Reconquista: conquest / Covadonga (traditional) / Toledo / Las Navas / Granada / Moriscos expelled | 711 / 718 or 722 / 1085 / 16 July 1212 / 2 January 1492 / 1609–1614 CE | García Sanjuán; Chalmeta; Bernabé-Pons (`wh-520`) |
 | Sui dynasty: ruled / reunified / Daxing / Goguryeo wars | 581 – 618 / 589 / 582 – 583 / 612 – 614 CE | Theobald; Xiong (`wh-521`) |
 | Grand Canal: Sui works / oldest section / Yuan works / World Heritage | 587 – 610 CE / 486 BCE / 1276 – 1291 CE / 2014 | Theobald; Dong (`wh-522`) |
 | Tang dynasty: ruled / Zhou interregnum / revolt / dated print | 618 – 907 / 690 – 705 / 755 / 868 CE | Theobald; Linda Hall Library (`wh-523`) |
@@ -1398,22 +1399,22 @@ wh-497: 800; 962; 1356; 1648; 1806
 wh-498: 793; 870; 1021; 1066
 wh-499: 635; 793; 875
 wh-500: 848; 849; 871; 878; 899
-wh-501: 1000; 1021; 1121
-wh-502: 900; 1300
-wh-504: 1066
+wh-501: 1000; 1021; 1075
+wh-502: 1000; 1200
+wh-504: 1066; 1067; 1071
 wh-505: 1085; 1086
-wh-506: 1095; 1270; 1291
-wh-507: 1095; 1098; 1099
+wh-506: 1095; 1099; 1187; 1270; 1291
+wh-507: 1095; 60,000; 100,000; 1098; 1099
 wh-508: 1118; 1119; 1129; 1307; 1312
-wh-509: 1066; 1100; 1200; 1300
-wh-510: 1144
+wh-509: 800; 1000; 1066; 1100; 1200; 1300
+wh-510: 1144; 1174; 1284
 wh-511: 1088; 1215; 1231
 wh-512: 1224; 1225; 1256; 1265; 1267; 1274; 1323
 wh-513: 1215; 1297
 wh-514: 884; 930
-wh-515: 1356; 1358; 1370; 1669
-wh-516: 1346; 1353
-wh-517: 1349; 1358; 1380; 1381
+wh-515: 1356; 1358; 1379; 1370; 1669
+wh-516: 1346; 1353; 60%
+wh-517: 1358; 1381; 1462; 1486; 1525
 wh-518: 1337; 1415; 1453
 wh-519: 1412; 1429; 1430; 1431; 1920
 wh-520: 711; 1085; 1212; 1492

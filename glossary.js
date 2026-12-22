@@ -18352,7 +18352,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Crusades": "1095 – 1291 CE",
 "Delhi_Sultanate": "1206 – 1526 CE",
 "Domesday_Book": "1086 CE",
-"Feudalism": "c. 900 – 1300 CE",
+"Feudalism": "c. 1000 – 1200 CE",
 "First_Crusade": "1095 – 1099 CE",
 "Goryeo": "918 – 1392 CE",
 "Gothic_architecture": "12th – 16th century",
