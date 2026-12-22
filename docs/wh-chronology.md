@@ -149,13 +149,13 @@ Filled batch by batch, from the source each row names.
 | later animals: donkey (Africa) / alpaca / modern horse (Volga–Don) / chicken (Thailand) | c. 5000 BCE / c. 7,000 – 6,000 BP / c. 2200 BCE / c. 1650 – 1250 BCE | Todd et al. 2022; Kadwell et al. 2001; Librado et al. 2021; Peters et al. 2022 (`wh-120`) |
 | dogs: probable dog bones (Europe) / oldest nuclear dog DNA (Pınarbaşı) / Bonn-Oberkassel | c. 17,000 – 14,000 / c. 15,800 / c. 14,300 years ago | Bergström 2026; Marsh 2026 (`wh-117`, `wh-121`) |
 | Pre-Pottery Neolithic: PPNA / PPNB / PPNC | c. 11,700 – 10,500 / c. 10,500 – 8,250 years ago / c. 7100 – 6400 BCE | Shipton 2026; Bocquentin 2020 (`wh-122`) |
-| Göbekli Tepe: in use / oldest layer | c. 9600 – 8000 / c. 9600 – 8800 BCE | Dietrich and Wagner; Caletti (`wh-123`) |
-| Jericho: first use / Bronze Age city destroyed | from c. 10,500 BCE / c. 1550 BCE | Sapienza expedition (`wh-124`) |
+| Göbekli Tepe: in use / round buildings begun / fullest settlement | c. 9600 – 8000 / c. 9600 – 8700 / c. 8700 – 8200 BCE (the round buildings stayed in use for centuries) | Dietrich and Wagner; Clare 2026 (`wh-123`) |
+| Jericho: first use / stone tower / first city walls / Bronze Age city destroyed / walled again | from c. 10,500 BCE / c. 11,000 – 10,300 years ago (sources disagree) / c. 3000 BCE / c. 1550 BCE / by the 9th century BCE | Sapienza expedition; Liran and Barkai 2011; Wang 2023; Nigro 2023 (`wh-124`) |
 | Çatalhöyük East Mound | c. 7100 – 5950 BCE | Schotsmans 2022; Yaka 2021 (`wh-125`) |
 | 'Ain Ghazal: MPPNB / PPNC decline | c. 10,200 – 9,500 / c. 8,900 – 8,600 BP | Zielhofer et al. 2012 (`wh-126`) |
-| sedentism: Kharaneh IV / house mice in the Levant / north-east China | c. 20,000 / c. 14,500 / c. 7,900 BP | `wh-127` |
-| pottery: oldest (South China, contested) / Sahara / European foragers | c. 20,000 – 17,000 years ago / c. 11,000 – 10,000 years ago / from c. 5900 BCE | `wh-128` |
-| rice domestication, Lower Yangtze | c. 10,000 – 4400 BP | Wang et al. 2022 (`wh-129`) |
+| sedentism: Kharaneh IV / the Natufians / house mice in the Levant / north-east China | c. 20,000 / from c. 15,000 / c. 14,500 / c. 7,900 BP | `wh-127` |
+| pottery: oldest (South China, contested) / Sahara / European foragers / potter's wheel, Levant / Mesopotamia | c. 20,000 – 17,000 years ago / c. 11,000 – 10,000 years ago / from c. 5900 BCE / mid-5th / 4th millennium BCE | `wh-128`; wheel: Baldi 2021, Baldi and Roux 2016 |
+| rice domestication, Lower Yangtze | c. 10,000 – 4400 BP (minority view: cultivated c. 13,000, domesticated c. 11,000 BP) | Wang et al. 2022; Zhang et al. 2024 (`wh-129`) |
 | millet domestication, northern China | c. 8300 – 4300 BCE (Cishan pits disputed) | Stevens et al. 2024 (`wh-130`) |
 | Neolithic Europe: farming spreads / decline | c. 6600 – 4000 BCE / c. 3000 BCE | `wh-141` |
 | Skara Brae houses | c. 2900 – 2500 BCE | Historic Environment Scotland (`wh-142`) |
@@ -209,10 +209,11 @@ Filled batch by batch, from the source each row names.
 | Kassites: first attested / Nippur archive / dynasty ends | 1770 / c. 1360 – 1220 / c. 1155 – 1150 BCE | `wh-198` |
 | Elam: Proto-Elamite / first named / Middle Elamite / Susa sacked | c. 3050 – 2900 / c. 2650 / c. 1500 – 1100 / 646 BCE | `wh-199` |
 | Mitanni empire | c. 1550 – 1350 BCE | `wh-200` |
-| maize: domesticated / in South America / Guilá Naquitz cobs | c. 9,000 / by c. 7,000 / c. 6,250 years ago | Matsuoka 2002; Kistler 2020; Piperno and Flannery (`wh-131`) |
+| maize: domesticated / in South America / Guilá Naquitz cobs / crossed with highland teosinte / a main food in Belize | c. 9,000 / by c. 7,000 / c. 6,250 years ago / some 4,000 years after domestication began / after c. 4,000 years ago | Matsuoka 2002; Kistler 2020; Piperno and Flannery; Yang et al. 2023; Kennett et al. 2020 (`wh-131`) |
 | Neolithic demographic transition, south-eastern Europe | from c. 8,500 years ago | Shennan et al. 2013 (`wh-133`) |
 | zoonotic pathogens in Eurasian remains / Baikal plague / flea-borne plague | from c. 6,500 / c. 5,500 / by c. 3,800 years ago | Sikora et al. 2025; Macleod et al. 2026 (`wh-134`) |
-| lactase persistence: modelled start / earliest carrier / rise in Europe | c. 7,500 BP / 5,960 BP / after 3,000 BP | Itan 2009; Ségurel 2020 (`wh-135`) |
+| tuberculosis family: age | disputed: c. 70,000 years (modern genomes) or under 6,000 years (dated by ancient genomes); not descended from the cattle form | Comas 2013; Bos 2014; Sabin 2020 (`wh-134`) |
+| lactase persistence: modelled start / earliest carrier / rise in Europe | c. 7,500 years ago / c. 6,700 – 6,600 years ago (4700 – 4600 BCE) / mostly in the past 3,000 years | Itan 2009; Evershed et al. 2022; Ségurel 2020 (`wh-135`) |
 | secondary products revolution proposed | 1981 | Sherratt (`wh-136`) |
 | Linear Pottery culture / fades | c. 5500 – 5000 BCE / c. 5000 – 4900 BCE | Gelabert et al. (`wh-137`) |
 | Stonehenge: ditch / sarsens / last pits | c. 3000 / c. 2500 / c. 1800 – 1500 BCE | English Heritage (`wh-139`) |
@@ -1036,7 +1037,7 @@ wh-131: 9,000; 7,000
 wh-132: 12,000; 11,000
 wh-133: 8,500; 1100; 1300
 wh-134: 6,500; 5,500; 5,000
-wh-135: 7,500; 5,960; 3,000
+wh-135: 7,500; 6,700; 3,000
 wh-136: 1981
 wh-137: 5500; 5000
 wh-139: 3000; 1500; 2500
