@@ -369,16 +369,9 @@ the faults found on the way — the shared-edge neighbour test that was wrong by
 to say so, and the self-calling predicate that took four page loads to find. The RULES stay in
 `CLAUDE.md`.
 
-· **A SESSION FOLLOWS THE READER BETWEEN DEVICES** (`S.handoff` / `HANDOFF_MAX_AGE` / `deviceId` /
-`writeHandoff` / `handoffOffer` / `handoffRowHTML`). `STUDY_KEY` is sessionStorage, so a session
-survives a reload and dies with the tab — right for what it is, and it meant a reader who started ten
-cards on a phone at breakfast began again on a laptop at lunch. **Progress already synced; the QUEUE
-did not.** It rides in the progress blob, is written by `persistStudy` (and never SAVED from there —
-that runs on every render, and `grade()` saves anyway), and is **offered only to a device that is not
-the one that wrote it**, which is what `dev` is for. **FOUR HOURS AND THEN IT IS GONE**: a queue is a
-fact about a sitting, and yesterday's resurrecting itself would be worse than no handoff at all. It
-routes with the offer as `resume`, the shape `PAGES.study` already takes from sessionStorage, so a
-handed-over session and a reloaded one arrive by exactly one path.
+· **THE SESSION HANDOFF IS RETIRED (2026-12-22, on request)**: the home page's "Carry on where you left off"
+banner and the synced queue behind it are gone. `S.handoff` stays in `PROGRESS_FIELDS`, always null, so an older
+synced queue is cleared. A reload still restores a session from `STUDY_KEY` (sessionStorage).
 · **"I SIT THE EXAM ON THE 14TH"** (`deadlinePlan` / `openDeadline` / `REV_PER_NEW` / `LEAD_DAYS`; the
 **Ready by a date** row on a deck's sheet, under Daily limits, which is the same figure asked for from
 the other end). **THE HONEST ANSWER INCLUDES "NO"** and that is the more useful half: it says the new

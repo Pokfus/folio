@@ -11880,11 +11880,11 @@
   },
   "wh-458": {
    "answer": "Hijra",
-   "title": "Hijra (South Asia)",
-   "url": "https://en.wikipedia.org/wiki/Hijra_(South_Asia)",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Hijra"
+   "title": "Hijrah",
+   "url": "https://en.wikipedia.org/wiki/Hijrah",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "wh-459": {
    "answer": "Quran",
