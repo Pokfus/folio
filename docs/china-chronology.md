@@ -302,20 +302,20 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | the Xia opens in the received systems (protected line) | 2205 BCE / 1989 BCE | `cnh-012` |
 | Kuafu recorded in the *Shanhaijing* | c. 100 BCE | Dorofeeva-Lichtmann 1995 (`cnh-016`); a year in the Yellow Emperor's age is no longer given |
 | Penglai first attested (the *Shiji* finished) | c. 91 BCE | Mayers (`cnh-021`) |
-| the Eight Immortals grouped (Yuan plays) | 1271 – 1368 CE | Zhang 2019; Yetts 1922 (`cnh-022`) |
+| the Eight Immortals grouped (13th-century plays) | c. 1200 – 1300 CE | Zhang 2019; Yetts 1922 (`cnh-022`) |
 | the Xishuipo clamshell dragon | c. 6,400 years ago | `cnh-023` |
-| the fenghuang: official cult (Huo Guang) / last reported | 84 BCE / 1368 | `cnh-024` |
+| the fenghuang: first recorded offerings (Huo Guang) / a late report, in legend | 84 BCE / 1368 | `cnh-024` |
 | the lin caught: the last entry of the *Spring and Autumn Annals* / the giraffe of the Ming court | 481 BCE / 1414 CE | Chavannes; Legge; Laufer 1928 (`cnh-025`) |
 | the Four Symbols: the Zeng Hou Yi lacquer box / the full set | c. 433 BCE / c. 200 – 100 BCE | Hubei Museum; the *Huainanzi* (`cnh-026`) |
 | the taotie face first cast (Erligang) | c. 1500 – 1300 BCE | Bagley 2006 (`cnh-027`) |
 | the *Shanhaijing* begun (one view) / existing | c. 300 – 200 BCE / c. 100 BCE | Allan 1981; Dorofeeva-Lichtmann 1995 (`cnh-028`) |
-| the *Chuci*: the core poems / gathered by Liu Xiang (his life, not the date of the book) / Wang Yi’s edition (his life) | c. 300 BCE / 77 – 6 BCE / c. 89 – 158 CE | Zikpi 2014 (`cnh-029`) |
+| the *Chuci*: the core poems (Qu Yuan’s supposed date) / gathered, probably, by Liu Xiang (his life, not the date of the book) / Wang Yi’s edition (his life) | c. 300 BCE / 77 – 6 BCE / c. 89 – 158 CE | Zikpi 2014 (`cnh-029`) |
 | the Jade Emperor: the state cult promoted / merged with Shangdi | from 1012 / 1116 CE | Gesterkamp 2008; Doré (`cnh-030`) |
 | the ten courts take shape (the *Scripture on the Ten Kings*) | c. 800 – 1000 CE | the Met record; Zhang 2008 (`cnh-032`) |
 | the first court sacrifice to the stove | c. 133 BCE | Chavannes (`cnh-033`) |
 | the door gods attested (the *Lunheng*) | 76 – 84 CE | Forke (`cnh-034`) |
-| the zodiac animals attested (Shuihudi daybook) / years named by animals | c. 217 BCE / c. 100 CE | the Shuihudi daybook project; Hong Kong Observatory (`cnh-035`) |
-| the Cowherd and the Weaver Girl: the stars named / the couple in the Shuihudi daybook | c. 900 – 800 BCE / 217 BCE | Zhao 2018; Harkness 2019 (`cnh-036`) |
+| the zodiac animals attested (Shuihudi daybook) / years named by animals | c. 217 BCE / c. 100 CE by one account | the Shuihudi daybook project; Hong Kong Observatory (`cnh-035`) |
+| the Cowherd and the Weaver Girl: the stars named / the couple in the Shuihudi daybook | c. 900 – 600 BCE / 217 BCE | Zhao 2018; Harkness 2019 (`cnh-036`) |
 | the White Snake: the earliest version (Feng Menglong) / the oldest surviving play | 1624 / 1738 CE | Idema 2012; Balivet 2020 (`cnh-037`) |
 | Mazu: traditional life / first honoured / named Tianfei / named Tianhou / UNESCO listing | 960 – 987 CE / 1123 / 1278 / 1737 / 2009 | Zhang 2019, 2020 (`cnh-038`); 1122 and 1281 are a 17th-century miracle collection’s |
 | Guan Yu dies / titled *di*, emperor / worship ordered in every county | 219 CE (or early 220) / 1614 (or 1615; older works 1594) / 1725 | FitzHerbert 2020; Zavidovskaya 2023 (`cnh-039`) |
@@ -328,7 +328,7 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | the Neolithic: the usual span / the first domesticated plants | c. 7000 – 1700 BCE / c. 8000 – 6000 BCE | Smithsonian; Lee et al. 2007 (`cnh-041`) |
 | the earliest pottery (Xianrendong, Upper Palaeolithic) | 20,000 – 12,000 BP | `cnh-041`, `cnh-051` |
 | Peiligang culture | c. 7000 – 5000 BCE | Wang et al. 2023; Li et al. 2026 (`cnh-042`) |
-| rice grown (Shangshan) / millet grown / the first paddies (Chengtoushan) | c. 7400 BCE / c. 5800 BCE / c. 4500 BCE | Zuo et al. 2017; Leipe et al. 2019; Dal Martello 2025 (`cnh-043`) |
+| early rice (Shangshan) / early millet / early paddies (Chengtoushan) | c. 7400 BCE / c. 5800 BCE / c. 4500 BCE | Zuo et al. 2017; Leipe et al. 2019; Dal Martello 2025 (`cnh-043`) |
 | Jiahu lived in / dug from | c. 7000 – 5500 BCE / 1983 | McGovern et al. 2004; Zhang et al. 2004 (`cnh-044`) |
 | Yangshao culture / the type site dug | c. 5000 – 3000 BCE / 1921 | Li et al. 2021; Johansson 2016 (`cnh-045`) |
 | Banpo first settled / excavated | c. 4800 BCE / 1954 – 1957 | the Banpo Museum (`cnh-046`) |
@@ -344,7 +344,7 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | the *Bamboo Annals* compiled / found | c. 299 BCE / 279 CE | `cnh-060` |
 | the Doubting Antiquity School: Gu Jiegang's letter / the first *Gushi bian* volume | 1923 / 1926 | Chen Minzhen 2019; Hummel (`cnh-061`) |
 | Erlitou culture / also dated | c. 1750 – 1530 BCE / c. 1900 or 1800 – 1500 BCE | the excavators' 2014 report in Jia 2019; He et al. 2022 (`cnh-062`, `cnh-052`, `cnh-054`) |
-| the Erlitou site occupied / found | c. 1750 – 1530 BCE / 1959 | Jia 2019; Campbell 2014 (`cnh-063`) |
+| the Erlitou site’s main occupation / found | c. 1750 – 1530 BCE / 1959 | Jia 2019; Campbell 2014 (`cnh-063`) |
 | Erlitou's metalwork / its first bronze vessels | c. 1750 – 1530 BCE / c. 1600 – 1500 BCE | Chen et al. 2022; Peng 2024 (`cnh-064`) |
 | the Chronology Project: ran / full report | 1996 – 2000 / 2022 | Shaughnessy 2023; Chen 2023 (`cnh-065`) |
 
@@ -369,15 +369,15 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | Shang jade made / Fu Hao's jades | c. 1600 – 1046 BCE / c. 1200 BCE | Chen et al. 2023; Yang 2014 (`cnh-085`) |
 | the chariot in Shang China | c. 1200 – 1046 BCE | Rawson et al. 2020; Anthony et al. 2026 (`cnh-086`) |
 | Shang warfare recorded / the Shang seats / the last seat | c. 1250 – 1046 BCE / c. 1600 – 1046 BCE / c. 1250 – 1046 BCE | Cao 2016; Fracasso 2013; Wang et al. 2022 (`cnh-087`, `cnh-088`) |
-| Zhengzhou Shang City in use (radiocarbon) | c. 1509 – 1315 BCE | Fang et al. 2022 (`cnh-089`) |
+| Zhengzhou Shang City, one radiocarbon series (others begin it near 1600 BCE) | c. 1509 – 1315 BCE | Fang et al. 2022 (`cnh-089`) |
 | Panlongcheng flourished | c. 1500 – 1300 BCE | Liu et al. 2019 (`cnh-090`) |
 | Shang agriculture / the countryside | c. 1600 – 1046 BCE | Lee et al. 2007; Schneewind 2022 (`cnh-091`, `cnh-092`) |
-| the Shang calendar attested | c. 1250 – 1046 BCE; the eclipses are disputed (five, 1322 – 1278, or four, 1201 – 1189 BCE) | Ottaviano et al. 2026; Pang et al. 1998; Nivison 1999 (`cnh-093`) |
+| the Shang calendar attested | c. 1250 – 1046 BCE; the eclipses are often placed around 1200 BCE (one study: five, 1322 – 1278 BCE) | Ottaviano et al. 2026; Pang et al. 1998; Nivison 1999 (`cnh-093`) |
 | Shang writing / the first modern shapes (clerical script) | c. 1250 – 1046 BCE / c. 200 BCE | Ottaviano et al. 2026; Yan et al. 2025 (`cnh-094`) |
 | the Shang exchange sphere / chariots arrive | c. 1500 – 1000 BCE / c. 1200 BCE | Yan et al. 2026; Rawson et al. 2020 (`cnh-095`) |
 | Shang bronze / radiogenic lead appears | c. 1600 – 1046 BCE / c. 1400 BCE | Liu et al. 2018, 2020 (`cnh-096`) |
 | the oldest cowries in China (Majiayao culture) | c. 3300 – 2000 BCE | Fauvelle 2024 (`cnh-097`) |
-| Shang music attested / the chromatic hilltop bells | c. 1300 – 1050 BCE / 11th century BCE | Feng 2000; Li et al. 2026 (`cnh-098`) |
+| Shang music attested / the chromatic hilltop bells | c. 1250 – 1046 BCE / 11th century BCE | Major and Cook 2017; Li et al. 2026 (`cnh-098`) |
 | the Anyang workshops / Shang burial practice | c. 1250 – 1046 BCE | Zhang et al. 2016, 2017 (`cnh-099`, `cnh-100`) |
 
 ## Western Zhou, Eastern Zhou and Qin (the second hundred)
@@ -1148,7 +1148,8 @@ records what the other thread wrote, so a draft that drops one of its figures fr
 
 ```chronology-pins
 cnh-001: 900; 800; 200; 300
-cnh-007: 2697; 357; 100
+cnh-007: 2697; 100
+cnh-022: 1200; 1300
 cnh-031: 900; 1000
 cnh-052: 7000; 1750; 1530
 cnh-837: 604
@@ -1173,9 +1174,8 @@ cnh-018: 139
 cnh-019: 300; 100; 141; 87
 cnh-020: 400; 300
 cnh-021: 91
-cnh-022: 1271
 cnh-023: 6,400
-cnh-024: 84; 1368
+cnh-024: 84
 cnh-025: 481
 cnh-026: 433; 200; 100
 cnh-027: 1500; 1300; 239; 1092
@@ -1186,10 +1186,10 @@ cnh-032: 800; 1000
 cnh-033: 133
 cnh-034: 76; 84
 cnh-035: 217; 100
-cnh-036: 900; 800; 217
+cnh-036: 900; 600; 217
 cnh-037: 1738
 cnh-038: 960; 987; 2009
-cnh-039: 219; 1725
+cnh-039: 219; 220; 1725
 cnh-040: 2852; 841
 cnh-041: 7000; 1700
 cnh-042: 7000; 5000
@@ -1234,7 +1234,7 @@ cnh-081: 1600; 221
 cnh-082: 1600; 1500; 256
 cnh-083: 1600; 1500; 1200
 cnh-084: 1500; 1300; 1200
-cnh-085: 1600; 1046; 1200
+cnh-085: 1600; 1046; 1200; 755
 cnh-086: 1200; 1046
 cnh-087: 1250; 1046
 cnh-088: 1600; 1046; 1250
@@ -1247,7 +1247,7 @@ cnh-094: 1250; 1046; 200
 cnh-095: 1500; 1000; 1200
 cnh-096: 1600; 1046
 cnh-097: 3300; 2000
-cnh-098: 1300; 1050
+cnh-098: 1250; 1046
 cnh-099: 1250; 1046
 cnh-100: 1250; 1046
 cnh-102: 1105; 1075; 1046
