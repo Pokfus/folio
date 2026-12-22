@@ -18472,7 +18472,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gaius_Cassius_Longinus": "died 42 BCE",
 "Battle_of_Naulochus": "36 BCE",
 "Marcus_Agrippa": "c. 63 – 12 BCE",
-"Mark_Antony": "died 30 BCE",
+"Mark_Antony": "83 – 30 BCE",
 "Cleopatra_VII": "died 30 BCE",
 "Donations_of_Alexandria": "34 BCE",
 "Will_of_Mark_Antony": "32 BCE",
