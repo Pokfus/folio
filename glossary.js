@@ -24319,7 +24319,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Homeric_society": "disputed: 10th to early 7th century BCE",
 "Hesiod": "c. 700 BCE",
 "Theogony": "c. 730 – 650 BCE",
-"Works_and_Days": "c. 700 – 650 BCE"
+"Works_and_Days": "c. 700 – 650 BCE",
+"Perachora": "c. 800–146 BCE",
+"Votive_dedication": "especially from c. 800 BCE",
+"Bronze_tripod_cauldron": "especially c. 900–600 BCE",
+"Warrior_burial": "c. 1100–700 BCE in Greece",
+"Eighth-century_revival": "c. 800–700 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35701,7 +35706,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mount_Tanigawa": ["Tanigawadake","Tanigawa-dake","Mt. Tanigawa"],
 "Nōbi_Plain": ["Nobi Plain","Nōbi-heiya","Nobi heiya"],
 "Vapheio_cups": ["Vaphio Cups"],
-"Dorian_invasion": ["Dorian migration","Dorian invasions"]
+"Dorian_invasion": ["Dorian migration","Dorian invasions"],
+"Perachora": ["Heraion of Perachora","Heraeum of Perachora"],
+"Eighth-century_revival": ["Greek renaissance"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

@@ -249,12 +249,12 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Olympia | cult from c. 900 BCE; first games 776 BCE by tradition; Elis in charge from at least 550 BCE; temple of Zeus 470 – 456 BCE | Giaccone's and Kennell's reviews; Odysseus (Vikatou) (`gr-163`) |
 | Delphi | first offerings just before 800 BCE, cult c. 800 – 700 BCE; first stone temple c. 600 BCE; burnt 548 BCE | Childs's and Kennell's reviews; Odysseus (Partida), whose "394 BC" for the precinct's destruction is a misprint and is not used (`gr-164`) |
 | Heraion of Samos | Rhoikos temple c. 570 – 560 BCE; great altar c. 560 BCE; Polycrates' temple 538 – 522 BCE | Viglaki-Sofianou (Odysseus) and Herodotus 3.60 (`gr-165`) |
-| Perachora | Corinth takes it c. 750 – 725 BCE; Limenia precinct c. 750 BCE; declines after 146 BCE | Stroud, *Princeton Encyclopedia*; Tomlinson (`gr-166`) |
+| Perachora | first temple c. 800 BCE; new harbour temple c. 525 – 500 BCE; almost dies out after 146 BCE; one sanctuary, of Hera Akraia; Megara's early ownership is only a theory | the official site page; Salmon 1972; Økland 2023 (`gr-166`) |
 | Wealth moves from graves to sanctuaries | c. 750 BCE (the Corinthia) | Owen's review (`gr-167`, `gr-170`) |
-| Mantiklos "Apollo" | c. 700 – 675 BCE | the Museum of Fine Arts, Boston (`gr-167`) |
-| Tripod dedications | grow from c. 900 BCE, fast after 800; fade at Olympia c. 700 – 600 BCE | Jones's, Hochscheid's and Hamilton's reviews (`gr-168`) |
-| Warrior burials | bent swords at Athens c. 950 – 850 BCE; the Eretria West Gate plot c. 710 – 680 BCE | Lloyd 2014 (`gr-169`) |
-| Eighth-century revival | turning point c. 750 BCE | Owen's review (`gr-170`) |
+| Mantiklos "Apollo" | c. 700 – 675 BCE | Preiswerk 2024, 178 (`gr-167`) |
+| Tripod dedications | grow from c. 900 BCE, fast after 800; human figures from c. 750 BCE; fade at Olympia c. 700 – 600 BCE | Jones's and Hamilton's reviews; Turbeville 2019; Rönnberg 2019/20 (`gr-168`) |
+| Warrior burials | a new sequence from the 11th century BCE at Athens; the Agora grave c. 900 BCE; bent swords c. 950 – 850 BCE; the Argos panoply c. 750 – 700 BCE; the custom ends at Argos c. 700 BCE; the Eretria plot c. 710 – 680 BCE | Lloyd 2014; Blegen 1952; Courbin 1957 (`gr-169`) |
+| Eighth-century revival | c. 800 – 700 BCE, quickening c. 750 BCE; the city-state mostly 7th century BCE; growth of Attica at most 0.3 – 0.4% a year | Knodell 2021, 193 and 235; Hatzimavroudi 2004 for Scheidel's figure (`gr-170`) |
 
 ## The polis, colonisation and Sparta (confirmed by B19–B29, `gr-171` – `gr-275`)
 
@@ -1441,11 +1441,11 @@ gr-161: 800; 700; 650; 323
 gr-163: 900; 776; 470; 456
 gr-164: 800; 700; 600; 548
 gr-165: 570; 560; 538; 522
-gr-166: 750; 725; 146
-gr-167: 750; 700; 675
+gr-166: 800; 525; 500; 146
+gr-167: 800; 700; 675
 gr-168: 900; 700; 600
-gr-169: 950; 850; 710; 680
-gr-170: 750
+gr-169: 950; 850; 750; 700; 710; 680
+gr-170: 800; 700; 750
 gr-171: 650
 gr-180: 390
 gr-181: 700; 418; 371
