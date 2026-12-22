@@ -485,10 +485,6 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | regional inspectors / governors / inspectors again / governors again | 106 BCE / 7 BCE / 42 CE / 188 CE | de Crespigny (`cnh-243`) |
 | the consort clans: the earliest case / the last Han case | 188 – 180 BCE / 189 CE | Theobald (`cnh-244`) |
 | the Xin dynasty (Theobald: 8 CE) | 9 – 23 CE | Petersen; Giles (`cnh-245`) |
-| Wang Mang as acting emperor / the throne taken | 6 – 8 CE / 9 CE | the *Hanshu* (`cnh-247`) |
-| wangtian decreed | 9 CE | the *Hanshu* (`cnh-248`) |
-| the wuzhu struck / abolished / restored / superseded | 118 BCE / 9 CE / 40 CE / 621 CE | Thierry; Lacouperie (`cnh-249`) |
-| the Yellow River's course change / river works | 11 CE / 69 CE | Ma et al. (`cnh-250`) |
 | the Red Eyebrows rise / surrender | 18 CE / 27 CE | Theobald (`cnh-251`) |
 | Kunyang | 23 CE | `cnh-252` |
 | the Eastern Han | 25 – 220 CE | Theobald (`cnh-253`) |
@@ -559,6 +555,11 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | the Four Commanderies / Xuantu / two abolished / Xuantu moved / the Lelang register / Daifang / Lelang lost | 108 BCE / 107 BCE / 82 BCE / 75 BCE / 45 BCE / 204 CE / 313 or 314 CE | *Hanshu* chaps. 6, 7, 28B, 95; Park Jun-hyeong; Lee (`cnh-233`) |
 | the salt and iron monopoly / drinks / the debate / suspended | 119 BCE (Major and Cook; Chien, salt) or 117 BCE (Wagner; Liu and Wood) / 98 BCE / 81 BCE / 44–41 BCE | (`cnh-234`) |
 | the Salt and Iron debate / the book / Sang Hongyang executed | 81 BCE / 74–49 BCE (Emperor Xuan) / 80 BCE | *Hanshu* chaps. 7, 24B, 66; Wagner (`cnh-235`) |
+| Wang Mang: born / regent for Emperor Ping / emperor of the Xin / killed | 45 BCE / 1 BCE / 9 CE / October 23 CE | the *Hanshu* chap. 99; Wilbur 1943; Major and Cook (`cnh-246`) |
+| Wang Mang as acting emperor / the throne taken | early 6 CE – January 9 CE / 9 CE | the *Hanshu* chap. 99; de Crespigny; Major and Cook (`cnh-247`) |
+| wangtian decreed / sales allowed again | 9 CE / 12 CE | the *Hanshu* chaps. 24, 99; Wilbur 1943 (`cnh-248`, `cnh-129`) |
+| the Yellow River: flood and split / breach and new northern channel / its great flood by the Sanyangzhuang excavators / Wang Jing’s works | soon after 2 CE / 11 CE / c. 14 – 17 CE / 69 – 70 CE | Major and Cook; the *Hanshu* chap. 99; Kidder and Liu; Ma et al. (`cnh-250`) |
+| the wuzhu first issued / abolished / issued again / replaced | 118 BCE / 9 CE / 40 CE / 621 CE | the *Hanshu* chaps. 6, 24; the British Museum; Lacouperie (`cnh-249`) |
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
@@ -1312,6 +1313,11 @@ cnh-222: 154
 cnh-223: 156; 141; 136; 111; 108; 87
 cnh-224: 133; 127; 121; 119
 cnh-225: 209; 51; 48; 89
+cnh-246: 45; 9; 23
+cnh-247: 6; 9
+cnh-248: 9; 12
+cnh-250: 11; 69
+cnh-249: 118; 621
 cnh-302: 300; 313; 316; 317
 cnh-309: 337; 357; 385; 383
 cnh-312: 232; 310; 349

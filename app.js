@@ -808,7 +808,7 @@
   const GLOSS_OFF_CARD_CNH = {
     "cnh-205": ["Sui_dynasty", "Indirect_rule"], "cnh-206": ["Ming_Great_Wall"], "cnh-216": ["Zhang_Liang_(Yellow_Turban)"],
     "cnh-217": ["Zhang_Liang_(Yellow_Turban)"], "cnh-218": ["Zhang_Liang_(Yellow_Turban)"], "cnh-226": ["Great_power"], "cnh-231": ["Wu_wei"],
-    "cnh-234": ["Xianyang"], "cnh-237": ["Starets"], "cnh-239": ["Yuan_dynasty"],
+    "cnh-234": ["Xianyang"], "cnh-237": ["Starets"], "cnh-239": ["Yuan_dynasty"], "cnh-247": ["Liu_Ying_(prince)"], "cnh-248": ["Spoke"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
