@@ -431,17 +431,17 @@ Filled batch by batch, from the source each row names.
 | Maya: Aguada Fénix platform / first cities / Classic / Terminal Classic / southern decline / Postclassic / last kingdom falls | c. 1050 – 700 BCE / c. 700 BCE – 250 CE / c. 250 – 900 CE (some models run it to 1000) / 800 – 1000 CE / c. 750 – 1000 CE / 1000 – 1500 CE / 1697 | Inomata et al.; McCool et al.; Martin; Sánchez-Morales et al. (`wh-428`) |
 | Maya script: first attested (San Bartolo) / Classic texts | c. 300 – 200 BCE / c. 250 – 900 CE | Stuart et al.; Jobbová et al. (`wh-429`) |
 | Long Count: earliest dates (Chiapa de Corzo, partly restored; Tres Zapotes, complete) / first zero sign in one (Uaxactun) / day zero (GMT, 584,283 or 584,285) | 36 BCE; 32 BCE / 357 CE / 11 – 13 August 3114 BCE | Kennett et al.; Kettunen and Helmke; Stuart et al. (`wh-430`) |
-| Teotihuacan: rapid growth / apogee / collapse | c. 100 CE / c. 250 – 550 CE / c. 550 CE | Froese et al.; Sugiyama et al.; Manzanilla (`wh-431`) |
-| Chavín de Huántar: site in use / Janabarriu / temple ends / Gallery 3 | c. 950 – 400 BCE / c. 700 – 400 BCE / c. 500 BCE / c. 800 – 350 BCE | Burger; Rick et al. (`wh-432`) |
-| Nasca period / two Palpa sites / Paracas lines | c. 100 BCE – 650 CE / c. 400 – 650 CE / from c. 750 BCE | Sakai et al.; Rink and Bartoll; García Soto (`wh-433`) |
-| Moche: usual / radiocarbon / later estimate | c. 100 – 800 CE / c. 200 – 900 CE / c. 300 – 950 CE | Dumbarton Oaks; Koons and Alex; Quilter et al. (`wh-434`) |
-| Norte Chico (Late Archaic) / earliest Caral | c. 3000 – 1800 BCE / 2627 BCE | Haas, Creamer and Ruiz; Mesoweb (`wh-435`) |
+| Teotihuacan: rapid growth / apogee / collapse | c. 100 CE / c. 250 – 550 CE / c. 550 CE (c. 400 – 500 CE by magnetic dates of 2025) | Froese et al.; Sugiyama et al.; Manzanilla; Arreola Romero et al. (`wh-431`) |
+| Chavín culture: period / temple in ruins / Gallery 3 | c. 1200 – 400 BCE (Burger: settlement from c. 950) / c. 500 BCE / c. 800 – 350 BCE | Rick et al. 2025; Kembel; Burger (`wh-432`) |
+| Nasca period / two Palpa sites / Paracas lines | c. 100 BCE – 650 CE / c. 400 – 650 CE / from c. 500 BCE | Sakai et al.; Rink and Bartoll; Reindel et al. (`wh-433`) |
+| Moche: used here / radiocarbon / older books / later start | c. 200 – 850 CE / c. 200 – 900 CE / c. 100 – 800 CE / c. 350 CE | Quilter et al. 2024; Koons and Alex; Dumbarton Oaks; Lobell (`wh-434`) |
+| Norte Chico (Late Archaic) / earliest Caral | c. 3000 – 1800 BCE / 2627 BCE | Haas, Creamer and Ruiz; Field Museum (`wh-435`) |
 | Byzantine Empire: often dated / capital lost | 11 May 330 – 29 May 1453 CE (395 and the 280s also given) / 12 April 1204 – 25 July 1261 CE (the days as on `wh-437` and `wh-451`; the recapture by Alexios Strategopoulos's force, 2026-11-15 on request) | Kaldellis via Neville; Pohlsander; Woods (`wh-436`) |
 | Constantinople: inaugurated / land walls / Latin rule / Ottoman assault | 11 May 330 CE / 413 CE / 1204 – 1261 CE / 29 May 1453 CE | Berger; Van Millingen (`wh-437`) |
 | Byzantion founded (traditional) | later 7th century BCE — Eusebius 660/59, Jerome 659/58 or 657/56, John Lydus 628/25 BCE; written as a CENTURY on purpose, so the row does not become `wh-437`'s sort year (the card sorts by 330, the city's founding) | Lozanova-Stantcheva (`wh-437`) |
-| Justinian I: born / reigned / Vandal War / Gothic War | c. 482 CE / 527 – 565 CE / 533 – 534 CE / 535 – 552 CE | Evans (`wh-438`) |
-| Corpus Juris Civilis: compiled / Code (revised) / Digest | 528 – 534 CE / 529 CE (534) / 533 CE | Wallinga; Weber (`wh-439`) |
-| Hagia Sophia: built / dome fell / reconsecrated / mosque | 532 – 537 CE / 558 CE / 562 CE / 1453 CE | Diker et al.; Garnczarska (`wh-440`) |
+| Justinian I: born / reigned / Vandal War / Gothic War | c. 482 CE / 527 – 565 CE / 533 – 534 CE / 535 – 552 CE | Main; Ristov et al.; the war years from Evans, whose page no longer opens (Dec 2026) (`wh-438`) |
+| Corpus Juris Civilis: compiled / Code (revised) / Digest and Institutes / printed whole under one title | 528 – 534 CE / 529 CE (534) / 533 CE / 1583 | Atzeri; Weber; Hanstein (`wh-439`) |
+| Hagia Sophia: built / dome fell / reconsecrated / mosque | 532 – 537 CE / 7 May 558 CE / 24 December 562 CE / 1453 CE | Mango (Agathias, Theophanes); ASCE; Tarhan et al. (`wh-440`) |
 | Theodora: empress / died (marriage 521 or 522 on one biography) | 527 – 548 CE / 548 CE | Holum; Evans (`wh-441`) |
 | Plague of Justinian: first outbreak / Constantinople / First Pandemic / DNA confirmed | 541 – 544 CE / 542 CE / 541 – 750 CE / 2013 | Keller et al.; Harbeck et al. (`wh-442`) |
 | Greek fire: first use (Theophanes's Kallinikos entry; long siege doubted) / second siege / gone by | c. 672 – 678 CE / 717 – 718 CE / 1204 CE | Theophanes; Haldon; Theotokis (`wh-443`) |
@@ -1330,9 +1330,9 @@ wh-428: 700; 250; 900; 750
 wh-429: 300; 200; 250; 900; 1562
 wh-430: 3114; 36; 37
 wh-431: 100; 250; 550
-wh-432: 950; 700; 400
-wh-433: 750; 100; 400; 650
-wh-434: 100; 800; 600
+wh-432: 1200; 400; 500
+wh-433: 500; 100; 650
+wh-434: 200; 850; 500; 600
 wh-435: 3000; 1800; 2627
 wh-436: 330; 1453; 527; 565; 1071; 1204; 1261
 wh-437: 700; 600; 330; 1204; 1453
