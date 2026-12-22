@@ -132,9 +132,10 @@ function seedCards(page, src, abstract) {
 }
 
 async function closeGloss(page) {
-  while (await page.locator(".gloss-win .gloss-close").count()) {
+  for (let n; (n = await page.locator(".gloss-win .gloss-close").count());) {
     await page.locator(".gloss-win .gloss-close").first().click();
-    await page.waitForTimeout(280);
+    // until it is out of the page: a window fading out still holds its button, and a slow runner asked for it again just as it left (2026-12-22)
+    await page.waitForFunction((k) => document.querySelectorAll(".gloss-win .gloss-close").length < k, n, { timeout: 15000 });
   }
 }
 /* ---- a glossary popup, and a study card, without the home page's discovery row ----
