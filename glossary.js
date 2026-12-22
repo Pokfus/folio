@@ -17008,7 +17008,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cuneiform": "c. 3300 BCE – 75 CE",
 "Writing_system": "first invented c. 3300 – 3200 BCE",
 "Cylinder_seal": "in use c. 3500 – 330 BCE",
-"Ziggurat": "Ur ziggurat rebuilt 6th century BCE",
+"Ziggurat": "Ur ziggurat begun c. 2100 BCE",
 "Eridu": "occupied 6th – 2nd millennium BCE",
 "Sumerian_city-state": "Early Dynastic c. 2900 – 2334 BCE",
 "Ur": "occupied from c. 5500 BCE",

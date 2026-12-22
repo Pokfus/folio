@@ -179,7 +179,7 @@ Filled batch by batch, from the source each row names.
 | Chinchorro mummification | c. 7,000 – 3,500 BP | `wh-161` |
 | prehistoric violence: Sima skull / Jebel Sahaba / Potočani / Tollense battle | c. 430,000 / at least 13,400 years ago / c. 4200 BCE / c. 1300 – 1250 BCE | `wh-162` |
 | oldest cord (Abri du Maras) / Shizitan fibres / oldest woven cloth (Çatalhöyük) | c. 52,000 – 41,000 / c. 28,000 – 18,000 BP / c. 6700 – 6500 BCE | `wh-164`; Bender Jørgensen et al. 2023 |
-| Ubaid period / wide spread | c. 6000 – 4000 BCE / from c. 4500 BCE | `wh-169` |
+| Ubaid period / spread to the north | c. 6000 – 4000 BCE / from c. 5300 BCE | Carter and Philip 2010 (`wh-169`) |
 | urban revolution: Uruk period / named / ten criteria | c. 4000 – 3200 BCE / 1936 / 1950 | Childe (`wh-170`) |
 | first writing, Mesopotamia / China | c. 3300 – 3200 BCE (c. 3200 conventional) / c. 1200 BCE | `wh-175`; agrees with `wh-001` |
 | cylinder seals in use | c. 3500 – 330 BCE | `wh-176` |
@@ -190,7 +190,7 @@ Filled batch by batch, from the source each row names.
 | Third Dynasty of Ur | 2112 – 2004 BCE | `wh-172` |
 | Uruk period / Uruk writing | c. 4000 – 3200 BCE / from c. 3300 BCE | `wh-173`; agrees with `wh-170` |
 | cuneiform in use / proto-cuneiform | c. 3300 BCE – 75 CE / c. 3300 – 2900 BCE | Ottaviano et al. 2026; Gutherz et al. 2023 (`wh-174`) |
-| Ur ziggurat begun / Chogha Zanbil / Ur ziggurat rebuilt | c. 2100 BCE / c. 1250 BCE / 556 – 539 BCE | `wh-177` |
+| Ur ziggurat begun / Chogha Zanbil / Ur ziggurat rebuilt | c. 2100 BCE / c. 1250 BCE / 6th century BCE | `wh-177` |
 | Eridu occupied | c. 6000 – 1000 BCE | Quenet et al. 2025 (`wh-178`) |
 | Early Dynastic period | c. 2900 – 2334 BCE | `wh-179` |
 | Ur: first village / last dated tablets | c. 5500 BCE / c. 500 – 400 BCE | `wh-180` |
@@ -1067,9 +1067,9 @@ wh-161: 7,000; 3,500; 4,500
 wh-162: 13,400; 10,000; 4200
 wh-163: 34,000; 11,000; 5,000
 wh-164: 52,000; 41,000; 6700; 6500
-wh-167: 3100; 4,500
-wh-168: 5000
-wh-169: 6000; 4000; 4500
+wh-167: 6th millennium; 3100; 4,500
+wh-168: 5000; 3rd millennium
+wh-169: 6000; 4000; 5300
 wh-170: 4000; 3200; 1936; 1950
 wh-173: 4000; 3200; 3300
 wh-175: 3200; 3300; 1200
