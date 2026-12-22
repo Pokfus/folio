@@ -629,8 +629,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Caratacus: resisted / handed over | 43 – 51 CE / 51 CE | `rm-433` |
 | Pallas: honoured / dismissed / died | 52 CE / 55 CE / 62 CE | `rm-434` |
 | the Lyon Tablet: the speech / found | 48 CE / 1528 | `rm-435` |
-| the Aqua Claudia: begun / dedicated / restored | 38 CE / 1 August 52 CE (Frontinus's day; the year from the moderns) / 71 CE | `rm-436` |
-| Messalina: born / married Claudius / killed | c. 25 CE / c. 39 CE / 48 CE | `rm-437` |
+| the Aqua Claudia: begun / dedicated / restored | 38 CE / 1 August 52 CE (Frontinus's day and consuls; Tacitus, Annals 11.13, may mean 47) / 71 CE | `rm-436` |
+| Messalina: born / married Claudius / killed | c. 25 CE, or before 20 CE / c. 39 CE / 48 CE | `rm-437` |
 | Agrippina the Younger: born / married Claudius / Augusta / killed | 6 November 15 CE / 49 CE / 50 CE / March 59 CE | `rm-438` |
 | Nero: born / reigned / Britannicus died / Great Fire / died | 15 December 37 CE / 13 October 54 – 9 June 68 CE / February 55 CE / 19 July 64 CE (Tacitus) / 9 June 68 CE | `rm-439` |
 | Burrus: prefect / hailed Nero / died | 51 – 62 CE / 13 October 54 CE (Tacitus's day) / 62 CE | `rm-440` |

@@ -18724,7 +18724,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Incitatus": "37 – 41 CE",
 "Naevius_Sutorius_Macro": "died 38 CE",
 "Sejanus": "died 31 CE",
-"Agrippina_the_Younger": "15 - 59 CE",
+"Agrippina_the_Younger": "c. 15 - 59 CE",
 "Aqua_Claudia": "38 - 52 CE",
 "Britannicus": "41 - 55 CE",
 "Camulodunum": "Roman colony from 49 CE",
