@@ -482,11 +482,11 @@ Filled batch by batch, from the source each row names.
 | Seljuk Empire: Dandanqan / Baghdad / Malik-Shah / end in the east / end in the west | 1040 / December 1055 / 1072 – 1092 / 1157 / 1194 CE | Brett; Humphreys; Bosworth; Mecit 2009 (`wh-483`) |
 | Saladin: lived / vizier / Hattin / Jerusalem | 1137 or 1138 – 1193 / 1169 / 4 July 1187 / 2 October 1187 CE | Humphreys; Brett; Ibn Shaddad (`wh-484`) |
 | Mamluk Sultanate / Bahri / Burji | 1250 – 1517 / 1250 – 1382 / 1382 – 1517 CE | Lane-Poole; Troadec; Pradines (`wh-485`) |
-| Middle Ages: convention / Cellarius | c. 500 – 1500 CE / 1688 | Hallam; Shank and Lindberg (`wh-486`) |
-| Migration Period: usual span / Danube crossed / Vandals landed in Africa | c. 375 – 568 / 376 / 429 CE | Pohl; Teeter; Kasperski (`wh-487`) |
-| Ostrogoths and Visigoths: Danube / Rome sacked / Italy / Visigothic Spain | 376 / 410 / 489 – 526 / 507 – 711 CE | Ammianus; Jordanes; Cecconi (`wh-488`) |
-| Clovis I: lived / reigned / Syagrius beaten / Vouillé | c. 466 – 511 / 481 – 511 / 486 / 507 CE (baptism 496 or 508, disputed) | Gregory; Wood; Hen (`wh-489`) |
-| Anglo-Saxon England: traditional span / mission to Kent / Bede's last year / York taken | c. 449 – 1066 / 597 / 731 / 927 CE | Naismith; Bede; Gretzinger (`wh-490`) |
+| Middle Ages: convention / Charlemagne crowned / Black Death / a usual end | c. 500 – 1500 CE / 800 / 1347 – 1352 / 1453 CE (the name in Cellarius, 1688) | Library of Congress; Max Planck Society 2022; Shank and Lindberg (`wh-486`) |
+| Migration Period: usual span / Danube crossed / Vandals landed in Africa / Lombards enter Italy | c. 375 – 568 / 376 / 429 / 568 CE | López Quiroga; Teeter; Kasperski (`wh-487`) |
+| Ostrogoths and Visigoths: Danube / Rome sacked / Ostrogothic Italy / Visigothic Spain | 376 / 24 August 410 / 493 – 552 (entered 489, Theoderic died 526) / 507 – 711 CE | Ammianus; Heydemann 2016; Cecconi (`wh-488`) |
+| Clovis I: lived / reigned / Syagrius beaten / Vouillé | c. 466 – 511 / 481 – 511 / 486 / 507 CE (baptism disputed, proposals from 495 to 509) | Gregory; Mathisen and Shanzer 2012; Hen (`wh-489`) |
+| Anglo-Saxon England: traditional span / mission to Kent / Bede's last year / York taken | c. 449 – 1066 / 597 / 731 / 927 CE | Naismith; Bede; Max Planck Society 2022; University of Cambridge 2025 (`wh-490`) |
 | Sutton Hoo: latest coins / Rædwald died / excavated | c. 610 – 635 CE / 624 or 625 CE / 1939 | Grierson; Sutton Hoo Society (`wh-491`) |
 | Christian monasticism: Antony in the desert / Pachomius / Life of Antony | c. 285 – 356 / c. 292 – 346 / 356 – 362 CE | Robertson; Gould (`wh-492`) |
 | Rule of Saint Benedict: written / made standard | c. 530 CE / 816 – 819 CE | Hagan; Gregory (`wh-493`; `wh-494` is `undatable`) |
@@ -1382,9 +1382,9 @@ wh-482: 1332; 1377; 1382; 1406
 wh-483: 1040; 1055; 1072; 1092; 1157; 1194
 wh-484: 1137; 1138; 1169; 1187; 1193
 wh-485: 1250; 1517; 1260; 1291; 1382
-wh-486: 500; 1500; 1688
+wh-486: 500; 1500; 800; 1347; 1352; 1453
 wh-487: 375; 568; 376; 429
-wh-488: 376; 410; 489; 526; 507
+wh-488: 376; 410; 493; 552; 507; 711
 wh-489: 466; 481; 486; 507; 511
 wh-490: 449; 1066; 597; 664; 927
 wh-491: 610; 635; 1939
