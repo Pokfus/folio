@@ -6006,17 +6006,11 @@
   },
   "rm-078": {
    "answer": "expulsion of the kings",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Expulsions and exoduses of Jews",
-    "Alhambra Decree",
-    "Hero of Rome",
-    "Overthrow of the Roman monarchy",
-    "History of Rome (Livy)"
-   ]
+   "title": "Overthrow of the Roman monarchy",
+   "url": "https://en.wikipedia.org/wiki/Overthrow_of_the_Roman_monarchy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-079": {
    "answer": "Lucius Junius Brutus",
@@ -12854,17 +12848,11 @@
   },
   "rm-122": {
    "answer": "stipendium",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Pay (Roman army)",
-    "Taxation in ancient Rome",
-    "Bernhard Cella",
-    "Johann Heinrich Wilhelm Tischbein",
-    "Tributum soli"
-   ]
+   "title": "Pay (Roman army)",
+   "url": "https://en.wikipedia.org/wiki/Pay_(Roman_army)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-123": {
    "answer": "battle of the Allia",
@@ -12911,31 +12899,19 @@
   },
   "rm-128": {
    "answer": "Licinio-Sextian laws",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Licinio-Sextian rogations",
-    "List of Roman laws",
-    "Marcus Furius Camillus",
-    "Roman consul",
-    "Plautia gens"
-   ]
+   "title": "Licinio-Sextian rogations",
+   "url": "https://en.wikipedia.org/wiki/Licinio-Sextian_rogations",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-129": {
    "answer": "Lex Genucia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Roman Republic",
-    "Patrician (ancient Rome)",
-    "Genucia gens",
-    "List of Roman laws",
-    "Licinio-Sextian rogations"
-   ]
+   "title": "Leges Genuciae",
+   "url": "https://en.wikipedia.org/wiki/Leges_Genuciae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-130": {
    "answer": "nobiles",
@@ -12969,17 +12945,11 @@
   },
   "rm-134": {
    "answer": "Lex Poetelia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Lex Poetelia Papiria",
-    "Poetelia gens",
-    "Index of ancient Rome–related articles",
-    "Sexuality in ancient Rome",
-    "Slavery in ancient Rome"
-   ]
+   "title": "Lex Poetelia Papiria",
+   "url": "https://en.wikipedia.org/wiki/Lex_Poetelia_Papiria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-135": {
    "answer": "Lex Hortensia",
@@ -13546,6 +13516,8 @@
    "answer": "provincia",
    "title": "Roman province",
    "url": "https://en.wikipedia.org/wiki/Roman_province",
+   "via": "manual",
+   "status": "ok",
    "manual": true
   },
   "rm-203": {
@@ -13571,17 +13543,11 @@
   },
   "rm-205": {
    "answer": "Barcid conquest of Spain",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Barcid conquest of Hispania",
-    "Barcids",
-    "Hannibal",
-    "Iberian Peninsula",
-    "Hamilcar Barca"
-   ]
+   "title": "Barcid conquest of Hispania",
+   "url": "https://en.wikipedia.org/wiki/Barcid_conquest_of_Hispania",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-206": {
    "answer": "New Carthage",
@@ -13746,17 +13712,11 @@
   },
   "rm-225": {
    "answer": "capture of New Carthage",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Capture of Carthage (439)",
-    "Battle of New Carthage",
-    "Roman Carthage",
-    "Treaties between Rome and Carthage",
-    "Siege of Carthage (Third Punic War)"
-   ]
+   "title": "Battle of New Carthage",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_New_Carthage",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-226": {
    "answer": "Battle of Ilipa",
@@ -13946,17 +13906,11 @@
   },
   "rm-246": {
    "answer": "Battle of Thermopylae, 191 BCE",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Fall of the Western Roman Empire",
-    "Battle of Magnesia",
-    "Sarissa",
-    "Greece in the Hellenistic period",
-    "191 BC"
-   ]
+   "title": "Battle of Thermopylae (191 BC)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae_(191_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-247": {
    "answer": "Battle of Magnesia",
@@ -14078,17 +14032,11 @@
   },
   "rm-260": {
    "answer": "revolt of Aristonicus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "War of Aristonicus",
-    "Ancient Rome",
-    "Eumenes III",
-    "Third Servile War",
-    "Siege of Jerusalem (70 CE)"
-   ]
+   "title": "War of Aristonicus",
+   "url": "https://en.wikipedia.org/wiki/War_of_Aristonicus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-261": {
    "answer": "Roman conquest of Spain",
