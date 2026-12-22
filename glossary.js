@@ -17426,7 +17426,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Revolt_of_Aristonicus": "133–129 BCE",
 "Celtiberian_Wars": "181 – 179 and 153 – 151 BCE",
 "Lusitanian_War": "155–139 BCE",
-"Viriathus": "146–138 BCE",
+"Viriathus": "c. 147–139 BCE",
 "Numantine_War": "143–133 BCE",
 "Scipio_Aemilianus": "died 129 BCE",
 "Bacchanalian_affair": "186 BCE",

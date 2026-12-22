@@ -333,10 +333,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Viriathus: his leadership | c. 147 – 139 BCE (most modern accounts; Schulten 146 – 138; the ancient authors give eight, eleven and fourteen years) | `rm-264` |
 | the Numantine War: fought / Mancinus yields / Scipio arrives | 143 – 133 BCE (the Celtiberians rose again in the 90s BCE) / 137 BCE / 134 BCE (Schulten) | `rm-265` |
 | Scipio Aemilianus: consul / took Carthage / took Numantia / died | 147 BCE / 146 BCE / 133 BCE / 129 BCE | `rm-266` |
-| the provincial system: the island praetors / the Sempronian law | 227 BCE / c. 123 BCE | `rm-267` |
-| the publicani: Traditional / the army contract | 493 BCE (Dionysius's date, as Malmendier reports it) / 216 BCE | `rm-268` |
+| the provincial system: the island praetors / the extortion court | 227 BCE / 149 BCE | `rm-267` |
+| the publicani: the army contract / Asia's taxes auctioned | 215 BCE (Livy 23.48–49; Malmendier's 216 is a slip) / 123 or 122 BCE | `rm-268` |
 | provincial taxation: Spain's ruling / Macedonia's tribute halved / Gaius Gracchus tribune | 171 BCE / 167 BCE / 123 – 122 BCE | `rm-269` |
-| the wealth of empire: the taxes repaid / the war tax ended / the mines reopened | 187 BCE / 167 BCE / 158 BCE | `rm-270` |
+| the wealth of empire: Carthage's peace / Antiochus's peace / the taxes repaid / the war tax ended | 201 BCE / 188 BCE / 187 BCE / 167 BCE | `rm-270` |
 | Greek influence on Roman culture: the alphabet arrives / the philosophers' envoys at Rome | c. 800 – 750 BCE (a 'first half of the 8th century' converted to the house range) / 155 BCE (Forsythe's review; no ancient year is printed) | `rm-271` |
 | Cato the Elder: lived / consul / censor | 234 – 149 BCE / 195 BCE / 184 BCE | `rm-273` |
 | the Bacchanalian affair: the affair / the Senate's decree / the Tiriolo tablet found | 186 BCE / 7 October 186 BCE (read off the tablet's own date) / 1640 | `rm-274` |
@@ -1268,8 +1268,8 @@ rm-263: 155; 154; 150; 147; 141; 139; 138
 rm-264: 147; 139; 146; 138
 rm-265: 143; 134; 133
 rm-266: 185; 147; 134; 146; 133; 129
-rm-267: 227; 123
-rm-268: 493; 216
+rm-267: 227; 149
+rm-268: 215; 123; 122
 rm-271: 800; 750; 155
 rm-273: 234; 195; 184; 149
 rm-274: 186; 1640
