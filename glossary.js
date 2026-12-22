@@ -18580,7 +18580,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cocoliztli": "1545 – 1548, 1576 – 1578",
 "Potosí": "silver found 1545",
 "Spanish_dollar": "16th - 19th centuries",
-"Encomienda": "from 1503",
+"Encomienda": "from 1499",
 "Spanish_Empire": "1492 – 1898",
 "Portuguese_Empire": "1415 – 1999",
 "Dutch_East_India_Company": "1602 – 1800",
@@ -20493,15 +20493,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Juan_Ponce_de_León": "died 1521",
 "Hernando_de_Soto": "died 1542",
 "Coronado_expedition": "1540–1542",
-"Santa_Fe_de_Nuevo_México": "1598–1821",
+"Santa_Fe_de_Nuevo_México": "1598–1848",
 "Palace_of_the_Governors": "from 1610",
 "Spanish_missions_in_California": "1769–1834",
 "Junípero_Serra": "1713–1784",
 "Company_of_One_Hundred_Associates": "1627–1663",
-"Samuel_de_Champlain": "c. 1570–1635",
+"Samuel_de_Champlain": "c. 1567–1635",
 "Quebec_City": "Founded 1608",
 "Sainte-Marie_among_the_Hurons": "1639–1649",
-"Jesuit_Relations": "1632–1672",
+"Jesuit_Relations": "1632–1673",
 "Louisiana_(New_France)": "1682–1763",
 "New_Netherland": "1614–1664",
 "New_Amsterdam": "1626–1664",
@@ -24319,7 +24319,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Plains_horse_culture": "c. 1650 – 1883",
 "Indian_Appropriations_Act_of_1871": "3 March 1871",
 "Scorpion_Macehead": "c. 3100 BCE",
-"Petras": "palace c. 1850 – 1470 BCE"
+"Petras": "palace c. 1850 – 1470 BCE",
+"Spanish_missions_in_Florida": "1573–1706"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
