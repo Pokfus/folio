@@ -21,6 +21,7 @@ const ROOT = path.resolve(__dirname, "..");
 const SHOTS = process.argv.includes("--shots");
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml" };
 const SUPA = /^https:\/\/[a-z0-9]+\.supabase\.co/;
+let lateSegment = false;   // §1b holds segment.js back, so listen.js runs first
 const server = http.createServer((req, res) => {
   let p = decodeURIComponent(req.url.split("?")[0]);
   if (p === "/") p = "/index.html";
@@ -28,6 +29,7 @@ const server = http.createServer((req, res) => {
   if (!file.startsWith(ROOT)) { res.writeHead(403); res.end(); return; }
   fs.readFile(file, (err, data) => {
     if (err) { res.writeHead(404); res.end("not found"); return; }
+    if (p === "/listen/segment.js" && lateSegment) { setTimeout(() => { res.writeHead(200, { "Content-Type": TYPES[".js"] }); res.end(data); }, 1000); return; }   // §1b
     res.writeHead(200, { "Content-Type": TYPES[path.extname(file)] || "application/octet-stream" });
     res.end(data);
   });
@@ -112,6 +114,19 @@ const deskBtn = (page, act) => page.click('.ls-desk [data-act="' + act + '"]');
   await new Promise((r) => server.listen(0, r));
   const browser = await chromium.launch({ args: ["--host-resolver-rules=MAP folio.test 127.0.0.1"] });
   const base = "http://folio.test:" + server.address().port + "/";
+
+  /* ================= 1b. the bundle's files in the other order (2026-12-22: listen.js kept window.FolioSegment from load time, and the button did nothing) ================= */
+  {
+    lateSegment = true;
+    const { ctx, page, errors } = await open(browser, base, { width: 1440, height: 900 }, {});
+    await page.click("#bkListen");
+    await page.waitForSelector(".ls-dock", { timeout: 10000 }).catch(() => {});
+    await wait(page, 400);
+    const late = await page.evaluate(() => ({ dock: !!document.querySelector(".ls-dock"), n: __ttsLog.length }));
+    check("the player opens and speaks when segment.js lands after listen.js", late.dock && late.n >= 1 && !errors.length, JSON.stringify({ late, errors }));
+    lateSegment = false;
+    await ctx.close();
+  }
 
   /* ================= 1. desktop ================= */
   console.log("1. The dock, on a desktop");
