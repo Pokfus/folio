@@ -93,7 +93,7 @@ sets the date line's own findings aside (one `P.protected` note counts them) but
 background carries every year on the line (`D.not-in-prose`) and the pins; `precheck.js` fails a draft whose
 patch carries `answerDate`, `undatable` or `timeline` for one of them.
 
-*(Dec 2026: the protection is void for `cnh-201`–`300`, `cnh-301`–`400` and `cnh-401`–`500`, whose rows were taken out of the block: the full audits rewrite every data section, `docs/full-audits/cnh-201-300.md`, `docs/full-audits/cnh-301-400.md` and `docs/full-audits/cnh-401-500.md`.)*
+*(Dec 2026: the protection is void for `cnh-201`–`300`, `cnh-301`–`400`, `cnh-401`–`500` and `cnh-501`–`600`, whose rows were taken out of the block: the full audits rewrite every data section, `docs/full-audits/cnh-201-300.md`, `docs/full-audits/cnh-301-400.md`, `docs/full-audits/cnh-401-500.md` and `docs/full-audits/cnh-501-600.md`.)*
 
 ```protected-cards
 cnh-007 Yellow Emperor        (ruler; the line is empty)
@@ -133,33 +133,6 @@ cnh-186 Qu Yuan               (individual; the person template)
 cnh-189 Jing Ke               (individual; the person template)
 cnh-192 Qin Shi Huang         (ruler; the person template)
 cnh-195 Li Si                 (individual; the person template)
-cnh-504 Hongwu Emperor        (ruler; the person template)
-cnh-510 Yongle Emperor        (ruler; the person template)
-cnh-514 Zheng He              (individual; the person template)
-cnh-516 Hongxi Emperor        (ruler; the person template)
-cnh-527 Matteo Ricci          (individual; the person template)
-cnh-528 Wang Yangming         (individual; the person template)
-cnh-532 Wei Zhongxian         (individual; the person template)
-cnh-533 Li Zicheng            (individual; the person template)
-cnh-534 Chongzhen Emperor     (ruler; person-cards misses it)
-cnh-536 Nurhaci               (ruler; the person template)
-cnh-538 Hong Taiji            (ruler; the person template)
-cnh-540 Dorgon                (individual; the person template)
-cnh-545 Kangxi Emperor        (ruler; the person template)
-cnh-549 Yongzheng Emperor     (ruler; the person template)
-cnh-551 Qianlong Emperor      (ruler; the person template)
-cnh-554 Hong Liangji          (individual; the person template)
-cnh-555 Heshen                (individual; the person template)
-cnh-560 Lin Zexu              (individual; the person template)
-cnh-565 Hong Xiuquan          (individual; the person template)
-cnh-569 Empress Dowager Cixi  (ruler; the person template)
-cnh-575 Sun Yat-sen           (individual; the person template)
-cnh-576 Puyi                  (ruler; the person template)
-cnh-578 Yuan Shikai           (individual; the person template)
-cnh-587 Chen Duxiu            (individual; the person template)
-cnh-588 Hu Shi                (individual; the person template)
-cnh-589 Lu Xun                (individual; the person template)
-cnh-593 Chiang Kai-shek       (individual; the person template)
 cnh-605 Cai Yuanpei           (individual; the person template)
 cnh-608 Mao Zedong            (individual; the person template)
 cnh-615 Zhou Enlai            (individual; the person template)
