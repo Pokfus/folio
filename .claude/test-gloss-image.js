@@ -41,9 +41,9 @@ function check(name, ok, extra) {
 // Close popups through the UI. Yanking the node out of the DOM leaves it in the app's own glossWins
 // list, and the next open then finds a "matching" detached window and does nothing.
 async function closeGloss(page) {
-  while (await page.locator(".gloss-win .gloss-close").count()) {
+  for (let n; (n = await page.locator(".gloss-win .gloss-close").count());) {
     await page.locator(".gloss-win .gloss-close").first().click();
-    await page.waitForTimeout(280);
+    await page.waitForFunction((k) => document.querySelectorAll(".gloss-win .gloss-close").length < k, n, { timeout: 15000 });   // until it is out of the page, as in test-sources.js (2026-12-22)
   }
 }
 /* ---- a glossary popup, and a study card, without the home page's discovery row ----
