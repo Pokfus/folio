@@ -628,7 +628,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Trierarchy | law on handing over gear 410 – 404 BCE; two men to a ship from c. 407 BCE; Periander's law 358/357 or 357 BCE; Demosthenes' law 340 BCE | Attic Inscriptions Online, IG I³ 236a; Gabrielsen 2026; Cecchet 2023 (`gr-491`) |
 | Liturgies | the Anagyrous choregic base after c. 440 BCE; Lysias' speaker's choruses 411/410 BCE; 97 or 118 festival liturgies a year in the 350s BCE | Attic Inscriptions Online, IG I³ 969; Lysias 21; Pritchard 2016 (`gr-492`) |
 | Navy and the thetes | no line: an idea | (`gr-493`) |
-| Periclean building programme; Parthenon | accounts from c. 450 BCE; the Parthenon 447 – 438 BCE, its gables finished 432 BCE; the Propylaea 437 – 432 BCE; the Parthenon blown up 1687 CE, Elgin's removals from 1801 CE, restored 1896 – 1902 and 1923 – 1933 CE | Attic Inscriptions Online; Acropolis Museum; YSMA; St Clair 2022 (`gr-494`, `gr-495`) |
+| Periclean building programme; Parthenon | accounts from c. 450 BCE; the Parthenon 447 – 438 BCE, its sculpture finished 432 BCE; the Propylaea 437 – 432 BCE; a church probably in the 5th century CE, a mosque most likely in 1458 CE; blown up 1687 CE; Elgin's removals from 1801 CE; restored 1896 – 1902 and 1923 – 1933 CE | Attic Inscriptions Online, IG I³ 449; YSMA; Fowden 2019; St Clair 2022 (`gr-494`, `gr-495`) |
 | Phidias | active probably from the 460s BCE; the Parthenos set up 438/437 BCE; the Zeus probably after 438 BCE; no birth or death year is recorded, and his end is told in two ways | Philochorus, fragment 121; Plutarch, *Pericles* 31; Vasić 1968; Holloway (`gr-496`) |
 | Athena Parthenos | set up 438/437 BCE | Philochorus, fragment 121; Attic Inscriptions Online, IG I³ 458 and 460 (`gr-497`) |
 | Parthenon frieze | set in place c. 443 – 438 BCE; Elgin's removal 1802; 14 blocks of the west end taken indoors 1993 | YSMA (`gr-498`) |
@@ -1874,6 +1874,8 @@ gr-489: 500; 480
 gr-490: 526; 525
 gr-491: 407; 358; 357; 340
 gr-492: 411; 410
+gr-494: 450; 447; 432; 437
+gr-495: 447; 432
 gr-496: 438; 437
 gr-497: 438; 437
 gr-498: 443; 438; 1802

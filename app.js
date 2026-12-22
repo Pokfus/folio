@@ -784,6 +784,9 @@
     "gr-472": ["Council"],
     "gr-491": ["Periander"],
     "gr-497": ["Overseer"],
+    "gr-494": ["Overseer"],
+    "gr-495": ["Overseer"],
+    "gr-496": ["Overseer"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
