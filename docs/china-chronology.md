@@ -591,15 +591,6 @@ only; ages, days and months left out), and are not rows of this table.
 
 | event | the collection says | source |
 |---|---|---|
-| koufentian: fixed / restated / abandoned | 624 CE / 737 CE / 780 CE | Chen; Ikeda (`cnh-361`) |
-| zuyongdiao fixed / replaced | 624 CE / 780 CE | `cnh-362` |
-| the mingjing: tiejing added / law added / abolished | 680 CE / 786 CE / 1071 | Wong; Theobald (`cnh-364`) |
-| the Battle of Yinshan | 630 CE | `cnh-365` |
-| the Anxi Protectorate: founded / seat moved / retaken / lost | 640 CE / 658 CE / 692 CE / c. 787 – 791 CE | Stein; Chavannes (`cnh-366`) |
-| Chang'an (Daxing): founded / capital / renamed Xi'an | 582 CE / 583 – 904 CE / 1369 | `cnh-367` |
-| the West Market: planned / abandoned / the dig report | 582 CE / 904 CE / 1961 | `cnh-368` |
-| the sabao tombs of An Jia and Shi Jun | 579 – 580 CE | `cnh-369` |
-| the Sogdian Whirl dancers sent as tribute (Mair) | 718 – 729 CE | `cnh-370` |
 | the Wu Zhou proclaimed / ended | 690 CE / 705 CE | `cnh-372` |
 | the Kaiyuan era | 713 – 741 CE | `cnh-374` |
 | the Battle of Talas | 751 CE | `cnh-376` |
@@ -692,6 +683,19 @@ only; ages, days and months left out), and are not rows of this table.
 | Xuanwu Gate Incident | 626 (4th day of the 6th month, Wude 9); Gaozu abdicates about two months later | Ngo 2024, 16; Luo 2025, 48 (`cnh-358`) |
 | Zhenguan era | 627–649; Eastern Turks destroyed 630; Zhenguan code issued 637 (1st month of Zhenguan 11); Zhenguan zhengyao dated 729 | McMullen 2013, 299, 303; Jiu Tang shu 3 (`cnh-359`) |
 | Tang Code | revision ordered 627; Zhenguan code issued 637 (Old Book) or 639 (Theobald); Yonghui code 651; commentary decreed 652, issued 653; 502 articles in 12 sections | Theobald, Tanglü shuyi; Ho 2015, 146; Jiu Tang shu 50 (`cnh-360`) |
+| Tang land statute | 624, restated 719 and 737; system abandoned 780 | Ikeda 1964, English summary; Theobald juntianzhi (`cnh-361`) |
+| Zuyongdiao rates | 624; replaced 780; in Turfan 640 to 755 | Theobald; Jiu Tang shu 48; Hansen and Rong 2013, 283 (`cnh-362`) |
+| Zhengshitang renamed Secretariat-Chancellery | 723 (Kaiyuan 11), on Zhang Yue's proposal | Tongdian 21; Zizhi tongjian 212 (`cnh-363`) |
+| Hall moved to the Secretariat by Pei Yan | 680s; Tongdian “Yongchun 3, 7th month”, Zizhi tongjian 203 the last month of Hongdao 1 (January 684), Hu Sanxing's note Yongchun 1 (682) | as named (`cnh-363`) |
+| Covered-text test (tiejing) | 680; six right in ten required from 681 | Wong 1979, 28; Tongdian 15 (`cnh-364`) |
+| Mingjing abolished | 1071 | Theobald, mingjing (`cnh-364`) |
+| Battle of Yinshan | 630 (Zhenguan 4, 2nd month); Jieli reached Chang’an in the 3rd month | Zizhi tongjian 193 (`cnh-365`) |
+| Anxi Protectorate | founded 640 near Turpan; at Kucha late 640s to 650 and from 658; to Tibet after 670; retaken 692; envoys 781; Jiu Tang shu fall 787; last news c. 791 CE | Stein 1907, 59–65; Jiu Tang shu 40 (`cnh-366`) |
+| Sui–Tang Chang'an | ordered 582, occupied 583, curfew system, abandoned and dismantled 904, renamed Xi'an 1369 | Xiong 1988, 2, 279–80; Hsueh 2016, 112 (`cnh-367`) |
+| West Market, Chang'an | planned 582, in use until 904; Wang Ya executed there 835 | Xiong 1988, 127, 144–45 (`cnh-368`) |
+| Shi Jun (Wirkak), sabao of Liangzhou | appointed probably 539, died 579, buried 580 CE | Dien 2009, 42–45; Sims-Williams 2021 (`cnh-369`) |
+| An Jia, sabao | died 579 CE | Dien 2009, 44 (`cnh-369`) |
+| Sogdian Whirl dancers at the Tang court | tribute in 718, 719, 727 and 729 CE; tomb painting 745 | Beauchamp 2009, 38–39 (`cnh-370`) |
 
 ## Five Dynasties to the Yuan (the fifth hundred)
 
@@ -2022,4 +2026,14 @@ cnh-357: 630; 649
 cnh-358: 626
 cnh-359: 630; 637; 729
 cnh-360: 627; 651; 653
+cnh-361: 624; 780
+cnh-362: 624; 780
+cnh-363: 723
+cnh-364: 680; 1071
+cnh-365: 630
+cnh-366: 640; 658; 692; 787; 791
+cnh-367: 582; 583; 904; 1369
+cnh-368: 582; 904
+cnh-369: 539; 579
+cnh-370: 745
 ```
