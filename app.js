@@ -685,13 +685,37 @@
     "gr-096": ["Hippopotamus"],
     "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece"],
     "gr-905": ["Ancient_Greece"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia"],
-    "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)"],
+    "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)", "Truth"],
     "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council"], "gr-319": ["Bird"], "gr-350": ["Aeolians"],
     "gr-392": ["Artaphernes_(nephew_of_Darius_I)"], "gr-393": ["Artaphernes_(nephew_of_Darius_I)"], "gr-394": ["Artaphernes_(nephew_of_Darius_I)"],
     "gr-395": ["Artaphernes_(nephew_of_Darius_I)"], "gr-400": ["Artaphernes_(nephew_of_Darius_I)"], "gr-454": ["Artaphernes_(nephew_of_Darius_I)"],
     "gr-436": ["Bronze"], "gr-484": ["Bird"], "gr-487": ["Republic"], "gr-614": ["Bird"], "gr-617": ["Ionians"], "gr-623": ["Truth"], "gr-626": ["Truth"],
     "gr-746": ["Vizier_(Ancient_Egypt)"], "gr-809": ["Hymn"], "gr-853": ["Dog"],
     "gr-993": ["Republic"], "gr-1000": ["Republic"],
+    "gr-114": ["Black-figure_technique"],
+    "gr-106": ["Paris"],
+    "gr-107": ["Great_power"],
+    "gr-108": ["Libya"],
+    "gr-105": ["Heptastadion"],
+    "gr-119": ["First_settlement_of_27_BCE"],
+    "gr-120": ["Cast_iron"],
+    "gr-123": ["Via_Sacra"],
+    "gr-125": ["Black-figure_technique"],
+    "gr-150": ["Jordan"],
+    "gr-152": ["Battle_of_Mycale"],
+    "gr-157": ["Ka_(Egyptian_soul)"],
+    "gr-158": ["Salamis"],
+    "gr-163": ["Hippias_(tyrant)"],
+    "gr-162": ["Common_descent"],
+    "gr-172": ["Pyŏngjin"],
+    "gr-171": ["Gerousia"],
+    "gr-176": ["Ion"],
+    "gr-179": ["Classic_of_Poetry"],
+    "gr-182": ["Palace_of_Nestor"],
+    "gr-134": ["Ion", "Lycurgus"],
+    "gr-188": ["Thrasybulus"],
+    "gr-199": ["Via_Sacra"],
+    "gr-200": ["Battle_of_Mycale"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
@@ -739,6 +763,14 @@
     "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
     "rm-979": ["Romani_people"], "rm-987": ["Romani_people"], "rm-997": ["Hikeshi"], "rm-1000": ["Hispania"],
   };
+  /* …and World History's (2026-12-22, docs/full-audits/wh-101-200.md "Glossary links"): an ordinary word read as another collection's term
+     (bast fibres → the goddess Bastet, rebus → Libu, midway → the battle, grain steamers → Steamship, commoners → Korea's Sangmin) */
+  const GLOSS_OFF_CARD_WH = {
+    "wh-104": ["Battle_of_Midway"], "wh-130": ["Bronze_tripod_cauldron", "Steamship", "Taste"], "wh-136": ["Bastet"], "wh-140": ["Bastet"],
+    "wh-148": ["Sangmin"], "wh-162": ["German_World_War_II_fortresses"], "wh-163": ["Sangmin"], "wh-164": ["Bastet"],
+    "wh-169": ["Rashid", "Emirate"], "wh-173": ["Somatosensory_system"], "wh-174": ["Libu"], "wh-175": ["Libu"], "wh-179": ["Chōnin", "Sawonjeon"], "wh-184": ["Kali", "Sawonjeon"], "wh-185": ["Kali"],
+    "wh-187": ["Overseer"], "wh-188": ["Successor_state"], "wh-198": ["Great_power"], "wh-200": ["Great_power"],
+  };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
      state of New York → the city, a "white house" → White_House, a "council" of a Native nation → Council). */
@@ -754,10 +786,26 @@
     "us-066": ["Augusta"], "us-067": ["Caesars_British_expeditions", "Marquis_de_Lafayette", "Augustus"], "us-069": ["New_York_City"],
     "us-070": ["New_York_City", "Wyoming", "Burlington_(Vermont)"], "us-071": ["New_York_City", "Wyoming"], "us-073": ["Council"], "us-074": ["Council"],
     "us-076": ["European_rabbit"], "us-087": ["New_York_City"], "us-095": ["New_York_City"],
+    "us-102": ["Metacom", "Council"], "us-105": ["Wichita"], "us-108": ["New_Policies_(Song_dynasty)"], "us-112": ["Wichita"],
+    "us-116": ["New_York_City", "Ottawa"], "us-117": ["Pilgrims_(Plymouth_Colony)"], "us-121": ["York"], "us-122": ["Chōnin", "Wooden_wall_oracle"],
+    "us-123": ["Chōnin", "Council"], "us-124": ["York", "Chōnin"], "us-125": ["New_York_City"], "us-126": ["Raleigh"], "us-127": ["Croatan"], "us-128": ["Moon"], "us-129": ["Spoke"], "us-131": ["Council"],
+    "us-132": ["York"], "us-134": ["York"], "us-136": ["Magna_Carta"],
+    "us-138": ["United_Nations_General_Assembly", "United_States_House_of_Representatives", "Landed_gentry_in_China", "Sense", "Council"],
+    "us-139": ["Council"], "us-142": ["Council"], "us-143": ["Plantations_in_the_American_South"], "us-145": ["Salem", "Human_eye"], "us-148": ["Sense", "Human_eye"], "us-149": ["First_settlement_of_27_BCE"],
+    "us-150": ["Salem"], "us-152": ["Commonwealth_of_Nations"], "us-153": ["Providence"], "us-154": ["Trinity_(nuclear_test)", "Baltimore"],
+    "us-155": ["Trinity_(nuclear_test)", "Baltimore"], "us-156": ["Sound"], "us-158": ["Savanna", "Spoke"], "us-159": ["Savanna"],
+    "us-162": ["Austin"], "us-163": ["New_York_City", "York"], "us-165": ["New_York_City", "Jersey", "Council"],
+    "us-166": ["New_York_City", "Dominion", "Council", "United_States_House_of_Representatives", "Chōnin"], "us-169": ["Council"],
+    "us-170": ["New_York_City", "Quebec_City", "Savanna"], "us-172": ["New_York_City", "United_States_Congress"], "us-175": ["New_York_City", "United_States_House_of_Representatives"],
+    "us-176": ["Chōnin"], "us-177": ["Memory"], "us-178": ["Council", "Landed_gentry_in_China"], "us-180": ["Spoke"], "us-182": ["York", "Moravia", "Augusta"],
+    "us-184": ["Nile", "Spoke"], "us-185": ["Savanna", "Coinage"], "us-186": ["Venus_(planet)"], "us-187": ["Council"], "us-189": ["York"],
+    "us-190": ["United_States_Congress", "Starets"], "us-191": ["Madison", "Talent_(measurement)"], "us-192": ["King's_College,_Cambridge"],
+    "us-193": ["Bishop", "Salem"], "us-194": ["Salem"], "us-195": ["Chōnin"], "us-196": ["New_York_City"], "us-197": ["Annapolis", "New_York_City"],
+    "us-198": ["Ottawa"], "us-199": ["Ottawa"], "us-200": ["New_York_City", "Council", "United_States_Congress"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id]);
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id]);
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
