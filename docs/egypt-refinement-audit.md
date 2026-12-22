@@ -136,7 +136,7 @@ cards leaned on what is not open. The rule:
 That thread covers `eg-`: `node .claude/person-cards.js --list` lists 136 Egyptian individuals, 45 of them
 already carrying the person template (checked 2026-11-29). The list is the tool's `individual` and `legendary`
 rows plus every card tagged `ruler` or `person` it does not catch, confirmed against main on 2026-11-29 for the
-first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
+first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) and on 2026-12-22 for the third (30 more; `eg-211`, `226`, `251`, `280`–`284` were individuals until their answers were put back to the plain term) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
 these cards it sets the date line's own findings aside (one `P.protected` note counts them) but still checks
 that the background carries every year on the line (`D.not-in-prose`) and the pins; `precheck.js` fails a
 draft whose patch carries `answerDate`, `undatable` or `timeline` for one of them.
@@ -184,6 +184,36 @@ eg-189 Khnumhotep III         (individual)
 eg-190 Djehutihotep           (individual)
 eg-196 Amenemhat III          (individual)
 eg-199 Sobekneferu            (individual)
+eg-207 Sithathoriunet         (individual)
+eg-215 Ikhernofret            (individual)
+eg-220 Amenemhat IV           (individual)
+eg-222 Neferhotep I           (individual)
+eg-229 Apepi                  (individual)
+eg-230 Salitis                (individual)
+eg-238 Seqenenre Tao          (individual)
+eg-240 Kamose                 (individual)
+eg-246 Ahmose I               (individual)
+eg-248 Ahmose, son of Ebana   (individual)
+eg-253 Ahmose-Nefertari       (individual)
+eg-254 Amenhotep I            (individual)
+eg-255 Thutmose I             (individual)
+eg-257 Thutmose II            (individual)
+eg-258 Hatshepsut             (ruler since December 2026; the line is that audit’s)
+eg-262 Senenmut               (individual)
+eg-265 Thutmose III           (ruler since December 2026; the line is that audit’s)
+eg-269 Djehuty                (individual)
+eg-272 Amenhotep II           (individual)
+eg-273 Thutmose IV            (individual)
+eg-275 Amenhotep III          (individual)
+eg-278 Tiye                   (individual)
+eg-279 Amenhotep, son of Hapu (individual)
+eg-285 Burna-Buriash II       (individual)
+eg-286 Yuya                   (individual)
+eg-287 Amenemhab              (individual)
+eg-289 Puimre                 (individual)
+eg-290 Hapuseneb              (individual)
+eg-292 Menhet, Menwi and Merti(individual)
+eg-296 Akhenaten              (ruler since December 2026; the line is that audit’s)
 ```
 
 - The draft's patch omits `answerDate`, `undatable` and `timeline`; its `pins` and `chronology` are read from
