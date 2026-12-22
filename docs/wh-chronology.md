@@ -538,9 +538,9 @@ Filled batch by batch, from the source each row names.
 | the Tale of Genji: partly written by / read (‘fifty-some’ chapters) / first English version | 1008 / 1020 CE / 1882 | Tyler; McCormick; Henitiuk (`wh-543`) |
 | samurai: levies ended / first warrior government / Korean invasions / Tokugawa period / swords banned / Satsuma | 792 / 1180s / 1592 – 1598 / 1600 – 1868 / 1876 / 1877 CE | Friday; Matsui; Yamada (`wh-544`) |
 | Kamakura shogunate: founded (by whose count) / Jōkyū / Jōei Code / Mongol invasions / ended | 1180, 1185 or 1192 / 1221 / 1232 / 1274, 1281 / 1333 CE | Kamakura Citizen Net; Country Studies; Friday (`wh-545`) |
-| Harsha: reigned / Kanauj assembly | 606 – 647 / 643 CE | Lee (`wh-546`) |
-| Chola dynasty: Rajaraja I / Kadaram raid / Tanjore record | 985 / c. 1025 / 1030 – 1031 CE | Venkayya; Tran and Nguyen (`wh-547`) |
-| Delhi Sultanate: sultanate / Iltutmish / Alauddin Khalji / Timur | 1206 – 1526 / 1211 – 1236 / 1296 – 1316 / 1398 – 1399 CE | Hambly (`wh-548`) |
+| Harsha: reigned / defeated by Pulakeshin II / Kanauj assembly | 606 – 647 / before 635 / 643 CE | Lee; Aihole inscription (`wh-546`) |
+| Chola dynasty: revival / Rajaraja I / Srivijaya raid / last record | c. 850 – 900 / 985 / 1025 / 1279 CE | Krishna Sastri; Venkayya; Kulke; Balasubrahmanyam (`wh-547`) |
+| Delhi Sultanate: sultanate / Alauddin Khalji / Timur sacks Delhi | 1206 – 1526 / 1296 – 1316 / 1398 CE | Hambly; Library of Congress (`wh-548`) |
 | Vijayanagara Empire: founded (traditional) / Talikota | c. 1336 / 1565 CE | Sewell; Piotter (`wh-549`; `wh-550` is `undatable`) |
 | Islam in India: Sind / second Tarain / Delhi independent / Muinuddin Chishti dies | 711 – 713 / 1192 / 1206 / 1236 CE | Lapidus; Haig; Jackson; Nath (`wh-551`) |
 | Indo-Islamic architecture: Delhi mosque begun / Alai Darwaza / Taj Mahal begun | 1190s / 1310 or 1311 / 1632 CE | Agarwal; Fergusson; Kapadia (`wh-552`; `wh-553` is `undatable`) |
@@ -1443,11 +1443,11 @@ wh-542: 794; 858; 1086; 1185
 wh-543: 1008; 1020; 54; 795
 wh-544: 1600; 1868; 1876
 wh-545: 1180; 1185; 1192; 1221; 1232; 1333
-wh-546: 590; 606; 643; 647
-wh-547: 900; 985; 1025; 1250; 1300
-wh-548: 1206; 1296; 1316; 1398; 1399; 1526
+wh-546: 590; 606; 647; 635; 643
+wh-547: 850; 900; 985; 1025; 1279
+wh-548: 1206; 1296; 1316; 1398; 1526
 wh-549: 1336; 1509; 1529; 1565
-wh-550: 200; 1469; 1539
+wh-550: 200; 600; 900; 1469; 1539
 wh-551: 711; 713; 1192; 1206; 1236
 wh-552: 1190; 1310; 1311; 1632; 72.5
 wh-553: 826; 1400
