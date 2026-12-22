@@ -465,10 +465,10 @@ Filled batch by batch, from the source each row names.
 | Early Muslim conquests: counted / Yarmuk / Egypt / last Sasanian king killed | 632 – 711 CE / 636 CE / 639 – 642 CE / 651 CE | Cory; Rouighi; Bruning; Rezakhani (`wh-463`) |
 | Sunni–Shia split: succession / Ali caliph / Karbala | 632 CE / 656 – 661 CE / 680 CE | Amir-Moezzi; Cory; Ayoub (`wh-464`) |
 | Umayyad Caliphate / Abd al-Malik / coin reform | 661 – 750 CE (one book counts from 644) / 685 – 705 CE / 696 – 697 CE | Marsham 2022; Omar; Zając 2025 (`wh-465`) |
-| Damascus: first named / Roman / Umayyad capital / Great Mosque | c. 1500 – 1400 BCE / 64 BCE / 661 – 750 CE / 706 – 715 CE (705 is al-Walid's accession) | Lendering; Hitti; Le Strange; Fiorentino et al. 2021 (`wh-466`) |
+| Damascus: first named / Roman / Umayyad capital / Great Mosque | c. 1500 – 1400 BCE / 64 BCE / 661 – 750 CE (the last caliph, from 744, lived at Harran) / 706 – 715 CE (705 is al-Walid's accession) | Lendering; Hitti; Le Strange; Fiorentino et al. 2021 (`wh-466`) |
 | Battle of Tours | October 732 CE (25 October best supported, 10 October also given; one source 733) | Watson; Brill; Palmer (`wh-467`) |
 | al-Andalus: conquest / emirate / caliphate / Granada falls | 711 / 756 / 929 – 1031 CE / 2 January 1492 | Al-Tamimi (Chronicle of 754); Calvo Capilla; Oteo-Garcia et al. 2025; Drayson (`wh-468`) |
-| Abbasid Caliphate / Samarra the seat / Cairo line | 750 – 1258 CE / 836 – 892 CE / 1261 – 1517 | Marín-Guzmán; Brown; Berriah (`wh-469`) |
+| Abbasid Caliphate / Samarra the seat / Cairo line | 750 – 1258 CE / 836 – 892 CE / 1261 – 1517 (Seljuk hold over the caliphs ended in 1157) | Marín-Guzmán; Brown; Berriah (`wh-469`) |
 | Baghdad: founded / Mongol sack / Ottoman capture | 762 CE / 1258 CE / 1534 CE | Le Strange; Petersen; Neggaz (`wh-470`; `wh-461` and `wh-466` are `undatable`) |
 | Islamic Golden Age: usual span | c. 750 – 1258 CE (a modern label; some use it for the 8th to 11th centuries only) | Qidwai; Brentjes 2022 (`wh-472`; `wh-471` is `undatable`) |
 | al-Khwarizmi lived / at Baghdad under al-Maʾmūn | c. 780 – 850 CE (both estimates) / 813 – 833 CE | Toomer; MacTutor (`wh-473`) |
