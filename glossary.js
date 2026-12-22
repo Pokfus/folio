@@ -21063,7 +21063,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Presidency_of_Thomas_Jefferson": "1801–1809",
 "Lewis_and_Clark_Expedition": "1804–1806",
 "Sacagawea": "c. 1788–1812",
-"Barbary_Wars": "1801–1816",
+"Barbary_Wars": "1801–1815",
 "Aaron_Burr": "1756–1836",
 "Burr_conspiracy": "1805–1807",
 "Embargo_Act_of_1807": "1807–1809",
@@ -24423,7 +24423,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Athenian_party_strife_after_Solon": "Archonship vacant 590/589 BCE<br>Peisistratus tyrant 561/560 BCE",
 "Peisistratus'_three_bids_for_power": "First bid 561/560 BCE<br>Pallene 546/545 BCE",
 "Peisistratid_Athens": "Under tyrants c. 560 – 510 BCE",
-"Hippias_(tyrant)": "Tyrant 528/527 – 510 BCE<br>At Marathon 490 BCE"
+"Hippias_(tyrant)": "Tyrant 528/527 – 510 BCE<br>At Marathon 490 BCE",
+"Strict_constructionism": "1791 onwards"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
