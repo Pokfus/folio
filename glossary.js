@@ -16540,7 +16540,8 @@ window.GLOSSARY = {
 "Indian_Appropriations_Act_of_1871": "",
 "Egyptian_sun_temple": "",
 "Tombs_of_the_Nobles_(Luxor)": "",
-"Deir_el-Medina_ostraca": ""
+"Deir_el-Medina_ostraca": "",
+"Royal_tombs_of_Tanis": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -21665,7 +21666,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Seti_I": "c. 1294–1279 BCE",
 "Temple_of_Seti_I_(Abydos)": "c. 1294–1279 BCE",
 "Thebes,_Egypt": "c. 2100 BCE – 30 BCE",
-"Temple_of_Khonsu": "c. 1184 – 1069 BCE",
+"Temple_of_Khonsu": "c. 1184–1069 BCE",
 "Precinct_of_Amun-Re": "c. 2112 BCE – 30 BCE",
 "Great_Hypostyle_Hall": "c. 1294 – 1213 BCE",
 "Lateran_Obelisk": "c. 1400 – 1390 BCE",
@@ -24500,7 +24501,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Rehoboam": "late 10th century BCE",
 "Bubastite_Portal": "c. 945–924 BCE, with later carvings",
 "Tefnakht": "later 8th century BCE",
-"Shepenupet_I": "8th century BCE"
+"Shepenupet_I": "8th century BCE",
+"Pinedjem_I": "11th century BCE",
+"Psusennes_I": "c. 1039–991 BCE",
+"Royal_tombs_of_Tanis": "c. 1039–773 BCE",
+"Silver_coffin_of_Psusennes_I": "c. 991 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35915,7 +35920,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Harem_conspiracy": ["Harem plot against Ramesses III"],
 "Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"],
 "Tombs_of_the_Nobles_(Luxor)": ["Tombs of the Nobles","Theban Tombs","Valley of the Nobles","Private tombs of Thebes"],
-"Deir_el-Medina_ostraca": ["Ostraca of Deir el-Medina","Deir el-Medineh ostraca"]
+"Deir_el-Medina_ostraca": ["Ostraca of Deir el-Medina","Deir el-Medineh ostraca"],
+"Royal_tombs_of_Tanis": ["Tanis royal necropolis","royal necropolis of Tanis","Tanis royal tombs"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52817,7 +52823,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Indian_Appropriations_Act_of_1871": ["event","history","north america","law"],
 "Egyptian_sun_temple": ["architecture","history","religion","egypt","old kingdom"],
 "Tombs_of_the_Nobles_(Luxor)": ["place","history","art","egypt","thebes","new kingdom"],
-"Deir_el-Medina_ostraca": ["text","history","society","egypt","deir el-medina","new kingdom"]
+"Deir_el-Medina_ostraca": ["text","history","society","egypt","deir el-medina","new kingdom"],
+"Royal_tombs_of_Tanis": ["place","history","egypt","tanis","archaeology"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -81064,11 +81064,12 @@
    "status": "ok"
   },
   "eg-448": {
-   "answer": "Amenemope",
-   "title": "Amenemope (pharaoh)",
-   "url": "https://en.wikipedia.org/wiki/Amenemope_(pharaoh)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "royal tombs of Tanis",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-449": {
    "answer": "silver coffin of Psusennes I",
