@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e72dbc4fd224840a","counts":{"terms":1819,"points":1583,"countries":236,"windows":2926,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"76f65bf19fb07427","counts":{"terms":1819,"points":1583,"countries":236,"windows":2928,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3913,6 +3913,8 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"e72dbc4fd224840a","counts":
 "Qift":[32.817,26,"site",0,0,0],
 "Qiman_al-Arus":[31.168,29.301,"coord",0,0,0],
 "Qin_(state)":[108.858,34.414,"coord",0,0,0],
+"Qin_long_walls":[110.06,41.03,"coord",0,0,0],
+"Qin_road_system":[108.713,34.348,"coord",0,0,0],
 "Qing_dynasty":[103.203,40.45,"polity","pol:qing",1794,1.26,73.38,18.222,141.525,56.182],
 "Qinghai":[96.238,35.265,"admin1","adm1:chn:cn-qh",0,6.18,89.435,31.535,103.04,39.324],
 "Qinghai_Lake":[100.133,37,"coord",0,0,0],
