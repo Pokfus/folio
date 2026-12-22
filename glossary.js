@@ -27578,7 +27578,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_Tangdao": ["Battle of T'ang-tao","Tangdao"],
 "Fire_lance": ["fire lances","huoqiang","huo-ch'iang","flying fire lance"],
 "Battle_of_Xiangyang": ["Siege of Xiangyang","Hsiang-yang","Siang-yang"],
-"Battle_of_Yamen": ["Battle of Yashan","Battle of Mount Ya","Yai-shan"],
+"Battle_of_Yamen": ["Battle of Yashan","Battle of Mount Ya","Yai-shan","Battle of Yaishan"],
 "Western_Xia": ["Xixia","Hsi Hsia","Si-hia","Great Xia"],
 "Tangut_people": ["Tanguts","Dangxiang","Tang-hsiang","Minyak"],
 "Emperor_Jingzong_of_Western_Xia": ["Li Yuanhao","Weiming Yuanhao","Jingzong of Western Xia","Li Yüan-hao"],

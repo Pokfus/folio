@@ -783,21 +783,26 @@ rulers' reigns included, rests on a page that was opened, and exact days stay of
 | the Mengliang lu's preface | mid-autumn of a jiaxu year: probably 1274, 1334 also suggested | Duan 2014, 18–19 (`cnh-458`) |
 | Zhu Xi: born / White Deer Grotto / commentaries settled / died | 18 October 1130 / from 1179 / by 1189 / 23 April 1200 (days printed by Wittenborn) | Wittenborn 1979, 10–12; Liu 2014, 279–80 (`cnh-459`) |
 | Neo-Confucianism: the ban / the temple / the examinations | c. 1196 – 1202 / 1241 / 1313 – 1905 | De Weerdt 2020; Dai 2012; Berthrong (`cnh-460`) |
-| the Battle of Tangdao | 1161 | `cnh-461` |
-| the fire lance first recorded / used by the Jurchen Jin | 1132 / 1232 – 1233 | Andrade; the *Jinshi* (`cnh-462`) |
-| the siege of Xiangyang | 1268 – 1273 | the *Yuanshi*; Yule (`cnh-463`) |
-| the Battle of Yamen | 1279 | `cnh-464` |
-| the Western Xia founded / conquered | 1038 / 1227 | `cnh-465` |
-| the Tangut script (dated / also dated) / the Juyong inscription | 1036 / 1037 / 1345 | `cnh-468` |
-| the Tangut canon translated / printed | 1038 – 1090 / 1293 – 1302 | Theobald (`cnh-469`) |
-| the Battle of Haoshuichuan | 1041 | `cnh-470` |
-| Khara-Khoto taken / the last dated text / excavated | 1226 / 1366 / 1908 – 1914 | `cnh-471` |
-| the Mongol conquest of the Western Xia / the capital besieged / the last campaign | 1205 – 1227 / 1209 / 1226 – 1227 | `cnh-472` |
-| the Jurchen Jin (the *Jinshi* / Qiu Jingjia) | 1115 – 1234 / 1117 – 1234 | `cnh-473` |
-| the Battle of Hubudagang | 1115 | `cnh-476` |
-| Da Qi founded / abolished | 1130 / 1137 | `cnh-477` |
-| the meng'an mouke introduced / ended | 1114 / 1234 | Cordier (`cnh-478`) |
-| the Jurchen large script / the small script | 1119 / 1138 | the *Jinshi* (`cnh-479`) |
+| the Battle of Tangdao | November 1161 (16 November by conversion of the Song shi 32) | Miller 2020, 122–23; the Song shi 370 (`cnh-461`) |
+| the fire lance first recorded / used by the Jurchen Jin / the oldest securely dated gun | 1132 (De'an) / 1233 / 1298 | Andrade 2022; the Jin shi 116 (`cnh-462`) |
+| the siege of Xiangyang / Fancheng fell / Xiangyang surrendered | 1268 – 1273 / January 1273 / March 1273 | Kaziev 2024, 324–26; Rhode 2020 (`cnh-463`) |
+| the Battle of Yamen | March 1279, off Yashan (often printed Yaishan); 19 March in the Song shi, 20 March in the Yuan shi | Wright 2015, 73–75 (`cnh-464`) |
+| the Western Xia founded / peace with the Song / conquered | 1038 / 1044 / 1227 | Shi 2021; Smith 2025 (`cnh-465`) |
+| the Tanguts join the Tang / Tuoba Sigong rewarded / the last dated writing | c. 630 CE / 883 CE / 1502 | Shi 2021, 13–16; Ma 2027 (`cnh-466`) |
+| Li Yuanhao: born / in power / emperor / murdered | 1003 / 1032 / 1038 / 1048 (his son or his brother-in-law: accounts differ) | Smith 2025; Theobald (`cnh-467`) |
+| the Tangut script / the Pearl in the Palm / the last dated use | 1036 (not 1037) / 1190 / 1502 | Arakawa 2023, 64; Dmitriev 2026 (`cnh-468`) |
+| the Tangut canon translated / its blocks carved | 1038 – 1090 / 1293 – 1302, at Hangzhou | Xie 2025; Hua 2016, 171–82 (`cnh-469`) |
+| the Battle of Haoshuichuan | spring 1041 (the second Chinese month: March, not February) | Tsang 1997, 225–33 (`cnh-470`) |
+| Khara-Khoto taken / the Yuan circuit seat / Kozlov's digs | 1226 / 1286 / 1908 – 1909 (Stein came in 1914); its end is put in 1374 by one account | Kovalev and Erdenebaatar 2021, 48; Zorin and Sizova 2019 (`cnh-471`) |
+| the Mongol conquest of the Western Xia / the capital besieged | 1205 – 1227 / 1209 and 1227; the sources differ on whether Genghis Khan (d. August 1227) died before the surrender | Drobyshev 2021; Shi 2021 (`cnh-472`) |
+| the Jurchen Jin / Zhongdu / Kaifeng / Caizhou | 1115 – 1234 by the usual date, 1117 by one study / 1153 / 1214 / early 1234 | Schneider 2011; Qiu 2023 (`cnh-473`) |
+| the Jurchen renamed Manchu | 1635 | Sun 2017 (`cnh-474`) |
+| Wanyan Aguda: born / rebelled / reigned | 1068 / 1114 / 1115 – 1123 | Garcia 2012; the Jin shi 2 (`cnh-475`) |
+| the Battle of Hubudagang | late 1115 (30 December by conversion); one study holds that the armies never met | Garcia 2012, 235–39 (`cnh-476`) |
+| Da Qi founded / moved to Kaifeng / abolished | 1130 / 1132 / 1137 | Wang 2000; the Jin shi 77 (`cnh-477`) |
+| the meng'an mouke: sizes fixed / the count of 202 and 1,878 | 1114 / the 1180s | the Jin shi 44 (`cnh-478`) |
+| the Jurchen large script / the small script / the last monument | 1119 / 1138 / 1413 | West 2023; Zaytsev and West 2025 (`cnh-479`) |
+| Emperor Shizong of Jin: born / reigned / peace / the examination / the dress ban | 1123 / 1161 – 1189 / 1165 / 1173 / 1188 | Schneider 2011, 382–95 (`cnh-480`) |
 | the Battle of Yehuling | 1211 | the *Jinshi* (`cnh-481`) |
 | the siege of Caizhou / its fall | 1233 – 1234 / 1234 | `cnh-482` |
 | the Yuan proclaimed / the conquest ended / driven north | 1271 / 1279 / 1368 | `cnh-483` |
@@ -2067,4 +2072,24 @@ cnh-456: 1111; 1117; 1127
 cnh-458: 1274
 cnh-459: 1130; 1179; 1189; 1200
 cnh-460: 1196; 1202; 1241; 1313
+cnh-461: 1161
+cnh-462: 1132; 1233; 1298
+cnh-463: 1268; 1273; 1274
+cnh-464: 1279
+cnh-465: 1038; 1227
+cnh-466: 630; 883; 1038; 1227
+cnh-467: 1003; 1032; 1038; 1048
+cnh-468: 1036; 1190; 1502
+cnh-469: 1038; 1090; 1302
+cnh-470: 1041; 1044
+cnh-471: 1226; 1286; 1908; 1909
+cnh-472: 1205; 1209; 1227; 1234
+cnh-473: 1115; 1153; 1214; 1234
+cnh-474: 1115; 1635
+cnh-475: 1068; 1114; 1115; 1123
+cnh-476: 1115; 1116
+cnh-477: 1130; 1132; 1137
+cnh-478: 202; 300; 1114
+cnh-479: 1119; 1138; 1413
+cnh-480: 1123; 1161; 1165; 1173; 1189
 ```
