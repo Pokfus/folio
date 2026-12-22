@@ -292,56 +292,85 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Lelantine War | proposed dates c. 750 – 550 BCE; one reconstruction c. 710 – 650 BCE; outcome unknown, and doubted altogether by some; only one building at Lefkandi is known to have burned; West Gate graves at Eretria c. 710 – 680 BCE; Chalcis beaten by Athens 506 BCE; Eretria sacked 490 BCE | Domínguez's review of Parker; Lloyd 2014; Knodell 2021; Bershadsky (`gr-197`, `gr-198`) |
 | Archaic Miletus | Ionians settle c. 1050 BCE (as `gr-152`); leading city of Ionia by 700 BCE; revolt 499 BCE, sacked 494 BCE | Smith's review of Gorman; Badian, *Encyclopaedia Iranica* (`gr-199`) |
 | Ionia | settled c. 1000 BCE; Cyrus defeats Lydia probably 547 BCE; revolt 499 – 493 BCE; the league's date is open | Badian and Dandamayev, *Encyclopaedia Iranica*; Mac Sweeney 2017 (`gr-200`) |
-| Panionion | the League perhaps founded c. 600 BCE, if the site near Melia is right | Demetriou's review (`gr-201`) |
-| Artemision at Ephesus | archaic temple c. 560 – 550 BCE; burnt 356 BCE; Goths 262 CE; found 1870 | Townsend's and Naerebout's reviews; Wendt (`gr-202`) |
-| Greek colonisation | began in the 8th century BCE; Corcyra 733 BCE; most Black Sea cities in the 7th – 6th centuries BCE | Hodos's review; Thucydides 6.3–4; Baebler's review (`gr-203`, `gr-218`) |
-| Cyrene | founded c. 630 BCE; Demonax c. 550 BCE; Jewish revolt 116 – 117 CE | Larson's review of Brock and Hodkinson; Barron's review of Capponi (`gr-206`, `gr-207`) |
-| Syracuse | founded c. 733 BCE by tradition, c. 680 – 675 BCE on one low dating; taken by Rome 212 BCE | Evans's review; Muccioli's review of Evans (`gr-208`) |
-| Megara Hyblaea | founded c. 728 BCE; taken by Gelon 483 or 482 BCE | Tréziny 2016; Smith's review of De Angelis (`gr-209`) |
-| Gela and Acragas | Gela 688 BCE; Acragas taken 406 BCE; Gela destroyed 405 BCE | Evans's review; McConnell's review (`gr-210`) |
-| Selinus | Diodorus 651 – 650 BCE, Thucydides 628 – 627 BCE; temples c. 600 – 460 BCE; sacked 409 BCE | Smith's and Barletta's reviews; Diodorus 13.57 (`gr-211`) |
-| Sybaris; Croton | Sybaris c. 720 BCE and Croton c. 709 or 703 BCE (the translators' notes to Strabo, after Eusebius); Sybaris taken 510 BCE; Thurii 444 – 443 BCE; Croton's Olympic century 588 – 488 BCE | Strabo 6.1.12–13 (Hamilton and Falconer); Nielsen's review of Mann (`gr-212`, `gr-213`) |
-| Taras | founded in the 8th century BCE; beaten by the Iapygians 473 BCE; war with Rome 282 – 281 BCE; lost its freedom 209 BCE | Larson's review; Diodorus 11.52; Strabo 6.3.4 (`gr-214`) |
-| Cumae | founded no later than c. 730 – 720 BCE, perhaps c. 750 BCE; Etruscans routed 524 BCE; Hieron's sea victory 474 BCE; Campanians 421 BCE | Evans's review; Dionysius of Halicarnassus 7.3–7; Diodorus 11.51 (`gr-215`, `gr-223`) |
-| Massalia | founded c. 600 BCE; sided with Pompey 49 BCE | Davidson's review; Krotscheck (`gr-216`) |
-| Emporion | settled c. 575 – 550 BCE; Roman landing 218 BCE | Miró and Santos (`gr-217`) |
-| Berezan | 647 BCE in Eusebius; c. 625 – 600 BCE by its finds | Baebler's review of Solovyov (`gr-218`) |
-| Byzantium | founded from Megara in the 7th century BCE; left Athens 411 BCE; war with Rhodes 220 BCE; Constantine's new bounds 11 May 330 CE | Kimball's review of Russell; Polybius 4.38; Feeney's review (`gr-219`) |
-| Olbia | founded in the second quarter of the 6th century BCE; sacked by the Getae in the mid-1st century BCE (prose only) | Rusjaeva (`gr-220`) |
-| Naucratis | occupied from c. 615 – 610 BCE; Amasis 570 – 526 BCE | Bozkuş 2023 (`gr-221`) |
-| Greek mercenaries in Egypt | Psammetichus I 664 – 610 BCE; Abu Simbel 593 – 592 BCE | Nadig's review; Struffolino (`gr-222`) |
-| Coinage | invented c. 660 – 630 BCE; Athens minting c. 525 – 500 BCE; the Ephesus deposit c. 640 – 620 BCE | Meadows 2021; Monson's review of van Wees (`gr-224`, `gr-225`) |
-| Olympic Games and truce | first games 776 BCE by tradition; Hippias's list c. 400 BCE; Sparta barred 420 BCE; still held 385 CE; ended c. 408 – 450 CE, not 393 | Brunet's review of Christesen; Thucydides 5.49–50; Kennell's review of Remijsen (`gr-229`, `gr-230`) |
-| Olympic events added | by festival, after Pausanias 5.8: double race 14th, long race 15th, pentathlon and wrestling 18th, boxing 23rd, four-horse chariot 25th, pankration and horse race 33rd, boys' running and wrestling 37th, race in armour 65th, two-horse chariot 93rd | Pausanias 5.8; the years (724 … 408 BCE) are counted from the traditional 776 BCE, and the table says so (`gr-229`, its table) |
-| Pythian games | founded 586 or 582 BCE | Childs's review (`gr-228`) |
-| Sparta | state formed in the 8th century BCE; led the Peloponnesian League by c. 500 BCE; empire 404 – 371 BCE; Messenia freed 370 – 369 BCE; independence ended 192 BCE; taken by Alaric 396 CE | Larson's review; Smith's review of Matyszak; Humble's review (`gr-231`) |
+| Panionion | founding of the Ionian League unknown: late 8th or early 7th century BCE (Vujčić), c. 600 BCE only if Çatallar Tepe is the site (rejected by Ateşlier and Erön 2022); meetings c. 550 – 494 BCE; council before Lade 494 BCE; festival at least to the mid-3rd century CE | Nudell 2023, 211–18; Vujčić 2009; Demetriou's review (`gr-201`) |
+| Artemision at Ephesus | first ringed temple 7th century BCE (second quarter; once dated to the 8th century BCE); marble (‘Croesus’) temple begun c. 580 – 570 BCE, before Croesus’s reign (c. 560 – 547 BCE), and perhaps 120 years in building; burned 356 BCE; Goths 262 CE; found on the last day of 1869 CE | Kerschner 2022; Leloux 2018; Ohnesorg 2007; Nudell 2023; Wendt’s and Naerebout’s reviews (`gr-202`) |
+| Greek colonisation | mostly 8th – 6th century BCE; Pithekoussai first in the west, 8th century BCE; Corcyra 733 BCE; most Black Sea cities 7th – 6th century BCE | Knight 2019; Momrak 2007; Petropoulos’s and Baebler’s reviews; Scheidel 2003 for population (`gr-203`, `gr-218`) |
+| Apoikia | word first attested late 6th century BCE; Brea decree c. 440 – 432 BCE (uncertain); Kamarina founded 598 BCE, destroyed by Syracuse 553/552 BCE | Knight 2019; Attic Inscriptions Online, IG I³ 46; Morakis 2024 (`gr-204`) |
+| Oikist | Archias, Syracuse c. 733 BCE; Battus, Cyrene c. 630 BCE (as `gr-206` – `gr-208`) | Mele 2007; Momrak 2007 (`gr-205`) |
+| Battus | founded Cyrene c. 630 BCE; reigned 40 years by Herodotus 4.159 (conventionally c. 631 – 599 BCE) | the sources of `gr-207` |
+| Cyrene | founded c. 630 BCE (sources vary 632 – 630; Austin: last third of the 7th century BCE); king murdered and Demonax c. 550 BCE; monarchy ends c. 440 BCE; left to Rome 96 BCE; Jewish revolt 115 – 117 CE | the sources of `gr-206` |
+| Syracuse | founded c. 733 BCE by tradition (680 – 675 BCE on one criticised low dating); Gelon tyrant 485 BCE; democracy 466 – 406/405 BCE; sieges 414 – 413, 396, 310 – 307 BCE; taken by Rome 212 BCE | the sources of `gr-208` |
+| Megara Hyblaea | founded c. 728 BCE (729/8 in Morakis 2024); planned by c. 700 BCE; taken by Gelon 483 or 482 BCE; by Marcellus 213 BCE; pottery gap only c. 480 – 460 BCE | the sources of `gr-209` |
+| Gela and Acragas | Gela 688 BCE; Acragas c. 580 BCE (582 – 580); Acragas sacked 406 BCE; Gela destroyed 405 BCE | the sources of `gr-210` |
+| Selinus | founded 651/650 BCE by Diodorus’s figures, 628/627 BCE by Thucydides’s; great temples from the late 7th century to 460 BCE; destroyed by Carthage 409 BCE; abandoned c. 250 BCE | Harms et al. 2025; Smith’s and Barletta’s reviews (`gr-211`) |
+| Croton | founded late in the 8th century BCE (c. 709 or 703 BCE only in a translators’ note to Strabo); Olympic century 588 – 488 BCE; Sybaris destroyed c. 510 BCE; Pythagoreans attacked c. 510 and c. 450 BCE; sacked by Dionysius I 379 BCE | Institute of Classical Archaeology; Nielsen’s review; Huffman, SEP (`gr-213`) |
+| Sybaris | founded c. 720 BCE; destroyed c. 510 BCE; Thurii 444 – 443 BCE; Copia 194 BCE | Colburn 1976; Evans’s review; Diodorus 12.9 (`gr-212`) |
+| Taras | founded 706 BCE by tradition (Eusebius), doubted by one scholar; Iapygian defeat and democracy 473 BCE; at its height 380 – 350 BCE; accepted Roman rule 272 BCE; retaken by Rome 209 BCE | Fornis and Jara 2021; Huffman, SEP “Archytas”; Lendering, Livius (`gr-214`) |
+| Cumae | founded c. 750 – 740 BCE on recent finds (older estimate no later than 730 – 720 BCE); Etruscans beaten 524 and 474 BCE; Campanians 421 BCE | D’Acunto 2020 and 2024; Evans’s review; Dionysius 7.3–8; Diodorus 11.51 (`gr-215`) |
+| Massalia | founded c. 600 BCE from Phocaea; own wine jars from c. 525 BCE; its wine led in southern Gaul until the 2nd century BCE; sided with Pompey and fell to Caesar 49 BCE | Davidson's review; McGovern et al. 2013; Rice 2023; Caesar, <i>Civil War</i> 2.22 (`gr-216`) |
+| Emporion | settled c. 575 – 550 BCE by Phocaeans, probably from Massalia; lead letter late 6th or early 5th century BCE; Pegasus drachmas 3rd century BCE; Roman landing 218 BCE | Miró and Santos 2014; Montes-Landa et al. 2020; Principal and Padrós Gómez 2022 (`gr-217`) |
+| Berezan | 647 BCE in Eusebius; c. 625 – 600 BCE by its finds. Black Sea colonisation mostly 7th – 6th centuries BCE; Black Sea grain at Athens in quantity only from the end of the 5th century BCE | Baebler's reviews; Braund 2007 (`gr-218`) |
+| Byzantium | founded c. 660 BCE, mainly from Megara; left Athens 411 BCE; war with Rhodes 220 BCE; Constantine's new bounds 11 May 330 CE | Gabrielsen 2007, 287; Polybius 4.47; Feeney's review (`gr-219`) |
+| Olbia | founded c. 620 – 580 BCE (older view: second quarter of the 6th century BCE); rampart end of the 6th or beginning of the 5th century BCE; sole centre of its area by the mid-5th century BCE; sacked by the Getae mid-1st century BCE | Fornasier, Buiskykh and Kuzmishchev 2022, 88; Rusjaeva 2003; Baebler; Krapivina 2005 (`gr-220`) |
+| Naucratis | earliest pottery c. 615 – 610 BCE (usual dating); Amasis 570 – 526 BCE, who reorganised rather than founded it | Chaniotis 1997; Pfeiffer 2013 (`gr-221`) |
+| Greek mercenaries in Egypt | Psammetichus I 664 – 610 BCE; Nubian campaign 593 – 592 BCE; Amasis overthrows Apries 570 BCE; Persian conquest 526 BCE (525 on the older dating) | Pfeiffer 2013; Struffolino 2018; Luraghi 2026 (`gr-222`) |
+| Magna Graecia | Pithekoussai mid-8th century BCE; Thurii 444 – 443 BCE; Tarentum defeated by Rome 272 BCE; Greek still used at Naples, Velia and Rhegium in the 2nd century CE | Evans 2005; Fronda 2003; Owens 1995 (`gr-223`) |
+| Lydian electrum coinage | first struck c. 660 – 630 BCE; lion heads under the Ephesus shrine of c. 640 – 620 BCE; replaced by Croesus mid-6th century BCE | Meadows 2021; Rutter 2021; Kroll 2010 (`gr-225`) |
+| Coinage | begins c. 660 – 630 BCE; Croesus’s gold and silver mid-6th century BCE; Athens’s first silver coins c. 540 – 500 BCE | Meadows 2021; Kroll 2010; Davis et al. 2025 (`gr-224`) |
+| Olympic truce | origin legendary (Iphitus and Lycurgus); Sparta barred 420 BCE; battle at Olympia 364 BCE; modern revival 1993 – 1994 CE | Nielsen 2014, 137; Thucydides 5.49–50; Xenophon, Hellenica 7.4.28–29; Chernykh 2025 (`gr-230`) |
+| Olympic Games | first games 776 BCE, by tradition; victor list compiled c. 400 BCE; last recorded 385 CE; end placed by Remijsen under Theodosius II, 408 – 450 CE, not in 393 CE | Papakonstantinou, BMCR 2000.06.24; Brunet, BMCR 2009.04.67; Kennell, BMCR 2016.04.11 (`gr-229`) |
+| Panhellenic games | Olympia 776 BCE, Isthmia 582 BCE, Nemea 573 BCE, all by tradition; Delphi 586 or 582 BCE | Haberstroh 2022, 45 and 60; Childs, BMCR 2004.02.26 (`gr-228`) |
+| Sparta | settled c. 950 BCE after a gap in occupation; little certain before the 7th century BCE; Thermopylae 480 BCE; earthquake and helot revolt 464 BCE; empire 404 – 371 BCE; Laconia invaded and Messenia freed 370 – 369 BCE; independence lost 192 BCE; taken by Alaric 396 CE | Beck 2026; Madsen; Smith; Pagkalos (`gr-231`) |
+| Laconia | thinly peopled in the 8th century BCE; 87 survey sites in the 6th century BCE; coastal towns lost 195 BCE; the name late Roman or medieval | Madsen; Hodkinson 2003; Kennell 2003; Cartledge 1975 (`gr-232`) |
 | Messenia | conquered in the 8th – 7th centuries BCE; freed 370 – 369 BCE | Lafond's and Roy's reviews of Luraghi (`gr-233`, `gr-235`, `gr-239`, `gr-240`) |
-| First and Second Messenian Wars | traditionally 743 – 724 and 685 – 668 BCE (Pausanias, by the Loeb notes); lowered to c. 690 – 670 and c. 640 – 600 BCE on one reconstruction | Pausanias 4.5, 4.13, 4.15, 4.23; van Wees's review of Meier (`gr-236`, `gr-237`) |
-| Tyrtaeus | prime 640 – 637 BCE (the Suda's 35th Olympiad) | Edmonds, *Elegy and Iambus* (`gr-238`) |
-| Perioikic towns | defected 370 – 369 BCE; freed from Sparta c. 195 BCE | Hawkins; Shipley's review (`gr-240`) |
-| Great earthquake; Kinadon | 464 BCE; 399 BCE | Doran's review of Thommen; Xenophon, *Hellenica* 3.3 (`gr-241`) |
-| Krypteia | first named in the 4th century BCE; a unit at Sellasia c. 222 BCE | Newman 2021 (`gr-242`) |
+| Helots | Messenia conquered probably from the early 7th century BCE; great revolt 464 BCE; Messenia freed 370 – 369 BCE; Laconian helots until about Roman rule | van Wees 2003, 34–36; Cartledge 2003; Kennell 2003 (`gr-239`) |
+| Messenian Wars | conquest in the 8th – 7th centuries BCE; Pausanias ends the wars in 724 and 668 BCE; modern: first conquest early 7th century BCE, end c. 600 BCE; revolt of the 460s BCE; freed 370 – 369 BCE | Lafond; van Wees 2003; Pausanias 4.13, 4.23; Roy (`gr-235`) |
+| Lacedaemon | a ‘Lacedaemonian’ on Bronze Age Linear B tablets from Thebes; Sphacteria 425 BCE; Messenia lost 370 – 369 BCE | Beck 2026; Hawkins 2011; Roy (`gr-233`) |
+| Herakleidai of Sparta | sung of by Tyrtaeus in the 7th century BCE; the claim used for Messenia in the 360s BCE and before the Roman Senate in 25 CE; pin to delete: “c. 700 BCE”, an earliest limit | Luraghi 2003, 2014; Hall 2003 (`gr-234`) |
+| Second Messenian War | 685 – 668 BCE by tradition (Pausanias); second half of the 7th century BCE from Tyrtaeus’s date; ended c. 600 BCE on one ancient view | Pausanias 4.15, 4.23; Cartledge 1975, 242–43; van Wees 2003, 35 (`gr-237`) |
+| First Messenian War | 743 – 724 BCE by tradition (Pausanias); probably early 7th century BCE on a modern view | Pausanias 4.5, 4.13; van Wees 2003, 34 (`gr-236`) |
+| Tyrtaeus | probably mid-7th century BCE or soon afterwards; 640 – 637 BCE is the Suda’s date | Luraghi 2003, 110; Cooley 2023, 29–30 (`gr-238`) |
+| Perioikoi | 5,000 hoplites at Plataea 479 BCE; some towns defected 370 – 369 BCE; most coastal towns lost 195 BCE | Herodotus 9.11; Figueira 2003, 195; Hawkins 2011; Cartledge 1975; Shipley 2000 (`gr-240`) |
+| Spartiates | about 8,000 in 480 BCE; some 700 at Leuctra, 371 BCE; fewer than 1,000 in Aristotle's day; great earthquake in the 460s BCE (usually 464); Cinadon's plot c. 399 BCE | Doran 2011; Aristotle, Politics 2.1270a (`gr-241`) |
+| Krypteia | first described in the 4th century BCE (Plato, Laws 633); possible reform after Messenia was lost, 369 BCE; an army unit at Sellasia, 222 BCE | Psoma 2024; Nafissi 2025 (`gr-242`) |
+| Lycurgus | no historical date; first named early 5th century BCE (Simonides); Aristotle c. 776 BCE, Ephorus about a century earlier; invoked by Agis IV, Cleomenes III and Nabis, 245 – 192 BCE | Kõiv 2000, 5–6; Pedersen (`gr-243`) |
 | Great Rhetra | 7th century BCE; c. 650 BCE on one reading | Fragkaki 2015 (`gr-244`, `gr-245`, `gr-247`, `gr-249`) |
+| Great Rhetra | usually first half or middle of the 7th century BCE; c. 650 BCE on one reading | Kõiv 2000, 4; Fragkaki 2015, 35 and 49 (`gr-244`, `gr-247`, `gr-249`) |
+| Gerousia | already in the Great Rhetra, c. 650 BCE on one dating; its power broken after the coup of 227 BCE, by Pausanias's account | Fragkaki 2015; Kulesza 2022 (`gr-247`) |
 | Spartan kingship | abolished under Nabis, 207 – 192 BCE; Agis IV 245 – 241 BCE; Cleomenes III 235 – 222 BCE | Pedersen's review of Michalopoulos (`gr-245`, `gr-246`, `gr-252`) |
-| Ephorate | in place by c. 700 BCE on one view, from the 6th century BCE on another; abolished 227 BCE | Figueira's review of Richer; Domínguez's review of Thommen (`gr-248`) |
-| Spartan war vote | 432 BCE | Thucydides 1.87; Fragkaki (`gr-249`) |
-| Agoge | basics by the 7th century BCE; the word not before the mid-3rd century BCE; lapsed 188 – 146 BCE | Larson's review; Keen's review of Kennell (`gr-250`) |
-| Cynisca's Olympic wins | possibly 396 and 392 BCE; Laconia invaded 369 BCE | Kulesza 2022; Aristotle, *Politics* 2.1269b (`gr-253`) |
+| Kleros | Agis IV's bill of 4,500 lots c. 243 BCE (ephor year 243/242); Cleomenes III's redistribution 227 BCE; the equal lots themselves undated and disputed | Kulesza 2022 (`gr-252`) |
+| Spartan kingship | law of one king per army after Eleusis, 506 BCE; no kings after Sellasia, 222 BCE; briefly two again from 219 BCE; Nabis sole ruler, 207 – 192 BCE | Domínguez; Kennell 2003, 88–89; Lendering 2019 (`gr-245`) |
+| Agiads and Eurypontids | reigns datable from the mid-6th century BCE; Leonidas 490 – 480 BCE; Agesilaus II c. 400 – 360 BCE; Agis IV executed 241 BCE; both thrones held by Agiads 227 – 222 BCE; kingship abolished under Nabis, 207 – 192 BCE | Lendering, Livius; Kulesza 2022; Pedersen (`gr-246`) |
+| Ephorate | origin disputed, 8th – 6th century BCE; abolished by Cleomenes III 227 BCE; restored five years later (222 BCE) | Kulesza 2022; Figueira's review of Richer; Esu 2017; Lendering, Livius (`gr-248`) |
+| Apella | in the Great Rhetra, c. 650 BCE on one dating; war vote 432 BCE | Fragkaki 2015; Thucydides 1.87; Kulesza 2022 (`gr-249`) |
+| Agoge | began at an unknown date, by the 6th century BCE (7th or 8th on another view); the word from the 3rd century BCE; relaunched after 227 BCE; stopped 188 BCE; Roman form later, its return dated c. 183 – 178 or 146 BCE | Kulesza 2022; Larson's review; Keen's review (`gr-250`) |
+| Syssitia | classical form dated from the 7th to the end of the 5th century BCE; gone by the mid-3rd century BCE; revival planned by Agis IV, killed 241 BCE, and carried out by Cleomenes III after 227 BCE | Kulesza 2022 (`gr-251`) |
+| Spartan women | Cynisca's victories possibly 396 and 392 BCE; the Theban invasion 369 BCE (370/369 in full) | Kulesza 2022; Fornis 2014; Rackham's note to Aristotle (`gr-253`) |
+| Spartan austerity | painted cups still in use early 6th century BCE; story of the two dinners 479 BCE; the idealised image from the end of the 5th century BCE to Plutarch | Pavlides's and Millender's reviews; Herodotus 9.82 (`gr-254`) |
 | Plataea; Leuctra | 479 BCE; 371 BCE | Kulesza 2022 (`gr-255`, `gr-241`, `gr-256`, `gr-265`) |
+| Spartan army | Plataea 479 BCE; Sphacteria 425 BCE; Mantinea 418 BCE; Nemea 394 BCE; Leuctra 371 BCE, some 700 full citizens of about 2,500 in four morai | Herodotus 9.28; Hawkins 2011; Kulesza 2022 (`gr-255`) |
 | Mantinea; Lechaeum | 418 BCE; 390 BCE (Hawkins gives 391; the collection keeps 390 with Xenophon's Perseus edition and `gr-180`) | Thucydides 5.68–72; Xenophon, *Hellenica* 4.5 (`gr-181`, `gr-256`, `gr-257`) |
-| Menelaion | mansion c. 1450 – 1400 BCE; final ruin c. 1200 BCE; cult from c. 700 BCE | Rutter, Lesson 20; Kulesza 2022 (`gr-260`) |
-| Artemis Orthia | first temple c. 700 BCE at the earliest; rebuilt in the 6th century BCE; amphitheatre 3rd century CE | Kulesza 2022 (`gr-261`) |
-| Laconian black-figure | c. 580 – 530 BCE; peak c. 575 – 550 BCE | Pavlides's review; Bergeron (`gr-262`) |
-| Alcman | born 672 – 669 BCE in the Suda, a disputed date; active in the 7th century BCE | Suda On Line (`gr-263`) |
-| Spartan mirage | the term from 1933 | Doran's review of Thommen; Kulesza 2022 (`gr-264`) |
-| Peloponnesian League | took shape in the 6th century BCE; against Samos c. 525 BCE; decayed after Leuctra | Kulesza 2022 (`gr-265`) |
-| Chilon | c. 560 BCE | Hicks's Diogenes Laertius (`gr-266`) |
-| Cleomenes I | reigned c. 520 – 489 BCE; to Aegina 491 BCE | Papalas's review; Pausanias 3.4 (`gr-267`) |
-| Demaratus | Eleusis 506 BCE; with Xerxes 480 BCE | Domínguez's review; Herodotus (`gr-268`) |
-| Socles' speech | c. 504 BCE | DeVore's review (`gr-270`) |
-| Battle of the Fetters | c. 575 – 560 BCE (the reigns of Leon and Agasicles, in which Herodotus sets it) | Kulesza 2022 (`gr-271`) |
-| Battle of the Champions | c. 546 BCE (Herodotus's tie to Croesus's appeal); the replay clause 420 BCE | Bershadsky 2012; Thucydides 5.41, Franchi 2025 (`gr-272`). Kulesza gives 545 BCE, not used |
-| Battle of Sepeia | usually 494 BCE; c. 520 BCE by Pausanias's placing at the start of Cleomenes' reign | Kulesza 2022, Kierstead's review; Franchi 2025 (`gr-273`), confirming the Archaic Argos row above |
+| Hippeis of Sparta | Mantinea 418 BCE; arrest of Cinadon c. 399 BCE (Kulesza lists 401/400 to 397) | Thucydides 5.72; Kulesza 2022, 256 (`gr-257`) |
+| Spartan iron money | private coins banned 404 BCE, after Plutarch; first silver coins early 3rd century BCE, under Areus I | Kulesza 2022, 35, 254, 289; Cartledge 1975, 272 (`gr-258`) |
+| Hyacinthia | delayed the Spartan army 479 BCE; named in the treaty with Athens 421 BCE; Hyacinthus not traceable at Amyclae before the 6th century BCE | Kulesza 2022, 194, 234–35; Pavlides 2011, 55, 59 (`gr-259`) |
+| delete the pins 1025 and 725: they date feasting at the sanctuary, not the festival | the sources of `gr-259` (`gr-259`) |  |
+| Mora | first recorded 403 BCE, perhaps created 418 – 403 BCE; Lechaeum 390 BCE; Leuctra 371 BCE; 12 lochoi in the 360s BCE | Kulesza 2022, 162–64; Christesen 2025, 201–2; Hawkins 2011 (`gr-256`) |
+| Menelaion | mansion c. 1450 – 1400 BCE; final ruin c. 1200 BCE; worship from c. 700 BCE; first stone shrine c. 630 BCE; present shrine mid-6th century BCE; offerings to the 3rd century BCE | Rutter, Lesson 20; Pavlides 2011, 36–42; Kulesza 2022, 12 (`gr-260`) |
+| Artemis Orthia | in use from the 10th century BCE; first temple c. 700 BCE at the earliest (c. 725 BCE on another dating); rebuilt 6th century BCE; theatre 3rd century CE | Kulesza 2022, 12; Braun and Engstrom 2022; Rosenberg 2015, n. 1 (`gr-261`) |
+| Laconian black-figure | c. 580 – 530 BCE; peak of the fine ware c. 575 – 550 BCE; Arkesilas cup c. 560 BCE | Pavlides 2011 (review); Bergeron; BnF (`gr-262`) |
+| Alcman | 7th century BCE; born 672 – 669 BCE in the Suda, disputed; a king he seems to name points to the last decades of the century | Suda On Line; Miller 2009, 6–15 (`gr-263`) |
+| Spartan mirage | the term from 1933; Sparta idealised 6th – 4th century BCE | David 2012, Doran 2015 (reviews); Kulesza 2022, 301 (`gr-264`) |
+| Peloponnesian League | took shape in the 6th century BCE; against Samos c. 525 BCE; first recorded congress c. 504 BCE; vote for war 432 BCE; fell apart in the 360s BCE | Kulesza 2022, 175–77, 181, 223, 284 (`gr-265`) |
+| Chilon | ephor c. 556/555 BCE (55th or 56th Olympiad); Hicks's c. 560 BCE is a floruit | Pavlides 2011, 102; Kulesza 2022, 463, ephor list after Richer (`gr-266`) |
+| Cleomenes I | reigned c. 520 – 489 BCE (Kulesza c. 521 – 490; Livius c. 520 – 488); Hippias expelled 510 BCE; Eleusis 506 BCE; Aristagoras refused 499 BCE; Sepeia c. 494 BCE; Demaratus deposed 491 BCE | Papalas; Kulesza 2022, 178–85; Lendering, Livius (`gr-267`) |
+| Demaratus | reigned c. 515 – 491 BCE; Eleusis 506 BCE; with Xerxes 480 BCE; descendants ruling Teuthrania and Halisarna 399 BCE | Kulesza 2022, 178–83; Schmitt 1994; Xenophon, Hellenica 3.1.6 (`gr-268`) |
+| Croesus's gift to Sparta (Thornax) | undated; before the fall of Sardis, 547 or 546 BCE | Thonemann 2016, 152 n. 1; Herodotus 1.69 (`gr-269`) |
+| Socles' speech | c. 504 BCE, the first recorded meeting of the Peloponnesian League | Kulesza 2022, 181; Buxton 2012, 560–61 (`gr-270`) |
+| Battle of the Fetters | within c. 575 – 560 BCE (the reigns of Leon and Agasicles, in which Herodotus sets the losing war, not the battle by itself); treaty with Tegea mid-6th century BCE; Pausanias puts a campaign under Charillus | Kulesza 2022, 173; Fragkaki 2016, 286–87; Pausanias 3.7 (`gr-271`) |
+| Battle of the Champions | c. 546 BCE (Herodotus's tie to Croesus's appeal, called flimsy by one study); Argos asks to fight again 420 BCE, in a draft treaty that was not carried out | Bershadsky 2012, 49–51, 53, 58; Fornis and Domínguez 2014, 83–85; Thucydides 5.41 (`gr-272`) |
+| Battle of Sepeia | c. 494 BCE, from the oracle shared with Miletus; Pausanias at the start of Cleomenes's reign (c. 520 BCE) | Kulesza 2022, 181; Petracca 2016, 13–15; Pausanias 3.4; Lendering (`gr-273`) |
+| Spartan burial custom | plain “in war” stones mid-5th to 1st century BCE; a cemetery outside the settlement from the Archaic to the Hellenistic period | Pavlides 2011, 91; Christesen 2018 (`gr-274`) |
+| Spartan divination | Plataea 479 BCE; Leuctra and Caryae turned back 419 BCE | Flower 2008; Kulesza 2022, 81; Thucydides 5.54–55 (`gr-275`) |
 
 ## Athens to the fall of the tyrants (confirmed by B30–B32, `gr-276` – `gr-300`)
 
@@ -352,21 +381,25 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | period or event | the collection says | source |
 |---|---|---|
-| Evacuation of Attica | 480 BCE, before Xerxes' army; again 479 BCE, when Mardonius's army crossed into it | Rous's review of Garland (`gr-276`) |
-| Synoecism of Attica | no date: an 8th-century BCE union on one reading, Cleisthenes' reforms of 508/507 BCE on another; both in prose, the line empty | Rönnberg's review of Osborne; Pritchard's review of Anderson (`gr-277`) |
-| Archons chosen by lot | from 487 BCE | Ambrose's review of Braun (`gr-279`) |
-| Areopagus | powers cut by Ephialtes 462/461 BCE; last inscription early 390s CE; perhaps stopped meeting after 396 CE | Carawan 1985; Rohmann 2023 (`gr-280`) |
-| Cylon | Olympic victor 640 BCE; coup attempt 636 BCE | Rhodes's review of Sève; Papakonstantinou's review of Gagarin (`gr-282`, `gr-283`). The old "c. 632" rested on a translator's note to Pausanias and is not used |
+| Attica | evacuated 480 BCE and again 479 BCE; about 2,600 km²; 139 demes from the end of the 6th century BCE | Rous’s review of Garland; Rhodes 2015 (`gr-276`, as `gr-172`) |
+| Synoecism of Attica | no agreed date: first told by Thucydides, late 5th century BCE; suggested dates 13th century BCE (Padgug), 8th century BCE (Osborne), completed 508/507 BCE (Anderson); Eleusis perhaps 7th century BCE or later | Papadimitriou 2017; Knodell 2021; the reviews of Osborne and Anderson (`gr-277`) |
+| Athenian autochthony | the claim for the whole people grows in the first half of the 5th century BCE; citizenship law 451/450 BCE | LaForse’s review of Lape; Leão 2012 (`gr-278`) |
+| Archons | list carved c. 425 BCE, beginning with Creon, 683/682 or 682/681 BCE; chosen by lot from 487 BCE; open to the zeugitai from 457 BCE (FHW prints 457/6) | Bradeen 1963; Carawan 1985; FHW, “Nine Archons” (`gr-279`, `gr-290`) |
+| Areopagus | powers cut by Ephialtes 462/461 BCE, a reform first described in the late 4th century BCE and doubted by Zaccarini 2018; Gallienus c. 265 CE; last inscription early 390s CE | *Constitution of the Athenians* 25; Zaccarini 2018; Rohmann 2023 (`gr-280`, as `gr-465`) |
 | Draco's laws | 621 BCE (621/620 BCE as an archon year) | Joyce's review of Schmitz (`gr-283`); Attic Inscriptions Online, IG I³ 104 (`gr-284`) |
-| Draco's homicide law republished | 409/408 BCE | IG I³ 104 (`gr-284`) |
+| Draco’s homicide law | enacted 621/620 BCE; republished on stone 409/408 BCE | Attic Inscriptions Online, IG I³ 104; Westbrook 2008 (`gr-284`) |
 | Solon's archonship and laws | 594/593 BCE; a minority dates the reforms to the 570s BCE | Whitehead's review of de Ste. Croix; Joyce's review of Schmitz; Domínguez's review of Almeida (`gr-281` – `gr-296`) |
-| Zeugitai | on the council from 508/507 BCE; archonship from 457 BCE (not 457/456); Brea colonists 445 BCE | Schmitz's review of Campa; Valdés Guía 2022 and Valdés Guía and Gallego 2010 (`gr-290`) |
-| Top two classes exempt from a fleet levy | 428 BCE | Valdés Guía and Gallego 2010 (`gr-289`) |
-| Councillors' oath | 501/500 BCE (prose only) | Bartzoka 2012, after the *Constitution of the Athenians* (`gr-292`) |
+| Zeugitai | archonship 457 BCE (Mnesitheides); settlers for Brea 445 BCE (Valdés Guía) or 440–432 BCE? (Attic Inscriptions Online); in the fleet 428 BCE | Constitution of the Athenians 26; Valdés Guía 2022, 49–50; IG I³ 46; Thucydides 3.16 (`gr-290`) |
+| Thetes | rated by Solon, probably 594/593 BCE; 700 serve as marines in the Sicilian fleet, 415 BCE | Whitehead 2004 (review); Thucydides 6.43; Valdés Guía 2023 (`gr-291`) |
+| Pentakosiomedimnoi | excused from the fleet with the hippeis 428 BCE; shared the archonship with the hippeis alone until 457 BCE | Thucydides 3.16; Okada 2017; Valdés Guía 2022, 49 (`gr-289`) |
+| Council of Four Hundred | said to begin with Solon’s reforms, probably 594/593 BCE; replaced by the Five Hundred 508/507 BCE; existence disputed | Whitehead 2004 (review); Bartzoka 2012 (`gr-292`) |
+| Oligarchs’ council of 400 | 411 BCE | Bartzoka 2012 (`gr-292`) |
 | Croesus | came to the throne c. 560 BCE | Bremer's review (`gr-295`), confirming the Croesus row below. Branscome gives Amasis c. 569 – 525 BCE against the 570 – 526 BCE of `gr-221`; `gr-295` prints no year for him |
+| Solon’s travels | after his archonship, probably 594/593 BCE; ten years in the ancient accounts | Leão 2022 (`gr-295`) |
+| Croesus’ accession | 560 BCE by the usual dating; already ruling in the 580s BCE in one view | Wallace 2016 (`gr-295`; gr-226 has c. 560 BCE) |
 | Peisistratus | first seized power 561/560 BCE; final return after Pallene 546/545 BCE, or c. 534/533 BCE on one reconstruction; died 528/527 BCE | Anderson's and Loomis's reviews of Lavelle; Ruebel 1973 (`gr-296` – `gr-299`) |
-| Peisistratid Athens | c. 560 – 510 BCE | Lavelle's book, as Loomis's review gives it (`gr-299`) |
-| Hippias | tyrant 528/527 – 510 BCE; archon 526/525 BCE; at Marathon 490 BCE | Ruebel 1973; Forrest 1969; Pritchard's review of Anderson (`gr-300`) |
+| Peisistratid Athens | c. 560 – 510 BCE, secure from 546/545 BCE; altar of the Twelve Gods probably 522/521 BCE | Loomis 1994 (review); Anderson 2006 (review); Arnush 1995 (`gr-299`) |
+| Hippias | tyrant 528/527 – 510 BCE; archon 526/525 BCE; Spartan plan to restore him within a few years (c. 504 BCE on gr-270, c. 506 BCE in Arnush); at Marathon 490 BCE | Ruebel 1973; Forrest 1969; Arnush 1995; Evans 2006 (review) (`gr-300`) |
 
 ## Athens from the tyrant-slayers to Aegina (confirmed by B32–B34, `gr-301` – `gr-320`)
 
@@ -376,13 +409,16 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | The Hipparchan herm from Koropi | c. 525 – 514 BCE | AIO, IG I³ 1023 (`gr-301`) |
 | Tyrant-slayer statues | Antenor's pair soon after 510 BCE on the usual view, after Marathon on one; carried off by Xerxes 480 BCE; Critius and Nesiotes' pair 477/476 BCE | AIO, IG I³ 502; Keesling's review of Azoulay (`gr-303`) |
 | Cleisthenes archon under the tyrants | 525/524 BCE | Loomis's review of Lavelle; Lavelle 2014 (`gr-304`) |
-| Cylon's coup | the 7th century BCE (prose; `gr-282` keeps 636 BCE from its own sources) | Nakassis 2011 (`gr-304`); `gr-173`'s "about 632 BCE", from Papadopoulos's review of Frederiksen, brought to the same convention (2026-12-15) |
+| Cylon's coup | the 7th century BCE in prose; about 632 BCE, or perhaps 636 BCE, on the card itself | `gr-282`; `gr-173` and `gr-304` agree |
+| Cylon | Olympic victor 640 BCE; coup about 632 BCE, or perhaps 636 BCE | Rhodes’s review of Sève; Harris-Cline 1999; Sagstetter 2013; Thür 2018 (`gr-282`). Replaces the bare “636 BCE” |
 | The Athenian Acropolis | Neolithic traces; the ancient sanctuary ends in the late 5th century CE; Morosini's assault 1687; an archaeological site from 1834 | Rotroff's review of Hurwit (`gr-173`, its table) |
 | Fall of the Peisistratids | 510 BCE; the archon year of Harpactides 511/510 BCE | Forrest 1969; Ruebel 1973 (`gr-305`) |
 | Cleomenes and Isagoras besieged on the Acropolis | 508/507 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
 | Peloponnesian army at Eleusis | spring 506 BCE | Kulesza 2022 (`gr-306`, `gr-307`) |
 | Cleisthenes' reforms: tribes, demes, trittyes, Council of 500 | 508/507 BCE | Pritchard's review of Anderson; Rhodes's review of Raaflaub, Ober and Wallace (`gr-308` – `gr-312`) |
 | Councillors' oath first imposed | 501/500 BCE (now on `gr-312`'s line as well as in `gr-292`'s prose) | AIO, IG I³ 105; *Constitution of the Athenians* 22 (`gr-312`) |
+| Heliaia | traced to Solon’s laws, usually 594/593 BCE; powers gained through Ephialtes 462/461 BCE | Joyce 2024 (review); Boegehold 1995 (`gr-293`) |
+| Solon’s poems | early 6th century BCE; the texts perhaps altered before the 4th century BCE | Papakonstantinou 2007 (review); Lavelle 2007 (review) (`gr-294`) |
 | Ostracism | law 508/507 BCE or soon after; first used 488/487 BCE (Hipparchus son of Charmus); Xanthippus 484 BCE; the Kerameikos vote against Megacles spring 471 BCE; last used c. 416 BCE (Hyperbolus) | Hooper's review of Węcowski; Hunt's review of Forsdyke; Sickinger's review of Brenne (`gr-314`, `gr-315`) |
 | Olympieion | begun 515 BCE on one account; abandoned 510 BCE; resumed 174 BCE; finished 124/125 CE | Kyriakou (Odysseus); Wycherley 1964 (`gr-316`) |
 | Old Temple of Athena | built c. 525 – 500 BCE (the last quarter of the 6th century BCE); burned 480 BCE; the "old temple" burned again 406 BCE | Acropolis Museum; D'Ooge 1908; Xenophon, *Hellenica* 1.6.1 (`gr-317`) |
@@ -1244,12 +1280,21 @@ sources when its batch comes round, and a disputed one given as a range.
 | event or person | date |
 |---|---|
 | Draco's laws | 621 BCE (621/620 BCE as an archon year; confirmed by B30–B32, `gr-283`, `gr-284`) |
+| Draco’s laws | 621 BCE (621/620 BCE as an archon year); replaced by Solon 594/593 BCE except on killing | Joyce 2024 (review); Rackham’s note to Politics 1274b; Attic Inscriptions Online (`gr-283`, `gr-284`) |
+| Hektemoroi | freed by Solon, probably 594/593 BCE | Whitehead 2004 (review); Sagstetter 2013 (`gr-285`) |
+| Solon’s archonship | 594/593 BCE, “probably”; a minority puts the reforms in the 580s or 570s BCE | Blok and Krul 2017, 607 n. 1; Sagstetter 2013, 23–24 (`gr-286`) |
+| Peisistratus’ first tyranny | 561/560 BCE, archonship of Comeas | Sagstetter 2013, 24; Constitution of the Athenians 14 (`gr-286`) |
+| Seisachtheia | probably 594/593 BCE, Solon’s archonship | Blok and Krul 2017, 607 n. 1; Constitution of the Athenians 6 (`gr-287`) |
+| Solon’s property classes | “presumably” 594/593 BCE; archonship opened to the zeugitai 457 BCE | Okada 2017, 17; Valdés Guía 2022, 49 (`gr-288`) |
 | Solon's archonship | 594/593 BCE (confirmed by B30–B32, `gr-281` – `gr-296`) |
-| Peisistratus tyrant | 561/560 – 528/527 BCE, with two exiles (confirmed by B30–B32, `gr-297`) |
-| Hipparchus killed by Harmodius and Aristogeiton | 514 BCE (confirmed for `gr-300` by Forrest 1969) |
+| Athenian party strife after Solon | no archon 590/589 and 586/585 BCE; Damasias archon from 582/581 BCE; ten archons about 580 BCE (579/578 BCE in Figueira); Peisistratus’ first tyranny 561/560 BCE | Figueira 1984; Goušchin 2016 (`gr-296`) |
+| Eupatridae | Solon’s reform 594/593 BCE; the ten archons after Damasias about 580 BCE (Figueira: 579/578 BCE) | Whitehead 2004 (review); Figueira 1984 (`gr-281`) |
+| Peisistratus | first seized power 561/560 BCE; final return usually 546/545 BCE; died 528/527 BCE | Anderson 2006 (review); Ruebel 1973 (`gr-297`) |
+| Peisistratus’ three bids for power | 561/560 BCE; second 556/555 BCE (Lavelle) or 550/549 BCE (Ruebel); Pallene 546/545 BCE, or c. 534/533 BCE (Ruebel) | Ruebel 1973; Anderson 2006 (review) (`gr-298`) |
 | Hippias expelled | 510 BCE (confirmed by `gr-300` and `gr-305`; Ruebel gives the archon year of Harpactides as 511/510 BCE) |
 | Cleisthenes' reforms | 508/507 BCE (confirmed by B32–B34, `gr-306` – `gr-314`) |
-| Croesus king of Lydia | from c. 560 BCE; Sardis taken 547 BCE by the Nabonidus Chronicle, 546 BCE in Eusebius (confirmed by B24: Cahill, `gr-226`; `gr-269` gives his reign as c. 560 – 546 BCE after Jones's note to Pausanias) |
+| Croesus | reigned c. 560 – 547 BCE by the usual dating; a recent view (Wallace 2016, accepted by Thonemann) puts his accession in the mid-580s BCE; Sardis taken 547 BCE, or 546 BCE | Thonemann 2016, 152 n. 1; Cahill 2010; Shahbazi 1993 (`gr-226`) |
+| Weight standards | mainland Greek coinage begins in the second half of the 6th century BCE; Euboea on the Aeginetan standard after 371 BCE, on a reduced Attic one from 357 BCE | Psoma 2015, 95 and 104 (`gr-227`) |
 | Cyrus II | c. 559 – 530 BCE (confirmed by B41, `gr-382`) |
 | Darius I | 522 – 486 BCE (confirmed by B41, `gr-386`) |
 | Xerxes I | 486 – 465 BCE (confirmed by B44, `gr-414`) |
@@ -1484,100 +1529,99 @@ gr-197: 710; 680; 506; 490
 gr-198: 710; 650
 gr-199: 1050; 499; 494
 gr-200: 1000; 499; 493
-gr-201: 600
-gr-202: 560; 550; 356; 1870
+gr-201: 494
+gr-202: 580; 570; 356; 1869
 gr-203: 733
-gr-206: 630
+gr-205: 733; 630
+gr-206: 630; 440; 96
 gr-207: 630
-gr-208: 733
-gr-209: 728
-gr-210: 688; 406; 405
-gr-211: 628; 627; 651; 650; 500; 409
+gr-208: 733; 413; 212
+gr-209: 728; 700; 483; 482; 213
+gr-210: 688; 580; 406; 405
+gr-211: 651; 628; 460; 409
 gr-212: 720; 510; 444; 443
-gr-213: 709; 703; 20; 588; 488; 510
-gr-214: 282; 281
-gr-215: 750; 720
-gr-216: 600
-gr-217: 575
+gr-213: 588; 488; 510
+gr-214: 706; 380; 350; 272; 209
+gr-215: 750; 740; 524; 474; 421
+gr-216: 600; 49
+gr-217: 575; 550; 218
 gr-218: 647; 625; 600
-gr-219: 411; 220; 330
-gr-220: 575; 550
-gr-221: 615; 610
-gr-222: 664; 610; 593; 592
-gr-223: 730; 720; 444; 443
-gr-224: 660; 630; 525; 500
-gr-225: 660; 630; 640; 620
+gr-219: 660; 411; 220; 330
+gr-220: 620; 580; 70; 500
+gr-221: 615; 610; 570; 526
+gr-222: 664; 610; 593; 592; 525
+gr-223: 444; 443; 272
+gr-224: 660; 630; 540; 500
+gr-225: 660; 630
 gr-226: 560; 547; 546
-gr-228: 776; 586; 582
-gr-229: 776; 400; 385; 408; 450
-gr-230: 776; 420
-gr-231: 404; 371; 192; 396
+gr-228: 776; 586; 582; 573
+gr-229: 776; 385
+gr-230: 420; 364; 1993; 1994
+gr-231: 950; 404; 371; 192
 gr-233: 370; 369
-gr-234: 700
-gr-235: 370; 369
+gr-235: 724; 668; 370; 369
 gr-236: 743; 724
 gr-237: 685; 668
 gr-238: 640; 637
-gr-239: 370; 369
-gr-240: 370; 369; 195
-gr-241: 464; 399; 371
+gr-239: 464; 370; 369
+gr-240: 479; 195
+gr-241: 480; 371
 gr-242: 222
-gr-243: 245; 192
+gr-243: 776
 gr-244: 650
-gr-245: 650; 207; 192
-gr-246: 207; 192
+gr-245: 506; 222
+gr-246: 490; 480; 400; 360; 207; 192
 gr-247: 650
-gr-248: 700; 227
+gr-248: 227
 gr-249: 650; 432
-gr-250: 188; 146
-gr-251: 700; 400
-gr-252: 244; 241
+gr-250: 227
+gr-251: 241
+gr-252: 243; 227
 gr-253: 396; 392; 369
 gr-254: 479
 gr-255: 479; 371
-gr-256: 418; 390; 371
-gr-257: 418
+gr-256: 403; 390
+gr-257: 418; 399
 gr-258: 404
-gr-259: 1025; 725
-gr-260: 1450; 1400; 1200; 700
+gr-259: 479; 421
+gr-260: 1450; 1400; 700
 gr-261: 700
 gr-262: 580; 530; 575; 550
-gr-263: 672; 669
-gr-264: 1933
-gr-265: 525; 371
-gr-266: 560
-gr-267: 520; 489; 491
-gr-268: 506; 480
-gr-269: 560; 546
+gr-265: 432; 360
+gr-266: 556
+gr-267: 520; 489; 510; 494
+gr-268: 515; 491; 506; 480
+gr-269: 547; 546
 gr-270: 504
 gr-271: 575; 560
-gr-272: 546
-gr-273: 494; 520
+gr-272: 546; 420
+gr-273: 494
+gr-275: 479; 419
 gr-276: 480; 479
 gr-277: 508
 gr-278: 451
-gr-279: 594; 487
-gr-280: 462
-gr-281: 594
-gr-282: 640; 636
-gr-283: 636; 621; 594
+gr-279: 594; 487; 457
+gr-280: 462; 390
+gr-281: 594; 580
+gr-282: 640; 632; 636
+gr-283: 621; 594
 gr-284: 621; 409
 gr-285: 594
-gr-286: 594
+gr-286: 594; 561
 gr-287: 594
-gr-288: 594
-gr-289: 594; 428
-gr-290: 594; 508; 457; 445
-gr-291: 594
-gr-292: 594
-gr-293: 594
-gr-294: 600; 575
+gr-288: 594; 457
+gr-289: 428
+gr-290: 457; 428
+gr-291: 594; 700; 415
+gr-292: 594; 508; 411
+gr-293: 594; 462
+gr-294: 594
 gr-295: 594; 560
-gr-296: 594; 561
-gr-297: 561; 560; 546; 545; 528; 527
-gr-298: 561; 546; 534
-gr-299: 560; 510; 546
-gr-300: 528; 510; 527; 526; 525; 490
+gr-296: 590; 586; 582; 580; 561
+gr-297: 561; 546; 528
+gr-298: 561; 556; 550; 546; 534
+gr-299: 560; 510; 546; 522
+gr-300: 528; 510; 526; 490
 gr-301: 525; 514
 gr-302: 514
 gr-303: 480; 477

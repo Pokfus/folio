@@ -83816,10 +83816,10 @@
     37.0658
    ],
    "classes": [
-    "Q1356770",
-    "Q839954"
+    "Q839954",
+    "Q1356770"
    ],
-   "label": "",
+   "label": "Menelaion",
    "title": "Menelaion"
   },
   "Q645234": {
@@ -84331,10 +84331,10 @@
     25.7183
    ],
    "classes": [
-    "Q839954",
-    "Q44539"
+    "Q44539",
+    "Q839954"
    ],
-   "label": "",
+   "label": "Karnak Temple Complex",
    "title": "Karnak"
   },
   "Q1107569": {
@@ -97909,6 +97909,17 @@
    ],
    "label": "",
    "title": "Mirgissa"
+  },
+  "Q378253": {
+   "coord": [
+    30.8731,
+    27.9042
+   ],
+   "classes": [
+    "Q839954"
+   ],
+   "label": "Speos Artemidos",
+   "title": "Speos Artemidos"
   }
  },
  "links": {
