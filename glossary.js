@@ -18302,7 +18302,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sullan_constitution": "81 – 80 BCE",
 "Revolt_of_Lepidus": "78 – 77 BCE",
 "Quintus_Sertorius": "died 72 BCE",
-"Sertorian_War": "c. 80 – 72 BCE",
+"Sertorian_War": "c. 82 – 72 BCE",
 "Spartacus": "died 71 BCE",
 "Consulship_of_70_BCE": "70 BCE",
 "Restoration_of_the_tribunate": "70 BCE",

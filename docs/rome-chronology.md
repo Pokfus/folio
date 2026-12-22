@@ -434,7 +434,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Catiline: praetor / consular bids / died | 68 BCE / 66 – 63 BCE / January 62 BCE | `rm-339` |
 | the Catilinarian conspiracy: the Senate's decree / the First Catilinarian / the arrests | 21 October / 8 November / 3 December 63 BCE (pre-Julian Roman dates in modern dress) | `rm-340` |
 | the debate on the conspirators | 5 December 63 BCE (the Nones of December) | `rm-341` |
-| Cato the Younger: born / tribune / praetor / died | 95 BCE / 62 BCE / 54 BCE / 46 BCE (quaestor 64 or 65; no row) | `rm-342` |
+| Cato the Younger: born / tribune / praetor / died | 95 BCE / 62 BCE / 54 BCE / 46 BCE (quaestor in the 60s BCE, the year disputed; no row) | `rm-342` |
 | Julius Caesar: born / consul / in Gaul / died | 100 BCE (Cary; Mommsen and Holmes 102) / 59 BCE / 58 – 50 BCE / 15 March 44 BCE | `rm-343` |
 | the First Triumvirate: formed / renewed / ended | 60 – 59 BCE / 56 BCE / 53 BCE | `rm-344` |
 | Caesar's first consulship | 59 BCE | `rm-345` |
