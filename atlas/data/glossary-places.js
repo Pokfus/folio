@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"da9a594d0224fe2d","counts":{"terms":1818,"points":1582,"countries":236,"windows":2925,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"8bfeab4628d00ea9","counts":{"terms":1819,"points":1583,"countries":236,"windows":2925,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -989,6 +989,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"da9a594d0224fe2d","counts":
 "Minneapolis":"city:1159151219",
 "Minnesota":"adm1:usa:us-mn",
 "Minsk":"city:1159151149",
+"Mirgissa":"pl:q1571695",
 "Mission_San_José_(Texas)":"pl:q6878730",
 "Mississippi_(state)":"adm1:usa:us-ms",
 "Missouri_(state)":"adm1:usa:us-mo",
@@ -3412,7 +3413,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"da9a594d0224fe2d","counts":
 "Minoan_water_management":[24.91,35.21,"coord",0,0,0],
 "Minsk":[27.565,53.902,"capital",0,0,0],
 "Mireuksa":[126.954,35.944,"coord",0,0,0],
-"Mirgissa":[31.2,21.8,"coord",0,0,0],
+"Mirgissa":[31.167,21.817,"town",0,0,0],
 "Mission_San_José_(Texas)":[-98.48,29.362,"site",0,0,0],
 "Mississippi_(state)":[-89.719,32.866,"admin1","adm1:usa:us-ms",0,14.22,-91.657,30.182,-88.088,35],
 "Mississippi_River":[-89.253,29.151,"coord",0,0,0],
