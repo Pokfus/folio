@@ -44572,6 +44572,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       studyRevealId = null;
       qIdx = Number.isInteger(s.qi) ? s.qi : null;
       renderCard();
+      undoAt = Date.now();   // counted again from the end of the repaint, which on a slow device is longer than the window itself (2026-12-22)
       toast("Grade undone — here is the question again.");
     }
 
