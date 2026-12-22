@@ -806,14 +806,15 @@
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
   const GLOSS_OFF_CARD_CNH = {
-    "cnh-205": ["Sui_dynasty", "Indirect_rule"], "cnh-206": ["Ming_Great_Wall"], "cnh-216": ["Zhang_Liang_(Yellow_Turban)"],
-    "cnh-217": ["Zhang_Liang_(Yellow_Turban)"], "cnh-218": ["Zhang_Liang_(Yellow_Turban)"], "cnh-226": ["Great_power"], "cnh-231": ["Wu_wei"],
-    "cnh-234": ["Xianyang"], "cnh-237": ["Starets"], "cnh-239": ["Yuan_dynasty"], "cnh-244": ["Great_power"], "cnh-245": ["Earth"],
-    "cnh-247": ["Liu_Ying_(prince)"], "cnh-248": ["Spoke"], "cnh-254": ["Shu_(Egyptian_god)", "Starets"], "cnh-255": ["Shu_(Egyptian_god)"],
-    "cnh-259": ["Four_Symbols"], "cnh-260": ["Yuan_dynasty"], "cnh-261": ["Four_Books"], "cnh-262": ["Guiyang", "Raga"], "cnh-263": ["Academy"],
-    "cnh-264": ["Shun", "Talent_(measurement)"], "cnh-265": ["Shun", "Sun", "Great_power"], "cnh-268": ["Earth"], "cnh-269": ["Pax_Tokugawa"],
-    "cnh-273": ["Shu_(Egyptian_god)"], "cnh-278": ["Taste"], "cnh-279": ["Shu_(Egyptian_god)"], "cnh-284": ["Sun"], "cnh-285": ["Sun", "Starets"],
-    "cnh-288": ["Landed_gentry_in_China"], "cnh-290": ["Shu_(Egyptian_god)"], "cnh-296": ["Colony"], "cnh-300": ["Tao"],
+    "cnh-205": ["Sui_dynasty", "Indirect_rule"], "cnh-206": ["Ming_Great_Wall"], "cnh-214": ["Hegemon_system"], "cnh-215": ["Hegemon_system"],
+    "cnh-216": ["Zhang_Liang_(Yellow_Turban)"], "cnh-217": ["Zhang_Liang_(Yellow_Turban)"], "cnh-218": ["Zhang_Liang_(Yellow_Turban)"],
+    "cnh-226": ["Great_power"], "cnh-231": ["Wu_wei"], "cnh-234": ["Xianyang"], "cnh-237": ["Starets"], "cnh-239": ["Yuan_dynasty"],
+    "cnh-244": ["Great_power"], "cnh-245": ["Earth"], "cnh-247": ["Liu_Ying_(prince)"], "cnh-248": ["Spoke"],
+    "cnh-254": ["Shu_(Egyptian_god)", "Starets"], "cnh-255": ["Shu_(Egyptian_god)"], "cnh-259": ["Four_Symbols"], "cnh-260": ["Yuan_dynasty"],
+    "cnh-261": ["Four_Books"], "cnh-262": ["Guiyang", "Raga"], "cnh-263": ["Academy"], "cnh-264": ["Shun", "Talent_(measurement)"],
+    "cnh-265": ["Shun", "Sun", "Great_power"], "cnh-268": ["Earth"], "cnh-269": ["Pax_Tokugawa"], "cnh-273": ["Shu_(Egyptian_god)"],
+    "cnh-278": ["Taste"], "cnh-279": ["Shu_(Egyptian_god)"], "cnh-284": ["Sun"], "cnh-285": ["Sun", "Starets"], "cnh-288": ["Landed_gentry_in_China"],
+    "cnh-290": ["Shu_(Egyptian_god)"], "cnh-296": ["Colony"], "cnh-300": ["Tao"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
