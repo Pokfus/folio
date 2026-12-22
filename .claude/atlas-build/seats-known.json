@@ -123,10 +123,6 @@
      [
       1341,
       1341
-     ],
-     [
-      1359,
-      1359
      ]
     ],
     "why": "the raw row leaves it 5.1 km outside"
@@ -174,18 +170,6 @@
      ]
     ],
     "why": "the raw row leaves it 166.0 km outside"
-   }
-  ],
-  "pol:jin_state|Jin|card": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      -678,
-      -678
-     ]
-    ],
-    "why": "the raw row leaves it 40.1 km outside"
    }
   ],
   "pol:kanem_bornu|Kanem-Bornu|card": [
@@ -505,12 +489,8 @@
     "cause": "source",
     "years": [
      [
-      -641,
-      -641
-     ],
-     [
-      -637,
-      -637
+      -638,
+      -638
      ],
      [
       -546,
@@ -630,18 +610,6 @@
      ]
     ],
     "why": "the raw row leaves it 46.4 km outside"
-   }
-  ],
-  "pol:zhou|Eastern Zhou|card": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      -403,
-      -403
-     ]
-    ],
-    "why": "the raw row leaves it 30.9 km outside"
    }
   ],
   "pol:zhou|Western Zhou|card": [

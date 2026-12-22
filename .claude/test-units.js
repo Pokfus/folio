@@ -169,7 +169,8 @@ async function shown(page, html) {
       const win = {};
       const load = (f) => { const g = global.window; global.window = win; delete require.cache[require.resolve(path.join(ROOT, f))]; require(path.join(ROOT, f)); global.window = g; };
       load("data.js"); load("glossary.js");
-      const strip = (s) => String(s || "").replace(/<[^>]*>/g, "");
+      // the pass runs on TEXT NODES, where the source's &nbsp; is already U+00A0 ("320&nbsp;km (200 miles)", 2026-12-22): decode it, or the sweep reports what no reader sees
+      const strip = (s) => String(s || "").replace(/<[^>]*>/g, "").replace(/&nbsp;/g, "\u00a0");
       let fields = 0, missed = [], eaten = [];
       const scan = (s, where) => {
         if (typeof s !== "string" || s.indexOf("(") < 0) return;
@@ -182,7 +183,7 @@ async function shown(page, html) {
         (txt.match(/\([^()]{1,90}\)/g) || []).forEach((p) => {
           const inner = p.slice(1, -1);
           // `yd` is in U_IMP and in STRONG below, and was missing here alone, so "(500 yd)" read as a bracket eaten
-          if (U.isImperialParen(inner) && !/mile|feet|foot|ft|inch|yard|\byd\b|pound|lb|ounce|oz|acre|ton|gallon|°F|sq|\d\s*in\.?\s*$|(?:\d|\b(?:thousand|million|billion))\s*mi\.?\s*$/i.test(inner)) eaten.push(where + " " + p);
+          if (U.isImperialParen(inner) && !/mile|feet|foot|ft|inch|yard|\byd\b|pound|lb|ounce|oz|acre|ton|gallon|bushel|°F|sq|\d\s*in\.?\s*$|(?:\d|\b(?:thousand|million|billion))\s*mi\.?\s*$/i.test(inner)) eaten.push(where + " " + p);
         });
         if (imp === txt && met !== txt) missed.push(where + " (imperial pass did nothing)");
       };
@@ -218,7 +219,7 @@ async function shown(page, html) {
          isImperialParen rejected the bracket, this sweep did not count it as measurement-shaped, and
          four cards showed BOTH figures to every reader with nothing anywhere reporting it. The cards
          were rewritten to the °C/°F the other 359 use; this closes the hole behind them. */
-      const STRONG = /(?:^|[^A-Za-z])(?:miles?|feet|foot|ft|inch(?:es)?|yards?|yd|pounds?|lbs?|ounces?|oz|acres?|tons?|gallons?|°F|Fahrenheit)(?![A-Za-z])/i;
+      const STRONG = /(?:^|[^A-Za-z])(?:miles?|feet|foot|ft|inch(?:es)?|yards?|yd|pounds?|lbs?|ounces?|oz|acres?|tons?|gallons?|bushels?|°F|Fahrenheit)(?![A-Za-z])/i;
       /* A HISTORICAL UNIT IS NOT AN UNCONVERTED IMPERIAL ONE, and the sweep has to say so.
          The house rule is metric first with the imperial in brackets, and this sweep exists to catch a
          bracket the engine would fail to convert. But four Roman-roads cards write the distance the
@@ -257,7 +258,10 @@ async function shown(page, html) {
          docs/units-plan.md; this check is the one that can never be argued with. */
       const SCALE = /(?:\bcentigrade\b|\bCelsius\b|\bFahrenheit\b|\bdegrees?\s+[CF]\b)/;
       const worded = [];
-      const wsweep = (s, where) => { if (typeof s === "string" && SCALE.test(strip(s))) worded.push(where); };
+      /* …EXCEPT THE TWO SCALES NAMED AS SCALES, "like Celsius and Fahrenheit" (ps-142, on interval scales; 2026-12-22): no figure, nothing to convert.
+         Only that pairing is let through, so "one degree centigrade" is still a fault. */
+      const NAMED = /\bCelsius (?:and|or) Fahrenheit\b/g;
+      const wsweep = (s, where) => { if (typeof s === "string" && SCALE.test(strip(s).replace(NAMED, ""))) worded.push(where); };
       walk(wsweep);
       check("...and no temperature is written in WORDS, where no bracket sweep can reach it",
         worded.length === 0, worded.length ? worded.length + ": " + worded.slice(0, 4).join(" | ") : "0 of " + (win.CARD_DATA || []).length + " cards");
@@ -265,6 +269,7 @@ async function shown(page, html) {
       check("...(and that sweep is live)",
         SCALE.test("raise one litre of water by one degree centigrade.") &&
         SCALE.test("19.9 degrees Celsius (67.8 Fahrenheit)") &&
+        !SCALE.test("an arbitrary zero, like Celsius and Fahrenheit, whereas".replace(NAMED, "")) &&
         !SCALE.test("about 14 degrees north of the equator") &&
         !SCALE.test("a high degree of autonomy"));
 
@@ -308,12 +313,12 @@ async function shown(page, html) {
       check("...and no conversion swallows a figure its bracket does not state",
         swallowed.length === 0, swallowed.length ? swallowed.length + ": " + swallowed.slice(0, 4).join(" | ") : "every run accounted for");
       // ...and the rule still fires: gw-707's own sentence as it stood before the Sep 2026 fix
-      const LIVE = [];
+      const before = swallowed.length;   // the corpus's own faults are the check above; this one counts only what is planted here (2026-12-22)
       eatsweep("totals have swung from 4,140 millimetres (163 inches) in 1981 to 1,420 millimetres (56 inches) in 1998", "PLANT");
       eatsweep("under two kilometres (about a mile) from the centre", "ARTICLE");
       eatsweep("40.1 of its 103 square kilometres (15 of 40 square miles)", "FRACTION");
       check("...(and that sweep is live, and lets the two legitimate shapes through)",
-        swallowed.length === 1 && swallowed[0].indexOf("PLANT") === 0, swallowed.join(" | "));
+        swallowed.length === before + 1 && swallowed[before].indexOf("PLANT") === 0, swallowed.slice(before).join(" | "));
       swallowed.length = 0;
 
       /* The three shapes that were unseen, pinned by hand in BOTH directions — a `by` run especially,
@@ -330,6 +335,13 @@ async function shown(page, html) {
         // ...and the sign is U+2212 alone: a dash HERE is a range separator, and swallowing one would take
         // the opening figure of the range with it
         ["a range dash is not a sign", "a hollow 10–7 kilometres (6 by 4 miles) across", "a hollow 10–7 kilometres across", "a hollow 6 by 4 miles across"],
+        // a unit named by its standard, a bushel, a power of ten and a yield by the hectare: 30 brackets on cards and terms showed both figures (2026-12-22)
+        ["short tons", "about 6,000 tonnes (6,600 short tons) a year", "about 6,000 tonnes a year", "about 6,600 short tons a year"],
+        ["US gallons", "held about 40,000 litres (10,600 US gallons) on average", "held about 40,000 litres on average", "held about 10,600 US gallons on average"],
+        ["nautical miles", "almost 3,700 kilometres (2,000 nautical miles) between", "almost 3,700 kilometres between", "almost 2,000 nautical miles between"],
+        ["a power of ten", "roughly 1.34 × 10¹⁶ kilometres (8.3 × 10¹⁵ miles) away", "roughly 1.34 × 10¹⁶ kilometres away", "roughly 8.3 × 10¹⁵ miles away"],
+        ["a yield by the hectare", "2,700 to 2,900 litres a hectare (31 to 33 bushels an acre) of grain", "2,700 to 2,900 litres a hectare of grain", "31 to 33 bushels an acre of grain"],
+        ["...and `long` is no filler: a length in a bracket is an ordinary one", "in 1907 (16 feet long)", "in 1907 (16 feet long)", "in 1907 (16 feet long)"],
         ["a hyphenated conversion still works", "a 175-metre (574-foot) drop", "a 175-metre drop", "a 574-foot drop"],
         ["the shared-unit pair still works", "averaging 151 centimetres (4 ft 11 in) and females 105 (3 ft 5 in).", "averaging 151 centimetres and females 105.", "averaging 4 ft 11 in and females 3 ft 5 in."],
         ["and an ordinary bracket is still safe", "in the 1920s (about 30 years later)", "in the 1920s (about 30 years later)", "in the 1920s (about 30 years later)"],

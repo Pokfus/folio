@@ -986,7 +986,7 @@ safe.
     eg-304  North Riverside Palace
     eg-305  Great Temple of the Aten
     eg-306  Nefertiti
-    eg-307  Thutmose
+    eg-307  Nefertiti Bust
     eg-308  Meritaten
     eg-309  Amarna art
     eg-310  Gempaaten
@@ -1000,13 +1000,13 @@ safe.
     eg-318  Kiya
     eg-319  Smenkhkare
     eg-320  Neferneferuaten
-    eg-321  Ankhesenamun
+    eg-321  Tutankhamun
     eg-322  Restoration Stela
     eg-323  Maya
     eg-324  KV54
-    eg-325  KV62
+    eg-325  Tomb of Tutankhamun
     eg-326  Anubis Shrine
-    eg-327  Tutankhamun's meteoric iron dagger
+    eg-327  Mask of Tutankhamun
     eg-328  Chariots of Tutankhamun
     eg-329  Ay
     eg-330  Zannanza
@@ -1023,10 +1023,10 @@ safe.
     eg-338  Seti I
     eg-339  Temple of Seti I at Abydos
     eg-340  Abydos King List
-    eg-341  KV17
+    eg-341  Tomb of Seti I
     eg-342  Shasu
-    eg-343  Ozymandias
-    eg-344  Muwatalli II
+    eg-343  Ramesses II
+    eg-344  Battle of Kadesh
     eg-345  Kadesh inscriptions
     eg-346  Egyptian–Hittite peace treaty
     eg-347  Maathorneferure
@@ -1034,7 +1034,7 @@ safe.
     eg-349  Abu Simbel
     eg-350  Ramesseum
     eg-351  Nefertari
-    eg-352  QV66
+    eg-352  Tomb of Nefertari
     eg-353  Khaemweset
     eg-354  KV5
     eg-355  Statue of Ramesses II
@@ -1048,12 +1048,12 @@ safe.
     eg-363  Setnakhte
     eg-364  Ramesses III
     eg-365  Medinet Habu
-    eg-366  Peleset
+    eg-366  Sea Peoples
     eg-367  Libu
     eg-368  Deir el-Medina strikes
     eg-369  Harem conspiracy
     eg-370  Ramesses VI
-    eg-371  Alashiya
+    eg-371  Late Bronze Age collapse
     eg-372  Beth Shean
     eg-373  Abbott Papyrus
     eg-374  Mayer Papyri
@@ -1065,7 +1065,7 @@ safe.
     eg-380  Tale of Two Brothers
     eg-381  Papyrus Harris 500
     eg-382  Late Ramesside Letters
-    eg-383  Ostracon BM EA 5634
+    eg-383  Deir el-Medina absence register (Ostracon BM EA 5634)
     eg-384  Younger Memnon
     eg-385  Wadi es-Sebua
     eg-386  Nauri Decree
@@ -1077,7 +1077,7 @@ safe.
 ### Thebes, Karnak and the royal tombs — `eg-thebes`
 
     eg-391  Thebes
-    eg-392  Temple of Khonsu
+    eg-392  Karnak
     eg-393  Precinct of Amun-Re
     eg-394  Great Hypostyle Hall
     eg-395  Lateran Obelisk
