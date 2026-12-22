@@ -480,14 +480,6 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | event | the collection says | source |
 |---|---|---|
 | the fall of the Qin: the revolt / the surrender / also dated | 209 BCE / 206 BCE / 207 BCE | `cnh-212`, as `cnh-191` |
-| the Three Kingdoms / three emperors at once | 220 – 280 CE / 229 CE | `cnh-273` |
-| Guandu | 200 CE | `cnh-275` |
-| Red Cliffs | 208 CE | `cnh-276` |
-| Cao Wei founded / ended (de Crespigny) / also dated | 220 CE / 266 CE / 265 CE | `cnh-277` |
-| Shu Han founded / surrendered | 221 CE / 263 CE | `cnh-279` |
-| the Longzhong plan | 207 CE | `cnh-282` |
-| the Northern Expeditions (de Crespigny 1991 ends them in 233) | 228 – 234 CE | `cnh-283` |
-| Eastern Wu independent / imperial / surrendered | 222 CE / 229 CE / 280 CE | `cnh-284` |
 | tuntian revived / abolished by Wei / again by Jin | 196 CE / 264 CE / 266 CE | `cnh-287` |
 | the nine-rank system introduced | c. 220 CE | `cnh-288` |
 | the Records compiled / Pei Songzhi's commentary | c. 280 – 297 CE / 429 CE | `cnh-290` |
@@ -569,6 +561,21 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | the Yellow Turban Rebellion breaks out / Guangzong / Wan stormed / a late band kills the king of Ji'nan | second month (March) 184 CE / tenth month 184 / 11 January 185 / 24 November 207 | Emperor Huan and Emperor Ling 349–71; To Establish Peace 362 (`cnh-268`) |
 | Zhang Jue | no birth date recorded; active over ten years before 184; d. 184 CE | Hou Hanshu 71; Emperor Huan and Emperor Ling 346–65 (`cnh-269`) |
 | Dong Zhuo | seizes the court Sept. 189; Chancellor of State Nov. 189; court moved and Luoyang burned spring 190; Grand Preceptor 191; killed 22 May 192 | To Establish Peace; Bielenstein 1976, 89 (`cnh-270`) |
+| Yuan Shao: leader of the alliance / General-in-Chief / death | early 190 / offered late 196, conferred third month 197 / 28 June 202 CE (birth unknown) | *Zizhi tongjian* 59–64 with de Crespigny’s notes; *Hou Hanshu* 9 (`cnh-271`) |
+| Emperor Xian: born / enthroned / abdicated / died | 181 / 28 September 189 / late 220 (25 November or 11 December) / 21 April 234 CE | *Zizhi tongjian* with de Crespigny’s notes; *Hou Hanshu* 9 (`cnh-272`) |
+| Three Kingdoms: start / third emperor / Shu falls / Jin founded / Wu falls | 220 / 23 June 229 / 263 / 4 February 266 / 280 CE | de Crespigny 1991, 17–18, 23, 35 (`cnh-273`) |
+| Cao Cao: born / Chancellor / Duke / King / died | 155 / 208 / fifth month 213 / fifth month 216 / 15 March 220 CE | *Zizhi tongjian* 65–69 with de Crespigny’s notes; *Sanguozhi* 1 (`cnh-274`) |
+| Guandu | eighth to tenth month of 200 CE at the camps; Wuchao burned in the tenth month | *Zizhi tongjian* 63; *Sanguozhi* 1, 6 (`cnh-275`) |
+| the Battle of Red Cliffs | winter 208–209 CE (probably about the end of 208) | de Crespigny, *Generals of the South*, 215–16 (`cnh-276`) |
+| Cao Wei: founded / Sima coup / conquers Shu Han / ends | 11 December 220 / early 249 / winter 263 / 4 February 266 (often given as 265) | de Crespigny 1991, 12, 23, 34–35 (`cnh-277`) |
+| Cao Pi: born / heir / emperor / died | winter 187 / 217 / 11 December 220 / 29 June 226 CE | *Sanguozhi* 2; de Crespigny 1991, 11–12, 32 (`cnh-278`) |
+| Shu Han: Chengdu taken / founded / Zhuge Liang dies / surrenders | 214 / 15 May 221 / 234 / winter 263 CE | de Crespigny 1991, 12, 21–23 (`cnh-279`) |
+| Liu Bei: born / takes Chengdu / emperor / defeated at Yiling / died | 161 / summer 214 / 15 May 221 / summer 222 / June 223 CE | *Sanguozhi* 32; de Crespigny 1991, 12–13, 21–22 (`cnh-280`) |
+| Zhuge Liang | 181 – 234 CE; joins Liu Bei 207; mission to Sun Quan 208; regent 223 – 234; south subdued 225; five campaigns 228 – 234 | Tillman 2002, 60; de Crespigny 1991, 22; Sanguozhi 35 (`cnh-281`) |
+| Longzhong Plan | 207 CE (Jian'an 12); Yi won 214; Jing lost 219 | To Establish Peace 363–66; de Crespigny 1991, 12, 22 (`cnh-282`) |
+| Zhuge Liang's Northern Expeditions | spring 228, winter 228, 229, 231, 234 CE (five); at Hanzhong 227; Wudu and Yinping 229; death autumn 234 | Sanguozhi 35; Tillman 2002, 60 (`cnh-283`) |
+| Eastern Wu | King of Wu 221; independent autumn 222; emperor 23 June 229; capital to Jianye autumn 229; fleet to Yizhou 230; surrender spring 280 | Generals of the South 334, 352, 365, 372; de Crespigny 1991, 18 (`cnh-284`) |
+| Sun Quan | 182 – 252 CE; succeeds 200; Red Cliffs 208; takes Jing 219; King of Wu 221; independent 222; emperor 23 June 229; heir deposed 250 | Generals of the South 168, 334, 352, 372 (`cnh-285`) |
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
@@ -1345,6 +1352,16 @@ cnh-267: 289
 cnh-268: 184; 185
 cnh-269: 184
 cnh-270: 189; 190; 192
+cnh-276: 208; 209
+cnh-277: 220; 249; 263; 266
+cnh-278: 187; 217; 220; 226
+cnh-279: 221; 223; 234; 263
+cnh-280: 161; 214; 221; 222; 223
+cnh-281: 181; 207; 223; 228; 234
+cnh-282: 207; 219
+cnh-283: 228; 229; 234
+cnh-284: 222; 229; 280
+cnh-285: 182; 200; 208; 229; 252
 cnh-302: 300; 313; 316; 317
 cnh-309: 337; 357; 385; 383
 cnh-312: 232; 310; 349
