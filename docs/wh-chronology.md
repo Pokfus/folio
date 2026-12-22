@@ -497,90 +497,98 @@ Filled batch by batch, from the source each row names.
 | Vikings: Viking Age / also dated / Iceland / L'Anse aux Meadows | 793 – 1066 CE / c. 750 – 1050 CE / from the 870s / 1021 CE | Jackson et al. 2018; Speidel et al. 2025; Schmid et al.; Kuitems et al. 2022 (`wh-498`) |
 | Lindisfarne: founded / raid / monks left | 635 / 793 (Chronicle's 8 January is a miscount; Simeon's History of the Church of Durham has 7 June, modern accounts 8 June) / 875 CE | Anglo-Saxon Chronicle; Simeon; Story, English Heritage (`wh-499`) |
 | Alfred the Great: born (Chronicle / Asser) / reigned / Edington / died | 848 / 849 / 871 – 899 / 878 / 26 October 899 CE | Anglo-Saxon Chronicle; Asser (`wh-500`) |
-| Vinland: wood felled / sagas date it / bishop's voyage | 1021 / c. 1000 / 1121 CE | Kuitems et al.; Wallace (`wh-501`; `wh-502` and `wh-503` are `undatable`) |
-| Norman Conquest: landed / Hastings / crowned | 28 September / 14 October / 25 December 1066 CE | Coad; Bayeux Museum (`wh-504`) |
+| Vinland: sagas date it / wood felled / first recorded / bishop's voyage | c. 1000 / 1021 / c. 1075 / 1121 CE | Wallace; Kuitems et al.; Olson (`wh-501`; `wh-502` and `wh-503` are `undatable`) |
+| Norman Conquest: Hastings / crowned / risings crushed | 14 October 1066 / 25 December 1066 / 1067 – 1071 CE (landed 28 or 29 September 1066) | *Anglo-Saxon Chronicle*; Coad; Bayeux Museum (`wh-504`) |
 | Domesday Book: ordered / surveyed | Christmas 1085 / 1086 CE | The National Archives (`wh-505`) |
-| Crusades: usual span | 1095 – 1291 CE | Encyclopedia of Religion (`wh-506`) |
-| First Crusade: Clermont / Antioch / Jerusalem | 18 – 28 November 1095 / 3 June 1098 / 15 July 1099 CE | Fordham Sourcebook; Riley-Smith (`wh-507`) |
-| Knights Templar: founded / rule / arrests / suppressed | 1118 – 1119 / January 1129 / 13 October 1307 / 22 March 1312 CE | William of Tyre; Barber (`wh-508`; `wh-509` is `undatable`) |
-| Gothic architecture: St-Denis choir / Canterbury fire | 11 June 1144 / 1174 CE | Suger; Canterbury Cathedral (`wh-510`) |
+| Crusades: usual span / Jerusalem taken / lost / Acre | 1095 – 1291 CE / 15 July 1099 / 2 October 1187 / 1291 CE | Encyclopedia of Religion; Barber (`wh-506`) |
+| First Crusade: council of Clermont / call / Antioch / Jerusalem | 18 – 28 November 1095 / 27 November 1095 / 3 June 1098 / 15 July 1099 CE | Krey; Throop; Smith (`wh-507`) |
+| Knights Templar: founded / Rule / arrests / suppressed | c. 1118 – 1120 / January 1129 / 13 October 1307 / 22 March 1312 CE | William of Tyre (1118), Barber (1119), Burgtorf (1120) (`wh-508`) |
+| Castle: origins / into England / stone keeps / concentric | c. 800 – 1000 / 1066 / c. 1100 – 1200 / c. 1200 – 1300 CE | MacLean; English Heritage (`wh-509`) |
+| Gothic architecture: Saint-Denis choir / Canterbury fire / Beauvais collapse | 11 June 1144 / 1174 / 1284 CE | Basilica of St Denis; Gervase; Rodríguez Elizalde (`wh-510`) |
 | medieval university: Bologna by custom / Paris statutes / Gregory IX | 1088 / 1215 / 13 April 1231 CE | University of Bologna; Courçon; Gregory IX (`wh-511`) |
 | Thomas Aquinas: born / Summa / died / canonised | c. 1224 – 1225 / c. 1265 – 1273 / 7 March 1274 / 18 July 1323 CE | Torrell (Marquette); Pasnau (`wh-512`) |
 | Magna Carta: sealed / annulled / confirmed | 15 June 1215 / 24 August 1215 / 1297 CE | Phillips; British Library (`wh-513`; `wh-514` is `undatable`) |
-| Hanseatic League: first diet / Stralsund / last diet | c. 1356 – 1358 / 1370 / 1669 CE | Landesmuseum MV; Ewert and Selzer (`wh-515`) |
-| Black Death: pandemic / Chüy tombstones | 1346 – 1353 / 1338 – 1339 CE | Spyrou et al. (`wh-516`) |
-| peasant revolt: ordinance / Jacquerie / English rising | 1349 / 1358 / 1381 CE | McGlynn; London Museum (`wh-517`) |
+| Hanseatic League: general diets from / Stralsund / last diet | 1356, 1358 or 1379 (disputed) / 1370 / 1669 CE | Jahnke 2013; Union of Cities THE HANSA; Ewert and Selzer (`wh-515`) |
+| Black Death: pandemic / Chüy tombstones / toll | 1346 – 1353 / 1338 – 1339 CE / c. 30 – 60% of people, disputed | Spyrou et al.; Klunk et al.; Izdebski et al. (`wh-516`) |
+| peasant revolt: Jacquerie / English rising / Catalan war / German war | 28 May 1358 / June 1381 / 1462 – 1486 / 1525 CE | Firnhaber-Baker; People of 1381; Freedman; Roper (`wh-517`) |
 | Hundred Years' War: usual dating / Brétigny / Troyes | 1337 – 1453 / 1360 / 1420 CE | Runyan; IHR (`wh-518`) |
 | Joan of Arc: lived / Orléans / captured / annulled | c. 1412 – 30 May 1431 / 8 May 1429 / 23 May 1430 / 7 July 1456 CE (the 14 July 1430 summons was not the handover) | Murray; Barrett (`wh-519`) |
-| Reconquista: conquest to Granada / Las Navas / dictionary sense | 711 – 2 January 1492 / 16 July 1212 / 1936 CE | Drayson; García Sanjuán (`wh-520`) |
+| Reconquista: conquest / Covadonga (traditional) / Toledo / Las Navas / Granada / Moriscos expelled | 711 / 718 or 722 / 1085 / 16 July 1212 / 2 January 1492 / 1609–1614 CE | García Sanjuán; Chalmeta; Bernabé-Pons (`wh-520`) |
 | Sui dynasty: ruled / reunified / Daxing / Goguryeo wars | 581 – 618 / 589 / 582 – 583 / 612 – 614 CE | Theobald; Xiong (`wh-521`) |
-| Grand Canal: Sui works / oldest section / Yuan works / World Heritage | 587 – 610 CE / 486 BCE / 1276 – 1291 CE / 2014 | Theobald; Dong (`wh-522`) |
+| Grand Canal: Sui works / oldest section / Yuan works / World Heritage | 587 – 610 CE / 486 BCE / 1276 – 1293 CE / 2014 | Theobald; Huang; Tang; Dong (`wh-522`) |
 | Tang dynasty: ruled / Zhou interregnum / revolt / dated print | 618 – 907 / 690 – 705 / 755 / 868 CE | Theobald; Linda Hall Library (`wh-523`) |
-| Chang'an: Daxing / capital / rebels / Tibetan sack | 582 / 583 – 904 / 756 / 763 CE | Hsueh; Theobald; Kempf et al. (`wh-524`) |
-| imperial examination: often dated / Ming form / abolished | c. 605 CE / 1384 CE / 2 September 1905 | Bai and Jia; Theobald; Nylan (`wh-525`) |
-| woodblock printing: Japanese dharani / dated book / classics cut | 764 – 770 / 868 / 932 – 953 CE | Kornicki; Wolfson-Ford (`wh-526`) |
+| Chang'an: Daxing / capital / rebels / Tibetan sack / Huang Chao / wards | 582 / 583 – 904 / 756 / 763 / 881 – 883 CE / about 110 wards | Xiong; Hsueh; Theobald; Kempf et al. (`wh-524`) |
+| imperial examination: took shape / often dated / self-nomination / Ming form / abolished | 581 – 618 CE / 605 / 622 / 1384 / 2 September 1905 | Wang and Yang; Bai and Jia; Theobald (`wh-525`) |
+| woodblock printing: Japanese prayers / dated book / classics cut | 764 – 770 / 868 / 932 – 953 CE | Kornicki; Wolfson-Ford (`wh-526`) |
 | An Lushan Rebellion: fought / began / Chang'an lost / retaken | 755 – 763 / December 755 / 756 / 757 CE | Larson; Theobald; Deng (`wh-527`) |
-| Song dynasty: ruled / Northern Song / Southern Song | 960 – 1279 / 960 – 1127 (or 1126) / 1127 – 1279 CE | Lorge; Theobald (`wh-528`) |
-| paper money: private notes / state office / huizi / Yuan notes | c. 990 – 1023 / 1023 / 1161 / 1260 CE | von Glahn; Theobald (`wh-529`) |
-| gunpowder: earliest recipes / fire lance / Kaifeng bombs | 1044 / 1132 / 1232 CE | Lorge; Andrade (`wh-530`) |
-| compass: needle / sea use written / Europe | c. 1087 / c. 1119 / c. 1187 | Di Domenico et al.; Price (`wh-531`) |
-| movable type: reported made / wooden type | 1041 – 1048 / c. 1297 | Di Domenico et al.; Asia for Educators (`wh-532`) |
-| Neo-Confucianism: masters lived / ban / exam text | 1011 – 1200 / 1196 / 1313 | Berthrong; Gordley (`wh-533`) |
-| porcelain: Tang white ware / Meissen / Jesuit letters | 618 – 907 CE / 1710 / 1712 and 1722 | Krahl; Finlay (`wh-534`) |
-| Yuan dynasty: dynasty / all China / Dadu begun | 1271 – 1368 / 1279 – 1368 / 1267 | Theobald (`wh-535`) |
-| Marco Polo: born / in Asia / book dictated / will | c. 1254 / c. 1271 – 1295 / 1298 / 1324 | Yule; Andreose (`wh-536`) |
-| Mongol invasions of Japan: letter dated / reached / fleets | 1266 / 1268 / 1274 and 1281 | Chase; Delgado; Ikeda (`wh-537`) |
-| Muromachi period: period / courts reunited / Ōnin War | 1338 – 1573 / 1392 / 1467 – 1477 | Conlan; Segal (`wh-538`; `wh-539` is `undatable`) |
-| Goryeo: kingdom / Gaegyeong / peninsula united | 918 – 1392 / 919 / 936 CE | Heo; Shin; Song (`wh-540`) |
-| metal movable type: earliest record / oldest surviving / Joseon foundry / Gabin fount | 1234 / 1377 / 1403 / 1434 | Lee Jae-jeong; BnF; Chon (`wh-541`) |
-| Heian period: capital moved / period / Genpei War | 794 / 794 – 1185 / 1180 – 1185 CE | Princeton University Art Museum; Asia for Educators (`wh-542`) |
-| the Tale of Genji: diary covers / complete by / first English version / Waley's English | 1008 / 1020 CE / 1882 / 1925 – 1933 | Tyler; McCormick; Henitiuk (`wh-543`) |
-| samurai: levies ended / Gempei War / swords banned | 792 / 1180 – 1185 / 1876 CE | Friday; Culeddu; Yamada (`wh-544`) |
-| Kamakura shogunate: founded (by whose count) / Jōkyū / Jōei Code / ended | 1180 – 1192 / 1221 / 1232 / 1333 CE | Kamakura Citizen Net; Brinkley (`wh-545`) |
-| Harsha: reigned / Kanauj assembly | 606 – 647 / 643 CE | Lee (`wh-546`) |
-| Chola dynasty: Rajaraja I / Kadaram raid / Tanjore record | 985 / c. 1025 / 1030 – 1031 CE | Venkayya; Tran and Nguyen (`wh-547`) |
-| Delhi Sultanate: sultanate / Iltutmish / Alauddin Khalji / Timur | 1206 – 1526 / 1211 – 1236 / 1296 – 1316 / 1398 – 1399 CE | Hambly (`wh-548`) |
+| Song dynasty: ruled / Northern Song / Kaifeng fell / Southern Song / Hangzhou taken | 960 – 1279 / 960 – 1127 / winter of 1126 – 1127 / 1127 – 1279 / 1276 CE | Lorge; Theobald (`wh-528`) |
+| paper money: private notes / state office / huizi / Yuan notes issued / sole legal money / Stockholm | 990s / 1023 – 1024 / 1161 / 1260 / 1271 / 1661 CE | von Glahn 2026 (1024); Theobald; Guan, Palma and Wu; Riksbank (`wh-529`) |
+| gunpowder: earliest warning / recipes / fire lance / iron bombs / oldest dated gun | c. 800 – 900 / 1044 / 1132 / 1231 / 1298 CE | Lorge; Andrade (`wh-530`) |
+| Compass: iron fish (Wujing zongyao) / Shen Kuo’s needle / at sea (Zhu Yu) / Neckam | 1044 / c. 1088 / 1119 / c. 1187 CE | IEEE; Schmidl 1996–97; Price 1959 (`wh-531`) |
+| movable type: Bi Sheng / Zhou Bida / Wang Zhen / Gutenberg Bible | 1041 – 1048 / 1193 / c. 1297 / c. 1455 | Cheng 2023; Asia for Educators; BnF (`wh-532`) |
+| Neo-Confucianism: masters lived / ban / Zhu Xi in the temple / exam text | 1017 – 1200 / 1196 – 1202 / 1241 / 1313 – 1905 | Berthrong; De Weerdt et al.; Tillman (`wh-533`) |
+| Porcelain: proto-porcelain / Eastern Han celadon / blue-and-white / Arita / Dresden and Meissen | by c. 1600 BCE / 25 – 220 CE / from about 1300 / 1610s / 1708 – 1710 CE | Li et al. 2015; Chen and Yang 2026; Warwick; Japan Tourism Agency; Heimann 2025; SFO Museum (`wh-534`) |
+| Yuan dynasty: north China conquered / proclaimed / all China / count / fell | 1211 – 1234 / 1271 / 1279 / 1290 / 1368 | Frank 2025; Theobald; Yuan shi 58 (`wh-535`) |
+| Marco Polo: born / in Asia / book dictated / will | c. 1254 / c. 1271 – 1295 / 1298 / 9 January 1324 (dead by June 1325) | Yule; Andreose; Barker (`wh-536`) |
+| Mongol invasions of Japan: letter reached Japan / fleets / claimed troops | 1268 / 1274 and 1281 / 23,000 to 33,000 and 140,000 (chronicle totals) | National Archives of Japan; Conlan; Delgado; Goryeosa 28 (`wh-537`) |
+| Muromachi period: period / courts reunited / Ōnin War | 1336 or 1338 – 1573 / 1392 / 1467 – 1477 | Hall; Segal (`wh-538`) |
+| Zen: took shape in China / Eisai returned / Dogen in China | c. 500 – 1000 CE / 1191 / 1223 – 1227 | Hershock (SEP); Rinnou.net; Heine (`wh-539`) |
+| Goryeo: kingdom / peninsula united / Mongol invasions | 918 – 1392 / 936 CE / 1231 – 1259 | Heo; Song; Robinson; Encyclopedia of Korean Culture (`wh-540`) |
+| metal movable type: earliest record / oldest accepted survivor / first Joseon type / Gutenberg Bible | 1234 – 1241 / 1377 / 1403 / c. 1455 | Encyclopedia of Korean Culture; Ok; Shin et al.; University of Utah (`wh-541`) |
+| Heian period: capital moved / Fujiwara regency / retired emperors / end | 794 / 858 / 1086 / 1185 CE | Cambridge History of Japan 2; Princeton University Art Museum; Hurst (`wh-542`) |
+| the Tale of Genji: partly written by / read (‘fifty-odd’ chapters) / first partial English version | 1008 / early 1020s CE / 1882 | Tyler; McCormick; World History Commons; Henitiuk (`wh-543`) |
+| samurai: levies ended / first warrior government / Korean invasions / Tokugawa period / swords banned / Satsuma | 792 / 1180s / 1592 – 1598 / 1600 – 1868 / 1876 / 1877 CE | Friday; Matsui; Yamada (`wh-544`) |
+| Kamakura shogunate: founded (by whose count) / Jōkyū / Jōei Code / Mongol invasions / ended | 1180, 1185 or 1192 (the older schoolbook date) / 1221 / 1232 / 1274, 1281 / 1333 CE | McCarty; Mochida; Jinno; Friday (`wh-545`) |
+| Harsha: reigned / defeated by Pulakeshin II / Kanauj assembly | 606 – 647 / before 635 / 643 CE | Lee; Aihole inscription (`wh-546`) |
+| Chola dynasty: revival / Rajaraja I / Srivijaya raid / last record | c. 850 – 900 / 985 / 1025 / 1279 CE | Krishna Sastri; Venkayya; Kulke; Balasubrahmanyam (`wh-547`) |
+| Delhi Sultanate: sultanate / Alauddin Khalji / Timur sacks Delhi | 1206 – 1526 / 1296 – 1316 / 1398 CE | Hambly; Library of Congress (`wh-548`) |
 | Vijayanagara Empire: founded (traditional) / Talikota | c. 1336 / 1565 CE | Sewell; Piotter (`wh-549`; `wh-550` is `undatable`) |
-| Islam in India: Sind / second Tarain | 711 – 713 / 1192 CE | Lapidus; Datta (`wh-551`) |
-| Indo-Islamic architecture: mosque dated / Alai Darwaza | 1191 – 1196 / 1310 – 1311 CE (sources differ) | Khan and Bila (`wh-552`; `wh-553` is `undatable`) |
-| Srivijaya: earliest stones / Chola raid | 682 – 686 / 1025 CE | Alnoza; Kulke (`wh-554`) |
-| Majapahit: founded / once read as end | c. 1293 / 1478 CE | Hall; Tjahjono (`wh-555`) |
-| Khmer Empire: reported start / Jayavarman VII / conventional end | 802 / 1181 – 1218 / 1431 CE | Carter (`wh-556`) |
-| Angkor Wat: built / pilgrim texts | c. 1113 – 1150 / 1541 – 1747 CE | Univ. of Chicago DSAL; Carter (`wh-557`) |
-| Pagan Kingdom: usual dates / Thaton / king flees | 1044 – 1287 / 1057 / 1284 CE | Mezzino; Quaritch Wales (`wh-558`) |
-| Đại Việt: Đại Cồ Việt / named (annals) / Ming rule | 968 / 1054 / 1407 – 1428 CE (Bạch Đằng 938, kingship 939) | Ku; Đinh (`wh-559`; `wh-560` is `undatable`) |
+| Islam in India: Sind / second Tarain / slave commanders rule / Muinuddin Chishti dies | 711 – 713 / 1192 / 1206 / 1236 CE | Lapidus; Haig; Jackson; Nath (`wh-551`) |
+| Indo-Islamic architecture: Delhi mosque begun / Alai Darwaza completed / Taj Mahal begun | 1190s / 1311 (15 Shawwal 710 AH) / 1632 CE | Agarwal; Bain; Dirlam (`wh-552`; `wh-553` is `undatable`) |
+| Srivijaya: Yijing / earliest stones / Chola raid | 671 / 680s (682 or 683 – 686) / 1025 CE; capital to Jambi late 11th century | Takakusu; Manguin; Kulke (`wh-554`) |
+| Majapahit: founded / Hayam Wuruk / falls to Demak | 1293 / 1350 / between about 1519 and 1527 CE (1478 is the fall of one king) | Hall; Gomperts; Tjahjono; Sunarso (`wh-555`) |
+| Khmer Empire: reported start / Jayavarman VII / conventional end (Angkor taken by Ayutthaya) | 802 / c. 1181 – 1218 / 1431 CE | Baker and Pasuk; Nietupski (`wh-556`) |
+| Angkor Wat: built / Japanese pilgrims’ texts | c. 1113 – 1150 / 1612 – 1632 CE | Univ. of Chicago DSAL; Ishizawa (`wh-557`) |
+| Pagan Kingdom: chronicle date of walls / usual dates / Thaton (tradition) / king flees (annals) | 849 / 1044 – 1287 / 1057 / 1284 CE | Mezzino; Aung-Thwin; Stadtner (`wh-558`) |
+| Đại Việt: independence / Đại Cồ Việt / named (annals) / Ming rule / Vijaya taken / name replaced | 938 – 939 / 968 / 1054 / 1407 – 1427 / 1471 / 1804 CE (last Ming troops leave January 1428; Lê dynasty 1428) | Ku; Trần Thị Xuân; Sun (`wh-559`; `wh-560` is `undatable`) |
 | Borobudur: built / cleared / van Erp / UNESCO project | c. 780 – 850 / 1814 / 1907 – 1911 / 1973 – 1983 CE | Iwamoto; Krom (`wh-561`) |
-| Anuradhapura: village / Chola conquest | c. 800 – 700 BCE / 993 – 1017 CE | Coningham et al.; Sastri; Geiger (`wh-562`; `wh-563` and `wh-564` are `undatable`) |
-| Malacca Sultanate: first recorded / ruler made king / Portuguese took | 1403 / 1405 / 1511 CE | Wade (Ming Shilu); Pires (`wh-565`) |
-| Ghana Empire: Awdaghust / al-Bakri wrote / conquest claim | 1054 / c. 1067 / 1076 (disputed) CE | Masonen and Fisher; Conrad and Fisher (`wh-566`) |
-| Sijilmasa: founded (tradition) / Ibn Battuta leaves / revolt / Leo sees ruins | c. 757 – 758 / 14 February 1352 / c. 1393 / c. 1510 CE | Villar; Gibb and Beckingham (`wh-567`) |
-| Mali Empire: Kirina (one reckoning) / Ibn Battuta at Mali / Timbuktu lost / Gambia held | c. 1235 / 1352 – 1353 / c. 1433 / 1594 CE | Niane; Gibb and Beckingham; Ly-Tall (`wh-568`; `wh-569` is `""`) |
-| Mansa Musa: reigned / pilgrimage | c. 1312 – 1337 / 1324 – 1325 CE | British Library; Northwestern University (`wh-570`) |
-| Timbuktu: said founded (al-Sa'di) / Musa's visit / Songhai takes / Moroccans take | c. 1100 / c. 1325 / 1468 / 1591 CE | al-Sa'di; Cissoko (`wh-571`) |
-| Songhai Empire: Sonni Ali / Askia Muhammad / Tondibi | 1464 – 1492 / 1493 – 1528 / March 1591 CE (12 April in the *Tarikh es-Soudan*) | Cissoko; Kaba (`wh-572`) |
-| Kanem–Bornu: first Muslim mai / letter to Cairo / court to Bornu | c. 1086 – 1097 / 1391 – 1392 / c. 1400 CE (Barth, Palmer; al-Qalqashandi) | Barth; Palmer; Fisher (`wh-573`) |
-| Hausa Kingdoms: Yaji / Rumfa / Askia's raid | c. 1349 – 1385 / c. 1463 – 1499 / c. 1513 CE (Palmer's reckoning; Brown's note) | Palmer (`wh-574`) |
-| Kingdom of Benin: independent / Portuguese reach / Nyendael | c. 1200 – 1897 / c. 1486 / 1702 CE | Bondarenko and Roese; Roth (`wh-575`) |
-| Benin Bronzes: plaques made / looted / returns began | c. 1500 – 1700 / 1897 / 2022 CE | Cleveland Museum of Art; Staatliche Museen zu Berlin (`wh-576`) |
-| Swahili coast: culture begins / stone towns / autonomy wanes | c. 600 – 700 / c. 1000 – 1100 / c. 1500 – 1600 CE | Brielle et al. (`wh-577`) |
-| Kilwa Kisiwani: first settled / first coins / Ibn Battuta / Portuguese fort | c. 800 – 900 / c. 980 – 1000 / 1331 / 1505 – 1507 CE | Horton et al.; Barbosa (`wh-578`) |
-| Great Zimbabwe: occupied / walls begun / older peak view | c. 1000 – 1800 / c. 1200 / 1300 – 1450 CE | Chirikure (`wh-579`) |
-| Kingdom of Kongo: founding story / Portuguese come / king baptised / Afonso | c. 1350 / 1482 – 1483 / 1491 / 1506 – 1543 CE | Thornton (`wh-580`) |
-| Zagwe dynasty: ruled (Piovanelli) | c. 1137 – 1270 CE (Derat: from the 11th century; Muehlbauer: 12th) | Piovanelli; Derat; Muehlbauer (`wh-581`) |
-| Lalibela: occupied from / UNESCO listing | c. 900 – 1000 CE / 1978 | Bosc-Tiessé et al.; UNESCO (`wh-582`; `wh-583`, `wh-584` are `undatable`) |
-| Makuria: royal tombs / baqt / throne hall a mosque | c. 450 – 550 / 651 – 652 / 29 May 1317 CE | Then-Obłuska; Khan (`wh-585`; `wh-586` and `wh-587` are `undatable`) |
-| the Xiongnu: empire founded / split / the northern Xiongnu defeated | 209 BCE / 48 CE / 89 – 91 CE | de Crespigny (`wh-588`) |
-| Huns: reached Europe / Nedao | c. 370 – 376 / 454 CE | Gnecchi-Ruscone et al.; Maenchen-Helfen (`wh-589`) |
-| Attila: joint rule began / Bleda killed / Gaul / died | c. 434 – 439 / 445 / 451 / 453 CE | Maenchen-Helfen (`wh-590`) |
-| Göktürks: founded / divided / second khaganate / Orkhon stones | 552 / 583 / c. 682 – 745 / 732 and 735 CE | Erkoç; Chen; Ross (`wh-591`) |
-| Khazars: khaganate / Sarkel / letters printed | c. 660 – 965 / c. 833 / 1577 CE | Howard-Johnston; Bury; Dunlop (`wh-592`) |
-| Genghis Khan: born (tradition) / proclaimed khan / died | c. 1162 / 1206 / 1227 CE | Asia for Educators; Cleaves (`wh-593`) |
-| Mongol Empire: founded / civil war | 1206 / 1260 – 1264 CE | Rashid al-Din; Cambridge History of the Mongol Empire (`wh-594`) |
-| Mongol conquests: frame / Jin war / Kalka / Rus' | 1206 – 1279 / 1211 – 1234 / 31 May 1223 / 1237 – 1240 CE | Büntgen and Di Cosmo; Theobald (`wh-595`; `wh-596` is `undatable`) |
-| Siege of Baghdad: siege began / caliph killed / Cairo caliphs | January 1258 / 20 February 1258 / from 1261 CE | Le Strange; Rashid al-Din via Yule (`wh-597`) |
-| Golden Horde: state / Özbeg Khan / breakup | c. 1260 – 1502 / 1313 – 1341 / 1359 CE (`ru-100` has 1242) | Favereau and Pochekaev; Hautala; Schamiloglu (`wh-598`) |
-| Timur: born / ruled / Clavijo's visit | 1336 / 1370 – 1405 / 1404 CE | Clavijo; Milwright and Baboula (`wh-599`) |
-| Chinggisids: enthroned / Time of Troubles / Crimean Khanate / Kazakh charter | 1206 / 1359 – 1380 / 1441 – 1783 / 1822 CE | Munkh-Erdene; Landa; Başer (`wh-600`) |
+| Anuradhapura: village / capital / Chola conquest | c. 900 – 800 BCE / c. 400 – 300 BCE / 993 – 1017 CE | FU Berlin; Bebermeier et al.; Lucero et al.; Strickland; Sastri; Geiger (`wh-562`; `wh-563` and `wh-564` are `undatable`) |
+| Malacca Sultanate: founded / ruler made king / Portuguese took | c. 1400 / 1405 / August 1511 CE | OpenStax; Wade (Ming Shilu); Pires; Commentaries of Dalboquerque (`wh-565`) |
+| Ghana Empire: Awdaghust sacked / al-Bakri wrote / Soso overtake it | 1054 or 1055 / c. 1068 / c. 1200 CE | de Medeiros; OpenStax; Niane (`wh-566`; the conquest of 1076 is not a date: Conrad and Fisher) |
+| Sijilmasa: founded (tradition) / Marinid siege / Ibn Battuta leaves / revolt / Leo sees ruins | 757 or 758 / 1274 / February 1352 / c. 1393 / c. 1510 CE | Villar Iglesias; Gibb and Beckingham; Godener (`wh-567`) |
+| Mali Empire: Kirina (one reckoning) / height under Musa and Sulayman / Ibn Battuta at Mali / Timbuktu lost / Gambia held / broke up | c. 1235 / c. 1312 – 1360 / 1352 – 1353 / c. 1433 / 1594 / after c. 1600 CE | Niane; Gibb and Beckingham; Ly-Tall; Jansen (`wh-568`) |
+| Sundiata Keita: Kirina / reigned / died (estimates) | c. 1235 / c. 1235 – 1255 / c. 1255 CE | Niane; Gibb and Beckingham (`wh-569`; Delafosse’s reckoning has 1230 – 1255; Fauvelle 2025 rejects the whole sequence) |
+| Mansa Musa: reigned / pilgrimage | c. 1312 – 1337 (or 1307 – 1332) / 1324 – 1325 CE | British Library; Collet; Niane (`wh-570`) |
+| Timbuktu: said founded (al-Sa'di) / Musa takes it / Songhai takes / Moroccans take | c. 1100 / c. 1325 / 1468 / 1591 CE | al-Sa‘di; Cissoko; Abitbol (`wh-571`) |
+| Songhai Empire: Sonni Ali / Askia Muhammad / Tondibi | 1464 – 1492 / 1493 – 1529 (older books 1528) / March 1591 CE (12 March in Abitbol, 12 April in the *Tarikh es-Soudan*) | Cissoko; Blum and Fisher; Abitbol (`wh-572`) |
+| Kanem–Bornu: Sayfawa dynasty / court to Bornu / Idris Alooma | c. 1075 – 1846 / c. 1382 – 1387 / c. 1564 – 1596 CE | Lange; Barkindo; Magnavita (`wh-573`) |
+| Hausa Kingdoms: Rumfa of Kano / jihad of Uthman dan Fodio | c. 1463 – 1499 / 1804 – 1808 CE | Adamu; Last (`wh-574`) |
+| Kingdom of Benin: royal line begins (estimates) / Portuguese reach / British take the city | c. 1200 – 1300 / 1486 / February 1897 CE | Ryder; Bondarenko and Roese; Igbafe (`wh-575`) |
+| Benin Bronzes: plaques made / looted / returns | c. 1500 – 1700 / 1897 / 2022, 2025 and 2026 CE | Cleveland Museum of Art; Pitt Rivers Museum; Staatliche Museen zu Berlin; Euronews; University of Cambridge (`wh-576`) |
+| Swahili coast: culture begins / Islam spreads / Oman takes over | c. 600 – 700 / c. 780 – 1100 / 1698 CE | Brielle et al.; Wynne-Jones and Fleisher; Vernet (`wh-577`) |
+| Kilwa Kisiwani: first settled / first coral building and coins / Ibn Battuta / Portuguese sack | c. 800 – 900 / c. 980 – 1000 / 1331 / 1505 CE | Horton et al.; Mayr (`wh-578`) |
+| Great Zimbabwe: occupied / walls begun / height | c. 1000 – 1800 / c. 1200 / c. 1300 – 1500 CE | Chirikure et al. (`wh-579`) |
+| Kingdom of Kongo: founding / Portuguese come / king becomes Catholic / Afonso I / Mbwila | c. 1350 – 1400 / 1483 / 1491 / 1506 – 1543 / 1665 CE | Thornton; Royal Museum for Central Africa (`wh-580`) |
+| Zagwe dynasty: began / Lalibela attested / overthrown | c. 1000 – 1137 (unknown) / c. 1204, 1225 / 1270 CE | Derat 2010; Piovanelli (`wh-581`) |
+| Lalibela: people at the site / king attested / main work | by the 10th or 11th century / c. 1204, 1225 / c. 1200 – 1300 CE | Derat 2010; CNRS News; Muehlbauer 2020 (`wh-582`) |
+| Griot: Ibn Battuta’s account / word first printed (undatable craft) | 1350s / 1637 CE | Hale 1997; Gibb and Beckingham (`wh-583`) |
+| Ajami: Swahili manuscript / Borno Qur’an with notes / Sokoto poems (undatable practice) | 1652 / 1669 / c. 1800 CE | Samsom 2014; CSMC Hamburg 2025; Bobboyi 2008 (`wh-584`) |
+| Makuria: attack on Dongola / vassal of Egypt / throne hall a mosque / court leaves Dongola | 651 or 652 / 1276 / 29 May 1317 / c. 1365 CE | Jakobielski; Kropáček (*General History of Africa* III, IV) (`wh-585`) |
+| Eurasian Steppe: Yamnaya herders spread / modern horses spread / Virgin Lands | c. 3000 – 2500 / from c. 2200 BCE / 1954 – 1963 CE | Anthony; Librado 2024; Rolinski (`wh-586`, `undatable`) |
+| pastoral nomadism: early milk in Sudan / milking and riding in Mongolia | c. 4000 BCE / c. 3000 and c. 1200 BCE | Bleasdale; Wilkin (`wh-587`, `undatable`) |
+| the Xiongnu: empire founded / Baideng / a chanyu submits / split / the northern Xiongnu defeated | 209 BCE / 200 BCE / 51 BCE / winter of 48 – 49 CE / 89 – 92 CE | <i>Shiji</i>; Major and Cook; de Crespigny (`wh-588`) |
+| Huns: reached Europe / Goths on the Danube / Nedao / Dengizich killed | c. 370 / 376 / 454 / 469 CE | Hakenbeck and Büntgen; Maenchen-Helfen; Marcellinus (`wh-589`) |
+| Attila: born / joint rule began / Bleda killed / Gaul / Italy / died | unknown, perhaps c. 400 (another view: the 410s) / c. 434 / 445 / 451 / 452 / 453 CE | Maenchen-Helfen; Kulikowski; Marcellinus (`wh-590`) |
+| Göktürks: founded / divided / eastern half falls / western half defeated / second khaganate / Orkhon stones / overthrown | 552 / 583 / 630 / 659 / 680s – 745 / 732 and 735 / 745 CE | Erkoç; Di Cosmo et al.; Mackerras; Ross (`wh-591`) |
+| Khazars: khaganate / Arab victory / Sarkel / defeat by the Rus’ | c. 660 – 965 / 737 / c. 833 / 965 CE | Howard-Johnston; Bury; Dunlop (`wh-592`) |
+| Genghis Khan: born (tradition) / proclaimed khan / took Zhongdu / died | 1162 / 1206 / 1215 / August 1227 CE | Asia for Educators; Cleaves; Theobald; Fidarov (`wh-593`) |
+| Mongol Empire: founded / civil war | 1206 / 1260 – 1264 CE | Rashid al-Din; Cambridge History of the Mongol Empire; Theobald (`wh-594`) |
+| Mongol conquests: frame / Western Xia submits / Jin war / Kalka / Rus’ / Baghdad / Ain Jalut / Song war ends | 1206 – 1279 / 1209 / 1211 – 1234 / 1223 / 1237 – 1240 / 1258 / 3 September 1260 / 1279 CE | Büntgen and Di Cosmo; Wright; Theobald; Maiorov; Di Cosmo et al. (`wh-595`) |
+| Pax Mongolica: Rubruck / war cuts off the elder Polos / Pegolotti | 1253 – 1255 / 1260s / c. 1330 – 1340 CE | Rockhill; Yule; Yule and Cordier (`wh-596`, `undatable`) |
+| Siege of Baghdad: fighting began / caliph surrendered / caliph killed | 29 January / 10 February / 20 February 1258 CE | Rashid al-Din; De Re Militari; Yule (`wh-597`) |
+| Golden Horde: state / Özbeg Khan / civil war begins / Terek defeat / last remnant beaten | 1260s – 1502 / 1313 – 1341 / 1359 / 1395 / 1502 CE (`ru-100` counts Mongol rule over Rus’ from 1242) | Favereau and Pochekaev; Hautala; Schamiloglu; Landa; Bityukov (`wh-598`) |
+| Timur: born / ruled / Isfahan / Delhi / Baghdad / Ankara / died | 1336 / 1370 – 1405 / 1387 / December 1398 / 1401 / 1402 / February 1405 CE | Clavijo (ed. Markham); Browne; Ibn Arabshah; Allworth (`wh-599`) |
+| Chinggisids: title / Mongol great khans end / Crimean Khanate / Kazakh Middle Horde | 1206 / 1634 / 1441 – 1783 / 1822 CE | Munkh-Erdene; Başer; Beisembayeva (`wh-600`) |
 | Tikal: Classic era (one team's) / recorded arrival / last monument | 250 – 900 / 378 / 869 CE | Lentz et al. 2021; Houston et al.; Lentz et al. 2014 (`wh-601`) |
 | Classic Maya collapse: decline begins / fastest decline / Terminal Classic / stelae end | c. 750 / 750 – 850 / 800 – 1000 / by 998 CE | McCool et al.; Braun et al.; James et al. (`wh-602`) |
 | Chichen Itza: prominent / end (estimate) | c. 600 – 1000 / c. 1025 – 1050 CE | Barquera et al. 2024; James et al. 2025 (`wh-603`) |
@@ -1398,105 +1406,105 @@ wh-497: 800; 962; 1356; 1648; 1806
 wh-498: 793; 870; 1021; 1066
 wh-499: 635; 793; 875
 wh-500: 848; 849; 871; 878; 899
-wh-501: 1000; 1021; 1121
-wh-502: 900; 1300
-wh-504: 1066
+wh-501: 1000; 1021; 1075
+wh-502: 1000; 1300
+wh-504: 1066; 1067; 1071
 wh-505: 1085; 1086
-wh-506: 1095; 1270; 1291
-wh-507: 1095; 1098; 1099
-wh-508: 1118; 1119; 1129; 1307; 1312
-wh-509: 1066; 1100; 1200; 1300
-wh-510: 1144
+wh-506: 1095; 1099; 1187; 1270; 1291
+wh-507: 1095; 60,000; 100,000; 1098; 1099
+wh-508: 1118; 1120; 1129; 1307; 1312
+wh-509: 800; 1000; 1066; 1100; 1200; 1300
+wh-510: 1144; 1174; 1284
 wh-511: 1088; 1215; 1231
 wh-512: 1224; 1225; 1256; 1265; 1267; 1274; 1323
 wh-513: 1215; 1297
-wh-514: 884; 930
-wh-515: 1356; 1358; 1370; 1669
-wh-516: 1346; 1353
-wh-517: 1349; 1358; 1380; 1381
+wh-514: 1000; 1500
+wh-515: 1356; 1358; 1379; 1370; 1669
+wh-516: 1346; 1353; 60%
+wh-517: 1358; 1381; 1462; 1486; 1525
 wh-518: 1337; 1415; 1453
 wh-519: 1412; 1429; 1430; 1431; 1920
 wh-520: 711; 1085; 1212; 1492
 wh-521: 581; 589; 605; 610; 618
-wh-522: 486; 587; 610; 1276; 1291; 1,794
+wh-522: 486; 587; 610; 1276; 1293; 1,794
 wh-523: 618; 690; 705; 755; 907
-wh-524: 582; 904; 108
-wh-525: 605; 1384; 1905
+wh-524: 582; 904; 110
+wh-525: 581; 618; 1384; 1905
 wh-526: 600; 700; 764; 770; 868
-wh-527: 755; 756; 763
-wh-528: 960; 1126; 1127; 1279
-wh-529: 990; 1000; 1023; 1161; 1260
-wh-530: 800; 900; 1044; 1132
-wh-531: 1087; 1119; 1187
-wh-532: 1041; 1048; 1230; 1297
-wh-533: 1196; 1200; 1313; 1905
-wh-534: 2070; 1600; 618; 907; 1709; 1,300
-wh-535: 1271; 1279; 1368
+wh-527: 755; 756; 757; 763
+wh-528: 960; 1100; 1126; 1127; 1279
+wh-529: 990; 1023; 1024; 1271; 1661
+wh-530: 800; 900; 1044; 1298
+wh-531: 1044; 1088; 1119; 1187
+wh-532: 1041; 1048; 1230; 1297; 1455
+wh-533: 1130; 1200; 1196; 1202; 1313; 1905
+wh-534: 25; 220; 1300; 1708; 1710
+wh-535: 1271; 1279; 58.8; 1290; 1368
 wh-536: 1254; 1271; 1295; 1298; 1324
-wh-537: 1274; 1281; 900; 23,000
+wh-537: 1274; 1281; 23,000; 33,000; 140,000
 wh-538: 1336; 1338; 1392; 1467; 1477; 1573
-wh-539: 500; 550; 1191; 1223; 1227
-wh-540: 918; 919; 936; 1392
-wh-541: 1234; 1377; 1403; 1434
-wh-542: 794; 858; 1180; 1185
-wh-543: 1008; 1020; 795
-wh-544: 792; 1180; 1185; 1876
+wh-539: 500; 1000; 1191; 1223; 1227
+wh-540: 918; 936; 1231; 1259; 1392
+wh-541: 1234; 1241; 1377; 1403; 1455
+wh-542: 794; 858; 1086; 1185
+wh-543: 1008; 1020; 54; 795
+wh-544: 1600; 1868; 1876
 wh-545: 1180; 1185; 1192; 1221; 1232; 1333
-wh-546: 590; 606; 643; 647
-wh-547: 900; 985; 1025; 1250; 1300
-wh-548: 1206; 1296; 1316; 1398; 1399; 1526
+wh-546: 590; 606; 647; 635; 643
+wh-547: 850; 900; 985; 1025; 1279
+wh-548: 1206; 1296; 1316; 1398; 1526
 wh-549: 1336; 1509; 1529; 1565
-wh-550: 200; 1469; 1539
-wh-551: 711; 713; 999; 1030; 1192; 1206
-wh-552: 1191; 1196; 1310; 1311; 1632; 72.5
-wh-553: 300; 400; 1000; 1200; 1400
-wh-554: 671; 682; 686; 1025
-wh-555: 1293; 1350; 1519
+wh-550: 200; 600; 900; 1469; 1539
+wh-551: 711; 713; 1192; 1206; 1236
+wh-552: 1190; 1311; 1632; 72.5
+wh-553: 826; 1400
+wh-554: 671; 680; 1025
+wh-555: 1293; 1350; 1519; 1527
 wh-556: 802; 1181; 1218; 1431
 wh-557: 1113; 1150
-wh-558: 1044; 1057; 1287; 3388
-wh-559: 968; 1054; 1407; 1428
-wh-560: 100; 200; 400; 500; 1944
-wh-561: 780; 1814; 1973; 1983
-wh-562: 800; 700; 377; 993; 160
-wh-563: 1700; 3,500; 1512
-wh-564: 100; 800; 900
-wh-565: 1403; 1405; 1511
-wh-566: 1054; 1067; 1076
+wh-558: 849; 1044; 1287; 3,000
+wh-559: 938; 939; 1054; 1407; 1427; 1471; 1804
+wh-560: 400; 300; 500; 1944
+wh-561: 780; 850; 1814; 1973; 1983; 123; 72
+wh-562: 900; 800; 400; 300; 993; 1017; 122
+wh-563: 1498; 1621
+wh-564: 825; 850; 1700s
+wh-565: 1400; 1405; 1511
+wh-566: 1054; 1055; 1068; 1200
 wh-567: 757; 758; 1274; 1393; 1510
-wh-568: 1235; 1352; 1353; 1433
-wh-569: 1217; 1235; 1255
-wh-570: 1280; 1312; 1324; 1325; 1337
+wh-568: 1235; 1312; 1360; 1433; 1600
+wh-569: 1235; 1255
+wh-570: 1312; 1324; 1325; 1337
 wh-571: 1100; 1325; 1468; 1591
-wh-572: 1464; 1492; 1493; 1528; 1591
-wh-573: 1086; 1097; 1391; 1392; 1400
-wh-574: 1349; 1385; 1463; 1499; 1513
-wh-575: 1200; 1486; 1897
+wh-572: 1464; 1492; 1493; 1529; 1591
+wh-573: 1075; 1846; 1382; 1387; 1564; 1596
+wh-574: 1463; 1499; 1804; 1808
+wh-575: 1200; 1300; 1486; 1897
 wh-576: 1500; 1700; 1897; 2022; 512
-wh-577: 600; 700; 1000; 1100; 1500; 1600
+wh-577: 600; 700; 780; 1100; 1698
 wh-578: 800; 900; 980; 1000; 1331; 1505
 wh-579: 1000; 1200; 1300; 1500; 252
-wh-580: 1350; 1482; 1483; 1491; 1506; 1543
-wh-583: 1300; 1352; 1353; 1790
-wh-584: 1000; 1100; 1500; 1600; 1652
-wh-581: 1137; 1270
-wh-585: 450; 550; 651; 652; 1317
-wh-582: 900; 1000; 1200; 1300; 1978
-wh-586: 2500; 2000; 1954; 1963
-wh-587: 3500; 3000; 1200
-wh-589: 370; 376; 454; 469
-wh-590: 406; 434; 439; 445; 451; 453
-wh-588: 209
+wh-580: 1350; 1400; 1483; 1506; 1543; 1665
+wh-583: 1350; 1637
+wh-584: 1652; 1800
+wh-581: 1000; 1137; 1204; 1225; 1270
+wh-585: 651; 652; 1276; 1317; 1365
+wh-582: 1204; 1225
+wh-586: 3000; 2500; 2200; 1954; 1963; 8,000
+wh-587: 4000; 3000; 1200
+wh-589: 370; 434; 453; 454; 469
+wh-590: 400; 434; 445; 451; 452; 453
+wh-588: 209; 200; 48; 49; 89; 92
 wh-591: 552; 583; 732; 735; 745
 wh-592: 660; 833; 965
-wh-593: 1162; 1206; 1227
+wh-593: 1162; 1206; 1215; 1227
 wh-594: 1206; 1260; 1264
-wh-595: 1206; 1223; 1240; 1279
-wh-596: 1280; 1340; 1360
+wh-595: 1206; 1258; 1260; 1279
+wh-596: 1253; 1255; 1330; 1340
 wh-597: 1258; 800,000
-wh-598: 1260; 1313; 1341; 1380; 1502
-wh-599: 1336; 1370; 1398; 1399; 1402; 1405
-wh-600: 1206; 1359; 1380; 1441; 1783; 1822
+wh-598: 1313; 1341; 1380; 1502
+wh-599: 1336; 1370; 1387; 70,000; 1398; 1402; 1405
+wh-600: 1206; 1441; 1783; 1822
 wh-601: 250; 378; 869; 40,000; 80,000
 wh-602: 750; 850; 998
 wh-603: 600; 900; 1025; 1050
