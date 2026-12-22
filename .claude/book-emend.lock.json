@@ -1,6 +1,6 @@
 {
  "aesop-fables": {"entries":2,"sha":"8b5be275db3e92f3cd02d6e1"},
- "anglo-saxon-chronicle": {"entries":47,"sha":"2837c1649f993887609847c8"},
+ "anglo-saxon-chronicle": {"entries":48,"sha":"40b6500503fefcbddf67ee7d"},
  "apollodorus-library": {"entries":29,"sha":"70848215352085834cee91f8"},
  "aristophanes-lysistrata": {"entries":1,"sha":"33ed1af481045a321c2ae811"},
  "aristotle-nicomachean-ethics": {"entries":3,"sha":"16e6d3e337afe1eebc2e5f17"},
@@ -118,7 +118,7 @@
  "sophocles-oedipus-rex": {"entries":2,"sha":"6eead1deb0aefb057673a204"},
  "stowe-uncle-toms-cabin": {"entries":3,"sha":"d554547b5e18668660fb15ca"},
  "strabo-geography": {"entries":218,"sha":"dbc082d65dac932c1490e34f"},
- "suetonius-twelve-caesars": {"entries":94,"sha":"fbc24614c088f5ff60271047"},
+ "suetonius-twelve-caesars": {"entries":96,"sha":"d3795f25138752e0e41d9c79"},
  "summa-theologica": {"entries":148,"sha":"867ff27a2c6164e43982fe8b"},
  "sun-tzu-art-of-war": {"entries":5,"sha":"8b7527c0ade55fb65efc3bb8"},
  "tacitus-annals": {"entries":1,"sha":"2e1937b5dc9415351e88468e"},
