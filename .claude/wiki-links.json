@@ -26891,11 +26891,11 @@
   },
   "wh-584": {
    "answer": "Ajami",
-   "title": "Ajam",
-   "url": "https://en.wikipedia.org/wiki/Ajam",
+   "title": "Ajami script",
+   "url": "https://en.wikipedia.org/wiki/Ajami_script",
    "via": "answer",
-   "status": "redirect-broader",
-   "from": "Ajami"
+   "status": "exact",
+   "manual": true
   },
   "wh-581": {
    "answer": "Zagwe dynasty",
