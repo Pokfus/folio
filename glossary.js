@@ -24498,7 +24498,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "El_Hiba": "from c. 1069 BCE as a fortress",
 "Meshwesh": "13th–8th centuries BCE",
 "Rehoboam": "late 10th century BCE",
-"Bubastite_Portal": "c. 945–924 BCE, with later carvings"
+"Bubastite_Portal": "c. 945–924 BCE, with later carvings",
+"Tefnakht": "later 8th century BCE",
+"Shepenupet_I": "8th century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32075,7 +32077,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rehoboam": ["Roboam"],
 "Bubastite_Portal": ["Bubastite Gate"],
 "Osorkon_II": ["Usermaatre Osorkon II"],
-"Takelot_II": ["Takeloth II","Takelothis"],
+"Takelot_II": ["Takeloth II"],
 "Tefnakht": ["Tefnakhte","Tnephachthus","Technactis","Tefnakht I"],
 "Shepenupet_I": ["Shepenwepet I","Shepnupet I"],
 "High_Priest_of_Amun": ["High Priests of Amun","First Prophet of Amun","First Priest of Amun","High Priest of Amun-Re"],
