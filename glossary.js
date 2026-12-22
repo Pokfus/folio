@@ -22464,11 +22464,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "El-Kurru": "c. 900 – 650 BCE",
 "Napata": "c. 1450 BCE – 300 CE",
 "Jebel_Barkal": "c. 1450 BCE – 300 CE",
-"Kawa,_Sudan": "c. 1370 BCE – 350 CE",
+"Kawa,_Sudan": "c. 1370 BCE – 4th century CE",
 "Kashta": "c. 770 – 747 BCE",
 "Piye": "c. 747 – 716 BCE",
-"Victory_Stele_of_Piye": "c. 727 – 716 BCE",
-"Bakenranef": "c. 720–715 BCE",
+"Victory_Stele_of_Piye": "c. 727 BCE",
+"Bakenranef": "c. 720 – 715 BCE",
 "Mahayana": "from the 1st century BCE",
 "A_Defence_of_Common_Sense": "1925",
 "Bertrand_Russell": "1872–1970",
@@ -24512,7 +24512,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lower_Nubia": "c. 3800 BCE onwards",
 "A-Group_culture": "c. 3800 – 2900 BCE",
 "Ta-Seti": "from c. 3100 BCE",
-"Kerma": "c. 2500 – 1450 BCE"
+"Kerma": "c. 2500 – 1450 BCE",
+"Bubastis": "c. 3200 BCE – 3rd century CE",
+"Serapeum_of_Saqqara": "c. 1390 BCE – Ptolemaic period",
+"Apis_(deity)": "1st Dynasty – Roman period",
+"Nimlot_of_Hermopolis": "c. 727 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32105,9 +32109,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Heqanefer": ["Hekanefer","Heka-nefer"],
 "El-Kurru": ["El Kurru","Kurru"],
 "Jebel_Barkal": ["Gebel Barkal","Pure Mountain"],
-"Kawa,_Sudan": ["Gematon","Gem-Aten","Kawa (Sudan)"],
-"Piye": ["Piankhy","Piankhi","Pi(ankh)y"],
-"Victory_Stele_of_Piye": ["Victory Stela of Piye","Piankhy Stela","Piankhi Stela","Great Triumphal Stela"],
+"Kawa,_Sudan": ["Gematon","Gem-Aten","Gempaaten","Kawa (Sudan)"],
+"Piye": ["Piankhy","Piankhi","Pi(ankh)y","Piy"],
+"Victory_Stele_of_Piye": ["Victory Stela of Piye","Stele of Piye","Piankhy Stela","Piankhi Stela","Great Triumphal Stela"],
 "Bakenranef": ["Bocchoris","Bakenrenef","Bekneranef","Wahkare Bakenranef"],
 "Sennedjem": ["Sen-nedjem","Sannotmu"],
 "Medical_Ostraca_of_Deir_el-Medina": ["Deir el-Medina medical ostraca"],
@@ -35930,7 +35934,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Deir_el-Medina_ostraca": ["Ostraca of Deir el-Medina","Deir el-Medineh ostraca"],
 "Royal_tombs_of_Tanis": ["Tanis royal necropolis","royal necropolis of Tanis","Tanis royal tombs"],
 "Lower_Nubia": ["Northern Nubia"],
-"Kerma": ["Kerma (city)"]
+"Kerma": ["Kerma (city)"],
+"Kashta": ["Nimaatre Kashta"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48085,10 +48090,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "El-Kurru": ["place","history","archaeology","nubia","kush","sudan"],
 "Napata": ["city","history","religion","nubia","kush","sudan"],
 "Jebel_Barkal": ["place","religion","history","nubia","kush","sudan"],
-"Kawa,_Sudan": ["city","religion","history","nubia","kush","sudan"],
-"Kashta": ["ruler","history","politics","nubia","kush","egypt"],
-"Piye": ["ruler","history","warfare","nubia","kush","egypt"],
-"Victory_Stele_of_Piye": ["object","text","history","nubia","kush","egypt"],
+"Kawa,_Sudan": ["city","religion","history","egypt","nubia","kush","sudan"],
+"Kashta": ["ruler","history","politics","egypt","nubia","kush"],
+"Piye": ["ruler","history","warfare","egypt","nubia","kush"],
+"Victory_Stele_of_Piye": ["object","text","history","egypt","nubia","kush"],
 "Bakenranef": ["ruler","history","politics","egypt","third intermediate period"],
 "Sennedjem": ["person","history","society","egypt","deir el-medina","new kingdom"],
 "Medical_Ostraca_of_Deir_el-Medina": ["text","medicine","history","egypt","deir el-medina"],
