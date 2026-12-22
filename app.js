@@ -727,6 +727,7 @@
     "gr-304": ["Alcmaeon_of_Croton"],
     "gr-307": ["Constitution"],
     "gr-309": ["Ion"],
+    "gr-312": ["Tholos_tomb"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
