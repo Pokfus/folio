@@ -12416,7 +12416,7 @@ body[data-theme="spark"]{
   --shadow-lg:0 10px 38px #23175322;
   --mint:#53EE96; --leaf:#067451; --fern:#07533F; --meadow:#DFF9EA;
   --honey:#FFF2CF; --honey-ink:#963C0D; --lilac:#F1E8FF; --iris:#6832C1;
-  --ice:#E0F2FF; --ocean:#0D519E; --data-blue:#C9EDFD;
+  --ice:#E0F2FF; --ocean:#0D519E; --data-blue:#EAF3FF;
   background-image:radial-gradient(#2163D50F 1px, transparent 1px);
   background-size:21px 21px;
   scrollbar-color:var(--spark-edge) var(--paper);
