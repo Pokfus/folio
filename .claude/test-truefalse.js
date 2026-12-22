@@ -90,7 +90,8 @@ const server = http.createServer((req, res) => {
   const win = {};
   new Function("window", fs.readFileSync(path.join(ROOT, "truefalse.js"), "utf8"))(win);
   const POOL = win.TRUEFALSE || [];
-  ok("the shipped pool parses", Array.isArray(POOL) && POOL.length > 150, POOL.length + " statements");
+  ok("the shipped pool parses", Array.isArray(POOL) && POOL.length > 100,   // 139 since b1d7a7eb (2026-11-28) baked the owner's 90 removals; it was 229 (2026-12-22)
+     POOL.length + " statements");
   const cited = POOL.filter((x) => Array.isArray(x.src) && x.src.length);
   ok("some of it is cited", cited.length > 0, cited.length + " of " + POOL.length);
   const badUrl = cited.filter((x) => x.src.some((s) => !/https?:\/\/[^\s<>"']+/.test(s)));

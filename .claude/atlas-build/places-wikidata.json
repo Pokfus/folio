@@ -97920,6 +97920,19 @@
    ],
    "label": "Speos Artemidos",
    "title": "Speos Artemidos"
+  },
+  "Q319841": {
+   "coord": [
+    32.6392,
+    25.7
+   ],
+   "classes": [
+    "Q44539",
+    "Q839954",
+    "Q855747"
+   ],
+   "label": "Luxor Temple",
+   "title": "Luxor Temple"
   }
  },
  "links": {

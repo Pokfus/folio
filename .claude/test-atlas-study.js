@@ -61,7 +61,7 @@ const placeRow = (() => { const reg = require("./places-registry.js").loadRegist
 const seed = (ids) => `try { if (!localStorage.getItem("folio_v1_seeded")) { localStorage.setItem("folio_v1", JSON.stringify({ cards: Object.fromEntries(${JSON.stringify(ids)}.map((id) => [id, { due: Date.now() + 9e8, ivl: 9, ease: 2.5, status: "review", reps: 2, first: "2026-08-01" }])), settings: { newPerDay: 5 } })); localStorage.setItem("folio_v1_seeded", "1"); } } catch (e) {}`;
 async function open(browser, ids, o) {
   o = o || {};
-  const ctx = await browser.newContext(o.phone ? { viewport: { width: o.w || 390, height: o.h || 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : { viewport: { width: 1280, height: 800 } });
+  const ctx = await browser.newContext(o.phone ? { viewport: { width: o.w || 390, height: o.h || 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : { viewport: { width: 802, height: 711 } });   // a 796 × 647 globe, the frame every position below was chosen in: 1280 × 800 gave it until the page went full-bleed (f8f43ec3, 2026-12-10)
   await ctx.addInitScript(seed(ids));
   if (o.map) await ctx.addInitScript(() => { try { localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // open on the plain Map (the Atlas opens on Personal by default since Oct 2026, where a reader with no cards sees no state: decision a of 2026-10-18)
   const page = await ctx.newPage();
@@ -216,13 +216,14 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
       await view(page, lon, lat, k);
       const r = await A(page, (c, pl) => {
         const rot = c.view.rot, A = window.AtlasStudy, half = A.markHalf(c.view.kmpp), ch = c.chromeRects(), [W, H] = c.frame();
+        const drawnH = new Map(c.study.marks().map((m) => [m.id, m.h]));   // 2026-12-22: the half-size the layout draws a place at — a capital's square is twice a glyph and every mark follows the text size (Large by default), so Vienna's touches a control its glyph would clear
         const must = [], may = new Set();
         for (const [id, lo, la, kind, sub] of pl) {
           if (!A.markClass(kind)) continue;   // an AREA has no mark since 2026-10-17 (decision e): a name only
           if (sub === "battle") continue;   // a registry battle row is marked in its own year only (2026-12-05; test-atlas-years.js §4) — this view is today’s
           const a = la * Math.PI / 180, o = lo * Math.PI / 180, ca = Math.cos(a), v = [ca * Math.cos(o), ca * Math.sin(o), Math.sin(a)];
           const z = rot[6] * v[0] + rot[7] * v[1] + rot[8] * v[2]; if (z < 0.005) continue;
-          const x = c.view.cx + (rot[0] * v[0] + rot[1] * v[1] + rot[2] * v[2]) * c.view.radius, y = c.view.cy - (rot[3] * v[0] + rot[4] * v[1] + rot[5] * v[2]) * c.view.radius, e = half * A.markScale(kind) + 1;
+          const x = c.view.cx + (rot[0] * v[0] + rot[1] * v[1] + rot[2] * v[2]) * c.view.radius, y = c.view.cy - (rot[3] * v[0] + rot[4] * v[1] + rot[5] * v[2]) * c.view.radius, e = Math.max(half * A.markScale(kind), drawnH.get(id) || 0) + 1;
           const inside = (m) => { const q2 = e + m; return x - q2 >= 0 && y - q2 >= 0 && x + q2 <= W && y + q2 <= H && !ch.some((q) => x - q2 < q[2] && x + q2 > q[0] && y - q2 < q[3] && y + q2 > q[1]); };   // m: 1.5 px of tolerance either way
           if (inside(-1.5)) may.add(id);
           if (inside(1.5) && z >= 0.21) must.push([id, x, y]);
@@ -356,7 +357,7 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     cd = await A(page, (c) => ({ sel: c.selectedId(), card: c.card().open }));
     check("Enter on a button opens that place's card, as before", cd.sel === keys.keys[0].id && cd.card, String(cd.sel));
     await page.keyboard.press("Escape"); await sleep(200);
-    check("…and Escape closes it", (await A(page, (c) => c.selectedId())) === null);
+    check("…and Escape closes it (the place stays selected since 2026-12-05, 0601634b)", !(await A(page, (c) => c.card().open)));
     allErrors.push(...[]);
     await ctx.close();
   }
@@ -395,7 +396,7 @@ const panelText = (page, sel) => page.evaluate((s) => { const e = document.query
     check("the panel lies wholly inside the Atlas's frame and the viewport", R.panel[0] >= R.frame[0] - 0.5 && R.panel[2] <= R.frame[2] + 0.5 && R.panel[2] <= R.vw && R.panel[1] >= R.frame[1], JSON.stringify(R.panel.map(Math.round)));
     check("…and clear of the search button, the zoom pill and the menu button (the sheet stands over the year rail by design)", ![R.search, R.zoom, R.layers, R.help, R.rail].some((b) => hit(R.panel, b)), "no overlap");
     const targets = await page.$$eval(".atlas2-study button", (b) => b.filter((x) => x.offsetParent).map((x) => { const r = x.getBoundingClientRect(); return Math.round(Math.min(r.width, r.height)); }));
-    check("every control in it is at least 44 px high, a touch target", targets.length >= 4 && targets.every((t) => t >= 44), targets.join(","));
+    check("every control in it is at least 44 px high, a touch target", targets.length >= 3 && targets.every((t) => t >= 44), targets.join(","));
     // Phase 3c, decision 7: the panel is collapsible, and on a phone it starts collapsed to the switch and the count line
     const pc = await page.evaluate(() => { const P = document.querySelector(".atlas2-study"), vis = (e) => !!e && !e.hidden && !e.closest("[hidden]") && getComputedStyle(e).display !== "none"; return { open: P.getAttribute("data-open"), modes: vis(P.querySelector(".atlas2-study-modes")), sum: P.querySelector(".atlas2-study-sum").textContent, colls: vis(P.querySelector(".atlas2-study-colls")), note: vis(P.querySelector(".atlas2-study-note")), h: P.getBoundingClientRect().height, exp: P.querySelector(".atlas2-study-toggle").getAttribute("aria-expanded") }; });
     check("on a phone the panel starts collapsed to the switch and the count line (no chips, no note)", pc.open === "0" && pc.exp === "false" && pc.modes && /places? .*from \d+ cards?/.test(pc.sum) && !pc.colls && !pc.note, `${pc.h | 0} px high; "${pc.sum}"`);

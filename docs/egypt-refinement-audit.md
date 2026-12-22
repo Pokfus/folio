@@ -136,7 +136,7 @@ cards leaned on what is not open. The rule:
 That thread covers `eg-`: `node .claude/person-cards.js --list` lists 136 Egyptian individuals, 45 of them
 already carrying the person template (checked 2026-11-29). The list is the tool's `individual` and `legendary`
 rows plus every card tagged `ruler` or `person` it does not catch, confirmed against main on 2026-11-29 for the
-first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) and on 2026-12-22 for the third (30 more; `eg-211`, `226`, `251`, `280`–`284` were individuals until their answers were put back to the plain term) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
+first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) and on 2026-12-22 for the third (30 more; `eg-211`, `226`, `251`, `280`–`284` were individuals until their answers were put back to the plain term) and again that day for the fourth (28 more; `eg-321` and `eg-343` became rulers when their answers were put back) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
 these cards it sets the date line's own findings aside (one `P.protected` note counts them) but still checks
 that the background carries every year on the line (`D.not-in-prose`) and the pins; `precheck.js` fails a
 draft whose patch carries `answerDate`, `undatable` or `timeline` for one of them.
@@ -214,6 +214,34 @@ eg-289 Puimre                 (individual)
 eg-290 Hapuseneb              (individual)
 eg-292 Menhet, Menwi and Merti(individual)
 eg-296 Akhenaten              (ruler since December 2026; the line is that audit’s)
+eg-306 Nefertiti              (individual)
+eg-308 Meritaten              (individual)
+eg-312 Meryre                 (individual)
+eg-314 Aziru                  (person; person-cards misses it)
+eg-318 Kiya                   (individual)
+eg-319 Smenkhkare             (ruler; person-cards misses it)
+eg-320 Neferneferuaten        (ruler; person-cards misses it)
+eg-321 Tutankhamun            (ruler since December 2026; the line is that audit’s)
+eg-323 Maya                   (individual)
+eg-329 Ay                     (ruler; person-cards misses it)
+eg-330 Zannanza               (individual)
+eg-331 Horemheb               (individual)
+eg-335 Osarseph               (individual)
+eg-337 Ramesses I             (individual)
+eg-338 Seti I                 (individual)
+eg-343 Ramesses II            (ruler since December 2026; the line is that audit’s)
+eg-347 Maathorneferure        (individual)
+eg-351 Nefertari              (individual)
+eg-353 Khaemweset             (individual)
+eg-357 Merneptah              (ruler; person-cards misses it)
+eg-360 Siptah                 (ruler; person-cards misses it)
+eg-361 Twosret                (ruler; person-cards misses it)
+eg-363 Setnakhte              (ruler; person-cards misses it)
+eg-364 Ramesses III           (ruler; person-cards misses it)
+eg-370 Ramesses VI            (ruler; person-cards misses it)
+eg-375 Ramessesnakht          (individual)
+eg-376 Herihor                (individual)
+eg-378 Piankh                 (individual)
 ```
 
 - The draft's patch omits `answerDate`, `undatable` and `timeline`; its `pins` and `chronology` are read from

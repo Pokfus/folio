@@ -343,7 +343,7 @@
   "Q4735811": {"name":"Alsium","id":"pl:q4735811","pleiades":[-750,"422831"],"use":"pleiades","from":-750},
   "Q5306985": {"name":"Dreros","id":"pl:q5306985","pleiades":[-750,"589767"],"guard":["gr-171",-800]},
   "Q5843680": {"name":"Halicarnassus","id":"pl:q5843680","pleiades":[-550,"599636"]},
-  "Q6501000": {"name":"Chang'an","id":"pl:q6501000","card":[582,"cnh-367","Founded"],"guard":["cnh-220",-241]},
+  "Q6501000": {"name":"Chang'an","id":"pl:q6501000","card":[582,"cnh-367","Founded"],"guard":["cnh-213",-206]},
   "Q7101665": {"name":"Orestias","id":"pl:q7101665","pleiades":[-1750,"501428"],"use":"pleiades","from":-1750},
   "Q7263152": {"name":"Pylos","id":"pl:q7263152","pleiades":[-750,"570640"]},
   "Q7697545": {"name":"Tell es-Sakan","id":"pl:q7697545","pleiades":[-4000,"513433066"],"use":"pleiades","from":-4000},

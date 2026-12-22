@@ -49,7 +49,9 @@ const server = http.createServer((req, res) => {
 const CAPITALS = [["Madrid", "ESP", -3.6853, 40.402], ["Paris", "FRA", 2.3314, 48.8686], ["Berlin", "DEU", 13.3996, 52.5238], ["Warsaw", "POL", 20.9981, 52.2519], ["Moscow", "RUS", 37.6136, 55.7541], ["Ankara", "TUR", 32.8624, 39.9292], ["Tehran", "IRN", 51.4224, 35.6739], ["Riyadh", "SAU", 46.7708, 24.6428], ["New Delhi", "IND", 77.2, 28.6], ["Beijing", "CHN", 116.3863, 39.9308], ["Ulaanbaatar", "MNG", 106.9147, 47.9186], ["Bangkok", "THA", 100.5147, 13.7519], ["Hanoi", "VNM", 105.8481, 21.0353], ["Kuala Lumpur", "MYS", 101.698, 3.1686], ["Jakarta", "IDN", 106.8275, -6.1725], ["Canberra", "AUS", 149.129, -35.283], ["Nairobi", "KEN", 36.8147, -1.2814], ["Addis Ababa", "ETH", 38.6981, 9.0353], ["Khartoum", "SDN", 32.5322, 15.59], ["Cairo", "EGY", 31.248, 30.0519], ["Niamey", "NER", 2.1147, 13.5187], ["Bamako", "MLI", -8.002, 12.652], ["Abuja", "NGA", 7.5314, 9.0853], ["Kinshasa", "COD", 15.313, -4.3278], ["Lusaka", "ZMB", 28.2814, -15.4147], ["Pretoria", "ZAF", 28.2275, -25.705], ["Antananarivo", "MDG", 47.5147, -18.9147], ["Ottawa", "CAN", -75.702, 45.4186], ["Mexico City", "MEX", -99.1329, 19.4444], ["Bogota", "COL", -74.0853, 4.5984], ["Lima", "PER", -77.052, -12.0461], ["Santiago", "CHL", -70.669, -33.4481], ["Buenos Aires", "ARG", -58.3995, -34.6006], ["La Paz", "BOL", -68.1519, -16.496], ["Kabul", "AFG", 69.1813, 34.5186], ["Islamabad", "PAK", 73.1647, 33.7019], ["Kyiv", "UKR", 30.5147, 50.4353], ["Minsk", "BLR", 27.5647, 53.9019], ["Budapest", "HUN", 19.0814, 47.502], ["Bern", "CHE", 7.467, 46.9167], ["Vienna", "AUT", 16.3647, 48.202], ["Prague", "CZE", 14.464, 50.0853]];
 /* interior points of Natural Earth 10m lakes (PD), as check-water.js computes them from the shapefile; the
    country alternatives are the states whose shores the lake touches */
-const LAKES = [["Lake Victoria", 33.06, -1.26, "lake:16", ["adm0:uga", "adm0:tza", "adm0:ken"]], ["Lake Baikal", 107.98, 53.67, "lake:11", ["adm0:rus"]], ["Lake Superior", -87.66, 47.64, "lake:5", ["adm0:usa", "adm0:can"]], ["Lake Tanganyika", 29.67, -6.46, null, ["adm0:cod", "adm0:tza", "adm0:bdi", "adm0:zmb"]], ["Great Bear Lake", -120.54, 66.01, "lake:2", ["adm0:can"]]];
+/* Lake Superior left this list on 2026-12-22: geo-802 is about it since the Great Lakes cards, so a tap names the lake, as LAKE_CARD checks */
+const LAKE_CARD = ["Lake Superior", -87.66, 47.64, "lake:5"];
+const LAKES = [["Lake Victoria", 33.06, -1.26, "lake:16", ["adm0:uga", "adm0:tza", "adm0:ken"]], ["Lake Baikal", 107.98, 53.67, "lake:11", ["adm0:rus"]], ["Lake Tanganyika", 29.67, -6.46, null, ["adm0:cod", "adm0:tza", "adm0:bdi", "adm0:zmb"]], ["Great Bear Lake", -120.54, 66.01, "lake:2", ["adm0:can"]]];
 const OCEAN = [["mid-Atlantic", -30, 25], ["South Pacific", -140, -30], ["Indian Ocean", 80, -30]];
 const ZOOMS = [24, 3, 0.5];
 
@@ -61,6 +63,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   await new Promise((r) => server.listen(PORT, r));
   const browser = await chromium.launch(LAUNCH);
   const page = await browser.newPage({ viewport: { width: 1100, height: 760 } });
+  await page.addInitScript(() => { try { if (!localStorage.getItem("folio_atlas2_layers_v2")) localStorage.setItem("folio_atlas2_layers_v2", JSON.stringify({ biomes: false })); } catch (e) {} });   // the biome tint is on by default since 2026-12-05 (7bb0208e): these pixels are read against the palette's ONE land colour, as in test-atlas-neutral.js; the tint is test-atlas-biomes.js's
   await page.addInitScript(() => { try { localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the Map view: this suite taps places with no cards seeded, and the Atlas opens on Personal by default since Oct 2026
   const errors = [];
   page.on("pageerror", (e) => errors.push("pageerror: " + String(e).slice(0, 200)));
@@ -107,6 +110,10 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     const stack = await stackAtPlace(lon, lat, 3);
     const lake = stack.find((x) => /^lake:/.test(x)), ctry = countryOf(stack);
     check(`${name} at 3 km/px (no card is about the lake): its country alone, no lake`, !lake && countries.includes(ctry), stack.join(" > "));
+  }
+  {
+    const [name, lon, lat, id] = LAKE_CARD, stack = await stackAtPlace(lon, lat, 3);
+    check(`${name} at 3 km/px (geo-802 is about it): the lake itself, over its country`, stack[0] === id && !!countryOf(stack), stack.join(" > "));
   }
   for (const [name, lon, lat] of OCEAN) {
     const stack = await stackAtPlace(lon, lat, 24);
@@ -176,9 +183,10 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
         /* a DOT is a pixel more than 50 levels darker than the window's own brightest quarter with the people ON (2026-10-18: it used to be "darker than the same pixel with the
            people off", but the land under a people with the people switched OFF is now the darker empty land — docs/atlas.md §2 (b) — so the texture is read within the on shot) */
         /* `relDots` (Spotlight, 2026-12-04): the stipple MULTIPLIES, so over a state's slot colour (darker than the land) a dot darkens by the same RATIO, not the same
-           levels — a pixel below 0.77 of the brightest quarter (50 levels on the ~220 land) */
-        const tOn = top(b); let dots = 0, relDots = 0, diff = 0; for (let i = 0; i < a.length; i++) { if (b[i] < tOn - 50) dots++; if (b[i] < tOn * 0.773) relDots++; if (Math.abs(b[i] - a[i]) > 0.5) diff++; }
-        out.push({ n: a.length, relDots: relDots / a.length, meanOff: mean(a), meanOn: mean(b), sdOff: sd(a), sdOn: sd(b), dots: dots / a.length, changed: diff / a.length, topOn: tOn, topOff: top(a), minOn: Math.min(...b) });
+           levels — a pixel below 0.85 of the brightest quarter, the dot's visible footprint; its core must also
+           fall below 0.77 (`core`). 2026-12-22: the footprint was counted at 0.77 too, which on the Spotlight's darker land left 2 px of a dot whose core is 0.65 of the ground */
+        const tOn = top(b); let dots = 0, relDots = 0, diff = 0; for (let i = 0; i < a.length; i++) { if (b[i] < tOn - 50) dots++; if (b[i] < tOn * 0.85) relDots++; if (Math.abs(b[i] - a[i]) > 0.5) diff++; }
+        out.push({ n: a.length, relDots: relDots / a.length, meanOff: mean(a), meanOn: mean(b), sdOff: sd(a), sdOn: sd(b), dots: dots / a.length, changed: diff / a.length, topOn: tOn, topOff: top(a), minOn: Math.min(...b), core: Math.min(...b) / tOn });
       }
       return out;
     }, { off: offB64, on: onB64, wins });
@@ -239,10 +247,10 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     const cl = await classify({ both: { in: ["pol:huns", "pol:byzantium"] }, huns: { in: ["pol:huns"], out: ["pol:byzantium"] } });
     const B = await best(off, on, cl.both, 9, "most"), Hn = await best(off, on, cl.huns, 9, "most");
     if (B) {
-      check("over the state the stipple stays visible (dots on 6–30 % of the pixels) and the state's fill stays readable (the brightest quartile within 20 % of the fill)", B.v.relDots > D_MIN && B.v.relDots < D_MAX && Math.abs(B.v.topOn - B.v.topOff) / Math.max(1, B.v.topOff) < 0.2, `dots ${(B.v.relDots * 100).toFixed(0)} % (a dot darkens the state's own colour by the ratio it darkens the land), brightest quartile ${B.v.topOff.toFixed(0)} → ${B.v.topOn.toFixed(0)}`);
+      check("over the state the stipple stays visible (dots on 6–30 % of the pixels) and the state's fill stays readable (the brightest quartile within 20 % of the fill)", B.v.relDots > D_MIN && B.v.relDots < D_MAX && B.v.core < 0.773 && Math.abs(B.v.topOn - B.v.topOff) / Math.max(1, B.v.topOff) < 0.2, `dots ${(B.v.relDots * 100).toFixed(0)} %, core ${B.v.core.toFixed(2)} of the ground (a dot darkens the state's own colour by the ratio it darkens the land), brightest quartile ${B.v.topOff.toFixed(0)} → ${B.v.topOn.toFixed(0)}`);
       check("in MONOCHROME the same pixels: a flat state fill (spread ~0) becomes a texture (spread ≥ 15) where the people lies over it", B.v.sdOff < 2 && B.v.sdOn * LAND_L / Math.max(1, B.v.topOff) >= 15, `${B.v.sdOff.toFixed(1)} → ${B.v.sdOn.toFixed(1)} (${(B.v.sdOn * LAND_L / Math.max(1, B.v.topOff)).toFixed(1)} scaled to the land's luminance: the multiply's spread is in proportion to the ground)`);
     } else check("the view has points under both the people and the state", false);
-    if (Hn) check("where the people lies alone the same texture appears on the plain land", Hn.v.dots > D_MIN && Hn.v.dots < D_MAX, `${(Hn.v.dots * 100).toFixed(0)} % dots`);
+    if (Hn) check("where the people lies alone the same texture appears on the plain land", Hn.v.relDots > D_MIN && Hn.v.relDots < D_MAX && Hn.v.core < 0.773, `${(Hn.v.relDots * 100).toFixed(0)} % dots, core ${Hn.v.core.toFixed(2)} of the ground`);
   }
 
   // PAIR 3 — -3000: two presences overlapping (the Yangshao's late phase and the Longshan, which begins in the year the Yangshao ends): two stipples at two angles

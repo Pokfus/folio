@@ -479,74 +479,108 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 
 | event | the collection says | source |
 |---|---|---|
-| the Shuihudi texts: copied (Chen Wei) / buried / found | c. 244 – 217 BCE / c. 217 BCE / 1975 | Wang Xiao; Harkness (`cnh-201`) |
-| the burning of the books / the killing of the scholars | 213 BCE / 212 BCE | the *Shiji* (`cnh-202`) |
-| the imperial highways / the Straight Road | 220 BCE / 212 BCE | the *Shiji* (`cnh-203`) |
-| the Lingqu canal: Aurousseau / completed | c. 219 BCE / 214 BCE | `cnh-204` |
-| the conquest of the south / the commanderies | c. 221 – 214 BCE / 214 BCE | `cnh-205` |
-| Qin's state wall / Meng Tian's campaign / the imperial wall | 306 – 251 BCE / 215 BCE / 214 BCE | Li et al. 2025; Chavannes (`cnh-207`) |
-| the mausoleum begun / the burial / works ended | 246 BCE / 210 BCE / 208 BCE | Zhao et al. 2020; Ma et al. 2016 (`cnh-208`) |
-| the Terracotta Army made / found | c. 247 – 210 BCE / 1974 | Quinn et al. (`cnh-209`) |
-| the Shaqiu plot | 210 BCE | the *Shiji* (`cnh-211`) |
 | the fall of the Qin: the revolt / the surrender / also dated | 209 BCE / 206 BCE / 207 BCE | `cnh-212`, as `cnh-191` |
-| the Han dynasty / the throne taken / the Xin interregnum | 206 BCE – 220 CE / 202 BCE / 9 – 23 CE | `cnh-213` |
-| the Chu–Han Contention / the Hong Canal treaty | 206 – 202 BCE / 203 BCE | Chavannes (`cnh-214`) |
-| the Feast at Hong Gate | 206 BCE | Chavannes (`cnh-217`) |
-| Gaixia | 202 BCE | Chavannes (`cnh-218`) |
-| the founding settlement | 202 BCE | `cnh-219` |
-| the Rule of Wen and Jing / Wen / Jing | 180 – 141 BCE / 180 – 157 BCE / 157 – 141 BCE | Chavannes (`cnh-221`) |
-| the Rebellion of the Seven States | 154 BCE | `cnh-222` |
-| the Han–Xiongnu wars (the first round) | 133 – 119 BCE | `cnh-224` |
-| the Xiongnu empire / the split | c. 209 BCE – 100 CE / 48 CE | Lee 2023; de Crespigny (`cnh-225`) |
-| heqin begun / abandoned | c. 200 BCE / 133 BCE | Psarras (`cnh-227`) |
-| the Silk Road: the first mission / regular contact / named | c. 138 – 126 BCE / 115 BCE / 1877 | Yang; Giles; Waugh (`cnh-230`) |
-| the Hexi Corridor conquered / the first commandery: the annals / the geography treatise | 121 BCE / 121 BCE / 115 BCE | Yu Taishan (`cnh-231`) |
-| Nanyue founded / a vassal / annexed | 203 BCE / 196 BCE / 111 BCE | the *Shiji* (`cnh-232`) |
-| the Four Commanderies / reduced / the Lelang register / the last lost | 108 BCE / 82 BCE / 45 BCE / 314 CE | `cnh-233` |
-| the salt and iron monopoly: Wagner / Chavannes / liquor / suspended | 117 BCE / 119 BCE / 98 BCE / 44 – 41 BCE | `cnh-234` |
-| the salt and iron debate / the Discourses compiled | 81 BCE / 74 – 49 BCE | `cnh-235` |
-| equable transport: first offices / empire-wide | 115 BCE / 110 BCE | Chavannes (`cnh-236`) |
-| the Five Classics posts | 136 BCE | the *Hanshu* (`cnh-238`) |
-| the Taixue founded / refounded | 124 BCE / 29 CE | `cnh-239` |
-| the Shiji written / Chu Shaosun's additions | c. 100 BCE / 48 – 7 BCE | Chavannes (`cnh-241`) |
-| Weiyang Palace built / stormed / World Heritage | 199 – 198 BCE / 23 CE / 2014 | the *Shiji*; Gao et al. (`cnh-242`) |
-| regional inspectors / governors / inspectors again / governors again | 106 BCE / 7 BCE / 42 CE / 188 CE | de Crespigny (`cnh-243`) |
-| the consort clans: the earliest case / the last Han case | 188 – 180 BCE / 189 CE | Theobald (`cnh-244`) |
-| the Xin dynasty (Theobald: 8 CE) | 9 – 23 CE | Petersen; Giles (`cnh-245`) |
-| Wang Mang as acting emperor / the throne taken | 6 – 8 CE / 9 CE | the *Hanshu* (`cnh-247`) |
-| wangtian decreed | 9 CE | the *Hanshu* (`cnh-248`) |
-| the wuzhu struck / abolished / restored / superseded | 118 BCE / 9 CE / 40 CE / 621 CE | Thierry; Lacouperie (`cnh-249`) |
-| the Yellow River's course change / river works | 11 CE / 69 CE | Ma et al. (`cnh-250`) |
-| the Red Eyebrows rise / surrender | 18 CE / 27 CE | Theobald (`cnh-251`) |
-| Kunyang | 23 CE | `cnh-252` |
-| the Eastern Han | 25 – 220 CE | Theobald (`cnh-253`) |
-| Chengjia proclaimed / fell | 25 CE / 36 CE | the *Hou Hanshu* (`cnh-255`) |
-| Luoyang the Han capital | 25 – 190 CE | Bielenstein (`cnh-256`) |
-| the Protectorate: Cordier / Yu / revived / abandoned | 60 BCE / 59 BCE / 74 CE / 107 CE | `cnh-258` |
-| the Book of Han compiled | c. 54 – 80 CE | Theobald (`cnh-260`) |
-| the Filial and Incorrupt instituted / the quota reformed / tests added | 134 BCE / 92 CE / 132 CE | the *Hanshu*; de Crespigny (`cnh-264`) |
-| the Partisan Prohibitions: the first arrests / revived / lifted | 166 – 167 CE / 169 CE / 184 CE | `cnh-266` |
-| the White Horse Temple (traditional) | 68 CE | `cnh-267` |
-| the Yellow Turbans rise / remnants active | 184 CE / 184 – 207 CE | Theobald (`cnh-268`) |
-| the Three Kingdoms / three emperors at once | 220 – 280 CE / 229 CE | `cnh-273` |
-| Guandu | 200 CE | `cnh-275` |
-| Red Cliffs | 208 CE | `cnh-276` |
-| Cao Wei founded / ended (de Crespigny) / also dated | 220 CE / 266 CE / 265 CE | `cnh-277` |
-| Shu Han founded / surrendered | 221 CE / 263 CE | `cnh-279` |
-| the Longzhong plan | 207 CE | `cnh-282` |
-| the Northern Expeditions (de Crespigny 1991 ends them in 233) | 228 – 234 CE | `cnh-283` |
-| Eastern Wu independent / imperial / surrendered | 222 CE / 229 CE / 280 CE | `cnh-284` |
-| tuntian revived / abolished by Wei / again by Jin | 196 CE / 264 CE / 266 CE | `cnh-287` |
-| the nine-rank system introduced | c. 220 CE | `cnh-288` |
-| the Records compiled / Pei Songzhi's commentary | c. 280 – 297 CE / 429 CE | `cnh-290` |
-| the Romance: the oldest preface / first printed / the Mao revision | 1494 / 1522 / c. 1679 | West; Theobald (`cnh-291`) |
-| the Jin dynasty / also dated / Western / Eastern | 266 – 420 CE / 265 – 420 CE / 266 – 316 CE / 317 – 420 CE | `cnh-293` |
-| the conquest of Wu / the surrender | 279 – 280 CE / 1 May 280 CE | de Crespigny (`cnh-295`) |
-| zhantian proclaimed | 280 CE | the *Jinshu* (`cnh-296`) |
-| the War of the Eight Princes / Zhao Qi's span | 291 – 306 CE / 300 – 306 CE | de Crespigny (`cnh-297`) |
-| the great families dominant | c. 220 – 589 CE | `cnh-298` |
-| qingtan flourished | c. 240 – 420 CE | Spiro (`cnh-299`) |
-| the Seven Sages lived / Ji Kang executed / also dated | 205 – 305 CE / 262 CE / 263 CE | `cnh-300` |
+| Emperor Gaozu of Han | b. 256 (Huangfu Mi) or c. 247 BCE; King of Han 206, emperor 202–195 BCE | Shiji ch. 8 commentary; Major & Cook 198–201 (`cnh-216`) |
+| the Lingqu canal | ordered for the invasion of 214 BCE (Korolkov) / finished 214 BCE (Major and Cook) / begun 218 BCE (Yan and Li) | `cnh-204`, `cnh-191` |
+| Sima Qian | born c. 145 or 135 BCE; grand astrologer 108 or 107 BCE; castrated c. 98 BCE; death unknown, perhaps c. 86 BCE | Theobald; Utah; Chavannes 1895, xxiv, xl, xliv; Shiji 130 (`cnh-240`) |
+| the Four Commanderies / Xuantu / two abolished / Xuantu moved / the Lelang register / Daifang / Lelang lost | 108 BCE / 107 BCE / 82 BCE / 75 BCE / 45 BCE / 204 CE / 313 or 314 CE | *Hanshu* chaps. 6, 7, 28B, 95; Park Jun-hyeong; Lee (`cnh-233`) |
+| Wang Mang as acting emperor / the throne taken | early 6 CE – January 9 CE / 9 CE | the *Hanshu* chap. 99; de Crespigny; Major and Cook (`cnh-247`) |
+| wangtian decreed / sales allowed again | 9 CE / 12 CE | the *Hanshu* chaps. 24, 99; Wilbur 1943 (`cnh-248`, `cnh-129`) |
+| the wuzhu first issued / abolished / issued again / replaced | 118 BCE / 9 CE / 40 CE / 621 CE | the *Hanshu* chaps. 6, 24; the British Museum; Lacouperie (`cnh-249`) |
+| Book of Han | from 54 CE, mostly done by c. 80, continued after 92 | Theobald; de Crespigny 2006, 65 (`cnh-260`) |
+| Inspectors appointed / governors / inspectors / governors / inspectors / some governors | 106 / 7 / 5 / 1 BCE / 42 / 188 CE | *Hanshu* chaps. 10 and 19; de Crespigny 1981, 5–21 (`cnh-243`) |
+| Dong Zhuo | seizes the court Sept. 189; Chancellor of State Nov. 189; court moved and Luoyang burned spring 190; Grand Preceptor 191; killed 22 May 192 | To Establish Peace; Bielenstein 1976, 89 (`cnh-270`) |
+| the Shuihudi texts: buried / found | c. 217 BCE / 1975 | Harkness; Liang Ting (`cnh-201`) |
+| the burning of the books / the killing of the scholars | 213 BCE / 212 BCE (the *Shiji*’s; doubted) | the *Shiji* chaps. 6, 118, 121; Major and Cook 187–88; Li Kaiyuan (`cnh-202`) |
+| the imperial highways / the Straight Road | 220 BCE / ordered 212 BCE, used 210 BCE though “not finished” | the *Shiji* chaps. 6 and 88 (`cnh-203`) |
+| the Lingqu canal | ordered for the invasion of 214 BCE (Korolkov) / finished 214 BCE (Major and Cook) / begun 218 BCE (Yan and Li) | `cnh-204`, `cnh-191` |
+| the conquest of the south | 220 – 214 BCE (de Crespigny) / begun 221 BCE (Yan and Li) / the mountains crossed 214 BCE (Korolkov); commanderies 214 BCE | `cnh-205` |
+| Meng Tian: neishi / Ordos campaign / wall begun / death | 221 BCE / 215 BCE / 214 BCE / after the emperor’s death in 210 BCE (year not given by the Shiji; 210 or 209 in modern works) | Shiji 6, 87, 88, 110; Pulleyblank 1999; Li et al. 2025 (`cnh-206`) |
+| Qin’s state wall / Meng Tian’s campaign / the imperial wall | after 272 BCE, under King Zhaoxiang / 215 BCE / begun 214 BCE | Li Xingyi et al. 2025; Li Zehao et al. 2025; Shiji 6, 88, 110 (`cnh-207`) |
+| the mausoleum begun / the burial | 247 BCE (Major & Cook; Quinn et al.) or 246 BCE (Zhao et al.; Ma et al.) / 210 BCE | `cnh-208` |
+| the Terracotta Army made / found | late 3rd century BCE, probably near the end of the tomb project (to 210 BCE) / 1974 | Yang et al. 2025; Hu et al. 2022; Sun 2009 (`cnh-209`) |
+| Xu Fu sent to sea / the great fish / the landing in Japan first written down | 219 BCE / 210 BCE / 955 CE (Yichu) | Shiji 6 and 118 (Chavannes); Wu 2014 (`cnh-210`) |
+| Shaqiu plot | 210 BCE, seventh month (summer) | Shiji 6, 87 (`cnh-211`) |
+| Revolt of Chen Sheng | 209 BCE | Shiji 48; Eno (`cnh-212`) |
+| Han dynasty | 206 (or 202) BCE – 220 CE, Xin 9–23 CE | Eno 4.4 p. 1; Major & Cook pp. 197, 232 (`cnh-213`) |
+| Battle of Pengcheng | 205 BCE | Page p. 38 (`cnh-214`) |
+| Xiang Yu born | c. 232 BCE (233 by plain subtraction) | Shiji 7; Nánai p. 7 (`cnh-215`) |
+| Feast at Hong Gate | 206 BCE (12th month: 11 Jan–9 Feb, Chavannes) | Chavannes 355; Shiji ch. 7, 8, 55, 95 (`cnh-217`) |
+| Battle of Gaixia | 202 BCE, early in the year | Eno 4.3, 3; Major & Cook 199 has ‘at the end of 202’ (`cnh-218`) |
+| Han founding settlement | 202 BCE; allied kings replaced by 195 BCE, except Changsha | Major & Cook 200–201; Loewe (`cnh-219`) |
+| Empress Lü | regent 188–180 BCE; d. 180 BCE; birth unknown | Major & Cook 200, 203 (`cnh-220`) |
+| Rule of Wen and Jing: Wen / harvest tax halved, dropped / maiming ended / Jing / tax restored at 1/30 | 180 – 157 BCE / 168, 167 BCE / 167 BCE / 157 – 141 BCE / 156 BCE (Hanshu 5; the treatise in Hanshu 24 implies 155) | Hanshu 4, 5, 23, 24; Major and Cook 206; Ma 2024 (`cnh-221`) |
+| Rebellion of the Seven States / kingdoms divided under Wen / the edict letting kings divide their lands | 154 BCE (first to third months; Zhao held out later) / 164 BCE / 127 BCE | Shiji 11, 57, 106; Kamada 1962 (`cnh-222`) |
+| Han–Xiongnu wars: Mayi / first four columns / Ordos / Hexi / the desert / a chanyu submits | 133 BCE / 129 BCE / 127 BCE / 121 BCE / 119 BCE / 51 BCE | Major and Cook; Shiji 108, 110, 111; Hanshu 6; Wang 2015 (`cnh-224`) |
+| Xiongnu: Modu / a chanyu submits / the split / the northern state broken | 209 BCE / 51 BCE / winter of 48 – 49 CE / 89 – 92 CE | Major and Cook 2017; de Crespigny 2004 (`cnh-225`; Major and Cook have 51 CE for the split) |
+| Heqin with the Xiongnu | first treaty 198 BCE; broken off 133 BCE after Mayi; Wang Zhaojun 33 BCE | Wang 2015; Markley 2021; Shiji 110 (`cnh-227`) |
+| Huo Qubing | first campaign and marquis 123 BCE at 18; Gansu 121 BCE; Langjuxu 119 BCE; died 117 BCE | Shiji 111; Theobald (`cnh-228`) |
+| Zhang Qian | first mission c. 138–126 BCE (139 in some; return 125 in Major and Cook); second 119–115 BCE; died c. 114 BCE | Yang 2013; Wang 2015; Theobald (`cnh-229`) |
+| Emperor Wu: life / reign / professors of the classics / Nanyue / Chosŏn / the witch-hunt | 156 – 87 BCE / 141 – 87 BCE / 136 BCE / 111 BCE / 108 BCE / 91 BCE | Hanshu 6; Theobald; Major and Cook (`cnh-223`) |
+| Hexi Corridor won / the four commanderies | 121 BCE / 121 and 111 BCE in the Hanshu's annals, 104, 101 and 88 BCE in its geography chapter, Jiuquan first in chap. 96A | *Hanshu* (`cnh-231`) |
+| Nanyue founded / a vassal / annexed | 203 BCE (93 years and five kings before 111; other books give 204 or 207) / 196 BCE / 111 BCE | the *Shiji*, chap. 113; Korolkov (`cnh-232`) |
+| the salt and iron monopoly / drinks / the debate / suspended | 119 BCE (Major and Cook; Chien, salt) or 117 BCE (Wagner; Liu and Wood) / 98 BCE / 81 BCE / 44–41 BCE | (`cnh-234`) |
+| the Salt and Iron debate / the book / Sang Hongyang executed | 81 BCE / 74–49 BCE (Emperor Xuan) / 80 BCE | *Hanshu* chaps. 7, 24B, 66; Wagner (`cnh-235`) |
+| Modu Chanyu | reigned 209–174 BCE; Pingcheng 200 BCE; treaty 198 BCE | Theobald; Markley 2021; Wang 2015 (`cnh-226`) |
+| Equable transport: first offices; empire-wide | 115 BCE; 110 BCE | Schefold 2017, 3; Tanrıkut 2023, 183; Shiji 30 (`cnh-236`) |
+| Dong Zhongshu | c. 179–104 BCE or c. 195–115 BCE (also c. 198–107); memorials 140, 134 or 124 BCE, disputed | Buljan 2020, 3; Major and Cook 2017, 208; Liu 2024, 97–98; Eno 2010, 13 (`cnh-237`) |
+| ‘Supremacy of Confucianism’ | Five Classics posts 136 BCE; official pupils 124 BCE; the ‘victory’ itself disputed (after 91–87 BCE, or under Emperor Cheng) | Hanshu 6 and 88; Major and Cook 2017, 207; van Ess 2022; Liu 2024 (`cnh-238`) |
+| Taixue | official pupils 124 BCE; rebuilt at Luoyang 29 CE; restored 131 CE; ‘30,000 students’ claimed under Emperor Huan (r. 146–168 CE) | Hanshu 6, 88; de Crespigny 2006, 57–58, and 2008, 35–38; Zhao Lu 2013, 197–99 (`cnh-239`) |
+| *Shiji* written | c. 100 BCE (Yang: about 94 BCE) | Major and Cook 2017; Yang (`cnh-241`) |
+| Silk Road | first Han mission c. 138–126 BCE; regular caravans from about 115 BCE; name in print 1838, defined 1877 | Major and Cook; Mertens 2019 (`cnh-230`) |
+| Weiyang Palace built | c. 200 – 198 BCE | *Hanshu* chap. 1 (200); *Shiji* chap. 8 (told under 199, finished 198) (`cnh-242`) |
+| Consort clans: Lü / Huo / Wang / Liang / He | 188–180 BCE / to 66 BCE / to 9 CE / to 159 CE / to 189 CE | Major and Cook 2017, 232–56; Theobald (`cnh-244`) |
+| Xin dynasty | 9 – 23 CE (some print 8) | Major and Cook 2017, 236–44; *Hanshu* chap. 99 (`cnh-245`) |
+| Wang Mang: born / regent for Emperor Ping / emperor of the Xin / killed | 45 BCE / 1 BCE / 9 CE / October 23 CE | the *Hanshu* chap. 99; Wilbur 1943; Major and Cook (`cnh-246`) |
+| the Yellow River: flood and split / breach and new northern channel / its great flood by the Sanyangzhuang excavators / Wang Jing’s works | soon after 2 CE / 11 CE / c. 14 – 17 CE / 69 – 70 CE | Major and Cook; the *Hanshu* chap. 99; Kidder and Liu; Ma et al. (`cnh-250`) |
+| the Red Eyebrows rise / rout Lian Dan / enthrone Liu Penzi and take Chang’an / surrender | 18 CE / 22 CE / 25 CE / early 27 CE | the *Hou Hanshu* 11 and 1; Theobald; Major & Cook 243–50 (`cnh-251`) |
+| Kunyang | summer 23 CE (the sixth month) | *Hanshu* 99C; *Hou Hanshu* 1; de Crespigny (`cnh-252`) |
+| Eastern (Later) Han | 25–220 CE; court moved to Chang’an 190 CE | Major & Cook 249–57; de Crespigny (`cnh-253`) |
+| Emperor Guangwu (Liu Xiu) | b. 5 BCE; r. 25–57 CE; academy 29; civil war won 36 | Li 2026; de Crespigny 2006, 57; *Hou Hanshu* 1 (`cnh-254`) |
+| Chengjia (Gongsun Shu) | king 24, emperor 25, fell late 36 CE | *Hou Hanshu* 13; Major & Cook 250; Farmer 2020 (`cnh-255`) |
+| Ban Zhao | c. 45 – c. 117 CE, both estimated; 92 Ban Gu’s death | Theobald; *Hou Hanshu* 84 gives only ‘over 70’ (`cnh-261`) |
+| Cai Lun | paper reported 105; marquis 114; d. 121 CE; birth unrecorded | *Hou Hanshu* 78; Theobald 2016 (`cnh-262`) |
+| Zhang Heng | 78–139 CE; seismoscope 132; Longxi earthquake 134 (one study; formerly 138) | *Hou Hanshu* 59; Hsiao and Yan 2009; Feng and Yu 2006 (`cnh-263`) |
+| Liang Ji | General-in-Chief 141; Emperor Zhi d. 146; suicide 9 September 159 CE | de Crespigny, *Huan and Ling*, xxiv, 23–31; *Hou Hanshu* 34 (`cnh-265`) |
+| *Xiaolian* recommendations | 134 BCE begun; 92 CE one per 200,000 people a year; 132 CE tests and age 40 | *Hanshu* 6; *Hou Hanshu* 37 and 61; de Crespigny 2008, 15–17 (`cnh-264`) |
+| Luoyang, Eastern Han capital | 25–190 CE; rebuilt as Wei capital 220 | Bielenstein 1976, 5, 89; UNESCO dossier 431 (`cnh-256`) |
+| Ban Chao | 32–102 CE; in the west 73–102; protector general 91; Gan Ying 97 | Hou Hanshu 47; de Crespigny 2025, 8–13, 21 (`cnh-257`) |
+| Protectorate of the Western Regions | 60 or 59 BCE–c. 16 CE; 74–75; 91–107 CE | Hanshu 96A; Yu 2004, 8, 97; de Crespigny 2025, 6–13 (`cnh-258`) |
+| Ban Gu | 32–92 CE; White Tiger Hall 79; inscription 89 | Hou Hanshu 40; de Crespigny 2003, 13–15 (`cnh-259`) |
+| the Partisan Prohibitions: the first arrests / renewed / widened / lifted | winter 166–167 CE / 169 CE / 176 CE / 5 April 184 CE | de Crespigny 2024, 6–17 (`cnh-266`) |
+| White Horse Temple | by tradition 68 CE; early dated mention 289 CE; story of the dream no earlier than the late 3rd or 4th century CE | Shmushko 2023; Duan 2023, 48; Chu sanzang ji ji 7 (`cnh-267`) |
+| the Yellow Turban Rebellion breaks out / Guangzong / Wan stormed / a late band kills the king of Ji'nan | second month (March) 184 CE / tenth month 184 / 11 January 185 / 24 November 207 | Emperor Huan and Emperor Ling 349–71; To Establish Peace 362 (`cnh-268`) |
+| Zhang Jue | no birth date recorded; active over ten years before 184; d. 184 CE | Hou Hanshu 71; Emperor Huan and Emperor Ling 346–65 (`cnh-269`) |
+| Yuan Shao: leader of the alliance / General-in-Chief / death | early 190 / offered late 196, conferred third month 197 / 28 June 202 CE (birth unknown) | *Zizhi tongjian* 59–64 with de Crespigny’s notes; *Hou Hanshu* 9 (`cnh-271`) |
+| Emperor Xian: born / enthroned / abdicated / died | 181 / 28 September 189 / late 220 (25 November or 11 December) / 21 April 234 CE | *Zizhi tongjian* with de Crespigny’s notes; *Hou Hanshu* 9 (`cnh-272`) |
+| Three Kingdoms: start / third emperor / Shu falls / Jin founded / Wu falls | 220 / 23 June 229 / 263 / 4 February 266 / 280 CE | de Crespigny 1991, 17–18, 23, 35 (`cnh-273`) |
+| Cao Cao: born / Chancellor / Duke / King / died | 155 / 208 / fifth month 213 / fifth month 216 / 15 March 220 CE | *Zizhi tongjian* 65–69 with de Crespigny’s notes; *Sanguozhi* 1 (`cnh-274`) |
+| Guandu | eighth to tenth month of 200 CE at the camps; Wuchao burned in the tenth month | *Zizhi tongjian* 63; *Sanguozhi* 1, 6 (`cnh-275`) |
+| the Battle of Red Cliffs | winter 208–209 CE (probably about the end of 208) | de Crespigny, *Generals of the South*, 215–16 (`cnh-276`) |
+| Cao Wei: founded / Sima coup / conquers Shu Han / ends | 11 December 220 / early 249 / winter 263 / 4 February 266 (often given as 265) | de Crespigny 1991, 12, 23, 34–35 (`cnh-277`) |
+| Cao Pi: born / heir / emperor / died | winter 187 / 217 / 11 December 220 / 29 June 226 CE | *Sanguozhi* 2; de Crespigny 1991, 11–12, 32 (`cnh-278`) |
+| Shu Han: Chengdu taken / founded / Zhuge Liang dies / surrenders | 214 / 15 May 221 / 234 / winter 263 CE | de Crespigny 1991, 12, 21–23 (`cnh-279`) |
+| Liu Bei: born / takes Chengdu / emperor / defeated at Yiling / died | 161 / summer 214 / 15 May 221 / summer 222 / June 223 CE | *Sanguozhi* 32; de Crespigny 1991, 12–13, 21–22 (`cnh-280`) |
+| Guan Yu | captured and kills Yan Liang 200; Fan 219; death in the 12th month of Jian’an 24, so 219 or early 220; rank of emperor c. 1615 (cnh-039: 1614 or 1615) | Generals of the South 312–20; To Establish Peace 554; FitzHerbert 190 (`cnh-286`) |
+| tuntian | first under Emperor Wu (r. 141–87 BCE), outposts 101 BCE; Zhao Chongguo 61 BCE; Cao Cao 196; turned into ordinary districts 264, confirmed 266 | EAH 1: 25–27, EAH 2: 146; Theobald; Sheng et al. 2020 (`cnh-287`) |
+| Nine-rank system | set up c. 220 under Cao Pi, credited to Chen Qun, earlier roots under Cao Cao; abolished under the Sui and Tang | EAH 1: 27–29; Theobald (`cnh-288`) |
+| Sima Yi | 179–251; staff of Cao Cao 208; regent 226; Meng Da 228; Liaodong 238; feigned illness 247; coup 249; grandson founds Jin 266 | EAH 1: 32–34; Jin shu 1 (`cnh-289`) |
+| Records of the Three Kingdoms | Chen Shou 233 – c. 297 or 300; written after 280 (Huayang guozhi); Pei Songzhi’s commentary ordered 428, presented 429 | Generals of the South 416–23 (`cnh-290`) |
+| Zhuge Liang | 181 – 234 CE; joins Liu Bei 207; mission to Sun Quan 208; regent 223 – 234; south subdued 225; five campaigns 228 – 234 | Tillman 2002, 60; de Crespigny 1991, 22; Sanguozhi 35 (`cnh-281`) |
+| Longzhong Plan | 207 CE (Jian'an 12); Yi won 214; Jing lost 219 | To Establish Peace 363–66; de Crespigny 1991, 12, 22 (`cnh-282`) |
+| Zhuge Liang's Northern Expeditions | spring 228, winter 228, 229, 231, 234 CE (five); at Hanzhong 227; Wudu and Yinping 229; death autumn 234 | Sanguozhi 35; Tillman 2002, 60 (`cnh-283`) |
+| Eastern Wu | King of Wu 221; independent autumn 222; emperor 23 June 229; capital to Jianye autumn 229; fleet to Yizhou 230; surrender spring 280 | Generals of the South 334, 352, 365, 372; de Crespigny 1991, 18 (`cnh-284`) |
+| Sun Quan | 182 – 252 CE; succeeds 200; Red Cliffs 208; takes Jing 219; King of Wu 221; independent 222; emperor 23 June 229; heir deposed 250 | Generals of the South 168, 334, 352, 372 (`cnh-285`) |
+| Romance of the Three Kingdoms | story 184 – 280 CE; preface 1494; earliest known edition 1522; Mao version 17th century (printing of early 1680) | Ge 2015, 34–38; West (`cnh-291`) |
+| Sun Hao | 242 – 283/284 CE; r. 264 – 280; Jiaozhi retaken 271; surrender 280 | Sanguozhi 48; de Crespigny 1991, 17–18 (`cnh-292`) |
+| Jin dynasty | early 266 (often 265) – 420 CE; Wu conquered 280; Luoyang fell 311, Chang'an 316; Eastern Jin 317 – 420 | de Crespigny 1991, 143–46, 160–61; Chaussende 2019 (`cnh-293`) |
+| Emperor Wu of Jin | 236 – 290 CE; accession 8 February 266; law code 268; conquest of Wu 280; died 16 May 290 | Strange 2008, 62; de Crespigny 1991, 143–53 (`cnh-294`) |
+| Conquest of Wu by Jin | orders in the 11th month of 279; Sun Hao's surrender in the 3rd month of 280 (1 May 280) | Jinshu 3; de Crespigny 1991, 145–46 (`cnh-295`) |
+| zhantian proclaimed / replaced by the equal-field system | 280 CE / 485 CE | Theobald; the *Jinshu* 26 (`cnh-296`) |
+| the War of the Eight Princes / Sima Lun's usurpation / Zhao Qi's list | 291 – 306 CE / 301 CE / 300 – 306 CE | de Crespigny 1991, 152–56; Theobald (`cnh-297`) |
+| the great families leading / largely gone | c. 220 – 589 CE / by 907 CE | Yang 2020, 132–35; Wen, Wang and Hout 2024 (`cnh-298`) |
+| qingtan flourished / He Yan and Wang Bi died | c. 240 – 420 CE / 249 CE | de Crespigny 1991 I, 33–34; Chan (`cnh-299`) |
+| the Seven Sages lived / Ji Kang executed / first named as a group | 205 – 305 CE / 262 or 263 CE / 4th century CE | Chan; Chamness 2018, 13–20 (`cnh-300`) |
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
@@ -1280,38 +1314,74 @@ cnh-186: 340; 278
 cnh-189: 227
 cnh-192: 259; 210; 247; 221
 cnh-195: 280; 208
-cnh-206: 250; 221; 209; 215
-cnh-210: 219; 210
-cnh-215: 233; 207; 206; 202
-cnh-216: 247; 206; 202; 195
-cnh-220: 241; 195; 180
-cnh-223: 156; 141; 87; 119
-cnh-226: 209; 201
-cnh-228: 140; 121; 117
-cnh-229: 195; 138; 126; 114
-cnh-237: 179; 134; 104
-cnh-240: 145; 110; 98; 86; 74
-cnh-246: 45; 16; 9; 23
-cnh-254: 5; 25; 57
-cnh-257: 32; 73; 102
-cnh-259: 32; 92
+cnh-247: 6; 9
+cnh-248: 9; 12
+cnh-249: 118; 621
+cnh-270: 189; 190; 192
+cnh-201: 217; 1975
+cnh-202: 213; 212
+cnh-203: 220; 212
+cnh-204: 214
+cnh-205: 220; 214
+cnh-206: 221; 215; 214; 210
+cnh-207: 272; 214
+cnh-208: 247; 246; 210
+cnh-209: 1974
+cnh-210: 219; 210; 955
+cnh-221: 180; 167; 157; 141
+cnh-222: 154
+cnh-224: 133; 127; 121; 119
+cnh-225: 209; 51; 48; 89
+cnh-227: 198; 133
+cnh-228: 123; 119
+cnh-229: 138; 119
+cnh-223: 156; 141; 136; 111; 108; 87
+cnh-226: 209; 200
+cnh-230: 138
+cnh-246: 45; 9; 23
+cnh-250: 11; 69
+cnh-251: 18; 25; 27
+cnh-252: 23
+cnh-253: 25; 220
+cnh-254: 25; 57
+cnh-255: 25; 36
 cnh-261: 45; 117
-cnh-262: 50; 62; 105; 121
+cnh-262: 105; 121
 cnh-263: 78; 132; 139
 cnh-265: 141; 159
-cnh-269: 174; 184
-cnh-270: 140; 149; 189; 192
-cnh-271: 154; 190; 196; 202
-cnh-272: 181; 189; 220; 234
-cnh-274: 155; 208; 220; 217
-cnh-278: 187; 220; 226
-cnh-280: 161; 221; 223
-cnh-281: 181; 207; 223; 234
-cnh-285: 182; 200; 229; 252
-cnh-286: 200; 219
-cnh-289: 179; 239; 251; 249
-cnh-292: 242; 264; 280; 283
-cnh-294: 236; 266; 290; 280
+cnh-264: 134; 92; 132
+cnh-256: 190
+cnh-257: 73; 91; 102
+cnh-258: 60; 74; 91; 107
+cnh-259: 79; 92
+cnh-267: 289
+cnh-268: 184; 185
+cnh-269: 184
+cnh-276: 208; 209
+cnh-277: 220; 249; 263; 266
+cnh-278: 187; 217; 220; 226
+cnh-279: 221; 223; 234; 263
+cnh-280: 161; 214; 221; 222; 223
+cnh-286: 200; 219; 220; 1615
+cnh-287: 141; 196; 264
+cnh-288: 220
+cnh-289: 179; 238; 249; 251; 266
+cnh-290: 280; 429
+cnh-281: 181; 207; 223; 228; 234
+cnh-282: 207; 219
+cnh-283: 228; 229; 234
+cnh-284: 222; 229; 280
+cnh-285: 182; 200; 208; 229; 252
+cnh-291: 1522; 184; 280
+cnh-292: 264; 271; 280
+cnh-293: 266; 280; 311; 316; 317; 420
+cnh-294: 266; 268; 280; 290
+cnh-295: 279; 280
+cnh-296: 280; 485
+cnh-297: 291; 301; 306
+cnh-298: 220; 589; 907
+cnh-299: 240; 249; 420
+cnh-300: 205; 262; 305
 cnh-302: 300; 313; 316; 317
 cnh-309: 337; 357; 385; 383
 cnh-312: 232; 310; 349
@@ -1533,74 +1603,6 @@ cnh-197: 350; 221
 cnh-198: 344; 221; 209
 cnh-199: 221
 cnh-200: 246; 222; 217; 1975
-cnh-201: 244; 217; 1975
-cnh-202: 213; 212
-cnh-203: 220; 212
-cnh-204: 219; 214
-cnh-205: 221; 214
-cnh-207: 306; 251; 215; 214
-cnh-208: 246; 210; 208
-cnh-209: 247; 210; 1974
-cnh-211: 210
-cnh-212: 209; 206; 207
-cnh-213: 206; 220; 202; 9; 23
-cnh-214: 206; 202; 203
-cnh-217: 206
-cnh-218: 202
-cnh-219: 202
-cnh-221: 180; 141; 157
-cnh-222: 154
-cnh-224: 133; 119
-cnh-225: 209; 100; 48
-cnh-227: 200; 133
-cnh-230: 138; 126; 115; 1877
-cnh-231: 121; 115
-cnh-232: 203; 196; 111
-cnh-233: 108; 82; 45; 314
-cnh-234: 117; 119; 98; 44; 41
-cnh-235: 81; 74; 49
-cnh-236: 115; 110
-cnh-238: 136
-cnh-239: 124; 29
-cnh-241: 100; 48; 7
-cnh-242: 199; 198; 23; 2014
-cnh-243: 106; 7; 42; 188
-cnh-244: 188; 180; 189
-cnh-245: 9; 23
-cnh-247: 6; 8; 9
-cnh-248: 9
-cnh-249: 118; 9; 40; 621
-cnh-250: 11; 69
-cnh-251: 18; 27
-cnh-252: 23
-cnh-253: 25; 220
-cnh-255: 25; 36
-cnh-256: 25; 190
-cnh-258: 60; 59; 74; 107
-cnh-260: 54; 80
-cnh-264: 134; 92; 132
-cnh-266: 166; 167; 169; 184
-cnh-267: 68
-cnh-268: 184; 207
-cnh-273: 220; 280; 229
-cnh-275: 200
-cnh-276: 208
-cnh-277: 220; 266; 265
-cnh-279: 221; 263
-cnh-282: 207
-cnh-283: 228; 234
-cnh-284: 222; 229; 280
-cnh-287: 196; 264; 266
-cnh-288: 220
-cnh-290: 280; 297; 429
-cnh-291: 1494; 1522; 1679
-cnh-293: 266; 420; 265; 316; 317
-cnh-295: 279; 280
-cnh-296: 280
-cnh-297: 291; 306; 300
-cnh-298: 220; 589
-cnh-299: 240; 420
-cnh-300: 205; 305; 262; 263
 cnh-301: 311; 313
 cnh-303: 304; 439
 cnh-304: 304; 439

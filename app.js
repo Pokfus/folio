@@ -686,7 +686,7 @@
     "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece"],
     "gr-905": ["Ancient_Greece"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia"],
     "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)", "Truth"],
-    "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council", "Creon"], "gr-319": ["Bird"], "gr-350": ["Aeolians"],
+    "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council", "Creon"], "gr-319": ["Bird"], "gr-350": ["Aeolians", "Melos", "Republic"],
     "gr-392": ["Artaphernes_(nephew_of_Darius_I)"], "gr-393": ["Artaphernes_(nephew_of_Darius_I)"], "gr-394": ["Artaphernes_(nephew_of_Darius_I)"],
     "gr-395": ["Artaphernes_(nephew_of_Darius_I)"], "gr-400": ["Artaphernes_(nephew_of_Darius_I)"], "gr-454": ["Artaphernes_(nephew_of_Darius_I)"],
     "gr-436": ["Bronze"], "gr-484": ["Bird"], "gr-487": ["Republic"], "gr-614": ["Bird"], "gr-617": ["Ionians"], "gr-623": ["Truth"], "gr-626": ["Truth"],
@@ -724,6 +724,33 @@
     "gr-285": ["Black Earth", "Chernozem"],
     "gr-292": ["Constitution"],
     "gr-297": ["Golden Age"], "gr-300": ["Artaphernes"],
+    "gr-304": ["Alcmaeon_of_Croton"],
+    "gr-307": ["Constitution"],
+    "gr-309": ["Ion"],
+    "gr-312": ["Tholos_tomb"],
+    "gr-323": ["Frieze"],
+    "gr-340": ["Oikos"],
+    "gr-343": ["Cat"],
+    "gr-344": ["Via_Sacra"],
+    "gr-345": ["Via_Sacra"],
+    "gr-347": ["Europa_(moon)"],
+    "gr-645": ["Via_Sacra"],
+    "gr-991": ["Via_Sacra"],
+    "gr-359": ["Raga"],
+    "gr-357": ["Palace_of_Nestor"],
+    "gr-360": ["Parmenides"],
+    "gr-361": ["Battle_of_Himera", "Battle_of_the_Metaurus"],
+    "gr-362": ["Classic_of_Poetry"],
+    "gr-365": ["Battle_of_Himera", "Bird"],
+    "gr-367": ["Hippias_(tyrant)"],
+    "gr-379": ["Gaia"],
+    "gr-380": ["Helios"],
+    "gr-384": ["Desert"],
+    "gr-382": ["Ops"],
+    "gr-389": ["Ethiopia", "Libya"],
+    "gr-373": ["Ethiopia"],
+    "gr-314": ["Constitution"],
+    "gr-315": ["Constitution"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
@@ -848,9 +875,22 @@
     "us-287": ["United_States_Congress"], "us-289": ["United_States_Congress"], "us-290": ["Madison", "New_York_City"],
     "us-297": ["Somatosensory_system"], "us-298": ["Madison", "Montpelier", "United_States_Congress"], "us-300": ["Madison"]
   };
+  /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
+     (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
+  const GLOSS_OFF_CARD_CNH = {
+    "cnh-205": ["Sui_dynasty", "Indirect_rule"], "cnh-206": ["Ming_Great_Wall"], "cnh-214": ["Hegemon_system"], "cnh-215": ["Hegemon_system"],
+    "cnh-216": ["Zhang_Liang_(Yellow_Turban)"], "cnh-217": ["Zhang_Liang_(Yellow_Turban)"], "cnh-218": ["Zhang_Liang_(Yellow_Turban)"],
+    "cnh-226": ["Great_power"], "cnh-231": ["Wu_wei"], "cnh-234": ["Xianyang"], "cnh-237": ["Starets"], "cnh-239": ["Yuan_dynasty"],
+    "cnh-244": ["Great_power"], "cnh-245": ["Earth"], "cnh-247": ["Liu_Ying_(prince)"], "cnh-248": ["Spoke"],
+    "cnh-254": ["Shu_(Egyptian_god)", "Starets"], "cnh-255": ["Shu_(Egyptian_god)"], "cnh-259": ["Four_Symbols"], "cnh-260": ["Yuan_dynasty"],
+    "cnh-261": ["Four_Books"], "cnh-262": ["Guiyang", "Raga"], "cnh-263": ["Academy"], "cnh-264": ["Shun", "Talent_(measurement)"],
+    "cnh-265": ["Shun", "Sun", "Great_power"], "cnh-268": ["Earth"], "cnh-269": ["Pax_Tokugawa"], "cnh-273": ["Shu_(Egyptian_god)"],
+    "cnh-278": ["Taste"], "cnh-279": ["Shu_(Egyptian_god)"], "cnh-284": ["Sun"], "cnh-285": ["Sun", "Starets"], "cnh-288": ["Landed_gentry_in_China"],
+    "cnh-290": ["Shu_(Egyptian_god)"], "cnh-296": ["Colony"], "cnh-300": ["Tao"],
+  };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id]);
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id]);
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
@@ -2261,8 +2301,8 @@
      unbounded growth, and test-discovery.js demands that 20 % so a glossary batch cannot outgrow it again.
      Dec 2026: the glossary reached 14,376 terms (needs 17,252 with the 20 %) and the fast job went red at
      test-discovery again; raised to 18,000. Fully seen, glossSeen is then ~446 KB of the blob (31 bytes a
-     term), the price of a count that never goes backwards. */
-  const SEEN_CAP = 18000;
+     term), the price of a count that never goes backwards. Late Dec 2026: 16,538 terms (needs 19,846); raised to 24,000. */
+  const SEEN_CAP = 24000;
   function markSeen(field, key) {
     if (!key) return false;
     if (!S[field] || typeof S[field] !== "object") S[field] = {};   // back-fill for saves made before the register existed
@@ -23312,6 +23352,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      new one at all. The element-count guard stays: that one is about the cost of the clone, which a
      direction does not change. */
   const PAGE_GHOST_MS = 340;
+  /* The transition starts at the first frame it is DRAWN on, so its clean-up is counted from there: counted from the clone,
+     a page slow to render took the outgoing copy away before it had ever been seen, and the slide was a cut (2026-12-22). */
+  const afterFirstFrame = (fn) => { if (document.hidden) fn(); else requestAnimationFrame(fn); };
   function makePageGhost(dir) {
     if (prefersReducedMotion()) return null;
     const old = view.firstElementChild;
@@ -23337,7 +23380,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ghost.removeAttribute("id");
     ghost.classList.add("page-ghost");
     ghost.setAttribute("aria-hidden", "true");
-    setTimeout(() => ghost.remove(), PAGE_GHOST_MS + 60);
+    afterFirstFrame(() => setTimeout(() => ghost.remove(), PAGE_GHOST_MS + 60));
     return ghost;
   }
   /* A page travelling a whole screen width overflows the document while it does it, and an untamed
@@ -23357,7 +23400,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function clipStageFor(ms) {
     document.body.classList.add("stage-sliding");
     clearTimeout(_clipT);
-    _clipT = setTimeout(() => document.body.classList.remove("stage-sliding"), ms);
+    afterFirstFrame(() => { clearTimeout(_clipT); _clipT = setTimeout(() => document.body.classList.remove("stage-sliding"), ms); });
   }
   /* Motion the CSS `prefers-reduced-motion` block can't cover — JS scroll options, canvas camera moves,
      the page ghost, the sheets' exits. Read live rather than cached: the OS setting can change while the
@@ -26562,6 +26605,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     setTimeout(() => { if (tourEl && TOUR_STEPS[tourAt] === st) tourGo(tourAt + 1); }, 0);
   }
 
+  /* Where the stylesheet put the tour card, read back off the computed style. A newer Chromium reports `flex-end` as `flow-end`
+     (and `flex-start` as `flow-start`), so the exact word is never compared: the docked card was then nudged like a centred one,
+     and on a phone the "A game a day" step went off the foot of the screen with its Next button (2026-12-22). */
+  const flexAt = (v, side) => v === "flex-" + side || v === "flow-" + side || v === side;
   let tourEl = null, tourAt = 0, _tourKeys = null, _tourWatch = null, _tourShift = [0, 0];
   function tourRunning() { return !!tourEl; }
   function tourStart(at) {
@@ -26730,7 +26777,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const smooth = prefersReducedMotion() ? "auto" : "smooth";
     const ov = tourEl, cardEl = ov.querySelector(".tour-card"), ovCS = getComputedStyle(ov);
     const r = t.getBoundingClientRect();
-    if (ovCS.alignItems !== "flex-end") {
+    if (!flexAt(ovCS.alignItems, "end")) {
       if (t.scrollIntoView && (r.top < 0 || r.bottom > innerHeight)) t.scrollIntoView({ block: "center", behavior: smooth });
       return;
     }
@@ -26753,7 +26800,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const list = typeof st.target === "function" ? st.target() : st.target;
     const ov = tourEl, cardEl = ov && ov.querySelector(".tour-card");
     const ovCS = ov && getComputedStyle(ov);
-    const dockTop = cardEl && ovCS.alignItems === "flex-end"
+    const dockTop = cardEl && flexAt(ovCS.alignItems, "end")
       ? innerHeight - (parseFloat(ovCS.paddingBottom) || 0) - cardEl.offsetHeight : Infinity;
     const fixed = (el) => { for (let n = el; n && n !== document.body; n = n.parentElement) if (getComputedStyle(n).position === "fixed") return true; return false; };
     let first = null;
@@ -26810,11 +26857,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        screen and there is nowhere for the nudge to move it, so the target spent most of the walkthrough
        underneath it. */
     const ovCS = getComputedStyle(ov);
-    const dock = ovCS.alignItems === "flex-end";
+    const dock = flexAt(ovCS.alignItems, "end");
     /* …and a CORNER step (the study page's, on a wide screen) is set top right by the stylesheet, which is
        read back the same way: align-items:flex-start and justify-content:flex-end. Such a card is not
        nudged either; it is where it is so as to stay off the study card. */
-    const top = ovCS.alignItems === "flex-start", right = ovCS.justifyContent === "flex-end";
+    const top = flexAt(ovCS.alignItems, "start"), right = flexAt(ovCS.justifyContent, "end");
     const baseTop = dock
       ? Math.round(innerHeight - (parseFloat(ovCS.paddingBottom) || 0) - ch)
       : top ? Math.round(parseFloat(ovCS.paddingTop) || 0)
@@ -44568,6 +44615,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       studyRevealId = null;
       qIdx = Number.isInteger(s.qi) ? s.qi : null;
       renderCard();
+      undoAt = Date.now();   // counted again from the end of the repaint, which on a slow device is longer than the window itself (2026-12-22)
       toast("Grade undone — here is the question again.");
     }
 
