@@ -18747,7 +18747,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "First_Jewish–Roman_War": "66 – 74 CE",
 "Gaius_Julius_Vindex": "d. 68 CE",
 "Galba": "3 BCE – 69 CE",
-"Lucius_Verginius_Rufus": "14 – 97 CE",
+"Lucius_Verginius_Rufus": "c. 14 – 97 CE",
 "Nymphidius_Sabinus": "d. 68 CE",
 "Otho": "32 – 69 CE",
 "Vitellius": "15 - 69 CE",

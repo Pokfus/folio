@@ -644,10 +644,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Pisonian conspiracy betrayed | April 65 CE | `rm-449` |
 | Nero in Greece / Achaea freed | 66 – 68 CE / 28 November 67 CE (Henderson; Momigliano: 66) | `rm-450` |
 | the First Jewish–Roman War: outbreak / Masada falls | 66 CE / 73 CE (Momigliano, Schürer; Mason and Magness: 74 CE) | `rm-451` |
-| Vindex: revolt / Vesontio and his death | March 68 CE / May 68 CE (both the moderns' months) | `rm-452` |
+| Vindex: revolt / Vesontio and his death | March 68 CE / April or May 68 CE (the moderns' months; Levick: end of April or early May) | `rm-452` |
 | Nymphidius Sabinus: prefect / turned the guard | 65 – 68 CE / June 68 CE | `rm-453` |
-| hostis: Marius / Antony / Nero | 88 BCE / 43 BCE / 68 CE (Nero died 9 June 68 CE, a modern day) | `rm-454` |
-| Verginius Rufus: born / consul / Vesontio / died | 14 – 15 CE / 63 CE / 68 CE / 97 CE | `rm-455` |
+| hostis: Marius (Sulla, the first use) / Catiline / Antony / Nero | 88 BCE / 63 BCE / 43 BCE / 68 CE (Nero died 9 June 68 CE, a modern day) | `rm-454` |
+| Verginius Rufus: born / consul / Vesontio / consul again / died | c. 14 CE (Levick: 13 or 14) / 63 CE / 68 CE / 69 and 97 CE / 97 CE | `rm-455` |
 | 69 CE: Galba killed / Otho died / Vitellius killed | 15 January / 16 April (Henderson) / 20 December 69 CE (the Cambridge Ancient History; Henderson: 21) | `rm-456`, `rm-457`, `rm-458`, `rm-460` |
 | Galba: born / hailed / reigned | 24 December 3 BCE (Livius's form of Suetonius's day) / 2 April 68 CE (Stevenson) / June 68 – January 69 CE | `rm-457` |
 | Otho: born / hailed | 28 April 32 CE / 15 January 69 CE | `rm-458` |
@@ -1450,7 +1450,7 @@ rm-451: 66; 70; 73; 74
 rm-452: 68
 rm-453: 65; 68
 rm-454: 88; 43; 68
-rm-455: 14; 15; 63; 97
+rm-455: 14; 63; 97
 rm-456: 68; 69
 rm-457: 3; 68; 69
 rm-458: 32; 69
