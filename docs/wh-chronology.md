@@ -136,14 +136,14 @@ Filled batch by batch, from the source each row names.
 | Star Carr | c. 9300 – 8500 BCE | Bates et al. 2024 (`wh-109`) |
 | Bhimbetka: used / first paintings / last paintings | c. 100,000 – 2000 years ago / estimates c. 30,000 – 8000 years ago (disputed; oldest radiocarbon-dated paint c. 5200 BP) / c. 1000 CE or later (the 6th – 7th century CE is the conch-shell script) | Misra; Dubey-Pathak; Bednarik et al. 2005 (`wh-110`) |
 | Neolithic: Southwest Asia / Britain; named | c. 12,000 – 8000 years ago / c. 4000 – 2300 BCE; 1865 | Watkins; English Heritage; Lubbock (`wh-111`) |
-| Neolithic: Mehrgarh / New Guinea highlands | from c. 5200 – 4900 BCE / c. 5000 – 4000 BP | Mutin et al. 2025; Shaw et al. 2020 (`wh-111`) |
+| Neolithic: Mehrgarh / New Guinea highlands | c. 8000 BCE (excavators) or c. 5200 – 4900 BCE (redated 2025, still new) / c. 5000 – 4000 BP | Mutin et al. 2025; Shaw et al. 2020 (`wh-111`) |
 | domestication for food begins | c. 12,000 – 11,000 years ago | Larson et al. 2014 (`wh-111`, `wh-112`, `wh-117`) |
 | farming begins in the Near East (`wh-003`, `wh-115`) | 10,000 – 9000 BCE | Lazaridis et al. (`wh-115`) |
 | "Neolithic Revolution" in Childe's *Man Makes Himself* | 1936 | Childe (`wh-112`) |
 | Holocene climatic optimum; warmest 200 years | c. 10,000 – 5,000 BP; c. 6,500 BP | Cartapanis et al. 2022; Kaufman et al. 2020 (`wh-113`) |
 | 8.2-kiloyear event | c. 8,200 BP; cause meltwater, mostly from the Hudson Bay ice saddle | Parker and Harrison 2022; Rush et al. 2023 (`wh-114`) |
 | Natufian culture; Shubayqa 1 bread | c. 15,000 – 11,700 BP (one study c. 14,600 start); c. 14,400 – 14,200 BP | Groman-Yaroslavski et al. 2026; Arranz-Otaegui et al. 2018 (`wh-116`) |
-| founder crops: domestic-type cereals / reach Cyprus / Greece | c. 10,700 – 8300 BP, by region / from c. 10,500 BP / c. 9,000 – 8,000 BP | Arranz-Otaegui et al. 2016; Zeder 2008 (`wh-118`) |
+| founder crops: domestic-type cereals / reach Cyprus / Greece | c. 10,700 – 8300 BP, by region / in several waves from c. 10,800 BP / c. 9,000 – 8,000 BP | Arranz-Otaegui et al. 2016; Zeder 2008; Arranz-Otaegui and Roe 2023 (`wh-118`) |
 | cereals: wild cultivation / first tough ears | perhaps c. 13,000, firmer from c. 11,700 BP / c. 10,700 – 10,000 BP | Levy and Feldman; Arranz-Otaegui et al. 2016 (`wh-119`) |
 | livestock in Southwest Asia / pigs in China | c. 11,000 – 10,000 BP / by c. 8,000 BP | Zeder 2008; Wang et al. (`wh-120`) |
 | later animals: donkey (Africa) / alpaca / modern horse (Volga–Don) / chicken (Thailand) | c. 5000 BCE / c. 7,000 – 6,000 BP / c. 2200 BCE / c. 1650 – 1250 BCE | Todd et al. 2022; Kadwell et al. 2001; Librado et al. 2021; Peters et al. 2022 (`wh-120`) |
