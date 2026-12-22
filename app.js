@@ -23312,9 +23312,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      new one at all. The element-count guard stays: that one is about the cost of the clone, which a
      direction does not change. */
   const PAGE_GHOST_MS = 340;
-  /* The transition starts at the first frame it is DRAWN on, so its clean-up is counted from there: counted from the clone,
-     a page slow to render took the outgoing copy away before it had ever been seen, and the slide was a cut (2026-12-22). */
-  const afterFirstFrame = (fn) => { if (document.hidden) fn(); else requestAnimationFrame(fn); };
   function makePageGhost(dir) {
     if (prefersReducedMotion()) return null;
     const old = view.firstElementChild;
@@ -23340,7 +23337,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     ghost.removeAttribute("id");
     ghost.classList.add("page-ghost");
     ghost.setAttribute("aria-hidden", "true");
-    afterFirstFrame(() => setTimeout(() => ghost.remove(), PAGE_GHOST_MS + 60));
+    setTimeout(() => ghost.remove(), PAGE_GHOST_MS + 60);
     return ghost;
   }
   /* A page travelling a whole screen width overflows the document while it does it, and an untamed
@@ -23360,7 +23357,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function clipStageFor(ms) {
     document.body.classList.add("stage-sliding");
     clearTimeout(_clipT);
-    afterFirstFrame(() => { clearTimeout(_clipT); _clipT = setTimeout(() => document.body.classList.remove("stage-sliding"), ms); });
+    _clipT = setTimeout(() => document.body.classList.remove("stage-sliding"), ms);
   }
   /* Motion the CSS `prefers-reduced-motion` block can't cover — JS scroll options, canvas camera moves,
      the page ghost, the sheets' exits. Read live rather than cached: the OS setting can change while the
