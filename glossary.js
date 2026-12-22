@@ -20503,19 +20503,19 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sainte-Marie_among_the_Hurons": "1639–1649",
 "Jesuit_Relations": "1632–1673",
 "Louisiana_(New_France)": "1682–1763",
-"New_Netherland": "1614–1664",
-"New_Amsterdam": "1626–1664",
+"New_Netherland": "1614–1674",
+"New_Amsterdam": "1625–1674",
 "Peter_Stuyvesant": "c. 1610–1672",
 "Articles_of_Surrender_of_New_Netherland": "1664",
 "Patroon": "1629–1846",
-"Roanoke_Colony": "1585–1590",
+"Roanoke_Colony": "1584–1590",
 "Virginia_Company": "1606–1624",
 "Starving_Time": "1609–1610",
 "John_Smith_(explorer)": "1580–1631",
 "Powhatan_(Native_American_leader)": "c. 1550–1618",
 "Pocahontas": "c. 1596–1617",
 "Anglo-Powhatan_Wars": "1609–1646",
-"House_of_Burgesses": "1619–1776",
+"House_of_Burgesses": "1643–1776",
 "Bacon's_Rebellion": "1676–1677",
 "Plymouth_Colony": "1620–1691",
 "Mayflower": "1620–1621",
@@ -24320,7 +24320,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indian_Appropriations_Act_of_1871": "3 March 1871",
 "Scorpion_Macehead": "c. 3100 BCE",
 "Petras": "palace c. 1850 – 1470 BCE",
-"Spanish_missions_in_Florida": "1573–1706"
+"Spanish_missions_in_Florida": "1573–1706",
+"Croatan": "16th–18th centuries"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
