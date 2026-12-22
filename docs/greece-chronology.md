@@ -338,15 +338,22 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Great Rhetra | usually first half or middle of the 7th century BCE; c. 650 BCE on one reading | Kõiv 2000, 4; Fragkaki 2015, 35 and 49 (`gr-244`, `gr-247`, `gr-249`) |
 | Gerousia | already in the Great Rhetra, c. 650 BCE on one dating; its power broken after the coup of 227 BCE, by Pausanias's account | Fragkaki 2015; Kulesza 2022 (`gr-247`) |
 | Spartan kingship | abolished under Nabis, 207 – 192 BCE; Agis IV 245 – 241 BCE; Cleomenes III 235 – 222 BCE | Pedersen's review of Michalopoulos (`gr-245`, `gr-246`, `gr-252`) |
+| Kleros | Agis IV's bill of 4,500 lots c. 243 BCE (ephor year 243/242); Cleomenes III's redistribution 227 BCE; the equal lots themselves undated and disputed | Kulesza 2022 (`gr-252`) |
 | Spartan kingship | law of one king per army after Eleusis, 506 BCE; no kings after Sellasia, 222 BCE; briefly two again from 219 BCE; Nabis sole ruler, 207 – 192 BCE | Domínguez; Kennell 2003, 88–89; Lendering 2019 (`gr-245`) |
 | Agiads and Eurypontids | reigns datable from the mid-6th century BCE; Leonidas 490 – 480 BCE; Agesilaus II c. 400 – 360 BCE; Agis IV executed 241 BCE; both thrones held by Agiads 227 – 222 BCE; kingship abolished under Nabis, 207 – 192 BCE | Lendering, Livius; Kulesza 2022; Pedersen (`gr-246`) |
 | Ephorate | origin disputed, 8th – 6th century BCE; abolished by Cleomenes III 227 BCE; restored five years later (222 BCE) | Kulesza 2022; Figueira's review of Richer; Esu 2017; Lendering, Livius (`gr-248`) |
 | Apella | in the Great Rhetra, c. 650 BCE on one dating; war vote 432 BCE | Fragkaki 2015; Thucydides 1.87; Kulesza 2022 (`gr-249`) |
 | Agoge | began at an unknown date, by the 6th century BCE (7th or 8th on another view); the word from the 3rd century BCE; relaunched after 227 BCE; stopped 188 BCE; Roman form later, its return dated c. 183 – 178 or 146 BCE | Kulesza 2022; Larson's review; Keen's review (`gr-250`) |
-| Cynisca's Olympic wins | possibly 396 and 392 BCE; Laconia invaded 369 BCE | Kulesza 2022; Aristotle, *Politics* 2.1269b (`gr-253`) |
+| Spartan women | Cynisca's victories possibly 396 and 392 BCE; the Theban invasion 369 BCE (370/369 in full) | Kulesza 2022; Fornis 2014; Rackham's note to Aristotle (`gr-253`) |
+| Spartan austerity | painted cups still in use early 6th century BCE; story of the two dinners 479 BCE; the idealised image from the end of the 5th century BCE to Plutarch | Pavlides's and Millender's reviews; Herodotus 9.82 (`gr-254`) |
 | Plataea; Leuctra | 479 BCE; 371 BCE | Kulesza 2022 (`gr-255`, `gr-241`, `gr-256`, `gr-265`) |
 | Mantinea; Lechaeum | 418 BCE; 390 BCE (Hawkins gives 391; the collection keeps 390 with Xenophon's Perseus edition and `gr-180`) | Thucydides 5.68–72; Xenophon, *Hellenica* 4.5 (`gr-181`, `gr-256`, `gr-257`) |
-| Menelaion | mansion c. 1450 – 1400 BCE; final ruin c. 1200 BCE; cult from c. 700 BCE | Rutter, Lesson 20; Kulesza 2022 (`gr-260`) |
+| Hippeis of Sparta | Mantinea 418 BCE; arrest of Cinadon c. 399 BCE (Kulesza lists 401/400 to 397) | Thucydides 5.72; Kulesza 2022, 256 (`gr-257`) |
+| Spartan iron money | private coins banned 404 BCE, after Plutarch; first silver coins early 3rd century BCE, under Areus I | Kulesza 2022, 35, 254, 289; Cartledge 1975, 272 (`gr-258`) |
+| Hyacinthia | delayed the Spartan army 479 BCE; named in the treaty with Athens 421 BCE; Hyacinthus not traceable at Amyclae before the 6th century BCE | Kulesza 2022, 194, 234–35; Pavlides 2011, 55, 59 (`gr-259`) |
+| delete the pins 1025 and 725: they date feasting at the sanctuary, not the festival | the sources of `gr-259` (`gr-259`) |  |
+| Mora | first recorded 403 BCE, perhaps created 418 – 403 BCE; Lechaeum 390 BCE; Leuctra 371 BCE; 12 lochoi in the 360s BCE | Kulesza 2022, 162–64; Christesen 2025, 201–2; Hawkins 2011 (`gr-256`) |
+| Menelaion | mansion c. 1450 – 1400 BCE; final ruin c. 1200 BCE; worship from c. 700 BCE; first stone shrine c. 630 BCE; present shrine mid-6th century BCE; offerings to the 3rd century BCE | Rutter, Lesson 20; Pavlides 2011, 36–42; Kulesza 2022, 12 (`gr-260`) |
 | Artemis Orthia | first temple c. 700 BCE at the earliest; rebuilt in the 6th century BCE; amphitheatre 3rd century CE | Kulesza 2022 (`gr-261`) |
 | Laconian black-figure | c. 580 – 530 BCE; peak c. 575 – 550 BCE | Pavlides's review; Bergeron (`gr-262`) |
 | Alcman | born 672 – 669 BCE in the Suda, a disputed date; active in the 7th century BCE | Suda On Line (`gr-263`) |
@@ -1548,16 +1555,15 @@ gr-247: 650
 gr-248: 227
 gr-249: 650; 432
 gr-250: 227
-gr-251: 700; 400
-gr-252: 244; 241
+gr-252: 243; 227
 gr-253: 396; 392; 369
 gr-254: 479
 gr-255: 479; 371
-gr-256: 418; 390; 371
-gr-257: 418
+gr-256: 403; 390
+gr-257: 418; 399
 gr-258: 404
-gr-259: 1025; 725
-gr-260: 1450; 1400; 1200; 700
+gr-259: 479; 421
+gr-260: 1450; 1400; 700
 gr-261: 700
 gr-262: 580; 530; 575; 550
 gr-263: 672; 669

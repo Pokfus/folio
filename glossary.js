@@ -24369,7 +24369,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Agiads_and_Eurypontids": "Two kings ended 207 – 192 BCE",
 "Gerousia": "In the Great Rhetra c. 650 BCE",
 "Agoge": "Relaunched after 227 BCE<br>Stopped 188 BCE",
-"Perioikoi": "Fought at Plataea 479 BCE<br>Coastal towns lost 195 BCE"
+"Perioikoi": "Fought at Plataea 479 BCE<br>Coastal towns lost 195 BCE",
+"Hippeis": "At Mantinea 418 BCE",
+"Mora_(military_unit)": "First recorded 403 BCE<br>Defeated near Lechaeum 390 BCE",
+"Iron_money": "Private coins banned 404 BCE<br>First silver coins early 3rd century BCE",
+"Hyacinthia": "Delayed Spartan army 479 BCE<br>In treaty with Athens 421 BCE",
+"Menelaion": "Worship began c. 700 BCE<br>Present shrine mid-6th century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
