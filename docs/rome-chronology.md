@@ -393,15 +393,15 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 
 | event | the collection says | source |
 |---|---|---|
-| the consulships of Marius: in succession / the seventh | 104 – 100 BCE / 86 BCE (the law against iteration of about 151 BCE is Greenidge's and Mommsen's dating) | `rm-301` |
-| Saturninus: tribune / again / killed | 103 BCE / 100 BCE / 100 BCE | `rm-302` |
+| the consulships of Marius: first / in succession / the seventh / he died | 107 BCE / 104 – 100 BCE / 86 BCE / 13 January 86 BCE (Livy's summary; the law against iteration of about 151 BCE is Greenidge's and Mommsen's dating, Evans speaks of a ten-year rule) | `rm-301` |
+| Saturninus: tribune / again / killed | 103 BCE / 100 BCE / 10 December 100 BCE (the Cambridge Ancient History and Mommsen) | `rm-302` |
 | the Second Servile War / Aquillius's ovation | 104 – 100 BCE (the Cambridge Ancient History puts the turn in 101) / 99 BCE | `rm-303` |
-| Marcus Livius Drusus: tribune and killed | 91 BCE | `rm-304` |
+| Marcus Livius Drusus: born / tribune and killed | c. 124 – 122 BCE (Evans, after Sumner) / 91 BCE | `rm-304` |
 | the Social War / Asculum taken | 91 – 88 BCE (the Samnites and Lucanians still in arms in 87) / 89 BCE | `rm-305` |
-| the Italian demand: Flaccus's bill / Gracchus's bill / the expulsion law / Drusus's promise | 125 BCE / 122 BCE / 95 BCE / 91 BCE (all Heitland's) | `rm-306` |
+| the Italian demand: Flaccus's bill / Gracchus's bill / the law against false citizens (lex Licinia Mucia) / Drusus's promise | 125 BCE / 122 BCE / 95 BCE / 91 BCE (all Heitland's) | `rm-306` |
 | the lex Julia | 90 BCE | `rm-307` |
-| the enfranchisement of Italy: the laws / the vote by decree / the census | 90 – 89 BCE / 84 BCE / 70 BCE | `rm-308` |
-| Sulla: lived / quaestor / consul / dictator | c. 138 – 78 BCE / 107 BCE / 88 BCE / 82 – 79 BCE (the praetorship 93 BCE in Broughton, 97 BCE in Badian; no row) | `rm-309` |
+| the enfranchisement of Italy: the laws / the vote by decree / the censuses | 90 – 89 BCE / 84 BCE / 86 BCE (463,000) and 70 BCE (900,000) | `rm-308` |
+| Sulla: lived / quaestor / consul / dictator | c. 138 – 78 BCE / 107 BCE / 88 BCE / from late 82 BCE, laid down between mid-81 and summer 79 BCE, disputed (the praetorship 93 BCE in Broughton, 97 BCE in Badian; no row) | `rm-309` |
 | the First Mithridatic War / Asia overrun / Athens taken / the peace of Dardanus | 89 – 85 BCE (some start it in 88) / 88 BCE / 86 BCE (1 March is the Cambridge Ancient History's conversion of Plutarch's Kalends of March) / 85 BCE | `rm-310` |
 | Mithridates VI: born / reigned / died | c. 135 – 132 BCE (Reinach and Magowska differ) / c. 120 – 63 BCE / 63 BCE (the Cambridge Ancient History, not Lendering's bracket) | `rm-311` |
 | the Asiatic Vespers | 88 BCE | `rm-312` |
@@ -412,7 +412,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of the Colline Gate | 1 November 82 BCE (Velleius's Kalends of November, pre-Julian) | `rm-317` |
 | Sulla's proscriptions / the lists closed | 82 – 81 BCE / 1 June 81 BCE (Cicero, pleading for Roscius) | `rm-318` |
 | Sulla's dictatorship / consul again / laid down by / died | 82 BCE / 80 BCE / 79 BCE (end of 81 in Badian; Vervaet has 79) / 78 BCE | `rm-319` |
-| Sulla's laws / largely undone | 81 – 80 BCE / 70 BCE | `rm-320` |
+| Sulla's laws / partly undone (the tribunes, the juries) | 81 – 80 BCE / 70 BCE | `rm-320` |
 | the fall of the Roman Republic: usual start / civil war / usual end | 133 BCE / 49 BCE / 27 BCE (each a convention; 88 Appian's, 60 Pollio's, 44 the first Cambridge Ancient History's) | `rm-321` |
 | the revolt of Lepidus: consul / revolt | 78 BCE / 78 – 77 BCE | `rm-322` |
 | Sertorius: born / to Spain / killed | c. 126 – 123 BCE / 83 BCE / 72 BCE (also dated 73) | `rm-323` |
@@ -423,7 +423,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Third Servile War / both consuls beaten | 73 – 71 BCE / 72 BCE | `rm-328` |
 | the consulship of Pompey and Crassus | 70 BCE | `rm-329` |
 | the tribunate: partly restored / fully restored | 75 BCE / 70 BCE | `rm-330` |
-| Cilician piracy: Antonius's campaign / the Cretan command / the seas cleared | 102 BCE / 74 BCE / 67 BCE | `rm-331` |
+| Cilician piracy: Antonius's campaign / the sea command of the younger Antonius / the seas cleared | 102 BCE / 74 BCE / 67 BCE | `rm-331` |
 | the lex Gabinia | 67 BCE | `rm-332` |
 | the Third Mithridatic War / the lex Manilia | 74 – 63 BCE (Kallet-Marx and Lendering: 73 – 63) / 66 BCE | `rm-333` |
 | Lucullus: consul / eastern command / triumph | 74 BCE / 74 – 66 BCE / 63 BCE | `rm-334` |
@@ -434,35 +434,35 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Catiline: praetor / consular bids / died | 68 BCE / 66 – 63 BCE / January 62 BCE | `rm-339` |
 | the Catilinarian conspiracy: the Senate's decree / the First Catilinarian / the arrests | 21 October / 8 November / 3 December 63 BCE (pre-Julian Roman dates in modern dress) | `rm-340` |
 | the debate on the conspirators | 5 December 63 BCE (the Nones of December) | `rm-341` |
-| Cato the Younger: born / tribune / praetor / died | 95 BCE / 62 BCE / 54 BCE / 46 BCE (quaestor 64 or 65; no row) | `rm-342` |
+| Cato the Younger: born / tribune / praetor / died | 95 BCE / 62 BCE / 54 BCE / 46 BCE (quaestor in the 60s BCE, the year disputed; no row) | `rm-342` |
 | Julius Caesar: born / consul / in Gaul / died | 100 BCE (Cary; Mommsen and Holmes 102) / 59 BCE / 58 – 50 BCE / 15 March 44 BCE | `rm-343` |
 | the First Triumvirate: formed / renewed / ended | 60 – 59 BCE / 56 BCE / 53 BCE | `rm-344` |
 | Caesar's first consulship | 59 BCE | `rm-345` |
 | Clodius: the Bona Dea affair / tribune / killed | 62 BCE / 58 BCE / 18 January 52 BCE (the Cambridge Ancient History; Purton's Asconius has the 20th) | `rm-346` |
-| Cicero's exile: left Rome / the recall law / back in Rome | 58 BCE / 4 August 57 BCE / 4 September 57 BCE (Cicero's own letter; the Cambridge Ancient History has the 9th) | `rm-347` |
+| Cicero's exile: left Rome / the recall law / back in Rome | March 58 BCE / 4 August 57 BCE / 4 September 57 BCE (Cicero's own letter; the Cambridge Ancient History has the 9th) | `rm-347` |
 | political violence: Appian's start / Clodius's gangs / the Curia burned | 133 BCE / 58 – 52 BCE / 52 BCE | `rm-348` |
 | the conference at Luca / the laws that followed | 56 BCE / 55 BCE | `rm-349` |
 | the Gallic Wars / the command ended | 58 – 51 BCE / 50 BCE | `rm-350` |
 | Caesar's Commentaries: the campaigns told / in circulation | 58 – 52 BCE / by 46 BCE (Holmes) | `rm-351` |
 | Vercingetorix: the rising / executed | 52 BCE / 46 BCE | `rm-352` |
-| the siege of Alesia / re-excavated | 52 BCE / 1991 – 1997 | `rm-353` |
+| the siege of Alesia / re-excavated (background only) | 52 BCE / 1991 – 1997 | `rm-353` |
 | Caesar's crossings to Britain | 55 BCE and 54 BCE | `rm-354` |
 | Crassus's Parthian campaign: Syria voted / first crossing / Crassus killed | 55 BCE / 54 BCE / 53 BCE | `rm-355` |
-| the Battle of Carrhae / the standards returned | 53 BCE (9 June is Ovid's, which Holmes accepts) / 20 BCE | `rm-356` |
+| the Battle of Carrhae / the standards returned | 53 BCE (the day disputed: 9 June is Ovid's, which Holmes accepts; the Cambridge Ancient History gives 6 May) / 20 BCE | `rm-356` |
 | Milo: tribune / Clodius killed / condemned / died | 57 BCE / 18 January 52 BCE / 52 BCE / 48 BCE | `rm-357` |
-| Pompey's sole consulship | 52 BCE | `rm-358` |
-| the crossing of the Rubicon | January 49 BCE (7 January and the night of 10/11 January are modern reckonings) | `rm-359` |
+| Pompey's sole consulship | 52 BCE (Metellus Scipio colleague for the last 5 months) | `rm-358` |
+| the crossing of the Rubicon | January 49 BCE (7 January and the night of 10/11 January are modern reckonings; Holmes has 11 January) | `rm-359` |
 | Caesar's civil war / Pharsalus / Thapsus / Munda | 49 – 45 BCE / 48 BCE / 46 BCE / 45 BCE | `rm-360` |
 | the Battle of Dyrrhachium | 48 BCE | `rm-361` |
 | the Battle of Pharsalus | 9 August 48 BCE (the inscribed calendars' Roman date, usually given as 6 June Julian) | `rm-362` |
 | the death of Pompey | 28 September 48 BCE (a Roman date of the time) | `rm-363` |
-| the Alexandrian War | 48 – 47 BCE | `rm-364` |
+| the Alexandrian War | late 48 – 27 March 47 BCE (a Roman date; the Fasti Maffeiani, in Holmes) | `rm-364` |
 | the Battle of Thapsus | 6 April 46 BCE (pre-reform; modern historians put it in February) | `rm-365` |
 | the Battle of Munda | 17 March 45 BCE (after the Julian reform of 1 January 45) | `rm-366` |
 | Caesar's dictatorship: held / named again / for ten years / for life | 49 – 44 BCE / 48 BCE / 46 BCE / 44 BCE | `rm-367` |
 | the Julian calendar: the reform year / in force / the Gregorian reform | 46 BCE / 1 January 45 BCE / 1582 | `rm-368` |
 | the Ides of March / the amnesty / Caesar's funeral / Philippi | 15 March 44 BCE / 17 March 44 BCE / 20 March 44 BCE / October 42 BCE | `rm-369` (Lendering, Livius.org) |
-| Brutus: born / urban praetor / died | c. 85 BCE (disputed) / 44 BCE / 42 BCE | `rm-370` |
+| Brutus: born / urban praetor / died | 85 BCE, by the usual dating (Velleius's 37th year would make it c. 78) / 44 BCE / 42 BCE | `rm-370` |
 | the cohort in use (Polybius at Ilipa) | 206 BCE | `rm-643` |
 | the cohortal legion (a modern name): cohorts in use | 206 BCE | `rm-645` |
 | the sacramentum: the tribunes' oath before Cannae (Livy) | 216 BCE | `rm-648` |
@@ -475,7 +475,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | circumvallation first attested (Agrigentum) | 262 BCE | `rm-671` |
 | triplex acies: Caesar's phrase | 58 BCE | `rm-673` |
 | Caesar's Rhine bridges: the first / the second | 55 BCE / 53 BCE | `rm-675` |
-| decimation: Livy's first case (tradition) / Crassus revives it | 471 BCE / 71 BCE | `rm-677` |
+| decimation: Livy's first case (tradition) / Crassus revives it | 471 BCE / 72 – 71 BCE | `rm-677` |
 | ovations: Marcellus / Antony and Octavian / Octavian after Naulochus | 211 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
 | the Roman constitution (a modern name): the moment Polybius describes | 216 BCE | `rm-696` |
 | senatus consulta: the Bacchanalian decree | 7 October 186 BCE | `rm-698` |
@@ -571,10 +571,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the War of Mutina / Forum Gallorum / Mutina / Octavian consul | 44 – 43 BCE / 14 April 43 BCE / 21 April 43 BCE / 19 August 43 BCE (not 22 September) | `rm-373` |
 | the Second Triumvirate: the lex Titia / renewed / Lepidus removed / ended | 27 November 43 BCE / 37 BCE / 36 BCE / 33 – 32 BCE (moderns differ) | `rm-374`, `rm-375` |
 | the death of Cicero | 7 December 43 BCE (Tacitus, citing Tiro) | `rm-376` |
-| the Battle of Philippi | October – November 42 BCE (Holmes: about 23 October and 16 November; the Cambridge Ancient History: the second on 23 October) | `rm-377` |
-| the Perusine War / the surrender | 41 – 40 BCE / 40 BCE | `rm-378` |
-| the Pact of Brundisium | 40 BCE (September in Syme, early October in the Cambridge Ancient History) | `rm-379` |
-| Sextus Pompey: fleet command / the Misenum pact / died | 43 BCE / 39 BCE / 35 BCE | `rm-380` |
+| the Battle of Philippi | October 42 BCE (the second battle on 23 October in the Cambridge Ancient History and later work, from an inscribed calendar; the first about three weeks earlier; Holmes's 23 October and 16 November are superseded) | `rm-377` |
+| the Perusine War / the surrender | 41 – 40 BCE / about the end of February 40 BCE | `rm-378` |
+| the Pact of Brundisium | autumn 40 BCE (end of September or beginning of October in Holmes, the first days of October in the Cambridge Ancient History) | `rm-379` |
+| Sextus Pompey: born / fleet command / the Misenum pact / Naulochus / died | c. 76 – 67 BCE (disputed) / 43 BCE / 39 BCE / 36 BCE / 35 BCE (Miletus in Appian; captured at Midaeum in Dio) | `rm-380` |
 | the Battle of Naulochus | 3 September 36 BCE (the Fasti Amiternini) | `rm-381` |
 | Agrippa: born / aedile / married Julia / died | c. 64 – 63 BCE / 33 BCE / 21 BCE / 12 BCE | `rm-382` |
 | Mark Antony: born / consul / triumvir / Actium / died | 83 BCE / 44 BCE / 43 BCE / 2 September 31 BCE / 1 August 30 BCE | `rm-383` |
@@ -1003,7 +1003,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Tiberius Gracchus: born / at Carthage / quaestor at Numantia | c. 163 BCE / 146 BCE (Perrin's note to Plutarch) / 137 BCE (Mancinus's consulship, Perrin's note) | `rm-281` |
 | Gaius Gracchus: born | c. 154 BCE (Plutarch's 9 years after Tiberius) | `rm-285` |
 | Gaius Marius: second consulship / driven out, returned | 104 BCE (Greenidge's title) / 88 – 87 BCE | `rm-294` |
-| Crassus: born / the Colline Gate / beat Spartacus | c. 115 BCE (Plutarch: over 60 in 54) / 82 BCE (Gardner, 1 November) / 71 BCE (appointed after the consuls of 72, done in six months) | `rm-326` |
+| Crassus: born / the Colline Gate / beat Spartacus | c. 115 BCE (Plutarch: over 60 in 54) / 82 BCE (Gardner, 1 November) / 71 BCE (given the command in 72, done in six months; praetor probably in 73, not 71) | `rm-326` |
 | political violence: Saturninus killed / the forum battle / Clodius killed | 100 BCE / January 57 BCE (Cary) / January 52 BCE | `rm-348` |
 | Vercingetorix: Avaricum, Gergovia and Alesia | 52 BCE (Caesar, Gallic War 7) | `rm-352` |
 
@@ -1343,12 +1343,12 @@ rm-344: 60; 59; 56; 53
 rm-345: 59
 rm-346: 59; 58; 52
 rm-347: 58; 57
-rm-348: 133; 53; 52
+rm-348: 133; 100; 58; 52
 rm-349: 56; 55
 rm-350: 58; 52; 51
 rm-351: 58; 52; 46
 rm-352: 52; 46
-rm-353: 52; 1991; 1997
+rm-353: 52
 rm-354: 55; 54
 rm-355: 55; 54; 53
 rm-356: 53
@@ -1369,7 +1369,7 @@ rm-370: 85; 44; 42
 rm-371: 63; 31; 27; 23; 14
 rm-372: 45; 44
 rm-373: 44; 43
-rm-374: 43; 37; 36; 33; 32
+rm-374: 43; 37; 33; 32
 rm-375: 43
 rm-376: 43
 rm-377: 42
