@@ -22608,12 +22608,11 @@
   },
   "gr-588": {
    "answer": "City Dionysia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "City Dionysia",
-   "target": "Dionysia#City Dionysia"
+   "title": "Dionysia",
+   "url": "https://en.wikipedia.org/wiki/Dionysia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-589": {
    "answer": "tragic chorus",

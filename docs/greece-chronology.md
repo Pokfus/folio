@@ -729,11 +729,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Classical period | 480 – 323 BCE; Early Classical 480 – 450 BCE in art history | Hansen's and Major's reviews; Greenland's review (`gr-586`) |
-| Greek tragedy | a genre; its data section (2026-12-15) the three dates of the prose: *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' statues and official texts after 338 BCE | Lambert's review of Hanink (`gr-587`) |
-| City Dionysia | begun in the third quarter of the 6th century BCE (one study, prose only); the Fasti's first preserved year 473/472 BCE | Delattre's review; Lambert's review of Millis and Olson (`gr-588`) |
-| Tragic chorus | no line: an institution; the chorus of the 4th century BCE (prose only) | Hanink's review of Jackson (`gr-589`) |
-| Thespis | first performed about 534 BCE on the Parian Marble; 536/535 – 533/532 BCE (the 61st Olympiad) in the Suda (two rows, each said whose); Peisistratus' tyranny from 561/560 BCE (prose only) | Palladini's and Martin's reviews; Suda On Line; Perrin's note to Plutarch, *Solon* 32 (`gr-590`) |
+| Classical period | 480 – 323 BCE by convention; 479 BCE in other histories; the Peloponnesian War 431 – 404 BCE and Chaeronea 338 BCE in the data section | Hansen's review of Robinson; Waterfield 2018; Martin, *Overview* (`gr-586`) |
+| Greek tragedy | a genre; its data section the three dates of the prose: *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' official texts after 338 BCE, now with its three poets as a fourth row; beginnings unknown | Lambert's review of Hanink; Scullion 2002 (`gr-587`) |
+| City Dionysia | beginning disputed: third quarter of the 6th century BCE, or after 507/506 BCE; the traditional 534 BCE rests on a restored word; the Fasti's first preserved year 473/472 BCE | Delattre's review; Paleothodoros 2012; Lambert's review of Millis and Olson (`gr-588`) |
+| Tragic chorus | no line: an institution; Cleisthenes of Sicyon's transfer of the choruses and the chorus of the 4th century BCE in prose only | Herodotus 5.67; Hanink's review of Jackson (`gr-589`) |
+| Thespis | 6th century BCE; no year secure: 536 – 532 BCE (the 61st Olympiad) in the Suda; first performance between about 540 and 520 BCE on the Parian Marble, its number broken; the familiar 534 BCE is a modern reckoning | Suda On Line; Rotstein 2016; Poli Palladini's review; Paleothodoros 2012 (`gr-590`) |
 | Aeschylus | born about 525/524 BCE (prose only); first competed 499 BCE; Marathon 490 BCE; first won 484 BCE; Artemisium and Salamis 480 BCE (Pausanias), Plataea 479 BCE (Smith); the surviving plays 472 – 458 BCE, the *Persians* 472 BCE; the *Women of Aetna* 472 or 471 BCE (Smith); died at Gela 456/455 BCE | Suda On Line and its notes; Hammond 1972; Smith's *Dictionary* (`gr-591`) |
 | *Oresteia* | produced 458 BCE | Smith's *Dictionary*; Hammond 1972; Halleran's review (`gr-592`) |
 | *Prometheus Bound* | 460 – 450 BCE if Aeschylus wrote it; 440 – 430 BCE on a stylometric study that denies him the play (two rows, each said whose) | Sutton 1983; Barrios-Lech's review of Manousakis (`gr-593`) |
@@ -1981,10 +1981,10 @@ gr-582: 460; 415; 404; 403
 gr-583: 411; 404; 395; 389
 gr-584: 403
 gr-585: 403; 401
-gr-586: 480; 323
+gr-586: 480; 431; 338
 gr-587: 405; 386; 338
 gr-588: 473
-gr-590: 536; 532; 534
+gr-590: 540; 536
 gr-591: 525; 524; 499; 490; 456; 455
 gr-592: 458
 gr-593: 460; 450; 440; 430
