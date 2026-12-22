@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:02Z",
+ "generated": "2026-12-22T01:25Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 10512,
@@ -43396,9 +43396,9 @@
    "status": "ok"
   },
   "eg-151": {
-   "answer": "Khety I",
-   "title": "Khety I (nomarch)",
-   "url": "https://en.wikipedia.org/wiki/Khety_I_(nomarch)",
+   "answer": "Asyut",
+   "title": "Asyut",
+   "url": "https://en.wikipedia.org/wiki/Asyut",
    "via": "glossary",
    "status": "ok"
   },

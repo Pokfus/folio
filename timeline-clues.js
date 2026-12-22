@@ -4910,7 +4910,7 @@ window.TIMELINE_CLUES = {
   "eg-148": "Theban king, Horus Wahankh",
   "eg-149": "Nomarch of Asyut",
   "eg-150": "Nomarch of Hierakonpolis",
-  "eg-151": "Nomarch of Asyut",
+  "eg-151": "Crossroads city of Middle Egypt",
   "eg-152": "Upper Egyptian town",
   "eg-153": "Breakdown of complex societies",
   "eg-154": "Upper Egyptian temple town",

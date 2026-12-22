@@ -211,6 +211,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-171 Middle Kingdom → Prophecy of Neferti (wh-218)
 - eg-120 Egyptian sun temple → Abu Gorab (not on the first list) — **rewritten to Egyptian sun temple, Dec 2026** (`docs/full-audits/eg-101-200.md`)
 - eg-144 Ninth Dynasty of Egypt → Meryibre Khety (not on the first list) — **rewritten to Ninth Dynasty of Egypt, Dec 2026** (`docs/full-audits/eg-101-200.md`)
+- eg-151 Asyut → Khety I (not on the first list) — **rewritten to Asyut, Dec 2026** (`docs/full-audits/eg-101-200.md`)
 - eg-211 Punt → Henenu (wh-422) — one of, with eg-888 Mersa Gawasis
 - eg-226 Hyksos → Khyan (wh-219)
 - eg-232 chariot → Egyptian chariot (wh-261)

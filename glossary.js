@@ -31670,7 +31670,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Vittorio_Emanuele_Orlando": ["Vittorio Orlando"],
 "Arabian-Nubian_Shield": ["Arabian–Nubian Shield","Nubian Shield"],
 "Arsinoite_nome": ["Arsinoite Nome","Arsinoïte nome"],
-"Asyut": ["Assiut","Siut","Asyūt"],
+"Asyut": ["Assiut","Siut","Asyūt","Lycopolis"],
 "Bahr_Yussef": ["Bahr Yusuf","Bahr Yussuf","Bahr Yousef","Canal of Joseph"],
 "Cistern": ["cisterns"],
 "Djedkare_Isesi": ["Isesi","Isesy","Djedkare","Asosi"],

@@ -807,7 +807,7 @@ safe.
     eg-148  Intef II
     eg-149  Tefibi
     eg-150  Ankhtifi
-    eg-151  Khety I
+    eg-151  Asyut
     eg-152  Gebelein
     eg-153  Societal collapse
     eg-154  Dendera
