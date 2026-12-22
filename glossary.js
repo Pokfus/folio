@@ -21671,8 +21671,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Luxor_Temple": "c. 1390 BCE – 300s CE",
 "Nefertari": "from c. 1279 BCE",
 "Khaemweset": "under Ramesses II, c. 1279–1213 BCE",
-"Merneptah": "reigned c. 1213 – 1203 BCE",
-"Siptah": "reigned c. 1194 – 1188 BCE",
+"Merneptah": "reigned c. 1213–1203 BCE",
+"Siptah": "reigned c. 1194–1188 BCE",
 "Tausret": "c. 1188–1186 BCE",
 "Setnakhte": "c. 1186–1184 BCE",
 "Ramesses_III": "c. 1184–1153 BCE",
@@ -22367,7 +22367,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Painted_Grey_Ware_culture": "c. 1200 – 600 BCE",
 "Northern_Black_Polished_Ware": "c. 700 – 200 BCE",
 "Freedmen's_Bureau": "1865–1872",
-"Battle_of_Perire": "1208 BCE",
+"Battle_of_Perire": "c. 1208 BCE",
 "Harem_conspiracy": "c. 1153 BCE",
 "Tammany_Hall": "1789–1967",
 "New_Deal_coalition": "founded 1932",
@@ -24431,7 +24431,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tomb_of_Nefertari": "c. 1279–1213 BCE",
 "KV5": "c. 1279–1213 BCE",
 "Statue_of_Ramesses_II": "c. 1279–1213 BCE",
-"Maathorneferure": "c. 1245 BCE"
+"Maathorneferure": "c. 1245 BCE",
+"Mortuary_Temple_of_Merneptah": "c. 1213–1203 BCE",
+"Merneptah_Stele": "carved c. 1208 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31409,14 +31411,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Khaemweset": ["Khaemwaset","Khamwese","Khaemwese","Khamuas","Setne Khamwas","Setne"],
 "KV5": ["KV 5","Tomb 5","Tomb of the Sons of Ramesses II","Tomb of the Sons of Rameses II"],
 "Statue_of_Ramesses_II": ["Colossus of Ramesses II","Statue of Ramses II","Statue of Rameses II","Ramses Square statue"],
-"Merneptah": ["Merenptah","Menephtah","Merneptah Baenre"],
-"Merneptah_Stele": ["Israel Stela","Israel Stele","Merneptah Stela","Victory Stela of Merneptah"],
-"Battle_of_Perire": ["Perire"],
-"Siptah": ["Merneptah Siptah","Ramesses Siptah","Siphtah"],
-"Tausret": ["Twosret","Tawosret","Tewosret","Tausert"],
+"Merneptah": ["Merenptah","Menephtah","Merneptah Baenre","Mineptah"],
+"Merneptah_Stele": ["Israel Stela","Israel Stele","Merneptah Stela","Merenptah Stele","Victory Stela of Merneptah"],
+"Battle_of_Perire": ["Perire","Per-Iru","Battle of Per-Iru","Battle of Perirê"],
+"Siptah": ["Merneptah Siptah","Ramesses Siptah","Merenptah Siptah","Siphtah"],
+"Tausret": ["Twosret","Tawosret","Tewosret","Tausert","Tausret"],
 "Setnakhte": ["Sethnakht","Setnakht","Sethnakhte"],
 "Ramesses_III": ["Ramses III","Rameses III"],
-"Medinet_Habu": ["Mortuary Temple of Ramesses III"],
+"Medinet_Habu": ["Mortuary Temple of Ramesses III","Temple of Medinet Habu"],
 "Peleset": ["Pulasati"],
 "Libu": ["Lebu","Rebu"],
 "Deir_el-Medina_strikes": ["Deir el-Medina strike"],
@@ -35841,7 +35843,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Indian_Reorganization_Act": ["Wheeler-Howard Act"],
 "American_Indian_Movement": ["AIM"],
 "Tribal_sovereignty": ["tribal self-government"],
-"Egyptian_sun_temple": ["Egyptian sun temples"]
+"Egyptian_sun_temple": ["Egyptian sun temples"],
+"Mortuary_Temple_of_Merneptah": ["Temple of Merneptah","Merneptah’s temple","Temple of Merenptah","Mortuary Temple of Merenptah"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47009,11 +47012,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Khaemweset": ["person","religion","history","egypt","memphis","new kingdom"],
 "KV5": ["building","history","archaeology","egypt","thebes","new kingdom"],
 "Statue_of_Ramesses_II": ["object","art","history","egypt","memphis","new kingdom"],
-"Mortuary_Temple_of_Merneptah": ["building","religion","egypt","thebes","new kingdom"],
-"Merneptah": ["ruler","history","egypt","new kingdom"],
-"Merneptah_Stele": ["object","text","history","egypt","new kingdom"],
-"Battle_of_Perire": ["battle","warfare","egypt","new kingdom"],
-"Siptah": ["ruler","history","egypt","new kingdom"],
+"Mortuary_Temple_of_Merneptah": ["building","religion","egypt","thebes"],
+"Merneptah": ["ruler","egypt","new kingdom"],
+"Merneptah_Stele": ["inscription","egypt","israel","new kingdom"],
+"Battle_of_Perire": ["battle","egypt","libya","new kingdom"],
+"Siptah": ["ruler","egypt","new kingdom"],
 "Tausret": ["ruler","history","egypt","new kingdom"],
 "Setnakhte": ["ruler","history","egypt","new kingdom"],
 "Ramesses_III": ["ruler","history","egypt","new kingdom"],
