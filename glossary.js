@@ -30779,7 +30779,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Spiritual_(music)": ["spirituals","African American spirituals"],
 "Ring_shout": ["ring shout","shout"],
 "Gullah": ["Geechee","Gullah Geechee","Gullah people"],
-"Self-hire": ["self-hire","self-hiring","hiring one's own time"],
+"Self-hire": ["self-hire","self-hiring","hiring one’s own time"],
 "Anti-literacy_laws_in_the_United_States": ["anti-literacy laws","anti-literacy law"],
 "Culture_of_Domesticity": ["Cult of Domesticity","Cult of True Womanhood"],
 "Letters_on_the_Equality_of_the_Sexes": ["Letters on the Equality of the Sexes, and the Condition of Woman"],
