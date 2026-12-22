@@ -218,11 +218,11 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Feriae Latinae: Tarquin's law / the list of dates begins / the leagues ended | 534 – 509 BCE (Tarquin's reign as the card's source prints it; `rm-074` prints Dionysius's 532 – 507 BCE) / 451 BCE / 338 BCE | `rm-143` |
 | prefects sent to Capua / Capua stripped of its council / the Lex Julia | 318 BCE (Livy 9.20, by the usual list) / 211 BCE / 90 BCE | `rm-144` |
 | Latin rights: the migration quarrel / Latin rights for the Gauls beyond the Po / Spain | 177 BCE (Livy 41.8) / 89 BCE / c. 74 CE (Pliny; Abbott) | `rm-145` |
-| municipium: Tusculum / Livy's grants / the citizenship law / the Salpensa law | 381 BCE (conventional) / 338 BCE / 90 BCE / 81 – 84 CE | `rm-146` |
-| citizenship without the vote: Caere / Livy's grants / the vote granted to Formiae, Fundi, Arpinum / the full franchise | c. 353 BCE (the 1890 Smith dictionary's reckoning; Gellius gives no year) / 338 BCE / 188 BCE / 90 BCE onward | `rm-147` |
-| citizen colonies: Antium / Terracina / the larger colonies / Sulla's veterans at Pompeii | 338 BCE / 329 BCE / from 184 BCE / 80 BCE | `rm-148` |
-| Latin colonies: Cales / Aquileia | 334 BCE (the usual list) / 181 BCE | `rm-149` |
-| ager publicus: the 500-iugera limit / the Latin War land / the Gracchan law / the land law | 367 BCE (tradition) / 338 BCE / 133 BCE / 111 BCE | `rm-150`, `rm-128` |
+| municipium: Tusculum / Livy's grants / the lex Julia, for loyal allies only / the Salpensa charter | 381 BCE (conventional) / 338 BCE / 90 BCE / 81 – 84 CE | `rm-146` |
+| citizenship without the vote: Livy's grants / Velleius's year for the Campanians / the Sabines, then their full vote / Formiae, Fundi and Arpinum given the vote | 338 BCE / 334 BCE / 290 and 268 BCE / 188 BCE; Caere's grant is undated (353 BCE is one older reckoning: Livy has only a truce) and the status's end is not known | `rm-147` |
+| citizen colonies: Antium / Terracina / the larger colonies / Narbo, outside Italy / Sulla's veterans at Pompeii | 338 BCE / 329 BCE / from 184 BCE / 118 BCE / 80 BCE | `rm-148` |
+| Latin colonies: Cales / 12 refuse men / Aquileia, probably the last in Italy | 334 BCE (the usual list) / 209 BCE / 181 BCE | `rm-149` |
+| ager publicus: Veii / the 500-iugera limit / the land taken in the Latin War / the Gracchan law / the land law | 396 BCE / 367 BCE (tradition) / 340 BCE (Livy 8.11) / 133 BCE / 111 BCE | `rm-150`, `rm-128` |
 | the Samnite Wars: first / second / third | 343 – 341 BCE / 326 – 304 BCE / 298 – 290 BCE (tradition: the numbering is modern, Stek; Varro's years before 300 BCE may run several years out) | `rm-151`, `rm-152`, `rm-153`, `rm-156` |
 | the earlier treaty with the Samnites | 354 BCE (tradition) | `rm-152` |
 | the Second Samnite War / the Caudine Forks | 326 – 304 BCE / 321 BCE (conventional) | `rm-153`, `rm-154` |
@@ -1147,10 +1147,10 @@ rm-143: 534; 509; 451
 rm-144: 318; 211; 90
 rm-145: 338; 177; 74
 rm-146: 381; 338; 90
-rm-147: 353; 338; 90
-rm-148: 338; 329; 80
+rm-147: 338; 334; 290; 268; 188
+rm-148: 338; 329; 80; 300
 rm-149: 334; 181
-rm-150: 367; 338; 133; 111
+rm-150: 367; 340; 133; 111; 500
 rm-151: 343; 290; 321; 295
 rm-152: 343; 341
 rm-153: 326; 304; 315
