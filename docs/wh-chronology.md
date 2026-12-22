@@ -487,9 +487,10 @@ Filled batch by batch, from the source each row names.
 | Ostrogoths and Visigoths: Danube / Rome sacked / Ostrogothic Italy / Visigothic Spain | 376 / 24 August 410 / 493 – 552 (entered 489, Theoderic died 526) / 507 – 711 CE | Ammianus; Heydemann 2016; Cecconi (`wh-488`) |
 | Clovis I: lived / reigned / Syagrius beaten / Vouillé | c. 466 – 511 / 481 – 511 / 486 / 507 CE (baptism disputed, proposals from 495 to 509) | Gregory; Mathisen and Shanzer 2012; Hen (`wh-489`) |
 | Anglo-Saxon England: traditional span / mission to Kent / Bede's last year / York taken | c. 449 – 1066 / 597 / 731 / 927 CE | Naismith; Bede; Max Planck Society 2022; University of Cambridge 2025 (`wh-490`) |
-| Sutton Hoo: latest coins / Rædwald died / excavated | c. 610 – 635 CE / 624 or 625 CE / 1939 | Grierson; Sutton Hoo Society (`wh-491`) |
-| Christian monasticism: Antony in the desert / Pachomius / Life of Antony | c. 285 – 356 / c. 292 – 346 / 356 – 362 CE | Robertson; Gould (`wh-492`) |
-| Rule of Saint Benedict: written / made standard | c. 530 CE / 816 – 819 CE | Hagan; Gregory (`wh-493`; `wh-494` is `undatable`) |
+| Sutton Hoo: latest coins / Rædwald died / excavated | c. 610 – 635 CE (richest graves c. 590 – 650) / 624 or 625 CE / 1939 | Grierson; Sutton Hoo Society; Carver (`wh-491`) |
+| Christian monasticism: Antony in the desert / Pachomius / Cluny / Cistercians | c. 285 – 356 / c. 292 – 346 / 910 / from 1098 CE | Robertson; Gould; Cluny charter; Newman 2021 (`wh-492`) |
+| Rule of Saint Benedict: written / made standard | c. 530 CE or later that century / 816 – 819 CE | Feiss 2019; Dunn 2026; Kramer 2019 (`wh-493`) |
+| Papacy: Papal States / at Avignon / Western Schism / Leo XIV elected | 756 – 1870 / 1309 – 1377 / 1378 – 1417 / 2025 CE | Noble 2025; Beattie 2025; Vatican pages (`wh-494`, still `undatable`) |
 | Charlemagne: reigned / Saxon wars / took Lombardy / crowned emperor | 768 – 814 / 772 – 804 / 774 / 800 CE (born 742 or 748) | Einhard; Royal Frankish Annals (`wh-495`) |
 | Carolingian Renaissance: flourished / schools decree / Alcuin at Tours | c. 780 – 900 / 789 / 796 – 804 CE | Ganz; Carlson; Admonitio generalis (`wh-496`) |
 | Holy Roman Empire: Charles crowned / Otto crowned / Golden Bull / Westphalia / dissolved | 800 / 2 February 962 / 1356 / 1648 / 6 August 1806 CE | Koslofsky; Sulovsky; Lück (`wh-497`) |
@@ -1388,9 +1389,9 @@ wh-488: 376; 410; 493; 552; 507; 711
 wh-489: 466; 481; 486; 507; 511
 wh-490: 449; 1066; 597; 664; 927
 wh-491: 610; 635; 1939
-wh-492: 285; 292; 346; 356
+wh-492: 285; 292; 346; 356; 910; 1098
 wh-493: 530; 816; 819
-wh-494: 100; 200; 800; 1077; 1378; 1417
+wh-494: 756; 1870; 1309; 1377; 1378; 1417; 2025
 wh-495: 742; 748; 768; 774; 800; 814
 wh-496: 780; 789; 796; 804; 900
 wh-497: 800; 962; 1356; 1648; 1806
