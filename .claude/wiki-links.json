@@ -75750,12 +75750,12 @@
    "status": "ok"
   },
   "eg-352": {
-   "answer": "QV66",
+   "answer": "Tomb of Nefertari",
    "title": "Tomb of Nefertari",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Nefertari",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "QV66"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-353": {
    "answer": "Khaemweset",

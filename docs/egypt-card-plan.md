@@ -1034,7 +1034,7 @@ safe.
     eg-349  Abu Simbel
     eg-350  Ramesseum
     eg-351  Nefertari
-    eg-352  QV66
+    eg-352  Tomb of Nefertari
     eg-353  Khaemweset
     eg-354  KV5
     eg-355  Statue of Ramesses II

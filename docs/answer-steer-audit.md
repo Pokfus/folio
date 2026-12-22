@@ -237,6 +237,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-392 Karnak → Temple of Khonsu (wh-228)
 - eg-325 Tomb of Tutankhamun → KV62 (not on the first list) — **rewritten to Tomb of Tutankhamun, Dec 2026** (`docs/full-audits/eg-301-400.md`)
 - eg-341 Tomb of Seti I → KV17 (not on the first list) — **rewritten to Tomb of Seti I, Dec 2026** (`docs/full-audits/eg-301-400.md`)
+- eg-352 Tomb of Nefertari → QV66 (not on the first list) — **rewritten to Tomb of Nefertari, Dec 2026** (`docs/full-audits/eg-301-400.md`)
 - eg-404 Valley of the Kings → Meretseger (wh-227)
 - eg-441 Third Intermediate Period → Ramesses XI (wh-230)
 - eg-476 Nubia → Nubians (wh-229)
