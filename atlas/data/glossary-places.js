@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"01bdce5417bb0058","counts":{"terms":1830,"points":1594,"countries":236,"windows":2929,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"1687cb5a1c4f500a","counts":{"terms":1831,"points":1595,"countries":236,"windows":2930,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -482,6 +482,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"01bdce5417bb0058","counts":
 "Flaming_Mountains":"pl:q508454",
 "Florence":"city:1159149751",
 "Florida":"adm1:usa:us-fl",
+"Forbidden_City":"pl:q80290",
 "Fort_Independence_(Massachusetts)":"pl:q1438579",
 "Fort_Wayne,_Indiana":"pl:q49268",
 "Forum_of_Constantine":"pl:q1231380",
@@ -2559,7 +2560,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"01bdce5417bb0058","counts":
 "Florence":[11.25,43.78,"city",0,0,0],
 "Florida":[-81.623,28.157,"admin1","adm1:usa:us-fl",0,10.2,-87.625,24.543,-80.032,31],
 "Foggia_Airfield_Complex":[15.546,41.464,"coord",0,0,0],
-"Forbidden_City":[116.397,39.916,"coord",0,0,0],
+"Forbidden_City":[116.391,39.916,"site",0,0,0],
 "Former_Qin":[111.083,35.865,"polity","pol:former_qin",378,2.61,93.09,27.672,125.077,42.236],
 "Former_Yan":[116.753,37.92,"polity","pol:former_yan",353,5.82,110.278,32.37,125.077,42.236],
 "Fort_Independence_(Massachusetts)":[-71.012,42.338,"site",0,0,0],
@@ -3418,6 +3419,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"01bdce5417bb0058","counts":
 "Mimizuka":[135.77,34.992,"coord",0,0,0],
 "Min_River_(Sichuan)":[103.605,31.002,"coord",0,0,0],
 "Mindanao":[125,8,"coord",0,0,0],
+"Ming_Great_Wall":[117.284,40.659,"coord",0,0,0],
 "Ming_dynasty":[112.754,36.928,"polity","pol:ming",1422,1.63,90.36,16.016,141.525,53.192],
 "Minneapolis":[-93.254,44.982,"city",0,0,0],
 "Minnesota":[-93.364,46.059,"admin1","adm1:usa:us-mn",0,11.67,-97.229,43.5,-89.582,49.369],
@@ -4133,7 +4135,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"01bdce5417bb0058","counts":
 "Shandong":[118.114,36.327,"admin1","adm1:chn:cn-sd",0,10.83,114.834,34.397,122.689,38.395],
 "Shang_dynasty":[115.838,36.287,"polity","pol:shang",-1600,10.18,110.075,34.229,118.457,38.933],
 "Shanghai":[121.435,31.218,"city",0,0,0],
-"Shanghai_International_Settlement":[121.435,31.218,"coord",0,0,0],
+"Shanghai_International_Settlement":[121.483,31.238,"coord",0,0,0],
 "Shangjing_Longquanfu":[129.142,44.131,"coord",0,0,0],
 "Shanxi":[112.389,37.759,"admin1","adm1:chn:cn-sx",0,11.12,110.237,34.584,114.541,40.743],
 "Shaoshan":[112.48,27.91,"town",0,0,0],
