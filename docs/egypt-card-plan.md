@@ -1204,27 +1204,27 @@ safe.
     eg-500  Esarhaddon
     eg-501  Sack of Thebes
     eg-502  Tantamani
-    eg-503  Arakamani
+    eg-503  Meroë
     eg-504  Amanirenas
     eg-505  Meroitic script
 
 ### The Late Period — `eg-late-period`
 
     eg-506  Late Period of ancient Egypt
-    eg-507  Twenty-sixth Dynasty of Egypt
+    eg-507  26th Dynasty of Egypt
     eg-508  Psamtik I
     eg-509  Necho I
     eg-510  Sais
     eg-511  Tahpanhes
-    eg-512  Hellenion
+    eg-512  Naucratis
     eg-513  Rhodopis
     eg-514  Necho II
     eg-515  Canal of the Pharaohs
-    eg-516  Erythraean Sea
-    eg-517  Ashur-uballit II
+    eg-516  circumnavigation of Africa
+    eg-517  fall of Assyria
     eg-518  Battle of Carchemish
     eg-519  Psamtik II
-    eg-520  Potasimto
+    eg-520  Abu Simbel graffiti
     eg-521  Apries
     eg-522  Amasis II
     eg-523  Neith

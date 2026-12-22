@@ -81507,11 +81507,12 @@
    "status": "ok"
   },
   "eg-503": {
-   "answer": "Arakamani",
-   "title": "Arakamani",
-   "url": "https://en.wikipedia.org/wiki/Arakamani",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Meroë",
+   "title": "Meroë",
+   "url": "https://en.wikipedia.org/wiki/Mero%C3%AB",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-504": {
    "answer": "Amanirenas",
@@ -81536,11 +81537,12 @@
    "from": "Late Period of ancient Egypt"
   },
   "eg-507": {
-   "answer": "Twenty-sixth Dynasty of Egypt",
+   "answer": "26th Dynasty of Egypt",
    "title": "Twenty-sixth Dynasty of Egypt",
    "url": "https://en.wikipedia.org/wiki/Twenty-sixth_Dynasty_of_Egypt",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-508": {
    "answer": "Psamtik I",
@@ -81571,11 +81573,12 @@
    "status": "ok"
   },
   "eg-512": {
-   "answer": "Hellenion",
-   "title": "Hellenion",
-   "url": "https://en.wikipedia.org/wiki/Hellenion",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Naucratis",
+   "title": "Naucratis",
+   "url": "https://en.wikipedia.org/wiki/Naucratis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-513": {
    "answer": "Rhodopis",
@@ -81599,18 +81602,20 @@
    "status": "ok"
   },
   "eg-516": {
-   "answer": "Erythraean Sea",
-   "title": "Erythraean Sea",
-   "url": "https://en.wikipedia.org/wiki/Erythraean_Sea",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "circumnavigation of Africa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-517": {
-   "answer": "Ashur-uballit II",
-   "title": "Ashur-uballit II",
-   "url": "https://en.wikipedia.org/wiki/Ashur-uballit_II",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "fall of Assyria",
+   "title": "Medo-Babylonian conquest of the Assyrian Empire",
+   "url": "https://en.wikipedia.org/wiki/Medo-Babylonian_conquest_of_the_Assyrian_Empire",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-518": {
    "answer": "Battle of Carchemish",
@@ -81627,11 +81632,12 @@
    "status": "ok"
   },
   "eg-520": {
-   "answer": "Potasimto",
-   "title": "Potasimto",
-   "url": "https://en.wikipedia.org/wiki/Potasimto",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Abu Simbel graffiti",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-521": {
    "answer": "Apries",
