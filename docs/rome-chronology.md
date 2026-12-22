@@ -624,8 +624,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Caligula: born / reigned / killed | 31 August 12 CE / 18 March 37 – 41 CE / 24 January 41 CE | `rm-427` |
 | Cassius Chaerea: the Rhine mutiny / executed | 14 CE (Tacitus's mention) / 41 CE | `rm-429` |
 | Claudius: born / reigned / Britain / died | 1 August 10 BCE / 41 – 54 CE / 43 CE / 13 October 54 CE | `rm-430` |
-| the donativum: first promised / Nero's | 41 CE / 54 CE | `rm-431` |
-| Camulodunum: royal seat / taken / colony / destroyed | c. 10 – 43 CE / 43 CE / c. 49 CE (a modern inference) / 61 CE | `rm-432` |
+| the donativum: the first for an accession / Nero's / refused by Galba / the empire auctioned | 41 CE / 54 CE / 68 – 69 CE / 193 CE | `rm-431` |
+| Camulodunum: coins stamped CAM / taken / colony / destroyed | from the late 1st century BCE (Tasciovanus) / 43 CE / c. 49 CE (a modern inference; made out of the legionary fortress) / 60 or 61 CE | `rm-432` |
 | Caratacus: resisted / handed over | 43 – 51 CE / 51 CE | `rm-433` |
 | Pallas: honoured / dismissed / died | 52 CE / 55 CE / 62 CE | `rm-434` |
 | the Lyon Tablet: the speech / found | 48 CE / 1528 | `rm-435` |
@@ -1427,7 +1427,7 @@ rm-428: 37; 41
 rm-429: 14; 41
 rm-430: 10; 41; 54; 43
 rm-431: 41; 54
-rm-432: 10; 43; 49
+rm-432: 43; 49
 rm-433: 43; 51
 rm-434: 52; 55; 62
 rm-435: 48; 1528
