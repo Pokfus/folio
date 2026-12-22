@@ -337,14 +337,14 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the publicani: the army contract / Asia's taxes auctioned | 215 BCE (Livy 23.48–49; Malmendier's 216 is a slip) / 123 or 122 BCE | `rm-268` |
 | provincial taxation: Spain's ruling / Macedonia's tribute halved / Gaius Gracchus tribune | 171 BCE / 167 BCE / 123 – 122 BCE | `rm-269` |
 | the wealth of empire: Carthage's peace / Antiochus's peace / the taxes repaid / the war tax ended | 201 BCE / 188 BCE / 187 BCE / 167 BCE | `rm-270` |
-| Greek influence on Roman culture: the alphabet arrives / the philosophers' envoys at Rome | c. 800 – 750 BCE (a 'first half of the 8th century' converted to the house range) / 155 BCE (Forsythe's review; no ancient year is printed) | `rm-271` |
+| Greek influence on Roman culture: the alphabet arrives / the first Latin play / the philosophers' envoys at Rome | c. 800 – 750 BCE (a 'first half of the 8th century' converted to the house range) / 240 BCE (Livius Andronicus) / 155 BCE (Forsythe's review; no ancient year is printed) | `rm-271` |
 | Cato the Elder: lived / consul / censor | 234 – 149 BCE / 195 BCE / 184 BCE | `rm-273` |
 | the Bacchanalian affair: the affair / the Senate's decree / the Tiriolo tablet found | 186 BCE / 7 October 186 BCE (read off the tablet's own date) / 1640 | `rm-274` |
-| sumptuary laws: passed / the Oppian law / the Fannian law | 215 – 18 BCE / 215 – 195 BCE / 161 BCE | `rm-275` |
-| the crisis of the Roman Republic: usual start / usual end / a shorter span | 133 BCE / 31 or 27 BCE / 133 – 49 BCE (a modern convention; each end is a convention, said so) | `rm-276` |
-| the decline of the Italian smallholder: the census fall / the Gracchan reform | 163 – 135 BCE (Brunt's figures; his table lost its year column in the scan and the years were matched by his own sentence) / 133 BCE | `rm-278` |
+| sumptuary laws: passed / the Oppian law / the Orchian law / the Fannian law | 215 – 18 BCE / 215 – 195 BCE / c. 182 BCE / 161 BCE | `rm-275` |
+| the crisis of the Roman Republic: usual start / Sulla's march / Caesar's war / Caesar killed / usual end / a shorter span | 133 BCE / 88 BCE / 49 BCE / 44 BCE / 31 or 27 BCE / 133 – 49 BCE (a modern convention; each end is a convention, said so) | `rm-276` |
+| the decline of the Italian smallholder: the census fall / the Gracchan reform / the census jump | 163 – 135 BCE (Livy, Periochae 46 and 56: 337,022 and 317,933) / 133 BCE / about 395,000 by 124 BCE (de Ligt 2007) | `rm-278` |
 | the First Servile War: fought / Rupilius wins | c. 135 – 132 BCE (one review has roughly 141 – 131) / 132 BCE | `rm-280` |
-| Tiberius Gracchus: tribune | 133 BCE | `rm-281` |
+| Tiberius Gracchus: born / tribune and killed | c. 163 BCE (Plutarch, Caius Gracchus 1: not yet 30) / 133 BCE | `rm-281` |
 | the Lex Sempronia agraria: carried / the older limit | 133 BCE (Hölkeskamp) / By tradition 367 BCE (Pellam; modern doubt that the older law is historical) | `rm-282` |
 | the Gracchan land commission: created / the cases moved from it | 133 BCE / 129 BCE (Greenidge) | `rm-283` |
 | the death of Tiberius Gracchus / the special inquiry | 133 BCE / 132 BCE (Greenidge) | `rm-284` |
@@ -1270,14 +1270,14 @@ rm-265: 143; 134; 133
 rm-266: 185; 147; 134; 146; 133; 129
 rm-267: 227; 149
 rm-268: 215; 123; 122
-rm-271: 800; 750; 155
+rm-271: 800; 750; 240; 155
 rm-273: 234; 195; 184; 149
 rm-274: 186; 1640
 rm-275: 215; 18; 195; 161
-rm-276: 133; 49; 31; 27
-rm-278: 163; 135; 133
+rm-276: 133; 88; 49; 44; 31; 27
+rm-278: 163; 135; 133; 124
 rm-280: 135; 132
-rm-281: 164; 137; 133
+rm-281: 163; 137; 133
 rm-282: 133
 rm-283: 133; 129
 rm-284: 133; 132
