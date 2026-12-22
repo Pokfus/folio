@@ -663,11 +663,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Thucydides | born c. 460 BCE (modern estimate, no ancient source); general 424 BCE; exiled for 20 years; history breaks off 411; alive in 404; year of death unknown | Thucydides 2.48, 4.104–107, 5.26, 8.109; Mynott 2013; Low 2023 (`gr-522`) |
 | Prophasis | no line: a word, not an event; its sense in Thucydides 1.23 is debated | LSJ s.v. πρόφασις; Noonan 1992; Heath 1986 (`gr-523`) |
 | Epidamnus | founded 627 BCE in Jerome’s version of Eusebius (“late 7th century BCE” is the safe form; 626/625 in others); besieged and taken by Corcyra 435 BCE (Diodorus files the affair under 439/438 – 438/437 BCE) | Davis et al. 2003; Castiglioni 2018; Oldfather’s note to Diodorus 12.30 (`gr-524`) |
-| Battle of Sybota | 433 BCE | Lendering, Livius; Sferruzza's review (`gr-525`) |
+| Battle of Sybota | 433 BCE, perhaps in August; Diodorus files it under 436/435 BCE | IG I³ 364 (payments of 433/432 BCE); Parmeggiani 2016 (`gr-525`) |
 | Potidaea | founded about 600 BCE; revolted 432 BCE; surrendered in the winter of 430/429 BCE; taken by Philip II 356 BCE (Diodorus files the revolt under 435/434 BCE) | Alexander, Princeton Encyclopedia; Attic Inscriptions Online, IG I³ 1179; Hoffmann 1975 (`gr-526`) |
 | Megarian Decree | in force by summer 432 BCE, date of the vote unknown (views: 439, c. 434/433, shortly before 432 BCE); repeal refused 432/431 BCE; Megara’s defection 446 BCE | Thuc. 1.67, 1.114, 1.139–144; Stadter 1984; McDonald 1994 (`gr-527`) |
 | Spartan ultimatum | embassies between the allies’ vote for war (autumn 432 BCE) and the invasion of Attica (431 BCE); three demands, in Thucydides’ order | Thuc. 1.125–128, 1.139–145; Kulesza 2022, 223–225; Parmeggiani 2018 (`gr-528`) |
-| Archidamian War | 431 – 421 BCE; plague 430 BCE; Pylos 425 BCE; Brasidas north 424 BCE; the year's truce 423 BCE (423/422 BCE); the peace in the spring of 421 BCE | Foster's review of Geske; Kulesza 2022; Thucydides 5.20 (`gr-529`) |
+| Archidamian War | 431–421 BCE; years only; five invasions of Attica 431–425 (none in 429 or 426); plague from 430; truce for one year 423; Peace of Nicias, spring 421 | Thucydides 2.2, 4.117, 5.20; Thorne 2001; Kulesza 2022 (`gr-529`) |
 | Archidamus II | reigned 469 – 427 BCE (perhaps from 475 BCE; death 426 BCE in Oldfather's note to Diodorus); the earthquake 464 BCE; invasions 431, 430 and 428 BCE; Plataea 429 BCE | Kulesza 2022; Lendering, Livius; Oldfather's note (`gr-530`) |
 | Periclean strategy | no line of its own; first tested by the invasion of 431 BCE; the figures 600 talents a year, 6,000 in reserve and 300 triremes are Thucydides’ | Thucydides 1.143–144, 2.13; Blamire 2001; Platias 1998 (`gr-531`) |
 | Acharnae | the first invasion camped there in midsummer 431 BCE; the Thirty's army camped near it 404 – 403 BCE | Thucydides 2.19–20; Trevett's review; Eliot, Princeton Encyclopedia (`gr-532`) |
@@ -1909,7 +1909,7 @@ gr-525: 433
 gr-526: 600; 432; 430
 gr-527: 446; 432; 431
 gr-528: 432; 431
-gr-529: 431; 421
+gr-529: 431; 430; 423
 gr-530: 469; 427; 431; 426
 gr-531: 431
 gr-532: 431; 404; 403
