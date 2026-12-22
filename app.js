@@ -739,7 +739,8 @@
   const GLOSS_OFF_CARD_WH = {
     "wh-104": ["Battle_of_Midway"], "wh-130": ["Bronze_tripod_cauldron", "Steamship", "Taste"], "wh-136": ["Bastet"], "wh-140": ["Bastet"],
     "wh-148": ["Sangmin"], "wh-162": ["German_World_War_II_fortresses"], "wh-163": ["Sangmin"], "wh-164": ["Bastet"],
-    "wh-169": ["Rashid", "Emirate"], "wh-173": ["Somatosensory_system"], "wh-174": ["Libu"], "wh-175": ["Libu"], "wh-179": ["Chōnin", "Sawonjeon"], "wh-184": ["Sawonjeon"],
+    "wh-169": ["Rashid", "Emirate"], "wh-173": ["Somatosensory_system"], "wh-174": ["Libu"], "wh-175": ["Libu"], "wh-179": ["Chōnin", "Sawonjeon"], "wh-184": ["Kali", "Sawonjeon"], "wh-185": ["Kali"],
+    "wh-187": ["Overseer"], "wh-188": ["Successor_state"], "wh-198": ["Great_power"], "wh-200": ["Great_power"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];

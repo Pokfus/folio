@@ -197,10 +197,10 @@ Filled batch by batch, from the source each row names.
 | Royal Cemetery at Ur, royal tombs | c. 2600 – 2450 BCE (c. 2600 – 2500 by layers; Puabi c. 2450 in one account; one ox tooth, radiocarbon, c. 2580 – 2450) | Wencel 2018 (`wh-181`) |
 | Gilgamesh: possible reign (his existence is uncertain) / deified by | c. 2600 BCE / c. 2500 BCE | Kramer 1963; Steinkeller 2026 (`wh-182`) |
 | Epic of Gilgamesh: oldest copies / Standard version current | c. 1800 – 1500 BCE / c. 800 – 100 BCE | Robson (`wh-183`) |
-| Sargon of Akkad / Akkadian period | c. 2334 – 2279 BCE / c. 2350 – 2150 BCE | Louvre; Williams et al. 2026 (`wh-184`, `wh-185`) |
+| Sargon of Akkad / Akkadian period | c. 2334 – 2279 BCE / c. 2350 – 2150 BCE | conventional, the length of the reign doubted (Westenholz 1999); Louvre; Williams et al. 2026 (`wh-184`, `wh-185`) |
 | Shulgi | c. 2094 – 2047 BCE | `wh-186` |
 | Old Babylonian period / Hammurabi | c. 2000 – 1600 BCE / 1792 – 1750 BCE | `wh-188`, `wh-189` |
-| Hammurabi stele taken to Susa / found | c. 1150 BCE / 1901 – 1902 | `wh-190` |
+| Hammurabi stele taken to Susa / found | 12th century BCE / 1901 – 1902 | `wh-190` |
 | Babylon: sacked by the Hittites / razed by Sennacherib / Nebuchadnezzar II / taken by Cyrus | 1595 / 689 / 605 – 562 / 539 BCE | `wh-191` |
 | Enuma Elish composed by / last dated copy | 1082 BCE / 495 BCE | `wh-193` |
 | Babylonian place value / mathematics, Old Babylonian | c. 2100 BCE / c. 2000 – 1600 BCE | `wh-194` |
