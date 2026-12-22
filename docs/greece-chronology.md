@@ -292,22 +292,26 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Lelantine War | proposed dates c. 750 – 550 BCE; one reconstruction c. 710 – 650 BCE; outcome unknown, and doubted altogether by some; only one building at Lefkandi is known to have burned; West Gate graves at Eretria c. 710 – 680 BCE; Chalcis beaten by Athens 506 BCE; Eretria sacked 490 BCE | Domínguez's review of Parker; Lloyd 2014; Knodell 2021; Bershadsky (`gr-197`, `gr-198`) |
 | Archaic Miletus | Ionians settle c. 1050 BCE (as `gr-152`); leading city of Ionia by 700 BCE; revolt 499 BCE, sacked 494 BCE | Smith's review of Gorman; Badian, *Encyclopaedia Iranica* (`gr-199`) |
 | Ionia | settled c. 1000 BCE; Cyrus defeats Lydia probably 547 BCE; revolt 499 – 493 BCE; the league's date is open | Badian and Dandamayev, *Encyclopaedia Iranica*; Mac Sweeney 2017 (`gr-200`) |
-| Panionion | the League perhaps founded c. 600 BCE, if the site near Melia is right | Demetriou's review (`gr-201`) |
-| Artemision at Ephesus | archaic temple c. 560 – 550 BCE; burnt 356 BCE; Goths 262 CE; found 1870 | Townsend's and Naerebout's reviews; Wendt (`gr-202`) |
-| Greek colonisation | began in the 8th century BCE; Corcyra 733 BCE; most Black Sea cities in the 7th – 6th centuries BCE | Hodos's review; Thucydides 6.3–4; Baebler's review (`gr-203`, `gr-218`) |
-| Cyrene | founded c. 630 BCE; Demonax c. 550 BCE; Jewish revolt 116 – 117 CE | Larson's review of Brock and Hodkinson; Barron's review of Capponi (`gr-206`, `gr-207`) |
-| Syracuse | founded c. 733 BCE by tradition, c. 680 – 675 BCE on one low dating; taken by Rome 212 BCE | Evans's review; Muccioli's review of Evans (`gr-208`) |
-| Megara Hyblaea | founded c. 728 BCE; taken by Gelon 483 or 482 BCE | Tréziny 2016; Smith's review of De Angelis (`gr-209`) |
-| Gela and Acragas | Gela 688 BCE; Acragas taken 406 BCE; Gela destroyed 405 BCE | Evans's review; McConnell's review (`gr-210`) |
-| Selinus | Diodorus 651 – 650 BCE, Thucydides 628 – 627 BCE; temples c. 600 – 460 BCE; sacked 409 BCE | Smith's and Barletta's reviews; Diodorus 13.57 (`gr-211`) |
-| Sybaris; Croton | Sybaris c. 720 BCE and Croton c. 709 or 703 BCE (the translators' notes to Strabo, after Eusebius); Sybaris taken 510 BCE; Thurii 444 – 443 BCE; Croton's Olympic century 588 – 488 BCE | Strabo 6.1.12–13 (Hamilton and Falconer); Nielsen's review of Mann (`gr-212`, `gr-213`) |
-| Taras | founded in the 8th century BCE; beaten by the Iapygians 473 BCE; war with Rome 282 – 281 BCE; lost its freedom 209 BCE | Larson's review; Diodorus 11.52; Strabo 6.3.4 (`gr-214`) |
-| Cumae | founded no later than c. 730 – 720 BCE, perhaps c. 750 BCE; Etruscans routed 524 BCE; Hieron's sea victory 474 BCE; Campanians 421 BCE | Evans's review; Dionysius of Halicarnassus 7.3–7; Diodorus 11.51 (`gr-215`, `gr-223`) |
-| Massalia | founded c. 600 BCE; sided with Pompey 49 BCE | Davidson's review; Krotscheck (`gr-216`) |
-| Emporion | settled c. 575 – 550 BCE; Roman landing 218 BCE | Miró and Santos (`gr-217`) |
-| Berezan | 647 BCE in Eusebius; c. 625 – 600 BCE by its finds | Baebler's review of Solovyov (`gr-218`) |
-| Byzantium | founded from Megara in the 7th century BCE; left Athens 411 BCE; war with Rhodes 220 BCE; Constantine's new bounds 11 May 330 CE | Kimball's review of Russell; Polybius 4.38; Feeney's review (`gr-219`) |
-| Olbia | founded in the second quarter of the 6th century BCE; sacked by the Getae in the mid-1st century BCE (prose only) | Rusjaeva (`gr-220`) |
+| Panionion | founding of the Ionian League unknown: late 8th or early 7th century BCE (Vujčić), c. 600 BCE only if Çatallar Tepe is the site (rejected by Ateşlier and Erön 2022); meetings c. 550 – 494 BCE; council before Lade 494 BCE; festival to the mid-3rd century CE | Nudell 2023, 211–18; Vujčić 2009; Demetriou's review (`gr-201`) |
+| Artemision at Ephesus | first temple 8th century BCE; marble (‘Croesus’) temple begun c. 580 – 570 BCE, before Croesus’s reign (c. 560 – 547 BCE), and perhaps 120 years in building; burned 356 BCE; Goths 262 CE; found 1870 CE | Leloux 2018; Ohnesorg 2007; Nudell 2023; Wendt’s and Naerebout’s reviews (`gr-202`) |
+| Greek colonisation | mostly 8th – 6th century BCE; Pithekoussai first in the west, 8th century BCE; Corcyra 733 BCE; most Black Sea cities 7th – 6th century BCE | Knight 2019; Momrak 2007; Petropoulos’s and Baebler’s reviews; Scheidel 2003 for population (`gr-203`, `gr-218`) |
+| Apoikia | word first attested late 6th century BCE; Brea decree c. 440 – 432 BCE (uncertain); Kamarina founded 598 BCE, destroyed by Syracuse 553/552 BCE | Knight 2019; Attic Inscriptions Online, IG I³ 46; Morakis 2024 (`gr-204`) |
+| Oikist | Archias, Syracuse c. 733 BCE; Battus, Cyrene c. 630 BCE (as `gr-206` – `gr-208`) | Mele 2007; Momrak 2007 (`gr-205`) |
+| Battus | founded Cyrene c. 630 BCE; reigned 40 years by Herodotus 4.159 (conventionally c. 631 – 599 BCE) | the sources of `gr-207` |
+| Cyrene | founded c. 630 BCE (sources vary 632 – 630; Austin: last third of the 7th century BCE); king murdered and Demonax c. 550 BCE; monarchy ends c. 440 BCE; left to Rome 96 BCE; Jewish revolt 115 – 117 CE | the sources of `gr-206` |
+| Syracuse | founded c. 733 BCE by tradition (680 – 675 BCE on one criticised low dating); Gelon tyrant 485 BCE; democracy 466 – 406/405 BCE; sieges 414 – 413, 396, 310 – 307 BCE; taken by Rome 212 BCE | the sources of `gr-208` |
+| Megara Hyblaea | founded c. 728 BCE (729/8 in Morakis 2024); planned by c. 700 BCE; taken by Gelon 483 or 482 BCE; by Marcellus 213 BCE; pottery gap only c. 480 – 460 BCE | the sources of `gr-209` |
+| Gela and Acragas | Gela 688 BCE; Acragas c. 580 BCE (582 – 580); Acragas sacked 406 BCE; Gela destroyed 405 BCE | the sources of `gr-210` |
+| Selinus | founded 651/650 BCE by Diodorus’s figures, 628/627 BCE by Thucydides’s; great temples from the late 7th century to 460 BCE; destroyed by Carthage 409 BCE; abandoned c. 250 BCE | Harms et al. 2025; Smith’s and Barletta’s reviews (`gr-211`) |
+| Croton | founded late in the 8th century BCE (c. 709 or 703 BCE only in a translators’ note to Strabo); Olympic century 588 – 488 BCE; Sybaris destroyed c. 510 BCE; Pythagoreans attacked c. 510 and c. 450 BCE; sacked by Dionysius I 379 BCE | Institute of Classical Archaeology; Nielsen’s review; Huffman, SEP (`gr-213`) |
+| Sybaris | founded c. 720 BCE; destroyed c. 510 BCE; Thurii 444 – 443 BCE; Copia 194 BCE | Colburn 1976; Evans’s review; Diodorus 12.9 (`gr-212`) |
+| Taras | founded 706 BCE by tradition (Eusebius), doubted by one scholar; Iapygian defeat and democracy 473 BCE; at its height 380 – 350 BCE; accepted Roman rule 272 BCE; retaken by Rome 209 BCE | Fornis and Jara 2021; Huffman, SEP “Archytas”; Lendering, Livius (`gr-214`) |
+| Cumae | founded c. 750 – 740 BCE on recent finds (older estimate no later than 730 – 720 BCE); Etruscans beaten 524 and 474 BCE; Campanians 421 BCE | D’Acunto 2020 and 2024; Evans’s review; Dionysius 7.3–8; Diodorus 11.51 (`gr-215`) |
+| Massalia | founded c. 600 BCE from Phocaea; own wine jars from c. 525 BCE; its wine led in southern Gaul until the 2nd century BCE; sided with Pompey and fell to Caesar 49 BCE | Davidson's review; McGovern et al. 2013; Rice 2023; Caesar, <i>Civil War</i> 2.22 (`gr-216`) |
+| Emporion | settled c. 575 – 550 BCE by Phocaeans, probably from Massalia; lead letter late 6th or early 5th century BCE; Pegasus drachmas 3rd century BCE; Roman landing 218 BCE | Miró and Santos 2014; Montes-Landa et al. 2020; Principal and Padrós Gómez 2022 (`gr-217`) |
+| Berezan | 647 BCE in Eusebius; c. 625 – 600 BCE by its finds. Black Sea colonisation mostly 7th – 6th centuries BCE; Black Sea grain at Athens in quantity only from the end of the 5th century BCE | Baebler's reviews; Braund 2007 (`gr-218`) |
+| Byzantium | founded c. 660 BCE, mainly from Megara; left Athens 411 BCE; war with Rhodes 220 BCE; Constantine's new bounds 11 May 330 CE | Gabrielsen 2007, 287; Polybius 4.47; Feeney's review (`gr-219`) |
+| Olbia | founded c. 620 – 580 BCE (older view: second quarter of the 6th century BCE); rampart end of the 6th or beginning of the 5th century BCE; sole centre of its area by the mid-5th century BCE; sacked by the Getae mid-1st century BCE | Fornasier, Buiskykh and Kuzmishchev 2022, 88; Rusjaeva 2003; Baebler; Krapivina 2005 (`gr-220`) |
 | Naucratis | occupied from c. 615 – 610 BCE; Amasis 570 – 526 BCE | Bozkuş 2023 (`gr-221`) |
 | Greek mercenaries in Egypt | Psammetichus I 664 – 610 BCE; Abu Simbel 593 – 592 BCE | Nadig's review; Struffolino (`gr-222`) |
 | Coinage | invented c. 660 – 630 BCE; Athens minting c. 525 – 500 BCE; the Ephesus deposit c. 640 – 620 BCE | Meadows 2021; Monson's review of van Wees (`gr-224`, `gr-225`) |
@@ -1484,24 +1488,25 @@ gr-197: 710; 680; 506; 490
 gr-198: 710; 650
 gr-199: 1050; 499; 494
 gr-200: 1000; 499; 493
-gr-201: 600
-gr-202: 560; 550; 356; 1870
+gr-201: 494
+gr-202: 580; 570; 356; 1870
 gr-203: 733
-gr-206: 630
+gr-205: 733; 630
+gr-206: 630; 440; 96
 gr-207: 630
-gr-208: 733
-gr-209: 728
-gr-210: 688; 406; 405
-gr-211: 628; 627; 651; 650; 500; 409
+gr-208: 733; 413; 212
+gr-209: 728; 700; 483; 482; 213
+gr-210: 688; 580; 406; 405
+gr-211: 651; 628; 460; 409
 gr-212: 720; 510; 444; 443
-gr-213: 709; 703; 20; 588; 488; 510
-gr-214: 282; 281
-gr-215: 750; 720
-gr-216: 600
-gr-217: 575
+gr-213: 588; 488; 510
+gr-214: 706; 380; 350; 272; 209
+gr-215: 750; 740; 524; 474; 421
+gr-216: 600; 49
+gr-217: 575; 550; 218
 gr-218: 647; 625; 600
-gr-219: 411; 220; 330
-gr-220: 575; 550
+gr-219: 660; 411; 220; 330
+gr-220: 620; 580
 gr-221: 615; 610
 gr-222: 664; 610; 593; 592
 gr-223: 730; 720; 444; 443
@@ -1543,7 +1548,6 @@ gr-260: 1450; 1400; 1200; 700
 gr-261: 700
 gr-262: 580; 530; 575; 550
 gr-263: 672; 669
-gr-264: 1933
 gr-265: 525; 371
 gr-266: 560
 gr-267: 520; 489; 491
@@ -1557,7 +1561,7 @@ gr-276: 480; 479
 gr-277: 508
 gr-278: 451
 gr-279: 594; 487
-gr-280: 462
+gr-280: 462; 390
 gr-281: 594
 gr-282: 640; 636
 gr-283: 636; 621; 594
@@ -1577,7 +1581,7 @@ gr-296: 594; 561
 gr-297: 561; 560; 546; 545; 528; 527
 gr-298: 561; 546; 534
 gr-299: 560; 510; 546
-gr-300: 528; 510; 527; 526; 525; 490
+gr-300: 528; 510; 526; 525; 490
 gr-301: 525; 514
 gr-302: 514
 gr-303: 480; 477
