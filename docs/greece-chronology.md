@@ -389,8 +389,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Draco's laws | 621 BCE (621/620 BCE as an archon year) | Joyce's review of Schmitz (`gr-283`); Attic Inscriptions Online, IG I³ 104 (`gr-284`) |
 | Draco’s homicide law | enacted 621/620 BCE; republished on stone 409/408 BCE | Attic Inscriptions Online, IG I³ 104; Westbrook 2008 (`gr-284`) |
 | Solon's archonship and laws | 594/593 BCE; a minority dates the reforms to the 570s BCE | Whitehead's review of de Ste. Croix; Joyce's review of Schmitz; Domínguez's review of Almeida (`gr-281` – `gr-296`) |
-| Zeugitai | on the council from 508/507 BCE; archonship from 457 BCE (not 457/456); Brea colonists 445 BCE | Schmitz's review of Campa; Valdés Guía 2022 and Valdés Guía and Gallego 2010 (`gr-290`) |
-| Top two classes exempt from a fleet levy | 428 BCE | Valdés Guía and Gallego 2010 (`gr-289`) |
+| Zeugitai | archonship 457 BCE (Mnesitheides); settlers for Brea 445 BCE (Valdés Guía) or 440–432 BCE? (Attic Inscriptions Online); in the fleet 428 BCE | Constitution of the Athenians 26; Valdés Guía 2022, 49–50; IG I³ 46; Thucydides 3.16 (`gr-290`) |
+| Pentakosiomedimnoi | excused from the fleet with the hippeis 428 BCE; shared the archonship with the hippeis alone until 457 BCE | Thucydides 3.16; Okada 2017; Valdés Guía 2022, 49 (`gr-289`) |
 | Councillors' oath | 501/500 BCE (prose only) | Bartzoka 2012, after the *Constitution of the Athenians* (`gr-292`) |
 | Croesus | came to the throne c. 560 BCE | Bremer's review (`gr-295`), confirming the Croesus row below. Branscome gives Amasis c. 569 – 525 BCE against the 570 – 526 BCE of `gr-221`; `gr-295` prints no year for him |
 | Peisistratus | first seized power 561/560 BCE; final return after Pallene 546/545 BCE, or c. 534/533 BCE on one reconstruction; died 528/527 BCE | Anderson's and Loomis's reviews of Lavelle; Ruebel 1973 (`gr-296` – `gr-299`) |
@@ -1276,6 +1276,10 @@ sources when its batch comes round, and a disputed one given as a range.
 | Draco's laws | 621 BCE (621/620 BCE as an archon year; confirmed by B30–B32, `gr-283`, `gr-284`) |
 | Draco’s laws | 621 BCE (621/620 BCE as an archon year); replaced by Solon 594/593 BCE except on killing | Joyce 2024 (review); Rackham’s note to Politics 1274b; Attic Inscriptions Online (`gr-283`, `gr-284`) |
 | Hektemoroi | freed by Solon, probably 594/593 BCE | Whitehead 2004 (review); Sagstetter 2013 (`gr-285`) |
+| Solon’s archonship | 594/593 BCE, “probably”; a minority puts the reforms in the 580s or 570s BCE | Blok and Krul 2017, 607 n. 1; Sagstetter 2013, 23–24 (`gr-286`) |
+| Peisistratus’ first tyranny | 561/560 BCE, archonship of Comeas | Sagstetter 2013, 24; Constitution of the Athenians 14 (`gr-286`) |
+| Seisachtheia | probably 594/593 BCE, Solon’s archonship | Blok and Krul 2017, 607 n. 1; Constitution of the Athenians 6 (`gr-287`) |
+| Solon’s property classes | “presumably” 594/593 BCE; archonship opened to the zeugitai 457 BCE | Okada 2017, 17; Valdés Guía 2022, 49 (`gr-288`) |
 | Solon's archonship | 594/593 BCE (confirmed by B30–B32, `gr-281` – `gr-296`) |
 | Eupatridae | Solon’s reform 594/593 BCE; the ten archons after Damasias about 580 BCE (Figueira: 579/578 BCE) | Whitehead 2004 (review); Figueira 1984 (`gr-281`) |
 | Peisistratus tyrant | 561/560 – 528/527 BCE, with two exiles (confirmed by B30–B32, `gr-297`) |
@@ -1596,11 +1600,11 @@ gr-282: 640; 632; 636
 gr-283: 621; 594
 gr-284: 621; 409
 gr-285: 594
-gr-286: 594
+gr-286: 594; 561
 gr-287: 594
-gr-288: 594
-gr-289: 594; 428
-gr-290: 594; 508; 457; 445
+gr-288: 594; 457
+gr-289: 428
+gr-290: 457; 428
 gr-291: 594
 gr-292: 594
 gr-293: 594
