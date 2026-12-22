@@ -214,7 +214,7 @@ async function getJSON(url, label) {
   for (let attempt = 0; attempt < 5; attempt++) {
     if (attempt) await new Promise((r) => setTimeout(r, 1500 * Math.pow(2, attempt - 1)));
     try {
-      const r = await fetch(url, { headers: { "User-Agent": "folio-dev-script/1.0 (card locator coordinates)" } });
+      const r = await fetch(url, { headers: { "User-Agent": "research-reader/1.0" } });
       if (r.status === 429) continue;
       if (!r.ok) { console.error("HTTP " + r.status + ": " + label); return null; }
       return await r.json();

@@ -71,7 +71,7 @@ const https = require("https");
 const ROOT = path.join(__dirname, "..");
 const CACHE = path.join(__dirname, ".crossref-cache.json");
 const CHECK_AUTHORS = 5;
-const UA = "FolioBot/1.0 (Folio study site; check-citations.js)";
+const UA = "research-reader/1.0";
 
 const argv = process.argv.slice(2);
 const arg = (k) => { const a = argv.find((x) => x.startsWith(`--${k}=`)); return a ? a.slice(k.length + 3) : null; };
