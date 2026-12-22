@@ -16983,7 +16983,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Longshan_culture": "c. 2600 – 1900 BCE",
 "Jōmon_period": "c. 16,500 – 2,400 years ago",
 "Mehrgarh": "c. 8000 BCE (excavators); c. 5200 – 4900 BCE (redated)",
-"Herodotus": "c. 484 – after 429 BCE",
+"Herodotus": "c. 484 – after 430 BCE",
 "Thucydides": "c. 460 – c. 400 BCE",
 "Aristotle": "384 – 322 BCE",
 "Plato": "c. 428 – 348/347 BCE",

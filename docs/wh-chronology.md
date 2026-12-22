@@ -342,7 +342,7 @@ Filled batch by batch, from the source each row names.
 | Plato: born / Academy / died | c. 428 BCE (424/423 on one biography) / after 387 BCE / 348/347 BCE | Brickhouse and Smith; Kraut (`wh-328`) |
 | Aristotle: born / Lyceum / died | 384 / 335 / 322 BCE | Shields (`wh-329`) |
 | Peloponnesian War / Sicily / Aegospotami | 431 – 404 BCE / 415 – 413 BCE / 405 BCE | Lendering; Hughes (`wh-330`) |
-| Herodotus: born / still writing / died | c. 484 BCE (Gellius) / 429 BCE / before 413 BCE | Godley; Lendering (`wh-331`) |
+| Herodotus: born / still writing / died | c. 484 BCE (Gellius) / 430 BCE or later / before 413 BCE | Godley; Lendering (`wh-331`) |
 | Philip II: born / reigned / Chaeronea / killed | c. 382 BCE / 359 – 336 BCE / 338 / 336 BCE | Lendering; Bury (`wh-332`) |
 | Alexander the Great: born / king / died | 356 BCE / 336 – 323 BCE / June 323 BCE | Lendering (`wh-333`) |
 | Hellenistic period / also dated | 323 – 30 BCE / 334 – 31 BCE (Green) | Kosmetatou; Bauschatz (`wh-334`) |
@@ -1231,7 +1231,7 @@ wh-327: 469; 399
 wh-328: 428; 387; 347
 wh-329: 384; 343; 335; 322
 wh-330: 431; 413; 404
-wh-331: 484; 429; 425
+wh-331: 484; 430; 425
 wh-332: 382; 359; 336; 338
 wh-333: 356; 336; 323; 334
 wh-334: 334; 31; 323; 30; 276
