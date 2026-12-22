@@ -204,11 +204,11 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Submycenaean | c. 1070 – 1000 BCE | **corrected in B11–B14** from the provisional "c. 1075 – 1050". Toffolo et al. 2013 end it c. 1020 – 1000 BCE by radiocarbon from Lefkandi, Kalapodi and Corinth; the start, c. 1070 BCE, is another team's figure, which they take as likely (`gr-112`). The ministry's Kerameikos page starts it c. 1100 BCE, and `gr-123` says whose that is; the start is ‘1070/40 BCE’ in that paper; most scholars accept a stage in time, a minority see tomb pottery of the last Mycenaean phase (Rönnberg, BMCR 2018.09.09; Papadopoulos, BMCR 2008.06.16); iron weapons and cremation at Athens begin only in the transition to the Protogeometric (Ruppenstein 2009, 329) |
 | Protogeometric | c. 1050 – 900 BCE; start c. 1020 – 1000 BCE by radiocarbon | **corrected in B11–B14**: the conventional 1050 is kept, and Toffolo et al. 2013 put the start at c. 1020 – 1000 BCE, "probably too high" being their verdict on 1050 (`gr-111`, `gr-113`); one study starts the style in central Macedonia in the 12th century BCE (Van Damme and Lis 2024); the Athenian origin is still the majority view |
 | Geometric | c. 900 – 700 BCE; Late Geometric from c. 760 BCE | Kotsonas 2016 and Gimatzidis and Weninger 2020; radiocarbon from Zagora and Sindos would start Late Geometric more than a century earlier (Alagich et al. 2024), which `gr-114` gives as a debate; conventional stages Early 900 – 850, Middle 850 – 760, Late 760 – 700 BCE (Smithson 1968); first western colonies 760 – 735 BCE by the traditional dating (Gimatzidis and Weninger 2020) |
-| Lefkandi | first settled c. 2100 BCE; cemeteries c. 1050 – 825 BCE | the Lefkandi Excavation Project (`gr-116`) |
-| Toumba building at Lefkandi | built c. 950 BCE; found 1981 | the Lefkandi Excavation Project and the British School (`gr-117`) |
-| Nichoria | Mycenaean town c. 1600 – 1200 BCE; Dark Age village c. 1075 – 750 BCE | the Messenian ephorate for the first; the excavators' Dark Age I – III, as Kotsonas gives them, for the second (`gr-118`) |
-| Zagora on Andros | settled c. 900 – 700 BCE; first settlement c. 1015 – 925 BCE by radiocarbon | the Zagora Archaeological Project; Alagich et al. 2024 for the radiocarbon (`gr-119`, `gr-114`) |
-| Iron in Greece | in graves from c. 1200 BCE; commonplace in the western Aegean by c. 900 BCE | Nerantzis et al.; Mokrišová and Verčík (`gr-120`) |
+| Lefkandi | occupied c. 2100 – 700 BCE; cemeteries c. 1050 – 825 BCE | the Oxford excavation pages; the sack once reported at c. 700 BCE rests on limited evidence and the town may simply have declined (Lloyd 2014, 138–39; `gr-116`) |
+| Toumba building at Lefkandi | built c. 950 BCE (Middle Protogeometric); about 50 by 14 m | the Lefkandi Excavation Project; Knodell 2021, 162–65. Found in 1980 (Knodell) or 1981 (the project), so the card gives no year (`gr-117`) |
+| Nichoria | Mycenaean town c. 1600 – 1200 BCE; Dark Age village c. 1075 – 750 BCE | the Messenian ephorate for the first; the excavators' Dark Age I – III, as Kotsonas gives them, for the second (`gr-118`); the village was at its largest c. 975 – 850 BCE and mostly burnt c. 750 BCE; the Mycenaean town shows no burning (Dibble 2017, 39–44) |
+| Zagora on Andros | first settled c. 1015 – 925 BCE by radiocarbon (c. 900 BCE by the pottery); abandoned c. 700 BCE; sanctuary used to c. 425 – 400 BCE | Alagich et al. 2024; the Zagora Archaeological Project; Coucouzeli 2018, 31 (`gr-119`, `gr-114`) |
+| Iron metallurgy in Greece | in graves after c. 1200 BCE; commonplace c. 900 BCE | Nerantzis et al. 2022; Mokrišová and Verčík 2022, who find smelting hardly attested before c. 750 BCE; slag on Thasos c. 1050 – 800 BCE (`gr-120`) |
 | Cremation and cist graves on the mainland | c. 1150 – 1100 BCE; the Kavousi cist pyres c. 750 – 700 BCE | Rutter, Lesson 29, for the second half of the 12th century; Lagia et al. for Kavousi (`gr-121`, `gr-122`) |
 | Kerameikos cemetery | grows from the Submycenaean (c. 1100 BCE on the ministry's page) to c. 700 BCE; excavated from 1870 | Iliopoulos (Odysseus); see the Submycenaean row (`gr-123`) |
 | Dipylon Amphora | c. 760 – 750 BCE; the ministry's catalogue c. 755 – 750 BCE | the National Archaeological Museum and Odysseus (`gr-124`) |
@@ -1389,8 +1389,8 @@ gr-112: 1070; 1000
 gr-113: 1050; 900; 1020; 1000; 950
 gr-114: 900; 700; 760
 gr-115: 1200; 1100; 1000
-gr-116: 2100; 1050; 825
-gr-117: 950; 1981
+gr-116: 2100; 1050; 825; 700
+gr-117: 950
 gr-118: 1600; 1200; 1075; 750
 gr-119: 1015; 925; 700
 gr-120: 1200; 900
