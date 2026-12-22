@@ -442,8 +442,9 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 | the Warring States: openings in use | c. 475 / 481 / 453 / 403 – 221 BCE | Falkenhausen 2006 (`cnh-163`) |
 | Han, Zhao, Wei recognised / the Tian of Qi / the seven stand out / Qin conquers the other six | 403 BCE / 386 BCE / by about 300 BCE / 230 – 221 BCE | `cnh-164` |
 | Wei: Marquis Wen / King Hui's league / Maling / destroyed | c. 445 – 396 BCE (424 – 387 in the Shiji) / 356 BCE / 341 BCE / 225 BCE | Milburn 2016; Eno 2010 (`cnh-165`, `cnh-167`) |
-| Shang Yang's reforms: first / second decrees | 356 BCE / 350 BCE | `cnh-169` |
+| Shang Yang's reforms: court debate / first / second decrees | 359 BCE / usually 356 BCE / 350 BCE | `cnh-169` |
 | Qin after Shang Yang / royal title / Shu taken | 338 – 221 BCE / 325 BCE / 316 BCE | `cnh-170` |
+| Li Kui / Shang Yang | fl. c. 400 BCE (c. 455 – 395 or 391 are estimates) / born c. 390 (estimate), Lord of Shang 340, killed 338 BCE | `cnh-166`, `cnh-168` |
 | Warring States warfare / cavalry adopted in Zhao | c. 475 – 221 BCE / 307 BCE | `cnh-171` |
 | the crossbow: first known / common / massed at Maling | c. 500 – 400 BCE / c. 400 – 300 BCE / 341 BCE | `cnh-172` |
 | mass infantry: Wu and Yue / in use / Yique and Changping | 506 – 476 BCE / 453 – 221 BCE / 293 BCE, 260 BCE | `cnh-173` |
@@ -1268,9 +1269,9 @@ cnh-148: 685; 645
 cnh-149: 655; 636; 628; 632
 cnh-151: 613; 591; 597
 cnh-159: 496; 465; 473
-cnh-166: 455; 407; 395
-cnh-167: 424; 387; 403
-cnh-168: 390; 340; 338
+cnh-166: 400
+cnh-167: 445; 396; 424; 387; 406; 403
+cnh-168: 390; 359; 340; 338
 cnh-174: 325; 299; 307; 295
 cnh-182: 332; 280; 258
 cnh-186: 332; 314; 295
