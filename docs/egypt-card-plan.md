@@ -125,6 +125,9 @@ shows the term each card answers. The same four kinds again:
   is `eg-391`) → Intef the Elder; the mortuary temple of Mentuhotep II (Deir el-Bahari is `eg-414`) →
   Kawit, buried inside it. The Instruction of Amenemhat moved up to `eg-178`, which had no term of its
   own for the assassination it tells, and `eg-179` took the Satire of the Trades beside it.
+  **Put back to the plan's own term in Dec 2026** (`docs/full-audits/eg-101-200.md`): `eg-104` Great Pyramid of
+  Giza, `eg-110` Great Sphinx of Giza, `eg-120` Egyptian sun temple (was Abu Gorab), `eg-141` First Intermediate
+  Period, `eg-144` 9th Dynasty of Egypt, `eg-151` Asyut and `eg-171` Middle Kingdom.
 - **The line named an area**: `eg-113`, `eg-114`, `eg-117`, `eg-135`–`eg-138`, `eg-140`, `eg-142`,
   `eg-144`, `eg-148`, `eg-149`, `eg-151`–`eg-155`, `eg-157`–`eg-159`, `eg-164`–`eg-166`, `eg-169`,
   `eg-170`, `eg-172`, `eg-185`, `eg-189`–`eg-192`, `eg-198`.
@@ -137,7 +140,7 @@ shows the term each card answers. The same four kinds again:
   the excavators' name for the site.
 
 Two answer terms collided between batches before import and were moved: Wawat stays at `eg-191`, so
-`eg-166` took the Medjay; the Prophecy of Neferti stays at `eg-171`, so `eg-170` took Hatnub.
+`eg-166` took the Medjay; `eg-171`, then the Prophecy of Neferti, was put back to the Middle Kingdom in December 2026; `eg-170` took Hatnub.
 
 `Naqada_culture` gave up its bare `Naqada`, `Amratian` and `Gerzean` aliases in the same commit, to the
 new `Naqada` (the site), `Naqada_I` and `Naqada_II` terms.
@@ -754,13 +757,13 @@ safe.
     eg-101  Bent Pyramid
     eg-102  Red Pyramid
     eg-103  Khufu
-    eg-104  Hemiunu
+    eg-104  Great Pyramid of Giza
     eg-105  Giza pyramid complex
     eg-106  Khufu ship
     eg-107  Djedefre
     eg-108  Khafre
     eg-109  Pyramid of Khafre
-    eg-110  Khafre Enthroned
+    eg-110  Great Sphinx of Giza
     eg-111  Menkaure
     eg-112  Pyramid of Menkaure
     eg-113  Heit el-Ghurab
@@ -770,7 +773,7 @@ safe.
     eg-117  Khentkaus I
     eg-118  Fifth Dynasty of Egypt
     eg-119  Userkaf
-    eg-120  Abu Gorab
+    eg-120  Egyptian sun temple
     eg-121  Westcar Papyrus
     eg-122  Sahure
     eg-123  Abusir
@@ -794,17 +797,17 @@ safe.
 
 ### The First Intermediate Period — `eg-first-intermediate`
 
-    eg-141  Heracleopolis Magna
+    eg-141  First Intermediate Period
     eg-142  Seventh Dynasty of Egypt
     eg-143  Eighth Dynasty of Egypt
-    eg-144  Meryibre Khety
+    eg-144  Ninth Dynasty of Egypt
     eg-145  Tenth Dynasty of Egypt
     eg-146  Intef the Elder
     eg-147  Eleventh Dynasty of Egypt
     eg-148  Intef II
     eg-149  Tefibi
     eg-150  Ankhtifi
-    eg-151  Khety I
+    eg-151  Asyut
     eg-152  Gebelein
     eg-153  Societal collapse
     eg-154  Dendera
@@ -829,7 +832,7 @@ safe.
 
 ### The Middle Kingdom — `eg-middle-kingdom`
 
-    eg-171  Prophecy of Neferti
+    eg-171  Middle Kingdom
     eg-172  Meketre
     eg-173  Kawit
     eg-174  Mentuhotep IV

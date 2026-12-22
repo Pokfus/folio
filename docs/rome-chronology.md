@@ -123,7 +123,7 @@ Filled batch by batch, from the source each row names.
 | Giens wreck lost / defeat off Cumae | c. 500 – 475 BCE / 474 BCE | the excavators' report; a modern account, since Diodorus gives an archon year (`rm-041`) |
 | Greek colonies in southern Italy / Tarentum falls to Rome | c. 750 – 443 BCE (Pithekoussai to Thurii) / 272 BCE | `rm-043` |
 | Cumae founded / Etruscans routed / taken by the Campanians / citizens without the vote | c. 750 – 720 BCE / 524 BCE / 421 – 420 BCE / 338 BCE | `rm-044`; `gr-215` gives 421 BCE, this card Livy's 420 as well (421: Evans's review; 420 and 338: the Loeb Livy, 4.44 and 8.14) |
-| Tarquinius Priscus king (Dionysius) / Etruscans made citizens | 614 BCE (tradition) / 90 – 88 BCE | `rm-045` |
+| Tarquinius Priscus king (Dionysius) / Etruscans made citizens | 614 BCE (tradition) / 90 – 88 BCE (the citizenship laws; the Social War itself ran 91 – 88) | `rm-045` |
 
 ## The regal period and the early Republic
 
@@ -192,75 +192,79 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Verginia | 449 BCE (tradition; Varronian) | `rm-113` |
 | the Valerio-Horatian laws / said repeated | 449 BCE (tradition) / 339 BCE and 287 BCE | `rm-114` |
 | Lex Canuleia | 445 BCE (tradition) | `rm-115` |
-| consular tribunes | 444 – 367 BCE (tradition); Livy's plebeian tribune is in a year the list gives as 400 BCE, which Greenidge reports as disputed | `rm-116` |
-| the censorship: created / term limited / first plebeian / last censors | 443 BCE (tradition; 435 BCE is a rival view) / 434 BCE (Greenidge, Ramsay; Smith prints 433) / 351 BCE / 22 BCE | `rm-117`, `rm-073` |
-| the quaestorship: elected / opened to the plebs / first plebeians | 447 BCE (Tacitus's 63rd year after the kings, as modern books convert it) / 421 BCE / 409 BCE | `rm-118` |
-| the legion: change from phalanx to maniples / Livy's setting | c. 396 – 264 BCE (one modern summary) / 340 BCE (the Latin War) | `rm-119` |
-| the siege of Veii / winter quarters | 406 – 396 BCE (tradition) / 403 BCE | `rm-120` |
+| consular tribunes | 444 – 367 BCE (tradition; 51 boards by the usual count): three or four a year, six from 405 BCE; the first board out in its third month (Livy 4.7, *tertio mense*), after 73 days in Dionysius; Livy's plebeian of 400 BCE as the first is disputed | `rm-116` |
+| the censorship: created / term limited / first plebeian / last private censors | 443 BCE (tradition; 435 BCE is a rival view) / 434 BCE (Greenidge, Ramsay; Smith's 433 is a loose count) / 351 BCE / 22 BCE (Claudius and Vespasian revived the title) | `rm-117`, `rm-073` |
+| the quaestorship: elected / opened to the plebs / first plebeians / 20 under Sulla | 447 BCE (Tacitus's 63rd year after the kings, as modern books convert it; some give 446) / 421 BCE / 409 BCE / 81 BCE | `rm-118`, `rm-709` |
+| the legion: change from phalanx to maniples / maniples described | c. 396 – 264 BCE (one modern summary; Livy does not date the change) / in the Latin War, 340 BCE | `rm-119` |
+| the siege of Veii / winter quarters | 406 – 396 BCE (tradition; the city lay about 16 km from Rome in a straight line) / 403 BCE | `rm-120` |
 | the Veii spoils; Camillus's exile; the sack | 396 BCE / 391 BCE / 390 BCE (tradition; Lendering puts Veii's fall nearer 393) | `rm-121` |
-| the first pay for soldiers / the knights paid | 406 BCE (Forsythe and Smith's 1890 edition; the 1875 edition prints 405) / 403 BCE; Livy gives no BCE year | `rm-122` |
+| the first pay for soldiers / the knights paid | 406 BCE (Bernard 2012, Soraci 2023; Smith's 1875 dictionary prints 405) / 403 BCE; Livy gives no BCE year, and Diodorus 14.16 joins the first pay to the same Anxur campaign | `rm-122` |
 | the Allia; the Gallic sack | 390 BCE (Varro) / 387 – 386 BCE (Polybius's Greek year, the Peace of Antalcidas) | `rm-123`, `rm-124`, `rm-125`, `rm-126` |
 | Aius Locutius: the voice / the altar ordered | 391 BCE / 390 BCE (tradition) | `rm-127` |
 | the Licinio-Sextian laws / the first plebeian consul | 367 BCE / 366 BCE (tradition; `wh-343` says the law "opened the consulship in 367", the year of the law) | `rm-128`, `rm-101`, `rm-106`, `rm-132` |
 | the measures called the Lex Genucia / the first pair of plebeian consuls | 342 BCE (Varro's reckoning) / 172 BCE | `rm-129` |
-| the two plebiscites on repeating an office / the lex Villia annalis / Sulla's law | 342 BCE (Varro's reckoning) / 180 BCE (Livy 40.44; Abbott, Smith) / 81 BCE | `rm-131`, `rm-129` |
-| the praetorship: created / first plebeian / second praetor / Sicily and Sardinia | 366 BCE (Greenidge; Abbott prints 367) / 337 BCE / 242 BCE / 227 BCE; two more for Spain in 197 BCE (Smith) | `rm-132` |
-| the Lex Ovinia | no date in any source; older handbooks place it after 339 BCE and before 312 BCE, an inference the card keeps in prose and off the line | `rm-133` |
-| the Lex Poetelia | 326 BCE (Livy) / 313 BCE (Varro, with Poetelius as dictator); Cicero names none | `rm-134` |
+| the two plebiscites on repeating an office / the lex Villia annalis / Sulla's law | 342 BCE (Varro's reckoning) / 180 BCE (Livy 40.44, who gives no ages; 39 for a praetor, 42 for a consul in Brennan) / 81 BCE (30 for a quaestor) | `rm-131`, `rm-129` |
+| the praetorship: created / first plebeian / second praetor / Sicily and Sardinia | first in office 366 BCE, after the laws of 367 BCE / 337 BCE / c. 242 BCE (Brennan: c. 247) / 227 BCE; two more for Spain in 197 BCE (Smith) | `rm-132` |
+| the Lex Ovinia | no date in any source; older handbooks place it after 339 BCE and before 312 BCE, recent studies before the censors of 318 BCE (Diodorus 20.36) | `rm-133` |
+| the Lex Poetelia | 326 BCE (Livy) / 313 BCE (inferred from Varro, who names Poetelius as dictator but no year); Cicero names none | `rm-134` |
 | the Lex Hortensia | 287 BCE (the modern convention) | `rm-135`, `rm-101` |
 | the Lex Ogulnia | 300 BCE (Livy 10.6-9) | `rm-136` |
-| Appius Claudius Caecus: censor / consul | 312 BCE (Diodorus's count 311 BCE) / 307 BCE and 296 BCE | `rm-137` |
-| the Via Appia: begun / stone laid by aediles / extended to Venusia, Tarentum, Brundisium | 312 BCE (Diodorus's count 311) / 296 BCE and 293 BCE (Livy) / 291, 281 and 264 BCE (Platner and Ashby only) | `rm-138` |
+| Appius Claudius Caecus: censor / consul / speech against peace with Pyrrhus | 312 BCE (Diodorus's count 311 BCE) / 307 BCE and 296 BCE / c. 280 BCE (Cicero: 17 years after his second consulship) | `rm-137` |
+| the Via Appia: begun / stone laid by aediles / reached Brundisium | 312 BCE (Diodorus's count 311) / 296 BCE and 293 BCE (Livy), the first mile in 189 BCE / 264 BCE (Platner and Ashby, no source given) or c. 240 BCE (Amato 2026); the dictionary's 281 BCE for Tarentum is before Rome held the city, so it is not used | `rm-138` |
 | the Aqua Appia: built / repaired / Augustan repairs | 312 BCE (the date modern books give for the censorship) / 144 – 140 BCE / 11 – 4 BCE | `rm-139` |
-| aes grave: cast from / Pliny's first silver / the as cut to two ounces / bronze and silver one system | c. 300 BCE (Mattingly) / 269 BCE (Forsythe; Mattingly 269 or 268) / c. 245 BCE (Mattingly) / 218 – 201 BCE | `rm-140` |
-| the conquest of Italy: Polybius's start / the Pyrrhic War / Italy held | 387 – 386 BCE (Polybius's Greek year, the Peace of Antalcidas; Varro's is 390) / 280 – 275 BCE / 264 BCE | `rm-141` |
-| the Latin War | 340 – 338 BCE (tradition: the Varronian scheme; Forsythe and Lendering find Varro's years before 300 BCE several years out) | `rm-142` |
+| aes grave: cast from / the prow series / the as halved / the as at 2 ounces, struck, with the denarius | c. 280 – 264 BCE (hoards: Termeer et al. 2025; Bernard 2018) / c. 225 BCE / c. 217 BCE / c. 211 BCE (Barbato 2018); Pliny's cut in the First Punic War is his version only | `rm-140`, `rm-852` |
+| the conquest of Italy: Polybius's start / the Samnite Wars / the Pyrrhic War / Italy held | 387 – 386 BCE (Polybius's Greek year, the Peace of Antalcidas; Varro's is 390) / c. 343 – 290 BCE / 280 – 275 BCE / by about 264 BCE | `rm-141` |
+| the Latin War | 340 – 338 BCE (tradition: the Varronian scheme; Lendering finds Varro's years before 300 BCE several years out, and Boak 1921 moves the war to 338 – 336) | `rm-142` |
 | the Feriae Latinae: Tarquin's law / the list of dates begins / the leagues ended | 534 – 509 BCE (Tarquin's reign as the card's source prints it; `rm-074` prints Dionysius's 532 – 507 BCE) / 451 BCE / 338 BCE | `rm-143` |
-| prefects sent to Capua / Capua stripped of its council / the Lex Julia | 318 BCE (Livy 9.20, by the usual list) / 211 BCE / 90 BCE | `rm-144` |
+| prefects sent to Capua / Capua stripped of its council / the Lex Julia | 318 BCE (Livy 9.20, by the usual list; rejected by some historians) / 211 BCE / 90 BCE | `rm-144` |
 | Latin rights: the migration quarrel / Latin rights for the Gauls beyond the Po / Spain | 177 BCE (Livy 41.8) / 89 BCE / c. 74 CE (Pliny; Abbott) | `rm-145` |
-| municipium: Tusculum / Livy's grants / the citizenship law / the Salpensa law | 381 BCE (conventional) / 338 BCE / 90 BCE / 81 – 84 CE | `rm-146` |
-| citizenship without the vote: Caere / Livy's grants / the vote granted to Formiae, Fundi, Arpinum / the full franchise | c. 353 BCE (the 1890 Smith dictionary's reckoning; Gellius gives no year) / 338 BCE / 188 BCE / 90 BCE onward | `rm-147` |
-| citizen colonies: Antium / Terracina / the larger colonies / Sulla's veterans at Pompeii | 338 BCE / 329 BCE / from 184 BCE / 80 BCE | `rm-148` |
-| Latin colonies: Cales / Aquileia | 334 BCE (the usual list) / 181 BCE | `rm-149` |
-| ager publicus: the 500-iugera limit / the Latin War land / the Gracchan law / the land law | 367 BCE (tradition) / 338 BCE / 133 BCE / 111 BCE | `rm-150`, `rm-128` |
+| municipium: Tusculum / Livy's grants / the lex Julia, for loyal allies only / the Salpensa charter | 381 BCE (conventional) / 338 BCE / 90 BCE / 81 – 84 CE | `rm-146` |
+| citizenship without the vote: Livy's grants / Velleius's year for the Campanians / the Sabines, then their full vote / Formiae, Fundi and Arpinum given the vote | 338 BCE / 334 BCE / 290 and 268 BCE / 188 BCE; Caere's grant is undated (353 BCE is one older reckoning: Livy has only a truce) and the status's end is not known | `rm-147` |
+| citizen colonies: Antium / Terracina / the larger colonies / Narbo, outside Italy / Sulla's veterans at Pompeii | 338 BCE / 329 BCE / from 184 BCE / 118 BCE / 80 BCE | `rm-148` |
+| Latin colonies: Cales / 12 refuse men / Aquileia, probably the last in Italy | 334 BCE (the usual list) / 209 BCE / 181 BCE | `rm-149` |
+| ager publicus: Veii / the 500-iugera limit / the land taken in the Latin War / the Gracchan law / the land law | 396 BCE / 367 BCE (tradition) / 340 BCE (Livy 8.11) / 133 BCE / 111 BCE | `rm-150`, `rm-128` |
 | the Samnite Wars: first / second / third | 343 – 341 BCE / 326 – 304 BCE / 298 – 290 BCE (tradition: the numbering is modern, Stek; Varro's years before 300 BCE may run several years out) | `rm-151`, `rm-152`, `rm-153`, `rm-156` |
 | the earlier treaty with the Samnites | 354 BCE (tradition) | `rm-152` |
 | the Second Samnite War / the Caudine Forks | 326 – 304 BCE / 321 BCE (conventional) | `rm-153`, `rm-154` |
-| the maniple: in use / Livy's setting | c. 350 – 100 BCE (Taylor, 2020) / 340 BCE (the Latin War) | `rm-155` |
-| the Battle of Sentinum | 295 BCE (conventional) | `rm-157`, `rm-156` |
+| the battle of Lautulae | 315 BCE (conventional; a defeat in Diodorus 19.72, undecided in Livy 9.23) | `rm-153` |
+| the maniple: in use / Livy's setting | c. 350 – 100 BCE (Taylor, 2020; others late 5th century to c. 311 BCE) / described in the Latin War of 340 BCE, but Livy 8.8 does not date the change | `rm-155`, `rm-119`, `wh-344` |
+| the Battle of Sentinum / Aquilonia / the colony at Venusia | 295 BCE (conventional) / 293 BCE / 291 BCE | `rm-157`, `rm-156` |
 | Jupiter's temples: the Capitol dedicated / Stator vowed and built / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
 | Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | c. 500 BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
 | Venus's temples: Obsequens begun (her earliest attested worship at Rome, and since 2026-12-17, on request, the only row of the data section); Erycina vowed / dedicated; the Colline Erycina vowed / dedicated; Verticordia; Victrix with Pompey's theatre; Genetrix dedicated at Caesar's triumph | 295 BCE (Platner and Ashby, “Venus Obsequens”; Livy's page prints no year); 217 / 215 BCE; 184 / 181 BCE; 114 BCE; 55 BCE; 46 BCE | `rm-909` |
 | Saturn's temple: dedicated / portico to the Capitol / rebuilt by Plancus / restored after a fire; a shrine of Saturn at Thugga (ILAfr 558) | 498 BCE (Dionysius, Hülsen) or 497 BCE (Livy; the card's date) / 174 BCE / 42 BCE / the 4th century CE; 36 – 37 CE | `rm-912` |
-| the conquest of Etruria: Veii / the Ciminian forest / Volsinii | 396 BCE (tradition) / 310 BCE / 264 BCE | `rm-158` |
-| Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Firmum | 308 BCE (tradition) / 299 BCE (one modern account) / 268 BCE / 264 BCE | `rm-159` |
-| the Senones: Arretium / final defeat / the land shared | 284 BCE / 283 BCE (one recent study) / 232 BCE; Sena Gallica between 290 and 284 BCE in the sources | `rm-160` |
+| the conquest of Etruria: Veii / the Ciminian forest / the 40-year truces / Lake Vadimon / Volsinii | 396 BCE (tradition) / 310 BCE / 294 BCE / 283 BCE / 264 BCE | `rm-158` |
+| Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Sarsina, the last triumphs / Firmum | 308 BCE (tradition) / 299 BCE / 268 BCE / 266 BCE (Fasti) / 264 BCE | `rm-159` |
+| the Senones: Rome taken / Arretium / final defeat / the land shared | 390 BCE (Roman tradition) / 284 BCE (one reckoning; the battle perhaps early 283) / 283 BCE / 232 BCE; Sena Gallica about 290 – 288 BCE in the summary of Livy, after the victory in Polybius | `rm-160` |
 | the Battle of Telamon / Aemilius's triumph | 225 BCE / 224 BCE (firm: Polybius names both consuls; the lists of consuls and triumphs agree) | `rm-161` |
-| the conquest of Cisalpine Gaul: the war / the colonies Placentia and Cremona / the Boii beaten | 225 – 222 BCE / 218 BCE / 191 BCE; Marcellus's triumph 221 BCE (Smith) | `rm-162` |
-| Tarentum: the founding / the war began / surrendered | 706 BCE (Eusebius, via Dunbabin; Jerome has 708 BCE) / 282 – 281 BCE / 272 BCE | `rm-163`, `rm-169` |
+| two Gauls and two Greeks buried alive in the Forum Boarium | 228 BCE (Pérez Rubio 2025; Plutarch gives no year) | `rm-161` |
+| the conquest of Cisalpine Gaul: the war / the colonies Placentia and Cremona / Placentia sacked / the Boii beaten | 225 – 222 BCE / 218 BCE / 200 BCE (Livy 31.10) / 191 BCE; Marcellus's triumph 221 BCE (Smith) | `rm-162` |
+| Tarentum: the founding / the war began / surrendered / taken by Hannibal / retaken | 706 BCE (Eusebius, via Dunbabin; Jerome has 708 BCE; one modern view c. 630) / 282 – 281 BCE / 272 BCE / 212 BCE (213 in some accounts) / 209 BCE | `rm-163`, `rm-169` |
 | Pyrrhus: lived / in Italy | c. 319 – 272 BCE / 280 – 275 BCE | `rm-164` |
 | the Battle of Heraclea / Asculum | 280 BCE / 279 BCE (modern histories; the sources conflict on who won at Asculum) | `rm-165`, `rm-166` |
-| the "one more such victory" remark | 279 BCE after Asculum (Plutarch) / 280 BCE after Heraclea (Diodorus, Dio) | `rm-167` |
-| the Battle of Beneventum / the Latin colony | 275 BCE (Smith prints 274) / 268 BCE | `rm-168` |
-| the socii: burdens felt / status ended | 173 BCE (Livy 42.1, as Schmitz and Long give it) / 90 BCE | `rm-171` |
-| the formula togatorum: twelve colonies refuse / the senate's penalty / named in the land law | 209 BCE / 204 BCE / 111 BCE (Livy; the Lex Agraria) | `rm-172` |
-| the Via Flaminia / the Augustan work | 220 BCE (the modern date; a passage of Festus seems to give 223 BCE; the Periochae give no year) / 27 BCE (the arch at Ariminum) | `rm-173` |
-| the Via Aemilia / the colonies on it | 187 BCE (modern accounts of Livy) / Bononia 189 BCE, Parma and Mutina 183 BCE | `rm-174` |
+| the "one more such victory" remark | 279 BCE after Asculum (Plutarch) / 280 BCE after Heraclea (Dio, Zonaras, Orosius); the excerpt of Diodorus 22.6 names no battle | `rm-167` |
+| the Battle of Beneventum / the Latin colony | 275 BCE (Smith prints 274) / 268 BCE; Florus and Orosius place the Arusine plains in Lucania, Frontinus by Maleventum | `rm-168` |
+| the socii: burdens felt / status ended | 173 BCE (Livy 42.1, as Schmitz and Long give it) / laws of 90 and 89 BCE, during the Social War (91 – 88 BCE) | `rm-171` |
+| the formula togatorum: men called up after Cannae / twelve colonies refuse / the senate's penalty / named in the land law | 216 BCE (Livy 22.57) / 209 BCE / 204 BCE / 111 BCE (lines 21 and 50 of the law) | `rm-172` |
+| the Via Flaminia / the Augustan work / Vespasian's tunnel at Furlo | 220 BCE (the modern date; a passage of Festus seems to give 223 BCE; the Periochae give no year) / 27 BCE (Dio 53.22; the arch at Ariminum) / 76 – 77 CE | `rm-173` |
+| the Via Aemilia / the colonies on it / the branch to Aquileia | 187 BCE (modern accounts of Livy) / Placentia 218 BCE and Bononia 189 BCE (both before the road), Parma and Mutina 183 BCE, Regium Lepidi probably 175 BCE / 175 or 153 BCE | `rm-174` |
 | Roman roads: the Appian Way begun / oldest milestone | 312 BCE (gravel; footpath 296 BCE, paving to Bovillae 293 BCE) / c. 250 BCE | `rm-175`, `rm-138` |
-| the triumph: Romulus's (tradition) / Paullus's | 753 BCE / 167 BCE (November, per Plutarch's editor) | `rm-176` |
+| the triumph: Romulus's (tradition, the Fasti Triumphales: 1 March of year 1) / Paullus's | 752 BCE / 167 BCE (27–29 November, Roman calendar; about September by the sun) | `rm-176` |
 | evocatio: Juno vowed at Veii / her temple dedicated / Carthage / Isaura | 396 BCE / 392 BCE (both tradition; Platner and Ashby print both) / 146 BCE / 75 BCE | `rm-177` |
-| the Romanisation of Italy: Livy's settlement / Haverfield's essay | 338 BCE / 1905 | `rm-178` |
+| the Romanisation of Italy: Livy's settlement / citizenship offered to loyal allies (lex Julia) / Haverfield's paper | 338 BCE / 90 BCE / 1905 | `rm-178` |
 | Rhegium retaken | 271 BCE (the marginal date in Shuckburgh's Polybius) / 270 BCE (Smith) | `rm-180` |
-| Carthage: traditional founding / oldest excavated levels / destroyed | 814 – 813 BCE (Timaeus' count, as later authors report it; Velleius' "65 years before Rome") / c. 800 – 750 BCE / 146 BCE | `rm-181` |
-| the Carthaginian empire: dominant / Sicily lost / ended | c. 550 BCE / 241 BCE / 146 BCE | `rm-182` |
+| Roman Italy: conquest reckoned complete / citizenship north of the Po / Cisalpine Gaul joined to Italy | 264 BCE / 49 BCE / 42 BCE | `rm-180` |
+| Praeneste brooch / Lapis Niger stone / first Latin play (Cicero: 514th year of the city) | about the 7th century BCE / second quarter of the 6th century BCE / 240 BCE | `rm-179` |
+| Carthage: traditional founding / oldest excavated levels / destroyed | 814 – 813 BCE (Timaeus' count, as later authors report it; Velleius' "65 years before Rome") / c. 800 – 750 BCE, perhaps reaching into the 9th century (the 2020 Byrsa sequence; the radiocarbon dates on bones from mixed deposits are disputed) / 146 BCE | `rm-181`, `rm-763` |
+| the Carthaginian empire: dominant / Sicily lost / Spain won, then lost / ended | c. 550 BCE / 241 BCE / from 237 BCE, by 201 BCE / 146 BCE (no "c. 585 BCE, after Tyre fell": Tyre stood a 13-year siege, Josephus, Against Apion 1.21) | `rm-182` |
 | the Carthaginian constitution: Aristotle's Politics (Gsell) / Hannibal's reform | c. 335 BCE / 196 BCE (a modern summary of Livy) | `rm-183` |
-| the Carthaginian navy: the First Punic War / the fleet limited | 264 – 241 BCE / 201 BCE | `rm-184` |
+| the Carthaginian navy: off Corsica (Alalia) / the First Punic War / the fleet limited | c. 535 BCE / 264 – 241 BCE / 201 BCE; the war harbour's date is disputed | `rm-184` |
 | the Roman–Carthaginian treaties: the first / Diodorus's and Livy's / renewals | 509 BCE (Varro's reckoning of Polybius's "first consuls") / 348 BCE / 306 BCE and 279 BCE (Livy) | `rm-185` |
 | the First Punic War | 264 – 241 BCE | `rm-186`, `wh-345` |
-| the Mamertines: Agathocles died / Rhegium retaken / the consul crosses | 289 BCE / 271 or 270 BCE (the marginal date in Shuckburgh; Smith) / 264 BCE; the Longanus 268 BCE (Frank) or 265 BCE (Giannelli; Livius.org) | `rm-187`, `rm-189` |
-| Messana: the Samians / Anaxilas died / the consul crosses | c. 493 BCE (not before) / 476 BCE / 264 BCE (`gr-237` says about 490 BCE for the rename, inside this window) | `rm-188` |
+| the Mamertines: Agathocles died / Messana seized / Rhegium retaken / the Longanus / the consul crosses | 289 BCE / about 288 to 282 BCE, nowhere dated / 271 or 270 BCE (the marginal date in Shuckburgh; Smith) / 269 to 264 BCE (the Loeb note on Diodorus 22.13) / 264 BCE | `rm-187`, `rm-189` |
+| Messana: the Samians / Anaxilas died / razed by Himilco / the consul crosses | c. 493 BCE (not before) / 476 BCE / 396 BCE (Diodorus 14.56–58) / 264 BCE (`gr-237` says about 490 BCE for the rename, inside this window) | `rm-188` |
 | Hiero II: reigned / peace with Rome | c. 269 – 215 BCE (Polybius's 54 years counted back from 215; the kingship 270 – 264 by other scholars) / 263 BCE | `rm-189` |
-| the siege of Agrigentum | 262 BCE | `rm-190` |
+| the siege of Agrigentum | begun about June 262 BCE; about 7 months, so the fall near the turn of 262 / 261 BCE | `rm-190`, `rm-186` |
 | the first Roman fleet: decided / the squadron lost at Lipara | 261 BCE / 260 BCE (the usual chronology, Livius.org) | `rm-191` |
 | the corvus: first used / last named | 260 BCE (Mylae) / 256 BCE (Ecnomus), both in Polybius's narrative | `rm-192` |
 | the Battle of Mylae / Cape Ecnomus | 260 BCE / 256 BCE | `rm-193`, `rm-194` |
@@ -988,9 +992,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Cincinnatus: born (a later reckoning) / suffect consul / a candidate for the decemvirate | c. 519 BCE / 460 BCE / 450 BCE (tradition) | `rm-108` |
 | the dictatorship: first plebeian / Fabius Maximus after Trasimene | 356 BCE / 217 BCE | `rm-109` |
 | Manlius's house razed / the temple of Juno Moneta vowed / dedicated / the mint perhaps set up in it | 384 BCE / 345 BCE / 1 June 344 BCE / perhaps 269 BCE | `rm-126` |
-| Pyrrhus: at Ipsus / king of Epirus / Heraclea / Asculum / in Sicily | 301 BCE / 295 BCE / 280 BCE / 279 BCE / 278 – 276 BCE | `rm-164` |
+| Pyrrhus: at Ipsus / king of Epirus again / Heraclea / Asculum / in Sicily | 301 BCE / 297 BCE / 280 BCE / 279 BCE / 278 – 276 BCE | `rm-164` |
+| Pyrrhus: king of Epirus / part of Macedonia / Macedonia again | 306 – 302 and 297 – 272 BCE / 288 – c. 285 BCE / 273 BCE | `rm-164` |
 | Carthage in Sicily: Dorieus / Himera / treaty / Timoleon / Agathocles / Pyrrhus | c. 510 / 480 / 405 / 345–339 / 311–306 / 278 BCE (Livius) | `rm-182` |
-| First Punic War: Hiero's peace / Acragas / Mylae / Ecnomus / Regulus taken / Drepana | 263 / 261 / 260 / 256 / 255 / 249 BCE (Livius) | `rm-186` |
+| First Punic War: Hiero's peace / Acragas / Mylae / Ecnomus / Regulus taken / Drepana | 263 / 262 – 261 / 260 / 256 / 255 / 249 BCE (Livius) | `rm-186` |
 | Second Punic War: Alps / Trasimene / Cannae / march on Rome / Metaurus / Spain won / Africa invaded / Zama | 218 / 217 / 216 / 211 / 207 / 206 / 204 / 202 BCE (Dickinson College Commentaries) | `rm-209` |
 | war elephants at the Metaurus | 207 BCE (Hallward, "the crisis of 207") | `rm-212` |
 | Scipio Africanus: born / New Carthage / Ilipa / Africa / Zama / died | c. 235 / 209 / 207 or 206 / 204 / 202 / c. 183 BCE (Liddell Hart, Hallward) | `rm-224` |
@@ -1105,7 +1110,7 @@ rm-101: 494; 287; 367
 rm-102: 494
 rm-103: 494; 457; 133
 rm-104: 494; 449
-rm-105: 471; 287
+rm-105: 471; 287; 35; 241
 rm-106: 494; 366
 rm-107: 493
 rm-108: 458; 439
@@ -1116,9 +1121,9 @@ rm-112: 451; 450; 449
 rm-113: 449
 rm-114: 449; 339; 287
 rm-115: 445
-rm-116: 444; 367; 400
+rm-116: 444; 367; 400; 405
 rm-117: 443; 434; 351; 22
-rm-118: 447; 421; 409
+rm-118: 447; 421; 409; 81
 rm-119: 396; 264
 rm-120: 406; 396
 rm-121: 396; 391; 365
@@ -1137,54 +1142,54 @@ rm-134: 326; 313
 rm-135: 287
 rm-136: 300
 rm-137: 312; 307; 296; 280
-rm-138: 312; 296; 293; 264
+rm-138: 312; 296; 293; 264; 240
 rm-139: 312; 144; 140
-rm-140: 300; 245
-rm-141: 387; 386; 340; 338; 280; 275; 264
+rm-140: 280; 264; 211
+rm-141: 343; 290; 340; 338; 280; 275; 264
 rm-142: 340; 338
 rm-143: 534; 509; 451
 rm-144: 318; 211; 90
 rm-145: 338; 177; 74
 rm-146: 381; 338; 90
-rm-147: 353; 338; 90
-rm-148: 338; 329; 80
+rm-147: 338; 334; 290; 268; 188
+rm-148: 338; 329; 80; 300
 rm-149: 334; 181
-rm-150: 367; 338; 133; 111
-rm-151: 343; 290
+rm-150: 367; 340; 133; 111; 500
+rm-151: 343; 290; 321; 295
 rm-152: 343; 341
-rm-153: 326; 304
+rm-153: 326; 304; 315
 rm-154: 321
 rm-155: 350; 100
 rm-156: 298; 290
 rm-157: 295
 rm-158: 396; 310; 283; 264
 rm-159: 308; 299; 268; 264
-rm-160: 284; 283; 232
+rm-160: 284; 283; 232; 390
 rm-161: 225
 rm-162: 225; 223; 222; 218; 191
-rm-163: 706; 282; 272
-rm-164: 319; 318; 280; 275; 272
+rm-163: 706; 282; 272; 209
+rm-164: 319; 318; 280; 275; 272; 306; 302; 297
 rm-165: 280
 rm-166: 279
 rm-167: 280; 279
 rm-168: 275
 rm-169: 272
-rm-170: 338; 225; 90
+rm-170: 338; 225; 90; 700
 rm-173: 220; 27
 rm-174: 187
 rm-175: 312; 250
-rm-176: 753; 167; 19
+rm-176: 752; 167; 19
 rm-177: 396; 392; 146; 75
-rm-178: 338; 1905
+rm-178: 338; 90; 1905
 rm-179: 240; 1962
-rm-180: 264
+rm-180: 264; 42
 rm-181: 814; 813; 146
-rm-182: 585; 550; 241; 146
+rm-182: 550; 241; 237; 201; 146
 rm-183: 335; 196
-rm-184: 264; 241; 201
+rm-184: 264; 241; 201; 500
 rm-185: 509; 348; 306; 279
 rm-186: 264; 241
-rm-187: 289; 268; 265; 264
+rm-187: 289; 269; 264
 rm-188: 476; 264
 rm-189: 269; 215; 263
 rm-190: 262

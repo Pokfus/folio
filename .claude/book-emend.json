@@ -3480,7 +3480,8 @@
   {"ch":25,"in":"text","from":"</span> XX, He was also a good father","to":"</span> He was also a good father","kind":"stray apparatus","why":"the chapter's Roman numeral printed after its section number; every other section opens without one"},
   {"ch":36,"in":"text","from":"</span> XXIII. Lucullus, after filling","to":"</span> Lucullus, after filling","kind":"stray apparatus","why":"the chapter's Roman numeral printed after its section number; every other section opens without one"},
   {"re":"<q> +","to":"<q>","n":0,"kind":"form","why":"a space inside the opening of a quotation (250 when written)"},
-  {"re":" +</q>","to":"</q>","n":0,"kind":"form","why":"a space inside the close of a quotation (250 when written)"}
+  {"re":" +</q>","to":"</q>","n":0,"kind":"form","why":"a space inside the close of a quotation (250 when written)"},
+  {"ch":30,"in":"text","from":"further side of the river Sins, he rode","to":"further side of the river Siris, he rode","kind":"scan misreading","why":"'Siris' read as 'Sins': the river of the battle of Heraclea, and the same translation in LacusCurtius's copy prints Siris"}
  ],
  "poetic-edda": [
   {"ch":6,"in":"text","from":"fourth line of stan a 19","to":"fourth line of stanza 19","kind":"scan misreading","why":"'stan a' is 'stanza' with the z lost; the introduction is describing where the Harbarthsljoth begins in the second manuscript"},
