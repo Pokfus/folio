@@ -634,100 +634,116 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Parthenon frieze | set in place c. 443 – 438 BCE; Elgin's removal 1802; 14 blocks of the west end taken indoors 1993 | YSMA (`gr-498`) |
 | Parthenon metopes | carved between 447 and 438 BCE, the only limits the evidence gives; some destroyed 1687 CE | Perseus; YSMA; Anderson 2017 (`gr-499`, `gr-347`) |
 | Ictinus and Callicrates | the Parthenon built 447 – 438 BCE, its sculptures finished 432 BCE; the Nike decree c. 450 or c. 438 BCE | Plutarch, *Pericles* 13; YSMA; Attic Inscriptions Online (`gr-500`) |
-| Propylaea | built 437 – 432 BCE; an older gateway in place by 485 BCE; blown up 1645 CE; restored 1909 – 1917 CE | YSMA; Travlos, Princeton Encyclopedia (`gr-501`) |
-| Erechtheion | begun 421 BCE (425/424 BCE on Shear's dating); work resumed 409/408 BCE; finished 406 BCE, accounts to 405/404 BCE; restored 1902 – 1909 CE | YSMA; Acropolis Museum; Attic Inscriptions Online, IG I³ 474; Closterman's review (`gr-502`) |
-| Caryatids | in place by 409/408 BCE (the survey's "maidens"); one taken by Elgin 1804 CE; the rest indoors 1979 CE, in the new museum 2009 CE | Attic Inscriptions Online, IG I³ 474; Acropolis Museum (`gr-503`) |
-| Temple of Athena Nike | built 427 – 424 BCE; pulled down 1686 CE (1687 in the Acropolis Museum's pages); rebuilt 1835 – 1845 CE; restored 2000 – 2010 CE | YSMA; Acropolis Museum (`gr-504`) |
-| Hephaisteion | built 449 – 444 BCE (Travlos), or 460 – 420 BCE (Odysseus); the cult statues 421 – 415 BCE; a church from the 7th century CE | Princeton Encyclopedia; Odysseus; Attic Inscriptions Online, IG I³ 82 (`gr-505`) |
-| Odeon of Pericles | the mid-5th century BCE (prose only); burned 86 BCE in Sulla's siege, then rebuilt by Ariobarzanes | Odysseus; Rogers's review of Parigi; Vitruvius 5.9.1 (`gr-506`) |
-| Telesterion | the Peisistratid hall 550 – 510 BCE; sacked by the Persians 480 – 479 BCE; the Periclean hall undated; destroyed by Alaric 395 CE | Mylonas, Princeton Encyclopedia (`gr-507`) |
-| Pericles' funeral oration | 431 BCE, the winter of the war's first year | Thucydides 2.34; Baebler's review (`gr-508`) |
-| Aspasia | with Lysicles 429 – 428/427 BCE (he was killed in Caria in 428/427 BCE); mocked in the *Acharnians* 425 BCE; no life dates | Lendering, Livius (`gr-509`) |
-| Metics; slavery | no line: institutions (the auction of 414 BCE, Nikophon's coin law 375/374 BCE and the manumission lists of about 336 – 322 BCE in prose) | Attic Inscriptions Online (`gr-510`, `gr-511`) |
-| Poletai | the Attic Stelai 414 BCE; the Agora account with the first mine leases 367/366 BCE | Attic Inscriptions Online, IG I³ 421 and Agora XIX P5 (`gr-512`) |
-| Grain trade | Demosthenes' *Against Leptines* 355/354 BCE; the grain-tax law 374/373 BCE (`gr-457`) | Faraguna's review of Harris (`gr-513`) |
-| Athenian Agora | public from the early 6th century BCE (prose); remodelled 508/507 – 490 BCE on one view; damaged by the Persians 480/479 BCE; excavated from 1931 CE | Odysseus; van Wijk's review of Paga (`gr-514`) |
-| Stoa Poikile | no building year; shields from Sphacteria 425 BCE and Scione 421 BCE hung there | Jones's notes to Pausanias 1.15.4 (`gr-515`) |
-| Polygnotus | the Delphi Lesche before 467 BCE (the usual view), or 458 – 447 BCE (Robert); no life dates | Frazer 1898 (`gr-516`) |
-| Thucydides son of Melesias | ostracised 444/443 BCE, or 442 BCE; back by 433 BCE on one view | Lendering, Livius; Perrin's note; Loomis's review of Figueira (`gr-517`) |
-| Old Oligarch | written 425 – 424 BCE (Marr and Rhodes), or 431 – 413 BCE (the Bearzot volume); proposals run from the 440s BCE into the 4th century BCE | Leão's and Rhodes's reviews (`gr-518`) |
-| Treasury of the Other Gods | the Callias decrees 434/433 BCE (probably); loans recorded 433/432 – 423/422 BCE | Attic Inscriptions Online, IG I³ 52 and 369 (`gr-519`) |
-| Kleinias decree | 425/424 BCE or a little later (formerly the early 440s or 430s BCE) | Attic Inscriptions Online; Lambert, AIUK 4.2 (`gr-520`) |
+| Propylaea | built 437 – 432 BCE, left partly unfinished; an older gateway before the Persian Wars; blown up 1645 CE (YSMA) or about 1656 CE (D’Ooge); restored 1909 – 1917 CE | YSMA; Perseus building record; D’Ooge 1908 (`gr-501`) |
+| Erechtheion | usually c. 421 – 406 BCE, but the start is unknown (proposals from c. 435 to 412 BCE; 425/424 BCE on Shear’s dating); work resumed 409/408 BCE; restored 1902 – 1909 CE | YSMA; Attic Inscriptions Online, IG I³ 474; Vickers 2014; Closterman’s review (`gr-502`) |
+| Caryatids | a pair on the Siphnian Treasury c. 530 – 525 BCE; the Erechtheion’s six in place by 409/408 BCE (the survey’s “maidens”); one taken by Elgin’s agents in the early 19th century CE; the rest indoors 1979 CE | Delphi site page; Attic Inscriptions Online, IG I³ 474; Vickers 2014; YSMA (`gr-503`) |
+| Temple of Athena Nike | cult by the 6th century BCE; the decree on the priestess and temple c. 450 or c. 438 BCE, which may mean the earlier shrine; built 427 – 424 BCE by the usual dating; parapet perhaps c. 410 BCE; pulled down 1686 or 1687 CE; rebuilt 1835 – 1845, 1935 – 1940 and 2000 – 2010 CE | YSMA; Attic Inscriptions Online, AIO 314; Perseus; D’Ooge 1908 (`gr-504`) |
+| Hephaisteion | date disputed: begun c. 449 BCE and finished after 421 BCE (the usual view), or foundations c. 480 BCE and superstructure c. 465 – 460 BCE (Miles and Lynch 2024); cult statues 421 – 415 BCE; a church probably from the early 7th century CE; a museum from 1834 CE | Agora XIV; *Hesperia* 93 (2024); Attic Inscriptions Online, IG I³ 82 (`gr-505`) |
+| Odeon of Pericles | 446 – 442 BCE or c. 440 – 430 BCE, two modern estimates; burned 86 BCE in Sulla’s siege (by Aristion, says Appian; by Sulla, says Pausanias), then rebuilt by Ariobarzanes | King’s Visualisation Lab; Palinkas 2008, 124; Appian, Mithridatic Wars 38; Pausanias 1.20.4; Vitruvius 5.9.1 (`gr-506`) |
+| Telesterion | halls of the early and later 6th century BCE, the last taken down shortly before 480 BCE on one study (sacked by the Persians on the older view); the classical hall begun c. 449 BCE on one estimate; burned 170 CE; ruin usually put in 395 CE with Alaric | Ephorate of West Attica; Palinkas 2008, 99–100, 123–27; Wright’s Eunapius (`gr-507`) |
+| Pericles’ funeral oration | winter of 431/430 BCE (the timeline keeps 431); the custom of the public burial with a speech: Persian Wars (Diodorus) or 465/464 BCE (Jacoby), disputed | Thucydides 2.34; Bosworth 2000; Jacoby 1944 (`gr-508`) |
+| Aspasia | no life dates; with Pericles from the 440s BCE (c. 447 on one reckoning, before 441 on another); mocked in the *Acharnians*, 425 BCE; with Lysicles after Pericles’ death in 429 BCE (Aeschines the Socratic, through Plutarch) | Cromey 1982; Fornara and Samons 1991; Wallace’s review (`gr-509`) |
+| Metics | Citizenship law 451/450 BCE closes the way to citizenship except by decree; at least 3,000 in the Megarid, 431 BCE (Thucydides); 10,000 counted in the late 4th century BCE (Ctesicles); status gone in the 3rd century BCE (262/1 or 229/8 proposed) | Akrigg 2019; Kears 2013; Thuc. 2.31 (`gr-510`) |
+| Slavery at Athens | Debt slavery ended early in the 6th century BCE (Solon); Kephisodoros’ 16 slaves sold 414 BCE; over 20,000 fled after 413 BCE (Thucydides); total unknown, modern estimates 20,000–115,000 | Vlassopoulos 2023; IG I³ 421; Thuc. 7.27; Akrigg 2019 (`gr-511`) |
+| Poletai | Said to exist under Solon (early 6th century BCE); Attic Stelai 414 BCE; earliest surviving mine leases 367/366 BCE, latest about 300 BCE; board still attested early 2nd century BCE | Ath. Pol. 7, 47; Langdon 1991; Agora XIX P5; IG I³ 421 (`gr-512`) |
+| Grain trade | Black Sea grain in quantity only from about the end of the Peloponnesian War; Antalcidas blocks it 387 BCE; grain-tax law 374/373 BCE; Demosthenes’ 400,000 medimnoi 355/354 BCE, not said to be yearly | Braund 2007; Xen. Hell. 5.1.28; RO 26; Dem. 20.31–32 (`gr-513`) |
+| Athenian Agora | when it became the public square is disputed: early 6th century BCE, after 508/507 BCE, or after 480 BCE; Persian sack 480/479 BCE; Sulla 86 BCE; Heruli 267 CE; excavated from 1931 CE | Thompson 1993; van Wijk’s review of Paga; Papadopoulos 1996; Shear 1971; ASCSA (`gr-514`) |
+| Stoa Poikile | built c. 470 – 460 BCE by the pottery under its floor; shields from Sphacteria hung there after 425 BCE; paintings removed by c. 400 CE; demolished in the 6th century CE | Shear 1984, 5–19; Pausanias 1.15.1–4 (`gr-515`) |
+| Polygnotus | birth and death unknown; active from the 470s to the mid-5th century BCE; the date of the Delphi paintings disputed: within the lifetime of Simonides if his couplet is genuine, or 458 – 447 BCE on another view | Shear 1984, 18; Frazer 1898, 359–60; Ephorate of Phocis (`gr-516`) |
+| Thucydides son of Melesias | leader of the opposition to Pericles in the 440s BCE; ostracised 444, 443 or 442 BCE, no ancient writer gives the year; the return is undated here (433 BCE is one historian’s view) | Fornara and Samons 1991 (444); Vanderpool 1974 (443); Perrin’s note on *Pericles* 14 (442) (`gr-517`) |
+| Old Oligarch, *Constitution of the Athenians* | disputed: often placed 431–413 BCE; proposals run from the 440s BCE to the 4th century BCE; author unknown; the nickname first found in print 1897 | Osborne 2023; Rhodes, BMCR 2012.06.44; Leão, BMCR 2009.04.05; Sutton 2026 (`gr-518`) |
+| Treasury of the Other Gods | Decrees usually 434/433 BCE (422/421 and 418/417 also argued); 821 talents lent 433/432–423/422 BCE; merged with Athena’s board by 405/404 BCE | IG I³ 52, 369; Bradeen 1971; Mattingly 1975; Thompson 1970 (`gr-519`) |
+| Kleinias decree | 425/424 BCE or soon after, disputed; formerly dated to the 440s or 430s BCE | Lambert and Rhodes, AIO, IG I³ 34 (“cannot be dated with certainty”); Lambert, AIUK 4.2 (2020) (`gr-520`) |
 
 ## The Peloponnesian War (confirmed by B55–B61, `gr-521` – `gr-585`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Peloponnesian War | 431 – 404 BCE; the Corcyra alliance 433 BCE; the Peace of Nicias 421 BCE; the Sicilian expedition sailed 415 BCE; Sparta renewed the war 413 BCE; Aegospotami 405 BCE; Athens surrendered in the spring of 404 BCE | Lendering, Livius (`gr-521`) |
-| Thucydides | born c. 460 BCE and died c. 395 BCE on Livius's reckoning (an estimate, on the date line since 2026-10-23; no ancient source fixes them); general in Thrace when Amphipolis fell 424 BCE; banished for 20 years (423 BCE on one reckoning); the history breaks off in 411 BCE | Thucydides 4.104–106, 5.26; Lendering, Livius (including the "Thucydides (historian)" stub for the life dates); Stronk's review (`gr-522`) |
-| Prophasis | no line: a word | (`gr-523`) |
-| Epidamnus | founded 627 BCE; the war with Corcyra 435 BCE (436 BCE on Lendering's dating, used on no card) | Sestieri, Princeton Encyclopedia; Oldfather's note to Diodorus 12.30 (`gr-524`) |
-| Battle of Sybota | 433 BCE | Lendering, Livius; Sferruzza's review (`gr-525`) |
-| Potidaea | founded about 600 BCE; revolted 432 BCE; surrendered in the winter of 430/429 BCE; taken by Philip II 356 BCE (Diodorus files the revolt under 435/434 BCE) | Alexander, Princeton Encyclopedia; Attic Inscriptions Online, IG I³ 1179; Hoffmann 1975 (`gr-526`) |
-| Megarian Decree | passed before the summer of 432 BCE, perhaps as early as 439 BCE; repeal refused 432/431 BCE; Megara's revolt 446 BCE | Thucydides 1.67, 1.114, 1.139; Stadter 1984 (`gr-527`) |
-| Spartan ultimatum | the embassies 432 – 431 BCE, after the allies' vote in the autumn of 432 BCE; the first invasion 431 BCE | Thucydides 1.125–139; Kulesza 2022 (`gr-528`) |
-| Archidamian War | 431 – 421 BCE; plague 430 BCE; Pylos 425 BCE; Brasidas north 424 BCE; the year's truce 423 BCE (423/422 BCE); the peace in the spring of 421 BCE | Foster's review of Geske; Kulesza 2022; Thucydides 5.20 (`gr-529`) |
-| Archidamus II | reigned 469 – 427 BCE (perhaps from 475 BCE; death 426 BCE in Oldfather's note to Diodorus); the earthquake 464 BCE; invasions 431, 430 and 428 BCE; Plataea 429 BCE | Kulesza 2022; Lendering, Livius; Oldfather's note (`gr-530`) |
-| Periclean strategy | no line: a plan (the first invasion 431 BCE in prose) | Lendering, Livius (`gr-531`) |
-| Acharnae | the first invasion camped there in midsummer 431 BCE; the Thirty's army camped near it 404 – 403 BCE | Thucydides 2.19–20; Trevett's review; Eliot, Princeton Encyclopedia (`gr-532`) |
-| Plague of Athens | broke out 430 BCE; returned 427/426 BCE | Thucydides 2.47, 3.87; Lendering, Livius; Kulesza 2022 (`gr-533`) |
-| Pericles' last year | deposed and fined 430 BCE; died 429 BCE, 2 years and 6 months into the war | Thucydides 2.65; Lendering, Livius (`gr-534`) |
-| Cleon | the Mytilene decree 427 BCE; Sphacteria 425 BCE; the *Knights* 424 BCE; killed at Amphipolis 422 BCE | Lendering, Livius; Thucydides (`gr-535`) |
-| Revolt of Mytilene; the debate | revolt 428 BCE; surrender and the debate 427 BCE (the spear butt from Lesbos 428/427 BCE) | Thucydides 3.2–50; Princeton Encyclopedia; Ostwald 1979; Attic Inscriptions Online (`gr-536`, `gr-537`) |
-| Siege of Plataea | 429 – 427 BCE; the breakout in the second winter | Thucydides 2.71 – 3.68; Kulesza 2022 (`gr-538`) |
-| Pylos; Sphacteria | 425 BCE; Pylos held by Athens until 409/408 BCE | Thucydides 4.2–41; McAllister, Princeton Encyclopedia (`gr-539`, `gr-540`) |
-| Brasidas | saved Methone 431 BCE; marched north 424 BCE; killed at Amphipolis 422 BCE | Thucydides; Lendering, Livius (`gr-541`) |
-| Amphipolis; Eion | the Nine Ways disaster 465 BCE; Amphipolis founded 437/436 BCE (437 BCE in the Princeton Encyclopedia, 438/437 BCE on Odysseus); taken by Brasidas 424 BCE; by Philip II 357 BCE; Eion taken by Cimon 476/475 BCE (`gr-456`), held by Thucydides 424 BCE, Cleon's base 422 BCE | Lendering, Livius; Princeton Encyclopedia; Thucydides (`gr-542`, `gr-544`) |
-| Battle of Amphipolis | the end of summer 422 BCE | Thucydides 5.6–11; Kulesza 2022 (`gr-543`) |
-| Peace of Nicias | sworn in the spring of 421 BCE, for 50 years | Thucydides 5.18–20; Kulesza 2022 (`gr-545`) |
-| Nicias | born about 470 BCE (prose only); took Minoa 427 BCE; Kythera 424 BCE; in Sicily 415 – 413 BCE; the eclipse 27 August 413 BCE; put to death 413 BCE | Lendering, Livius; Foster's review of Geske; Thucydides 7.50, 7.86 (`gr-546`) |
-| Alcibiades | born about 450 BCE (prose only); the Argive alliance 420 BCE; Olympia 416 BCE; recalled 415 BCE; back with the fleet 411 BCE; home 407 BCE; Notium 406 BCE; killed 404 BCE | Lendering, Livius; Plutarch; Thucydides (`gr-547`) |
-| Battle of Mantinea | 418 BCE | Thucydides 5.64–74 (`gr-548`) |
-| Argive alliance | sworn 420 BCE, for 100 years; Argos withdrew in the winter of 418/417 BCE | Thucydides 5.47; Attic Inscriptions Online, IG I³ 83 (`gr-549`) |
-| Melos | the dialogue and the siege 416 BCE; surrender in the winter of 416/415 BCE; the Melians restored 405 BCE | Thucydides 5.84–116; Attic Inscriptions Online, OR 170; Xenophon (`gr-550`, `gr-551`) |
-| Sicilian Expedition | sailed 415 BCE; destroyed 413 BCE | Thucydides 6–7; Lendering, Livius (`gr-552`) |
-| Egesta | the treaty with Athens 418/417 BCE (now favoured) or 458 BCE; the appeal 415 BCE; Carthage's invasion 409 BCE; sacked by Agathocles 307 BCE | Attic Inscriptions Online, IG I³ 11; Figueira's review; Princeton Encyclopedia (`gr-553`) |
-| Herms; Salaminia | the herms mutilated in the spring of 415 BCE; the Salaminia sent to Sicily 415 BCE; Andocides' defence about 400/399 BCE | Thucydides 6.27–61; Andocides 1 (`gr-554`, `gr-555`) |
-| Siege of Syracuse | 414 – 413 BCE; the night attack on Epipolae 413 BCE; Dionysius' walls 402 – 397 BCE | Thucydides 6–7; Diodorus 13; Princeton Encyclopedia (`gr-556`) |
-| Gylippus | in Sicily 414 – 413 BCE; his theft of Lysander's silver after Aegospotami (no year: 405/404 BCE in Diodorus, after the fall of Athens in Plutarch) | Thucydides 6–7; Kulesza 2022; Diodorus 13.106 (`gr-557`) |
-| Battle of the Great Harbour | 413 BCE | Thucydides 7.59–71; Diodorus 13 (`gr-558`) |
-| Demosthenes the general | first named in command 426 BCE; Pylos 425 BCE; Megara and Delium 424 BCE; to Sicily and put to death 413 BCE | Thucydides; Lendering, Livius (`gr-559`) |
-| Assinarus | the army destroyed 413 BCE; the Asinaria kept on 27 Carneius | Thucydides 7.78–87; Plutarch, *Nicias* 28 (`gr-560`) |
-| Decelean War | 413 – 404 BCE; the fort at Decelea held to the end; Chios and Miletus revolted 412 BCE | Lendering, Livius; Kulesza 2022; Thucydides 7.19, 8 (`gr-561`) |
-| Epiteichismos | no line: a method (Pylos from 425 BCE and Decelea 413 – 404 BCE in prose) | Thucydides; Lendering, Livius (`gr-562`) |
-| Amorges | took Iasus 413 BCE; captured 412 BCE (winter 412/411 BCE in Lendering's order); Pissuthnes' fall about 415 BCE (about 413 BCE in Schmitt) | Thucydides 8.28; Lendering, Livius; Shahbazi, Iranica (`gr-563`) |
-| Tissaphernes | satrap at Sardis from about 413 BCE; the first treaty with Sparta 412 BCE; Cunaxa 401 BCE; executed 395 BCE | Schmitt, Iranica; Thucydides 8.18 (`gr-564`) |
-| Pharnabazus | satrap at Dascylium from at least 413 BCE to 388/387 BCE; Cnidus 394 BCE | Weiskopf, Iranica; Xenophon (`gr-565`) |
-| Lichas; the treaties with Persia | his Olympic victory 420 BCE; the 3 treaties 412 – 411 BCE; his rebuke of Miletus 411 BCE | Thucydides 5.50, 8.18, 8.37, 8.58, 8.84 (`gr-566`) |
-| Colonus; the Four Hundred; the Five Thousand | the assembly at Colonus 411 BCE; the Four Hundred ruled about 4 months of 411 BCE, deposed in September; the Five Thousand from September 411 BCE to June 410 BCE | Thucydides 8.67–97; *Constitution of the Athenians* 29–34; Kulesza 2022 (`gr-567` – `gr-569`) |
-| Fleet at Samos; Cynossema; Cyzicus | the fleet defied the city 411 BCE; Cynossema 411 BCE; Cyzicus 410 BCE | Thucydides 8.73–106; Xenophon, *Hellenica* 1.1 (`gr-570` – `gr-572`) |
-| Decree of Demophantus | passed 410/409 BCE; read out in court 400 BCE | Andocides 1.95–99; Attic Inscriptions Online, IG I³ 375 (`gr-573`) |
-| Arginusae; the trial | 406 BCE; the decree of Cannonus set aside the same year | Xenophon, *Hellenica* 1.6–7; Diodorus 13.97–103 (`gr-574`, `gr-575`) |
-| Lysander | Notium 406 BCE; Aegospotami 405 BCE; Athens taken 404 BCE; killed at Haliartus 395 BCE | Plutarch, *Lysander*; Kulesza 2022 (`gr-576`) |
-| Aegospotami; the siege; the surrender; the walls | Aegospotami 405 BCE; the siege 405 – 404 BCE (Piraeus closed in November 405 BCE on Kulesza's dating); surrender and the walls pulled down in the spring of 404 BCE | Xenophon, *Hellenica* 2.1–2; Plutarch, *Lysander*; Kulesza 2022 (`gr-577` – `gr-580`) |
-| Thirty Tyrants; Critias | ruled 404 – 403 BCE, about 8 months; Critias killed at Munychia 403 BCE | Xenophon, *Hellenica* 2.3–4; *Constitution of the Athenians* 34–38 (`gr-581`, `gr-582`) |
-| Thrasybulus | seized Phyle 404/403 BCE; moved the Theban alliance 395 BCE; killed at Aspendus 389 BCE (the glossary entry agrees) | Nudell 2023; Brownson's note to Xenophon 4.8.30; Princeton Encyclopedia (`gr-583`) |
-| Munychia; the amnesty | Munychia 403 BCE (May 403 BCE in the IEP); the amnesty sworn 403 BCE, with Xenophon mentioning the oaths only after Eleusis was retaken in 401 BCE | Xenophon, *Hellenica* 2.4; *Constitution of the Athenians* 39–40 (`gr-584`, `gr-585`) |
+| Peloponnesian War | 431–404 BCE, 27 years; years only, as the day of the attack on Plataea is disputed (new moon of 8 March or 7 April 431); Peace of Nicias 421; Decelea and the loss in Sicily 413; surrender in spring 404 | Thucydides 2.2, 5.20, 5.26; Xenophon, Hellenica 2.2; Munro 1937; Kulesza 2022 (`gr-521`) |
+| Thucydides | born c. 460 BCE (modern estimate, no ancient source); general 424 BCE; exiled for 20 years; history breaks off 411; alive in 404; year of death unknown | Thucydides 2.48, 4.104–107, 5.26, 8.109; Mynott 2013; Low 2023 (`gr-522`) |
+| Prophasis | no line: a word, not an event; its sense in Thucydides 1.23 is debated | LSJ s.v. πρόφασις; Noonan 1992; Heath 1986 (`gr-523`) |
+| Epidamnus | founded 627 BCE in Jerome’s version of Eusebius (“late 7th century BCE” is the safe form; 626/625 in others); besieged and taken by Corcyra 435 BCE (Diodorus files the affair under 439/438 – 438/437 BCE) | Davis et al. 2003; Castiglioni 2018; Oldfather’s note to Diodorus 12.30 (`gr-524`) |
+| Battle of Sybota | 433 BCE, perhaps in August; Diodorus files it under 436/435 BCE | IG I³ 364 (payments of 433/432 BCE); Parmeggiani 2016 (`gr-525`) |
+| Potidaea | founded under Periander (no year given; “c. 600 BCE” only in a source that can no longer be opened); Persian siege winter 480/479 BCE; revolt 432 BCE; surrender winter 430/429 BCE; taken by Philip II 356 BCE | Coupar 2000; Herodotus 8.129; Thucydides 1.56–66, 2.70; Blamire 2001; note to Plutarch, Alexander 3 (`gr-526`) |
+| Megarian Decree | in force by summer 432 BCE, date of the vote unknown (views: 439, c. 434/433, shortly before 432 BCE); repeal refused 432/431 BCE; Megara’s defection 446 BCE | Thuc. 1.67, 1.114, 1.139–144; Stadter 1984; McDonald 1994 (`gr-527`) |
+| Spartan ultimatum | embassies between the allies’ vote for war (autumn 432 BCE) and the invasion of Attica (431 BCE); three demands, in Thucydides’ order | Thuc. 1.125–128, 1.139–145; Kulesza 2022, 223–225; Parmeggiani 2018 (`gr-528`) |
+| Archidamian War | 431–421 BCE; years only; five invasions of Attica 431–425 (none in 429 or 426); plague from 430; truce for one year 423; Peace of Nicias, spring 421 | Thucydides 2.2, 4.117, 5.20; Thorne 2001; Kulesza 2022 (`gr-529`) |
+| Archidamus II | reigned 469 – 427 BCE by the usual reckoning (Diodorus files the accession under 476 BCE with a reign of 42 years; death 426 BCE in Oldfather’s note); spoke against immediate war 432 BCE; invasions 431, 430 and 428 BCE; Plataea 429 BCE | Kulesza 2022; Bruzzone 2021; Diodorus 11.48, 12.35 with notes; Thucydides (`gr-530`) |
+| Periclean strategy | no line of its own; first tested by the invasion of 431 BCE; the figures 600 talents a year, 6,000 in reserve and 300 triremes are Thucydides’ | Thucydides 1.143–144, 2.13; Blamire 2001; Platias 1998 (`gr-531`) |
+| Acharnae | the first invasion camped there in summer 431 BCE; the Thirty’s army camped near it 404/403 BCE; theatre built in the 4th century BCE | Thucydides 2.19–23; Diodorus 14.32–33; Ephorate of Antiquities of East Attica (`gr-532`) |
+| Plague of Athens | broke out 430 BCE, lasted two years; returned in the winter of 427/426 BCE for at least a year; disease unknown | Thucydides 2.47, 3.87; Littman 2009; Papagrigorakis 2006 against Shapiro 2006 (`gr-533`) |
+| Pericles’ last year | fined 430 BCE and soon elected general again; died in the autumn of 429 BCE, 2 years and 6 months into the war | Thucydides 2.65; Perrin’s notes on *Pericles* 34, 37–38 (`gr-534`) |
+| Cleon | birth unknown; the Mytilene decree 427 BCE; Sphacteria 425 BCE; Aristophanes’ *Knights* 424 BCE; killed outside Amphipolis 422 BCE | Thucydides 3.36, 4.38, 5.10; Hall 2018 (`gr-535`) |
+| Revolt of Mytilene | revolt 428 BCE; surrender 427 BCE; just over 1,000 executed by Thucydides, a number one editor would change to 30 | Thucydides 3.2–50; Diodorus 12.55; Loeb Thucydides, vol. 2, 87n (`gr-536`) |
+| Mytilenean Debate | 427 BCE, the day after the first decree | Thucydides 3.36–50; Ostwald 1979 (`gr-537`) |
+| Siege of Plataea | 429 – 427 BCE; the breakout in the winter of 428/427 BCE; Plataea restored after the peace of 386 BCE | Thucydides 2.71–78, 3.20–24, 3.52–68; Konecny, Aravantinos and Marchese 2013 (`gr-538`) |
+| Battle of Pylos | 425 BCE; Pylos held by Athens until the winter of 409/408 BCE | Thucydides 4.2–23; Kulesza 2022, 243 (`gr-539`) |
+| capture of the Spartans on Sphacteria | 425 BCE; prisoners held until the peace of 421 BCE | Thucydides 4.8, 4.26–41, 5.18; Kulesza 2022, 234 (`gr-540`) |
+| career of Brasidas | birth unknown; saved Methone 431 BCE; marched north and took Amphipolis 424 BCE; killed 422 BCE | Thucydides 2.25, 4.78–108, 5.10; Kulesza 2022, 168, 225 (`gr-541`) |
+| Amphipolis | Drabescus 465/464 BCE; founded 437/436 BCE; lost to Brasidas late 424 BCE; taken by Philip II 357/356 BCE | Thucydides 1.100, 4.102–108; Unz 1986; Lang 1967; Psoma 2014 (`gr-542`) |
+| Battle of Amphipolis | 422 BCE, at the end of summer | Thucydides 5.6–12; Kulesza 2022, 233 (`gr-543`) |
+| Eion taken by Cimon | 476/475 BCE, usual dating (a low date of 470/469 has few followers) | Scholion to Aeschines 2.31; Mari 2014, 78 n. 75; Zaccarini 2015, 175 n. 2 (`gr-544`) |
+| Peace of Nicias | sworn in the spring of 421 BCE, for 50 years; Attica invaded again in the spring of 413 BCE | Thucydides 5.18–20, 7.19; Kulesza 2022, 233–237 (`gr-545`) |
+| Nicias | born before 469 BCE, year unknown (older than Socrates in Plato, Laches 186c); general by 427 BCE; put to death at Syracuse in 413 BCE | Huxley 1969, 235; Thucydides 3.51, 7.86 (`gr-546`) |
+| Alcibiades | born about 450 BCE (a modern estimate; 451/450 on the Suda On Line, 454 in a review of Stuttard); the Argive alliance 420 BCE; Olympia 416 BCE; recalled 415 BCE; general of the fleet at Samos 411 BCE; home 407 BCE (408 BCE on another view); Notium 406 BCE; killed 404 or 403 BCE | Thucydides; Plutarch; Coppola 2023; Suda On Line alpha 1280; Morison’s review of Rhodes (`gr-547`) |
+| Battle of Mantinea (first) | 418 BCE, in late summer; no exact day | Thucydides 5.75–76 (the Carneia fell then; summer ended after it); Woodhouse 1918, 51 (`gr-548`) |
+| Argive alliance (Athens, Argos, Mantinea, Elis) | sworn in 420 BCE for 100 years; broken up in the winter of 418/417 BCE | Thucydides 5.47, 5.76–81; IG I³ 83 (`gr-549`) |
+| Melian Dialogue | set in 416 BCE; written by Thucydides, in exile from 424 BCE for 20 years; its date of composition unknown | Thucydides 5.26, 5.84–113; James 2024 (`gr-550`) |
+| Melos | raided by Nicias 426 BCE; assessed for tribute 425/424 BCE; the dialogue and the siege 416 BCE; surrender in the winter of 416/415 BCE; the Melians restored 405 BCE | Thucydides 3.91, 5.84–116; Attic Inscriptions Online, IG I³ 71 and OR 170; Xenophon (`gr-551`) |
+| Sicilian Expedition | sailed 415 BCE with 134 triremes (Thucydides; 140 in Diodorus); siege of Syracuse 414 – 413 BCE; destroyed September 413 BCE | Thucydides 6–7; Diodorus 13.2–19; Pelling 2022; D’Earmo 2013 (`gr-552`) |
+| Segesta (Egesta) | the treaty with Athens 418/417 BCE (now favoured; 458/457 BCE on the older reading); the appeal 415 BCE; Carthage destroys Selinus 409 BCE; ravaged by Agathocles 307 BCE; the unfinished temple late 5th century BCE | Thatcher 2024; Attic Inscriptions Online, IG I³ 11; Diodorus 13.43–59, 20.71 (`gr-553`) |
+| Herms | mutilated in a single night in the spring or early summer of 415 BCE, the exact night disputed (full moon in Andocides 1.38, no moon in Plutarch, Alcibiades 20); Andocides’ defence about 400/399 BCE | Thucydides 6.27–61; Andocides 1; Swan’s review of Hamel (`gr-554`) |
+| Salaminia | with the Paralus off Ionia and at Corcyra 427 BCE; sent to Sicily 415 BCE; later replaced by the ship of Ammon (named in the Constitution of the Athenians 61.7); Antigonis and Demetrias added at the end of the 4th century BCE | Thucydides 3.33, 3.77, 6.53–61; Suda On Line sigma 47 and pi 390 (`gr-555`) |
+| Siege of Syracuse by Athens | begun in summer 414 BCE; Gylippus arrives the same summer; Plemmyrium lost in spring 413 BCE; night attack on Epipolae in summer 413 BCE; ended September 413 BCE | Thucydides 6.96–7.87; Diodorus 13.7–19; Pelling 2022; D’Earmo 2013 (`gr-556`) |
+| Gylippus | birth and death unknown; sent to Sicily 414 BCE; Nicias surrenders to him 413 BCE; the theft after Aegospotami, 405 or 404 BCE (300 of 1,500 talents in Diodorus, 30 of 1,000 in Plutarch, Nicias 28); his end told in three ways | Thucydides 6.93–7.86; Diodorus 13.106; Plutarch, Nicias 28, Lysander 16–17; Athenaeus 6.234a (`gr-557`) |
+| Battle of the Great Harbour | September 413 BCE, exact day not recorded (after the lunar eclipse of 27–28 August); about 110 ships against 76 in Thucydides, 115 against 74 in Diodorus | Thucydides 7.50–75; Diodorus 13.13–17; NASA eclipse catalogue; D’Earmo 2013 (`gr-558`) |
+| Demosthenes the general | birth unknown; first named in command 426 BCE (Aetolia, then Olpae and Idomene that winter); Pylos and Sphacteria 425 BCE; to Sicily and put to death 413 BCE (Timaeus: suicide) | Thucydides 3.91–114, 4.3–40, 7.42–86; Plutarch, *Nicias* 28; Brun 1994 (`gr-559`) |
+| Slaughter at the Assinarus | 413 BCE, late summer; Plutarch’s day, the fourth from the end of Carneius (the 26th in Perrin’s translation, the 27th in another copy of it), is not turned into a modern date | Thucydides 7.84–85; Plutarch, *Nicias* 28 (`gr-560`) |
+| Decelean War | 413–404 BCE; Decelea fortified in spring 413; revolts of Chios and Miletus 412; the Four Hundred 411; Cyzicus 410; Arginusae 406; Aegospotami 405; surrender in spring 404 (no exact day); dates of 410–406 disputed | Thucydides 7.19, 8; Xenophon, Hellenica 1–2; Kulesza 2022; Behrwald 1999 (`gr-561`) |
+| Epiteichismos | no date of its own; Atalante 431 BCE; Pylos 425; Decelea spring 413; the speeches set in 432 may reflect later events | Thucydides 1.122, 1.142, 4.3–41, 7.19; Westlake 1983; de Wet 1969 (`gr-562`) |
+| Amorges | in revolt by winter 413/412 BCE; taken at Iasus in late summer 412 BCE; date of the seizure of Iasus and date of death both unknown | Thucydides 8.5, 8.28 (`gr-563`) |
+| Tissaphernes | satrap at Sardis c. 413 BCE; three treaties with Sparta 412–411 BCE; Cyrus takes over the west 408/407 BCE (sources differ); Cunaxa 401 BCE; beheaded at Colossae 395 BCE | Thucydides 8.5–58; Xenophon, *Hellenica* 3.4.25; Diodorus 14.26, 14.80; Nudell 2023 (`gr-564`) |
+| Pharnabazus | satrap at Dascylium by winter 413/412 BCE, to about 388 BCE (dates of the office approximate); Cnidus 394 BCE; raid on Laconia and Cythera 393 BCE; failed invasion of Egypt 373 BCE; birth and death unknown | Thucydides 8.6; Xenophon, *Hellenica* 1.1, 4.1; Rop 2019; Matijašić 2026 (`gr-565`) |
+| Lichas; the treaties with Persia | born unknown; Olympic chariot victory and flogging 420 BCE; peace terms to Argos winter 418/417 BCE; adviser to Astyochus, winter 412/411 BCE; the three treaties 412–411 BCE; rebuke of Miletus 411 BCE; year of death unknown (a Thasian archon of the 390s BCE is perhaps the same man, disputed) | Thucydides 5.50, 5.76, 8.18, 8.37, 8.39, 8.43, 8.58, 8.84; Pouilloux and Salviat 1983; Cartledge 2022 (`gr-566`) |
+| Colonus | the assembly met there in spring 411 BCE (no day given by Thucydides; before the old Council was dissolved on 14 Thargelion or between that day and the 22nd, reconstructions differ) | Thucydides 8.67; *Constitution of the Athenians* 32; Valdés Guía 2023 (`gr-567`) |
+| The Four Hundred | took over in early summer 411 BCE (old Council dissolved 14 Thargelion), about 4 months; fell in September 411 BCE after Eretria; assassins of Phrynichus honoured 410/409 BCE | Thucydides 8.63–98; *Constitution of the Athenians* 29–33; Sebastiani 2018; Valdés Guía 2023; IG I³ 102 (`gr-568`) |
+| The Five Thousand | September 411 BCE to June or July 410 BCE (8 months in Cartledge 2026, 8 or 9 months to spring 410 in Ellis 1985) | Thucydides 8.97; *Constitution of the Athenians* 33–34; Valdés Guía 2023 (`gr-569`) |
+| Athenian fleet at Samos | Samian rising 412 BCE; the fleet defies the Four Hundred, summer 411 BCE; Alcibiades elected general there 411 BCE; Cynossema 411 BCE; Cyzicus spring 410 BCE | Thucydides 8.21, 8.73–86, 8.104–106; Xenophon, *Hellenica* 1.1; Valdés Guía 2023 (`gr-570`) |
+| Cynossema | 411 BCE, late in the summer campaign, after the fall of the Four Hundred; no exact day; 76 ships against 86 (Thucydides), 88 on the Spartan side in Diodorus | Thucydides 8.97–107; Diodorus 13.39–40; Kulesza 2022, 242 (`gr-571`) |
+| Cyzicus | 410 BCE, in the spring (April or May in Kulesza and Türk; early spring in Perrin’s note to Plutarch): year only on the card; Spartan peace offer after it, known from Diodorus, not in Xenophon | Xenophon, *Hellenica* 1.1.11–23; Diodorus 13.49–53; Kulesza 2022, 242; Türk 2025 (`gr-572`) |
+| Decree of Demophantus | 410/409 BCE on the usual dating (the first sitting of the new Council, Cleigenes secretary); after the overthrow of the Thirty in 403 BCE on Harris’s; read out in court 400 BCE | Andocides 1.95–99; IG I³ 375 (AIO); Hansen 2015, 898–900; Harris 2014 (`gr-573`) |
+| Arginusae | 406 BCE (year only; Xenophon 120 Spartan ships, Diodorus 140; Athenian loss 25 ships, Spartan side over 69 or 77); Spartan peace offer after it accepted by Kulesza, on *Constitution of the Athenians* 34 | Xenophon, *Hellenica* 1.6; Diodorus 13.97–100; Kulesza 2022, 243–244 (`gr-574`) |
+| Trial of the generals | 406 BCE, a few weeks to months after Arginusae, around the festival of the Apaturia (no exact day); eight condemned, six executed; Plato and *Constitution of the Athenians* 34 say ten | Xenophon, *Hellenica* 1.7; Diodorus 13.101–103; Plato, *Apology* 32b; Carawan 2007 (`gr-575`) |
+| Lysander | birth unknown (“c. 454 BCE” dropped, no source); Notium 406 BCE; Aegospotami 405 BCE; Athens 404 BCE; killed at Haliartus 395 BCE | Xenophon, *Hellenica* 1.5, 2.1–2.3, 3.5; Kulesza 2022, 247 (`gr-576`) |
+| Battle of Aegospotami | 405 BCE (no day or month in the sources); 180 Athenian ships; nine (Xenophon) or ten (Diodorus) escaped; 3,000 prisoners killed by Plutarch, 4,000 by Pausanias, no number in Xenophon | Xenophon, *Hellenica* 2.1.18–32; Diodorus 13.105–106; Plutarch, *Lysander* 9–13 (`gr-577`) |
+| Siege of Athens | late 405 BCE (Piraeus closed in November 405 on Kulesza’s dating) to spring 404 BCE; no month given flatly for the surrender (April on the usual modern view; 16 Munychion in Plutarch alone) | Xenophon, *Hellenica* 2.2; Kulesza 2022, 244–246 (`gr-578`) |
+| Surrender of Athens | spring 404 BCE; “April 404” is the usual modern month; Plutarch alone gives a day for Lysander’s takeover, 16 Munychion | Xenophon, *Hellenica* 2.2.19–23; Plutarch, *Lysander* 15; Kulesza 2022, 246 (`gr-579`) |
+| Demolition of the Long Walls | begun spring 404 BCE, not finished by the agreed date (Plutarch, Diodorus); Piraeus walls under repair June/July 394 BCE; Long Walls rebuilt between 394/393 and 392/391 BCE; Conon at Athens from spring 393 BCE | Xenophon, *Hellenica* 2.2.23; Matijašić 2026; IG II² 1656 (`gr-580`) |
+| Thirty Tyrants | ruled 404 – 403 BCE, about eight months; order of events disputed (Xenophon: garrison, list of 3,000, disarming, death of Theramenes, Phyle; *Constitution of the Athenians*: Phyle, death of Theramenes, disarming, garrison); deposed the day after Munychia, 403 BCE | Xenophon, *Hellenica* 2.3–4; *Constitution of the Athenians* 34–38 (`gr-581`) |
+| Critias | birth unknown (about 460 BCE is an estimate); accused over the Herms 415 BCE; one of the Thirty 404 – 403 BCE; killed at Munychia 403 BCE | Andocides 1.47; Xenophon, *Hellenica* 2.3–4; Morison, IEP; Pownall 2012 (`gr-582`) |
+| Thrasybulus | birth unknown; Samos and Cynossema 411 BCE; Cyzicus 410 BCE; seized Phyle in the winter of 404/403 BCE; Munychia 403 BCE; Theban (Boeotian) alliance 395 BCE; killed at Aspendus, usually 389 BCE (Lamb’s note 389–388) | Thucydides 8.73–105; Xenophon, *Hellenica* 2.4, 4.8.25–31; van Wijk 2021; Nudell 2023; Hamel 1998 (`gr-583`) |
+| Munychia | 403 BCE, probably in May (Morison, Kulesza; no ancient writer gives the month; Brownson’s margin still has 404); about 1,000 exiles (Xenophon), 1,200 before the march (Diodorus); the Thirty deposed the next day | Xenophon, *Hellenica* 2.4.10–24; Diodorus 14.33; Morison, IEP (`gr-584`) |
+| Amnesty | sworn 403 BCE (archonship of Eucleides, 403/402), usually held to have been reaffirmed when Eleusis was reunited in 401/400 BCE (archonship of Xenaenetus); Xenophon mentions the oaths only then | *Constitution of the Athenians* 38–40; Xenophon, *Hellenica* 2.4.38–43; Andocides 1.90; Pelloso 2026 (`gr-585`) |
 
 ## Classical arts (confirmed by B62–B63, `gr-586` – `gr-600`)
 
 | event or person | the collection says | source |
-|---|---|---|
-| Classical period | 480 – 323 BCE; Early Classical 480 – 450 BCE in art history | Hansen's and Major's reviews; Greenland's review (`gr-586`) |
-| Greek tragedy | a genre; its data section (2026-12-15) the three dates of the prose: *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' statues and official texts after 338 BCE | Lambert's review of Hanink (`gr-587`) |
-| City Dionysia | begun in the third quarter of the 6th century BCE (one study, prose only); the Fasti's first preserved year 473/472 BCE | Delattre's review; Lambert's review of Millis and Olson (`gr-588`) |
-| Tragic chorus | no line: an institution; the chorus of the 4th century BCE (prose only) | Hanink's review of Jackson (`gr-589`) |
-| Thespis | first performed about 534 BCE on the Parian Marble; 536/535 – 533/532 BCE (the 61st Olympiad) in the Suda (two rows, each said whose); Peisistratus' tyranny from 561/560 BCE (prose only) | Palladini's and Martin's reviews; Suda On Line; Perrin's note to Plutarch, *Solon* 32 (`gr-590`) |
-| Aeschylus | born about 525/524 BCE (prose only); first competed 499 BCE; Marathon 490 BCE; first won 484 BCE; Artemisium and Salamis 480 BCE (Pausanias), Plataea 479 BCE (Smith); the surviving plays 472 – 458 BCE, the *Persians* 472 BCE; the *Women of Aetna* 472 or 471 BCE (Smith); died at Gela 456/455 BCE | Suda On Line and its notes; Hammond 1972; Smith's *Dictionary* (`gr-591`) |
-| *Oresteia* | produced 458 BCE | Smith's *Dictionary*; Hammond 1972; Halleran's review (`gr-592`) |
-| *Prometheus Bound* | 460 – 450 BCE if Aeschylus wrote it; 440 – 430 BCE on a stylometric study that denies him the play (two rows, each said whose) | Sutton 1983; Barrios-Lech's review of Manousakis (`gr-593`) |
-| *Seven Against Thebes* | produced 467 BCE | Stama's review (in Italian); Hammond 1972 (`gr-594`) |
-| Sophocles | born about 497 BCE (the data section c. 497 BCE since 2026-12-15); first won 468 BCE; hellenotamias 443/442 BCE; general 441/440 BCE, and by Livius again 428 and 423/422 BCE; proboulos 413 BCE; died 406/405 BCE | Hammond 1988; Le Guen's review; Lendering, Livius; Hetrick's review (`gr-595`) |
-| *Oedipus Tyrannus* | no line: the 430s BCE on one edition, the 420s BCE on another (prose only) | Wallace's and Mahoney's reviews (`gr-596`; `gr-938` and `gr-939` still carry an unsourced "c. 429 BCE" row) |
-| *Antigone* | staged 442 – 441 BCE; a prize for old tragedies from 387/386 BCE | Jebb's introduction; Norwood; Gastaldi's review (in Spanish) (`gr-597`) |
-| *Ajax* | no line: undatable (probably the 440s BCE, prose only) | Norwood; Jebb (`gr-598`) |
-| *Philoctetes* | staged 409 BCE, first prize | Jebb's introduction (`gr-599`) |
-| Euripides | born 485 BCE on the Parian Marble, 480 BCE by the tradition (two rows); first staged 455 BCE; Alcestis 438, Medea 431, Hippolytus 428, Trojan Women 415, Orestes 408 BCE; died 406 BCE; Bacchae staged after his death, 405 BCE | Norwood; Suda; Lendering, Livius (`gr-600`) |
+| Classical period | 480 – 323 BCE by convention; 479 BCE in other histories; the Peloponnesian War 431 – 404 BCE and Chaeronea 338 BCE in the data section | Hansen's review of Robinson; Waterfield 2018; Martin, *Overview* (`gr-586`) |
+| Greek tragedy | a genre; its data section the three dates of the prose: *Frogs* 405 BCE; old tragedies restaged from 386 BCE; Lycurgus' official texts after 338 BCE, now with its three poets as a fourth row; beginnings unknown | Lambert's review of Hanink; Scullion 2002 (`gr-587`) |
+| City Dionysia | beginning disputed: third quarter of the 6th century BCE, or after 507/506 BCE; the traditional 534 BCE rests on a restored word; the Fasti's first preserved year 473/472 BCE | Delattre's review; Paleothodoros 2012; Lambert's review of Millis and Olson (`gr-588`) |
+| Tragic chorus | no line: an institution; Cleisthenes of Sicyon's transfer of the choruses and the chorus of the 4th century BCE in prose only | Herodotus 5.67; Hanink's review of Jackson (`gr-589`) |
+| Thespis | 6th century BCE; no year secure: 536 – 532 BCE (the 61st Olympiad) in the Suda; first performance between about 540 and 520 BCE on the Parian Marble, its number broken; the familiar 534 BCE is a modern reckoning | Suda On Line; Rotstein 2016; Poli Palladini's review; Paleothodoros 2012 (`gr-590`) |
+| Aeschylus | born 525/524 BCE, reckoned back from the Parian Marble’s ages (35 at Marathon, 69 at death); first play about 499 BCE; Marathon 490 BCE; first victory 484 BCE; Artemisium and Salamis 480 BCE (Pausanias), Plataea 479 BCE (the ancient Life only); Persians 472 BCE; Women of Aetna about 470 BCE, an estimate; Oresteia 458 BCE; died at Gela 456/455 BCE; 13 or 28 victories, 70 to 90 plays | Rotstein 2016; Hammond 1972; Suda alphaiota 357; Life of Aeschylus (`gr-591`) |
+| *Oresteia* | produced 458 BCE, first prize; satyr play *Proteus* lost; reform of the Areopagus 462/461 BCE | Norwood 1920; Föllinger 2026; Shilo 2022; Macleod 1982 (`gr-592`) |
+| *Prometheus Bound* | date of production unknown; modern estimates 460 – 450 BCE (if Aeschylus wrote it) or 440 – 430 BCE (a computer study that denies him the play); authorship disputed | Sutton 1983; Barrios-Lech’s review of Manousakis; Mtvarelidze 2014 (`gr-593`) |
+| *Seven Against Thebes* | produced 467 BCE, first prize, last tragedy of its set, after the lost *Laius* and *Oedipus* and before the satyr play *The Sphinx*; the closing scene is suspected of being a later addition | Stama’s review (in Italian); Cameron 1968; Miola 2018 (`gr-594`) |
+| Sophocles | born c. 497 BCE (from the Parian Marble’s age of 28 in 469/8; the ancient Life gives 495/494), first victory 468, treasurer 443/442, general 441/440, one of ten commissioners 413 (probably him), died 406 or 405 BCE | Rotstein, Parian Marble 56, 64; Tyrrell 2006; Finglass 2019 (`gr-595`) |
+| *Oedipus Tyrannus* | no year recorded: c. 440 – 420 BCE; the 430s BCE on one edition, the 420s BCE on another | Wallace’s and Mahoney’s reviews (`gr-596`, `gr-938`) |
+| Oedipus Tyrannus | first staged c. 440 – 420 BCE (editors divide between the 430s and the 420s), no recorded year; second prize behind Philocles, which does not help to date it | Finglass 2011 and 2019; Mahoney on March 2021; Wallace on Finglass 2020 (`gr-596`) |
+| Antigone | traditionally 442 or 441 BCE, resting only on the story that it won Sophocles the generalship of 441/440; 443 and 438 also argued | Hypothesis; Calder 1968; Lewis 1988; Finglass 2019 (`gr-597`) |
+| *Ajax* | date unknown; among the earliest surviving plays of Sophocles, perhaps 460 – 440 BCE (style and politics, not a record) | Norwood 1920; Scodel 2003 (`gr-598`) |
+| Philoctetes | staged 409 BCE, first prize; Euripides’ lost play of the same name 431 BCE | Hypothesis, via Tyrrell 2006; Finglass 2019; Olson 1991 (`gr-599`) |
+| Euripides | born c. 485 (Parian Marble) or 480 BCE (synchronised with Salamis), first competed 455, first victory 441, died 406 BCE; the Bacchae posthumous | Rotstein, Parian Marble 50, 60, 63; Norwood 1920; Burges Watson 2016 (`gr-600`) |
 
 ## Classical arts and thought, tragedy to Prodicus (confirmed by B63–B65, `gr-601` – `gr-630`)
 
@@ -1881,98 +1897,104 @@ gr-497: 438; 437
 gr-498: 443; 438; 1802
 gr-499: 447; 438; 1687
 gr-500: 450; 438; 447; 432
-gr-501: 437; 432; 1645; 1909; 1917
-gr-502: 421; 425; 409; 406
-gr-503: 409; 1804; 1979
-gr-504: 427; 424; 1686; 1835; 1845
-gr-505: 449; 444; 460; 420; 421; 415
-gr-506: 86
-gr-507: 550; 510; 480; 479; 395
+gr-501: 437; 1645
+gr-502: 421; 409
+gr-503: 530; 409; 1979
+gr-504: 427; 1686; 1835
+gr-505: 480; 449; 421; 415
+gr-506: 446; 440; 86
+gr-507: 449; 395
 gr-508: 431
-gr-509: 429; 428; 425
-gr-512: 414; 367
-gr-513: 355
-gr-514: 508; 490; 480; 1931
-gr-515: 425; 421
-gr-516: 467; 458; 447
-gr-517: 444; 443; 433
-gr-518: 425; 424; 431; 413
-gr-519: 434; 433; 423
+gr-509: 425
+gr-510: 451; 431
+gr-511: 6; 413
+gr-512: 6; 414; 367
+gr-513: 387; 374; 355
+gr-514: 480; 1931
+gr-515: 470; 425
+gr-516: 475; 450
+gr-517: 444
+gr-518: 431; 413; 1897
+gr-519: 434; 433; 405
 gr-520: 425
-gr-521: 431; 404; 421; 413
-gr-522: 460; 424; 411; 395
-gr-524: 627
+gr-521: 431; 421; 413
+gr-522: 460; 424; 411; 404
+gr-524: 627; 435
 gr-525: 433
-gr-526: 600; 432; 430
-gr-527: 432
+gr-526: 480; 432; 430; 356
+gr-527: 446; 432; 431
 gr-528: 432; 431
-gr-529: 431; 421
-gr-530: 469; 427; 431; 426
-gr-532: 431; 404; 403
+gr-529: 431; 430; 423
+gr-530: 469; 431; 427
+gr-531: 431
+gr-532: 431; 404
 gr-533: 430; 427
 gr-534: 430; 429
 gr-535: 427; 425; 422
 gr-536: 428; 427
 gr-537: 427
-gr-538: 429; 427
+gr-538: 429; 428; 427
 gr-539: 425
 gr-540: 425
 gr-541: 431; 424; 422
-gr-542: 437; 436
+gr-542: 437; 424; 357
 gr-543: 422
 gr-544: 476; 424; 422
-gr-545: 421
-gr-546: 470; 421; 415; 413
-gr-547: 415; 407; 404
+gr-545: 421; 413
+gr-546: 469; 421; 415; 413
+gr-547: 450; 415; 407; 404
 gr-548: 418
 gr-549: 420; 418
 gr-550: 416
 gr-551: 416
 gr-552: 415; 413
-gr-553: 458; 418; 415; 409; 307
+gr-553: 418; 415; 307
 gr-554: 415
-gr-555: 415
+gr-555: 427; 415
 gr-556: 414; 413
 gr-557: 414; 413
 gr-558: 413
 gr-559: 426; 425; 413
 gr-560: 413
-gr-561: 413; 404
+gr-561: 413; 412; 405
+gr-562: 425; 413
 gr-563: 413; 412
 gr-564: 413; 412; 401; 395
-gr-565: 413; 387; 394
-gr-566: 420; 411
+gr-565: 413; 394; 373
+gr-566: 420; 412
 gr-567: 411
-gr-568: 411
+gr-568: 411; 411
 gr-569: 411; 410
-gr-570: 411
+gr-570: 412; 411
 gr-571: 411
 gr-572: 410
 gr-573: 410; 400
 gr-574: 406
 gr-575: 406
-gr-576: 405; 404; 395
+gr-576: 406; 405; 404; 395
 gr-577: 405
 gr-578: 405; 404
 gr-579: 404
-gr-580: 404
+gr-580: 404; 394
 gr-581: 404; 403
-gr-582: 415; 404; 403
-gr-583: 404; 403; 395; 389
+gr-582: 460; 415; 404; 403
+gr-583: 411; 404; 395; 389
 gr-584: 403
 gr-585: 403; 401
-gr-586: 480; 323
+gr-586: 480; 431; 338
 gr-587: 405; 386; 338
 gr-588: 473
-gr-590: 536; 532; 534
-gr-591: 525; 524; 499; 490; 456; 455
+gr-590: 540; 536
+gr-591: 525; 484; 458; 456
 gr-592: 458
-gr-593: 460; 450; 440; 430
+gr-593: 460; 440
 gr-594: 467
-gr-595: 497; 468; 441; 440; 406; 405
-gr-597: 442; 441
+gr-595: 497; 468; 441; 406
+gr-596: 440; 420
+gr-597: 442
+gr-598: 460
 gr-599: 409
-gr-600: 480; 485; 455; 406
+gr-600: 485; 455; 441; 406
 gr-601: 431
 gr-602: 405
 gr-603: 415

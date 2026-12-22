@@ -787,6 +787,49 @@
     "gr-494": ["Overseer"],
     "gr-495": ["Overseer"],
     "gr-496": ["Overseer"],
+    "gr-508": ["Constitution"],
+    "gr-509": ["Alcibiades", "Acharnae", "Oiran", "Aeschines"],
+    "gr-517": ["The_Few", "Acharnae"],
+    "gr-534": ["Gorgias"],
+    "gr-502": ["Overseer"],
+    "gr-514": ["Council", "Tholos_tomb"],
+    "gr-527": ["Fugitive_slaves_in_the_United_States"],
+    "gr-520": ["Council"],
+    "gr-524": ["Battle_of_Dyrrhachium"],
+    "gr-529": ["Palace_of_Nestor"],
+    "gr-562": ["Palace_of_Nestor", "Desert"],
+    "gr-561": ["Cyrus_the_Great"],
+    "gr-532": ["Council"],
+    "gr-535": ["Ring_shout"],
+    "gr-539": ["Palace_of_Nestor"],
+    "gr-540": ["Palace_of_Nestor"],
+    "gr-541": ["Palace_of_Nestor"],
+    "gr-545": ["Palace_of_Nestor"],
+    "gr-546": ["Palace_of_Nestor"],
+    "gr-548": ["Truth", "Orchomenos"],
+    "gr-551": ["Persia"],
+    "gr-555": ["Bird"],
+    "gr-547": ["Castle"],
+    "gr-559": ["Palace_of_Nestor", "Olpe"],
+    "gr-552": ["Battle_of_the_Eurymedon"],
+    "gr-556": ["Battle_of_the_Eurymedon"],
+    "gr-558": ["Menander"],
+    "gr-567": ["Council"],
+    "gr-568": ["Council"],
+    "gr-569": ["Council"],
+    "gr-571": ["Abydos,_Egypt"],
+    "gr-573": ["Hostis", "Phrynichus_(tragic_poet)", "Lycurgus"],
+    "gr-576": ["Pausanias", "Cyrus_the_Great"],
+    "gr-578": ["Pausanias"],
+    "gr-577": ["Menander", "Adeimantus_of_Collytus"],
+    "gr-581": ["Constitution"],
+    "gr-583": ["Phyle"],
+    "gr-584": ["Phyle", "Pausanias"],
+    "gr-585": ["Pausanias", "Forgetting"],
+    "gr-587": ["Truth", "Persia"],
+    "gr-589": ["Cleisthenes_of_Athens"],
+    "gr-592": ["Libation"],
+    "gr-600": ["Archelaus_(general)"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
@@ -947,6 +990,20 @@
     "us-375": ["New_York_City"], "us-376": ["Council", "Republican_Party_(United_States)"], "us-377": ["New_York_City"], "us-378": ["New_York_City"], "us-379": ["Clay"],
     "us-381": ["New_York_City"], "us-387": ["New_York_City"], "us-389": ["Greek_altar"], "us-391": ["Providence"], "us-395": ["New_York_City", "Carthage"],
     "us-396": ["Council"], "us-397": ["Austin", "Houston", "Kos"], "us-398": ["Kos"], "us-399": ["Houston"],
+    "us-402": ["San_Juan"], "us-404": ["Castle"], "us-408": ["Latin"], "us-412": ["Yuan_dynasty"], "us-420": ["Horse", "Council"],
+    "us-423": ["Arthur_Evans", "New_York_City", "Rome", "Utica,_Tunisia", "Troy"], "us-424": ["New_York_City", "Palmyra"],
+    "us-425": ["France", "New_York_City"], "us-427": ["Cell_(biology)", "New_York_City"], "us-428": ["Cambridge", "Cell_(biology)"],
+    "us-430": ["Antioch"], "us-431": ["New_York_City"], "us-432": ["New_York_City", "Pastoralism"],
+    "us-433": ["New_York_City", "Lucretia", "Battle_of_Waterloo"], "us-434": ["New_York_City", "Lucretia"],
+    "us-435": ["United_States_House_of_Representatives"], "us-439": ["Concord"], "us-446": ["New_York_City"], "us-447": ["Salem", "Philipsburg"],
+    "us-448": ["New_York_City"], "us-450": ["Savanna"], "us-455": ["Alexandria", "Cell_(biology)", "Iron"], "us-457": ["White_movement"],
+    "us-461": ["Savanna"], "us-462": ["Austin"], "us-463": ["Savanna"], "us-464": ["Anderson_shelter", "Dover"], "us-465": ["Lydia", "Mirabai"],
+    "us-466": ["Austin"], "us-471": ["European_rabbit", "Saint_Helena"], "us-472": ["United_States_House_of_Representatives"],
+    "us-473": ["Ring_shout"], "us-474": ["Saint_Helena"], "us-475": ["Flint"], "us-476": ["New_York_City"], "us-478": ["Savanna", "York"],
+    "us-479": ["European_rabbit"], "us-480": ["Cupid"], "us-482": ["United_States_House_of_Representatives"], "us-484": ["Lucretia"],
+    "us-485": ["Silver"], "us-486": ["Georgetown,_Guyana", "Israel"], "us-487": ["Saint_Helena"], "us-488": ["European_rabbit"],
+    "us-490": ["Savanna"], "us-494": ["Truth"], "us-498": ["Jerusalem"], "us-499": ["United_States_House_of_Representatives"],
+    "us-500": ["New_York_City", "Iron"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
@@ -972,6 +1029,17 @@
     "cnh-372": ["Phoenix_(mythology)"], "cnh-374": ["Yao"], "cnh-377": ["Mount_Lu"], "cnh-380": ["Wu_wei"], "cnh-381": ["Landed_gentry_in_China"],
     "cnh-382": ["Yuan_dynasty"], "cnh-385": ["Kyrgyzstan"], "cnh-391": ["Academy", "Civil_service_entrance_examination"], "cnh-393": ["Yuan_dynasty"],
     "cnh-397": ["Eastern_Han", "Jingnan_campaign"], "cnh-398": ["Seogyeong"], "cnh-400": ["Namgyeong"],
+    "cnh-402": ["Eastern_Han"], "cnh-406": ["Yuan_dynasty"], "cnh-408": ["Empress_Dowager_Cixi"],
+    "cnh-410": ["Eastern_Han", "Emperor_Taizong_of_Tang"], "cnh-414": ["Eastern_Han"],
+    "cnh-416": ["Namgyeong", "Jin_dynasty_(266–420)", "Emperor_Taizong_of_Tang"],
+    "cnh-422": ["Jingnan_campaign", "Emperor_Taizong_of_Tang"], "cnh-423": ["Seogyeong"], "cnh-425": ["Eastern_Han"],
+    "cnh-442": ["Impressment"], "cnh-456": ["Greek_altar"], "cnh-454": ["Hui_Shi"],
+    "cnh-477": ["Emperor_Wu_of_Song"],
+    "cnh-472": ["Xia_dynasty"],
+    "cnh-497": ["Shakya"],
+    "cnh-484": ["Impressment"], "cnh-486": ["Impressment"], "cnh-490": ["Sangmin", "Tao"],
+    "cnh-427": ["Academy"], "cnh-459": ["Academy"], "cnh-483": ["Overseer"], "cnh-429": ["Kunlun"], "cnh-495": ["Prologue"],
+    "cnh-474": ["Water"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
@@ -50271,9 +50339,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     paint();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => paint());
-    /* the names settle after the first paint (footnote numbers, fonts): repaint whenever the grid's own size changes, not only the box's */
+    /* the names settle after the first paint (footnote numbers, fonts): repaint whenever the grid's own size changes, not only the box's —
+       or a name's, which moves its neighbours inside a grid that keeps its size (2026-12-22: the siblings' lines stood 1–2 px off their names) */
     const grid = stage.querySelector(".fx-grid");
-    if (grid && window.ResizeObserver) { let last = ""; const ro = new ResizeObserver(() => { if (!grid.isConnected) { ro.disconnect(); return; } const r = grid.getBoundingClientRect(), k = r.width.toFixed(1) + "x" + r.height.toFixed(1); if (k !== last) { last = k; paint(); } }); ro.observe(grid); }
+    if (grid && window.ResizeObserver) { let last = ""; const names = [...grid.querySelectorAll(".fx-n")]; const ro = new ResizeObserver(() => { if (!grid.isConnected) { ro.disconnect(); return; } const r = grid.getBoundingClientRect(), k = r.width.toFixed(1) + "x" + r.height.toFixed(1) + names.map((n) => { const q = n.getBoundingClientRect(); return " " + (q.left - r.left).toFixed(1) + "," + q.width.toFixed(1); }).join(""); if (k !== last) { last = k; paint(); } }); ro.observe(grid); names.forEach((n) => ro.observe(n)); }
     return paint;
   }
   function cardOverviewHTML(c) {

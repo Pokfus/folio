@@ -218,7 +218,7 @@ function fetchLabels(cache, names) {
    English Wikipedia sitelink — from Special:EntityData (the SPARQL service answered 429 "1 req / min" on 2026-10-11; this endpoint
    answered). cache.links[Q] = { enwiki, P1366?, P1365?, P460? } (an empty list is left out); a failed item is NOT recorded, so the
    pair stays "could not check" and the next --fetch asks again. Written after every ten, `retrieved` untouched. */
-const UA = "folio-atlas-build/0.1 (https://folio.study) curl";
+const UA = "research-reader/1.0";
 function fetchLinks(cache, qids) {
   cache.links = cache.links || {};
   const want = qids.filter((q) => /^Q\d+$/.test(q) && !(q in cache.links));
