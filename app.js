@@ -689,7 +689,7 @@
     "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council", "Creon"], "gr-319": ["Bird"], "gr-350": ["Aeolians", "Melos", "Republic"],
     "gr-392": ["Artaphernes_(nephew_of_Darius_I)"], "gr-393": ["Artaphernes_(nephew_of_Darius_I)"], "gr-394": ["Artaphernes_(nephew_of_Darius_I)"],
     "gr-395": ["Artaphernes_(nephew_of_Darius_I)"], "gr-400": ["Artaphernes_(nephew_of_Darius_I)"], "gr-454": ["Artaphernes_(nephew_of_Darius_I)"],
-    "gr-436": ["Bronze", "Pausanias"], "gr-484": ["Bird"], "gr-487": ["Republic"], "gr-614": ["Bird"], "gr-617": ["Ionians"], "gr-623": ["Truth"], "gr-626": ["Truth"],
+    "gr-436": ["Bronze", "Pausanias"], "gr-484": ["Bird", "Council"], "gr-487": ["Republic", "Kantharos"], "gr-614": ["Bird"], "gr-617": ["Ionians"], "gr-623": ["Truth"], "gr-626": ["Truth"],
     "gr-746": ["Vizier_(Ancient_Egypt)"], "gr-809": ["Hymn"], "gr-853": ["Dog"],
     "gr-993": ["Republic"], "gr-1000": ["Republic"],
     "gr-114": ["Black-figure_technique"],

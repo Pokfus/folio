@@ -615,16 +615,16 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Egyptian expedition | c. 460 – 454 BCE, or ending 457 BCE in one study | Thucydides 1.104, 109–110; Kahn 2008 (`gr-478`) |
 | Treasury moved to Athens | probably 454 BCE; the first quota list 454/453 BCE | Attic Inscriptions Online, IG I³ 259; Nudell 2023 (`gr-479`) |
 | Peace of Callias | 449 BCE in Diodorus, the 460s BCE in Plutarch; doubted since the 4th century BCE | Diodorus 12.4; Plutarch, *Cimon* 13 (`gr-480`) |
-| Thirty Years' Peace | sworn 446/445 BCE; voted broken at Sparta 432 BCE; ended 431 BCE | Pausanias 5.23 with Jones's note; Thucydides; Lendon 1994 (`gr-481`) |
-| Cleruchies | the first known, at Chalcis, 507 – 506 BCE; the Chersonese 447 BCE; renounced 378/377 BCE; Samos settled 365 BCE | Munn's review; Perrin's note to Plutarch; Attic Inscriptions Online (`gr-482`) |
-| Tribute lists | first stone 454/453 – 440/439 BCE; regional headings from 443/442 BCE; second stone 439/438 – 432/431 BCE | Attic Inscriptions Online, IG I³ 259 and 270 (`gr-483`) |
-| Coinage Decree | the mid-440s BCE (the older view), the 420s BCE, or c. 415 – 414 BCE (now favoured); three rows | Nudell 2023; Figueira's review; Attic Inscriptions Online (`gr-484`) |
-| Revolt of Samos | 440 – 439 BCE, or 441 – 439 BCE; surrender 439 BCE | Perrin's notes; Eddy 1968; Nudell 2023; Attic Inscriptions Online (`gr-485`) |
-| Athenian empire | took shape 454 – 449 BCE; the Chalcis decree 446/445 BCE (or 424/423 BCE); ended 404 BCE | Nudell 2023; Attic Inscriptions Online (`gr-486`) |
-| Piraeus | port begun 493/492 BCE; 372 ship-sheds counted 330/329 BCE; taken by Sulla 86 BCE (the siege 87 – 86 BCE) | Princeton Encyclopedia; Frazer; Di Nicuolo's review (`gr-487`) |
-| Long Walls | begun c. 460 BCE; pulled down 404 BCE; rebuilt 394/393 – 392/391 BCE | Frazer; Matijašić 2026 (`gr-488`) |
-| Hippodamus | Miletus rebuilt from 479 BCE; Thurii founded 443 BCE (inside the 444 – 443 BCE of `gr-440`); Rhodes founded 408 BCE | Princeton Encyclopedia; Coulson (`gr-489`) |
-| Trireme | the first great war fleets 525 BCE | Potter's review of Wallinga (`gr-490`) |
+| Thirty Years' Peace | sworn 446/445 BCE, in winter; voted broken at Sparta 432 BCE; ended 431 BCE | Thucydides 1.115, 2.2; Pausanias 5.23; Kulesza 2022 (`gr-481`) |
+| Cleruchies | the first known at Chalcis, 506 BCE, unless Salamis (c. 508 – 500 BCE) was earlier; renounced 378/377 BCE in the lands of allies; Samos settled c. 365 BCE | Herodotus 5.77; Attic Inscriptions Online; Nudell 2023 (`gr-482`) |
+| Tribute lists | first list 454/453 BCE; grouped by region from 443/442 BCE; the last datable 418/417 BCE; the end dates of the two great slabs differ by a year between editors | Attic Inscriptions Online, IG I³ 259 and 270; Paarmann 2007 (`gr-483`) |
+| Coinage Decree | the 440s BCE, the 420s BCE or c. 414 BCE, disputed | Attic Inscriptions Online, IG I³ 1453; Willocx 2024; Nudell 2023 (`gr-484`) |
+| Revolt of Samos | 440 – 439 BCE, or from 441 BCE; surrender in the ninth month | Thucydides 1.115–117; Nudell 2023 (`gr-485`) |
+| Athenian empire | the turning point often put at 454 – 449 BCE, by others in the 460s BCE; the Chalcis decree 446/445 BCE (or 424/423 BCE); ended 404 BCE | Nudell 2023; Attic Inscriptions Online (`gr-486`) |
+| Piraeus | port begun usually 493/492 BCE; 372 ship-sheds listed 330/329 BCE; sacked by Sulla 86 BCE | Pausanias 1.1; Lovén 2011; Frazer 1898 (`gr-487`) |
+| Long Walls | begun about 460 BCE (462/461 – 458/457 BCE on one study); pulled down 404 BCE; rebuilt 394/393 – 392/391 BCE | Thucydides 1.107–108; Hülden's review of Conwell; Matijašić 2026 (`gr-488`) |
+| Hippodamus | born perhaps about 500 – 480 BCE; active in the middle of the 5th century BCE; his part at Thurii (444/443 BCE) and Rhodes (408 BCE) doubtful | Aristotle, *Politics* 2.8; Sørensen 2018; Kirkpatrick 2015 (`gr-489`) |
+| Trireme | the first great fleets for the war on Egypt, 526 or 525 BCE, on one historian's view | Potter's review of Wallinga; Luraghi 2019 (`gr-490`) |
 | Trierarchy | law on handing over gear 410 – 404 BCE; joint trierarchs by 405 BCE; Periander's law 357 BCE; Demosthenes' law 340 BCE | Attic Inscriptions Online; Cecchet 2023 (`gr-491`) |
 | Liturgies | the Anagyrous choregic base after c. 440 BCE; Lysias' speaker's choruses 411/410 BCE | Attic Inscriptions Online, IG I³ 969; Lysias 21 (`gr-492`) |
 | Navy and the thetes | no line: an idea | (`gr-493`) |
@@ -1862,6 +1862,18 @@ gr-477: 457; 458; 446
 gr-478: 460; 454; 457
 gr-479: 454; 453
 gr-480: 449
+gr-481: 446; 445; 431
+gr-482: 506; 378; 377; 365
+gr-483: 454; 453; 418; 417
+gr-484: 414
+gr-485: 440; 439; 441
+gr-486: 478; 477; 454; 449; 404
+gr-487: 493; 492; 330; 329
+gr-488: 460; 404; 394; 393; 392; 391
+gr-489: 500; 480
+gr-490: 526; 525
+gr-491: 407; 358; 357; 340
+gr-492: 411; 410
 gr-501: 437; 432; 1645; 1909; 1917
 gr-502: 421; 425; 409; 406
 gr-503: 409; 1804; 1979
