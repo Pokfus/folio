@@ -680,18 +680,20 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Battle of Pylos | 425 BCE; Pylos held by Athens until the winter of 409/408 BCE | Thucydides 4.2–23; Kulesza 2022, 243 (`gr-539`) |
 | capture of the Spartans on Sphacteria | 425 BCE; prisoners held until the peace of 421 BCE | Thucydides 4.8, 4.26–41, 5.18; Kulesza 2022, 234 (`gr-540`) |
 | career of Brasidas | birth unknown; saved Methone 431 BCE; marched north and took Amphipolis 424 BCE; killed 422 BCE | Thucydides 2.25, 4.78–108, 5.10; Kulesza 2022, 168, 225 (`gr-541`) |
-| Amphipolis; Eion | the Nine Ways disaster 465 BCE; Amphipolis founded 437/436 BCE (437 BCE in the Princeton Encyclopedia, 438/437 BCE on Odysseus); taken by Brasidas 424 BCE; by Philip II 357 BCE; Eion taken by Cimon 476/475 BCE (`gr-456`), held by Thucydides 424 BCE, Cleon's base 422 BCE | Lendering, Livius; Princeton Encyclopedia; Thucydides (`gr-542`, `gr-544`) |
 | Amphipolis | Drabescus 465/464 BCE; founded 437/436 BCE; lost to Brasidas late 424 BCE; taken by Philip II 357/356 BCE | Thucydides 1.100, 4.102–108; Unz 1986; Lang 1967; Psoma 2014 (`gr-542`) |
 | Battle of Amphipolis | 422 BCE, at the end of summer | Thucydides 5.6–12; Kulesza 2022, 233 (`gr-543`) |
-| Peace of Nicias | sworn in the spring of 421 BCE, for 50 years | Thucydides 5.18–20; Kulesza 2022 (`gr-545`) |
-| Nicias | born about 470 BCE (prose only); took Minoa 427 BCE; Kythera 424 BCE; in Sicily 415 – 413 BCE; the eclipse 27 August 413 BCE; put to death 413 BCE | Lendering, Livius; Foster's review of Geske; Thucydides 7.50, 7.86 (`gr-546`) |
-| Alcibiades | born about 450 BCE (prose only); the Argive alliance 420 BCE; Olympia 416 BCE; recalled 415 BCE; back with the fleet 411 BCE; home 407 BCE; Notium 406 BCE; killed 404 BCE | Lendering, Livius; Plutarch; Thucydides (`gr-547`) |
-| Battle of Mantinea | 418 BCE | Thucydides 5.64–74 (`gr-548`) |
-| Argive alliance | sworn 420 BCE, for 100 years; Argos withdrew in the winter of 418/417 BCE | Thucydides 5.47; Attic Inscriptions Online, IG I³ 83 (`gr-549`) |
-| Melos | the dialogue and the siege 416 BCE; surrender in the winter of 416/415 BCE; the Melians restored 405 BCE | Thucydides 5.84–116; Attic Inscriptions Online, OR 170; Xenophon (`gr-550`, `gr-551`) |
+| Eion taken by Cimon | 476/475 BCE, usual dating (a low date of 470/469 has few followers) | Scholion to Aeschines 2.31; Mari 2014, 78 n. 75; Zaccarini 2015, 175 n. 2 (`gr-544`) |
+| Peace of Nicias | sworn in the spring of 421 BCE, for 50 years; Attica invaded again in the spring of 413 BCE | Thucydides 5.18–20, 7.19; Kulesza 2022, 233–237 (`gr-545`) |
+| Nicias | born before 469 BCE, year unknown (older than Socrates in Plato, Laches 186c); general by 427 BCE; put to death at Syracuse in 413 BCE | Huxley 1969, 235; Thucydides 3.51, 7.86 (`gr-546`) |
+| Alcibiades | born about 450 BCE (a modern estimate; 451/450 on the Suda On Line, 454 in a review of Stuttard); the Argive alliance 420 BCE; Olympia 416 BCE; recalled 415 BCE; general of the fleet at Samos 411 BCE; home 407 BCE (408 BCE on another view); Notium 406 BCE; killed 404 or 403 BCE | Thucydides; Plutarch; Coppola 2023; Suda On Line alpha 1280; Morison’s review of Rhodes (`gr-547`) |
+| Battle of Mantinea (first) | 418 BCE, in late summer; no exact day | Thucydides 5.75–76 (the Carneia fell then; summer ended after it); Woodhouse 1918, 51 (`gr-548`) |
+| Argive alliance (Athens, Argos, Mantinea, Elis) | sworn in 420 BCE for 100 years; broken up in the winter of 418/417 BCE | Thucydides 5.47, 5.76–81; IG I³ 83 (`gr-549`) |
+| Melian Dialogue | set in 416 BCE; written by Thucydides, in exile from 424 BCE for 20 years; its date of composition unknown | Thucydides 5.26, 5.84–113; James 2024 (`gr-550`) |
+| Melos | raided by Nicias 426 BCE; assessed for tribute 425/424 BCE; the dialogue and the siege 416 BCE; surrender in the winter of 416/415 BCE; the Melians restored 405 BCE | Thucydides 3.91, 5.84–116; Attic Inscriptions Online, IG I³ 71 and OR 170; Xenophon (`gr-551`) |
 | Sicilian Expedition | sailed 415 BCE; destroyed 413 BCE | Thucydides 6–7; Lendering, Livius (`gr-552`) |
 | Egesta | the treaty with Athens 418/417 BCE (now favoured) or 458 BCE; the appeal 415 BCE; Carthage's invasion 409 BCE; sacked by Agathocles 307 BCE | Attic Inscriptions Online, IG I³ 11; Figueira's review; Princeton Encyclopedia (`gr-553`) |
-| Herms; Salaminia | the herms mutilated in the spring of 415 BCE; the Salaminia sent to Sicily 415 BCE; Andocides' defence about 400/399 BCE | Thucydides 6.27–61; Andocides 1 (`gr-554`, `gr-555`) |
+| Herms | mutilated in a single night in the spring or early summer of 415 BCE, the exact night disputed (full moon in Andocides 1.38, no moon in Plutarch, Alcibiades 20); Andocides’ defence about 400/399 BCE | Thucydides 6.27–61; Andocides 1; Swan’s review of Hamel (`gr-554`) |
+| Salaminia | with the Paralus off Ionia and at Corcyra 427 BCE; sent to Sicily 415 BCE; later replaced by the ship of Ammon (named in the Constitution of the Athenians 61.7); Antigonis and Demetrias added at the end of the 4th century BCE | Thucydides 3.33, 3.77, 6.53–61; Suda On Line sigma 47 and pi 390 (`gr-555`) |
 | Siege of Syracuse | 414 – 413 BCE; the night attack on Epipolae 413 BCE; Dionysius' walls 402 – 397 BCE | Thucydides 6–7; Diodorus 13; Princeton Encyclopedia (`gr-556`) |
 | Gylippus | in Sicily 414 – 413 BCE; his theft of Lysander's silver after Aegospotami (no year: 405/404 BCE in Diodorus, after the fall of Athens in Plutarch) | Thucydides 6–7; Kulesza 2022; Diodorus 13.106 (`gr-557`) |
 | Battle of the Great Harbour | 413 BCE | Thucydides 7.59–71; Diodorus 13 (`gr-558`) |
@@ -1928,9 +1930,9 @@ gr-541: 431; 424; 422
 gr-542: 437; 424; 357
 gr-543: 422
 gr-544: 476; 424; 422
-gr-545: 421
-gr-546: 470; 421; 415; 413
-gr-547: 415; 407; 404
+gr-545: 421; 413
+gr-546: 469; 421; 415; 413
+gr-547: 450; 415; 407; 404
 gr-548: 418
 gr-549: 420; 418
 gr-550: 416
@@ -1938,7 +1940,7 @@ gr-551: 416
 gr-552: 415; 413
 gr-553: 458; 418; 415; 409; 307
 gr-554: 415
-gr-555: 415
+gr-555: 427; 415
 gr-556: 414; 413
 gr-557: 414; 413
 gr-558: 413

@@ -22251,16 +22251,11 @@
   },
   "gr-548": {
    "answer": "Battle of Mantinea",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Battle of Mantinea",
-   "suggestions": [
-    "Battle of Mantinea (418 BC)",
-    "Battle of Mantinea (362 BC)",
-    "Battle of Mantinea (207 BC)"
-   ]
+   "title": "Battle of Mantinea (418 BC)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Mantinea_(418_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-549": {
    "answer": "Argive alliance",

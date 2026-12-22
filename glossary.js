@@ -18053,7 +18053,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Amphipolis": "422 BCE",
 "Peace_of_Nicias": "421 BCE",
 "Nicias": "d. 413 BCE",
-"Alcibiades": "c. 450 – 404 BCE",
+"Alcibiades": "c. 450 – 404 or 403 BCE",
 "Battle_of_Mantinea": "418 BCE",
 "Argive_alliance": "420 BCE",
 "Melian_Dialogue": "416 BCE",
