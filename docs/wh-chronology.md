@@ -255,7 +255,7 @@ Filled batch by batch, from the source each row names.
 | steppe ancestry: in Central Asia / in South Asia | c. 2100 – 1700 / c. 2000 – 1500 BCE | Narasimhan et al. 2019 (`wh-239`) |
 | Iron in the Ganges valley: first named in texts / smelted at Raipura | c. 1200 / perhaps from c. 1700 BCE (a few radiocarbon samples, one site) | Witzel; Tripathi 2014 (`wh-240`) |
 | Vedic period | c. 1500 – 500 BCE (every date an estimate from the texts); oldest Upanishads c. 700 – 500 BCE | Macdonell; Black (`wh-240`) |
-| Rigveda composed | c. 1500 – 1000 BCE (a 1900 estimate); the middle books c. 1200 BCE (a modern study) | Macdonell 1900; Kolipakam et al. (`wh-241`) |
+| Rigveda composed | c. 1500 – 1000 BCE; one view allows c. 1900 – 1200 BCE (Macdonell in 1900 put the hymns at 1300 – 1000 BCE) | Aufderheide 2020; Witzel 1997 (`wh-241`) |
 | Old Indo-Aryan / Panini's grammar | c. 1750 – 250 BCE / c. 400 BCE | Kolipakam et al.; Deshpande (`wh-242`) |
 | Erlitou culture / the site at its height / found | c. 1800 – 1530 BCE (older accounts c. 1900 – 1500) / c. 1750 – 1530 BCE / 1959 | Xie et al. 2020 (`wh-243`) |
 | Xia dynasty, three reckonings | 2205 – 1767 BCE (later imperial annals) / from 1989 BCE (Bamboo Annals) / c. 2070 – 1600 BCE (chronology project) | Chavannes; Chen (`wh-244`) |
