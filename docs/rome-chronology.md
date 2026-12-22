@@ -571,10 +571,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the War of Mutina / Forum Gallorum / Mutina / Octavian consul | 44 – 43 BCE / 14 April 43 BCE / 21 April 43 BCE / 19 August 43 BCE (not 22 September) | `rm-373` |
 | the Second Triumvirate: the lex Titia / renewed / Lepidus removed / ended | 27 November 43 BCE / 37 BCE / 36 BCE / 33 – 32 BCE (moderns differ) | `rm-374`, `rm-375` |
 | the death of Cicero | 7 December 43 BCE (Tacitus, citing Tiro) | `rm-376` |
-| the Battle of Philippi | October – November 42 BCE (Holmes: about 23 October and 16 November; the Cambridge Ancient History: the second on 23 October) | `rm-377` |
-| the Perusine War / the surrender | 41 – 40 BCE / 40 BCE | `rm-378` |
-| the Pact of Brundisium | 40 BCE (September in Syme, early October in the Cambridge Ancient History) | `rm-379` |
-| Sextus Pompey: fleet command / the Misenum pact / died | 43 BCE / 39 BCE / 35 BCE | `rm-380` |
+| the Battle of Philippi | October 42 BCE (the second battle on 23 October in the Cambridge Ancient History and later work, from an inscribed calendar; the first about three weeks earlier; Holmes's 23 October and 16 November are superseded) | `rm-377` |
+| the Perusine War / the surrender | 41 – 40 BCE / about the end of February 40 BCE | `rm-378` |
+| the Pact of Brundisium | autumn 40 BCE (end of September or beginning of October in Holmes, the first days of October in the Cambridge Ancient History) | `rm-379` |
+| Sextus Pompey: born / fleet command / the Misenum pact / Naulochus / died | c. 76 – 67 BCE (disputed) / 43 BCE / 39 BCE / 36 BCE / 35 BCE (Miletus in Appian; captured at Midaeum in Dio) | `rm-380` |
 | the Battle of Naulochus | 3 September 36 BCE (the Fasti Amiternini) | `rm-381` |
 | Agrippa: born / aedile / married Julia / died | c. 64 – 63 BCE / 33 BCE / 21 BCE / 12 BCE | `rm-382` |
 | Mark Antony: born / consul / triumvir / Actium / died | 83 BCE / 44 BCE / 43 BCE / 2 September 31 BCE / 1 August 30 BCE | `rm-383` |
