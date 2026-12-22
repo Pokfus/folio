@@ -22108,7 +22108,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Zhao_Gao": "d. 207 BCE",
 "Zhou_Yu": "d. 210 CE",
 "Ziying": "d. 206 BCE",
-"Battle_of_Sepeia": "494 BCE",
+"Battle_of_Sepeia": "Fought c. 494 BCE",
 "Peisistratus": "c. 600 – 527 BCE",
 "National_Archaeological_Museum,_Athens": "founded 1829",
 "Neues_Museum": "founded 1855",
@@ -24384,7 +24384,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Chilon_of_Sparta": "Ephor c. 556/555 BCE",
 "Cleomenes_I": "Reigned c. 520 – 489 BCE",
 "Demaratus": "Reigned c. 515 – 491 BCE",
-"Socles": "Spoke at Sparta c. 504 BCE"
+"Socles": "Spoke at Sparta c. 504 BCE",
+"Battle_of_the_Champions": "Fought c. 546 BCE<br>Rematch sought 420 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

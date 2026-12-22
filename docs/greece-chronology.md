@@ -366,9 +366,11 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Demaratus | reigned c. 515 – 491 BCE; Eleusis 506 BCE; with Xerxes 480 BCE; descendants ruling Teuthrania and Halisarna 399 BCE | Kulesza 2022, 178–83; Schmitt 1994; Xenophon, Hellenica 3.1.6 (`gr-268`) |
 | Croesus's gift to Sparta (Thornax) | undated; before the fall of Sardis, 547 or 546 BCE | Thonemann 2016, 152 n. 1; Herodotus 1.69 (`gr-269`) |
 | Socles' speech | c. 504 BCE, the first recorded meeting of the Peloponnesian League | Kulesza 2022, 181; Buxton 2012, 560–61 (`gr-270`) |
-| Battle of the Fetters | c. 575 – 560 BCE (the reigns of Leon and Agasicles, in which Herodotus sets it) | Kulesza 2022 (`gr-271`) |
-| Battle of the Champions | c. 546 BCE (Herodotus's tie to Croesus's appeal); the replay clause 420 BCE | Bershadsky 2012; Thucydides 5.41, Franchi 2025 (`gr-272`). Kulesza gives 545 BCE, not used |
-| Battle of Sepeia | usually 494 BCE; c. 520 BCE by Pausanias's placing at the start of Cleomenes' reign | Kulesza 2022, Kierstead's review; Franchi 2025 (`gr-273`), confirming the Archaic Argos row above |
+| Battle of the Fetters | within c. 575 – 560 BCE (the reigns of Leon and Agasicles, in which Herodotus sets the losing war, not the battle by itself); treaty with Tegea mid-6th century BCE; Pausanias puts a campaign under Charillus | Kulesza 2022, 173; Fragkaki 2016, 286–87; Pausanias 3.7 (`gr-271`) |
+| Battle of the Champions | c. 546 BCE (Herodotus's tie to Croesus's appeal, called flimsy by one study); Argos asks to fight again 420 BCE, in a draft treaty that was not carried out | Bershadsky 2012, 49–51, 53, 58; Fornis and Domínguez 2014, 83–85; Thucydides 5.41 (`gr-272`) |
+| Battle of Sepeia | c. 494 BCE, from the oracle shared with Miletus; Pausanias at the start of Cleomenes's reign (c. 520 BCE) | Kulesza 2022, 181; Petracca 2016, 13–15; Pausanias 3.4; Lendering (`gr-273`) |
+| Spartan burial custom | plain “in war” stones mid-5th to 1st century BCE; a cemetery outside the settlement from the Archaic to the Hellenistic period | Pavlides 2011, 91; Christesen 2018 (`gr-274`) |
+| Spartan divination | Plataea 479 BCE; Leuctra and Caryae turned back 419 BCE | Flower 2008; Kulesza 2022, 81; Thucydides 5.54–55 (`gr-275`) |
 
 ## Athens to the fall of the tyrants (confirmed by B30–B32, `gr-276` – `gr-300`)
 
@@ -1577,8 +1579,9 @@ gr-268: 515; 491; 506; 480
 gr-269: 547; 546
 gr-270: 504
 gr-271: 575; 560
-gr-272: 546
-gr-273: 494; 520
+gr-272: 546; 420
+gr-273: 494
+gr-275: 479; 419
 gr-276: 480; 479
 gr-277: 508
 gr-278: 451
