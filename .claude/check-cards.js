@@ -525,6 +525,9 @@ const SAME_LANGUAGE_OK = new Map([
      Monnier (2020) is the card's one French source. Dec 2026, the Egypt refinement's B11. */
   /* Not French at all: Netz (1998) and Brentjes (2006) are English articles in the Revue d'histoire des mathématiques,
      whose French title the language test reads. Dec 2026, the Greece difficulty-1 rework. */
+  /* Barnes (2020) is an English article in ReVista, Harvard's review, whose Spanish title the language test reads;
+     Mendizábal García (2018) is the card's one Spanish source. Dec 2026, the World History audit. */
+  ["wh-425|Spanish|2", "ReVista: Barnes 2020 (English) and Mendizábal García 2018 (the one Spanish source)"],
   ["gr-817|French|2", "Revue d'histoire des mathématiques: Netz 1998 and Brentjes 2006, two English articles"],
   ["eg-101|French|2", "ENiM: Monnier and Puchkov 2016 (English, \"revue\" in the URL) and Monnier 2020 (the one French source)"],
   ["eg-102|French|2", "ENiM: Monnier and Puchkov 2016 (English, \"revue\" in the URL) and Monnier 2020 (the one French source)"],
