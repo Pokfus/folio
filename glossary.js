@@ -17514,7 +17514,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Long_Walls": "c. 460 – 404 BCE; rebuilt 394/393 – 392/391 BCE",
 "Hippodamus_of_Miletus": "5th century BCE",
 "Parthenon": "447 – 432 BCE",
-"Athena_Parthenos": "438 BCE",
+"Athena_Parthenos": "438/437 BCE",
 "Cell_theory": "stated by 1840",
 "Micrographia": "1665",
 "Constitution_of_the_Athenians": "c. 328 – 325 BCE",
@@ -24461,7 +24461,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Papyrus_Harris_I": "c. 1153 BCE",
 "Temple_of_Beit_el-Wali": "c. 1279–1213 BCE",
 "Turin_Papyrus_Map": "c. 1150 BCE",
-"Athenian_democracy": "508/507 – 322 BCE"
+"Athenian_democracy": "508/507 – 322 BCE",
+"Phidias": "5th century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

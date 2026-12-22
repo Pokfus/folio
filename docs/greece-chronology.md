@@ -625,15 +625,15 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Long Walls | begun about 460 BCE (462/461 – 458/457 BCE on one study); pulled down 404 BCE; rebuilt 394/393 – 392/391 BCE | Thucydides 1.107–108; Hülden's review of Conwell; Matijašić 2026 (`gr-488`) |
 | Hippodamus | born perhaps about 500 – 480 BCE; active in the middle of the 5th century BCE; his part at Thurii (444/443 BCE) and Rhodes (408 BCE) doubtful | Aristotle, *Politics* 2.8; Sørensen 2018; Kirkpatrick 2015 (`gr-489`) |
 | Trireme | the first great fleets for the war on Egypt, 526 or 525 BCE, on one historian's view | Potter's review of Wallinga; Luraghi 2019 (`gr-490`) |
-| Trierarchy | law on handing over gear 410 – 404 BCE; joint trierarchs by 405 BCE; Periander's law 357 BCE; Demosthenes' law 340 BCE | Attic Inscriptions Online; Cecchet 2023 (`gr-491`) |
-| Liturgies | the Anagyrous choregic base after c. 440 BCE; Lysias' speaker's choruses 411/410 BCE | Attic Inscriptions Online, IG I³ 969; Lysias 21 (`gr-492`) |
+| Trierarchy | law on handing over gear 410 – 404 BCE; two men to a ship from c. 407 BCE; Periander's law 358/357 or 357 BCE; Demosthenes' law 340 BCE | Attic Inscriptions Online, IG I³ 236a; Gabrielsen 2026; Cecchet 2023 (`gr-491`) |
+| Liturgies | the Anagyrous choregic base after c. 440 BCE; Lysias' speaker's choruses 411/410 BCE; 97 or 118 festival liturgies a year in the 350s BCE | Attic Inscriptions Online, IG I³ 969; Lysias 21; Pritchard 2016 (`gr-492`) |
 | Navy and the thetes | no line: an idea | (`gr-493`) |
 | Periclean building programme; Parthenon | accounts from c. 450 BCE; the Parthenon 447 – 438 BCE, its gables finished 432 BCE; the Propylaea 437 – 432 BCE; the Parthenon blown up 1687 CE, Elgin's removals from 1801 CE, restored 1896 – 1902 and 1923 – 1933 CE | Attic Inscriptions Online; Acropolis Museum; YSMA; St Clair 2022 (`gr-494`, `gr-495`) |
-| Phidias | overseer of the works from 447 BCE; to Olympia 438 BCE; the Zeus set up 430 BCE; no birth or death year | Acropolis Museum; Bauer 2024; Princeton Encyclopedia (`gr-496`) |
-| Athena Parthenos | installed 438/437 BCE | Attic Inscriptions Online, IG I³ 460 (`gr-497`) |
-| Parthenon frieze | set in place 443 – 438 BCE; Elgin's removal 1802; the west end taken indoors 1993 | YSMA (`gr-498`) |
-| Parthenon metopes | carved 445 – 440 BCE; bombarded 1687; the east side taken down 1987 – 1989 | Acropolis Museum (`gr-499`) |
-| Ictinus and Callicrates | the Parthenon built 447 – 438 BCE (its gables finished 432 BCE, `gr-495`); the Nike decree c. 450 BCE or c. 438 BCE | YSMA; Attic Inscriptions Online (`gr-500`) |
+| Phidias | active probably from the 460s BCE; the Parthenos set up 438/437 BCE; the Zeus probably after 438 BCE; no birth or death year is recorded, and his end is told in two ways | Philochorus, fragment 121; Plutarch, *Pericles* 31; Vasić 1968; Holloway (`gr-496`) |
+| Athena Parthenos | set up 438/437 BCE | Philochorus, fragment 121; Attic Inscriptions Online, IG I³ 458 and 460 (`gr-497`) |
+| Parthenon frieze | set in place c. 443 – 438 BCE; Elgin's removal 1802; 14 blocks of the west end taken indoors 1993 | YSMA (`gr-498`) |
+| Parthenon metopes | carved between 447 and 438 BCE, the only limits the evidence gives; some destroyed 1687 CE | Perseus; YSMA; Anderson 2017 (`gr-499`, `gr-347`) |
+| Ictinus and Callicrates | the Parthenon built 447 – 438 BCE, its sculptures finished 432 BCE; the Nike decree c. 450 or c. 438 BCE | Plutarch, *Pericles* 13; YSMA; Attic Inscriptions Online (`gr-500`) |
 | Propylaea | built 437 – 432 BCE; an older gateway in place by 485 BCE; blown up 1645 CE; restored 1909 – 1917 CE | YSMA; Travlos, Princeton Encyclopedia (`gr-501`) |
 | Erechtheion | begun 421 BCE (425/424 BCE on Shear's dating); work resumed 409/408 BCE; finished 406 BCE, accounts to 405/404 BCE; restored 1902 – 1909 CE | YSMA; Acropolis Museum; Attic Inscriptions Online, IG I³ 474; Closterman's review (`gr-502`) |
 | Caryatids | in place by 409/408 BCE (the survey's "maidens"); one taken by Elgin 1804 CE; the rest indoors 1979 CE, in the new museum 2009 CE | Attic Inscriptions Online, IG I³ 474; Acropolis Museum (`gr-503`) |
@@ -1874,6 +1874,11 @@ gr-489: 500; 480
 gr-490: 526; 525
 gr-491: 407; 358; 357; 340
 gr-492: 411; 410
+gr-496: 438; 437
+gr-497: 438; 437
+gr-498: 443; 438; 1802
+gr-499: 447; 438; 1687
+gr-500: 450; 438; 447; 432
 gr-501: 437; 432; 1645; 1909; 1917
 gr-502: 421; 425; 409; 406
 gr-503: 409; 1804; 1979
