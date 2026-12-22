@@ -68,10 +68,10 @@ const byId = (id) => cards.find((c) => c.id === id);
 const amistad = byId("us-500");
 if (amistad) {
   const r = dateLineCites(amistad.answerDate, amistad.abstract, amistad.sources);
-  ok(r[1] && r[1].how === "year" && r[1].nums.join() === "1,2,6", "us-500 'Ship seized, August 1839' cites the sentence that says it", JSON.stringify(r[1] && r[1].nums));
-  ok(r[2] && r[2].nums.indexOf(3) >= 0, "us-500 'Decided, 9 March 1841' cites the decision", JSON.stringify(r[2] && r[2].nums));
+  ok(r[1] && r[1].how === "year" && r[1].nums.join() === "1,3", "us-500 'Revolt at sea, early July 1839' cites the sentence that says it", JSON.stringify(r[1] && r[1].nums));
+  ok(r[2] && r[2].nums.join() === "1,2", "us-500 'Decided, 9 March 1841' cites the decision", JSON.stringify(r[2] && r[2].nums));
   const html = dateLineCitedHTML(amistad);
-  ok((html.match(/<sup class="fn"/g) || []).length >= 3 && /<span class="dt-v">August 1839<sup class="fn" data-fn="1"><\/sup>/.test(html),
+  ok((html.match(/<sup class="fn"/g) || []).length >= 3 && /<span class="dt-v">Early July 1839<sup class="fn" data-fn="1"><\/sup>/.test(html),
     "us-500's rendered date line closes each value with its markers");
 }
 const kazarma = byId("gr-100");

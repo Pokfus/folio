@@ -1316,7 +1316,8 @@
   "Dickens": "ACTOR: participant or witness, not scholar"
  },
  "us-431": {
-  "Grimké": "PRE1800: born 1800 or earlier"
+  "Grimké": "PRE1800: born 1800 or earlier",
+  "Jacobs": "ACTOR: traveller, writer or participant"
  },
  "us-432": {
   "Grimké": "PRE1800: born 1800 or earlier"
@@ -1350,7 +1351,8 @@
   "Jacobs": "ORIGINATOR: coined, wrote or devised the answer term"
  },
  "us-476": {
-  "Kemble": "ACTOR: participant or witness, not scholar"
+  "Kemble": "ACTOR: participant or witness, not scholar",
+  "Jacobs": "ACTOR: traveller, writer or participant"
  },
  "us-478": {
   "Kemble": "ACTOR: participant or witness, not scholar"
@@ -2220,5 +2222,45 @@
  "us-391": {
   "O'Sullivan": "ORIGINATOR: John L. O'Sullivan, the editor credited with coining the phrase (1845)",
   "O’Sullivan": "ORIGINATOR: John L. O’Sullivan, the editor credited with coining the phrase (1845)"
+ },
+ "us-441": {
+  "Jacobs": "ACTOR: traveller, writer or participant"
+ },
+ "us-445": {
+  "Jacobs": "ACTOR: traveller, writer or participant"
+ },
+ "us-444": {
+  "Keckley": "ACTOR: traveller, writer or participant"
+ },
+ "us-450": {
+  "Northup": "ACTOR: traveller, writer or participant"
+ },
+ "us-451": {
+  "Northup": "ACTOR: traveller, writer or participant",
+  "Olmsted": "ACTOR: traveller, writer or participant"
+ },
+ "us-452": {
+  "Christy": "ACTOR: traveller, writer or participant"
+ },
+ "us-489": {
+  "Lane": "ACTOR: traveller, writer or participant"
+ },
+ "us-456": {
+  "Pennington": "ACTOR: traveller, writer or participant"
+ },
+ "us-458": {
+  "Sumner": "ACTOR: traveller, writer or participant"
+ },
+ "us-463": {
+  "Campbell": "ACTOR: traveller, writer or participant"
+ },
+ "us-481": {
+  "Kemble": "ACTOR: traveller, writer or participant"
+ },
+ "us-482": {
+  "Northup": "ACTOR: traveller, writer or participant"
+ },
+ "us-484": {
+  "Randolph": "ACTOR: traveller, writer or participant"
  }
 }
