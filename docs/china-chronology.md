@@ -384,25 +384,26 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 
 Filled batch by batch from `cnh-101` (B11 on). **The protected lines** of the second hundred's individuals
 (`cnh-102`, `113`–`115`, `132`, `133`, `135`–`137`, `147`–`149`, `151`, `159`, `166`–`168`, `174`, `182`, `186`, `189`,
-`192`, `195`) are pinned below to their lines as they stood on main on 2026-11-12, and are not rows of this table.
+`192`, `195`) are pinned below and are not rows of this table. *(Dec 2026: the protection is void for `cnh-101`–`200`:
+the full audit rewrote every data section to four checked rows, and the pins below follow it; `docs/full-audits/cnh-101-200.md`.)*
 
 | event | the collection says | source |
 |---|---|---|
 | Shang royal women attested (Wu Ding to the conquest) | c. 1250 – 1046 BCE | Lee 2002 (`cnh-101`) |
-| the fall of the Shang: the Project / Nivison / Liu Xin | 1046 BCE / 1040 BCE / 1122 BCE | `cnh-103` |
-| Muye: the Project / one reading of the Li gui / traditional | 1046 BCE / 1044 BCE / 1122 BCE | Lee 2002 (`cnh-104`) |
-| the Zhou account composed (the Western Zhou chapters) | c. 1046 – 771 BCE | Schaberg; Lee (`cnh-105`) |
-| the Shang in later memory: the Shiji / the bones identified | c. 100 BCE / 1899 | `cnh-106` |
+| the fall of the Shang: usual / also used / Liu Xin / the spread of at least 44 proposals | 1046 BCE / 1045 BCE / 1122 BCE / 1130 – 1018 BCE | Liu et al. 2021 (`cnh-103`, `cnh-065`) |
+| Muye: usual / one 2023 study (1046 a first march, 1044 the battle) / traditional | 1046 BCE / 1044 BCE / 1122 BCE | Liu et al. 2021; Zhang 2023 (`cnh-104`) |
+| the Zhou account composed (the Western Zhou chapters) | c. 1046 – 771 BCE | `cnh-105` (some chapters are dated later) |
+| the Shang in later memory: the fall / the Shiji / the bones recognised as writing | 1046 BCE / c. 100 BCE / 1899 | `cnh-106` |
 | the oracle-bone archives inscribed | c. 1250 – 1046 BCE | `cnh-107` |
-| Shang chronology: conventional / Liu Xin's end / the eclipses | c. 1600 – 1046 BCE / 1122 BCE / 1201 – 1181 BCE | Pankenier (`cnh-108`) |
-| first chariots beyond the Urals / wheat in central China / the chariot in China | c. 2000 – 1800 BCE / c. 1500 BCE / c. 1200 BCE | `cnh-109` |
-| the first securely dated year | 841 BCE | `cnh-110` |
+| Shang chronology: traditional / usual today / the lunar eclipses / the yearly record begins | 1766 – 1122 BCE / c. 1600 – 1046 BCE / often placed around 1200 BCE (one study: 1322 – 1278) / 841 BCE | Liu et al. 2021; Fracasso 2013; Pang et al. 1998 (`cnh-108`, `cnh-093`) |
+| steppe chariots east of the Urals / wheat in central China / the chariot at Anyang | c. 2000 – 1800 BCE / by the late 2nd millennium BCE / by c. 1200 BCE | `cnh-109` |
+| the yearly record of Chinese history begins | 841 BCE | `cnh-110` |
 | the Zhou dynasty / Western / Eastern | c. 1046 – 256 BCE / c. 1046 – 771 BCE / 770 – 256 BCE | `cnh-111` |
-| the Western Zhou / the first dated year / the capital lost | c. 1046 – 771 BCE / 841 BCE / 771 BCE | `cnh-112` |
-| the Three Guards rise | c. 1042 BCE (no end year in any source read) | `cnh-116` |
-| the Mandate attested / recast under the Western Han | c. 1046 – 771 BCE / 206 BCE – 8 CE | `cnh-117` |
-| the Shuowen's definition of tian / presented | 100 CE / 121 CE | Legge (`cnh-118`) |
-| fengjian practised | c. 1046 – 771 BCE | `cnh-119` |
+| the Western Zhou / the yearly record begins / the capital lost | c. 1046 – 771 BCE / 841 BCE / 771 BCE | `cnh-112` |
+| King Wen leads the Zhou / King Wu reigns / the Duke of Zhou's regency | c. 1099 – 1050 BCE / c. 1049 – 1043 BCE / c. 1042 – 1036 BCE (modern estimates; no birth year in any source read) | Major and Cook 2017 (`cnh-113`–`115`) |
+| the Three Guards rise | c. 1042 BCE (no end year in any source read; the *Hanshu*'s three overseers include Wugeng) | `cnh-116` |
+| the Mandate attested / the last dynasty to claim it falls | from c. 1046 BCE / 1911 | `cnh-117` |
+| fengjian practised / replaced by commanderies everywhere | from c. 1046 BCE / 221 BCE | `cnh-119` |
 | the eastern colonies under the kings / as rival states | c. 1046 – 771 BCE / 770 – 221 BCE | `cnh-120` |
 | Chengzhou founded (one reckoning) / the court moves east | c. 1036 BCE / 770 BCE | `cnh-121` |
 | Western Zhou royal ritual / bronze inscriptions cast / zongfa practised | c. 1046 – 771 BCE | `cnh-122`, `cnh-123`, `cnh-125` |
@@ -1250,10 +1251,10 @@ cnh-097: 3300; 2000
 cnh-098: 1250; 1046
 cnh-099: 1250; 1046
 cnh-100: 1250; 1046
-cnh-102: 1105; 1075; 1046
-cnh-113: 1112; 1100; 1050
-cnh-114: 1097; 1046; 1043
-cnh-115: 1042; 1035
+cnh-102: 1046
+cnh-113: 1099; 1050
+cnh-114: 1049; 1043; 1046
+cnh-115: 1042; 1036
 cnh-132: 992; 976; 922
 cnh-133: 877; 841; 828
 cnh-135: 827; 782
@@ -1450,21 +1451,21 @@ cnh-991: 403; 387
 cnh-993: 31; 38
 cnh-1000: 1930; 1971; 2015
 cnh-101: 1250; 1046
-cnh-103: 1046; 1040; 1122
-cnh-104: 1046; 1044; 1122
+cnh-103: 1046
+cnh-104: 1046
 cnh-105: 1046; 771
-cnh-106: 1046; 100; 1899
+cnh-106: 1046; 1899
 cnh-107: 1250; 1046
-cnh-108: 1600; 1046; 1122; 1201; 1181
-cnh-109: 1250; 1046; 2000; 1800; 1500; 1200
-cnh-110: 1250; 1046; 100; 841
+cnh-108: 1766; 1122; 1600; 1046; 1200; 841
+cnh-109: 2000; 1800; 1250; 1046; 1200
+cnh-110: 1250; 1046; 841; 100
 cnh-111: 1046; 256; 771; 770
-cnh-112: 1046; 771; 841
+cnh-112: 1046; 771
 cnh-116: 1042
-cnh-117: 1046; 771; 206; 8
-cnh-118: 1046; 771; 100
-cnh-119: 1046; 771
-cnh-120: 1046; 771; 770; 221
+cnh-117: 1046
+cnh-118: 1046; 771
+cnh-119: 1046; 771; 221
+cnh-120: 1046; 770; 221
 cnh-121: 1036; 770
 cnh-122: 1046; 771
 cnh-123: 1046; 771

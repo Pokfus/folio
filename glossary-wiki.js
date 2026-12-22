@@ -123,6 +123,7 @@ window.GLOSSARY_WIKI = {
 "Domestic_cat": "Cat",
 "Double_envelopment": "Pincer movement",
 "Dregovichs": "Dregoviches",
+"Duke_of_Zhou": "Duke Dan of Zhou",
 "Dyle_Plan": "French war planning 1920–1940",
 "East_Kolkata_Wetlands": "East Calcutta Wetlands",
 "East_Timor": "Timor-Leste",
