@@ -542,10 +542,10 @@ Filled batch by batch, from the source each row names.
 | Chola dynasty: revival / Rajaraja I / Srivijaya raid / last record | c. 850 – 900 / 985 / 1025 / 1279 CE | Krishna Sastri; Venkayya; Kulke; Balasubrahmanyam (`wh-547`) |
 | Delhi Sultanate: sultanate / Alauddin Khalji / Timur sacks Delhi | 1206 – 1526 / 1296 – 1316 / 1398 CE | Hambly; Library of Congress (`wh-548`) |
 | Vijayanagara Empire: founded (traditional) / Talikota | c. 1336 / 1565 CE | Sewell; Piotter (`wh-549`; `wh-550` is `undatable`) |
-| Islam in India: Sind / second Tarain / Delhi independent / Muinuddin Chishti dies | 711 – 713 / 1192 / 1206 / 1236 CE | Lapidus; Haig; Jackson; Nath (`wh-551`) |
-| Indo-Islamic architecture: Delhi mosque begun / Alai Darwaza / Taj Mahal begun | 1190s / 1310 or 1311 / 1632 CE | Agarwal; Fergusson; Kapadia (`wh-552`; `wh-553` is `undatable`) |
-| Srivijaya: Yijing / earliest stones / Chola raid | 671 / 680s (682 or 683 – 686) / 1025 CE | Takakusu; Manguin; Kulke (`wh-554`) |
-| Majapahit: founded / Hayam Wuruk / Demak’s attack | 1293 / 1350 / 1519 CE (1478 once read as the end; others give c. 1527) | Hall; Gomperts; Tjahjono (`wh-555`) |
+| Islam in India: Sind / second Tarain / slave commanders rule / Muinuddin Chishti dies | 711 – 713 / 1192 / 1206 / 1236 CE | Lapidus; Haig; Jackson; Nath (`wh-551`) |
+| Indo-Islamic architecture: Delhi mosque begun / Alai Darwaza completed / Taj Mahal begun | 1190s / 1311 (15 Shawwal 710 AH) / 1632 CE | Agarwal; Bain; Dirlam (`wh-552`; `wh-553` is `undatable`) |
+| Srivijaya: Yijing / earliest stones / Chola raid | 671 / 680s (682 or 683 – 686) / 1025 CE; capital to Jambi late 11th century | Takakusu; Manguin; Kulke (`wh-554`) |
+| Majapahit: founded / Hayam Wuruk / falls to Demak | 1293 / 1350 / between about 1519 and 1527 CE (1478 is the fall of one king) | Hall; Gomperts; Tjahjono; Sunarso (`wh-555`) |
 | Khmer Empire: reported start / Jayavarman VII / conventional end | 802 / c. 1181 – 1218 / 1431 CE | Carter; Nietupski (`wh-556`) |
 | Angkor Wat: built / Japanese pilgrims’ texts | c. 1113 – 1150 / 1612 – 1632 CE | Univ. of Chicago DSAL; Ishizawa (`wh-557`) |
 | Pagan Kingdom: chronicle date of walls / usual dates / Thaton (tradition) / king flees (annals) | 849 / 1044 – 1287 / 1057 / 1284 CE | Mezzino; Aung-Thwin; Stadtner (`wh-558`) |
@@ -1455,10 +1455,10 @@ wh-548: 1206; 1296; 1316; 1398; 1526
 wh-549: 1336; 1509; 1529; 1565
 wh-550: 200; 600; 900; 1469; 1539
 wh-551: 711; 713; 1192; 1206; 1236
-wh-552: 1190; 1310; 1311; 1632; 72.5
+wh-552: 1190; 1311; 1632; 72.5
 wh-553: 826; 1400
 wh-554: 671; 680; 1025
-wh-555: 1293; 1350; 1519
+wh-555: 1293; 1350; 1519; 1527
 wh-556: 802; 1181; 1218; 1431
 wh-557: 1113; 1150
 wh-558: 849; 1044; 1287; 3,000
