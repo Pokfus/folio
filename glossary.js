@@ -24318,6 +24318,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indigenous_peoples_of_California": "over 13,000 years ago – today",
 "Plains_horse_culture": "c. 1650 – 1883",
 "Indian_Appropriations_Act_of_1871": "3 March 1871",
+"Scorpion_Macehead": "c. 3100 BCE",
 "Petras": "palace c. 1850 – 1470 BCE"
 });
 

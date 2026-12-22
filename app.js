@@ -752,7 +752,7 @@
     "us-052": ["Hector"], "us-053": ["Turkey", "New_York_City", "Council"], "us-054": ["New_York_City", "Council"], "us-055": ["Chōnin"],
     "us-056": ["Moravia", "New_York_City"], "us-058": ["San_Juan"], "us-061": ["Ape"], "us-063": ["Savanna"], "us-064": ["Bern"],
     "us-066": ["Augusta"], "us-067": ["Caesars_British_expeditions", "Marquis_de_Lafayette", "Augustus"], "us-069": ["New_York_City"],
-    "us-070": ["New_York_City", "Wyoming"], "us-071": ["New_York_City", "Wyoming"], "us-073": ["Council"], "us-074": ["Council"],
+    "us-070": ["New_York_City", "Wyoming", "Burlington_(Vermont)"], "us-071": ["New_York_City", "Wyoming"], "us-073": ["Council"], "us-074": ["Council"],
     "us-076": ["European_rabbit"], "us-087": ["New_York_City"], "us-095": ["New_York_City"],
   };
   function glossOffList(id) {

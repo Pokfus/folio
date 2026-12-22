@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10508 | the title is the article |
-| `redirect-variant` | 561 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 118 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 10526 | the title is the article |
+| `redirect-variant` | 564 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 973 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 970 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
-| `disambiguation` | 135 | only a disambiguation page; no link could be chosen |
-| `none` | 1216 | nothing matched; no link |
+| `disambiguation` | 132 | only a disambiguation page; no link could be chosen |
+| `none` | 1207 | nothing matched; no link |
 
-**12178 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12190 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (973)
+## Redirected to a differently named article — check each (970)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -164,14 +164,14 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ec-085` **strong sustainability** → [Weak and strong sustainability](https://en.wikipedia.org/wiki/Weak_and_strong_sustainability) (from `Strong sustainability`)
 - `ec-096` **supply curve** → [Supply (economics)](https://en.wikipedia.org/wiki/Supply_(economics)) (from `Supply curve`)
 - `ec-098` **market equilibrium** → [Economic equilibrium](https://en.wikipedia.org/wiki/Economic_equilibrium) (from `Market equilibrium`)
-- `eg-003` **inundation** → [Flood](https://en.wikipedia.org/wiki/Flood) (from `Inundation`)
 - `eg-004` **Two Lands** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Two Lands`)
+- `eg-052` **unification of Egypt** → [Upper and Lower Egypt](https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt) (from `Unification of Egypt`)
 - `eg-063` **Umm el-Qa'ab** → [Umm El Qa'ab](https://en.wikipedia.org/wiki/Umm_El_Qa'ab) (from `Umm el-Qa'ab`)
-- `eg-064` **retainer sacrifice** → [Human sacrifice](https://en.wikipedia.org/wiki/Human_sacrifice) (from `Retainer sacrifice`)
 - `eg-068` **Peribsen** → [Seth-Peribsen](https://en.wikipedia.org/wiki/Seth-Peribsen) (from `Peribsen`)
 - `eg-069` **Shunet el-Zebib** → [Shunet El Zebib](https://en.wikipedia.org/wiki/Shunet_El_Zebib) (from `Shunet el-Zebib`)
 - `eg-072` **royal titulary** → [Ancient Egyptian royal titulary](https://en.wikipedia.org/wiki/Ancient_Egyptian_royal_titulary) (from `Royal titulary`)
 - `eg-084` **epagomenal days** → [Intercalation (timekeeping)](https://en.wikipedia.org/wiki/Intercalation_(timekeeping)) (from `Epagomenal days`)
+- `eg-094` **Step Pyramid of Djoser** → [Pyramid of Djoser](https://en.wikipedia.org/wiki/Pyramid_of_Djoser) (from `Step Pyramid of Djoser`)
 - `eg-160` **Admonitions of Ipuwer** → [Ipuwer Papyrus](https://en.wikipedia.org/wiki/Ipuwer_Papyrus) (from `Admonitions of Ipuwer`)
 - `eg-187` **Lahun Papyri** → [Kahun Papyri](https://en.wikipedia.org/wiki/Kahun_Papyri) (from `Lahun Papyri`)
 - `eg-225` **Tell el-Maskhuta** → [Pithom](https://en.wikipedia.org/wiki/Pithom) (from `Tell el-Maskhuta`)
@@ -1157,7 +1157,7 @@ No title was the answer, but one search hit has exactly the answer's words in an
 - `ww2-700` **Allied Military Government of Occupied Territory** → [Allied Military Government of Occupied Territories](https://en.wikipedia.org/wiki/Allied_Military_Government_of_Occupied_Territories)
 - `ww2-711` **Second Department of the Polish General Staff** → [Second Department of Polish General Staff](https://en.wikipedia.org/wiki/Second_Department_of_Polish_General_Staff)
 
-## Disambiguation pages that could not be settled (135)
+## Disambiguation pages that could not be settled (132)
 
 Pick the right article by hand, or leave the card without a link.
 
@@ -1172,7 +1172,6 @@ Pick the right article by hand, or leave the card without a link.
 - `cnh-166` **Li Kui** — `Li Kui` is a disambiguation page; its links: `Li Kui (legalist)`, `Li Kui (chancellor)`, `Li Kui (Water Margin)`
 - `cnh-194` **huangdi** — `Huangdi` is a disambiguation page; its links: `Huangdi, Henan`, `Huangdi, Liaoning`, `Huangdi, Xinjiang`, `Huangdi Township`
 - `cnh-359` **Zhenguan era** — `Zhenguan` is a disambiguation page
-- `eg-001` **Kemet** — `Kemet` is a disambiguation page; its links: `Sons of Kemet`, `Km and Km.t (Kemet) (hieroglyphs)`, `KEMET Corporation`
 - `eg-655` **Theophilus of Alexandria** — `Theophilus of Alexandria` is a disambiguation page; its links: `Theophilus III of Alexandria`, `Theophilus I of Alexandria`
 - `eg-685` **naos** — `Naos` is a disambiguation page; its links: `NAOS (satellite)`, `Naos (hieroglyph)`
 - `eg-742` **ib** — `IB` is a disambiguation page; its links: `IB affair`, `Ib (cuneiform)`, `Ib Larsen`, `Ib River`, `Ib Holm Sørensen`, `Ib and Little Christina`
@@ -1519,7 +1518,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1216)
+## No article found (1207)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1713,20 +1712,17 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `ec-086` **quality adjustment** — search suggests `Quality-adjusted life year`, `Structural adjustment`, `Hedonic regression`, `Happiness economics`, `Health economics`
 - `ec-087` **production boundary** — search suggests `Economics`, `Production-possibility frontier`, `Production function`, `Thermoeconomics`, `Unpaid work`
 - `ec-097` **change in supply** — search suggests `Elasticity (economics)`, `Supply (economics)`, `Supply-side economics`, `Price elasticity of supply`, `Supply`
-- `eg-017` **El Omari** — search suggests `Prehistoric Egypt`, `Mohamed Atta`, `Al-Omari`, `Safia El Emari`, `Al-Omari Grand Mosque`
+- `eg-016` **African cattle pastoralism** — search suggests `Pastoral period`, `Sanga cattle`, `Ancient Egyptian race controversy`, `Zebu`, `Nomadic pastoralism`
 - `eg-026` **Predynastic period** — search suggests `Prehistoric Egypt`, `Predynastic Egyptian mummies`, `Naqada III`, `Gebelein predynastic mummies`, `Ancient Egypt`
-- `eg-028` **Naqada expansion** — search suggests `Naqada III`, `Naqada II`, `Naqada culture`, `Prehistoric Egypt`, `Ancient Egypt`
 - `eg-032` **contracted burial** — search suggests `Ancient Egyptian funerary practices`, `Burial`, `Discovery of the tomb of Tutankhamun`, `Egypt`, `Predynastic Egyptian mummies`
 - `eg-034` **Predynastic figurines** — search suggests `Naqada III`, `Prehistoric Egypt`, `Ancient Egypt`, `Egypt`, `Venus figurine`
 - `eg-037` **Tomb 100** — search suggests `List of Theban tombs`, `Discovery of the tomb of Tutankhamun`, `Tomb`, `Hierakonpolis`, `Tomb of Tutankhamun`
 - `eg-039` **Cemetery U** — search suggests `Umm El Qa'ab`, `Egypt–United Kingdom relations`, `Hedjet`, `Branch (hieroglyph)`, `Scorpion I`
 - `eg-044` **ripple-flaked knife** — search suggests `Gebel el-Arak Knife`, `Prehistoric Egypt`, `Naqada III`, `Oldowan`, `Mirror`
-- `eg-046` **Tomb U-j** — search suggests `Scorpion I`, `Umm El Qa'ab`, `Ancient Egyptian funerary practices`, `House of Eternity (Ancient Egypt)`, `Ancient Egyptian afterlife beliefs`
 - `eg-047` **year label** — search suggests `Egypt`, `2026 in Egypt`, `Ancient Egypt`, `Egypt Central`, `Egyptian hieroglyphs`
 - `eg-049` **ceremonial palette** — search suggests `Cosmetic palette`, `Narmer Palette`, `Battlefield Palette`, `Serpopard`, `List of ancient Egyptian palettes`
 - `eg-071` **Sema-tawy** — search suggests `Upper and Lower Egypt`, `Horus`, `Alexandria`, `List of Egyptian hieroglyphs`, `Teti`
 - `eg-077` **Following of Horus** — search suggests `Gods of Egypt (film)`, `Horus Sa`, `Djoser`, `Horus Bird (pharaoh)`, `Set (deity)`
-- `eg-078` **jar sealing** — search suggests `Early Dynastic Period of Egypt`, `Narmer`, `Egypt–Mesopotamia relations`, `Mausoleum at Halicarnassus`, `Baghdad Battery`
 - `eg-080` **Egyptian stone vessels** — search suggests `Stone vessels in ancient Egypt`, `First Dynasty of Egypt`, `Egyptian faience`, `Prehistoric Egypt`, `Ancient Egyptian technology`
 - `eg-113` **Heit el-Ghurab** — search suggests `Fourth Dynasty of Egypt`, `Memphite Necropolis`, `Great Pyramid of Giza`, `List of Egyptian pyramidia`, `Kanefer`
 - `eg-264` **Seated Statue of Hatshepsut** — search suggests `Mortuary temple of Hatshepsut`, `Merytre-Hatshepsut`, `Thebes, Egypt`, `Grand Egyptian Museum`, `Deir el-Bahari`
