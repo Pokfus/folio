@@ -1296,10 +1296,10 @@ safe.
     eg-584  Syrian Wars
     eg-585  Ptolemy III Euergetes
     eg-586  Canopus Decree
-    eg-587  Ptolemy IV Philopator
+    eg-587  Battle of Raphia
     eg-588  Great Theban Revolt
     eg-589  Horwennefer
-    eg-590  Ptolemy V Epiphanes
+    eg-590  Rosetta Stone
     eg-591  Raphia Decree
     eg-592  Mammisi
     eg-593  Temple of Edfu

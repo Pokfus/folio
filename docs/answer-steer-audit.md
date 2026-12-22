@@ -273,8 +273,9 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-525 donation stela → Pefnefdineit (not on the first list) — **rewritten to donation stela, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-536 ancient Egyptian law → Demotic Chronicle (not on the first list) — **rewritten to ancient Egyptian law, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-579 Crocodilopolis → Arsinoite nome (not on the first list) — **rewritten to Crocodilopolis, Dec 2026** (`docs/full-audits/eg-501-600.md`)
+- eg-590 Rosetta Stone → Ptolemy V Epiphanes (not on the first list) — **rewritten to Rosetta Stone, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-584 Syrian Wars → Battle of Panium (gr-793) — **rewritten to Syrian Wars, Dec 2026** (`docs/full-audits/eg-501-600.md`)
-- eg-587 Battle of Raphia → Ptolemy IV Philopator (gr-794)
+- eg-587 Battle of Raphia → Ptolemy IV Philopator (gr-794) — **rewritten to Battle of Raphia, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-590, eg-591 Rosetta Stone → Ptolemy V Epiphanes, Raphia Decree (wh-207) — one of
 - eg-603, eg-604 Cleopatra VII → Ptolemy XIII, Papyrus Bingen 45 (gr-876, rm-384) — one of
 - eg-605 Actium and Caesarion → death of Cleopatra (rm-387, gr-874, gr-875)

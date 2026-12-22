@@ -22528,7 +22528,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ptolemy_III_Euergetes": "reigned 246 – 222 BCE",
 "Decree_of_Canopus": "238 BCE",
 "Ptolemy_IV_Philopator": "244 – 204 BCE",
-"Horwennefer": "c. 206 – 200 BCE",
+"Horwennefer": "c. 205 – 200 BCE",
 "Raphia_Decree": "217 BCE",
 "Temple_of_Edfu": "237–57 BCE",
 "Dendera_zodiac": "50 BCE",

@@ -82069,11 +82069,12 @@
    "from": "Canopus Decree"
   },
   "eg-587": {
-   "answer": "Ptolemy IV Philopator",
-   "title": "Ptolemy IV Philopator",
-   "url": "https://en.wikipedia.org/wiki/Ptolemy_IV_Philopator",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Battle of Raphia",
+   "title": "Battle of Raphia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Raphia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-588": {
    "answer": "Great Theban Revolt",
@@ -82090,11 +82091,12 @@
    "status": "ok"
   },
   "eg-590": {
-   "answer": "Ptolemy V Epiphanes",
-   "title": "Ptolemy V Epiphanes",
-   "url": "https://en.wikipedia.org/wiki/Ptolemy_V_Epiphanes",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Rosetta Stone",
+   "title": "Rosetta Stone",
+   "url": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-591": {
    "answer": "Raphia Decree",
