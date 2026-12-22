@@ -95,11 +95,19 @@ async function touchDrag(page, cdp, steps) {
   await sleep(500);
   await drag(page, 30);   // a warm-up after the resize: the first frames at a new size lay out labels and fetch tiles, and may be slow on any GPU
   await page.evaluate(() => document.querySelector(".atlas2").__atlas2.forceStage(0, false));
+  let base = i1.escalations;
   await drag(page, 40);   // a plain drag first: on this viewport the real frames must be fast
-  const quiet = await info(page);
+  let quiet = await info(page);
+  /* A RUNNER WHOSE OWN FRAMES RAN SLOW TWICE OVER HERE HAS ESCALATED RIGHTLY (2026-12-22: 67 ms a frame, then 83 and 83), and leaves nothing to measure a stall against: the drag is taken again,
+     twice at most. An escalation WITHOUT two slow frames is the fault this part looks for, and is never taken again. */
+  for (let again = 0; again < 2 && quiet.stage > 0 && slowRun(quiet.trace); again++) {
+    console.log("        (this runner's own frames ran slow twice over: the plain drag is taken again)");
+    await sleep(1500); await page.evaluate(() => document.querySelector(".atlas2").__atlas2.forceStage(0, false));
+    base = (await info(page)).escalations; await drag(page, 40); quiet = await info(page);
+  }
   await drag(page, 60, 6);   // ten stalls of 150 ms inside the gesture
   const i2 = await info(page);
-  check("a plain drag at 320×420 stays at stage 0 (every real frame is fast here)", quiet.stage === 0 && quiet.escalations === i1.escalations, JSON.stringify(quiet));
+  check("a plain drag at 320×420 stays at stage 0 (every real frame is fast here)", quiet.stage === 0 && quiet.escalations === base, JSON.stringify(quiet));
   check("ten injected 150 ms stalls during a drag leave the stage at 0 and are counted as ignored", i2.stage === 0 && i2.escalations === quiet.escalations && i2.stallsIgnored >= 5, `stage ${i2.stage}, escalations ${i2.escalations} (was ${quiet.escalations}), stalls ignored ${i2.stallsIgnored}, long tasks ${i2.longTasks}`);
 
   console.log("\n\x1b[1m3) a lighter load recovers within two gestures — on injected frame costs, so the runner's own frames decide nothing\x1b[0m\n");

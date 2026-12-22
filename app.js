@@ -50304,7 +50304,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const b = stage.getBoundingClientRect();
       if (!b.width) return;
       svg.setAttribute("width", stage.scrollWidth); svg.setAttribute("height", stage.scrollHeight);
-      const R = (el) => { const a = el.getBoundingClientRect(); return { x: a.left - b.left, y: a.top - b.top, w: a.width, h: a.height, cx: a.left - b.left + a.width / 2, b: a.bottom - b.top, cy: a.top - b.top + a.height / 2 }; };
+      // in the stage's own pixels: a page fades in at scale(.995) (pageIn), and lines measured during it stood up to 2 px off their names (2026-12-22)
+      const z = b.width / stage.offsetWidth || 1;
+      const R = (el) => { const a = el.getBoundingClientRect(), x = (a.left - b.left) / z, y = (a.top - b.top) / z, w = a.width / z, h = a.height / z; return { x, y, w, h, cx: x + w / 2, b: y + h, cy: y + h / 2 }; };
       const path = (d, cls) => { const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); if (cls) p.setAttribute("class", cls); svg.appendChild(p); };
       const focus = stage.querySelector(".fx-focus"), f = R(focus);
       const par = stage.querySelector(".fx-par");
@@ -50382,10 +50384,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     paint();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => paint());
-    /* the names settle after the first paint (footnote numbers, fonts): repaint whenever the grid's own size changes, not only the box's —
-       or a name's, which moves its neighbours inside a grid that keeps its size (2026-12-22: the siblings' lines stood 1–2 px off their names) */
+    /* the names settle after the first paint (footnote numbers, fonts): repaint whenever the grid's own size changes, not only the box's */
     const grid = stage.querySelector(".fx-grid");
-    if (grid && window.ResizeObserver) { let last = ""; const names = [...grid.querySelectorAll(".fx-n")]; const ro = new ResizeObserver(() => { if (!grid.isConnected) { ro.disconnect(); return; } const r = grid.getBoundingClientRect(), k = r.width.toFixed(1) + "x" + r.height.toFixed(1) + names.map((n) => { const q = n.getBoundingClientRect(); return " " + (q.left - r.left).toFixed(1) + "," + q.width.toFixed(1); }).join(""); if (k !== last) { last = k; paint(); } }); ro.observe(grid); names.forEach((n) => ro.observe(n)); }
+    if (grid && window.ResizeObserver) { let last = ""; const ro = new ResizeObserver(() => { if (!grid.isConnected) { ro.disconnect(); return; } const r = grid.getBoundingClientRect(), k = r.width.toFixed(1) + "x" + r.height.toFixed(1); if (k !== last) { last = k; paint(); } }); ro.observe(grid); }
     return paint;
   }
   function cardOverviewHTML(c) {
