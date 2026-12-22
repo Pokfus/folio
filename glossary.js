@@ -21373,7 +21373,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Forty-niners": "1849",
 "Incidents_in_the_Life_of_a_Slave_Girl": "1861",
 "Great_Slave_Auction": "1859",
-"North_Carolina_v._Mann": "1829",
+"North_Carolina_v._Mann": "1830",
 "Slave_patrol": "1704–1865",
 "George_Fitzhugh": "1806–1881",
 "Slave_schedule": "1850–1860",
