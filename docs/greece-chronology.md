@@ -479,10 +479,12 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Lyric, the word | lyrikos first attested 2nd century BCE, melikos 1st century BCE; the poets said melos | Budelmann 2009, 2–3 (`gr-350`) |
 | The nine lyric poets | c. 650 – 450 BCE, none Athenian | Nagy 2021 (`gr-350`) |
 | Lyric poetry | Terpander's Carneia victory 676 BCE; the Bacchylides papyrus reaches London 1896 CE | Smyth 1900; Kowerski's review (`gr-350`, `gr-356`) |
-| Elegy | first poets early in the 7th century BCE; Echembrotus at the first Pythian music contest 586 BCE | Hardie 1920; Nobili 2011 (`gr-351`) |
-| Iambus | the trimeter appears in the mid-7th century BCE; abuse its main sense from the mid-6th; Hipponax in the 60th Olympiad, 540 – 537 BCE | Hardie 1920; Lomiento's review; Pliny 36.4 (`gr-352`) |
-| Archilochus | the eclipse usually dated 648 BCE (647 and 660 also proposed); Mnesiepes inscription 3rd century BCE; Cologne epode published 1974 CE | Edmonds 1931; MacPhail's review; Marcovich 1975 (`gr-353`) |
-| Sappho and Alcaeus | the Suda's 42nd Olympiad, 612 – 609 BCE (Sappho's date; the fall of Melanchrus); Sappho's exile in Sicily 598 BCE (Parian Chronicle); Pittacus rules 587 – 579 BCE | Suda; Edmonds 1922; Rackham's note to Aristotle, *Politics* (`gr-354`, `gr-355`) |
+| Elegy | first known poets early 7th century BCE; Echembrotus 586 BCE | Hardie 1920; Pausanias 10.7 (`gr-351`) |
+| Iambus | first masters 7th century BCE; abuse its main sense from the mid-6th; Hipponax 540 – 537 BCE per Pliny | Lomiento’s review; Pliny 36.4 (`gr-352`) |
+| Archilochus | 7th century BCE; the eclipse is usually 648 BCE but 660 and 647 are also proposed, and the lines were spoken by a character, so it does not date his life | Edmonds 1931, 135; Aristotle, Rhetoric 3.17; Lavigne (`gr-353`) |
+| Sappho | exile in Sicily c. 602 – 592 BCE: the Parian Marble’s year is lost, so “598 BCE” should go | Sir 2020, 162 n. 564 (`gr-354`) |
+| Sappho | the Suda’s 612 – 609 BCE may be a birth or a prime; no birth or death year is attested | Suda sigma 107; Sir 2020, 163 (`gr-354`) |
+| Pittacus | about 10 years’ rule: 597/6–588/7 BCE from Diogenes’ figures, 589–579 or 587–579 BCE in modern reckonings; “587 – 579” should not stand as a fact | Sir 2020, 113 n. 368, 163; Rackham’s note on Politics 1285a (`gr-355`) |
 | Mimnermus | the Suda's floruit, 37th Olympiad, 632 – 629 BCE; one edition prefers the mid-7th century BCE | Suda; Brown's review of Allen (`gr-357`) |
 | Theognis | the Suda's date 544 – 541 BCE; poems reaching back to the later 7th century BCE and forward to the Persian invasion | Suda; De Martin 2022 (`gr-358`) |
 | Anacreon | left Teos with its people for Abdera when Harpagus took it; no year, since Smyth's 545 BCE disagrees with the c. 540 BCE that `gr-384` gives the conquest | Smyth 1900; Dandamayev, "Harpagos" (`gr-359`, `gr-384`) |
@@ -1700,11 +1702,11 @@ gr-347: 630; 610; 550; 510; 447; 438
 gr-348: 610; 600; 550; 500
 gr-349: 4000; 550; 530; 480
 gr-350: 650; 450; 200; 100
-gr-351: 586
-gr-352: 540; 537
-gr-353: 648; 35; 1974
-gr-354: 612; 609; 598
-gr-355: 612; 609; 587; 579
+gr-351: 700; 650; 586
+gr-352: 700; 600; 540; 537
+gr-353: 700; 600; 648; 647; 300; 200; 1974
+gr-354: 612; 609; 602; 592
+gr-355: 612; 609; 597; 579
 gr-356: 676
 gr-357: 632; 629
 gr-358: 544; 541
