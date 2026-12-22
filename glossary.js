@@ -22175,7 +22175,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ennius": "c. 239 – 169 BCE",
 "Catullus": "c. 84 – c. 54 BCE",
 "Poggio_Bracciolini": "1380–1459",
-"Dzungar_Khanate": "1634–1758",
+"Dzungar_Khanate": "1635–1758",
 "Sun_Yat-sen": "1866–1925",
 "Puyi": "1906–1967",
 "Yan'an_Rectification_Movement": "1942–1944",
