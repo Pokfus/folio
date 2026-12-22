@@ -822,6 +822,10 @@
     "gr-576": ["Pausanias", "Cyrus_the_Great"],
     "gr-578": ["Pausanias"],
     "gr-577": ["Menander", "Adeimantus_of_Collytus"],
+    "gr-581": ["Constitution"],
+    "gr-583": ["Phyle"],
+    "gr-584": ["Phyle", "Pausanias"],
+    "gr-585": ["Pausanias", "Forgetting"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

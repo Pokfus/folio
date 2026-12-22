@@ -719,9 +719,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Siege of Athens | late 405 BCE (Piraeus closed in November 405 on Kulesza’s dating) to spring 404 BCE; no month given flatly for the surrender (April on the usual modern view; 16 Munychion in Plutarch alone) | Xenophon, *Hellenica* 2.2; Kulesza 2022, 244–246 (`gr-578`) |
 | Surrender of Athens | spring 404 BCE; “April 404” is the usual modern month; Plutarch alone gives a day for Lysander’s takeover, 16 Munychion | Xenophon, *Hellenica* 2.2.19–23; Plutarch, *Lysander* 15; Kulesza 2022, 246 (`gr-579`) |
 | Demolition of the Long Walls | begun spring 404 BCE, not finished by the agreed date (Plutarch, Diodorus); Piraeus walls under repair June/July 394 BCE; Long Walls rebuilt between 394/393 and 392/391 BCE; Conon at Athens from spring 393 BCE | Xenophon, *Hellenica* 2.2.23; Matijašić 2026; IG II² 1656 (`gr-580`) |
-| Thirty Tyrants; Critias | ruled 404 – 403 BCE, about 8 months; Critias killed at Munychia 403 BCE | Xenophon, *Hellenica* 2.3–4; *Constitution of the Athenians* 34–38 (`gr-581`, `gr-582`) |
-| Thrasybulus | seized Phyle 404/403 BCE; moved the Theban alliance 395 BCE; killed at Aspendus 389 BCE (the glossary entry agrees) | Nudell 2023; Brownson's note to Xenophon 4.8.30; Princeton Encyclopedia (`gr-583`) |
-| Munychia; the amnesty | Munychia 403 BCE (May 403 BCE in the IEP); the amnesty sworn 403 BCE, with Xenophon mentioning the oaths only after Eleusis was retaken in 401 BCE | Xenophon, *Hellenica* 2.4; *Constitution of the Athenians* 39–40 (`gr-584`, `gr-585`) |
+| Thirty Tyrants | ruled 404 – 403 BCE, about eight months; order of events disputed (Xenophon: garrison, list of 3,000, disarming, death of Theramenes, Phyle; *Constitution of the Athenians*: Phyle, death of Theramenes, disarming, garrison); deposed the day after Munychia, 403 BCE | Xenophon, *Hellenica* 2.3–4; *Constitution of the Athenians* 34–38 (`gr-581`) |
+| Critias | birth unknown (about 460 BCE is an estimate); accused over the Herms 415 BCE; one of the Thirty 404 – 403 BCE; killed at Munychia 403 BCE | Andocides 1.47; Xenophon, *Hellenica* 2.3–4; Morison, IEP; Pownall 2012 (`gr-582`) |
+| Thrasybulus | birth unknown; Samos and Cynossema 411 BCE; Cyzicus 410 BCE; seized Phyle in the winter of 404/403 BCE; Munychia 403 BCE; Theban (Boeotian) alliance 395 BCE; killed at Aspendus, usually 389 BCE (Lamb’s note 389–388) | Thucydides 8.73–105; Xenophon, *Hellenica* 2.4, 4.8.25–31; van Wijk 2021; Nudell 2023; Hamel 1998 (`gr-583`) |
+| Munychia | 403 BCE, probably in May (Morison, Kulesza; no ancient writer gives the month; Brownson’s margin still has 404); about 1,000 exiles (Xenophon), 1,200 before the march (Diodorus); the Thirty deposed the next day | Xenophon, *Hellenica* 2.4.10–24; Diodorus 14.33; Morison, IEP (`gr-584`) |
+| Amnesty | sworn 403 BCE (archonship of Eucleides, 403/402), usually held to have been reaffirmed when Eleusis was reunited in 401/400 BCE (archonship of Xenaenetus); Xenophon mentions the oaths only then | *Constitution of the Athenians* 38–40; Xenophon, *Hellenica* 2.4.38–43; Andocides 1.90; Pelloso 2026 (`gr-585`) |
 
 ## Classical arts (confirmed by B62–B63, `gr-586` – `gr-600`)
 
@@ -1975,8 +1977,8 @@ gr-578: 405; 404
 gr-579: 404
 gr-580: 404; 394
 gr-581: 404; 403
-gr-582: 415; 404; 403
-gr-583: 404; 403; 395; 389
+gr-582: 460; 415; 404; 403
+gr-583: 411; 404; 395; 389
 gr-584: 403
 gr-585: 403; 401
 gr-586: 480; 323
