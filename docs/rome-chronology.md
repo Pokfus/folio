@@ -620,7 +620,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Sejanus: prefect / consul / executed | 14 – 31 CE / 31 CE / 18 October 31 CE (the Cambridge Ancient History) | `rm-423` |
 | Macro: prefect / died | 31 – 38 CE / 38 CE | `rm-424` |
 | Capreae: taken by Augustus / Tiberius there | 29 BCE / 27 – 37 CE (he left Rome in 26, and died on the mainland) | `rm-425` |
-| maiestas: the lex Appuleia / revived / revived by Gaius | 100 BCE / 15 CE / 39 CE (the Loeb translator's margin) | `rm-426` |
+| maiestas: the lex Appuleia / revived / revived by Gaius | 103 or 100 BCE / 15 CE / 39 CE (Dio's order of events) | `rm-426` |
 | Caligula: born / reigned / killed | 31 August 12 CE / 18 March 37 – 41 CE / 24 January 41 CE | `rm-427` |
 | Cassius Chaerea: the Rhine mutiny / executed | 14 CE (Tacitus's mention) / 41 CE | `rm-429` |
 | Claudius: born / reigned / Britain / died | 1 August 10 BCE / 41 – 54 CE / 43 CE / 13 October 54 CE | `rm-430` |
