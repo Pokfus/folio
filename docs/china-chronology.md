@@ -591,12 +591,6 @@ only; ages, days and months left out), and are not rows of this table.
 
 | event | the collection says | source |
 |---|---|---|
-| the Wu Zhou proclaimed / ended | 690 CE / 705 CE | `cnh-372` |
-| the Kaiyuan era | 713 – 741 CE | `cnh-374` |
-| the Battle of Talas | 751 CE | `cnh-376` |
-| the An Lushan Rebellion | 755 – 763 CE | `cnh-378` |
-| the Hebei provinces: settled / the war over succession / submitted | 763 CE / 781 – 785 CE / 819 CE | O'Byrne; Theobald (`cnh-379`) |
-| the jiedushi: first appointed / also dated (Sima Guang) / curbed by the Song | 711 CE / 710 CE / 965 CE | `cnh-380` |
 | the two-tax system introduced / superseded by the single whip | 780 CE / 1581 | `cnh-381` |
 | the Tibetan Empire / Wencheng sent / Chang'an taken / the sworn treaty | c. 618 – 842 CE / 641 CE / 763 CE / 821 – 822 CE | `cnh-384` |
 | the Uyghur Khaganate: founded / the capitals retaken / fell | 744 CE / 757 CE / 840 CE | `cnh-385` |
@@ -696,6 +690,16 @@ only; ages, days and months left out), and are not rows of this table.
 | Shi Jun (Wirkak), sabao of Liangzhou | appointed probably 539, died 579, buried 580 CE | Dien 2009, 42–45; Sims-Williams 2021 (`cnh-369`) |
 | An Jia, sabao | died 579 CE | Dien 2009, 44 (`cnh-369`) |
 | Sogdian Whirl dancers at the Tang court | tribute in 718, 719, 727 and 729 CE; tomb painting 745 | Beauchamp 2009, 38–39 (`cnh-370`) |
+| the Battle of Talas | 751 CE (summer; July by Barthold); 30,000 on the Tang side is the Zizhi tongjian’s figure | Yang 2023, 5; Vieira Pinto 2019, 260; Barthold 1928, 195 (`cnh-376`) |
+| An Lushan: born / rebelled / emperor of Yan / killed | c. 703 CE / December 755 CE / early 756 CE / early 757 CE | Pulleyblank 1989; Theobald; the Jiu Tang shu 200A (`cnh-377`) |
+| the An Lushan Rebellion: fought / Chang’an lost / retaken / the registers of 754 and 764 | 755 – 763 CE / 756 CE / 757 CE / 52,880,488 and over 16.9 million registered people | Theobald; the Zizhi tongjian 217, 223 (`cnh-378`) |
+| the three provinces of Hebei: formed / war with the court / submission | 763 CE / 781 – 785 CE / 819 CE | Theobald; O’Byrne 1982, 154, 267, 270; the Jiu Tang shu 141 (`cnh-379`) |
+| the jiedushi: first regular post / ten frontier commands / best troops taken by the Song | 710 or 711 CE / by 742 CE / 965 CE | O’Byrne 1982, 48, 320–21; Theobald; Graff 2017, 247 (`cnh-380`) |
+| Wu Zetian | born 624 (most scholars; 623 and 625 in other histories); empress 655; emperor 690 – 705; died December 705 | Kong 2025, 68, 328–29 (`cnh-371`) |
+| Wu Zhou dynasty | 690 – 705; Bright Hall completed 688, burnt and rebuilt | Kong 2025, 280, 314; Wang 2024, 1–2 (`cnh-372`) |
+| Emperor Xuanzong | born 685; reigned 712 – 756; died 762 | Beauchamp 2009, 35; Twitchett 1979, 333 (`cnh-373`) |
+| Kaiyuan era | 713 – 741; registers of 726: 7,069,565 households, 41,419,712 people | Jiu Tang shu 8 (`cnh-374`) |
+| Yang Guifei | born 719 (usually given); guifei 745; killed at Mawei 756 | Beauchamp 2009, 35; Cao and Dong 2026, 21 (`cnh-375`) |
 
 ## Five Dynasties to the Yuan (the fifth hundred)
 
@@ -2036,4 +2040,14 @@ cnh-367: 582; 583; 904; 1369
 cnh-368: 582; 904
 cnh-369: 539; 579
 cnh-370: 745
+cnh-376: 751
+cnh-377: 703; 755; 756; 757
+cnh-378: 755; 763; 756; 757
+cnh-379: 763; 781; 785; 819
+cnh-380: 710; 711; 742; 965
+cnh-371: 624; 655; 690; 705
+cnh-372: 690; 705
+cnh-373: 685; 712; 756; 713; 741; 762
+cnh-374: 713; 741; 726
+cnh-375: 719; 745; 756
 ```
