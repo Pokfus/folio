@@ -754,6 +754,22 @@
     "us-066": ["Augusta"], "us-067": ["Caesars_British_expeditions", "Marquis_de_Lafayette", "Augustus"], "us-069": ["New_York_City"],
     "us-070": ["New_York_City", "Wyoming", "Burlington_(Vermont)"], "us-071": ["New_York_City", "Wyoming"], "us-073": ["Council"], "us-074": ["Council"],
     "us-076": ["European_rabbit"], "us-087": ["New_York_City"], "us-095": ["New_York_City"],
+    "us-102": ["Metacom", "Council"], "us-105": ["Wichita"], "us-108": ["New_Policies_(Song_dynasty)"], "us-112": ["Wichita"],
+    "us-116": ["New_York_City", "Ottawa"], "us-117": ["Pilgrims_(Plymouth_Colony)"], "us-121": ["York"], "us-122": ["Chōnin", "Wooden_wall_oracle"],
+    "us-123": ["Chōnin", "Council"], "us-124": ["York", "Chōnin"], "us-126": ["Raleigh"], "us-129": ["Spoke"], "us-131": ["Council"],
+    "us-132": ["York"], "us-134": ["York"], "us-136": ["Magna_Carta"],
+    "us-138": ["United_Nations_General_Assembly", "United_States_House_of_Representatives", "Landed_gentry_in_China", "Sense", "Council"],
+    "us-139": ["Council"], "us-142": ["Council"], "us-145": ["Salem"], "us-148": ["Sense"], "us-149": ["First_settlement_of_27_BCE"],
+    "us-150": ["Salem"], "us-152": ["Commonwealth_of_Nations"], "us-153": ["Providence"], "us-154": ["Trinity_(nuclear_test)", "Baltimore"],
+    "us-155": ["Trinity_(nuclear_test)", "Baltimore"], "us-156": ["Sound"], "us-158": ["Savanna", "Spoke"], "us-159": ["Savanna"],
+    "us-162": ["Austin"], "us-163": ["New_York_City", "York"], "us-165": ["New_York_City", "Jersey", "Council"],
+    "us-166": ["New_York_City", "Dominion", "Council", "United_States_House_of_Representatives", "Chōnin"], "us-169": ["Council"],
+    "us-170": ["New_York_City", "Quebec_City", "Savanna"], "us-172": ["New_York_City", "United_States_Congress"], "us-175": ["New_York_City"],
+    "us-176": ["Chōnin"], "us-178": ["Council", "Landed_gentry_in_China"], "us-180": ["Spoke"], "us-182": ["York", "Moravia", "Augusta"],
+    "us-184": ["Nile", "Spoke"], "us-185": ["Savanna"], "us-186": ["Venus_(planet)"], "us-187": ["Council"], "us-189": ["York"],
+    "us-190": ["United_States_Congress", "Starets"], "us-191": ["Madison", "Talent_(measurement)"], "us-192": ["King's_College,_Cambridge"],
+    "us-193": ["Bishop", "Salem"], "us-194": ["Salem"], "us-195": ["Chōnin"], "us-196": ["New_York_City"], "us-197": ["Annapolis", "New_York_City"],
+    "us-198": ["Ottawa"], "us-199": ["Ottawa"], "us-200": ["New_York_City", "Council", "United_States_Congress"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
