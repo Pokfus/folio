@@ -81876,11 +81876,12 @@
    "status": "ok"
   },
   "eg-551": {
-   "answer": "Thirty-first Dynasty of Egypt",
+   "answer": "31st Dynasty of Egypt",
    "title": "Thirty-first Dynasty of Egypt",
    "url": "https://en.wikipedia.org/wiki/Thirty-first_Dynasty_of_Egypt",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-552": {
    "answer": "Mentor of Rhodes",

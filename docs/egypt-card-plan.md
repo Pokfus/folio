@@ -1255,7 +1255,7 @@ safe.
     eg-548  Behbeit el-Hagar
     eg-549  Nectanebo II
     eg-550  Alexander Romance
-    eg-551  Thirty-first Dynasty of Egypt
+    eg-551  31st Dynasty of Egypt
     eg-552  Mentor of Rhodes
     eg-553  Harpocrates
     eg-554  Boston Green Head
