@@ -16861,15 +16861,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pithekoussai": "c. 760–750 BCE onwards",
 "Al_Mina": "c. 800 BCE onwards",
 "Cypriot_syllabary": "c. 800 – 300 BCE",
-"Polycrates": "d. 522 BCE",
-"Tunnel_of_Eupalinos": "c. 550 – 540 BCE",
-"Pheidon": "dated c. 800 – 600 BCE",
-"Argos": "rises c. 750 – 700 BCE",
+"Polycrates": "ruled c. 540 – 522 BCE",
+"Tunnel_of_Eupalinos": "c. 550 – 530 BCE",
+"Pheidon": "date disputed, 8th – early 6th century BCE",
+"Argos": "dominant in its plain from c. 700 BCE",
 "Aspis_hill": "settled c. 2000 – 1700 BCE",
-"Aegina": "independent c. 618 – 613 BCE",
+"Aegina": "most powerful 6th – 5th century BCE",
 "Chalcis": "founded c. 1100 – 1000 BCE",
 "Eretria": "occupied from the Late Neolithic",
-"Lelantine_War": "c. 700 – 650 BCE",
+"Lelantine_War": "c. 710 – 650 BCE, disputed",
 "Miletus": "heyday 7th – 6th century BCE",
 "Panionion": "Ionian League founded c. 600 BCE",
 "Artemision_at_Ephesus": "earliest pottery c. 775 – 750 BCE",
@@ -24334,7 +24334,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Acropolis": "Bronze Age to Roman period",
 "Agora": "8th century BCE onwards",
 "Polites": "Archaic to Hellenistic Greece",
-"Phalanx": "from c. 700 BCE at the earliest",
+"Phalanx": "origin disputed, 8th century – 490 BCE",
 "Aspis": "from c. 720–700 BCE",
 "Corinthian_helmet": "from c. 700 BCE",
 "Hoplite_reform": "theory; supposed change c. 700–650 BCE",
@@ -24343,7 +24343,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cypselus": "c. 657–627 BCE",
 "Periander": "c. 627–587 BCE",
 "Corinth": "c. 1000 BCE onwards",
-"Diolkos": "c. 600 BCE–66 CE"
+"Diolkos": "c. 600 BCE–66 CE",
+"Cleisthenes_of_Sicyon": "ruled c. 600 – 569 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

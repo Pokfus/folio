@@ -282,15 +282,16 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Corinth | earliest finds c. 6500 – 5750 BCE, lasting settlement from c. 1000 BCE; Syracuse founded 733 BCE by tradition; standing temple of Apollo c. 560 – 540 BCE; sacked 146 BCE; refounded 44 BCE | American School excavation pages; Strabo 8.6.23 (`gr-189`) |
 | Diolkos | c. 600 BCE from pottery and letters, some stretches perhaps much later; fleets hauled 412, 220, 217, c. 207 and 102 BCE; cut 66 – 68 CE | Slane's review of Pettegrew and the other sources of `gr-190` |
 | Cleisthenes of Sicyon | ruled c. 600 – 569 BCE; Agariste married c. 575 BCE; the dynasty ended c. 520 – 505 BCE | Parker, *Tyche* 1992 (`gr-191`) |
-| Polycrates | tyrant of Samos 538 – 522 BCE | Viglaki-Sofianou (Odysseus), as `gr-165` (`gr-192`) |
-| Tunnel of Eupalinos | cut c. 550 – 540 BCE; rediscovered 1853 | Chatzidakis (Odysseus); Viglaki-Sofianou (`gr-193`) |
-| Pheidon of Argos | usually c. 675 BCE; Pausanias's eighth Olympiad, 748 BCE (`gr-244` gives Fragkaki's c. 670 BCE in an answer) | Lavelle's review of de Libero; Pausanias 6.22.2 (`gr-194`) |
-| Archaic Argos | dominant in the north-east Argolid in the late 8th century BCE; Sepeia often dated 494 BCE; a fourth tribe from c. 460 BCE | Larson's review of Kõiv; Franchi; Kierstead's review of Grote (`gr-195`) |
-| Aegina | independent c. 618 – 613 BCE; Salamis 480 BCE; walls and fleet taken c. 456 BCE; people expelled 431 BCE | Loomis's and Crane's reviews of Figueira (`gr-196`) |
+| Polycrates | tyrant of Samos c. 540 – 522 BCE (533 BCE in Eusebius; the early 540s on one recent view); killed at Magnesia at the end of 523 or the beginning of 522 BCE | Carty 2015; Iancu 2024 (`gr-192`) |
+| Tunnel of Eupalinos | c. 550 – 530 BCE, perhaps under Polycrates; 1,036 m; the channel found 1853, the tunnel cleared 1882 | Yoshitake 2012; Raepsaet; Apostol (`gr-193`) |
+| Pheidon of Argos | date unknown: 748 BCE in Pausanias (8th Olympiad), c. 600 BCE by Herodotus's story; modern views from the middle of the 8th to the first half of the 6th century BCE; the change to 668 BCE is rejected by Kõiv (`gr-244` gives Fragkaki's c. 670 BCE in an answer) | Kõiv 2000; Pausanias 6.22.2 (`gr-194`) |
+| Cleisthenes of Sicyon | c. 600 – 569 BCE, approximate; Pythian chariot victory 582 BCE; Agariste's wedding c. 575 – 570 BCE | Parker 1992 and the other sources of `gr-191` |
+| Archaic Argos | Asine destroyed c. 700 BCE; Hysiae 669 BCE, doubted by some; Thyrea lost c. 546 BCE; Sepeia c. 494 BCE; a fourth tribe from c. 460 BCE | Yioutsos 2017; Kõiv 2000; Jackson 2000; Kierstead's review of Grote (`gr-195`) |
+| Aegina | first coins c. 580 – 550 BCE; Aphaia sculptures c. 500 – 480 BCE, or after the Persian Wars on a newer view; Salamis 480 BCE; walls and fleet taken c. 456 BCE; people expelled 431 BCE | Haarer 2000; British Museum; Lloyd 2020; Loomis's review of Figueira (`gr-196`) |
 | Chalcis and Eretria | Chalcis founded in the 11th century BCE, Eretria in the 9th; Chalcis beaten by Athens 507 – 506 BCE; Eretria sacked 490 BCE | Domínguez's review of Parker; Munn's review (`gr-197`) |
-| Lelantine War | proposed dates c. 750 – 550 BCE; one reconstruction c. 710 – 650 BCE; Lefkandi burnt c. 700 BCE; Chalcis taken by Athens 506 BCE | Domínguez's review of Parker; Bershadsky (`gr-198`) |
-| Archaic Miletus | Ionians settle c. 1050 BCE (as `gr-152`); Ionian Revolt 499 – 494 BCE | Smith's review of Gorman (`gr-199`, `gr-200`) |
-| Ionia | classical Ionia 480 – 294 BCE | Mac Sweeney's review of Nudell (`gr-200`) |
+| Lelantine War | proposed dates c. 750 – 550 BCE; one reconstruction c. 710 – 650 BCE; outcome unknown, and doubted altogether by some; only one building at Lefkandi is known to have burned; West Gate graves at Eretria c. 710 – 680 BCE; Chalcis beaten by Athens 506 BCE; Eretria sacked 490 BCE | Domínguez's review of Parker; Lloyd 2014; Knodell 2021; Bershadsky (`gr-197`, `gr-198`) |
+| Archaic Miletus | Ionians settle c. 1050 BCE (as `gr-152`); leading city of Ionia by 700 BCE; revolt 499 BCE, sacked 494 BCE | Smith's review of Gorman; Badian, *Encyclopaedia Iranica* (`gr-199`) |
+| Ionia | settled c. 1000 BCE; Cyrus defeats Lydia probably 547 BCE; revolt 499 – 493 BCE; the league's date is open | Badian and Dandamayev, *Encyclopaedia Iranica*; Mac Sweeney 2017 (`gr-200`) |
 | Panionion | the League perhaps founded c. 600 BCE, if the site near Melia is right | Demetriou's review (`gr-201`) |
 | Artemision at Ephesus | archaic temple c. 560 – 550 BCE; burnt 356 BCE; Goths 262 CE; found 1870 | Townsend's and Naerebout's reviews; Wendt (`gr-202`) |
 | Greek colonisation | began in the 8th century BCE; Corcyra 733 BCE; most Black Sea cities in the 7th – 6th centuries BCE | Hodos's review; Thucydides 6.3–4; Baebler's review (`gr-203`, `gr-218`) |
@@ -1473,16 +1474,16 @@ gr-187: 657; 627
 gr-188: 627; 587
 gr-189: 733; 560; 540; 146; 44
 gr-190: 600; 207; 102; 66; 68
-gr-191: 600; 569; 575
-gr-192: 538; 522
-gr-193: 550; 540; 1853
-gr-194: 748; 675
-gr-195: 669; 494
-gr-196: 618; 613; 480; 456; 431
-gr-197: 507; 506; 490
+gr-191: 600; 569; 582
+gr-192: 540; 522
+gr-193: 550; 530
+gr-194: 748
+gr-195: 700; 546; 494
+gr-196: 580; 550; 480; 456; 431
+gr-197: 710; 680; 506; 490
 gr-198: 710; 650
-gr-199: 1050
-gr-200: 499; 494; 480; 294
+gr-199: 1050; 499; 494
+gr-200: 1000; 499; 493
 gr-201: 600
 gr-202: 560; 550; 356; 1870
 gr-203: 733

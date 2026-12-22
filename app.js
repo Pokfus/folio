@@ -714,6 +714,8 @@
     "gr-182": ["Palace_of_Nestor"],
     "gr-134": ["Ion", "Lycurgus"],
     "gr-188": ["Thrasybulus"],
+    "gr-199": ["Via_Sacra"],
+    "gr-200": ["Battle_of_Mycale"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
