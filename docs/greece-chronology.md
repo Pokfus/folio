@@ -144,18 +144,19 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Hilltop refuge settlements | from c. 1200 BCE; Karphi c. 1200 – 1000 BCE | the Kavousi Kastro founded at the start of LM IIIC and Vronda's settlement LM IIIC, c. 1200 – 1100 (INSTAP Study Center); Karphi after Wallace, as Antoniadis's BMCR review gives it; `gr-053` |
 | Eteocretan inscriptions | c. 650 BCE to the 3rd century BCE | the Dreros text mid-7th century, the five from Praisos 6th – 3rd century (Zitelli 2024, after Duhoux 1982); Mnamon gives 7th – 3rd century |
 | Praisos destroyed by Hierapytna | 145 – 140 BCE | Whitley 2023, between the death of Ptolemy Philometor and the consulship of C. Laelius (Strabo 10.4.12 for the event) |
-| Isthmian wall | c. 1250 – 1200 BCE | Rutter, Lessons 21 and 28: of the age of the last Argolid circuits, c. 1250 BCE, and apparently unfinished when the palaces fell c. 1200 BCE (`gr-101`) |
-| Troy VI; Troy VIIa | Troy VI from c. 1750 BCE, wrecked c. 1300 BCE; Troy VIIa destroyed c. 1230 – 1180 BCE (the general figure c. 1200 BCE) | Easton and Weninger and Rutter, Lesson 23, for the start; Hope Simpson for the earthquake c. 1300 and the sack c. 1200; Rutter, Lesson 27, for 1230 – 1180, adding that Blegen came to put it a generation earlier (`gr-102`, `gr-103`) |
+| Isthmian wall | c. 1200 BCE, the excavator's date, but disputed | Broneer 1966 (pottery of the LH IIIB/IIIC transition), 1968; Loader 1995, 166–68, doubts that the stretches are one structure or all of Bronze Age date; the old c. 1250 – 1200 BCE is dropped (`gr-101`) |
+| Troy VI; Troy VIIa | Troy VI from c. 1750 BCE, wrecked c. 1300 BCE; Troy VIIa destroyed c. 1230 – 1180 BCE (the general figure c. 1200 BCE) | Easton and Weninger and Rutter, Lesson 23, for the start; Hope Simpson for the earthquake c. 1300 and the sack c. 1200; Rutter, Lesson 27, for 1230 – 1180, adding that Blegen came to put it a generation earlier (`gr-102`, `gr-103`); most scholars blame an earthquake for the end of Troy VI, others the settling of the ground (Nur and Cline 2000, 56) |
 | Troy made a city | 334 BCE | Strabo 13.1.26: Alexander's visit (`gr-102`) |
-| Troy III – V; Troy VIIb; Ilion | Troy III c. 2270 – 2170 BCE; a gap ("Proto-IV"?) of about 110 years; Troy IV from c. 2060 BCE, Troy V ends c. 1750 BCE; Troy VIIb c. 1200 – 1050 BCE or later; Aeolic Greeks resettle the late 8th century BCE; Fimbria takes Ilion in the Mithridatic war | Easton and Weninger 2023 (Troy III begins 2267±10, ends 2170±10 cal BC; a 110±20-year gap; Troy IV begins 2060±10 cal BC); Rutter, Lesson 27 (VIIb1 c. 1230/1180 – 1150, VIIb2 c. 1150 – 1050 or later; the late 8th-century resettlement); Strabo 13.1.27 (Fimbria, Sulla, Caesar) (`gr-102`, its table) |
-| Lower city of Troy: the ditches | inner ditch c. 1500 – 1400 BCE; outer ditch c. 1250 – 1175 BCE (Troy VIIa) | Jablonka and Rose 2004 (`gr-104`) |
+| Troy III – V; Troy VIIb; Ilion | Troy III c. 2270 – 2170 BCE; a gap ("Proto-IV"?) of about 110 years; Troy IV from c. 2060 BCE, Troy V ends c. 1750 BCE; Troy VIIb c. 1200 – 1050 BCE or later; Aeolic Greeks resettle the late 8th century BCE; Fimbria takes Ilion in the Mithridatic war | Easton and Weninger 2023 (Troy III begins 2267±10, ends 2170±10 cal BC; a 110±20-year gap; Troy IV begins 2060±10 cal BC); Rutter, Lesson 27 (VIIb1 c. 1230/1180 – 1150, VIIb2 c. 1150 – 1050 or later; the late 8th-century resettlement); Strabo 13.1.27 (Fimbria, Sulla, Caesar) (`gr-102`, its table); **corrected Dec 2026**: after VIIb the excavators find small but probably continuous settlement and cult, not an empty site resettled by Aeolic Greeks in the late 8th century BCE; Greeks took the ruins for Homer's city by c. 700 BCE (Rose, The Archaeology of Greek and Roman Troy, 2013, 44–71) |
+| Lower city of Troy: the ditches | inner ditch c. 1500 – 1400 BCE; outer ditch c. 1250 – 1175 BCE (Troy VIIa) | Jablonka and Rose 2004 (`gr-104`); 25 – 35 ha and 5,000 – 6,000 people for the excavators, about 11 ha and at most 2,000 for Kolb 2004; ditch followed for almost 1 km with two gates; no Bronze Age wall proved |
 | Beşik Bay graves | c. 1360 – 1320 BCE | Rutter, Lesson 23, and Kolb 2004 (`gr-105`) |
+| Dardanelles (Hellespont) | bridged by Xerxes 480 BCE; crossed by Alexander 334 BCE; about 61 km long, 1.2 – 7 km wide, mean depth 55 m | Saçu et al. 2024; Jarosz et al. 2012 for the currents; the Beşik Bay graves are no longer on the card (`gr-105`) |
 | Wilusa in Hittite texts | c. 1400 – 1209 BCE; the Alaksandu treaty c. 1280 BCE | Hope Simpson: from Tudhaliya I/II, c. 1400, to the end of Tudhaliya IV, c. 1209; Rose and Kolb for Muwatalli II's treaty (`gr-106`) |
-| Late Bronze Age collapse | c. 1250 – 1150 BCE; Ugarit burned c. 1200 – 1175 BCE | Knapp and Manning 2016 (`gr-107`) |
-| Ramesses III's war with the Sea Peoples | his 8th year, 1177 BCE, or 1188 BCE on a revised chronology | Breasted's *Ancient Records* for the year; Knapp and Manning for the two chronologies. A date line gives the range c. 1188 – 1177 BCE (`gr-108`) |
-| Destruction of the Palace of Nestor | c. 1200 – 1180 BCE | early LH IIIC: Van Damme's review of Jung and Kardamaki, and Judson 2023 (`gr-109`; agrees with the "Fall of the mainland palaces" row) |
+| Late Bronze Age collapse | c. 1250 – 1150 BCE; Ugarit burned c. 1200 – 1175 BCE | Knapp and Manning 2016 (`gr-107`); three dry years in central Anatolia c. 1198 – 1196 BCE (Manning et al. 2023); 94 of 153 claimed destructions do not stand and only 23 of the other 59 were large (reviews of Millek: Middleton 2024; Guidi, BMCR 2026.11.20) |
+| Ramesses III's war with the Sea Peoples | his 8th year, 1177 BCE, or 1188 BCE on a revised chronology | Breasted's *Ancient Records* for the year; Knapp and Manning for the two chronologies. A date line gives the range c. 1188 – 1177 BCE (`gr-108`); Merneptah's fifth year, the Libyan attack, is 1219 BCE or 1208 BCE on the same two chronologies (Kopanias 2017, 115), and the line now writes each pair with ‘or’ |
+| Destruction of the Palace of Nestor | c. 1200 – 1180 BCE | early LH IIIC: Van Damme's review of Jung and Kardamaki, and Judson 2023 (`gr-109`; agrees with the "Fall of the mainland palaces" row); the excavators' 2024 paper (Davis et al.) keeps LH IIIC Early 1 and rejects a proposal of c. 1250 BCE |
 | Postpalatial Greece (LH IIIC) | c. 1200 – 1050 BCE; Mycenae burnt again c. 1150 – 1125 BCE | Rutter, Lesson 29; Mikrakis's review of Middleton for the regional patchwork (`gr-110`) |
-| Depopulation of southern Greece | steepest c. 1200 – 1100 BCE | Rutter, Lesson 28 (`gr-115`) |
+| Depopulation of southern Greece | steepest c. 1200 – 1100 BCE | Rutter, Lesson 28 (`gr-115`); one estimate has 500,000 – 700,000 people falling to 250,000 – 350,000 by c. 1000 BCE (Murray 2017, 237–38), which Dickinson 2021 thinks beyond the evidence |
 
 **Three standing notes.** (1) "Neopalatial" and "Postpalatial" do not describe KNOSSOS, which went on
 functioning as an administrative centre after the other palaces fell (Rutter says so in terms); a Knossos
@@ -199,54 +200,62 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 
 | period or event | the collection says | source |
 |---|---|---|
-| Greek Dark Ages (the old name) | c. 1050 – 700 BCE | Rutter, Lesson 29; the Protogeometric stage after Papadopoulos's review of Lemos and Scotton's of Dickinson (`gr-111`) |
-| Submycenaean | c. 1070 – 1000 BCE | **corrected in B11–B14** from the provisional "c. 1075 – 1050". Toffolo et al. 2013 end it c. 1020 – 1000 BCE by radiocarbon from Lefkandi, Kalapodi and Corinth; the start, c. 1070 BCE, is another team's figure, which they take as likely (`gr-112`). The ministry's Kerameikos page starts it c. 1100 BCE, and `gr-123` says whose that is |
-| Protogeometric | c. 1050 – 900 BCE; start c. 1020 – 1000 BCE by radiocarbon | **corrected in B11–B14**: the conventional 1050 is kept, and Toffolo et al. 2013 put the start at c. 1020 – 1000 BCE, "probably too high" being their verdict on 1050 (`gr-111`, `gr-113`) |
-| Geometric | c. 900 – 700 BCE; Late Geometric from c. 760 BCE | Kotsonas 2016 and Gimatzidis and Weninger 2020; radiocarbon from Zagora and Sindos would start Late Geometric more than a century earlier (Alagich et al. 2024), which `gr-114` gives as a debate |
-| Lefkandi | first settled c. 2100 BCE; cemeteries c. 1050 – 825 BCE | the Lefkandi Excavation Project (`gr-116`) |
-| Toumba building at Lefkandi | built c. 950 BCE; found 1981 | the Lefkandi Excavation Project and the British School (`gr-117`) |
-| Nichoria | Mycenaean town c. 1600 – 1200 BCE; Dark Age village c. 1075 – 750 BCE | the Messenian ephorate for the first; the excavators' Dark Age I – III, as Kotsonas gives them, for the second (`gr-118`) |
-| Zagora on Andros | settled c. 900 – 700 BCE; first settlement c. 1015 – 925 BCE by radiocarbon | the Zagora Archaeological Project; Alagich et al. 2024 for the radiocarbon (`gr-119`, `gr-114`) |
-| Iron in Greece | in graves from c. 1200 BCE; commonplace in the western Aegean by c. 900 BCE | Nerantzis et al.; Mokrišová and Verčík (`gr-120`) |
-| Cremation and cist graves on the mainland | c. 1150 – 1100 BCE; the Kavousi cist pyres c. 750 – 700 BCE | Rutter, Lesson 29, for the second half of the 12th century; Lagia et al. for Kavousi (`gr-121`, `gr-122`) |
-| Kerameikos cemetery | grows from the Submycenaean (c. 1100 BCE on the ministry's page) to c. 700 BCE; excavated from 1870 | Iliopoulos (Odysseus); see the Submycenaean row (`gr-123`) |
-| Dipylon Amphora | c. 760 – 750 BCE; the ministry's catalogue c. 755 – 750 BCE | the National Archaeological Museum and Odysseus (`gr-124`) |
-| Geometric pottery | c. 900 – 700 BCE | as the Geometric row (`gr-125`) |
-| Hero cult at Bronze Age tombs | mainly c. 900 – 700 BCE; at Menidi into c. 500 – 400 BCE | the Geometric row; the West Attica ephorate for Menidi (`gr-126`) |
-| The Homeric poems composed | c. 700 BCE ("not much before 700") | Pisano's review of Graziosi; the convention of every card that dates the poems (`gr-127`, `gr-128`, `gr-130` – `gr-133`, `gr-135`). Pre-eminent over the rest of epic by c. 500 BCE (Holmberg, `gr-128`) |
+| Greek Dark Ages (the old name) | c. 1050 – 700 BCE | Rutter, Lesson 29; the Protogeometric stage after Papadopoulos's review of Lemos and Scotton's of Dickinson (`gr-111`); others now start it c. 1200 BCE and end it anywhere from 900 to 700 BCE, and specialists prefer ‘Early Iron Age’ (Kotsonas 2016, 240–41, 260–64); the Lefkandi centaur was made c. 900 BCE (the excavation's Toumba page) |
+| Submycenaean | c. 1070 – 1000 BCE | **corrected in B11–B14** from the provisional "c. 1075 – 1050". Toffolo et al. 2013 end it c. 1020 – 1000 BCE by radiocarbon from Lefkandi, Kalapodi and Corinth; the start, c. 1070 BCE, is another team's figure, which they take as likely (`gr-112`). The ministry's Kerameikos page (now dead) started it c. 1100 BCE; the start is ‘1070/40 BCE’ in that paper; most scholars accept a stage in time, a minority see tomb pottery of the last Mycenaean phase (Rönnberg, BMCR 2018.09.09; Papadopoulos, BMCR 2008.06.16); iron weapons and cremation at Athens begin only in the transition to the Protogeometric (Ruppenstein 2009, 329) |
+| Protogeometric | c. 1050 – 900 BCE; start c. 1020 – 1000 BCE by radiocarbon | **corrected in B11–B14**: the conventional 1050 is kept, and Toffolo et al. 2013 put the start at c. 1020 – 1000 BCE, "probably too high" being their verdict on 1050 (`gr-111`, `gr-113`); one study starts the style in central Macedonia in the 12th century BCE (Van Damme and Lis 2024); the Athenian origin is still the majority view |
+| Geometric | c. 900 – 700 BCE; Late Geometric from c. 760 BCE | Kotsonas 2016 and Gimatzidis and Weninger 2020; radiocarbon from Zagora and Sindos would start Late Geometric more than a century earlier (Alagich et al. 2024), which `gr-114` gives as a debate; conventional stages Early 900 – 850, Middle 850 – 760, Late 760 – 700 BCE (Smithson 1968); first western colonies 760 – 735 BCE by the traditional dating (Gimatzidis and Weninger 2020) |
+| Lefkandi | occupied c. 2100 – 700 BCE; cemeteries c. 1050 – 825 BCE | the Oxford excavation pages; the sack once reported at c. 700 BCE rests on limited evidence and the town may simply have declined (Lloyd 2014, 138–39; `gr-116`) |
+| Toumba building at Lefkandi | built c. 950 BCE (Middle Protogeometric); about 50 by 14 m | the Lefkandi Excavation Project; Knodell 2021, 162–65. Found in 1980 (Knodell) or 1981 (the project), so the card gives no year (`gr-117`) |
+| Nichoria | Mycenaean town c. 1600 – 1200 BCE; Dark Age village c. 1075 – 750 BCE | the Messenian ephorate for the first; the excavators' Dark Age I – III, as Kotsonas gives them, for the second (`gr-118`); the village was at its largest c. 975 – 850 BCE and mostly burnt c. 750 BCE; the Mycenaean town shows no burning (Dibble 2017, 39–44) |
+| Zagora on Andros | first settled c. 1015 – 925 BCE by radiocarbon (c. 900 BCE by the pottery); abandoned c. 700 BCE; sanctuary used to c. 425 – 400 BCE | Alagich et al. 2024; the Zagora Archaeological Project; Coucouzeli 2018, 31 (`gr-119`, `gr-114`) |
+| Iron metallurgy in Greece | in graves after c. 1200 BCE; commonplace c. 900 BCE | Nerantzis et al. 2022; Mokrišová and Verčík 2022, who find smelting hardly attested before c. 750 BCE; slag on Thasos c. 1050 – 800 BCE (`gr-120`) |
+| Cremation burial | a few cases c. 1200 – 1100 BCE; Athens turns to it suddenly c. 1050 – 1000 BCE; burial of the body the main rite again in Attica c. 760 – 700 BCE | Ruppenstein 2013, 185–94, who rejects the older Anatolian origin; Davies 2024 for the Late Geometric (`gr-121`) |
+| Cist grave | common c. 2000 – 1700 BCE (Middle Helladic); popular again from c. 1070 BCE (Submycenaean) | Rutter, Lesson 9; Ruppenstein 2013, who accepts only the Argos mound between the two, where Rutter, Lesson 29, sees a return in the later 12th century BCE (`gr-122`) |
+| Kerameikos | burials from prehistoric times, about 120 graves of the 11th century BCE; public war cemetery from c. 500 BCE; city wall after 480 BCE; Pericles's speech winter 431 – 430 BCE; dug from 1870, by the German Institute from 1913 | Banou and Bournias 2014; Arrington 2010; Thucydides 2.34 (`gr-123`). The ministry's Odysseus page is dead |
+| Dipylon Amphora | c. 760 – 750 BCE (Late Geometric Ia); about 1.6 m tall | Banou and Bournias 2014; Alexandridou 2022; found not at the Dipylon but in a cemetery about 300 m away (Coulié 2012–13; `gr-124`) |
+| Geometric pottery | c. 900 – 700 BCE: Early to c. 850, Middle to c. 760, Late to c. 700 BCE; crowded figure scenes from c. 770 – 760 BCE | as the Geometric row; Banou and Bournias 2014 (`gr-125`) |
+| Hero cult at Bronze Age tombs | begun by the 10th century BCE at the latest; peak c. 800 – 600 BCE; at Menidi into c. 500 – 400 BCE; second peak c. 400 – 100 BCE | Souyoudzoglou-Haywood 2020, 223–24; Whitley 2002, 124; the West Attica ephorate for Menidi. Now usually called ‘tomb cult’ (`gr-126`) |
+| Lyre players in early art | Pylos fresco c. 1300 – 1200 BCE; Late Geometric jug from Athens c. 700 BCE | Sherratt 2017, 44–47 (`gr-127`) |
+| The Homeric poems composed | disputed, c. 760 – 640 BCE; "about 700 BCE" stands as a rough mean | Altschuler et al. 2013 for 760 – 710; M. L. West, in Ford's review, for 680 – 640 (`gr-128`, `gr-130`); for the Odyssey the range runs to c. 630, West's date for it (Powell, BMCR 2018.06.39; `gr-131`); others keep the text fluid into the 6th century BCE (Nagy 2001). Cards that say "about 700 BCE" or "not much before 700 BCE" (`gr-127`, the myth cards) need no change. Pre-eminent over the rest of epic by c. 500 BCE (Holmberg, `gr-128`) |
+| Iliad manuscripts | earliest papyri c. 400 – 200 BCE; Venetus A c. 900 – 1000 CE | Bird 2010; Blackwell and Dué 2009 (`gr-130`) |
 | The *Iliad*'s poet at work, one modern view | c. 680 – 640 BCE, revising a written text | Ford's review of West, *The Making of the Iliad* (2011); given as one reconstruction, not the convention (`gr-128`, `gr-130`) |
 | Nestor's Cup buried | c. 750 – 700 BCE | Gigante et al. 2021 (`gr-132`) |
-| Homeric Question, modern | Wolf's *Prolegomena* 1795; Parry's fieldwork 1933 – 1935; *The Singer of Tales* 1960; Parry's thesis 1928 | the reviews on `gr-129`; the Milman Parry Collection's own page (`gr-129`, `gr-133`) |
-| Rhapsodes at Athens and Syracuse | the Panathenaic rule c. 560 – 510 BCE; Cynaethus at Syracuse 504 – 501 BCE; Lycurgus's speech 330 BCE | Lycurgus, *Against Leocrates* 102, and Nagy for the rule; Collins for Cynaethus (`gr-134`) |
-| Homeric society: the Dark Age reading | c. 1100 – 800 BCE | one reading among several, as Elmer's and Papadopoulos's reviews give it (`gr-135`) |
-| basileus rises from palace headman to leading man | c. 1200 – 1000 BCE | Rutter, Lesson 25 (`gr-139`) |
-| Hesiod; *Theogony*; *Works and Days* | c. 700 BCE | Howe's review of Edwards and Scodel's of Koning for the poet; Cook's review of Latacz for the poems (`gr-140` – `gr-143`). Flores (via `gr-143`'s source 5) puts *Works and Days* in the 7th century; the collection keeps c. 700 |
-| Greek alphabet | adopted c. 800 BCE (the usual date); oldest finds c. 750 – 700 BCE | Lang's review of Powell; Waal 2018, who argues for an arrival by the 11th century BCE, which `gr-144` gives in prose only |
-| The earliest alphabetic writing | a flask from Gabii c. 825 BCE at the latest; Phrygian at Gordion c. 800 BCE; Methone and the Dipylon inscription 8th century BCE; Nestor's Cup c. 750 – 700 BCE; the Marsiliana tablet c. 700 BCE; left to right the rule from c. 500 BCE | Waal 2018 (`gr-144`, its table; the last from the card's own source 6) |
-| Phoenician alphabet | its own script on the Phoenician coast by c. 1000 BCE; Ugarit's cuneiform alphabet from c. 1400 BCE | Waal 2018 (`gr-145`) |
-| Dipylon inscription | the jug c. 740 BCE; found 1871 | Cardin 2017; Galanakis for the 1871 dig (`gr-146`) |
-| Nestor's Cup | made c. 730 BCE; buried c. 720 BCE | Gigante et al. 2021 (`gr-147`); `gr-132`'s "c. 750 – 700 BCE" is the same tomb's broader bracket |
-| Pithekoussai | Greek goods in Campania by c. 780 BCE; large settlement by c. 750 BCE | Turfa's review of Ridgway (`gr-148`, `gr-150`) |
-| Al Mina | earliest Greek pots c. 800 BCE; founded a little before 750 BCE; Unqi made an Assyrian province 738 BCE | Vacek 2012 (`gr-149`) |
+| Homeric Question, modern | Wolf's *Prolegomena* 1795; Parry's fieldwork 1933 – 1935; *The Singer of Tales* 1960; Parry's thesis 1928 | the reviews on `gr-129`; the Milman Parry Collection's own page (`gr-129`, `gr-133`); the oral explanation of the formulas dates from Parry's papers of the 1930s, not the thesis (Finkelberg 2004) |
+| Rhapsodes at Athens and Syracuse | the Homer-only law c. 560 – 510 BCE; the relay rule undated, credited to Hipparchus or to Solon; Cynaethus at Syracuse 504 – 501 BCE | the note on Lycurgus, *Against Leocrates* 102; Collins 2004 for the two authors of the rule, Collins 2001 for Cynaethus (`gr-134`) |
+| Homeric society | one reading c. 1000 – 800 BCE; others the 8th or the early 7th century BCE; others a mixture of ages | Snodgrass 1974 for the 10th and 9th centuries; Elmer 2017; van Wees in Lloyd 2014 (`gr-135`) |
+| basileus | *qa-si-re-u* in Linear B c. 1400 – 1200 BCE; the local chiefs the highest rulers after c. 1200 BCE; a royal title for Alexander's successors from 306 BCE | Palaima; Judson 2022; Plutarch, *Demetrius* 18 (`gr-080`, `gr-139`) |
+| Hesiod; *Theogony*; *Works and Days* | the poet c. 700 BCE; the *Theogony* c. 700 – 650 BCE (c. 730 was an estimate of 1966, since given up); the *Works and Days* c. 700 – 650 BCE | Clay and Vergados 2026, 2; Gainsford 2015, 5 and 9 (West 1966, Janko, West 2012, Kõiv 2011); `gr-140` – `gr-142`. "c. 700 BCE" stands as the conventional date on the myth cards |
+| Ascra | very small c. 700 BCE; 11 hectares and about 1,300 people in Classical times; destroyed by Thespiae in the 7th or the 4th century BCE, if at all | Bintliff 1996, 196–99; Clay and Vergados 2026, 4 (`gr-143`) |
+| Greek alphabet | adopted c. 800 BCE or in the century before (the usual view; proposals run from the 14th to the 8th century BCE); early finds c. 800 – 750 BCE from Lefkandi and Eretria, disputed, and secure only after c. 750 BCE | Elvira Astoreca 2021, 7–9; Steele 2026, 59–61; Waal 2019 (`gr-144`) |
+| The earliest alphabetic writing | a vase from Gabii c. 825 – 775 BCE; Phrygian at Gordion c. 800 BCE; Methone and the Dipylon inscription 8th century BCE; Nestor's Cup c. 730 BCE; the Marsiliana tablet early 7th century BCE; left to right the rule from c. 500 BCE | Steele 2026; Waal 2019 (`gr-144`, its table) |
+| Phoenician alphabet | signs from Egypt and Sinai early in the 2nd millennium BCE; the Lachish sherd 15th century BCE; the fixed 22 letters c. 1000 BCE | Lam 2010; Höflmayer et al. 2021 (`gr-145`) |
+| Dipylon inscription | the jug c. 740 BCE; found 1871 in the cemetery by the Eriai Gate, not at the Dipylon | Cullhed 2021; Alexandridou 2022; Galanakis for the 1871 dig (`gr-146`) |
+| Nestor's Cup | made c. 730 BCE; buried c. 720 BCE | Gigante et al. 2021 (`gr-147`); `gr-132`'s "c. 750 – 700 BCE" is the same tomb's broader bracket; the burnt bones are of at least three people, none evidently a child (Gigante et al. 2021) |
+| Pithekoussai | Greek goods in Campania by c. 780 BCE; Euboeans at Cumae for a season c. 775 – 750 BCE; founded c. 760 – 750 BCE | D'Acunto et al. 2021; Turfa's review of Ridgway for 780 (`gr-148`, `gr-150`) |
+| Al Mina | first Aegean links c. 825 – 800 BCE; founded c. 800 BCE, certainly before 750; Unqi made an Assyrian province 738 BCE; Ionian pottery takes over by c. 670 BCE | Radner and Vacek 2020, 145 (`gr-149`) |
 | Phoenicians at Kommos | from c. 900 BCE; over before c. 600 BCE | Haggis's review of *Kommos IV*; Lamaze's review of Muñoz Sogas (`gr-151`) |
-| Ionian migration | Miletus settled c. 1050 BCE; Ephesus founded in the mid-11th century BCE | Smith's review of Gorman; Rzepka's review, reporting Kerschner (`gr-152`) |
-| Aeolian migration | no BCE date: Strabo dates it only as four generations before the Ionian migration | `gr-153` keeps an empty date line |
-| Return of the Heracleidae in Spartan genealogy | perhaps as early as c. 700 BCE (an earliest date, not "by") | Larson's review of Kõiv (`gr-155`); `gr-234` carried the same misreading as "by" and was corrected in B25 ("Earliest claim c. 700 BCE") |
+| Ionian migration | Eratosthenes: 140 years after Troy (1184/3 BCE), so 1044/3 BCE; pots like Athens' at Miletus c. 1050 BCE; the story first attested in the 6th century BCE; no single large migration in the finds | Möller 2005, 246–50; Smith's review of Gorman; Mac Sweeney 2017 (`gr-152`) |
+| Phoenicians in the Aegean | jars at Kommos from the late 10th century BCE; an inscribed bowl at Knossos 920 – 875 BCE; the pillar shrine c. 800 BCE; visits end before c. 600 BCE | Bourogiannis 2018; Haggis; Lamaze (`gr-151`) |
+| Aeolian migration | no BCE date: Strabo dates it only as four generations before the Ionian migration | Strabo 13.1.3; no trace of newcomers in the early 1st millennium BCE, Rose 2008 (`gr-153`) |
+| Dorian invasion (abandoned theory) | the palaces fall c. 1200 BCE; the ancient date 1104/3 BCE is Eratosthenes' Troy less 80 years | Möller 2005, 246–50; Hall 2003, 143–44 (`gr-154`) |
+| Return of the Heracleidae | the story attested in the 7th century BCE (Tyrtaeus); the sharing out of the Peloponnese first in 462 BCE (Pindar); the ancient date 80 years after Troy | Luraghi 2014, 141–43; Möller 2005 (`gr-155`) |
 | Koine spreads | c. 400 – 300 BCE | Buck 1910 (`gr-156`) |
 | Opheltas spit | c. 1050 – 950 BCE; Megalopolis decree in Arcadian c. 200 BCE | Petrakis's review of Steele; Buck (`gr-157`) |
-| Cypriot city-kingdoms | first recorded c. 707 BCE (Sargon II); Kition's last king killed 312 BCE | Körner's and Gill's reviews (`gr-158`) |
-| Cypriot syllabary | c. 800 – 300 BCE; gone by the 1st century BCE | Willi's and Körner's reviews (`gr-159`) |
-| Synoecisms | Elis c. 471 BCE; Rhodes 408/7 BCE; Megalopolis 371 BCE | the reviews on `gr-160` (prose only; the card is undatable) |
-| Rise of the polis | c. 800 – 700 BCE on one view; the Copenhagen inventory covers c. 650 – 323 BCE | Vlassopoulos's review of Hall; the reviews of Hansen and Nielsen (`gr-161`) |
-| Olympia | cult from c. 900 BCE; first games 776 BCE by tradition; Elis in charge from at least 550 BCE; temple of Zeus 470 – 456 BCE | Giaccone's and Kennell's reviews; Odysseus (Vikatou) (`gr-163`) |
-| Delphi | first offerings just before 800 BCE, cult c. 800 – 700 BCE; first stone temple c. 600 BCE; burnt 548 BCE | Childs's and Kennell's reviews; Odysseus (Partida), whose "394 BC" for the precinct's destruction is a misprint and is not used (`gr-164`) |
-| Heraion of Samos | Rhoikos temple c. 570 – 560 BCE; great altar c. 560 BCE; Polycrates' temple 538 – 522 BCE | Viglaki-Sofianou (Odysseus) and Herodotus 3.60 (`gr-165`) |
-| Perachora | Corinth takes it c. 750 – 725 BCE; Limenia precinct c. 750 BCE; declines after 146 BCE | Stroud, *Princeton Encyclopedia*; Tomlinson (`gr-166`) |
+| Greek dialects | Mycenaean c. 1400 – 1200 BCE; the koine spreads c. 400 – 300 BCE | van Beek 2022; Buck (`gr-156`) |
+| Cypriot city-kingdoms | first recorded c. 707 BCE, seven kings (Sargon II); ten kings 673/2 BCE (Esarhaddon); nine c. 350 BCE; Kition's last king killed 312 BCE; all gone c. 310 BCE | Cannavò; Markou; Christodoulou (`gr-158`) |
+| Cypriot syllabary | c. 800 – 300 BCE; gone by the 1st century BCE | Willi's and Körner's reviews (`gr-159`); deciphered 1871 – 1876 with the help of a bilingual found in 1869 (Perna) |
+| Synoecisms | Elis c. 471 BCE, though already a town; Rhodes 408/7 BCE; Megalopolis after Leuctra, 371 BCE (`gr-674`: 371 or 368) | the sources of `gr-160`, whose data section dates only its examples |
+| Rise of the polis | c. 800 – 700 BCE on the usual view, slow growth before and firm institutions from shortly after 700 BCE on another; the Copenhagen inventory of 1,035 covers c. 650 – 323 BCE | Vlassopoulos's review of Hall; Ma 2016; the reviews of Hansen and Nielsen (`gr-161`) |
+| Aetolian defeat of Athens | 426 BCE; about 120 Athenian heavy infantry killed, not 300 | Thucydides 3.98 (`gr-162`) |
+| Olympia | cult from the late 11th century BCE; first games 776 BCE by tradition (Hippias of Elis, c. 400 BCE); wells from the early 7th century BCE; Elis in charge from at least 550 BCE; temple of Zeus c. 470 – 456 BCE; Phidias's Zeus c. 430 BCE; the games end in the early 5th century CE, not in 393 | Childs's, Giaccone's, Brunet's and the Kennells' reviews (`gr-163`) |
+| Delphi | earliest offerings late 9th century BCE; Pythian Games from 586 or 582 BCE; temple burnt 548/547 BCE and ruined by a landslide c. 373 BCE; the First Sacred War (c. 590 BCE) doubted | Childs's and Kennell's reviews; Vanden Broeck-Parant 2021; Bowden 2020 (`gr-164`) |
+| Heraion of Samos | cult from c. 1700 BCE; first temple c. 680 BCE, no longer the 8th century BCE; Rhoikos temple c. 570 BCE; Polycrates' temple from c. 530 BCE, never finished | Papalexandrou's and Sapirstein's reviews; Scott 2015 (`gr-165`) |
+| Perachora | first temple c. 800 BCE; new harbour temple c. 525 – 500 BCE; almost dies out after 146 BCE; one sanctuary, of Hera Akraia; Megara's early ownership is only a theory | the official site page; Salmon 1972; Økland 2023 (`gr-166`) |
 | Wealth moves from graves to sanctuaries | c. 750 BCE (the Corinthia) | Owen's review (`gr-167`, `gr-170`) |
-| Mantiklos "Apollo" | c. 700 – 675 BCE | the Museum of Fine Arts, Boston (`gr-167`) |
-| Tripod dedications | grow from c. 900 BCE, fast after 800; fade at Olympia c. 700 – 600 BCE | Jones's, Hochscheid's and Hamilton's reviews (`gr-168`) |
-| Warrior burials | bent swords at Athens c. 950 – 850 BCE; the Eretria West Gate plot c. 710 – 680 BCE | Lloyd 2014 (`gr-169`) |
-| Eighth-century revival | turning point c. 750 BCE | Owen's review (`gr-170`) |
+| Mantiklos "Apollo" | c. 700 – 675 BCE | Preiswerk 2024, 178 (`gr-167`) |
+| Tripod dedications | grow from c. 900 BCE, fast after 800; human figures from c. 750 BCE; fade at Olympia c. 700 – 600 BCE | Jones's and Hamilton's reviews; Turbeville 2019; Rönnberg 2019/20 (`gr-168`) |
+| Warrior burials | a new sequence from the 11th century BCE at Athens; the Agora grave c. 900 BCE; bent swords c. 950 – 850 BCE; the Argos panoply c. 750 – 700 BCE; the custom ends at Argos c. 700 BCE; the Eretria plot c. 710 – 680 BCE | Lloyd 2014; Blegen 1952; Courbin 1957 (`gr-169`) |
+| Eighth-century revival | c. 800 – 700 BCE, quickening c. 750 BCE; the city-state mostly 7th century BCE; growth of Attica at most 0.3 – 0.4% a year | Knodell 2021, 193 and 235; Hatzimavroudi 2004 for Scheidel's figure (`gr-170`) |
 
 ## The polis, colonisation and Sparta (confirmed by B19–B29, `gr-171` – `gr-275`)
 
@@ -257,26 +266,32 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 
 | period or event | the collection says | source |
 |---|---|---|
-| Dreros law | inscribed c. 650 BCE | Youni; Papakonstantinou's review of Gagarin (`gr-171`) |
-| Hoplite panoply | common by the mid-7th century BCE; bronze panoply worn from c. 725 BCE; Corinthian helmet most worn c. 580 – 500 BCE, going out c. 500 – 475 BCE | Howe's review of Snodgrass (`gr-180`); Lanphier 2025 (`gr-183`) |
-| Massed phalanx | by 700 BCE | Lanphier 2025 (`gr-181`) |
-| Double-grip shield | emerged c. 720 – 700 BCE | Daly's review of van Wees (`gr-182`) |
-| Hoplite reform | arms visible c. 700 BCE; decisive change c. 650 – 640 BCE on one view; the orthodox account from 1947 | Lloyd 2014; Sears's review (`gr-184`) |
-| Chigi vase | painted c. 650 – 640 BCE; excavated 1882 | Powell's review of Giuliani; Rasmussen 2013 (`gr-185`) |
-| Orthagorids of Sicyon; Cypselids of Corinth | from c. 670 BCE; from c. 655 BCE | Rackham's notes to Aristotle, *Politics* 1315b (`gr-186`, `gr-187`) |
-| Periander | ruled c. 626 – 585 BCE; a lower chronology ends the dynasty c. 550 – 540 BCE | Rackham's note to *Politics* 1284a; Mosshammer's review of Lapini (`gr-188`) |
-| Corinth | Neolithic c. 6500 – 3250 BCE; temple of Apollo c. 560 BCE; razed 146 BCE; refounded 44 BCE (Strabo 8.6.23 for the razing by Mummius and the refounding by Caesar) | Koursoumis (Odysseus); Strabo (`gr-189`) |
-| Diolkos | built in the 6th century BCE; Roman fleet hauled 102 BCE; Nero's canal 66 – 68 CE | the ministry's Diolkos page; Slane's review of Pettegrew (`gr-190`) |
+| Dreros | temple of Apollo early 8th century BCE; its hammered bronzes c. 700 BCE; the law on the kosmos c. 650 – 600 BCE; destroyed by Lyttos c. 200 BCE; its agora is Hellenistic | Youni; Diener 2016; Kotsonas 2022; Morgan 2024 (`gr-171`) |
+| Chora, land divided by plan | Metapontum c. 450 BCE; Chersonesos c. 350 – 300 BCE | Attema 2025; Stolba and Andresen 2015 (`gr-172`) |
+| Agoras | Megara Hyblaia, public ground from the 8th century BCE; the famous square at Athens c. 600 – 500 BCE, by some after 500 (disputed) | Papadopoulos 1996; the sources of `gr-174` |
+| Citizen numbers | Athens c. 60,000 in 431 BCE and c. 30,000 in the later 4th century BCE, both estimates; Spartan homoioi about 8,000 in 480 BCE | van Wees 2018 and Lape 2000, for Hansen; Doran 2011 (`gr-175`) |
+| Hoplite panoply | bell cuirass from c. 725 BCE (Argos); the kit widespread by c. 650 BCE; the load perhaps 18 – 22 kg, not 32 kg or more; Lechaeum 390 BCE | Howe's review of Snodgrass; Krentz through Webb 2018; Sears 2010 (`gr-180`) |
+| Phylai, phratries and gene at Athens | ten tribes from 508/507 BCE, 12 from 307/306, 13 from c. 224 BCE; Draco's law 621/620 BCE; the Dekeleia decrees 396/395 BCE; the Salaminioi 363/362 BCE | Lambert; Attic Inscriptions Online, RO 5 and RO 37 (`gr-176` – `gr-178`) |
+| Massed phalanx | disputed: by 700 BCE at the latest on one view, closed ranks only c. 500 BCE on another; Mantinea 418 BCE; Leuctra 371 BCE, Thebans 50 deep against 12 | Lanphier 2025; Daly's review of van Wees; Xenophon, *Hellenica* 6.4.12 (`gr-181`) |
+| Double-grip shield | emerged c. 720 – 700 BCE | Daly's review of van Wees (`gr-182`); first known picture of its inside c. 690 – 670 BCE (D'Acunto 2013, 90) |
+| Corinthian helmet | invented c. 700 BCE; in most vase pictures c. 580 – 500 BCE; fading c. 500 – 475 BCE | Prag et al. 2008; Lanphier 2025 (`gr-183`) |
+| Hoplite reform (a modern theory, doubted) | supposed change c. 700 – 650 BCE; the shield c. 720 – 700 BCE; closed ranks c. 500 BCE on the gradual view; the classic article 1947 | Sears's and Daly's reviews; Taylor 2017 (`gr-184`) |
+| Chigi vase | painted c. 650 – 640 BCE; found January 1882 (Hurwit says 1881) | D'Acunto 2013; Rasmussen 2013 (`gr-185`) |
+| Orthagorids of Sicyon; Cypselids of Corinth | Aristotle's 100 years for Sicyon, from c. 670 BCE by a translator's reckoning; Cypselus c. 657 – 627 BCE, conventional (counted from the mythical Return of the Heraclids; as late as c. 630 BCE possible); his chest at Olympia c. 580 – 570 BCE | Rackham's notes to Aristotle, *Politics* 1315b; the sources of `gr-187` (`gr-186`, `gr-187`) |
+| Periander | c. 627 – 587 BCE, conventional; 40 years in Diogenes Laertius, 44 in Aristotle; a low chronology ends the dynasty c. 550 – 540 BCE | the sources of `gr-188`; Mosshammer's review of Lapini |
+| Corinth | earliest finds c. 6500 – 5750 BCE, lasting settlement from c. 1000 BCE; Syracuse founded 733 BCE by tradition; standing temple of Apollo c. 560 – 540 BCE; sacked 146 BCE; refounded 44 BCE | American School excavation pages; Strabo 8.6.23 (`gr-189`) |
+| Diolkos | c. 600 BCE from pottery and letters, some stretches perhaps much later; fleets hauled 412, 220, 217, c. 207 and 102 BCE; cut 66 – 68 CE | Slane's review of Pettegrew and the other sources of `gr-190` |
 | Cleisthenes of Sicyon | ruled c. 600 – 569 BCE; Agariste married c. 575 BCE; the dynasty ended c. 520 – 505 BCE | Parker, *Tyche* 1992 (`gr-191`) |
-| Polycrates | tyrant of Samos 538 – 522 BCE | Viglaki-Sofianou (Odysseus), as `gr-165` (`gr-192`) |
-| Tunnel of Eupalinos | cut c. 550 – 540 BCE; rediscovered 1853 | Chatzidakis (Odysseus); Viglaki-Sofianou (`gr-193`) |
-| Pheidon of Argos | usually c. 675 BCE; Pausanias's eighth Olympiad, 748 BCE (`gr-244` gives Fragkaki's c. 670 BCE in an answer) | Lavelle's review of de Libero; Pausanias 6.22.2 (`gr-194`) |
-| Archaic Argos | dominant in the north-east Argolid in the late 8th century BCE; Sepeia often dated 494 BCE; a fourth tribe from c. 460 BCE | Larson's review of Kõiv; Franchi; Kierstead's review of Grote (`gr-195`) |
-| Aegina | independent c. 618 – 613 BCE; Salamis 480 BCE; walls and fleet taken c. 456 BCE; people expelled 431 BCE | Loomis's and Crane's reviews of Figueira (`gr-196`) |
+| Polycrates | tyrant of Samos c. 540 – 522 BCE (533 BCE in Eusebius; the early 540s on one recent view); killed at Magnesia at the end of 523 or the beginning of 522 BCE | Carty 2015; Iancu 2024 (`gr-192`) |
+| Tunnel of Eupalinos | c. 550 – 530 BCE, perhaps under Polycrates; 1,036 m; the channel found 1853, the tunnel cleared 1882 | Yoshitake 2012; Raepsaet; Apostol (`gr-193`) |
+| Pheidon of Argos | date unknown: 748 BCE in Pausanias (8th Olympiad), c. 600 BCE by Herodotus's story; modern views from the middle of the 8th to the first half of the 6th century BCE; the change to 668 BCE is rejected by Kõiv (`gr-244` gives Fragkaki's c. 670 BCE in an answer) | Kõiv 2000; Pausanias 6.22.2 (`gr-194`) |
+| Cleisthenes of Sicyon | c. 600 – 569 BCE, approximate; Pythian chariot victory 582 BCE; Agariste's wedding c. 575 – 570 BCE | Parker 1992 and the other sources of `gr-191` |
+| Archaic Argos | Asine destroyed c. 700 BCE; Hysiae 669 BCE, doubted by some; Thyrea lost c. 546 BCE; Sepeia c. 494 BCE; a fourth tribe from c. 460 BCE | Yioutsos 2017; Kõiv 2000; Jackson 2000; Kierstead's review of Grote (`gr-195`) |
+| Aegina | first coins c. 580 – 550 BCE; Aphaia sculptures c. 500 – 480 BCE, or after the Persian Wars on a newer view; Salamis 480 BCE; walls and fleet taken c. 456 BCE; people expelled 431 BCE | Haarer 2000; British Museum; Lloyd 2020; Loomis's review of Figueira (`gr-196`) |
 | Chalcis and Eretria | Chalcis founded in the 11th century BCE, Eretria in the 9th; Chalcis beaten by Athens 507 – 506 BCE; Eretria sacked 490 BCE | Domínguez's review of Parker; Munn's review (`gr-197`) |
-| Lelantine War | proposed dates c. 750 – 550 BCE; one reconstruction c. 710 – 650 BCE; Lefkandi burnt c. 700 BCE; Chalcis taken by Athens 506 BCE | Domínguez's review of Parker; Bershadsky (`gr-198`) |
-| Archaic Miletus | Ionians settle c. 1050 BCE (as `gr-152`); Ionian Revolt 499 – 494 BCE | Smith's review of Gorman (`gr-199`, `gr-200`) |
-| Ionia | classical Ionia 480 – 294 BCE | Mac Sweeney's review of Nudell (`gr-200`) |
+| Lelantine War | proposed dates c. 750 – 550 BCE; one reconstruction c. 710 – 650 BCE; outcome unknown, and doubted altogether by some; only one building at Lefkandi is known to have burned; West Gate graves at Eretria c. 710 – 680 BCE; Chalcis beaten by Athens 506 BCE; Eretria sacked 490 BCE | Domínguez's review of Parker; Lloyd 2014; Knodell 2021; Bershadsky (`gr-197`, `gr-198`) |
+| Archaic Miletus | Ionians settle c. 1050 BCE (as `gr-152`); leading city of Ionia by 700 BCE; revolt 499 BCE, sacked 494 BCE | Smith's review of Gorman; Badian, *Encyclopaedia Iranica* (`gr-199`) |
+| Ionia | settled c. 1000 BCE; Cyrus defeats Lydia probably 547 BCE; revolt 499 – 493 BCE; the league's date is open | Badian and Dandamayev, *Encyclopaedia Iranica*; Mac Sweeney 2017 (`gr-200`) |
 | Panionion | the League perhaps founded c. 600 BCE, if the site near Melia is right | Demetriou's review (`gr-201`) |
 | Artemision at Ephesus | archaic temple c. 560 – 550 BCE; burnt 356 BCE; Goths 262 CE; found 1870 | Townsend's and Naerebout's reviews; Wendt (`gr-202`) |
 | Greek colonisation | began in the 8th century BCE; Corcyra 733 BCE; most Black Sea cities in the 7th – 6th centuries BCE | Hodos's review; Thucydides 6.3–4; Baebler's review (`gr-203`, `gr-218`) |
@@ -1373,92 +1388,102 @@ gr-097: 1450; 1200
 gr-098: 1400; 1315; 1200
 gr-099: 1300; 1250; 1200; 1100; 1931
 gr-100: 1350; 1200
-gr-101: 1250; 1200
-gr-102: 1750; 1200; 334
-gr-103: 1300
-gr-104: 1500; 1400
-gr-105: 1360; 1320
+gr-101: 1200
+gr-102: 3000; 1750; 1200; 334
+gr-103: 1300; 1230; 1180
+gr-104: 1500; 1400; 1250; 1175
+gr-105: 480; 334
 gr-106: 1400; 1209; 1280
-gr-107: 1250; 1150; 1200; 1175
-gr-108: 1188; 1177
+gr-107: 1250; 1150; 1200; 1175; 1198; 1196
+gr-108: 1219; 1208; 1188; 1177
 gr-109: 1200; 1180
 gr-110: 1200; 1050; 1150; 1125
-gr-111: 1050; 700; 900
+gr-111: 1050; 700; 900; 1000
 gr-112: 1070; 1000
-gr-113: 1050; 900; 1020; 1000
+gr-113: 1050; 900; 1020; 1000; 950
 gr-114: 900; 700; 760
-gr-115: 1200; 1100
-gr-116: 2100; 1050; 825
-gr-117: 950; 1981
+gr-115: 1200; 1100; 1000
+gr-116: 2100; 1050; 825; 700
+gr-117: 950
 gr-118: 1600; 1200; 1075; 750
 gr-119: 1015; 925; 700
 gr-120: 1200; 900
-gr-121: 1150; 1100
-gr-122: 1150; 1100; 750; 700
-gr-123: 1100; 700; 1870
-gr-124: 760; 750; 755
-gr-125: 900; 700
-gr-126: 900; 700; 500; 400
-gr-127: 700
-gr-128: 700; 500
+gr-121: 1200; 1100; 1050; 1000; 760; 700
+gr-122: 2000; 1700; 1070
+gr-123: 500; 431; 430; 1870
+gr-124: 760; 750
+gr-125: 900; 760; 700
+gr-126: 800; 600; 500; 400; 100
+gr-127: 1300; 1200; 700
+gr-128: 760; 640
 gr-129: 1795; 1933; 1935; 1960
-gr-130: 700
-gr-131: 700
+gr-130: 760; 640; 400; 200; 900; 1000
+gr-131: 760; 630
 gr-132: 750; 700
-gr-133: 700; 1928; 1933; 1935
-gr-134: 560; 510; 504; 501; 330
-gr-135: 1100; 800; 700
-gr-139: 1200; 1000
+gr-133: 1928; 1933; 1935; 1960
+gr-134: 560; 510; 504; 501
+gr-135: 1000; 800
+gr-139: 1400; 1200; 306
 gr-140: 700
-gr-141: 700
-gr-142: 700
+gr-141: 700; 650
+gr-142: 700; 650
 gr-143: 700
-gr-144: 800; 750; 700; 500
+gr-144: 800; 750; 500
 gr-145: 1000
 gr-146: 740; 1871
 gr-147: 730; 720
-gr-148: 780; 750
+gr-148: 780; 760; 750
 gr-149: 800; 738; 539; 301
 gr-150: 950; 780
-gr-151: 900; 600
+gr-151: 920; 875; 800; 600
 gr-152: 1050
-gr-154: 1200
-gr-155: 700
-gr-156: 400; 300
+gr-154: 1200; 1104
+gr-155: 462
+gr-156: 1400; 1200; 400; 300
 gr-157: 1050; 950; 200
-gr-158: 707; 312
-gr-159: 800; 300
+gr-158: 707; 673; 312; 310
+gr-159: 800; 300; 1871; 1876
+gr-160: 408; 371
 gr-161: 800; 700; 650; 323
-gr-163: 900; 776; 470; 456
-gr-164: 800; 700; 600; 548
-gr-165: 570; 560; 538; 522
-gr-166: 750; 725; 146
-gr-167: 750; 700; 675
+gr-162: 426
+gr-163: 776; 470; 456; 430
+gr-164: 586; 582; 548; 373
+gr-165: 1700; 680; 570; 530
+gr-166: 800; 525; 500; 146
+gr-167: 800; 700; 675
 gr-168: 900; 700; 600
-gr-169: 950; 850; 710; 680
-gr-170: 750
-gr-171: 650
-gr-180: 390
-gr-181: 700; 418; 371
-gr-182: 720; 700; 425
-gr-183: 725; 580; 500; 475
-gr-184: 700; 650; 640; 1947
+gr-169: 950; 850; 750; 700; 710; 680
+gr-170: 800; 700; 750
+gr-171: 650; 600; 200
+gr-172: 350; 300
+gr-173: 447; 438
+gr-174: 600; 500
+gr-175: 451; 431
+gr-176: 508; 307; 224
+gr-177: 621; 396
+gr-178: 363
+gr-179: 594
+gr-180: 725; 650
+gr-181: 700; 500; 418; 371
+gr-182: 720; 700
+gr-183: 700; 580; 500; 475
+gr-184: 720; 700; 500; 1947
 gr-185: 650; 640; 1882
-gr-186: 670; 655
-gr-187: 655
-gr-188: 626; 585
-gr-189: 6500; 3250; 560; 146; 44
-gr-190: 102; 66; 68
-gr-191: 600; 569; 575
-gr-192: 538; 522
-gr-193: 550; 540; 1853
-gr-194: 748; 675
-gr-195: 669; 494
-gr-196: 618; 613; 480; 456; 431
-gr-197: 507; 506; 490
+gr-186: 650
+gr-187: 657; 627
+gr-188: 627; 587
+gr-189: 733; 560; 540; 146; 44
+gr-190: 600; 207; 102; 66; 68
+gr-191: 600; 569; 582
+gr-192: 540; 522
+gr-193: 550; 530
+gr-194: 748
+gr-195: 700; 546; 494
+gr-196: 580; 550; 480; 456; 431
+gr-197: 710; 680; 506; 490
 gr-198: 710; 650
-gr-199: 1050
-gr-200: 499; 494; 480; 294
+gr-199: 1050; 499; 494
+gr-200: 1000; 499; 493
 gr-201: 600
 gr-202: 560; 550; 356; 1870
 gr-203: 733
