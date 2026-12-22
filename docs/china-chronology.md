@@ -480,9 +480,6 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | event | the collection says | source |
 |---|---|---|
 | the fall of the Qin: the revolt / the surrender / also dated | 209 BCE / 206 BCE / 207 BCE | `cnh-212`, as `cnh-191` |
-| tuntian revived / abolished by Wei / again by Jin | 196 CE / 264 CE / 266 CE | `cnh-287` |
-| the nine-rank system introduced | c. 220 CE | `cnh-288` |
-| the Records compiled / Pei Songzhi's commentary | c. 280 – 297 CE / 429 CE | `cnh-290` |
 | the Romance: the oldest preface / first printed / the Mao revision | 1494 / 1522 / c. 1679 | West; Theobald (`cnh-291`) |
 | the Jin dynasty / also dated / Western / Eastern | 266 – 420 CE / 265 – 420 CE / 266 – 316 CE / 317 – 420 CE | `cnh-293` |
 | the conquest of Wu / the surrender | 279 – 280 CE / 1 May 280 CE | de Crespigny (`cnh-295`) |
@@ -505,11 +502,7 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | Feast at Hong Gate | 206 BCE (12th month: 11 Jan–9 Feb, Chavannes) | Chavannes 355; Shiji ch. 7, 8, 55, 95 (`cnh-217`) |
 | Han founding settlement | 202 BCE; allied kings replaced by 195 BCE, except Changsha | Major & Cook 200–201; Loewe (`cnh-219`) |
 | Empress Lü | regent 188–180 BCE; d. 180 BCE; birth unknown | Major & Cook 200, 203 (`cnh-220`) |
-| the Shuihudi texts: buried / found | c. 217 BCE / 1975 | Harkness; Liang Ting (`cnh-201`) |
-| the burning of the books / the killing of the scholars | 213 BCE / 212 BCE (the *Shiji*’s; doubted) | the *Shiji* chaps. 6, 118, 121; Major and Cook 187–88; Li Kaiyuan (`cnh-202`) |
-| the imperial highways / the Straight Road | 220 BCE / ordered 212 BCE, used 210 BCE though “not finished” | the *Shiji* chaps. 6 and 88 (`cnh-203`) |
 | the Lingqu canal | ordered for the invasion of 214 BCE (Korolkov) / finished 214 BCE (Major and Cook) / begun 218 BCE (Yan and Li) | `cnh-204`, `cnh-191` |
-| the conquest of the south | 220 – 214 BCE (de Crespigny) / begun 221 BCE (Yan and Li) / the mountains crossed 214 BCE (Korolkov); commanderies 214 BCE | `cnh-205` |
 | Equable transport: first offices; empire-wide | 115 BCE; 110 BCE | Schefold 2017, 3; Tanrıkut 2023, 183; Shiji 30 (`cnh-236`) |
 | Dong Zhongshu | c. 179–104 BCE or c. 195–115 BCE (also c. 198–107); memorials 140, 134 or 124 BCE, disputed | Buljan 2020, 3; Major and Cook 2017, 208; Liu 2024, 97–98; Eno 2010, 13 (`cnh-237`) |
 | Taixue | official pupils 124 BCE; rebuilt at Luoyang 29 CE; restored 131 CE; ‘30,000 students’ claimed under Emperor Huan (r. 146–168 CE) | Hanshu 6, 88; de Crespigny 2006, 57–58, and 2008, 35–38; Zhao Lu 2013, 197–99 (`cnh-239`) |
@@ -548,7 +541,6 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | Kunyang | summer 23 CE (the sixth month) | *Hanshu* 99C; *Hou Hanshu* 1; de Crespigny (`cnh-252`) |
 | Eastern (Later) Han | 25–220 CE; court moved to Chang’an 190 CE | Major & Cook 249–57; de Crespigny (`cnh-253`) |
 | Emperor Guangwu (Liu Xiu) | b. 5 BCE; r. 25–57 CE; academy 29; civil war won 36 | Li 2026; de Crespigny 2006, 57; *Hou Hanshu* 1 (`cnh-254`) |
-| Chengjia (Gongsun Shu) | king 24, emperor 25, fell late 36 CE | *Hou Hanshu* 13; Major & Cook 250; Farmer 2020 (`cnh-255`) |
 | Ban Zhao | c. 45 – c. 117 CE, both estimated; 92 Ban Gu’s death | Theobald; *Hou Hanshu* 84 gives only ‘over 70’ (`cnh-261`) |
 | Cai Lun | paper reported 105; marquis 114; d. 121 CE; birth unrecorded | *Hou Hanshu* 78; Theobald 2016 (`cnh-262`) |
 | Zhang Heng | 78–139 CE; seismoscope 132; Longxi earthquake 134 (one study; formerly 138) | *Hou Hanshu* 59; Hsiao and Yan 2009; Feng and Yu 2006 (`cnh-263`) |
@@ -563,19 +555,30 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | Dong Zhuo | seizes the court Sept. 189; Chancellor of State Nov. 189; court moved and Luoyang burned spring 190; Grand Preceptor 191; killed 22 May 192 | To Establish Peace; Bielenstein 1976, 89 (`cnh-270`) |
 | Yuan Shao: leader of the alliance / General-in-Chief / death | early 190 / offered late 196, conferred third month 197 / 28 June 202 CE (birth unknown) | *Zizhi tongjian* 59–64 with de Crespigny’s notes; *Hou Hanshu* 9 (`cnh-271`) |
 | Emperor Xian: born / enthroned / abdicated / died | 181 / 28 September 189 / late 220 (25 November or 11 December) / 21 April 234 CE | *Zizhi tongjian* with de Crespigny’s notes; *Hou Hanshu* 9 (`cnh-272`) |
-| Three Kingdoms: start / third emperor / Shu falls / Jin founded / Wu falls | 220 / 23 June 229 / 263 / 4 February 266 / 280 CE | de Crespigny 1991, 17–18, 23, 35 (`cnh-273`) |
 | Cao Cao: born / Chancellor / Duke / King / died | 155 / 208 / fifth month 213 / fifth month 216 / 15 March 220 CE | *Zizhi tongjian* 65–69 with de Crespigny’s notes; *Sanguozhi* 1 (`cnh-274`) |
 | Guandu | eighth to tenth month of 200 CE at the camps; Wuchao burned in the tenth month | *Zizhi tongjian* 63; *Sanguozhi* 1, 6 (`cnh-275`) |
-| the Battle of Red Cliffs | winter 208–209 CE (probably about the end of 208) | de Crespigny, *Generals of the South*, 215–16 (`cnh-276`) |
 | Cao Wei: founded / Sima coup / conquers Shu Han / ends | 11 December 220 / early 249 / winter 263 / 4 February 266 (often given as 265) | de Crespigny 1991, 12, 23, 34–35 (`cnh-277`) |
 | Cao Pi: born / heir / emperor / died | winter 187 / 217 / 11 December 220 / 29 June 226 CE | *Sanguozhi* 2; de Crespigny 1991, 11–12, 32 (`cnh-278`) |
-| Shu Han: Chengdu taken / founded / Zhuge Liang dies / surrenders | 214 / 15 May 221 / 234 / winter 263 CE | de Crespigny 1991, 12, 21–23 (`cnh-279`) |
-| Liu Bei: born / takes Chengdu / emperor / defeated at Yiling / died | 161 / summer 214 / 15 May 221 / summer 222 / June 223 CE | *Sanguozhi* 32; de Crespigny 1991, 12–13, 21–22 (`cnh-280`) |
 | Zhuge Liang | 181 – 234 CE; joins Liu Bei 207; mission to Sun Quan 208; regent 223 – 234; south subdued 225; five campaigns 228 – 234 | Tillman 2002, 60; de Crespigny 1991, 22; Sanguozhi 35 (`cnh-281`) |
 | Longzhong Plan | 207 CE (Jian'an 12); Yi won 214; Jing lost 219 | To Establish Peace 363–66; de Crespigny 1991, 12, 22 (`cnh-282`) |
-| Zhuge Liang's Northern Expeditions | spring 228, winter 228, 229, 231, 234 CE (five); at Hanzhong 227; Wudu and Yinping 229; death autumn 234 | Sanguozhi 35; Tillman 2002, 60 (`cnh-283`) |
 | Eastern Wu | King of Wu 221; independent autumn 222; emperor 23 June 229; capital to Jianye autumn 229; fleet to Yizhou 230; surrender spring 280 | Generals of the South 334, 352, 365, 372; de Crespigny 1991, 18 (`cnh-284`) |
 | Sun Quan | 182 – 252 CE; succeeds 200; Red Cliffs 208; takes Jing 219; King of Wu 221; independent 222; emperor 23 June 229; heir deposed 250 | Generals of the South 168, 334, 352, 372 (`cnh-285`) |
+| Chengjia (Gongsun Shu) | king 24, emperor 25, fell late 36 CE | *Hou Hanshu* 13; Major & Cook 250; Farmer 2020 (`cnh-255`) |
+| Three Kingdoms: start / third emperor / Shu falls / Jin founded / Wu falls | 220 / 23 June 229 / 263 / 4 February 266 / 280 CE | de Crespigny 1991, 17–18, 23, 35 (`cnh-273`) |
+| the Battle of Red Cliffs | winter 208–209 CE (probably about the end of 208) | de Crespigny, *Generals of the South*, 215–16 (`cnh-276`) |
+| Shu Han: Chengdu taken / founded / Zhuge Liang dies / surrenders | 214 / 15 May 221 / 234 / winter 263 CE | de Crespigny 1991, 12, 21–23 (`cnh-279`) |
+| Liu Bei: born / takes Chengdu / emperor / defeated at Yiling / died | 161 / summer 214 / 15 May 221 / summer 222 / June 223 CE | *Sanguozhi* 32; de Crespigny 1991, 12–13, 21–22 (`cnh-280`) |
+| Zhuge Liang's Northern Expeditions | spring 228, winter 228, 229, 231, 234 CE (five); at Hanzhong 227; Wudu and Yinping 229; death autumn 234 | Sanguozhi 35; Tillman 2002, 60 (`cnh-283`) |
+| the Shuihudi texts: buried / found | c. 217 BCE / 1975 | Harkness; Liang Ting (`cnh-201`) |
+| the burning of the books / the killing of the scholars | 213 BCE / 212 BCE (the *Shiji*’s; doubted) | the *Shiji* chaps. 6, 118, 121; Major and Cook 187–88; Li Kaiyuan (`cnh-202`) |
+| the imperial highways / the Straight Road | 220 BCE / ordered 212 BCE, used 210 BCE though “not finished” | the *Shiji* chaps. 6 and 88 (`cnh-203`) |
+| the Lingqu canal | ordered for the invasion of 214 BCE (Korolkov) / finished 214 BCE (Major and Cook) / begun 218 BCE (Yan and Li) | `cnh-204`, `cnh-191` |
+| the conquest of the south | 220 – 214 BCE (de Crespigny) / begun 221 BCE (Yan and Li) / the mountains crossed 214 BCE (Korolkov); commanderies 214 BCE | `cnh-205` |
+| Guan Yu | captured and kills Yan Liang 200; Fan 219; death in the 12th month of Jian’an 24, so 219 or early 220; rank of emperor c. 1615 (cnh-039: 1614 or 1615) | Generals of the South 312–20; To Establish Peace 554; FitzHerbert 190 (`cnh-286`) |
+| tuntian | first under Emperor Wu (r. 141–87 BCE), outposts 101 BCE; Zhao Chongguo 61 BCE; Cao Cao 196; turned into ordinary districts 264, confirmed 266 | EAH 1: 25–27, EAH 2: 146; Theobald; Sheng et al. 2020 (`cnh-287`) |
+| Nine-rank system | set up c. 220 under Cao Pi, credited to Chen Qun, earlier roots under Cao Cao; abolished under the Sui and Tang | EAH 1: 27–29; Theobald (`cnh-288`) |
+| Sima Yi | 179–251; staff of Cao Cao 208; regent 226; Meng Da 228; Liaodong 238; feigned illness 247; coup 249; grandson founds Jin 266 | EAH 1: 32–34; Jin shu 1 (`cnh-289`) |
+| Records of the Three Kingdoms | Chen Shou 233 – c. 297 or 300; written after 280 (Huayang guozhi); Pei Songzhi’s commentary ordered 428, presented 429 | Generals of the South 416–23 (`cnh-290`) |
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
@@ -1314,11 +1317,6 @@ cnh-207: 272; 214
 cnh-208: 247; 246; 210
 cnh-209: 1974
 cnh-210: 219; 210; 955
-cnh-201: 217; 1975
-cnh-202: 213; 212
-cnh-203: 220; 212
-cnh-204: 214
-cnh-205: 220; 214
 cnh-226: 209; 200
 cnh-227: 198; 133
 cnh-228: 123; 119
@@ -1342,7 +1340,6 @@ cnh-251: 18; 25; 27
 cnh-252: 23
 cnh-253: 25; 220
 cnh-254: 25; 57
-cnh-255: 25; 36
 cnh-261: 45; 117
 cnh-262: 105; 121
 cnh-263: 78; 132; 139
@@ -1352,16 +1349,27 @@ cnh-267: 289
 cnh-268: 184; 185
 cnh-269: 184
 cnh-270: 189; 190; 192
-cnh-276: 208; 209
 cnh-277: 220; 249; 263; 266
 cnh-278: 187; 217; 220; 226
-cnh-279: 221; 223; 234; 263
-cnh-280: 161; 214; 221; 222; 223
 cnh-281: 181; 207; 223; 228; 234
 cnh-282: 207; 219
-cnh-283: 228; 229; 234
 cnh-284: 222; 229; 280
 cnh-285: 182; 200; 208; 229; 252
+cnh-255: 25; 36
+cnh-276: 208; 209
+cnh-279: 221; 223; 234; 263
+cnh-280: 161; 214; 221; 222; 223
+cnh-283: 228; 229; 234
+cnh-201: 217; 1975
+cnh-202: 213; 212
+cnh-203: 220; 212
+cnh-204: 214
+cnh-205: 220; 214
+cnh-286: 200; 219; 220; 1615
+cnh-287: 141; 196; 264
+cnh-288: 220
+cnh-289: 179; 238; 249; 251; 266
+cnh-290: 280; 429
 cnh-302: 300; 313; 316; 317
 cnh-309: 337; 357; 385; 383
 cnh-312: 232; 310; 349

@@ -813,6 +813,7 @@
     "cnh-259": ["Four_Symbols"], "cnh-260": ["Yuan_dynasty"], "cnh-261": ["Four_Books"], "cnh-262": ["Guiyang", "Raga"], "cnh-263": ["Academy"],
     "cnh-264": ["Shun", "Talent_(measurement)"], "cnh-265": ["Shun", "Sun", "Great_power"], "cnh-268": ["Earth"], "cnh-269": ["Pax_Tokugawa"],
     "cnh-273": ["Shu_(Egyptian_god)"], "cnh-278": ["Taste"], "cnh-279": ["Shu_(Egyptian_god)"], "cnh-284": ["Sun"], "cnh-285": ["Sun", "Starets"],
+    "cnh-288": ["Landed_gentry_in_China"], "cnh-290": ["Shu_(Egyptian_god)"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
