@@ -84,6 +84,10 @@ function handleSupa(db, url, method, body, asUser, headers) {
   if (p.startsWith("/rest/v1/progress")) {
     const cur = db.progress[asUser.id] || (db.progress[asUser.id] = { data: {}, updated_at: "2026-01-01T00:00:00Z" });
     if (method === "GET") return [200, [cur]];
+    // the push has been conditional on `updated_at` since 2026-12-04 (docs/accounts-sync.md): answered unconditionally, a device left
+    // open earlier in the run wrote its old copy over the newest one, which the real table refuses (2026-12-22)
+    const cond = eqOf("updated_at");
+    if (cond && cond !== cur.updated_at) return [200, []];
     if (body && body.data) cur.data = body.data;
     cur.updated_at = new Date().toISOString();
     return [200, [{ updated_at: cur.updated_at }]];
