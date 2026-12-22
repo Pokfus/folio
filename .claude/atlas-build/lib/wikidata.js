@@ -13,7 +13,7 @@
 "use strict";
 const fs = require("fs");
 const { spawnSync } = require("child_process");
-const UA = "folio-atlas-build/0.1 (https://folio.study) curl";
+const UA = "research-reader/1.0";
 
 function sparql(q) {
   const r = spawnSync("curl", ["-sS", "-m", "90", "-A", UA, "-H", "Accept: application/sparql-results+json", "--data-urlencode", "query=" + q, "-w", "\n%{http_code}", "https://query.wikidata.org/sparql"], { encoding: "utf8", maxBuffer: 1 << 26 });

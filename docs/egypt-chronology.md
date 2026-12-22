@@ -98,8 +98,8 @@ from a page that prints it**, and is marked so with the batch and the source.
 | New Kingdom | c. 1550 – 1069 BCE | confirmed Dec 2026 (the Bibliotheca Alexandrina's kings list, which names Shaw 2000 as its source: its 18th, 19th and 20th Dynasties, 1550 – 1069) |
 | Third Intermediate Period | c. 1069 – 664 BCE | confirmed Dec 2026 (the same list) |
 | Late Period | 664 – 332 BCE | confirmed Dec 2026 (the same list) |
-| Ptolemaic Period | 332 – 30 BCE | provisional |
-| Roman Egypt | 30 BCE – 395 CE | provisional |
+| Ptolemaic Period | 332 – 30 BCE | confirmed Dec 2026 (a second kings list that names Shaw as its source; see "The 26th Dynasty to the Ptolemies") |
+| Roman Egypt | 30 BCE – 395 CE | confirmed Dec 2026 (the same list) |
 
 ## Spellings
 
@@ -316,6 +316,30 @@ Every year before 664 BCE takes `c.`. The list spells the names its own way; the
 that turns on them says that the order is disputed. (2) Many now make Takelot II a king of the Theban line beside the 22nd Dynasty, not one of its kings.
 (3) The rulers and seat of the 23rd Dynasty are disputed. (4) Piye's campaign in Egypt is c. 727 BCE on the house's figures (`eg-488`, `eg-489`).
 (5) The Assyrian sack of Thebes is c. 663 BCE; 664 and 661 are also printed.
+
+## The 26th Dynasty to the Ptolemies, king by king
+
+Added in Dec 2026 for `eg-501`–`eg-600`, before any card was written. Two lists that each name Shaw's *Oxford History* (2000) as their source
+were read against each other: the Bibliotheca Alexandrina's (above), which stops at Darius III, and the Ancient Egypt and Archaeology
+Web Site's, https://ancient-egypt.co.uk/people/pages/king%20list.htm, which runs on to the Ptolemies. They agree on every reign both print, but for
+one slip: the second repeats Apries's years for Amasis. From 664 BCE the second list's own note calls the dates "precise", so no "c.".
+
+| dynasty | BCE | kings |
+|---|---|---|
+| 26th | 664 – 525 | Necho I, local ruler, 672 – 664; Psamtik I 664 – 610; Necho II 610 – 595; Psamtik II 595 – 589; Apries 589 – 570; Amasis II 570 – 526; Psamtik III 526 – 525 |
+| 27th (First Persian Period) | 525 – 404 | Cambyses II 525 – 522; Darius I 522 – 486; Xerxes I 486 – 465; Artaxerxes I 465 – 424; Darius II 424 – 405; Artaxerxes II from 405 (in Persia to 359) |
+| 28th | 404 – 399 | Amyrtaeus 404 – 399 |
+| 29th | 399 – 380 | Nepherites I 399 – 393; Hakor (Achoris) 393 – 380; Nepherites II c. 380 |
+| 30th | 380 – 343 | Nectanebo I 380 – 362; Teos 362 – 360; Nectanebo II 360 – 343 |
+| 31st (Second Persian Period) | 343 – 332 | Artaxerxes III Ochus 343 – 338; Arses 338 – 336; Darius III 336 – 332 |
+| Macedonian kings | 332 – 305 | Alexander the Great 332 – 323; Philip Arrhidaeus 323 – 317; Alexander IV 317 – 310 |
+| Ptolemies | 305 – 30 | Ptolemy I Soter 305 – 285 (satrap from 323); II Philadelphus 285 – 246; III Euergetes 246 – 221; IV Philopator 221 – 205; V Epiphanes 205 – 180; VI Philometor 180 – 145; VII Neos Philopator 145; VIII Euergetes II (Physcon) 170 – 116; IX Soter II 116 – 107 and again 88 – 80; X Alexander I 107 – 88; XI Alexander II 80; XII Auletes 80 – 51; Cleopatra VII 51 – 30; XIII 51 – 47; XIV 47 – 44; XV Caesarion 44 – 30 |
+
+**Said so in the prose.** (1) Ptolemy VIII's 170 counts his joint rule with Ptolemy VI and Cleopatra II; he reigned in Egypt 170 – 163 and 145 – 116.
+(2) Cleopatra II and III have no line in the list; they ruled beside the kings. (3) Alexander IV was killed c. 310 (311 and 309 are also printed), and
+Egypt went on dating by him to 305. (4) Whether the accession of Ptolemy IV is put in 222 or 221, and of Ptolemy V in 205 or 204, depends on
+the reckoning; the house keeps 221 and 205. (5) Khabash, a rebel king of the 330s, and Horwennefer and Ankhwennefer, 205 – 186, stand in no king list.
+(6) The kings of Kush after the 25th Dynasty (`eg-503`–`eg-505`) have estimated dates only: always `c.`, and said to be estimates.
 
 ## Chronology pins
 
