@@ -554,10 +554,10 @@ Filled batch by batch, from the source each row names.
 | Borobudur: built / cleared / van Erp / UNESCO project | c. 780 – 850 / 1814 / 1907 – 1911 / 1973 – 1983 CE | Iwamoto; Krom (`wh-561`) |
 | Anuradhapura: village / capital / Chola conquest | c. 900 – 800 BCE / c. 400 – 300 BCE / 993 – 1017 CE | FU Berlin; Bebermeier et al.; Lucero et al.; Strickland; Sastri; Geiger (`wh-562`; `wh-563` and `wh-564` are `undatable`) |
 | Malacca Sultanate: founded / ruler made king / Portuguese took | c. 1400 / 1405 / August 1511 CE | OpenStax; Wade (Ming Shilu); Pires; Commentaries of Dalboquerque (`wh-565`) |
-| Ghana Empire: Awdaghust destroyed / al-Bakri wrote / Soso overtake it | 1054 or 1055 / c. 1068 / c. 1200 CE | de Medeiros; OpenStax; Niane (`wh-566`; the conquest of 1076 is not a date: Conrad and Fisher) |
+| Ghana Empire: Awdaghust sacked / al-Bakri wrote / Soso overtake it | 1054 or 1055 / c. 1068 / c. 1200 CE | de Medeiros; OpenStax; Niane (`wh-566`; the conquest of 1076 is not a date: Conrad and Fisher) |
 | Sijilmasa: founded (tradition) / Marinid siege / Ibn Battuta leaves / revolt / Leo sees ruins | 757 or 758 / 1274 / February 1352 / c. 1393 / c. 1510 CE | Villar Iglesias; Gibb and Beckingham; Godener (`wh-567`) |
 | Mali Empire: Kirina (one reckoning) / height under Musa and Sulayman / Ibn Battuta at Mali / Timbuktu lost / Gambia held / broke up | c. 1235 / c. 1312 – 1360 / 1352 – 1353 / c. 1433 / 1594 / after c. 1600 CE | Niane; Gibb and Beckingham; Ly-Tall; Jansen (`wh-568`) |
-| Sundiata Keita: Kirina / reigned / died (estimates) | c. 1235 / c. 1235 – 1255 / c. 1255 CE | Niane; Gibb and Beckingham (`wh-569`; Delafosse’s reckoning has 1230 – 1255) |
+| Sundiata Keita: Kirina / reigned / died (estimates) | c. 1235 / c. 1235 – 1255 / c. 1255 CE | Niane; Gibb and Beckingham (`wh-569`; Delafosse’s reckoning has 1230 – 1255; Fauvelle 2025 rejects the whole sequence) |
 | Mansa Musa: reigned / pilgrimage | c. 1312 – 1337 (or 1307 – 1332) / 1324 – 1325 CE | British Library; Collet; Niane (`wh-570`) |
 | Timbuktu: said founded (al-Sa'di) / Musa takes it / Songhai takes / Moroccans take | c. 1100 / c. 1325 / 1468 / 1591 CE | al-Sa‘di; Cissoko; Abitbol (`wh-571`) |
 | Songhai Empire: Sonni Ali / Askia Muhammad / Tondibi | 1464 – 1492 / 1493 – 1528 / 12 March 1591 CE (12 April in the *Tarikh es-Soudan*) | Cissoko; Abitbol (`wh-572`) |
