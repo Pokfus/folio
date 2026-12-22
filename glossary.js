@@ -40144,7 +40144,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Khazars": ["people","state","history","religion","trade","archaeology"],
 "Genghis_Khan": ["person","ruler","history","warfare","state","asia"],
 "Mongol_Empire": ["state","empire","history","warfare","trade","archaeology"],
-"Mongol_conquests": ["event","warfare","history","state","migration","religion"],
+"Mongol_conquests": ["event","warfare","history","state","migration"],
 "Siege_of_Baghdad": ["event","battle","history","warfare","religion","archaeology"],
 "Golden_Horde": ["state","empire","history","trade","geography","asia"],
 "Pax_Mongolica": ["concept","era","history","trade","state","asia"],
