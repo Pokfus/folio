@@ -24516,7 +24516,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bubastis": "c. 3200 BCE – 3rd century CE",
 "Serapeum_of_Saqqara": "c. 1390 BCE – Ptolemaic period",
 "Apis_(deity)": "1st Dynasty – Roman period",
-"Nimlot_of_Hermopolis": "c. 727 BCE"
+"Nimlot_of_Hermopolis": "c. 727 BCE",
+"Taharqa": "690–664 BCE",
+"Shrine_of_Taharqa": "c. 680 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -28742,7 +28744,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Thirtieth_Dynasty_of_Egypt": ["Thirtieth Dynasty","30th Dynasty","Dynasty XXX","30th Dynasty of Egypt"],
 "Thirty-first_Dynasty_of_Egypt": ["Thirty-first Dynasty","31st Dynasty","Dynasty XXXI","31st Dynasty of Egypt"],
 "Twenty-eighth_Dynasty_of_Egypt": ["Twenty-eighth Dynasty","28th Dynasty","Dynasty XXVIII","28th Dynasty of Egypt"],
-"Twenty-fifth_Dynasty_of_Egypt": ["Twenty-fifth Dynasty","25th Dynasty","Dynasty XXV","25th Dynasty of Egypt"],
+"Twenty-fifth_Dynasty_of_Egypt": ["Twenty-fifth Dynasty","25th Dynasty","Dynasty XXV","25th Dynasty of Egypt","Kushite Dynasty"],
 "Twenty-fourth_Dynasty_of_Egypt": ["Twenty-fourth Dynasty","24th Dynasty","Dynasty XXIV","24th Dynasty of Egypt"],
 "Twenty-ninth_Dynasty_of_Egypt": ["Twenty-ninth Dynasty","29th Dynasty","Dynasty XXIX","29th Dynasty of Egypt"],
 "Twenty-seventh_Dynasty_of_Egypt": ["Twenty-seventh Dynasty","27th Dynasty","Dynasty XXVII","27th Dynasty of Egypt"],
@@ -32141,10 +32143,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Nubians": ["Nubian","Nubae"],
 "A-Group_culture": ["A-Group","Nubian A-Group"],
 "Ta-Seti": ["Ta-Sety","Ta-Sti","Land of the Bow"],
-"Shabaka": ["Shabako","Shabaqo","Sabacos"],
-"Shabaka_Stone": ["Shabako Stone","Shabaqo Stone","Memphite Theology"],
+"Shabaka": ["Shabako","Shabaqo","Sabacos","Sabacon"],
+"Shabaka_Stone": ["Shabako Stone","Shabaqo Stone"],
 "Taharqa": ["Taharqo","Taharka","Tirhakah"],
-"Shrine_of_Taharqa": ["Taharqa Shrine"],
+"Shrine_of_Taharqa": ["Taharqa Shrine","Shrine of King Taharqa","Taharqo Shrine"],
 "Abar_(queen)": ["Abar","Queen Abar"],
 "Nubian_pyramids": ["Kushite pyramids","Pyramids of Kush"],
 "Sphinx_of_Taharqo": ["Sphinx of Taharqa"],
@@ -48125,9 +48127,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "A-Group_culture": ["culture","archaeology","nubia","predynastic"],
 "Ta-Seti": ["place","history","nubia","egypt"],
 "Kerma": ["city","history","nubia","kush"],
-"Shabaka": ["ruler","history","egypt","kush","late period"],
+"Shabaka": ["ruler","history","egypt","kush"],
 "Shabaka_Stone": ["object","text","religion","egypt","memphis"],
-"Taharqa": ["ruler","history","egypt","kush","late period"],
+"Taharqa": ["ruler","history","egypt","kush"],
 "Shrine_of_Taharqa": ["building","religion","art","kush","nubia"],
 "Abar_(queen)": ["person","history","kush","nubia","egypt"],
 "Nubian_pyramids": ["building","history","kush","nubia","sudan"],
