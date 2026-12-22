@@ -18992,7 +18992,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jin_dynasty_(266–420)": "266 – 420 CE",
 "Romance_of_the_Three_Kingdoms": "1522",
 "Seven_Sages_of_the_Bamboo_Grove": "3rd century CE",
-"Sun_Hao": "d. 283 CE",
+"Sun_Hao": "242 – 283 or 284 CE",
 "War_of_the_Eight_Princes": "291 – 306 CE",
 "Battle_of_Fei_River": "383 CE",
 "Disaster_of_Yongjia": "311 CE",
@@ -24373,7 +24373,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE",
 "Nanyue": "203–111 BCE",
 "Shiji": "Written c. 100 BCE",
-"Cai_Lun": "d. 121 CE"
+"Cai_Lun": "d. 121 CE",
+"Zhantian": "280 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
