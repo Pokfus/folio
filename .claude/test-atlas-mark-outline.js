@@ -38,7 +38,7 @@ const check = (name, ok, extra) => { if (ok) { pass++; console.log("  \x1b[32mok
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const lum = (h) => { const n = parseInt(h.slice(1), 16); const c = [16, 8, 0].map((s) => { const v = ((n >> s) & 255) / 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
 const { cards } = loadCards();
-const READER = cards.filter((c) => /^(rm|gr)-/.test(c.id) && Array.isArray(c.places) && c.places.length).slice(0, 80).map((c) => c.id);
+const READER = cards.filter((c) => /^(rm|gr)-/.test(c.id) && Array.isArray(c.places) && c.places.length).slice(0, 80).map((c) => c.id).concat(["rm-143", "gr-890"]);   // rm-143 (Monte Cavo) and gr-890 (Olympus) stand in 3000 BCE too: without them every mark on the darker land is an undiscovered grey, which the floors leave out (2026-12-22)
 const seed = (ids) => `try { if (!localStorage.getItem("folio_v1_seeded")) { localStorage.setItem("folio_v1", JSON.stringify({ cards: Object.fromEntries(${JSON.stringify(ids)}.map((id, i) => [id, { due: i % 3 === 0 ? Date.now() - 9e5 : Date.now() + 9e8, ivl: 9, ease: 2.5, status: "review", reps: 2, first: "2026-08-01" }])), settings: { newPerDay: 5 } })); localStorage.setItem("folio_v1_seeded", "1"); } } catch (e) {}`;
 const A = (page, fn, arg) => page.evaluate(`(() => { const c = document.querySelector(".atlas2").__atlas2; return (${fn.toString()})(c, ${JSON.stringify(arg === undefined ? null : arg)}); })()`);
 const GROUNDS = [["plain land", 2025, false], ["relief", 2025, true], ["the darker land", -3000, false]];
@@ -133,6 +133,7 @@ const med = (a) => { const s = a.slice().sort((p, q) => p - q); return s.length 
         const pick = lone.find((o) => o.h >= 3.5);
         if (pick) {
           await A(page, (c, id) => c.select(id, { open: true }), pick.id); await sleep(900);
+          await page.evaluate(() => { const x = document.querySelector(".atlas2-card-close"); if (x) x.click(); }); await sleep(500);   // the drawer may stand over the mark; closing it keeps the selection (2026-12-05, 0601634b)
           await A(page, (c) => c.layoutNow()); await sleep(500); await A(page, (c) => c.invalidate()); await sleep(600);
           await ground(page);
           const r2 = await read(page), me = r2.out.find((o) => o.id === pick.id);

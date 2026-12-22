@@ -257,11 +257,11 @@
        the hue kept, so the line stays a BLUE on the grey hillshade rather than a lighter grey; the same 3:1 floor against the land and the sea still raises it where a theme needs. */
     const RIVER_DARK_F = 0.6;
     /* 2026-12-22: the ground is the countries' GREY FILL since the monochrome map (2026-12-05), not the bare land, and the floor is held against that too: on folio's night 60 % read
-       2.5:1 over it, on the light map #1f7aaa read 2.6:1. The light river deepens in the same steps, its hue kept, until it reads 3:1. The night floor over the fill is 3.3: a 0.8 px line's own pixels fall about 5 % short of its colour, and the drawn line is to read 3:1. */
+       2.5:1 over it, on the light map #1f7aaa read 2.6:1. The light river deepens in the same steps, its hue kept, until it reads 3.1:1; the night floor over the fill is 3.3: a 0.8 px line's own pixels fall about 5 % short of its colour, and the drawn line is to read 3:1. */
     const filled = mix(land, countryGrey(dark, land), dark ? SLOT_ALPHA_DARK : SLOT_ALPHA);
     let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3 || ratio(riverDark, filled) < 3.3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
     const RIVER_LIGHT = [31 / 255, 122 / 255, 170 / 255];
-    let riverLight = RIVER_LIGHT; for (let f = 0.98; !dark && f > 0.5 && ratio(riverLight, filled) < 3; f -= 0.02) riverLight = RIVER_LIGHT.map((v) => gam(lin(v) * f));
+    let riverLight = RIVER_LIGHT; for (let f = 0.98; !dark && f > 0.5 && ratio(riverLight, filled) < 3.1; f -= 0.02) riverLight = RIVER_LIGHT.map((v) => gam(lin(v) * f));
     return {
       ocean, lake: ocean,
       land, coast: edgeInk(dark, land, ink) /* the border's ink (2026-12-04): the coast was a pale grey that vanished beside the dark borders */, border: edgeInk(dark, land, ink) /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
@@ -2332,10 +2332,10 @@
       haloCss = hex(dark ? paper : paper);
       inkCss = dark ? hex(ink) : "#000000";   // 2026-10-25 (the owner: "the text black, like in V1 of the Atlas"): every name but a water's and the selected one is black by day
       /* THE MARKS ARE RED (2026-10-25, the owner: "the location icons should be red … like in V1 of the Atlas"; v1's register red was rgb(200, 69, 60),
-         docs/atlas-v1-archive.md "A MARK IS A RED DOT"). By day a deeper red than v1's, #b22a20: v1's own read 2.5–2.7:1 against the relief's darker hillsides,
-         under the 3:1 test-atlas-mark-outline.js holds every mark to; in a dark theme a light red, #ec9e97, which reads against the names' dark halo stroked
+         docs/atlas-v1-archive.md "A MARK IS A RED DOT"). By day a deeper red than v1's, #a6261d: v1's own read 2.5–2.7:1 against the relief's darker hillsides,
+         under the 3:1 test-atlas-mark-outline.js holds every mark to; in a dark theme a light red, #f3aca5, which reads against the names' dark halo stroked
          under it and the night's relief alike. Every mark, the reader's own included: whose a place is no longer changes its fill */
-      markCss = dark ? "#ec9e97" : "#b22a20";
+      markCss = dark ? "#f3aca5" : "#a6261d";   // 2026-12-22: a shade deeper by day and lighter at night (were #b22a20, #ec9e97), 2.8:1 over the darkest hillsides since the relief shows through the grey countries (2026-12-05)
       // water names: a deep blue-ink in a light theme, a pale blue in a dark one — read against both the sea and the land; the palette's `waterInk`,
       // the one definition, which in a dark theme is the river lines' colour too (2026-10-18, the owner: "the same light blue as their text labels")
       waterCss = hex(palette.waterInk || (dark ? mix([0.55, 0.8, 1], paper, 0.12) : mix(ink, [31 / 255, 122 / 255, 170 / 255], 0.5)));
