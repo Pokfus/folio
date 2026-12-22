@@ -20526,7 +20526,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "John_Winthrop": "1588–1649",
 "Puritan_migration_to_New_England_(1620–1640)": "1620–1640",
 "City_upon_a_Hill": "1630",
-"Roger_Williams": "c. 1604–1683",
+"Roger_Williams": "c. 1603–1683",
 "Anne_Hutchinson": "1591–1643",
 "Fundamental_Orders_of_Connecticut": "1639–1662",
 "Pequot_War": "1636–1638",
@@ -24321,7 +24321,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Scorpion_Macehead": "c. 3100 BCE",
 "Petras": "palace c. 1850 – 1470 BCE",
 "Spanish_missions_in_Florida": "1573–1706",
-"Croatan": "16th–18th centuries"
+"Croatan": "16th–18th centuries",
+"Province_of_Georgia": "1732–1776",
+"Province_of_Pennsylvania": "1681–1776"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
