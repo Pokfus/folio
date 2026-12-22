@@ -14031,7 +14031,7 @@
 "Stimson_Doctrine":{"s":"ok"},
 "Stimulant":{"s":"ok"},
 "Stimulus_(physiology)":{"s":"ok"},
-"Stipendium":{"s":"missing"},
+"Stipendium":{"s":"broader","t":"Pay (Roman army)","rc":"none"},
 "Stipulatio":{"s":"ok"},
 "Stirrup_jar":{"s":"ok"},
 "Stoa":{"s":"ok"},
