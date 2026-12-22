@@ -49838,9 +49838,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const prose = (s) => '<p class="ex-text">' + String(s).replace(/<(?!\/?(?:b|i|sup)\b)[^>]*>/g, "") + "</p>";
     /* …AND A LABEL OF ITS OWN AND FOOTNOTES IN ITS CELLS (2026-12-12, on request, wh-003: a table pairing Europe's divisions of the
-       Stone Age with Africa's). `label` replaces "Example" (plain text, 40 characters at most); a cell may carry b / i / br and the
+       Stone Age with Africa's). `label` replaces "Example" (plain text, 60 characters at most); a cell may carry b / i / br and the
        card's empty footnote markers, restored after escaping, so nothing else in a cell is ever markup. */
-    const label = typeof ex.label === "string" && ex.label.trim() ? ex.label.trim().slice(0, 40) : "Example";
+    const label = typeof ex.label === "string" && ex.label.trim() ? ex.label.trim().slice(0, 60) : "Example";   // 60 since 2026-12-22: at 40 the headings of 20 audited cards were cut mid-word (gr-254)
     const cell = (x) => esc(x).replace(/&lt;(\/?)(b|i)&gt;/g, "<$1$2>").replace(/&lt;br ?\/?&gt;/g, "<br>")
       .replace(/&lt;sup class="fn" data-fn="(\d+)"&gt;&lt;\/sup&gt;/g, '<sup class="fn" data-fn="$1"></sup>')
       /* and a hand-made glossary link (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state) */
