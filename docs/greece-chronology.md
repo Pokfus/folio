@@ -641,15 +641,15 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Hephaisteion | built 449 – 444 BCE (Travlos), or 460 – 420 BCE (Odysseus); the cult statues 421 – 415 BCE; a church from the 7th century CE | Princeton Encyclopedia; Odysseus; Attic Inscriptions Online, IG I³ 82 (`gr-505`) |
 | Odeon of Pericles | the mid-5th century BCE (prose only); burned 86 BCE in Sulla's siege, then rebuilt by Ariobarzanes | Odysseus; Rogers's review of Parigi; Vitruvius 5.9.1 (`gr-506`) |
 | Telesterion | the Peisistratid hall 550 – 510 BCE; sacked by the Persians 480 – 479 BCE; the Periclean hall undated; destroyed by Alaric 395 CE | Mylonas, Princeton Encyclopedia (`gr-507`) |
-| Pericles' funeral oration | 431 BCE, the winter of the war's first year | Thucydides 2.34; Baebler's review (`gr-508`) |
-| Aspasia | with Lysicles 429 – 428/427 BCE (he was killed in Caria in 428/427 BCE); mocked in the *Acharnians* 425 BCE; no life dates | Lendering, Livius (`gr-509`) |
+| Pericles’ funeral oration | winter of 431/430 BCE (the timeline keeps 431); the custom of the public burial with a speech: Persian Wars (Diodorus) or 465/464 BCE (Jacoby), disputed | Thucydides 2.34; Bosworth 2000; Jacoby 1944 (`gr-508`) |
+| Aspasia | no life dates; with Pericles from the 440s BCE (c. 447 on one reckoning, before 441 on another); mocked in the *Acharnians*, 425 BCE; with Lysicles after Pericles’ death in 429 BCE (Aeschines the Socratic, through Plutarch) | Cromey 1982; Fornara and Samons 1991; Wallace’s review (`gr-509`) |
 | Metics; slavery | no line: institutions (the auction of 414 BCE, Nikophon's coin law 375/374 BCE and the manumission lists of about 336 – 322 BCE in prose) | Attic Inscriptions Online (`gr-510`, `gr-511`) |
 | Poletai | the Attic Stelai 414 BCE; the Agora account with the first mine leases 367/366 BCE | Attic Inscriptions Online, IG I³ 421 and Agora XIX P5 (`gr-512`) |
 | Grain trade | Demosthenes' *Against Leptines* 355/354 BCE; the grain-tax law 374/373 BCE (`gr-457`) | Faraguna's review of Harris (`gr-513`) |
 | Athenian Agora | public from the early 6th century BCE (prose); remodelled 508/507 – 490 BCE on one view; damaged by the Persians 480/479 BCE; excavated from 1931 CE | Odysseus; van Wijk's review of Paga (`gr-514`) |
 | Stoa Poikile | no building year; shields from Sphacteria 425 BCE and Scione 421 BCE hung there | Jones's notes to Pausanias 1.15.4 (`gr-515`) |
 | Polygnotus | the Delphi Lesche before 467 BCE (the usual view), or 458 – 447 BCE (Robert); no life dates | Frazer 1898 (`gr-516`) |
-| Thucydides son of Melesias | ostracised 444/443 BCE, or 442 BCE; back by 433 BCE on one view | Lendering, Livius; Perrin's note; Loomis's review of Figueira (`gr-517`) |
+| Thucydides son of Melesias | leader of the opposition to Pericles in the 440s BCE; ostracised 444, 443 or 442 BCE, no ancient writer gives the year; the return is undated here (433 BCE is one historian’s view) | Fornara and Samons 1991 (444); Vanderpool 1974 (443); Perrin’s note on *Pericles* 14 (442) (`gr-517`) |
 | Old Oligarch | written 425 – 424 BCE (Marr and Rhodes), or 431 – 413 BCE (the Bearzot volume); proposals run from the 440s BCE into the 4th century BCE | Leão's and Rhodes's reviews (`gr-518`) |
 | Treasury of the Other Gods | the Callias decrees 434/433 BCE (probably); loans recorded 433/432 – 423/422 BCE | Attic Inscriptions Online, IG I³ 52 and 369 (`gr-519`) |
 | Kleinias decree | 425/424 BCE or a little later (formerly the early 440s or 430s BCE) | Attic Inscriptions Online; Lambert, AIUK 4.2 (`gr-520`) |
@@ -668,10 +668,10 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Spartan ultimatum | the embassies 432 – 431 BCE, after the allies' vote in the autumn of 432 BCE; the first invasion 431 BCE | Thucydides 1.125–139; Kulesza 2022 (`gr-528`) |
 | Archidamian War | 431 – 421 BCE; plague 430 BCE; Pylos 425 BCE; Brasidas north 424 BCE; the year's truce 423 BCE (423/422 BCE); the peace in the spring of 421 BCE | Foster's review of Geske; Kulesza 2022; Thucydides 5.20 (`gr-529`) |
 | Archidamus II | reigned 469 – 427 BCE (perhaps from 475 BCE; death 426 BCE in Oldfather's note to Diodorus); the earthquake 464 BCE; invasions 431, 430 and 428 BCE; Plataea 429 BCE | Kulesza 2022; Lendering, Livius; Oldfather's note (`gr-530`) |
-| Periclean strategy | no line: a plan (the first invasion 431 BCE in prose) | Lendering, Livius (`gr-531`) |
+| Periclean strategy | no line of its own; first tested by the invasion of 431 BCE; the figures 600 talents a year, 6,000 in reserve and 300 triremes are Thucydides’ | Thucydides 1.143–144, 2.13; Blamire 2001; Platias 1998 (`gr-531`) |
 | Acharnae | the first invasion camped there in midsummer 431 BCE; the Thirty's army camped near it 404 – 403 BCE | Thucydides 2.19–20; Trevett's review; Eliot, Princeton Encyclopedia (`gr-532`) |
 | Plague of Athens | broke out 430 BCE; returned 427/426 BCE | Thucydides 2.47, 3.87; Lendering, Livius; Kulesza 2022 (`gr-533`) |
-| Pericles' last year | deposed and fined 430 BCE; died 429 BCE, 2 years and 6 months into the war | Thucydides 2.65; Lendering, Livius (`gr-534`) |
+| Pericles’ last year | fined 430 BCE and soon elected general again; died in the autumn of 429 BCE, 2 years and 6 months into the war | Thucydides 2.65; Perrin’s notes on *Pericles* 34, 37–38 (`gr-534`) |
 | Cleon | the Mytilene decree 427 BCE; Sphacteria 425 BCE; the *Knights* 424 BCE; killed at Amphipolis 422 BCE | Lendering, Livius; Thucydides (`gr-535`) |
 | Revolt of Mytilene; the debate | revolt 428 BCE; surrender and the debate 427 BCE (the spear butt from Lesbos 428/427 BCE) | Thucydides 3.2–50; Princeton Encyclopedia; Ostwald 1979; Attic Inscriptions Online (`gr-536`, `gr-537`) |
 | Siege of Plataea | 429 – 427 BCE; the breakout in the second winter | Thucydides 2.71 – 3.68; Kulesza 2022 (`gr-538`) |
@@ -1889,13 +1889,13 @@ gr-505: 449; 444; 460; 420; 421; 415
 gr-506: 86
 gr-507: 550; 510; 480; 479; 395
 gr-508: 431
-gr-509: 429; 428; 425
+gr-509: 425
 gr-512: 414; 367
 gr-513: 355
 gr-514: 508; 490; 480; 1931
 gr-515: 425; 421
 gr-516: 467; 458; 447
-gr-517: 444; 443; 433
+gr-517: 444
 gr-518: 425; 424; 431; 413
 gr-519: 434; 433; 423
 gr-520: 425
@@ -1908,6 +1908,7 @@ gr-527: 432
 gr-528: 432; 431
 gr-529: 431; 421
 gr-530: 469; 427; 431; 426
+gr-531: 431
 gr-532: 431; 404; 403
 gr-533: 430; 427
 gr-534: 430; 429
