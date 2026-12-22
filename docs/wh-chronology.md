@@ -270,7 +270,7 @@ Filled batch by batch, from the source each row names.
 | Chinese characters: first attested / Qin standard / simplified | c. 1250 BCE / 221 BCE / 1956 (a first list of 1935 was withdrawn) | Ottaviano et al.; Han et al.; Wang et al.; Pae 2020 (`wh-253`) |
 | silk: earliest trace (Jiahu) / first cloth / cocoons in Uzbekistan | c. 8500 BP / c. 5000 BP / 1940 – 1765 BCE | Gong et al.; Zhou et al. (`wh-254`) |
 | jade in China: first worked (Xiaonanshan) / Xinglongwa / late Hongshan / Liangzhu | c. 7200 – 6600 / c. 6200 – 5400 / c. 3500 – 3000 / c. 3300 – 2300 BCE (as `cnh-049`) | Wang and Shi 2022; Barnes 2018; Zhang et al. 2021 (`wh-255`) |
-| Bronze Age by region: Anatolia / Low Countries / Indus cities / China's first bronze vessels | c. 3300 – 1200 / c. 2200 – 800 / c. 2600 – 1900 / from c. 1700 BCE | Aşınmaz et al.; Merkel et al.; Green 2022; Wood and Liu 2025 (`wh-256`) |
+| Bronze Age by region: Anatolia / Low Countries / Indus cities / China's first bronze vessels | c. 3300 – 1200 / c. 2200 – 800 / c. 2600 – 1900 / from c. 1600 BCE (Erlitou; c. 1700 in Wood and Liu 2025 is a passing figure) | Aşınmaz et al.; Merkel et al.; Green 2022; Zhang et al. 2019 (`wh-256`, `wh-243`, `wh-248`) |
 | bronze: earliest known (Pločnik) / regular use in western Asia / widespread / Andean tin bronze | c. 4650 BCE / from c. 3000 BCE / by 1500 BCE / c. 600 – 1150 CE | Radivojević et al.; Williams et al. 2025; Powell et al.; Guédron et al. 2021 (`wh-257`) |
 | Yamnaya culture / widest extent | c. 3300 – 2500 BCE / by 3000 BCE | Wilkin et al.; Lazaridis et al. 2025 (`wh-258`) |
 | Indo-European: proposed origins / first written (Anatolian) / steppe spread | c. 9500 – 6000 years ago (the theories differ) / c. 2000 BCE / c. 3300 – 1500 BCE | Tassi et al.; Lazaridis et al. 2025 (`wh-259`) |
@@ -1156,7 +1156,7 @@ wh-252: 1046; 771
 wh-253: 1250; 221; 1956
 wh-254: 8500; 5000
 wh-255: 7200; 3500; 3000; 3300; 2300
-wh-256: 3300; 1200; 2600; 1900; 1700
+wh-256: 3300; 1200; 2600; 1900; 1600
 wh-257: 4650; 1500
 wh-258: 3300; 2500; 3000
 wh-259: 3300; 1500; 2000
