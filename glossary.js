@@ -32131,7 +32131,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Seked": ["seqed"],
 "Royal_Cache": ["TT320","DB320","Deir el-Bahari royal cache"],
 "Tomb_of_Amenhotep_II": ["KV35","KV 35"],
-"Pentawer": ["Pentawer","Pentaweret","Pentewere","Unknown Man E"],
+"Pentawer": ["Pentawere","Pentawer","Pentaweret","Pentewere","Unknown Man E"],
 "Sokar": ["Seker","Sokaris"],
 "Beautiful_Festival_of_the_Valley": ["Feast of the Valley","Festival of the Valley","Beautiful Feast of the Valley","Valley Festival"],
 "Migdol": ["migdol gate"],
