@@ -291,15 +291,15 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Fabian strategy / the Fabian Society founded | 217 BCE (the dictatorship) / 1884 | `rm-217` |
 | the Battle of Cannae / Rome's response | 216 BCE, 2 August by the Roman calendar (Claudius Quadrigarius in Gellius 5.17; Polybius prints no day, and the solar date is uncertain) | `rm-218`, `rm-220` |
 | the defection of Capua / its recapture | 216 BCE / 211 BCE (Lendering) | `rm-221` |
-| the siege of Syracuse / Hieronymus died | 213 – 212 BCE (Rorres, Hallward; Polybius's eight months, Hallward's two and a half years) / 214 BCE (`rm-271` printed 211 BCE for the capture; it now prints no year) | `rm-222` |
-| the Spanish campaigns of the Scipios / the Ebro battle | 218 – 211 BCE / 215 BCE (each year from a modern source) | `rm-223` |
-| Scipio Africanus: elected aedile / in command | 213 BCE / 210 – 201 BCE (Hallward) | `rm-224` |
-| the capture of New Carthage | 209 BCE (Richardson, Hallward, Goldsworthy, Hornblower; Polybius prints no year) | `rm-225` |
-| the Battle of Ilipa | 206 BCE (Scullard, Goldsworthy, Hornblower) or 207 BCE (Hallward) | `rm-226` |
+| the siege of Syracuse / Hieronymus died | 213 – 212 BCE (Rorres, Hallward; Polybius's eight months are the blockade after the failed assault; the outer city was entered in 212 BCE, and Hallward puts the last betrayal in spring 211 BCE) / 214 BCE (`rm-271` printed 211 BCE for the capture; it now prints no year) | `rm-222` |
+| the Spanish campaigns of the Scipios / the sea battle at the Ebro / the victory over Hasdrubal near the Ebro | 218 – 211 BCE (Livy tells the deaths under 212 BCE) / 217 BCE / 215 BCE (each year from a modern source) | `rm-223` |
+| Scipio Africanus: elected aedile / in command / consul | 213 BCE (with M. Cornelius Cethegus in Livy 25.2; with his brother only in Polybius's story) / 210 – 201 BCE (Hallward) / 205 BCE | `rm-224` |
+| the capture of New Carthage | 209 BCE (Richardson, Hallward, Hornblower; Polybius prints no year, Livy 27.7 sets it a year earlier, and Noguera and Madrid write the winter of 209 – 208 BCE) | `rm-225` |
+| the Battle of Ilipa | 206 BCE (Scullard, Hornblower, Millán León) or 207 BCE (Hallward) | `rm-226` |
 | Hasdrubal's march: Baecula / the Alps | 208 BCE / 207 BCE | `rm-227` |
 | the Battle of the Metaurus | 207 BCE | `rm-228` |
 | Scipio's African campaign: landed / the camps burnt / the Great Plains | 204 BCE / 203 BCE / 203 BCE | `rm-229` |
-| Masinissa: joined Scipio / Syphax taken / died | 204 BCE / 203 BCE / 148 BCE ("ninety" is Polybius's word, not a printed birth year) | `rm-230` |
+| Masinissa: born / joined Scipio / Syphax taken / died | c. 238 BCE (Gsell and Hallward, from Polybius's 90 years; Lendering prints c. 241) / 204 BCE / 203 BCE / 148 BCE | `rm-230` |
 | the Battle of Zama | 202 BCE (Dodge, Hallward, Lendering; the season is disputed: spring, early autumn, or 19 October from a reported eclipse that Dodge rejects) | `rm-231` |
 | the peace of 201 BCE | 201 BCE (Hallward dates the earlier draft of 5,000 talents to autumn 203 BCE) | `rm-232` |
 | Italy after Hannibal: Capua taken / Toynbee's *Hannibal's Legacy* | 211 BCE / 1965 | `rm-233` |
@@ -1225,13 +1225,13 @@ rm-220: 216
 rm-221: 216; 211
 rm-222: 213; 212
 rm-223: 218; 215; 211
-rm-224: 235; 213; 210; 201; 202; 183
+rm-224: 235; 213; 205; 210; 201; 202; 183
 rm-225: 209
 rm-226: 206; 207
 rm-227: 208; 207
 rm-228: 207
 rm-229: 204; 203
-rm-230: 241; 204; 203; 202; 148
+rm-230: 241; 238; 204; 203; 202; 148
 rm-231: 202
 rm-232: 201
 rm-233: 211
