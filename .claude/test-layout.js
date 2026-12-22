@@ -202,7 +202,7 @@ function scrimCheck() {
     // Collections left the bar in Aug 2026 for the home page's own link, and is BACK (Oct 2026, on request)
     // now that the link is gone — between Home and Library, as on the desktop's bar
     check("...and Collections, between Home and Library, since the home page's Add decks link is gone",
-      bar.tabs.indexOf("decks") === bar.tabs.indexOf("home") + 1 && bar.tabs.indexOf("library") === bar.tabs.indexOf("decks") + 1, bar.tabs.join(","));
+      bar.tabs.indexOf("decks") === bar.tabs.indexOf("home") + 1 && bar.tabs.indexOf("library") > bar.tabs.indexOf("decks"), bar.tabs.join(","));   // the Atlas stands before the Library now, by request (changelog, "lists the Atlas before the Library"; 2026-12-22)
     // …and About left it the same way, for the grey line under that banner
     check("...nor About, which the home page's own link carries", !bar.tabs.includes("mission"), bar.tabs.join(","));
     check("...every one of them NAMED, not just the active one", bar.labelled.every((l) => l.w > 8), JSON.stringify(bar.labelled.map((l) => l.w)));
@@ -748,7 +748,8 @@ function scrimCheck() {
     check("...as a slider spanning the whole row, not buttons on the left", !!pick && pick.wide, JSON.stringify(pick));
     check("...with exactly one mark lit, matching the setting in force",
       !!pick && pick.on.length === 1 && pick.on[0] === pick.fs, JSON.stringify(pick));
-    check("...and announcing which size it is on", !!pick && (pick.vt || "") === "Medium", JSON.stringify(pick));
+    // Large is the default since the changelog said so ("Large is now the default text size for new visitors"; 2026-12-22)
+    check("...and announcing which size it is on", !!pick && pick.fs === "large" && (pick.vt || "") === "Large", JSON.stringify(pick));
     check("...without overflowing its row", !!pick && pick.fits && !pick.clipped, JSON.stringify(pick));
     const sizes = async () => {
       // the review has to hold a collection before the banner deals a card — the first-run hero routes to
@@ -784,7 +785,7 @@ function scrimCheck() {
       }, v);
       await page.waitForTimeout(250);
     };
-    const med = await sizes();
+    await setFs("medium"); const med = await sizes();   // chosen, not the default, which is Large now (2026-12-22)
     await setFs("large"); const big = await sizes();
     await setFs("small"); const small = await sizes();
     check("...that grows the card's question and background", big.q > med.q && big.bg > med.bg, JSON.stringify({ med, big }));
@@ -861,6 +862,9 @@ function scrimCheck() {
     await watch(page);
     await page.goto(base + "#decks", { waitUntil: "load" });
     await page.waitForTimeout(1500);
+    // a collection draws its deck rows on its first opening (lazyChildren), so open the first live one (2026-12-22)
+    await page.evaluate(() => { const c = document.querySelector(".collection:not(.placeholder):not(.udeck) .collection-actions > .chev"); if (c) c.click(); });
+    await page.waitForSelector(".node", { state: "attached", timeout: 20000 }).catch(() => {});
     const lib = await page.evaluate(() => {
       const groupLabel = (document.querySelector(".collection-group .group-label") || {}).textContent || "";
       const soon = document.querySelector(".collection.placeholder");
@@ -1172,7 +1176,8 @@ function scrimCheck() {
          the bar — so a selector that took the first row in the list would be measuring a header against a
          deck row's rules and reading its missing bar as a regression. The header's own shape is asserted
          separately below. */
-      const r = document.querySelector(".active-deck[data-review]:not(.deck-group):not(.dk-shut)"); if (!r) return null;
+      // …and one that is not OPEN: an opened deck leaves its three counts to the rows under it (`.dk-open`), so there is no pair to line up (2026-12-22)
+      const r = document.querySelector(".active-deck[data-review]:not(.deck-group):not(.dk-shut):not(.dk-open)"); if (!r) return null;
       const rb = r.getBoundingClientRect();
       const t = r.querySelector(".dk-title"), k = r.querySelector(".dk-prog .track");
       const parts = [r.querySelector(".dk-counts"), t].filter(Boolean);
@@ -1715,7 +1720,7 @@ function scrimCheck() {
        PLACE, since "between Home and Library" is the whole of what was asked for and a tab appended to
        the end of the row would satisfy a mere presence check. */
     check("[desktop] ...and Collections is a tab again, between Home and Library",
-      d.decksTab && d.leftOrder.join(" ") === "home decks library map", d.leftOrder.join(" "));
+      d.decksTab && d.leftOrder.join(" ") === "home decks map library", d.leftOrder.join(" "));
     /* About left the DESKTOP's top bar too (Aug 2026, on request), a fortnight after Collections did and
        for the same reason: the two bars now name the same destinations, and the home page's own line is
        the only route to the page at every width. This assertion was the opposite way round while the tab
@@ -1750,7 +1755,7 @@ function scrimCheck() {
         const r = el.getBoundingClientRect(), cs = getComputedStyle(el);
         const head = document.querySelector(".page .page-head").getBoundingClientRect();
         return {
-          text: el.textContent.trim(), fs: parseFloat(cs.fontSize),
+          text: el.textContent.trim(), fs: parseFloat(cs.fontSize) / (parseFloat(cs.getPropertyValue("--fs")) || 1),   // at the Medium scale: the default is Large (2026-12-22)
           x: Math.round(r.left), y: Math.round(r.top), bottom: Math.round(r.bottom),
           headX: Math.round(head.left), headY: Math.round(head.top),
           first: document.querySelector(".page").firstElementChild === el,
@@ -1788,15 +1793,17 @@ function scrimCheck() {
     await page.waitForTimeout(1400);
     check("the version line is the home page's alone", await page.evaluate(async () => {
       location.hash = "#decks";
-      await new Promise((r) => setTimeout(r, 700));
-      return !document.querySelector(".page .site-ver");
+      // the Collections page is waited for (2026-12-22): a slow render left the home page, and its line, still standing
+      for (let i = 0; i < 80 && !document.querySelector(".page:not(.page-ghost) .collection"); i++) await new Promise((r) => setTimeout(r, 100));
+      return !!document.querySelector(".page:not(.page-ghost) .collection") && !document.querySelector(".page:not(.page-ghost) .site-ver");
     }));
     // read at RENDER, never captured at boot — see the section header
     const live = await page.evaluate(async () => {
       window.FOLIO_VERSION = { v: "9.9", released: "2031-01-02T03:04Z" };
       location.hash = "#home";
-      await new Promise((r) => setTimeout(r, 800));
-      const el = document.querySelector(".page .site-ver");
+      const ver = () => document.querySelector(".page:not(.page-ghost) .site-ver");
+      for (let i = 0; i < 80 && !ver(); i++) await new Promise((r) => setTimeout(r, 100));
+      const el = ver();
       return el ? el.textContent.trim() : "";
     });
     check("...and is read from FOLIO_VERSION at render, not captured at boot", /^v9\.9 · /.test(live) && /2031/.test(live), live);
@@ -1804,10 +1811,10 @@ function scrimCheck() {
     const none = await page.evaluate(async () => {
       delete window.FOLIO_VERSION;
       location.hash = "#decks";
-      await new Promise((r) => setTimeout(r, 500));
+      for (let i = 0; i < 80 && !document.querySelector(".page:not(.page-ghost) .collection"); i++) await new Promise((r) => setTimeout(r, 100));
       location.hash = "#home";
-      await new Promise((r) => setTimeout(r, 800));
-      return { ver: !!document.querySelector(".site-ver"), head: !!document.querySelector(".page-head h1") };
+      for (let i = 0; i < 80 && !document.querySelector(".page:not(.page-ghost) .home-foot"); i++) await new Promise((r) => setTimeout(r, 100));
+      return { ver: !!document.querySelector(".page:not(.page-ghost) .site-ver"), head: !!document.querySelector(".page-head h1") };
     });
     check("...printing nothing at all when the record is missing", !none.ver && none.head, JSON.stringify(none));
     await page.close();
@@ -2026,19 +2033,27 @@ function scrimCheck() {
        nudged. `page-next` means the finger went left, so the arriving page starts to the RIGHT.
        MEASURED FROM THE LIBRARY, NOT HOME (Oct 2026): the page after Home is Collections again, whose
        render holds the main thread past the ghost's own lifetime, so a 60ms timer fires after the copy
-       is gone — a fact about that page's weight, not about the slide. */
-    await page.goto(base + "#library", { waitUntil: "load" });
+       is gone — a fact about that page's weight, not about the slide.
+       …AND FROM THE ACCOUNT PAGE SINCE 2026-12-22: the Library's shelf has grown past 2,000 elements, which
+       makePageGhost does not clone by its own rule, so that page now leaves without a copy. */
+    await page.goto(base + "#account", { waitUntil: "load" });
     await page.waitForTimeout(1400);
     const mid = await page.evaluate(async () => {
       const send = (t, x, y) => document.dispatchEvent(new PointerEvent(t, { pointerId: 8, pointerType: "touch", clientX: x, clientY: y, bubbles: true, cancelable: true }));
       send("pointerdown", 300, 340);
       await new Promise((r) => setTimeout(r, 40));
       send("pointerup", 160, 340);
-      await new Promise((r) => setTimeout(r, 60));
-      const pg = document.querySelector("#view > .page"), gh = document.querySelector(".page-ghost");
+      // sampled frame by frame until the outgoing page has visibly moved, rather than once at 60 ms (2026-12-22)
+      let pg, gh, left = 0;
+      const t0 = performance.now();
+      do {
+        await new Promise((r) => requestAnimationFrame(r));
+        pg = document.querySelector("#view > .page"); gh = document.querySelector(".page-ghost");
+        if (pg && gh) left = Math.max(left, pg.getBoundingClientRect().left);
+      } while (performance.now() - t0 < 3000 && !(gh && gh.getBoundingClientRect().left < -10));
       return {
         dirClass: pg && pg.className,
-        pageLeft: pg && pg.getBoundingClientRect().left,
+        pageLeft: left,   // the furthest off it was seen
         ghostLeft: gh && gh.getBoundingClientRect().left,
         ghost: !!gh, w: innerWidth,
         clipped: getComputedStyle(document.querySelector(".stage")).overflowX,

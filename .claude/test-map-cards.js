@@ -237,7 +237,13 @@ function staticChecks() {
     ok(Array.isArray(l.at) && l.at.length === 2 && isFinite(l.at[0]) && isFinite(l.at[1]) &&
       Math.abs(l.at[0]) <= 180 && Math.abs(l.at[1]) <= 90 && (l.at[0] !== 0 || l.at[1] !== 0),
       c.id + ": the locator is a real coordinate", JSON.stringify(l.at));
-    ok(String(l.name || "").trim().length > 0, c.id + ": …and names the place it marks", l.name);
+    /* CHANGED 2026-12-22: a locator that marks SEVERAL places, an area or routes and singles none out carries an empty `name` on purpose (docs/map-cards.md, Lomekwi:
+       "the locator's own `name` is empty, so all four regions are the same italic `also` labels"; wh-035's range, wh-042's routes, wh-051's ice sheets): the window then
+       names nothing at its centre (atlas-windows.js) and the place is named by the legend's `note`. So: a name, or a note over something that is really drawn, every
+       `also` place of it named. */
+    const said = String(l.note || "").replace(/<[^>]*>/g, "").trim(), drawn = [].concat(l.also || [], l.area || [], l.routes || []);
+    ok(String(l.name || "").trim().length > 0 || (said.length > 20 && drawn.length > 0 && (l.also || []).every((a) => String(a.name || "").trim())),
+      c.id + ": …and names the place it marks (or, with no one place, its several places and a legend note)", JSON.stringify({ name: l.name, note: said.slice(0, 60), drawn: drawn.length }));
   });
   ok(/o\.locator\s*=\s*c\.locator/.test(ser), "serializeCardData carries `locator` through");
   ok(/\.locator\s*=\s*p\.locator/.test(rev), "revertCard restores `locator`");
@@ -249,7 +255,7 @@ function staticChecks() {
   ok(withMem.length >= 1, "a card carries members (the League of Nations)", withMem.length);
   withMem.forEach((c) => {
     const m = c.members, keys = Array.isArray(m.keys) ? m.keys : [];
-    /* `members.areas` (2026-11-20, us-084): a generated set of areas in shades instead of member countries — the set's file exists, carries both parts
+    /* `members.areas` (2026-11-20, us-084): a generated set of areas in shades instead of member countries — the set's file exists, carries its parts
        (build-area-sets.js --check holds the file itself), and the card names a shade for the parts it DRAWS: the set's first n parts, n = the shades it names
        (atlas-windows.js `data-map-areas-n`). Since 2026-11-26 (on request: "Remove the former Oklahoma territories from the atlas") us-084 names ONE shade and
        the window draws today's reservations alone; "a shade for each part" (two) was the rule of 2026-11-20 and went red. Asserted now: one to parts.length
@@ -260,7 +266,9 @@ function staticChecks() {
       ok(/^[a-z0-9-]+$/.test(String(ar.set || "")) && fs.existsSync(file), c.id + ": its `areas.set` is a generated file under atlas/data/", ar.set);
       if (fs.existsSync(file)) new Function("window", fs.readFileSync(file, "utf8"))(W);
       const A = W.ATLAS_AREA_SETS && W.ATLAS_AREA_SETS[ar.set];
-      ok(!!A && A.parts.length === 2 && A.parts.every((p) => p.rings.length > 0), c.id + ": …which defines its two parts", A ? A.parts.map((p) => p.id + " " + p.rings.length).join(", ") : "none");
+      /* CHANGED 2026-12-22: the parts are the set's own (build-area-sets.js SETS), not always two: us-048's `lakota-reservations` (4d10f9e6) has one, "current";
+         us-084's still has two, today's and the former Oklahoma ones. */
+      ok(!!A && A.parts.length === (ar.set === "us-reservations" ? 2 : 1) && A.parts[0].id === "current" && A.parts.every((p) => p.rings.length > 0), c.id + ": …which defines its parts, today's first", A ? A.parts.map((p) => p.id + " " + p.rings.length).join(", ") : "none");
       ok(Array.isArray(ar.shades) && ar.shades.length >= 1 && !!A && ar.shades.length <= A.parts.length && ar.shades.every((s) => String((s && s.name) || "").trim()), c.id + ": …and the card names a shade for each part it draws (the set's first n parts)", JSON.stringify(ar.shades));
       if (c.id === "us-084") ok(Array.isArray(ar.shades) && ar.shades.length === 1 && !!A && A.parts[0].id === "current" && /today/i.test(ar.shades[0].name), "us-084: …one shade, today's reservations — Oklahoma's former ones are not drawn (2026-11-26)", JSON.stringify(ar.shades));
       ok(fs.readFileSync(path.join(ROOT, "app.js"), "utf8").indexOf('"area:' + ar.set + '": { files: ["atlas/data/' + ar.set + '.js"] }') >= 0, c.id + ": …and app.js has its lazy bundle `area:" + ar.set + "`");

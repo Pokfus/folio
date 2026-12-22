@@ -59,8 +59,9 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   check("its parents are Saturn and Ops", JSON.stringify(r.parents) === '["Saturn","Ops"]', JSON.stringify(r.parents));
   check("its partners stand right of it on its own row, with their children below (2026-12-19)", r.partners.includes("Juno") && r.partners.includes("Maia") && r.chips.includes("other parent not named") && r.row && r.row.spRight, JSON.stringify(r.partners) + " " + JSON.stringify(r.row));
   check("its siblings stand left of it on the same row (2026-12-19)", r.sibs.length > 0 && r.row && r.row.sibsLeft, JSON.stringify(r.row));
-  const sl = await page.evaluate(() => { const sec = document.querySelector(".card-family"), st = sec.querySelector(".fx-stage").getBoundingClientRect(); const ends = [...sec.querySelectorAll(".fx-lines path")].map((p) => { const m = p.getAttribute("d").match(/H([\d.]+) V([\d.]+)$/); return m ? [+m[1], +m[2]] : null; }).filter(Boolean);
-    return [...sec.querySelectorAll(".fx-sib")].every((e) => { const r = e.getBoundingClientRect(), cx = r.left - st.left + r.width / 2, top = r.top - st.top; return ends.some(([x, y]) => Math.abs(x - cx) < 1.5 && Math.abs(y - top) < 1.5); }); });
+  // waited for, not read once: the lines are redrawn when the web fonts land and the names change width (2026-12-22)
+  const sl = await page.waitForFunction(() => { const sec = document.querySelector(".card-family"), st = sec.querySelector(".fx-stage").getBoundingClientRect(); const ends = [...sec.querySelectorAll(".fx-lines path")].map((p) => { const m = p.getAttribute("d").match(/H([\d.]+) V([\d.]+)$/); return m ? [+m[1], +m[2]] : null; }).filter(Boolean);
+    return [...sec.querySelectorAll(".fx-sib")].every((e) => { const r = e.getBoundingClientRect(), cx = r.left - st.left + r.width / 2, top = r.top - st.top; return ends.some(([x, y]) => Math.abs(x - cx) < 1.5 && Math.abs(y - top) < 1.5); }); }, null, { timeout: 15000, polling: 250 }).then(() => true, () => false);
   check("…each sibling joined to the parents by a line", sl);
   check("Mars shows how many children it has", r.more.includes("Mars:3 children"), JSON.stringify(r.more.filter((x) => /Mars/.test(x))));
   check("its siblings stand beside it", r.sibs.includes("Juno") && r.sibs.includes("Vesta"), JSON.stringify(r.sibs));

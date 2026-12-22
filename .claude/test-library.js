@@ -1366,7 +1366,17 @@ function aeneidChecks() {
         when: (t.querySelector(".bk-tile-when") || {}).textContent || "",
         blurb: !!t.querySelector(".bk-tile-blurb"),
         spine: !!t.querySelector(".bk-spine"),
-        h: Math.round(t.getBoundingClientRect().height),
+        /* At the Medium scale and on one-line names (2026-12-22): Large is the default text size now, and a long title or a list of
+           translators wrapping is the book's own name, not the blurb creeping back. */
+        h: (() => {
+          const fs = parseFloat(getComputedStyle(document.body).getPropertyValue("--fs")) || 1;
+          const extra = [".bk-tile-title", ".bk-tile-author"].reduce((n, s) => {
+            const e = t.querySelector(s); if (!e) return n;
+            const cs = getComputedStyle(e), lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.25;
+            return n + Math.max(0, e.getBoundingClientRect().height - lh);
+          }, 0);
+          return Math.round((t.getBoundingClientRect().height - extra) / fs);
+        })(),
       })),
       cols: getComputedStyle(document.querySelector(".book-grid")).gridTemplateColumns.split(" ").length,
       sortOpts: [...document.querySelectorAll("#bkSort option")].map((o) => o.value),
@@ -3188,7 +3198,7 @@ function aeneidChecks() {
       sites++;
       if (m[1]) continue;                                    /* corrects the extracted prose */
       const above = english.slice(Math.max(0, m.index - 1400), m.index);
-      if (/\b(h|raw|xml)\s*=\s*correctRaw\(/.test(above)) continue;   /* corrects the page */
+      if (/\b(h|raw|xml|texts\[\w+\])\s*=\s*correctRaw\(/.test(above)) continue;   /* corrects the page (or each of a book's files: Joly's two volumes, 2026-12-22) */
       /* A THIRD SHAPE: the extractor runs the chain itself, over the prose it has assembled (`chajing`,
          `chronicle` — an OCR's blocks or paragraphs, where a row is written against a sentence rather
          than against the scan's line breaks). Read off the extractor's own body, not off the lines

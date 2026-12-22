@@ -1998,7 +1998,7 @@
       ctx.save(); ctx.setTransform(api.dpr, 0, 0, api.dpr, 0, 0);
       const pv = (getComputedStyle(document.body).getPropertyValue("--paper").trim() || "#ffffff").replace("#", ""), pn = parseInt(pv.length === 3 ? pv.replace(/./g, "$&$&") : pv.slice(0, 6), 16);
       const dark = isFinite(pn) && (((pn >> 16) & 255) * 0.299 + ((pn >> 8) & 255) * 0.587 + (pn & 255) * 0.114) < 128;   // the theme's paper, as the card windows read it
-      const ink = answered ? (results[ri] ? (dark ? "#7fd39a" : "#2a8a4e") : (dark ? "#ec9e97" : "#b22a20")) : (dark ? "#ec9e97" : "#b22a20"), halo = dark ? "rgba(16,14,10,0.9)" : "rgba(255,255,255,0.92)", text = dark ? "#f4efe4" : "#1d160a";
+      const ink = answered ? (results[ri] ? (dark ? "#7fd39a" : "#2a8a4e") : (dark ? "#f3aca5" : "#a6261d")) : (dark ? "#f3aca5" : "#a6261d"), halo = dark ? "rgba(16,14,10,0.9)" : "rgba(255,255,255,0.92)", text = dark ? "#f4efe4" : "#1d160a";
       const segs = []; let cur = null;
       for (const q of arc.pts) { const p = api.project(q[0], q[1]); if (!p || p[2] < 0) { cur = null; continue; } if (!cur) { cur = []; segs.push(cur); } cur.push(p); }
       const path = () => { ctx.beginPath(); for (const s of segs) s.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); };

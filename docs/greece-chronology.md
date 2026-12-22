@@ -1163,7 +1163,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Thessalonica: Capital | 146 BCE | M. Vickers, “Thessalonike,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-871`) |
 | Thessalonica: Pompey’s senate | 49 BCE | EBSCO Research Starters, “Thessalonica,” published September 2022, accessed 23 October… (`gr-871`) |
 | Battle of Pharsalus: Date | 9 August 48 BCE | Appian, The Civil Wars 2.70–71, trans. Horace White (London: Macmillan, 1899), Perseus… (`gr-872`) |
-| Battle of Philippi: Date | October – November 42 BCE | Appian, The Civil Wars 4.105–108, trans. Horace White, Loeb Classical Library… (`gr-873`) |
+| Battle of Philippi: Date | October 42 BCE (the second battle on 23 October) | Appian, The Civil Wars 4.105–108, trans. Horace White, Loeb Classical Library… (`gr-873`) |
 | Battle of Actium | 31 BCE | Roger B. McShane and Michael Witkoski, “Battle of Actium,” EBSCO Research Starters, 2022,… (`gr-874`) |
 | Caesarion: Born | 47 BCE | Arienne King, “Caesarion,” World History Encyclopedia, published 10 July 2018, accessed… (`gr-875`) |
 | Caesarion: Co-ruler | 44 BCE | Jona Lendering, “Ptolemy XV Caesarion,” Livius.org, last modified 10 August 2020,… (`gr-875`) |

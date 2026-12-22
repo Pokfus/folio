@@ -340,8 +340,15 @@ localStorage.setItem("folio_tour_v1", "1");`;
   check("the Second Punic War card carries an atlas window", !!win && win.card === "rm-209", JSON.stringify(win));
   check("...marked as a war, with both sides on it", !!win && win.war && win.v === "area" && win.l === "area", JSON.stringify(win));
   check("...labelled for what it shows", !!win && /Who fought/.test(win.label || ""), win && win.label);
-  check("...and needing no coordinate of its own", !!win && !win.at, String(win && win.at));
-  const key = await page.$$eval(".war-key .wk-side", (els) => els.map((e) => e.textContent.replace(/\s+/g, " ").trim()));
+  /* CHANGED 2026-12-22: rm-209 has had a locator since its table of battles was put on the map, and a card with both keeps its locator's point (app.js cardLocatorHTML);
+     "needs no coordinate of its own" is asserted in section 5, on a war card with no locator. */
+  const loc209 = await page.evaluate(() => { const c = window.CARD_DATA.find((q) => q.id === "rm-209"); return c && c.locator ? c.locator.at.join(",") : ""; });
+  check("...at its own locator's point, where the card has one", !!win && (win.at || "") === loc209, String(win && win.at) + " / " + loc209);
+  /* CHANGED 2026-12-22: a war window's legend also ends with a "Historical borders" line carrying the footnote markers of the borders' sources (`cardBorderKey` in app.js,
+     2026-12-10, on request; docs/atlas-v2-card-windows.md "The borders' sources"). It is a `.wk-note`, not a side: the sides are still exactly two, and the note is asserted. */
+  const notes = await page.$$eval(".war-key .wk-note", (els) => els.map((e) => ({ t: e.textContent.replace(/\s+/g, " ").trim(), cites: e.querySelectorAll("sup.fn").length })));
+  check("the legend cites its borders: one \"Historical borders\" line with a footnote marker", notes.length === 1 && /^Historical borders/.test(notes[0].t) && notes[0].cites >= 1, JSON.stringify(notes));
+  const key = await page.$$eval(".war-key .wk-side:not(.wk-note)", (els) => els.map((e) => e.textContent.replace(/\s+/g, " ").trim()));
   check("a legend names both sides", key.length === 2 && /Rome/.test(key[0]) && /Carthage/.test(key[1]), key.join(" | "));
   check("...saying which won and which lost", /victors/.test(key[0] || "") && /defeated/.test(key[1] || ""), key.join(" | "));
   check("...and it stands ABOVE the window, under the heading (2026-11-18)",
@@ -365,6 +372,8 @@ localStorage.setItem("folio_tour_v1", "1");`;
   page = await newPage(["ww2-096"], []);
   await openCard(page);
   await engineSettle(page, 4500);
+  const own96 = await page.evaluate(() => ({ locator: !!window.CARD_DATA.find((q) => q.id === "ww2-096").locator, at: document.querySelector(".map-card.map-war").getAttribute("data-map-at") }));
+  check("a war window needs no coordinate of its own (this card has no locator)", !own96.locator && !own96.at, JSON.stringify(own96));
   const px2 = await page.evaluate(COUNT(".map-loc .mc-canvas"));
   check("the Second Sino-Japanese War shades China green and Japan red", !!px2 && px2.green > 500 && px2.red > 80, JSON.stringify(px2));
   /* THE FRAME IS READ OFF THE TWO SIDES. A window that fell back to the whole globe would still draw

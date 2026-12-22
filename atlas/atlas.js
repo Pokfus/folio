@@ -231,6 +231,8 @@
     const dark = (paper[0] * 0.299 + paper[1] * 0.587 + paper[2] * 0.114) < 0.5;
     return { ink, paper, paper2, indigo, ochre, dark };
   }
+  // the one MONOCHROME grey of a state or a country (2026-12-05), before its alpha over the land
+  function countryGrey(dark, land) { const S = (dark ? SLOT_NIGHT : SLOT_DAY).map((h) => root.AtlasGL.hex2rgb(h)); let l = 0; for (const c of S) l += 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; l /= S.length; return mix([l, l, l], land, 0.25); }
   function readPalette() {
     const { ink, paper, paper2, indigo, ochre, dark } = themeTokens();
     const ocean = dark ? mix(paper2, indigo, 0.30) : [0.70, 0.92, 1.0];
@@ -254,11 +256,16 @@
     /* 2026-10-29 (the owner: "make rivers on atlases less bright in night mode, but still clearly distinguishable from the relief map"): 60 % of the names' luminance where it was 80 %,
        the hue kept, so the line stays a BLUE on the grey hillshade rather than a lighter grey; the same 3:1 floor against the land and the sea still raises it where a theme needs. */
     const RIVER_DARK_F = 0.6;
-    let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
+    /* 2026-12-22: the ground is the countries' GREY FILL since the monochrome map (2026-12-05), not the bare land, and the floor is held against that too: on folio's night 60 % read
+       2.5:1 over it, on the light map #1f7aaa read 2.6:1. The light river deepens in the same steps, its hue kept, until it reads 3.1:1; the night floor over the fill is 3.3: a 0.8 px line's own pixels fall about 5 % short of its colour, and the drawn line is to read 3:1. */
+    const filled = mix(land, countryGrey(dark, land), dark ? SLOT_ALPHA_DARK : SLOT_ALPHA);
+    let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3 || ratio(riverDark, filled) < 3.3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
+    const RIVER_LIGHT = [31 / 255, 122 / 255, 170 / 255];
+    let riverLight = RIVER_LIGHT; for (let f = 0.98; !dark && f > 0.5 && ratio(riverLight, filled) < 3.1; f -= 0.02) riverLight = RIVER_LIGHT.map((v) => gam(lin(v) * f));
     return {
       ocean, lake: ocean,
       land, coast: edgeInk(dark, land, ink) /* the border's ink (2026-12-04): the coast was a pale grey that vanished beside the dark borders */, border: edgeInk(dark, land, ink) /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
-      river: dark ? riverDark : [31 / 255, 122 / 255, 170 / 255], waterInk, lakeShore: dark ? mix(ocean, paper, 0.3) : mix(ocean, ink, 0.35),
+      river: dark ? riverDark : riverLight, waterInk, lakeShore: dark ? mix(ocean, paper, 0.3) : mix(ocean, ink, 0.35),
       halo: dark ? mix(paper2, indigo, 0.6) : mix(paper, indigo, 0.35), grat: ink, selected: mix(paper, ochre, 0.55),
     };
   }
@@ -804,7 +811,7 @@
     /* ---------- frame loop ---------- */
     const stats = { frames: [], draw: [], uploads: {}, worker: null, escalations: 0, recoveries: 0, stallsIgnored: 0, longTasks: 0, stage: 0, learnt: 0, fetchMs: 0, firstPaintMs: 0, ready: false, level: 0, tiles: [], tileErrors: 0, water: null, waterFetchMs: 0, relief: null, reliefCost: [], labelLayout: [], labelSprite: [], labelDraw: [], markDraw: [], gazetteer: null };
     const perfInHash = /[?&#/]perf\b/.test(location.hash || "");
-    let needs = true, needsGlobe = true, globeDrawn = false, raf = 0, lastT = 0, disposed = false, perfOn = perfInHash || (() => { try { return localStorage.getItem(PERF_KEY) === "1"; } catch (e) { return false; } })(), stillAt = null;
+    let needs = true, needsGlobe = true, globeDrawn = false, raf = 0, lastT = 0, disposed = false, perfOn = perfInHash || (() => { try { return localStorage.getItem(PERF_KEY) === "1"; } catch (e) { return false; } })(), stillAt = null, stillOwed = false;
     const t0 = performance.now();
     let lastPerfText = 0, lastTraceT = 0;
     function frame(t) {
@@ -831,11 +838,13 @@
              software compositor that is a synchronous read-back of the whole canvas inside the commit (measured: GLES2::ReadPixels, 82-93 ms of a
              93 ms frame) — the second of the two 100 ms frames after every drag. The WebGL canvas keeps showing its last frame while nothing
              draws into it; everything that changes the globe (a view, a year, a level, a resize, a lost context) calls invalidate(), which sets needsGlobe. */
-        } else if (STATIC2D && ((dragging && moved) || coasting) && stillAt) {
-          // the still view during a drag: the last frame blitted by the pointer's travel; the true frame comes on release
+        } else if (STATIC2D && (dragging || coasting) && stillAt) {
+          // the still view during a drag, or a press that has not travelled yet (2026-12-22: a study change under the finger cost the drag a full frame of
+          // seconds): the last frame blitted by the pointer's travel; the true frame comes on release (`stillOwed`)
+          stillOwed = true;
           const k = R2D / view.radius; let dl = view.lon - stillAt.lon; if (dl > 180) dl -= 360; else if (dl < -180) dl += 360;
           R.shift(-dl / k, (view.lat - stillAt.lat) / k);
-        } else { timed(() => R.render(view), "render"); globeDrawn = true; if (STATIC2D) stillAt = { lon: view.lon, lat: view.lat }; }
+        } else { timed(() => R.render(view), "render"); globeDrawn = true; if (STATIC2D) { stillAt = { lon: view.lon, lat: view.lat }; stillOwed = false; } }
         if (globe) { stats.draw.push(R.rawStats.lastMs); if (stats.draw.length > 600) stats.draw.shift(); }
         timed(drawLabels, "labelsDraw");
         if (!stats.firstPaintMs && R.levelLoaded(0)) { stats.firstPaintMs = Math.round(performance.now() - t0); if (!EMBED && H.firstDraw) { try { H.firstDraw(); } catch (e) { /* the host may not care */ } } }   // the coarse globe is on screen: the host may start its idle warm-ups now (app.js whenIdleAfterGlobe)
@@ -1123,6 +1132,7 @@
       if (ptrs.size === 1) { const p = [...ptrs.values()][0]; dragging = true; last = { x: p.x, y: p.y }; pinch = 0; return; }
       if (ptrs.size > 1) return;
       const wasDrag = dragging; dragging = false;
+      if (stillOwed && !moved) invalidate();   // a redraw asked under a press that never travelled: its true frame now
       if (wasDrag && !moved && e.type === "pointerup") {
         const rect = canvas.getBoundingClientRect(), x = e.clientX - rect.left, y = e.clientY - rect.top;
         if (e.pointerType !== "touch") { pickAt(x, y, false); return; }
@@ -1673,7 +1683,7 @@
        state, which takes the card windows' gold (SEL_GOLD, 2026-10-18: the land blended with the gold at 0.24, with the outline and glow of
        `drawSelection`) — with one fill for all, a stronger alpha alone would show nothing. The land no state or people covers is darker instead
        (`view.history.dim`, atlas-gl.js). */
-    let histBorderCss = "", histDark = false, flatBorderOn = false, presInk = [0.5, 0.5, 0.5];   // histDark: the theme's darkness, read by histColours() when the theme changes (a year change reads it, never the computed style: 0d)
+    let histBorderCss = "", histDark = themeTokens().dark /* 2026-12-22: the theme from the start — today's countries are filled before (or without) history.bin, and in a dark theme they took the day's grey */, flatBorderOn = false, presInk = [0.5, 0.5, 0.5];   // histDark: the theme's darkness, read by histColours() when the theme changes (a year change reads it, never the computed style: 0d)
     function histColours() {
       const { ink, paper, dark } = themeTokens(); const themeFlip = histDark !== dark; histDark = dark; if (themeFlip) setTimeout(refreshModernBase, 0);
       const hsl = (h, sat, lum) => { const c = (1 - Math.abs(2 * lum - 1)) * sat, x = c * (1 - Math.abs((h / 60) % 2 - 1)), mm = lum - c / 2; const [r, g, b] = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x]; return [r + mm, g + mm, b + mm]; };
@@ -1729,7 +1739,7 @@
     const slotRGB = (i) => { const k = slotOf(i); return k < 0 ? null : root.AtlasGL.hex2rgb((histDark ? SLOT_NIGHT : SLOT_DAY)[k]); };
     /* ONE GREY (2026-12-05, the owner: "when states are greyed out, they all have the same shade of grey"): the grey was each slot's own luminance, so the five slots gave five
        greys; it is now the MEAN luminance of the theme's five slots, the same for every state, blended a quarter toward the land as before (`c` is ignored) */
-    const greyOf = () => { const S = (histDark ? SLOT_NIGHT : SLOT_DAY).map((h) => root.AtlasGL.hex2rgb(h)); let l = 0; for (const c of S) l += 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; l /= S.length; return mix([l, l, l], palette.land, 0.25); };
+    const greyOf = () => countryGrey(histDark, palette.land);
     /* MONOCHROME (2026-12-05, the owner: "change all the colored country maps to the monochrome grey country maps (except when a state is highlighted)"): every state
        and country is the one grey, on the page and in every window and game; only the SELECTED state on the page shows its slot colour (the slots are still assigned, so a
        selection never paints two neighbours alike and its Poster keeps its deep colour). A window's own highlight is its tint (TINT_SEL, the war and members tints), not a slot. */
@@ -2322,10 +2332,10 @@
       haloCss = hex(dark ? paper : paper);
       inkCss = dark ? hex(ink) : "#000000";   // 2026-10-25 (the owner: "the text black, like in V1 of the Atlas"): every name but a water's and the selected one is black by day
       /* THE MARKS ARE RED (2026-10-25, the owner: "the location icons should be red … like in V1 of the Atlas"; v1's register red was rgb(200, 69, 60),
-         docs/atlas-v1-archive.md "A MARK IS A RED DOT"). By day a deeper red than v1's, #b22a20: v1's own read 2.5–2.7:1 against the relief's darker hillsides,
-         under the 3:1 test-atlas-mark-outline.js holds every mark to; in a dark theme a light red, #ec9e97, which reads against the names' dark halo stroked
+         docs/atlas-v1-archive.md "A MARK IS A RED DOT"). By day a deeper red than v1's, #a6261d: v1's own read 2.5–2.7:1 against the relief's darker hillsides,
+         under the 3:1 test-atlas-mark-outline.js holds every mark to; in a dark theme a light red, #f3aca5, which reads against the names' dark halo stroked
          under it and the night's relief alike. Every mark, the reader's own included: whose a place is no longer changes its fill */
-      markCss = dark ? "#ec9e97" : "#b22a20";
+      markCss = dark ? "#f3aca5" : "#a6261d";   // 2026-12-22: a shade deeper by day and lighter at night (were #b22a20, #ec9e97), 2.8:1 over the darkest hillsides since the relief shows through the grey countries (2026-12-05)
       // water names: a deep blue-ink in a light theme, a pale blue in a dark one — read against both the sea and the land; the palette's `waterInk`,
       // the one definition, which in a dark theme is the river lines' colour too (2026-10-18, the owner: "the same light blue as their text labels")
       waterCss = hex(palette.waterInk || (dark ? mix([0.55, 0.8, 1], paper, 0.12) : mix(ink, [31 / 255, 122 / 255, 170 / 255], 0.5)));
@@ -3406,7 +3416,7 @@
     const mo = new MutationObserver(() => { if (!el.isConnected) dispose(); });
     mo.observe(viewHost, { childList: true });
     // a theme change (data-theme, or the night class) re-reads the tokens: the palette and the relief ramp follow
-    const themeObs = new MutationObserver(() => { if (!el.isConnected) return; spriteGen++; spriteCache.clear(); palette = readPalette(); R.setPalette(palette); R.setRamp(buildRamp()); if (biomeStarted && R.setBiomePalette) R.setBiomePalette(biomePalette()); labelColours(); if (time.hist) { histColours(); uploadStyle(); if (time.view) time.view.faces = time.alive.map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: time.ents[a.ent].kind === "contested" ? entColour(entityIndexOfId(time.ents[a.ent].partners[1])) : null, bare: isBare(a.ent) })); } if (G.ready) measureMetrics(); invalidate(); });
+    const themeObs = new MutationObserver(() => { if (!el.isConnected) return; spriteGen++; spriteCache.clear(); palette = readPalette(); R.setPalette(palette); R.setRamp(buildRamp()); if (biomeStarted && R.setBiomePalette) R.setBiomePalette(biomePalette()); labelColours(); if (time.hist) { histColours(); uploadStyle(); if (time.view) time.view.faces = time.alive.map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: time.ents[a.ent].kind === "contested" ? entColour(entityIndexOfId(time.ents[a.ent].partners[1])) : null, bare: isBare(a.ent) })); } else { histDark = themeTokens().dark; refreshModernBase(); } if (G.ready) measureMetrics(); invalidate(); });
     themeObs.observe(document.body, { attributes: true, attributeFilter: ["class", "data-theme", "data-fs"] });   // data-fs: Settings → Text size (the names follow it, labelScaleNow)
     /* ============================================================================================================
        PHASE 3b — THE STUDY LAYER (docs/atlas-v2-design.md §2.8, §7 "Phase 3b — as built")
