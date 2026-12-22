@@ -576,18 +576,6 @@
     "why": "the raw row leaves it 10.3 km outside"
    }
   ],
-  "pol:western_jin|Eastern Jin|card": [
-   {
-    "cause": "source",
-    "years": [
-     [
-      317,
-      318
-     ]
-    ],
-    "why": "the raw row leaves it 131.0 km outside"
-   }
-  ],
   "pol:western_jin|Jin dynasty|card": [
    {
     "cause": "source",
