@@ -24431,7 +24431,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Athenian_party_strife_after_Solon": "Archonship vacant 590/589 BCE<br>Peisistratus tyrant 561/560 BCE",
 "Peisistratus'_three_bids_for_power": "First bid 561/560 BCE<br>Pallene 546/545 BCE",
 "Peisistratid_Athens": "Under tyrants c. 560 – 510 BCE",
-"Hippias_(tyrant)": "Tyrant 528/527 – 510 BCE<br>At Marathon 490 BCE"
+"Hippias_(tyrant)": "Tyrant 528/527 – 510 BCE<br>At Marathon 490 BCE",
+"Athenian_democracy": "508/507 – 322 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
