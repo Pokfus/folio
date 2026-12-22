@@ -21385,7 +21385,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Know_Nothing": "1849–1859",
 "Great_Famine_(Ireland)": "1845–1852",
 "Forty-eighters": "1848–1849",
-"Transcendentalism": "1830s–1850s",
+"Transcendentalism": "1830s–1840s",
 "Henry_David_Thoreau": "1817–1862",
 "American_Renaissance_(literature)": "c. 1830–1861",
 "Antebellum_era": "1815–1861",
