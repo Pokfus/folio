@@ -480,20 +480,6 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | event | the collection says | source |
 |---|---|---|
 | the fall of the Qin: the revolt / the surrender / also dated | 209 BCE / 206 BCE / 207 BCE | `cnh-212`, as `cnh-191` |
-| the Rule of Wen and Jing / Wen / Jing | 180 – 141 BCE / 180 – 157 BCE / 157 – 141 BCE | Chavannes (`cnh-221`) |
-| the Rebellion of the Seven States | 154 BCE | `cnh-222` |
-| the Han–Xiongnu wars (the first round) | 133 – 119 BCE | `cnh-224` |
-| the Xiongnu empire / the split | c. 209 BCE – 100 CE / 48 CE | Lee 2023; de Crespigny (`cnh-225`) |
-| heqin begun / abandoned | c. 200 BCE / 133 BCE | Psarras (`cnh-227`) |
-| the Silk Road: the first mission / regular contact / named | c. 138 – 126 BCE / 115 BCE / 1877 | Yang; Giles; Waugh (`cnh-230`) |
-| the Hexi Corridor conquered / the first commandery: the annals / the geography treatise | 121 BCE / 121 BCE / 115 BCE | Yu Taishan (`cnh-231`) |
-| Nanyue founded / a vassal / annexed | 203 BCE / 196 BCE / 111 BCE | the *Shiji* (`cnh-232`) |
-| the Four Commanderies / reduced / the Lelang register / the last lost | 108 BCE / 82 BCE / 45 BCE / 314 CE | `cnh-233` |
-| the salt and iron monopoly: Wagner / Chavannes / liquor / suspended | 117 BCE / 119 BCE / 98 BCE / 44 – 41 BCE | `cnh-234` |
-| the salt and iron debate / the Discourses compiled | 81 BCE / 74 – 49 BCE | `cnh-235` |
-| equable transport: first offices / empire-wide | 115 BCE / 110 BCE | Chavannes (`cnh-236`) |
-| the Five Classics posts | 136 BCE | the *Hanshu* (`cnh-238`) |
-| the Taixue founded / refounded | 124 BCE / 29 CE | `cnh-239` |
 | the Shiji written / Chu Shaosun's additions | c. 100 BCE / 48 – 7 BCE | Chavannes (`cnh-241`) |
 | Weiyang Palace built / stormed / World Heritage | 199 – 198 BCE / 23 CE / 2014 | the *Shiji*; Gao et al. (`cnh-242`) |
 | regional inspectors / governors / inspectors again / governors again | 106 BCE / 7 BCE / 42 CE / 188 CE | de Crespigny (`cnh-243`) |
@@ -553,6 +539,26 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 | the imperial highways / the Straight Road | 220 BCE / ordered 212 BCE, used 210 BCE though “not finished” | the *Shiji* chaps. 6 and 88 (`cnh-203`) |
 | the Lingqu canal | ordered for the invasion of 214 BCE (Korolkov) / finished 214 BCE (Major and Cook) / begun 218 BCE (Yan and Li) | `cnh-204`, `cnh-191` |
 | the conquest of the south | 220 – 214 BCE (de Crespigny) / begun 221 BCE (Yan and Li) / the mountains crossed 214 BCE (Korolkov); commanderies 214 BCE | `cnh-205` |
+| Equable transport: first offices; empire-wide | 115 BCE; 110 BCE | Schefold 2017, 3; Tanrıkut 2023, 183; Shiji 30 (`cnh-236`) |
+| Dong Zhongshu | c. 179–104 BCE or c. 195–115 BCE (also c. 198–107); memorials 140, 134 or 124 BCE, disputed | Buljan 2020, 3; Major and Cook 2017, 208; Liu 2024, 97–98; Eno 2010, 13 (`cnh-237`) |
+| ‘Supremacy of Confucianism’ | Five Classics posts 136 BCE; official pupils 124 BCE; the ‘victory’ itself disputed (after 91–87 BCE, or under Emperor Cheng) | Hanshu 6 and 88; Major and Cook 2017, 207; van Ess 2022; Liu 2024 (`cnh-238`) |
+| Taixue | official pupils 124 BCE; rebuilt at Luoyang 29 CE; restored 131 CE; ‘30,000 students’ claimed under Emperor Huan (r. 146–168 CE) | Hanshu 6, 88; de Crespigny 2006, 57–58, and 2008, 35–38; Zhao Lu 2013, 197–99 (`cnh-239`) |
+| Sima Qian | born c. 145 or 135 BCE; grand astrologer 108 or 107 BCE; castrated c. 98 BCE; death unknown, perhaps c. 86 BCE | Theobald; Utah; Chavannes 1895, xxiv, xl, xliv; Shiji 130 (`cnh-240`) |
+| Modu Chanyu | reigned 209–174 BCE; Pingcheng 200 BCE; treaty 198 BCE | Theobald; Markley 2021; Wang 2015 (`cnh-226`) |
+| Heqin with the Xiongnu | first treaty 198 BCE; broken off 133 BCE after Mayi; Wang Zhaojun 33 BCE | Wang 2015; Markley 2021; Shiji 110 (`cnh-227`) |
+| Huo Qubing | first campaign and marquis 123 BCE at 18; Gansu 121 BCE; Langjuxu 119 BCE; died 117 BCE | Shiji 111; Theobald (`cnh-228`) |
+| Zhang Qian | first mission c. 138–126 BCE (139 in some; return 125 in Major and Cook); second 119–115 BCE; died c. 114 BCE | Yang 2013; Wang 2015; Theobald (`cnh-229`) |
+| Silk Road | first Han mission c. 138–126 BCE; regular caravans from about 115 BCE; name in print 1838, defined 1877 | Major and Cook; Mertens 2019 (`cnh-230`) |
+| Rule of Wen and Jing: Wen / harvest tax halved, dropped / maiming ended / Jing / tax restored at 1/30 | 180 – 157 BCE / 168, 167 BCE / 167 BCE / 157 – 141 BCE / 156 BCE (Hanshu 5; the treatise in Hanshu 24 implies 155) | Hanshu 4, 5, 23, 24; Major and Cook 206; Ma 2024 (`cnh-221`) |
+| Rebellion of the Seven States / kingdoms divided under Wen / the edict letting kings divide their lands | 154 BCE (first to third months; Zhao held out later) / 164 BCE / 127 BCE | Shiji 11, 57, 106; Kamada 1962 (`cnh-222`) |
+| Emperor Wu: life / reign / professors of the classics / Nanyue / Chosŏn / the witch-hunt | 156 – 87 BCE / 141 – 87 BCE / 136 BCE / 111 BCE / 108 BCE / 91 BCE | Hanshu 6; Theobald; Major and Cook (`cnh-223`) |
+| Han–Xiongnu wars: Mayi / first four columns / Ordos / Hexi / the desert / a chanyu submits | 133 BCE / 129 BCE / 127 BCE / 121 BCE / 119 BCE / 51 BCE | Major and Cook; Shiji 108, 110, 111; Hanshu 6; Wang 2015 (`cnh-224`) |
+| Xiongnu: Modu / a chanyu submits / the split / the northern state broken | 209 BCE / 51 BCE / winter of 48 – 49 CE / 89 – 92 CE | Major and Cook 2017; de Crespigny 2004 (`cnh-225`; Major and Cook have 51 CE for the split) |
+| Hexi Corridor won / the four commanderies | 121 BCE / 121 and 111 BCE in the Hanshu's annals, 104, 101 and 88 BCE in its geography chapter, Jiuquan first in chap. 96A | *Hanshu* (`cnh-231`) |
+| Nanyue founded / a vassal / annexed | 203 BCE (93 years and five kings before 111; other books give 204 or 207) / 196 BCE / 111 BCE | the *Shiji*, chap. 113; Korolkov (`cnh-232`) |
+| the Four Commanderies / Xuantu / two abolished / Xuantu moved / the Lelang register / Daifang / Lelang lost | 108 BCE / 107 BCE / 82 BCE / 75 BCE / 45 BCE / 204 CE / 313 or 314 CE | *Hanshu* chaps. 6, 7, 28B, 95; Park Jun-hyeong; Lee (`cnh-233`) |
+| the salt and iron monopoly / drinks / the debate / suspended | 119 BCE (Major and Cook; Chien, salt) or 117 BCE (Wagner; Liu and Wood) / 98 BCE / 81 BCE / 44–41 BCE | (`cnh-234`) |
+| the Salt and Iron debate / the book / Sang Hongyang executed | 81 BCE / 74–49 BCE (Emperor Xuan) / 80 BCE | *Hanshu* chaps. 7, 24B, 66; Wagner (`cnh-235`) |
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
@@ -1296,6 +1302,16 @@ cnh-202: 213; 212
 cnh-203: 220; 212
 cnh-204: 214
 cnh-205: 220; 214
+cnh-226: 209; 200
+cnh-227: 198; 133
+cnh-228: 123; 119
+cnh-229: 138; 119
+cnh-230: 138; 1877
+cnh-221: 180; 167; 157; 141
+cnh-222: 154
+cnh-223: 156; 141; 136; 111; 108; 87
+cnh-224: 133; 127; 121; 119
+cnh-225: 209; 51; 48; 89
 cnh-302: 300; 313; 316; 317
 cnh-309: 337; 357; 385; 383
 cnh-312: 232; 310; 349

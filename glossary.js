@@ -16555,7 +16555,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ramesseum": "c. 1279–1213 BCE",
 "Aten": "c. 1352–1336 BCE",
 "KV55": "c. 1336–1327 BCE",
-"Sima_Qian": "c. 145 – 86 BCE",
+"Sima_Qian": "born c. 145 or 135 BCE; died perhaps c. 86 BCE",
 "Paleolithic": "c. 2.6 Mya – 11,500 BP",
 "Stone_Age": "from c. 3.3 Mya",
 "Bronze_Age": "c. 3300 – 1200 BCE",
@@ -18204,19 +18204,19 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Han_founding_settlement": "202 BCE",
 "Empress_Lü": "d. 180 BCE",
 "Han–Xiongnu_wars": "133 – 119 BCE",
-"Heqin": "2nd century BCE",
+"Heqin": "from 198 BCE",
 "Huo_Qubing": "d. 117 BCE",
-"Modu_Chanyu": "ruled from 209 BCE",
+"Modu_Chanyu": "r. 209–174 BCE",
 "Rebellion_of_the_Seven_States": "154 BCE",
 "Rule_of_Wen_and_Jing": "180 – 141 BCE",
 "Wei_Qing": "d. 106 BCE",
 "Xiongnu": "3rd century BCE – 1st century CE",
-"Zhang_Qian": "returned 126 BCE",
-"Discourses_on_Salt_and_Iron": "81 BCE",
+"Zhang_Qian": "d. c. 114 BCE",
+"Discourses_on_Salt_and_Iron": "debate 81 BCE; compiled about 74–49 BCE",
 "Dong_Zhongshu": "2nd century BCE",
 "Equable_transport": "from 115 BCE",
 "Four_Commanderies_of_Han": "from 108 BCE",
-"Salt_and_iron_monopoly": "from 117 BCE",
+"Salt_and_iron_monopoly": "from 119 or 117 BCE",
 "Supremacy_of_Confucianism": "from 136 BCE",
 "Taixue": "founded 124 BCE",
 "Acting_emperor": "6 – 8 CE",
@@ -24370,7 +24370,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Westcar_Papyrus": "c. 1645–1550 BCE",
 "Sahure": "c. 2487–2475 BCE",
 "Nyuserre_Ini": "c. 2445–2421 BCE",
-"Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE"
+"Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE",
+"Nanyue": "203–111 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
