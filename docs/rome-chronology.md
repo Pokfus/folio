@@ -203,10 +203,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Aius Locutius: the voice / the altar ordered | 391 BCE / 390 BCE (tradition) | `rm-127` |
 | the Licinio-Sextian laws / the first plebeian consul | 367 BCE / 366 BCE (tradition; `wh-343` says the law "opened the consulship in 367", the year of the law) | `rm-128`, `rm-101`, `rm-106`, `rm-132` |
 | the measures called the Lex Genucia / the first pair of plebeian consuls | 342 BCE (Varro's reckoning) / 172 BCE | `rm-129` |
-| the two plebiscites on repeating an office / the lex Villia annalis / Sulla's law | 342 BCE (Varro's reckoning) / 180 BCE (Livy 40.44; Abbott, Smith) / 81 BCE | `rm-131`, `rm-129` |
-| the praetorship: created / first plebeian / second praetor / Sicily and Sardinia | 366 BCE (Greenidge; Abbott prints 367) / 337 BCE / 242 BCE / 227 BCE; two more for Spain in 197 BCE (Smith) | `rm-132` |
-| the Lex Ovinia | no date in any source; older handbooks place it after 339 BCE and before 312 BCE, an inference the card keeps in prose and off the line | `rm-133` |
-| the Lex Poetelia | 326 BCE (Livy) / 313 BCE (Varro, with Poetelius as dictator); Cicero names none | `rm-134` |
+| the two plebiscites on repeating an office / the lex Villia annalis / Sulla's law | 342 BCE (Varro's reckoning) / 180 BCE (Livy 40.44, who gives no ages; 39 for a praetor, 42 for a consul in Brennan) / 81 BCE (30 for a quaestor) | `rm-131`, `rm-129` |
+| the praetorship: created / first plebeian / second praetor / Sicily and Sardinia | first in office 366 BCE, after the laws of 367 BCE / 337 BCE / c. 242 BCE (Brennan: c. 247) / 227 BCE; two more for Spain in 197 BCE (Smith) | `rm-132` |
+| the Lex Ovinia | no date in any source; older handbooks place it after 339 BCE and before 312 BCE, recent studies before the censors of 318 BCE (Diodorus 20.36) | `rm-133` |
+| the Lex Poetelia | 326 BCE (Livy) / 313 BCE (inferred from Varro, who names Poetelius as dictator but no year); Cicero names none | `rm-134` |
 | the Lex Hortensia | 287 BCE (the modern convention) | `rm-135`, `rm-101` |
 | the Lex Ogulnia | 300 BCE (Livy 10.6-9) | `rm-136` |
 | Appius Claudius Caecus: censor / consul | 312 BCE (Diodorus's count 311 BCE) / 307 BCE and 296 BCE | `rm-137` |
