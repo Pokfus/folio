@@ -209,10 +209,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Lex Poetelia | 326 BCE (Livy) / 313 BCE (inferred from Varro, who names Poetelius as dictator but no year); Cicero names none | `rm-134` |
 | the Lex Hortensia | 287 BCE (the modern convention) | `rm-135`, `rm-101` |
 | the Lex Ogulnia | 300 BCE (Livy 10.6-9) | `rm-136` |
-| Appius Claudius Caecus: censor / consul | 312 BCE (Diodorus's count 311 BCE) / 307 BCE and 296 BCE | `rm-137` |
-| the Via Appia: begun / stone laid by aediles / extended to Venusia, Tarentum, Brundisium | 312 BCE (Diodorus's count 311) / 296 BCE and 293 BCE (Livy) / 291, 281 and 264 BCE (Platner and Ashby only) | `rm-138` |
+| Appius Claudius Caecus: censor / consul / speech against peace with Pyrrhus | 312 BCE (Diodorus's count 311 BCE) / 307 BCE and 296 BCE / c. 280 BCE (Cicero: 17 years after his second consulship) | `rm-137` |
+| the Via Appia: begun / stone laid by aediles / reached Brundisium | 312 BCE (Diodorus's count 311) / 296 BCE and 293 BCE (Livy), the first mile in 189 BCE / 264 BCE (Platner and Ashby, no source given) or c. 240 BCE (Amato 2026); the dictionary's 281 BCE for Tarentum is before Rome held the city, so it is not used | `rm-138` |
 | the Aqua Appia: built / repaired / Augustan repairs | 312 BCE (the date modern books give for the censorship) / 144 – 140 BCE / 11 – 4 BCE | `rm-139` |
-| aes grave: cast from / Pliny's first silver / the as cut to two ounces / bronze and silver one system | c. 300 BCE (Mattingly) / 269 BCE (Forsythe; Mattingly 269 or 268) / c. 245 BCE (Mattingly) / 218 – 201 BCE | `rm-140` |
+| aes grave: cast from / the prow series / the as halved / the as at 2 ounces, struck, with the denarius | c. 280 – 264 BCE (hoards: Termeer et al. 2025; Bernard 2018) / c. 225 BCE / c. 217 BCE / c. 211 BCE (Barbato 2018); Pliny's cut in the First Punic War is his version only | `rm-140`, `rm-852` |
 | the conquest of Italy: Polybius's start / the Pyrrhic War / Italy held | 387 – 386 BCE (Polybius's Greek year, the Peace of Antalcidas; Varro's is 390) / 280 – 275 BCE / 264 BCE | `rm-141` |
 | the Latin War | 340 – 338 BCE (tradition: the Varronian scheme; Forsythe and Lendering find Varro's years before 300 BCE several years out) | `rm-142` |
 | the Feriae Latinae: Tarquin's law / the list of dates begins / the leagues ended | 534 – 509 BCE (Tarquin's reign as the card's source prints it; `rm-074` prints Dionysius's 532 – 507 BCE) / 451 BCE / 338 BCE | `rm-143` |
@@ -1137,9 +1137,9 @@ rm-134: 326; 313
 rm-135: 287
 rm-136: 300
 rm-137: 312; 307; 296; 280
-rm-138: 312; 296; 293; 264
+rm-138: 312; 296; 293; 264; 240
 rm-139: 312; 144; 140
-rm-140: 300; 245
+rm-140: 280; 264; 211
 rm-141: 387; 386; 340; 338; 280; 275; 264
 rm-142: 340; 338
 rm-143: 534; 509; 451
