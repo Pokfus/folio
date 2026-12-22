@@ -3487,7 +3487,8 @@
   {"re":" +</q>","to":"</q>","n":0,"kind":"form","why":"a space inside the close of a quotation (250 when written)"},
   {"ch":30,"in":"text","from":"further side of the river Sins, he rode","to":"further side of the river Siris, he rode","kind":"scan misreading","why":"'Siris' read as 'Sins': the river of the battle of Heraclea, and the same translation in LacusCurtius's copy prints Siris"},
   {"ch":53,"in":"text","from":"three men were chosen or he survey and distribution","to":"three men were chosen for the survey and distribution","kind":"scan misreading","why":"'for the' lost its first and fourth letters: 'or he'; no sense can be made of it"},
-  {"ch":54,"in":"text","from":"and to the equestrian order The law of Gracchus","to":"and to the equestrian order. The law of Gracchus","kind":"missing stop","why":"the full stop between two sentences is lost; 'The' opens the next"}
+  {"ch":54,"in":"text","from":"and to the equestrian order The law of Gracchus","to":"and to the equestrian order. The law of Gracchus","kind":"missing stop","why":"the full stop between two sentences is lost; 'The' opens the next"},
+  {"ch":57,"in":"text","from":"a disconsolate lover, while his spirit he became","to":"a disconsolate lover, while in his spirit he became","kind":"missing word","why":"the preposition is lost and the clause has two subjects; the same translation in LacusCurtius's copy prints 'in his spirit'"}
  ],
  "poetic-edda": [
   {"ch":6,"in":"text","from":"fourth line of stan a 19","to":"fourth line of stanza 19","kind":"scan misreading","why":"'stan a' is 'stanza' with the z lost; the introduction is describing where the Harbarthsljoth begins in the second manuscript"},
