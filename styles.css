@@ -3369,10 +3369,6 @@ body.night .gshare-text{background:#ffffff0d;}
 /* high contrast: the key caps and the card's edge take the ink, as every other border does under body.hc */
 body.hc .ks-card, body.hc .ks-row kbd{border-color:var(--ink);}
 body.hc .ks-row span{color:var(--ink);}
-.handoff-row{display:block; width:100%; text-align:left; margin:0 0 12px; padding:12px 15px; border:1px solid color-mix(in srgb, var(--indigo) 34%, var(--rule)); border-radius:12px; background:var(--card); box-shadow:var(--shadow-sm); cursor:pointer;}
-.handoff-row:hover{border-color:var(--indigo);}
-.ho-lead{display:block; font-family:var(--display); font-weight:600; font-size:calc(14.5px * var(--fs)); color:var(--indigo);}
-.ho-sub{display:block; margin-top:2px; font-family:var(--sans); font-size:calc(12.5px * var(--fs)); color:var(--ink-soft);}
 .freerecall{margin:14px 0 2px; border-top:1px solid var(--rule); padding-top:12px;}
 .fr-lab{display:block; font-family:var(--sans); font-size:calc(10.5px * var(--fs)); letter-spacing:.09em; text-transform:uppercase; color:var(--ink-quiet); margin-bottom:6px;}
 .fr-ta{display:block; width:100%; box-sizing:border-box; font-family:var(--sans); font-size:calc(13.5px * var(--fs)); line-height:1.55; color:var(--ink); background:var(--paper-2); border:1px solid var(--rule); border-radius:8px; padding:9px 11px; resize:vertical;}
@@ -12416,7 +12412,7 @@ body[data-theme="spark"]{
   --shadow-lg:0 10px 38px #23175322;
   --mint:#53EE96; --leaf:#067451; --fern:#07533F; --meadow:#DFF9EA;
   --honey:#FFF2CF; --honey-ink:#963C0D; --lilac:#F1E8FF; --iris:#6832C1;
-  --ice:#E0F2FF; --ocean:#0D519E;
+  --ice:#E0F2FF; --ocean:#0D519E; --data-blue:#EAF3FF;
   background-image:radial-gradient(#2163D50F 1px, transparent 1px);
   background-size:21px 21px;
   scrollbar-color:var(--spark-edge) var(--paper);
@@ -12847,11 +12843,12 @@ body[data-theme="spark"] .study-card .dt-k{opacity:1; font-weight:700; letter-sp
 body[data-theme="spark"] #gradebar{background:var(--card); border-top:2px solid var(--rule); box-shadow:none;}
 body[data-theme="spark"] .grade.again{--grade:var(--spark-red);}
 body[data-theme="spark"] .grade.hard{--grade:var(--spark-yellow);}
-body[data-theme="spark"] .grade.good{--grade:var(--spark-green);}
+body[data-theme="spark"] .grade.good{--grade:var(--mint);}   /* the Reveal answer button's green */
 body[data-theme="spark"] .grade.easy{--grade:var(--spark-tile-blue);}
 body[data-theme="spark"] #gradebar .grade{
   border-radius:14px; background:var(--grade); box-shadow:0 4px 0 color-mix(in srgb,var(--grade) 70%,#1F1546);
 }
+body[data-theme="spark"] #gradebar .grade.good{color:#103C32; box-shadow:0 4px 0 #16AD74;}
 body[data-theme="spark"] #gradebar .grade:active{transform:translateY(3px); box-shadow:none;}
 body[data-theme="spark"] .grade .gl{font-weight:800; letter-spacing:0; text-transform:none;}
 body[data-theme="spark"] #gradebar .grade.hard{color:#1F1546;}
@@ -13058,6 +13055,7 @@ body[data-theme="spark"] .daily-quote{
   margin:0 auto clamp(16px,2vw,24px); padding:clamp(56px,8vw,88px) 20px;
   width:100%; max-width:none;
 }
+body[data-theme="spark"] .daily-quote .dq-src{display:none;}   /* the author alone, on request */
 
 /* Let the distant hills stretch edge to edge, but keep the sky and the
    wizard in proportion. The foreground is cropped on phones. */
@@ -13260,6 +13258,17 @@ body[data-theme="spark"] .study-card .answer{
 }
 body[data-theme="spark"] .study-card .answer .ans-kind{display:none;}
 body[data-theme="spark"] .study-card .ans-side{background:#00000014;}
+body[data-theme="spark"]:not(.night) .study-card .ans-side{background:var(--data-blue);}
+/* The panel shares the 16px corners of the answer box behind it. */
+body[data-theme="spark"] .study-card .ans-side{border-radius:0 16px 16px 0;}
+@media(max-width:640px){ body[data-theme="spark"] .study-card .ans-side{border-radius:0 0 16px 16px;} }
+/* "Up for review" and "Learned" share the bright green of Reveal answer and Good. By day the count's
+   figure keeps the deep green, as bright green text cannot be read on white; so do all of them in
+   high contrast by day. */
+body[data-theme="spark"]:is(.night,:not(.hc)) .cnt.due::before,
+body[data-theme="spark"]:is(.night,:not(.hc)) .crit-row.done .crit-pip{background:var(--mint); border-color:var(--mint);}
+body[data-theme="spark"].night .cnt.due{color:var(--mint);}
+body[data-theme="spark"]:is(.night,:not(.hc)) .study-card .q-dot.q-review{--qd:var(--mint); background:var(--qd); color:#103C32;}
 body[data-theme="spark"] .study-card .card-quote{
   background:linear-gradient(to left,var(--ice),transparent); border-inline-start-color:var(--ocean);
 }

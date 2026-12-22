@@ -11880,11 +11880,11 @@
   },
   "wh-458": {
    "answer": "Hijra",
-   "title": "Hijra (South Asia)",
-   "url": "https://en.wikipedia.org/wiki/Hijra_(South_Asia)",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Hijra"
+   "title": "Hijrah",
+   "url": "https://en.wikipedia.org/wiki/Hijrah",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "wh-459": {
    "answer": "Quran",
@@ -80749,25 +80749,28 @@
    "status": "ok"
   },
   "eg-404": {
-   "answer": "Meretseger",
-   "title": "Meretseger",
-   "url": "https://en.wikipedia.org/wiki/Meretseger",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Valley of the Kings",
+   "title": "Valley of the Kings",
+   "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-405": {
-   "answer": "KV2",
+   "answer": "Tomb of Ramesses IV",
    "title": "KV2",
    "url": "https://en.wikipedia.org/wiki/KV2",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-406": {
-   "answer": "KV57",
+   "answer": "Tomb of Horemheb",
    "title": "KV57",
    "url": "https://en.wikipedia.org/wiki/KV57",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-407": {
    "answer": "Amduat",
@@ -80791,11 +80794,12 @@
    "status": "ok"
   },
   "eg-410": {
-   "answer": "KV20",
+   "answer": "Tomb of Hatshepsut",
    "title": "KV20",
    "url": "https://en.wikipedia.org/wiki/KV20",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-411": {
    "answer": "Valley of the Queens",
@@ -80826,11 +80830,12 @@
    "status": "ok"
   },
   "eg-415": {
-   "answer": "Sheikh Abd el-Qurna",
-   "title": "Sheikh Abd el-Qurna",
-   "url": "https://en.wikipedia.org/wiki/Sheikh_Abd_el-Qurna",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Tombs of the Nobles",
+   "title": "Tombs of the Nobles (Luxor)",
+   "url": "https://en.wikipedia.org/wiki/Tombs_of_the_Nobles_(Luxor)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-416": {
    "answer": "Tomb of Rekhmire",
@@ -80882,11 +80887,12 @@
    "status": "ok"
   },
   "eg-441": {
-   "answer": "Ramesses XI",
-   "title": "Ramesses XI",
-   "url": "https://en.wikipedia.org/wiki/Ramesses_XI",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Third Intermediate Period",
+   "title": "Third Intermediate Period of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-442": {
    "answer": "21st Dynasty of Egypt",
@@ -80932,11 +80938,12 @@
    "status": "ok"
   },
   "eg-448": {
-   "answer": "Amenemope",
-   "title": "Amenemope (pharaoh)",
-   "url": "https://en.wikipedia.org/wiki/Amenemope_(pharaoh)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "royal tombs of Tanis",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-449": {
    "answer": "silver coffin of Psusennes I",
@@ -81118,11 +81125,12 @@
    "status": "ok"
   },
   "eg-483": {
-   "answer": "El-Kurru",
-   "title": "El-Kurru",
-   "url": "https://en.wikipedia.org/wiki/El-Kurru",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Kingdom of Kush",
+   "title": "Kingdom of Kush",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-484": {
    "answer": "Napata",
@@ -81182,11 +81190,12 @@
    "status": "ok"
   },
   "eg-422": {
-   "answer": "Medical Ostraca of Deir el-Medina",
-   "title": "Medical Ostraca of Deir el-Medina",
-   "url": "https://en.wikipedia.org/wiki/Medical_Ostraca_of_Deir_el-Medina",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Deir el-Medina ostraca",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-423": {
    "answer": "Tomb of Kha and Merit",
@@ -81245,19 +81254,20 @@
    "status": "ok"
   },
   "eg-431": {
-   "answer": "KV35",
+   "answer": "Tomb of Amenhotep II",
    "title": "Tomb of Amenhotep II",
    "url": "https://en.wikipedia.org/wiki/Tomb_of_Amenhotep_II",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "KV35"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-432": {
-   "answer": "Pentawer",
+   "answer": "Pentawere",
    "title": "Pentawer",
    "url": "https://en.wikipedia.org/wiki/Pentawer",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-433": {
    "answer": "Sokar",
@@ -81358,11 +81368,12 @@
    "status": "ok"
   },
   "eg-476": {
-   "answer": "Nubians",
-   "title": "Nubians",
-   "url": "https://en.wikipedia.org/wiki/Nubians",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Nubia",
+   "title": "Nubia",
+   "url": "https://en.wikipedia.org/wiki/Nubia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-477": {
    "answer": "Lower Nubia",
@@ -81443,19 +81454,20 @@
    "status": "ok"
   },
   "eg-498": {
-   "answer": "Sphinx of Taharqo",
+   "answer": "Sphinx of Taharqa",
    "title": "Sphinx of Taharqo",
    "url": "https://en.wikipedia.org/wiki/Sphinx_of_Taharqo",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-499": {
-   "answer": "Eltekeh",
-   "title": "Ge'alya",
-   "url": "https://en.wikipedia.org/wiki/Ge'alya",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Eltekeh"
+   "answer": "Battle of Eltekeh",
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "eg-500": {
    "answer": "Esarhaddon",

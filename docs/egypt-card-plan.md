@@ -200,6 +200,14 @@ Two answer terms collided before import and were moved: Gempaaten (`eg-310`, key
 `Temple_of_Amenhotep_IV`) stays, so `eg-312` took Meryre, the high priest of the Aten; and the Wilbour
 Papyrus is `eg-810`'s, so `eg-374` took the Mayer Papyri.
 
+**Put back to the line's plain term in December 2026** (`docs/full-audits/eg-401-500.md`), so the notes below
+describe where these cards first went, not where they are: `eg-404` Valley of the Kings, `eg-405` Tomb of
+Ramesses IV (from KV2), `eg-406` Tomb of Horemheb (from KV57), `eg-410` Tomb of Hatshepsut (from KV20), `eg-415`
+Tombs of the Nobles, `eg-422` Deir el-Medina ostraca, `eg-431` Tomb of Amenhotep II (from KV35), `eg-441` Third
+Intermediate Period, `eg-448` the royal tombs of Tanis, `eg-476` Nubia, `eg-483` Kingdom of Kush and `eg-499` the
+Battle of Eltekeh. Pentawere (`eg-432`) and Taharqa (`eg-498`) took the house spelling. The Book of the Dead belongs
+to `eg-764`, whose line names it, so `eg-465` stays the Greenfield Papyrus.
+
 **`eg-401`–`eg-500` (written together, in ten parallel batches) retitled 64 lines** (eight more changed
 only an article, a capital or a dynasty written as a numeral), and the list below shows the term each
 card answers. The same kinds again:
@@ -1089,25 +1097,25 @@ safe.
     eg-401  Precinct of Mut
     eg-402  Montu
     eg-403  Theban Necropolis
-    eg-404  Meretseger
-    eg-405  KV2
-    eg-406  KV57
+    eg-404  Valley of the Kings
+    eg-405  Tomb of Ramesses IV
+    eg-406  Tomb of Horemheb
     eg-407  Amduat
     eg-408  Book of Gates
     eg-409  Book of Caverns
-    eg-410  KV20
+    eg-410  Tomb of Hatshepsut
     eg-411  Valley of the Queens
     eg-412  Mortuary temple
     eg-413  Mortuary Temple of Amenhotep III
     eg-414  Deir el-Bahari
-    eg-415  Sheikh Abd el-Qurna
+    eg-415  Tombs of the Nobles
     eg-416  Tomb of Rekhmire
     eg-417  Tomb of Nakht
     eg-418  Autobiography of Ineni
     eg-419  Deir el-Medina
     eg-420  Servant in the Place of Truth
     eg-421  Sennedjem
-    eg-422  Medical Ostraca of Deir el-Medina
+    eg-422  Deir el-Medina ostraca
     eg-423  Tomb of Kha and Merit
     eg-424  Naunakhte
     eg-425  Papyrus Salt 124
@@ -1116,8 +1124,8 @@ safe.
     eg-428  Unfinished obelisk
     eg-429  seked
     eg-430  Royal Cache
-    eg-431  KV35
-    eg-432  Pentawer
+    eg-431  Tomb of Amenhotep II
+    eg-432  Pentawere
     eg-433  Sokar
     eg-434  Beautiful Festival of the Valley
     eg-435  Migdol
@@ -1131,14 +1139,14 @@ safe.
 
 ### The Third Intermediate Period — `eg-third-intermediate`
 
-    eg-441  Ramesses XI
+    eg-441  Third Intermediate Period
     eg-442  21st Dynasty of Egypt
     eg-443  Tanis
     eg-444  Smendes
     eg-445  El Hiba
     eg-446  Pinedjem I
     eg-447  Psusennes I
-    eg-448  Amenemope
+    eg-448  royal tombs of Tanis
     eg-449  silver coffin of Psusennes I
     eg-450  Osorkon the Elder
     eg-451  Meshwesh
@@ -1169,14 +1177,14 @@ safe.
 
 ### Kush and the Twenty-fifth Dynasty — `eg-kush`
 
-    eg-476  Nubians
+    eg-476  Nubia
     eg-477  Lower Nubia
     eg-478  A-Group culture
     eg-479  Ta-Seti
     eg-480  Kerma
     eg-481  Amara West
     eg-482  Heqanefer
-    eg-483  El-Kurru
+    eg-483  Kingdom of Kush
     eg-484  Napata
     eg-485  Jebel Barkal
     eg-486  Kawa
@@ -1191,8 +1199,8 @@ safe.
     eg-495  Shrine of Taharqa
     eg-496  Abar
     eg-497  Nubian pyramids
-    eg-498  Sphinx of Taharqo
-    eg-499  Eltekeh
+    eg-498  Sphinx of Taharqa
+    eg-499  Battle of Eltekeh
     eg-500  Esarhaddon
     eg-501  Sack of Thebes
     eg-502  Tantamani
