@@ -19517,7 +19517,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ming_treasure_voyages": "1405–1433",
 "Hongxi_Emperor": "1378–1425",
 "Tumu_Crisis": "1449",
-"Ming_Great_Wall": "1436–1620",
+"Ming_Great_Wall": "1437–1620",
 "Wokou": "13th–16th century",
 "Single_whip_law": "1531–1581",
 "Tael": "1436–1933",
