@@ -24392,7 +24392,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Draco": "Laws given 621 BCE",
 "Draco's_homicide_law": "Enacted 621/620 BCE<br>Republished 409/408 BCE",
 "Hektemoroi": "Freed by Solon 594/593 BCE",
-"Solon": "Archon 594/593 BCE<br>Still alive 561/560 BCE",
+"Solon": "Archon 594/593 BCE<br>Said to be alive 561/560 BCE",
 "Seisachtheia": "Probably enacted 594/593 BCE",
 "Solon's_property_classes": "Probably set up 594/593 BCE<br>Archonship widened 457 BCE",
 "Pentakosiomedimnoi": "Excused from fleet 428 BCE",
