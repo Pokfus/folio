@@ -1539,6 +1539,8 @@ months, so the pairing rule was already satisfied and the line had no term of it
 What it has instead is the honorific Dio says he prized above Dacicus and Parthicus because it spoke of
 his character rather than his arms - and which the alimentary tablets of 101 and 103 CE were already
 using thirteen years before the Senate voted it.
+(No longer so: the card is answered by `Trajan` himself, since the rule that steered it away was retired, and
+the plan line was retitled to match in Dec 2026.)
 
 **`rm-493 Adoption and the imperial succession` is answered by `Plotina`, and the route there is worth
 recording because three obvious terms were each closed off in a different way.** Adoption itself is
@@ -1999,7 +2001,7 @@ and author the whole time.
     rm-491  Nerva–Antonine dynasty
     rm-492  Nerva
     rm-493  Plotina
-    rm-494  Optimus princeps
+    rm-494  Trajan
     rm-495  Trajan's Dacian Wars
     rm-496  Decebalus
     rm-497  Trajan's Column
