@@ -683,9 +683,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Domitian's memory condemned | 96 CE | `rm-488` |
 | the Flavians ruled | 69 – 96 CE | `rm-490` |
 | the Nerva–Antonines / Commodus died | 96 – 192 CE / 31 December 192 CE | `rm-491` |
-| Nerva: born / reigned / adopted Trajan / died | 8 November 30 CE (Longden; Livius: 30 November) / 96 – 98 CE / October 97 CE / January 98 CE | `rm-492` |
-| Plotina: empress / the Epicurean letter / died | 98 – 117 CE / 121 CE / c. 122 CE (one modern account) | `rm-493` |
-| Trajan: born / reigned / Optimus in the official name / died | 18 September 53 CE / 28 January 98 – August 117 CE / 114 CE / August 117 CE (8 or 9 August) | `rm-494` |
+| Nerva: born / reigned / adopted Trajan / died | 8 November, probably 30 CE (Longden; Livius: 30 November; Dio's age gives 32) / 96 – 98 CE / October 97 CE / January 98 CE | `rm-492` |
+| Plotina: empress / the Epicurean letter / died | 98 – 117 CE / 121 CE / 122 CE (Henderson) or 123 CE or later (Livius) | `rm-493` |
+| Trajan: born / reigned / Optimus in the official name / died | 18 September, probably 53 CE / 28 January 98 – August 117 CE / 114 CE / August 117 CE (8 or 9 August) | `rm-494` |
 | Trajan's Dacian Wars: first / second / the province / abandoned | 101 – 102 CE / 105 – 106 CE / 106 CE / c. 271 CE | `rm-495` |
 | Decebalus: king by / died | 86 CE / 106 CE | `rm-496` |
 | Trajan's Column: dedicated / Saint Peter set on it | 113 CE / 1588 | `rm-497` |

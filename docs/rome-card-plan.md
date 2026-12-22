@@ -1999,7 +1999,7 @@ and author the whole time.
     rm-491  Nerva–Antonine dynasty
     rm-492  Nerva
     rm-493  Plotina
-    rm-494  Optimus princeps
+    rm-494  Trajan
     rm-495  Trajan's Dacian Wars
     rm-496  Decebalus
     rm-497  Trajan's Column
