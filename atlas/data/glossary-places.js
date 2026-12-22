@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"64b3026400be69c0","counts":{"terms":1825,"points":1589,"countries":236,"windows":2927,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"51c748f0561fa2a4","counts":{"terms":1825,"points":1589,"countries":236,"windows":2928,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2840,6 +2840,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"64b3026400be69c0","counts":
 "Inca_Empire":[-70.753,-15.053,"polity","pol:inca",1497,1.87,-81.205,-35.652,-62.528,0.969],
 "Incheon":[126.64,37.478,"city",0,0,0],
 "Inchtuthil":[-3.424,56.541,"site",0,0,0],
+"Independence_Hall":[-75.15,39.949,"coord",0,0,0],
 "India":[79.36,22.69,"country","adm0:ind",0,2.38,68.14,6.75,97.36,35.5],
 "Indian_Ocean":[80,-20,"coord",0,0,0],
 "Indian_Territory":[-98,36,"region",0,0,0],
