@@ -216,7 +216,8 @@ function overlaps(placed) {
     const s = counts[V + "/sparse"].placed, n = counts[V + "/normal"].placed, d = counts[V + "/dense"].placed;
     check(`${V}: sparse ≤ normal ≤ dense`, s <= n && n <= d, `${s} / ${n} / ${d}`);
   }
-  check("globe, normal: the cap is about 40 and the placed count within half of it", counts["globe/normal"].cap === 40 && counts["globe/normal"].placed >= 20, `cap ${counts["globe/normal"].cap}, placed ${counts["globe/normal"].placed}`);
+  /* 40 at 24 km/px, growing with the zoom (atlas-worker.js: 40 + 80 t): on the full-bleed frame (f8f43ec3, 2026-12-10) the whole globe is at 23.5 km/px, a cap of 41 */
+  check("globe, normal: the cap is about 40 and the placed count within half of it", counts["globe/normal"].cap >= 40 && counts["globe/normal"].cap <= 42 && counts["globe/normal"].placed >= 20, `cap ${counts["globe/normal"].cap}, placed ${counts["globe/normal"].placed}`);
   {
     const { placed, stats } = await layoutAt(page, { lon: 10, lat: 50, k: 1 }, "normal");
     // the cap is 120, the SUPPLY at this view is not: of 335 candidates about 100 are on screen (the rest are rivers whose

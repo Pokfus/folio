@@ -2261,8 +2261,8 @@
      unbounded growth, and test-discovery.js demands that 20 % so a glossary batch cannot outgrow it again.
      Dec 2026: the glossary reached 14,376 terms (needs 17,252 with the 20 %) and the fast job went red at
      test-discovery again; raised to 18,000. Fully seen, glossSeen is then ~446 KB of the blob (31 bytes a
-     term), the price of a count that never goes backwards. */
-  const SEEN_CAP = 18000;
+     term), the price of a count that never goes backwards. Late Dec 2026: 16,538 terms (needs 19,846); raised to 24,000. */
+  const SEEN_CAP = 24000;
   function markSeen(field, key) {
     if (!key) return false;
     if (!S[field] || typeof S[field] !== "object") S[field] = {};   // back-fill for saves made before the register existed

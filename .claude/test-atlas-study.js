@@ -61,7 +61,7 @@ const placeRow = (() => { const reg = require("./places-registry.js").loadRegist
 const seed = (ids) => `try { if (!localStorage.getItem("folio_v1_seeded")) { localStorage.setItem("folio_v1", JSON.stringify({ cards: Object.fromEntries(${JSON.stringify(ids)}.map((id) => [id, { due: Date.now() + 9e8, ivl: 9, ease: 2.5, status: "review", reps: 2, first: "2026-08-01" }])), settings: { newPerDay: 5 } })); localStorage.setItem("folio_v1_seeded", "1"); } } catch (e) {}`;
 async function open(browser, ids, o) {
   o = o || {};
-  const ctx = await browser.newContext(o.phone ? { viewport: { width: o.w || 390, height: o.h || 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : { viewport: { width: 1280, height: 800 } });
+  const ctx = await browser.newContext(o.phone ? { viewport: { width: o.w || 390, height: o.h || 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 } : { viewport: { width: 802, height: 711 } });   // a 796 × 647 globe, the frame every position below was chosen in: 1280 × 800 gave it until the page went full-bleed (f8f43ec3, 2026-12-10)
   await ctx.addInitScript(seed(ids));
   if (o.map) await ctx.addInitScript(() => { try { localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // open on the plain Map (the Atlas opens on Personal by default since Oct 2026, where a reader with no cards sees no state: decision a of 2026-10-18)
   const page = await ctx.newPage();

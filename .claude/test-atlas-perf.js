@@ -103,6 +103,11 @@ const WORST_MS = 100;           // worst frame during drag and pinch, relief off
 const WORST_SHARE = 0.005;      // the owner's worst-frame rule (2026-10-10, Phase 3a): across the repeats at most 0.5 % of a gesture's frames over WORST_MS and none over WORST_CAP_MS; the same for the pinch's during-gesture frames. It replaced "at most 2 frames" (Phase 2a), which on the two-core CI runner read 4 of 1,177 (0.34 %) and failed a renderer that was not slower; the share scales with the sample, a count did not. Nothing else loosened.
 const WORST_CAP_MS = 200;
 const RELIEF_FACTOR = 2.0;      // relief on: v2 pooled p90 ≤ this × v2's own relief-off pooled p90, patches warmed first (Phase 1d; 1.5 before, with the fetch inside the gesture)
+/* THE FRAME (2026-12-22). Every number in this file — V1_REF, the gesture rules and the primitive budgets — was read on a 796 × 647 globe, which is what a
+   1280 × 800 window gave while the page had its margins. f8f43ec3 (2026-12-10) made the page full-bleed at every width, so the same window drew 1274 × 736,
+   1.8 times the pixels, and 45 checks failed at once with no change to the engine. The window is now the one that gives the page its reference frame again
+   (still over the 640 px where the phone layout starts); `the frame` below fails if a later layout change moves it, instead of 45 budgets doing so. */
+const VIEWPORT = { width: 802, height: 711 }, REF_FRAME = [796, 647];
 const REPEATS = 3;              // every gesture runs this many times; the relative gates read the pooled p90 (see the header)
 /* HEAP_BUDGET_MB: the JS heap after the gestures and a forced collection, absolute. CI read 30 MB (run 3567, frame-gate job, 2026-10-15); × 1.25 = 37.5 → 38. What the page holds at that point is the Atlas's own state
    AND the idle-loaded prose (glossary citations, artefacts, card extras: about 38 MB of heap on the sandbox's Chromium, 49 MB → 87 MB); it is the sum a reader's tab carries, so the budget is for both. */
@@ -460,7 +465,7 @@ async function fixedMarks(page) {
   await new Promise((r) => server.listen(PORT, r));
   const base = "http://127.0.0.1:" + PORT + "/";
   const browser = await chromium.launch(LAUNCH);
-  const context = await browser.newContext({ viewport: { width: 1280, height: 800 }, hasTouch: true });
+  const context = await browser.newContext({ viewport: VIEWPORT, hasTouch: true });
   await context.addInitScript(() => { try { localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the Map view: this suite taps places with no cards seeded, and the Atlas opens on Personal by default since Oct 2026
   const page = await context.newPage();
   const errors = [];
@@ -488,7 +493,7 @@ async function fixedMarks(page) {
     const box = await (await page.$(".atlas2-canvas")).boundingBox();
     const cx = box.x + box.width / 2, cy = box.y + box.height / 2;
     await sampler(page);
-    const r = {};
+    const r = {}; r.frame = [Math.round(box.width), Math.round(box.height)];
     r.ready = Date.now() - t0;
     r.load = await page.evaluate(() => { const s = document.querySelector(".atlas2").__atlas2.stats; return { fetchMs: s.fetchMs, bytes: s.bytes, firstPaintMs: s.firstPaintMs, workerMs: s.worker && s.worker.totalMs, uploads: s.uploads, levels: s.worker && s.worker.levels.map((l) => l.level + ":" + l.triangles + "tri/" + l.segments + "seg/" + l.ms + "ms").join(" "), waterFetchMs: s.waterFetchMs, waterBytes: s.waterBytes, water: s.water && s.water.levels.map((l) => l.level + ":" + l.riverSegments + "riv/" + l.lakeSegments + "lake/" + l.triangles + "tri/" + l.ms + "ms").join(" ") }; });
     const zoomBefore = await page.evaluate(() => document.querySelector(".atlas2").__atlas2.view.zoom);
@@ -530,7 +535,7 @@ async function fixedMarks(page) {
   /* ---------- the Personal Atlas over India, Uttar Pradesh discovered (admin-1 layer step 3): a context of its own, seeded with one studied card whose index entry
      also names Uttar Pradesh (no card names an Indian unit yet), so the Map measurements above stay a reader with no cards ---------- */
   {
-    const ctxP = await browser.newContext({ viewport: { width: 1280, height: 800 }, hasTouch: true });
+    const ctxP = await browser.newContext({ viewport: VIEWPORT, hasTouch: true });
     await ctxP.addInitScript((card) => { try { localStorage.setItem("folio.atlas2.study", "personal"); if (!localStorage.getItem("folio_v1_seeded")) { localStorage.setItem("folio_v1", JSON.stringify({ cards: { [card]: { due: Date.now() + 9e8, ivl: 9, ease: 2.5, status: "review", reps: 2, first: "2026-08-01" } }, settings: { newPerDay: 5 } })); localStorage.setItem("folio_v1_seeded", "1"); } localStorage.setItem("folio.atlas2.intro", "1"); } catch (e) {} }, INDIA_CARD);
     const body = (() => { const w = {}; new Function("window", fs.readFileSync(path.join(ROOT, "atlas/data/card-places.js"), "utf8"))(w); const T = w.ATLAS_CARD_PLACES; let i = T.ids.indexOf(INDIA_UP); if (i < 0) { T.ids.push(INDIA_UP); i = T.ids.length - 1; } T.cards[INDIA_CARD] = (T.cards[INDIA_CARD] || []).concat([i]); return "/* sources: [] */\nwindow.ATLAS_CARD_PLACES = " + JSON.stringify(T) + ";\n"; })();
     await ctxP.route(/atlas\/data\/card-places\.js/, (rt) => rt.fulfill({ status: 200, contentType: "text/javascript", body }));
@@ -639,6 +644,7 @@ async function fixedMarks(page) {
     const b = results.v2relief[g], off = results.v2[g];
     check(`${g}, relief on: v2 pooled p90 ≤ ${RELIEF_FACTOR} × its relief-off pooled p90`, b.p90 <= Math.max(off.p90, 16.7) * RELIEF_FACTOR, `v2 ${b.p90.toFixed(1)} ms on vs ${off.p90.toFixed(1)} ms off (per-repeat p95s on ${b.p95s.map((v) => v.toFixed(1)).join(" / ")}, off ${off.p95s.map((v) => v.toFixed(1)).join(" / ")}); v2 worst ${b.max.toFixed(1)} ms (reported, not gated)`);
   }
+  check(`the frame is the ${REF_FRAME.join(" × ")} px every budget here was read on (within 8 px)`, results.v2.frame.every((v, i) => Math.abs(v - REF_FRAME[i]) <= 8), results.v2.frame.join(" × "));
   check(`v2 JS heap after its gestures and a forced collection ≤ ${HEAP_BUDGET_MB} MB (the CI reading of 2026-10-15 was 30 MB, plus 25 %)`, Number.isFinite(results.v2.heapMB) && results.v2.heapMB <= HEAP_BUDGET_MB, `v2 ${results.v2.heapMB} MB of ${HEAP_BUDGET_MB} (${(100 * results.v2.heapMB / HEAP_BUDGET_MB).toFixed(0)} %)`);
   { const c = (results.v2relief.cost || []).filter((x) => x.uploadMs != null); check("relief first-use cost measured (fetch + compose + upload per patch; reported, not gated)", c.length > 0, c.length ? `${c.length} patches, worst ${Math.max(...c.map((x) => x.fetchMs + x.composeMs + x.uploadMs)).toFixed(0)} ms` : "none recorded"); }
   check("v2 relief loaded (L0 and the view's L1 patches)", results.v2relief.ready, `${results.v2relief.stats.reliefResident} textures`);

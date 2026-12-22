@@ -52,6 +52,7 @@ const VIEWS = [["the globe", 10, 20, 24], ["Europe", 10, 50, 3], ["the cap, the 
 
 async function open(browser) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 2 });
+  await ctx.addInitScript(() => { try { if (!localStorage.getItem("folio_atlas2_layers_v2")) localStorage.setItem("folio_atlas2_layers_v2", JSON.stringify({ biomes: false })); } catch (e) {} });   // the biome tint is on by default since 2026-12-05 (7bb0208e): these pixels are read against the palette's ONE land colour, as in test-atlas-neutral.js; the tint is test-atlas-biomes.js's
   await ctx.addInitScript(`localStorage.setItem("folio_tour_v1","1");localStorage.setItem("folio_atlas_tour_v1","1");`);
   await ctx.addInitScript(() => { try { localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the plain Map: the river is measured against the plain land; in the Personal Atlas (the default since Oct 2026) an undiscovered country is the darker empty land, present day included (2026-10-18)
   const page = await ctx.newPage();

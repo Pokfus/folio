@@ -90,6 +90,7 @@ async function touchDrag(page, cdp, steps) {
   else check("a drag at 1280×800 (hardware GL: the stage is reported, not asserted)", true, JSON.stringify(i1));
 
   console.log("\n\x1b[1m2) an injected 150 ms main-thread stall does not escalate\x1b[0m\n");
+  await page.evaluate(() => document.querySelector(".atlas2").__atlas2.setLayers({ biomes: false }));   // the biome tint (on by default since 2026-12-05) is one full-disc pass more: 67-83 ms a frame on CI's software GL, over the rule's 70 ms, where this part needs every real frame fast
   await page.setViewportSize({ width: 320, height: 420 });
   await sleep(500);
   await drag(page, 30);   // a warm-up after the resize: the first frames at a new size lay out labels and fetch tiles, and may be slow on any GPU

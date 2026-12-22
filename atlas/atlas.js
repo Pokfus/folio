@@ -804,7 +804,7 @@
     /* ---------- frame loop ---------- */
     const stats = { frames: [], draw: [], uploads: {}, worker: null, escalations: 0, recoveries: 0, stallsIgnored: 0, longTasks: 0, stage: 0, learnt: 0, fetchMs: 0, firstPaintMs: 0, ready: false, level: 0, tiles: [], tileErrors: 0, water: null, waterFetchMs: 0, relief: null, reliefCost: [], labelLayout: [], labelSprite: [], labelDraw: [], markDraw: [], gazetteer: null };
     const perfInHash = /[?&#/]perf\b/.test(location.hash || "");
-    let needs = true, needsGlobe = true, globeDrawn = false, raf = 0, lastT = 0, disposed = false, perfOn = perfInHash || (() => { try { return localStorage.getItem(PERF_KEY) === "1"; } catch (e) { return false; } })(), stillAt = null;
+    let needs = true, needsGlobe = true, globeDrawn = false, raf = 0, lastT = 0, disposed = false, perfOn = perfInHash || (() => { try { return localStorage.getItem(PERF_KEY) === "1"; } catch (e) { return false; } })(), stillAt = null, stillOwed = false;
     const t0 = performance.now();
     let lastPerfText = 0, lastTraceT = 0;
     function frame(t) {
@@ -831,11 +831,13 @@
              software compositor that is a synchronous read-back of the whole canvas inside the commit (measured: GLES2::ReadPixels, 82-93 ms of a
              93 ms frame) — the second of the two 100 ms frames after every drag. The WebGL canvas keeps showing its last frame while nothing
              draws into it; everything that changes the globe (a view, a year, a level, a resize, a lost context) calls invalidate(), which sets needsGlobe. */
-        } else if (STATIC2D && ((dragging && moved) || coasting) && stillAt) {
-          // the still view during a drag: the last frame blitted by the pointer's travel; the true frame comes on release
+        } else if (STATIC2D && (dragging || coasting) && stillAt) {
+          // the still view during a drag, or a press that has not travelled yet (2026-12-22: a study change under the finger cost the drag a full frame of
+          // seconds): the last frame blitted by the pointer's travel; the true frame comes on release (`stillOwed`)
+          stillOwed = true;
           const k = R2D / view.radius; let dl = view.lon - stillAt.lon; if (dl > 180) dl -= 360; else if (dl < -180) dl += 360;
           R.shift(-dl / k, (view.lat - stillAt.lat) / k);
-        } else { timed(() => R.render(view), "render"); globeDrawn = true; if (STATIC2D) stillAt = { lon: view.lon, lat: view.lat }; }
+        } else { timed(() => R.render(view), "render"); globeDrawn = true; if (STATIC2D) { stillAt = { lon: view.lon, lat: view.lat }; stillOwed = false; } }
         if (globe) { stats.draw.push(R.rawStats.lastMs); if (stats.draw.length > 600) stats.draw.shift(); }
         timed(drawLabels, "labelsDraw");
         if (!stats.firstPaintMs && R.levelLoaded(0)) { stats.firstPaintMs = Math.round(performance.now() - t0); if (!EMBED && H.firstDraw) { try { H.firstDraw(); } catch (e) { /* the host may not care */ } } }   // the coarse globe is on screen: the host may start its idle warm-ups now (app.js whenIdleAfterGlobe)
@@ -1123,6 +1125,7 @@
       if (ptrs.size === 1) { const p = [...ptrs.values()][0]; dragging = true; last = { x: p.x, y: p.y }; pinch = 0; return; }
       if (ptrs.size > 1) return;
       const wasDrag = dragging; dragging = false;
+      if (stillOwed && !moved) invalidate();   // a redraw asked under a press that never travelled: its true frame now
       if (wasDrag && !moved && e.type === "pointerup") {
         const rect = canvas.getBoundingClientRect(), x = e.clientX - rect.left, y = e.clientY - rect.top;
         if (e.pointerType !== "touch") { pickAt(x, y, false); return; }

@@ -108,6 +108,13 @@ const pairs = (rects) => { const out = []; for (let i = 0; i < rects.length; i++
       // state 2: the card open (shut sheet on a phone), then expanded
       await page.evaluate(() => document.querySelector(".atlas2").__atlas2.select("adm0:fra", { open: true, fly: false, push: false })); await sleep(300);
       R = await rectsOf(page, phoneClass ? CONTROLS : DESK_CONTROLS); bad = pairs(R.rects);
+      /* 2026-12-10 (c5aa0a58, on request): a phone's sheet opens at its TAB, standing BEHIND the year rail with only its handle showing above it — so that one pair overlaps by design,
+         and what must hold instead is that the handle is clear of the rail and can be tapped and the rail is the one in front */
+      if (phoneClass) {
+        bad = bad.filter((b) => b !== ".atlas2-card × .atlas2-rail" && b !== ".atlas2-rail × .atlas2-card");
+        const tab = await page.evaluate(() => { const q = (s) => document.querySelector(s), g = q(".atlas2-grip").getBoundingClientRect(), r = q(".atlas2-rail").getBoundingClientRect(); const at = (b) => document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); return { snap: q(".atlas2").__atlas2.card().snap, gripBottom: Math.round(g.bottom), railTop: Math.round(r.top), gripHit: !!(at(g) && at(g).closest(".atlas2-grip")), railHit: !!(at(r) && at(r).closest(".atlas2-rail")) }; });
+        check(`${T.name}: card open — at its tab, the handle clear of the year rail and both can be tapped`, tab.snap === "tab" && tab.gripBottom <= tab.railTop + 1 && tab.gripHit && tab.railHit, JSON.stringify(tab));
+      }
       check(`${T.name}: card open — no overlap, nothing under the bar`, bad.length === 0 && underBar(R.rects, R.tabbar).length === 0, bad.concat(underBar(R.rects, R.tabbar)).join("; "));
       await page.screenshot({ path: path.join(OUT, `${V.name}-${T.name}-card.png`) });
       if (phoneClass) {

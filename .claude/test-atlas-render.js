@@ -61,6 +61,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   await new Promise((r) => server.listen(PORT, r));
   const browser = await chromium.launch(LAUNCH);
   const page = await browser.newPage({ viewport: { width: 1100, height: 760 } });
+  await page.addInitScript(() => { try { if (!localStorage.getItem("folio_atlas2_layers_v2")) localStorage.setItem("folio_atlas2_layers_v2", JSON.stringify({ biomes: false })); } catch (e) {} });   // the biome tint is on by default since 2026-12-05 (7bb0208e): these pixels are read against the palette's ONE land colour, as in test-atlas-neutral.js; the tint is test-atlas-biomes.js's
   await page.addInitScript(() => { try { localStorage.setItem("folio.atlas2.study", "map"); } catch (e) {} });   // the Map view: this suite taps places with no cards seeded, and the Atlas opens on Personal by default since Oct 2026
   const errors = [];
   page.on("pageerror", (e) => errors.push("pageerror: " + String(e).slice(0, 200)));

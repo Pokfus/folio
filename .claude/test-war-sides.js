@@ -83,7 +83,9 @@ const warHash = crypto.createHash("sha256").update(JSON.stringify(warCards.map((
    card's own timeline year; docs/atlas-v2-border-packs.md §5). The §5 override of docs/war-cards.md, as rm-152/158/159/162 took. Before it: fab869b6…. */
 /* Re-pinned 2026-12-22 for ONE deliberate change: rm-153 carries `years: [-326, -304]`, the span its date line used to give, so that the audit's
    reworded date line cannot move the war. What the map draws is unchanged. Before it: c1c7dd79…. */
-const WAR_FIELD_SHA = "1d7ec241a97526cdde90a81d79dfd96b223d272facf9634b190185fa6888cae0";
+/* Re-pinned 2026-12-22 for ONE deliberate change: the Ancient Greece audit (c0c27867) ended the Second Messenian War in 668 BCE (gr-235's date line
+   and timeline), so its derived `years` run [-743, -668], not to -600. Before it: 1d7ec241…. */
+const WAR_FIELD_SHA = "f0636d88b62b554d420bfe2bf55910392c95beaf619f573d4b3c46863e42b893";
 check("the cards' `war` blocks are byte-identical to main's (v1 reads them until Phase 5)", warHash === WAR_FIELD_SHA, warHash.slice(0, 16));
 
 console.log("\n2) the table is derived\n");
