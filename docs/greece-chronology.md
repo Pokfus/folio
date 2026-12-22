@@ -224,7 +224,7 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Rhapsodes at Athens and Syracuse | the Homer-only law c. 560 – 510 BCE; the relay rule undated, credited to Hipparchus or to Solon; Cynaethus at Syracuse 504 – 501 BCE | the note on Lycurgus, *Against Leocrates* 102; Collins 2004 for the two authors of the rule, Collins 2001 for Cynaethus (`gr-134`) |
 | Homeric society | one reading c. 1000 – 800 BCE; others the 8th or the early 7th century BCE; others a mixture of ages | Snodgrass 1974 for the 10th and 9th centuries; Elmer 2017; van Wees in Lloyd 2014 (`gr-135`) |
 | basileus | *qa-si-re-u* in Linear B c. 1400 – 1200 BCE; the local chiefs the highest rulers after c. 1200 BCE; a royal title for Alexander's successors from 306 BCE | Palaima; Judson 2022; Plutarch, *Demetrius* 18 (`gr-080`, `gr-139`) |
-| Hesiod; *Theogony*; *Works and Days* | the poet c. 700 BCE; the *Theogony* c. 730 – 650 BCE; the *Works and Days* c. 700 – 650 BCE | Clay and Vergados 2026, 2; Gainsford 2015, 5 and 9 (West 1966, Janko, West 2012, Kõiv 2011); `gr-140` – `gr-142`. "c. 700 BCE" stands as the conventional date on the myth cards |
+| Hesiod; *Theogony*; *Works and Days* | the poet c. 700 BCE; the *Theogony* c. 700 – 650 BCE (c. 730 was an estimate of 1966, since given up); the *Works and Days* c. 700 – 650 BCE | Clay and Vergados 2026, 2; Gainsford 2015, 5 and 9 (West 1966, Janko, West 2012, Kõiv 2011); `gr-140` – `gr-142`. "c. 700 BCE" stands as the conventional date on the myth cards |
 | Ascra | very small c. 700 BCE; 11 hectares and about 1,300 people in Classical times; destroyed by Thespiae in the 7th or the 4th century BCE, if at all | Bintliff 1996, 196–99; Clay and Vergados 2026, 4 (`gr-143`) |
 | Greek alphabet | adopted c. 800 BCE or in the century before (the usual view; proposals run from the 14th to the 8th century BCE); early finds c. 800 – 750 BCE from Lefkandi and Eretria, disputed, and secure only after c. 750 BCE | Elvira Astoreca 2021, 7–9; Steele 2026, 59–61; Waal 2019 (`gr-144`) |
 | The earliest alphabetic writing | a vase from Gabii c. 825 – 775 BCE; Phrygian at Gordion c. 800 BCE; Methone and the Dipylon inscription 8th century BCE; Nestor's Cup c. 730 BCE; the Marsiliana tablet early 7th century BCE; left to right the rule from c. 500 BCE | Steele 2026; Waal 2019 (`gr-144`, its table) |
@@ -1425,7 +1425,7 @@ gr-134: 560; 510; 504; 501
 gr-135: 1000; 800
 gr-139: 1400; 1200; 306
 gr-140: 700
-gr-141: 730; 650
+gr-141: 700; 650
 gr-142: 700; 650
 gr-143: 700
 gr-144: 800; 750; 500
