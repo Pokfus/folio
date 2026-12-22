@@ -522,7 +522,7 @@ Filled batch by batch, from the source each row names.
 | woodblock printing: Japanese prayers / dated book / classics cut | 764 – 770 / 868 / 932 – 953 CE | Kornicki; Wolfson-Ford (`wh-526`) |
 | An Lushan Rebellion: fought / began / Chang'an lost / retaken | 755 – 763 / December 755 / 756 / 757 CE | Larson; Theobald; Deng (`wh-527`) |
 | Song dynasty: ruled / Northern Song / Kaifeng fell / Southern Song / Hangzhou taken | 960 – 1279 / 960 – 1127 / winter of 1126 – 1127 / 1127 – 1279 / 1276 CE | Lorge; Theobald (`wh-528`) |
-| paper money: private notes / state office / huizi / Yuan notes issued / sole legal money / Stockholm | 990s / 1023 / 1161 / 1260 / 1271 / 1661 CE | von Glahn; Theobald; Guan, Palma and Wu; Riksbank (`wh-529`) |
+| paper money: private notes / state office / huizi / Yuan notes issued / sole legal money / Stockholm | 990s / 1023 – 1024 / 1161 / 1260 / 1271 / 1661 CE | von Glahn 2026 (1024); Theobald; Guan, Palma and Wu; Riksbank (`wh-529`) |
 | gunpowder: earliest warning / recipes / fire lance / iron bombs / oldest dated gun | c. 800 – 900 / 1044 / 1132 / 1231 / 1298 CE | Lorge; Andrade (`wh-530`) |
 | Compass: iron fish (Wujing zongyao) / Shen Kuo’s needle / at sea (Zhu Yu) / Neckam | 1044 / c. 1088 / 1119 / c. 1187 CE | IEEE; Schmidl 1996–97; Price 1959 (`wh-531`) |
 | movable type: Bi Sheng / Zhou Bida / Wang Zhen / Gutenberg Bible | 1041 – 1048 / 1193 / c. 1297 / c. 1455 | Cheng 2023; Asia for Educators; BnF (`wh-532`) |
@@ -1432,7 +1432,7 @@ wh-525: 581; 618; 1384; 1905
 wh-526: 600; 700; 764; 770; 868
 wh-527: 755; 756; 757; 763
 wh-528: 960; 1100; 1126; 1127; 1279
-wh-529: 990; 1023; 1271; 1661
+wh-529: 990; 1023; 1024; 1271; 1661
 wh-530: 800; 900; 1044; 1298
 wh-531: 1044; 1088; 1119; 1187
 wh-532: 1041; 1048; 1230; 1297; 1455

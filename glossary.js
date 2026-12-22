@@ -18376,7 +18376,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Neo-Confucianism": "1017 – 1200",
 "Norman_Conquest": "1066 CE",
 "Pagan_Kingdom": "1044 – 1287",
-"Paper_money": "state notes from 1023 CE",
+"Paper_money": "state notes from 1023 – 1024 CE",
 "Reconquista": "711 – 1492",
 "Song_dynasty": "960 – 1279 CE",
 "Srivijaya": "7th – 13th centuries CE",
