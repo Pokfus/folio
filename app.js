@@ -50271,9 +50271,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     paint();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => paint());
-    /* the names settle after the first paint (footnote numbers, fonts): repaint whenever the grid's own size changes, not only the box's */
+    /* the names settle after the first paint (footnote numbers, fonts): repaint whenever the grid's own size changes, not only the box's —
+       or a name's, which moves its neighbours inside a grid that keeps its size (2026-12-22: the siblings' lines stood 1–2 px off their names) */
     const grid = stage.querySelector(".fx-grid");
-    if (grid && window.ResizeObserver) { let last = ""; const ro = new ResizeObserver(() => { if (!grid.isConnected) { ro.disconnect(); return; } const r = grid.getBoundingClientRect(), k = r.width.toFixed(1) + "x" + r.height.toFixed(1); if (k !== last) { last = k; paint(); } }); ro.observe(grid); }
+    if (grid && window.ResizeObserver) { let last = ""; const names = [...grid.querySelectorAll(".fx-n")]; const ro = new ResizeObserver(() => { if (!grid.isConnected) { ro.disconnect(); return; } const r = grid.getBoundingClientRect(), k = r.width.toFixed(1) + "x" + r.height.toFixed(1) + names.map((n) => { const q = n.getBoundingClientRect(); return " " + (q.left - r.left).toFixed(1) + "," + q.width.toFixed(1); }).join(""); if (k !== last) { last = k; paint(); } }); ro.observe(grid); names.forEach((n) => ro.observe(n)); }
     return paint;
   }
   function cardOverviewHTML(c) {
