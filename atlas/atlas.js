@@ -231,6 +231,8 @@
     const dark = (paper[0] * 0.299 + paper[1] * 0.587 + paper[2] * 0.114) < 0.5;
     return { ink, paper, paper2, indigo, ochre, dark };
   }
+  // the one MONOCHROME grey of a state or a country (2026-12-05), before its alpha over the land
+  function countryGrey(dark, land) { const S = (dark ? SLOT_NIGHT : SLOT_DAY).map((h) => root.AtlasGL.hex2rgb(h)); let l = 0; for (const c of S) l += 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; l /= S.length; return mix([l, l, l], land, 0.25); }
   function readPalette() {
     const { ink, paper, paper2, indigo, ochre, dark } = themeTokens();
     const ocean = dark ? mix(paper2, indigo, 0.30) : [0.70, 0.92, 1.0];
@@ -254,11 +256,16 @@
     /* 2026-10-29 (the owner: "make rivers on atlases less bright in night mode, but still clearly distinguishable from the relief map"): 60 % of the names' luminance where it was 80 %,
        the hue kept, so the line stays a BLUE on the grey hillshade rather than a lighter grey; the same 3:1 floor against the land and the sea still raises it where a theme needs. */
     const RIVER_DARK_F = 0.6;
-    let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
+    /* 2026-12-22: the ground is the countries' GREY FILL since the monochrome map (2026-12-05), not the bare land, and the floor is held against that too: on folio's night 60 % read
+       2.5:1 over it, on the light map #1f7aaa read 2.6:1. The light river deepens in the same steps, its hue kept, until it reads 3:1. The night floor over the fill is 3.3: a 0.8 px line's own pixels fall about 5 % short of its colour, and the drawn line is to read 3:1. */
+    const filled = mix(land, countryGrey(dark, land), dark ? SLOT_ALPHA_DARK : SLOT_ALPHA);
+    let riverDark = dim(RIVER_DARK_F); for (let f = RIVER_DARK_F; f < 1 && (ratio(riverDark, land) < 3 || ratio(riverDark, ocean) < 3 || ratio(riverDark, filled) < 3.3); f += 0.02) riverDark = dim(Math.min(1, f + 0.02));
+    const RIVER_LIGHT = [31 / 255, 122 / 255, 170 / 255];
+    let riverLight = RIVER_LIGHT; for (let f = 0.98; !dark && f > 0.5 && ratio(riverLight, filled) < 3; f -= 0.02) riverLight = RIVER_LIGHT.map((v) => gam(lin(v) * f));
     return {
       ocean, lake: ocean,
       land, coast: edgeInk(dark, land, ink) /* the border's ink (2026-12-04): the coast was a pale grey that vanished beside the dark borders */, border: edgeInk(dark, land, ink) /* Spotlight (2026-12-04, third pass): the dark border of the slot colours, on every map */, admin1: mix(paper, ink, 0.26), rim: mix(paper, ink, 0.32),
-      river: dark ? riverDark : [31 / 255, 122 / 255, 170 / 255], waterInk, lakeShore: dark ? mix(ocean, paper, 0.3) : mix(ocean, ink, 0.35),
+      river: dark ? riverDark : riverLight, waterInk, lakeShore: dark ? mix(ocean, paper, 0.3) : mix(ocean, ink, 0.35),
       halo: dark ? mix(paper2, indigo, 0.6) : mix(paper, indigo, 0.35), grat: ink, selected: mix(paper, ochre, 0.55),
     };
   }
@@ -1676,7 +1683,7 @@
        state, which takes the card windows' gold (SEL_GOLD, 2026-10-18: the land blended with the gold at 0.24, with the outline and glow of
        `drawSelection`) — with one fill for all, a stronger alpha alone would show nothing. The land no state or people covers is darker instead
        (`view.history.dim`, atlas-gl.js). */
-    let histBorderCss = "", histDark = false, flatBorderOn = false, presInk = [0.5, 0.5, 0.5];   // histDark: the theme's darkness, read by histColours() when the theme changes (a year change reads it, never the computed style: 0d)
+    let histBorderCss = "", histDark = themeTokens().dark /* 2026-12-22: the theme from the start — today's countries are filled before (or without) history.bin, and in a dark theme they took the day's grey */, flatBorderOn = false, presInk = [0.5, 0.5, 0.5];   // histDark: the theme's darkness, read by histColours() when the theme changes (a year change reads it, never the computed style: 0d)
     function histColours() {
       const { ink, paper, dark } = themeTokens(); const themeFlip = histDark !== dark; histDark = dark; if (themeFlip) setTimeout(refreshModernBase, 0);
       const hsl = (h, sat, lum) => { const c = (1 - Math.abs(2 * lum - 1)) * sat, x = c * (1 - Math.abs((h / 60) % 2 - 1)), mm = lum - c / 2; const [r, g, b] = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x]; return [r + mm, g + mm, b + mm]; };
@@ -1732,7 +1739,7 @@
     const slotRGB = (i) => { const k = slotOf(i); return k < 0 ? null : root.AtlasGL.hex2rgb((histDark ? SLOT_NIGHT : SLOT_DAY)[k]); };
     /* ONE GREY (2026-12-05, the owner: "when states are greyed out, they all have the same shade of grey"): the grey was each slot's own luminance, so the five slots gave five
        greys; it is now the MEAN luminance of the theme's five slots, the same for every state, blended a quarter toward the land as before (`c` is ignored) */
-    const greyOf = () => { const S = (histDark ? SLOT_NIGHT : SLOT_DAY).map((h) => root.AtlasGL.hex2rgb(h)); let l = 0; for (const c of S) l += 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]; l /= S.length; return mix([l, l, l], palette.land, 0.25); };
+    const greyOf = () => countryGrey(histDark, palette.land);
     /* MONOCHROME (2026-12-05, the owner: "change all the colored country maps to the monochrome grey country maps (except when a state is highlighted)"): every state
        and country is the one grey, on the page and in every window and game; only the SELECTED state on the page shows its slot colour (the slots are still assigned, so a
        selection never paints two neighbours alike and its Poster keeps its deep colour). A window's own highlight is its tint (TINT_SEL, the war and members tints), not a slot. */
@@ -3409,7 +3416,7 @@
     const mo = new MutationObserver(() => { if (!el.isConnected) dispose(); });
     mo.observe(viewHost, { childList: true });
     // a theme change (data-theme, or the night class) re-reads the tokens: the palette and the relief ramp follow
-    const themeObs = new MutationObserver(() => { if (!el.isConnected) return; spriteGen++; spriteCache.clear(); palette = readPalette(); R.setPalette(palette); R.setRamp(buildRamp()); if (biomeStarted && R.setBiomePalette) R.setBiomePalette(biomePalette()); labelColours(); if (time.hist) { histColours(); uploadStyle(); if (time.view) time.view.faces = time.alive.map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: time.ents[a.ent].kind === "contested" ? entColour(entityIndexOfId(time.ents[a.ent].partners[1])) : null, bare: isBare(a.ent) })); } if (G.ready) measureMetrics(); invalidate(); });
+    const themeObs = new MutationObserver(() => { if (!el.isConnected) return; spriteGen++; spriteCache.clear(); palette = readPalette(); R.setPalette(palette); R.setRamp(buildRamp()); if (biomeStarted && R.setBiomePalette) R.setBiomePalette(biomePalette()); labelColours(); if (time.hist) { histColours(); uploadStyle(); if (time.view) time.view.faces = time.alive.map((a) => ({ face: a.face, rgb: entColour(a.ent), hatch: time.ents[a.ent].kind === "contested" ? entColour(entityIndexOfId(time.ents[a.ent].partners[1])) : null, bare: isBare(a.ent) })); } else { histDark = themeTokens().dark; refreshModernBase(); } if (G.ready) measureMetrics(); invalidate(); });
     themeObs.observe(document.body, { attributes: true, attributeFilter: ["class", "data-theme", "data-fs"] });   // data-fs: Settings → Text size (the names follow it, labelScaleNow)
     /* ============================================================================================================
        PHASE 3b — THE STUDY LAYER (docs/atlas-v2-design.md §2.8, §7 "Phase 3b — as built")
