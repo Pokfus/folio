@@ -24806,7 +24806,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Agora": ["agorai"],
 "Polites": ["politai","politis"],
 "Phyle": ["phylai"],
-"Phratry": ["phratria"],
+"Phratry": ["phratria","phratries"],
 "Hoplite_reform": ["hoplite revolution"],
 "Chigi_vase": ["Chigi olpe"],
 "Tyrannos": ["tyrannoi"],
@@ -35718,7 +35718,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Dorian_invasion": ["Dorian migration","Dorian invasions"],
 "Perachora": ["Heraion of Perachora","Heraeum of Perachora"],
 "Eighth-century_revival": ["Greek renaissance"],
-"Dreros": ["Drerus"]
+"Dreros": ["Drerus"],
+"Genos": ["gennetai"],
+"Hoplite": ["hoplites"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

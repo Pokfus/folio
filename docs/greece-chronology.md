@@ -270,7 +270,8 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Chora, land divided by plan | Metapontum c. 450 BCE; Chersonesos c. 350 – 300 BCE | Attema 2025; Stolba and Andresen 2015 (`gr-172`) |
 | Agoras | Megara Hyblaia, public ground from the 8th century BCE; the famous square at Athens c. 600 – 500 BCE, by some after 500 (disputed) | Papadopoulos 1996; the sources of `gr-174` |
 | Citizen numbers | Athens c. 60,000 in 431 BCE and c. 30,000 in the later 4th century BCE, both estimates; Spartan homoioi about 8,000 in 480 BCE | van Wees 2018 and Lape 2000, for Hansen; Doran 2011 (`gr-175`) |
-| Hoplite panoply | common by the mid-7th century BCE; bronze panoply worn from c. 725 BCE; Corinthian helmet most worn c. 580 – 500 BCE, going out c. 500 – 475 BCE | Howe's review of Snodgrass (`gr-180`); Lanphier 2025 (`gr-183`) |
+| Hoplite panoply | bell cuirass from c. 725 BCE (Argos); the kit widespread by c. 650 BCE; the load perhaps 18 – 22 kg, not 32 kg or more; Lechaeum 390 BCE | Howe's review of Snodgrass; Krentz through Webb 2018; Sears 2010 (`gr-180`) |
+| Phylai, phratries and gene at Athens | ten tribes from 508/507 BCE, 12 from 307/306, 13 from c. 224 BCE; Draco's law 621/620 BCE; the Dekeleia decrees 396/395 BCE; the Salaminioi 363/362 BCE | Lambert; Attic Inscriptions Online, RO 5 and RO 37 (`gr-176` – `gr-178`) |
 | Massed phalanx | by 700 BCE | Lanphier 2025 (`gr-181`) |
 | Double-grip shield | emerged c. 720 – 700 BCE | Daly's review of van Wees (`gr-182`) |
 | Hoplite reform | arms visible c. 700 BCE; decisive change c. 650 – 640 BCE on one view; the orthodox account from 1947 | Lloyd 2014; Sears's review (`gr-184`) |
@@ -1456,7 +1457,11 @@ gr-172: 350; 300
 gr-173: 447; 438
 gr-174: 600; 500
 gr-175: 451; 431
-gr-180: 390
+gr-176: 508; 307; 224
+gr-177: 621; 396
+gr-178: 363
+gr-179: 594
+gr-180: 725; 650
 gr-181: 700; 418; 371
 gr-182: 720; 700; 425
 gr-183: 725; 580; 500; 475
