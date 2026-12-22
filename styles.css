@@ -12847,11 +12847,12 @@ body[data-theme="spark"] .study-card .dt-k{opacity:1; font-weight:700; letter-sp
 body[data-theme="spark"] #gradebar{background:var(--card); border-top:2px solid var(--rule); box-shadow:none;}
 body[data-theme="spark"] .grade.again{--grade:var(--spark-red);}
 body[data-theme="spark"] .grade.hard{--grade:var(--spark-yellow);}
-body[data-theme="spark"] .grade.good{--grade:var(--spark-green);}
+body[data-theme="spark"] .grade.good{--grade:var(--mint);}   /* the Reveal answer button's green */
 body[data-theme="spark"] .grade.easy{--grade:var(--spark-tile-blue);}
 body[data-theme="spark"] #gradebar .grade{
   border-radius:14px; background:var(--grade); box-shadow:0 4px 0 color-mix(in srgb,var(--grade) 70%,#1F1546);
 }
+body[data-theme="spark"] #gradebar .grade.good{color:#103C32; box-shadow:0 4px 0 #16AD74;}
 body[data-theme="spark"] #gradebar .grade:active{transform:translateY(3px); box-shadow:none;}
 body[data-theme="spark"] .grade .gl{font-weight:800; letter-spacing:0; text-transform:none;}
 body[data-theme="spark"] #gradebar .grade.hard{color:#1F1546;}
@@ -13058,6 +13059,7 @@ body[data-theme="spark"] .daily-quote{
   margin:0 auto clamp(16px,2vw,24px); padding:clamp(56px,8vw,88px) 20px;
   width:100%; max-width:none;
 }
+body[data-theme="spark"] .daily-quote .dq-src{display:none;}   /* the author alone, on request */
 
 /* Let the distant hills stretch edge to edge, but keep the sky and the
    wizard in proportion. The foreground is cropped on phones. */
