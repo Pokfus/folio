@@ -917,6 +917,19 @@
     "wh-489": ["Clovis_culture", "Council"], "wh-491": ["Greek_altar", "Deben_(unit)", "St._Paul"],
     "wh-492": ["Mark_Antony", "Peredvizhniki"], "wh-493": ["Great_power", "Prologue", "Council"], "wh-494": ["Council"],
     "wh-497": ["Palatine_Hill"], "wh-500": ["Greek_altar"],
+    // wh-501 to 600 (docs/full-audits/wh-501-600.md)
+    "wh-506": ["Siege_of_Jerusalem_(70_CE)", "State_of_Palestine"], "wh-507": ["Council", "Tripoli"], "wh-508": ["Sōhei", "Metacom", "Council"],
+    "wh-509": ["Chōnin"], "wh-510": ["Taste", "Skeleton"], "wh-511": ["Chōnin"], "wh-512": ["Council"], "wh-515": ["Nanning", "Council"], "wh-517": ["Chōnin"],
+    "wh-518": ["Tide"], "wh-519": ["Chōnin", "Cell_(biology)"], "wh-524": ["Oiran"], "wh-525": ["Cell_(biology)", "Truth"], "wh-527": ["Chōnin"],
+    "wh-528": ["Jin_dynasty_(266–420)"], "wh-531": ["Peregrinus_(Roman)"], "wh-534": ["Augustus"], "wh-537": ["Kamikaze"],
+    "wh-545": ["Nu_(mythology)", "Council"], "wh-549": ["Princely_state"], "wh-550": ["Devi"], "wh-554": ["I_Ching"], "wh-555": ["Madurai"],
+    "wh-556": ["Sangmin"], "wh-562": ["Unpaid_work"], "wh-563": ["Mace_(bludgeon)"], "wh-565": ["Mahmud_of_Ghazni", "Albuquerque"],
+    "wh-566": ["Ghana", "Mali"], "wh-567": ["Berber_languages"], "wh-568": ["Mali", "Chōnin", "Niger"], "wh-569": ["Mali"], "wh-570": ["Mali"],
+    "wh-571": ["Chōnin", "Niger"], "wh-572": ["Wangtian", "Niger", "Overseer"], "wh-573": ["Berber_languages"], "wh-574": ["Uthman", "Sangmin"],
+    "wh-575": ["Benin", "Edo", "Skeleton"], "wh-576": ["Greek_altar", "Benin"], "wh-577": ["Chōnin", "Plantations_in_the_American_South"],
+    "wh-578": ["Plantations_in_the_American_South", "Ancient_Egypt"], "wh-579": ["Gisr_el-Mudir"], "wh-580": ["Plantations_in_the_American_South"],
+    "wh-581": ["Ancient_Egypt", "Prenomen_(Ancient_Egypt)"], "wh-582": ["Ancient_Egypt", "Greek_altar"], "wh-583": ["Caste_system_in_India", "Niger"],
+    "wh-585": ["Ancient_Egypt"], "wh-590": ["Battle_of_Thermopylae"], "wh-592": ["Meshwesh"], "wh-597": ["Rashid"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
@@ -52774,7 +52787,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               "NKVD",                                 // a secret police
               "Marius_and_Sulla", "Scythians", "Goths", "Vikings", "Huns", "Varangians"],
                                                       // two generals and peoples, tagged for fighting
-    religion: ["Goths", "Mongol_conquests", "Capitoline_geese",   // (Sep 2026)
+    religion: ["Goths", "Capitoline_geese",   // (Sep 2026)
                "Olympic_Games", "Founding_of_Rome", "Pueblo_Revolt", "Yellow_Turban_Rebellion", "Boxer_Rebellion",
                "Thirty_Years'_War", "Peace_of_Westphalia", "First_Jewish–Roman_War", "Sack_of_Rome_(410)",
                                                       // events with a religious side, not religious events
