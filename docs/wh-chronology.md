@@ -546,10 +546,10 @@ Filled batch by batch, from the source each row names.
 | Indo-Islamic architecture: Delhi mosque begun / Alai Darwaza / Taj Mahal begun | 1190s / 1310 or 1311 / 1632 CE | Agarwal; Fergusson; Kapadia (`wh-552`; `wh-553` is `undatable`) |
 | Srivijaya: Yijing / earliest stones / Chola raid | 671 / 680s (682 or 683 – 686) / 1025 CE | Takakusu; Manguin; Kulke (`wh-554`) |
 | Majapahit: founded / Hayam Wuruk / Demak’s attack | 1293 / 1350 / 1519 CE (1478 once read as the end; others give c. 1527) | Hall; Gomperts; Tjahjono (`wh-555`) |
-| Khmer Empire: reported start / Jayavarman VII / conventional end | 802 / 1181 – 1218 / 1431 CE | Carter (`wh-556`) |
-| Angkor Wat: built / pilgrim texts | c. 1113 – 1150 / 1541 – 1747 CE | Univ. of Chicago DSAL; Carter (`wh-557`) |
-| Pagan Kingdom: usual dates / Thaton / king flees | 1044 – 1287 / 1057 / 1284 CE | Mezzino; Quaritch Wales (`wh-558`) |
-| Đại Việt: Đại Cồ Việt / named (annals) / Ming rule | 968 / 1054 / 1407 – 1428 CE (Bạch Đằng 938, kingship 939) | Ku; Đinh (`wh-559`; `wh-560` is `undatable`) |
+| Khmer Empire: reported start / Jayavarman VII / conventional end | 802 / c. 1181 – 1218 / 1431 CE | Carter; Nietupski (`wh-556`) |
+| Angkor Wat: built / Japanese pilgrims’ texts | c. 1113 – 1150 / 1612 – 1632 CE | Univ. of Chicago DSAL; Ishizawa (`wh-557`) |
+| Pagan Kingdom: chronicle date of walls / usual dates / Thaton (tradition) / king flees (annals) | 849 / 1044 – 1287 / 1057 / 1284 CE | Mezzino; Aung-Thwin; Stadtner (`wh-558`) |
+| Đại Việt: independence / Đại Cồ Việt / named (annals) / Ming rule / Vijaya taken / name replaced | 938 – 939 / 968 / 1054 / 1407 – 1427 / 1471 / 1804 CE (last Ming troops leave January 1428; Lê dynasty 1428) | Ku; Trần Thị Xuân; Sun (`wh-559`; `wh-560` is `undatable`) |
 | Borobudur: built / cleared / van Erp / UNESCO project | c. 780 – 850 / 1814 / 1907 – 1911 / 1973 – 1983 CE | Iwamoto; Krom (`wh-561`) |
 | Anuradhapura: village / Chola conquest | c. 800 – 700 BCE / 993 – 1017 CE | Coningham et al.; Sastri; Geiger (`wh-562`; `wh-563` and `wh-564` are `undatable`) |
 | Malacca Sultanate: first recorded / ruler made king / Portuguese took | 1403 / 1405 / 1511 CE | Wade (Ming Shilu); Pires (`wh-565`) |
@@ -1455,9 +1455,9 @@ wh-554: 671; 680; 1025
 wh-555: 1293; 1350; 1519
 wh-556: 802; 1181; 1218; 1431
 wh-557: 1113; 1150
-wh-558: 1044; 1057; 1287; 3388
-wh-559: 968; 1054; 1407; 1428
-wh-560: 100; 200; 400; 500; 1944
+wh-558: 849; 1044; 1287; 3,000
+wh-559: 938; 939; 1054; 1407; 1427; 1471; 1804
+wh-560: 400; 300; 500; 1944
 wh-561: 780; 1814; 1973; 1983
 wh-562: 800; 700; 377; 993; 160
 wh-563: 1700; 3,500; 1512
