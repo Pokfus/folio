@@ -884,11 +884,11 @@
     "us-343": ["New_York_City", "Louisiana"], "us-344": ["Leopard"], "us-345": ["Madison"], "us-346": ["Council", "Berlin", "Madison"],
     "us-347": ["Leopard", "Madison"], "us-348": ["Clay", "Bird", "New_York_City"], "us-352": ["United_States_House_of_Representatives"],
     "us-353": ["Water"], "us-355": ["Council"], "us-356": ["Wellington"], "us-357": ["Madison"], "us-358": ["New_York_City"],
-    "us-360": ["Oregon"], "us-363": ["New_York_City"], "us-365": ["Rome"], "us-366": ["Ohio", "Lydia", "Madrid"],
+    "us-360": ["Oregon"], "us-363": ["New_York_City"], "us-365": ["Rome", "New_York_City"], "us-366": ["Ohio", "Lydia", "Madrid"],
     "us-367": ["New_York_City"], "us-369": ["Clay"], "us-370": ["Clay"], "us-372": ["Clay", "New_York_City"], "us-373": ["Clay"],
-    "us-375": ["New_York_City"], "us-376": ["Council"], "us-377": ["New_York_City"], "us-378": ["New_York_City"], "us-379": ["Clay"],
-    "us-381": ["New_York_City"], "us-387": ["New_York_City"], "us-391": ["Providence"], "us-395": ["New_York_City", "Carthage"],
-    "us-396": ["Council"], "us-397": ["Austin", "Houston"], "us-399": ["Houston"],
+    "us-375": ["New_York_City"], "us-376": ["Council", "Republican_Party_(United_States)"], "us-377": ["New_York_City"], "us-378": ["New_York_City"], "us-379": ["Clay"],
+    "us-381": ["New_York_City"], "us-387": ["New_York_City"], "us-389": ["Greek_altar"], "us-391": ["Providence"], "us-395": ["New_York_City", "Carthage"],
+    "us-396": ["Council"], "us-397": ["Austin", "Houston", "Kos"], "us-398": ["Kos"], "us-399": ["Houston"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
