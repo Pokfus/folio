@@ -155,7 +155,7 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Ramesses III's war with the Sea Peoples | his 8th year, 1177 BCE, or 1188 BCE on a revised chronology | Breasted's *Ancient Records* for the year; Knapp and Manning for the two chronologies. A date line gives the range c. 1188 – 1177 BCE (`gr-108`) |
 | Destruction of the Palace of Nestor | c. 1200 – 1180 BCE | early LH IIIC: Van Damme's review of Jung and Kardamaki, and Judson 2023 (`gr-109`; agrees with the "Fall of the mainland palaces" row) |
 | Postpalatial Greece (LH IIIC) | c. 1200 – 1050 BCE; Mycenae burnt again c. 1150 – 1125 BCE | Rutter, Lesson 29; Mikrakis's review of Middleton for the regional patchwork (`gr-110`) |
-| Depopulation of southern Greece | steepest c. 1200 – 1100 BCE | Rutter, Lesson 28 (`gr-115`) |
+| Depopulation of southern Greece | steepest c. 1200 – 1100 BCE | Rutter, Lesson 28 (`gr-115`); one estimate has 500,000 – 700,000 people falling to 250,000 – 350,000 by c. 1000 BCE (Murray 2017, 237–38), which Dickinson 2021 thinks beyond the evidence |
 
 **Three standing notes.** (1) "Neopalatial" and "Postpalatial" do not describe KNOSSOS, which went on
 functioning as an administrative centre after the other palaces fell (Rutter says so in terms); a Knossos
@@ -199,10 +199,10 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 
 | period or event | the collection says | source |
 |---|---|---|
-| Greek Dark Ages (the old name) | c. 1050 – 700 BCE | Rutter, Lesson 29; the Protogeometric stage after Papadopoulos's review of Lemos and Scotton's of Dickinson (`gr-111`) |
-| Submycenaean | c. 1070 – 1000 BCE | **corrected in B11–B14** from the provisional "c. 1075 – 1050". Toffolo et al. 2013 end it c. 1020 – 1000 BCE by radiocarbon from Lefkandi, Kalapodi and Corinth; the start, c. 1070 BCE, is another team's figure, which they take as likely (`gr-112`). The ministry's Kerameikos page starts it c. 1100 BCE, and `gr-123` says whose that is |
-| Protogeometric | c. 1050 – 900 BCE; start c. 1020 – 1000 BCE by radiocarbon | **corrected in B11–B14**: the conventional 1050 is kept, and Toffolo et al. 2013 put the start at c. 1020 – 1000 BCE, "probably too high" being their verdict on 1050 (`gr-111`, `gr-113`) |
-| Geometric | c. 900 – 700 BCE; Late Geometric from c. 760 BCE | Kotsonas 2016 and Gimatzidis and Weninger 2020; radiocarbon from Zagora and Sindos would start Late Geometric more than a century earlier (Alagich et al. 2024), which `gr-114` gives as a debate |
+| Greek Dark Ages (the old name) | c. 1050 – 700 BCE | Rutter, Lesson 29; the Protogeometric stage after Papadopoulos's review of Lemos and Scotton's of Dickinson (`gr-111`); others now start it c. 1200 BCE and end it anywhere from 900 to 700 BCE, and specialists prefer ‘Early Iron Age’ (Kotsonas 2016, 240–41, 260–64); the Lefkandi centaur was made c. 900 BCE (the excavation's Toumba page) |
+| Submycenaean | c. 1070 – 1000 BCE | **corrected in B11–B14** from the provisional "c. 1075 – 1050". Toffolo et al. 2013 end it c. 1020 – 1000 BCE by radiocarbon from Lefkandi, Kalapodi and Corinth; the start, c. 1070 BCE, is another team's figure, which they take as likely (`gr-112`). The ministry's Kerameikos page starts it c. 1100 BCE, and `gr-123` says whose that is; the start is ‘1070/40 BCE’ in that paper; most scholars accept a stage in time, a minority see tomb pottery of the last Mycenaean phase (Rönnberg, BMCR 2018.09.09; Papadopoulos, BMCR 2008.06.16); iron weapons and cremation at Athens begin only in the transition to the Protogeometric (Ruppenstein 2009, 329) |
+| Protogeometric | c. 1050 – 900 BCE; start c. 1020 – 1000 BCE by radiocarbon | **corrected in B11–B14**: the conventional 1050 is kept, and Toffolo et al. 2013 put the start at c. 1020 – 1000 BCE, "probably too high" being their verdict on 1050 (`gr-111`, `gr-113`); one study starts the style in central Macedonia in the 12th century BCE (Van Damme and Lis 2024); the Athenian origin is still the majority view |
+| Geometric | c. 900 – 700 BCE; Late Geometric from c. 760 BCE | Kotsonas 2016 and Gimatzidis and Weninger 2020; radiocarbon from Zagora and Sindos would start Late Geometric more than a century earlier (Alagich et al. 2024), which `gr-114` gives as a debate; conventional stages Early 900 – 850, Middle 850 – 760, Late 760 – 700 BCE (Smithson 1968); first western colonies 760 – 735 BCE by the traditional dating (Gimatzidis and Weninger 2020) |
 | Lefkandi | first settled c. 2100 BCE; cemeteries c. 1050 – 825 BCE | the Lefkandi Excavation Project (`gr-116`) |
 | Toumba building at Lefkandi | built c. 950 BCE; found 1981 | the Lefkandi Excavation Project and the British School (`gr-117`) |
 | Nichoria | Mycenaean town c. 1600 – 1200 BCE; Dark Age village c. 1075 – 750 BCE | the Messenian ephorate for the first; the excavators' Dark Age I – III, as Kotsonas gives them, for the second (`gr-118`) |
@@ -1383,11 +1383,11 @@ gr-107: 1250; 1150; 1200; 1175
 gr-108: 1188; 1177
 gr-109: 1200; 1180
 gr-110: 1200; 1050; 1150; 1125
-gr-111: 1050; 700; 900
+gr-111: 1050; 700; 900; 1000
 gr-112: 1070; 1000
-gr-113: 1050; 900; 1020; 1000
+gr-113: 1050; 900; 1020; 1000; 950
 gr-114: 900; 700; 760
-gr-115: 1200; 1100
+gr-115: 1200; 1100; 1000
 gr-116: 2100; 1050; 825
 gr-117: 950; 1981
 gr-118: 1600; 1200; 1075; 750

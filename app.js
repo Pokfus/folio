@@ -692,6 +692,7 @@
     "gr-436": ["Bronze"], "gr-484": ["Bird"], "gr-487": ["Republic"], "gr-614": ["Bird"], "gr-617": ["Ionians"], "gr-623": ["Truth"], "gr-626": ["Truth"],
     "gr-746": ["Vizier_(Ancient_Egypt)"], "gr-809": ["Hymn"], "gr-853": ["Dog"],
     "gr-993": ["Republic"], "gr-1000": ["Republic"],
+    "gr-114": ["Black-figure_technique"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
