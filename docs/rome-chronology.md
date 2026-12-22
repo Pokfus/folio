@@ -687,10 +687,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Plotina: empress / the Epicurean letter / died | 98 – 117 CE / 121 CE / 122 CE (Henderson) or 123 CE or later (Livius) | `rm-493` |
 | Trajan: born / reigned / Optimus in the official name / died | 18 September, probably 53 CE / 28 January 98 – August 117 CE / 114 CE / August 117 CE (8 or 9 August) | `rm-494` |
 | Trajan's Dacian Wars: first / second / the province / abandoned | 101 – 102 CE / 105 – 106 CE / 106 CE / c. 271 CE | `rm-495` |
-| Decebalus: king by / died | 86 CE / 106 CE | `rm-496` |
-| Trajan's Column: dedicated / Saint Peter set on it | 113 CE / 1588 | `rm-497` |
+| Decebalus: king by / died | c. 86 CE / 106 CE | `rm-496` |
+| Trajan's Column: dedicated / Saint Peter set on it | 12 May 113 CE / 1588 | `rm-497` |
 | the Forum of Trajan dedicated | January 112 CE | `rm-498`, `rm-499` |
-| Trajan's Market cleared | 1926 – 1934 | `rm-499` |
+| Trajan's Market: built / cleared | c. 100 – 112 CE / 1926 – 1934 | `rm-499` |
 | the alimenta: Nerva's plan / Trajan's start / the Baebian tablet / the Veleia tablet | 97 CE / 99 CE / 101 CE / 103 – 114 CE | `rm-500` |
 | Trajan's Parthian campaign: begun / Ctesiphon taken / the revolts | 114 CE / 116 CE / 116 – 117 CE | `rm-501` |
 | Arabia Petraea annexed / the Via Nova Traiana | 106 CE / 111 – 114 CE | `rm-502` |
@@ -1495,7 +1495,7 @@ rm-495: 101; 102; 105; 106
 rm-496: 86; 106; 89
 rm-497: 113; 1588
 rm-498: 112
-rm-499: 112; 1926; 1934
+rm-499: 112
 rm-500: 97; 99; 103; 114; 108
 rm-501: 114; 116; 117
 rm-502: 106; 111; 114; 636

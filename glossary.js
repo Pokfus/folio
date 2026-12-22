@@ -18785,7 +18785,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Decebalus": "fl. 86 – 106 CE",
 "Trajan's_Column": "113 CE",
 "Trajan's_Forum": "dedicated 112 CE",
-"Trajan's_Market": "forum opened 112 CE",
+"Trajan's_Market": "c. 100 – 112 CE",
 "Alimenta": "97 or 99 CE - 3rd century CE",
 "Sarmizegetusa_Regia": "c. 1st century BCE - 106 CE",
 "Latin_War": "340 – 338 BCE",
