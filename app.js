@@ -817,6 +817,8 @@
     "gr-567": ["Council"],
     "gr-568": ["Council"],
     "gr-569": ["Council"],
+    "gr-571": ["Abydos,_Egypt"],
+    "gr-573": ["Hostis", "Phrynichus_(tragic_poet)", "Lycurgus"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

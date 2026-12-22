@@ -16540,7 +16540,8 @@ window.GLOSSARY = {
 "Indian_Appropriations_Act_of_1871": "",
 "Egyptian_sun_temple": "",
 "Persian_conquest_of_Ionia": "",
-"Siege_of_Syracuse_(414–413_BCE)": ""
+"Siege_of_Syracuse_(414–413_BCE)": "",
+"Trial_of_the_generals": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24467,7 +24468,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Turin_Papyrus_Map": "c. 1150 BCE",
 "Athenian_democracy": "508/507 – 322 BCE",
 "Phidias": "5th century BCE",
-"Siege_of_Syracuse_(414–413_BCE)": "414 – 413 BCE"
+"Siege_of_Syracuse_(414–413_BCE)": "414 – 413 BCE",
+"Trial_of_the_generals": "406 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35886,7 +35888,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mortuary_Temple_of_Merneptah": ["Temple of Merneptah","Merneptah’s temple","Temple of Merenptah","Mortuary Temple of Merenptah"],
 "Harem_conspiracy": ["Harem plot against Ramesses III"],
 "Karnak": ["Karnak Temple","Karnak temple complex","Ipet-sut"],
-"Siege_of_Syracuse_(414–413_BCE)": ["Athenian siege of Syracuse"]
+"Siege_of_Syracuse_(414–413_BCE)": ["Athenian siege of Syracuse"],
+"Trial_of_the_generals": ["trial of the Arginusae generals","Arginusae trial"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -39553,9 +39556,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Pharnabazus": ["person","history","greece","politics","warfare"],
 "Tissaphernes": ["person","history","greece","politics","warfare"],
 "Battle_of_Aegospotami": ["event","warfare","greece","history"],
-"Battle_of_Arginusae": ["event","warfare","greece","history"],
-"Battle_of_Cynossema": ["event","warfare","greece","history"],
-"Battle_of_Cyzicus": ["event","warfare","greece","history"],
+"Battle_of_Arginusae": ["battle","event","warfare","greece","history"],
+"Battle_of_Cynossema": ["battle","event","warfare","greece","history"],
+"Battle_of_Cyzicus": ["battle","event","warfare","greece","history"],
 "Decree_of_Cannonus": ["concept","politics","greece","athens","history"],
 "Decree_of_Demophantus": ["concept","politics","greece","athens","history"],
 "Demolition_of_the_Long_Walls": ["event","politics","greece","athens","history"],
@@ -52788,7 +52791,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Indian_Appropriations_Act_of_1871": ["event","history","north america","law"],
 "Egyptian_sun_temple": ["architecture","history","religion","egypt","old kingdom"],
 "Persian_conquest_of_Ionia": ["event","history","warfare","greece","iran"],
-"Siege_of_Syracuse_(414–413_BCE)": ["battle","event","warfare","greece","sicily"]
+"Siege_of_Syracuse_(414–413_BCE)": ["battle","event","warfare","greece","sicily"],
+"Trial_of_the_generals": ["event","politics","greece","athens","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

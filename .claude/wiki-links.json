@@ -22412,10 +22412,10 @@
   },
   "gr-566": {
    "answer": "Lichas",
-   "title": null,
-   "url": null,
+   "title": "Lichas (Spartan)",
+   "url": "https://en.wikipedia.org/wiki/Lichas_(Spartan)",
    "via": "manual",
-   "status": "no-article",
+   "status": "ok",
    "manual": true
   },
   "gr-567": {
@@ -22495,9 +22495,9 @@
    "answer": "decree of Cannonus",
    "title": null,
    "url": null,
-   "via": null,
+   "via": "manual",
    "status": "none",
-   "suggestions": []
+   "manual": true
   },
   "gr-576": {
    "answer": "Lysander",
