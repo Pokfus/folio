@@ -245,8 +245,8 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-483 Kingdom of Kush → El-Kurru (wh-416) — **rewritten to Kingdom of Kush, Dec 2026** (`docs/full-audits/eg-401-500.md`)
 - eg-503 Meroë → Arakamani (wh-417) — **rewritten to Meroë, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-512 Naucratis → Hellenion (gr-221) — **rewritten to Naucratis, Dec 2026** (`docs/full-audits/eg-501-600.md`)
-- eg-532 Cambyses II → Psamtik III (gr-385)
-- eg-535 Darius I → Statue of Darius (gr-386)
+- eg-532 Cambyses II → Psamtik III (gr-385) — **rewritten to Cambyses II, Dec 2026** (`docs/full-audits/eg-501-600.md`)
+- eg-535 Darius I → Statue of Darius (gr-386) — **rewritten to Darius I, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-540, eg-541, eg-738 Herodotus → Sesostris, Rhampsinit, Diodorus Siculus (gr-440, wh-331) — one of
 - eg-561 Ptolemaic Egypt → Ptolemais Hermiou (gr-767)
 - eg-562 Alexander the Great → Cleomenes of Naucratis (gr-701)
@@ -269,6 +269,8 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-516 circumnavigation of Africa → Erythraean Sea (not on the first list) — **rewritten to circumnavigation of Africa, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-517 fall of Assyria → Ashur-uballit II (not on the first list) — **rewritten to fall of Assyria, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-520 Abu Simbel graffiti → Potasimto (not on the first list) — **rewritten to Abu Simbel graffiti, Dec 2026** (`docs/full-audits/eg-501-600.md`)
+- eg-534 satrap → Aryandes (not on the first list) — **rewritten to satrap, Dec 2026** (`docs/full-audits/eg-501-600.md`)
+- eg-525 donation stela → Pefnefdineit (not on the first list) — **rewritten to donation stela, Dec 2026** (`docs/full-audits/eg-501-600.md`)
 - eg-584 Syrian Wars → Battle of Panium (gr-793)
 - eg-587 Battle of Raphia → Ptolemy IV Philopator (gr-794)
 - eg-590, eg-591 Rosetta Stone → Ptolemy V Epiphanes, Raphia Decree (wh-207) — one of

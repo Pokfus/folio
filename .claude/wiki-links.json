@@ -81675,12 +81675,12 @@
    ]
   },
   "eg-525": {
-   "answer": "Pefnefdineit",
+   "answer": "donation stela",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": []
+   "manual": true
   },
   "eg-526": {
    "answer": "Petition of Peteese",
@@ -81733,11 +81733,12 @@
    "status": "ok"
   },
   "eg-532": {
-   "answer": "Psamtik III",
-   "title": "Psamtik III",
-   "url": "https://en.wikipedia.org/wiki/Psamtik_III",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Cambyses II",
+   "title": "Cambyses II",
+   "url": "https://en.wikipedia.org/wiki/Cambyses_II",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-533": {
    "answer": "27th Dynasty of Egypt",
@@ -81748,25 +81749,20 @@
    "from": "27th Dynasty of Egypt"
   },
   "eg-534": {
-   "answer": "Aryandes",
-   "title": "Aryandes",
-   "url": "https://en.wikipedia.org/wiki/Aryandes",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "satrap",
+   "title": "Satrap",
+   "url": "https://en.wikipedia.org/wiki/Satrap",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-535": {
-   "answer": "Statue of Darius",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Egyptian statue of Darius the Great",
-    "Darius the Great",
-    "Palace of Darius in Susa",
-    "Cleopatra",
-    "Twenty-seventh Dynasty of Egypt"
-   ]
+   "answer": "Darius I",
+   "title": "Darius the Great",
+   "url": "https://en.wikipedia.org/wiki/Darius_the_Great",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-536": {
    "answer": "Demotic Chronicle",

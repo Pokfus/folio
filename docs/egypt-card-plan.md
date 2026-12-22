@@ -1229,17 +1229,17 @@ safe.
     eg-522  Amasis II
     eg-523  Neith
     eg-524  Tomb of Ibi
-    eg-525  Pefnefdineit
+    eg-525  donation stela
     eg-526  Petition of Peteese
     eg-527  Demotic
     eg-528  Buchis
     eg-529  Tuna el-Gebel
     eg-530  Animal mummy
     eg-531  Battle of Pelusium
-    eg-532  Psamtik III
+    eg-532  Cambyses II
     eg-533  27th Dynasty of Egypt
-    eg-534  Aryandes
-    eg-535  Statue of Darius
+    eg-534  satrap
+    eg-535  Darius I
     eg-536  Demotic Chronicle
     eg-537  Temple of Hibis
     eg-538  Udjahorresnet

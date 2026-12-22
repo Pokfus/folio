@@ -16545,7 +16545,8 @@ window.GLOSSARY = {
 "Persian_conquest_of_Ionia": "",
 "Phoenician_circumnavigation_of_Africa": "",
 "Medo-Babylonian_conquest_of_the_Assyrian_Empire": "",
-"Abu_Simbel_graffiti": ""
+"Abu_Simbel_graffiti": "",
+"Donation_stela": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -35965,7 +35966,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Kerma": ["Kerma (city)"],
 "Kashta": ["Nimaatre Kashta"],
 "Phoenician_circumnavigation_of_Africa": ["circumnavigation of Africa"],
-"Medo-Babylonian_conquest_of_the_Assyrian_Empire": ["fall of Assyria","fall of the Assyrian Empire"]
+"Medo-Babylonian_conquest_of_the_Assyrian_Empire": ["fall of Assyria","fall of the Assyrian Empire"],
+"Donation_stela": ["donation stelae","land donation stela"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52872,7 +52874,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Persian_conquest_of_Ionia": ["event","history","warfare","greece","iran"],
 "Phoenician_circumnavigation_of_Africa": ["event","exploration","seafaring","history","egypt"],
 "Medo-Babylonian_conquest_of_the_Assyrian_Empire": ["event","warfare","history","assyria","babylonia"],
-"Abu_Simbel_graffiti": ["text","writing","warfare","history","egypt","nubia"]
+"Abu_Simbel_graffiti": ["text","writing","warfare","history","egypt","nubia"],
+"Donation_stela": ["object","economy","religion","egypt","law"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
