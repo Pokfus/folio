@@ -2041,16 +2041,8 @@
          no more study history than a flag is. Absent means no note; an emptied note deletes its key
          rather than storing "". */
       notes: {},
-      /* A SESSION HANDED BETWEEN DEVICES (Sep 2026). `STUDY_KEY` is sessionStorage — a session survives a
-         reload and dies with the tab, which is right for what it is — so a reader who starts ten cards on
-         a phone at breakfast and opens a laptop at lunch began again. Progress already syncs; the QUEUE
-         did not.
-         It is `{ scope, queue, id, qi, at, dev }` and it is deliberately SHORT-LIVED: a queue is a fact
-         about a sitting, so `HANDOFF_MAX_AGE` decides when it stops being offered rather than being kept
-         until it is used. Yesterday's queue resurrecting itself would be worse than no handoff at all —
-         the cards in it are no longer the cards the day has.
-         `dev` is this browser's own id, which is what makes it a HANDOFF rather than a second copy of the
-         same session: the device that wrote it already has the real thing in sessionStorage. */
+      /* RETIRED (2026-12-22): the queue the home page's "Carry on" banner offered to another device. Always null
+         now; the field stays in PROGRESS_FIELDS so an older synced queue is cleared rather than left behind. */
       handoff: null,
       /* Where the reader had got to in each Library book: bookId -> { ch, y, at }. A book runs to
          hundreds of screens, so "open it again where I left off" is not a convenience but the only way
@@ -5215,32 +5207,6 @@
     } catch (e) { return null; }
   }
   function clearStudySession() { try { sessionStorage.removeItem(STUDY_KEY); } catch (e) {} }
-  /* ---------- …AND THE SAME RECORD, SYNCED, FOR ANOTHER DEVICE (see S.handoff) ---------- */
-  const HANDOFF_MAX_AGE = 4 * 3600 * 1000;   // four hours: a sitting, not a day
-  const DEV_KEY = "folio_dev_v1";
-  function deviceId() {
-    let d = "";
-    try { d = localStorage.getItem(DEV_KEY) || ""; } catch (e) { return "nostore"; }
-    if (!d) { d = Math.random().toString(36).slice(2, 10); try { localStorage.setItem(DEV_KEY, d); } catch (e) {} }
-    return d;
-  }
-  function writeHandoff(rec) {
-    if (!rec || !Array.isArray(rec.queue) || !rec.queue.length) { S.handoff = null; return; }
-    S.handoff = { scope: rec.scope, queue: rec.queue.slice(0, 400), id: rec.id || null, qi: rec.qi, at: Date.now(), dev: deviceId() };
-  }
-  function clearHandoff() { S.handoff = null; }
-  /* Offered only to a device that is NOT the one that wrote it, only while it is fresh, and only when the
-     cards in it are still real, still unsuspended and still there — a queue is a list of ids and four
-     hours is long enough for a deck to have been removed. */
-  function handoffOffer() {
-    const h = S.handoff;
-    if (!h || !Array.isArray(h.queue) || !h.queue.length) return null;
-    if (Date.now() - (h.at || 0) > HANDOFF_MAX_AGE) return null;
-    if (h.dev === deviceId()) return null;
-    const ok = h.queue.filter((id) => cardById(id) && !isSuspended(id) && !isBuried(id));
-    if (!ok.length) return null;
-    return { scope: h.scope, queue: ok, id: h.id, qi: h.qi };
-  }
   /* …and ONE record held aside, so an admin can edit the card they are studying and come straight back to
      it (Aug 2026, on request: "when clicking the edit button while studying a card, there should be a button
      to take me back to my studies once edits are made"). The editor is a PAGE, so reaching it routes — and
@@ -25307,7 +25273,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      every card it has — dealt through the ordinary study page with `params.cram` set. There a grade writes
      NOTHING: not `grade()` (S.cards, the review log, the per-review row, the streak, the new-card allowance,
      and the level-ups, chests and badges it announces), not the day's study time (the ticker's
-     `studyTimeAdd`), not the reload record or the synced handoff (`persistStudy`), not the Card of the day.
+     `studyTimeAdd`), not the reload record (`persistStudy`), not the Card of the day.
      Suspend and Undo are not offered, there being nothing to suspend from and no grade to take back.
      Again sends the card to the back of the cram queue; any other grade takes it out of the session. */
   function cramIds(id) {
@@ -30938,16 +30904,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      chests" is a banner that reads as broken.
      `chest-banner` is `#chestBanner`, so refreshReliquary can take it away the moment the last one is
      opened without rebuilding the page under the reader. */
-  /* ---------- CARRY ON FROM ANOTHER DEVICE (Sep 2026) ---------- */
-  function handoffRowHTML() {
-    const h = handoffOffer();
-    if (!h) return "";
-    const where = h.scope && h.scope.type === "review" ? "your daily review" : (entryInfo(scopeEntryId(h.scope)) || {}).title || "a deck";
-    return '<button type="button" class="handoff-row" id="handoffGo">' +
-      '<span class="ho-lead">Carry on where you left off</span>' +
-      '<span class="ho-sub">' + esc(String(h.queue.length)) + " card" + (h.queue.length === 1 ? "" : "s") +
-      " left in " + esc(where) + ", started on another device.</span></button>";
-  }
   /* ---------- NOT SIGNED IN — SAID ON THE HOME PAGE, NOT ONLY ON THE ACCOUNT PAGE (Sep 2026, on request) ----------
      "The home page should make it clearer when a user is not logged in — I just studied for an hour
      without realising i wasnt logged in, and lost all my progress." Nothing on the page said so: the
@@ -35307,11 +35263,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ${guestNoticeHTML()}
         ${/* THE "NEW HERE?" TOUR OFFER IS GONE from the page (2026-12-18, on request): the first-run hero's own button starts the tutorial. */""}
         ${spark ? "" : chestSlot}
-        ${/* A SESSION LEFT ON ANOTHER DEVICE (see S.handoff). ABOVE the day's review rather than below it,
-              because it is about work already begun and the banner is about work not begun; and it names
-              the deck and the count, since "carry on" without saying carry on with WHAT is a button
-              asking to be trusted. It is drawn only when there is really something to carry on with. */""}
-        ${handoffRowHTML()}
         ${reviewGroup}
         ${spark ? homeWeekHTML(true) + homeWeekHTML() : ""}
         ${/* CARDS THIS READER KEEPS MIXING UP (Sep 2026) — see noteConfusion. It is the only row on this
@@ -35386,18 +35337,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        inside the banner, so it needs no keydown handler of its own — which is the whole reason for
        getting it out of there. ("+ New group" was wired here too, and went with the control.) */
     wireChestBanner(root);
-    {
-      /* CARRY ON (see handoffOffer). It routes with the offer as `resume`, which is the same shape
-         PAGES.study already takes from sessionStorage — so a session handed between devices and one
-         resumed after a reload arrive by exactly one path, and the queue, the card and its phrasing
-         all come across without a second restore written for the occasion. */
-      const hb = root.querySelector("#handoffGo");
-      if (hb) hb.addEventListener("click", () => {
-        const h = handoffOffer();
-        if (!h) return void render();
-        route("study", { scope: h.scope, resume: { scope: h.scope, queue: h.queue, id: h.id, qi: h.qi, rev: false, studied: 0 } });
-      });
-    }
     // the Collections button under the review group and the About line under the games — both at every
     // width now, each being the only route to the page it names anywhere on the site
     { const ab = root.querySelector("#b-about"); if (ab) ab.addEventListener("click", () => route("mission")); }
@@ -44566,16 +44505,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        clock. */
     if (!resume && params && params.box > 0 && BOX_CHOICES.includes(params.box)) { boxMs = params.box * 60000; boxFrom = Date.now(); }
     function persistStudy() {
-      // a cram keeps its place on the params only: no reload record, and above all no synced handoff
+      // a cram keeps its place on the params only: no reload record
       if (cram) { cram.queue = queue.slice(); return; }
       const rec ={ scope: params.scope, queue: queue.slice(), id: queue[0] || null, qi: qIdx, rev: revealed, studied: studiedThisSession, box: boxMs, boxFrom: boxFrom };
       writeStudySession(rec);
-      /* …and the SYNCED half (see S.handoff). Written here rather than on a timer so the two records can
-         never say different things, and NOT saved from here: persistStudy runs on every render, and a
-         `save()` per render would queue a synced push per card turn. `grade()` saves anyway, which is the
-         cadence a handoff actually wants — the other device cares which cards are left, not which one is
-         on screen this second. */
-      writeHandoff(rec);
+      S.handoff = null;   // the "Carry on" banner is gone (2026-12-22): drop the queue an older version synced
     }
 
     /* ---------- the day's time on cards (Aug 2026, on request) ----------
@@ -45513,10 +45447,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     function renderComplete(how) {
       detachKeys();
-      // the session is over — a reload from here starts a fresh one rather than resurrecting an empty queue,
-      // and no other device should be offered one either
-      // …except a cram, which wrote neither record and must not clear another device's handoff (see startCram)
-      if (!cram) { clearStudySession(); clearHandoff(); save(); }
+      // the session is over — a reload from here starts a fresh one rather than resurrecting an empty queue
+      // …except a cram, which wrote no record (see startCram)
+      if (!cram) { clearStudySession(); save(); }
       supaFlush();   // a finished session reaches the account at once, not after a quiet spell the closed tablet never has
       if (studiedThisSession > 0 || (how && how.timeUp)) sfx(how && how.timeUp ? "timeup" : "complete");
       hideGradeBar();
