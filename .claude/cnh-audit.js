@@ -47,7 +47,8 @@ const TERM = new Map();   // normalised surface → glossary key
 for (const k of Object.keys(G.GLOSSARY || {})) {
   TERM.set(norm(k), k);
   const t = (G.GLOSSARY_TITLES || {})[k]; if (t) TERM.set(norm(t), k);
-  ((G.GLOSSARY_ALIASES || {})[k] || []).forEach((a) => TERM.set(norm(a), k));
+  // an alias never takes a term from the entry named after it ("Huizi", Hui Shi's alias, against Huizi_(currency))
+  ((G.GLOSSARY_ALIASES || {})[k] || []).forEach((a) => { const h = TERM.get(norm(a)); if (!h || norm(h.replace(/_\(.*$/, "")) !== norm(a)) TERM.set(norm(a), k); });
 }
 const years = (s) => new Set([...String(s || "").replace(/<[^>]*>/g, " ").matchAll(/\b\d+(?:\.\d+)?\b/g)].map((m) => m[0]));
 

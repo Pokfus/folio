@@ -712,77 +712,117 @@ below like the others, to the years that a source opened for the audit prints.
 
 ## Five Dynasties to the Yuan (the fifth hundred)
 
-Filled batch by batch from `cnh-401` (B41 on). **The protected lines** of the fifth hundred's individuals
-(`cnh-401`, `403`, `407`, `409`, `413`, `420`, `422`–`424`, `428`–`430`, `432`, `434`, `439`, `441`, `442`, `444`, `445`,
-`448`, `450`, `451`, `459`, `467`, `475`, `480`, `484`–`486`, `491`, `493`, `496`, `497`) are pinned below to their lines as
-they stood on main on 2026-11-13 (the years only, both years of an "X, or Y" death; ages, days and months left out), and
-are not rows of this table.
+Filled batch by batch from `cnh-401` (B41 on) and rewritten by the audit of December 2026
+(`docs/full-audits/cnh-401-500.md`). The individuals' lines of this hundred are no longer protected: every year below, the
+rulers' reigns included, rests on a page that was opened, and exact days stay off a card unless a page prints them.
 
 | event | the collection says | source |
 |---|---|---|
-| the Later Zhou / its founder's death | 951 – 960 CE / 954 CE | Cordier (`cnh-402`); Theobald and Giles 953 |
-| the Former Shu | 907 – 925 CE | Theobald (`cnh-404`) |
-| Wuyue (the title of 907 / of 902) | 907 – 978 CE / 902 – 978 CE | Chavannes; Clark (`cnh-405`) |
-| the Southern Tang | 937 – 975 CE | Theobald; Cordier (`cnh-406`) |
-| Yue ware made (the museum records read) | c. 265 – 1127 CE | the Art Institute; the Met (`cnh-408`) |
-| the Northern Han | 951 – 979 CE | Cordier; Theobald (`cnh-410`) |
-| the Liao (the *Liaoshi*'s founding / the *Zizhi Tongjian*'s) | 907 CE – 1125 / 916 CE – 1125 | Miao (`cnh-411`) |
-| the Liao Bureau of Military Affairs adopted | 947 CE | the *Liaoshi*; Theobald (`cnh-414`) |
-| the Khitan large script / suppressed by the Jurchen Jin | 920 CE / 1191 | the *Liaoshi*; Theobald (`cnh-415`) |
-| the Battle of Gaoliang River | 979 CE | Cordier; Parker (`cnh-416`) |
-| the Chanyuan Treaty sworn / revised | 1004 – 1005 / 1042 | `cnh-417` |
-| the Fogong pagoda built | 1056 | the Ming gazetteer (`cnh-418`) |
-| the Alliance Conducted at Sea: envoys / terms | 1118 / 1120 | Cordier; Theobald (`cnh-419`) |
-| the Song / the north lost | 960 – 1279 CE / 1127 | `cnh-421` |
-| Kaifeng the Song capital / the great flood | 960 CE – 1127 / 1642 | Tsui; Storozum et al. (`cnh-425`) |
-| the Qingli Reforms proposed / abandoned | 1043 / 1045 | Zhang; Cordier (`cnh-426`) |
-| the palace examination made regular / abolished | 973 CE / 1905 | the *Songshi*; Theobald (`cnh-427`) |
-| the New Policies introduced / repealed | 1069 / 1085 – 1086 | Kojima; Theobald (`cnh-431`) |
-| the Zizhi Tongjian commissioned / named / completed / first printed | 1066 / 1067 / 1084 / 1086 | the Siku front matter; Strange (`cnh-433`) |
-| the Dongjing Meng Hua Lu's preface | 1147 | `cnh-435` |
-| the jiaozi: the state issue / renamed qianyin | 1023 / 1105 – 1107 | the *Songshi*; Theobald (`cnh-436`) |
-| Xuzhou: Xiang Yu's capital / Su Shi's iron memorial / coal found | 206 BCE / 1078 / 1079 | Chavannes; Wagner (`cnh-437`) |
-| the Quanzhou ship wrecked / Polo's book dictated | c. 1277 / 1298 | `cnh-438` |
-| the Kaibao Canon ordered / completed | 971 CE / 983 CE | the *Fozu tongji*; Jiang Wu (`cnh-440`) |
-| the Qingming scroll painted / Zhang Zhu's colophon / the Qing version | c. 1100 – 1200 / 1186 / 1736 | Hansen; the Palace Museum (`cnh-443`) |
-| the Jingkang sieges / the captives taken north | 1126 / 1127 | the *Songshi* (`cnh-446`) |
-| the Battle of Huangtiandang | 1130 | `cnh-447` |
-| the Southern Song court settled at Hangzhou / West Lake on the World Heritage list | 1138 / 2011 | Giles (`cnh-449`) |
-| the Treaty of Shaoxing agreed / sealed / broken | 1141 / 1142 / 1161 | the *Jinshi* (`cnh-452`) |
-| the Battle of Caishi | 1161 | `cnh-453` |
-| the huizi first issued / small notes | 1160 / 1163 | the *Songshi*; Theobald (`cnh-454`) |
-| Quanzhou a prefecture seat / named / World Heritage | 700 CE / 711 CE / 2021 | `cnh-455` |
-| Guan ware: the first kiln / the southern kilns | 1111 – 1117 / c. 1127 – 1279 | `cnh-456` |
-| Jian ware made | c. 960 CE – 1279 | Dejoie et al. (`cnh-457`) |
-| the Mengliang lu dated / also dated | 1274 / c. 1300 | Cordier; Strassberg (`cnh-458`) |
-| Neo-Confucianism: the masters / the ban / the enshrinement | 1017 – 1200 / 1196 – 1202 / 1241 | De Weerdt (`cnh-460`) |
-| the Battle of Tangdao | 1161 | `cnh-461` |
-| the fire lance first recorded / used by the Jurchen Jin | 1132 / 1232 – 1233 | Andrade; the *Jinshi* (`cnh-462`) |
-| the siege of Xiangyang | 1268 – 1273 | the *Yuanshi*; Yule (`cnh-463`) |
-| the Battle of Yamen | 1279 | `cnh-464` |
-| the Western Xia founded / conquered | 1038 / 1227 | `cnh-465` |
-| the Tangut script (dated / also dated) / the Juyong inscription | 1036 / 1037 / 1345 | `cnh-468` |
-| the Tangut canon translated / printed | 1038 – 1090 / 1293 – 1302 | Theobald (`cnh-469`) |
-| the Battle of Haoshuichuan | 1041 | `cnh-470` |
-| Khara-Khoto taken / the last dated text / excavated | 1226 / 1366 / 1908 – 1914 | `cnh-471` |
-| the Mongol conquest of the Western Xia / the capital besieged / the last campaign | 1205 – 1227 / 1209 / 1226 – 1227 | `cnh-472` |
-| the Jurchen Jin (the *Jinshi* / Qiu Jingjia) | 1115 – 1234 / 1117 – 1234 | `cnh-473` |
-| the Battle of Hubudagang | 1115 | `cnh-476` |
-| Da Qi founded / abolished | 1130 / 1137 | `cnh-477` |
-| the meng'an mouke introduced / ended | 1114 / 1234 | Cordier (`cnh-478`) |
-| the Jurchen large script / the small script | 1119 / 1138 | the *Jinshi* (`cnh-479`) |
-| the Battle of Yehuling | 1211 | the *Jinshi* (`cnh-481`) |
-| the siege of Caizhou / its fall | 1233 – 1234 / 1234 | `cnh-482` |
-| the Yuan proclaimed / the conquest ended / driven north | 1271 / 1279 / 1368 | `cnh-483` |
-| Khanbaliq founded / named Dadu / taken | 1267 / 1271 / 1368 | the *Yuanshi* (`cnh-487`) |
-| the examinations restored (the four groups' quotas) | 1315 | the *Yuanshi* (`cnh-488`) |
-| the xingsheng set up | 1260 | `cnh-489` |
-| the jiaochao: the first issue / the Zhiyuan notes / the Zhizheng notes | 1260 / 1287 / 1350 | Theobald (`cnh-492`) |
-| the Java expedition ordered / fought | 1292 / 1293 | the *Yuanshi* (`cnh-494`) |
-| Polo's book dictated | 1298 | `cnh-495` |
-| Zhong Sicheng's catalogue / Zang Maoxun's anthology | 1330 / 1615 | `cnh-498` |
-| the Western Chamber written / its earliest edition / Julien's translation | c. 1300 / 1498 / 1872 – 1880 | `cnh-499` |
-| the David Vases dated / first published | 1351 / 1929 | Pope (`cnh-500`) |
+| Shi Jingtang: born / reigned / died | 892 / 936 – 942 / 942 CE | Barenghi 2014, 138; Tsang 1997, 57; Theobald (`cnh-401`) |
+| the Khitan take Kaifeng from the Later Jin | 947 CE | Dugdale 2019, 18 (`cnh-401`, `cnh-414`) |
+| the Later Zhou: founded / Gaoping / two prefectures won back / ended | 951 / 954 / 959 / 960 CE | Tsang 1997, 60–61; Li, He and Ji 2024 (`cnh-402`) |
+| Guo Wei, founder of the Later Zhou, dies | 954 CE (Theobald's event page prints 953) | Lorge 2017, 284; the Xin Wudai shi 11 (`cnh-402`) |
+| Chai Rong: born / reigned / the Southern Tang cedes 14 prefectures | 921 / 954 – 959 / 958 CE | Tsang 1997, 60–61; the Xin Wudai shi 12 (`cnh-403`) |
+| the Former Shu: Wang Jian takes Chengdu / founded / Wang Jian dies / ended | 891 / 907 / 918 / 925 CE | Theobald; Davis 2016, 211–12 (`cnh-404`) |
+| Wuyue: Qian Liu king of Yue / king of Wuyue / the seawall at Hangzhou / given up to the Song | 902 / 907 / 910 / 978 CE | Theobald; the Xin Wudai shi 67; Li et al. 2024 (`cnh-405`) |
+| the Southern Tang: founded / its capital falls | 937 / winter of 975 – 976 CE (Theobald prints 975 and 976; the Song shi's day is 1 January 976 by computation, printed on no card) | the Song shi 3; Theobald (`cnh-406`) |
+| Li Yu: born / reigned / died | 937 / 961 – winter of 975 – 976 / 978 CE (no day: the sources' days differ) | Theobald; the Song shi 478 (`cnh-407`) |
+| Yue ware: Shangyu the main centre / Shanglin Lake | 25 – 589 / 618 CE – 1127; decline around the 11th century | Hirzel and Chen 2026, 795; Krahl 2010, 186 (`cnh-408`) |
+| Feng Dao / the Nine Classics cut and printed | 882 – 954 CE / 932 – 953 CE | Davis 2014, 28; Carter 1925, 50–52 (`cnh-409`) |
+| the Northern Han / Taizu's siege / the surrender | 951 – 979 CE / 969 CE / 979 CE, at Jinyang near modern Taiyuan | Theobald; Tsang 1997, 74, 89 (`cnh-410`) |
+| the Liao: Abaoji khan / emperor / Shangjing begun / the name Liao / ended | 907 / 916 / 918 / c. 938 CE (sources differ: 926, 937, 938, 947) / 1125 | Miao 2023; Dugdale 2019, 14–22; Crossley 2024 (`cnh-411`) |
+| the Khitan first recorded | under 388 CE, in the Wei shu | Dugdale 2019, 11 (`cnh-412`) |
+| Abaoji: born / commander / Bohai conquered / died | 872 / 903 / 926 / 926 CE (no day) | Dugdale 2019, 13–15; Liu 2023 (`cnh-413`) |
+| the Bureau of Military Affairs: the Liao adopt it / it ends | 947 CE / 1368 | the Liao shi 47; Theobald (`cnh-414`) |
+| the Khitan scripts: large / small / suppressed | 920 / c. 925 CE / 1191 | the Liao shi 2; West et al. 2016; Róna-Tas 2026 (`cnh-415`) |
+| the Battle of Gaoliang River / the next great Song attack | 979 CE / 986 CE | Chen 2026; the Liao shi 9 (`cnh-416`) |
+| the Chanyuan Treaty sworn / the payments raised | January 1005 (the 12th month of a Chinese year that began in 1004) / 1042 | Smith 2025, 112; Wareham 2023, 113; Tsang 1997, 120, 230 (`cnh-417`) |
+| the Fogong pagoda | 1056, by a Ming gazetteer (begun; some modern studies say finished) | Architectura Sinica; Wang et al. 2024 (`cnh-418`) |
+| the Alliance Conducted at Sea: first Song envoy / terms / Yanjing handed over | 1118 / 1120 / 1123 | Wang 2000, 22–27; the Song shi 22 (`cnh-419`) |
+| Emperor Tianzuo of Liao: born / reigned / died | 1075 / 1101 – 1125 / probably 1128 (from his age in the Liao shi 30, which names no year) | Garcia 2012; Dugdale 2019, 22 (`cnh-420`) |
+| the Song / the north lost / the Northern Han taken | 960 – 1279 CE / 1127 / 979 CE | Lorge 2017, 270; Li, He and Ji 2024 (`cnh-421`) |
+| the inventions table: government paper money / movable type / the compass at sea / the fire lance | 1023 / between 1041 and 1048 / 1119 / 1132 | Horesh 2012; Asian Art Museum; Columbia; Andrade (`cnh-421`) |
+| Emperor Taizu of Song: born / reigned | 927 / 960 – 976 CE (no days) | Li Yang 2004; the Song shi 1 (`cnh-422`) |
+| Jingnan / Later Shu / Southern Han / Southern Tang taken | 963 / 965 / 971 / 975 CE (the capital in the winter of 975 – 976) | Li, He and Ji 2024 (`cnh-422`) |
+| Shi Shouxin: born / sent to Yunzhou / punished / died | 928 / 961 / 979 / 984 CE; the "wine banquet" is a disputed story (Li Tao puts it in 961, the Song shi in the early Qiande years) | CBDB; the Song shi 250; Li Yang 2004, 28, 150 (`cnh-423`) |
+| Emperor Renzong: born / reigned / the regency ends | 1010 / 1022 – 1063 / 1033 | McGrath 2009; Li Yang 2004, 160 (`cnh-424`) |
+| peace between the Song and the Western Xia | 1044 (the last month of the Chinese year, which may run into January 1045) | Canary 2017, 13; Smith 2025 (`cnh-424`) |
+| Kaifeng the Song capital / the Jin court moves there / the great flood | 960 CE – 1127 / 1214 / 1642 | Masini et al. 2017; Storozum et al. 2020 (`cnh-425`) |
+| the Qingli Reforms proposed / abandoned | 1043 / 1045 | Canary 2017, 14; Smith 2025, 117 (`cnh-426`) |
+| the palace examination made regular / nobody failed / abolished | 973 CE / from 1057 / 1905 | the Song shi 155; Theobald (`cnh-427`) |
+| Ouyang Xiu: born / to Yiling / to Chuzhou / died | 1007 / 1036 / 1045 / 1072 (no days) | Strassberg 1994, 160–62; Zhang 2019, 67–70 (`cnh-428`) |
+| Di Qing: born / beats Nong Zhigao / commissioner / died | 1008 / early 1053 / 1053 – 1056 / 1057 | the Song shi 12 and 290; Tsang 1997, 317–20 (`cnh-429`) |
+| Wang Anshi: born / the long memorial / leads the reforms / died | 1021 / 1058 (or 1059) / 1069 – 1076, chief councillor from the winter of 1070 – 71 to 1074 and 1075 – 76 / 1086 (no days) | Strassberg 1994, 174–76; the Song shi 327 (`cnh-430`) |
+| the New Policies begun / repealed / revived | 1069 / 1085 – 1086 / from 1094; crop loans 1069, hired service 1071, market law 1072 | de Pee 2022, 219–24; Strange 2014, 679–81 (`cnh-431`) |
+| Sima Guang: born / at Luoyang / chief minister / died | 17 November 1019 / 1071 – 1085 / 1086 / 11 October 1086 (the days are printed) | Strange 2014, 664–81 (`cnh-432`) |
+| the Zizhi Tongjian ordered / named / completed / first printed | 1066 / 1067 / 1084 (presented on 1 January 1085, by the Chinese year still 1084) / 1086 | de Crespigny, viii–xi; Strange 2014, 676 (`cnh-433`) |
+| Cai Jing: born / chief councillor / the blacklist of 309 names / died | 1047 (some print 1046) / from 1102, four times / 1104 / 1126 | the Song shi 472; De Weerdt et al. 2020 (`cnh-434`) |
+| the Dongjing Meng Hua Lu's preface | New Year's Eve of the Chinese year 1147, early in 1148 | its preface; de Pee 2022, 9 (`cnh-435`) |
+| the jiaozi: limited to 16 houses / the state office / renamed qianyin | 1005 / January 1024 (12 January, in the Chinese year mostly 1023) / 1107 | Horesh 2012, 70–72; the Song shi 9 and 181 (`cnh-436`) |
+| Xuzhou: Xiang Yu's capital / the flood / Su Shi's memorial on iron / coal found | 206 BCE / 1077 / 1078 / January 1079 | Major and Cook 2017, 199; de Pee 2022, 178; Wagner 2001 (`cnh-437`) |
+| the Quanzhou ship / Franklin's letter / the UNESCO listing | c. 1277 / 1785 / 2010 | Green 1997; Kimura 2011 (`cnh-438`) |
+| Bi Sheng's clay type / Zhou Bida prints with clay type | 1041 – 1048 / 1193; Bi Sheng's own dates uncertain (990 – 1051 in some modern works) | Shen Kuo in Wang et al. 2020; Huang Kuan-chung (`cnh-439`) |
+| the Kaibao Canon ordered / completed | 971 (or 972) CE / 983 CE | Wu Jiang 2021; Theobald (`cnh-440`) |
+| Su Shi: born / arrested / at Huangzhou / the Red Cliff pieces / died | January 1037 (the twelfth month of the Chinese year 1036) / 1079 / 1080 – 1084 (not 1086) / 1082 / 1101 | Yang 2015, 11, 68; Strassberg 1994, 183–88 (`cnh-441`) |
+| Li Qingzhao: born / married / moved south / died | 1084 / 1101 / 1127 / c. 1155; the Afterword is 1132 or 1134 in the copies, so the card dates it not; the second marriage of 1132 is agreed by the Song sources and was denied only under the Qing | Egan 2019 (`cnh-442`) |
+| the Qingming scroll painted / Zhang Zhu's note / the Qing version | 12th century, probably by Zhang Zeduan; the city usually taken to be Kaifeng / 1186 / 1736 | Hansen 1996; the Palace Museum (`cnh-443`) |
+| Guo Xi: born / Early Spring / died | c. 1000 – 1023 / 1072 / c. 1090 | Ma 2020, 73 (`cnh-444`) |
+| Emperor Huizong: born / reigned / captive / died | 1082 / 1100 – 1126 (he gave up the throne in January 1126, the last month of the Chinese year 1125) / 1127 / 1135 | Levine 2009; the Song shi 22 (`cnh-445`) |
+| the Jingkang incident: first siege / Kaifeng fell / the emperors led north | early 1126 / 9 January 1127 / spring 1127 | Hsu 2000, 124; Wang 2000, 29–32 (`cnh-446`) |
+| the Battle of Huangtiandang | 1130; over 40 days, 48 by the Song shi | Wang 2000, 121–31 (`cnh-447`) |
+| Emperor Gaozong of Song: born / reigned / settled at Hangzhou / died | 1107 / 1127 – 1162 / 1138 / 1187 | Tao 2009; De Weerdt 2007, 405; the Song shi 32 (`cnh-448`) |
+| West Lake: Bai Juyi's dredging / the Su Causeway / the Ten Scenes / World Heritage | 9th century / 1090 / 13th century / 2011 | ICOMOS 2011, 140–44 (`cnh-449`) |
+| Yue Fei: born / Yancheng / died / cleared | 1103 / 1140 / early 1142 (the end of the Chinese year 1141, so many works print 1141) / 1162 | Du 2024, 24–32; the Song shi 365 (`cnh-450`) |
+| Qin Hui: born / back in the south / chief councillor again / died | c. 1090 / 1130 / 1138 – 1155 / 1155; his title taken in 1206, restored in 1208 | the Song shi 473; Hsu 2000 (`cnh-451`) |
+| the Treaty of Shaoxing agreed / completed / broken / renewed | 1141 / 1142 / 1161 / 1165 (some works print 1164); a first peace of the winter of 1138–39 failed | Hsu 2000, 269–72; Schneider 2011, 383 (`cnh-452`) |
+| the Battle of Caishi | late 1161; a small clash that later accounts enlarged | Qiu 2026 (`cnh-453`) |
+| the huizi issued by the state / small notes / permanent / 329 million strings | 1160 / 1163 / 1168 / early 1230s (1231 in Theobald, 1232 in the Song shi) | von Glahn 2025; the Song shi 181 (`cnh-454`) |
+| Quanzhou a prefecture seat / named / trade office / World Heritage | 700 CE / 711 CE / 1087 / 2021 | the city's government; ICOMOS 2020 (`cnh-455`) |
+| Guan ware: the northern kiln / the Hangzhou kilns | 1111 – 1118 by Ye Zhi's account, the site unproved / after 1127 | Li, Deng and Xu 2001; Rastelli 2021 (`cnh-456`) |
+| Jian ware fired | from the Tang to the Yuan, mostly under the Song | Tao et al. 2022 (`cnh-457`) |
+| the Mengliang lu's preface | mid-autumn of a jiaxu year: probably 1274, 1334 also suggested | Duan 2014, 18–19 (`cnh-458`) |
+| Zhu Xi: born / White Deer Grotto / commentaries settled / died | 18 October 1130 / from 1179 / by 1189 / 23 April 1200 (days printed by Wittenborn) | Wittenborn 1979, 10–12; Liu 2014, 279–80 (`cnh-459`) |
+| Neo-Confucianism: the ban / the temple / the examinations | c. 1196 – 1202 / 1241 / 1313 – 1905 | De Weerdt 2020; Dai 2012; Berthrong (`cnh-460`) |
+| the Battle of Tangdao | November 1161 (16 November by conversion of the Song shi 32) | Miller 2020, 122–23; the Song shi 370 (`cnh-461`) |
+| the fire lance first recorded / used by the Jurchen Jin / the oldest securely dated gun | 1132 (De'an) / 1233 / 1298 | Andrade 2022; the Jin shi 116 (`cnh-462`) |
+| the siege of Xiangyang / Fancheng fell / Xiangyang surrendered | 1268 – 1273 / January 1273 / March 1273 | Kaziev 2024, 324–26; Rhode 2020 (`cnh-463`) |
+| the Battle of Yamen | March 1279, off Yashan (often printed Yaishan); 19 March in the Song shi, 20 March in the Yuan shi | Wright 2015, 73–75 (`cnh-464`) |
+| the Western Xia founded / peace with the Song / conquered | 1038 / 1044 / 1227 | Shi 2021; Smith 2025 (`cnh-465`) |
+| the Tanguts join the Tang / Tuoba Sigong rewarded / the last dated writing | c. 630 CE / 883 CE / 1502 | Shi 2021, 13–16; Ma 2027 (`cnh-466`) |
+| Li Yuanhao: born / in power / emperor / murdered | 1003 / 1032 / 1038 / 1048 (his son or his brother-in-law: accounts differ) | Smith 2025; Theobald (`cnh-467`) |
+| the Tangut script / the Pearl in the Palm / the last dated use | 1036 (not 1037) / 1190 / 1502 | Arakawa 2023, 64; Dmitriev 2026 (`cnh-468`) |
+| the Tangut canon translated / its blocks carved | 1038 – 1090 / 1293 – 1302, at Hangzhou | Xie 2025; Hua 2016, 171–82 (`cnh-469`) |
+| the Battle of Haoshuichuan | spring 1041 (the second Chinese month: March, not February) | Tsang 1997, 225–33 (`cnh-470`) |
+| Khara-Khoto taken / the Yuan circuit seat / Kozlov's digs | 1226 / 1286 / 1908 – 1909 (Stein came in 1914); the Ming took it in 1372, or 1374 by another account | Kovalev and Erdenebaatar 2021, 48; Zorin and Sizova 2019 (`cnh-471`) |
+| the Mongol conquest of the Western Xia / the capital besieged | 1205 – 1227 / 1209 and 1227; the sources differ on whether Genghis Khan (d. August 1227) died before the surrender | Drobyshev 2021; Shi 2021 (`cnh-472`) |
+| the Jurchen Jin / Zhongdu / Kaifeng / Caizhou | 1115 – 1234 by the usual date, 1117 by one study / 1153 / 1214 / early 1234 | Schneider 2011; Qiu 2023 (`cnh-473`) |
+| the Jurchen renamed Manchu | 1635 | Sun 2017 (`cnh-474`) |
+| Wanyan Aguda: born / rebelled / reigned | 1068 / 1114 / 1115 – 1123 | Garcia 2012; the Jin shi 2 (`cnh-475`) |
+| the Battle of Hubudagang | late 1115 (30 December by conversion); one study holds that the armies never met | Garcia 2012, 235–39 (`cnh-476`) |
+| Da Qi founded / moved to Kaifeng / abolished | 1130 / 1132 / 1137 | Wang 2000; the Jin shi 77 (`cnh-477`) |
+| the meng'an mouke: sizes fixed / the count of 202 and 1,878 | 1114 / the 1180s | the Jin shi 44 (`cnh-478`) |
+| the Jurchen large script / the small script / the last monument | 1119 / 1138 / 1413 | West 2023; Zaytsev and West 2025 (`cnh-479`) |
+| Emperor Shizong of Jin: born / reigned / peace / the examination / the dress ban | 1123 / 1161 – 1189 / 1165 / 1173 / 1188 | Schneider 2011, 382–95 (`cnh-480`) |
+cnh-481: 1211; 1212; 1215
+cnh-482: 1233; 1234
+cnh-483: 1271; 1279; 1368
+cnh-484: 1189; 1190; 1218; 1230; 1243; 1244
+cnh-485: 1215; 1260; 1271; 1279; 1294
+cnh-486: 1236; 1265; 1276; 1295
+cnh-487: 1267; 1272; 1368
+cnh-488:
+cnh-489: 1260; 1299
+cnh-490: 1282; 1290
+cnh-491: 1285; 1311; 1313; 1320
+cnh-492: 1154; 1260; 1287; 1350
+cnh-493: 1231; 1280; 1291; 1293; 1316
+cnh-494: 1292; 1293
+cnh-495: 1298
+cnh-496: 1247; 1294; 1307; 1328
+cnh-497: 1235; 1269; 1270; 1280
+cnh-498: 100; 152; 400; 1330; 1615; 1616
+cnh-499: 1300; 1498
+cnh-500: 1351
 
 ## Ming to the early Republic (the sixth hundred)
 
@@ -1432,39 +1472,6 @@ cnh-297: 291; 301; 306
 cnh-298: 220; 589; 907
 cnh-299: 240; 249; 420
 cnh-300: 205; 262; 305
-cnh-401: 892; 936; 942
-cnh-403: 921; 954; 959
-cnh-407: 937; 961; 976; 978
-cnh-409: 882; 932; 953; 954
-cnh-413: 872; 907; 926; 916
-cnh-420: 1075; 1101; 1125; 1128; 1156
-cnh-422: 927; 960; 976; 961
-cnh-423: 928; 961; 984
-cnh-424: 1010; 1022; 1063; 1033
-cnh-428: 1007; 1045; 1072
-cnh-429: 1008; 1053; 1057
-cnh-430: 1021; 1058; 1069; 1076; 1086
-cnh-432: 1019; 1085; 1086
-cnh-434: 1047; 1102; 1126
-cnh-439: 1041; 1048; 1051
-cnh-441: 1037; 1057; 1080; 1086; 1101
-cnh-442: 1084; 1101; 1132; 1155
-cnh-444: 1023; 1072; 1090
-cnh-445: 1082; 1100; 1126; 1120; 1135
-cnh-448: 1107; 1127; 1162; 1187
-cnh-450: 1103; 1140; 1142
-cnh-451: 1091; 1130; 1138; 1155
-cnh-459: 1130; 1200
-cnh-467: 1003; 1032; 1048; 1038
-cnh-475: 1068; 1114; 1115; 1123
-cnh-480: 1123; 1161; 1189; 1173
-cnh-484: 1190; 1244
-cnh-485: 1215; 1260; 1294; 1271
-cnh-486: 1236; 1276; 1295
-cnh-491: 1285; 1311; 1320; 1313
-cnh-493: 1231; 1292; 1293; 1316; 1314
-cnh-496: 1247; 1305; 1307; 1328
-cnh-497: 1235; 1253; 1269; 1280
 cnh-504: 1328; 1344; 1368; 1398
 cnh-510: 1360; 1402; 1424
 cnh-514: 1371; 1405; 1433; 1435
@@ -1623,70 +1630,6 @@ cnh-197: 350; 221
 cnh-198: 344; 221; 209
 cnh-199: 221
 cnh-200: 246; 222; 217; 1975
-cnh-402: 951; 960; 954
-cnh-404: 907; 925
-cnh-405: 907; 978; 902
-cnh-406: 937; 975
-cnh-408: 265; 1127
-cnh-410: 951; 979
-cnh-411: 907; 916; 1125
-cnh-414: 947
-cnh-415: 920; 1191
-cnh-416: 979
-cnh-417: 1004; 1005; 1042
-cnh-418: 1056
-cnh-419: 1118; 1120
-cnh-421: 960; 1279; 1127
-cnh-425: 960; 1127; 1642
-cnh-426: 1043; 1045
-cnh-427: 973; 1905
-cnh-431: 1069; 1085; 1086
-cnh-433: 1066; 1067; 1084; 1086
-cnh-435: 1147
-cnh-436: 1023; 1105; 1107
-cnh-437: 206; 1078; 1079
-cnh-438: 1277; 1298
-cnh-440: 971; 983
-cnh-443: 1100; 1200; 1186; 1736
-cnh-446: 1126; 1127
-cnh-447: 1130
-cnh-449: 1138; 2011
-cnh-452: 1141; 1142; 1161
-cnh-453: 1161
-cnh-454: 1160; 1163
-cnh-455: 700; 711; 2021
-cnh-456: 1111; 1117; 1127; 1279
-cnh-457: 960; 1279
-cnh-458: 1274; 1300
-cnh-460: 1017; 1200; 1196; 1202; 1241
-cnh-461: 1161
-cnh-462: 1132; 1232; 1233
-cnh-463: 1268; 1273
-cnh-464: 1279
-cnh-465: 1038; 1227
-cnh-468: 1036; 1037; 1345
-cnh-469: 1038; 1090; 1293; 1302
-cnh-470: 1041
-cnh-471: 1226; 1366; 1908; 1914
-cnh-472: 1205; 1227; 1209; 1226
-cnh-473: 1115; 1117; 1234
-cnh-476: 1115
-cnh-477: 1130; 1137
-cnh-478: 1114; 1234
-cnh-479: 1119; 1138
-cnh-481: 1211
-cnh-482: 1233; 1234
-cnh-483: 1271; 1279; 1368
-cnh-487: 1267; 1271; 1368
-cnh-488: 1315; 1368
-cnh-489: 1260; 1368
-cnh-490: 1279; 1368
-cnh-492: 1260; 1287; 1350
-cnh-494: 1292; 1293
-cnh-495: 1298
-cnh-498: 1330; 1615
-cnh-499: 1300; 1498; 1872; 1880
-cnh-500: 1351; 1929
 cnh-501: 1351; 1368
 cnh-502: 1368; 1388; 1402
 cnh-503: 1368; 1644
@@ -2078,4 +2021,103 @@ cnh-325: 479; 483; 493; 502
 cnh-326: 502; 557
 cnh-327: 464; 502; 549
 cnh-328: 548; 549; 552
+cnh-401: 892; 936; 942
+cnh-402: 951; 954; 960
+cnh-403: 921; 954; 959
+cnh-404: 907; 925
+cnh-405: 902; 907; 978
+cnh-406: 937; 945; 951; 975; 976
+cnh-407: 937; 961; 975; 976; 978
+cnh-408: 589; 618; 1127
+cnh-409: 882; 932; 953; 954
+cnh-410: 951; 969; 979
+cnh-411: 907; 916; 918; 938; 1125
+cnh-412: 388
+cnh-413: 872; 907; 916; 926
+cnh-414: 947; 1368
+cnh-415: 920; 925; 1191
+cnh-416: 979; 986
+cnh-417: 1005; 1042
+cnh-418: 1056
+cnh-419: 1118; 1120; 1123
+cnh-420: 1075; 1101; 1125; 1128
+cnh-421: 960; 1127; 1279
+cnh-422: 927; 960; 963; 975; 976
+cnh-423: 928; 961; 979; 984
+cnh-424: 1010; 1022; 1033; 1044; 1063
+cnh-425: 960; 1127; 1214; 1642
+cnh-426: 1043; 1045
+cnh-427: 973; 1905
+cnh-428: 1007; 1045; 1072
+cnh-429: 1008; 1053; 1056; 1057
+cnh-430: 1021; 1058; 1069; 1076; 1086
+cnh-431: 1069; 1085; 1086; 1094
+cnh-432: 1019; 1084; 1086
+cnh-433: 403; 959; 1066; 1084
+cnh-434: 1047; 1102; 1104; 1126
+cnh-435: 1148
+cnh-436: 1005; 1024; 1107
+cnh-437: 206; 1077; 1078; 1079
+cnh-438: 1277; 1785; 2010
+cnh-439: 1041; 1048; 1193
+cnh-440: 971; 972; 983
+cnh-441: 1037; 1079; 1082; 1101
+cnh-442: 1084; 1101; 1127; 1155
+cnh-443: 1186; 1736
+cnh-444: 1000; 1023; 1067; 1072; 1085; 1090
+cnh-445: 1082; 1100; 1126; 1127; 1135
+cnh-446: 1126; 1127
+cnh-447: 1130
+cnh-448: 1107; 1127; 1141; 1162; 1187
+cnh-449: 1090; 2011
+cnh-450: 1103; 1140; 1142; 1162
+cnh-451: 1090; 1130; 1138; 1155
+cnh-452: 1141; 1142; 1161
+cnh-453: 1161
+cnh-454: 1160; 1163; 1168
+cnh-455: 711; 1087; 2021
+cnh-456: 1111; 1118; 1127
+cnh-458: 1274
+cnh-459: 1130; 1179; 1189; 1200
+cnh-460: 1196; 1202; 1241; 1313
+cnh-461: 1161
+cnh-462: 1132; 1233; 1298
+cnh-463: 1268; 1273; 1274
+cnh-464: 1279
+cnh-465: 1038; 1227
+cnh-466: 630; 883; 1038; 1227
+cnh-467: 1003; 1032; 1038; 1048
+cnh-468: 1036; 1190; 1502
+cnh-469: 1038; 1090; 1302
+cnh-470: 1041; 1044
+cnh-471: 1226; 1286; 1908; 1909
+cnh-472: 1205; 1209; 1227; 1234
+cnh-473: 1115; 1153; 1214; 1234
+cnh-474: 1115; 1635
+cnh-475: 1068; 1114; 1115; 1123
+cnh-476: 1115; 1116
+cnh-477: 1130; 1132; 1137
+cnh-478: 202; 300; 1114
+cnh-479: 1119; 1138; 1413
+cnh-480: 1123; 1161; 1165; 1173; 1189
+cnh-481: 1211; 1212; 1215
+cnh-482: 1233; 1234
+cnh-483: 1271; 1279; 1368
+cnh-484: 1189; 1190; 1218; 1230; 1243; 1244
+cnh-485: 1215; 1260; 1271; 1279; 1294
+cnh-486: 1236; 1265; 1276; 1295
+cnh-487: 1267; 1272; 1368
+cnh-488:
+cnh-489: 1260; 1299
+cnh-490: 1282; 1290
+cnh-491: 1285; 1311; 1313; 1320
+cnh-492: 1154; 1260; 1287; 1350
+cnh-493: 1231; 1280; 1291; 1293; 1316
+cnh-494: 1292; 1293
+cnh-495: 1298
+cnh-496: 1247; 1294; 1307; 1328
+cnh-497: 1235; 1269; 1270; 1280
+cnh-498: 100; 152; 400; 1330; 1615; 1616
+cnh-499: 1300; 1498
+cnh-500: 1351
 ```

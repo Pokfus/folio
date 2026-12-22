@@ -65461,11 +65461,11 @@
   },
   "us-484": {
    "answer": "invisible church",
-   "title": "Church invisible",
-   "url": "https://en.wikipedia.org/wiki/Church_invisible",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Invisible church"
+   "title": "Hush harbor",
+   "url": "https://en.wikipedia.org/wiki/Hush_harbor",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-485": {
    "answer": "Black church",
@@ -81491,11 +81491,12 @@
    "status": "ok"
   },
   "eg-503": {
-   "answer": "Arakamani",
-   "title": "Arakamani",
-   "url": "https://en.wikipedia.org/wiki/Arakamani",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Meroë",
+   "title": "Meroë",
+   "url": "https://en.wikipedia.org/wiki/Mero%C3%AB",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-504": {
    "answer": "Amanirenas",
@@ -81520,11 +81521,12 @@
    "from": "Late Period of ancient Egypt"
   },
   "eg-507": {
-   "answer": "Twenty-sixth Dynasty of Egypt",
+   "answer": "26th Dynasty of Egypt",
    "title": "Twenty-sixth Dynasty of Egypt",
    "url": "https://en.wikipedia.org/wiki/Twenty-sixth_Dynasty_of_Egypt",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-508": {
    "answer": "Psamtik I",
@@ -81555,11 +81557,12 @@
    "status": "ok"
   },
   "eg-512": {
-   "answer": "Hellenion",
-   "title": "Hellenion",
-   "url": "https://en.wikipedia.org/wiki/Hellenion",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Naucratis",
+   "title": "Naucratis",
+   "url": "https://en.wikipedia.org/wiki/Naucratis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-513": {
    "answer": "Rhodopis",
@@ -81583,18 +81586,20 @@
    "status": "ok"
   },
   "eg-516": {
-   "answer": "Erythraean Sea",
-   "title": "Erythraean Sea",
-   "url": "https://en.wikipedia.org/wiki/Erythraean_Sea",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "circumnavigation of Africa",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-517": {
-   "answer": "Ashur-uballit II",
-   "title": "Ashur-uballit II",
-   "url": "https://en.wikipedia.org/wiki/Ashur-uballit_II",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "fall of Assyria",
+   "title": "Medo-Babylonian conquest of the Assyrian Empire",
+   "url": "https://en.wikipedia.org/wiki/Medo-Babylonian_conquest_of_the_Assyrian_Empire",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-518": {
    "answer": "Battle of Carchemish",
@@ -81611,11 +81616,12 @@
    "status": "ok"
   },
   "eg-520": {
-   "answer": "Potasimto",
-   "title": "Potasimto",
-   "url": "https://en.wikipedia.org/wiki/Potasimto",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Abu Simbel graffiti",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-521": {
    "answer": "Apries",
@@ -81653,12 +81659,12 @@
    ]
   },
   "eg-525": {
-   "answer": "Pefnefdineit",
+   "answer": "donation stela",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": []
+   "manual": true
   },
   "eg-526": {
    "answer": "Petition of Peteese",
@@ -81711,11 +81717,12 @@
    "status": "ok"
   },
   "eg-532": {
-   "answer": "Psamtik III",
-   "title": "Psamtik III",
-   "url": "https://en.wikipedia.org/wiki/Psamtik_III",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Cambyses II",
+   "title": "Cambyses II",
+   "url": "https://en.wikipedia.org/wiki/Cambyses_II",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-533": {
    "answer": "27th Dynasty of Egypt",
@@ -81726,32 +81733,28 @@
    "from": "27th Dynasty of Egypt"
   },
   "eg-534": {
-   "answer": "Aryandes",
-   "title": "Aryandes",
-   "url": "https://en.wikipedia.org/wiki/Aryandes",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "satrap",
+   "title": "Satrap",
+   "url": "https://en.wikipedia.org/wiki/Satrap",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-535": {
-   "answer": "Statue of Darius",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Egyptian statue of Darius the Great",
-    "Darius the Great",
-    "Palace of Darius in Susa",
-    "Cleopatra",
-    "Twenty-seventh Dynasty of Egypt"
-   ]
+   "answer": "Darius I",
+   "title": "Darius the Great",
+   "url": "https://en.wikipedia.org/wiki/Darius_the_Great",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-536": {
-   "answer": "Demotic Chronicle",
-   "title": "Demotic Chronicle",
-   "url": "https://en.wikipedia.org/wiki/Demotic_Chronicle",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian law",
+   "title": "Law of ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Law_of_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-537": {
    "answer": "Temple of Hibis",
@@ -81775,11 +81778,12 @@
    "status": "ok"
   },
   "eg-540": {
-   "answer": "Sesostris",
-   "title": "Sesostris",
-   "url": "https://en.wikipedia.org/wiki/Sesostris",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Herodotus",
+   "title": "Herodotus",
+   "url": "https://en.wikipedia.org/wiki/Herodotus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-541": {
    "answer": "Rhampsinit",
@@ -81804,12 +81808,12 @@
    "status": "ok"
   },
   "eg-544": {
-   "answer": "Twenty-ninth Dynasty",
+   "answer": "29th Dynasty of Egypt",
    "title": "Twenty-ninth Dynasty of Egypt",
    "url": "https://en.wikipedia.org/wiki/Twenty-ninth_Dynasty_of_Egypt",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Twenty-ninth Dynasty"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-545": {
    "answer": "Amyrtaeus",
@@ -81819,12 +81823,12 @@
    "status": "ok"
   },
   "eg-546": {
-   "answer": "Thirtieth Dynasty",
+   "answer": "30th Dynasty of Egypt",
    "title": "Thirtieth Dynasty of Egypt",
    "url": "https://en.wikipedia.org/wiki/Thirtieth_Dynasty_of_Egypt",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Thirtieth Dynasty"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-547": {
    "answer": "Nectanebo I",
@@ -81856,11 +81860,12 @@
    "status": "ok"
   },
   "eg-551": {
-   "answer": "Thirty-first Dynasty of Egypt",
+   "answer": "31st Dynasty of Egypt",
    "title": "Thirty-first Dynasty of Egypt",
    "url": "https://en.wikipedia.org/wiki/Thirty-first_Dynasty_of_Egypt",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-552": {
    "answer": "Mentor of Rhodes",
@@ -81926,41 +81931,44 @@
    "status": "ok"
   },
   "eg-561": {
-   "answer": "Ptolemais Hermiou",
-   "title": "Ptolemais Hermiou",
-   "url": "https://en.wikipedia.org/wiki/Ptolemais_Hermiou",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Ptolemaic Egypt",
+   "title": "Ptolemaic Kingdom",
+   "url": "https://en.wikipedia.org/wiki/Ptolemaic_Kingdom",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-562": {
-   "answer": "Cleomenes of Naucratis",
-   "title": "Cleomenes of Naucratis",
-   "url": "https://en.wikipedia.org/wiki/Cleomenes_of_Naucratis",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Alexander the Great",
+   "title": "Alexander the Great",
+   "url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-563": {
-   "answer": "Siwa Oasis",
+   "answer": "oracle of Ammon",
    "title": "Siwa Oasis",
    "url": "https://en.wikipedia.org/wiki/Siwa_Oasis",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-564": {
-   "answer": "Rhakotis",
-   "title": "Rhacotis",
-   "url": "https://en.wikipedia.org/wiki/Rhacotis",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Rhakotis"
+   "answer": "founding of Alexandria",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-565": {
-   "answer": "Alexander IV",
-   "title": "Alexander IV of Macedon",
-   "url": "https://en.wikipedia.org/wiki/Alexander_IV_of_Macedon",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Alexander IV"
+   "answer": "Ptolemy I Soter",
+   "title": "Ptolemy I Soter",
+   "url": "https://en.wikipedia.org/wiki/Ptolemy_I_Soter",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-566": {
    "answer": "Tomb of Alexander the Great",
@@ -81970,11 +81978,12 @@
    "status": "ok"
   },
   "eg-567": {
-   "answer": "Ptolemaic cult of Alexander the Great",
-   "title": "Ptolemaic cult of Alexander the Great",
-   "url": "https://en.wikipedia.org/wiki/Ptolemaic_cult_of_Alexander_the_Great",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Hellenistic kingship",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-568": {
    "answer": "High Priest of Ptah",
@@ -81998,11 +82007,12 @@
    "status": "ok"
   },
   "eg-581": {
-   "answer": "Kerkeosiris",
-   "title": "Kerkeosiris",
-   "url": "https://en.wikipedia.org/wiki/Kerkeosiris",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "cleruchy",
+   "title": "Cleruchy",
+   "url": "https://en.wikipedia.org/wiki/Cleruchy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-582": {
    "answer": "Ptolemy II Philadelphus",
@@ -82012,18 +82022,20 @@
    "status": "ok"
   },
   "eg-583": {
-   "answer": "Great Mendes Stela",
-   "title": "Great Mendes Stela",
-   "url": "https://en.wikipedia.org/wiki/Great_Mendes_Stela",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Arsinoe II",
+   "title": "Arsinoe II",
+   "url": "https://en.wikipedia.org/wiki/Arsinoe_II",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-584": {
-   "answer": "Battle of Panium",
-   "title": "Battle of Panium",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_Panium",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Syrian Wars",
+   "title": "Syrian Wars",
+   "url": "https://en.wikipedia.org/wiki/Syrian_Wars",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-585": {
    "answer": "Ptolemy III Euergetes",
@@ -82041,11 +82053,12 @@
    "from": "Canopus Decree"
   },
   "eg-587": {
-   "answer": "Ptolemy IV Philopator",
-   "title": "Ptolemy IV Philopator",
-   "url": "https://en.wikipedia.org/wiki/Ptolemy_IV_Philopator",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Battle of Raphia",
+   "title": "Battle of Raphia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Raphia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-588": {
    "answer": "Great Theban Revolt",
@@ -82062,11 +82075,12 @@
    "status": "ok"
   },
   "eg-590": {
-   "answer": "Ptolemy V Epiphanes",
-   "title": "Ptolemy V Epiphanes",
-   "url": "https://en.wikipedia.org/wiki/Ptolemy_V_Epiphanes",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Rosetta Stone",
+   "title": "Rosetta Stone",
+   "url": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-591": {
    "answer": "Raphia Decree",
@@ -82141,26 +82155,28 @@
    "status": "ok"
   },
   "eg-571": {
-   "answer": "Lake Mareotis",
-   "title": "Lake Mariout",
-   "url": "https://en.wikipedia.org/wiki/Lake_Mariout",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Lake Mareotis"
+   "answer": "Alexandria",
+   "title": "Alexandria",
+   "url": "https://en.wikipedia.org/wiki/Alexandria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-572": {
-   "answer": "Aristophanes of Byzantium",
-   "title": "Aristophanes of Byzantium",
-   "url": "https://en.wikipedia.org/wiki/Aristophanes_of_Byzantium",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Library of Alexandria",
+   "title": "Library of Alexandria",
+   "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-573": {
-   "answer": "Sostratus of Cnidus",
-   "title": "Sostratus of Cnidus",
-   "url": "https://en.wikipedia.org/wiki/Sostratus_of_Cnidus",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Lighthouse of Alexandria",
+   "title": "Lighthouse of Alexandria",
+   "url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-574": {
    "answer": "Agathocles of Egypt",
@@ -82198,12 +82214,12 @@
    "status": "ok"
   },
   "eg-579": {
-   "answer": "Arsinoite nome",
-   "title": "Faiyum",
-   "url": "https://en.wikipedia.org/wiki/Faiyum",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Arsinoite nome"
+   "answer": "Crocodilopolis",
+   "title": "Crocodilopolis",
+   "url": "https://en.wikipedia.org/wiki/Crocodilopolis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-580": {
    "answer": "Zenon Archive",

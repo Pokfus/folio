@@ -208,6 +208,16 @@ Intermediate Period, `eg-448` the royal tombs of Tanis, `eg-476` Nubia, `eg-483`
 Battle of Eltekeh. Pentawere (`eg-432`) and Taharqa (`eg-498`) took the house spelling. The Book of the Dead belongs
 to `eg-764`, whose line names it, so `eg-465` stays the Greenfield Papyrus.
 
+**Put back to the line's plain term in December 2026** (`docs/full-audits/eg-501-600.md`), so the notes below
+describe where these cards first went, not where they are: `eg-503` Meroë, `eg-507` 26th Dynasty, `eg-512` Naucratis,
+`eg-516` the circumnavigation of Africa, `eg-517` the fall of Assyria, `eg-520` the Abu Simbel graffiti, `eg-525` the
+donation stela, `eg-532` Cambyses II, `eg-534` satrap, `eg-535` Darius I, `eg-536` ancient Egyptian law, `eg-540`
+Herodotus, `eg-544` 29th Dynasty, `eg-546` 30th Dynasty, `eg-551` 31st Dynasty, `eg-561` Ptolemaic Egypt, `eg-562`
+Alexander the Great, `eg-563` the oracle of Ammon, `eg-564` the founding of Alexandria, `eg-565` Ptolemy I Soter,
+`eg-567` Hellenistic kingship, `eg-571` Alexandria, `eg-572` Library of Alexandria, `eg-573` Lighthouse of
+Alexandria, `eg-579` Crocodilopolis, `eg-581` cleruchy, `eg-583` Arsinoe II, `eg-584` the Syrian Wars, `eg-587` the
+Battle of Raphia and `eg-590` the Rosetta Stone.
+
 **`eg-401`–`eg-500` (written together, in ten parallel batches) retitled 64 lines** (eight more changed
 only an article, a capital or a dynasty written as a numeral), and the list below shows the term each
 card answers. The same kinds again:
@@ -1204,58 +1214,58 @@ safe.
     eg-500  Esarhaddon
     eg-501  Sack of Thebes
     eg-502  Tantamani
-    eg-503  Arakamani
+    eg-503  Meroë
     eg-504  Amanirenas
     eg-505  Meroitic script
 
 ### The Late Period — `eg-late-period`
 
     eg-506  Late Period of ancient Egypt
-    eg-507  Twenty-sixth Dynasty of Egypt
+    eg-507  26th Dynasty of Egypt
     eg-508  Psamtik I
     eg-509  Necho I
     eg-510  Sais
     eg-511  Tahpanhes
-    eg-512  Hellenion
+    eg-512  Naucratis
     eg-513  Rhodopis
     eg-514  Necho II
     eg-515  Canal of the Pharaohs
-    eg-516  Erythraean Sea
-    eg-517  Ashur-uballit II
+    eg-516  circumnavigation of Africa
+    eg-517  fall of Assyria
     eg-518  Battle of Carchemish
     eg-519  Psamtik II
-    eg-520  Potasimto
+    eg-520  Abu Simbel graffiti
     eg-521  Apries
     eg-522  Amasis II
     eg-523  Neith
     eg-524  Tomb of Ibi
-    eg-525  Pefnefdineit
+    eg-525  donation stela
     eg-526  Petition of Peteese
     eg-527  Demotic
     eg-528  Buchis
     eg-529  Tuna el-Gebel
     eg-530  Animal mummy
     eg-531  Battle of Pelusium
-    eg-532  Psamtik III
+    eg-532  Cambyses II
     eg-533  27th Dynasty of Egypt
-    eg-534  Aryandes
-    eg-535  Statue of Darius
-    eg-536  Demotic Chronicle
+    eg-534  satrap
+    eg-535  Darius I
+    eg-536  ancient Egyptian law
     eg-537  Temple of Hibis
     eg-538  Udjahorresnet
     eg-539  Inaros II
-    eg-540  Sesostris
+    eg-540  Herodotus
     eg-541  Rhampsinit
     eg-542  Elephantine papyri
     eg-543  Mibtahiah
-    eg-544  Twenty-ninth Dynasty
+    eg-544  29th Dynasty of Egypt
     eg-545  Amyrtaeus
-    eg-546  Thirtieth Dynasty
+    eg-546  30th Dynasty of Egypt
     eg-547  Nectanebo I
     eg-548  Behbeit el-Hagar
     eg-549  Nectanebo II
     eg-550  Alexander Romance
-    eg-551  Thirty-first Dynasty of Egypt
+    eg-551  31st Dynasty of Egypt
     eg-552  Mentor of Rhodes
     eg-553  Harpocrates
     eg-554  Boston Green Head
@@ -1270,36 +1280,36 @@ safe.
 
 ### Ptolemaic Egypt — `eg-ptolemaic`
 
-    eg-561  Ptolemais Hermiou
-    eg-562  Cleomenes of Naucratis
-    eg-563  Siwa Oasis
-    eg-564  Rhakotis
-    eg-565  Alexander IV
+    eg-561  Ptolemaic Egypt
+    eg-562  Alexander the Great
+    eg-563  oracle of Ammon
+    eg-564  founding of Alexandria
+    eg-565  Ptolemy I Soter
     eg-566  Tomb of Alexander the Great
-    eg-567  Ptolemaic cult of Alexander the Great
+    eg-567  Hellenistic kingship
     eg-568  High Priest of Ptah
     eg-569  Serapis
     eg-570  Serapeum of Alexandria
-    eg-571  Lake Mareotis
-    eg-572  Aristophanes of Byzantium
-    eg-573  Sostratus of Cnidus
+    eg-571  Alexandria
+    eg-572  Library of Alexandria
+    eg-573  Lighthouse of Alexandria
     eg-574  Agathocles of Egypt
     eg-575  Machimoi
     eg-576  Menches
     eg-577  Papyrus Revenue Laws
     eg-578  Ptolemaic coinage
-    eg-579  Arsinoite nome
+    eg-579  Crocodilopolis
     eg-580  Zenon Archive
-    eg-581  Kerkeosiris
+    eg-581  cleruchy
     eg-582  Ptolemy II Philadelphus
-    eg-583  Great Mendes Stela
-    eg-584  Battle of Panium
+    eg-583  Arsinoe II
+    eg-584  Syrian Wars
     eg-585  Ptolemy III Euergetes
     eg-586  Canopus Decree
-    eg-587  Ptolemy IV Philopator
+    eg-587  Battle of Raphia
     eg-588  Great Theban Revolt
     eg-589  Horwennefer
-    eg-590  Ptolemy V Epiphanes
+    eg-590  Rosetta Stone
     eg-591  Raphia Decree
     eg-592  Mammisi
     eg-593  Temple of Edfu
