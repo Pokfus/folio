@@ -261,10 +261,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Carthaginian navy: off Corsica (Alalia) / the First Punic War / the fleet limited | c. 535 BCE / 264 – 241 BCE / 201 BCE; the war harbour's date is disputed | `rm-184` |
 | the Roman–Carthaginian treaties: the first / Diodorus's and Livy's / renewals | 509 BCE (Varro's reckoning of Polybius's "first consuls") / 348 BCE / 306 BCE and 279 BCE (Livy) | `rm-185` |
 | the First Punic War | 264 – 241 BCE | `rm-186`, `wh-345` |
-| the Mamertines: Agathocles died / Rhegium retaken / the consul crosses | 289 BCE / 271 or 270 BCE (the marginal date in Shuckburgh; Smith) / 264 BCE; the Longanus 268 BCE (Frank) or 265 BCE (Giannelli; Livius.org) | `rm-187`, `rm-189` |
-| Messana: the Samians / Anaxilas died / the consul crosses | c. 493 BCE (not before) / 476 BCE / 264 BCE (`gr-237` says about 490 BCE for the rename, inside this window) | `rm-188` |
+| the Mamertines: Agathocles died / Messana seized / Rhegium retaken / the Longanus / the consul crosses | 289 BCE / about 288 to 282 BCE, nowhere dated / 271 or 270 BCE (the marginal date in Shuckburgh; Smith) / 269 to 264 BCE (the Loeb note on Diodorus 22.13) / 264 BCE | `rm-187`, `rm-189` |
+| Messana: the Samians / Anaxilas died / razed by Himilco / the consul crosses | c. 493 BCE (not before) / 476 BCE / 396 BCE (Diodorus 14.56–58) / 264 BCE (`gr-237` says about 490 BCE for the rename, inside this window) | `rm-188` |
 | Hiero II: reigned / peace with Rome | c. 269 – 215 BCE (Polybius's 54 years counted back from 215; the kingship 270 – 264 by other scholars) / 263 BCE | `rm-189` |
-| the siege of Agrigentum | 262 BCE | `rm-190` |
+| the siege of Agrigentum | begun about June 262 BCE; about 7 months, so the fall near the turn of 262 / 261 BCE | `rm-190`, `rm-186` |
 | the first Roman fleet: decided / the squadron lost at Lipara | 261 BCE / 260 BCE (the usual chronology, Livius.org) | `rm-191` |
 | the corvus: first used / last named | 260 BCE (Mylae) / 256 BCE (Ecnomus), both in Polybius's narrative | `rm-192` |
 | the Battle of Mylae / Cape Ecnomus | 260 BCE / 256 BCE | `rm-193`, `rm-194` |
@@ -995,7 +995,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Pyrrhus: at Ipsus / king of Epirus again / Heraclea / Asculum / in Sicily | 301 BCE / 297 BCE / 280 BCE / 279 BCE / 278 – 276 BCE | `rm-164` |
 | Pyrrhus: king of Epirus / part of Macedonia / Macedonia again | 306 – 302 and 297 – 272 BCE / 288 – c. 285 BCE / 273 BCE | `rm-164` |
 | Carthage in Sicily: Dorieus / Himera / treaty / Timoleon / Agathocles / Pyrrhus | c. 510 / 480 / 405 / 345–339 / 311–306 / 278 BCE (Livius) | `rm-182` |
-| First Punic War: Hiero's peace / Acragas / Mylae / Ecnomus / Regulus taken / Drepana | 263 / 261 / 260 / 256 / 255 / 249 BCE (Livius) | `rm-186` |
+| First Punic War: Hiero's peace / Acragas / Mylae / Ecnomus / Regulus taken / Drepana | 263 / 262 – 261 / 260 / 256 / 255 / 249 BCE (Livius) | `rm-186` |
 | Second Punic War: Alps / Trasimene / Cannae / march on Rome / Metaurus / Spain won / Africa invaded / Zama | 218 / 217 / 216 / 211 / 207 / 206 / 204 / 202 BCE (Dickinson College Commentaries) | `rm-209` |
 | war elephants at the Metaurus | 207 BCE (Hallward, "the crisis of 207") | `rm-212` |
 | Scipio Africanus: born / New Carthage / Ilipa / Africa / Zama / died | c. 235 / 209 / 207 or 206 / 204 / 202 / c. 183 BCE (Liddell Hart, Hallward) | `rm-224` |
@@ -1189,7 +1189,7 @@ rm-183: 335; 196
 rm-184: 264; 241; 201; 500
 rm-185: 509; 348; 306; 279
 rm-186: 264; 241
-rm-187: 289; 268; 265; 264
+rm-187: 289; 269; 264
 rm-188: 476; 264
 rm-189: 269; 215; 263
 rm-190: 262
