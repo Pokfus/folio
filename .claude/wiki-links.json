@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T01:31Z",
+ "generated": "2026-12-22T03:07Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10527,
+  "ok": 10537,
   "redirect-broader": 971,
-  "redirect-variant": 564,
+  "redirect-variant": 563,
   "section-redirect": 207,
-  "none": 1207,
+  "none": 1198,
   "disambig-resolved": 112,
   "disambiguation": 130,
   "list-page": 5,
@@ -5924,17 +5924,11 @@
   },
   "rm-078": {
    "answer": "expulsion of the kings",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Expulsions and exoduses of Jews",
-    "Alhambra Decree",
-    "Hero of Rome",
-    "Overthrow of the Roman monarchy",
-    "History of Rome (Livy)"
-   ]
+   "title": "Overthrow of the Roman monarchy",
+   "url": "https://en.wikipedia.org/wiki/Overthrow_of_the_Roman_monarchy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-079": {
    "answer": "Lucius Junius Brutus",
@@ -12772,17 +12766,11 @@
   },
   "rm-122": {
    "answer": "stipendium",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Pay (Roman army)",
-    "Taxation in ancient Rome",
-    "Bernhard Cella",
-    "Johann Heinrich Wilhelm Tischbein",
-    "Tributum soli"
-   ]
+   "title": "Pay (Roman army)",
+   "url": "https://en.wikipedia.org/wiki/Pay_(Roman_army)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-123": {
    "answer": "battle of the Allia",
@@ -12829,31 +12817,19 @@
   },
   "rm-128": {
    "answer": "Licinio-Sextian laws",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Licinio-Sextian rogations",
-    "List of Roman laws",
-    "Marcus Furius Camillus",
-    "Roman consul",
-    "Plautia gens"
-   ]
+   "title": "Licinio-Sextian rogations",
+   "url": "https://en.wikipedia.org/wiki/Licinio-Sextian_rogations",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-129": {
    "answer": "Lex Genucia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Roman Republic",
-    "Patrician (ancient Rome)",
-    "Genucia gens",
-    "List of Roman laws",
-    "Licinio-Sextian rogations"
-   ]
+   "title": "Leges Genuciae",
+   "url": "https://en.wikipedia.org/wiki/Leges_Genuciae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-130": {
    "answer": "nobiles",
@@ -12887,17 +12863,11 @@
   },
   "rm-134": {
    "answer": "Lex Poetelia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Lex Poetelia Papiria",
-    "Poetelia gens",
-    "Index of ancient Rome–related articles",
-    "Sexuality in ancient Rome",
-    "Slavery in ancient Rome"
-   ]
+   "title": "Lex Poetelia Papiria",
+   "url": "https://en.wikipedia.org/wiki/Lex_Poetelia_Papiria",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-135": {
    "answer": "Lex Hortensia",
@@ -13462,11 +13432,11 @@
   },
   "rm-202": {
    "answer": "provincia",
-   "title": "Province",
-   "url": "https://en.wikipedia.org/wiki/Province",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Provincia"
+   "title": "Roman province",
+   "url": "https://en.wikipedia.org/wiki/Roman_province",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-203": {
    "answer": "Mercenary War",
@@ -13491,17 +13461,11 @@
   },
   "rm-205": {
    "answer": "Barcid conquest of Spain",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Barcid conquest of Hispania",
-    "Barcids",
-    "Hannibal",
-    "Iberian Peninsula",
-    "Hamilcar Barca"
-   ]
+   "title": "Barcid conquest of Hispania",
+   "url": "https://en.wikipedia.org/wiki/Barcid_conquest_of_Hispania",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-206": {
    "answer": "New Carthage",
@@ -13666,17 +13630,11 @@
   },
   "rm-225": {
    "answer": "capture of New Carthage",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Capture of Carthage (439)",
-    "Battle of New Carthage",
-    "Roman Carthage",
-    "Treaties between Rome and Carthage",
-    "Siege of Carthage (Third Punic War)"
-   ]
+   "title": "Battle of New Carthage",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_New_Carthage",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-226": {
    "answer": "Battle of Ilipa",
@@ -13866,17 +13824,11 @@
   },
   "rm-246": {
    "answer": "Battle of Thermopylae, 191 BCE",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Fall of the Western Roman Empire",
-    "Battle of Magnesia",
-    "Sarissa",
-    "Greece in the Hellenistic period",
-    "191 BC"
-   ]
+   "title": "Battle of Thermopylae (191 BC)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae_(191_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-247": {
    "answer": "Battle of Magnesia",
@@ -13998,17 +13950,11 @@
   },
   "rm-260": {
    "answer": "revolt of Aristonicus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "War of Aristonicus",
-    "Ancient Rome",
-    "Eumenes III",
-    "Third Servile War",
-    "Siege of Jerusalem (70 CE)"
-   ]
+   "title": "War of Aristonicus",
+   "url": "https://en.wikipedia.org/wiki/War_of_Aristonicus",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-261": {
    "answer": "Roman conquest of Spain",
@@ -67706,18 +67652,19 @@
   },
   "eg-225": {
    "answer": "Tell el-Maskhuta",
-   "title": "Pithom",
-   "url": "https://en.wikipedia.org/wiki/Pithom",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Tell el-Maskhuta"
+   "title": "Tell el-Maschuta",
+   "url": "https://en.wikipedia.org/wiki/Tell_el-Maschuta",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-226": {
-   "answer": "Khyan",
-   "title": "Khyan",
-   "url": "https://en.wikipedia.org/wiki/Khyan",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Hyksos",
+   "title": "Hyksos",
+   "url": "https://en.wikipedia.org/wiki/Hyksos",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-227": {
    "answer": "Against Apion",
@@ -67827,19 +67774,20 @@
    "status": "ok"
   },
   "eg-232": {
-   "answer": "Egyptian chariot",
+   "answer": "chariot",
    "title": "Chariotry in ancient Egypt",
    "url": "https://en.wikipedia.org/wiki/Chariotry_in_ancient_Egypt",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Egyptian chariot"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-233": {
-   "answer": "recurve bow",
-   "title": "Recurve bow",
-   "url": "https://en.wikipedia.org/wiki/Recurve_bow",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "composite bow",
+   "title": "Composite bow",
+   "url": "https://en.wikipedia.org/wiki/Composite_bow",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-234": {
    "answer": "khopesh",
@@ -67961,11 +67909,12 @@
    "status": "ok"
   },
   "eg-251": {
-   "answer": "Ahhotep I",
-   "title": "Ahhotep I",
-   "url": "https://en.wikipedia.org/wiki/Ahhotep_I",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "New Kingdom",
+   "title": "New Kingdom of Egypt",
+   "url": "https://en.wikipedia.org/wiki/New_Kingdom_of_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-252": {
    "answer": "Eighteenth Dynasty of Egypt",
@@ -68010,11 +67959,12 @@
    "status": "ok"
   },
   "eg-258": {
-   "answer": "Speos Artemidos",
-   "title": "Speos Artemidos",
-   "url": "https://en.wikipedia.org/wiki/Speos_Artemidos",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Hatshepsut",
+   "title": "Hatshepsut",
+   "url": "https://en.wikipedia.org/wiki/Hatshepsut",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-259": {
    "answer": "Chapelle Rouge",
@@ -68066,11 +68016,12 @@
    ]
   },
   "eg-265": {
-   "answer": "Festival Hall of Thutmose III",
-   "title": "Festival Hall of Thutmose III",
-   "url": "https://en.wikipedia.org/wiki/Festival_Hall_of_Thutmose_III",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Thutmose III",
+   "title": "Thutmose III",
+   "url": "https://en.wikipedia.org/wiki/Thutmose_III",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-266": {
    "answer": "Battle of Megiddo",
@@ -68087,11 +68038,12 @@
    "status": "ok"
   },
   "eg-268": {
-   "answer": "Retjenu",
-   "title": "Retjenu",
-   "url": "https://en.wikipedia.org/wiki/Retjenu",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Canaan",
+   "title": "Canaan",
+   "url": "https://en.wikipedia.org/wiki/Canaan",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-269": {
    "answer": "Djehuty",
@@ -68172,39 +68124,44 @@
    "status": "ok"
   },
   "eg-280": {
-   "answer": "Kadashman-Enlil I",
-   "title": "Kadashman-Enlil I",
-   "url": "https://en.wikipedia.org/wiki/Kadashman-Enlil_I",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Babylonia",
+   "title": "Babylonia",
+   "url": "https://en.wikipedia.org/wiki/Babylonia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-281": {
-   "answer": "Rib-Hadda",
-   "title": "Rib-Hadda",
-   "url": "https://en.wikipedia.org/wiki/Rib-Hadda",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Amarna letters",
+   "title": "Amarna letters",
+   "url": "https://en.wikipedia.org/wiki/Amarna_letters",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-282": {
-   "answer": "Tushratta",
-   "title": "Tushratta",
-   "url": "https://en.wikipedia.org/wiki/Tushratta",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Mitanni",
+   "title": "Mitanni",
+   "url": "https://en.wikipedia.org/wiki/Mitanni",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-283": {
-   "answer": "Suppiluliuma I",
-   "title": "Šuppiluliuma I",
-   "url": "https://en.wikipedia.org/wiki/%C5%A0uppiluliuma_I",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Hittites",
+   "title": "Hittites",
+   "url": "https://en.wikipedia.org/wiki/Hittites",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-284": {
-   "answer": "Menkheperraseneb I",
-   "title": "Menkheperraseneb I",
-   "url": "https://en.wikipedia.org/wiki/Menkheperraseneb_I",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Keftiu",
+   "title": "Keftiu",
+   "url": "https://en.wikipedia.org/wiki/Keftiu",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-285": {
    "answer": "Burna-Buriash II",
@@ -68278,17 +68235,11 @@
   },
   "eg-294": {
    "answer": "Tomb of Kheruef",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "List of Theban tombs",
-    "TT192",
-    "Akhenaten",
-    "Amenhotep III",
-    "TT407"
-   ]
+   "title": "TT192",
+   "url": "https://en.wikipedia.org/wiki/TT192",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-295": {
    "answer": "commemorative scarabs of Amenhotep III",
@@ -68298,11 +68249,12 @@
    "status": "ok"
   },
   "eg-296": {
-   "answer": "KV55",
-   "title": "KV55",
-   "url": "https://en.wikipedia.org/wiki/KV55",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Akhenaten",
+   "title": "Akhenaten",
+   "url": "https://en.wikipedia.org/wiki/Akhenaten",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-297": {
    "answer": "Tomb of Ramose",
@@ -68340,11 +68292,12 @@
    "status": "ok"
   },
   "eg-211": {
-   "answer": "Henenu",
-   "title": "Henenu (high steward)",
-   "url": "https://en.wikipedia.org/wiki/Henenu_(high_steward)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Punt",
+   "title": "Land of Punt",
+   "url": "https://en.wikipedia.org/wiki/Land_of_Punt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-212": {
    "answer": "Serabit el-Khadim",
@@ -68354,11 +68307,12 @@
    "status": "ok"
   },
   "eg-213": {
-   "answer": "Wah-Sut",
-   "title": "Wah-Sut",
-   "url": "https://en.wikipedia.org/wiki/Wah-Sut",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Abydos",
+   "title": "Abydos, Egypt",
+   "url": "https://en.wikipedia.org/wiki/Abydos,_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-214": {
    "answer": "Heliopolis",
