@@ -151,32 +151,33 @@ Filled batch by batch, from the source each row names.
 | Pre-Pottery Neolithic: PPNA / PPNB / PPNC | c. 11,700 – 10,500 / c. 10,500 – 8,250 years ago / c. 7100 – 6400 BCE | Shipton 2026; Bocquentin 2020 (`wh-122`) |
 | Göbekli Tepe: in use / round buildings begun / fullest settlement | c. 9600 – 8000 / c. 9600 – 8700 / c. 8700 – 8200 BCE (the round buildings stayed in use for centuries) | Dietrich and Wagner; Clare 2026 (`wh-123`) |
 | Jericho: first use / stone tower / first city walls / Bronze Age city destroyed / walled again | from c. 10,500 BCE / c. 11,000 – 10,300 years ago (sources disagree) / c. 3000 BCE / c. 1550 BCE / by the 9th century BCE | Sapienza expedition; Liran and Barkai 2011; Wang 2023; Nigro 2023 (`wh-124`) |
-| Çatalhöyük East Mound | c. 7100 – 5950 BCE | Schotsmans 2022; Yaka 2021 (`wh-125`) |
+| Çatalhöyük East Mound: whole / Early / Middle / Late / Final | c. 7100 – 5950 / 7100 – 6700 / 6700 – 6500 / 6500 – 6300 / 6300 – 5950 BCE; peak population 3,500 – 8,000 or only 600 – 800 (disputed) | Schotsmans 2022; Yaka 2021; Yüncü et al. 2025; Kuijt and Marciniak 2024 (`wh-125`) |
 | 'Ain Ghazal: MPPNB / PPNC decline | c. 10,200 – 9,500 / c. 8,900 – 8,600 BP | Zielhofer et al. 2012 (`wh-126`) |
 | sedentism: Kharaneh IV / the Natufians / house mice in the Levant / north-east China | c. 20,000 / from c. 15,000 / c. 14,500 / c. 7,900 BP | `wh-127` |
 | pottery: oldest (South China, contested) / Sahara / European foragers / potter's wheel, Levant / Mesopotamia | c. 20,000 – 17,000 years ago / c. 11,000 – 10,000 years ago / from c. 5900 BCE / mid-5th / 4th millennium BCE | `wh-128`; wheel: Baldi 2021, Baldi and Roux 2016 |
 | rice domestication, Lower Yangtze | c. 10,000 – 4400 BP (minority view: cultivated c. 13,000, domesticated c. 11,000 BP) | Wang et al. 2022; Zhang et al. 2024 (`wh-129`) |
 | millet domestication, northern China | c. 8300 – 4300 BCE (Cishan pits disputed) | Stevens et al. 2024 (`wh-130`) |
-| Neolithic Europe: farming spreads / decline | c. 6600 – 4000 BCE / c. 3000 BCE | `wh-141` |
+| Neolithic Europe: era / farming spreads / south-east Italy / southern France / decline | c. 6500 – 2000 / c. 6600 – 4000 / c. 6000 / c. 5800 – 5600 / c. 3000 BCE | `wh-141`; Furholt 2021; Manen et al. 2019 |
 | Skara Brae houses | c. 2900 – 2500 BCE | Historic Environment Scotland (`wh-142`) |
 | Newgrange built / pig feasts | c. 3200 BCE / c. 2600 – 2450 BCE | `wh-143` |
 | Varna necropolis in use / region abandoned | c. 4590 – 4340 BCE / c. 4250 – 4200 BCE | `wh-144` |
-| Chalcolithic: Balkans / southern Levant | c. 5000 – 3700 BCE / c. 4500 – 3800 BCE | `wh-145` |
-| metallurgy: native copper worked / earliest secure smelting | c. 9000 – 8000 BCE / c. 5000 BCE (Belovode) | `wh-146` |
+| Chalcolithic: Balkans / southern Levant, late phase (Ghassulian) / southern Iberia | c. 5000 – 3700 / c. 4500 – 3800 / c. 3100 – 2200 BCE | Radivojević and Roberts 2021; Garfinkel et al. 2014; Eguíluz et al. 2023 (`wh-145`) |
+| metallurgy: native copper worked / earliest secure smelting / first gold and lost-wax castings (Varna) | c. 9000 – 8000 / c. 5000 (Belovode) / mid-5th millennium BCE | Radivojević and Roberts 2021 (`wh-146`) |
 | Yangshao / Longshan | c. 5000 – 3000 BCE / c. 3000 – 2000 BCE (main phase c. 2500 – 1800) | `wh-147`, `wh-148` |
 | Jōmon period / rice in Kyushu | c. 16,500 – 2,400 years ago / c. 1251 – 872 BCE (the `jp-` cards differ) | `wh-149` |
 | Mehrgarh: excavators' date / redated | c. 8000 BCE / c. 5200 – 4900 BCE | `wh-150` |
-| African humid period / peak | c. 14,500 – 5,000 BP / c. 11,000 – 5,000 BP | `wh-151` |
+| African humid period / peak rains | c. 14,500 – 5,000 BP / c. 11,000 – 6,000 BP | Tierney et al. 2017 (`wh-151`) |
 | Saharan rock art: earliest / Round Heads / Pastoral / Camel | c. 12,000 / 9,500 – 7,000 / 7,200 – 3,000 / from 2,000 BP (disputed) | `wh-152` |
-| African cattle: first livestock / Lake Turkana / southern Africa | c. 8,000 / c. 5,000 / c. 2,000 BP | `wh-153` |
-| Nabta Playa occupied / cow tumulus | c. 8600 – 3300 BCE / c. 5400 BCE | `wh-154` |
+| African cattle: first livestock / Lake Turkana / first zebu / southern Africa | c. 8,000 / c. 5,000 / c. 2,200 / c. 2,000 BP (separate African taming c. 10,000 BP claimed at Letti, Sudan, disputed) | `wh-153`; Bitew et al. 2026; Osypińska et al. 2025 |
+| Nabta Playa occupied / cattle mounds / standing stones | c. 9300 – 3600 / c. 5500 – 4650 / c. 4600 – 3600 BCE | Schild, Czekaj-Zastawny and Królik 2025, the final report (`wh-154`) |
 | Kuk: first phase / mounds / ditches | c. 10,000 BP / c. 6950 – 6440 BP / c. 4350 – 3980 BP | `wh-155` |
-| Austronesian: into Taiwan / out of Taiwan / Remote Oceania / East Polynesia | c. 5,500 – 5,000 / 4,200 – 4,000 / 3,500 – 2,800 BP / c. 1025 – 1290 CE | `wh-156` |
+| Austronesian: into Taiwan / out of Taiwan / Remote Oceania / East Polynesia | c. 5,500 – 5,000 / 4,200 – 4,000 / 3,500 – 2,800 BP / from c. 900 (lake cores) or c. 1025 (radiocarbon study) to c. 1290 CE | `wh-156`; Sear et al. 2020 |
 | Lapita: Bismarcks / Remote Oceania / Tonga | c. 3,350 – 3,150 / 3,000 – 2,800 / 2,850 – 2,700 BP | `wh-157` |
-| Eastern Agricultural Complex: first crop / complex / maize | c. 5,025 / by 3,800 / from 1,100 BP | `wh-158` |
+| Eastern Agricultural Complex: first crop / complex / maize important | c. 5,025 / by 3,800 / after 1,100 BP (maize present earlier) | `wh-158`; Mueller 2025 |
 | Poverty Point built | c. 3,700 – 3,100 BP | `wh-159` |
 | Andes: farming system / alpaca / guinea pig / potato | by c. 8,600 BP / 7,000 – 6,000 BP / 6000 – 2000 BCE / 3400 – 1600 BCE | `wh-160` |
 | Chinchorro mummification | c. 7,000 – 3,500 BP | `wh-161` |
+| prehistoric violence: Sima skull / Jebel Sahaba / Potočani / Tollense battle | c. 430,000 / at least 13,400 years ago / c. 4200 BCE / c. 1300 – 1250 BCE | `wh-162` |
 | oldest cord (Abri du Maras) / Shizitan fibres | c. 52,000 – 41,000 / c. 28,000 – 18,000 BP | `wh-164` |
 | Ubaid period / wide spread | c. 6000 – 4000 BCE / from c. 4500 BCE | `wh-169` |
 | urban revolution: Uruk period / named / ten criteria | c. 4000 – 3200 BCE / 1936 / 1950 | Childe (`wh-170`) |
@@ -1047,7 +1048,7 @@ wh-142: 2900; 2500; 1850
 wh-143: 3200; 1699
 wh-144: 4590; 4340; 1972
 wh-145: 5000; 3700; 4500; 3800
-wh-146: 9000; 8000; 5000; 6,000
+wh-146: 9000; 8000; 5000
 wh-147: 5000; 3000; 1921
 wh-148: 3000; 2000
 wh-149: 16,500; 2,400; 1251; 872
@@ -1055,9 +1056,9 @@ wh-150: 8000; 5200; 4900
 wh-151: 14,500; 5,000; 11,000
 wh-152: 12,000; 7,200; 3,000
 wh-153: 8,000; 5,000; 2,000
-wh-154: 8600; 3300; 5400
+wh-154: 9300; 3600; 5500; 4650
 wh-155: 10,000; 6950; 6440
-wh-156: 5,500; 5,000; 4,200; 4,000; 1025; 1290
+wh-156: 5,500; 5,000; 4,200; 4,000; 900; 1025; 1290
 wh-157: 3,350; 3,150; 3,000; 2,800
 wh-158: 5,025; 3,800
 wh-159: 3,700; 3,100
