@@ -16537,7 +16537,8 @@ window.GLOSSARY = {
 "Pre-Columbian_era": "",
 "Indigenous_peoples_of_the_Pacific_Northwest_Coast": "",
 "Indigenous_peoples_of_California": "",
-"Indian_Appropriations_Act_of_1871": ""
+"Indian_Appropriations_Act_of_1871": "",
+"Egyptian_sun_temple": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -17158,7 +17159,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Great_Pyramid_of_Giza": "c. 2589 – 2566 BCE",
 "Great_Sphinx_of_Giza": "c. 2613 – 2494 BCE",
 "Book_of_the_Dead": "c. 1773 BCE – 2nd century CE",
-"First_Intermediate_Period": "c. 2181 – 2055 BCE",
+"First_Intermediate_Period": "c. 2160 – 2055 BCE",
 "Middle_Kingdom_of_Egypt": "c. 2055 – 1650 BCE",
 "Hyksos": "c. 1638 – 1530 BCE",
 "New_Kingdom_of_Egypt": "c. 1550 – 1069 BCE",
@@ -17352,10 +17353,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Third_Samnite_War": "298 – 290 BCE",
 "Battle_of_Sentinum": "295 BCE",
 "Roman_conquest_of_Etruria": "396 – 264 BCE",
-"Roman_conquest_of_Umbria_and_Picenum": "308 – 268 BCE",
+"Roman_conquest_of_Umbria_and_Picenum": "308 – 266 BCE",
 "Senones": "c. 4th – 3rd century BCE",
 "Battle_of_Telamon": "225 BCE",
-"Roman_conquest_of_Cisalpine_Gaul": "225 – 218 BCE",
+"Roman_conquest_of_Cisalpine_Gaul": "225 – 191 BCE",
 "Pyrrhus_of_Epirus": "reigned 306 – 302 and 297 – 272 BCE",
 "Battle_of_Heraclea": "280 BCE",
 "Battle_of_Asculum": "279 BCE",
@@ -19445,7 +19446,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Red_Turban_Rebellions": "1351–1368",
 "Khufu": "c. 2589–2566 BCE",
 "Hemiunu": "fl. c. 2589–2566 BCE",
-"Khufu_ship": "c. 2500 BCE",
+"Khufu_ship": "c. 2566 BCE",
 "Djedefre": "c. 2566–2558 BCE",
 "Khafre": "c. 2558–2532 BCE",
 "Unas": "c. 2375–2345 BCE",
@@ -24353,7 +24354,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Indigenous_peoples_of_California": "over 13,000 years ago – today",
 "Plains_horse_culture": "c. 1650 – 1883",
 "Indian_Appropriations_Act_of_1871": "3 March 1871",
-"Scorpion_Macehead": "c. 3100 BCE"
+"Scorpion_Macehead": "c. 3100 BCE",
+"Egyptian_sun_temple": "c. 2494 – 2345 BCE",
+"Westcar_Papyrus": "c. 1645–1550 BCE",
+"Sahure": "c. 2487–2475 BCE",
+"Nyuserre_Ini": "c. 2445–2421 BCE",
+"Ninth_Dynasty_of_Egypt": "c. 2160 – 2025 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31704,7 +31710,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Vittorio_Emanuele_Orlando": ["Vittorio Orlando"],
 "Arabian-Nubian_Shield": ["Arabian–Nubian Shield","Nubian Shield"],
 "Arsinoite_nome": ["Arsinoite Nome","Arsinoïte nome"],
-"Asyut": ["Assiut","Siut","Asyūt"],
+"Asyut": ["Assiut","Siut","Asyūt","Lycopolis"],
 "Bahr_Yussef": ["Bahr Yusuf","Bahr Yussuf","Bahr Yousef","Canal of Joseph"],
 "Cistern": ["cisterns"],
 "Djedkare_Isesi": ["Isesi","Isesy","Djedkare","Asosi"],
@@ -35764,7 +35770,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Indian_Appropriations_Act_of_1871": ["end of treaty-making"],
 "Indian_Reorganization_Act": ["Wheeler-Howard Act"],
 "American_Indian_Movement": ["AIM"],
-"Tribal_sovereignty": ["tribal self-government"]
+"Tribal_sovereignty": ["tribal self-government"],
+"Egyptian_sun_temple": ["Egyptian sun temples"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52664,7 +52671,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Pre-Columbian_era": ["era","concept","north america","history"],
 "Indigenous_peoples_of_the_Pacific_Northwest_Coast": ["people","north america","history"],
 "Indigenous_peoples_of_California": ["people","north america","history"],
-"Indian_Appropriations_Act_of_1871": ["event","history","north america","law"]
+"Indian_Appropriations_Act_of_1871": ["event","history","north america","law"],
+"Egyptian_sun_temple": ["architecture","history","religion","egypt","old kingdom"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
