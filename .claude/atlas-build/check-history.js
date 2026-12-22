@@ -207,6 +207,7 @@ const KNOWN_FAULTS = {
   "Medina 632 in pol:rashidun": "Cliopatria has no row of this polity alive in 632 (wh-463)",
   "Sanaa 632 in pol:rashidun": "Cliopatria has no row of this polity alive in 632 (wh-463)",
   "Pydna -323 in pol:macedon": "Cliopatria's Macedonian Empire -323..-319 leaves Pydna outside its coarse coast (gr-755)",
+  "Linzi -220 in pol:qin": "Cliopatria still draws Qi at Linzi in 220 BCE, a year after Qin took it (cnh-205, whose war opens in 221/220 since the China audit of 2026-12-22)",
   "Pydna -334 in pol:macedon": "Cliopatria's Macedonian Empire -337..-334 leaves Pydna unmapped where the card's extent has it in (wh-310)",
   // conflation limits, not source faults: measured and left as they are
   "Palermo -300 in pol:carthage": "Cliopatria draws Carthage's Sicily (301–278 BCE) as a coastal strip under 15 km wide round an unclaimed interior (a keyhole ring); the strip lies within the coast tolerance (D1 15 km) and collapses onto the coast, leaving Palermo in the unclaimed interior",

@@ -4,7 +4,7 @@
 "use strict";
 module.exports = {
  /* cnh-205's war was re-dated to 221/220 – 214 BCE by the China audit of 2026-12-22 (b19d37f5); it was 215 – 214 when history.bin was built. In 220 Cliopatria still draws Qi at Linzi, and the
-    card's own Yue extent begins in 215: the next rebuild of history.bin takes the new span, and these three then hold and must be removed */
+    card's own Yue extent begins in 215: the next rebuild of history.bin takes the new span, and these four then hold and must be removed */
  "cnh-205 victors Linzi in": {
   "cause": "cliopatria-excludes"
  },
