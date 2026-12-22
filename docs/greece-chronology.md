@@ -704,9 +704,12 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Amorges | in revolt by winter 413/412 BCE; taken at Iasus in late summer 412 BCE; date of the seizure of Iasus and date of death both unknown | Thucydides 8.5, 8.28 (`gr-563`) |
 | Tissaphernes | satrap at Sardis c. 413 BCE; three treaties with Sparta 412–411 BCE; Cyrus takes over the west 408/407 BCE (sources differ); Cunaxa 401 BCE; beheaded at Colossae 395 BCE | Thucydides 8.5–58; Xenophon, *Hellenica* 3.4.25; Diodorus 14.26, 14.80; Nudell 2023 (`gr-564`) |
 | Pharnabazus | satrap at Dascylium by winter 413/412 BCE, to about 388 BCE (dates of the office approximate); Cnidus 394 BCE; raid on Laconia and Cythera 393 BCE; failed invasion of Egypt 373 BCE; birth and death unknown | Thucydides 8.6; Xenophon, *Hellenica* 1.1, 4.1; Rop 2019; Matijašić 2026 (`gr-565`) |
-| Lichas; the treaties with Persia | his Olympic victory 420 BCE; the 3 treaties 412 – 411 BCE; his rebuke of Miletus 411 BCE | Thucydides 5.50, 8.18, 8.37, 8.58, 8.84 (`gr-566`) |
-| Colonus; the Four Hundred; the Five Thousand | the assembly at Colonus 411 BCE; the Four Hundred ruled about 4 months of 411 BCE, deposed in September; the Five Thousand from September 411 BCE to June 410 BCE | Thucydides 8.67–97; *Constitution of the Athenians* 29–34; Kulesza 2022 (`gr-567` – `gr-569`) |
+| Lichas; the treaties with Persia | born unknown; Olympic chariot victory and flogging 420 BCE; peace terms to Argos winter 418/417 BCE; adviser to Astyochus, winter 412/411 BCE; the three treaties 412–411 BCE; rebuke of Miletus 411 BCE; year of death unknown (a Thasian archon of the 390s BCE is perhaps the same man, disputed) | Thucydides 5.50, 5.76, 8.18, 8.37, 8.39, 8.43, 8.58, 8.84; Pouilloux and Salviat 1983; Cartledge 2022 (`gr-566`) |
+| Colonus | the assembly met there in spring 411 BCE (no day given by Thucydides; before the old Council was dissolved on 14 Thargelion or between that day and the 22nd, reconstructions differ) | Thucydides 8.67; *Constitution of the Athenians* 32; Valdés Guía 2023 (`gr-567`) |
+| The Four Hundred | took over in early summer 411 BCE (old Council dissolved 14 Thargelion), about 4 months; fell in September 411 BCE after Eretria; assassins of Phrynichus honoured 410/409 BCE | Thucydides 8.63–98; *Constitution of the Athenians* 29–33; Sebastiani 2018; Valdés Guía 2023; IG I³ 102 (`gr-568`) |
+| The Five Thousand | September 411 BCE to June or July 410 BCE (8 months in Cartledge 2026, 8 or 9 months to spring 410 in Ellis 1985) | Thucydides 8.97; *Constitution of the Athenians* 33–34; Valdés Guía 2023 (`gr-569`) |
 | Fleet at Samos; Cynossema; Cyzicus | the fleet defied the city 411 BCE; Cynossema 411 BCE; Cyzicus 410 BCE | Thucydides 8.73–106; Xenophon, *Hellenica* 1.1 (`gr-570` – `gr-572`) |
+| Athenian fleet at Samos | Samian rising 412 BCE; the fleet defies the Four Hundred, summer 411 BCE; Alcibiades elected general there 411 BCE; Cynossema 411 BCE; Cyzicus spring 410 BCE | Thucydides 8.21, 8.73–86, 8.104–106; Xenophon, *Hellenica* 1.1; Valdés Guía 2023 (`gr-570`) |
 | Decree of Demophantus | passed 410/409 BCE; read out in court 400 BCE | Andocides 1.95–99; Attic Inscriptions Online, IG I³ 375 (`gr-573`) |
 | Arginusae; the trial | 406 BCE; the decree of Cannonus set aside the same year | Xenophon, *Hellenica* 1.6–7; Diodorus 13.97–103 (`gr-574`, `gr-575`) |
 | Lysander | Notium 406 BCE; Aegospotami 405 BCE; Athens taken 404 BCE; killed at Haliartus 395 BCE | Plutarch, *Lysander*; Kulesza 2022 (`gr-576`) |
@@ -1951,11 +1954,11 @@ gr-562: 425; 413
 gr-563: 413; 412
 gr-564: 413; 412; 401; 395
 gr-565: 413; 394; 373
-gr-566: 420; 411
+gr-566: 420; 412
 gr-567: 411
-gr-568: 411
+gr-568: 411; 411
 gr-569: 411; 410
-gr-570: 411
+gr-570: 412; 411
 gr-571: 411
 gr-572: 410
 gr-573: 410; 400
