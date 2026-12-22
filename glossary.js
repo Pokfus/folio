@@ -16542,7 +16542,10 @@ window.GLOSSARY = {
 "Tombs_of_the_Nobles_(Luxor)": "",
 "Deir_el-Medina_ostraca": "",
 "Royal_tombs_of_Tanis": "",
-"Persian_conquest_of_Ionia": ""
+"Persian_conquest_of_Ionia": "",
+"Phoenician_circumnavigation_of_Africa": "",
+"Medo-Babylonian_conquest_of_the_Assyrian_Empire": "",
+"Abu_Simbel_graffiti": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24531,7 +24534,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Esarhaddon": "reigned 680–669 BCE",
 "Athenian_democracy": "508/507 – 322 BCE",
 "Phidias": "5th century BCE",
-"Tantamani": "664–656 BCE"
+"Tantamani": "664–656 BCE",
+"Phoenician_circumnavigation_of_Africa": "c. 600 BCE",
+"Medo-Babylonian_conquest_of_the_Assyrian_Empire": "616–609 BCE",
+"Battle_of_Carchemish": "605 BCE",
+"Psamtik_II": "reigned 595–589 BCE",
+"Abu_Simbel_graffiti": "593–592 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -35955,7 +35963,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Royal_tombs_of_Tanis": ["Tanis royal necropolis","royal necropolis of Tanis","Tanis royal tombs"],
 "Lower_Nubia": ["Northern Nubia"],
 "Kerma": ["Kerma (city)"],
-"Kashta": ["Nimaatre Kashta"]
+"Kashta": ["Nimaatre Kashta"],
+"Phoenician_circumnavigation_of_Africa": ["circumnavigation of Africa"],
+"Medo-Babylonian_conquest_of_the_Assyrian_Empire": ["fall of Assyria","fall of the Assyrian Empire"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -52859,7 +52869,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tombs_of_the_Nobles_(Luxor)": ["place","history","art","egypt","thebes","new kingdom"],
 "Deir_el-Medina_ostraca": ["text","history","society","egypt","deir el-medina","new kingdom"],
 "Royal_tombs_of_Tanis": ["place","history","egypt","tanis","archaeology"],
-"Persian_conquest_of_Ionia": ["event","history","warfare","greece","iran"]
+"Persian_conquest_of_Ionia": ["event","history","warfare","greece","iran"],
+"Phoenician_circumnavigation_of_Africa": ["event","exploration","seafaring","history","egypt"],
+"Medo-Babylonian_conquest_of_the_Assyrian_Empire": ["event","warfare","history","assyria","babylonia"],
+"Abu_Simbel_graffiti": ["text","writing","warfare","history","egypt","nubia"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
