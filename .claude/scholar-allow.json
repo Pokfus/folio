@@ -2262,5 +2262,24 @@
  },
  "us-484": {
   "Randolph": "ACTOR: traveller, writer or participant"
+ },
+ "us-504": {
+  "Jacobs": "ACTOR: author of a slave narrative, not a modern scholar",
+  "Northup": "ACTOR: author of a slave narrative, not a modern scholar"
+ },
+ "us-519": {
+  "Still": "ACTOR: chairman of Philadelphia's vigilance committee, writing of his own work in 1872"
+ },
+ "us-536": {
+  "Ward": "ACTOR: Samuel Ringgold Ward, Black minister and abolitionist (1817-c. 1866), quoted from his own speech of 1850"
+ },
+ "us-530": {
+  "Anderson": "ACTOR: Osborne P. Anderson, one of John Brown's raiders, writing of the raid in 1861"
+ },
+ "us-542": {
+  "Sumner": "ACTOR: Charles Sumner (1811-1874), senator, quoted from his own speech of 1856"
+ },
+ "us-576": {
+  "Longstreet": "ACTOR: James Longstreet, the Confederate general who directed the attack"
  }
 }

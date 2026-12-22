@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"01bdce5417bb0058","counts":{"terms":1830,"points":1594,"countries":236,"windows":2929,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"86f57cf671668d88","counts":{"terms":1830,"points":1594,"countries":236,"windows":2930,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2144,6 +2144,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"01bdce5417bb0058","counts":
 "Bletchley_Park":[-0.741,51.998,"site",0,0,0],
 "Bloemfontein":[26.23,-29.12,"capital",0,0,0],
 "Blombos_Cave":[21.223,-34.414,"site",0,0,0],
+"Bloody_Lane":[-77.74,39.471,"coord",0,0,0],
 "Blue_Nile":[37.602,11.495,"river",0,0,0],
 "Blue_Ridge_Mountains":[-83.452,35.392,"range",0,0,0],
 "Bluefish_Caves":[-140.519,64.135,"site",0,0,0],
