@@ -224,11 +224,11 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Rhapsodes at Athens and Syracuse | the Homer-only law c. 560 – 510 BCE; the relay rule undated, credited to Hipparchus or to Solon; Cynaethus at Syracuse 504 – 501 BCE | the note on Lycurgus, *Against Leocrates* 102; Collins 2004 for the two authors of the rule, Collins 2001 for Cynaethus (`gr-134`) |
 | Homeric society | one reading c. 1000 – 800 BCE; others the 8th or the early 7th century BCE; others a mixture of ages | Snodgrass 1974 for the 10th and 9th centuries; Elmer 2017; van Wees in Lloyd 2014 (`gr-135`) |
 | basileus | *qa-si-re-u* in Linear B c. 1400 – 1200 BCE; the local chiefs the highest rulers after c. 1200 BCE; a royal title for Alexander's successors from 306 BCE | Palaima; Judson 2022; Plutarch, *Demetrius* 18 (`gr-080`, `gr-139`) |
-| Hesiod | c. 700 BCE; proposed dates for the Theogony c. 730 – 660 BCE | Clay and Vergados 2026, 2 (`gr-140`) |
-| Hesiod; *Theogony*; *Works and Days* | c. 700 BCE | Howe's review of Edwards and Scodel's of Koning for the poet; Cook's review of Latacz for the poems (`gr-140` – `gr-143`). Flores (via `gr-143`'s source 5) puts *Works and Days* in the 7th century; the collection keeps c. 700 |
-| Greek alphabet | adopted c. 800 BCE (the usual date); oldest finds c. 750 – 700 BCE | Lang's review of Powell; Waal 2018, who argues for an arrival by the 11th century BCE, which `gr-144` gives in prose only |
-| The earliest alphabetic writing | a flask from Gabii c. 825 BCE at the latest; Phrygian at Gordion c. 800 BCE; Methone and the Dipylon inscription 8th century BCE; Nestor's Cup c. 750 – 700 BCE; the Marsiliana tablet c. 700 BCE; left to right the rule from c. 500 BCE | Waal 2018 (`gr-144`, its table; the last from the card's own source 6) |
-| Phoenician alphabet | its own script on the Phoenician coast by c. 1000 BCE; Ugarit's cuneiform alphabet from c. 1400 BCE | Waal 2018 (`gr-145`) |
+| Hesiod; *Theogony*; *Works and Days* | the poet c. 700 BCE; the *Theogony* c. 730 – 650 BCE; the *Works and Days* c. 700 – 650 BCE | Clay and Vergados 2026, 2; Gainsford 2015, 5 and 9 (West 1966, Janko, West 2012, Kõiv 2011); `gr-140` – `gr-142`. "c. 700 BCE" stands as the conventional date on the myth cards |
+| Ascra | very small c. 700 BCE; 11 hectares and about 1,300 people in Classical times; destroyed by Thespiae in the 7th or the 4th century BCE, if at all | Bintliff 1996, 196–99; Clay and Vergados 2026, 4 (`gr-143`) |
+| Greek alphabet | adopted c. 800 BCE or in the century before (the usual view; proposals run from the 14th to the 8th century BCE); early finds c. 800 – 750 BCE from Lefkandi and Eretria, disputed, and secure only after c. 750 BCE | Elvira Astoreca 2021, 7–9; Steele 2026, 59–61; Waal 2019 (`gr-144`) |
+| The earliest alphabetic writing | a vase from Gabii c. 825 – 775 BCE; Phrygian at Gordion c. 800 BCE; Methone and the Dipylon inscription 8th century BCE; Nestor's Cup c. 730 BCE; the Marsiliana tablet early 7th century BCE; left to right the rule from c. 500 BCE | Steele 2026; Waal 2019 (`gr-144`, its table) |
+| Phoenician alphabet | signs from Egypt and Sinai early in the 2nd millennium BCE; the Lachish sherd 15th century BCE; the fixed 22 letters c. 1000 BCE | Lam 2010; Höflmayer et al. 2021 (`gr-145`) |
 | Dipylon inscription | the jug c. 740 BCE; found 1871 in the cemetery by the Eriai Gate, not at the Dipylon | Cullhed 2021; Alexandridou 2022; Galanakis for the 1871 dig (`gr-146`) |
 | Nestor's Cup | made c. 730 BCE; buried c. 720 BCE | Gigante et al. 2021 (`gr-147`); `gr-132`'s "c. 750 – 700 BCE" is the same tomb's broader bracket; the burnt bones are of at least three people, none evidently a child (Gigante et al. 2021) |
 | Pithekoussai | Greek goods in Campania by c. 780 BCE; Euboeans at Cumae for a season c. 775 – 750 BCE; founded c. 760 – 750 BCE | D'Acunto et al. 2021; Turfa's review of Ridgway for 780 (`gr-148`, `gr-150`) |
@@ -1415,10 +1415,10 @@ gr-134: 560; 510; 504; 501
 gr-135: 1000; 800
 gr-139: 1400; 1200; 306
 gr-140: 700
-gr-141: 700
-gr-142: 700
+gr-141: 730; 650
+gr-142: 700; 650
 gr-143: 700
-gr-144: 800; 750; 700; 500
+gr-144: 800; 750; 500
 gr-145: 1000
 gr-146: 740; 1871
 gr-147: 730; 720

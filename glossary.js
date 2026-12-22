@@ -24316,7 +24316,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Oral-formulaic_composition": "theory set out from 1928",
 "Rhapsode": "attested from the 6th century BCE",
 "Homeric_society": "disputed: 10th to early 7th century BCE",
-"Hesiod": "c. 700 BCE"
+"Hesiod": "c. 700 BCE",
+"Theogony": "c. 730 – 650 BCE",
+"Works_and_Days": "c. 700 – 650 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
