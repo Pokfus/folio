@@ -17869,7 +17869,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Maurya_Empire": "c. 321 – 184 BCE",
 "Chandragupta_Maurya": "c. 321 – 297 BCE",
 "Ashoka": "c. 268 – 232 BCE",
-"Edicts_of_Ashoka": "c. 259 – 242 BCE",
+"Edicts_of_Ashoka": "c. 257 – 242 BCE",
 "Third_Buddhist_Council": "3rd century BCE",
 "Indo-Greek_Kingdom": "c. 190 – c. 10 BCE",
 "Kushan_Empire": "c. 75 – 270 CE",
