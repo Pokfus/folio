@@ -64,7 +64,7 @@ const SHIPPED = (() => { const i = APP.indexOf("const SHIPPED_QUOTES = ["), j = 
   check("Who said it?'s round and its results are `.verbatim` (as since October)", /<blockquote class="ws-quote verbatim">/.test(APP) && /<p class="tf-sum-q verbatim">/.test(APP));
   check("both of the admin's quotation lists (Who said it?, the daily pool) are `.verbatim`, with no per-quote branch", (APP.match(/<span class="q-text verbatim">/g) || []).length === 2 && !/<span class="q-text' \+ \(q\.o/.test(APP));
   check("the admin's daily-quote form says the quote is shown exactly as typed, in the translator's spelling", /Shown exactly as typed, in the translator.s spelling/.test(APP));
-  check("the units pass skips `.verbatim` (unitSkip) and so does the spelling pass (spellSkip)", /function unitSkip[\s\S]{0,400}\.notranslate, \.verbatim/.test(APP) && /spellSkip[\s\S]{0,2600}closest\("\.verbatim"\)/.test(APP));
+  check("the units pass skips `.verbatim` (unitSkip) and so does the spelling pass (spellSkip)", /function unitSkip[\s\S]{0,400}\.notranslate, \.verbatim/.test(APP) && /spellSkip[\s\S]{0,2600}closest\("\.verbatim(?:, \.keep-name)?"\)/.test(APP));
   check("quotes.js still loads its pool, and the shipped daily pool has no 'color' of its own to stand in for the two fixtures", QG.length > 100 && !SHIPPED.some((q) => /\bcolou?r/i.test(q.t)), `${SHIPPED.length} shipped daily quotes`);
 
   const browser = await chromium.launch(LAUNCH);
