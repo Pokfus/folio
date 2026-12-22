@@ -100,7 +100,12 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const inChrome = (l) => after.rects.some((r) => hit(l.box, grow(r, -12)));
   const wholly = dropped.filter((l) => after.rects.some((r) => hit(l.box, r))).length;
   const stayed = after.labels.filter((l) => inChrome(l));
-  check("every name the list lost lay at the card or a control it moved, and no name in the new layout is more than 12 px inside one", dropped.every(nearChrome) && !stayed.length, `${dropped.length} lost (${wholly} wholly inside a rectangle), ${after.labels.length} placed, ${after.rects.length} chrome rectangles` + (dropped.every(nearChrome) ? "" : " lost far from any: " + JSON.stringify(dropped.filter((l) => !nearChrome(l)).map((l) => [l.id, l.box.map(Math.round)]))) + (stayed.length ? " placed inside: " + JSON.stringify(stayed.map((l) => [l.id, l.box.map(Math.round)])) : ""));
+  /* 2026-12-22: a dropped name may also have lost its place to a name the card RE-SEATED (moved to another side of its marker, onto this one's box) — one
+     step removed from the chrome, still the card's doing. So a loss far from any rectangle must lie under a name whose box is new in this layout. */
+  const boxes = new Set(before.labels.map((l) => l.id + "@" + l.box.map(Math.round).join()));
+  const moved = after.labels.filter((l) => !boxes.has(l.id + "@" + l.box.map(Math.round).join()));
+  const stray = dropped.filter((l) => !nearChrome(l) && !moved.some((m) => hit(grow(l.box, 12), m.box)));
+  check("every name the list lost lay at the card, a control it moved or a name it re-seated, and no name in the new layout is more than 12 px inside one", !stray.length && !stayed.length, `${dropped.length} lost (${wholly} wholly inside a rectangle), ${after.labels.length} placed, ${after.rects.length} chrome rectangles` + (!stray.length ? "" : " lost far from any: " + JSON.stringify(stray.map((l) => [l.id, l.box.map(Math.round)]))) + (stayed.length ? " placed inside: " + JSON.stringify(stayed.map((l) => [l.id, l.box.map(Math.round)])) : ""));
   const tapp = new Set(await page.evaluate(() => document.querySelector(".atlas2").__atlas2.study.tappableIds() || []));
   const afterTap = after.labels.filter((l) => tapp.has(l.id) || /^stk:/.test(l.id));
   check("the list is again one button per visible label a tap may open, in rank order, at most 60", after.ids.length === Math.min(60, afterTap.length) && after.ids.join() === afterTap.slice().sort((a, b) => a.score - b.score).slice(0, 60).map((l) => l.id).join(), `${after.ids.length} buttons`);
@@ -136,7 +141,12 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   await page.keyboard.press("Escape"); await sleep(200);
   const back = await page.evaluate(() => ({ el: document.activeElement && document.activeElement.className, card: document.querySelector(".atlas2").__atlas2.card().open, said: document.querySelector(".atlas2-announce").textContent }));
   check("Escape shuts the card and returns focus to the opener (the search box)", !back.card && /atlas2-search-in/.test(back.el), back.el);
-  check("clearing the selection is announced", /Nothing selected/.test(back.said), back.said);
+  /* 2026-12-05 (0601634b, on request): closing the card KEEPS the state selected, so the first Escape says nothing new; Escape on the globe is what clears it, and that is announced */
+  const heldSel = await page.evaluate(() => document.querySelector(".atlas2").__atlas2.selectedId());
+  check("shutting the card keeps the state selected", heldSel === "adm0:fra", heldSel);
+  await page.focus(".atlas2-canvas"); await page.keyboard.press("Escape"); await sleep(200);
+  const cleared2 = await page.evaluate(() => ({ sel: document.querySelector(".atlas2").__atlas2.selectedId(), said: document.querySelector(".atlas2-announce").textContent }));
+  check("clearing the selection (Escape on the globe) is announced", cleared2.sel === null && /Nothing selected/.test(cleared2.said), JSON.stringify(cleared2));
   // the About sheet: focus in, Escape, focus back on its button
   await page.click(".atlas2-about-btn"); await sleep(150);
   const inAbout = await page.evaluate(() => ({ open: !document.querySelector(".atlas2-about").hidden, focusIn: !!document.activeElement.closest(".atlas2-about"), role: document.querySelector(".atlas2-about").getAttribute("role"), labelled: !!document.getElementById(document.querySelector(".atlas2-about").getAttribute("aria-labelledby") || "") }));
@@ -151,8 +161,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   check("role=combobox, aria-expanded true while the list shows, aria-controls the listbox, aria-autocomplete list", combo.role === "combobox" && combo.expanded === "true" && combo.controls && combo.auto === "list", JSON.stringify(combo));
   check("aria-activedescendant names the active option, every row is an option, one is selected", !!combo.active && combo.activeExists && combo.options && combo.selected === 1 && combo.listRole === "listbox" && !!combo.listLabel);
   await page.keyboard.press("ArrowDown"); await sleep(50);
-  const moved = await page.evaluate(() => document.querySelector(".atlas2-search-in").getAttribute("aria-activedescendant"));
-  check("ArrowDown moves aria-activedescendant", moved === "atlas2-opt-1", moved);
+  const movedOpt = await page.evaluate(() => document.querySelector(".atlas2-search-in").getAttribute("aria-activedescendant"));
+  check("ArrowDown moves aria-activedescendant", movedOpt === "atlas2-opt-1", movedOpt);
   await page.keyboard.press("Escape"); await sleep(100);
   const closed = await page.evaluate(() => ({ expanded: document.querySelector(".atlas2-search-in").getAttribute("aria-expanded"), hidden: document.querySelector(".atlas2-results").hidden, active: document.querySelector(".atlas2-search-in").getAttribute("aria-activedescendant") }));
   check("Escape closes the list: aria-expanded false, no active descendant", closed.expanded === "false" && closed.hidden && !closed.active, JSON.stringify(closed));

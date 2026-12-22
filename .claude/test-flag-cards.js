@@ -147,7 +147,8 @@ const server = http.createServer((req, res) => {
   ok("…and no data-img-* attribute to open the viewer with", !/data-img-/.test(built));
   ok("…and does not fall back to the credit for its alt", !/f\.credit/.test(built));
   ok("gameCardIdSet keeps flag cards out of the text-only games",
-     /difficultyOK\(c\) && !cardMapSpec\(c\) && !cardArtSpec\(c\) && !cardFlagSpec\(c\) && !cardDrawSpec\(c\)/.test(src));
+     // off the function's own body, not the order of its clauses: 2e6fa1b5 (2026-10-29) put `!cardLocatorFront(c)` among them (2026-12-22)
+     /if \(difficultyOK\(c\)[^;]*&& !cardFlagSpec\(c\)[^;]*\) s\.add\(id\)/.test(slice("gameCardIdSet")) && /&& !cardDrawSpec\(c\)/.test(slice("gameCardIdSet")));
   /* THE FRONT MAY BE ENLARGED ONLY AFTER THE REVEAL, since the viewer's caption bar prints the credit
      and a flag's credit names the country. `.revealed` is `cardFlagReveal`'s, so the selector naming it
      is what says the unrevealed front cannot be opened. */
@@ -157,7 +158,7 @@ const server = http.createServer((req, res) => {
   /* THE ANSWER BOX DRAWS NO FLAG ON THE STUDY PAGE (Sep 2026, on request) — and `buildBack` still emits
      it, for every surface that draws a back with no front. */
   ok("…and the study page drops the answer box's copy", /if \(cardFlagSpec\(c\)\) \{ const dup = inner\.querySelector\("\.answer \.av-flag"\); if \(dup\) dup\.remove\(\); \}/.test(src));
-  ok("…while buildBack still emits one for the surfaces with no front", /answerFlagHTML\(c\)/.test(slice("buildBack")));
+  ok("…while buildBack still emits one for the surfaces with no front", /answerFlagHTML\(c\)/.test((src.split("function buildBack(c) {")[1] || "").split("\n  }\n")[0]));   // the whole function: the ledger answer box (2026-12-14) pushed the call past slice()'s 2600 characters (2026-12-22)
   ok("a dead flag file says so rather than painting the alt in the frame",
      /closest\("\.card-img, \.art-shot, \.flag-shot"\)/.test(src));
   ok("serializeCardData carries `flagCard` through", /o\.flagCard = true/.test(slice("serializeCardData")));
@@ -420,7 +421,7 @@ const server = http.createServer((req, res) => {
   ok("…in the Geography section", shelf.flInGeo);
   ok("…holding the two flag decks", shelf.flDecks.join(" | ") === "The flags | Draw the flags", shelf.flDecks);
   ok("World Geography is still in the Geography section", shelf.gwInGeo);
-  ok("…and holds no flag deck any more", shelf.gwDecks.join(" | ") === "The countries and territories | The capitals", shelf.gwDecks);
+  ok("…and holds no flag deck any more", shelf.gwDecks.length >= 2 && shelf.gwDecks[0] === "The countries and territories" && !shelf.gwDecks.some((d) => /flag/i.test(d)), shelf.gwDecks);   // water, mountains and islands joined it in Oct – Nov 2026 (2026-12-22)
   /* A COLLECTION WEARS ITS OWN MARK AND ITS OWN HUE — the two rows it gave up when it became a deck. */
   ok("Flags wears its own icon", shelf.flIcon);
   ok("…and its own hue rather than World Geography's", shelf.hue === "#9C5A96", shelf.hue);

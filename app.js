@@ -2336,8 +2336,8 @@
      unbounded growth, and test-discovery.js demands that 20 % so a glossary batch cannot outgrow it again.
      Dec 2026: the glossary reached 14,376 terms (needs 17,252 with the 20 %) and the fast job went red at
      test-discovery again; raised to 18,000. Fully seen, glossSeen is then ~446 KB of the blob (31 bytes a
-     term), the price of a count that never goes backwards. */
-  const SEEN_CAP = 18000;
+     term), the price of a count that never goes backwards. Late Dec 2026: 16,538 terms (needs 19,846); raised to 24,000. */
+  const SEEN_CAP = 24000;
   function markSeen(field, key) {
     if (!key) return false;
     if (!S[field] || typeof S[field] !== "object") S[field] = {};   // back-fill for saves made before the register existed
@@ -23736,7 +23736,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const UNIT_SYSTEMS = ["metric", "imperial"];
   /* A FIGURE MAY CARRY A K / M / B SUFFIX (2026-12-10, on request: gc-804's fact "about 3.5M km² (1.35M sq mi)" showed both figures whatever the
      setting). The facts boxes abbreviate large figures that way; without the suffix the run stopped at "3.5" and the unit never followed it. */
-  const U_NW = "(?:\\d[\\d.,]*(?:[KMB](?![A-Za-z]))?|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)";
+  /* …and SUPERSCRIPTS, the exponent of a power of ten ("1.34 × 10¹⁶ kilometres (8.3 × 10¹⁵ miles)", 2026-12-22): without them the run stopped before the unit. */
+  const U_NW = "(?:\\d[\\d.,]*[⁰¹²³⁴-⁹]*(?:[KMB](?![A-Za-z]))?|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)";
   const U_NUM = "(?:" + U_NW + "(?:\\s+(?:hundred|thousand|million|billion|trillion))?)";
   // `by` joins the two figures of a plan or a court ("54 by 27 metres"), so the run has to survive it or
   // U_CONV_RX starts at the SECOND number and imperial mode renders "54 by 177 by 89 feet"
@@ -23768,7 +23769,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // …and the denominators U_RATE now knows, or a bracket reading "(4,860 feet per second)" is not an
   // imperial parenthetical as far as `isImperialParen` is concerned and the whole match is left alone
   const U_FILL = "(?:and|or|to|by|of|its|the|per|each|hours?|seconds?|minutes?|days?|weeks?|months?|years?|square|cubic|sq|cu|fluid|about|roughly|nearly|over|under|some|almost|just|in|mi|hundred|thousand|million|billion|trillion|–|—|−|-|,|×|/|\\s)";
-  const U_IMP = "(?:miles?|sq\\s*mi|feet|foot|ft|inch(?:es)?|yards?|yd|pounds?|lbs?|ounces?|oz|acres?|tons?|gallons?|°F)";
+  /* …and a unit NAMED BY ITS STANDARD, "(6,600 short tons)", "(10,600 US gallons)", "(2,000 nautical miles)", and the bushel (2026-12-22): 30 brackets
+     on cards and glossary terms showed both figures to every reader. The adjective belongs to the unit, never to U_FILL, where "long" would let "(16 feet long)" through. */
+  const U_IMP = "(?:(?:(?:short|long|US)\\s+)?tons?|(?:US\\s+)?(?:gallons?|bushels?)|nautical\\s+miles?|miles?|sq\\s*mi|feet|foot|ft|inch(?:es)?|yards?|yd|pounds?|lbs?|ounces?|oz|acres?|°F)";
   const U_ONLY_RX = new RegExp("^(?:" + U_NW + "|" + U_IMP + "|" + U_FILL + ")+$", "i");
   const U_HAS_IMP_RX = new RegExp("(?:^|[^A-Za-z])" + U_IMP + "(?![A-Za-z])", "i");
   const U_HAS_NUM_RX = /\d|\b(?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)\b/i;
@@ -23800,7 +23803,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      one did — which it must, since none of the 25 it newly understands carries a bracket yet. What it buys
      is that a bracket AUTHORED beside one now works; the 25 are a content pass of their own and are
      recorded in `docs/units-plan.md`. */
-  const U_RATE = "((?:\\s+(?:an?|per|each)\\s+(?:hour|second|minute|day|week|month|year)|\\s*/\\s*[hs])?)";
+  const U_RATE = "((?:\\s+(?:an?|per|each)\\s+(?:hour|second|minute|day|week|month|year|hectare)|\\s*/\\s*[hs])?)";
   const U_CONV_RX = new RegExp(U_RUN + "([\\s-]*" + U_DENOM + "(?:" + U_DIM + "[\\s-]+)?)(" + U_METRIC + ")" + U_RATE + "(\\s*)\\(([^()]{1,90})\\)", "gi");
   const U_BARE_RX = new RegExp(U_RUN + "(\\s*)\\(([^()]{1,90})\\)", "gi");
   function unitSystem() { return UNIT_SYSTEMS.includes(S.settings && S.settings.units) ? S.settings.units : "metric"; }
@@ -26634,6 +26637,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     setTimeout(() => { if (tourEl && TOUR_STEPS[tourAt] === st) tourGo(tourAt + 1); }, 0);
   }
 
+  /* Where the stylesheet put the tour card, read back off the computed style. A newer Chromium reports `flex-end` as `flow-end`
+     (and `flex-start` as `flow-start`), so the exact word is never compared: the docked card was then nudged like a centred one,
+     and on a phone the "A game a day" step went off the foot of the screen with its Next button (2026-12-22). */
+  const flexAt = (v, side) => v === "flex-" + side || v === "flow-" + side || v === side;
   let tourEl = null, tourAt = 0, _tourKeys = null, _tourWatch = null, _tourShift = [0, 0];
   function tourRunning() { return !!tourEl; }
   function tourStart(at) {
@@ -26802,7 +26809,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const smooth = prefersReducedMotion() ? "auto" : "smooth";
     const ov = tourEl, cardEl = ov.querySelector(".tour-card"), ovCS = getComputedStyle(ov);
     const r = t.getBoundingClientRect();
-    if (ovCS.alignItems !== "flex-end") {
+    if (!flexAt(ovCS.alignItems, "end")) {
       if (t.scrollIntoView && (r.top < 0 || r.bottom > innerHeight)) t.scrollIntoView({ block: "center", behavior: smooth });
       return;
     }
@@ -26825,7 +26832,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const list = typeof st.target === "function" ? st.target() : st.target;
     const ov = tourEl, cardEl = ov && ov.querySelector(".tour-card");
     const ovCS = ov && getComputedStyle(ov);
-    const dockTop = cardEl && ovCS.alignItems === "flex-end"
+    const dockTop = cardEl && flexAt(ovCS.alignItems, "end")
       ? innerHeight - (parseFloat(ovCS.paddingBottom) || 0) - cardEl.offsetHeight : Infinity;
     const fixed = (el) => { for (let n = el; n && n !== document.body; n = n.parentElement) if (getComputedStyle(n).position === "fixed") return true; return false; };
     let first = null;
@@ -26882,11 +26889,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        screen and there is nowhere for the nudge to move it, so the target spent most of the walkthrough
        underneath it. */
     const ovCS = getComputedStyle(ov);
-    const dock = ovCS.alignItems === "flex-end";
+    const dock = flexAt(ovCS.alignItems, "end");
     /* …and a CORNER step (the study page's, on a wide screen) is set top right by the stylesheet, which is
        read back the same way: align-items:flex-start and justify-content:flex-end. Such a card is not
        nudged either; it is where it is so as to stay off the study card. */
-    const top = ovCS.alignItems === "flex-start", right = ovCS.justifyContent === "flex-end";
+    const top = flexAt(ovCS.alignItems, "start"), right = flexAt(ovCS.justifyContent, "end");
     const baseTop = dock
       ? Math.round(innerHeight - (parseFloat(ovCS.paddingBottom) || 0) - ch)
       : top ? Math.round(parseFloat(ovCS.paddingTop) || 0)
@@ -44640,6 +44647,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       studyRevealId = null;
       qIdx = Number.isInteger(s.qi) ? s.qi : null;
       renderCard();
+      undoAt = Date.now();   // counted again from the end of the repaint, which on a slow device is longer than the window itself (2026-12-22)
       toast("Grade undone — here is the question again.");
     }
 
@@ -49862,9 +49870,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const prose = (s) => '<p class="ex-text">' + String(s).replace(/<(?!\/?(?:b|i|sup)\b)[^>]*>/g, "") + "</p>";
     /* …AND A LABEL OF ITS OWN AND FOOTNOTES IN ITS CELLS (2026-12-12, on request, wh-003: a table pairing Europe's divisions of the
-       Stone Age with Africa's). `label` replaces "Example" (plain text, 40 characters at most); a cell may carry b / i / br and the
+       Stone Age with Africa's). `label` replaces "Example" (plain text, 60 characters at most); a cell may carry b / i / br and the
        card's empty footnote markers, restored after escaping, so nothing else in a cell is ever markup. */
-    const label = typeof ex.label === "string" && ex.label.trim() ? ex.label.trim().slice(0, 40) : "Example";
+    const label = typeof ex.label === "string" && ex.label.trim() ? ex.label.trim().slice(0, 60) : "Example";   // 60 since 2026-12-22: at 40 the headings of 20 audited cards were cut mid-word (gr-254)
     const cell = (x) => esc(x).replace(/&lt;(\/?)(b|i)&gt;/g, "<$1$2>").replace(/&lt;br ?\/?&gt;/g, "<br>")
       .replace(/&lt;sup class="fn" data-fn="(\d+)"&gt;&lt;\/sup&gt;/g, '<sup class="fn" data-fn="$1"></sup>')
       /* and a hand-made glossary link (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state) */

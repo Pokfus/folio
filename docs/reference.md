@@ -9843,7 +9843,7 @@ cells are DATA and are escaped (the intro and note keep only `<b>`, `<i>`, `<sup
 A cell may also carry a hand-made glossary link, `<span class="ttip" data-k="Key">text</span>`, restored after escaping like the footnote markers (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state).
 file. `serializeCardData` carries it through the editor's export. Re-run after touching `cardExampleHTML`, the field
 lists or the `.card-example` rules: `node .claude/test-card-example.js`.
-**2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 40 characters), and a head or body cell may carry `<b>`, `<i>`, `<br>`
+**2026-12-12 (wh-003):** an optional `label` replaces "Example" (plain, ≤ 60 characters, 40 until 2026-12-22), and a head or body cell may carry `<b>`, `<i>`, `<br>`
 and the card's empty footnote markers — restored after escaping, so nothing else in a cell is markup; the refinement audits count those markers
 (`greece-audit.js` `exMarks`). wh-003's "Two ways to divide it" pairs Europe's divisions of the Stone Age with Africa's; `test-card-page-extras.js` §5.
 Every head and body cell, the intro and the note are glossary-linked, ONE PASS EACH (`processAbstract`, after `linkOverviewGloss`), so a term the

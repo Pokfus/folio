@@ -10,7 +10,7 @@ name: checks
 #
 #   fast   -- the eight suites and four checkers that need no browser. Seconds, no
 #             install, no network. This is the gate: it must stay green.
-#   browser-- the Playwright suites, in six shards (four in Oct 2026, six since Dec 2026). Slower and heavier than the gate; a red
+#   browser-- the Playwright suites, in seven shards (four in Oct 2026, seven since Dec 2026). Slower and heavier than the gate; a red
 #             suite fails its shard and the run, and is named (see the job).
 #
 # Playwright is installed HERE and never into the repo: the zero-dependency rule is
@@ -295,7 +295,10 @@ jobs:
       # the committed extract border-packs-source.json, and fails unless the rebuild is byte-identical.
       - name: check-border-packs --rebuild (Atlas v2, the border packs)
         if: ${{ !cancelled() }}
-        run: node .claude/atlas-build/check-border-packs.js --rebuild
+        # --rebuild runs build-history.js, which needs the pipeline's own libraries; without them every pack failed on a missing module (2026-11-21 to 12-22)
+        run: |
+          npm ci --prefix .claude/atlas-build --no-audit --no-fund
+          node .claude/atlas-build/check-border-packs.js --rebuild
       # A CARD WINDOW'S SET OF AREAS (2026-11-20, us-084's reservations): build-area-sets.js --check reads atlas/data/us-reservations.js offline — its sources header
       # equal to sources.json's Census entry, both parts present, every vertex inside the United States, the 200 KB budget (it regenerates byte for byte only where the source is cached).
       - name: build-area-sets --check (Atlas v2, a card window's set of areas)
@@ -640,6 +643,13 @@ jobs:
       # here is its question, answer, date line, tags and locator; what a term spends is its
       # key, dates, aliases and tags -- so the path now grows with the COUNT of things, not with
       # their prose, and the next raise should be a long way off.
+      # 3400 -> 5600 (22 Dec 2026). RED AGAIN for two months, unread, on a main nobody had green to
+      # compare with. Measured against the last green main (acc5fa9a, 18 October), at 4,830 KB:
+      # data.js +1,495 KB (7,026 -> 13,782 cards, about 0.2 KB a card), glossary.js +465 KB, app.js
+      # +387 KB, changelog.js +36 KB. All of it is ordinary growth, no file joined the path, and the only
+      # splits left (docs/eager-path.md, "A measured proposal for data.js") would save some 400 KB.
+      # The new ceiling leaves about 770 KB, still less than any step change it is there to catch.
+      # A smaller path now means a structural change to how cards load, which is the owner's decision.
       # 3300 -> 3400 (Sep 2026) bought the 229 Draw-the-flags cards,
       # which tripped the tripwire at 3301 KB -- one kilobyte over, which is what a generous
       # ceiling looks like when it is finally reached by ordinary growth rather than by a
@@ -659,7 +669,7 @@ jobs:
       - name: eager path size
         if: ${{ !cancelled() }}
         env:
-          EAGER_GZ_MAX_KB: "3400"
+          EAGER_GZ_MAX_KB: "5600"
         run: |
           node .claude/check-sizes.js | tee /tmp/sizes.txt
           gz=$(node .claude/check-sizes.js --json | node -e '
@@ -716,7 +726,7 @@ jobs:
   # cancel the other three. This job no longer carries `continue-on-error` (it did from Aug 2026, "a slow second opinion, not the gate"): the owner asked that a failing suite in any shard fail the
   # workflow. A red suite therefore means a red run; it is named, not hidden.
   browser:
-    name: Playwright suites (shard ${{ matrix.shard }} of 6)
+    name: Playwright suites (shard ${{ matrix.shard }} of 7)
     runs-on: ubuntu-latest
     # A CEILING, BECAUSE THE DEFAULT IS SIX HOURS AND THE RUNNER COUNT IS ONE (Sep 2026). A shard is predicted at 28 minutes at most with its install, so 40 is wide enough that a slow runner never fails on time
     # alone and narrow enough that a suite which HANGS (a `page.waitFor` on something that never appears is the shape) gives the runner back inside the hour instead of holding it until the afternoon.
@@ -732,7 +742,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5, 6]   # six since Dec 2026 (.claude/ci-shards.js SHARDS): four were predicted at 34 min, over the 28-min cap
+        shard: [1, 2, 3, 4, 5, 6, 7]   # seven since 2026-12-22, six before it (.claude/ci-shards.js SHARDS): four were predicted at 34 min, over the 28-min cap
     steps:
       - uses: actions/checkout@v4
 

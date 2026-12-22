@@ -126,6 +126,15 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
   check("the retired city layer and shape bundles are not fetched", !asked.some((u) => /\/cities\.js|\/coast\/|\/world\.js|\/lakes\.js/.test(u)), asked.filter((u) => /cities|coast|world\.js|lakes/.test(u)).join(","));
 
 
+  /* CHANGED 2026-12-22: a window opens on "Card", the card's own places alone (the scope switch, 2026-12-13, Card always the default since 2026-12-15, on request; docs/atlas-v2-card-windows.md):
+       the collection's places are the "Collection" button's, so the suite presses it, as a reader does. On Card first: none of the studied places is marked. */
+  const dotsNow = () => page.evaluate(() => document.querySelector(".map-card.map-loc")._folioMap.boxes().marks.length);
+  const cardDots = await dotsNow();
+  await page.click(".map-card.map-loc .mc-scope [data-scope=col]");
+  await page.waitForTimeout(2500);
+  const colDots = await dotsNow();
+  check("the window opens on the card's own place, and Collection adds the studied ones", colDots >= cardDots + 5, cardDots + " marks → " + colDots);
+
   // the sibling dots: count the red pixels the collection's other 54 places put on the globe
   const red = await page.evaluate(() => {
     const cv = document.querySelector(".map-card.map-loc .mc-canvas");
@@ -256,7 +265,13 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
      SHAPE of the red: one compact square, ~9px a side, and not the scattered dots of section 1's studied
      reader (292 px spread across the Aegean). A regression either way is visible here — a red mark with a
      wide bounding box is the old map back, and no red at all is the home city gone. */
-  const rmRed = await rng.evaluate(() => {
+  /* CHANGED 2026-12-22: read on Etruria (rm-023), a Roman card with no further places of its own. The Apennines (rm-002) now carry seven in `locator.also` (Rome, Cannae, Amatrice …, the
+     "places in the chain's history" its legend names), red dots that are the card's own and no earned place; there it is asserted that nothing but those is named. Read under Card AND
+     under Collection, which is where an earned place would be (the scope switch, 2026-12-13). */
+  const names02 = await rng.evaluate(() => { const c = window.CARD_DATA.find((q) => q.id === "rm-002"), F = document.querySelector(".map-card.map-loc")._folioMap; return { names: F.boxes().names.map((q) => q.text), own: [c.locator.name].concat((c.locator.also || []).map((a) => a.name)) }; });
+  check("the range's window names its own places and no other", names02.names.length > 1 && names02.names.every((n) => names02.own.includes(n)), JSON.stringify(names02));
+  const etr = await openCard("rm-023");
+  const redMark = () => etr.evaluate(() => {
     const cv = document.querySelector(".map-card.map-loc .mc-canvas");
     const d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
     let n = 0, x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
@@ -266,10 +281,15 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     }
     return { n: n, w: x1 - x0, h: y1 - y0, dpr: cv.width / cv.getBoundingClientRect().width };
   });
-  check("a reader who has studied nothing sees none of the collection's EARNED places",
-    rmRed.w < 16 * rmRed.dpr && rmRed.h < 16 * rmRed.dpr, JSON.stringify(rmRed));
-  check("...but the collection's home city is always on the map, as a square",
-    rmRed.n > 30 && rmRed.n < 130, JSON.stringify(rmRed));
+  for (const scope of ["Card", "Collection"]) {
+    if (scope === "Collection") { await etr.click(".map-card.map-loc .mc-scope [data-scope=col]"); await etr.waitForTimeout(2500); }
+    const rmRed = await redMark();
+    check(scope + ": a reader who has studied nothing sees none of the collection's EARNED places",
+      rmRed.w < 16 * rmRed.dpr && rmRed.h < 16 * rmRed.dpr, JSON.stringify(rmRed));
+    check(scope + ": ...but the collection's home city is always on the map, as a square",
+      rmRed.n > 30 && rmRed.n < 130, JSON.stringify(rmRed));
+  }
+  await etr.close();
 
   await rng.close();
 

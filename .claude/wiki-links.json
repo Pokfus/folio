@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-22T03:07Z",
+ "generated": "2026-12-22T09:02Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10537,
-  "redirect-broader": 971,
-  "redirect-variant": 563,
-  "section-redirect": 207,
-  "none": 1198,
+  "ok": 10577,
+  "redirect-broader": 969,
+  "redirect-variant": 564,
+  "section-redirect": 208,
+  "none": 1206,
   "disambig-resolved": 112,
-  "disambiguation": 130,
+  "disambiguation": 122,
   "list-page": 5,
   "search-match": 11,
   "no-article": 8
@@ -107067,6 +107067,350 @@
    "title": "Cytoplasm",
    "url": "https://en.wikipedia.org/wiki/Cytoplasm",
    "via": "answer",
+   "status": "ok"
+  },
+  "jp-551": {
+   "answer": "prefectures of Japan",
+   "title": "Prefectures of Japan",
+   "url": "https://en.wikipedia.org/wiki/Prefectures_of_Japan",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-552": {
+   "answer": "shizoku",
+   "title": "Shizoku",
+   "url": "https://en.wikipedia.org/wiki/Shizoku",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-553": {
+   "answer": "chitsuroku shobun",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Saigō Takamori",
+    "Kōke"
+   ]
+  },
+  "jp-554": {
+   "answer": "Haitōrei",
+   "title": "Haitō Edict",
+   "url": "https://en.wikipedia.org/wiki/Hait%C5%8D_Edict",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Haitōrei"
+  },
+  "jp-555": {
+   "answer": "shizoku rebellions",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Shizoku",
+    "Akizuki rebellion",
+    "Shinpūren rebellion",
+    "Saga Rebellion",
+    "Samurai"
+   ]
+  },
+  "jp-556": {
+   "answer": "Satsuma Rebellion",
+   "title": "Satsuma Rebellion",
+   "url": "https://en.wikipedia.org/wiki/Satsuma_Rebellion",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-557": {
+   "answer": "Battle of Shiroyama",
+   "title": "Battle of Shiroyama",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Shiroyama",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-558": {
+   "answer": "Conscription Ordinance",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-559": {
+   "answer": "Land Tax Reform",
+   "title": "Land Tax Reform",
+   "url": "https://en.wikipedia.org/wiki/Land_Tax_Reform",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-560": {
+   "answer": "yen",
+   "title": "Japanese yen",
+   "url": "https://en.wikipedia.org/wiki/Japanese_yen",
+   "via": "answer",
+   "status": "redirect-variant",
+   "from": "Yen"
+  },
+  "jp-511": {
+   "answer": "Kaitai Shinsho",
+   "title": "Kaitai Shinsho",
+   "url": "https://en.wikipedia.org/wiki/Kaitai_Shinsho",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-512": {
+   "answer": "wasan",
+   "title": "Wasan",
+   "url": "https://en.wikipedia.org/wiki/Wasan",
+   "via": "answer",
+   "status": "ok"
+  },
+  "jp-513": {
+   "answer": "Hiraga Gennai",
+   "title": "Hiraga Gennai",
+   "url": "https://en.wikipedia.org/wiki/Hiraga_Gennai",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-514": {
+   "answer": "bushidō",
+   "title": "Bushido",
+   "url": "https://en.wikipedia.org/wiki/Bushido",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-515": {
+   "answer": "Hagakure",
+   "title": "Hagakure",
+   "url": "https://en.wikipedia.org/wiki/Hagakure",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-516": {
+   "answer": "Bakumatsu",
+   "title": "Bakumatsu",
+   "url": "https://en.wikipedia.org/wiki/Bakumatsu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-517": {
+   "answer": "Kansei Reforms",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "section-redirect",
+   "from": "Kansei Reforms",
+   "target": "Emperor Kōkaku#Kansei Reforms"
+  },
+  "jp-518": {
+   "answer": "Tenpō Reforms",
+   "title": "Tenpō Reforms",
+   "url": "https://en.wikipedia.org/wiki/Tenp%C5%8D_Reforms",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-519": {
+   "answer": "Mizuno Tadakuni",
+   "title": "Mizuno Tadakuni",
+   "url": "https://en.wikipedia.org/wiki/Mizuno_Tadakuni",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-520": {
+   "answer": "Phaeton incident",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "HMS Phaeton (1782)",
+    "HMS Phaeton",
+    "Hendrik Doeff",
+    "Sakoku",
+    "Imperial Japanese Navy"
+   ]
+  },
+  "jp-561": {
+   "answer": "Iwakura Mission",
+   "title": "Iwakura Mission",
+   "url": "https://en.wikipedia.org/wiki/Iwakura_Mission",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-562": {
+   "answer": "Beiō kairan jikki",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Unexpected Destinations"
+   ]
+  },
+  "jp-563": {
+   "answer": "Guido Verbeck",
+   "title": "Guido Verbeck",
+   "url": "https://en.wikipedia.org/wiki/Guido_Verbeck",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-564": {
+   "answer": "o-yatoi gaikokujin",
+   "title": "Foreign government advisors in Meiji Japan",
+   "url": "https://en.wikipedia.org/wiki/Foreign_government_advisors_in_Meiji_Japan",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "O-yatoi gaikokujin"
+  },
+  "jp-565": {
+   "answer": "Seikanron",
+   "title": "Seikanron",
+   "url": "https://en.wikipedia.org/wiki/Seikanron",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-566": {
+   "answer": "Tōkyō tento",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Capital of Japan",
+    "Tentō Station",
+    "Abashiri Prison",
+    "Japanese pitch accent",
+    "JASDAQ"
+   ]
+  },
+  "jp-567": {
+   "answer": "Gregorian calendar",
+   "title": "Gregorian calendar",
+   "url": "https://en.wikipedia.org/wiki/Gregorian_calendar",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-568": {
+   "answer": "Six Great Imperial Tours",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Imperial Japanese Army",
+    "Hirohito",
+    "List of battleships of Japan",
+    "Katsura Imperial Villa",
+    "Shinjiro Yamamoto"
+   ]
+  },
+  "jp-569": {
+   "answer": "Freedom and People's Rights Movement",
+   "title": "Freedom and People's Rights Movement",
+   "url": "https://en.wikipedia.org/wiki/Freedom_and_People's_Rights_Movement",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-570": {
+   "answer": "Political Crisis of 1881",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Peruvian political crisis (2016–present)",
+    "2025 Perlis political crisis",
+    "2020–2022 Malaysian political crisis",
+    "Great Eastern Crisis",
+    "Freedom and People's Rights Movement"
+   ]
+  },
+  "jp-591": {
+   "answer": "Imperial Japanese Navy",
+   "title": "Imperial Japanese Navy",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Japanese_Navy",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-592": {
+   "answer": "Jakob Meckel",
+   "title": "Jakob Meckel",
+   "url": "https://en.wikipedia.org/wiki/Jakob_Meckel",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-593": {
+   "answer": "Yamagata Aritomo",
+   "title": "Yamagata Aritomo",
+   "url": "https://en.wikipedia.org/wiki/Yamagata_Aritomo",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-594": {
+   "answer": "independence of the supreme command",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "South East Asia Command",
+    "Burma Independence Army",
+    "First Indian National Army",
+    "Japanese occupation of the Dutch East Indies",
+    "Chief of Defence Force (Malaysia)"
+   ]
+  },
+  "jp-595": {
+   "answer": "sale of government enterprises",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-596": {
+   "answer": "Matsukata deflation",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": [
+    "Matsukata Masayoshi",
+    "Bank of Japan",
+    "Japanese yen",
+    "Japanese diaspora",
+    "Freedom and People's Rights Movement"
+   ]
+  },
+  "jp-597": {
+   "answer": "zaibatsu",
+   "title": "Zaibatsu",
+   "url": "https://en.wikipedia.org/wiki/Zaibatsu",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-598": {
+   "answer": "Iwasaki Yatarō",
+   "title": "Iwasaki Yatarō",
+   "url": "https://en.wikipedia.org/wiki/Iwasaki_Yatar%C5%8D",
+   "via": "glossary",
+   "status": "ok"
+  },
+  "jp-599": {
+   "answer": "Higher Civil Service Examination",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
+  },
+  "jp-600": {
+   "answer": "fukoku kyōhei",
+   "title": "Fukoku kyōhei",
+   "url": "https://en.wikipedia.org/wiki/Fukoku_ky%C5%8Dhei",
+   "via": "glossary",
    "status": "ok"
   }
  }

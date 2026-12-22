@@ -438,7 +438,13 @@ const holdRow = (page, match) => page.evaluate((m) => {
   // 4a. a card with a book quotation between its two background paragraphs reads all three, in order
   await sectionBtns("gr-130");
   const bgQuote = await page.evaluate(() => { window.__spoken = []; document.querySelector('.tts-play[data-tts="background"]').click(); return new Promise((r) => setTimeout(() => r(window.__spoken.join(" ")), 600)); });
-  const iA = bgQuote.indexOf("Iliad is a Greek epic"), iQ = bgQuote.indexOf("The wrath sing, goddess"), iB = bgQuote.indexOf("cannot have been composed");
+  // the three openings are read off the card itself: gr-130 was rewritten with another quotation, and the phrases pinned here were the old one's (2026-12-22)
+  const loaded = require("./card-io.js").loadCards(), all = Array.isArray(loaded) ? loaded : loaded.cards;
+  const il = all.find((c) => c.id === "gr-130");
+  const opening = (h) => String(h || "").replace(/<sup[^>]*>.*?<\/sup>/g, "").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim().slice(0, 24);
+  const at = (h) => (opening(h).length > 10 ? bgQuote.indexOf(opening(h)) : -1);
+  const paras = il.abstract.split(/<br>\s*<br>/);
+  const iA = at(paras[0]), iQ = at(il.quote.text), iB = at(paras[1]);
   check("the Background reads the quotation and the second paragraph too", iA >= 0 && iQ > iA && iB > iQ, [iA, iQ, iB].join());
 
   // 4b. while a section is playing a pause button appears beside its play button, and toggles pause / resume
