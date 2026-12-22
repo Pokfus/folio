@@ -579,11 +579,11 @@ Filled batch by batch, from the source each row names.
 | the Xiongnu: empire founded / Baideng / a chanyu submits / split / the northern Xiongnu defeated | 209 BCE / 200 BCE / 51 BCE / winter of 48 – 49 CE / 89 – 92 CE | <i>Shiji</i>; Major and Cook; de Crespigny (`wh-588`) |
 | Huns: reached Europe / Goths on the Danube / Nedao / Dengizich killed | c. 370 / 376 / 454 / 469 CE | Hakenbeck and Büntgen; Maenchen-Helfen; Marcellinus (`wh-589`) |
 | Attila: born / joint rule began / Bleda killed / Gaul / Italy / died | unknown, perhaps c. 400 (another view: the 410s) / c. 434 / 445 / 451 / 452 / 453 CE | Maenchen-Helfen; Kulikowski; Marcellinus (`wh-590`) |
-| Göktürks: founded / divided / eastern half falls / second khaganate / Orkhon stones / overthrown | 552 / 583 / 630 / 680s – 745 / 732 and 735 / 745 CE | Erkoç; Mackerras; Thomsen; Ross (`wh-591`) |
+| Göktürks: founded / divided / eastern half falls / western half defeated / second khaganate / Orkhon stones / overthrown | 552 / 583 / 630 / 659 / 680s – 745 / 732 and 735 / 745 CE | Erkoç; Di Cosmo et al.; Mackerras; Ross (`wh-591`) |
 | Khazars: khaganate / Arab victory / Sarkel / defeat by the Rus’ | c. 660 – 965 / 737 / c. 833 / 965 CE | Howard-Johnston; Bury; Dunlop (`wh-592`) |
 | Genghis Khan: born (tradition) / proclaimed khan / took Zhongdu / died | 1162 / 1206 / 1215 / August 1227 CE | Asia for Educators; Cleaves; Theobald; Fidarov (`wh-593`) |
 | Mongol Empire: founded / civil war | 1206 / 1260 – 1264 CE | Rashid al-Din; Cambridge History of the Mongol Empire; Theobald (`wh-594`) |
-| Mongol conquests: frame / Jin war / Rus’ / Baghdad / Ain Jalut / Song war ends | 1206 – 1279 / 1211 – 1234 / 1237 – 1240 / 1258 / 3 September 1260 / 1279 CE | Büntgen and Di Cosmo; Theobald; Di Cosmo et al. (`wh-595`; `wh-596` is `undatable`) |
+| Mongol conquests: frame / Western Xia submits / Jin war / Kalka / Rus’ / Baghdad / Ain Jalut / Song war ends | 1206 – 1279 / 1209 / 1211 – 1234 / 1223 / 1237 – 1240 / 1258 / 3 September 1260 / 1279 CE | Büntgen and Di Cosmo; Wright; Theobald; Maiorov; Di Cosmo et al. (`wh-595`; `wh-596` is `undatable`) |
 | Pax Mongolica: Rubruck / war cuts off the elder Polos / Pegolotti | 1253 – 1255 / 1260s / c. 1330 – 1340 CE | Rockhill; Yule; Yule and Cordier (`wh-596`, `undatable`) |
 | Siege of Baghdad: fighting began / caliph surrendered / caliph killed | 29 January / 10 February / 20 February 1258 CE | Rashid al-Din; De Re Militari; Yule (`wh-597`) |
 | Golden Horde: state / Özbeg Khan / civil war begins / Terek defeat / last remnant beaten | 1260s – 1502 / 1313 – 1341 / 1359 / 1395 / 1502 CE (`ru-100` counts Mongol rule over Rus’ from 1242) | Favereau and Pochekaev; Hautala; Schamiloglu; Landa; Bityukov (`wh-598`) |
