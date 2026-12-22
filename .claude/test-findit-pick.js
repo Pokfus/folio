@@ -188,7 +188,8 @@ async function run(browser, vp, label) {
   const q2 = await page.textContent("#mgQ");
   check(`2. round 2 is an area round ("${q2.slice(0, 50)}")`, /as it stood in/.test(q2));
   const landNow = await landOf(page), greyNow = greyOver(landNow), seen = new Map(), perView = new Map();   // perView: view → (state id → its sample in THAT view), for the pick's view and its other states
-  for (const v of [[15, 25, 0.95], [20, 38, 2.6], [12, 42, 4.5], [40, 33, 2.4], [30, 31, 3.4], [10, 43, 3.2], [60, 33, 2.4], [23, 39, 7], [12, 42, 6]]) {   // the Mediterranean, Egypt, Persia: wherever the year has states
+  for (const v of [[15, 25, 0.95], [20, 38, 2.6], [12, 42, 4.5], [40, 33, 2.4], [30, 31, 3.4], [10, 43, 3.2], [60, 33, 2.4], [23, 39, 7], [12, 42, 6],
+    [39, 37, 9], [25, 35.5, 14], [49, 32, 9], [114, 35, 6], [31, 26, 5]]) {   // the Mediterranean, Egypt, Persia: wherever the year has states; then, close to, the Bronze Age's few and small ones (2026-12-22, "Shang dynasty, 1323 BCE": the year has six in all, three found above) — Mitanni, Crete, Elam, the Shang, the Nile
     if (seen.size >= 7) break;
     await api(page, (h, v) => h._finditApi.win().setView(v[0], v[1], v[2]), v); await settle(page); await sleep(600);
     /* THE SAMPLE IS A FILL, NOT A LINE (2026-12-10; the deal of that day, "Find Han dynasty — as it stood in 7", on the phone): the first view is the whole globe, and at its limb a
@@ -200,19 +201,28 @@ async function run(browser, vp, label) {
   { /* after the views above: the year's history is in and drawn */ const f = await page.evaluate(() => { const a = window.AtlasEmbed.hub().ctl.fillAudit(); return { grey: a.grey, slotAlpha: a.slotAlpha }; }), g = [1, 3, 5].map((j) => parseInt(String(f.grey).substr(j, 2), 16)), want = landNow.map((v, i) => v + (g[i] - v) * f.slotAlpha);
     check("2. the grey this suite computes from atlas.js's constants is the controller's own (fillAudit().grey at its slotAlpha over the land, ±1)", near(greyNow, want, 1), JSON.stringify({ computed: greyNow.map(Math.round), audit: f })); }
   const states = [...seen.values()];
-  check(`2. at least five different states of the year are on the board (${states.length})`, states.length >= 5, [...seen.keys()].join(" "));
+  /* FIVE, OR EVERY STATE THE YEAR HAS WHERE IT HAS FEWER (2026-12-22): the deal follows the card pool, and one put the round in 1323 BCE, when the map draws four states. The count is the
+     Atlas's own: the polities of polity-index.js mapped in the question's year that the hub calls a state (Minoan Crete is a culture). */
+  const ym = /as it stood in ([\d,]+)( BCE)?/.exec(q2), yr = ym ? Number(ym[1].replace(/,/g, "")) * (ym[2] ? -1 : 1) : null;
+  const ofYear = await page.evaluate((ids) => ids.filter((i) => window.AtlasEmbed.hub().kindOfId(i) === "polity"), POLITIES.filter((p) => p[5].some((r) => r[0] <= yr && yr <= r[1])).map((p) => p[0]));
+  const need = Math.min(5, ofYear.length);
+  check(`2. at least five different states of the year are on the board, or all it has (${states.length} of ${ofYear.length})`, yr !== null && need >= 3 && states.length >= need, [...seen.keys()].join(" "));
   const same = states.filter((s) => near(s.rgb, greyNow, 1) && near(s.rgb, before, 1));
-  check(`2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): ${same.length} of ${states.length}`, same.length === states.length && states.length >= 5, JSON.stringify({ states: states.map((s) => s.rgb.join(",")), modern: before, grey: greyNow.map(Math.round), off: states.filter((s) => same.indexOf(s) < 0).map((s) => ({ ids: s.ids, view: s.view, at: [Math.round(s.x), Math.round(s.y)], ll: s.ll && s.ll.map((v) => +v.toFixed(2)), depth: Math.round(s.depth) })) }));
+  check(`2. ...and they sample to the SAME colour, the one grey, the colour round 1's modern country read (±1 per channel): ${same.length} of ${states.length}`, same.length === states.length && states.length >= need, JSON.stringify({ states: states.map((s) => s.rgb.join(",")), modern: before, grey: greyNow.map(Math.round), off: states.filter((s) => same.indexOf(s) < 0).map((s) => ({ ids: s.ids, view: s.view, at: [Math.round(s.x), Math.round(s.y)], ll: s.ll && s.ll.map((v) => +v.toFixed(2)), depth: Math.round(s.depth) })) }));
   if (SHOTS) { try { await page.screenshot({ path: path.join(SHOTS, `findit-pick-area-flat-${vp.width}.png`) }); } catch (e) {} }
   // a pick on a state: in the view that showed the most of them
   // among the CLOSER views (zoom ≥ 2): on the whole globe (the first view, zoom 0.95) no state of a phone's board holds a sample point GLOW_REACH px clear of its outline
   const byView = new Map(), closer = [...perView.keys()].some((k) => Number(k.split(",")[2]) >= 2 && perView.get(k).size); for (const [k, m] of perView) { if (!m.size || (Number(k.split(",")[2]) < 2 && closer)) continue; byView.set(k, m.size); }
-  const bestView = [...byView.entries()].sort((a, b) => b[1] - a[1])[0][0].split(",").map(Number);
+  let inView = [], bestView = null;
+  for (const [bv] of [...byView.entries()].sort((a, b) => b[1] - a[1])) {   // the fullest view first; a year of small states may have room for a sample only in a closer one
+  bestView = bv.split(",").map(Number);
   await api(page, (h, v) => h._finditApi.win().setView(v[0], v[1], v[2]), bestView); await settle(page); await sleep(600);
-  let inView = [];   // the states of this view with room round them: a fill pixel beyond the outline's glow (GLOW_REACH px of the state's own ids all round it; 10 px of flat colour, else 5, else 2, else none)
+    // the states of this view with room round them: a fill pixel beyond the outline's glow (GLOW_REACH px of the state's own ids all round it; 10 px of flat colour, else 5, else 2, else none)
   for (const rad of [10, 5, 2, 0]) {
     const here = new Map(); for (const s of await findPoint(page, (ids) => ids.filter((i) => /^(pol|ext):/.test(i)).length === 1, rad, 0, GLOW_REACH, null, "state")) { const id = s.ids.find((i) => /^(pol|ext):/.test(i)); if (s.kinds[s.ids.indexOf(id)] === "polity" && !here.has(id)) here.set(id, s); }
     inView = [...here.values()]; if (inView.length) break;
+  }
+  if (inView.length) break;
   }
   const T = inView[0];
   check(`2. a state with ${GLOW_REACH} px of its own ground round a sample point is on the board`, !!T, T ? T.ids.join(" ") : "none");
@@ -253,6 +263,7 @@ async function run(browser, vp, label) {
   await ctx.close();
 }
 
+const POLITIES = (() => { const w = {}; new Function("window", require("fs").readFileSync(require("path").join(__dirname, "..", "atlas", "data", "polity-index.js"), "utf8"))(w); return w.ATLAS_POLITY_INDEX.polities; })();   // [id, name, …, [[from, to], …], …]
 (async () => {
   const srv = await WE.serve(path.resolve(__dirname, ".."), 5631); base = srv.base;
   const browser = await WE.launch(chromium, LAUNCH);

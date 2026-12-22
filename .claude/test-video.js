@@ -41,9 +41,9 @@ function check(name, ok, extra) {
   else { fail++; console.log("FAIL  " + name + (extra ? "  " + extra : "")); }
 }
 async function closeGloss(page) {
-  while (await page.locator(".gloss-win .gloss-close").count()) {
+  for (let n; (n = await page.locator(".gloss-win .gloss-close").count());) {
     await page.locator(".gloss-win .gloss-close").first().click();
-    await page.waitForTimeout(280);
+    await page.waitForFunction((k) => document.querySelectorAll(".gloss-win .gloss-close").length < k, n, { timeout: 15000 });   // until it is out of the page, as in test-sources.js (2026-12-22)
   }
 }
 /* ---- a glossary popup, and a study card, without the home page's discovery row ----
