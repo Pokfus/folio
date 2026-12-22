@@ -673,9 +673,10 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Acharnae | the first invasion camped there in summer 431 BCE; the Thirty’s army camped near it 404/403 BCE; theatre built in the 4th century BCE | Thucydides 2.19–23; Diodorus 14.32–33; Ephorate of Antiquities of East Attica (`gr-532`) |
 | Plague of Athens | broke out 430 BCE, lasted two years; returned in the winter of 427/426 BCE for at least a year; disease unknown | Thucydides 2.47, 3.87; Littman 2009; Papagrigorakis 2006 against Shapiro 2006 (`gr-533`) |
 | Pericles’ last year | fined 430 BCE and soon elected general again; died in the autumn of 429 BCE, 2 years and 6 months into the war | Thucydides 2.65; Perrin’s notes on *Pericles* 34, 37–38 (`gr-534`) |
-| Cleon | the Mytilene decree 427 BCE; Sphacteria 425 BCE; the *Knights* 424 BCE; killed at Amphipolis 422 BCE | Lendering, Livius; Thucydides (`gr-535`) |
-| Revolt of Mytilene; the debate | revolt 428 BCE; surrender and the debate 427 BCE (the spear butt from Lesbos 428/427 BCE) | Thucydides 3.2–50; Princeton Encyclopedia; Ostwald 1979; Attic Inscriptions Online (`gr-536`, `gr-537`) |
-| Siege of Plataea | 429 – 427 BCE; the breakout in the second winter | Thucydides 2.71 – 3.68; Kulesza 2022 (`gr-538`) |
+| Cleon | birth unknown; the Mytilene decree 427 BCE; Sphacteria 425 BCE; Aristophanes’ *Knights* 424 BCE; killed outside Amphipolis 422 BCE | Thucydides 3.36, 4.38, 5.10; Hall 2018 (`gr-535`) |
+| Revolt of Mytilene | revolt 428 BCE; surrender 427 BCE; just over 1,000 executed by Thucydides, a number one editor would change to 30 | Thucydides 3.2–50; Diodorus 12.55; Loeb Thucydides, vol. 2, 87n (`gr-536`) |
+| Mytilenean Debate | 427 BCE, the day after the first decree | Thucydides 3.36–50; Ostwald 1979 (`gr-537`) |
+| Siege of Plataea | 429 – 427 BCE; the breakout in the winter of 428/427 BCE; Plataea restored after the peace of 386 BCE | Thucydides 2.71–78, 3.20–24, 3.52–68; Konecny, Aravantinos and Marchese 2013 (`gr-538`) |
 | Pylos; Sphacteria | 425 BCE; Pylos held by Athens until 409/408 BCE | Thucydides 4.2–41; McAllister, Princeton Encyclopedia (`gr-539`, `gr-540`) |
 | Brasidas | saved Methone 431 BCE; marched north 424 BCE; killed at Amphipolis 422 BCE | Thucydides; Lendering, Livius (`gr-541`) |
 | Amphipolis; Eion | the Nine Ways disaster 465 BCE; Amphipolis founded 437/436 BCE (437 BCE in the Princeton Encyclopedia, 438/437 BCE on Odysseus); taken by Brasidas 424 BCE; by Philip II 357 BCE; Eion taken by Cimon 476/475 BCE (`gr-456`), held by Thucydides 424 BCE, Cleon's base 422 BCE | Lendering, Livius; Princeton Encyclopedia; Thucydides (`gr-542`, `gr-544`) |
@@ -1918,7 +1919,7 @@ gr-534: 430; 429
 gr-535: 427; 425; 422
 gr-536: 428; 427
 gr-537: 427
-gr-538: 429; 427
+gr-538: 429; 428; 427
 gr-539: 425
 gr-540: 425
 gr-541: 431; 424; 422
