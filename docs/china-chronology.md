@@ -584,10 +584,9 @@ stood on main on 2026-11-12 (the years only; ages, days and months left out), an
 
 ## Sixteen Kingdoms to the Tang (the fourth hundred)
 
-Filled batch by batch from `cnh-301` (B31 on). **The protected lines** of the fourth hundred's individuals
-(`cnh-302`, `309`, `312`, `316`–`322`, `327`, `333`, `341`, `344`, `349`, `354`, `356`, `357`, `371`, `373`, `375`, `377`,
-`382`, `383`, `388`, `391`–`394`, `396`) are pinned below to their lines as they stood on main on 2026-11-13 (the years
-only; ages, days and months left out), and are not rows of this table.
+Filled batch by batch from `cnh-301` (B31 on), and rebuilt card by card in the combined audit of December 2026
+(`docs/full-audits/cnh-301-400.md`). **No line of this hundred is protected any more**: the individuals' cards are pinned
+below like the others, to the years that a source opened for the audit prints.
 
 | event | the collection says | source |
 |---|---|---|
@@ -792,7 +791,7 @@ Filled batch by batch from `cnh-501` (B51 on). **The protected lines** of the si
 `565`, `569`, `575`, `576`, `578`, `587`–`589`, `593`) are pinned below to their lines as they stood on main on 2026-11-14
 (the years only, both years of an "X, or Y" death; ages, days and months left out), and are not rows of this table.
 Dates already set elsewhere that this hundred must agree with: the Yuan driven north 1368 (`cnh-483`), Khanbaliq taken
-1368 (`cnh-487`), the Grand Canal's northern rebuild 1283 – 1291 (`cnh-350`), the two-tax system superseded by the
+1368 (`cnh-487`), the Grand Canal's northern rebuild 1283 – 1293 (`cnh-350`), the two-tax system superseded by the
 single whip 1581 (`cnh-381`), the examinations ended 1905 (`cnh-348`, `cnh-427`).
 
 | event | the collection says | source |
