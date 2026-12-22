@@ -485,10 +485,12 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Sappho | exile in Sicily c. 602 – 592 BCE: the Parian Marble’s year is lost, so “598 BCE” should go | Sir 2020, 162 n. 564 (`gr-354`) |
 | Sappho | the Suda’s 612 – 609 BCE may be a birth or a prime; no birth or death year is attested | Suda sigma 107; Sir 2020, 163 (`gr-354`) |
 | Pittacus | about 10 years’ rule: 597/6–588/7 BCE from Diogenes’ figures, 589–579 or 587–579 BCE in modern reckonings; “587 – 579” should not stand as a fact | Sir 2020, 113 n. 368, 163; Rackham’s note on Politics 1285a (`gr-355`) |
-| Mimnermus | the Suda's floruit, 37th Olympiad, 632 – 629 BCE; one edition prefers the mid-7th century BCE | Suda; Brown's review of Allen (`gr-357`) |
-| Theognis | the Suda's date 544 – 541 BCE; poems reaching back to the later 7th century BCE and forward to the Persian invasion | Suda; De Martin 2022 (`gr-358`) |
+| Lesbos | five cities in Herodotus 1.151 (Arisba the sixth, enslaved); revolt of Mytilene 428 – 427 BCE, as gr-536/537 | Herodotus; Hansen 2010, 500; Sir 2020, 158 (`gr-356`) |
+| Mimnermus | 7th c. BCE; Suda's floruit 632 – 629 BCE; majority view now births him c. 670 – 660 BCE; Smyrna preferred to Colophon | Emiliani 2020, 4–10 (`gr-357`) |
+| Theognis | Suda's date 544 – 541 BCE, a probable ancient guess; later 7th to 6th century BCE, disputed; mainland Megara the likelier | Figueira 1985; Suda On Line theta 136; Spelman 2021, 136 (`gr-358`) |
+| Anacreon | second half of the 6th century BCE; no birth or death date; Teos taken c. 540 BCE (gr-384), not 545; Athens until 514 BCE | Cingano 2022; Baumbach and Dümmler 2014, 2 (`gr-359`) |
 | Anacreon | left Teos with its people for Abdera when Harpagus took it; no year, since Smyth's 545 BCE disagrees with the c. 540 BCE that `gr-384` gives the conquest | Smyth 1900; Dandamayev, "Harpagos" (`gr-359`, `gr-384`) |
-| Ibycus | the Suda's 54th Olympiad, 564 – 561 BCE; Eusebius's 536 – 533 BCE | Suda On Line (`gr-360`) |
+| Ibycus | 6th century BCE, disputed; Suda 564 – 561 BCE; Eusebius Ol. 60, 540/539 BCE (Cingano 2022; Ornaghi 2008), not 536 – 533 as Suda On Line's note has it; song for Polycrates c. 540 – 530 BCE | Cingano 2022 (`gr-360`) |
 | Stesichorus | the Suda's birth 632 – 629 BCE and death 556 – 553 BCE; his career in the first half of the 6th century BCE | Suda; D'Alessio's review of Davies and Finglass (`gr-361`) |
 | Simonides | the Suda's birth 556 – 553 BCE (or 532 – 529 BCE) and death 468 – 465 BCE; an elegy papyrus published 1992 CE | Suda; Nobili 2011 (`gr-362`) |
 | Symposium | no year: reclining at a feast known to Alcman in the 7th century BCE; the line is empty | Hamilton's review of Murray (`gr-363`) |
@@ -1707,11 +1709,11 @@ gr-352: 700; 600; 540; 537
 gr-353: 700; 600; 648; 647; 300; 200; 1974
 gr-354: 612; 609; 602; 592
 gr-355: 612; 609; 597; 579
-gr-356: 676
+gr-356: 428; 427
 gr-357: 632; 629
 gr-358: 544; 541
-gr-359: 1554
-gr-360: 564; 561; 536; 533
+gr-359: 550; 500; 1554
+gr-360: 564; 561
 gr-361: 632; 629; 556; 553
 gr-362: 556; 553; 468; 465
 gr-364: 500
