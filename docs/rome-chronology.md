@@ -654,10 +654,11 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the First Battle of Bedriacum / the camp surrendered | 14 April (Livius; Ramsay's note) or 15 April 69 CE (Henderson) / the day after | `rm-459` |
 | Vitellius: born / proclaimed | 15 CE / 2 January 69 CE | `rm-460` |
 | Titus: born / reigned / died | 30 December 39 CE (most scholars; Suetonius's year gives 41) / 24 June 79 – 13 September 81 CE / 13 September 81 CE | `rm-471` |
-| Masada: seized / fell | 66 CE / 73 CE (Schürer, Momigliano; others 74 CE) | `rm-472` |
+| Masada: seized / fell | 66 CE / 73 or 74 CE (Schürer and Momigliano: 73) | `rm-472` |
 | the fiscus Iudaicus: imposed / Domitian's exaction / Nerva's coins | 70 CE / 81 – 96 CE / 96 CE | `rm-473` |
 | the Arch of Titus: built / the triumph shown / rebuilt | after 81 CE / 71 CE / 1822 | `rm-474` |
 | the Colosseum: begun / dedicated / last hunts | c. 70 CE / 80 CE / 523 CE | `rm-475`, `rm-476` |
+| the Liber Spectaculorum: published | 80 CE (the usual view) or c. 83 – 85 CE, under Domitian (Buttrey) | `rm-476` |
 | the eruption of Vesuvius | 24 August 79 CE (the manuscripts) or 24 October 79 CE (the autumn case) | `rm-477` |
 | Pompeii: colony / earthquake / buried / found | 80 BCE / 62 CE (Tacitus; Seneca's consuls give 63) / 79 CE / 1748 | `rm-478` |
 | Herculaneum: buried / theatre found / dig began / papyri found | 79 CE / 1709 / 1738 / 1752 | `rm-479` |
@@ -667,9 +668,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the arcanum imperii: the years / the Histories written | 68 – 69 CE / c. 104 – 109 CE (the Loeb editor) | `rm-463` |
 | the revolt of the Batavi | 69 – 70 CE | `rm-464` |
 | Vespasian: born / reigned / died | 17 November 9 CE / 69 – 79 CE / 23 June (Suetonius) or 24 June 79 CE (the Cambridge Ancient History) | `rm-465` |
-| the lex de imperio Vespasiani: the Senate's vote / shown by Cola di Rienzo / to the Capitol | 69 CE / 1347 / 1576 | `rm-466` |
+| the lex de imperio Vespasiani: the Senate's vote / shown by Cola di Rienzo / to the Capitol | December 69 CE, probably law early in 70 CE / before May 1347 / 1576 | `rm-466` |
 | the fiscus: a central chest / fiscal courts | 41 – 54 CE (one older view) / 53 CE | `rm-467` |
-| adlectio: Claudius censor / the Flavian censors / Domitian censor for life | 47 – 48 CE / 73 – 74 CE / 85 CE | `rm-468` |
+| adlectio: Claudius censor / the Flavian censors / Domitian censor for life | 47 – 48 CE / 73 – 74 CE / 85 CE (Trajan dropped the title) | `rm-468` |
 | the siege of Jerusalem / the outer wall taken | April – September 70 CE / May 70 CE | `rm-469` |
 | the Second Temple: built / Herod's rebuilding / destroyed | 520 – 516 BCE / 20 – 19 BCE / 70 CE | `rm-470` |
 | Domitian: born / reigned / killed | 24 October 51 CE / 81 – 96 CE / 18 September 96 CE | `rm-481`, `rm-489`, `rm-490` |
