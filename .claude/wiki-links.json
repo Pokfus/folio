@@ -1,17 +1,16 @@
 {
- "generated": "2026-12-22T03:03Z",
+ "generated": "2026-12-22T03:07Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10530,
-  "redirect-broader": 970,
-  "redirect-variant": 562,
+  "ok": 10537,
+  "redirect-broader": 971,
+  "redirect-variant": 563,
   "section-redirect": 207,
-  "none": 1207,
-  "disambig-resolved": 111,
+  "none": 1198,
+  "disambig-resolved": 112,
   "disambiguation": 130,
   "list-page": 5,
   "search-match": 11,
-  "undefined": 1,
   "no-article": 8
  },
  "cards": {
@@ -42953,9 +42952,9 @@
    "status": "ok"
   },
   "eg-104": {
-   "answer": "Hemiunu",
-   "title": "Hemiunu",
-   "url": "https://en.wikipedia.org/wiki/Hemiunu",
+   "answer": "Great Pyramid of Giza",
+   "title": "Great Pyramid of Giza",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
    "via": "glossary",
    "status": "ok"
   },
@@ -42995,9 +42994,9 @@
    "status": "ok"
   },
   "eg-110": {
-   "answer": "Khafre Enthroned",
-   "title": "Khafre Enthroned",
-   "url": "https://en.wikipedia.org/wiki/Khafre_Enthroned",
+   "answer": "Great Sphinx of Giza",
+   "title": "Great Sphinx of Giza",
+   "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
    "via": "glossary",
    "status": "ok"
   },
@@ -43072,10 +43071,10 @@
    "status": "ok"
   },
   "eg-120": {
-   "answer": "Abu Gorab",
-   "title": "Abu Gorab",
-   "url": "https://en.wikipedia.org/wiki/Abu_Gorab",
-   "via": "glossary",
+   "answer": "Egyptian sun temple",
+   "title": "Egyptian sun temple",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_sun_temple",
+   "via": "answer",
    "status": "ok"
   },
   "eg-121": {
@@ -43221,11 +43220,12 @@
    "status": "ok"
   },
   "eg-141": {
-   "answer": "Heracleopolis Magna",
-   "title": "Heracleopolis Magna",
-   "url": "https://en.wikipedia.org/wiki/Heracleopolis_Magna",
+   "answer": "First Intermediate Period",
+   "title": "First Intermediate Period of Egypt",
+   "url": "https://en.wikipedia.org/wiki/First_Intermediate_Period_of_Egypt",
    "via": "glossary",
-   "status": "ok"
+   "status": "redirect-variant",
+   "from": "First Intermediate Period"
   },
   "eg-142": {
    "answer": "Seventh Dynasty of Egypt",
@@ -43242,11 +43242,12 @@
    "status": "ok"
   },
   "eg-144": {
-   "answer": "Meryibre Khety",
-   "title": "Meryibre Khety",
-   "url": "https://en.wikipedia.org/wiki/Meryibre_Khety",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "9th Dynasty of Egypt",
+   "title": "Ninth Dynasty of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Ninth_Dynasty_of_Egypt",
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "9th Dynasty of Egypt"
   },
   "eg-145": {
    "answer": "Tenth Dynasty of Egypt",
@@ -43291,9 +43292,9 @@
    "status": "ok"
   },
   "eg-151": {
-   "answer": "Khety I",
-   "title": "Khety I (nomarch)",
-   "url": "https://en.wikipedia.org/wiki/Khety_I_(nomarch)",
+   "answer": "Asyut",
+   "title": "Asyut",
+   "url": "https://en.wikipedia.org/wiki/Asyut",
    "via": "glossary",
    "status": "ok"
   },
@@ -43432,11 +43433,12 @@
    "status": "ok"
   },
   "eg-171": {
-   "answer": "Prophecy of Neferti",
-   "title": "Prophecy of Neferti",
-   "url": "https://en.wikipedia.org/wiki/Prophecy_of_Neferti",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Middle Kingdom",
+   "title": "Middle Kingdom of Egypt",
+   "url": "https://en.wikipedia.org/wiki/Middle_Kingdom_of_Egypt",
+   "via": "disambiguation",
+   "status": "disambig-resolved",
+   "from": "Middle Kingdom"
   },
   "eg-172": {
    "answer": "Meketre",

@@ -26,21 +26,21 @@ accepted only when the title IS the answer. Nothing is guessed.
 
 | status | cards | meaning |
 |---|---:|---|
-| `ok` | 10530 | the title is the article |
-| `redirect-variant` | 562 | spelling / plural / qualifier differed; same subject |
-| `disambig-resolved` | 111 | chosen from a disambiguation page by hint words — listed below |
+| `ok` | 10537 | the title is the article |
+| `redirect-variant` | 563 | spelling / plural / qualifier differed; same subject |
+| `disambig-resolved` | 112 | chosen from a disambiguation page by hint words — listed below |
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
-| `redirect-broader` | 970 | redirected to a differently named article — listed below, a glance each |
+| `redirect-broader` | 971 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
 | `section-redirect` | 207 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 130 | only a disambiguation page; no link could be chosen |
-| `none` | 1207 | nothing matched; no link |
+| `none` | 1198 | nothing matched; no link |
 
-**12192 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
+**12201 of 13742 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
 simply does not render for it.
 
-## Redirected to a differently named article — check each (970)
+## Redirected to a differently named article — check each (971)
 
 The answer redirects to an article with another name. Most are the same subject under Wikipedia's preferred title; a few will be a broader article the term is only a part of. Strike a line here and set that card's entry to `none` in `wiki-links.json` where the target is too broad.
 
@@ -171,6 +171,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `eg-069` **Shunet el-Zebib** → [Shunet El Zebib](https://en.wikipedia.org/wiki/Shunet_El_Zebib) (from `Shunet el-Zebib`)
 - `eg-072` **royal titulary** → [Ancient Egyptian royal titulary](https://en.wikipedia.org/wiki/Ancient_Egyptian_royal_titulary) (from `Royal titulary`)
 - `eg-094` **Step Pyramid of Djoser** → [Pyramid of Djoser](https://en.wikipedia.org/wiki/Pyramid_of_Djoser) (from `Step Pyramid of Djoser`)
+- `eg-144` **9th Dynasty of Egypt** → [Ninth Dynasty of Egypt](https://en.wikipedia.org/wiki/Ninth_Dynasty_of_Egypt) (from `9th Dynasty of Egypt`)
 - `eg-160` **Admonitions of Ipuwer** → [Ipuwer Papyrus](https://en.wikipedia.org/wiki/Ipuwer_Papyrus) (from `Admonitions of Ipuwer`)
 - `eg-187` **Lahun Papyri** → [Kahun Papyri](https://en.wikipedia.org/wiki/Kahun_Papyri) (from `Lahun Papyri`)
 - `eg-225` **Tell el-Maskhuta** → [Pithom](https://en.wikipedia.org/wiki/Pithom) (from `Tell el-Maskhuta`)
@@ -1015,7 +1016,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `ww2-980` **Luxembourg Agreement** → [Reparations Agreement between Israel and the Federal Republic of Germany](https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany) (from `Luxembourg Agreement`)
 - `ww2-994` **National World War II Memorial** → [World War II Memorial](https://en.wikipedia.org/wiki/World_War_II_Memorial) (from `National World War II Memorial`)
 
-## Settled from a disambiguation page (111)
+## Settled from a disambiguation page (112)
 
 The answer alone is a disambiguation page; the link below was chosen because its qualifier matched the card's own question or the collection's hints.
 
@@ -1032,6 +1033,7 @@ The answer alone is a disambiguation page; the link below was chosen because its
 - `cnh-373` **Emperor Xuanzong** → [Emperor Xuanzong of Tang](https://en.wikipedia.org/wiki/Emperor_Xuanzong_of_Tang) (via the disambiguation page `Xuanzong`)
 - `cnh-948` **Huang Quan** → [Huang Quan (painter)](https://en.wikipedia.org/wiki/Huang_Quan_(painter)) (via the disambiguation page `Huang Quan`)
 - `ec-032` **specialisation** → [Division of labour](https://en.wikipedia.org/wiki/Division_of_labour) (via the disambiguation page `Specialization`)
+- `eg-171` **Middle Kingdom** → [Middle Kingdom of Egypt](https://en.wikipedia.org/wiki/Middle_Kingdom_of_Egypt) (via the disambiguation page `Middle Kingdom`)
 - `eg-527` **Demotic** → [Demotic Egyptian language](https://en.wikipedia.org/wiki/Demotic_Egyptian_language) (via the disambiguation page `Demotic`)
 - `eg-565` **Alexander IV** → [Alexander IV of Macedon](https://en.wikipedia.org/wiki/Alexander_IV_of_Macedon) (via the disambiguation page `Alexander IV`)
 - `eg-743` **ka** → [Ka (pharaoh)](https://en.wikipedia.org/wiki/Ka_(pharaoh)) (via the disambiguation page `Ka`)
@@ -1504,7 +1506,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1207)
+## No article found (1198)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -2437,13 +2439,8 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `rm-041` **Etruscan sea power** — search suggests `Etruscan civilization`, `Etruscan history`, `Roman Kingdom`, `History of Rome`, `Etruria`
 - `rm-045` **Etruscan influence on Rome** — search suggests `Etruscan civilization`, `History of Rome`, `Etruscan architecture`, `Etruscan art`, `Etruscan language`
 - `rm-062` **calendar of Numa** — search suggests `Numa Pompilius`, `Roman calendar`, `Roman Kingdom`, `Julian calendar`, `Ancient Rome`
-- `rm-078` **expulsion of the kings** — search suggests `Expulsions and exoduses of Jews`, `Alhambra Decree`, `Hero of Rome`, `Overthrow of the Roman monarchy`, `History of Rome (Livy)`
 - `rm-1000` **Four Books of Architecture** — search suggests `I quattro libri dell'architettura`, `Ancient Roman architecture`, `Rome`, `Biblical canon`, `Etruscan architecture`
-- `rm-122` **stipendium** — search suggests `Pay (Roman army)`, `Taxation in ancient Rome`, `Bernhard Cella`, `Johann Heinrich Wilhelm Tischbein`, `Tributum soli`
 - `rm-126` **geese of the Capitol** — search suggests `Capitoline Hill`, `Sack of Rome (390 BC)`, `Roman goose`, `Guard goose`, `Juno (mythology)`
-- `rm-128` **Licinio-Sextian laws** — search suggests `Licinio-Sextian rogations`, `List of Roman laws`, `Marcus Furius Camillus`, `Roman consul`, `Plautia gens`
-- `rm-129` **Lex Genucia** — search suggests `Roman Republic`, `Patrician (ancient Rome)`, `Genucia gens`, `List of Roman laws`, `Licinio-Sextian rogations`
-- `rm-134` **Lex Poetelia** — search suggests `Lex Poetelia Papiria`, `Poetelia gens`, `Index of ancient Rome–related articles`, `Sexuality in ancient Rome`, `Slavery in ancient Rome`
 - `rm-158` **Roman conquest of Etruria** — search suggests `Ancient Rome`, `Roman–Etruscan Wars`, `History of Rome`, `Duchy of Rome`, `Religion in ancient Rome`
 - `rm-159` **Roman conquest of Umbria and Picenum** — search suggests `Roman Italy`, `Roman province`, `Pompey`, `Roman expansion in Italy`, `Colonia (Roman)`
 - `rm-162` **Roman conquest of Cisalpine Gaul** — search suggests `Cisalpine Gaul`, `Gallic Wars`, `Roman expansion in Italy`, `Boii (Cisalpine Gaul)`, `Sack of Rome (390 BC)`
@@ -2455,22 +2452,18 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `rm-195` **African expedition of 256 BCE** — search suggests `Ancient Africa`, `March on Rome (88 BC)`, `Ships of ancient Rome`, `List of conflicts in Europe`, `Tell es-Sultan`
 - `rm-201` **Roman annexation of Sicily** — search suggests `Ancient Rome`, `Sicily`, `Greece in the Roman era`, `History of Rome`, `History of Sicily`
 - `rm-204` **seizure of Sardinia and Corsica** — search suggests `Rome`, `Treaty of Lutatius`, `Republic of Genoa`, `Hamilcar Barca`, `Punic Wars`
-- `rm-205` **Barcid conquest of Spain** — search suggests `Barcid conquest of Hispania`, `Barcids`, `Hannibal`, `Iberian Peninsula`, `Hamilcar Barca`
 - `rm-220` **Rome after Cannae** — search suggests `Battle of Cannae`, `Cannae`, `Legate (ancient Rome)`, `The History of Rome (podcast)`, `Fall of the Western Roman Empire`
 - `rm-221` **defection of Capua** — search suggests `Siege of Capua (211 BC)`, `Hannibal`, `Second Punic War`, `Battle of Cannae`, `Roman Republic`
 - `rm-223` **Spanish campaigns of the Scipios** — search suggests `Scipio Africanus`, `Roman Republic`, `Scipio Aemilianus`, `Santiago Posteguillo`, `Pantheon, Rome`
-- `rm-225` **capture of New Carthage** — search suggests `Capture of Carthage (439)`, `Battle of New Carthage`, `Roman Carthage`, `Treaties between Rome and Carthage`, `Siege of Carthage (Third Punic War)`
 - `rm-227` **Hasdrubal's march into Italy** — search suggests `Hasdrubal Barca`, `Battle of the Metaurus`, `Roman Republic`, `Socii`, `Hasdrubal Gisco`
 - `rm-229` **Scipio's African campaign** — search suggests `Scipio Africanus`, `Scipio Aemilianus`, `Roman Republic`, `Publius Cornelius Lentulus Scipio`, `Siege of Carthage (Third Punic War)`
 - `rm-232` **Peace of 201 BCE** — search suggests `201 BC`, `Roman triumph`, `Hellenistic Palestine`, `List of conflicts in Europe`, `Ships of ancient Rome`
 - `rm-233` **Italy after Hannibal** — search suggests `Hannibal`, `Hannibal's crossing of the Alps`, `Hannibal's March on Rome`, `Battle of Zama`, `Quintus Fabius Maximus Verrucosus`
 - `rm-236` **Conference of Naupactus** — search suggests `Roman Empire`, `Battle of Naupactus`, `Ships of ancient Rome`, `First Macedonian War`, `Philip V of Macedon`
 - `rm-243` **Freedom of the Greeks** — search suggests `Greece in the Roman era`, `Greece in the Hellenistic period`, `Roman–Seleucid war`, `Pontic Greeks`, `Greeks`
-- `rm-246` **Battle of Thermopylae, 191 BCE** — search suggests `Fall of the Western Roman Empire`, `Battle of Magnesia`, `Sarissa`, `Greece in the Hellenistic period`, `191 BC`
 - `rm-253` **settlement of Macedonia** — search suggests `Fourth Macedonian War`, `Rome`, `Macedonia (ancient kingdom)`, `Macedonia (Roman province)`, `North Macedonia`
 - `rm-254` **Day of Eleusis** — search suggests `Eleusinian Mysteries`, `Cyclopes`, `Greco-Roman mysteries`, `Palais d'Antoniadis`, `Attica`
 - `rm-259` **bequest of Attalus III** — search suggests `Eumenes III`, `Caligula`, `Capitoline Museums`, `Asia (Roman province)`, `Lex Sempronia agraria`
-- `rm-260` **revolt of Aristonicus** — search suggests `War of Aristonicus`, `Ancient Rome`, `Eumenes III`, `Third Servile War`, `Siege of Jerusalem (70 CE)`
 - `rm-267` **Roman provincial system** — search suggests `Roman Empire`, `Roman Republic`, `Ancient Rome`, `Roman province`, `Political institutions of ancient Rome`
 - `rm-269` **provincial taxation** — search suggests `Taxation in ancient Rome`, `Roman Empire`, `Roman province`, `Mithridatic Wars`, `Ancient Rome`
 - `rm-270` **wealth of empire** — search suggests `Roman Empire`, `Fall of the Western Roman Empire`, `The History of the Decline and Fall of the Roman Empire`, `Byzantine Empire`, `Succession of the Roman Empire`

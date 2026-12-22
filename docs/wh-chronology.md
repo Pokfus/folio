@@ -127,91 +127,94 @@ Filled batch by batch, from the source each row names.
 | Monte Verde main layer | c. 14,500 BP (challenged 2026) | `wh-099` |
 | Paleo-Indian period ends | c. 9000 – 8000 BCE | New Georgia Encyclopedia (`wh-100`) |
 | Clovis culture and points | 13,050 – 12,750 BP | Waters et al. 2020 (`wh-101`, `wh-102`; agrees with `wh-100`) |
-| Folsom tradition | began 12,845 – 12,770 BP, ended 12,400 – 12,255 BP (modelled); type site dug 1926 | Buchanan et al.; Cordell (`wh-103`) |
+| Folsom tradition | began 12,845 – 12,770 BP, ended 12,400 – 12,255 BP (modelled); a 2022 model starts it 12,900 – 12,740 BP, overlapping Clovis (end 12,720 – 12,490 BP) by about 200 years; type site dug 1926 | Buchanan et al. 2021, 2022; Cordell (`wh-103`) |
 | Younger Dryas | c. 12,870 – 11,700 BP; named 1912 | Cheng et al. 2020; Mangerud 2021 (`wh-104`) |
 | Holocene | 11,700 BP – present (11,700 b2k at the NGRIP2 GSSP); Northgrippian c. 8,200 and Meghalayan c. 4,200 years ago, ratified 2018 | Walker et al. 2009, 2018 (`wh-105`) |
-| Mesolithic, Britain | c. 9600 – 4000 BCE; named 1866 | Ashmolean; Westropp (`wh-106`) |
+| Mesolithic, Britain / farming at the Danube's Iron Gates | c. 9600 – 4000 BCE; named 1866 / from c. 6500 BCE | Ashmolean; Westropp; Roksandic 2006 (`wh-106`) |
 | Epipalaeolithic, southern Levant | c. 23,000 – 11,600 BP | Maher et al. 2011 (`wh-107`) |
 | Doggerland | islands by c. 9000 BP; Storegga tsunami c. 8150 BP; last islands gone c. 7000 BP | Walker et al. 2020 (`wh-108`) |
 | Star Carr | c. 9300 – 8500 BCE | Bates et al. 2024 (`wh-109`) |
-| Bhimbetka first paintings | estimates c. 30,000 – 8000 years ago (disputed); last 6th – 7th century CE | Misra; Dubey-Pathak; Govt of MP (`wh-110`) |
+| Bhimbetka: used / first paintings / last paintings | c. 100,000 – 2000 years ago / estimates c. 30,000 – 8000 years ago (disputed; oldest radiocarbon-dated paint c. 5200 BP) / c. 1000 CE or later (the 6th – 7th century CE is the conch-shell script) | Misra; Dubey-Pathak; Bednarik et al. 2005 (`wh-110`) |
 | Neolithic: Southwest Asia / Britain; named | c. 12,000 – 8000 years ago / c. 4000 – 2300 BCE; 1865 | Watkins; English Heritage; Lubbock (`wh-111`) |
+| Neolithic: Mehrgarh / New Guinea highlands | c. 8000 BCE (excavators) or c. 5200 – 4900 BCE (redated 2025, still new) / c. 5000 – 4000 BP | Mutin et al. 2025; Shaw et al. 2020 (`wh-111`) |
 | domestication for food begins | c. 12,000 – 11,000 years ago | Larson et al. 2014 (`wh-111`, `wh-112`, `wh-117`) |
 | farming begins in the Near East (`wh-003`, `wh-115`) | 10,000 – 9000 BCE | Lazaridis et al. (`wh-115`) |
 | "Neolithic Revolution" in Childe's *Man Makes Himself* | 1936 | Childe (`wh-112`) |
 | Holocene climatic optimum; warmest 200 years | c. 10,000 – 5,000 BP; c. 6,500 BP | Cartapanis et al. 2022; Kaufman et al. 2020 (`wh-113`) |
-| 8.2-kiloyear event | c. 8,200 BP | Parker and Harrison 2022 (`wh-114`) |
+| 8.2-kiloyear event | c. 8,200 BP; cause meltwater, mostly from the Hudson Bay ice saddle | Parker and Harrison 2022; Rush et al. 2023 (`wh-114`) |
 | Natufian culture; Shubayqa 1 bread | c. 15,000 – 11,700 BP (one study c. 14,600 start); c. 14,400 – 14,200 BP | Groman-Yaroslavski et al. 2026; Arranz-Otaegui et al. 2018 (`wh-116`) |
-| oldest dog-shaped bones | c. 14,500 BP (older claims disputed) | Bergström et al. 2020 (`wh-117`) |
-| founder crops: domestic-type cereals | c. 10,700 – 8300 BP, by region | Arranz-Otaegui et al. 2016 (`wh-118`) |
-| cereals: wild cultivation / first tough ears | c. 13,000 / c. 10,000 BP | Levy and Feldman (`wh-119`) |
+| founder crops: domestic-type cereals / reach Cyprus / Greece | c. 10,700 – 8300 BP, by region / in several waves from c. 10,800 BP / c. 9,000 – 8,000 BP | Arranz-Otaegui et al. 2016; Zeder 2008; Arranz-Otaegui and Roe 2023 (`wh-118`) |
+| cereals: wild cultivation / first tough ears | perhaps c. 13,000, firmer from c. 11,700 BP / c. 10,700 – 10,000 BP | Levy and Feldman; Arranz-Otaegui et al. 2016 (`wh-119`) |
 | livestock in Southwest Asia / pigs in China | c. 11,000 – 10,000 BP / by c. 8,000 BP | Zeder 2008; Wang et al. (`wh-120`) |
-| dogs: probable dog bones (Europe) / oldest nuclear dog DNA (Pınarbaşı) / Bonn-Oberkassel | c. 17,000 – 14,000 / c. 15,800 / c. 14,300 years ago | Bergström 2026; Marsh 2026 (`wh-121`; `wh-117` says "conservatively c. 14,500") |
+| later animals: donkey (Africa) / alpaca / modern horse (Volga–Don) / chicken (Thailand) | c. 5000 BCE / c. 7,000 – 6,000 BP / c. 2200 BCE / c. 1650 – 1250 BCE | Todd et al. 2022; Kadwell et al. 2001; Librado et al. 2021; Peters et al. 2022 (`wh-120`) |
+| dogs: probable dog bones (Europe) / oldest nuclear dog DNA (Pınarbaşı) / Bonn-Oberkassel | c. 17,000 – 14,000 / c. 15,800 / c. 14,300 years ago | Bergström 2026; Marsh 2026 (`wh-117`, `wh-121`) |
 | Pre-Pottery Neolithic: PPNA / PPNB / PPNC | c. 11,700 – 10,500 / c. 10,500 – 8,250 years ago / c. 7100 – 6400 BCE | Shipton 2026; Bocquentin 2020 (`wh-122`) |
-| Göbekli Tepe: in use / oldest layer | c. 9600 – 8000 / c. 9600 – 8800 BCE | Dietrich and Wagner; Caletti (`wh-123`) |
-| Jericho: first use / Bronze Age city destroyed | from c. 10,500 BCE / c. 1550 BCE | Sapienza expedition (`wh-124`) |
-| Çatalhöyük East Mound | c. 7100 – 5950 BCE | Schotsmans 2022; Yaka 2021 (`wh-125`) |
+| Göbekli Tepe: in use / round buildings begun / fullest settlement | c. 9600 – 8000 / c. 9600 – 8700 / c. 8700 – 8200 BCE (the round buildings stayed in use for centuries) | Dietrich and Wagner; Clare 2026 (`wh-123`) |
+| Jericho: first use / stone tower / first city walls / Bronze Age city destroyed / walled again | from c. 10,500 BCE / c. 11,000 – 10,300 years ago (sources disagree) / c. 3000 BCE / c. 1550 BCE / by the 9th century BCE | Sapienza expedition; Liran and Barkai 2011; Wang 2023; Nigro 2023 (`wh-124`) |
+| Çatalhöyük East Mound: whole / Early / Middle / Late / Final | c. 7100 – 5950 / 7100 – 6700 / 6700 – 6500 / 6500 – 6300 / 6300 – 5950 BCE; peak population 3,500 – 8,000 or only 600 – 800 (disputed) | Schotsmans 2022; Yaka 2021; Yüncü et al. 2025; Kuijt and Marciniak 2024 (`wh-125`) |
 | 'Ain Ghazal: MPPNB / PPNC decline | c. 10,200 – 9,500 / c. 8,900 – 8,600 BP | Zielhofer et al. 2012 (`wh-126`) |
-| sedentism: Kharaneh IV / house mice in the Levant / north-east China | c. 20,000 / c. 14,500 / c. 7,900 BP | `wh-127` |
-| pottery: oldest (South China, contested) / Sahara / European foragers | c. 20,000 – 17,000 years ago / c. 11,000 – 10,000 years ago / from c. 5900 BCE | `wh-128` |
-| rice domestication, Lower Yangtze | c. 10,000 – 4400 BP | Wang et al. 2022 (`wh-129`) |
+| sedentism: Kharaneh IV / the Natufians / house mice in the Levant / north-east China | c. 20,000 / from c. 15,000 / c. 14,500 / c. 7,900 BP | `wh-127` |
+| pottery: oldest (South China, contested) / Sahara / European foragers / potter's wheel, Levant / Mesopotamia | c. 20,000 – 17,000 years ago / c. 11,000 – 10,000 years ago / from c. 5900 BCE / mid-5th / 4th millennium BCE | `wh-128`; wheel: Baldi 2021, Baldi and Roux 2016 |
+| rice domestication, Lower Yangtze | c. 10,000 – 4400 BP (minority view: cultivated c. 13,000, domesticated c. 11,000 BP) | Wang et al. 2022; Zhang et al. 2024 (`wh-129`) |
 | millet domestication, northern China | c. 8300 – 4300 BCE (Cishan pits disputed) | Stevens et al. 2024 (`wh-130`) |
-| Neolithic Europe: farming spreads / decline | c. 6600 – 4000 BCE / c. 3000 BCE | `wh-141` |
+| Neolithic Europe: era / farming spreads / south-east Italy / southern France / decline | c. 6500 – 2000 / c. 6900 – 6600 (Knossos), western Anatolia by c. 6500, Britain c. 4000 / c. 6000 / c. 5800 – 5600 / c. 3000 BCE | `wh-141`; Furholt 2021; Manen et al. 2019 |
 | Skara Brae houses | c. 2900 – 2500 BCE | Historic Environment Scotland (`wh-142`) |
 | Newgrange built / pig feasts | c. 3200 BCE / c. 2600 – 2450 BCE | `wh-143` |
 | Varna necropolis in use / region abandoned | c. 4590 – 4340 BCE / c. 4250 – 4200 BCE | `wh-144` |
-| Chalcolithic: Balkans / southern Levant | c. 5000 – 3700 BCE / c. 4500 – 3800 BCE | `wh-145` |
-| metallurgy: native copper worked / earliest secure smelting | c. 9000 – 8000 BCE / c. 5000 BCE (Belovode) | `wh-146` |
+| Chalcolithic: Balkans / southern Levant, late phase (Ghassulian) / southern Iberia | c. 5000 – 3700 / c. 4500 – 3800 / c. 3100 – 2200 BCE | Radivojević and Roberts 2021; Garfinkel et al. 2014; Eguíluz et al. 2023 (`wh-145`) |
+| metallurgy: native copper worked / earliest secure smelting / first gold and lost-wax castings (Varna) | c. 9000 – 8000 / c. 5000 (Belovode) / mid-5th millennium BCE | Radivojević and Roberts 2021 (`wh-146`) |
 | Yangshao / Longshan | c. 5000 – 3000 BCE / c. 3000 – 2000 BCE (main phase c. 2500 – 1800) | `wh-147`, `wh-148` |
 | Jōmon period / rice in Kyushu | c. 16,500 – 2,400 years ago / c. 1251 – 872 BCE (the `jp-` cards differ) | `wh-149` |
 | Mehrgarh: excavators' date / redated | c. 8000 BCE / c. 5200 – 4900 BCE | `wh-150` |
-| African humid period / peak | c. 14,500 – 5,000 BP / c. 11,000 – 5,000 BP | `wh-151` |
-| Saharan rock art: earliest / Round Heads / Pastoral / Camel | c. 12,000 / 9,500 – 7,000 / 7,200 – 3,000 / from 2,000 BP (disputed) | `wh-152` |
-| African cattle: first livestock / Lake Turkana / southern Africa | c. 8,000 / c. 5,000 / c. 2,000 BP | `wh-153` |
-| Nabta Playa occupied / cow tumulus | c. 8600 – 3300 BCE / c. 5400 BCE | `wh-154` |
+| African humid period / peak rains | c. 14,500 – 5,000 BP / c. 11,000 – 6,000 BP | Tierney et al. 2017 (`wh-151`) |
+| Saharan rock art: earliest / Round Heads / Pastoral / Camel | perhaps 12,000 (the long estimate; sand-grain dates say only younger than 9,000 – 10,000) / 9,500 – 7,000 / 7,200 – 3,000 / from 2,000 BP (disputed) | `wh-152` |
+| African cattle: first livestock / Lake Turkana / first zebu / southern Africa | c. 8,000 / c. 5,000 / c. 2,200 / c. 2,000 BP (separate African taming c. 10,000 BP claimed at Letti, Sudan, disputed) | `wh-153`; Bitew et al. 2026; Osypińska et al. 2025 |
+| Nabta Playa occupied / cattle mounds / standing stones | c. 9300 – 3600 / c. 5500 – 4650 / c. 4600 – 3600 BCE | Schild, Czekaj-Zastawny and Królik 2025, the final report (`wh-154`) |
 | Kuk: first phase / mounds / ditches | c. 10,000 BP / c. 6950 – 6440 BP / c. 4350 – 3980 BP | `wh-155` |
-| Austronesian: into Taiwan / out of Taiwan / Remote Oceania / East Polynesia | c. 5,500 – 5,000 / 4,200 – 4,000 / 3,500 – 2,800 BP / c. 1025 – 1290 CE | `wh-156` |
+| Austronesian: into Taiwan / out of Taiwan / Remote Oceania / East Polynesia | c. 5,500 – 5,000 / 4,200 – 4,000 / 3,500 – 2,800 BP / from c. 900 (lake cores) or c. 1025 (radiocarbon study) to c. 1290 CE | `wh-156`; Sear et al. 2020 |
 | Lapita: Bismarcks / Remote Oceania / Tonga | c. 3,350 – 3,150 / 3,000 – 2,800 / 2,850 – 2,700 BP | `wh-157` |
-| Eastern Agricultural Complex: first crop / complex / maize | c. 5,025 / by 3,800 / from 1,100 BP | `wh-158` |
+| Eastern Agricultural Complex: first crop / complex / maize important | c. 5,025 / by 3,800 / after 1,100 BP (maize present earlier) | `wh-158`; Mueller 2025 |
 | Poverty Point built | c. 3,700 – 3,100 BP | `wh-159` |
-| Andes: farming system / alpaca / guinea pig / potato | by c. 8,600 BP / 7,000 – 6,000 BP / 6000 – 2000 BCE / 3400 – 1600 BCE | `wh-160` |
+| Andes: farming begins / full system / alpaca / guinea pig / potato | c. 10,000 BP / by c. 8,600 BP / 7,000 – 6,000 or 5,500 – 3,500 BP (accounts differ) / 6000 – 2000 BCE / 3400 – 1600 BCE | `wh-160`; Dillehay et al. 2007; Yacobaccio 2021 |
 | Chinchorro mummification | c. 7,000 – 3,500 BP | `wh-161` |
-| oldest cord (Abri du Maras) / Shizitan fibres | c. 52,000 – 41,000 / c. 28,000 – 18,000 BP | `wh-164` |
-| Ubaid period / wide spread | c. 6000 – 4000 BCE / from c. 4500 BCE | `wh-169` |
+| prehistoric violence: Sima skull / Jebel Sahaba / Potočani / Tollense battle | c. 430,000 / at least 13,400 years ago / c. 4200 BCE / c. 1300 – 1250 BCE | `wh-162` |
+| oldest cord (Abri du Maras) / Shizitan fibres / oldest woven cloth (Çatalhöyük) | c. 52,000 – 41,000 / c. 28,000 – 18,000 BP / c. 6700 – 6500 BCE | `wh-164`; Bender Jørgensen et al. 2023 |
+| Ubaid period / spread to the north | c. 6000 – 4000 BCE / from c. 5300 BCE | Carter and Philip 2010 (`wh-169`) |
 | urban revolution: Uruk period / named / ten criteria | c. 4000 – 3200 BCE / 1936 / 1950 | Childe (`wh-170`) |
 | first writing, Mesopotamia / China | c. 3300 – 3200 BCE (c. 3200 conventional) / c. 1200 BCE | `wh-175`; agrees with `wh-001` |
 | cylinder seals in use | c. 3500 – 330 BCE | `wh-176` |
 | Mesopotamian absolute dates before c. 1500 BCE | the middle chronology (Hammurabi 1792 – 1750 BCE) | Manning et al. 2016 (`wh-171`, `wh-173`) |
 | ard marks: oldest in Europe (Sion) / Arbon yoke | c. 5100 – 4700 BCE / 3384 – 3370 BCE | van Willigen et al. 2024; Pigière and Smyth 2023 (`wh-165`) |
-| wagon-mug culture (Boleráz) formed / Ljubljana wheel / spoked wheels | by 3600 BCE / 3350 – 3100 BCE / c. 2000 BCE | `wh-166` |
+| first wheeled vehicles / wagon-mug culture (Boleráz) formed / Ljubljana wheel / spoked wheels | 3500 – 3300 BCE / by 3600 BCE / 3350 – 3100 BCE / c. 2000 BCE | Bondár 2018 (`wh-166`) |
 | Mesopotamian civilisation, first cities to Alexander | c. 3200 – 331 BCE | Getty (`wh-171`) |
 | Third Dynasty of Ur | 2112 – 2004 BCE | `wh-172` |
 | Uruk period / Uruk writing | c. 4000 – 3200 BCE / from c. 3300 BCE | `wh-173`; agrees with `wh-170` |
-| cuneiform in use / proto-cuneiform | c. 3300 BCE – 75 CE / c. 3300 – 2900 BCE | Ottaviano et al. 2026; Gutherz et al. 2023 (`wh-174`) |
-| Ur ziggurat begun / Chogha Zanbil / Ur ziggurat rebuilt | c. 2100 BCE / c. 1250 BCE / 556 – 539 BCE | `wh-177` |
-| Eridu occupied | c. 6000 – 1000 BCE | Quenet et al. 2025 (`wh-178`) |
+| cuneiform in use / proto-cuneiform | c. 3300 BCE – 80 CE (latest datable tablet 79/80 CE) / c. 3300 – 2900 BCE | Hunger & de Jong 2014; Ottaviano et al. 2026; Gutherz et al. 2023 (`wh-174`) |
+| Ur ziggurat begun / Chogha Zanbil / Ur ziggurat rebuilt | c. 2100 BCE / c. 1250 BCE / 6th century BCE | `wh-177` |
+| Eridu first settled | c. 6000 – 5000 BCE (the 6th millennium) | Quenet et al. 2025 (`wh-178`) |
 | Early Dynastic period | c. 2900 – 2334 BCE | `wh-179` |
-| Ur: first village / last dated tablets | c. 5500 BCE / c. 500 – 400 BCE | `wh-180` |
-| Royal Cemetery at Ur, royal tombs | c. 2600 – 2450 BCE (c. 2600 – 2500; Puabi c. 2450) | `wh-181` |
-| Gilgamesh: probable reign / deified by | c. 2600 BCE / c. 2500 BCE | Kramer 1963 (`wh-182`) |
+| Ur: first village / late dated tablet | c. 5500 BCE / 317 BCE (UET 4, 43; Woolley saw them end c. 450 BCE) | `wh-180` |
+| Royal Cemetery at Ur, royal tombs | c. 2600 – 2450 BCE (c. 2600 – 2500 by layers; Puabi c. 2450 in one account; one ox tooth, radiocarbon, c. 2580 – 2450) | Wencel 2018 (`wh-181`) |
+| Gilgamesh: possible reign (his existence is uncertain) / deified by | c. 2600 BCE / c. 2500 BCE | Kramer 1963; Steinkeller 2026 (`wh-182`) |
 | Epic of Gilgamesh: oldest copies / Standard version current | c. 1800 – 1500 BCE / c. 800 – 100 BCE | Robson (`wh-183`) |
-| Sargon of Akkad / Akkadian period | c. 2334 – 2279 BCE / c. 2350 – 2150 BCE | Louvre; Williams et al. 2026 (`wh-184`, `wh-185`) |
+| Sargon of Akkad / Akkadian period | c. 2334 – 2279 BCE / c. 2350 – 2150 BCE | conventional, the length of the reign doubted (Westenholz 1999); Louvre; Williams et al. 2026 (`wh-184`, `wh-185`) |
 | Shulgi | c. 2094 – 2047 BCE | `wh-186` |
-| Old Babylonian period / Hammurabi | c. 2000 – 1500 BCE / 1792 – 1750 BCE | `wh-188`, `wh-189` |
-| Hammurabi stele taken to Susa / found | c. 1150 BCE / 1901 – 1902 | `wh-190` |
+| Old Babylonian period / Hammurabi | c. 2000 – 1600 BCE / 1792 – 1750 BCE | `wh-188`, `wh-189` |
+| Hammurabi stele taken to Susa / found | 12th century BCE / 1901 – 1902 | `wh-190` |
 | Babylon: sacked by the Hittites / razed by Sennacherib / Nebuchadnezzar II / taken by Cyrus | 1595 / 689 / 605 – 562 / 539 BCE | `wh-191` |
 | Enuma Elish composed by / last dated copy | 1082 BCE / 495 BCE | `wh-193` |
-| Babylonian place value / mathematics, Old Babylonian | c. 2100 BCE / c. 2000 – 1600 BCE (c. 1900 – 1700 in one museum) | `wh-194` |
-| astronomy observed / diaries extant / Halley's Comet | c. 750 BCE – 75 CE / 652 – 61 BCE / 164 BCE | `wh-195` |
-| Nippur destroyed | 1722 BCE (chronology unnamed by its source) | `wh-196` |
+| Babylonian place value / mathematics, Old Babylonian | c. 2100 BCE / c. 2000 – 1600 BCE | `wh-194` |
+| astronomy observed / diaries extant / Halley's Comet / moon and planets calculated / 12 equal zodiac signs | c. 750 BCE – 80 CE / 652 – 61 BCE / 164 BCE / from c. 500 BCE / late 5th century BCE | Steele 2018; de Jong 2019 (`wh-195`) |
+| Nippur largely abandoned | c. 1720 BCE, for good c. 1630 (`wh-188`) | `wh-196` |
 | Gulf trade / Kanesh tablets | c. 2900 – 1700 BCE / 1930 – 1775 BCE | `wh-197` |
 | Kassites: first attested / Nippur archive / dynasty ends | 1770 / c. 1360 – 1220 / c. 1155 – 1150 BCE | `wh-198` |
-| Elam: Proto-Elamite / first named / Middle Elamite / Susa sacked | c. 3050 – 2900 / c. 2650 / c. 1500 – 1100 / 646 BCE | `wh-199` |
+| Elam: Proto-Elamite / first surely named / Middle Elamite / Susa sacked | c. 3200 or 3050 – 2900 / c. 2600 – 2500 / c. 1500 – 1100 / 646 BCE | `wh-199` |
 | Mitanni empire | c. 1550 – 1350 BCE | `wh-200` |
-| maize: domesticated / in South America / Guilá Naquitz cobs | c. 9,000 / by c. 7,000 / c. 6,250 years ago | Matsuoka 2002; Kistler 2020; Piperno and Flannery (`wh-131`) |
+| maize: domesticated / in South America / Guilá Naquitz cobs / crossed with highland teosinte / a main food in Belize | c. 9,000 / by c. 7,000 / c. 6,250 years ago / some 4,000 years after domestication began / after c. 4,000 years ago | Matsuoka 2002; Kistler 2020; Piperno and Flannery; Yang et al. 2023; Kennett et al. 2020 (`wh-131`) |
 | Neolithic demographic transition, south-eastern Europe | from c. 8,500 years ago | Shennan et al. 2013 (`wh-133`) |
 | zoonotic pathogens in Eurasian remains / Baikal plague / flea-borne plague | from c. 6,500 / c. 5,500 / by c. 3,800 years ago | Sikora et al. 2025; Macleod et al. 2026 (`wh-134`) |
-| lactase persistence: modelled start / earliest carrier / rise in Europe | c. 7,500 BP / 5,960 BP / after 3,000 BP | Itan 2009; Ségurel 2020 (`wh-135`) |
+| tuberculosis family: age | disputed: c. 70,000 years (modern genomes) or under 6,000 years (dated by ancient genomes); not descended from the cattle form | Comas 2013; Bos 2014; Sabin 2020 (`wh-134`) |
+| lactase persistence: modelled start / earliest carrier / rise in Europe | c. 7,500 years ago / c. 6,700 – 6,600 years ago (4700 – 4600 BCE) / mostly in the past 3,000 years | Itan 2009; Evershed et al. 2022; Ségurel 2020 (`wh-135`) |
 | secondary products revolution proposed | 1981 | Sherratt (`wh-136`) |
 | Linear Pottery culture / fades | c. 5500 – 5000 BCE / c. 5000 – 4900 BCE | Gelabert et al. (`wh-137`) |
 | Stonehenge: ditch / sarsens / last pits | c. 3000 / c. 2500 / c. 1800 – 1500 BCE | English Heritage (`wh-139`) |
@@ -1017,9 +1020,9 @@ wh-113: 10,000; 5,000; 6,500
 wh-114: 8,200
 wh-115: 10,000; 9000; 1914
 wh-116: 15,000; 11,700
-wh-117: 14,500; 12,000; 11,000
-wh-118: 10,700; 8300; 10,000; 8,000
-wh-119: 13,000; 10,000
+wh-117: 15,800; 12,000; 11,000
+wh-118: 10,700; 8300; 9,000; 8,000
+wh-119: 13,000; 11,700; 10,700; 10,000
 wh-120: 11,000; 10,000; 8,000
 wh-121: 17,000; 14,000; 15,800
 wh-122: 11,700; 10,500; 8,250
@@ -1035,17 +1038,17 @@ wh-131: 9,000; 7,000
 wh-132: 12,000; 11,000
 wh-133: 8,500; 1100; 1300
 wh-134: 6,500; 5,500; 5,000
-wh-135: 7,500; 5,960; 3,000
+wh-135: 7,500; 6,700; 3,000
 wh-136: 1981
 wh-137: 5500; 5000
 wh-139: 3000; 1500; 2500
 wh-140: 3350; 3120; 1991
-wh-141: 6600; 6500; 4000; 3000
+wh-141: 6900; 6600; 4000; 3000
 wh-142: 2900; 2500; 1850
 wh-143: 3200; 1699
 wh-144: 4590; 4340; 1972
 wh-145: 5000; 3700; 4500; 3800
-wh-146: 9000; 8000; 5000; 6,000
+wh-146: 9000; 8000; 5000
 wh-147: 5000; 3000; 1921
 wh-148: 3000; 2000
 wh-149: 16,500; 2,400; 1251; 872
@@ -1053,33 +1056,33 @@ wh-150: 8000; 5200; 4900
 wh-151: 14,500; 5,000; 11,000
 wh-152: 12,000; 7,200; 3,000
 wh-153: 8,000; 5,000; 2,000
-wh-154: 8600; 3300; 5400
+wh-154: 9300; 3600; 5500; 4650
 wh-155: 10,000; 6950; 6440
-wh-156: 5,500; 5,000; 4,200; 4,000; 1025; 1290
+wh-156: 5,500; 5,000; 4,200; 4,000; 900; 1025; 1290
 wh-157: 3,350; 3,150; 3,000; 2,800
 wh-158: 5,025; 3,800
 wh-159: 3,700; 3,100
-wh-160: 8,600; 7,000; 6,000
+wh-160: 10,000; 8,600; 7,000; 6,000
 wh-161: 7,000; 3,500; 4,500
 wh-162: 13,400; 10,000; 4200
 wh-163: 34,000; 11,000; 5,000
-wh-164: 52,000; 41,000
-wh-167: 3100; 4,500
-wh-168: 5000
-wh-169: 6000; 4000; 4500
+wh-164: 52,000; 41,000; 6700; 6500
+wh-167: 6th millennium; 3100; 4,500
+wh-168: 5000; 3rd millennium
+wh-169: 6000; 4000; 5300
 wh-170: 4000; 3200; 1936; 1950
 wh-173: 4000; 3200; 3300
 wh-175: 3200; 3300; 1200
 wh-176: 3500; 330
 wh-165: 5100; 4700; 3384; 3370
-wh-166: 3600; 3350; 3100; 2000
+wh-166: 3500; 3300; 3350; 3100; 2000
 wh-171: 3200; 331
 wh-172: 3200; 2112; 2004
-wh-174: 3300; 75; 2900
+wh-174: 3300; 80; 2900
 wh-177: 2100
-wh-178: 6000; 1000
+wh-178: 6000; 5000
 wh-179: 2900; 2334
-wh-180: 5500; 2100; 500; 400
+wh-180: 5500; 2100; 317
 wh-181: 2600; 2500; 1926
 wh-182: 2600; 2500
 wh-183: 1800; 1500; 800; 100
@@ -1087,17 +1090,17 @@ wh-184: 2334; 2279
 wh-185: 2350; 2150
 wh-186: 2112; 2004; 2094; 2047
 wh-187: 2112; 1952
-wh-188: 2000; 1500; 1792; 1750
-wh-189: 1810; 1792; 1750
+wh-188: 2000; 1600; 1792; 1750
+wh-189: 1792; 1750
 wh-190: 1792; 1750; 1901; 1902
 wh-191: 1792; 1750; 605; 562; 539
 wh-193: 1082; 495
 wh-194: 2100; 2000; 1600
-wh-195: 750; 75; 652; 61
-wh-196: 2000; 1500
+wh-195: 750; 80; 652; 61
+wh-196: 2000; 1600
 wh-197: 2900; 1700
 wh-198: 1770; 1155; 1150
-wh-199: 2650; 1500; 1100; 539
+wh-199: 2600; 2500; 1500; 1100; 539
 wh-200: 1550; 1350
 wh-201: 3100; 30; 2686; 2181; 1550; 1069
 wh-202: 5000
