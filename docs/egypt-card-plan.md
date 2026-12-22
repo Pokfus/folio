@@ -1065,7 +1065,7 @@ safe.
     eg-380  Tale of Two Brothers
     eg-381  Papyrus Harris 500
     eg-382  Late Ramesside Letters
-    eg-383  Ostracon BM EA 5634
+    eg-383  Deir el-Medina absence register (Ostracon BM EA 5634)
     eg-384  Younger Memnon
     eg-385  Wadi es-Sebua
     eg-386  Nauri Decree
