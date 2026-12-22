@@ -23664,7 +23664,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const UNIT_SYSTEMS = ["metric", "imperial"];
   /* A FIGURE MAY CARRY A K / M / B SUFFIX (2026-12-10, on request: gc-804's fact "about 3.5M km² (1.35M sq mi)" showed both figures whatever the
      setting). The facts boxes abbreviate large figures that way; without the suffix the run stopped at "3.5" and the unit never followed it. */
-  const U_NW = "(?:\\d[\\d.,]*(?:[KMB](?![A-Za-z]))?|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)";
+  /* …and SUPERSCRIPTS, the exponent of a power of ten ("1.34 × 10¹⁶ kilometres (8.3 × 10¹⁵ miles)", 2026-12-22): without them the run stopped before the unit. */
+  const U_NW = "(?:\\d[\\d.,]*[⁰¹²³⁴-⁹]*(?:[KMB](?![A-Za-z]))?|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)";
   const U_NUM = "(?:" + U_NW + "(?:\\s+(?:hundred|thousand|million|billion|trillion))?)";
   // `by` joins the two figures of a plan or a court ("54 by 27 metres"), so the run has to survive it or
   // U_CONV_RX starts at the SECOND number and imperial mode renders "54 by 177 by 89 feet"
@@ -23696,7 +23697,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // …and the denominators U_RATE now knows, or a bracket reading "(4,860 feet per second)" is not an
   // imperial parenthetical as far as `isImperialParen` is concerned and the whole match is left alone
   const U_FILL = "(?:and|or|to|by|of|its|the|per|each|hours?|seconds?|minutes?|days?|weeks?|months?|years?|square|cubic|sq|cu|fluid|about|roughly|nearly|over|under|some|almost|just|in|mi|hundred|thousand|million|billion|trillion|–|—|−|-|,|×|/|\\s)";
-  const U_IMP = "(?:miles?|sq\\s*mi|feet|foot|ft|inch(?:es)?|yards?|yd|pounds?|lbs?|ounces?|oz|acres?|tons?|gallons?|°F)";
+  /* …and a unit NAMED BY ITS STANDARD, "(6,600 short tons)", "(10,600 US gallons)", "(2,000 nautical miles)", and the bushel (2026-12-22): 30 brackets
+     on cards and glossary terms showed both figures to every reader. The adjective belongs to the unit, never to U_FILL, where "long" would let "(16 feet long)" through. */
+  const U_IMP = "(?:(?:(?:short|long|US)\\s+)?tons?|(?:US\\s+)?(?:gallons?|bushels?)|nautical\\s+miles?|miles?|sq\\s*mi|feet|foot|ft|inch(?:es)?|yards?|yd|pounds?|lbs?|ounces?|oz|acres?|°F)";
   const U_ONLY_RX = new RegExp("^(?:" + U_NW + "|" + U_IMP + "|" + U_FILL + ")+$", "i");
   const U_HAS_IMP_RX = new RegExp("(?:^|[^A-Za-z])" + U_IMP + "(?![A-Za-z])", "i");
   const U_HAS_NUM_RX = /\d|\b(?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|half)\b/i;
@@ -23728,7 +23731,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      one did — which it must, since none of the 25 it newly understands carries a bracket yet. What it buys
      is that a bracket AUTHORED beside one now works; the 25 are a content pass of their own and are
      recorded in `docs/units-plan.md`. */
-  const U_RATE = "((?:\\s+(?:an?|per|each)\\s+(?:hour|second|minute|day|week|month|year)|\\s*/\\s*[hs])?)";
+  const U_RATE = "((?:\\s+(?:an?|per|each)\\s+(?:hour|second|minute|day|week|month|year|hectare)|\\s*/\\s*[hs])?)";
   const U_CONV_RX = new RegExp(U_RUN + "([\\s-]*" + U_DENOM + "(?:" + U_DIM + "[\\s-]+)?)(" + U_METRIC + ")" + U_RATE + "(\\s*)\\(([^()]{1,90})\\)", "gi");
   const U_BARE_RX = new RegExp(U_RUN + "(\\s*)\\(([^()]{1,90})\\)", "gi");
   function unitSystem() { return UNIT_SYSTEMS.includes(S.settings && S.settings.units) ? S.settings.units : "metric"; }
