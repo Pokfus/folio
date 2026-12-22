@@ -22492,7 +22492,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sack_of_Thebes": "c. 663 BCE",
 "Arakamani": "c. 270 BCE",
 "Amanirenas": "1st century BCE",
-"Meroitic_script": "2nd century BCE – 4th century CE",
+"Meroitic_script": "2nd century BCE – 5th century CE",
 "Psamtik_I": "reigned 664–610 BCE",
 "Necho_I": "reigned 672–664 BCE",
 "Apries": "r. 589–570 BCE",
@@ -24530,7 +24530,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Eltekeh": "701 BCE",
 "Esarhaddon": "reigned 680–669 BCE",
 "Athenian_democracy": "508/507 – 322 BCE",
-"Phidias": "5th century BCE"
+"Phidias": "5th century BCE",
+"Tantamani": "664–656 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47961,7 +47962,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Upper_Egypt": ["place","region","geography","history","egypt","africa"],
 "Lower_Egypt": ["place","region","geography","history","egypt","africa"],
 "Senusret": ["ruler","history","egypt","middle kingdom"],
-"Tantamani": ["person","ruler","history","egypt","nubia"],
+"Tantamani": ["ruler","history","egypt","kush"],
 "Labyrinth": ["mythology","building","greece","crete"],
 "Pseudo-Apollodorus": ["person","literature","mythology","greece"],
 "Pasiphaë": ["person","mythology","greece","crete"],
@@ -48200,10 +48201,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ren_(philosophy)": ["concept","philosophy","confucianism","ethics"],
 "Li_(Confucianism)": ["concept","philosophy","confucianism","religion","ethics"],
 "Yin_and_yang": ["concept","philosophy","religion","daoism","confucianism"],
-"Sack_of_Thebes": ["event","warfare","history","egypt","kush","assyria"],
+"Sack_of_Thebes": ["event","warfare","history","egypt","assyria","kush"],
 "Arakamani": ["ruler","history","politics","kush","meroitic"],
-"Amanirenas": ["ruler","history","warfare","kush","meroitic"],
-"Meroitic_script": ["concept","writing","language","kush","meroitic"],
+"Amanirenas": ["ruler","history","kush","warfare"],
+"Meroitic_script": ["writing","language","history","kush"],
 "Psamtik_I": ["ruler","history","politics","egypt","late period"],
 "Necho_I": ["ruler","history","politics","egypt","late period"],
 "Sais,_Egypt": ["city","history","religion","egypt","late period"],
