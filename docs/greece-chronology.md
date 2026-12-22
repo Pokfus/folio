@@ -651,9 +651,9 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Stoa Poikile | built c. 470 – 460 BCE by the pottery under its floor; shields from Sphacteria hung there after 425 BCE; paintings removed by c. 400 CE; demolished in the 6th century CE | Shear 1984, 5–19; Pausanias 1.15.1–4 (`gr-515`) |
 | Polygnotus | birth and death unknown; active from the 470s to the mid-5th century BCE; the date of the Delphi paintings disputed: within the lifetime of Simonides if his couplet is genuine, or 458 – 447 BCE on another view | Shear 1984, 18; Frazer 1898, 359–60; Ephorate of Phocis (`gr-516`) |
 | Thucydides son of Melesias | leader of the opposition to Pericles in the 440s BCE; ostracised 444, 443 or 442 BCE, no ancient writer gives the year; the return is undated here (433 BCE is one historian’s view) | Fornara and Samons 1991 (444); Vanderpool 1974 (443); Perrin’s note on *Pericles* 14 (442) (`gr-517`) |
-| Old Oligarch | written 425 – 424 BCE (Marr and Rhodes), or 431 – 413 BCE (the Bearzot volume); proposals run from the 440s BCE into the 4th century BCE | Leão's and Rhodes's reviews (`gr-518`) |
+| Old Oligarch, *Constitution of the Athenians* | disputed: often placed 431–413 BCE; proposals run from the 440s BCE to the 4th century BCE; author unknown; the nickname first found in print 1897 | Osborne 2023; Rhodes, BMCR 2012.06.44; Leão, BMCR 2009.04.05; Sutton 2026 (`gr-518`) |
 | Treasury of the Other Gods | Decrees usually 434/433 BCE (422/421 and 418/417 also argued); 821 talents lent 433/432–423/422 BCE; merged with Athena’s board by 405/404 BCE | IG I³ 52, 369; Bradeen 1971; Mattingly 1975; Thompson 1970 (`gr-519`) |
-| Kleinias decree | 425/424 BCE or a little later (formerly the early 440s or 430s BCE) | Attic Inscriptions Online; Lambert, AIUK 4.2 (`gr-520`) |
+| Kleinias decree | 425/424 BCE or soon after, disputed; formerly dated to the 440s or 430s BCE | Lambert and Rhodes, AIO, IG I³ 34 (“cannot be dated with certainty”); Lambert, AIUK 4.2 (2020) (`gr-520`) |
 
 ## The Peloponnesian War (confirmed by B55–B61, `gr-521` – `gr-585`)
 
@@ -661,12 +661,12 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 |---|---|---|
 | Peloponnesian War | 431 – 404 BCE; the Corcyra alliance 433 BCE; the Peace of Nicias 421 BCE; the Sicilian expedition sailed 415 BCE; Sparta renewed the war 413 BCE; Aegospotami 405 BCE; Athens surrendered in the spring of 404 BCE | Lendering, Livius (`gr-521`) |
 | Thucydides | born c. 460 BCE and died c. 395 BCE on Livius's reckoning (an estimate, on the date line since 2026-10-23; no ancient source fixes them); general in Thrace when Amphipolis fell 424 BCE; banished for 20 years (423 BCE on one reckoning); the history breaks off in 411 BCE | Thucydides 4.104–106, 5.26; Lendering, Livius (including the "Thucydides (historian)" stub for the life dates); Stronk's review (`gr-522`) |
-| Prophasis | no line: a word | (`gr-523`) |
+| Prophasis | no line: a word, not an event; its sense in Thucydides 1.23 is debated | LSJ s.v. πρόφασις; Noonan 1992; Heath 1986 (`gr-523`) |
 | Epidamnus | founded 627 BCE; the war with Corcyra 435 BCE (436 BCE on Lendering's dating, used on no card) | Sestieri, Princeton Encyclopedia; Oldfather's note to Diodorus 12.30 (`gr-524`) |
 | Battle of Sybota | 433 BCE | Lendering, Livius; Sferruzza's review (`gr-525`) |
 | Potidaea | founded about 600 BCE; revolted 432 BCE; surrendered in the winter of 430/429 BCE; taken by Philip II 356 BCE (Diodorus files the revolt under 435/434 BCE) | Alexander, Princeton Encyclopedia; Attic Inscriptions Online, IG I³ 1179; Hoffmann 1975 (`gr-526`) |
-| Megarian Decree | passed before the summer of 432 BCE, perhaps as early as 439 BCE; repeal refused 432/431 BCE; Megara's revolt 446 BCE | Thucydides 1.67, 1.114, 1.139; Stadter 1984 (`gr-527`) |
-| Spartan ultimatum | the embassies 432 – 431 BCE, after the allies' vote in the autumn of 432 BCE; the first invasion 431 BCE | Thucydides 1.125–139; Kulesza 2022 (`gr-528`) |
+| Megarian Decree | in force by summer 432 BCE, date of the vote unknown (views: 439, c. 434/433, shortly before 432 BCE); repeal refused 432/431 BCE; Megara’s defection 446 BCE | Thuc. 1.67, 1.114, 1.139–144; Stadter 1984; McDonald 1994 (`gr-527`) |
+| Spartan ultimatum | embassies between the allies’ vote for war (autumn 432 BCE) and the invasion of Attica (431 BCE); three demands, in Thucydides’ order | Thuc. 1.125–128, 1.139–145; Kulesza 2022, 223–225; Parmeggiani 2018 (`gr-528`) |
 | Archidamian War | 431 – 421 BCE; plague 430 BCE; Pylos 425 BCE; Brasidas north 424 BCE; the year's truce 423 BCE (423/422 BCE); the peace in the spring of 421 BCE | Foster's review of Geske; Kulesza 2022; Thucydides 5.20 (`gr-529`) |
 | Archidamus II | reigned 469 – 427 BCE (perhaps from 475 BCE; death 426 BCE in Oldfather's note to Diodorus); the earthquake 464 BCE; invasions 431, 430 and 428 BCE; Plataea 429 BCE | Kulesza 2022; Lendering, Livius; Oldfather's note (`gr-530`) |
 | Periclean strategy | no line of its own; first tested by the invasion of 431 BCE; the figures 600 talents a year, 6,000 in reserve and 300 triremes are Thucydides’ | Thucydides 1.143–144, 2.13; Blamire 2001; Platias 1998 (`gr-531`) |
@@ -1899,7 +1899,7 @@ gr-514: 480; 1931
 gr-515: 470; 425
 gr-516: 475; 450
 gr-517: 444
-gr-518: 425; 424; 431; 413
+gr-518: 431; 413; 1897
 gr-519: 434; 433; 405
 gr-520: 425
 gr-521: 431; 404; 421; 413
@@ -1907,7 +1907,7 @@ gr-522: 460; 424; 411; 395
 gr-524: 627
 gr-525: 433
 gr-526: 600; 432; 430
-gr-527: 432
+gr-527: 446; 432; 431
 gr-528: 432; 431
 gr-529: 431; 421
 gr-530: 469; 427; 431; 426
