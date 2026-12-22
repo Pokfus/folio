@@ -475,7 +475,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | circumvallation first attested (Agrigentum) | 262 BCE | `rm-671` |
 | triplex acies: Caesar's phrase | 58 BCE | `rm-673` |
 | Caesar's Rhine bridges: the first / the second | 55 BCE / 53 BCE | `rm-675` |
-| decimation: Livy's first case (tradition) / Crassus revives it | 471 BCE / 71 BCE | `rm-677` |
+| decimation: Livy's first case (tradition) / Crassus revives it | 471 BCE / 72 – 71 BCE | `rm-677` |
 | ovations: Marcellus / Antony and Octavian / Octavian after Naulochus | 211 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
 | the Roman constitution (a modern name): the moment Polybius describes | 216 BCE | `rm-696` |
 | senatus consulta: the Bacchanalian decree | 7 October 186 BCE | `rm-698` |
@@ -1003,7 +1003,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Tiberius Gracchus: born / at Carthage / quaestor at Numantia | c. 163 BCE / 146 BCE (Perrin's note to Plutarch) / 137 BCE (Mancinus's consulship, Perrin's note) | `rm-281` |
 | Gaius Gracchus: born | c. 154 BCE (Plutarch's 9 years after Tiberius) | `rm-285` |
 | Gaius Marius: second consulship / driven out, returned | 104 BCE (Greenidge's title) / 88 – 87 BCE | `rm-294` |
-| Crassus: born / the Colline Gate / beat Spartacus | c. 115 BCE (Plutarch: over 60 in 54) / 82 BCE (Gardner, 1 November) / 71 BCE (appointed after the consuls of 72, done in six months) | `rm-326` |
+| Crassus: born / the Colline Gate / beat Spartacus | c. 115 BCE (Plutarch: over 60 in 54) / 82 BCE (Gardner, 1 November) / 71 BCE (given the command in 72, done in six months; praetor probably in 73, not 71) | `rm-326` |
 | political violence: Saturninus killed / the forum battle / Clodius killed | 100 BCE / January 57 BCE (Cary) / January 52 BCE | `rm-348` |
 | Vercingetorix: Avaricum, Gergovia and Alesia | 52 BCE (Caesar, Gallic War 7) | `rm-352` |
 
