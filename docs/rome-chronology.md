@@ -401,7 +401,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Italian demand: Flaccus's bill / Gracchus's bill / the law against false citizens (lex Licinia Mucia) / Drusus's promise | 125 BCE / 122 BCE / 95 BCE / 91 BCE (all Heitland's) | `rm-306` |
 | the lex Julia | 90 BCE | `rm-307` |
 | the enfranchisement of Italy: the laws / the vote by decree / the censuses | 90 – 89 BCE / 84 BCE / 86 BCE (463,000) and 70 BCE (900,000) | `rm-308` |
-| Sulla: lived / quaestor / consul / dictator | c. 138 – 78 BCE / 107 BCE / 88 BCE / late 82 BCE to 80 or 79 BCE, the end disputed (the praetorship 93 BCE in Broughton, 97 BCE in Badian; no row) | `rm-309` |
+| Sulla: lived / quaestor / consul / dictator | c. 138 – 78 BCE / 107 BCE / 88 BCE / from late 82 BCE, laid down between mid-81 and summer 79 BCE, disputed (the praetorship 93 BCE in Broughton, 97 BCE in Badian; no row) | `rm-309` |
 | the First Mithridatic War / Asia overrun / Athens taken / the peace of Dardanus | 89 – 85 BCE (some start it in 88) / 88 BCE / 86 BCE (1 March is the Cambridge Ancient History's conversion of Plutarch's Kalends of March) / 85 BCE | `rm-310` |
 | Mithridates VI: born / reigned / died | c. 135 – 132 BCE (Reinach and Magowska differ) / c. 120 – 63 BCE / 63 BCE (the Cambridge Ancient History, not Lendering's bracket) | `rm-311` |
 | the Asiatic Vespers | 88 BCE | `rm-312` |
