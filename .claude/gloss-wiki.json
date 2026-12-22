@@ -9837,7 +9837,7 @@
 "Mustard_gas":{"s":"ok"},
 "Mut":{"s":"ok"},
 "Mutilated_victory":{"s":"ok"},
-"Mutilation_of_the_Herms":{"s":"section","t":"Critias","f":"Mutilation of the Herms"},
+"Mutilation_of_the_Herms":{"s":"section","t":"Critias","f":"Mutilation_of_the_Herms"},
 "Mutiny":{"s":"ok"},
 "Mutiny_at_Opis":{"s":"missing"},
 "Mutual_assured_destruction":{"s":"renamed","t":"Mutually assured destruction","rc":"alt"},
