@@ -268,7 +268,7 @@ Filled batch by batch, from the source each row names.
 | Western Zhou / firm year-by-year dates | c. 1046 – 771 BCE (the project weighed 1046, 1044 and 1027 and chose 1046; many scholars prefer 1045; one 2023 study puts the campaign in 1046 and the victory in 1044) / from 841 BCE, the first year of the Gonghe regency | Zhang 2023 (`wh-251`) |
 | Mandate of Heaven, earliest texts | c. 1046 – 771 BCE (Western Zhou bronzes and Documents chapters; the claim is rare on bronzes until late in the period) | Kosec; Leung 2019; Khayutina 2021 (`wh-252`) |
 | Chinese characters: first attested / Qin standard / simplified | c. 1250 BCE / 221 BCE / 1956 (a first list of 1935 was withdrawn) | Ottaviano et al.; Han et al.; Wang et al.; Pae 2020 (`wh-253`) |
-| silk: earliest trace (Jiahu) / first cloth / cocoons in Uzbekistan | c. 8500 BP / c. 5000 BP / 1940 – 1765 BCE | Gong et al.; Zhou et al. (`wh-254`) |
+| silk: earliest trace (Jiahu) / first cloth / cocoons in Uzbekistan | c. 6500 BCE / c. 3500 – 3100 BCE (Qingtai) / 1940 – 1765 BCE | Gong et al. (8,500 years ago); Zhang and Yang 2024; Zhou et al. (`wh-254`) |
 | jade in China: first worked (Xiaonanshan) / Xinglongwa / late Hongshan / Liangzhu | c. 7200 – 6600 / c. 6200 – 5400 / c. 3500 – 3000 / c. 3300 – 2300 BCE (as `cnh-049`) | Wang and Shi 2022; Barnes 2018; Zhang et al. 2021 (`wh-255`) |
 | Bronze Age by region: Anatolia / Low Countries / Indus cities / China's first bronze vessels | c. 3300 – 1200 / c. 2200 – 800 / c. 2600 – 1900 / from c. 1600 BCE (Erlitou; c. 1700 in Wood and Liu 2025 is a passing figure) | Aşınmaz et al.; Merkel et al.; Green 2022; Zhang et al. 2019 (`wh-256`, `wh-243`, `wh-248`) |
 | bronze: earliest known (Pločnik) / regular use in western Asia / widespread / Andean tin bronze | c. 4650 BCE / from c. 3000 BCE / by 1500 BCE / c. 600 – 1150 CE | Radivojević et al.; Williams et al. 2025; Powell et al.; Guédron et al. 2021 (`wh-257`) |
@@ -276,7 +276,7 @@ Filled batch by batch, from the source each row names.
 | Indo-European: proposed origins / first written (Anatolian) / steppe spread | c. 9500 – 6000 years ago (the theories differ) / c. 2000 BCE / c. 3300 – 1500 BCE | Tassi et al.; Lazaridis et al. 2025 (`wh-259`) |
 | horses: Botai / modern domestic line | c. 3500 – 3100 BCE / c. 2200 BCE | Anthony et al.; Librado et al. (`wh-260`) |
 | chariot: earliest (Sintashta) / in China | c. 2000 – 1800 BCE / from c. 1200 BCE (late Shang) | Librado et al.; Anthony et al. (`wh-261`) |
-| Minoan civilisation / first palaces / palaces fall | c. 3100 – 1050 BCE / c. 1900 BCE / c. 1490 – 1470 BCE | Rutter (`wh-262`) |
+| Minoan civilisation / first palaces / palaces fall | c. 3100 – 1050 BCE / c. 1900 BCE / c. 1490 – 1450 BCE (Rutter 1490 – 1470; Driessen 2021 and Manning 2022 mid-15th century) | Rutter; Driessen 2021 (`wh-262`) |
 | Mycenaean shaft graves / collapse | c. 1650 – 1500 BCE / c. 1250 – 1050 BCE (`gr-056` ends c. 1100) | Rutter (`wh-263`) |
 | Minoan eruption | c. 1610 – 1540 BCE (radiocarbon now, as on `gr-042` to `gr-045`; the first result was 1627 – 1600) against c. 1540 – 1500 BCE (archaeology) | Karátson et al.; Pearson et al. (`wh-264`) |
 | Linear B in use / deciphered | c. 1400 – 1200 BCE (as `gr-074`) / 1952 | Palaima 2004; Mycenaean Epigraphy Group (`wh-265`) |
@@ -1154,7 +1154,7 @@ wh-250: 1700; 1000; 1200
 wh-251: 1046; 771; 841
 wh-252: 1046; 771
 wh-253: 1250; 221; 1956
-wh-254: 8500; 5000
+wh-254: 6500; 3500; 3100
 wh-255: 7200; 3500; 3000; 3300; 2300
 wh-256: 3300; 1200; 2600; 1900; 1600
 wh-257: 4650; 1500
@@ -1162,7 +1162,7 @@ wh-258: 3300; 2500; 3000
 wh-259: 3300; 1500; 2000
 wh-260: 3500; 3100; 2200; 1850
 wh-261: 2000; 1800; 1200
-wh-262: 3100; 1050; 1900; 1490; 1470
+wh-262: 3100; 1050; 1900; 1490; 1450
 wh-263: 1650; 1500; 1250; 1050
 wh-264: 1610; 1540; 1500
 wh-265: 1400; 1200; 1952
