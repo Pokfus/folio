@@ -638,8 +638,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Boudican revolt | 60 or 61 CE (Tacitus's year 61; Henderson argues 60) | `rm-442`, `rm-443` |
 | Corbulo: in Germany / sent east / Artaxata / died | 47 CE / 55 CE / 58 CE (one modern dating: 59) / 67 CE; the settlement with Parthia in 63 CE | `rm-444` |
 | Rhandeia: Paetus's surrender / the diadem laid down / Tiridates crowned at Rome | 62 CE / 63 CE / 66 CE | `rm-445` |
-| the Great Fire | 19 July 64 CE (the day Tacitus says some noted; Momigliano: the night of 18 July) | `rm-446` |
-| the Domus Aurea: begun / dedicated / the fire | 64 CE / by 68 CE / 104 CE | `rm-447` |
+| the Great Fire | 19 July 64 CE (the day Tacitus says some noted; Momigliano: the night of 18 July); burned 9 days in all by the Domitianic inscription (CIL VI 826) | `rm-446` |
+| the Domus Aurea: begun / still unfinished at Nero's death / the fire | 64 CE / 68 CE / 104 CE (Trajan's filling came after it) | `rm-447` |
 | the Neronian persecution | 64 CE | `rm-448` |
 | the Pisonian conspiracy betrayed | April 65 CE | `rm-449` |
 | Nero in Greece / Achaea freed | 66 – 68 CE / 28 November 67 CE (Henderson; Momigliano: 66) | `rm-450` |
