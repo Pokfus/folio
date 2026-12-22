@@ -229,10 +229,10 @@ as each card's first row; the radiocarbon figures, where a card gives them, are 
 | Greek alphabet | adopted c. 800 BCE (the usual date); oldest finds c. 750 – 700 BCE | Lang's review of Powell; Waal 2018, who argues for an arrival by the 11th century BCE, which `gr-144` gives in prose only |
 | The earliest alphabetic writing | a flask from Gabii c. 825 BCE at the latest; Phrygian at Gordion c. 800 BCE; Methone and the Dipylon inscription 8th century BCE; Nestor's Cup c. 750 – 700 BCE; the Marsiliana tablet c. 700 BCE; left to right the rule from c. 500 BCE | Waal 2018 (`gr-144`, its table; the last from the card's own source 6) |
 | Phoenician alphabet | its own script on the Phoenician coast by c. 1000 BCE; Ugarit's cuneiform alphabet from c. 1400 BCE | Waal 2018 (`gr-145`) |
-| Dipylon inscription | the jug c. 740 BCE; found 1871 | Cardin 2017; Galanakis for the 1871 dig (`gr-146`) |
-| Nestor's Cup | made c. 730 BCE; buried c. 720 BCE | Gigante et al. 2021 (`gr-147`); `gr-132`'s "c. 750 – 700 BCE" is the same tomb's broader bracket |
-| Pithekoussai | Greek goods in Campania by c. 780 BCE; large settlement by c. 750 BCE | Turfa's review of Ridgway (`gr-148`, `gr-150`) |
-| Al Mina | earliest Greek pots c. 800 BCE; founded a little before 750 BCE; Unqi made an Assyrian province 738 BCE | Vacek 2012 (`gr-149`) |
+| Dipylon inscription | the jug c. 740 BCE; found 1871 in the cemetery by the Eriai Gate, not at the Dipylon | Cullhed 2021; Alexandridou 2022; Galanakis for the 1871 dig (`gr-146`) |
+| Nestor's Cup | made c. 730 BCE; buried c. 720 BCE | Gigante et al. 2021 (`gr-147`); `gr-132`'s "c. 750 – 700 BCE" is the same tomb's broader bracket; the burnt bones are of at least three people, none evidently a child (Gigante et al. 2021) |
+| Pithekoussai | Greek goods in Campania by c. 780 BCE; Euboeans at Cumae for a season c. 775 – 750 BCE; founded c. 760 – 750 BCE | D'Acunto et al. 2021; Turfa's review of Ridgway for 780 (`gr-148`, `gr-150`) |
+| Al Mina | first Aegean links c. 825 – 800 BCE; founded c. 800 BCE, certainly before 750; Unqi made an Assyrian province 738 BCE; Ionian pottery takes over by c. 670 BCE | Radner and Vacek 2020, 145 (`gr-149`) |
 | Phoenicians at Kommos | from c. 900 BCE; over before c. 600 BCE | Haggis's review of *Kommos IV*; Lamaze's review of Muñoz Sogas (`gr-151`) |
 | Ionian migration | Miletus settled c. 1050 BCE; Ephesus founded in the mid-11th century BCE | Smith's review of Gorman; Rzepka's review, reporting Kerschner (`gr-152`) |
 | Aeolian migration | no BCE date: Strabo dates it only as four generations before the Ionian migration | `gr-153` keeps an empty date line |
@@ -1422,7 +1422,7 @@ gr-144: 800; 750; 700; 500
 gr-145: 1000
 gr-146: 740; 1871
 gr-147: 730; 720
-gr-148: 780; 750
+gr-148: 780; 760; 750
 gr-149: 800; 738; 539; 301
 gr-150: 950; 780
 gr-151: 900; 600
