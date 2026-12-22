@@ -241,8 +241,8 @@ Filled batch by batch, from the source each row names.
 | Akhenaten's reign | c. 1352 – 1336 BCE (another dating c. 1340 – 1323); Akhetaten chosen in year 5 | Digital Karnak; Amarna Project (`wh-223`) |
 | Tutankhamun's reign / tomb found | c. 1336 – 1327 BCE (others c. 1328 – 1319) / 1922 | Egyptian Ministry; Getty Conservation Institute (`wh-224`) |
 | Ramesses II's reign | c. 1279 – 1213 BCE; accession 1290 BCE on one recent view | Manning 2023 (`wh-225`) |
-| Battle of Kadesh | 1274 BCE (c. 1286 on a higher chronology) | Al-Harbi; Servajean (`wh-226`) |
-| Valley of the Kings in use | c. 1504 – 1069 BCE (Thutmose I to the end of the 20th Dynasty) | Egyptian Ministry (`wh-227`) |
+| Battle of Kadesh | 1274 BCE (c. 1286 on a higher chronology) | Witham 2020; Servajean (`wh-226`) |
+| Valley of the Kings in use | c. 1504 – 1069 BCE (Thutmose I to the end of the 20th Dynasty; some hold that Hatshepsut's KV 20 is the oldest tomb and Thutmose I was moved there) | Egyptian Ministry (`wh-227`) |
 | Karnak: first firm temple / Hypostyle Hall | c. 2112 – 2063 BCE (Intef II) / c. 1294 – 1213 BCE (Sety I, Ramesses II) | Egyptian Ministry (`wh-228`) |
 | Third Intermediate Period | c. 1069 – 664 BCE; the Ministry ends it c. 747 BCE | Australian Museum; Egyptian Ministry (`wh-230`) |
 | Indus civilisation, urban (Mature Harappan) phase | c. 2600 – 1900 BCE | Green 2022; Parikh and Petrie (`wh-231`, `wh-233`–`wh-235`) |
@@ -250,9 +250,10 @@ Filled batch by batch, from the source each row names.
 | Mohenjo-daro excavated | 1922 – 1931 | Marshall 1931 (`wh-233`) |
 | Indus script, first seal found | 1872 – 1873 | Farmer, Sproat and Witzel (`wh-234`) |
 | Dholavira occupied / excavated | c. 3000 – 1500 BCE (one account ends it c. 1700) / 1989 – 2005 | Prasad and Prabhakar (`wh-236`) |
-| Lothal, Rao's Periods I / II | c. 2500 – 1500 / c. 1500 – 1000 BCE (early radiocarbon put the later levels older) | Kusumgar, Lal and Sarna 1963 (`wh-237`) |
+| Lothal founded / main town ends / late settlement | c. 2450 (excavator's estimate) / c. 1900 / c. 1900 – 1700 BCE, by pottery matched to radiocarbon-dated neighbours; Rao's own scheme of c. 2500 – 1000 BCE is superseded | Kanungo et al. 2025 (`wh-237`) |
 | Late Harappan phase | c. 1900 – 1300 BCE | Robbins Schug et al. (`wh-238`) |
 | steppe ancestry: in Central Asia / in South Asia | c. 2100 – 1700 / c. 2000 – 1500 BCE | Narasimhan et al. 2019 (`wh-239`) |
+| Iron in the Ganges valley: first named in texts / smelted at Raipura | c. 1200 / perhaps from c. 1700 BCE (a few radiocarbon samples, one site) | Witzel; Tripathi 2014 (`wh-240`) |
 | Vedic period | c. 1500 – 500 BCE (every date an estimate from the texts); oldest Upanishads c. 700 – 500 BCE | Macdonell; Black (`wh-240`) |
 | Rigveda composed | c. 1500 – 1000 BCE (a 1900 estimate); the middle books c. 1200 BCE (a modern study) | Macdonell 1900; Kolipakam et al. (`wh-241`) |
 | Old Indo-Aryan / Panini's grammar | c. 1750 – 250 BCE / c. 400 BCE | Kolipakam et al.; Deshpande (`wh-242`) |
@@ -1136,7 +1137,7 @@ wh-233: 2600; 1900; 1922; 1931
 wh-234: 2600; 1900
 wh-235: 2600; 1900
 wh-236: 3000; 1500; 1989; 2005
-wh-237: 2500; 1000; 1954; 1962
+wh-237: 2450; 1700; 1954; 1962
 wh-238: 1900; 1300
 wh-239: 2100; 1700; 2000; 1500
 wh-240: 1500; 500; 1200
