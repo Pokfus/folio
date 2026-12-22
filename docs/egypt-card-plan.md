@@ -208,6 +208,16 @@ Intermediate Period, `eg-448` the royal tombs of Tanis, `eg-476` Nubia, `eg-483`
 Battle of Eltekeh. Pentawere (`eg-432`) and Taharqa (`eg-498`) took the house spelling. The Book of the Dead belongs
 to `eg-764`, whose line names it, so `eg-465` stays the Greenfield Papyrus.
 
+**Put back to the line's plain term in December 2026** (`docs/full-audits/eg-501-600.md`), so the notes below
+describe where these cards first went, not where they are: `eg-503` Meroë, `eg-507` 26th Dynasty, `eg-512` Naucratis,
+`eg-516` the circumnavigation of Africa, `eg-517` the fall of Assyria, `eg-520` the Abu Simbel graffiti, `eg-525` the
+donation stela, `eg-532` Cambyses II, `eg-534` satrap, `eg-535` Darius I, `eg-536` ancient Egyptian law, `eg-540`
+Herodotus, `eg-544` 29th Dynasty, `eg-546` 30th Dynasty, `eg-551` 31st Dynasty, `eg-561` Ptolemaic Egypt, `eg-562`
+Alexander the Great, `eg-563` the oracle of Ammon, `eg-564` the founding of Alexandria, `eg-565` Ptolemy I Soter,
+`eg-567` Hellenistic kingship, `eg-571` Alexandria, `eg-572` Library of Alexandria, `eg-573` Lighthouse of
+Alexandria, `eg-579` Crocodilopolis, `eg-581` cleruchy, `eg-583` Arsinoe II, `eg-584` the Syrian Wars, `eg-587` the
+Battle of Raphia and `eg-590` the Rosetta Stone.
+
 **`eg-401`–`eg-500` (written together, in ten parallel batches) retitled 64 lines** (eight more changed
 only an article, a capital or a dynasty written as a numeral), and the list below shows the term each
 card answers. The same kinds again:

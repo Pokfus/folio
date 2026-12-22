@@ -20057,7 +20057,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mission_San_José_(Texas)": "1720–1824",
 "Jochi": "d. 1227",
 "Karakorum": "1235–1263",
-"Manetho": "fl. c. 300 BCE",
+"Manetho": "fl. early 3rd century BCE",
 "Channel_Islands_National_Park": "1980–present",
 "Joshua_Tree_National_Park": "1994–present",
 "British_Psychological_Society": "1901–present",
@@ -22531,9 +22531,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Horwennefer": "c. 205 – 200 BCE",
 "Raphia_Decree": "217 BCE",
 "Temple_of_Edfu": "237–57 BCE",
-"Dendera_zodiac": "50 BCE",
-"Land_of_Onias": "c. 150 BCE–73 CE",
-"Ptolemy_VIII_Physcon": "c. 184–116 BCE",
+"Dendera_zodiac": "c. 50 BCE",
+"Land_of_Onias": "c. 150 BCE – 73 CE",
+"Ptolemy_VIII_Physcon": "reigned 170 – 163 and 145 – 116 BCE",
 "Aristophanes_of_Byzantium": "c. 257 – 180 BCE",
 "Zenon_of_Kaunos": "c. 285 – c. 229 BCE",
 "Daniel_Dulany_the_Younger": "1722–1797",
@@ -35973,7 +35973,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Medo-Babylonian_conquest_of_the_Assyrian_Empire": ["fall of Assyria","fall of the Assyrian Empire"],
 "Donation_stela": ["donation stelae","land donation stela"],
 "Ancient_Egyptian_law": ["law of ancient Egypt","ancient Egyptian legal system"],
-"Crocodilopolis": ["Krokodilopolis","Shedet"]
+"Crocodilopolis": ["Krokodilopolis","Shedet"],
+"Manetho": ["Manetho of Sebennytos"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
