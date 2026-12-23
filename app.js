@@ -32173,6 +32173,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     { t: "The truth is rarely pure and never simple.", a: "Oscar Wilde", s: "The Importance of Being Earnest, Act I, Algernon" },
     { t: "Travel is fatal to prejudice, bigotry and narrow-mindedness.", a: "Mark Twain", s: "The Innocents Abroad, conclusion (1869)" },
     { t: "To be great is to be misunderstood.", a: "Ralph Waldo Emerson", s: "Self-Reliance, in Essays: First Series (1841)" },
+    { t: "I keep six honest serving-men: (They taught me all I knew) Their names are What and Where and When And How and Why and Who.", a: "Rudyard Kipling", s: "Just So Stories, “The Elephant’s Child” (1902)", g: { "Just So Stories": "Just_So_Stories", "Elephant": "" } },
+    { t: "All books are divisible into two classes, the books of the hour, and the books of all time.", a: "John Ruskin", s: "Sesame and Lilies, “Of King’s Treasuries” (1865)" },
+    // Richter II, no. 1167 (p. 292) and Aforismi, novelle e profezie (no. 1177 in Richter). Italian spelling normalised.
+    { t: "The knowledge of past times and of the places on the earth is both an ornament and nutriment to the human mind.", a: "Leonardo da Vinci", s: "Notebooks, §1167", g: { "Notebooks": "Notebooks_of_Leonardo_da_Vinci" },
+      o: { lang: "it", t: "La cognizione del tempo preterito e del sito della terra è ornamento e cibo delle menti umane.", a: "Leonardo da Vinci", s: "Quaderni, §1167" } },
+    { t: "Just as iron rusts unless it is used, and water putrifies or, in cold, turns to ice, so our intellect spoils unless it is kept in use.", a: "Leonardo da Vinci", s: "Notebooks, §1177", g: { "Notebooks": "Notebooks_of_Leonardo_da_Vinci" },
+      o: { lang: "it", t: "Sì come il ferro s’arrugginisce senza esercizio, e l’acqua si putrefà o nel freddo s’addiaccia, così l’ingegno senza esercizio si guasta.", a: "Leonardo da Vinci", s: "Quaderni, §1177" } },
+    { t: "The more carefully we cut away useless words, the more perfect will become the lesson.", a: "Maria Montessori", s: "The Montessori Method, ch. VI (1912)", g: { "The Montessori Method": "The_Montessori_Method" } },
+    { t: "If you shut your door to all errors truth will be shut out.", a: "Rabindranath Tagore", s: "Stray Birds, 130 (1916)" },
+    { t: "Everyone blames his memory, no one blames his judgment.", a: "François de La Rochefoucauld", s: "Maxims, 89", g: { "Maxims": "Maximes_(La_Rochefoucauld)" },
+      o: { lang: "fr", t: "Tout le monde se plaint de sa mémoire, et personne ne se plaint de son jugement.", a: "François de La Rochefoucauld", s: "Maximes, 89" } },
+    { t: "We read the world wrong and say that it deceives us.", a: "Rabindranath Tagore", s: "Stray Birds, 75 (1916)" },
   ];
   /* ---------- the running order the daily quote follows ----------
      The pool leans on a few voices — four of the twenty lines are Confucius, and in the array's own order

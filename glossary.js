@@ -16579,7 +16579,16 @@ window.GLOSSARY = {
 "Oscar_Wilde": "",
 "The_Importance_of_Being_Earnest": "",
 "The_Innocents_Abroad": "",
-"The_Story_of_My_Life_(biography)": ""
+"The_Story_of_My_Life_(biography)": "",
+"Rudyard_Kipling": "",
+"Just_So_Stories": "",
+"John_Ruskin": "",
+"Sesame_and_Lilies": "",
+"Maria_Montessori": "",
+"The_Montessori_Method": "",
+"Stray_Birds": "",
+"François_de_La_Rochefoucauld": "",
+"Maximes_(La_Rochefoucauld)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24611,7 +24620,16 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Oscar_Wilde": "1854–1900",
 "The_Importance_of_Being_Earnest": "1895",
 "The_Innocents_Abroad": "1869",
-"The_Story_of_My_Life_(biography)": "1903"
+"The_Story_of_My_Life_(biography)": "1903",
+"Rudyard_Kipling": "1865–1936",
+"Just_So_Stories": "1902",
+"John_Ruskin": "1819–1900",
+"Sesame_and_Lilies": "1865",
+"Maria_Montessori": "1870–1952",
+"The_Montessori_Method": "1909",
+"Stray_Birds": "1916",
+"François_de_La_Rochefoucauld": "1613–1680",
+"Maximes_(La_Rochefoucauld)": "1665"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -52985,7 +53003,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Oscar_Wilde": ["person","writer","ireland","literature"],
 "The_Importance_of_Being_Earnest": ["work","play","literature","theatre"],
 "The_Innocents_Abroad": ["work","travel","literature","humour"],
-"The_Story_of_My_Life_(biography)": ["work","autobiography","education","literature"]
+"The_Story_of_My_Life_(biography)": ["work","autobiography","education","literature"],
+"Rudyard_Kipling": ["person","literature","poetry","britain","india"],
+"Just_So_Stories": ["work","literature","fiction","children"],
+"John_Ruskin": ["person","art","literature","britain"],
+"Sesame_and_Lilies": ["work","literature","education","britain"],
+"Maria_Montessori": ["person","education","medicine","italy"],
+"The_Montessori_Method": ["work","education","pedagogy","italy"],
+"Stray_Birds": ["work","poetry","literature","india"],
+"François_de_La_Rochefoucauld": ["person","literature","philosophy","france"],
+"Maximes_(La_Rochefoucauld)": ["work","philosophy","literature","france"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
