@@ -906,7 +906,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | comitatenses named in a law | 17 June 325 CE | `rm-589` |
 | the magister officiorum: named in a law / in charge of the arsenals / Boethius appointed | 320 or 321 CE / by 390 CE / 522 CE | `rm-590` |
 | the colonate (a modern name): the oldest law / ‘slaves of the land’, the law for Thrace / the Justinian Code | 332 CE / 393 CE / 534 CE | `rm-591` |
-| the Lateran Basilica: begun / the synod on the site / consecrated / the earthquake / remodelled | c. 313 CE / 2 October 313 CE / 318 or 324 CE / 896 CE / 1646 – 1649 | `rm-592` |
+| the Lateran Basilica: begun / the synod at the Lateran / consecrated / the earthquake / remodelled | c. 313 CE / 2 October 313 CE / 318 or 324 CE / 896 CE / 1646 – 1649 | `rm-592` |
 | Old Saint Peter's: built (founder and dates debated) / Charlemagne crowned / demolished in stages | c. 320 – 360 CE / 25 December 800 CE / from 1506 | `rm-593` |
 | the Arch of Constantine: the victory / dedicated | 28 October 312 CE / 315 CE, or 316 CE | `rm-594` |
 | Constantine II: born / Caesar / Augustus / killed | c. 316 CE / 1 March 317 CE / 9 September 337 CE / April 340 CE | `rm-595` |
