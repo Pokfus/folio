@@ -12594,13 +12594,14 @@ body[data-theme="spark"] .spark-stats .spark-level::before{
 body[data-theme="spark"] .banners{gap:30px;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
   --sky:#0A42B5; --sky-2:var(--daily-blue); --sky-rose:#FFB4CC; --sky-blue:#85EBFF; --sky-green:#89FFBB;
-  --wizard:url("spark/greeting.webp"); --scene:url("spark/flight.svg");
+  --scene:url("spark/flight.svg");
   --horizon:linear-gradient(112deg,var(--sky),var(--sky-2) 53%,#30C5FA);
   background:var(--landscape), var(--horizon);
   border:0; box-shadow:0 5px 0 var(--spark-depth); color:#FFF;
   padding:28px 3.7% 32px; border-radius:26px; min-height:256px;
   align-items:center; overflow:hidden; transform:none;
 }
+body[data-theme="spark"] #b-review.hero{--illustration:url("spark/greeting.webp");}
 body[data-theme="spark"]:is(.night,.hc) .page .review-group > #b-review.rv-banner{--sky:#092976; --sky-2:#1244A4;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
   inset:auto 0 0 auto; width:min(63%,617px); opacity:1;
@@ -12904,7 +12905,7 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .page .rv-banner .body{max-width:64%;}
 }
 @media (min-width:641px) and (max-width:1024px){
-  /* Keep the wizard centred in the space beside the counts. Crop the outer scenery. */
+  /* Keep the illustration centred beside the counts. Crop the outer scenery. */
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
     width:min(80%,617px); right:clamp(20%,50% - 220px,26%); transform:translateX(45%);
     mask-image:linear-gradient(83deg,transparent 23%,rgb(0 0 0 / .08) 33%,black 42%);
@@ -13084,34 +13085,34 @@ body[data-theme="spark"] .daily-quote{
 body[data-theme="spark"] .daily-quote .dq-src{display:none;}   /* the author alone, on request */
 
 /* Let the distant hills stretch edge to edge, but keep the sky and the
-   wizard in proportion. The foreground is cropped on phones. */
+   illustration in proportion. The foreground is cropped on phones. */
 body[data-theme="spark"] #b-review, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){
   --scene-width:520;
   --landscape:url("spark/sky.svg") left center / auto min(100%,255px) repeat-x,
     url("spark/horizon.svg") center / 100% 100% no-repeat;
 }
 body[data-theme="spark"] #b-review::before, body[data-theme="spark"] .rv-stack::before, :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{
-  /* The wizard spans x=194 to 375 in the 520 × 216 foreground. On a
+  /* The illustration spans x=194 to 375 in the 520 × 216 foreground. On a
      phone, crop the far edge of the view without enlarging the page. */
   content:""; position:absolute; right:0; bottom:0; pointer-events:none;
   aspect-ratio:var(--scene-width)/216;
   /* Blend the foothills farther left than the sky above the text.
-     Keep the fade inside the scenery to preserve the wizard's colours. */
+     Keep the fade inside the scenery to preserve the illustration's colours. */
   mask-image:linear-gradient(75deg,transparent 4%,rgb(0 0 0 / .15) 13%,rgb(0 0 0 / .85) 28%,black 37%);
-  background:var(--wizard) left calc(100% * 194 / (var(--scene-width) - 181)) bottom 49%
+  background:var(--illustration) left calc(100% * 194 / (var(--scene-width) - 181)) bottom 49%
       / calc(100% * 181 / var(--scene-width)) auto no-repeat,
     var(--scene) left bottom / auto 100% no-repeat;
 }
 body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .srch-bar){
-  --wizard:url("spark/telescope.webp"); --scene:url("spark/summit.svg");
+  --illustration:url("spark/telescope.webp"); --scene:url("spark/summit.svg");
   --horizon:linear-gradient(112deg,#9F2544,#DA3A36 57%,#FFA733); --ridge:#941D3D;
 }
 body[data-theme="spark"] .page-head:has(~ .lib-desk,~ .lr-list){
-  --wizard:url("spark/book.webp"); --scene:url("spark/starlight.svg");
+  --illustration:url("spark/book.webp"); --scene:url("spark/starlight.svg");
   --horizon:linear-gradient(112deg,#392391,#6332BC 50%,#C278FF); --ridge:#331876;
 }
 body[data-theme="spark"] .page-head:has(~ .auth-split), body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){
-  --wizard:url("spark/potion.webp"); --scene:url("spark/marsh.svg");
+  --illustration:url("spark/potion.webp"); --scene:url("spark/marsh.svg");
   --horizon:linear-gradient(112deg,#004D6B,#007969 55%,#22CA93); --ridge:#005360;
 }
 /* Settings stays in place during hover previews of the theme picker. */

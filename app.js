@@ -8861,9 +8861,11 @@
      where the walk stops, and it stops at the first row down each branch that is drawn with counts. */
   let adRows = [];   // { drag, parent, review, kids } per row, in list order — written by the list's build
   function listPiles() {
-    const out = { nw: 0, lr: 0, rv: 0, ids: [] };
+    const out = { nw: 0, lr: 0, rv: 0, ids: [], firstEntry: "" };
     const add = (id) => {
       const p = entryPiles(id);
+      // Remember the first row contributing cards, in the same order and fold state as the counts.
+      if (!out.firstEntry && p.ids && p.ids.length) out.firstEntry = id;
       out.nw += p.nw; out.lr += p.lr; out.rv += p.rv;
       if (p.ids) p.ids.forEach((c) => out.ids.push(c));
     };
@@ -34099,6 +34101,23 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       <span class="dk-chev-gap" aria-hidden="true"></span>
     </div>`;
   }
+  // Only shipped collection ids can name a file. A custom deck, an unillustrated
+  // collection or an empty day gets the book without looking further down the list.
+  const SPARK_STUDY_ART = new Set([
+    "col-8", "egypt", "col-13", "col-40", "ww2", "col-41", "col-42", "china", "japan", "korea",
+    "col-43", "france", "mesopotamia", "ww1", "coldwar", "vikingage",
+    "geo-world", "flags", "geo-us", "geo-china", "geo-russia", "geo-india", "geo-japan", "geo-europe",
+    "geo-asia", "geo-africa", "geo-north-america", "geo-south-america", "geo-oceania", "geo-states",
+    "psych", "bio", "paleo", "astro", "econ",
+  ]);
+  const sparkStudyPath = (id) => "spark/study/" + (SPARK_STUDY_ART.has(id) ? id : "book") + ".webp";
+  function sparkStudyArt(pile) {
+    // A subdeck belongs to its collection. A folded personal group can contain several.
+    const collection = isGroupId(pile.firstEntry)
+      ? cardCollectionRoot(pile.ids[0])
+      : rootCollectionOf(NODE_BY_ID[pile.firstEntry]);
+    return "url(" + sparkStudyPath(collection && collection.id) + ")";
+  }
   // Spark's first visit offers the same no-progress samples as Try ten in Collections.
   // Read names and sizes from the live tree, including any edits made on this device.
   function sparkSamplesHTML() {
@@ -35135,7 +35154,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          limits, Skip today, colour), but the banner starts no session since the Start button went and no
          other control reaches the pooled review, so the sheet set options nothing could use. With nothing
          to open, the tab stop went too; the role and label stay so the group still names itself. */
-      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())}">${rvBannerInner(pile)}</div>`;
+      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())}${spark ? ";--illustration:" + sparkStudyArt(pile) : ""}">${rvBannerInner(pile)}</div>`;
     /* THE BANNER REDRAWS WHEN A ROW IS FOLDED (Oct 2026, on request): its figures are the figures on screen
        (listPiles), and a fold changes which those are without rebuilding the page. The element itself is
        kept — the tour points at it — and only what is inside is replaced.
@@ -35145,6 +35164,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const rb = root.querySelector("#b-review"), rg = root.querySelector(".review-group");
       if (!rb || rb.classList.contains("hero")) return;
       const p = listPiles(), st = rvState(p);
+      if (spark) rb.style.setProperty("--illustration", sparkStudyArt(p));
       rb.innerHTML = rvBannerInner(p);
       rb.querySelectorAll(".xp[data-pct]").forEach((x) => { const f = x.querySelector(".xp-fill"); if (f) f.style.width = x.dataset.pct + "%"; });
       rb.classList.toggle("done", st.done); rb.classList.toggle("won", st.won);
@@ -35639,7 +35659,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       adSyncFold(adList);
       // …and the rows can be dragged into the reader's own order (see setupDeckDrag). The list is repainted
       // in place by the fold below, which does not rebuild the rows, so this wiring survives it.
-      setupDeckDrag(adList);
+      setupDeckDrag(adList, () => {
+        if (!spark) return;
+        // A reorder moves existing rows without rebuilding the page.
+        const byDrag = new Map(adRows.map((r) => [r.drag, r]));
+        adRows = Array.from(adList.querySelectorAll(".active-deck[data-drag]"), (el) => byDrag.get(el.dataset.drag));
+        refreshReviewBanner();
+      });
       adList.querySelectorAll(".dk-chev").forEach((chev) => {
         const row = chev.closest(".active-deck");
         // keyed on the row's DRAG id rather than its node id, so a group folds by exactly the same route a
@@ -38321,7 +38347,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     try {
       const shell = await offlineShellFiles();
       await ensureCardExtra(ids);                    // the pictures are named in the heavy half
-      const list = [...new Set([...extras, offlineUrl("glossary-extra.js"), offlineUrl("glossary-sources.js"), ...shell, ...offlineImages(ids)])];
+      const list = [...new Set([...extras, offlineUrl("glossary-extra.js"), offlineUrl("glossary-sources.js"),
+        ...shell, offlineUrl(sparkStudyPath(c.id)), ...offlineImages(ids)])];
       st.total = list.length;
       onStep();
       const cache = await caches.open(OFFLINE_CACHE);

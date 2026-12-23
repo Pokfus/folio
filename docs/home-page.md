@@ -300,11 +300,10 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
 - **The banner** (`.banner.rv-banner`) counts the three piles with an **estimate beside them**:
   `reviewEstimateMs(ids)` sums, per card, the reader's own median seconds in that card's collection
   (`paceTable()`, read off the last `PACE_ROWS` rows of `S.revlog`; `PACE_DEFAULT_S` where there is no
-  history) — never a flat per-card constant, which was the first review's objection. The right-hand
-  side is a **preview of the next three cards** (`reviewPreviewHTML`) rather than a glyph. **Since Oct 2026
+  history) — never a flat per-card constant, which was the first review's objection. **Since Oct 2026
   (on request) the banner is a `<div>` with no Start button and no click** — it states the day, and the
   rows under it start the sessions (the pooled `{type:"review"}` session has no route any more). Its
-  three piles, the estimate and the preview read **`listPiles()`**: the sum of the rows the reader can SEE
+  three piles, the estimate and Spark's illustration read **`listPiles()`**: the sum of the rows the reader can SEE
   (`entryPiles`, which now also hands back the card ids behind its counts), not the pooled draw of
   `reviewQueue`. **Since Oct 2026 (on request) an UNFOLDED container shows no counts of its own** (`dk-open`,
   set by the build and by `adSyncFold`) and the rows inside it carry theirs — so `listPiles` walks `adRows`,
@@ -315,11 +314,13 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   (`refreshReviewBanner`, keeping the element the tour points at). **The hold / right-click / context-menu-key
   sheet is gone too (Oct 2026, on request: "the daily study banner should have no long press menu")**: it opened
   the pooled review's own options (`openReviewMenu`), which nothing can start a session with any more, so the
-  div lost its tab stop and keeps only its `group` role and label. On a phone the
-  estimate is a line of its own under the three piles. **The preview is the desktop's alone (min-width 1025px)
-  since Oct 2026, on request**: a tablet (641–1024px) hides it and lays the rest out for the whole width —
-  the text column takes the banner, and the level bar and the four figures spread across it (the stack and
-  the meta row at 100%, `justify-content:space-between`).
+  div lost its tab stop and keeps only its `group` role and label.
+- **Spark's Daily study illustration** follows the first row contributing cards to the three piles
+  (`firstEntry`). A subdeck uses its root collection's picture. A folded personal group uses the first
+  card's collection. The open book covers an empty day or a collection without artwork. Only the
+  first-visit tutorial keeps the greeting frog. To illustrate another collection, add its id to
+  `SPARK_STUDY_ART` and a transparent square WebP at `spark/study/<id>.webp`. The same image sits
+  beside the counts on larger screens and above them on phones. `test-review-decks.js` covers both.
 - **The streak ribbon** (`streakRibbonHTML`) sits under the banner on every non-fresh page: a 3-column
   grid at every width (a flex row wrapped at desktop and looked broken), drawing **the current week
   only, at every width** (Oct 2026, on request), with its **chest cell at the end**
