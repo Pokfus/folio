@@ -32138,6 +32138,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // The earliest close match is anonymous. Keep the caveat on the author line even in Spark, which hides sources.
     // https://quoteinvestigator.com/2012/12/11/cannot-read/
     { t: "The man who does not read has no advantage over the man who cannot read.", a: "Attributed to Mark Twain (disputed)", s: "Anonymous variant in The Dodge Idea, reprinted in 1914" },
+    { t: "What is easy and obvious is never valued.", a: "David Hume", s: "A Treatise of Human Nature II.III.10" },
+    { t: "Every step the mind takes in its progress towards Knowledge makes some discovery.", a: "John Locke", s: "An Essay Concerning Human Understanding, Epistle to the Reader" },
+    { t: "Strengthen the female mind by enlarging it, and there will be an end to blind obedience.", a: "Mary Wollstonecraft", s: "A Vindication of the Rights of Woman, ch. 2" },
+    { t: "Knowledge unfits a child to be a slave.", a: "Frederick Douglass", s: "My Bondage and My Freedom, ch. 10" },
+    { t: "The art of remembering is the art of thinking.", a: "William James", s: "Talks to Teachers on Psychology, ch. 12" },
+    { t: "An ounce of experience is better than a ton of theory.", a: "John Dewey", s: "Democracy and Education, ch. 11" },
+    { t: "Science is, I believe, nothing but trained and organised common sense.", a: "Thomas Henry Huxley", s: "On the Educational Value of the Natural History Sciences (1854), in Science & Education", g: { "Science & Education": "Science_&_Education_(Huxley)" } },
+    { t: "The creation of a thousand forests is in one acorn.", a: "Ralph Waldo Emerson", s: "History, in Essays: First Series (1841)" },
+    { t: "It is of great use to the sailor to know the length of his line, though he cannot with it fathom all the depths of the ocean.", a: "John Locke", s: "An Essay Concerning Human Understanding I.I.6" },
+    { t: "Our business here is not to know all things, but those which concern our conduct.", a: "John Locke", s: "An Essay Concerning Human Understanding I.I.6" },
   ];
   /* ---------- the running order the daily quote follows ----------
      The pool leans on a few voices — four of the twenty lines are Confucius, and in the array's own order

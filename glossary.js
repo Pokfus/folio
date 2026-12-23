@@ -16554,7 +16554,15 @@ window.GLOSSARY = {
 "Childe_Harold's_Pilgrimage": "",
 "Albert_Einstein": "",
 "René_Descartes": "",
-"Discourse_on_the_Method": ""
+"Discourse_on_the_Method": "",
+"John_Dewey": "",
+"Thomas_Henry_Huxley": "",
+"A_Treatise_of_Human_Nature": "",
+"A_Vindication_of_the_Rights_of_Woman": "",
+"My_Bondage_and_My_Freedom": "",
+"Talks_to_Teachers_on_Psychology": "",
+"Democracy_and_Education": "",
+"Science_&_Education_(Huxley)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24561,7 +24569,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Childe_Harold's_Pilgrimage": "1812–1818",
 "Albert_Einstein": "1879–1955",
 "René_Descartes": "1596–1650",
-"Discourse_on_the_Method": "1637"
+"Discourse_on_the_Method": "1637",
+"John_Dewey": "1859–1952",
+"Thomas_Henry_Huxley": "1825–1895",
+"A_Treatise_of_Human_Nature": "1739–1740",
+"A_Vindication_of_the_Rights_of_Woman": "1792",
+"My_Bondage_and_My_Freedom": "1855",
+"Talks_to_Teachers_on_Psychology": "1899",
+"Democracy_and_Education": "1916",
+"Science_&_Education_(Huxley)": "1893"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -52910,7 +52926,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Childe_Harold's_Pilgrimage": ["work","poetry","england","romanticism"],
 "Albert_Einstein": ["person","physicist","relativity"],
 "René_Descartes": ["person","philosopher","mathematics","france"],
-"Discourse_on_the_Method": ["work","philosophy","france","mathematics"]
+"Discourse_on_the_Method": ["work","philosophy","france","mathematics"],
+"John_Dewey": ["person","philosopher","education","pragmatism"],
+"Thomas_Henry_Huxley": ["person","biologist","education","england"],
+"A_Treatise_of_Human_Nature": ["work","philosophy","scotland","empiricism"],
+"A_Vindication_of_the_Rights_of_Woman": ["work","education","feminism","england"],
+"My_Bondage_and_My_Freedom": ["work","autobiography","slavery","abolitionism"],
+"Talks_to_Teachers_on_Psychology": ["work","psychology","education","united","states"],
+"Democracy_and_Education": ["work","education","philosophy","pragmatism"],
+"Science_&_Education_(Huxley)": ["work","science","education","england"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

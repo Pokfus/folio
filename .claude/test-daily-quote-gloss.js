@@ -73,7 +73,8 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
     });
     heights.add(await page.locator(".daily-quote").evaluate((el) => el.offsetHeight));
     if (r) seen.set(r.q, r);
-    await page.clock.runFor(61000);
+    // Sample once per minute. An extra second per step eventually skips a quote as the pool grows.
+    await page.clock.runFor(60000);
   }
   check("the running order showed every shipped quote", seen.size === SHIPPED.length, seen.size + " of " + SHIPPED.length);
   check("every quote occupies the same height", heights.size === 1);
