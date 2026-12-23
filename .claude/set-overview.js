@@ -4,13 +4,17 @@
    remove the troop estimates from the dating sections of these cards").
 
      node .claude/set-overview.js <file.json> [--dry]     file: { "<card id>": <overview>, … }
+     node .claude/set-overview.js --check                verify the order of every shipped overview
      node .claude/set-overview.js --none <id>             remove a card's overview (its Troops row is NOT restored)
 
    An overview is the heavy field drawn by `cardOverviewHTML` in app.js:
-     { sides: [ { name, states: ["…"], leaders: ["…"], troops: "…", casualties: "…" },     the first side
+     { winner: "<winning side's exact name>",   null only for an unresolved, drawn or disputed outcome
+       sides: [ { name, states: ["…"], leaders: ["…"], troops: "…", casualties: "…" },     the first side
                 { name, states: [...], leaders: [...], troops: "…", casualties: "…" } ],  the other side
        ended: "…",          the treaty (or the surrender, or "No treaty — …") that ended it
        consequences: "…" }  one or two sentences
+   Use the result of this event. The writer puts the whole winning side first (blue, left), the loser second
+   (red, right). To correct only the order of an existing overview, supply just { "winner": <name or null> }.
    Plain text everywhere — the renderer escapes it. A figure is an ESTIMATE and says so ("c.", "about", a range),
    and a figure nobody can source is written "Unknown" rather than guessed: the house rule against inventing
    numbers binds here as it binds a card. Only a card whose kind tags include `battle` or `war` is accepted.
@@ -40,12 +44,31 @@
    stays. `node .claude/set-overview.js --strip` applies that to every card that already has an overview. Goes through card-io like every writer. */
 "use strict";
 const fs = require("fs");
+const { overviewOrderError } = require("./overview-order");
 const { loadCards, writeCards } = require("./card-io");
 const die = (m) => { console.error("set-overview: " + m); process.exit(1); };
 const args = process.argv.slice(2);
 const dry = args.includes("--dry");
 const { cards, tree } = loadCards();
 const byId = new Map(cards.map((c) => [c.id, c]));
+
+function orderSides(id, ov) {
+  if (ov.winner && ov.winner === ov.sides[1]?.name) ov.sides.reverse();
+  const error = overviewOrderError(ov);
+  if (error) die(id + ": " + error);
+}
+
+if (args[0] === "--check") {
+  const withOverview = cards.filter((c) => c.overview);
+  const errors = [];
+  for (const c of withOverview) {
+    const error = overviewOrderError(c.overview);
+    if (error) errors.push(c.id + ": " + error);
+  }
+  if (errors.length) die(errors.join("\n"));
+  console.log("set-overview: checked side order on " + withOverview.length + " overviews");
+  process.exit(0);
+}
 
 const ROW_RX = /<span class="dt-k">(?:Troops|Forces|Results?)<\/span><span class="dt-v">[\s\S]*?<\/span>(?:<span class="dt-v dt-sub">[\s\S]*?<\/span>)*/g;
 function dropTroops(c) {
@@ -71,7 +94,7 @@ if (args[0] === "--none") {
 }
 
 const file = args.find((a) => !a.startsWith("--"));
-if (!file) die("usage: <file.json> [--dry] | --none <id> | --strip [--dry]");
+if (!file) die("usage: <file.json> [--dry] | --none <id> | --strip [--dry] | --check");
 const input = JSON.parse(fs.readFileSync(file, "utf8"));
 
 const str = (v) => typeof v === "string" && v.trim() && !/[<>]/.test(v);
@@ -119,7 +142,7 @@ function check(id, ov, nSrc) {
       }
     }
   }
-  const extra = Object.keys(ov).filter((k) => !["sides", "ended", "consequences", "cite", "flags", "newSources", "glossOff", "leaderStates", "fell"].includes(k));
+  const extra = Object.keys(ov).filter((k) => !["winner", "sides", "ended", "consequences", "cite", "flags", "newSources", "glossOff", "leaderStates", "fell"].includes(k));
   if (ov.fell != null) {
     if (!list(ov.fell)) errs.push("fell must be a list of leaders");
     else (ov.sides || []).length === 2 && ov.fell.forEach((l) => { if (!ov.sides.some((sd) => (sd.leaders || []).includes(l))) errs.push("fell names " + l + ", whom no side lists"); });
@@ -141,6 +164,12 @@ let n = 0, rows = 0, bad = 0;
 for (const [id, ov] of Object.entries(input)) {
   const c = byId.get(id);
   if (!c) { console.error("  " + id + ": no such card"); bad++; continue; }
+  if (c.overview && Object.keys(ov).length === 1 && Object.hasOwn(ov, "winner")) {
+    c.overview.winner = ov.winner;
+    orderSides(id, c.overview);
+    n++;
+    continue;
+  }
   const tags = c.tags || [];
   if (!tags.includes("battle") && !tags.includes("war")) { console.error("  " + id + ": not tagged battle or war"); bad++; continue; }
   const add = Array.isArray(ov.newSources) ? ov.newSources : [];
@@ -153,6 +182,7 @@ for (const [id, ov] of Object.entries(input)) {
   if (fresh.length) { c.sources = (c.sources || []).concat(fresh); console.log("  " + id + ": " + fresh.length + " source(s) appended"); }
   const trimList = (v) => (v || []).slice();
   c.overview = {
+    winner: ov.winner,
     sides: ov.sides.map((s) => {
       const o = { name: s.name.trim(), states: s.states.map((x) => x.trim()), leaders: s.leaders.map((x) => x.trim()), troops: s.troops.trim(), casualties: s.casualties.trim() };
       if (s.troopsN != null) o.troopsN = s.troopsN;
@@ -163,6 +193,7 @@ for (const [id, ov] of Object.entries(input)) {
     ended: ov.ended.trim(),
     consequences: ov.consequences.trim(),
   };
+  orderSides(id, c.overview);
   if (ov.cite) { c.overview.cite = {}; for (const k of ["ended", "consequences"]) if (ov.cite[k] && ov.cite[k].length) c.overview.cite[k] = trimList(ov.cite[k]); }
   if (ov.leaderStates && Object.keys(ov.leaderStates).length) c.overview.leaderStates = Object.assign({}, ov.leaderStates);
   if (Array.isArray(ov.fell) && ov.fell.length) c.overview.fell = ov.fell.slice();

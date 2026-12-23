@@ -50114,7 +50114,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      subsection aligned with the one on the left. Below the two sides … a full width subsection stating the treaty
      that ended the war and the consequences of the war"). An optional HEAVY field, DATA rather than markup, written
      by `.claude/set-overview.js` (which also lifts the old "Troops" row out of the date line):
-       overview: { sides: [ { name, states: [..], leaders: [..], troops: "…", casualties: "…" }, { …the other… } ],
+       overview: { winner: "winning side's name" or null, sides: [ { name, states: [..], leaders: [..], troops: "…", casualties: "…" }, { …the other… } ],
                    ended?: "…", consequences?: "…" }
      THE TWO SIDES ARE ONE GRID, row by row — a header row, then States, Leaders, Troops, Casualties, each row a
      left cell and a right cell — so a long list on one side pushes its row down on BOTH, which is what keeps the
@@ -50543,9 +50543,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       }
       return String(v == null ? "" : v).trim() ? e(v) + cite : "";
     };
-    const [a, b] = ov.sides;
+    // Keep every row and both share bars together even if an edit supplies the sides in reverse order.
+    const [first, second] = ov.sides;
+    const [a, b] = ov.winner && second && ov.winner === second.name ? [second, first] : ov.sides;
     const an = String((a && a.name) || ""), bn = String((b && b.name) || "");
-    let h = '<div class="card-overview"><span class="label">Overview</span><div class="ov-sides">' +
+    let h = '<div class="card-overview"><span class="label">Overview</span><div class="ov-sides' + (an && ov.winner === an ? '' : ' ov-undecided') + '">' +
       '<div class="ov-name ov-l">' + e(an) + '</div><div class="ov-name ov-r">' + e(bn) + "</div>";
     for (const [k, lbl] of OV_ROWS) {
       const l = val(a, k), r = val(b, k);

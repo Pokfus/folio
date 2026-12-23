@@ -25,6 +25,8 @@ const base = require("url").pathToFileURL(require("path").join(__dirname, "..", 
 let pass = 0, fail = 0;
 const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? "  " + x : "")); } else { fail++; console.log("FAIL  " + n + "  " + (x || "")); } };
 (async () => {
+  // Check every shipped overview before exercising the layout on representative cards.
+  require("child_process").execFileSync(process.execPath, [require.resolve("./set-overview.js"), "--check"], { stdio: "inherit" });
   const browser = await chromium.launch(process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {});
   const errs = [];
   const open = async (page, id) => {
@@ -52,7 +54,15 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       const flagged = (rows) => rows.filter((st) => st.firstElementChild && st.firstElementChild.classList.contains("ov-flag")).length;
       const flagFirst = flagged(rowsOf("States")), leaderRows = rowsOf("Leaders"), leaderFlags = flagged(leaderRows);
       const endedTxt = ((full.find((f) => (f.querySelector(".ov-k") || {}).textContent === "Ended by") || {}).textContent || "");
+      const colours = [".ov-l", ".ov-r"].map((sel) => getComputedStyle(ov.querySelector(sel)).borderLeftColor);
+      const [left, right] = colours.map((s) => s.match(/\d+/g).map(Number));
       return { has: true, troopsRow,
+        blueRed: left[2] > left[0] && right[0] > right[2],
+        undecided: !!ov.querySelector(".ov-undecided"),
+        barColours: [...ov.querySelectorAll(".ov-bar")].every((bar) =>
+          getComputedStyle(bar.querySelector(".ov-bar-l")).backgroundColor === colours[0] &&
+          getComputedStyle(bar.querySelector(".ov-bar-track")).backgroundColor === colours[1]),
+        leftLeaders: L.find((el) => el.querySelector(".ov-k").textContent === "Leaders")?.textContent,
         cited: cells.length > 0 && cells.every((v) => [...v.querySelectorAll("sup.fn")].some((f) => /\d/.test(f.textContent))),
         uncited: cells.filter((v) => ![...v.querySelectorAll("sup.fn")].some((f) => /\d/.test(f.textContent))).map((v) => v.previousElementSibling && v.previousElementSibling.textContent),
         nSrc, bars, flagFirst, leaderFlags, leaders: leaderRows.length, treaty: /\btreat(y|ies)\b/i.test(endedTxt), gloss: ov.querySelectorAll(".ttip[data-k]").length, label: (ov.querySelector(".label") || {}).textContent,
@@ -76,6 +86,7 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...with States, Leaders, Troops and Casualties", t.keys && t.keys.join(",") === "States,Leaders,Troops,Casualties", t.keys && t.keys.join(","));
     check("...each subsection level with its partner", t.level, "worst " + t.worst + "px");
     check("...the first side on the left", !!t.leftOfRight);
+    check("...blue on the left, red on the right, including both share bars", t.blueRed && t.barColours);
     check("...Ended by and Consequences across the full width", t.full && t.full.join(",") === "Ended by,Consequences" && t.fullWide, t.full && t.full.join(","));
     check("...between the answer box and the Background", t.afterAnswer && t.beforeBg);
     check("...and the date line has lost its Troops row", !t.troopsRow);
@@ -86,6 +97,11 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     check("...every leader wears his side's flag before his name", t.leaders > 0 && t.leaderFlags === t.leaders, t.leaderFlags + " of " + t.leaders);
     check("...and a battle's Ended by names no treaty", !t.treaty);
     check("...and the section is glossary-linked", t.gloss > 0, t.gloss + " links");
+    const cannae = await open(page, "wh-347");
+    check("Cannae puts Carthage and Hannibal on the blue left and Rome on the red right",
+      cannae.blueRed && cannae.barColours && cannae.names[0] === "Carthage" && /Hannibal/.test(cannae.leftLeaders) && /Rome/.test(cannae.names[1]));
+    const draw = await open(page, "gr-426");
+    check("Artemisium awards neither side a victory", draw.undecided && !draw.blueRed);
     const n = await open(page, "ru-120");
     check("ru-120 (no overview field) has no section", !n.has);
     await page.close();

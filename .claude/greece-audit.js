@@ -93,6 +93,7 @@ const { isDateList, maxRowsFor, templateOf, LABEL_MAX } = require("./date-line.j
 const { srcTargetFor } = require("./src-target.js");
 const { count: shapeOf } = require("./split-abstract.js");
 const { declaredLang } = require("./src-langs.js");
+const { overviewOrderError } = require("./overview-order");
 const { loadCards } = require("./card-io.js");
 
 /* ---------- the chronology pins ---------- */
@@ -159,6 +160,10 @@ function finding(out, rule, msg) { out.push([rule, msg]); RULES[rule] = (RULES[r
 
 function audit(c) {
   const out = [];
+  if (c.overview) {
+    const error = overviewOrderError(c.overview);
+    if (error) finding(out, "O.winner", error);
+  }
   /* Q */
   const qs = [c.question, ...(c.questions || [])].filter((q) => typeof q === "string" && q.trim());
   if (qs.length !== 1 || (c.questions || []).length) finding(out, "Q.count", qs.length + " phrasings — a card asks ONE question since 2026-12-11");   // the extras were retired on request

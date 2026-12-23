@@ -71,6 +71,10 @@ every relevant suite. Playwright and Chromium are preinstalled in cloud sessions
   question variety — the `questions` extras were deleted from every card, `CARD_MAX_QUESTIONS` is 1 and `add-card.js`
   refuses any (`add-questions.js` is retired). The one question covers the answer term in general — its main
   significance within the collection's subject and its chief achievements or features — never one specific part of it.
+- **Battle and war overviews, including every deck audit.** Check the outcome of the event on the card against
+  its sources. Put the winner on the left in blue and the loser on the right in red. Pass the winning side’s
+  exact name as `winner` to `.claude/set-overview.js`, or explicit `null` if there is no clear winner.
+  Run `node .claude/set-overview.js --check` to verify the order. See “The Overview” in `docs/war-cards.md`.
 - **Never fabricate content.** No invented dates, names, figures, citations, authors, DOIs or page
   numbers. If a claim cannot be sourced, soften it or drop it, and say so.
 - **Be honest about scope and tradeoffs.** Flag limitations plainly.
