@@ -12598,11 +12598,11 @@ body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
   padding:28px 3.7% 32px; border-radius:26px; min-height:256px;
   align-items:center; overflow:hidden; transform:none;
 }
-/* sparkStudyArt supplies the panorama and its horizontal position. A single
-   edge-to-edge fade keeps the type legible while preserving the scene's hue. */
+/* Keep the subject in the right-hand half as the panorama crops on phones.
+   The fade runs across the entire scene, behind both the title and counts. */
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){
   background:linear-gradient(to right,#080E20E0,56%,#080E2000),
-    var(--illustration) center / cover no-repeat var(--sky);
+    var(--illustration) 75% center / cover no-repeat var(--sky);
   text-shadow:0 1px 2px #080E20ED,0 1px 5px #080E20A6;
 }
 body[data-theme="spark"] #b-review:not(.hero)::before{content:none;}
@@ -12952,8 +12952,9 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .page .rv-banner:not(.hero) .desc{font-size:calc(13px * var(--fs)); margin-bottom:0;}
   /* The counts cross the whole image on a phone. Darken just its lower edge. */
   body[data-theme="spark"] .page .rv-banner .rv-stack{
-    width:100%; margin-top:0; padding:29px 17px 15px;
-    background:linear-gradient(#080E2000,#080E20B8 40%,#080E20DF);
+    --count-pad:29px;
+    width:100%; margin-top:0; padding:var(--count-pad) 17px 15px;
+    background:linear-gradient(#080E2000,#080E20B8 var(--count-pad),#080E20DF);
   }
   body[data-theme="spark"] .page .rv-banner .stat b{font-size:calc(17px * var(--fs));}
   body[data-theme="spark"] .page .rv-banner .stat span{font-size:calc(9px * var(--fs)); letter-spacing:.06em;}
@@ -12999,6 +13000,10 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .spark-stats{gap:4px;}
   body[data-theme="spark"] .brand .mark{font-size:calc(20px * var(--fs));}
   body[data-theme="spark"] .page .review-group > #b-review.rv-banner{padding:16px;}
+  /* A shorter banner keeps wide subjects like the flags in view on small phones. */
+  body[data-theme="spark"] .page .rv-banner:not(.hero) .body{padding-top:12px;}
+  body[data-theme="spark"] .page .rv-banner:not(.hero) .review-title{font-size:calc(20px * var(--fs));}
+  body[data-theme="spark"] .page .rv-banner:not(.hero) .rv-stack{--count-pad:16px; padding:var(--count-pad) 15px 11px;}
   body[data-theme="spark"] .page .rv-banner.hero .cta .btn{padding-inline:10px;}
   body[data-theme="spark"] .page .rv-banner.hero .cta .btn::before{display:none;}
 }
