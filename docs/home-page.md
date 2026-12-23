@@ -320,8 +320,9 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   card's collection. The library scene covers an empty day or a collection without artwork. Only the
   first-visit tutorial keeps the greeting frog. To illustrate another collection, add its id to
   `SPARK_STUDY_ART` and a full-bleed 4:1 panorama at `spark/study/<id>.webp`. Place the main subject
-  about 79% across the scene so it stays in view on phones. The image fills the whole banner behind
-  the title and counts at every width. `test-review-decks.js` covers both layouts.
+  about 79% across the scene so it stays in view on phones. Give each scene its own palette and
+  leave the shading to CSS. The image fills the banner behind the title and counts, with a smooth
+  fade across its full width. `test-review-decks.js` covers both layouts.
 - **The streak ribbon** (`streakRibbonHTML`) sits under the banner on every non-fresh page: a 3-column
   grid at every width (a flex row wrapped at desktop and looked broken), drawing **the current week
   only, at every width** (Oct 2026, on request), with its **chest cell at the end**
