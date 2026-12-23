@@ -32196,6 +32196,28 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     { t: "Every wise parent has occasion to say, now and then—“I do not know, my dear.”", a: "Harriet Martineau", s: "Household Education, ch. I (1849)", g: { "Household Education": "Household_Education" } },
     { t: "Next to trying and winning, the best thing is trying and failing.", a: "Lucy Maud Montgomery", s: "Anne of Green Gables, ch. XXXV", g: { "Anne of Green Gables": "Anne_of_Green_Gables", "Lucy Maud Montgomery": "Lucy_Maud_Montgomery" } },
     { t: "Knowledge is proud that he has learned so much, wisdom is humble that he knows no more.", a: "William Cowper", s: "The Task, book VI (1785)", g: { "The Task": "The_Task_(poem)" } },
+    // Rosenthal numbers the teaching section VI.56, Arabic Wikisource VI.37. The Guide below is Judeo-Arabic in Hebrew script (Paris, 1856).
+    { t: "It should be known that the teaching of scientific subjects to students is effective only when it proceeds gradually and little by little.", a: "Ibn Khaldun", s: "Muqaddimah, VI.56 (trans. Rosenthal)", g: { "Ibn Khaldun": "Ibn_Khaldun", "Muqaddimah": "Muqaddimah" },
+      o: { lang: "ar", t: "اعلم أن تلقين العلوم للمتعلمين إنما يكون مفيدا إذا كان على التدريج شيئا فشيئا و قليلا قليلا", a: "ابن خلدون", s: "المقدمة، في وجه الصواب في تعليم العلوم و طريق إفادته" } },
+    { t: "We naturally like what we have been accustomed to, and are attracted towards it.", a: "Maimonides", s: "The Guide for the Perplexed, I.31", g: { "Maimonides": "Maimonides", "The Guide for the Perplexed": "The_Guide_for_the_Perplexed" },
+      o: { lang: "jrb", t: "ללאנסאן בטביעתה מחבהֵ מא אלפה ואלמיל נחוה", a: "רמב״ם", s: "מורה נבוכים א, לא" } },
+    { t: "Poverty begins when even one child is denied his or her fundamental right to education.", a: "Kofi Annan", s: "Nobel Peace Prize lecture, 2001", g: { "Kofi Annan": "Kofi_Annan", "Nobel Peace Prize": "Nobel_Peace_Prize" } },
+    // Ross VIII.82 and VIII.86 correspond to Ganjoor’s maxims 72 and 74. Ross renders the second dialogue as a statement.
+    { t: "A traveller without knowledge is a bird without wings; a theorist without practice is a tree without fruit.", a: "Saʿdi of Shiraz", s: "Gulistan, VIII.82 (trans. Ross)", g: { "Saʿdi of Shiraz": "Saadi_Shirazi", "Gulistan": "Gulistan_(book)" },
+      o: { lang: "fa", t: "روندهٔ بی معرفت مرغ بی پر و عالم بی عمل درخت بی بر", a: "سعدی", s: "گلستان، باب هشتم، حکمت ۷۲" } },
+    { t: "A learned man without works is a bee without honey.", a: "Saʿdi of Shiraz", s: "Gulistan, VIII.86 (trans. Ross)", g: { "Saʿdi of Shiraz": "Saadi_Shirazi", "Gulistan": "Gulistan_(book)" },
+      o: { lang: "fa", t: "عالم بی عمل به چه ماند؟ گفت: به زنبور بی عسل.", a: "سعدی", s: "گلستان، باب هشتم، حکمت ۷۴" } },
+    // Redhouse scales the numbers down. Ganjoor, book I, section 162, has a hundred doubts reduced to ninety.
+    { t: "Exert thyself. Reduce thy doubts from ten to nine.", a: "Rumi", s: "Masnavi, I, tale XV (trans. Redhouse)", g: { "Rumi": "Rumi", "Masnavi": "Masnavi" },
+      o: { lang: "fa", t: "جهد کن تا صد گمان گردد نود", a: "مولانا", s: "مثنوی، دفتر اول، رجوع به حکایت زید" } },
+    { t: "Truth is a sun that rises from different points on the horizon.", a: "ʿAbdu’l-Bahá", s: "Paris Talks, §40 (1911)", g: { "ʿAbdu’l-Bahá": "ʻAbdu'l-Bahá", "Paris Talks": "Paris_Talks" } },
+    { t: "Nor can a timid person learn, nor can an impatient person teach.", a: "Hillel the Elder", s: "Pirkei Avot 2.5", g: { "Hillel the Elder": "Hillel_the_Elder", "Pirkei Avot": "Pirkei_Avot" },
+      o: { lang: "he", t: "וְלֹא הַבַּיְשָׁן לָמֵד, וְלֹא הַקַּפְּדָן מְלַמֵּד", a: "הלל הזקן", s: "פרקי אבות ב, ה" } },
+    { t: "What is knowledge? Knowledge is finding associations.", a: "Swami Vivekananda", s: "Jnâna Yoga, part II, lecture II", g: { "Swami Vivekananda": "Swami_Vivekananda", "Jnâna Yoga": "Jnana_Yoga_(book)" } },
+    { t: "The mistakes of a great and good man are like eclipses of the sun and moon: his failing is seen by all, and when he repairs it, all look up to him with awe.", a: "Zigong", s: "Analects XIX.21 (trans. Giles)", g: { "Zigong": "Duanmu_Ci", "Analects": "Analects" },
+      o: { lang: "lzh", t: "君子之過也，如日月之食焉。過也，人皆見之；更也，人皆仰之。", a: "子貢", s: "《論語·子張》十九之二十一" } },
+    { t: "He cultivates minds just as he would cultivate plants, each species requiring separate treatment.", a: "Zixia", s: "Analects XIX.12 (trans. Giles)", g: { "Zixia": "Bu_Shang", "Analects": "Analects" },
+      o: { lang: "lzh", t: "譬諸草木，區以別矣。", a: "子夏", s: "《論語·子張》十九之十二" } },
   ];
   /* ---------- the running order the daily quote follows ----------
      The pool leans on a few voices — four of the twenty lines are Confucius, and in the array's own order

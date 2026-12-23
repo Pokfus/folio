@@ -16605,7 +16605,22 @@ window.GLOSSARY = {
 "Lucy_Maud_Montgomery": "",
 "Anne_of_Green_Gables": "",
 "William_Cowper": "",
-"The_Task_(poem)": ""
+"The_Task_(poem)": "",
+"Maimonides": "",
+"The_Guide_for_the_Perplexed": "",
+"Kofi_Annan": "",
+"Saadi_Shirazi": "",
+"Gulistan_(book)": "",
+"Rumi": "",
+"Masnavi": "",
+"ʻAbdu'l-Bahá": "",
+"Paris_Talks": "",
+"Hillel_the_Elder": "",
+"Pirkei_Avot": "",
+"Jnana_Yoga_(book)": "",
+"Duanmu_Ci": "",
+"Bu_Shang": "",
+"Muqaddimah": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24663,7 +24678,22 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lucy_Maud_Montgomery": "1874–1942",
 "Anne_of_Green_Gables": "1908",
 "William_Cowper": "1731–1800",
-"The_Task_(poem)": "1785"
+"The_Task_(poem)": "1785",
+"Maimonides": "c. 1138–1204",
+"The_Guide_for_the_Perplexed": "c. 1190",
+"Kofi_Annan": "1938–2018",
+"Saadi_Shirazi": "13th century",
+"Gulistan_(book)": "1258",
+"Rumi": "1207–1273",
+"Masnavi": "13th century",
+"ʻAbdu'l-Bahá": "1844–1921",
+"Paris_Talks": "1911–1913",
+"Hillel_the_Elder": "1st century BCE – 1st century CE",
+"Pirkei_Avot": "c. 200 CE",
+"Jnana_Yoga_(book)": "1907 (part II)",
+"Duanmu_Ci": "5th century BCE",
+"Bu_Shang": "5th century BCE",
+"Muqaddimah": "1377"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36096,7 +36126,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Crocodilopolis": ["Krokodilopolis","Shedet"],
 "Manetho": ["Manetho of Sebennytos"],
 "Siege_of_Syracuse_(414–413_BCE)": ["Athenian siege of Syracuse"],
-"Trial_of_the_generals": ["trial of the Arginusae generals","Arginusae trial"]
+"Trial_of_the_generals": ["trial of the Arginusae generals","Arginusae trial"],
+"Duanmu_Ci": ["Zigong"],
+"Bu_Shang": ["Zixia"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53063,7 +53095,22 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Lucy_Maud_Montgomery": ["person","literature","canada","fiction"],
 "Anne_of_Green_Gables": ["work","literature","fiction","canada"],
 "William_Cowper": ["person","poetry","literature","britain"],
-"The_Task_(poem)": ["work","poetry","literature","britain"]
+"The_Task_(poem)": ["work","poetry","literature","britain"],
+"Maimonides": ["person","philosophy","religion","judaism"],
+"The_Guide_for_the_Perplexed": ["work","philosophy","religion","judaism"],
+"Kofi_Annan": ["person","diplomacy","politics","ghana"],
+"Saadi_Shirazi": ["person","poetry","literature","iran"],
+"Gulistan_(book)": ["work","poetry","literature","iran"],
+"Rumi": ["person","poetry","literature","islam"],
+"Masnavi": ["work","poetry","literature","islam"],
+"ʻAbdu'l-Bahá": ["person","religion","iran","education"],
+"Paris_Talks": ["work","religion","france","education"],
+"Hillel_the_Elder": ["person","religion","judaism","education"],
+"Pirkei_Avot": ["work","judaism","ethics","religion"],
+"Jnana_Yoga_(book)": ["work","philosophy","india","hinduism"],
+"Duanmu_Ci": ["person","philosophy","china","confucianism"],
+"Bu_Shang": ["person","philosophy","china","confucianism"],
+"Muqaddimah": ["work","education","history","philosophy"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
