@@ -34116,9 +34116,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const collection = isGroupId(pile.firstEntry)
       ? cardCollectionRoot(pile.ids[0])
       : rootCollectionOf(NODE_BY_ID[pile.firstEntry]);
-    const id = collection && collection.id;
-    // Keep the skull in view when the phone crops the dinosaur's long tail.
-    return "url(" + sparkStudyPath(id) + ") " + (id === "paleo" ? "47%" : "79%");
+    return "url(" + sparkStudyPath(collection && collection.id) + ")";
   }
   // Spark's first visit offers the same no-progress samples as Try ten in Collections.
   // Read names and sizes from the live tree, including any edits made on this device.
