@@ -712,10 +712,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Antonine Plague: outbreak / reached Rome | c. 165 – 180 CE / 166 CE | `rm-518` |
 | the Marcomannic Wars: usual dating / Italy invaded / renewed | 166 or 167 – 180 CE / 170 CE (167 and 169 CE also argued) / 177 CE | `rm-519` |
 | the Meditations: written on campaign (a modern inference; Book 3: 171 – 173 CE) / first printed | c. 171 – 175 CE / 1558 | `rm-520` |
-| the Column of Marcus Aurelius: raised / standing by / Saint Paul set on it | c. 176 CE / 193 CE / 1589 | `rm-521` |
+| the Column of Marcus Aurelius: built between / Saint Paul set on it | c. 176 CE (a decision after the triumph, a minority view; more often voted after his death in 180 CE) and 193 CE (standing: the Adrastus letters) / 1589 | `rm-521` |
 | Commodus: born / Augustus / reigned alone / died | 31 August 161 CE / 177 CE / 180 – 192 CE / 31 December 192 CE | `rm-522` |
 | Marcia: the plot / executed | 31 December 192 CE / 193 CE | `rm-524` |
-| the Pax Romana: a conventional span / Aelius Aristides' To Rome | 27 BCE – 180 CE / 143 CE (others: 144 CE) | `rm-525` |
+| the Pax Romana: a conventional span / Aelius Aristides' To Rome | 27 BCE – 180 CE / 143 or 144 CE | `rm-525` |
 | Herodes Atticus: born / consul / the Sirmium hearing / died | 101 – 103 CE / 143 CE / c. 174 CE (an older view: 171 CE) / c. 179 CE | `rm-526` |
 | Timgad: founded / excavated from | 100 CE / 1881 | `rm-527` |
 | the imperial cult: precincts at Pergamum and Nicomedia / the Lugdunum altar / Smyrna chosen | 29 BCE / 12 BCE / 26 CE | `rm-528` |
@@ -1520,7 +1520,7 @@ rm-520: 171; 173; 175; 1558
 rm-521: 176; 193; 1589
 rm-522: 161; 177; 180; 192
 rm-524: 192; 193
-rm-525: 27; 180; 143
+rm-525: 27; 180
 rm-526: 101; 103; 143; 174; 179
 rm-527: 100; 1881; 1982
 rm-528: 29; 12; 26
