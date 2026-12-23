@@ -53,6 +53,8 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
   await page.goto("http://localhost:" + PORT + "/index.html#home");
   await page.clock.runFor(3000);
   await page.waitForSelector(".daily-quote figcaption");
+  const quote = page.locator(".daily-quote blockquote .dq-live");
+  const heights = new Set();
   const seen = new Map();
   for (let i = 0; i < SHIPPED.length + 10 && seen.size < SHIPPED.length; i++) {
     const r = await page.evaluate(() => {
@@ -63,10 +65,17 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
         s: src ? (src.querySelector(".dq-live") || src).textContent : "", ak: keys(author), sk: keys(src),
         bad: [...c.querySelectorAll(".ttip[data-k]")].map((e) => e.dataset.k).filter((k) => !(k in (window.GLOSSARY || {}))) };
     });
+    heights.add(await page.locator(".daily-quote").evaluate((el) => el.offsetHeight));
     if (r) seen.set(r.q, r);
     await page.clock.runFor(61000);
   }
   check("the running order showed every shipped quote", seen.size === SHIPPED.length, seen.size + " of " + SHIPPED.length);
+  check("every quote occupies the same height", heights.size === 1);
+  const order = [...seen.keys()];
+  const i = order.indexOf(await quote.textContent());
+  await page.locator(".daily-quote blockquote").dblclick();
+  await page.clock.runFor(750);
+  check("a double tap advances exactly one quote", await quote.textContent() === order[(i + 1) % order.length]);
   const noA = [], noS = [], wrong = [], unknown = [];
   for (const r of seen.values()) {
     if (!r.ak.length && !NO_AUTHOR_TERM[r.a]) noA.push(r.a);

@@ -32247,7 +32247,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // returns it to the reader's own language. Both halves are in the DOM and one is `hidden`, so the
   // toggle is a class flip with nothing to re-render. The original carries `notranslate`: it is the one
   // thing on the page the i18n engine must leave alone, or a Spanish reader would click through to
-  // Spanish. A quote with no verified original is rendered exactly as before — no cursor, no handler.
+  // Spanish. A quote with no verified original still advances on a double tap.
   /* The quote moves on by itself every DQ_PERIOD (Oct 2026, on request): `_dqStep` is how many quotes past
      the day's own pick the reader has been carried this visit. It lives outside the page's render, so a
      re-render (a setting, a sync) keeps the quote on screen rather than snapping back to the day's first. */
@@ -32286,20 +32286,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const cap = dqCaptionGloss(q.g, "<figcaption>" + pair(q.a, o && o.a) +   // the caption's dash is the gold ::before rule, not a text em-dash
       (q.s ? '<span class="dq-src">' + srcPair(q.s) + "</span>" : "") + "</figcaption>");
     return '<figure class="daily-quote' + (o ? " dq-flip" : "") + '"' +
-      (o ? ' tabindex="0" role="button" title="Show the original" aria-label="Show the original"' : "") + ">" +
+      ' tabindex="0" role="button" aria-keyshortcuts="ArrowRight" title="' +
+      (o ? "Show the original · " : "") + 'Double-tap or press → for the next quote" aria-label="' +
+      (o ? "Show the original" : "Next quote") + '">' +
       '<blockquote class="verbatim">' + pair(q.t, o && o.t) + "</blockquote>" +   // a quotation is someone's words, in a spelling and units we did not choose: EVERY entry is `.verbatim` (the pool is published translations only), and both passes skip it (2026-10-19)
       cap + "</figure>";
   }
-  // flip the whole figure between the reader's language and the original. The swap itself is still the
-  // instant `hidden` toggle — it just happens behind a fade, with the figure's height easing between the
-  // two languages (a Greek line and its English rarely wrap the same), so nothing cuts and nothing jumps.
-  const DQ_FADE = 170, DQ_SIZE = 240;   // keep in step with the .dq-* transitions in styles.css
+  const DQ_FADE = 170, DQ_DOUBLE_TAP = 300;
   const DQ_PERIOD = 60000;              // ms a quote stays; keep in step with --dq-period (the dash's run) in styles.css
-  let _dqResize = null;   // the one listener the quote installs — render() re-enters this function
   let _dqTimer = null;    // the one auto-advance timer
   function wireDailyQuote(root) {
     const fig = root.querySelector(".daily-quote");
-    if (_dqResize) { window.removeEventListener("resize", _dqResize); _dqResize = null; }
     if (_dqTimer) { clearTimeout(_dqTimer); _dqTimer = null; }
     if (!fig) return;
     /* THE QUOTE MOVES ON EVERY MINUTE, and the gold dash before the author's name is the countdown: it
@@ -32307,19 +32304,21 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        running order takes the place. The timer, not the animation, decides — a reader with animations off
        gets the same pace and a dash that stays whole. The advance is held back (and the dash restarted) while
        the tab is hidden or the reader has words of the quote selected, so nothing is taken from under them. */
-    let swapping = false;
+    let swapping = false, tapTimer = null;
     const restartDash = () => { fig.classList.toggle("dq-dash-b"); };
     const advance = () => {
+      if (!fig.isConnected) return;
+      clearTimeout(_dqTimer);
       _dqTimer = null;
-      if (!document.body.contains(fig)) return;
       const sel = window.getSelection && window.getSelection();
-      const holding = document.hidden || swapping || (sel && !sel.isCollapsed && sel.anchorNode && fig.contains(sel.anchorNode));
+      const holding = document.hidden || swapping || tapTimer || (sel && !sel.isCollapsed && sel.anchorNode && fig.contains(sel.anchorNode));
       if (holding || QUOTE_ORDER.length < 2) { restartDash(); arm(); return; }
       _dqStep++;
       const done = () => {
         if (!document.body.contains(fig)) return;
         fig.insertAdjacentHTML("afterend", dailyQuoteHTML());
         const next = fig.nextElementSibling;
+        if (document.activeElement === fig) next.focus({ preventScroll: true });
         fig.remove();
         wireDailyQuote(root);   // (the reading box no longer turns with it — by hand only since Nov 2026, homeReadingHTML)
         if (!prefersReducedMotion() && next) {
@@ -32340,7 +32339,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        otherwise fire at once); whichever of the two comes first wins, the other finds the timer gone. */
     fig.addEventListener("animationend", (e) => {
       if (e.pseudoElement !== "::before" || !/^dq-dash/.test(e.animationName) || e.elapsedTime < DQ_PERIOD / 1000 - 1) return;
-      if (_dqTimer) { clearTimeout(_dqTimer); advance(); }
+      if (_dqTimer) advance();
     });
     /* THE AUTHOR AND THE WORK ARE GLOSSARY TERMS (Sep 2026, on request: "in the daily quote section on the
        home page, authors and their works should (in english) be clickable as gloss terms"). Every other
@@ -32354,12 +32353,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        Greek, Latin or Chinese, and the index is built on English surfaces, so linking there would match
        nothing at best and the wrong thing at worst. `.dq-src` may carry no `.dq-live` at all — an
        inscription has no title of its own, so `srcPair` emits it unpaired (see dailyQuoteHTML) — and that
-       bare line is linked directly. It runs BEFORE `lockHeight`, though it moves no text: a term becomes
-       a span around the same words, so the wrap cannot change, and doing it first is what keeps that
-       true if the styling ever gives a linked term a different weight.
-       AND BEFORE THE NO-FLIP RETURN (Dec 2026, on request: every daily quote's author and source linked):
-       it used to sit after it, so the 23 quotes with no documented original — Bacon, Newton, Darwin,
-       Shakespeare, Tolkien… — were never linked at all. */
+       bare line is linked directly, including on quotes with no documented original. */
     const cap = fig.querySelector("figcaption");
     if (cap && uiLang() === "en") {
       try {
@@ -32375,70 +32369,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         setupTooltips(cap);
       } catch (e) { /* a quote with no linkable term is the ordinary case, not a fault */ }
     }
-    if (!fig.classList.contains("dq-flip")) return;   // a quote with no documented original: no flip, but it still moves on
-    let busy = false;
-    const show = (toOriginal) => {
-      fig.querySelectorAll(".dq-live").forEach((el) => { el.hidden = toOriginal; });
-      fig.querySelectorAll(".dq-orig").forEach((el) => { el.hidden = !toOriginal; });
+    const canFlip = fig.classList.contains("dq-flip");
+    const swap = () => {
+      const original = fig.classList.toggle("dq-showing-original");
+      fig.querySelectorAll(".dq-live").forEach((el) => { el.hidden = original; });
+      fig.querySelectorAll(".dq-orig").forEach((el) => { el.hidden = !original; });
+      const label = t(original ? "Show the translation" : "Show the original");
+      fig.title = label + " · Double-tap or press → for the next quote";
+      fig.setAttribute("aria-label", label);
+      fig.scrollTop = 0;
     };
-    const swap = (toOriginal) => {
-      fig.classList.toggle("dq-showing-original", toOriginal);
-      show(toOriginal);
-      const label = t(toOriginal ? "Show the translation" : "Show the original");
-      fig.title = label; fig.setAttribute("aria-label", label);
-    };
-    /* The figure is held at the height of its TALLER language (Aug 2026, on request). A Greek line and its
-       English rarely wrap to the same number of lines, so flipping the quote used to lift or drop everything
-       under it — the pager, the review banner, the whole page — by a line. Both heights are measured here,
-       in one synchronous pass that never paints, and the larger becomes the box's floor; after that the flip
-       moves nothing. Re-measured on resize, since the wrap that decides it is a function of the width. */
-    const lockHeight = () => {
-      const wasOriginal = fig.classList.contains("dq-showing-original");
-      fig.style.minHeight = "";
-      const a = fig.offsetHeight;
-      show(!wasOriginal);
-      const b = fig.offsetHeight;
-      show(wasOriginal);
-      fig.style.minHeight = Math.max(a, b) + "px";
-    };
-    const relock = () => { if (!busy && document.body.contains(fig)) lockHeight(); };
-    lockHeight();
-    // …and again once the things that change the wrap have landed: the i18n observer rewrites the quote a
-    // tick after render for a non-English reader, and a webfont arriving re-wraps both languages
-    setTimeout(relock, 0);
-    try { if (document.fonts && document.fonts.ready) document.fonts.ready.then(relock); } catch (e) {}
-    _dqResize = () => { if (!document.body.contains(fig)) { window.removeEventListener("resize", _dqResize); _dqResize = null; return; } relock(); };
-    window.addEventListener("resize", _dqResize);
     const flip = () => {
-      if (busy) return;
-      const toOriginal = !fig.classList.contains("dq-showing-original");
-      if (prefersReducedMotion()) { swap(toOriginal); return; }
-      busy = true;
-      const h0 = fig.offsetHeight;
-      fig.classList.add("dq-out");                 // the words on screen fade out and lift
+      if (!canFlip || swapping || !fig.isConnected) return;
+      if (prefersReducedMotion()) { swap(); return; }
+      swapping = true;
+      fig.classList.add("dq-out");
       setTimeout(() => {
-        swap(toOriginal);                          // nothing is visible, so the cut can't be seen
-        fig.classList.add("dq-in");                // hold the incoming words invisible and a touch low
+        swap();
+        fig.classList.add("dq-in");
         fig.classList.remove("dq-out");
-        fig.style.height = "";
-        const h1 = fig.offsetHeight;               // what the other language actually needs
-        fig.style.height = h0 + "px";
-        void fig.offsetHeight;                     // flush, or the height jumps instead of easing
-        fig.classList.add("dq-sizing");
-        fig.style.height = h1 + "px";
-        // two frames: the start state has to be painted before removing the class can animate away from it
         requestAnimationFrame(() => requestAnimationFrame(() => fig.classList.remove("dq-in")));
-        setTimeout(() => {
-          fig.classList.remove("dq-sizing");
-          fig.style.height = "";
-          busy = false;
-        }, DQ_SIZE);
+        swapping = false;
       }, DQ_FADE);
     };
     /* THE QUOTE SELECTS AS TEXT, so the click that flips it has to be told from the click that ENDS a
        selection (Aug 2026, on request — it used to be `user-select:none`, which settled this by making the
        words uncopyable). Two guards, and both are needed:
-       · a live selection inside the figure means the reader has just swept words or double-clicked one —
+       · a live selection inside the figure means the reader has just swept words —
          a click always follows either, and flipping there takes the very words away;
        · a press that MOVED is a drag, and a drag that selected nothing (empty space beside a short line)
          leaves no selection to test. Same classification the book's own tap-to-turn makes. */
@@ -32453,16 +32410,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const s = window.getSelection && window.getSelection();
       return !!(s && !s.isCollapsed && s.anchorNode && fig.contains(s.anchorNode));
     };
+    // Keep a double-click from selecting a word before its second click reaches the figure.
+    fig.addEventListener("mousedown", (e) => {
+      if (tapTimer && e.detail === 2 && !e.target.closest(".ttip")) e.preventDefault();
+    });
     fig.addEventListener("click", (e) => {
       const dragged = moved;
       down = null; moved = false;
-      if (dragged || selectingInFig()) return;
-      // …and a glossary term in the caption is its own control: a tap on it opens the definition and must
-      // not also turn the quote into Greek behind the popup
-      if (e.target && e.target.closest && e.target.closest(".ttip")) return;
-      flip();
+      if (dragged || selectingInFig() || e.target.closest(".ttip") || swapping) return;
+      if (tapTimer) {
+        clearTimeout(tapTimer);
+        tapTimer = null;
+        advance();
+      } else {
+        // Wait for a possible second tap even on quotes without a translation.
+        tapTimer = setTimeout(() => {
+          tapTimer = null;
+          if (!selectingInFig()) flip();
+        }, DQ_DOUBLE_TAP);
+      }
     });
-    fig.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
+    fig.addEventListener("keydown", (e) => {
+      if (swapping || e.target !== fig || !["Enter", " ", "ArrowRight"].includes(e.key)) return;
+      e.preventDefault();
+      clearTimeout(tapTimer);
+      tapTimer = null;
+      if (e.key === "ArrowRight" || !canFlip) advance();
+      else flip();
+    });
   }
   /* `dailyPick` (the date-seeded "same pick all day" chooser) and `startMiniGlobe` (the 170px turning
      ornament on the home page's Atlas tile) were removed with the discovery row they served — the card of
@@ -44474,9 +44449,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        screen, it should also show the progress bar of the collection or deck that was studied, with the newly added
        progress highlighted"). Two counts — cards met, cards learned — read off the same records the home row's bar is
        drawn from (adProg), carried on the params for the tally's reason. A cram has no bar: it schedules nothing. */
+    function progressCounts(e) {
+      const ids = entryCardIds(e);
+      return { e, total: ids.length, studied: ids.filter(isSeen).length, learned: ids.filter(atCriterion).length };
+    }
     const prog0 = cram ? null : (params._prog0 || (params._prog0 = (() => {
-      const e = scopeEntryId(params.scope), ids = entryCardIds(e);
-      return { e: e, total: ids.length, studied: ids.filter(isSeen).length, learned: ids.filter(atCriterion).length };
+      const e = scopeEntryId(params.scope), deck = uDeckIdOf(e);
+      // The immediate decks in the same order as Home, including decks moved into this collection.
+      let children = nodeChildren(NODE_BY_ID[e]).map((n) => n.id);
+      if (isLangCtxId(e)) children = langCtxEntries(e);
+      else if (deck && uTplOf(e) < 0) children = uSubChildren(deck, uSubOf(e)).map((sub) => uSubEntry(deck, sub));
+      const decks = orderedIds(e, children.filter((id) => !nestParentOf(id)).concat(nestChildren(e)));
+      return { ...progressCounts(e), decks: decks.map(progressCounts) };
     })()));
     /* EVERY SESSION GOES BACK TO THE HOME PAGE (Aug 2026, on request: "once completing daily studies for a
        deck, the button should lead back to the home page, not the collections page"). It used to depend on
@@ -45536,15 +45520,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     function sessionProgHTML() {
       if (!prog0 || !prog0.total) return "";
-      const ids = entryCardIds(prog0.e), total = ids.length;
+      const decks = prog0.decks.map((before) => progressRow(before, true)).join("");
+      return '<div class="sc-progress">' + progressRow(prog0, false) +
+        (decks ? '<div class="sc-decks" role="group" aria-label="Decks with progress this session">' + decks + '</div>' : "") +
+        '</div>';
+    }
+
+    function progressRow(before, isDeck) {
+      const { total, studied, learned } = progressCounts(before.e);
       if (!total) return "";
-      const studied = ids.filter(isSeen).length, learned = ids.filter(atCriterion).length;
       const pct = (n) => Math.max(0, Math.min(100, (100 * n) / total)).toFixed(2);
-      const s0 = Math.min(prog0.studied, studied), l0 = Math.min(prog0.learned, learned);
+      const s0 = Math.min(before.studied, studied), l0 = Math.min(before.learned, learned);
       const ds = studied - s0, dl = learned - l0;
-      const info = entryInfo(prog0.e), title = (info && info.title) || "";
+      if (isDeck && !ds && !dl) return "";
+      const title = adOwnTitle(before.e) || entryInfo(before.e).title;
       const gain = [ds ? "+" + ds + " studied" : "", dl ? "+" + dl + " learned" : ""].filter(Boolean).join(" · ");
-      return '<div class="sc-prog" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + learned + " learned") + '">' +
+      return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + learned + " learned") + '">' +
         '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
           (gain ? ' <b class="sc-prog-gain">' + esc(gain) + "</b>" : "") + "</span></div>" +
         '<div class="sc-prog-track">' +

@@ -4041,8 +4041,11 @@ body.night .profile.friend-profile[data-ftheme]:not([data-ftheme="folio"]){backg
    cards lands. */
 /* The quote is a SIBLING of `.banners` again (Sep 2026, on request — see PAGES.home): it stands between
    the page head and the day's work, so it needs no ordering rule and no phone override of its own. */
-.daily-quote{position:relative; margin:0 0 26px; padding:38px 0; text-align:center; background:none; box-shadow:none;
-  display:flex; flex-direction:column; justify-content:center;}
+.daily-quote{position:relative; margin:0 0 26px; padding:10px 0; text-align:center; background:none; box-shadow:none;
+  height:calc(240px * var(--fs)); overflow:auto; overflow-wrap:anywhere; touch-action:manipulation;
+  display:flex; flex-direction:column; justify-content:safe center;}
+.daily-quote > *{flex:none;}
+@media (max-width:640px){.daily-quote{height:calc(272px * var(--fs));}}
 /* 30% NARROWER ON A TABLET AND A DESKTOP (2026-11-19, on request: "so longer quotes become taller rather than wider"); a phone's
    column is narrow enough already */
 @media (min-width:641px){ .daily-quote{max-width:70%; margin-left:auto; margin-right:auto;} }
@@ -4073,18 +4076,16 @@ body.no-anim .daily-quote figcaption::before{animation:none;}
    on the home page a reader might want to copy, and the site's own read-aloud menu is built on selecting
    prose. The flip is guarded in JS instead (wireDailyQuote): a click that ends a selection, or that ends a
    drag, does not turn the page over. */
-.daily-quote.dq-flip{cursor:pointer; -webkit-tap-highlight-color:transparent;}
-.daily-quote.dq-flip:focus{outline:none;}
-.daily-quote.dq-flip:focus-visible{outline:2px solid var(--zh); outline-offset:8px; border-radius:4px;}
+.daily-quote{cursor:pointer; -webkit-tap-highlight-color:transparent;}
+.daily-quote:focus{outline:none;}
+.daily-quote:focus-visible{outline:2px solid var(--zh); outline-offset:8px; border-radius:4px;}
 /* The two languages dissolve into each other rather than cutting: the words on screen fade out and
-   lift, the incoming ones rise into place, and the figure's height eases between the two so the page
-   below never jumps. `dq-in` holds the incoming words at their start with no transition, so removing
+   lift and the incoming ones rise into place. `dq-in` holds the incoming words at their start with no transition, so removing
    the class is what animates them. The global prefers-reduced-motion killswitch flattens all of this,
    and wireDailyQuote swaps outright in that case rather than waiting out the timings. */
 .daily-quote.dq-flip blockquote, .daily-quote.dq-flip figcaption{transition:opacity .17s ease, transform .17s ease;}
 .daily-quote.dq-flip.dq-out blockquote, .daily-quote.dq-flip.dq-out figcaption{opacity:0; transform:translateY(-5px);}
 .daily-quote.dq-flip.dq-in blockquote, .daily-quote.dq-flip.dq-in figcaption{opacity:0; transform:translateY(6px); transition:none;}
-.daily-quote.dq-flip.dq-sizing{overflow:hidden; transition:height .24s ease;}
 .daily-quote figcaption .dq-orig{font-family:var(--serif); font-style:normal; font-size:calc(13px * var(--fs)); letter-spacing:.02em; text-transform:none;}
 .daily-quote .dq-src .dq-orig{font-size:calc(11.5px * var(--fs)); font-style:italic;}
 .daily-quote .dq-orig[lang="lzh"]{font-style:normal; letter-spacing:.05em;}
@@ -11751,10 +11752,13 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 
 /* THE STUDIED DECK'S BAR ON THE COMPLETION SCREEN (2026-11-26, on request) — the home row's two progresses (met: the
    light teal, learned: the indigo over it) with today's share of each picked out in gold. */
-.sc-prog{margin:20px auto 22px; max-width:520px; text-align:left;}
-.sc-prog-h{display:flex; justify-content:space-between; gap:12px; align-items:baseline; margin-bottom:6px;}
-.sc-prog-t{font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
-.sc-prog-n{font-family:var(--mono); font-size:calc(11.5px * var(--fs)); color:var(--ink-faint); white-space:nowrap;}
+.sc-progress{margin:20px auto 22px; max-width:520px; text-align:left;}
+.sc-decks{display:grid; gap:14px; margin:14px 0 0 4px; padding-left:16px; border-left:2px solid var(--rule);}
+.sc-decks .sc-prog-t{font-size:calc(13px * var(--fs)); color:var(--ink-soft);}
+.sc-decks .sc-prog-track{height:6px;}
+.sc-prog-h{display:flex; flex-wrap:wrap; justify-content:space-between; gap:3px 12px; align-items:baseline; margin-bottom:6px;}
+.sc-prog-t{font-weight:600; overflow-wrap:anywhere;}
+.sc-prog-n{font-family:var(--mono); font-size:calc(11.5px * var(--fs)); color:var(--ink-faint);}
 .sc-prog-gain{color:var(--ochre); font-weight:600;}
 .sc-prog-track{position:relative; height:10px; border-radius:6px; background:var(--rule); overflow:hidden;}
 .sc-seg{position:absolute; top:0; bottom:0; left:0;}
@@ -12440,8 +12444,13 @@ body[data-theme="spark"].night.hc{
   --ink-soft:#FFFFFF; --ink-quiet:#EFEEFF; --ink-faint:#D7D6E8; --rule:#8C8CAB;
   --indigo:#C2E8FF; --indigo-bright:#C2E8FF; --zh:#FFB1CE; --good:#7DFFBE;
 }
-body[data-theme="spark"] :is(.game-tile,.active-deck){--gt-gold:#E49804; --dk-gold:var(--gt-gold);}
-body[data-theme="spark"].night :is(.game-tile,.active-deck){--gt-gold:#FFD54A;}
+body[data-theme="spark"] :is(.game-tile,.active-deck){
+  --gt-gold:#E49804; --dk-gold:var(--gt-gold); --mastered:linear-gradient(110deg,#FFCB42,#FFE688);
+  --done-bg:#AFF8CC; --done-edge:#19D879;
+}
+body[data-theme="spark"].night :is(.game-tile,.active-deck){
+  --gt-gold:#FFD54A; --mastered:linear-gradient(110deg,#835203,#72510B); --done-bg:#06452A;
+}
 body[data-theme="spark"]::before{display:none;}
 .theme-opt[data-theme="spark"] .theme-name{font-family:"Sora",system-ui,sans-serif; font-weight:700;}
 .theme-opt[data-theme="spark"] .theme-mock{background:#1671EC url("spark/greeting.webp") center right 7% / auto 95% no-repeat;}
@@ -12711,9 +12720,23 @@ body[data-theme="spark"] .games-sec button.game-tile .gt-title{
   font-weight:700; font-size:calc(14px * var(--fs)); letter-spacing:-.025em; color:white; text-shadow:0 1.5px 0 #10244526; overflow-wrap:anywhere;
 }
 body[data-theme="spark"] .games-sec button.game-tile.done{
-  border-color:color-mix(in srgb,var(--gt-accent) 60%,var(--rule)); background:color-mix(in srgb,var(--game,var(--tile)) 38%,#192C4A);
+  border-color:var(--done-edge); background:var(--done-bg);
 }
-body[data-theme="spark"] .games-sec button.game-tile:hover{transform:translateY(-2px); border-color:var(--game,var(--tile));}
+body[data-theme="spark"] .games-sec button.game-tile.won{
+  border-color:var(--gt-gold); background:var(--mastered);
+}
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-title,
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{
+  color:var(--ink); background:none; box-shadow:none; text-shadow:none;
+}
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-glyph{width:auto;}
+body[data-theme="spark"] .games-sec button.game-tile.done .gt-face::after{
+  display:block; position:static; transform:none; order:3; flex:0 0 min(18%,42px); height:auto;
+  background:var(--ink); opacity:.27;
+}
+body[data-theme="spark"] .games-sec button.game-tile.done :is(.gt-check,.gt-seal){clip-path:inset(50%);}
+body[data-theme="spark"] .games-sec button.game-tile:hover{transform:translateY(-2px);}
+body[data-theme="spark"] .games-sec button.game-tile:not(.done):hover{border-color:var(--game,var(--tile));}
 body[data-theme="spark"] .games-sec button.game-tile:active{transform:translateY(2px); box-shadow:none;}
 /* A long press reveals more than a single line. Let the record set the
    tile height while it is showing, without stretching its neighbours. */
@@ -12771,12 +12794,10 @@ body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
 body[data-theme="spark"] .review-group .active-deck{
   --studied:color-mix(in srgb,var(--light) 43%,var(--card));
   --learned:color-mix(in srgb,var(--light) 80%,var(--card));
-  --mastered:linear-gradient(110deg,#FFCB42,#FFE688);
 }
 body[data-theme="spark"].night .review-group .active-deck{
   --studied:color-mix(in srgb,var(--band) 60%,var(--card));
   --learned:color-mix(in srgb,var(--light) 52%,var(--card));
-  --mastered:linear-gradient(110deg,#835203,#72510B);
 }
 @supports (color:oklch(from red l c calc(h - 29 * cos(h * 1deg)))){
   body[data-theme="spark"] :is(.review-group .active-deck,.collection-row){
@@ -12812,14 +12833,14 @@ body[data-theme="spark"].night .review-group .active-deck.dk-att{
 }
 /* Keep both progress widths visible in green when today's piles are empty. */
 body[data-theme="spark"] .review-group .active-decks .active-deck.dk-done:not(.dk-won,.dk-into,.dk-pending){
-  --dk-accent:#19D879;
+  --dk-accent:var(--done-edge);
   --studied:color-mix(in srgb,var(--dk-accent) 48%,var(--card));
   --learned:color-mix(in srgb,var(--dk-accent) 75%,var(--card));
-  background:#AFF8CC;
+  background:var(--done-bg);
   border-color:var(--dk-accent);
 }
 body[data-theme="spark"].night .review-group .active-decks .active-deck.dk-done:not(.dk-won,.dk-into,.dk-pending){
-  background:#06452A; --studied:#095938; --learned:#086B42;
+  --studied:#095938; --learned:#086B42;
 }
 body[data-theme="spark"] .review-group .active-deck .dk-prog .fill{background:var(--studied);}
 body[data-theme="spark"] .review-group .active-deck .dk-prog .fill-l{background:var(--learned);}
@@ -12966,6 +12987,7 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"]:has(.admin-edit-fab) .spark-streak span, body[data-theme="spark"][data-fs="huge"] .spark-streak span{position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%);}
 }
 @media (max-width:379px){
+  body[data-theme="spark"] .games-sec button.game-tile.done .gt-face{gap:4px;}
   body[data-theme="spark"] .review-group .active-deck{gap:3px; padding-right:3px;}
   body[data-theme="spark"] .review-group .active-deck .dk-counts{grid-template-columns:repeat(3,22px);}
   body[data-theme="spark"] .review-group .active-deck .dk-title{font-size:calc(13px * var(--fs));}
@@ -13052,11 +13074,11 @@ body[data-theme="spark"] .games-sec button.game-tile:not(.done,.gt-flipped){
   border-color:transparent; box-shadow:0 5px 0 color-mix(in srgb,var(--game,var(--tile)) 74%,#0B1C3C);
 }
 body[data-theme="spark"] .games-sec button.game-tile:not(.done) .gt-glyph{color:var(--symbol,var(--game,var(--tile))); background:white; box-shadow:var(--tile-shadow);}
-body[data-theme="spark"] .home-trio .ht-cell:nth-child(odd),body[data-theme="spark"] .home-term{background:var(--meadow);}
-body[data-theme="spark"] .home-trio .ht-cell:nth-child(even),body[data-theme="spark"] .home-reading{background:var(--ice);}
+body[data-theme="spark"] .home-term{background:var(--meadow);}
+body[data-theme="spark"] .home-reading{background:var(--ice);}
 body[data-theme="spark"] .home-otd{border-top:6px solid #FF7648;}
 body[data-theme="spark"] .daily-quote{
-  margin:0 auto clamp(16px,2vw,24px); padding:clamp(56px,8vw,88px) 20px;
+  margin:0 auto clamp(16px,2vw,24px); padding:10px 20px;
   width:100%; max-width:none;
 }
 body[data-theme="spark"] .daily-quote .dq-src{display:none;}   /* the author alone, on request */

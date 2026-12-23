@@ -402,8 +402,8 @@ all history/science/philosophy collections".
   Since 2026-12-13 it is **Card | Collection** (on request: "Card should only show the location or locations of that specific card … the all option
   is removed"): "Card" draws the card's own place(s) and no sibling (`sibFor` returns no dots, the card's own river terms kept); "Collection" is
   `locatorSiblings` as before. The old "All" (`locatorSiblingsAll`, every History, Science and Philosophy collection) is deleted.
-  **Card is always the default (2026-12-15, on request)**: every window opens on Card and a click changes that window only — nothing is
-  remembered (the old per-viewer `folio.atlasWinScope` key is cleared and never read; the `folio:winscope` event is gone). Its box is ground no name may cover.
+  **Card is the first-use default**. The switch saves the last choice in `folio.atlasWinScope` on this device.
+  Only `col` opens on Collection. An absent, invalid or unreadable value opens on Card. Its box is ground no name may cover.
   `test-atlas-scope.js` guards it, and a person's role'd `also` places (`docs/map-cards.md`).
 - **Full screen (2026-12-15, on request: "Every Atlas window should have a button to go full screen … an X in the top right to close")**
   (`mountFull` in `atlas-windows.js`, `.mc-full*` in `styles.css`): every mounted card or glossary window gets a last button in its column

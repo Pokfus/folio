@@ -1664,8 +1664,19 @@ const SETTINGS = {
      byte-identical before and after, and no reload record is left in sessionStorage. */
   {
     const SHOT = process.env.FOLIO_SHOTS || "";
-    // the summary of an ordinary session: five new cards, the first failed once, everything else Easy
-    const page = await newPage({ active: [deckA], settings: SETTINGS, cards: {} });
+    // One new card in each of two decks, one ready to be learned in a third, the rest untouched.
+    const fixture = await browser.newPage();
+    await fixture.goto(base);
+    const group = await fixture.evaluate(() => {
+      const ids = (n) => n.children?.length ? n.children.flatMap(ids) : n.cardIds || [];
+      const c = window.COLLECTION_TREE.collections.find((n) => n.children?.filter((d) => ids(d).length).length >= 4);
+      const decks = c.children.filter((d) => ids(d).length).slice(0, 3);
+      return { id: c.id, titles: decks.map((d) => d.title), cards: decks.map((d) => ids(d)[0]), all: ids(c) };
+    });
+    await fixture.close();
+    const suspended = Object.fromEntries(group.all.filter((id) => !group.cards.includes(id)).map((id) => [id, true]));
+    const due = { ...done(), due: Date.now() - 1000, crit: ["2026-01-01", "2026-01-02"] };
+    const page = await newPage({ active: [group.id], settings: SETTINGS, suspended, cards: { [group.cards[2]]: due } });
     await page.goto(base + "#home", { waitUntil: "load" });
     await page.reload({ waitUntil: "load" });
     await page.waitForTimeout(1400);
@@ -1673,12 +1684,14 @@ const SETTINGS = {
     await page.waitForTimeout(900);
     await page.evaluate(() => { const b = document.querySelector("#opSkip"); if (b) b.click(); });
     await page.waitForTimeout(900);
-    let graded = 0;
+    let graded = 0, missed = false;
     for (let i = 0; i < 30; i++) {
       if (!(await page.evaluate(() => !!document.querySelector("#reveal-btn")))) break;
       await page.evaluate(() => document.querySelector("#reveal-btn").click());
       await page.waitForTimeout(200);
-      const g = graded === 0 ? "again" : "easy";
+      const current = await page.evaluate(() => JSON.parse(sessionStorage.getItem("folio_study_v1")).id);
+      const g = !missed && current === group.cards[0] ? "again" : "easy";
+      if (g === "again") missed = true;
       await page.evaluate((g) => { const b = document.querySelector(".grade." + g); if (b) b.click(); }, g);
       graded++;
       await page.waitForTimeout(260);
@@ -1694,6 +1707,11 @@ const SETTINGS = {
     check("a finished session shows its summary: cards, accuracy, time and the hardest card as a link",
       !!sum && sum.stats.length === 3 && +sum.stats[0] >= 1 && sum.stats[1] === wantAcc && sum.hard.length === 1 && /^#card\//.test(sum.hard[0]),
       JSON.stringify({ graded, wantAcc, sum }));
+    const rows = await page.locator(".sc-decks .sc-prog").evaluateAll((els) => els.map((el) =>
+      [el.querySelector(".sc-prog-t").textContent, el.querySelector(".sc-prog-gain").textContent]));
+    check("only decks with gains appear beneath the collection, including a learned-only gain",
+      JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "+1 learned" : "+1 studied"])),
+      JSON.stringify(rows));
     if (SHOT) {
       // the first-card badges are celebrated over the screen; put them away before the picture
       await page.evaluate(() => { const b = [...document.querySelectorAll("button")].find((x) => /keep the chests/i.test(x.textContent)); if (b) b.click(); });
