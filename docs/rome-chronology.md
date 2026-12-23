@@ -748,7 +748,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of Abritus | 251 CE | `rm-556` |
 | the antoninianus: introduced / revived | c. 214 – 215 CE / 238 CE | `rm-557` |
 | Aurelian's coinage reform | 274 CE | `rm-558` |
-| the Gallic Empire (a modern label): began / ended | 260 CE / 273 or 274 CE | `rm-559` |
+| the Gallic Empire (a modern label): began / ended | 260 CE / 274 CE (older works: 273) | `rm-559` |
 | Postumus: reigned / died | 260 – 269 CE / 269 CE | `rm-560` |
 | the Palmyrene ascendancy (a modern label) / Palmyra razed | 260 – 272 CE / 273 CE | `rm-561` |
 | Zenobia: ruled / captured | c. 267 – 272 CE / 272 CE | `rm-562` |
@@ -1553,7 +1553,7 @@ rm-555: 200; 253; 260
 rm-556: 251
 rm-557: 214; 215; 238
 rm-558: 274
-rm-559: 260; 273; 274
+rm-559: 260; 274
 rm-560: 260; 269
 rm-561: 260; 270; 272; 273
 rm-562: 267; 272

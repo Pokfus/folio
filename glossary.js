@@ -27418,7 +27418,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Valerian_(emperor)": ["Valerian"],
 "Battle_of_Abritus": ["Abritus","Abrittus","Battle of Abrittus"],
 "Antoninianus": ["antoniniani","double denarius"],
-"Aurelian's_coinage_reform": ["Aurelian's monetary reform","coinage reform of Aurelian"],
+"Aurelian's_coinage_reform": ["Aurelian’s monetary reform","coinage reform of Aurelian"],
 "Aurelian_Walls": ["Aurelian Wall","Aurelianic Walls","Mura Aureliane"],
 "Probus_(emperor)": ["Probus"],
 "Laterculus_Veronensis": ["Verona List"],
