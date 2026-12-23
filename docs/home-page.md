@@ -317,10 +317,11 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   div lost its tab stop and keeps only its `group` role and label.
 - **Spark's Daily study illustration** follows the first row contributing cards to the three piles
   (`firstEntry`). A subdeck uses its root collection's picture. A folded personal group uses the first
-  card's collection. The open book covers an empty day or a collection without artwork. Only the
+  card's collection. The library scene covers an empty day or a collection without artwork. Only the
   first-visit tutorial keeps the greeting frog. To illustrate another collection, add its id to
-  `SPARK_STUDY_ART` and a transparent square WebP at `spark/study/<id>.webp`. The same image sits
-  beside the counts on larger screens and above them on phones. `test-review-decks.js` covers both.
+  `SPARK_STUDY_ART` and a full-bleed 4:1 panorama at `spark/study/<id>.webp`. Place the main subject
+  about 79% across the scene so it stays in view on phones. The image fills the whole banner behind
+  the title and counts at every width. `test-review-decks.js` covers both layouts.
 - **The streak ribbon** (`streakRibbonHTML`) sits under the banner on every non-fresh page: a 3-column
   grid at every width (a flex row wrapped at desktop and looked broken), drawing **the current week
   only, at every width** (Oct 2026, on request), with its **chest cell at the end**

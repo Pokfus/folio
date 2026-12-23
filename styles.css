@@ -12594,16 +12594,26 @@ body[data-theme="spark"] .spark-stats .spark-level::before{
 body[data-theme="spark"] .banners{gap:30px;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
   --sky:#0A42B5; --sky-2:var(--daily-blue); --sky-rose:#FFB4CC; --sky-blue:#85EBFF; --sky-green:#89FFBB;
-  --scene:url("spark/flight.svg");
-  --horizon:linear-gradient(112deg,var(--sky),var(--sky-2) 53%,#30C5FA);
-  background:var(--landscape), var(--horizon);
   border:0; box-shadow:0 5px 0 var(--spark-depth); color:#FFF;
   padding:28px 3.7% 32px; border-radius:26px; min-height:256px;
   align-items:center; overflow:hidden; transform:none;
 }
-body[data-theme="spark"] #b-review.hero{--illustration:url("spark/greeting.webp");}
+/* sparkStudyArt supplies the panorama and its horizontal position. Shade
+   the lettering without masking the scene as the frame narrows. */
+body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){
+  --shade-end:47%;
+  background:linear-gradient(90deg,#061943BC,#061943AD var(--shade-end),#06194300 74%),
+    var(--illustration) center / cover no-repeat var(--sky);
+  text-shadow:0 1px 4px #07133991;
+}
+body[data-theme="spark"] #b-review:not(.hero)::before{content:none;}
+body[data-theme="spark"] .page .review-group > #b-review.rv-banner.hero{
+  --illustration:url("spark/greeting.webp"); --scene:url("spark/flight.svg");
+  --horizon:linear-gradient(112deg,var(--sky),var(--sky-2) 53%,#30C5FA);
+  background:var(--landscape), var(--horizon);
+}
 body[data-theme="spark"]:is(.night,.hc) .page .review-group > #b-review.rv-banner{--sky:#092976; --sky-2:#1244A4;}
-body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
+body[data-theme="spark"] .page .review-group > #b-review.rv-banner.hero::before{
   inset:auto 0 0 auto; width:min(63%,617px); opacity:1;
 }
 body[data-theme="spark"] .page .rv-banner .body{max-width:54%; flex:auto;}
@@ -12646,6 +12656,7 @@ body[data-theme="spark"] .page .rv-banner .stat b{font-family:var(--display); fo
 body[data-theme="spark"] .page .rv-banner .meta{gap:10px; justify-content:space-between;}
 @media (min-width:641px){
   body[data-theme="spark"] .page .rv-banner:not(.hero) .rv-stack{margin-top:22px;}
+  body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){min-height:clamp(256px,25vw,276px);}
 }
 body[data-theme="spark"] .rv-sec-h{margin:32px 0 14px; letter-spacing:0; text-transform:none;}
 body[data-theme="spark"] .rv-sec-h .rv-sec-l{
@@ -12905,8 +12916,8 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .page .rv-banner .body{max-width:64%;}
 }
 @media (min-width:641px) and (max-width:1024px){
-  /* Keep the illustration centred beside the counts. Crop the outer scenery. */
-  body[data-theme="spark"] .page .review-group > #b-review.rv-banner::before{
+  body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){--shade-end:60%;}
+  body[data-theme="spark"] .page .review-group > #b-review.rv-banner.hero::before{
     width:min(80%,617px); right:clamp(20%,50% - 220px,26%); transform:translateX(45%);
     mask-image:linear-gradient(83deg,transparent 23%,rgb(0 0 0 / .08) 33%,black 42%);
   }
@@ -12934,24 +12945,16 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
     padding:13px; font-size:calc(13px * var(--fs)); border-radius:12px; gap:6px;
   }
   body[data-theme="spark"] .page .rv-banner.hero .meta{min-height:clamp(80px,25vw,117px); align-items:flex-start;}
-  /* For returning readers the illustration sits on the top edge of the progress panel. */
-  body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){padding:0; background:var(--horizon);}
-  body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero)::before{display:none;}
-  body[data-theme="spark"] .page .rv-banner:not(.hero) .body{
-    padding-top:18px; isolation:isolate;
-  }
+  body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){padding:0; --shade-end:54%;}
+  body[data-theme="spark"] .page .review-group > #b-review.rv-banner:has(.desc){--shade-end:62%;}
+  body[data-theme="spark"] .page .rv-banner:not(.hero) .body{padding-top:18px;}
   body[data-theme="spark"] .page .rv-banner:not(.hero) :is(.hero-eyebrow,.review-title,.desc){margin-inline:17px 37%;}
   body[data-theme="spark"] .page .rv-banner:not(.hero) .review-title{font-size:calc(23px * var(--fs)); min-height:42px;}
   body[data-theme="spark"] .page .rv-banner:not(.hero) .desc{font-size:calc(13px * var(--fs)); margin-bottom:0;}
+  /* The counts cross the whole image on a phone. Darken just its lower edge. */
   body[data-theme="spark"] .page .rv-banner .rv-stack{
-    position:relative; width:100%; margin-top:16px; padding:13px 17px 15px; background:#0B43AA;
-  }
-  body[data-theme="spark"] .page .rv-banner .rv-stack::after{
-    content:""; position:absolute; inset:auto 0 100%; height:110px; pointer-events:none; z-index:-1;
-    background:var(--landscape);
-  }
-  body[data-theme="spark"] .page .rv-banner .rv-stack::before{
-    bottom:100%; width:min(54%,200px);
+    width:100%; margin-top:0; padding:29px 17px 15px;
+    background:linear-gradient(#06194300,#061943BC 40%,#061943DF);
   }
   body[data-theme="spark"] .page .rv-banner .stat b{font-size:calc(17px * var(--fs));}
   body[data-theme="spark"] .page .rv-banner .stat span{font-size:calc(9px * var(--fs)); letter-spacing:.06em;}
@@ -13086,12 +13089,12 @@ body[data-theme="spark"] .daily-quote .dq-src{display:none;}   /* the author alo
 
 /* Let the distant hills stretch edge to edge, but keep the sky and the
    illustration in proportion. The foreground is cropped on phones. */
-body[data-theme="spark"] #b-review, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){
+body[data-theme="spark"] #b-review.hero, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){
   --scene-width:520;
   --landscape:url("spark/sky.svg") left center / auto min(100%,255px) repeat-x,
     url("spark/horizon.svg") center / 100% 100% no-repeat;
 }
-body[data-theme="spark"] #b-review::before, body[data-theme="spark"] .rv-stack::before, :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{
+body[data-theme="spark"] #b-review.hero::before, :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{
   /* The illustration spans x=194 to 375 in the 520 × 216 foreground. On a
      phone, crop the far edge of the view without enlarging the page. */
   content:""; position:absolute; right:0; bottom:0; pointer-events:none;
@@ -13312,7 +13315,7 @@ body[data-theme="spark"] .th-tile.on{background:#087550; border-color:#065036; c
 body[data-theme="spark"] .th-dot:not(.gone){background:var(--leaf);}
 
 @media(max-width:640px){
-  body[data-theme="spark"] #b-review, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){--scene-width:450;}
+  body[data-theme="spark"] #b-review.hero, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){--scene-width:450;}
   :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)){
     padding:17px min(45%,224px) 18px 17px; min-height:clamp(128px,36vw,162px); text-align:left; border-radius:19px;
   }

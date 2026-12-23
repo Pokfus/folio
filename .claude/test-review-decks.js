@@ -138,15 +138,20 @@ const SETTINGS = {
     await page.goto(base + "#home");
     const fold = page.locator('.active-deck[data-review="egypt"] .dk-chev');
     await fold.waitFor();
-    const art = () => page.evaluate(() => {
-      const el = document.querySelector(innerWidth <= 640 ? "#b-review .rv-stack" : "#b-review");
-      return getComputedStyle(el, "::before").backgroundImage.match(/spark\/study\/([\w-]+)\.webp/)?.[1];
+    const art = () => page.locator("#b-review").evaluate(async (banner) => {
+      const style = getComputedStyle(banner);
+      const src = style.backgroundImage.match(/url\("([^"]*\/spark\/study\/([\w-]+)\.webp)"\)/);
+      if (!src || !style.backgroundSize.includes("cover")) return "";
+      const image = new Image();
+      image.src = src[1];
+      await image.decode();
+      return image.naturalWidth >= 3 * image.naturalHeight ? src[2] : "";
     });
     check("Spark passes a finished collection and follows Home's order", await art() === "geo-world");
     await fold.click();
     check("a subdeck with new cards brings back its collection's illustration", await art() === "egypt");
     await page.setViewportSize({ width: 390, height: 844 });
-    check("the phone shows the same collection above its counts", await art() === "egypt");
+    check("the same panorama fills the whole phone banner", await art() === "egypt");
     await fold.click();
     check("folding the deck restores the next illustration on the phone", await art() === "geo-world");
     for (const [id, next] of [["geo-world", "astro"], ["astro", "book"]]) {
