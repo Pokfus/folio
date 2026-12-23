@@ -47,7 +47,7 @@ window.CHANGELOG = [
       "Double-tap the daily quote to skip ahead, or tap once to switch languages without moving the page.",
       "In <b>Spark</b>, finished games match completed collections and the activity boxes match the phone view on larger screens.",
       "Eight new daily quotes join the rotation, and the quote panel is 10% shorter on phones.",
-      "Spark’s <b>Daily study</b> banner now features 35 colourful scenes for History, Geography and Science, each with a smooth fade behind the text.",
+      "The 35 History, Geography and Science scenes in Spark’s <b>Daily study</b> banner now share the rounded shapes and bright colours of its treasure chests.",
     ],
   },
   {
