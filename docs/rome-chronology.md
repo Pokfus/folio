@@ -707,11 +707,11 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Antoninus Pius: born / reigned / the Antonine Wall begun / died | 19 September 86 CE / 10 July 138 – 7 March 161 CE / c. 142 CE / 7 March 161 CE | `rm-513` |
 | the Antonine Wall: begun / given up / World Heritage | c. 142 CE / c. 158 – 164 CE (debated) / 2008 | `rm-514` |
 | Marcus Aurelius: born / reigned from / died (the revolt of Avidius Cassius, 175 CE, left the data section on 2026-12-17, on request: it is a row of the life table) | 26 April 121 CE / 7 March 161 CE (age 39) / 17 March 180 CE (age 58) | `rm-515` |
-| Lucius Verus: born / reigned / died | 15 December 130 CE / 161 – 169 CE / 169 CE | `rm-516` |
-| the Parthian war of Lucius Verus: war / Artaxata / Ctesiphon / triumph | 161 – 166 CE / 163 CE / 165 CE (Livius: 164 CE) / 166 CE | `rm-517` |
+| Lucius Verus: born / reigned / triumph / died | 15 December 130 CE / 161 – 169 CE / 12 October 166 CE / early 169 CE (age 38) | `rm-516` |
+| the Parthian war of Lucius Verus: war / Artaxata / Ctesiphon / triumph | 161 – 166 CE / 163 CE / end of 165 CE (Livius: 164 CE) / 12 October 166 CE | `rm-517` |
 | the Antonine Plague: outbreak / reached Rome | c. 165 – 180 CE / 166 CE | `rm-518` |
-| the Marcomannic Wars: usual dating / Italy invaded / renewed | 166 – 180 CE / 170 CE (or 169 CE) / 177 CE | `rm-519` |
-| the Meditations: Book 3 written (a modern inference) / first printed | 171 – 173 CE / 1558 | `rm-520` |
+| the Marcomannic Wars: usual dating / Italy invaded / renewed | 166 or 167 – 180 CE / 170 CE (167 and 169 CE also argued) / 177 CE | `rm-519` |
+| the Meditations: written on campaign (a modern inference; Book 3: 171 – 173 CE) / first printed | c. 171 – 175 CE / 1558 | `rm-520` |
 | the Column of Marcus Aurelius: raised / standing by / Saint Paul set on it | c. 176 CE / 193 CE / 1589 | `rm-521` |
 | Commodus: born / Augustus / reigned alone / died | 31 August 161 CE / 177 CE / 180 – 192 CE / 31 December 192 CE | `rm-522` |
 | Marcia: the plot / executed | 31 December 192 CE / 193 CE | `rm-524` |
@@ -720,9 +720,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Timgad: founded / excavated from | 100 CE / 1881 | `rm-527` |
 | the imperial cult: precincts at Pergamum and Nicomedia / the Lugdunum altar / Smyrna chosen | 29 BCE / 12 BCE / 26 CE | `rm-528` |
 | honestiores in the jurists | c. 200 CE | `rm-529` |
-| procurators salaried | 27 BCE (the Loeb editor's margin date for Dio 53.15) | `rm-531` |
+| procurators: set up / their judgements given force | under Augustus, 27 BCE – 14 CE (Dio 53.15 gives no year; 27 BCE is only the Loeb margin date) / 53 CE | `rm-531` |
 | Dio Chrysostom: born / exiled / last attested | c. 40 CE (Cohoon's estimate) / c. 82 – 96 CE / c. 111 CE | `rm-533` |
-| Monte Testaccio's dated labels | 140 – 251 CE (Platner–Ashby; Lanciani: 140 – 255 CE) | `rm-534` |
+| Monte Testaccio: dumping from / dated labels / cut off by the walls | the time of Augustus / 140 – 265 CE (140 – 255 CE as first published) / the 270s CE | `rm-534` |
 | the Forma Urbis Romae: carved / first fragments found | 203 – 211 CE / 1562 | `rm-535` |
 | the Year of the Five Emperors / the civil wars ended | 193 CE / 197 CE | `rm-536` |
 | Pertinax: born / reigned / killed | 1 August 126 CE / 193 CE / 28 March 193 CE | `rm-537` |
@@ -1512,11 +1512,11 @@ rm-512: 130
 rm-513: 86; 138; 142; 161
 rm-514: 142; 158; 164
 rm-515: 121; 161; 180
-rm-516: 130; 161; 169
+rm-516: 130; 161; 166; 169
 rm-517: 161; 163; 166
 rm-518: 165; 166; 180
 rm-519: 166; 167; 170; 180
-rm-520: 171; 173; 1558
+rm-520: 171; 173; 175; 1558
 rm-521: 176; 193; 1589
 rm-522: 161; 177; 180; 192
 rm-524: 192; 193
@@ -1525,9 +1525,9 @@ rm-526: 101; 103; 143; 174; 179
 rm-527: 100; 1881; 1982
 rm-528: 29; 12; 26
 rm-529: 200
-rm-531: 27
+rm-531: 27; 14
 rm-533: 40; 82; 96; 120
-rm-534: 140; 251
+rm-534: 140; 265
 rm-535: 203; 211; 1562
 rm-536: 193; 194; 197
 rm-537: 126; 175; 193
