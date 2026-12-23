@@ -727,7 +727,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Forma Urbis Romae: carved / first fragments found | 203 – 211 CE / 1562 | `rm-535` |
 | the Year of the Five Emperors / the civil wars ended | 193 CE / 197 CE | `rm-536` |
 | Pertinax: born / reigned / killed | 1 August 126 CE / 193 CE / 28 March 193 CE | `rm-537` |
-| Didius Julianus: born / reigned | 133 CE (Dio; the Historia Augusta implies 137 CE) / 28 March – 1 June 193 CE | `rm-538` |
+| Didius Julianus: born / consul / reigned | 133 CE (Dio; the Historia Augusta implies 137 CE) / 175 CE / 28 March – 1 June 193 CE | `rm-538` |
 | Septimius Severus: born / reigned / died | 11 April 145 or 146 CE / 193 – 211 CE / 4 February 211 CE | `rm-539` |
 | the Battle of Lugdunum | 19 February 197 CE (the day from the Historia Augusta) | `rm-540` |
 | Legio II Parthica: raised / at Apamea | c. 197 CE / 217 – 218 CE | `rm-541` |
@@ -1530,9 +1530,9 @@ rm-531: 27; 14
 rm-533: 40; 82; 96; 120
 rm-534: 140; 265
 rm-535: 203; 211; 1562
-rm-536: 193; 194; 197
+rm-536: 193; 197
 rm-537: 126; 175; 193
-rm-538: 133; 193
+rm-538: 133; 175; 193
 rm-539: 145; 190; 193; 211
 rm-540: 197
 rm-541: 197; 217; 218
