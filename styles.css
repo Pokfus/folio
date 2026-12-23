@@ -4045,7 +4045,7 @@ body.night .profile.friend-profile[data-ftheme]:not([data-ftheme="folio"]){backg
   height:calc(240px * var(--fs)); overflow:auto; overflow-wrap:anywhere; touch-action:manipulation;
   display:flex; flex-direction:column; justify-content:safe center;}
 .daily-quote > *{flex:none;}
-@media (max-width:640px){.daily-quote{height:calc(272px * var(--fs));}}
+@media (max-width:640px){.daily-quote{height:calc(244.8px * var(--fs));}}
 /* 30% NARROWER ON A TABLET AND A DESKTOP (2026-11-19, on request: "so longer quotes become taller rather than wider"); a phone's
    column is narrow enough already */
 @media (min-width:641px){ .daily-quote{max-width:70%; margin-left:auto; margin-right:auto;} }

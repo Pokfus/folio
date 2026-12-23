@@ -32124,6 +32124,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     { t: "Not all those who wander are lost.", a: "J. R. R. Tolkien", s: "The Fellowship of the Ring (1954), Book II, ch. 2" },
     { t: "The praise of the praiseworthy is above all rewards.", a: "J. R. R. Tolkien", s: "The Two Towers (1954), Book IV, ch. 5, Faramir" },
     { t: "What is better — to be born good, or to overcome your evil nature through great effort?", a: "Paarthurnax", s: "The Elder Scrolls V: Skyrim (Bethesda, 2011)" },
+    { t: "There is a pleasure in the pathless woods.", a: "Lord Byron", s: "Childe Harold's Pilgrimage IV.178 (1818)" },
+    { t: "I have no special talents. I am only passionately curious.", a: "Albert Einstein", s: "Letter to Carl Seelig, 11 March 1952",
+      o: { lang: "de", t: "Ich habe keine besondere Begabung, sondern bin nur leidenschaftlich neugierig.", a: "Albert Einstein", s: "Brief an Carl Seelig, 11. März 1952" } },
+    { t: "I do not think that I know what I do not know.", a: "Socrates", s: "Plato, Apology 21d", g: { "Apology": "Apology_(Plato)" },
+      o: { lang: "grc", t: "ἃ μὴ οἶδα οὐδὲ οἴομαι εἰδέναι.", a: "Σωκράτης", s: "Πλάτων, Ἀπολογία Σωκράτους 21d" } },
+    { t: "Knowledge is power.", a: "Francis Bacon", s: "Traditional rendering of Meditationes Sacrae, “Of Heresies”, published with the Essays (1597)", g: { "Essays": "Essays_(Francis_Bacon)" },
+      o: { lang: "la", t: "Nam et ipsa scientia potestas est.", a: "Franciscus Bacon", s: "Meditationes Sacrae (1597)" } },
+    { t: "It is not enough to have a good mind. The main thing is to use it well.", a: "René Descartes", s: "Discourse on the Method, part I (1637)",
+      o: { lang: "fr", t: "Car ce n’est pas assez d’avoir l’esprit bon, mais le principal est de l’appliquer bien.", a: "René Descartes", s: "Discours de la méthode, première partie (1637)" } },
+    { t: "Little strokes fell great oaks.", a: "Benjamin Franklin", s: "Proverb quoted in The Way to Wealth, Poor Richard's Almanack for 1758" },
+    { t: "If there is no struggle there is no progress.", a: "Frederick Douglass", s: "West India Emancipation, Canandaigua (1857)", g: { "India": "", "Canandaigua": "" } },
+    // The earliest close match is anonymous. Keep the caveat on the author line even in Spark, which hides sources.
+    // https://quoteinvestigator.com/2012/12/11/cannot-read/
+    { t: "The man who does not read has no advantage over the man who cannot read.", a: "Attributed to Mark Twain (disputed)", s: "Anonymous variant in The Dodge Idea, reprinted in 1914" },
   ];
   /* ---------- the running order the daily quote follows ----------
      The pool leans on a few voices — four of the twenty lines are Confucius, and in the array's own order

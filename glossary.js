@@ -16549,7 +16549,12 @@ window.GLOSSARY = {
 "Donation_stela": "",
 "Ancient_Egyptian_law": "",
 "Siege_of_Syracuse_(414–413_BCE)": "",
-"Trial_of_the_generals": ""
+"Trial_of_the_generals": "",
+"Lord_Byron": "",
+"Childe_Harold's_Pilgrimage": "",
+"Albert_Einstein": "",
+"René_Descartes": "",
+"Discourse_on_the_Method": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24551,7 +24556,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Baghdad": "founded 762 CE",
 "Siege_of_Syracuse_(414–413_BCE)": "414 – 413 BCE",
 "Trial_of_the_generals": "406 BCE",
-"Eight_Banners": "1601–1920s"
+"Eight_Banners": "1601–1920s",
+"Lord_Byron": "1788–1824",
+"Childe_Harold's_Pilgrimage": "1812–1818",
+"Albert_Einstein": "1879–1955",
+"René_Descartes": "1596–1650",
+"Discourse_on_the_Method": "1637"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -52895,7 +52905,12 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Donation_stela": ["object","economy","religion","egypt","law"],
 "Ancient_Egyptian_law": ["concept","law","history","egypt"],
 "Siege_of_Syracuse_(414–413_BCE)": ["battle","event","warfare","greece","sicily"],
-"Trial_of_the_generals": ["event","politics","greece","athens","history"]
+"Trial_of_the_generals": ["event","politics","greece","athens","history"],
+"Lord_Byron": ["person","poet","england","romanticism"],
+"Childe_Harold's_Pilgrimage": ["work","poetry","england","romanticism"],
+"Albert_Einstein": ["person","physicist","relativity"],
+"René_Descartes": ["person","philosopher","mathematics","france"],
+"Discourse_on_the_Method": ["work","philosophy","france","mathematics"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
