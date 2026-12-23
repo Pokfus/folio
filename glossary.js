@@ -16571,7 +16571,15 @@ window.GLOSSARY = {
 "G._K._Chesterton": "",
 "What's_Wrong_with_the_World": "",
 "Emily_Dickinson": "",
-"Success_is_counted_sweetest": ""
+"Success_is_counted_sweetest": "",
+"Notebooks_of_Leonardo_da_Vinci": "",
+"The_Brain_is_wider_than_the_Sky": "",
+"George_Bernard_Shaw": "",
+"Pygmalion_(play)": "",
+"Oscar_Wilde": "",
+"The_Importance_of_Being_Earnest": "",
+"The_Innocents_Abroad": "",
+"The_Story_of_My_Life_(biography)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24595,7 +24603,15 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "G._K._Chesterton": "1874–1936",
 "What's_Wrong_with_the_World": "1910",
 "Emily_Dickinson": "1830–1886",
-"Success_is_counted_sweetest": "19th century"
+"Success_is_counted_sweetest": "19th century",
+"Notebooks_of_Leonardo_da_Vinci": "15th–16th centuries",
+"The_Brain_is_wider_than_the_Sky": "19th century",
+"George_Bernard_Shaw": "1856–1950",
+"Pygmalion_(play)": "1913",
+"Oscar_Wilde": "1854–1900",
+"The_Importance_of_Being_Earnest": "1895",
+"The_Innocents_Abroad": "1869",
+"The_Story_of_My_Life_(biography)": "1903"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -52961,7 +52977,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "G._K._Chesterton": ["person","writer","england","literature"],
 "What's_Wrong_with_the_World": ["work","education","society","england"],
 "Emily_Dickinson": ["person","poet","literature","united","states"],
-"Success_is_counted_sweetest": ["work","poem","literature","united","states"]
+"Success_is_counted_sweetest": ["work","poem","literature","united","states"],
+"Notebooks_of_Leonardo_da_Vinci": ["work","science","renaissance","italy"],
+"The_Brain_is_wider_than_the_Sky": ["work","poem","literature","poetry"],
+"George_Bernard_Shaw": ["person","playwright","ireland","literature"],
+"Pygmalion_(play)": ["work","play","literature","theatre"],
+"Oscar_Wilde": ["person","writer","ireland","literature"],
+"The_Importance_of_Being_Earnest": ["work","play","literature","theatre"],
+"The_Innocents_Abroad": ["work","travel","literature","humour"],
+"The_Story_of_My_Life_(biography)": ["work","autobiography","education","literature"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

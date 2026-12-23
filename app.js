@@ -32157,6 +32157,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     { t: "Education is only truth in a state of transmission.", a: "G. K. Chesterton", s: "What's Wrong with the World, part IV, ch. 5 (1910)" },
     { t: "From an unchanging subject the attention inevitably wanders away.", a: "William James", s: "Talks to Teachers on Psychology, ch. 11" },
     { t: "Success is counted sweetest by those who ne’er succeed.", a: "Emily Dickinson", s: "“Success is counted sweetest”, lines 1–2" },
+    // Richter II, nos. 1172, 1171 and 1160. Italian spelling normalised, with the “ristori” reading in Aforismi, novelle e profezie.
+    // https://archive.org/details/literaryworksofl02leon/page/293 and https://it.wikisource.org/wiki/Aforismi,_novelle_e_profezie
+    { t: "The acquisition of any knowledge is always of use to the intellect, because it may thus drive out useless things and retain the good.", a: "Leonardo da Vinci", s: "Notebooks, §1172", g: { "Notebooks": "Notebooks_of_Leonardo_da_Vinci" },
+      o: { lang: "it", t: "L’acquisto di qualunque cognizione è sempre utile allo intelletto, perché potrà scacciare da sé le cose inutili e riservare le buone.", a: "Leonardo da Vinci", s: "Quaderni, §1172" } },
+    { t: "Learning acquired in youth arrests the evil of old age.", a: "Leonardo da Vinci", s: "Notebooks, §1171", g: { "Notebooks": "Notebooks_of_Leonardo_da_Vinci" },
+      o: { lang: "it", t: "Acquista cosa nella tua gioventù che ristori il danno della tua vecchiezza.", a: "Leonardo da Vinci", s: "Quaderni, §1171" } },
+    { t: "Science is the captain, and practice the soldiers.", a: "Leonardo da Vinci", s: "Notebooks, §1160", g: { "Notebooks": "Notebooks_of_Leonardo_da_Vinci" },
+      o: { lang: "it", t: "La scienza è il capitano, e la pratica sono i soldati.", a: "Leonardo da Vinci", s: "Quaderni, §1160" } },
+    { t: "The brain is wider than the sky.", a: "Emily Dickinson", s: "“The Brain”, Poems, Third Series, Life XLIII", g: { "The Brain": "The_Brain_is_wider_than_the_Sky" } },
+    { t: "Crafty men contemn studies, simple men admire them, and wise men use them.", a: "Francis Bacon", s: "Essays: Of Studies, 1625", g: { "Essays": "Essays_(Francis_Bacon)" } },
+    { t: "Our life is an apprenticeship to the truth that around every circle another can be drawn.", a: "Ralph Waldo Emerson", s: "Circles, in Essays: First Series (1841)" },
+    { t: "Any teacher can take a child to the classroom, but not every teacher can make him learn.", a: "Helen Keller", s: "The Story of My Life, ch. 7 (1903)", g: { "The Story of My Life": "The_Story_of_My_Life_(biography)" } },
+    { t: "You can’t take away the knowledge you gave me.", a: "George Bernard Shaw", s: "Pygmalion, Act V, Eliza Doolittle", g: { "Pygmalion": "Pygmalion_(play)" } },
+    { t: "The truth is rarely pure and never simple.", a: "Oscar Wilde", s: "The Importance of Being Earnest, Act I, Algernon" },
+    { t: "Travel is fatal to prejudice, bigotry and narrow-mindedness.", a: "Mark Twain", s: "The Innocents Abroad, conclusion (1869)" },
+    { t: "To be great is to be misunderstood.", a: "Ralph Waldo Emerson", s: "Self-Reliance, in Essays: First Series (1841)" },
   ];
   /* ---------- the running order the daily quote follows ----------
      The pool leans on a few voices — four of the twenty lines are Confucius, and in the array's own order
