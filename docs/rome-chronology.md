@@ -716,10 +716,11 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Commodus: born / Augustus / reigned alone / died | 31 August 161 CE / 177 CE / 180 – 192 CE / 31 December 192 CE | `rm-522` |
 | Marcia: the plot / executed | 31 December 192 CE / 193 CE | `rm-524` |
 | the Pax Romana: a conventional span / Aelius Aristides' To Rome | 27 BCE – 180 CE / 143 or 144 CE | `rm-525` |
-| Herodes Atticus: born / consul / the Sirmium hearing / died | 101 – 103 CE / 143 CE / c. 174 CE (an older view: 171 CE) / c. 179 CE | `rm-526` |
-| Timgad: founded / excavated from | 100 CE / 1881 | `rm-527` |
+| Herodes Atticus: born / consul / the Odeon / the Sirmium hearing / died | 101 – 103 CE / 143 CE (Fronto: 142 CE) / c. 160 – 169 CE / c. 174 CE (an older view: 171 CE) / c. 179 CE | `rm-526` |
+| Timgad: founded / the Byzantine fort / excavated from / World Heritage | 100 CE / 539 CE / 1881 / 1982 | `rm-527` |
 | the imperial cult: precincts at Pergamum and Nicomedia / the Lugdunum altar / Smyrna chosen | 29 BCE / 12 BCE / 26 CE | `rm-528` |
-| honestiores in the jurists | c. 200 CE | `rm-529` |
+| honestiores in the jurists / Valens lets most decurions be flogged with the leaded whip | c. 200 CE / 376 CE | `rm-529` |
+| the consilium principis: Augustus enlarges it / the Banasa tablet | 13 CE / 6 July 177 CE | `rm-530` |
 | procurators: set up / their judgements given force | under Augustus, 27 BCE – 14 CE (Dio 53.15 gives no year; 27 BCE is only the Loeb margin date) / 53 CE | `rm-531` |
 | Dio Chrysostom: born / exiled / last attested | c. 40 CE (Cohoon's estimate) / c. 82 – 96 CE / c. 111 CE | `rm-533` |
 | Monte Testaccio: dumping from / dated labels / cut off by the walls | the time of Augustus / 140 – 265 CE (140 – 255 CE as first published) / the 270s CE | `rm-534` |
@@ -1521,8 +1522,8 @@ rm-521: 176; 193; 1589
 rm-522: 161; 177; 180; 192
 rm-524: 192; 193
 rm-525: 27; 180
-rm-526: 101; 103; 143; 174; 179
-rm-527: 100; 1881; 1982
+rm-526: 101; 103; 143; 160; 169; 174; 179
+rm-527: 100; 539; 1982
 rm-528: 29; 12; 26
 rm-529: 200
 rm-531: 27; 14
