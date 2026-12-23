@@ -376,7 +376,7 @@ Filled batch by batch, from the source each row names.
 | Trajan: born / emperor / died | 18 September 53 CE / 98 – 117 CE / August 117 CE (7 or 9 August) | Benario (`wh-367`) |
 | Hadrian's Wall: begun / latest coins | c. 122 CE / 403 – 406 CE | Breeze (`wh-368`) |
 | Marcus Aurelius: born / reigned / died | 26 April 121 CE / 161 – 180 CE / 17 March 180 CE | Benario (`wh-369`) |
-| Crisis of the Third Century (a convention) / crisis proper / Plague of Cyprian / Valerian taken | 235 – 284 CE / 249 – 268 CE (de Blois) / c. 251 – 266 CE / 260 CE (as `rm-555`) | Marussi et al.; Sancinito on de Blois; Zonneveld et al. (`wh-370`) |
+| Crisis of the Third Century (a convention) / crisis proper / Plague of Cyprian / Valerian taken | 235 – 284 CE / 249 – 268 CE (de Blois) / c. 251 – 270 CE (as `rm-550`) / 260 CE (as `rm-555`) | Marussi et al.; Sancinito on de Blois; Zonneveld et al. (`wh-370`) |
 | Diocletian: born / reigned / died | c. 243 – 245 CE / 284 – 305 CE / c. 311 – 313 CE | Bowman, CAH 12; Lendering (`wh-371`) |
 | Constantine: born / reigned / died | c. 271 – 273 CE / 306 – 337 CE / 22 May 337 CE | Pohlsander (`wh-372`) |
 | Christianity in the empire: Pilate's prefecture / Great Persecution / Nicene law / pagan cults banned | 26 – 36 CE / 303 – 313 / 380 / 391 – 392 CE | Lendering; DeVore (`wh-373`) |
