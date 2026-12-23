@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2119", released: "2026-12-23T14:55Z" };
+window.FOLIO_VERSION = { v: "1.2120", released: "2026-12-23T17:18Z" };
 
 window.CHANGELOG = [
   {
@@ -48,6 +48,7 @@ window.CHANGELOG = [
       "In <b>Spark</b>, finished games match completed collections and the activity boxes match the phone view on larger screens.",
       "63 new daily quotes join the rotation, and the quote panel is 10% shorter on phones.",
       "The 35 History, Geography and Science scenes in Spark’s <b>Daily study</b> banner now share the rounded shapes and bright colours of its treasure chests.",
+      "Rechecked 100 <b>Ancient Rome</b> cards against their sources, correcting errors and rewriting backgrounds and captions, and added 12 pictures.",
     ],
   },
   {
