@@ -16588,7 +16588,24 @@ window.GLOSSARY = {
 "The_Montessori_Method": "",
 "Stray_Birds": "",
 "François_de_La_Rochefoucauld": "",
-"Maximes_(La_Rochefoucauld)": ""
+"Maximes_(La_Rochefoucauld)": "",
+"Henri_Poincaré": "",
+"Science_and_Hypothesis": "",
+"Jean-Henri_Fabre": "",
+"Social_Life_in_the_Insect_World": "",
+"Through_the_Looking-Glass": "",
+"Alfred,_Lord_Tennyson": "",
+"Locksley_Hall": "",
+"Philip_Gilbert_Hamerton": "",
+"The_Intellectual_Life": "",
+"Henry_Adams": "",
+"The_Education_of_Henry_Adams": "",
+"Harriet_Martineau": "",
+"Household_Education": "",
+"Lucy_Maud_Montgomery": "",
+"Anne_of_Green_Gables": "",
+"William_Cowper": "",
+"The_Task_(poem)": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24629,7 +24646,24 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "The_Montessori_Method": "1909",
 "Stray_Birds": "1916",
 "François_de_La_Rochefoucauld": "1613–1680",
-"Maximes_(La_Rochefoucauld)": "1665"
+"Maximes_(La_Rochefoucauld)": "1665",
+"Henri_Poincaré": "1854–1912",
+"Science_and_Hypothesis": "1902",
+"Jean-Henri_Fabre": "1823–1915",
+"Social_Life_in_the_Insect_World": "1911",
+"Through_the_Looking-Glass": "1871",
+"Alfred,_Lord_Tennyson": "1809–1892",
+"Locksley_Hall": "1842",
+"Philip_Gilbert_Hamerton": "1834–1894",
+"The_Intellectual_Life": "1873",
+"Henry_Adams": "1838–1918",
+"The_Education_of_Henry_Adams": "1918",
+"Harriet_Martineau": "1802–1876",
+"Household_Education": "1849",
+"Lucy_Maud_Montgomery": "1874–1942",
+"Anne_of_Green_Gables": "1908",
+"William_Cowper": "1731–1800",
+"The_Task_(poem)": "1785"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -53012,7 +53046,24 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "The_Montessori_Method": ["work","education","pedagogy","italy"],
 "Stray_Birds": ["work","poetry","literature","india"],
 "François_de_La_Rochefoucauld": ["person","literature","philosophy","france"],
-"Maximes_(La_Rochefoucauld)": ["work","philosophy","literature","france"]
+"Maximes_(La_Rochefoucauld)": ["work","philosophy","literature","france"],
+"Henri_Poincaré": ["person","mathematics","science","france"],
+"Science_and_Hypothesis": ["work","science","philosophy","france"],
+"Jean-Henri_Fabre": ["person","science","biology","france"],
+"Social_Life_in_the_Insect_World": ["work","biology","science","insects"],
+"Through_the_Looking-Glass": ["work","literature","fiction","children"],
+"Alfred,_Lord_Tennyson": ["person","poetry","literature","britain"],
+"Locksley_Hall": ["work","poetry","literature","britain"],
+"Philip_Gilbert_Hamerton": ["person","art","literature","britain"],
+"The_Intellectual_Life": ["work","literature","education","britain"],
+"Henry_Adams": ["person","history","literature","america"],
+"The_Education_of_Henry_Adams": ["work","history","autobiography","education"],
+"Harriet_Martineau": ["person","literature","sociology","britain"],
+"Household_Education": ["work","education","literature","britain"],
+"Lucy_Maud_Montgomery": ["person","literature","canada","fiction"],
+"Anne_of_Green_Gables": ["work","literature","fiction","canada"],
+"William_Cowper": ["person","poetry","literature","britain"],
+"The_Task_(poem)": ["work","poetry","literature","britain"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

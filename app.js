@@ -32185,6 +32185,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     { t: "Everyone blames his memory, no one blames his judgment.", a: "François de La Rochefoucauld", s: "Maxims, 89", g: { "Maxims": "Maximes_(La_Rochefoucauld)" },
       o: { lang: "fr", t: "Tout le monde se plaint de sa mémoire, et personne ne se plaint de son jugement.", a: "François de La Rochefoucauld", s: "Maximes, 89" } },
     { t: "We read the world wrong and say that it deceives us.", a: "Rabindranath Tagore", s: "Stray Birds, 75 (1916)" },
+    { t: "Science is built up with facts, as a house is with stones. But a collection of facts is no more a science than a heap of stones is a house.", a: "Henri Poincaré", s: "Science and Hypothesis, ch. IX", g: { "Science and Hypothesis": "Science_and_Hypothesis" },
+      o: { lang: "fr", t: "On fait la science avec des faits comme une maison avec des pierres ; mais une accumulation de faits n’est pas plus une science qu’un tas de pierres n’est une maison.", a: "Henri Poincaré", s: "La Science et l’Hypothèse, ch. IX" } },
+    { t: "Best of all ages is that when the candid curiosity awakens and commences to acquire knowledge of every kind.", a: "Jean-Henri Fabre", s: "Social Life in the Insect World, ch. XII", g: { "Social Life in the Insect World": "Social_Life_in_the_Insect_World" },
+      o: { lang: "fr", t: "Le bel âge que celui où la candide curiosité s’éveille, s’informant de tout !", a: "Jean-Henri Fabre", s: "Souvenirs entomologiques, “Le Sisyphe”" } },
+    { t: "It’s a poor sort of memory that only works backwards.", a: "Lewis Carroll", s: "Through the Looking-Glass, ch. V, White Queen", g: { "Through the Looking-Glass": "Through_the_Looking-Glass", "White Queen": "" } },
+    { t: "Knowledge comes, but wisdom lingers.", a: "Alfred, Lord Tennyson", s: "Locksley Hall (1842)", g: { "Locksley Hall": "Locksley_Hall", "Alfred, Lord Tennyson": "Alfred,_Lord_Tennyson" } },
+    { t: "It is true that everything we learn affects the whole character of the mind.", a: "Philip Gilbert Hamerton", s: "The Intellectual Life, part III, letter I", g: { "The Intellectual Life": "The_Intellectual_Life" } },
+    { t: "A teacher affects eternity; he can never tell where his influence stops.", a: "Henry Adams", s: "The Education of Henry Adams, ch. XX", g: { "src:The Education of Henry Adams": "The_Education_of_Henry_Adams" } },
+    { t: "Every wise parent has occasion to say, now and then—“I do not know, my dear.”", a: "Harriet Martineau", s: "Household Education, ch. I (1849)", g: { "Household Education": "Household_Education" } },
+    { t: "Next to trying and winning, the best thing is trying and failing.", a: "Lucy Maud Montgomery", s: "Anne of Green Gables, ch. XXXV", g: { "Anne of Green Gables": "Anne_of_Green_Gables", "Lucy Maud Montgomery": "Lucy_Maud_Montgomery" } },
+    { t: "Knowledge is proud that he has learned so much, wisdom is humble that he knows no more.", a: "William Cowper", s: "The Task, book VI (1785)", g: { "The Task": "The_Task_(poem)" } },
   ];
   /* ---------- the running order the daily quote follows ----------
      The pool leans on a few voices — four of the twenty lines are Confucius, and in the array's own order
