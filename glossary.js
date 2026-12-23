@@ -27456,7 +27456,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Magister_officiorum": ["master of the offices"],
 "Colonus_(person)": ["colonate"],
 "Archbasilica_of_Saint_John_Lateran": ["Lateran Basilica","Saint John Lateran"],
-"Old_St._Peter's_Basilica": ["Old St Peter's Basilica","Old St Peter's","Old Saint Peter's Basilica","Old Saint Peter's"],
+"Old_St._Peter's_Basilica": ["Old St Peter’s Basilica","Old St Peter’s","Old Saint Peter’s Basilica","Old Saint Peter’s"],
 "Constantine_II_(emperor)": ["Constantine II"],
 "Thervingi": ["Tervingi"],
 "Persecution_of_pagans_under_Theodosius_I": ["Theodosian decrees"],

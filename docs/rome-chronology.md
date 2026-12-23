@@ -905,11 +905,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the magister militum: created (probably) / in the eastern Notitia | the 320s CE, under Constantine I / c. 395 CE (also dated to the 440s CE) | `rm-588` |
 | comitatenses named in a law | 17 June 325 CE | `rm-589` |
 | the magister officiorum: named in a law / in charge of the arsenals / Boethius appointed | 320 or 321 CE / by 390 CE / 522 CE | `rm-590` |
-| the colonate (a modern name): the oldest law | 332 CE | `rm-591` |
-| the Lateran Basilica: begun / the synod / remodelled | c. 313 CE / 2 October 313 CE / 1650 | `rm-592` |
-| Old St Peter's: the apse rebuilt / demolished | after 337 CE (Gem; the founding is debated) / 1506 – 1615 | `rm-593` |
-| the Arch of Constantine dedicated | 315 CE (316 CE in one older reading) | `rm-594` |
-| the arch of Marcus Aurelius whose panels were reused on the Arch of Constantine | 176 CE (Platner and Ashby) | `rm-594` |
+| the colonate (a modern name): the oldest law / ‘slaves of the land’, the law for Thrace / the Justinian Code | 332 CE / 393 CE / 534 CE | `rm-591` |
+| the Lateran Basilica: begun / the synod on the site / consecrated / the earthquake / remodelled | c. 313 CE / 2 October 313 CE / 318 or 324 CE / 896 CE / 1646 – 1649 | `rm-592` |
+| Old Saint Peter's: built (founder and dates debated) / Charlemagne crowned / demolished in stages | c. 320 – 360 CE / 25 December 800 CE / from 1506 | `rm-593` |
+| the Arch of Constantine: the victory / dedicated | 28 October 312 CE / 315 CE, or 316 CE | `rm-594` |
 | Constantine II: born / Caesar / Augustus / killed | c. 316 CE / 1 March 317 CE / 9 September 337 CE / April 340 CE | `rm-595` |
 | Constantius II: born / Augustus / sole ruler / died | 7 August 317 CE / 9 September 337 CE / 353 CE / 361 CE (5 October in Ammianus, 3 November in Livius) | `rm-596` |
 | Julian: born / Caesar / reigned / died | 331 CE / 6 November 355 CE / 360 – 363 CE / 26 June 363 CE | `rm-597` |
@@ -1584,10 +1583,10 @@ rm-586: 324; 330; 1453
 rm-587: 310; 1092
 rm-589: 325
 rm-590: 320; 321; 522
-rm-591: 332; 438; 534
-rm-592: 313; 1650
-rm-593: 337; 1506; 1615
-rm-594: 315
+rm-591: 332; 393; 534
+rm-592: 313; 318; 324; 1646; 1649
+rm-593: 320; 360; 800; 1506
+rm-594: 312; 315; 316
 rm-595: 316; 317; 337; 340
 rm-596: 317; 324; 337; 361
 rm-597: 331; 355; 360; 363
