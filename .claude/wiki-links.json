@@ -36885,24 +36885,19 @@
   },
   "rm-528": {
    "answer": "imperial cult",
-   "title": "Imperial cult",
-   "url": "https://en.wikipedia.org/wiki/Imperial_cult",
-   "via": "answer",
-   "status": "ok"
+   "title": "Roman imperial cult",
+   "url": "https://en.wikipedia.org/wiki/Roman_imperial_cult",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-529": {
    "answer": "honestiores",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Roman Empire",
-    "Sexuality in ancient Rome",
-    "Homosexuality in ancient Rome",
-    "Honestiores and humiliores",
-    "Slavery in ancient Rome"
-   ]
+   "title": "Honestiores and humiliores",
+   "url": "https://en.wikipedia.org/wiki/Honestiores_and_humiliores",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-530": {
    "answer": "consilium principis",
@@ -37763,17 +37758,11 @@
   },
   "rm-591": {
    "answer": "colonate",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Slavery in ancient Rome",
-    "Colonus (person)",
-    "Walter Goffart",
-    "Numa Denis Fustel de Coulanges",
-    "Boudewijn Sirks"
-   ]
+   "title": "Colonus (person)",
+   "url": "https://en.wikipedia.org/wiki/Colonus_(person)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-592": {
    "answer": "Lateran Basilica",
