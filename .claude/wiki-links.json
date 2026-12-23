@@ -2952,9 +2952,9 @@
   },
   "gr-220": {
    "answer": "Olbia",
-   "title": "Olbia",
-   "url": "https://en.wikipedia.org/wiki/Olbia",
-   "via": "glossary",
+   "title": "Pontic Olbia",
+   "url": "https://en.wikipedia.org/wiki/Pontic_Olbia",
+   "via": "manual",
    "status": "ok"
   },
   "gr-221": {
@@ -36319,9 +36319,9 @@
   },
   "cnh-283": {
    "answer": "Northern Expeditions",
-   "title": "Northern Expedition",
-   "url": "https://en.wikipedia.org/wiki/Northern_Expedition",
-   "via": "variant",
+   "title": "Zhuge Liang's Northern Expeditions",
+   "url": "https://en.wikipedia.org/wiki/Zhuge_Liang%27s_Northern_Expeditions",
+   "via": "manual",
    "status": "ok"
   },
   "cnh-284": {

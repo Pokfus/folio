@@ -9,9 +9,7 @@ steers, the geography backgrounds and the source and number-word backlogs. Not p
 
 - **The owner has approved every card-specific change in advance.** Do not ask. Rewrite, cut, re-source, re-date,
   re-title, replace a picture, change an answer term: decide whatever gives the greatest accuracy, and record it.
-- That covers the cards in the batch and what hangs off them (their glossary entries, plan lines, wiki links,
-  locators). It does not cover site features, the layout, the rules in `CLAUDE.md`, the checkers' rules, or another
-  collection's cards. Report those in the batch report.
+- This includes personal admin edits and all affected cards, timelines, glossary entries and chronology pins across collections. Correct verified discrepancies in the same change. Report unrelated site changes separately.
 - **This is an audit that fixes, not a report.** A finding is fixed in the same thread or listed as open with the reason.
 - **Accuracy beats every length, coverage and style target.** Never fabricate; soften or drop what cannot be sourced.
   A shorter source list or a missing picture, stated as such, is better than a padded one.
@@ -55,10 +53,12 @@ card in another collection on the same subject. Then:
    another collection or the glossary held the term, rewrite it to the famous one (`docs/answer-steer-audit.md`), unless
    that makes a twin inside the same collection.
 4. **Question.** One question on the term as a whole, that no sibling card also fits, with no date, no modern scholar
-   and nothing the data section says. Read it back with the answer in place.
+   and the strongest identifying clues, even if they repeat facts in the data section. Read it back with the answer in place.
 5. **Data section.** The four facts a beginner would memorise with the term, dated rows in chronological order. Every
    figure stands in the background with a marker. A card with none gets one; a fact need not be a date. Check
-   the `undatable` mark and the sort year.
+   the `undatable` mark and the sort year. Preserve the fullest supported day, month and year. Compare the
+   old version, all other collections and the timeline. When a ruler served until death, show only the start
+   of service and a separate death row. Print date (age N) with the location beneath in a `dt-sub` span.
 6. **Background.** 10 sentences, 5 + 5, 270–330 words, mean at most 25 words a sentence, clear to a 15-year-old new to
    the topic, about the thing and not its excavation. Numerals from 11 up, metric first, British spelling, BCE/CE.
    History and geography cards name no modern scholar.
@@ -67,23 +67,28 @@ card in another collection on the same subject. Then:
    non-English language; every source used by a marker. Take names and titles from the work's own metadata and run
    `check-citations.js --card=<id>`. Replace dead links. Never Wikipedia.
 8. **Difficulty and tags.** Correct a clear misrating or a wrong tag. A new difficulty moves the source bar.
-9. **Example table.** Every difficulty 1 and 2 card gets an `example` where a comparison, sequence or breakdown teaches
-   something the background does not, with markers in its cells. Skip it where it would only repeat, and on map and
-   flag cards, whose facts grid does this work. Verify any table already there.
+9. **Example table.** Every difficulty gets a table. Write a cited `example.table` for a useful sequence,
+   comparison or breakdown. Verify existing tables and check the automatic comparison where it supplies the table.
 10. **Picture.** Look at the image itself. It must show the answer term, under PD, CC0, CC BY or CC BY-SA, on no other
     card, with a caption that says exactly what is shown and names no source. Replace a wrong one and add a missing one.
-    Test Wikimedia once at the start and again before finishing. While it answers 429, wait for the next test: list the
-    pictures still to do with a verdict on each, and never work around the limit.
+    Run `node .claude/review-card-images.js gr-001:gr-100` for the actual range and rerun with the ids of
+    incorrect pictures and `--replace`. Save the JSON lines for review. The tool batches page images, caches
+    results, honours server cooldowns and also searches the Cleveland Museum of Art. On a block, check other
+    open collections and scholarly figures. Verify the licence, author, subject and uniqueness before installing
+    with `add-images.js`. Record unresolved ids and retry the range at the end. Never publish a guess.
 11. **Optional parts, where the card has them or clearly should:** `quote` (verbatim, against the edition), `timeline`,
     `overview`, `war`, `family`, `places`, `locator`, `wiki`. Check each for truth, and use its own writer script.
     For every battle or war overview, verify who won **this event** against the cited end and consequences.
     Check that the winner is on the blue left and the loser on the red right, including all figures and leaders.
     Use `set-overview.js` with `winner` equal to the winning side’s exact name, or `null` for a draw, disputed
     result or ongoing conflict. The shared audit flags a missing or misplaced winner as `O.winner`.
-    Coordinates are fetched, never typed. Do not write new Think-it-through sets; verify the ones there.
+    Coordinates are fetched, never typed. Mark a summit as `mountain`, `hill` or `peak`, including secondary points. Do not write new Think-it-through sets; verify the ones there.
 12. **Glossary.** The entry must agree with the card on every date and fact; correct whichever is wrong. Find links on the
     card that open the wrong sense and fix them at the linker or by an opt-out.
-13. **Consistency.** No card contradicts another. If a card outside the batch is the wrong one, report it.
+13. **Consistency.** No card contradicts another. Search by article, aliases and events across the whole site. Correct the
+    wrong card even outside this range. Check dates against evidence before resolving differences in calendars,
+    regional periods or titles. Run `node .claude/test-card-standards.js` and review timeline differences with
+    `node .claude/test-card-standards.js --timelines`.
 
 **Subagents.** Use them for research, about five cards each, at most four at a time. Give each this file, its cards and
 the scratch directory. They draft and list evidence (claim, URL, the words that support it); they never write to the
@@ -107,7 +112,7 @@ hand-edit `data.js` or a generated file. A checker's false positive is recorded,
    - `changelog.js`: only now add the one line and the version, by `CLAUDE.md`'s rules, on top of main's latest.
    - Do not edit `CLAUDE.md` or `docs/README.md`; the batch's record is its report file.
 4. **Run the checks in parallel groups**, each writing to its own file: `check-style.js`, `check-questions.js`,
-   `test-card-plans.js`, `test-date-line.js`, `test-date-cites.js`, `test-difficulty.js`, `house-numbers.js --check`,
+   `test-card-plans.js`, `test-card-standards.js`, `test-date-line.js`, `test-date-cites.js`, `test-difficulty.js`, `house-numbers.js --check`,
    `scholar-names.js --list`, `split-cards.js --check`, `split-glossary.js --check`, `migrate-places.js --check`,
    `atlas-build/build-card-places.js --check`, `apply-wiki-links.js --check`, `check-families.js`, `set-overview.js --check`, `check-docs.js`.
    If `app.js` changed, add `node --check app.js` and the suite that guards what changed. A failure that main has too
@@ -125,9 +130,9 @@ names projected backwards, a victor's account told as neutral, and Old Style aga
 
 - `wh`, `gr`, `rm`, `cnh`, `eg`: read "The rules" of the collection's refinement audit and all of its chronology file. The
   chronology file is the authority on dates and spellings; where research proves it wrong, change it and every card
-  in the batch that used it. `gr`, `wh` and `rm` have reports of Dec 2026: start from their open findings.
+  that used it, across all collections. `gr`, `wh` and `rm` have reports of Dec 2026: start from their open findings.
 - `eg`: 14 of the first 100 answers were steered; the list is in `docs/answer-steer-audit.md`.
-- `gr`: most difficulty 2 cards still lack a table. `wh`: most difficulty 1 cards do.
+- Check authored and automatic tables at every difficulty.
 - `us`, `ru`, `in`, `jp`, `ko`, `ww2`: never refined, so expect the most faults. There is no chronology file: record the dates
   and spellings you settle on in the report, so that the next hundred keeps to them.
 

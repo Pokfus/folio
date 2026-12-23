@@ -83,6 +83,13 @@ exists).
 | `notes` | optional — a list of strings: anything you were unsure of or left out |
 | `traditional`, `hanzi`, `pinyin`, `translations`, `citation` | always `""` (except Chinese terms: `hanzi`/`traditional`/`pinyin` may be filled; `translations` stays `""`) |
 
+### Tables, pictures and references
+
+Every difficulty gets a table. A cited `example.table` with `head` and `rows` takes precedence over the live
+comparison with related cards. Verify the result. Inspect candidates from `review-card-images.js` and follow
+`docs/combined-audit.md` for alternate sources and image review. Every source must have a reference on the card.
+Reindex remaining markers, including dates, family, tables and overview, when removing an entry.
+
 ### Questions (`question` — one per card)
 
 - **ONE question per card** (2026-12-11, on request). There are no second or third phrasings and no
@@ -97,6 +104,7 @@ exists).
 - The clue must be answerable from what the past was, **never from who studied it**: **never name a
   modern scholar, researcher or excavator** in a question. Ancient authors (Herodotus, Livy, Sima Qian)
   are fine. (Exception: Psychology `ps-` and Philosophy `ph-` cards may name researchers.)
+- Include the most distinctive non-date clues, even when they appear in the data section.
 - **No date in a question**: no year, century, millennium, decade, "BCE"/"CE" or figure of years ago.
   Period names ("the Bronze Age", "the Tang") are fine. Siblings are told apart by who, where and what.
 - The question must be answerable from the background.
@@ -196,8 +204,10 @@ exists).
 
 ### Date line (`answerDate`)
 
-A short list of the dates worth remembering, not a sentence. At most 4 rows; label ≤16 characters;
-value ≤64 characters and ≤10 words; every labelled row contains a number. Format:
+Choose the four key facts a beginner should remember. Non-numeric facts are welcome. Order dated
+rows chronologically, using day, month and year wherever the sources support them. Check all collections,
+the glossary, chronology pins and timelines. Correct conflicting data including administrator edits.
+Use a short label (up to 16 characters) and a value of up to 64 characters and ten words.
 
 ```html
 <div class="dt"><span class="dt-k">Built</span><span class="dt-v">447 – 432 BCE</span><span class="dt-k">Destroyed</span><span class="dt-v">1687 CE</span></div>
@@ -213,10 +223,11 @@ value ≤64 characters and ≤10 words; every labelled row contains a number. Fo
 - Deep time: `c. 4.2 – 2 Mya`, `115,000 – 11,700 BP`.
 - No date at all → `""`.
 - **A card about one individual person uses the person template** (Nov 2026), up to 6 rows, in date
-  order: `Birth` date, its place beneath (an empty-label continuation row, drawn dimmer); the term or
-  career (`Reigned`, `In office`, … `from – to`); the biggest moment (its own label, date, `(age N)`);
-  `Death` date `(age N)`, its place beneath. Take the dates from the person's Wikipedia page. Write it
-  with `node .claude/set-person-dates.js <batch.json>`, which computes the ages and the order;
+  order: `Birth` date, its place beneath (an empty-label continuation row, drawn dimmer); the reign or
+  career (accession or start only when service ended at death, otherwise the range); the biggest moment (its own label, date, `(age N)`);
+  `Death` date `(age N)`, its place beneath. Use credible sources and retain uncertainty. Write it
+  with `node .claude/set-person-dates.js <batch.json>`, which computes ages and order.
+  Use `moment: [label, date, place]` and `untilDeath: true` when appropriate. Keep the full period on the timeline.
   `node .claude/person-cards.js` lists which cards are individuals. Legendary figures keep their line.
 - **Wars, battles and history-collection cities have templates too** (Nov 2026). War: `Start` date with
   the opening event beneath, `End` date (its duration added in brackets by the writer) with the peace treaty beneath, `Casualties` (total), `Result`.

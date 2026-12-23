@@ -442,7 +442,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Cicero's exile: left Rome / the recall law / back in Rome | March 58 BCE / 4 August 57 BCE / 4 September 57 BCE (Cicero's own letter; the Cambridge Ancient History has the 9th) | `rm-347` |
 | political violence: Appian's start / Clodius's gangs / the Curia burned | 133 BCE / 58 – 52 BCE / 52 BCE | `rm-348` |
 | the conference at Luca / the laws that followed | 56 BCE / 55 BCE | `rm-349` |
-| the Gallic Wars / the command ended | 58 – 51 BCE / 50 BCE | `rm-350` |
+| the Gallic Wars / last fighting | 58 – 50 BCE / 51 BCE | Westall 2009, Hirtius (`rm-350`, `wh-354`) |
 | Caesar's Commentaries: the campaigns told / in circulation | 58 – 52 BCE / by 46 BCE (Holmes) | `rm-351` |
 | Vercingetorix: the rising / executed | 52 BCE / 46 BCE | `rm-352` |
 | the siege of Alesia / re-excavated (background only) | 52 BCE / 1991 – 1997 | `rm-353` |
@@ -1346,7 +1346,7 @@ rm-346: 59; 58; 52
 rm-347: 58; 57
 rm-348: 133; 100; 58; 52
 rm-349: 56; 55
-rm-350: 58; 52; 51
+rm-350: 58; 52; 50; 51
 rm-351: 58; 52; 46
 rm-352: 52; 46
 rm-353: 52

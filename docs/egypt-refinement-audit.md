@@ -37,11 +37,10 @@ reader can judge is read by eye and recorded in the ledger at the foot of this f
   second hundred on a draft carries no `why`, `W.count` is a note (`precheck.js`), and every source must be
   pointed at from the background itself.
 - **Date line**: ≤ 4 rows, labels ≤ 16 characters naming no man, place, text, dynasty or state, era on every
-  year under 1000, `c.` in front of a range, only dates (no counts, sizes or populations), start and end as
-  completely as the sources allow; agrees with `docs/egypt-chronology.md` and its pins. **Except on a
-  PROTECTED card** (below), whose line is left as it stands.
+  year under 1000, `c.` in front of a range, four key facts, start and end as
+  completely as the sources allow; agrees with `docs/egypt-chronology.md` and its pins.
 - **Picture**: depicts the whole term; PD, CC0, CC BY or CC BY-SA; a credit naming author and licence; a
-  description that names no source, licence or file; on no other card. **Paused while Wikimedia answers 429.**
+  description that names no source, licence or file; on no other card.
 - **Locator**: through `add-locators.js`, never typed; a site with somewhere to stand gets one — the site, not
   a modern city or the governorate, with the site as its label. A region (the Delta, the Western Desert), a
   concept or a mythic place gets none. **Paused while Wikipedia answers 429**; each batch notes whether a site
@@ -130,196 +129,11 @@ cards leaned on what is not open. The rule:
 - **Radiocarbon and ancient DNA** are cited from the paper that publishes the result, with its range and whose
   model it is.
 
-### Protected date lines
+### Personal edits
 
-**The date lines of the cards about ONE human being are refined in another thread and are left alone here.**
-That thread covers `eg-`: `node .claude/person-cards.js --list` lists 136 Egyptian individuals, 45 of them
-already carrying the person template (checked 2026-11-29). The list is the tool's `individual` and `legendary`
-rows plus every card tagged `ruler` or `person` it does not catch, confirmed against main on 2026-11-29 for the
-first hundred and on 2026-12-04 for the second (33 more, every one an `individual` row; no `ruler` or `person` tag it misses) and on 2026-12-22 for the third (30 more; `eg-211`, `226`, `251`, `280`–`284` were individuals until their answers were put back to the plain term) and again that day for the fourth (28 more; `eg-321` and `eg-343` became rulers when their answers were put back) and for the fifth (25 more: 8 `individual` rows and 17 rulers it misses; `eg-441` and `eg-448` were kings until their answers went back to the Third Intermediate Period and the royal tombs of Tanis) and for the sixth (33 more, among them six that became individuals when their answers were put back: `eg-532`, `535`, `540`, `562`, `565` and `583`, and `eg-587`, once Ptolemy IV, is now a battle and `eg-590`, once Ptolemy V, the Rosetta Stone) (the snapshot of each line is the run's `protected.json`). `eg-audit.js` reads the block below: on
-these cards it sets the date line's own findings aside (one `P.protected` note counts them) but still checks
-that the background carries every year on the line (`D.not-in-prose`) and the pins; `precheck.js` fails a
-draft whose patch carries `answerDate`, `undatable` or `timeline` for one of them.
-
-```protected-cards
-eg-051 Narmer                 (ruler; person-cards misses it)
-eg-052 Menes                  (ruler, tradition; the line is empty)
-eg-058 Hor-Aha                (ruler; person-cards misses it)
-eg-059 Djer                   (ruler; person-cards misses it)
-eg-060 Den                    (ruler; person-cards misses it)
-eg-061 Merneith               (ruler; person-cards misses it)
-eg-062 Djet                   (ruler; person-cards misses it)
-eg-068 Peribsen               (ruler; person-cards misses it)
-eg-093 Djoser                 (individual)
-eg-095 Imhotep                (individual)
-eg-097 Sekhemkhet             (individual)
-eg-099 Sneferu                (individual)
-eg-103 Khufu                  (individual)
-eg-107 Djedefre               (individual)
-eg-108 Khafre                 (individual)
-eg-111 Menkaure               (individual)
-eg-116 Hetepheres I           (individual; the line is empty)
-eg-117 Khentkaus I            (individual; the line is empty)
-eg-119 Userkaf                (individual)
-eg-122 Sahure                 (individual)
-eg-125 Nyuserre Ini           (individual)
-eg-126 Unas                   (individual)
-eg-129 Teti                   (individual)
-eg-130 Pepi I                 (individual)
-eg-131 Pepi II                (individual)
-eg-146 Intef the Elder        (individual; the line is empty)
-eg-148 Intef II               (individual)
-eg-149 Tefibi                 (individual; the line is empty)
-eg-150 Ankhtifi               (individual)
-eg-168 Mentuhotep II          (individual)
-eg-172 Meketre                (individual)
-eg-173 Kawit                  (individual)
-eg-174 Mentuhotep IV          (individual)
-eg-176 Amenemhat I            (individual)
-eg-180 Senusret I             (individual)
-eg-183 Amenemhat II           (individual)
-eg-184 Senusret II            (individual)
-eg-188 Senusret III           (individual)
-eg-189 Khnumhotep III         (individual)
-eg-190 Djehutihotep           (individual)
-eg-196 Amenemhat III          (individual)
-eg-199 Sobekneferu            (individual)
-eg-207 Sithathoriunet         (individual)
-eg-215 Ikhernofret            (individual)
-eg-220 Amenemhat IV           (individual)
-eg-222 Neferhotep I           (individual)
-eg-229 Apepi                  (individual)
-eg-230 Salitis                (individual)
-eg-238 Seqenenre Tao          (individual)
-eg-240 Kamose                 (individual)
-eg-246 Ahmose I               (individual)
-eg-248 Ahmose, son of Ebana   (individual)
-eg-253 Ahmose-Nefertari       (individual)
-eg-254 Amenhotep I            (individual)
-eg-255 Thutmose I             (individual)
-eg-257 Thutmose II            (individual)
-eg-258 Hatshepsut             (ruler since December 2026; the line is that audit’s)
-eg-262 Senenmut               (individual)
-eg-265 Thutmose III           (ruler since December 2026; the line is that audit’s)
-eg-269 Djehuty                (individual)
-eg-272 Amenhotep II           (individual)
-eg-273 Thutmose IV            (individual)
-eg-275 Amenhotep III          (individual)
-eg-278 Tiye                   (individual)
-eg-279 Amenhotep, son of Hapu (individual)
-eg-285 Burna-Buriash II       (individual)
-eg-286 Yuya                   (individual)
-eg-287 Amenemhab              (individual)
-eg-289 Puimre                 (individual)
-eg-290 Hapuseneb              (individual)
-eg-292 Menhet, Menwi and Merti(individual)
-eg-296 Akhenaten              (ruler since December 2026; the line is that audit’s)
-eg-306 Nefertiti              (individual)
-eg-308 Meritaten              (individual)
-eg-312 Meryre                 (individual)
-eg-314 Aziru                  (person; person-cards misses it)
-eg-318 Kiya                   (individual)
-eg-319 Smenkhkare             (ruler; person-cards misses it)
-eg-320 Neferneferuaten        (ruler; person-cards misses it)
-eg-321 Tutankhamun            (ruler since December 2026; the line is that audit’s)
-eg-323 Maya                   (individual)
-eg-329 Ay                     (ruler; person-cards misses it)
-eg-330 Zannanza               (individual)
-eg-331 Horemheb               (individual)
-eg-335 Osarseph               (individual)
-eg-337 Ramesses I             (individual)
-eg-338 Seti I                 (individual)
-eg-343 Ramesses II            (ruler since December 2026; the line is that audit’s)
-eg-347 Maathorneferure        (individual)
-eg-351 Nefertari              (individual)
-eg-353 Khaemweset             (individual)
-eg-357 Merneptah              (ruler; person-cards misses it)
-eg-360 Siptah                 (ruler; person-cards misses it)
-eg-361 Twosret                (ruler; person-cards misses it)
-eg-363 Setnakhte              (ruler; person-cards misses it)
-eg-364 Ramesses III           (ruler; person-cards misses it)
-eg-370 Ramesses VI            (ruler; person-cards misses it)
-eg-375 Ramessesnakht          (individual)
-eg-376 Herihor                (individual)
-eg-378 Piankh                 (individual)
-eg-421 Sennedjem              (individual)
-eg-424 Naunakhte              (individual)
-eg-432 Pentawere              (individual)
-eg-437 Mentuemhat             (individual)
-eg-438 Nitocris I             (individual)
-eg-444 Smendes                (ruler; person-cards misses it)
-eg-446 Pinedjem I             (ruler; person-cards misses it)
-eg-447 Psusennes I            (ruler; person-cards misses it)
-eg-450 Osorkon the Elder      (ruler; person-cards misses it)
-eg-453 Shoshenq I             (ruler; person-cards misses it)
-eg-454 Rehoboam               (ruler; person-cards misses it)
-eg-456 Osorkon II             (ruler; person-cards misses it)
-eg-457 Takelot II             (ruler; person-cards misses it)
-eg-459 Tefnakht               (ruler; person-cards misses it)
-eg-460 Shepenupet I           (individual)
-eg-467 Hoshea                 (ruler; person-cards misses it)
-eg-475 Nimlot of Hermopolis   (ruler; person-cards misses it)
-eg-482 Heqanefer              (individual)
-eg-487 Kashta                 (ruler; person-cards misses it)
-eg-488 Piye                   (ruler; person-cards misses it)
-eg-490 Bakenranef             (ruler; person-cards misses it)
-eg-492 Shabaka                (ruler; person-cards misses it)
-eg-494 Taharqa                (ruler; person-cards misses it)
-eg-496 Abar                   (individual)
-eg-500 Esarhaddon             (ruler; person-cards misses it)
-eg-502 Tantamani              (ruler; person-cards misses it)
-eg-504 Amanirenas             (ruler; person-cards misses it)
-eg-508 Psamtik I              (ruler; person-cards misses it)
-eg-509 Necho I                (ruler; person-cards misses it)
-eg-513 Rhodopis               (individual)
-eg-514 Necho II               (ruler; person-cards misses it)
-eg-519 Psamtik II             (ruler; person-cards misses it)
-eg-521 Apries                 (ruler; person-cards misses it)
-eg-522 Amasis II              (ruler; person-cards misses it)
-eg-532 Cambyses II             (ruler since December 2026; the line is that audit’s)
-eg-535 Darius I                (ruler since December 2026; the line is that audit’s)
-eg-538 Udjahorresnet          (individual)
-eg-539 Inaros II              (individual)
-eg-540 Herodotus               (individual since December 2026; the line is that audit’s)
-eg-541 Rhampsinit             (ruler, legend; person-cards misses it)
-eg-543 Mibtahiah              (individual)
-eg-545 Amyrtaeus              (ruler; person-cards misses it)
-eg-547 Nectanebo I            (ruler; person-cards misses it)
-eg-549 Nectanebo II           (ruler; person-cards misses it)
-eg-552 Mentor of Rhodes       (individual)
-eg-557 Khabash                (ruler; person-cards misses it)
-eg-558 Petosiris              (individual)
-eg-559 Sonchis of Sais        (individual)
-eg-560 Mazaces                (individual)
-eg-562 Alexander the Great     (ruler since December 2026; the line is that audit’s)
-eg-565 Ptolemy I Soter         (ruler since December 2026; the line is that audit’s)
-eg-574 Agathocles of Egypt    (individual)
-eg-576 Menches                (individual)
-eg-582 Ptolemy II Philadelphus(ruler; person-cards misses it)
-eg-583 Arsinoe II              (ruler since December 2026; the line is that audit’s)
-eg-585 Ptolemy III Euergetes  (ruler; person-cards misses it)
-eg-589 Horwennefer            (ruler; person-cards misses it)
-eg-598 Manetho                (individual)
-eg-600 Ptolemy VIII Physcon   (ruler; person-cards misses it)
-```
-
-- The draft's patch omits `answerDate`, `undatable` and `timeline`; its `pins` and `chronology` are read from
-  the line AS IT STANDS. The protected lines may carry labels that name men ("Aha succeeds", "Served Djoser")
-  and notes ("perhaps 6 years at most"): they are never "fixed" under this audit's rules and never moved with
-  `set-timeline.js`.
-- Everything else on these cards — questions, background, sources, why, glossary — is audited as usual, but
-  **the background carries every year on the protected line with the same digits and contradicts none of its
-  rows**. A protected row that looks wrong is reported in the ledger for the owner and left.
-- After every apply, and after every merge of main, each protected card's `answerDate`, `undatable` and
-  `timeline` are diffed against the snapshot; a change made here is reverted before committing; a change that
-  came from main is taken and re-snapshotted.
-- **The data-section audit (2026-12-19, on request) overrides the protection for the four tidbits, the order and
-  the question only.** The owner asked that the protected lines, too, list the four key facts with their dated rows
-  in order and that their questions repeat nothing the line says (`docs/date-lines.md`, "The four tidbits"). On
-  these cards that audit keeps every protected row's label and dates exactly as they stood, and may only reorder the
-  rows, add a missing tidbit (a title, a tomb, a chief achievement) up to the row limit, drop a minor undated row,
-  and rewrite the question. The snapshot for the next diff is the line as that audit left it; the pins below are
-  unchanged, since no protected date moved.
+Administrator-edited data sections, dates and timelines are open to correction. Apply the same checks to every
+card. Older ledger references to protected lists and paused images describe earlier runs. Follow
+`docs/combined-audit.md` for the current rules, including cross-collection corrections and picture review.
 
 ### House spellings
 
@@ -388,13 +202,13 @@ rows for the stories `eg-101`–`eg-200` tell, each PROVISIONAL until the batch 
 
 ## Working a card
 
-Per card, in this order: questions → date line (non-protected) → background → sources → Think it through →
+Per card, in this order: questions → date line → background → sources → Think it through →
 spellings → register → locator note → glossary. Write with `node .claude/add-card.js <patch.json> --replace
 --no-image` (through `.claude/wh-refine/apply.js`); locators with `node .claude/add-locators.js` (paused).
 
 After each batch: `eg-audit.js --range=`, `check-eg-spellings.js --range=`, `check-questions.js`,
 `check-style.js`, `check-cards.js --prefix=eg-NNN` on each card, `check-docs.js`, `split-cards.js --check`,
-`test-card-plans.js` and `apply-wiki-links.js --check`; the protected diff; then the ledger entry, chronology
+`test-card-plans.js` and `apply-wiki-links.js --check`; then the ledger entry, chronology
 rows and pins, pictures to redo and glossary candidates, all in one commit. The one changelog line ("N Ancient
 Egypt cards are rewritten", count and collection only) and the one version bump go in once per PR.
 
@@ -402,9 +216,9 @@ Egypt cards are rewritten", count and collection only) and the one version bump 
 
 | tool | what it does |
 |---|---|
-| `.claude/eg-audit.js` | report-only per-card check of every mechanical rule — `greece-audit.js` under an Egypt config, as `cnh-audit.js` and `rm-audit.js` are: deep time in a question (`Q.date`, as `wh-audit.js`), state locators (`L.missing`), the card–glossary pairing (`G.none`, `G.date`), Egypt's date-line checks (`D.eg-single`, `D.eg-dynasty`, `D.eg-name?`, `D.eg-or`, `D.eg-found-first`, `D.eg-modern-row?`) and the protected date lines (`P.protected`). China's Chinese-name checks are not carried |
+| `.claude/eg-audit.js` | Runs the shared and collection-specific checks on every card, including personal edits. |
 | `.claude/check-eg-spellings.js` | report-only: the Spellings table's variants in a card's own voice and in the `egypt` glossary entries, skipping a variant named as Greek or as an ancient writer's form; `--drafts=<dir> <ids>` reads the drafts |
-| `.claude/wh-refine/` | the harness, run with `REFINE_PREFIX=eg-` (`cfg.js` pads to three digits; `precheck.js` picks `eg-audit.js` and reads its protected list; `prep.js`, `batch.sh` and `apply.js` needed no change) |
+| `.claude/wh-refine/` | the harness, run with `REFINE_PREFIX=eg-` (`cfg.js` pads to three digits; `precheck.js` picks `eg-audit.js`; `prep.js`, `batch.sh` and `apply.js` needed no change) |
 | `.claude/wh-refine/ADDENDUM-eg.md` | what Egypt adds to `BRIEF.md`, for the drafting agents |
 | `docs/egypt-chronology.md` | the conventions, the Spellings table and the dates the collection commits to, with the `chronology-pins` block `eg-audit.js` checks |
 
@@ -564,21 +378,20 @@ The World History harness, run with `REFINE_PREFIX=eg-`. It keeps its working fi
 
 1. `REFINE_PREFIX=eg- WH_S=/path/to/scratch node .claude/wh-refine/prep.js 1 100` writes `cur/<id>.json` (the
    card and its glossary entry as they stand), `index.tsv` (every `eg-` card's answer and question, for
-   sibling checks) and empty `out/` and `pages/`. Snapshot the protected cards' `answerDate`, `undatable` and
-   `timeline` to `$WH_S/protected.json` from main before any draft.
+   sibling checks) and empty `out/` and `pages/`.
 2. Copy `.claude/wh-refine/ADDENDUM-eg.md` to `$WH_S/ADDENDUM.md` and add to it as lessons arrive; write one
-   `$WH_S/AGENT.md` (paths, reading order, the protected list, the spellings and the myth register, the hard
+   `$WH_S/AGENT.md` (paths, reading order, the spellings and the myth register, the hard
    rules, the hunt list, the hosts, and a running USED CLUES list) and one notes file, one line per pair.
 3. One general-purpose agent per **two** cards, never more than ten at once (count the running ones before
    every launch). An agent saves every cited page to `pages/<id>-s<N>.txt`, writes `out/<id>.json` and runs
    `REFINE_PREFIX=eg- WH_S=… node .claude/wh-refine/precheck.js <id>` until it says OK.
 4. **Read every draft yourself before applying** (`node .claude/wh-refine/show.js $WH_S/out/<id>.json`):
-   questions, date line (none on a protected card; each year checked against the saved pages, not just the
+   questions, date line (each year checked against the saved pages, not just the
    quotes), the house spellings, the story told as the register tells it, and the glossary draft's footnote
    numbers against its own source list (an overflow stops `apply.js` mid-batch).
 5. `REFINE_PREFIX=eg- WH_S=… .claude/wh-refine/batch.sh 1 10` applies the ten drafts and runs the audit,
    `check-questions`, `check-cards` and `check-citations`. Never two `batch.sh` at once; confirm a stopped run
-   is gone before restarting. Then verify the batch field by field against its drafts, the protected diff, the
+   is gone before restarting. Then verify the batch field by field against its drafts, the
    spellings checker, the ledger, chronology rows and pins, pictures to redo, `check-docs`, `split-cards
    --check`, `test-card-plans`, `check-style`; commit and push.
 

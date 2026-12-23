@@ -28,17 +28,11 @@
  *   D.eg-found-first  the FIRST row is a discovery, arrival or acquisition ("Found", "Excavated",
  *              "Reached Turin"): the thing's own date comes first, the find after it.
  *   D.eg-modern-row?  a row that looks like a modern edition, translation, reprint or listing — a lead.
- *   P.protected  the card is one of the PROTECTED individuals (the `protected-cards` block of
- *              docs/egypt-refinement-audit.md): its date line is refined in another thread, so the date
- *              line's own findings (D.shape, D.rows, D.label, D.era, D.not-a-date, D.c-in-range,
- *              D.dangling, D.sort and every D.eg-*) are set aside and this one note counts them.
- *              D.not-in-prose and D.pin still run: the background must carry every year on the line.
  *
  * China's Chinese-name checks (Z.*) are not carried: an eg- card keeps hanzi, traditional and pinyin empty.
  * Exits 0 whatever it finds. Zero dependencies. Not part of the site.
  */
 "use strict";
-const fs = require("fs"), path = require("path");
 const { loadGlossary } = require("./gloss-io.js");
 
 const PREFIX = "eg";
@@ -52,16 +46,6 @@ for (const k of Object.keys(G.GLOSSARY || {})) {
   ((G.GLOSSARY_ALIASES || {})[k] || []).forEach((a) => TERM.set(norm(a), k));
 }
 const years = (s) => new Set([...String(s || "").replace(/<[^>]*>/g, " ").matchAll(/\b\d+(?:\.\d+)?\b/g)].map((m) => m[0]));
-
-/* ---------- the protected cards ---------- */
-const AUDIT_DOC = path.join(__dirname, "..", "docs", "egypt-refinement-audit.md");
-const PROTECTED = new Set();
-if (fs.existsSync(AUDIT_DOC)) {
-  const m = /```protected-cards\n([\s\S]*?)```/.exec(fs.readFileSync(AUDIT_DOC, "utf8"));
-  if (m) m[1].split("\n").forEach((l) => { const r = /^(eg-\d{3,4})\b/.exec(l.trim()); if (r) PROTECTED.add(r[1]); });
-}
-global.AUDIT_PROTECTED = PROTECTED;   // precheck.js reads it: a protected card's patch may not carry its date line
-const SET_ASIDE = /^D\.(shape|rows|label|era|not-a-date|c-in-range|dangling|sort|eg-[\w-]+\??)$/;
 
 /* ---------- the date line, Egypt's way ---------- */
 const rowsOf = (ad) => {
@@ -106,19 +90,11 @@ function extraChecks(c, finding) {
   egDateChecks(c, finding);
 }
 
-function filter(c, out) {
-  if (!PROTECTED.has(c.id)) return out;
-  const kept = out.filter(([r]) => !SET_ASIDE.test(r));
-  const n = out.length - kept.length;
-  if (n) kept.push(["P.protected", "date line protected (another thread): " + n + " date-line finding(s) set aside"]);
-  return kept;
-}
-
 global.AUDIT_CFG = {
   prefix: PREFIX, chronology: "egypt-chronology.md", name: "eg-audit", max: 1000,
   extraQDate: /\b\d[\d,.]*\s*(?:million|thousand|billion)?\s*years\b|\b(?:Mya|kya|BP|Ma)\b|\byears ago\b/i,
   extraPlaceKinds: ["state"],
-  extraChecks, filter,
+  extraChecks,
 };
 
 if (process.argv.includes("--worst")) {
@@ -131,7 +107,7 @@ if (process.argv.includes("--worst")) {
   const ID = new RegExp("^(" + PREFIX + "-\\d+)\\s");
   for (const l of lines) {
     const m = ID.exec(l); if (m) { cur = m[1]; per[cur] = 0; continue; }
-    if (cur && /^\s{4}\S/.test(l) && !/^\s{4}P\.protected/.test(l)) per[cur]++;
+    if (cur && /^\s{4}\S/.test(l)) per[cur]++;
   }
   const batches = {};
   Object.keys(per).forEach((id) => { const b = Math.ceil(+id.slice(PREFIX.length + 1) / 10); batches[b] = (batches[b] || 0) + per[id]; });

@@ -69,6 +69,15 @@ for (const c of cards) {
   if (c.undatable) { skipped.push([c.id, "marked undatable"]); continue; }
   if (R.some(([k]) => /^Traditional/.test(k))) { skipped.push([c.id, "a traditional date"]); continue; }
   let row = null; for (const k of REIGN_KEYS) { row = R.find(([rk]) => rk === k); if (row) break; }
+  // An accession used in place of a tenure that ran to death still
+  // represents the entire period on the timeline.
+  const accession = R.find(([k]) => k === "Accession");
+  const death = R.find(([k]) => /^(Death|Died|Killed)$/.test(k));
+  if (death && (accession || row?.[1].startsWith("from "))) {
+    const start = accession || row;
+    const date = v => v.replace(/^from /, "").replace(/ (?:\(age .*)$/, "").trim();
+    row = [start[0], date(start[1]) + " – " + date(death[1])];
+  }
   if (!row) { skipped.push([c.id, "no reign row (" + R.map(([k]) => k).join(", ") + ")"]); continue; }
   const s = span(row[1]);
   if (!s.from) { skipped.push([c.id, row[0] + ": " + s.why]); continue; }

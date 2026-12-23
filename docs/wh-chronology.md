@@ -219,7 +219,7 @@ Filled batch by batch, from the source each row names.
 | Linear Pottery culture / fades | c. 5500 – 5000 BCE / c. 5000 – 4900 BCE | Gelabert et al. (`wh-137`) |
 | Stonehenge: ditch / sarsens / last pits | c. 3000 / c. 2500 / c. 1800 – 1500 BCE | English Heritage (`wh-139`) |
 | Ötzi died | c. 3350 – 3120 BCE; found 1991 | Wang et al. 2023 (`wh-140`) |
-| Egypt: dynastic era / Old Kingdom / New Kingdom | c. 3100 – 30 BCE / c. 2686 – 2181 BCE (some end it 2160 or 2125) / c. 1550 – 1069 BCE | Australian Museum; Egyptian Ministry of Tourism and Antiquities (`wh-201`, `wh-210`) |
+| Egypt: dynastic era / Old Kingdom / New Kingdom | c. 3000 – 30 BCE / c. 2686 – 2160 BCE (some end it 2181 or 2125) / c. 1550 – 1069 BCE | Bibliotheca Alexandrina after Shaw, Australian Museum, Egyptian Ministry of Tourism and Antiquities (`wh-201`, `wh-210`) |
 | Near Eastern crops in Egypt | from c. 5000 BCE (5th millennium; none in the 6th) | Linseele et al. (`wh-202`) |
 | Naqada culture / Naqada I / Naqada II | c. 4000 – 3100 / c. 4000 – 3500 / c. 3500 – 3200 BCE (eg- cards give a radiocarbon c. 3800 – 3085) | Egyptian Ministry (`wh-203`) |
 | Narmer Palette dedicated / found | c. 3150 – 3000 BCE (two scholars' figures) / 1898 | Anđelković; O'Connor (`wh-204`) |
@@ -232,11 +232,11 @@ Filled batch by batch, from the source each row names.
 | Great Sphinx carved / Dream Stela | c. 2613 – 2494 BCE (Fourth Dynasty; usually given to Khafre, c. 2558 – 2532) / c. 1400 – 1390 BCE | Egyptian Ministry (`wh-213`) |
 | earliest embalming balms (Mostagedda) | c. 4500 – 3350 BCE | Jones et al. (`wh-214`) |
 | Book of the Dead: first spells / main use | c. 1773 – 1650 BCE (13th Dynasty) / c. 1580 – 30 BCE | Scalf (`wh-215`) |
-| First Intermediate Period | c. 2181 – 2055 BCE; also c. 2160 – 2050 and 2250 – 2045 | Egyptian Ministry; Moreno García; Weiss (`wh-217`) |
-| Middle Kingdom / 12th Dynasty | c. 2055 – 1650 / c. 1985 – 1795 BCE (`eg-175`: c. 1981 – 1800); radiocarbon start c. 2070 – 2037 | Egyptian Ministry; Erdil et al. 2025 (`wh-218`) |
-| Hyksos rule (15th Dynasty) | c. 1638 – 1530 BCE | Stantis et al. (`wh-219`) |
+| First Intermediate Period | c. 2160 – 2055 BCE (the ministry starts it c. 2181) | Bibliotheca Alexandrina after Shaw, Egyptian Ministry (`wh-217`) |
+| Middle Kingdom / 12th Dynasty | c. 2055 – 1650 / c. 1985 – 1773 BCE (as `eg-175`), radiocarbon start c. 2070 – 2037 | Bibliotheca Alexandrina after Shaw, Erdil et al. 2025 (`wh-218`) |
+| Hyksos rule (15th Dynasty) | c. 1650 – 1550 BCE (also dated c. 1638 – 1530 BCE) | Bibliotheca Alexandrina after Shaw, Stantis et al. (`wh-219`) |
 | New Kingdom / 18th / 19th / 20th Dynasty | c. 1550 – 1069 / 1550 – 1295 / 1295 – 1186 / 1186 – 1069 BCE; Ahmose's accession estimated 1580 – 1524 | Egyptian Ministry; Bruins and van der Plicht (`wh-220`) |
-| Hatshepsut: ruled / as crowned king | c. 1479 – 1458 / c. 1473 – 1458 BCE | Saleem and Hawass; Egyptian Ministry (`wh-221`) |
+| Hatshepsut: regency and reign / as crowned king | c. 1479 – 1458 / c. 1473 – 1458 BCE | Saleem and Hawass; Egyptian Ministry (`wh-221`) |
 | Thutmose III: reign / alone | c. 1479 – 1425 BCE (others 1504 – or 1468 – 1415) / from c. 1458 BCE | Saleem and Hawass; Manning; Bruins and van der Plicht (`wh-222`) |
 | Akhenaten's reign | c. 1352 – 1336 BCE (another dating c. 1340 – 1323); Akhetaten chosen in year 5 | Digital Karnak; Amarna Project (`wh-223`) |
 | Tutankhamun's reign / tomb found | c. 1336 – 1327 BCE (others c. 1328 – 1319) / 1922 | Egyptian Ministry; Getty Conservation Institute (`wh-224`) |
@@ -257,7 +257,7 @@ Filled batch by batch, from the source each row names.
 | Vedic period | c. 1500 – 500 BCE (every date an estimate from the texts); oldest Upanishads c. 700 – 500 BCE | Macdonell; Black (`wh-240`) |
 | Rigveda composed | c. 1500 – 1000 BCE; one view allows c. 1900 – 1200 BCE (Macdonell in 1900 put the hymns at 1300 – 1000 BCE) | Aufderheide 2020; Witzel 1997 (`wh-241`) |
 | Old Indo-Aryan / Panini's grammar | c. 1750 – 250 BCE / c. 400 BCE | Kolipakam et al.; Deshpande (`wh-242`) |
-| Erlitou culture / the site at its height / found | c. 1800 – 1530 BCE (older accounts c. 1900 – 1500) / c. 1750 – 1530 BCE / 1959 | Xie et al. 2020 (`wh-243`) |
+| Erlitou culture / the site at its height / found | c. 1800 – 1530 BCE (main occupation c. 1750 – 1530, as in `cnh-062`) / c. 1750 – 1530 BCE / 1959 | Xie et al. 2020 (`wh-243`) |
 | Xia dynasty, three reckonings | 2205 – 1767 BCE (later imperial annals) / from 1989 BCE (Bamboo Annals) / c. 2070 – 1600 BCE (chronology project) | Chavannes; Chen (`wh-244`) |
 | Shang dynasty / at Anyang | c. 1600 – 1046 BCE (chronology project) / c. 1250 – 1046 BCE | Tang et al.; Zhang et al. (`wh-245`) |
 | oracle bone script / found | c. 1250 – 1046 BCE / 1899; eclipses and radiocarbon date Wu Ding c. 1250 – 1192 / c. 1254 – 1197 BCE (the eclipse years are disputed) | Liu et al. 2021 (`wh-246`) |
@@ -291,7 +291,7 @@ Filled batch by batch, from the source each row names.
 | Nebra sky disc made / buried / found | c. 1800 – 1700 / c. 1600 BCE / 1999 (an Iron Age date proposed in 2020, rebutted) | Dieck et al. (`wh-275`) |
 | Nordic Bronze Age / Period I | c. 1700 – 500 / c. 1700 – 1500 BCE; Trundholm sun chariot c. 1400 BCE | Díaz-Guardamino et al.; Frei et al. (`wh-276`) |
 | Oxus civilisation: Gonur North / final phase | c. 2200 – 1950 / c. 1800 – 1500 BCE | Berger et al.; Guarino-Vignon et al. (`wh-277`) |
-| Sea Peoples under Merneptah / battles claimed by Ramesses III | c. 1208 BCE (his 5th year on the usual count; reign c. 1213 – 1203) / c. 1188 – 1176 BCE (datings differ) | Kaniewski et al. (`wh-278`) |
+| Sea Peoples under Merneptah / battles claimed by Ramesses III | c. 1208 BCE (his 5th year on the usual count; reign c. 1213 – 1203) / 1177 BCE or 1188 BCE on a revised chronology | Knapp and Manning 2016, p. 117, Kaniewski et al. (`wh-278`) |
 | Late Bronze Age collapse / Hittite drought | c. 1250 – 1150 BCE / c. 1198 – 1196 BCE | Knapp and Manning; Manning et al. (`wh-279`) |
 | iron: oldest tested, meteoritic beads from Gerzeh, Egypt / smelted in Anatolia / main metal in the southern Levant | c. 3400 – 3100 BCE / a little after 2000 BCE (iron in use by 2100) / c. 1000 – 800 BCE | Erb-Satullo 2019; Mokrišová and Verčík; Yahalom-Mack and Eliyahu-Behar (`wh-280`) |
 | Iron Age by region: southern Levant / early Aegean / England and Wales / southern Africa (Early Iron Age) | c. 1200 – 586 BCE (Jerusalem burnt 587 or 586) / c. 1050 – 700 BCE / c. 800 BCE – 50 CE / c. 200 – 900 CE; Denmark from the 7th century BCE (Rose and Meadows 2024) | Regev et al.; Mokrišová and Verčík; Cassidy et al.; Mathoho et al. (`wh-281`) |
@@ -337,7 +337,7 @@ Filled batch by batch, from the source each row names.
 | Delian League: founded / treasury to Athens / broke up | 478/477 BCE / 454 BCE (from the tribute lists) / 404 BCE | Lendering; Attic Inscriptions Online (`wh-323`) |
 | Pericles: born / funeral speech / died | c. 495 BCE (another estimate 494) / 431 / 429 BCE | Lendering; Cromey (`wh-324`) |
 | Parthenon: built / blown up | 447 – 432 BCE / 1687 CE | Acropolis Restoration Service; St Clair (`wh-325`) |
-| Thespis (Parian Marble) / stone theatres | c. 534 BCE (`gr-590`: c. 560) / c. 350 – 300 BCE | the Suda; Poli Palladini; Xanthaki-Karamanou (`wh-326`) |
+| Thespis (Parian Marble) / stone theatres | 540 – 520 BCE, year lost (534 an estimate, as on `gr-590`) / c. 350 – 300 BCE | the Suda; Poli Palladini; Xanthaki-Karamanou (`wh-326`) |
 | Socrates: born / tried and died | c. 469 BCE (`gr-627`: c. 470) / 399 BCE | Nails and Monoson; Ambury (`wh-327`) |
 | Plato: born / Academy / died | c. 428 BCE (424/423 on one biography) / after 387 BCE / 348/347 BCE | Brickhouse and Smith; Kraut (`wh-328`) |
 | Aristotle: born / Lyceum / died | 384 / 335 / 322 BCE | Shields (`wh-329`) |
@@ -400,14 +400,14 @@ Filled batch by batch, from the source each row names.
 | Hindu–Arabic numerals: full system / Gwalior zero / Liber Abaci | c. 550 CE / 876 CE / 1202 | Plofker et al.; Casselman; Smith and Karpinski (`wh-394`) |
 | Classical Sanskrit court poetry (older histories) / Kalidasa / named in an inscription / *Shakuntala* in English | c. 200 BCE – 1100 CE / probably early 5th century CE / 634 CE / 1789 | Macdonell; Ollett 2017; Ryder (`wh-395`) |
 | Eastern Zhou / its halves divided / remnant annexed | 770 – 256 BCE / 481, 475, 453 or 403 BCE / 249 BCE | Wu et al.; Chavannes; Miller et al.; Pines; Hirth (`wh-396`) |
-| Spring and Autumn period / the Annals | c. 770 – 475 BCE (`cnh-142`: c. 476) / 722 – 481 BCE | Asia for Educators; Chavannes (`wh-397`) |
+| Spring and Autumn period / the Annals | c. 770 – 476 BCE (also dated to 475, as discussed on `wh-397`) / 722 – 481 BCE | Asia for Educators; Chavannes (`wh-397`) |
 | Warring States period / other starts | c. 475 – 221 BCE / 453 or 403 BCE (`cnh-163`: 480, 403 or 376) | Asia for Educators; Pines (`wh-398`) |
 | Confucius: born / died | 551 (Sima Qian) or 552 BCE (the commentaries) / 479 BCE | Kononchuk; Sima Qian (`wh-399`) |
 | Taoism: Guodian slips / *daojia* coined (Sima Tan died) / Celestial Masters (traditional) | c. 300 BCE / 110 BCE / 142 CE (`wh-401` is `undatable`) | Chan; Littlejohn; Pregadio (`wh-401`) |
 | Legalism: Shang Yang in office / Han Fei died / Sima Tan died | 359 – 338 BCE (`cnh-169`: from 356) / 233 BCE / 110 BCE (`wh-402` is `undatable`) | Pines; Duyvendak (`wh-402`) |
 | The Art of War: made / Yinqueshan tombs / slips found / first French version | c. 475 – 221 BCE / c. 140 – 118 BCE / 1972 / 1772 | Mair; Theobald (`wh-403`) |
 | Qin Shi Huang: born / King of Qin / First Emperor / died | 259 / 247 / 221 / 210 BCE | Sima Qian (Chavannes) (`wh-404`) |
-| Qin dynasty / lordship (tradition) / revolts began | 221 – 207 BCE (206 also counted; `cnh-191`: 206) / 770 BCE / 209 BCE | Pines; Chavannes; Bevan et al. (`wh-405`) |
+| Qin dynasty / lordship (tradition) / revolts began | 221 – 206 BCE (surrender late in 207 by the Western calendar, as `cnh-191`) / 770 BCE / 209 BCE | Pines; Chavannes; Bevan et al. (`wh-405`) |
 | Terracotta Army / mausoleum begun / found | c. 221 – 206 BCE (the emperor died in 210) / 247 or 246 BCE / 1974 | Sun 2009; Quinn et al.; Ma et al.; Yang 2025 (`wh-406`) |
 | Great Wall: early walls (a Qi stretch of before 771 BCE was announced in 2025, not yet fully published) / Qin river wall / Ming building / 2012 survey | c. 475 – 221 BCE / 214 BCE / 1465 – 1620 CE / 21,196 km | Li et al.; Chavannes; Yang et al.; Xinhua (`wh-407`) |
 | Han dynasty: Western / Xin / Eastern / Emperor Wu | 206 BCE – 9 CE / 9 – 23 CE / 25 – 220 CE / 141 – 87 BCE (140 or 86 also given) | Asia for Educators; van Ess; Alfani et al. (`wh-408`) |
@@ -1113,7 +1113,7 @@ wh-197: 2900; 1700
 wh-198: 1770; 1155; 1150
 wh-199: 2600; 2500; 1500; 1100; 539
 wh-200: 1550; 1350
-wh-201: 3100; 30; 2686; 2181; 1550; 1069
+wh-201: 3000; 30; 2686; 2160; 1550; 1069
 wh-202: 5000
 wh-203: 4000; 3100
 wh-204: 3150; 3000; 1898
@@ -1122,17 +1122,17 @@ wh-206: 3320; 394; 1822
 wh-207: 196; 1799; 1802
 wh-208: 2900; 2600
 wh-209: 3100; 30
-wh-210: 2686; 2181
+wh-210: 2686; 2160
 wh-211: 2686; 2667
 wh-212: 2589; 2566
 wh-213: 2613; 2494; 2558; 2532
 wh-214: 4500; 3350; 2500; 641
 wh-215: 1773; 1650; 1580; 30
-wh-217: 2181; 2055
-wh-218: 2055; 1650; 1985; 1795
-wh-219: 1638; 1530
+wh-217: 2160; 2055
+wh-218: 2055; 1650; 1985; 1773
+wh-219: 1650; 1550
 wh-220: 1550; 1069
-wh-221: 1479; 1458; 1473
+wh-221: 1479; 1473; 1458
 wh-222: 1479; 1425; 1458
 wh-223: 1352; 1336
 wh-224: 1336; 1327; 1922
@@ -1153,7 +1153,7 @@ wh-239: 2100; 1700; 2000; 1500
 wh-240: 1500; 500; 1200
 wh-241: 1500; 1000
 wh-242: 1750; 250; 400
-wh-243: 1800; 1530; 1959
+wh-243: 1750; 1530; 1959
 wh-244: 2205; 1767; 2070; 1600
 wh-245: 1600; 1046; 1250
 wh-246: 1250; 1046; 1899
@@ -1188,7 +1188,7 @@ wh-274: 2200; 1550; 1942
 wh-275: 1800; 1700; 1600; 1999
 wh-276: 1700; 500; 1100
 wh-277: 2200; 1950; 1800; 1500
-wh-278: 1208; 1188; 1176
+wh-278: 1208; 1177; 1188
 wh-279: 1250; 1150; 1198; 1196
 wh-280: 3400; 3100; 1000; 800
 wh-281: 1200; 586; 1050; 700; 800; 50
@@ -1236,7 +1236,7 @@ wh-322: 480
 wh-323: 477; 454; 404
 wh-324: 495; 431; 429
 wh-325: 447; 432; 1687
-wh-326: 534; 350; 300
+wh-326: 540; 520; 350; 300
 wh-327: 469; 399
 wh-328: 428; 387; 347
 wh-329: 384; 343; 335; 322
@@ -1305,7 +1305,7 @@ wh-393: 319; 320; 550; 380; 415
 wh-394: 550; 876; 1202
 wh-395: 200; 1100; 1789
 wh-396: 770; 256; 249
-wh-397: 770; 475; 722; 481
+wh-397: 770; 476; 722; 481
 wh-398: 475; 221; 260
 wh-399: 552; 551; 479
 wh-400: 551; 479; 136
@@ -1313,7 +1313,7 @@ wh-401: 300; 142
 wh-402: 359; 338; 233
 wh-403: 475; 221; 140; 118
 wh-404: 259; 247; 221; 210
-wh-405: 221; 207; 210; 209
+wh-405: 221; 206; 207; 210; 209
 wh-406: 221; 206; 1974
 wh-407: 475; 221; 214; 1465; 1620
 wh-408: 206; 9; 23; 25; 220

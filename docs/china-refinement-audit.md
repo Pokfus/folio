@@ -32,9 +32,8 @@ at the foot of this file, batch by batch.
 - **Think it through**: exactly 3 FAQs, written apart from the background (4-gram overlap aims under 25%, a
   fault at 50%), each answer 12–60 words with explicit numbered markers into the card's own list.
 - **Date line**: ≤ 4 rows, labels ≤ 16 characters naming no place and no man, era on every year under 1000,
-  `c.` in front of a range, only dates (no counts), start and end as completely as the sources allow; agrees
-  with `docs/china-chronology.md` and its pins. **Except on a PROTECTED card** (below), whose line is left as
-  it stands.
+  `c.` in front of a range, four key facts, start and end as completely as the sources allow; agrees
+  with `docs/china-chronology.md` and its pins.
 - **Picture**: depicts the whole term; PD, CC0, CC BY or CC BY-SA; a credit naming author and licence; a
   description that names no source, licence or file; on no other card.
 - **Locator**: through `add-locators.js`, never typed; a site with somewhere to stand gets one — the site, not
@@ -55,7 +54,7 @@ Hunt these first.
    (Erlitou, Taosi, Shimao, Liangzhu) is stated separately and never used to "prove" the Xia.
 2. **A transmitted text is evidence of when it was written.** Never cite the *Shiji* as a record of the Shang
    court, or the *Shangshu*'s chapters as Western Zhou documents without saying which are held genuine.
-3. **A legendary or reconstructed date is labelled** (on NON-protected cards). The sage kings' and the Xia's
+3. **A legendary or reconstructed date is labelled**. The sage kings' and the Xia's
    years are traditional (2070 BCE is the Xia–Shang–Zhou Chronology Project's, and contested); Shang reign
    dates before Wu Ding are not fixed. The label says `Traditional`, the prose says whose reckoning. Never
    "after 2070 BCE" or a converted regnal year a source does not print.
@@ -82,126 +81,11 @@ non-English language**, each chipped (`[in French]`, `[in Chinese]`); a classica
 original counts toward Chinese (Legge's or another English translation does not). Where the cap bites, prefer
 an English review of the same work, and say in the ledger where a card had to choose.
 
-### Protected date lines
+### Personal edits
 
-**The date lines of the cards about ONE human being, historical or legendary, are refined in another thread
-and are left alone here.** The list is `node .claude/person-cards.js --list` (`individual` and `legendary`)
-plus every card tagged `ruler` or `person` it does not catch, confirmed against main on 2026-11-08 for the first
-hundred, on 2026-11-12 for the second, on 2026-11-12 for the third and on 2026-11-13 for the fourth, on 2026-11-13 for the fifth and on 2026-11-14 for the sixth, on 2026-11-19 for the seventh, on 2026-11-19 for the eighth, on 2026-11-19 for the ninth and on 2026-11-20 for the tenth (the snapshot of each line is the run's `protected.json`). `cnh-179` (Su Qin
-and Zhang Yi), `cnh-184` (the Four Lords) and `cnh-675` (the Gang of Four) are tagged `person` but name groups: they are audited as ordinary cards. `cnh-audit.js` reads the block below: on these cards it
-sets the date line's own findings aside (one `P.protected` note counts them) but still checks that the
-background carries every year on the line (`D.not-in-prose`) and the pins; `precheck.js` fails a draft whose
-patch carries `answerDate`, `undatable` or `timeline` for one of them.
-
-*(Dec 2026: the protection is void for `cnh-201`–`300`, `cnh-301`–`400`, `cnh-401`–`500` and `cnh-501`–`600`, whose rows were taken out of the block: the full audits rewrite every data section, `docs/full-audits/cnh-201-300.md`, `docs/full-audits/cnh-301-400.md`, `docs/full-audits/cnh-401-500.md` and `docs/full-audits/cnh-501-600.md`.)*
-
-```protected-cards
-cnh-007 Yellow Emperor        (ruler; the line is empty)
-cnh-008 Chiyou                (legendary)
-cnh-010 Yao                   (ruler)
-cnh-011 Shun                  (ruler)
-cnh-012 Yu the Great          (ruler)
-cnh-014 Houyi                 (legendary)
-cnh-016 Kuafu                 (legendary)
-cnh-039 Guandi                (legendary: Guan Yu deified)
-cnh-055 Shaokang              (ruler)
-cnh-057 Qi of Xia             (ruler)
-cnh-058 Jie of Xia            (ruler)
-cnh-068 Tang of Shang         (ruler)
-cnh-073 Wu Ding               (ruler)
-cnh-074 Fu Hao                (individual; carries the person template)
-cnh-102 Di Xin                 (ruler; the person template)
-cnh-113 King Wen              (ruler; the person template)
-cnh-114 King Wu               (ruler; the person template)
-cnh-115 Duke of Zhou          (individual; regent)
-cnh-132 King Mu               (ruler; the person template)
-cnh-133 King Li               (ruler; the person template)
-cnh-135 King Xuan             (ruler; the person template)
-cnh-136 King You              (ruler; the person template)
-cnh-137 Baosi                 (legendary)
-cnh-147 Duke Huan of Qi       (ruler; the person template)
-cnh-148 Guan Zhong            (individual; the person template)
-cnh-149 Duke Wen of Jin       (ruler; the person template)
-cnh-151 King Zhuang of Chu    (ruler; the person template)
-cnh-159 Goujian               (ruler)
-cnh-166 Li Kui                (individual; the person template)
-cnh-167 Marquis Wen of Wei    (ruler)
-cnh-168 Shang Yang            (individual; the person template)
-cnh-174 King Wuling of Zhao   (ruler; the person template)
-cnh-182 Bai Qi                (individual; the person template)
-cnh-186 Qu Yuan               (individual; the person template)
-cnh-189 Jing Ke               (individual; the person template)
-cnh-192 Qin Shi Huang         (ruler; the person template)
-cnh-195 Li Si                 (individual; the person template)
-cnh-605 Cai Yuanpei           (individual; the person template)
-cnh-608 Mao Zedong            (individual; the person template)
-cnh-615 Zhou Enlai            (individual; the person template)
-cnh-616 Zhu De                (individual; the person template)
-cnh-648 Joseph Stilwell       (individual; the person template)
-cnh-674 Lin Biao              (individual; the person template)
-cnh-677 Hua Guofeng           (individual; the person template)
-cnh-678 Deng Xiaoping         (individual; the person template)
-cnh-733 Empress Dowager Feng  (individual; the person template)
-cnh-781 Altan Khan            (ruler)
-cnh-805 Pan Jixun              (individual; the person template)
-cnh-824 Huang Daopo            (individual; the person template)
-cnh-828 Confucius              (individual; the person template)
-cnh-834 Mencius                (individual; the person template)
-cnh-835 Xunzi                  (individual; the person template)
-cnh-836 Gaozi                  (individual; the person template)
-cnh-837 Laozi                  (individual; the person template)
-cnh-842 Zhuangzi               (individual; the person template)
-cnh-843 Mozi                   (individual; the person template)
-cnh-846 Han Feizi              (individual; the person template)
-cnh-850 Zou Yan                (individual; the person template)
-cnh-855 Liu Xin                (individual; the person template)
-cnh-856 Wang Bi                (individual; the person template)
-cnh-857 Li Ao                  (individual; the person template)
-cnh-858 Zhang Zai              (individual; the person template)
-cnh-860 Cheng Yi               (individual; the person template)
-cnh-861 Wang Fuzhi             (individual; the person template)
-cnh-862 Lu Jiuyuan             (individual; the person template)
-cnh-864 Yan Ruoqu              (individual; the person template)
-cnh-865 Huang Zongxi           (individual; the person template)
-cnh-877 Zhang Daoling          (individual; the person template)
-cnh-881 Wang Zhe               (individual; the person template)
-cnh-883 An Shigao              (individual; the person template)
-cnh-884 Dharmaraksa            (individual; the person template)
-cnh-885 Kumarajiva             (individual; the person template)
-cnh-886 Daoxuan                (individual; the person template)
-cnh-887 Zhiyi                  (individual; the person template)
-cnh-888 Fazang                 (individual; the person template)
-cnh-889 Huiyuan                (individual; the person template)
-cnh-891 Baizhang Huaihai       (individual; the person template)
-cnh-895 Emperor Taiwu of Northern Wei (ruler; the person template)
-cnh-921 Sima Xiangru            (individual; the person template)
-cnh-923 Ma Zhiyuan              (individual; the person template)
-cnh-937 Wang Yuanlu             (individual; the person template)
-cnh-941 Hu Feng                 (individual; the person template)
-cnh-942 Arthur Waley            (individual; the person template)
-cnh-946 Wu Daozi                (individual; the person template)
-cnh-948 Huang Quan              (individual; the person template)
-cnh-958 François Xavier d'Entrecolles (individual; the person template)
-cnh-971 Mei Lanfang             (individual; the person template)
-cnh-977 Hua Sui                 (individual; the person template)
-cnh-988 Zhu Shijie              (individual; the person template)
-cnh-989 Ma Jun                  (individual)
-cnh-991 Ximen Bao               (individual)
-cnh-993 Du Shi                  (individual; the person template)
-cnh-1000 Tu Youyou              (individual; the person template)
-```
-
-- The draft's patch omits `answerDate`, `undatable` and `timeline`; its `pins` and `chronology` are read from
-  the line AS IT STANDS. The protected lines deliberately carry counts, ages and notes ("Reigned: 70 years…",
-  "First of: 31 Shang kings", "(age N)"): they are never "fixed" under the dates-only rule and never moved with
-  `set-timeline.js`.
-- Everything else on these cards — questions, background, sources, why, glossary, the Chinese name — is
-  audited as usual, but **the background carries every year on the protected line with the same digits and
-  contradicts none of its rows**. A protected row that looks wrong is reported in the ledger for the owner and
-  left.
-- After every apply, and after every merge of main, each protected card's `answerDate`, `undatable` and
-  `timeline` are diffed against the snapshot; a change made here is reverted before committing; a change that
-  came from main is taken and re-snapshotted.
+Administrator-edited data sections, dates and timelines are open to correction. Apply the same checks to every
+card. Older ledger references to protected lists and paused images describe earlier runs. Follow
+`docs/combined-audit.md` for the current rules, including cross-collection corrections and picture review.
 
 ### The Chinese name (the answer bubble)
 
@@ -428,13 +312,13 @@ confirmed or corrected, with its source, by the batch that drafts the row's own 
 
 ## Working a card
 
-Per card, in this order: questions → date line (non-protected) → background → sources → Think it through →
+Per card, in this order: questions → date line → background → sources → Think it through →
 Chinese name → spellings → locator → glossary. Write with `node .claude/add-card.js <patch.json> --replace
 --no-image` (through `.claude/wh-refine/apply.js`); locators with `node .claude/add-locators.js`.
 
 After each batch: `cnh-audit.js --range=`, `check-cnh-spellings.js --range=`, `check-questions.js`,
 `check-style.js`, `check-cards.js --prefix=cnh-NNN` on each card, `check-docs.js`, `split-cards.js --check`,
-`test-card-plans.js` and `apply-wiki-links.js --check`; the protected diff; then the ledger entry, chronology
+`test-card-plans.js` and `apply-wiki-links.js --check`; then the ledger entry, chronology
 rows and pins, pictures to redo, glossary candidates and the one changelog line ("N China cards are
 rewritten", count and collection only; one version bump per PR), all in one commit.
 
@@ -442,10 +326,8 @@ rewritten", count and collection only; one version bump per PR), all in one comm
 
 | tool | what it does |
 |---|---|
-| `.claude/cnh-audit.js` | report-only per-card check of every mechanical rule — `greece-audit.js` under a China config, as `rm-audit.js` is: state locators (`L.missing`), the card–glossary pairing (`G.none`, `G.date`), the Chinese name (`Z.none`, `Z.pinyin`, `Z.trad`, `Z.reading?`) and the protected date lines (`P.protected`). Rome's AUC rule is not carried |
+| `.claude/cnh-audit.js` | Runs the shared and collection-specific checks on every card, including personal edits. |
 | `.claude/check-cnh-spellings.js` | report-only: the Spellings table's variants in a card's own voice and in the `china` glossary entries; `--drafts=<dir> <ids>` reads the drafts |
-| `greece-audit.js` `filter` | a config hook that lets a collection set findings aside (China's protected lines); Greece, World History and Rome run byte-identical |
-| `.claude/wh-refine/precheck.js` | reads `global.AUDIT_PROTECTED` from the audit and fails a protected card's patch that carries `answerDate`, `undatable` or `timeline`; `P.protected` and `Z.reading?` are notes, not failures |
 | `.claude/wh-refine/` | the harness, run with `REFINE_PREFIX=cnh-` (cfg.js pads to three digits; precheck picks `cnh-audit.js`; `related.js` already knew `cnh-`) |
 | `.claude/wh-refine/ADDENDUM-cnh.md` | what China adds to `BRIEF.md`, for the drafting agents |
 | `docs/china-chronology.md` | the conventions, the Spellings table and the dates the collection commits to, with the `chronology-pins` block `cnh-audit.js` checks |
@@ -605,10 +487,9 @@ The World History harness, run with `REFINE_PREFIX=cnh-`. It keeps its working f
 
 1. `REFINE_PREFIX=cnh- WH_S=/path/to/scratch node .claude/wh-refine/prep.js 1 100` writes `cur/<id>.json` (the
    card and its glossary entry as they stand), `index.tsv` (every `cnh-` card's answer and question, for
-   sibling checks) and empty `out/` and `pages/`. Snapshot the protected cards' `answerDate`, `undatable` and
-   `timeline` to `$WH_S/protected.json` from main before any draft.
+   sibling checks) and empty `out/` and `pages/`.
 2. Copy `.claude/wh-refine/ADDENDUM-cnh.md` to `$WH_S/ADDENDUM.md` and add to it as lessons arrive; write one
-   `$WH_S/AGENT.md` (paths, reading order, the protected list, the Chinese-name rule, the spellings and the
+   `$WH_S/AGENT.md` (paths, reading order, the Chinese-name rule, the spellings and the
    myth register, the hard rules, the hunt list, the hosts, and a running USED CLUES list) and one notes file,
    one line per pair.
 3. One general-purpose agent per **two** cards, never more than ten at once (count the running ones before
@@ -616,11 +497,11 @@ The World History harness, run with `REFINE_PREFIX=cnh-`. It keeps its working f
    `pages/<id>-s<N>.txt`, writes `out/<id>.json` and runs `REFINE_PREFIX=cnh- WH_S=… node
    .claude/wh-refine/precheck.js <id>` until it says OK.
 4. **Read every draft yourself before applying** (`node .claude/wh-refine/show.js $WH_S/out/<id>.json`):
-   questions, date line (none on a protected card), the Chinese name, the house spellings, the myth told as the
+   questions, date line, the Chinese name, the house spellings, the myth told as the
    register tells it, and the glossary draft's markers and slug.
 5. `REFINE_PREFIX=cnh- WH_S=… .claude/wh-refine/batch.sh 1 10` (the urlcheck line commented out for the run,
    the URLs curled beforehand) applies the ten drafts and runs the audit, `check-questions`, `check-cards` and
-   `check-citations`. Then the protected diff, the spellings checker, the ledger, chronology rows and pins,
+   `check-citations`. Then the spellings checker, the ledger, chronology rows and pins,
    pictures to redo, changelog, `check-docs`, `split-cards --check`, `test-card-plans`, `check-style`; commit and
    push.
 

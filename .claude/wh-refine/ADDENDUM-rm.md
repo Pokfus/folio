@@ -44,18 +44,16 @@
 - Hosts that ANSWER: Livius.org, Perseus (perseus.tufts.edu), LacusCurtius, archive.org (full text via
   `https://archive.org/stream/<id>/<id>_djvu.txt`), Europe PMC (full text XML), BMCR (bmcr.brynmawr.edu),
   doi.org for open-access journals, university repositories, Crossref API.
-- Hosts that DO NOT: Wikimedia/Wikipedia/Commons (make NO calls at all — see images), PMC article pages
+- Hosts that DO NOT: PMC article pages
   (CAPTCHA — use Europe PMC), UCL, the Met's essays, the British Museum, OpenEdition, Persée, Britannica,
   UNESCO, Wayback. Do not spend more than one try on a host that fails; pick another source.
 - Non-English source: at most one per language, with its chip (` [in Italian]`) before the access tag.
   Italian archaeology is fine and often the best source for this deck — chip it.
 - Never cite Wikipedia. Never invent a date, name, figure, DOI, URL, page number or author first name.
 
-## Images — PAUSED
-Wikimedia answered 429 this session. Make no Wikimedia calls; OMIT `image` from the patch (the current picture
-stays). In `notes`, one line: "image: <ok | wrong because …>" judged from the current image's title/desc/credit
-in cur/<id>.json (e.g. a painting or a drawing where a photo would do, a map with burned-in labels, a single
-object standing for a whole culture, a description that names its source).
+## Images
+
+Apply the current image review in `docs/combined-audit.md` at every difficulty. Check replacements too.
 
 ## Locator
 - `null` KEEPS the card's existing locator. Give a request only to ADD a missing one or CORRECT a wrong one.
@@ -63,10 +61,9 @@ object standing for a whole culture, a description that names its source).
   `null` (keep what is there) and say in notes if it looks wrong.
 
 ## Overlapping collections
-For a subject a `gr-` or `wh-` card also covers (grep `$S/index.tsv` won't show them; use
-`cd /home/user/folio && node -e "global.window={};const {loadCards}=require('./.claude/card-io.js');const {cards}=loadCards();cards.filter(c=>/^(gr|wh)-/.test(c.id)&&/TERM/i.test(c.answer+' '+c.question)).forEach(c=>console.log(c.id,c.answer,'|',c.answerDate.replace(/<[^>]+>/g,' ')))"`),
-read it and note any disagreement (a date, a figure, a claim) in `notes` as "overlap: wh-NNN says X; this card
-says Y because Z". NEVER edit it.
+
+Compare shared subjects across the website, including the glossary. Draft the corresponding corrections
+with the evidence for each. The integrating author applies verified changes across collections in this batch.
 
 ## Final reply
 One short line per card: id, sources old→new, the main correction, and the image note. Under 150 words.

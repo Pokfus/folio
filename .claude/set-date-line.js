@@ -52,11 +52,15 @@ if (!Array.isArray(CARDS)) die("data.js did not yield window.CARD_DATA");
 const byId = new Map(CARDS.map((c) => [c.id, c]));
 
 // ---- validate + build, BEFORE writing anything ---------------------------------------------------
+const { normalizeEvents, lostPrecision, chronology } = require("./card-standards");
 const edits = [];
 for (const [id, rows] of Object.entries(batch.cards)) {
   const card = byId.get(id);
   if (!card) die("no card " + id + " in data.js");
-  edits.push({ id, card, html: buildDateLine(id, rows, die), rows });
+  const html = normalizeEvents({ answerDate: buildDateLine(id, rows, die) });
+  const errors = lostPrecision(card, { answerDate: html });
+  if (errors.length) die(id + ": " + errors[0][1]);
+  edits.push({ id, card, html, rows });
 }
 
 // ---- apply --------------------------------------------------------------------------------------
@@ -68,6 +72,13 @@ for (const e of edits) {
       if (e.card.i18n[l] && "answerDate" in e.card.i18n[l]) { delete e.card.i18n[l].answerDate; cleared++; }
     }
   }
+}
+
+// Compare the finished batch so two coordinated edits see one another.
+const compare = chronology(CARDS);
+for (const { card } of edits) for (const [rule, message] of compare(card)) {
+  if (rule.endsWith("?")) console.warn(card.id, message);
+  else die(card.id + ": " + message);
 }
 
 // ---- serialize, mirroring the other helpers' formatting -------------------------------------------

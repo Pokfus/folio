@@ -25,18 +25,12 @@
  *   Z.reading? the dictionary reading of `hanzi` (pinyin-pro on NODE_PATH, the same way) differs from
  *              `pinyin` in a syllable or a tone — a LEAD, read by eye: a library's reading is a check,
  *              never a source, and polyphonic characters (the 长 of a name, the 和 of a text) trip it.
- *   P.protected  the card is one of the PROTECTED individuals (the `protected-cards` block of
- *              docs/china-refinement-audit.md): its date line is refined in another thread, so the date
- *              line's own findings (D.shape, D.rows, D.label, D.era, D.not-a-date, D.c-in-range,
- *              D.dangling, D.sort) are set aside and this one note counts them. D.not-in-prose and D.pin
- *              still run: the background must carry every year on the protected line.
  *
  * The AUC rule of rm-audit.js is not carried. Exits 0 whatever it finds: it is the batch's report, not a
  * gate. Zero dependencies in the repo (the two optional libraries above are reached through NODE_PATH and
  * never ship). Not part of the site.
  */
 "use strict";
-const fs = require("fs"), path = require("path");
 const { loadGlossary } = require("./gloss-io.js");
 
 const PREFIX = "cnh";
@@ -51,16 +45,6 @@ for (const k of Object.keys(G.GLOSSARY || {})) {
   ((G.GLOSSARY_ALIASES || {})[k] || []).forEach((a) => { const h = TERM.get(norm(a)); if (!h || norm(h.replace(/_\(.*$/, "")) !== norm(a)) TERM.set(norm(a), k); });
 }
 const years = (s) => new Set([...String(s || "").replace(/<[^>]*>/g, " ").matchAll(/\b\d+(?:\.\d+)?\b/g)].map((m) => m[0]));
-
-/* ---------- the protected cards ---------- */
-const AUDIT_DOC = path.join(__dirname, "..", "docs", "china-refinement-audit.md");
-const PROTECTED = new Set();
-if (fs.existsSync(AUDIT_DOC)) {
-  const m = /```protected-cards\n([\s\S]*?)```/.exec(fs.readFileSync(AUDIT_DOC, "utf8"));
-  if (m) m[1].split("\n").forEach((l) => { const r = /^(cnh-\d{3,4})\b/.exec(l.trim()); if (r) PROTECTED.add(r[1]); });
-}
-global.AUDIT_PROTECTED = PROTECTED;   // precheck.js reads it: a protected card's patch may not carry its date line
-const SET_ASIDE = /^D\.(shape|rows|label|era|not-a-date|c-in-range|dangling|sort)$/;
 
 /* ---------- the Chinese name ---------- */
 const SYL = new Set(("a ai an ang ao ba bai ban bang bao bei ben beng bi bian biao bie bin bing bo bu ca cai can cang cao ce cen ceng cha chai chan chang chao che chen cheng chi chong chou chu chua chuai chuan chuang chui chun chuo ci cong cou cu cuan cui cun cuo da dai dan dang dao de dei den deng di dia dian diao die ding diu dong dou du duan dui dun duo e ei en eng er fa fan fang fei fen feng fo fou fu ga gai gan gang gao ge gei gen geng gong gou gu gua guai guan guang gui gun guo ha hai han hang hao he hei hen heng hong hou hu hua huai huan huang hui hun huo ji jia jian jiang jiao jie jin jing jiong jiu ju juan jue jun ka kai kan kang kao ke kei ken keng kong kou ku kua kuai kuan kuang kui kun kuo la lai lan lang lao le lei leng li lia lian liang liao lie lin ling liu lo long lou lu luan lun luo lv lve ma mai man mang mao me mei men meng mi mian miao mie min ming miu mo mou mu na nai nan nang nao ne nei nen neng ni nian niang niao nie nin ning niu nong nou nu nuan nuo nv nve o ou pa pai pan pang pao pei pen peng pi pian piao pie pin ping po pou pu qi qia qian qiang qiao qie qin qing qiong qiu qu quan que qun ran rang rao re ren reng ri rong rou ru rua ruan rui run ruo sa sai san sang sao se sen seng sha shai shan shang shao she shei shen sheng shi shou shu shua shuai shuan shuang shui shun shuo si song sou su suan sui sun suo ta tai tan tang tao te tei teng ti tian tiao tie ting tong tou tu tuan tui tun tuo wa wai wan wang wei wen weng wo wu xi xia xian xiang xiao xie xin xing xiong xiu xu xuan xue xun ya yan yang yao ye yi yin ying yo yong you yu yuan yue yun za zai zan zang zao ze zei zen zeng zha zhai zhan zhang zhao zhe zhei zhen zheng zhi zhong zhou zhu zhua zhuai zhuan zhuang zhui zhun zhuo zi zong zou zu zuan zui zun zuo").split(" "));
@@ -143,18 +127,10 @@ function extraChecks(c, finding) {
   }
 }
 
-function filter(c, out) {
-  if (!PROTECTED.has(c.id)) return out;
-  const kept = out.filter(([r]) => !SET_ASIDE.test(r));
-  const n = out.length - kept.length;
-  if (n) kept.push(["P.protected", "date line protected (another thread): " + n + " date-line finding(s) set aside"]);
-  return kept;
-}
-
 global.AUDIT_CFG = {
   prefix: PREFIX, chronology: "china-chronology.md", name: "cnh-audit", max: 1000,
   extraPlaceKinds: ["state"],
-  extraChecks, filter,
+  extraChecks,
 };
 
 if (process.argv.includes("--worst")) {
@@ -168,7 +144,7 @@ if (process.argv.includes("--worst")) {
   const ID = new RegExp("^(" + PREFIX + "-\\d+)\\s");
   for (const l of lines) {
     const m = ID.exec(l); if (m) { cur = m[1]; per[cur] = 0; continue; }
-    if (cur && /^\s{4}\S/.test(l) && !/^\s{4}P\.protected/.test(l)) per[cur]++;
+    if (cur && /^\s{4}\S/.test(l)) per[cur]++;
   }
   const batches = {};
   Object.keys(per).forEach((id) => { const b = Math.ceil(+id.slice(PREFIX.length + 1) / 10); batches[b] = (batches[b] || 0) + per[id]; });

@@ -31,11 +31,11 @@ name, figure, quote, DOI, URL, page number or author first name (read names off 
   (https://api.crossref.org/works/<doi>) — never expand initials by guesswork.
 
 ## The card rules (all hard)
-- **question + questions[2]**: 3 phrasings, each ONE sentence, 20–34 words (blank counts as one), the
+- **question**: ONE sentence, 20–34 words (blank counts as one), the
   blank `<span class=\"blank\">_____</span>` in the MIDDLE (sentence continues after it). **No year, century,
   millennium, decade, BCE/CE, and NO figure of years ("3 million years ago", "40,000 years", "kya")**.
-  No modern scholar/excavator/discoverer named (except a card whose subject IS that person). Three
-  genuinely different angles, each answerable from the background, none fitting a sibling card
+  No modern scholar/excavator/discoverer named (except a card whose subject IS that person). It must be
+  answerable from the background and fit no sibling card
   (check $S/index.tsv). Read back with the answer in the blank; supply "the" before the blank if the term
   needs it — the answer itself never carries an article. `<i>` for titles/species names only.
 - **abstract**: EXACTLY 10 sentences, 5 + ` <br><br> ` + 5, **270–285 words** (count words: strip tags,
@@ -56,17 +56,12 @@ name, figure, quote, DOI, URL, page number or author first name (read names off 
   counts as an author too — ≤ 2 pages from one museum. ≥ half modern scholarship (a museum page counts as
   modern). Prefer peer-reviewed articles (DOI URL, or its PMC/Europe PMC copy when the DOI is walled),
   then museum/university pages. Non-English source: at most one per language, and add ` [in French]`
-  (etc.) before the access tag. Every source pointed at by ≥ 1 marker (abstract or why).
+  (etc.) before the access tag. Every source pointed at by ≥ 1 marker on the card.
   Forms: `Author Name, “Title,” <i>Journal</i> 12, no. 3 (2017): 289–92, https://doi.org/…. [Open access]`;
   `Institution, “Page title,” accessed 1 October 2026, https://…. [Open access]`.
-- **why**: exactly 3 `{q, a}`: the FAQ a newcomer would ask, usually opening "Why"; q 4–24 words ending
-  "?"; a 12–60 words, not a question, written FRESH (not paraphrasing the background — aim < 25% shared
-  4-word sequences); may go beyond the background, but every factual claim carries an explicit marker
-  `<sup class=\"fn\" data-fn=\"N\"></sup>` into the card's own source list; none asks what the card's own
-  question answers; the three ask different things.
+- **why**: verify existing sets only.
 - **answerDate**: `<div class=\"dt\"><span class=\"dt-k\">Label</span><span class=\"dt-v\">value</span>…</div>`;
-  ≤ 4 rows; label ≤ 16 chars saying WHAT the date is (Lived, Made, In use, Found, Named…); every value has
-  a number; era on every year < 1000; `c.` at the front of a range, never inside; deep time compact:
+  ≤ 4 rows; label ≤ 16 chars saying WHAT the date is (Lived, Made, In use, Found, Named…); non-numeric facts allowed; era on every year < 1000; `c.` at the front of a range, never inside; deep time compact:
   `c. 3.2 Mya`, `c. 4.2 – 2 Mya`, `c. 300,000 years ago`, `115,000 – 11,700 BP`, `c. 2.6 Mya – 9700 BCE`.
   A discovery row only after the thing's own dates. Every year printed on the line must also appear in
   the abstract (same digits). The FIRST date read sets the sort year: make it the term's start. A term
@@ -95,8 +90,8 @@ name, figure, quote, DOI, URL, page number or author first name (read names off 
 ## Output (per card) — write $S/out/<id>.json
 ```json
 {
-  "patch": { "id": "wh-NNN", "question": "…", "questions": ["…","…"], "answerDate": "…", "abstract": "…",
-             "sources": ["…"], "why": [{"q":"…","a":"…"}], "image": {…}, "difficulty": 3, "tags": [...],
+  "patch": { "id": "wh-NNN", "question": "…", "answerDate": "…", "abstract": "…",
+             "sources": ["…"], "image": {…}, "difficulty": 3, "tags": [...],
              "undatable": false },
   "locator": null,
   "glossary": null,
@@ -118,15 +113,14 @@ Before finishing, self-check each card with:
 and fix everything it reports until it says OK. Then reply with ONE short line per card (id, sources
 old→new, the main correction). Keep your final reply under 150 words.
 
-## Wikimedia is rate-limiting this IP (added after B1)
-Several agents share one IP. Make at most ~10 Commons/Wikipedia calls per card, `sleep 10` between them,
-and on a "too many requests" reply wait 60 s once and retry. If it still refuses: keep the card's
-CURRENT image if it is acceptable (omit `image` from the patch), and say "image not re-checked" in notes.
-Never cite Wikipedia. Prefer one batched API call (`titles=File:A|File:B|File:C`) over several.
-Also: a date-line value never uses a decade ("1930s") — give a year a source states or drop the row.
-- A question phrasing must never OPEN on a pronoun (Its, His, Her, Their, It, They) — check-questions.js refuses it.
+## Current audit standard
 
-## IMAGES ARE PAUSED (added mid-run): Wikimedia now refuses this IP outright.
-Make NO Commons/Wikipedia/upload.wikimedia.org calls at all. Omit `image` from the patch (the current
-picture stays), and in `notes` say in one line whether the CURRENT picture looks wrong from its
-title/desc in cur/<id>.json (e.g. "image: diagram with labels, replace"). Pictures get a separate pass.
+**Card creation and audits at all difficulties (2026-12-23).** Apply these rules to every collection, including administrator-edited cards. Earlier protection lists and image pauses are historical. The combined audit in `docs/combined-audit.md` governs conflicts with older instructions.
+- Include a table at every level. Prefer a cited, subject-specific `example.table`. Cards without one automatically compare live facts from related cards.
+- Use the strongest identifying clues, including non-date facts in the data section. Keep all dates out of questions.
+- Reconcile dates with other collections, glossary, background, timelines and chronology pins. Use day, month and year whenever supported. Check the previous version before shortening any date. Retain uncertainty and name differing scopes or conventions.
+- For service until death, show accession or the start of service and a single death row. Keep the full period on the timeline. Put age in parentheses after a date and place in a dim continuation row.
+- Remove unused sources and renumber every affected reference. Check the image even on a previously illustrated card. Use `node .claude/review-card-images.js gr-001:gr-100` with the actual range, adding `--replace` for replacement candidates, and inspect the files and licences before installation. Use `mountain`, `hill` or `peak` for individual summit locators.
+- Run `node .claude/test-card-standards.js` before shipping. Resolve differences in the same change wherever the evidence allows.
+
+A question must never open on a pronoun.

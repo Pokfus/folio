@@ -9492,6 +9492,10 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
    `margin:0 auto` centres a narrow one; a wide one starts at the box's left edge and scrolls right. */
 .card-example .ex-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 0 10px;}
 .card-example .ex-table{border-collapse:collapse; font-family:var(--mono); font-size:calc(12.5px * var(--fs)); margin:0 auto; background:var(--card);}
+.card-compare .ex-table{width:100%; font:inherit; font-size:calc(14px * var(--fs)); line-height:1.45; overflow-wrap:normal;}
+.card-example.card-compare .ex-table :is(th,td){text-align:left; padding:8px 10px; vertical-align:top;}
+.card-compare .ex-table tbody th{width:38%; background:transparent; color:inherit;}
+.compare-link{border:0; background:none; padding:0; font:inherit; text-align:inherit; color:var(--indigo); text-decoration:underline; text-underline-offset:3px; cursor:pointer;}
 .card-example .ex-table td.ex-t{background:#2e9e4f33; color:inherit; font-weight:600;}
 .card-example .ex-table td.ex-f{background:#d6453d33; color:inherit; font-weight:600;}
 .card-example .ex-table th,.card-example .ex-table td{border:1px solid var(--rule); padding:6px 14px; text-align:center;}

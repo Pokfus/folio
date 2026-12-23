@@ -48488,7 +48488,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      Doggerland the floor of the North Sea, and a `region` clips its wash to the present-day coast — so
      each of those cards drew the coasts either side of its subject and left the subject itself blank. A
      shelf is drawn in the region's own gold, because it WAS land, and with no clip at all. */
-  const LOC_KINDS = ["point", "battle", "river", "range", "region", "sea", "shelf", "wall", "route"];   // "route" (2026-11-20): dashed lines along `routes`, the Silk Road's stopping places joined in order   // "wall" (2026-11-13): a thick line along a `spine`, Hadrian's Wall
+  const LOC_KINDS = ["point", "mountain", "hill", "peak", "battle", "river", "range", "region", "sea", "shelf", "wall", "route"];   // "route" (2026-11-20): dashed lines along `routes`, the Silk Road's stopping places joined in order   // "wall" (2026-11-13): a thick line along a `spine`, Hadrian's Wall
   // a list of [lon, lat] pairs, validated rather than trusted: `locator` is hand-authored in data.js and a
   // transposed pair draws a region in the wrong ocean without anything throwing
   function locPts(v) {
@@ -48579,7 +48579,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const role = /^(birth|death|capital|site)$/.test(String(a && a.role || "")) ? a.role : "";
       /* `peak: true` (2026-12-17, on request, rm-327: "red dots (or a triangle for Vesuvius)"): a mountain among the card's places, drawn as the
          siblings' red peak triangle instead of the red dot (atlas-windows.js reads it where it sorts the `also` places). */
-      return p && isFinite(p[0]) && isFinite(p[1]) && Math.abs(p[0]) <= 180 && Math.abs(p[1]) <= 90 && String(a.name || "").trim() ? { name: String(a.name).trim(), at: p, role: role, label: a.label === true, peak: a.peak === true } : null;
+      return p && isFinite(p[0]) && isFinite(p[1]) && Math.abs(p[0]) <= 180 && Math.abs(p[1]) <= 90 && String(a.name || "").trim() ? { name: String(a.name).trim(), at: p, role: role, label: a.label === true, peak: a.peak === true || /^(mountain|hill|peak)$/.test(a.kind) } : null;
     }).filter(Boolean) : [];
     /* `ask` (Oct 2026, on request: the rivers-and-mountains decks "should work the same way as the state or country cards"): the window IS the card's question —
        drawn on the FRONT, unnamed until the answer is shown, and not again on the back (see cardLocatorFront). */
@@ -50080,11 +50080,50 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     toast(wantOn ? (b.dataset.langpromo || "The language") + " is on your home screen" : "Removed from your home screen"); sfx(wantOn ? "add" : "remove");
   }
   document.addEventListener("click", langPromoClick);
+  // Every curated card has a table. For a card without an authored breakdown, compare
+  // neighbours in its own deck. Read their live data rows so edits never go stale.
+  function cardComparisonHTML(c) {
+    if (!c || !c.id || !CARD_BY_ID[c.id] || isCommunityCard(c.id)) return "";
+    const ids = new Set(cardLeaves(c.id).flatMap((leaf) => leaf.cardIds || []));
+    if (ids.size < 3) relatedCards(c.id, 4).forEach((r) => ids.add(r.id));
+    const peers = Array.from(ids, cardById).filter((o) => o && o.id !== c.id);
+    const text = (s) => String(s || "").replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+    const name = (o) => text(o.answerText || o.answer);
+    const bg = text(c.abstract).toLowerCase();
+    const ranked = peers.map((o) => {
+      const term = name(o).toLowerCase();
+      const mentioned = term.length >= 4 && bg.includes(term);
+      return { o, score: cardKinship(c, o) + (mentioned ? 10 : 0), distance: Math.abs(c.num - o.num) };
+    }).sort((a, b) => b.score - a.score || a.distance - b.distance);
+    const group = [c, ...ranked.slice(0, 3).map((r) => r.o)];
+    const entries = group.map((o) => {
+      const rows = dateLineRows(o).filter((r) => r.label);
+      if (!rows.length && Array.isArray(o.facts)) {
+        for (const f of o.facts) if (Array.isArray(f)) rows.push({ label: f[0], value: f[1] });
+      }
+      return rows;
+    });
+    const shared = entries[0].filter((r) => entries.every((rows) => rows.some((v) => v.label === r.label))).slice(0, 2);
+    const cell = (r) => '<b>' + esc(text(r.label)) + '</b><br>' + esc(text(r.value));
+    const byTerm = group.length > 1;
+    const heads = byTerm ? ["Term", ...(shared.length === 2 ? shared.map((r) => r.label) : ["Key facts"])] : ["Feature", "Detail"];
+    const body = byTerm ? group.map((o, i) => {
+      const title = i ? '<button type="button" class="compare-link" data-kin="' + esc(o.id) + '">' + esc(name(o)) + '</button>' : esc(name(o));
+      const rows = entries[i];
+      const facts = shared.length === 2 ? shared.map((r) => esc(text(rows.find((v) => v.label === r.label).value)))
+        : [rows.length ? rows.slice(0, 2).map(cell).join("<br>") : esc(text(o.category || (o.tags || []).join(", ")))];
+      return '<tr><th scope="row">' + title + '</th><td>' + facts.join("</td><td>") + '</td></tr>';
+    }).join("") : entries[0].map((r) => '<tr><th scope="row">' + esc(text(r.label)) + '</th><td>' + esc(text(r.value)) + '</td></tr>').join("");
+    if (!body) return "";
+    return '<div class="card-example card-compare"><span class="label">' + (byTerm ? "Compare related terms" : "Key facts") +
+      '</span><div class="ex-scroll"><table class="ex-table"><thead><tr>' +
+      heads.map((h) => '<th scope="col">' + esc(text(h)) + '</th>').join("") + '</tr></thead><tbody>' + body + '</tbody></table></div></div>';
+  }
   function cardExampleHTML(c) {
     const ex = c && c.example;
-    if (!ex || typeof ex !== "object") return "";
+    if (!ex || typeof ex !== "object") return cardComparisonHTML(c);
     const t = ex.table && Array.isArray(ex.table.rows) ? ex.table : null;
-    if (!t && !ex.intro) return "";
+    if (!t && !ex.intro) return cardComparisonHTML(c);
     const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     const prose = (s) => '<p class="ex-text">' + String(s).replace(/<(?!\/?(?:b|i|sup)\b)[^>]*>/g, "") + "</p>";
     /* …AND A LABEL OF ITS OWN AND FOOTNOTES IN ITS CELLS (2026-12-12, on request, wh-003: a table pairing Europe's divisions of the
@@ -50105,7 +50144,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       h += "<tbody>" + t.rows.map((r) => "<tr>" + (Array.isArray(r) ? r : []).map((x) => "<td" + tv(x) + ">" + cell(x) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
     }
     if (ex.note) h += prose(ex.note);
-    return h + "</div>";
+    return h + "</div>" + (t && t.rows.length ? "" : cardComparisonHTML(c));
   }
   /* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026, on request: "when a card is about a battle or war, between the
      main answer box and the background section, add an 'Overview' section. On the left side it should show one side

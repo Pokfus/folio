@@ -226,6 +226,13 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
     return pg;
   };
 
+  // An unregistered summit with no "Mount" in its name still gets the peak mark.
+  const peak = await openCard("gw-918");
+  const marks = await peak.evaluate(() => Array.from(document.querySelectorAll(".map-card"))
+    .flatMap(el => el._folioMap?.boxes().marks.map(m => m.kind) || []));
+  check("the Matterhorn has a triangular summit marker", marks.includes("peak"), marks.join(", "));
+  await peak.close();
+
   // ---- a river card: the Tiber, drawn as a river ----
   const riv = await openCard("rm-003");
   const rm = await markOf(riv, "");

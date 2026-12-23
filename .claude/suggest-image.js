@@ -29,13 +29,9 @@
   Commons is slow.
 */
 
-const fs = require("fs");
-const path = require("path");
 const { usable, licenceClass, attributableAuthor, OK_LICENCES, NEEDS_ATTRIBUTION } = require("./fetch-images.js");
 
-const UA = "FolioImagePass/1.0 (https://github.com/Pokfus/folio; study site content pass)";
 const THUMB_W = 1600;
-const TIMEOUT_MS = 20000;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const clean = (u) => (u && u.indexOf("?") > -1 ? u.slice(0, u.indexOf("?")) : u || "");
@@ -43,17 +39,8 @@ const strip = (h) => String(h || "").replace(/<style[\s\S]*?<\/style>/gi, "").re
   .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'")
   .replace(/\s+/g, " ").trim();
 
-async function api(params) {
-  const qs = new URLSearchParams({ format: "json", formatversion: "2", ...params });
-  const ctl = new AbortController();
-  const t = setTimeout(() => ctl.abort(), TIMEOUT_MS);
-  try {
-    const r = await fetch(`https://commons.wikimedia.org/w/api.php?${qs}`,
-      { headers: { "User-Agent": UA, Accept: "application/json" }, signal: ctl.signal });
-    if (!r.ok) throw new Error(r.status + " " + r.statusText);
-    return await r.json();
-  } finally { clearTimeout(t); }
-}
+const { api: query, requestJSON } = require("./image-api");
+const api = params => query("commons.wikimedia.org", params);
 
 /* The public-domain sweep runs FIRST and the CC one only if it comes back empty.  A public-domain
    file costs the reader nothing and the caption no attribution line, so it is worth preferring
@@ -94,7 +81,7 @@ async function meta(titles) {
    an accepted licence, an attributable author where the licence needs one, and enough pixels.  A
    candidate this refuses is one that could not have shipped anyway, so refusing it here is what
    keeps the suggestion honest rather than merely long. */
-async function suggest(subject) {
+async function commons(subject) {
   let hits = await searchOnce(subject, false);
   let info = await meta(hits);
   let ok = hits.filter((h) => info[h] && usable(info[h]) === "ok");
@@ -111,20 +98,45 @@ async function suggest(subject) {
     .map((h) => info[h]);
 }
 
+// An independent open collection. Recheck the licence on each record, even
+// though the query requests CC0 works. Never infer permission from a URL.
+async function museum(subject) {
+  const q = new URLSearchParams({ q: subject, has_image: "1", cc0: "1", limit: "10" });
+  const result = await requestJSON("https://openaccess-api.clevelandart.org/api/artworks/?" + q);
+  const hits = [];
+  for (const work of result.data || []) {
+    const img = work.images?.web;
+    if (work.share_license_status !== "CC0" || !img?.url || !work.url || !work.title) continue;
+    const candidate = {
+      title: work.title, desc: work.tombstone, width: +img.width, height: +img.height,
+      url: img.url, thumb: img.url, page: work.url, artist: "Cleveland Museum of Art",
+      licence: "pd", licenceName: "CC0", mime: "image/jpeg"
+    };
+    if (usable(candidate) === "ok") hits.push(candidate);
+  }
+  return hits.slice(0, 5);
+}
+async function suggest(subject) {
+  let list = [];
+  try { list = await commons(subject); }
+  catch (e) { console.warn("Commons unavailable (" + e.message + "). Searching Cleveland."); }
+  return list.length ? list : museum(subject);
+}
+
 /* `kind` decides the line printed underneath, because the three surfaces install a picture three
    different ways: a glossary term and a card go through `add-images.js` (five fields), an artefact
    carries three fields and is written by `add-artefacts.js` or the Admin editor. */
 async function report(kind, key, subject) {
   let list;
   try { list = await suggest(subject); }
-  catch (e) { console.log(`  (no picture looked for: ${e.message})`); return; }
+  catch (e) { console.log(`  (picture lookup deferred: ${e.message})`); return; }
   if (!list.length) {
-    console.log(`  no usable picture found for "${subject}" — ship it without one and say why, or search by hand.`);
+    console.log(`  no usable picture found for "${subject}" — check another collection and record any unresolved gap.`);
     return;
   }
   console.log(`  ${list.length} picture candidate${list.length > 1 ? "s" : ""} for "${subject}" — CHECK EACH IS THE RIGHT SUBJECT before using one:`);
   list.forEach((i, n) => {
-    const lic = i.licence === "pd" ? "public domain" : (i.licenceName || i.licence);
+    const lic = i.licenceName || i.licence;
     console.log(`   ${n}  ${i.title.replace(/^File:/, "")}  [${lic}, ${i.width}×${i.height}]`);
     if (i.desc) console.log(`      ${i.desc.slice(0, 120)}`);
     console.log(`      ${i.page}`);
@@ -133,7 +145,7 @@ async function report(kind, key, subject) {
   console.log("  (or run the pipeline: .claude/search-images.js --queries=<file> then pick-images.js --build)");
 }
 
-module.exports = { suggest, report };
+module.exports = { suggest, report, meta };
 
 if (require.main === module) {
   const args = process.argv.slice(2);

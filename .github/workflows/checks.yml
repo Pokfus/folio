@@ -101,6 +101,9 @@ jobs:
       - name: test-date-line
         if: ${{ !cancelled() }}
         run: node .claude/test-date-line.js
+      - name: test-card-standards
+        if: ${{ !cancelled() }}
+        run: node .claude/test-card-standards.js
       - name: test-date-cites
         if: ${{ !cancelled() }}
         run: node .claude/test-date-cites.js

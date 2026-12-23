@@ -29,3 +29,4 @@ if (Object.keys(loc.cards).length) {
   const f4 = path.join(S, "out", ".locators.json"); fs.writeFileSync(f4, JSON.stringify(loc, null, 1));
   console.log("locators: " + run([".claude/add-locators.js", f4]));
 }
+require("../review-card-images").review(process.argv.slice(2)).catch(e => console.warn("Images deferred:", e.message));

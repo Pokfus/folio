@@ -70,7 +70,7 @@ already cites, taking the earlier of each of its paired figures where it gives t
 | Prepalatial Crete (EM I – MM IA) | c. 3100 – 1900 BCE | 3100/3000 – 1925/1900 |
 | Protopalatial / Old Palace (MM IB – MM IIB) | c. 1900 – 1750 BCE | 1925/1900 – 1750/1720 |
 | Neopalatial / New Palace (MM IIIA – LM IB) | c. 1750 – 1470 BCE | 1750/1720 – 1490/1470 |
-| Postpalatial (LM IIIA – C) | c. 1470 – 1075 BCE | 1490/1470 – 1075/1050 |
+| Postpalatial (LM IIIA – C) | c. 1470 – 1050 BCE | 1490/1470 – 1075/1050 |
 | Early Minoan I / II / III | c. 3100 – 2650 / 2650 – 2200 / 2200 – 2050 BCE | Manning's phases as tabulated by Graziadio 2025, Table 2.1, pp. 57–58 |
 | Early Cycladic I (Grotta-Pelos) | c. 3100 – 2650 BCE | |
 | Early Cycladic II (Keros-Syros) | c. 2650 – 2400 BCE | |
@@ -980,7 +980,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Colossus of Rhodes: Colossus felled by earthquake | c. 226 BCE | Robert B. Kebric, “The Colossus of Rhodes: Some Observations about Its Location,”… (`gr-764`) |
 | battle of Ipsus | 301 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-765`) |
 | Ptolemy I Soter: Satrap | 323 BCE | Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020, (`gr-766`) |
-| Ptolemy I Soter: Royal title | 306 BCE | Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020, (`gr-766`) |
+| Ptolemy I Soter: Royal title | literary accounts 306 BCE, Egyptian regnal years from 305 BCE | Bevan, A History of Egypt under the Ptolemaic Dynasty, chapter II and Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020, (`gr-766`) |
 | Ptolemy I Soter: Heir crowned | 285 BCE | Edwyn Bevan, A History of Egypt under the Ptolemaic Dynasty (London: Methuen, 1927),… (`gr-766`) |
 | Ptolemy I Soter: Died | 283 – 282 BCE | Edwyn Bevan, A History of Egypt under the Ptolemaic Dynasty (London: Methuen, 1927),… (`gr-766`) |
 | Ptolemaic Egypt: Ptolemaic rule | 323 – 30 BCE | Arienne King, “Ptolemaic Egypt,” World History Encyclopedia, accessed 22 October… (`gr-767`) |
@@ -1416,7 +1416,7 @@ gr-002: 3100; 2000; 2650; 2400
 gr-003: 3100; 2000; 2700; 2400
 gr-004: 2750; 2250
 gr-005: 3100; 2050
-gr-006: 3100; 1075; 1900; 1750; 1470
+gr-006: 3100; 1050; 1900; 1750; 1470
 gr-007: 1851; 1884; 1908; 1900; 1931; 1941
 gr-008: 6900; 6600; 1900; 1375
 gr-009: 1900; 1750; 1470; 1375
@@ -2135,7 +2135,7 @@ gr-762: 337; 307; 294; 288; 283
 gr-763: 305; 304
 gr-764: 292; 280; 226
 gr-765: 301
-gr-766: 323; 306; 283; 282
+gr-766: 323; 305; 306; 283; 282
 gr-767: 323; 30; 306; 217
 gr-768: 311; 305; 281; 301
 gr-769: 312; 63; 300; 190; 141
