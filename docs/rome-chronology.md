@@ -699,12 +699,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Panhellenion founded | 131 – 132 CE | `rm-505` |
 | Hadrian's Wall: begun / complete by / garrisons left | c. 122 CE (an inference; one study argues earlier) / 138 CE / c. 407 – 411 CE | `rm-506` |
 | Lambaesis: the legion arrives / Hadrian's review / the legion disbanded and re-formed | c. 125 CE / 1 July 128 CE / 238 – 253 CE | `rm-507` |
-| the Pantheon: Agrippa's temple / rebuilt / made a church | 27 – 25 BCE / 118 – 125 CE (a late-Trajanic start also argued) / 609 CE | `rm-508` |
-| Hadrian's Villa: begun / bought by Italy | 118 CE / 1871 | `rm-509` |
+| the Pantheon: Agrippa's temple / rebuilt / made a church | 27 – 25 BCE / c. 112 – 124 CE (brick stamps: begun under Trajan, finished under Hadrian; an older view 118 – 125 CE) / 609 CE | `rm-508` |
+| Hadrian's Villa: begun / bought by Italy | c. 118 CE / 1871 | `rm-509` |
 | Antinous drowned / Antinoöpolis founded | 130 CE / 30 October 130 CE (an emendation of the Chronicon Paschale) | `rm-510` |
 | the Bar Kokhba revolt | 132 – 135 CE (also dated 132 – 136 CE) | `rm-511` |
 | Aelia Capitolina founded | c. 130 CE (Eusebius puts it after the revolt) | `rm-512` |
-| Antoninus Pius: born / reigned / died | 19 September 86 CE / 138 – 161 CE / 7 March 161 CE | `rm-513` |
+| Antoninus Pius: born / reigned / the Antonine Wall begun / died | 19 September 86 CE / 10 July 138 – 7 March 161 CE / c. 142 CE / 7 March 161 CE | `rm-513` |
 | the Antonine Wall: begun / given up / World Heritage | c. 142 CE / c. 158 – 164 CE (debated) / 2008 | `rm-514` |
 | Marcus Aurelius: born / reigned from / died (the revolt of Avidius Cassius, 175 CE, left the data section on 2026-12-17, on request: it is a row of the life table) | 26 April 121 CE / 7 March 161 CE (age 39) / 17 March 180 CE (age 58) | `rm-515` |
 | Lucius Verus: born / reigned / died | 15 December 130 CE / 161 – 169 CE / 169 CE | `rm-516` |
@@ -1504,12 +1504,12 @@ rm-504: 116
 rm-505: 131; 132
 rm-506: 122; 138; 407; 411
 rm-507: 125; 128; 238; 253
-rm-508: 27; 25; 118; 125; 609
+rm-508: 27; 25; 112; 124; 609
 rm-509: 118; 1871; 1999
-rm-510: 128; 130
+rm-510: 130
 rm-511: 132; 135
 rm-512: 130
-rm-513: 86; 138; 161
+rm-513: 86; 138; 142; 161
 rm-514: 142; 158; 164
 rm-515: 121; 161; 180
 rm-516: 130; 161; 169

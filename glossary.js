@@ -19111,7 +19111,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Parthamaspates_of_Parthia": "116 CE",
 "Panhellenion": "131 – 132 CE",
 "Pantheon,_Rome": "27 BCE – 609 CE",
-"Hadrian's_Villa": "118 CE",
+"Hadrian's_Villa": "from c. 118 CE",
 "Antinous": "d. 130 CE",
 "Bar_Kokhba_revolt": "132 – 135 CE",
 "Aelia_Capitolina": "c. 130 CE",
