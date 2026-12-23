@@ -735,25 +735,25 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Eboracum: fortress founded / rebuilt / the court / Severus dies / a colonia by | c. 71 CE / late 2nd century, perhaps 197 CE / 208 – 211 CE / 4 February 211 CE / 237 CE | `rm-543` |
 | Caracalla: born / reigned / died | 4 April 188 CE (from Dio's figures; Livius: 186 CE) / 211 – 217 CE / 8 April 217 CE | `rm-544` |
 | the Antonine Constitution | c. 212 CE (212 – 215 CE argued) | `rm-545` |
-| the Baths of Caracalla: begun / dedicated / aqueducts cut | c. 211 – 212 CE / 216 CE / 537 CE | `rm-546` |
+| the Baths of Caracalla: begun / dedicated / aqueducts cut | 211 – 212 CE / 216 CE / 537 CE (enclosure about 337 by 328 m, not Lanciani’s 353 by 335) | `rm-546` |
 | Elagabalus: reigned / proclaimed / killed | 218 – 222 CE / 16 May 218 CE / 11 or 12 March 222 CE | `rm-547` |
 | Severus Alexander: born / reigned / the Persian war / died | 208 CE / 222 – 235 CE / 231 – 233 CE / 235 CE | `rm-548` |
-| Julia Mamaea: mater castrorum / mater senatus / killed | 224 CE / 226 CE / 235 CE | `rm-549` |
-| the Crisis of the Third Century (a modern label): the usual span / the Plague of Cyprian | 235 – 284 CE / c. 251 – 266 CE (also c. 249 – 270 CE) | `rm-550` |
+| Julia Mamaea: Augusta / mater castrorum / mater senatus / killed | 222 CE / c. 224 CE / c. 226 CE (both uncertain) / 235 CE | `rm-549` |
+| the Crisis of the Third Century (a modern label): the usual span / the Plague of Cyprian / Aurelian reunites the empire | 235 – 284 CE / c. 251 – 270 CE (some give 249 or 266) / 274 CE | `rm-550` |
 | Maximinus Thrax: reigned / killed | 235 – 238 CE / 238 CE | `rm-551` |
 | Philip the Arab: reigned / the millennial games / died | 244 – 249 CE / 248 CE / 249 CE | `rm-552` |
-| the Sasanian Empire: ruled / Ctesiphon taken | 224 – 651 CE / 226 CE | `rm-553` |
-| Shapur I: co-ruler / reigned | c. 240 CE / c. 241 – 272 CE (Sprengling: 241 – 271 CE) | `rm-554` |
+| the Sasanian Empire: ruled | 224 – 651 CE | `rm-553` |
+| Shapur I: co-ruler / reigned / took Valerian / died | c. 240 CE / c. 241 – 272 CE (Iranica: 239 – 270 CE; Sprengling: 241 – 271 CE) / 260 CE / c. 270 – 272 CE | `rm-554` |
 | Valerian: reigned / captured | 253 – 260 CE / 260 CE (also dated 259 CE) | `rm-555` |
 | the Battle of Abritus | 251 CE | `rm-556` |
 | the antoninianus: introduced / revived | c. 214 – 215 CE / 238 CE | `rm-557` |
 | Aurelian's coinage reform | 274 CE | `rm-558` |
 | the Gallic Empire (a modern label): began / ended | 260 CE / 274 CE (older works: 273) | `rm-559` |
 | Postumus: reigned / died | 260 – 269 CE / 269 CE | `rm-560` |
-| the Palmyrene ascendancy (a modern label) / Palmyra razed | 260 – 272 CE / 273 CE | `rm-561` |
-| Zenobia: ruled / captured | c. 267 – 272 CE / 272 CE | `rm-562` |
-| Aurelian: reigned / killed | 270 – 275 CE / 275 CE | `rm-563` |
-| the Aurelian Walls: begun / restored | 271 CE / 401 – 403 CE | `rm-564` |
+| the Palmyrene ascendancy (a modern label) / Egypt taken / the second revolt crushed | 260 – 272 CE / 270 CE (or 269 CE) / 273 CE | `rm-561` |
+| Zenobia: ruled / took Egypt / captured | c. 267 – 272 CE / c. 270 CE / 272 CE | `rm-562` |
+| Aurelian: born / reigned / killed | c. 214 CE (or 215 CE) / 270 – 275 CE / 275 CE | `rm-563` |
+| the Aurelian Walls: begun / raised by Honorius | 271 CE / 401 – 403 CE | `rm-564` |
 | Probus: born / reigned / killed | 232 CE / 276 – 282 CE / 282 CE | `rm-565` |
 | the Altar of Victory: Augustus's statue in the Curia Julia | 29 BCE (Dio dates it by Augustus's fifth consulship) | `rm-607` |
 | the legionary: service terms fixed / rewards revised | 13 BCE / 5 CE | `rm-646` |
@@ -1543,12 +1543,12 @@ rm-545: 212
 rm-546: 211; 212; 216; 537
 rm-547: 204; 218; 222
 rm-548: 208; 222; 235
-rm-549: 180; 224; 226; 235
-rm-550: 235; 284; 251; 266
+rm-549: 180; 222; 224; 226; 235
+rm-550: 235; 284; 251; 270; 274
 rm-551: 172; 235; 238
-rm-552: 204; 244; 249
-rm-553: 224; 651; 226
-rm-554: 240; 241; 272
+rm-552: 204; 244; 248; 249
+rm-553: 224; 651
+rm-554: 240; 241; 260; 270; 272
 rm-555: 200; 253; 260
 rm-556: 251
 rm-557: 214; 215; 238
@@ -1556,8 +1556,8 @@ rm-558: 274
 rm-559: 260; 274
 rm-560: 260; 269
 rm-561: 260; 270; 272; 273
-rm-562: 267; 272
-rm-563: 270; 275
+rm-562: 267; 270; 272
+rm-563: 214; 270; 275
 rm-564: 271; 401; 403
 rm-565: 232; 276; 282
 rm-566: 245; 284; 305; 311; 313
