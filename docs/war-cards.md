@@ -713,11 +713,18 @@ After editing the table: `build-war-extents.js`, then `build-history.js --no-cac
 > adding these sections you can remove the troop estimates from the dating sections of these cards."
 
 The heavy field `overview` (`data-extra/`), drawn by `cardOverviewHTML` between the answer box and the Background:
-`{ sides: [{ name, states: [..], leaders: [..], troops, casualties }, { … }], ended, consequences }`, plain text,
+`{ winner, sides: [{ name, states: [..], leaders: [..], troops, casualties }, { … }], ended, consequences }`, plain text,
 escaped on render. The two sides are ONE two-column grid filled row by row, which is what keeps each subsection level
 with its partner. It is NOT the `war` block: that one is the map's question (victors and losers, extents), this one is
-prose, and a battle has an overview without having a war window. The sides' colours are the site's two neutral inks
-(indigo and red-brown), never the war window's green and red, because the block does not say who won.
+prose, and a battle has an overview without having a war window.
+
+**Winner on the blue left, loser on the red right.** Verify the result of the specific event on the card.
+A battle can have a different winner from the war. Set `winner` to the winning side’s exact `name`.
+The writer orders the two complete side records, including citations and figures for the share bars.
+For a draw, disputed outcome or unfinished conflict with no clear victor, set `winner` to `null` explicitly.
+The two columns keep their order and use neutral colours. To correct just the order, pass a file such as
+`{ "wh-347": { "winner": "Carthage" } }` to the writer. Run `node .claude/set-overview.js --check` to
+check all overviews. The same check runs in CI and the shared deck audit (rule `O.winner`).
 
 **Written only by `node .claude/set-overview.js <file.json>`**, which refuses a card not tagged `battle` or `war` and an
 entry missing any part, and removes the card's date-line `Troops` / `Forces` row in the same write (the estimate now

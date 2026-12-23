@@ -4049,7 +4049,7 @@ body.night .profile.friend-profile[data-ftheme]:not([data-ftheme="folio"]){backg
 /* 30% NARROWER ON A TABLET AND A DESKTOP (2026-11-19, on request: "so longer quotes become taller rather than wider"); a phone's
    column is narrow enough already */
 @media (min-width:641px){ .daily-quote{max-width:70%; margin-left:auto; margin-right:auto;} }
-.daily-quote blockquote{margin:0; font-family:var(--serif); font-size:calc(18px * var(--fs)); font-style:italic; line-height:1.5; color:var(--ink);}
+.daily-quote blockquote{margin:0; text-wrap:balance; font-family:var(--serif); font-size:calc(18px * var(--fs)); font-style:italic; line-height:1.5; color:var(--ink);}
 .daily-quote blockquote::before{content:"\201C"; display:block; font-family:var(--display); font-style:normal; font-size:calc(34px * var(--fs)); line-height:.4; color:var(--zh); opacity:.75; margin-bottom:8px;}
 .daily-quote figcaption{margin-top:9px; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint);}
 .daily-quote figcaption::before{content:""; display:inline-block; width:16px; height:1.5px; background:var(--gold); vertical-align:3px; margin-right:8px;
@@ -9499,8 +9499,7 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 /* THE OVERVIEW OF A BATTLE OR A WAR (Dec 2026; see cardOverviewHTML in app.js): between the answer box and the
    Background. The two sides are ONE two-column grid filled row by row, so a subsection on the left always stands
    level with the same subsection on the right however long either list runs; each side keeps a thin rule in its own
-   colour down its inner edge (the victors' green and the losers' red of a war window would claim an outcome the
-   block does not state, so the two are the site's two neutral inks). The treaty and the consequences span both. */
+   colour. The winner is on the left in blue, the loser on the right in red, including the share bars. */
 .card-overview{margin:0 0 22px; padding:13px 16px 12px; border:1px solid var(--rule); border-radius:10px; background:var(--card); font-size:calc(11.5px * var(--fs));   /* the date line's size (.dt-v), on request 2026-12-03 */}
 .card-overview > .label{display:block; margin-bottom:9px;}
 /* the family tree — the explorer (cardFamilyHTML / famMount, 2026-12-12): one generation up and one down around the focus, the lines an SVG under the names */
@@ -9561,10 +9560,15 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 .fx-note, .fx-partial{margin:10px 0 0; font-size:.9em; color:var(--ink-quiet); text-align:center;}
 .fx-partial{font-style:italic;}
 @media (max-width: 640px){ .fx-grid{column-gap:12px;} .fx-n{min-width:64px;} .fx-n.fx-sib{min-width:0;} }
-.ov-sides{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:18px;}
+.ov-sides{--ov-left:#2563CC; --ov-right:#C73440; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:18px;}
 .ov-name{font-family:var(--display); font-weight:600; font-size:calc(13px * var(--fs)); line-height:1.25; color:var(--ink); padding:0 0 7px 10px;}
-.ov-l{border-left:3px solid var(--indigo);}
-.ov-r{border-left:3px solid var(--zh);}
+body.night .ov-sides{--ov-left:#79B4FF; --ov-right:#FF858D;}
+.card-overview .ov-sides.ov-undecided{--ov-left:var(--ink-soft); --ov-right:var(--ink-faint);}
+.ov-sides:not(.ov-undecided) .ov-name.ov-l{color:var(--ov-left);}
+.ov-sides:not(.ov-undecided) .ov-name.ov-r{color:var(--ov-right);}
+.ov-sides .ov-name .ttip{color:inherit; text-decoration-color:currentColor;}
+.ov-l{border-left:3px solid var(--ov-left);}
+.ov-r{border-left:3px solid var(--ov-right);}
 .ov-cell{display:flex; flex-direction:column; gap:2px; padding:6px 0 7px 10px; border-top:1px solid var(--rule);}
 .ov-k{font-family:var(--mono); font-size:calc(9px * var(--fs)); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint);}
 .ov-v{line-height:1.45; color:var(--ink); overflow-wrap:anywhere;}
@@ -9577,8 +9581,8 @@ body.night .oi{--oi-d1:#3A4170; --oi-d2:#56609E; --oi-d3:#7A86C8; --oi-d4:#A6B1E
 .ov-v sup.fn{margin-left:1px;}
 .ov-bar{grid-column:1 / -1; display:flex; align-items:center; gap:8px; padding:2px 0 8px;}
 .ov-bar-n{flex:none; min-width:3.2ch; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); color:var(--ink-faint); text-align:center;}
-.ov-bar-track{flex:1; display:flex; height:8px; border-radius:4px; overflow:hidden; background:var(--zh);}
-.ov-bar-l{display:block; height:100%; background:var(--indigo); border-right:2px solid var(--card);}
+.ov-bar-track{flex:1; display:flex; height:8px; border-radius:4px; overflow:hidden; background:var(--ov-right);}
+.ov-bar-l{display:block; height:100%; background:var(--ov-left); border-right:2px solid var(--card);}
 .ov-bar-r{flex:1;}
 @media (max-width:420px){ .ov-sides{column-gap:10px;} .card-overview{padding:12px 12px 10px;} .ov-cell,.ov-name{padding-left:8px;} }
 .leadsto{margin-top:18px;}
@@ -12598,11 +12602,9 @@ body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
   padding:28px 3.7% 32px; border-radius:26px; min-height:256px;
   align-items:center; overflow:hidden; transform:none;
 }
-/* Keep the subject in the right-hand half as the panorama crops on phones.
-   The fade runs across the entire scene, behind both the title and counts. */
+/* Keep the subject in the right-hand half as the panorama crops on phones. */
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner:not(.hero){
-  background:linear-gradient(to right,#080E20E0,56%,#080E2000),
-    var(--illustration) 75% center / cover no-repeat var(--sky);
+  background:var(--illustration) 75% center / cover no-repeat var(--sky);
   text-shadow:0 1px 2px #080E20ED,0 1px 5px #080E20A6;
 }
 body[data-theme="spark"] #b-review:not(.hero)::before{content:none;}
@@ -12913,7 +12915,7 @@ body[data-theme="spark"] #gradebar .grade :is(.gl,.gi,.gk){color:inherit;}
   body[data-theme="spark"] .spark-caption{padding-right:8px;}
   body[data-theme="spark"] .spark-chip{padding:6px;}
   body[data-theme="spark"] .page .rv-banner .body{max-width:64%;}
-  /* Keep the estimate on the darker side of the panorama. */
+  /* Keep the estimate clear of the subject. */
   body[data-theme="spark"] .page .rv-banner:not(.hero) .rv-stack{width:85%; min-width:min-content;}
 }
 @media (min-width:641px) and (max-width:1024px){

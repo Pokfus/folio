@@ -224,6 +224,9 @@ value ≤64 characters and ≤10 words; every labelled row contains a number. Fo
   `Population` (historical estimate). Group every number of four digits or more with commas ("1,500"),
   or the site reads it as a year. Write them with `node .claude/set-template-dates.js <batch.json>`;
   `node .claude/template-cards.js` lists the cards of each kind.
+  For a battle or war overview, check the event’s result against the sources. Give `node .claude/set-overview.js`
+  the winning side’s exact name in `winner` so it goes first (blue, left) and the losing side second (red, right).
+  Use `null` when there is no clear winner. See “The Overview” in `docs/war-cards.md`.
 
 ### Sources
 

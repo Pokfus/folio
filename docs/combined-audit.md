@@ -76,6 +76,10 @@ card in another collection on the same subject. Then:
     pictures still to do with a verdict on each, and never work around the limit.
 11. **Optional parts, where the card has them or clearly should:** `quote` (verbatim, against the edition), `timeline`,
     `overview`, `war`, `family`, `places`, `locator`, `wiki`. Check each for truth, and use its own writer script.
+    For every battle or war overview, verify who won **this event** against the cited end and consequences.
+    Check that the winner is on the blue left and the loser on the red right, including all figures and leaders.
+    Use `set-overview.js` with `winner` equal to the winning side’s exact name, or `null` for a draw, disputed
+    result or ongoing conflict. The shared audit flags a missing or misplaced winner as `O.winner`.
     Coordinates are fetched, never typed. Do not write new Think-it-through sets; verify the ones there.
 12. **Glossary.** The entry must agree with the card on every date and fact; correct whichever is wrong. Find links on the
     card that open the wrong sense and fix them at the linker or by an opt-out.
@@ -105,7 +109,7 @@ hand-edit `data.js` or a generated file. A checker's false positive is recorded,
 4. **Run the checks in parallel groups**, each writing to its own file: `check-style.js`, `check-questions.js`,
    `test-card-plans.js`, `test-date-line.js`, `test-date-cites.js`, `test-difficulty.js`, `house-numbers.js --check`,
    `scholar-names.js --list`, `split-cards.js --check`, `split-glossary.js --check`, `migrate-places.js --check`,
-   `atlas-build/build-card-places.js --check`, `apply-wiki-links.js --check`, `check-families.js`, `check-docs.js`.
+   `atlas-build/build-card-places.js --check`, `apply-wiki-links.js --check`, `check-families.js`, `set-overview.js --check`, `check-docs.js`.
    If `app.js` changed, add `node --check app.js` and the suite that guards what changed. A failure that main has too
    is reported as such.
 5. **Close the report**: cards changed, factual errors corrected (old → new, with the source), answers retitled, sources

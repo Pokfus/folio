@@ -17,6 +17,7 @@ The two bullets below are as they stood in CLAUDE.md, verbatim.
   A **double tap** advances any quote in the running order and restarts the minute timer. The first
   tap waits 300 ms for a second. ArrowRight also advances the quote. Enter and Space flip it where
   possible and otherwise advance it. Caption links, text selection and drags retain their own actions.
+  The browser balances the lines of a wrapped quotation in either language.
   The figure has a fixed height for the current screen and font size. Its contents fade between quotes
   and languages or switch instantly with reduced motion. Oversized text can scroll within the figure.
   **The day's quote follows `QUOTE_ORDER`, not the array** (`quoteRunningOrder`): the same author never speaks
@@ -322,8 +323,8 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   `SPARK_STUDY_ART` and a full-bleed 4:1 panorama at `spark/study/<id>.webp`. Match the rounded shapes
   and simple shading of Spark's chest and the layered scenery in `spark/history.svg`. Centre the
   subject about three quarters of the way across the scene and leave room around it for the phone
-  crop. Give each scene its own palette. CSS adds the smooth fade across the full width behind
-  the title and counts. `test-review-decks.js` covers both layouts.
+  crop. Give each scene its own palette. The full scene stays visible without a horizontal fade.
+  Text shadows and a shaded lower edge behind the phone counts keep the words legible. `test-review-decks.js` covers both layouts.
 - **The streak ribbon** (`streakRibbonHTML`) sits under the banner on every non-fresh page: a 3-column
   grid at every width (a flex row wrapped at desktop and looked broken), drawing **the current week
   only, at every width** (Oct 2026, on request), with its **chest cell at the end**
