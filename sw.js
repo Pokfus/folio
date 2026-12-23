@@ -64,6 +64,7 @@ const SHELL = [
   "./spark/horizon.svg",
   "./spark/flight.svg",
   "./spark/greeting.webp",
+  "./spark/study/book.webp",   // collection illustrations are cached on use or with a saved collection
   "./spark/telescope.webp",
   "./spark/book.webp",
   "./spark/potion.webp",
@@ -184,7 +185,11 @@ self.addEventListener("fetch", (e) => {
             }
             return res;
           })
-          .catch(() => hit);            // offline: the cached copy is the answer
+          .catch(() => {
+            // A first visit to an unsaved collection offline can still show the study book.
+            if (!hit && url.pathname.includes("/spark/study/")) return c.match("./spark/study/book.webp");
+            return hit;
+          });
         return hit || net;              // cached copy now, fresh copy for next time
       })
     )

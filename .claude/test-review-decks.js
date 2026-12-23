@@ -127,6 +127,42 @@ const SETTINGS = {
   // three cards already studied → past the first-run hero, and Folio level 2 (which is two decks)
   const seeded = { active: [deckA, deckB], settings: SETTINGS, cards: { a: done(), b: done(), c: done() } };
 
+  // Spark follows the first row contributing to the banner, even when a fold changes
+  // which daily allowance applies. The saved order deliberately differs from Home.
+  {
+    const page = await newPage({
+      settings: { ...SETTINGS, theme: "spark", animations: false },
+      active: ["astro", "geo-world", "egypt", "eg-early"],
+      deckOpts: { egypt: { newPerDay: 0 } },
+    });
+    await page.goto(base + "#home");
+    const fold = page.locator('.active-deck[data-review="egypt"] .dk-chev');
+    await fold.waitFor();
+    const art = () => page.locator("#b-review").evaluate(async (banner) => {
+      const style = getComputedStyle(banner);
+      const src = style.backgroundImage.match(/url\("([^"]*\/spark\/study\/([\w-]+)\.webp)"\)/);
+      if (!src || !style.backgroundSize.includes("cover")) return "";
+      const image = new Image();
+      image.src = src[1];
+      await image.decode();
+      return image.naturalWidth >= 3 * image.naturalHeight ? src[2] : "";
+    });
+    check("Spark passes a finished collection and follows Home's order", await art() === "geo-world");
+    await fold.click();
+    check("a subdeck with new cards brings back its collection's illustration", await art() === "egypt");
+    await page.setViewportSize({ width: 390, height: 844 });
+    check("the same panorama fills the whole phone banner", await art() === "egypt");
+    await fold.click();
+    check("folding the deck restores the next illustration on the phone", await art() === "geo-world");
+    for (const [id, next] of [["geo-world", "astro"], ["astro", "book"]]) {
+      await page.locator('.active-deck[data-review="' + id + '"]').dispatchEvent("contextmenu");
+      await page.locator('.dm-item[data-act="skip"]').dispatchEvent("click");
+      await page.locator('.active-deck[data-review="' + id + '"] .dkc-new.dkc-zero').waitFor({ state: "attached" });
+      check("after skipping " + id + " Spark shows " + next, await art() === next);
+    }
+    await page.close();
+  }
+
   /* ================= 1. the Library ================= */
   {
     const page = await newPage(seeded);
