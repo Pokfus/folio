@@ -910,9 +910,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Old Saint Peter's: built (founder and dates debated) / Charlemagne crowned / demolished in stages | c. 320 – 360 CE / 25 December 800 CE / from 1506 | `rm-593` |
 | the Arch of Constantine: the victory / dedicated | 28 October 312 CE / 315 CE, or 316 CE | `rm-594` |
 | Constantine II: born / Caesar / Augustus / killed | c. 316 CE / 1 March 317 CE / 9 September 337 CE / April 340 CE | `rm-595` |
-| Constantius II: born / Augustus / sole ruler / died | 7 August 317 CE / 9 September 337 CE / 353 CE / 361 CE (5 October in Ammianus, 3 November in Livius) | `rm-596` |
+| Constantius II: born / Augustus / sole ruler / died | 7 August 317 CE / 9 September 337 CE / 353 CE / 361 CE (3 November, as Socrates has it; 5 October in Ammianus’s text) | `rm-596` |
 | Julian: born / Caesar / reigned / died | 331 CE / 6 November 355 CE / 360 – 363 CE / 26 June 363 CE | `rm-597` |
-| the School Edict | 17 June 362 CE | `rm-598` |
+| the School Edict: the law / reversed | 17 June 362 CE / 364 CE | `rm-598` |
 | Julian's Persian expedition: set out / Julian died / the peace | 5 March 363 CE / 26 June 363 CE / 363 CE | `rm-599` |
 | Valentinian I: born / proclaimed / named Valens co-ruler / died | 321 CE / 25 February 364 CE / 28 March 364 CE / 17 November 375 CE | `rm-600` |
 | the Tervingi: Constantine's treaty (one reconstruction) / peace with Valens / crossed the Danube | 332 CE / 369 CE / 376 CE | `rm-601` |
