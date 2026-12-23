@@ -41,7 +41,13 @@ const NO_SOURCE_TERM = {
   "Al-Kindi": "On First Philosophy has no article",
   "Al-Ghazali": "Ayyuha'l-Walad has no article",
 };
-const WRONG = ["Helen_of_Troy", "Nu_(mythology)", "Starets", "Scroll", "Republic", "Philosophy", "Ptolemy_I_Soter"];
+// These individual citations have no dedicated work to link. Other works by the same author still have to link.
+const UNLINKED_CITATIONS = new Set([
+  "Letter to Carl Seelig, 11 March 1952",
+  "West India Emancipation, Canandaigua (1857)",
+  "Anonymous variant in The Dodge Idea, reprinted in 1914",
+]);
+const WRONG = ["Helen_of_Troy", "Nu_(mythology)", "Starets", "Scroll", "Republic", "Philosophy", "Ptolemy_I_Soter", "Treaty_of_Canandaigua", "India", "Krishna"];
 
 const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "utf8"); const i = a.indexOf("const SHIPPED_QUOTES = ["), j = a.indexOf("\n  ];", i); return new Function("return " + a.slice(a.indexOf("[", i), j + 4))(); })();
 
@@ -67,7 +73,8 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
     });
     heights.add(await page.locator(".daily-quote").evaluate((el) => el.offsetHeight));
     if (r) seen.set(r.q, r);
-    await page.clock.runFor(61000);
+    // Sample once per minute. An extra second per step eventually skips a quote as the pool grows.
+    await page.clock.runFor(60000);
   }
   check("the running order showed every shipped quote", seen.size === SHIPPED.length, seen.size + " of " + SHIPPED.length);
   check("every quote occupies the same height", heights.size === 1);
@@ -79,7 +86,7 @@ const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "u
   const noA = [], noS = [], wrong = [], unknown = [];
   for (const r of seen.values()) {
     if (!r.ak.length && !NO_AUTHOR_TERM[r.a]) noA.push(r.a);
-    if (r.s && !r.sk.length && !NO_SOURCE_TERM[r.a]) noS.push(r.a + " | " + r.s);
+    if (r.s && !r.sk.length && !NO_SOURCE_TERM[r.a] && !UNLINKED_CITATIONS.has(r.s)) noS.push(r.a + " | " + r.s);
     r.ak.concat(r.sk).filter((k) => WRONG.includes(k)).forEach((k) => wrong.push(r.a + " → " + k));
     r.bad.forEach((k) => unknown.push(r.a + " → " + k));
   }
