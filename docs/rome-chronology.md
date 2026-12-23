@@ -901,10 +901,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Nicene Creed: issued / enlarged | 325 CE / 381 CE (by tradition, first attested at Chalcedon in 451) | `rm-584` |
 | "Arianism" (its opponents' label): the dispute began / condemned at Nicaea / outlawed in the empire / given up by the Visigoths of Spain | c. 318 CE (condemned at Alexandria by 320 or 321) / 325 CE / 381 CE / 589 CE | `rm-585` |
 | Constantinople: consecrated / dedicated / taken by the Ottomans | 8 November 324 CE / 11 May 330 CE / 29 May 1453 | `rm-586` |
-| the solidus: the Trier issue / the weighing law / the city weighers / a new standard | 310 – 313 CE / 19 July 325 CE / 23 April 363 CE / 1092 | `rm-587` |
-| the magister militum in the eastern Notitia | c. 395 CE (also dated c. 450 CE) | `rm-588` |
+| the solidus: first struck, at Trier / the weighing law / the city weighers / reformed under Alexius I | c. 310 CE / 19 July 325 CE / 23 April 363 CE / 1092 | `rm-587` |
+| the magister militum: created (probably) / in the eastern Notitia | the 320s CE, under Constantine I / c. 395 CE (also dated to the 440s CE) | `rm-588` |
 | comitatenses named in a law | 17 June 325 CE | `rm-589` |
-| the magister officiorum: named in a law / gained the arsenals | 320 or 321 CE / 396 CE | `rm-590` |
+| the magister officiorum: named in a law / in charge of the arsenals / Boethius appointed | 320 or 321 CE / by 390 CE / 522 CE | `rm-590` |
 | the colonate (a modern name): the oldest law | 332 CE | `rm-591` |
 | the Lateran Basilica: begun / the synod / remodelled | c. 313 CE / 2 October 313 CE / 1650 | `rm-592` |
 | Old St Peter's: the apse rebuilt / demolished | after 337 CE (Gem; the founding is debated) / 1506 – 1615 | `rm-593` |
@@ -1580,10 +1580,10 @@ rm-582: 324
 rm-583: 325
 rm-584: 325; 381
 rm-585: 318; 325; 381; 589
-rm-586: 324; 330; 359; 1453
-rm-587: 310; 313; 325; 1092
+rm-586: 324; 330; 1453
+rm-587: 310; 1092
 rm-589: 325
-rm-590: 320; 321; 396
+rm-590: 320; 321; 522
 rm-591: 332; 438; 534
 rm-592: 313; 1650
 rm-593: 337; 1506; 1615
