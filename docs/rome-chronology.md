@@ -882,9 +882,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 |---|---|---|
 | Diocletian: proclaimed / sole ruler / abdicated / died | 20 November 284 CE / 285 CE / 1 May 305 CE / c. 311 – 313 CE | `rm-566` |
 | the Tetrarchy (a modern label): formed / the abdication / broke down | 1 March 293 CE (Galerius perhaps 21 May) / 1 May 305 CE / 306 – 313 CE | `rm-567` |
-| the Dominate (a modern label): dated from / the Milan panegyric | 284 CE / 291 CE | `rm-568` |
+| the Dominate (a modern label): dated from / the empire divided | 284 CE / 395 CE | `rm-568` |
 | the Laterculus Veronensis: contents / the manuscript | c. 314 CE (other dates argued, 297 to 320 CE) / c. 600 – 700 CE | `rm-569` |
-| the dioceses: the earliest list / the Notitia's list | c. 314 CE / c. 395 – 407 CE | `rm-570` |
+| the dioceses: the earliest list / most vicars abolished by Justinian | c. 314 CE / 535 – 536 CE | `rm-570` |
 | capitatio-iugatio: the edict in Egypt / the indiction epoch | 16 March 297 CE / 312 CE | `rm-571` |
 | the Edict on Maximum Prices | 301 CE (usual dating 20 November – 9 December 301 CE) | `rm-572` |
 | the Great Persecution: began / Galerius's edict / ended | February 303 CE / 30 April 311 CE / 313 CE | `rm-573` |
@@ -1562,9 +1562,9 @@ rm-564: 271; 401; 403
 rm-565: 232; 276; 282
 rm-566: 245; 284; 305; 311; 313
 rm-567: 293; 305; 313
-rm-568: 284
+rm-568: 284; 395
 rm-569: 314; 600; 700
-rm-570: 314; 395; 407
+rm-570: 314; 535; 536
 rm-571: 297; 312
 rm-572: 301
 rm-573: 303; 311; 313
