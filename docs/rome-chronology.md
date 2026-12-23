@@ -730,9 +730,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Didius Julianus: born / consul / reigned | 133 CE (Dio; the Historia Augusta implies 137 CE) / 175 CE / 28 March – 1 June 193 CE | `rm-538` |
 | Septimius Severus: born / reigned / died | 11 April 145 or 146 CE / 193 – 211 CE / 4 February 211 CE | `rm-539` |
 | the Battle of Lugdunum | 19 February 197 CE (the day from the Historia Augusta) | `rm-540` |
-| Legio II Parthica: raised / at Apamea | c. 197 CE / 217 – 218 CE | `rm-541` |
+| Legio II Parthica: raised / revolted at Apamea / killed Maximinus | c. 197 CE / 218 CE / 238 CE | `rm-541` |
 | Julia Domna: empress / mater castrorum / died | 193 – 211 CE / 195 CE / 217 CE | `rm-542` |
-| Eboracum: fortress founded / rebuilt / the court / a colonia by | c. 71 CE / 197 CE / 208 – 211 CE / 237 CE | `rm-543` |
+| Eboracum: fortress founded / rebuilt / the court / Severus dies / a colonia by | c. 71 CE / late 2nd century, perhaps 197 CE / 208 – 211 CE / 4 February 211 CE / 237 CE | `rm-543` |
 | Caracalla: born / reigned / died | 4 April 188 CE (from Dio's figures; Livius: 186 CE) / 211 – 217 CE / 8 April 217 CE | `rm-544` |
 | the Antonine Constitution | c. 212 CE (212 – 215 CE argued) | `rm-545` |
 | the Baths of Caracalla: begun / dedicated / aqueducts cut | c. 211 – 212 CE / 216 CE / 537 CE | `rm-546` |
@@ -1535,9 +1535,9 @@ rm-537: 126; 175; 193
 rm-538: 133; 175; 193
 rm-539: 145; 190; 193; 211
 rm-540: 197
-rm-541: 197; 217; 218
+rm-541: 197; 218; 238
 rm-542: 160; 193; 211; 195; 217
-rm-543: 71; 208; 211; 237; 306
+rm-543: 71; 211; 237; 306
 rm-544: 188; 211; 217
 rm-545: 212
 rm-546: 211; 212; 216; 537
