@@ -32148,6 +32148,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     { t: "The creation of a thousand forests is in one acorn.", a: "Ralph Waldo Emerson", s: "History, in Essays: First Series (1841)" },
     { t: "It is of great use to the sailor to know the length of his line, though he cannot with it fathom all the depths of the ocean.", a: "John Locke", s: "An Essay Concerning Human Understanding I.I.6" },
     { t: "Our business here is not to know all things, but those which concern our conduct.", a: "John Locke", s: "An Essay Concerning Human Understanding I.I.6" },
+    { t: "Knowledge can be conveyed, but not wisdom.", a: "Hermann Hesse", s: "Siddhartha, “Govinda” (1922)", g: { "Siddhartha": "Siddhartha_(novel)", "Govinda": "" },
+      o: { lang: "de", t: "Wissen kann man mitteilen, Weisheit aber nicht.", a: "Hermann Hesse", s: "Siddhartha, „Govinda“ (1922)" } },
+    // Cotton's edition numbers “Of the Education of Children” I.25, the French text I.26.
+    { t: "Truth and reason are common to every one, and are no more his who spake them first, than his who speaks them after.", a: "Michel de Montaigne", s: "Essays I.25, “Of the Education of Children”", g: { "Essays": "Essays_(Montaigne)" },
+      o: { lang: "fr", t: "La verité et la raison sont communes à un chacun, et ne sont non plus à qui les a dites premierement, qu’à qui les dict apres.", a: "Michel de Montaigne", s: "Essais I.26, « De l’institution des enfans »" } },
+    { t: "Books are the best of things, well used; abused, among the worst.", a: "Ralph Waldo Emerson", s: "The American Scholar (1837)" },
+    { t: "Education is only truth in a state of transmission.", a: "G. K. Chesterton", s: "What's Wrong with the World, part IV, ch. 5 (1910)" },
+    { t: "From an unchanging subject the attention inevitably wanders away.", a: "William James", s: "Talks to Teachers on Psychology, ch. 11" },
+    { t: "Success is counted sweetest by those who ne’er succeed.", a: "Emily Dickinson", s: "“Success is counted sweetest”, lines 1–2" },
   ];
   /* ---------- the running order the daily quote follows ----------
      The pool leans on a few voices — four of the twenty lines are Confucius, and in the array's own order

@@ -47,7 +47,7 @@ const UNLINKED_CITATIONS = new Set([
   "West India Emancipation, Canandaigua (1857)",
   "Anonymous variant in The Dodge Idea, reprinted in 1914",
 ]);
-const WRONG = ["Helen_of_Troy", "Nu_(mythology)", "Starets", "Scroll", "Republic", "Philosophy", "Ptolemy_I_Soter", "Treaty_of_Canandaigua", "India"];
+const WRONG = ["Helen_of_Troy", "Nu_(mythology)", "Starets", "Scroll", "Republic", "Philosophy", "Ptolemy_I_Soter", "Treaty_of_Canandaigua", "India", "Krishna"];
 
 const SHIPPED = (() => { const a = fs.readFileSync(path.join(ROOT, "app.js"), "utf8"); const i = a.indexOf("const SHIPPED_QUOTES = ["), j = a.indexOf("\n  ];", i); return new Function("return " + a.slice(a.indexOf("[", i), j + 4))(); })();
 

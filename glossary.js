@@ -16562,7 +16562,16 @@ window.GLOSSARY = {
 "My_Bondage_and_My_Freedom": "",
 "Talks_to_Teachers_on_Psychology": "",
 "Democracy_and_Education": "",
-"Science_&_Education_(Huxley)": ""
+"Science_&_Education_(Huxley)": "",
+"Hermann_Hesse": "",
+"Siddhartha_(novel)": "",
+"Michel_de_Montaigne": "",
+"Essays_(Montaigne)": "",
+"The_American_Scholar": "",
+"G._K._Chesterton": "",
+"What's_Wrong_with_the_World": "",
+"Emily_Dickinson": "",
+"Success_is_counted_sweetest": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24577,7 +24586,16 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "My_Bondage_and_My_Freedom": "1855",
 "Talks_to_Teachers_on_Psychology": "1899",
 "Democracy_and_Education": "1916",
-"Science_&_Education_(Huxley)": "1893"
+"Science_&_Education_(Huxley)": "1893",
+"Hermann_Hesse": "1877–1962",
+"Siddhartha_(novel)": "1922",
+"Michel_de_Montaigne": "1533–1592",
+"Essays_(Montaigne)": "1580–1595",
+"The_American_Scholar": "1837",
+"G._K._Chesterton": "1874–1936",
+"What's_Wrong_with_the_World": "1910",
+"Emily_Dickinson": "1830–1886",
+"Success_is_counted_sweetest": "19th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -52934,7 +52952,16 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "My_Bondage_and_My_Freedom": ["work","autobiography","slavery","abolitionism"],
 "Talks_to_Teachers_on_Psychology": ["work","psychology","education","united","states"],
 "Democracy_and_Education": ["work","education","philosophy","pragmatism"],
-"Science_&_Education_(Huxley)": ["work","science","education","england"]
+"Science_&_Education_(Huxley)": ["work","science","education","england"],
+"Hermann_Hesse": ["person","novelist","germany","literature"],
+"Siddhartha_(novel)": ["work","novel","literature","germany"],
+"Michel_de_Montaigne": ["person","philosopher","france","literature"],
+"Essays_(Montaigne)": ["work","philosophy","france","literature"],
+"The_American_Scholar": ["work","speech","education","united","states"],
+"G._K._Chesterton": ["person","writer","england","literature"],
+"What's_Wrong_with_the_World": ["work","education","society","england"],
+"Emily_Dickinson": ["person","poet","literature","united","states"],
+"Success_is_counted_sweetest": ["work","poem","literature","united","states"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
