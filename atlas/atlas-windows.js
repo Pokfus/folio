@@ -322,10 +322,10 @@
     const sibOf = sibCard || (!isGloss && !isWar && !pastLayer ? host.getAttribute("data-map-sib") || "" : "");
     /* THE SCOPE SWITCH (2026-11-18; Card / Collection since 2026-12-13, on request: "Card should only show the location or locations of that specific card. Collection should also
        show the other locations within the collection … the all option is removed"): "card" draws the card's own place(s) and no sibling (the empty sibling list, the card's own
-       river terms kept), "col" this collection's studied places too (locatorSiblings). CARD IS ALWAYS THE DEFAULT (2026-12-15, on request: "Ensure that Card is always the default"):
-       every window opens on Card and the switch changes that window only — nothing is remembered (the old per-viewer `folio.atlasWinScope` is cleared, never read). */
+       river terms kept), "col" this collection's studied places too (locatorSiblings). Remember the reader's last choice on this device. */
+    const scopeKey = "folio.atlasWinScope";
     let scope = "card";
-    try { localStorage.removeItem("folio.atlasWinScope"); } catch (e) { /* storage refused: nothing to clear */ }
+    try { if (sibOf && !isWar && !isGloss && localStorage.getItem(scopeKey) === "col") scope = "col"; } catch (e) { /* storage unavailable */ }
     const scopeNow = () => scope;
     const sibFor = () => { if (!sibOf) return { dots: [], termName: new Map(), own: new Set() }; const s = locatorSiblings(sibOf); return scopeNow() === "card" ? { dots: [], termName: s.termName, own: s.own } : s; };
     let sib = sibFor();
@@ -1365,6 +1365,7 @@
         const b = e.target.closest("[data-scope]"); if (!b) return; e.stopPropagation();
         if (b.dataset.scope === scope) return;
         scope = b.dataset.scope === "col" ? "col" : "card";
+        try { localStorage.setItem(scopeKey, scope); } catch (e) { /* the switch still works in this window */ }
         paint(); sib = sibFor(); marks.scopeBox = null; if (win) win.schedule();
       });
       ["pointerdown", "mousedown", "touchstart", "wheel"].forEach((t) => el.addEventListener(t, (e) => e.stopPropagation(), { passive: true }));   // a press on the switch is not a drag of the map

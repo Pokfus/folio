@@ -11,32 +11,14 @@ The two bullets below are as they stood in CLAUDE.md, verbatim.
 
 - **Home page** (`PAGES.home`): greeting → daily quote (`QUOTES` — world sources East and West, standard published
   translations only, no loose internet attributions; **its author and source text are glossary links on every quote** —
-  a new quote whose author or work has no term needs one written, or a reason in `test-daily-quote-gloss.js`; **clicking one flips it to the original** — text, speaker and
-  source from the entry's `o` block, `wireDailyQuote` swapping `hidden` on the `.dq-live`/`.dq-orig` spans, clicking
-  again returns to the site language. The swap **crossfades**: the words fade out (`dq-out`), the swap happens while
-  nothing is visible, the incoming ones are held at their start (`dq-in`, `transition:none` — removing the class is
-  what animates them) and the figure's height eases between the two languages (`dq-sizing` + an inline height, since
-  a Greek line and its English rarely wrap the same), so nothing cuts and the page below never jumps.
-  **The figure is also held at the height of its TALLER language** (`lockHeight`, Aug 2026, on request): both are
-  measured in one synchronous pass that never paints — swap the `hidden` attributes, read `offsetHeight`, swap
-  back — and the larger becomes a `min-height`, after which the flip moves nothing at all and the height easing
-  above is a no-op. It is **re-measured on a tick, on `document.fonts.ready` and on resize** (`_dqResize`, one
-  listener ever), because the i18n observer rewrites the quote after render for a non-English reader and a
-  webfont arriving re-wraps both languages. `DQ_FADE` /
-  `DQ_SIZE` in app.js must stay in step with the `.dq-*` transition durations in styles.css; a `busy` guard ignores
-  clicks mid-flight and `prefersReducedMotion()` swaps outright instead of waiting out the timings.
-  **THE WORDS ARE SELECTABLE, and the flip is guarded in JS rather than in CSS** (Aug 2026, on request).
-  `.dq-flip` carried **`user-select:none`** from the day it shipped — it is a button, and clicking it twice
-  to toggle back swept the `::selection` wash across the whole quote (the "it lights up" bug) — and the
-  trade was that the one thing on the home page a reader might want to copy could not be. So the rule is
-  gone and `wireDailyQuote` classifies the click instead, on TWO tests, both needed: a **live selection
-  inside the figure** (a sweep or a double-click always ends in a click, and flipping there takes the very
-  words away) and a press that **MOVED past `DQ_SLOP`** (a drag across empty space beside a short line
-  selects nothing, so there is no selection left to test). It is the same classification the book's own
-  tap-to-turn makes. The original carries **`notranslate`**, or the i18n engine would translate the
-  one thing on the page that must stay as written. A quote has an `o` only where the original wording is documented —
-  Bacon wrote in English, and Meditations VII.49's exact Greek could not be verified, so both render exactly as before
-  with no `dq-flip` class, no cursor and no handler; **don't fill those in from memory**.
+  a new quote whose author or work has no term needs one written, or a reason in `test-daily-quote-gloss.js`; **a single tap on the quote flips it to the original** when
+  the entry has an `o` block. `wireDailyQuote` toggles `hidden` on the `.dq-live` and `.dq-orig` spans.
+  The original carries `notranslate`. Only supply it where the wording is documented.
+  A **double tap** advances any quote in the running order and restarts the minute timer. The first
+  tap waits 300 ms for a second. ArrowRight also advances the quote. Enter and Space flip it where
+  possible and otherwise advance it. Caption links, text selection and drags retain their own actions.
+  The figure has a fixed height for the current screen and font size. Its contents fade between quotes
+  and languages or switch instantly with reduced motion. Oversized text can scroll within the figure.
   **The day's quote follows `QUOTE_ORDER`, not the array** (`quoteRunningOrder`): the same author never speaks
   two days running and never more than twice in any seven days — in array order Confucius held the page for four
   days straight. The order is laid on a **circle** of `QUOTES.length` days and checked on every arc of it, wrap

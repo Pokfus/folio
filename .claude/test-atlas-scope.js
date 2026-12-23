@@ -4,7 +4,7 @@
    Guards `mountScope` / `sibFor` in atlas/atlas-windows.js. Also checks a person's birth and death places (`locator.also` with a role) are drawn
    and named on wh-380. Since 2026-11-19 also: a studied sea (the Aegean, gr-001) is a name and never a dot, a studied mountain (Olympus, gr-905) is the peak triangle
    on every other Greek card's window, "Discovered!" stands after the section's heading (not over the switch), and at night the chosen half of the switch wears the
-   relief button's pressed colours. Since 2026-12-15: Card is always the default (nothing remembered), and every window's full-screen button and X (`mountFull`). Uses playwright (NODE_PATH, as CI). */
+   relief button's pressed colours. Also checks the saved choice and every window's full-screen button and X (`mountFull`). Uses playwright (NODE_PATH, as CI). */
 "use strict";
 const fs = require("fs"), path = require("path"), http = require("http");
 const ROOT = path.join(__dirname, "..");
@@ -43,15 +43,15 @@ const srv = http.createServer((rq, rs) => {
   for (let i = 0; i < 3; i++) { await wheelOut(); await page.waitForTimeout(400); }   // out to the whole of Italy and Greece
   await page.waitForTimeout(1500);
   const a0 = await state();
-  check("a card window carries the scope switch, Card and Collection, Card on (Card is always the default, 2026-12-15)", !!a0.scope && a0.scope.join() === "card*,col", JSON.stringify(a0.scope));
+  check("a card window carries the scope switch, Card and Collection, Card on for a new reader", !!a0.scope && a0.scope.join() === "card*,col", JSON.stringify(a0.scope));
   await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);
   await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
   await page.waitForTimeout(1500);
   const a = await state();
   check("Collection can be chosen", a.scope.join() === "card,col*" && a.marks >= a0.marks, a0.marks + " → " + a.marks);
   await up("gr-008"); await page.waitForTimeout(800);
-  check("a new window opens on Card again, whatever the last one chose", (await state()).scope.join() === "card*,col");
-  await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);
+  check("the next card opens on Collection after reload", (await state()).scope.join() === "card,col*");
+  await page.waitForTimeout(1500);
   await page.evaluate(() => { const h = document.querySelector(".card-loc .map-card"); h._folioMap.pan(0, 0); });
   await page.waitForTimeout(1500);
   const g0 = await state();
@@ -69,13 +69,13 @@ const srv = http.createServer((rq, rs) => {
   await page.waitForTimeout(1500);
   const bCard = await state();
   check("Card is chosen, and draws no more than Collection", bCard.marks <= a.marks && bCard.scope.join() === "card*,col", a.marks + " → " + bCard.marks);
-  check("…and nothing is remembered (no per-viewer key)", await page.evaluate(() => localStorage.getItem("folio.atlasWinScope")) === null);
+  check("switching back saves Card", await page.evaluate(() => localStorage.getItem("folio.atlasWinScope")) === "card");
   await page.click(".card-loc .mc-scope [data-scope=col]"); await page.waitForTimeout(1500);
   const c = await state();
   check("Collection again shows the collection's places", c.marks === a.marks, a.marks + " vs " + c.marks);
-  await page.evaluate(() => localStorage.setItem("folio.atlasWinScope", "col"));
+  await page.click(".card-loc .mc-scope [data-scope=card]");
   await up("rm-008"); await page.waitForTimeout(800);
-  check("a stored choice of the old switch is ignored: Card", (await state()).scope.join() === "card*,col");
+  check("the next window remembers Card", (await state()).scope.join() === "card*,col");
   await up("wh-380");
   const d = await state();
   check("a person's window names the birth and the death places", d.names.indexOf("Lumbini") >= 0 && d.names.indexOf("Kushinagar") >= 0, d.names.join(", "));
