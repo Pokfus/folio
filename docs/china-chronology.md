@@ -15,9 +15,9 @@ actually read; nothing here is carried over from the bulk-written cards unchecke
 card whose date line does not carry its pinned figures. `node .claude/check-cnh-spellings.js` reads the
 Spellings table and reports any variant a card's own voice uses.
 
-**The date lines of the cards about one individual human are PROTECTED** (`docs/china-refinement-audit.md`,
-"Protected date lines"): they are refined in another thread, and this file pins them to their lines as they
-stand. A row below never moves a protected line.
+**Personal edits are open to correction.** Apply the current audit rules to every card. Older snapshots
+below describe previous batches. Update the chronology, pins, timelines, glossary and affected cards in
+every collection together when the evidence supports a change.
 
 ## Conventions
 
@@ -29,7 +29,7 @@ stand. A row below never moves a protected line.
 | an approximate range | `c. 1250 – 1046 BCE` | `c. 1250 – c. 1046 BCE` | a `c.` inside a range breaks the era's leftward carry |
 | a century | `c. 300 – 200 BCE` | `3rd century BCE` on the line | a century alone yields no sort year; in prose "the 3rd century BCE" is fine. No decade either, on the line or as a value |
 | a dynasty's dates | the conventional dates, e.g. Shang `c. 1600 – 1046 BCE`, with whose convention it is in prose | a dynasty's dates as if recorded | dynastic dates are conventions; the Xia's are inferred, the Shang's earlier reigns are not fixed (`docs/china-card-plan.md`, "Names, dates and romanisation") |
-| a legendary date | `Traditional` as the label, e.g. `Traditional` `2357 BCE`; the prose names whose reckoning it is | `Reigned 2357 BCE` as if recorded, `after 2070 BCE` | the sage kings' and the Xia's years are later reckonings (the received chronologies, the *Bamboo Annals*, Liu Xin's), not records — on a NON-protected card; a protected line stays as it stands |
+| a legendary date | `Traditional` as the label, e.g. `Traditional` `2357 BCE`; the prose names whose reckoning it is | `Reigned 2357 BCE` as if recorded, `after 2070 BCE` | the sage kings' and the Xia's years are later reckonings (the received chronologies, the *Bamboo Annals*, Liu Xin's), not records |
 | the Xia–Shang–Zhou Chronology Project's dates | `c. 2070 – 1600 BCE` with the prose saying it is the Project's (2000) figure, and contested | the Project's years as fact | the Project is itself a subject of the collection (`cnh-065`) and its dates are argued |
 | the first securely dated year | `841 BCE`, the Gonghe regency, said so where it matters | an earlier year given the same weight | the transmitted record's continuous year count begins there (Sima Qian's chronological tables); every earlier year is a reconstruction |
 | the Shang kings before Wu Ding | no reign years; a reign is placed in order, not dated | a converted regnal year | only from Wu Ding on do the oracle bones give a dated anchor, and even his years are a reconstruction |
@@ -44,9 +44,8 @@ stand. A row below never moves a protected line.
 Questions carry **no dates at all** — no year, century, millennium or decade. Period names (the Neolithic,
 the Shang, the Warring States) are fine.
 
-A date line's label is ≤ 16 characters and names **no place and no man** (on a non-protected card): `Attested`,
-not `In the Huainanzi`; `Traditional`, not `Sima Qian's date`. Its values only date: no counts ("17 kings",
-"81 brothers"), no "before / after / from / to" values. Those go in prose.
+A date line's label is ≤ 16 characters and names **no place and no man**: `Attested`,
+not `In the Huainanzi`; `Traditional`, not `Sima Qian's date`. Use the four key facts in `docs/date-lines.md`, including non-numeric facts.
 
 ## Spellings
 
@@ -291,15 +290,15 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | Fuxi: traditional reign opening / also dated | 3322 BCE / 2852 BCE | Legge; Mayers (`cnh-005`) |
 | the *Yijing*'s commentaries (Fuxi's trigrams, Shennong's plough) | c. 500 – 100 BCE | Stanford Encyclopedia (`cnh-005`, `cnh-006`) |
 | Shennong: traditional date / the *Shennong bencao jing* compiled | 2737 BCE / 25 – 220 CE | Mayers; the SEP (`cnh-006`) |
-| Chiyou: placed by the chronologers (protected line) | c. 2700 – 2600 BCE | Legge (`cnh-008`) |
-| Yao's accession in the later traditional chronology (protected line) | 2357 BCE | Bodde; Mayers (`cnh-010`) |
+| Chiyou: placed by the chronologers | c. 2700 – 2600 BCE | Legge (`cnh-008`) |
+| Yao's accession in the later traditional chronology | 2357 BCE | Bodde; Mayers (`cnh-010`) |
 | the *Shanhaijing*: no single date — its oldest parts c. 400 – 300 BCE in one account; existing by c. 100 BCE | c. 400 – 300 BCE / c. 100 BCE | Dorofeeva-Lichtmann; the BEFEO account (`cnh-017`, `cnh-019`, `cnh-020`) |
 | the Bin Gong xu cast (the earliest mention of Yu and the flood) | c. 900 – 800 BCE | Cook 2013; Chen 2019 (`cnh-012`, `cnh-013`) |
 | Chang'e: the oldest version (the Wangjiatai *Guicang* slips) / told in the *Huainanzi* | c. 250 BCE / 139 BCE | `cnh-015` |
 | the Queen Mother: the *Zhuangzi* / the mass cult / paired with the King Father of the East | c. 400 – 300 BCE / 3 BCE / middle of the 2nd century CE | Suhadolnik 2015 (`cnh-020`) |
 | Kunlun: written of as the source of the Yellow River / hills near Khotan given the name | c. 300 – 100 BCE / under Emperor Wu, 141 – 87 BCE | Dorofeeva-Lichtmann 2012; Hirth 1917 (`cnh-019`) |
-| Shun's accession in the great annals' system (protected line) / the *Bamboo Annals*' | 2255 BCE / 2042 BCE | `cnh-011` |
-| the Xia opens in the received systems (protected line) | 2205 BCE / 1989 BCE | `cnh-012` |
+| Shun's accession in the great annals' system / the *Bamboo Annals*' | 2255 BCE / 2042 BCE | `cnh-011` |
+| the Xia opens in the received systems | 2205 BCE / 1989 BCE | `cnh-012` |
 | Kuafu recorded in the *Shanhaijing* | c. 100 BCE | Dorofeeva-Lichtmann 1995 (`cnh-016`); a year in the Yellow Emperor's age is no longer given |
 | Penglai first attested (the *Shiji* finished) | c. 91 BCE | Mayers (`cnh-021`) |
 | the Eight Immortals grouped (13th-century plays) | c. 1200 – 1300 CE | Zhang 2019; Yetts 1922 (`cnh-022`) |
@@ -354,13 +353,13 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 |---|---|---|
 | the Shang (the Chronology Project's) / the last capital | c. 1600 – 1046 BCE / c. 1250 – 1046 BCE | Chen 2023; Campbell 2014 (`cnh-066`) |
 | the Basic Annals of Yin written | c. 100 BCE | `cnh-067` |
-| Tang of Shang (protected line) | c. 1600 BCE, by modern estimate; also 1554 BCE | Major and Cook 2017; Schneewind 2022 (`cnh-068`) |
+| Tang of Shang | c. 1600 BCE, by modern estimate; also 1554 BCE | Major and Cook 2017; Schneewind 2022 (`cnh-068`) |
 | Yinxu occupied / the first digs / World Heritage | c. 1250 – 1046 BCE / 1928 – 1937 / 2006 | Zhang et al. 2017; Niu 2018; UNESCO (`cnh-069`) |
 | Shang bronze inscriptions cast | c. 1300 – 1046 BCE | `cnh-070` |
 | oracle bone script in use / identified | c. 1250 – 1046 BCE / 1899, by Wang Yirong | Ottaviano et al. 2026; Liu et al. 2021 (`cnh-071`) |
 | Shang divination inscribed | c. 1250 – 1046 BCE | Flad 2008; Fracasso 2013 (`cnh-072`) |
-| Wu Ding (protected line) | c. 1250 – 1192 BCE, often given; some later or shorter | Major and Cook 2017; Schwartz 2019 (`cnh-073`) |
-| Fu Hao's death (protected line) / her tomb buried / excavated | c. 1200 BCE / c. 1200 BCE / 1976 | Yang 2014; Thote and Bagley 2004; Ebrey (`cnh-074`, `cnh-075`) |
+| Wu Ding | c. 1250 – 1192 BCE, often given; some later or shorter | Major and Cook 2017; Schwartz 2019 (`cnh-073`) |
+| Fu Hao's death / her tomb buried / excavated | c. 1200 BCE / c. 1200 BCE / 1976 | Yang 2014; Thote and Bagley 2004; Ebrey (`cnh-074`, `cnh-075`) |
 | Shang kingship / Shangdi first attested / ancestor worship recorded | c. 1600 – 1046 BCE / c. 1250 BCE / c. 1250 – 1046 BCE | Clark and Sidharta 2026; Zhang et al. 2016 (`cnh-076`, `cnh-077`, `cnh-078`) |
 | human sacrifice in the late Shang record / Xibeigang in use | c. 1250 – 1046 BCE | Zhang et al. 2016; Mizoguchi and Uchida 2018 (`cnh-079`, `cnh-080`) |
 | Chinese ritual bronzes made / piece-mould casting: first vessels, main use | c. 1600 – 221 BCE / c. 1600 – 1500 BCE, c. 1600 – 256 BCE | Liu et al. 2020; Peng 2024; Song et al. 2026 (`cnh-081`, `cnh-082`) |
@@ -382,7 +381,7 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 
 ## Western Zhou, Eastern Zhou and Qin (the second hundred)
 
-Filled batch by batch from `cnh-101` (B11 on). **The protected lines** of the second hundred's individuals
+Filled batch by batch from `cnh-101` (B11 on). The earlier snapshots of the second hundred's individuals
 (`cnh-102`, `113`–`115`, `132`, `133`, `135`–`137`, `147`–`149`, `151`, `159`, `166`–`168`, `174`, `182`, `186`, `189`,
 `192`, `195`) are pinned below and are not rows of this table. *(Dec 2026: the protection is void for `cnh-101`–`200`:
 the full audit rewrote every data section to four checked rows, and the pins below follow it; `docs/full-audits/cnh-101-200.md`.)*
@@ -472,7 +471,7 @@ the full audit rewrote every data section to four checked rows, and the pins bel
 
 ## Western Han, Xin, Eastern Han and Three Kingdoms (the third hundred)
 
-Filled batch by batch from `cnh-201` (B21 on). **The protected lines** of the third hundred's individuals
+Filled batch by batch from `cnh-201` (B21 on). The earlier snapshots of the third hundred's individuals
 (`cnh-206`, `210`, `215`, `216`, `220`, `223`, `226`, `228`, `229`, `237`, `240`, `246`, `254`, `257`, `259`, `261`–`263`,
 `265`, `269`–`272`, `274`, `278`, `280`, `281`, `285`, `286`, `289`, `292`, `294`) are pinned below to their lines as they
 stood on main on 2026-11-12 (the years only; ages, days and months left out), and are not rows of this table.
@@ -629,7 +628,7 @@ below like the others, to the years that a source opened for the audit prints.
 | the Han Canal dug | 486 BCE | Theobald, yunhe (`cnh-350`) |
 | the Shanyang Canal | 587 CE | Theobald, yunhe (`cnh-350`) |
 | the Tongji, Yongji and Jiangnan canals | 605 / 608 / by 610 CE | Sui shu 3; Lee (`cnh-350`) |
-| the Yuan route Beijing–Hangzhou | 1283–1293 (Tonghui Canal 1291) | Huang et al.; Theobald (`cnh-350`) |
+| the Yuan route Beijing–Hangzhou | Jizhou Canal begun 1276, main work 1283–1293 (Tonghui Canal 1291) | Huang et al.; Theobald (`cnh-350`) |
 | World Heritage | 2014 | UNESCO (`cnh-350`) |
 | the Goguryeo–Sui War: the four invasions / the Salsu rout | 598, 612, 613 and 614 CE / 612 CE; 305,000 sent and 2,700 returned are the Suishu’s figures | Yang 2023, 5; Xiong 2006, 21; the Suishu 4, 61 (`cnh-351`) |
 | the Sui walls: first work / repairs / the great levy / the later levy | 581 CE / 586 and 587 CE / 607 CE / 608 CE (585 for Cui Zhongfang’s wall is not in the Suishu) | the Suishu 1, 3, 60; McGeary 2022 (`cnh-352`) |
@@ -830,7 +829,7 @@ Filled batch by batch from `cnh-501` (B51 on) and rewritten by the audit of Dece
 (`docs/full-audits/cnh-501-600.md`). The individuals' lines of this hundred are no longer protected: every year below, the
 rulers' reigns included, rests on a page that was opened, and exact days stay off a card unless a page prints them.
 Dates already set elsewhere that this hundred must agree with: the Yuan driven north 1368 (`cnh-483`), Khanbaliq taken
-1368 (`cnh-487`), the Grand Canal's northern rebuild 1283 – 1293 (`cnh-350`), the two-tax system superseded by the
+1368 (`cnh-487`), the Grand Canal's northern rebuild 1276 – 1293 (`cnh-350`), the two-tax system superseded by the
 single whip 1581 (`cnh-381`), the examinations ended 1905 (`cnh-348`, `cnh-427`).
 
 | event | the collection says | source |
@@ -915,7 +914,7 @@ single whip 1581 (`cnh-381`), the examinations ended 1905 (`cnh-348`, `cnh-427`)
 
 ## The Republic at war to Taiwan (the seventh hundred)
 
-Filled batch by batch from `cnh-601` (B61 on). **The protected lines** of the seventh hundred's individuals
+Filled batch by batch from `cnh-601` (B61 on). The earlier snapshots of the seventh hundred's individuals
 (`cnh-605`, `608`, `615`, `616`, `648`, `674`, `677`, `678`) are pinned below to their lines as they stood on main on 2026-11-19
 (the years only; ages, days and months left out), and are not rows of this table; `cnh-675` (the Gang of Four) names a group
 and is audited as an ordinary card. Dates already set elsewhere that this hundred must agree with: the Republic's constitution
@@ -1022,7 +1021,7 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 
 Filled batch by batch from `cnh-701` (B71 on). The eighth hundred leaves the dynastic order: it is the themed decks on the imperial
 state (`cn-government`), society and everyday life (`cn-society`) and the peoples and frontiers (`cn-peoples`), so a card here often
-dates an institution across several dynasties. **The protected lines** of its two individuals (`cnh-733` Empress Dowager Feng,
+dates an institution across several dynasties. The earlier snapshots of its two individuals (`cnh-733` Empress Dowager Feng,
 `cnh-781` Altan Khan) are pinned below to their lines as they stood on main on 2026-11-19 (the years only; ages, days and months
 left out), and are not rows of this table. Dates already set elsewhere that this hundred must agree with: the Qin unification 221
 BCE and the empire's end, the abdication of 12 February 1912 (`cnh-191`, `cnh-575`); the examinations ended 1905 (`cnh-348`,
@@ -1109,8 +1108,7 @@ BCE and the empire's end, the abdication of 12 February 1912 (`cnh-191`, `cnh-57
 Filled batch by batch from `cnh-801` (B81 on). The ninth hundred is three themed decks: land, trade and money (`cn-economy`),
 Chinese philosophy (`cn-thought`) and religion and ritual (`cn-religion`), so a card here often dates a text, a school or a cult
 across several dynasties, and a text is dated by its making or its first attestation, never by its traditional author's life.
-**The protected lines** of its thirty-three individuals (the thinkers, the translators and the founders, listed in
-`docs/china-refinement-audit.md`, "Protected date lines") are pinned below to their lines as they stood on main on 2026-11-19
+The earlier snapshots of its thirty-three individuals (the thinkers, the translators and the founders) are pinned below to their lines as they stood on main on 2026-11-19
 (the years only; ages, days and months left out), and are not rows of this table. Dates already set elsewhere that this hundred
 must agree with: the Qin unification 221 BCE (`cnh-191`); the supremacy of Confucianism 136 BCE (`cnh-238`) and Dong Zhongshu
 (`cnh-237`); the White Horse Temple's traditional 68 CE (`cnh-267`); the Northern Wei 386 – 534 CE (`cnh-330`); the Grand Canal's
@@ -1143,16 +1141,16 @@ Wang Yangming (`cnh-528`); the Treaty of Nanking 29 August 1842 (`cnh-562`); the
 | Yunnan copper: mining promoted / state control / supplied the mints / peak output | 1682 / 1705 / 1738 / 1764 | Giersch; Dunstan; von Glahn (`cnh-823`) |
 | the Great Divergence dated / also dated | 1700 – 1750 / 1800 | Broadberry, Guan and Li; Goldstone (`cnh-825`) |
 | the Hundred Schools flourished | c. 500 – 221 BCE | the card's sources (`cnh-827`) |
-| Confucius: born / the rites with Qi / died | 551 BCE, traditional (also 552 BCE) / 500 BCE / 479 BCE | Sima Qian; the card's sources (`cnh-828`; protected) |
+| Confucius: born / the rites with Qi / died | 551 BCE, traditional (also 552 BCE) / 500 BCE / 479 BCE | Sima Qian; the card's sources (`cnh-828`) |
 | the *Analects*: compiled, by tradition / the Haihun tomb copy | 479 BCE / 59 BCE | Ban Gu; the card's sources (`cnh-829`) |
 | the *Zhongyong* composed / attested / the exam decree | c. 300 – 200 BCE / c. 100 BCE / 1313 | Eno; Legge; Mailla (`cnh-853`; with `cnh-491`) |
-| Mencius: born / died | c. 372 BCE / c. 289 BCE | the card's sources (`cnh-834`; protected) |
-| Xunzi: born / died | c. 310 BCE / 238 BCE, or later | the card's sources (`cnh-835`; protected) |
-| Laozi: born, by tradition | 604 BCE | Legge (`cnh-837`; protected) |
+| Mencius: born / died | c. 372 BCE / c. 289 BCE | the card's sources (`cnh-834`) |
+| Xunzi: born / died | c. 310 BCE / 238 BCE, or later | the card's sources (`cnh-835`) |
+| Laozi: born, by tradition | 604 BCE | Legge (`cnh-837`) |
 | the Guodian slips buried / excavated | c. 300 BCE / 1993 | Kirkland; the SEP (`cnh-838`) |
-| Zhuangzi: born / died | c. 369 BCE / c. 298 BCE | the IEP (`cnh-842`; protected) |
+| Zhuangzi: born / died | c. 369 BCE / c. 298 BCE | the IEP (`cnh-842`) |
 | the Mohists flourished | 479 – 221 BCE | the card's sources (`cnh-844`) |
-| Han Feizi: born / died | c. 280 BCE / 233 BCE | the card's sources (`cnh-846`; protected) |
+| Han Feizi: born / died | c. 280 BCE / 233 BCE | the card's sources (`cnh-846`) |
 | the School of Names named | c. 200 – 100 BCE | the card's sources (`cnh-847`) |
 | the Ten Wings written / the earliest copy | c. 500 – 100 BCE / c. 175 BCE | the SEP; Shaughnessy (`cnh-851`) |
 | the Xiping Stone Classics ordered / carved | 175 CE / c. 175 – 183 CE | the cited studies (`cnh-852`) |
@@ -1186,9 +1184,8 @@ Wang Yangming (`cnh-528`); the Treaty of Nanking 29 August 1842 (`cnh-562`); the
 Filled batch by batch from `cnh-901` (B91 on). The tenth and last hundred opens with the last two religion cards
 (`cn-religion`), then three themed decks: language and literature, art, architecture and music, and science, technology and
 medicine, so a card here often dates a script, a book, a ware or an invention across several dynasties, and a text, a school or
-a work of art is dated by its own making or its first attestation, never by its author's life. **The protected lines** of its
-fifteen individuals (the writers, painters, scholars and inventors, listed in `docs/china-refinement-audit.md`, "Protected date
-lines") are pinned below to their lines as they stood on main on 2026-11-20 (the years only; ages, days and months left out),
+a work of art is dated by its own making or its first attestation, never by its author's life. The earlier snapshots of its
+fifteen individuals (the writers, painters, scholars and inventors) are pinned below to their lines as they stood on main on 2026-11-20 (the years only; ages, days and months left out),
 and are not rows of this table. Dates already set elsewhere that this hundred must agree with: the Qin unification 221 BCE
 (`cnh-191`); the Han 206 BCE – 220 CE (`cnh-213`); Cai Lun's paper presented 105 CE (`cnh-262`); Zhang Heng's seismoscope 132 CE
 (`cnh-263`); the Orchid Pavilion gathering 353 CE (`cnh-319`); Tao Yuanming c. 365 – 427 CE (`cnh-320`); the Tang 618 – 907 CE
@@ -1279,8 +1276,7 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 ## Chronology pins
 
 The figures each refined card's date line must carry. One line per card, `cnh-NNN: figure; figure`. Only a
-figure that is on the date line is pinned. **A protected card is pinned to its line as it stands** — the pin
-records what the other thread wrote, so a draft that drops one of its figures from the line is caught.
+figure that is on the date line is pinned. Keep each pin aligned with the verified card, including a card edited by an administrator.
 
 ```chronology-pins
 cnh-001: 900; 800; 200; 300
@@ -1858,7 +1854,7 @@ cnh-346: 581; 583
 cnh-347: 581; 583
 cnh-348: 1905
 cnh-349: 569; 618
-cnh-350: 486
+cnh-350: 486; 605; 610; 1276; 1293
 cnh-351: 598; 612; 614; 618
 cnh-352: 581; 607; 608
 cnh-353: 617; 618

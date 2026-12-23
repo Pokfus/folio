@@ -18,9 +18,10 @@
         "death":  ["11 July 1941", "Youlbury, Berkshire"]
     } } }
 
-  Every part is optional. Where a date is not known exactly, write the approximation Wikipedia gives
+  A moment may have a third element (place). Set untilDeath: true when the office ended at death,
+  even where the evidence gives only the year. Every part is optional. Where a date is not known exactly, write the supported approximation
   ("c. 106 BCE", "c. 160 – 155 BCE"; Nov 2026, on request: estimates are wanted, not forbidden); only a
-  person whose birth Wikipedia gives no date for at all, not even an approximate one, gets no Birth row,
+  person whose birth has no supported date, not even an approximate one, gets no Birth row,
   and the line then opens with the term (at most 4 rows, as every other line) — and a place may be left out ("" or a one-item array) where the
   sources do not give one — an unknown birthplace is a missing line, never a guess. A place is written
   "Town, Region" with commas, never brackets (the writer refuses brackets). `career` and
@@ -41,8 +42,8 @@
   them to its limits (six rows for a line opening with "Birth", a label ≤16 characters, a value ≤64).
   `--dry` prints the rows and writes nothing.
 
-  Research the dates on the person's Wikipedia page (the request asked for "the most complete dates")
-  and check them against the card's own sources; where the two disagree, say so in the commit.
+  Use the most precise dates supported by credible sources. Check the original dates and other
+  collections before changing them, and explain genuine disagreements in the audit report.
 */
 const fs = require("fs"), path = require("path"), os = require("os");
 const { spawnSync } = require("child_process");
@@ -96,18 +97,23 @@ function ageText(birth, at) {
 
 function rowsFor(id, spec) {
   if (!spec || typeof spec !== "object") die(id + ": value must be { birth, career?, moment?, death? }");
-  for (const k of Object.keys(spec)) if (!["birth", "career", "moment", "death"].includes(k)) die(id + ": unknown part \"" + k + "\"");
-  const pair = (k) => { const v = spec[k]; if (v == null) return null; if (!Array.isArray(v) || !v.length || v.length > 2) die(id + " " + k + ": give [date, place] or [label, date]"); return v.map((x) => String(x == null ? "" : x).trim()); };
+  for (const k of Object.keys(spec)) if (!["birth", "career", "moment", "death", "untilDeath"].includes(k)) die(id + ": unknown part \"" + k + "\"");
+  const pair = (k) => { const v = spec[k]; if (v == null) return null; if (!Array.isArray(v) || !v.length || v.length > (k === "moment" ? 3 : 2)) die(id + " " + k + ": give [date, place] or [label, date]"); return v.map((x) => String(x == null ? "" : x).trim()); };
   const birth = pair("birth"), death = pair("death"), career = pair("career"), moment = pair("moment");
   if (career && career.length !== 2) die(id + " career: [label, \"from – to\"]");
-  if (moment && moment.length !== 2) die(id + " moment: [label, date]");
+  if (moment && moment.length < 2) die(id + " moment: [label, date, optional place]");
   // a place is "Town, Region" — commas, never brackets, so every card reads the same (Nov 2026, on request)
   for (const [k, v] of [["birth", birth], ["death", death]]) if (v && v[1] && /[()]/.test(v[1])) die(id + " " + k + ": write the place as \"Town, Region\" with commas, not brackets: \"" + v[1] + "\"");
   const B = birth ? parseDate(id, "birth", birth[0]) : null;
   const D = death ? parseDate(id, "death", death[0]) : null;
   const mid = [];
-  if (career) mid.push({ label: career[0], d: parseDate(id, "career", career[1]), value: career[1] });
-  if (moment) { const d = parseDate(id, "moment", moment[1]); const a = B && ageText(B, d); mid.push({ label: moment[0], d, value: moment[1] + (a ? " (" + a + ")" : "") }); }
+  if (career) {
+    const start = spec.untilDeath === false ? null : require("./card-standards").startOnly(career[0], career[1], death && death[0], spec.untilDeath === true);
+    if (spec.untilDeath === true && !start) die(id + ": career end and death must agree");
+    const [label, value] = start || career;
+    mid.push({ label, d: parseDate(id, "career", career[1]), value });
+  }
+  if (moment) { const d = parseDate(id, "moment", moment[1]); const a = B && ageText(B, d); mid.push({ label: moment[0], d, place: moment[2], value: moment[1] + (a ? " (" + a + ")" : "") }); }
   // chronological order: nothing before the birth, nothing after the death
   for (const r of mid) {
     if (B && cmp(r.d.hi, B.lo) < 0) die(id + ": \"" + r.label + "\" (" + r.d.text + ") is before the birth (" + B.text + ")");
@@ -117,7 +123,10 @@ function rowsFor(id, spec) {
   mid.sort((a, b) => cmp(a.d.lo, b.d.lo));
   const rows = [];
   if (birth) { rows.push(["Birth", birth[0]]); if (birth[1]) rows.push(["", birth[1]]); }
-  mid.forEach((r) => rows.push([r.label, r.value]));
+  for (const r of mid) {
+    rows.push([r.label, r.value]);
+    if (r.place) rows.push(["", r.place]);
+  }
   if (death) {
     const a = B && ageText(B, D);
     rows.push(["Death", death[0] + (a ? " (" + a + ")" : "")]);

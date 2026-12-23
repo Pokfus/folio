@@ -219,10 +219,17 @@ function waterCards() {
   for (const c of (loadCards().cards || loadCards())) {
     if (!c.locator) continue;
     const kind = c.locator.kind || "point", rows = (c.places || []).map((id) => reg.rows.get(id)).filter(Boolean);
-    if (rows.length) {
+    // Many geography cards have no registry row. A point about a mountain
+    // or volcano still draws a triangle. A crater lake or valley keeps its kind.
+    const tags = c.tags || [];
+    const summit = /^(mountain|hill|peak)$/.test(kind) ||
+      (kind === "point" && tags.some(t => /^(mountain|hill|peak|volcano)$/.test(t)) &&
+       !tags.some(t => /^(lake|valley|river|sea)$/.test(t)) && !EDGE.test(c.locator.name || ""));
+    if (summit) peak.push(c.id);
+    else if (rows.length) {
       const f = R.fold(c.locator.name || ""), named = rows.find((q) => R.fold(q.name || "") === f || (q.aliases || []).some((a) => R.fold(a) === f)), pick = named || rows[0];
       if (WATER.has(pick.kind)) registry.push(c.id);
-      else if (pick.kind === "mountain" || pick.kind === "hill") peak.push(c.id);
+      else if (/^(mountain|hill|peak)$/.test(pick.kind)) peak.push(c.id);
       else if (named && named.kind === "capital") capital.push(c.id);   // only a locator NAMED as the capital (its name or an alias): not the Forum, the pomerium or Arpinum, whose first place is Rome
     } else if (kind === "river" || kind === "sea") declared.push(c.id);
     else if (kind === "point" && NAME.test(c.locator.name || "")) { byName.push(c.id); if (EDGE.test(String(c.locator.name).split(",")[0].trim())) nameWater.push(c.id); }

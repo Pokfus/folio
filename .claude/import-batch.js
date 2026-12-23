@@ -2,7 +2,7 @@
 /* import-batch.js — load a batch of cards + glossary terms (e.g. written by ChatGPT from
  * docs/card-authoring.md) through the real validators, in one command.
  *
- *   node .claude/import-batch.js <batch.json> [--overwrite-glossary] [--no-locators] [--no-wiki]
+ *   node .claude/import-batch.js <batch.json> [--overwrite-glossary] [--no-locators] [--no-wiki] [--no-image]
  *
  * <batch.json> is { "cards": [ { "deck": "<leaf deck id>", ...card fields } ],
  *                   "glossary": [ { "slug": ..., ...term fields } ] }
@@ -117,4 +117,7 @@ if (rejected.cards.length || rejected.glossary.length) {
   console.log("\nwrote the refusals to " + out + " — fix them and import that file.");
 }
 console.log("\nNEXT: verify every citation (curl each URL; node .claude/check-citations.js --card=<id>), then check-style.js, check-questions.js, test-card-plans.js.");
-process.exit(rejected.cards.length || rejected.glossary.length ? 1 : 0);
+process.exitCode = rejected.cards.length || rejected.glossary.length ? 1 : 0;
+if (cAdded.length && !process.argv.includes("--no-image")) {
+  require("./review-card-images").review(cAdded).catch(e => console.warn("Images deferred:", e.message));
+}

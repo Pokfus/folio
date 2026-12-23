@@ -104,9 +104,10 @@ if (batch.cards && Object.keys(batch.cards).length) {
     const whyMarks = Array.isArray(why) ? why.flatMap((w) => markersIn(w && w.a)) : [];
     const wbad = whyMarks.filter((n) => n < 1 || n > src.length);
     if (wbad.length) die("card " + id + ": a Think-it-through answer points at source " + wbad[0] + ", but the card lists " + src.length + " — the marker would be removed at render time.");
-    const allMarks = marks.concat(whyMarks);
+    const allMarks = [...require("./card-references").references({ ...card, abstract, why, sources: src })];
+    if (allMarks.some(n => n < 1 || n > src.length)) die("card " + id + ": source number out of range");
     const unused = src.map((_, i) => i + 1).filter((n) => allMarks.indexOf(n) < 0);
-    if (unused.length) die("card " + id + ": source " + unused.join(", ") + " is never referenced from the abstract or a Think-it-through answer. Every citation is a footnote to a specific claim — add a marker, or drop the source.");
+    if (unused.length) die("card " + id + ": source " + unused.join(", ") + " is never referenced on the card. Every citation is a footnote to a specific claim — add a marker, or drop the source.");
     card.sources = src;
     // the editorial bar (SRC_TARGET in app.js): under it the Edit page paints the card's chip amber. Not
     // fatal — a maintenance edit is allowed to leave a card short — but it must not pass unremarked.
@@ -191,6 +192,7 @@ if (batch.glossary && Object.keys(batch.glossary).length) {
   out += section(ALIASES, "Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link.", "GLOSSARY_ALIASES");
   out += section(CASE, "Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven).", "GLOSSARY_CASESENSITIVE");
   out += section(TAGS, "Category tags per term (slug -> [tags]) — shown in the admin glossary list and filterable from its left bar.", "GLOSSARY_TAGS");
+  out += section(win.GLOSSARY_TITLES || {}, "Optional display title per term (slug -> title) where the slug's words are not the name to show.", "GLOSSARY_TITLES");
   out += section(VIDEOS, "Optional video per term (slug -> { src, title, desc, credit }) — a YouTube/Vimeo or direct file link, shown in the term's popup.", "GLOSSARY_VIDEOS");
   /* GLOSSARY_IMAGES and GLOSSARY_SOURCES are deliberately absent from `out`: they live in the
      lazy glossary-extra.js, being 54% of a file on the EAGER path that nothing reads until a

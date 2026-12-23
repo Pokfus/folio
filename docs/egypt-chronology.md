@@ -15,9 +15,9 @@ read; nothing here is carried over from the bulk-written cards unchecked.
 card whose date line does not carry its pinned figures. `node .claude/check-eg-spellings.js` reads the
 Spellings table and reports any variant a card's own voice uses.
 
-**The date lines of the cards about one individual human are PROTECTED** (`docs/egypt-refinement-audit.md`,
-"Protected date lines"): they are refined in another thread, and this file pins them to their lines as they
-stand. A row below never moves a protected line.
+**Personal edits are open to correction.** Apply the current audit rules to every card. Older snapshots
+below describe previous batches. Update the chronology, pins, timelines, glossary and affected cards in
+every collection together when the evidence supports a change.
 
 ## Conventions
 
@@ -62,9 +62,7 @@ request: "Richard Parker combined it…", "Rolf Krauss put it…", "Dee and othe
 Questions carry **no dates at all** — no year, century, millennium, decade or "years ago". Period names (the
 Predynastic, the Old Kingdom, the First Dynasty) are fine in a question.
 
-A date line's label is ≤ 16 characters and names **no man, place, text, dynasty or state** (on a non-protected
-card): `Attested`, not `In Herodotus`; `Made`, not `Den's new title`; `In use`, not `Old Kingdom`. Its values
-only date: no counts, sizes or populations; no "before / after / from / to" values. Those go in prose.
+A date line's label is ≤ 16 characters and names **no man, place, text, dynasty or state**: `Attested`, not `In Herodotus`; `Made`, not `Den's new title`; `In use`, not `Old Kingdom`. Use the four key facts in `docs/date-lines.md`, including non-numeric facts.
 
 **Modern labels are flagged as modern** wherever a card uses them: "Predynastic", "Dynasty 0" (a modern
 scholars' term for the kings before the First Dynasty), the culture names taken from type sites (Badarian from el-Badari,
@@ -218,7 +216,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the Palaeolithic in Egypt: first stone tools / the Taramsa child / the end | c. 500,000 years ago / c. 55,000 years ago / c. 10,000 years ago | Köhler 2011; Vermeersch and others 1998; Olszewski and others 2001 (`eg-012`) |
 | Nazlet Khater: the mining (uncalibrated) / the grave, by tooth enamel | c. 33,000 BP / c. 38,000 years ago, ± 6,000 | Vermeersch and others 1984; López-Rey and others 2025 (`eg-013`) |
 | Saharan rock art at the Gilf Kebir: the hunters' (Wadi Sura) style / the herd paintings (Riemer's Gilf B–C, calibrated) | c. 6500 – 4400 BCE / c. 4400 – 3500 BCE | Riemer 2013 (`eg-014`) |
-| Nabta Playa: the occupation / the first cattle mound | c. 8600 – 3300 BCE / c. 5400 BCE | Brass 2007 (`eg-015`) |
+| Nabta Playa: the occupation / the cattle mounds | c. 9300 – 3600 BCE / probably c. 5500 – 4650 BCE | Schild, Czekaj-Zastawny and Królik 2025, table 3.3 and chapter 4 (`eg-015`, `wh-154`) |
 | African cattle pastoralism: the disputed bones of Nabta Playa and Bir Kiseiba (the El Adam phase, calibrated) / clearly tame cattle | c. 8600 – 7800 BCE / c. 6100 – 5400 BCE | Brass 2013; Linseele and others 2014 (`eg-016`) |
 | the Neolithic in Egypt: the Faiyum's first herders / Merimde / the end | c. 5400 BCE / c. 5000 BCE / c. 4000 BCE | Köhler 2011 (`eg-017`) |
 | El Omari | c. 4600 – 4400 BCE | Köhler 2011 (`eg-017`, in prose); Dachy 2014's 4800 – 4500 BCE in prose |
@@ -272,7 +270,7 @@ Predynastic cultures, the Early Dynastic kings and institutions, the first pyram
 | the first pyramid (the Step Pyramid, the ministry's date) / the last royal one (Ahmose's) | c. 2686 – 2667 BCE / c. 1550 – 1525 BCE | the Ministry of Tourism and Antiquities (`eg-094`, `eg-096`) |
 | the Old Kingdom, 3rd to 8th Dynasties / ended with the 6th | c. 2686 – 2160 BCE / c. 2686 – 2181 BCE | the Art Institute of Chicago, after Shaw; Müller-Wollermann 2014 (`eg-091`) |
 | the Third Dynasty (conventional) / Wilkinson's dates | c. 2686 – 2613 BCE / c. 2670 – 2600 BCE | the Art Institute of Chicago, after Shaw (`eg-092`) |
-| Djoser's reign on Shaw's table (beside the protected line's c. 2686 – 2667) | c. 2667 – 2648 BCE | the Art Institute of Chicago (`eg-093`, `eg-095`, in prose) |
+| Djoser's reign on Shaw's table (beside the earlier card’s c. 2686 – 2667) | c. 2667 – 2648 BCE | the Art Institute of Chicago (`eg-093`, `eg-095`, in prose) |
 | Sekhemkhet's accession, at the end of Djoser's reign | c. 2648 BCE | the Art Institute of Chicago, after Shaw (`eg-097`) |
 | the Fourth Dynasty (conventional) | c. 2613 – 2494 BCE | the Art Institute of Chicago, after Shaw (`eg-098`) |
 | the Meidum Pyramid built (the ministry's date) | c. 2613 – 2589 BCE | the Ministry of Tourism and Antiquities (`eg-100`) |
@@ -333,7 +331,7 @@ one slip: the second repeats Apries's years for Amasis. From 664 BCE the second 
 | 30th | 380 – 343 | Nectanebo I 380 – 362; Teos 362 – 360; Nectanebo II 360 – 343 |
 | 31st (Second Persian Period) | 343 – 332 | Artaxerxes III Ochus 343 – 338; Arses 338 – 336; Darius III 336 – 332 |
 | Macedonian kings | 332 – 305 | Alexander the Great 332 – 323; Philip Arrhidaeus 323 – 317; Alexander IV 317 – 310 |
-| Ptolemies | 305 – 30 | Ptolemy I Soter 305 – 285 (satrap from 323); II Philadelphus 285 – 246; III Euergetes 246 – 221; IV Philopator 221 – 205; V Epiphanes 205 – 180; VI Philometor 180 – 145; VII Neos Philopator 145; VIII Euergetes II (Physcon) 170 – 116; IX Soter II 116 – 107 and again 88 – 80; X Alexander I 107 – 88; XI Alexander II 80; XII Auletes 80 – 51; Cleopatra VII 51 – 30; XIII 51 – 47; XIV 47 – 44; XV Caesarion 44 – 30 |
+| Ptolemies | 305 – 30 | Ptolemy I Soter 305 – 283 or 282 (satrap from 323, shared rule from 285); II Philadelphus 285 – 246; III Euergetes 246 – 221; IV Philopator 221 – 205; V Epiphanes 205 – 180; VI Philometor 180 – 145; VII Neos Philopator 145; VIII Euergetes II (Physcon) 170 – 116; IX Soter II 116 – 107 and again 88 – 80; X Alexander I 107 – 88; XI Alexander II 80; XII Auletes 80 – 51; Cleopatra VII 51 – 30; XIII 51 – 47; XIV 47 – 44; XV Caesarion 44 – 30 |
 
 **Said so in the prose.** (1) Ptolemy VIII's 170 counts his joint rule with Ptolemy VI and Cleopatra II; he reigned in Egypt 170 – 163 and 145 – 116.
 (2) Cleopatra II and III have no line in the list; they ruled beside the kings. (3) Alexander IV was killed c. 310 (311 and 309 are also printed), and
@@ -344,8 +342,7 @@ the reckoning; the house keeps 221 and 205. (5) Khabash, a rebel king of the 330
 ## Chronology pins
 
 The figures each refined card's date line must carry. One line per card, `eg-NNN: figure; figure`. Only a
-figure that is on the date line is pinned. **A protected card is pinned to its line as it stands** — the pin
-records what the other thread wrote, so a draft that drops one of its figures from the line is caught.
+figure that is on the date line is pinned. Keep each pin aligned with the verified card, including a card edited by an administrator.
 
 ```chronology-pins
 eg-051: 3111; 3045
@@ -396,7 +393,7 @@ eg-010: 14,500; 5,000; 3550
 eg-012: 55,000
 eg-013: 38,000; 33,000
 eg-014: 6500; 4400; 3500
-eg-015: 8600; 3300; 5400
+eg-015: 9300; 3600; 5500; 4650
 eg-016: 8600; 7800; 6100; 5400; 3000
 eg-017: 5400; 5000; 4000
 eg-018: 5400; 4400
@@ -764,7 +761,7 @@ eg-551: 343; 332
 eg-554: 380; 332
 eg-556: 360; 343
 eg-562: 356; 332; 331; 323
-eg-565: 367; 323; 305; 285
+eg-565: 367; 323; 305; 285; 283; 282
 eg-570: 297; 302; 391; 392
 eg-581: 217
 eg-582: 285; 246; 259; 258

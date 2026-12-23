@@ -259,7 +259,7 @@ The World History harness, run with `REFINE_PREFIX=rm-`. It keeps its working fi
    `check-docs`, `split-cards --check`, `test-card-plans`, `check-style`; commit and push.
 
 **Known from the World History run and this one's start.** Wikimedia has refused the sandbox for days: run
-the Commons test call once a session and skip pictures on a 429 (they go to "Pictures to redo"). PMC serves
+the image review in `docs/combined-audit.md`, including alternate providers on a 429. PMC serves
 a CAPTCHA (use Europe PMC full text). UCL, the Met's essays, the British Museum, OpenEdition and Persée do
 not answer; Livius.org, Perseus, LacusCurtius, archive.org and Europe PMC do.
 

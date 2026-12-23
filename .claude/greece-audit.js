@@ -59,7 +59,6 @@ const CFG = Object.assign({
   extraQDate: null,        // a further pattern a question may not carry (deep time: "million years ago")
   extraPlaceKinds: [],     // further tag-1 kinds that ought to carry a locator
   extraChecks: null,       // (card, finding, out) => void, for a collection's own mechanical rules
-  filter: null,            // (card, findings) => findings, to set a card's findings aside (China's protected date lines)
 }, global.AUDIT_CFG || {});
 const GATE = global.AUDIT_GATE || null;
 const ID_RE = new RegExp("^" + CFG.prefix + "-\\d+$");
@@ -133,7 +132,8 @@ function overlap(a, b) { const A = grams(a, 4); if (!A.size) return 0; const B =
 const STOP = new Set("the a an of in on at to and or but for with by from as is was were be been that which who whose this these those its it their his her into than then when where what while after before during over under".split(" "));
 const content = (s) => new Set(toks(String(s).replace(/<span class="blank">_+<\/span>/g, " ")).filter((w) => w.length > 2 && !STOP.has(w)));
 function jacc(a, b) { let k = 0; a.forEach((w) => { if (b.has(w)) k++; }); return k / Math.max(1, Math.min(a.size, b.size)); }
-const QDATE = /\b\d{3,4}\b|\bB\.?C\.?E?\b|\bC\.?E\.?\b|\bA\.?D\.?\b|\b\w*centur\w*|\b\w*millenni\w*|\bdecades?\b|\b\d0s\b/i;
+const { QUESTION_DATE: QDATE, chronology, normalizeEvents } = require("./card-standards");
+const compareDates = chronology(cards);
 const dateRows = (html) => [...String(html || "").matchAll(/<span class="dt-(k|v)( dt-sub)?">([^<]*)<\/span>/g)].map((m) => ({ k: m[1], t: m[3], sub: !!m[2] }));
 const PLACE_KINDS = new Set(["place", "site", "city", "building", "battle", "island", "sanctuary", "palace", "settlement", "tomb", "monument"].concat(CFG.extraPlaceKinds));
 const ALL_IMG = new Map();
@@ -142,6 +142,11 @@ const ALL_IMG = new Map();
    pictures matched as one "thumbnail.jpg"). An IIIF address (Rijksmuseum, Art Institute of Chicago) ends
    <id>/<region>/<size>/<rotation>/default.jpg for every picture, so it is keyed by the id. */
 const imgKey = (src) => {
+  // PLOS serves all artwork at /figure/image and puts the figure DOI in id.
+  if (/^https:\/\/journals\.plos\.org\//.test(src)) {
+    const figure = new URL(src).searchParams.get("id");
+    if (figure) return figure.toLowerCase();
+  }
   const seg = String(src).split("?")[0].split("/");
   if (seg.length > 5 && /^default\.\w+$/.test(seg[seg.length - 1])) return seg[seg.length - 5].toLowerCase();
   const name = /\/thumb\//.test(src) && seg.length > 1 ? seg[seg.length - 2] : seg[seg.length - 1];
@@ -187,10 +192,12 @@ function audit(c) {
 
   /* D */
   const ad = c.answerDate || "";
+  for (const [rule, message] of compareDates(c)) finding(out, rule, message);
   if (ad) {
+    if (ad !== normalizeEvents(c)) finding(out, "D.layout", "move places under dates, put ages in parentheses and use accession for a reign ending at death");
     if (!isDateList(ad)) finding(out, "D.shape", "not a date list");
     const rows = dateRows(ad);
-    const nRows = rows.filter((r) => r.k === "v").length;
+    const nRows = rows.filter((r) => r.k === "v" && !r.sub).length;
     const maxRows = maxRowsFor((rows.find((r) => r.k === "k") || {}).t);
     if (nRows > maxRows) finding(out, "D.rows", nRows + " rows (≤" + maxRows + ")");
     rows.filter((r) => r.k === "k").forEach((r) => { if (r.t.length > LABEL_MAX) finding(out, "D.label", "label \"" + r.t + "\" is " + r.t.length + " characters"); });
@@ -265,16 +272,9 @@ function audit(c) {
   const src = Array.isArray(c.sources) ? c.sources : [];
   const bar = srcTargetFor(c);
   if (src.length < bar) finding(out, "S.bar", src.length + " sources, bar " + bar + " (difficulty " + c.difficulty + ")");
-  const whyMarks = (Array.isArray(c.why) ? c.why : []).flatMap((w) => markers(w && w.a));
-  /* a family tree cites its sources by number in `family.cite` (docs/family-trees.md), not by a marker */
-  const famMarks = c.family && Array.isArray(c.family.cite) ? c.family.cite.filter(Number.isInteger) : [];
-  /* …and a locator's legend line and an off-shelf quotation cite by marker or number too (2026-12-12, wh-001's Cliopatria source and Nyerup's passage) */
-  const locMarks = c.locator && typeof c.locator.note === "string" ? markers(c.locator.note) : [];
-  // an Example table's intro, note and cells carry markers too (cardExampleHTML, 2026-12-12)
-  const ex = c.example && typeof c.example === "object" ? c.example : null;
-  const exMarks = ex ? markers([ex.intro, ex.note].concat(ex.table && Array.isArray(ex.table.rows) ? [].concat(ex.table.head || [], ...ex.table.rows) : []).filter((x) => typeof x === "string").join(" ")) : [];
-  const allMarks = markers(c.abstract).concat(whyMarks, famMarks, locMarks, exMarks);
-  src.forEach((_, i) => { if (allMarks.indexOf(i + 1) < 0) finding(out, "S.unreferenced", "source " + (i + 1) + " is pointed at by no marker"); });
+  const allMarks = require("./card-references").references(c);
+  for (const n of allMarks) if (n < 1 || n > src.length) finding(out, "S.invalid", "no source " + n);
+  src.forEach((_, i) => { if (!allMarks.has(i + 1)) finding(out, "S.unreferenced", "source " + (i + 1) + " is pointed at by no marker"); });
   const subj = String(c.answerText || "").toLowerCase();
   const modern = {}, ancient = {};
   let nModern = 0;
@@ -345,7 +345,7 @@ function audit(c) {
   const kind = (c.tags || [])[0];
   if (PLACE_KINDS.has(kind) && !c.locator && !c.war) finding(out, "L.missing", "a " + kind + " card with no locator");
   if (CFG.extraChecks) CFG.extraChecks(c, (rule, msg) => finding(out, rule, msg), byId);
-  return CFG.filter ? CFG.filter(c, out) : out;
+  return out;
 }
 
 /* ---------- the gate's split: a LEAD is reported and read by eye, everything else is a fault ----------
@@ -353,7 +353,7 @@ function audit(c) {
    confusability score, a "usually Why", an overlap under the fault line, and the things a card gets in a
    later step (its picture from suggest-image.js, its locator from add-locators.js, its glossary entry from
    add-glossary.js, a China card's characters). */
-const LEADS = new Set(["Q.sibling", "W.not-why", "W.overlap-high", "I.none", "L.missing", "G.none", "G.date", "Z.none", "P.protected"]);
+const LEADS = new Set(["Q.sibling", "W.not-why", "W.overlap-high", "I.none", "L.missing", "G.none", "G.date", "Z.none"]);
 const isLead = (rule) => /\?$/.test(rule) || LEADS.has(rule);
 if (GATE) { module.exports = { audit, isLead, prefix: CFG.prefix, name: CFG.name }; return; }
 

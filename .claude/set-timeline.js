@@ -42,6 +42,14 @@ else if (mode === "from") { if (a[3] !== "to" || !DATE.test(a[2] || "") || !DATE
 else if (mode !== "none") die("mode must be at, from or none");
 if (field && isRuler && field.at && !force) die(id + " is a ruler: its timeline is its reign, a period — use from <date> to <date>");
 if (field && !KINDS.has(kind) && !isRuler) { if (!force) die(id + " is a " + (kind || "card with no kind") + ", not an event, era, battle, war or ruler — not a timeline card (--force overrides)"); console.log("set-timeline: " + id + " is tagged " + kind + "; writing anyway (--force)"); }
+if (field) {
+  const { chronology, lostPrecision } = require("./card-standards");
+  const proposed = { ...c, timeline: field };
+  for (const [rule, message] of lostPrecision(c, proposed).concat(chronology(cards)(proposed))) {
+    if (rule.endsWith("?") || force) console.warn(id, message);
+    else die(message);
+  }
+}
 if (field) c.timeline = field; else delete c.timeline;
 writeCards(cards, tree);
 console.log("set-timeline: " + id + " " + c.answerText + " → " + (field ? JSON.stringify(field) : "none"));

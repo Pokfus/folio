@@ -4,7 +4,7 @@
    note }) is drawn by cardExampleHTML as `.card-example`:
    · phi-049 has the section, labelled "Example", with a header row and four body rows of T/F;
    · it stands AFTER the Background fold and BEFORE the sources;
-   · a card without the field (phi-022) has no section;
+   · a card without the field (phi-022) compares related terms;
    · on a phone the table never widens the page (it scrolls inside `.ex-scroll`);
    · a table wider than its box starts at the box's LEFT edge, so all of it can be scrolled to (2026-12-15: a centring
      flex box left the left half unreachable), and a narrow one is still centred.
@@ -56,7 +56,9 @@ const check = (n, ok, x) => { if (ok) { pass++; console.log("ok    " + n + (x ? 
       check("...and a narrow table (phi-049) is still centred", c <= 2, String(c));
     }
     const n = await open(page, "phi-022");
-    check("phi-022 (no example field) has no section", !n.has);
+    check("phi-022 compares terms without an authored example", n.has && n.rows.length >= 2 && n.pageFits && n.afterBg && n.beforeSrc);
+    const gr = await open(page, "gr-579");
+    check("a higher difficulty history card has a table and linked comparisons", gr.has && gr.rows.length >= 2 && gr.pageFits && await page.locator(".card-compare [data-kin]").count() > 0);
     await page.close();
   }
   check("no page errors", !errs.length, errs.slice(0, 3).join(" | "));

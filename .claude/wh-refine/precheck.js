@@ -35,13 +35,8 @@ console.log = log;
 lines.filter((l) => /^\s{4}\S/.test(l)).forEach((l) => {
   /* W.count is a note since 2026-12-04: Think it through was removed from every card but the hand-curated
      wh-001–070 (cb03dcc4), so a refinement draft carries no `why` */
-  if (/W\.not-why|W\.count|Q\.sibling|P\.protected|Z\.reading\?/.test(l)) console.log("  note " + l.trim()); else fail("audit " + l.trim());
+  if (/W\.not-why|W\.count|Q\.sibling|Z\.reading\?|D\.timeline\?/.test(l)) console.log("  note " + l.trim()); else fail("audit " + l.trim());
 });
-/* 2a. a PROTECTED card (China: the individuals whose date lines another thread refines; the audit sets
-   global.AUDIT_PROTECTED) — its patch may not carry the date line, its undatable flag or its timeline */
-if (global.AUDIT_PROTECTED && global.AUDIT_PROTECTED.has(id))
-  ["answerDate", "undatable", "timeline"].forEach((k) => { if (k in P) fail("PROTECTED card: the patch may not carry " + k + " (drop it; the line stays as it stands)"); });
-
 /* 2b. check-questions.js's pronoun-opening rule (not in the audit) */
 { const CAT = /^(Its|It|He|She|They|Their|His|Her|There|Here|Such|This|These|Those)\b/, DUM = /^It (?:was|is|has been|had been|had|would|will|may|might|seems|appears)\b/;
   [P.question].concat(P.questions || []).forEach((q, i) => { const t = String(q || "").replace(/<[^>]*>/g, "").trim();

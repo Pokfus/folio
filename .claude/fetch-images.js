@@ -33,7 +33,6 @@ const CACHE_DIR = path.join(__dirname, "image-cache");
 const FILES_CACHE = path.join(CACHE_DIR, "files.json");      // File: -> Commons metadata
 const PAGES_CACHE = path.join(CACHE_DIR, "pages.json");      // slug -> { article, lead, files[] }
 
-const UA = "FolioImagePass/1.0 (https://github.com/Pokfus/folio; study site content pass)";
 
 /* ---------------------------------------------------------------- licences
 
@@ -130,22 +129,7 @@ const WEAK_RX = /location|locator|orthographic|_map_|\bmap of\b|coat of arms|\bs
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function api(host, params) {
-  const qs = new URLSearchParams({ format: "json", formatversion: "2", ...params });
-  const url = `https://${host}/w/api.php?${qs}`;
-  for (let attempt = 0; attempt < 5; attempt++) {
-    try {
-      const r = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" } });
-      if (r.status === 429 || r.status >= 500) { await sleep(1200 * (attempt + 1)); continue; }
-      if (!r.ok) throw new Error(`${r.status} ${r.statusText}`);
-      return await r.json();
-    } catch (e) {
-      if (attempt === 4) throw e;
-      await sleep(1200 * (attempt + 1));
-    }
-  }
-  throw new Error("unreachable");
-}
+const { api } = require("./image-api");
 
 /* A Commons file URL arrives with tracking parameters bolted on by the API.  They are not part
    of the file's address and must not be stored — a URL carrying "utm_campaign=api" says the link

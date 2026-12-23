@@ -262,7 +262,7 @@
     if (kind === "stack") return "stack";
     if (kind === "capital") return "capital";
     if (kind === "city" || kind === "town") return cap ? "capital" : "settlement";
-    if (kind === "mountain" || kind === "hill" || kind === "cape") return "peak";
+    if (kind === "mountain" || kind === "hill" || kind === "peak" || kind === "cape") return "peak";
     if (kind === "site") return sub === "battle" ? "battle" : cap ? "capital" : sub === "building" ? "building" : "site";
     return null;
   }
@@ -377,7 +377,7 @@
        `stackGroups(items, px)` → the groups of two or more among `items` [{ x, y }] whose members chain within `px` of one another (single
        linkage, so a group is what a reader sees as one cluster), each as an array of indices in the input order. */
   const STACK_PX = 28;
-  const SETTLEMENT = /^(capital|city|town)$/, CITY_PARENT = /^(capital|city|town|site)$/, POINT_PLACE = /^(capital|city|town|site|mountain|hill|cape)$/;
+  const SETTLEMENT = /^(capital|city|town)$/, CITY_PARENT = /^(capital|city|town|site)$/, POINT_PLACE = /^(capital|city|town|site|mountain|hill|peak|cape)$/;
   const unitOf = (p) => { if (p.a) return p.a; const lo = p.at[0] * D2R, la = p.at[1] * D2R, c = Math.cos(la); return [c * Math.cos(lo), c * Math.sin(lo), Math.sin(la)]; };
   function cityMembership(places, cities, o) {
     o = o || {}; const km = o.km == null ? 3 : o.km, cosMax = Math.cos(km / R_EARTH);

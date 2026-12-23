@@ -3,8 +3,7 @@
 ## The run
 - Prefix `eg-`; the cards are Ancient Egypt (`egypt`), plan `docs/egypt-card-plan.md` (read the line for your
   card, its deck heading, and "History, not archaeology", "Dates, names and spellings", "Sourcing", "Living
-  beside the other collections"). Rules: `docs/egypt-refinement-audit.md` "The rules" (read it — protected
-  lines, Egypt's sources rule, spellings) and its "Myth register"; `docs/egypt-chronology.md` "Conventions"
+  beside the other collections"). Rules: `docs/egypt-refinement-audit.md` "The rules" (read it — Egypt's sources rule, spellings) and its "Myth register"; `docs/egypt-chronology.md` "Conventions"
   and "Spellings" (read both; grep the rest, never read it whole).
 - EVERY harness call carries the prefix: `REFINE_PREFIX=eg- WH_S=$S node .claude/wh-refine/precheck.js eg-NNN`.
   Without `REFINE_PREFIX=eg-` precheck runs the World History audit and is wrong.
@@ -17,19 +16,6 @@
 OMIT `why` from the patch: the owner removed Think it through from every card but the hand-curated wh-001–070.
 Every source must therefore be pointed at by a marker in the BACKGROUND (two markers side by side are allowed).
 
-## PROTECTED date lines (refined in another thread — leave them alone)
-eg-051 Narmer, 052 Menes, 058 Hor-Aha, 059 Djer, 060 Den, 061 Merneith, 062 Djet, 068 Peribsen, 093 Djoser,
-095 Imhotep, 097 Sekhemkhet, 099 Sneferu; and, from the second hundred, 103 Khufu, 104 Hemiunu, 107 Djedefre,
-108 Khafre, 111 Menkaure, 116 Hetepheres I, 117 Khentkaus I, 119 Userkaf, 122 Sahure, 125 Nyuserre Ini, 126 Unas,
-129 Teti, 130 Pepi I, 131 Pepi II, 144 Meryibre Khety, 146 Intef the Elder, 148 Intef II, 149 Tefibi, 150 Ankhtifi,
-151 Khety I, 168 Mentuhotep II, 172 Meketre, 173 Kawit, 174 Mentuhotep IV, 176 Amenemhat I, 180 Senusret I,
-183 Amenemhat II, 184 Senusret II, 188 Senusret III, 189 Khnumhotep III, 190 Djehutihotep, 196 Amenemhat III,
-199 Sobekneferu. The full list is the `protected-cards` block of docs/egypt-refinement-audit.md.
-- The patch must NOT contain `answerDate`, `undatable` or `timeline` (precheck fails it).
-- Give `"pins"` and `"chronology"` from the line AS IT STANDS in cur/<id>.json.
-- The lines may name men in labels ("Aha succeeds") or carry notes: never "fix" them. But the BACKGROUND must
-  carry every year on the line with the same digits and must not contradict any row. If a row looks wrong, say
-  so in `notes` ("protected row: … looks wrong because …") for the owner, and leave it.
 
 ## Chronology (the hard rules)
 - ONE convention: the chronology of Shaw, ed., *The Oxford History of Ancient Egypt* (2000). The prose says
@@ -124,11 +110,10 @@ eg-051 Narmer, 052 Menes, 058 Hor-Aha, 059 Djer, 060 Den, 061 Merneith, 062 Djet
 - REFUSED: britishmuseum.org (403), rmo.nl front page (403 — try its collection search once), the Royal
   Society's pages (403 — use Europe PMC's copy), ctext.org (403), metmuseum.org pages and brooklynmuseum.org
   (429 — one retry, then the Met API). One try per failing host, then pick another source.
-- Wikimedia / Wikipedia: answered 429 — make NO calls.
 
-## Images — PAUSED
-Make no Wikimedia calls; OMIT `image` from the patch. In `notes`, one line: "image: <ok | wrong because … |
-none>" judged from the current image in cur/<id>.json.
+## Images
+
+Apply the current image review in `docs/combined-audit.md` at every difficulty. Check replacements too.
 
 ## Locator — PAUSED
 `"locator": null` in every draft (it KEEPS the card's existing locator). If the card is a site (Wadi Kubbaniya,
@@ -138,9 +123,9 @@ say in notes whether its current point is the site (not a modern city or the gov
 site, and what English Wikipedia article would give it a point. A region or concept gets none.
 
 ## Overlapping collections
-Read, never edit: `wh-201`–`wh-230` (the Ancient Egypt survey), `gr-`/`rm-` cards on shared subjects.
-`node .claude/wh-refine/related.js "<regex>"` and `--card <id>`. Note disagreements in `notes` as
-"overlap: wh-NNN says X; this card says Y because Z".
+
+Compare shared subjects across the website, including the glossary. Draft the corresponding corrections
+with the evidence for each. The integrating author applies verified changes across collections in this batch.
 
 ## Final reply
 One short line per card: id, sources old→new, the main correction, the image note. Under 150 words.

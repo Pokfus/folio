@@ -238,6 +238,7 @@ const card = (() => {
 for (const f of FIELDS) if (!(f in card)) { console.error("ERROR: card is missing field:", f); process.exit(1); }
 if (!card.id) { console.error("ERROR: card.id is empty"); process.exit(1); }
 
+card.answerDate = require("./card-standards").normalizeEvents(card);
 const isMap = !!card.map;
 const isArt = card.artwork === true;   // an ARTWORK card: the picture is its own subject (see the block below)
 const isFlag = card.flagCard === true; // a FLAG card: the flag is its whole question (see the block below)
@@ -812,11 +813,9 @@ if (!card.skipSources) {
   }
   const bad = marks.filter(n => n < 1 || n > src.length);
   if (bad.length) { console.error("ERROR: card.abstract has a footnote marker for source " + bad[0] + ", but the card has " + src.length + ". A marker with no entry behind it is dropped at render time."); process.exit(1); }
-  /* a Think-it-through answer's markers are references too (Sep 2026): an answer may go beyond the
-     background, and a source it alone rests on is not an unused one. card-links.js checks their numbers. */
-  const whyMarks = Array.isArray(card.why) ? card.why.flatMap(w => [...String((w && w.a) || "").matchAll(/data-fn="(\d+)"/g)].map(m => +m[1])) : [];
-  const unused = src.map((_, i) => i + 1).filter(n => marks.indexOf(n) < 0 && whyMarks.indexOf(n) < 0);
-  if (unused.length) { console.error("ERROR: source " + unused.join(", ") + " is never referenced from the abstract or a Think-it-through answer. Every citation is a footnote to a specific claim — add a <sup class=\"fn\" data-fn=\"" + unused[0] + "\"></sup> marker, or drop the source."); process.exit(1); }
+  const refs = require("./card-references").references(card);
+  const unused = src.map((_, i) => i + 1).filter(n => !refs.has(n));
+  if (unused.length) { console.error("ERROR: uncited source(s) " + unused.join(", ") + ". Remove them or cite the precise claim they support."); process.exit(1); }
   // markers belong to the ENGLISH abstract and every translation of it, or a language silently loses the apparatus
   if (!card.skipTranslations) {
     // only the languages the card actually carries — an English-only card has nothing to be out of step with
@@ -895,7 +894,7 @@ if (card.locator) {
   /* sea and shelf were missing here for as long as app.js and add-locators.js have drawn them (LOC_KINDS),
      so this tool refused a card add-locators.js had just written — found re-validating gr-001's Aegean Sea
      locator through --replace (Sep 2026). A list of kinds lives in three files; keep the three in step. */
-  const KINDS = ["point", "battle", "river", "range", "region", "sea", "shelf", "wall", "route"];   // a route is `routes`, lists of points (atlas-windows.js draws it like a wall)
+  const KINDS = ["point", "mountain", "hill", "peak", "battle", "river", "range", "region", "sea", "shelf", "wall", "route"];   // a route is `routes`, lists of points (atlas-windows.js draws it like a wall)
   const kind = card.locator.kind == null ? "point" : String(card.locator.kind);
   if (KINDS.indexOf(kind) < 0) {
     console.error("ERROR: card.locator.kind must be one of " + KINDS.join(", ") + " — got " + JSON.stringify(card.locator.kind) + ".");
@@ -1127,6 +1126,9 @@ if (REPLACE) {
   // a changed ANSWER may have a different article (or none); an unchanged one keeps the link it has, which
   // may be a hand-corrected entry in wiki-links.json that a re-resolve would only repeat
   if (answerChanged && !NO_WIKI) require("./wiki-step.js").linkNewCards([card.id]);
+  if (!card.image?.src && !card.video?.src && !isMap && !isArt && !isFlag && !process.argv.includes("--no-image")) {
+    return require("./suggest-image").report("cards", card.id, card.answerText || card.answer);
+  }
   process.exit(0);
 }
 cards.push(card);

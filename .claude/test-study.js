@@ -359,6 +359,7 @@ console.log("\n13) the glyph classes: every card-linked kind has a class and a s
   check("Taranto, Syracuse and Trier are cities (settlement discs, or a capital's square), not sites", ["pl:q13498", "pl:q13670", "pl:q3138"].every((id) => kindsOf(id).kind === "city"), ["pl:q13498", "pl:q13670", "pl:q3138"].map((id) => id + ":" + kindsOf(id).kind).join(" "));
   check("Mesa Verde is a site (a diamond) and Isandlwana a battle (a saltire)", AS.markClass(kindsOf("pl:q49693597").kind, kindsOf("pl:q49693597").sub) === "site" && AS.markClass(kindsOf("pl:q3782078").kind, kindsOf("pl:q3782078").sub) === "battle", kindsOf("pl:q49693597").kind + " / " + kindsOf("pl:q3782078").kind + "/" + kindsOf("pl:q3782078").sub);
   const shapes = AS.MARK_CLASSES.map((m) => m.shape);
+  check("a mountain, hill and peak all draw triangles", ["mountain", "hill", "peak"].every(kind => AS.markShape(kind) === "triangle"));
   check("seven classes, seven different shapes, each with its word for the Legend (the polity's star gone since 2026-10-18)", AS.MARK_CLASSES.length === 7 && new Set(shapes).size === 7 && AS.MARK_CLASSES.every((m) => m.word && AS.markShape(m.cls === "capital" ? "capital" : m.cls === "settlement" ? "city" : m.cls === "site" ? "site" : m.cls === "battle" ? "site" : m.cls === "peak" ? "hill" : m.cls === "building" ? "site" : "stack", m.cls === "battle" ? "battle" : m.cls === "building" ? "building" : "") === m.shape));
 }
 

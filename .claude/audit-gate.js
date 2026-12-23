@@ -59,10 +59,12 @@ function gateCard(card, corpus, opts) {
   const { houseFaults } = require(path.join(__dirname, "house-numbers.js"));
   const found = eng.audit(card).filter(keep).concat(scholarRule(card), houseFaults(card));
   const had = before ? new Set(eng.audit(before).filter(keep).concat(scholarRule(before), houseFaults(before)).map(([r]) => r)) : new Set();
+  if (before) found.push(...require("./card-standards").lostPrecision(before, card));
+  const strict = new Set(["Q.date", "D.precision", "D.conflict", "D.layout", "S.invalid", "S.unreferenced"]);
   const faults = [], leads = [];
   for (const [rule, msg] of found) {
     if (eng.isLead(rule)) leads.push([rule, msg]);
-    else if (had.has(rule)) leads.push([rule, msg + " (already on the shipped card)"]);
+    else if (!strict.has(rule) && had.has(rule)) leads.push([rule, msg + " (already on the shipped card)"]);
     else faults.push([rule, msg]);
   }
   return { faults, leads, name: eng.name };

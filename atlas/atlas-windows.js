@@ -233,8 +233,7 @@
     const isWaterSubject = () => { const w = window.ATLAS_CARD_FACES && window.ATLAS_CARD_FACES.water; return !!sibCard && !!w && w.cards.indexOf(sibCard) >= 0; };   // the registry kind of the locator's place (build-card-faces.js); a name only for a locator with no resolved place, decided there
     const wantWater = (!!sibCard || !!hiRegion || isGloss || pastLayer) && !lightReader;   // a glossary window draws its rivers and lakes as a locator does, and so does a state of the past: the Nile and the Euphrates are how a reader finds an early state
     /* THE OWN PLACE'S MARK BY ITS KIND (2026-11-14, the owner: "'Aegean Sea' should not be a dot, but also a region, with a blue italicised label … apply this to other seas, lakes,
-       rivers"; "make the symbol for Mount Olympus … a mountain (triangle) instead of a dot. Apply this to other cards about individual mountains"). Decided by the place REGISTRY's kind,
-       never by the name in the window: for a card, `ATLAS_CARD_FACES.marks` (build-card-faces.js: `water` and `peak` lists of locator cards); for a glossary window, the registry kind its
+       rivers"; "make the symbol for Mount Olympus … a mountain (triangle) instead of a dot. Apply this to other cards about individual mountains"). Use explicit kinds, the registry and card tags first. For a card, read `ATLAS_CARD_FACES.marks` (build-card-faces.js: `water` and `peak` lists of locator cards); for a glossary window, the registry kind its
        table carries (`data-map-placekind`, app.js glossWindowHTML). A water place draws NO DOT — its name is a water name, blue (`waterInk`) and italic, standing on its point — and where
        its outline is known (the locator's own `area`, or Find it's Natural Earth marine outline of the same name, `findit-waters.js`, listed per card as `marks.rings`) the water is
        shaded as a sea area is. A water card asked as a QUESTION (the name not yet shown) whose outline is not known keeps its dot: without it the window would mark nothing. A mountain
@@ -247,7 +246,12 @@
        sea or shelf) or a desert (study.js areaOf) is its name alone, a water name blue and italic, an area's italic; one whose place is a mountain or a hill (`marks.peak`) the red peak triangle. */
     const sibAreaOf = (d) => { if (d.kind === "battle") return null; if (d.kind === "sea" || d.kind === "shelf" || marksHas("water", d.id)) return "water"; const A = window.AtlasStudy; const a = A && A.areaOf ? A.areaOf(d.kind === "point" ? "" : d.kind, d.n) : null; return a; };
     const waterName = () => locKind === "sea" || locKind === "river" || (isGloss ? WATER_KINDS.test(placeKind) : markList("water"));
-    const peakMark = () => (isGloss ? placeKind === "mountain" || placeKind === "hill" : markList("peak"));
+    // Secondary points and locators with no registry entry can still name a summit.
+    // Mount Vernon, Mount Laurel and Mount Hope are an estate or settlements on these cards.
+    const summit = (kind, name) => /^(mountain|hill|peak)$/.test(kind) ||
+      (!/^(battle|city|town|capital|building|range)$/.test(kind) &&
+        /^(?:(?:Mount|Mt\.?) (?!Vernon$|Laurel$|Hope$).+|.+ (?:Hills?|Mount|Mountains?|Peak|Volcano)|Seven Hills of Rome|Vesuvius|Aoraki \/ Mount Cook)$/i.test(name || ""));
+    const peakMark = () => summit(placeKind || locKind, host.getAttribute("data-map-atname")) || (!isGloss && markList("peak"));
     /* THE CAPITAL'S SQUARE IN EVERY CARD WINDOW (2026-11-20, the owner: "Ensure Rome and Athens always have square icons instead of dots in atlas windows"). A point whose place is a
        present-day national capital in the registry — the glossary windows' rule of 2026-11-16 — is the square, never the dot: the card's own mark (`capitalCard(sibCard)`, from
        `ATLAS_CARD_FACES.marks.capital`, build-card-faces.js), a studied sibling (its card in that list, or its group named as one of those cards' places) and an `also` entry
@@ -441,7 +445,7 @@
        by hand); a glossary window keeps its row's zoom. An imperial reader sees the same view, its bar in miles. */
     function oneDot(ext, lon, lat) {
       if (isGloss || isWar || isMembers || pastLayer || targets.length || !dot || (ext && ext.length) || (areaSet && areaSet.frame) || memFrame) return false;
-      if (!/^(point|battle|peak|mountain)$/.test(locKind) || waterName() || ownOutlineWorth()) return false;
+      if (!/^(point|battle|peak|mountain|hill)$/.test(locKind) || waterName() || ownOutlineWorth()) return false;
       if (lon !== dot.c[0] || lat !== dot.c[1]) return false;   // moved: a person's places framed together
       return !(window.AtlasStudy && window.AtlasStudy.areaOf && window.AtlasStudy.areaOf(locKind === "point" ? "" : locKind, dot.n) === "desert");
     }
@@ -975,7 +979,7 @@
             d = { id: d.id, n: d.n, c: [P[0], P[1]], kind: "point" };
           }
           if (!d.map && d.kind !== "regionname" && d.id !== sibCard) { const so = sibOutline(d.id); if (so) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, so.water ? waterInk : null]); } continue; } }   // an outlined sibling: its name alone, never shaded (2026-12-04)
-          if (d.kind !== "regionname" && !d.map) { const ar = sibAreaOf(d); if (ar) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, ar === "water" ? waterInk : null]); } continue; } if (marksHas("peak", d.id)) d = Object.assign({}, d, { kind: "peak" }); }   // an area is a name, never a dot; a mountain the peak triangle (2026-11-19)
+          if (d.kind !== "regionname" && !d.map) { const ar = sibAreaOf(d); if (ar) { const nmA = String(d.n || "").trim().toLowerCase(); if (nmA && nmA !== String(nm0 || "").trim().toLowerCase() && !(dot && nmA === String(dot.n || "").trim().toLowerCase())) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) areaAt.push([p[0], p[1], d.n, true, ar === "water" ? waterInk : null]); } continue; } if (d.kind !== "battle" && (marksHas("peak", d.id) || summit(d.kind, d.n))) d = Object.assign({}, d, { kind: "peak" }); }   // an area is a name, never a dot; a mountain the peak triangle (2026-11-19)
           if (d.kind === "regionname") { if (String(d.n).trim().toLowerCase() !== String(nm0 || "").trim().toLowerCase()) { const p = api.project(d.c[0], d.c[1]); if (inView(api, p)) faceAt.push([p[0], p[1], d.n, true]); } continue; }   // a region of the collection (an area: its name italic): its name alone (app.js locatorSiblings)
           const k = String(d.within || d.n || "").trim().toLowerCase(); if (!k || (locWithin && k === locWithin)) continue; if (anchor && k === anchor.n.toLowerCase()) continue;
           // the card's OWN place, studied on another card (2026-10-29, the owner: "the atlas window seems to display the text label for Alexandria twice, possibly because i already discovered
@@ -983,17 +987,18 @@
           if (dot && (k === String(dot.n || "").trim().toLowerCase() || (d.c && Math.abs(d.c[0] - dot.c[0]) < 0.03 && Math.abs(d.c[1] - dot.c[1]) < 0.03))) continue;
           const isCity = !d.within || String(d.n || "").trim().toLowerCase() === k; let g = groups.get(k);
           if (!g) groups.set(k, g = { n: d.within || d.n, c: d.c, kind: d.kind, city: isCity }); else if (isCity && !g.city) { g.c = d.c; g.n = d.n; g.kind = d.kind; g.city = true; }
+          if (isCity && d.kind === "peak") g.kind = "peak";
           if (isCity && capitalCard(d.id)) g.cap = true;
         }
-        groups.forEach((g) => { const p = api.project(g.c[0], g.c[1]); if (inView(api, p)) sibAt.push([p[0], p[1], g.n, g.kind !== "battle" && (g.cap || capitalName(g.n)) ? "capital" : g.kind]); });
+        groups.forEach((g) => { const p = api.project(g.c[0], g.c[1]); if (inView(api, p)) sibAt.push([p[0], p[1], g.n, g.kind !== "peak" && g.kind !== "battle" && (g.cap || capitalName(g.n)) ? "capital" : g.kind]); });
         // a region's name that a studied DOT of the same name already carries (Uruk: the city's card and the Uruk period's region, 2026-11-15) is named once, at the dot
         if (faceAt.length && sibAt.length) { const dotNames = new Set(sibAt.map((sa) => String(sa[2] || "").trim().toLowerCase())); faceAt = faceAt.filter((fa) => !(fa[3] && dotNames.has(String(fa[2] || "").trim().toLowerCase()))); }
         // the card's own further places (`locator.also`): drawn whether or not anything has been studied, as named dots beside its own
         /* …in the card's own gold when the entry has a role (a person's birth and death places, a ruler's capital as the square; 2026-11-18), as a region's italic name alone when it is a `label`,
            else the red sibling dot it always was */
-        for (const a of (meLoc && meLoc.also) || []) { const p = api.project(a.at[0], a.at[1]); if (!inView(api, p)) continue; if (a.label) faceAt.push([p[0], p[1], a.name, true]); else if (a.role) alsoAt.push([p[0], p[1], a.name, capitalName(a.name) ? "capital" : a.role]); else sibAt.push([p[0], p[1], a.name, a.peak ? "peak" : capitalName(a.name) ? "capital" : "point"]); }   // `peak` (rm-327's Vesuvius, 2026-12-17): the red peak triangle
+        for (const a of (meLoc && meLoc.also) || []) { const p = api.project(a.at[0], a.at[1]); if (!inView(api, p)) continue; if (a.label) faceAt.push([p[0], p[1], a.name, true]); else if (a.role) alsoAt.push([p[0], p[1], a.name, a.peak || summit(a.kind, a.name) ? "peak" : capitalName(a.name) ? "capital" : a.role]); else sibAt.push([p[0], p[1], a.name, a.peak || summit(a.kind, a.name) ? "peak" : capitalName(a.name) ? "capital" : "point"]); }   // `peak` (rm-327's Vesuvius, 2026-12-17): the red peak triangle
         if (alsoAt.length) { const an = new Set(alsoAt.map((aa) => String(aa[2] || "").trim().toLowerCase())); sibAt = sibAt.filter((sa) => !an.has(String(sa[2] || "").trim().toLowerCase())); }   // a studied sibling at one of the card's own role'd places (wh-327's Athens) is that mark, not a second one
-        for (const aa of alsoAt) addMark(aa[3] === "capital" ? "square" : "dot", aa[0], aa[1], 6, 6);
+        for (const aa of alsoAt) addMark(aa[3] === "peak" ? "peak" : aa[3] === "capital" ? "square" : "dot", aa[0], aa[1], 6, 6);
         // the collection's home square where one of the card's own `also` places stands (gr-328's Athens, the Greece collection's home): the card's own mark and name, drawn once
         const alsoIsHome = anchor && ((meLoc && meLoc.also) || []).some((a) => a && !a.label && Array.isArray(a.at) && (String(a.name || "").trim().toLowerCase() === anchor.n.toLowerCase() || (Math.abs(a.at[0] - anchor.c[0]) < 0.03 && Math.abs(a.at[1] - anchor.c[1]) < 0.03)));
         if (anchor && !alsoIsHome && !isWar) { const p = api.project(anchor.c[0], anchor.c[1]); if (inView(api, p)) anchorAt = [p[0], p[1]]; }
@@ -1078,7 +1083,8 @@
         }
         for (const aa of alsoAt) {
           ctx.save(); ctx.fillStyle = "rgba(" + TINT_SEL.rgb + ",1)"; ctx.lineWidth = 1.4; ctx.strokeStyle = "rgba(60,40,0,.75)";
-          if (aa[3] === "capital") { ctx.fillRect(aa[0] - 4.5, aa[1] - 4.5, 9, 9); ctx.strokeRect(aa[0] - 4.5, aa[1] - 4.5, 9, 9); }
+          if (aa[3] === "peak") { ctx.beginPath(); ctx.moveTo(aa[0], aa[1] - 6); ctx.lineTo(aa[0] + 6, aa[1] + 4); ctx.lineTo(aa[0] - 6, aa[1] + 4); ctx.closePath(); ctx.fill(); ctx.stroke(); }
+          else if (aa[3] === "capital") { ctx.fillRect(aa[0] - 4.5, aa[1] - 4.5, 9, 9); ctx.strokeRect(aa[0] - 4.5, aa[1] - 4.5, 9, 9); }
           else { ctx.beginPath(); ctx.arc(aa[0], aa[1], 4.6, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
           ctx.restore();
         }
@@ -1093,7 +1099,7 @@
       }
       if (ownDotAt) {
         const p = ownDotAt;
-        if (host.hasAttribute("data-map-plain")) { ctx.beginPath(); ctx.arc(p[0], p[1], 3.4, 0, Math.PI * 2); ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }   // `locator.plain`: the own point as a red sibling dot
+        if (!isPeak && host.hasAttribute("data-map-plain")) { ctx.beginPath(); ctx.arc(p[0], p[1], 3.4, 0, Math.PI * 2); ctx.fillStyle = "rgba(200,69,60,.9)"; ctx.fill(); ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke(); }   // `locator.plain`: the own point as a red sibling dot
         else if (locKind === "battle") paintSwords(ctx, p[0], p[1], 7.5);
         else if (isPeak) {   // a mountain: the peak triangle, in the own mark's gold
           ctx.save(); ctx.beginPath(); ctx.moveTo(p[0], p[1] - 7); ctx.lineTo(p[0] + 7, p[1] + 5); ctx.lineTo(p[0] - 7, p[1] + 5); ctx.closePath(); ctx.lineJoin = "round";

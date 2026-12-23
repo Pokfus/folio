@@ -40,21 +40,10 @@ const CACHE_DIR = path.join(__dirname, "image-cache");
 const FILES_CACHE = path.join(CACHE_DIR, "files.json");
 const SEARCH_CACHE = path.join(CACHE_DIR, "searches.json");
 
-const UA = "FolioImagePass/1.0 (https://github.com/Pokfus/folio; study site content pass)";
 const THUMB_W = 1600;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function api(host, params) {
-  const qs = new URLSearchParams({ format: "json", formatversion: "2", ...params });
-  for (let a = 0; a < 5; a++) {
-    try {
-      const r = await fetch(`https://${host}/w/api.php?${qs}`, { headers: { "User-Agent": UA, Accept: "application/json" } });
-      if (r.status === 429 || r.status >= 500) { await sleep(1500 * (a + 1)); continue; }
-      if (!r.ok) throw new Error(r.status + " " + r.statusText);
-      return await r.json();
-    } catch (e) { if (a === 4) throw e; await sleep(1500 * (a + 1)); }
-  }
-}
+const { api } = require("./image-api");
 
 const clean = (u) => (u && u.indexOf("?") > -1 ? u.slice(0, u.indexOf("?")) : u || "");
 const strip = (h) => String(h || "").replace(/<style[\s\S]*?<\/style>/gi, "").replace(/<[^>]*>/g, " ")

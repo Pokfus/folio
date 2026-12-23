@@ -1,7 +1,7 @@
 # Addendum for wh-301 – wh-400 (read AFTER BRIEF.md; where they differ, this wins)
 
-1. **No Commons, Wikipedia or upload.wikimedia.org calls at all.** Omit `image` from the patch. Put ONE notes
-   line: "image: ok" or "image: replace — <why>", judged from the current image's title/desc in cur/<id>.json.
+1. Inspect the actual picture. Use the review queue and alternate open collections in `docs/combined-audit.md`.
+   Draft a credited replacement when needed. Record the reason for any unresolved gap.
 2. `precheck.js` is the ONLY repo tool you run. Never run add-card.js, add-glossary.js or anything that writes.
    Never edit files under /home/user/folio.
 3. pmc.ncbi.nlm.nih.gov serves a CAPTCHA: cite the Europe PMC full-text URL
@@ -13,7 +13,7 @@
    - a century alone is never a value: write the span (`c. 600 – 500 BCE`) and put the same digits in the prose;
    - no row for another event's date (a king's reign on a building card, a dynasty on a text card);
    - a concept with no real start gets `""` and `"undatable": true`.
-7. Never a numeral in a question; write "more than a hundred".
+7. Keep dates out of the question. Include distinctive non-date clues from the data section.
 8. British spelling; no spelled-out ordinal millennia ("first millennium BCE" → "1st millennium BCE").
 9. A building, city, site, battle, place or state card needs a locator request
    (`{"title": "<English Wikipedia article>", "zoom": N}`; battles add `"kind": "battle"`). If the card
