@@ -727,11 +727,11 @@ Filled batch by batch, from the source each row names.
 | Ashanti Empire: Feyiase / MacCarthy killed / Kumasi burned / annexed / Prempeh returns / Asantehene restored | 1701 / January 1824 / February 1874 / 26 September 1901 (order) / 1924 / 1935 CE | McCaskie; Claridge; V&A; <i>London Gazette</i> (`wh-738`) |
 | Indian Ocean slave trade: estimates start / sea export banned / abolition decree on Zanzibar | 800 CE (true beginning unknown) / 5 June 1873 / 1897 CE | Boston University tables; treaty text; Liebst (`wh-739`; `undatable`) |
 | Trans-Saharan slave trade: estimates start / Ottoman ban / last traffic to Libya | 650 CE (true beginning unknown) / 1857 / late 1920s CE | Boston University tables; Montalbano (`wh-740`; `undatable`) |
-| Abolitionism: Germantown protest / London committee / British trade ban / British colonies Act / France / United States / Brazil | 1688 / 22 May 1787 / 25 March 1807 / 28 August 1833 / 27 April 1848 / 6 December 1865 / 13 May 1888 CE | NPS; Clarkson; the Act; Bank of England; Pluskota; National Archives; FAPESP (`wh-741`) |
+| Abolitionism: Germantown protest / London committee / British trade ban / British colonies Act, in force / Martinique, Guadeloupe (Paris decree 27 April) / United States / Cuba / Brazil | 1688 / 22 May 1787 / 25 March 1807 / 28 August 1833, 1 August 1834 / 23 and 27 May 1848 / 6 December 1865 / 1886 / 13 May 1888 CE | NPS; Clarkson; the Acts; Bank of England; Jennings; National Archives; Schmidt-Nowara; FAPESP (`wh-741`) |
 | Olaudah Equiano: born (his account) / freed / Narrative / died | 1745 / 10 July 1766 / 1789 / 31 March 1797 CE (baptised 9 February 1759 as from Carolina) | the *Narrative*; Carey; Shillington; Westminster Abbey (`wh-742`) |
-| Slave Trade Act 1807: Commons vote / royal assent / in force / last lawful landing / felony | 23 February 1807 / 25 March 1807 / 1 May 1807 / 1 March 1808 / 14 May 1811 CE | the Act; Hansard; pdavis.nl (`wh-743`) |
-| Creolisation: the word creole / the term itself | in use by the late 1500s / by 1850 CE | Kabir 2023; Mufwene 2002 (`wh-744`) |
-| African diaspora: the phrase / African-born people outside Africa / Atlantic captives embarked / landed | in wide use from the 1950s and 1960s / about 21 million in 2024 / about 12.5 million, 1501–1866 / about 10.7 million | New Dictionary of the History of Ideas; Muenz and Yaryyeva 2025; SlaveVoyages; Eltis 2007 (`wh-745`) |
+| Slave Trade Act 1807: Commons vote / royal assent / in force / last lawful landing / felony | 23 February 1807 / 25 March 1807 / 1 May 1807 / 1 March 1808 / 14 May 1811 CE | the Act; Hansard; Haslam (`wh-743`) |
+| Creolisation: the word creole / the term itself | in use by the late 1500s / by 1850 CE | Kabir 2023; Stewart 2007 (`wh-744`) |
+| African diaspora: the phrase / African-born people outside Africa / largest community / Atlantic captives embarked / landed | in wide use from the 1950s and 1960s / about 21 million in 2024 (UN) / Brazil, about 105 million in 2015 (World Bank projection, mixed descent counted; only Nigeria has more) / about 12.5 million, 1501–1866 / about 10.7 million | Zeleza 2005; Muenz and Yaryyeva 2025; Freire et al. 2018; SlaveVoyages; Eltis 2007 (`wh-745`) |
 | Enlightenment (convention): usual start / *Encyclopédie* / Kant’s essay / usual end | 1715 / 1751 – 1772 / 1784 / 1789 CE (others 1685 – 1815 or about 1750 – 1790) | Boqueho and Larané; Bristow; HISTORY.com; Jones (`wh-746`) |
 | John Locke: born / exile / *Essay* and *Two Treatises* / died | 29 August 1632 / 1683 – 1689 / 1689 (title pages 1690) / 28 October 1704 CE (Old Style) | Uzgalis (SEP); Laslett; Klocker; Colie (`wh-747`) |
 | Montesquieu: born / *Persian Letters* / office given up / *Spirit of the Laws* / died | 18 January 1689 / 1721 / 7 July 1726 / 1748 / 10 February 1755 CE | Cadilhon; Kingston; Bok (`wh-748`) |
@@ -1692,7 +1692,7 @@ wh-741: 1787; 1807; 1833; 1888
 wh-742: 1745; 1766; 1789; 1797
 wh-743: 1807; 100; 283
 wh-744: 1500; 1850
-wh-745: 12.5; 1950; 1960; 21; 2024
+wh-745: 12.5; 1501; 1866; 1950; 1960; 105; 2015; 21; 2024
 wh-746: 1715; 1751; 1772; 1784; 1789
 wh-747: 1632; 1683; 1689; 1690; 1704
 wh-748: 1689; 1721; 1748; 1755
