@@ -1476,27 +1476,47 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | event or person | the collection says | source |
 |---|---|---|
 | Theodosius I: laws against sacrifice | 391 CE (Rome 24 February, Alexandria 16 June), wider law 8 November 392 CE | Wilkinson 2025 (`gr-966`) |
-| Greek religion: Gods’ namesIn Linear B texts, c. 1400 – 1200 BCESacrifice banned391 – 392 CE, by laws of Theodosius ITeachingNo sacred book, creed or churchCentral riteAnimal sacrifice at an altar | Gods’ namesIn Linear B texts, c. 1400 – 1200 BCESacrifice banned391 – 392 CE, by laws of Theodosius ITeachingNo sacred book, creed or churchCentral riteAnimal sacrifice at an altar | the card’s own sources (`gr-966`) |
+| Greek religion: Gods’ names | In Linear B texts, c. 1400 – 1200 BCE | the card’s own sources (`gr-966`) |
 | Parthenon built | 447 – 432 BCE (building to 438, pediment sculpture 437 – 432) | Acropolis Restoration Service (`gr-968`) |
 | Altar of the Twelve Gods, Athens | probably 522/521 BCE (as gr-904) | Gadbery 1992 (`gr-970`) |
 | Pergamon Altar | c. 175 – 150 BCE, disputed (as gr-790) | Kaye 2022: “mid-second century BCE”; which king is debated (`gr-970`) |
 | Hecatomb: Athenian accounts for the Panathenaic hecatomb | 410/409 BCE | IG I³ 375, Attic Inscriptions Online (`gr-972`) |
 | Greek priesthood: Priestess of Athena Nike, first known post open to all Athenian women | c. 450 or c. 438 BCE | AIO 314, Attic Inscriptions Online; agrees with gr-504 (`gr-974`) |
 | Temenos: Athenian decree leasing the plot of Neleus and Basile | 418/417 BCE | IG I³ 84, in BMCR 2012.07.16 and Ekroth 2024 (`gr-975`) |
-| votive offering: Silver recastFor a healing hero at Athens, 220/219 BCEGreek nameAnathema, “a thing set up”ReasonsThanks, a request or a promise to a godTypical giftsTithes of war spoils, plaques, models of body parts | Silver recastFor a healing hero at Athens, 220/219 BCEGreek nameAnathema, “a thing set up”ReasonsThanks, a request or a promise to a godTypical giftsTithes of war spoils, plaques, models of body parts | the card’s own sources (`gr-976`) |
+| votive offering: Silver recast | For a healing hero at Athens, 220/219 BCE | the card’s own sources (`gr-976`) |
+| oracle: Last to close | Delphi, by order of a Christian emperor, 390/391 CE | the card’s own sources (`gr-977`) |
 | Theodosius closes the Delphic oracle | 390/391 CE | Nissinen, Ancient Prophecy (2017), 225 (`gr-978`) |
 | Third Sacred War | 356–346 BCE | Hellenic Ministry of Culture, “Sacred Wars” (`gr-978`) |
-| Delphic amphictyony: Speech given | 330 BCE | Johannes Engels, review of Demosthenes of Athens and the Fall of Classical Greece , by I… (`gr-983`) |
-| crown games: Pythian founded | 586 or 582 BCE | William Childs, review of Olympia 1875–2000: 125 Jahre deutsche Ausgrabungen , ed. Helmu… (`gr-985`) |
-| Panathenaia: Greater festival | 566 BCE | Marion Meyer, review of Serving Athena: The Festival of the Panathenaia and the Construc… (`gr-986`) |
-| Panathenaia: Hipparchus slain | 514 BCE | Donald Lateiner, review of The Tyrant-Slayers of Ancient Athens: A Tale of Two Statues ,… (`gr-986`) |
-| Asclepius: Reached Athens | 420 BCE | Heidi Marx-Wolf, review of Asklepios, Medicine, and the Politics of Healing in Fifth-Cen… (`gr-995`) |
-| Epidaurus: Cult to Athens | 420 BCE | Heidi Marx-Wolf, review of Asklepios, Medicine, and the Politics of Healing in Fifth-cen… (`gr-996`) |
-| Epidaurus: Tholos begun | c. 365 BCE | Margaret M. Miles, review of The Thymele at Epidauros: Healing, Space, and Musical Perfo… (`gr-996`) |
-| incubation: Wealth staged | 388 BCE | Carl Anderson, review of Aristophanes Wealth , by Alan H. Sommerstein, Bryn Mawr Classic… (`gr-997`) |
-| Greek funerary practice: Solon’s laws | 594/593 BCE | David Whitehead, review of Athenian Democratic Origins and Other Essays , by G. E. M. de… (`gr-999`) |
-| Greek funerary practice: Public funeral | 431 BCE | Balbina Baebler, review of The Birth of the European Identity: The Europe-Asia Contrast … (`gr-999`) |
-| curse tablet: Early spread | c. 500 – 250 BCE | Martin Dreher, review of In Blood and Ashes: Curse Tablets and Binding Spells in Ancient… (`gr-1000`) |
+| omphalos: On stage | Aeschylus’ Eumenides, 458 BCE | the card’s own sources (`gr-981`) |
+| Aetolians sack Dodona | 219 BCE | Polybius 4.67; Vasileiou gives 219/218 (`gr-982`) |
+| Romans destroy Dodona | 167 BCE | Bowden, “What Can the Lead Tell Us?” (2026) (`gr-982`) |
+| Dodona: Lead tablets | Over 4,000 texts, c. 550 – 167 BCE | the card’s own sources (`gr-982`) |
+| Philip II given the Phocians’ votes on the council | 346 BCE | Diodorus 16.60 (`gr-983`) |
+| Fourth Sacred War | 339 – 338 BCE | Hellenic Ministry of Culture, “Sacred Wars” (Bowden 2003 gives 340–338) (`gr-983`) |
+| Eclipse of the moon delays Nicias at Syracuse | 413 BCE | Thucydides 7.50; Gaukroger (2016) (`gr-984`) |
+| Traditional foundation dates of the four games | 776, 586 or 582, c. 582 and 573 BCE | Farrington, Nemeonikai I (2025); Childs, BMCR 2004.02.26 (`gr-985`) |
+| Panathenaia: the Great Panathenaia is founded | 566 BCE, the usual date (Eusebius, Olympiad 53.3 = 566/565) | Lavelle, “Hippokleides, the ‘Dance’, and the Panathenaia” (`gr-986`) |
+| Greek festival calendar: Meton’s 19-year cycle | 432 BCE (observations 433/432) | García Quintela, “Meton of Athens” (`gr-987`) |
+| Greek festival calendar: the laws and sacrificial calendar of Athens revised | 410–404 and 403–399 BCE | Gawlinski, Hesperia 76 (`gr-987`) |
+| Thesmophoria: Aristophanes’ Women at the Thesmophoria | 411 BCE | Habash, GRBS 38 (`gr-988`) |
+| Eleusinian Mysteries: Alcibiades accused of mocking them | 415 BCE | Plutarch, Alcibiades 22 (`gr-990`) |
+| Eleusinian Mysteries: the rites come to an end | probably in the 390s CE; exact year not recorded | Ephorate of Antiquities of West Attica; Eunapius 475–476 (`gr-990`) |
+| mystery cult: Andania’s rules | 91 BCE, the usual date of the inscription | the card’s own sources (`gr-992`) |
+| Orphism: Bone tablets | 5th century BCE, or after about 350 BCE | the card’s own sources (`gr-993`) |
+| Orphism: Derveni papyrus | 340 – 320 BCE, on a poem by ‘Orpheus’ | the card’s own sources (`gr-993`) |
+| Dionysiac mysteries: Curbed in Italy | 186 BCE, by decree of the Roman Senate | the card’s own sources (`gr-994`) |
+| Asclepius: brought from Epidaurus to Athens | 420/419 BCE | Nutton 2009 (Aestimatio 6) and Schievink 2025 (`gr-995`) |
+| Temple of Asclepius at Epidaurus | c. 380 – 375 BCE | N. Yalouris, “Epidauros,” in The Princeton Encyclopedia of Classical Sites, ed. Richard Stillwell, William L. MacDonald and Marian Holland McAlister (Princeton, NJ: Princeton University Press, 1976) (`gr-996`) |
+| Rome sends to Epidaurus for Asclepius | After a plague in 293 BCE | Livy, History of Rome 10.47 (`gr-996`) |
+| Sulla takes the treasures of Epidaurus | 87 BCE | N. Yalouris, “Epidauros,” in The Princeton Encyclopedia of Classical Sites, ed. Richard Stillwell, William L. MacDonald and Marian Holland McAlister (Princeton, NJ: Princeton University Press, 1976) (`gr-996`) |
+| A stranger is paid to sleep in the shrine of Amphiaraus at Thebes | Winter of 480/479 BCE | Herodotus, The Histories 8.134 (`gr-997`) |
+| incubation: Athens | Asclepius arrives in 420/419 BCE | the card’s own sources (`gr-997`) |
+| Amphipolis honours Brasidas as a hero and founder | From 422 BCE | Thucydides, The Peloponnesian War 5.11 (`gr-998`) |
+| hero cult: Menelaus’ shrine | From about 700 BCEnear Sparta | the card’s own sources (`gr-998`) |
+| State funeral of the first war dead of the Peloponnesian War | Winter of 431/430 BCE | Thucydides, The History of the Peloponnesian War 2.34 (`gr-999`) |
+| Demetrius of Phalerum bans costly grave monuments | About 317 BCE | Eleni Banou and Leonidas Bournias, Kerameikos (Athens: John S. Latsis Public Benefit Foundation, 2014) (`gr-999`) |
+| Greek funerary practice: Solon’s laws | 594/593 BCE, against costly display | the card’s own sources (`gr-999`) |
+| Oldest known curse tablets, at Selinus | c. 500 BCE | Jessica Lamont, “Orality, Written Literacy, and Early Sicilian Curse Tablets,” Greece & Rome 69, no. 1 (2022): 27–51 (`gr-1000`) |
 
 ## Events and reigns (to be confirmed as each deck's batch reaches it)
 
@@ -2479,5 +2499,24 @@ gr-972: 410; 409
 gr-974: 450; 438
 gr-975: 418; 417
 gr-976: 220; 219
+gr-977: 390; 391
 gr-978: 356; 346; 390; 391
+gr-981: 458
+gr-982: 550; 167; 219
+gr-983: 346
+gr-984: 413
+gr-985: 776; 573
+gr-986: 566
+gr-987: 432; 410; 399
+gr-988: 411
+gr-990: 415; 390
+gr-992: 91
+gr-993: 350; 340; 320
+gr-994: 186
+gr-995: 420; 419
+gr-996: 380; 375; 293; 87
+gr-997: 480; 479; 420; 419
+gr-998: 700; 422
+gr-999: 594; 593; 431; 430; 317
+gr-1000: 500
 ```
