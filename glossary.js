@@ -24710,7 +24710,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cattle_drives_in_the_United_States": "1866 – 1885",
 "Frontier_Thesis": "12 July 1893",
 "Comstock_Lode": "1859",
-"Carnegie_Steel_Company": "1892–1901"
+"Carnegie_Steel_Company": "1892–1901",
+"Eight-hour_day_movement": "from the 1860s"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
