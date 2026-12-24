@@ -20065,7 +20065,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Zhongyuan_Yinyun": "1324",
 "Qieyun": "601 CE",
 "Kangxi_Dictionary": "1710–1716",
-"Shuowen_Jiezi": "c. 100 CE",
+"Shuowen_Jiezi": "100 CE",
 "Latinxua_Sin_Wenz": "1928–1943",
 "Simplified_Chinese_characters": "1935–1986",
 "Pinyin": "approved 1958",
