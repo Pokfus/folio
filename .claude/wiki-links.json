@@ -86726,10 +86726,10 @@
   },
   "eg-931": {
    "answer": "ancient Egyptian art",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
+   "title": "Art of ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Art_of_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
    "manual": true
   },
   "eg-932": {
@@ -87034,12 +87034,11 @@
   },
   "eg-980": {
    "answer": "Egyptian civil calendar",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Egyptian civil calendar",
-   "target": "Ancient Egyptian calendar#Civil calendar"
+   "title": "Ancient Egyptian calendar",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_calendar",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-981": {
    "answer": "Sothic cycle",
@@ -87163,10 +87162,10 @@
   },
   "eg-997": {
    "answer": "glassmaking",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
+   "title": "Glass production",
+   "url": "https://en.wikipedia.org/wiki/Glass_production",
+   "via": "manual",
+   "status": "ok",
    "manual": true
   },
   "eg-998": {
@@ -87192,10 +87191,10 @@
   },
   "eg-941": {
    "answer": "colossal statue",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
+   "title": "Colossal statue",
+   "url": "https://en.wikipedia.org/wiki/Colossal_statue",
+   "via": "manual",
+   "status": "ok",
    "manual": true
   },
   "eg-942": {

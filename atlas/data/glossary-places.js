@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4178150613e1422f","counts":{"terms":1837,"points":1601,"countries":236,"windows":2936,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"28c14f70ba589855","counts":{"terms":1837,"points":1601,"countries":236,"windows":2937,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2817,7 +2817,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4178150613e1422f","counts":
 "Honshu":[138,36,"coord",0,0,0],
 "Hoosic_River":[-73.659,42.928,"river",0,0,0],
 "Horreum":[12.475,41.879,"coord",0,0,0],
-"House_of_Books":[32.873,24.978,"coord",0,0,0],
 "House_of_the_Vettii":[14.485,40.752,"coord",0,0,0],
 "Houston":[-95.342,29.822,"city",0,0,0],
 "Huai_River":[119.704,32.308,"coord",0,0,0],
@@ -3121,6 +3120,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4178150613e1422f","counts":
 "Kumamoto_Prefecture":[130.741,32.79,"region",0,0,0],
 "Kumemura":[127.676,26.217,"town",0,0,0],
 "Kumhrar":[85.185,25.599,"coord",0,0,0],
+"Kumma":[31,21.5,"coord",0,0,0],
 "Kungur_Ice_Cave":[57.006,57.441,"coord",0,0,0],
 "Kunlun_Mountains":[86.163,36.549,"range",0,0,0],
 "Kunming":[102.678,25.072,"city",0,0,0],
@@ -4472,6 +4472,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"4178150613e1422f","counts":
 "Tomb_of_Perneb":[31.233,29.85,"site",0,0,0],
 "Tomb_of_Seti_I":[32.602,25.74,"coord",0,0,0],
 "Tomb_of_Tutankhamun":[32.602,25.74,"coord",0,0,0],
+"Tomb_of_Two_Brothers":[31.2,27.1,"coord",0,0,0],
 "Tombos_(Nubia)":[30.389,19.712,"coord",0,0,0],
 "Tombs_of_the_Nobles_(Luxor)":[32.609,25.732,"coord",0,0,0],
 "Tomsk":[84.975,56.495,"town",0,0,0],
