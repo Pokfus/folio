@@ -32667,7 +32667,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Theban_Triad": ["Triad of Thebes"],
 "Isis": ["Aset"],
 "Set_(deity)": ["Seth","Sutekh"],
-"Nephthys": ["Nebt-het"],
+"Nephthys": ["Nebt-het","Nebet-hut"],
 "Thoth": ["Tehuti","Theuth"],
 "Sekhmet": ["Sakhmet","Sachmet"],
 "Bastet": ["Bast"],
