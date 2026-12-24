@@ -23029,7 +23029,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Serfdom_in_Russia": "1649–1861",
 "Han_Fei": "c. 280 – 233 BCE",
 "Hundred_Schools_of_Thought": "c. 500 – 221 BCE",
-"Mohism": "479 – 221 BCE",
+"Mohism": "fl. c. 400 – 200 BCE",
 "New_Confucianism": "1921 – present",
 "Temple_of_Heaven": "1420",
 "Alexander_Pushkin": "1799–1837",
