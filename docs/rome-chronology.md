@@ -774,7 +774,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Vindolanda tablets: written / the birthday letter / first found | c. 85 – 130 CE (most c. 92 – 103 CE) / c. 97 – 105 CE / March 1973 | `rm-689` |
 | the Strategemata written (a modern argument) | 84 – 96 CE | `rm-693` |
 | the Roman constitution: Augustus's claim to have handed back the state | 28 – 27 BCE | `rm-696` |
-| the Senate purged | 18 BCE | `rm-697` |
+| the Senate purged by Augustus: 600 members | 18 BCE | `rm-697` |
 | senatus consulta: the decree on Piso | 10 December 20 CE | `rm-698` |
 | the senatorial order reshaped | 18 BCE | `rm-699` |
 | the comitia: elections moved to the Senate | 14 CE | `rm-700` |
@@ -948,6 +948,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
 | the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| the comitia: the last known law of the people, under Nerva | 96–98 CE | `rm-700` |
+| the comitia: voting on laws moves from the Comitium to the Forum | 145 BCE | `rm-700` |
+| the senatorial order reshaped by Augustus | 18 BCE | `rm-699` |
+| the senatorial order: separate seats at the games | 194 BCE | `rm-699` |
+| the Roman constitution: Augustus's claim to have handed back the state | 28–27 BCE | `rm-696` |
+| the Roman constitution: the state Polybius describes, at the time of Cannae | 216 BCE | `rm-696` |
 | virtus: the temple vowed at Clastidium / the temple of Virtus dedicated / Augustus's golden shield | 222 BCE / 205 BCE / 27 BCE | `rm-695` |
 | land given to tribesmen for guarding the frontier (CTh 7.15.1), not a law on the limitanei | 29 April 409 CE | `rm-690` (table) |
 | the limitanei: cash prices in Palestine (CTh 7.4.30) / Justinian's order for Africa (CJ 1.27.2) | 23 March 409 CE / 13 April 534 CE | `rm-690` |
@@ -1687,7 +1693,11 @@ rm-692: 312; 357
 rm-693: 84; 96
 rm-694: 383; 450
 rm-695: 222; 205; 27
+rm-696: 216; 28; 27
+rm-697: 45; 18
 rm-698: 186; 20
+rm-699: 218; 194; 18
+rm-700: 145; 14; 96; 98
 rm-701: 447; 241
 rm-702: 139; 131; 107
 rm-703: 64
