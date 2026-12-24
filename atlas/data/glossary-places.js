@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fdb63a0b1d2ebdae","counts":{"terms":1831,"points":1595,"countries":236,"windows":2931,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"9f0b2858bb2d1426","counts":{"terms":1831,"points":1595,"countries":236,"windows":2929,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3022,7 +3022,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fdb63a0b1d2ebdae","counts":
 "Kazan":[49.124,55.752,"city",0,0,0],
 "Kazan_Cathedral,_Saint_Petersburg":[30.314,59.941,"coord",0,0,0],
 "Kegon_Falls":[139.503,36.738,"coord",0,0,0],
-"Kellia":[30.369,30.776,"coord",0,0,0],
 "Kemerovo":[87.168,54.646,"admin1","adm1:rus:ru-kem",0,14.69,84.41,52.168,89.449,56.833],
 "Kemerovo_Oblast":[87.168,54.646,"admin1","adm1:rus:ru-kem",0,14.69,84.41,52.168,89.449,56.833],
 "Kenchō-ji":[139.547,35.319,"coord",0,0,0],
@@ -3849,7 +3848,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fdb63a0b1d2ebdae","counts":
 "Pomerium":[12.481,41.898,"coord",0,0,0],
 "Pompeii":[14.49,40.751,"site",0,0,0],
 "Pompeion":[23.719,37.978,"site",0,0,0],
-"Pompey's_Pillar":[29.948,31.202,"coord",0,0,0],
 "Pons_Fabricius":[12.478,41.891,"coord",0,0,0],
 "Pont_du_Gard":[4.536,43.947,"coord",0,0,0],
 "Pontic-Caspian_steppe":[48.083,51.739,"region",0,0,0],
