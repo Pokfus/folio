@@ -36145,7 +36145,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Bu_Shang": ["Zixia"],
 "Poll_tax": ["Capitation","Capitation tax","Head tax"],
 "Gnosticism": ["Gnostic","Gnostics","Gnostic Christianity"],
-"Byzantine_Egypt": ["late antique Egypt","Egypt in late antiquity"]
+"Byzantine_Egypt": ["late antique Egypt","Egypt in late antiquity"],
+"Ptah": ["Ptah-Sokar-Osiris"],
+"Osiris": ["Wennefer"],
+"Horus": ["Haroeris","Harsiese"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -38502,7 +38505,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Saqqara": ["place","archaeology","egypt","history"],
 "Giza": ["place","archaeology","egypt","history","architecture"],
 "Ptah": ["deity","religion","egypt","mythology","history"],
-"Horus": ["deity","religion","egypt","mythology","history"],
+"Horus": ["deity","religion","egypt","mythology","kingship"],
 "Demotic": ["concept","writing","language","egypt","history"],
 "Obelisk": ["object","architecture","egypt","art","archaeology"],
 "Florence": ["place","city","italy","geography","history"],
