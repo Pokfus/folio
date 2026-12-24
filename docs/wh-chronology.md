@@ -871,11 +871,11 @@ Filled batch by batch, from the source each row names.
 | First Battle of the Marne: first clashes to the Aisne / general attack / French army’s own dating | 5 – 12 September 1914 / 6 September 1914 / 6 – 11 September 1914 CE | National Army Museum; Saint-Fuscien; Musée de l’Armée (`wh-878`) |
 | Battle of Verdun: fought / Fort Douaumont lost, retaken | 21 February – 18 December 1916 / 25 February, 24 October 1916 CE | the Mémorial de Verdun (`wh-879`) |
 | Battle of the Somme: fought / first tanks | 1 July – 18 November 1916 / 15 September 1916 CE | the centenary programme; National Army Museum (`wh-880`) |
-| Gallipoli campaign: first naval bombardment / attempt on the strait / landings / evacuation | 19 February 1915 / 18 March 1915 / 25 April 1915 / 19 December 1915 – 9 January 1916 CE | the Gallipoli Association; the National Army Museum; Winter (`wh-881`) |
+| Gallipoli campaign: main naval attack opens / attempt on the strait / landings / evacuation | 19 February 1915 / 18 March 1915 / 25 April 1915 / 19 December 1915 – 9 January 1916 CE | the Gallipoli Association; the National Army Museum; Winter (`wh-881`) |
 | Eastern Front: Russian army crosses into East Prussia / Gorlice-Tarnów / Brusilov offensive / Treaty of Brest-Litovsk signed | 17 August 1914 / May 1915 / 4 June 1916 / 3 March 1918 CE | Walsh; LeMO; Jones; the treaty text (`wh-882`) |
 | Unrestricted submarine warfare: war zone proclaimed / <i>Sussex</i> pledge / resumption | 4 February 1915 (effective 18 February) / 4 May 1916 / 1 February 1917 (announced 31 January) CE | FRUS; the Office of the Historian (`wh-883`) |
 | Chemical warfare: Hague Declaration / first large gas attack / Geneva Protocol | 29 July 1899 / 22 April 1915 / 17 June 1925 CE | Avalon Project; the OPCW; the Canadian War Museum (`wh-884`) |
-| Home front: Defence of the Realm Bill / turnip winter / British national rationing | 7 August 1914 / 1916–1917 / 14 July 1918 CE | <i>Hansard</i>; More et al.; Gazeley and Newell (`wh-885`) |
+| Home front: Defence of the Realm Act becomes law / turnip winter / British national rationing | 8 August 1914 (Bill introduced 7 August) / 1916–1917 / 14 July 1918 CE | <i>Hansard</i>; More et al.; Gazeley and Newell (`wh-885`) |
 | Munitionettes: Treasury Agreement / Silvertown / Chilwell | 19 March 1915 / 19 January 1917 / 1 July 1918 CE | War Cabinet Committee 1919; Historic England (`wh-886`) |
 | Armenian genocide: arrests / deportation law announced / main killings | 24 April 1915 / 27 May 1915 / spring 1915 – autumn 1916 CE | the US Holocaust Memorial Museum; Kévorkian (`wh-887`) |
 | Arab Revolt: began at Medina / at Mecca / Aqaba / Damascus | 5 June 1916 / 10 June 1916 / 6 July 1917 / 1 October 1918 CE | Hamm; the Library of Congress; Erickson; the Australian War Memorial (`wh-888`) |
@@ -1856,7 +1856,7 @@ wh-881: 19; 18; 1915; 25; 9; 1916; 58,000; 78,000; 87,000
 wh-882: 17; 1914; 1915; 4; 1916; 3; 1918
 wh-883: 4; 1915; 7; 1,198; 1916; 1; 1917
 wh-884: 29; 1899; 22; 1915; 17; 1925; 1; 1.3
-wh-885: 7; 1914; 1916; 1917; 14; 1918
+wh-885: 8; 1914; 1916; 1917; 14; 1918
 wh-886: 19; March 1915; January 1917; 73; 1; July 1918; 134; 700,000
 wh-887: 24; April 1915; 27; May 1915; 1916; 664,000; 1.5
 wh-888: 5; June 1916; 10; 6; July 1917; 1; October 1918
