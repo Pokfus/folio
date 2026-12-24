@@ -787,30 +787,34 @@ Filled batch by batch, from the source each row names.
 | Electrical telegraph: Gauss and Weber / Cooke and Wheatstone’s patent / Morse’s line / lasting Atlantic cable | May 1833 / June 1837 (10 or 12 June, sources differ) / 24 May 1844 / 27 July 1866 CE (Schilling: a model by 1830, the date 1832 is doubtful) | Göttingen University; Roberts; Fahie; US Senate; Fessenden (`wh-798`) |
 | Steamship: Charlotte Dundas / Fulton’s voyage / Sirius and Great Western at New York / Great Britain launched | 1802 / 17 August 1807 / 22 and 23 April 1838 / 1843 CE (the card is `undatable`) | RMG; Wiggins; Smil; Hatton (`wh-799`) |
 | Suez Canal: digging began / blessed at Port Said / opened / Egypt’s shares sold to Britain / company nationalised / closed by war | 25 April 1859 / 16 November 1869 / 17 November 1869 / 25 November 1875 / 26 July 1956 / 1967 – 1975 CE | Piquet, BnF; Nicole; Hefler; Foreign Office Historians; Goldschmidt (`wh-800`, `wh-977`) |
-| Unification of Italy: war began / proclaimed / Venetia ceded / Rome taken | 26 April 1859 / 17 March 1861 / 3 October 1866 / 20 September 1870 CE | King; Hertslet; the Camera dei deputati (`wh-802`; `wh-801` is `undatable`) |
-| Giuseppe Garibaldi: born / Marsala landing / died | 4 July 1807 / 11 May 1860 / 2 June 1882 CE | Monsagrati (Treccani) (`wh-803`) |
-| Unification of Germany: span / proclaimed | 1866 – 1871 / 18 January 1871 CE | German History in Documents and Images; Versailles (`wh-804`) |
-| Otto von Bismarck: born / premier / chancellor / died | 1 April 1815 / 1862 / 1871 – 1890 / 30 July 1898 CE | LeMO; Headlam (`wh-805`) |
-| Franco-Prussian War: declared / Sedan / armistice / Frankfurt treaty | 19 July 1870 / 1 September 1870 / 28 January 1871 / 10 May 1871 CE | Moltke; Hertslet; LeMO (`wh-806`) |
-| Austria-Hungary: in existence | 1867 – 1918 CE | Solsten (Library of Congress) (`wh-807`) |
-| Tanzimat: edict read / Altınay's span | 3 November 1839 / 1839 – 1876 CE (Aytemiz ends a first stage in 1856 and follows the practices to 1924) | Engelhardt; Aytemiz; Altınay (`wh-808`) |
-| Crimean War: Ottoman declaration / British and French declaration / siege / Treaty of Paris | October 1853 / 28 March 1854 / October 1854 – September 1855 / 30 March 1856 CE | Kinglake; Sorokina; National Army Museum (`wh-809`; `wh-810` is `undatable`) |
-| Emancipation reform of 1861: signed / proclaimed | 19 February (Old Style) = 3 March 1861 / 5 March (Old Style) = 17 March 1861 CE | Wallace; Kropotkin; the manifesto (`wh-811`) |
-| American Civil War: began / Lee surrenders / Smith surrenders | 12 April 1861 / 9 April 1865 / 2 June 1865 CE | the Freedmen and Southern Society Project; National Park Service; Texas State Library (`wh-812`) |
-| Abraham Lincoln: lived / in office | 12 February 1809 – 15 April 1865 / 4 March 1861 – 15 April 1865 CE | National Park Service; the Freedmen and Southern Society Project (`wh-813`) |
-| Emancipation Proclamation: preliminary / issued | 22 September 1862 / 1 January 1863 CE | the National Archives; the Freedmen and Southern Society Project (`wh-814`) |
-| Reconstruction era: Foner's dating / National Park Service span / 14th Amendment / 15th Amendment | 1865 – 1877 / 1861 – 1900 / 9 July 1868 / 3 February 1870 CE | Foner; National Archives; House Office of the Historian (`wh-815`) |
-| Manifest destiny: first use in print (Pratt) / Oregon use | July – August 1845 / 27 December 1845 CE | Pratt (`wh-816`) |
-| Trail of Tears: Choctaw removal / treaty signed / Cherokee removal | 1831 – 1832 / 29 December 1835 / May 1838 – March 1839 CE | Oklahoma Historical Society; the treaty text; National Park Service (`wh-817`) |
-| Mary Wollstonecraft: lived / *Rights of Men* / *Rights of Woman* | 27 April 1759 – 10 September 1797 / 1790 / 1792 CE | Stanford Encyclopedia; Godwin (`wh-819`; `wh-818` and `wh-820` are `undatable`) |
+| Nation state (concept, undatable): Italy united / Germany united / Greek–Turkish exchange signed / Westphalia, disputed origin | 1861 / 1871 / 30 January 1923 / 1648 CE | Kinder; Office of the Historian; Schwartz; Osiander (`wh-801`) |
+| Unification of Italy: war began / proclaimed / Venetia ceded / Rome taken | 26 April 1859 / 17 March 1861 / 3 October 1866 / 20 September 1870 CE | King; Osborne; Hertslet; Davis (`wh-802`) |
+| Giuseppe Garibaldi: born / Marsala landing / Teano meeting / died | 4 July 1807 / 11 May 1860 / 26 October 1860 / 2 June 1882 CE | Monsagrati (Treccani); Davis (`wh-803`) |
+| Unification of Germany: span / Königgrätz / northern union / proclaimed / constitution | 1866 – 1871 / 3 July 1866 / 1867 / 18 January 1871 / 16 April 1871 CE | German History in Documents and Images; Rogasch and Scriba; Hertslet (`wh-804`) |
+| Otto von Bismarck: born / Prussian premier / chancellor / died | 1 April 1815 / from 23 September 1862 / 21 March 1871 – 20 March 1890 / 30 July 1898 CE (resignation offered 18 March 1890) | Blume, Deutsches Historisches Museum (`wh-805`) |
+| Franco-Prussian War: declared / Sedan battle and capitulation / siege of Paris / Frankfurt treaty | 19 July 1870 / 1 – 2 September 1870 / 19 September 1870 – 28 January 1871 / 10 May 1871 CE | Moltke; German History in Documents and Images; Hertslet (`wh-806`) |
+| Austria-Hungary: Compromise / coronation in Hungary / Bosnia occupied, annexed / Karl gives up state affairs | 1867 / 8 June 1867 / 1878, 1908 / 11 November 1918 CE | Gruber (World of the Habsburgs); Georg; World of the Habsburgs (`wh-807`) |
+| Tanzimat: Gülhane decree / reform edict / constitution as the usual end | 3 November 1839 / 18 February 1856 / 23 December 1876 CE (some histories carry it into Abdülhamid II’s reign) | Hertslet; Aytekin; Elfenbein (`wh-808`) |
+| Crimean War: Russians enter the Principalities / Ottoman declaration of war / British and French declaration / siege of Sevastopol / Treaty of Paris | 3 July 1853 / 4 October 1853 / 28 March 1854 / 17 October 1854 – 9 September 1855 / 30 March 1856 CE (New Style; Old Style is 12 days earlier) | Köremezli; Sorokina; National Army Museum; Hertslet (`wh-809`) |
+| Serfdom: Russian law code / landowners’ serfs among country people / end in Prussia / end in Russia | 1649 / about 55% in 1783 / 1807 / 3 March 1861, 19 February Old Style | Markevich and Zhuravskaya; Kornilov; Zakharov and others; Wallace (`wh-810`) |
+| Emancipation reform of 1861: signed / read out / payments end | 19 February (Old Style) = 3 March 1861 / 5 March (Old Style) = 17 March 1861 / January 1907 CE | Wallace; Kropotkin; Kornilov (`wh-811`) |
+| American Civil War: began / Lee surrenders / Smith signs / Watie surrenders / declared over / slavery abolished | 12 April 1861 / 9 April 1865 / 2 June 1865 / 23 June 1865 / 20 August 1866 / 6 December 1865 CE | Freedmen and Southern Society Project; Plante; Texas State Library; National Archives (`wh-812`) |
+| Abraham Lincoln: lived / in office / Emancipation Proclamation | 12 February 1809 – 15 April 1865 / 4 March 1861 – 15 April 1865 / 1 January 1863 CE | National Park Service; the Freedmen and Southern Society Project (`wh-813`) |
+| Emancipation Proclamation: shown to cabinet / preliminary / final | 22 July 1862 / 22 September 1862 / 1 January 1863 CE | National Park Service; the Freedmen and Southern Society Project; National Archives (`wh-814`) |
+| Reconstruction era: usual dating / its presidential stage / 14th Amendment / 15th Amendment | 1865 – 1877 / 1865 – 1867 / 9 July 1868 / 3 February 1870 CE | Foner; National Archives; House Office of the Historian (`wh-815`) |
+| Manifest destiny: phrase in print / made famous over Oregon / Mexican cession | July – August 1845 / 27 December 1845 / 2 February 1848 CE | the Democratic Review; Scholnick; National Archives (`wh-816`) |
+| Trail of Tears: Removal Act / Choctaw removal / Cherokee removal | 28 May 1830 / 1831 – 1833 / May 1838 – March 1839 CE | Library of Congress; Encyclopedia of Arkansas; National Park Service (`wh-817`) |
+| Women’s suffrage: Seneca Falls / New Zealand / Britain in part / United States | 1848 / 19 September 1893 / 6 February 1918 / 18 August 1920 CE (no beginning or end agreed: undatable) | National WWI Museum; Ministry for Women; Crawford; National Archives (`wh-818`) |
+| Mary Wollstonecraft: lived / <i>Rights of Men</i> / <i>Rights of Woman</i> | 27 April 1759 – 10 September 1797 / November 1790 / 1792 CE | Stanford Encyclopedia; Godwin (`wh-819`) |
+| Sanitary movement: Chadwick’s report / first Public Health Act / Great Stink / later Act | July 1842 / 1848 / summer 1858 / 1875 CE (no beginning or end agreed: undatable) | Chadwick; Bastos; Hansard; Nosrati and others (`wh-820`) |
 | Germ theory of disease | none: `undatable`; Pasteur 1878 paper, Lister 1867, Koch 1876 and 24 March 1882 are given in the prose by their owners | Cavaillon and Legout; Lister; Koch (`wh-821`) |
 | Charles Darwin: born / *Beagle* voyage / *Origin* published / died | 12 February 1809 / 27 December 1831 – 2 October 1836 / 24 November 1859 / 19 April 1882 CE | Westminster Abbey; the Darwin Correspondence Project; Sloan (`wh-822`) |
 | On the Origin of Species: published / sixth edition | 24 November 1859 (offered to the trade 22 November) / February 1872 CE | Freeman; the Darwin Correspondence Project (`wh-823`) |
 | Compulsory education | none: `undatable`; Prussia 12 August 1763, Massachusetts 1852, England 1870 / 1876 / 1880, France 28 March 1882 are in the prose | the decree; Katz; the statutes (`wh-824`) |
 | Penny press: first issue of the *Sun* | 3 September 1833 CE | O'Brien (`wh-825`) |
-| New Imperialism | none: `undatable`; the Scramble from the late 1870s (Reid), Hobson's 1884 – 1900 peak (via Lenin) | Reid; Lenin (`wh-826`) |
-| Scramble for Africa: period | c. 1880 – 1914 CE | Reid (`wh-827`) |
-| Berlin Conference: opened / Act signed | 15 November 1884 / 26 February 1885 CE | the German Foreign Office archive; Hertslet (`wh-828`) |
+| New Imperialism: usual dates / Africa held by colonial powers | c. 1870 – 1914 CE, a convention (1871 – 1914 Wadsworth, 1875 – 1914 Encyclopedia of Western Colonialism) / 10.8% in 1876, 90.4% in 1900 | Wadsworth; Encyclopedia of Western Colonialism; Lenin, from Supan (`wh-826`) |
+| Scramble for Africa: usual dates / Africa held / Berlin Conference / Adwa | c. 1880 – 1914 CE, a convention / 10.8% in 1876, 90.4% in 1900 / 15 November 1884 – 26 February 1885 / 1 March 1896 CE | Reid; Uzoigwe; Lenin, from Supan; Long and Schulz; Jonas (`wh-827`) |
+| Berlin Conference: opened / Act signed | 15 November 1884 / 26 February 1885 CE | Long and Schulz; Hertslet (`wh-828`) |
 | Congo Free State: existed | 1 July 1885 – 15 November 1908 CE | Keith (`wh-829`) |
 | Cecil Rhodes: born / Cape premier / died | 5 July 1853 / 17 July 1890 – January 1896 / 26 March 1902 CE | Williams; Stead (`wh-830`) |
 | Anglo-Zulu War: main fighting / ultimatum / partition | 11 January – 4 July 1879 / 11 December 1878 / September 1879 CE | Colenso; South African History Online (`wh-831`) |
@@ -1748,33 +1752,33 @@ wh-797: 1881; 4; 1882; 1910; 1930
 wh-798: 1833; 1837; 24; 1844; 27; 1866
 wh-799: 17; 1807; 1838; 1843
 wh-800: 25; 1859; 17; 1869; 1875; 26; 1956
-wh-801: 1648; 1861; 1871
+wh-801: 1648; 1861; 1871; 30 January 1923
 wh-802: 26; 1859; 17; 1861; 20; 1870
 wh-803: 4; 1807; 11; 1860; 26; 2; 1882
 wh-804: 1867; 18; 1871; 16
 wh-805: 1; 1815; 1862; 1871; 1890; 30; 1898
-wh-806: 19; 1870; 2; 104,000; 28; 1871
-wh-807: 1867; 1918
+wh-806: 19 July 1870; 104,000; 2 September 1870; 28 January 1871; 10 May 1871
+wh-807: 1867; 1908; 11 November 1918
 wh-808: 3; 1839; 18; 1856; 1876
 wh-809: 1853; 1854; 1855; 30; 1856
-wh-810: 1649; 55; 1783; 1861
-wh-811: 3; 1861; 19; 17; 5; 20; 6; 49
-wh-812: 12; 1861; 9; 1865; 618,222; 750,000
+wh-810: 1649; 1783; 55; 1807; 3; 1861; 19
+wh-811: 3; 1861; 19; 17; 5; 49; 1907; 20
+wh-812: 12; 1861; 9; 1865; 6; 618,222; 750,000
 wh-813: 12; 1809; 4; 1861; 15; 1865; 1; 1863
 wh-814: 22; 1862; 1; 1863
 wh-815: 1865; 1877; 9; 1868; 3; 1870
-wh-816: 1845; 29; 2; 1848
-wh-817: 28; 1830; 1831; 1832; 1838; 1839; 4,000
-wh-818: 1848; 19; 1893; 1918; 30; 18; 1920
+wh-816: 1845; 27; 2; 1848; 55%
+wh-817: 28; 1830; 1831; 1833; 1838; 1839; 4,000 – 5,000
+wh-818: 1848; 19; 1893; 6; 1918; 30; 1928; 18; 1920
 wh-819: 27; 1759; 1790; 1792; 10; 1797
-wh-820: 1842; 1848; 1875
+wh-820: 1842; 1848; 1858; 1875
 wh-821: 1857; 1876; 24; 1882
 wh-822: 12; 1809; 27; 1831; 2; 1836; 24; 1859; 19; 1882
 wh-823: 24; 1859; 1872; 1,250
 wh-824: 12; 1763; 1852; 28; 1882; 6; 13
 wh-825: 3; 1833; 1835
-wh-826: 10.8; 1876; 90.4; 1900; 1884
-wh-827: 1880; 1914; 1884; 1885; 1896; 90.4; 1900
+wh-826: 1870; 1914; 10.8; 1876; 90.4; 1884; 1900
+wh-827: 10.8; 1876; 90.4; 1900; 1880; 1914; 15; 1884; 26; 1885; 1; 1896
 wh-828: 15; 1884; 26; 1885
 wh-829: 1; 1885; 15; 1908
 wh-830: 5; 1853; 1888; 17; 1890; 1896; 26; 1902
