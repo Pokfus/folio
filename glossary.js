@@ -22297,7 +22297,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Pan_Jixun": "1521–1595",
 "Lu_Ban": "c. 507 – 444 BCE",
 "Zou_Yan": "c. 305 – 240 BCE",
-"François_Xavier_d'Entrecolles": "1664–1741",
+"François_Xavier_d'Entrecolles": "1663 or 1664 – 1741",
 "Mei_Lanfang": "1894–1961",
 "Marcus_Terentius_Varro": "c. 116 – 27 BCE",
 "Grand_Council_of_Fascism": "1922–1943",
@@ -24776,7 +24776,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tianyi_Pavilion": "1561 – 1566",
 "Fangmatan": "c. 300 – 141 BCE",
 "Hu_Feng": "1902–1985",
-"Six_principles_of_Chinese_painting": "c. 490–519 CE"
+"Six_principles_of_Chinese_painting": "c. 490–519 CE",
+"Blue_and_white_pottery": "14th century – present"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
