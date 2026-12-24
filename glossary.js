@@ -16689,7 +16689,10 @@ window.GLOSSARY = {
 "Balance_weight": "",
 "Ancient_Egyptian_market": "",
 "Ancient_Egyptian_workshop": "",
-"Linen": ""
+"Linen": "",
+"Ancient_Egyptian_pottery": "",
+"Ancient_Egyptian_quarry": "",
+"Mining_expedition": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36359,7 +36362,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Balance_weight": ["balance weights","scale weight","weights and measures of mass"],
 "Ancient_Egyptian_market": ["ancient Egyptian markets"],
 "Ancient_Egyptian_workshop": ["ancient Egyptian workshops"],
-"Linen": ["linen cloth","linens"]
+"Linen": ["linen cloth","linens"],
+"Ancient_Egyptian_pottery": ["pottery of ancient Egypt","ancient Egyptian ceramics","Egyptian pottery"],
+"Ancient_Egyptian_quarry": ["stone quarries of ancient Egypt","Egyptian quarry","ancient Egyptian quarries"],
+"Mining_expedition": ["Egyptian mining expedition","mining expeditions"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53410,7 +53416,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Balance_weight": ["object","economy","trade","measurement"],
 "Ancient_Egyptian_market": ["economy","trade","egypt","history"],
 "Ancient_Egyptian_workshop": ["craft","economy","egypt","history"],
-"Linen": ["textile","material","daily life","egypt"]
+"Linen": ["textile","material","daily life","egypt"],
+"Ancient_Egyptian_pottery": ["object","craft","technology","egypt","history"],
+"Ancient_Egyptian_quarry": ["place","technology","building","egypt","history"],
+"Mining_expedition": ["concept","mining","economy","egypt","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

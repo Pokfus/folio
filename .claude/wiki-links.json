@@ -86260,37 +86260,41 @@
    "answer": "Cyperus papyrus",
    "title": "Cyperus papyrus",
    "url": "https://en.wikipedia.org/wiki/Cyperus_papyrus",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-882": {
-   "answer": "potter’s wheel",
-   "title": "Potter's wheel",
-   "url": "https://en.wikipedia.org/wiki/Potter's_wheel",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian pottery",
+   "title": "Ancient Egyptian pottery",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_pottery",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-883": {
-   "answer": "Tura",
-   "title": "Tura, Egypt",
-   "url": "https://en.wikipedia.org/wiki/Tura,_Egypt",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Tura"
+   "answer": "ancient Egyptian quarry",
+   "title": "Stone quarries of ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Stone_quarries_of_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-884": {
-   "answer": "Wadi el-Hudi",
-   "title": "Wadi el-Hudi",
-   "url": "https://en.wikipedia.org/wiki/Wadi_el-Hudi",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "mining expedition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-885": {
-   "answer": "Wadi Allaqi",
-   "title": "Wadi Allaqi",
-   "url": "https://en.wikipedia.org/wiki/Wadi_Allaqi",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "gold",
+   "title": "Gold",
+   "url": "https://en.wikipedia.org/wiki/Gold",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-886": {
    "answer": "Timna Valley",

@@ -1649,10 +1649,10 @@ safe.
     eg-879  Ancient Egyptian workshop
     eg-880  Linen
     eg-881  Cyperus papyrus
-    eg-882  Potter’s wheel
-    eg-883  Tura
-    eg-884  Wadi el-Hudi
-    eg-885  Wadi Allaqi
+    eg-882  Ancient Egyptian pottery
+    eg-883  Ancient Egyptian quarry
+    eg-884  Mining expedition
+    eg-885  Gold
     eg-886  Timna Valley
     eg-887  Cedar of Lebanon
     eg-888  Mersa Gawasis
