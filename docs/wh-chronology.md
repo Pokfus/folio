@@ -752,11 +752,11 @@ Filled batch by batch, from the source each row names.
 | Napoleonic Wars: museum dating / Second Treaty of Paris | 1803 – 1815 / 20 November 1815 CE | Royal Museums Greenwich; National Army Museum (`wh-763`) |
 | Napoleonic Code: voted in parts / promulgated / renamed | March 1803 – March 1804 / 21 March 1804 / 1807 CE (2,281 articles) | Delage (`wh-764`) |
 | Battle of Waterloo: campaign / battle | 15 – 18 June / 18 June 1815 CE | National Army Museum (`wh-765`) |
-| Congress of Vienna: opened / Final Act | November 1814 / 9 June 1815 CE | Lentz (Fondation Napoléon) (`wh-766`) |
-| Haitian Revolution: rising / emancipation (Sonthonax) / abolition (Convention) / independence | 22 August 1791 / 29 August 1793 / 4 February 1794 / 1 January 1804 CE | Assemblée nationale; Fondation Napoléon (`wh-767`) |
-| Toussaint Louverture: lived / Santo Domingo / constitution / arrested | c. 1743 – 7 April 1803 / January 1801 / July 1801 / 7 June 1802 CE | Girard; Beard (`wh-768`) |
-| Spanish American wars of independence: Bayonne / Caracas junta / Ayacucho / Callao fell | May 1808 / 19 April 1810 / 9 December 1824 / January 1826 CE | Fisher; OpenStax (`wh-769`) |
-| Simón Bolívar: born / Angostura / Boyacá / died | 24 July 1783 / 15 February 1819 / 7 August 1819 / 17 December 1830 CE | Robertson; Rojas Castro (`wh-770`) |
+| Congress of Vienna: met / secret treaty / slave trade declaration / Final Act | September 1814 – June 1815 / 3 January 1815 / 8 February 1815 / 9 June 1815 CE | Sluga; Webster; Lesaffer (`wh-766`) |
+| Haitian Revolution: rising / emancipation (Sonthonax) / abolition (Convention) / Vertières / independence | 22 August 1791 / 29 August 1793 / 4 February 1794 / 18 November 1803 / 1 January 1804 CE | Eddins; Assemblée nationale; Fick (`wh-767`) |
+| Toussaint Louverture: born / joined France / constitution / seized / died | c. 1743 (sources 1737 – 1756) / May or June 1794 / July 1801 / June 1802 / 7 April 1803 CE | Girard; Hazareesingh; Fick (`wh-768`) |
+| Spanish American wars of independence: Bayonne / Caracas junta / war to the death / Ayacucho / Callao fell | May 1808 / 19 April 1810 / 15 June 1813 / 9 December 1824 / January 1826 CE | OpenStax; Robertson; Fisher (`wh-769`) |
+| Simón Bolívar: born / Boyacá / president of Colombia / dictatorship decree / left office / died | 24 July 1783 / 7 August 1819 / 17 December 1819 / 27 August 1828 / 4 May 1830 / 17 December 1830 CE | Encyclopedia of World Biography; Robertson; Acevedo and Villamizar (`wh-770`) |
 | José de San Martín: born / crossed the Andes / Peru proclaimed / died | 25 February 1778 / January – February 1817 / 28 July 1821 / 17 August 1850 CE | Robertson; Mitre; Criscenti (`wh-771`) |
 | Mexican War of Independence: Grito / Plan of Iguala / Córdoba treaty / capital entered | 16 September 1810 / 24 February 1821 / 24 August 1821 / 27 September 1821 CE (Hidalgo shot 30 July 1811; 31 July in two sources) | Robertson; Tenenbaum; Priestley (`wh-772`) |
 | Revolutions of 1848: Palermo / provisional government in Paris / crown refused / Hungary defeated | 12 January 1848 / 24 February 1848 / 28 April 1849 / 13 August 1849 CE (the king's first answer 3 April) | Maurice; GHDI; Library of Congress (`wh-773`; `wh-774` and `wh-775` are `undatable`) |
@@ -1700,11 +1700,11 @@ wh-762: 15; 1769; 9; 10; 1799; 18; 1804; 5; 1821
 wh-763: 1803; 20; 1815; 900,000; 1.7
 wh-764: 1800; 1801; 21; 1804; 1807; 2,281
 wh-765: 18; 1815; 72,000; 68,000
-wh-766: 1814; 9; 1815
-wh-767: 22; 1791; 29; 1793; 4; 1794; 1; 1804
-wh-768: 1743; 1801; 7; 1803
-wh-769: 1808; 9; 1824; 1826
-wh-770: 24; 1783; 7; 1819; 17; 1830
+wh-766: 1814; 1815
+wh-767: 1791; 1793; 1803; 1804
+wh-768: 1743; 1794; 1801; 1803
+wh-769: 1808; 1810; 1824; 1826
+wh-770: 1783; 1819; 1830
 wh-771: 25; 1778; 12; 1817; 28; 1821; 17; 1850
 wh-772: 16; 1810; 15,000; 1811; 1815; 27; 1821
 wh-773: 12; 1848; 24; 13; 1849
