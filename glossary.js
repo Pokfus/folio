@@ -16697,7 +16697,9 @@ window.GLOSSARY = {
 "Ancient_Egyptian_love_songs": "",
 "Ancient_Egyptian_autobiography": "",
 "Ancient_Egyptian_royal_inscription": "",
-"Ancient_Egyptian_hymn": ""
+"Ancient_Egyptian_hymn": "",
+"Papyrus_roll": "",
+"Demotic_literature": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24861,7 +24863,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ancient_Egyptian_love_songs": "copies c. 1295 – 1069 BCE",
 "Lamentations_of_Isis_and_Nephthys": "copy of 332 – 30 BCE",
 "Ancient_Egyptian_autobiography": "from the 5th Dynasty to early Roman times",
-"Ancient_Egyptian_royal_inscription": "peak c. 1550 – 1069 BCE"
+"Ancient_Egyptian_royal_inscription": "peak c. 1550 – 1069 BCE",
+"Papyrus_roll": "from about 3000 BCE",
+"Setne_Khamwas_and_Si-Osire": "1st century CE (copy)",
+"Oracle_of_the_Potter": "2nd–3rd centuries CE (copies)",
+"Ramesseum_papyri": "c. 1700 BCE",
+"Mastaba_of_Ti": "c. 2445 – 2421 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33059,12 +33066,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Inaros–Petubastis_cycle": ["Petubastis cycle","Inaros cycle","Inaros-Petubastis cycle","Struggle for the Armour of Inaros"],
 "Setne_Khamwas_and_Si-Osire": ["Second Tale of Setne Khamwas","Setne II","Si-Osire","Si-Osiri","Senosiris"],
 "Oracle_of_the_Potter": ["Potter’s Oracle","Potter's Oracle"],
-"Ramesseum_papyri": ["Ramesseum Papyri"],
-"Art_of_ancient_Egypt": ["Ancient Egyptian art","Egyptian art","art of ancient Egypt"],
-"Hierarchical_proportion": ["hierarchical scale","hierarchic proportion"],
+"Ramesseum_papyri": ["Ramesseum Papyri","Ramesseum papyri"],
+"Art_of_ancient_Egypt": ["ancient Egyptian art","Egyptian art","art of ancient Egypt"],
+"Hierarchical_proportion": ["hieratic scale","hierarchical scale","hierarchic proportion"],
 "Artistic_canons_of_body_proportions": ["canon of proportions","canon of proportion","Egyptian canon of proportions"],
-"Mastaba_of_Ti": ["Tomb of Ti","mastaba of Ti"],
-"Sunk_relief": ["sunken relief","incised relief","relief en creux","intaglio relief"],
+"Mastaba_of_Ti": ["Tomb of Ti","mastaba of Ti","Mastaba of Ty"],
+"Sunk_relief": ["sunk relief","sunken relief","incised relief"],
 "Meidum_Geese": ["Geese of Meidum","Medum Geese","Meidum geese"],
 "Egyptian_blue": ["blue frit","calcium copper silicate","caeruleum"],
 "Seated_statues_of_Rahotep_and_Nofret": ["Rahotep and Nofret","statues of Rahotep and Nofret","Rahotep and Nofert"],
@@ -36425,7 +36432,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_love_songs": ["ancient Egyptian love songs","Egyptian love songs","Egyptian love poetry","ancient Egyptian love poetry"],
 "Ancient_Egyptian_autobiography": ["ancient Egyptian autobiography","ancient Egyptian autobiographies","Egyptian autobiography","ancient Egyptian biography","tomb autobiography"],
 "Ancient_Egyptian_royal_inscription": ["ancient Egyptian royal inscription","ancient Egyptian royal inscriptions","Egyptian royal inscriptions","Egyptian royal inscription"],
-"Ancient_Egyptian_hymn": ["ancient Egyptian hymn","ancient Egyptian hymns","Egyptian hymn","Egyptian hymns"]
+"Ancient_Egyptian_hymn": ["ancient Egyptian hymn","ancient Egyptian hymns","Egyptian hymn","Egyptian hymns"],
+"Papyrus_roll": ["papyrus roll","papyrus rolls","papyrus scroll","papyrus scrolls"],
+"Demotic_literature": ["Demotic literature","Demotic literary texts"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49256,14 +49265,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "House_of_Books": ["building","religion","literature","egypt"],
 "Colophon_(publishing)": ["practice","writing","literature"],
 "Inaros–Petubastis_cycle": ["text","literature","history","egypt"],
-"Setne_Khamwas_and_Si-Osire": ["text","literature","religion","egypt"],
-"Oracle_of_the_Potter": ["text","literature","religion","egypt"],
-"Ramesseum_papyri": ["text","literature","egypt","thebes"],
+"Setne_Khamwas_and_Si-Osire": ["text","literature","magic","egypt","roman egypt"],
+"Oracle_of_the_Potter": ["text","literature","religion","prophecy","egypt","ptolemaic egypt"],
+"Ramesseum_papyri": ["object","text","magic","literature","egypt","middle kingdom"],
 "Art_of_ancient_Egypt": ["culture","art","history","egypt"],
 "Hierarchical_proportion": ["concept","art","history"],
 "Artistic_canons_of_body_proportions": ["concept","art","history","mathematics"],
 "Mastaba_of_Ti": ["building","art","egypt","history"],
-"Sunk_relief": ["practice","art","egypt"],
+"Sunk_relief": ["technology","art","egypt"],
 "Meidum_Geese": ["object","art","egypt","history"],
 "Egyptian_blue": ["technology","art","science","egypt"],
 "Seated_statues_of_Rahotep_and_Nofret": ["object","art","egypt","history"],
@@ -53484,7 +53493,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_love_songs": ["text","literature","egypt","new kingdom"],
 "Ancient_Egyptian_autobiography": ["text","literature","history","egypt"],
 "Ancient_Egyptian_royal_inscription": ["text","history","politics","egypt"],
-"Ancient_Egyptian_hymn": ["text","literature","religion","egypt"]
+"Ancient_Egyptian_hymn": ["text","literature","religion","egypt"],
+"Papyrus_roll": ["object","writing","technology","egypt"],
+"Demotic_literature": ["text","literature","culture","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

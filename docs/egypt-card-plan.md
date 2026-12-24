@@ -1699,14 +1699,14 @@ safe.
     eg-924  House of Books
     eg-925  colophon
     eg-926  papyrus roll
-    eg-927  Inaros–Petubastis cycle
+    eg-927  Demotic literature
     eg-928  Setne Khamwas and Si-Osire
     eg-929  Oracle of the Potter
     eg-930  Ramesseum Papyri
 
 ### Art and architecture — `eg-art`
 
-    eg-931  Ancient Egyptian art
+    eg-931  ancient Egyptian art
     eg-932  hierarchical proportion
     eg-933  canon of proportions
     eg-934  Mastaba of Ti

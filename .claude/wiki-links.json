@@ -86706,17 +86706,12 @@
    "from": "Papyrus roll"
   },
   "eg-927": {
-   "answer": "Inaros–Petubastis cycle",
+   "answer": "Demotic literature",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "List of pharaohs",
-    "Ramesses II",
-    "Index of ancient Egypt–related articles",
-    "List of wars involving Iran (before 1979)"
-   ]
+   "manual": true
   },
   "eg-928": {
    "answer": "Setne Khamwas and Si-Osire",
@@ -86741,12 +86736,12 @@
    "from": "Ramesseum Papyri"
   },
   "eg-931": {
-   "answer": "Ancient Egyptian art",
-   "title": "Art of ancient Egypt",
-   "url": "https://en.wikipedia.org/wiki/Art_of_ancient_Egypt",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Ancient Egyptian art"
+   "answer": "ancient Egyptian art",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-932": {
    "answer": "hierarchical proportion",
