@@ -1191,21 +1191,22 @@ BCE and the empire's end, the abdication of 12 February 1912 (`cnh-191`, `cnh-57
 |---|---|---|
 | the imperial state founded / ended | 221 BCE / 12 February 1912 | Chavannes; FRUS 1912 (`cnh-701`, `cnh-702`) |
 | Puyi expelled from the palace | 5 November 1924 | Sixth Tone; the Palace Museum (`cnh-702`) |
-| the eight-legged essay most widely written / suspended / dropped | c. 1450 – 1850 / 1663 / 1901 | Des Forges; Guo (`cnh-705`) |
-| the examinations abolished | 2 September 1905 | Bai and Jia (`cnh-706`; the year 1905 with `cnh-348`, `cnh-427`) |
-| the rule of avoidance: the Ming general rule / the Qing province ban / the lots reform | 1393 / 1655 / 1824 | Ho Ping-ti; Koss (`cnh-707`) |
-| the palace memorials: the earliest and latest kept | 1673 / 1911 | Qin and Gao (`cnh-708`) |
-| the Qing Ministry of Rites founded | 1631 | Keliher (`cnh-709`) |
-| the Great Qing code issued / recast / last revised | 1646 / 1740 / 1905 | Weimar; Ng and Palmer (`cnh-713`) |
-| mutilating punishments ended / the five reformed | 167 BCE / 24 April 1905 | Chavannes; Bourgon (`cnh-714`) |
+| the eight-legged essay most widely written / suspended / order to abolish | c. 1450 – 1850 / 1663, restored 1668 (the *Qingshi gao*) or 1669 (Guo) / 29 August 1901 | Des Forges; Guo (`cnh-705`) |
+| the examinations abolished | 2 September 1905 | Bai and Jia (`cnh-706`, `cnh-704`, `cnh-709`, `cnh-348`, `cnh-427`) |
+| the rule of avoidance: the Ming general rule / the Qing province ban / the lots reform | 1393 / 1655 / 1824 | Ho Ping-ti; Bó and Chen (`cnh-707`) |
+| the palace memorials: the earliest and latest kept / the return decree / the routine form dropped | 1673 / 1911 / 1722 / 1901 | Qin and Gao; the card's sources (`cnh-708`) |
+| the Qing Ministry of Rites founded / closed | 1631 / 20 July 1911 | Keliher; the card's sources (`cnh-709`) |
+| the censorate renamed Duchayuan / reformed | 1382 / 25 December 1906 | the card's sources (`cnh-710`) |
+| the Great Qing code first issued / final statutes / slicing ended / interim code | 1646 or 1647, historians differ / 1740 / 24 April 1905 / 1910 | the card's sources (`cnh-713`) |
+| mutilating punishments ended / slicing ended | 167 BCE / 24 April 1905 | Chavannes; Bourgon (`cnh-714`) |
 | the Yellow Registers compiled / the archive lost | 1381 – 1642 / 1645 | Zhang (`cnh-715`) |
 | lijin first collected / abolished | 3 October 1853 / 1 January 1931 | Beal; FRUS 1931 (`cnh-716`) |
-| the ting quota frozen | 1712 | Liu and Fei (`cnh-717`) |
-| the kaizhong proposed / silver accepted | 1370 / 1492 | An (`cnh-718`) |
+| corvée folded into the land tax / the ting quota frozen | from the 1520s / 1712 | the card's sources; Liu and Fei (`cnh-717`) |
+| the kaizhong proposed / the rate cut / silver accepted | 1370 / 1451 / 1492 | An; the card's sources (`cnh-718`) |
 | the ever-normal granaries / Wang Anshi's loans proposed / the price debate | c. 54 BCE / 1069 / 1748 | the *Hanshu*; Will and Wong (`cnh-719`) |
 | the weisuo: the commands split / the army counted | 1380 / 1392 | the *Mingshi* (`cnh-720`) |
 | the Green Standard Army in service / the count recorded | 1644 – 1911 / 1812 | Zheng; Mayers (`cnh-721`) |
-| the imperial examination: begun / abolished | 581 – 618 CE / 1905 | the card's sources (`cnh-704`) |
+| the imperial examination: begun / abolished | 581 – 618 CE / 2 September 1905 | the card's sources (`cnh-704`) |
 | the border wall begun / the peace with Altan Khan | 1437 / 1571 | Yang et al. (`cnh-723`; 1571 with `cnh-781`) |
 | the Siyi Guan founded / renamed / merged | 1407 / 1644 / 1748 | Rong Fan (`cnh-724`) |
 | the Yu ji tu engraved / the copy carved | 1136 / 1142 | the Library of Congress (`cnh-726`) |
