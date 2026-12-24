@@ -929,11 +929,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Martial: On the Spectacles / Epigrams 7 / Epigrams 10, second edition / 12 | 80 CE (usual view) / December 92 CE / 98 CE / c. 103 CE | `rm-963` |
 | Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / 127 CE or soon after | `rm-964` |
 | the Institutio Oratoria published (Gwynn) | c. 93 – 95 CE | `rm-965` |
+| Quintilian’s Institutio: complete text found at St Gall | 1416 CE | `rm-965` |
 | Tacitus: born / consul / governor of Asia / last evidence; died | c. 55 CE / 97 CE / c. 112 – 113 CE / 116 CE | `rm-966` |
 | the Lives of the Caesars dedicated to Septicius Clarus as prefect (119 – 122 CE) | c. 120 CE | `rm-967` |
 | the Golden Ass written (estimates run from the 150s to the 180s) | c. 150 – 190 CE | `rm-968` |
-| the Cancelleria Reliefs carved / also dated (Freyberger) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
-| the Farnese Hercules: the Greek type / the copy carved / the Farnese dig began / the legs replaced | c. 400 – 300 BCE / c. 200 – 300 CE / 1545 / 1787 | `rm-975` |
+| the Cancelleria Reliefs carved under Domitian / also dated (one specialist) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
+| the Farnese Hercules: the Greek model / the copy carved / the statue found / the ancient legs put back and the statue taken to Naples | c. 400 – 300 BCE / c. 200 – 300 CE / 1546 / 1787 | `rm-975` |
 | the House of the Vettii: buried / excavated / also dated / reopened | 79 CE / 1894 – 1895 / 1894 – 1896 / 2023 | `rm-976` |
 | the Maison Carrée: one dating (Livius) / the inscription read / Jefferson's Capitol design | 20 BCE / 1758 / 1785 | `rm-979` |
 | the Composite order codified (Serlio's fourth book) | 1537 | `rm-983` |
@@ -1090,8 +1091,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Polemius Silvius’s calendar still marks 13 February as the start of rites at tombs | 448 CE | `rm-919` |
 | prodigies of the winter after the Trebia, with nine days of rites for a rain of stones (Livy 21.62) | 218 BCE | `rm-920` |
 | the child of Frusino thrown into the sea (Livy 27.37) | 207 BCE | `rm-920` |
-| Ammianus Marcellinus: born / last attested | c. 330 CE / 391 CE | `rm-969` |
-| Poggio Bracciolini: born / Cicero's speeches found / Lucretius found / died | 1380 / 1415 / 1417 / 1459 | `rm-970` |
+| Ammianus Marcellinus: born / joins Ursicinus / escapes from Amida / last attested | c. 330 CE / 353 CE / 359 CE / 391 CE | `rm-969` |
+| Poggio Bracciolini: born / Cicero's speeches found / Quintilian found / Lucretius found / died | 11 February 1380 / 1415 / 1416 / 1417 / 30 October 1459 | `rm-970` |
 | the Villa Romana del Casale: main phase / later phase / also dated (a review) / excavated | c. 320 – 330 CE / c. 370 – 395 CE / c. 370 – 380 CE / 1950 – 1954 | `rm-978` |
 | the Saepinum inscription on the imperial drove road | 169 – 172 CE | `rm-002` |
 | the earthquakes of Amatrice and Norcia (central Apennines) | 2016 | `rm-002` |
@@ -1941,16 +1942,16 @@ rm-961: 65
 rm-962: 60; 70
 rm-963: 38; 41; 63; 100; 80; 104
 rm-964: 100; 110; 127
-rm-965: 93; 95
+rm-965: 93; 95; 1416
 rm-966: 55; 97; 112; 113; 116; 120
 rm-967: 120
 rm-968: 150; 190
-rm-969: 330; 353; 391
-rm-970: 1380; 1417; 1459
+rm-969: 330; 353; 359; 391
+rm-970: 1380; 1416; 1417; 1459
 rm-971: 40; 20; 1838
 rm-972: 400; 200; 1564
 rm-974: 81; 96; 1937; 1939
-rm-975: 200; 300; 1545
+rm-975: 200; 300; 1546
 rm-977: 200; 90; 80; 50; 79; 1882
 rm-978: 320; 330; 370; 395; 1950; 1954
 rm-979: 20; 1758
