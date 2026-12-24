@@ -652,6 +652,7 @@ Filled batch by batch, from the source each row names.
 | Cortés: born / to the Indies / city taken (Julian) / marquis / died | c. 1485 / 1504 / 13 August 1521 / 6 July 1529 / 2 December 1547 CE | Brown; Kellogg; Cortés’s third letter; Cárdenas Benítez (`wh-665`) |
 | Fall of Tenochtitlan | Spaniards driven out on the night of 30 June 1520; siege 30 May – 13 August 1521 (Julian), 75 days by Cortés’s count | McCaa; Cortés, third letter; Restall; Luis (`wh-666`) |
 | Francisco Pizarro | born 1470s, year unrecorded (guesses from c. 1471 to c. 1478); to the Caribbean 1502; licence 26 July 1529; Lima 18 January 1535 (site and name chosen on 6 January); killed 26 June 1541 | Prescott; Cook; Xeres, ed. Markham; <i>Archaeology</i>, 1999 (`wh-667`) |
+| Atahualpa | seized 16 November 1532; executed 1533, on 26 July (Kolata) or 29 August (Prescott) | Spate; Kolata; Prescott (`wh-667`, `wh-668`) |
 | Spanish conquest of the Inca Empire | 1532 – 1572: Cajamarca 16 November 1532; Manco’s rising 1536; Vilcabamba taken 24 June 1572; Túpac Amaru beheaded 24 September 1572 | Bauer, Halac-Higashimori and Cantarutti; Kolata; Spate (`wh-668`) |
 | Manco Inca | killed at Vitcos in 1544 or early 1545 | Bauer, Halac-Higashimori and Cantarutti (`wh-668`) |
 | Columbian exchange | from 1492; horses on Hispaniola 28 November 1493; named in Crosby’s book of 1972 | Nunn and Qian; Delsol and others; Crosby (`wh-669`, `us-041`) |
