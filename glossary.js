@@ -16633,7 +16633,8 @@ window.GLOSSARY = {
 "Egyptian_mythology": "",
 "Embalmer": "",
 "Funeral_procession": "",
-"Coffin": ""
+"Coffin": "",
+"Tomb_chapel": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36227,7 +36228,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Egyptian_mythology": ["Egyptian myths","myths of ancient Egypt","ancient Egyptian mythology"],
 "Embalmer": ["embalmer","embalmers"],
 "Funeral_procession": ["funeral procession","funeral processions","funerary procession","funerary processions"],
-"Coffin": ["coffin","coffins"]
+"Coffin": ["coffin","coffins"],
+"Tomb_chapel": ["tomb chapels","tomb-chapel","offering chapel"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48907,9 +48909,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mummy_mask": ["object","religion","art","history","egypt"],
 "Papyrus_of_Ani": ["text","religion","literature","history","egypt"],
 "Heart_scarab": ["object","religion","egypt","magic"],
-"Books_of_the_Netherworld": ["text","religion","literature","history","egypt"],
-"Funerary_cone": ["object","architecture","history","egypt","thebes"],
-"Pyramid_complex": ["building","architecture","religion","history","egypt"],
+"Books_of_the_Netherworld": ["text","religion","literature","history","egypt","death"],
+"Funerary_cone": ["object","architecture","religion","history","egypt","thebes"],
+"Pyramid_complex": ["building","architecture","religion","history","egypt","old kingdom"],
 "Rock-cut_tomb": ["building","architecture","history","archaeology"],
 "Tomb_of_Perneb": ["building","architecture","history","egypt","saqqara"],
 "Papyrus_Leopold_II": ["text","law","history","egypt","thebes"],
@@ -53222,7 +53224,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Egyptian_mythology": ["concept","mythology","religion","literature","egypt"],
 "Embalmer": ["occupation","society","history","death"],
 "Funeral_procession": ["practice","history","religion","death"],
-"Coffin": ["object","history","religion","death"]
+"Coffin": ["object","history","religion","death"],
+"Tomb_chapel": ["building","architecture","religion","history","egypt","death"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

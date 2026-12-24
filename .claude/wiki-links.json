@@ -85435,11 +85435,12 @@
    "status": "ok"
   },
   "eg-770": {
-   "answer": "Tomb of Perneb",
-   "title": "Tomb of Perneb",
-   "url": "https://en.wikipedia.org/wiki/Tomb_of_Perneb",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "tomb chapel",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-781": {
    "answer": "Leopold-Amherst Papyrus",
