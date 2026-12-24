@@ -24718,7 +24718,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Streetcar_suburb": "1888–1928",
 "Populism_in_the_United_States": "1880s–1890s",
 "Progressive_Era": "about 1890–1920",
-"Panama_Canal": "1904–1914"
+"Panama_Canal": "1904–1914",
+"Hooverville": "1930–1942",
+"Breadline": "c. 1876 – 1930s"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47539,11 +47541,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Scopes_trial": ["event","history","religion","law","united states"],
 "McNary–Haugen_Farm_Relief_Bill": ["text","history","economics","agriculture","united states"],
 "Bank_run": ["concept","economics","finance","banking"],
-"Breadline": ["practice","history","economics","society"],
-"Hooverville": ["place","history","society","united states"],
-"Reconstruction_Finance_Corporation": ["institution","history","economics","banking","united states"],
-"Bonus_Army": ["event","history","politics","united states"],
-"Dust_Bowl": ["event","history","environment","agriculture","united states"],
+"Breadline": ["society","history","economics","poverty","united states","great depression"],
+"Hooverville": ["place","history","society","poverty","united states","great depression"],
+"Reconstruction_Finance_Corporation": ["institution","history","economics","politics","banking","united states","great depression"],
+"Bonus_Army": ["event","history","politics","protest","united states","great depression"],
+"Dust_Bowl": ["event","history","environment","agriculture","united states","great depression"],
 "Immigration_to_the_United_States": ["event","history","migration","immigration","united states"],
 "Dillingham_Commission": ["institution","history","politics","immigration","united states"],
 "Ellis_Island": ["place","history","immigration","united states","new york"],
