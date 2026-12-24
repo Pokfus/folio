@@ -924,22 +924,60 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 
 | event | the collection says | source |
 |---|---|---|
-| China's first cotton-mill project / work began | 1878 / 1889 | Couling (`cnh-601`) |
-| the Rural Reconstruction Movement began (Ding County chosen) | 1926 | Price (`cnh-602`) |
-| the work-study scheme relaunched / its main wave / the students deported | 1916 / 1919 – 1921 / October 1921 | Miranda; Luo; Xinhua (`cnh-603`) |
-| the suffrage groups / the Nanjing protest / the quota clause / in force | November 1911 / 19 March 1912 / 1 January 1947 / March 1947 | Carter; the Ministry of Justice; Liu (`cnh-604`) |
-| the Civil War began / resumed / ended | 1927 / 1946 / 1949 | the Office of the Historian; Rummel (`cnh-606`) |
-| the Chinese Soviet Republic proclaimed at Ruijin / the base abandoned | 7 November 1931 / October 1934 | the party chronology; Mao (`cnh-607`) |
-| the encirclement campaigns began / the fifth began / ended | 1930 / September 1933 / 1934 | Mao; the party chronology; Averill (`cnh-609`) |
-| the Long March set out / arrived / the armies united | October 1934 / October 1935 / October 1936 | FRUS; Mao; the party chronology (`cnh-610`) |
-| the Zunyi Conference | 15 – 17 January 1935 | the party chronology (`cnh-611`) |
-| Yan'an the party's headquarters / occupied | 13 January 1937 – March 1947 / 19 March 1947 | the party chronology (`cnh-612`) |
-| the Rectification campaign / the keynote speech / the rescue campaign | 1942 – 1944 / 1 February 1942 / 15 July 1943 | Teiwes; Mao; Yu (`cnh-613`) |
-| Mao Zedong Thought: national form / enshrined / dropped / redefined | October 1938 / 23 April – 11 June 1945 / 26 September 1956 / 27 June 1981 | Mao; the party; Kampen; the 1981 resolution (`cnh-614`) |
-| the Xi'an Incident / Zhang Xueliang sentenced | 12 – 25 December 1936 / 31 December 1936 | Wu (`cnh-617`) |
-| the Second United Front proclaimed | 22 – 23 September 1937 | Xinhua (`cnh-618`) |
-| the Outline Land Law adopted / published | 13 September 1947 / 10 October 1947 | Mao (`cnh-619`) |
-| the Chongqing talks began / the Double Tenth Agreement signed | 28 August 1945 / 10 October 1945 | Mao; Cheng (`cnh-620`) |
+| cotton mill (its data section) | First project: October 1878; First opened: 28 December 1889; By late 1926: 122 mills with 3,414,062 spindles; Main rivals: Japanese-owned mills, 2,485,352 spindles in 1936 | the card’s sources (`cnh-601`) |
+| First Chinese cotton mill | approved October 1878, opened 28 December 1889, burned October 1893 | Wang 1994 (`cnh-601`) |
+| Wuchang (Hubei) mill | running 1892 (Couling: opened 1890) | Wang 1994, table 3 (`cnh-601`) |
+| Rural Reconstruction Movement (its data section) | Ding County: 1926, under James Yen; Zouping: 1931 – 1937, under Liang Shuming; At its height: Over 1,000 experiments in 1934, by official count; Broken by: Japan’s invasion of 1937 | the card’s sources (`cnh-602`) |
+| Rural Reconstruction Movement | Ding County 1926; Zouping institute 1931, county autonomy 1933; broken by war 1937; Sichuan institute 1940 | Price 1934; Alitto and Tan 2021; Ou 2017; Paulston (`cnh-602`) |
+| Diligent Work–Frugal Study Movement (its data section) | Organised: 1916, by Li Shizeng and Cai Yuanpei; Main wave: 17 March 1919 – December 1920; Deported: 14 October 1921, 104 students from Lyon | the card’s sources (`cnh-603`) |
+| Diligent Work–Frugal Study Movement | association 1916; first party 17 March 1919; deportation order 14 October 1921 | Bailey 1988; Xinhua 2021 (`cnh-603`) |
+| Chinese women's suffrage movement (its data section) | Began: November 1911, with the first suffrage societies; Protest: 19 March 1912; Constitution: Adopted 25 December 1946, promulgated 1 January 1947; Quota law: March 1947, at least 168 assembly seats | the card’s sources (`cnh-604`) |
+| ROC constitution | adopted 25 December 1946, promulgated 1 January 1947, in force 25 December 1947 | Office of the President (ROC) (`cnh-604`) |
+| Women’s vote in Nationalist rules | equal voting rights from 1928; reserved seats March 1947 | Huang 2012; Liu 2026 (`cnh-604`) |
+| Cai Yuanpei (its data section) | Birth: 11 January 1868; Minister: January – July 1912 (age 43–44); Chancellor: 4 January 1917 (age 48) – 18 January 1923; Death: 5 March 1940 (age 72) | the card’s sources (`cnh-605`) |
+| Cai Yuanpei | born 11 January 1868; minister January–July 1912; chancellor 4 January 1917 – resigned 18 January 1923 (title to 1927); Academia Sinica 1928; died 5 March 1940 | sources on the card (`cnh-605`) |
+| Chinese Civil War (its data section) | Nanchang rising: 1 August 1927, an early Communist revolt; All-out war: From June or July 1946, sources differ; PRC proclaimed: 1 October 1949; Battle deaths: About 1.2 million by one study; estimates vary widely | the card’s sources (`cnh-606`) |
+| all-out civil war resumed | 26 June 1946 (Party) or July 1946 (Bjorge) | cpc 1946; Bjorge 42 (`cnh-606`) |
+| Chinese Civil War | 1 August 1927 – 1 October 1949, no treaty | Hsu; State Department (`cnh-606`) |
+| Jiangxi Soviet (its data section) | Proclaimed: 7 November 1931; Mao as chairman: 27 November 1931; Population: About 3.4 million by late 1933, one estimate; Army ordered out: 10 October 1934 | the card’s sources (`cnh-607`) |
+| Jiangxi Soviet: main army ordered out | 10 October 1934 | Hsu (`cnh-607`) |
+| Mao Zedong (its data section) | Birth: 26 December 1893; Party chairman: From 20 March 1943 (age 49); Proclaimed PRC: 1 October 1949 (age 55); Death: 9 September 1976 (age 82) | the card’s sources (`cnh-608`) |
+| Mao Zedong chairman of the Central Committee | 19 June 1945 | cpc 1945 chronology (`cnh-608`) |
+| Liu Shaoqi elected state chairman | 27 April 1959 | Peking Review 2, no. 17, p. 4 (`cnh-608`) |
+| encirclement campaigns (its data section) | First attack: 16 December 1930; Fifth began: 25 September 1933, with an attack on Lichuan; Red Army left: 10 October 1934 | the card’s sources (`cnh-609`) |
+| First encirclement campaign | 16 December 1930 – 3 January 1931 | cpc 1930; Hsu 78–80 (`cnh-609`) |
+| Fifth encirclement campaign | 25 September 1933 – 10 October 1934 | Hsu 122–24 (the Party chronology has Lichuan taken on 28 September) (`cnh-609`) |
+| Long March (its data section) | Set out: 10 October 1934; Reached Wuqi: 19 October 1935; Armies united: 9 and 22 October 1936; Length: 25,000 li claimed; 6,000 km by walkers’ estimate | the card’s sources (`cnh-610`) |
+| Long March | main force ordered out 10 October 1934 (the Party chronology has the whole force moving from 17 October) | Hsu; cpc 1934 (`cnh-610`) |
+| Long March | Wuqi 19 October 1935; Huining 9 October and Jiangtaibao 22 October 1936 | Hsu; cpc 1936 (`cnh-610`) |
+| Zunyi Conference (its data section) | Held: 15 – 17 January 1935 | the card’s sources (`cnh-611`) |
+| Zunyi Conference: Politburo chairmanship of Mao | 20 March 1943, not January 1935 | Kampen 1989 (MAS) (`cnh-611`) |
+| Zunyi resolution | printed as 8 January 1935; an early copy says passed 8 February 1935 | Ch'en 1969; Kampen 1989 (CQ) (`cnh-611`) |
+| Yan'an (its data section) | Headquarters: 13 January 1937 – March 1947; Lost: 19 March 1947, to Nationalist troops; Retaken: 22 April 1948 | the card’s sources (`cnh-612`) |
+| Yan'an retaken by the Communists | 22 April 1948 | Selected Works of Mao, vol. 4 (the party chronology for 1948 prints 21 April, but its own count, one year, one month and three days after 19 March 1947, gives the 22nd) (`cnh-612`) |
+| Yan'an Rectification Movement (its data section) | Usual dates: 1 February 1942 – 1944; Spy hunt: 15 July – 8 August 1943, the ‘rescue’ campaign | the card’s sources (`cnh-613`) |
+| Wang Shiwei executed | 1 July 1947 | Independent Chinese PEN Center; Cambridge University Press summary (1947) (`cnh-613`) |
+| rescue campaign halted | 8 August 1943, announced by the study committee; Mao's instruction is dated 30 July 1943 in the party chronology | Yu 2013; cpc.people.com.cn 4415996 (`cnh-613`) |
+| Mao Zedong Thought (its data section) | Starting point: October 1938, Mao’s call for a Chinese Marxism; Adopted: 23 April – 11 June 1945; Dropped: 26 September 1956; restored 14 April 1969; Redefined: 27 June 1981 | the card’s sources (`cnh-614`) |
+| Mao Zedong Thought: term | Wang Jiaxiang's article, dated 5 July and printed 8 July 1943; some say Deng Tuo, 1942 | Zhou Yongkun; Kampen 1989, note 79 (`cnh-614`) |
+| Mao Zedong Thought: restored to the constitution | 14 April 1969 | text of the Ninth Congress constitution (`cnh-614`) |
+| Zhou Enlai (its data section) | Birth: 5 March 1898; Ceasefire: 10 January 1946, signed for the Communists; Premier: From 1 October 1949 (age 51); Death: 8 January 1976 (age 77) | the card’s sources (`cnh-615`) |
+| Zhou Enlai: premier and foreign minister | 1 October 1949; resigned as foreign minister early February 1958 (his successor is usually dated 11 February 1958, not opened) | CIA 1971 (`cnh-615`) |
+| Zhu De (its data section) | Birth: 1 December 1886; Joined Mao: April 1928 (age 41); Yangtze order: 21 April 1949 (age 62); Death: 6 July 1976 (age 89) | the card’s sources (`cnh-616`) |
+| Zhu De joins Mao | April 1928 | source 1, source 2 (`cnh-616`) |
+| Zhu De named commander of the 18th Group (Eighth Route) Army | 22 August 1937 | source 5 (`cnh-616`) |
+| Zhu De made marshal | 27 September 1955 | source 1 (`cnh-616`) |
+| Zhu De chairman of NPC Standing Committee | April 1959 – 6 July 1976 | source 2; chronology page https://cpc.people.com.cn/GB/143527/147175/10536603.html (`cnh-616`) |
+| Xi'an Incident (its data section) | Detained: 12 – 25 December 1936; Sentenced: 31 December 1936 | the card’s sources (`cnh-617`) |
+| Zhang Xueliang's sentence commuted to surveillance | 4 January 1937 | Wu 155 (`cnh-617`) |
+| Yang Hucheng killed at Chongqing | September 1949 | Wu 252–53 (`cnh-617`) |
+| Second United Front (its data section) | Proclaimed: 22 – 23 September 1937; Ended: Disputed: 1941, or 1945 | the card’s sources (`cnh-618`) |
+| Second United Front | proclaimed 22–23 September 1937; end disputed, 1941 or 1945 | source 2, source 4, source 5 (`cnh-618`) |
+| Outline Land Law (its data section) | Adopted: 13 September 1947; Published: 10 October 1947 | the card’s sources (`cnh-619`) |
+| National Land Conference, Xibaipo | 17 July – 13 September 1947 | source 4, source 1 (`cnh-619`) |
+| Further equal division ended in old areas | February 1948 | source 1 note 5 (`cnh-619`) |
+| Double Tenth Agreement (its data section) | Mao arrived: 28 August 1945; Signed: 10 October 1945 | the card’s sources (`cnh-620`) |
+| Chongqing talks | Mao arrives 28 August; talks open 29 August; signed 10 October; Mao leaves 11 October 1945 | source 1, source 4, source 5 (`cnh-620`) |
 | the Marshall Mission / the ceasefire / the army agreement | December 1945 – January 1947 / 10 January 1946 / 25 February 1946 | Yang; the ROC National Archives (`cnh-621`) |
 | the gold yuan issued / controls ended / replaced | 19 August 1948 / November 1948 / 2 July 1949 | Lin; Coble (`cnh-622`) |
 | the Liaoshen campaign | 12 September – 2 November 1948 | Mao; the ROC National Archives (`cnh-623`) |
