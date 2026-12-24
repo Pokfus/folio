@@ -24731,8 +24731,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sino-Soviet_split": "1956–1989",
 "Musket": "Spanish example, c. 1530; common until the 19th century",
 "Slave_codes": "1661 – 1865",
-"Indian_Ocean_slave_trade": "by 800 – 1873 CE",
-"Trans-Saharan_slave_trade": "by 800 – 1920s CE",
+"Indian_Ocean_slave_trade": "by 800 – 1900s CE",
+"Trans-Saharan_slave_trade": "by 650 – 1920s CE",
 "Steam_engine": "1712"
 });
 

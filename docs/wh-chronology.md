@@ -722,11 +722,11 @@ Filled batch by batch, from the source each row names.
 | Slave rebellions: Spartacus / Zanj / Saint-Domingue to Haitian independence | 73 – 71 BCE / 869 – 883 CE / 1791 – 1804 CE | OpenStax; Medievalists.net; Geggus; Schmidt-Nowara (`wh-733`) |
 | Maroons: Palmares destroyed / Jamaican treaties (Leeward dated 1 March 1738 Old Style, 1739 New Style; Windward 23 June, 1739 as printed, 1740 by its order) / Ndyuka and Saramaka treaties | 1694 / 1739 – 1740 / 1760 and 1762 CE | Orlandi; treaty text; Dallas; Craig; Bilby and N’Diaye (`wh-734`) |
 | Asiento: first licences / first contract / Portuguese era / British contract signed at Madrid / given up | 1518 / 1528 / 1595 – 1640 / 26 March 1713 / 1748 – 1750 CE | Martineau; Saupin; Scelle; Wheat; García de León; Paul (`wh-735`) |
-| Royal African Company: chartered / trade opened / replaced | 27 September 1672 (Old Style) / 24 June 1698 / 1752 CE | National Archives; Act of 1697; Law (`wh-736`) |
-| Kingdom of Dahomey: founded / Allada, Whydah won / free of Oyo / Abomey falls / king yields | c. 1600 – 1650 / 1724, 1727 / 1823 / 17 November 1892 / January 1894 CE | Law; Solly; Lucas (`wh-737`) |
-| Ashanti Empire: Feyiase / MacCarthy killed / Kumasi burned / annexed / Asantehene restored | 1701 / 1824 / February 1874 / 1901 / 1935 CE | McCaskie; Nyarko; V&A (`wh-738`) |
-| Indian Ocean slave trade: estimates begin / sea export banned / slavery abolished on Zanzibar | by 800 CE / 5 June 1873 / 1897 CE | Boston University tables; treaty text; Liebst (`wh-739`; `undatable`) |
-| Trans-Saharan slave trade: under way / Ottoman ban / last traffic to Libya | by 800 CE / 1857 / late 1920s CE | Boston University tables; Montalbano (`wh-740`; `undatable`) |
+| Royal African Company: chartered / trade opened / captives / replaced | 27 September 1672 (Old Style) / 24 June 1698 / about 150,000 to 1722, about 165,000 to 1731 / 1752 CE | National Archives; Act of 1697; Horrigan; Pettigrew; Law (`wh-736`) |
+| Kingdom of Dahomey: founded / Allada, Whydah won / tributary of Oyo / free of Oyo / Abomey falls / king yields | c. 1600 – 1650 / 1724, 1727 / 1730 or 1747 / 1823 / 17 November 1892 / January 1894 CE | Law; Lépine; Solly; Lucas (`wh-737`) |
+| Ashanti Empire: Feyiase / MacCarthy killed / Kumasi burned / annexed / Prempeh returns / Asantehene restored | 1701 / January 1824 / February 1874 / 26 September 1901 (order) / 1924 / 1935 CE | McCaskie; Claridge; V&A; <i>London Gazette</i> (`wh-738`) |
+| Indian Ocean slave trade: estimates start / sea export banned / abolition decree on Zanzibar | 800 CE (true beginning unknown) / 5 June 1873 / 1897 CE | Boston University tables; treaty text; Liebst (`wh-739`; `undatable`) |
+| Trans-Saharan slave trade: estimates start / Ottoman ban / last traffic to Libya | 650 CE (true beginning unknown) / 1857 / late 1920s CE | Boston University tables; Montalbano (`wh-740`; `undatable`) |
 | Abolitionism: Germantown protest / London committee / British trade ban / British colonies Act / France / United States / Brazil | 1688 / 22 May 1787 / 25 March 1807 / 28 August 1833 / 27 April 1848 / 6 December 1865 / 13 May 1888 CE | NPS; Clarkson; the Act; Bank of England; Pluskota; National Archives; FAPESP (`wh-741`) |
 | Olaudah Equiano: born (his account) / freed / Narrative / died | 1745 / 10 July 1766 / 1789 / 31 March 1797 CE (baptised 9 February 1759 as from Carolina) | the *Narrative*; Carey; Shillington; Westminster Abbey (`wh-742`) |
 | Slave Trade Act 1807: Commons vote / royal assent / in force / last lawful landing / felony | 23 February 1807 / 25 March 1807 / 1 May 1807 / 1 March 1808 / 14 May 1811 CE | the Act; Hansard; pdavis.nl (`wh-743`) |
@@ -1683,11 +1683,11 @@ wh-732: 1661; 1685; 1705; 1848; 1865
 wh-733: 869; 883; 1791; 1804; 100
 wh-734: 1694; 1739; 1760; 1762
 wh-735: 1595; 1640; 1713; 1750; 144,000
-wh-736: 1672; 1698; 165,000; 1752
+wh-736: 1672; 1698; 150,000; 165,000; 1752
 wh-737: 1600; 1650; 1724; 1727; 1892
 wh-738: 1701; 1824; 1874; 1901
 wh-739: 800; 1873; 1897
-wh-740: 800; 1857; 1920
+wh-740: 650; 1857; 1920
 wh-741: 1787; 1807; 1833; 1888
 wh-742: 1745; 1766; 1789; 1797
 wh-743: 1807; 100; 283
