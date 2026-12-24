@@ -21675,7 +21675,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ku_Klux_Klan": "1866–present",
 "Enforcement_Acts": "1870–1871",
 "Colfax_massacre": "1873",
-"Panic_of_1873": "1873–1879",
+"Panic_of_1873": "1873",
 "Slaughter-House_Cases": "1873",
 "Compromise_of_1877": "1877",
 "Reconstruction_Era_National_Historical_Park": "2017",
@@ -24700,7 +24700,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Forty_acres_and_a_mule": "1865",
 "Sharecropping": "1865 – mid-20th century",
 "Civil_Rights_Act_of_1866": "1866",
-"Fourteenth_Amendment_to_the_United_States_Constitution": "1868"
+"Fourteenth_Amendment_to_the_United_States_Constitution": "1868",
+"White_League": "1874–1877"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47111,8 +47112,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Enforcement_Acts": ["text","law","politics","reconstruction","united states"],
 "Colfax_massacre": ["event","history","violence","reconstruction","louisiana","united states"],
 "White_League": ["institution","history","violence","reconstruction","louisiana","united states"],
-"Panic_of_1873": ["event","economics","history","united states"],
-"Slaughter-House_Cases": ["event","law","history","united states"],
+"Panic_of_1873": ["event","economics","history","reconstruction","united states"],
+"Slaughter-House_Cases": ["event","law","history","louisiana","reconstruction","united states"],
 "Compromise_of_1877": ["event","politics","history","united states"],
 "Redeemers": ["institution","politics","history","united states"],
 "Lost_Cause_of_the_Confederacy": ["concept","history","memory","civil war","united states"],
