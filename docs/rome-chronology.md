@@ -475,7 +475,6 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | triplex acies: Caesar against the Helvetii / Pharsalus, a fourth line / Arrian’s phalanx | 58 BCE / 48 BCE / 135 CE (Parker: 136) | `rm-673` |
 | Caesar's Rhine bridges: the first / the second | 55 BCE / 53 BCE | `rm-675` |
 | decimation: Livy's first case (tradition) / Crassus revives it / Caesar's 12 of 120 at Placentia / Antony, Octavian | 471 BCE / 72 – 71 BCE / 49 BCE / 36 BCE, 34 BCE | `rm-677` |
-| ovations: Marcellus / Antony and Octavian / Octavian after Naulochus | 211 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
 | the Roman constitution (a modern name): the moment Polybius describes | 216 BCE | `rm-696` |
 | senatus consulta: the Bacchanalian decree | 7 October 186 BCE | `rm-698` |
 | the senatorial order: the ship law | 218 BCE | `rm-699` |
@@ -767,9 +766,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Roman military engineering: Corbulo’s canal / Hadrian’s Wall begun / the Carthage–Theveste road paved | 47 CE / c. 122 CE / c. 123 CE (milestones, trib. pot. VII) | `rm-674` |
 | the *corona civica*: over Augustus's door / Rufus Helvius receives it in Africa / the last known holder, C. Didius Saturninus | 27 BCE / 18 CE / c. 200 CE (Severan) | `rm-679` |
 | the ovation of Aulus Plautius | 47 CE | `rm-680` |
-| Augusta Emerita founded | 25 BCE (the year Dio tells it under) | `rm-682` |
-| canabae: Severus's towns at Apulum and Potaissa / canabenses still at Mainz | c. 197 CE / 255 CE | `rm-683` |
-| adlocutio: Caligula's coin / Galba's speech / Hadrian at Lambaesis | 37 – 38 CE / 10 January 69 CE / 128 CE | `rm-684` |
+| Augusta Emerita: founded (accepted date; 24 or 20 BCE also proposed) / theatre opened / amphitheatre | 25 BCE / 16 or 15 BCE / 8 BCE | `rm-682` |
+| canabae: Vetera’s destroyed / Severus’s towns at Apulum and Potaissa / canabenses still at Mainz / Carnuntum’s largely deserted | 69 CE / probably 197 CE / 255 CE / c. 250 – 300 CE | `rm-683` |
+| adlocutio: Nero’s to the guard / Caligula’s coin / Galba’s speech / Hadrian at Lambaesis / Valentinian I interrupted / Leo I, the last in the old setting | 54 CE / 37 – 38 CE / 10 January 69 CE / 128 CE / 364 CE / 457 CE | `rm-684` |
 | valetudinarium: the Vindolanda sick list / the hospital builders | c. 92 – 97 CE / 97 – 105 CE | `rm-687` |
 | horreum: South Shields rebuilt as a depot | 205 – 207 CE | `rm-688` |
 | the Vindolanda tablets: written / the birthday letter / first found | c. 85 – 130 CE / c. 97 – 105 CE / 1973 | `rm-689` |
@@ -949,6 +948,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
 | the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| donative: Caesar’s triumph / the first accession gift, Claudius / Julian’s promise / Leo I’s | 46 BCE / 41 CE / 360 CE / 457 CE | `rm-685` |
 | ovations: Postumius (tradition) / Marcellus / Crassus / Caesar, without a war / Antony and Octavian / Octavian after Naulochus | 503 BCE / 211 BCE / 71 BCE / 44 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
 | *dona militaria*: described by Polybius / Marcus Caelius's monument / the system largely ends | 2nd century BCE / after 9 CE / early 3rd century CE (one thesis) | `rm-678` |
 | *disciplina militaris*: Manlius Torquatus executes his son (tradition) / Discipline becomes a divine power under Hadrian (coins late in the reign; altar at Chesters, RIB 3298) | 340 BCE / 117 – 138 CE | `rm-676` |
@@ -1671,7 +1671,10 @@ rm-676: 340; 117; 138
 rm-677: 471; 72; 71
 rm-679: 27
 rm-680: 503; 47
-rm-682: 25; 1993
+rm-682: 25; 16; 15
+rm-683: 197; 250; 300
+rm-684: 37; 38; 69; 128; 457
+rm-685: 46; 41; 360
 rm-689: 85; 130; 97; 105; 1973
 rm-690: 337; 378; 409
 rm-691: 296; 297; 399; 400
