@@ -604,6 +604,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Roman aqueducts: the first at Rome (Aqua Appia) / Agrippa's water board / the last at Rome (Aqua Alexandrina) / cut by the Goths | 312 BCE / 11 BCE / 226 CE / 537 CE | `rm-988` |
 | Rome's 11 aqueducts (the table of `rm-988`): Appia / Old Anio / Marcia / Tepula / Julia / Virgo / Alsietina / Claudia and Anio Novus / Traiana / Alexandrina | 312 BCE / 272 – 269 BCE / 144 – 140 BCE / 126 – 125 BCE / 33 BCE / 19 BCE / 2 BCE / 38 – 52 CE / 109 CE / 226 CE | `rm-988` |
 | the Pons Fabricius: built / the consuls' inscription (read as a restoration or as an approval) | 62 BCE / 21 BCE | `rm-993` |
+| Vitruvius writes <i>De architectura</i> | after 31 BCE, probably early 20s BCE | `rm-996` |
 
 ## The Principate
 
@@ -944,7 +945,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Pont du Gard: built / World Heritage | c. 40 – 80 CE, most probably about 50 CE / 1985 | `rm-989` |
 | Frontinus: born / governor of Britain / water commissioner / died | c. 35 CE / c. 74 – 78 CE / 97 CE / 103 CE or 104 CE | `rm-990` |
 | the Milliarium Aureum set up (Dio) | 20 BCE | `rm-991` |
-| the Via Domitiana completed | 95 CE | `rm-992` |
+| Otho hailed at the Milliarium Aureum; Galba killed | 15 January 69 CE | `rm-991` |
+| the Via Domitiana completed / extended by Trajan to Naples | 95 CE / 102 CE | `rm-992` |
 | the fabri tignarii at Ostia: their hall built / the member list | c. 120 CE / 198 CE | `rm-997` |
 | the Barbegal mills built (the aqueduct diverted to them) | c. 120 – 130 CE | `rm-998` |
 | Portus Julius built | 37 BCE | `rm-999` |
@@ -1968,7 +1970,7 @@ rm-990: 35; 70; 74; 78; 97; 98; 103; 104
 rm-991: 20
 rm-992: 95
 rm-993: 62; 21
-rm-996: 20; 31
+rm-996: 31
 rm-998: 120; 130
 rm-999: 37
 rm-1000: 1570; 1650

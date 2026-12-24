@@ -969,6 +969,7 @@
     "rm-944": ["Marius_and_Sulla"], "rm-945": ["Terra_(mythology)"], "rm-946": ["Lucius_Cornelius_Cinna"], "rm-948": ["Historiē"], "rm-956": ["Marius_and_Sulla"],
     "rm-963": ["Xenia"], "rm-966": ["Historiē"], "rm-967": ["Hippopotamus", "Claros"], "rm-970": ["Council"],
     "rm-983": ["Yangban", "Corinth"], "rm-984": ["Lucius_Aemilius_Paullus_Macedonicus"],
+    "rm-985": ["Council"],
   };
   /* …and World History's (2026-12-22, docs/full-audits/wh-101-200.md "Glossary links"): an ordinary word read as another collection's term
      (bast fibres → the goddess Bastet, rebus → Libu, midway → the battle, grain steamers → Steamship, commoners → Korea's Sangmin) */
