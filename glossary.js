@@ -19584,7 +19584,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Philippicae": "44–43 BCE",
 "Epistulae_ad_Atticum": "68–44 BCE",
 "De_Officiis": "44 BCE",
-"Sallust": "c. 86–35 BCE",
+"Sallust": "c. 86 – c. 35 BCE",
 "Virgil": "70–19 BCE",
 "Georgics": "c. 36–29 BCE",
 "Horace": "65–8 BCE",
@@ -24798,7 +24798,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Livius_Andronicus": "c. 284 – 204 BCE",
 "Gaius_Lucilius": "c. 180–102 BCE",
 "Rhetorica_ad_Herennium": "c. 86–82 BCE",
-"Gaius_Cornelius_Gallus": "c. 70 – 27 or 26 BCE"
+"Gaius_Cornelius_Gallus": "c. 70 – 27 or 26 BCE",
+"Aeneid": "c. 29–19 BCE",
+"Metamorphoses": "8 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36311,7 +36313,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancestor_cult": ["ancestor cult","ancestor cults","ancestor worship","ancestor veneration"],
 "Murder_of_Parmenion": ["murder of Parmenion","killing of Parmenion","assassination of Parmenion","death of Parmenion"],
 "Philotas": ["Philotas son of Parmenion"],
-"Satura": ["Roman satire"]
+"Satura": ["Roman satire"],
+"Aeneid": ["Virgil's Aeneid"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
