@@ -589,13 +589,13 @@ Filled batch by batch, from the source each row names.
 | Golden Horde: state / Özbeg Khan / civil war begins / Terek defeat / last remnant beaten | 1260s – 1502 / 1313 – 1341 / 1359 / 1395 / 1502 CE (`ru-100` counts Mongol rule over Rus’ from 1242) | Favereau and Pochekaev; Hautala; Schamiloglu; Landa; Bityukov (`wh-598`) |
 | Timur: born / ruled / Isfahan / Delhi / Baghdad / Ankara / died | 1336 / 1370 – 1405 / 1387 / December 1398 / 1401 / 1402 / February 1405 CE | Clavijo (ed. Markham); Browne; Ibn Arabshah; Allworth (`wh-599`) |
 | Chinggisids: title / Mongol great khans end / Crimean Khanate / Kazakh Middle Horde | 1206 / 1634 / 1441 – 1783 / 1822 CE | Munkh-Erdene; Başer; Beisembayeva (`wh-600`) |
-| Tikal: Classic era (one team's) / recorded arrival / last monument | 250 – 900 / 378 / 869 CE | Lentz et al. 2021; Houston et al.; Lentz et al. 2014 (`wh-601`) |
-| Classic Maya collapse: decline begins / fastest decline / Terminal Classic / stelae end | c. 750 / 750 – 850 / 800 – 1000 / by 998 CE | McCool et al.; Braun et al.; James et al. (`wh-602`) |
-| Chichen Itza: prominent / end (estimate) | c. 600 – 1000 / c. 1025 – 1050 CE | Barquera et al. 2024; James et al. 2025 (`wh-603`) |
-| Toltecs (Tula): Tollan phase | c. 900 – 1150 CE | Healan, Cobean and Bowsher 2021 (`wh-604`) |
-| Aztec Empire: imperial years (formation 1428 in prose) | c. 1430 – 1521 CE | Nielsen; De Rojas; Morehart et al. (`wh-605`) |
-| Tenochtitlan: founded (tradition) | c. 1325 CE | De Rojas (`wh-606`; `wh-607`, `wh-608`, `wh-609` are `undatable`) |
-| Wari: Middle Horizon | c. 600 – 1000 CE | Conlee et al. 2021 (`wh-610`) |
+| Tikal: Classic era (one team's) / recorded arrival / war with Caracol / victory over Calakmul / last monument | 250 – 900 / 378 / 562 / 5 August 695 / 869 CE | Lentz et al. 2021; Houston et al.; Roberts; Lentz et al. 2014 (`wh-601`) |
+| Classic Maya collapse: decline begins / fastest decline / Terminal Classic / 13-year drought / stelae end | c. 750 / 750 – 850 / 800 – 1000 / 929 – 942 / by 998 CE | McCool et al.; James et al.; Cartier (`wh-602`) |
+| Chichen Itza: prominent / Caracol tower / Osario date / end (estimate) | c. 600 – 1000 / 890 / 998 / c. 1025 – 1050 CE | Barquera et al. 2024; Bíró and Pérez de Heredia 2016; James et al. 2025 (`wh-603`) |
+| Toltecs (Tula): settled / first monuments / Tollan phase | c. 400 / c. 600 – 650 / c. 900 – 1150 CE | Healan, Cobean and Bowsher 2021 (`wh-604`) |
+| Aztec Empire: imperial years (alliance formed 1428) / widest growth / Tenochtitlan taken | c. 1430 – 1521 / before 1502 / 13 August 1521 CE | De Rojas; Rodríguez-Alegría et al.; Cortés (`wh-605`) |
+| Tenochtitlan: founded (tradition) / captured | c. 1325 / 13 August 1521 CE | De Rojas; Paul et al.; Cortés, Third Letter (`wh-606`; `wh-607`, `wh-608`, `wh-609` are `undatable`) |
+| Wari: Middle Horizon / state sites by radiocarbon | c. 600 – 1000 / c. 670 – 1050 CE | Conlee et al. 2021; Williams et al. 2024 (`wh-610`) |
 | Tiwanaku: modelled start / peak influence / residents left | c. 180 / c. 500 – 1000 / c. 1010 CE | Marsh et al. 2023; Popović et al. 2021 (`wh-611`) |
 | Inca Empire: traditional span / Cajamarca / Túpac Amaru executed (radiocarbon now points to expansion from c. 1400: Upper Loa, Chile, 1401 – 1437) | 1438 – 1533 / 16 November 1532 / 24 September 1572 CE | Rowe 1945 via Ziółkowski et al. and Murphy et al. 2024; Covey; Kolata (`wh-612`; `wh-613`, `wh-615`, `wh-616` are `undatable`) |
 | Cusco: Spaniards arrive / Manco Inca’s siege (the card stays `undatable`) | 1533 / 1536 CE | Covey et al. 2025; Kolata (`wh-613`) |
@@ -1507,15 +1507,15 @@ wh-597: 1258; 800,000
 wh-598: 1313; 1341; 1380; 1502
 wh-599: 1336; 1370; 1387; 70,000; 1398; 1402; 1405
 wh-600: 1206; 1441; 1783; 1822
-wh-601: 250; 378; 869; 40,000; 80,000
+wh-601: 250; 900; 378; 869; 40,000; 80,000
 wh-602: 750; 850; 998
-wh-603: 600; 900; 1025; 1050
+wh-603: 600; 1000; 890; 1025; 1050
 wh-604: 400; 600; 650; 900; 1150
-wh-605: 1428; 1497; 1521
-wh-606: 1325; 1375; 50,000; 1450
+wh-605: 1428; 1502; 13 August 1521
+wh-606: 1325; 1521; 200,000
 wh-607: 1375; 365; 260
-wh-609: 1987; 2017; 1.5
-wh-610: 600; 1000; 40,000
+wh-609: 1987; 2017; 1.5; 120
+wh-610: 600; 1000; 670; 1050; 40,000; 15
 wh-611: 180; 500; 1000; 1010; 3,850
 wh-612: 1438; 1532; 1572
 wh-613: 1533; 1536
