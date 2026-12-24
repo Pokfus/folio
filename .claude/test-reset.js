@@ -148,7 +148,7 @@ function serve() {
   check("…with their per-deck daily limits", !!(s2.deckOpts && s2.deckOpts["col-8"] && s2.deckOpts["col-8"].newPerDay === 12), s2.deckOpts);
   check("the Library reading position is kept", !!(s2.reading && s2.reading["seneca-letters"] && s2.reading["seneca-letters"].ch === 7), s2.reading);
   check("…and the starred books", !!(s2.bookFavs && s2.bookFavs.beowulf), s2.bookFavs);
-  check("every setting is kept", s2.settings.theme === "synth" && s2.settings.night === true && s2.settings.fontSize === "large" && s2.settings.sfx === false && s2.settings.bookSort === "title" && s2.settings.dayEnd === 180,
+  check("Spark replaces a retired theme and reset keeps other settings", s2.settings.theme === "spark" && s2.settings.night === true && s2.settings.fontSize === "large" && s2.settings.sfx === false && s2.settings.bookSort === "title" && s2.settings.dayEnd === 180,
     { theme: s2.settings.theme, fontSize: s2.settings.fontSize, night: s2.settings.night, sfx: s2.settings.sfx, bookSort: s2.settings.bookSort, dayEnd: s2.settings.dayEnd });
   check("…and the name and the join date the heatmap starts from", s2.user.name === "Pok" && s2.user.joined === 1750000000000, s2.user);
 
@@ -167,7 +167,7 @@ function serve() {
     theme: document.body.dataset.theme,
     night: document.body.classList.contains("night"),
   }));
-  check("…and none of it is undone by a reload", !after.hero && after.decks >= 2 && after.theme === "synth" && after.night, after);
+  check("…and none of it is undone by a reload", !after.hero && after.decks >= 2 && after.theme === "spark" && after.night, after);
 
   check("no console errors", errs.length === 0, errs.slice(0, 3));
 

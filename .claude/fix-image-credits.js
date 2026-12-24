@@ -188,7 +188,7 @@ async function fetchMeta(files) {
     let j = null;
     for (let attempt = 0; attempt < 4 && !j; attempt++) {
       try {
-        const r = await fetch(url, { headers: { "User-Agent": "Folio/1.0 (content tooling; contact via repo)" } });
+        const r = await fetch(url, { headers: { "User-Agent": "research-reader/1.0" } });
         const txt = await r.text();
         if (txt.trim().startsWith("{")) j = JSON.parse(txt);
         else await new Promise((s) => setTimeout(s, 2500 * (attempt + 1)));   // the rate limiter answers in prose

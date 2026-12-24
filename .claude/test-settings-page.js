@@ -14,7 +14,7 @@
      · Daily limits opens the "All decks" figures alone, and an untouched Save writes nothing.
      · A row's description is short, with the rest behind a "More" button that says what it does.
      · The seven day buttons sit on one line on a phone, are tall enough for a thumb and draw a focus ring.
-     · The theme tiles say which one is worn (aria-pressed), not only in a class.
+     · Spark applies to fresh and legacy saves without a theme picker.
      · The read-aloud voice and speed are in the page only while the buttons are on.
      · The confirmation dialog has a name, a labelled field, keeps Tab inside itself, gives the focus back,
        and does not confirm on Enter while the focus is on Cancel; a restore starts on Cancel.
@@ -54,19 +54,24 @@ function seed() {
   const base = "http://127.0.0.1:" + server.address().port + "/";
   const browser = await chromium.launch(LAUNCH);
   const errs = [];
-  const open = async (viewport) => {
+  const open = async (viewport, state = seed()) => {
     const ctx = await browser.newContext({ viewport, hasTouch: viewport.width < 500 });
     const page = await ctx.newPage();
     page.on("console", (m) => { const t = m.text(); if (m.type() === "error" && !isNoise(t)) errs.push(t); });
     page.on("pageerror", (e) => errs.push(String(e)));
     await page.route(/supabase\.co/, (route) => route.fulfill({ status: 200, contentType: "application/json", body: "[]" }));
-    await page.addInitScript((s) => { if (!localStorage.getItem("__seeded")) { localStorage.setItem("__seeded", "1"); localStorage.setItem("folio_v1", JSON.stringify(s)); } }, seed());
+    if (state) await page.addInitScript((s) => { if (!localStorage.getItem("__seeded")) { localStorage.setItem("__seeded", "1"); localStorage.setItem("folio_v1", JSON.stringify(s)); } }, state);
     await page.goto(base + "#settings", { waitUntil: "load" });
     await page.waitForSelector("#sw-night", { timeout: 30000 });
     await page.waitForTimeout(600);
     return page;
   };
   const st = (page) => page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")));
+
+  const fresh = await open({ width: 1280, height: 900 }, null);
+  check("new visitors start with Spark selected", await fresh.getAttribute("body", "data-theme") === "spark" &&
+    await fresh.locator("#themeGrid, .theme-opt").count() === 0);
+  await fresh.context().close();
 
   /* ================= desktop ================= */
   const page = await open({ width: 1440, height: 950 });
@@ -117,18 +122,12 @@ function seed() {
   check("the long descriptions are behind More buttons that say what they are about", more.n >= 12 && more.named, JSON.stringify(more));
   check("…shut until pressed, open when pressed, and shut again", more.before.hidden && more.before.exp === "false" && !more.after.hidden && more.after.exp === "true" && more.after.text === "Less" && more.after.len > 20 && more.shut, JSON.stringify(more));
 
-  // ---- 5. The theme tiles say which is worn
-  const th0 = await page.evaluate(() => [...document.querySelectorAll(".theme-opt")].filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.dataset.theme));
-  await page.click('.theme-opt[data-theme="synth"]'); await page.mouse.move(2, 2); await page.waitForTimeout(150);
-  const th1 = await page.evaluate(() => [...document.querySelectorAll(".theme-opt")].filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.dataset.theme));
-  check("exactly one theme tile is aria-pressed, and it follows the choice", th0.join() === "folio" && th1.join() === "synth", th0.join() + " -> " + th1.join());
-  const spark = page.locator('.theme-opt[data-theme="spark"]');
-  check("Spark is available without a chest", await spark.count() === 1 && !(await spark.evaluate((b) => b.classList.contains("theme-locked"))));
-  await spark.click(); await page.mouse.move(2, 2);
-  check("choosing Spark keeps it after the preview ends", await page.getAttribute("body", "data-theme") === "spark" && (await st(page)).settings.theme === "spark");
-  check("a built-in theme does not count towards collecting themes", !("spark" in (await st(page)).themes));
-  await page.click('.theme-opt[data-theme="folio"]'); await page.mouse.move(2, 2);
-  check("switching back restores Folio", await page.getAttribute("body", "data-theme") === "folio" && (await st(page)).settings.theme === "folio");
+  // ---- 5. Legacy theme preferences cannot change the site or erase past unlocks.
+  const saved = await st(page);
+  check("old Folio saves use Spark", await page.getAttribute("body", "data-theme") === "spark" &&
+    saved.settings.theme === "spark" && saved.theme === "spark");
+  check("past unlocks are preserved without a picker", Object.keys(saved.themes).length === 3 &&
+    await page.locator("#themeGrid, .theme-opt").count() === 0);
 
   // ---- 6. The day buttons draw a focus ring
   await page.focus("#reviewOrderSel");
@@ -193,14 +192,12 @@ function seed() {
       const lh = parseFloat(getComputedStyle(e).lineHeight) || parseFloat(getComputedStyle(e).fontSize) * 1.55;
       return { t: e.closest(".set-row").querySelector("h3").textContent, n: Math.round(e.getBoundingClientRect().height / lh) };
     });
-    const tiles = [...document.querySelectorAll(".theme-opt")].map((b) => b.getBoundingClientRect());
     return { h: document.documentElement.scrollHeight, w: document.documentElement.scrollWidth, vw: innerWidth,
       dayTops: new Set(days.map((r) => Math.round(r.top))).size, dayH: Math.min(...days.map((r) => r.height)),
       speedH: Math.min(...[...document.querySelectorAll("#ttsRatePick button")].map((b) => b.getBoundingClientRect().height)),
       long: lines.filter((l) => l.n > 3).map((l) => l.t + "=" + l.n), rows: lines.length,
       h3wrap: [...document.querySelectorAll(".settings .set-row h3")].filter((e) => e.checkVisibility() && e.getBoundingClientRect().height > parseFloat(getComputedStyle(e).fontSize) * 2).map((e) => e.textContent),
-      perRow: tiles.filter((r) => Math.round(r.top) === Math.round(tiles[0].top)).length,
-      hover: /hover/i.test(document.querySelector("#themeGrid").closest(".set-row").querySelector(".info").textContent) };
+      picker: !!document.querySelector("#themeGrid, .theme-opt") };
   });
   check("on a phone the page is under 6,500px (it was 8,074)", p.h < 6500, String(p.h));
   check("…with nothing wider than the screen", p.w <= p.vw + 1, p.w + " > " + p.vw);
@@ -208,8 +205,7 @@ function seed() {
   check("no row's heading wraps to a second line", !p.h3wrap.length, p.h3wrap.join("; "));
   check("the seven days are on one line", p.dayTops === 1, String(p.dayTops));
   check("…and a thumb can press one: 44px tall, like the speed buttons", p.dayH >= 44 && p.speedH >= 44, p.dayH + " / " + p.speedH);
-  check("the theme tiles are three across", p.perRow === 3, String(p.perRow));
-  check("a touch screen is not told to hover", !p.hover);
+  check("no theme picker on phones", !p.picker);
   await ph.close();
 
   check("no console errors", !errs.length, errs.slice(0, 3).join(" | "));

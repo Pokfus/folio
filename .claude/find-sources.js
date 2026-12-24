@@ -77,7 +77,7 @@ if (FROM) filters.push("from_publication_date:" + FROM + "-01-01");
 const url = "https://api.openalex.org/works?search=" + encodeURIComponent(query) +
   "&filter=" + encodeURIComponent(filters.join(",")) +
   (CITED ? "&sort=cited_by_count:desc" : "") +
-  "&per_page=" + N + "&mailto=folio@example.com";
+  "&per_page=" + N + "";
 
 /* OpenAlex answers 429 when a burst of lookups arrives from one address, which a card needing five
    citations reaches quickly. Back off and try again rather than failing the run, since the alternative
