@@ -863,10 +863,10 @@ Filled batch by batch, from the source each row names.
 | Triple Entente: France–Russia / Britain–France / Britain–Russia / alliance signed in London | 4 January 1894 / 8 April 1904 / 31 August 1907 / 5 September 1914 CE | Keleher and King; Avalon Project; Foreign Office historians; Hansard 1915 (`wh-872`) |
 | Assassination of Archduke Franz Ferdinand / Austria-Hungary declares war on Serbia | 28 June 1914 / 28 July 1914 CE | Fay; Myers; Library of Congress (`wh-873`) |
 | July Crisis: murder / blank cheque / ultimatum / Russian general mobilisation / Britain at war | 28 June / 5–6 July / 23 July / 30 July / 4 August 1914 CE | Fay; Collected Diplomatic Documents (`wh-874`) |
-| Schlieffen Plan: memorandum dated / finished (O’Neil) / German troops enter Belgium / stopped at the Marne | December 1905 / February 1906 / 4 August 1914 / 5–12 September 1914 CE | the memorandum (GHDI); O’Neil; Collected Diplomatic Documents; National Army Museum (`wh-875`) |
-| Western Front: trench line formed / final Allied offensive / armistice | September – November 1914 / 8 August 1918 / 11 November 1918 CE | Gaudet; Powell; Veterans Affairs Canada (`wh-876`) |
+| Schlieffen Plan: memorandum dated / finished (O’Neil) / German troops enter Belgium / defeat at the Marne, retreat ordered | December 1905 / February 1906 / 4 August 1914 / 5–12 September 1914, 9 September 1914 CE | the memorandum (GHDI); O’Neil; Collected Diplomatic Documents; National Army Museum; Tyng (`wh-875`) |
+| Western Front: trench line formed / Allied attacks, largest from 8 August / armistice | September – November 1914 / 18 July 1918, 8 August 1918 / 11 November 1918 CE | Gaudet; Sinnema; Powell; Veterans Affairs Canada (`wh-876`) |
 | Western Front: length | over 600 kilometres / about 700 kilometres | National Army Museum; Saint-Fuscien (`wh-876`) |
-| Trench warfare: Petersburg / Russo-Japanese War / Western Front | 1864 / 1904 – 1905 / from autumn 1914 CE | National Park Service; Dykstra; National Army Museum (`wh-877`) |
+| Trench warfare: Petersburg / Russo-Japanese War / Western Front | 1864 – 1865 / 1904 – 1905 / from autumn 1914 CE | American Battlefield Trust; Dykstra; National Army Museum (`wh-877`) |
 | Trench warfare: Canadian spell in the front line | 4 to 6 days, then equal spells behind | Canadian War Museum (`wh-877`) |
 | First Battle of the Marne: first clashes to the Aisne / general attack / French army’s own dating | 5 – 12 September 1914 / 6 September 1914 / 6 – 11 September 1914 CE | National Army Museum; Saint-Fuscien; Musée de l’Armée (`wh-878`) |
 | Battle of Verdun: fought / Fort Douaumont lost, retaken | 21 February – 18 December 1916 / 25 February, 24 October 1916 CE | the Mémorial de Verdun (`wh-879`) |
@@ -1846,9 +1846,9 @@ wh-871: 28; 1914; 6; 1917; 11; 1918; 65; 10
 wh-872: 4; 1894; 8; 1904; 31; 1907; 5; 1914
 wh-873: 28; 1914; 19
 wh-874: 28; 1914; 5; 6; 23; 48; 4
-wh-875: 1905; 4; 1914; 5; 12
-wh-876: 1914; 8; 1918; 11; 600
-wh-877: 1864; 1914; 4; 6
+wh-875: 1905; 4; 1914; 5; 12; 9
+wh-876: 1914; 18; 8; 1918; 11; 600
+wh-877: 1864; 1865; 1914; 4; 6
 wh-878: 5; 12; 1914
 wh-879: 21; 18; 1916; 700,000
 wh-880: 1; 18; 1916; 57,470; 12
