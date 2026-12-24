@@ -1,0 +1,129 @@
+row,Cliopatria,from,to,km2,source_qid,before,after,series,map_name,map_qid,why
+0,Sultanate of Banjar,1526,1858,39178.10,Q1660566,—,unlinked,sultanate_of_banjar,Sultanate of Banjar,Q1660566,No card link
+1,Sultanate of Perak,1609,1821,23820.27,Q2649311,—,unlinked,perak_sultanate,Perak Sultanate,Q188953,No card link
+2,Sultanate of Maguindanao,1612,1848,372.51,Q248572,—,unlinked,sultanate_of_maguindanao,Sultanate of Maguindanao,Q248572,No card link
+3,Sultanate of Sukadana,1619,1829,11473.12,Q3446232,—,unlinked,sultanate_of_sukadana,Sultanate of Sukadana,Q3446232,No card link
+4,Sultanate of Sambas,1619,1819,5901.86,Q3109927,—,unlinked,sultanate_of_sambas,Sultanate of Sambas,Q3109927,No card link
+5,Sultanate of Mempawah,1619,1824,2936.87,Q19746028,—,unlinked,sultanate_of_mempawah,Sultanate of Mempawah,Q19746028,No card link
+6,Sultanate of Bima,1626,1865,10403.45,Q2817348,—,unlinked,sultanate_of_bima,Sultanate of Bima,Q2817348,No card link
+7,Wadai Empire,1636,1889,279942.95,Q1132786,—,unlinked,wadai_empire,Wadai Empire,Q1132786,No card link
+8,Bornu Empire,1636,1804,338577.41,Q1139762,kanem_bornu,linked,kanem_bornu,Bornu Empire,Q1139762,1 card link(s) including wh-573
+9,Sultanate of Darfur,1636,1821,294426.92,Q1474791,—,unlinked,sultanate_of_darfur,Sultanate of Darfur,Q1474791,No card link
+10,Sultanate of Aceh,1640,1861,42008.61,Q1061057,—,unlinked,sultanate_of_aceh,Sultanate of Aceh,Q1061057,No card link
+11,Joseon,1640,1859,231658.35,Q28405,—,linked,joseon,Joseon,Q28179,12 card link(s) including cnh-797 jp-438 jp-439
+12,Sultanate of Palembang,1670,1808,75015.97,Q3503555,—,unlinked,sultanate_of_palembang,Sultanate of Palembang,Q3503555,No card link
+13,Sultanate of Bone,1670,1856,1983.21,Q43292,—,unlinked,bone_sultanate,Bone Sultanate,Q892292,No card link
+14,Sultanate of Jambi,1670,1821,27639.19,Q1679856,—,unlinked,sultanate_of_jambi,Sultanate of Jambi,Q1679856,No card link
+15,Sultanate of Brunei,1673,1841,68549.81,Q887803,—,unlinked,sultanate_of_brunei,Sultanate of Brunei,Q887803,No card link
+16,Sultanate of Banten,1677,1806,63650.92,Q734867,—,unlinked,sultanate_of_banten,Sultanate of Banten,Q734867,No card link
+17,Bali,1687,1848,7719.03,Q3125978,—,unlinked,bali_kingdom,Bali Kingdom,Q12491027,No card link
+18,Kingdom of Portugal,1709,1808,96466.64,Q45670,—,linked,portugal_1800,Kingdom of Portugal,Q45670,2 card link(s) including wh-675 wh-726
+19,Kingdom of Lunda,1709,1855,112400.95,Q1796223,—,unlinked,kingdom_of_lunda,Kingdom of Lunda,Q1796223,No card link
+20,Principality of Liechtenstein,1721,1813,114.05,Q347,—,unlinked,principality_of_liechtenstein,Principality of Liechtenstein,Q347,No card link
+21,Sultanate of Terengganu,1727,1899,14423.90,Q5769444,—,unlinked,terengganu_sultanate,Terengganu Sultanate,Q122179269,No card link
+22,Sultanate of Johor,1727,1819,164836.50,Q1150344,—,unlinked,sultanate_of_johor,Sultanate of Johor,Q1150344,No card link
+23,Sultanate of Kutai Kartanegara,1734,1841,6765.80,Q1794655,—,unlinked,sultanate_of_kutai_kartanegara,Sultanate of Kutai Kartanegara,Q1794655,No card link
+24,French India,1741,1814,10024.51,Q646374,—,unlinked,french_india,French India,Q646374,No card link
+25,Sultan of Yogyakarta,1744,1827,4063.01,Q1050326,—,unlinked,yogyakarta_sultanate,Yogyakarta Sultanate,Q2114397,No card link
+26,Surakarta Sunanate,1744,1827,3693.88,Q2122499,—,unlinked,surakarta_sunanate,Surakarta Sunanate,Q2122499,No card link
+27,Sultanate of Sulu,1752,1829,68142.35,Q422065,—,unlinked,sultanate_of_sulu,Sultanate of Sulu,Q422065,No card link
+28,Kuwait,1757,1804,5395.53,Q817,—,unlinked,sheikhdom_of_kuwait,Sheikhdom of Kuwait,Q3480281,No card link
+29,Kelantan,1762,1889,8268.28,Q185944,—,unlinked,kelantan_1800,Kelantan,Q185944,No card link
+30,Swedish Empire,1763,1808,790049.55,Q215443,—,linked,sweden_1800,Sweden,Q34,3 card link(s) including ru-385 ru-391 ru-392
+31,Ashanti Empire,1769,1835,153390.38,Q722071,ashanti,linked,ashanti,Ashanti Empire,Q722071,1 card link(s) including wh-738
+32,Oyo Empire,1769,1819,87977.82,Q849623,—,linked,oyo_empire,Oyo Empire,Q849623,2 card link(s) including wh-726 wh-737
+33,Funj Sultanate,1769,1819,626982.59,Q1475713,—,unlinked,funj_sultanate,Funj Sultanate,Q1475713,No card link
+34,Morocco,1769,1860,387614.34,Q1028,—,linked,morocco_1800,Morocco,Q1028,1 card link(s) including us-341
+35,Ethiopian Empire,1769,1889,240414.26,Q207521,—,unlinked,ethiopian_empire,Ethiopian Empire,Q207521,No card link
+36,Principality of Guria,1772,1827,3775.52,Q2195101,—,unlinked,principality_of_guria,Principality of Guria,Q2195101,No card link
+37,Republic of Ragusa,1772,1806,1516.09,Q208169,—,unlinked,republic_of_ragusa,Republic of Ragusa,Q208169,No card link
+38,Pontianak Kadriyah Sultanate,1772,1824,4060.68,Q3048747,—,unlinked,pontianak_kadriyah_sultanate,Pontianak Kadriyah Sultanate,Q3048747,No card link
+39,Principality of Svaneti,1775,1810,2460.41,Q2919545,—,unlinked,principality_of_svaneti,Principality of Svaneti,Q2919545,No card link
+40,Denmark-Norway,1775,1806,526383.65,Q62651,—,linked,denmark_norway,Denmark–Norway,Q62651,1 card link(s) including wh-726
+41,Negeri Sembilan,1775,1872,6245.13,Q213893,—,unlinked,negeri_sembilan,Negeri Sembilan,Q213893,No card link
+42,Kingdom of Imereti,1775,1802,11181.74,Q1069959,—,unlinked,kingdom_of_imereti,Kingdom of Imereti,Q1069959,No card link
+43,Sultanate of Selangor,1775,1872,11709.06,Q7636765,—,unlinked,sultanate_of_selangor,Sultanate of Selangor,Q140570478,No card link
+44,Portuguese Empire,1778,1804,7832513.69,Q200464,—,linked,portuguese_overseas,Portuguese possessions in America and Africa,Q200464,1 card link(s) including wh-675
+45,Chiangmai,1783,1852,64889.60,Q52028,—,unlinked,chiang_mai,Chiang Mai,Q4202331,No card link
+46,Principality of Abkhazia,1788,1810,10232.11,Q1760473,—,unlinked,principality_of_abkhazia,Principality of Abkhazia,Q1760473,No card link
+47,Khanate of Kokand,1788,1802,85753.13,Q696241,—,unlinked,khanate_of_kokand,Khanate of Kokand,Q696241,No card link
+48,Greenland,1788,1804,102479.38,Q223,—,unlinked,greenland_1800,Greenland,Q223,No card link
+49,Principality of Mingrelia,1788,1808,5058.85,Q2907860,—,unlinked,principality_of_mingrelia,Principality of Mingrelia,Q2907860,No card link
+50,Kingdom of Luang Phrabang,1791,1827,147904.65,Q190165,—,unlinked,kingdom_of_luang_phrabang,Kingdom of Luang Phrabang,Q338248,No card link
+51,Electorate of Saxony,1791,1802,33395.14,Q156199,—,linked,saxony_1800,Electorate of Saxony,Q156199,1 card link(s) including wh-497
+52,Principality of Moldavia,1792,1806,70619.51,Q10957559,—,linked,principality_of_moldavia,Principality of Moldavia,Q10957559,1 card link(s) including ru-393
+53,Regency of Algiers,1792,1829,212049.21,Q3045696,—,linked,regency_of_algiers,Regency of Algiers,Q3045696,1 card link(s) including us-341
+54,Principality of Wallachia,1792,1804,74280.01,Q171393,—,linked,wallachia_1800,Principality of Wallachia,Q389004,1 card link(s) including ru-393
+55,Nepal,1794,1802,179928.05,Q837,—,linked,nepal_1800,Nepal,Q1078602,2 card link(s) including cnh-548 wh-718
+56,Kingdom of Bhutan,1794,1813,40456.45,Q917,—,unlinked,kingdom_of_bhutan,Kingdom of Bhutan,Q917,No card link
+57,Konbaung Dynasty,1794,1814,675754.90,Q1062422,—,unlinked,konbaung_dynasty,Konbaung dynasty,Q1062422,No card link
+58,Khmer Empire,1796,1802,114867.20,Q201705,—,unlinked,post_angkor,Post-Angkor Cambodia,Q4919413,No card link
+59,Vientiane,1796,1824,172157.19,Q9326,—,unlinked,kingdom_of_vientiane,Kingdom of Vientiane,Q1141632,No card link
+60,Batavian Republic,1796,1802,259795.13,Q188553,—,unlinked,batavian_republic,Batavian Republic,Q188553,No card link
+61,Merina Kingdom,1796,1802,85400.58,Q1071439,—,unlinked,merina_kingdom,Merina Kingdom,Q1071439,No card link
+62,Kingdom of Hawaï'i,1796,1810,20559.34,Q156418,—,unlinked,kingdom_of_hawaii,Kingdom of Hawaiʻi,Q156418,No card link
+63,Beylik of Tunis,1796,1829,87756.66,Q4899891,—,linked,beylik_of_tunis,Beylik of Tunis,Q4899891,1 card link(s) including us-341
+64,Kingdom of Champasak,1796,1827,42178.73,Q403369,—,unlinked,kingdom_of_champasak,Kingdom of Champasak,Q1062415,No card link
+65,British Ceylon,1796,1813,28908.39,Q918153,—,unlinked,british_ceylon,British Ceylon,Q918153,No card link
+66,Rattanakosin Kingdom,1796,1821,430003.03,Q1155700,—,unlinked,rattanakosin_kingdom,Rattanakosin Kingdom,Q1155700,No card link
+67,Kazakh Khanate,1796,1802,1904288.88,Q1433867,—,unlinked,kazakh_khanate,Kazakh Khanate,Q1433867,No card link
+68,Karamanli Dynasty,1796,1835,76329.57,Q1929987,—,linked,tripoli_1800,Tripoli,Q1929987,1 card link(s) including us-341
+69,(Holy Roman Empire),1797,1802,144434.17,Q12548,—,skip,,,,Aggregate of Holy Roman Empire Minor States
+70,Kingdom of Prussia,1797,1802,312634.97,Q27306,—,linked,prussia_1800,Kingdom of Prussia,Q27306,4 card link(s) including ru-377 wh-757 wh-762
+71,British Cape Colony,1797,1808,291118.31,Q370736,—,unlinked,british_cape_colony,British Cape Colony,Q4806993,No card link
+72,County of Urgell,1797,1802,308.80,Q1514510,—,unlinked,county_of_urgell,County of Urgell,Q1514510,No card link
+73,Qing Dynasty,1797,1804,12509373.83,Q8733,qing,linked,qing,Qing Dynasty,Q8733,1 card link(s) including wh-716
+74,Duchy of Bavaria,1797,1802,44878.54,Q47261,—,unlinked,bavaria_1800,Electorate of Bavaria,Q256961,No card link
+75,Holy Roman Empire Minor States,1797,1802,144434.17,Q12548,—,linked,hre_minor_states,Holy Roman Empire Minor States,Q12548,1 card link(s) including wh-497
+76,Tokugawa Shogunate,1799,1821,362979.21,Q205662,tokugawa,linked,tokugawa,Tokugawa shogunate,Q205662,1 card link(s) including wh-723
+77,Russian Empire,1799,1802,16718994.47,Q34266,—,linked,russia_1800,Russian Empire,Q34266,7 card link(s) including ru-296 ru-359 ru-378
+78,Qasimids,1800,1802,153881.92,Q5261548,—,unlinked,yemeni_zaidi_state,Yemeni Zaidi State,Q85816686,No card link
+79,(Portuguese Empire),1800,1802,7955775.64,Q200464,portuguese_empire,skip,,,,"Aggregate of Portuguese Colonies, Portuguese Empire, Kingdom of Portugal"
+80,Maratha Empire,1800,1802,1164050.89,Q83618,maratha,linked,maratha,Maratha Empire,Q83618,1 card link(s) including wh-707
+81,Emirate of Bukhara,1800,1802,368671.44,Q746558,—,linked,emirate_of_bukhara,Emirate of Bukhara,Q746558,1 card link(s) including ru-458
+82,Emirate of Diriyah,1800,1802,830515.33,Q146871,—,unlinked,first_saudi_state,First Saudi State,Q146871,No card link
+83,Sultanate of Malacca,1800,1802,40036.95,Q46652,—,unlinked,sultanate_of_malacca,Sultanate of Malacca,Q46652,No card link
+84,Qajar Dynasty,1800,1804,1743611.46,Q189326,—,linked,qajar_persia,Qajar Iran,Q63158027,1 card link(s) including wh-863
+85,Nawab of Awadh,1800,1802,115166.77,Q2614237,—,linked,awadh,Awadh,Q18129046,3 card link(s) including in-491 in-498 in-499
+86,Kingdom of Georgia,1800,1802,54778.25,Q154667,georgia,linked,georgia,Kingdom of Kartli-Kakheti,Q154667,3 card link(s) including ru-371 ru-810 wh-454
+87,Cispadane Republic,1800,1802,7095.16,Q463289,—,unlinked,cispadane_republic,Cispadane Republic,Q463289,No card link
+88,Kingdom of Sardinia,1800,1813,62094.45,Q2577303,—,unlinked,kingdom_of_sardinia,Kingdom of Sardinia,Q2577303,No card link
+89,Spanish Empire,1800,1802,11242168.47,Q80702,—,linked,spanish_overseas,Spanish colonies,Q80702,1 card link(s) including wh-674
+90,British Colonial Empire,1800,1802,769361.70,Q8680,—,unlinked,british_colonies_1800,British colonies,Q8680,No card link
+91,Helvetic Republic,1800,1802,39308.36,Q206696,—,linked,helvetic_republic,Helvetic Republic,Q206696,2 card link(s) including fd-100 fl-100
+92,New Netherland,1800,1802,333.73,Q382593,—,unlinked,new_netherland,New Netherland,Q382593,No card link
+93,(French Consulate),1800,1802,675081.24,Q877619,—,skip,,,,"Aggregate of French Consulate, French India"
+94,United States of America,1800,1802,1184777.44,Q30,usa,linked,usa,United States,Q30,2 card link(s) including us-071 us-072
+95,Electorate of Hanover,1800,1802,31807.87,Q706018,—,unlinked,electorate_of_hanover,Electorate of Hanover,Q706018,No card link
+96,Cambodia,1800,1802,81358.90,Q424,—,unlinked,cambodia_delta,Cambodia,Q4919413,No card link
+97,Sultanate of Oman,1800,1802,105641.91,Q842,—,linked,omani_empire,Omani Empire,Q22684779,1 card link(s) including wh-739
+98,(British Empire),1800,1802,2411683.40,Q8680,—,skip,,,,"Aggregate of British Cape Colony, British Colonial Empire, British Empire, British Ceylon, Kingdom of Great Britain"
+99,Papal States,1800,1802,38897.72,Q170174,papal_states,linked,papal_states,Papal States,Q170174,1 card link(s) including wh-622
+100,Nguyễn dynasty,1800,1802,33872.73,Q6500483,—,unlinked,nguyen_lords,Nguyễn lords,Q2301908,No card link
+101,Kingdom of Spain,1800,1802,502080.52,Q29,—,linked,spain_1800,Kingdom of Spain,Q29,3 card link(s) including wh-674 wh-726 wh-757
+102,(Habsburg Monarchy),1800,1802,738392.30,Q66504140,—,skip,,,,Aggregate of Habsburg Monarchy
+103,(Spanish Empire),1800,1802,11744248.99,Q80702,spanish_empire,skip,,,,"Aggregate of Kingdom of Spain, Spanish Empire"
+104,Septinsular Republic,1800,1814,3001.15,Q1077630,—,linked,septinsular_republic,Septinsular Republic,Q1077630,1 card link(s) including ru-359
+105,Sultanate of Kedah,1800,1821,11334.24,Q1317579,—,unlinked,sultanate_of_kedah,Sultanate of Kedah,Q1317579,No card link
+106,Khanate of Khiva,1800,1821,738421.80,Q491106,—,unlinked,khanate_of_khiva,Khanate of Khiva,Q491106,No card link
+107,Sikh Empire,1800,1802,57518.77,Q83572,—,linked,sikh_empire,Sikh Empire,Q83572,2 card link(s) including in-495 in-496
+108,Đại Việt,1800,1802,3916.78,Q1317991,—,linked,dai_viet_1800,Đại Việt,Q430309,1 card link(s) including wh-559
+109,Haiti,1800,1802,31346.84,Q2006756,—,linked,saint_domingue,Saint-Domingue,Q861551,11 card link(s) including us-337 us-497 wh-726
+110,Portuguese Colonies,1800,1802,26795.30,Q200464,—,linked,portuguese_colonies_1800,Portuguese possessions in Asia,Q200464,1 card link(s) including wh-675
+111,Durrani Empire,1800,1802,1575461.37,Q467627,—,linked,durrani_empire,Durrani Empire,Q467627,1 card link(s) including in-481
+112,Kingdom of Naples (Napoleonic),1800,1802,91287.39,Q48779892,—,linked,naples_1800,Kingdom of Naples,Q173065,1 card link(s) including ru-385
+113,Carnatic Sultanate,1800,1802,137875.83,Q3277580,—,linked,carnatic_sultanate,Carnatic Sultanate,Q3277580,1 card link(s) including in-523
+114,(Batavian Republic),1800,1802,259681.73,Q188553,—,skip,,,,"Aggregate of Dutch East Indies, Batavian Republic"
+115,Dutch East Indies,1800,1802,223800.85,Q188161,—,unlinked,dutch_indies_1800,Dutch East Indies,Q188161,No card link
+116,Danish India,1800,1802,985.06,Q912382,—,unlinked,danish_india,Danish India,Q912382,No card link
+117,French Louisiana,1800,1802,54021.51,Q5501836,—,linked,french_louisiana,French Louisiana,Q658054,1 card link(s) including us-337
+118,Bamana Empire,1800,1802,34696.14,Q762084,—,unlinked,bamana_empire,Bamana Empire,Q762084,No card link
+119,Grand Duchy of Tuscany,1800,1802,1031.94,Q154849,—,unlinked,grand_duchy_of_tuscany,Grand Duchy of Tuscany,Q154849,No card link
+120,French Consulate,1800,1802,671791.65,Q877619,—,linked,french_republic,French First Republic,Q58296,6 card link(s) including ru-359 ru-378 us-325
+121,Kingdom of Great Britain,1800,1819,343292.56,Q23666,—,linked / unlinked,great_britain / ireland_1800,Kingdom of Great Britain / Kingdom of Ireland,Q161885 / Q215530,6 card link(s) including ru-378 us-321 us-325 / No card link
+122,Mughal Empire,1800,1802,349914.50,Q33296,mughal,linked,mughal,Mughal Empire,Q33296,1 card link(s) including wh-699
+123,British Empire,1800,1802,979066.21,Q8680,—,linked,british_empire_1800,British Empire,Q8680,1 card link(s) including ru-378
+124,Habsburg Monarchy,1800,1802,738392.30,Q66504140,—,linked,habsburg_1800,Habsburg monarchy,Q153136,6 card link(s) including ru-357 ru-377 ru-385
+125,Ottoman Empire,1800,1802,2659990.67,Q12560,ottoman,linked,ottoman,Ottoman Empire,Q12560,1 card link(s) including wh-687
+126,Sikh Confederacy,1800,1802,5631.07,Q2578028,—,linked,sikh_confederacy,Sikh Confederacy,Q2578028,1 card link(s) including in-496
+127,Tây Sơn dynasty,1800,1802,181130.14,Q1034173,—,unlinked,tay_son_dynasty,Tây Sơn dynasty,Q1034173,No card link
