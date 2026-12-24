@@ -603,7 +603,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Basilica Aemilia: contracted / water clock / shields / rebuilt by Paullus / burned / restored again / fire under Carinus / roof burned | 179 BCE / 159 BCE / 78 BCE / 55 – 34 BCE / 14 BCE / 22 CE / 283 CE / early 5th century CE | `rm-984` |
 | Roman aqueducts: the first at Rome (Aqua Appia) / Agrippa's water board / the last at Rome (Aqua Alexandrina) / cut by the Goths | 312 BCE / 11 BCE / 226 CE / 537 CE | `rm-988` |
 | Rome's 11 aqueducts (the table of `rm-988`): Appia / Old Anio / Marcia / Tepula / Julia / Virgo / Alsietina / Claudia and Anio Novus / Traiana / Alexandrina | 312 BCE / 272 – 269 BCE / 144 – 140 BCE / 126 – 125 BCE / 33 BCE / 19 BCE / 2 BCE / 38 – 52 CE / 109 CE / 226 CE | `rm-988` |
-| the Pons Fabricius: built / the consuls' inscription (read as a restoration or as an approval) | 62 BCE / 21 BCE | `rm-993` |
+| the Pons Fabricius: built / the consuls' repairs, probably after the floods of 23 and 22 BCE | 62 BCE / 21 BCE | `rm-993` |
 | Vitruvius writes <i>De architectura</i> | after 31 BCE, probably early 20s BCE | `rm-996` |
 
 ## The Principate
@@ -926,8 +926,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Lucan's Civil War: the war told / written under Nero, ended by the poet's death (born 3 Nov 39, died 30 April 65, aged 25) | 49 – 48 BCE / by 65 CE | `rm-961` |
 | the Satyricon written: usual view / some scholars | c. 60 – 70 CE / 2nd century CE | `rm-962` |
 | Trimalchio’s dinner found at Trogir | c. 1645 (Pace) or c. 1653 (Lučin) | `rm-962` |
-| Martial: born / in Rome / dead by (Ker) | c. 38 – 41 CE / c. 63 – 100 CE / 104 CE | `rm-963` |
-| Martial: On the Spectacles / Epigrams 7 / Epigrams 10, second edition / 12 | 80 CE (usual view) / December 92 CE / 98 CE / c. 103 CE | `rm-963` |
+| Martial: born / in Rome / dead by (Ker) | c. 38 – 41 CE / c. 63 – 98 or 100 CE / 104 CE | `rm-963` |
+| Martial: On the Spectacles / Epigrams 7 / Epigrams 10, second edition / 12 | 80 CE (usual view) / December 92 CE / 98 CE / c. 101 – 103 CE | `rm-963` |
 | Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / 127 CE or soon after | `rm-964` |
 | the Institutio Oratoria published (Gwynn) | c. 93 – 95 CE | `rm-965` |
 | Quintilian’s Institutio: complete text found at St Gall | 1416 CE | `rm-965` |
@@ -947,7 +947,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Milliarium Aureum set up (Dio) | 20 BCE | `rm-991` |
 | Otho hailed at the Milliarium Aureum; Galba killed | 15 January 69 CE | `rm-991` |
 | the Via Domitiana completed / extended by Trajan to Naples | 95 CE / 102 CE | `rm-992` |
-| the fabri tignarii at Ostia: their hall built / the member list | c. 120 CE / 198 CE | `rm-997` |
+| the fabri tignarii: Rome’s guild reorganised / Ostia’s guild founded / its hall built / the member list | 7 BCE / c. 60 CE / c. 120 CE / 198 CE | `rm-997` |
 | the Barbegal mills built (the aqueduct diverted to them) | c. 120 – 130 CE | `rm-998` |
 | Portus Julius built | 37 BCE | `rm-999` |
 | the Four Books of Architecture: published / the first English edition | 1570 / 1715 – 1720 | `rm-1000` |
@@ -1943,7 +1943,7 @@ rm-959: 4; 41; 49; 54; 62; 65
 rm-960: 30; 65; 68
 rm-961: 65
 rm-962: 60; 70
-rm-963: 38; 41; 63; 100; 80; 104
+rm-963: 38; 41; 63; 98; 100; 80; 104
 rm-964: 100; 110; 127
 rm-965: 93; 95; 1416
 rm-966: 55; 97; 112; 113; 116; 120
@@ -1971,6 +1971,7 @@ rm-991: 20
 rm-992: 95
 rm-993: 62; 21
 rm-996: 31
+rm-997: 7; 60; 198
 rm-998: 120; 130
 rm-999: 37
 rm-1000: 1570; 1650
