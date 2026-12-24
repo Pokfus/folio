@@ -470,8 +470,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the ala: the grant to the turma Salluitana at Asculum | 89 BCE | `rm-652` |
 | the gladius: adopted (span of modern estimates) / the oldest finds | c. 216 – 200 BCE / c. 175 BCE | `rm-657` |
 | the pilum: adopted (one reconstruction) / the oldest finds / Marius's pin | c. 390 – 360 BCE / c. 225 – 200 BCE / 101 BCE | `rm-658` |
-| the aquila the legions' sole standard (Pliny; the year from a modern edition) | 104 BCE | `rm-664` |
-| the marching camp: the lesson from Pyrrhus's camp (Frontinus's claim) | 275 BCE | `rm-666` |
+| the marching camp: said by Frontinus to copy Pyrrhus’s camp | taken 275 BCE | `rm-666` |
 | circumvallation first attested (Agrigentum) | 262 BCE | `rm-671` |
 | triplex acies: Caesar's phrase | 58 BCE | `rm-673` |
 | Caesar's Rhine bridges: the first / the second | 55 BCE / 53 BCE | `rm-675` |
@@ -764,8 +763,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the fleet at Misenum: founded (one estimate; no firm evidence) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
 | the lorica segmentata: the oldest fittings (Dangstetten) / the oldest near-complete suit (Kalkriese) / the Corbridge hoard | c. 15 – 9 BCE / 9 CE / c. 122 – 138 CE | `rm-660` |
 | the standards returned by Parthia / the temple of Mars Ultor dedicated | 20 BCE / 2 BCE | `rm-663` |
-| the aquila: three lost with Varus / the first recovered | 9 CE / 15 CE | `rm-664` |
-| legionary fortresses: Vetera besieged / rebuilt in stone in Britain | 69 CE / 99 – 108 CE | `rm-667` |
+| legionary fortresses: Vetera besieged / the ban on two legions in one camp / rebuilt in stone in Britain | 69 CE (surrendered early in 70 CE) / after the revolt of 89 CE / 99 – 108 CE | `rm-667` |
 | Roman military engineering: Corbulo's canal | 47 CE | `rm-674` |
 | the corona civica over Augustus's door | 27 BCE | `rm-679` |
 | the ovation of Aulus Plautius | 47 CE | `rm-680` |
@@ -1659,6 +1657,7 @@ rm-660: 15; 9; 122; 138
 rm-663: 20
 rm-664: 104; 9; 15; 41
 rm-666: 275
+rm-667: 89; 99
 rm-671: 262; 133
 rm-673: 58
 rm-675: 55; 53
