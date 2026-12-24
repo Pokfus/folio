@@ -16622,7 +16622,8 @@ window.GLOSSARY = {
 "Bu_Shang": "",
 "Muqaddimah": "",
 "Poll_tax": "",
-"Gnosticism": ""
+"Gnosticism": "",
+"Byzantine_Egypt": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24706,7 +24707,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Temple_of_Isis_(Pompeii)": "c. 100 BCE – 79 CE",
 "Fayum_mummy_portraits": "c. 25–250 CE",
 "Soknopaiou_Nesos": "abandoned mid-3rd century CE",
-"Theophilus_I_of_Alexandria": "bishop 385–412 CE"
+"Theophilus_I_of_Alexandria": "bishop 385–412 CE",
+"Byzantine_Egypt": "395–642 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36142,7 +36144,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Duanmu_Ci": ["Zigong"],
 "Bu_Shang": ["Zixia"],
 "Poll_tax": ["Capitation","Capitation tax","Head tax"],
-"Gnosticism": ["Gnostic","Gnostics","Gnostic Christianity"]
+"Gnosticism": ["Gnostic","Gnostics","Gnostic Christianity"],
+"Byzantine_Egypt": ["late antique Egypt","Egypt in late antiquity"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53126,7 +53129,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Bu_Shang": ["person","philosophy","china","confucianism"],
 "Muqaddimah": ["work","education","history","philosophy"],
 "Poll_tax": ["concept","economy","politics","history"],
-"Gnosticism": ["concept","religion","philosophy","christianity","egypt","history"]
+"Gnosticism": ["concept","religion","philosophy","christianity","egypt","history"],
+"Byzantine_Egypt": ["period","history","egypt","byzantine","christianity"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

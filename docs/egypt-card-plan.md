@@ -309,6 +309,13 @@ a spelling or Wikipedia's full head word), and the list below shows the term eac
 Two answer terms collided between batches before import and were moved: the Gnomon of the Idios Logos stays at
 `eg-613`, so `eg-625` took Soknopaiou Nesos; Isis stays at `eg-668`, so `eg-636` took the Navigium Isidis.
 
+**The audit of Dec 2026 took the famous terms back** (`docs/full-audits/eg-601-700.md`; an answer is unique within its collection only):
+`eg-604` Cleopatra VII, `eg-606` Roman Egypt, `eg-607` annexation of Egypt, `eg-609` prefect of Egypt, `eg-610` grain supply of Rome,
+`eg-611` poll tax, `eg-612` Roman census, `eg-617` Diaspora Revolt, `eg-622` Roman army, `eg-631` curse tablet, `eg-637` Antonine Plague,
+`eg-638` Crisis of the Third Century, `eg-639` Zenobia, `eg-640` Diocletian, `eg-643` Diocletianic Persecution, `eg-647` Gnosticism,
+`eg-648` Christian monasticism, `eg-651` Desert Fathers, `eg-658` Byzantine Egypt, `eg-661` ancient Egyptian religion, `eg-685` cult image,
+`eg-687` ancient Egyptian priesthood, `eg-692` oracle, `eg-694` votive offering. The other lines keep the term listed above.
+
 **`eg-701`–`eg-800` (written together, in ten parallel batches) retitled 80 lines** (a few only an article, a
 spelling or a plural), and the list below shows the term each card answers. The same kinds:
 
@@ -1383,7 +1390,7 @@ safe.
     eg-655  Theophilus of Alexandria
     eg-656  Graffito of Esmet-Akhom
     eg-657  Blemmyes
-    eg-658  Apion family
+    eg-658  Byzantine Egypt
     eg-659  Muslim conquest of Egypt
     eg-660  Hieroglyphica
 

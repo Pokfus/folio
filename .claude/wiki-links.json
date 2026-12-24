@@ -84495,11 +84495,12 @@
    "status": "ok"
   },
   "eg-658": {
-   "answer": "Apion family",
-   "title": "Apion family",
-   "url": "https://en.wikipedia.org/wiki/Apion_family",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Byzantine Egypt",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-659": {
    "answer": "Muslim conquest of Egypt",
