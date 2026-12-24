@@ -1610,10 +1610,10 @@ safe.
     eg-843  Ancient Egyptian beer
     eg-844  Ancient Egyptian clothing
     eg-845  Wig
-    eg-846  Kohl
-    eg-847  Broad collar
+    eg-846  Cosmetics
+    eg-847  Ancient Egyptian jewellery
     eg-848  Sistrum
-    eg-849  Muu dancers
+    eg-849  Dance in ancient Egypt
     eg-850  Hounds and jackals
     eg-851  Senet
     eg-852  Throwstick

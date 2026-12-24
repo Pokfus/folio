@@ -16670,7 +16670,10 @@ window.GLOSSARY = {
 "Ancient_Egyptian_education": "",
 "Personal_name": "",
 "Ancient_Egyptian_house": "",
-"Ancient_Egyptian_town": ""
+"Ancient_Egyptian_town": "",
+"Cosmetics": "",
+"Ancient_Egyptian_jewellery": "",
+"Dance_in_ancient_Egypt": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -32916,9 +32919,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Wig": ["wigs"],
 "Kohl_(cosmetics)": ["kohl","mesdemet"],
 "Usekh_collar": ["broad collar","wesekh","usekh","wesekh collar"],
-"Sistrum": ["sistra","sesheshet"],
+"Sistrum": ["sistra","sistrums","sesheshet"],
 "Muu_dancers": ["muu","muu-dancers"],
-"Hounds_and_jackals": ["58 holes"],
+"Hounds_and_jackals": ["58 holes","game of 58 holes","fifty-eight holes"],
 "Throwing_stick": ["throwstick","throwsticks","throw-stick","throw-sticks"],
 "Cat": ["cats"],
 "Ficus_sycomorus": ["sycamore fig","sycamore figs","sycomore fig","sycomore figs"],
@@ -36321,7 +36324,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_education": ["education in ancient Egypt","ancient Egyptian schooling"],
 "Personal_name": ["personal names"],
 "Ancient_Egyptian_house": ["ancient Egyptian houses"],
-"Ancient_Egyptian_town": ["ancient Egyptian towns"]
+"Ancient_Egyptian_town": ["ancient Egyptian towns"],
+"Cosmetics": ["ancient Egyptian cosmetics"],
+"Ancient_Egyptian_jewellery": ["ancient Egyptian jewelry","Egyptian jewellery","Egyptian jewelry"],
+"Dance_in_ancient_Egypt": ["ancient Egyptian dance","ancient Egyptian dancers"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53353,7 +53359,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_education": ["concept","society","writing","history","egypt"],
 "Personal_name": ["concept","language","society","history","egypt"],
 "Ancient_Egyptian_house": ["building","architecture","society","history","egypt"],
-"Ancient_Egyptian_town": ["place","society","architecture","history","egypt"]
+"Ancient_Egyptian_town": ["place","society","architecture","history","egypt"],
+"Cosmetics": ["object","daily life","science","history"],
+"Ancient_Egyptian_jewellery": ["object","art","craft","egypt"],
+"Dance_in_ancient_Egypt": ["practice","performance","religion","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

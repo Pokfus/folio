@@ -85977,53 +85977,44 @@
    "manual": true
   },
   "eg-846": {
-   "answer": "kohl",
-   "title": "Kohl (cosmetics)",
-   "url": "https://en.wikipedia.org/wiki/Kohl_(cosmetics)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "cosmetics",
+   "title": "Beauty and cosmetics in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Beauty_and_cosmetics_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-847": {
-   "answer": "broad collar",
+   "answer": "ancient Egyptian jewellery",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Usekh collar",
-    "Pectoral (Ancient Egypt)",
-    "Farouk of Egypt",
-    "Copts",
-    "Vicia faba"
-   ]
+   "manual": true
   },
   "eg-848": {
    "answer": "sistrum",
    "title": "Sistrum",
    "url": "https://en.wikipedia.org/wiki/Sistrum",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-849": {
-   "answer": "muu dancers",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Dance in ancient Egypt",
-    "List of PlayStation (console) games (M–Z)",
-    "Index of fashion articles",
-    "3 Words (song)",
-    "Criticism of Human Rights Watch"
-   ]
+   "answer": "dance in ancient Egypt",
+   "title": "Dance in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Dance_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-850": {
    "answer": "hounds and jackals",
    "title": "Hounds and jackals",
    "url": "https://en.wikipedia.org/wiki/Hounds_and_jackals",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-851": {
    "answer": "senet",
