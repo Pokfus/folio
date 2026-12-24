@@ -320,11 +320,14 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   (`firstEntry`). A subdeck uses its root collection's picture. A folded personal group uses the first
   card's collection. The library scene covers an empty day or a collection without artwork. Only the
   first-visit tutorial keeps the greeting frog. To illustrate another collection, add its id to
-  `SPARK_STUDY_ART` and a full-bleed 4:1 panorama at `spark/study/<id>.webp`. Match the rounded shapes
-  and simple shading of Spark's chest and the layered scenery in `spark/history.svg`. Centre the
-  subject about three quarters of the way across the scene and leave room around it for the phone
-  crop. Give each scene its own palette. The scene darkens toward the left behind the title and counts.
-  Text shadows and a shaded lower edge behind the phone counts keep the words legible. `test-review-decks.js` covers both layouts.
+  `SPARK_STUDY_ART` and save `<id>.webp` in four directories under `spark/study/`. Put the transparent
+  subject, sparkles and contact shadow in `subject/`. Match the rounded shapes and simple shading of
+  Spark's chest. Give each collection its own palette and frame the scenery for `phone/` (1860 × 900,
+  through 640px), `tablet/` (2150 × 750, through 980px) and `desktop/` (2640 × 660). On phones the
+  horizon sits higher to leave the bottom strip for the counts. The browser chooses one scene via
+  `<picture>`. Only scenery is cropped. The subject fits beside the title, clear of the counts.
+  The scene darkens toward the left behind the text and along the lower edge on phones. Offline saves
+  include all four files for rotation. `test-review-decks.js` covers all three layouts.
 - **The streak ribbon** (`streakRibbonHTML`) sits under the banner on every non-fresh page: a 3-column
   grid at every width (a flex row wrapped at desktop and looked broken), drawing **the current week
   only, at every width** (Oct 2026, on request), with its **chest cell at the end**
