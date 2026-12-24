@@ -308,7 +308,7 @@ Filled batch by batch, from the source each row names. A myth is dated by the te
 | the Four Symbols: the Zeng Hou Yi lacquer box / the full set | c. 433 BCE / c. 200 – 100 BCE | Hubei Museum; the *Huainanzi* (`cnh-026`) |
 | the taotie face first cast (Erligang) | c. 1500 – 1300 BCE | Bagley 2006 (`cnh-027`) |
 | the *Shanhaijing* begun (one view) / existing | c. 300 – 200 BCE / c. 100 BCE | Allan 1981; Dorofeeva-Lichtmann 1995 (`cnh-028`) |
-| the *Chuci*: the core poems (Qu Yuan’s supposed date) / gathered, probably, by Liu Xiang (his life, not the date of the book) / Wang Yi’s edition (his life) | c. 300 BCE / 77 – 6 BCE / c. 89 – 158 CE | Zikpi 2014 (`cnh-029`) |
+| the *Chuci*: the core poems (Qu Yuan’s supposed date) / gathered, probably, by Liu Xiang (his life, not the date of the book) / Wang Yi’s edition (his life) | c. 300 BCE / 77 – 6 or 79 – 8 BCE / c. 89 – 158 CE | Zikpi 2014 (`cnh-029`) |
 | the Jade Emperor: the state cult promoted / merged with Shangdi | from 1012 / 1116 CE | Gesterkamp 2008; Doré (`cnh-030`) |
 | the ten courts take shape (the *Scripture on the Ten Kings*) | c. 800 – 1000 CE | the Met record; Zhang 2008 (`cnh-032`) |
 | the first court sacrifice to the stove | c. 133 BCE | Chavannes (`cnh-033`) |
@@ -1529,7 +1529,7 @@ cnh-025: 481
 cnh-026: 433; 200; 100
 cnh-027: 1500; 1300; 239; 1092
 cnh-028: 300; 200; 100
-cnh-029: 300; 77; 89; 158
+cnh-029: 300; 77; 79; 89; 158
 cnh-030: 1012; 1116
 cnh-032: 800; 1000
 cnh-033: 133
