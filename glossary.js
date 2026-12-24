@@ -18713,7 +18713,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Middle_Passage": "16th to 19th century",
 "Plantation_economy": "From the 16th century",
 "Sakoku": "1635 – 1854 CE",
-"Sengoku_period": "1467 to 1568, by one reckoning",
+"Sengoku_period": "1467 – 1573, by one reckoning",
 "Sugar_plantations_in_the_Caribbean": "16th to 19th century",
 "Tokugawa_shogunate": "1603 – 1868 CE",
 "Triangular_trade": "16th to 19th century",

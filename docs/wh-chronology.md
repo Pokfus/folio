@@ -707,7 +707,7 @@ Filled batch by batch, from the source each row names.
 | Qianlong Emperor: born / enthroned / Xinjiang / library ordered / abdicated / died | 25 September 1711 / 18 October 1735 / 1755 – 1759 / 1772 / 9 February 1796 / 7 February 1799 CE (the era name from 1736) | Fang in Hummel; Dai (`wh-718`) |
 | Canton System: Ningbo closed / five rules / Cohong / shared debts / end | December 1757 / 28 March 1760 / 1760 – 1771 (a first guild 1720 – 1721) / 1780 / August 1842 CE | Grant; Liu; treaty text (`wh-719`) |
 | Macartney Embassy: sailed / landed at Taku / audience / first reply / left Beijing / home | 26 September 1792 / 5 August / 14 September / 3 October / 7 October 1793 / September 1794 CE | Macartney’s journal; Fang in Hummel; Platt; Anderson (`wh-720`) |
-| Sengoku period: spans and start (by source) | 1467 – 1573 (Segal) / 1467 – 1568 (JAANUS) / 1493 (Conlan) / 1477 – 1600 (Smolucha) CE | Segal; JAANUS; Conlan; Smolucha (`wh-721`) |
+| Sengoku period: usual start / other start / guns / usual ends / realm unified | 1467 / 1493 / 1542 or 1543 / 1568, 1573 or 1600 / 1590 CE | Segal; JAANUS; Conlan; Murai; Anderson; Wang et al. (`wh-721`) |
 | Unification of Japan: Kyoto entered / Honnō-ji / sword hunt / Odawara, all provinces held | 1568 / 21 June 1582 / 1588 / 1590 CE | Kawai; Wang et al. (`wh-722`) |
 | Tokugawa shogunate: Sekigahara / Ieyasu shogun / power returned / office abolished | 21 October 1600 / 1603 / 9 November 1867 / 3 January 1868 CE, all Gregorian | Kawai; Kyoto City, lunar date converted; Imperial Proclamation (`wh-723`) |
 | Sakoku: going abroad banned / Portuguese out / Dutch to Dejima / term coined / US treaty | 1635 / 1639 / 1641 / 1801 / 31 March 1854 CE | National Diet Library; Edict of 1635; Hiraishi; Office of the Historian (`wh-724`) |
@@ -1648,7 +1648,7 @@ wh-717: 1654; 1661; 1669; 1683; 1689; 1722
 wh-718: 1711; 1735; 1755; 1759; 1772; 1796; 1799
 wh-719: 1757; 1760; 1771; 1842
 wh-720: 1792; 1793; 1794
-wh-721: 1467; 1543; 1575; 1590
+wh-721: 1467; 1573; 1590
 wh-722: 1568; 21 June 1582; 1588; 1590
 wh-723: 21 October 1600; 1603; 9 November 1867; 3 January 1868
 wh-724: 1635; 1639; 1641; 31 March 1854
