@@ -18645,7 +18645,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Scientific_Revolution": "1543 – 1687",
 "Galileo_Galilei": "1564–1642",
 "Johannes_Kepler": "1571–1630",
-"Isaac_Newton": "1642–1727",
+"Isaac_Newton": "1643–1727",
 "Royal_Society": "est. 1660, chartered 1662",
 "Age_of_Discovery": "c. 1415 – 1600",
 "Henry_the_Navigator": "1394 – 1460",
