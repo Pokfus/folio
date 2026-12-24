@@ -18721,7 +18721,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ashanti_Empire": "c. 1701 – 1901",
 "Asiento_de_Negros": "1518 – 1750",
 "Kingdom_of_Dahomey": "c. 1600 – 1894",
-"Royal_African_Company": "1672–1752",
+"Royal_African_Company": "1672 – 1752",
 "Abolitionism": "from 1787",
 "Age_of_Enlightenment": "18th century",
 "Jean-Jacques_Rousseau": "1712–1778",
@@ -24730,7 +24730,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nanjing_Massacre": "13 December 1937 – February 1938",
 "Sino-Soviet_split": "1956–1989",
 "Musket": "Spanish example, c. 1530; common until the 19th century",
-"Slave_codes": "1661 – 1865"
+"Slave_codes": "1661 – 1865",
+"Indian_Ocean_slave_trade": "by 800 – 1873 CE",
+"Trans-Saharan_slave_trade": "by 800 – 1920s CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
