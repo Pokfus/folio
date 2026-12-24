@@ -141,7 +141,7 @@ const SETTINGS = {
     const art = () => page.locator("#b-review").evaluate(async (banner) => {
       const style = getComputedStyle(banner);
       const src = style.backgroundImage.match(/url\("([^"]*\/spark\/study\/([\w-]+)\.webp)"\)/);
-      if (!src || style.backgroundImage.includes("gradient") || !style.backgroundSize.includes("cover")) return "";
+      if (!src || !style.backgroundImage.startsWith("linear-gradient(to right,") || !style.backgroundSize.includes("cover")) return "";
       const image = new Image();
       image.src = src[1];
       await image.decode();
