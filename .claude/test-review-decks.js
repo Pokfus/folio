@@ -1765,6 +1765,16 @@ const SETTINGS = {
     check("only decks with gains appear beneath the collection, including a learned-only gain",
       JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "+1 learned" : "+1 studied"])),
       JSON.stringify(rows));
+    const bar = page.locator(".sc-progress > .sc-prog");
+    const labels = await bar.locator(".sc-seg").evaluateAll((buttons) => buttons.map((b) => b.getAttribute("aria-label")));
+    check("progress splits learned, first studied and untouched cards without double counting",
+      labels.includes("Learned this session · 1 card") && labels.includes("First studied this session · 2 cards") &&
+      labels.includes("Not yet studied · " + (group.all.length - 3).toLocaleString("en-GB") + " cards"), JSON.stringify(labels));
+    const first = bar.locator("button.sc-seen-new");
+    await first.evaluate((el) => el.click());
+    check("a progress segment explains its count", await page.locator(".info-bubble").textContent() === "First studied this session · 2 cards");
+    await page.keyboard.press("Escape");
+    check("Escape closes the progress bubble", await first.getAttribute("aria-expanded") === "false");
     if (SHOT) {
       // the first-card badges are celebrated over the screen; put them away before the picture
       await page.evaluate(() => { const b = [...document.querySelectorAll("button")].find((x) => /keep the chests/i.test(x.textContent)); if (b) b.click(); });

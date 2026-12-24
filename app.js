@@ -6992,6 +6992,7 @@
     if (_infoAnchor) { _infoAnchor.setAttribute("aria-expanded", "false"); _infoAnchor = null; }
   }
   function infoBubbleHTML(kind, id, anchor) {
+    if (kind === "progress") return '<b>' + esc(anchor.getAttribute("aria-label")) + '</b>';
     const c = cardById(id);
     if (kind === "stars") {
       const d = c ? cardDifficultyShown(c) : null;
@@ -7038,6 +7039,7 @@
     // a day's bubble is three short rows, so it is only as wide as its words (Oct 2026, on request:
     // "a lot of empty space on the right") — the class is on before the width is measured below
     if (anchor.dataset.info === "day") b.classList.add("ib-fit");
+    if (anchor.dataset.info === "progress") b.classList.add("ib-progress");
     document.body.appendChild(b);
     const r = anchor.getBoundingClientRect(), vw = document.documentElement.clientWidth;
     const w = b.offsetWidth, h = b.offsetHeight;
@@ -44325,14 +44327,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        never in `S` or the synced blob; carried on the params for the cram queue's reason, so a repaint
        mid-session does not zero them. A reload starts a fresh tally (its params are new). */
     const tally = params._tally || (params._tally = { n: 0, again: 0, ms: 0, cards: {}, misses: {} });
-    /* …AND WHERE THE STUDIED DECK STOOD WHEN THE SESSION OPENED (2026-11-26, on request: "On the study session completion
-       screen, it should also show the progress bar of the collection or deck that was studied, with the newly added
-       progress highlighted"). Two counts — cards met, cards learned — read off the same records the home row's bar is
-       drawn from (adProg), carried on the params for the tally's reason. A cram has no bar: it schedules nothing. */
-    function progressCounts(e) {
-      const ids = entryCardIds(e);
-      return { e, total: ids.length, studied: ids.filter(isSeen).length, learned: ids.filter(atCriterion).length };
-    }
+    // Keep the studied scope and its deck order across repaints. Cram schedules nothing.
     const prog0 = cram ? null : (params._prog0 || (params._prog0 = (() => {
       const e = scopeEntryId(params.scope), deck = uDeckIdOf(e);
       // The immediate decks in the same order as Home, including decks moved into this collection.
@@ -44340,7 +44335,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (isLangCtxId(e)) children = langCtxEntries(e);
       else if (deck && uTplOf(e) < 0) children = uSubChildren(deck, uSubOf(e)).map((sub) => uSubEntry(deck, sub));
       const decks = orderedIds(e, children.filter((id) => !nestParentOf(id)).concat(nestChildren(e)));
-      return { ...progressCounts(e), decks: decks.map(progressCounts) };
+      return { e, decks };
     })()));
     /* EVERY SESSION GOES BACK TO THE HOME PAGE (Aug 2026, on request: "once completing daily studies for a
        deck, the button should lead back to the home page, not the collections page"). It used to depend on
@@ -45224,7 +45219,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       function tallyGrade(g) {
         tally.n++;
         tally.ms += cardActiveNow();
-        tally.cards[id] = 1;
+        // Keep the state before the first grade, even if an Again brings the card back.
+        // A newly learned card counts even when another lost its learned status.
+        if (!tally.cards[id]) tally.cards[id] = !isSeen(id) ? "new" : atCriterion(id) ? "learned" : "learning";
         if (g === "again") { tally.again++; tally.misses[id] = (tally.misses[id] || 0) + 1; }
       }
       function doGrade(g) {
@@ -45399,31 +45396,50 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
 
     function sessionProgHTML() {
-      if (!prog0 || !prog0.total) return "";
-      const decks = prog0.decks.map((before) => progressRow(before, true)).join("");
-      return '<div class="sc-progress">' + progressRow(prog0, false) +
+      if (!prog0) return "";
+      const summary = progressRow(prog0.e, false);
+      if (!summary) return "";
+      const decks = prog0.decks.map((id) => progressRow(id, true)).join("");
+      return '<div class="sc-progress">' + summary +
         (decks ? '<div class="sc-decks" role="group" aria-label="Decks with progress this session">' + decks + '</div>' : "") +
         '</div>';
     }
 
-    function progressRow(before, isDeck) {
-      const { total, studied, learned } = progressCounts(before.e);
+    function progressRow(e, isDeck) {
+      const ids = entryCardIds(e), total = ids.length;
       if (!total) return "";
-      const pct = (n) => Math.max(0, Math.min(100, (100 * n) / total)).toFixed(2);
-      const s0 = Math.min(before.studied, studied), l0 = Math.min(before.learned, learned);
-      const ds = studied - s0, dl = learned - l0;
-      if (isDeck && !ds && !dl) return "";
-      const title = adOwnTitle(before.e) || entryInfo(before.e).title;
-      const gain = [ds ? "+" + ds + " studied" : "", dl ? "+" + dl + " learned" : ""].filter(Boolean).join(" · ");
-      return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + learned + " learned") + '">' +
+      let learned = 0, learning = 0, first = 0, newlyLearned = 0;
+      for (const id of ids) {
+        if (!isSeen(id)) continue;
+        const start = tally.cards[id];
+        if (atCriterion(id)) {
+          if (start && start !== "learned") newlyLearned++;
+          else learned++;
+        } else if (start === "new") first++;
+        else learning++;
+      }
+      if (isDeck && !first && !newlyLearned) return "";
+      const studied = learned + newlyLearned + learning + first;
+      const title = adOwnTitle(e) || entryInfo(e).title;
+      const gain = [first ? "+" + first + " studied" : "", newlyLearned ? "+" + newlyLearned + " learned" : ""].filter(Boolean).join(" · ");
+      const parts = [
+        ["learn", "Previously learned", learned],
+        ["learn-new", "Learned this session", newlyLearned],
+        ["seen", "Still learning", learning],
+        ["seen-new", "First studied this session", first],
+        ["unseen", "Not yet studied", total - studied],
+      ].filter(([, , count]) => count);
+      const key = isDeck ? "" : '<div class="sc-key" aria-hidden="true">' + parts.map(([kind, label]) =>
+        '<span class="sc-' + kind + '">' + label + '</span>').join("") + '</div>';
+      const segments = parts.map(([kind, label, count]) => {
+        const text = label + " · " + count.toLocaleString("en-GB") + (count === 1 ? " card" : " cards");
+        return '<button type="button" class="sc-seg sc-' + kind + '" style="flex-grow:' + count +
+          '" data-info="progress" aria-expanded="false" aria-label="' + esc(text) + '"></button>';
+      }).join("");
+      return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
         '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
           (gain ? ' <b class="sc-prog-gain">' + esc(gain) + "</b>" : "") + "</span></div>" +
-        '<div class="sc-prog-track">' +
-          '<div class="sc-seg sc-seen" style="width:' + pct(s0) + '%"></div>' +
-          '<div class="sc-seg sc-seen-new" style="left:' + pct(s0) + "%;width:" + pct(ds) + '%"></div>' +
-          '<div class="sc-seg sc-learn" style="width:' + pct(l0) + '%"></div>' +
-          '<div class="sc-seg sc-learn-new" style="left:' + pct(l0) + "%;width:" + pct(dl) + '%"></div>' +
-        "</div></div>";
+        '<div class="sc-prog-track">' + segments + "</div>" + key + "</div>";
     }
 
     function renderComplete(how) {
