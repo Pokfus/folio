@@ -85167,11 +85167,12 @@
    "from": "On Isis and Osiris"
   },
   "eg-740": {
-   "answer": "historiola",
-   "title": "Historiola",
-   "url": "https://en.wikipedia.org/wiki/Historiola",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Egyptian mythology",
+   "title": "Egyptian mythology",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_mythology",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-741": {
    "answer": "Ancient Egyptian funerary practices",

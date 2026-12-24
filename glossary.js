@@ -16629,7 +16629,8 @@ window.GLOSSARY = {
 "Murder_of_Osiris": "",
 "Astarte": "",
 "Syncretism": "",
-"Destruction_of_Mankind": ""
+"Destruction_of_Mankind": "",
+"Egyptian_mythology": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22761,7 +22762,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cyril_of_Alexandria": "died 444 CE",
 "Graffito_of_Esmet-Akhom": "394 CE",
 "Papyrus_Chester_Beatty_III": "c. 1279 – 1213 BCE",
-"Bremner-Rhind_Papyrus": "c. 311 BCE",
+"Bremner-Rhind_Papyrus": "c. 312 – 305 BCE",
 "Memphite_Theology": "c. 716–702 BCE",
 "Great_Hymn_to_Osiris": "c. 1427–1352 BCE",
 "The_Contendings_of_Horus_and_Seth": "c. 1147 – 1143 BCE",
@@ -36219,7 +36220,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Murder_of_Osiris": ["murder of Osiris","death of Osiris","killing of Osiris"],
 "Astarte": ["Astarte","Ashtart","Athtart","Ashtoret"],
 "Syncretism": ["syncretism","syncretic","syncretistic","religious syncretism"],
-"Destruction_of_Mankind": ["Destruction of Mankind","myth of the Destruction of Mankind"]
+"Destruction_of_Mankind": ["Destruction of Mankind","myth of the Destruction of Mankind"],
+"Egyptian_mythology": ["Egyptian myths","myths of ancient Egypt","ancient Egyptian mythology"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53210,7 +53212,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Murder_of_Osiris": ["event","mythology","religion","egypt","osiris"],
 "Astarte": ["deity","religion","near east","egypt"],
 "Syncretism": ["concept","religion","history","deity","egypt"],
-"Destruction_of_Mankind": ["text","mythology","religion","egypt","hathor"]
+"Destruction_of_Mankind": ["text","mythology","religion","egypt","hathor"],
+"Egyptian_mythology": ["concept","mythology","religion","literature","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

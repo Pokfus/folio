@@ -5499,6 +5499,7 @@ window.TIMELINE_CLUES = {
   "eg-737": "winged sun over temple doors",
   "eg-738": "Greek who saw cat justice",
   "eg-739": "Greek essay for Clea",
+  "eg-740": "gods’ stories told in hints",
   "rm-801": "Roman rhetorical exercise",
   "rm-802": "Roman slave",
   "rm-803": "Roman sale of war captives",
