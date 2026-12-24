@@ -1171,10 +1171,15 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Alexandria: Founded | 331 BCE | Luisa Ferro and Giulio Magli, “The Astronomical Orientation of the Urban Plan of… (`gr-801`) |
-| Alexandria: data section | founded April 331 BCE; Ptolemaic rule 323 – 30 BCE; taken by Augustus 30 BCE | Strabo 17.1.10; Mark, World History Encyclopedia (`gr-801`) |
-| Library of Alexandria | founded under Ptolemy I (304 – 282 BCE) or his son; Caesar's fire 48 BCE; Aurelian's recapture 273 CE; the Serapeum destroyed 391 CE; the tale of 642 CE a later invention | Berti and Costa; Bagnall 2002 (`gr-802`) |
-| Alexandria: Ptolemaic rule | 323 – 30 BCE | Joshua J. Mark, “Alexandria, Egypt,” World History Encyclopedia, accessed 23 October 2026, (`gr-801`) |
+| Mouseion: Founded under | Ptolemy I (304 – 282 BCE), probably | Monica Berti and Virgilio Costa, “The Ancient Library of Alexandria: A Model for… (`gr-803`) |
+| Mouseion: Expulsion | many scholars driven out, 145 BCE | Ivan Matijašić, “Anatomia del cambiamento: Tolemeo VIII Evergete II, Aristarco di… (`gr-803`) |
+| Alexandria: Founding | 331 BCE, on 7 April or in January, disputed | Amelia Carolina Sparavigna, “Alexandria of Egypt and the Archaeoastronomy,” SSRN… (`gr-801`) |
+| Alexandria: Ptolemaic rule | 323 – 30 BCE | Brian Muhs, “The Ptolemaic Period (332–30 BCE),” in The Ancient Egyptian Economy,… (`gr-801`) |
+| Alexandria: Roman conquest | 30 BCE | Brian Muhs, “The Ptolemaic Period (332–30 BCE),” in The Ancient Egyptian Economy,… (`gr-801`) |
+| Library of Alexandria: Founded under | Ptolemy I (304 – 282 BCE), probably | Monica Berti and Virgilio Costa, “The Ancient Library of Alexandria: A Model for… (`gr-802`) |
+| Library of Alexandria: Caesar's fire | 48 BCE | Julia Haig Gaisser, review of The Vanished Library, by Luciano Canfora, Bryn Mawr… (`gr-802`) |
+| Library of Alexandria: Aurelian | Bruchion quarter besieged, 273 CE | MER–RIC Programme, “History,” RIC V/1 Online, accessed 24 December 2026 (`gr-802`) |
+| Library of Alexandria: Serapeum | destroyed in 391 or 392 CE | Jitse H. F. Dijkstra, “Religious Violence in Late Antique Egypt Reconsidered: The Cases… (`gr-802`) |
 | Archimedes: The Method found; Conon of Samos | The Method found in a 10th century palimpsest, summer 1906; Conon of Samos born c. 280 BCE, died c. 220 BCE | O’Connor and Robertson, MacTutor “Archimedes of Syracuse” and “Conon of Samos” (`gr-819`) |
 | Stoicism: its heads and teachers | founded c. 300 BCE; Cleanthes c. 331 – c. 232 BCE (Loeb heading of Diogenes Laertius 7.168); Chrysippus head c. 230 – 206 BCE; Diogenes of Babylon at Rome 155 BCE; Epictetus expelled from Rome 93 CE; Marcus Aurelius emperor 161 – 180 CE | Durand, Shogry and Baltzly, SEP “Stoicism”; Pigliucci, IEP “Stoicism” (`gr-838`) |
 | Epicurus and his school | born 341 BCE; to Athens 323 BCE; Colophon 321 BCE; Mytilene and Lampsacus c. 311 BCE; the Garden 307/06 BCE; died 270 BCE (the Loeb heading prints 271); Philodemus c. 110 – c. 30 BCE; Herculaneum buried 79 CE; Diogenes of Oenoanda 2nd century CE | Konstan, SEP “Epicurus”; Blank, SEP “Philodemus” (`gr-841`) |
@@ -1187,11 +1192,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Hades: data section | Hesiod’s Theogony c. 700 BCE | Hesiod, Theogony 453–458; Howe on Edwards, BMCR 2005.09.13 (`gr-895`) |
 | Athena: Itonia at Coronea | Agorakritos’ statue for the temple after 447 BCE | Tufano on Lalonde, BMCR 2020.06.06 (`gr-896`) |
 | Artemis: Ephesus | the rebuilt temple admired until 263 CE; the mysteries mid-4th century BCE to mid-3rd century CE | Santi on Léger, BMCR 2019.07.33; Wendt on Rogers, BMCR 2013.10.05 (`gr-898`) |
-| Pharos of Alexandria: Built | c. 300 – 280 BCE | Mark Cartwright, “Lighthouse of Alexandria,” World History Encyclopedia, accessed 23… (`gr-804`) |
-| Pharos of Alexandria: Ruins last seen | 1420 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 23… (`gr-804`) |
-| Pharos of Alexandria: Dive survey | from 1994 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 23… (`gr-804`) |
-| Demetrius of Phalerum: Rules Athens | 317 – 307 BCE | Delfim F. Leão, “Plutarch on Demetrius of Phalerum: The Intellectual, the Legislator and… (`gr-805`) |
-| Demetrius of Phalerum: Goes to Egypt | after 297 BCE | Delfim F. Leão, “Plutarch on Demetrius of Phalerum: The Intellectual, the Legislator and… (`gr-805`) |
+| Pharos of Alexandria: Built | c. 300 – 280 BCE | Isabelle Hairy, “The Qaitbay Underwater Site at Alexandria, Egypt: The Evolution of… (`gr-804`) |
+| Pharos of Alexandria: Final collapse | 1375 CE, in an earthquake | Altan Çetin and Alyagout Yousif Hassan Ahmed, “Memlûkler Döneminde Yıkılışına Kadar Orta… (`gr-804`) |
+| Pharos of Alexandria: Ruins last seen | 1420 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 24… (`gr-804`) |
+| Pharos of Alexandria: Dive survey | from 1994 CE | Centre d’Études Alexandrines, “Harbours: Antiquity,” The Harbours of Alexandria,… (`gr-804`) |
+| Demetrius of Phalerum: Governed Athens | 317 – 307 BCE | Michele Faraguna, “Demetrius of Phalerum and Late Fourth-Century Athenian Society:… (`gr-805`) |
+| Demetrius of Phalerum: Went to Egypt | after 297 BCE | Delfim F. Leão, “Plutarch on Demetrius of Phalerum: The Intellectual, the Legislator and… (`gr-805`) |
+| Demetrius of Phalerum: Statues | 360 in bronze, by one ancient account | Diogenes Laertius, Lives of Eminent Philosophers 5.75–79, trans. R. D. Hicks, Loeb… (`gr-805`) |
 | Aetia: Books 1 – 2 | c. 270 BCE | Callimachus, Aetia fr. 1 with the Scholia Florentina, trans. C. A. Trypanis and Frank… (`gr-808`) |
 | Aetia: Books 3 – 4 | from 245 BCE | Callimachus, Aetia fr. 1 with the Scholia Florentina, trans. C. A. Trypanis and Frank… (`gr-808`) |
 | Archimedes: Died | 212 BCE | Thomas L. Heath, The Works of Archimedes (Cambridge: Cambridge University Press, 1897),… (`gr-819`) |
@@ -2285,8 +2292,9 @@ gr-798: 235; 222; 227; 219
 gr-799: 244; 241; 243; 242
 gr-800: 350; 330; 329
 gr-801: 331; 323; 30
-gr-802: 304; 282; 48; 273; 391
-gr-804: 300; 280; 1420; 1994
+gr-802: 304; 48; 273; 391
+gr-803: 304; 145
+gr-804: 300; 280; 1375; 1420
 gr-805: 317; 307; 297
 gr-808: 270; 245
 gr-811: 273
