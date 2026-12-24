@@ -37913,7 +37913,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Founding_of_Rome": ["event","history","religion","italy","iron age"],
 "Romulus_and_Remus": ["person","history","religion","italy","iron age"],
 "Capitoline_Wolf": ["object","art","history","italy","archaeology"],
-"Aeneas": ["person","mythology","history","religion","greece","italy"],
+"Aeneas": ["person","mythology","literature","history","religion","greece","italy","troy"],
 "Alba_Longa": ["place","city","history","italy","iron age"],
 "Ab_urbe_condita": ["concept","history","italy","chronology"],
 "The_Rape_of_the_Sabine_Women": ["event","history","mythology","italy","iron age"],
