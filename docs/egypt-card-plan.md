@@ -1645,9 +1645,9 @@ safe.
     eg-875  Balance weight
     eg-876  Deben
     eg-877  Hacksilver
-    eg-878  Shuty
-    eg-879  Tomb of Nebamun and Ipuky
-    eg-880  Flax
+    eg-878  Ancient Egyptian market
+    eg-879  Ancient Egyptian workshop
+    eg-880  Linen
     eg-881  Cyperus papyrus
     eg-882  Potter’s wheel
     eg-883  Tura

@@ -86220,43 +86220,41 @@
    "answer": "deben",
    "title": "Deben (unit)",
    "url": "https://en.wikipedia.org/wiki/Deben_(unit)",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-877": {
    "answer": "hacksilver",
    "title": "Hacksilver",
    "url": "https://en.wikipedia.org/wiki/Hacksilver",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-878": {
-   "answer": "shuty",
+   "answer": "ancient Egyptian market",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "List of Egyptian hieroglyphs",
-    "Shuti hieroglyph (two-feather adornment)"
-   ]
+   "manual": true
   },
   "eg-879": {
-   "answer": "Tomb of Nebamun and Ipuky",
+   "answer": "ancient Egyptian workshop",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Usekh collar"
-   ]
+   "manual": true
   },
   "eg-880": {
-   "answer": "flax",
-   "title": "Flax",
-   "url": "https://en.wikipedia.org/wiki/Flax",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "linen",
+   "title": "Linen",
+   "url": "https://en.wikipedia.org/wiki/Linen",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-881": {
    "answer": "Cyperus papyrus",

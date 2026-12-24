@@ -16686,7 +16686,10 @@ window.GLOSSARY = {
 "Land_tenure": "",
 "Temple_estate": "",
 "Grain_ration": "",
-"Balance_weight": ""
+"Balance_weight": "",
+"Ancient_Egyptian_market": "",
+"Ancient_Egyptian_workshop": "",
+"Linen": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36353,7 +36356,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Land_tenure": ["landholding","land holding","systems of land tenure"],
 "Temple_estate": ["temple estates","temple domain","hetep-netjer"],
 "Grain_ration": ["grain rations","rations in ancient Egypt","ration of grain"],
-"Balance_weight": ["balance weights","scale weight","weights and measures of mass"]
+"Balance_weight": ["balance weights","scale weight","weights and measures of mass"],
+"Ancient_Egyptian_market": ["ancient Egyptian markets"],
+"Ancient_Egyptian_workshop": ["ancient Egyptian workshops"],
+"Linen": ["linen cloth","linens"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53401,7 +53407,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Land_tenure": ["practice","economy","agriculture","law"],
 "Temple_estate": ["institution","economy","religion","temple"],
 "Grain_ration": ["practice","economy","food"],
-"Balance_weight": ["object","economy","trade","measurement"]
+"Balance_weight": ["object","economy","trade","measurement"],
+"Ancient_Egyptian_market": ["economy","trade","egypt","history"],
+"Ancient_Egyptian_workshop": ["craft","economy","egypt","history"],
+"Linen": ["textile","material","daily life","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
