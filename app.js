@@ -684,7 +684,7 @@
     "gr-067": ["German_World_War_II_fortresses"], "gr-090": ["United_States_House_of_Representatives"], "gr-092": ["Scale_(zoology)"], "gr-094": ["Ear"],
     "gr-096": ["Hippopotamus"],
     "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece", "Rome", "Milan", "Council", "Latins"],
-    "gr-905": ["Ancient_Greece"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia", "Earth", "God", "Water", "Rhea_(moon)", "Horse"],
+    "gr-905": ["Ancient_Greece", "Somatosensory_system"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia", "Earth", "God", "Water", "Rhea_(moon)", "Horse"],
     "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)", "Truth"],
     "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council", "Creon"], "gr-319": ["Bird"], "gr-350": ["Aeolians", "Melos", "Republic"],
     "gr-392": ["Artaphernes_(nephew_of_Darius_I)"], "gr-393": ["Artaphernes_(nephew_of_Darius_I)"], "gr-394": ["Artaphernes_(nephew_of_Darius_I)"],
@@ -974,6 +974,9 @@
     "gr-898": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
     "gr-899": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
     "gr-900": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
+    "gr-906": ["Kore", "Abductive_reasoning"], "gr-907": ["Truth"], "gr-908": ["Fat"], "gr-913": ["Earth"],
+    "gr-914": ["Earth", "Spoke"], "gr-915": ["Memory", "Sound", "Truth"], "gr-917": ["Earth", "Human_eye"], "gr-918": ["Earth"],
+    "gr-919": ["Ear"], "gr-920": ["Spoke", "Battle_of_Heraclea"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

@@ -20155,7 +20155,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Joshua_Tree_National_Park": "1994–present",
 "British_Psychological_Society": "1901–present",
 "Nature_(journal)": "1869–present",
-"Ages_of_Man": "c. 700 BCE",
+"Ages_of_Man": "c. 700 – 650 BCE",
 "Muses": "c. 700 BCE",
 "Hero_(Greek_mythology)": "in Hesiod, c. 700 BCE",
 "Heracles": "in Hesiod, c. 700 BCE",
