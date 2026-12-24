@@ -1401,6 +1401,11 @@
     "eg-833": ["Great_power"], "eg-837": ["Horus"], "eg-838": ["Greek_altar"], "eg-857": ["State_of_Palestine"], "eg-858": ["Akhet_(hieroglyph)"],
     "eg-869": ["Akhet_(hieroglyph)"], "eg-871": ["Allotment"], "eg-877": ["Jordan"], "eg-888": ["Chōnin"], "eg-898": ["Perception"],
     "eg-899": ["Athanasius_of_Alexandria", "Cleopatra_VII"],
+    /* eg-901 to eg-1000 (2026-12-24, docs/full-audits/eg-901-1000.md) */
+    "eg-911": ["State_of_Palestine", "Chōnin"], "eg-922": ["Somatosensory_system"], "eg-927": ["Inaros_II"], "eg-941": ["Colossus_of_Rhodes"],
+    "eg-942": ["Mari_people"], "eg-945": ["Cell_(biology)"], "eg-954": ["Composite_order", "Opet_Festival"], "eg-960": ["Great_Palace_of_Constantinople"],
+    "eg-965": ["Assur"], "eg-967": ["Greek_altar"], "eg-970": ["Taste"], "eg-979": ["Compass"], "eg-980": ["Akhet_(hieroglyph)"], "eg-987": ["Academy"],
+    "eg-989": ["Cataracts_of_the_Nile"], "eg-997": ["Melting_pot"], "eg-1000": ["Earth_and_water"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
