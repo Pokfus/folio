@@ -678,9 +678,9 @@ Filled batch by batch, from the source each row names.
 | Janissaries: founded / last revolt crushed / abolished | c. 1350 – 1400 / 15 June 1826 / 17 June 1826 CE (one study dates the shelling to 18 June) | Veinstein; Sunar; Gül (`wh-689`) |
 | Suleiman: born / accession / Rhodes / Mohács / Mustafa killed / died | 6 November 1494 (day not in the chronicles) / 30 September 1520 / December 1522 / 29 August 1526 / 6 October 1553 / 7 September 1566 CE | Peksevgen; Yelçe; Merriman; Atçıl; Pap and Kitanics (`wh-690`) |
 | Siege of Vienna (1529): besieged / also dated / second campaign turned back at Kőszeg | 27 September – 14 October / 27 September – 15 October 1529 / 1532 CE | Ágoston; Opll and Scheutz; Schimmer; Tracy (`wh-691`) |
-| Battle of Lepanto: Famagusta fell / League formed (signed 20 May) / fought / Venice’s peace | 1 August 1571 / 25 May 1571 / 7 October 1571 / 18 March 1573 CE | Ágoston; Korpás; Tucker (`wh-692`; `wh-693` is `undatable`) |
+| Battle of Lepanto: Famagusta fell / League formed (signed 20 May) / fought / Venice’s peace; rowers freed | 1 August 1571 / 25 May 1571 / 7 October 1571 / 18 March 1573 CE; 12,000 to 15,000 | Ágoston; Korpás; Tucker; Bostan (`wh-692`; `wh-693` is `undatable`) |
 | Millet system: Gennadius made patriarch / first chief rabbi / Armenian constitution / Jewish regulations | 6 January 1454 / 1835 / 1863 / 1865 CE; the system itself is `undatable` | Philippides; Arslantaş; Derderian (`wh-693`) |
-| Battle of Vienna (1683): siege / relief battle / Holy League / Karlowitz | 14 July – 12 September / 12 September 1683 / 5 March 1684 / 1699 CE | Scheutz; Ágoston; Gruber (`wh-694`) |
+| Battle of Vienna (1683): siege / relief battle / Kara Mustafa executed / Holy League / Karlowitz | 14 July – 12 September / 12 September / 25 December 1683 / 5 March 1684 / 1699 CE | Scheutz; Ágoston; Gruber; Bejrowski (`wh-694`) |
 | Safavid Empire: shah at Tabriz / Chaldiran / Isfahan taken / line ended | 1501 / 23 August 1514 / October 1722 / 1736 CE | Roemer; Azad; Matthee; OpenStax (`wh-695`) |
 | Abbas the Great: lived / reigned (1587 in other sources) / Tabriz retaken / Armenians moved / Hormuz taken / Isfahan the capital | 27 January 1571 – January 1629 / 1588 – 1629 / by June 1604 / 1604 – 1605 / 1622 / 1598 CE | Matthee; Trentacoste; Encyclopedia of World Biography; OpenStax (`wh-696`; `wh-697` and `wh-698` are `undatable`) |
 | Isfahan: capital (1590 in one history) / Allah Verdi Khan bridge / Shah Mosque / taken by the Afghans | 1598 / 1600 / 1612 – 1638 / October 1722 CE | OpenStax; MIT course pages; Matthee (`wh-697`, `undatable`) |
@@ -1610,9 +1610,9 @@ wh-688: 1432; 1444; 1451; 1453; 1454; 1481
 wh-689: 1350; 1400; 13,600; 37,600; 1826
 wh-690: 1494; 1520; 1522; 1526; 1566
 wh-691: 1529
-wh-692: 1571; 12,000
+wh-692: 1571; 12,000; 15,000
 wh-693: 1835; 1863; 1865
-wh-694: 1683; 1684
+wh-694: 1683
 wh-695: 1501; 1514; 1722; 1736
 wh-696: 1571; 1588; 1587; 1604; 1622; 1629
 wh-697: 1598; 1590; 1600; 1612; 1638; 1722; 510; 158
