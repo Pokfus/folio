@@ -1090,6 +1090,14 @@
     "us-691": ["Crop"],
     "us-695": ["Bernard_Montgomery"],
     "us-696": ["Helen_of_Troy"], "us-697": ["Federation"], "us-698": ["Florence"], "us-699": ["Malta"], "us-700": ["Terence"],
+    "us-701": ["Federation"], "us-702": ["Council"], "us-704": ["Cell_(biology)"], "us-705": ["Henry_Clay"],
+    "us-707": ["Guangzhou", "Democratic_Party_(United_States)"], "us-708": ["Continental_Congress"], "us-710": ["Federation"], "us-711": ["Latin"],
+    "us-712": ["Argument_(logic)"], "us-713": ["Myth"], "us-716": ["Bird"], "us-719": ["African_Union"], "us-720": ["Leonidas_I"],
+    "us-721": ["George_Washington", "Kansas_(state)"], "us-722": ["White_movement"], "us-728": ["Skeleton"], "us-729": ["Jamaica"],
+    "us-733": ["Abraham"], "us-734": ["Hector", "Israel", "Horace"], "us-735": ["France"], "us-737": ["Wheel"], "us-740": ["Salem", "Chile"],
+    "us-741": ["Guangzhou"], "us-743": ["Mount_Ida"], "us-748": ["Delos", "House_of_Commons_of_the_United_Kingdom"], "us-750": ["Council"],
+    "us-751": ["John_Marshall"], "us-752": ["Mahan", "Indirect_rule"], "us-753": ["San_Juan", "Santiago", "Maine"], "us-754": ["Maine"],
+    "us-760": ["Latin", "Indian_reservation"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
