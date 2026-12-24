@@ -468,8 +468,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the sacramentum: the tribunes' oath before Cannae (Livy) | 216 BCE | `rm-648` |
 | the auxilia: a levy of allied troops recorded by Livy | 171 BCE | `rm-651` |
 | the ala: the grant at Asculum to the turma Salluitana | 89 BCE | `rm-652` |
-| the gladius: adopted (one modern view) / the oldest finds | c. 216 – 209 BCE / c. 175 BCE | `rm-657` |
-| the pilum: adopted (one reconstruction) / Marius's pin | c. 390 – 360 BCE / 101 BCE | `rm-658` |
+| the gladius: adopted (span of modern estimates) / the oldest finds | c. 216 – 200 BCE / c. 175 BCE | `rm-657` |
+| the pilum: adopted (one reconstruction) / the oldest finds / Marius's pin | c. 390 – 360 BCE / c. 225 – 200 BCE / 101 BCE | `rm-658` |
 | the aquila the legions' sole standard (Pliny; the year from a modern edition) | 104 BCE | `rm-664` |
 | the marching camp: the lesson from Pyrrhus's camp (Frontinus's claim) | 275 BCE | `rm-666` |
 | circumvallation first attested (Agrigentum) | 262 BCE | `rm-671` |
@@ -761,8 +761,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | military diplomas: the Malpas diploma / the Chesters diploma / the last auxiliary diplomas | 19 January 103 CE / 145 or 146 CE / 203 CE | `rm-650` |
 | the vigiles: founded / still attested | 6 CE / 362 CE | `rm-654` |
 | the standing fleets (Starr's frame) | 31 BCE – 324 CE | `rm-655` |
-| the fleet at Misenum: founded (an assumption) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
-| the lorica segmentata: the earliest finds / the Corbridge hoard | 9 CE / c. 122 – 138 CE | `rm-660` |
+| the fleet at Misenum: founded (one estimate; no firm evidence) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
+| the lorica segmentata: the oldest fittings (Dangstetten) / the oldest near-complete suit (Kalkriese) / the Corbridge hoard | c. 15 – 9 BCE / 9 CE / c. 122 – 138 CE | `rm-660` |
 | the standards returned by Parthia / the temple of Mars Ultor dedicated | 20 BCE / 2 BCE | `rm-663` |
 | the aquila: three lost with Varus / the first recovered | 9 CE / 15 CE | `rm-664` |
 | legionary fortresses: Vetera besieged / rebuilt in stone in Britain | 69 CE / 99 – 108 CE | `rm-667` |
@@ -951,6 +951,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
 | the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| the scutum: adopted (one reconstruction) / the Dura-Europos shield | by c. 400 BCE / c. 256 CE | `rm-659` |
 | the legions: 28 under Augustus, 25 after the loss of three with Varus | 9 CE | `rm-641`, `rm-642` |
 | the Altar of Victory: statue set up / first removed / removed by Gratian / Symmachus’ plea | 29 BCE / 357 CE / 382 CE / 384 CE (Eugenius’ restoration, 393, is disputed) | `rm-607` |
 | the annona militaris: three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
@@ -1644,9 +1645,10 @@ rm-652: 89
 rm-654: 6; 205; 362
 rm-655: 31; 324
 rm-656: 27; 15; 69; 79
-rm-657: 216; 209; 175
-rm-658: 390; 360; 101
-rm-660: 9; 122; 138
+rm-657: 216; 200
+rm-658: 390; 360; 225; 200; 101
+rm-659: 400; 256
+rm-660: 15; 9; 122; 138
 rm-664: 104; 9; 15
 rm-666: 275
 rm-671: 262; 133
