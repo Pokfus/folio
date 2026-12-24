@@ -1017,7 +1017,7 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Nanjing Massacre | 13 December 1937 – early February 1938 (Tokyo); usual ‘six weeks’ ends late January; one Japanese history 4 December 1937 – 28 March 1938 | IMTFE chaps. 8, 10; Yoshida 2006; Askew 2002 (`cnh-637`) |
 | Battle of Wuhan (its data section) | Began: 12 June 1938; Ended: 25 October 1938; Armies: About 1 million Chinese, nearly 400,000 Japanese; Japanese losses: 31,486 by Japan’s history; 256,000 by China’s count | the card’s sources (`cnh-638`) |
 | Battle of Wuhan | 12 June – 25 October 1938; one Chinese writer 6 June – 26 October; Kutoh has the cities taken 24 October | China Handbook 356–57; Yang Xiaochen; IMTFE (`cnh-638`) |
-| Free China (its data section) | Move proclaimed: 20 November 1937; Capital decree: 6 September 1940; Factories moved: 639, with 12,164 skilled workers | the card’s sources (`cnh-639`) |
+| Free China (its data section) | Move proclaimed: 20 November 1937; Capital decree: 6 September 1940; Factories moved: 639, with 12,164 skilled workers, by official count | the card’s sources (`cnh-639`) |
 | Chongqing named auxiliary capital | 6 September 1940 (celebrated 1 October 1940) | Hongyan chunqiu reprint (`cnh-639`) |
 | Move to Chongqing | decided 12 November, proclaimed 20 November 1937; government complete there late 1938 | FRUS 1937 v3 d768; Li 2019 (`cnh-639`) |
 | Bombing of Chongqing (its data section) | Began: 18 February 1938; Centre burned: 3–4 May 1939; Tunnel disaster: 5 June 1941; Ended: 23 August 1943 | the card’s sources (`cnh-640`) |
@@ -1030,13 +1030,13 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | the Wang Jingwei regime inaugurated / recognised by Japan / dissolved | 30 March 1940 / 30 November 1940 / 16 August 1945 | Yang; Tokyo tribunal; Jing (`cnh-643`) |
 | Hundred Regiments Offensive (its data section) | Fought: 20 August – 5 December 1940; Claimed toll: 20,645 Japanese casualties, by the Eighth Route Army’s count | the card’s sources (`cnh-644`) |
 | the Hundred Regiments Offensive | 20 August – 5 December 1940 (Japanese record: to 3 December) | Van Slyke; Li Jun; Japanese Monograph 70 (`cnh-644`) |
-| Jin-Cha-Ji Border Region (its data section) | Fuping reached: 18 November 1937; Government: 10 January 1938; Assembly met: 1943 | the card’s sources (`cnh-645`) |
+| Jin-Cha-Ji Border Region (its data section) | Moved to Fuping: 18 November 1937; Government: 10 January 1938; Assembly met: 1943 | the card’s sources (`cnh-645`) |
 | the Jin-Cha-Ji base begun / Fuping reached / its first government / its assembly | October 1937 / 18 November 1937 / 10 January 1938 / 1943 | Mao’s editors; 12371.cn; Opper (`cnh-645`) |
 | New Fourth Army incident (its data section) | Attacked: 6 January 1941; Army abolished: 17 January 1941; Army rebuilt: 20 January 1941; Forces: 9,000 Communists, 80,000 Nationalists, by the Communist account | the card’s sources (`cnh-646`) |
 | Attack | 6 January 1941 | China Daily; FRUS 1941 v5 d513 (`cnh-646`) |
 | Army abolished | 17 January 1941 | Mao, statement of 22 January (`cnh-646`) |
 | Army rebuilt | 20 January 1941 | Mao, order of 20 January (`cnh-646`) |
-| Burma Road (its data section) | Built: December 1937 – 1938; Closed: 18 July – 18 October 1940; Cut: 29 April 1942; First convoy: 4 February 1945 | the card’s sources (`cnh-647`) |
+| Burma Road (its data section) | Built: December 1937 – 1938; Closed: 18 July – 18 October 1940; Cut: 29 April 1942; Road reopened: 4 February 1945 | the card’s sources (`cnh-647`) |
 | Burma Road closed | 18 July – 18 October 1940 | Khin; Hansard 18 July 1940 (`cnh-647`) |
 | Burma Road cut | 29 April 1942 | Romanus and Sunderland 1953, 134 (`cnh-647`) |
 | Joseph Stilwell (its data section) | Birth: 19 March 1883; Commanded CBI: 1942 – 1944; Recalled: 18 October 1944 (age 61); Death: 12 October 1946 (age 63) | the card’s sources (`cnh-648`) |
@@ -1047,13 +1047,13 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Unit 731 established | 1936; experiments from 1933; Pingfang from 1939 | Tsuneishi 2005 (`cnh-650`) |
 | Chinese famine of 1942–1943 (its data section) | Famine: Autumn 1942 – spring 1943; Press report: 1 February 1943; Relief by rail: April 1943; Deaths: Under 1 million to 5 million, estimates differ | the card’s sources (`cnh-651`) |
 | Chinese famine of 1942–1943 | worst autumn 1942 – spring 1943 (wheat ready late May 1943); report 1 February 1943; suspension after the 2 February editorial; relief by rail reported 10 April 1943 | Baker; FRUS 1943 China docs 162, 178 (`cnh-651`) |
-| refugee crisis (its data section) | Flight begins: 13 August 1937; Relief body: 27 April 1938; Postwar report: End of 1946; Uprooted: 20 million to nearly 100 million, estimates differ | the card’s sources (`cnh-652`) |
+| refugee crisis (its data section) | Mass flight: 13 August 1937; Relief body: 27 April 1938; Postwar report: End of 1946; Uprooted: 20 million to nearly 100 million, estimates differ | the card’s sources (`cnh-652`) |
 | Refugee crisis | flight from 13 August 1937; National Relief Commission 27 April 1938; report of 82,210,158 at end of 1946 | Polit; China Handbook 1937–1945; Fu 2024 (`cnh-652`) |
 | Nanjing surrender ceremony (its data section) | Terms handed: 21 – 23 August 1945; Signed: 9 September 1945, 9 a.m.; Troops covered: More than 1.28 million | the card’s sources (`cnh-653`) |
 | Nanjing surrender ceremony | 9 September 1945, 9 a.m.; Zhijiang talks 21–23 August 1945; Taiwan 25 October 1945 | China Handbook; Beijing Review; Fujii; ROC foreign ministry (`cnh-653`) |
-| Four Policemen (its data section) | Proposed: 29 May 1942; Set out: 29 November 1943; Chinese talks: 29 September – 7 October 1944; Charter in force: 24 October 1945 | the card’s sources (`cnh-654`) |
+| Four Policemen (its data section) | Proposed: 29 May 1942; Set out: 29 November 1943; Chinese talks: 29 September – 7 October 1944; UN established: 24 October 1945 | the card’s sources (`cnh-654`) |
 | Four Policemen | 29 May 1942; 29 November 1943; Chinese phase 29 September – 7 October 1944; Charter in force 24 October 1945 | FRUS; UN (`cnh-654`) |
-| Nanjing Massacre Memorial Hall (its data section) | Opened: 15 August 1985; Rebuilt: 13 December 2007; First state rite: 13 December 2014 | the card’s sources (`cnh-655`) |
+| Nanjing Massacre Memorial Hall (its data section) | Opened: 15 August 1985; Expanded: 13 December 2007; First state rite: 13 December 2014 | the card’s sources (`cnh-655`) |
 | Nanjing Massacre Memorial Hall | opened 15 August 1985; second phase 15 August 1995; third 13 December 2007; memorial day decided 27 February 2014; first state rite 13 December 2014; victory hall 7 December 2015 | the hall’s history; Chinese embassy; Matson (`cnh-655`) |
 | People's Republic of China (its data section) | Proclaimed: 1 October 1949; Constitution: 4 December 1982, the fourth; Last amended: 11 March 2018; Population: About 1.405 billion on the mainland, end of 2025 | the card’s sources (`cnh-656`) |
 | First constitution of the PRC | 20 September 1954 | Steiner, APSR 1955 (cnh-656 source 6) (`cnh-656`) |
@@ -1138,7 +1138,7 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | floating population (its data section) | Towns opened: 1984; Custody ended: 1 August 2003; 2020 census: 375.8 million people | the card’s sources (`cnh-687`) |
 | Floating population | 1984 town registration; 1985 temporary residence; census 1 November 2020: 375.8 million | Chan; NBS (`cnh-687`) |
 | Custody and repatriation | Sun Zhigang died 20 March 2003; rules adopted 18 June; in force 1 August 2003 | Amnesty; CECC (`cnh-687`) |
-| hukou (its data section) | Urban rules: 1951; National rules: 9 January 1958; Types abolished: 24 July 2014 | the card’s sources (`cnh-688`) |
+| hukou (its data section) | Urban rules: 16 July 1951; National rules: 9 January 1958; Types abolished: 24 July 2014 | the card’s sources (`cnh-688`) |
 | Hukou | cities 1951; countryside 1955; national regulation 9 January 1958; opinion dated 24 July 2014, published 30 July 2014 | Chan; Chan and Zhang; State Council (`cnh-688`) |
 | handover of Hong Kong (its data section) | Agreement signed: 19 December 1984; Basic Law: 4 April 1990; Handover: 1 July 1997; Promise: Way of life unchanged for 50 years | the card’s sources (`cnh-689`) |
 | Joint Declaration | signed 19 December 1984; in force 27 May 1985; registered at the UN 12 June 1985 | CMAB (`cnh-689`) |
@@ -1157,7 +1157,7 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | February 28 incident (its data section) | Spark: 27 February 1947; Revolt spread: 28 February 1947; Troops landed: 8 March 1947; Death toll: 18,000 – 28,000 by one official estimate; disputed | the card’s sources (`cnh-693`) |
 | February 28 incident | spark 27 February, landing 8 March, purge ended 16 May 1947 | Memorial Foundation of 228 (`cnh-693`) |
 | Lee Teng-hui’s apology | 1995 | Shih 2014 (President Lai’s 2026 speech puts a first apology in 1996) (`cnh-693`) |
-| White Terror (its data section) | Period: 1949 – 1987, or to 1992 by another count; Rebellion law: in force 21 June 1949; Compensation: rules of 17 June 1998; Victims: About 20,000 to 140,000, by differing counts | the card’s sources (`cnh-694`) |
+| White Terror (its data section) | Period: 1949 – 1987, or to 1992 by another count; Rebellion law: in force 21 June 1949; Compensation: rules of 17 June 1998; Victims: About 20,000 to 200,000, by differing counts | the card’s sources (`cnh-694`) |
 | White Terror | 1949–1987; to 1992 by the National Human Rights Museum; 1948–1991 on the government’s portal | Li; NHRM; taiwan.gov.tw (`cnh-694`) |
 | Statutes for the Punishment of Rebellion | passed 24 May, in force 21 June 1949, ended 22 May 1991 | NHRM (`cnh-694`) |
 | Martial law in Taiwan (its data section) | Declared: 19 May 1949; Lifted: 15 July 1987; Outlying islands: until 6 November 1992 | the card’s sources (`cnh-695`) |
@@ -1166,7 +1166,7 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Taiwan Miracle (its data section) | Land reform: 1949 – 1953; US aid: 1951 – 1965; Growth: 8.8% a year, 1953 – 1986 | the card’s sources (`cnh-696`) |
 | Taiwan aid | obligations ended 30 June 1965 | Jacoby evaluation (`cnh-696`) |
 | Kaohsiung Export Processing Zone | opened 3 December 1966 | UNIDO paper (`cnh-696`) |
-| Wild Lily student movement (its data section) | Sit-in: 16 – 22 March 1990; Conference: 28 June – 4 July 1990; Old Assembly: Its members retired by 31 December 1991; Direct vote: March 1996 | the card’s sources (`cnh-697`) |
+| Wild Lily student movement (its data section) | Sit-in: 16 – 22 March 1990; Conference: 28 June – 4 July 1990; Old Assembly: Its members retired by 31 December 1991; Direct vote: 23 March 1996 | the card’s sources (`cnh-697`) |
 | J.Y. Interpretation No. 261 | 21 June 1990 | Kuo and Chen (`cnh-697`) |
 | National Affairs Conference | 28 June – 4 July 1990 | Taiwan Communiqué 45 (`cnh-697`) |
 | Cross-Strait relations (its data section) | Divided: December 1949; Koo–Wang talks: 27 – 29 April 1993; Thaw: 2008 – 2016 | the card’s sources (`cnh-698`) |
