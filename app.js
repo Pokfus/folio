@@ -45521,13 +45521,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ["seen-new", "First studied this session", first],
         ["unseen", "Not yet studied", total - studied],
       ].filter(([, , count]) => count);
-      const key = isDeck ? "" : '<div class="sc-key" aria-hidden="true">' + parts.map(([kind, label]) =>
-        '<span class="sc-' + kind + '">' + label + '</span>').join("") + '</div>';
-      const segments = parts.map(([kind, label, count]) => {
+      // A single card can be narrower than a pixel. The key opens the same
+      // count without widening any segment of the bar.
+      const button = ([kind, label, count], inKey) => {
         const text = label + " · " + count.toLocaleString("en-GB") + (count === 1 ? " card" : " cards");
-        return '<button type="button" class="sc-seg sc-' + kind + '" style="flex-grow:' + count +
-          '" data-info="progress" aria-expanded="false" aria-label="' + esc(text) + '"></button>';
-      }).join("");
+        const attrs = inKey ? 'class="sc-' + kind + '"' : 'class="sc-seg sc-' + kind + '" style="flex-grow:' + count + '"';
+        return '<button type="button" ' + attrs + ' data-info="progress" aria-expanded="false" aria-label="' +
+          esc(text) + '">' + (inKey ? label : "") + '</button>';
+      };
+      const segments = parts.map((part) => button(part, false)).join("");
+      const key = isDeck ? "" : '<div class="sc-key">' + parts.map((part) => button(part, true)).join("") + '</div>';
       return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
         '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
           (gain ? ' <b class="sc-prog-gain">' + esc(gain) + "</b>" : "") + "</span></div>" +
