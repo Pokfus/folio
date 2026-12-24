@@ -24893,7 +24893,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Reaganomics": "1981–1989",
 "Rust_Belt": "1982",
 "War_on_drugs": "1971–present",
-"War_on_terror": "from 2001"
+"War_on_terror": "from 2001",
+"Political_polarization_in_the_United_States": "late 1970s–present",
+"American_exceptionalism": "1630–present"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -48022,10 +48024,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Great_Recession": ["event","history","economics","finance","united states"],
 "Presidency_of_Barack_Obama": ["era","history","politics","presidency","united states"],
 "Affordable_Care_Act": ["text","history","law","politics","medicine","united states"],
-"Political_polarization_in_the_United_States": ["concept","history","politics","congress","united states"],
+"Political_polarization_in_the_United_States": ["politics","history","concept","congress","united states"],
 "Immigration_Reform_and_Control_Act_of_1986": ["text","history","law","immigration","united states"],
 "The_1619_Project": ["text","history","historiography","slavery","united states"],
-"American_exceptionalism": ["concept","history","politics","ideology","united states"],
+"American_exceptionalism": ["politics","history","concept","ideology","united states"],
 "Iran–Contra_affair": ["event","politics","history","united states","cold war"],
 "Rust_Belt": ["place","economics","history","united states","industry"],
 "HIV/AIDS_in_the_United_States": ["event","medicine","history","united states"],
