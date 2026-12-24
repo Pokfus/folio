@@ -24698,7 +24698,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lex_Cornelia_de_sicariis_et_veneficis": "81 BCE",
 "Papinian": "died 211 or 212 CE",
 "Digest_(Roman_law)": "530 – 533 CE",
-"Code_of_Justinian": "529 CE; revised 534 CE"
+"Code_of_Justinian": "529 CE; revised 534 CE",
+"Londinium": "c. 50 – 450 CE",
+"Gallia_Narbonensis": "121 BCE – 5th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
