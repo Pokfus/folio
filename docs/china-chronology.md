@@ -1106,13 +1106,13 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Toll in the indictment | 729,511 persecuted, 34,800 dead | Beijing Review 1980 no. 48, p. 19 (`cnh-675`) |
 | Shanghai Communiqué (its data section) | Visit: 21 – 28 February 1972; Issued: 27 February 1972; Relations begin: 1 January 1979 | the card’s sources (`cnh-676`) |
 | Shanghai Communiqué | 27 February 1972 (published in China 28 February); visit 21–28 February 1972; relations 1 January 1979 | FRUS document 203; Chinese embassy; CRS (`cnh-676`) |
-| Hua Guofeng (its data section) | Birth: 16 February 1921; Premier: April 1976 (age 55); Party chairman: 7 October 1976 – 28 June 1981; Death: 20 August 2008 (age 87) | the card’s sources (`cnh-677`) |
+| Hua Guofeng (its data section) | Birth: 16 February 1921; Premier: 7 April 1976 – September 1980 (age 55); Party chairman: 7 October 1976 – 29 June 1981 (age 55); Death: 20 August 2008 (age 87) | the card’s sources (`cnh-677`) |
 | Hua Guofeng | premier 7 April 1976 – September 1980; party chairman 7 October 1976 – 29 June 1981 | CIA 1977; Xinhua 2008; Beijing Review 27, 1981 (`cnh-677`) |
-| Deng Xiaoping (its data section) | Birth: 22 August 1904; In France: 1920 – 1926; Third plenum: December 1978 (age 74); Death: 19 February 1997 (age 92) | the card’s sources (`cnh-678`) |
+| Deng Xiaoping (its data section) | Birth: 22 August 1904; Reform begins: December 1978 (age 74); Military chair: June 1981 – November 1989 (age 76); Death: 19 February 1997 (age 92) | the card’s sources (`cnh-678`) |
 | Deng Xiaoping | 22 August 1904 – 19 February 1997; general secretary September 1956; military commission chairman June 1981 – November 1989 | People’s Daily life (`cnh-678`) |
-| Boluan Fanzheng (its data section) | Began: October 1976; Debate opened: 11 May 1978; Third plenum: December 1978; Resolution: 27 June 1981 | the card’s sources (`cnh-679`) |
+| Boluan Fanzheng (its data section) | Period: October 1976 – 27 June 1981; Truth article: 11 May 1978; Third plenum: 18 – 22 December 1978; Cleared: About 3 million officials, by the party’s count | the card’s sources (`cnh-679`) |
 | Boluan Fanzheng | October 1976 – 27 June 1981; truth article 11 May 1978; plenum 18 – 22 December 1978 | Teiwes and Sun; ANU Press 2018; the resolution (`cnh-679`) |
-| Chinese economic reform (its data section) | Third plenum: December 1978; Urban reform: October 1984; Market economy: November 1993 | the card’s sources (`cnh-680`) |
+| Chinese economic reform (its data section) | Third plenum: 18 – 22 December 1978; Wider reform: 20 October 1984; Market economy: 14 November 1993; Growth: Over 9% a year on average (World Bank) | the card’s sources (`cnh-680`) |
 | Reform and opening up | begins 18 – 22 December 1978; decision of 20 October 1984; plenum of 11 – 14 November 1993; no end date set in the sources read | ANU Press 2018; Deng 1984; communiqué 1993 (`cnh-680`) |
 | the Xiaogang pact / endorsed / terms lengthened / extended | December 1978 / 1982 / 1984 / 1993 | Deakin and Meng (`cnh-681`) |
 | the zones decided / the first four / Hainan | July 1979 / August – October 1980 / 1988 | Zeng (`cnh-682`) |
