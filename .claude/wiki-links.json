@@ -84519,11 +84519,12 @@
    "from": "Hieroglyphica"
   },
   "eg-661": {
-   "answer": "interpretatio graeca",
-   "title": "Interpretatio graeca",
-   "url": "https://en.wikipedia.org/wiki/Interpretatio_graeca",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian religion",
+   "title": "Ancient Egyptian religion",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_religion",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-662": {
    "answer": "ancient Egyptian deities",

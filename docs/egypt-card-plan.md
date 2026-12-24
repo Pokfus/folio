@@ -1398,7 +1398,7 @@ safe.
 
 ### Gods and religion — `eg-religion`
 
-    eg-661  Interpretatio graeca
+    eg-661  Ancient Egyptian religion
     eg-662  Ancient Egyptian deities
     eg-663  Ra
     eg-664  Amun
