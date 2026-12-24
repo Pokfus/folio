@@ -471,8 +471,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the gladius: adopted (span of modern estimates) / the oldest finds | c. 216 – 200 BCE / c. 175 BCE | `rm-657` |
 | the pilum: adopted (one reconstruction) / the oldest finds / Marius's pin | c. 390 – 360 BCE / c. 225 – 200 BCE / 101 BCE | `rm-658` |
 | the marching camp: said by Frontinus to copy Pyrrhus’s camp | taken 275 BCE | `rm-666` |
-| circumvallation first attested (Agrigentum) | 262 BCE | `rm-671` |
-| triplex acies: Caesar's phrase | 58 BCE | `rm-673` |
+| circumvallation: Agrigentum / Numantia / Alesia / Jerusalem / Masada | 262 BCE / 133 BCE / 52 BCE / 70 CE / 73 or 74 CE | `rm-671` |
+| triplex acies: Caesar against the Helvetii / Pharsalus, a fourth line / Arrian’s phalanx | 58 BCE / 48 BCE / 135 CE (Parker: 136) | `rm-673` |
 | Caesar's Rhine bridges: the first / the second | 55 BCE / 53 BCE | `rm-675` |
 | decimation: Livy's first case (tradition) / Crassus revives it | 471 BCE / 72 – 71 BCE | `rm-677` |
 | ovations: Marcellus / Antony and Octavian / Octavian after Naulochus | 211 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
@@ -764,7 +764,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the lorica segmentata: the oldest fittings (Dangstetten) / the oldest near-complete suit (Kalkriese) / the Corbridge hoard | c. 15 – 9 BCE / 9 CE / c. 122 – 138 CE | `rm-660` |
 | the standards returned by Parthia / the temple of Mars Ultor dedicated | 20 BCE / 2 BCE | `rm-663` |
 | legionary fortresses: Vetera besieged / the ban on two legions in one camp / rebuilt in stone in Britain | 69 CE (surrendered early in 70 CE) / after the revolt of 89 CE / 99 – 108 CE | `rm-667` |
-| Roman military engineering: Corbulo's canal | 47 CE | `rm-674` |
+| Roman military engineering: Corbulo’s canal / Hadrian’s Wall begun / the Carthage–Theveste road paved | 47 CE / c. 122 CE / c. 123 CE (milestones, trib. pot. VII) | `rm-674` |
 | the corona civica over Augustus's door | 27 BCE | `rm-679` |
 | the ovation of Aulus Plautius | 47 CE | `rm-680` |
 | Augusta Emerita founded | 25 BCE (the year Dio tells it under) | `rm-682` |
@@ -949,6 +949,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
 | the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| the testudo: Heracleum / Antony’s retreat / Cremona / Issus | 169 BCE / 36 BCE / 69 CE / 194 CE | `rm-672` |
 | the Bridgeness slab showing the Second Legion’s vexillum | c. 142 – 143 CE (RIB) | `rm-665` |
 | the aquila: three lost with Varus / the first recovered / the last recovered | 9 CE / 15 CE / 41 CE | `rm-664` |
 | the aquila the legions’ sole standard (Pliny gives Marius’s second consulship; the year is Smith’s and Grout’s) | 104 BCE | `rm-664` |
@@ -1658,8 +1659,10 @@ rm-663: 20
 rm-664: 104; 9; 15; 41
 rm-666: 275
 rm-667: 89; 99
-rm-671: 262; 133
-rm-673: 58
+rm-671: 262; 133; 52; 73
+rm-672: 169; 36; 69
+rm-673: 58; 48
+rm-674: 47; 122; 123
 rm-675: 55; 53
 rm-677: 471; 71
 rm-682: 25; 1993
