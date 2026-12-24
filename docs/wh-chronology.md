@@ -853,7 +853,7 @@ Filled batch by batch, from the source each row names.
 | Lei Áurea: Free Womb Law / signed | 28 September 1871 / 13 May 1888 CE | Jarvis to Bayard, FRUS 1888; Fischer and Grinberg (`wh-862`) |
 | Qajar Iran: Zand ruler beaten / founder crowned / constitution signed / dynasty abolished | 1794 / 1796 / 30 December 1906 / 31 October 1925 CE | Bakhash; Sykes; FRUS 1925 (`wh-863`) |
 | Chulalongkorn: born / king / crowned in his own right / Laos ceded / died | 20 September 1853 / 1 October 1868 / 16 November 1873 / 3 October 1893 / 23 October 1910 CE (24 October in Wood) | *Encyclopedia of World Biography*; Nguyen and Bui; FRUS 1893 (`wh-864`) |
-| Young Turk Revolution: Niyazi’s revolt / ultimatum / constitution restored / parliament / mutiny / sultan deposed / coup | 4 July / 23 July / 24 July / 17 December 1908 / 13 April / 27 April 1909 / 23 January 1913 CE | Buxton; Akşin; Ahmetoğlu; FRUS 1908–1909 (`wh-865`) |
+| Young Turk Revolution: Niyazi’s revolt / ultimatum / constitution restored / parliament / mutiny / sultan deposed / coup | 3 July (4 July in consular reports) / 23 July / 24 July / 17 December 1908 / 13 April / 27 April 1909 / 23 January 1913 CE | Shidara; Psilos; Buxton; Akşin; Ahmetoğlu; FRUS 1908–1909 (`wh-865`) |
 | Zionism: <i>Der Judenstaat</i> / First Zionist Congress / Israel declared | 14 February 1896 / 29 – 31 August 1897 / 14 May 1948 CE | Herzl; Deutsch; the Declaration (`wh-866`) |
 | Gold standard: Britain resumes / Germany adopts / Britain leaves / United States leaves | 1821 / 1871 – 1873 / 21 September 1931 / 20 April 1933 CE | Hetzel; Keynes; Morrison; Richardson et al. (`wh-867`) |
 | Transatlantic telegraph cable: first completed / royal message / lasting link | 5 August 1858 / 16 August 1858 / 27 July 1866 CE | Bright; World Heritage Ireland; Fessenden (`wh-868`) |
@@ -1836,7 +1836,7 @@ wh-861: 20; 1910; 5; 1917; 30; 1920; 1.9; 3.5
 wh-862: 28; 1871; 13; 1888; 600,000
 wh-863: 1794; 1796; 1813; 1828; 30; 1906; 31; 1925
 wh-864: 20; 1853; 1; 1868; 1874; 1905; 3; 1893; 23; 1910
-wh-865: 24; 1908; 17; 27; 1909; 281
+wh-865: 3; 24; 1908; 17; 27; 1909
 wh-866: 1882; 14; 1896; 29; 31; 1897; 1948; 726,000
 wh-867: 1717; 1821; 1871; 1873; 21; 1931; 20 April 1933
 wh-868: 5; 1858; 16; 27; 1866
