@@ -977,6 +977,7 @@
     "gr-906": ["Kore", "Abductive_reasoning"], "gr-907": ["Truth"], "gr-908": ["Fat"], "gr-913": ["Earth"],
     "gr-914": ["Earth", "Spoke"], "gr-915": ["Memory", "Sound", "Truth"], "gr-917": ["Earth", "Human_eye"], "gr-918": ["Earth"],
     "gr-919": ["Ear"], "gr-920": ["Spoke", "Battle_of_Heraclea"],
+    "gr-922": ["Megara"], "gr-928": ["Council", "Fugitive_slaves_in_the_United_States"], "gr-930": ["Pain"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

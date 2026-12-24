@@ -872,7 +872,7 @@ the alias are the same string.
     gr-598  Ajax   (glossary key `Ajax_(play)`, so it cannot claim the hero's name, carded at gr-950)
     gr-599  Philoctetes
     gr-600  Euripides
-    gr-601  Medea   (the PLAY; glossary key `Medea_(play)`, leaving the bare name for gr-935)
+    gr-601  Medea (play)   (glossary key `Medea_(play)`; the bare name is gr-935, the heroine)
     gr-602  Bacchae
     gr-603  Trojan Women
     gr-604  Hippolytus
