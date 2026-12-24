@@ -21953,7 +21953,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Joseph_McCarthy": "1908–1957",
 "House_Un-American_Activities_Committee": "1938–1975",
 "Hollywood_blacklist": "1947–1960",
-"Julius_and_Ethel_Rosenberg": "executed 1953",
+"Julius_and_Ethel_Rosenberg": "1915–1953",
 "Presidency_of_Dwight_D._Eisenhower": "1953–1961",
 "1953_Iranian_coup_d'état": "19 August 1953",
 "Sputnik_crisis": "1957–1958",
@@ -24762,7 +24762,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "G.I._Bill": "22 June 1944",
 "Sun_Belt": "Named 1969",
 "Containment": "1947–1989",
-"Leapfrogging_(strategy)": "1943–1945"
+"Leapfrogging_(strategy)": "1943–1945",
+"Massive_retaliation": "1953–1961"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31953,8 +31954,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Loss_of_China": ["Who lost China?"],
 "Joseph_McCarthy": ["Joe McCarthy","Senator McCarthy"],
 "House_Un-American_Activities_Committee": ["HUAC","House Committee on Un-American Activities","Dies Committee"],
-"Presidency_of_Dwight_D._Eisenhower": ["Eisenhower administration"],
-"Covert_operation": ["Covert action","covert action","covert operations"],
+"Presidency_of_Dwight_D._Eisenhower": ["Eisenhower administration","Eisenhower presidency"],
+"Covert_operation": ["covert action","covert operations"],
 "1953_Iranian_coup_d'état": ["Operation Ajax","TPAJAX","1953 coup in Iran"],
 "Military–industrial_complex": ["military-industrial complex","Military-industrial complex"],
 "Post–World_War_II_economic_expansion": ["postwar boom","post-war boom","postwar economic boom","Post–World War II economic expansion"],
@@ -36252,7 +36253,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Containment": ["containment"],
 "Marshall_Plan": ["European Recovery Program"],
 "Long_Telegram": ["Long Telegram"],
-"Truman_Doctrine": ["Truman Doctrine"]
+"Truman_Doctrine": ["Truman Doctrine"],
+"Hollywood_blacklist": ["blacklist","Hollywood Ten","Waldorf Statement"],
+"Julius_and_Ethel_Rosenberg": ["Rosenbergs","Ethel Rosenberg","Julius Rosenberg"],
+"Massive_retaliation": ["massive retaliation"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47696,11 +47700,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "McCarthyism": ["era","history","politics","civil liberties","united states"],
 "Joseph_McCarthy": ["person","history","politics","united states"],
 "House_Un-American_Activities_Committee": ["institution","history","politics","civil liberties","united states"],
-"Hollywood_blacklist": ["event","history","politics","film","united states"],
-"Julius_and_Ethel_Rosenberg": ["person","history","espionage","united states"],
-"Presidency_of_Dwight_D._Eisenhower": ["era","history","politics","united states"],
-"Massive_retaliation": ["concept","history","warfare","cold war"],
-"Covert_operation": ["practice","politics","espionage","intelligence"],
+"Hollywood_blacklist": ["history","politics","film","cold war","united states"],
+"Julius_and_Ethel_Rosenberg": ["person","history","espionage","cold war","united states"],
+"Presidency_of_Dwight_D._Eisenhower": ["history","politics","cold war","united states","presidency"],
+"Massive_retaliation": ["history","politics","warfare","cold war","united states"],
+"Covert_operation": ["history","politics","espionage","cold war"],
 "1953_Iranian_coup_d'état": ["event","history","politics","iran"],
 "Sputnik_crisis": ["event","history","science","cold war","united states"],
 "Military–industrial_complex": ["concept","politics","economics","warfare"],
