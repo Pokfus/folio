@@ -674,10 +674,11 @@ Filled batch by batch, from the source each row names.
 | Mehmed II: lived / reigns / took the city | 30 March 1432 – 3 May 1481 / 1444 – 1446 and 1451 – 1481 / 29 May 1453 CE | İnalcık (`wh-688`) |
 | Janissaries: founded / abolished | c. 1350 – 1400 / 17 June 1826 CE (18 June for the shelling) | Veinstein; Gül (`wh-689`) |
 | Suleiman: lived / reigned | 1494 – 1566 / 1520 – 1566 CE (1496 in another source) | Emecen (`wh-690`) |
-| Siege of Vienna (1529): besieged / also dated | 27 September – 14 October / 27 September – 15 October 1529 CE (Berman: decision to retreat 16 October) | Wien Geschichte Wiki; Royal Collection (`wh-691`) |
-| Battle of Lepanto: League formed (signed 20 May) / fought / Venice's peace | 25 May 1571 / 7 October 1571 / 18 March 1573 CE | Ágoston; Korpás; Tucker; Whelan and Baxter (`wh-692`; `wh-693` is `undatable`) |
-| Battle of Vienna (1683): siege / relief battle | 14 July – 12 September / 12 September 1683 CE (a print: 13 July) | Royal Collection Trust (`wh-694`) |
-| Safavid Empire: shah at Tabriz / Chaldiran / Isfahan taken / line ended | 1501 / 23 August 1514 / 1722 / 1736 CE | Roemer; Quinn (`wh-695`) |
+| Siege of Vienna (1529): besieged / also dated / second campaign turned back at Kőszeg | 27 September – 14 October / 27 September – 15 October 1529 / 1532 CE | Ágoston; Opll and Scheutz; Schimmer; Tracy (`wh-691`) |
+| Battle of Lepanto: Famagusta fell / League formed (signed 20 May) / fought / Venice’s peace | 1 August 1571 / 25 May 1571 / 7 October 1571 / 18 March 1573 CE | Ágoston; Korpás; Tucker (`wh-692`; `wh-693` is `undatable`) |
+| Millet system: Gennadius made patriarch / first chief rabbi / Armenian constitution / Jewish regulations | 6 January 1454 / 1835 / 1863 / 1865 CE; the system itself is `undatable` | Philippides; Arslantaş; Derderian (`wh-693`) |
+| Battle of Vienna (1683): siege / relief battle / Holy League / Karlowitz | 14 July – 12 September / 12 September 1683 / 5 March 1684 / 1699 CE | Scheutz; Ágoston; Gruber (`wh-694`) |
+| Safavid Empire: shah at Tabriz / Chaldiran / Isfahan taken / line ended | 1501 / 23 August 1514 / October 1722 / 1736 CE | Roemer; Azad; Matthee; OpenStax (`wh-695`) |
 | Abbas the Great: lived / reigned (1587 in other sources) / Armenians moved / Hormuz taken | 1571 – 1629 / 1588 – 1629 / 1604 – 1605 / 1622 CE | Matthee; Library of Congress study (`wh-696`; `wh-697` and `wh-698` are `undatable`) |
 | Mughal Empire: founded / dynasty ended | 1526 / 1858 CE | Smith; Richards (`wh-699`) |
 | Babur: born / King of Ferghana / Panipat (20 April in Beveridge) / died | 14 February 1483 / June 1494 / 21 April 1526 / 26 December 1530 CE | Lane-Poole; Beveridge; the *Baburnama* (`wh-700`) |
@@ -1606,10 +1607,10 @@ wh-687: 1299; 1453; 1517; 1922
 wh-688: 1432; 1444; 1446; 1451; 1453; 1481
 wh-689: 1350; 1400; 1826; 13,000
 wh-690: 1494; 1520; 1522; 1526; 1566
-wh-691: 1529; 80,000; 150,000; 17,000; 25,000
-wh-692: 1571; 62,100; 57,700
-wh-693: 1454; 1662; 1839; 1865
-wh-694: 1683; 200,000; 70,000; 85,000
+wh-691: 1529
+wh-692: 1571; 12,000
+wh-693: 1835; 1863; 1865
+wh-694: 1683; 1684
 wh-695: 1501; 1514; 1722; 1736
 wh-696: 1571; 1588; 1587; 1604; 1622; 1629
 wh-697: 1598; 1600; 1722; 510; 158
