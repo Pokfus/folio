@@ -596,13 +596,15 @@ Filled batch by batch, from the source each row names.
 | Aztec Empire: imperial years (formation 1428 in prose) | c. 1430 – 1521 CE | Nielsen; De Rojas; Morehart et al. (`wh-605`) |
 | Tenochtitlan: founded (tradition) | c. 1325 CE | De Rojas (`wh-606`; `wh-607`, `wh-608`, `wh-609` are `undatable`) |
 | Wari: Middle Horizon | c. 600 – 1000 CE | Conlee et al. 2021 (`wh-610`) |
-| Tiwanaku: modelled start / peak influence / residents left | c. 180 / c. 500 – 1000 / c. 1010 CE | Marsh et al. 2023; Popovic et al. 2021 (`wh-611`) |
-| Inca Empire: traditional span / Cajamarca / Vilcabamba | 1438 – 1533 / 1532 / 1572 CE | Rowe 1945 via Ziółkowski et al.; Covey (`wh-612`; `wh-613`, `wh-615`, `wh-616` are `undatable`) |
-| Machu Picchu: occupied | c. 1420 – 1532 CE | Burger et al. 2021 (`wh-614`) |
-| Mississippian culture: flourished (one climate study's) | c. 1000 – 1450 CE (`us-017` has 1000 – 1600) | Bird et al.; Pompeani et al. (`wh-617`) |
-| Cahokia: emerged / abandoned | c. 1050 / c. 1350 – 1400 CE | Kessler et al.; Pompeani et al. (`wh-618`) |
-| Ancestral Puebloans: Four Corners / Mesa Verde empty | 500 – 1300 / by c. 1280 CE | National Park Service; Kemp (`wh-619`) |
-| Chaco Canyon: great houses / regional centre / crypt burials | c. 850 – 1150 / by 1050 / 800 – 1130 CE | National Park Service; Pinotti; Kennett et al. 2017 (`wh-620`) |
+| Tiwanaku: modelled start / peak influence / residents left | c. 180 / c. 500 – 1000 / c. 1010 CE | Marsh et al. 2023; Popović et al. 2021 (`wh-611`) |
+| Inca Empire: traditional span / Cajamarca / Túpac Amaru executed (radiocarbon now points to expansion from c. 1400: Upper Loa, Chile, 1401 – 1437) | 1438 – 1533 / 16 November 1532 / 24 September 1572 CE | Rowe 1945 via Ziółkowski et al. and Murphy et al. 2024; Covey; Kolata (`wh-612`; `wh-613`, `wh-615`, `wh-616` are `undatable`) |
+| Cusco: Spaniards arrive / Manco Inca’s siege (the card stays `undatable`) | 1533 / 1536 CE | Covey et al. 2025; Kolata (`wh-613`) |
+| Machu Picchu: in use / Bingham guided there | c. 1420 – 1532 (reanalysis: start 1400 – 1435, end 1470 – 1520) / 24 July 1911 CE | Burger et al. 2021; Salazar et al. 2023; Bingham (`wh-614`) |
+| Quipu: Wari examples / Caral strings (claim only) / last ritual use at San Pedro de Casta | c. 600 – 1000 CE / c. 3000 BCE / until the 1950s | Urton 2014; Reuters 2005; Hyland et al. 2021 (`wh-615`) |
+| Mississippian culture: flourished / Cahokia grows / Midwestern towns emptied | c. 1000 – 1600 / from c. 1050 / c. 1350 – 1450 CE | Payne; Sullivan et al.; Pompeani et al. (`wh-617`) |
+| Cahokia: becomes a city / decline begins / abandoned | c. 1050 / before 1200 / c. 1350 – 1400 CE | Kessler et al.; Pompeani et al. (`wh-618`) |
+| Ancestral Puebloans: farming life / Chaco era / cliff dwellings / northern area left | from c. 300 BCE / c. 850 – 1150 / from c. 1180 / by c. 1280 – 1300 CE | Hurst and Till; Pinotti et al.; National Park Service; Kohler et al. (`wh-619`) |
+| Chaco Canyon: great houses built / regional centre / largely empty | c. 850 – 1150 / by c. 1050 / c. 1150 CE | Pinotti et al.; National Park Service; Lentz et al. (`wh-620`) |
 | Italian city-states: communes began | c. 1100 CE | Wickham (`wh-622`; `wh-621`, `wh-625` are `undatable`) |
 | Florence: florin / priors / republic ended (1530 is the siege) | from 1252 / from 1282 / 1532 CE | Einaudi; Machiavelli; Byatt (`wh-623`) |
 | House of Medici: rule / bank / Pazzi plot / dukes | 1434 – 1737 / from 1397 / 26 April 1478 / from 1532 CE | Historisches Lexikon der Schweiz; EBSCO; Byatt (`wh-624`) |
@@ -1514,15 +1516,16 @@ wh-606: 1325; 1375; 50,000; 1450
 wh-607: 1375; 365; 260
 wh-609: 1987; 2017; 1.5
 wh-610: 600; 1000; 40,000
-wh-611: 180; 720; 1010; 3,850
+wh-611: 180; 500; 1000; 1010; 3,850
 wh-612: 1438; 1532; 1572
+wh-613: 1533; 1536
 wh-614: 1420; 1532; 1911
-wh-615: 5,000; 600; 1000; 1,400
-wh-616: 1400; 1500; 30,000; 6,000
-wh-617: 1000; 1050; 1350; 1450
+wh-615: 600; 1000; 1,400
+wh-616: 1438; 1533; 30,000; 40,000
+wh-617: 1000; 1600; 1050; 1350; 1450
 wh-618: 1050; 1200; 1350; 1400; 10,000; 20,000
-wh-619: 500; 1280; 1300
-wh-620: 850; 1050; 1150; 150
+wh-619: 300; 850; 1150; 1180; 1280; 1300
+wh-620: 850; 1050; 1150; 650; 800
 wh-621: 1300; 1455; 1600
 wh-622: 1100; 1454; 1494
 wh-623: 1252; 1282; 1378; 1532
