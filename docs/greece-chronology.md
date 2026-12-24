@@ -1171,6 +1171,15 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
+| Argonautica: Written | 3rd century BCE, perhaps 238 BCE | Peter Hulse, “A Commentary on the Argonautica of Apollonius Rhodius, Book 4, 1–481” (PhD… (`gr-810`) |
+| Argonautica: Form | 4 books of hexameter verse | Manos Tsakiris, “From Troy to Colchis: The ‘Argonautic Cycle’ of Apollonius Rhodius,”… (`gr-810`) |
+| Apollonius of Rhodes: Lived under | Ptolemy III, king from 246 BCE | “Lives of the Hellenistic Poets,” with the list of scholars in Oxyrhynchus Papyri… (`gr-809`) |
+| Apollonius of Rhodes: Great work | Argonautica, an epic in 4 books | Apollonius Rhodius, The Argonautica, trans. with an introduction by R. C. Seaton, Loeb… (`gr-809`) |
+| Callimachus: Birth | c. 305 BCE, year disputed, Cyrene | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-807`) |
+| Callimachus: Death | c. 240 BCE, year uncertain | Iiro Laukola, “Macedonian Kings, Egyptian Pharaohs: The Ptolemaic Family in the… (`gr-807`) |
+| Callimachus: Great poem | Aetia, in 4 books | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-807`) |
+| Callimachus: Catalogue | Pinakes, in 120 books | Suda kappa 227, trans. Malcolm Heath, Suda On Line (`gr-807`) |
+| Zenodotus: Appointed | 284 BCE, by one estimate | Joanna Charytoniuk, “Demetriusz z Faleronu a organizacja Musejonu w Aleksandrii,” Studia… (`gr-806`) |
 | Aristarchus of Samothrace: Birth | c. 216 BCE, Samothrace, northern Aegean | Francesca Schironi, “Textual Scholarship in Alexandria – and Beyond,” in The Forerunners… (`gr-815`) |
 | Aristarchus of Samothrace: Head of Library | From c. 153 BCE | Kathleen McNamee, “Aristarchus and ‘Everyman’s’ Homer,” Greek, Roman, and Byzantine… (`gr-815`) |
 | Aristarchus of Samothrace: Homer’s text | c. 150 BCE, copies grow uniform | Francesca Schironi, “Textual Scholarship in Alexandria – and Beyond,” in The Forerunners… (`gr-815`) |
@@ -1211,8 +1220,9 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Demetrius of Phalerum: Governed Athens | 317 – 307 BCE | Michele Faraguna, “Demetrius of Phalerum and Late Fourth-Century Athenian Society:… (`gr-805`) |
 | Demetrius of Phalerum: Went to Egypt | after 297 BCE | Delfim F. Leão, “Plutarch on Demetrius of Phalerum: The Intellectual, the Legislator and… (`gr-805`) |
 | Demetrius of Phalerum: Statues | 360 in bronze, by one ancient account | Diogenes Laertius, Lives of Eminent Philosophers 5.75–79, trans. R. D. Hicks, Loeb… (`gr-805`) |
-| Aetia: Books 1 – 2 | c. 270 BCE | Callimachus, Aetia fr. 1 with the Scholia Florentina, trans. C. A. Trypanis and Frank… (`gr-808`) |
-| Aetia: Books 3 – 4 | from 245 BCE | Callimachus, Aetia fr. 1 with the Scholia Florentina, trans. C. A. Trypanis and Frank… (`gr-808`) |
+| Aetia: Books 1–2 | c. 270 BCE, by the usual dating | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
+| Aetia: Books 3–4 | from 245 BCE at the earliest | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
+| Aetia: Length | 4 books, about 4,000 to 6,000 lines | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
 | Archimedes: Died | 212 BCE | Thomas L. Heath, The Works of Archimedes (Cambridge: Cambridge University Press, 1897),… (`gr-819`) |
 | Archimedes: Palimpsest found | 1906 | Exploratorium, “Ancient Writings Revealed! About,” accessed 23 October 2026, (`gr-819`) |
 | siege of Syracuse (213–212 BCE): Date | 213 – 212 BCE | Polybius, The Histories 7.2–8, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-821`) |
@@ -2313,7 +2323,11 @@ gr-802: 304; 48; 273; 391
 gr-803: 304; 145
 gr-804: 300; 280; 1375; 1420
 gr-805: 317; 307; 297
+gr-806: 284
+gr-807: 305; 240
 gr-808: 270; 245
+gr-809: 246
+gr-810: 238
 gr-811: 273
 gr-813: 100
 gr-815: 216; 150; 145; 144
