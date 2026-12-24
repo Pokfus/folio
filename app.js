@@ -921,6 +921,9 @@
     "gr-852": ["Abydos,_Egypt", "Galba", "Achaeans"],
     "gr-851": ["Achaeans"],
     "gr-854": ["Titus"],
+    "gr-812": ["Pastoralism"],
+    "gr-813": ["Leonidas_I", "Palatine_Hill", "Horse"],
+    "gr-814": ["Oiran", "Chaerephon"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
