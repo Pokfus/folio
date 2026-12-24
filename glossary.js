@@ -16654,7 +16654,10 @@ window.GLOSSARY = {
 "Punishment_in_ancient_Egypt": "",
 "Border_control": "",
 "Ancient_Egyptian_fortress": "",
-"Ancient_Egyptian_army": ""
+"Ancient_Egyptian_army": "",
+"Ancient_Egyptian_society": "",
+"Ancient_Egyptian_peasant": "",
+"Ancient_Egyptian_craftsman": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -32949,7 +32952,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Topographical_list": ["topographical lists"],
 "Netjer_nefer": ["nTr nfr","netjer-nefer"],
 "Egyptian_kinship_system": ["ancient Egyptian kinship"],
-"Gold_of_honour": ["gold of valour","gold of praise","shebiu"],
+"Gold_of_honour": ["gold of valour","gold of praise","shebiu","shebyu","shebyu collar"],
 "Harvest_scene": ["harvest scenes"],
 "Overseer_of_craftsmen": ["imy-r hemut","overseer of artisans"],
 "Meret_people": ["meret","mrt workers","meret workers","meret people"],
@@ -36290,7 +36293,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Punishment_in_ancient_Egypt": ["ancient Egyptian punishment","punishments in ancient Egypt","Egyptian punishments"],
 "Border_control": ["border controls","frontier control"],
 "Ancient_Egyptian_fortress": ["ancient Egyptian fortresses","Egyptian fortress","Egyptian fortresses","ancient Egyptian fort","ancient Egyptian forts"],
-"Ancient_Egyptian_army": ["Egyptian army of the pharaohs","ancient Egyptian armies","pharaonic army","military of ancient Egypt","ancient Egyptian military"]
+"Ancient_Egyptian_army": ["Egyptian army of the pharaohs","ancient Egyptian armies","pharaonic army","military of ancient Egypt","ancient Egyptian military"],
+"Ancient_Egyptian_society": ["Egyptian society","society of ancient Egypt","ancient Egyptian social classes"],
+"Ancient_Egyptian_peasant": ["Egyptian peasant","Egyptian peasants","Egyptian peasantry","ancient Egyptian farmer"],
+"Ancient_Egyptian_craftsman": ["Egyptian craftsman","Egyptian craftsmen","ancient Egyptian artisan","Egyptian artisans"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53306,7 +53312,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Punishment_in_ancient_Egypt": ["law","society","history","egypt"],
 "Border_control": ["practice","politics","trade","history"],
 "Ancient_Egyptian_fortress": ["building","warfare","architecture","history","egypt"],
-"Ancient_Egyptian_army": ["institution","warfare","military","history","egypt"]
+"Ancient_Egyptian_army": ["institution","warfare","military","history","egypt"],
+"Ancient_Egyptian_society": ["concept","society","history","egypt"],
+"Ancient_Egyptian_peasant": ["people","agriculture","society","history","egypt"],
+"Ancient_Egyptian_craftsman": ["people","art","society","history","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

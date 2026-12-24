@@ -86529,18 +86529,12 @@
    ]
   },
   "eg-826": {
-   "answer": "Egyptian kinship system",
+   "answer": "ancient Egyptian society",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Upper Egypt",
-    "Genetic history of Egypt",
-    "Ancient Egyptian race controversy",
-    "Ancient Egyptian religion",
-    "Mamluk Sultanate"
-   ]
+   "manual": true
   },
   "eg-827": {
    "answer": "gold of honour",
@@ -86548,48 +86542,31 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egypt",
-    "Mask of Tutankhamun",
-    "Guard of honour",
-    "Joseph (Genesis)",
-    "Order of the Virtues (Egypt)"
-   ]
+   "manual": true
   },
   "eg-828": {
-   "answer": "harvest scene",
+   "answer": "ancient Egyptian peasant",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Harvest festival",
-    "Egypt",
-    "Renenutet",
-    "Ancient Egypt",
-    "Ptolemaic Kingdom"
-   ]
+   "manual": true
   },
   "eg-829": {
-   "answer": "overseer of craftsmen",
+   "answer": "ancient Egyptian craftsman",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Ancient Egypt",
-    "Memphis, Egypt",
-    "Pepyankh the Middle",
-    "Ankhu",
-    "Meir, Egypt"
-   ]
+   "manual": true
   },
   "eg-830": {
    "answer": "meret",
-   "title": "Meret",
-   "url": "https://en.wikipedia.org/wiki/Meret",
-   "via": "answer",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-893": {
    "answer": "phonetic complement",

@@ -374,6 +374,11 @@ everyday life, the economy — and took a concrete term inside it. The ones that
   `eg-861` and the Tomb of Nebamun and Ipuky at `eg-879`, so `eg-828` took the harvest scene and `eg-829` the
   overseer of craftsmen.
 
+**The audit of Dec 2026 took the plain terms back on 53 lines** (`docs/full-audits/eg-801-900.md`, with the subject each line
+was first meant to teach): `eg-801` female pharaoh, `eg-802` royal succession, `eg-807` bureaucracy, `eg-808` granary, `eg-809` taxation, `eg-810` corvée, `eg-813` punishment in ancient Egypt, `eg-816` border control, `eg-817` ancient Egyptian fortress, `eg-818` ancient Egyptian army, `eg-821` diplomacy, `eg-822` tribute, `eg-824` propaganda, `eg-826` ancient Egyptian society, `eg-828` ancient Egyptian peasant, `eg-829` ancient Egyptian craftsman, `eg-831` slavery, `eg-832` women in ancient Egypt, `eg-833` ancient Egyptian marriage, `eg-834` divorce, `eg-836` ancient Egyptian education, `eg-837` personal name, `eg-838` ancient Egyptian house, `eg-839` ancient Egyptian town, `eg-841` ancient Egyptian cuisine, `eg-842` ancient Egyptian bread, `eg-843` ancient Egyptian beer, `eg-844` ancient Egyptian clothing, `eg-846` cosmetics, `eg-847` ancient Egyptian jewellery, `eg-849` dance in ancient Egypt, `eg-852` hunting and fishing, `eg-855` ancient Egyptian garden, `eg-856` Nile boat, `eg-857` desert road, `eg-860` ancient Egyptian humour, `eg-863` foreigners in ancient Egypt, `eg-864` population of ancient Egypt, `eg-866` ancient Egyptian economy, `eg-867` ancient Egyptian agriculture, `eg-869` farming year, `eg-871` land tenure, `eg-872` temple estate, `eg-874` grain ration, `eg-875` balance weight, `eg-878` ancient Egyptian market, `eg-879` ancient Egyptian workshop, `eg-880` linen, `eg-882` ancient Egyptian pottery, `eg-883` ancient Egyptian quarry, `eg-884` mining expedition, `eg-885` gold, `eg-886` copper.
+The form *ancient Egyptian house*, *Nile boat* and so on is deliberate: a bare *house* would turn every *house* on the site into a
+glossary link. The other 47 lines keep the term listed above.
+
 **`eg-901`–`eg-1000` (written together, in ten parallel batches) retitled most lines** to the term each card
 answers; the lines in the list now read as the answers. Area lines (poetry, tools, timekeeping, the column)
 took a concrete term inside them, and the ones that had to move for another reason were:
@@ -1585,10 +1590,10 @@ safe.
 
 ### Society and everyday life — `eg-society`
 
-    eg-826  Egyptian kinship system
+    eg-826  Ancient Egyptian society
     eg-827  Gold of honour
-    eg-828  Harvest scene
-    eg-829  Overseer of craftsmen
+    eg-828  Ancient Egyptian peasant
+    eg-829  Ancient Egyptian craftsman
     eg-830  Meret
     eg-831  Adoption Papyrus
     eg-832  Nebet per
