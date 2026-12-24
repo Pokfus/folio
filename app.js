@@ -1100,7 +1100,7 @@
     "us-760": ["Latin", "Indian_reservation"], "us-767": ["San_Juan"], "us-769": ["York"], "us-770": ["Huns"], "us-771": ["Guangzhou"],
     "us-773": ["Savanna"], "us-775": ["Savanna"], "us-778": ["United_States_House_of_Representatives"], "us-779": ["United_States_Congress"],
     "us-780": ["Indian_reservation"], "us-782": ["Anderson_shelter"], "us-784": ["Wall_Street"], "us-788": ["Hostis", "Untouchability"],
-    "us-791": ["Chōnin"], "us-792": ["Plough"], "us-797": ["Colony"], "us-799": ["Waters"],
+    "us-791": ["Chōnin"], "us-792": ["Plough"], "us-797": ["Colony"], "us-799": ["Water"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
