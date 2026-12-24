@@ -24750,7 +24750,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Insula_(building)": "best known 1st century BCE – 4th century CE",
 "Domus": "best known 2nd century BCE – 4th century CE",
 "Macellum": "known at Rome from 209 BCE",
-"Curatores_alvei_Tiberis": "15 CE"
+"Curatores_alvei_Tiberis": "15 CE",
+"Glassblowing": "from c. 50 BCE",
+"As_(Roman_coin)": "from c. 280 – 264 BCE",
+"Banking_in_ancient_Rome": "from c. 310 BCE",
+"Roman_cursive": "1st century BCE – early Middle Ages",
+"Electoral_programma": "1st century BCE – 79 CE at Pompeii"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -28041,7 +28046,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Popina": ["popinae"],
 "De_agri_cultura": ["De Agri Cultura","De Agricultura"],
 "Villa_rustica": ["villae rusticae"],
-"Falernian_wine": ["Falernian wines"],
+"Falernian_wine": ["Falernian wines","Falernian"],
 "Trapetum": ["trapeta"],
 "Las_Médulas": ["Las Medulas"],
 "Imbrex_and_tegula": ["tegula","tegulae","imbrex","imbrices"],
@@ -36236,7 +36241,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Garum": ["garum sociorum","liquamen"],
 "Sub_corona": ["under a crown","sub corona vendere"],
 "Campus_Martius": ["Field of Mars"],
-"Domus": ["Roman town house"]
+"Domus": ["Roman town house"],
+"As_(Roman_coin)": ["asses (Roman coins)"],
+"Cursus_publicus": ["vehiculatio"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

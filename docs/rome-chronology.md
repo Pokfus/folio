@@ -375,7 +375,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Parthian Empire: the Arsacid era begins | 247 BCE | `rm-773` |
 | tutela mulierum: in the Twelve Tables (tradition) | 451 – 450 BCE | `rm-795` |
 | Ostia founded (tradition) / the castrum built | 620 BCE / c. 400 – 200 BCE | `rm-847` |
-| the as: earliest type in the coin catalogue | 280 – 276 BCE | `rm-852` |
+| the as: first cast (hoards) | c. 280 – 264 BCE | `rm-852` |
 | argentarii: Livy's banks at Rome first attested | 310 BCE | `rm-853` |
 | the ludi Romani: repeated after Latinius's dream (tradition) / Varro's year for it | 491 BCE / 280 BCE | `rm-867` |
 | gladiators: the first show at Rome | 264 BCE | `rm-868` |
@@ -526,13 +526,17 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Tabula Heracleensis: its rules for towns, also dated / its older Greek face | 86 or 85 BCE / c. 300 BCE | `rm-834` |
 | the fish market at Rome burned / rebuilt, when Livy names a macellum | 210 BCE / 209 BCE | `rm-842` |
 | the lex Claudia: dated (Livy's narrative) / also dated (one modern view) | 218 BCE / 219 BCE | `rm-845` |
-| the as: the struck as of the denarius system | 211 BCE | `rm-852` |
+| the as: struck at 2 ounces, ten to a denarius / 16 to a denarius | c. 211 BCE / c. 141 BCE | `rm-852` |
 | De agri cultura written (one modern dating) | c. 160 BCE | `rm-860` |
 | the lex Roscia theatralis carried | 67 BCE | `rm-866` |
 | the shrine of Cloacina on a denarius of Mussidius Longus (Berlin; an older reckoning 43) | 42 BCE | `rm-837` |
 | the forica: latrines with many seats at Rome / the building boom / its end | from at least the 2nd century BCE / c. 100 CE / late 4th century CE | `rm-838` |
 | the castellum aquae: the Senate’s decree on drawing water / the tank at Nîmes | 11 BCE / first half of the 1st century CE | `rm-839` |
 | the hora: the first sundial at Rome (Pliny’s two accounts) / a correct one / Nasica’s water clock | 293 or 263 BCE / 164 BCE / 159 BCE | `rm-840` |
+| villa rustica: large farms most numerous in central Italy / Villa Regina at Boscoreale buried | 1st century BCE / 79 CE | `rm-861` |
+| Falernian: the vintage of Opimius / the earliest known label / exports last | 121 BCE / 102 BCE / until at least c. 300 CE | `rm-862` |
+| trapetum: the oldest known, at Olynthus | 4th century BCE | `rm-863` |
+| tegula: tiled roofs in Greece / in Italy / in Rome | 7th century BCE / c. 650 – 625 BCE / 580s BCE | `rm-865` |
 | venatio: lions and panthers hunted at Fulvius's games | 186 BCE | `rm-873` |
 | damnatio ad bestias: deserters thrown to the beasts after Carthage fell | 146 BCE | `rm-874` |
 | the naumachia: the first large show | 46 BCE | `rm-875` |
@@ -852,7 +856,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Horologium Augusti: the obelisk dedicated (26 June 10 – 25 June 9 BCE) / the meridian found | 10 – 9 BCE / 1979 – 1980 | `rm-841` |
 | Portus begun / Trajan's hexagon built | 42 CE / 100 – 112 CE | `rm-848` |
 | terra sigillata first made at Arezzo | c. 40 – 30 BCE | `rm-850` |
-| glassblowing: invented (the Getty's dating) / mould-blowing | c. 50 BCE / c. 25 BCE | `rm-851` |
+| glassblowing: invented (waste in Jerusalem) / mould-blowing (the Getty) / certain from dated finds | c. 50 BCE / c. 25 BCE / c. 25 CE | `rm-851` |
 | the Ludus Magnus built (Domitian's reign) / rediscovered | c. 81 – 96 CE / 1937 | `rm-869` |
 | the naumachia: the permanent basin | 2 BCE | `rm-875` |
 | Diocles: first drove / his monument (the inscription's consulships) | 122 CE / 146 CE | `rm-879` |
@@ -1038,6 +1042,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Portus: Rome’s main seaport / abandoned | 4th – 6th century CE / around the 10th or 11th century CE | `rm-848` |
 | amphorae: Dressel 20 no longer made / barrels begin to replace jars in northern Europe | after c. 260 CE / late 1st century BCE | `rm-849` |
 | red tableware: La Graufesenque leads / Lezoux / African Red Slip | 1st century CE / 2nd century CE / by the 3rd century CE | `rm-850` |
+| Roman cursive: a dated debt note from London / the newer form becomes the main hand / the law on ‘heavenly letters’ | 8 January 57 CE / c. 300 CE / 367 CE | `rm-854` |
+| wax tablets: the archive of the Sulpicii / London’s WT44 | 26 – 61 CE, mostly 35 – 55 CE / 8 January 57 CE | `rm-856` |
+| itineraria: the Antonine Itinerary in its final form / the Bordeaux journey / the Peutinger map copied | c. 300 CE / 333 CE / c. 1200 | `rm-857` |
+| the cursus publicus: Nerva frees Italy from its cost / its end in the West | 97 CE / 475 CE | `rm-858` |
+| Las Médulas worked | 1st century CE – late 2nd or early 3rd century CE | `rm-864` |
+| election notices at Pompeii (more than 2,600 known) | 1st century BCE – 79 CE | `rm-855` |
 | the villa system breaks down in the West | 3rd – 6th century CE | `rm-832` |
 | the Lupercalia abolished at Rome under Gelasius (Fowler's year) | 494 CE | `rm-918` |
 | Ammianus Marcellinus: born / last attested | c. 330 CE / 391 CE | `rm-969` |
@@ -1820,8 +1830,8 @@ rm-847: 620; 400; 200; 100; 175
 rm-848: 42; 62; 100; 112
 rm-850: 40; 30
 rm-851: 50; 25
-rm-852: 280; 276; 211
-rm-853: 310; 52; 62
+rm-852: 280; 264; 211; 141
+rm-853: 310; 52; 62; 204
 rm-858: 310; 315
 rm-860: 160
 rm-866: 67; 68
