@@ -924,98 +924,258 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 
 | event | the collection says | source |
 |---|---|---|
-| China's first cotton-mill project / work began | 1878 / 1889 | Couling (`cnh-601`) |
-| the Rural Reconstruction Movement began (Ding County chosen) | 1926 | Price (`cnh-602`) |
-| the work-study scheme relaunched / its main wave / the students deported | 1916 / 1919 – 1921 / October 1921 | Miranda; Luo; Xinhua (`cnh-603`) |
-| the suffrage groups / the Nanjing protest / the quota clause / in force | November 1911 / 19 March 1912 / 1 January 1947 / March 1947 | Carter; the Ministry of Justice; Liu (`cnh-604`) |
-| the Civil War began / resumed / ended | 1927 / 1946 / 1949 | the Office of the Historian; Rummel (`cnh-606`) |
-| the Chinese Soviet Republic proclaimed at Ruijin / the base abandoned | 7 November 1931 / October 1934 | the party chronology; Mao (`cnh-607`) |
-| the encirclement campaigns began / the fifth began / ended | 1930 / September 1933 / 1934 | Mao; the party chronology; Averill (`cnh-609`) |
-| the Long March set out / arrived / the armies united | October 1934 / October 1935 / October 1936 | FRUS; Mao; the party chronology (`cnh-610`) |
-| the Zunyi Conference | 15 – 17 January 1935 | the party chronology (`cnh-611`) |
-| Yan'an the party's headquarters / occupied | 13 January 1937 – March 1947 / 19 March 1947 | the party chronology (`cnh-612`) |
-| the Rectification campaign / the keynote speech / the rescue campaign | 1942 – 1944 / 1 February 1942 / 15 July 1943 | Teiwes; Mao; Yu (`cnh-613`) |
-| Mao Zedong Thought: national form / enshrined / dropped / redefined | October 1938 / 23 April – 11 June 1945 / 26 September 1956 / 27 June 1981 | Mao; the party; Kampen; the 1981 resolution (`cnh-614`) |
-| the Xi'an Incident / Zhang Xueliang sentenced | 12 – 25 December 1936 / 31 December 1936 | Wu (`cnh-617`) |
-| the Second United Front proclaimed | 22 – 23 September 1937 | Xinhua (`cnh-618`) |
-| the Outline Land Law adopted / published | 13 September 1947 / 10 October 1947 | Mao (`cnh-619`) |
-| the Chongqing talks began / the Double Tenth Agreement signed | 28 August 1945 / 10 October 1945 | Mao; Cheng (`cnh-620`) |
-| the Marshall Mission / the ceasefire / the army agreement | December 1945 – January 1947 / 10 January 1946 / 25 February 1946 | Yang; the ROC National Archives (`cnh-621`) |
-| the gold yuan issued / controls ended / replaced | 19 August 1948 / November 1948 / 2 July 1949 | Lin; Coble (`cnh-622`) |
-| the Liaoshen campaign | 12 September – 2 November 1948 | Mao; the ROC National Archives (`cnh-623`) |
-| the Huaihai campaign | 6 November 1948 – 10 January 1949 | Mao (`cnh-624`) |
-| the Pingjin campaign | 29 November 1948 – 31 January 1949 | the ROC National Archives (`cnh-625`) |
-| the Yangtze crossing campaign | 20 April – 2 June 1949 | Zhang Jingjing (`cnh-626`) |
-| the retreat to Taiwan: peak / the move announced / the cabinet moved | June – December 1949 / 8 December 1949 / 9 December 1949 | Lin Tongfa; FRUS (`cnh-627`) |
-| the CPPCC opened / the People's Republic proclaimed | 21 September 1949 / 1 October 1949 | Mao; FRUS (`cnh-628`) |
-| Johnson's *Peasant Nationalism* / the years it studies | 1962 / 1937 – 1945 | Bernal; Chen and Kung (`cnh-629`) |
-| the Siege of Changchun | May – 19 October 1948 | Sautin; Li and Zhang (`cnh-630`) |
-| the Second Sino-Japanese War | 7 July 1937 – 2 September 1945 | Eastman; the PRC embassy (`cnh-631`) |
-| the Mukden explosion / China's appeal to the League | 18 September 1931 / 21 September 1931 | the National Diet Library; Lytton (`cnh-632`) |
-| Manchukuo declared / inaugurated / an empire / collapsed | 18 February 1932 / 9 March 1932 / 1 March 1934 / 1945 | the Tokyo judgment; Lytton (`cnh-633`) |
-| the Northeast United Army declared / retreated / reorganised / returned | 20 February 1936 / c. 1940 / August 1942 / September 1945 | 12371.cn; Hao (`cnh-634`) |
-| the Marco Polo Bridge clash | 7 July 1937 | the Tokyo judgment (`cnh-635`) |
-| the Battle of Shanghai | 13 August – 12 November 1937 | the Tokyo judgment (`cnh-636`) |
-| Nanjing fell / the Nanjing verdict / the Tokyo judgment | 13 December 1937 / 10 March 1947 / 12 November 1948 | the Tokyo judgment; CSSN (`cnh-637`) |
-| the Battle of Wuhan (the government's dates) | 12 June – 25 October 1938 | the *China Handbook* (`cnh-638`) |
-| the move inland proclaimed / Chongqing made the auxiliary capital | 20 November 1937 / 6 September 1940 | FRUS; Zhou and Wang (`cnh-639`) |
-| the bombing of Chongqing / the centre burned / the tunnel | February 1938 – August 1943 / 4 May 1939 / 5 June 1941 | Chan; the AP; Hu and Huang (`cnh-640`) |
-| the Battle of Taierzhuang | 23 March – 7 April 1938 | Zhao and Cong (`cnh-641`) |
-| the Yellow River dyke breached / the breach closed | 9 June 1938 / 1947 | Muscolino; Yang Jintao (`cnh-642`) |
-| the Wang Jingwei regime inaugurated / recognised by Japan / dissolved | 30 March 1940 / 30 November 1940 / August 1945 | FRUS; Yang; Ishijima (`cnh-643`) |
-| the Hundred Regiments Offensive | 20 August – 5 December 1940 | Li Jun (`cnh-644`) |
-| the Jin-Cha-Ji base founded / its first government / its assembly | 1937 / 10 January 1938 / 1943 | Mao; Opper (`cnh-645`) |
-| the New Fourth Army attacked / abolished / rebuilt | 6 January 1941 / 17 January 1941 / 20 January 1941 | FRUS; Andō; Lai (`cnh-646`) |
-| the Burma Road built / closed / cut / the first convoy | 1937 – 1938 / July – October 1940 / 1942 / 4 February 1945 | Khine; Heck; Romanus and Sunderland (`cnh-647`) |
-| Operation Ichi-Go | 17 April – 10 December 1944 | JM-72 (`cnh-649`) |
-| Unit 731's experiments / established | 1933 – 1945 / 1936 | Tsuneishi (`cnh-650`) |
-| the Henan famine / the press report / relief by rail | autumn 1942 – spring 1943 / 1 February 1943 / April 1943 | Baker; FRUS (`cnh-651`) |
-| the refugee flight began / the relief body / the postwar count | 13 August 1937 / 27 April 1938 / end of 1946 | Polit; the *China Handbook*; Fu (`cnh-652`) |
-| the terms handed at Zhijiang / the Nanjing surrender signed | 21 – 23 August 1945 / 9 September 1945 | the *China Handbook* (`cnh-653`) |
-| the Four Policemen proposed / set out / the Chinese talks / the Charter in force | 29 May 1942 / 29 November 1943 / 29 September 1944 / 24 October 1945 | FRUS; the Office of the Historian (`cnh-654`) |
-| the Memorial Hall opened / rebuilt / the first state rite | 15 August 1985 / 13 December 2007 / 13 December 2014 | the Memorial Hall (`cnh-655`) |
-| the People's Republic proclaimed / its constitution / amended | 1 October 1949 / 4 December 1982 / 11 March 2018 | the Office of the Historian; the constitution (`cnh-656`) |
-| the Agrarian Reform Law / the campaign | 30 June 1950 / 1950 – 1952 | Liu Shaoqi (`cnh-657`) |
-| the Double Ten Directive / the campaign against counter-revolutionaries | 10 October 1950 / 1950 – 1953 | Yang Kuisong (`cnh-658`) |
-| the Volunteers ordered in / the armistice / withdrawn | 8 October 1950 / 27 July 1953 / October 1958 | Mao; Shen and Xia (`cnh-659`) |
-| the First Five-Year Plan / adopted | 1953 – 1957 / 30 July 1955 | the plan (`cnh-660`) |
-| the general line / the upsurge / the fixed interest ended | 1953 / 1955 – 1956 / September 1966 | Saitō; Walker (`cnh-661`) |
-| "a hundred flowers" proposed / the contradictions speech / the views aired | 28 April 1956 / 27 February 1957 / 8 May – 7 June 1957 | the party; Mao (`cnh-662`) |
-| the Anti-Rightist Campaign began / labels removed / review completed | 8 June 1957 / 1978 / 1981 | Mao; the party history office (`cnh-663`) |
-| the Great Leap Forward | May 1958 – winter 1960 | the party (`cnh-664`) |
-| the commune resolution / townships restored / the communes dissolved | 29 August 1958 / 4 December 1982 / winter 1982 – 1983 | the Central Committee; the NPC; Dikötter (`cnh-665`) |
-| the Great Chinese Famine | 1959 – 1961 | Ó Gráda (`cnh-666`) |
-| the Lushan Conference opened / Peng's letter / Mao's rebuttal / the plenum | 2 July / 14 July / 23 July / 2 – 16 August 1959 | the party news site (`cnh-667`) |
-| the Sino-Soviet rift opened / the experts recalled / the border clashes | February 1956 / 16 July 1960 / 2 – 15 March 1969 | the NSC; Luan; Lüthi (`cnh-668`) |
-| the Seven Thousand Cadres Conference / Liu's speech / Mao's self-criticism | 11 January – 7 February 1962 / 27 January / 30 January 1962 | Liu; Mao (`cnh-669`) |
-| the Cultural Revolution / enrolment halted / the party's verdict | May 1966 – October 1976 / 13 June 1966 / 27 June 1981 | the party (`cnh-670`) |
-| the Red Guards appeared / the first and last reviews | June 1966 / 18 August 1966 / 26 November 1966 | People's Daily Online (`cnh-671`) |
-| the *Quotations*: first edition / revised / the foreword / withdrawn | 1 May 1964 / 1 August 1965 / 16 December 1966 / 12 February 1979 | a Chinese account; Lin Biao (`cnh-672`) |
-| the Down to the Countryside mass phase / the directive | 1968 – 1980 / 22 December 1968 | Fiskesjö; the party (`cnh-673`) |
-| the Gang of Four arrested / tried | 6 October 1976 / 20 November 1980 – 25 January 1981 | the party; Zheng (`cnh-675`) |
-| Nixon's visit / the Shanghai Communiqué / relations | 21 – 28 February 1972 / 27 February 1972 / 1 January 1979 | FRUS; the Office of the Historian (`cnh-676`) |
-| Boluan Fanzheng began / the truth debate / the third plenum / the resolution | October 1976 / 11 May 1978 / December 1978 / 27 June 1981 | the party; Zhang; Worden (`cnh-679`) |
-| the reform: third plenum / urban reform / the market economy | December 1978 / October 1984 / November 1993 | Worden; Deng; the 1993 communiqué (`cnh-680`) |
-| the Xiaogang pact / endorsed / terms lengthened / extended | December 1978 / 1982 / 1984 / 1993 | Deakin and Meng (`cnh-681`) |
-| the zones decided / the first four / Hainan | July 1979 / August – October 1980 / 1988 | Zeng (`cnh-682`) |
-| the open letter / abortions peaked / two children | 25 September 1980 / 1983 / 1 January 2016 | Xinhua; Mei and Jiang; Wang (`cnh-683`) |
-| the 1989 protests began / martial law / the crackdown | 15 April / 20 May / 3 – 4 June 1989 | the Office of the Historian (`cnh-684`) |
-| the southern talks / circulated | 18 January – 21 February 1992 / 28 February 1992 | Deng; the party (`cnh-685`) |
-| the accession approved / joined | 10 November 2001 / 11 December 2001 | the WTO; the USTR (`cnh-686`) |
-| the towns opened / custody ended / the census day | 1984 / 1 August 2003 / 1 November 2020 | Chan; Amnesty; the NBS (`cnh-687`) |
-| the hukou: urban rules / national rules / reformed | 1951 / January 1958 / 24 July 2014 | Chan; the State Council (`cnh-688`) |
-| the Joint Declaration / the handover | 19 December 1984 / 1 July 1997 | the Joint Declaration (`cnh-689`) |
-| the Belt and Road announced / the official plan | September – October 2013 / 28 March 2015 | the NDRC (`cnh-690`) |
-| Taiwan ceded / the decree powers / the first civilian governor-general / Japanese rule ended | 17 April 1895 / March 1896 / October 1919 / 1945 | the NDL; Takekoshi; Goto (`cnh-691`) |
-| the surrender at Taipei / Retrocession Day restored | 25 October 1945 / 28 May 2025 | Yang; the Ministry of Justice (`cnh-692`) |
-| February 28: the spark / the rising / troops landed / the purge ended | 27 February / 28 February / 8 March / 16 May 1947 | the 228 Foundation (`cnh-693`) |
-| the White Terror (two countings) / the rebellion act / the compensation act | 1949 – 1987, or 1949 – 1992 / 21 June 1949 / 17 June 1998 | Li; the National Human Rights Museum (`cnh-694`) |
-| martial law declared / lifted | 20 May 1949 / 15 July 1987 | CNA (`cnh-695`) |
-| land reform / American aid | 1949 – 1953 / 1951 – 1965 | Duan; Jacoby (`cnh-696`) |
-| the Wild Lily sit-in / the conference / the seniors retired / the direct vote | 16 – 22 March 1990 / 28 June – 4 July 1990 / 31 December 1991 / March 1996 | the ICFT; Kuo and Chen; the CRS (`cnh-697`) |
-| cross-Strait: divided / the first summit / talks resumed / links cut | December 1949 / April 1993 / June 2008 / June 2016 | the CRS; the Taiwan Affairs Office (`cnh-698`) |
-| the identity survey began / the latest reading | 1992 / June 2026 | the Election Study Center (`cnh-699`) |
-| the Cairo declaration / the peace treaty signed / in force / the UN seat | 1943 / 8 September 1951 / 28 April 1952 / 25 October 1971 | the Cairo text; the treaty; the CRS (`cnh-700`) |
+| cotton mill (its data section) | First project: October 1878; First opened: 28 December 1889; By late 1926: 122 mills with 3,414,062 spindles; Main rivals: Japanese-owned mills, 2,485,352 spindles in 1936 | the card’s sources (`cnh-601`) |
+| First Chinese cotton mill | approved October 1878, opened 28 December 1889, burned October 1893 | Wang 1994 (`cnh-601`) |
+| Wuchang (Hubei) mill | running 1892 (Couling: opened 1890) | Wang 1994, table 3 (`cnh-601`) |
+| Rural Reconstruction Movement (its data section) | Ding County: 1926, under James Yen; Zouping: 1931 – 1937, under Liang Shuming; At its height: Over 1,000 experiments in 1934, by official count; Broken by: Japan’s invasion of 1937 | the card’s sources (`cnh-602`) |
+| Rural Reconstruction Movement | Ding County 1926; Zouping institute 1931, county autonomy 1933; broken by war 1937; Sichuan institute 1940 | Price 1934; Alitto and Tan 2021; Ou 2017; Paulston (`cnh-602`) |
+| Diligent Work–Frugal Study Movement (its data section) | Organised: 1916, by Li Shizeng and Cai Yuanpei; Main wave: 17 March 1919 – December 1920; Deported: 14 October 1921, 104 students from Lyon | the card’s sources (`cnh-603`) |
+| Diligent Work–Frugal Study Movement | association 1916; first party 17 March 1919; deportation order 14 October 1921 | Bailey 1988; Xinhua 2021 (`cnh-603`) |
+| Chinese women's suffrage movement (its data section) | Began: November 1911, with the first suffrage societies; Protest: 19 March 1912; Constitution: Adopted 25 December 1946, promulgated 1 January 1947; Quota law: March 1947, at least 168 assembly seats | the card’s sources (`cnh-604`) |
+| ROC constitution | adopted 25 December 1946, promulgated 1 January 1947, in force 25 December 1947 | Office of the President (ROC) (`cnh-604`) |
+| Women’s vote in Nationalist rules | equal voting rights from 1928; reserved seats March 1947 | Huang 2012; Liu 2026 (`cnh-604`) |
+| Cai Yuanpei (its data section) | Birth: 11 January 1868; Minister: January – July 1912 (age 43–44); Chancellor: 4 January 1917 (age 48) – 18 January 1923; Death: 5 March 1940 (age 72) | the card’s sources (`cnh-605`) |
+| Cai Yuanpei | born 11 January 1868; minister January–July 1912; chancellor 4 January 1917 – resigned 18 January 1923 (title to 1927); Academia Sinica 1928; died 5 March 1940 | sources on the card (`cnh-605`) |
+| Chinese Civil War (its data section) | Nanchang rising: 1 August 1927, an early Communist revolt; All-out war: From June or July 1946, sources differ; PRC proclaimed: 1 October 1949; Battle deaths: About 1.2 million by one study; estimates vary widely | the card’s sources (`cnh-606`) |
+| all-out civil war resumed | 26 June 1946 (Party) or July 1946 (Bjorge) | cpc 1946; Bjorge 42 (`cnh-606`) |
+| Chinese Civil War | 1 August 1927 – 1 October 1949, no treaty | Hsu; State Department (`cnh-606`) |
+| Jiangxi Soviet (its data section) | Proclaimed: 7 November 1931; Mao as chairman: 27 November 1931; Population: About 3.4 million by late 1933, one estimate; Army ordered out: 10 October 1934 | the card’s sources (`cnh-607`) |
+| Jiangxi Soviet: main army ordered out | 10 October 1934 | Hsu (`cnh-607`) |
+| Mao Zedong (its data section) | Birth: 26 December 1893; Party chairman: From 20 March 1943 (age 49); Proclaimed PRC: 1 October 1949 (age 55); Death: 9 September 1976 (age 82) | the card’s sources (`cnh-608`) |
+| Mao Zedong chairman of the Central Committee | 19 June 1945 | cpc 1945 chronology (`cnh-608`) |
+| Liu Shaoqi elected state chairman | 27 April 1959 | Peking Review 2, no. 17, p. 4 (`cnh-608`) |
+| encirclement campaigns (its data section) | First attack: 16 December 1930; Fifth began: 25 September 1933, with an attack on Lichuan; Red Army left: 10 October 1934 | the card’s sources (`cnh-609`) |
+| First encirclement campaign | 16 December 1930 – 3 January 1931 | cpc 1930; Hsu 78–80 (`cnh-609`) |
+| Fifth encirclement campaign | 25 September 1933 – 10 October 1934 | Hsu 122–24 (the Party chronology has Lichuan taken on 28 September) (`cnh-609`) |
+| Long March (its data section) | Set out: 10 October 1934; Reached Wuqi: 19 October 1935; Armies united: 9 and 22 October 1936; Length: 25,000 li claimed; 6,000 km by walkers’ estimate | the card’s sources (`cnh-610`) |
+| Long March | main force ordered out 10 October 1934 (the Party chronology has the whole force moving from 17 October) | Hsu; cpc 1934 (`cnh-610`) |
+| Long March | Wuqi 19 October 1935; Huining 9 October and Jiangtaibao 22 October 1936 | Hsu; cpc 1936 (`cnh-610`) |
+| Zunyi Conference (its data section) | Held: 15 – 17 January 1935 | the card’s sources (`cnh-611`) |
+| Zunyi Conference: Politburo chairmanship of Mao | 20 March 1943, not January 1935 | Kampen 1989 (MAS) (`cnh-611`) |
+| Zunyi resolution | printed as 8 January 1935; an early copy says passed 8 February 1935 | Ch'en 1969; Kampen 1989 (CQ) (`cnh-611`) |
+| Yan'an (its data section) | Headquarters: 13 January 1937 – March 1947; Lost: 19 March 1947, to Nationalist troops; Retaken: 22 April 1948 | the card’s sources (`cnh-612`) |
+| Yan'an retaken by the Communists | 22 April 1948 | Selected Works of Mao, vol. 4 (the party chronology for 1948 prints 21 April, but its own count, one year, one month and three days after 19 March 1947, gives the 22nd) (`cnh-612`) |
+| Yan'an Rectification Movement (its data section) | Usual dates: 1 February 1942 – 1944; Spy hunt: 15 July – 8 August 1943, the ‘rescue’ campaign | the card’s sources (`cnh-613`) |
+| Wang Shiwei executed | 1 July 1947 | Independent Chinese PEN Center; Cambridge University Press summary (1947) (`cnh-613`) |
+| rescue campaign halted | 8 August 1943, announced by the study committee; Mao's instruction is dated 30 July 1943 in the party chronology | Yu 2013; cpc.people.com.cn 4415996 (`cnh-613`) |
+| Mao Zedong Thought (its data section) | Early statement: October 1938, Mao’s call for a Chinese Marxism; Adopted: 23 April – 11 June 1945; Dropped: 26 September 1956; restored 14 April 1969; Redefined: 27 June 1981 | the card’s sources (`cnh-614`) |
+| Mao Zedong Thought: term | Wang Jiaxiang's article, dated 5 July and printed 8 July 1943; some say Deng Tuo, 1942 | Zhou Yongkun; Kampen 1989, note 79 (`cnh-614`) |
+| Mao Zedong Thought: restored to the constitution | 14 April 1969 | text of the Ninth Congress constitution (`cnh-614`) |
+| Zhou Enlai (its data section) | Birth: 5 March 1898; Ceasefire: 10 January 1946, signed for the Communists; Premier: From 1 October 1949 (age 51); Death: 8 January 1976 (age 77) | the card’s sources (`cnh-615`) |
+| Zhou Enlai: premier and foreign minister | 1 October 1949; resigned as foreign minister early February 1958 (his successor is usually dated 11 February 1958, not opened) | CIA 1971 (`cnh-615`) |
+| Zhu De (its data section) | Birth: 1 December 1886; Joined Mao: April 1928 (age 41); Yangtze order: 21 April 1949 (age 62); Death: 6 July 1976 (age 89) | the card’s sources (`cnh-616`) |
+| Zhu De joins Mao | April 1928 | source 1, source 2 (`cnh-616`) |
+| Zhu De named commander of the 18th Group (Eighth Route) Army | 22 August 1937 | source 5 (`cnh-616`) |
+| Zhu De made marshal | 27 September 1955 | source 1 (`cnh-616`) |
+| Zhu De chairman of NPC Standing Committee | April 1959 – 6 July 1976 | source 2; chronology page https://cpc.people.com.cn/GB/143527/147175/10536603.html (`cnh-616`) |
+| Xi'an Incident (its data section) | Detained: 12 – 25 December 1936; Sentenced: 31 December 1936 | the card’s sources (`cnh-617`) |
+| Zhang Xueliang's sentence commuted to surveillance | 4 January 1937 | Wu 155 (`cnh-617`) |
+| Yang Hucheng killed at Chongqing | September 1949 | Wu 252–53 (`cnh-617`) |
+| Second United Front (its data section) | Proclaimed: 22 – 23 September 1937; Ended: Disputed: 1941, or 1945 | the card’s sources (`cnh-618`) |
+| Second United Front | proclaimed 22–23 September 1937; end disputed, 1941 or 1945 | source 2, source 4, source 5 (`cnh-618`) |
+| Outline Land Law (its data section) | Adopted: 13 September 1947; Published: 10 October 1947 | the card’s sources (`cnh-619`) |
+| National Land Conference, Xibaipo | 17 July – 13 September 1947 | source 4, source 1 (`cnh-619`) |
+| Further equal division ended in old areas | February 1948 | source 1 note 5 (`cnh-619`) |
+| Double Tenth Agreement (its data section) | Mao arrived: 28 August 1945; Signed: 10 October 1945 | the card’s sources (`cnh-620`) |
+| Chongqing talks | Mao arrives 28 August; talks open 29 August; signed 10 October; Mao leaves 11 October 1945 | source 1, source 4, source 5 (`cnh-620`) |
+| Marshall Mission (its data section) | Appointed: 27 November 1945; Ceasefire: 10 January 1946; Army plan: 25 February 1946; Left China: 8 January 1947 | the card’s sources (`cnh-621`) |
+| Marshall Mission | appointed 27 November 1945, arrived 20 December 1945, left 8 January 1947 | Cheng; ROC archives (`cnh-621`) |
+| Ceasefire | agreed 10 January 1946, to be obeyed by midnight 13 January | ROC archives; FRUS 1946 IX d25 (`cnh-621`) |
+| Army plan | signed 25 February 1946 | FRUS 1946 IX d99–100 (`cnh-621`) |
+| gold yuan (its data section) | Announced: 19 August 1948; Controls ended: 1 November 1948; Replaced: 2 July 1949; Exchange rate: 1 for 3 million old fabi | the card’s sources (`cnh-622`) |
+| Gold yuan | announced 19 August 1948; price and wage limits lifted 1 November 1948; silver yuan 2 July 1949 | FRUS 1949 IX d684; Lin (`cnh-622`) |
+| Liaoshen campaign (its data section) | Began: 12 September 1948; Jinzhou fell: 15 October 1948; Ended: 2 November 1948; Nationalist loss: About 470,000 men, by both sides’ records | the card’s sources (`cnh-623`) |
+| Liaoshen campaign | 12 September – 2 November 1948; Jinzhou fell 15 October; Changchun surrendered 19 October | Mao vol. 4 notes; ROC archives; Bjorge 255 (`cnh-623`) |
+| Huaihai campaign (its data section) | Began: 6 November 1948; Ended: 10 January 1949; Nationalist loss: 555,000 men, by the Communist count; Labourers: 5.43 million, by Communist records | the card’s sources (`cnh-624`) |
+| Huaihai campaign | 6 November 1948 – 10 January 1949; Huang Baitao died 22 November 1948; Chiang stepped down 21 January 1949 | Mao vol. 4 notes; Bjorge; ROC archives (`cnh-624`) |
+| Pingjin campaign (its data section) | Began: 29 November 1948; Tianjin fell: 15 January 1949; Beiping entered: 31 January 1949 | the card’s sources (`cnh-625`) |
+| Pingjin campaign | 29 November 1948 (Taiwan’s archives) or early December 1948 (Mao’s editors) – 31 January 1949; Tianjin fell 15 January; Beiping agreement signed 21, in force 22 January | ROC archives; Mao vol. 4 notes; FRUS 1949 VIII d89 (`cnh-625`) |
+| Yangtze River Crossing campaign (its data section) | Fought: 20 April – 2 June 1949; Nanjing taken: 23 April 1949, by Communist accounts; Shanghai taken: 27 May 1949; Front: More than 500 km (300 miles), Hukou to Jiangyin | the card’s sources (`cnh-626`) |
+| Yangtze crossing | 20 April – 2 June 1949; Nanjing 23 April (Communist accounts) or 24 April (US embassy); Shanghai 27 May | Mao; FRUS 1949 viii 320; Zhang (`cnh-626`) |
+| Great Retreat (its data section) | Peak: June – December 1949; Cabinet moved: 9 December 1949; People moved: About 1 to 1.2 million, by later estimates; Took along: Central bank gold; 2,972 crates of palace treasures | the card’s sources (`cnh-627`) |
+| Great Retreat | June – December 1949; relocation announced 7 (Academy of Chinese Studies) or 8 December (Lin); cabinet in Taipei 9 December 1949 | Lin; Wang; FRUS 1949 viii 852 (`cnh-627`) |
+| Proclamation of the People's Republic of China (its data section) | Conference: Opened 21 September 1949; Proclaimed: 1 October 1949, about 3 p.m.; Recognised: 2 October 1949, by the Soviet Union | the card’s sources (`cnh-628`) |
+| Proclamation of the PRC | conference 21 – 30 September 1949; proclaimed 1 October 1949, about 3 p.m.; Soviet recognition 2 October | People’s Daily; FRUS 1949 viii 619, ix 100 (`cnh-628`) |
+| peasant nationalism (its data section) | Years studied: 1937 – 1945; Set out: 1962, in a book by Chalmers Johnson | the card’s sources (`cnh-629`) |
+| Peasant nationalism | book 1962 on the years 1937 – 1945 | Johnson 1977; Bernal (`cnh-629`) |
+| Siege of Changchun (its data section) | Besieged: May – 19 October 1948; Defection: 17 October 1948, the Nationalist Sixtieth Army; Civilian deaths: Disputed: from 58,063 to 160,000 or more | the card’s sources (`cnh-630`) |
+| Siege of Changchun | May (Zhang) or early June (Li) – 19 October 1948; Sixtieth Army defected 17 October | Pomfret; Li and Zhang; FRUS 1948 vii 393; Mao iv (`cnh-630`) |
+| Second Sino-Japanese War (its data section) | Began: 7 July 1937; Ended: 2 September 1945; Chinese dead: 12.8 to 20 million, by differing estimates | the card’s sources (`cnh-631`) |
+| Second Sino-Japanese War | 7 July 1937 – 2 September 1945; surrender in China signed 9 September 1945; started 18 September 1931 for the Tokyo tribunal and for PRC textbooks since 2017 | cnh-631 source 2, source 6, source 7, source 9 (`cnh-631`) |
+| Mukden Incident (its data section) | Date: 18 September 1931; China’s appeal: 21 September 1931 | the card’s sources (`cnh-632`) |
+| Mukden explosion | 18 September 1931, between 10 and 10:30 pm | cnh-632 source 1 (`cnh-632`) |
+| Manchukuo (its data section) | Proclaimed: 1 March 1932; Made an empire: 1 March 1934; Collapsed: 18 August 1945 | the card’s sources (`cnh-633`) |
+| Manchukuo | declared 18 February 1932; proclaimed 1 March 1932; Puyi inaugurated 9 March 1932; empire 1 March 1934; ended 18 August 1945 | cnh-633 source 1, source 2, source 3, source 5 (`cnh-633`) |
+| Northeast Anti-Japanese United Army (its data section) | Declared: 20 February 1936; Chief killed: February 1940; Regrouped: August 1942; Returned: September 1945 | the card’s sources (`cnh-634`) |
+| Northeast Anti-Japanese United Army | declared 20 February 1936; Yang Jingyu killed February 1940; brigade August 1942; returned September 1945 | cnh-634 source 2, source 3, source 4 (`cnh-634`) |
+| Marco Polo Bridge Incident (its data section) | Clash: 7 July 1937; Truce signed: 11 July 1937; Full attack: 28 July 1937 | the card’s sources (`cnh-635`) |
+| Marco Polo Bridge Incident | 7 July 1937; truce 11 July (tribunal: 10 July); full attack 28 July 1937 | cnh-635 source 1, source 2, source 3 (`cnh-635`) |
+| Fall of Beiping | sources differ: 28 July (Kutoh), captured 8 August (tribunal) | cnh-635 source 2, source 3 (`cnh-635`) |
+| Battle of Shanghai (its data section) | Began: 13 August 1937; Flank turned: 5 November 1937; Ended: 12 November 1937; Chinese losses: 187,200 killed or wounded, by He Yingqin’s report | the card’s sources (`cnh-636`) |
+| Battle of Shanghai | 13 August – 12 November 1937; Chinese left Nanshi 11 November, one study stops at 8 November | IMTFE chap. 8; Yang; Whitney (`cnh-636`) |
+| Nanjing Massacre (its data section) | City fell: 13 December 1937; Killing ceased: Early February 1938, by the Tokyo judgment; Nanjing court: Over 300,000 dead, verdict of 10 March 1947; Tokyo tribunal: Over 200,000 dead, judgment of 12 November 1948 | the card’s sources (`cnh-637`) |
+| Nanjing Massacre | 13 December 1937 – early February 1938 (Tokyo); usual ‘six weeks’ ends late January; one Japanese history 4 December 1937 – 28 March 1938 | IMTFE chaps. 8, 10; Yoshida 2006; Askew 2002 (`cnh-637`) |
+| Battle of Wuhan (its data section) | Began: 12 June 1938; Ended: 25 October 1938; Armies: About 1 million Chinese, nearly 400,000 Japanese; Japanese losses: 31,486 by Japan’s history; 256,000 by China’s count | the card’s sources (`cnh-638`) |
+| Battle of Wuhan | 12 June – 25 October 1938; one Chinese writer 6 June – 26 October; Kutoh has the cities taken 24 October | China Handbook 356–57; Yang Xiaochen; IMTFE (`cnh-638`) |
+| Free China (its data section) | Move proclaimed: 20 November 1937; Capital decree: 6 September 1940; Factories moved: 639, with 12,164 skilled workers, by official count | the card’s sources (`cnh-639`) |
+| Chongqing named auxiliary capital | 6 September 1940 (celebrated 1 October 1940) | Hongyan chunqiu reprint (`cnh-639`) |
+| Move to Chongqing | decided 12 November, proclaimed 20 November 1937; government complete there late 1938 | FRUS 1937 v3 d768; Li 2019 (`cnh-639`) |
+| Bombing of Chongqing (its data section) | Began: 18 February 1938; Centre burned: 3–4 May 1939; Tunnel disaster: 5 June 1941; Ended: 23 August 1943 | the card’s sources (`cnh-640`) |
+| Bombing of Chongqing | 18 February 1938 – 23 August 1943 (city); a wider-region count runs to 19 December 1944 | Pan Xun 2021; CASS article on krzzjn.com (`cnh-640`) |
+| Battle of Taierzhuang (its data section) | Fought: 23 March – 7 April 1938; Xuzhou lost: 19 May 1938; Claimed toll: Up to 20,000 Japanese casualties, by early Chinese reports | the card’s sources (`cnh-641`) |
+| the Battle of Taierzhuang | 23 March – 7 April 1938; Japanese withdrawal from the evening of 6 April | Zhao and Cong; Jiang (`cnh-641`) |
+| 1938 Yellow River flood (its data section) | Dyke broken: 9 June 1938; Breach closed: 15 March 1947; Death toll: 893,303 over the whole flood, by a 1948 study | the card’s sources (`cnh-642`) |
+| the Yellow River dyke broken / the breach closed | 9 June 1938 / 15 March 1947 | Muscolino; Mantle (p. 19) (`cnh-642`) |
+| Wang Jingwei regime (its data section) | Inaugurated: 30 March 1940; Japan’s treaty: 30 November 1940; Dissolved: 16 August 1945 | the card’s sources (`cnh-643`) |
+| the Wang Jingwei regime inaugurated / recognised by Japan / dissolved | 30 March 1940 / 30 November 1940 / 16 August 1945 | Yang; Tokyo tribunal; Jing (`cnh-643`) |
+| Hundred Regiments Offensive (its data section) | Fought: 20 August – 5 December 1940; Claimed toll: 20,645 Japanese casualties, by the Eighth Route Army’s count | the card’s sources (`cnh-644`) |
+| the Hundred Regiments Offensive | 20 August – 5 December 1940 (Japanese record: to 3 December) | Van Slyke; Li Jun; Japanese Monograph 70 (`cnh-644`) |
+| Jin-Cha-Ji Border Region (its data section) | Moved to Fuping: 18 November 1937; Government: 10 January 1938; Assembly met: 1943 | the card’s sources (`cnh-645`) |
+| the Jin-Cha-Ji base begun / Fuping reached / its first government / its assembly | October 1937 / 18 November 1937 / 10 January 1938 / 1943 | Mao’s editors; 12371.cn; Opper (`cnh-645`) |
+| New Fourth Army incident (its data section) | Attacked: 6 January 1941; Army abolished: 17 January 1941; Army rebuilt: 20 January 1941; Forces: 9,000 Communists, 80,000 Nationalists, by the Communist account | the card’s sources (`cnh-646`) |
+| Attack | 6 January 1941 | China Daily; FRUS 1941 v5 d513 (`cnh-646`) |
+| Army abolished | 17 January 1941 | Mao, statement of 22 January (`cnh-646`) |
+| Army rebuilt | 20 January 1941 | Mao, order of 20 January (`cnh-646`) |
+| Burma Road (its data section) | Built: December 1937 – 1938; Closed: 18 July – 18 October 1940; Cut: 29 April 1942; Road reopened: 4 February 1945 | the card’s sources (`cnh-647`) |
+| Burma Road closed | 18 July – 18 October 1940 | Khin; Hansard 18 July 1940 (`cnh-647`) |
+| Burma Road cut | 29 April 1942 | Romanus and Sunderland 1953, 134 (`cnh-647`) |
+| Joseph Stilwell (its data section) | Birth: 19 March 1883; Commanded CBI: 1942 – 1944; Recalled: 18 October 1944 (age 61); Death: 12 October 1946 (age 63) | the card’s sources (`cnh-648`) |
+| Stilwell recalled | 18 October 1944 | Romanus and Sunderland 1956, 468 (`cnh-648`) |
+| Operation Ichi-Go (its data section) | Began: 17 April 1944; Ended: 10 December 1944; Japanese force: About 510,000, by a Chinese study | the card’s sources (`cnh-649`) |
+| Operation Ichi-Go | 17 April – 10 December 1944 | JM-72, 47, 130 (`cnh-649`) |
+| Unit 731 (its data section) | Experiments: 1933 – 1945; Established: 1936; Killed: At least 3,000, by a defendant’s testimony | the card’s sources (`cnh-650`) |
+| Unit 731 established | 1936; experiments from 1933; Pingfang from 1939 | Tsuneishi 2005 (`cnh-650`) |
+| Chinese famine of 1942–1943 (its data section) | Famine: Autumn 1942 – spring 1943; Press report: 1 February 1943; Relief by rail: April 1943; Deaths: Under 1 million to 5 million, estimates differ | the card’s sources (`cnh-651`) |
+| Chinese famine of 1942–1943 | worst autumn 1942 – spring 1943 (wheat ready late May 1943); report 1 February 1943; suspension after the 2 February editorial; relief by rail reported 10 April 1943 | Baker; FRUS 1943 China docs 162, 178 (`cnh-651`) |
+| refugee crisis (its data section) | Mass flight: 13 August 1937; Relief body: 27 April 1938; Postwar report: End of 1946; Uprooted: 20 million to nearly 100 million, estimates differ | the card’s sources (`cnh-652`) |
+| Refugee crisis | flight from 13 August 1937; National Relief Commission 27 April 1938; report of 82,210,158 at end of 1946 | Polit; China Handbook 1937–1945; Fu 2024 (`cnh-652`) |
+| Nanjing surrender ceremony (its data section) | Terms handed: 21 – 23 August 1945; Signed: 9 September 1945, 9 a.m.; Troops covered: More than 1.28 million | the card’s sources (`cnh-653`) |
+| Nanjing surrender ceremony | 9 September 1945, 9 a.m.; Zhijiang talks 21–23 August 1945; Taiwan 25 October 1945 | China Handbook; Beijing Review; Fujii; ROC foreign ministry (`cnh-653`) |
+| Four Policemen (its data section) | Proposed: 29 May 1942; Set out: 29 November 1943; Chinese talks: 29 September – 7 October 1944; UN established: 24 October 1945 | the card’s sources (`cnh-654`) |
+| Four Policemen | 29 May 1942; 29 November 1943; Chinese phase 29 September – 7 October 1944; Charter in force 24 October 1945 | FRUS; UN (`cnh-654`) |
+| Nanjing Massacre Memorial Hall (its data section) | Opened: 15 August 1985; Expanded: 13 December 2007; First state rite: 13 December 2014 | the card’s sources (`cnh-655`) |
+| Nanjing Massacre Memorial Hall | opened 15 August 1985; second phase 15 August 1995; third 13 December 2007; memorial day decided 27 February 2014; first state rite 13 December 2014; victory hall 7 December 2015 | the hall’s history; Chinese embassy; Matson (`cnh-655`) |
+| People's Republic of China (its data section) | Proclaimed: 1 October 1949; Constitution: 4 December 1982, the fourth; Last amended: 11 March 2018; Population: About 1.405 billion on the mainland, end of 2025 | the card’s sources (`cnh-656`) |
+| First constitution of the PRC | 20 September 1954 | Steiner, APSR 1955 (cnh-656 source 6) (`cnh-656`) |
+| Present constitution of the PRC | 4 December 1982; last amended 11 March 2018 | cnh-656 source 1 (`cnh-656`) |
+| Land Reform Movement (its data section) | Law: Adopted 28 June 1950, promulgated 30 June; Completed: Mostly by winter 1952; Land given out: About 47 million ha (115 million acres) | the card’s sources (`cnh-657`) |
+| Agrarian Reform Law | adopted 28 June 1950, promulgated 30 June 1950; reform basically complete by winter 1952 | cnh-657 source 1 (`cnh-657`) |
+| Campaign to Suppress Counterrevolutionaries (its data section) | Directive: 10 October 1950; Campaign: 1950 – 1953; Executed: Over 712,000, by a 1954 official report; Target: About 1 person in every 1,000 | the card’s sources (`cnh-658`) |
+| Campaign to Suppress Counterrevolutionaries | directive 10 October 1950; 1950 – 1953 | cnh-658 source 2, source 3 (`cnh-658`) |
+| People's Volunteer Army (its data section) | Crossed Yalu: 19 October 1950; Armistice: 27 July 1953; Last to leave: 26 October 1958; Dead: 197,653 in China’s count; American estimates higher | the card’s sources (`cnh-659`) |
+| People’s Volunteer Army | ordered 8 October 1950; crossed the Yalu 19 October 1950; first battle 25 October 1950; last troops home 26 October 1958 (the farewell in Pyongyang was on 25 October) | cnh-659 source 1, source 2, source 7 (`cnh-659`) |
+| First Five-Year Plan (its data section) | Years covered: 1953 – 1957; Adopted: 30 July 1955; Soviet projects: 156 agreed, 150 completed; Industry growth: 18% a year officially; 14.4% by another estimate | the card’s sources (`cnh-660`) |
+| First Five-Year Plan (China) | 1953 – 1957, adopted 30 July 1955 | cnh-660 source 1 (`cnh-660`) |
+| Socialist transformation (its data section) | General line: 15 June 1953; Speeded up: 31 July 1955; Co-operatives: 91.2% of rural households by May 1956; Interest ended: September 1966 | the card’s sources (`cnh-661`) |
+| socialist transformation: general line / public / approved | 15 June 1953 / September 1953 / February 1954 | So; Party history page (`cnh-661`) |
+| Mao’s speed-up speech | 31 July 1955 | Mao, vol. 5 (`cnh-661`) |
+| fixed interest ended | September 1966 | Beijing Review 1979 no. 7 (`cnh-661`) |
+| Hundred Flowers Campaign (its data section) | Slogan proposed: 28 April 1956; Mao’s speech: 27 February 1957; Views aired: 8 May – 7 June 1957 | the card’s sources (`cnh-662`) |
+| Hundred Flowers: slogan proposed / formally put forward | 28 April / 2 May 1956 | Party history page (`cnh-662`) |
+| party forums for outsiders | 8 May – 3 June 1957 | Zhu thesis; Party chronicle (`cnh-662`) |
+| Anti-Rightist Campaign (its data section) | Launched: 8 June 1957; Ended: Summer 1958; Review finished: End of 1981; People labelled: About 550,000 | the card’s sources (`cnh-663`) |
+| Anti-Rightist Campaign: launched / ended / labels lifted / review finished | 8 June 1957 / summer 1958 / 1978 / end of 1981 | Party history page (`cnh-663`) |
+| Great Leap Forward (its data section) | Began: May 1958; Famine: 1959 – 1961; Stopped: Winter 1960; Excess deaths: 16.5 to 45 million, by different estimates | the card’s sources (`cnh-664`) |
+| Great Leap Forward: general line / stopped / famine | May 1958 / winter 1960 / 1959–1961 | Party history page; Meng, Qian and Yared (`cnh-664`) |
+| people's commune (its data section) | Resolution: 29 August 1958; Townships back: 4 December 1982; Split ordered: 12 October 1983; Fully replaced: 4 June 1985 | the card’s sources (`cnh-665`) |
+| people’s communes: resolution / township governments restored in law / separation ordered / completed | 29 August 1958 / 4 December 1982 / 12 October 1983 / reported 4 June 1985 | Peking Review; constitution; Party chronicle (`cnh-665`) |
+| Great Chinese Famine (its data section) | Famine: 1959 – 1961; Deaths peaked: Spring 1960; Deaths (est.): 16.5 to 45 million, estimates differ | the card’s sources (`cnh-666`) |
+| Great Chinese Famine | 1959 – 1961 (official definition and most studies); 1958 – 1962 in some books; peak spring 1960 | Meng, Qian and Yared 2015; Ó Gráda 2013 (`cnh-666`) |
+| Lushan Conference (its data section) | Met: 2 July – 16 August 1959; Peng’s letter: 14 July 1959; Mao’s attack: 23 July 1959; Peng replaced: 17 September 1959, by Lin Biao | the card’s sources (`cnh-667`) |
+| Lushan Conference | enlarged Politburo 2 July – 1 August, Eighth Plenum 2 – 16 August 1959; Lin Biao minister 17 September 1959 | Party chronicle 1959 (`cnh-667`) |
+| Sino-Soviet split (its data section) | Rift opened: February 1956, over Stalin; Experts recalled: 16 July 1960; Border clashes: 2 and 15 March 1969; Relations mended: 16 May 1989 | the card’s sources (`cnh-668`) |
+| Sino-Soviet split | February 1956 (Khrushchev’s speech) – 16 May 1989 (normalisation); bomb refused 20 June 1959; experts recalled 16 July 1960; clashes 2 and 15 March 1969 | Dong Wang; Luan; Lüthi 2012; Novosti 1989 (`cnh-668`) |
+| Seven Thousand Cadres Conference (its data section) | Met: 11 January – 7 February 1962; Liu’s speech: 27 January 1962; Mao’s speech: 30 January 1962, accepting the main blame; Attended: More than 7,000 officials | the card’s sources (`cnh-669`) |
+| Seven Thousand Cadres Conference | 11 January – 7 February 1962; Liu 27 January; Mao 30 January; Deng 6 February | Liu Shaoqi, Selected Works 2, n. 189; marxists.org texts (`cnh-669`) |
+| Cultural Revolution (its data section) | Launched: 16 May 1966; Ended: October 1976; Party’s verdict: 27 June 1981; Deaths (est.): 500,000 to 8 million, estimates differ | the card’s sources (`cnh-670`) |
+| Cultural Revolution | 16 May 1966 (circular) – October 1976; Sixteen Points adopted 8 August 1966 | Circular; Peking Review; 1981 resolution (`cnh-670`) |
+| Red Guards (its data section) | Name adopted: 29 May 1966, by one member’s account; First rally: 18 August 1966; Last rally: 25 – 26 November 1966; Crowds: 11 million at eight rallies, official press count | the card’s sources (`cnh-671`) |
+| Red Guards: name adopted | 29 May 1966 (memoir); posters signed so by 2 June 1966 | Luo Xiaohai (`cnh-671`) |
+| First and last rallies | 18 August / 25–26 November 1966 | Peking Review 1966 no. 49 (`cnh-671`) |
+| Quotations from Chairman Mao Tse-tung (its data section) | First issued: 1 May 1964; Revised: 1 August 1965, with 427 extracts in 33 chapters; Copies: Just over 1 billion official volumes, 1966 – 1969, estimated; Withdrawn: 12 February 1979 | the card’s sources (`cnh-672`) |
+| Quotations: first edition / revised / foreword / withdrawn | 1 May 1964 / 1 August 1965 / 16 December 1966 / 12 February 1979 | agree with the table in china-chronology.md (`cnh-672`) |
+| Down to the Countryside Movement (its data section) | Mass phase: 1968 – 1980; Mao’s call: 22 December 1968; Sent: About 17 million; most estimates 17 – 20 million | the card’s sources (`cnh-673`) |
+| Down to the Countryside Movement | mass phase 1968–1980; directive printed 22 December 1968 | Xu, Fiskesjö (`cnh-673`) |
+| Entrance examinations restored | 1977 | Fiskesjö (`cnh-673`) |
+| Lin Biao (its data section) | Birth: 5 December 1907; Defence minister: 17 September 1959 (age 51); Named successor: 14 April 1969 (age 61); Death: 13 September 1971 (age 63) | the card’s sources (`cnh-674`) |
+| Lin Biao: defence minister | 17 September 1959 | Peking Review 1959 no. 38 (also the Party chronicle) (`cnh-674`) |
+| Lin Biao named successor | 14 April 1969 | party constitution (`cnh-674`) |
+| Death | 13 September 1971, near Öndörkhaan | Party biography; SCMP (`cnh-674`) |
+| Gang of Four (its data section) | Arrested: 6 October 1976; Tried: 20 November 1980 – 25 January 1981 | the card’s sources (`cnh-675`) |
+| Gang of Four arrested / tried / sentenced / commuted | 6 October 1976 / 20 November 1980 – 25 January 1981 / 25 January 1981 / 25 January 1983 | Party; Beijing Review; Christian Science Monitor (`cnh-675`) |
+| Toll in the indictment | 729,511 persecuted, 34,800 dead | Beijing Review 1980 no. 48, p. 19 (`cnh-675`) |
+| Shanghai Communiqué (its data section) | Visit: 21 – 28 February 1972; Issued: 27 February 1972; Relations begin: 1 January 1979 | the card’s sources (`cnh-676`) |
+| Shanghai Communiqué | 27 February 1972 (published in China 28 February); visit 21–28 February 1972; relations 1 January 1979 | FRUS document 203; Chinese embassy; CRS (`cnh-676`) |
+| Hua Guofeng (its data section) | Birth: 16 February 1921; Premier: 7 April 1976 – September 1980 (age 55); Party chairman: 7 October 1976 – 29 June 1981 (age 55); Death: 20 August 2008 (age 87) | the card’s sources (`cnh-677`) |
+| Hua Guofeng | premier 7 April 1976 – September 1980; party chairman 7 October 1976 – 29 June 1981 | CIA 1977; Xinhua 2008; Beijing Review 27, 1981 (`cnh-677`) |
+| Deng Xiaoping (its data section) | Birth: 22 August 1904; Reform begins: December 1978 (age 74); Military chair: June 1981 – November 1989 (age 76); Death: 19 February 1997 (age 92) | the card’s sources (`cnh-678`) |
+| Deng Xiaoping | 22 August 1904 – 19 February 1997; general secretary September 1956; military commission chairman June 1981 – November 1989 | People’s Daily life (`cnh-678`) |
+| Boluan Fanzheng (its data section) | Period: October 1976 – 27 June 1981; Truth article: 11 May 1978; Third plenum: 18 – 22 December 1978; Cleared: About 3 million officials, by the party’s count | the card’s sources (`cnh-679`) |
+| Boluan Fanzheng | October 1976 – 27 June 1981; truth article 11 May 1978; plenum 18 – 22 December 1978 | Teiwes and Sun; ANU Press 2018; the resolution (`cnh-679`) |
+| Chinese economic reform (its data section) | Third plenum: 18 – 22 December 1978; Wider reform: 20 October 1984; Market economy: 14 November 1993; Growth: Over 9% a year on average (World Bank) | the card’s sources (`cnh-680`) |
+| Reform and opening up | begins 18 – 22 December 1978; decision of 20 October 1984; plenum of 11 – 14 November 1993; no end date set in the sources read | ANU Press 2018; Deng 1984; communiqué 1993 (`cnh-680`) |
+| household responsibility system (its data section) | Secret pact: December 1978; Endorsed: 1 January 1982; 15-year terms: January 1984; 30 more years: 5 November 1993 | the card’s sources (`cnh-681`) |
+| Household contracts accepted by Document No. 1 | 1 January 1982 | Beijing Review 2007 no. 10; party chronicle 1982 (`cnh-681`) |
+| Contract term 15 years or more | January 1984 (party chronicle: 1 January 1984) | Davis et al. 1997 (`cnh-681`) |
+| Term extended a further 30 years | 5 November 1993 | party chronicle 1993 (`cnh-681`) |
+| special economic zone (its data section) | Decided: 15 July 1979; Zone law: 26 August 1980; Hainan added: 13 April 1988; Tax rate: 15%, against 30% for Chinese firms | the card’s sources (`cnh-682`) |
+| Decision to try special zones | 15 July 1979 | party chronicle 1979 (`cnh-682`) |
+| Name ‘special economic zone’ | 16 May 1980 | party chronicle 1980; CGTN (`cnh-682`) |
+| Guangdong zone regulations | 26 August 1980 | text of the regulations (`cnh-682`) |
+| Hainan province and zone | 13 April 1988 | Beijing Review 1988 no. 18 (`cnh-682`) |
+| one-child policy (its data section) | Open letter: 25 September 1980; Harshest year: 1983, with 14.4 million abortions; Two children: 1 January 2016; Births averted: 400 million, an official claim still disputed | the card’s sources (`cnh-683`) |
+| National Population and Family Planning Law | adopted 29 December 2001, in force 1 September 2002 | text at CECC (`cnh-683`) |
+| Three-child policy announced | 31 May 2021 | CECC 2022 (`cnh-683`) |
+| Tiananmen Square protests of 1989 (its data section) | Began: 15 April 1989; Martial law: 20 May 1989; Crackdown: 3 – 4 June 1989; Deaths: Hundreds to thousands; officially over 200 people | the card’s sources (`cnh-684`) |
+| Troops open fire on the way to the square | after 10 p.m., 3 June 1989 | Brown 2021, xxiii (`cnh-684`) |
+| southern tour (its data section) | Talks: 18 January – 21 February 1992; Circulated: 28 February 1992; Congress backing: 12 October 1992 | the card’s sources (`cnh-685`) |
+| Deng leaves Beijing | 17 January 1992 | Carter 2021 (`cnh-685`) |
+| Talks endorsed by the Politburo | 9–10 March 1992 | party chronicle 1992 (`cnh-685`) |
+| 14th Party Congress opens, socialist market economy | 12 October 1992 | party chronicle 1992 (`cnh-685`) |
+| Protocol on the Accession of the People's Republic of China (its data section) | Bid opened: 10 July 1986; Approved: 10 November 2001; Joined: 11 December 2001; Key promise: Trading rights for all enterprises within 3 years | the card’s sources (`cnh-686`) |
+| China and the WTO | applied to GATT 10 July 1986; US agreement 15 November 1999; approved 10 November 2001; signed 11 November; member 11 December 2001 | Lai; USTR; WTO (`cnh-686`) |
+| Chinese Taipei in the WTO | member 1 January 2002 | WTO (`cnh-686`) |
+| floating population (its data section) | Towns opened: 1984; Custody ended: 1 August 2003; 2020 census: 375.8 million people | the card’s sources (`cnh-687`) |
+| Floating population | 1984 town registration; 1985 temporary residence; census 1 November 2020: 375.8 million | Chan; NBS (`cnh-687`) |
+| Custody and repatriation | Sun Zhigang died 20 March 2003; rules adopted 18 June; in force 1 August 2003 | Amnesty; CECC (`cnh-687`) |
+| hukou (its data section) | Urban rules: 16 July 1951; National rules: 9 January 1958; Types abolished: 24 July 2014 | the card’s sources (`cnh-688`) |
+| Hukou | cities 1951; countryside 1955; national regulation 9 January 1958; opinion dated 24 July 2014, published 30 July 2014 | Chan; Chan and Zhang; State Council (`cnh-688`) |
+| handover of Hong Kong (its data section) | Agreement signed: 19 December 1984; Basic Law: 4 April 1990; Handover: 1 July 1997; Promise: Way of life unchanged for 50 years | the card’s sources (`cnh-689`) |
+| Joint Declaration | signed 19 December 1984; in force 27 May 1985; registered at the UN 12 June 1985 | CMAB (`cnh-689`) |
+| Handover | 1 July 1997 | Joint Declaration (`cnh-689`) |
+| Basic Law | adopted 4 April 1990 | 2014 white paper (`cnh-689`) |
+| National security law | passed 30 June 2020 | CRS (`cnh-689`) |
+| Belt and Road Initiative (its data section) | Land route: 7 September 2013; Sea route: 3 October 2013; Action plan: 28 March 2015; Members: Over 150 countries by June 2023, Beijing says | the card’s sources (`cnh-690`) |
+| Belt and Road | belt 7 September 2013, Astana; road 3 October 2013, Jakarta; plan 28 March 2015; Party constitution 24 October 2017 | speeches; NDRC; ANU Press (`cnh-690`) |
+| Government-General of Taiwan (its data section) | Ceded: 17 April 1895; Decree powers: March 1896; Civilian head: 29 October 1919, Den Kenjirō; Ended: 25 October 1945 | the card’s sources (`cnh-691`) |
+| Taiwan transferred to Japan | 2 June 1895 by document off Keelung | Takekoshi 12–14 (`cnh-691`) |
+| Den Kenjirō takes office | 29 October 1919 | Goto 2012, 530 (`cnh-691`) |
+| Musha | 27 October 1930 | Barclay 2021 (`cnh-691`) |
+| Retrocession Day (its data section) | Surrender: 25 October 1945; Holiday law: 28 May 2025; Beijing’s day: voted 24 October 2025 | the card’s sources (`cnh-692`) |
+| Retrocession Day named | 1946 by the ROC government | Office of the President 2011 (`cnh-692`) |
+| Commemoration Day of Taiwan’s Restoration | voted 24 October 2025 | Xinhua (`cnh-692`) |
+| February 28 incident (its data section) | Spark: 27 February 1947; Revolt spread: 28 February 1947; Troops landed: 8 March 1947; Death toll: 18,000 – 28,000 by one official estimate; disputed | the card’s sources (`cnh-693`) |
+| February 28 incident | spark 27 February, landing 8 March, purge ended 16 May 1947 | Memorial Foundation of 228 (`cnh-693`) |
+| Lee Teng-hui’s apology | 1995 | Shih 2014 (President Lai’s 2026 speech puts a first apology in 1996) (`cnh-693`) |
+| White Terror (its data section) | Period: 1949 – 1987, or to 1992 by another count; Rebellion law: in force 21 June 1949; Compensation: rules of 17 June 1998; Victims: About 20,000 to 200,000, by differing counts | the card’s sources (`cnh-694`) |
+| White Terror | 1949–1987; to 1992 by the National Human Rights Museum; 1948–1991 on the government’s portal | Li; NHRM; taiwan.gov.tw (`cnh-694`) |
+| Statutes for the Punishment of Rebellion | passed 24 May, in force 21 June 1949, ended 22 May 1991 | NHRM (`cnh-694`) |
+| Martial law in Taiwan (its data section) | Declared: 19 May 1949; Lifted: 15 July 1987; Outlying islands: until 6 November 1992 | the card’s sources (`cnh-695`) |
+| Martial law in Taiwan | promulgated 19 May, in force 20 May 1949; proclaimed ended 14 July, lifted 15 July 1987 | NHRM; Taiwan Communiqué 31 (`cnh-695`) |
+| Kinmen and Matsu | last day 6 November 1992, so free of it from 7 November | redress Act (`cnh-695`) |
+| Taiwan Miracle (its data section) | Land reform: 1949 – 1953; US aid: 1951 – 1965; Growth: 8.8% a year, 1953 – 1986 | the card’s sources (`cnh-696`) |
+| Taiwan aid | obligations ended 30 June 1965 | Jacoby evaluation (`cnh-696`) |
+| Kaohsiung Export Processing Zone | opened 3 December 1966 | UNIDO paper (`cnh-696`) |
+| Wild Lily student movement (its data section) | Sit-in: 16 – 22 March 1990; Conference: 28 June – 4 July 1990; Old Assembly: Its members retired by 31 December 1991; Direct vote: 23 March 1996 | the card’s sources (`cnh-697`) |
+| J.Y. Interpretation No. 261 | 21 June 1990 | Kuo and Chen (`cnh-697`) |
+| National Affairs Conference | 28 June – 4 July 1990 | Taiwan Communiqué 45 (`cnh-697`) |
+| Cross-Strait relations (its data section) | Divided: December 1949; Koo–Wang talks: 27 – 29 April 1993; Thaw: 2008 – 2016 | the card’s sources (`cnh-698`) |
+| Koo–Wang talks | 27 – 29 April 1993, Singapore | Ma Ying-jeou, 2012 (`cnh-698`) |
+| Ma–Xi meeting | 7 November 2015, Singapore | Office of the President (`cnh-698`) |
+| Taiwanese identity (its data section) | Martial law ends: 1987; Taiwanese only: 17.6% in 1992, 63.1% in June 2026; Both: 46.4% in 1992, 30.7% in June 2026; Chinese only: 25.5% in 1992, 2.5% in June 2026 | the card’s sources (`cnh-699`) |
+| Taiwan identity survey (NCCU) | June 2026: 63.1 / 30.7 / 2.5 | Election Study Center (`cnh-699`) |
+| political status of Taiwan (its data section) | Cairo statement: 1 December 1943; Peace treaty: 8 September 1951, in force 28 April 1952; UN seat: 25 October 1971 | the card’s sources (`cnh-700`) |
+| Cairo Declaration | text 26 November, released 1 December 1943 | FRUS d343 (`cnh-700`) |
 
 ## The imperial state, society and the peoples (the eighth hundred)
 
@@ -1126,7 +1286,7 @@ Wang Yangming (`cnh-528`); the Treaty of Nanking 29 August 1842 (`cnh-562`); the
 | the fish-scale registers: the survey / the later survey | 1379 / 1581 | Yee; Ray Huang (`cnh-807`) |
 | the ban liang first cast / the standard coin / the four-zhu coin / last issued | c. 340 BCE / 221 BCE / 175 BCE / 118 BCE | Thierry; Pollard and Liu (`cnh-809`; 221 with `cnh-191`) |
 | the Great Ming Treasure Note: the office / first issued / the silver tax | 1374 / 1375 / 1436 | Theobald; Horesh (`cnh-810`; 1436 with `cnh-523`) |
-| sycee: taxes paid in silver / abolished with the tael | 1581 / 1933 | Sun et al.; the cited studies (`cnh-811`; with `cnh-522`, `cnh-523`) |
+| sycee: southern tax grain in silver / silver taxes empire-wide / abolished with the tael | 1436 / 1581 / 1933 | the *Mingshi*; Sun et al.; the cited studies (`cnh-811`; with `cnh-522`, `cnh-523`) |
 | Hankou: the river shifted / the office moved / opened to trade / walled | 1465 – 1470 / 1613 / 9 March 1861 / 1864 | Ren et al.; Li and Zhang; Mayers (`cnh-812`) |
 | the caoyun: the canal rebuilt / sea transport / the late shipments | 1411 / 1826 / 1902 – 1905 | the cited studies; Morse (`cnh-813`) |
 | the Sogdian Ancient Letters written / found | c. 313 CE / 1907 | Sims-Williams; Livshits (`cnh-814`) |
@@ -1480,7 +1640,7 @@ cnh-616: 1886; 1928; 1949; 1976
 cnh-648: 1883; 1942; 1944; 1946
 cnh-674: 1907; 1959; 1969; 1971
 cnh-677: 1921; 1976; 1981; 2008
-cnh-678: 1904; 1920; 1926; 1978; 1997
+cnh-678: 1904; 1978; 1981; 1989; 1997
 cnh-733: 442; 466; 476; 490
 cnh-781: 1550; 1571; 1578
 cnh-805: 1521; 1578; 1595
@@ -1780,7 +1940,7 @@ cnh-804: 246; 95; 1932
 cnh-807: 1379; 1581
 cnh-809: 340; 221; 175; 118
 cnh-810: 1374; 1375; 1436
-cnh-811: 1581; 1933
+cnh-811: 1436; 1581; 1933
 cnh-812: 1465; 1470; 1613; 1861; 1864
 cnh-813: 1411; 1826; 1902; 1905
 cnh-814: 313; 1907
