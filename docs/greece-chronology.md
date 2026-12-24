@@ -1171,152 +1171,251 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Alexandria: Founded | 331 BCE | Luisa Ferro and Giulio Magli, “The Astronomical Orientation of the Urban Plan of… (`gr-801`) |
-| Alexandria: data section | founded April 331 BCE; Ptolemaic rule 323 – 30 BCE; taken by Augustus 30 BCE | Strabo 17.1.10; Mark, World History Encyclopedia (`gr-801`) |
-| Library of Alexandria | founded under Ptolemy I (304 – 282 BCE) or his son; Caesar's fire 48 BCE; Aurelian's recapture 273 CE; the Serapeum destroyed 391 CE; the tale of 642 CE a later invention | Berti and Costa; Bagnall 2002 (`gr-802`) |
-| Alexandria: Ptolemaic rule | 323 – 30 BCE | Joshua J. Mark, “Alexandria, Egypt,” World History Encyclopedia, accessed 23 October 2026, (`gr-801`) |
-| Archimedes: The Method found; Conon of Samos | The Method found in a 10th century palimpsest, summer 1906; Conon of Samos born c. 280 BCE, died c. 220 BCE | O’Connor and Robertson, MacTutor “Archimedes of Syracuse” and “Conon of Samos” (`gr-819`) |
-| Stoicism: its heads and teachers | founded c. 300 BCE; Cleanthes c. 331 – c. 232 BCE (Loeb heading of Diogenes Laertius 7.168); Chrysippus head c. 230 – 206 BCE; Diogenes of Babylon at Rome 155 BCE; Epictetus expelled from Rome 93 CE; Marcus Aurelius emperor 161 – 180 CE | Durand, Shogry and Baltzly, SEP “Stoicism”; Pigliucci, IEP “Stoicism” (`gr-838`) |
-| Epicurus and his school | born 341 BCE; to Athens 323 BCE; Colophon 321 BCE; Mytilene and Lampsacus c. 311 BCE; the Garden 307/06 BCE; died 270 BCE (the Loeb heading prints 271); Philodemus c. 110 – c. 30 BCE; Herculaneum buried 79 CE; Diogenes of Oenoanda 2nd century CE | Konstan, SEP “Epicurus”; Blank, SEP “Philodemus” (`gr-841`) |
-| Epicurus: data section | born February 341 BCE; back at Athens 307/06 BCE (age 34–35); died 270 BCE, or 271 BCE | Konstan, SEP “Epicurus”; Diogenes Laertius 10.1–16 (`gr-842`) |
-| Actium campaign | Antony and Cleopatra towards Greece 32 BCE; Agrippa in the western Peloponnese early 31 BCE; the battle 2 September 31 BCE; siege of Alexandria and the suicides 30 BCE | Lendering, Livius “Actium (31 BCE)” (`gr-874`) |
-| Cleopatra VII: her life | born December 70 or January 69 BCE; came to the throne 51 BCE; beaten near Pelusium 48 BCE; sole ruler and Caesarion born 23 June 47 BCE; in Rome 46 BCE; back in Egypt 44 BCE; met Antony at Tarsus 41 BCE; the twins born 40 BCE; "new Isis" 34 BCE; Actium 31 BCE; death reported 12 August 30 BCE | Lendering, Livius “Cleopatra VII Philopator” (`gr-876`) |
-| Zeus in the Linear B tablets | Knossos and Pylos palace period c. 1400 – 1200 BCE; the Khania honey tablet 13th century BCE | Palaima, “Appendix One: Linear B Sources” (`gr-890`) |
-| Hera: data section and sanctuaries | Hesiod’s Theogony c. 700 BCE; the large Samian sanctuary 7th century BCE | Hesiod, Theogony 921–929; Holmberg on O’Brien, BMCR 1995.02.04 (`gr-891`) |
-| Demeter: data section and the hymn | Hesiod’s Theogony c. 700 BCE; the Homeric Hymn to Demeter, lines 1–495 | Hesiod, Theogony 912–914; Homeric Hymn to Demeter 1–495, trans. Evelyn-White (`gr-893`) |
-| Hades: data section | Hesiod’s Theogony c. 700 BCE | Hesiod, Theogony 453–458; Howe on Edwards, BMCR 2005.09.13 (`gr-895`) |
-| Athena: Itonia at Coronea | Agorakritos’ statue for the temple after 447 BCE | Tufano on Lalonde, BMCR 2020.06.06 (`gr-896`) |
-| Artemis: Ephesus | the rebuilt temple admired until 263 CE; the mysteries mid-4th century BCE to mid-3rd century CE | Santi on Léger, BMCR 2019.07.33; Wendt on Rogers, BMCR 2013.10.05 (`gr-898`) |
-| Pharos of Alexandria: Built | c. 300 – 280 BCE | Mark Cartwright, “Lighthouse of Alexandria,” World History Encyclopedia, accessed 23… (`gr-804`) |
-| Pharos of Alexandria: Ruins last seen | 1420 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 23… (`gr-804`) |
-| Pharos of Alexandria: Dive survey | from 1994 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 23… (`gr-804`) |
-| Demetrius of Phalerum: Rules Athens | 317 – 307 BCE | Delfim F. Leão, “Plutarch on Demetrius of Phalerum: The Intellectual, the Legislator and… (`gr-805`) |
-| Demetrius of Phalerum: Goes to Egypt | after 297 BCE | Delfim F. Leão, “Plutarch on Demetrius of Phalerum: The Intellectual, the Legislator and… (`gr-805`) |
-| Aetia: Books 1 – 2 | c. 270 BCE | Callimachus, Aetia fr. 1 with the Scholia Florentina, trans. C. A. Trypanis and Frank… (`gr-808`) |
-| Aetia: Books 3 – 4 | from 245 BCE | Callimachus, Aetia fr. 1 with the Scholia Florentina, trans. C. A. Trypanis and Frank… (`gr-808`) |
-| Archimedes: Died | 212 BCE | Thomas L. Heath, The Works of Archimedes (Cambridge: Cambridge University Press, 1897),… (`gr-819`) |
-| Archimedes: Palimpsest found | 1906 | Exploratorium, “Ancient Writings Revealed! About,” accessed 23 October 2026, (`gr-819`) |
-| siege of Syracuse (213–212 BCE): Date | 213 – 212 BCE | Polybius, The Histories 7.2–8, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-821`) |
-| conic section: Credited | c. 360 – 350 BCE | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921),… (`gr-823`) |
-| Aristarchus of Samos: Ptolemy’s date | 281 – 280 BCE | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
-| Aristarchus of Samos: Recent reading | 280 – 279 BCE | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
-| Hipparchus of Nicaea: Observed | 161 – 126 BCE | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921),… (`gr-828`) |
-| precession of the equinoxes | 129 – 128 BCE | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921), 254, (`gr-829`) |
-| Antikythera mechanism: Made: Seiradakis | c. 150 – 100 BCE | John H. Seiradakis, “The Antikythera Mechanism: From the Bottom of the Sea to the… (`gr-835`) |
-| Antikythera mechanism: Made: Iversen | c. 100 – 50 BCE | Paul Iversen and Alexander Jones, “The Back Plate Inscription and Eclipse Scheme of the… (`gr-835`) |
-| Antikythera mechanism: Wrecked | 84 – 67 BCE | John H. Seiradakis, “The Antikythera Mechanism: From the Bottom of the Sea to the… (`gr-835`) |
-| Antikythera mechanism: Recovered | 1901 | Tony Freeth, David Higgon, Aris Dacanalis, Lindsay MacDonald, Myrto Georgakopoulou and… (`gr-835`) |
-| Stoicism | c. 300 BCE | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia of… (`gr-838`) |
-| Zeno of Citium: Founded the Stoa | c. 300 BCE | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia of… (`gr-839`) |
-| Chrysippus: Headed the Stoa | c. 230 – 206 BCE | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia of… (`gr-840`) |
-| Epicureanism | 307/06 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-841`) |
-| Epicurus: Born | 341 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-842`) |
-| Epicurus: Back at Athens | 307/06 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-842`) |
-| Epicurus: Died | 270 BCE | Tim O’Keefe, “Epicurus,” Internet Encyclopedia of Philosophy, accessed 23 October 2026, (`gr-842`) |
-| Epicurus: Also dated | 271 or 270 BCE | Tim O’Keefe, “Epicurus,” Internet Encyclopedia of Philosophy, accessed 23 October 2026, (`gr-842`) |
-| Garden of Epicurus: Opened | 307/06 BCE | R. D. Hicks, Stoic and Epicurean (New York: Charles Scribner’s Sons, 1910), (`gr-843`) |
-| Garden of Epicurus: Founder died | 270 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-843`) |
-| Hellenistic sculpture | 323 – 30 BCE | Kiki Karoglou, “Trends in Hellenistic Sculpture,” in Pergamon and the Hellenistic… (`gr-845`) |
+| Pyrrhonism: Named after | Pyrrho of Elis, c. 365 – 275 BCE | Richard Stoneman, “Early Buddhism and the Greeks,” Karanos 7 (2024): 25–31 (`gr-844`) |
+| Pyrrhonism: Taken up by | Aenesidemus, 1st century BCE | Richard Bett, “Pyrrho,” in The Stanford Encyclopedia of Philosophy, first published 5… (`gr-844`) |
+| Pyrrhonism: Fullest account | Sextus Empiricus, 2nd or 3rd century CE | Benjamin Morison, “Sextus Empiricus,” in The Stanford Encyclopedia of Philosophy, first… (`gr-844`) |
+| Pytheas: Voyage | probably c. 325 BCE | Cameron McPhail, “Reconstructing Eratosthenes’ Map of the World: A Study in Source… (`gr-837`) |
+| Pytheas: Lost book | On the Ocean, written before 300 BCE | Cameron McPhail, “Reconstructing Eratosthenes’ Map of the World: A Study in Source… (`gr-837`) |
+| oikoumene: Strabo’s size | 70,000 by under 30,000 stadia | Strabo, Geography 1.4.2–7, 2.5.6–14, trans. H. C. Hamilton and W. Falconer (London:… (`gr-836`) |
+| human dissection: Practised | c. 300 – 250 BCE, Alexandria | Heinrich von Staden, “The Discovery of the Body: Human Dissection and Its Cultural… (`gr-834`) |
+| human dissection: Revived | 1315 CE, Bologna | Sanjib Kumar Ghosh, “Human Cadaveric Dissection: A Historical Account from Ancient… (`gr-834`) |
+| Erasistratus: Lived | c. 305 – 250 BCE | Ryan C. Fowler, “On the Heart of the Hippocratic Corpus: Its Meaning, Context and… (`gr-833`) |
+| Herophilus: Lived | c. 330 – 260 BCE | Ryan C. Fowler, “On the Heart of the Hippocratic Corpus: Its Meaning, Context and… (`gr-832`) |
+| Philo of Byzantium: Active | c. 250 – 200 BCE, probably | Elena Santagati, “Governing the Emergency: Political Organisation and Social Cohesion in… (`gr-831`) |
+| Ctesibius: Active | c. 270 BCE, under Ptolemy II | Francesco Grillo, “Hero of Alexandria’s Automata: A Critical Edition and Translation,… (`gr-830`) |
+| heliocentrism: Proposed | Before 232 BCE, by Aristarchus of Samos | Joshua David McDermott, “Disturbing the Hearth: Aristarchus’ Heliocentric Universe as… (`gr-827`) |
+| heliocentrism: Upheld | c. 150 BCE, by Seleucus of Seleucia | William H. Stahl, “Aristarchus of Samos,” Complete Dictionary of Scientific Biography… (`gr-827`) |
+| heliocentrism: Revived | 1543 CE, by Copernicus | Sheila Rabin, “Nicolaus Copernicus,” Stanford Encyclopedia of Philosophy, accessed 24… (`gr-827`) |
+| Earth's circumference: Measured by | Eratosthenes, c. 276 – 195 BCE | D. R. Dicks, “Eratosthenes,” in Complete Dictionary of Scientific Biography (Detroit:… (`gr-825`) |
+| Earth's circumference: His result | Eratosthenes made it 250,000 or 252,000 stades | D. R. Dicks, “Eratosthenes,” in Complete Dictionary of Scientific Biography (Detroit:… (`gr-825`) |
+| Earth's circumference: True figure | About 40,000 km, just under 25,000 miles | D. R. Dicks, “Eratosthenes,” in Complete Dictionary of Scientific Biography (Detroit:… (`gr-825`) |
+| Eratosthenes: Birth | c. 276 – 273 BCE, though some put it earlier, Cyrene, in what is now Libya | “Eratosthenes,” Suda epsilon 2898, in Suda On Line: Byzantine Lexicography (`gr-824`) |
+| Eratosthenes: Death | c. 195 – 194 BCE (aged 80 in the Suda), Alexandria, Egypt | “Eratosthenes,” Suda epsilon 2898, in Suda On Line: Byzantine Lexicography (`gr-824`) |
+| Apollonius of Perga: Birth | said to be 246 – 221 BCE, Perga, southern Asia Minor | G. J. Toomer, “Apollonius of Perga,” in Complete Dictionary of Scientific Biography… (`gr-822`) |
+| Apollonius of Perga: Active | late 3rd – early 2nd century BCE | G. J. Toomer, “Apollonius of Perga,” in Complete Dictionary of Scientific Biography… (`gr-822`) |
+| Archimedes' principle: Worked out | before 212 BCE, by Archimedes of Syracuse | Marshall Clagett, “Archimedes,” in Complete Dictionary of Scientific Biography (Charles… (`gr-820`) |
+| Archimedes' principle: Greek text found | 1906 CE, under the writing of a prayer book | William Noel, “Archimedes and Company,” British Academy Review 10 (2007): 46–48 (`gr-820`) |
+| Archimedes' principle: Written in | On Floating Bodies, Book 1 | Marshall Clagett, “Archimedes,” in Complete Dictionary of Scientific Biography (Charles… (`gr-820`) |
+| Euclid's Elements: Compiled | c. 300 BCE, probably at Alexandria | Ivor Bulmer-Thomas, “Euclid: Life and Works,” in Complete Dictionary of Scientific… (`gr-818`) |
+| Euclid's Elements: First printed | 1482 CE, at Venice, in Latin | Thomas L. Heath, trans., The Thirteen Books of Euclid’s Elements, vol. 1, 2nd ed.… (`gr-818`) |
+| Euclid's Elements: Contents | 13 books on plane figures, numbers and solids | J. J. O’Connor and E. F. Robertson, “Euclid of Alexandria,” MacTutor History of… (`gr-818`) |
+| Euclid's Elements: Starts from | definitions, 5 postulates, 5 common notions | Euclid, Elements 1, definitions, postulates and common notions, in Euclid’s Elements,… (`gr-818`) |
+| Euclid: Floruit | c. 300 BCE, birth and death dates unknown | Ivor Bulmer-Thomas, “Euclid: Life and Works,” in Complete Dictionary of Scientific… (`gr-817`) |
+| Euclid: Chief work | the Elements, a textbook in 13 books | J. J. O’Connor and E. F. Robertson, “Euclid of Alexandria,” MacTutor History of… (`gr-817`) |
+| Septuagint: Begun | c. 280 – 250 BCE, most likely at Alexandria | Aleksander Gomola, “The Septuagint – An Ancient Translation with an Impact Spanning over… (`gr-816`) |
+| Septuagint: Finished | by the 2nd century CE, after about four centuries | Johann Cook, “The Septuagint as a Holy Text – The First ‘Bible’ of the Early Church,”… (`gr-816`) |
+| Septuagint: Named after | the 72 translators of a legend | Alison G. Salvesen and Timothy Michael Law, “Preface,” in The Oxford Handbook of the… (`gr-816`) |
+| Argonautica: Written | 3rd century BCE, perhaps 238 BCE | Peter Hulse, “A Commentary on the Argonautica of Apollonius Rhodius, Book 4, 1–481” (PhD… (`gr-810`) |
+| Argonautica: Form | 4 books of hexameter verse | Manos Tsakiris, “From Troy to Colchis: The ‘Argonautic Cycle’ of Apollonius Rhodius,”… (`gr-810`) |
+| Apollonius of Rhodes: Lived under | Ptolemy III, king from 246 BCE | “Lives of the Hellenistic Poets,” with the list of scholars in Oxyrhynchus Papyri… (`gr-809`) |
+| Apollonius of Rhodes: Great work | Argonautica, an epic in 4 books | Apollonius Rhodius, The Argonautica, trans. with an introduction by R. C. Seaton, Loeb… (`gr-809`) |
+| Callimachus: Birth | c. 305 BCE, year disputed, Cyrene | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-807`) |
+| Callimachus: Death | c. 240 BCE, year uncertain | Iiro Laukola, “Macedonian Kings, Egyptian Pharaohs: The Ptolemaic Family in the… (`gr-807`) |
+| Callimachus: Great poem | Aetia, in 4 books | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-807`) |
+| Callimachus: Catalogue | Pinakes, in 120 books | Suda kappa 227, trans. Malcolm Heath, Suda On Line (`gr-807`) |
+| Zenodotus: Appointed | 284 BCE, by one estimate | Joanna Charytoniuk, “Demetriusz z Faleronu a organizacja Musejonu w Aleksandrii,” Studia… (`gr-806`) |
+| Aristarchus of Samothrace: Birth | c. 216 BCE, Samothrace, northern Aegean | Francesca Schironi, “Textual Scholarship in Alexandria – and Beyond,” in The Forerunners… (`gr-815`) |
+| Aristarchus of Samothrace: Head of Library | From c. 153 BCE | Kathleen McNamee, “Aristarchus and ‘Everyman’s’ Homer,” Greek, Roman, and Byzantine… (`gr-815`) |
+| Aristarchus of Samothrace: Homer’s text | c. 150 BCE, copies grow uniform | Francesca Schironi, “Textual Scholarship in Alexandria – and Beyond,” in The Forerunners… (`gr-815`) |
+| Aristarchus of Samothrace: Left Alexandria | After 145 BCE, probably exiled | Ivan Matijašić, “Anatomia del cambiamento: Tolemeo VIII Evergete II, Aristarco di… (`gr-815`) |
+| Aristarchus of Samothrace: Death | c. 144 BCE (age 72), Cyprus | Francesca Schironi, “Textual Scholarship in Alexandria – and Beyond,” in The Forerunners… (`gr-815`) |
+| Pinakes: Length | 120 books, by the Suda | Suda kappa 227, trans. Malcolm Heath, Suda On Line (`gr-814`) |
+| Pinakes: Survives | About 25 fragments, few of them quotations | Monica Berti and Virgilio Costa, “The Ancient Library of Alexandria: A Model for… (`gr-814`) |
+| Hellenistic epigram: Period | 3rd – 1st century BCE | Alan Cameron, “The Garlands of Meleager and Philip,” Greek, Roman, and Byzantine Studies… (`gr-813`) |
+| Hellenistic epigram: The Garland | c. 100 BCE, Meleager’s collection of many poets | Alan Cameron, “The Garlands of Meleager and Philip,” Greek, Roman, and Byzantine Studies… (`gr-813`) |
+| Theocritus: Active | 3rd century BCE | Joan B. Burton, Theocritus’s Urban Mimes: Mobility, Gender, and Patronage (Berkeley:… (`gr-811`) |
+| Theocritus: Praise poem | c. 273 BCE, to Ptolemy II of Egypt | Theocritus, Idylls 15, 16 and 17, trans. J. M. Edmonds, Loeb Classical Library (London:… (`gr-811`) |
+| Mouseion: Founded under | Ptolemy I (304 – 282 BCE), probably | Monica Berti and Virgilio Costa, “The Ancient Library of Alexandria: A Model for… (`gr-803`) |
+| Mouseion: Expulsion | many scholars driven out, 145 BCE | Ivan Matijašić, “Anatomia del cambiamento: Tolemeo VIII Evergete II, Aristarco di… (`gr-803`) |
+| Alexandria: Founding | 331 BCE, on 7 April or in January, disputed | Amelia Carolina Sparavigna, “Alexandria of Egypt and the Archaeoastronomy,” SSRN… (`gr-801`) |
+| Alexandria: Ptolemaic rule | 323 – 30 BCE | Brian Muhs, “The Ptolemaic Period (332–30 BCE),” in The Ancient Egyptian Economy,… (`gr-801`) |
+| Alexandria: Roman conquest | 30 BCE | Brian Muhs, “The Ptolemaic Period (332–30 BCE),” in The Ancient Egyptian Economy,… (`gr-801`) |
+| Library of Alexandria: Founded under | Ptolemy I (304 – 282 BCE), probably | Monica Berti and Virgilio Costa, “The Ancient Library of Alexandria: A Model for… (`gr-802`) |
+| Library of Alexandria: Caesar's fire | 48 BCE | Julia Haig Gaisser, review of The Vanished Library, by Luciano Canfora, Bryn Mawr… (`gr-802`) |
+| Library of Alexandria: Aurelian | Bruchion quarter besieged, 273 CE | MER–RIC Programme, “History,” RIC V/1 Online, accessed 24 December 2026 (`gr-802`) |
+| Library of Alexandria: Serapeum | destroyed in 391 or 392 CE | Jitse H. F. Dijkstra, “Religious Violence in Late Antique Egypt Reconsidered: The Cases… (`gr-802`) |
+| Archimedes: Birth | c. 287 BCE, from a Byzantine report of his age, Syracuse, Sicily | Thomas L. Heath, The Works of Archimedes (Cambridge: Cambridge University Press, 1897),… (`gr-819`) |
+| Archimedes: Death | 212 BCE, killed when Rome took the city, Syracuse, Sicily | Marshall Clagett, “Archimedes,” in Complete Dictionary of Scientific Biography (Charles… (`gr-819`) |
+| Stoicism: Founded | c. 300 BCE, by Zeno of Citium | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia… (`gr-838`) |
+| Epicureanism: School at Athens | 307/306 BCE, founded by Epicurus | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published… (`gr-841`) |
+| Epicurus: Birth | February 341 BCE, Brought up on Samos | Diogenes Laertius, Lives of Eminent Philosophers 10.1–16, trans. R. D. Hicks, Loeb… (`gr-842`) |
+| Epicurus: To Athens | 323 BCE (age 18) | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published… (`gr-842`) |
+| Epicurus: Garden opened | 307/306 BCE (age 34 or 35) | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published… (`gr-842`) |
+| Epicurus: Death | 270 or 271 BCE (age 70 or 71), Athens | Tim O’Keefe, “Epicurus,” Internet Encyclopedia of Philosophy, accessed 24 December 2026 (`gr-842`) |
+| Battle of Actium: Date | 2 September 31 BCE | Attalus, “Fasti from the Reigns of Augustus and Tiberius,” accessed 24 December 2026 (`gr-874`) |
+| Cleopatra VII: her life | born December 70 or January 69 BCE; came to the throne 51 BCE; beaten near Pelusium 48 BCE; sole ruler and Caesarion born 47 BCE, probably in summer (the stone behind 23 June has been re-read, `gr-875`); in Rome 46 BCE; back in Egypt 44 BCE; met Antony at Tarsus 41 BCE; the twins born 40 BCE; "new Isis" 34 BCE; Actium 31 BCE; death reported 12 August 30 BCE | Lendering, Livius “Cleopatra VII Philopator” (`gr-876`) |
+| Zeus: Linear B tablets | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth:… (`gr-890`) |
+| Zeus: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-890`) |
+| Hera: Linear B tablets | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth:… (`gr-891`) |
+| Hera: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-891`) |
+| Demeter: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-893`) |
+| Hades: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-895`) |
+| Athena: Panathenaia | Enlarged in 566 BCE, the usual date | Michael Walbank, review of Goddess and Polis: The Panathenaic Festival in Ancient… (`gr-896`) |
+| Athena: Parthenon | 447 – 432 BCE, her temple in Athens | “The Parthenon,” The Parthenon Frieze, Acropolis Restoration Service (YSMA), Hellenic… (`gr-896`) |
+| Artemis: Ephesus temple | Burnt 356 BCE, then rebuilt more splendidly | Claudia Santi, review of Artemis and Her Cult, by Ruth M. Léger, Bryn Mawr Classical… (`gr-898`) |
+| Pharos of Alexandria: Built | c. 300 – 280 BCE | Isabelle Hairy, “The Qaitbay Underwater Site at Alexandria, Egypt: The Evolution of… (`gr-804`) |
+| Pharos of Alexandria: Final collapse | 1375 CE, by one Arab chronicler | Altan Çetin and Alyagout Yousif Hassan Ahmed, “Memlûkler Döneminde Yıkılışına Kadar Orta… (`gr-804`) |
+| Pharos of Alexandria: Ruins last seen | 1420 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 24… (`gr-804`) |
+| Pharos of Alexandria: Dive survey | from 1994 CE | Centre d’Études Alexandrines, “Harbours: Antiquity,” The Harbours of Alexandria,… (`gr-804`) |
+| Demetrius of Phalerum: Governed Athens | 317 – 307 BCE | Michele Faraguna, “Demetrius of Phalerum and Late Fourth-Century Athenian Society:… (`gr-805`) |
+| Demetrius of Phalerum: Went to Egypt | after 297 BCE | Delfim F. Leão, “Plutarch on Demetrius of Phalerum: The Intellectual, the Legislator and… (`gr-805`) |
+| Demetrius of Phalerum: Statues | 360 in bronze, by one ancient account | Diogenes Laertius, Lives of Eminent Philosophers 5.75–79, trans. R. D. Hicks, Loeb… (`gr-805`) |
+| Aetia: Books 1–2 | c. 270 BCE, by the usual dating | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
+| Aetia: Books 3–4 | from 245 BCE at the earliest | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
+| Aetia: Length | 4 books, about 4,000 to 6,000 lines | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
+| siege of Syracuse (213–212 BCE): Date | 213 – 212 BCE | Pavel Nývlt, “Livy’s Use of Thucydides in His Account of the Siege of Syracuse,”… (`gr-821`) |
+| conic section: First used | c. 360 – 350 BCE, credited to Menaechmus | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921),… (`gr-823`) |
+| conic section: Kepler’s law | 1609 CE, planets move in ellipses | Daniel A. Di Liscia, “Johannes Kepler,” in The Stanford Encyclopedia of Philosophy, ed.… (`gr-823`) |
+| Aristarchus of Samos: Lived | c. 310 – 230 BCE, estimated dates | William H. Stahl, “Aristarchus of Samos,” Complete Dictionary of Scientific Biography… (`gr-826`) |
+| Aristarchus of Samos: Solstice seen | Summer 280 BCE, by him or his school | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
+| Hipparchus of Nicaea: Observed | 147 – 127 BCE, the dates that are certain | G. J. Toomer, “Hipparchus,” Complete Dictionary of Scientific Biography (Charles… (`gr-828`) |
+| precession of the equinoxes: Older records | 294 and 283 BCE, by Timocharis at Alexandria | G. J. Toomer, “Hipparchus,” Complete Dictionary of Scientific Biography (Charles… (`gr-829`) |
+| precession of the equinoxes: Discovery | c. 129 – 128 BCE, by Hipparchus | C. Philipp E. Nothaft, “Criticism of Trepidation Models and Advocacy of Uniform… (`gr-829`) |
+| precession of the equinoxes: Rate | About 1 degree in 72 years | NASA Science Editorial Team, “Milankovitch (Orbital) Cycles and Their Role in Earth’s… (`gr-829`) |
+| precession of the equinoxes: Full circle | About 26,000 years | Andrew Fraknoi, David Morrison and Sidney C. Wolff, Astronomy 2e, §2.2, “Ancient… (`gr-829`) |
+| Antikythera mechanism: Made | disputed: c. 225 – 60 BCE at the widest | Alexander Jones, “The Epoch Dates of the Antikythera Mechanism (With an Appendix on Its… (`gr-835`) |
+| Antikythera mechanism: Wrecked | c. 70 – 50 BCE | Alexander Jones, “The Epoch Dates of the Antikythera Mechanism (With an Appendix on Its… (`gr-835`) |
+| Antikythera mechanism: Raised | 1901 CE, off the island of Antikythera | Alexander Jones, “The Epoch Dates of the Antikythera Mechanism (With an Appendix on Its… (`gr-835`) |
+| Zeno of Citium: Birth | c. 334 BCE, Citium, Cyprus | Christian Vassallo, Emanuele Zimbardi and Fabian Ruge, eds., Fragments of the Early… (`gr-839`) |
+| Zeno of Citium: Founded school | c. 300 BCE, Athens | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia… (`gr-839`) |
+| Zeno of Citium: Death | 262 or 261 BCE (age 72 or 98) | Christian Vassallo, Emanuele Zimbardi and Fabian Ruge, eds., Fragments of the Early… (`gr-839`) |
+| Chrysippus: Birth | c. 280 BCE, Soli or Tarsus, Cilicia | Susanne Bobzien, “Ancient Logic,” in The Stanford Encyclopedia of Philosophy, ed. Edward… (`gr-840`) |
+| Chrysippus: Headed the Stoa | from c. 230 BCE | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia… (`gr-840`) |
+| Chrysippus: Death | 207 or 206 BCE (age 73) | Jeremy Kirby, “Chrysippus,” Internet Encyclopedia of Philosophy, accessed 24 December 2026 (`gr-840`) |
+| Chrysippus: Books | more than 705, says Diogenes Laertius | Diogenes Laertius, Lives of Eminent Philosophers 7.179–86, trans. R. D. Hicks, Loeb… (`gr-840`) |
+| Garden of Epicurus: Bought | 307/306 BCE, by Epicurus | William Morison, “The Garden of Epicurus,” Internet Encyclopedia of Philosophy, accessed… (`gr-843`) |
+| Garden of Epicurus: Left in his will | 270 BCE, to his followers | Llewelyn Morgan and Barnaby Taylor, “Memmius the Epicurean,” Classical Quarterly 67, no.… (`gr-843`) |
+| Hellenistic sculpture: Period | 323 – 30 BCE | Kiki Karoglou, “Trends in Hellenistic Sculpture,” in Pergamon and the Hellenistic… (`gr-845`) |
 
 
 ## Greece under Rome (confirmed by B89 – B92, `gr-846` – `gr-880`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Pyrrhus of Epirus: King of Epirus | 306 – 302 and 297 – 272 BCE | Jona Lendering, “Pyrrhus (2),” Livius.org, accessed 23 October 2026, (`gr-846`) |
-| Pyrrhus of Epirus: King of Macedon | 288 – 284 and 273 – 272 BCE | Jona Lendering, “Pyrrhus (2),” Livius.org, accessed 23 October 2026, (`gr-846`) |
-| Pyrrhus of Epirus: Died | 272 BCE | Jona Lendering, “Pyrrhus (2),” Livius.org, accessed 23 October 2026, (`gr-846`) |
-| Pyrrhic War: Fought | 280 – 275 BCE | Jona Lendering, “Pyrrhus (2),” Livius.org, accessed 23 October 2026, (`gr-847`) |
-| Pyrrhic War: In Sicily | 278 – 276 BCE | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
+| Second Sophistic: Period | late 1st to early 3rd century CE | Martin Korenjak, review of The Oxford Handbook of the Second Sophistic, ed. Daniel S.… (`gr-879`) |
+| Second Sophistic: Named | 230 – 238 CE, by Philostratus | Philostratus, Lives of the Sophists, trans. Wilmer Cave Wright, Loeb Classical Library… (`gr-879`) |
+| mixed constitution: Key text | Polybius’s Histories, Book 6 | Frank W. Walbank, “A Greek Looks at Rome: Polybius VI Revisited,” Scripta Classica… (`gr-866`) |
+| Pyrrhus of Epirus: Birth | 319 or 318 BCE | Matthew D. Turner, Michael J. Lawson and Kevin D. Smith, “‘The Terrors of Kingly Power’:… (`gr-846`) |
+| Pyrrhus of Epirus: King of Epirus | c. 306 – 302 BCE, again from c. 297 BCE | W. W. Tarn, “The New Hellenistic Kingdoms” and “Macedonia and Greece,” in The Cambridge… (`gr-846`) |
+| Pyrrhus of Epirus: Held Macedonia | 288 BCE and 274 BCE, each time briefly | Yuri N. Kuzmin, “After Pyrrhos: The Antigonids and the Last Aiakids (272–230s BC),”… (`gr-846`) |
+| Pyrrhus of Epirus: War in the west | 280 – 275 BCE | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-846`) |
+| Pyrrhus of Epirus: Death | 272 BCE, Argos, Peloponnese | Matthew D. Turner, Michael J. Lawson and Kevin D. Smith, “‘The Terrors of Kingly Power’:… (`gr-846`) |
+| Pyrrhic War: Start | 280 BCE, Battle of Heraclea | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
+| Pyrrhic War: Costly victory | 279 BCE, Battle of Asculum | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
+| Pyrrhic War: End | 275 BCE, Battle of Beneventum | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
 | Pyrrhic War: Tarentum falls | 272 BCE | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
-| symploke: Dated from | 217 BCE | Colin Bailey, review of Philip V of Macedon in Polybius’ Histories: Politics, History,… (`gr-848`) |
-| symploke: Ends at | 168 BCE | Colin Bailey, review of Philip V of Macedon in Polybius’ Histories: Politics, History,… (`gr-848`) |
-| Illyrian Wars: Start | 229 BCE | Polybius, The Histories 2.2–12, trans. W. R. Paton, Loeb Classical Library, vol. 1… (`gr-849`) |
-| Illyrian Wars: End | 219 BCE | Polybius, The Histories 2.2–12, trans. W. R. Paton, Loeb Classical Library, vol. 1… (`gr-849`) |
-| First Macedonian War: Start | 214 BCE | Polybius, The Histories 7.9, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-850`) |
-| First Macedonian War: End | 205 BCE | Polybius, The Histories 7.9, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-850`) |
-| Philip V: Reigned | 221 – 179 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
-| Philip V: Aetolian war | 220 – 217 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
-| Philip V: Defeated | 197 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
-| Second Macedonian War: Start | 200 BCE | Polybius, Histories 16.1–10 and 16.25–27, trans. W. R. Paton, Loeb Classical Library,… (`gr-852`) |
-| Second Macedonian War: End | 197 BCE | Polybius, Histories 16.1–10 and 16.25–27, trans. W. R. Paton, Loeb Classical Library,… (`gr-852`) |
-| Battle of Cynoscephalae | 197 BCE | Jona Lendering, “Cynoscephalae (197 BCE),” Livius.org, last modified 8 September 2020, (`gr-853`) |
-| Titus Quinctius Flamininus: Birth | c. 229 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
-| Titus Quinctius Flamininus: Consul | 198 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
-| Titus Quinctius Flamininus: Isthmus | 196 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
-| Titus Quinctius Flamininus: Death | 174 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
-| freedom of the Greeks: Tyre decree | 315 BCE | Diodorus Siculus, Library of History 19.61–62, trans. Russel M. Geer, Loeb Classical… (`gr-855`) |
-| freedom of the Greeks: Ptolemy, Isthmus | 308 BCE | Diodorus Siculus, Library of History 19.61–62, trans. Russel M. Geer, Loeb Classical… (`gr-855`) |
-| freedom of the Greeks: Rome proclaims | 196 BCE | Diodorus Siculus, Library of History 19.61–62, trans. Russel M. Geer, Loeb Classical… (`gr-855`) |
-| Roman–Seleucid War: Start | 192 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 67–114, (`gr-856`) |
-| Roman–Seleucid War: End | 188 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 67–114, (`gr-856`) |
-| Battle of Magnesia: Date | 190 BCE | Livy, The History of Rome 37.39–45, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-857`) |
-| Treaty of Apamea | 188 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 113–16, (`gr-858`) |
-| Third Macedonian War: Start | 171 BCE | Polybius, Histories 27.1–16, trans. W. R. Paton, Loeb Classical Library, vol. 5 (1926),… (`gr-859`) |
-| Third Macedonian War: End | 168 BCE | Polybius, Histories 27.1–16, trans. W. R. Paton, Loeb Classical Library, vol. 5 (1926),… (`gr-859`) |
-| Perseus: Reigned | 179 – 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-860`) |
-| Perseus: Pydna | 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-860`) |
-| Battle of Pydna: Date | 22 June 168 BCE | Polybius, Histories 29.15–18, trans. W. R. Paton, Loeb Classical Library, vol. 6… (`gr-861`) |
-| province of Macedonia: Four republics | 167 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
-| province of Macedonia: Andriscus revolt | 149 – 148 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
-| province of Macedonia: Province | 148 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
-| Achaean War: Start | 146 BCE | Polybius, Histories 38.1–3 and 38.12–16, trans. W. R. Paton, Loeb Classical Library,… (`gr-863`) |
-| Achaean War: End | 146 BCE | Polybius, Histories 38.1–3 and 38.12–16, trans. W. R. Paton, Loeb Classical Library,… (`gr-863`) |
-| sack of Corinth: Sacked | 146 BCE | Socrates Koursoumis, “Ancient Corinth: History,” Odysseus, Ministry of Culture and… (`gr-864`) |
-| sack of Corinth: Refounded | 44 BCE | Socrates Koursoumis, “Ancient Corinth: History,” Odysseus, Ministry of Culture and… (`gr-864`) |
-| Polybius: Detained, Loeb | 167 – 151 BCE | “The Life and Works of Polybius,” introduction to Polybius, The Histories, trans. W. R.… (`gr-865`) |
-| Polybius: Detained, Livius | 168 – 152 BCE | Jona Lendering, “Polybius,” Livius.org, accessed 23 October 2026, (`gr-865`) |
-| Polybius: At Carthage | 146 BCE | “The Life and Works of Polybius,” introduction to Polybius, The Histories, trans. W. R.… (`gr-865`) |
-| Delos: Granted (EFA) | 167 BCE | École française d’Athènes, “8. Delos – a chronology,” accessed 23 October 2026, (`gr-867`) |
-| Delos: Granted (WHE) | 166 BCE | Mark Cartwright, “Delos,” World History Encyclopedia, accessed 23 October 2026, (`gr-867`) |
-| Delos: Sacked | 88 BCE | École française d’Athènes, “8. Delos – a chronology,” accessed 23 October 2026, (`gr-867`) |
-| bequest of Attalus III: Willed to Rome | 133 BCE | Strabo, Geography 13.4.2, Loeb Classical Library edition (1928), LacusCurtius, (`gr-868`) |
-| bequest of Attalus III: Revolt | 133 – 129 BCE | Strabo, Geography 13.4.2, Loeb Classical Library edition (1928), LacusCurtius, (`gr-868`) |
-| Mithridatic Wars: Start | 89 BCE | Appian, The Mithridatic Wars 21–23, trans. Horace White, Livius.org, (`gr-869`) |
-| Mithridatic Wars: End | 63 BCE | Appian, The Mithridatic Wars 21–23, trans. Horace White, Livius.org, (`gr-869`) |
-| siege of Athens: Besieged | 87 – 86 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-870`) |
-| siege of Athens: Taken | 1 March 86 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-870`) |
-| Thessalonica: Founded | c. 316 – 315 BCE | M. Vickers, “Thessalonike,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-871`) |
-| Thessalonica: Capital | 146 BCE | M. Vickers, “Thessalonike,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-871`) |
-| Thessalonica: Pompey’s senate | 49 BCE | EBSCO Research Starters, “Thessalonica,” published September 2022, accessed 23 October… (`gr-871`) |
-| Battle of Pharsalus: Date | 9 August 48 BCE | Appian, The Civil Wars 2.70–71, trans. Horace White (London: Macmillan, 1899), Perseus… (`gr-872`) |
-| Battle of Philippi: Date | October 42 BCE (the second battle on 23 October) | Appian, The Civil Wars 4.105–108, trans. Horace White, Loeb Classical Library… (`gr-873`) |
-| Battle of Actium | 31 BCE | Roger B. McShane and Michael Witkoski, “Battle of Actium,” EBSCO Research Starters, 2022,… (`gr-874`) |
-| Caesarion: Born | 47 BCE | Arienne King, “Caesarion,” World History Encyclopedia, published 10 July 2018, accessed… (`gr-875`) |
-| Caesarion: Co-ruler | 44 BCE | Jona Lendering, “Ptolemy XV Caesarion,” Livius.org, last modified 10 August 2020,… (`gr-875`) |
-| Caesarion: King of Kings | 34 BCE | Rolf Strootman, “Queen of Kings: Cleopatra VII and the Donations of Alexandria,” in… (`gr-875`) |
-| Caesarion: Killed | 30 BCE | Arienne King, “Caesarion,” World History Encyclopedia, published 10 July 2018, accessed… (`gr-875`) |
-| Cleopatra VII: Reigned | 51 – 30 BCE | Jona Lendering, “Cleopatra VII Philopator,” Livius.org, last modified 10 August 2020, (`gr-876`) |
-| Cleopatra VII: Actium | 31 BCE | Joseph G. Manning, Francis Ludlow, Alexander R. Stine, William R. Boos, Michael Sigl and… (`gr-876`) |
-| Cleopatra VII: Died | 30 BCE | Jona Lendering, “Cleopatra VII Philopator,” Livius.org, last modified 10 August 2020, (`gr-876`) |
-| province of Achaea: Created | 27 BCE | Tacitus, Annals 1.76 with the Loeb editor’s notes, trans. John Jackson, Loeb Classical… (`gr-877`) |
-| province of Achaea: Corinth colony | 44 BCE | Mark Cartwright, “Corinth,” World History Encyclopedia, published 2 September 2009, (`gr-877`) |
-| Carneades: Embassy to Rome | 155 BCE | Aulus Gellius, Attic Nights 6.14, trans. J. C. Rolfe, Loeb Classical Library (Cambridge,… (`gr-878`) |
-| Carneades: Died | 129/8 BCE | James Allen, “Carneades,” in The Stanford Encyclopedia of Philosophy, first published 11… (`gr-878`) |
-| Manuel Chrysoloras: Taught Greek | 1397 – 1400 | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
-| Manuel Chrysoloras: Letter on Rome | 1411 | Aslıhan Akışık Karakullukçu, “Manuēl Khrysolōras’ın Roma ve Konstantinopolis… (`gr-880`) |
-| Manuel Chrysoloras: Died | 15 April 1415 | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
+| symploke: First seen | 217 BCE, Peace talks at Naupactus | Polybius, Histories 5.101–105, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-848`) |
+| symploke: Completed | 168 BCE, Defeat of King Perseus of Macedon | Colin Bailey, review of Philip V of Macedon in Polybius’ Histories: Politics, History,… (`gr-848`) |
+| Illyrian Wars: Start | 229 BCE, Roman fleet reaches Corcyra | Polybius, Histories 2.2–12, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-849`) |
+| Illyrian Wars: First treaty | 228 BCE, Teuta’s ships limited south of Lissus | Polybius, Histories 2.2–12, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-849`) |
+| Illyrian Wars: End | 219 BCE, Fall of Pharos | Polybius, Histories 3.16–19, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-849`) |
+| First Macedonian War: Start | 214 BCE, Philip V attacks Apollonia | Livy, History of Rome 24.40 and 29.12, trans. Frank Gardner Moore, Loeb Classical… (`gr-850`) |
+| First Macedonian War: Aetolian pact | 212 or 211 BCE, Rome gains a Greek ally | Manfredi Zanin, “Trattato romano-etolico,” Axon 1, no. 2 (2017) (`gr-850`) |
+| First Macedonian War: End | 205 BCE, Peace of Phoenice | Maurice Holleaux, “Rome and Macedon: Philip against the Romans,” in The Cambridge… (`gr-850`) |
+| Philip V: Birth | c. 238 BCE, the year is disputed | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-851`) |
+| Philip V: Accession | 221 BCE (age 17) | Polybius, Histories 4.5, 4.25 and 4.77, trans. Evelyn S. Shuckburgh (London: Macmillan,… (`gr-851`) |
+| Philip V: Sacked Thermum | 218 BCE | Polybius, Histories 5.9, 5.104 and 7.11–12, trans. Evelyn S. Shuckburgh (London:… (`gr-851`) |
+| Philip V: Beaten by Rome | 197 BCE, Cynoscephalae | Maurice Holleaux, “Rome and Macedon: The Romans against Philip,” in The Cambridge… (`gr-851`) |
+| Philip V: Death | 179 BCE, Amphipolis | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-851`) |
+| Second Macedonian War: Start | 200 BCE, Athens and Rome declare war | Maurice Holleaux, “Rome and Macedon: The Romans against Philip,” in The Cambridge… (`gr-852`) |
+| Second Macedonian War: Aous pass | 198 BCE, Flamininus forces Philip back | Maurice Holleaux, “Rome and Macedon: The Romans against Philip,” in The Cambridge… (`gr-852`) |
+| Second Macedonian War: End | 197 BCE, Philip loses at Cynoscephalae | Maurice Holleaux, “Rome and Macedon: The Romans against Philip,” in The Cambridge… (`gr-852`) |
+| Second Macedonian War: Peace terms | 1,000 talents, all but five warships | Livy, History of Rome 33.30, trans. Canon Roberts (New York: E. P. Dutton, 1912),… (`gr-852`) |
+| Battle of Cynoscephalae: Date | 197 BCE, probably June | Maurice Holleaux, “Rome and Macedon: The Romans against Philip,” in The Cambridge… (`gr-853`) |
+| Titus Quinctius Flamininus: Birth | c. 229 BCE | Plutarch, Titus Flamininus 2 and 5, trans. Bernadotte Perrin, Loeb Classical Library,… (`gr-854`) |
+| Titus Quinctius Flamininus: Consul | 198 BCE, before he was 30 | Plutarch, Titus Flamininus 2 and 5, trans. Bernadotte Perrin, Loeb Classical Library,… (`gr-854`) |
+| Titus Quinctius Flamininus: Beat Philip V | 197 BCE, Cynoscephalae | Peter Thonemann, “From Flamininus to Augustus,” in The Hellenistic World: Using Coins as… (`gr-854`) |
+| Titus Quinctius Flamininus: Freed Greeks | 196 BCE, proclaimed at the Isthmian Games | Peter Thonemann, “From Flamininus to Augustus,” in The Hellenistic World: Using Coins as… (`gr-854`) |
+| Titus Quinctius Flamininus: War on Nabis | 195 BCE | A. M. Eckstein, “Nabis and Flamininus on the Argive Revolutions of 198 and 197 B.C.,”… (`gr-854`) |
+| Titus Quinctius Flamininus: Death | by 174 BCE | Livy, History of Rome 41.28, trans. Evan T. Sage and Alfred C. Schlesinger, Loeb… (`gr-854`) |
+| freedom of the Greeks: Tyre decree | 315 BCE, Antigonus I | Shane Wallace, “The Freedom of the Greeks in the Early Hellenistic Period (337–262 BC):… (`gr-855`) |
+| freedom of the Greeks: Ptolemy’s tour | 308 BCE, Corinth and Sicyon | Shane Wallace, “The Freedom of the Greeks in the Early Hellenistic Period (337–262 BC):… (`gr-855`) |
+| freedom of the Greeks: Rome’s promise | 196 BCE, at the Isthmian Games | Polybius, Histories 4.25 and 18.44–46, trans. Evelyn S. Shuckburgh (London: Macmillan,… (`gr-855`) |
+| Roman–Seleucid War: Start | 192 BCE, Antiochus lands in Greece | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-856`) |
+| Roman–Seleucid War: Thermopylae | 191 BCE, Rome drives him from Greece | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-856`) |
+| Roman–Seleucid War: Magnesia | Winter of 190/189 BCE | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-856`) |
+| Roman–Seleucid War: End | 188 BCE, Treaty of Apamea | Rolf Strootman, review of The Roman War of Antiochos the Great, by John D. Grainger,… (`gr-856`) |
+| Battle of Magnesia: Date | Winter of 190/189 BCE | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-857`) |
+| Treaty of Apamea: Sworn | 188 BCE, Apamea in Phrygia | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-858`) |
+| Treaty of Apamea: Silver owed | 15,000 Euboic talents | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-858`) |
+| Third Macedonian War: Start | 171 BCE | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-859`) |
+| Third Macedonian War: End | 168 BCE, Battle of Pydna | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-859`) |
+| Third Macedonian War: Epirus sacked | 167 BCE | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-859`) |
+| Perseus of Macedon: Birth | c. 212 BCE | David Golan, “Two Letters of Perseus to the Greeks,” Scripta Classica Israelica 5… (`gr-860`) |
+| Perseus of Macedon: Accession | 179 BCE (age about 32) | David Golan, “Two Letters of Perseus to the Greeks,” Scripta Classica Israelica 5… (`gr-860`) |
+| Perseus of Macedon: Beaten by Rome | 168 BCE, Pydna | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-860`) |
+| Perseus of Macedon: Death | c. 165 BCE or later, in custody at Alba Fucens, Italy | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-860`) |
+| Battle of Pydna: Date | 22 June 168 BCE | Paul Johstono and Michael J. Taylor, “Reconstructing the Battle of Pydna,” Greek, Roman,… (`gr-861`) |
+| province of Macedonia: Four districts | 167 BCE, self-governing but taxed | Livy, History of Rome 45.29–30 and summary of book 50, trans. William A. McDevitte… (`gr-862`) |
+| province of Macedonia: Revolt | 149 – 148 BCE, led by Andriscus | Slavica Babamova, “South-Eastern Europe in the Period of the Roman Principate (I–III c.… (`gr-862`) |
+| province of Macedonia: Province from | 148 BCE, by the usual date | Slavica Babamova, “South-Eastern Europe in the Period of the Roman Principate (I–III c.… (`gr-862`) |
+| Achaean War: Start | 146 BCE, after a vote at Corinth | P. V. M. Benecke, “Rome and the Hellenistic States (188–146),” in The Cambridge Ancient… (`gr-863`) |
+| Achaean War: End | 146 BCE, with the sack of Corinth | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-863`) |
+| sack of Corinth: Date | 146 BCE | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-864`) |
+| sack of Corinth: Refounded | 44 BCE, as a Roman colony | Sarah James, “Bridging the Gap: Local Pottery Production in Corinth 146–44 BC,” in… (`gr-864`) |
+| Polybius: Birth | c. 200 BCE, Megalopolis | Álvaro M. Moreno Leoni, “Local Knowledge and Authority in Polybius’ Histories,” Letras… (`gr-865`) |
+| Polybius: Held in Italy | 167 – 150 BCE | Elke Close, “Megalopolis and the Achaian Koinon: Local Identity and the Federal State”… (`gr-865`) |
+| Polybius: At Carthage | 146 BCE, beside Scipio Aemilianus | Polybius, Histories 1.1, 12.27, 32.9–10 and 39.5–16, trans. Evelyn S. Shuckburgh… (`gr-865`) |
+| Polybius: Death | c. 118 BCE (age 82) | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-865`) |
+| Polybius: Main work | Histories, 40 books on the rise of Rome | F. W. Walbank, “A Greek Looks at Rome: Polybius VI Revisited,” Scripta Classica… (`gr-865`) |
+| Delos: Free port | 167 or 166 BCE, under Athens | Eliza Gettel, “Recognizing the Delians Displaced after 167/6 BCE,” Humanities 7, no. 4… (`gr-867`) |
+| Delos: First sack | 88 BCE, by troops of Mithridates VI | École française d’Athènes, “8. Delos – a chronology,” accessed 24 December 2026 (`gr-867`) |
+| Delos: Second sack | 69 BCE, by pirates | UNESCO World Heritage Centre, “Delos,” accessed 24 December 2026 (`gr-867`) |
+| bequest of Attalus III: Willed to Rome | 133 BCE, at the king’s death | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-868`) |
+| bequest of Attalus III: Revolt | 133 or 132 – 129 BCE, under Aristonicus | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-868`) |
+| bequest of Attalus III: Settled | 129 – 126 BCE, by Manius Aquillius | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-868`) |
+| Mithridatic Wars: Start | 89 BCE, Asia Minor | Brian C. McGing, “Mithridates VI,” Encyclopaedia Iranica, published 15 July 2009 (`gr-869`) |
+| Mithridatic Wars: Massacre | 88 BCE, Romans and Italians in Asia | Brian C. McGing, “Mithridates VI,” Encyclopaedia Iranica, published 15 July 2009 (`gr-869`) |
+| Mithridatic Wars: First peace | 85 BCE, Dardanus | Brian C. McGing, “Mithridates VI,” Encyclopaedia Iranica, published 15 July 2009 (`gr-869`) |
+| Mithridatic Wars: End | 63 BCE, death of Mithridates VI | Brian C. McGing, “Mithridates VI,” Encyclopaedia Iranica, published 15 July 2009 (`gr-869`) |
+| siege of Athens (87–86 BCE): Date | 87 – 86 BCE | Inger N. I. Kuin, “Sulla and the Invention of Roman Athens,” Mnemosyne 71, no. 4 (2018):… (`gr-870`) |
+| siege of Athens (87–86 BCE): City taken | 1 March 86 BCE, around midnight | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-870`) |
+| Thessalonica: Founding | c. 316 – 315 BCE, by Cassander | Theodosia Stefanidou-Tiveriou, “Thessaloniki from Cassander to Galerius,” Aristotle… (`gr-871`) |
+| Thessalonica: Roman capital | from 148 BCE, of Macedonia | Theodosia Stefanidou-Tiveriou, “Thessaloniki from Cassander to Galerius,” Aristotle… (`gr-871`) |
+| Thessalonica: Free city | 42 BCE, after the Battle of Philippi | Theodosia Stefanidou-Tiveriou, “Thessaloniki from Cassander to Galerius,” Aristotle… (`gr-871`) |
+| Battle of Pharsalus: Date | 9 August 48 BCE, about 6 June by the corrected calendar | T. Rice Holmes, The Roman Republic and the Founder of the Empire, vol. 3 (Oxford:… (`gr-872`) |
+| Battle of Philippi: Date | October 42 BCE, the 2nd or 3rd, then the 23rd | M. P. Charlesworth, “The Avenging of Caesar,” in The Cambridge Ancient History, vol. 10,… (`gr-873`) |
+| Caesarion: Birth | 47 BCE, probably in summer | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
+| Caesarion: Co-ruler | probably from 2 September 44 BCE | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
+| Caesarion: King of Kings | 34 BCE (age 13) | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
+| Caesarion: Death | probably late August 30 BCE (age 17) | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
+| Cleopatra VII: Birth | probably December 70 or January 69 BCE | Chris Bennett, “Cleopatra VII,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-876`) |
+| Cleopatra VII: Accession | 51 BCE (age 18) | Chris Bennett, “Cleopatra VII,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-876`) |
+| Cleopatra VII: Actium | 2 September 31 BCE (age 38) | Cassius Dio, Roman History 51.1–17, trans. Earnest Cary, Loeb Classical Library, vol. 6… (`gr-876`) |
+| Cleopatra VII: Death | probably 12 August 30 BCE (age 39), Alexandria | Chris Bennett, “Cleopatra VII,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-876`) |
+| province of Achaea: Created | 27 BCE | Aleksandar Simić, “Cities of Province Achaea in Roman Period,” Rostra 11, no. 11 (2021):… (`gr-877`) |
+| province of Achaea: Emperor’s rule | 15 – 44 CE | Henry Furneaux, ed., The Annals of Tacitus, vol. 1, 2nd ed. (Oxford: Clarendon Press,… (`gr-877`) |
+| province of Achaea: Freed by Nero | 67 CE (some say 66) | “Edict of Nero on Greek Freedom,” in Allan Chester Johnson, Paul Robinson Coleman-Norton… (`gr-877`) |
+| Carneades: Birth | 214 BCE, Cyrene | James Allen, “Carneades,” in The Stanford Encyclopedia of Philosophy, first published 11… (`gr-878`) |
+| Carneades: Embassy to Rome | 155 BCE (about age 59) | Aulus Gellius, Attic Nights 6.14, trans. J. C. Rolfe, Loeb Classical Library (Cambridge,… (`gr-878`) |
+| Carneades: Death | 129/128 BCE (age 85) | James Allen, “Carneades,” in The Stanford Encyclopedia of Philosophy, first published 11… (`gr-878`) |
+| Manuel Chrysoloras: Birth | about 1350, Constantinople | Aslıhan Akışık Karakullukçu, “Manuēl Khrysolōras’ın Roma ve Konstantinopolis… (`gr-880`) |
+| Manuel Chrysoloras: Taught Greek | 1397 – 1400, Florence | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
+| Manuel Chrysoloras: Embassies | 1407 – 1410, Paris and London | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
+| Manuel Chrysoloras: Death | 15 April 1415 (about age 65), at or near Constance | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
+| Manuel Chrysoloras: Grammar | Erotemata, printed at Venice in 1484 | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
 
 
 ## The Olympians and cosmogony (confirmed by B93 – B94, `gr-881` – `gr-900`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Titans: Theogony | c. 700 BCE | Mark Cartwright, “Titan: The Gods Defeated by the Greek Olympians,” World History… (`gr-886`) |
-| Cronus: Theogony | c. 700 BCE | Liana Miate, “Cronus,” World History Encyclopedia, published 25 October 2022, accessed 23… (`gr-887`) |
-| Titanomachy: Theogony | c. 700 BCE | Mark Cartwright, “Titan: The Gods Defeated by the Greek Olympians,” World History… (`gr-888`) |
-| Rhea: Theogony | c. 700 BCE | Liana Miate, “Rhea,” World History Encyclopedia, published 22 December 2022, accessed 23… (`gr-889`) |
-| Zeus: Linear B | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth:… (`gr-890`) |
-| Zeus: Theogony | c. 700 BCE | Mark Cartwright, “Zeus,” World History Encyclopedia, published 25 May 2013, accessed 23… (`gr-890`) |
-| Hera: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-891`) |
-| Poseidon: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-892`) |
-| Demeter: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-893`) |
-| Hestia: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-894`) |
-| Hestia: Aphrodite hymn | c. 675 BCE | Ingrid Holmberg, review of The Homeric Hymns, by Susan C. Shelmerdine, Bryn Mawr… (`gr-894`) |
-| Hades: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-895`) |
-| Athena: Greater festival | 566 BCE | Marion Meyer, review of Serving Athena: The Festival of the Panathenaia and the… (`gr-896`) |
-| Apollo: Delphi temple | c. 600 BCE | Stefanie A. H. Kennell, review of Das antike Delphi, by Michael Maass, Bryn Mawr… (`gr-897`) |
-| Apollo: Temple burnt | 548 BCE | Stefanie A. H. Kennell, review of Das antike Delphi, by Michael Maass, Bryn Mawr… (`gr-897`) |
+| Aphrodite: Paphos temple | c. 1200 – 1100 BCE, on Cyprus | Jacqueline Karageorghis, “Aphrodite, Goddess of Cyprus,” Kyprios Character: History,… (`gr-900`) |
+| Ares: Acharnae altars | c. 335 – 325 BCE, to Ares and Athena | “Decree of Acharnai on Constructing Altars for Ares and Athena Areia,” SEG 21.519,… (`gr-899`) |
+| Titans: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-886`) |
+| Titans: Number | 12 in Hesiod, with Cronus the youngest | Hesiod, Theogony 132–210, 371–410, 507–511, 617–735 and 901–917, trans. Hugh G.… (`gr-886`) |
+| Cronus: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-887`) |
+| Titanomachy: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-888`) |
+| Titanomachy: Length | 10 years, in Hesiod | Hesiod, Theogony 383–403, 501–506, 617–735 and 881–885, trans. Hugh G. Evelyn-White,… (`gr-888`) |
+| Titanomachy: Turning point | Zeus frees three brothers with 100 arms each | Hesiod, Theogony 383–403, 501–506, 617–735 and 881–885, trans. Hugh G. Evelyn-White,… (`gr-888`) |
+| Rhea: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-889`) |
+| Poseidon: Linear B tablets | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth:… (`gr-892`) |
+| Poseidon: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-892`) |
+| Hestia: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-894`) |
+| Hestia: Aphrodite hymn | c. 675 BCE, by one estimate | Ingrid Holmberg, review of The Homeric Hymns, by Susan C. Shelmerdine, Bryn Mawr… (`gr-894`) |
+| Apollo: Mantiklos bronze | c. 700 – 675 BCE, an early gift to him | Museum of Fine Arts, Boston, “Mantiklos ‘Apollo’,” Google Arts &amp; Culture, accessed… (`gr-897`) |
+| Apollo: Delphi temple | c. 600 BCE, destroyed in 548 BCE | Stefanie A. H. Kennell, review of Das antike Delphi, by Michael Maass, Bryn Mawr… (`gr-897`) |
+| Apollo: Temple in Rome | 431 BCE | Livy, History of Rome 4.29, trans. B. O. Foster, Loeb Classical Library (Cambridge, MA:… (`gr-897`) |
 
 
 ## The Olympians and cosmogony, Hephaestus to the underworld (confirmed by B95 – B96, `gr-901` – `gr-920`)
@@ -1504,12 +1603,10 @@ sources when its batch comes round, and a disputed one given as a range.
 | Death of Cleopatra VII, end of Ptolemaic rule | 30 BCE (confirmed by B91 – B92, `gr-875`, `gr-876`; `gr-801`) |
 | Epicurus' school at Athens | 307/306 BCE; Epicurus died 270 BCE, or 271 or 270 by a second reckoning (confirmed by B87, `gr-841` – `gr-843`) |
 | Pyrrhic War | 280 – 275 BCE; Sicily 278 – 276; Tarentum falls 272 (confirmed by B89, `gr-847`; `gr-846` dates Pyrrhus' death at Argos 272) |
-| Peace of Phoenice | 205 BCE (confirmed by B89, `gr-850`) |
 | Cynoscephalae | 197 BCE (confirmed by B89, `gr-853`; `gr-851`, `gr-855` agree) |
-| Treaty of Apamea | 188 BCE (confirmed by B90, `gr-857`, `gr-858`; Magnesia is 190 on this file and 189 in Livius, which the cards do not print) |
+| Treaty of Apamea | 188 BCE (confirmed by B90, `gr-857`, `gr-858`; Magnesia: winter of 190/189 BCE, probably January 189, `gr-856`, `gr-857`, as `rm-247`) |
 | Pydna | 168 BCE (confirmed by B90, `gr-848`, `gr-860`, `gr-861`) |
 | Sulla takes Athens | 1 March 86 BCE, after the siege of 87 – 86 (confirmed by B91, `gr-869`, `gr-870`) |
-| Philippi | battle 42 BCE; Krenides 360 – 359 BCE, taken by Philip 356 BCE (confirmed by B91, `gr-873`) |
 
 ```chronology-pins
 gr-001: 3100; 1050; 1900; 1200
@@ -2281,75 +2378,93 @@ gr-798: 235; 222; 227; 219
 gr-799: 244; 241; 243; 242
 gr-800: 350; 330; 329
 gr-801: 331; 323; 30
-gr-802: 304; 282; 48; 273; 391
-gr-804: 300; 280; 1420; 1994
+gr-802: 304; 48; 273; 391
+gr-803: 304; 145
+gr-804: 300; 280; 1375; 1420
 gr-805: 317; 307; 297
+gr-806: 284
+gr-807: 305; 240
 gr-808: 270; 245
+gr-809: 246
+gr-810: 238
 gr-811: 273
-gr-815: 150
+gr-813: 100
+gr-815: 216; 150; 145; 144
+gr-816: 280; 250
 gr-817: 300
+gr-818: 300; 1482
 gr-819: 287; 212
+gr-820: 212; 1906
 gr-821: 213; 212
 gr-822: 246; 221
-gr-823: 360; 350
-gr-826: 281; 280; 279
-gr-828: 161; 126
-gr-829: 129; 128
+gr-823: 360; 350; 1609
+gr-824: 276; 195
+gr-826: 280
+gr-827: 232; 150; 1543
+gr-828: 147; 127
+gr-829: 294; 283; 129; 128
 gr-830: 270
-gr-831: 250; 200
-gr-835: 150; 100; 50; 84; 67; 1901
+gr-832: 330; 260
+gr-833: 305; 250
+gr-834: 300; 250
+gr-835: 225; 60; 70; 50
 gr-837: 325; 300
 gr-838: 300
-gr-839: 300
-gr-840: 230; 206; 207
+gr-839: 334; 300; 262
+gr-840: 280; 230; 207; 206
 gr-841: 307
-gr-842: 341; 307; 270; 271
+gr-842: 341; 323; 307; 270
 gr-843: 307; 270
-gr-845: 323; 30
-gr-846: 306; 302; 297; 272; 288
-gr-847: 280; 275
+gr-844: 275
+gr-845: 323
+gr-846: 302; 288; 274; 272
+gr-847: 280; 279; 275; 272
 gr-848: 217; 168
-gr-849: 229; 219
+gr-849: 229; 228; 219
 gr-850: 214; 205
-gr-851: 221; 179; 218; 197
-gr-852: 200; 197
+gr-851: 221; 218; 197; 179
+gr-852: 200; 198; 197
 gr-853: 197
-gr-854: 198; 197; 195
+gr-854: 198; 197; 196; 195
 gr-855: 315; 308; 196
 gr-856: 192; 188
-gr-857: 190
+gr-857: 190; 189
 gr-858: 188
 gr-859: 171; 168
 gr-860: 179; 168
 gr-861: 168
 gr-862: 167; 149; 148
 gr-863: 146
-gr-864: 146
-gr-865: 167; 151; 168; 152; 146
-gr-867: 167; 166; 88
-gr-868: 133; 129
-gr-869: 89; 63
+gr-864: 146; 44
+gr-865: 167; 150; 146
+gr-867: 167; 166; 88; 69
+gr-868: 133; 129; 126
+gr-869: 89; 88; 85; 63
 gr-870: 87; 86
-gr-871: 316; 315
+gr-871: 316; 148; 42
 gr-872: 48
 gr-873: 42
 gr-874: 31
-gr-875: 47; 44; 30; 34
-gr-876: 70; 69; 51; 30; 31
-gr-877: 44; 27
-gr-878: 155; 129
-gr-880: 1397; 1400; 1407; 1410; 1415; 1484
+gr-875: 47; 44; 34; 30
+gr-876: 51; 31; 30
+gr-877: 27; 15; 44; 67
+gr-878: 155; 214
+gr-879: 230; 238
+gr-880: 1397; 1400; 1415; 1484
 gr-886: 700
 gr-887: 700
 gr-888: 700
 gr-889: 700
 gr-890: 1400; 1200; 700
-gr-891: 700
-gr-892: 700
+gr-891: 1400; 1200; 700
+gr-892: 1400; 1200; 700
 gr-893: 700
 gr-894: 700; 675
 gr-895: 700
+gr-896: 566; 447; 432
 gr-897: 700; 675; 600; 548; 431
+gr-898: 356
+gr-899: 335; 325
 gr-901: 700
 gr-902: 1400; 1200; 700; 415
 gr-903: 1400; 1200; 700
