@@ -46,7 +46,7 @@ window.CHANGELOG = [
       "Each <b>Daily study</b> illustration is sharper and has its own layout for phones, tablets and desktops.",
       "The scenery behind each <b>Daily study</b> illustration now adjusts to the screen so more landmarks stay in view.",
       "Rechecked 500 <b>Ancient Rome</b>, <b>Ancient Greece</b>, <b>Ancient Egypt</b> and <b>World History</b> cards against their sources, correcting errors and adding tables.",
-      "Added pictures to 59 <b>Ancient Egypt</b> and 131 <b>Ancient Rome</b> cards.",
+      "Added pictures to 59 <b>Ancient Egypt</b> and 133 <b>Ancient Rome</b> cards.",
       "100 cards on modern <b>China</b> were checked again and rewritten, each now with a comparison table, fuller dates and disputed death tolls given as ranges.",
       "Rechecked 100 <b>United States</b> cards, from emancipation to the 1900s, adding tables, 59 new pictures and what earlier versions left out.",
       "<b>Spark</b> is now the only theme, and chests still award artefacts until your collection is complete.",
