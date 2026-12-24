@@ -21969,7 +21969,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kitchen_Debate": "1959",
 "1960_United_States_presidential_debates": "1960",
 "Rock_and_roll": "c. 1950s–",
-"Beat_Generation": "c. 1944–1960s",
+"Beat_Generation": "1940s–1950s",
 "Bay_of_Pigs_Invasion": "1961",
 "Assassination_of_John_F._Kennedy": "1963",
 "Shelley_v._Kraemer": "1948",
@@ -24763,7 +24763,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sun_Belt": "Named 1969",
 "Containment": "1947–1989",
 "Leapfrogging_(strategy)": "1943–1945",
-"Massive_retaliation": "1953–1961"
+"Massive_retaliation": "1953–1961",
+"Duck_and_cover": "1951–1957"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36256,7 +36257,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Truman_Doctrine": ["Truman Doctrine"],
 "Hollywood_blacklist": ["blacklist","Hollywood Ten","Waldorf Statement"],
 "Julius_and_Ethel_Rosenberg": ["Rosenbergs","Ethel Rosenberg","Julius Rosenberg"],
-"Massive_retaliation": ["massive retaliation"]
+"Massive_retaliation": ["massive retaliation"],
+"Interstate_Highway_System": ["Interstate highways"],
+"Beat_Generation": ["Beats","Beat movement","Beat poets"],
+"Bay_of_Pigs_Invasion": ["Bay of Pigs","Playa Girón"],
+"Cuban_Missile_Crisis": ["Caribbean Crisis","October Crisis","Missile Crisis"],
+"Assassination_of_John_F._Kennedy": ["Kennedy assassination","JFK assassination"],
+"Duck_and_cover": ["Bert the Turtle","Duck-and-cover drill"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47725,7 +47732,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Kitchen_Debate": ["event","history","politics","cold war"],
 "1960_United_States_presidential_debates": ["event","history","politics","television","united states"],
 "Rock_and_roll": ["culture","history","music","united states"],
-"Beat_Generation": ["culture","history","literature","united states"],
+"Beat_Generation": ["literature","culture","united states"],
 "Bay_of_Pigs_Invasion": ["battle","history","warfare","cuba","cold war"],
 "Assassination_of_John_F._Kennedy": ["event","history","politics","united states"],
 "Duck_and_cover": ["practice","history","civil defence","cold war"],
