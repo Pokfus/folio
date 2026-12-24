@@ -932,6 +932,8 @@
     "gr-816": ["Cell_(biology)"],
     "gr-818": ["Pyŏngjin", "Compass"],
     "gr-860": ["Perseus_(mythology)"],
+    "gr-856": ["Battle_of_Thermopylae"],
+    "gr-859": ["Achaeans"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

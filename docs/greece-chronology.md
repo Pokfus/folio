@@ -1562,7 +1562,7 @@ sources when its batch comes round, and a disputed one given as a range.
 | Epicurus' school at Athens | 307/306 BCE; Epicurus died 270 BCE, or 271 or 270 by a second reckoning (confirmed by B87, `gr-841` – `gr-843`) |
 | Pyrrhic War | 280 – 275 BCE; Sicily 278 – 276; Tarentum falls 272 (confirmed by B89, `gr-847`; `gr-846` dates Pyrrhus' death at Argos 272) |
 | Cynoscephalae | 197 BCE (confirmed by B89, `gr-853`; `gr-851`, `gr-855` agree) |
-| Treaty of Apamea | 188 BCE (confirmed by B90, `gr-857`, `gr-858`; Magnesia is 190 on this file and 189 in Livius, which the cards do not print) |
+| Treaty of Apamea | 188 BCE (confirmed by B90, `gr-857`, `gr-858`; Magnesia: winter of 190/189 BCE, probably January 189, `gr-856`, `gr-857`, as `rm-247`) |
 | Pydna | 168 BCE (confirmed by B90, `gr-848`, `gr-860`, `gr-861`) |
 | Sulla takes Athens | 1 March 86 BCE, after the siege of 87 – 86 (confirmed by B91, `gr-869`, `gr-870`) |
 
