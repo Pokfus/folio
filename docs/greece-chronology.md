@@ -1171,6 +1171,9 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
+| Pyrrhonism: Named after | Pyrrho of Elis, c. 365 – 275 BCE | Richard Stoneman, “Early Buddhism and the Greeks,” Karanos 7 (2024): 25–31 (`gr-844`) |
+| Pyrrhonism: Taken up by | Aenesidemus, 1st century BCE | Richard Bett, “Pyrrho,” in The Stanford Encyclopedia of Philosophy, first published 5… (`gr-844`) |
+| Pyrrhonism: Fullest account | Sextus Empiricus, 2nd or 3rd century CE | Benjamin Morison, “Sextus Empiricus,” in The Stanford Encyclopedia of Philosophy, first… (`gr-844`) |
 | Pytheas: Voyage | probably c. 325 BCE | Cameron McPhail, “Reconstructing Eratosthenes’ Map of the World: A Study in Source… (`gr-837`) |
 | Pytheas: Lost book | On the Ocean, written before 300 BCE | Cameron McPhail, “Reconstructing Eratosthenes’ Map of the World: A Study in Source… (`gr-837`) |
 | oikoumene: Strabo’s size | 70,000 by under 30,000 stadia | Strabo, Geography 1.4.2–7, 2.5.6–14, trans. H. C. Hamilton and W. Falconer (London:… (`gr-836`) |
@@ -1234,8 +1237,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Archimedes: Birth | c. 287 BCE, from a Byzantine report of his age, Syracuse, Sicily | Thomas L. Heath, The Works of Archimedes (Cambridge: Cambridge University Press, 1897),… (`gr-819`) |
 | Archimedes: Death | 212 BCE, killed when Rome took the city, Syracuse, Sicily | Marshall Clagett, “Archimedes,” in Complete Dictionary of Scientific Biography (Charles… (`gr-819`) |
 | Stoicism: Founded | c. 300 BCE, by Zeno of Citium | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia… (`gr-838`) |
-| Epicurus and his school | born 341 BCE; to Athens 323 BCE; Colophon 321 BCE; Mytilene and Lampsacus c. 311 BCE; the Garden 307/06 BCE; died 270 BCE (the Loeb heading prints 271); Philodemus c. 110 – c. 30 BCE; Herculaneum buried 79 CE; Diogenes of Oenoanda 2nd century CE | Konstan, SEP “Epicurus”; Blank, SEP “Philodemus” (`gr-841`) |
-| Epicurus: data section | born February 341 BCE; back at Athens 307/06 BCE (age 34–35); died 270 BCE, or 271 BCE | Konstan, SEP “Epicurus”; Diogenes Laertius 10.1–16 (`gr-842`) |
+| Epicureanism: School at Athens | 307/306 BCE, founded by Epicurus | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published… (`gr-841`) |
+| Epicurus: Birth | February 341 BCE, Brought up on Samos | Diogenes Laertius, Lives of Eminent Philosophers 10.1–16, trans. R. D. Hicks, Loeb… (`gr-842`) |
+| Epicurus: To Athens | 323 BCE (age 18) | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published… (`gr-842`) |
+| Epicurus: Garden opened | 307/306 BCE (age 34 or 35) | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published… (`gr-842`) |
+| Epicurus: Death | 270 or 271 BCE (age 70 or 71), Athens | Tim O’Keefe, “Epicurus,” Internet Encyclopedia of Philosophy, accessed 24 December 2026 (`gr-842`) |
 | Battle of Actium: Date | 2 September 31 BCE | Attalus, “Fasti from the Reigns of Augustus and Tiberius,” accessed 24 December 2026 (`gr-874`) |
 | Cleopatra VII: her life | born December 70 or January 69 BCE; came to the throne 51 BCE; beaten near Pelusium 48 BCE; sole ruler and Caesarion born 47 BCE, probably in summer (the stone behind 23 June has been re-read, `gr-875`); in Rome 46 BCE; back in Egypt 44 BCE; met Antony at Tarsus 41 BCE; the twins born 40 BCE; "new Isis" 34 BCE; Actium 31 BCE; death reported 12 August 30 BCE | Lendering, Livius “Cleopatra VII Philopator” (`gr-876`) |
 | Zeus: Linear B tablets | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth:… (`gr-890`) |
@@ -1275,14 +1281,9 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Chrysippus: Headed the Stoa | from c. 230 BCE | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia… (`gr-840`) |
 | Chrysippus: Death | 207 or 206 BCE (age 73) | Susanne Bobzien, “Ancient Logic,” in The Stanford Encyclopedia of Philosophy, ed. Edward… (`gr-840`) |
 | Chrysippus: Books | more than 705, says Diogenes Laertius | Diogenes Laertius, Lives of Eminent Philosophers 7.179–86, trans. R. D. Hicks, Loeb… (`gr-840`) |
-| Epicureanism | 307/06 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-841`) |
-| Epicurus: Born | 341 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-842`) |
-| Epicurus: Back at Athens | 307/06 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-842`) |
-| Epicurus: Died | 270 BCE | Tim O’Keefe, “Epicurus,” Internet Encyclopedia of Philosophy, accessed 23 October 2026, (`gr-842`) |
-| Epicurus: Also dated | 271 or 270 BCE | Tim O’Keefe, “Epicurus,” Internet Encyclopedia of Philosophy, accessed 23 October 2026, (`gr-842`) |
-| Garden of Epicurus: Opened | 307/06 BCE | R. D. Hicks, Stoic and Epicurean (New York: Charles Scribner’s Sons, 1910), (`gr-843`) |
-| Garden of Epicurus: Founder died | 270 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-843`) |
-| Hellenistic sculpture | 323 – 30 BCE | Kiki Karoglou, “Trends in Hellenistic Sculpture,” in Pergamon and the Hellenistic… (`gr-845`) |
+| Garden of Epicurus: Bought | 307/306 BCE, by Epicurus | William Morison, “The Garden of Epicurus,” Internet Encyclopedia of Philosophy, accessed… (`gr-843`) |
+| Garden of Epicurus: Left in his will | 270 BCE, to his followers | Llewelyn Morgan and Barnaby Taylor, “Memmius the Epicurean,” Classical Quarterly 67, no.… (`gr-843`) |
+| Hellenistic sculpture: Period | 323 – 30 BCE | Kiki Karoglou, “Trends in Hellenistic Sculpture,” in Pergamon and the Hellenistic… (`gr-845`) |
 
 
 ## Greece under Rome (confirmed by B89 – B92, `gr-846` – `gr-880`)
@@ -2399,9 +2400,10 @@ gr-838: 300
 gr-839: 334; 300; 262
 gr-840: 280; 230; 207; 206
 gr-841: 307
-gr-842: 341; 307; 270; 271
+gr-842: 341; 323; 307; 270
 gr-843: 307; 270
-gr-845: 323; 30
+gr-844: 275
+gr-845: 323
 gr-846: 302; 288; 274; 272
 gr-847: 280; 279; 275; 272
 gr-848: 217; 168

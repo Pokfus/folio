@@ -956,6 +956,7 @@
     "gr-863": ["Thebes,_Egypt", "Pausanias_the_regent", "Corinthia", "Perseus_(mythology)", "Orestes", "Battle_of_Heraclea", "Ring_shout", "Achaeans"],
     "gr-864": ["Corinthia", "Pausanias_the_regent", "Gnaeus_Pompeius_Strabo", "Aristides", "Achaeans"],
     "gr-865": ["Perseus_(mythology)", "Pausanias_the_regent", "Corinthia", "Achaeans"],
+    "gr-844": ["Pyrrhus_of_Epirus"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
