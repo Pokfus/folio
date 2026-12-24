@@ -829,9 +829,11 @@ Filled batch by batch, from the source each row names.
 | Indian Rebellion of 1857: began / Delhi stormed / Gwalior retaken / peace proclaimed | 10 May 1857 / 14 September 1857 / 19 June 1858 (fort 20 June) / 8 July 1859 CE | National Army Museum; Holmes; Imperial Gazetteer (`wh-838`) |
 | Indian National Congress: founded / swaraj asked for / Surat split | 28 December 1885 / December 1906 / 27 December 1907 CE | Besant; Ranjan; Nevinson (`wh-839`) |
 | Opium Wars: first / Nanjing treaty / second / Summer Palace burned / Convention of Peking | 3 November 1839 – 29 August 1842 / 29 August 1842 / 8 October 1856 – 24 October 1860 / 18 October 1860 / 24 October 1860 CE | Morse; Perdue; Perdue and Sebring; Mayers (`wh-840`) |
-| Taiping Rebellion: fought / Nanjing taken / Nanjing retaken | 1851 – 1864 / 19 March 1853 / 19 July 1864 CE | Morse; Orlandi (`wh-842`; `wh-841` is `undatable`) |
-| Boxer Rebellion: rising (Klein) / legations siege / Protocol signed | 1899 – 1901 (1898 in other sources) / 20 June – 14 August 1900 / 7 September 1901 CE | Klein; Perdue and Sebring; the Protocol (`wh-843`) |
-| Meiji Restoration: restoration / Boshin War / Charter Oath / domains ended | 3 January 1868 / 1868 – June 1869 / April 1868 (6 or 7 April by source) / 29 August 1871 CE | Wachutka; Nippon.com; Walker (`wh-844`; `wh-845` is `undatable`) |
+| Unequal treaties in China: first treaty / slogan / given up by Britain and the USA | 29 August 1842 / 1923 / 11 January 1943; Japan’s foreign courts ended 1899 | Perdue; Tse; Ma; NDL (`wh-841`) |
+| Taiping Rebellion: kingdom proclaimed at Jintian / Nanjing taken / Nanjing retaken | 11 January 1851 / 19 March 1853 / 19 July 1864 | Theobald; Kikuchi; Têng dates the outbreak July 1850 (`wh-842`) |
+| Boxer Rebellion: rising spreads / legations siege / Protocol signed | 1899 (first attacks 1898 by Perdue and Sebring) / 20 June – 14 August 1900 / 7 September 1901 | Klein; Perdue and Sebring; the Protocol (`wh-843`) |
+| Meiji Restoration: palace coup / Boshin War ended / domains ended | 3 January 1868 / June 1869 / 29 August 1871 | Wachutka; Nippon.com (`wh-844`) |
+| Zaibatsu: Mitsubishi’s first firm / Mitsui’s holding company / break-up plan approved | 1870 / 1909 / 6 November 1945 | Mitsubishi Electric; Okazaki; SCAPIN-244 (`wh-845`) |
 | First Sino-Japanese War: naval clash / war declared / treaty signed / powers' note | 25 July 1894 / 1 August 1894 / 17 April 1895 / 23 April 1895 CE | Morse; Zachmann (`wh-846`) |
 | Russo-Japanese War: fighting began / Tsushima / treaty signed | 8 February 1904 / 27 – 28 May 1905 / 5 September 1905 CE | Semenoff; the treaty text (`wh-847`; `wh-848` is `undatable`) |
 | Indian indenture system: first colony / abolished / Fiji cancelled | 1834 (Mauritius) / 12 March 1917 / 2 January 1920 CE | Lal; Hansard (`wh-849`) |
@@ -1794,11 +1796,11 @@ wh-837: 1 November 1858; 1 January 1877; 15 August 1947; 700
 wh-838: 10 May 1857; 14 September 1857; 19 June 1858; 8 July 1859
 wh-839: 28 December 1885; 1906; 27 December 1907
 wh-840: 3 November 1839; 29 August 1842; 1856; 24 October 1860
-wh-841: 1842; 1899; 11; 1943
-wh-842: 1851; 19; 1853; 1864; 20
-wh-843: 1898; 1899; 20; 14; 1900; 7; 1901; 450
-wh-844: 3; 1868; 29; 1871
-wh-845: 1870; 6; 1945
+wh-841: 29 August 1842; 1899; 1923; 11 January 1943
+wh-842: 11 January 1851; 19 March 1853; 19 July 1864; 20 to 30 million
+wh-843: 1898; 1899; 20 June – 14 August 1900; 7 September 1901; 450 million
+wh-844: 3 January 1868; June 1869; 29 August 1871; 261
+wh-845: 1870; 6 November 1945
 wh-846: 25; 1894; 16; 17; 1895
 wh-847: 8; 1904; 27; 28; 1905; 5
 wh-848: 1911; 1937; 1938
