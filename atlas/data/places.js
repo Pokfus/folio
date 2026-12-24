@@ -8,7 +8,7 @@
    FOLDS ON WIKIDATA'S OWN WORD (Phase 2c, Task 0a, owner's decision of 2026-10-12): a period settlement folds into a modern one on
    P1366 replaced by, P1365 replaces, a shared Wikipedia article, or P460 "said to be the same as" — and P460 counts only when the
    two items are under 25 km apart and in the same kind family (both settlements). Never on distance alone. */
-window.ATLAS_PLACES = {"format":1,"generated":"2026-12-24","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":137,"town":182,"sea":1,"strait":3,"gulf":8,"lake":12,"river":42,"island":34,"island-group":6,"range":21,"region":166,"site":437,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
+window.ATLAS_PLACES = {"format":1,"generated":"2026-12-24","generator":"folio atlas-build: build-places.js (0.1.0)","kinds":["country","admin1","capital","city","town","sea","ocean","strait","gulf","lake","river","island","island-group","range","region","site","mountain","cape","hill"],"cols":["id","name","kind","sub","qid","within","at","aliases","wiki","years"],"counts":{"city":137,"town":182,"sea":1,"strait":3,"gulf":8,"lake":12,"river":42,"island":34,"island-group":6,"range":21,"region":166,"site":439,"mountain":49,"cape":2,"hill":12},"rows":[["pl:q189685","Abomey","city",0,189685,0,[1.9914,7.1853],0,1],
 ["pl:q380096","Adwa","city",0,380096,0,[38.9,14.1667],0,1],
 ["pl:q324293","Anyang","city",0,324293,0,[114.3461,36.0956],0,1],
 ["pl:q2749","Augsburg","city",0,2749,0,[10.8978,48.3689],0,1,[-15,null]],
@@ -835,6 +835,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-24","generator":"folio at
 ["pl:q568611","Cannae","site","site",568611,0,[16.1517,41.2964],0,1,[-750,null]],
 ["pl:q1145180","Canopus, Egypt","site","site",1145180,0,[30.0833,31.3],
 ["Canopus"],1,[-750,null]],
+["pl:q333906","Capitoline Museums","site","building",333906,0,[12.4828,41.8931],0,1],
 ["pl:q965581","Cardia (Thrace)","site","site",965581,0,[26.7408,40.5472],
 ["Cardia"],1,[-550,null]],
 ["pl:q273195","Carlsbad Caverns","site","cave",273195,0,[-104.4439,32.1753],
@@ -1153,6 +1154,7 @@ window.ATLAS_PLACES = {"format":1,"generated":"2026-12-24","generator":"folio at
 ["pl:q7306648","Reed Flute Cave","site","cave",7306648,0,[110.2756,25.3044],0,1],
 ["pl:q3429952","Rhegion","site","site",3429952,0,[15.6439,38.1093],
 ["Rhegium"],0,[-723,null]],
+["pl:q180212","Roman Forum","site","site",180212,0,[12.4852,41.8922],0,1],
 ["pl:q537577","Royal Cache","site","building",537577,0,[32.605,25.7368],
 ["TT320"],1],
 ["pl:q788556","Ryurikovo Gorodishche","site","site",788556,0,[31.2979,58.4942],
