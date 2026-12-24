@@ -41619,7 +41619,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Home_front": ["concept","history","society","economics","politics"],
 "Munitionette": ["people","history","society","industry","britain","20th century"],
 "Armenian_genocide": ["event","history","genocide","ottoman empire","armenia","20th century"],
-"Arab_Revolt": ["event","history","warfare","ottoman empire","middle east","20th century"],
+"Arab_Revolt": ["event","war","history","warfare","ottoman empire","middle east","20th century"],
 "Sykes–Picot_Agreement": ["event","history","diplomacy","middle east","britain","france","20th century"],
 "Balfour_Declaration": ["text","history","diplomacy","palestine","britain","20th century"],
 "Mexican_Revolution": ["event","history","politics","mexico","20th century"],

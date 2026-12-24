@@ -876,10 +876,11 @@ Filled batch by batch, from the source each row names.
 | Unrestricted submarine warfare: war zone proclaimed / <i>Sussex</i> pledge / resumption | 4 February 1915 (effective 18 February) / 4 May 1916 / 1 February 1917 (announced 31 January) CE | FRUS; the Office of the Historian (`wh-883`) |
 | Chemical warfare: Hague Declaration / first large gas attack / Geneva Protocol | 29 July 1899 / 22 April 1915 / 17 June 1925 CE | Avalon Project; the OPCW; the Canadian War Museum (`wh-884`) |
 | Home front: Defence of the Realm Bill / turnip winter / British national rationing | 7 August 1914 / 1916–1917 / 14 July 1918 CE | <i>Hansard</i>; More et al.; Gazeley and Newell (`wh-885`) |
-| Armenian genocide: arrests / deportations | 24 April 1915 / 1915 – 1916 CE | the US Holocaust Memorial Museum; Kévorkian (`wh-887`) |
-| Arab Revolt: began (Erickson) / began (Library of Congress) / Aqaba / Damascus | 10 June 1916 / 5 June 1916 / 6 July 1917 / 1 October 1918 CE | Erickson; the Library of Congress; the Australian War Memorial (`wh-888`) |
-| Sykes–Picot Agreement: concluded / made public | 16 May 1916 / November 1917 CE | Loevy (`wh-889`) |
-| Balfour Declaration: issued | 2 November 1917 CE | the text; the Peel Commission (`wh-890`) |
+| Munitionettes: Treasury Agreement / Silvertown / Chilwell | 19 March 1915 / 19 January 1917 / 1 July 1918 CE | War Cabinet Committee 1919; Historic England (`wh-886`) |
+| Armenian genocide: arrests / deportation law announced / main killings | 24 April 1915 / 27 May 1915 / spring 1915 – autumn 1916 CE | the US Holocaust Memorial Museum; Kévorkian (`wh-887`) |
+| Arab Revolt: began at Medina / at Mecca / Aqaba / Damascus | 5 June 1916 / 10 June 1916 / 6 July 1917 / 1 October 1918 CE | Hamm; the Library of Congress; Erickson; the Australian War Memorial (`wh-888`) |
+| Sykes–Picot Agreement: letters / made public in Britain / San Remo | 9 and 16 May 1916 / 26 November 1917 / April 1920 CE | Grey to Cambon; Donaldson; Loevy; the Library of Congress (`wh-889`) |
+| Balfour Declaration: approved / issued / in the mandate | 31 October 1917 / 2 November 1917 / 24 July 1922 CE | the letter; the Palestine Mandate; the Palestine Royal Commission (`wh-890`) |
 | American entry into the First World War: war message / war declared / draft law | 2 April 1917 / 6 April 1917 / 18 May 1917 CE | the National Archives; Wilson's address (`wh-891`) |
 | Armistice of 11 November 1918: talks began / signed (text) / signed (UK blog) / ceasefire | 8 November 1918 / 11 November 1918, 5 a.m. / 11 November 1918, 5:10 a.m. / 11 November 1918, 11 a.m. CE | FRUS; House of Commons; Finn (`wh-892`) |
 | Treaty of Versailles: signed / in force | 28 June 1919 / 10 January 1920 CE | the German Historical Museum (`wh-893`) |
@@ -1855,11 +1856,11 @@ wh-882: 17; 1914; 1915; 4; 1916; 3; 1918
 wh-883: 4; 1915; 7; 1,198; 1916; 1; 1917
 wh-884: 29; 1899; 22; 1915; 17; 1925; 1; 1.3
 wh-885: 7; 1914; 1916; 1917; 14; 1918
-wh-886: 1915; 19; 1917; 73; 1; 1918; 134; 700,000
-wh-887: 1915; 1916; 24; 664,000; 1.5
-wh-888: 10; 1916; 6; 1917; 1; 1918
-wh-889: 1916; 26; 1917; 1920
-wh-890: 31; 1917; 2; 24; 1922
+wh-886: 19; March 1915; January 1917; 73; 1; July 1918; 134; 700,000
+wh-887: 24; April 1915; 27; May 1915; 1916; 664,000; 1.5
+wh-888: 5; June 1916; 10; 6; July 1917; 1; October 1918
+wh-889: 9; 16; May 1916; 26; November 1917; April 1920
+wh-890: 31; October 1917; 2; November 1917; 24; July 1922
 wh-891: 2; 1917; 4; 82; 6; 18
 wh-892: 8; 1918; 11; 5; 10; 00
 wh-893: 28; 1919; 10; 1920; 132; 1921; 100,000
