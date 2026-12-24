@@ -989,6 +989,8 @@
     "gr-969": ["Sense"], "gr-970": ["Peisistratus"],
     "gr-981": ["Myth"], "gr-982": ["Greece"], "gr-983": ["Greece", "Water", "Council", "Battle_of_Thermopylae"], "gr-984": ["Greece", "Spoke", "Sense"],
     "gr-985": ["Greece", "Envoy"],
+    "gr-986": ["Myth"], "gr-989": ["Sound"], "gr-990": ["Spoke", "Greece"],
+    "gr-988": ["Megara"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
