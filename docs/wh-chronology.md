@@ -665,7 +665,7 @@ Filled batch by batch, from the source each row names.
 | East India Company: chartered (Old Style) / first voyage / Plassey / Bengal’s taxes / famine / Crown took over / dissolved | 31 December 1600 / 1601 / 23 June 1757 / 1765 / 1770 / 1858 / 1874 CE | Foster, Cambridge History of India; National Army Museum; Oxford case study (`wh-677`) |
 | Manila galleon: return route / Manila a Spanish city / enslaved Asians free / Cortes decree / last from Acapulco | 1565 / 1571 / after 1672 / 14 September 1813 / 1815 CE | Spate, The Spanish Lake; Kueh; Seijas; Blair and Robertson vol. 51; Naholowa’a (`wh-678`) |
 | Jamestown: chartered / landed (Old Style) / Starving Time / first assembly / first Africans / burned / capital moved | 10 April 1606 / 13 – 14 May 1607 / 1609 – 1610 / 30 July 1619 / August 1619 / 1676 / 1699 CE | Percy; Jamestown Rediscovery Foundation; National Park Service (`wh-679`) |
-| New England: named / Plymouth / Massachusetts Bay charter / Great Migration / Pequot War / King Philip’s War | 1616 / 1620 / 1629 / 1630 – 1640 / 1636 – 1638 / 1675 – 1676 CE | John Smith; Plimoth Patuxet Museums; Avalon Project; The American Yawp; Mashantucket Pequot Museum (`wh-680`) |
+| New England: named / Plymouth / Massachusetts Bay charter / Great Migration / Pequot War / King Philip’s War | 1616 / 1620 / 1629 / 1630 – 1640 / 1636 – 1638 / 1675 – 1678 CE | John Smith; Plimoth Patuxet Museums; Avalon Project; The American Yawp; Mashantucket Pequot Museum; Bilodeau (`wh-680`) |
 | New France: Cartier’s cross / Quebec begun / crown took over / Montreal fell / ceded | 24 July 1534 / 3 July 1608 / 1663 / 8 September 1760 / 10 February 1763 CE (Acadia 1713) | Trudel; Litalien; Vachon; Eccles; Treaty of Paris (`wh-681`) |
 | Russian conquest of Siberia: Kuchum beaten / Tobolsk / Pacific reached / Nerchinsk | October 1582 / 1587 / 1639 / 7 September 1689 CE (27 August Old Style; Yermak’s march 1581 or 1582, his death 1585 or 1584) | Perrie; Richards; <i>Encyclopedia of Russian History</i>; Chia Ning (`wh-682`) |
 | James Cook: lived / <i>Endeavour</i> sails / transit observed / Antarctic Circle crossed | 27 October 1728 – 14 February 1779 / 26 August 1768 / 3 June 1769 / 17 January 1773 CE | Captain Cook Society; Royal Museums Greenwich; Cook’s journals (`wh-683`; `wh-684` is `undatable`) |
@@ -1597,7 +1597,7 @@ wh-676: 1602; 1619; 1621; 1800
 wh-677: 1600; 1757; 1858; 1874
 wh-678: 1565; 1813; 1815
 wh-679: 1607; 1609; 1610; 1619
-wh-680: 1616; 1620; 1630; 1640; 1675; 1676
+wh-680: 1616; 1620; 1630; 1640; 1675; 1678
 wh-681: 1534; 1608; 1663; 1763
 wh-682: 1582; 1587; 1639; 1689
 wh-683: 1728; 1768; 1771; 1773; 1779
