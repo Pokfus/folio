@@ -309,6 +309,13 @@ a spelling or Wikipedia's full head word), and the list below shows the term eac
 Two answer terms collided between batches before import and were moved: the Gnomon of the Idios Logos stays at
 `eg-613`, so `eg-625` took Soknopaiou Nesos; Isis stays at `eg-668`, so `eg-636` took the Navigium Isidis.
 
+**The audit of Dec 2026 took the famous terms back** (`docs/full-audits/eg-601-700.md`; an answer is unique within its collection only):
+`eg-604` Cleopatra VII, `eg-606` Roman Egypt, `eg-607` annexation of Egypt, `eg-609` prefect of Egypt, `eg-610` grain supply of Rome,
+`eg-611` poll tax, `eg-612` Roman census, `eg-617` Diaspora Revolt, `eg-622` Roman army, `eg-631` curse tablet, `eg-637` Antonine Plague,
+`eg-638` Crisis of the Third Century, `eg-639` Zenobia, `eg-640` Diocletian, `eg-643` Diocletianic Persecution, `eg-647` Gnosticism,
+`eg-648` Christian monasticism, `eg-651` Desert Fathers, `eg-658` Byzantine Egypt, `eg-661` ancient Egyptian religion, `eg-685` cult image,
+`eg-687` ancient Egyptian priesthood, `eg-692` oracle, `eg-694` votive offering. The other lines keep the term listed above.
+
 **`eg-701`–`eg-800` (written together, in ten parallel batches) retitled 80 lines** (a few only an article, a
 spelling or a plural), and the list below shows the term each card answers. The same kinds:
 
@@ -1323,28 +1330,28 @@ safe.
     eg-601  Ptolemy XI Alexander II
     eg-602  Ptolemy XII Auletes
     eg-603  Ptolemy XIII Theos Philopator
-    eg-604  Papyrus Bingen 45
+    eg-604  Cleopatra VII
     eg-605  Death of Cleopatra
 
 ### Roman Egypt — `eg-roman`
 
-    eg-606  Epistrategos
-    eg-607  Battle of Alexandria
+    eg-606  Roman Egypt
+    eg-607  Annexation of Egypt
     eg-608  Tiberius Julius Alexander
-    eg-609  Aelius Gallus
-    eg-610  Embole
-    eg-611  Laographia
-    eg-612  House-by-house census
+    eg-609  Prefect of Egypt
+    eg-610  Grain supply of Rome
+    eg-611  Poll tax
+    eg-612  Roman census
     eg-613  Gnomon of the Idios Logos
     eg-614  Antinoopolis
     eg-615  Letter of Claudius to the Alexandrians
     eg-616  Alexandrian riots of 38 CE
-    eg-617  Kitos War
+    eg-617  Diaspora Revolt
     eg-618  Periplus of the Erythraean Sea
     eg-619  Berenice Troglodytica
     eg-620  Mons Porphyrites
     eg-621  Mons Claudianus
-    eg-622  Legio XXII Deiotariana
+    eg-622  Roman army
     eg-623  Temple of Esna
     eg-624  Temple of Dendur
     eg-625  Soknopaiou Nesos
@@ -1353,37 +1360,37 @@ safe.
     eg-628  Oxyrhynchus
     eg-629  Oxyrhynchus Papyri
     eg-630  Papyrus Oxyrhynchus 119
-    eg-631  Arnouphis
+    eg-631  Curse tablet
     eg-632  Greek Magical Papyri
     eg-633  Hermeticism
     eg-634  Zosimos of Panopolis
     eg-635  Temple of Isis at Pompeii
     eg-636  Navigium Isidis
-    eg-637  Plague of Cyprian
-    eg-638  Mussius Aemilianus
-    eg-639  Palmyrene invasion of Egypt
-    eg-640  Pompey's Pillar
+    eg-637  Antonine Plague
+    eg-638  Crisis of the Third Century
+    eg-639  Zenobia
+    eg-640  Diocletian
 
 ### Christian Egypt and the end — `eg-late-antique`
 
     eg-641  Rylands Library Papyrus P52
     eg-642  Patriarch of Alexandria
-    eg-643  Era of the Martyrs
+    eg-643  Diocletianic Persecution
     eg-644  Coptic language
     eg-645  Shenoute
     eg-646  Nag Hammadi library
-    eg-647  Basilides
-    eg-648  Kellia
+    eg-647  Gnosticism
+    eg-648  Christian monasticism
     eg-649  Anthony the Great
     eg-650  Pachomius
-    eg-651  Apophthegmata Patrum
+    eg-651  Desert Fathers
     eg-652  Athanasius of Alexandria
     eg-653  Cyril of Alexandria
     eg-654  Coptic Orthodox Church
     eg-655  Theophilus of Alexandria
     eg-656  Graffito of Esmet-Akhom
     eg-657  Blemmyes
-    eg-658  Apion family
+    eg-658  Byzantine Egypt
     eg-659  Muslim conquest of Egypt
     eg-660  Hieroglyphica
 
@@ -1391,7 +1398,7 @@ safe.
 
 ### Gods and religion — `eg-religion`
 
-    eg-661  Interpretatio graeca
+    eg-661  Ancient Egyptian religion
     eg-662  Ancient Egyptian deities
     eg-663  Ra
     eg-664  Amun
@@ -1415,16 +1422,16 @@ safe.
     eg-682  Taweret
     eg-683  Bes
     eg-684  Egyptian temple
-    eg-685  Naos
+    eg-685  Cult image
     eg-686  Kyphi
-    eg-687  Hem-netjer
+    eg-687  Ancient Egyptian priesthood
     eg-688  Lector priest
     eg-689  Wab priest
     eg-690  Festival of Bubastis
     eg-691  Barque shrine
-    eg-692  Dakhla Stela
+    eg-692  Oracle
     eg-693  Offering formula
-    eg-694  Ear stela
+    eg-694  Votive offering
     eg-695  Sacred ibis
     eg-696  Sacred bull
     eg-697  Djed

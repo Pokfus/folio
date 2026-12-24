@@ -1,14 +1,12 @@
-# The Reliquary — artefact chests, collectible themes and the showcase
+# The Reliquary — artefact chests and the showcase
 
 **Read this before touching the `THE RELIQUARY` block in app.js, `rollChestItem` / `spendChest` /
-`grantChest`, the chest overlay, `artefactPlateHTML`, the showcase, the collectible themes
-(`COLLECTIBLE_THEMES` / `THEME_DROP` / `unlockTheme` / `themeGrandfather`) or the collector's badges.**
+`grantChest`, the chest overlay, `artefactPlateHTML`, the showcase or the collector's badges.**
 
 `CLAUDE.md`'s "How the app is wired" carries the operational summary — what a chest is, the three
 channels that grant one, what a chest may hold, and which fields sync. This file carries the rest: why
 rarity is the whole language and why an exhausted rarity is dropped from the roll rather than re-rolled,
-the timing the reveal is sized by, the two-tier plate and where its actions sit, why a theme drop
-grandfathers an existing reader, the showcase's empty-slot control, and the z-index and Escape
+the timing the reveal is sized by, the two-tier plate and where its actions sit, the showcase's empty-slot control, and the z-index and Escape
 interactions that a plate's own glossary links forced.
 
 ## The second pass (Nov 2026, on request: fourteen of twenty suggested changes)
@@ -30,11 +28,10 @@ this section is the current rule.
   called beside `announceLevelUps` on a newly studied card. "A deck" is a collection's direct child; it is
   paid on the card that FINISHES it and never back-filled. Its chest rolls from the deck's sets first
   (`COLLECTION_SETS` → `deckSets`), the whole pool when the collection has none or the set is exhausted.
-- **Themes are on their own track** (`THEME_EVERY` 10, replacing `THEME_DROP`): every tenth chest opened holds
-  a theme while one is locked, no other does. The first chest is therefore always an artefact.
+- Chests award artefacts until the collection is complete, including on every tenth opening.
 - **The exhausted pool opens on a curator's mark** (`claimMark`, `S.curatorMarks`, `MARK_SVG`):
   `rollChestItem` never returns null now — `{ kind: "mark" }` when there is nothing left. The hint still
-  says "every artefact and every theme", the lid is live, and the Reliquary page counts the marks.
+  says "every artefact", the lid is live, and the Reliquary page counts the marks.
 - **The streak's weekly worth stops at three** (`STREAK_CHEST_MAX`): uncapped, a year paid over 1,300 chests.
 - **Open all** (`openAll` inside `openChestPop`): every banner chest, each from its own share, claimed one
   after another BEFORE anything is shown (each roll must see the last one's find), the badges tested once
@@ -243,57 +240,8 @@ this section is the current rule.
     `render()` closes them (`closeChestPop`, `closeArtefactWin`, `closeCollectionWin`, in the close list). The chest is
     deliberately NOT dismissed by a backdrop click: unlike the level-up popup it holds buttons, and an
     overlay where a stray tap outside the card takes the reward away is one nobody trusts.
-  · **A CHEST MAY ALSO HOLD A THEME** (`COLLECTIBLE_THEMES` / `THEME_DROP` / `ownedThemes` /
-    `themeUnlocked` / `lockedThemes` / `unlockTheme` / `claimTheme` / `rollChestItem` / `themeGrandfather`;
-    Aug 2026, on request: "besides artifacts, we will add a second type of item users may occasionally
-    collect: Themes"). Every tenth chest (`THEME_EVERY`) contains a collectible theme while any are still locked.
-    **Folio and Spark are free.** `FREE_THEMES` keeps both choices out of the reward pool and the badge count.
-    `S.themes` holds only collectible themes. `themeUnlocked` checks for a free choice or an own key in that register.
-    **NOTHING IS TAKEN FROM A READER WHO ALREADY WEARS ONE** (`themeGrandfather`, called at boot and again
-    from `applyProgress`): a theme in `S.settings.theme` that is not in the register is written into it,
-    once, and the function only ever unlocks. Without it the change would have quietly stripped five of the
-    six themes from every existing reader, which is the one way a collectible can be worse than no
-    collectible at all.
-    **A LOCKED THEME'S BUTTON WAS PRESSABLE, NOT `disabled`** — Chrome fires no mouse events at all on a
-    disabled button, so the hover try-on would have been taken away from exactly the themes that most
-    needed advertising. `setTheme` is still the gate (it refuses a locked id outright) and the click still
-    toasts the reason, but **the picker no longer draws a locked tile at all** (Aug 2026, on request): the
-    dashed border, the desaturated mock and the padlock are gone with them, and this settings row lists
-    only what the reader can actually choose. The guard stays as a backstop rather than a path anybody
-    reaches — it reads an id off an attribute, and a guard on a value read out of the DOM is worth keeping
-    even when nothing renders the value it refuses.
-    **BUT THE ROW ITSELF IS ALWAYS DRAWN, AND HIDING IT WAS THE OVER-REACH** (Aug 2026, on a bug report:
-    "I don't see anywhere to change my theme on the settings page and switch between my collected ones").
-    Listing only what is owned was the request; hiding the whole section until a chest had produced
-    something was a second decision taken alongside it, on the reasoning that a picker offering one option
-    explains a decision nobody is being asked to make. What it did in practice was take the feature off the
-    page — a reader looking for where their themes live found a Settings page with no mention of themes at
-    all, and no way to tell an empty collection from a control that had moved or broken. **The state lives
-    in the COPY instead**: the row's own prose names how many are still to find and where they come from,
-    and says nothing once the set is complete. A sentence can be right in every state; a hidden row is right
-    in exactly one. The picker shows both free choices alongside the ones a reader wins.
-    An owned tile's tag reads **the day it was unlocked** (`themeUnlockedOn` /
-    `themeUnlockedOnText`, Aug 2026, on request). Nothing new is recorded for that and no save migrates:
-    `unlockTheme` has written `Date.now()` since the day it shipped, so this is only the reading of it.
-    **ZERO IS A REAL ANSWER AND MUST NOT BE PRINTED AS ONE** — `themeGrandfather` writes 0, meaning "owned,
-    date unknown", and 0 as a timestamp is 1 January 1970, so a caller that formatted it blindly would put
-    a confident wrong date on the one theme whose history nobody recorded. There and on `folio`, which
-    nobody unlocked, the tag falls back to the tagline, which moves into the tooltip everywhere else so the
-    one line the tile has room for carries the thing that changes rather than the thing that never does.
-    **AND `t[2]` IS PRE-ESCAPED HTML** — Marble's tagline is written `Marble &amp; bronze` and every reader
-    of it emits it raw, so only the date, composed at render out of the reader's own locale, is escaped.
-    **THE REVEAL OPENS AS AN "EPIC"** so the chest animation has a rarity to size its shake, its burst and
-    its sound by, without borrowing the legendary flourish — and the plate shows the same `themeMockHTML`
-    the Settings picker draws, so the two cannot come to disagree about what a theme looks like. Its two
-    actions are **Wear it now** and **Keep it for later**, because a theme is the one collectible that
-    changes the site under the reader the moment it is claimed.
-    **`THEME_OPTS` MOVED UP BESIDE `THEMES`** (with `THEME_BY_ID` / `themeName` / `themeMockHTML`), out of
-    `PAGES.settings`' closure: the chest overlay, the friends list, the admin tab and the picker all draw a
-    theme now, and a table reachable from one page only would have become four copies of itself.
-    **AND `spendChest()` IS THE ONE PLACE A CHEST IS SPENT**, incrementing `S.chestsOpened` — a lifetime
-    tally that only ever goes up. It cannot be derived from the artefacts any more, since an opening may
-    hand back a theme instead, and the badges below read it, so the banner's count and the badges' count
-    cannot drift.
+  · Spark is the only theme. Keep past unlocks in `S.themes` for save compatibility.
+    The Dressed for the Occasion badge appears only for readers who earned it before the change.
   · **FIFTEEN COLLECTOR'S BADGES** (Aug 2026, on request), reading `progStats`' new fields: chests opened
     (1 / 10 / 50), artefacts held (10 / 25 / 50), a legendary found, a deck published, books started
     (1 / 5 / 10), 250 glossary terms, and **an hour, three hours and eight hours studied in ONE day**.
@@ -375,7 +323,7 @@ has gone.
 **READ BEFORE CHANGING A CHEST CHANNEL, A BADGE OR THE RELIQUARY PAGE.** The account as it stood in
 `CLAUDE.md` until it was moved here verbatim: the requests each channel came from, the bug report
 behind the two badge families that could not fire and exactly how each counter stopped being written,
-the theme row that was hidden and should not have been, and the Reliquary page's four decisions. The
+and the Reliquary page's four decisions. The
 RULES stay in `CLAUDE.md`.
 
 · **RARITY IS THE WHOLE LANGUAGE**: `RARITIES` holds Common / Rare / Epic / Legendary at 60 / 25 / 12 / 3,
@@ -414,20 +362,6 @@ legacy `S.daily.lastPlayed` / `S.chrono.date` (Multiple Choice and Timeline), wh
 answer by a different route for most of the day and NOT the same answer at the seam — so the meter
 and the tiles could disagree about which of nine had been played, which is exactly the arithmetic a
 meter exists to make checkable. Both now go through the one door.
-· **A CHEST MAY ALSO HOLD A THEME** (Aug 2026, on request): the five non-`folio` themes are locked until
-one drops, at `THEME_DROP` (14%) while any are still locked. **`themeGrandfather` is the part not to
-remove** — a theme already worn is written into the register, once, or the change would silently strip
-five of the six from every existing reader. `setTheme` is the gate, and it stays one as a backstop:
-the Settings picker lists **only what the reader owns** and draws no locked tile at all (Aug 2026, on
-request), so nothing renders the id that guard refuses.
-**BUT THE THEME ROW ITSELF IS ALWAYS DRAWN, AND HIDING IT UNTIL A CHEST HAD DROPPED ONE WAS THE
-OVER-REACH** (Aug 2026, on a bug report: "I don't see anywhere to change my theme on the settings
-page"). Listing only what is owned was the request; hiding the whole section was a second decision
-taken beside it, and it took the feature off the page — a reader found a Settings page with no
-mention of themes and no way to tell an empty collection from a control that had moved or broken.
-**The state belongs in the COPY, not in whether the row exists**: the row names how many are still to
-find and where they come from, and says nothing once the set is complete. A sentence can be right in
-every state; a hidden row is right in one.
 · **THE PLATE IS ONE BUILDER** (`artefactPlateHTML` + `wireArtefactPlate`), used by the reader's overlay
 and by the admin preview alike — a preview written from a second copy of the markup drifts silently.
 **THE SHOWCASE IS FOUR** (`SHOWCASE_MAX`), filtered on the way OUT so a retired artefact leaves no slot

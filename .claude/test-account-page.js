@@ -63,7 +63,7 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
     if (p === "/rest/v1/rpc/delete_my_account") { del.calls++; return del.live ? json(true) : json({ message: "Could not find the function public.delete_my_account" }, 404); }
     if (p === "/rest/v1/profiles" && route.request().method() === "PATCH") { try { const b = JSON.parse(route.request().postData() || "{}"); if ("name" in b) namePatches.push(b.name); } catch (e) {} return json([PROFILE]); }
     if (p === "/rest/v1/profiles") return json([PROFILE]);
-    if (p === "/rest/v1/progress") return json([{ user_id: UID, data: {}, updated_at: "2026-01-02T00:00:00Z" }]);
+    if (p === "/rest/v1/progress") return json([{ user_id: UID, data: { achievements: { themes3: 1750000000000 } }, updated_at: "2026-01-02T00:00:00Z" }]);
     if (p === "/rest/v1/friends") return json([]);
     if (p === "/rest/v1/content_overrides") return json([]);
     return json([]);
@@ -178,6 +178,7 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
     more: (document.querySelector("#badgesBox .more-btn") || {}).textContent || "",
   }));
   check("the right arrow moves to Badges", t2.shown === "badges" && t2.focus === "badges", JSON.stringify(t2));
+  check("a past theme badge remains visible", await page.locator("#badgesBox .badge.got").filter({ hasText: "Dressed for the Occasion" }).isVisible());
   check("…which shows what is earned and the nearest few, the rest behind one button", t2.up < t2.all && t2.up <= 12 && t2.restShut && new RegExp("^Show the other " + (t2.all - t2.up) + " badges$").test(t2.more), JSON.stringify(t2));
   await page.evaluate(() => document.querySelector("#badgesBox .more-btn").click());
   check("…that opens them", await page.evaluate(() => !document.querySelector("#badgesBox .badges-rest").hidden && document.querySelector("#badgesBox .more-btn").getAttribute("aria-expanded") === "true"));
@@ -249,6 +250,7 @@ const PROFILE = { id: UID, username: "scholar", name: "Scholar", role: "admin", 
     note: [...document.querySelectorAll(".dsh-note")].some((n) => /readable only by that reader/.test(n.textContent)),
   }));
   check("the dashboard opens the editor", d.dash, JSON.stringify(d.people));
+  check("the editor has no Themes tab", await page.locator('.admin-tab[data-atab="themes"]').count() === 0);
   check("…and fills its People panel from the database", d.remoteTiles && d.remoteTiles.length === 7 && d.remoteTiles.every((v) => v === "7"), JSON.stringify(d.remoteTiles));
   check("…and says plainly what it cannot count", d.note);
 

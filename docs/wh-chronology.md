@@ -589,86 +589,104 @@ Filled batch by batch, from the source each row names.
 | Golden Horde: state / Özbeg Khan / civil war begins / Terek defeat / last remnant beaten | 1260s – 1502 / 1313 – 1341 / 1359 / 1395 / 1502 CE (`ru-100` counts Mongol rule over Rus’ from 1242) | Favereau and Pochekaev; Hautala; Schamiloglu; Landa; Bityukov (`wh-598`) |
 | Timur: born / ruled / Isfahan / Delhi / Baghdad / Ankara / died | 1336 / 1370 – 1405 / 1387 / December 1398 / 1401 / 1402 / February 1405 CE | Clavijo (ed. Markham); Browne; Ibn Arabshah; Allworth (`wh-599`) |
 | Chinggisids: title / Mongol great khans end / Crimean Khanate / Kazakh Middle Horde | 1206 / 1634 / 1441 – 1783 / 1822 CE | Munkh-Erdene; Başer; Beisembayeva (`wh-600`) |
-| Tikal: Classic era (one team's) / recorded arrival / last monument | 250 – 900 / 378 / 869 CE | Lentz et al. 2021; Houston et al.; Lentz et al. 2014 (`wh-601`) |
-| Classic Maya collapse: decline begins / fastest decline / Terminal Classic / stelae end | c. 750 / 750 – 850 / 800 – 1000 / by 998 CE | McCool et al.; Braun et al.; James et al. (`wh-602`) |
-| Chichen Itza: prominent / end (estimate) | c. 600 – 1000 / c. 1025 – 1050 CE | Barquera et al. 2024; James et al. 2025 (`wh-603`) |
-| Toltecs (Tula): Tollan phase | c. 900 – 1150 CE | Healan, Cobean and Bowsher 2021 (`wh-604`) |
-| Aztec Empire: imperial years (formation 1428 in prose) | c. 1430 – 1521 CE | Nielsen; De Rojas; Morehart et al. (`wh-605`) |
-| Tenochtitlan: founded (tradition) | c. 1325 CE | De Rojas (`wh-606`; `wh-607`, `wh-608`, `wh-609` are `undatable`) |
-| Wari: Middle Horizon | c. 600 – 1000 CE | Conlee et al. 2021 (`wh-610`) |
-| Tiwanaku: modelled start / peak influence / residents left | c. 180 / c. 500 – 1000 / c. 1010 CE | Marsh et al. 2023; Popovic et al. 2021 (`wh-611`) |
-| Inca Empire: traditional span / Cajamarca / Vilcabamba | 1438 – 1533 / 1532 / 1572 CE | Rowe 1945 via Ziółkowski et al.; Covey (`wh-612`; `wh-613`, `wh-615`, `wh-616` are `undatable`) |
-| Machu Picchu: occupied | c. 1420 – 1532 CE | Burger et al. 2021 (`wh-614`) |
-| Mississippian culture: flourished (one climate study's) | c. 1000 – 1450 CE (`us-017` has 1000 – 1600) | Bird et al.; Pompeani et al. (`wh-617`) |
-| Cahokia: emerged / abandoned | c. 1050 / c. 1350 – 1400 CE | Kessler et al.; Pompeani et al. (`wh-618`) |
-| Ancestral Puebloans: Four Corners / Mesa Verde empty | 500 – 1300 / by c. 1280 CE | National Park Service; Kemp (`wh-619`) |
-| Chaco Canyon: great houses / regional centre / crypt burials | c. 850 – 1150 / by 1050 / 800 – 1130 CE | National Park Service; Pinotti; Kennett et al. 2017 (`wh-620`) |
-| Italian city-states: communes began | c. 1100 CE | Wickham (`wh-622`; `wh-621`, `wh-625` are `undatable`) |
-| Florence: florin / priors / republic ended (1530 is the siege) | from 1252 / from 1282 / 1532 CE | Einaudi; Machiavelli; Byatt (`wh-623`) |
-| House of Medici: rule / bank / Pazzi plot / dukes | 1434 – 1737 / from 1397 / 26 April 1478 / from 1532 CE | Historisches Lexikon der Schweiz; EBSCO; Byatt (`wh-624`) |
-| Petrarch: lived / crowned / Ventoux letter | 1304 – 1374 / 8 April 1341 / dated 26 April, read as 1336 CE | Università di Bologna; Nicholl; Mann (`wh-626`) |
-| Leonardo: lived / Mona Lisa | 15 April 1452 – 2 May 1519 / 1503 – 1519 CE | Louvre (`wh-627`) |
-| Michelangelo: lived (1474 in his father's notebook) / ceiling / Last Judgement | 6 March 1475 – 18 February 1564 / 1508 – 1512 / 1536 – 1541 CE | Condivi; Symonds; Vatican (`wh-628`) |
-| Linear perspective: reported start / Alberti's treatise | c. 1413 / 1435 – 1436 CE | Hertzmann citing Kemp; Sinisgalli; Horton (`wh-629`) |
-| Printing press: press at Mainz / 42-line Bible / Subiaco book | c. 1450 / c. 1454 – 1455 / 1465 CE | Mainz city site; Library of Congress (`wh-630`) |
-| Gutenberg: born (Mainz / another summary) / Strasbourg suit / 42-line Bible / died | c. 1397 – 1406 (1394 – 1399) / 1439 / c. 1455 / early February 1468 CE | Mainz city site; Gould (`wh-631`; `wh-632` is `undatable`) |
-| Erasmus: born (disputed) / ordained / Greek New Testament / died | c. 1466 – 1469 / 1492 / 1516 / 11 or 12 July 1536 CE | Stanford Encyclopedia; Historisches Lexikon der Schweiz (`wh-633`) |
-| Machiavelli: born / Chancery / *The Prince* drafted (printed 1532) / died | 3 May 1469 / 1498 – 1512 / 1513 / 21 June 1527 CE | Black; Stanford Encyclopedia; the letter of 10 December 1513 (`wh-634`) |
-| Reformation: usual start / Zwingli at Zurich / Augsburg peace / usual end | 1517 / 1519 / 25 September 1555 / 1648 CE | Schaff (`wh-635`) |
-| Luther: born / entered the Erfurt friary / Worms / died | 10 November 1483 / 1505 / 1521 / 18 February 1546 CE | Melanchthon via the Stanford Encyclopedia (`wh-636`) |
-| Ninety-five Theses: letter to Albrecht dated | 31 October 1517 CE (the door story is Melanchthon's of 1546) | Jacobs; Leppin and Wengert (`wh-637`) |
-| Protestantism: name arose (Protestation at Speyer) | 19 – 25 April 1529 CE | Pollard; Helmer (`wh-638`) |
-| Calvin: born / *Institutes* / returned to Geneva / died | 10 July 1509 / 1536 / 1541 / 27 May 1564 CE | Walker; Calvin's own preface (`wh-639`) |
-| English Reformation: Appeals Act / Supremacy Act / first Prayer Book / settlement | 1533 / 1534 / 1549 / 1559 CE | Gee and Hardy; Maitland (`wh-640`) |
-| Henry VIII: born / reigned / died | 28 June 1491 / 1509 – 1547 / 28 January 1547 CE | royal.uk; British Library (`wh-641`) |
-| Jesuits: Montmartre vow / papal approval / suppressed / restored | 15 August 1534 / 27 September 1540 / 1773 / 1814 CE | Jesuits Global; Formula of the Institute (`wh-643`; `wh-642` is `undatable`) |
-| Wars of religion: Germany / France / Netherlands (conventions) | 1546 – 1555 / 1562 – 1598 / 1568 – 1648 CE | Benedict; Leiden (`wh-644`) |
-| St Bartholomew's Day massacre: Coligny shot / massacre | 22 / 24 August 1572 CE | Thompson; EBSCO (`wh-645`) |
-| Thirty Years' War: began / White Mountain / treaties signed | 23 May 1618 / 8 November 1620 / 24 October 1648 CE | GHDI; Wilson (`wh-646`) |
-| Peace of Westphalia: signed | 24 October 1648 CE | GHDI; Gardiner (`wh-647`) |
-| Witch trials: whole period (one historian's) / Great Hunt | c. 1450 – 1750 / 1560 – 1630 CE | Leeson and Russ (`wh-648`) |
-| Scientific Revolution: conventional frame | 1543 – 1687 CE | Harvard Library (`wh-649`) |
-| Copernicus: born / died / book printed / on the Index | 19 February 1473 / 24 May 1543 / 1543 / 1616 – 1835 CE | Stanford Encyclopedia (`wh-650`; 1835 rests on that article alone) |
-| Galileo: lived / *Sidereus Nuncius* / admonished / condemned | 15 February 1564 – 8 January 1642 / March 1610 / 26 February 1616 / 22 June 1633 CE | Stanford Encyclopedia; Museo Galileo (`wh-651`) |
-| Kepler: lived (Julian birth) / *Astronomia nova* / *Harmonice mundi* / Rudolphine Tables | 27 December 1571 – 15 November 1630 / 1609 / 1619 / 1627 CE | MacTutor; Kepler Commission (`wh-652`) |
-| Newton: born / Lucasian chair / *Principia* / died (Old Style / New Style) | 25 December 1642 / 4 January 1643; October 1669; 1687; 20 March / 31 March 1727 CE | Smith (Stanford Encyclopedia); the Newton Project; Stukeley's memoir; Westfall (`wh-653`; `wh-654`, `wh-656`, `wh-658` are `undatable`) |
-| Royal Society: first meeting / first charter / second charter | 28 November 1660 / 15 July 1662 / 1663 CE | Royal Society; St Andrews Transactions project (`wh-655`) |
-| Henry the Navigator: lived / Ceuta / Bojador passed / Lagos captives | 1394 – 1460 / 1415 / 1434 / 1444 CE | Zurara; Polónia; Donovan (`wh-657`) |
-| Cape Route: Dias at Mossel Bay / Gama at the Cape / off Calicut | 3 February 1488 / 22 November 1497 (Castanheda and Barros: the 20th) / 20 May 1498 CE | Journal of the first voyage; Arbel (`wh-659`) |
-| Vasco da Gama: born / sailed / off Calicut / died | c. 1460 or c. 1469 / 8 July 1497 / 20 May 1498 / 24 December 1524 CE | Ravenstein (`wh-660`) |
-| Columbus: born / contract / first landfall / died | 1451 / 17 April 1492 / 12 October 1492 / May 1506 CE | Dizionario biografico degli Italiani; Young (`wh-661`) |
-| Treaty of Tordesillas: signed / ratified by Castile / ratified by Portugal | 7 June 1494 / 2 July 1494 / 5 September 1494 CE | the treaty text; Payne (`wh-662`) |
-| Magellan expedition: left Seville / left Sanlúcar / Magellan killed / back at Sanlúcar | 10 August 1519 / 20 September 1519 / 27 April 1521 / 6 September 1522 CE | Pigafetta; Carballo (`wh-663`; `wh-664` is `undatable`) |
-| Cortés: born / city taken / died | c. 1485 / 13 August 1521 / 2 December 1547 CE | MacNutt (`wh-665`) |
-| Fall of Tenochtitlan: siege began (Cortés's count) / city taken | 30 May / 13 August 1521 CE | Cortés's third letter; Sahagún (`wh-666`) |
-| Pizarro: capitulation / Atahualpa seized (Spaniards entered on the 15th) / killed (Atahualpa's execution: 26 July 1533 Kolata, 29 August Prescott) | 26 July 1529 / 16 November 1532 / 26 June 1541 CE | Xerez; Prescott; Kolata (`wh-667`) |
-| Spanish conquest of the Inca Empire: convention / Manco's rising / Pizarro killed / Vilcabamba fell | 1532 – 1572 / 1536 / 26 June 1541 / June 1572 CE | Bauer et al.; Kolata (`wh-668`) |
-| Columbian exchange: began | 1492 CE | Hamilton et al.; Crosby 1972 as reported (`wh-669`) |
-| Cocoliztli: first wave / second wave | 1545 – 1548 / 1576 – 1578 CE (one study: 1580) | Acuña-Soto's group as reported; Vågene et al. (`wh-670`) |
-| Potosí: silver found / mercury trial / mita begun | 1545 / 1571 / 1572 – 1573 CE (1545 or 1546; 1570 – 1572; 1572 or 1573) | Bakewell; Cieza; Salazar-Soler (`wh-671`; `wh-672` is `undatable`) |
-| Encomienda: royal order / Laws of Burgos / New Laws / clause revoked | December 1503 / 27 December 1512 / 1542 / 20 October 1545 CE (Roldán grants: 1497 Bourne, 1499 an encyclopedia) | Bourne (`wh-673`) |
-| Spanish Empire: in the Americas / mainland ended | 1492 – 1898 / 1824 CE | one encyclopedia's convention (`wh-674`) |
-| Portuguese Empire: counted as / Estado da Índia | 1415 – 1999 / 1505 – 1961 CE | the card's own reckoning (`wh-675`) |
-| Dutch East India Company: chartered / directors out / charter revoked | 20 March 1602 / 1 March 1796 / 1 January 1800 CE | Dutch National Archives; Gaastra (`wh-676`) |
-| East India Company: chartered (Old Style) / first voyage / Crown took over / dissolved | 31 December 1600 / 1601 / 1858 / 1874 CE | Smith; a 19th-century history of India (`wh-677`) |
-| Manila galleon: return route / Manila founded / Cortes decree / last to Manila | 1565 / 1571 / 14 September 1813 / 1815 CE | Library of Congress (`wh-678`) |
-| Jamestown: chartered / landed / first assembly / first Africans | 10 April 1606 / 13 – 14 May 1607 / 30 July 1619 / August 1619 CE | Jamestown Rediscovery Foundation; Percy (`wh-679`) |
-| New England: named / colonised | 1616 / from 1620 CE | Smith 1616 (`wh-680`) |
-| New France: Quebec begun / crown took over / Montreal fell / ceded | 3 July 1608 / 1663 / 8 September 1760 / 10 February 1763 CE (Acadia 1713) | Dictionary of Canadian Biography; Vachon (`wh-681`) |
-| Russian conquest of Siberia: Kuchum beaten / Tobolsk / Pacific reached / Nerchinsk | 1582 / 1587 / 1639 / 1689 CE (Yermak's march 1581 or 1582) | Perrie; Richards; Trekhsviatskyi (`wh-682`) |
-| James Cook: lived / Endeavour sails / transit observed | 27 October 1728 – 14 February 1779 / 26 August 1768 / 3 June 1769 CE | Royal Museums Greenwich (`wh-683`; `wh-684` is `undatable`) |
-| Mercator projection: map published / Wright's tables | 1569 / 1599 CE | Snyder (USGS) (`wh-685`; `wh-686` is `undatable`) |
-| Ottoman Empire: reckoned from (tradition) / sultanate ended | 1299 / 1 November 1922 CE | İnalcık (`wh-687`) |
-| Mehmed II: lived / reigns / took the city | 30 March 1432 – 3 May 1481 / 1444 – 1446 and 1451 – 1481 / 29 May 1453 CE | İnalcık (`wh-688`) |
-| Janissaries: founded / abolished | c. 1350 – 1400 / 17 June 1826 CE (18 June for the shelling) | Veinstein; Gül (`wh-689`) |
-| Suleiman: lived / reigned | 1494 – 1566 / 1520 – 1566 CE (1496 in another source) | Emecen (`wh-690`) |
-| Siege of Vienna (1529): besieged / also dated | 27 September – 14 October / 27 September – 15 October 1529 CE (Berman: decision to retreat 16 October) | Wien Geschichte Wiki; Royal Collection (`wh-691`) |
-| Battle of Lepanto: League formed (signed 20 May) / fought / Venice's peace | 25 May 1571 / 7 October 1571 / 18 March 1573 CE | Ágoston; Korpás; Tucker; Whelan and Baxter (`wh-692`; `wh-693` is `undatable`) |
-| Battle of Vienna (1683): siege / relief battle | 14 July – 12 September / 12 September 1683 CE (a print: 13 July) | Royal Collection Trust (`wh-694`) |
-| Safavid Empire: shah at Tabriz / Chaldiran / Isfahan taken / line ended | 1501 / 23 August 1514 / 1722 / 1736 CE | Roemer; Quinn (`wh-695`) |
-| Abbas the Great: lived / reigned (1587 in other sources) / Armenians moved / Hormuz taken | 1571 – 1629 / 1588 – 1629 / 1604 – 1605 / 1622 CE | Matthee; Library of Congress study (`wh-696`; `wh-697` and `wh-698` are `undatable`) |
-| Mughal Empire: founded / dynasty ended | 1526 / 1858 CE | Smith; Richards (`wh-699`) |
-| Babur: born / King of Ferghana / Panipat (20 April in Beveridge) / died | 14 February 1483 / June 1494 / 21 April 1526 / 26 December 1530 CE | Lane-Poole; Beveridge; the *Baburnama* (`wh-700`) |
+| Tikal: Classic era (one team's) / recorded arrival / defeat by Caracol and the Snake kings / victory over Calakmul / Jasaw's death / last monument | 250 – 900 / 378 / 562 / 5 August 695 / c. 734 / 869 CE | Lentz et al. 2021; Houston et al.; Estrada-Belli and Tokovinine; Roberts; O’Neil; Lentz et al. 2014 (`wh-601`) |
+| Classic Maya collapse: decline begins / fastest decline / Terminal Classic / last Long Count date (Toniná) / 13-year drought / dated monuments end | c. 750 / 750 – 850 / 800 – 1000 / 909 / 929 – 942 / by 998 CE | McCool et al.; James et al.; Archaeology 2012; Cartier (`wh-602`) |
+| Chichen Itza: height of power / Caracol tower / Osario date / end (estimate) | c. 800 – 1000 / 890 / 998 / c. 1025 – 1050 CE | Max Planck Society 2024; Bíró and Pérez de Heredia 2016; James et al. 2025 (`wh-603`) |
+| Toltecs (Tula): settled / first monuments / Tollan phase | c. 400 / c. 600 – 650 / c. 900 – 1150 CE | Healan, Cobean and Bowsher 2021 (`wh-604`) |
+| Aztec Empire: alliance formed / reign of Ahuitzotl / Tenochtitlan taken | 1428 / 1486 – 1502 / 13 August 1521 CE | De Rojas; Garlinghouse; Rodríguez-Alegría et al.; Cortés (`wh-605`) |
+| Tenochtitlan: founded (tradition) / captured | c. 1325 / 13 August 1521 CE | De Rojas; Paul et al.; Cortés, Third Letter (`wh-606`; `wh-607`, `wh-608` are `undatable`) |
+| Chinampas: earliest found in the Basin of Mexico, at Xaltocan | c. 900 – 1200 CE | INAH, Boletín 8, 2024 (`wh-609`) |
+| Wari: Middle Horizon / state sites by radiocarbon | c. 600 – 1000 / c. 670 – 1050 CE | Conlee et al. 2021; Williams et al. 2024 (`wh-610`) |
+| Tiwanaku: modelled start / peak influence / residents left | c. 180 / c. 500 – 1000 / c. 1010 CE | Marsh et al. 2023; Popović et al. 2021 (`wh-611`) |
+| Inca Empire: traditional span / Cajamarca / Túpac Amaru executed (radiocarbon now points to expansion from c. 1400: Upper Loa, Chile, 1401 – 1437) | 1438 – 1533 / 16 November 1532 / 24 September 1572 CE | Rowe 1945 via Ziółkowski et al. and Murphy et al. 2024; Covey; Kolata (`wh-612`; `wh-613`, `wh-615`, `wh-616` are `undatable`) |
+| Cusco: Spaniards arrive / Manco Inca’s siege (the card stays `undatable`) | 1533 / 1536 CE | Covey et al. 2025; Kolata (`wh-613`) |
+| Machu Picchu: in use / Bingham guided there | c. 1420 – 1532 (reanalysis: start 1400 – 1435, end 1470 – 1520) / 24 July 1911 CE | Burger et al. 2021; Salazar et al. 2023; Bingham (`wh-614`) |
+| Quipu: oldest accepted (Wari) examples / Caral strings (claim only) / Church order against idolatrous quipus / last ritual use at San Pedro de Casta | c. 850 – 1000 CE / c. 3000 BCE / 1583 / until the 1950s | Urton 2014 and Hyland et al. 2021; Reuters 2005; Dumbarton Oaks; Hyland et al. 2021 (`wh-615`) |
+| Mississippian culture: flourished / Cahokia grows / Midwestern towns emptied | c. 1000 – 1600 / from c. 1050 / c. 1350 – 1450 CE | Payne; Sullivan et al.; Pompeani et al. (`wh-617`) |
+| Cahokia: becomes a city / decline begins / abandoned | c. 1050 / before 1200 / c. 1350 – 1400 CE | Kessler et al.; Pompeani et al. (`wh-618`) |
+| Ancestral Puebloans: farming life / Chaco era / cliff dwellings / northern area left | from c. 300 BCE / c. 850 – 1150 / from c. 1180 / by c. 1280 – 1300 CE | Hurst and Till; Pinotti et al.; National Park Service; Kohler et al. (`wh-619`) |
+| Chaco Canyon: great houses built / regional centre / largely empty | c. 850 – 1150 / by c. 1050 / c. 1150 CE | Pinotti et al.; National Park Service; Lentz et al. (`wh-620`) |
+| Renaissance (by a common dating; both limits disputed) | c. 1300 – c. 1600 CE | Duke; Cox (`wh-621`) |
+| Italian city-states: communes form / Peace of Lodi / French invasion | from c. 1100 / 9 April 1454 / 1494 CE | Wickham; Zenobi; Shaw (`wh-622`; `wh-621`, `wh-625` are `undatable`) |
+| Florence: florin / guild priors / Ciompi / republic ended | 1252 / from 1282 / summer 1378 / 1530 (siege), April 1532 (duchy) CE | Einaudi; Machiavelli; Fochesato and Bettarini; Byatt (`wh-623`) |
+| House of Medici: bank / dominance and rule / Pazzi plot / dukes / Siena / grand duchy | 1397 – 1494 / 29 September 1434 – 1737 (broken 1494 – 1512, 1527 – 1530) / 26 April 1478 / from April 1532 / 17 April 1555 / from 1569 CE | Cassandro; Litchfield and Molho; Byatt; Giannini and Baratta; van Veen (`wh-624`) |
+| Renaissance humanism (usual dating) / Chrysoloras in Florence / school at Mantua | c. 1300 – c. 1600 / 1397 – 1400 / 1423 CE | Duke; Gazzini; Vittorino da Feltre entry (`wh-625`) |
+| Petrarch: lived / left the law / crowned / Ventoux letter | 20 July 1304 – 18 or 19 July 1374 / 1326 / 8 April 1341 / dated 26 April, read as 1336, written up in the 1350s CE | Università di Bologna; Robinson; Marcozzi; Mann; Silvano (`wh-626`) |
+| Leonardo: lived / Last Supper / Mona Lisa begun / to France | 15 April 1452 – 2 May 1519 / 1494 – 1498 / by October 1503 / 1516 CE | Carroll; Cenacolo Vinciano; Louvre (`wh-627`) |
+| Michelangelo: lived (1474 in his father's notebook) / David / ceiling / Last Judgement | 6 March 1475 – 18 February 1564 / 16 August 1501 – 8 September 1504 / 1508 – 1512 / 1536 – 1541 CE | Symonds; Holroyd; Accademia; National Gallery; Vatican (`wh-628`) |
+| Linear perspective: reported start / Alberti's treatise / Uccello's battle / Piero's treatise | perhaps c. 1413 / 1435 – 1436 / c. 1438 – 1440 / c. 1474 – 1475 CE | Hertzmann; Sinisgalli; National Gallery; Museo Galileo (`wh-629`) |
+| Printing press: workshop at Mainz / 42-line Bible / Subiaco book | by 1450 / c. 1454 – 1455 / 1465 CE | Library of Congress; Princeton; Mainz city site (`wh-630`) |
+| Gutenberg: born / at Strasbourg / 42-line Bible / pension / dead by | c. 1397 – 1406 / 1434 – 1444 / c. 1455 / January 1465 / 26 February 1468 CE | City of Mainz; Gutenberg Society; Smyth (`wh-631`; `wh-632` is `undatable`) |
+| Northern Renaissance: one span / Ghent altarpiece / Greek New Testament | late 1300s – c. 1580 / 6 May 1432 / 1516 CE | Hart and Verweij; KIK-IRPA; Rummel and MacPhail (`wh-632`) |
+| Erasmus: born / ordained / Greek New Testament / left Basel / died | 28 October 1466, 1467 or 1469 / 1492 / 1516 / 1529 / 11 or 12 July 1536 CE | Rummel and MacPhail; Bietenholz; Waterbolk (`wh-633`) |
+| Machiavelli: born / chancery / <i>The Prince</i> drafted / died / printed | 3 May 1469 / 19 June 1498 – 7 November 1512 / late 1513 / 21 June 1527 / 1532 CE | Nederman; Black; Inglese (`wh-634`) |
+| Reformation: usual start / Zwingli at Zurich / Peasants’ War / Augsburg peace / usual end | 1517 / 1519 / 1524 – 1525 / 25 September 1555 / 1648 CE | Schaff; Historisches Lexikon der Schweiz; Marshall; German History in Documents (`wh-635`) |
+| Luther: born / entered the Erfurt friary / theses sent / refused at Worms / Peasants’ War tract and marriage / died | 10 November 1483 (year uncertain to his mother) / 1505 / 31 October 1517 / 18 April 1521 (edict dated 8 May, signed 26 May) / 1525 (married 13 June) / 18 February 1546 CE | Stern and Leppin; Melanchthon; Dieter; Bowers (`wh-636`) |
+| Ninety-five Theses: letter to Albrecht dated / printed / door story reported | 31 October 1517 / by the end of 1517 at Nuremberg, Leipzig and Basel / Rörer’s note, 1540 at earliest, and Melanchthon’s preface, 1546 CE | Jacobs; Dingel and Jürgens; Luebke; Gotthard; Marshall (`wh-637`) |
+| Protestantism: protest at Speyer / written protest handed over / appeal / Marburg talks / Augsburg Confession | 19 – 25 April 1529 / 20 April / 25 April / October 1529 (ended by 4 October) / 1530 CE | Gotthard; Tait; German History in Documents (`wh-638`) |
+| Calvin: born / <i>Institutes</i> / reached Geneva / banished / returned / Servetus burned / died | 10 July 1509 / March 1536 / July 1536 / Easter 1538 / 13 September 1541 (“apparently”) / 27 October 1553 (sentenced 26 October) / 27 May 1564 CE | Higman; Walker; Meeter Center (`wh-639`) |
+| English Reformation: Appeals Act / Supremacy Act / monasteries closed / northern risings / Prayer Books / Western Rising / Mary’s restoration / settlement | 1533 / 1534 / from 1536 / 1536 – 1537 (at least 216 executed) / 1549 and 1552 / 1549 (some 4,000 dead, Stoyle) / 1553 – 1558 / 1559 CE | Gee and Hardy; Peyton; Dodds and Dodds; University of Southampton; Duffy; Scully (`wh-640`) |
+| Henry VIII: born / reigned / Defender of the Faith / supreme head / died | 28 June 1491 / April 1509 – 28 January 1547 / 11 October 1521 / 1534 / 28 January 1547 CE (Julian) | royal.uk; Westminster Abbey; British Library (`wh-641`) |
+| Counter-Reformation: Cisneros’s reforms / Roman Inquisition / Council of Trent / first Roman Index | from 1495 / July 1542 / 13 December 1545 – 4 December 1563 / 1559 CE | Cesareo; Tedeschi; Minnich; De Bujanda (`wh-642`, `undatable`) |
+| Jesuits: Montmartre vow / papal approval / suppressed / restored | 15 August 1534 / 27 September 1540 / 21 July 1773 / 7 August 1814 CE | New Catholic Encyclopedia; Boston College; Formula of the Institute (`wh-643`; `wh-642` is `undatable`) |
+| Wars of religion: Germany / France / Netherlands / Thirty Years’ War (conventions) | 1546 – 1555 / 1562 – 1598 / 1568 – 1648 / 1618 – 1648 CE | Ridenhour; Holt; Harreld; Asch (`wh-644`) |
+| St Bartholomew’s Day massacre: royal wedding / Coligny shot / massacre begins | 18 / 22 / 24 August 1572 CE | Diefendorf; Holt; Fernandez (`wh-645`) |
+| Thirty Years’ War: began / White Mountain / Edict of Restitution / Sweden lands / Magdeburg / Lützen / treaties signed | 23 May 1618 / 8 November 1620 / 6 March 1629 / July 1630 / May 1631 / 16 November 1632 / 24 October 1648 CE | Wilson; German History in Documents; Gale Encyclopedia (`wh-646`) |
+| Peace of Westphalia: talks set for / Spanish–Dutch peace sworn / benchmark date for religion / signed | 1 (O.S.) or 11 (N.S.) July 1643 / 15 May 1648 / 1 January 1624 / 14 (O.S.) or 24 (N.S.) October 1648 CE | German History in Documents; Rijksmuseum (`wh-647`) |
+| Witch trials: usual limits / first hunts in Valais / peak / Spee’s book / Anna Göldi beheaded | c. 1450 – 1750 / about 1430 / 1560 – 1630 / 1631 / 1782 CE | Winkler; Historisches Lexikon der Schweiz; Leeson and Russ; Dillinger; Swissinfo (`wh-648`) |
+| Scientific Revolution: usual start / Kepler’s first two laws / Starry Messenger / Great Instauration / Royal Society first met / usual end | 1543 / 1609 / March 1610 / October 1620 / 28 November 1660 / 1687 CE | Harvard Library; Stanford Encyclopedia; Royal Society (`wh-649`) |
+| Copernicus: born / at Frombork / Commentariolus known / Rheticus’s first account / main book printed / died | 19 February 1473 / from 1510 / by 1514 / 1540 / 1543 / 24 May 1543 CE | Stanford Encyclopedia; MacTutor; Oxford Museum of the History of Science (`wh-650`; 1835 rests on that article alone) |
+| Copernicus’s book: suspended / corrections issued | 5 March 1616 / 15 May 1620 CE | Vatican Observatory; Gingerich (`wh-650`) |
+| Galileo: lived / Padua chair / *Sidereus Nuncius* / admonished / condemned | 15 February 1564 – 8 January 1642 / 1592 – 1610 / March 1610 / 26 February 1616 / 22 June 1633 CE | Stanford Encyclopedia; Museo Galileo (`wh-651`) |
+| Kepler: lived / imperial mathematician / *Astronomia nova* / *Harmonice mundi* / Rudolphine Tables | 27 December 1571 – 15 November 1630 / October 1601 / 1609 / 1619 / 1627 CE | Stanford Encyclopedia; Kepler Commission (`wh-652`) |
+| Newton: born / Lucasian chair / *Principia* / president of the Royal Society / died (Old Style / New Style) | 25 December 1642 / 4 January 1643; October 1669 – 1701; July 1687; 1703 – 1727; 20 March / 31 March 1727 CE | Smith (Stanford Encyclopedia); the Newton Project; Westminster Abbey (`wh-653`; `wh-654`, `wh-656`, `wh-658` are `undatable`) |
+| Royal Society: first meeting / first charter / second charter / *Philosophical Transactions* | 28 November 1660 / 15 July 1662 / 23 April 1663 / March 1665 CE | Royal Society; MacTutor; Dixon and Eaton (`wh-655`) |
+| Age of Discovery: conventional span / Ceuta taken / Goa / Malacca | c. 1415 – 1600 / 21 August 1415 / 1510 / 1511 CE | Parker; Bethencourt and Curto; Ferreira (`wh-656`) |
+| Henry the Navigator: lived / Ceuta / Bojador passed / Tangier / Lagos captives | 4 March 1394 – 13 November 1460 / 21 August 1415 / 1434 / 1437 / 8 August 1444 CE | Zurara; Costa; Polónia (`wh-657`) |
+| Caravel: word first recorded / on the African voyages / larger ships advised for India | 1255 / by the late 1430s / after December 1488 CE | Domingues; Castro; Axelson (`wh-658`) |
+| Cape Route: Dias at Mossel Bay / Gama sails / at the Cape / off Calicut / Dutch station | 3 February 1488 / 8 July 1497 / 22 November 1497 (Castanheda and Barros: the 20th) / 20 May 1498 / 1652 CE | Journal; Axelson; Ames (`wh-659`) |
+| Vasco da Gama: born / sailed / off Calicut / second voyage / died | c. 1460 or c. 1469 / 8 July 1497 / 20 May 1498 / 1502 – 1503 / 24 December 1524 CE | Journal; Ames; Direção Cultural da Marinha (`wh-660`) |
+| Columbus: born / contract / sailed / first landfall / arrested / died | 1451 / 17 April 1492 / 3 August 1492 / 12 October 1492 / 1500 / 19 May (Mahn-Lot) or 20 May (Keegan) 1506 CE | Mahn-Lot (Dizionario biografico degli Italiani); Keegan; Szászdi (`wh-661`) |
+| Treaty of Tordesillas: signed / ratified by Castile (Arévalo) / ratified by Portugal (Setúbal) / confirmed by Julius II / Zaragoza | 7 June 1494 / 2 July 1494 / 5 September 1494 / 24 January 1506 / 22 April 1529 CE | Davenport (treaty texts); Spate; Princeton University Library (`wh-662`) |
+| Magellan expedition: left Seville / left Sanlúcar / entered the Pacific / Magellan killed / back at Sanlúcar | 10 August 1519 / 20 September 1519 / 28 November 1520 / 27 April 1521 / 6 September 1522 CE | Pigafetta; Fundación Elkano; Spate (`wh-663`; `wh-664` is `undatable`) |
+| Cortés: born / to the Indies / city taken (Julian) / marquis / died | c. 1485 / 1504 / 13 August 1521 / 6 July 1529 / 2 December 1547 CE | Brown; Kellogg; Cortés’s third letter; Cárdenas Benítez (`wh-665`) |
+| Fall of Tenochtitlan | Spaniards driven out on the night of 30 June 1520; siege 30 May – 13 August 1521 (Julian), 75 days by Cortés’s count | McCaa; Cortés, third letter; Restall; Luis (`wh-666`) |
+| Francisco Pizarro | born 1470s, year unrecorded (guesses from c. 1471 to c. 1478); to the Caribbean 1502; licence 26 July 1529; Lima 18 January 1535 (site and name chosen on 6 January); killed 26 June 1541 | Prescott; Cook; Xeres, ed. Markham; <i>Archaeology</i>, 1999 (`wh-667`) |
+| Atahualpa | seized 16 November 1532; executed 1533, on 26 July (Kolata) or 29 August (Prescott) | Spate; Kolata; Prescott (`wh-667`, `wh-668`) |
+| Spanish conquest of the Inca Empire | 1532 – 1572: Cajamarca 16 November 1532; Manco’s rising 1536; Vilcabamba taken 24 June 1572; Túpac Amaru beheaded 24 September 1572 | Bauer, Halac-Higashimori and Cantarutti; Kolata; Spate (`wh-668`) |
+| Manco Inca | killed at Vitcos in 1544 or early 1545 | Bauer, Halac-Higashimori and Cantarutti (`wh-668`) |
+| Columbian exchange | from 1492; horses on Hispaniola 28 November 1493; named in Crosby’s book of 1972 | Nunn and Qian; Delsol and others; Crosby (`wh-669`, `us-041`) |
+| <i>Cocoliztli</i> epidemics | 1545 – 1548 (to 1550 in some studies) and 1576 – 1578 (to 1580 in one) | Acuña-Soto and others; Callaway; Marr and Kiracofe (`wh-670`) |
+| Potosí: Spanish strike / mercury refining / *mita* / most people | 1545 (Cieza: first worked 1546); about 1571; 1573 – 1812, about 14,000 men a year from 1578 to the 1680s; over 100,000 by 1600 (an estimate for 1611: 160,000) | Bakewell; Brown; Gil Montero and Zagalsky 2016; Barragán 2016; Demos (`wh-671`; `wh-672` is `undatable`) |
+| Piece of eight: hand-struck cobs / machine-made / king’s head / US legal tender | 1536 – 1732; from 1732; from 1772; 9 February 1793 – 21 February 1857; about 27.5 grams throughout | Irigoin and Millmore 2021; García Guerra 2006; Acts of 1793 and 1857 (`wh-672`) |
+| Encomienda: first allotments on Hispaniola / royal decree / Laws of Burgos / New Laws / inheritance rule withdrawn / abolished in Paraguay | 1499 (Roldán’s revolt began in 1497); 20 December 1503; 27 December 1512; 1542; 20 October 1545; 1770s | Sherman; Woodward 2022; Burkholder; New Laws; Helps, day confirmed by Someda 1981; Saeger 1981 (`wh-673`; `us-108` agrees on 1499, 1512 and 1542) |
+| Spanish Empire: Americas from / Council of the Indies / viceroys / Manila / mainland lost / treaty with the United States / last African colonies | 1492; 1524; from 1535; 24 June 1571; by 1824; 10 December 1898; 1968 (Equatorial Guinea) and 1976 (Western Sahara) | *Encyclopedia of Western Colonialism*; Beninato; Kueh 2021; Treaty of Paris; Campos 2003; Molina and del Amo (`wh-674`; agrees with `hs-602`) |
+| Portuguese Empire: Ceuta / Brazil reached / viceroy in Asia / Goa / Malacca lost / Brazil independent / Goa lost / coup in Lisbon / Mozambique and Angola independent / Macau returned | 21 August 1415; 22 April 1500; 1505; 25 November 1510; 1641; 7 September 1822; 1961; 25 April 1974; 25 June and 11 November 1975; 20 December 1999 | Ferreira 2009; Disney 2009; Biedermann 2020; Whiteway; OpenStax; Office of the Historian; Edmonds and Yee 1999 (`wh-675`; Goa as in `in-396`, Macau as in `fl-167`) |
+| Dutch East India Company: chartered / Batavia founded / Banda conquered / directors out / charter revoked | 20 March 1602 / 1619 / 1621 / 1 March 1796 / 1 January 1800 CE | Dutch National Archives; Gaastra; Vink; Dhont (`wh-676`) |
+| East India Company: chartered (Old Style) / first voyage / Plassey / Bengal’s taxes / famine / Crown took over / dissolved | 31 December 1600 / 1601 / 23 June 1757 / 1765 / 1770 / 1858 / 1874 CE | Foster, Cambridge History of India; National Army Museum; Oxford case study (`wh-677`) |
+| Manila galleon: return route / Manila a Spanish city / enslaved Asians free / Cortes decree / last from Acapulco | 1565 / 1571 / after 1672 / 14 September 1813 / 1815 CE | Spate, The Spanish Lake; Kueh; Seijas; Blair and Robertson vol. 51; Naholowa’a (`wh-678`) |
+| Jamestown: chartered / landed (Old Style) / Starving Time / first assembly / first Africans / burned / capital moved | 10 April 1606 / 13 – 14 May 1607 / 1609 – 1610 / 30 July 1619 / August 1619 / 1676 / 1699 CE | Percy; Jamestown Rediscovery Foundation; National Park Service (`wh-679`) |
+| New England: named / Plymouth / Massachusetts Bay charter / Great Migration / Pequot War / King Philip’s War | 1616 / 1620 / 1629 / 1630 – 1640 / 1636 – 1638 / 1675 – 1678 CE | John Smith; Plimoth Patuxet Museums; Avalon Project; The American Yawp; Mashantucket Pequot Museum; Bilodeau (`wh-680`) |
+| New France: Cartier’s cross / Quebec begun / crown took over / Montreal fell / ceded | 24 July 1534 / 3 July 1608 / 1663 / 8 September 1760 / 10 February 1763 CE (Acadia 1713) | Trudel; Litalien; Vachon; Eccles; Treaty of Paris (`wh-681`) |
+| Russian conquest of Siberia: Kuchum beaten / Tobolsk / Pacific reached / Nerchinsk | October 1582 / 1587 / 1639 / 7 September 1689 CE (27 August Old Style; Yermak’s march 1581 or 1582, his death 1585 or 1584) | Perrie; Richards; <i>Encyclopedia of Russian History</i>; Chia Ning (`wh-682`) |
+| James Cook: lived / <i>Endeavour</i> sails / transit observed / Antarctic Circle crossed | 27 October 1728 – 14 February 1779 / 26 August 1768 / 3 June 1769 / 17 January 1773 CE | Captain Cook Society; Royal Museums Greenwich; Cook’s journals (`wh-683`; `wh-684` is `undatable`) |
+| Mercantilism: Navigation Act / Mun’s book printed / ‘système mercantile’ in print / Smith’s attack | 9 October 1651 / 1664 / 1763 / 1776 CE (`undatable`) | <i>Acts and Ordinances of the Interregnum</i>; Mun; Menudo; Smith (`wh-684`) |
+| Mercator projection: map published / Wright’s tables / UN General Assembly vote for equal-area maps | August 1569 / 1599 / 4 September 2026 CE (African Union backs the campaign August 2025, adopts Equal Earth February 2026) | Pöhling; Rickey and Tuchinsky; UN News; Archie (`wh-685`; `wh-686` is `undatable`) |
+| Bombards: Griette at Bourges / Orban’s gun / Mons Meg given to James II | 1412 / 1453 / 1457 CE | French; Kakaliagos and Ninis; Edinburgh Castle (`wh-686`, `undatable`) |
+| Ottoman Empire: reckoned from (tradition) / Constantinople / Mamluks beaten / Carlowitz / sultanate ended | 1299 / 29 May 1453 / 1517 / 1699 / 1 November 1922 CE | Howard; <i>Europe, 1450 to 1789</i>; İnalcık (`wh-687`) |
+| Mehmed II: lived / reigns / took the city / patriarch installed | 30 March 1432 – 3 May 1481 / 1444 – 1446 and February 1451 – 1481 / 29 May 1453 / January 1454 CE | Peksevgen; Uzunçarşılı; Fleet; Nicol (`wh-688`) |
+| Janissaries: founded / last revolt crushed / abolished | c. 1350 – 1400 / 15 June 1826 / 17 June 1826 CE (one study dates the shelling to 18 June) | Veinstein; Sunar; Gül (`wh-689`) |
+| Suleiman: born / accession / Rhodes / Mohács / Mustafa killed / died | 6 November 1494 (day not in the chronicles) / 30 September 1520 / December 1522 / 29 August 1526 / 6 October 1553 / 7 September 1566 CE | Peksevgen; Yelçe; Merriman; Atçıl; Pap and Kitanics (`wh-690`) |
+| Siege of Vienna (1529): besieged / also dated / second campaign turned back at Kőszeg | 27 September – 14 October / 27 September – 15 October 1529 / 1532 CE | Ágoston; Opll and Scheutz; Schimmer; Tracy (`wh-691`) |
+| Battle of Lepanto: Famagusta fell / League formed (signed 20 May) / fought / Venice’s peace; rowers freed | 1 August 1571 / 25 May 1571 / 7 October 1571 / 18 March 1573 CE; 12,000 to 15,000 | Ágoston; Korpás; Tucker; Bostan (`wh-692`; `wh-693` is `undatable`) |
+| Millet system: Gennadius made patriarch / first chief rabbi / Armenian constitution / Jewish regulations | 6 January 1454 / 1835 / 1863 / 1865 CE; the system itself is `undatable` | Philippides; Arslantaş; Derderian (`wh-693`) |
+| Battle of Vienna (1683): siege / relief battle / Kara Mustafa executed / Holy League / Karlowitz | 14 July – 12 September / 12 September / 25 December 1683 / 5 March 1684 / 1699 CE | Scheutz; Ágoston; Gruber; Bejrowski (`wh-694`) |
+| Safavid Empire: shah at Tabriz / Chaldiran / Isfahan taken / line ended | 1501 / 23 August 1514 / October 1722 / 1736 CE | Roemer; Azad; Matthee; OpenStax (`wh-695`) |
+| Abbas the Great: lived / reigned (1587 in other sources) / Tabriz retaken / Armenians moved / Hormuz taken / Isfahan the capital | 27 January 1571 – 19 January 1629 / 1588 – 1629 / October 1603 / 1604 – 1605 / 1622 / 1598 CE | Matthee; Aydoğmuşoğlu; Trentacoste; Saint Louis Art Museum; OpenStax (`wh-696`; `wh-697` and `wh-698` are `undatable`) |
+| Isfahan: capital (1590 in one history) / Allah Verdi Khan bridge / Shah Mosque / taken by the Afghans | 1598 / about 1600 / 1611 – 1630s / October 1722 CE | OpenStax; MIT course pages; Gürkan Anar; Matthee (`wh-697`, `undatable`) |
+| Twelver Shia Islam: eleventh Imam dies / longer absence begins / state religion of Iran | 874 / 941 / 1501 CE | Hayes; Ghobadzadeh; OpenStax (`wh-698`, `undatable`) |
+| Mughal Empire: founded / Akbar reigned / Chittor taken / poll tax revived / largest extent / Delhi sacked / last emperor exiled | 1526 / 1556 – 1605 / 1568 / 1679 / about 1700 / 1739 / 1858 CE | Richards; Library of Congress study; OSU Origins; Asia Society (`wh-699`) |
+| Babur: born / ruler of Ferghana / Kabul taken / Panipat (20 April in Beveridge) / Khanwa / died | 14 February 1483 / June 1494 / 1504 / 21 April 1526 / 16 March 1527 / 26 December 1530 CE | Beveridge; Dale; Cambridge History of India (`wh-700`) |
 | Akbar: born (official) / enthroned / jizya ended / died | 15 October 1542 / 14 February 1556 / 1564 (Abu'l-Fazl) or 1579 (Badauni) / 25 – 27 October 1605 CE (accounts differ) | Smith; Haig; Lane-Poole (`wh-701`) |
 | Shah Jahan: born / enthroned / confined / died | 6 January 1592 / 6 February 1628 / 8 June 1658 (18 June in Lane-Poole) / 22 January 1666 (1 February in Sarkar's other chapter) CE | Beveridge's note to the *Akbarnama*; Lahori; Sarkar (`wh-702`) |
 | Taj Mahal: built | 1632 – 1653 CE (a university teaching text; completion dated 1643, 1648 and 1653 by other sources) | Sarkar; Uttar Pradesh tourism department (`wh-703`) |
@@ -1505,103 +1523,101 @@ wh-597: 1258; 800,000
 wh-598: 1313; 1341; 1380; 1502
 wh-599: 1336; 1370; 1387; 70,000; 1398; 1402; 1405
 wh-600: 1206; 1441; 1783; 1822
-wh-601: 250; 378; 869; 40,000; 80,000
-wh-602: 750; 850; 998
-wh-603: 600; 900; 1025; 1050
+wh-601: 250; 900; 378; 869; 40,000; 80,000
+wh-602: 750; 850; 909
+wh-603: 800; 1000; 890; 1025; 1050
 wh-604: 400; 600; 650; 900; 1150
-wh-605: 1428; 1497; 1521
-wh-606: 1325; 1375; 50,000; 1450
+wh-605: 1428; 1486; 1502; 13 August 1521
+wh-606: 1325; 1521; 200,000
 wh-607: 1375; 365; 260
-wh-609: 1987; 2017; 1.5
-wh-610: 600; 1000; 40,000
-wh-611: 180; 720; 1010; 3,850
+wh-609: 900; 1200; 1987; 2017; 120
+wh-610: 600; 1000; 670; 1050; 40,000; 15
+wh-611: 180; 500; 1000; 1010; 3,850
 wh-612: 1438; 1532; 1572
+wh-613: 1533; 1536
 wh-614: 1420; 1532; 1911
-wh-615: 5,000; 600; 1000; 1,400
-wh-616: 1400; 1500; 30,000; 6,000
-wh-617: 1000; 1050; 1350; 1450
+wh-615: 850; 1000; 1,700
+wh-616: 1438; 1533; 30,000; 40,000
+wh-617: 1000; 1600; 1050; 1350; 1450
 wh-618: 1050; 1200; 1350; 1400; 10,000; 20,000
-wh-619: 500; 1280; 1300
-wh-620: 850; 1050; 1150; 150
+wh-619: 300; 850; 1150; 1180; 1280; 1300
+wh-620: 850; 1050; 1150; 650; 800
 wh-621: 1300; 1455; 1600
-wh-622: 1100; 1454; 1494
+wh-622: 1100; 1200; 1454; 1494
 wh-623: 1252; 1282; 1378; 1532
 wh-624: 1397; 1434; 1478; 1737
-wh-625: 1300; 1397; 1400; 1425; 1600
+wh-625: 1300; 1397; 1400; 1423; 1600
 wh-626: 1304; 1326; 1341; 1374
-wh-627: 1452; 1478; 1503; 1516; 1519
+wh-627: 1452; 1494; 1498; 1503; 1516; 1519
 wh-628: 1475; 1501; 1504; 1508; 1512; 1536; 1541; 1564
-wh-629: 1413; 1435; 1436; 1438; 1440
+wh-629: 1413; 1435; 1436; 1474; 1475
 wh-630: 1450; 1454; 1455; 1465
-wh-631: 1397; 1406; 1434; 1444; 1455; 1468
-wh-632: 1300; 1432; 1516
-wh-633: 1466; 1467; 1469; 1492; 1516; 1536
-wh-634: 1469; 1498; 1512; 1513; 1527
-wh-635: 1517; 1519; 1555; 1648
-wh-636: 1483; 1505; 1512; 1521; 1546
-wh-637: 1517; 1546
-wh-638: 1529; 1530
-wh-639: 1509; 1536; 1541; 1564
-wh-640: 1533; 1534; 1549; 1559
+wh-631: 1397; 1406; 1434; 1444; 1455; 1465; 1468
+wh-632: 1300; 1432; 1516; 1580
+wh-633: 1466; 1467; 1469; 1492; 1516; 1529; 1536
+wh-634: 1469; 1498; 1512; 1513; 1527; 1532
+wh-635: 1517; 1524; 1525; 1555; 1648
+wh-637: 1517; 1540; 1546
+wh-640: 1533; 1534; 1549; 1553; 1558; 1559
 wh-641: 1491; 1509; 1521; 1534; 1547
-wh-642: 1495; 1542; 1545; 1563
+wh-642: 1495; 1542; 1545; 1563; 1559
 wh-643: 1534; 1540; 1773; 1814
-wh-644: 1546; 1555; 1562; 1598; 1568; 1648
-wh-645: 1572; 2,000; 100,000
-wh-646: 1618; 1648
-wh-647: 1648
-wh-648: 1450; 1560; 1630; 1750; 60,000
-wh-649: 1543; 1609; 1660; 1687
+wh-644: 1546; 1555; 1562; 1598; 1568; 1648; 1618
+wh-645: 1572; 5,000; 10,000
+wh-646: 1618; 1630; 1648
+wh-647: 1643; 1648
+wh-648: 1450; 1560; 1630; 1750; 40,000; 60,000
+wh-649: 1543; 1609; 1610; 1660; 1687
 wh-650: 1473; 1510; 1514; 1543
 wh-651: 1564; 1592; 1610; 1633; 1642
 wh-652: 1571; 1601; 1609; 1619; 1630
 wh-653: 1643; 1642; 1669; 1701; 1687; 1703; 1727
-wh-654: 1620
+wh-654: 1620; 1637; 1910
 wh-655: 1660; 1662; 1663; 1665
 wh-656: 1415; 1492; 1497; 1499; 1519; 1522
-wh-657: 1394; 1415; 1434; 1460
-wh-658: 1500
-wh-659: 1497; 1498
-wh-660: 1460; 1497; 1498; 1502; 1524
+wh-657: 1394; 1415; 1434; 1444; 1460
+wh-658: 1255; 1500
+wh-659: 1488; 1497; 1498
+wh-660: 1460; 1469; 1497; 1498; 1502; 1503; 1524
 wh-661: 1451; 1492; 1506
 wh-662: 1494; 1506; 370
 wh-663: 1519; 1521; 1522
-wh-664: 1500; 1513; 1570
+wh-664: 1500; 1513; 1542; 1570
 wh-665: 1485; 1504; 1521; 1529; 1547
-wh-666: 1521; 50,000
-wh-667: 1475; 1532; 1533; 1541
+wh-666: 30 June 1520; 1521
+wh-667: 1532; 18 January 1535; 1541
 wh-668: 1532; 1536; 1572
-wh-669: 1492; 1509; 1534; 1500; 1972
+wh-669: 1492
 wh-670: 1545; 1548; 1576; 1578
-wh-671: 1545; 1571; 100,000; 1600; 4,000
-wh-672: 27.5
-wh-673: 1497; 1499; 1503; 1512; 1542
+wh-671: 1545; 1571; 1573; 1812; 100,000; 1600
+wh-672: 27.5; 1793; 1857
+wh-673: 1499; 1503; 1512; 1542
 wh-674: 1492; 1524; 1824; 1898
 wh-675: 1415; 1500; 1510; 1999
-wh-676: 1602; 1603; 1621; 1800
-wh-677: 1600; 1601; 1757; 1874
+wh-676: 1602; 1619; 1621; 1800
+wh-677: 1600; 1757; 1858; 1874
 wh-678: 1565; 1813; 1815
 wh-679: 1607; 1609; 1610; 1619
-wh-680: 1616; 1620; 1629; 1630
+wh-680: 1616; 1620; 1630; 1640; 1675; 1678
 wh-681: 1534; 1608; 1663; 1763
 wh-682: 1582; 1587; 1639; 1689
-wh-683: 1728; 1768; 1771; 1772; 1775; 1776; 1779
-wh-684: 1500; 1651; 1664; 1776
-wh-685: 1569; 1599; 2.1; 1.3
-wh-686: 1400; 1453; 600
+wh-683: 1728; 1768; 1771; 1773; 1779
+wh-684: 1651; 1664; 1776
+wh-685: 1569; 1599; 2026
+wh-686: 1412; 1453; 600; 1457
 wh-687: 1299; 1453; 1517; 1922
-wh-688: 1432; 1444; 1446; 1451; 1453; 1481
-wh-689: 1350; 1400; 1826; 13,000
+wh-688: 1432; 1444; 1451; 1453; 1454; 1481
+wh-689: 1350; 1400; 37,600; 1826
 wh-690: 1494; 1520; 1522; 1526; 1566
-wh-691: 1529; 80,000; 150,000; 17,000; 25,000
-wh-692: 1571; 62,100; 57,700
-wh-693: 1454; 1662; 1839; 1865
-wh-694: 1683; 200,000; 70,000; 85,000
+wh-691: 1529
+wh-692: 1571; 12,000; 15,000
+wh-693: 1835; 1863; 1865
+wh-694: 1683
 wh-695: 1501; 1514; 1722; 1736
-wh-696: 1571; 1588; 1587; 1604; 1622; 1629
-wh-697: 1598; 1600; 1722; 510; 158
+wh-696: 1571; 1588; 1587; 1603; 1622; 1629
+wh-697: 1598; 1600; 1611; 1722
 wh-698: 874; 941; 1501
-wh-699: 1526; 1556; 1858
+wh-699: 1526; 1700; 1739; 1858
 wh-700: 1483; 1494; 1504; 1526; 1530
 wh-701: 1542; 1556; 1564; 1582; 1605
 wh-702: 1592; 1628; 1639; 1658; 1666
