@@ -900,12 +900,12 @@
     "rm-613": ["Socrates", "Cell_(biology)"], "rm-633": ["Germany"], "rm-635": ["Prefecture"], "rm-636": ["Concord"], "rm-640": ["Hispania"],
     "rm-654": ["Hikeshi"], "rm-661": ["Roman_Britain"], "rm-673": ["Germany"], "rm-675": ["Germany"],
     "rm-680": ["Fugitive_slaves_in_the_United_States"], "rm-682": ["RMS_Lusitania"], "rm-686": ["State_of_Palestine"], "rm-689": ["Germany"],
-    "rm-694": ["Germany"], "rm-708": ["Oiran"], "rm-713": ["Germany"], "rm-719": ["RMS_Lusitania"], "rm-721": ["Referendum"],
-    "rm-723": ["Somatosensory_system"], "rm-731": ["Ra"], "rm-734": ["Order_of_Assassins"], "rm-735": ["Order_of_Assassins", "Yangban"],
+    "rm-694": ["Germany"], "rm-708": ["Oiran"], "rm-713": ["Germany"], "rm-719": ["RMS_Lusitania"], "rm-721": ["Referendum", "Servius_Tullius"],
+    "rm-723": ["Somatosensory_system", "Servius_Tullius"], "rm-731": ["Ra"], "rm-734": ["Order_of_Assassins", "Mass_deportation"], "rm-735": ["Order_of_Assassins", "Yangban"],
     "rm-736": ["Somatosensory_system"], "rm-746": ["Ra"], "rm-747": ["Romani_people"], "rm-748": ["Romani_people", "Germany"],
-    "rm-752": ["Somatosensory_system", "Germany"], "rm-753": ["Germany"], "rm-755": ["Lime_(material)", "Germany"], "rm-756": ["Germany"],
-    "rm-760": ["Romani_people"], "rm-761": ["RMS_Lusitania"], "rm-762": ["Dominion", "Juba", "Augusta"], "rm-764": ["Juba"],
-    "rm-768": ["State_of_Palestine"], "rm-773": ["Iran"], "rm-780": ["RMS_Lusitania", "State_of_Palestine"], "rm-785": ["Han_system"],
+    "rm-752": ["Somatosensory_system", "Germany"], "rm-753": ["Germany"], "rm-755": ["Lime_(material)", "Germany", "Lucius_Appuleius_Saturninus"], "rm-756": ["Germany", "Augusta"],
+    "rm-760": ["Romani_people"], "rm-761": ["RMS_Lusitania"], "rm-762": ["Dominion", "Juba", "Augusta"], "rm-764": ["Juba", "Chōnin"],
+    "rm-768": ["State_of_Palestine"], "rm-773": ["Iran", "Great_power"], "rm-780": ["RMS_Lusitania", "State_of_Palestine"], "rm-785": ["Han_system"],
     "rm-788": ["Sui_dynasty"], "rm-791": ["Manus_(anatomy)"], "rm-795": ["Ra"], "rm-806": ["Cell_(biology)"], "rm-810": ["Chōnin"],
     "rm-816": ["Cell_(biology)"], "rm-838": ["Germany"], "rm-849": ["Referendum"], "rm-859": ["Fugitive_slaves_in_the_United_States"],
     "rm-862": ["Vatican_City"], "rm-864": ["RMS_Lusitania"], "rm-878": ["White_movement", "Green_armies"],
@@ -914,6 +914,11 @@
     "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain"], "rm-939": ["Libertus"], "rm-947": ["Taste"], "rm-958": ["Vatican_City"],
     "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
     "rm-979": ["Romani_people"], "rm-987": ["Romani_people"], "rm-997": ["Hikeshi"], "rm-1000": ["Hispania"],
+    // rm-701 to 800 (docs/full-audits/rm-701-800.md)
+    "rm-703": ["Taste"], "rm-706": ["Quintus_Fabius_Maximus"], "rm-716": ["Somatosensory_system"], "rm-717": ["Valerian_(emperor)"], "rm-718": ["Montu", "Battle_of_Heraclea"],
+    "rm-728": ["Friendly_fire"], "rm-738": ["Truth"], "rm-744": ["Archelaus_(general)"], "rm-750": ["Priscus"], "rm-763": ["Circus_Maximus"],
+    "rm-774": ["Chōnin", "Hikeshi"], "rm-781": ["Terra_(mythology)"], "rm-786": ["Mass_deportation"], "rm-787": ["Manus_(anatomy)"], "rm-790": ["Manus_(anatomy)"],
+    "rm-793": ["Rugila"], "rm-799": ["Ring_shout"],
   };
   /* …and World History's (2026-12-22, docs/full-audits/wh-101-200.md "Glossary links"): an ordinary word read as another collection's term
      (bast fibres → the goddess Bastet, rebus → Libu, midway → the battle, grain steamers → Steamship, commoners → Korea's Sangmin) */
