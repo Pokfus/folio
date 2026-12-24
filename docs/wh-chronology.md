@@ -630,15 +630,16 @@ Filled batch by batch, from the source each row names.
 | Jesuits: Montmartre vow / papal approval / suppressed / restored | 15 August 1534 / 27 September 1540 / 21 July 1773 / 7 August 1814 CE | New Catholic Encyclopedia; Boston College; Formula of the Institute (`wh-643`; `wh-642` is `undatable`) |
 | Wars of religion: Germany / France / Netherlands (conventions) | 1546 – 1555 / 1562 – 1598 / 1568 – 1648 CE | Ridenhour; Holt; Harreld (`wh-644`) |
 | St Bartholomew’s Day massacre: royal wedding / Coligny shot / massacre begins | 18 / 22 / 24 August 1572 CE | Diefendorf; Holt; Fernandez (`wh-645`) |
-| Thirty Years' War: began / White Mountain / treaties signed | 23 May 1618 / 8 November 1620 / 24 October 1648 CE | GHDI; Wilson (`wh-646`) |
-| Peace of Westphalia: signed | 24 October 1648 CE | GHDI; Gardiner (`wh-647`) |
-| Witch trials: whole period (one historian's) / Great Hunt | c. 1450 – 1750 / 1560 – 1630 CE | Leeson and Russ (`wh-648`) |
-| Scientific Revolution: conventional frame | 1543 – 1687 CE | Harvard Library (`wh-649`) |
-| Copernicus: born / died / book printed / on the Index | 19 February 1473 / 24 May 1543 / 1543 / 1616 – 1835 CE | Stanford Encyclopedia (`wh-650`; 1835 rests on that article alone) |
-| Galileo: lived / *Sidereus Nuncius* / admonished / condemned | 15 February 1564 – 8 January 1642 / March 1610 / 26 February 1616 / 22 June 1633 CE | Stanford Encyclopedia; Museo Galileo (`wh-651`) |
-| Kepler: lived (Julian birth) / *Astronomia nova* / *Harmonice mundi* / Rudolphine Tables | 27 December 1571 – 15 November 1630 / 1609 / 1619 / 1627 CE | MacTutor; Kepler Commission (`wh-652`) |
-| Newton: born / Lucasian chair / *Principia* / died (Old Style / New Style) | 25 December 1642 / 4 January 1643; October 1669; 1687; 20 March / 31 March 1727 CE | Smith (Stanford Encyclopedia); the Newton Project; Stukeley's memoir; Westfall (`wh-653`; `wh-654`, `wh-656`, `wh-658` are `undatable`) |
-| Royal Society: first meeting / first charter / second charter | 28 November 1660 / 15 July 1662 / 1663 CE | Royal Society; St Andrews Transactions project (`wh-655`) |
+| Thirty Years’ War: began / White Mountain / Edict of Restitution / Sweden lands / Magdeburg / Lützen / treaties signed | 23 May 1618 / 8 November 1620 / 6 March 1629 / July 1630 / May 1631 / 16 November 1632 / 24 October 1648 CE | Wilson; German History in Documents; Gale Encyclopedia (`wh-646`) |
+| Peace of Westphalia: talks set for / Spanish–Dutch peace sworn / benchmark date for religion / signed | 1 (O.S.) or 11 (N.S.) July 1643 / 15 May 1648 / 1 January 1624 / 14 (O.S.) or 24 (N.S.) October 1648 CE | German History in Documents; Rijksmuseum (`wh-647`) |
+| Witch trials: usual limits / first hunts in Valais / peak / Spee’s book / Anna Göldi beheaded | c. 1450 – 1750 / about 1430 / 1560 – 1630 / 1631 / 1782 CE | Winkler; Historisches Lexikon der Schweiz; Leeson and Russ; Dillinger; Swissinfo (`wh-648`) |
+| Scientific Revolution: usual start / Kepler’s first two laws / Starry Messenger / Great Instauration / Royal Society first met / usual end | 1543 / 1609 / March 1610 / October 1620 / 28 November 1660 / 1687 CE | Harvard Library; Stanford Encyclopedia; Royal Society (`wh-649`) |
+| Copernicus: born / at Frombork / Commentariolus known / Rheticus’s first account / main book printed / died | 19 February 1473 / from 1510 / by 1514 / 1540 / 1543 / 24 May 1543 CE | Stanford Encyclopedia; MacTutor; Oxford Museum of the History of Science (`wh-650`; 1835 rests on that article alone) |
+| Copernicus’s book: suspended / corrections issued | 5 March 1616 / 15 May 1620 CE | Vatican Observatory; Gingerich (`wh-650`) |
+| Galileo: lived / Padua chair / *Sidereus Nuncius* / admonished / condemned | 15 February 1564 – 8 January 1642 / 1592 – 1610 / March 1610 / 26 February 1616 / 22 June 1633 CE | Stanford Encyclopedia; Museo Galileo (`wh-651`) |
+| Kepler: lived / imperial mathematician / *Astronomia nova* / *Harmonice mundi* / Rudolphine Tables | 27 December 1571 – 15 November 1630 / October 1601 / 1609 / 1619 / 1627 CE | Stanford Encyclopedia; Kepler Commission (`wh-652`) |
+| Newton: born / Lucasian chair / *Principia* / president of the Royal Society / died (Old Style / New Style) | 25 December 1642 / 4 January 1643; October 1669 – 1701; July 1687; 1703 – 1727; 20 March / 31 March 1727 CE | Smith (Stanford Encyclopedia); the Newton Project; Westminster Abbey (`wh-653`; `wh-654`, `wh-656`, `wh-658` are `undatable`) |
+| Royal Society: first meeting / first charter / second charter / *Philosophical Transactions* | 28 November 1660 / 15 July 1662 / 23 April 1663 / March 1665 CE | Royal Society; MacTutor; Dixon and Eaton (`wh-655`) |
 | Henry the Navigator: lived / Ceuta / Bojador passed / Lagos captives | 1394 – 1460 / 1415 / 1434 / 1444 CE | Zurara; Polónia; Donovan (`wh-657`) |
 | Cape Route: Dias at Mossel Bay / Gama at the Cape / off Calicut | 3 February 1488 / 22 November 1497 (Castanheda and Barros: the 20th) / 20 May 1498 CE | Journal of the first voyage; Arbel (`wh-659`) |
 | Vasco da Gama: born / sailed / off Calicut / died | c. 1460 or c. 1469 / 8 July 1497 / 20 May 1498 / 24 December 1524 CE | Ravenstein (`wh-660`) |
@@ -1555,15 +1556,15 @@ wh-642: 1495; 1542; 1545; 1563; 1559
 wh-643: 1534; 1540; 1773; 1814
 wh-644: 1546; 1555; 1562; 1598; 1568; 1648
 wh-645: 1572; 5,000; 10,000
-wh-646: 1618; 1648
-wh-647: 1648
-wh-648: 1450; 1560; 1630; 1750; 60,000
-wh-649: 1543; 1609; 1660; 1687
-wh-650: 1473; 1510; 1514; 1543
+wh-646: 1618; 1620; 1629; 1630; 1631; 1632; 1634; 1648
+wh-647: 1624; 1643; 1648
+wh-648: 1430; 1450; 1560; 1630; 1631; 1750; 1782; 40,000; 60,000
+wh-649: 1543; 1609; 1610; 1620; 1660; 1687
+wh-650: 1473; 1510; 1514; 1540; 1543; 1616; 1620
 wh-651: 1564; 1592; 1610; 1633; 1642
 wh-652: 1571; 1601; 1609; 1619; 1630
 wh-653: 1643; 1642; 1669; 1701; 1687; 1703; 1727
-wh-654: 1620
+wh-654: 1620; 1637; 1910
 wh-655: 1660; 1662; 1663; 1665
 wh-656: 1415; 1492; 1497; 1499; 1519; 1522
 wh-657: 1394; 1415; 1434; 1460
