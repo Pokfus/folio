@@ -16712,7 +16712,9 @@ window.GLOSSARY = {
 "Ancient_Egyptian_artist": "",
 "Ka_statue": "",
 "Ancient_Egyptian_architecture": "",
-"Ancient_Egyptian_column": ""
+"Ancient_Egyptian_column": "",
+"Rock-cut_temple": "",
+"Ancient_Egyptian_palace": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24886,7 +24888,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Egyptian_blue": "from c. 3100 BCE",
 "Seated_statues_of_Rahotep_and_Nofret": "c. 2613 – 2589 BCE",
 "Kaaper": "c. 2558 – 2487 BCE",
-"Tomb_of_Two_Brothers": "c. 1900–1800 BCE"
+"Tomb_of_Two_Brothers": "c. 1900–1800 BCE",
+"Obelisk": "c. 2345 BCE onwards"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33098,7 +33101,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cavetto": ["cavetto cornice","cavetto cornices","cavetto moulding","cavetto molding"],
 "Pylon_(architecture)": ["pylon","pylons","temple pylon","temple pylons","Egyptian pylon"],
 "Hathor_column": ["Hathoric column","Hathor capital","Hathor-headed column","sistrum column","Hathor columns"],
-"Primeval_mound": ["Primeval Hill","primordial mound","mound of creation"],
+"Primeval_mound": ["primeval hill","primordial mound","mound of creation"],
 "Temple_of_Derr": ["Derr temple","temple of Derr","Derr"],
 "Palace_of_Apries": ["palace of Apries","Apries palace"],
 "Kumma": ["Kummeh","Semna East","Warding off the Bows"],
@@ -36466,7 +36469,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ka_statue": ["ka statue","ka statues","ka-statue"],
 "Ancient_Egyptian_architecture": ["ancient Egyptian architecture","Egyptian architecture","architecture of ancient Egypt"],
 "Sandstone": ["sandstones"],
-"Ancient_Egyptian_column": ["ancient Egyptian column","ancient Egyptian columns","Egyptian column","Egyptian columns","papyrus column","palm column","Hathor column","composite capital"]
+"Ancient_Egyptian_column": ["ancient Egyptian column","ancient Egyptian columns","Egyptian column","Egyptian columns","papyrus column","palm column","Hathor column","composite capital"],
+"Obelisk": ["obelisks","tekhen"],
+"Dromos": ["dromoi","temple dromos"],
+"Rock-cut_temple": ["rock temple","speos","hemispeos","rock-cut temples"],
+"Ancient_Egyptian_palace": ["Egyptian palace","royal palace of Egypt","per-aa"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -38019,7 +38026,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Pelargikon": ["place","site","warfare","archaeology","greece","classical"],
 "Pompeion": ["place","site","archaeology","religion","greece","classical"],
 "Salamis": ["place","geography","warfare","greece","classical"],
-"Dromos": ["building","archaeology","history","greece","bronze age"],
+"Dromos": ["building","architecture","archaeology","egypt","greece"],
 "Corbel": ["building","object","archaeology","history"],
 "Vestibule": ["building","object","archaeology","history"],
 "Stele": ["object","art","archaeology","history"],
@@ -38825,7 +38832,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ptah": ["deity","religion","egypt","mythology","history"],
 "Horus": ["deity","religion","egypt","mythology","kingship"],
 "Demotic": ["concept","writing","language","egypt","history"],
-"Obelisk": ["object","architecture","egypt","art","archaeology"],
+"Obelisk": ["object","architecture","religion","egypt"],
 "Florence": ["place","city","italy","geography","history"],
 "Venice": ["place","city","italy","geography","history"],
 "Siena": ["place","city","italy","geography","history"],
@@ -53540,7 +53547,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_artist": ["people","art","work","egypt"],
 "Ka_statue": ["object","art","religion","egypt"],
 "Ancient_Egyptian_architecture": ["egypt","architecture","practice"],
-"Ancient_Egyptian_column": ["egypt","architecture","object","temple"]
+"Ancient_Egyptian_column": ["egypt","architecture","object","temple"],
+"Rock-cut_temple": ["building","architecture","religion","egypt"],
+"Ancient_Egyptian_palace": ["building","architecture","government","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

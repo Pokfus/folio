@@ -1734,8 +1734,8 @@ safe.
     eg-956  primeval mound
     eg-957  obelisk
     eg-958  dromos
-    eg-959  Temple of Derr
-    eg-960  Palace of Apries
+    eg-959  rock-cut temple
+    eg-960  ancient Egyptian palace
     eg-961  Kumma
     eg-962  foundation deposit
     eg-963  Seshat

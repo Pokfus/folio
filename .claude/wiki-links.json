@@ -86868,32 +86868,27 @@
   },
   "eg-958": {
    "answer": "dromos",
-   "title": "Chumbi Valley",
-   "url": "https://en.wikipedia.org/wiki/Chumbi_Valley",
-   "via": "variant",
-   "status": "redirect-broader",
-   "from": "Dromo"
-  },
-  "eg-959": {
-   "answer": "Temple of Derr",
-   "title": "Temple of Derr",
-   "url": "https://en.wikipedia.org/wiki/Temple_of_Derr",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-960": {
-   "answer": "Palace of Apries",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Memphis, Egypt",
-    "List of palaces in Egypt",
-    "Amasis II",
-    "List of palaces",
-    "Conspiracies in ancient Egypt"
-   ]
+   "manual": true
+  },
+  "eg-959": {
+   "answer": "rock-cut temple",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "eg-960": {
+   "answer": "ancient Egyptian palace",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-961": {
    "answer": "Kumma",
