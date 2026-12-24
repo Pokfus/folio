@@ -1280,65 +1280,97 @@ Wang Yangming (`cnh-528`); the Treaty of Nanking 29 August 1842 (`cnh-562`); the
 
 | event | the collection says | source |
 |---|---|---|
-| the Song economic revolution dated / also dated (the Northern Song) | c. 750 – 1100 CE / 960 – 1127 CE | von Glahn; the cited studies (`cnh-801`; 960 with `cnh-421`) |
-| the *Qimin yaoshu* completed | c. 533 – 544 CE | the cited studies (`cnh-802`) |
+| Song economic revolution | Dated: c. 750 – 1100 CE / Also dated: 960 – 1127 CE | the card’s sources (`cnh-801`) |
+| Qimin yaoshu | Completed: c. 533 – 544 CE | the card’s sources (`cnh-802`) |
 | the Hemudu culture dated / also dated | c. 7000 – 5300 BP / c. 7000 – 5000 BP | Eda; Xie (`cnh-803`) |
-| the Zhengguo Canal dated / restored / rebuilt | 246 BCE / 95 BCE / 1932 | the ICID (`cnh-804`) |
-| the fish-scale registers: the survey / the later survey | 1379 / 1581 | Yee; Ray Huang (`cnh-807`) |
-| the ban liang first cast / the standard coin / the four-zhu coin / last issued | c. 340 BCE / 221 BCE / 175 BCE / 118 BCE | Thierry; Pollard and Liu (`cnh-809`; 221 with `cnh-191`) |
-| the Great Ming Treasure Note: the office / first issued / the silver tax | 1374 / 1375 / 1436 | Theobald; Horesh (`cnh-810`; 1436 with `cnh-523`) |
-| sycee: southern tax grain in silver / silver taxes empire-wide / abolished with the tael | 1436 / 1581 / 1933 | the *Mingshi*; Sun et al.; the cited studies (`cnh-811`; with `cnh-522`, `cnh-523`) |
-| Hankou: the river shifted / the office moved / opened to trade / walled | 1465 – 1470 / 1613 / 9 March 1861 / 1864 | Ren et al.; Li and Zhang; Mayers (`cnh-812`) |
-| the caoyun: the canal rebuilt / sea transport / the late shipments | 1411 / 1826 / 1902 – 1905 | the cited studies; Morse (`cnh-813`) |
-| the Sogdian Ancient Letters written / found | c. 313 CE / 1907 | Sims-Williams; Livshits (`cnh-814`) |
-| Shu brocade's classic centre / the loom models buried | c. 200 BCE – 900 CE / c. 157 – 88 BCE | Zhao et al. (`cnh-815`) |
-| the Tea Horse Road's Qing road / the bridge opened | 1700 – 1950 / 1702 | Liu (`cnh-816`) |
-| the Belitung ship sailed / the dated bowl / found | c. 825 – 850 CE / 826 CE / 1998 | Kan; Flecker (`cnh-817`) |
-| the Maritime Trade Supervisorate attested / reorganised / new offices / an office added | c. 700 – 800 CE / 971 CE / 999 CE / 1087 | Hirth and Rockhill; Quanzhou (`cnh-818`) |
-| the junk described / the oldest hull / the word attested | 1124 / c. 1277 / c. 1300 | Xu Jing; the Quanzhou ship study; Yule and Burnell (`cnh-819`) |
-| "comprador" attested / the Hong monopoly ended | 1533 / 29 August 1842 | Yule and Burnell; Mayers (`cnh-820`; with `cnh-562`) |
-| the qianzhuang guild formed | 1776 | Kruglova (`cnh-821`) |
-| the salt merchants: silver paid / the syndicates set | 1492 / 1617 | An; Theobald (`cnh-822`; 1492 with `cnh-718`) |
-| Yunnan copper: mining promoted / state control / supplied the mints / peak output | 1682 / 1705 / 1738 / 1764 | Giersch; Dunstan; von Glahn (`cnh-823`) |
-| the Great Divergence dated / also dated | 1700 – 1750 / 1800 | Broadberry, Guan and Li; Goldstone (`cnh-825`) |
-| the Hundred Schools flourished | c. 500 – 221 BCE | the card's sources (`cnh-827`) |
-| Confucius: born / the rites with Qi / died | 551 BCE, traditional (also 552 BCE) / 500 BCE / 479 BCE | Sima Qian; the card's sources (`cnh-828`) |
-| the *Analects*: compiled, by tradition / the Haihun tomb copy | 479 BCE / 59 BCE | Ban Gu; the card's sources (`cnh-829`) |
-| the *Zhongyong* composed / attested / the exam decree | c. 300 – 200 BCE / c. 100 BCE / 1313 | Eno; Legge; Mailla (`cnh-853`; with `cnh-491`) |
-| Mencius: born / died | c. 372 BCE / c. 289 BCE | the card's sources (`cnh-834`) |
-| Xunzi: born / died | c. 310 BCE / 238 BCE, or later | the card's sources (`cnh-835`) |
-| Laozi: born, by tradition | 604 BCE | Legge (`cnh-837`) |
-| the Guodian slips buried / excavated | c. 300 BCE / 1993 | Kirkland; the SEP (`cnh-838`) |
-| Zhuangzi: born / died | c. 369 BCE / c. 298 BCE | the IEP (`cnh-842`) |
-| the Mohists flourished | 479 – 221 BCE | the card's sources (`cnh-844`) |
-| Han Feizi: born / died | c. 280 BCE / 233 BCE | the card's sources (`cnh-846`) |
-| the School of Names named | c. 200 – 100 BCE | the card's sources (`cnh-847`) |
-| the Ten Wings written / the earliest copy | c. 500 – 100 BCE / c. 175 BCE | the SEP; Shaughnessy (`cnh-851`) |
-| the Xiping Stone Classics ordered / carved | 175 CE / c. 175 – 183 CE | the cited studies (`cnh-852`) |
-| the *Great Learning* composed / the exam decree | c. 300 – 200 BCE / 1313 | Eno; Mailla (`cnh-853`) |
-| the White Tiger Discussions held | 79 CE | Jian (`cnh-854`) |
-| the *Taijitu shuo* written / edited / anthologised | c. 1000 – 1100 / 1169 / 1175 | the cited studies (`cnh-859`) |
-| the *Quanxue pian* published | 1898 | Woodbridge (`cnh-866`) |
-| New Confucianism: the first works / the manifesto | 1921 – 1932 / 1958 | the card's sources (`cnh-867`) |
-| Wenchang: the cult formed / made thearch / struck off / restored | c. 1100 – 1200 / 1316 / 1370 / 1801 | Burton-Rose (`cnh-868`) |
-| Qingming: described / a public holiday | 1147 / 2008 | Meng Yuanlao; the cited studies (`cnh-869`) |
-| the god of Mount Tai: made king / the title extended / lengthened / removed | 725 CE / 1008 / 1291 / 1370 | Chavannes (`cnh-870`; 1008 with `cnh-874`) |
-| the City God cult dated / also dated / the Ming titles granted / removed | c. 479 – 557 CE / c. 220 – 589 CE / 1369 / 1370 | Zou and Yang (`cnh-871`) |
-| the compass needle attested / its deviation noted | c. 1000 – 1100 / 1111 – 1117 | the cited studies (`cnh-872`) |
-| the almanac: the printing ban / the dated copy / the guide printed / revised | 835 CE / 877 CE / 1683 / 1741 | Whitfield; Foster (`cnh-873`) |
-| the Fengshan first certain / last held | 110 BCE / 1008 | Chavannes (`cnh-874`; the *Shiji*'s 219 BCE for the First Emperor in prose) |
-| the Temple of Heaven: completed / the cults separated / the hall burned / World Heritage | 1420 / 1530 / 1889 / 1998 | the card's sources (`cnh-875`) |
-| Lingbao released / catalogued / the canon listed | c. 400 CE / 437 CE / 471 CE | the *Encyclopedia of Taoism* (`cnh-876`) |
-| the *Baopuzi* written | c. 320 CE | Pregadio; the cited studies (`cnh-878`) |
-| the Daozang: the first canon / first printed / burned / completed | c. 740 CE / 1119 / 1281 / 1445 | the cited studies (`cnh-879`) |
-| the White Cloud Temple founded / the canon reprinted | 1228 / 1923 – 1926 | Bretschneider; Pregadio (`cnh-880`) |
-| the Dazu carvings: the earliest / the main phase / resumed / World Heritage | c. 650 CE / 892 – 1252 CE / 1078 / 1999 | the ICOMOS evaluation; Chen (`cnh-892`) |
-| the Mogao Caves: the traditional first cave / the oldest caves / the dated cave / World Heritage | 366 CE / c. 420 – 429 CE / 538 CE / 1987 | Chavannes; the cited studies (`cnh-893`) |
-| Mount Wutai: the court envoys / the first record | 661 – 662 CE / c. 679 – 684 CE | the cited studies (`cnh-894`) |
-| the Great Cloud Sutra commentary presented | 690 CE | the *Jiu Tangshu*; Rothschild (`cnh-896`; with `cnh-371`) |
-| the *Tianzhu shiyi* drafted / printed / the second edition | 1596 / 1603 / 1607 | the cited studies (`cnh-898`) |
-| the Nestorian Stele erected / found / also dated / moved | 781 CE / 1623 / 1625 / 1907 | Deeg; Saeki (`cnh-899`) |
-| the Eternal Venerable Mother attested / the scripture / the temples razed | 1629 / 1652 / 1839 | Pu; de Groot (`cnh-900`) |
+| Zhengguo Canal | Completed: 246 BCE / Successor: 95 BCE, a new canal with a higher intake / Rebuilt: 20 June 1932, as the Jinghui Canal | the card’s sources (`cnh-804`) |
+| Pan Jixun | Birth: 1521 / Third term: From March 1578; works completed March 1580 / Book: 1590, Hefang yilan, on river control / Death: 20 May 1595 (age 73–74) | the card’s sources (`cnh-805`) |
+| Fish-scale registers | Early survey: 1387, or 1379 by a local history / Later survey: 1581, under the Wanli emperor / Last compiled: 1866, under the Qing | the card’s sources (`cnh-807`) |
+| Rent resistance | Early revolt: 1448 – 1449, led by Deng Maoqi in Fujian / Ordinance: 1727, by the Qing central government | the card’s sources (`cnh-808`) |
+| Ban liang | First cast: 336 BCE or c. 340 BCE, by Qin / Empire’s coin: 221 BCE, after Qin unified China / Four-zhu coin: 175 BCE, under Emperor Wen of Han / Replaced: 118 BCE, by the five-zhu coin | the card’s sources (`cnh-809`) |
+| Great Ming Treasure Note | First issued: 1375, by an office founded in 1374 / Silver tax: 1436, for southern tax grain | the card’s sources (`cnh-810`) |
+| Sycee | Taxed in silver: 1436, for southern land tax due in grain / Single whip: 1581, silver taxes across the empire / Abolished: 5 April 1933, for the silver dollar | the card’s sources (`cnh-811`) |
+| Hankou | River shifted: 1465 – 1470, linked to the town’s founding / Opened to trade: 9 March 1861, to British ships / Burned: 31 October 1911, on a Qing general’s order / Merged: 1927, with Wuchang and Hanyang | the card’s sources (`cnh-812`) |
+| Caoyun | Canal repaired: 1411, on the Shandong stretch / Yearly quota: 4 million shi, fixed in 1472 / Sent by sea: 1826, 1.63 million shi in merchants’ ships / Canal route ends: 1901, late in the Qing | the card’s sources (`cnh-813`) |
+| Sogdian Ancient Letters | Written: c. 313 CE; Letter 2 probably in June or July / Found: 1907, by Aurel Stein in a ruined watchtower | the card’s sources (`cnh-814`) |
+| Shu brocade | Classic centre: c. 200 BCE – 900 CE / Loom models: c. 157 – 88 BCE, from a Chengdu tomb | the card’s sources (`cnh-815`) |
+| Tea Horse Road | Tea agency: 1074, set up by the Song in Sichuan / Official road: 1397, the Ming route from Sichuan to Tibet / Bridge opened: 1706, over the Dadu River at Luding | the card’s sources (`cnh-816`) |
+| Belitung shipwreck | Sailed: c. 825 – 850 CE / Found: 1998 | the card’s sources (`cnh-817`) |
+| Maritime Trade Supervisorate | Song office: 971 CE / New offices: 999 CE / Office added: 1087 | the card’s sources (`cnh-818`) |
+| Junk | Described: 1124, in a Song envoy’s report / Famous wreck: c. 1277, found near Quanzhou / Word in use: c. 1300, from the Malay jong | the card’s sources (`cnh-819`) |
+| Comprador | Word attested: 1533 / Ports opened: by the treaty of 29 August 1842 / Famous holder: Tong King-sing, in Shanghai 1863 – 1873 | the card’s sources (`cnh-820`) |
+| Qianzhuang | Guild formed: 1776 / Last in Hankou: 1952 | the card’s sources (`cnh-821`) |
+| Yangzhou salt merchants | Silver for salt: 1492, in place of grain for the frontier / Rights inherited: 1617, under the syndicate system | the card’s sources (`cnh-822`) |
+| Yunnan copper | Mining promoted: 1682 / State control: 1705 / Met mints’ needs: 1738, for the two central mints in Beijing / Peak output: 1764, about 9,000 tonnes by one estimate | the card’s sources (`cnh-823`) |
+| Huang Daopo | Birth: c. 1245, by modern accounts / Taught weaving: c. 1295 – 1297 / Death: 1330 (age c. 84–85), by modern accounts / First written of: 1366, by Tao Zongyi | the card’s sources (`cnh-824`) |
+| Great Divergence | Dated: 1700 – 1750 / Also dated: 1800 | the card’s sources (`cnh-825`) |
+| Chinese philosophy | Early master: Confucius, 551 – 479 BCE by tradition / First sorted: into six schools, by Sima Tan (died 110 BCE) / Exam standard: Zhu Xi’s reading of the classics, 1313 – 1905 | the card’s sources (`cnh-826`) |
+| Hundred Schools of Thought | Flourished: c. 500 – 221 BCE / Books burned: 213 BCE, on the advice of Li Si / First sorted: into six schools, by Sima Tan (died 110 BCE) | the card’s sources (`cnh-827`) |
+| Confucius | Birth: 551 BCE, by tradition / Death: 479 BCE (age 71–72) | the card’s sources (`cnh-828`) |
+| Analects | By tradition: compiled soon after 479 BCE, by his followers / Tomb copies: 59 and 55 BCE | the card’s sources (`cnh-829`) |
+| Confucianism | Traced back to: Confucius, 551–479 BCE by tradition / Official study: Five Classics, from 136 BCE / Exam standard: Zhu Xi’s readings, 1313 – 1905 | the card’s sources (`cnh-833`) |
+| Mencius | Birth: 372 BCE, by tradition, or c. 380 BCE / Death: 289 BCE (age 82–83), or c. 300 BCE | the card’s sources (`cnh-834`) |
+| Xunzi | Birth: c. 310 BCE / Death: After 238 BCE (age c. 72 or more) | the card’s sources (`cnh-835`) |
+| Gaozi | Birth: Shortly before 410 BCE, by one modern guess | the card’s sources (`cnh-836`) |
+| Laozi | Birth: 604 BCE, by tradition / Made a god: By 165 – 166 CE, under the Later Han | the card’s sources (`cnh-837`) |
+| Guodian Chu Slips | Buried: c. 300 BCE / Excavated: Late 1993 | the card’s sources (`cnh-838`) |
+| Daoism | Religious body: 142 CE by tradition, the Celestial Masters / Canon edited: 1408 – 1445, under the Ming | the card’s sources (`cnh-841`) |
+| Zhuangzi | Birth: c. 369 BCE, by the usual reckoning / Death: c. 298 BCE (age c. 70–71), or c. 280 BCE | the card’s sources (`cnh-842`) |
+| Mozi | Birth: c. 476 or c. 460 BCE, both estimates / Active: c. 430 BCE, as founder of the Mohists / Death: c. 390 BCE | the card’s sources (`cnh-843`) |
+| Mohism | Founder: Mozi, active c. 430 BCE / At its height: c. 400 – 200 BCE | the card’s sources (`cnh-844`) |
+| Legalism | Reforms in Qin: After 359 BCE, by Shang Yang / Named: Before 110 BCE, by Sima Tan, as fajia | the card’s sources (`cnh-845`) |
+| Han Feizi | Birth: c. 280 BCE / Death: 233 BCE (age c. 46–47) | the card’s sources (`cnh-846`) |
+| School of Names | Named: c. 200 – 100 BCE, by Han scholars | the card’s sources (`cnh-847`) |
+| Zou Yan | Birth: c. 305 BCE / Death: c. 240 BCE (age c. 64–65) | the card’s sources (`cnh-850`) |
+| Ten Wings | Written: c. 500 – 100 BCE / Oldest copy: c. 175 BCE, on silk, in part | the card’s sources (`cnh-851`) |
+| Xiping Stone Classics | Ordered: 175 CE, in the third month / Finished: 183 CE / Wrecked: From 190 CE, only fragments survive | the card’s sources (`cnh-852`) |
+| Great Learning | Composed: c. 300 – 200 BCE / Set for exams: 1313, until they ended in 1905 | the card’s sources (`cnh-853`) |
+| White Tiger Discussions | Precedent: 51 BCE, in the Stone Canal Pavilion / Held: 79 CE, ordered in the eleventh month | the card’s sources (`cnh-854`) |
+| Liu Xin | Birth: c. 53 or 46 BCE / Catalogue: 7 – 1 BCE, the Seven Summaries / Office: 9 CE, National Master to Wang Mang / Death: 23 CE (age c. 67–75) | the card’s sources (`cnh-855`) |
+| Wang Bi | Birth: 226 CE / Death: 249 CE (age 22–23) | the card’s sources (`cnh-856`) |
+| Li Ao | Birth: 772 CE, or 774 CE / Passed exams: 798 CE (age 23–26) / Death: 836 CE (age 61–64), or 841 CE | the card’s sources (`cnh-857`) |
+| Zhang Zai | Birth: 1020 / Called to court: 1069 (age 48–49) / Chief work: Zhengmeng, ‘Correcting Ignorance’, finished in 1076 / Death: 1077 (age 56–57) | the card’s sources (`cnh-858`) |
+| Taijitu shuo | Written: By 1073, the year its author died / Edited: 1169, by Zhu Xi / Anthologised: 1175, at the head of a famous collection | the card’s sources (`cnh-859`) |
+| Cheng Yi | Birth: 1033 / Works banned: 1102 (age 68–69) / Death: 1107 (age 73–74) | the card’s sources (`cnh-860`) |
+| Wang Fuzhi | Birth: 7 October 1619 / Hermit: From 1651 (age 31), after fighting the Manchus / Death: 18 February 1692 (age 72) | the card’s sources (`cnh-861`) |
+| Lu Jiuyuan | Birth: 1139 / Goose Lake: Debated Zhu Xi, 1175 (age 35–36) / Death: 18 January 1193 (age 53–54) | the card’s sources (`cnh-862`) |
+| Yan Ruoqu | Birth: 11 November 1636 / Death: 9 July 1704 (age 67) / Chief book: Shangshu guwen shuzheng, first printed 1745 | the card’s sources (`cnh-864`) |
+| Huang Zongxi | Birth: 24 September 1610 / Political book: Mingyi daifanglu, 1662 – 1663 (age 51–53) / History: Mingru xue’an, compiled 1676 (age 65–66) / Death: 12 August 1695 (age 84) | the card’s sources (`cnh-865`) |
+| Quanxue pian | Published: 1898, by Zhang Zhidong | the card’s sources (`cnh-866`) |
+| New Confucianism | Early landmarks: 1921 and 1932, by Liang Shuming and Xiong Shili / Manifesto: 1 January 1958, by four thinkers | the card’s sources (`cnh-867`) |
+| Wenchang Dijun | Title raised: 1316: Wenchang Dijun, ‘Imperial Sovereign Wenchang’ / State worship: 1801, under the Qing | the card’s sources (`cnh-868`) |
+| Qingming Festival | Public holiday: First held on 4 April 2008 | the card’s sources (`cnh-869`) |
+| Dongyue Dadi | Made king: 725 CE: ‘King Equal to Heaven’ / Made emperor: 1011, under the Song / Titles removed: 1370, by the first Ming emperor | the card’s sources (`cnh-870`) |
+| City God | Cult arose: c. 220 – 589 CE, date debated / Titles granted: 7 February 1369, to all, by the first Ming emperor / Titles removed: 29 June 1370 | the card’s sources (`cnh-871`) |
+| Luopan | Needle attested: 1041, in a manual on siting graves / Deviation noted: by 1095, slightly east of south | the card’s sources (`cnh-872`) |
+| Chinese almanac | Printing ban: 29 December 835 CE / Dated copy: 877 CE, printed, found at Dunhuang / Imperial guide: 1741, replacing one of 1683 | the card’s sources (`cnh-873`) |
+| Fengshan | First certain: 110 BCE, by Emperor Wu of Han / Last held: 1008, by Emperor Zhenzong of Song | the card’s sources (`cnh-874`) |
+| Temple of Heaven | Completed: 1420, under the Yongle Emperor / Cults separated: 1530: Heaven here, Earth to the north / Hall burned: September 1889, struck by lightning / World Heritage: 30 November – 5 December 1998 | the card’s sources (`cnh-875`) |
+| Lingbao | Released: c. 400 CE, by Ge Chaofu / Catalogued: 437 CE, by Lu Xiujing | the card’s sources (`cnh-876`) |
+| Zhang Daoling | Birth: 34 CE, by tradition / Revelation: 142 CE (age 107–108), by tradition / Death: 156 CE (age 121–122), by tradition / First evidence: 173 CE, an inscribed stone naming the movement | the card’s sources (`cnh-877`) |
+| Baopuzi | Author: Ge Hong, 283 – 343 CE / Written: c. 317 – 320 CE | the card’s sources (`cnh-878`) |
+| Daozang | First printed: 1119, under the Song / Burned: 1281, by order of Kublai Khan / Ming canon: Printed 1445, enlarged 1607 | the card’s sources (`cnh-879`) |
+| White Cloud Temple | Founded: 1228; Qiu Chuji buried here 10 August / Canon reprinted: 1923 – 1926, from the temple’s own copy | the card’s sources (`cnh-880`) |
+| Wang Zhe | Birth: 11 January 1113 / Conversion: 1159 (age 46) / Began mission: 3 September 1167 (age 54) / Death: 22 January 1170 (age 57) | the card’s sources (`cnh-881`) |
+| Chinese Buddhism | First evidence: 65 CE, an imperial edict / Key translations: from 402 CE, by Kumarajiva’s team / Great purge: 845 CE, under Emperor Wuzong | the card’s sources (`cnh-882`) |
+| An Shigao | At work: from 148 CE / Death: c. 170 CE | the card’s sources (`cnh-883`) |
+| Dharmaraksa | Birth: c. 233 CE / First dated work: 267 CE (age c. 33–34) / Lotus Sutra: 15 September – 6 October 286 CE / Death: c. 310 CE (age c. 76–77) | the card’s sources (`cnh-884`) |
+| Kumarajiva | Birth: 344 or 350 CE / Captured: 383 CE (age c. 33–39) / Bureau opened: 402 CE (age c. 52–58) / Death: 15 September 409 or 28 May 413 CE | the card’s sources (`cnh-885`) |
+| Daoxuan | Birth: 596 CE / Biographies: 645 CE (age 48–49) / Head monk: 658 CE (age 61–62) / Death: 667 CE (age 70–71) | the card’s sources (`cnh-886`) |
+| Zhiyi | Birth: 538 CE / Entered Tiantai: 575 CE (age 36–37) / Named Wise One: 591 CE (age 52–53) / Death: 597 or 598 CE (age 58–60) | the card’s sources (`cnh-887`) |
+| Fazang | Birth: 643 CE / New sutra text: 699 CE (age 55–56) / Death: 712 CE (age 68–69) | the card’s sources (`cnh-888`) |
+| Huiyuan | Birth: 334 CE / Pure Land vow: 11 September 402 CE (age 67–68) / Treatise: 404 CE (age 69–70), on not bowing to kings / Death: 13 September 416 CE (age 81–82) | the card’s sources (`cnh-889`) |
+| Chan Buddhism | Founder named: 547 CE, first mention of Bodhidharma / Southern claim: 730 CE, Huineng called sixth patriarch / Key scripture: c. 780 CE, the Platform Sutra | the card’s sources (`cnh-890`) |
+| Baizhang Huaihai | Birth: 749 CE, or 720 CE by tradition / Death: 814 CE (age 64–65 or 93–94) / Rules credited: by 988 CE, 174 years after his death | the card’s sources (`cnh-891`) |
+| Dazu Rock Carvings | Earliest dated: 650 – 655 CE / Main carving: 892 – 1252 CE, with a break / World Heritage: 4 December 1999 | the card’s sources (`cnh-892`) |
+| Mogao Caves | First cave: 366 CE, by tradition / Oldest standing: c. 410 – 440 CE, by one study / Library Cave: found in 1900 by Wang Yuanlu | the card’s sources (`cnh-893`) |
+| Mount Wutai | Court envoys: 661 and 662 CE / First book on it: c. 679 – 684 CE / World Heritage: 26 June 2009 | the card’s sources (`cnh-894`) |
+| Emperor Taiwu of Northern Wei | Birth: 408 CE / Accession: 27 December 423 CE / Persecution: ordered in 446 CE (age 37–38) / Death: 11 March 452 CE (age 43–44) | the card’s sources (`cnh-895`) |
+| Great Cloud Sutra | Presented: 690 CE, with a new commentary / Zhou proclaimed: 16 October 690 CE | the card’s sources (`cnh-896`) |
+| Three teachings | Ranking debates: 568 – 574 CE, at the Northern Zhou court / Tang debates: 624 – 870 CE | the card’s sources (`cnh-897`) |
+| Tianzhu shiyi | First manuscript: 1596 / Printed: 1603 | the card’s sources (`cnh-898`) |
+| Nestorian Stele | Erected: 4 February 781 CE / Found: 1623 or 1625 / Moved: 2 October 1907 | the card’s sources (`cnh-899`) |
+| Eternal Venerable Mother | Scroll: 1629, by the preacher Mingkong / Scripture: 1652, on her three ages / Edict: 23 April 1839 | the card’s sources (`cnh-900`) |
 
 ## Language, literature, art and science (the tenth hundred)
 
