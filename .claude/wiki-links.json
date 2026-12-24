@@ -85304,12 +85304,12 @@
    "status": "ok"
   },
   "eg-756": {
-   "answer": "paraschistes",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": []
+   "answer": "embalmer",
+   "title": "Embalming",
+   "url": "https://en.wikipedia.org/wiki/Embalming",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-757": {
    "answer": "canopic jar",
@@ -85327,14 +85327,12 @@
    "from": "Opening of the Mouth"
   },
   "eg-759": {
-   "answer": "tekenu",
+   "answer": "funeral procession",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Leopard skin (clothing in Ancient Egypt)"
-   ]
+   "manual": true
   },
   "eg-760": {
    "answer": "mummy board",

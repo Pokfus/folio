@@ -16630,7 +16630,9 @@ window.GLOSSARY = {
 "Astarte": "",
 "Syncretism": "",
 "Destruction_of_Mankind": "",
-"Egyptian_mythology": ""
+"Egyptian_mythology": "",
+"Embalmer": "",
+"Funeral_procession": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36221,7 +36223,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Astarte": ["Astarte","Ashtart","Athtart","Ashtoret"],
 "Syncretism": ["syncretism","syncretic","syncretistic","religious syncretism"],
 "Destruction_of_Mankind": ["Destruction of Mankind","myth of the Destruction of Mankind"],
-"Egyptian_mythology": ["Egyptian myths","myths of ancient Egypt","ancient Egyptian mythology"]
+"Egyptian_mythology": ["Egyptian myths","myths of ancient Egypt","ancient Egyptian mythology"],
+"Embalmer": ["embalmer","embalmers"],
+"Funeral_procession": ["funeral procession","funeral processions","funerary procession","funerary processions"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53213,7 +53217,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Astarte": ["deity","religion","near east","egypt"],
 "Syncretism": ["concept","religion","history","deity","egypt"],
 "Destruction_of_Mankind": ["text","mythology","religion","egypt","hathor"],
-"Egyptian_mythology": ["concept","mythology","religion","literature","egypt"]
+"Egyptian_mythology": ["concept","mythology","religion","literature","egypt"],
+"Embalmer": ["occupation","society","history","death"],
+"Funeral_procession": ["practice","history","religion","death"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
