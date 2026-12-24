@@ -1166,6 +1166,7 @@
     "us-871": ["Dalton_(unit)", "Spartacus"], "us-872": ["Gold"], "us-875": ["Congo_River", "Pig", "United_Nations_Security_Council"],
     "us-879": ["White_movement"], "us-880": ["Gene", "New_York_City"],
     "us-867": ["Republic_of_China_(1912–1949)"], "us-882": ["Bernard_Montgomery"], "us-885": ["Dog"], "us-888": ["Anderson_shelter"],
+    "us-886": ["New_York_City"], "us-891": ["Rice", "Savanna", "Mongolia"], "us-892": ["Homer", "White_movement"], "us-894": ["Leonidas_I", "Border_states_(American_Civil_War)"], "us-895": ["John_Calvin"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
