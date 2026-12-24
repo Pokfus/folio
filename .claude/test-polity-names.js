@@ -45,6 +45,16 @@ check("Rome: Roman Republic at 200 BCE, Roman Empire at 18 CE, Western Roman Emp
   nameIn("pol:rome", -200, "Rome") === "Roman Republic" && nameIn("pol:rome", 18, "Rome") === "Roman Empire" && nameIn("pol:rome", 400, "Rome") === "Western Roman Empire" && byId.get("pol:roman_kingdom").name === "Roman Kingdom" && !N["pol:roman_kingdom"]);
 check("Cliopatria's boundary years for Rome: the Republic's last year 32 BCE, the Empire's first 31 BCE (Actium; a boundary a year either side is the source's)", nameIn("pol:rome", -32, "Rome") === "Roman Republic" && nameIn("pol:rome", -31, "Rome") === "Roman Empire");
 
+// The source keeps one row across the Union. Check actual steps, including the unlinked kingdom.
+const kingdoms = (y) => H.steps.filter(([, a, b]) => a <= y && y <= b)
+  .map(([i]) => H.entities[i]).filter((e) => ["pol:great_britain", "pol:ireland_1800", "pol:uk_1801"].includes(e.id))
+  .map((e) => nameIn(e.id, y, e.name)).sort().join(" / ");
+check("both kingdoms through 1800, one United Kingdom in 1801",
+  [1799, 1800].every((y) => kingdoms(y) === "Kingdom of Great Britain / Kingdom of Ireland") && kingdoms(1801) === "United Kingdom of Great Britain and Ireland");
+check("the Kartli-Kakheti name ends before 1801", nameIn("pol:georgia", 1800, "") === "Kingdom of Kartli-Kakheti" && !nameIn("pol:georgia", 1801, ""));
+check("three colonial and shogunal city names at the turn of 1800",
+  [1799, 1800, 1801].every((y) => nameIn("city:1159151609", y, "") === "Edo" && nameIn("city:1159151599", y, "") === "Batavia" && nameIn("city:1159146363", y, "") === "Cap-Français"));
+
 check("the IJsselmeer's lake (lake:117) is the Zuiderzee in every year to 1931 (1500, 1660, 1931) and the IJsselmeer from 1932 (Wikidata Q4121 inception 1932)",
   ["-10000", "1500", "1660", "1931"].every((y) => nameIn("lake:117", Number(y), "Ijsselmeer") === "Zuiderzee") && ["1932", "1960", "2026"].every((y) => nameIn("lake:117", Number(y), "Ijsselmeer") === "IJsselmeer"));
 check("every place-names.json id is a registry row and is in the table", JSON.parse(fs.readFileSync(path.join(ROOT, ".claude/atlas-build/place-names.json"), "utf8")).names.every((o) => (N[o.id] || []).some((x) => x[2] === o.name && x[0] === o.from && x[1] === o.to)));
