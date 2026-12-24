@@ -19013,7 +19013,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Monument_of_Aemilius_Paullus": "167 BCE",
 "Siege_of_Athens_(87-86_BCE)": "87 – 86 BCE",
 "Achaea_(Roman_province)": "created 27 BCE",
-"Caesarion": "died 30 BCE",
+"Caesarion": "47–30 BCE",
 "Carneades": "died 129/8 BCE",
 "Manuel_Chrysoloras": "died 15 April 1415",
 "Philippi": "founded 360 – 359 BCE",

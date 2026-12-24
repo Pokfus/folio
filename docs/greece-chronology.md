@@ -1184,7 +1184,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Stoicism: its heads and teachers | founded c. 300 BCE; Cleanthes c. 331 – c. 232 BCE (Loeb heading of Diogenes Laertius 7.168); Chrysippus head c. 230 – 206 BCE; Diogenes of Babylon at Rome 155 BCE; Epictetus expelled from Rome 93 CE; Marcus Aurelius emperor 161 – 180 CE | Durand, Shogry and Baltzly, SEP “Stoicism”; Pigliucci, IEP “Stoicism” (`gr-838`) |
 | Epicurus and his school | born 341 BCE; to Athens 323 BCE; Colophon 321 BCE; Mytilene and Lampsacus c. 311 BCE; the Garden 307/06 BCE; died 270 BCE (the Loeb heading prints 271); Philodemus c. 110 – c. 30 BCE; Herculaneum buried 79 CE; Diogenes of Oenoanda 2nd century CE | Konstan, SEP “Epicurus”; Blank, SEP “Philodemus” (`gr-841`) |
 | Epicurus: data section | born February 341 BCE; back at Athens 307/06 BCE (age 34–35); died 270 BCE, or 271 BCE | Konstan, SEP “Epicurus”; Diogenes Laertius 10.1–16 (`gr-842`) |
-| Actium campaign | Antony and Cleopatra towards Greece 32 BCE; Agrippa in the western Peloponnese early 31 BCE; the battle 2 September 31 BCE; siege of Alexandria and the suicides 30 BCE | Lendering, Livius “Actium (31 BCE)” (`gr-874`) |
+| Battle of Actium: Date | 2 September 31 BCE | Attalus, “Fasti from the Reigns of Augustus and Tiberius,” accessed 24 December 2026 (`gr-874`) |
 | Cleopatra VII: her life | born December 70 or January 69 BCE; came to the throne 51 BCE; beaten near Pelusium 48 BCE; sole ruler and Caesarion born 23 June 47 BCE; in Rome 46 BCE; back in Egypt 44 BCE; met Antony at Tarsus 41 BCE; the twins born 40 BCE; "new Isis" 34 BCE; Actium 31 BCE; death reported 12 August 30 BCE | Lendering, Livius “Cleopatra VII Philopator” (`gr-876`) |
 | Zeus in the Linear B tablets | Knossos and Pylos palace period c. 1400 – 1200 BCE; the Khania honey tablet 13th century BCE | Palaima, “Appendix One: Linear B Sources” (`gr-890`) |
 | Hera: data section and sanctuaries | Hesiod’s Theogony c. 700 BCE; the large Samian sanctuary 7th century BCE | Hesiod, Theogony 921–929; Holmberg on O’Brien, BMCR 1995.02.04 (`gr-891`) |
@@ -1288,16 +1288,15 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Mithridatic Wars: End | 63 BCE | Appian, The Mithridatic Wars 21–23, trans. Horace White, Livius.org, (`gr-869`) |
 | siege of Athens: Besieged | 87 – 86 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-870`) |
 | siege of Athens: Taken | 1 March 86 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-870`) |
-| Thessalonica: Founded | c. 316 – 315 BCE | M. Vickers, “Thessalonike,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-871`) |
-| Thessalonica: Capital | 146 BCE | M. Vickers, “Thessalonike,” in The Princeton Encyclopedia of Classical Sites, ed. Richard… (`gr-871`) |
-| Thessalonica: Pompey’s senate | 49 BCE | EBSCO Research Starters, “Thessalonica,” published September 2022, accessed 23 October… (`gr-871`) |
-| Battle of Pharsalus: Date | 9 August 48 BCE | Appian, The Civil Wars 2.70–71, trans. Horace White (London: Macmillan, 1899), Perseus… (`gr-872`) |
-| Battle of Philippi: Date | October 42 BCE (the second battle on 23 October) | Appian, The Civil Wars 4.105–108, trans. Horace White, Loeb Classical Library… (`gr-873`) |
-| Battle of Actium | 31 BCE | Roger B. McShane and Michael Witkoski, “Battle of Actium,” EBSCO Research Starters, 2022,… (`gr-874`) |
-| Caesarion: Born | 47 BCE | Arienne King, “Caesarion,” World History Encyclopedia, published 10 July 2018, accessed… (`gr-875`) |
-| Caesarion: Co-ruler | 44 BCE | Jona Lendering, “Ptolemy XV Caesarion,” Livius.org, last modified 10 August 2020,… (`gr-875`) |
-| Caesarion: King of Kings | 34 BCE | Rolf Strootman, “Queen of Kings: Cleopatra VII and the Donations of Alexandria,” in… (`gr-875`) |
-| Caesarion: Killed | 30 BCE | Arienne King, “Caesarion,” World History Encyclopedia, published 10 July 2018, accessed… (`gr-875`) |
+| Thessalonica: Founding | c. 316 – 315 BCE, by Cassander | Theodosia Stefanidou-Tiveriou, “Thessaloniki from Cassander to Galerius,” Aristotle… (`gr-871`) |
+| Thessalonica: Roman capital | from 148 BCE, of Macedonia | Theodosia Stefanidou-Tiveriou, “Thessaloniki from Cassander to Galerius,” Aristotle… (`gr-871`) |
+| Thessalonica: Free city | 42 BCE, after the Battle of Philippi | Theodosia Stefanidou-Tiveriou, “Thessaloniki from Cassander to Galerius,” Aristotle… (`gr-871`) |
+| Battle of Pharsalus: Date | 9 August 48 BCE, about 6 June by the corrected calendar | T. Rice Holmes, The Roman Republic and the Founder of the Empire, vol. 3 (Oxford:… (`gr-872`) |
+| Battle of Philippi: Date | October 42 BCE, the 2nd or 3rd, then the 23rd | M. P. Charlesworth, “The Avenging of Caesar,” in The Cambridge Ancient History, vol. 10,… (`gr-873`) |
+| Caesarion: Birth | 47 BCE, probably in summer | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
+| Caesarion: Co-ruler | probably from 2 September 44 BCE | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
+| Caesarion: King of Kings | 34 BCE (age 13) | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
+| Caesarion: Death | probably late August 30 BCE (age 17) | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
 | Cleopatra VII: Reigned | 51 – 30 BCE | Jona Lendering, “Cleopatra VII Philopator,” Livius.org, last modified 10 August 2020, (`gr-876`) |
 | Cleopatra VII: Actium | 31 BCE | Joseph G. Manning, Francis Ludlow, Alexander R. Stine, William R. Boos, Michael Sigl and… (`gr-876`) |
 | Cleopatra VII: Died | 30 BCE | Jona Lendering, “Cleopatra VII Philopator,” Livius.org, last modified 10 August 2020, (`gr-876`) |
@@ -1520,7 +1519,6 @@ sources when its batch comes round, and a disputed one given as a range.
 | Treaty of Apamea | 188 BCE (confirmed by B90, `gr-857`, `gr-858`; Magnesia is 190 on this file and 189 in Livius, which the cards do not print) |
 | Pydna | 168 BCE (confirmed by B90, `gr-848`, `gr-860`, `gr-861`) |
 | Sulla takes Athens | 1 March 86 BCE, after the siege of 87 – 86 (confirmed by B91, `gr-869`, `gr-870`) |
-| Philippi | battle 42 BCE; Krenides 360 – 359 BCE, taken by Philip 356 BCE (confirmed by B91, `gr-873`) |
 
 ```chronology-pins
 gr-001: 3100; 1050; 1900; 1200
@@ -2342,11 +2340,11 @@ gr-867: 167; 166; 88
 gr-868: 133; 129
 gr-869: 89; 63
 gr-870: 87; 86
-gr-871: 316; 315
+gr-871: 316; 148; 42
 gr-872: 48
 gr-873: 42
 gr-874: 31
-gr-875: 47; 44; 30; 34
+gr-875: 47; 44; 34; 30
 gr-876: 70; 69; 51; 30; 31
 gr-877: 44; 27
 gr-878: 155; 129
