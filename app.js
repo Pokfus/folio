@@ -2169,6 +2169,7 @@
   /* ---------- state / persistence ---------- */
   cardDeltaPruneAndStore();   // saved edits the shipped files now carry leave the overlay (see cardDeltaPrune)
   const STORE_KEY = "folio_v1";
+  const DEFAULT_THEME = "spark";
   function defaultState() {
     return {
       user: { name: "Scholar", joined: Date.now() },
@@ -2180,7 +2181,7 @@
          than two thirds of one, and the two are meant to be read against each other. Nothing migrates —
          the key has been in this object since the beginning, so every existing save carries its reader's
          own figure and only a first-time visitor meets this one. */
-      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ce", theme: "folio", fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, attemptFirst: false, recallFirst: false, saveData: false, mapAlt: false },
+      settings: { night: false, themeAuto: true, units: "metric", spelling: "en-GB", era: "ce", theme: DEFAULT_THEME, fontSize: "large", dayEnd: 0, animations: true, contrast: false, newPerDay: 2, limitsCustom: false, bgCollapsed: false, kinCollapsed: false, trCollapsed: true, srcCollapsed: false, adminMode: true, reviewRandom: false, questionVariety: false, lang: "en", sfx: true, tts: false, ttsMuted: false, ttsVoiceEn: "", ttsVoiceZh: "", ttsNarrator: "us-male", home: { name: "Netherlands", lon: 5.32, lat: 52.1 }, bookSort: "recent", bookSortRev: false, loadBalance: false, easyDays: [1, 1, 1, 1, 1, 1, 1], marker: true, attemptFirst: false, recallFirst: false, saveData: false, mapAlt: false },
       cards: {}, // id -> {reps,lapses,ease,interval,due,status,last,seen}
       suspended: {}, // id -> true (card set aside; never shown again)
       /* BURIED CARDS — id -> the day it was buried ("YYYY-MM-DD"), so the register expires by being read
@@ -2335,7 +2336,7 @@
       themes: {},        // collectible theme id -> when it was unlocked. Free themes never enter this register.
       published: 0,      // how many of the reader's own decks have been published to the shared decks
       publishedIds: {},  // remote deck id -> when it first went up, so an UPDATE is not counted a second time
-      theme: "folio",    // the theme this reader wears — synced, because a friend's banner is drawn in it
+      theme: DEFAULT_THEME,    // the theme this reader wears — synced, because a friend's banner is drawn in it
       /* How many ACCEPTED friends this reader has, recorded rather than looked up (Aug 2026, on a bug
          report). The `friends` table is RLS-scoped to rows involving its owner, so nothing can count a
          friend's friends and nothing can count your own without a request — and a badge is tested in the
@@ -3620,7 +3621,7 @@
     if (!supaLoggedIn()) return;
     clearTimeout(_themePushTimer);
     _themePushTimer = setTimeout(async () => {
-      const t = (S.settings && S.settings.theme) || "folio";
+      const t = (S.settings && S.settings.theme) || DEFAULT_THEME;
       if (t === _themeSent) return;
       const r = await supaFetch("/rest/v1/profiles?id=eq." + SUPA.user.id, { method: "PATCH", body: { theme: t } });
       if (r.ok) { _themeSent = t; if (SUPA_PROFILE) SUPA_PROFILE.theme = t; themeSyncMissing = false; }
@@ -23717,7 +23718,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      THE GEMSTONES ARE COLLECTIBLE — `COLLECTIBLE_THEMES` is `THEMES` minus `FREE_THEMES`, so they
      join the chest pool by being in this list and nothing else had to change. */
   /* NINE SINCE 2026-12-18 — Marble, Ruby, Jade, Amethyst, Aquamarine and Carnelian were REMOVED on request.
-     Nothing migrates: a reader wearing one falls through the whitelist in `applyTheme` to `folio`, and a stale
+     Nothing migrates: a reader wearing one falls through the whitelist in `applyTheme` to the default, and a stale
      id in the owned-themes register is inert. Do not reintroduce them. */
   const THEMES = ["folio", "spark", "synth", "arcade", "academy", "gazette",
     "diamond", "emerald", "amber", "bloodstone", "contrast", "scroll"];
@@ -23803,8 +23804,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (S.settings.themeAuto) S.settings.night = systemPrefersDark();
     const night = !!S.settings.night;
     document.body.classList.toggle("night", night);
-    const theme = THEMES.includes(S.settings.theme) ? S.settings.theme : "folio";
-    document.body.dataset.theme = theme;
+    // Spark also controls home content, so keep the setting and the rendered theme in sync.
+    if (!THEMES.includes(S.settings.theme)) S.settings.theme = DEFAULT_THEME;
+    document.body.dataset.theme = S.settings.theme;
     document.body.dataset.fs = FONT_SIZES.indexOf(S.settings.fontSize) < 0 ? "large" : S.settings.fontSize;   // Large is the default since Oct 2026 (on request); a reader who chose a size keeps it
     readMapFs();   // the canvas maps have no stylesheet to inherit from — see mapFs above
     /* Two accessibility switches, written here for the same reason `data-fs` is: applyTheme runs on every
@@ -30740,7 +30742,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   function themeGrandfather() {
     const t = S.settings && S.settings.theme;
     if (COLLECTIBLE_THEMES.includes(t) && !themeUnlocked(t)) ownedThemes()[t] = 0;
-    if (!S.theme || THEMES.indexOf(S.theme) < 0) S.theme = (t && THEMES.indexOf(t) >= 0) ? t : "folio";
+    if (!S.theme || THEMES.indexOf(S.theme) < 0) S.theme = (t && THEMES.indexOf(t) >= 0) ? t : DEFAULT_THEME;
   }
   /* THREE THINGS GRANT A CHEST, and they are deliberately in three different places: a LEVEL
      (announceLevelUps, which also opens it — there the chest is the celebration), a BADGE
@@ -57921,7 +57923,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const locked = !themeUnlocked(t[0]);   // only an admin ever sees one of these — see shownThemes
       const tag = locked ? "Locked — admin view" : when ? "Unlocked " + when : t[2];
       const tip = t[1] + " — " + t[2] + (locked ? ". Not yet unlocked; visible because you are an editor" : when ? ". Unlocked " + when : "") + ".";
-      return `<button class="theme-opt${locked ? " theme-locked" : ""}" data-theme="${t[0]}" type="button" title="${tip}" aria-pressed="${t[0] === (THEMES.includes(S.settings.theme) ? S.settings.theme : "folio")}">
+      return `<button class="theme-opt${locked ? " theme-locked" : ""}" data-theme="${t[0]}" type="button" title="${tip}" aria-pressed="${t[0] === S.settings.theme}">
       ${themeMockHTML(t)}
       <span class="theme-name">${t[1]}</span><span class="theme-tag">${tag}</span></button>`;
     };
@@ -58417,7 +58419,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* The grid is absent until a theme has been won (see the gate above), so every reader of it is
        guarded — a settings page that throws on its own first paint takes every control below it with it. */
     const themeGrid = root.querySelector("#themeGrid");
-    const markTheme = () => themeGrid && themeGrid.querySelectorAll(".theme-opt").forEach((b) => { const on = b.dataset.theme === (THEMES.includes(S.settings.theme) ? S.settings.theme : "folio"); b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on)); });
+    const markTheme = () => themeGrid && themeGrid.querySelectorAll(".theme-opt").forEach((b) => { const on = b.dataset.theme === S.settings.theme; b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on)); });
     markTheme();
     (themeGrid ? themeGrid.querySelectorAll(".theme-opt") : []).forEach((b) => {
       b.addEventListener("click", () => {
@@ -58428,7 +58430,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       });
       // live try-on: rest the pointer on a tile to preview that theme, leave to snap back to the kept one
       b.addEventListener("mouseenter", () => { document.body.dataset.theme = b.dataset.theme; });
-      b.addEventListener("mouseleave", () => { document.body.dataset.theme = THEMES.includes(S.settings.theme) ? S.settings.theme : "folio"; });
+      b.addEventListener("mouseleave", () => { document.body.dataset.theme = S.settings.theme; });
     });
     // (a second keydown listener for #sw-night stood here until Nov 2026: with the one above it, Enter or Space
     // flipped Night mode twice, so the switch could not be worked from a keyboard at all)
@@ -62249,7 +62251,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               '<div class="dsh-tiles">' +
                 '<div class="dsh-tile"><b>' + have + '</b><span>Unlocked here</span></div>' +
                 '<div class="dsh-tile"><b>' + lockedThemes().length + '</b><span>Still to find</span></div>' +
-                '<div class="dsh-tile"><b>' + esc(themeName((S.settings && S.settings.theme) || "folio")) + '</b><span>Wearing now</span></div>' +
+                '<div class="dsh-tile"><b>' + esc(themeName((S.settings && S.settings.theme) || DEFAULT_THEME)) + '</b><span>Wearing now</span></div>' +
                 '<div class="dsh-tile"><b>' + (S.chestsOpened | 0) + '</b><span>Chests opened</span></div>' +
               "</div>" +
               '<div class="dsh-note">A theme unlocked before it was a collectible is grandfathered in on the next load, so nobody loses one they were already wearing.</div>' +
