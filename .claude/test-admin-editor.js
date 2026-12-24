@@ -91,13 +91,12 @@ const g=await p.evaluate(()=>{const w=document.querySelector(".gloss-win");retur
 check("popup has title + description", !!g && g.title && g.desc>20, g?JSON.stringify(g):"");
 check("popup nests further gloss links", !!g && g.nested>0, g?"nested="+g.nested:"");
 
-// 3) admin glossary tab: edit an alias, which must invalidate the scoped index without throwing
+// 3) Open an actual term and wait for the lazy fields.
 await p.goto("http://127.0.0.1:5603/#admin",{waitUntil:"load"});await p.waitForTimeout(1000);
-const gt=await p.evaluate(()=>{const t=[...document.querySelectorAll(".admin-tab,[data-tab]")].find(x=>/gloss/i.test(x.textContent||x.dataset.tab||""));if(gt=t){t.click();return true;}return false;});
-await p.waitForTimeout(700);
-const term=await p.evaluate(()=>{const r=document.querySelector(".admin-card-row .acr-open,[data-gloss]");if(r){r.click();return true;}return false;});
-await p.waitForTimeout(600);
-check("glossary tab reachable", gt||term);
+await p.click('[data-atab="glossary"]');
+await p.locator(".gloss-row[data-gkey]").first().click();
+await p.waitForSelector("#adminGlossTitle",{timeout:60000});
+check("glossary tab opens a term editor", await p.isVisible("#adminGlossTitle"));
 
 /* 4) the DASHBOARD is the tab the editor opens on (Aug 2026, on request), and its content figures are
       derived from the shipped files — exact, instant, no network. The People panel needs the account
@@ -115,7 +114,7 @@ const dash=await p.evaluate(()=>({
   wrap:!!document.querySelector(".dsh-wrap"),
   cards:[...document.querySelectorAll(".dsh-card h3")].map(h=>h.textContent),
   cardCount:(document.querySelector(".dsh-tile b")||{}).textContent,
-  real:String((window.CARD_DATA||[]).length),
+  real:(window.CARD_DATA||[]).length.toLocaleString("en"),
   /* Signed out there is nothing in the account database this may read, and the panel must never
      invent one: no figures at all until the request has actually answered. (What it shows when it
      DOES answer is covered by test-account-page.js, which mocks a session.) */
@@ -128,6 +127,37 @@ check("...and a fresh session opens on it", dash.active==="dashboard"&&dash.wrap
 check("...carrying the content panels", dash.cards.includes("Content")&&dash.cards.includes("Glossary")&&dash.cards.includes("Citations"), JSON.stringify(dash.cards));
 check("...counted from the real data", dash.cardCount===dash.real, dash.cardCount+" vs "+dash.real);
 check("...and inventing no figures before the database has answered", dash.peopleFigures===0, String(dash.peopleFigures));
+
+// 4b) On phones the same panes open one at a time. Search, edit and go back without losing the list.
+const desktop=p.viewportSize();
+await p.setViewportSize({width:390,height:844});
+await p.fill("#dashSearch","wh-001");
+await p.click('[data-result="wh-001"]');
+await p.waitForSelector(".ces-field",{timeout:60000});
+check("a dashboard result opens just the mobile editor", await p.isHidden(".admin-list") && await p.isHidden(".admin-side"));
+await p.click('.ces-field[data-field="question"]');
+check("one tap starts editing on a phone", await p.isVisible(".ces-field.editing"));
+await p.click(".admin-details summary");
+check("card metadata is accessible on a phone", await p.isVisible(".ces-meta"));
+await p.click("#adminBack");
+check("back preserves the query and selection", await p.inputValue("#adminSearch")==="wh-001" && await p.isVisible('.active [data-open="wh-001"]'));
+await p.locator(".acr-check").first().click();
+check("a checked card offers bulk actions", await p.isVisible("#adminMoveBtn") && await p.isChecked('[data-check="wh-001"]'));
+await p.click("#adminClearSel");
+check("clearing selection unchecks the card", !await p.isChecked('[data-check="wh-001"]'));
+await p.click("#adminScope");
+await p.locator(".node-more").first().click();
+check("deck actions work without hover", await p.isVisible(".node-more[aria-expanded=true] + .node-actions"));
+await p.click("#adminBack");
+await p.click("#adminMenu");
+await p.click('[data-atab="quotes"]');
+await p.fill(".pool-search input","ZZNOMATCHZZ");
+check("the phone menu opens a filterable quote list", await p.isHidden(".q-row") && await p.isVisible(".admin-empty"));
+await p.fill(".pool-search input","");
+await p.locator("[data-qopen]").first().click();
+check("the quote form fits the mobile pane", await p.isVisible("#qForm") && await p.locator("#adminListItems").evaluate(el=>el.scrollWidth<=el.clientWidth));
+await p.click("#qCancel");
+await p.setViewportSize(desktop);
 
 /* 5) ONE DECK PER CARD. The picker was checkboxes and a card could be cross-listed into any number of
       decks; it is radios now, and choosing one MOVES the card rather than adding it. A checkbox creeping
