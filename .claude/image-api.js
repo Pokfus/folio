@@ -3,7 +3,7 @@
 // A server cooldown also applies to the next card and the next invocation.
 const fs = require("node:fs"), path = require("node:path"), crypto = require("node:crypto");
 const { setTimeout: sleep } = require("node:timers/promises");
-const headers = { "User-Agent": "FolioImagePass/1.0 (https://github.com/Pokfus/folio; study site content pass)", Accept: "application/json" };
+const headers = { "User-Agent": "research-reader/1.0", Accept: "application/json" };
 const dir = path.join(__dirname, "image-cache", "responses");
 function read(file) {
   try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch { return null; }

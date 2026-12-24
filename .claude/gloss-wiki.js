@@ -69,7 +69,7 @@ const LEDGER = path.join(__dirname, "gloss-wiki.json");
 const SEED = path.join(__dirname, "wiki-title-cache.json");
 const OUT = path.join(ROOT, "glossary-wiki.js");
 const API = "https://en.wikipedia.org/w/api.php";
-const UA = "FolioGlossaryWiki/1.0 (offline data build for a study site) node";
+const UA = "research-reader/1.0";
 
 const args = Object.fromEntries(process.argv.slice(2).map((a) => {
   const m = /^--([^=]+)(?:=(.*))?$/.exec(a); return m ? [m[1], m[2] === undefined ? true : m[2]] : [a, true];

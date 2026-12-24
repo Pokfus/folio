@@ -89,7 +89,7 @@ const OUT = path.join(__dirname, "wiki-links.json");
 const CACHE = path.join(__dirname, "wiki-title-cache.json");
 const REPORT = path.join(ROOT, "docs", "wikipedia-links-audit.md");
 const API = "https://en.wikipedia.org/w/api.php";
-const UA = "StudyCardLinkChecker/1.0 (node)";   // a generic client name: never an email address or the project's own address
+const UA = "research-reader/1.0";   // a generic client name: never an email address or the project's own address
 
 /* ---------- text helpers ---------- */
 const strip = (s) => String(s || "").replace(/<[^>]*>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();

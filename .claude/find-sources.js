@@ -84,7 +84,7 @@ const url = "https://api.openalex.org/works?search=" + encodeURIComponent(query)
    is a half-researched card and a person tempted to fill the gap from memory. */
 function getJSON(u, tries) {
   return new Promise((resolve, reject) => {
-    https.get(u, { headers: { "User-Agent": "folio-find-sources/1.0" } }, (res) => {
+    https.get(u, { headers: { "User-Agent": "research-reader/1.0" } }, (res) => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
         res.resume();
         return getJSON(res.headers.location, tries).then(resolve, reject);
@@ -112,7 +112,7 @@ function head(u, depth) {
     const finish = (v) => { if (!done) { done = true; resolve(v); } };
     let lib;
     try { lib = new URL(u).protocol === "http:" ? http : https; } catch (e) { return finish("bad url"); }
-    const req = lib.get(u, { headers: { "User-Agent": "Mozilla/5.0 (folio-find-sources)" } }, (res) => {
+    const req = lib.get(u, { headers: { "User-Agent": "research-reader/1.0" } }, (res) => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
         res.resume();
         let next;
