@@ -24877,7 +24877,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Late_Egyptian": "c. 1450 – 600 BCE",
 "Decipherment_of_ancient_Egyptian_scripts": "1799 – 1824 CE",
 "Presidency_of_Richard_Nixon": "1969–1974",
-"Vietnamization": "1969–1973"
+"Vietnamization": "1969–1973",
+"Pentagon_Papers": "1967–1971",
+"Vietnam_War_casualties": "1955–1975"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
