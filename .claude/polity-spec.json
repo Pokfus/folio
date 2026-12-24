@@ -2420,6 +2420,76 @@
         1800,
         1802
       ]
+    },
+    "denmark_norway": {
+      "label": "Denmark–Norway",
+      "cliopatria": [
+        "Denmark-Norway"
+      ],
+      "years": [
+        1775,
+        1806
+      ]
+    },
+    "emirate_of_bukhara": {
+      "label": "Emirate of Bukhara",
+      "cliopatria": [
+        "Emirate of Bukhara"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "helvetic_republic": {
+      "label": "Helvetic Republic",
+      "cliopatria": [
+        "Helvetic Republic"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "omani_empire": {
+      "label": "Omani Empire",
+      "cliopatria": [
+        "Sultanate of Oman"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "septinsular_republic": {
+      "label": "Septinsular Republic",
+      "cliopatria": [
+        "Septinsular Republic"
+      ],
+      "years": [
+        1800,
+        1807
+      ]
+    },
+    "dai_viet_1800": {
+      "label": "Đại Việt",
+      "cliopatria": [
+        "Đại Việt"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "naples_1800": {
+      "label": "Kingdom of Naples",
+      "cliopatria": [
+        "Kingdom of Naples (Napoleonic)"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
     }
   },
   "links": {
@@ -3300,7 +3370,8 @@
     },
     "wh-559": {
       "area": [
-        "dai_viet"
+        "dai_viet",
+        "dai_viet_1800"
       ]
     },
     "wh-565": {
@@ -3589,7 +3660,11 @@
       "area": [
         "oyo_empire",
         "saint_domingue",
-        "great_britain"
+        "great_britain",
+        "portugal_1800",
+        "denmark_norway",
+        "spain_1800",
+        "french_republic"
       ]
     },
     "us-341": {
@@ -3612,7 +3687,8 @@
         "saint_domingue",
         "french_republic",
         "great_britain",
-        "habsburg_1800"
+        "habsburg_1800",
+        "spain_1800"
       ]
     },
     "wh-762": {
@@ -3648,7 +3724,8 @@
       "area": [
         "russia_1800",
         "great_britain",
-        "british_empire_1800"
+        "british_empire_1800",
+        "french_republic"
       ]
     },
     "ru-810": {
@@ -3745,7 +3822,10 @@
     "ru-385": {
       "area": [
         "sweden_1800",
-        "uk_1801"
+        "uk_1801",
+        "russia_1800",
+        "naples_1800",
+        "habsburg_1800"
       ]
     },
     "ru-391": {
@@ -3783,6 +3863,88 @@
     "us-321": {
       "area": [
         "great_britain"
+      ]
+    },
+    "jp-438": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "jp-439": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "cnh-797": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-279": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-456": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-458": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-409": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-462": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-464": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-431": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ko-495": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "ru-359": {
+      "area": [
+        "russia_1800",
+        "septinsular_republic",
+        "french_republic"
+      ]
+    },
+    "ru-458": {
+      "area": [
+        "emirate_of_bukhara"
+      ]
+    },
+    "fl-100": {
+      "area": [
+        "helvetic_republic"
+      ]
+    },
+    "fd-100": {
+      "area": [
+        "helvetic_republic"
+      ]
+    },
+    "wh-739": {
+      "area": [
+        "omani_empire"
       ]
     }
   }
