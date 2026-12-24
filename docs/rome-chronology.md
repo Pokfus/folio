@@ -381,8 +381,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | gladiators: the first show at Rome | 264 BCE | `rm-868` |
 | the munus: the first show at Rome | 264 BCE | `rm-871` |
 | elephants captured from Carthage shown in the Circus (Pliny's year 502 from the founding); not yet a true hunt | 252 BCE | `rm-873` |
-| the Temple of Castor and Pollux: vowed / dedicated (tradition) | 499 BCE / 484 BCE | `rm-894` |
-| the quindecimviri: raised to ten (by tradition) | 367 BCE | `rm-895` |
+| the Temple of Castor and Pollux: vowed / dedicated (tradition) | 499 BCE (Livy) or 496 BCE (Dionysius) / 15 July 484 BCE | `rm-894` |
+| the keepers of the Sibylline Books: raised to ten (by tradition) / to fifteen, probably under Sulla | 367 BCE / 81 BCE | `rm-895` |
 | the pontifex maximus: the first plebeian | 254 BCE | `rm-896` |
 | the College of Pontiffs opened to plebeians / the augurs raised to nine (the Ogulnian law) | 300 BCE | `rm-897`, `rm-898` |
 | the Saturnalia instituted with the temple (tradition, Livy) | 497 BCE | `rm-917` |
@@ -546,7 +546,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Theatre of Pompey: dedicated / the temple inscribed | 55 BCE / 52 BCE | `rm-880` |
 | Decimus Laberius acts at Caesar’s games (47/46 in modern work, 45 in old handbooks) | 46 BCE, probably | `rm-882` |
 | Decimus Laberius died, in the tenth month after Caesar’s murder (Jerome) | c. January 43 BCE | `rm-882` |
-| the Temple of Castor and Pollux restored | 117 BCE | `rm-894` |
+| the Temple of Castor and Pollux rebuilt by Metellus | 117 BCE | `rm-894` |
 | the College of Pontiffs enlarged to fifteen (a dictionary's year) | 81 BCE | `rm-897` |
 | captives sold sub corona: Veii (tradition) / the Veneti | 396 BCE / 56 BCE | `rm-803` |
 | declamation: the censors’ edict on Latin rhetoricians | 92 BCE | `rm-801` |
@@ -1857,7 +1857,7 @@ rm-882: 107; 46; 43
 rm-884: 298; 305; 306
 rm-887: 6; 10; 1770; 1771
 rm-890: 62; 65
-rm-894: 499; 484; 6
+rm-894: 499; 496; 484; 117; 6
 rm-896: 254; 12; 375; 376
 rm-897: 300; 81
 rm-900: 44
