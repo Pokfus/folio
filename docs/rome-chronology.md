@@ -951,6 +951,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
 | the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| the legions: 28 under Augustus, 25 after the loss of three with Varus | 9 CE | `rm-641`, `rm-642` |
 | the Altar of Victory: statue set up / first removed / removed by Gratian / Symmachus’ plea | 29 BCE / 357 CE / 382 CE / 384 CE (Eugenius’ restoration, 393, is disputed) | `rm-607` |
 | the annona militaris: three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
 | the limitanei: the frontier lands law (CTh 7.15.1) | 29 April 409 CE | `rm-690` |
@@ -1630,6 +1631,8 @@ rm-635: 476; 489; 493
 rm-636: 493; 526; 552; 562
 rm-637: 395; 1453
 rm-638: 535; 540; 552; 554
+rm-641: 107; 9 CE
+rm-642: 23
 rm-643: 206
 rm-645: 206
 rm-646: 13; 5
