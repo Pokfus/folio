@@ -1157,6 +1157,12 @@
     "us-773": ["Savanna"], "us-775": ["Savanna"], "us-778": ["United_States_House_of_Representatives"], "us-779": ["United_States_Congress"],
     "us-780": ["Indian_reservation"], "us-782": ["Anderson_shelter"], "us-784": ["Wall_Street"], "us-788": ["Hostis", "Untouchability"],
     "us-791": ["Chōnin"], "us-792": ["Plough"], "us-797": ["Colony"], "us-799": ["Water"],
+    "us-802": ["New_York_City"], "us-803": ["New_York_City"], "us-804": ["The_Emergency_(India)"], "us-808": ["Gustav_Fechner", "The_Emergency_(India)"],
+    "us-814": ["Houston", "Mount_Ida"], "us-815": ["Houston", "New_York_City", "Federation"], "us-816": ["Federation"], "us-817": ["The_Emergency_(India)"],
+    "us-818": ["The_Emergency_(India)"], "us-819": ["Arthur_Evans"], "us-820": ["Arthur_Evans"], "us-822": ["The_Emergency_(India)"], "us-827": ["Latin"],
+    "us-830": ["New_York_City"], "us-832": ["Arthur_Evans"], "us-837": ["Council"], "us-838": ["Latin"], "us-846": ["Simón_Bolívar", "United_States_Pacific_Fleet"],
+    "us-849": ["Memorial_(society)", "Utah", "Gold", "Omaha"], "us-851": ["Diffusion"], "us-854": ["Ebony", "Roman_legion"], "us-855": ["Economic_problem"],
+    "us-856": ["Iron"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
