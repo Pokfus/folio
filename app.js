@@ -918,6 +918,9 @@
     "gr-888": ["Earth", "Power_(statistics)", "Theme_(Byzantine_district)", "Set_(psychology)", "Set_(deity)", "Bronze", "Titan_(moon)", "God"],
     "gr-889": ["Earth", "Devi", "Set_(psychology)", "Set_(deity)", "Rhea_(moon)", "Titan_(moon)", "God"],
     "gr-890": ["Earth", "Water", "Lead_(metal)", "God", "Titan_(moon)", "Gold", "Ivory", "Wheat", "Rhea_(moon)"],
+    "gr-852": ["Abydos,_Egypt", "Galba", "Achaeans"],
+    "gr-851": ["Achaeans"],
+    "gr-854": ["Titus"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
