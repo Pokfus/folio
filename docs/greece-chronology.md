@@ -531,7 +531,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Persian conquest of Ionia | c. 546 – 540 BCE (the pin says c. 540 BCE) | Özyiğit; Dandamayev, Iranica; Nudell (`gr-384`) |
 | Persian conquest of Egypt | 526 or 525 BCE (525 is the traditional date) | Quack’s redating, followed by Wijnsma 2023, 16; Klotz 2015; Bresciani 1998 (`gr-385`) |
 | Darius I | king 522 – 486 BCE; Behistun carved 521 – 519 BCE; Persepolis begun 520 – 515 BCE | Lendering, Livius; Altaweel and Squitieri 2018; Matthews and Fazeli 2022 (`gr-386` – `gr-388`) |
-| Royal Road | Persepolis Fortification tablets 509 – 494 BCE (not 493) | Hallock 1969, 1 (`gr-388`) |
+| Royal Road | Persepolis Fortification tablets 509 – 493 BCE (Hallock 1969 gave 494) | Matthews et al. 2025 (`gr-388`, `gr-725`) |
 | Persian army, Immortals | no year: the cards describe institutions (Herodotus's 1,700,000 only as his claim) | (`gr-389`, `gr-390`) |
 | Scythian campaign | most likely 513 BCE; dates from 520 to 507 BCE proposed | Ivantchik and Shahbazi, Iranica; Lendering (`gr-391`, `gr-393`) |
 | Ionian Revolt | broke out 499 BCE; Sardis burned 498 BCE (499 BCE in the Sardis Expedition essays); Aristagoras killed 497 BCE (497/496 BCE in Badian); Histiaeus sent west 497 BCE; Lade 494 BCE (495 BCE in Badian); Miletus taken 494 BCE; last resistance crushed and the settlement of Artaphernes 493 BCE | Badian, Iranica; Tozzi; Cahill and Greenewalt (`gr-392` – `gr-397`) |
