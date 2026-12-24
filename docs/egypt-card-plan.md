@@ -1557,19 +1557,19 @@ safe.
     eg-798  Presentation of Maat
     eg-799  Smiting scene
     eg-800  Great Royal Wife
-    eg-801  Nitocris
-    eg-802  Iry-pat
+    eg-801  Female pharaoh
+    eg-802  Royal succession
     eg-803  Coregency
     eg-804  Royal harem
     eg-805  Vizier (Ancient Egypt)
     eg-806  Overseer of the Treasury
-    eg-807  Papyrus Lansing
-    eg-808  Overseer of the Granaries
-    eg-809  Tomb of Menna
-    eg-810  The Wilbour Papyrus
+    eg-807  Bureaucracy
+    eg-808  Granary
+    eg-809  Taxation
+    eg-810  Corvée
     eg-811  Legal Code of Hermopolis
     eg-812  Kenbet
-    eg-813  Rhinocolura
+    eg-813  Punishment in ancient Egypt
     eg-814  Metjen
     eg-815  Haty-a
     eg-816  Walls of the Ruler

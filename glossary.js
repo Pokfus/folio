@@ -16645,7 +16645,13 @@ window.GLOSSARY = {
 "Tomb_robbery": "",
 "Tuberculosis": "",
 "Mourning": "",
-"Ancestor_cult": ""
+"Ancestor_cult": "",
+"Bureaucracy": "",
+"Granary": "",
+"Taxation": "",
+"Female_pharaoh": "",
+"Royal_succession": "",
+"Punishment_in_ancient_Egypt": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -32861,7 +32867,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Coregency": ["coregent","co-regency"],
 "Royal_harem": ["ipet nesut","per-khener"],
 "Vizier_(Ancient_Egypt)": ["vizier","tjaty"],
-"Overseer_of_the_Treasury": ["imy-r per-hedj","chief treasurer"],
+"Overseer_of_the_Treasury": ["imy-r per-hedj"],
 "Papyrus_Lansing": ["P. Lansing"],
 "Overseer_of_the_Granaries": ["imy-r shenuty","Overseer of the Double Granary"],
 "TT69": ["Tomb of Menna","Theban Tomb 69"],
@@ -36272,7 +36278,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mourning": ["mourning","mourner","mourners","professional mourners","hired mourners","mourning women"],
 "Ancestor_cult": ["ancestor cult","ancestor cults","ancestor worship","ancestor veneration"],
 "Murder_of_Parmenion": ["murder of Parmenion","killing of Parmenion","assassination of Parmenion","death of Parmenion"],
-"Philotas": ["Philotas son of Parmenion"]
+"Philotas": ["Philotas son of Parmenion"],
+"Bureaucracy": ["bureaucracies"],
+"Granary": ["granaries"],
+"Female_pharaoh": ["female pharaohs","female king of Egypt","female kings of Egypt"],
+"Royal_succession": ["succession to the throne","royal successions"],
+"Punishment_in_ancient_Egypt": ["ancient Egyptian punishment","punishments in ancient Egypt","Egyptian punishments"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53279,7 +53290,13 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tomb_robbery": ["practice","crime","history","egypt","death"],
 "Tuberculosis": ["concept","medicine","science","history"],
 "Mourning": ["practice","religion","history","death"],
-"Ancestor_cult": ["practice","religion","history","concept","family"]
+"Ancestor_cult": ["practice","religion","history","concept","family"],
+"Bureaucracy": ["concept","politics","history","egypt"],
+"Granary": ["building","economy","farming","egypt"],
+"Taxation": ["economy","politics","practice","history","egypt"],
+"Female_pharaoh": ["ruler","women","egypt","kingship"],
+"Royal_succession": ["politics","kingship","concept","egypt"],
+"Punishment_in_ancient_Egypt": ["law","society","history","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

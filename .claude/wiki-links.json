@@ -85697,25 +85697,28 @@
    "status": "ok"
   },
   "eg-801": {
-   "answer": "Nitocris",
-   "title": "Nitocris",
-   "url": "https://en.wikipedia.org/wiki/Nitocris",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "female pharaoh",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-802": {
-   "answer": "iry-pat",
-   "title": "Iry-pat",
-   "url": "https://en.wikipedia.org/wiki/Iry-pat",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "royal succession",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-803": {
    "answer": "coregency",
    "title": "Coregency",
    "url": "https://en.wikipedia.org/wiki/Coregency",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-804": {
    "answer": "royal harem",
@@ -85723,63 +85726,55 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Harem",
-    "Conspiracies in ancient Egypt",
-    "Harem of the Muhammad Ali dynasty",
-    "Harem conspiracy",
-    "Slavery in Egypt"
-   ]
+   "manual": true
   },
   "eg-805": {
    "answer": "vizier",
    "title": "Vizier (Ancient Egypt)",
    "url": "https://en.wikipedia.org/wiki/Vizier_(Ancient_Egypt)",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-806": {
    "answer": "Overseer of the Treasury",
    "title": "Overseer of the treasuries",
    "url": "https://en.wikipedia.org/wiki/Overseer_of_the_treasuries",
-   "via": "search",
-   "status": "search-match"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-807": {
-   "answer": "Papyrus Lansing",
-   "title": "Papyrus Lansing",
-   "url": "https://en.wikipedia.org/wiki/Papyrus_Lansing",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "bureaucracy",
+   "title": "Bureaucracy",
+   "url": "https://en.wikipedia.org/wiki/Bureaucracy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-808": {
-   "answer": "Overseer of the Granaries",
+   "answer": "granary",
+   "title": "Granary",
+   "url": "https://en.wikipedia.org/wiki/Granary",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "eg-809": {
+   "answer": "taxation",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Minmose (overseer of granaries)",
-    "Sobekemsaf (13th Dynasty)",
-    "Joseph's granaries",
-    "Ancient Egypt",
-    "Khnumhotep and Niankhkhnum"
-   ]
-  },
-  "eg-809": {
-   "answer": "Tomb of Menna",
-   "title": "TT69",
-   "url": "https://en.wikipedia.org/wiki/TT69",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Tomb of Menna"
+   "manual": true
   },
   "eg-810": {
-   "answer": "Wilbour Papyrus",
-   "title": "Wilbour Papyrus",
-   "url": "https://en.wikipedia.org/wiki/Wilbour_Papyrus",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "corvée",
+   "title": "Corvée",
+   "url": "https://en.wikipedia.org/wiki/Corv%C3%A9e",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-811": {
    "answer": "Legal Code of Hermopolis",
@@ -85787,43 +85782,39 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Slavery in ancient Egypt",
-    "Moses",
-    "Border control",
-    "Passport",
-    "Nabataean inscriptions"
-   ]
+   "manual": true
   },
   "eg-812": {
    "answer": "kenbet",
-   "title": "Kerma",
-   "url": "https://en.wikipedia.org/wiki/Kerma",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Kenbet"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-813": {
-   "answer": "Rhinocolura",
-   "title": "Rhinocorura",
-   "url": "https://en.wikipedia.org/wiki/Rhinocorura",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Rhinocolura"
+   "answer": "punishment in ancient Egypt",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-814": {
    "answer": "Metjen",
    "title": "Metjen",
    "url": "https://en.wikipedia.org/wiki/Metjen",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-815": {
    "answer": "haty-a",
    "title": "Haty-a",
    "url": "https://en.wikipedia.org/wiki/Haty-a",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-816": {
    "answer": "Walls of the Ruler",
