@@ -864,10 +864,13 @@ Filled batch by batch, from the source each row names.
 | Assassination of Archduke Franz Ferdinand / Austria-Hungary declares war on Serbia | 28 June 1914 / 28 July 1914 CE | Fay; Myers; Library of Congress (`wh-873`) |
 | July Crisis: murder / blank cheque / ultimatum / Russian general mobilisation / Britain at war | 28 June / 5–6 July / 23 July / 30 July / 4 August 1914 CE | Fay; Collected Diplomatic Documents (`wh-874`) |
 | Schlieffen Plan: memorandum dated / finished (O’Neil) / German troops enter Belgium / stopped at the Marne | December 1905 / February 1906 / 4 August 1914 / 5–12 September 1914 CE | the memorandum (GHDI); O’Neil; Collected Diplomatic Documents; National Army Museum (`wh-875`) |
-| Western Front: fought / Race to the Sea / Hundred Days | August 1914 – 11 November 1918 / late September – November 1914 / 8 August – 11 November 1918 CE | National Army Museum; Canadian War Museum (`wh-876`) |
-| First Battle of the Marne: National Army Museum / Musée de l'Armée | 5 – 12 September 1914 / 6 – 11 September 1914 CE | the two museums (`wh-878`) |
-| Battle of Verdun: fought | 21 February – 18 December 1916 CE | the Mémorial de Verdun (`wh-879`) |
-| Battle of the Somme: fought | 1 July – 18 November 1916 CE | Canadian War Museum (`wh-880`) |
+| Western Front: trench line formed / final Allied offensive / armistice | September – November 1914 / 8 August 1918 / 11 November 1918 CE | Gaudet; Powell; Veterans Affairs Canada (`wh-876`) |
+| Western Front: length | over 600 kilometres / about 700 kilometres | National Army Museum; Saint-Fuscien (`wh-876`) |
+| Trench warfare: Petersburg / Russo-Japanese War / Western Front | 1864 / 1904 – 1905 / from autumn 1914 CE | National Park Service; Dykstra; National Army Museum (`wh-877`) |
+| Trench warfare: Canadian spell in the front line | 4 to 6 days, then equal spells behind | Canadian War Museum (`wh-877`) |
+| First Battle of the Marne: first clashes to the Aisne / general attack / French army’s own dating | 5 – 12 September 1914 / 6 September 1914 / 6 – 11 September 1914 CE | National Army Museum; Saint-Fuscien; Musée de l’Armée (`wh-878`) |
+| Battle of Verdun: fought / Fort Douaumont lost, retaken | 21 February – 18 December 1916 / 25 February, 24 October 1916 CE | the Mémorial de Verdun (`wh-879`) |
+| Battle of the Somme: fought / first tanks | 1 July – 18 November 1916 / 15 September 1916 CE | the centenary programme; National Army Museum (`wh-880`) |
 | Gallipoli campaign: first naval bombardment / attempt on the strait / landings / evacuation | 19 February 1915 / 18 March 1915 / 25 April 1915 / 19 December 1915 – 9 January 1916 CE | the Gallipoli Association; the National Army Museum; Winter (`wh-881`) |
 | Eastern Front: Russian army crosses into East Prussia / Gorlice-Tarnów / Brusilov offensive / Treaty of Brest-Litovsk signed | 17 August 1914 / May 1915 / 4 June 1916 / 3 March 1918 CE | Walsh; LeMO; Jones; the treaty text (`wh-882`) |
 | Unrestricted submarine warfare: war zone proclaimed / <i>Sussex</i> pledge / resumption | 4 February 1915 (effective 18 February) / 4 May 1916 / 1 February 1917 (announced 31 January) CE | FRUS; the Office of the Historian (`wh-883`) |
