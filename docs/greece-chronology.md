@@ -1483,7 +1483,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Hecatomb: Athenian accounts for the Panathenaic hecatomb | 410/409 BCE | IG I³ 375, Attic Inscriptions Online (`gr-972`) |
 | Greek priesthood: Priestess of Athena Nike, first known post open to all Athenian women | c. 450 or c. 438 BCE | AIO 314, Attic Inscriptions Online; agrees with gr-504 (`gr-974`) |
 | Temenos: Athenian decree leasing the plot of Neleus and Basile | 418/417 BCE | IG I³ 84, in BMCR 2012.07.16 and Ekroth 2024 (`gr-975`) |
-| votive offering: Silver recast | For a healing hero at Athens, 220/219 BCE | the card’s own sources (`gr-976`) |
+| votive offering: Gifts melted | Silver ones, for a hero’s new jug, Athens, 220/219 BCE | the card’s own sources (`gr-976`) |
 | oracle: Last to close | Delphi, by order of a Christian emperor, 390/391 CE | the card’s own sources (`gr-977`) |
 | Theodosius closes the Delphic oracle | 390/391 CE | Nissinen, Ancient Prophecy (2017), 225 (`gr-978`) |
 | Third Sacred War | 356–346 BCE | Hellenic Ministry of Culture, “Sacred Wars” (`gr-978`) |
