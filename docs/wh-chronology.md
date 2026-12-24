@@ -747,11 +747,11 @@ Filled batch by batch, from the source each row names.
 | Storming of the Bastille: stormed / anniversary fête / holiday law | 14 July 1789 / 14 July 1790 / 6 July 1880 CE | Musée Carnavalet; Library of Congress (`wh-758`) |
 | Declaration of the Rights of Man: voted / royal assent / in constitution | 20 – 26 August 1789 / 5 October 1789 / 3 September 1791 CE | Élysée; Library of Congress; Anderson (`wh-759`) |
 | Reign of Terror: Tribunal / Committee / Law of Suspects / Prairial law / 9 Thermidor / Robespierre executed | 10 March 1793 / 6 April 1793 / 17 September 1793 / 10 June 1794 / 27 July 1794 / 28 July 1794 CE | Parcours Révolution; the Convention’s decrees; EBSCO (`wh-760`) |
-| Maximilien Robespierre: lived / Terror speech / Supreme Being (10 June in one article) / Prairial law | 6 May 1758 – 28 July 1794 / 5 February 1794 / 8 June 1794 / 10 June 1794 CE | Jones and Macdonald; Maitron; Mark (`wh-761`) |
-| Napoleon: lived / Brumaire / empire declared / abdications | 15 August 1769 – 5 May 1821 / 9 – 10 November 1799 / 18 May 1804 / April 1814 and 22 June 1815 CE | Broers; the Fondation Napoléon (`wh-762`) |
-| Napoleonic Wars: museum dating / Second Treaty of Paris | 1803 – 1815 / 20 November 1815 CE | Royal Museums Greenwich; National Army Museum (`wh-763`) |
-| Napoleonic Code: voted in parts / promulgated / renamed | March 1803 – March 1804 / 21 March 1804 / 1807 CE (2,281 articles) | Delage (`wh-764`) |
-| Battle of Waterloo: campaign / battle | 15 – 18 June / 18 June 1815 CE | National Army Museum (`wh-765`) |
+| Maximilien Robespierre: born / joined the Committee / Terror speech / Supreme Being festival / Prairial law / died | 6 May 1758 / 27 July 1793 / 5 February 1794 / 8 June 1794 / 10 June 1794 / 28 July 1794 CE | Jones and Macdonald; Archontology; Parcours Révolution (`wh-761`) |
+| Napoleon: born / Brumaire / empire proclaimed / abdications / died | 15 August 1769 / 9 – 10 November 1799 / 18 May 1804 / 6 April 1814 and 22 June 1815 / 5 May 1821 CE | Encyclopedia of World Biography; Château de Fontainebleau; Lugli et al. (`wh-762`) |
+| Napoleonic Wars: Britain declares war / Austerlitz / Leipzig / Waterloo / Second Treaty of Paris | May 1803 / 2 December 1805 / 16 – 19 October 1813 / 18 June 1815 / 20 November 1815 CE | International Encyclopedia of the Social Sciences; National Army Museum; Encyclopedia.com, Treaties of Paris (`wh-763`) |
+| Napoleonic Code: drafted / promulgated / rule on employers’ word dropped / slavery beside it ends / marital power ends | August 1800 – January 1801 / 21 March 1804 / 1868 / 1848 / 1938 CE (2,281 articles) | Department of Justice Canada; Halpérin; Scalise (`wh-764`) |
+| Battle of Waterloo: Ligny / battle / Napoleon abdicates | 16 June / 18 June / 22 June 1815 CE (first attack about 11:30 AM, Prussians about 4:30 PM) | National Army Museum; Siborne; Encyclopedia of World Biography (`wh-765`) |
 | Congress of Vienna: met / secret treaty / slave trade declaration / Final Act | September 1814 – June 1815 / 3 January 1815 / 8 February 1815 / 9 June 1815 CE | Sluga; Webster; Lesaffer (`wh-766`) |
 | Haitian Revolution: rising / emancipation (Sonthonax) / abolition (Convention) / Vertières / independence | 22 August 1791 / 29 August 1793 / 4 February 1794 / 18 November 1803 / 1 January 1804 CE | Eddins; Assemblée nationale; Fick (`wh-767`) |
 | Toussaint Louverture: born / joined France / constitution / seized / died | c. 1743 (sources 1737 – 1756) / May or June 1794 / July 1801 / June 1802 / 7 April 1803 CE | Girard; Hazareesingh; Fick (`wh-768`) |
@@ -1695,11 +1695,11 @@ wh-757: 5; 1789; 14; 21; 1792; 9; 1799
 wh-758: 14; 1789; 98
 wh-759: 20; 26; 1789; 5; 3; 1791; 17
 wh-760: 17; 1793; 27; 1794; 9; 40,000
-wh-761: 6; 1758; 27; 1793; 1794; 28
-wh-762: 15; 1769; 9; 10; 1799; 18; 1804; 5; 1821
-wh-763: 1803; 20; 1815; 900,000; 1.7
-wh-764: 1800; 1801; 21; 1804; 1807; 2,281
-wh-765: 18; 1815; 72,000; 68,000
+wh-761: 1758; 27; 1793; 5; 1794; 28
+wh-762: 15; 1769; 9; 10; 1799; 18; 1804; 22; 1815; 5; 1821
+wh-763: 1803; 2; 1805; 16; 19; 1813; 18; 20; 1815; 800,000; 1 million
+wh-764: 1800; 1801; 21; 1804; 2,281
+wh-765: 18; 1815; 4; 30; 22,000; 40,000
 wh-766: 1814; 1815
 wh-767: 1791; 1793; 1803; 1804
 wh-768: 1743; 1794; 1801; 1803
