@@ -1171,6 +1171,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
+| Earth's circumference: Measured by | Eratosthenes, c. 276 – 195 BCE | D. R. Dicks, “Eratosthenes,” in Complete Dictionary of Scientific Biography (Detroit:… (`gr-825`) |
+| Earth's circumference: His result | Eratosthenes made it 250,000 or 252,000 stades | D. R. Dicks, “Eratosthenes,” in Complete Dictionary of Scientific Biography (Detroit:… (`gr-825`) |
+| Earth's circumference: True figure | About 40,000 km, just under 25,000 miles | D. R. Dicks, “Eratosthenes,” in Complete Dictionary of Scientific Biography (Detroit:… (`gr-825`) |
+| Eratosthenes: Birth | c. 276 – 273 BCE, though some put it earlier, Cyrene, in what is now Libya | “Eratosthenes,” Suda epsilon 2898, in Suda On Line: Byzantine Lexicography (`gr-824`) |
+| Eratosthenes: Death | c. 195 – 194 BCE (aged 80 in the Suda), Alexandria, Egypt | “Eratosthenes,” Suda epsilon 2898, in Suda On Line: Byzantine Lexicography (`gr-824`) |
+| Apollonius of Perga: Birth | said to be 246 – 221 BCE, Perga, southern Asia Minor | G. J. Toomer, “Apollonius of Perga,” in Complete Dictionary of Scientific Biography… (`gr-822`) |
+| Apollonius of Perga: Active | late 3rd – early 2nd century BCE | G. J. Toomer, “Apollonius of Perga,” in Complete Dictionary of Scientific Biography… (`gr-822`) |
 | Archimedes' principle: Worked out | before 212 BCE, by Archimedes of Syracuse | Marshall Clagett, “Archimedes,” in Complete Dictionary of Scientific Biography (Charles… (`gr-820`) |
 | Archimedes' principle: Greek text found | 1906 CE, under the writing of a prayer book | William Noel, “Archimedes and Company,” British Academy Review 10 (2007): 46–48 (`gr-820`) |
 | Archimedes' principle: Written in | On Floating Bodies, Book 1 | Marshall Clagett, “Archimedes,” in Complete Dictionary of Scientific Biography (Charles… (`gr-820`) |
@@ -1236,8 +1243,9 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Aetia: Books 1–2 | c. 270 BCE, by the usual dating | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
 | Aetia: Books 3–4 | from 245 BCE at the earliest | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
 | Aetia: Length | 4 books, about 4,000 to 6,000 lines | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
-| siege of Syracuse (213–212 BCE): Date | 213 – 212 BCE | Polybius, The Histories 7.2–8, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-821`) |
-| conic section: Credited | c. 360 – 350 BCE | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921),… (`gr-823`) |
+| siege of Syracuse (213–212 BCE): Date | 213 – 212 BCE | Pavel Nývlt, “Livy’s Use of Thucydides in His Account of the Siege of Syracuse,”… (`gr-821`) |
+| conic section: First used | c. 360 – 350 BCE, credited to Menaechmus | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921),… (`gr-823`) |
+| conic section: Kepler’s law | 1609 CE, planets move in ellipses | Daniel A. Di Liscia, “Johannes Kepler,” in The Stanford Encyclopedia of Philosophy, ed.… (`gr-823`) |
 | Aristarchus of Samos: Ptolemy’s date | 281 – 280 BCE | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
 | Aristarchus of Samos: Recent reading | 280 – 279 BCE | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
 | Hipparchus of Nicaea: Observed | 161 – 126 BCE | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921),… (`gr-828`) |
@@ -2355,7 +2363,8 @@ gr-819: 287; 212
 gr-820: 212; 1906
 gr-821: 213; 212
 gr-822: 246; 221
-gr-823: 360; 350
+gr-823: 360; 350; 1609
+gr-824: 276; 195
 gr-826: 281; 280; 279
 gr-828: 161; 126
 gr-829: 129; 128

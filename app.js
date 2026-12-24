@@ -934,6 +934,11 @@
     "gr-860": ["Perseus_(mythology)"],
     "gr-856": ["Battle_of_Thermopylae"],
     "gr-859": ["Achaeans"],
+    "gr-821": ["Hippocrates", "Claudius", "Siege_of_Syracuse_(414–413_BCE)"],
+    "gr-822": ["Ptolemy_I_Soter"],
+    "gr-823": ["Apollonius_of_Rhodes"],
+    "gr-824": ["Zeno_(emperor)"],
+    "gr-825": ["Earth", "Cyrene"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
