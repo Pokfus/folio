@@ -1290,6 +1290,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
+| mixed constitution: Key text | Polybius’s Histories, Book 6 | Frank W. Walbank, “A Greek Looks at Rome: Polybius VI Revisited,” Scripta Classica… (`gr-866`) |
 | Pyrrhus of Epirus: Birth | 319 or 318 BCE | Matthew D. Turner, Michael J. Lawson and Kevin D. Smith, “‘The Terrors of Kingly Power’:… (`gr-846`) |
 | Pyrrhus of Epirus: King of Epirus | c. 306 – 302 BCE, again from c. 297 BCE | William Smith, ed., “Pyrrhus,” in Dictionary of Greek and Roman Biography and Mythology,… (`gr-846`) |
 | Pyrrhus of Epirus: Held Macedonia | 288 BCE and 274 BCE, each time briefly | Yuri N. Kuzmin, “After Pyrrhos: The Antigonids and the Last Aiakids (272–230s BC),”… (`gr-846`) |
@@ -1353,15 +1354,18 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Polybius: At Carthage | 146 BCE, beside Scipio Aemilianus | Polybius, Histories 1.1, 12.27, 32.9–10 and 39.5–16, trans. Evelyn S. Shuckburgh… (`gr-865`) |
 | Polybius: Death | c. 118 BCE (age 82) | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-865`) |
 | Polybius: Main work | Histories, 40 books on the rise of Rome | F. W. Walbank, “A Greek Looks at Rome: Polybius VI Revisited,” Scripta Classica… (`gr-865`) |
-| Delos: Granted (EFA) | 167 BCE | École française d’Athènes, “8. Delos – a chronology,” accessed 23 October 2026, (`gr-867`) |
-| Delos: Granted (WHE) | 166 BCE | Mark Cartwright, “Delos,” World History Encyclopedia, accessed 23 October 2026, (`gr-867`) |
-| Delos: Sacked | 88 BCE | École française d’Athènes, “8. Delos – a chronology,” accessed 23 October 2026, (`gr-867`) |
-| bequest of Attalus III: Willed to Rome | 133 BCE | Strabo, Geography 13.4.2, Loeb Classical Library edition (1928), LacusCurtius, (`gr-868`) |
-| bequest of Attalus III: Revolt | 133 – 129 BCE | Strabo, Geography 13.4.2, Loeb Classical Library edition (1928), LacusCurtius, (`gr-868`) |
-| Mithridatic Wars: Start | 89 BCE | Appian, The Mithridatic Wars 21–23, trans. Horace White, Livius.org, (`gr-869`) |
-| Mithridatic Wars: End | 63 BCE | Appian, The Mithridatic Wars 21–23, trans. Horace White, Livius.org, (`gr-869`) |
-| siege of Athens: Besieged | 87 – 86 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-870`) |
-| siege of Athens: Taken | 1 March 86 BCE | John Rickard, “Siege of Piraeus, autumn 87 – spring 86 B.C.,” History of War, 11 December… (`gr-870`) |
+| Delos: Free port | 167 or 166 BCE, under Athens | Eliza Gettel, “Recognizing the Delians Displaced after 167/6 BCE,” Humanities 7, no. 4… (`gr-867`) |
+| Delos: First sack | 88 BCE, by troops of Mithridates VI | École française d’Athènes, “8. Delos – a chronology,” accessed 24 December 2026 (`gr-867`) |
+| Delos: Second sack | 69 BCE, by pirates | UNESCO World Heritage Centre, “Delos,” accessed 24 December 2026 (`gr-867`) |
+| bequest of Attalus III: Willed to Rome | 133 BCE, at the king’s death | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-868`) |
+| bequest of Attalus III: Revolt | 133 or 132 – 129 BCE, under Aristonicus | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-868`) |
+| bequest of Attalus III: Settled | 129 – 126 BCE, by Manius Aquillius | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-868`) |
+| Mithridatic Wars: Start | 89 BCE, Asia Minor | Brian C. McGing, “Mithridates VI,” Encyclopaedia Iranica, published 15 July 2009 (`gr-869`) |
+| Mithridatic Wars: Massacre | 88 BCE, Romans and Italians in Asia | Brian C. McGing, “Mithridates VI,” Encyclopaedia Iranica, published 15 July 2009 (`gr-869`) |
+| Mithridatic Wars: First peace | 85 BCE, Dardanus | Brian C. McGing, “Mithridates VI,” Encyclopaedia Iranica, published 15 July 2009 (`gr-869`) |
+| Mithridatic Wars: End | 63 BCE, death of Mithridates VI | Brian C. McGing, “Mithridates VI,” Encyclopaedia Iranica, published 15 July 2009 (`gr-869`) |
+| siege of Athens (87–86 BCE): Date | 87 – 86 BCE | Inger N. I. Kuin, “Sulla and the Invention of Roman Athens,” Mnemosyne 71, no. 4 (2018):… (`gr-870`) |
+| siege of Athens (87–86 BCE): City taken | 1 March 86 BCE, around midnight | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-870`) |
 | Thessalonica: Founding | c. 316 – 315 BCE, by Cassander | Theodosia Stefanidou-Tiveriou, “Thessaloniki from Cassander to Galerius,” Aristotle… (`gr-871`) |
 | Thessalonica: Roman capital | from 148 BCE, of Macedonia | Theodosia Stefanidou-Tiveriou, “Thessaloniki from Cassander to Galerius,” Aristotle… (`gr-871`) |
 | Thessalonica: Free city | 42 BCE, after the Battle of Philippi | Theodosia Stefanidou-Tiveriou, “Thessaloniki from Cassander to Galerius,” Aristotle… (`gr-871`) |
@@ -2424,9 +2428,9 @@ gr-862: 167; 149; 148
 gr-863: 146
 gr-864: 146; 44
 gr-865: 167; 150; 146
-gr-867: 167; 166; 88
-gr-868: 133; 129
-gr-869: 89; 63
+gr-867: 167; 166; 88; 69
+gr-868: 133; 129; 126
+gr-869: 89; 88; 85; 63
 gr-870: 87; 86
 gr-871: 316; 148; 42
 gr-872: 48
