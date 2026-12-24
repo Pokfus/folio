@@ -1000,6 +1000,7 @@
     "wh-768": ["Cell_(biology)", "Plantations_in_the_American_South"], "wh-769": ["New_Carthage", "Sucre", "Valencia"], "wh-770": ["Sucre"],
     "wh-771": ["Hera"], "wh-772": ["Caste_system_in_India"], "wh-780": ["Plantations_in_the_American_South"], "wh-782": ["Overseer"],
     "wh-785": ["Congo_River", "Gnaeus_Julius_Agricola"], "wh-786": ["Wellington"], "wh-791": ["Abraham"], "wh-794": ["Helen_of_Troy"],
+    "wh-797": ["Iron"], "wh-798": ["Pulse_(legume)"], "wh-799": ["Savanna", "Sirius", "Great_Britain"], "wh-800": ["Ancient_Egypt"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
