@@ -763,10 +763,10 @@ Filled batch by batch, from the source each row names.
 | Liberalism (concept, undatable): Locke’s <i>Two Treatises</i> printed / ‘liberal’ as a political name in Spain / Mill’s <i>On Liberty</i> | 1689 / about 1810 / 1859 CE | Uzgalis; García Godoy; Mill (`wh-774`) |
 | Nationalism (concept, undatable): takes shape in Europe / Italy united / Germany united / Wilson’s Fourteen Points | by the 1790s / 1861 / 1871 / 8 January 1918 CE | Ford; Baycroft; Wilson (`wh-775`) |
 | Industrial Revolution: usual span (a convention) / Ashton's title / Toynbee's lectures | 1760 – 1840 / 1760 – 1830 / October 1881 – May 1882 CE | Toynbee; Schrumpf (`wh-776`) |
-| British Agricultural Revolution: Kerridge's dating / Overton's dating | 1560 – 1767 / c. 1750 – 1850 CE | Overton (`wh-777`) |
+| British Agricultural Revolution: an early dating / a middle dating / a later dating | 1560 – 1767 / c. 1660 – 1760 / c. 1750 – 1850 CE | Kerridge in Overton; Munro; Overton (`wh-777`) |
 | Enclosure (England and Wales): first recorded / main wave by act / General Act | late 12th century / 1750 – 1830 / 1801 CE | Reed; Heldring, Robinson and Vollmer; Slater (`wh-778`) |
 | Steam engine: Hero’s device / Savery’s patent / Newcomen’s engine / Watt’s patent | 1st century / 25 July 1698 / 1712 / 5 January 1769 CE | British Library; Smiles; Ashworth; Russell (`wh-779`) |
-| James Watt: born / condenser patent / partnership with Boulton / died | 19 January 1736 / 5 January 1769 / 1 June 1775 / 25 August 1819 CE | Smiles; Russell; Dick (`wh-780`) |
+| James Watt: born / condenser patent / partnership with Boulton / died | 19 January 1736 (Old Style) / 5 January 1769 / 1 June 1775 / 25 August 1819 CE | Tann; Russell; Smiles (`wh-780`) |
 | Spinning jenny: invented (Baines) / (Arkwright) / patented | c. 1764 / 1767 / July 1770 CE | Baines; Allen; Monaghan (`wh-781`) |
 | Factory system: Derby silk mill built / Cromford mill begun / Factory Act with inspectors | c. 1717 – 1721 / August 1771 / 1833 CE | Derbyshire HER; Derwent Valley Mills; Burns (`wh-782`, `undatable`) |
 | Coal mining: regular fuel in Xinjiang / Mines Act / British peak / world output over 9 billion tonnes | about 3,600 years ago / 1842 / 1913 / 2024 CE | Qiu et al.; National Coal Mining Museum; Ritchie; Dawn (`wh-783`, `undatable`) |
