@@ -159,14 +159,18 @@ const SETTINGS = {
       return scale(scene, Math.max) <= .5 && scale(subject, Math.min) <= .5 ? src[1] : "";
     });
     check("Spark passes a finished collection and follows Home's order", await art() === "geo-world");
+    const edge = () => page.locator("#b-review").evaluate((el) => getComputedStyle(el).boxShadow);
+    const worldEdge = await edge();
     await fold.click();
     check("a subdeck with new cards brings back its collection's illustration", await art() === "egypt");
+    check("Egypt has its own banner edge", await edge() !== worldEdge);
     for (const width of [981, 980, 768, 641, 640, 320, 390]) {
       await page.setViewportSize({ width, height: 844 });
       check("Spark fits the high-resolution scene and keeps Egypt clear of the counts at " + width, await art() === "egypt");
     }
     await fold.click();
     check("folding the deck restores the next illustration on the phone", await art() === "geo-world");
+    check("folding restores the world banner edge", await edge() === worldEdge);
     for (const [id, next] of [["geo-world", "astro"], ["astro", "book"]]) {
       await page.locator('.active-deck[data-review="' + id + '"]').dispatchEvent("contextmenu");
       await page.locator('.dm-item[data-act="skip"]').dispatchEvent("click");

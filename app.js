@@ -34037,26 +34037,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   // Only shipped collection ids can name a file. A custom deck, an unillustrated
   // collection or an empty day gets the book without looking further down the list.
-  const SPARK_STUDY_ART = new Set([
-    "col-8", "egypt", "col-13", "col-40", "ww2", "col-41", "col-42", "china", "japan", "korea",
-    "col-43", "france", "mesopotamia", "ww1", "coldwar", "vikingage",
-    "geo-world", "flags", "geo-us", "geo-china", "geo-russia", "geo-india", "geo-japan", "geo-europe",
-    "geo-asia", "geo-africa", "geo-north-america", "geo-south-america", "geo-oceania", "geo-states",
-    "psych", "bio", "paleo", "astro", "econ",
+  // The embossed edge uses a darker shade of each scene's lower fifth,
+  // averaged across the phone, tablet and desktop artwork.
+  const SPARK_STUDY_EDGES = new Map([
+    ["col-8", "#05576C"], ["egypt", "#8C4717"], ["col-13", "#112C66"],
+    ["col-40", "#5B1129"], ["ww2", "#064752"], ["col-41", "#054D7A"],
+    ["col-42", "#658A9E"], ["china", "#00423C"], ["japan", "#161245"],
+    ["korea", "#044C60"], ["col-43", "#662046"], ["france", "#468227"],
+    ["mesopotamia", "#863F20"], ["ww1", "#1F344F"], ["coldwar", "#1E6791"],
+    ["vikingage", "#052D3D"], ["geo-world", "#014A51"], ["flags", "#195F30"],
+    ["geo-us", "#8A331C"], ["geo-china", "#238073"], ["geo-russia", "#255F90"],
+    ["geo-india", "#024D60"], ["geo-japan", "#763057"], ["geo-europe", "#145633"],
+    ["geo-asia", "#95421B"], ["geo-africa", "#491130"], ["geo-north-america", "#065065"],
+    ["geo-south-america", "#0B543A"], ["geo-oceania", "#086680"], ["geo-states", "#68231B"],
+    ["psych", "#3B1F79"], ["bio", "#005243"], ["paleo", "#5F1A19"],
+    ["astro", "#13145D"], ["econ", "#66192F"], ["book", "#621139"],
   ]);
   function sparkStudyPaths(id) {
-    const file = (SPARK_STUDY_ART.has(id) ? id : "book") + ".webp";
+    const file = (SPARK_STUDY_EDGES.has(id) ? id : "book") + ".webp";
     const path = (layer) => "spark/study/" + layer + "/" + file;
     return { phone: path("phone"), tablet: path("tablet"), desktop: path("desktop"), subject: path("subject") };
   }
-  function sparkStudyArt(pile) {
+  function sparkStudyId(pile) {
     // A subdeck belongs to its collection. A folded personal group can contain several.
     const collection = isGroupId(pile.firstEntry)
       ? cardCollectionRoot(pile.ids[0])
       : rootCollectionOf(NODE_BY_ID[pile.firstEntry]);
+    return collection && SPARK_STUDY_EDGES.has(collection.id) ? collection.id : "book";
+  }
+  function sparkStudyArt(id) {
     // Let the browser switch scenery on rotation. The subject fits independently
     // so the title or the extra lines on an empty day can never crop it.
-    const art = sparkStudyPaths(collection && collection.id);
+    const art = sparkStudyPaths(id);
     return `<picture class="study-scene" aria-hidden="true">
         <source media="(max-width:640px)" srcset="${art.phone}">
         <source media="(max-width:980px)" srcset="${art.tablet}">
@@ -34996,6 +35008,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const reviewDone = rvState(pile).done;
     const reviewWon = rvState(pile).won;
     // first-run hero: one sentence of purpose and a single way in — the normal banner takes over after the first card
+    const studyId = fresh ? null : sparkStudyId(pile);
     const bannerHTML = fresh
       ? `<button class="banner rv-banner hero" id="b-review" style="--tile:${esc(reviewHue())}">
           <div class="body">
@@ -35021,7 +35034,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          limits, Skip today, colour), but the banner starts no session since the Start button went and no
          other control reaches the pooled review, so the sheet set options nothing could use. With nothing
          to open, the tab stop went too; the role and label stay so the group still names itself. */
-      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())}">${rvBannerInner(pile)}</div>`;
+      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())};--study-edge:${SPARK_STUDY_EDGES.get(studyId)}">${rvBannerInner(pile, studyId)}</div>`;
     /* THE BANNER REDRAWS WHEN A ROW IS FOLDED (Oct 2026, on request): its figures are the figures on screen
        (listPiles), and a fold changes which those are without rebuilding the page. The element itself is
        kept — the tour points at it — and only what is inside is replaced.
@@ -35031,14 +35044,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const rb = root.querySelector("#b-review"), rg = root.querySelector(".review-group");
       if (!rb || rb.classList.contains("hero")) return;
       const p = listPiles(), st = rvState(p);
-      rb.innerHTML = rvBannerInner(p);
+      const id = sparkStudyId(p);
+      rb.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(id));
+      rb.innerHTML = rvBannerInner(p, id);
       rb.querySelectorAll(".xp[data-pct]").forEach((x) => { const f = x.querySelector(".xp-fill"); if (f) f.style.width = x.dataset.pct + "%"; });
       rb.classList.toggle("done", st.done); rb.classList.toggle("won", st.won);
       if (rg) { rg.classList.toggle("rv-done", st.done); rg.classList.toggle("rv-won", st.won); }
     }
-    function rvBannerInner(pile) {
+    function rvBannerInner(pile, id) {
       const pileN = pile.nw + pile.lr + pile.rv, st = rvState(pile);
-      return `${sparkStudyArt(pile)}${doneMarkHTML(st.done, st.won)}
+      return `${sparkStudyArt(id)}${doneMarkHTML(st.done, st.won)}
           ${/* The big gold numeral is GONE (Aug 2026, on request), and `pileBadgeMarkup` with it. It
                 carried the day's whole pile and nothing on the banner said so — the three counts below it
                 already break the same total into New / Learning / Review, which is the answer a reader is

@@ -11330,7 +11330,7 @@ body[data-theme="spark"] .spark-stats .spark-level::before{
 body[data-theme="spark"] .banners{gap:30px;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
   --sky:#0A42B5; --sky-2:var(--daily-blue); --sky-rose:#FFB4CC; --sky-blue:#85EBFF; --sky-green:#89FFBB;
-  border:0; box-shadow:0 5px 0 var(--spark-depth); color:#FFF;
+  border:0; box-shadow:0 5px 0 var(--study-edge,var(--spark-depth)); color:#FFF;
   padding:28px 3.7% 32px; border-radius:26px; min-height:256px;
   align-items:center; overflow:hidden; transform:none;
 }
