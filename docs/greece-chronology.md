@@ -1223,18 +1223,23 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Pyrrhus of Epirus: King of Epirus | 306 – 302 and 297 – 272 BCE | Jona Lendering, “Pyrrhus (2),” Livius.org, accessed 23 October 2026, (`gr-846`) |
-| Pyrrhus of Epirus: King of Macedon | 288 – 284 and 273 – 272 BCE | Jona Lendering, “Pyrrhus (2),” Livius.org, accessed 23 October 2026, (`gr-846`) |
-| Pyrrhus of Epirus: Died | 272 BCE | Jona Lendering, “Pyrrhus (2),” Livius.org, accessed 23 October 2026, (`gr-846`) |
-| Pyrrhic War: Fought | 280 – 275 BCE | Jona Lendering, “Pyrrhus (2),” Livius.org, accessed 23 October 2026, (`gr-847`) |
-| Pyrrhic War: In Sicily | 278 – 276 BCE | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
+| Pyrrhus of Epirus: Birth | 319 or 318 BCE | Matthew D. Turner, Michael J. Lawson and Kevin D. Smith, “‘The Terrors of Kingly Power’:… (`gr-846`) |
+| Pyrrhus of Epirus: King of Epirus | c. 306 – 302 BCE, again from c. 297 BCE | William Smith, ed., “Pyrrhus,” in Dictionary of Greek and Roman Biography and Mythology,… (`gr-846`) |
+| Pyrrhus of Epirus: Held Macedonia | 288 BCE and 274 BCE, each time briefly | Yuri N. Kuzmin, “After Pyrrhos: The Antigonids and the Last Aiakids (272–230s BC),”… (`gr-846`) |
+| Pyrrhus of Epirus: War in the west | 280 – 275 BCE | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-846`) |
+| Pyrrhus of Epirus: Death | 272 BCE, Argos, Peloponnese | Matthew D. Turner, Michael J. Lawson and Kevin D. Smith, “‘The Terrors of Kingly Power’:… (`gr-846`) |
+| Pyrrhic War: Start | 280 BCE, Battle of Heraclea | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
+| Pyrrhic War: Costly victory | 279 BCE, Battle of Asculum | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
+| Pyrrhic War: End | 275 BCE, Battle of Beneventum | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
 | Pyrrhic War: Tarentum falls | 272 BCE | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-847`) |
-| symploke: Dated from | 217 BCE | Colin Bailey, review of Philip V of Macedon in Polybius’ Histories: Politics, History,… (`gr-848`) |
-| symploke: Ends at | 168 BCE | Colin Bailey, review of Philip V of Macedon in Polybius’ Histories: Politics, History,… (`gr-848`) |
-| Illyrian Wars: Start | 229 BCE | Polybius, The Histories 2.2–12, trans. W. R. Paton, Loeb Classical Library, vol. 1… (`gr-849`) |
-| Illyrian Wars: End | 219 BCE | Polybius, The Histories 2.2–12, trans. W. R. Paton, Loeb Classical Library, vol. 1… (`gr-849`) |
-| First Macedonian War: Start | 214 BCE | Polybius, The Histories 7.9, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-850`) |
-| First Macedonian War: End | 205 BCE | Polybius, The Histories 7.9, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-850`) |
+| symploke: First seen | 217 BCE, Peace talks at Naupactus | Polybius, Histories 5.101–105, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-848`) |
+| symploke: Completed | 168 BCE, Defeat of King Perseus of Macedon | Colin Bailey, review of Philip V of Macedon in Polybius’ Histories: Politics, History,… (`gr-848`) |
+| Illyrian Wars: Start | 229 BCE, Roman fleet reaches Corcyra | Polybius, Histories 2.2–12, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-849`) |
+| Illyrian Wars: First treaty | 228 BCE, Teuta’s ships limited south of Lissus | Polybius, Histories 2.2–12, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-849`) |
+| Illyrian Wars: End | 219 BCE, Fall of Pharos | Polybius, Histories 3.16–19, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-849`) |
+| First Macedonian War: Start | 214 BCE, Philip V attacks Apollonia | Livy, History of Rome 24.40 and 29.12, trans. Frank Gardner Moore, Loeb Classical… (`gr-850`) |
+| First Macedonian War: Aetolian pact | 212 or 211 BCE, Rome gains a Greek ally | Manfredi Zanin, “Trattato romano-etolico,” Axon 1, no. 2 (2017) (`gr-850`) |
+| First Macedonian War: End | 205 BCE, Peace of Phoenice | Maurice Holleaux, “Rome and Macedon: Philip against the Romans,” in The Cambridge… (`gr-850`) |
 | Philip V: Reigned | 221 – 179 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
 | Philip V: Aetolian war | 220 – 217 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
 | Philip V: Defeated | 197 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
@@ -1504,7 +1509,6 @@ sources when its batch comes round, and a disputed one given as a range.
 | Death of Cleopatra VII, end of Ptolemaic rule | 30 BCE (confirmed by B91 – B92, `gr-875`, `gr-876`; `gr-801`) |
 | Epicurus' school at Athens | 307/306 BCE; Epicurus died 270 BCE, or 271 or 270 by a second reckoning (confirmed by B87, `gr-841` – `gr-843`) |
 | Pyrrhic War | 280 – 275 BCE; Sicily 278 – 276; Tarentum falls 272 (confirmed by B89, `gr-847`; `gr-846` dates Pyrrhus' death at Argos 272) |
-| Peace of Phoenice | 205 BCE (confirmed by B89, `gr-850`) |
 | Cynoscephalae | 197 BCE (confirmed by B89, `gr-853`; `gr-851`, `gr-855` agree) |
 | Treaty of Apamea | 188 BCE (confirmed by B90, `gr-857`, `gr-858`; Magnesia is 190 on this file and 189 in Livius, which the cards do not print) |
 | Pydna | 168 BCE (confirmed by B90, `gr-848`, `gr-860`, `gr-861`) |
@@ -2306,10 +2310,10 @@ gr-841: 307
 gr-842: 341; 307; 270; 271
 gr-843: 307; 270
 gr-845: 323; 30
-gr-846: 306; 302; 297; 272; 288
-gr-847: 280; 275
+gr-846: 302; 288; 274; 272
+gr-847: 280; 279; 275; 272
 gr-848: 217; 168
-gr-849: 229; 219
+gr-849: 229; 228; 219
 gr-850: 214; 205
 gr-851: 221; 179; 218; 197
 gr-852: 200; 197
