@@ -5454,6 +5454,7 @@ window.TIMELINE_CLUES = {
   "eg-692": "asking a god’s image",
   "eg-693": "prayer for tomb offerings",
   "eg-694": "gift left for a god",
+  "eg-695": "wading bird of Thoth",
   "rm-801": "Roman rhetorical exercise",
   "rm-802": "Roman slave",
   "rm-803": "Roman sale of war captives",
