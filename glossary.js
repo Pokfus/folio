@@ -24712,7 +24712,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Carnegie_Steel_Company": "1892–1901",
 "Eight-hour_day_movement": "from the 1860s",
 "Nanjing_Massacre": "13 December 1937 – February 1938",
-"Sino-Soviet_split": "1956–1989"
+"Sino-Soviet_split": "1956–1989",
+"Italian_Americans": "from the 1880s",
+"American_Federation_of_Labor": "1886–1955"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
