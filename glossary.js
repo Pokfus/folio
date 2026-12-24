@@ -16701,7 +16701,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Franklin_Pierce": "1804–1869; president 1853–1857",
 "James_Buchanan": "1791–1868; president 1857–1861",
 "Abraham_Lincoln": "1809–1865; president 1861–1865",
-"Andrew_Johnson": "1808–1875; president 1865–1869",
+"Andrew_Johnson": "1808–1875",
 "Ulysses_S._Grant": "1822–1885; president 1869–1877",
 "Rutherford_B._Hayes": "1822–1893; president 1877–1881",
 "James_A._Garfield": "1831–1881; president 1881",
@@ -24693,7 +24693,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jnana_Yoga_(book)": "1907 (part II)",
 "Duanmu_Ci": "5th century BCE",
 "Bu_Shang": "5th century BCE",
-"Muqaddimah": "1377"
+"Muqaddimah": "1377",
+"Presidential_Reconstruction": "1865–1867",
+"Black_Codes_(United_States)": "1865–1866"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36796,7 +36798,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Franklin_Pierce": ["person","ruler","history","politics","united states"],
 "James_Buchanan": ["person","ruler","history","politics","united states"],
 "Abraham_Lincoln": ["person","ruler","history","politics","united states"],
-"Andrew_Johnson": ["person","ruler","history","politics","united states"],
+"Andrew_Johnson": ["american history","president","civil war and reconstruction","tennessee"],
 "Ulysses_S._Grant": ["person","ruler","history","politics","united states"],
 "Rutherford_B._Hayes": ["person","ruler","history","politics","united states"],
 "James_A._Garfield": ["person","ruler","history","politics","united states"],
@@ -41375,7 +41377,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Emancipation_reform_of_1861": ["law","history","politics","russia","19th century"],
 "American_Civil_War": ["war","history","warfare","united states","19th century"],
 "Emancipation_Proclamation": ["text","history","politics","slavery","civil war","united states"],
-"Reconstruction_era": ["era","history","politics","united states","19th century"],
+"Reconstruction_era": ["american history","civil war and reconstruction","civil rights","politics"],
 "New_Imperialism": ["era","history","politics","economics","europe","19th century"],
 "Scramble_for_Africa": ["event","history","politics","africa","europe","19th century"],
 "Berlin_Conference": ["event","diplomacy","history","africa","europe","19th century"],
@@ -47073,9 +47075,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "United_States_Colored_Troops": ["army","american civil war","african americans","emancipation","united states"],
 "54th_Massachusetts_Infantry_Regiment": ["regiment","american civil war","african americans","massachusetts","united states"],
 "Battle_of_Fort_Pillow": ["battle","massacre","american civil war","tennessee","united states"],
-"Presidential_Reconstruction": ["era","history","politics","united states","reconstruction"],
-"Black_Codes_(United_States)": ["text","law","history","united states","reconstruction"],
-"Freedmen's_Bureau": ["institution","history","politics","united states","reconstruction"],
+"Presidential_Reconstruction": ["american history","civil war and reconstruction","politics","presidency"],
+"Black_Codes_(United_States)": ["american history","civil war and reconstruction","law","african american history"],
+"Freedmen's_Bureau": ["american history","civil war and reconstruction","african american history","education"],
 "Garrison_Frazier": ["person","religion","history","united states","reconstruction"],
 "Forty_acres_and_a_mule": ["event","history","politics","united states","reconstruction"],
 "Sharecropping": ["practice","history","economics","agriculture"],
