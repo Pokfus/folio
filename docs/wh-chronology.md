@@ -681,9 +681,11 @@ Filled batch by batch, from the source each row names.
 | Millet system: Gennadius made patriarch / first chief rabbi / Armenian constitution / Jewish regulations | 6 January 1454 / 1835 / 1863 / 1865 CE; the system itself is `undatable` | Philippides; Arslantaş; Derderian (`wh-693`) |
 | Battle of Vienna (1683): siege / relief battle / Holy League / Karlowitz | 14 July – 12 September / 12 September 1683 / 5 March 1684 / 1699 CE | Scheutz; Ágoston; Gruber (`wh-694`) |
 | Safavid Empire: shah at Tabriz / Chaldiran / Isfahan taken / line ended | 1501 / 23 August 1514 / October 1722 / 1736 CE | Roemer; Azad; Matthee; OpenStax (`wh-695`) |
-| Abbas the Great: lived / reigned (1587 in other sources) / Armenians moved / Hormuz taken | 1571 – 1629 / 1588 – 1629 / 1604 – 1605 / 1622 CE | Matthee; Library of Congress study (`wh-696`; `wh-697` and `wh-698` are `undatable`) |
-| Mughal Empire: founded / dynasty ended | 1526 / 1858 CE | Smith; Richards (`wh-699`) |
-| Babur: born / King of Ferghana / Panipat (20 April in Beveridge) / died | 14 February 1483 / June 1494 / 21 April 1526 / 26 December 1530 CE | Lane-Poole; Beveridge; the *Baburnama* (`wh-700`) |
+| Abbas the Great: lived / reigned (1587 in other sources) / Tabriz retaken / Armenians moved / Hormuz taken / Isfahan the capital | 27 January 1571 – January 1629 / 1588 – 1629 / by June 1604 / 1604 – 1605 / 1622 / 1598 CE | Matthee; Trentacoste; Encyclopedia of World Biography; OpenStax (`wh-696`; `wh-697` and `wh-698` are `undatable`) |
+| Isfahan: capital (1590 in one history) / Allah Verdi Khan bridge / Shah Mosque / taken by the Afghans | 1598 / 1600 / 1612 – 1638 / October 1722 CE | OpenStax; MIT course pages; Matthee (`wh-697`, `undatable`) |
+| Twelver Shia Islam: eleventh Imam dies / longer absence begins / state religion of Iran | 874 / 941 / 1501 CE | Hayes; Ghobadzadeh; OpenStax (`wh-698`, `undatable`) |
+| Mughal Empire: founded / Akbar reigned / Chittor taken / poll tax revived / largest extent / Delhi sacked / last emperor exiled | 1526 / 1556 – 1605 / 1568 / 1679 / about 1700 / 1739 / 1858 CE | Richards; Library of Congress study; OSU Origins; Asia Society (`wh-699`) |
+| Babur: born / ruler of Ferghana / Kabul taken / Panipat (20 April in Beveridge) / Khanwa / died | 14 February 1483 / June 1494 / 1504 / 21 April 1526 / March 1527 / 26 December 1530 CE | Beveridge; Dale; Cambridge History of India (`wh-700`) |
 | Akbar: born (official) / enthroned / jizya ended / died | 15 October 1542 / 14 February 1556 / 1564 (Abu'l-Fazl) or 1579 (Badauni) / 25 – 27 October 1605 CE (accounts differ) | Smith; Haig; Lane-Poole (`wh-701`) |
 | Shah Jahan: born / enthroned / confined / died | 6 January 1592 / 6 February 1628 / 8 June 1658 (18 June in Lane-Poole) / 22 January 1666 (1 February in Sarkar's other chapter) CE | Beveridge's note to the *Akbarnama*; Lahori; Sarkar (`wh-702`) |
 | Taj Mahal: built | 1632 – 1653 CE (a university teaching text; completion dated 1643, 1648 and 1653 by other sources) | Sarkar; Uttar Pradesh tourism department (`wh-703`) |
@@ -1615,10 +1617,10 @@ wh-693: 1835; 1863; 1865
 wh-694: 1683; 1684
 wh-695: 1501; 1514; 1722; 1736
 wh-696: 1571; 1588; 1587; 1604; 1622; 1629
-wh-697: 1598; 1600; 1722; 510; 158
-wh-698: 874; 941; 1501
-wh-699: 1526; 1556; 1858
-wh-700: 1483; 1494; 1504; 1526; 1530
+wh-697: 1598; 1590; 1600; 1612; 1638; 1722; 510; 158
+wh-698: 874; 941; 1501; 1608; 2009
+wh-699: 1526; 1540; 1555; 1556; 1568; 1605; 1679; 1700; 1707; 1739; 1857; 1858
+wh-700: 1483; 1494; 1504; 1512; 1519; 1526; 1527; 1530
 wh-701: 1542; 1556; 1564; 1582; 1605
 wh-702: 1592; 1628; 1639; 1658; 1666
 wh-703: 1632; 1643; 1648; 1653

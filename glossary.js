@@ -18682,7 +18682,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Lepanto": "7 October 1571",
 "Battle_of_Vienna": "12 September 1683",
 "Safavid_Empire": "1501 – 1736",
-"Abbas_the_Great": "r. 1588 – 1629",
+"Abbas_the_Great": "1571 – 1629",
 "Mughal_Empire": "1526-1858",
 "Babur": "1483-1530",
 "Akbar": "1542–1605",
