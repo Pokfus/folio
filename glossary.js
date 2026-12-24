@@ -19238,7 +19238,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ricimer": "d. 472 CE",
 "Odoacer": "d. 493 CE",
 "Ostrogothic_Kingdom": "493–552 CE",
-"Gothic_War_(535–554)": "535–552 CE",
+"Gothic_War_(535–554)": "535–554 CE",
 "Auxilia": "171 BCE – 212 CE",
 "Ala_(Roman_cavalry_unit)": "89 BCE",
 "Cohortes_urbanae": "c. 13 BCE – 300 CE",

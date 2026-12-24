@@ -933,24 +933,24 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Council of Chalcedon: met / bishops / Leo approves its teaching on faith / the Ephesus synod it undid | 8 October – 1 November 451 CE / 350 or 360 in one modern count, 520 or 600 in the letters / 21 March 453 CE / 449 CE | `rm-618` |
 | the papacy in late antiquity: the Serdica appeals canon (prose) / Damasus against Ursinus (prose) / the first complete decretal (Siricius) / Leo the Great / Gelasius's two powers | 343 CE / 366 CE / 385 CE / 440 – 461 CE / 494 CE | `rm-619` |
 | Leo I, bishop of Rome: born / consecrated / met Attila / died | c. 400 CE / 29 September 440 CE / 452 CE / 10 November 461 CE | `rm-620` |
-| the fall of the Western Roman Empire (a modern label): the provinces lost / Rome sacked / Carthage taken / the usual end | 395 – 476 CE (one recent outline) / 410 CE / 439 CE / 476 CE (a convention) | `rm-621` |
-| Stilicho: in power / executed | 395 – 408 CE / 22 August 408 CE | `rm-622` |
-| Alaric I: led the Goths / Pollentia / besieged Rome / died | 395 – 410 CE / 402 CE / 408 – 410 CE / 410 CE | `rm-623` |
-| the Gothic sack of Rome: the Goths entered | 24 August 410 CE (one manuscript of Prosper) | `rm-624` |
-| the crossing of the Rhine / into Spain | 31 December 406 CE (405 CE argued, then conceded) / autumn 409 CE | `rm-625` |
-| the Visigothic Kingdom: settled in Aquitaine / Vouillé / the Islamic invasion | 418 CE (419 CE argued) / 507 CE / 711 CE | `rm-626` |
-| the Vandal Kingdom: the crossing / first treaty / Carthage taken / second treaty | May 429 CE / 435 CE / 19 October 439 CE / 442 CE | `rm-627` |
-| Genseric: reigned / the eastern armada burned / died | 428 – 477 CE / 468 CE / January 477 CE | `rm-628` |
-| Flavius Aetius: first consulship / patrician / third consulship / killed | 432 CE / 434 CE / 446 CE / 21 September 454 CE | `rm-629` |
-| Attila: born / joint rule / Gaul / Italy / died | by c. 400 CE (a grey beard in 449) / c. 434 – 445 CE / 451 CE / 452 CE / 453 CE | `rm-630` |
-| the Battle of the Catalaunian Plains | 451 CE (no day in any source read; the site disputed) | `rm-631` |
-| the Vandal sack of Rome | 455 CE (fourteen days, Prosper) | `rm-632` |
-| Ricimer: led the army / consul / died | 456 – 472 CE / 459 CE / 18 August 472 CE | `rm-633` |
-| Romulus Augustulus: proclaimed / deposed | 31 October 475 CE / 476 CE | `rm-634` |
-| Odoacer: king in Italy / killed | 476 – 493 CE / 15 March 493 CE | `rm-635` |
-| the Ostrogothic Kingdom: began / Theoderic died / the last king fell / the last towns taken | 493 CE / 30 August 526 CE / 552 CE / 562 CE | `rm-636` |
-| the Eastern Roman Empire (a modern name): two courts / Constantinople taken | 395 CE (330 CE in other reckonings) / 1453 | `rm-637` |
-| the Gothic War: began / Ravenna taken / Totila defeated / the settlement law | 535 CE / 540 CE / 552 CE / 554 CE | `rm-638` |
+| the fall of the Western Empire: empire divided / Rome sacked / Carthage lost / usual end / Julius Nepos killed / the East fell | 395 CE / 410 CE / 439 CE / 476 CE / 480 CE / 1453 CE | `rm-621` |
+| Stilicho: in power / Gildo beaten / Pollentia / Verona / Radagaisus beaten / executed | 395 – 408 CE / 398 CE / 6 April 402 CE / 403 CE / August 406 CE (405 CE in Prosper) / 22 August 408 CE | `rm-622` |
+| Alaric I: led a Gothic army / ravaged Greece / Pollentia / Verona / besieged Rome / died | 395 – 410 CE / 395 – 397 CE / 402 CE / 403 CE / 408 – 410 CE (three sieges) / 410 CE | `rm-623` |
+| the Gothic sack of Rome: the Goths entered / left | 24 August 410 CE (one manuscript of Prosper, supported by two later lists) / the 3rd day (Orosius) or the 6th (Marcellinus) | `rm-624` |
+| the crossing of the Rhine / into Spain | 31 December 406 CE (405 CE argued by some) / autumn 409 CE | `rm-625` |
+| Visigothic Kingdom | settled in Aquitaine 418; Alaric II killed at Vouillé 507; Third Council of Toledo May 589; Muslim conquest from 711 | `rm-626` |
+| Vandal Kingdom | crossed to Africa May 429; treaty 435; Carthage 19 October 439; treaty 442; Rome sacked June 455; Gelimer surrendered March 534 | `rm-627` |
+| Genseric (Gaiseric) | king 428; crossed to Africa May 429; Carthage 19 October 439; sacked Rome June 455; beat the eastern fleet 468; died 25 January 477 | `rm-628` |
+| Flavius Aetius | brought Huns to Italy 425; beaten by Boniface 432; back in power 433, patrician 434; Catalaunian Plains 451; killed 21 September 454 | `rm-629` |
+| Attila | joint rule with Bleda c. 434; sole king c. 445; peace of Anatolius 443; Gaul 451; Italy 452; died 453; sons beaten at the Nedao 454 | `rm-630` |
+| the Battle of the Catalaunian Plains; Attila in Italy; Attila’s death | 451 CE (about 20 June by Bury’s guess, not on the card; near Troyes, exact site disputed) / 452 CE / 453 CE | `rm-631` |
+| the Vandal sack of Rome: Valentinian III murdered / Maximus killed / the sack | 16 March 455 CE / 31 May 455 CE / June 455 CE (fourteen days, Prosper; from about 2 June by Bury’s ‘three days later’) | `rm-632` |
+| Ricimer: master of soldiers / consul / Majorian killed / took Rome / died | 456 CE / 459 CE / August 461 CE (deposed 2 August, killed 7 August in the Fasti) / July 472 CE / 18 August 472 CE | `rm-633` |
+| Romulus Augustulus: proclaimed / Orestes killed / deposed; Nepos murdered | 31 October 475 CE / 28 August 476 CE / early September 476 CE (4 September in several modern accounts; one chronicle’s margin implies 31 August) / May 480 CE | `rm-634` |
+| Odoacer: made king / beaten on the Isonzo and at Verona / on the Adda / pact with Theoderic / killed | 23 August 476 CE / 28 August and late September 489 CE / 11 August 490 CE / late February 493 CE (25 – 27 February) / 15 March 493 CE | `rm-635` |
+| the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
+| the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
+| the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
 | the Altar of Victory: statue set up / first removed / removed by Gratian / Symmachus’ plea | 29 BCE / 357 CE / 382 CE / 384 CE (Eugenius’ restoration, 393, is disputed) | `rm-607` |
 | the annona militaris: three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
 | the limitanei: the frontier lands law (CTh 7.15.1) | 29 April 409 CE | `rm-690` |
@@ -1617,16 +1617,16 @@ rm-622: 395; 408
 rm-623: 395; 410; 408
 rm-624: 410
 rm-625: 406; 409
-rm-626: 418; 507; 711
-rm-627: 429; 439; 442
-rm-628: 428; 477
-rm-629: 432; 434; 454; 446
-rm-630: 400; 434; 445; 451; 453
-rm-631: 451
+rm-626: 418; 507; 589; 711
+rm-627: 429; 439; 455; 534
+rm-628: 428; 439; 455; 477
+rm-629: 434; 451; 454
+rm-630: 434; 445; 451; 452; 453
+rm-631: 451; 452
 rm-632: 455
-rm-633: 456; 472; 459
-rm-634: 475; 476
-rm-635: 476; 493
+rm-633: 456; 459; 472
+rm-634: 475; 476; 6,000
+rm-635: 476; 489; 493
 rm-636: 493; 526; 552; 562
 rm-637: 395; 1453
 rm-638: 535; 540; 552; 554
