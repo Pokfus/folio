@@ -1022,15 +1022,29 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Move to Chongqing | decided 12 November, proclaimed 20 November 1937; government complete there late 1938 | FRUS 1937 v3 d768; Li 2019 (`cnh-639`) |
 | Bombing of Chongqing (its data section) | Began: 18 February 1938; Centre burned: 3–4 May 1939; Tunnel disaster: 5 June 1941; Ended: 23 August 1943 | the card’s sources (`cnh-640`) |
 | Bombing of Chongqing | 18 February 1938 – 23 August 1943 (city); a wider-region count runs to 19 December 1944 | Pan Xun 2021; CASS article on krzzjn.com (`cnh-640`) |
-| the Battle of Taierzhuang | 23 March – 7 April 1938 | Zhao and Cong (`cnh-641`) |
-| the Yellow River dyke breached / the breach closed | 9 June 1938 / 1947 | Muscolino; Yang Jintao (`cnh-642`) |
-| the Wang Jingwei regime inaugurated / recognised by Japan / dissolved | 30 March 1940 / 30 November 1940 / August 1945 | FRUS; Yang; Ishijima (`cnh-643`) |
-| the Hundred Regiments Offensive | 20 August – 5 December 1940 | Li Jun (`cnh-644`) |
-| the Jin-Cha-Ji base founded / its first government / its assembly | 1937 / 10 January 1938 / 1943 | Mao; Opper (`cnh-645`) |
-| the New Fourth Army attacked / abolished / rebuilt | 6 January 1941 / 17 January 1941 / 20 January 1941 | FRUS; Andō; Lai (`cnh-646`) |
-| the Burma Road built / closed / cut / the first convoy | 1937 – 1938 / July – October 1940 / 1942 / 4 February 1945 | Khine; Heck; Romanus and Sunderland (`cnh-647`) |
-| Operation Ichi-Go | 17 April – 10 December 1944 | JM-72 (`cnh-649`) |
-| Unit 731's experiments / established | 1933 – 1945 / 1936 | Tsuneishi (`cnh-650`) |
+| Battle of Taierzhuang (its data section) | Fought: 23 March – 7 April 1938; Xuzhou lost: 19 May 1938; Claimed toll: Up to 20,000 Japanese casualties, by early Chinese reports | the card’s sources (`cnh-641`) |
+| the Battle of Taierzhuang | 23 March – 7 April 1938; Japanese withdrawal from the evening of 6 April | Zhao and Cong; Jiang (`cnh-641`) |
+| 1938 Yellow River flood (its data section) | Dyke broken: 9 June 1938; Breach closed: 15 March 1947; Death toll: 893,303 over the whole flood, by a 1948 study | the card’s sources (`cnh-642`) |
+| the Yellow River dyke broken / the breach closed | 9 June 1938 / 15 March 1947 | Muscolino; Mantle (p. 19) (`cnh-642`) |
+| Wang Jingwei regime (its data section) | Inaugurated: 30 March 1940; Japan’s treaty: 30 November 1940; Dissolved: 16 August 1945 | the card’s sources (`cnh-643`) |
+| the Wang Jingwei regime inaugurated / recognised by Japan / dissolved | 30 March 1940 / 30 November 1940 / 16 August 1945 | Yang; Tokyo tribunal; Jing (`cnh-643`) |
+| Hundred Regiments Offensive (its data section) | Fought: 20 August – 5 December 1940; Claimed toll: 20,645 Japanese casualties, by the Eighth Route Army’s count | the card’s sources (`cnh-644`) |
+| the Hundred Regiments Offensive | 20 August – 5 December 1940 (Japanese record: to 3 December) | Van Slyke; Li Jun; Japanese Monograph 70 (`cnh-644`) |
+| Jin-Cha-Ji Border Region (its data section) | Fuping reached: 18 November 1937; Government: 10 January 1938; Assembly met: 1943 | the card’s sources (`cnh-645`) |
+| the Jin-Cha-Ji base begun / Fuping reached / its first government / its assembly | October 1937 / 18 November 1937 / 10 January 1938 / 1943 | Mao’s editors; 12371.cn; Opper (`cnh-645`) |
+| New Fourth Army incident (its data section) | Attacked: 6 January 1941; Army abolished: 17 January 1941; Army rebuilt: 20 January 1941 | the card’s sources (`cnh-646`) |
+| Attack | 6 January 1941 | China Daily; FRUS 1941 v5 d513 (`cnh-646`) |
+| Army abolished | 17 January 1941 | Mao, statement of 22 January (`cnh-646`) |
+| Army rebuilt | 20 January 1941 | Mao, order of 20 January (`cnh-646`) |
+| Burma Road (its data section) | Built: 1937 – 1938; Closed: July – October 1940; Cut: 1942; First convoy: 4 February 1945 | the card’s sources (`cnh-647`) |
+| Burma Road closed | 18 July – 18 October 1940 | Khin; Hansard 18 July 1940 (`cnh-647`) |
+| Burma Road cut | 29 April 1942 | Romanus and Sunderland 1953, 134 (`cnh-647`) |
+| Joseph Stilwell (its data section) | Birth: 19 March 1883; Commanded CBI: 1942 – 1944; Recalled: October 1944 (age 61); Death: 12 October 1946 (age 63) | the card’s sources (`cnh-648`) |
+| Stilwell recalled | 18 October 1944 | Romanus and Sunderland 1956, 468 (`cnh-648`) |
+| Operation Ichi-Go (its data section) | Began: 17 April 1944; Ended: 10 December 1944 | the card’s sources (`cnh-649`) |
+| Operation Ichi-Go | 17 April – 10 December 1944 | JM-72, 47, 130 (`cnh-649`) |
+| Unit 731 (its data section) | Experiments: 1933 – 1945; Established: 1936 | the card’s sources (`cnh-650`) |
+| Unit 731 established | 1936; experiments from 1933; Pingfang from 1939 | Tsuneishi 2005 (`cnh-650`) |
 | the Henan famine / the press report / relief by rail | autumn 1942 – spring 1943 / 1 February 1943 / April 1943 | Baker; FRUS (`cnh-651`) |
 | the refugee flight began / the relief body / the postwar count | 13 August 1937 / 27 April 1938 / end of 1946 | Polit; the *China Handbook*; Fu (`cnh-652`) |
 | the terms handed at Zhijiang / the Nanjing surrender signed | 21 – 23 August 1945 / 9 September 1945 | the *China Handbook* (`cnh-653`) |
