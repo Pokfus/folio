@@ -1281,7 +1281,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Zeno of Citium: Death | 262 or 261 BCE (age 72 or 98) | Christian Vassallo, Emanuele Zimbardi and Fabian Ruge, eds., Fragments of the Early… (`gr-839`) |
 | Chrysippus: Birth | c. 280 BCE, Soli or Tarsus, Cilicia | Susanne Bobzien, “Ancient Logic,” in The Stanford Encyclopedia of Philosophy, ed. Edward… (`gr-840`) |
 | Chrysippus: Headed the Stoa | from c. 230 BCE | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia… (`gr-840`) |
-| Chrysippus: Death | 207 or 206 BCE (age 73) | Susanne Bobzien, “Ancient Logic,” in The Stanford Encyclopedia of Philosophy, ed. Edward… (`gr-840`) |
+| Chrysippus: Death | 207 or 206 BCE (age 73) | Jeremy Kirby, “Chrysippus,” Internet Encyclopedia of Philosophy, accessed 24 December 2026 (`gr-840`) |
 | Chrysippus: Books | more than 705, says Diogenes Laertius | Diogenes Laertius, Lives of Eminent Philosophers 7.179–86, trans. R. D. Hicks, Loeb… (`gr-840`) |
 | Garden of Epicurus: Bought | 307/306 BCE, by Epicurus | William Morison, “The Garden of Epicurus,” Internet Encyclopedia of Philosophy, accessed… (`gr-843`) |
 | Garden of Epicurus: Left in his will | 270 BCE, to his followers | Llewelyn Morgan and Barnaby Taylor, “Memmius the Epicurean,” Classical Quarterly 67, no.… (`gr-843`) |
