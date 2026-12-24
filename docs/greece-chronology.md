@@ -1250,8 +1250,9 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Hera: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-891`) |
 | Demeter: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-893`) |
 | Hades: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-895`) |
-| Athena: Itonia at Coronea | Agorakritos’ statue for the temple after 447 BCE | Tufano on Lalonde, BMCR 2020.06.06 (`gr-896`) |
-| Artemis: Ephesus | the rebuilt temple admired until 263 CE; the mysteries mid-4th century BCE to mid-3rd century CE | Santi on Léger, BMCR 2019.07.33; Wendt on Rogers, BMCR 2013.10.05 (`gr-898`) |
+| Athena: Panathenaia | Enlarged in 566 BCE, the usual date | Michael Walbank, review of Goddess and Polis: The Panathenaic Festival in Ancient… (`gr-896`) |
+| Athena: Parthenon | 447 – 432 BCE, her temple in Athens | “The Parthenon,” The Parthenon Frieze, Acropolis Restoration Service (YSMA), Hellenic… (`gr-896`) |
+| Artemis: Ephesus temple | Burnt 356 BCE, then rebuilt more splendidly | Claudia Santi, review of Artemis and Her Cult, by Ruth M. Léger, Bryn Mawr Classical… (`gr-898`) |
 | Pharos of Alexandria: Built | c. 300 – 280 BCE | Isabelle Hairy, “The Qaitbay Underwater Site at Alexandria, Egypt: The Evolution of… (`gr-804`) |
 | Pharos of Alexandria: Final collapse | 1375 CE, by one Arab chronicler | Altan Çetin and Alyagout Yousif Hassan Ahmed, “Memlûkler Döneminde Yıkılışına Kadar Orta… (`gr-804`) |
 | Pharos of Alexandria: Ruins last seen | 1420 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 24… (`gr-804`) |
@@ -1399,6 +1400,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
+| Aphrodite: Paphos temple | c. 1200 – 1100 BCE, on Cyprus | Jacqueline Karageorghis, “Aphrodite, Goddess of Cyprus,” Kyprios Character: History,… (`gr-900`) |
+| Ares: Acharnae altars | c. 335 – 325 BCE, to Ares and Athena | “Decree of Acharnai on Constructing Altars for Ares and Athena Areia,” SEG 21.519,… (`gr-899`) |
 | Titans: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-886`) |
 | Titans: Number | 12 in Hesiod, with Cronus the youngest | Hesiod, Theogony 132–210, 371–410, 507–511, 617–735 and 901–917, trans. Hugh G.… (`gr-886`) |
 | Cronus: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-887`) |
@@ -1410,9 +1413,9 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Poseidon: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-892`) |
 | Hestia: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-894`) |
 | Hestia: Aphrodite hymn | c. 675 BCE, by one estimate | Ingrid Holmberg, review of The Homeric Hymns, by Susan C. Shelmerdine, Bryn Mawr… (`gr-894`) |
-| Athena: Greater festival | 566 BCE | Marion Meyer, review of Serving Athena: The Festival of the Panathenaia and the… (`gr-896`) |
-| Apollo: Delphi temple | c. 600 BCE | Stefanie A. H. Kennell, review of Das antike Delphi, by Michael Maass, Bryn Mawr… (`gr-897`) |
-| Apollo: Temple burnt | 548 BCE | Stefanie A. H. Kennell, review of Das antike Delphi, by Michael Maass, Bryn Mawr… (`gr-897`) |
+| Apollo: Mantiklos bronze | c. 700 – 675 BCE, an early gift to him | Museum of Fine Arts, Boston, “Mantiklos ‘Apollo’,” Google Arts &amp; Culture, accessed… (`gr-897`) |
+| Apollo: Delphi temple | c. 600 BCE, destroyed in 548 BCE | Stefanie A. H. Kennell, review of Das antike Delphi, by Michael Maass, Bryn Mawr… (`gr-897`) |
+| Apollo: Temple in Rome | 431 BCE | Livy, History of Rome 4.29, trans. B. O. Foster, Loeb Classical Library (Cambridge, MA:… (`gr-897`) |
 
 
 ## The Olympians and cosmogony, Hephaestus to the underworld (confirmed by B95 – B96, `gr-901` – `gr-920`)
@@ -2458,7 +2461,10 @@ gr-892: 1400; 1200; 700
 gr-893: 700
 gr-894: 700; 675
 gr-895: 700
+gr-896: 566; 447; 432
 gr-897: 700; 675; 600; 548; 431
+gr-898: 356
+gr-899: 335; 325
 gr-901: 700
 gr-902: 1400; 1200; 700; 415
 gr-903: 1400; 1200; 700

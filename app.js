@@ -969,6 +969,11 @@
     "gr-895": ["Earth", "God", "Rhea_(moon)", "Pluto", "Gold"],
     "gr-876": ["Nile", "Truth"],
     "gr-879": ["Alexandria"],
+    "gr-896": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
+    "gr-897": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
+    "gr-898": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
+    "gr-899": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
+    "gr-900": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
