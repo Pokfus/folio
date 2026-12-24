@@ -16638,7 +16638,8 @@ window.GLOSSARY = {
 "Funerary_stela": "",
 "Mortuary_cult": "",
 "Scenes_of_daily_life": "",
-"Grave_goods": ""
+"Grave_goods": "",
+"Tomb_model": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22784,10 +22785,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Djefaihapi": "fl. c. 1956–1911 BCE",
 "Raemkai": "fl. c. 2400 BCE",
 "Senebtisi": "c. 1850–1775 BCE",
-"Overseer_shabti": "c. 1290–700 BCE",
+"Overseer_shabti": "c. 1186–656 BCE",
 "Servant_statue": "c. 2500–1850 BCE",
 "Abutiu": "c. 2490–2180 BCE",
-"Soul_house": "c. 2200–1700 BCE",
+"Soul_house": "c. 1950–1750 BCE",
 "Heqanakht_Papyri": "c. 1961–1917 BCE",
 "Oracle_of_Amenhotep_I": "c. 1295–1069 BCE",
 "Satrap_Stela": "311 BCE",
@@ -36237,7 +36238,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Funerary_stela": ["funerary stela","funerary stelae","funeral stela","grave stela"],
 "Mortuary_cult": ["mortuary cult","mortuary cults","funerary cult","funerary cults"],
 "Scenes_of_daily_life": ["scenes of daily life","daily life scenes","daily-life scenes","scene of daily life"],
-"Grave_goods": ["grave goods","burial goods","funerary goods"]
+"Grave_goods": ["grave goods","burial goods","funerary goods"],
+"Tomb_model": ["tomb models","funerary model","funerary models","wooden tomb model","wooden tomb models"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53237,7 +53239,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Funerary_stela": ["object","art","religion","egypt","death"],
 "Mortuary_cult": ["religion","history","egypt","death"],
 "Scenes_of_daily_life": ["art","history","egypt","religion"],
-"Grave_goods": ["object","history","religion","death"]
+"Grave_goods": ["object","history","religion","death"],
+"Tomb_model": ["object","religion","art","egypt","china"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

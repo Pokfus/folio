@@ -85690,25 +85690,20 @@
    ]
   },
   "eg-777": {
-   "answer": "servant statue",
+   "answer": "tomb model",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Colossal statue of Amenhotep III and Tiye",
-    "Abu Simbel",
-    "List of ancient Egyptian statuary with amulet necklaces",
-    "Cleopatra",
-    "Department of Egyptian Antiquities of the Louvre"
-   ]
+   "manual": true
   },
   "eg-778": {
-   "answer": "Abutiu",
-   "title": "Abutiu",
-   "url": "https://en.wikipedia.org/wiki/Abutiu",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "dog",
+   "title": "Dog",
+   "url": "https://en.wikipedia.org/wiki/Dog",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-779": {
    "answer": "soul house",
