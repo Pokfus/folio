@@ -1246,9 +1246,10 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Cleopatra VII: her life | born December 70 or January 69 BCE; came to the throne 51 BCE; beaten near Pelusium 48 BCE; sole ruler and Caesarion born 47 BCE, probably in summer (the stone behind 23 June has been re-read, `gr-875`); in Rome 46 BCE; back in Egypt 44 BCE; met Antony at Tarsus 41 BCE; the twins born 40 BCE; "new Isis" 34 BCE; Actium 31 BCE; death reported 12 August 30 BCE | Lendering, Livius “Cleopatra VII Philopator” (`gr-876`) |
 | Zeus: Linear B tablets | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth:… (`gr-890`) |
 | Zeus: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-890`) |
-| Hera: data section and sanctuaries | Hesiod’s Theogony c. 700 BCE; the large Samian sanctuary 7th century BCE | Hesiod, Theogony 921–929; Holmberg on O’Brien, BMCR 1995.02.04 (`gr-891`) |
-| Demeter: data section and the hymn | Hesiod’s Theogony c. 700 BCE; the Homeric Hymn to Demeter, lines 1–495 | Hesiod, Theogony 912–914; Homeric Hymn to Demeter 1–495, trans. Evelyn-White (`gr-893`) |
-| Hades: data section | Hesiod’s Theogony c. 700 BCE | Hesiod, Theogony 453–458; Howe on Edwards, BMCR 2005.09.13 (`gr-895`) |
+| Hera: Linear B tablets | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth:… (`gr-891`) |
+| Hera: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-891`) |
+| Demeter: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-893`) |
+| Hades: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-895`) |
 | Athena: Itonia at Coronea | Agorakritos’ statue for the temple after 447 BCE | Tufano on Lalonde, BMCR 2020.06.06 (`gr-896`) |
 | Artemis: Ephesus | the rebuilt temple admired until 263 CE; the mysteries mid-4th century BCE to mid-3rd century CE | Santi on Léger, BMCR 2019.07.33; Wendt on Rogers, BMCR 2013.10.05 (`gr-898`) |
 | Pharos of Alexandria: Built | c. 300 – 280 BCE | Isabelle Hairy, “The Qaitbay Underwater Site at Alexandria, Egypt: The Evolution of… (`gr-804`) |
@@ -1398,12 +1399,10 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Titanomachy: Length | 10 years, in Hesiod | Hesiod, Theogony 383–403, 501–506, 617–735 and 881–885, trans. Hugh G. Evelyn-White,… (`gr-888`) |
 | Titanomachy: Turning point | Zeus frees three brothers with 100 arms each | Hesiod, Theogony 383–403, 501–506, 617–735 and 881–885, trans. Hugh G. Evelyn-White,… (`gr-888`) |
 | Rhea: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-889`) |
-| Hera: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-891`) |
-| Poseidon: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-892`) |
-| Demeter: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-893`) |
-| Hestia: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-894`) |
-| Hestia: Aphrodite hymn | c. 675 BCE | Ingrid Holmberg, review of The Homeric Hymns, by Susan C. Shelmerdine, Bryn Mawr… (`gr-894`) |
-| Hades: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-895`) |
+| Poseidon: Linear B tablets | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth:… (`gr-892`) |
+| Poseidon: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-892`) |
+| Hestia: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-894`) |
+| Hestia: Aphrodite hymn | c. 675 BCE, by one estimate | Ingrid Holmberg, review of The Homeric Hymns, by Susan C. Shelmerdine, Bryn Mawr… (`gr-894`) |
 | Athena: Greater festival | 566 BCE | Marion Meyer, review of Serving Athena: The Festival of the Panathenaia and the… (`gr-896`) |
 | Apollo: Delphi temple | c. 600 BCE | Stefanie A. H. Kennell, review of Das antike Delphi, by Michael Maass, Bryn Mawr… (`gr-897`) |
 | Apollo: Temple burnt | 548 BCE | Stefanie A. H. Kennell, review of Das antike Delphi, by Michael Maass, Bryn Mawr… (`gr-897`) |
@@ -2446,8 +2445,8 @@ gr-887: 700
 gr-888: 700
 gr-889: 700
 gr-890: 1400; 1200; 700
-gr-891: 700
-gr-892: 700
+gr-891: 1400; 1200; 700
+gr-892: 1400; 1200; 700
 gr-893: 700
 gr-894: 700; 675
 gr-895: 700
