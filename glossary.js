@@ -20019,7 +20019,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Huang_Zongxi": "1610 – 1695",
 "Quanxue_pian": "1898",
 "Science_and_Metaphysics_debate": "1923 – 1924",
-"Tung_Shing": "835 CE",
+"Tung_Shing": "29 December 835 CE",
 "Lingbao_School": "c. 400 CE",
 "Zhang_Daoling": "2nd century CE",
 "Baopuzi": "4th century CE",
