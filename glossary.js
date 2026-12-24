@@ -16620,7 +16620,8 @@ window.GLOSSARY = {
 "Jnana_Yoga_(book)": "",
 "Duanmu_Ci": "",
 "Bu_Shang": "",
-"Muqaddimah": ""
+"Muqaddimah": "",
+"Roman_Carthage": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24701,7 +24702,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Code_of_Justinian": "529 CE; revised 534 CE",
 "Londinium": "c. 50 – 450 CE",
 "Gallia_Narbonensis": "121 BCE – 5th century CE",
-"Hispania": "218 BCE – c. 484 CE"
+"Hispania": "218 BCE – c. 484 CE",
+"Roman_Carthage": "44 BCE – 698 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -53118,7 +53120,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Jnana_Yoga_(book)": ["work","philosophy","india","hinduism"],
 "Duanmu_Ci": ["person","philosophy","china","confucianism"],
 "Bu_Shang": ["person","philosophy","china","confucianism"],
-"Muqaddimah": ["work","education","history","philosophy"]
+"Muqaddimah": ["work","education","history","philosophy"],
+"Roman_Carthage": ["city","history","archaeology","rome","africa","libya"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

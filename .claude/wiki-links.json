@@ -1,17 +1,19 @@
 {
- "generated": "2026-12-22T09:02Z",
+ "generated": "2026-12-24T15:47Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10577,
-  "redirect-broader": 969,
-  "redirect-variant": 564,
-  "section-redirect": 208,
-  "none": 1206,
-  "disambig-resolved": 112,
-  "disambiguation": 122,
+  "ok": 10616,
+  "redirect-broader": 958,
+  "redirect-variant": 558,
+  "section-redirect": 205,
+  "none": 1190,
+  "disambig-resolved": 110,
+  "disambiguation": 119,
   "list-page": 5,
+  "undefined": 2,
   "search-match": 11,
-  "no-article": 8
+  "no-article": 7,
+  "exact": 1
  },
  "cards": {
   "wh-001": {
@@ -40421,11 +40423,12 @@
    "from": "Africa Proconsularis"
   },
   "rm-763": {
-   "answer": "Carthage",
-   "title": "Carthage",
-   "url": "https://en.wikipedia.org/wiki/Carthage",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Roman Carthage",
+   "title": "Roman Carthage",
+   "url": "https://en.wikipedia.org/wiki/Roman_Carthage",
+   "via": "answer",
+   "status": "ok",
+   "manual": true
   },
   "rm-764": {
    "answer": "Leptis Magna",

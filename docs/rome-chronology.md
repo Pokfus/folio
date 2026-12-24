@@ -508,7 +508,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Lugdunum founded | 43 BCE | `rm-760` |
 | Hispania: two provinces | 197 BCE | `rm-761` |
 | Africa: the province formed | 146 BCE | `rm-762` |
-| Carthage: founded (tradition) / destroyed / the Roman colony attempted / planned | 814 – 813 BCE / 146 BCE / 122 BCE / 44 BCE | `rm-763` |
+| Roman Carthage: the failed colony / Caesar's colony / lost to the Vandals / recovered / Arab conquest | 122 BCE / planned by Caesar, settled from 44 BCE (29 BCE in some accounts) / 19 October 439 CE / 533 CE / 698 CE | `rm-763`; the Punic city's dates are `rm-181`'s |
 | the cura annonae: Pompey's grain command | 57 BCE | `rm-767` |
 | Roman Syria annexed | 64 BCE | `rm-768` |
 | Palmyra: the cavalry raid | 41 BCE | `rm-769` |
@@ -1742,8 +1742,8 @@ rm-759: 121; 118; 27; 22
 rm-760: 43; 12; 10
 rm-761: 197; 27; 19
 rm-762: 146; 27; 25; 430
-rm-763: 814; 813; 146; 44; 439
-rm-764: 109; 110; 146; 202; 455
+rm-763: 122; 44; 439; 698
+rm-764: 109; 110; 146; 203; 455
 rm-765: 30; 641
 rm-766: 331; 30; 641
 rm-767: 57; 22; 8; 14
