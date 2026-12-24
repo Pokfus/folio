@@ -21671,7 +21671,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "African_American_officeholders_from_the_end_of_the_Civil_War_until_before_1900": "1867–1877",
 "Hiram_R._Revels": "1827–1901",
 "Freedmen's_schools": "1861–1870s",
-"Carpetbagger": "1865–1877",
+"Carpetbagger": "1867–1877",
 "Ku_Klux_Klan": "1866–present",
 "Enforcement_Acts": "1870–1871",
 "Colfax_massacre": "1873",
