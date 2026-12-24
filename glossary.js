@@ -24709,7 +24709,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cattle_kingdom": "c. 1866 – 1887",
 "Cattle_drives_in_the_United_States": "1866 – 1885",
 "Frontier_Thesis": "12 July 1893",
-"Comstock_Lode": "1859"
+"Comstock_Lode": "1859",
+"Carnegie_Steel_Company": "1892–1901"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47129,14 +47130,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Reconstruction_Era_National_Historical_Park": ["place","history","reconstruction","south carolina","united states"],
 "Gilded_Age": ["era","history","economics","united states"],
 "Technological_and_industrial_history_of_the_United_States": ["era","history","economics","technology","united states"],
-"Andrew_Carnegie": ["person","history","business","philanthropy","united states"],
-"Carnegie_Steel_Company": ["institution","history","business","united states","pennsylvania"],
-"Standard_Oil": ["institution","history","business","united states","ohio"],
+"Andrew_Carnegie": ["person","history","economics","business","philanthropy","united states","gilded age"],
+"Carnegie_Steel_Company": ["institution","history","economics","business","united states","pennsylvania","gilded age"],
+"Standard_Oil": ["institution","history","economics","business","united states","ohio","gilded age"],
 "Holding_company": ["concept","economics","law","business"],
 "J._P._Morgan": ["person","history","finance","business","united states"],
 "Robber_baron_(industrialist)": ["concept","history","economics","business"],
-"Sherman_Antitrust_Act": ["text","law","history","economics","united states"],
-"Thomas_Edison": ["person","history","technology","science","united states"],
+"Sherman_Antitrust_Act": ["law","history","economics","business"],
+"Thomas_Edison": ["person","science","technology","history","business"],
 "Destruction_of_the_bison": ["event","history","environment","great plains","native american","united states"],
 "Cattle_kingdom": ["industry","history","economics","great plains","ranching","united states"],
 "Cattle_drives_in_the_United_States": ["practice","history","economics","great plains","ranching","united states"],
