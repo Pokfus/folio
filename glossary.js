@@ -19221,7 +19221,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Persecution_of_pagans_under_Theodosius_I": "391–392 CE",
 "Ambrose": "c. 340–397 CE",
 "Massacre_of_Thessalonica": "390 CE",
-"Arcadius": "377–408 CE",
+"Arcadius": "c. 377–408 CE",
 "Augustine_of_Hippo": "354–430",
 "The_City_of_God": "412–426 CE",
 "Council_of_Chalcedon": "451 CE",

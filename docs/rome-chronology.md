@@ -920,21 +920,21 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Theodosius I: born / proclaimed / died | 347 CE (Livius; the Epitome's and Socrates's ages differ) / 19 January 379 CE (Socrates: 16 January) / 17 January 395 CE | `rm-603` |
 | the Gothic treaty (foederati, a modern category) | 382 CE | `rm-604` |
 | the Edict of Thessalonica (a modern name): dated | 27 February 380 CE | `rm-605` |
-| the "Theodosian decrees" (a modern label): CTh 16.10.10 / 16.10.11 / 16.10.12 | 24 February 391 CE / 16 June 391 CE / 8 November 392 CE | `rm-606` |
+| the Theodosian decrees against pagan worship | 24 February 391, 16 June 391 and 8 November 392 CE; confirmed 7 August 395 | `rm-606` |
 | the Altar of Victory: removed by Gratian / Symmachus's plea / restored under Eugenius | 382 CE / 384 CE / 393 CE (one modern reckoning) | `rm-607` |
-| Ambrose: born / bishop / died | c. 340 CE / 374 CE / 4 April 397 CE | `rm-608` |
-| the Massacre of Thessalonica | 390 CE (391 CE in one review) | `rm-609` |
-| Arcadius: born / Augustus / ruled the East / died | 377 CE / January 383 CE / 395 – 408 CE / 1 May 408 CE | `rm-610` |
-| the Christianisation of the Roman Empire (a modern name): Pliny's report | c. 109 – 111 CE (Livius's dates for the governorship) | `rm-611` |
-| the metropolitan bishop: the Nicaea canons / the Antioch canons / the Chalcedon canons | 325 CE / 341 CE / 451 CE | `rm-612` |
-| the Desert Fathers (a modern label): Scetis founded, by tradition / the Lausiac History | c. 330 CE / 419 – 420 CE | `rm-613` |
-| the Vulgate (the name is later): the Gospels revised / from the Hebrew / declared authentic at Trent | c. 382 – 385 CE / c. 390 – 405 CE / 1546 | `rm-614` |
-| Augustine of Hippo: born / baptised / bishop / died | 13 November 354 CE / Easter 387 CE / c. 395 – 396 CE (395 Livius, c. 396 the Stanford Encyclopedia) / 28 August 430 CE | `rm-615` |
+| Ambrose: born / bishop of Milan / baptised Augustine / died | c. 340 CE / 7 December 374 CE / Easter 387 CE / 4 April 397 CE | `rm-608` |
+| the Massacre of Thessalonica | 390 CE, probably in spring | `rm-609` |
+| Arcadius: born / Augustus / ruled the East / died | c. 377 CE / January 383 CE (16 January in Socrates, 19 January in modern chronologies) / from 17 January 395 CE / 1 May 408 CE | `rm-610` |
+| the Christianisation of the Roman Empire (a modern name): Constantine’s conversion / worship freed / Nicene law / sacrifice banned; Pliny’s report | 312 CE / 313 CE / 380 CE / 391 – 392 CE; c. 109 – 111 CE (Livius’s dates for the governorship) | `rm-611` |
+| the metropolitan bishop: the Nicaea canons / the Antioch canons / the Chalcedon canons | 325 CE / 328, 338 or 341 CE (341 is the traditional date, now doubted) / 451 CE | `rm-612` |
+| the Desert Fathers (a modern label): Anthony withdrew / died; Scetis founded, by tradition; the Lausiac History | c. 270 / c. 356 CE; c. 330 CE; 419 – 420 CE | `rm-613` |
+| the Vulgate: Gospels revised / Old Testament from the Hebrew / first printed / declared authentic at Trent | c. 382 – 385 / c. 390 – 405 / c. 1455 / 8 April 1546 CE | `rm-614` |
+| Augustine: born / baptised / bishop from / fell ill in the siege’s third month and died | 13 November 354 / Easter 387 / c. 395 – 396 / 28 August 430 CE (age 75; Possidius counts 76) | `rm-615` |
 | the City of God: begun / completed | c. 412 – 413 CE / 426 CE | `rm-616` |
-| Donatism (its opponents' name): began / the synod at Rome / Arles / the Carthage conference | c. 311 CE / 2 October 313 CE / 1 August 314 CE / June 411 CE | `rm-617` |
-| the Council of Chalcedon: met / the Ephesus synod it undid | 8 October – 1 November 451 CE / 449 CE | `rm-618` |
-| the papacy in late antiquity: the Serdica appeals canon / the rival elections of Damasus and Ursinus / the first surviving decretal (Siricius) / Gelasius's two powers | 343 CE / 366 CE / 385 CE / 494 CE | `rm-619` |
-| Leo I, bishop of Rome: consecrated / died | 29 September 440 CE / 10 November 461 CE | `rm-620` |
+| Donatism (its opponents' name): began / condemned at Arles / lost the Carthage conference / banned (the synod at Rome, 2 October 313 CE, is in the prose) | c. 311 CE / 1 August 314 CE / June 411 CE / 30 January 412 CE | `rm-617` |
+| the Council of Chalcedon: met / bishops / Leo approves its teaching on faith / the Ephesus synod it undid | 8 October – 1 November 451 CE / 350 or 360 in one modern count, 520 or 600 in the letters / 21 March 453 CE / 449 CE | `rm-618` |
+| the papacy in late antiquity: the Serdica appeals canon (prose) / Damasus against Ursinus (prose) / the first complete decretal (Siricius) / Leo the Great / Gelasius's two powers | 343 CE / 366 CE / 385 CE / 440 – 461 CE / 494 CE | `rm-619` |
+| Leo I, bishop of Rome: born / consecrated / met Attila / died | c. 400 CE / 29 September 440 CE / 452 CE / 10 November 461 CE | `rm-620` |
 | the fall of the Western Roman Empire (a modern label): the provinces lost / Rome sacked / Carthage taken / the usual end | 395 – 476 CE (one recent outline) / 410 CE / 439 CE / 476 CE (a convention) | `rm-621` |
 | Stilicho: in power / executed | 395 – 408 CE / 22 August 408 CE | `rm-622` |
 | Alaric I: led the Goths / Pollentia / besieged Rome / died | 395 – 410 CE / 402 CE / 408 – 410 CE / 410 CE | `rm-623` |
@@ -953,6 +953,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: began / Theoderic died / the last king fell / the last towns taken | 493 CE / 30 August 526 CE / 552 CE / 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Constantinople taken | 395 CE (330 CE in other reckonings) / 1453 | `rm-637` |
 | the Gothic War: began / Ravenna taken / Totila defeated / the settlement law | 535 CE / 540 CE / 552 CE / 554 CE | `rm-638` |
+| the Altar of Victory: statue set up / first removed / removed by Gratian / Symmachus’ plea | 29 BCE / 357 CE / 382 CE / 384 CE (Eugenius’ restoration, 393, is disputed) | `rm-607` |
 | the annona militaris: three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
 | the limitanei: the frontier lands law (CTh 7.15.1) | 29 April 409 CE | `rm-690` |
 | the laeti: first attested / the land law / the levy law | 296 CE or 297 CE / 5 April 399 CE / 30 January 400 CE | `rm-691` |
@@ -1599,20 +1600,20 @@ rm-603: 347; 379; 395
 rm-604: 382
 rm-605: 380
 rm-606: 391; 392
-rm-607: 29; 382; 384; 393
+rm-607: 29; 357; 382; 384; 393
 rm-608: 340; 374; 397
 rm-609: 390
 rm-610: 377; 383; 395; 408
-rm-611: 109; 111; 300
+rm-611: 300; 312; 313; 337; 391; 392
 rm-612: 325; 341; 451
-rm-613: 330; 419; 420
-rm-614: 382; 385; 390; 405; 1546
+rm-613: 270; 356; 330; 419; 420
+rm-614: 382; 385; 390; 405; 1455; 1546
 rm-615: 354; 387; 395; 430
 rm-616: 412; 413; 426
-rm-617: 311; 313; 314; 411
+rm-617: 311; 314; 411; 412
 rm-618: 451
-rm-619: 343; 366; 385; 494
-rm-620: 440; 461
+rm-619: 385; 440; 461; 494
+rm-620: 440; 452; 461
 rm-621: 395; 476; 410; 439
 rm-622: 395; 408
 rm-623: 395; 410; 408
