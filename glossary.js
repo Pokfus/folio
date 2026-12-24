@@ -16620,7 +16620,8 @@ window.GLOSSARY = {
 "Jnana_Yoga_(book)": "",
 "Duanmu_Ci": "",
 "Bu_Shang": "",
-"Muqaddimah": ""
+"Muqaddimah": "",
+"Murder_of_Parmenion": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -18326,19 +18327,19 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Siege_of_Miletus": "summer 334 BCE",
 "Siege_of_Tyre": "c. January – July or August 332 BCE",
 "Battle_of_Gaugamela": "1 October 331 BCE",
-"Surrender_of_Babylon": "331 BCE",
-"Susa": "Elamite capital; Achaemenid royal residence from the late 6th century BCE",
+"Surrender_of_Babylon": "October 331 BCE",
+"Susa": "c. 4700 BCE – 13th century CE",
 "Burning_of_Persepolis": "330 BCE",
 "Death_of_Darius_III": "330 BCE",
 "Bessus": "reigned 330 – 329 BCE",
 "Battle_of_the_Hydaspes": "326 BCE",
-"Callisthenes": "c. 370 – 327 BCE",
+"Callisthenes": "died c. 327 BCE",
 "Cleitus_the_Black": "died 328 BCE",
 "Conspiracy_of_the_Pages": "327 BCE",
 "Indian_campaign_of_Alexander_the_Great": "327 – 325 BCE",
 "Philotas": "died 330 BCE",
 "Porus": "died c. 317 BCE",
-"Roxana": "c. 340 – c. 310 BCE",
+"Roxana": "died c. 311 – 309 BCE",
 "Alexandria_Eschate": "founded 329 BCE",
 "Death_of_Alexander_the_Great": "323 BCE",
 "Hephaestion": "died 324 BCE",
@@ -24694,7 +24695,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bu_Shang": "5th century BCE",
 "Muqaddimah": "1377",
 "Nanjing_Massacre": "13 December 1937 – February 1938",
-"Sino-Soviet_split": "1956–1989"
+"Sino-Soviet_split": "1956–1989",
+"Murder_of_Parmenion": "330 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -26749,10 +26751,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Callisthenes": ["Callisthenes of Olynthus"],
 "Cleitus_the_Black": ["Cleitus","Black Cleitus","Cleitus son of Dropides"],
 "Conspiracy_of_the_Pages": ["Pages' Conspiracy","conspiracy of the pages","pages' conspiracy"],
-"Indian_campaign_of_Alexander_the_Great": ["Indian campaign","invasion of India","Alexander's Indian campaign"],
+"Indian_campaign_of_Alexander_the_Great": ["Indian campaign","invasion of India","Alexander’s Indian campaign"],
 "Porus": ["Puru"],
 "Roxana": ["Roxane","Roshanak"],
-"Sogdiana": ["Sogdia","Sogdian"],
+"Sogdiana": ["Sogdia","Sogdian","Sogdians"],
 "Alexandria_Eschate": ["Alexandria the Furthest"],
 "Death_of_Alexander_the_Great": ["death of Alexander"],
 "Gedrosia": ["Gedrosian desert"],
@@ -36168,7 +36170,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Third_Sacred_War": ["Phocian War"],
 "Battle_of_Chaeronea": ["Battle of Chaironeia","Chaeronea"],
 "League_of_Corinth": ["Hellenic League of Philip II","Corinthian League"],
-"Cultural_Revolution": ["Great Proletarian Cultural Revolution"]
+"Cultural_Revolution": ["Great Proletarian Cultural Revolution"],
+"Murder_of_Parmenion": ["murder of Parmenion","killing of Parmenion","assassination of Parmenion","death of Parmenion"],
+"Philotas": ["Philotas son of Parmenion"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53150,7 +53154,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Jnana_Yoga_(book)": ["work","philosophy","india","hinduism"],
 "Duanmu_Ci": ["person","philosophy","china","confucianism"],
 "Bu_Shang": ["person","philosophy","china","confucianism"],
-"Muqaddimah": ["work","education","history","philosophy"]
+"Muqaddimah": ["work","education","history","philosophy"],
+"Murder_of_Parmenion": ["event","history","politics","greece","classical"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

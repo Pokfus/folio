@@ -868,6 +868,20 @@
     "gr-697": ["Metacom"],
     "gr-698": ["Council"],
     "gr-700": ["Hegemon_system", "Council"],
+    "gr-701": ["Historiē"],
+    "gr-718": ["Historiē"],
+    "gr-702": ["Cleopatra_VII"],
+    "gr-703": ["Pausanias"],
+    "gr-704": ["Hecataeus_of_Miletus"],
+    "gr-706": ["Anaximenes"],
+    "gr-708": ["Anaximenes"],
+    "gr-710": ["Abydos,_Egypt"],
+    "gr-712": ["Battle_of_Mycale", "Battle_of_Lade"],
+    "gr-714": ["Phrygian_language"],
+    "gr-716": ["Saguntum"],
+    "gr-717": ["Water"],
+    "gr-719": ["Embassy"],
+    "gr-731": ["Balkan_campaign_(World_War_II)"]
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

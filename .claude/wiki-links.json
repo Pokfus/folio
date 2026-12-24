@@ -1,17 +1,19 @@
 {
- "generated": "2026-12-22T09:02Z",
+ "generated": "2026-12-24T15:54Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10577,
-  "redirect-broader": 969,
-  "redirect-variant": 564,
-  "section-redirect": 208,
-  "none": 1206,
-  "disambig-resolved": 112,
-  "disambiguation": 122,
+  "ok": 10615,
+  "redirect-broader": 958,
+  "redirect-variant": 558,
+  "section-redirect": 205,
+  "none": 1191,
+  "disambig-resolved": 110,
+  "disambiguation": 119,
   "list-page": 5,
+  "undefined": 2,
   "search-match": 11,
-  "no-article": 8
+  "no-article": 7,
+  "exact": 1
  },
  "cards": {
   "wh-001": {
@@ -24240,11 +24242,12 @@
    "status": "ok"
   },
   "gr-732": {
-   "answer": "Parmenion",
-   "title": "Parmenion",
-   "url": "https://en.wikipedia.org/wiki/Parmenion",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "murder of Parmenion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
   },
   "gr-733": {
    "answer": "Cleitus the Black",
