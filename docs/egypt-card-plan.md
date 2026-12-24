@@ -1773,10 +1773,10 @@ safe.
     eg-988  Ebers Papyrus
     eg-989  ancient Egyptian surgery
     eg-990  ancient Egyptian pharmacology
-    eg-991  Hesy-Ra
-    eg-992  Papyrus Berlin 3027
+    eg-991  ancient Egyptian dentistry
+    eg-992  healing spell
     eg-993  bow drill
-    eg-994  adze
+    eg-994  ancient Egyptian tools
     eg-995  mortise and tenon
     eg-996  Dahshur boats
     eg-997  cobalt glass

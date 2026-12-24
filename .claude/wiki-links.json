@@ -87116,19 +87116,20 @@
    "manual": true
   },
   "eg-991": {
-   "answer": "Hesy-Ra",
-   "title": "Hesy-Ra",
-   "url": "https://en.wikipedia.org/wiki/Hesy-Ra",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian dentistry",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-992": {
-   "answer": "Papyrus Berlin 3027",
-   "title": "Erman Papyrus",
-   "url": "https://en.wikipedia.org/wiki/Erman_Papyrus",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Papyrus Berlin 3027"
+   "answer": "healing spell",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-993": {
    "answer": "bow drill",
@@ -87138,11 +87139,12 @@
    "status": "ok"
   },
   "eg-994": {
-   "answer": "adze",
-   "title": "Adze",
-   "url": "https://en.wikipedia.org/wiki/Adze",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian tools",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-995": {
    "answer": "mortise and tenon",

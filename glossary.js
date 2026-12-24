@@ -16719,7 +16719,10 @@ window.GLOSSARY = {
 "Ancient_Egyptian_timekeeping": "",
 "Ancient_Egyptian_physician": "",
 "Ancient_Egyptian_surgery": "",
-"Ancient_Egyptian_pharmacology": ""
+"Ancient_Egyptian_pharmacology": "",
+"Ancient_Egyptian_dentistry": "",
+"Healing_spell": "",
+"Ancient_Egyptian_tools": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33142,9 +33145,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Castor_oil": ["oil of ricinus","kiki oil"],
 "Hesy-Ra": ["Hesy-Re","Hesire","Hesy"],
 "Papyrus_Berlin_3027": ["Berlin Papyrus 3027","Spells for Mother and Child","Mutter und Kind"],
-"Bow_drill": ["bow-drill","bow drills"],
+"Bow_drill": ["bow drill","bow drills","bow-drill","bowdrill"],
 "Adze": ["adzes"],
-"Mortise_and_tenon": ["mortise and tenon joint","mortise-and-tenon","mortice and tenon"],
+"Mortise_and_tenon": ["mortise and tenon","mortise-and-tenon","mortise and tenon joint"],
 "Dahshur_boats": ["Dashur boats","Dahshur boat"],
 "Cobalt_glass": ["cobalt blue glass","cobalt-blue glass"],
 "Chaeremon_of_Alexandria": ["Chaeremon the Stoic","Cheremon of Alexandria"],
@@ -36489,7 +36492,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_timekeeping": ["Egyptian timekeeping","Egyptian hours","timekeeping in ancient Egypt"],
 "Ancient_Egyptian_physician": ["ancient Egyptian physician","Egyptian physician","swnw","sunu"],
 "Ancient_Egyptian_surgery": ["ancient Egyptian surgery","Egyptian surgery","surgery in ancient Egypt"],
-"Ancient_Egyptian_pharmacology": ["ancient Egyptian pharmacology","Egyptian pharmacology","ancient Egyptian medicines","Egyptian pharmacy"]
+"Ancient_Egyptian_pharmacology": ["ancient Egyptian pharmacology","Egyptian pharmacology","ancient Egyptian medicines","Egyptian pharmacy"],
+"Ancient_Egyptian_dentistry": ["ancient Egyptian dentistry","Egyptian dentistry","dentistry in ancient Egypt"],
+"Healing_spell": ["healing spell","healing spells","medical spell"],
+"Ancient_Egyptian_tools": ["ancient Egyptian tools","Egyptian tools","Egyptian tool"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49371,9 +49377,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Castor_oil": ["object","medicine","plant"],
 "Hesy-Ra": ["person","medicine","history","egypt"],
 "Papyrus_Berlin_3027": ["text","medicine","religion","egypt"],
-"Bow_drill": ["technology","craft","science"],
+"Bow_drill": ["technology","tool","craft"],
 "Adze": ["technology","craft","science"],
-"Mortise_and_tenon": ["technology","craft","science"],
+"Mortise_and_tenon": ["technology","craft","woodworking"],
 "Dahshur_boats": ["object","technology","egypt"],
 "Cobalt_glass": ["technology","craft","science"],
 "Chaeremon_of_Alexandria": ["person","philosophy","religion","egypt"],
@@ -53570,7 +53576,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_timekeeping": ["practice","time","science","astronomy","religion","egypt"],
 "Ancient_Egyptian_physician": ["person","medicine","profession","egypt"],
 "Ancient_Egyptian_surgery": ["practice","medicine","surgery","egypt"],
-"Ancient_Egyptian_pharmacology": ["practice","medicine","plants","egypt"]
+"Ancient_Egyptian_pharmacology": ["practice","medicine","plants","egypt"],
+"Ancient_Egyptian_dentistry": ["egypt","medicine","science"],
+"Healing_spell": ["religion","medicine","magic"],
+"Ancient_Egyptian_tools": ["egypt","technology","tool","craft"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
