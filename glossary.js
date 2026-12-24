@@ -19699,8 +19699,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hundred_Flowers_Campaign": "1956–1957",
 "Anti-Rightist_Campaign": "1957–1958",
 "Great_Chinese_Famine": "1959–1961",
-"Lushan_Conference": "1959",
-"Seven_Thousand_Cadres_Conference": "1962",
+"Lushan_Conference": "2 July – 16 August 1959",
+"Seven_Thousand_Cadres_Conference": "11 January – 7 February 1962",
 "Red_Guards": "1966–1968",
 "Quotations_from_Chairman_Mao_Tse-tung": "1964",
 "Down_to_the_Countryside_Movement": "1968–1980",
@@ -24693,7 +24693,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Duanmu_Ci": "5th century BCE",
 "Bu_Shang": "5th century BCE",
 "Muqaddimah": "1377",
-"Nanjing_Massacre": "13 December 1937 – February 1938"
+"Nanjing_Massacre": "13 December 1937 – February 1938",
+"Sino-Soviet_split": "1956–1989"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36128,7 +36129,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Siege_of_Syracuse_(414–413_BCE)": ["Athenian siege of Syracuse"],
 "Trial_of_the_generals": ["trial of the Arginusae generals","Arginusae trial"],
 "Duanmu_Ci": ["Zigong"],
-"Bu_Shang": ["Zixia"]
+"Bu_Shang": ["Zixia"],
+"Cultural_Revolution": ["Great Proletarian Cultural Revolution"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

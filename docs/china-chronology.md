@@ -1066,23 +1066,54 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | People’s Volunteer Army | ordered 8 October 1950; crossed the Yalu 19 October 1950; first battle 25 October 1950; last troops home 26 October 1958 (the farewell in Pyongyang was on 25 October) | cnh-659 source 1, source 2, source 7 (`cnh-659`) |
 | First Five-Year Plan (its data section) | Years covered: 1953 – 1957; Adopted: 30 July 1955; Soviet projects: 156 agreed, 150 completed; Industry growth: 18% a year officially; 14.4% by another estimate | the card’s sources (`cnh-660`) |
 | First Five-Year Plan (China) | 1953 – 1957, adopted 30 July 1955 | cnh-660 source 1 (`cnh-660`) |
-| the general line / the upsurge / the fixed interest ended | 1953 / 1955 – 1956 / September 1966 | Saitō; Walker (`cnh-661`) |
-| "a hundred flowers" proposed / the contradictions speech / the views aired | 28 April 1956 / 27 February 1957 / 8 May – 7 June 1957 | the party; Mao (`cnh-662`) |
-| the Anti-Rightist Campaign began / labels removed / review completed | 8 June 1957 / 1978 / 1981 | Mao; the party history office (`cnh-663`) |
-| the Great Leap Forward | May 1958 – winter 1960 | the party (`cnh-664`) |
-| the commune resolution / townships restored / the communes dissolved | 29 August 1958 / 4 December 1982 / winter 1982 – 1983 | the Central Committee; the NPC; Dikötter (`cnh-665`) |
-| the Great Chinese Famine | 1959 – 1961 | Ó Gráda (`cnh-666`) |
-| the Lushan Conference opened / Peng's letter / Mao's rebuttal / the plenum | 2 July / 14 July / 23 July / 2 – 16 August 1959 | the party news site (`cnh-667`) |
-| the Sino-Soviet rift opened / the experts recalled / the border clashes | February 1956 / 16 July 1960 / 2 – 15 March 1969 | the NSC; Luan; Lüthi (`cnh-668`) |
-| the Seven Thousand Cadres Conference / Liu's speech / Mao's self-criticism | 11 January – 7 February 1962 / 27 January / 30 January 1962 | Liu; Mao (`cnh-669`) |
-| the Cultural Revolution / enrolment halted / the party's verdict | May 1966 – October 1976 / 13 June 1966 / 27 June 1981 | the party (`cnh-670`) |
-| the Red Guards appeared / the first and last reviews | June 1966 / 18 August 1966 / 26 November 1966 | People's Daily Online (`cnh-671`) |
-| the *Quotations*: first edition / revised / the foreword / withdrawn | 1 May 1964 / 1 August 1965 / 16 December 1966 / 12 February 1979 | a Chinese account; Lin Biao (`cnh-672`) |
-| the Down to the Countryside mass phase / the directive | 1968 – 1980 / 22 December 1968 | Fiskesjö; the party (`cnh-673`) |
-| the Gang of Four arrested / tried | 6 October 1976 / 20 November 1980 – 25 January 1981 | the party; Zheng (`cnh-675`) |
-| Nixon's visit / the Shanghai Communiqué / relations | 21 – 28 February 1972 / 27 February 1972 / 1 January 1979 | FRUS; the Office of the Historian (`cnh-676`) |
-| Boluan Fanzheng began / the truth debate / the third plenum / the resolution | October 1976 / 11 May 1978 / December 1978 / 27 June 1981 | the party; Zhang; Worden (`cnh-679`) |
-| the reform: third plenum / urban reform / the market economy | December 1978 / October 1984 / November 1993 | Worden; Deng; the 1993 communiqué (`cnh-680`) |
+| Socialist transformation (its data section) | General line: 15 June 1953; Speeded up: 31 July 1955; Co-operatives: 91.2% of rural households by May 1956; Interest ended: September 1966 | the card’s sources (`cnh-661`) |
+| socialist transformation: general line / public / approved | 15 June 1953 / September 1953 / February 1954 | So; Party history page (`cnh-661`) |
+| Mao’s speed-up speech | 31 July 1955 | Mao, vol. 5 (`cnh-661`) |
+| fixed interest ended | September 1966 | Beijing Review 1979 no. 7 (`cnh-661`) |
+| Hundred Flowers Campaign (its data section) | Slogan proposed: 28 April 1956; Mao’s speech: 27 February 1957; Views aired: 8 May – 7 June 1957 | the card’s sources (`cnh-662`) |
+| Hundred Flowers: slogan proposed / formally put forward | 28 April / 2 May 1956 | Party history page (`cnh-662`) |
+| party forums for outsiders | 8 May – 3 June 1957 | Zhu thesis; Party chronicle (`cnh-662`) |
+| Anti-Rightist Campaign (its data section) | Launched: 8 June 1957; Ended: Summer 1958; Review finished: End of 1981; People labelled: About 550,000 | the card’s sources (`cnh-663`) |
+| Anti-Rightist Campaign: launched / ended / labels lifted / review finished | 8 June 1957 / summer 1958 / 1978 / end of 1981 | Party history page (`cnh-663`) |
+| Great Leap Forward (its data section) | Began: May 1958; Famine: 1959 – 1961; Stopped: Winter 1960; Excess deaths: 16.5 to 45 million, by different estimates | the card’s sources (`cnh-664`) |
+| Great Leap Forward: general line / stopped / famine | May 1958 / winter 1960 / 1959–1961 | Party history page; Meng, Qian and Yared (`cnh-664`) |
+| people's commune (its data section) | Resolution: 29 August 1958; Townships back: 4 December 1982; Split ordered: 12 October 1983; Fully replaced: 4 June 1985 | the card’s sources (`cnh-665`) |
+| people’s communes: resolution / township governments restored in law / separation ordered / completed | 29 August 1958 / 4 December 1982 / 12 October 1983 / reported 4 June 1985 | Peking Review; constitution; Party chronicle (`cnh-665`) |
+| Great Chinese Famine (its data section) | Famine: 1959 – 1961; Deaths peaked: Spring 1960; Deaths (est.): 16.5 to 45 million, estimates differ | the card’s sources (`cnh-666`) |
+| Great Chinese Famine | 1959 – 1961 (official definition and most studies); 1958 – 1962 in some books; peak spring 1960 | Meng, Qian and Yared 2015; Ó Gráda 2013 (`cnh-666`) |
+| Lushan Conference (its data section) | Met: 2 July – 16 August 1959; Peng’s letter: 14 July 1959; Mao’s attack: 23 July 1959; Peng replaced: 17 September 1959, by Lin Biao | the card’s sources (`cnh-667`) |
+| Lushan Conference | enlarged Politburo 2 July – 1 August, Eighth Plenum 2 – 16 August 1959; Lin Biao minister 17 September 1959 | Party chronicle 1959 (`cnh-667`) |
+| Sino-Soviet split (its data section) | Rift opened: February 1956, over Stalin; Experts recalled: 16 July 1960; Border clashes: 2 and 15 March 1969; Relations mended: 16 May 1989 | the card’s sources (`cnh-668`) |
+| Sino-Soviet split | February 1956 (Khrushchev’s speech) – 16 May 1989 (normalisation); bomb refused 20 June 1959; experts recalled 16 July 1960; clashes 2 and 15 March 1969 | Dong Wang; Luan; Lüthi 2012; Novosti 1989 (`cnh-668`) |
+| Seven Thousand Cadres Conference (its data section) | Met: 11 January – 7 February 1962; Liu’s speech: 27 January 1962; Mao’s speech: 30 January 1962, accepting the main blame; Attended: More than 7,000 officials | the card’s sources (`cnh-669`) |
+| Seven Thousand Cadres Conference | 11 January – 7 February 1962; Liu 27 January; Mao 30 January; Deng 6 February | Liu Shaoqi, Selected Works 2, n. 189; marxists.org texts (`cnh-669`) |
+| Cultural Revolution (its data section) | Launched: 16 May 1966; Ended: October 1976; Party’s verdict: 27 June 1981; Deaths (est.): 500,000 to 8 million, estimates differ | the card’s sources (`cnh-670`) |
+| Cultural Revolution | 16 May 1966 (circular) – October 1976; Sixteen Points adopted 8 August 1966 | Circular; Peking Review; 1981 resolution (`cnh-670`) |
+| Red Guards (its data section) | Appeared: June 1966; First review: 18 August 1966; Last review: 26 November 1966 | the card’s sources (`cnh-671`) |
+| Red Guards: name adopted | 29 May 1966 (memoir); posters signed so by 2 June 1966 | Luo Xiaohai (`cnh-671`) |
+| First and last rallies | 18 August / 25–26 November 1966 | Peking Review 1966 no. 49 (`cnh-671`) |
+| Quotations from Chairman Mao Tse-tung (its data section) | First edition: 1 May 1964; Revised: 1 August 1965; Foreword: 16 December 1966; Withdrawn: 12 February 1979 | the card’s sources (`cnh-672`) |
+| Quotations: first edition / revised / foreword / withdrawn | 1 May 1964 / 1 August 1965 / 16 December 1966 / 12 February 1979 | agree with the table in china-chronology.md (`cnh-672`) |
+| Down to the Countryside Movement (its data section) | Mass phase: 1968 – 1980; Directive: 22 December 1968 | the card’s sources (`cnh-673`) |
+| Down to the Countryside Movement | mass phase 1968–1980; directive printed 22 December 1968 | Xu, Fiskesjö (`cnh-673`) |
+| Entrance examinations restored | 1977 | Fiskesjö (`cnh-673`) |
+| Lin Biao (its data section) | Birth: 5 December 1907; Defence minister: 17 September 1959 – 13 September 1971; Named successor: 14 April 1969 (age 61); Death: 13 September 1971 (age 63) | the card’s sources (`cnh-674`) |
+| Lin Biao: defence minister | 17 September 1959 | Peking Review 1959 no. 38 (also the Party chronicle) (`cnh-674`) |
+| Lin Biao named successor | 14 April 1969 | party constitution (`cnh-674`) |
+| Death | 13 September 1971, near Öndörkhaan | Party biography; SCMP (`cnh-674`) |
+| Gang of Four (its data section) | Arrested: 6 October 1976; Tried: 20 November 1980 – 25 January 1981 | the card’s sources (`cnh-675`) |
+| Gang of Four arrested / tried / sentenced / commuted | 6 October 1976 / 20 November 1980 – 25 January 1981 / 25 January 1981 / 25 January 1983 | Party; Beijing Review; Christian Science Monitor (`cnh-675`) |
+| Toll in the indictment | 729,511 persecuted, 34,800 dead | Beijing Review 1980 no. 48, p. 19 (`cnh-675`) |
+| Shanghai Communiqué (its data section) | Visit: 21 – 28 February 1972; Issued: 27 February 1972; Relations begin: 1 January 1979 | the card’s sources (`cnh-676`) |
+| Shanghai Communiqué | 27 February 1972 (published in China 28 February); visit 21–28 February 1972; relations 1 January 1979 | FRUS document 203; Chinese embassy; CRS (`cnh-676`) |
+| Hua Guofeng (its data section) | Birth: 16 February 1921; Premier: April 1976 (age 55); Party chairman: 7 October 1976 – 28 June 1981; Death: 20 August 2008 (age 87) | the card’s sources (`cnh-677`) |
+| Hua Guofeng | premier 7 April 1976 – September 1980; party chairman 7 October 1976 – 29 June 1981 | CIA 1977; Xinhua 2008; Beijing Review 27, 1981 (`cnh-677`) |
+| Deng Xiaoping (its data section) | Birth: 22 August 1904; In France: 1920 – 1926; Third plenum: December 1978 (age 74); Death: 19 February 1997 (age 92) | the card’s sources (`cnh-678`) |
+| Deng Xiaoping | 22 August 1904 – 19 February 1997; general secretary September 1956; military commission chairman June 1981 – November 1989 | People’s Daily life (`cnh-678`) |
+| Boluan Fanzheng (its data section) | Began: October 1976; Debate opened: 11 May 1978; Third plenum: December 1978; Resolution: 27 June 1981 | the card’s sources (`cnh-679`) |
+| Boluan Fanzheng | October 1976 – 27 June 1981; truth article 11 May 1978; plenum 18 – 22 December 1978 | Teiwes and Sun; ANU Press 2018; the resolution (`cnh-679`) |
+| Chinese economic reform (its data section) | Third plenum: December 1978; Urban reform: October 1984; Market economy: November 1993 | the card’s sources (`cnh-680`) |
+| Reform and opening up | begins 18 – 22 December 1978; decision of 20 October 1984; plenum of 11 – 14 November 1993; no agreed end | ANU Press 2018; Deng 1984; communiqué 1993 (`cnh-680`) |
 | the Xiaogang pact / endorsed / terms lengthened / extended | December 1978 / 1982 / 1984 / 1993 | Deakin and Meng (`cnh-681`) |
 | the zones decided / the first four / Hainan | July 1979 / August – October 1980 / 1988 | Zeng (`cnh-682`) |
 | the open letter / abortions peaked / two children | 25 September 1980 / 1983 / 1 January 2016 | Xinhua; Mei and Jiang; Wang (`cnh-683`) |
