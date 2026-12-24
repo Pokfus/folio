@@ -2236,7 +2236,7 @@
    "status": "ok"
   },
   "gr-167": {
-   "answer": "votive dedication",
+   "answer": "early Greek votive dedication",
    "title": null,
    "url": null,
    "via": null,
@@ -22698,7 +22698,7 @@
    "status": "ok"
   },
   "gr-601": {
-   "answer": "Medea",
+   "answer": "Medea (play)",
    "title": "Medea (play)",
    "url": "https://en.wikipedia.org/wiki/Medea_(play)",
    "via": "glossary",
@@ -35205,10 +35205,11 @@
   },
   "gr-909": {
    "answer": "narthex",
-   "title": "Narthex",
-   "url": "https://en.wikipedia.org/wiki/Narthex",
+   "title": "Ferula communis",
+   "url": "https://en.wikipedia.org/wiki/Ferula_communis",
    "via": "answer",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "gr-910": {
    "answer": "Pandora",
