@@ -806,7 +806,7 @@ Filled batch by batch, from the source each row names.
 | Trail of Tears: Removal Act / Choctaw removal / Cherokee removal | 28 May 1830 / 1831 – 1833 / May 1838 – March 1839 CE | Library of Congress; Encyclopedia of Arkansas; National Park Service (`wh-817`) |
 | Women’s suffrage: Seneca Falls / New Zealand / Britain in part / United States | 1848 / 19 September 1893 / 6 February 1918 / 18 August 1920 CE (no beginning or end agreed: undatable) | National WWI Museum; Ministry for Women; Crawford; National Archives (`wh-818`) |
 | Mary Wollstonecraft: lived / <i>Rights of Men</i> / <i>Rights of Woman</i> | 27 April 1759 – 10 September 1797 / November 1790 / 1792 CE | Stanford Encyclopedia; Godwin (`wh-819`) |
-| Sanitary movement: Chadwick’s report / first Public Health Act / Great Stink / later Act | July 1842 / 1848 / summer 1858 / 1875 CE (no beginning or end agreed: undatable) | Chadwick; Bastos; Hansard; Nosrati and others (`wh-820`) |
+| Sanitary movement: Chadwick’s report / first Public Health Act / Great Stink / later Acts | July 1842 / 1848 / summer 1858 / 1872 and 1875 CE (no beginning or end agreed: undatable) | Chadwick; Bastos; Hansard; Nosrati and others; Nagashima (`wh-820`) |
 | Germ theory of disease | none: `undatable`; Semmelweis 1847, Snow 1854, Lister 1867, Koch 1876 and 24 March 1882 stand in the text by their owners | Cavaillon and Legout; Lister; Nobel biography; Sravanthi (`wh-821`) |
 | Charles Darwin: born / *Beagle* voyage / joint papers / *Origin* published / died | 12 February 1809 / 27 December 1831 – 2 October 1836 / 1 July 1858 / 24 November 1859 / 19 April 1882 CE | Westminster Abbey; the *Autobiography*; the Darwin Correspondence Project; Freeman (`wh-822`) |
 | On the Origin of Species: published / “survival of the fittest” added / sixth edition | 24 November 1859 (offered to the trade 22 November) / 1869, fifth edition / February 1872 CE | Freeman; the Darwin Correspondence Project (`wh-823`) |
@@ -1791,7 +1791,7 @@ wh-816: 1845; 27; 2; 1848; 55%
 wh-817: 28; 1830; 1831; 1833; 1838; 1839; 4,000 – 5,000
 wh-818: 1848; 19; 1893; 6; 1918; 30; 1928; 18; 1920
 wh-819: 27; 1759; 1790; 1792; 10; 1797
-wh-820: 1842; 1848; 1858; 1875
+wh-820: 1842; 1848; 1858; 1872; 1875
 wh-821: 1857; 1867; 1876; 24 March 1882
 wh-822: 12; 1809; 27; 1831; 2; 1836; 1 July 1858; 24; 1859; 19; 1882
 wh-823: 24; 1859; 1869; 1872; 1,250
