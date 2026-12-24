@@ -349,6 +349,14 @@ Two answer terms collided between batches before import and were moved: the Brem
 `eg-705` took the hypostyle hall, which was also the unwritten line `eg-956`; that line now carries `eg-705`'s old
 subject, the temple as a model of the cosmos, to research when it is written.
 
+**The audit of Dec 2026 took the famous terms back** (`docs/full-audits/eg-701-800.md`; an answer is unique within its
+collection only): `eg-707` syncretism, `eg-709` Astarte, `eg-711` Ancient Egyptian creation myths, `eg-720` murder of
+Osiris, `eg-725` Destruction of Mankind, `eg-740` Egyptian mythology, `eg-748` Field of Reeds, `eg-753` mummification,
+`eg-756` embalmer, `eg-759` funeral procession, `eg-760` coffin, `eg-764` Book of the Dead, `eg-770` tomb chapel,
+`eg-771` funerary stela, `eg-772` mortuary cult, `eg-774` scenes of daily life, `eg-775` grave goods, `eg-777` tomb
+model, `eg-778` dog, `eg-781` tomb robbery, `eg-784` tuberculosis, `eg-785` mourning, `eg-787` ancestor cult, `eg-791`
+pharaoh. `eg-825` keeps netjer nefer. The other lines keep the term listed above.
+
 **`eg-801`–`eg-900` (written together, in ten parallel batches) retitled 90 lines** to the term each card
 answers; ten kept their line (`eg-805`, `eg-810`, `eg-851`, `eg-868`, `eg-870`, `eg-876`, `eg-891`, `eg-895`,
 `eg-897`, `eg-899`). Almost all of them named an area — kingship's administration, law and army, the whole of
@@ -1444,14 +1452,14 @@ safe.
     eg-704  Instruction of Kagemni
     eg-705  Hypostyle hall
     eg-706  Khepri
-    eg-707  Ra-Horakhty
+    eg-707  Syncretism
     eg-708  Daily temple ritual
-    eg-709  Reshep
+    eg-709  Astarte
     eg-710  Democratisation of the afterlife
 
 ### Myth and cosmology — `eg-myth`
 
-    eg-711  Bremner-Rhind Papyrus
+    eg-711  Ancient Egyptian creation myths
     eg-712  Nun
     eg-713  Benben
     eg-714  Ennead
@@ -1460,12 +1468,12 @@ safe.
     eg-717  Ogdoad
     eg-718  Atum
     eg-719  Osiris myth
-    eg-720  Byblos
+    eg-720  Murder of Osiris
     eg-721  Great Hymn to Osiris
     eg-722  Contendings of Horus and Seth
     eg-723  Eye of Horus
     eg-724  Eye of Ra
-    eg-725  Festival of Drunkenness
+    eg-725  Destruction of Mankind
     eg-726  Book of the Heavenly Cow
     eg-727  Solar barque
     eg-728  Apep
@@ -1480,7 +1488,7 @@ safe.
     eg-737  Horus of Behdet
     eg-738  Diodorus Siculus
     eg-739  On Isis and Osiris
-    eg-740  Historiola
+    eg-740  Egyptian mythology
 
 ### Death, burial and the afterlife — `eg-death`
 
@@ -1491,46 +1499,46 @@ safe.
     eg-745  Akh
     eg-746  Ren
     eg-747  Imperishable stars
-    eg-748  Aaru
+    eg-748  Field of Reeds
     eg-749  Weighing of the heart
     eg-750  Hall of the Two Truths
     eg-751  Negative Confession
     eg-752  Ammit
-    eg-753  Per-nefer
+    eg-753  Mummification
     eg-754  Ritual of Embalming
     eg-755  Natron
-    eg-756  Paraschistes
+    eg-756  Embalmer
     eg-757  Canopic jar
     eg-758  Opening of the Mouth
-    eg-759  Tekenu
-    eg-760  Mummy board
+    eg-759  Funeral procession
+    eg-760  Coffin
     eg-761  Anthropoid coffin
     eg-762  Sarcophagus
     eg-763  Mummy mask
-    eg-764  Papyrus of Ani
+    eg-764  Book of the Dead
     eg-765  Heart scarab
     eg-766  Books of the Netherworld
     eg-767  Funerary cone
     eg-768  Pyramid complex
     eg-769  Rock-cut tomb
-    eg-770  Tomb of Perneb
-    eg-771  Slab stela
-    eg-772  Djefaihapi
+    eg-770  Tomb chapel
+    eg-771  Funerary stela
+    eg-772  Mortuary cult
     eg-773  Offering list
-    eg-774  Raemkai
-    eg-775  Senebtisi
+    eg-774  Scenes of daily life
+    eg-775  Grave goods
     eg-776  Overseer shabti
-    eg-777  Servant statue
-    eg-778  Abutiu
+    eg-777  Tomb model
+    eg-778  Dog
     eg-779  Soul house
     eg-780  Memphite Necropolis
-    eg-781  Leopold-Amherst Papyrus
+    eg-781  Tomb robbery
     eg-782  Coffin reuse
     eg-783  Schistosomiasis
-    eg-784  Pott's disease
-    eg-785  Djeret
+    eg-784  Tuberculosis
+    eg-785  Mourning
     eg-786  Letters to the dead
-    eg-787  Akh iqer en Ra
+    eg-787  Ancestor cult
     eg-788  Ancestor bust
     eg-789  House of eternity
     eg-790  Books of Breathing
@@ -1539,7 +1547,7 @@ safe.
 
 ### Kingship and the state — `eg-kingship`
 
-    eg-791  Prenomen
+    eg-791  Pharaoh
     eg-792  Window of Appearance
     eg-793  Nebty name
     eg-794  Cartouche
