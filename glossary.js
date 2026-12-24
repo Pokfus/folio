@@ -36252,7 +36252,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_Chaeronea": ["Battle of Chaironeia","Chaeronea"],
 "League_of_Corinth": ["Hellenic League of Philip II","Corinthian League"],
 "Cultural_Revolution": ["Great Proletarian Cultural Revolution"],
-"Pan_Jixun": ["P’an Chi-hsün"]
+"Pan_Jixun": ["P’an Chi-hsün"],
 "Ancient_Egyptian_creation_myths": ["Egyptian creation myths","Egyptian creation myth","ancient Egyptian creation myth","Egyptian cosmogony"],
 "Murder_of_Osiris": ["murder of Osiris","death of Osiris","killing of Osiris"],
 "Astarte": ["Astarte","Ashtart","Athtart","Ashtoret"],
