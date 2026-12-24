@@ -33110,8 +33110,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Merkhet": ["merkhet","merkhets"],
 "Winged_sun": ["winged sun","winged sun disc","winged disc","winged disk","winged globe"],
 "Trajan's_Kiosk": ["Trajan’s Kiosk","Kiosk of Trajan","Pharaoh’s Bed"],
-"Pyramid_of_Cestius": ["Pyramid of Gaius Cestius","Pyramid of Caius Cestius","Tomb of Cestius"],
-"Egyptomania": ["Egyptomanie"],
+"Pyramid_of_Cestius": ["Pyramid of Cestius","Pyramid of Caius Cestius"],
+"Egyptomania": ["Egyptomania","Tutmania"],
 "Ancient_Egyptian_mathematics": ["Egyptian mathematics"],
 "Egyptian_numerals": ["Egyptian numeral system","hieroglyphic numerals"],
 "Egyptian_fraction": ["Egyptian fractions"],
@@ -36473,7 +36473,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Obelisk": ["obelisks","tekhen"],
 "Dromos": ["dromoi","temple dromos"],
 "Rock-cut_temple": ["rock temple","speos","hemispeos","rock-cut temples"],
-"Ancient_Egyptian_palace": ["Egyptian palace","royal palace of Egypt","per-aa"]
+"Ancient_Egyptian_palace": ["Egyptian palace","royal palace of Egypt","per-aa"],
+"Lapis_lazuli": ["lapis lazuli","lapis"],
+"Bek_(sculptor)": ["Bek","Bak"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49328,11 +49330,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Seshat": ["deity","religion","writing","egypt"],
 "Merkhet": ["object","science","astronomy","egypt"],
 "Winged_sun": ["concept","art","religion"],
-"Lapis_lazuli": ["object","art","trade"],
-"Bek_(sculptor)": ["person","art","egypt"],
-"Trajan's_Kiosk": ["building","architecture","egypt","roman egypt"],
-"Pyramid_of_Cestius": ["building","architecture","rome","egypt"],
-"Egyptomania": ["concept","art","architecture","history"],
+"Lapis_lazuli": ["object","trade","art","religion","egypt"],
+"Bek_(sculptor)": ["person","art","history","egypt","new kingdom","amarna period"],
+"Trajan's_Kiosk": ["building","architecture","religion","egypt","roman egypt","nubia"],
+"Pyramid_of_Cestius": ["building","architecture","art","rome","egypt"],
+"Egyptomania": ["concept","culture","art","architecture","history","egypt"],
 "Ancient_Egyptian_mathematics": ["concept","science","mathematics","egypt"],
 "Egyptian_numerals": ["concept","writing","mathematics","egypt"],
 "Egyptian_fraction": ["concept","mathematics","science","egypt"],
