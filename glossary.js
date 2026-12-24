@@ -17503,7 +17503,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Antiochus_III_the_Great": "reigned 223/222 – 187 BCE",
 "Roman-Seleucid_War": "192 – 188 BCE",
 "Battle_of_Thermopylae_(191_BCE)": "191 BCE",
-"Battle_of_Magnesia": "190 BCE",
+"Battle_of_Magnesia": "Winter of 190/189 BCE",
 "Treaty_of_Apamea": "188 BCE",
 "Third_Macedonian_War": "171 – 168 BCE",
 "Perseus_of_Macedon": "179 – 168 BCE",

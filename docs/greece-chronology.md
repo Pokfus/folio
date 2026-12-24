@@ -1299,14 +1299,20 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | freedom of the Greeks: Tyre decree | 315 BCE, Antigonus I | Shane Wallace, “The Freedom of the Greeks in the Early Hellenistic Period (337–262 BC):… (`gr-855`) |
 | freedom of the Greeks: Ptolemy’s tour | 308 BCE, Corinth and Sicyon | Shane Wallace, “The Freedom of the Greeks in the Early Hellenistic Period (337–262 BC):… (`gr-855`) |
 | freedom of the Greeks: Rome’s promise | 196 BCE, at the Isthmian Games | Polybius, Histories 4.25 and 18.44–46, trans. Evelyn S. Shuckburgh (London: Macmillan,… (`gr-855`) |
-| Roman–Seleucid War: Start | 192 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 67–114, (`gr-856`) |
-| Roman–Seleucid War: End | 188 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 67–114, (`gr-856`) |
-| Battle of Magnesia: Date | 190 BCE | Livy, The History of Rome 37.39–45, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-857`) |
-| Treaty of Apamea | 188 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 113–16, (`gr-858`) |
-| Third Macedonian War: Start | 171 BCE | Polybius, Histories 27.1–16, trans. W. R. Paton, Loeb Classical Library, vol. 5 (1926),… (`gr-859`) |
-| Third Macedonian War: End | 168 BCE | Polybius, Histories 27.1–16, trans. W. R. Paton, Loeb Classical Library, vol. 5 (1926),… (`gr-859`) |
-| Perseus: Reigned | 179 – 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-860`) |
-| Perseus: Pydna | 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-860`) |
+| Roman–Seleucid War: Start | 192 BCE, Antiochus lands in Greece | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-856`) |
+| Roman–Seleucid War: Thermopylae | 191 BCE, Rome drives him from Greece | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-856`) |
+| Roman–Seleucid War: Magnesia | Winter of 190/189 BCE | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-856`) |
+| Roman–Seleucid War: End | 188 BCE, Treaty of Apamea | Rolf Strootman, review of The Roman War of Antiochos the Great, by John D. Grainger,… (`gr-856`) |
+| Battle of Magnesia: Date | Winter of 190/189 BCE | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-857`) |
+| Treaty of Apamea: Sworn | 188 BCE, Apamea in Phrygia | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-858`) |
+| Treaty of Apamea: Silver owed | 15,000 Euboic talents | Maurice Holleaux, “Rome and Antiochus,” in The Cambridge Ancient History, vol. 8, Rome… (`gr-858`) |
+| Third Macedonian War: Start | 171 BCE | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-859`) |
+| Third Macedonian War: End | 168 BCE, Battle of Pydna | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-859`) |
+| Third Macedonian War: Epirus sacked | 167 BCE | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-859`) |
+| Perseus of Macedon: Birth | c. 212 BCE | David Golan, “Two Letters of Perseus to the Greeks,” Scripta Classica Israelica 5… (`gr-860`) |
+| Perseus of Macedon: Accession | 179 BCE (age about 32) | David Golan, “Two Letters of Perseus to the Greeks,” Scripta Classica Israelica 5… (`gr-860`) |
+| Perseus of Macedon: Beaten by Rome | 168 BCE, Pydna | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-860`) |
+| Perseus of Macedon: Death | c. 165 BCE or later, in custody at Alba Fucens, Italy | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-860`) |
 | Battle of Pydna: Date | 22 June 168 BCE | Polybius, Histories 29.15–18, trans. W. R. Paton, Loeb Classical Library, vol. 6… (`gr-861`) |
 | province of Macedonia: Four republics | 167 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
 | province of Macedonia: Andriscus revolt | 149 – 148 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
@@ -2375,7 +2381,7 @@ gr-853: 197
 gr-854: 198; 197; 196; 195
 gr-855: 315; 308; 196
 gr-856: 192; 188
-gr-857: 190
+gr-857: 190; 189
 gr-858: 188
 gr-859: 171; 168
 gr-860: 179; 168
