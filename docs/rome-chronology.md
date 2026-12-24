@@ -361,7 +361,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Cimbri and Teutones: set out / first clash / last battles | c. 120 BCE (the usual estimate; Martens 2025 argues for much earlier) / 113 BCE / 102 BCE (Teutones) and 101 BCE (Cimbri) | `rm-297` |
 | the Battle of Arausio / Aquae Sextiae / Vercellae | 6 October 105 BCE (the day is Plutarch, Lucullus 27; the year is Last) / 102 BCE / 101 BCE, 30 July in the Roman calendar (Plutarch, Marius 26) | `rm-298`, `rm-299`, `rm-300` |
 | the comitia tributa: quaestors first elected by the tribes (tradition) | 447 BCE | `rm-701` |
-| ambitus: Livy's first law (tradition) | 432 BCE | `rm-704` |
+| ambitus: Livy's first law (tradition, and doubted) | 432 BCE | `rm-704` |
 | the praetorship created (tradition) | 366 BCE | `rm-707` |
 | the aediles: the plebeian pair (tradition) / the curule pair | 494 BCE / 366 BCE | `rm-708` |
 | the quaestorship: elected by the people (tradition) / opened to the plebs | 447 BCE / 421 BCE | `rm-709` |
@@ -369,7 +369,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | prorogation: the first extended command | 326 BCE (a modern review; Livy's vote falls in the consular year Varro's count makes 327) | `rm-711` |
 | provocatio: the first Valerian law (tradition) / the second (tradition) / the third | 509 BCE / 449 BCE / 300 BCE | `rm-717` |
 | mancipatio: in the Twelve Tables (tradition) | 451 – 450 BCE | `rm-731` |
-| the first proconsul | 326 BCE (as `rm-711`; the vote in Livy's consular year, 327 BCE) | `rm-740` |
+| the first proconsul | 326 BCE (as `rm-711`; the vote in Livy's consular year, 327 BCE) | `rm-711`, `rm-740` |
 | the aerarium: the manumission tax (Livy; a modern reckoning) | 357 BCE | `rm-745` |
 | the denarius: Pliny's year, as one modern history converts it | 269 BCE | `rm-748` |
 | the Parthian Empire: the Arsacid era begins | 247 BCE | `rm-773` |
@@ -480,12 +480,17 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the senatorial order: the ship law | 218 BCE | `rm-699` |
 | the comitia: lawmaking moves from the Comitium to the Forum | 145 BCE | `rm-700` |
 | the comitia tributa: the last two tribes created | 241 BCE (a modern handbook's year; the Periochae print none) | `rm-701` |
-| the ballot laws: Gabinian / Cassian / Papirian / Coelian | 139 BCE / 137 BCE / 131 BCE / 107 BCE | `rm-702` |
+| the ballot laws: Gabinian / Cassian / Papirian / Coelian | 139 BCE / 137 BCE / 131 BCE (Keyes) or 130 BCE (Rafferty 2023) / 107 BCE | `rm-702` |
 | the Commentariolum Petitionis: the campaign it belongs to, if genuine | 64 BCE | `rm-703` |
-| ambitus: the consular law / ten years' exile added | 67 BCE / 63 BCE | `rm-704` |
+| ambitus: a standing court by / Sulla's law / the consular law / ten years' exile added / Pompey's law / Augustus's law | 116 BCE / c. 81 BCE / 67 BCE / 63 BCE / 52 BCE / 18 BCE | `rm-704` |
 | the suffect consul: the one-day consulship | 31 December 45 BCE | `rm-706` |
 | the praetors: the provincial pair / six a year | 227 BCE / 197 BCE | `rm-707` |
-| the aediles of Ceres (a modern bracket in Pomponius) | 44 BCE | `rm-708` |
+| the aediles of Ceres (Dio 43.51) / the office last mentioned | 44 BCE / mid-3rd century CE | `rm-708` |
+| the suffect consulship: Caninius's one day / dropped by Augustus / regular again / a minor post | 31 December 45 BCE / 28 BCE / 5 BCE / between 313 and 324 CE (disputed) | `rm-706` |
+| the praetorship: minimum age set (39) / Sulla's eight / Caesar's 16 | 180 BCE / 81 BCE / 44 BCE | `rm-707` |
+| the quaestorship: doubled / first plebeians elected / 40 under Caesar / loses the treasury | 421 BCE / 409 BCE / 45 BCE / 56 CE | `rm-709` |
+| the censorship: revived after a gap / Claudius / Vespasian and Titus | 70 BCE / 47 CE / 73 – 74 CE | `rm-710` |
+| the comitia tributa: magistrates' elections pass to the Senate (Tacitus) | 14 CE | `rm-701` |
 | prorogation routine (one modern view) | 146 BCE | `rm-711` |
 | provocatio: the PROVOCO denarius of Porcius Laeca | 110 – 109 BCE | `rm-717` |
 | the lex Plautia Papiria | 89 BCE | `rm-718` |
