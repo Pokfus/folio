@@ -18664,7 +18664,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Potosí": "silver found 1545",
 "Spanish_dollar": "16th - 19th centuries",
 "Encomienda": "from 1499",
-"Spanish_Empire": "1492 – 1898",
+"Spanish_Empire": "1492 – 1898 in the Americas",
 "Portuguese_Empire": "1415 – 1999",
 "Dutch_East_India_Company": "1602 – 1800",
 "East_India_Company": "1600 – 1874",

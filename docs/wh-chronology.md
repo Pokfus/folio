@@ -656,10 +656,11 @@ Filled batch by batch, from the source each row names.
 | Manco Inca | killed at Vitcos in 1544 or early 1545 | Bauer, Halac-Higashimori and Cantarutti (`wh-668`) |
 | Columbian exchange | from 1492; horses on Hispaniola 28 November 1493; named in Crosby’s book of 1972 | Nunn and Qian; Delsol and others; Crosby (`wh-669`, `us-041`) |
 | <i>Cocoliztli</i> epidemics | 1545 – 1548 (to 1550 in some studies) and 1576 – 1578 (to 1580 in one) | Acuña-Soto and others; Callaway; Marr and Kiracofe (`wh-670`) |
-| Potosí: silver found / mercury trial / mita begun | 1545 / 1571 / 1572 – 1573 CE (1545 or 1546; 1570 – 1572; 1572 or 1573) | Bakewell; Cieza; Salazar-Soler (`wh-671`; `wh-672` is `undatable`) |
-| Encomienda: royal order / Laws of Burgos / New Laws / clause revoked | December 1503 / 27 December 1512 / 1542 / 20 October 1545 CE (Roldán grants: 1497 Bourne, 1499 an encyclopedia) | Bourne (`wh-673`) |
-| Spanish Empire: in the Americas / mainland ended | 1492 – 1898 / 1824 CE | one encyclopedia's convention (`wh-674`) |
-| Portuguese Empire: counted as / Estado da Índia | 1415 – 1999 / 1505 – 1961 CE | the card's own reckoning (`wh-675`) |
+| Potosí: Spanish strike / mercury refining / *mita* / most people | 1545 (Cieza: first worked 1546); about 1571; 1573 – 1812, about 14,000 men a year from 1578; over 100,000 by 1600 (an estimate for 1611: 160,000) | Bakewell; Brown; Gil Montero and Zagalsky 2016; Barragán 2016; Demos (`wh-671`; `wh-672` is `undatable`) |
+| Piece of eight: hand-struck cobs / machine-made / king’s head / US legal tender ends | 1536 – 1732; from 1732; from 1772; 21 February 1857; about 27.5 grams throughout | Irigoin and Millmore 2021; García Guerra 2006; Act of 21 February 1857 (`wh-672`) |
+| Encomienda: first allotments on Hispaniola / royal decree / Laws of Burgos / New Laws / inheritance rule withdrawn / abolished in Paraguay | 1499 (Roldán’s revolt began in 1497); 20 December 1503; 27 December 1512; 1542; 20 October 1545; 1770s | Sherman; Woodward 2022; Burkholder; New Laws; Helps; Saeger 1981 (`wh-673`; `us-108` agrees on 1499, 1512 and 1542) |
+| Spanish Empire: Americas from / Council of the Indies / viceroys / Manila / mainland lost / treaty with the United States / last colony in Africa south of the Sahara | 1492; 1524; from 1535; 24 June 1571; by 1824; 10 December 1898; 1968 | *Encyclopedia of Western Colonialism*; Beninato; Kueh 2021; Treaty of Paris; Campos 2003 (`wh-674`; agrees with `hs-602`) |
+| Portuguese Empire: Ceuta / Brazil reached / viceroy in Asia / Goa / Malacca lost / Brazil independent / Goa lost / coup in Lisbon / Angola independent / Macau returned | 21 August 1415; 22 April 1500; 1505; 1510; 1641; 7 September 1822; 1961; 25 April 1974; 11 November 1975; 1999 | Ferreira 2009; Disney 2009; Biedermann 2020; OpenStax; Office of the Historian (`wh-675`) |
 | Dutch East India Company: chartered / directors out / charter revoked | 20 March 1602 / 1 March 1796 / 1 January 1800 CE | Dutch National Archives; Gaastra (`wh-676`) |
 | East India Company: chartered (Old Style) / first voyage / Crown took over / dissolved | 31 December 1600 / 1601 / 1858 / 1874 CE | Smith; a 19th-century history of India (`wh-677`) |
 | Manila galleon: return route / Manila founded / Cortes decree / last to Manila | 1565 / 1571 / 14 September 1813 / 1815 CE | Library of Congress (`wh-678`) |
@@ -1585,9 +1586,9 @@ wh-667: 1529; 1532; 1533; 1535; 1538; 1541
 wh-668: 1532; 1536; 1572
 wh-669: 1492; 1493; 1972
 wh-670: 1545; 1548; 1576; 1578
-wh-671: 1545; 1571; 100,000; 1600; 4,000
-wh-672: 27.5
-wh-673: 1497; 1499; 1503; 1512; 1542
+wh-671: 1545; 1571; 1573; 1812; 100,000; 1600
+wh-672: 27.5; 1857
+wh-673: 1499; 1503; 1512; 1542
 wh-674: 1492; 1524; 1824; 1898
 wh-675: 1415; 1500; 1510; 1999
 wh-676: 1602; 1603; 1621; 1800
