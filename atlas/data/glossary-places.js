@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fdb63a0b1d2ebdae","counts":{"terms":1831,"points":1595,"countries":236,"windows":2931,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"da03eab52d98bd78","counts":{"terms":1831,"points":1595,"countries":236,"windows":2934,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2226,6 +2226,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fdb63a0b1d2ebdae","counts":
 "Campania":[14.95,40.75,"region",0,0,0],
 "Camulodunum":[0.898,51.892,"site",0,0,0],
 "Canaan":[35.333,32.767,"region",0,0,0],
+"Canaba":[16.861,48.113,"coord",0,0,0],
 "Canada":[-101.91,60.32,"country","adm0:can",0,1.68,-141.01,41.67,-55.62,81.38],
 "Canal_of_the_Pharaohs":[31.964,30.549,"coord",0,0,0],
 "Canberra":[149.129,-35.283,"capital",0,0,0],
@@ -2805,6 +2806,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fdb63a0b1d2ebdae","counts":
 "Honolulu":[-157.86,21.309,"town",0,0,0],
 "Honshu":[138,36,"coord",0,0,0],
 "Hoosic_River":[-73.659,42.928,"river",0,0,0],
+"Horreum":[12.475,41.879,"coord",0,0,0],
 "House_of_Books":[32.873,24.978,"coord",0,0,0],
 "House_of_the_Vettii":[14.485,40.752,"coord",0,0,0],
 "Houston":[-95.342,29.822,"city",0,0,0],
@@ -4558,6 +4560,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fdb63a0b1d2ebdae","counts":
 "Vaduz":[9.517,47.134,"capital",0,0,0],
 "Valaam_Monastery":[30.945,61.389,"coord",0,0,0],
 "Valdai_Hills":[33.5,57,"coord",0,0,0],
+"Valetudinarium":[25.394,43.613,"coord",0,0,0],
 "Valletta":[14.515,35.9,"capital",0,0,0],
 "Valley_Forge":[-75.439,40.097,"coord",0,0,0],
 "Valley_of_Geysers":[160.139,54.431,"coord",0,0,0],
