@@ -3756,26 +3756,6 @@ table.ci-hist tr td:first-child{color:var(--ink-soft);}
 .friend-title{font-family:var(--display); font-weight:600; font-size:calc(26px * var(--fs)); color:var(--ink);}
 .back-link{font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.05em; text-transform:uppercase; color:var(--indigo); background:none; border:0; cursor:pointer; padding:4px 0; margin-bottom:14px;}
 
-/* feedback-mode: the readers' message queue takes over the admin area (as the old Accounts tab did) */
-.admin.feedback-mode .admin-tree,.admin.feedback-mode .admin-side-foot,.admin.feedback-mode .admin-collapse,.admin.feedback-mode .admin-editor,.admin.feedback-mode .admin-search,.admin.feedback-mode .alt-right,.admin.feedback-mode .alt-right-gloss,.admin.feedback-mode .admin-sel-bar,.admin.feedback-mode .admin-resizer{display:none;}
-.admin.feedback-mode .admin-list{width:auto; flex:1; border-right:0;}
-/* timeline-mode: the historical-era editor takes over the admin area (like feedback) */
-.admin.timeline-mode .admin-tree,.admin.timeline-mode .admin-side-foot,.admin.timeline-mode .admin-collapse,.admin.timeline-mode .admin-editor,.admin.timeline-mode .admin-search,.admin.timeline-mode .alt-right,.admin.timeline-mode .alt-right-gloss,.admin.timeline-mode .admin-sel-bar,.admin.timeline-mode .admin-resizer{display:none;}
-.admin.timeline-mode .admin-list{width:auto; flex:1; border-right:0;}
-/* dash-mode: the whole-site figures take over the admin area (like feedback and timeline). It also hides the
-   list TOOLS row's count, which the other two keep — the dashboard's own header says what it is counting. */
-.admin.dash-mode .admin-tree,.admin.dash-mode .admin-side-foot,.admin.dash-mode .admin-collapse,.admin.dash-mode .admin-editor,.admin.dash-mode .admin-search,.admin.dash-mode .alt-right,.admin.dash-mode .alt-right-gloss,.admin.dash-mode .admin-sel-bar,.admin.dash-mode .admin-resizer{display:none;}
-.admin.dash-mode .admin-list{width:auto; flex:1; border-right:0;}
-/* with the deck tree hidden, the side panel is just the tab strip — drop its full-height right border + fill so it
-   doesn't leave a floating vertical divider running down the empty column below the tabs. */
-/* quotes-mode: the daily-quote pool takes over the admin area (like feedback, timeline and the dashboard) */
-.admin.quotes-mode .admin-tree,.admin.quotes-mode .admin-side-foot,.admin.quotes-mode .admin-collapse,.admin.quotes-mode .admin-editor,.admin.quotes-mode .admin-search,.admin.quotes-mode .alt-right,.admin.quotes-mode .alt-right-gloss,.admin.quotes-mode .admin-sel-bar,.admin.quotes-mode .admin-resizer{display:none;}
-.admin.quotes-mode .admin-list{width:auto; flex:1; border-right:0;}
-/* artefacts-mode: the chest pool takes over the admin area, exactly as the four above do */
-.admin.artefacts-mode .admin-tree,.admin.artefacts-mode .admin-side-foot,.admin.artefacts-mode .admin-collapse,.admin.artefacts-mode .admin-editor,.admin.artefacts-mode .admin-search,.admin.artefacts-mode .alt-right,.admin.artefacts-mode .alt-right-gloss,.admin.artefacts-mode .admin-sel-bar,.admin.artefacts-mode .admin-resizer{display:none;}
-.admin.artefacts-mode .admin-list{width:auto; flex:1; border-right:0;}
-.admin.feedback-mode .admin-side,.admin.timeline-mode .admin-side,.admin.dash-mode .admin-side,.admin.quotes-mode .admin-side,.admin.artefacts-mode .admin-side{background:transparent; border-right:0;}
-
 /* ---------- Admin → Quotes: the home page's daily quote (Aug 2026, on request) ----------
    A list in RUNNING ORDER rather than array order — the order is solved from the pool, so where a quote
    sits in the source says nothing about when a reader will meet it, and when they will meet it is the
@@ -3847,24 +3827,94 @@ table.ci-hist tr td:first-child{color:var(--ink-soft);}
   .q-when{align-self:flex-start; width:auto; text-align:left; padding:0 12px 8px;}
 }
 
-/* ---- Edit → Dashboard: Folio in numbers ---- */
-.dsh-wrap{padding:20px 24px 40px; max-width:1180px;}
-.dsh-lede{font-family:var(--serif); font-size:calc(14.5px * var(--fs)); line-height:1.65; color:var(--ink-soft); max-width:74ch; margin-bottom:22px;}
-.dsh-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; align-items:start;}
-.dsh-card{background:var(--card); border:1px solid var(--rule); border-radius:12px; box-shadow:var(--shadow-sm); padding:16px 18px 17px; display:flex; flex-direction:column; gap:13px; min-width:0;}
-.dsh-head{display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap;}
-.dsh-head h3{font-family:var(--display); font-weight:600; font-size:calc(16.5px * var(--fs)); color:var(--ink); margin:0;}
-.dsh-sub{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.09em; text-transform:uppercase; color:var(--ink-faint);}
-.dsh-tiles{display:grid; grid-template-columns:repeat(auto-fit,minmax(112px,1fr)); gap:10px;}
-.dsh-tile{background:var(--paper-2); border:1px solid color-mix(in srgb, var(--rule) 70%, transparent); border-radius:10px; padding:11px 12px; min-width:0;}
-.dsh-tile b{display:block; font-family:var(--display); font-weight:600; font-size:calc(21px * var(--fs)); color:var(--ink); line-height:1.15;}
-.dsh-tile span{display:block; font-family:var(--sans); font-size:calc(11px * var(--fs)); color:var(--ink-faint); margin-top:3px; line-height:1.35;}
-.dsh-bar{display:flex; flex-direction:column; gap:6px;}
-.dsh-bar-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px; font-family:var(--sans); font-size:calc(12.5px * var(--fs)); color:var(--ink-soft);}
-.dsh-bar-head b{font-family:var(--mono); font-size:calc(11px * var(--fs)); color:var(--ink); font-weight:500; white-space:nowrap;}
-.dsh-bar .ds-bar{width:100%; flex:none;}
-.dsh-bar small{font-family:var(--sans); font-size:calc(11.5px * var(--fs)); color:var(--ink-faint); line-height:1.45;}
-.dsh-note{font-family:var(--sans); font-size:calc(12px * var(--fs)); line-height:1.55; color:var(--ink-faint);}
+/* Admin dashboard */
+.dsh-wrap{--space:clamp(12px,1.5vw,22px); max-width:1200px; padding:var(--gap) var(--gap) 40px; margin:auto;}
+.dsh-hero{position:relative; isolation:isolate; color:white; padding:30px 36px; border-radius:22px; background:url("spark/horizon.svg") center/100% 100%,linear-gradient(112deg,#4c32b5,#7950e1 60%,#a27aff); box-shadow:0 4px 0 #5333b8;}
+.dsh-hero::before{content:""; position:absolute; inset:0; z-index:-1; border-radius:inherit; background:url("spark/book.webp") right 10% center/auto 90% no-repeat,url("spark/starlight.svg") right -95px bottom/auto 100% no-repeat;}
+.dsh-hero h1{margin:0; font:700 calc(34px * var(--fs))/1.2 var(--display); letter-spacing:-.035em; color:white;}
+.dsh-hero p{margin:6px 0 20px; font-size:calc(15px * var(--fs)); font-weight:650;}
+.dsh-hero p span{margin:0 5px;}
+.dsh-search{position:relative; width:min(440px,58%); color:var(--ink);}
+.dsh-search > svg,.admin-search > svg{position:absolute; left:14px; top:50%; transform:translateY(-50%); pointer-events:none; color:var(--ink-faint);}
+.dsh-search input{appearance:none; width:100%; min-height:48px; border:0; border-radius:12px; font:600 max(16px,1em) var(--sans); background:var(--card); color:var(--ink); padding:8px 12px 8px 46px; box-shadow:0 2px 6px #28105635;}
+.dsh-search input::placeholder{color:var(--ink-faint);}
+.dsh-search input:focus{outline:3px solid #ffdc61;}
+.dsh-results{display:none; position:absolute; background:var(--card); width:100%; border:1px solid var(--rule); border-radius:14px; box-shadow:var(--shadow-lg); top:calc(100% + 8px); max-height:42dvh; overflow:auto; padding:6px;}
+.dsh-search:focus-within .dsh-results:not(:empty){display:block;}
+.dsh-results button{display:flex; align-items:center; text-align:left; gap:10px; min-height:46px; width:100%; background:none; border:0; border-radius:8px; padding:8px; cursor:pointer; font:700 calc(14px * var(--fs)) var(--sans); color:var(--ink); overflow-wrap:anywhere;}
+.dsh-results button:hover,.dsh-results button:focus-visible{background:var(--paper-2);}
+.dsh-results button small{margin-left:auto; color:var(--ink-faint);}
+.dsh-results button svg{color:var(--indigo);}
+.dsh-results button[data-section="glossary"] svg{color:var(--good);}
+.dsh-results p{margin:10px;}
+.dsh-shortcuts,.dsh-grid{display:grid; gap:var(--space); grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:var(--space);}
+.dsh-shortcuts{padding-top:5px;}
+.dsh-shortcut,.dsh-card{background:var(--card); border:1px solid var(--rule); border-radius:16px; box-shadow:var(--shadow-sm); min-width:0;}
+.dsh-shortcut{display:flex; align-items:center; gap:13px; padding:20px 16px; cursor:pointer; text-align:left; font:700 calc(13px * var(--fs))/1.3 var(--sans); color:var(--ink-soft);}
+.dsh-shortcut:hover,.dsh-shortcut:focus-visible{border-color:var(--accent); box-shadow:0 2px 0 var(--accent);}
+.dsh-shortcut b{display:block; font:700 calc(25px * var(--fs))/1.3 var(--display); color:var(--ink); letter-spacing:-.03em; margin-bottom:2px;}
+.dsh-shortcut svg:first-child{box-sizing:border-box; width:46px; height:46px; border-radius:14px; padding:10px; color:var(--accent); background:color-mix(in srgb,var(--accent) 12%,white);}
+.dsh-shortcut svg:last-child{margin-left:auto; width:16px; color:var(--ink-faint);}
+.dsh-grid{grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch;}
+.dsh-card{padding:22px 24px; display:flex; flex-direction:column; gap:16px; overflow-wrap:anywhere;}
+.dsh-head,.dsh-bar-head{display:flex; align-items:baseline; justify-content:space-between; gap:4px 10px; flex-wrap:wrap;}
+.dsh-head h3{font:700 calc(19px * var(--fs))/1.35 var(--display); color:var(--ink); margin:0;}
+.dsh-sub,.dsh-note,.dsh-tile span,.dsh-bar-head small{font:600 calc(13px * var(--fs))/1.45 var(--sans); color:var(--ink-faint);}
+.dsh-breakdown{display:flex; align-items:center; gap:7%; margin:auto 0; padding:2px 0;}
+.dsh-ring{border-radius:50%; width:32%; max-width:148px; aspect-ratio:1; display:grid; place-items:center; flex:none;}
+.dsh-ring .dsh-tile{background:var(--card); border-radius:50%; width:74%; aspect-ratio:1; display:grid; align-content:center; text-align:center;}
+.dsh-breakdown ul{list-style:none; margin:0; padding:0; flex:1; min-width:0;}
+.dsh-breakdown li{display:flex; gap:9px; align-items:center; font-size:calc(13px * var(--fs)); font-weight:650; color:var(--ink-soft); padding:4px 0;}
+.dsh-breakdown li span::first-letter{text-transform:uppercase;}
+.dsh-breakdown li i{width:10px; height:10px; border-radius:4px; flex:none;}
+.dsh-breakdown li b{margin-left:auto; color:var(--ink); font-weight:800; font-variant-numeric:tabular-nums;}
+.dsh-tiles{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(105px,45%),1fr)); gap:14px 10px;}
+.dsh-breakdown + .dsh-tiles{grid-template-columns:repeat(3,1fr); border-top:1px solid var(--rule); padding-top:14px; text-align:center;}
+.dsh-tile{min-width:0;}
+.dsh-tile b{display:block; font:700 calc(19px * var(--fs))/1.3 var(--display); letter-spacing:-.02em; color:var(--ink);}
+.dsh-tile span{display:block; margin-top:2px; font-size:calc(12px * var(--fs));}
+.dsh-bar-head{font-size:calc(14px * var(--fs)); font-weight:650; color:var(--ink-soft); margin-bottom:7px;}
+.dsh-bar-head b{color:var(--ink); font-weight:800;}
+.dsh-bar .ds-bar{width:100%; height:9px; flex:none; background:var(--paper-2); border:0;}
+.dsh-bar .ds-bar i{border-radius:inherit;}
+#dshLoad{align-self:flex-start;}
+@media(max-width:1180px){
+  .dsh-shortcut{gap:9px; padding:16px 12px;}
+  .dsh-shortcut svg:first-child{width:38px; height:38px; padding:8px; border-radius:11px;}
+  .dsh-shortcut b{font-size:calc(21px * var(--fs));}
+  .dsh-card{padding:16px;}
+  .dsh-breakdown{gap:5%;}
+}
+@media(min-width:961px) and (max-width:1100px),(max-width:819px){
+  .dsh-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .dsh-grid{grid-template-columns:minmax(0,1fr);}
+}
+@media(max-width:640px){
+  .dsh-hero{padding:20px 16px 16px; border-radius:17px;}
+  .dsh-hero::before{bottom:59px; background-position:right 5% center,right -50px bottom; background-size:auto min(26vw,98%), auto min(31vw,100%);}
+  .dsh-hero h1{font-size:calc(clamp(22px,6.6vw,30px) * var(--fs));}
+  .dsh-hero p{max-width:68%; font-size:calc(13px * var(--fs)); margin:6px 0 16px;}
+  .dsh-hero p span{display:block; height:0; visibility:hidden;}
+  .dsh-search{width:100%;}
+  .dsh-search input{padding-left:38px; min-height:46px; font-size:16px;}
+  .dsh-search > svg{width:18px; left:11px;}
+  .dsh-shortcut{padding:14px 10px; font-size:calc(12px * var(--fs));}
+  .dsh-shortcut svg:last-child{width:13px;}
+  .dsh-breakdown li{gap:6px; font-size:calc(12px * var(--fs));}
+  .dsh-ring .dsh-tile b{font-size:calc(16px * var(--fs));}
+  .dsh-file .df-n{grid-column:1/-1;}
+}
+@media(max-width:390px){
+  .dsh-shortcut svg:last-child{display:none;}
+  .dsh-breakdown{gap:12px;}
+  .dsh-ring{width:31%;}
+}
+@media(max-width:360px){
+  .dsh-shortcut{gap:7px; padding:12px 8px;}
+  .dsh-shortcut b{font-size:calc(18px * var(--fs));}
+  .dsh-shortcut svg:first-child{width:32px; height:32px; padding:6px;}
+  .dsh-hero::before{background-position:right 5% center,right -58px bottom;}
+}
 .dsh-langs{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:6px 14px;}
 .dsh-lang{display:flex; align-items:baseline; gap:8px; font-family:var(--sans); font-size:calc(12px * var(--fs)); color:var(--ink-soft); border-bottom:1px dotted color-mix(in srgb,var(--rule) 80%,transparent); padding-bottom:4px;}
 .dl-code{font-family:var(--mono); font-size:calc(10.5px * var(--fs)); letter-spacing:.08em; color:var(--indigo); font-weight:600; flex:none; width:26px;}
@@ -6802,48 +6852,47 @@ body.admin-mode .page{animation:none;}
 .admin{display:flex; height:calc(100vh - var(--bar-h)); background:var(--paper); font-family:var(--sans); color:var(--ink); text-align:left;}
 .admin section, .admin aside{min-height:0;}
 
-/* sidebar (tabs + tree) */
-.admin-side{width:var(--side-w,250px); flex:none; display:flex; flex-direction:column; background:var(--paper-2); border-right:1px solid var(--rule); overflow:hidden;}
-.admin-side.collapsed{width:0; border-right:0;}
-.admin-tabs{flex:none; display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:14px;}
-.admin-tab{display:flex; align-items:center; justify-content:center; min-height:54px; appearance:none; border:1px solid transparent; border-radius:11px; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.08em; text-transform:uppercase; font-weight:700; cursor:pointer; transition:transform .12s ease, box-shadow .15s, background .15s, color .15s;}
-.admin-tab:hover{transform:translateY(-1px);}
-/* Dashboard is the editor's front page — the tab a fresh session opens on, and the only one that
-   describes the whole site rather than a kind of content. So it spans BOTH columns and sits above the
-   four kinds of work as a header rather than as a fifth peer (Aug 2026, on request). `1 / -1` rather
-   than `span 2`, so it stays full width if the grid ever gains a third column. */
-.admin-tab[data-atab="dashboard"]{grid-column:1 / -1; min-height:46px; color:#7a4fd0; background:rgba(122,79,208,.13); border-color:rgba(122,79,208,.32);}
-.admin-tab[data-atab="dashboard"].active{color:#fff; background:#7a4fd0; border-color:#7a4fd0; box-shadow:0 5px 15px -7px rgba(122,79,208,.9);}
-.admin-tab[data-atab="cards"]{color:#4f6bed; background:rgba(79,107,237,.12); border-color:rgba(79,107,237,.30);}
-.admin-tab[data-atab="cards"].active{color:#fff; background:#4f6bed; border-color:#4f6bed; box-shadow:0 5px 15px -7px rgba(79,107,237,.9);}
-.admin-tab[data-atab="glossary"]{color:#1f9d63; background:rgba(38,158,107,.13); border-color:rgba(38,158,107,.32);}
-.admin-tab[data-atab="glossary"].active{color:#fff; background:#2e9e6b; border-color:#2e9e6b; box-shadow:0 5px 15px -7px rgba(38,158,107,.9);}
-/* Quotes and Artefacts shipped without a colour of their own and fell through to the bare `.admin-tab`
-   rule — transparent, in the inherited ink — so two of the seven tabs read as disabled beside five that
-   are lit (Aug 2026, on a bug report). Both hues are placed rather than picked: the four that existed took
-   blue (cards), green (glossary), amber (timeline) and red (feedback), with purple over them all for the
-   dashboard, so what was left free was TEAL and MAGENTA. Quotes takes the teal and Artefacts the magenta,
-   which also puts the two content tabs that write into app.js's own literals at opposite ends of the wheel
-   from each other. */
-.admin-tab[data-atab="quotes"]{color:#0f8a91; background:rgba(15,138,145,.13); border-color:rgba(15,138,145,.32);}
-.admin-tab[data-atab="quotes"].active{color:#fff; background:#118e96; border-color:#118e96; box-shadow:0 5px 15px -7px rgba(15,138,145,.9);}
-.admin-tab[data-atab="artefacts"]{color:#a8478f; background:rgba(168,71,143,.13); border-color:rgba(168,71,143,.32);}
-.admin-tab[data-atab="artefacts"].active{color:#fff; background:#a8478f; border-color:#a8478f; box-shadow:0 5px 15px -7px rgba(168,71,143,.9);}
-/* True or False (Nov 2026) took the one family still free on the wheel, a slate blue; and with an eighth
-   tab the two-column grid had one left over, so Feedback, the last, spans both like Dashboard. */
-.admin-tab[data-atab="truefalse"]{color:#4d6a8f; background:rgba(77,106,143,.13); border-color:rgba(77,106,143,.32);}
-.admin-tab[data-atab="truefalse"].active{color:#fff; background:#4d6a8f; border-color:#4d6a8f; box-shadow:0 5px 15px -7px rgba(77,106,143,.9);}
-/* Who said it? (Nov 2026) takes a terracotta; with a ninth tab the grid is even again, so Feedback no longer spans. */
-.admin-tab[data-atab="whosaid"]{color:#b5533c; background:rgba(181,83,60,.13); border-color:rgba(181,83,60,.32);}
-.admin-tab[data-atab="whosaid"].active{color:#fff; background:#b5533c; border-color:#b5533c; box-shadow:0 5px 15px -7px rgba(181,83,60,.9);}
-/* Minigames (2026-11-28) takes a deep orchid; with a tenth tab the grid is odd again, so Feedback, the last, spans both. */
-.admin-tab[data-atab="games"]{color:#8a3fb0; background:rgba(138,63,176,.13); border-color:rgba(138,63,176,.32);}
-.admin-tab[data-atab="games"].active{color:#fff; background:#8a3fb0; border-color:#8a3fb0; box-shadow:0 5px 15px -7px rgba(138,63,176,.9);}
-.admin-tab[data-atab="feedback"]{grid-column:1 / -1;}
-.admin-tab[data-atab="timeline"]{color:#bd831f; background:rgba(201,138,43,.14); border-color:rgba(201,138,43,.33);}
-.admin-tab[data-atab="timeline"].active{color:#fff; background:#c98a2b; border-color:#c98a2b; box-shadow:0 5px 15px -7px rgba(201,138,43,.9);}
-.admin-tab[data-atab="feedback"]{color:#c0463a; background:rgba(192,70,58,.13); border-color:rgba(192,70,58,.32);}
-.admin-tab[data-atab="feedback"].active{color:#fff; background:#c0463a; border-color:#c0463a; box-shadow:0 5px 15px -7px rgba(192,70,58,.9);}
+/* Each section uses its own ink in the navigation and the dashboard shortcuts. */
+.admin{height:calc(100dvh - var(--bar-h)); --gap:clamp(16px,2.4vw,36px);}
+.admin-icon{flex:none; width:21px; height:21px;}
+.admin-nav{flex:none; width:222px; padding:24px 16px; background:var(--card); border-right:1px solid var(--rule); overflow:auto;}
+.admin-bar,.admin-brand,.admin-tab,.admin #adminScope{display:flex; align-items:center; gap:12px;}
+.admin-brand{padding:0 12px 24px; font:700 calc(22px * var(--fs))/1.2 var(--display);}
+.admin-brand .admin-icon{width:34px; height:34px; padding:6px; background:var(--lilac); color:var(--iris); border-radius:11px;}
+.admin-tabs{display:grid; grid-template-columns:1fr; gap:5px;}
+.admin-group{font-size:calc(11px * var(--fs)); letter-spacing:.1em; font-weight:800; text-transform:uppercase; color:var(--ink-faint); padding:20px 14px 5px;}
+.admin-tab{padding:10px 14px; min-height:46px; position:relative; border:none; border-radius:12px; text-align:left; font:750 calc(15px * var(--fs))/1.25 var(--sans); cursor:pointer; color:var(--accent); background:var(--card);}
+.admin-tab span:first-of-type{color:var(--ink-soft);}
+.admin-tab:hover,.admin-tab:focus-visible{background:color-mix(in srgb,var(--accent) 8%,var(--card));}
+.admin-tab.active{background:var(--accent); box-shadow:0 3px 0 color-mix(in srgb,var(--accent) 77%,#171743);}
+.admin-tab.active,.admin-tab.active span:first-of-type{color:white;}
+.admin-tab[data-atab="dashboard"]{--accent:#7042d6; grid-column:1 / -1;}
+.admin-tab[data-atab="cards"],.dsh-shortcut[data-section="cards"]{--accent:#2669df;}
+.admin-tab[data-atab="glossary"],.dsh-shortcut[data-section="glossary"]{--accent:#05845a;}
+.admin-tab[data-atab="quotes"],.dsh-shortcut[data-section="quotes"]{--accent:#087f92;}
+.admin-tab[data-atab="artefacts"],.dsh-shortcut[data-section="artefacts"]{--accent:#ae3981;}
+.admin-tab[data-atab="truefalse"]{--accent:#4e679b;}
+.admin-tab[data-atab="whosaid"]{--accent:#c05231;}
+.admin-tab[data-atab="games"]{--accent:#8736bd;}
+.admin-tab[data-atab="feedback"]{--accent:#c23441; grid-column:1 / -1;}
+.night .admin-tab:not(.active){color:color-mix(in srgb,var(--accent) 55%,white);}
+.admin-tab-badge{margin-left:auto; background:#cc3146; font-size:11px; line-height:18px; text-align:center; min-width:18px;}
+.admin-tab.active .admin-tab-badge{background:white; color:#b32037;}
+#adminBack,#adminMenu,.node-more,.admin #adminScope,.admin.split-mode .admin-section-title{display:none;}
+.admin-section-title,.admin-tree-title{margin:0; font:700 calc(24px * var(--fs))/1.3 var(--display);}
+.admin-tree-title{font-size:calc(18px * var(--fs)); padding:20px 16px 12px;}
+.admin-side{width:clamp(185px,var(--side-w,256px),25vw); flex:none; display:flex; flex-direction:column; background:var(--card); border-right:1px solid var(--rule); overflow:hidden;}
+.admin-side.collapsed{width:0; border-right:0; visibility:hidden;}
+@media (min-width:961px){
+  .split-mode .admin-nav{width:66px; padding:16px 10px;}
+  .split-mode .admin-bar,.split-mode .admin-group{display:none;}
+  .split-mode .admin-tab{padding:0; justify-content:center;}
+  .split-mode .admin-tab span:first-of-type{position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%);}
+  .split-mode .admin-tab-badge{position:absolute; top:-2px; right:-4px;}
+  .split-mode .admin-tab[data-atab="dashboard"]{margin-bottom:14px;}
+  .split-mode .admin-tab[data-atab="feedback"]{margin-top:14px;}
+  .split-mode .admin-list{width:clamp(230px,var(--list-w,336px),35vw);}
+}
 .admin-tree{flex:1; overflow-y:auto; padding:2px 8px 12px;}
 .admin-tree-note{padding:14px 12px; color:var(--ink-faint); font-size:calc(12.5px * var(--fs)); line-height:1.55;}
 .admin-tree-note b{color:var(--ink-soft);}
@@ -6898,7 +6947,6 @@ body.admin-mode .page{animation:none;}
 /* card / term list */
 .admin-list{width:var(--list-w,332px); flex:none; display:flex; flex-direction:column; background:var(--paper); border-right:1px solid var(--rule); min-width:0; position:relative;}
 .admin-search{flex:none; position:relative; padding:14px 14px 8px;}
-.admin-search .as-ic{position:absolute; left:25px; top:23px; width:15px; height:15px; color:var(--ink-faint); pointer-events:none;}
 .admin-search input{width:100%; box-sizing:border-box; appearance:none; border:1px solid var(--rule); background:var(--card); border-radius:9px; padding:9px 12px 9px 35px; font-family:var(--sans); font-size:calc(13.5px * var(--fs)); color:var(--ink);}
 .admin-search input::placeholder{color:var(--ink-faint);}
 .admin-search input:focus{outline:none; border-color:var(--indigo-bright); box-shadow:0 0 0 3px var(--indigo-wash);}
@@ -7001,8 +7049,8 @@ textarea.af-input{resize:vertical; min-height:42px;}
 /* WYSIWYG formatting ribbon (shared, acts on the focused rich field) */
 /* The ribbon follows the text down the page — it is the one control an author needs at every scroll depth,
    and on a phone the background field alone is several screens long. Which scrollport it pins to depends on
-   the surface: the desktop editor pane scrolls inside itself (top:0 is that pane's own top), while the Studio
-   and the phone scroll the whole PAGE, where it has to clear the sticky top bar or it slides underneath it.
+   the surface: the Admin editor pane scrolls inside itself (top:0 is that pane's own top), while the Studio
+   scrolls the whole PAGE, where it has to clear the sticky top bar or it slides underneath it.
    Below the bar's z-index (50), so the bar always wins where they meet. */
 .rt-ribbon{position:sticky; top:calc(var(--bar-h) + 6px); z-index:30; display:flex; flex-wrap:wrap; align-items:center; gap:2px; padding:6px 7px; margin:0 0 12px; background:var(--card); border:1px solid var(--rule); border-radius:9px; box-shadow:0 2px 9px rgba(0,0,0,.06);}
 .admin-editor .rt-ribbon{top:0;}
@@ -7321,49 +7369,181 @@ body.grading .admin-edit-fab{bottom:108px;}
 }
 
 @media (min-width:641px) and (max-width:860px){ body.grading .admin-edit-fab{bottom:170px;} }
-@media (max-width: 860px){
-  body.admin-mode{overflow:auto;}
-  .admin{flex-direction:column; height:auto; min-height:calc(100vh - var(--bar-h));}
-  .admin-side{width:auto; border-right:0; border-bottom:1px solid var(--rule);}
-  .admin-side.collapsed{width:auto; height:0; border-bottom:0;}
-  .admin-tree{max-height:230px;}
-  .admin-collapse{display:none;}
-  .admin-list{width:auto; border-right:0; border-bottom:1px solid var(--rule);}
-  .admin-list-items{max-height:300px;}
-  /* Oct 2026, on a bug report (a phone): the list's tools and the card editor's head each kept one unbreakable row, so the page
-     ran 140 px past the screen, and the head's buttons (Back to studying, Preview, Revert, Delete) squeezed the title and the
-     card's key into a column one letter wide. Both wrap here; the head's buttons go under the title. */
-  .admin-list-tools{flex-wrap:wrap;}
-  .alt-right{flex-wrap:wrap;}
-  .admin-ed-head{flex-direction:column; gap:12px;}
-  .admin-ed-actions{flex:initial; flex-wrap:wrap; gap:8px; padding-top:0;}
-  /* Every tab that takes over the whole admin area needs the panel cap above lifted, or its entire page is
-     trapped in a 300px scroll box with the rest of the screen left empty below it — which is exactly what
-     the Quotes tab looked like on a phone (Aug 2026, on a bug report): the edit form filled the box, its
-     Save button sat at the fold, and the running order under it was cut off mid-row. Timeline and Feedback
-     were listed here from the day they were built; the Dashboard and Quotes arrived later and were not,
-     which is the whole of the bug. SIX tabs take the area over — keep this list in step with the
-     `*-mode` classes adminRefresh() sets, or the next one added will look broken the same way. */
-  .admin.timeline-mode .admin-list-items,.admin.feedback-mode .admin-list-items,
-  .admin.dash-mode .admin-list-items,.admin.quotes-mode .admin-list-items,
-  .admin.artefacts-mode .admin-list-items{max-height:none;}
-  /* ---- Admin → Artefacts on a phone (Sep 2026, on a bug report: "on mobile, the artefact list on the
-     admin page isn't formatted very well"). The row is a flex line of a rarity bar, the name and FIVE
-     meta pills — the rarity, whether it has a picture, its word and sentence count, its citation count
-     and its edited state — and at 390px those five wrap onto three lines while squeezing the name, which
-     is the one thing on the row with no shorter form, into two or three characters. So the row wraps
-     properly instead: the bar and the name take the first line whole, and the pills take the next,
-     RANGED LEFT rather than right, since right-aligned pills under a left-aligned name read as a second
-     column that is not there. The swatch shortens with the line it is now marking. */
-  .a-main{flex-wrap:wrap; row-gap:8px; padding:10px; gap:10px;}
+/* Admin workspace. Single-page sections and the three-pane editors share the same navigation. */
+.admin :is(button,input,select,textarea,summary):focus-visible,.admin .ces-field:focus-visible{outline:2px solid var(--indigo); outline-offset:1px;}
+.admin:not(.split-mode) :is(.admin-side,.admin-collapse,.admin-editor,.admin-search:not(.pool-search),.alt-right,.admin-sel-bar,.admin-resizer),
+.admin.dash-mode .admin-list-tools{display:none;}
+.admin:not(.split-mode) .admin-list{flex:1; width:auto; border:0;}
+.admin:not(.split-mode) .admin-list-items{padding:0;}
+.admin:not(.split-mode) :is(.admin-list-tools,.q-page,.fbq-wrap){width:100%; max-width:1020px; margin-inline:auto; padding-inline:var(--gap);}
+.admin:not(.split-mode) .admin-list-tools{padding-top:var(--gap); padding-bottom:14px;}
+.admin:not(.split-mode) .ws-admin{border:0; margin:0; padding:0;}
+.admin :is(.q-page,.fbq-wrap){padding-top:4px;}
+.admin .q-row[hidden],.admin .a-row[hidden],.admin .gm-select,.admin .ws-admin:not(.gm-admin) .ws-admin-head{display:none;}
+.admin .pool-help{margin-bottom:8px; color:var(--ink-soft); font:700 calc(14px * var(--fs))/1.4 var(--sans);}
+.admin .pool-help summary{cursor:pointer; padding:9px 0;}
+.admin .pool-help .tl-intro{font-weight:400; margin:4px 0 16px;}
+.admin .admin-search.pool-search{margin:4px 0 12px;}
+.admin .q-form{scroll-margin:12px;}
+.admin .q-list{gap:10px;}
+.admin .q-row:not(.q-today,.q-open){border-color:var(--rule); background:var(--card);}
+.admin .q-row{padding:6px; border-radius:14px; align-items:center; overflow-wrap:anywhere;}
+.admin .q-row:hover,.admin .a-row:hover{border-color:var(--indigo);}
+.admin .q-when{margin-right:12px;}
+.admin .q-text{font-size:calc(16px * var(--fs));}
+.admin .q-meta{font-size:calc(13px * var(--fs));}
+.admin :is(.q-tools,.q-form-acts,.ws-admin-head,.admin-list-tools,.alt-right,.admin-ed-head,.admin-ed-actions){flex-wrap:wrap;}
+.admin .q-form{gap:8px; border-color:var(--rule); box-shadow:var(--shadow-sm);}
+.admin .q-form-acts{border-top:1px solid var(--rule); padding-top:12px;}
+.admin :is(.mini-btn,.admin-new,.admin-ed-actions button,.asb-btn,.admin-sort,.admin-sort select,.admin-export,.admin-autosave,.fbq-sw,.fbq-chip){
+  min-height:34px; font:750 calc(13px * var(--fs))/1.2 var(--sans); text-transform:none; letter-spacing:0; border-radius:9px;
+}
+.admin :is(.admin-new,.admin-ed-actions button,.mini-btn,.fbq-sw,.fbq-chip){padding:8px 12px;}
+.admin .admin-new.ghost{color:var(--indigo); background:var(--card); border-color:var(--rule);}
+.admin :is(.af-label,.ces-m>span:not(.ces-chk),.admin-list-count,.admin-ed-key,.admin-edit-count,.admin-save-state){
+  text-transform:none; font:650 calc(13px * var(--fs))/1.4 var(--sans); letter-spacing:0; white-space:normal;
+}
+.admin :is(.af-label,.ces-m>span)::first-letter{text-transform:uppercase;}
+.admin .admin-list-count{flex-shrink:1; min-width:0;}
+.admin .admin-search{margin:14px 14px 10px; padding:0;}
+.admin .admin-search input{padding:12px 10px 12px 40px; font-size:calc(14px * var(--fs)); border-radius:12px;}
+.admin .admin-search svg{width:18px;}
+.admin .alt-right{gap:6px; width:100%; min-width:0;}
+.admin .admin-list.gloss-cols .alt-right-gloss{width:auto;}
+.admin .alt-right .admin-new{padding-inline:8px;}
+.admin .admin-sort{min-width:0; flex:1 1 98px;}
+.admin .admin-sort span{position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%);}
+.admin .admin-sort select{appearance:auto; min-width:0; width:100%; padding:6px; cursor:pointer; text-overflow:ellipsis;}
+.admin .admin-list-tools{gap:8px; padding-bottom:12px;}
+.admin .admin-card-row{border-bottom:1px solid var(--rule); border-radius:0;}
+.admin .admin-card-row:is(.active,.selected,:hover){border-radius:11px; border-color:transparent;}
+.admin .acr-title{font:700 calc(15px * var(--fs))/1.3 var(--sans); overflow-wrap:anywhere;}
+.admin .acr-id,.admin .acr-sub{font-size:calc(12px * var(--fs));}
+.admin .acr-box{width:18px; height:18px; background:var(--card);}
+.admin .acr-check input:checked + .acr-box{background:var(--indigo);}
+.admin .acr-check input:focus-visible + .acr-box{outline:2px solid var(--indigo); outline-offset:2px;}
+.admin .acr-check input:checked + .acr-box::after{left:5px; top:2px;}
+.admin .gloss-row{grid-template-columns:min(var(--gloss-col,150px),70%) minmax(0,1fr);}
+.admin .admin-editor-empty{flex-direction:column; gap:18px; font-size:calc(16px * var(--fs)); line-height:1.55;}
+.admin .admin-editor-empty span{max-width:290px;}
+.admin .admin-editor-empty .admin-icon{width:70px; height:70px; padding:16px; border-radius:20px; color:var(--indigo); background:var(--indigo-wash);}
+.admin .admin-ed-title{overflow-wrap:anywhere;}
+.admin .admin-ed-actions{max-width:100%; gap:8px;}
+.admin .admin-saved:empty{display:none;}
+.admin .asb-actions,.admin .asb-select,.admin .gloss-edit-preview{max-width:100%;}
+.admin .gloss-edit-fields{max-width:100%;}
+.admin .gloss-preview-win{width:100%;}
+.admin .ces-top{gap:4px; order:-1;}
+.admin-details{background:var(--paper); border:1px solid var(--rule); border-radius:12px; padding:0 14px;}
+.admin-details summary{cursor:pointer; padding:12px 0; font-weight:800; font-size:calc(14px * var(--fs));}
+.admin-details summary span{font-weight:500; color:var(--ink-faint); font-size:calc(12px * var(--fs)); margin-left:6px;}
+.admin-details[open] summary span{display:none;}
+.admin .ces-meta{padding:2px 0 14px;}
+.admin .ces-m{max-width:100%;}
+.admin .ces-m .af-input{background-color:var(--card);}
+.admin .ces-decks-head{font:650 calc(14px * var(--fs)) var(--sans); letter-spacing:0; padding:9px 5px; text-align:left;}
+.admin .rt-ribbon{margin-bottom:0; border-radius:12px; box-shadow:var(--shadow-sm);}
+.admin .admin-editor{scroll-padding-top:104px;}
+.admin .admin-side-foot{background:var(--paper); gap:6px;}
+.admin .admin-export,.admin .admin-autosave{white-space:normal;}
+.admin .admin-tree{padding:4px 10px 12px;}
+.admin .admin-node{min-height:36px;}
+.admin .an-label{font-size:calc(14px * var(--fs)); white-space:normal; overflow-wrap:anywhere;}
+.admin .an-count{font-size:calc(12px * var(--fs));}
+.admin .admin-node-all,.admin .admin-node-deckless{width:100%; margin:0;}
+.admin .admin-node-deckless{margin-bottom:8px;}
+@media (max-width:960px),(pointer:coarse){
+  .admin .node-more{display:flex; align-items:center; justify-content:center; width:40px; background:none; border:none; color:var(--ink-soft); cursor:pointer;}
+  .admin .admin-node-row{flex-wrap:wrap;}
+  .admin .admin-node-row .admin-node{padding-inline:3px;}
+  .admin .admin-node-row .node-actions{display:none; width:100%; justify-content:flex-end; background:var(--paper); border-radius:10px;}
+  .admin .admin-node-row .an-count{display:inline;}
+  .admin .node-more[aria-expanded="true"] + .node-actions{display:flex;}
+  .admin .na-btn,.admin .an-twisty{width:40px; height:44px;}
+  .admin .na-btn svg,.admin .an-twisty svg{width:18px; height:18px;}
+  .admin .an-twisty-spacer{width:40px;}
+}
+@media (max-width:960px){
+  .admin{flex-direction:column; padding-top:env(safe-area-inset-top);}
+  .admin-nav{position:relative; z-index:40; width:100%; padding:0; border:0; border-bottom:1px solid var(--rule); overflow:visible;}
+  .admin-bar{min-height:60px; padding:8px var(--gap); justify-content:space-between;}
+  .admin-brand{padding:0; gap:9px; font-size:calc(19px * var(--fs));}
+  #adminMenu,#adminBack,.admin #adminScope{display:flex; align-items:center; gap:8px; padding:0 12px; border:1px solid var(--rule); background:var(--card); color:var(--ink); font:750 calc(14px * var(--fs))/1.25 var(--sans); border-radius:12px; min-height:44px; cursor:pointer;}
+  #adminMenu{margin-left:auto; position:relative;}
+  #adminMenu .admin-icon{width:18px;}
+  #adminMenu[aria-expanded="true"]{background:var(--lilac); color:var(--iris);}
+  .admin-nav:has(.admin-tab-badge:not([hidden])) #adminMenu::after{content:""; position:absolute; width:10px; height:10px; border:2px solid var(--card); border-radius:50%; top:-3px; right:-3px; background:#cc3146;}
+  .admin-tabs{display:none; position:absolute; top:100%; left:0; right:0; background:var(--card); padding:12px var(--gap) 18px; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; border-radius:0 0 20px 20px; box-shadow:0 16px 30px #15214c25; max-height:calc(100dvh - var(--bar-h) - var(--tabbar-h) - 74px); overflow:auto;}
+  .admin.menu-open .admin-tabs{display:grid;}
+  .admin.menu-open::after{content:""; position:fixed; inset:0; z-index:39; background:#111c4255;}
+  .admin-group{display:none;}
+  .admin-tab{padding:10px; gap:8px; font-size:calc(14px * var(--fs));}
+  .admin-tab:not(.active){background:color-mix(in srgb,var(--accent) 8%,var(--card));}
+  .admin-tab[data-atab="feedback"]{grid-column:auto;}
+  .admin #adminBack,.admin #adminScope,.admin .admin-collapse,.admin .admin-resizer,.admin .admin-list.gloss-cols .gloss-col-divider,.admin .ed-resizer,.admin .admin-section-title,
+  .admin.split-mode:not([data-pane="list"]) .admin-brand,.admin.split-mode:not([data-pane="list"]) .admin-list,
+  .admin:not([data-pane="editor"]) .admin-editor,.admin:not([data-pane="tree"]) .admin-side{display:none;}
+  .admin.split-mode:not([data-pane="list"]) #adminBack{display:flex; border:0; padding:0; color:var(--indigo); font-size:calc(16px * var(--fs));}
+  .admin.split-mode #adminScope{display:flex; margin:12px 14px 0; color:var(--indigo);}
+  #adminScope span{white-space:nowrap; text-overflow:ellipsis; overflow:hidden;}
+  #adminScope svg:last-child{margin-left:auto; width:16px;}
+  .admin .admin-search{margin-top:8px;}
+  .admin .admin-side,.admin .admin-list{visibility:visible; width:100%; flex:1; min-height:0; border-right:0;}
+  .admin .admin-list-items{max-height:none; padding-inline:12px;}
+  .admin .admin-list-tools{padding:0 14px 10px;}
+  .admin:not(.split-mode) .admin-list-tools{padding-block:10px 6px;}
+  .admin .admin-sort{max-width:210px; margin-left:auto;}
+  .admin .admin-card-row:not(.gloss-row){contain-intrinsic-block-size:auto 78px;}
+  .admin .admin-sort select{font-size:16px;}
+  .admin .gm-select{display:block; width:100%; margin-bottom:8px;}
+  .admin .gm-pick,.admin .gm-admin .ws-admin-head{display:none;}
+  .admin .fbq-filters{flex-basis:100%;}
+  .admin .admin-card-row.gloss-row{grid-template-columns:1fr; gap:4px; padding-block:12px;}
+  .admin .gloss-row .acr-title{white-space:normal;}
+  .admin .acr-check{padding-inline:10px;}
+  .admin .acr-open{padding-block:12px;}
+  .admin .acr-title{font-size:calc(16px * var(--fs));}
+  .admin .admin-editor{padding:16px 14px 56px; overflow:auto; background:var(--card);}
+  .admin .admin-ed-head{flex-direction:column; gap:10px; margin-bottom:12px; padding-bottom:12px;}
+  #adminEditor:has(.card-edit-single) .admin-ed-headinfo,.admin .admin-ed-actions{flex:initial;}
+  #adminEditor:has(.card-edit-single) .admin-ed-actions{justify-content:flex-start;}
+  .admin .admin-save-state{text-align:left;}
+  .admin .admin-node,.admin .admin-newcol,.admin .ces-decks-head,.admin .af-src-toggle,.admin .deck-pick-item{min-height:44px;}
+  .admin :is(.mini-btn,.admin-new,.admin-ed-actions button,.asb-btn,.admin-sort select,.admin-export,.admin-autosave,.fbq-chip,.fbq-sw,.ces-qtool,.ces-srcadd){min-height:40px; padding-inline:10px;}
+  .admin :is(input:not([type="checkbox"],[type="radio"]),textarea,select,.af-rich,.ces-srcitem){font-size:max(16px,1em);}
+  .admin .rt-ribbon{max-height:28dvh; overflow-y:auto; min-width:0; padding:4px;}
+  .admin .rt-ribbon > *{flex:none; white-space:nowrap;}
+  .admin .rt-btn{min-width:38px; height:38px;}
+  .admin .gloss-edit-preview{flex:1 0 100%; margin-top:24px; position:static;}
+  .admin .a-main,.admin .fbq-head{flex-wrap:wrap; gap:10px; overflow-wrap:anywhere;}
   .a-swatch{height:26px;}
   .a-name{flex:1 1 140px;}
   .a-meta{flex:1 1 100%; justify-content:flex-start; gap:5px;}
-  /* the pane stops scrolling inside itself here (the admin stacks into one column and the PAGE scrolls), and
-     a scroll container that never scrolls is a scrollport its sticky ribbon can never leave — so hand the
-     scrolling back to the page and pin the ribbon under the top bar instead */
-  .admin-editor{padding:18px 16px 64px; overflow:visible;}
-  .admin-editor .rt-ribbon{top:calc(var(--bar-h) + 6px);}
+  .admin .fbq-main{width:100%;}
+}
+@media(max-width:640px){
+  .admin .q-row{align-items:stretch; gap:4px;}
+  .admin .ws-row{flex-flow:row wrap; gap:6px; padding:12px;}
+  .admin .ws-row .q-main{flex:1 1 100%; padding:0 0 6px;}
+  .admin .ws-row .mini-btn{margin:0;}
+  .admin .ws-row .mini-btn:not(.danger){color:var(--indigo);}
+  .admin .admin-live-card{padding:16px;}
+  .admin .ces-m{min-width:0;}
+  .admin .ces-m:has(> select){flex-basis:100%;}
+}
+@media(max-width:360px){
+  .admin[data-section="cards"] .alt-right:not(.alt-right-gloss){display:contents;}
+  .admin[data-section="cards"] .admin-list-count{order:-2; flex:1 1 36%;}
+  .admin[data-section="cards"] .admin-sort{order:-1; flex:0 0 146px;}
+  .admin .alt-right .admin-new{flex:1 0 44%;}
+  .admin .rt-ribbon{gap:1px;}
+  .admin .rt-sep{display:none;}
+  .admin .rt-btn{min-width:34px; padding-inline:6px; height:40px;}
+}
+@media(max-height:540px){
+  .admin.split-mode .admin-list{overflow-y:auto;}
+  .admin.split-mode .admin-list-items{flex:1 0 150px;}
+
 }
 
 /* ============================================================
