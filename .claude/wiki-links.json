@@ -84334,33 +84334,36 @@
    "status": "ok"
   },
   "eg-637": {
-   "answer": "Plague of Cyprian",
-   "title": "Plague of Cyprian",
-   "url": "https://en.wikipedia.org/wiki/Plague_of_Cyprian",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Antonine Plague",
+   "title": "Antonine Plague",
+   "url": "https://en.wikipedia.org/wiki/Antonine_Plague",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-638": {
-   "answer": "Mussius Aemilianus",
-   "title": "Lucius Mussius Aemilianus",
-   "url": "https://en.wikipedia.org/wiki/Lucius_Mussius_Aemilianus",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Mussius Aemilianus"
+   "answer": "Crisis of the Third Century",
+   "title": "Crisis of the Third Century",
+   "url": "https://en.wikipedia.org/wiki/Crisis_of_the_Third_Century",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-639": {
-   "answer": "Palmyrene invasion of Egypt",
-   "title": "Palmyrene invasion of Egypt",
-   "url": "https://en.wikipedia.org/wiki/Palmyrene_invasion_of_Egypt",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Zenobia",
+   "title": "Zenobia",
+   "url": "https://en.wikipedia.org/wiki/Zenobia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-640": {
-   "answer": "Pompey's Pillar",
-   "title": "Pompey's Pillar",
-   "url": "https://en.wikipedia.org/wiki/Pompey's_Pillar",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Diocletian",
+   "title": "Diocletian",
+   "url": "https://en.wikipedia.org/wiki/Diocletian",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-641": {
    "answer": "Rylands Library Papyrus P52",
@@ -84377,11 +84380,12 @@
    "status": "ok"
   },
   "eg-643": {
-   "answer": "Era of the Martyrs",
-   "title": "Era of the Martyrs",
-   "url": "https://en.wikipedia.org/wiki/Era_of_the_Martyrs",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Diocletianic Persecution",
+   "title": "Diocletianic Persecution",
+   "url": "https://en.wikipedia.org/wiki/Diocletianic_Persecution",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-644": {
    "answer": "Coptic language",
@@ -84405,18 +84409,20 @@
    "status": "ok"
   },
   "eg-647": {
-   "answer": "Basilides",
-   "title": "Basilides",
-   "url": "https://en.wikipedia.org/wiki/Basilides",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Gnosticism",
+   "title": "Gnosticism",
+   "url": "https://en.wikipedia.org/wiki/Gnosticism",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-648": {
-   "answer": "Kellia",
-   "title": "Kellia",
-   "url": "https://en.wikipedia.org/wiki/Kellia",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Christian monasticism",
+   "title": "Christian monasticism",
+   "url": "https://en.wikipedia.org/wiki/Christian_monasticism",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-649": {
    "answer": "Anthony the Great",
@@ -84434,12 +84440,12 @@
    "from": "Pachomius"
   },
   "eg-651": {
-   "answer": "Apophthegmata Patrum",
-   "title": "Sayings of the Desert Fathers",
-   "url": "https://en.wikipedia.org/wiki/Sayings_of_the_Desert_Fathers",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Apophthegmata Patrum"
+   "answer": "Desert Fathers",
+   "title": "Desert Fathers",
+   "url": "https://en.wikipedia.org/wiki/Desert_Fathers",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-652": {
    "answer": "Athanasius of Alexandria",

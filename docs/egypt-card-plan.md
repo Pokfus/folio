@@ -1359,24 +1359,24 @@ safe.
     eg-634  Zosimos of Panopolis
     eg-635  Temple of Isis at Pompeii
     eg-636  Navigium Isidis
-    eg-637  Plague of Cyprian
-    eg-638  Mussius Aemilianus
-    eg-639  Palmyrene invasion of Egypt
-    eg-640  Pompey's Pillar
+    eg-637  Antonine Plague
+    eg-638  Crisis of the Third Century
+    eg-639  Zenobia
+    eg-640  Diocletian
 
 ### Christian Egypt and the end — `eg-late-antique`
 
     eg-641  Rylands Library Papyrus P52
     eg-642  Patriarch of Alexandria
-    eg-643  Era of the Martyrs
+    eg-643  Diocletianic Persecution
     eg-644  Coptic language
     eg-645  Shenoute
     eg-646  Nag Hammadi library
-    eg-647  Basilides
-    eg-648  Kellia
+    eg-647  Gnosticism
+    eg-648  Christian monasticism
     eg-649  Anthony the Great
     eg-650  Pachomius
-    eg-651  Apophthegmata Patrum
+    eg-651  Desert Fathers
     eg-652  Athanasius of Alexandria
     eg-653  Cyril of Alexandria
     eg-654  Coptic Orthodox Church

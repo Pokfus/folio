@@ -16621,7 +16621,8 @@ window.GLOSSARY = {
 "Duanmu_Ci": "",
 "Bu_Shang": "",
 "Muqaddimah": "",
-"Poll_tax": ""
+"Poll_tax": "",
+"Gnosticism": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22738,20 +22739,20 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Arnouphis": "fl. c. 170s CE",
 "Greek_Magical_Papyri": "2nd century BCE – 4th century CE",
 "Zosimos_of_Panopolis": "fl. c. 300 CE",
-"Plague_of_Cyprian": "c. 250 – 270 CE",
-"Lucius_Mussius_Aemilianus": "died c. 259–262 CE",
+"Plague_of_Cyprian": "c. 251 – 270 CE",
+"Lucius_Mussius_Aemilianus": "prefect in 259 CE, died early 260s CE",
 "Palmyrene_invasion_of_Egypt": "c. 270 CE",
-"Pompey's_Pillar": "c. 297 – 302 CE",
-"Rylands_Library_Papyrus_P52": "c. 125–200",
-"Shenoute": "d. c. 464–466",
-"Nag_Hammadi_library": "4th – 5th century CE",
-"Basilides": "fl. c. 117–161",
-"Kellia": "mid-4th – 9th century CE",
-"Anthony_the_Great": "c. 251–356",
-"Pachomius_the_Great": "d. c. 346",
+"Pompey's_Pillar": "297 – 302 CE",
+"Rylands_Library_Papyrus_P52": "2nd or 3rd century CE",
+"Shenoute": "died c. 465 CE",
+"Nag_Hammadi_library": "4th century CE",
+"Basilides": "fl. c. 120 – 140 CE",
+"Kellia": "4th – 9th century CE",
+"Anthony_the_Great": "c. 251 – 356 CE",
+"Pachomius_the_Great": "c. 292 – 346 CE",
 "Sayings_of_the_Desert_Fathers": "c. 400–700 CE",
 "Athanasius_of_Alexandria": "c. 296–373 CE",
-"Cyril_of_Alexandria": "c. 376–444 CE",
+"Cyril_of_Alexandria": "died 444 CE",
 "Graffito_of_Esmet-Akhom": "394 CE",
 "Papyrus_Chester_Beatty_III": "c. 1279 – 1213 BCE",
 "Bremner-Rhind_Papyrus": "c. 311 BCE",
@@ -24704,7 +24705,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kitos_War": "115–117 CE",
 "Temple_of_Isis_(Pompeii)": "c. 100 BCE – 79 CE",
 "Fayum_mummy_portraits": "c. 25–250 CE",
-"Soknopaiou_Nesos": "abandoned mid-3rd century CE"
+"Soknopaiou_Nesos": "abandoned mid-3rd century CE",
+"Theophilus_I_of_Alexandria": "bishop 385–412 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -32652,7 +32654,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Sayings_of_the_Desert_Fathers": ["Apophthegmata Patrum","Sayings of the Fathers"],
 "Athanasius_of_Alexandria": ["Athanasius","Athanasius the Great"],
 "Cyril_of_Alexandria": ["Saint Cyril of Alexandria"],
-"Coptic_Orthodox_Church": ["Coptic Church","Coptic Orthodox Church of Alexandria"],
+"Coptic_Orthodox_Church": ["Coptic Church"],
 "Theophilus_I_of_Alexandria": ["Theophilus of Alexandria"],
 "Graffito_of_Esmet-Akhom": ["Philae 436"],
 "Blemmyes": ["Blemyes","Blemmyae"],
@@ -36139,7 +36141,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Trial_of_the_generals": ["trial of the Arginusae generals","Arginusae trial"],
 "Duanmu_Ci": ["Zigong"],
 "Bu_Shang": ["Zixia"],
-"Poll_tax": ["Capitation","Capitation tax","Head tax"]
+"Poll_tax": ["Capitation","Capitation tax","Head tax"],
+"Gnosticism": ["Gnostic","Gnostics","Gnostic Christianity"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48711,8 +48714,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Era_of_the_Martyrs": ["concept","religion","history","egypt","calendar"],
 "Shenoute": ["person","religion","literature","egypt","christianity"],
 "Nag_Hammadi_library": ["text","religion","history","egypt","christianity"],
-"Basilides": ["person","religion","philosophy","christianity","alexandria"],
-"Kellia": ["place","religion","history","egypt","christianity"],
+"Basilides": ["person","religion","philosophy","christianity","alexandria","egypt"],
+"Kellia": ["place","religion","history","egypt","christianity","monasticism"],
 "Anthony_the_Great": ["person","religion","history","egypt","christianity"],
 "Pachomius_the_Great": ["person","religion","history","egypt","christianity"],
 "Sayings_of_the_Desert_Fathers": ["text","religion","history","egypt","monasticism"],
@@ -53122,7 +53125,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Duanmu_Ci": ["person","philosophy","china","confucianism"],
 "Bu_Shang": ["person","philosophy","china","confucianism"],
 "Muqaddimah": ["work","education","history","philosophy"],
-"Poll_tax": ["concept","economy","politics","history"]
+"Poll_tax": ["concept","economy","politics","history"],
+"Gnosticism": ["concept","religion","philosophy","christianity","egypt","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
