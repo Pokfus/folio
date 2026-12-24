@@ -387,6 +387,13 @@ const srv = http.createServer((rq, rs) => {
   const backGB = await page.evaluate(() => (JSON.parse(localStorage.getItem("folio_v1") || "{}").settings || {}).spelling);
   check("switching back is stored too", backGB === "en-GB", backGB);
 
+  /* a protected name INSIDE A TABLE CELL (2026-12-24): cells are escaped, and the tag was printed as text */
+  await page.goto("http://127.0.0.1:8797/#card/us-710");
+  await page.waitForFunction(() => document.querySelector(".ex-table"), null, { timeout: 15000 }).catch(() => {});
+  await page.waitForTimeout(700);
+  const exT = await page.evaluate(() => (document.querySelector(".ex-table") || {}).textContent || "");
+  check("a name in keep-name inside a table cell keeps its own spelling, and no tag is printed", /Knights of Labor/.test(exT) && !/<span|keep-name/.test(exT), exT.slice(0, 120));
+
   check("no page errors", errs.length === 0, errs.join(" | "));
 
   await b.close(); srv.close();

@@ -333,11 +333,11 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Perioikoi | 5,000 hoplites at Plataea 479 BCE; some towns defected 370 – 369 BCE; most coastal towns lost 195 BCE | Herodotus 9.11; Figueira 2003, 195; Hawkins 2011; Cartledge 1975; Shipley 2000 (`gr-240`) |
 | Spartiates | about 8,000 in 480 BCE; some 700 at Leuctra, 371 BCE; fewer than 1,000 in Aristotle's day; great earthquake in the 460s BCE (usually 464); Cinadon's plot c. 399 BCE | Doran 2011; Aristotle, Politics 2.1270a (`gr-241`) |
 | Krypteia | first described in the 4th century BCE (Plato, Laws 633); possible reform after Messenia was lost, 369 BCE; an army unit at Sellasia, 222 BCE | Psoma 2024; Nafissi 2025 (`gr-242`) |
-| Lycurgus | no historical date; first named early 5th century BCE (Simonides); Aristotle c. 776 BCE, Ephorus about a century earlier; invoked by Agis IV, Cleomenes III and Nabis, 245 – 192 BCE | Kõiv 2000, 5–6; Pedersen (`gr-243`) |
+| Lycurgus | no historical date; first named early 5th century BCE (Simonides); Aristotle c. 776 BCE, Ephorus about a century earlier; invoked by Agis IV, Cleomenes III and Nabis, c. 244 – 192 BCE | Kõiv 2000, 5–6; Pedersen (`gr-243`) |
 | Great Rhetra | 7th century BCE; c. 650 BCE on one reading | Fragkaki 2015 (`gr-244`, `gr-245`, `gr-247`, `gr-249`) |
 | Great Rhetra | usually first half or middle of the 7th century BCE; c. 650 BCE on one reading | Kõiv 2000, 4; Fragkaki 2015, 35 and 49 (`gr-244`, `gr-247`, `gr-249`) |
 | Gerousia | already in the Great Rhetra, c. 650 BCE on one dating; its power broken after the coup of 227 BCE, by Pausanias's account | Fragkaki 2015; Kulesza 2022 (`gr-247`) |
-| Spartan kingship | abolished under Nabis, 207 – 192 BCE; Agis IV 245 – 241 BCE; Cleomenes III 235 – 222 BCE | Pedersen's review of Michalopoulos (`gr-245`, `gr-246`, `gr-252`) |
+| Spartan kingship | abolished under Nabis, 207 – 192 BCE; Agis IV c. 244 – 241 BCE; Cleomenes III 235 – 222 BCE | Pedersen's review of Michalopoulos (`gr-245`, `gr-246`, `gr-252`) |
 | Kleros | Agis IV's bill of 4,500 lots c. 243 BCE (ephor year 243/242); Cleomenes III's redistribution 227 BCE; the equal lots themselves undated and disputed | Kulesza 2022 (`gr-252`) |
 | Spartan kingship | law of one king per army after Eleusis, 506 BCE; no kings after Sellasia, 222 BCE; briefly two again from 219 BCE; Nabis sole ruler, 207 – 192 BCE | Domínguez; Kennell 2003, 88–89; Lendering 2019 (`gr-245`) |
 | Agiads and Eurypontids | reigns datable from the mid-6th century BCE; Leonidas 490 – 480 BCE; Agesilaus II c. 400 – 360 BCE; Agis IV executed 241 BCE; both thrones held by Agiads 227 – 222 BCE; kingship abolished under Nabis, 207 – 192 BCE | Lendering, Livius; Kulesza 2022; Pedersen (`gr-246`) |
@@ -531,7 +531,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Persian conquest of Ionia | c. 546 – 540 BCE (the pin says c. 540 BCE) | Özyiğit; Dandamayev, Iranica; Nudell (`gr-384`) |
 | Persian conquest of Egypt | 526 or 525 BCE (525 is the traditional date) | Quack’s redating, followed by Wijnsma 2023, 16; Klotz 2015; Bresciani 1998 (`gr-385`) |
 | Darius I | king 522 – 486 BCE; Behistun carved 521 – 519 BCE; Persepolis begun 520 – 515 BCE | Lendering, Livius; Altaweel and Squitieri 2018; Matthews and Fazeli 2022 (`gr-386` – `gr-388`) |
-| Royal Road | Persepolis Fortification tablets 509 – 494 BCE (not 493) | Hallock 1969, 1 (`gr-388`) |
+| Royal Road | Persepolis Fortification tablets 509 – 493 BCE (Hallock 1969 gave 494) | Matthews et al. 2025 (`gr-388`, `gr-725`) |
 | Persian army, Immortals | no year: the cards describe institutions (Herodotus's 1,700,000 only as his claim) | (`gr-389`, `gr-390`) |
 | Scythian campaign | most likely 513 BCE; dates from 520 to 507 BCE proposed | Ivantchik and Shahbazi, Iranica; Lendering (`gr-391`, `gr-393`) |
 | Ionian Revolt | broke out 499 BCE; Sardis burned 498 BCE (499 BCE in the Sardis Expedition essays); Aristagoras killed 497 BCE (497/496 BCE in Badian); Histiaeus sent west 497 BCE; Lade 494 BCE (495 BCE in Badian); Miletus taken 494 BCE; last resistance crushed and the settlement of Artaphernes 493 BCE | Badian, Iranica; Tozzi; Cahill and Greenewalt (`gr-392` – `gr-397`) |
@@ -898,7 +898,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Attic orators | 5th – 4th century BCE; Antiphon died 411 BCE, Demosthenes died 322 BCE; list in general use 2nd century CE | de Jonge 2022 (`gr-690`) |
 | Lysias | born 459/458 BCE by tradition, perhaps after 445 BCE; back in Athens 412/411; escape 404/403; citizenship vote 403 | Ps.-Plutarch; Verlinsky 2014 (`gr-691`) |
 | Demosthenes (orator) | probably 384 – October 322 BCE (16 Pyanepsion); Crown trial 330; fined 324 or winter 324/323 | Pickard-Cambridge 1914; Plutarch, Demosthenes 28–30; Westwood 2016 (`gr-692`) |
-| Alexander the Great: reign table | Philip murdered 336 BCE; Hellespont and Granicus 334 BCE; Issus November 333 BCE; Egypt and Gaugamela 331 BCE; Persepolis sacked and Darius murdered 330 BCE; Sogdia ended and Roxana 328–327 BCE; Indus and Porus 326 BCE; Susa marriages 324 BCE; died at Babylon June 323 BCE | Lendering, Livius; Bury 1912 (`gr-701`) |
+| Alexander the Great: reign table | superseded Dec 2026: the dated rows of `gr-701` to `gr-747` in the section on the batch give each event with its source; born July 356, king from about October 336, Gaugamela 1 October 331, died 10 or 11 June 323 BCE | see those rows (`gr-701`) |
 | Philippics | First 351, Second 344, Third 341 BCE | Pickard-Cambridge 1914; Watson 2016; Westwood 2024 (`gr-693`) |
 | Aeschines | born c. 390 BCE; envoy 346; embassy trial 343; crown trial 330 BCE | Against Timarchus 49; Pickard-Cambridge 1914; Carawan 2019 (`gr-694`) |
 | Philip II of Macedon | born 383 or 382; accession 359; Chaeronea 338; murdered c. October 336 BCE | Pickard-Cambridge 1914; Hammond 1992; Diodorus 16 (`gr-695`) |
@@ -915,181 +915,257 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Alexander the Great: Alexander III born | 356 BCE | Joshua J. Mark, “Alexander the Great,” World History Encyclopedia, published 14… (`gr-701`) |
-| Alexander the Great: Alexander III reigned | 336 – 323 BCE | Joshua J. Mark, “Alexander the Great,” World History Encyclopedia, published 14… (`gr-701`) |
-| Olympias: Married Philip | 357 BCE | Jona Lendering, “Olympias,” Livius.org, last modified 23 September 2020, (`gr-702`) |
-| Olympias: Killed | 316 BCE | Jona Lendering, “Olympias,” Livius.org, last modified 23 September 2020, (`gr-702`) |
-| assassination of Philip II | 336 BCE | Donald L. Wasson, “Philip II of Macedon,” World History Encyclopedia, published 31… (`gr-703`) |
-| accession of Alexander | 336 BCE | Jona Lendering, “Alexander 2.2,” Livius.org, last modified 21 April 2020, (`gr-704`) |
-| destruction of Thebes | 335 BCE | Jona Lendering, “Alexander 2.2,” Livius.org, last modified 21 April 2020, (`gr-705`) |
-| Alexander's army | 334 – 323 BCE | Joshua J. Mark, “Alexander the Great,” World History Encyclopedia, published 14… (`gr-706`) |
-| Companion cavalry: Crossed to Asia | 334 BCE | Johannes Engels, review of The Greek World in the 4th and 3rd Centuries BC, ed.… (`gr-707`) |
-| Companion cavalry: At Gaugamela | 331 BCE | Jona Lendering, “Philotas,” Livius.org, last modified 13 March 2019, (`gr-707`) |
-| Companion cavalry: Command split | 330 BCE | Robert Lock, “The Army of Alexander the Great” (PhD diss., University of Leeds,… (`gr-707`) |
-| pezhetairoi | 334 BCE | Robert Lock, “The Army of Alexander the Great” (PhD diss., University of Leeds,… (`gr-708`) |
-| Parmenion: Sent to Asia | 336 BCE | Jona Lendering, “Parmenion,” Livius.org, last modified 28 April 2020, (`gr-709`) |
-| Parmenion: Killed | 330 BCE | “Parmenion,” The Columbia Encyclopedia, 6th ed., Encyclopedia.com, accessed 22… (`gr-709`) |
-| crossing of the Hellespont | 334 BCE | G. E. Bean, “Abydos (Nağara Point), Turkey,” in The Princeton Encyclopedia of… (`gr-710`) |
-| battle of the Granicus | 334 BCE | Jona Lendering, “Granicus (334 BCE),” Livius.org, last modified 10 August 2020,… (`gr-711`) |
-| siege of Miletus | 334 BCE | Jona Lendering, “Miletus,” Livius.org, last modified 10 August 2020, accessed 22… (`gr-712`) |
-| siege of Halicarnassus | 334 BCE | Jona Lendering, “Halicarnassus (Bodrum),” Livius.org, accessed 22 October 2026, (`gr-713`) |
-| Gordian Knot | 333 BCE | Penn Museum, “The Gordian Knot,” Digital Gordion, accessed 22 October 2026, (`gr-714`) |
-| battle of Issus | 333 BCE | Jona Lendering, “Issus (333 BCE),” Livius.org, last modified 13 April 2020, accessed… (`gr-715`) |
-| Darius III | 336 – 330 BCE | Jona Lendering, “Darius III Codomannus,” Livius.org, last modified 10 August 2020,… (`gr-716`) |
-| siege of Tyre | 332 BCE | Nick Marriner, Christophe Morhange, and Samuel Meulé, “Holocene Morphogenesis of… (`gr-717`) |
-| siege of Gaza | 332 BCE | Jona Lendering, “Alexander the Great 2.7: The Levant,” Livius.org, accessed 22… (`gr-718`) |
-| Memphis | 332 BCE | Jona Lendering, “Alexander the Great 2.8: Egypt,” Livius.org, accessed 22 October… (`gr-719`) |
-| founding of Alexandria | 331 BCE | Luisa Ferro and Giulio Magli, “The Astronomical Orientation of the Urban Plan of… (`gr-720`) |
-| founding of Alexandria: data section | planned January 331 BCE; founding ceremony 7 April 331 BCE | Lendering, “Alexander the Great 2.8: Egypt,” Livius.org (`gr-720`) |
-| oracle of Ammon | 331 BCE | Evangelia Anagnostou-Laoutides, review of Claude Mossé, Alexander: Destiny and Myth,… (`gr-721`) |
-| Battle of Gaugamela | 1 October 331 BCE | Gregory Crane, review of Laetitia Graslin-Thomé, Philippe Clancier and Julien… (`gr-722`) |
-| surrender of Babylon | October 331 BCE | Jona Lendering, “Mazaeus,” Livius.org, last modified 2020, (`gr-723`) |
-| Susa: Settled | c. 5000 BCE | Jona Lendering, “Susa,” Livius.org, last modified 2020, (`gr-724`) |
-| Susa: Surrendered | December 331 BCE | Jona Lendering, “Alexander the Great (2.9: Gaugamela and Babylon),” Livius.org, last… (`gr-724`) |
-| Persepolis: Begun | c. 515 BCE | Roger Matthews and Hassan Fazeli Nashli, The Archaeology of Iran from the… (`gr-725`) |
-| Persepolis: Taken | 330 BCE | Jona Lendering, “Persepolis,” Livius.org, last modified 2020, (`gr-725`) |
-| burning of Persepolis | 330 BCE | Jona Lendering, “Persepolis,” Livius.org, last modified 24 September 2020, (`gr-726`) |
-| death of Darius III | July 330 BCE | Jona Lendering, “Artaxerxes V Bessus,” Livius.org, last modified 27 April 2019, (`gr-727`) |
-| Bessus | 330 – 329 BCE | Jona Lendering, “Artaxerxes V Bessus,” Livius.org, last modified 27 April 2019, (`gr-728`) |
-| Persian dress | 330 BCE | Plutarch, Life of Alexander 45, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-729`) |
-| Philotas | 330 BCE | Jona Lendering, “Philotas,” Livius.org, last modified 13 March 2019, (`gr-731`) |
-| Parmenion | 330 BCE | William Smith, ed., “Parmenion,” A Dictionary of Greek and Roman Biography and… (`gr-732`) |
-| Cleitus the Black | 328 BCE | Jona Lendering, “Clitus the Black,” Livius.org, last modified 23 April 2020, (`gr-733`) |
-| Pages' Conspiracy | 327 BCE | Lara O’Sullivan, “Court Intrigue and the Death of Callisthenes,” Greek, Roman, and… (`gr-734`) |
-| Callisthenes | 327 BCE | Lara O’Sullivan, “Court Intrigue and the Death of Callisthenes,” Greek, Roman, and… (`gr-735`) |
-| Sogdiana | 329 – 327 BCE | Benjamin Ide Wheeler, Alexander the Great: The Merging of East and West in Universal… (`gr-736`) |
-| Roxana: Married | 327 BCE | William Smith, ed., “Roxana,” A Dictionary of Greek and Roman Biography and… (`gr-737`) |
-| Roxana: Killed | 311 – 310 BCE | Jona Lendering, “Roxane,” Livius.org, last modified 2020, (`gr-737`) |
-| Indian campaign: Campaign | 327 – 325 BCE | Jona Lendering, “Alexander the Great (2.14: The Indus Valley),” Livius.org, last… (`gr-738`) |
-| Indian campaign: Turned back | 326 BCE | Jona Lendering, “Alexander the Great (2.13: The Punjab),” Livius.org, last modified… (`gr-738`) |
-| Battle of the Hydaspes | 326 BCE | Arrian, Anabasis of Alexander 5.8–5.19, trans. E. J. Chinnock (London: Hodder and… (`gr-739`) |
-| Porus: Defeated | 326 BCE | Arrian, Anabasis of Alexander 5.18–5.21 and 6.2, trans. E. J. Chinnock (London:… (`gr-740`) |
-| Porus: Murdered | 317 BCE | Jona Lendering, “Porus,” Livius.org, last modified 2019, (`gr-740`) |
-| Hyphasis | 326 BCE | Plutarch, Life of Alexander 62, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-741`) |
-| Gedrosia | 325 BCE | Jona Lendering, “Alexander the Great (2.14: The Indus Valley),” Livius.org, last… (`gr-742`) |
-| Nearchus | 325 – 324 BCE | Jona Lendering, “Nearchus,” Livius.org, last modified 2020, (`gr-743`) |
-| Susa weddings | 324 BCE | Jona Lendering, “Alexander the Great (2.15: Kosmokrator),” Livius.org, last modified… (`gr-744`) |
-| mutiny at Opis | 324 BCE | Diodorus Siculus, Library of History 17.109, trans. C. H. Oldfather, Loeb Classical… (`gr-745`) |
-| Hephaestion | 324 BCE | Jona Lendering, “Hephaestion (2),” Livius.org, last modified 2020, (`gr-746`) |
-| death of Alexander | 323 BCE | John S. Marr and Charles H. Calisher, “Alexander the Great and West Nile Virus… (`gr-747`) |
-| Alexandria Eschate | 329 BCE | Jona Lendering, “Alexander 2.12: Sogdia,” Livius.org, last modified 2020, (`gr-748`) |
+| Alexander the Great: Birth | July 356 BCE | N. G. L. Hammond, “The Regnal Years of Philip and Alexander,” Greek, Roman, and… (`gr-701`) |
+| Alexander the Great: Accession | c. October 336 BCE (age 20) | N. G. L. Hammond, “The Regnal Years of Philip and Alexander,” Greek, Roman, and… (`gr-701`) |
+| Alexander the Great: Won Gaugamela | 1 October 331 BCE (age 25) | Arrian, The Anabasis of Alexander preface, 1.1, 1.11, 2.11, 2.24, 3.1–4, 3.16–21,… (`gr-701`) |
+| Alexander the Great: Death | 10 or 11 June 323 BCE (age 32) | A. B. Bosworth, “Alexander the Great and the Creation of the Hellenistic Age,” in… (`gr-701`) |
+| Olympias: Married Philip | 357 BCE | Elizabeth Carney, “Argead Women and Religion,” Karanos 5 (2022): 31–49,… (`gr-702`) |
+| Olympias: Seized Macedon | 317 BCE, for her young grandson | Diodorus Siculus, Library of History 18.49, 19.11, 19.35–36 and 19.51, trans.… (`gr-702`) |
+| Olympias: Death | 316 BCE, or 315 on another dating | Diodorus Siculus, Library of History 18.49, 19.11, 19.35–36 and 19.51, trans.… (`gr-702`) |
+| assassination of Philip II: Date | c. October 336 BCE | N. G. L. Hammond, “The Regnal Years of Philip and Alexander,” Greek, Roman, and… (`gr-703`) |
+| accession of Alexander: Date | c. October 336 BCE | Arrian, The Anabasis of Alexander 1.1 and 1.25, trans. E. J. Chinnock (London:… (`gr-704`) |
+| accession of Alexander: Greek command | Given at Corinth, before the end of 336 BCE | Arrian, The Anabasis of Alexander 1.1 and 1.25, trans. E. J. Chinnock (London:… (`gr-704`) |
+| destruction of Thebes: Date | c. September 335 BCE | Diodorus Siculus, Library of History 17.8–14 and 19.54, trans. C. Bradford Welles… (`gr-705`) |
+| destruction of Thebes: Afterwards | Razed; rebuilding began about 315 BCE | Evan Pitt, “An Ill-defined Rule: Cassander’s Consolidation of Power,” Karanos 2… (`gr-705`) |
+| Alexander's army: In Asia | 334 – 323 BCE | Diodorus Siculus, Library of History 17.17, trans. C. Bradford Welles, Loeb… (`gr-706`) |
+| Companion cavalry: Crossed to Asia | 334 BCE, 1,800 horsemen by Diodorus | Robert Lock, “The Army of Alexander the Great” (PhD diss., University of Leeds,… (`gr-707`) |
+| Companion cavalry: At Gaugamela | 331 BCE, on the right wing with the king | Arrian, The Anabasis of Alexander 1.12, 1.14, 3.11, 3.14, 3.16, 3.27 and 7.6,… (`gr-707`) |
+| Companion cavalry: Command split | 330 BCE, between Hephaestion and Cleitus | Arrian, The Anabasis of Alexander 1.12, 1.14, 3.11, 3.14, 3.16, 3.27 and 7.6,… (`gr-707`) |
+| pezhetairoi: Crossed to Asia | 334 BCE, probably in six regiments | Jacek Rzepka, “The Units of Alexander’s Army and the District Divisions of Late… (`gr-708`) |
+| pezhetairoi: Enlarged | 331 BCE, probably to seven regiments | Jacek Rzepka, “The Units of Alexander’s Army and the District Divisions of Late… (`gr-708`) |
+| Parmenion: Birth | c. 400 BCE, judging from his age in Curtius | Quintus Curtius, History of Alexander 7.2, trans. John C. Rolfe, Loeb Classical… (`gr-709`) |
+| Parmenion: Sent to Asia | 336 BCE, by Philip II, with Attalus | Diodorus Siculus, Library of History 16.91, 17.5, 17.16, 17.19 and 17.54, trans. C.… (`gr-709`) |
+| Parmenion: Took Damascus | 333 BCE, with the Persian king’s treasure | Arrian, The Anabasis of Alexander 1.13–14, 1.18, 2.8–11, 2.25, 3.9–11, 3.18–19 and… (`gr-709`) |
+| Parmenion: Death | Autumn 330 BCE, killed on Alexander’s orders | Arrian, The Anabasis of Alexander 1.13–14, 1.18, 2.8–11, 2.25, 3.9–11, 3.18–19 and… (`gr-709`) |
+| crossing of the Hellespont: Date | Spring 334 BCE | Arrian, The Anabasis of Alexander 1.11–12, trans. E. J. Chinnock (London: Hodder… (`gr-710`) |
+| battle of the Granicus: Date | c. May 334 BCE | Arrian, The Anabasis of Alexander 1.11–17, trans. E. J. Chinnock (London: Hodder… (`gr-711`) |
+| siege of Miletus: Date | Summer 334 BCE | Arrian, The Anabasis of Alexander 1.18–20, trans. E. J. Chinnock (London: Hodder… (`gr-712`) |
+| siege of Miletus: Afterwards | Lost to the Persians again, until 332 BCE | Arrian, The Anabasis of Alexander 1.18–20, trans. E. J. Chinnock (London: Hodder… (`gr-712`) |
+| siege of Halicarnassus: Date | Autumn 334 BCE | Arrian, The Anabasis of Alexander 1.20–23 and 2.5, trans. E. J. Chinnock (London:… (`gr-713`) |
+| Gordian Knot: Undone | Spring 333 BCE, by Alexander | Brendan Burke, “Anatolian Origins of the Gordian Knot Legend,” Greek, Roman, and… (`gr-714`) |
+| battle of Issus: Date | Autumn 333 BCE, about November | Arrian, The Anabasis of Alexander 2.6–14, trans. E. J. Chinnock (London: Hodder and… (`gr-715`) |
+| Darius III: Birth | c. 380 BCE | Diodorus Siculus, Library of History 17.5, trans. C. Bradford Welles, Loeb… (`gr-716`) |
+| Darius III: Became king | c. autumn 336 BCE, after the killing of Arses | Arrian, The Anabasis of Alexander 2.11, 2.14, 2.25, 3.21–22, trans. E. J. Chinnock… (`gr-716`) |
+| Darius III: Lost Issus | November 333 BCE, his family captured | Arrian, The Anabasis of Alexander 2.11, 2.14, 2.25, 3.21–22, trans. E. J. Chinnock… (`gr-716`) |
+| Darius III: Lost Gaugamela | 1 October 331 BCE | Arrian, The Anabasis of Alexander 2.11, 2.14, 2.25, 3.21–22, trans. E. J. Chinnock… (`gr-716`) |
+| Darius III: Death | July 330 BCE (age about 50) | Arrian, The Anabasis of Alexander 2.11, 2.14, 2.25, 3.21–22, trans. E. J. Chinnock… (`gr-716`) |
+| siege of Tyre: Date | c. January – July or August 332 BCE | Arrian, The Anabasis of Alexander 2.15–24, trans. E. J. Chinnock (London: Hodder… (`gr-717`) |
+| siege of Tyre: Turning point | Spring 332 BCE, as Persia’s Phoenician ships change sides | Arrian, The Anabasis of Alexander 2.15–24, trans. E. J. Chinnock (London: Hodder… (`gr-717`) |
+| siege of Gaza: Date | c. September – October or November 332 BCE | Diodorus Siculus, Library of History 17.48, trans. C. Bradford Welles, Loeb… (`gr-718`) |
+| Memphis: Founded | c. 3100 BCE, by tradition, under King Menes | Herodotus, Histories 2.99, trans. A. D. Godley, Loeb Classical Library (Cambridge,… (`gr-719`) |
+| Memphis: Persian rule | 526/525 – 404 BCE, and again from 343 BCE | Damien Agut-Labordère, “The Satrapies of the Persian Empire in Egypt,” in The… (`gr-719`) |
+| Memphis: Alexander | Late 332 BCE, and again in early 331 BCE | Damien Agut-Labordère, “The Satrapies of the Persian Empire in Egypt,” in The… (`gr-719`) |
+| founding of Alexandria: Planned | Winter 332/331 BCE, by Arrian’s order of events | Arrian, The Anabasis of Alexander 3.1–2, trans. E. J. Chinnock (London: Hodder and… (`gr-720`) |
+| founding of Alexandria: Founded | 7 April 331 BCE, or 20/21 January, disputed | Arrian, The Anabasis of Alexander 3.1–2, trans. E. J. Chinnock (London: Hodder and… (`gr-720`) |
+| oracle of Ammon: Temple built | 570 – 526 BCE, under King Amasis | Klaus Peter Kuhlmann, “The ‘Oasis Bypath’ or the Issue of Desert Trade in Pharaonic… (`gr-721`) |
+| oracle of Ammon: Famous visit | early 331 BCE, by Alexander the Great | Diodorus Siculus, Library of History 17.49–51, trans. C. Bradford Welles, Loeb… (`gr-721`) |
+| Battle of Gaugamela: Date | 1 October 331 BCE | Ernst Badian, “Gaugamela,” in Encyclopaedia Iranica, vol. 10, fasc. 3 (2000),… (`gr-722`) |
+| surrender of Babylon: Agreed | 18 October 331 BCE, a promise read at Sippar | Ernst Badian, “Gaugamela,” in Encyclopaedia Iranica, vol. 10, fasc. 3 (2000),… (`gr-723`) |
+| surrender of Babylon: City entered | late October 331 BCE, after the 21st | Ernst Badian, “Gaugamela,” in Encyclopaedia Iranica, vol. 10, fasc. 3 (2000),… (`gr-723`) |
+| Susa: First settled | c. 4700 – 4350 BCE | Roger Matthews and Hassan Fazeli Nashli, The Archaeology of Iran from the… (`gr-724`) |
+| Susa: Sacked | 646 BCE, by Ashurbanipal of Assyria | François Vallat, “Elam i. The History of Elam,” in Encyclopaedia Iranica, vol. 8,… (`gr-724`) |
+| Susa: Surrendered | late 331 BCE, to Alexander | Roger Matthews and Hassan Fazeli Nashli, The Archaeology of Iran from the… (`gr-724`) |
+| Persepolis: Founded | c. 520 – 515 BCE, by Darius I | Alireza Shapur Shahbazi, “Persepolis,” in Encyclopaedia Iranica, online edition… (`gr-725`) |
+| Persepolis: Taken | about January 330 BCE, by Alexander | Christian San José Campos, “Alexander the Great in Persepolis,” Karanos 4 (2021):… (`gr-725`) |
+| Persepolis: Palaces burnt | c. May 330 BCE, before Alexander moved on | Christian San José Campos, “Alexander the Great in Persepolis,” Karanos 4 (2021):… (`gr-725`) |
+| burning of Persepolis: City taken | about January 330 BCE | Christian San José Campos, “Alexander the Great in Persepolis,” Karanos 4 (2021):… (`gr-726`) |
+| burning of Persepolis: Burnt | c. May 330 BCE, a modern reckoning | Christian San José Campos, “Alexander the Great in Persepolis,” Karanos 4 (2021):… (`gr-726`) |
+| death of Darius III: Killed | July 330 BCE | Arrian, The Anabasis of Alexander 3.21–22, trans. E. J. Chinnock (London: Hodder… (`gr-727`) |
+| Bessus: Reigned | 330 – 329 BCE, as Artaxerxes V | Arrian, The Anabasis of Alexander 3.8, 3.21–30 and 4.7, trans. E. J. Chinnock… (`gr-728`) |
+| Bessus: Captured | 329 BCE, given up by his own allies | Arrian, The Anabasis of Alexander 3.8, 3.21–30 and 4.7, trans. E. J. Chinnock… (`gr-728`) |
+| Bessus: Death | 329 or 328 BCE, executed | Arrian, The Anabasis of Alexander 3.8, 3.21–30 and 4.7, trans. E. J. Chinnock… (`gr-728`) |
+| Persian dress: Alexander | Wore parts of it from 330 BCE | Herodotus, Histories 7.61, trans. A. D. Godley, Loeb Classical Library (Cambridge,… (`gr-729`) |
+| proskynesis: Alexander’s try | 327 BCE, now doubted by some | Herodotus, Histories 1.134 and 7.136, trans. A. D. Godley, Loeb Classical Library… (`gr-730`) |
+| Philotas: Death | Autumn 330 BCE, by javelins or by stoning | Joan Hill, “Ancient and Modern Treatment of Alexander the Great” (Master’s thesis,… (`gr-731`) |
+| murder of Parmenion: Date | Autumn 330 BCE | Arrian, The Anabasis of Alexander 3.26 and 6.27, trans. E. J. Chinnock (London:… (`gr-732`) |
+| murder of Parmenion: Killers’ fate | 325 BCE, Cleander and Sitalces executed for misrule | Arrian, The Anabasis of Alexander 3.26 and 6.27, trans. E. J. Chinnock (London:… (`gr-732`) |
+| Cleitus the Black: Promoted | 330 BCE, to share command of the Companion cavalry | Arrian, The Anabasis of Alexander 1.15, 3.27 and 4.8–9, trans. E. J. Chinnock… (`gr-733`) |
+| Cleitus the Black: Death | Autumn 328 BCE, killed by Alexander | Quintus Curtius, History of Alexander 8.1–2, trans. John C. Rolfe, Loeb Classical… (`gr-733`) |
+| Pages' Conspiracy: Date | 327 BCE, probably in spring | Lara O’Sullivan, “Court Intrigue and the Death of Callisthenes,” Greek, Roman, and… (`gr-734`) |
+| Callisthenes: Birth | Date unknown, perhaps about 370 BCE | Marie Louise Chaumont, “Callisthenes,” Encyclopaedia Iranica IV, no. 7 (1990):… (`gr-735`) |
+| Callisthenes: Went east | 334 BCE, to write the history of the campaign | Marie Louise Chaumont, “Callisthenes,” Encyclopaedia Iranica IV, no. 7 (1990):… (`gr-735`) |
+| Callisthenes: Arrest | 327 BCE, after the Pages’ Conspiracy | Lara O’Sullivan, “Court Intrigue and the Death of Callisthenes,” Greek, Roman, and… (`gr-735`) |
+| Callisthenes: Death | 327 BCE or soon after; how he died is disputed | Lara O’Sullivan, “Court Intrigue and the Death of Callisthenes,” Greek, Roman, and… (`gr-735`) |
+| Sogdiana: Revolt | 329 – 327 BCE, against Alexander, led by Spitamenes | Arrian, The Anabasis of Alexander 3.25, 3.29–30, 4.1–6 and 4.16–21, trans. E. J.… (`gr-736`) |
+| Roxana: Marriage | Spring 327 BCE, to Alexander the Great | Arrian, The Anabasis of Alexander 4.18–20, trans. E. J. Chinnock (London: Hodder… (`gr-737`) |
+| Roxana: Son | Alexander IV, born in 323 BCE after his father’s death | Quintus Curtius, History of Alexander 8.4.21–30, trans. John C. Rolfe, Loeb… (`gr-737`) |
+| Roxana: Prisoner | From c. 316 BCE, held by Cassander | Diodorus Siculus, Library of History 19.52 and 19.105, trans. Russel M. Geer,… (`gr-737`) |
+| Roxana: Death | c. 311 – 309 BCE, disputed; often 310 BCE | Diodorus Siculus, Library of History 19.52 and 19.105, trans. Russel M. Geer,… (`gr-737`) |
+| Indian campaign: Start | Late spring 327 BCE, when the army left Bactria | Arrian, The Anabasis of Alexander 4.22–30, 5.3–29 and 6.1–21, trans. E. J. Chinnock… (`gr-738`) |
+| Indian campaign: Chief battle | The Hydaspes, against Porus, about May 326 BCE | Arrian, The Anabasis of Alexander 4.22–30, 5.3–29 and 6.1–21, trans. E. J. Chinnock… (`gr-738`) |
+| Indian campaign: Turned back | Late summer 326 BCE, at the Hyphasis (Beas) | Arrian, The Anabasis of Alexander 4.22–30, 5.3–29 and 6.1–21, trans. E. J. Chinnock… (`gr-738`) |
+| Indian campaign: End | 325 BCE, when Alexander left the Indus delta | Arrian, The Anabasis of Alexander 4.22–30, 5.3–29 and 6.1–21, trans. E. J. Chinnock… (`gr-738`) |
+| Battle of the Hydaspes: Date | About May 326 BCE; the exact month is disputed | Waldemar Heckel, “Alexander the Great at the Hyphasis,” Karanos Supplement 2… (`gr-739`) |
+| Porus: Battle | Hydaspes, about May 326 BCE; beaten by Alexander | Arrian, The Anabasis of Alexander 5.18–29, trans. E. J. Chinnock (London: Hodder… (`gr-740`) |
+| Porus: Death | c. 318 – 317 BCE, murdered by Eudemus | Diodorus Siculus, Library of History 17.88, 18.39 and 19.14, trans. C. Bradford… (`gr-740`) |
+| Hyphasis: Reached | Late summer 326 BCE | Waldemar Heckel, “Alexander the Great at the Hyphasis,” Karanos Supplement 2… (`gr-741`) |
+| Gedrosia: Crossed | Autumn 325 BCE, in 60 days | Bruno Genito, “Eastern Iran in the Achaemenid Period,” in The Oxford Handbook of… (`gr-742`) |
+| Nearchus: Led the fleet | Autumn 325 – early 324 BCE | Arrian, Indica 18–42, in Arrian, vol. 2, trans. E. Iliff Robson, Loeb Classical… (`gr-743`) |
+| Nearchus: Honour | Crowned by Alexander at Susa, 324 BCE | Arrian, Indica 18–42, in Arrian, vol. 2, trans. E. Iliff Robson, Loeb Classical… (`gr-743`) |
+| Susa weddings: Date | Spring 324 BCE | Arrian, The Anabasis of Alexander 7.4–6, trans. E. J. Chinnock (London: Hodder and… (`gr-744`) |
+| mutiny at Opis: Date | Summer 324 BCE | Arrian, The Anabasis of Alexander 7.8–12, trans. E. J. Chinnock (London: Hodder and… (`gr-745`) |
+| Hephaestion: Cavalry command | 330 BCE, shared with Cleitus | Arrian, The Anabasis of Alexander 1.12, 3.15, 3.27, 4.22, 6.28, 7.4–5, 7.14–15 and… (`gr-746`) |
+| Hephaestion: Wedding at Susa | 324 BCE, to Drypetis, daughter of Darius III | Arrian, The Anabasis of Alexander 1.12, 3.15, 3.27, 4.22, 6.28, 7.4–5, 7.14–15 and… (`gr-746`) |
+| Hephaestion: Death | Autumn 324 BCE, probably October | Arrian, The Anabasis of Alexander 1.12, 3.15, 3.27, 4.22, 6.28, 7.4–5, 7.14–15 and… (`gr-746`) |
+| death of Alexander: Date | 10 or 11 June 323 BCE (age 32) | Wayne Horowitz, “The Juniper Garden of Babylon and the Funeral of Alexander the… (`gr-747`) |
+| Alexandria Eschate: Founding | Summer or early autumn 329 BCE | Francesca Fariello, “Mesogeios Thalassa in the Reflection of Dizhonghai: Routes and… (`gr-748`) |
+| Alexander historians: Lost books | c. 329 – 300 BCE, by the eyewitnesses | Joan Hill, “Ancient and Modern Treatment of Alexander the Great” (Master’s thesis,… (`gr-749`) |
+| Hellenisation: Modern idea | J. G. Droysen’s, from 1833 | A. B. Bosworth, “Alexander the Great and the Creation of the Hellenistic Age,” in… (`gr-750`) |
 
 ## The Successors, the Partition of Babylon to the Spartan revolution (confirmed by B79 – B83, `gr-751` – `gr-800`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Diadochi | 323 – 281 BCE | Jeffrey D. Lerner, review of After Alexander: The Time of the Diadochi (323–281 BC),… (`gr-751`) |
-| Partition of Babylon | 323 BCE | Jona Lendering, “Diadochi 1: The Babylon Settlement,” Livius.org, last modified 2… (`gr-752`) |
-| Perdiccas | 323 – 320 BCE | Edward M. Anson, “The Dating of Perdiccas’ Death and the Assembly at Triparadeisus,”… (`gr-753`) |
-| Antipater: Put in charge | 334 BCE | Jona Lendering, “Antipater,” Livius.org, last modified 2 October 2020, (`gr-754`) |
-| Antipater: Died | 319 BCE | Jona Lendering, “Antipater,” Livius.org, last modified 2 October 2020, (`gr-754`) |
-| Lamian War | 323 – 322 BCE | Lara O’Sullivan, “The Athenian Naval Campaign and the Failure of the Lamian War: A… (`gr-755`) |
-| battle of Crannon | 322 BCE | Jona Lendering, “Lamian War,” Livius.org, last modified 12 October 2020, (`gr-756`) |
-| Calauria: Site active | c. 750 BCE – 100 CE | Swedish Institute at Athens, “Kalaureia, Poros (1894 and 1997– ongoing),” published… (`gr-757`) |
-| Calauria: Orator died | 322 BCE | Jona Lendering, “Lamian War,” Livius.org, last modified 12 October 2020, (`gr-757`) |
-| Eumenes of Cardia: Satrapy given | 323 BCE | E. Edward Garvin, review of Eumenes of Cardia: A Greek among Macedonians, by Edward… (`gr-758`) |
-| Eumenes of Cardia: Died | 316 – 315 BCE | Diodorus Siculus, Library of History 19.43–44, Loeb Classical Library, vol. 9… (`gr-758`) |
-| Triparadisus: Low chronology | 320 BCE | Edward M. Anson, “The Dating of Perdiccas’ Death and the Assembly at Triparadeisus,”… (`gr-759`) |
-| Triparadisus: High chronology | 321 BCE | Edward M. Anson, “The Dating of Perdiccas’ Death and the Assembly at Triparadeisus,”… (`gr-759`) |
-| Cassander | 306 – 298 BCE | Jona Lendering, “Cassander,” Livius.org, last modified 12 October 2020, (`gr-760`) |
-| Antigonus Monophthalmus: Antigonus satrap of Phrygia | from 333 BCE | Jona Lendering, “Antigonus Monophthalmus,” Livius.org, last modified 23 September… (`gr-761`) |
-| Antigonus Monophthalmus: Triparadisus command in Asia | 320 BCE | Jona Lendering, “Antigonus Monophthalmus,” Livius.org, last modified 23 September… (`gr-761`) |
-| Antigonus Monophthalmus: Antigonus takes the royal title | 306 BCE | Jona Lendering, “Antigonus Monophthalmus,” Livius.org, last modified 23 September… (`gr-761`) |
-| Antigonus Monophthalmus: Ipsus | 301 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-761`) |
-| Demetrius Poliorcetes: Demetrius liberates Athens | 307 BCE | Jona Lendering, “Demetrius Poliorcetes,” Livius.org, last modified 23 September 2020, (`gr-762`) |
-| Demetrius Poliorcetes: Siege of Rhodes | 305 – 304 BCE | Jona Lendering, “Demetrius Poliorcetes,” Livius.org, last modified 23 September 2020, (`gr-762`) |
-| Demetrius Poliorcetes: Ipsus | 301 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-762`) |
-| Demetrius Poliorcetes: King of Macedon | 294 – 288 BCE | Jona Lendering, “Demetrius Poliorcetes,” Livius.org, last modified 23 September 2020, (`gr-762`) |
-| siege of Rhodes | 305 – 304 BCE | Jona Lendering, “Rhodes,” Livius.org, last modified 23 September 2020, (`gr-763`) |
-| Colossus of Rhodes: Colossus built | c. 292 – 280 BCE | Herbert Maryon, “The Colossus of Rhodes,” Journal of Hellenic Studies 76 (1956):… (`gr-764`) |
-| Colossus of Rhodes: Colossus felled by earthquake | c. 226 BCE | Robert B. Kebric, “The Colossus of Rhodes: Some Observations about Its Location,”… (`gr-764`) |
-| battle of Ipsus | 301 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-765`) |
-| Ptolemy I Soter: Satrap | 323 BCE | Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020, (`gr-766`) |
-| Ptolemy I Soter: Royal title | literary accounts 306 BCE, Egyptian regnal years from 305 BCE | Bevan, A History of Egypt under the Ptolemaic Dynasty, chapter II and Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020, (`gr-766`) |
-| Ptolemy I Soter: Heir crowned | 285 BCE | Edwyn Bevan, A History of Egypt under the Ptolemaic Dynasty (London: Methuen, 1927),… (`gr-766`) |
-| Ptolemy I Soter: Died | 283 – 282 BCE | Edwyn Bevan, A History of Egypt under the Ptolemaic Dynasty (London: Methuen, 1927),… (`gr-766`) |
-| Ptolemaic Egypt: Ptolemaic rule | 323 – 30 BCE | Arienne King, “Ptolemaic Egypt,” World History Encyclopedia, accessed 22 October… (`gr-767`) |
-| Ptolemaic Egypt: First king | 306 BCE | Arienne King, “Ptolemaic Dynasty,” World History Encyclopedia, accessed 22 October… (`gr-767`) |
-| Ptolemaic Egypt: Raphia | 217 BCE | Arienne King, “Ptolemaic Egypt,” World History Encyclopedia, accessed 22 October… (`gr-767`) |
-| Seleucus I Nicator: Babylon retaken | 311 BCE | Jona Lendering, “Seleucus I Nicator,” Livius.org, last modified 2020, (`gr-768`) |
-| Seleucus I Nicator: Royal title | 305 BCE | Donald L. Wasson, “Seleucus I Nicator,” World History Encyclopedia, accessed 22… (`gr-768`) |
-| Seleucus I Nicator: Ipsus | 301 BCE | Jona Lendering, “Seleucus I Nicator,” Livius.org, last modified 2020, (`gr-768`) |
-| Seleucus I Nicator: Murdered | 281 BCE | Jona Lendering, “Seleucus I Nicator,” Livius.org, last modified 2020, (`gr-768`) |
-| Seleucid Empire: Seleucid rule | 312 – 63 BCE | Joshua J. Mark, “Seleucid Empire,” World History Encyclopedia, accessed 22 October… (`gr-769`) |
-| Seleucid Empire: Capitals | c. 300 BCE | Jona Lendering, “Seleucids,” Livius.org, last modified 10 August 2020, (`gr-769`) |
-| Seleucid Empire: Magnesia | 190 BCE | Joshua J. Mark, “Seleucid Empire,” World History Encyclopedia, accessed 22 October… (`gr-769`) |
-| Seleucid Empire: Babylonia lost | 141 BCE | Jona Lendering, “Seleucids,” Livius.org, last modified 10 August 2020, (`gr-769`) |
-| Antigonid dynasty: Diadem taken | 306 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-770`) |
-| Antigonid dynasty: Kings of Macedon | 294 – 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-770`) |
-| Antigonid dynasty: Galatians beaten | 277 BCE | Jona Lendering, “Antigonus II Gonatas,” Livius.org, last modified 8 September 2020, (`gr-770`) |
-| Antigonid dynasty: Pydna | 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-770`) |
-| Lysimachus: Ruled Thrace | 323 – 281 BCE | Jona Lendering, “Lysimachus,” Livius.org, last modified 23 September 2020, (`gr-771`) |
-| Lysimachus: King | 305 – 281 BCE | Jona Lendering, “Lysimachus,” Livius.org, last modified 23 September 2020, (`gr-771`) |
-| Lysimachus: Killed | 281 BCE | Jona Lendering, “Lysimachus,” Livius.org, last modified 23 September 2020, (`gr-771`) |
-| battle of Corupedium | 281 BCE | Jona Lendering, “Corupedium (281 BCE),” Livius.org, last modified 10 August 2020, (`gr-772`) |
-| Arsinoe II: First marriage | 300 – 298 BCE | E. R. Bevan, The House of Ptolemy (London: Methuen, 1927), chap. 2, LacusCurtius, (`gr-776`) |
-| Arsinoe II: Lysimachus dies | 281 BCE | E. R. Bevan, The House of Ptolemy (London: Methuen, 1927), chap. 3, LacusCurtius, (`gr-776`) |
-| Arsinoe II: Death, Mendes | 270 BCE | Adalberto Magnelli and Giulia Senesi, “On a Spring Full Moon, Observations on the… (`gr-776`) |
-| Arsinoe II: Death, Pithom | 268 BCE | Adalberto Magnelli and Giulia Senesi, “On a Spring Full Moon, Observations on the… (`gr-776`) |
-| Berenice II: Lock dedicated | 246 BCE | Jona Lendering, “Berenice II,” Livius.org, last modified 10 August 2020, (`gr-777`) |
-| Berenice II: Nemean victory | 245 BCE | Jona Lendering, “Berenice II,” Livius.org, last modified 10 August 2020, (`gr-777`) |
-| Berenice II: Death ordered | 221 BCE | Jona Lendering, “Berenice II,” Livius.org, last modified 10 August 2020, (`gr-777`) |
-| Antioch: Founded | after 301 BCE | Jona Lendering, “Antioch (Antakya),” Livius.org, last modified 24 September 2020, (`gr-780`) |
-| Antioch: Taken by Egypt | 246 – 241 BCE | Jona Lendering, “Antioch (Antakya),” Livius.org, last modified 24 September 2020, (`gr-780`) |
-| Antioch: Roman rule | from 64 BCE | Jona Lendering, “Antioch (Antakya),” Livius.org, last modified 24 September 2020, (`gr-780`) |
-| Seleucia on the Tigris: Founded | c. 309 – 301 BCE | Jona Lendering, “Seleucia on the Tigris,” Livius.org, last modified 14 August 2020, (`gr-781`) |
-| Seleucia on the Tigris: Parthian rule | from 141 BCE | Neilson C. Debevoise, A Political History of Parthia (Chicago: University of Chicago… (`gr-781`) |
-| Seleucia on the Tigris: Excavated | 1927 – 1937 CE | Kelsey Museum of Archaeology, “Seleucia-on-the-Tigris, Iraq,” University of… (`gr-781`) |
-| Seleucia on the Tigris: Abandoned | from c. 150 CE | Enrico Foietta, “Seleucia on the Tigris and Its Landscape: Seleucid Water Management… (`gr-781`) |
-| Ai-Khanoum: Founded | 281 – 261 BCE | Laurianne Martinez-Sève, “The Spatial Organization of Ai Khanoum, a Greek City in… (`gr-782`) |
-| Ai-Khanoum: Eucratides ruled | c. 170 – 145 BCE | Laurianne Martinez-Sève, “The Spatial Organization of Ai Khanoum, a Greek City in… (`gr-782`) |
-| Ai-Khanoum: Greek city ends | c. 145 BCE | Milinda Hoo, “Western, Eastern, Both, or Neither? Translocalism as Alternative… (`gr-782`) |
-| Greco-Bactrian Kingdom: Independent | c. 250 BCE | George Macdonald, “The Hellenic Kingdoms of Syria, Bactria, and Parthia,” in The… (`gr-783`) |
-| Greco-Bactrian Kingdom: Peace with Syria | c. 206 BCE | W. W. Tarn, The Greeks in Bactria and India (Cambridge: Cambridge University Press,… (`gr-783`) |
-| Greco-Bactrian Kingdom: Lost to nomads | by 135 BCE | George Macdonald, “The Hellenic Kingdoms of Syria, Bactria, and Parthia,” in The… (`gr-783`) |
-| Indo-Greek Kingdom: Founded | c. 190 BCE | Antoine Simonin, “Indo-Greek,” World History Encyclopedia, 28 April 2011, accessed… (`gr-784`) |
-| Indo-Greek Kingdom: Rival houses | from c. 162 BCE | E. J. Rapson, “The Successors of Alexander the Great,” in The Cambridge History of… (`gr-784`) |
-| Indo-Greek Kingdom: Ended | c. 10 BCE | Antoine Simonin, “Indo-Greek,” World History Encyclopedia, 28 April 2011, accessed… (`gr-784`) |
-| Menander I: Reign (ANS) | 155 – 130 BCE | American Numismatic Society, “Menander I 23.1,” in Bactrian and Indo-Greek Coinage… (`gr-785`) |
-| Menander I: Reign (Rhys D.) | c. 140 – 115 BCE | T. W. Rhys Davids, introduction to The Questions of King Milinda, Sacred Books of… (`gr-785`) |
-| Gallic invasion of Greece: Invasion | 280 – 279 BCE | Duncan R. J. Campbell, “The So-Called Galatae, Celts, and Gauls in the Early… (`gr-787`) |
-| Gallic invasion of Greece: Crossed to Asia | 278 BCE | William Woodthorpe Tarn, Antigonos Gonatas (Oxford: Clarendon Press, 1913), chap. 6, (`gr-787`) |
-| Galatians: Crossed to Asia | 278 BCE | The Herodotos Project, “Γαλάται (Galatians),” Ethnohistory of the Ancient World,… (`gr-788`) |
-| Galatians: Beaten by Rome | 189 BCE | Jeffrey King, “Conflict & Celts: The Creation of Ancient Galatia,” World History… (`gr-788`) |
-| Galatians: Roman province | 25 BCE | The Herodotos Project, “Γαλάται (Galatians),” Ethnohistory of the Ancient World,… (`gr-788`) |
-| Attalid dynasty: Founded | 282 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-789`) |
-| Attalid dynasty: Peace of Apamea | 188 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-789`) |
-| Attalid dynasty: Left to Rome | 133 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-789`) |
-| Pergamon Altar: Built | c. 175 – 150 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-790`) |
-| Pergamon Altar: Excavated | 1878 – 1886 | Ursula Kästner, “The German Excavations at Pergamon: A Chronology,” in Pergamon and… (`gr-790`) |
-| Library of Pergamon: Founder reigned | from 197 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-791`) |
-| Library of Pergamon: Athena found | 1880 | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-791`) |
-| Antiochus III: Reigned | 223 – 187 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-792`) |
-| Antiochus III: Eastern march | 212 – 205 BCE | Jona Lendering, “Antiochus III the Great,” Livius.org, last modified 10 August 2020, (`gr-792`) |
-| Antiochus III: Magnesia | 190 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-792`) |
-| Antiochus III: Killed | 187 BCE | Filippo Canali De Rossi, review of Michael J. Taylor, Antiochus the Great, Bryn Mawr… (`gr-792`) |
-| Syrian Wars: Fought | 274 – 168 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
-| Syrian Wars: Fourth | 221 – 217 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
-| Syrian Wars: Fifth | 202 – 198 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
-| Syrian Wars: Sixth | 170 – 168 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
-| battle of Raphia: Fought | 217 BCE | “Raphia Decree” (Cairo CG 31088), trans. E. R. Bevan, Translations of Hellenistic… (`gr-794`) |
-| battle of Raphia: The war | 221 – 217 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-794`) |
-| Aetolian League: Defended Delphi | 279 BCE | Craige Champion, review of Joseph B. Scholten, The Politics of Plunder: Aitolians… (`gr-795`) |
-| Aetolian League: Social War | 220 – 217 BCE | Craige Champion, review of Joseph B. Scholten, The Politics of Plunder: Aitolians… (`gr-795`) |
-| Aetolian League: Peace with Rome | 189 BCE | Denvy A. Bowman, “Aetolian League,” EBSCO Research Starters: History, 2022, (`gr-795`) |
-| Achaean League: Re-formed | c. 281 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-796`) |
-| Achaean League: Sicyon joined | 251 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-796`) |
-| Achaean League: Citadel taken | 243 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-796`) |
-| Achaean League: Corinth sacked | 146 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-796`) |
-| Aratus of Sicyon: Freed Sicyon | 251 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-797`) |
-| Aratus of Sicyon: Citadel taken | 243 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-797`) |
-| Aratus of Sicyon: Generalships | 245 – 213 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-797`) |
-| Cleomenes III: Reigned | 235 – 222 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-798`) |
-| Cleomenes III: War began | 229 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-798`) |
-| Cleomenes III: Coup | 227 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-798`) |
-| Cleomenes III: Sellasia | 222 BCE | Jona Lendering, “Antigonus III Doson,” Livius.org, last modified 8 September 2020, (`gr-798`) |
-| Agis IV: Reigned | 245 – 241 BCE | Benjamin Pedersen, review of Miltiadis Michalopoulos, In the Name of Lykourgos: The… (`gr-799`) |
-| Agis IV: Executed | 241 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-799`) |
+| Diadochi: Wars begin | After Alexander’s death, June 323 BCE | Diodorus Siculus, Library of History 18.1–4, 18.36 and 18.48, trans. Russel M.… (`gr-751`) |
+| Diadochi: Regent murdered | Perdiccas, 321 or 320 BCE | Diodorus Siculus, Library of History 18.1–4, 18.36 and 18.48, trans. Russel M.… (`gr-751`) |
+| Diadochi: First new king | Antigonus, 306 BCE | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-751`) |
+| Diadochi: Last battle | Corupedium, February 281 BCE | Justin, Epitome of the Philippic History of Pompeius Trogus 17.1–2, trans. J. S.… (`gr-751`) |
+| Partition of Babylon: Date | Summer 323 BCE, after Alexander’s death in June | Diodorus Siculus, Library of History 18.2–4 and 18.16, trans. Russel M. Geer,… (`gr-752`) |
+| Perdiccas: Made regent | Summer 323 BCE | Diodorus Siculus, Library of History 17.117, 18.2–4, 18.16 and 18.22–36, trans. C.… (`gr-753`) |
+| Perdiccas: Death | Summer 321 or 320 BCE | Diodorus Siculus, Library of History 17.117, 18.2–4, 18.16 and 18.22–36, trans. C.… (`gr-753`) |
+| Antipater: Birth | Perhaps 399 BCE; not securely known | “Antipater,” Suda On Line, alpha 2703,… (`gr-754`) |
+| Antipater: Put in charge | 334 BCE, of Macedonia and Greece | Arrian, The Anabasis of Alexander 1.11, 7.12 and 7.27, trans. E. J. Chinnock… (`gr-754`) |
+| Antipater: Beat Sparta | 331 or 330 BCE | Arrian, The Anabasis of Alexander 1.11, 7.12 and 7.27, trans. E. J. Chinnock… (`gr-754`) |
+| Antipater: Royal guardian | 321 or 320 BCE | Diodorus Siculus, Library of History 17.62–63, 18.12–18, 18.39 and 18.48, trans. C.… (`gr-754`) |
+| Antipater: Death | 319 BCE, of illness | Diodorus Siculus, Library of History 17.62–63, 18.12–18, 18.39 and 18.48, trans. C.… (`gr-754`) |
+| Lamian War: War begins | 323 BCE, for about 1 year | Diodorus Siculus, Library of History 17.108 and 18.8–18, trans. C. Bradford Welles… (`gr-755`) |
+| Lamian War: Last battle | c. 6 August 322 BCE | Diodorus Siculus, Library of History 17.108 and 18.8–18, trans. C. Bradford Welles… (`gr-755`) |
+| battle of Crannon: Date | c. 6 August 322 BCE, or 7 Metageitnion | Steven Hughes, “After the Democracy: Athens under Phocion (322/1–319/8 B.C.)” (PhD… (`gr-756`) |
+| Calauria: Site in use | c. 750 BCE – 100 CE, mainly as a sanctuary | Petra Pakkanen, “From Polis to Borders: Demarcation of Social and Ritual Space in… (`gr-757`) |
+| Calauria: Demosthenes | Died here in October 322 BCE, by poison | Plutarch, Life of Demosthenes 29, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-757`) |
+| Eumenes of Cardia: Birth | c. 361 BCE, by Nepos’ count of his age | Cornelius Nepos, Lives of Eminent Commanders 18.1–13, trans. John Selby Watson… (`gr-758`) |
+| Eumenes of Cardia: Satrapy | 323 BCE, Cappadocia and Paphlagonia | Plutarch, Life of Eumenes 1–3, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-758`) |
+| Eumenes of Cardia: Death | Early 316 BCE, or early 315 BCE | Diodorus Siculus, Library of History 18.29–62 and 19.12–44, trans. Russel M. Geer,… (`gr-758`) |
+| Triparadisus: Date | 321 or 320 BCE, by rival chronologies | Edward M. Anson, “The Dating of Perdiccas’ Death and the Assembly at… (`gr-759`) |
+| Cassander: Won Macedonia | c. 316 BCE, after starving out Olympias | Diodorus Siculus, Library of History 18.48–19.105 and 20.53–112, trans. Russel M.… (`gr-760`) |
+| Cassander: Killed Roxana | c. 311 – 309 BCE, disputed; with Alexander IV | Diodorus Siculus, Library of History 18.48–19.105 and 20.53–112, trans. Russel M.… (`gr-760`) |
+| Cassander: Became king | c. 305 BCE, after Antigonus did in 306 BCE | Ben Raynor, “Kassandros and Epeiros,” Karanos Supplement 1 (2024): 43–57,… (`gr-760`) |
+| Cassander: Death | May 297 BCE, or 298 BCE by some | Pausanias, Description of Greece 9.7, trans. W. H. S. Jones and H. A. Ormerod, Loeb… (`gr-760`) |
+| Antigonus Monophthalmus: Birth | c. 382 BCE, reckoned from his age at death | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-761`) |
+| Antigonus Monophthalmus: Satrap | Phrygia, from 333 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-761`) |
+| Antigonus Monophthalmus: Asia command | 321 or 320 BCE, by rival chronologies | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-761`) |
+| Antigonus Monophthalmus: King | 306 BCE, with his son Demetrius | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-761`) |
+| Antigonus Monophthalmus: Death | 301 BCE (age about 80) | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-761`) |
+| Demetrius Poliorcetes: Birth | 337 or 336 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-762`) |
+| Demetrius Poliorcetes: Freed Athens | June 307 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-762`) |
+| Demetrius Poliorcetes: Royal title | 306 BCE, with his father Antigonus | Diodorus Siculus, Library of History 20.45–53 and 20.91–99, trans. Russel M. Geer,… (`gr-762`) |
+| Demetrius Poliorcetes: King of Macedon | Autumn 294 – 288 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-762`) |
+| Demetrius Poliorcetes: Death | 283 or 282 BCE, a captive in Syria | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-762`) |
+| siege of Rhodes: Date | Summer 305 – summer 304 BCE | Pat Wheatley and Charlotte Dunn, “The Great Siege of Rhodes,” in Demetrius the… (`gr-763`) |
+| Colossus of Rhodes: Built | c. 292 – 280 BCE | Pliny the Elder, Natural History 34.18, trans. John Bostock and H. T. Riley… (`gr-764`) |
+| Colossus of Rhodes: Fell | About 227 or 226 BCE, in an earthquake | Nathan Badoud, “The Kolossós of Rhodes,” in The Colossus of Rhodes: Archaeology of… (`gr-764`) |
+| battle of Ipsus: Date | 301 BCE, probably in late summer | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-765`) |
+| Ptolemy I Soter: Birth | c. 367 BCE | Stefano G. Caneva, “Ptolemy I: Politics, Religion and the Transition to Hellenistic… (`gr-766`) |
+| Ptolemy I Soter: Took Egypt | 323 BCE, as satrap after Alexander’s death | Stefano G. Caneva, “Ptolemy I: Politics, Religion and the Transition to Hellenistic… (`gr-766`) |
+| Ptolemy I Soter: King | 305 or 304 BCE; 306 BCE in Greek writers | Diodorus Siculus, Library of History 18.14, 18.28, 18.33–36 and 20.53, trans.… (`gr-766`) |
+| Ptolemy I Soter: Death | 283 or 282 BCE | Brian Muhs, “The Ptolemaic Period (332–30 BCE),” in The Ancient Egyptian Economy:… (`gr-766`) |
+| Ptolemaic Egypt: Ptolemaic rule | 323 – 30 BCE | Brian Muhs, “The Ptolemaic Period (332–30 BCE),” in The Ancient Egyptian Economy:… (`gr-767`) |
+| Ptolemaic Egypt: Raphia | 217 BCE, won with 20,000 Egyptian troops | Polybius, The Histories 5.34, 5.65, 5.107 and 29.27, trans. Evelyn S. Shuckburgh… (`gr-767`) |
+| Ptolemaic Egypt: Last ruler | Cleopatra VII, died 30 BCE | Brian Muhs, “The Ptolemaic Period (332–30 BCE),” in The Ancient Egyptian Economy:… (`gr-767`) |
+| Seleucus I Nicator: Birth | c. 358 – 354 BCE | Appian, The Syrian Wars 53–64, in The Foreign Wars, trans. Horace White (New York:… (`gr-768`) |
+| Seleucus I Nicator: Retook Babylon | 312 or spring 311 BCE; in control by May 311 | Boris Chrubasik and Kathryn Stevens, “The Seleucid Era and Early Hellenistic… (`gr-768`) |
+| Seleucus I Nicator: King | c. 305 BCE | Boris Chrubasik and Kathryn Stevens, “The Seleucid Era and Early Hellenistic… (`gr-768`) |
+| Seleucus I Nicator: Ipsus | 301 BCE, won northern Syria | Bram Fauconnier, “Ex Occidente Imperium: Alexander the Great and the Rise of the… (`gr-768`) |
+| Seleucus I Nicator: Death | c. September 281 BCE | Appian, The Syrian Wars 53–64, in The Foreign Wars, trans. Horace White (New York:… (`gr-768`) |
+| Seleucid Empire: Founded | 312 or 311 BCE, by its own calendar | Boris Chrubasik and Kathryn Stevens, “The Seleucid Era and Early Hellenistic… (`gr-769`) |
+| Seleucid Empire: Chief cities | Seleucia, and Antioch from about 300 BCE | Rolf Strootman, “Seleucid Empire,” Encyclopaedia Iranica, published 16 April 2015,… (`gr-769`) |
+| Seleucid Empire: Great losses | Asia Minor after 190, Babylonia in 141 BCE | Rolf Strootman, “Seleucid Empire,” Encyclopaedia Iranica, published 16 April 2015,… (`gr-769`) |
+| Seleucid Empire: End | 64 or 63 BCE, by Pompey of Rome | Appian, The Syrian Wars 48–70, in The Foreign Wars, trans. Horace White (New York:… (`gr-769`) |
+| Antigonid dynasty: Royal title | 306 BCE, for Antigonus and Demetrius | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-770`) |
+| Antigonid dynasty: Won Macedonia | 294 BCE, lost in 288 BCE | Benjamin Raynor, “King, Cities, and Elites in Macedonia c. 360–168 BC” (DPhil… (`gr-770`) |
+| Antigonid dynasty: Long rule | From 277 or 276 BCE, under Gonatas | D. Graham J. Shipley, “Warfare and Control (II),” in The Early Hellenistic… (`gr-770`) |
+| Antigonid dynasty: End | 168 BCE, defeat of Perseus at Pydna | Plutarch, Life of Aemilius Paulus 8, trans. Bernadotte Perrin, Loeb Classical… (`gr-770`) |
+| Lysimachus: Birth | c. 361 – 351 BCE, year disputed | Helen S. Lund, “Bridging the Hellespont: The Successor Lysimachus – a Study in… (`gr-771`) |
+| Lysimachus: Thrace | 323 BCE, as governor | Branko F. van Oppen de Ruiter, “The Agathocles Affair or, The Fall of the House of… (`gr-771`) |
+| Lysimachus: King | c. 305 BCE | Branko F. van Oppen de Ruiter, “The Agathocles Affair or, The Fall of the House of… (`gr-771`) |
+| Lysimachus: Macedonia | shared 288 or 287 BCE; all in 285 BCE | Branko F. van Oppen de Ruiter, “The Agathocles Affair or, The Fall of the House of… (`gr-771`) |
+| Lysimachus: Death | February 281 BCE (age 74 by Justin) | Justin, Epitome of the Philippic History of Pompeius Trogus 17.1–2, trans. J. S.… (`gr-771`) |
+| battle of Corupedium: Date | February 281 BCE, probably | Nemanja Vujčić, “The Army of Lysimachus after Corupedium,” Živa Antika 69 (2019):… (`gr-772`) |
+| Hellenistic kingship: Began | 306 BCE | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-773`) |
+| Hellenistic kingship: Ended | 30 BCE | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-773`) |
+| ruler cult: Forerunner | 404 BCE | Stefano G. Caneva, “Ptolemy I: Politics, Religion and the Transition to Hellenistic… (`gr-774`) |
+| ruler cult: At Athens | 307/306 BCE | Franca Landucci, “The Antigonids and the Ruler Cult: Global and Local… (`gr-774`) |
+| ruler cult: In Egypt | 272/271 BCE | Stefano G. Caneva, “Ptolemy I: Politics, Religion and the Transition to Hellenistic… (`gr-774`) |
+| basilissa: First known | c. 306 BCE | Branko F. van Oppen de Ruiter, “Amastris: The First Hellenistic Queen,” Historia… (`gr-775`) |
+| basilissa: First coins | c. 295 – 285 BCE | Branko F. van Oppen de Ruiter, “Amastris: The First Hellenistic Queen,” Historia… (`gr-775`) |
+| Arsinoe II: Birth | c. 316 BCE, a modern estimate | Jens Bartels, review of Arsinoë of Egypt and Macedon: A Royal Life, by Elizabeth… (`gr-776`) |
+| Arsinoe II: First marriage | c. 300/299 BCE, to Lysimachus of Thrace | Branko F. van Oppen de Ruiter, “The Agathocles Affair, or The Fall of the House of… (`gr-776`) |
+| Arsinoe II: Second marriage | c. 281/280 BCE, to Ptolemy Ceraunus | Branko F. van Oppen de Ruiter, “The Agathocles Affair, or The Fall of the House of… (`gr-776`) |
+| Arsinoe II: Third marriage | by about 275 BCE, to her brother Ptolemy II | Branko F. van Oppen de Ruiter, “The Agathocles Affair, or The Fall of the House of… (`gr-776`) |
+| Arsinoe II: Death | July 270 BCE or 268 BCE, disputed | Adalberto Magnelli and Giulia Senesi, “On a Spring Full Moon, Observations on the… (`gr-776`) |
+| Berenice II: Birth | c. 267/266 BCE, daughter of Magas of Cyrene | Iiro Laukola, “Macedonian Kings, Egyptian Pharaohs: The Ptolemaic Family in the… (`gr-777`) |
+| Berenice II: Became queen | 246 BCE, as the wife of Ptolemy III of Egypt | Iiro Laukola, “Macedonian Kings, Egyptian Pharaohs: The Ptolemaic Family in the… (`gr-777`) |
+| Berenice II: Lock of hair | offered probably in autumn 245 BCE | Iiro Laukola, “Macedonian Kings, Egyptian Pharaohs: The Ptolemaic Family in the… (`gr-777`) |
+| Berenice II: Death | 221 BCE, murdered in the reign of her son | Polybius, Histories 15.25, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-777`) |
+| dioiketes: Best known | Apollonius, in office c. 261 – 246 BCE | Christelle Fischer-Bovet, “Ptolemaic Imperialism in Southern Anatolia: Caria,… (`gr-778`) |
+| Seleucid colonisation: Great wave | after his victory at Ipsus in 301 BCE | Rolf Strootman, “Seleucid Empire,” Encyclopaedia Iranica, published 16 April 2015,… (`gr-779`) |
+| Antioch: Founding | 300 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-780`) |
+| Antioch: Capital | of the Seleucid empire by c. 150 BCE | Boris Chrubasik, “Power, Agents and Traders in the Late Seleucid Empire (ca. 125–64… (`gr-780`) |
+| Antioch: Roman rule | from 64 BCE, as capital of Syria | Marie Louise Chaumont, “Antioch (1),” Encyclopaedia Iranica 2, no. 2 (1986):… (`gr-780`) |
+| Seleucia on the Tigris: Founding | c. 311 – 300 BCE, exact year unknown | Raphaël Weyland, “La cité de Séleucie-sur-le-Tigre aux époques séleucide et… (`gr-781`) |
+| Seleucia on the Tigris: Parthian rule | from summer 141 BCE | Jennifer Rose Hicks, “Hollow Archives: Bullae as a Source for Understanding… (`gr-781`) |
+| Seleucia on the Tigris: Roman sack | 165 CE, by troops of Avidius Cassius | Raphaël Weyland, “La cité de Séleucie-sur-le-Tigre aux époques séleucide et… (`gr-781`) |
+| Ai Khanoum: Founding | 281 – 261 BCE, probably, under Antiochus I | Laurianne Martinez-Sève, “Ai Khanoum and Greek Domination in Central Asia,”… (`gr-782`) |
+| Ai Khanoum: Rebuilt | c. 170 – 145 BCE, under Eucratides | Laurianne Martinez-Sève, “Ai Khanoum and Greek Domination in Central Asia,”… (`gr-782`) |
+| Ai Khanoum: Greek rule ends | c. 145 BCE, after an attack | Laurianne Martinez-Sève, “Ai Khanoum and Greek Domination in Central Asia,”… (`gr-782`) |
+| Greco-Bactrian Kingdom: Broke away | c. 250 – 235 BCE, the exact year is disputed | Laurianne Martinez-Sève, “Ai Khanoum and Greek Domination in Central Asia,”… (`gr-783`) |
+| Greco-Bactrian Kingdom: Siege of Bactra | c. 208 – 206 BCE, ended by a treaty | Polybius, Histories 11.34, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-783`) |
+| Greco-Bactrian Kingdom: Fell to nomads | c. 145 – 130 BCE | Strabo, Geography 11.8.2, trans. H. C. Hamilton and W. Falconer (London: George… (`gr-783`) |
+| Indo-Greek Kingdom: First conquests | c. 190 – 180 BCE, under Demetrius I | Laurianne Martinez-Sève, “Ai Khanoum and Greek Domination in Central Asia,”… (`gr-784`) |
+| Indo-Greek Kingdom: Greatest king | Menander, c. 165 – 130 BCE | Osmund Bopearachchi, “Indo-Greek Dynasty,” Encyclopaedia Iranica, vol. 13, fasc. 1… (`gr-784`) |
+| Indo-Greek Kingdom: Last Greek king | until c. 10 CE, on one reckoning | Osmund Bopearachchi, “Indo-Greek Dynasty,” Encyclopaedia Iranica, vol. 13, fasc. 1… (`gr-784`) |
+| Menander I: Reign | 165 – 130 BCE, or 140 – 115 BCE | Osmund Bopearachchi, “Indo-Greek Dynasty,” Encyclopaedia Iranica, vol. 13, fasc. 1… (`gr-785`) |
+| Menander I: Regained lands | after c. 145 BCE, when Eucratides died | Omar Coloru et al., “The Indo-Greek Fortified City of Barikot (Swat): The Beginning… (`gr-785`) |
+| Menander I: Death | c. 130 BCE by the usual dating, in camp | Osmund Bopearachchi, “Indo-Greek Dynasty,” Encyclopaedia Iranica, vol. 13, fasc. 1… (`gr-785`) |
+| Milindapanha: Oldest part | c. 100 BCE – 200 CE, by one estimate | T. W. Rhys Davids, trans., The Questions of King Milinda, Part I, Sacred Books of… (`gr-786`) |
+| Milindapanha: In Chinese | 317 – 420 CE, or perhaps earlier | Bryan De Notariis, “The Buddhist Text Known in Pāli as Milindapañha and in Chinese… (`gr-786`) |
+| Milindapanha: Quoted | c. 430 CE, by the scholar Buddhaghosa | T. W. Rhys Davids, trans., The Questions of King Milinda, Part I, Sacred Books of… (`gr-786`) |
+| Gallic invasion of Greece: Invasion | 280 – 279 BCE | Rolf Strootman, “Kings against Celts: Deliverance from Barbarians as a Theme in… (`gr-787`) |
+| Gallic invasion of Greece: First victim | King Ptolemy Ceraunus, probably early 279 BCE | Rolf Strootman, “Kings against Celts: Deliverance from Barbarians as a Theme in… (`gr-787`) |
+| Gallic invasion of Greece: Turning point | Delphi, winter 279/278 BCE; Brennus beaten | Rolf Strootman, “Kings against Celts: Deliverance from Barbarians as a Theme in… (`gr-787`) |
+| Gallic invasion of Greece: Aftermath | other bands crossed to Asia, 278 BCE | Pausanias, Description of Greece 10.19–23, trans. W. H. S. Jones and H. A. Ormerod,… (`gr-787`) |
+| Galatians: Crossed to Asia | 278 BCE, with help from Nicomedes of Bithynia | Livy, History of Rome 38.16 and 38.27, trans. Evan T. Sage, Loeb Classical Library… (`gr-788`) |
+| Galatians: Beaten by Rome | autumn 189 BCE, by Manlius Vulso | Livy, History of Rome 38.16 and 38.27, trans. Evan T. Sage, Loeb Classical Library… (`gr-788`) |
+| Galatians: Roman province | 25 BCE, after King Amyntas died | Strabo, Geography 12.5.1, trans. H. C. Hamilton and W. Falconer (London: George… (`gr-788`) |
+| Attalid dynasty: Founded | 282 BCE, by Philetaerus at Pergamon | Strabo, Geography 13.4.1–2, trans. H. C. Hamilton and W. Falconer (London: George… (`gr-789`) |
+| Attalid dynasty: First king | Attalus I, who ruled 241 – 197 BCE | Strabo, Geography 13.4.1–2, trans. H. C. Hamilton and W. Falconer (London: George… (`gr-789`) |
+| Attalid dynasty: Peace of Apamea | 188 BCE, Rome enlarges the kingdom | Livy, History of Rome 38.16 and 38.39, trans. Evan T. Sage, Loeb Classical Library… (`gr-789`) |
+| Attalid dynasty: Left to Rome | 133 BCE, by the will of Attalus III | Strabo, Geography 13.4.1–2, trans. H. C. Hamilton and W. Falconer (London: George… (`gr-789`) |
+| Pergamon Altar: Built | c. 175 – 150 BCE, exact years disputed | Andreas Scholl, “The Pergamon Altar: Architecture, Sculpture, and Meaning,” in… (`gr-790`) |
+| Pergamon Altar: Excavated | 1878 – 1886, led on site by Carl Humann | Andreas Scholl, “The Pergamon Altar: Architecture, Sculpture, and Meaning,” in… (`gr-790`) |
+| Library of Pergamon: Founder | Eumenes II, by Strabo; king from 197 BCE | Strabo, Geography 13.1.54 and 13.4.2, trans. H. C. Hamilton and W. Falconer… (`gr-791`) |
+| Antiochus III: Birth | c. 242 BCE, by the age Polybius gives him | Polybius, The Histories 5.40–54, 5.79–87, 11.34, 20.8 and 21.17, trans. Evelyn S.… (`gr-792`) |
+| Antiochus III: Accession | 223 or 222 BCE, after his brother’s murder | Polybius, The Histories 5.40–54, 5.79–87, 11.34, 20.8 and 21.17, trans. Evelyn S.… (`gr-792`) |
+| Antiochus III: Lost at Raphia | 217 BCE, to Ptolemy IV of Egypt | Polybius, The Histories 5.40–54, 5.79–87, 11.34, 20.8 and 21.17, trans. Evelyn S.… (`gr-792`) |
+| Antiochus III: Eastern march | 212 – 205 BCE, to Bactria and India | André Heller, “„Es war ein König Antiochos der Große“ – Überlegungen zur Korrektur… (`gr-792`) |
+| Antiochus III: Beaten by Rome | 190 or 189 BCE | André Heller, “„Es war ein König Antiochos der Große“ – Überlegungen zur Korrektur… (`gr-792`) |
+| Antiochus III: Death | 3 July 187 BCE | André Heller, “„Es war ein König Antiochos der Große“ – Überlegungen zur Korrektur… (`gr-792`) |
+| Syrian Wars: Fought | 274 – 168 BCE, six wars by the usual count | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
+| Syrian Wars: Fifth War | 202 – 198 BCE, Egypt lost Coele-Syria | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
+| Syrian Wars: Sixth War | 170 – 168 BCE, ended by order of Rome | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
+| battle of Raphia: Date | 22 June 217 BCE | Polybius, The Histories 5.65, 5.79–87 and 5.107, trans. Evelyn S. Shuckburgh… (`gr-794`) |
+| Aetolian League: Saved Delphi | winter 279/278 BCE, against the Gauls | Craige Champion, review of The Politics of Plunder: Aitolians and Their Koinon in… (`gr-795`) |
+| Aetolian League: Social War | 220 – 217 BCE, against Philip V | Craige Champion, review of The Politics of Plunder: Aitolians and Their Koinon in… (`gr-795`) |
+| Aetolian League: Allied to Rome | 212/211 BCE, against Philip V | Álvaro M. Moreno Leoni, “The Failure of the Aetolian Deditio as a Didactic Cultural… (`gr-795`) |
+| Aetolian League: Peace with Rome | 189 BCE, end of a free foreign policy | Álvaro M. Moreno Leoni, “The Failure of the Aetolian Deditio as a Didactic Cultural… (`gr-795`) |
+| Achaean League: Re-formed | 281/280 BCE, by a few small towns | Polybius, Histories 2.41–43, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-796`) |
+| Achaean League: Sicyon joined | 251 BCE, first member not from Achaea | Elke Close, “Megalopolis and the Achaian Koinon: Local Identity and the Federal… (`gr-796`) |
+| Achaean League: Corinth freed | 243 BCE, a Macedonian garrison expelled | Tomasz Grabowski, “The Ptolemies versus the Achaean and Aetolian Leagues in the… (`gr-796`) |
+| Achaean League: Defeat | 146 BCE, by Rome | Elke Close, “Megalopolis and the Achaian Koinon: Local Identity and the Federal… (`gr-796`) |
+| Aratus of Sicyon: Birth | c. 271 BCE | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-797`) |
+| Aratus of Sicyon: Freed Sicyon | 251 BCE, from the tyrant Nicocles | Plutarch, Life of Aratus 2–14, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-797`) |
+| Aratus of Sicyon: General | from 245 BCE, every second year, 17 times | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-797`) |
+| Aratus of Sicyon: Corinth taken | 243 BCE, by a night attack | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-797`) |
+| Aratus of Sicyon: Death | 213 BCE (age c. 58) | Polybius, Histories 8.14, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-797`) |
+| Cleomenes III: Reigned | 235 – 222 BCE | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-798`) |
+| Cleomenes III: Seized power | 227 BCE, four of five ephors killed | Plutarch, Life of Cleomenes 1–23, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-798`) |
+| Cleomenes III: Sellasia | summer 222 BCE, lost to Macedon | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-798`) |
+| Cleomenes III: Death | 219 BCE, by his own hand | Plutarch, Life of Cleomenes 28–38, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-798`) |
+| Agis IV: Reigned | c. 244 – 241 BCE | Plutarch, Life of Agis 3–15, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-799`) |
+| Agis IV: First bill | 243/242 BCE, rejected by the council | Plutarch, Life of Agis 3–15, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-799`) |
+| Agis IV: Death | 241 BCE, executed by the ephors | Plutarch, Life of Agis 16–21, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-799`) |
+| torsion catapult: Invented | c. 350 BCE, by whom is unknown | Thierry Lucas, “Early Greek Catapults and ‘First-Generation Artillery Towers’,”… (`gr-800`) |
+| torsion catapult: First record | 330/329 BCE, in a list of naval stores | Thierry Lucas, “Early Greek Catapults and ‘First-Generation Artillery Towers’,”… (`gr-800`) |
 
 ## Alexandria and Hellenistic science (confirmed by B84 – B88, `gr-801` – `gr-845`)
 
@@ -1417,11 +1493,11 @@ sources when its batch comes round, and a disputed one given as a range.
 | Alexander III | born 356 BCE; reigned 336 – 323 BCE (confirmed by B74 – B76, `gr-701`, `gr-704`, `gr-706`) |
 | Granicus, Issus, Gaugamela | 334, 333 and 1 October 331 BCE (confirmed by B75, `gr-711`, `gr-715`, `gr-722`) |
 | Tyre and Gaza | 332 BCE (confirmed by B75, `gr-717`, `gr-718`) |
-| Death of Alexander | June 323 BCE (10 or 11 June by the sources; the cards print no day; confirmed by B78, `gr-747`) |
+| Death of Alexander | June 323 BCE (10 or 11 June: the cards print both days as disputed, Dec 2026; `gr-701`, `gr-747`) |
 | Lamian War and Crannon | 323 – 322 BCE; Crannon 322 BCE (confirmed by B79, `gr-755`, `gr-756`) |
-| Perdiccas killed, Triparadisus | 320 BCE by the low chronology, 321 BCE by the high one (the cards print both on `gr-759` and 320 elsewhere; confirmed by B79, `gr-751`, `gr-753`, `gr-759`) |
-| Raphia | 217 BCE (confirmed by B83, `gr-794`, `gr-767`) |
-| Sellasia | 222 BCE (Plutarch's Loeb note has June 221; confirmed by B83, `gr-798`) |
+| Perdiccas killed, Triparadisus | 320 BCE by the low chronology, 321 BCE by the high one (disputed; since Dec 2026 every card prints both, `gr-751`, `gr-753`, `gr-754`, `gr-759`, and `eg-565`) |
+| Raphia | 22 June 217 BCE, from 10 Pachon of year 5 in the priests’ decree (`gr-794`); the year on `gr-767` and `gr-792` |
+| Sellasia | summer 222 BCE (June or July; Plutarch's Loeb note has June 221; `gr-798`) |
 | Ipsus | 301 BCE (confirmed by B80, `gr-761`, `gr-762`, `gr-765`, `gr-768`) |
 | Sack of Corinth | 146 BCE (confirmed by B90, `gr-864`; `gr-859`, `gr-863`, `gr-865`, `gr-877` agree) |
 | Actium | 31 BCE (confirmed by B91, `gr-874`; `gr-875`, `gr-876`) |
@@ -2104,94 +2180,106 @@ gr-697: 359
 gr-698: 356; 352; 346
 gr-699: 338
 gr-700: 337; 336; 323
-gr-701: 356; 336; 323; 331
-gr-702: 357; 316
+gr-701: 356; 336; 331; 323
+gr-702: 357; 317; 316; 315
 gr-703: 336
 gr-704: 336
-gr-705: 335
+gr-705: 335; 315
 gr-706: 334; 323
 gr-707: 334; 331; 330
-gr-708: 334
-gr-709: 336; 330
+gr-708: 334; 331
+gr-709: 400; 336; 333; 330
 gr-710: 334
 gr-711: 334
-gr-712: 334
+gr-712: 334; 332
 gr-713: 334
 gr-714: 333
 gr-715: 333
-gr-716: 336; 330; 333; 331
+gr-716: 380; 336; 333; 331; 330
 gr-717: 332
 gr-718: 332
-gr-720: 331
-gr-721: 331
+gr-719: 3100; 526; 525; 404; 343; 332; 331
+gr-720: 332; 331
+gr-721: 570; 526; 331
 gr-722: 331
 gr-723: 331
-gr-724: 5000
-gr-725: 515
+gr-724: 4700; 4350; 646; 331
+gr-725: 520; 515; 330
 gr-726: 330
 gr-727: 330
-gr-728: 330; 329
+gr-728: 330; 329; 328
 gr-729: 330
+gr-730: 327
 gr-731: 330
-gr-732: 330
-gr-733: 328
+gr-732: 330; 325
+gr-733: 330; 328
 gr-734: 327
-gr-735: 334; 327
+gr-735: 370; 334; 327
 gr-736: 329; 327
-gr-737: 327; 323; 311; 310
-gr-738: 327; 325
+gr-737: 327; 323; 316; 311; 309; 310
+gr-738: 327; 326; 325
 gr-739: 326
-gr-740: 326; 317
+gr-740: 326; 318; 317
 gr-741: 326
 gr-742: 325
 gr-743: 325; 324
 gr-744: 324
 gr-745: 324
-gr-746: 324
+gr-746: 330; 324
 gr-747: 323
 gr-748: 329
-gr-751: 323; 281
+gr-749: 329; 300
+gr-750: 1833
+gr-751: 323; 321; 320; 306; 281
 gr-752: 323
-gr-753: 323; 320
-gr-754: 334; 330; 319
-gr-755: 323; 322; 1
+gr-753: 323; 321; 320
+gr-754: 399; 334; 331; 330; 321; 320; 319
+gr-755: 323; 322
 gr-756: 322
 gr-757: 750; 100; 322
-gr-758: 323; 316; 315
+gr-758: 361; 323; 316; 315
 gr-759: 321; 320
-gr-760: 311; 309; 306; 298; 297
-gr-761: 382; 320; 306; 301
-gr-762: 337; 307; 294; 288; 283
+gr-760: 316; 311; 309; 305; 306; 297; 298
+gr-761: 382; 333; 321; 320; 306; 301
+gr-762: 337; 336; 307; 306; 294; 288; 283; 282
 gr-763: 305; 304
-gr-764: 292; 280; 226
+gr-764: 292; 280; 227; 226
 gr-765: 301
-gr-766: 323; 305; 306; 283; 282
-gr-767: 323; 30; 306; 217
-gr-768: 311; 305; 281; 301
-gr-769: 312; 63; 300; 190; 141
-gr-770: 306; 294; 168; 277
-gr-771: 323; 305; 281; 288
+gr-766: 367; 323; 305; 304; 306; 283; 282
+gr-767: 323; 30; 217
+gr-768: 358; 354; 312; 311; 305; 301; 281
+gr-769: 312; 311; 300; 190; 141; 64; 63
+gr-770: 306; 294; 288; 277; 276; 168
+gr-771: 361; 351; 323; 305; 288; 287; 285; 281
 gr-772: 281
-gr-776: 300; 298; 279; 274; 270; 268
-gr-777: 246; 245; 221
-gr-781: 309; 301
+gr-773: 306; 30
+gr-774: 404; 307; 306; 272; 271
+gr-775: 306; 295; 285
+gr-776: 316; 300; 299; 281; 280; 275; 270; 268
+gr-777: 267; 266; 246; 245; 221
+gr-778: 261; 246
+gr-779: 301
+gr-780: 300; 150; 64
+gr-781: 311; 300; 141; 165
 gr-782: 281; 261; 170; 145
-gr-783: 250; 206; 135
-gr-784: 190; 162; 10
-gr-785: 155; 130; 140; 115
+gr-783: 250; 235; 208; 206; 145; 130
+gr-784: 190; 180; 165; 130; 10
+gr-785: 165; 130; 140; 115; 145
+gr-786: 100; 200; 317; 420; 430
 gr-787: 280; 279; 278
 gr-788: 278; 189; 25
-gr-789: 282; 188; 133
+gr-789: 282; 241; 197; 188; 133
 gr-790: 175; 150; 1878; 1886
-gr-791: 197; 1880
-gr-792: 223; 187; 217; 212; 205; 190
+gr-791: 197
+gr-792: 242; 223; 222; 217; 212; 205; 190; 189; 187
 gr-793: 274; 168; 202; 198; 170
 gr-794: 217
-gr-795: 279; 220; 217; 189
-gr-796: 281; 251; 243; 146
-gr-797: 251; 245; 213; 243
-gr-798: 235; 222; 227
-gr-799: 245; 241
+gr-795: 279; 278; 220; 217; 212; 211; 189
+gr-796: 281; 280; 251; 243; 146
+gr-797: 271; 251; 245; 243; 213
+gr-798: 235; 222; 227; 219
+gr-799: 244; 241; 243; 242
+gr-800: 350; 330; 329
 gr-801: 331; 323; 30
 gr-802: 304; 282; 48; 273; 391
 gr-804: 300; 280; 1420; 1994
