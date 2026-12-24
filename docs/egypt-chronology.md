@@ -339,6 +339,40 @@ Egypt went on dating by him to 305. (4) Whether the accession of Ptolemy IV is p
 the reckoning; the house keeps 221 and 205. (5) Khabash, a rebel king of the 330s, and Horwennefer and Ankhwennefer, 205 – 186, stand in no king list.
 (6) The kings of Kush after the 25th Dynasty (`eg-503`–`eg-505`) have estimated dates only: always `c.`, and said to be estimates.
 
+## The last Ptolemies, Roman and Christian Egypt, and the Arab conquest
+
+Added in Dec 2026 for `eg-601`–`eg-700`, before any card was written. The kings and emperors are those of the second list above (its
+Roman section runs from 30 BCE to 395 CE); the joint rules are from Livius's pages on Ptolemy XI, XII and XIV; the conquest from A. J. Butler,
+*The Arab Conquest of Egypt* (1902), whose chronological table was read (https://archive.org/details/arabconquestofeg00butl). A row marked
+*card* rests on the sources of the card named.
+
+| subject | date | note |
+|---|---|---|
+| Ptolemy XI Alexander II | 80 BCE | king for 18 or 19 days beside Berenice III; killed by the Alexandrians |
+| Ptolemy XII Auletes | 80 – 58 and 55 – 51 BCE | in exile while his daughter Berenice IV ruled, 58 – 55; restored by Gabinius |
+| Cleopatra VII | 51 – 30 BCE | with Ptolemy XIII (51 – 47, drowned January 47), Ptolemy XIV (47 – 44) and Caesarion (44 – 30) |
+| Arsinoe IV | rival queen, 48 – 47 BCE | |
+| fall of Alexandria | 1 August 30 BCE | Cleopatra died some days later, 10 or 12 August; Roman rule from 30 BCE |
+| first prefects | Cornelius Gallus from 30 BCE; Aelius Gallus and Petronius in the 20s | the order and years of Aelius Gallus and Petronius are disputed: give a range (*card* `eg-609`) |
+| riots at Alexandria | 38 CE; Claudius's letter 41 CE | |
+| Tiberius Julius Alexander | swore the legions to Vespasian 1 July 69 CE | prefect from 66 |
+| Diaspora Revolt | 115 – 117 CE | the ‘Kitos War’ proper is the fighting in Judaea under Lusius Quietus |
+| Antonine Plague | from c. 165 CE | in Egypt the papyri show its marks from the later 160s; how many died is disputed |
+| Palmyrene rule in Egypt | c. 270 – 272 CE | |
+| Domitius Domitianus | 297 – 298 CE | Diocletian took Alexandria after a siege in 298; he was in Egypt again in 302 |
+| persecutions | Decius 249 – 251; Valerian 257 – 260; Great Persecution 303 – 313 CE | |
+| bishops of Alexandria | Demetrius 189 – c. 231; Dionysius c. 247 – 264; Peter I 300 – 311; Alexander 313 – 328; Athanasius 328 – 373; Theophilus 385 – 412; Cyril 412 – 444; Dioscorus 444 – 451 | years before Demetrius are Eusebius's scheme, not record |
+| monks | Antony c. 251 – 356; Pachomius c. 292 – 346; Shenoute d. c. 465 CE | the Lives are partisan; the first community at Tabennisi c. 320 – 325 |
+| Serapeum of Alexandria | worship ended 391 – 392 CE | as `eg-570` |
+| last dated hieroglyphs | 24 August 394 CE | as `eg-595` |
+| Philae closed | 535 – 537 CE | probably a symbolic closing, as `eg-595` |
+| Roman Egypt | 30 BCE – 395 CE | Byzantine Egypt follows, to the Arab conquest; some scholars begin it with Diocletian in 284 |
+| Arab conquest | 639 – 642 CE | Amr at el-Arish 12 December 639; Babylon surrendered 9 April 641; **Alexandria surrendered by treaty 8 November 641**; the **last Roman troops left 17 September 642** (Butler's dates; other studies differ by weeks) |
+
+**Settled: 641 and 642 are both right, for different events.** Alexandria capitulated by the treaty of November 641 (`eg-571`, `rm-765`, `rm-766`);
+the Roman army left, and the Arabs took possession, in September 642 (`gr-802`, `wh-335`, `wh-463`). A card says which it means. The burning of the
+Library by the Arabs is a tale of the 13th century, not believed today.
+
 ## Chronology pins
 
 The figures each refined card's date line must carry. One line per card, `eg-NNN: figure; figure`. Only a
