@@ -18497,7 +18497,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Neville_Chamberlain": "1869–1940",
 "Pact_of_Steel": "1939",
 "Protectorate_of_Bohemia_and_Moravia": "1939–1945",
-"Neutrality_Acts_of_the_1930s": "1935 – 1939",
+"Neutrality_Acts_of_the_1930s": "1935 – 1941",
 "Quarantine_Speech": "5 October 1937",
 "Maginot_Line": "from 1930",
 "British_rearmament": "1935 – 1939",
@@ -19335,7 +19335,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Operation_Barbarossa": "1941",
 "Siege_of_Leningrad": "1941–1944",
 "Battle_of_Stalingrad": "1942–1943",
-"Attack_on_Pearl_Harbor": "1941",
+"Attack_on_Pearl_Harbor": "7 December 1941",
 "Pacific_War": "1941–1945",
 "Battle_of_Midway": "1942",
 "North_African_campaign": "1940–1943",
@@ -20319,7 +20319,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Their_finest_hour": "18 June 1940",
 "1940_British_war_cabinet_crisis": "26–28 May 1940",
 "Destroyers-for-bases_deal": "2 September 1940",
-"Lend-Lease": "1941–1945",
+"Lend-Lease": "1941 – 1945",
 "Atlantic_Charter": "14 August 1941",
 "America_First_Committee": "1940–1941",
 "Directive_No._16": "16 July 1940",
@@ -22452,7 +22452,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Perire": "c. 1208 BCE",
 "Harem_conspiracy": "c. 1153 BCE",
 "Tammany_Hall": "1789–1967",
-"New_Deal_coalition": "founded 1932",
+"New_Deal_coalition": "1930s–1960s",
 "Fair_Labor_Standards_Act_of_1938": "1938",
 "United_States_Army_Air_Forces": "1941–1947",
 "NAACP": "founded 1909",
@@ -24753,7 +24753,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Achaean_League": "281/280 – 146 BCE",
 "Hall_of_Supreme_Harmony": "1420",
 "Altan_Khan": "1507 or 1508 – 1582",
-"New_Deal": "1933–1938"
+"New_Deal": "1933–1938",
+"Mexican_Repatriation": "1929–1940",
+"Recession_of_1937–1938": "1937–1938",
+"Black_Cabinet": "from 1936",
+"United_States_declaration_of_war_on_Japan": "8 December 1941",
+"Manhattan_Project": "1942–1947"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36237,7 +36242,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Murder_of_Parmenion": ["murder of Parmenion","killing of Parmenion","assassination of Parmenion","death of Parmenion"],
 "Philotas": ["Philotas son of Parmenion"],
 "1932_United_States_presidential_election": ["Election of 1932","1932 election"],
-"Franklin_D._Roosevelt": ["FDR","Franklin Delano Roosevelt","Franklin Roosevelt"]
+"Franklin_D._Roosevelt": ["FDR","Franklin Delano Roosevelt","Franklin Roosevelt"],
+"Selective_Training_and_Service_Act_of_1940": ["Selective Service Act of 1940","Burke–Wadsworth Act"],
+"Manhattan_Project": ["Manhattan Engineer District"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
