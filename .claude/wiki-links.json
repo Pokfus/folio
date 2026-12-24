@@ -85857,67 +85857,44 @@
    "manual": true
   },
   "eg-831": {
-   "answer": "Adoption Papyrus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Rylands Library Papyrus P52",
-    "Ancient Egyptian literature",
-    "Thebes, Egypt",
-    "Textbook of Aramaic Documents from Ancient Egypt",
-    "Ancient Egypt"
-   ]
+   "answer": "slavery",
+   "title": "Slavery in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-832": {
-   "answer": "nebet per",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Gynaecopolis",
-    "Women in Egypt",
-    "Index of ancient Egypt–related articles",
-    "Feminism in Egypt",
-    "Atfih"
-   ]
+   "answer": "women in ancient Egypt",
+   "title": "Women in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Women_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-833": {
-   "answer": "brother–sister marriage",
+   "answer": "ancient Egyptian marriage",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Incest in ancient Egypt",
-    "Fawzia of Egypt",
-    "Brothers of Jesus",
-    "Cousin marriage in the Middle East",
-    "Marriage of convenience"
-   ]
+   "manual": true
   },
   "eg-834": {
-   "answer": "Papyrus Turin 2021",
+   "answer": "divorce",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Museo Egizio",
-    "List of Egyptian inventions and discoveries",
-    "List of pharaohs",
-    "List of papyri from ancient Egypt",
-    "Elephantine papyri and ostraca"
-   ]
+   "manual": true
   },
   "eg-835": {
    "answer": "sidelock of youth",
    "title": "Sidelock of youth",
    "url": "https://en.wikipedia.org/wiki/Sidelock_of_youth",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-836": {
    "answer": "Kemit",
@@ -85983,45 +85960,44 @@
    "from": "Headrest"
   },
   "eg-841": {
-   "answer": "onion",
-   "title": "Onion",
-   "url": "https://en.wikipedia.org/wiki/Onion",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian cuisine",
+   "title": "Ancient Egyptian cuisine",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_cuisine",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-842": {
-   "answer": "pefsu",
+   "answer": "ancient Egyptian bread",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egyptian algebra",
-    "Moscow Mathematical Papyrus",
-    "List of Egyptian inventions and discoveries",
-    "Rhind Mathematical Papyrus"
-   ]
+   "manual": true
   },
   "eg-843": {
-   "answer": "zythos",
-   "title": "Zythos",
-   "url": "https://en.wikipedia.org/wiki/Zythos",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian beer",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-844": {
-   "answer": "shendyt",
-   "title": "Shendyt",
-   "url": "https://en.wikipedia.org/wiki/Shendyt",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian clothing",
+   "title": "Clothing in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-845": {
    "answer": "wig",
    "title": "Wig",
    "url": "https://en.wikipedia.org/wiki/Wig",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-846": {
    "answer": "kohl",

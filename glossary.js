@@ -16659,7 +16659,14 @@ window.GLOSSARY = {
 "Ancient_Egyptian_peasant": "",
 "Ancient_Egyptian_craftsman": "",
 "Diplomacy": "",
-"Tribute": ""
+"Tribute": "",
+"Ancient_Egyptian_cuisine": "",
+"Ancient_Egyptian_bread": "",
+"Ancient_Egyptian_beer": "",
+"Ancient_Egyptian_clothing": "",
+"Women_in_ancient_Egypt": "",
+"Ancient_Egyptian_marriage": "",
+"Divorce": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36299,7 +36306,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_society": ["Egyptian society","society of ancient Egypt","ancient Egyptian social classes"],
 "Ancient_Egyptian_peasant": ["Egyptian peasant","Egyptian peasants","Egyptian peasantry","ancient Egyptian farmer"],
 "Ancient_Egyptian_craftsman": ["Egyptian craftsman","Egyptian craftsmen","ancient Egyptian artisan","Egyptian artisans"],
-"Tribute": ["tributes"]
+"Tribute": ["tributes"],
+"Ancient_Egyptian_cuisine": ["Egyptian cuisine in antiquity","food in ancient Egypt","ancient Egyptian food"],
+"Ancient_Egyptian_bread": ["Egyptian bread in antiquity","bread in ancient Egypt","ancient Egyptian loaves"],
+"Ancient_Egyptian_beer": ["Egyptian beer in antiquity","beer in ancient Egypt","ancient Egyptian brewing"],
+"Ancient_Egyptian_clothing": ["Egyptian clothing in antiquity","clothing in ancient Egypt","ancient Egyptian dress","ancient Egyptian costume"],
+"Women_in_ancient_Egypt": ["ancient Egyptian women","ancient Egyptian woman"],
+"Ancient_Egyptian_marriage": ["marriage in ancient Egypt","ancient Egyptian marriages","Egyptian marriage"],
+"Divorce": ["divorces","divorced"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53320,7 +53334,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_peasant": ["people","agriculture","society","history","egypt"],
 "Ancient_Egyptian_craftsman": ["people","art","society","history","egypt"],
 "Diplomacy": ["concept","politics","history","foreign relations"],
-"Tribute": ["concept","economy","politics","history"]
+"Tribute": ["concept","economy","politics","history"],
+"Ancient_Egyptian_cuisine": ["concept","food","society","egypt","history"],
+"Ancient_Egyptian_bread": ["object","food","technology","egypt","history"],
+"Ancient_Egyptian_beer": ["object","food","technology","egypt","history"],
+"Ancient_Egyptian_clothing": ["object","clothing","society","egypt","history"],
+"Women_in_ancient_Egypt": ["people","society","history","egypt","women"],
+"Ancient_Egyptian_marriage": ["practice","society","history","egypt","marriage"],
+"Divorce": ["practice","law","history","society","marriage"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

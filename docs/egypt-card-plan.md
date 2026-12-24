@@ -1595,20 +1595,20 @@ safe.
     eg-828  Ancient Egyptian peasant
     eg-829  Ancient Egyptian craftsman
     eg-830  Meret
-    eg-831  Adoption Papyrus
-    eg-832  Nebet per
-    eg-833  Brother–sister marriage
-    eg-834  Papyrus Turin 2021
+    eg-831  Slavery
+    eg-832  Women in ancient Egypt
+    eg-833  Ancient Egyptian marriage
+    eg-834  Divorce
     eg-835  Sidelock of youth
     eg-836  Kemit
     eg-837  Beautiful name
     eg-838  Lit clos
     eg-839  Niwt
     eg-840  Headrest
-    eg-841  Onion
-    eg-842  Pefsu
-    eg-843  Zythos
-    eg-844  Shendyt
+    eg-841  Ancient Egyptian cuisine
+    eg-842  Ancient Egyptian bread
+    eg-843  Ancient Egyptian beer
+    eg-844  Ancient Egyptian clothing
     eg-845  Wig
     eg-846  Kohl
     eg-847  Broad collar
