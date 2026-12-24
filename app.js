@@ -837,6 +837,10 @@
     "gr-607": ["Acharnae"],
     "gr-608": ["Pheidippides"],
     "gr-610": ["Frog", "Phrynichus_(tragic_poet)", "Plato"],
+    "gr-621": ["Cyrus_the_Great"],
+    "gr-637": ["Compass"],
+    "gr-638": ["Thucydides", "Battle_of_Aegospotami"],
+    "gr-622": ["Hippias_(tyrant)"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

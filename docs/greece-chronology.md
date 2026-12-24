@@ -777,15 +777,15 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Xenophon: died | c. 355 BCE or later, year unknown; Diogenes Laertius 2.56 implies 360/359 BCE, too early for his work on revenues | Lee 2005; Flower 2017 (`gr-619`) |
 | Hellenica: covers | 411 – 362 BCE | Xenophon, Hellenica 1.1.1, 7.5.27; Diodorus 13.42, 15.89 (`gr-620`) |
 | Hellenica: 6.4.37 written | after 358 BCE (Tisiphonus ruling at Pherae) | Xenophon, Hellenica 6.4.37 with Brownson’s note (`gr-620`) |
-| Anabasis: Marched | 401 – 399 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-621`) |
-| Anabasis: Cunaxa | 401 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-621`) |
-| Anabasis: Reached the sea | 400 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-621`) |
-| Protagoras | Lived c. 490 – 420 BCE (SEP, Bonazzi; IEP, Poster) (prose only) | Mauro Bonazzi, “Protagoras,” Stanford Encyclopedia of Philosophy, rev. 10 September 2024 (`gr-623`) |
-| Protagoras: Thurii laws | 444/3 BCE | C. C. W. Taylor and Mi-Kyoung Lee, “The Sophists,” Stanford Encyclopedia of Philosophy,… (`gr-623`) |
-| Gorgias | Lived c. 485 – 380 BCE (SEP, Taylor and Lee) (prose only) | C. C. W. Taylor and Mi-Kyoung Lee, “The Sophists,” Stanford Encyclopedia of Philosophy,… (`gr-624`) |
-| Gorgias | Lived 483 – 375 BCE (IEP, Higgins) (prose only) | C. Francis Higgins, “Gorgias,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-624`) |
-| Gorgias: Embassy to Athens | 427 BCE | Diodorus Siculus, Library of History 12.53, trans. C. H. Oldfather, Perseus Digital… (`gr-624`) |
-| Prodicus: Socrates executed | 399 BCE (Prodicus still living, per Smith) | William Smith, ed., “Prodicus,” in A Dictionary of Greek and Roman Biography and… (`gr-625`) |
+| Anabasis (the march) | 401 – 399 BCE; Cunaxa autumn 401 (September in Lee, 19 November in Paradeisopoulos); Trapezus 400 BCE (February in Lee, 25 May in Paradeisopoulos): no month given flatly | Lee 2005; Paradeisopoulos 2014 (`gr-621`) |
+| Anabasis (the book) | perhaps early 360s BCE, disputed | Lee 2005, 44–45 (`gr-621`) |
+| Ten Thousand, numbers | 11,000 hoplites and about 2,000 peltasts at the first review; 8,600 at Cerasus | Xenophon, Anabasis 1.2.9, 5.3.3 (`gr-621`) |
+| Sophists | active in Athens from about 450 BCE into the 4th century BCE | Notomi 2022; Taylor and Lee 2025 (`gr-622`) |
+| Protagoras | c. 490 BCE – c. 420 BCE, estimates from Plato, Meno 91e and Protagoras 317c; no age given beyond Plato’s “about 70” | Bonazzi 2024 (`gr-623`) |
+| Thurii, its laws | colony 444/443 BCE; Protagoras as lawgiver only in Heraclides (Diogenes Laertius 9.50), Charondas in Diodorus 12.11 | Taylor and Lee 2025; Stadter 1991 (`gr-623`) |
+| Gorgias | born c. 485 – 483 BCE, died c. 380 – 375 BCE (estimates; 485–380 in Taylor and Lee, 483–375 in Higgins); 105 years in Pausanias 6.17.9, 108 and 109 in later writers | as named (`gr-624`) |
+| Embassy of Leontini | 427 BCE | Diodorus 12.53; Bonazzi 2023 (`gr-624`) |
+| Prodicus | born and died unknown; near contemporary of Socrates; named as teaching in Plato’s Apology, set in 399 BCE | Taylor and Lee 2025 (`gr-625`) |
 | Antiphon: Four Hundred | 411 BCE | Michael Gagarin, review of Gerard J. Pendrick, ed., Antiphon the Sophist: The Fragments… (`gr-626`) |
 | Socrates | born 469 BCE; Potidaea 432 BCE; Delium 424 BCE; Amphipolis 422 BCE; married Xanthippe about 416 BCE; the Arginusae trial 406 BCE; Leon of Salamis 404 BCE; executed 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-627`) |
 | Socrates executed | 399 BCE | James M. Ambury, “Socrates,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-627`) |
@@ -801,8 +801,16 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Memorabilia written | after 399 BCE (Socrates already dead; composed by the exiled Xenophon) | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap.… (`gr-631`) |
 | Hippocrates born | 460 BCE (Soranus, via Adams’ Preliminary Discourse; Aulus Gellius says older than Socrates) | Francis Adams, “Preliminary Discourse,” in The Genuine Works of Hippocrates (New York:… (`gr-632`) |
 | Hippocratic Oath: first quoted; oldest copy | 40s CE (Scribonius Largus reads its ban on abortives); P.Oxy 2547, late 3rd or early 4th century CE (about 300 CE) | Cristian Tolsa, “On the Origins of the Hippocratic Oath,” Greek, Roman, and Byzantine Studies 59 (2019) (`gr-634`) |
-| Democritus: Born | 460 – 457 BCE | Thomas Heath, A History of Greek Mathematics, vol. 1, From Thales to Euclid (Oxford:… (`gr-639`) |
-| Democritus: Born | 470/469 BCE | Thomas Heath, A History of Greek Mathematics, vol. 1, From Thales to Euclid (Oxford:… (`gr-639`) |
+| Incommensurability: discovered | date disputed, estimates c. 500 to c. 410 BCE | Panchenko 2017, 213 (`gr-636`) |
+| Alleged foundations crisis | c. 450 to 350 BCE, a modern idea | Knorr 2001, 127 (`gr-636`) |
+| Hippocrates of Chios: active | c. 450 – 400 BCE (second half of the 5th century) | Bulmer-Thomas, DSB; Høyrup 2020, 158 (`gr-637`) |
+| Anaxagoras: Born | c. 500 BCE (Apollodorus: 70th Olympiad) | Diogenes Laertius 2.7 (`gr-638`) |
+| Anaxagoras: Died | c. 428 BCE (Apollodorus: 88.1), Lampsacus | Diogenes Laertius 2.7 (`gr-638`) |
+| Stone at Aegospotami | 460s BCE (466 in Sisko and Curd) | SEP, “Anaxagoras” (`gr-638`) |
+| Trial of Anaxagoras | date disputed, c. 450 to 430 BCE; historicity doubted | SEP; Filonik 2013 (`gr-638`) |
+| Democritus: Born | 460 – 457 BCE (Apollodorus) or 470/469 BCE (Thrasyllus) | Heath 1921, 176 (`gr-639`) |
+| Democritus: Died | unknown; ancient ages of 90 to 109 years | Heath 1921, 176 (`gr-639`) |
+| Leucippus: active | 5th century BCE, exact dates unknown | SEP, “Leucippus” (`gr-640`) |
 | Classical period | Period 480 – 323 BCE; Early Classical 480 – 450 BCE; later phase 450 – 323 BCE | Fiona Greenland, review of Ancient Greece: Art, Architecture, and History, by Marina… (`gr-642`) |
 | Severe style: Early Classical in art history | Period 480 – 450 BCE | Fiona Greenland, review of Ancient Greece: Art, Architecture, and History, by Marina… (`gr-643`) |
 | Kritios Boy | Made after 480 BCE (the Acropolis Museum) | Acropolis Museum, “Youth statue. The ‘Kritios Boy’,” Explore Collections, accessed 15… (`gr-644`) |
@@ -2016,9 +2024,10 @@ gr-614: 458; 350
 gr-616: 508; 411; 316; 307
 gr-619: 430; 401; 355
 gr-620: 411; 358
-gr-621: 401; 399; 400
+gr-621: 401; 400; 360
+gr-622: 450
 gr-623: 490; 444; 420
-gr-624: 483; 427; 375
+gr-624: 485; 427; 380
 gr-625: 399
 gr-626: 480; 411
 gr-627: 469; 432; 424; 399
@@ -2027,7 +2036,8 @@ gr-630: 399
 gr-631: 399
 gr-632: 460
 gr-634: 300
-gr-637: 5; 427
+gr-636: 500
+gr-637: 450
 gr-638: 500; 428
 gr-639: 460
 gr-642: 480; 323; 450
