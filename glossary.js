@@ -24778,7 +24778,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hu_Feng": "1902–1985",
 "Six_principles_of_Chinese_painting": "c. 490–519 CE",
 "Blue_and_white_pottery": "14th century – present",
-"Yuanye": "written 1631, printed 1634"
+"Yuanye": "written 1631, printed 1634",
+"Wu_Liang_Shrine": "c. 150 CE",
+"Bianzhong": "c. 1046 BCE – present"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
