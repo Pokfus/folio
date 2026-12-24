@@ -824,11 +824,11 @@ Filled batch by batch, from the source each row names.
 | Battle of Adwa: treaty of Wuchale / battle / peace | 2 May 1889 / 1 March 1896 / 26 October 1896 CE | Hertslet; Davis (`wh-833`) |
 | Herero and Nama genocide: years / rising / Waterberg / order / Nama rise / order withdrawn / war declared over / German statement | 1904–1908 / 12 January 1904 / 11 August 1904 / 2 October 1904 / 3 October 1904 / 9 December 1904 / 31 March 1907 / 28 May 2021 CE | Gewald; Graf; Bundestag WD; South African History Online (`wh-834`) |
 | Maji Maji Rebellion: outbreak / Kinjikitile hanged / Mahenge / end | late July 1905 / 4 August 1905 / 30 August 1905 / August 1907 CE | Wright; Götzen (`wh-835`) |
-| Battle of Plassey: fought | 23 June 1757 CE | National Army Museum (`wh-836`) |
-| British Raj: proclamation / Empress of India / dominions | 1 November 1858 / 1 January 1877 / 15 August 1947 CE | Keith; Library of Congress (`wh-837`) |
-| Indian Rebellion of 1857: began / Delhi retaken / Gwalior retaken | 10 May 1857 / 14 – 21 September 1857 / 19 June 1858 CE | National Army Museum (`wh-838`) |
-| Indian National Congress: founded / Surat split / Lucknow scheme | 28 December 1885 / 27 December 1907 / 29 December 1916 CE | Besant; Nevinson; the scheme's title (`wh-839`) |
-| Opium Wars: first / second / Nanjing treaty | 1839 – 1842 / 1856 – 1860 / 29 August 1842 CE | Perdue; Perdue and Sebring (`wh-840`) |
+| Battle of Plassey: fought / Siraj ud-Daulah killed | 23 June 1757 / 2 July 1757 CE | National Army Museum; Clive’s letter of 26 July 1757 (`wh-836`) |
+| British Raj: proclamation / Empress of India / dominions | 1 November 1858 / 1 January 1877 / 15 August 1947 CE | Keith; Library of Congress; Indian Independence Act 1947 (`wh-837`) |
+| Indian Rebellion of 1857: began / Delhi stormed / Gwalior retaken / peace proclaimed | 10 May 1857 / 14 September 1857 / 19 June 1858 (fort 20 June) / 8 July 1859 CE | National Army Museum; Holmes; Imperial Gazetteer (`wh-838`) |
+| Indian National Congress: founded / swaraj asked for / Surat split | 28 December 1885 / December 1906 / 27 December 1907 CE | Besant; Ranjan; Nevinson (`wh-839`) |
+| Opium Wars: first / Nanjing treaty / second / Summer Palace burned / Convention of Peking | 3 November 1839 – 29 August 1842 / 29 August 1842 / 8 October 1856 – 24 October 1860 / 18 October 1860 / 24 October 1860 CE | Morse; Perdue; Perdue and Sebring; Mayers (`wh-840`) |
 | Taiping Rebellion: fought / Nanjing taken / Nanjing retaken | 1851 – 1864 / 19 March 1853 / 19 July 1864 CE | Morse; Orlandi (`wh-842`; `wh-841` is `undatable`) |
 | Boxer Rebellion: rising (Klein) / legations siege / Protocol signed | 1899 – 1901 (1898 in other sources) / 20 June – 14 August 1900 / 7 September 1901 CE | Klein; Perdue and Sebring; the Protocol (`wh-843`) |
 | Meiji Restoration: restoration / Boshin War / Charter Oath / domains ended | 3 January 1868 / 1868 – June 1869 / April 1868 (6 or 7 April by source) / 29 August 1871 CE | Wachutka; Nippon.com; Walker (`wh-844`; `wh-845` is `undatable`) |
@@ -1789,11 +1789,11 @@ wh-832: 11; 1899; 31; 1902; 22,000; 28,000; 20,000
 wh-833: 2; 1889; 1; 1896; 26; 4,000 – 6,000; 5,600
 wh-834: 1904; 1908; 2; 28; 2021; 80; 50
 wh-835: 1905; 1907; 75,000; 300,000
-wh-836: 23; 1757; 3,000; 50,000
-wh-837: 1; 1858; 1877; 15; 1947; 700
-wh-838: 10; 1857; 19; 1858
-wh-839: 28; 1885; 1906; 1907
-wh-840: 1839; 1842; 29; 1856; 1860
+wh-836: 23 June 1757; 2 July 1757; 3,000; 50,000
+wh-837: 1 November 1858; 1 January 1877; 15 August 1947; 700
+wh-838: 10 May 1857; 14 September 1857; 19 June 1858; 8 July 1859
+wh-839: 28 December 1885; 1906; 27 December 1907
+wh-840: 3 November 1839; 29 August 1842; 1856; 24 October 1860
 wh-841: 1842; 1899; 11; 1943
 wh-842: 1851; 19; 1853; 1864; 20
 wh-843: 1898; 1899; 20; 14; 1900; 7; 1901; 450
