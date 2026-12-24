@@ -13221,7 +13221,7 @@
    "target": "Glossary of ancient Roman religion#evocatio"
   },
   "rm-178": {
-   "answer": "Romanisation",
+   "answer": "Romanisation of Italy",
    "title": "Romanization",
    "url": "https://en.wikipedia.org/wiki/Romanization",
    "via": "glossary",
@@ -40589,19 +40589,11 @@
   },
   "rm-787": {
    "answer": "familia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Familia",
-   "suggestions": [
-    "Familia (ancient Rome)",
-    "Familia (Six Feet Under)",
-    "Família",
-    "Pater familias",
-    "Jeurys Familia",
-    "Mazda Familia"
-   ]
+   "title": "Family in ancient Rome",
+   "url": "https://en.wikipedia.org/wiki/Family_in_ancient_Rome",
+   "via": "hand",
+   "status": "ok",
+   "manual": true
   },
   "rm-788": {
    "answer": "pater familias",
@@ -40627,14 +40619,11 @@
   },
   "rm-791": {
    "answer": "conventio in manum",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Marriage",
-    "History of marriage"
-   ]
+   "title": "Manus marriage",
+   "url": "https://en.wikipedia.org/wiki/Manus_marriage",
+   "via": "hand",
+   "status": "ok",
+   "manual": true
   },
   "rm-792": {
    "answer": "res uxoria",
@@ -40701,14 +40690,11 @@
   },
   "rm-798": {
    "answer": "adrogatio",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Adoption in ancient Rome",
-    "Curiate assembly"
-   ]
+   "title": "Adoption in ancient Rome",
+   "url": "https://en.wikipedia.org/wiki/Adoption_in_ancient_Rome",
+   "via": "hand",
+   "status": "ok",
+   "manual": true
   },
   "rm-799": {
    "answer": "ludi magister",
