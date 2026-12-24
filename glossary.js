@@ -21697,7 +21697,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "United_States_Sanitary_Commission": "1861–1865",
 "Medicine_in_the_American_Civil_War": "1861–1865",
 "Andersonville_Prison": "1864–1865",
-"Barbed_wire": "1874",
+"Barbed_wire": "1867 onwards",
 "Women's_suffrage_in_Wyoming": "1869–1890",
 "Exodusters": "1879–1881",
 "Buffalo_Soldier": "1866–1951",
@@ -24708,7 +24708,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Destruction_of_the_bison": "1871 – 1883",
 "Cattle_kingdom": "c. 1866 – 1887",
 "Cattle_drives_in_the_United_States": "1866 – 1885",
-"Frontier_Thesis": "12 July 1893"
+"Frontier_Thesis": "12 July 1893",
+"Comstock_Lode": "1859"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47141,7 +47142,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Cattle_drives_in_the_United_States": ["practice","history","economics","great plains","ranching","united states"],
 "Cowboy": ["people","history","ranching","west","united states"],
 "Frontier_Thesis": ["theory","history","historiography","west","united states"],
-"Frederick_Jackson_Turner": ["person","history","historiography","united states"],
+"Frederick_Jackson_Turner": ["person","history","historiography","wisconsin","united states"],
 "Comstock_Lode": ["place","history","mining","nevada","united states"],
 "Frontier_myth": ["concept","history","culture","united states"],
 "Rain_follows_the_plow": ["theory","history","environment","great plains","united states"],
@@ -47155,11 +47156,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "United_States_Sanitary_Commission": ["american civil war","medicine","women’s history","charity"],
 "Medicine_in_the_American_Civil_War": ["american civil war","medicine","surgery","public health"],
 "Andersonville_Prison": ["american civil war","prisoner of war","georgia","confederacy"],
-"Barbed_wire": ["technology","agriculture","history"],
+"Barbed_wire": ["technology","agriculture","history","great plains"],
 "Women's_suffrage_in_Wyoming": ["event","politics","women","wyoming","united states"],
 "Exodusters": ["event","migration","african american history","kansas","united states"],
 "Buffalo_Soldier": ["institution","warfare","african american history","united states"],
-"Newlands_Reclamation_Act": ["text","law","agriculture","water","united states"],
+"Newlands_Reclamation_Act": ["text","law","agriculture","united states"],
 "Overthrow_of_the_Hawaiian_Kingdom": ["event","politics","hawaii","imperialism","united states"],
 "Land_Rush_of_1889": ["event","settlement","oklahoma","united states"],
 "Yellowstone_National_Park": ["place","conservation","national parks","wyoming","united states"],
@@ -47174,7 +47175,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "National_Child_Labor_Committee": ["institution","history","politics","reform","united states"],
 "Triangle_Shirtwaist_Factory_fire": ["event","history","labour","disaster","united states","new york"],
 "Knights_of_Labor": ["institution","history","politics","labour","united states"],
-"Black_Hills_Gold_Rush": ["event","history","mining","united states"],
+"Black_Hills_Gold_Rush": ["event","history","mining","native american","south dakota","united states"],
 "Speech_perception": ["concept","psychology","hearing","perception","language"],
 "McGurk_effect": ["concept","psychology","hearing","perception","language"],
 "Sense_of_smell": ["concept","psychology","smell","perception","neuroscience"],
