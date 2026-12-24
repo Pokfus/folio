@@ -782,9 +782,11 @@ Filled batch by batch, from the source each row names.
 | Karl Marx: born / <i>Manifesto</i> / <i>Capital</i> vol. 1 / died | 5 May 1818 / February 1848 / September 1867 / 14 March 1883 CE | Encyclopedia.com; English Heritage; Engels (`wh-793`) |
 | The Communist Manifesto: congress / published / in English | 29 November – 8 December 1847 / late February 1848 / 1850 CE | <i>St. James Encyclopedia</i>; Hobsbawm; Flett (`wh-794`) |
 | Socialism: ‘socialist’ first known in English (an unrelated Italian use in 1803) | 1827 CE | Hodgson; <i>New Dictionary of the History of Ideas</i> (`wh-795`) |
-| Second Industrial Revolution: Mokyr / Homburg / phrase printed | 1870 – 1914 / c. 1870 – 1900 / 1915 CE | Mokyr; Homburg; Geddes (`wh-796`; `wh-797` is `undatable`) |
-| Electrical telegraph: Shilling's demonstration / Gauss and Weber / joint patent / Morse's line | 1832 / May 1833 / June 1837 / 24 May 1844 CE | IEEE; Göttingen University; Distant Writing; US Senate (`wh-798`; `wh-799` is `undatable`) |
-| Suez Canal: conceded / company formed / works began / opened | 30 November 1854 / 15 December 1858 / 25 April 1859 / 17 November 1869 CE (shares sold 25 November 1875) | Prat dit Hauret; Hefler (`wh-800`) |
+| Second Industrial Revolution: Mokyr’s usual span / phrase in Geddes’s book | 1870 – 1914 (his later account 1865 – 1914; some inventions 1850s) / 1915 CE | Mokyr; Hull; Geddes (`wh-796`) |
+| Electrification: Godalming supply / Holborn Viaduct / Pearl Street began service | 1881 / 12 January 1882 / 4 September 1882 CE (customers charged only from early 1883; the card is `undatable`) | IET; Edison Papers (`wh-797`) |
+| Electrical telegraph: Gauss and Weber / Cooke and Wheatstone’s patent / Morse’s line / lasting Atlantic cable | May 1833 / 12 June 1837 / 24 May 1844 / 27 July 1866 CE (Schilling: a model by 1830, the date 1832 is doubtful) | Göttingen University; Fahie; US Senate; Fessenden (`wh-798`) |
+| Steamship: Charlotte Dundas / Fulton’s voyage / Sirius and Great Western at New York / Great Britain launched | 1802 / 17 August 1807 / 22 and 23 April 1838 / 1843 CE (the card is `undatable`) | RMG; Wiggins; Smil; Hatton (`wh-799`) |
+| Suez Canal: digging began / opened / Egypt’s shares sold to Britain / company nationalised | 25 April 1859 / 17 November 1869 / 25 November 1875 / 26 July 1956 CE | Piquet, BnF; Hefler; Foreign Office Historians (`wh-800`, `wh-977`) |
 | Unification of Italy: war began / proclaimed / Venetia ceded / Rome taken | 26 April 1859 / 17 March 1861 / 3 October 1866 / 20 September 1870 CE | King; Hertslet; the Camera dei deputati (`wh-802`; `wh-801` is `undatable`) |
 | Giuseppe Garibaldi: born / Marsala landing / died | 4 July 1807 / 11 May 1860 / 2 June 1882 CE | Monsagrati (Treccani) (`wh-803`) |
 | Unification of Germany: span / proclaimed | 1866 – 1871 / 18 January 1871 CE | German History in Documents and Images; Versailles (`wh-804`) |
@@ -1742,10 +1744,10 @@ wh-793: 1818; 1848; 1867; 1883
 wh-794: 29; 8; 1847; 1848; 1850; 23
 wh-795: 1827
 wh-796: 1870; 1914; 1915
-wh-797: 26; 1881; 4; 1882; 5,221; 1912
-wh-798: 1832; 1833; 1837; 24; 1844
-wh-799: 1802; 17; 1807; 1838; 19; 1843
-wh-800: 25; 1859; 17; 1869; 1875; 164
+wh-797: 1881; 4; 1882; 1910; 1930
+wh-798: 1833; 12; 1837; 24; 1844; 27; 1866
+wh-799: 17; 1807; 1838; 1843
+wh-800: 25; 1859; 17; 1869; 1875; 26; 1956
 wh-801: 1648; 1861; 1871
 wh-802: 26; 1859; 17; 1861; 20; 1870
 wh-803: 4; 1807; 11; 1860; 26; 2; 1882
