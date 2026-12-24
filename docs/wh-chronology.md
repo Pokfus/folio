@@ -732,10 +732,11 @@ Filled batch by batch, from the source each row names.
 | Slave Trade Act 1807: Commons vote / royal assent / in force / last lawful landing / felony | 23 February 1807 / 25 March 1807 / 1 May 1807 / 1 March 1808 / 14 May 1811 CE | the Act; Hansard; pdavis.nl (`wh-743`) |
 | Creolisation: the word creole / the term itself | in use by the late 1500s / by 1850 CE | Kabir 2023; Mufwene 2002 (`wh-744`) |
 | African diaspora: the phrase / African-born people outside Africa / Atlantic captives embarked / landed | in wide use from the 1950s and 1960s / about 21 million in 2024 / about 12.5 million, 1501–1866 / about 10.7 million | New Dictionary of the History of Ideas; Muenz and Yaryyeva 2025; SlaveVoyages; Eltis 2007 (`wh-745`) |
-| John Locke: lived / *Two Treatises* / *Essay* | 1632 – 1704 / 1689 (title page 1690) / 1689 CE | Uzgalis and Tuckness (SEP); Laslett (`wh-747`) |
-| Montesquieu: lived / *Persian Letters* / *Spirit of Laws* | 1689 – 1755 / 1721 / 1748 CE | SEP; Stewart (`wh-748`) |
-| Voltaire: lived / *English Letters* / Calas executed (museum; 9 March in his treatise) / Calas cleared | 21 November 1694 – 30 May 1778 / 1733 / 10 March 1762 / 1765 CE | Tallentyre; Musée protestant (`wh-749`) |
-| Jean-Jacques Rousseau: lived / Discourse on Inequality / *Social Contract* | 28 June 1712 – 2 July 1778 / 1755 / 1762 CE | Cole; SEP (`wh-750`) |
+| Enlightenment (convention): usual start / *Encyclopédie* / Kant’s essay / usual end | 1715 / 1751 – 1772 / 1784 / 1789 CE (others 1685 – 1815) | Boqueho and Larané; Bristow; HISTORY.com (`wh-746`) |
+| John Locke: born / exile / *Essay* and *Two Treatises* / died | 29 August 1632 / 1683 – 1689 / 1689 (title pages 1690) / 28 October 1704 CE (Old Style) | Uzgalis (SEP); Laslett; Biography.com (`wh-747`) |
+| Montesquieu: born / *Persian Letters* / *Spirit of the Laws* / died | 18 January 1689 / 1721 / 1748 / 10 February 1755 CE | Cadilhon; Bok (`wh-748`) |
+| Voltaire: born / *Candide* / *Treatise on Toleration* / died | 21 November 1694 / 1759 / 1763 / 30 May 1778 CE | Shank; Cronk; Tallentyre (`wh-749`) |
+| Jean-Jacques Rousseau: born / Dijon prize / *Discourse on Inequality* / *Social Contract* / died | 28 June 1712 / 1750 / 1755 / 1762 / 2 July 1778 CE | Delaney; Bertram; Morley (`wh-750`) |
 | Encyclopédie: prospectus / text volumes / plates | November 1750 / 1751 – 1765 / completed 1772 CE | Chartier; ARTFL; Brandeis (`wh-751`; `wh-752` is `undatable`) |
 | American Revolution: Stamp Act passed / Tea Party / Declaration / Treaty of Paris | 22 March 1765 / 16 December 1773 / 4 July 1776 / 3 September 1783 CE | National Archives; Library of Congress (`wh-753`) |
 | Declaration of Independence: adopted / Lee motion / vote carried / mostly signed | 4 July / 7 June / 2 July / 2 August 1776 CE | National Archives; National Park Service (`wh-754`) |
@@ -1678,11 +1679,11 @@ wh-742: 1745; 1766; 1789; 1797
 wh-743: 1807; 100; 283
 wh-744: 1500; 1850
 wh-745: 12.5; 1950; 1960; 21; 2024
-wh-746: 1690; 1748; 1784; 1790
+wh-746: 1715; 1751; 1772; 1784; 1789
 wh-747: 1632; 1683; 1689; 1690; 1704
-wh-748: 1689; 1721; 1748; 1751; 1755
-wh-749: 1694; 1726; 1729; 1759; 1763; 1778
-wh-750: 1712; 1749; 1762; 1778
+wh-748: 1689; 1721; 1748; 1755
+wh-749: 1694; 1759; 1763; 1778
+wh-750: 1712; 1750; 1762; 1778
 wh-751: 1751; 1772; 17; 11; 74,000
 wh-752: 1760; 1847
 wh-753: 22; 1765; 4; 1776; 3; 1783; 13
