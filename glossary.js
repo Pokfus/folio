@@ -24741,7 +24741,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Carnegie_Steel_Company": "1892–1901",
 "Eight-hour_day_movement": "from the 1860s",
 "Nanjing_Massacre": "13 December 1937 – February 1938",
-"Sino-Soviet_split": "1956–1989"
+"Sino-Soviet_split": "1956–1989",
+"Puticuli": "c. 300 – 100 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36221,7 +36222,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Third_Sacred_War": ["Phocian War"],
 "Battle_of_Chaeronea": ["Battle of Chaironeia","Chaeronea"],
 "League_of_Corinth": ["Hellenic League of Philip II","Corinthian League"],
-"Cultural_Revolution": ["Great Proletarian Cultural Revolution"]
+"Cultural_Revolution": ["Great Proletarian Cultural Revolution"],
+"Puticuli": ["puticuli"],
+"Toga": ["togas"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
