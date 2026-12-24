@@ -687,77 +687,106 @@ Filled batch by batch, from the source each row names.
 | Twelver Shia Islam: eleventh Imam dies / longer absence begins / state religion of Iran | 874 / 941 / 1501 CE | Hayes; Ghobadzadeh; OpenStax (`wh-698`, `undatable`) |
 | Mughal Empire: founded / Akbar reigned / Chittor taken / poll tax revived / largest extent / Delhi sacked / last emperor exiled | 1526 / 1556 – 1605 / 1568 / 1679 / about 1700 / 1739 / 1858 CE | Richards; Library of Congress study; OSU Origins; Asia Society (`wh-699`) |
 | Babur: born / ruler of Ferghana / Kabul taken / Panipat (20 April in Beveridge) / Khanwa / died | 14 February 1483 / June 1494 / 1504 / 21 April 1526 / 16 March 1527 / 26 December 1530 CE | Beveridge; Dale; Cambridge History of India (`wh-700`) |
-| Akbar: born (official) / enthroned / jizya ended / died | 15 October 1542 / 14 February 1556 / 1564 (Abu'l-Fazl) or 1579 (Badauni) / 25 – 27 October 1605 CE (accounts differ) | Smith; Haig; Lane-Poole (`wh-701`) |
-| Shah Jahan: born / enthroned / confined / died | 6 January 1592 / 6 February 1628 / 8 June 1658 (18 June in Lane-Poole) / 22 January 1666 (1 February in Sarkar's other chapter) CE | Beveridge's note to the *Akbarnama*; Lahori; Sarkar (`wh-702`) |
-| Taj Mahal: built | 1632 – 1653 CE (a university teaching text; completion dated 1643, 1648 and 1653 by other sources) | Sarkar; Uttar Pradesh tourism department (`wh-703`) |
-| Aurangzeb: born / reigned | 1618 / 1658 – 1707 CE (death 20 February in Sarkar, 4 March in Lane-Poole) | Sarkar; Lane-Poole (`wh-704`; `wh-705` is `undatable`) |
-| Sikhism: Nanak lived (Sikh tradition) | 1469 – 1539 CE | Macauliffe; Mann (`wh-706`; `wh-708` and `wh-709` are `undatable`) |
-| Maratha Empire: Shivaji crowned / dues granted (per Duff) / Panipat / Peshwa removed | 6 June 1674 / 1719 / 14 January 1761 / February 1818 CE | Sarkar; Duff; Gordon (`wh-707`) |
-| Crimean Khanate: span / Ottoman vassal / Moscow raid / annexed | 1441 – 1783 / after 1475 / 1571 / April 1783 CE | Başer; Fletcher; Horsey; Fisher (`wh-710`) |
-| Ming dynasty: founded (Hongwu reign name begins) / capital moved / fell (Beijing) | 1368 / 1421 / 1644 CE | Wade; Shao; Theobald (`wh-711`) |
-| Zheng He: first order / seventh order / voyages | 11 July 1405 / 29 June 1430 / 1405 – 1433 CE | the Ming Veritable Records via Wade; Columbia (`wh-712`) |
-| Forbidden City: built (official records) / court moved / Puyi expelled / museum opened | 1406 – 1420 (1416 – 1420) / 1421 / 5 November 1924 / 10 October 1925 CE | Palace Museum and Durham; Campbell; Xu (`wh-713`) |
-| Haijin: first ordered (1368 in one study) / partly lifted / coast cleared / lifted | 1371 / 1567 / 1661 / 1684 CE | Zurndorfer; Kung and Ma; Lin; Holroyd (`wh-714`) |
-| Fall of the Ming: Beijing taken (emperor's death the same day) / Wu met Dorgon / Qing entered / last claimant died | 25 April / 27 May / 6 June 1644 / June 1662 CE | Tu; Fang; Yang in Hummel (`wh-715`) |
-| Qing dynasty: named Qing / Beijing taken / abdicated | 14 May 1636 / 6 June 1644 / 12 February 1912 CE | Fang in Hummel; the abdication edict item (`wh-716`) |
-| Kangxi Emperor: born / reigned / died | 4 May 1654 / 1661 – 1722 / 20 December 1722 CE (the era name from 1662) | Fang in Hummel (`wh-717`) |
-| Qianlong Emperor: born / reigned / died | 25 September 1711 / 1735 – 1796 / 7 February 1799 CE (the era name from 1736) | Fang in Hummel (`wh-718`) |
-| Canton System: edict (Morse) / rules (Grant) / ended | 1757 / 1760 / 1842 CE | Morse; Grant; Liu Yong (`wh-719`) |
-| Macartney Embassy: reached Taku / audience / reply given / left Peking | 5 August / 14 September / 3 October / 7 October 1793 CE | Staunton; Macartney's journal; Fang in Hummel (`wh-720`) |
-| Sengoku period: spans and start (by source) | 1467 – 1573 (Segal) / 1467 – 1568 (JAANUS) / 1493 (Conlan) / 1477 – 1600 (Smolucha) CE | Segal; JAANUS; Conlan; Smolucha (`wh-721`) |
-| Unification of Japan: Nobunaga / Hideyoshi | 1568 – 1582 / 1582 – 1590 CE | Kawai; Wang et al. (`wh-722`) |
-| Tokugawa shogunate: Ieyasu shogun / power returned / office abolished | 1603 / 1867 / 3 January 1868 CE | Library of Congress; Japan Search; Kyoto City (`wh-723`) |
-| Sakoku: measures / Dutch to Dejima / term coined / US treaty | 1633 – 1639 / 1641 / 1801 / 1854 CE | Hiraishi; Peng (`wh-724`) |
-| Hangul: announced (lunar calendar) / treatise / Haerye found / name in print | December 1443 / 1446 / 1940 / March 1913 CE | Ryu (`wh-725`) |
-| Atlantic slave trade: recorded voyages / suppression | 1514 – 1866 / 1867 CE | NEH on the Voyages database; Domingues da Silva et al. (`wh-726`; `wh-727`–`wh-730` are `undatable`) |
-| Slave codes: Barbados / Jamaica / South Carolina | 1661 / 1664 and 1684 / 1691 CE (Jamaica's consolidated act 2 March 1792) | Rugemer; Edwards (`wh-732`; `wh-731` and `wh-733` are `undatable`) |
-| Maroons: Jamaican treaty (1738, 1738 / 39 or 1739 by source) | 1738 – 1739 CE | Dallas; Johnson; Smithsonian (`wh-734` is `undatable`) |
-| Asiento: British contract signed at Madrid / given up | 26 March 1713 / 1748 and 1750 CE | Scelle; Smith; García de León (`wh-735` is `undatable`) |
-| Royal African Company: chartered / trade opened / dissolved | 1672 / 24 June 1698 / 1752 CE | Pettigrew (`wh-736`) |
-| Kingdom of Dahomey: founded (Law's estimate) / Allada, Whydah / French conquest | c. 1600 – 1650 / 1724, 1727 / 1892 – 1894 CE | Law; Ross (`wh-737`) |
-| Ashanti Empire: Feyiase (McCaskie) / Sagrenti War / annexed | 1701 / 1873 – 1874 / 1901 CE | McCaskie; Ponsonby (`wh-738`; `wh-739` and `wh-740` are `undatable`) |
-| Olaudah Equiano: born (his account) / freed / Narrative / died | 1745 / 10 July 1766 / 1789 / 31 March 1797 CE (baptised 9 February 1759 as from Carolina) | the *Narrative*; Hoare; Matiu; Carey (`wh-742`; `wh-741`, `wh-744`, `wh-745`, `wh-746` are `undatable`) |
-| Slave Trade Act 1807: royal assent / in force / Commons vote | 25 March / 1 May / 23 February 1807 CE | the Act; Hansard (`wh-743`) |
-| John Locke: lived / *Two Treatises* / *Essay* | 1632 – 1704 / 1689 (title page 1690) / 1689 CE | Uzgalis and Tuckness (SEP); Laslett (`wh-747`) |
-| Montesquieu: lived / *Persian Letters* / *Spirit of Laws* | 1689 – 1755 / 1721 / 1748 CE | SEP; Stewart (`wh-748`) |
-| Voltaire: lived / *English Letters* / Calas executed (museum; 9 March in his treatise) / Calas cleared | 21 November 1694 – 30 May 1778 / 1733 / 10 March 1762 / 1765 CE | Tallentyre; Musée protestant (`wh-749`) |
-| Jean-Jacques Rousseau: lived / Discourse on Inequality / *Social Contract* | 28 June 1712 – 2 July 1778 / 1755 / 1762 CE | Cole; SEP (`wh-750`) |
-| Encyclopédie: prospectus / text volumes / plates | November 1750 / 1751 – 1765 / completed 1772 CE | Chartier; ARTFL; Brandeis (`wh-751`; `wh-752` is `undatable`) |
-| American Revolution: Stamp Act passed / Tea Party / Declaration / Treaty of Paris | 22 March 1765 / 16 December 1773 / 4 July 1776 / 3 September 1783 CE | National Archives; Library of Congress (`wh-753`) |
-| Declaration of Independence: adopted / Lee motion / vote carried / mostly signed | 4 July / 7 June / 2 July / 2 August 1776 CE | National Archives; National Park Service (`wh-754`) |
-| American Revolutionary War: began / alliance signed / Yorktown fell / treaty signed | 19 April 1775 / 6 February 1778 / 19 October 1781 / 3 September 1783 CE (Yorktown siege from 28 September) | National Park Service; State Department historian; American Battlefield Trust (`wh-755`) |
+| Akbar: born (official) / enthroned / Chittor taken / jizya ended / died | 15 October 1542 / 14 February 1556 / February 1568 / 1564 (Abu’l-Fazl) or 1579 (Badauni; Richards) / 25 – 27 October 1605 CE (accounts differ) | Richards; Smith; Embree (`wh-701`) |
+| Shah Jahan: born / proclaimed / entered Delhi / deposed / died, all but Delhi in old style | 5 January 1592 (6 January in Beveridge) / 4 February 1628 (6 February in Dowson) / April 1648 / 8 June 1658 (18 June new style) / 22 January 1666 (1 February new style) CE | Encyclopedia of World Biography; Richards; Sarkar; EBSCO (`wh-702`) |
+| Taj Mahal: begun / tomb finished / complex done | 1632 / 1643 or 1648 / by 1653 CE | Sarkar from the chronicles; Myers; Uttar Pradesh tourism department (`wh-703`) |
+| Aurangzeb: born / crowned / second crowning / Tegh Bahadur executed / jizya / Golconda / died, new style | 3 November 1618 (24 October old style) / 31 July 1658 (21 July) / 15 June 1659 (5 June) / 1675 / 1679 / 1687 / 3 March 1707 (20 February) CE | Encyclopedia of World Biography; Sarkar; Richards (`wh-704`) |
+| Mansabdars: grades fixed / two numbers in use / number in 1595 / number in 1690 (`undatable`) | 1573 – 1574 / by the 1590s / 1,823 / about 11,500 | Ikram; Smith; Richards; Sarkar (`wh-705`) |
+| Sikhism: Nanak lived / scripture installed / Khalsa founded / last human Guru died | 1469 – 1539 / 1604 / 1699 / 1708 CE | Mann; P. Singh (`wh-706`) |
+| Maratha Empire: Shivaji crowned (Old Style; 16 June New Style) / Mughal grant / Panipat / Peshwa surrendered | 6 June 1674 / March 1719 / 14 January 1761 / 3 June 1818 CE | Sarkar; O’Hanlon; Casi Raja; Duff (`wh-707`) |
+| Military revolution (theory; the card is `undatable`): later span / original span / Hume’s remark / lecture, printed | 1500 – 1800 / 1560 – 1660 / 1759 / 1955, 1956 CE | Taylor; Noordam; Hume (`wh-708`) |
+| Musket (the card is `undatable`): Spanish example / copied in Japan / drill manual / ball at Edgehill | c. 1530 / 1543 / 1607 CE / 18.5 mm | National Firearms Museum; Teppōki through the Japan Tourism Agency; RMG; May et al. (`wh-709`) |
+| Crimean Khanate: founded / Ottoman protection / Moscow burned / annexed | 1441 / from 1475 / 24 May 1571 (Julian) / 8 April 1783 Old Style, 19 April New Style | Acar; Fisher; Zherebkin (`wh-710`, `ru-353`) |
+| Ming dynasty: founder enthroned / capital moved / Beijing lost | 23 January 1368 / 1421 / 25 April 1644 CE | China Heritage; Campbell; Tu in Hummel (`wh-711`) |
+| Zheng He: born / first order / Palembang / last voyage / died | about 1371 / 11 July 1405 / 1407 / 1431 – 1433 / 1433 or 1435 CE | the Ming Veritable Records via Wade; Siu; Theobald (`wh-712`) |
+| Forbidden City: ordered / main work / Puyi expelled / museum opened | 1406 / 1416 – 1420 / 5 November 1924 / 10 October 1925 CE | Campbell; Durham; Xu (`wh-713`) |
+| Haijin: first known order (by the Chinese calendar, early 1372 by the Western one) / partly lifted / coast cleared / ended | 1371 / 1567 / 1661 / 1684 CE | Siu; von Glahn; Lin; Holroyd (`wh-714`) |
+| Fall of the Ming: Beijing taken (emperor’s death the same day) / Li defeated / Qing entered / last claimant strangled | 25 April / late May / 6 June 1644 / June 1662 CE | Tu; Fang; Yang in Hummel (`wh-715`) |
+| Qing dynasty: named Qing (sources differ) / Beijing taken / Taiwan taken / abdicated | 14 May 1636 (Hummel) or 15 May 1636 (day *yiyou* of the 4th month, Draft History) / 6 June 1644 / 1683 / 12 February 1912 CE | Fang in Hummel; Qingshi gao 3; Moll-Murata; FRUS (`wh-716`) |
+| Kangxi Emperor: born / acceded (his father’s death) / enthroned / Oboi arrested / Taiwan / Nerchinsk / died | 4 May 1654 / 5 February 1661 / 7 February 1661 / June 1669 / 1683 / 1689 / 20 December 1722 CE (era name from 1662; Shunzhi died on the 7th and Xuanye was enthroned on the 9th of the first month, Palace Museum; Hummel’s 17 February is not followed; the Draft History enters the death a day early, under *bingchen*) | Palace Museum; Fang in Hummel; Crabtree (`wh-717`) |
+| Qianlong Emperor: born / enthroned / Xinjiang / library ordered / abdicated / died | 25 September 1711 / 18 October 1735 / 1755 – 1759 / 1772 / 9 February 1796 / 7 February 1799 CE (the era name from 1736) | Fang in Hummel; Dai (`wh-718`) |
+| Canton System: Ningbo closed / five rules / Cohong / shared debts / end | December 1757 / 28 March 1760 / 1760 – 1771 (a first guild 1720 – 1721) / 1780 / August 1842 CE | Grant; Liu; treaty text (`wh-719`) |
+| Macartney Embassy: sailed / landed at Taku / audience / first reply / left Beijing / home | 26 September 1792 / 5 August / 14 September / 3 October / 7 October 1793 / September 1794 CE | Macartney’s journal; Fang in Hummel; Platt; Anderson (`wh-720`) |
+| Sengoku period: usual start / other start / Portuguese guns / usual ends / realm unified | 1467 / 1493 / 1542 or 1543 / 1568, 1573 or 1600 / 1590 CE | Segal; JAANUS; Conlan; Murai; Anderson; Wang et al. (`wh-721`) |
+| Unification of Japan: Kyoto entered / Honnō-ji / sword hunt / Odawara, all provinces held | 1568 / 21 June 1582 / 1588 / 1590 CE | Kawai; Wang et al. (`wh-722`) |
+| Tokugawa shogunate: Sekigahara / Ieyasu shogun / power returned / office abolished | 21 October 1600 / 1603 / 9 November 1867 / 3 January 1868 CE, all Gregorian | Kawai; Kyoto City, lunar date converted; Imperial Proclamation (`wh-723`) |
+| Sakoku: going abroad banned / Portuguese out / Dutch to Dejima / term coined / US treaty | 1635 / 1639 / 1641 / 1801 / 31 March 1854 CE | National Diet Library; Edict of 1635; Hiraishi; Office of the Historian (`wh-724`) |
+| Hangul: announced / treatise dated / made official / original treatise found / name in use | December 1443, lunar / September 1446, lunar / 1894 / 1940 / 1910s CE | National Institute of Korean Language; Encyclopedia of Korean Culture (`wh-725`) |
+| Atlantic slave trade: span of the Slave Voyages estimates / first known direct voyages / British ban in force / last recorded voyage | 1501 – 1866 / 1519 – 1521 / 1 May 1807 / 1867 CE | SlaveVoyages; Wheat; the Act; Eltis (`wh-726`) |
+| Middle Passage: people aboard / dead at sea (Slave Voyages) / average crossing / known revolts | 12.5 million / 1.8 million / just over 2 months / 392, c. 1650 – 1860 CE | SlaveVoyages; Eltis; Richardson (`wh-727`, `undatable`) |
+| Triangular trade: a pattern, not an event; share of known slaving voyages that began in the Americas | about 38% | Kelley 2019 (`wh-728`, `undatable`) |
+| Plantation economy: São Tomé mills / share of the trade of the leading Atlantic states / Indian indenture begins | 1517 / about 40% in the 1770s / 1834 CE | Cruz, Thomas and Ceita; Burnard; Lal (`wh-729`, `undatable`) |
+| Sugar plantations in the Caribbean: Barbados sugar newly begun / Saint-Domingue’s estates / British abolition in force / freedom on Martinique and Guadeloupe (Paris decree 27 April) | 1647 / nearly 800 in August 1791 / 1 August 1834 / 23 and 27 May 1848 CE | Ligon; Ferrer; Beckles et al.; Jennings (`wh-730`, `undatable`) |
+| Chattel slavery: Virginia rule / Brazil ends it / Slavery Convention / Mauritania bans it, makes it a crime | 1662 / 1888 / 25 September 1926 / 1981, 2007 CE | Morgan; Schmidt-Nowara; Hargrove; UN report of 2023 (`wh-731`) |
+| Slave codes: Barbados / Jamaica / Code Noir / South Carolina / Virginia / ended | 27 September 1661 / 1664 and 1684 / March 1685 / 1691 / 1705 / 1848 (French colonies), 1865 (South Carolina) CE | Handler; Rugemer; Niort; Jennings (`wh-732`) |
+| Slave rebellions: Spartacus / Zanj / Saint-Domingue to Haitian independence | 73 – 71 BCE / 869 – 883 CE / 1791 – 1804 CE | OpenStax; Medievalists.net; Geggus; Schmidt-Nowara (`wh-733`) |
+| Maroons: Palmares destroyed / Jamaican treaties (Leeward dated 1 March 1738 Old Style, 1739 New Style; Windward 23 June, 1739 as printed, 1740 by its order) / Ndyuka and Saramaka treaties | 1694 / 1739 – 1740 / 1760 and 1762 CE | Orlandi; treaty text; Dallas; Craig; Bilby and N’Diaye (`wh-734`) |
+| Asiento: first licences / first contract / Portuguese era / British contract signed at Madrid / given up | 1518 / 1528 / 1595 – 1640 / 26 March 1713 / 1748 – 1750 CE | Martineau; Saupin; Scelle; Wheat; García de León; Paul (`wh-735`) |
+| Royal African Company: chartered / trade opened / captives / replaced | 27 September 1672 (Old Style) / 24 June 1698 / about 150,000 to 1722, about 165,000 to 1731 / 1752 CE | National Archives; Act of 1697; Horrigan; Pettigrew; Law (`wh-736`) |
+| Kingdom of Dahomey: founded / Allada, Whydah won / tributary of Oyo / free of Oyo / Abomey falls / king yields | c. 1600 – 1650 / 1724, 1727 / 1730 or 1747 / 1823 / 17 November 1892 / January 1894 CE | Law; Lépine; Solly; Lucas (`wh-737`) |
+| Ashanti Empire: Feyiase / MacCarthy killed / Kumasi burned / annexed / Prempeh returns / Asantehene restored | 1701 / January 1824 / February 1874 / 26 September 1901 (order) / 1924 / 1935 CE | McCaskie; Claridge; V&A; <i>London Gazette</i> (`wh-738`) |
+| Indian Ocean slave trade: estimates start / sea export banned / abolition decree on Zanzibar | 800 CE (true beginning unknown) / 5 June 1873 / 1897 CE | Boston University tables; treaty text; Liebst (`wh-739`; `undatable`) |
+| Trans-Saharan slave trade: estimates start / Ottoman ban / last traffic to Libya | 650 CE (true beginning unknown) / 1857 / late 1920s CE | Boston University tables; Montalbano (`wh-740`; `undatable`) |
+| Abolitionism: Germantown protest / London committee / British trade ban / British colonies Act, in force / Martinique, Guadeloupe (Paris decree 27 April) / United States / Cuba / Brazil | 1688 / 22 May 1787 / 25 March 1807 / 28 August 1833, 1 August 1834 / 23 and 27 May 1848 / 6 December 1865 / 1886 / 13 May 1888 CE | NPS; Clarkson; the Acts; Bank of England; Jennings; National Archives; Schmidt-Nowara; FAPESP (`wh-741`) |
+| Olaudah Equiano: born (his account) / freed / Narrative / died | 1745 / 10 July 1766 / 1789 / 31 March 1797 CE (baptised 9 February 1759 as from Carolina) | the *Narrative*; Carey; Shillington; Westminster Abbey (`wh-742`) |
+| Slave Trade Act 1807: Commons vote / royal assent / in force / last lawful landing / felony | 23 February 1807 / 25 March 1807 / 1 May 1807 / 1 March 1808 / 14 May 1811 CE | the Act; Hansard; Haslam (`wh-743`) |
+| Creolisation: the word creole / the term itself | in use by the late 1500s / by 1850 CE | Kabir 2023; Stewart 2007 (`wh-744`) |
+| African diaspora: the phrase / African-born people outside Africa / largest community / Atlantic captives embarked / landed | in wide use from the 1950s and 1960s / about 21 million in 2024 (UN) / Brazil, about 105 million in 2015 (World Bank projection, mixed descent counted; only Nigeria has more) / about 12.5 million, 1501–1866 / about 10.7 million | Zeleza 2005; Muenz and Yaryyeva 2025; Freire et al. 2018; SlaveVoyages; Eltis 2007 (`wh-745`) |
+| Enlightenment (convention): usual start / *Encyclopédie* / Kant’s essay / usual end | 1715 / 1751 – 1772 / 1784 / 1789 CE (others 1685 – 1815 or about 1750 – 1790) | Boqueho and Larané; Bristow; HISTORY.com; Jones (`wh-746`) |
+| John Locke: born / exile / *Essay* and *Two Treatises* / died | 29 August 1632 / 1683 – 1689 / 1689 (title pages 1690) / 28 October 1704 CE (Old Style) | Uzgalis (SEP); Laslett; Klocker; Colie (`wh-747`) |
+| Montesquieu: born / *Persian Letters* / office given up / *Spirit of the Laws* / died | 18 January 1689 / 1721 / 7 July 1726 / 1748 / 10 February 1755 CE | Cadilhon; Kingston; Bok (`wh-748`) |
+| Voltaire: born / *Candide* / *Treatise on Toleration* / died | 21 November 1694 / 1759 / 1763 / 30 May 1778 CE | Shank; Cronk; Tallentyre (`wh-749`) |
+| Jean-Jacques Rousseau: born / left Geneva / Dijon prize / *Discourse on Inequality* / *Social Contract* / died | 28 June 1712 / March 1728 / 1750 / 1755 / 1762 / 2 July 1778 CE | Delaney; Bertram; Riley; Morley (`wh-750`) |
+| Encyclopédie: text volumes / plates | June 1751 – December 1765 / 1762 – 1772 CE | ARTFL after Kafker; Leca-Tsiomis (`wh-751`) |
+| Enlightened absolutism: main rulers / French phrase / scholarly term | 1740 – 1796 / c. 1760 / 1847 CE | Encyclopedia of the Early Modern World; Hartung (`wh-752`) |
+| American Revolution: Stamp Act passed / Tea Party / Declaration / Treaty of Paris | 22 March 1765 / 16 December 1773 / 4 July 1776 / 3 September 1783 CE | Avalon Project; Countryman; National Archives (`wh-753`) |
+| Declaration of Independence: Lee motion / vote carried / adopted / mostly signed | 7 June / 2 July / 4 July / 2 August 1776 CE | National Archives; National Park Service (`wh-754`) |
+| American Revolutionary War: began / French alliance signed / Yorktown fell / treaty signed | 19 April 1775 / 6 February 1778 / 19 October 1781 / 3 September 1783 CE (Yorktown siege from 28 September) | Anderson; State Department historian; American Battlefield Trust; Avalon Project (`wh-755`) |
 | US Constitution: signed / ninth state / legal start / Bill of Rights | 17 September 1787 / 21 June 1788 / 4 March 1789 / 15 December 1791 CE (quorums 6 April 1789) | National Archives (`wh-756`) |
-| French Revolution: Estates opened / monarchy ended / Directory fell | 5 May 1789 / 21 September 1792 / 9 November 1799 CE | Versailles; Lentz (`wh-757`) |
-| Storming of the Bastille: stormed / anniversary fête / holiday law | 14 July 1789 / 14 July 1790 / 6 July 1880 CE | Funck-Brentano; the Swiss officer's account (`wh-758`) |
-| Declaration of the Rights of Man: approved / debated / royal assent / in constitution | 26 August 1789 / 20 – 26 August 1789 / 5 October 1789 / 3 September 1791 CE | Library of Congress; American Battlefield Trust (`wh-759`) |
-| Reign of Terror: Royer's call / Law of Suspects / Prairial law / 9 Thermidor | 5 September 1793 / 17 September 1793 / 10 June 1794 / 27 July 1794 CE | Linton; Hesse; the Convention's decrees (`wh-760`) |
-| Maximilien Robespierre: lived / Terror speech / Supreme Being (10 June in one article) / Prairial law | 6 May 1758 – 28 July 1794 / 5 February 1794 / 8 June 1794 / 10 June 1794 CE | Jones and Macdonald; Maitron; Mark (`wh-761`) |
-| Napoleon: lived / Brumaire / empire declared / abdications | 15 August 1769 – 5 May 1821 / 9 – 10 November 1799 / 18 May 1804 / April 1814 and 22 June 1815 CE | Broers; the Fondation Napoléon (`wh-762`) |
-| Napoleonic Wars: museum dating / Second Treaty of Paris | 1803 – 1815 / 20 November 1815 CE | Royal Museums Greenwich; National Army Museum (`wh-763`) |
-| Napoleonic Code: voted in parts / promulgated / renamed | March 1803 – March 1804 / 21 March 1804 / 1807 CE (2,281 articles) | Delage (`wh-764`) |
-| Battle of Waterloo: campaign / battle | 15 – 18 June / 18 June 1815 CE | National Army Museum (`wh-765`) |
-| Congress of Vienna: opened / Final Act | November 1814 / 9 June 1815 CE | Lentz (Fondation Napoléon) (`wh-766`) |
-| Haitian Revolution: rising / emancipation (Sonthonax) / abolition (Convention) / independence | 22 August 1791 / 29 August 1793 / 4 February 1794 / 1 January 1804 CE | Assemblée nationale; Fondation Napoléon (`wh-767`) |
-| Toussaint Louverture: lived / Santo Domingo / constitution / arrested | c. 1743 – 7 April 1803 / January 1801 / July 1801 / 7 June 1802 CE | Girard; Beard (`wh-768`) |
-| Spanish American wars of independence: Bayonne / Caracas junta / Ayacucho / Callao fell | May 1808 / 19 April 1810 / 9 December 1824 / January 1826 CE | Fisher; OpenStax (`wh-769`) |
-| Simón Bolívar: born / Angostura / Boyacá / died | 24 July 1783 / 15 February 1819 / 7 August 1819 / 17 December 1830 CE | Robertson; Rojas Castro (`wh-770`) |
-| José de San Martín: born / crossed the Andes / Peru proclaimed / died | 25 February 1778 / January – February 1817 / 28 July 1821 / 17 August 1850 CE | Robertson; Mitre; Criscenti (`wh-771`) |
-| Mexican War of Independence: Grito / Plan of Iguala / Córdoba treaty / capital entered | 16 September 1810 / 24 February 1821 / 24 August 1821 / 27 September 1821 CE (Hidalgo shot 30 July 1811; 31 July in two sources) | Robertson; Tenenbaum; Priestley (`wh-772`) |
-| Revolutions of 1848: Palermo / provisional government in Paris / crown refused / Hungary defeated | 12 January 1848 / 24 February 1848 / 28 April 1849 / 13 August 1849 CE (the king's first answer 3 April) | Maurice; GHDI; Library of Congress (`wh-773`; `wh-774` and `wh-775` are `undatable`) |
-| Industrial Revolution: Toynbee's course / Ashton's title / Toynbee's lectures | 1760 – 1840 / 1760 – 1830 / October 1881 – May 1882 CE | Toynbee's widow's note; Crafts (`wh-776`) |
-| British Agricultural Revolution: Overton's dating / Kerridge's dating | c. 1750 – 1850 / 1560 – 1767 CE | Overton (`wh-777`; `wh-778` and `wh-779` are `undatable`) |
-| James Watt: born / patent / died | 19 January 1736 / 5 January 1769 / 25 August 1819 CE | Science Museum Group; University of Birmingham (`wh-780`) |
-| Spinning jenny: invented (Baines) / (Arkwright) / patented | c. 1764 / 1767 / 1770 CE | Baines; Arkwright (`wh-781`; `wh-782`, `wh-783`, `wh-785`, `wh-788` and `wh-789` are `undatable`) |
-| Bessemer process: patented / paper read (11 August in Turner) / basic lining | 17 October 1855 / 13 August 1856 / spring 1878 CE | Bishop; Bessemer; Turner (`wh-784`) |
-| Stephenson's Rocket: built / trials / preserved | 1829 / 6 – 14 October 1829 / 1862 CE | ASME; Smiles; Science Museum Group (`wh-786`) |
-| Bridgewater Canal: first Act / first coal boat / Mersey Act | 23 March 1759 / 17 July 1761 / March 1762 CE | the Company; Smiles (`wh-787`) |
-| Factory Acts: first act / inspectors / Ten Hours Act / in force | 22 June 1802 / 29 August 1833 / 1847 / 1 May 1848 CE | the statutes (`wh-790`) |
-| Luddite: began / Rawfolds attack / York hangings | March 1811 / April 1812 / January 1813 CE (the Frame-Breaking Act 20 March 1812) | the Hammonds; Binfield (`wh-791`; `wh-792` is `undatable`) |
-| Karl Marx: born / *Capital* vol. 1 / died | 5 May 1818 / 1867 / 14 March 1883 CE | Mehring; IISH (`wh-793`) |
-| The Communist Manifesto: congress / published (a week or two before the revolutions, or the end of February) / in English | 29 November – 8 December 1847 / February 1848 / 1850 CE | the MIA editors; Hobsbawm (`wh-794`; `wh-795` is `undatable`) |
-| Second Industrial Revolution: Mokyr / Homburg / phrase printed | 1870 – 1914 / c. 1870 – 1900 / 1915 CE | Mokyr; Homburg; Geddes (`wh-796`; `wh-797` is `undatable`) |
-| Electrical telegraph: Shilling's demonstration / Gauss and Weber / joint patent / Morse's line | 1832 / May 1833 / June 1837 / 24 May 1844 CE | IEEE; Göttingen University; Distant Writing; US Senate (`wh-798`; `wh-799` is `undatable`) |
-| Suez Canal: conceded / company formed / works began / opened | 30 November 1854 / 15 December 1858 / 25 April 1859 / 17 November 1869 CE (shares sold 25 November 1875) | Prat dit Hauret; Hefler (`wh-800`) |
+| French Revolution: Estates opened / Bastille / monarchy ended / Brumaire coup | 5 May 1789 / 14 July 1789 / 21 September 1792 / 9 November 1799 CE | Versailles; Anderson; Lentz (`wh-757`) |
+| Storming of the Bastille: stormed / anniversary fête / holiday law | 14 July 1789 / 14 July 1790 / 6 July 1880 CE | Musée Carnavalet; Library of Congress (`wh-758`) |
+| Declaration of the Rights of Man: voted / royal assent / in constitution | 20 – 26 August 1789 / 5 October 1789 / 3 September 1791 CE | Élysée; Library of Congress; Anderson (`wh-759`) |
+| Reign of Terror: Tribunal / Committee / Law of Suspects / Prairial law / 9 Thermidor / Robespierre executed | 10 March 1793 / 6 April 1793 / 17 September 1793 / 10 June 1794 / 27 July 1794 / 28 July 1794 CE | Parcours Révolution; the Convention’s decrees; EBSCO (`wh-760`) |
+| Maximilien Robespierre: born / joined the Committee / Terror speech / Supreme Being festival / Prairial law / died | 6 May 1758 / 27 July 1793 / 5 February 1794 / 8 June 1794 / 10 June 1794 / 28 July 1794 CE | Jones and Macdonald; Archontology; Parcours Révolution (`wh-761`) |
+| Napoleon: born / Brumaire / empire proclaimed / abdications / died | 15 August 1769 / 9 – 10 November 1799 / 18 May 1804 / 6 April 1814 and 22 June 1815 / 5 May 1821 CE | Encyclopedia of World Biography; Château de Fontainebleau; Lugli et al. (`wh-762`) |
+| Napoleonic Wars: Britain declares war / Austerlitz / Leipzig / Waterloo / Second Treaty of Paris | 18 May 1803 / 2 December 1805 / 16 – 19 October 1813 / 18 June 1815 / 20 November 1815 CE | International Encyclopedia of the Social Sciences; National Army Museum; Esdaile; Encyclopedia.com, Treaties of Paris (`wh-763`) |
+| Napoleonic Code: drafted / promulgated / rule on employers’ word dropped / slavery beside it ends / marital power ends | August 1800 – January 1801 / 21 March 1804 / 1868 / 1848 / 1938 CE (2,281 articles) | Department of Justice Canada; Halpérin; Scalise (`wh-764`) |
+| Battle of Waterloo: Ligny / battle / Napoleon abdicates | 16 June / 18 June / 22 June 1815 CE (first attack about 11:30 AM, Prussians about 4:30 PM) | National Army Museum; Siborne; Encyclopedia of World Biography (`wh-765`) |
+| Congress of Vienna: met / secret treaty / slave trade declaration / Final Act | September 1814 – June 1815 / 3 January 1815 / 8 February 1815 / 9 June 1815 CE | Sluga; Webster; Lesaffer (`wh-766`) |
+| Haitian Revolution: rising / emancipation (Sonthonax) / abolition (Convention) / Vertières / independence | 22 August 1791 / 29 August 1793 / 4 February 1794 / 18 November 1803 / 1 January 1804 CE | Eddins; Assemblée nationale; Fick (`wh-767`) |
+| Toussaint Louverture: born / joined France / constitution / seized / died | c. 1743 (sources 1737 – 1756) / May or June 1794 / July 1801 / June 1802 / 7 April 1803 CE | Girard; Hazareesingh; Fick (`wh-768`) |
+| Spanish American wars of independence: Bayonne / Caracas junta / Hidalgo’s rising / war to the death / Ayacucho / Callao fell | May 1808 / 19 April 1810 / September 1810 / 15 June 1813 / 9 December 1824 / January 1826 CE | OpenStax; Robertson; Fisher (`wh-769`) |
+| Simón Bolívar: born / Boyacá / president of Colombia / dictatorship decree / left office / died | 24 July 1783 / 7 August 1819 / 17 December 1819 / 27 August 1828 / 4 May 1830 / 17 December 1830 CE | Encyclopedia of World Biography; Robertson; Acevedo and Villamizar (`wh-770`) |
+| José de San Martín: born / Chacabuco / Peru proclaimed / Protector / met Bolívar / died | 25 February 1778 / 12 February 1817 / 28 July 1821 / 3 August 1821 – 20 September 1822 / 26–27 July 1822 / 17 August 1850 CE | Criscenti; Robertson; Hall (`wh-771`) |
+| Mexican War of Independence: Grito / Plan of Iguala / Córdoba treaty / capital entered | 16 September 1810 / 24 February 1821 / 24 August 1821 / 27 September 1821 CE (Hidalgo shot 30 July 1811; 31 July in two sources) | Tenenbaum; Robertson; Priestley (`wh-772`) |
+| Revolutions of 1848: Palermo / French republic / slavery abolished in the French colonies / Hungarian army surrenders | 12 January 1848 / 24 February 1848 / 27 April 1848 / 13 August 1849 CE (Prussian king refuses the crown April 1849; Venice surrenders 22 – 27 August 1849; freedom in Martinique 23 May, Guadeloupe 27 May, Guiana 10 August, Réunion 20 December 1848) | Cook; Sperber; Jennings (`wh-773`) |
+| Liberalism (concept, undatable): Locke’s <i>Two Treatises</i> printed / ‘liberal’ as a political name in Spain / Mill’s <i>On Liberty</i> | 1689 / about 1810 / 1859 CE | Uzgalis; García Godoy; Mill (`wh-774`) |
+| Nationalism (concept, undatable): takes shape in Europe / Italy united / Germany united / Wilson’s Fourteen Points | by the 1790s / 1861 / 1871 / 8 January 1918 CE | Ford; Baycroft; Wilson (`wh-775`) |
+| Industrial Revolution: usual span (a convention) / Ashton's title / Toynbee's lectures | 1760 – 1840 / 1760 – 1830 / October 1881 – May 1882 CE | Toynbee; Schrumpf (`wh-776`) |
+| British Agricultural Revolution: an early dating / a middle dating / a later dating | 1560 – 1767 / c. 1660 – 1760 / c. 1750 – 1850 CE | Kerridge in Overton; Munro; Overton (`wh-777`) |
+| Enclosure (England and Wales): first recorded / main wave by act / General Act | late 12th century / 1750 – 1830 / 1801 CE | Reed; Heldring, Robinson and Vollmer; Slater (`wh-778`) |
+| Steam engine: Hero’s device / Savery’s patent / Newcomen’s engine / Watt’s patent | 1st century / 25 July 1698 / 1712 / 5 January 1769 CE | British Library; Smiles; Ashworth; Russell (`wh-779`) |
+| James Watt: born / condenser patent / partnership with Boulton / died | 19 January 1736 (Old Style) / 5 January 1769 / 1 June 1775 / 25 August 1819 CE | Tann; Russell; Smiles (`wh-780`) |
+| Spinning jenny: invented (Baines) / (Styles) / (Arkwright) / patented | c. 1764 / c. 1766 / 1767 / July 1770 CE | Baines; Allen; Styles; Monaghan (`wh-781`) |
+| Factory system: Derby silk mill built / Cromford mill begun / Factory Act with inspectors | c. 1717 – 1721 / August 1771 / 1833 CE | Derbyshire HER; Derwent Valley Mills; Burns (`wh-782`, `undatable`) |
+| Coal mining: regular fuel in Xinjiang / Mines Act / British peak / world output over 9 billion tonnes | about 3,600 years ago / 1842 / 1913 / 2024 CE | Qiu et al.; National Coal Mining Museum; Ritchie; Dawn (`wh-783`, `undatable`) |
+| Bessemer process: patented / announced (13 August in Bishop, 11 August in Holappa and Carlberg) / steady success in Sweden / basic lining (ready for industry 1879) | 17 October 1855 / 11 or 13 August 1856 / July 1858 / 1878 CE | Bishop; Holappa; Carlberg; Torén et al. (`wh-784`) |
+| Railway: guided mine trucks described / Trevithick’s run at Penydarren / Middleton / Stockton and Darlington opened / Liverpool and Manchester opened | 1556 / 21 February 1804 / 1812 / 27 September 1825 / 15 September 1830 CE | Agricola; Lewis; Grace’s Guide; Stockton Heritage; Science and Industry Museum (`wh-785`, `undatable`) |
+| Stephenson's Rocket: built / trials / Huskisson killed / to museum | 1829 / 6 – 14 October 1829 / 15 September 1830 / 1862 CE | NRM; Lee; Fyfe; Hopkins (`wh-786`) |
+| Bridgewater Canal: first Act / first coal boat / reached Runcorn | 23 March 1759 / 17 July 1761 / spring 1776 CE | the Company; Smiles (`wh-787`) |
+| Urbanisation: Britain mostly urban / world city share | by 1851 / 20% in 1950, 45% in 2025 | Davenport; UN 2025 (`wh-788`) |
+| Child labour: first mill act / mill age limit / Mines Act / estimate | 1802 / 1833 / 1842 / 138 million in 2024 CE | statutes; NCM; UNICEF and ILO (`wh-789`) |
+| Factory Acts: first act / inspectors / women’s hours / Ten Hours Act | 22 June 1802 / 29 August 1833 / 6 June 1844 / 8 June 1847 CE; the ten-hour limit from 1 May 1848 | the statutes (`wh-790`) |
+| Luddite: outbreak at Arnold / Frame-Breaking Act / Rawfolds attack / York hangings / Loughborough raid | 11 March 1811 / 20 March 1812 / 11 April 1812 / 8 and 16 January 1813 / 28 June 1816 CE | Randall; the Hammonds; the Act (`wh-791`) |
+| Trade union: British ban / ban lifted / Trade Union Act / legal in France / ILO treaty (`undatable`) | 1799 and 1800 / 1824 / 29 June 1871 / 1884 / 9 July 1948 CE | Docherty; the Acts; ILO (`wh-792`) |
+| Karl Marx: born / <i>Manifesto</i> / <i>Capital</i> vol. 1 / died | 5 May 1818 / February 1848 / September 1867 / 14 March 1883 CE | Encyclopedia.com; English Heritage; Engels (`wh-793`) |
+| The Communist Manifesto: congress / published / in English | 29 November – 8 December 1847 / late February 1848 / 1850 CE | <i>St. James Encyclopedia</i>; Hobsbawm; Flett (`wh-794`) |
+| Socialism: ‘socialist’ first known in English (an unrelated Italian use in 1803) | 1827 CE | Hodgson; <i>New Dictionary of the History of Ideas</i> (`wh-795`) |
+| Second Industrial Revolution: usual span / early use of the phrase | 1870 – 1914 (other accounts start in the 1850s or 1865 and run to the 1930s) / 1915 CE, standard from the 1960s | Mokyr; Christensen; Hull; Geddes (`wh-796`) |
+| Electrification: Godalming supply / Holborn Viaduct / Brighton / Pearl Street began service | September 1881 (given up three years later) / 12 January 1882 / February 1882 / 4 September 1882 CE (customers charged only from early 1883; the card is `undatable`) | IET; Lamb; Edison Papers (`wh-797`) |
+| Electrical telegraph: Gauss and Weber / Cooke and Wheatstone’s patent / Morse’s line / lasting Atlantic cable | May 1833 / June 1837 (10 or 12 June, sources differ) / 24 May 1844 / 27 July 1866 CE (Schilling: a model by 1830, the date 1832 is doubtful) | Göttingen University; Roberts; Fahie; US Senate; Fessenden (`wh-798`) |
+| Steamship: Charlotte Dundas / Fulton’s voyage / Sirius and Great Western at New York / Great Britain launched | 1802 / 17 August 1807 / 22 and 23 April 1838 / 1843 CE (the card is `undatable`) | RMG; Wiggins; Smil; Hatton (`wh-799`) |
+| Suez Canal: digging began / blessed at Port Said / opened / Egypt’s shares sold to Britain / company nationalised / closed by war | 25 April 1859 / 16 November 1869 / 17 November 1869 / 25 November 1875 / 26 July 1956 / 1967 – 1975 CE | Piquet, BnF; Nicole; Hefler; Foreign Office Historians; Goldschmidt (`wh-800`, `wh-977`) |
 | Unification of Italy: war began / proclaimed / Venetia ceded / Rome taken | 26 April 1859 / 17 March 1861 / 3 October 1866 / 20 September 1870 CE | King; Hertslet; the Camera dei deputati (`wh-802`; `wh-801` is `undatable`) |
 | Giuseppe Garibaldi: born / Marsala landing / died | 4 July 1807 / 11 May 1860 / 2 June 1882 CE | Monsagrati (Treccani) (`wh-803`) |
 | Unification of Germany: span / proclaimed | 1866 – 1871 / 18 January 1871 CE | German History in Documents and Images; Versailles (`wh-804`) |
@@ -1619,105 +1648,106 @@ wh-697: 1598; 1600; 1611; 1722
 wh-698: 874; 941; 1501
 wh-699: 1526; 1700; 1739; 1858
 wh-700: 1483; 1494; 1504; 1526; 1530
-wh-701: 1542; 1556; 1564; 1582; 1605
-wh-702: 1592; 1628; 1639; 1658; 1666
+wh-701: 1542; 1556; 1568; 1564; 1579; 1605
+wh-702: 1592; 1628; 1648; 1658; 1666
 wh-703: 1632; 1643; 1648; 1653
 wh-704: 1618; 1658; 1679; 1687; 1707
-wh-705: 1573; 1575; 1605; 10,000
-wh-706: 1469; 1604; 1699; 1708
+wh-705: 1573; 1574; 1595; 1690; 1,823; 11,500; 10,000
+wh-706: 1469; 1539; 1604; 1699; 1708
 wh-707: 1674; 1719; 1761; 1818
 wh-708: 1500; 1800; 1560; 1660; 1759; 1955; 1956
 wh-709: 1530; 1543; 1607; 18.5
 wh-710: 1441; 1475; 1571; 1783
-wh-711: 1368; 1421; 1625; 1644
-wh-712: 1371; 1405; 1431; 1433; 1435
+wh-711: 1368; 1421; 1644
+wh-712: 1371; 1405; 1407; 1431; 1433; 1435
 wh-713: 1406; 1416; 1420; 1925; 961; 753
 wh-714: 1371; 1567; 1661; 1684
 wh-715: 1644; 1662
-wh-716: 1636; 1644; 1681; 1912
-wh-717: 1654; 1661; 1669; 1689; 1722
-wh-718: 1711; 1735; 1772; 1796; 1799
+wh-716: 1636; 1644; 1683; 1912
+wh-717: 1654; 1661; 1669; 1683; 1689; 1722
+wh-718: 1711; 1735; 1755; 1759; 1772; 1796; 1799
 wh-719: 1757; 1760; 1771; 1842
-wh-720: 1793
-wh-721: 1467; 1543; 1575; 1590
-wh-722: 1568; 1582; 1588; 1590
-wh-723: 1600; 1603; 1867; 1868
-wh-724: 1624; 1639; 1641; 1854
-wh-725: 1443; 1446; 1913; 1940
-wh-726: 1514; 1807; 1867; 12.5
-wh-727: 12.5; 10.7; 34,948
-wh-729: 30,000
-wh-730: 1647; 1834; 1848; 1886
-wh-731: 1661; 1662; 1668; 1926
-wh-732: 1661; 1664; 1685; 1705
-wh-733: 1739; 1760; 1761; 1791; 1804; 1833
-wh-734: 1694; 1738; 1739; 1740
-wh-735: 1595; 1640; 1713; 1748; 1750; 144,000
-wh-736: 1672; 1698; 150,000; 1720; 1752
-wh-737: 1600; 1650; 1724; 1727; 1892; 1894
-wh-738: 1701; 1807; 1816; 1873; 1874; 1901
-wh-739: 800; 13,000; 1873
-wh-740: 800; 1843; 1854
-wh-741: 1688; 1787; 1807; 1888
+wh-720: 1792; 1793; 1794
+wh-721: 1467; 1573; 1590
+wh-722: 1568; 21 June 1582; 1588; 1590
+wh-723: 21 October 1600; 1603; 9 November 1867; 3 January 1868
+wh-724: 1635; 1639; 1641; 31 March 1854
+wh-725: 1443; 1446; 1894; 1940
+wh-726: 1501; 1866; 1807; 12.5; 10.7
+wh-727: 12.5; 1.8; 392; 1650; 1860
+wh-728: 38
+wh-729: 1517; 1770; 40; 1834
+wh-730: 1647; 1791; 800; 1834; 1848
+wh-731: 1662; 1888; 1926; 1981; 2007
+wh-732: 1661; 1685; 1705; 1848; 1865
+wh-733: 869; 883; 1791; 1804; 100
+wh-734: 1694; 1739; 1760; 1762
+wh-735: 1595; 1640; 1713; 1750; 144,000
+wh-736: 1672; 1698; 150,000; 165,000; 1752
+wh-737: 1600; 1650; 1724; 1727; 1892
+wh-738: 1701; 1824; 1874; 1901
+wh-739: 800; 1873; 1897
+wh-740: 650; 1857; 1920
+wh-741: 1787; 1807; 1833; 1888
 wh-742: 1745; 1766; 1789; 1797
 wh-743: 1807; 100; 283
-wh-744: 1500; 1600; 1774
-wh-745: 12.5; 1515; 1865; 10.5
-wh-746: 1690; 1748; 1784; 1790
+wh-744: 1500; 1850
+wh-745: 12.5; 1501; 1866; 1950; 1960; 105; 2015; 21; 2024
+wh-746: 1715; 1751; 1772; 1784; 1789
 wh-747: 1632; 1683; 1689; 1690; 1704
-wh-748: 1689; 1721; 1748; 1751; 1755
-wh-749: 1694; 1726; 1729; 1759; 1763; 1778
-wh-750: 1712; 1749; 1762; 1778
-wh-751: 1751; 1772; 17; 11; 74,000
-wh-752: 1760; 1847
+wh-748: 1689; 1721; 1748; 1755
+wh-749: 1694; 1759; 1763; 1778
+wh-750: 1712; 1750; 1762; 1778
+wh-751: 1751; 1765; 1762; 1772; 17; 11
+wh-752: 1740; 1796; 1760; 1847
 wh-753: 22; 1765; 4; 1776; 3; 1783; 13
 wh-754: 4; 1776; 2
-wh-755: 19; 1775; 1781; 3; 1783
+wh-755: 19; 1775; 6; 1778; 1781; 3; 1783
 wh-756: 17; 1787; 21; 1788; 4; 1789; 15; 1791
 wh-757: 5; 1789; 14; 21; 1792; 9; 1799
 wh-758: 14; 1789; 98
-wh-759: 26; 1789; 5; 3; 1791; 17
-wh-760: 17; 1793; 27; 1794; 9; 40,000; 50,000
-wh-761: 6; 1758; 27; 1793; 1794; 28
-wh-762: 15; 1769; 9; 10; 1799; 18; 1804; 5; 1821
-wh-763: 1803; 20; 1815; 900,000; 1.7
-wh-764: 1800; 1801; 21; 1804; 1807; 2,281
-wh-765: 18; 1815; 72,000; 68,000
-wh-766: 1814; 9; 1815
-wh-767: 22; 1791; 29; 1793; 4; 1794; 1; 1804
-wh-768: 1743; 1801; 7; 1803
-wh-769: 1808; 9; 1824; 1826
-wh-770: 24; 1783; 7; 1819; 17; 1830
+wh-759: 20; 26; 1789; 5; 3; 1791; 17
+wh-760: 17; 1793; 27; 1794; 9; 40,000
+wh-761: 1758; 27; 1793; 5; 1794; 28
+wh-762: 15; 1769; 9; 10; 1799; 18; 1804; 22; 1815; 5; 1821
+wh-763: 1803; 2; 1805; 16; 19; 1813; 18; 20; 1815; 800,000; 1 million
+wh-764: 1800; 1801; 21; 1804; 2,281
+wh-765: 18; 1815; 4; 30; 22,000; 24,000; 34,000; 40,000
+wh-766: 1814; 1815
+wh-767: 1791; 1793; 1803; 1804
+wh-768: 1743; 1794; 1801; 1803
+wh-769: 1808; 1810; 1824; 1826
+wh-770: 1783; 1819; 1830
 wh-771: 25; 1778; 12; 1817; 28; 1821; 17; 1850
-wh-772: 16; 1810; 15,000; 1811; 1815; 27; 1821
-wh-773: 12; 1848; 24; 13; 1849
-wh-774: 1799; 1859
-wh-775: 1852
-wh-776: 1760; 1840
-wh-777: 1560; 1767; 1750; 1850
-wh-778: 1200; 1801; 2.75; 3.6
-wh-779: 25; 1698; 1712; 5; 1769
+wh-772: 16; 1810; 24; 27; 1821
+wh-773: 12; 1848; 24; 27; 13; 1849
+wh-774: 1689; 1810; 1859
+wh-775: 1790s; 1861; 1871; 1918
+wh-776: 1760; 1840; 46; 12; 1780
+wh-777: 1560; 1767; 1750; 1850; 5.7; 16.6; 22
+wh-778: 12; 1750; 1830; 1801; 3.6
+wh-779: 1; 25; 1698; 1712; 5; 1769
 wh-780: 19; 1736; 5; 1769; 1; 1775; 25; 1819
-wh-781: 1764; 1767; 1770; 8; 120
-wh-782: 1715; 1721; 1771; 1835
-wh-783: 10.2; 1800; 1842; 87.7; 1863; 18; 2015
-wh-784: 17; 1855; 11; 13; 1856; 1878
-wh-785: 1603; 1604; 27; 1825; 1827; 15; 1830
-wh-786: 1829; 14; 48
-wh-787: 23; 1759; 17; 1761; 180
-wh-788: 1851; 30; 1950; 55; 2018; 5,000; 2025
-wh-789: 1833; 1842; 160; 2020; 70
-wh-790: 1802; 1833; 1847
-wh-791: 1811; 20; 1812; 1813; 17
-wh-792: 1799; 1800; 1825; 29; 1871
-wh-793: 5; 1818; 1849; 1867; 14; 1883
-wh-794: 29; 8; 1847; 1848; 1850
+wh-781: 1764; 1770; 8; 120
+wh-782: 1717; 1721; 1771; 1833
+wh-783: 1842; 292; 1913; 2024
+wh-784: 17; 1855; 11; 13; 1856; 1858; 1878
+wh-785: 1556; 21; 1804; 27; 1825; 15; 1830
+wh-786: 1829; 14; 1862
+wh-787: 23; 1759; 17; 1761; 1776
+wh-788: 1851; 1950; 45; 2025; 5,000
+wh-789: 1802; 1833; 1842; 138; 2024
+wh-790: 22 June 1802; 29 August 1833; 6 June 1844; 8 June 1847
+wh-791: 1811; 1812; 1813; 17; 1816
+wh-792: 1799; 1800; 1824; 1871; 1884; 1948
+wh-793: 1818; 1848; 1867; 1883
+wh-794: 29; 8; 1847; 1848; 1850; 23
 wh-795: 1827
 wh-796: 1870; 1914; 1915
-wh-797: 26; 1881; 4; 1882; 5,221; 1912
-wh-798: 1832; 1833; 1837; 24; 1844
-wh-799: 1802; 17; 1807; 1838; 19; 1843
-wh-800: 25; 1859; 17; 1869; 1875; 164
+wh-797: 1881; 4; 1882; 1910; 1930
+wh-798: 1833; 1837; 24; 1844; 27; 1866
+wh-799: 17; 1807; 1838; 1843
+wh-800: 25; 1859; 17; 1869; 1875; 26; 1956
 wh-801: 1648; 1861; 1871
 wh-802: 26; 1859; 17; 1861; 20; 1870
 wh-803: 4; 1807; 11; 1860; 26; 2; 1882

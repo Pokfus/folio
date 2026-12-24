@@ -1770,7 +1770,13 @@ const SETTINGS = {
     check("progress splits learned, first studied and untouched cards without double counting",
       labels.includes("Learned this session · 1 card") && labels.includes("First studied this session · 2 cards") &&
       labels.includes("Not yet studied · " + (group.all.length - 3).toLocaleString("en-GB") + " cards"), JSON.stringify(labels));
-    const first = bar.locator("button.sc-seen-new");
+    const proportional = await bar.locator(".sc-prog-track").evaluate((track) => {
+      const width = track.getBoundingClientRect().width;
+      const parts = [...track.children], total = parts.reduce((sum, el) => sum + Number(el.style.flexGrow), 0);
+      return parts.every((el) => Math.abs(el.getBoundingClientRect().width - width * Number(el.style.flexGrow) / total) < 0.02);
+    });
+    check("even one card takes exactly its share of the progress bar", proportional);
+    const first = bar.locator(".sc-seg.sc-seen-new");
     await first.evaluate((el) => el.click());
     check("a progress segment explains its count", await page.locator(".info-bubble").textContent() === "First studied this session · 2 cards");
     await page.keyboard.press("Escape");
