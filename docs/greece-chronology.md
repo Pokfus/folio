@@ -1248,19 +1248,25 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | First Macedonian War: Start | 214 BCE, Philip V attacks Apollonia | Livy, History of Rome 24.40 and 29.12, trans. Frank Gardner Moore, Loeb Classical… (`gr-850`) |
 | First Macedonian War: Aetolian pact | 212 or 211 BCE, Rome gains a Greek ally | Manfredi Zanin, “Trattato romano-etolico,” Axon 1, no. 2 (2017) (`gr-850`) |
 | First Macedonian War: End | 205 BCE, Peace of Phoenice | Maurice Holleaux, “Rome and Macedon: Philip against the Romans,” in The Cambridge… (`gr-850`) |
-| Philip V: Reigned | 221 – 179 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
-| Philip V: Aetolian war | 220 – 217 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
-| Philip V: Defeated | 197 BCE | Jona Lendering, “Philip V,” Livius.org, last modified 8 September 2020, (`gr-851`) |
-| Second Macedonian War: Start | 200 BCE | Polybius, Histories 16.1–10 and 16.25–27, trans. W. R. Paton, Loeb Classical Library,… (`gr-852`) |
-| Second Macedonian War: End | 197 BCE | Polybius, Histories 16.1–10 and 16.25–27, trans. W. R. Paton, Loeb Classical Library,… (`gr-852`) |
-| Battle of Cynoscephalae | 197 BCE | Jona Lendering, “Cynoscephalae (197 BCE),” Livius.org, last modified 8 September 2020, (`gr-853`) |
-| Titus Quinctius Flamininus: Birth | c. 229 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
-| Titus Quinctius Flamininus: Consul | 198 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
-| Titus Quinctius Flamininus: Isthmus | 196 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
-| Titus Quinctius Flamininus: Death | 174 BCE | Plutarch, Life of Flamininus 12–13 and 16, in Parallel Lives, vol. 10, trans.… (`gr-854`) |
-| freedom of the Greeks: Tyre decree | 315 BCE | Diodorus Siculus, Library of History 19.61–62, trans. Russel M. Geer, Loeb Classical… (`gr-855`) |
-| freedom of the Greeks: Ptolemy, Isthmus | 308 BCE | Diodorus Siculus, Library of History 19.61–62, trans. Russel M. Geer, Loeb Classical… (`gr-855`) |
-| freedom of the Greeks: Rome proclaims | 196 BCE | Diodorus Siculus, Library of History 19.61–62, trans. Russel M. Geer, Loeb Classical… (`gr-855`) |
+| Philip V: Birth | c. 238 BCE, the year is disputed | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-851`) |
+| Philip V: Accession | 221 BCE (age 17) | Polybius, Histories 4.5, 4.25 and 4.77, trans. Evelyn S. Shuckburgh (London: Macmillan,… (`gr-851`) |
+| Philip V: Sacked Thermum | 218 BCE | Polybius, Histories 5.9, 5.104 and 7.11–12, trans. Evelyn S. Shuckburgh (London:… (`gr-851`) |
+| Philip V: Beaten by Rome | 197 BCE, Cynoscephalae | Maurice Holleaux, “Rome and Macedon: The Romans against Philip,” in The Cambridge… (`gr-851`) |
+| Philip V: Death | 179 BCE, Amphipolis | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-851`) |
+| Second Macedonian War: Start | 200 BCE, Athens and Rome declare war | Maurice Holleaux, “Rome and Macedon: The Romans against Philip,” in The Cambridge… (`gr-852`) |
+| Second Macedonian War: Aous pass | 198 BCE, Flamininus forces Philip back | Maurice Holleaux, “Rome and Macedon: The Romans against Philip,” in The Cambridge… (`gr-852`) |
+| Second Macedonian War: End | 197 BCE, Philip loses at Cynoscephalae | Maurice Holleaux, “Rome and Macedon: The Romans against Philip,” in The Cambridge… (`gr-852`) |
+| Second Macedonian War: Peace terms | 1,000 talents, all but five warships | Livy, History of Rome 33.30, trans. Canon Roberts (New York: E. P. Dutton, 1912),… (`gr-852`) |
+| Battle of Cynoscephalae: Date | 197 BCE, probably June | Maurice Holleaux, “Rome and Macedon: The Romans against Philip,” in The Cambridge… (`gr-853`) |
+| Titus Quinctius Flamininus: Birth | c. 229 BCE | Plutarch, Titus Flamininus 2 and 5, trans. Bernadotte Perrin, Loeb Classical Library,… (`gr-854`) |
+| Titus Quinctius Flamininus: Consul | 198 BCE, before he was 30 | Plutarch, Titus Flamininus 2 and 5, trans. Bernadotte Perrin, Loeb Classical Library,… (`gr-854`) |
+| Titus Quinctius Flamininus: Beat Philip V | 197 BCE, Cynoscephalae | Peter Thonemann, “From Flamininus to Augustus,” in The Hellenistic World: Using Coins as… (`gr-854`) |
+| Titus Quinctius Flamininus: Freed Greeks | 196 BCE, proclaimed at the Isthmian Games | Peter Thonemann, “From Flamininus to Augustus,” in The Hellenistic World: Using Coins as… (`gr-854`) |
+| Titus Quinctius Flamininus: War on Nabis | 195 BCE | A. M. Eckstein, “Nabis and Flamininus on the Argive Revolutions of 198 and 197 B.C.,”… (`gr-854`) |
+| Titus Quinctius Flamininus: Death | by 174 BCE | Livy, History of Rome 41.28, trans. Evan T. Sage and Alfred C. Schlesinger, Loeb… (`gr-854`) |
+| freedom of the Greeks: Tyre decree | 315 BCE, Antigonus I | Shane Wallace, “The Freedom of the Greeks in the Early Hellenistic Period (337–262 BC):… (`gr-855`) |
+| freedom of the Greeks: Ptolemy’s tour | 308 BCE, Corinth and Sicyon | Shane Wallace, “The Freedom of the Greeks in the Early Hellenistic Period (337–262 BC):… (`gr-855`) |
+| freedom of the Greeks: Rome’s promise | 196 BCE, at the Isthmian Games | Polybius, Histories 4.25 and 18.44–46, trans. Evelyn S. Shuckburgh (London: Macmillan,… (`gr-855`) |
 | Roman–Seleucid War: Start | 192 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 67–114, (`gr-856`) |
 | Roman–Seleucid War: End | 188 BCE | Edwyn Robert Bevan, The House of Seleucus, vol. 2 (London: Edward Arnold, 1902), 67–114, (`gr-856`) |
 | Battle of Magnesia: Date | 190 BCE | Livy, The History of Rome 37.39–45, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-857`) |
@@ -2323,10 +2329,10 @@ gr-847: 280; 279; 275; 272
 gr-848: 217; 168
 gr-849: 229; 228; 219
 gr-850: 214; 205
-gr-851: 221; 179; 218; 197
-gr-852: 200; 197
+gr-851: 221; 218; 197; 179
+gr-852: 200; 198; 197
 gr-853: 197
-gr-854: 198; 197; 195
+gr-854: 198; 197; 196; 195
 gr-855: 315; 308; 196
 gr-856: 192; 188
 gr-857: 190
