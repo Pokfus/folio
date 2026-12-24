@@ -44303,11 +44303,11 @@
   },
   "rm-916": {
    "answer": "feriae",
-   "title": "Feria",
-   "url": "https://en.wikipedia.org/wiki/Feria",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Feriae"
+   "title": "Roman festivals",
+   "url": "https://en.wikipedia.org/wiki/Roman_festivals",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-917": {
    "answer": "Saturnalia",
@@ -44371,11 +44371,11 @@
   },
   "rm-925": {
    "answer": "Augustales",
-   "title": "Sodales Augustales",
-   "url": "https://en.wikipedia.org/wiki/Sodales_Augustales",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Augustales"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "rm-926": {
    "answer": "consecratio",
@@ -44452,7 +44452,7 @@
    "status": "ok"
   },
   "rm-935": {
-   "answer": "fabula palliata",
+   "answer": "Roman comedy",
    "title": "Fabula palliata",
    "url": "https://en.wikipedia.org/wiki/Fabula_palliata",
    "via": "glossary",
@@ -44473,7 +44473,7 @@
    "status": "ok"
   },
   "rm-938": {
-   "answer": "satura",
+   "answer": "Roman satire",
    "title": null,
    "url": null,
    "via": null,
@@ -44917,17 +44917,11 @@
   },
   "rm-1000": {
    "answer": "Four Books of Architecture",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "I quattro libri dell'architettura",
-    "Ancient Roman architecture",
-    "Rome",
-    "Biblical canon",
-    "Etruscan architecture"
-   ]
+   "title": "I quattro libri dell'architettura",
+   "url": "https://en.wikipedia.org/wiki/I_quattro_libri_dell'architettura",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "cnh-502": {
    "answer": "Northern Yuan",
