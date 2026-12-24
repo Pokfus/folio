@@ -1758,10 +1758,10 @@ safe.
     eg-973  Egyptian fraction
     eg-974  Rhind Mathematical Papyrus
     eg-975  Moscow Mathematical Papyrus
-    eg-976  aroura
-    eg-977  Ancient Egyptian units of measurement
-    eg-978  Cubit
-    eg-979  Egyptian astronomy
+    eg-976  ancient Egyptian geometry
+    eg-977  ancient Egyptian units of measurement
+    eg-978  cubit
+    eg-979  ancient Egyptian astronomy
     eg-980  Egyptian civil calendar
     eg-981  Sothic cycle
     eg-982  Decan

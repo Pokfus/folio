@@ -87002,22 +87002,20 @@
    "status": "ok"
   },
   "eg-976": {
-   "answer": "aroura",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Aroura",
-   "suggestions": [
-    "Aroura (Xenakis)"
-   ]
+   "answer": "ancient Egyptian geometry",
+   "title": "Egyptian geometry",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_geometry",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-977": {
-   "answer": "Ancient Egyptian units of measurement",
+   "answer": "ancient Egyptian units of measurement",
    "title": "Ancient Egyptian units of measurement",
    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_units_of_measurement",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-978": {
    "answer": "cubit",
@@ -87027,11 +87025,12 @@
    "status": "ok"
   },
   "eg-979": {
-   "answer": "Egyptian astronomy",
+   "answer": "ancient Egyptian astronomy",
    "title": "Egyptian astronomy",
    "url": "https://en.wikipedia.org/wiki/Egyptian_astronomy",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-980": {
    "answer": "Egyptian civil calendar",

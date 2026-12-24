@@ -16714,7 +16714,8 @@ window.GLOSSARY = {
 "Ancient_Egyptian_architecture": "",
 "Ancient_Egyptian_column": "",
 "Rock-cut_temple": "",
-"Ancient_Egyptian_palace": ""
+"Ancient_Egyptian_palace": "",
+"Ancient_Egyptian_geometry": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33122,10 +33123,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rhind_Mathematical_Papyrus": ["Rhind Mathematical Papyrus","Rhind Papyrus","Ahmes Papyrus","Ahmose Papyrus"],
 "Moscow_Mathematical_Papyrus": ["Moscow Mathematical Papyrus","Moscow Papyrus","Golenishchev Mathematical Papyrus"],
 "Aroura": ["setat","arourae","arouras"],
-"Ancient_Egyptian_units_of_measurement": ["Egyptian units of measurement","Egyptian measures"],
-"Cubit": ["royal cubit","cubits"],
-"Egyptian_astronomy": ["ancient Egyptian astronomy"],
-"Ancient_Egyptian_calendar": ["Egyptian civil calendar","Egyptian calendar"],
+"Ancient_Egyptian_units_of_measurement": ["ancient Egyptian units of measurement","Egyptian units of measurement","Egyptian measures"],
+"Cubit": ["cubit","royal cubit","cubits"],
+"Egyptian_astronomy": ["ancient Egyptian astronomy","Egyptian astronomy"],
+"Ancient_Egyptian_calendar": ["Egyptian civil calendar","Egyptian calendar","ancient Egyptian calendar"],
 "Sothic_cycle": ["Sothic period","canicular year"],
 "Decan": ["decans"],
 "Water_clock": ["clepsydra","clepsydrae"],
@@ -36479,7 +36480,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Rock-cut_temple": ["rock temple","speos","hemispeos","rock-cut temples"],
 "Ancient_Egyptian_palace": ["Egyptian palace","royal palace of Egypt","per-aa"],
 "Lapis_lazuli": ["lapis lazuli","lapis"],
-"Bek_(sculptor)": ["Bek","Bak"]
+"Bek_(sculptor)": ["Bek","Bak"],
+"Ancient_Egyptian_geometry": ["ancient Egyptian geometry","Egyptian geometry"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49345,10 +49347,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Rhind_Mathematical_Papyrus": ["text","mathematics","papyrus","egypt"],
 "Moscow_Mathematical_Papyrus": ["text","mathematics","papyrus","egypt"],
 "Aroura": ["concept","measurement","agriculture","egypt"],
-"Ancient_Egyptian_units_of_measurement": ["concept","measurement","science","egypt"],
-"Cubit": ["concept","measurement","science","history"],
-"Egyptian_astronomy": ["concept","science","astronomy","egypt"],
-"Ancient_Egyptian_calendar": ["concept","calendar","science","egypt"],
+"Ancient_Egyptian_units_of_measurement": ["egypt","measurement","mathematics"],
+"Cubit": ["measurement","mathematics","architecture"],
+"Egyptian_astronomy": ["egypt","astronomy","science"],
+"Ancient_Egyptian_calendar": ["egypt","calendar","time"],
 "Sothic_cycle": ["concept","astronomy","calendar","egypt"],
 "Decan": ["concept","astronomy","egypt","time"],
 "Water_clock": ["technology","science","time"],
@@ -53555,7 +53557,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_architecture": ["egypt","architecture","practice"],
 "Ancient_Egyptian_column": ["egypt","architecture","object","temple"],
 "Rock-cut_temple": ["building","architecture","religion","egypt"],
-"Ancient_Egyptian_palace": ["building","architecture","government","egypt"]
+"Ancient_Egyptian_palace": ["building","architecture","government","egypt"],
+"Ancient_Egyptian_geometry": ["egypt","mathematics","science"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

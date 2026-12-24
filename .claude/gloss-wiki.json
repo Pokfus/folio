@@ -673,6 +673,7 @@
 "Ancient_Egyptian_funerary_texts":{"s":"ok"},
 "Ancient_Egyptian_furniture":{"s":"none","m":true},
 "Ancient_Egyptian_garden":{"s":"ok","t":"Gardens of ancient Egypt","m":true},
+"Ancient_Egyptian_geometry":{"s":"ok","t":"Egyptian geometry","m":true},
 "Ancient_Egyptian_house":{"s":"none","m":true},
 "Ancient_Egyptian_humour":{"s":"none","m":true},
 "Ancient_Egyptian_hymn":{"s":"none","m":true},

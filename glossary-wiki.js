@@ -26,6 +26,7 @@ window.GLOSSARY_WIKI = {
 "Ancient_Egyptian_army": "Military of ancient Egypt",
 "Ancient_Egyptian_clothing": "Clothing in ancient Egypt",
 "Ancient_Egyptian_garden": "Gardens of ancient Egypt",
+"Ancient_Egyptian_geometry": "Egyptian geometry",
 "Ancient_Egyptian_quarry": "Stone quarries of ancient Egypt",
 "Andokides_Painter": "Andokides (vase painter)",
 "Anglo-Maratha_wars": "Anglo-Maratha Wars",
