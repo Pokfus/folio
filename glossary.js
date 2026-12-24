@@ -19327,7 +19327,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cold_War": "1947–1991",
 "Iron_Curtain": "1945–1989",
 "Truman_Doctrine": "1947",
-"Marshall_Plan": "1948–1951",
+"Marshall_Plan": "1948–1952",
 "Berlin_Blockade": "1948–1949",
 "Dunkirk_evacuation": "1940",
 "Battle_of_Britain": "1940",
@@ -21938,7 +21938,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bracero_Program": "1942–1964",
 "Zoot_Suit_Riots": "1943",
 "United_States_Office_of_War_Information": "1942–1945",
-"Project_Y": "1943–1945",
+"Project_Y": "1942–1945",
 "European_theatre_of_World_War_II": "1939–1945",
 "Operation_Torch": "1942",
 "Utah_Beach": "6 June 1944",
@@ -24758,7 +24758,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Recession_of_1937–1938": "1937–1938",
 "Black_Cabinet": "from 1936",
 "United_States_declaration_of_war_on_Japan": "8 December 1941",
-"Manhattan_Project": "1942–1947"
+"Manhattan_Project": "1942–1947",
+"G.I._Bill": "22 June 1944",
+"Sun_Belt": "Named 1969",
+"Containment": "1947–1989",
+"Leapfrogging_(strategy)": "1943–1945"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36244,7 +36248,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "1932_United_States_presidential_election": ["Election of 1932","1932 election"],
 "Franklin_D._Roosevelt": ["FDR","Franklin Delano Roosevelt","Franklin Roosevelt"],
 "Selective_Training_and_Service_Act_of_1940": ["Selective Service Act of 1940","Burke–Wadsworth Act"],
-"Manhattan_Project": ["Manhattan Engineer District"]
+"Manhattan_Project": ["Manhattan Engineer District"],
+"Containment": ["containment"],
+"Marshall_Plan": ["European Recovery Program"],
+"Long_Telegram": ["Long Telegram"],
+"Truman_Doctrine": ["Truman Doctrine"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
