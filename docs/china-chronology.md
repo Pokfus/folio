@@ -1191,77 +1191,78 @@ BCE and the empire's end, the abdication of 12 February 1912 (`cnh-191`, `cnh-57
 |---|---|---|
 | the imperial state founded / ended | 221 BCE / 12 February 1912 | Chavannes; FRUS 1912 (`cnh-701`, `cnh-702`) |
 | Puyi expelled from the palace | 5 November 1924 | Sixth Tone; the Palace Museum (`cnh-702`) |
-| the eight-legged essay most widely written / suspended / dropped | c. 1450 – 1850 / 1663 / 1901 | Des Forges; Guo (`cnh-705`) |
-| the examinations abolished | 2 September 1905 | Bai and Jia (`cnh-706`; the year 1905 with `cnh-348`, `cnh-427`) |
-| the rule of avoidance: the Ming general rule / the Qing province ban / the lots reform | 1393 / 1655 / 1824 | Ho Ping-ti; Koss (`cnh-707`) |
-| the palace memorials: the earliest and latest kept | 1673 / 1911 | Qin and Gao (`cnh-708`) |
-| the Qing Ministry of Rites founded | 1631 | Keliher (`cnh-709`) |
-| the Great Qing code issued / recast / last revised | 1646 / 1740 / 1905 | Weimar; Ng and Palmer (`cnh-713`) |
-| mutilating punishments ended / the five reformed | 167 BCE / 24 April 1905 | Chavannes; Bourgon (`cnh-714`) |
+| the eight-legged essay most widely written / suspended / order to abolish | c. 1450 – 1850 / 1663, restored 1668 (the *Qingshi gao*) or 1669 (Guo) / 29 August 1901 | Des Forges; Guo (`cnh-705`) |
+| the examinations abolished | 2 September 1905 | Bai and Jia (`cnh-706`, `cnh-704`, `cnh-709`, `cnh-348`, `cnh-427`) |
+| the rule of avoidance: the Ming general rule / the Qing province ban / the lots reform | 1393 / 1655 / 1824 | Ho Ping-ti; Bó and Chen (`cnh-707`) |
+| the palace memorials: the earliest and latest kept / the return decree / the routine form dropped | 1673 / 1911 / 1722 / 1901 | Qin and Gao; the card's sources (`cnh-708`) |
+| the Qing Ministry of Rites founded / closed | 1631 / 20 July 1911 | Keliher; the card's sources (`cnh-709`) |
+| the censorate renamed Duchayuan / reformed | 1382 / 25 December 1906 | the card's sources (`cnh-710`) |
+| the Great Qing code first issued / final statutes / slicing ended / interim code | 1646 or 1647, historians differ / 1740 / 24 April 1905 / 1910 | the card's sources (`cnh-713`) |
+| mutilating punishments ended / slicing ended | 167 BCE / 24 April 1905 | Chavannes; Bourgon (`cnh-714`) |
 | the Yellow Registers compiled / the archive lost | 1381 – 1642 / 1645 | Zhang (`cnh-715`) |
 | lijin first collected / abolished | 3 October 1853 / 1 January 1931 | Beal; FRUS 1931 (`cnh-716`) |
-| the ting quota frozen | 1712 | Liu and Fei (`cnh-717`) |
-| the kaizhong proposed / silver accepted | 1370 / 1492 | An (`cnh-718`) |
+| corvée folded into the land tax / the ting quota frozen | from the 1520s / 1712 | the card's sources; Liu and Fei (`cnh-717`) |
+| the kaizhong proposed / the rate cut / silver accepted | 1370 / 1451 / 1492 | An; the card's sources (`cnh-718`) |
 | the ever-normal granaries / Wang Anshi's loans proposed / the price debate | c. 54 BCE / 1069 / 1748 | the *Hanshu*; Will and Wong (`cnh-719`) |
 | the weisuo: the commands split / the army counted | 1380 / 1392 | the *Mingshi* (`cnh-720`) |
-| the Green Standard Army in service / the count recorded | 1644 – 1911 / 1812 | Zheng; Mayers (`cnh-721`) |
-| the imperial examination: begun / abolished | 581 – 618 CE / 1905 | the card's sources (`cnh-704`) |
-| the border wall begun / the peace with Altan Khan | 1437 / 1571 | Yang et al. (`cnh-723`; 1571 with `cnh-781`) |
-| the Siyi Guan founded / renamed / merged | 1407 / 1644 / 1748 | Rong Fan (`cnh-724`) |
-| the Yu ji tu engraved / the copy carved | 1136 / 1142 | the Library of Congress (`cnh-726`) |
-| the Kaogong ji dated / appended | c. 500 – 400 BCE / c. 155 – 129 BCE | Wenren; Sivin (`cnh-727`) |
-| the Hall of Supreme Harmony: completed / renamed / burned / rebuilt | 1420 / 1645 / 1679 / 1695 | the Palace Museum (`cnh-728`) |
-| the Temple of Agriculture built / renovated / last ploughing / protected | 1420 / 1753 / 1906 / 2001 | the WMF; the *Mingshi* (`cnh-729`) |
-| the Eastern Depot founded / ended | 1420 / 1644 | Hucker; Tsai (`cnh-730`) |
-| the Imperial Household Department abolished / restored / seven offices / state funds | 1653 / 1661 / 1677 / 1857 | the Palace Museum (`cnh-731`) |
-| secret succession introduced / first used / last used | 1723 / 1735 / 1850 | Academia Sinica (`cnh-732`) |
-| the Dazexiang uprising began / ended | 209 BCE / 208 BCE | Chavannes (`cnh-734`, `cnh-717`) |
-| the Tiandihui founded / the uprising / the Hong Kong ban | c. 1761 – 1762 / 1787 / January 1845 | Wang and Kwok; ter Haar (`cnh-735`) |
-| the Shitong completed | 710 CE | CUHK (`cnh-736`) |
-| "standard histories" first used / the last presented | 552 – 555 CE / 1739 | Ng and Wang (`cnh-737`) |
-| the archive sacks sold / bought back / resold | c. 1921 / 1922 / 1929 | Ma; Ye and Esherick (`cnh-739`) |
-| the Qing History Project launched / the draft submitted / reported shelved | August 2002 / 2018 / 2023 | Guangming ribao; the CMP (`cnh-740`) |
-| the first charitable estate | 1049, or 1050 | FoAR; McDermott (`cnh-744`) |
-| one field, two masters in use | c. 1500 – 1949 | Palmer; Xu (`cnh-746`) |
-| the Shanxi merchants: grain for salt / the banks begin / heavy losses | 1370 / c. 1820 / 1911 | An; Morck and Yang (`cnh-747`; 1370 with `cnh-718`) |
-| the huiguan: firm evidence / the Beijing survey published | 1573 – 1619 / 1921 | Ho; Gamble (`cnh-748`) |
-| widow chastity: the honoured suicide / the shrine | 1435 / 1498 | Carlitz (`cnh-750`) |
-| the Marriage Law promulgated / the campaign / replaced | 1 May 1950 / March 1953 / 1 January 1981 | Hsi; the Library of Congress (`cnh-751`) |
-| foot binding began / banned / banned again / died out | c. 900 CE / 1898 / 1912 / c. 1850 – 1950 | Yodo; Gavrilets (`cnh-753`) |
-| the Three Character Classic's attributed author / its first record | 1223 – 1296 / 1508 | Kang and Lian (`cnh-754`) |
-| the mourning grades charted / in law | 168 BCE / 267 CE, or 196 CE | Goldin; Chen (`cnh-756`) |
-| the Chen Clan Hall built / the museum / protected | 1888 – 1894, or 1890 – 1894 / 1959 / 1988 | Bao and Huang (`cnh-757`) |
-| the calendar: the leap cycle / the year start fixed / reformed / the solar calendar | c. 600 – 400 BCE / 104 BCE / 1644 / 1912 | Chavannes; the Palace Museum (`cnh-760`) |
-| the Suiyuan shidan published | 1792 | Giles (`cnh-761`) |
-| Champa rice distributed | 1012 | the cited studies (`cnh-762`) |
-| the Classic of Tea written | c. 780 CE | Benn's reviewers (`cnh-763`) |
-| distilled spirit attested | 1330 | Hu Sihui, through Schottenhammer (`cnh-764`) |
-| the mandarin squares worn / the rules revised | 1391 – 1912 / 1527 | the *Mingshi*; Cammann (`cnh-765`) |
-| the Nanjing wall begun / completed / breached | 1366, or 1368 / 1393 / 19 July 1864 | the cited studies (`cnh-767`) |
-| the ward drums set / the code / the hours extended | c. 636 CE / 653 CE / 965 CE | the cited studies (`cnh-768`) |
-| the tai chi legend attested / the name / the simplified set / listed | 1669 / 1867 / 1956 / 17 December 2020 | Wile; the heritage centre (`cnh-770`) |
-| the 1953 census ordered / taken / published | 3 April 1953 / 30 June 1953 / 1 November 1954 | Orleans (`cnh-771`) |
-| Sichuan: the land order / the main influx / the settler rules | 1649 / 1671 – 1776 / 1690 | Huang (`cnh-772`) |
-| the ethnic classification: the field survey / the last group recognised / the list complete | 1954 / 1979 / July 1982 | Bulag; *The Paper* (`cnh-773`) |
-| the Ordos conquered / retaken / raiders enter / the peace | 215 BCE / 127 BCE / 1462 / 1571 | the *Shiji*; the cited articles (`cnh-777`; 1571 with `cnh-723`, `cnh-781`) |
-| the jimi prefectures introduced / undermined | 630 CE / 682 CE | the cited studies (`cnh-778`) |
-| the Rouran founded / destroyed | c. 402 CE / 552 – 555 CE | Kradin; the *Zhou shu* (`cnh-779`) |
-| the Shatuo fled east / ruled the north | 808 CE / 923 – 951 CE | Barenghi (`cnh-780`) |
-| the Manchu name / the throne taken / the rule ended | 12 November 1635 / 6 June 1644 / 12 February 1912 | Sun (`cnh-782`) |
-| the Panthay uprising / the north-west rising / the Ningxia region | 1856 – 1873 / 1862 / 25 October 1958 | the cited studies (`cnh-787`) |
-| the Great Mosque: the claimed founding / the rebuilding / protected | 742 CE (traditional) / 1392 / 1988 | the 2026 study (`cnh-788`) |
-| the Dian culture / the kingdom active / submitted | c. 700 BCE – 100 CE / c. 500 – 109 BCE / 109 BCE | Allard; Yao (`cnh-789`) |
-| the Miao revolt | 1795 – 1797 | the National Palace Museum (`cnh-790`) |
-| the Zhuang: the revolt / the first region / the region founded / renamed | 1052 / December 1952 / 5 March 1958 / 12 October 1965 | the cited studies (`cnh-791`) |
-| the Yi: chiefs replaced / the region / the reforms / the script approved | 1722 – 1736 (the reign) / 1 October 1952 / 1956 / 1 October 1980 | the cited studies (`cnh-792`) |
-| the Yue first named / the southern commanderies | 239 BCE / 214 BCE | Chavannes; Brindley (`cnh-793`) |
-| the tusi abolitions / the late grants | 1723 – 1735 / 1886 | the *Mingshi*; the cited studies (`cnh-794`) |
-| the Willow Palisade built / the new line / the migration ban | 1644 – 1681 / 1670 – 1681 / 1740 | Bulag; Sepe (`cnh-795`) |
-| the Lifan Yuan founded / renamed / diplomacy ceded / a ministry | 1636 / 1638 / 1861 / 1906 (reference works 1907) | Hu (`cnh-796`) |
-| the yeonhaengsa imposed / merged / the last sent / returned | 1637 / 1645 / 12 July 1894 / 25 May 1895 | the NIKH; FRUS 1895 (`cnh-797`) |
-| the Ming–Hồ War decided / invaded / the capitals fell / ended | 29 April 1406 / 19 November 1406 / January 1407 / 16 – 17 June 1407 | the Ming Shi-lu (`cnh-798`) |
-| the King of Na seal granted / found | 57 CE / 23 February 1784 | the Fukuoka museum (`cnh-799`) |
-| regional ethnic autonomy: the first region / promised / enacted / amended | 1947 / 1949 / 31 May 1984 / 28 February 2001 | the NPC (`cnh-800`) |
+| Green Standard Army (its data section) | CreatedFrom 1644, out of surrendered Ming troopsCalled upFrom 1673, some 400,000 against the Three FeudatoriesStrength661,671 men, in a count of 1812EndA name only by the revolution of 1911 | the card’s sources (`cnh-721`) |
+| the imperial examination: begun / abolished | 581 – 618 CE / 2 September 1905 | the card's sources (`cnh-704`) |
+| Nine Border Garrisons (its data section) | Dynasty1368 – 1644, under the MingWalls built1465 – 1487, the first large-scale buildingPeace madeApril 1571, with Altan KhanSoldiers380,000, later close to 600,000 | the card’s sources (`cnh-723`; 1571 with `cnh-781`; the wall of 1437 stands on `cnh-518`) |
+| Siyi Guan (its data section) | Founded1407, under the Hanlin AcademyRenamed1644, at the start of the QingMerged1748, with the hostel for envoysBegan withEight language bureaus | the card’s sources (`cnh-724`) |
+| Yu ji tu (its data section) | Engraved1136, in the fourth lunar monthCopy carved1142at ZhenjiangGrideach square 100 li a sideOther faceHua yi tu, China and foreign lands | the card’s sources (`cnh-726`) |
+| Kaogong ji (its data section) | Writtenc. 500 – 400 BCE, or about 200 years laterJoined to Zhoulic. 155 – 129 BCELost6 of its 28 chaptersIdeal capitalnine li square, three gates a side | the card’s sources (`cnh-727`) |
+| Hall of Supreme Harmony (its data section) | Completed1420Present name1645Rebuilt1695 or 1697, after a fire in 1679Size11 bays wide, 26.92 m high35.05 m with its terrace | the card’s sources (`cnh-728`) |
+| Temple of Agriculture (its data section) | Built1420Partly rebuilt1753 – 1755Last ploughing1906Protected2001 | the card’s sources (`cnh-729`) |
+| Eastern Depot (its data section) | Founded1420Rival opened1477, the Western DepotEnded1644, with the MingRun bya senior palace eunuch | the card’s sources (`cnh-730`) |
+| Imperial Household Department (its data section) | Replaced1653 – 1661, by 13 officesTook shape1677, with seven offices and three courtsLasted until1924, when Puyi left the Imperial CityStaff22,000 men and women at its height | the card’s sources (`cnh-731`) |
+| secret succession (its data section) | Heir first named1723, Hongli, the later Qianlong EmperorFirst enthroned18 October 1735, the Qianlong EmperorLast enthroned9 March 1850, the Xianfeng EmperorEdict keptBehind a plaque in the Palace of Heavenly Purity | the card’s sources (`cnh-732`) |
+| Dazexiang uprising (its data section) | Began9 August – 6 September 209 BCEEnded208 BCE, when Chen Sheng was killedRebels900 conscripts bound for YuyangNew state‘Enlarged Chu’, with its seat at Chen | the card’s sources (`cnh-734`, `cnh-717`) |
+| Tiandihui (its data section) | Founded1761 or 1762, on a widely accepted viewGreat risingDecember 1786 – 12 March 1788, on TaiwanColonial banJanuary 1845, in Hong KongEnglish nameThe Triads, or Heaven and Earth Society | the card’s sources (`cnh-735`) |
+| Shitong (its data section) | Author lived661 – 721 CETried to resign708 CE, from the court’s history officeCompleted710 CE, preface dated the second monthLength20 scrolls | the card’s sources (`cnh-736`) |
+| Twenty-Four Histories (its data section) | CoversThe legendary Yellow Emperor to 1644Last completedHistory of Ming, August 1739Earlier sets17 under the Song, 21 under the MingLengthOver 23 million characters | the card’s sources (`cnh-737`) |
+| Eight Thousand Sacks incident (its data section) | Left the palace1909, during repairs to the storehouseSoldWinter 1921, for 4,000 yuanBought backFebruary 1922, for 12,000 yuanTo an instituteMarch 1929 | the card’s sources (`cnh-739`) |
+| Qing History Project (its data section) | ApprovedAugust 2002Committee formed12 December 2002Draft handed inNovember 2018, in 105 volumesVeto reported7 November 2023 | the card’s sources (`cnh-740`) |
+| charitable estate (its data section) | First founded1049 or 1050, by Fan ZhongyanOwned byThe whole descent group in commonRents paid forRice, clothing, schooling, weddings and funeralsQing growthFrom three to 165 estates in Suzhou | the card’s sources (`cnh-744`) |
+| one field, two masters (its data section) | Grew popularc. 1500 – 1600, from the mid-MingEndedEarly 1950s, by land reformSubsoil holderDrew a fixed rent and paid the land taxTopsoil holderCould farm, rent out or sell the surface | the card’s sources (`cnh-746`) |
+| Shanxi merchants (its data section) | Grain for saltSixth lunar month of 1370, to feed Datong’s armyFirst bank1820s, Rishengchang, once a dye firmHeavy losses1911, when the banks were lootedBank townsPingyao, Qixian and Taigu | the card’s sources (`cnh-747`; 1370 with `cnh-718`) |
+| huiguan (its data section) | First hallsEarly Ming, in BeijingMerchant hallsFrom around the turn of the 17th centuryBeijing surveySeptember 1918 – December 1919, 413 halls countedMembersPeople from one province, prefecture or county | the card’s sources (`cnh-748`) |
+| widow chastity (its data section) | Shrine built1498, to the widow Qian of ChangshuRemarriage freed1 May 1950, by the Marriage LawAward ruleWidowed before 30 and still unmarried after 50Ming reward30 taels for an arch, and no labour service | the card’s sources (`cnh-750`) |
+| Marriage Law of 1950 (its data section) | Adopted13 April 1950In force1 May 1950Replaced1 January 1981BannedForced matches, concubinage, child betrothal | the card’s sources (`cnh-751`) |
+| foot binding (its data section) | Earliest findTomb of a woman who died in 1243Banned1660, 1898, 1905 and 1912, but it went onEndedc. 1850 – 1950, region by regionUsual ageAbout five or six years old | the card’s sources (`cnh-753`) |
+| Three Character Classic (its data section) | Credited toWang Yinglin, 1223 – 1296, now disputedLength356 lines of three charactersVocabularyAbout 500 different charactersOpening claimPeople are naturally good at birth | the card’s sources (`cnh-754`) |
+| five grades of mourning (its data section) | Silk chart168 BCE, from a tomb at MawangduiEntered lawBy 196 CE or in 267 CE: scholars differHeaviest gradeZhancui: three years, as for a fatherLightest gradeSima: three months, as for a third cousin | the card’s sources (`cnh-756`) |
+| Chen Clan Ancestral Hall (its data section) | Built1888 or 1890 – 1894Tablets counted1940 – 1941: more than 12,000Museum since1959Protected13 January 1988, as a national monument | the card’s sources (`cnh-757`) |
+| Chinese calendar (its data section) | Year start fixed104 BCE, under the HanQing reform1644, by a Jesuit’s Western methodSolar adopted2 January 1912, by Sun Yat-senTypeLunisolar: moon months, leap months added | the card’s sources (`cnh-760`) |
+| Suiyuan shidan (its data section) | AuthorYuan Mei, poet and gourmet (1716 – 1798)Published1792Contents12 sections, with 349 recipes by one countIts four heroesChicken, pork, fish and duck | the card’s sources (`cnh-761`) |
+| Champa rice (its data section) | Seed sent out1012, from Fujian to the Yangtze regionSpread abroadAcross western Japan, c. 1300 – 1450Ripening timeAbout 100 daysNamed afterChampa, a kingdom in present-day Vietnam | the card’s sources (`cnh-762`) |
+| Classic of Tea (its data section) | AuthorLu Yu (733 – 804 CE)Writtenc. 780 CE, by one datingLengthThree volumes, ten chaptersBest waterFrom mountains, then rivers, then wells | the card’s sources (`cnh-763`) |
+| baijiu (its data section) | In a court book1330, as alaji, for the Mongol courtMain grainSorghum, a key grain for about 750 yearsStarterQu, a mix of yeasts, moulds and bacteriaUsual strengthAbove 40% alcohol | the card’s sources (`cnh-764`) |
+| mandarin square (its data section) | First rules5 July 1391, under the MingQing rules1652, putting badges on an outer jacketIn use until1912, when the empire endedCreaturesBirds for civil officials, beasts for officers | the card’s sources (`cnh-765`) |
+| Nanjing City Wall (its data section) | Begun1366, or 1368 by another accountFinished1386, or 1393 with all four ringsStormed19 July 1864, after a mine breached itMain wall35.267 km (21.9 mi), 25.091 km standing | the card’s sources (`cnh-767`) |
+| ward-and-market system (its data section) | Drum lawAbout 636 CE, for the street curfewHours extended965 CE, Song markets until midnightWards108 in Chang’an, later 110, and two marketsCurfew penalty20 strokes for being out at night | the card’s sources (`cnh-768`) |
+| tai chi (its data section) | Chen Wangting1597 – 1664, often credited as founderSimplified form1956, by the state sports bureauUNESCO list17 December 2020PrincipleSoftness overcomes force, as yin and yang | the card’s sources (`cnh-770`) |
+| 1953 Chinese census (its data section) | Ordered3 April 1953Census momentMidnight at the end of 30 June 1953Results issued1 November 1954Mainland count582.6 million people | the card’s sources (`cnh-771`) |
+| Huguang fills Sichuan (its data section) | War and ruin1633 – 1681Land order1649Main influx1671 – 1776, by one accountSettlersFrom more than ten provinces | the card’s sources (`cnh-772`) |
+| Ethnic Classification Project (its data section) | Names reportedOver 400, in the census of 1953Field survey1954Last recognisedThe Jino, 1979Official list56: the Han and 55 minorities | the card’s sources (`cnh-773`) |
+| Ordos Loop (its data section) | First taken215 BCE, by the QinRetaken127 BCE, by the HanMongols enterFirst lunar month, 1462PeaceApril 1571, with the Ming | the card’s sources (`cnh-777`; 1571 with `cnh-723`, `cnh-781`) |
+| jimi system (its data section) | First case618 CEFully set up630 CEOfficial countAbout 800 prefectures, 738 CEMeaningHorse’s bridle and ox’s halter | the card’s sources (`cnh-778`) |
+| Rouran Khaganate (its data section) | State founded402 CEDefeated429 CE, by the Northern WeiTribute promised478 CEDestroyed552 – 555 CE, by the Türks | the card’s sources (`cnh-779`) |
+| Shatuo (its data section) | Joined the Tang808 CEFirst dynasty923 CE, the Later TangThird dynastyEnded 951 CE, the Later HanClan surnameZhuxie, then Li by imperial gift | the card’s sources (`cnh-780`) |
+| Manchu people (its data section) | Named12 November 1635, by Hong TaijiTook Beijing6 June 1644, founding Qing rule thereRule ended12 February 1912Population10,423,303 in mainland China, 2020 census | the card’s sources (`cnh-782`) |
+| Hui people (its data section) | Major rising1856 – 1873In YunnanRegion founded25 October 1958Population11,377,914 in China (2020 census)Faith and speechIslam; mostly local Chinese | the card’s sources (`cnh-787`) |
+| Great Mosque of Xi'an (its data section) | Claimed founding742 CE, on a disputed stone tabletGreat rebuildingFrom 1392Protected1988, as a national monumentLayoutChinese courtyards in a line toward Mecca | the card’s sources (`cnh-788`) |
+| Dian kingdom (its data section) | Activec. 500 – 109 BCE, by one studyRoyal seal given109 BCE, by Emperor Wu of HanSeal unearthedDecember 1956Known forBronze drums and cowrie containers | the card’s sources (`cnh-789`) |
+| Miao people (its data section) | Major revolt1795 – 1797In western HunanPopulation11,067,929 in China (2020 census)Main groupsHmu, Qho Xiong, A Hmao and HmongHeartlandGuizhou, Hunan, Yunnan and Sichuan | the card’s sources (`cnh-790`) |
+| Zhuang people (its data section) | Great revolt1052led by Nong ZhigaoRegion founded5 March 1958GuangxiName rewritten12 October 1965Population19,568,546China, 2020 census | the card’s sources (`cnh-791`) |
+| Yi people (its data section) | Region founded1 October 1952LiangshanSlavery endedFrom 1956by the Democratic ReformsScript approved1 October 1980SichuanPopulation9,830,327China, 2020 census | the card’s sources (`cnh-792`) |
+| Baiyue (its data section) | Name in useFrom the 3rd century BCEQin conquest214 BCEmade into three commanderiesMeaning‘The Hundred Yue’HomelandSouthern China and northern Vietnam | the card’s sources (`cnh-793`) |
+| tusi (its data section) | BeganUnder the Yuan dynastyAbolition drive1723 – 1735under the Yongzheng emperorLate grants1886YunnanRanksFive grades of title under the Ming | the card’s sources (`cnh-794`) |
+| Willow Palisade (its data section) | Old line1654 in the west, 1672 in the eastNew lineBy 1683gates dated 1681Full ban1740, on Han civilian migrationLengthAbout 1,300 km (808 miles) | the card’s sources (`cnh-795`) |
+| Lifan Yuan (its data section) | Founded1636, as the Mongol OfficeRenamed1638, as the Lifan YuanBecame ministry6 November 1906, by imperial edictRankLevel with the Six Boards | the card’s sources (`cnh-796`) |
+| yeonhaengsa (its data section) | Imposed1637, by the peace treaty with the QingMerged1645, into one regular embassy a yearLast sent12 July 1894, from Seoulits last members home on 25 May 1895SizeOften more than 300 people | the card’s sources (`cnh-797`) |
+| Ming–Hồ War (its data section) | War decided29 April 1406Invaded19 November 1406Capitals fell20 and 26 January 1407Ended16–17 June 1407with the capture of Hồ Quý Ly and his sons | the card’s sources (`cnh-798`) |
+| King of Na gold seal (its data section) | Granted57 CE, in the standard viewFound12 April 178423rd day of the second month, old calendarMaterialAbout 95% gold, 108.7 gramsHandleA coiled snake | the card’s sources (`cnh-799`) |
+| regional ethnic autonomy (its data section) | First region1 May 1947Inner MongoliaLaw adopted31 May 1984In force 1 October 1984Law amended28 February 2001Areas155, at the end of 2003five regions, 30 prefectures, 120 counties | the card’s sources (`cnh-800`) |
 
 ## Land, trade and money, philosophy and religion (the ninth hundred)
 
@@ -1641,8 +1642,8 @@ cnh-648: 1883; 1942; 1944; 1946
 cnh-674: 1907; 1959; 1969; 1971
 cnh-677: 1921; 1976; 1981; 2008
 cnh-678: 1904; 1978; 1981; 1989; 1997
-cnh-733: 442; 466; 476; 490
-cnh-781: 1550; 1571; 1578
+cnh-733: 442; 441; 466; 476; 485; 490
+cnh-781: 1507; 1508; 1571; 1578; 1582
 cnh-805: 1521; 1578; 1595
 cnh-824: 1245; 1295; 1330
 cnh-828: 551; 500; 479
@@ -1856,83 +1857,97 @@ cnh-697: 1990; 1991; 1996
 cnh-698: 1949; 1993; 2008; 2016
 cnh-699: 1992; 2026
 cnh-700: 1943; 1951; 1952; 1971
-cnh-701: 221; 1912
-cnh-702: 221; 1912; 1924
+cnh-701: 221; 1644; 1912
+cnh-702: 221; 690; 1912; 1924
 cnh-704: 581; 618; 1905
 cnh-705: 1450; 1850; 1663; 1901
 cnh-706: 1368; 1905
 cnh-707: 202; 220; 1393; 1655; 1824
-cnh-708: 1673; 1911
-cnh-709: 1631; 1905
-cnh-710: 221; 1912
-cnh-713: 1646; 1740; 1905
+cnh-708: 1673; 1911; 1722; 1901
+cnh-709: 581; 618; 1631; 1905; 1911
+cnh-710: 221; 1912; 1382; 1906
+cnh-712: 1304; 1894
+cnh-713: 1646; 1647; 1740; 436; 1905; 1910
 cnh-714: 167; 1905
 cnh-715: 1381; 1642; 1645
-cnh-716: 1853; 1931
-cnh-717: 209; 1712
-cnh-718: 1370; 1492
+cnh-716: 1853; 1931; 1890
+cnh-717: 1520
 cnh-719: 54; 1069; 1748
 cnh-720: 1368; 1644; 1380; 1392
-cnh-721: 1644; 1911; 1812
-cnh-723: 1368; 1644; 1437; 1571
+cnh-721: 1644; 1673; 1812; 1911
+cnh-722: 214; 141; 87; 1368; 1644; 2012
+cnh-723: 1368; 1644; 1465; 1487; 1571
 cnh-724: 1407; 1644; 1748
-cnh-726: 1136; 1142
-cnh-727: 500; 400; 155; 129
-cnh-728: 1420; 1645; 1679; 1695
-cnh-729: 1420; 1753; 1906; 2001
-cnh-730: 1420; 1644
-cnh-731: 1653; 1661; 1677; 1857
+cnh-725: 1793; 1816; 1873
+cnh-726: 1136; 1142; 100
+cnh-727: 500; 400; 200; 155; 129
+cnh-728: 1420; 1645; 1695; 1697; 1679
+cnh-729: 1420; 1753; 1755; 1906; 2001
+cnh-730: 1420; 1477; 1644
+cnh-731: 1653; 1661; 1677; 1924
 cnh-732: 1723; 1735; 1850
-cnh-734: 209; 208
-cnh-735: 1761; 1762; 1787; 1845
-cnh-736: 710; 661; 721
-cnh-737: 552; 555; 1739
-cnh-739: 1921; 1922; 1929
-cnh-740: 2002; 2018; 2023
-cnh-744: 1049; 1050
+cnh-734: 209; 208; 900
+cnh-735: 1761; 1762; 1786; 1788; 1845
+cnh-736: 661; 721; 708; 710
+cnh-737: 1644; 1739
+cnh-739: 1909; 1921; 1922; 1929
+cnh-740: 2002; 2018; 105; 2023
+cnh-744: 1049; 1050; 165
 cnh-745: 1368; 1911
-cnh-746: 1500; 1949
+cnh-746: 1500; 1600; 1950
 cnh-747: 1370; 1820; 1911
-cnh-748: 1573; 1619; 1921
-cnh-750: 1435; 1498
-cnh-751: 1950; 1953; 1981
-cnh-753: 900; 1898; 1912; 1850; 1950
-cnh-754: 1223; 1296; 1508
-cnh-756: 168; 267; 196
-cnh-757: 1888; 1890; 1894; 1959; 1988
-cnh-760: 600; 400; 104; 1644; 1912
-cnh-761: 1792
-cnh-762: 1012
-cnh-763: 780
-cnh-764: 1330
-cnh-765: 1391; 1912; 1527
-cnh-766: 1368; 1911; 2003
-cnh-767: 1366; 1368; 1393; 1864
-cnh-768: 636; 653; 965
-cnh-769: 762; 2008
-cnh-770: 1669; 1867; 1956; 2020
+cnh-748: 1918; 1919; 413
+cnh-749: 1685; 360; 1720
+cnh-750: 1498; 1950
+cnh-751: 1950; 1981
+cnh-752: 1950
+cnh-753: 1243; 1660; 1898; 1905; 1912; 1850; 1950
+cnh-754: 1223; 1296; 356; 500
+cnh-755: 300; 200; 168
+cnh-756: 168; 196; 267
+cnh-757: 1888; 1890; 1894; 1940; 1941; 1959; 1988
+cnh-758: 2008
+cnh-759: 1914
+cnh-760: 104; 1644; 1912
+cnh-761: 1716; 1798; 1792; 349
+cnh-762: 1012; 1300; 1450; 100
+cnh-763: 733; 804; 780
+cnh-764: 1330; 750
+cnh-765: 1391; 1652; 1912
+cnh-766: 1368; 1911; 805; 1990; 539; 2004
+cnh-767: 1366; 1368; 1386; 1393; 1864
+cnh-768: 636; 965; 108; 110
+cnh-769: 762; 1102; 1106; 2008
+cnh-770: 1597; 1664; 1956; 2020
 cnh-771: 1953; 1954
-cnh-772: 1649; 1671; 1776; 1690
-cnh-773: 1953; 1954; 1979; 1982
+cnh-772: 1633; 1681; 1649; 1671; 1776
+cnh-773: 400; 1953; 1954; 1979
+cnh-774: 2020
+cnh-775: 164
+cnh-776: 495; 1996; 1998; 2015
 cnh-777: 215; 127; 1462; 1571
-cnh-778: 630; 682
-cnh-779: 402; 552; 555
+cnh-778: 618; 630; 800; 738
+cnh-779: 402; 429; 478; 552; 555
 cnh-780: 808; 923; 951
-cnh-782: 1635; 1644; 1912
-cnh-787: 1856; 1873; 1862; 1958
+cnh-782: 1635; 1644; 1912; 2020
+cnh-783: 1951; 1959
+cnh-784: 2020
+cnh-785: 1759; 1884; 1955; 2020
+cnh-786: 1921; 1955; 2020
+cnh-787: 1856; 1873; 1958; 2020
 cnh-788: 742; 1392; 1988
-cnh-789: 700; 100; 500; 109
-cnh-790: 1795; 1797
-cnh-791: 1052; 1952; 1958; 1965
-cnh-792: 1722; 1736; 1952; 1956; 1980
-cnh-793: 239; 214
+cnh-789: 500; 109; 1956
+cnh-790: 1795; 1797; 2020
+cnh-791: 1052; 1958; 1965; 2020
+cnh-792: 1952; 1956; 1980; 2020
+cnh-793: 214
 cnh-794: 1723; 1735; 1886
-cnh-795: 1644; 1681; 1670; 1740
-cnh-796: 1636; 1638; 1861; 1906
-cnh-797: 1637; 1645; 1894; 1895
+cnh-795: 1654; 1672; 1683; 1681; 1740; 808
+cnh-796: 1636; 1638; 1906
+cnh-797: 1637; 1645; 1894; 1895; 300
 cnh-798: 1406; 1407
 cnh-799: 57; 1784
-cnh-800: 1947; 1949; 1984; 2001
+cnh-800: 1947; 1984; 2001; 155; 2003; 120
 cnh-801: 750; 1100; 960; 1127
 cnh-802: 533; 544
 cnh-803: 7000; 5300; 5000

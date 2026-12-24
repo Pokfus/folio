@@ -868,6 +868,40 @@
     "gr-697": ["Metacom"],
     "gr-698": ["Council"],
     "gr-700": ["Hegemon_system", "Council"],
+    "gr-701": ["Historiē"],
+    "gr-718": ["Historiē"],
+    "gr-702": ["Cleopatra_VII"],
+    "gr-703": ["Pausanias"],
+    "gr-704": ["Hecataeus_of_Miletus"],
+    "gr-706": ["Anaximenes"],
+    "gr-708": ["Anaximenes"],
+    "gr-710": ["Abydos,_Egypt"],
+    "gr-712": ["Battle_of_Mycale", "Battle_of_Lade"],
+    "gr-714": ["Phrygian_language"],
+    "gr-716": ["Saguntum"],
+    "gr-717": ["Water"],
+    "gr-719": ["Embassy"],
+    "gr-731": ["Balkan_campaign_(World_War_II)"],
+    "gr-726": ["Thailand", "Oiran"],
+    "gr-729": ["Scale_(zoology)"],
+    "gr-743": ["Ring_shout"],
+    "gr-744": ["Starets"],
+    "gr-753": ["Cleopatra_VII"],
+    "gr-749": ["Historiē"],
+    "gr-755": ["Battle_of_Heraclea"],
+    "gr-772": ["Menes", "Battle_of_Heraclea"],
+    "gr-775": ["Cleopatra_VII", "Berenice_Troglodytica"],
+    "gr-770": ["Gaul"],
+    "gr-776": ["Battle_of_Heraclea"],
+    "gr-777": ["Order_of_Assassins", "Berenice_Troglodytica"],
+    "gr-784": ["Demetrius_I_Poliorcetes"],
+    "gr-787": ["Brennus_(leader_of_the_Senones)", "Battle_of_Thermopylae"],
+    "gr-788": ["Brennus_(leader_of_the_Senones)"],
+    "gr-792": ["Starets", "State_of_Palestine"],
+    "gr-793": ["Berenice_Troglodytica"],
+    "gr-794": ["Roman-Seleucid_War"],
+    "gr-795": ["Olympic_truce", "Achaeans", "Battle_of_Thermopylae"],
+    "gr-799": ["Leonidas_I", "Agesilaus_II"]
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
@@ -1121,6 +1155,17 @@
     "us-691": ["Crop"],
     "us-695": ["Bernard_Montgomery"],
     "us-696": ["Helen_of_Troy"], "us-697": ["Federation"], "us-698": ["Florence"], "us-699": ["Malta"], "us-700": ["Terence"],
+    "us-701": ["Federation"], "us-702": ["Council"], "us-704": ["Cell_(biology)"], "us-705": ["Henry_Clay"],
+    "us-707": ["Guangzhou", "Democratic_Party_(United_States)"], "us-708": ["Continental_Congress"], "us-710": ["Federation"], "us-711": ["Latin"],
+    "us-712": ["Argument_(logic)"], "us-713": ["Myth"], "us-716": ["Bird"], "us-719": ["African_Union"], "us-720": ["Leonidas_I"],
+    "us-721": ["George_Washington", "Kansas_(state)"], "us-722": ["White_movement"], "us-728": ["Skeleton"], "us-729": ["Jamaica"],
+    "us-733": ["Abraham"], "us-734": ["Hector", "Israel", "Horace"], "us-735": ["France"], "us-737": ["Wheel"], "us-740": ["Salem", "Chile"],
+    "us-741": ["Guangzhou"], "us-743": ["Mount_Ida"], "us-748": ["Delos", "House_of_Commons_of_the_United_Kingdom"], "us-750": ["Council"],
+    "us-751": ["John_Marshall"], "us-752": ["Mahan", "Indirect_rule"], "us-753": ["San_Juan", "Santiago", "Maine"], "us-754": ["Maine"],
+    "us-760": ["Latin", "Indian_reservation"], "us-767": ["San_Juan"], "us-769": ["York"], "us-770": ["Huns"], "us-771": ["Guangzhou"],
+    "us-773": ["Savanna"], "us-775": ["Savanna"], "us-778": ["United_States_House_of_Representatives"], "us-779": ["United_States_Congress"],
+    "us-780": ["Indian_reservation"], "us-782": ["Anderson_shelter"], "us-784": ["Wall_Street"], "us-788": ["Hostis", "Untouchability"],
+    "us-791": ["Chōnin"], "us-792": ["Plough"], "us-797": ["Colony"], "us-799": ["Water"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
@@ -1175,6 +1220,16 @@
     "cnh-688": ["State_Council_of_Joseon", "Republic"], "cnh-692": ["Council", "Republic"], "cnh-693": ["Tao"],
     "cnh-694": ["Yuan_dynasty", "White_Terror_(Russia)"], "cnh-695": ["National_Security_Act_(South_Korea)", "The_Emergency_(India)"],
     "cnh-697": ["Memorial_(society)"], "cnh-698": ["Common_sunflower"], "cnh-700": ["Republic"],
+    "cnh-702": ["Earth"], "cnh-703": ["Economic_model"], "cnh-704": ["Cell_(biology)"], "cnh-705": ["Mungwa"],
+    "cnh-706": ["Mungwa"], "cnh-708": ["Rescript_(Roman_law)"], "cnh-709": ["Mungwa", "Libu"], "cnh-710": ["Roman_censor"],
+    "cnh-721": ["Sangmin", "Hatamoto"], "cnh-724": ["Sangmin", "Academy"], "cnh-727": ["Greek_altar"],
+    "cnh-729": ["Greek_altar"], "cnh-731": ["Privy_purse_in_India"], "cnh-733": ["Russian_invasion_of_Manchuria"],
+    "cnh-741": ["Sangmin"], "cnh-744": ["Hanyang", "Republic"], "cnh-745": ["Sangmin", "Gold", "Silver"],
+    "cnh-747": ["Treaty"], "cnh-748": ["Greek_altar"], "cnh-750": ["Roman_censor", "Republic"], "cnh-751": ["Federation"],
+    "cnh-752": ["Sangmin", "Republic"], "cnh-754": ["Earth"], "cnh-757": ["Greek_altar"], "cnh-758": ["Republic"],
+    "cnh-760": ["Republic"], "cnh-761": ["Bird", "Cucumber"], "cnh-765": ["Roman_censor", "Silver", "Horse"],
+    "cnh-770": ["Republic"], "cnh-771": ["Republic"], "cnh-773": ["Republic"], "cnh-780": ["Eastern_Han", "Zhiyi"],
+    "cnh-783": ["Republic"], "cnh-785": ["Dominion"], "cnh-786": ["Republic"], "cnh-792": ["Sangmin"], "cnh-795": ["Kaiyuan_era"],
     "cnh-484": ["Impressment"], "cnh-486": ["Impressment"], "cnh-490": ["Sangmin", "Tao"],
     "cnh-427": ["Academy"], "cnh-459": ["Academy"], "cnh-483": ["Overseer"], "cnh-429": ["Kunlun"], "cnh-495": ["Prologue"],
     "cnh-474": ["Water"],
@@ -7001,6 +7056,7 @@
     if (_infoAnchor) { _infoAnchor.setAttribute("aria-expanded", "false"); _infoAnchor = null; }
   }
   function infoBubbleHTML(kind, id, anchor) {
+    if (kind === "progress") return '<b>' + esc(anchor.getAttribute("aria-label")) + '</b>';
     const c = cardById(id);
     if (kind === "stars") {
       const d = c ? cardDifficultyShown(c) : null;
@@ -7047,6 +7103,7 @@
     // a day's bubble is three short rows, so it is only as wide as its words (Oct 2026, on request:
     // "a lot of empty space on the right") — the class is on before the width is measured below
     if (anchor.dataset.info === "day") b.classList.add("ib-fit");
+    if (anchor.dataset.info === "progress") b.classList.add("ib-progress");
     document.body.appendChild(b);
     const r = anchor.getBoundingClientRect(), vw = document.documentElement.clientWidth;
     const w = b.offsetWidth, h = b.offsetHeight;
@@ -34051,26 +34108,38 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   // Only shipped collection ids can name a file. A custom deck, an unillustrated
   // collection or an empty day gets the book without looking further down the list.
-  const SPARK_STUDY_ART = new Set([
-    "col-8", "egypt", "col-13", "col-40", "ww2", "col-41", "col-42", "china", "japan", "korea",
-    "col-43", "france", "mesopotamia", "ww1", "coldwar", "vikingage",
-    "geo-world", "flags", "geo-us", "geo-china", "geo-russia", "geo-india", "geo-japan", "geo-europe",
-    "geo-asia", "geo-africa", "geo-north-america", "geo-south-america", "geo-oceania", "geo-states",
-    "psych", "bio", "paleo", "astro", "econ",
+  // The embossed edge uses a darker shade of each scene's lower fifth,
+  // averaged across the phone, tablet and desktop artwork.
+  const SPARK_STUDY_EDGES = new Map([
+    ["col-8", "#05576C"], ["egypt", "#8C4717"], ["col-13", "#112C66"],
+    ["col-40", "#5B1129"], ["ww2", "#064752"], ["col-41", "#054D7A"],
+    ["col-42", "#658A9E"], ["china", "#00423C"], ["japan", "#161245"],
+    ["korea", "#044C60"], ["col-43", "#662046"], ["france", "#468227"],
+    ["mesopotamia", "#863F20"], ["ww1", "#1F344F"], ["coldwar", "#1E6791"],
+    ["vikingage", "#052D3D"], ["geo-world", "#014A51"], ["flags", "#195F30"],
+    ["geo-us", "#8A331C"], ["geo-china", "#238073"], ["geo-russia", "#255F90"],
+    ["geo-india", "#024D60"], ["geo-japan", "#763057"], ["geo-europe", "#145633"],
+    ["geo-asia", "#95421B"], ["geo-africa", "#491130"], ["geo-north-america", "#065065"],
+    ["geo-south-america", "#0B543A"], ["geo-oceania", "#086680"], ["geo-states", "#68231B"],
+    ["psych", "#3B1F79"], ["bio", "#005243"], ["paleo", "#5F1A19"],
+    ["astro", "#13145D"], ["econ", "#66192F"], ["book", "#621139"],
   ]);
   function sparkStudyPaths(id) {
-    const file = (SPARK_STUDY_ART.has(id) ? id : "book") + ".webp";
+    const file = (SPARK_STUDY_EDGES.has(id) ? id : "book") + ".webp";
     const path = (layer) => "spark/study/" + layer + "/" + file;
     return { phone: path("phone"), tablet: path("tablet"), desktop: path("desktop"), subject: path("subject") };
   }
-  function sparkStudyArt(pile) {
+  function sparkStudyId(pile) {
     // A subdeck belongs to its collection. A folded personal group can contain several.
     const collection = isGroupId(pile.firstEntry)
       ? cardCollectionRoot(pile.ids[0])
       : rootCollectionOf(NODE_BY_ID[pile.firstEntry]);
+    return collection && SPARK_STUDY_EDGES.has(collection.id) ? collection.id : "book";
+  }
+  function sparkStudyArt(id) {
     // Let the browser switch scenery on rotation. The subject fits independently
     // so the title or the extra lines on an empty day can never crop it.
-    const art = sparkStudyPaths(collection && collection.id);
+    const art = sparkStudyPaths(id);
     return `<picture class="study-scene" aria-hidden="true">
         <source media="(max-width:640px)" srcset="${art.phone}">
         <source media="(max-width:980px)" srcset="${art.tablet}">
@@ -35010,6 +35079,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const reviewDone = rvState(pile).done;
     const reviewWon = rvState(pile).won;
     // first-run hero: one sentence of purpose and a single way in — the normal banner takes over after the first card
+    const studyId = fresh ? null : sparkStudyId(pile);
     const bannerHTML = fresh
       ? `<button class="banner rv-banner hero" id="b-review" style="--tile:${esc(reviewHue())}">
           <div class="body">
@@ -35035,7 +35105,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          limits, Skip today, colour), but the banner starts no session since the Start button went and no
          other control reaches the pooled review, so the sheet set options nothing could use. With nothing
          to open, the tab stop went too; the role and label stay so the group still names itself. */
-      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())}">${rvBannerInner(pile)}</div>`;
+      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())};--study-edge:${SPARK_STUDY_EDGES.get(studyId)}">${rvBannerInner(pile, studyId)}</div>`;
     /* THE BANNER REDRAWS WHEN A ROW IS FOLDED (Oct 2026, on request): its figures are the figures on screen
        (listPiles), and a fold changes which those are without rebuilding the page. The element itself is
        kept — the tour points at it — and only what is inside is replaced.
@@ -35045,14 +35115,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const rb = root.querySelector("#b-review"), rg = root.querySelector(".review-group");
       if (!rb || rb.classList.contains("hero")) return;
       const p = listPiles(), st = rvState(p);
-      rb.innerHTML = rvBannerInner(p);
+      const id = sparkStudyId(p);
+      rb.style.setProperty("--study-edge", SPARK_STUDY_EDGES.get(id));
+      rb.innerHTML = rvBannerInner(p, id);
       rb.querySelectorAll(".xp[data-pct]").forEach((x) => { const f = x.querySelector(".xp-fill"); if (f) f.style.width = x.dataset.pct + "%"; });
       rb.classList.toggle("done", st.done); rb.classList.toggle("won", st.won);
       if (rg) { rg.classList.toggle("rv-done", st.done); rg.classList.toggle("rv-won", st.won); }
     }
-    function rvBannerInner(pile) {
+    function rvBannerInner(pile, id) {
       const pileN = pile.nw + pile.lr + pile.rv, st = rvState(pile);
-      return `${sparkStudyArt(pile)}${doneMarkHTML(st.done, st.won)}
+      return `${sparkStudyArt(id)}${doneMarkHTML(st.done, st.won)}
           ${/* The big gold numeral is GONE (Aug 2026, on request), and `pileBadgeMarkup` with it. It
                 carried the day's whole pile and nothing on the banner said so — the three counts below it
                 already break the same total into New / Learning / Review, which is the answer a reader is
@@ -44319,14 +44391,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        never in `S` or the synced blob; carried on the params for the cram queue's reason, so a repaint
        mid-session does not zero them. A reload starts a fresh tally (its params are new). */
     const tally = params._tally || (params._tally = { n: 0, again: 0, ms: 0, cards: {}, misses: {} });
-    /* …AND WHERE THE STUDIED DECK STOOD WHEN THE SESSION OPENED (2026-11-26, on request: "On the study session completion
-       screen, it should also show the progress bar of the collection or deck that was studied, with the newly added
-       progress highlighted"). Two counts — cards met, cards learned — read off the same records the home row's bar is
-       drawn from (adProg), carried on the params for the tally's reason. A cram has no bar: it schedules nothing. */
-    function progressCounts(e) {
-      const ids = entryCardIds(e);
-      return { e, total: ids.length, studied: ids.filter(isSeen).length, learned: ids.filter(atCriterion).length };
-    }
+    // Keep the studied scope and its deck order across repaints. Cram schedules nothing.
     const prog0 = cram ? null : (params._prog0 || (params._prog0 = (() => {
       const e = scopeEntryId(params.scope), deck = uDeckIdOf(e);
       // The immediate decks in the same order as Home, including decks moved into this collection.
@@ -44334,7 +44399,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (isLangCtxId(e)) children = langCtxEntries(e);
       else if (deck && uTplOf(e) < 0) children = uSubChildren(deck, uSubOf(e)).map((sub) => uSubEntry(deck, sub));
       const decks = orderedIds(e, children.filter((id) => !nestParentOf(id)).concat(nestChildren(e)));
-      return { ...progressCounts(e), decks: decks.map(progressCounts) };
+      return { e, decks };
     })()));
     /* EVERY SESSION GOES BACK TO THE HOME PAGE (Aug 2026, on request: "once completing daily studies for a
        deck, the button should lead back to the home page, not the collections page"). It used to depend on
@@ -45218,7 +45283,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       function tallyGrade(g) {
         tally.n++;
         tally.ms += cardActiveNow();
-        tally.cards[id] = 1;
+        // Keep the state before the first grade, even if an Again brings the card back.
+        // A newly learned card counts even when another lost its learned status.
+        if (!tally.cards[id]) tally.cards[id] = !isSeen(id) ? "new" : atCriterion(id) ? "learned" : "learning";
         if (g === "again") { tally.again++; tally.misses[id] = (tally.misses[id] || 0) + 1; }
       }
       function doGrade(g) {
@@ -45393,31 +45460,50 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
 
     function sessionProgHTML() {
-      if (!prog0 || !prog0.total) return "";
-      const decks = prog0.decks.map((before) => progressRow(before, true)).join("");
-      return '<div class="sc-progress">' + progressRow(prog0, false) +
+      if (!prog0) return "";
+      const summary = progressRow(prog0.e, false);
+      if (!summary) return "";
+      const decks = prog0.decks.map((id) => progressRow(id, true)).join("");
+      return '<div class="sc-progress">' + summary +
         (decks ? '<div class="sc-decks" role="group" aria-label="Decks with progress this session">' + decks + '</div>' : "") +
         '</div>';
     }
 
-    function progressRow(before, isDeck) {
-      const { total, studied, learned } = progressCounts(before.e);
+    function progressRow(e, isDeck) {
+      const ids = entryCardIds(e), total = ids.length;
       if (!total) return "";
-      const pct = (n) => Math.max(0, Math.min(100, (100 * n) / total)).toFixed(2);
-      const s0 = Math.min(before.studied, studied), l0 = Math.min(before.learned, learned);
-      const ds = studied - s0, dl = learned - l0;
-      if (isDeck && !ds && !dl) return "";
-      const title = adOwnTitle(before.e) || entryInfo(before.e).title;
-      const gain = [ds ? "+" + ds + " studied" : "", dl ? "+" + dl + " learned" : ""].filter(Boolean).join(" · ");
-      return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + learned + " learned") + '">' +
+      let learned = 0, learning = 0, first = 0, newlyLearned = 0;
+      for (const id of ids) {
+        if (!isSeen(id)) continue;
+        const start = tally.cards[id];
+        if (atCriterion(id)) {
+          if (start && start !== "learned") newlyLearned++;
+          else learned++;
+        } else if (start === "new") first++;
+        else learning++;
+      }
+      if (isDeck && !first && !newlyLearned) return "";
+      const studied = learned + newlyLearned + learning + first;
+      const title = adOwnTitle(e) || entryInfo(e).title;
+      const gain = [first ? "+" + first + " studied" : "", newlyLearned ? "+" + newlyLearned + " learned" : ""].filter(Boolean).join(" · ");
+      const parts = [
+        ["learn", "Previously learned", learned],
+        ["learn-new", "Learned this session", newlyLearned],
+        ["seen", "Still learning", learning],
+        ["seen-new", "First studied this session", first],
+        ["unseen", "Not yet studied", total - studied],
+      ].filter(([, , count]) => count);
+      const key = isDeck ? "" : '<div class="sc-key" aria-hidden="true">' + parts.map(([kind, label]) =>
+        '<span class="sc-' + kind + '">' + label + '</span>').join("") + '</div>';
+      const segments = parts.map(([kind, label, count]) => {
+        const text = label + " · " + count.toLocaleString("en-GB") + (count === 1 ? " card" : " cards");
+        return '<button type="button" class="sc-seg sc-' + kind + '" style="flex-grow:' + count +
+          '" data-info="progress" aria-expanded="false" aria-label="' + esc(text) + '"></button>';
+      }).join("");
+      return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
         '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
           (gain ? ' <b class="sc-prog-gain">' + esc(gain) + "</b>" : "") + "</span></div>" +
-        '<div class="sc-prog-track">' +
-          '<div class="sc-seg sc-seen" style="width:' + pct(s0) + '%"></div>' +
-          '<div class="sc-seg sc-seen-new" style="left:' + pct(s0) + "%;width:" + pct(ds) + '%"></div>' +
-          '<div class="sc-seg sc-learn" style="width:' + pct(l0) + '%"></div>' +
-          '<div class="sc-seg sc-learn-new" style="left:' + pct(l0) + "%;width:" + pct(dl) + '%"></div>' +
-        "</div></div>";
+        '<div class="sc-prog-track">' + segments + "</div>" + key + "</div>";
     }
 
     function renderComplete(how) {
@@ -49886,7 +49972,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const cell = (x) => esc(x).replace(/&lt;(\/?)(b|i)&gt;/g, "<$1$2>").replace(/&lt;br ?\/?&gt;/g, "<br>")
       .replace(/&lt;sup class="fn" data-fn="(\d+)"&gt;&lt;\/sup&gt;/g, '<sup class="fn" data-fn="$1"></sup>')
       /* and a hand-made glossary link (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state) */
-      .replace(/&lt;span class="ttip" data-k="([^"&<>]+)"&gt;([^&<]*)&lt;\/span&gt;/g, '<span class="ttip" data-k="$1">$2</span>');
+      .replace(/&lt;span class="ttip" data-k="([^"&<>]+)"&gt;([^&<]*)&lt;\/span&gt;/g, '<span class="ttip" data-k="$1">$2</span>')
+      /* and a name or quotation the spelling pass must leave alone (2026-12-24: a cell showed the tag as text on nine us- cards) */
+      .replace(/&lt;span class="keep-name"&gt;((?:(?!&lt;).)*)&lt;\/span&gt;/g, '<span class="keep-name">$1</span>');
     let h = '<div class="card-example"><span class="label">' + esc(label) + "</span>";
     if (ex.intro) h += prose(ex.intro);
     if (t) {
