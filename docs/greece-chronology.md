@@ -835,26 +835,33 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Discobolus | made c. 460 – 450 BCE, estimate; Lancellotti copy found 1781, sold 1938, returned 1948; Townley and Vatican copies 1791 | Tamburro 2022; Hyde 1921; ARCAblog (`gr-648`) |
 | Polykleitos | statues for Olympic victors of 452 BCE; listed by Pliny under Olympiad 90 (c. 420 BCE) | Hyde 1921; Pliny 34.19 (`gr-649`) |
 | Doryphoros | made c. 450 – 440 BCE, estimate; Pompeii copy recognised 1863 | Edinburgh cast collection; Papini 2018 (`gr-650`) |
-| Sparta | empire 404 – 371 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-656`) |
-| Spartan hegemony: Battle of Cnidus | 394 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-656`) |
-| Corinthian War | 395 – 387 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-657`) |
-| Corinthian War: Battle of Haliartus | 395 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-657`) |
-| Battle of Nemea | 394 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-658`) |
-| Battle of Coronea | 394 BCE | Peter Green, review of Aegean Greece in the Fourth Century BC, by John Buckler, Bryn Mawr… (`gr-659`) |
-| Battle of Cnidus | 394 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-660`) |
-| Conon: Aegospotami | 405 BCE | “Conon,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William Smith… (`gr-661`) |
-| Conon: Cnidus | 394 BCE | “Conon,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William Smith… (`gr-661`) |
-| Conon: Walls rebuilt | 393 BCE | “Conon,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William Smith… (`gr-661`) |
-| Conon: Arrested | 392 BCE | David Branscome, review of Persian Interventions: The Achaemenid Empire, Athens, and… (`gr-661`) |
-| King's Peace | 387 BCE; 386 BCE on another reckoning | “Antalcidas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-662`) |
-| Agesilaus in Asia | 396 BCE | Larisa Pechatnova, “King Agesilaus and the Trial of Phoebidas,” Studia Antiqua et… (`gr-663`) |
-| Agesilaus II: Sardis | 395 BCE | Mark Cartwright, “Agesilaus II,” World History Encyclopedia, accessed 15 October 2026 (`gr-663`) |
-| Agesilaus II: Cadmea | 382 BCE | Larisa Pechatnova, “King Agesilaus and the Trial of Phoebidas,” Studia Antiqua et… (`gr-663`) |
-| Agesilaus died | 359 BCE | Mark Cartwright, “Agesilaus II,” World History Encyclopedia, accessed 15 October 2026 (`gr-663`) |
-| battle of Sardis: Sardis | 395 BCE | Xenophon, Hellenica 3.4.24, trans. Carleton L. Brownson, Perseus Digital Library (`gr-664`) |
-| battle of Sardis: Tissaphernes executed | 395 BCE | David Branscome, review of Persian Interventions: The Achaemenid Empire, Athens, and… (`gr-664`) |
-| seizure of the Cadmea: Cadmea seized | 382 BCE | Larisa Pechatnova, “King Agesilaus and the Trial of Phoebidas,” Studia Antiqua et… (`gr-665`) |
-| seizure of the Cadmea: Garrison expelled | 379 BCE | Xenophon, Hellenica 5.4.1, trans. Carleton L. Brownson, Perseus Digital Library (`gr-665`) |
+| Canon of Polykleitos, treatise | mid-5th century BCE, probably | Papini 2018 (`gr-651`) |
+| Kritios Boy | c. 475 – 470 BCE, by one estimate | Stewart 2008, part 1 (`gr-652`) |
+| Euthymides, active | c. 515 – 500 BCE | Kerameikos.org (`gr-653`) |
+| Munich amphora 2307 | c. 510 BCE | Perseus (`gr-653`) |
+| Red-figure invented | c. 530 – 520 BCE | Neils, Perseus (`gr-653`) |
+| Euphronios as painter | c. 520 – 500 BCE | Rizzo 2013; Kerameikos.org (c. 520 – 505) (`gr-654`) |
+| Euphronios as potter | c. 500 – 470 BCE | Rizzo 2013 (`gr-654`) |
+| Sarpedon krater | c. 515 BCE | Trafficking Culture (`gr-654`) |
+| Acropolis base of Euphronios | c. 475 BCE? | IG I³ 824 (`gr-654`) |
+| White-ground lekythoi, many-coloured | from c. 470 BCE to the end of the 5th century BCE | Miller 2006 (review of Oakley) (`gr-655`) |
+| Spartan hegemony | 404–371 BCE | Kulesza 2022; Diodorus 14.10 (`gr-656`) |
+| Seizure of the Cadmea | 382 BCE; recovered late 379 BCE | Kulesza 2022 (`gr-656`) |
+| Mantinea surrendered to Sparta | 384 BCE | Kulesza 2022 (`gr-656`) |
+| Corinthian War | 395–387 BCE | Attic Inscriptions Online; Kulesza 2022 (`gr-657`) |
+| Battle of Haliartus, death of Lysander | 395 BCE | Xenophon, Hellenica 3.5 (`gr-657`) |
+| Destruction of the Spartan regiment near Lechaeum | 390 BCE | Kulesza 2022 (`gr-657`) |
+| King’s Peace | autumn 387 BCE; Thebes yields spring 386 BCE | Kulesza 2022 (`gr-657`) |
+| Battle of Nemea | summer 394 BCE (June to late July in modern proposals) | Kulesza 2022; Fornis 2003 (`gr-658`) |
+| Battle of Coronea | August 394 BCE, after the eclipse of 14 August | Xenophon, Hellenica 4.3.10; Fornis 2003 (`gr-659`) |
+| Battle of Cnidus | August 394 BCE (often 14 August; the eclipse dates the news) | Matijašić 2026; Xenophon, Hellenica 4.3.10 (`gr-660`) |
+| Conon returns to Athens | spring 393 BCE | Matijašić 2026 (`gr-660`) |
+| Conon | escaped Aegospotami 405 BCE; given a Persian command c. 397 BCE; Cnidus 394 BCE; Athens, spring 393 BCE; arrested 392 BCE; death undated, probably on Cyprus | Xenophon, Hellenica 4.8; Matijašić 2026, 258–262; Rop 2019, 90 (`gr-661`) |
+| King’s Peace | read out autumn 387 BCE; Thebes yields spring 386 BCE; “387/6” or “386” in modern books | Xenophon, Hellenica 5.1.30–35; Kulesza 2022, 270; Wilker 2012, 113 (`gr-662`) |
+| Agesilaus II | king c. 400 BCE – winter 360/359 BCE; age 84 at death is Plutarch’s figure | Plutarch, Agesilaus 40; Unz 1986; Kulesza 2022, 285 (`gr-663`) |
+| Agesilaus in Asia | 396 – 394 BCE; Sardis 395; Coronea 394 | Kulesza 2022, 262–266 (`gr-663`) |
+| Battle of Sardis | spring 395 BCE; Persian dead about 600 (Hellenica Oxyrhynchia) or over 6,000 (Diodorus) | Xenophon, Hellenica 3.4.16–25; Diodorus 14.80; P.Oxy. 842; Rung 2013 (`gr-664`) |
+| Seizure of the Cadmea | summer 382 BCE; garrison leaves winter 379/378 BCE; the fine of 100,000 drachmas is in Plutarch only | Xenophon, Hellenica 5.2.29, 5.4.1–14; Pechatnova 2023, 12, 16; Kulesza 2022, 273 (`gr-665`) |
 | Liberation of Thebes | winter 379/8 BCE | “Decree inviting states to join the Second Athenian League, 378/7 BC” (RO 22), trans.… (`gr-666`) |
 | Second Athenian League: Decree of Aristoteles | 378/7 BCE | “Decree inviting states to join the Second Athenian League, 378/7 BC” (RO 22), trans.… (`gr-667`) |
 | Second Athenian League: Battle of Naxos | 376 BCE | J. Rickard, “Battle of Naxos, September 376 BC,” History of War, 22 June 2016 (`gr-667`) |
@@ -2057,16 +2064,19 @@ gr-647: 456
 gr-648: 460; 1781
 gr-649: 452
 gr-650: 450
-gr-653: 500; 490
-gr-654: 500; 490; 455
+gr-651: 450
+gr-652: 475
+gr-653: 515; 510
+gr-654: 520; 515; 500
+gr-655: 470
 gr-656: 404; 371; 394
-gr-657: 395; 387
+gr-657: 395; 387; 394
 gr-658: 394
 gr-659: 394
 gr-660: 394
 gr-661: 405; 394; 393; 392
 gr-662: 387; 386
-gr-663: 400; 359; 396; 395
+gr-663: 400; 396; 360
 gr-664: 395
 gr-665: 382; 379
 gr-666: 379
