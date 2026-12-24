@@ -900,7 +900,16 @@ if (card.locator) {
     console.error("ERROR: card.locator.kind must be one of " + KINDS.join(", ") + " — got " + JSON.stringify(card.locator.kind) + ".");
     process.exit(1);
   }
-  const shape = kind === "region" || kind === "sea" || kind === "shelf" ? "area" : kind === "range" || kind === "wall" ? "spine" : null;
+  /* A wall drawn in several lines carries `routes`, as a route does (cnh-722, Dec 2026); its points are checked here. */
+  const wallRoutes = kind === "wall" && card.locator.routes != null;
+  const shape = kind === "region" || kind === "sea" || kind === "shelf" ? "area" : kind === "range" || (kind === "wall" && !wallRoutes) ? "spine" : null;
+  if (wallRoutes) {
+    const rs = card.locator.routes, okPt = (q) => Array.isArray(q) && q.length === 2 && isFinite(q[0]) && isFinite(q[1]) && Math.abs(q[0]) <= 180 && Math.abs(q[1]) <= 90;
+    if (!Array.isArray(rs) || !rs.length || !rs.every((r) => Array.isArray(r) && r.length >= 2 && r.every(okPt))) {
+      console.error("ERROR: card.locator.routes of a wall must be a list of lines, each of at least two [lon, lat] points within the globe.");
+      process.exit(1);
+    }
+  }
   if (shape) {
     /* An `area` may be a list of rings (add-locators.js writes one for a place in separate blocks, e.g.
        wh-185's Akkadian Empire with Magan); each ring is validated on its own (Oct 2026). */

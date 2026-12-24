@@ -139,7 +139,8 @@
   "Zhiji": "PRE1800: born before 1800"
  },
  "cnh-753": {
-  "Little": "ACTOR: participant/official/writer of the time"
+  "Little": "ACTOR: participant/official/writer of the time",
+  "Ming": "NOMATCH: the dynasty, not the author Zhang Ming"
  },
  "cnh-754": {
   "Wang": "NOMATCH: different person than the one cited"
@@ -156,6 +157,9 @@
  },
  "cnh-772": {
   "Chengdu": "ACTOR: organisation, not a scholar"
+ },
+ "cnh-779": {
+  "Liu": "NOMATCH: the Liu Song dynasty, not the author Puning Liu"
  },
  "cnh-783": {
   "Tibetan": "NOMATCH: different person than the one cited"

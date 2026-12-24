@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"efc724cb76518248","counts":{"terms":1831,"points":1595,"countries":236,"windows":2938,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d0bac7cddfec4d55","counts":{"terms":1831,"points":1595,"countries":236,"windows":2940,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2729,7 +2729,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"efc724cb76518248","counts":
 "Hakodate":[140.729,41.769,"coord",0,0,0],
 "Half_Dome":[-119.533,37.746,"mountain",0,0,0],
 "Halicarnassus":[27.424,37.038,"site",0,0,0],
-"Hall_of_Supreme_Harmony":[116.386,39.931,"coord",0,0,0],
+"Hall_of_Supreme_Harmony":[116.397,39.917,"coord",0,0,0],
 "Halle_(Saale)":[11.97,51.483,"coord",0,0,0],
 "Hamamatsu":[137.728,34.711,"coord",0,0,0],
 "Hamilton,_Bermuda":[-64.784,32.294,"capital",0,0,0],
@@ -2802,7 +2802,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"efc724cb76518248","counts":
 "Hohle_Fels":[9.756,48.379,"site",0,0,0],
 "Hohlenstein-Stadel":[10.173,48.549,"coord",0,0,0],
 "Hokkaido":[142.756,43.385,"admin1","adm1:jpn:jp-01",0,14.55,139.337,41.401,145.825,45.521],
-"Home_Insurance_Building":[-87.632,41.88,"coord",0,0,0],
+"Home_Insurance_Building":[-87.752,41.832,"coord",0,0,0],
 "Honduras":[-86.89,14.79,"country","adm0:hnd",0,11.37,-89.36,12.98,-83.13,16.52],
 "Hong_Kong":[114.183,22.307,"city",0,0,0],
 "Hongze_Lake":[118.585,33.286,"lake",0,0,0],
@@ -4176,6 +4176,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"efc724cb76518248","counts":
 "Siena":[11.331,43.318,"city",0,0,0],
 "Sierra_Leone":[-11.76,8.62,"country","adm0:sle",0,22.31,-13.3,6.92,-10.28,9.99],
 "Sierra_Nevada":[-119.888,38.065,"range",0,0,0],
+"Siheyuan":[116.386,39.931,"coord",0,0,0],
 "Sijilmasa":[-4.28,31.28,"site",0,0,0],
 "Sikhote-Alin":[136.167,45.333,"coord",0,0,0],
 "Silicon_Valley":[-122.067,37.378,"region",0,0,0],
@@ -4668,6 +4669,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"efc724cb76518248","counts":
 "Willemstad":[-69.02,12.2,"town",0,0,0],
 "Willendorf_in_der_Wachau":[15.405,48.323,"town",0,0,0],
 "Williamsburg,_Virginia":[-72.73,42.393,"coord",0,0,0],
+"Willow_Palisade":[124.266,42.673,"coord",0,0,0],
 "Wilmslow":[-2.239,53.325,"town",0,0,0],
 "Wilusa":[26.239,39.958,"coord",0,0,0],
 "Wiman_Joseon":[126.215,39.743,"polity","pol:wiman_joseon",-197,18.67,123.805,37.681,128.055,41.351],
