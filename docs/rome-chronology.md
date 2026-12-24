@@ -474,7 +474,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | circumvallation: Agrigentum / Numantia / Alesia / Jerusalem / Masada | 262 BCE / 133 BCE / 52 BCE / 70 CE / 73 or 74 CE | `rm-671` |
 | triplex acies: Caesar against the Helvetii / Pharsalus, a fourth line / Arrian’s phalanx | 58 BCE / 48 BCE / 135 CE (Parker: 136) | `rm-673` |
 | Caesar's Rhine bridges: the first / the second | 55 BCE / 53 BCE | `rm-675` |
-| decimation: Livy's first case (tradition) / Crassus revives it | 471 BCE / 72 – 71 BCE | `rm-677` |
+| decimation: Livy's first case (tradition) / Crassus revives it / Caesar's 12 of 120 at Placentia / Antony, Octavian | 471 BCE / 72 – 71 BCE / 49 BCE / 36 BCE, 34 BCE | `rm-677` |
 | ovations: Marcellus / Antony and Octavian / Octavian after Naulochus | 211 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
 | the Roman constitution (a modern name): the moment Polybius describes | 216 BCE | `rm-696` |
 | senatus consulta: the Bacchanalian decree | 7 October 186 BCE | `rm-698` |
@@ -765,7 +765,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the standards returned by Parthia / the temple of Mars Ultor dedicated | 20 BCE / 2 BCE | `rm-663` |
 | legionary fortresses: Vetera besieged / the ban on two legions in one camp / rebuilt in stone in Britain | 69 CE (surrendered early in 70 CE) / after the revolt of 89 CE / 99 – 108 CE | `rm-667` |
 | Roman military engineering: Corbulo’s canal / Hadrian’s Wall begun / the Carthage–Theveste road paved | 47 CE / c. 122 CE / c. 123 CE (milestones, trib. pot. VII) | `rm-674` |
-| the corona civica over Augustus's door | 27 BCE | `rm-679` |
+| the *corona civica*: over Augustus's door / Rufus Helvius receives it in Africa / the last known holder, C. Didius Saturninus | 27 BCE / 18 CE / c. 200 CE (Severan) | `rm-679` |
 | the ovation of Aulus Plautius | 47 CE | `rm-680` |
 | Augusta Emerita founded | 25 BCE (the year Dio tells it under) | `rm-682` |
 | canabae: Severus's towns at Apulum and Potaissa / canabenses still at Mainz | c. 197 CE / 255 CE | `rm-683` |
@@ -949,6 +949,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
 | the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| ovations: Postumius (tradition) / Marcellus / Crassus / Caesar, without a war / Antony and Octavian / Octavian after Naulochus | 503 BCE / 211 BCE / 71 BCE / 44 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
+| *dona militaria*: described by Polybius / Marcus Caelius's monument / the system largely ends | 2nd century BCE / after 9 CE / early 3rd century CE (one thesis) | `rm-678` |
+| *disciplina militaris*: Manlius Torquatus executes his son (tradition) / Discipline becomes a divine power under Hadrian (coins late in the reign; altar at Chesters, RIB 3298) | 340 BCE / 117 – 138 CE | `rm-676` |
 | the testudo: Heracleum / Antony’s retreat / Cremona / Issus | 169 BCE / 36 BCE / 69 CE / 194 CE | `rm-672` |
 | the Bridgeness slab showing the Second Legion’s vexillum | c. 142 – 143 CE (RIB) | `rm-665` |
 | the aquila: three lost with Varus / the first recovered / the last recovered | 9 CE / 15 CE / 41 CE | `rm-664` |
@@ -1664,7 +1667,10 @@ rm-672: 169; 36; 69
 rm-673: 58; 48
 rm-674: 47; 122; 123
 rm-675: 55; 53
-rm-677: 471; 71
+rm-676: 340; 117; 138
+rm-677: 471; 72; 71
+rm-679: 27
+rm-680: 503; 47
 rm-682: 25; 1993
 rm-689: 85; 130; 97; 105; 1973
 rm-690: 337; 378; 409
