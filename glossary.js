@@ -16710,7 +16710,9 @@ window.GLOSSARY = {
 "Ancient_Egyptian_metalwork": "",
 "Ancient_Egyptian_furniture": "",
 "Ancient_Egyptian_artist": "",
-"Ka_statue": ""
+"Ka_statue": "",
+"Ancient_Egyptian_architecture": "",
+"Ancient_Egyptian_column": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -29360,7 +29362,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Daniel_Wilson_(academic)": ["Daniel Wilson"],
 "Ice_sheet": ["ice sheets"],
 "Juǀʼhoansi": ["Ju|'hoansi","Ju/'hoansi","Ju|’hoansi"],
-"Mudbrick": ["mud brick","mud-brick","mudbricks"],
+"Mudbrick": ["mudbricks","mud brick","mud bricks","mud-brick","adobe"],
 "Scavenger": ["scavenging","scavenge","scavenged"],
 "Scotland": ["Scottish"],
 "Southeast_Asia": ["South-East Asia","Southeast Asian"],
@@ -33094,7 +33096,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Copper_statues_of_Pepi_I": ["copper statue of Pepi I","copper statues of Pepy I","statue of Pepi I and Merenre"],
 "Kaaper": ["Ka-aper","Sheikh el-Beled","Sheikh el-Balad","Kaapiru"],
 "Cavetto": ["cavetto cornice","cavetto cornices","cavetto moulding","cavetto molding"],
-"Pylon_(architecture)": ["temple pylon","pylon gateway"],
+"Pylon_(architecture)": ["pylon","pylons","temple pylon","temple pylons","Egyptian pylon"],
 "Hathor_column": ["Hathoric column","Hathor capital","Hathor-headed column","sistrum column","Hathor columns"],
 "Primeval_mound": ["Primeval Hill","primordial mound","mound of creation"],
 "Temple_of_Derr": ["Derr temple","temple of Derr","Derr"],
@@ -36461,7 +36463,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_metalwork": ["ancient Egyptian metalwork","Egyptian metalwork","Egyptian metalworking","ancient Egyptian metalworking"],
 "Ancient_Egyptian_furniture": ["ancient Egyptian furniture","Egyptian furniture"],
 "Ancient_Egyptian_artist": ["ancient Egyptian artist","ancient Egyptian artists","Egyptian artist","scribe of forms","scribe of outlines"],
-"Ka_statue": ["ka statue","ka statues","ka-statue"]
+"Ka_statue": ["ka statue","ka statues","ka-statue"],
+"Ancient_Egyptian_architecture": ["ancient Egyptian architecture","Egyptian architecture","architecture of ancient Egypt"],
+"Sandstone": ["sandstones"],
+"Ancient_Egyptian_column": ["ancient Egyptian column","ancient Egyptian columns","Egyptian column","Egyptian columns","papyrus column","palm column","Hathor column","composite capital"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -38702,7 +38707,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sidon": ["city","place","history","iron age"],
 "Byblos": ["city","place","religion","history","iron age"],
 "Limestone": ["object","geology","science","archaeology"],
-"Sandstone": ["object","geology","science","archaeology"],
+"Sandstone": ["geology","stone","material","building"],
 "Granite": ["object","geology","science","archaeology"],
 "Poros_stone": ["object","geology","archaeology","greece"],
 "Provenance": ["concept","science","archaeology","technology"],
@@ -43830,7 +43835,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Early_Stone_Age": ["era","archaeology","prehistory","africa","technology"],
 "Ice_sheet": ["object","geology","science","nature","geography","climate"],
 "Juǀʼhoansi": ["people","history","geography","africa","namibia","botswana"],
-"Mudbrick": ["material","architecture","archaeology","technology","history"],
+"Mudbrick": ["architecture","building","material","technology"],
 "Plate_tectonics": ["theory","geology","science","geography"],
 "Scavenger": ["concept","biology","ecology","nature","prehistory"],
 "Scotland": ["place","geography","history","scotland","united kingdom","europe"],
@@ -49306,7 +49311,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Copper_statues_of_Pepi_I": ["object","art","egypt","history"],
 "Kaaper": ["object","person","art","egypt"],
 "Cavetto": ["building","architecture","art","egypt"],
-"Pylon_(architecture)": ["building","architecture","religion","egypt"],
+"Pylon_(architecture)": ["architecture","building","egypt","temple"],
 "Hathor_column": ["building","architecture","religion","art","egypt"],
 "Primeval_mound": ["concept","religion","mythology","egypt"],
 "Temple_of_Derr": ["building","religion","egypt","nubia","new kingdom"],
@@ -53533,7 +53538,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_metalwork": ["technology","metalwork","crafts","egypt"],
 "Ancient_Egyptian_furniture": ["object","art","egypt","work"],
 "Ancient_Egyptian_artist": ["people","art","work","egypt"],
-"Ka_statue": ["object","art","religion","egypt"]
+"Ka_statue": ["object","art","religion","egypt"],
+"Ancient_Egyptian_architecture": ["egypt","architecture","practice"],
+"Ancient_Egyptian_column": ["egypt","architecture","object","temple"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

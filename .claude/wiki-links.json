@@ -86809,12 +86809,12 @@
    "status": "ok"
   },
   "eg-951": {
-   "answer": "cavetto cornice",
-   "title": "Cavetto",
-   "url": "https://en.wikipedia.org/wiki/Cavetto",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Cavetto cornice"
+   "answer": "ancient Egyptian architecture",
+   "title": "Ancient Egyptian architecture",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_architecture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-952": {
    "answer": "mudbrick",
@@ -86831,18 +86831,12 @@
    "status": "ok"
   },
   "eg-954": {
-   "answer": "Hathor column",
+   "answer": "ancient Egyptian column",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Hathor",
-    "Dendera temple complex",
-    "Mortuary temple of Hatshepsut",
-    "Memphis, Egypt",
-    "Horus"
-   ]
+   "manual": true
   },
   "eg-955": {
    "answer": "pylon",

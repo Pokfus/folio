@@ -1726,11 +1726,11 @@ safe.
     eg-948  ancient Egyptian furniture
     eg-949  ancient Egyptian artist
     eg-950  ka statue
-    eg-951  cavetto cornice
+    eg-951  ancient Egyptian architecture
     eg-952  mudbrick
     eg-953  sandstone
-    eg-954  Hathor column
-    eg-955  Pylon
+    eg-954  ancient Egyptian column
+    eg-955  pylon
     eg-956  primeval mound
     eg-957  obelisk
     eg-958  dromos
