@@ -753,7 +753,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Bacchae: Staged | c. 405 BCE (probably 405, City Dionysia; Euripides died 406 BCE; first prize) | Perris and Mac Góráin 2020; Norwood 1920 (`gr-602`) |
 | Trojan Women: Staged | 415 BCE (City Dionysia; second prize behind Xenocles; Melos fell in winter 416/415 BCE) | Norwood 1920; Funke 2020 (`gr-603`) |
 | Hippolytus: Staged | 428 BCE (first prize; the second version) | Norwood 1920; Bierl 2020 (`gr-604`) |
-| Satyr play: Pratinas competes, in the Suda | 500 – 497 BCE (70th Olympiad; not a proven date for the first satyr play) | Suda pi 2230; Coo and Uhlig 2019 (`gr-605`) |
+| Satyr play: Pratinas competes, in the Suda | 500 – 496 BCE (70th Olympiad; not a proven date for the first satyr play) | Suda pi 2230; Coo and Uhlig 2019 (`gr-605`) |
 | Old Comedy | first contest for comic poets 486 BCE; oldest surviving play Acharnians, Lenaea 425 BCE; last surviving play of Aristophanes Wealth, 388 BCE | Scott; Heath 1990; Zagari 2018 (`gr-606`) |
 | Aristophanes | born c. 450 – 444 BCE and died c. 386 BCE, both estimates; first play Banqueters 427 BCE; Acharnians 425, Knights 424, Clouds 423, Wasps 422, Peace 421, Birds 414, Lysistrata and Thesmophoriazusae 411, Frogs 405, Ecclesiazusae 390s, Wealth 388 BCE | Hall 2018; Nails and Monoson 2022; Heath 1990; Hunt 2024; Walin 2012 (`gr-607`) |
 | Clouds (play) | first staged at the City Dionysia of 423 BCE; revised a few years later, year uncertain, and not staged again as far as is known | Hunt 2024; Heath 1990; Nails and Monoson 2022 (`gr-608`) |
@@ -891,15 +891,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Lyceum | school from c. 335 BCE; Aristotle leaves 323 BCE; Theophrastus dies c. 287 BCE; Sulla takes Athens 86 BCE; site found 1996 | Morison, IEP; Ierodiakonou, SEP; Plutarch, Sulla 12 (`gr-683`) |
 | Politics | worked on c. 335 – 323 BCE; mentions the murder of Philip II, 336 BCE | Miller, SEP; Politics 5.1311b (`gr-684`) |
 | Nicomachean Ethics | undatable; 4th century BCE | Kraut, SEP (`gr-685`) |
-| Diogenes of Sinope: old man | 328 – 325 BCE (113th Olympiad) | D. R. Dudley, A History of Cynicism from Diogenes to the 6th Century A.D. (London:… (`gr-687`) |
-| Diogenes of Sinope: died | 323 BCE (Demetrius: the day Alexander died) | Eduard Zeller, Socrates and the Socratic Schools, trans. Oswald J. Reichel (London:… (`gr-687`) |
-| Cynicism: Diogenes an old man | 328 – 325 BCE (113th Olympiad) | D. R. Dudley, A History of Cynicism from Diogenes to the 6th Century A.D. (London:… (`gr-688`) |
-| Cynicism: Julian's orations | 361 CE | Julie Piering, “Cynics,” Internet Encyclopedia of Philosophy, accessed 15 October 2026 (`gr-688`) |
-| Isocrates: born | 436 BCE (Ol. 86.1) | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 2 (London: Macmillan, 1876),… (`gr-689`) |
-| Isocrates: To Philip | 346 BCE | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 2 (London: Macmillan, 1876),… (`gr-689`) |
-| Isocrates: died | 338 BCE (just after Chaeronea) | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 2 (London: Macmillan, 1876),… (`gr-689`) |
-| Attic orators: Antiphon: Four Hundred | 411 BCE | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 1, 2nd ed. (London:… (`gr-690`) |
-| Attic orators: Demosthenes the orator: died | 322 BCE | Casper C. de Jonge, “Challenging the Canon of the Ten Attic Orators: From kanôn to… (`gr-690`) |
+| History of Animals | 4th century BCE; tenth book disputed | Lennox and Leunissen, SEP; Leitao, BMCR 2024.06.13 (`gr-686`) |
+| Diogenes of Sinope | born late 5th century BCE; died c. 323 BCE by tradition | Nagao 2026; Diogenes Laertius 6.79; Dudley 1937 (after 320 BCE) (`gr-687`) |
+| Cynicism | 4th century BCE – 6th century CE; little heard after c. 200 BCE; Julian’s speech 362 CE | Piering, IEP; Dudley 1937; van den Berg 2019 (`gr-688`) |
+| Isocrates | 436 – 338 BCE; school 390s BCE; Panegyricus 380 BCE; To Philip 346 BCE | Jebb 1876; [Plutarch] 836e–839d; Viidebaum 2021 (`gr-689`) |
+| Attic orators | 5th – 4th century BCE; Antiphon died 411 BCE, Demosthenes died 322 BCE; list in general use 2nd century CE | de Jonge 2022 (`gr-690`) |
 | Lysias | brother Polemarchus killed 404 BCE; citizenship vote 403 BCE | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 1 (London: Macmillan, 1876),… (`gr-691`) |
 | Demosthenes | born 384 BCE; Chaeronea 338 BCE; On the Crown 330 BCE; died 322 BCE | Johannes Engels, review of Demosthenes of Athens and the Fall of Classical Greece, by Ian… (`gr-692`) |
 | Demosthenes: life table | First Philippic 351 BCE; Olynthiacs 349 BCE; Peace of Philocrates and On the Peace 346 BCE; On the Embassy 343 BCE; Elatea seized 339 BCE; Harpalus affair 324 BCE; died October 322 BCE at Calauria | Jebb, “Demosthenes,” Encyclopaedia Britannica 1911; Bury 1912 (`gr-692`) |
@@ -2092,7 +2088,9 @@ gr-679: 380; 370
 gr-682: 384; 335; 322
 gr-683: 335; 86
 gr-684: 335
+gr-686: 322
 gr-687: 323
+gr-688: 330
 gr-689: 436; 346; 338
 gr-690: 411; 322
 gr-691: 459; 412; 404; 403

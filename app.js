@@ -857,6 +857,11 @@
     "gr-676": ["Water"],
     "gr-678": ["Water", "Marius_and_Sulla"],
     "gr-683": ["Wolf", "Marius_and_Sulla"],
+    "gr-686": ["Frog"],
+    "gr-687": ["Bird"],
+    "gr-688": ["Heraclius"],
+    "gr-689": ["Salamis"],
+    "gr-690": ["Truth"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
