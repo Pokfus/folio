@@ -47959,7 +47959,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Counterculture_of_the_1960s": ["culture","history","music","united states","1960s"],
 "Students_for_a_Democratic_Society": ["institution","history","politics","united states","new left"],
 "1968_Democratic_National_Convention": ["event","history","politics","united states","chicago"],
-"Assassination_of_Robert_F._Kennedy": ["event","history","politics","united states","1968"],
+"Assassination_of_Robert_F._Kennedy": ["event","history","politics","united states"],
 "Long,_hot_summer_of_1967": ["event","history","civil rights","united states"],
 "Kerner_Commission": ["institution","history","civil rights","united states"],
 "Presidency_of_Richard_Nixon": ["era","history","politics","united states"],
