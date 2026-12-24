@@ -886,11 +886,11 @@ Filled batch by batch, from the source each row names.
 | Treaty of Versailles: signed / in force | 28 June 1919 / 10 January 1920 CE | the German Historical Museum (`wh-893`) |
 | League of Nations: came into being / dissolved | 10 January 1920 / 19 April 1946 CE | the UN Office at Geneva; the National WWII Museum (`wh-894`) |
 | Spanish flu: pandemic / deadliest wave | 1918 – 1919 / September – November 1918 CE | Taubenberger and Morens (`wh-895`) |
-| Russian Revolution: tsar abdicated / October rising / Assembly closed | 2 March 1917 (Old Style) = 15 March / 25 October 1917 (Old Style) = 7 November / 6 January 1918 (Old Style) = 19 January CE | Curtis (Library of Congress); Nicholas II's manifesto; Lenin's decree (`wh-896`) |
-| Vladimir Lenin: lived | 22 April 1870 – 21 January 1924 CE | Reshetar (`wh-897`) |
-| Bolsheviks: split / Prague break / renamed | 1903 / January 1912 / March 1918 CE | Bilinsky and Holubnychy; Lenin (`wh-898`) |
-| Russian Civil War: fought (Werth) / Czech clashes / evacuation order / Kronstadt | 1918 – 1921 / May 1918 / 13 November 1920 / 18 March 1921 CE | Werth; the US consuls' reports (`wh-899`) |
-| Soviet Union: founded / constitution / dissolved | 30 December 1922 / 31 January 1924 / 26 December 1991 CE | the Fundamental Law; Siegelbaum; the *Encyclopedia of Ukraine* (`wh-900`) |
+| Russian Revolution: began / tsar abdicated / Bolsheviks took power / Assembly closed | 23 February (Old Style) = 8 March / 2 March (Old Style) = 15 March / 25 October (Old Style) = 7 November 1917 / 6 January (Old Style) = 19 January 1918 CE | Wade; Rabinowitch; Nicholas II’s manifesto; Lenin’s decree (`wh-896`) |
+| Vladimir Lenin: born / head of government / Red Terror / died | 10 April (Old Style) = 22 April 1870 / 26 October (Old Style) = 8 November 1917 / 5 September 1918 / 21 January 1924 CE | Read; Reed; Frame; von Geldern (`wh-897`) |
+| Bolsheviks: split / Prague conference / took power / renamed | July – August 1903 / January 1912 / 25 October (Old Style) = 7 November 1917 / 8 March 1918 CE | Koenker; Coombs; Rabinowitch; the Seventh Congress (`wh-898`) |
+| Russian Civil War: main war / Whites stopped at Orel / Kronstadt crushed / dead | May 1918 – November 1920 (wider count October 1917 – 1922) / October 1919 / 18 March 1921 CE / 7–10 million in 1917–21, an estimate | Raleigh; Frame; Kopisto; von Geldern (`wh-899`) |
+| Soviet Union: founded / constitution / war dead / Sputnik 1 / Gorbachev resigned / dissolved | 30 December 1922 / 31 January 1924 / 26–27 million in 1941–45 / 4 October 1957 / 25 December 1991 / 26 December 1991 CE | Siegelbaum; Brainerd; NASA; Encyclopedia of Ukraine; Office of the Historian (`wh-900`) |
 | Joseph Stalin: general secretary / died | 1922 / 5 March 1953 CE | the *Encyclopedia of Ukraine*; Siegelbaum (`wh-901`); no birth date, no source read settles it |
 | Five-year plans: first plan / declared fulfilled / second plan | 1928 – 1932 / 7 January 1933 / 1933 – 1937 CE | Siegelbaum; Stalin's report; the resolution of January 1932 (`wh-902`) |
 | Holodomor: famine / exit from Ukraine and the Kuban banned | 1932 – 1933 / 22 January 1933 CE | Klid and Makuch; Werth (`wh-903`) |
@@ -1866,11 +1866,11 @@ wh-892: 8; 1918; 11; 5; 10; 00
 wh-893: 28; 1919; 10; 1920; 132; 1921; 100,000
 wh-894: 10; 1920; 19; 1946; 63
 wh-895: 1918; 1919; 500; 50
-wh-896: 15; 1917; 2; 7; 25; 19; 1918
-wh-897: 22; 1870; 1917; 1924; 21
-wh-898: 1903; 1912; 7; 1917; 1918
-wh-899: 1918; 1920; 18; 1921
-wh-900: 30; 1922; 31; 1924; 26; 1991; 15
+wh-896: 8 March 1917; 23 February; 15 March 1917; 2 March; 7 November 1917; 25 October; 19 January 1918; 6 January
+wh-897: 22 April 1870; 10 April; 8 November 1917; 5 September 1918; March 1921; 21 January 1924
+wh-898: 1903; January 1912; 7 November 1917; 25 October; 8 March 1918
+wh-899: May 1918; October 1919; November 1920; 18 March 1921; 7 to 10 million
+wh-900: 30 December 1922; 31 January 1924; 26 December 1991; 15
 wh-901: 18; 1878; 3; 1922; 16; 1952; 1936; 1938; 5; 1953
 wh-902: 1928; 1932; 7; 1933; 1937
 wh-903: 1932; 1933; 22; 2.6; 7
