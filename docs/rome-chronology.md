@@ -523,6 +523,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the frumentatio: cheap sales / made free / the roll cut | 123 BCE / 58 BCE / 46 BCE | `rm-815` |
 | Archagathus, the first Greek physician at Rome (Pliny after Cassius Hemina; the year 535 from the founding on Varro's epoch) | 219 BCE | `rm-821` |
 | the Tabula Heracleensis's Latin law (Crawford's range) | 80 – 43 BCE | `rm-834` |
+| the Tabula Heracleensis: its rules for towns, also dated / its older Greek face | 86 or 85 BCE / c. 300 BCE | `rm-834` |
 | the macellum: the first market at Rome burned | 210 BCE | `rm-842` |
 | the lex Claudia: dated (Livy's narrative) / also dated (one modern view) | 218 BCE / 219 BCE | `rm-845` |
 | the as: the struck as of the denarius system | 211 BCE | `rm-852` |
@@ -535,6 +536,15 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Decimus Laberius died (Smith after Jerome) | 43 BCE | `rm-882` |
 | the Temple of Castor and Pollux restored | 117 BCE | `rm-894` |
 | the College of Pontiffs enlarged to fifteen (a dictionary's year) | 81 BCE | `rm-897` |
+| captives sold sub corona: Veii (tradition) / the Veneti | 396 BCE / 56 BCE | `rm-803` |
+| declamation: the censors’ edict on Latin rhetoricians | 92 BCE | `rm-801` |
+| the puticuli: in use (no find dates them) / the praetor Lucius Sentius’s edict / covered by the gardens of Maecenas | c. 300 – 100 BCE / c. 93 – 80 BCE / c. 40 – 35 BCE | `rm-816` |
+| Caesar’s grant of citizenship to doctors at Rome (Suetonius gives no year) | c. 49 – 44 BCE | `rm-821` |
+| the Campus Martius: temple of Apollo / of Bellona / Circus Flaminius | 431 BCE / 296 BCE / 221 BCE | `rm-826` |
+| the domus: Octavius consul / Cicero buys his Palatine house | 165 BCE / 62 BCE | `rm-830` |
+| the Roman villa: a farm just north of Rome replaced by a villa / villas by the sea begin | c. 500 BCE / late 2nd century BCE | `rm-832` |
+| the horti Lucullani laid out, before the triumph of 63 BCE | from about 66 BCE | `rm-833` |
+| columbaria: one of the first at Rome | c. 55 – 35 BCE | `rm-825` |
 | Spurinna's warning to Caesar | 44 BCE | `rm-900` |
 | the Saturnalia reorganised: the public banquet and the cry (Livy) | 217 BCE | `rm-917` |
 | the Lupercalia at which Antony offered Caesar the diadem | 44 BCE | `rm-918` |
@@ -830,9 +840,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the prefect of Egypt: office created | 30 BCE | `rm-811` |
 | plebs urbana: Augustus's cash gift to 320,000 (Res Gestae 15) | 5 BCE | `rm-812` |
 | the frumentatio: the roll fixed at about 200,000 | 2 BCE | `rm-815` |
-| Galen: born (a modern date; an older reckoning 131) / died (traditional) / also dated | 129 CE / c. 200 CE / after 210 CE | `rm-822` |
-| the fourteen regions created | 7 BCE | `rm-828` |
-| Marcus Egnatius Rufus: aedile (Dio's placing, per Syme and Stuart Jones) / also dated (Stuart Jones) / executed | 26 BCE / 21 BCE / 19 BCE | `rm-835` |
+| Galen: born / first came to Rome / left / his books burnt / died (traditional) / also dated; the place of death is unknown | 129 CE / early 160s CE / 166 CE / 192 CE / c. 200 CE / after 210 CE | `rm-822` |
+| the fourteen regions: created / out of use, after the Gothic wars | 7 BCE / mid-6th century CE | `rm-828` |
+| Marcus Egnatius Rufus: aedile (where Dio tells it) / also dated (modern studies) / barred from the consulship and executed | 26 BCE / 21 or 20 BCE / 19 BCE | `rm-835` |
 | curatores alvei Tiberis: the first standing board | 15 CE | `rm-836` |
 | the Horologium Augusti: the obelisk set up / the meridian found | 10 BCE / 1980 | `rm-841` |
 | Portus begun / Trajan's hexagon built | 42 CE / 100 – 112 CE | `rm-848` |
@@ -847,6 +857,16 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Seneca's Epistulae Morales written | c. 62 – 65 CE | `rm-890` |
 | the Temple of Castor and Pollux rebuilt | 6 CE | `rm-894` |
 | the pontifex maximus: Augustus elected | 12 BCE | `rm-896` |
+| the elder Seneca’s collection of declamations | c. 39 CE | `rm-801` |
+| slave-sale deeds: London / Vindolanda / Kartum in Dacia | c. 80 – 120 CE / c. 85 – 100 CE / 139 CE | `rm-804` |
+| manumission: the lex Fufia Caninia / the lex Aelia Sentia | 2 BCE / 4 CE | `rm-807` |
+| the senatus consultum Silanianum widened under Nero / Pedanius Secundus killed | 57 CE / 61 CE | `rm-809` |
+| the 5% tax on inheritances | 6 CE | `rm-823` |
+| Junia’s funeral (Tacitus) | 22 CE | `rm-824` |
+| columbaria: the 36 partners’ tomb on the Via Latina (Lanciani’s year) / the tomb of Pomponius Hylas | 6 BCE / 14 – 51 CE | `rm-825` |
+| height limits at Rome: Augustus 70 Roman feet (Strabo) / Trajan 60 (Epitome de Caesaribus 13.13) | by about 18 CE / 98 – 117 CE | `rm-829` |
+| new houses hardly ever built with an atrium | by about 100 CE | `rm-831` |
+| Valerius Asiaticus forced to kill himself for the gardens of Lucullus | 47 CE | `rm-833` |
 | the Arval Brethren: their inscribed acts run (Scheid's corpus) | 21 BCE – 304 CE | `rm-903` |
 | the Iseum Campense burned in the fire under Titus | 80 CE | `rm-923` |
 | the Mithraic cult: first evidence (a reviewed study) | c. 90 CE | `rm-924` |
@@ -1006,6 +1026,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Circus of Maxentius built (Maxentius's reign) | c. 306 – 312 CE | `rm-877` |
 | the Baths of Diocletian: ordered / dedicated / made a church | 298 CE / 305 – 306 CE / 1563 – 1566 | `rm-884` |
 | the pontifex maximus: renounced by the emperor / also dated | 376 CE / 375 CE | `rm-896` |
+| the prefect of Egypt becomes praefectus Augustalis (old title in CTh 12.1.80, new in 8.5.37) | between 380 and 382 CE | `rm-811` |
+| garum: first named, in Greek comedy / fish sauce declines in the West | 5th century BCE / after the 5th century CE | `rm-819` |
+| the Regionary Catalogues: 46,602 insulae and 1,790 domus are the closing totals; the Notitia’s regions add up to 44,300 insulae | — | `rm-827`, `rm-829`, `rm-830` |
+| the villa system breaks down in the West | 3rd – 6th century CE | `rm-832` |
 | the Lupercalia abolished at Rome under Gelasius (Fowler's year) | 494 CE | `rm-918` |
 | Ammianus Marcellinus: born / last attested | c. 330 CE / 391 CE | `rm-969` |
 | Poggio Bracciolini: born / Cicero's speeches found / Lucretius found / died | 1380 / 1415 / 1417 / 1459 | `rm-970` |
@@ -1773,7 +1797,7 @@ rm-807: 2; 4
 rm-809: 10; 57; 61
 rm-811: 30
 rm-815: 123; 58; 46; 2
-rm-821: 219; 49
+rm-821: 219; 49; 44
 rm-822: 129; 157; 160; 200
 rm-827: 300; 400; 334; 357
 rm-828: 7
