@@ -1207,7 +1207,7 @@ BCE and the empire's end, the abdication of 12 February 1912 (`cnh-191`, `cnh-57
 | the weisuo: the commands split / the army counted | 1380 / 1392 | the *Mingshi* (`cnh-720`) |
 | the Green Standard Army in service / the count recorded | 1644 – 1911 / 1812 | Zheng; Mayers (`cnh-721`) |
 | the imperial examination: begun / abolished | 581 – 618 CE / 2 September 1905 | the card's sources (`cnh-704`) |
-| the border wall begun / the peace with Altan Khan | 1437 / 1571 | Yang et al. (`cnh-723`; 1571 with `cnh-781`) |
+| the border garrisons' large-scale walls / the peace with Altan Khan | 1465 – 1487 / April 1571 | He, Fang and Li; Temule (`cnh-723`; 1571 with `cnh-781`; the wall of 1437 stands on `cnh-518`) |
 | the Siyi Guan founded / renamed / merged | 1407 / 1644 / 1748 | Rong Fan (`cnh-724`) |
 | the Yu ji tu engraved / the copy carved | 1136 / 1142 | the Library of Congress (`cnh-726`) |
 | the Kaogong ji dated / appended | c. 500 – 400 BCE / c. 155 – 129 BCE | Wenren; Sivin (`cnh-727`) |
@@ -1874,9 +1874,11 @@ cnh-716: 1853; 1931; 1890
 cnh-717: 1520
 cnh-719: 54
 cnh-720: 1368; 1644
-cnh-721: 1644; 1911; 1812
-cnh-723: 1368; 1644; 1437; 1571
+cnh-721: 1644; 1673; 1812; 1911
+cnh-722: 214; 141; 87; 1368; 1644; 2012
+cnh-723: 1368; 1644; 1465; 1487; 1571
 cnh-724: 1407; 1644; 1748
+cnh-725: 1793; 1816; 1873
 cnh-726: 1136; 1142
 cnh-727: 500; 400; 155; 129
 cnh-728: 1420; 1645; 1679; 1695
