@@ -35205,10 +35205,11 @@
   },
   "gr-909": {
    "answer": "narthex",
-   "title": "Narthex",
-   "url": "https://en.wikipedia.org/wiki/Narthex",
+   "title": "Ferula communis",
+   "url": "https://en.wikipedia.org/wiki/Ferula_communis",
    "via": "answer",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "gr-910": {
    "answer": "Pandora",

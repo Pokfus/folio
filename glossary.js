@@ -24799,7 +24799,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Murder_of_Parmenion": "330 BCE",
 "Achaean_League": "281/280 – 146 BCE",
 "Hall_of_Supreme_Harmony": "1420",
-"Altan_Khan": "1507 or 1508 – 1582"
+"Altan_Khan": "1507 or 1508 – 1582",
+"Homeric_Hymn_to_Demeter": "c. 650 – 550 BCE, disputed"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
