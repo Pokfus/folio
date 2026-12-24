@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c9f9128927d10500","counts":{"terms":1839,"points":1603,"countries":236,"windows":2942,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"52c4e05a6283ffa2","counts":{"terms":1839,"points":1603,"countries":236,"windows":2936,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -3257,7 +3257,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c9f9128927d10500","counts":
 "Lipetsk_Oblast":[39.207,52.746,"admin1","adm1:rus:ru-lip",0,37.83,37.712,51.879,40.703,53.592],
 "Lisbon":[-9.147,38.725,"capital",0,0,0],
 "Lisht":[31.231,29.57,"site",0,0,0],
-"Lit_clos":[32.61,25.721,"coord",0,0,0],
 "Lithuania":[24.09,55.1,"country","adm0:ltu",0,20.4,20.92,53.89,26.8,56.44],
 "Little_Rock":[-92.331,34.736,"town",0,0,0],
 "Liu_Song_dynasty":[113.157,29.214,"polity","pol:liu_song",439,3.14,100.881,16.936,122.687,38.762],
@@ -3980,7 +3979,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c9f9128927d10500","counts":
 "Rhakotis":[29.948,31.202,"city",0,0,0],
 "Rhine":[4.093,51.981,"coord",0,0,0],
 "Rhineland":[6.861,50.277,"region",0,0,0],
-"Rhinocorura":[33.803,31.132,"coord",0,0,0],
 "Rhode_Island":[-71.508,41.624,"admin1","adm1:usa:us-ri",0,40,-71.878,41.146,-71.122,42.016],
 "Rhodes":[27.924,36.175,"island",0,0,0],
 "Rhône":[5.239,45.786,"river",0,0,0],
@@ -4449,7 +4447,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c9f9128927d10500","counts":
 "Tikal":[-89.624,17.222,"site",0,0,0],
 "Timbuktu":[-2.999,16.773,"city",0,0,0],
 "Timgad":[6.469,35.484,"site",0,0,0],
-"Timna_Valley":[34.989,29.788,"coord",0,0,0],
 "Tirana":[19.819,41.328,"capital",0,0,0],
 "Tiryns":[22.8,37.599,"site",0,0,0],
 "Tiwanaku":[-68.673,-16.555,"site",0,0,0],
@@ -4516,7 +4513,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c9f9128927d10500","counts":
 "Tuna_el-Gebel":[30.704,27.738,"coord",0,0,0],
 "Tunis":[10.18,36.803,"capital",0,0,0],
 "Tunisia":[9.01,33.69,"country","adm0:tun",0,9.62,7.48,30.23,11.56,37.35],
-"Tura":[31.318,29.946,"coord",0,0,0],
 "Turkey":[34.51,39.35,"country","adm0:tur",0,4.6,25.66,35.82,44.81,42.1],
 "Turkmenistan":[58.68,39.86,"country","adm0:tkm",0,6.2,52.44,35.14,66.65,42.79],
 "Turks_and_Caicos_Islands":[-71.75,21.82,"country","adm0:tca",0,40,-72.48,21.49,-71.46,21.96],
@@ -4564,7 +4560,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c9f9128927d10500","counts":
 "Ural_Mountains":[59,60,"coord",0,0,0],
 "Urartu":[42,39.2,"coord",0,0,0],
 "Urayasu":[139.902,35.654,"coord",0,0,0],
-"Uronarti":[30.99,21.526,"coord",0,0,0],
 "Uruguay":[-55.97,-32.96,"country","adm0:ury",0,14.07,-58.44,-34.97,-53.12,-30.1],
 "Uruk":[45.637,31.326,"site",0,0,0],
 "Utah":[-111.544,39.501,"admin1","adm1:usa:us-ut",0,13.7,-114.043,37,-109.046,42],
@@ -4635,7 +4630,6 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"c9f9128927d10500","counts":
 "Wadi_Hammamat":[33.564,25.982,"site",0,0,0],
 "Wadi_Kubbaniya":[32.785,24.093,"site",0,0,0],
 "Wadi_Maghareh":[33.45,29.033,"site",0,0,0],
-"Wadi_el-Hudi":[33.131,23.962,"coord",0,0,0],
 "Waegwan_(enclave)":[129.075,35.18,"coord",0,0,0],
 "Wah-Sut":[31.919,26.185,"site",0,0,0],
 "Wakamiya_Ōji":[139.55,35.316,"region",0,0,0],
