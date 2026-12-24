@@ -1333,10 +1333,31 @@
     "cnh-877": ["Historiē", "Shu_(Egyptian_god)", "Zhang_Heng"], "cnh-878": ["Immortals"], "cnh-883": ["Tao"], "cnh-885": ["Yao"],
     "cnh-887": ["Mohe_people"], "cnh-889": ["Donglin_movement", "Jōdo-shū", "Tao"], "cnh-890": ["Ring_shout"], "cnh-893": ["Academy", "Yuan_dynasty"],
     "cnh-895": ["Greek_altar"], "cnh-897": ["Emperor_Wu_of_Han"], "cnh-899": ["Greek_altar"],
+    "cnh-901": ["Council", "Republic_of_China_(1912–1949)"], "cnh-902": ["Republic"], "cnh-905": ["Academy"],
+    "cnh-906": ["Yuan_dynasty"], "cnh-908": ["Yao", "Memorial_(society)"], "cnh-909": ["Historiē"],
+    "cnh-916": ["Republic", "State_Council_of_Joseon"], "cnh-918": ["Colonel"], "cnh-921": ["Taste", "Envoy"],
+    "cnh-922": ["Water"], "cnh-924": ["Flavor"], "cnh-925": ["Taiyuan", "Water"], "cnh-927": ["Jade"],
+    "cnh-928": ["Li_Yu_(Southern_Tang)"], "cnh-929": ["Yuan_dynasty"], "cnh-930": ["Kaiyuan_era", "Gautama_Buddha"],
+    "cnh-931": ["Yuan_dynasty"], "cnh-933": ["Hojok"], "cnh-935": ["Greek_lyric_poetry", "Historiē"], "cnh-936": ["Raga"],
+    "cnh-938": ["Historiē", "Water", "Yuan_dynasty"], "cnh-940": ["Republic"], "cnh-947": ["Li_Yu_(Southern_Tang)", "Taiga"],
+    "cnh-948": ["Water"], "cnh-950": ["Taste"], "cnh-951": ["Colophon_(publishing)"], "cnh-954": ["Book_of_Han"],
+    "cnh-955": ["Jin_dynasty_(266–420)"], "cnh-957": ["Greek_altar"], "cnh-959": ["Embassy"], "cnh-965": ["Taste"],
+    "cnh-966": ["Order_of_Assassins"], "cnh-969": ["Somatosensory_system"], "cnh-970": ["Silk", "Coinage"],
+    "cnh-971": ["Impressment"], "cnh-972": ["Historiē", "Water"], "cnh-975": ["KV5"], "cnh-977": ["Historiē"],
+    "cnh-978": ["Liber"], "cnh-986": ["Shang_dynasty"], "cnh-988": ["Earth", "Jade"], "cnh-992": ["Historiē"],
+    "cnh-996": ["Oracle"], "cnh-997": ["Academy"],
+  };
+  /* …and Ancient Egypt's eg-801 to eg-900 (2026-12-24, docs/full-audits/eg-801-900.md). `Overseer` is the American plantation's manager, so no
+     Egypt card may open it for an Egyptian official's title. */
+  const GLOSS_OFF_CARD_EG = {
+    "eg-806": ["Maya_civilisation"], "eg-812": ["Prophet"], "eg-815": ["Prophet"], "eg-822": ["State_of_Palestine"], "eg-828": ["Raga"],
+    "eg-833": ["Great_power"], "eg-837": ["Horus"], "eg-838": ["Greek_altar"], "eg-857": ["State_of_Palestine"], "eg-858": ["Akhet_(hieroglyph)"],
+    "eg-869": ["Akhet_(hieroglyph)"], "eg-871": ["Allotment"], "eg-877": ["Jordan"], "eg-888": ["Chōnin"], "eg-898": ["Perception"],
+    "eg-899": ["Athanasius_of_Alexandria", "Cleopatra_VII"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id]);
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }

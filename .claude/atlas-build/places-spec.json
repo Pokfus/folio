@@ -543,6 +543,30 @@
     "via": "add-place"
    }
   },
+  "pl:q1047061": {
+   "name": "Giant Wild Goose Pagoda",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q1047061",
+   "at": [
+    108.9593,
+    34.2198
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Giant Wild Goose Pagoda",
+   "manual": true,
+   "reason": "The pagoda of cnh-964",
+   "evidence": {
+    "classes": [
+     "Q199451",
+     "Q797765",
+     "Q6838244",
+     "Q10300916"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q1047144": {
    "name": "Echizen Province",
    "kind": "region",
@@ -17463,6 +17487,32 @@
      "Q82794",
      "Q1620908",
      "Q10860585"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q43286": {
+   "name": "Mogao Caves",
+   "kind": "site",
+   "sub": "cave",
+   "qid": "Q43286",
+   "at": [
+    94.8042,
+    40.0372
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Mogao Caves",
+   "manual": true,
+   "reason": "The caves of cnh-893, cnh-937 and cnh-982",
+   "evidence": {
+    "classes": [
+     "Q9259",
+     "Q35509",
+     "Q839954",
+     "Q1497364",
+     "Q1497375",
+     "Q10300916"
     ],
     "via": "add-place"
    }
