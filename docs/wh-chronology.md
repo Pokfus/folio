@@ -649,11 +649,13 @@ Filled batch by batch, from the source each row names.
 | Treaty of Tordesillas: signed / ratified by Castile (Arévalo) / ratified by Portugal (Setúbal) / confirmed by Julius II / Zaragoza | 7 June 1494 / 2 July 1494 / 5 September 1494 / 24 January 1506 / 22 April 1529 CE | Davenport (treaty texts); Spate; Princeton University Library (`wh-662`) |
 | Magellan expedition: left Seville / left Sanlúcar / entered the Pacific / Magellan killed / back at Sanlúcar | 10 August 1519 / 20 September 1519 / 28 November 1520 / 27 April 1521 / 6 September 1522 CE | Pigafetta; Fundación Elkano; Spate (`wh-663`; `wh-664` is `undatable`) |
 | Cortés: born / to the Indies / city taken (Julian) / marquis / died | c. 1485 / 1504 / 13 August 1521 / 6 July 1529 / 2 December 1547 CE | MacNutt; Cortés’s third letter; Riley (`wh-665`) |
-| Fall of Tenochtitlan: siege began (Cortés's count) / city taken | 30 May / 13 August 1521 CE | Cortés's third letter; Sahagún (`wh-666`) |
-| Pizarro: capitulation / Atahualpa seized (Spaniards entered on the 15th) / killed (Atahualpa's execution: 26 July 1533 Kolata, 29 August Prescott) | 26 July 1529 / 16 November 1532 / 26 June 1541 CE | Xerez; Prescott; Kolata (`wh-667`) |
-| Spanish conquest of the Inca Empire: convention / Manco's rising / Pizarro killed / Vilcabamba fell | 1532 – 1572 / 1536 / 26 June 1541 / June 1572 CE | Bauer et al.; Kolata (`wh-668`) |
-| Columbian exchange: began | 1492 CE | Hamilton et al.; Crosby 1972 as reported (`wh-669`) |
-| Cocoliztli: first wave / second wave | 1545 – 1548 / 1576 – 1578 CE (one study: 1580) | Acuña-Soto's group as reported; Vågene et al. (`wh-670`) |
+| Fall of Tenochtitlan | Spaniards driven out summer 1520; siege 30 May – 13 August 1521 (Julian), 75 days by Cortés’s count | Cortés, third letter; Restall; Luis (`wh-666`) |
+| Francisco Pizarro | born 1470s, year unrecorded (guesses from c. 1471 to c. 1478); licence July 1529; Lima 6 January 1535; killed 26 June 1541 | Prescott; Xeres, ed. Markham; Spate; <i>Archaeology</i>, 1999 (`wh-667`) |
+| Atahualpa | seized 16 November 1532; executed 1533, on 26 July (Kolata) or 29 August (Prescott) | Spate; Kolata; Prescott (`wh-667`, `wh-668`) |
+| Spanish conquest of the Inca Empire | 1532 – 1572: Cajamarca 16 November 1532; Manco’s rising 1536; Vilcabamba taken 24 June 1572; Túpac Amaru beheaded 24 September 1572 | Bauer, Halac-Higashimori and Cantarutti; Kolata; Spate (`wh-668`) |
+| Manco Inca | killed at Vitcos in 1544 or early 1545 | Bauer, Halac-Higashimori and Cantarutti (`wh-668`) |
+| Columbian exchange | from 1492; horses on Hispaniola 28 November 1493; named in Crosby’s book of 1972 | Nunn and Qian; Delsol and others; Crosby (`wh-669`, `us-041`) |
+| <i>Cocoliztli</i> epidemics | 1545 – 1548 (to 1550 in some studies) and 1576 – 1578 (to 1580 in one) | Acuña-Soto and others; Callaway; Marr and Kiracofe (`wh-670`) |
 | Potosí: silver found / mercury trial / mita begun | 1545 / 1571 / 1572 – 1573 CE (1545 or 1546; 1570 – 1572; 1572 or 1573) | Bakewell; Cieza; Salazar-Soler (`wh-671`; `wh-672` is `undatable`) |
 | Encomienda: royal order / Laws of Burgos / New Laws / clause revoked | December 1503 / 27 December 1512 / 1542 / 20 October 1545 CE (Roldán grants: 1497 Bourne, 1499 an encyclopedia) | Bourne (`wh-673`) |
 | Spanish Empire: in the Americas / mainland ended | 1492 – 1898 / 1824 CE | one encyclopedia's convention (`wh-674`) |
@@ -1578,10 +1580,10 @@ wh-662: 1494; 1506; 370
 wh-663: 1519; 1521; 1522
 wh-664: 1500; 1513; 1542; 1570
 wh-665: 1485; 1504; 1521; 1529; 1547
-wh-666: 1521; 50,000
-wh-667: 1475; 1532; 1533; 1541
+wh-666: 1520; 1521
+wh-667: 1529; 1532; 1533; 1535; 1538; 1541
 wh-668: 1532; 1536; 1572
-wh-669: 1492; 1509; 1534; 1500; 1972
+wh-669: 1492; 1493; 1972
 wh-670: 1545; 1548; 1576; 1578
 wh-671: 1545; 1571; 100,000; 1600; 4,000
 wh-672: 27.5
