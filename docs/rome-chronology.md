@@ -899,10 +899,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Arval Brethren: restored by the future Augustus / their inscribed acts run | c. 28 BCE / 21 BCE – 241 CE, last trace 304 CE | `rm-903` |
 | the Iseum Campense: temple standing by the Jewish triumph / burned in the fire under Titus, then rebuilt by Domitian | 71 CE / 80 CE | `rm-923` |
 | Mithraism: first firm evidence / most shrines abandoned by | c. 90 CE / c. 400 CE | `rm-924` |
+| the town Augustales first recorded (<i>sodales</i> Augustales at Rome: 14 CE, Tacitus) / freedmen barred from town councils, lex Visellia | from 12 BCE / 24 CE | `rm-925` |
 | consecratio: Julius Caesar named a god / Augustus / the word on coins from / last ruler on consecration coins | 42 BCE / 14 CE (17 September, rm-415) / 2nd century CE / Constantine, died 337 CE | `rm-926` |
 | the God-fearers' lists at Aphrodisias | c. 200 CE (first editors), or 4th century and probably 5th century CE | `rm-927` |
 | the Dura-Europos church: house built / church made / buried / found | 232 – 233 CE by a plaster inscription, disputed, perhaps earlier / c. 240 CE / c. 256 CE (use ended 254 – 256) / 1932 | `rm-928` |
 | the Decian persecution: the order / the dated certificates / faded after Decius's death | late 249 or early 250 CE / 12 June – 14 July 250 CE / June 251 CE | `rm-929` |
+| the law that <i>superstitio</i> cease | 341 CE (Codex Theodosianus 16.10.2) | `rm-930` (undatable, prose only) |
 | Horace: born / the Secular Hymn / died | 8 December 65 BCE / 17 BCE / 27 November 8 BCE | `rm-952` |
 | Octavian: takes the toga virilis (Feriale Cumanum; other accounts say 47 BCE) / his adoption confirmed by curiate law | 18 October 48 BCE, aged 15 / 43 BCE | `rm-797`, `rm-798` |
 | Ovid: born / banished / died / also dated (Peck) | 43 BCE / 8 CE / 17 CE / 18 CE | `rm-953` |
@@ -1891,6 +1893,7 @@ rm-921: 291
 rm-922: 204; 191
 rm-923: 80
 rm-924: 90; 400
+rm-925: 12
 rm-926: 42; 14; 337
 rm-928: 240; 256; 1932
 rm-929: 250; 251

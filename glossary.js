@@ -28137,7 +28137,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Golden_Age_of_Latin_literature": ["Golden Age of Latin"],
 "Old_Latin": ["archaic Latin"],
 "Ennius": ["Quintus Ennius"],
-"Fabula_palliata": ["palliata","palliatae","fabulae palliatae"],
+"Fabula_palliata": ["palliata","palliatae","fabulae palliatae","Roman comedy"],
 "Plautus": ["Titus Maccius Plautus"],
 "Terence": ["Publius Terentius Afer"],
 "Quintus_Fabius_Pictor": ["Fabius Pictor"],
