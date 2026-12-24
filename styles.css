@@ -11268,9 +11268,17 @@ body[data-theme="spark"] .page-head::after{display:none;}
 body[data-theme="spark"] :is(.eyebrow,.label,.hb-k,.group-label,.dk-sec-label){letter-spacing:.08em; font-weight:800;}
 body[data-theme="spark"] :is(.btn,.lr-open,.ld-go){
   border-radius:13px; font-family:var(--sans); font-weight:800; letter-spacing:.005em; text-transform:none;
-  -webkit-text-stroke:.018em; box-shadow:0 4px 0 var(--spark-depth);
+  -webkit-text-stroke:.018em;
 }
-body[data-theme="spark"].night .btn:not(.ghost):not(.zh):not(.danger){box-shadow:0 4px 0 #4182E5;}
+body[data-theme="spark"] .btn{box-shadow:0 4px 0 var(--button-depth,var(--spark-depth));}
+body[data-theme="spark"].night .btn{--button-depth:#4182E5;}
+/* Match the edge to the language badge or the ochre update tint in both modes. */
+body[data-theme="spark"] .btn.lp-add:not(.on){
+  --button-depth:color-mix(in srgb,var(--lp-bg,var(--indigo)) 75%,black);
+  color:#fff;
+}
+body[data-theme="spark"] .btn.lp-add.on{box-shadow:var(--shadow-sm); color:var(--ink);}
+body[data-theme="spark"] .btn.dk-up{--button-depth:color-mix(in srgb,var(--ochre) 55%,var(--rule));}
 body[data-theme="spark"] .auth-btn:not(.danger){
   background:var(--spark-blue); color:#FFF; box-shadow:0 3px 0 var(--spark-depth);
   border-radius:13px; font-weight:800; letter-spacing:0; text-transform:none;
