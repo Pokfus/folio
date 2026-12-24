@@ -939,6 +939,8 @@
     "gr-823": ["Apollonius_of_Rhodes", "Aristaeus"],
     "gr-824": ["Zeno_(emperor)", "Hermes"],
     "gr-825": ["Earth", "Cyrene", "Truth"],
+    "gr-827": ["Seleucus_I_Nicator"],
+    "gr-828": ["Aratus_of_Sicyon"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

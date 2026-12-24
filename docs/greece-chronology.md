@@ -1171,6 +1171,10 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
+| Ctesibius: Active | c. 270 BCE, under Ptolemy II | Francesco Grillo, “Hero of Alexandria’s Automata: A Critical Edition and Translation,… (`gr-830`) |
+| heliocentrism: Proposed | Before 232 BCE, by Aristarchus of Samos | Joshua David McDermott, “Disturbing the Hearth: Aristarchus’ Heliocentric Universe as… (`gr-827`) |
+| heliocentrism: Upheld | c. 150 BCE, by Seleucus of Seleucia | William H. Stahl, “Aristarchus of Samos,” Complete Dictionary of Scientific Biography… (`gr-827`) |
+| heliocentrism: Revived | 1543 CE, by Copernicus | Sheila Rabin, “Nicolaus Copernicus,” Stanford Encyclopedia of Philosophy, accessed 24… (`gr-827`) |
 | Earth's circumference: Measured by | Eratosthenes, c. 276 – 195 BCE | D. R. Dicks, “Eratosthenes,” in Complete Dictionary of Scientific Biography (Detroit:… (`gr-825`) |
 | Earth's circumference: His result | Eratosthenes made it 250,000 or 252,000 stades | D. R. Dicks, “Eratosthenes,” in Complete Dictionary of Scientific Biography (Detroit:… (`gr-825`) |
 | Earth's circumference: True figure | About 40,000 km, just under 25,000 miles | D. R. Dicks, “Eratosthenes,” in Complete Dictionary of Scientific Biography (Detroit:… (`gr-825`) |
@@ -1246,10 +1250,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | siege of Syracuse (213–212 BCE): Date | 213 – 212 BCE | Pavel Nývlt, “Livy’s Use of Thucydides in His Account of the Siege of Syracuse,”… (`gr-821`) |
 | conic section: First used | c. 360 – 350 BCE, credited to Menaechmus | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921),… (`gr-823`) |
 | conic section: Kepler’s law | 1609 CE, planets move in ellipses | Daniel A. Di Liscia, “Johannes Kepler,” in The Stanford Encyclopedia of Philosophy, ed.… (`gr-823`) |
-| Aristarchus of Samos: Ptolemy’s date | 281 – 280 BCE | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
-| Aristarchus of Samos: Recent reading | 280 – 279 BCE | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
-| Hipparchus of Nicaea: Observed | 161 – 126 BCE | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921),… (`gr-828`) |
-| precession of the equinoxes | 129 – 128 BCE | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921), 254, (`gr-829`) |
+| Aristarchus of Samos: Lived | c. 310 – 230 BCE, estimated dates | William H. Stahl, “Aristarchus of Samos,” Complete Dictionary of Scientific Biography… (`gr-826`) |
+| Aristarchus of Samos: Solstice seen | Summer 280 BCE, by him or his school | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
+| Hipparchus of Nicaea: Observed | 147 – 127 BCE, the dates that are certain | G. J. Toomer, “Hipparchus,” Complete Dictionary of Scientific Biography (Charles… (`gr-828`) |
+| precession of the equinoxes: Older records | 294 and 283 BCE, by Timocharis at Alexandria | G. J. Toomer, “Hipparchus,” Complete Dictionary of Scientific Biography (Charles… (`gr-829`) |
+| precession of the equinoxes: Discovery | c. 129 – 128 BCE, by Hipparchus | C. Philipp E. Nothaft, “Criticism of Trepidation Models and Advocacy of Uniform… (`gr-829`) |
+| precession of the equinoxes: Rate | About 1 degree in 72 years | NASA Science Editorial Team, “Milankovitch (Orbital) Cycles and Their Role in Earth’s… (`gr-829`) |
+| precession of the equinoxes: Full circle | About 26,000 years | Andrew Fraknoi, David Morrison and Sidney C. Wolff, Astronomy 2e, §2.2, “Ancient… (`gr-829`) |
 | Antikythera mechanism: Made: Seiradakis | c. 150 – 100 BCE | John H. Seiradakis, “The Antikythera Mechanism: From the Bottom of the Sea to the… (`gr-835`) |
 | Antikythera mechanism: Made: Iversen | c. 100 – 50 BCE | Paul Iversen and Alexander Jones, “The Back Plate Inscription and Eclipse Scheme of the… (`gr-835`) |
 | Antikythera mechanism: Wrecked | 84 – 67 BCE | John H. Seiradakis, “The Antikythera Mechanism: From the Bottom of the Sea to the… (`gr-835`) |
@@ -2365,9 +2372,10 @@ gr-821: 213; 212
 gr-822: 246; 221
 gr-823: 360; 350; 1609
 gr-824: 276; 195
-gr-826: 281; 280; 279
-gr-828: 161; 126
-gr-829: 129; 128
+gr-826: 280
+gr-827: 232; 150; 1543
+gr-828: 147; 127
+gr-829: 294; 283; 129; 128
 gr-830: 270
 gr-831: 250; 200
 gr-835: 150; 100; 50; 84; 67; 1901
