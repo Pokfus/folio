@@ -550,7 +550,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the College of Pontiffs enlarged to fifteen (a dictionary's year) | 81 BCE | `rm-897` |
 | captives sold sub corona: Veii (tradition) / the Veneti | 396 BCE / 56 BCE | `rm-803` |
 | declamation: the censors’ edict on Latin rhetoricians | 92 BCE | `rm-801` |
-| the puticuli: in use (no find dates them) / the praetor Lucius Sentius’s edict / covered by the gardens of Maecenas | c. 300 – 100 BCE / c. 93 – 80 BCE / c. 40 – 35 BCE | `rm-816` |
+| the puticuli: in use (no find dates them) / the praetor Lucius Sentius’s edict, the pits already sealed / the district covered for the gardens of Maecenas | c. 300 – 100 BCE / c. 93 – 80 BCE / c. 40 – 35 BCE | `rm-816` |
 | Caesar’s grant of citizenship to doctors at Rome (Suetonius gives no year) | c. 49 – 44 BCE | `rm-821` |
 | the Campus Martius: temple of Apollo / of Bellona / Circus Flaminius | 431 BCE / 296 BCE / 221 BCE | `rm-826` |
 | the domus: Octavius consul / Cicero buys his Palatine house | 165 BCE / 62 BCE | `rm-830` |
@@ -868,7 +868,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Theatre of Pompey: restored (Platner's year) | 32 BCE | `rm-880` |
 | the Theatre of Pompey: burned / its last recorded repairs / a ruin | 21, 80 and 247 CE / 507 – 511 CE / by the early 12th century | `rm-880` |
 | pantomime reaches Rome, by the ancient writers’ date (Jerome); simpler dances are older | 22 BCE | `rm-881` |
-| the Fasti Praenestini set up (one view) / found | c. 10 CE / 1770 | `rm-887` |
+| the Fasti Praenestini set up (6 – 9 CE in one study, not much before 10 in another) / found | c. 6 – 10 CE / 1770 – 1771 | `rm-887` |
+| the Stabian Baths at Pompeii built (Giglio and others, 2024); older books say 5th century BCE | after c. 130 – 120 BCE | `rm-886` |
 | Seneca's Epistulae Morales written | c. 62 – 65 CE | `rm-890` |
 | the Temple of Castor and Pollux rebuilt | 6 CE | `rm-894` |
 | the pontifex maximus: Augustus elected | 12 BCE | `rm-896` |
@@ -1854,7 +1855,7 @@ rm-880: 55; 32; 507; 511
 rm-881: 22
 rm-882: 107; 46; 43
 rm-884: 298; 305; 306
-rm-887: 10; 1770
+rm-887: 6; 10; 1770; 1771
 rm-890: 62; 65
 rm-894: 499; 484; 6
 rm-896: 254; 12; 375; 376

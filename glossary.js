@@ -24762,7 +24762,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Retiarius": "from the mid-1st century CE",
 "Gaius_Appuleius_Diocles": "c. 104 CE – after 146 CE",
 "Pantomimus": "from 22 BCE, by tradition",
-"Thermae": "from the late 1st century BCE"
+"Thermae": "from the late 1st century BCE",
+"Fasti_Praenestini": "c. 6–10 CE",
+"Bread_and_circuses": "c. 100–130 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
