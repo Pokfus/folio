@@ -36221,7 +36221,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Third_Sacred_War": ["Phocian War"],
 "Battle_of_Chaeronea": ["Battle of Chaironeia","Chaeronea"],
 "League_of_Corinth": ["Hellenic League of Philip II","Corinthian League"],
-"Cultural_Revolution": ["Great Proletarian Cultural Revolution"]
+"Cultural_Revolution": ["Great Proletarian Cultural Revolution"],
+"Pan_Jixun": ["P’an Chi-hsün"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
