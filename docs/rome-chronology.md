@@ -517,7 +517,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Roman–Parthian Wars (a modern name): begun / Rome's first defeat | 54 BCE (Crassus crosses the Euphrates) / 53 BCE | `rm-772` |
 | Bithynia: bequeathed / joined to Pontus | 74 BCE / 64 or 63 BCE | `rm-774` |
 | Muziris: the port flourished | c. 100 BCE – 300 CE | `rm-784` |
-| divortium: Carvilius's first divorce (tradition; Gellius's years on Varro's epoch) | 231 BCE / also 235 BCE | `rm-793` |
+| divortium: Carvilius's 'first' divorce (tradition; Gellius's translator converts the years; the Twelve Tables and a case of 307/6 BCE are earlier) | 231 BCE / also 235 BCE | `rm-793` |
 | the grammaticus: Crates's first lectures (Suetonius: about the time Ennius died) | 168 BCE | `rm-800` |
 | collegia: senate decree suppressing them / Clodius's law restoring them | 64 BCE / 58 BCE | `rm-813` |
 | the frumentatio: cheap sales / made free / the roll cut | 123 BCE / 58 BCE / 46 BCE | `rm-815` |
@@ -993,7 +993,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Roman Egypt and Alexandria: the end of Roman rule | treaty of 8 November 641 CE; Alexandria evacuated September 642 CE | `rm-765`, `rm-766` |
 | Calleva abandoned | between the 5th and 7th centuries CE; disputed (excavators: c. 550 – 650 CE) | `rm-781` |
 | silkworm eggs brought to Justinian | c. 550 CE (Procopius gives no year) | `rm-785` |
-| tutela mulierum: still in force / likely abolished (one argument) | c. 318 CE / c. 320 – 325 CE | `rm-795` |
+| the law of divorce: Constantine's limits / Theodosius II / Justinian bans consent / allowed again | 331 CE / 439 and 449 CE / 542 CE / 566 CE | `rm-793` |
+| the old dowry suit abolished by Justinian | 530 CE | `rm-792` |
+| tutela mulierum: still in force / likely abolished (one argument; others from the late 3rd to the 5th century) | c. 318 CE / c. 320 – 325 CE | `rm-795` |
 | the grammaticus: the salary law (CTh 13.3.11) | 376 CE | `rm-800` |
 | the Regionary Catalogues compiled / one study's bracket | c. 300 – 400 CE / 334 – 357 CE | `rm-827` |
 | the cursus publicus: the name first attested / first in a law | 310 CE / 315 CE | `rm-858` |
@@ -1763,7 +1765,7 @@ rm-778: 240; 210
 rm-781: 20; 10; 70; 80; 270
 rm-782: 1885
 rm-783: 17; 24
-rm-793: 235; 231
+rm-793: 235; 231; 331; 542
 rm-795: 451; 450; 318; 320; 325
 rm-800: 168; 301; 376
 rm-807: 509; 4
