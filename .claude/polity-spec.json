@@ -284,7 +284,7 @@
       ],
       "years": [
         1776,
-        1800
+        1802
       ]
     },
     "italy": {
@@ -655,6 +655,10 @@
       "label": "Kingdom of Georgia",
       "cliopatria": [
         "Kingdom of Georgia"
+      ],
+      "years": [
+        1010,
+        1800
       ]
     },
     "umayyad": {
@@ -945,14 +949,24 @@
         "(Spanish Empire)"
       ],
       "exceptYears": [
-        1920,
-        1920
+        [
+          1800,
+          1802
+        ],
+        [
+          1920,
+          1920
+        ]
       ]
     },
     "portuguese_empire": {
       "label": "Portuguese Empire",
       "cliopatria": [
         "(Portuguese Empire)"
+      ],
+      "exceptYears": [
+        1800,
+        1802
       ]
     },
     "ottoman": {
@@ -2081,6 +2095,330 @@
       "years": [
         1898,
         1914
+      ],
+      "rowsAt": [
+        [
+          1800,
+          1804
+        ]
+      ]
+    },
+    "joseon": {
+      "label": "Joseon",
+      "cliopatria": [
+        "Joseon"
+      ],
+      "years": [
+        1640,
+        1859
+      ]
+    },
+    "portugal_1800": {
+      "label": "Kingdom of Portugal",
+      "cliopatria": [
+        "Kingdom of Portugal"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "capitalFrom": "portuguese_empire"
+    },
+    "oyo_empire": {
+      "label": "Oyo Empire",
+      "cliopatria": [
+        "Oyo Empire"
+      ],
+      "years": [
+        1769,
+        1819
+      ]
+    },
+    "morocco_1800": {
+      "label": "Morocco",
+      "cliopatria": [
+        "Morocco"
+      ],
+      "years": [
+        1769,
+        1860
+      ]
+    },
+    "portuguese_overseas": {
+      "label": "Portuguese possessions in America and Africa",
+      "cliopatria": [
+        "Portuguese Empire"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "saxony_1800": {
+      "label": "Electorate of Saxony",
+      "cliopatria": [
+        "Electorate of Saxony"
+      ],
+      "years": [
+        1791,
+        1802
+      ]
+    },
+    "regency_of_algiers": {
+      "label": "Regency of Algiers",
+      "cliopatria": [
+        "Regency of Algiers"
+      ],
+      "years": [
+        1792,
+        1829
+      ]
+    },
+    "beylik_of_tunis": {
+      "label": "Beylik of Tunis",
+      "cliopatria": [
+        "Beylik of Tunis"
+      ],
+      "years": [
+        1796,
+        1829
+      ]
+    },
+    "tripoli_1800": {
+      "label": "Tripoli",
+      "cliopatria": [
+        "Karamanli Dynasty"
+      ],
+      "years": [
+        1796,
+        1835
+      ]
+    },
+    "prussia_1800": {
+      "label": "Kingdom of Prussia",
+      "cliopatria": [
+        "Kingdom of Prussia"
+      ],
+      "years": [
+        1797,
+        1802
+      ]
+    },
+    "hre_minor_states": {
+      "label": "Holy Roman Empire Minor States",
+      "cliopatria": [
+        "Holy Roman Empire Minor States"
+      ],
+      "years": [
+        1797,
+        1802
+      ]
+    },
+    "russia_1800": {
+      "label": "Russian Empire",
+      "cliopatria": [
+        "Russian Empire"
+      ],
+      "rowsAt": [
+        [
+          1799,
+          1800
+        ],
+        [
+          1801,
+          1802
+        ]
+      ]
+    },
+    "awadh": {
+      "label": "Awadh",
+      "cliopatria": [
+        "Nawab of Awadh"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "spanish_overseas": {
+      "label": "Spanish colonies",
+      "cliopatria": [
+        "Spanish Empire"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "spain_1800": {
+      "label": "Kingdom of Spain",
+      "cliopatria": [
+        "Kingdom of Spain"
+      ],
+      "years": [
+        1800,
+        1802
+      ],
+      "capitalFrom": "spanish_empire"
+    },
+    "sikh_empire": {
+      "label": "Sikh Empire",
+      "cliopatria": [
+        "Sikh Empire"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "saint_domingue": {
+      "label": "Saint-Domingue",
+      "cliopatria": [
+        "Haiti"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "portuguese_colonies_1800": {
+      "label": "Portuguese possessions in Asia",
+      "cliopatria": [
+        "Portuguese Colonies"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "durrani_empire": {
+      "label": "Durrani Empire",
+      "cliopatria": [
+        "Durrani Empire"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "french_louisiana": {
+      "label": "French Louisiana",
+      "cliopatria": [
+        "French Louisiana"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "french_republic": {
+      "label": "French First Republic",
+      "cliopatria": [
+        "French Consulate"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "great_britain": {
+      "label": "Kingdom of Great Britain",
+      "cliopatria": [
+        "Kingdom of Great Britain"
+      ],
+      "years": [
+        1799,
+        1800
+      ]
+    },
+    "habsburg_1800": {
+      "label": "Habsburg monarchy",
+      "cliopatria": [
+        "Habsburg Monarchy"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "sikh_confederacy": {
+      "label": "Sikh Confederacy",
+      "cliopatria": [
+        "Sikh Confederacy"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "uk_1801": {
+      "label": "United Kingdom of Great Britain and Ireland",
+      "cliopatria": [
+        "Kingdom of Great Britain"
+      ],
+      "years": [
+        1801,
+        1819
+      ]
+    },
+    "sweden_1800": {
+      "label": "Sweden",
+      "cliopatria": [
+        "Swedish Empire"
+      ],
+      "years": [
+        1763,
+        1808
+      ]
+    },
+    "principality_of_moldavia": {
+      "label": "Principality of Moldavia",
+      "cliopatria": [
+        "Principality of Moldavia"
+      ],
+      "years": [
+        1792,
+        1806
+      ]
+    },
+    "wallachia_1800": {
+      "label": "Principality of Wallachia",
+      "cliopatria": [
+        "Principality of Wallachia"
+      ],
+      "years": [
+        1792,
+        1804
+      ]
+    },
+    "nepal_1800": {
+      "label": "Nepal",
+      "cliopatria": [
+        "Nepal"
+      ],
+      "years": [
+        1794,
+        1802
+      ]
+    },
+    "carnatic_sultanate": {
+      "label": "Carnatic Sultanate",
+      "cliopatria": [
+        "Carnatic Sultanate"
+      ],
+      "years": [
+        1800,
+        1802
+      ]
+    },
+    "british_empire_1800": {
+      "label": "British Empire",
+      "cliopatria": [
+        "British Empire"
+      ],
+      "years": [
+        1800,
+        1802
       ]
     }
   },
@@ -3038,12 +3376,17 @@
     },
     "wh-674": {
       "area": [
-        "spanish_empire"
+        "spanish_empire",
+        "spanish_overseas",
+        "spain_1800"
       ]
     },
     "wh-675": {
       "area": [
-        "portuguese_empire"
+        "portuguese_empire",
+        "portugal_1800",
+        "portuguese_overseas",
+        "portuguese_colonies_1800"
       ]
     },
     "wh-687": {
@@ -3230,6 +3573,216 @@
     "wh-863": {
       "area": [
         "qajar_persia"
+      ]
+    },
+    "ko-401": {
+      "area": [
+        "joseon"
+      ]
+    },
+    "wh-737": {
+      "area": [
+        "oyo_empire"
+      ]
+    },
+    "wh-726": {
+      "area": [
+        "oyo_empire",
+        "saint_domingue",
+        "great_britain"
+      ]
+    },
+    "us-341": {
+      "area": [
+        "morocco_1800",
+        "regency_of_algiers",
+        "beylik_of_tunis",
+        "tripoli_1800"
+      ]
+    },
+    "wh-497": {
+      "area": [
+        "saxony_1800",
+        "hre_minor_states"
+      ]
+    },
+    "wh-757": {
+      "area": [
+        "prussia_1800",
+        "saint_domingue",
+        "french_republic",
+        "great_britain",
+        "habsburg_1800"
+      ]
+    },
+    "wh-762": {
+      "area": [
+        "prussia_1800",
+        "russia_1800",
+        "saint_domingue",
+        "french_republic",
+        "habsburg_1800"
+      ]
+    },
+    "wh-763": {
+      "area": [
+        "prussia_1800",
+        "russia_1800",
+        "saint_domingue",
+        "habsburg_1800",
+        "uk_1801"
+      ]
+    },
+    "ru-377": {
+      "area": [
+        "prussia_1800",
+        "habsburg_1800"
+      ]
+    },
+    "ru-296": {
+      "area": [
+        "russia_1800"
+      ]
+    },
+    "ru-378": {
+      "area": [
+        "russia_1800",
+        "great_britain",
+        "british_empire_1800"
+      ]
+    },
+    "ru-810": {
+      "area": [
+        "russia_1800",
+        "georgia"
+      ]
+    },
+    "in-491": {
+      "area": [
+        "awadh"
+      ]
+    },
+    "in-499": {
+      "area": [
+        "awadh"
+      ]
+    },
+    "in-498": {
+      "area": [
+        "awadh"
+      ]
+    },
+    "ru-371": {
+      "area": [
+        "georgia"
+      ]
+    },
+    "in-495": {
+      "area": [
+        "sikh_empire"
+      ]
+    },
+    "in-496": {
+      "area": [
+        "sikh_empire",
+        "sikh_confederacy"
+      ]
+    },
+    "wh-730": {
+      "area": [
+        "saint_domingue"
+      ]
+    },
+    "wh-733": {
+      "area": [
+        "saint_domingue"
+      ]
+    },
+    "wh-741": {
+      "area": [
+        "saint_domingue"
+      ]
+    },
+    "wh-767": {
+      "area": [
+        "saint_domingue",
+        "great_britain"
+      ]
+    },
+    "wh-768": {
+      "area": [
+        "saint_domingue"
+      ]
+    },
+    "us-337": {
+      "area": [
+        "saint_domingue",
+        "french_louisiana",
+        "uk_1801"
+      ]
+    },
+    "us-497": {
+      "area": [
+        "saint_domingue"
+      ]
+    },
+    "in-481": {
+      "area": [
+        "durrani_empire"
+      ]
+    },
+    "us-325": {
+      "area": [
+        "french_republic",
+        "great_britain"
+      ]
+    },
+    "ru-357": {
+      "area": [
+        "habsburg_1800"
+      ]
+    },
+    "ru-385": {
+      "area": [
+        "sweden_1800",
+        "uk_1801"
+      ]
+    },
+    "ru-391": {
+      "area": [
+        "sweden_1800",
+        "uk_1801"
+      ]
+    },
+    "ru-392": {
+      "area": [
+        "sweden_1800"
+      ]
+    },
+    "ru-393": {
+      "area": [
+        "principality_of_moldavia",
+        "wallachia_1800"
+      ]
+    },
+    "wh-718": {
+      "area": [
+        "nepal_1800"
+      ]
+    },
+    "cnh-548": {
+      "area": [
+        "nepal_1800"
+      ]
+    },
+    "in-523": {
+      "area": [
+        "carnatic_sultanate"
+      ]
+    },
+    "us-321": {
+      "area": [
+        "great_britain"
       ]
     }
   }

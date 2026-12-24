@@ -19248,6 +19248,293 @@
     "minInsideM": 13000,
     "maxAreaChange": 0.001
    }
+  },
+  {
+   "id": "ireland-before-union",
+   "series": "ireland_1800",
+   "name": "Kingdom of Great Britain",
+   "date": "2026-12-24",
+   "what": "Kingdom of Ireland, 1799–1800. Use the complete polygon containing Dublin from the Great Britain row.",
+   "evidence": [
+    "Wikidata CC0, Q161885 and Q215530 end on 1801-01-01. Q174193 starts on that day. SPARQL checked 2026-12-24."
+   ],
+   "parts": "only",
+   "rows": {
+    "1800..1819": "16186693a9d2a66b83175d59de0dfe55727edf3da289af0a1796f94f788cace1",
+    "1799..1799": "590ab5472f9e86b8f85442dea7ddc3ec6c2e97cbccaefc249d4c1c3024b66867"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 1000
+   }
+  },
+  {
+   "id": "britain-before-union",
+   "series": "great_britain",
+   "name": "Kingdom of Great Britain",
+   "date": "2026-12-24",
+   "what": "Kingdom of Great Britain, 1799–1800. Leave the Irish polygon to the Kingdom of Ireland until the Union.",
+   "evidence": [
+    "Wikidata CC0, Q161885 and Q215530 end on 1801-01-01. Q174193 starts on that day. SPARQL checked 2026-12-24."
+   ],
+   "parts": "except",
+   "rows": {
+    "1800..1819": "16186693a9d2a66b83175d59de0dfe55727edf3da289af0a1796f94f788cace1",
+    "1799..1799": "590ab5472f9e86b8f85442dea7ddc3ec6c2e97cbccaefc249d4c1c3024b66867"
+   },
+   "over": [],
+   "check": {
+    "name": "Dublin",
+    "point": [
+     -6.26,
+     53.35
+    ],
+    "minInsideM": 1000
+   }
+  },
+  {
+   "id": "dutch-indies-1800",
+   "series": "dutch_indies_1800",
+   "name": "Dutch East Indies",
+   "date": "2026-12-24",
+   "what": "Dutch East Indies, 1800–1802. The colonial row takes precedence where the Batavian Republic also holds its land.",
+   "evidence": [
+    "Cliopatria v0.2.0 CC BY 4.0, overlapping component rows at 1800. See the 1800 audit."
+   ],
+   "parts": "all",
+   "rows": {
+    "1800..1802": "ee799ee8bf9cb64ed083a50935e76853127e19cbcbe2381da42c9771f0d2e0d9"
+   },
+   "over": [
+    "batavian_republic"
+   ],
+   "check": {
+    "name": "Batavia",
+    "point": [
+     106.82,
+     -6.18
+    ],
+    "minInsideM": 1000
+   }
+  },
+  {
+   "id": "french-india-1800",
+   "series": "french_india",
+   "name": "French India",
+   "date": "2026-12-24",
+   "what": "French India, 1800–1802. The colonial row takes precedence where the Consulate repeats its islands.",
+   "evidence": [
+    "Cliopatria v0.2.0 CC BY 4.0, overlapping component rows at 1800. See the 1800 audit."
+   ],
+   "parts": "all",
+   "rows": {
+    "1741..1814": "02ae40c9b68ea5ae0d933a0dae088d64e0468d0b3f0e5444e401d08a56450f54"
+   },
+   "over": [
+    "french_republic"
+   ],
+   "check": {
+    "name": "Réunion",
+    "point": [
+     55.53,
+     -21.12
+    ],
+    "minInsideM": 1000
+   }
+  },
+  {
+   "id": "russia-kartli-1801",
+   "series": "russia_1800",
+   "name": "Russian Empire",
+   "years": [
+    1801,
+    1802
+   ],
+   "date": "2026-12-24",
+   "what": "Russian Empire, 1801–1802. Add the entire eastern Georgian polygon of 1800–1802 after annexation.",
+   "evidence": [
+    "Cliopatria v0.2.0 CC BY 4.0, Kingdom of Georgia 1800–1802. Wikidata CC0 Q282475 ends in 1801, SPARQL checked 2026-12-24."
+   ],
+   "derive": {
+    "row": {
+     "name": "Kingdom of Georgia",
+     "from": 1800,
+     "to": 1802
+    },
+    "box": [
+     42,
+     40,
+     48,
+     44
+    ],
+    "rowSha": "0c589e9792d854d452baff1ba71cc6c05c44e3930f24327abd26885755fa227c"
+   },
+   "check": {
+    "name": "Tbilisi",
+    "point": [
+     44.7925,
+     41.7225
+    ],
+    "minInsideM": 1000,
+    "minAddKm2": 50000,
+    "maxAddKm2": 60000
+   },
+   "add": [
+    [
+     42.86325,
+     41.58688
+    ],
+    [
+     43.19265,
+     41.19769
+    ],
+    [
+     43.57847,
+     41.13284
+    ],
+    [
+     43.55565,
+     41.00319
+    ],
+    [
+     43.87315,
+     41.00319
+    ],
+    [
+     43.99747,
+     40.80877
+    ],
+    [
+     44.23536,
+     40.80877
+    ],
+    [
+     44.29167,
+     40.67919
+    ],
+    [
+     44.62021,
+     40.74397
+    ],
+    [
+     44.75553,
+     40.61441
+    ],
+    [
+     45.60324,
+     40.48487
+    ],
+    [
+     45.99196,
+     40.87357
+    ],
+    [
+     46.48021,
+     40.93837
+    ],
+    [
+     46.7809,
+     41.26253
+    ],
+    [
+     47.11161,
+     41.32738
+    ],
+    [
+     47.21682,
+     41.45712
+    ],
+    [
+     47.22973,
+     41.522
+    ],
+    [
+     46.81643,
+     41.84651
+    ],
+    [
+     46.43057,
+     41.91144
+    ],
+    [
+     46.44343,
+     41.97638
+    ],
+    [
+     46.22971,
+     42.10628
+    ],
+    [
+     45.68342,
+     42.17124
+    ],
+    [
+     45.6802,
+     42.56119
+    ],
+    [
+     45.44003,
+     42.56119
+    ],
+    [
+     45.15796,
+     42.75629
+    ],
+    [
+     44.74463,
+     42.69125
+    ],
+    [
+     44.60952,
+     42.82134
+    ],
+    [
+     44.52935,
+     42.82134
+    ],
+    [
+     44.09137,
+     42.62621
+    ],
+    [
+     43.78325,
+     42.69125
+    ],
+    [
+     43.67878,
+     42.56119
+    ],
+    [
+     43.69836,
+     42.23621
+    ],
+    [
+     43.47917,
+     41.91144
+    ],
+    [
+     43.22817,
+     41.84651
+    ],
+    [
+     43.2049,
+     41.71668
+    ],
+    [
+     42.88617,
+     41.71668
+    ]
+   ],
+   "addKm2": 54638.2,
+   "rows": {
+    "1799..1802": "083910650006757bda06894ec3384a243aa4feb1460d94375d0fe8703f205b5b"
+   },
+   "pins": {}
   }
  ]
 }
