@@ -948,6 +948,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
 | the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| virtus: the temple vowed at Clastidium / the temple of Virtus dedicated / Augustus's golden shield | 222 BCE / 205 BCE / 27 BCE | `rm-695` |
 | land given to tribesmen for guarding the frontier (CTh 7.15.1), not a law on the limitanei | 29 April 409 CE | `rm-690` (table) |
 | the limitanei: cash prices in Palestine (CTh 7.4.30) / Justinian's order for Africa (CJ 1.27.2) | 23 March 409 CE / 13 April 534 CE | `rm-690` |
 | donative: Caesar’s triumph / the first accession gift, Claudius / Julian’s promise / Leo I’s | 46 BCE / 41 CE / 360 CE / 457 CE | `rm-685` |
@@ -964,8 +965,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the legions: 28 under Augustus, 25 after the loss of three with Varus | 9 CE | `rm-641`, `rm-642` |
 | the Altar of Victory: statue set up / first removed / removed by Gratian / Symmachus’ plea | 29 BCE / 357 CE / 382 CE / 384 CE (Eugenius’ restoration, 393, is disputed) | `rm-607` |
 | the annona militaris: made regular / three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 284 – 305 CE (Diocletian) / 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
-| the laeti: first attested / the land law / the levy law | 296 CE or 297 CE / 5 April 399 CE / 30 January 400 CE | `rm-691` |
-| the clibanarii: Nazarius's panegyric / in Constantius II's procession at Rome | 1 March 321 CE / 357 CE | `rm-692` |
+| the laeti: first attested / the raid on Lyon / the land law / the levy law | 296 CE or 297 CE / 357 CE / 5 April 399 CE / 30 January 400 CE | `rm-691` |
+| the clibanarii: beaten near Turin / Nazarius's panegyric / at Mursa / in Constantius II's procession at Rome and at Strasbourg | 312 CE / 1 March 321 CE / 351 CE / 357 CE | `rm-692` |
 | Vegetius's Epitoma written (a modern bracket) | 383 – 450 CE | `rm-694` |
 | the formulas banned | 342 CE | `rm-724` |
 | Papinian: the notes annulled / the Law of Citations | 321 CE (possibly 324) / 426 CE | `rm-728` |
@@ -1681,10 +1682,11 @@ rm-687: 9; 92; 97
 rm-688: 205; 208; 207
 rm-689: 85; 130; 97; 105; 1973
 rm-690: 409; 534
-rm-691: 296; 297; 399; 400
-rm-692: 321; 357
+rm-691: 296; 297; 357; 399; 400
+rm-692: 312; 357
 rm-693: 84; 96
 rm-694: 383; 450
+rm-695: 222; 205; 27
 rm-698: 186; 20
 rm-701: 447; 241
 rm-702: 139; 131; 107
