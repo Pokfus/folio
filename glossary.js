@@ -47983,7 +47983,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Cesar_Chavez": ["person","history","labour","activism","united states"],
 "Red_Power_movement": ["event","history","politics","activism","united states"],
 "Asian_American_movement": ["event","history","politics","activism","united states"],
-"Stonewall_riots": ["event","history","politics","activism","united states"],
+"Stonewall_riots": ["event","history","politics","activism","civil rights","united states"],
 "LGBTQ_movements_in_the_United_States": ["concept","history","civil rights","united states","lgbtq"],
 "Disability_rights_movement": ["concept","history","civil rights","politics","disability"],
 "Environmental_movement_in_the_United_States": ["concept","history","environment","united states"],
