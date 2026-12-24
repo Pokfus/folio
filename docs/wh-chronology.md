@@ -832,7 +832,7 @@ Filled batch by batch, from the source each row names.
 | Unequal treaties in China: first treaty / slogan / given up by Britain and the USA | 29 August 1842 / 1923 / 11 January 1943; Japan’s foreign courts ended 1899 | Perdue; Tse; Ma; NDL (`wh-841`) |
 | Taiping Rebellion: kingdom proclaimed at Jintian / Nanjing taken / Nanjing retaken | 11 January 1851 / 19 March 1853 / 19 July 1864 | Theobald; Kikuchi; Têng dates the outbreak July 1850 (`wh-842`) |
 | Boxer Rebellion: rising spreads / legations siege / Protocol signed | 1899 (first attacks 1898 by Perdue and Sebring) / 20 June – 14 August 1900 / 7 September 1901 | Klein; Perdue and Sebring; the Protocol (`wh-843`) |
-| Meiji Restoration: palace coup / Boshin War ended / domains ended | 3 January 1868 / June 1869 / 29 August 1871 | Wachutka; Nippon.com (`wh-844`) |
+| Meiji Restoration: palace coup / Boshin War ended / domains ended | 3 January 1868 / 27 June 1869 / 29 August 1871 | Wachutka; Seizelet; Nippon.com (`wh-844`) |
 | Zaibatsu: Mitsubishi’s first firm / Mitsui’s holding company / break-up plan approved | 1870 / 1909 / 6 November 1945 | Mitsubishi Electric; Okazaki; SCAPIN-244 (`wh-845`) |
 | First Sino-Japanese War: naval clash / war declared / Port Arthur taken / treaty signed / powers’ note | 25 July 1894 / 1 August 1894 / 21 November 1894 / 17 April 1895 / 23 April 1895 CE | JACAR; Morse; the treaty text; Zachmann (`wh-846`) |
 | Russo-Japanese War: fighting began / war declared / Port Arthur surrendered / Tsushima / treaty signed | 8 February 1904 (26 January Old Style) / 10 February 1904 / 2 January 1905 / 27 – 28 May 1905 / 5 September 1905 CE | Dower; Raichurkar; Kowner; the treaty text (`wh-847`) |
@@ -1815,7 +1815,7 @@ wh-840: 3 November 1839; 29 August 1842; 1856; 24 October 1860
 wh-841: 29 August 1842; 1899; 1923; 11 January 1943
 wh-842: 11 January 1851; 19 March 1853; 19 July 1864; 20 to 30 million
 wh-843: 1898; 1899; 20 June – 14 August 1900; 7 September 1901; 450 million
-wh-844: 3 January 1868; June 1869; 29 August 1871; 261
+wh-844: 3 January 1868; 27 June 1869; 29 August 1871; 261
 wh-845: 1870; 6 November 1945
 wh-846: 25 July 1894; 16 September 1894; 17 April 1895
 wh-847: 8 February 1904; 27 – 28 May 1905; 5 September 1905
