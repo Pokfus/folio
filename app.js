@@ -891,7 +891,9 @@
     "gr-755": ["Battle_of_Heraclea"],
     "gr-772": ["Menes", "Battle_of_Heraclea"],
     "gr-775": ["Cleopatra_VII", "Berenice_Troglodytica"],
-    "gr-770": ["Gaul"]
+    "gr-770": ["Gaul"],
+    "gr-776": ["Battle_of_Heraclea"],
+    "gr-777": ["Order_of_Assassins", "Berenice_Troglodytica"]
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

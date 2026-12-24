@@ -1088,15 +1088,20 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | ruler cult: In Egypt | 272/271 BCE | Stefano G. Caneva, “Ptolemy I: Politics, Religion and the Transition to Hellenistic… (`gr-774`) |
 | basilissa: First known | c. 306 BCE | Branko F. van Oppen de Ruiter, “Amastris: The First Hellenistic Queen,” Historia… (`gr-775`) |
 | basilissa: First coins | c. 295 – 285 BCE | Branko F. van Oppen de Ruiter, “Amastris: The First Hellenistic Queen,” Historia… (`gr-775`) |
-| Arsinoe II: Wed Lysimachus | 300 – 298 BCE | E. R. Bevan, The House of Ptolemy (London: Methuen, 1927), chap. 2, LacusCurtius,… (`gr-776`) |
-| Arsinoe II: Reached Egypt | between 279 and 274 BCE | Justin, Epitome of the Philippic History of Pompeius Trogus 24.2–3, trans. John… (`gr-776`) |
-| Arsinoe II: Death | 270 BCE, or 268 BCE | Adalberto Magnelli and Giulia Senesi, “On a Spring Full Moon, Observations on the… (`gr-776`) |
-| Berenice II: Lock dedicated | summer 246 BCE | E. R. Bevan, The House of Ptolemy (London: Methuen, 1927), chap. 6, LacusCurtius,… (`gr-777`) |
-| Berenice II: Nemean victory | 245 BCE, chariot race | Alexandros Kampakoglou, “Melampus in Callimachus and Hesiod,” Classical Journal… (`gr-777`) |
-| Berenice II: Death | 221 BCE, on Ptolemy IV's orders | Jona Lendering, “Berenice II,” Livius.org, last modified 10 August 2020,… (`gr-777`) |
-| Antioch: Founded | after 301 BCE | Jona Lendering, “Antioch (Antakya),” Livius.org, last modified 24 September 2020, (`gr-780`) |
-| Antioch: Taken by Egypt | 246 – 241 BCE | Jona Lendering, “Antioch (Antakya),” Livius.org, last modified 24 September 2020, (`gr-780`) |
-| Antioch: Roman rule | from 64 BCE | Jona Lendering, “Antioch (Antakya),” Livius.org, last modified 24 September 2020, (`gr-780`) |
+| Arsinoe II: Birth | c. 316 BCE, a modern estimate | Jens Bartels, review of Arsinoë of Egypt and Macedon: A Royal Life, by Elizabeth… (`gr-776`) |
+| Arsinoe II: First marriage | c. 300/299 BCE, to Lysimachus of Thrace | Branko F. van Oppen de Ruiter, “The Agathocles Affair, or The Fall of the House of… (`gr-776`) |
+| Arsinoe II: Second marriage | c. 281/280 BCE, to Ptolemy Ceraunus | Branko F. van Oppen de Ruiter, “The Agathocles Affair, or The Fall of the House of… (`gr-776`) |
+| Arsinoe II: Third marriage | by about 275 BCE, to her brother Ptolemy II | Branko F. van Oppen de Ruiter, “The Agathocles Affair, or The Fall of the House of… (`gr-776`) |
+| Arsinoe II: Death | July 270 BCE or 268 BCE, disputed | Adalberto Magnelli and Giulia Senesi, “On a Spring Full Moon, Observations on the… (`gr-776`) |
+| Berenice II: Birth | c. 267/266 BCE, daughter of Magas of Cyrene | Iiro Laukola, “Macedonian Kings, Egyptian Pharaohs: The Ptolemaic Family in the… (`gr-777`) |
+| Berenice II: Became queen | 246 BCE, as the wife of Ptolemy III of Egypt | Iiro Laukola, “Macedonian Kings, Egyptian Pharaohs: The Ptolemaic Family in the… (`gr-777`) |
+| Berenice II: Lock of hair | offered probably in autumn 245 BCE | Iiro Laukola, “Macedonian Kings, Egyptian Pharaohs: The Ptolemaic Family in the… (`gr-777`) |
+| Berenice II: Death | 221 BCE, murdered in the reign of her son | Polybius, Histories 15.25, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-777`) |
+| dioiketes: Best known | Apollonius, in office c. 261 – 246 BCE | Christelle Fischer-Bovet, “Ptolemaic Imperialism in Southern Anatolia: Caria,… (`gr-778`) |
+| Seleucid colonisation: Great wave | after his victory at Ipsus in 301 BCE | Rolf Strootman, “Seleucid Empire,” Encyclopaedia Iranica, published 16 April 2015,… (`gr-779`) |
+| Antioch: Founding | 300 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-780`) |
+| Antioch: Capital | of the Seleucid empire by c. 150 BCE | Boris Chrubasik, “Power, Agents and Traders in the Late Seleucid Empire (ca. 125–64… (`gr-780`) |
+| Antioch: Roman rule | from 64 BCE, as capital of Syria | Marie Louise Chaumont, “Antioch (1),” Encyclopaedia Iranica 2, no. 2 (1986):… (`gr-780`) |
 | Seleucia on the Tigris: Founding | c. 309 – 301 BCE | Jona Lendering, “Seleucia on the Tigris,” Livius.org, last modified 14 August 2020,… (`gr-781`) |
 | Ai-Khanoum: Founding | 281 – 261 BCE | Laurianne Martinez-Sève, “The Spatial Organization of Ai Khanoum, a Greek City in… (`gr-782`) |
 | Ai-Khanoum: Peak | c. 170 – 145 BCE | Laurianne Martinez-Sève, “The Spatial Organization of Ai Khanoum, a Greek City in… (`gr-782`) |
@@ -1104,12 +1109,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Greco-Bactrian Kingdom: Peace with Syria | c. 206 BCE | Polybius, The Histories 11.34, trans. Evelyn S. Shuckburgh (London: Macmillan,… (`gr-783`) |
 | Greco-Bactrian Kingdom: Lost to nomads | by 135 BCE | George Macdonald, “The Hellenic Kingdoms of Syria, Bactria, and Parthia,” in The… (`gr-783`) |
 | Indo-Greek Kingdom: Founded | c. 190 BCE | Antoine Simonin, “Indo-Greek,” World History Encyclopedia, 28 April 2011, accessed… (`gr-784`) |
-| Indo-Greek Kingdom: Rival houses | from c. 162 BCE | E. J. Rapson, “The Successors of Alexander the Great,” in The Cambridge History of… (`gr-784`) |
+| Indo-Greek Kingdom: Rival houses | from c. 162 BCE | Prologue to book 41 of Pompeius Trogus, in Justin, Epitome of the Philippic History… (`gr-784`) |
 | Indo-Greek Kingdom: Ended | c. 10 BCE | Antoine Simonin, “Indo-Greek,” World History Encyclopedia, 28 April 2011, accessed… (`gr-784`) |
-| Menander I: Reign (ANS) | 155 – 130 BCE | American Numismatic Society, “Menander I 23.1,” in Bactrian and Indo-Greek Coinage… (`gr-785`) |
-| Menander I: Reign (Rhys D.) | c. 140 – 115 BCE | T. W. Rhys Davids, introduction to The Questions of King Milinda, Sacred Books of… (`gr-785`) |
-| Gallic invasion of Greece: Invasion | 280 – 279 BCE | Duncan R. J. Campbell, “The So-Called Galatae, Celts, and Gauls in the Early… (`gr-787`) |
-| Gallic invasion of Greece: Crossed to Asia | 278 BCE | William Woodthorpe Tarn, Antigonos Gonatas (Oxford: Clarendon Press, 1913), chap. 6, (`gr-787`) |
+| Menander I: Reigned | 155 – 130 BCE, or 140 – 115 BCE | American Numismatic Society, “Menander I 23.1,” in Bactrian and Indo-Greek Coinage… (`gr-785`) |
+| Gallic invasion of Greece: Invasion | 280 – 279 BCE | Jeffrey King, “The Celtic Invasion of Greece,” World History Encyclopedia,… (`gr-787`) |
+| Gallic invasion of Greece: Crossed to Asia | 278 BCE | Pausanias, Description of Greece 10.23.1–14, trans. W. H. S. Jones and H. A.… (`gr-787`) |
 | Galatians: Crossed to Asia | 278 BCE | The Herodotos Project, “Γαλάται (Galatians),” Ethnohistory of the Ancient World,… (`gr-788`) |
 | Galatians: Beaten by Rome | 189 BCE | Jeffrey King, “Conflict & Celts: The Creation of Ancient Galatia,” World History… (`gr-788`) |
 | Galatians: Roman province | 25 BCE | The Herodotos Project, “Γαλάται (Galatians),” Ethnohistory of the Ancient World,… (`gr-788`) |
@@ -1119,7 +1123,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Pergamon Altar: Built | c. 175 – 150 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-790`) |
 | Pergamon Altar: Excavated | 1878 – 1886 | Ursula Kästner, “The German Excavations at Pergamon: A Chronology,” in Pergamon and… (`gr-790`) |
 | Library of Pergamon: Founder reigned | from 197 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-791`) |
-| Library of Pergamon: Athena found | 1880 | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-791`) |
+| Library of Pergamon: Athena found | 1880 | Gregory Nagy, “The Libraries of Alexandria and Pergamon as Classical Models,”… (`gr-791`) |
 | Antiochus III: Reigned | 223 – 187 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-792`) |
 | Antiochus III: Eastern march | 212 – 205 BCE | Jona Lendering, “Antiochus III the Great,” Livius.org, last modified 10 August 2020, (`gr-792`) |
 | Antiochus III: Magnesia | 190 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-792`) |
@@ -2235,8 +2239,11 @@ gr-772: 281
 gr-773: 306; 30
 gr-774: 404; 307; 306; 272; 271
 gr-775: 306; 295; 285
-gr-776: 300; 298; 279; 274; 270; 268
-gr-777: 246; 245; 221
+gr-776: 316; 300; 299; 281; 280; 275; 270; 268
+gr-777: 267; 266; 246; 245; 221
+gr-778: 261; 246
+gr-779: 301
+gr-780: 300; 150; 64
 gr-781: 309; 301
 gr-782: 281; 261; 170; 145
 gr-783: 250; 206; 135
