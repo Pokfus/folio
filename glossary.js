@@ -17258,7 +17258,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Egyptian_hieroglyphs": "c. 3320 BCE – 394 CE",
 "Rosetta_Stone": "27 March 196 BCE",
 "Papyrus": "c. 2900 BCE",
-"Pharaoh": "c. 3100 – 30 BCE",
+"Pharaoh": "c. 3000 – 30 BCE",
 "Old_Kingdom_of_Egypt": "c. 2686 – 2160 BCE",
 "Pyramid_of_Djoser": "c. 2686 – 2667 BCE",
 "Great_Pyramid_of_Giza": "c. 2589 – 2566 BCE",
