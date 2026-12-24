@@ -19586,7 +19586,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "De_Officiis": "44 BCE",
 "Sallust": "c. 86–35 BCE",
 "Virgil": "70–19 BCE",
-"Georgics": "c. 37–30 BCE",
+"Georgics": "c. 36–29 BCE",
 "Horace": "65–8 BCE",
 "Ovid": "43 BCE – 17 or 18 CE",
 "Tristia": "9–13 CE",
@@ -24796,7 +24796,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hall_of_Supreme_Harmony": "1420",
 "Altan_Khan": "1507 or 1508 – 1582",
 "Livius_Andronicus": "c. 284 – 204 BCE",
-"Gaius_Lucilius": "c. 180–102 BCE"
+"Gaius_Lucilius": "c. 180–102 BCE",
+"Rhetorica_ad_Herennium": "c. 86–82 BCE",
+"Gaius_Cornelius_Gallus": "c. 70 – 27 or 26 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

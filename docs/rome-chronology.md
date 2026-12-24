@@ -586,13 +586,14 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Philippics: the first / the last surviving | 2 September 44 BCE / 21 April 43 BCE | `rm-941` |
 | the letters to Atticus: the first / the last / found by Petrarch | 68 BCE / 44 BCE / 1345 | `rm-942` |
 | De officiis written | 44 BCE | `rm-943` |
-| the Rhetorica ad Herennium probably written (Caplan; Calboli) | c. 86 – 82 BCE | `rm-944` |
+| the Rhetorica ad Herennium probably written | c. 86 – 82 BCE | `rm-944` |
 | De rerum natura: first mentioned (Cicero to Quintus) | 54 BCE | `rm-945` |
-| Catullus lived | c. 84 – 54 BCE | `rm-946` |
+| Catullus lived (the poems with Jerome’s ‘30th year’; Jerome himself: born 87, died 58/57 BCE) | c. 84 – 54 BCE | `rm-946` |
+| Catullus in Bithynia with Memmius | 57 – 56 BCE | `rm-946` |
 | Sallust: born / governor of Africa Nova / died (Rolfe) | 86 BCE / 46 BCE / 35 – 34 BCE | `rm-948` |
 | Virgil: born (the Life) / died | 15 October 70 BCE / 19 BCE | `rm-949` |
 | the Aeneid composed (Sellar) | c. 29 – 19 BCE | `rm-950` |
-| the Georgics written (the handbooks) | c. 37 – 30 BCE | `rm-951` |
+| the *Georgics* finished and read to Octavian (begun about 7 years earlier, c. 36; an 1898 handbook has 37 – 30) | 29 BCE | `rm-951` |
 | Propertius born (a guess) | c. 50 BCE | `rm-957` |
 | Propertius: first book published (estimate) | c. 26 – 25 BCE | `rm-957` |
 | the Tomb of Eurysaces built (the Capitoline Museums) / found | c. 40 – 30 BCE / 1838 | `rm-971` |
@@ -916,7 +917,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Livy: books 1–5 published | 27 – 25 BCE | `rm-956` |
 | Propertius still alive (the poem for Apollo's games, per Duff) | 16 BCE | `rm-957` |
 | Propertius: family land confiscated | 41 BCE | `rm-957` |
-| Cornelius Gallus: the Philae stele / prefect renewed / died / Dio's year | 16 April 29 BCE / 27 BCE / 27 BCE / 26 BCE | `rm-958` |
+| Cornelius Gallus: born (Jerome) / prefect of Egypt / the Philae stele / died (Jerome; Dio) | 70 BCE / 30 BCE / 16 April 29 BCE / 27 BCE; 26 BCE | `rm-958` |
 | Seneca the Younger: born / exiled / died | c. 4 BCE / 41 – 49 CE / 65 CE | `rm-959` |
 | Musonius Rufus: exiled / returned | 65 CE / 68 CE | `rm-960` |
 | Lucan's Civil War: writing ended with his death | 65 CE | `rm-961` |
@@ -1915,18 +1916,18 @@ rm-942: 68; 44; 1345
 rm-943: 44
 rm-944: 86; 82
 rm-945: 54; 1417
-rm-946: 84; 57; 54
+rm-946: 84; 57; 56; 54
 rm-947: 50
 rm-948: 86; 52; 46; 35; 34
 rm-949: 70; 19
 rm-950: 29; 19
-rm-951: 37; 30
+rm-951: 29
 rm-952: 65; 17; 8
 rm-953: 43; 8; 17; 18
 rm-955: 9; 13
 rm-956: 59; 64; 27; 25; 17; 12
 rm-957: 50; 41; 26; 25; 16
-rm-958: 70; 29; 27; 26
+rm-958: 70; 30; 29; 27; 26
 rm-959: 4; 41; 49; 65
 rm-960: 30; 65; 68
 rm-963: 38; 41; 63; 100; 104
