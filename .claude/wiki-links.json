@@ -85215,10 +85215,11 @@
   },
   "eg-746": {
    "answer": "ren",
-   "title": "Ren (philosophy)",
-   "url": "https://en.wikipedia.org/wiki/Ren_(philosophy)",
-   "via": "glossary",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-747": {
    "answer": "imperishable stars",
@@ -85226,20 +85227,15 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egyptian astronomy",
-    "Ikhemu-sek",
-    "The Indestructibles",
-    "Howard Carter",
-    "Pyramid Texts"
-   ]
+   "manual": true
   },
   "eg-748": {
-   "answer": "Aaru",
+   "answer": "Field of Reeds",
    "title": "Aaru",
    "url": "https://en.wikipedia.org/wiki/Aaru",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-749": {
    "answer": "weighing of the heart",
@@ -85279,18 +85275,12 @@
    "status": "ok"
   },
   "eg-753": {
-   "answer": "per-nefer",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Memphis, Egypt",
-    "Egyptian hieroglyphs",
-    "Nome (Egypt)",
-    "Giza",
-    "List of Egyptian deities"
-   ]
+   "answer": "mummification",
+   "title": "Mummy",
+   "url": "https://en.wikipedia.org/wiki/Mummy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-754": {
    "answer": "Ritual of Embalming",

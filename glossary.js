@@ -48885,7 +48885,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Imperishable_stars": ["concept","religion","astronomy","history","egypt"],
 "Aaru": ["concept","religion","mythology","history","egypt"],
 "Weighing_of_the_heart": ["concept","religion","mythology","history","egypt"],
-"Hall_of_Two_Truths": ["place","religion","mythology","history","egypt"],
+"Hall_of_Two_Truths": ["concept","religion","mythology","history","egypt"],
 "Negative_Confession": ["text","religion","afterlife","egypt"],
 "Ammit": ["creature","religion","afterlife","egypt"],
 "Per-nefer": ["building","religion","afterlife","egypt"],
