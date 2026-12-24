@@ -708,10 +708,10 @@ Filled batch by batch, from the source each row names.
 | Canton System: Ningbo closed / five rules / Cohong / shared debts / end | December 1757 / 28 March 1760 / 1760 – 1771 (a first guild 1720 – 1721) / 1780 / August 1842 CE | Grant; Liu; treaty text (`wh-719`) |
 | Macartney Embassy: sailed / landed at Taku / audience / first reply / left Beijing / home | 26 September 1792 / 5 August / 14 September / 3 October / 7 October 1793 / September 1794 CE | Macartney’s journal; Fang in Hummel; Platt; Anderson (`wh-720`) |
 | Sengoku period: spans and start (by source) | 1467 – 1573 (Segal) / 1467 – 1568 (JAANUS) / 1493 (Conlan) / 1477 – 1600 (Smolucha) CE | Segal; JAANUS; Conlan; Smolucha (`wh-721`) |
-| Unification of Japan: Nobunaga / Hideyoshi | 1568 – 1582 / 1582 – 1590 CE | Kawai; Wang et al. (`wh-722`) |
-| Tokugawa shogunate: Ieyasu shogun / power returned / office abolished | 1603 / 1867 / 3 January 1868 CE | Library of Congress; Japan Search; Kyoto City (`wh-723`) |
-| Sakoku: measures / Dutch to Dejima / term coined / US treaty | 1633 – 1639 / 1641 / 1801 / 1854 CE | Hiraishi; Peng (`wh-724`) |
-| Hangul: announced (lunar calendar) / treatise / Haerye found / name in print | December 1443 / 1446 / 1940 / March 1913 CE | Ryu (`wh-725`) |
+| Unification of Japan: Kyoto entered / Honnō-ji / sword hunt / Odawara, all provinces held | 1568 / 21 June 1582 / 1588 / 1590 CE | Kawai; Wang et al. (`wh-722`) |
+| Tokugawa shogunate: Sekigahara / Ieyasu shogun / power returned / office abolished | 21 October 1600 / 1603 / 9 November 1867 / 3 January 1868 CE, all Gregorian | Kawai; Kyoto City, lunar date converted; Imperial Proclamation (`wh-723`) |
+| Sakoku: going abroad banned / Portuguese out / Dutch to Dejima / term coined / US treaty | 1635 / 1639 / 1641 / 1801 / 31 March 1854 CE | National Diet Library; Edict of 1635; Hiraishi; Office of the Historian (`wh-724`) |
+| Hangul: announced / treatise dated / made official / original treatise found / name in use | December 1443, lunar / September 1446, lunar / 1894 / 1940 / about 1913 CE | National Institute of Korean Language; Encyclopedia of Korean Culture (`wh-725`) |
 | Atlantic slave trade: span of the Slave Voyages estimates / first known direct voyages / British ban in force / last known voyage | 1501 – 1866 / 1519 – 1521 / 1 May 1807 / 1867 CE | SlaveVoyages; Wheat; the Act; Eltis (`wh-726`) |
 | Middle Passage: people aboard / dead at sea (Slave Voyages) / average crossing / known revolts | 12.5 million / 1.8 million / just over 2 months / 392, c. 1650 – 1860 CE | SlaveVoyages; Eltis; Richardson (`wh-727`, `undatable`) |
 | Triangular trade: a pattern, not an event; share of known slaving voyages that began in the Americas | about 38% | Kelley 2019 (`wh-728`, `undatable`) |
@@ -1649,10 +1649,10 @@ wh-718: 1711; 1735; 1755; 1759; 1772; 1796; 1799
 wh-719: 1757; 1760; 1771; 1842
 wh-720: 1792; 1793; 1794
 wh-721: 1467; 1543; 1575; 1590
-wh-722: 1568; 1582; 1588; 1590
-wh-723: 1600; 1603; 1867; 1868
-wh-724: 1624; 1639; 1641; 1854
-wh-725: 1443; 1446; 1913; 1940
+wh-722: 1568; 21 June 1582; 1588; 1590
+wh-723: 21 October 1600; 1603; 9 November 1867; 3 January 1868
+wh-724: 1635; 1639; 1641; 31 March 1854
+wh-725: 1443; 1446; 1894; 1940
 wh-726: 1501; 1866; 1807; 12.5; 10.7
 wh-727: 12.5; 1.8; 392; 1650; 1860
 wh-728: 38
