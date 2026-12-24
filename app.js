@@ -1056,7 +1056,9 @@
     "wh-835": ["Shinden_kaihatsu"], "wh-836": ["Cell_(biology)", "Obshchina"], "wh-839": ["David_Hume"], "wh-841": ["Consul", "Persia"],
     "wh-842": ["Historiē", "Pax_Tokugawa"], "wh-843": ["Chōnin"], "wh-845": ["Fujiwara_no_Sumitomo"], "wh-848": ["Plantations_in_the_American_South"],
     "wh-849": ["Plantations_in_the_American_South"], "wh-852": ["Historiē", "State_of_Palestine"], "wh-853": ["Botany"], "wh-854": ["Heka_(god)"],
-    "wh-860": ["Barbarian"], "wh-864": ["Impressment"], "wh-869": ["Crystal", "Historiē"], "wh-872": ["Aztec_Empire", "Persia"]
+    "wh-860": ["Barbarian"], "wh-864": ["Impressment"], "wh-869": ["Crystal", "Historiē"], "wh-872": ["Aztec_Empire", "Persia"],
+    "wh-873": ["Apis_(deity)"], "wh-876": ["Tide"], "wh-879": ["Via_Sacra"], "wh-886": ["Georgetown,_Guyana"],
+    "wh-887": ["Consul"], "wh-888": ["Historiē"], "wh-890": ["Christian_right", "Federation"], "wh-899": ["Wrangel_Island"]
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
