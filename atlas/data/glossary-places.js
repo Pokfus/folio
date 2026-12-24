@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"69f005de97372fce","counts":{"terms":1831,"points":1595,"countries":236,"windows":2932,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"a3d8f67fe8f17dea","counts":{"terms":1831,"points":1595,"countries":236,"windows":2934,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2204,6 +2204,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"69f005de97372fce","counts":
 "Bulguksa":[129.217,35.85,"coord",0,0,0],
 "Burhanpur":[76.229,21.311,"coord",0,0,0],
 "Burkina_Faso":[-1.36,12.67,"country","adm0:bfa",0,8.86,-5.52,9.39,2.39,15.08],
+"Burma_Road":[102.706,25.043,"coord",0,0,0],
 "Burundi":[29.92,-3.33,"country","adm0:bdi",0,31.72,28.99,-4.46,30.83,-2.3],
 "Buryatia":[109.341,52.906,"admin1","adm1:rus:ru-bu",0,6.31,98.629,49.967,116.927,57.243],
 "Buto":[30.745,31.196,"site",0,0,0],
@@ -2574,6 +2575,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"69f005de97372fce","counts":
 "Four_Commanderies_of_Han":[125.748,39.017,"coord",0,0,0],
 "France":[2.55,46.7,"country","adm0:fra",0,6.74,-5.13,41.37,9.56,51.09],
 "Frankfurt":[8.675,50.1,"city",0,0,0],
+"Free_China_(Second_Sino-Japanese_War)":[106.507,29.55,"coord",0,0,0],
 "Free_City_of_Danzig":[18.64,54.36,"town",0,0,0],
 "Freetown":[-13.236,8.472,"capital",0,0,0],
 "French_Polynesia":[-149.46,-17.63,"country","adm0:pyf",0,3.48,-153.95,-27.63,-134.94,-7.96],
