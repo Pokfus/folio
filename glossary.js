@@ -24764,7 +24764,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Containment": "1947–1989",
 "Leapfrogging_(strategy)": "1943–1945",
 "Massive_retaliation": "1953–1961",
-"Duck_and_cover": "1951–1957"
+"Duck_and_cover": "1951–1957",
+"Sundown_town": "c. 1890–1960s"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
