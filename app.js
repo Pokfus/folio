@@ -50216,7 +50216,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const cell = (x) => esc(x).replace(/&lt;(\/?)(b|i)&gt;/g, "<$1$2>").replace(/&lt;br ?\/?&gt;/g, "<br>")
       .replace(/&lt;sup class="fn" data-fn="(\d+)"&gt;&lt;\/sup&gt;/g, '<sup class="fn" data-fn="$1"></sup>')
       /* and a hand-made glossary link (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state) */
-      .replace(/&lt;span class="ttip" data-k="([^"&<>]+)"&gt;([^&<]*)&lt;\/span&gt;/g, '<span class="ttip" data-k="$1">$2</span>');
+      .replace(/&lt;span class="ttip" data-k="([^"&<>]+)"&gt;([^&<]*)&lt;\/span&gt;/g, '<span class="ttip" data-k="$1">$2</span>')
+      /* and a name or quotation the spelling pass must leave alone (2026-12-24: a cell showed the tag as text on nine us- cards) */
+      .replace(/&lt;span class="keep-name"&gt;((?:(?!&lt;).)*)&lt;\/span&gt;/g, '<span class="keep-name">$1</span>');
     let h = '<div class="card-example"><span class="label">' + esc(label) + "</span>";
     if (ex.intro) h += prose(ex.intro);
     if (t) {
