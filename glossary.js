@@ -18697,7 +18697,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sikhism": "Nanak lived 1469 – 1539",
 "Maratha_Empire": "1674 – 1818",
 "Military_revolution": "Debated, 1500 – 1800",
-"Crimean_Khanate": "15th century–1783",
+"Crimean_Khanate": "1441 – 1783",
 "Ming_dynasty": "1368 – 1644",
 "Zheng_He": "c. 1371 – 1433 or 1435",
 "Forbidden_City": "1406 – 1420",
@@ -24728,7 +24728,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Carnegie_Steel_Company": "1892–1901",
 "Eight-hour_day_movement": "from the 1860s",
 "Nanjing_Massacre": "13 December 1937 – February 1938",
-"Sino-Soviet_split": "1956–1989"
+"Sino-Soviet_split": "1956–1989",
+"Musket": "Spanish example, c. 1530; common until the 19th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

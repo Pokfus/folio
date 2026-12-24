@@ -692,9 +692,11 @@ Filled batch by batch, from the source each row names.
 | Taj Mahal: begun / tomb finished / complex done | 1632 / 1643 or 1648 / by 1653 CE | Sarkar from the chronicles; Myers; Uttar Pradesh tourism department (`wh-703`) |
 | Aurangzeb: born / crowned / jizya / Golconda / died, new style | 3 November 1618 (24 October old style) / 31 July 1658 (21 July) / 1679 / 1687 / 3 March 1707 (20 February) CE | Encyclopedia of World Biography; Sarkar; Richards (`wh-704`) |
 | Mansabdars: grades fixed / number in 1595 (`undatable`) | 1573 – 1574 / 1,823 | Ikram; Smith; Richards (`wh-705`) |
-| Sikhism: Nanak lived (Sikh tradition) | 1469 – 1539 CE | Macauliffe; Mann (`wh-706`; `wh-708` and `wh-709` are `undatable`) |
-| Maratha Empire: Shivaji crowned / dues granted (per Duff) / Panipat / Peshwa removed | 6 June 1674 / 1719 / 14 January 1761 / February 1818 CE | Sarkar; Duff; Gordon (`wh-707`) |
-| Crimean Khanate: span / Ottoman vassal / Moscow raid / annexed | 1441 – 1783 / after 1475 / 1571 / April 1783 CE | Başer; Fletcher; Horsey; Fisher (`wh-710`) |
+| Sikhism: Nanak lived / scripture installed / Khalsa founded / last human Guru died | 1469 – 1539 / 1604 / 1699 / 1708 CE | Mann; P. Singh (`wh-706`) |
+| Maratha Empire: Shivaji crowned (Old Style; 16 June New Style) / Mughal grant / Panipat / Peshwa surrendered | 6 June 1674 / March 1719 / 14 January 1761 / 3 June 1818 CE | Sarkar; O’Hanlon; Casi Raja; Duff (`wh-707`) |
+| Military revolution (theory; the card is `undatable`): later span / original span / Hume’s remark / lecture, printed | 1500 – 1800 / 1560 – 1660 / 1759 / 1955, 1956 CE | Taylor; Noordam; Hume (`wh-708`) |
+| Musket (the card is `undatable`): Spanish example / copied in Japan / drill manual / ball at Edgehill | c. 1530 / 1543 / 1607 CE / 18.5 mm | National Firearms Museum; Teppōki through the Japan Tourism Agency; RMG; May et al. (`wh-709`) |
+| Crimean Khanate: founded / Ottoman protection / Moscow burned / annexed | 1441 / from 1475 / 24 May 1571 (Julian) / 8 April 1783 Old Style, 19 April New Style | Acar; Fisher; Zherebkin (`wh-710`, `ru-353`) |
 | Ming dynasty: founder enthroned / capital moved / Beijing lost | 23 January 1368 / 1421 / 25 April 1644 CE | China Heritage; Campbell; Tu in Hummel (`wh-711`) |
 | Zheng He: born / first order / Palembang / last voyage / died | about 1371 / 11 July 1405 / 1407 / 1431 – 1433 / 1433 or 1435 CE | the Ming Veritable Records via Wade; Siu; Theobald (`wh-712`) |
 | Forbidden City: ordered / main work / Puyi expelled / museum opened | 1406 / 1416 – 1420 / 5 November 1924 / 10 October 1925 CE | Campbell; Durham; Xu (`wh-713`) |
@@ -1625,7 +1627,7 @@ wh-702: 1592; 1628; 1648; 1658; 1666
 wh-703: 1632; 1643; 1648; 1653
 wh-704: 1618; 1658; 1679; 1687; 1707
 wh-705: 1573; 1574; 1595; 1,823; 10,000
-wh-706: 1469; 1604; 1699; 1708
+wh-706: 1469; 1539; 1604; 1699; 1708
 wh-707: 1674; 1719; 1761; 1818
 wh-708: 1500; 1800; 1560; 1660; 1759; 1955; 1956
 wh-709: 1530; 1543; 1607; 18.5
