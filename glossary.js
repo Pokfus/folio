@@ -19580,7 +19580,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Epistulae_Morales_ad_Lucilium": "c. 62–65 CE",
 "Golden_Age_of_Latin_literature": "70 BCE–14 CE",
 "Plautus": "c. 254–184 BCE",
-"Terence": "c. 195–159 BCE",
+"Terence": "c. 195/185–159 BCE",
 "Philippicae": "44–43 BCE",
 "Epistulae_ad_Atticum": "68–44 BCE",
 "De_Officiis": "44 BCE",

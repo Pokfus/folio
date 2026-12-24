@@ -600,9 +600,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Propertius: first book published (estimate) | c. 26 – 25 BCE | `rm-957` |
 | the Tomb of Eurysaces built (the Capitoline Museums 40 – 30 BCE; Turismo Roma 30 – 20 BCE) / enclosed by Honorius / uncovered | c. 40 – 20 BCE / early 5th century CE / 1838 | `rm-971` |
 | the Pompeian styles: first / second / third / fourth / the scheme published | c. 200 – 80 BCE / c. 80 – 15 BCE / c. 15 BCE – 50 CE / c. 50 – 79 CE / 1882 | `rm-977` |
-| the Basilica Aemilia: contracted / rebuilt by Paullus / burned | 179 BCE / 55 – 34 BCE / 14 BCE | `rm-984` |
+| the Basilica Aemilia: contracted / water clock / shields / rebuilt by Paullus / burned / restored again / fire under Carinus / roof burned | 179 BCE / 159 BCE / 78 BCE / 55 – 34 BCE / 14 BCE / 22 CE / 283 CE / early 5th century CE | `rm-984` |
 | Roman aqueducts: the first at Rome (Aqua Appia) / Agrippa's water board / the last at Rome (Aqua Alexandrina) / cut by the Goths | 312 BCE / 11 BCE / 226 CE / 537 CE | `rm-988` |
-| Rome's 11 aqueducts (the table of `rm-988`): Appia / Old Anio / Marcia / Tepula / Julia / Virgo / Alsietina / Claudia and Anio Novus / Traiana / Alexandrina | 312 BCE / 273 BCE (Bennett's note to Frontinus 1.6) / 144 – 140 BCE / 125 BCE / 33 BCE / 19 BCE / 2 BCE (Deming) / 38 – 52 CE / 109 CE / 226 CE | `rm-988` |
+| Rome's 11 aqueducts (the table of `rm-988`): Appia / Old Anio / Marcia / Tepula / Julia / Virgo / Alsietina / Claudia and Anio Novus / Traiana / Alexandrina | 312 BCE / 272 – 269 BCE / 144 – 140 BCE / 126 – 125 BCE / 33 BCE / 19 BCE / 2 BCE / 38 – 52 CE / 109 CE / 226 CE | `rm-988` |
 | the Pons Fabricius: built / the consuls' inscription (read as a restoration or as an approval) | 62 BCE / 21 BCE | `rm-993` |
 
 ## The Principate
@@ -937,11 +937,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Farnese Hercules: the Greek model / the copy carved / the statue found / the ancient legs put back and the statue taken to Naples | c. 400 – 300 BCE / c. 200 – 300 CE / 1546 / 1787 | `rm-975` |
 | the House of the Vettii: buried / earthquake repairs / excavated / fully reopened | 79 CE / after 62 or 63 CE / 1894 – 1896 (or 1895) / 10 January 2023 | `rm-976` |
 | the Maison Carrée: built / one dating (Livius) / inscription read / Jefferson’s Capitol design / museum / World Heritage | c. 10 BCE – 5 CE / 20 BCE / 1758 / 1785 / 1824 / 2023 | `rm-979` |
-| the Composite order codified (Serlio's fourth book) | 1537 | `rm-983` |
+| Roman concrete: in use at Rome (one study) / the Pompeii building site | c. 175 – 150 BCE / 79 CE | `rm-980` |
+| the Composite capital: invented / first firmly dated, Colosseum / Serlio’s five orders / Palladio | probably under Augustus / 80 CE / 1537 / 1570 | `rm-983` |
 | the Arch of Septimius Severus dedicated | 203 CE | `rm-986` |
 | the Column of Antoninus Pius: shaft quarried / dedicated / base found | 106 CE / c. 161 CE / 1703 | `rm-987` |
-| the Pont du Gard: built (the 1984–90 research) / World Heritage | c. 40 – 80 CE / 1985 | `rm-989` |
-| Frontinus: urban praetor / water commissioner / died / also dated | 70 CE / 97 CE / 103 CE / 104 CE | `rm-990` |
+| the Pont du Gard: built / World Heritage | c. 40 – 80 CE, most probably about 50 CE / 1985 | `rm-989` |
+| Frontinus: born / governor of Britain / water commissioner / died | c. 35 CE / c. 74 – 78 CE / 97 CE / 103 CE or 104 CE | `rm-990` |
 | the Milliarium Aureum set up (Dio) | 20 BCE | `rm-991` |
 | the Via Domitiana completed | 95 CE | `rm-992` |
 | the fabri tignarii at Ostia: their hall built / the member list | c. 120 CE / 198 CE | `rm-997` |
@@ -1956,12 +1957,14 @@ rm-976: 79; 2023
 rm-977: 200; 80; 15; 50; 79
 rm-978: 300; 350; 1950; 1954
 rm-979: 10; 5
+rm-980: 175; 150
+rm-983: 80
 rm-984: 179; 55; 34; 14
 rm-986: 203
 rm-987: 161; 1703
 rm-988: 312; 226; 537
 rm-989: 40; 80; 1985
-rm-990: 35; 70; 97; 103; 104
+rm-990: 35; 70; 74; 78; 97; 98; 103; 104
 rm-991: 20
 rm-992: 95
 rm-993: 62; 21
