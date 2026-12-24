@@ -383,7 +383,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | elephants captured from Carthage shown in the Circus (Pliny's year 502 from the founding); not yet a true hunt | 252 BCE | `rm-873` |
 | the Temple of Castor and Pollux: vowed / dedicated (tradition) | 499 BCE (Livy) or 496 BCE (Dionysius) / 15 July 484 BCE | `rm-894` |
 | the keepers of the Sibylline Books: raised to ten (by tradition) / to fifteen, probably under Sulla | 367 BCE / 81 BCE | `rm-895` |
-| the pontifex maximus: the first plebeian | 254 BCE | `rm-896` |
+| the pontifex maximus: the first plebeian | c. 254 BCE | `rm-896` |
 | the College of Pontiffs opened to plebeians / the augurs raised to nine (the Ogulnian law) | 300 BCE | `rm-897`, `rm-898` |
 | the Saturnalia instituted with the temple (tradition, Livy) | 497 BCE | `rm-917` |
 | the cult of Aesculapius arrives on the Tiber Island / also dated (Platner and Ashby give both) | 291 BCE / 292 BCE | `rm-921` |
@@ -547,7 +547,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Decimus Laberius acts at Caesar’s games (47/46 in modern work, 45 in old handbooks) | 46 BCE, probably | `rm-882` |
 | Decimus Laberius died, in the tenth month after Caesar’s murder (Jerome) | c. January 43 BCE | `rm-882` |
 | the Temple of Castor and Pollux rebuilt by Metellus | 117 BCE | `rm-894` |
-| the College of Pontiffs enlarged to fifteen (a dictionary's year) | 81 BCE | `rm-897` |
+| the pontiffs and the augurs enlarged to fifteen by Sulla | 81 BCE | `rm-897`, `rm-898` |
 | captives sold sub corona: Veii (tradition) / the Veneti | 396 BCE / 56 BCE | `rm-803` |
 | declamation: the censors’ edict on Latin rhetoricians | 92 BCE | `rm-801` |
 | the puticuli: in use (no find dates them) / the praetor Lucius Sentius’s edict, the pits already sealed / the district covered for the gardens of Maecenas | c. 300 – 100 BCE / c. 93 – 80 BCE / c. 40 – 35 BCE | `rm-816` |
@@ -557,7 +557,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Roman villa: a farm just north of Rome replaced by a villa / villas by the sea begin | c. 500 BCE / late 2nd century BCE | `rm-832` |
 | the horti Lucullani laid out, before the triumph of 63 BCE | from about 66 BCE | `rm-833` |
 | columbaria: one of the first at Rome | c. 55 – 35 BCE | `rm-825` |
-| Spurinna's warning to Caesar | 44 BCE | `rm-900` |
+| Spurinna's warning to Caesar (probably mid-February; the Ides exchange first in Valerius Maximus) | 44 BCE | `rm-900` |
 | the Saturnalia reorganised: the public banquet and the cry (Livy) | 217 BCE | `rm-917` |
 | the Lupercalia at which Antony offered Caesar the diadem | 44 BCE | `rm-918` |
 | Magna Mater: arrived / her Palatine temple dedicated (Livy) | 204 BCE / 191 BCE | `rm-922` |
@@ -872,7 +872,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Stabian Baths at Pompeii built (Giglio and others, 2024); older books say 5th century BCE | after c. 130 – 120 BCE | `rm-886` |
 | Seneca's Epistulae Morales written | c. 62 – 65 CE | `rm-890` |
 | the Temple of Castor and Pollux rebuilt | 6 CE | `rm-894` |
-| the pontifex maximus: Augustus elected | 12 BCE | `rm-896` |
+| the pontifex maximus: Augustus elected | 6 March 12 BCE | `rm-896` |
 | the elder Seneca’s collection of declamations | c. 39 CE | `rm-801` |
 | slave-sale deeds: London / Vindolanda / Kartum in Dacia | c. 80 – 120 CE / c. 85 – 100 CE / 139 CE | `rm-804` |
 | manumission: the lex Fufia Caninia / the lex Aelia Sentia | 2 BCE / 4 CE | `rm-807` |
@@ -1043,7 +1043,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Circus of Maxentius, by one modern study (Marsicano and others, 2017) | 310 – 311 CE | `rm-877` |
 | the Baths of Diocletian: ordered / dedicated / given to the Carthusians for a church | 298 CE / 305 – 306 CE / 1561 | `rm-884` |
 | the Baths of Agrippa: begun / the Aqua Virgo arrives / left to the people | 25 BCE / 19 BCE / 12 BCE | `rm-883` |
-| the pontifex maximus: renounced by the emperor / also dated | 376 CE / 375 CE | `rm-896` |
+| the pontifex maximus: last known holder, Gratian (still so styled in 379 CE; the refusal is Zosimus 4.36 alone, undated) | died 383 CE | `rm-896` |
 | the prefect of Egypt becomes praefectus Augustalis (old title in CTh 12.1.80, new in 8.5.37) | between 380 and 382 CE | `rm-811` |
 | garum: first named, in Greek comedy / fish sauce declines in the West | 5th century BCE / after the 5th century CE | `rm-819` |
 | the Regionary Catalogues: 46,602 insulae and 1,790 domus are the closing totals; the Notitia’s regions add up to 44,300 insulae | — | `rm-827`, `rm-829`, `rm-830` |
@@ -1858,8 +1858,10 @@ rm-884: 298; 305; 306
 rm-887: 6; 10; 1770; 1771
 rm-890: 62; 65
 rm-894: 499; 496; 484; 117; 6
-rm-896: 254; 12; 375; 376
+rm-896: 254; 12; 383
 rm-897: 300; 81
+rm-898: 300; 81
+rm-899: 249
 rm-900: 44
 rm-903: 21; 304
 rm-907: 509
