@@ -15365,6 +15365,29 @@
    },
    "cards": 1
   },
+  "pl:q339822": {
+   "name": "Temple of Confucius, Qufu",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q339822",
+   "at": [
+    116.984,
+    35.5967
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Temple of Confucius, Qufu",
+   "manual": true,
+   "reason": "Qufu: where Confucius taught, died and is buried (cnh-828), the capital of the State of Lu",
+   "evidence": {
+    "classes": [
+     "Q618618",
+     "Q1497364",
+     "Q10300916"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q33986": {
    "name": "Valparaíso",
    "kind": "city",

@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fceffd9f4103179c","counts":{"terms":1836,"points":1600,"countries":236,"windows":2942,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f398c4466ab1b615","counts":{"terms":1837,"points":1601,"countries":236,"windows":2942,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -499,6 +499,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fceffd9f4103179c","counts":
 "Fukuoka":"city:1159149927",
 "Fukushima_(city)":"city:1159147177",
 "Funafuti":"city:1159149071",
+"Fuzhou":"city:1159151329",
 "Gabii":"pl:q614510",
 "Gabon":"adm0:gab",
 "Gaborone":"city:1159151153",
@@ -2599,7 +2600,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fceffd9f4103179c","counts":
 "Fukuyama,_Hiroshima":[133.362,34.486,"coord",0,0,0],
 "Funabashi":[139.983,35.695,"coord",0,0,0],
 "Funafuti":[179.217,-8.517,"capital",0,0,0],
-"Fuzhou":[116.358,27.949,"coord",0,0,0],
+"Fuzhou":[119.298,26.082,"city",0,0,0],
 "Führerbunker":[13.4,52.524,"coord",0,0,0],
 "Gabii":[12.716,41.887,"site",0,0,0],
 "Gabon":[11.84,-0.44,"country","adm0:gab",0,10.94,8.7,-3.94,14.49,2.32],
@@ -4665,7 +4666,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fceffd9f4103179c","counts":
 "Western_Sahara":[-12.63,23.97,"country","adm0:sah",0,8.92,-17.1,20.77,-8.68,27.66],
 "Western_United_States":[-113,40,"region",0,0,0],
 "White_Chapel":[32.658,25.718,"coord",0,0,0],
-"White_Cloud_Temple":[116.36,39.91,"coord",0,0,0],
+"White_Cloud_Temple":[116.386,39.931,"coord",0,0,0],
 "White_Horse_Temple":[112.468,34.682,"coord",0,0,0],
 "White_Mountains_(New_England)":[-71.31,44.27,"range",0,0,0],
 "White_Nile":[32.541,1.517,"river",0,0,0],
