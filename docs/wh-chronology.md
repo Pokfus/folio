@@ -732,11 +732,11 @@ Filled batch by batch, from the source each row names.
 | Slave Trade Act 1807: Commons vote / royal assent / in force / last lawful landing / felony | 23 February 1807 / 25 March 1807 / 1 May 1807 / 1 March 1808 / 14 May 1811 CE | the Act; Hansard; pdavis.nl (`wh-743`) |
 | Creolisation: the word creole / the term itself | in use by the late 1500s / by 1850 CE | Kabir 2023; Mufwene 2002 (`wh-744`) |
 | African diaspora: the phrase / African-born people outside Africa / Atlantic captives embarked / landed | in wide use from the 1950s and 1960s / about 21 million in 2024 / about 12.5 million, 1501–1866 / about 10.7 million | New Dictionary of the History of Ideas; Muenz and Yaryyeva 2025; SlaveVoyages; Eltis 2007 (`wh-745`) |
-| Enlightenment (convention): usual start / *Encyclopédie* / Kant’s essay / usual end | 1715 / 1751 – 1772 / 1784 / 1789 CE (others 1685 – 1815) | Boqueho and Larané; Bristow; HISTORY.com (`wh-746`) |
-| John Locke: born / exile / *Essay* and *Two Treatises* / died | 29 August 1632 / 1683 – 1689 / 1689 (title pages 1690) / 28 October 1704 CE (Old Style) | Uzgalis (SEP); Laslett; Biography.com (`wh-747`) |
-| Montesquieu: born / *Persian Letters* / *Spirit of the Laws* / died | 18 January 1689 / 1721 / 1748 / 10 February 1755 CE | Cadilhon; Bok (`wh-748`) |
+| Enlightenment (convention): usual start / *Encyclopédie* / Kant’s essay / usual end | 1715 / 1751 – 1772 / 1784 / 1789 CE (others 1685 – 1815 or about 1750 – 1790) | Boqueho and Larané; Bristow; HISTORY.com; Jones (`wh-746`) |
+| John Locke: born / exile / *Essay* and *Two Treatises* / died | 29 August 1632 / 1683 – 1689 / 1689 (title pages 1690) / 28 October 1704 CE (Old Style) | Uzgalis (SEP); Laslett; Klocker; Colie (`wh-747`) |
+| Montesquieu: born / *Persian Letters* / office given up / *Spirit of the Laws* / died | 18 January 1689 / 1721 / 7 July 1726 / 1748 / 10 February 1755 CE | Cadilhon; Kingston; Bok (`wh-748`) |
 | Voltaire: born / *Candide* / *Treatise on Toleration* / died | 21 November 1694 / 1759 / 1763 / 30 May 1778 CE | Shank; Cronk; Tallentyre (`wh-749`) |
-| Jean-Jacques Rousseau: born / Dijon prize / *Discourse on Inequality* / *Social Contract* / died | 28 June 1712 / 1750 / 1755 / 1762 / 2 July 1778 CE | Delaney; Bertram; Morley (`wh-750`) |
+| Jean-Jacques Rousseau: born / left Geneva / Dijon prize / *Discourse on Inequality* / *Social Contract* / died | 28 June 1712 / March 1728 / 1750 / 1755 / 1762 / 2 July 1778 CE | Delaney; Bertram; Riley; Morley (`wh-750`) |
 | Encyclopédie: text volumes / plates | June 1751 – December 1765 / 1762 – 1772 CE | ARTFL after Kafker; Leca-Tsiomis (`wh-751`) |
 | Enlightened absolutism: main rulers / French phrase / scholarly term | 1740 – 1796 / c. 1760 / 1847 CE | Encyclopedia of the Early Modern World; Hartung (`wh-752`) |
 | American Revolution: Stamp Act passed / Tea Party / Declaration / Treaty of Paris | 22 March 1765 / 16 December 1773 / 4 July 1776 / 3 September 1783 CE | Avalon Project; Countryman; National Archives (`wh-753`) |
