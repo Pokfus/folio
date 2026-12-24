@@ -17724,7 +17724,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mukden_Incident": "18 September 1931",
 "Taishō_democracy": "1912–1932",
 "Basis_of_National_Policy": "1936",
-"Battle_of_Shanghai": "August – November 1937",
+"Battle_of_Shanghai": "13 August – 12 November 1937",
 "February_26_Incident": "26 February 1936",
 "Greater_East_Asia_Co-Prosperity_Sphere": "1940–1945",
 "Japanese_withdrawal_from_the_League_of_Nations": "1933–1935",
@@ -19675,9 +19675,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Proclamation_of_the_People's_Republic_of_China": "1 October 1949",
 "Siege_of_Changchun": "1948",
 "Northeast_Anti-Japanese_United_Army": "1936–1945",
-"Battle_of_Wuhan": "1938",
+"Battle_of_Wuhan": "12 June – 25 October 1938",
 "Free_China_(Second_Sino-Japanese_War)": "1937–1945",
-"Bombing_of_Chongqing": "1938–1943",
+"Bombing_of_Chongqing": "18 February 1938 – 23 August 1943",
 "Battle_of_Taierzhuang": "1938",
 "1938_Yellow_River_flood": "1938–1947",
 "Wang_Jingwei_regime": "1940–1945",
@@ -24692,7 +24692,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jnana_Yoga_(book)": "1907 (part II)",
 "Duanmu_Ci": "5th century BCE",
 "Bu_Shang": "5th century BCE",
-"Muqaddimah": "1377"
+"Muqaddimah": "1377",
+"Nanjing_Massacre": "13 December 1937 – February 1938"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -26366,7 +26367,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "February_26_Incident": ["2.26 Incident","Ni-niroku Incident","February 26 incident","2-26 incident"],
 "Greater_East_Asia_Co-Prosperity_Sphere": ["Co-Prosperity Sphere"],
 "Japanese_withdrawal_from_the_League_of_Nations": ["Japan's withdrawal from the League of Nations"],
-"Marco_Polo_Bridge_Incident": ["Lugou Bridge Incident","Lukouchiao Incident","Marco Polo Bridge"],
+"Marco_Polo_Bridge_Incident": ["Lugou Bridge Incident","Lukouchiao Incident"],
 "Nanjing_Massacre": ["Rape of Nanking","Nanking Massacre"],
 "Second_Sino-Japanese_War": ["Sino-Japanese War of 1937"],
 "Second_United_Front": ["United Front against Japan"],
@@ -28197,7 +28198,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Huaihai_campaign": ["Huai-Hai campaign","Huai Hai campaign","Xubeng campaign","Xuzhou–Bengbu campaign","Hsu-Peng campaign"],
 "Pingjin_campaign": ["Ping-Jin campaign","Beiping–Tianjin campaign","Peiping-Tientsin campaign"],
 "Yangtze_River_Crossing_campaign": ["Dujiang campaign"],
-"Retreat_of_the_government_of_the_Republic_of_China_to_Taiwan": ["Great Retreat","Da chetui"],
+"Retreat_of_the_government_of_the_Republic_of_China_to_Taiwan": ["Great Retreat to Taiwan","Da chetui"],
 "Proclamation_of_the_People's_Republic_of_China": ["Kaiguo dadian"],
 "Siege_of_Changchun": ["Changchun weikunzhan"],
 "Northeast_Anti-Japanese_United_Army": ["Northeast Counter-Japanese United Army","Dongbei Kangri Lianjun"],

@@ -978,26 +978,50 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Further equal division ended in old areas | February 1948 | source 1 note 5 (`cnh-619`) |
 | Double Tenth Agreement (its data section) | Mao arrived: 28 August 1945; Signed: 10 October 1945 | the card’s sources (`cnh-620`) |
 | Chongqing talks | Mao arrives 28 August; talks open 29 August; signed 10 October; Mao leaves 11 October 1945 | source 1, source 4, source 5 (`cnh-620`) |
-| the Marshall Mission / the ceasefire / the army agreement | December 1945 – January 1947 / 10 January 1946 / 25 February 1946 | Yang; the ROC National Archives (`cnh-621`) |
-| the gold yuan issued / controls ended / replaced | 19 August 1948 / November 1948 / 2 July 1949 | Lin; Coble (`cnh-622`) |
-| the Liaoshen campaign | 12 September – 2 November 1948 | Mao; the ROC National Archives (`cnh-623`) |
-| the Huaihai campaign | 6 November 1948 – 10 January 1949 | Mao (`cnh-624`) |
-| the Pingjin campaign | 29 November 1948 – 31 January 1949 | the ROC National Archives (`cnh-625`) |
-| the Yangtze crossing campaign | 20 April – 2 June 1949 | Zhang Jingjing (`cnh-626`) |
-| the retreat to Taiwan: peak / the move announced / the cabinet moved | June – December 1949 / 8 December 1949 / 9 December 1949 | Lin Tongfa; FRUS (`cnh-627`) |
-| the CPPCC opened / the People's Republic proclaimed | 21 September 1949 / 1 October 1949 | Mao; FRUS (`cnh-628`) |
-| Johnson's *Peasant Nationalism* / the years it studies | 1962 / 1937 – 1945 | Bernal; Chen and Kung (`cnh-629`) |
-| the Siege of Changchun | May – 19 October 1948 | Sautin; Li and Zhang (`cnh-630`) |
-| the Second Sino-Japanese War | 7 July 1937 – 2 September 1945 | Eastman; the PRC embassy (`cnh-631`) |
-| the Mukden explosion / China's appeal to the League | 18 September 1931 / 21 September 1931 | the National Diet Library; Lytton (`cnh-632`) |
-| Manchukuo declared / inaugurated / an empire / collapsed | 18 February 1932 / 9 March 1932 / 1 March 1934 / 1945 | the Tokyo judgment; Lytton (`cnh-633`) |
-| the Northeast United Army declared / retreated / reorganised / returned | 20 February 1936 / c. 1940 / August 1942 / September 1945 | 12371.cn; Hao (`cnh-634`) |
-| the Marco Polo Bridge clash | 7 July 1937 | the Tokyo judgment (`cnh-635`) |
-| the Battle of Shanghai | 13 August – 12 November 1937 | the Tokyo judgment (`cnh-636`) |
-| Nanjing fell / the Nanjing verdict / the Tokyo judgment | 13 December 1937 / 10 March 1947 / 12 November 1948 | the Tokyo judgment; CSSN (`cnh-637`) |
-| the Battle of Wuhan (the government's dates) | 12 June – 25 October 1938 | the *China Handbook* (`cnh-638`) |
-| the move inland proclaimed / Chongqing made the auxiliary capital | 20 November 1937 / 6 September 1940 | FRUS; Zhou and Wang (`cnh-639`) |
-| the bombing of Chongqing / the centre burned / the tunnel | February 1938 – August 1943 / 4 May 1939 / 5 June 1941 | Chan; the AP; Hu and Huang (`cnh-640`) |
+| Marshall Mission (its data section) | Appointed: 27 November 1945; Ceasefire: 10 January 1946; Army plan: 25 February 1946; Left China: 8 January 1947 | the card’s sources (`cnh-621`) |
+| Marshall Mission | appointed 27 November 1945, arrived 20 December 1945, left 8 January 1947 | Cheng; ROC archives (`cnh-621`) |
+| Ceasefire | agreed 10 January 1946, to be obeyed by midnight 13 January | ROC archives; FRUS 1946 IX d25 (`cnh-621`) |
+| Army plan | signed 25 February 1946 | FRUS 1946 IX d99–100 (`cnh-621`) |
+| gold yuan (its data section) | Announced: 19 August 1948; Controls ended: 1 November 1948; Replaced: 2 July 1949; Exchange rate: 1 for 3 million old fabi | the card’s sources (`cnh-622`) |
+| Gold yuan | announced 19 August 1948; price and wage limits lifted 1 November 1948; silver yuan 2 July 1949 | FRUS 1949 IX d684; Lin (`cnh-622`) |
+| Liaoshen campaign (its data section) | Began: 12 September 1948; Jinzhou fell: 15 October 1948; Ended: 2 November 1948; Nationalist loss: About 470,000 men, by both sides’ records | the card’s sources (`cnh-623`) |
+| Liaoshen campaign | 12 September – 2 November 1948; Jinzhou fell 15 October; Changchun surrendered 19 October | Mao vol. 4 notes; ROC archives; Bjorge 255 (`cnh-623`) |
+| Huaihai campaign (its data section) | Began: 6 November 1948; Ended: 10 January 1949; Nationalist loss: 555,000 men, by the Communist count; Labourers: 5.43 million, by Communist records | the card’s sources (`cnh-624`) |
+| Huaihai campaign | 6 November 1948 – 10 January 1949; Huang Baitao died 22 November 1948; Chiang stepped down 21 January 1949 | Mao vol. 4 notes; Bjorge; ROC archives (`cnh-624`) |
+| Pingjin campaign (its data section) | Began: 29 November 1948; Tianjin fell: 15 January 1949; Beiping entered: 31 January 1949 | the card’s sources (`cnh-625`) |
+| Pingjin campaign | 29 November 1948 (Taiwan’s archives) or early December 1948 (Mao’s editors) – 31 January 1949; Tianjin fell 15 January; Beiping agreement signed 21, in force 22 January | ROC archives; Mao vol. 4 notes; FRUS 1949 VIII d89 (`cnh-625`) |
+| Yangtze River Crossing campaign (its data section) | Fought: 20 April – 2 June 1949; Nanjing taken: 23 April 1949, by Communist accounts; Shanghai taken: 27 May 1949; Front: More than 500 km (300 miles), Hukou to Jiangyin | the card’s sources (`cnh-626`) |
+| Yangtze crossing | 20 April – 2 June 1949; Nanjing 23 April (Communist accounts) or 24 April (US embassy); Shanghai 27 May | Mao; FRUS 1949 viii 320; Zhang (`cnh-626`) |
+| Great Retreat (its data section) | Peak: June – December 1949; Cabinet moved: 9 December 1949; People moved: About 1 to 1.2 million, by later estimates; Took along: Central bank gold; 2,972 crates of palace treasures | the card’s sources (`cnh-627`) |
+| Great Retreat | June – December 1949; relocation announced 7 (Academy of Chinese Studies) or 8 December (Lin); cabinet in Taipei 9 December 1949 | Lin; Wang; FRUS 1949 viii 852 (`cnh-627`) |
+| Proclamation of the People's Republic of China (its data section) | Conference: Opened 21 September 1949; Proclaimed: 1 October 1949, about 3 p.m.; Recognised: 2 October 1949, by the Soviet Union | the card’s sources (`cnh-628`) |
+| Proclamation of the PRC | conference 21 – 30 September 1949; proclaimed 1 October 1949, about 3 p.m.; Soviet recognition 2 October | People’s Daily; FRUS 1949 viii 619, ix 100 (`cnh-628`) |
+| peasant nationalism (its data section) | Years studied: 1937 – 1945; Set out: 1962, in a book by Chalmers Johnson | the card’s sources (`cnh-629`) |
+| Peasant nationalism | book 1962 on the years 1937 – 1945 | Johnson 1977; Bernal (`cnh-629`) |
+| Siege of Changchun (its data section) | Besieged: May – 19 October 1948; Defection: 17 October 1948, the Nationalist Sixtieth Army; Civilian deaths: Disputed: from 58,063 to 160,000 or more | the card’s sources (`cnh-630`) |
+| Siege of Changchun | May (Zhang) or early June (Li) – 19 October 1948; Sixtieth Army defected 17 October | Pomfret; Li and Zhang; FRUS 1948 vii 393; Mao iv (`cnh-630`) |
+| Second Sino-Japanese War (its data section) | Began: 7 July 1937; Ended: 2 September 1945; Chinese dead: 12.8 to 20 million, by differing estimates | the card’s sources (`cnh-631`) |
+| Second Sino-Japanese War | 7 July 1937 – 2 September 1945; surrender in China signed 9 September 1945; started 18 September 1931 for the Tokyo tribunal and for PRC textbooks since 2017 | cnh-631 source 2, source 6, source 7, source 9 (`cnh-631`) |
+| Mukden Incident (its data section) | Date: 18 September 1931; China’s appeal: 21 September 1931 | the card’s sources (`cnh-632`) |
+| Mukden explosion | 18 September 1931, between 10 and 10:30 pm | cnh-632 source 1 (`cnh-632`) |
+| Manchukuo (its data section) | Proclaimed: 1 March 1932; Made an empire: 1 March 1934; Collapsed: 18 August 1945 | the card’s sources (`cnh-633`) |
+| Manchukuo | declared 18 February 1932; proclaimed 1 March 1932; Puyi inaugurated 9 March 1932; empire 1 March 1934; ended 18 August 1945 | cnh-633 source 1, source 2, source 3, source 5 (`cnh-633`) |
+| Northeast Anti-Japanese United Army (its data section) | Declared: 20 February 1936; Chief killed: February 1940; Regrouped: August 1942; Returned: September 1945 | the card’s sources (`cnh-634`) |
+| Northeast Anti-Japanese United Army | declared 20 February 1936; Yang Jingyu killed February 1940; brigade August 1942; returned September 1945 | cnh-634 source 2, source 3, source 4 (`cnh-634`) |
+| Marco Polo Bridge Incident (its data section) | Clash: 7 July 1937; Truce signed: 11 July 1937; Full attack: 28 July 1937 | the card’s sources (`cnh-635`) |
+| Marco Polo Bridge Incident | 7 July 1937; truce 11 July (tribunal: 10 July); full attack 28 July 1937 | cnh-635 source 1, source 2, source 3 (`cnh-635`) |
+| Fall of Beiping | sources differ: 28 July (Kutoh), captured 8 August (tribunal) | cnh-635 source 2, source 3 (`cnh-635`) |
+| Battle of Shanghai (its data section) | Began: 13 August 1937; Flank turned: 5 November 1937; Ended: 12 November 1937; Chinese losses: 187,200 killed or wounded, by He Yingqin’s report | the card’s sources (`cnh-636`) |
+| Battle of Shanghai | 13 August – 12 November 1937; Chinese left Nanshi 11 November, one study stops at 8 November | IMTFE chap. 8; Yang; Whitney (`cnh-636`) |
+| Nanjing Massacre (its data section) | City fell: 13 December 1937; Killing ceased: Early February 1938, by the Tokyo judgment; Nanjing court: Over 300,000 dead, verdict of 10 March 1947; Tokyo tribunal: Over 200,000 dead, judgment of 12 November 1948 | the card’s sources (`cnh-637`) |
+| Nanjing Massacre | 13 December 1937 – early February 1938 (Tokyo); usual ‘six weeks’ ends late January; one Japanese history 4 December 1937 – 28 March 1938 | IMTFE chaps. 8, 10; Yoshida 2006; Askew 2002 (`cnh-637`) |
+| Battle of Wuhan (its data section) | Began: 12 June 1938; Ended: 25 October 1938; Armies: About 1 million Chinese, nearly 400,000 Japanese; Japanese losses: 31,486 by Japan’s history; 256,000 by China’s count | the card’s sources (`cnh-638`) |
+| Battle of Wuhan | 12 June – 25 October 1938; one Chinese writer 6 June – 26 October; Kutoh has the cities taken 24 October | China Handbook 356–57; Yang Xiaochen; IMTFE (`cnh-638`) |
+| Free China (its data section) | Move proclaimed: 20 November 1937; Capital decree: 6 September 1940; Factories moved: 639, with 12,164 skilled workers | the card’s sources (`cnh-639`) |
+| Chongqing named auxiliary capital | 6 September 1940 (celebrated 1 October 1940) | Hongyan chunqiu reprint (`cnh-639`) |
+| Move to Chongqing | decided 12 November, proclaimed 20 November 1937; government complete there late 1938 | FRUS 1937 v3 d768; Li 2019 (`cnh-639`) |
+| Bombing of Chongqing (its data section) | Began: 18 February 1938; Centre burned: 3–4 May 1939; Tunnel disaster: 5 June 1941; Ended: 23 August 1943 | the card’s sources (`cnh-640`) |
+| Bombing of Chongqing | 18 February 1938 – 23 August 1943 (city); a wider-region count runs to 19 December 1944 | Pan Xun 2021; CASS article on krzzjn.com (`cnh-640`) |
 | the Battle of Taierzhuang | 23 March – 7 April 1938 | Zhao and Cong (`cnh-641`) |
 | the Yellow River dyke breached / the breach closed | 9 June 1938 / 1947 | Muscolino; Yang Jintao (`cnh-642`) |
 | the Wang Jingwei regime inaugurated / recognised by Japan / dissolved | 30 March 1940 / 30 November 1940 / August 1945 | FRUS; Yang; Ishijima (`cnh-643`) |
