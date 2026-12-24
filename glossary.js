@@ -24867,7 +24867,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Old_Coptic": "1st–4th century CE",
 "Coptic_alphabet": "from the 2nd–3rd century CE",
 "Late_Egyptian": "c. 1450 – 600 BCE",
-"Decipherment_of_ancient_Egyptian_scripts": "1799 – 1824 CE"
+"Decipherment_of_ancient_Egyptian_scripts": "1799 – 1824 CE",
+"Fascism": "from 1919"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

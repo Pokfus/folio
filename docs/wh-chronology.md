@@ -892,23 +892,25 @@ Filled batch by batch, from the source each row names.
 | Bolsheviks: split / Prague conference / took power / renamed | July – August 1903 / January 1912 / 25 October (Old Style) = 7 November 1917 / 8 March 1918 CE | Koenker; Coombs; Rabinowitch; the Seventh Congress (`wh-898`) |
 | Russian Civil War: main war / Whites stopped at Orel / Kronstadt crushed / dead | May 1918 – November 1920 (wider count October 1917 – 1922) / October 1919 / 18 March 1921 CE / 7–10 million in 1917–21, an estimate | Raleigh; Frame; Kopisto; von Geldern (`wh-899`) |
 | Soviet Union: founded / constitution / war dead / Sputnik 1 / Gorbachev resigned / dissolved | 30 December 1922 / 31 January 1924 / 26–27 million in 1941–45 / 4 October 1957 / 25 December 1991 / 26 December 1991 CE | Siegelbaum; Brainerd; NASA; Encyclopedia of Ukraine; Office of the Historian (`wh-900`) |
-| Joseph Stalin: general secretary / died | 1922 / 5 March 1953 CE | the *Encyclopedia of Ukraine*; Siegelbaum (`wh-901`); no birth date, no source read settles it |
-| Five-year plans: first plan / declared fulfilled / second plan | 1928 – 1932 / 7 January 1933 / 1933 – 1937 CE | Siegelbaum; Stalin's report; the resolution of January 1932 (`wh-902`) |
-| Holodomor: famine / exit from Ukraine and the Kuban banned | 1932 – 1933 / 22 January 1933 CE | Klid and Makuch; Werth (`wh-903`) |
-| Great Purge: Kirov killed / Order 00447 / height | 1 December 1934 / 30 July 1937 / 1936 – 1938 CE | Siegelbaum; Werth (`wh-904`) |
-| Weimar Republic: proclaimed / constitution signed / ended | 9 November 1918 / 11 August 1919 / 30 January 1933 CE | the German Historical Institute; the Weimar constitution (`wh-905`) |
-| German hyperinflation: span (Brunnermeier and others) / Rentenmark issued | July 1922 – November 1923 / 15 November 1923 CE | the 2024 preprint; Kunzel, LeMO (`wh-906`) |
-| Wall Street Crash: Dow peak / Black Thursday / Black Tuesday / Dow low | 3 September 1929 / 24 October 1929 / 29 October 1929 / 8 July 1932 CE | the Federal Reserve history; the Senate (`wh-907`) |
-| Great Depression: began / low point / ended (Federal Reserve) | August 1929 / March 1933 / 1941 CE | Richardson, Federal Reserve History (`wh-908`) |
-| New Deal: pledged / bank holiday / Recovery Act / Social Security | 2 July 1932 / 6 March 1933 / 16 June 1933 / August 1935 CE | Roosevelt's speech; the Federal Reserve history; the National Archives (`wh-909`) |
+| Joseph Stalin: born / general secretary / died | 18 December 1878 (6 December Old Style; official birthday 21 December 1879) / 3 April 1922 / 5 March 1953 CE | Pisch, from the seminary records; Coombs; the *Encyclopedia of Ukraine* (`wh-901`) |
+| Five-year plans: first plan / declared fulfilled / second plan | 1928 – 1932 / 7 January 1933 / 1933 – 1937 CE | Gregory; Stalin’s report; Cadioli (`wh-902`) |
+| Holodomor: famine / exit from Ukraine and the Kuban banned | 1932 – 1933 / 22 January 1933 CE; 3.9 million extra deaths in Ukraine, estimates 2.6 to 5 million | Klid and Makuch; Werth; Levchuk et al. (`wh-903`) |
+| Great Purge: show trials / Order 00447 / mass operations halted | August 1936 – March 1938 / 30 July 1937 / 17 November 1938 CE; 681,692 shot in police records of 1937–38 | Werth; Martin; Whitewood (`wh-904`) |
+| Weimar Republic: proclaimed / constitution signed, in force / ended | 9 November 1918 / 11 August 1919, 14 August 1919 / 30 January 1933 CE | Jensen; the Weimar constitution (`wh-905`) |
+| German hyperinflation: span (over 50% a month) / Ruhr occupied / Rentenmark issued | July 1922 – November 1923 / January 1923 / 15 November 1923 CE | Brunnermeier and others 2024; Kunzel, LeMO (`wh-906`) |
+| Wall Street Crash: Dow peak / Black Thursday / Black Tuesday / Dow low | 3 September 1929 / 24 October 1929 / 29 October 1929 / 8 July 1932 CE | the Federal Reserve history; Smith 2026 (`wh-907`) |
+| Great Depression: began / low point (United States) / ended (American dating) | August 1929 / March 1933 / 1941 CE; western European low 1932 | Richardson, Federal Reserve History; Klein and Otsu 2022 (`wh-908`) |
+| New Deal: name / bank holiday / Recovery Act / Social Security Act / minimum wage law | 2 July 1932 / 6 March 1933 / 16 June 1933 / 14 August 1935 / 25 June 1938 CE | Roosevelt’s speech; Jabaily; National Archives; CRS R42713 (`wh-909`) |
+| Fascism: first movement / power in Italy / invasion of Ethiopia | 1919 / October 1922 / 3 October 1935 CE | Forlenza 2026; Holocaust Encyclopedia; Buelli 2023 (`wh-910`) |
 | Benito Mussolini: born / in power / died | 29 July 1883 / 1922 – 1943 / 28 April 1945 CE | Gentile, *Dizionario Biografico*; the Holocaust Museum (`wh-911`) |
 | Adolf Hitler: born / chancellor / died | 20 April 1889 / 30 January 1933 / 30 April 1945 CE | the Holocaust Museum; the National WWII Museum (`wh-912`) |
 | Nazi seizure of power: appointed / Enabling Act / one-party law / complete | 30 January 1933 / 23 March 1933 / 14 July 1933 / August 1934 CE | the Holocaust Museum; GHDI; the Nuremberg judgment (`wh-913`) |
 | Nuremberg Laws: announced / Jew defined | 15 September 1935 / 14 November 1935 CE | the Holocaust Museum; GHDI (`wh-914`) |
-| Second World War: began, Asia / began, Europe / ended, Europe / ended, Asia | 7 July 1937 / 1 September 1939 / 8 May 1945 (Reims 7 May) / 2 September 1945 CE | the State Department; the Holocaust Museum; Avalon (`wh-916`) |
-| Molotov-Ribbentrop Pact: dated / ended / declared void | 23 August 1939 / 22 June 1941 / December 1989 CE | Avalon; the German record of the talks; the Baltic Way form (`wh-917`) |
-| Invasion of Poland: German attack / Soviet attack / last surrender | 1 September 1939 / 17 September 1939 / 6 October 1939 CE | the Holocaust Museum (`wh-918`) |
-| Battle of France: attack began / Meuse crossed / Paris fell / armistice signed | 10 May 1940 / 13 May 1940 / 14 June 1940 / 22 June 1940 CE | House; Koch; the Compiègne armistice (`wh-920`) |
+| Second World War: began, Asia / began, Europe / ended, Europe / ended, Asia | 7 July 1937 / 1 September 1939 / 8 May 1945 / 2 September 1945 CE | the State Department; the Holocaust Museum; Avalon (`wh-916`) |
+| Molotov-Ribbentrop Pact: dated / ended / condemned | 23 August 1939 (protocol settled in the night of 23–24 August) / 22 June 1941 / 24 December 1989 CE | Avalon; the Holocaust Museum; Cienciala 2003 (`wh-917`) |
+| Invasion of Poland: German attack / Soviet attack / last surrender | 1 September 1939 / 17 September 1939 / 6 October 1939 CE | the Holocaust Museum; Kennedy 1956 (`wh-918`) |
+| Blitzkrieg: early printed use / chief success / failure outside Moscow | October 1938 / 1940 / December 1941 CE | Citino 2011; the Holocaust Museum (`wh-919`) |
+| Battle of France: attack began / Meuse crossed / Paris fell / armistice signed / in force | 10 May 1940 / 13 May 1940 / 14 June 1940 / 22 June 1940 / 25 June 1940 CE | House; the Holocaust Museum; the German report of July 1940 (`wh-920`) |
 | Dunkirk evacuation: Operation Dynamo | 26 May – 4 June 1940 CE | Ramsay's despatch; Ellis (`wh-921`) |
 | Battle of Britain: British dating / Eagle Day | 10 July – 31 October 1940 / 13 August 1940 CE | Collier; Boog (`wh-922`); Dowding dates it differently, see the card |
 | The Blitz: began / Coventry raid / worst raid on London | 7 September 1940 / 14 November 1940 / 10 – 11 May 1941 CE | the RAF Museum; Collier (`wh-923`) |
@@ -1872,26 +1874,26 @@ wh-897: 22 April 1870; 10 April; 8 November 1917; 5 September 1918; March 1921; 
 wh-898: 1903; January 1912; 7 November 1917; 25 October; 8 March 1918
 wh-899: May 1918; October 1919; November 1920; 18 March 1921; 7 to 10 million
 wh-900: 30 December 1922; 31 January 1924; 26 December 1991; 15
-wh-901: 18; 1878; 3; 1922; 16; 1952; 1936; 1938; 5; 1953
-wh-902: 1928; 1932; 7; 1933; 1937
-wh-903: 1932; 1933; 22; 2.6; 7
-wh-904: 1; 1934; 1936; 1938; 30; 1937; 1,550,000
-wh-905: 9; 1918; 11; 1919; 30; 1933
-wh-906: 1922; 1923; 15; 4.2
-wh-907: 3; 1929; 381.17; 24; 29; 8; 1932; 41.22
-wh-908: 1929; 1933; 1941
-wh-909: 2; 1932; 6; 1933; 16; 1935
-wh-910: 1919; 1922
+wh-901: 18 December 1878; 3 April 1922; 1937 – 1938; June 1941; 5 March 1953
+wh-902: 1928 – 1932; 7 January 1933; 1933 – 1937
+wh-903: 1932; 1933; 22; 3.9; 2.6; 5
+wh-904: 1936; 1938; 30; 1937; 17; 681,692; 800,000
+wh-905: 9; 1918; 11; 1919; 14; 30; 1933
+wh-906: July 1922; November 1923; January 1923; 15 November 1923; 4.2 trillion
+wh-907: 3 September 1929; 381.17; 24 October 1929; 29 October 1929; 8 July 1932; 41.22
+wh-908: August 1929; March 1933; 1932; 1941
+wh-909: 2 July 1932; 6 March 1933; 16 June 1933; 14 August 1935; 25 June 1938
+wh-910: 1919; October 1922; 3 October 1935
 wh-911: 29; 1883; 23; 1919; 31; 1922; 25; 1943; 28; 1945
 wh-912: 20; 1889; 30; 1933; 1934; 1945
 wh-913: 30; 1933; 23; 14; 1934
 wh-914: 15; 1935; 14
 wh-915: 1935; 7; 1936; 29; 1938; 1939
-wh-916: 1; 1939; 2; 1945; 55; 60
-wh-917: 23; 1939; 22; 1941; 1989
-wh-918: 1; 6; 1939; 1.5
-wh-919: 1940; 1941
-wh-920: 10; 25; 1940; 50,000; 90,000; 22
+wh-916: 1 September 1939; 2 September 1945; 55; 75
+wh-917: 23 August 1939; 22 June 1941; 24 December 1989
+wh-918: 1 September; 6 October 1939; 17 September 1939; 10,600
+wh-919: October 1938; 1940; December 1941
+wh-920: 10 May; 25 June 1940; 22 June 1940; 27,000; 50,000; 90,000
 wh-921: 26; 4; 1940; 338,226
 wh-922: 10; 31; 1940; 449
 wh-923: 7; 1940; 14; 23,767; 19,918; 1941; 16
