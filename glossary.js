@@ -16632,7 +16632,8 @@ window.GLOSSARY = {
 "Destruction_of_Mankind": "",
 "Egyptian_mythology": "",
 "Embalmer": "",
-"Funeral_procession": ""
+"Funeral_procession": "",
+"Coffin": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36225,7 +36226,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Destruction_of_Mankind": ["Destruction of Mankind","myth of the Destruction of Mankind"],
 "Egyptian_mythology": ["Egyptian myths","myths of ancient Egypt","ancient Egyptian mythology"],
 "Embalmer": ["embalmer","embalmers"],
-"Funeral_procession": ["funeral procession","funeral processions","funerary procession","funerary processions"]
+"Funeral_procession": ["funeral procession","funeral processions","funerary procession","funerary processions"],
+"Coffin": ["coffin","coffins"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53219,7 +53221,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Destruction_of_Mankind": ["text","mythology","religion","egypt","hathor"],
 "Egyptian_mythology": ["concept","mythology","religion","literature","egypt"],
 "Embalmer": ["occupation","society","history","death"],
-"Funeral_procession": ["practice","history","religion","death"]
+"Funeral_procession": ["practice","history","religion","death"],
+"Coffin": ["object","history","religion","death"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -5519,6 +5519,7 @@ window.TIMELINE_CLUES = {
   "eg-757": "container for a mummy’s insides",
   "eg-758": "waking a mummy’s senses",
   "eg-759": "last journey to the tomb",
+  "eg-760": "last bed of the dead",
   "rm-801": "Roman rhetorical exercise",
   "rm-802": "Roman slave",
   "rm-803": "Roman sale of war captives",

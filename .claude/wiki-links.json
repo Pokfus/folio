@@ -85335,18 +85335,12 @@
    "manual": true
   },
   "eg-760": {
-   "answer": "mummy board",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Unlucky Mummy",
-    "The Mummy Returns",
-    "The Mummy (2017 film)",
-    "The Mummy (1932 film)",
-    "Revenge of the Mummy"
-   ]
+   "answer": "coffin",
+   "title": "Coffin",
+   "url": "https://en.wikipedia.org/wiki/Coffin",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-761": {
    "answer": "anthropoid coffin",
