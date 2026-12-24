@@ -799,10 +799,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Memorabilia: Socrates executed | 399 BCE | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap.… (`gr-631`) |
-| Memorabilia written | after 399 BCE (Socrates already dead; composed by the exiled Xenophon) | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap.… (`gr-631`) |
-| Hippocrates born | 460 BCE (Soranus, via Adams’ Preliminary Discourse; Aulus Gellius says older than Socrates) | Francis Adams, “Preliminary Discourse,” in The Genuine Works of Hippocrates (New York:… (`gr-632`) |
-| Hippocratic Oath: first quoted; oldest copy | 40s CE (Scribonius Largus reads its ban on abortives); P.Oxy 2547, late 3rd or early 4th century CE (about 300 CE) | Cristian Tolsa, “On the Origins of the Hippocratic Oath,” Greek, Roman, and Byzantine Studies 59 (2019) (`gr-634`) |
+| Memorabilia, written | after 399 BCE; parts perhaps after 371 BCE (3.5 fits the years after Leuctra) | Marchant, Loeb introduction (`gr-631`) |
+| Hippocrates | 5th century BCE; birth 460 BCE only in a late life attributed to Soranus; death date unknown, ages 85–109 are traditions | King 2020; Adams 1886; Leith 2025 (`gr-632`) |
+| Hippocratic Corpus | mostly second half of the 5th to first half of the 4th century BCE; gathered at Alexandria by the mid-3rd century BCE on the usual view | Jouanna 2012; Hanson (`gr-633`) |
+| Hippocratic Oath | date unknown; first used by Scribonius Largus, 40s CE; papyrus P.Oxy. 2547, late 3rd or early 4th century CE | Tolsa 2019 (`gr-634`) |
+| Humoral theory | first in On the Nature of Man, c. 450–400 BCE (usually later 5th century, mid-century on one recent view); made standard by Galen, 2nd century CE; faded in the 19th century CE | Jouanna 2012; Leith 2025; Bender (`gr-635`) |
 | Incommensurability: discovered | date disputed, estimates c. 500 to c. 410 BCE | Panchenko 2017, 213 (`gr-636`) |
 | Alleged foundations crisis | c. 450 to 350 BCE, a modern idea | Knorr 2001, 127 (`gr-636`) |
 | Hippocrates of Chios: active | c. 450 – 400 BCE (second half of the 5th century) | Bulmer-Thomas, DSB; Høyrup 2020, 158 (`gr-637`) |
@@ -2031,9 +2032,8 @@ gr-622: 450
 gr-623: 490; 444; 420
 gr-624: 485; 427; 380
 gr-625: 399
-gr-631: 399
+gr-631: 399; 371
 gr-632: 460
-gr-634: 300
 gr-636: 500
 gr-637: 450
 gr-638: 500; 428
