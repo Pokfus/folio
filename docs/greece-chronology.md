@@ -1468,14 +1468,24 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Orestes: Bones brought to Sparta | mid-6th century BCE | George Huxley, GRBS 20 (1979), 146; agrees with gr-271 (`gr-956`) |
 | Polyphemus: Blinding in art | from c. 670 BCE | Barry B. Powell, BMCR 2014.04.35 (review of Giuliani); the Eleusis Amphora glossary entry has c. 670 – 650 BCE (`gr-958`) |
 | Scylla: earliest Greek pictures as a woman with fish tail and dogs | c. 450 BCE | Aguirre Castro 2002, 322 (“mid-fifth century BC”) (`gr-961`) |
-| Aeneas: Iliad composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-965`) |
-| Aeneas: Aphrodite hymn | c. 675 BCE | Ingrid Holmberg, review of The Homeric Hymns , by Susan C. Shelmerdine, Bryn Mawr Classi… (`gr-965`) |
+|  |  | 5 (`gr-965`) |
+|  |  | 7 (`gr-965`) |
 
 ## Cult, oracles and festivals (confirmed by B102 – B105, `gr-966` – `gr-1000`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Greek temple: Orders begin | c. 600 BCE | Barbara A. Barletta, review of Sanctuaries and the Sacred in the Ancient Greek World , b… (`gr-968`) |
+| Theodosius I: laws against sacrifice | 391 CE (Rome 24 February, Alexandria 16 June), wider law 8 November 392 CE | Wilkinson 2025 (`gr-966`) |
+| Greek religion: Gods’ namesIn Linear B texts, c. 1400 – 1200 BCESacrifice banned391 – 392 CE, by laws of Theodosius ITeachingNo sacred book, creed or churchCentral riteAnimal sacrifice at an altar | Gods’ namesIn Linear B texts, c. 1400 – 1200 BCESacrifice banned391 – 392 CE, by laws of Theodosius ITeachingNo sacred book, creed or churchCentral riteAnimal sacrifice at an altar | the card’s own sources (`gr-966`) |
+| Parthenon built | 447 – 432 BCE (building to 438, pediment sculpture 437 – 432) | Acropolis Restoration Service (`gr-968`) |
+| Altar of the Twelve Gods, Athens | probably 522/521 BCE (as gr-904) | Gadbery 1992 (`gr-970`) |
+| Pergamon Altar | c. 175 – 150 BCE, disputed (as gr-790) | Kaye 2022: “mid-second century BCE”; which king is debated (`gr-970`) |
+| Hecatomb: Athenian accounts for the Panathenaic hecatomb | 410/409 BCE | IG I³ 375, Attic Inscriptions Online (`gr-972`) |
+| Greek priesthood: Priestess of Athena Nike, first known post open to all Athenian women | c. 450 or c. 438 BCE | AIO 314, Attic Inscriptions Online; agrees with gr-504 (`gr-974`) |
+| Temenos: Athenian decree leasing the plot of Neleus and Basile | 418/417 BCE | IG I³ 84, in BMCR 2012.07.16 and Ekroth 2024 (`gr-975`) |
+| votive offering: Silver recastFor a healing hero at Athens, 220/219 BCEGreek nameAnathema, “a thing set up”ReasonsThanks, a request or a promise to a godTypical giftsTithes of war spoils, plaques, models of body parts | Silver recastFor a healing hero at Athens, 220/219 BCEGreek nameAnathema, “a thing set up”ReasonsThanks, a request or a promise to a godTypical giftsTithes of war spoils, plaques, models of body parts | the card’s own sources (`gr-976`) |
+| Theodosius closes the Delphic oracle | 390/391 CE | Nissinen, Ancient Prophecy (2017), 225 (`gr-978`) |
+| Third Sacred War | 356–346 BCE | Hellenic Ministry of Culture, “Sacred Wars” (`gr-978`) |
 | Delphic amphictyony: Speech given | 330 BCE | Johannes Engels, review of Demosthenes of Athens and the Fall of Classical Greece , by I… (`gr-983`) |
 | crown games: Pythian founded | 586 or 582 BCE | William Childs, review of Olympia 1875–2000: 125 Jahre deutsche Ausgrabungen , ed. Helmu… (`gr-985`) |
 | Panathenaia: Greater festival | 566 BCE | Marion Meyer, review of Serving Athena: The Festival of the Panathenaia and the Construc… (`gr-986`) |
@@ -2462,4 +2472,12 @@ gr-955: 458
 gr-956: 458
 gr-958: 670
 gr-961: 450
+gr-966: 1400; 1200; 391; 392
+gr-968: 447; 432
+gr-970: 522; 521; 175; 150
+gr-972: 410; 409
+gr-974: 450; 438
+gr-975: 418; 417
+gr-976: 220; 219
+gr-978: 356; 346; 390; 391
 ```
