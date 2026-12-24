@@ -777,9 +777,11 @@ Filled batch by batch, from the source each row names.
 | Urbanisation: Britain mostly urban / world city share | by 1851 / 20% in 1950, 45% in 2025 | Davenport; UN 2025 (`wh-788`) |
 | Child labour: first mill act / mill age limit / Mines Act / estimate | 1802 / 1833 / 1842 / 138 million in 2024 CE | statutes; NCM; UNICEF and ILO (`wh-789`) |
 | Factory Acts: first act / inspectors / women’s hours / Ten Hours Act | 22 June 1802 / 29 August 1833 / 6 June 1844 / 8 June 1847 CE; the ten-hour limit from 1 May 1848 | the statutes (`wh-790`) |
-| Luddite: began / Rawfolds attack / York hangings | March 1811 / April 1812 / January 1813 CE (the Frame-Breaking Act 20 March 1812) | the Hammonds; Binfield (`wh-791`; `wh-792` is `undatable`) |
-| Karl Marx: born / *Capital* vol. 1 / died | 5 May 1818 / 1867 / 14 March 1883 CE | Mehring; IISH (`wh-793`) |
-| The Communist Manifesto: congress / published (a week or two before the revolutions, or the end of February) / in English | 29 November – 8 December 1847 / February 1848 / 1850 CE | the MIA editors; Hobsbawm (`wh-794`; `wh-795` is `undatable`) |
+| Luddite: outbreak at Arnold / Frame-Breaking Act / Rawfolds attack / York hangings / Loughborough raid | 11 March 1811 / 20 March 1812 / 11 April 1812 / 8 and 16 January 1813 / 28 June 1816 CE | Randall; the Hammonds; the Act (`wh-791`) |
+| Trade union: British ban / ban lifted / Trade Union Act / legal in France / ILO treaty (`undatable`) | 1799 and 1800 / 1824 / 29 June 1871 / 1884 / 9 July 1948 CE | Docherty; the Acts; ILO (`wh-792`) |
+| Karl Marx: born / <i>Manifesto</i> / <i>Capital</i> vol. 1 / died | 5 May 1818 / February 1848 / September 1867 / 14 March 1883 CE | Encyclopedia.com; English Heritage; Engels (`wh-793`) |
+| The Communist Manifesto: congress / published / in English | 29 November – 8 December 1847 / late February 1848 / 1850 CE | <i>St. James Encyclopedia</i>; Hobsbawm; Flett (`wh-794`) |
+| Socialism: ‘socialist’ first known in English (an unrelated Italian use in 1803) | 1827 CE | Hodgson; <i>New Dictionary of the History of Ideas</i> (`wh-795`) |
 | Second Industrial Revolution: Mokyr / Homburg / phrase printed | 1870 – 1914 / c. 1870 – 1900 / 1915 CE | Mokyr; Homburg; Geddes (`wh-796`; `wh-797` is `undatable`) |
 | Electrical telegraph: Shilling's demonstration / Gauss and Weber / joint patent / Morse's line | 1832 / May 1833 / June 1837 / 24 May 1844 CE | IEEE; Göttingen University; Distant Writing; US Senate (`wh-798`; `wh-799` is `undatable`) |
 | Suez Canal: conceded / company formed / works began / opened | 30 November 1854 / 15 December 1858 / 25 April 1859 / 17 November 1869 CE (shares sold 25 November 1875) | Prat dit Hauret; Hefler (`wh-800`) |
@@ -1734,10 +1736,10 @@ wh-787: 23; 1759; 17; 1761; 1776
 wh-788: 1851; 1950; 45; 2025; 5,000
 wh-789: 1802; 1833; 1842; 138; 2024
 wh-790: 22 June 1802; 29 August 1833; 6 June 1844; 8 June 1847
-wh-791: 1811; 20; 1812; 1813; 17
-wh-792: 1799; 1800; 1825; 29; 1871
-wh-793: 5; 1818; 1849; 1867; 14; 1883
-wh-794: 29; 8; 1847; 1848; 1850
+wh-791: 1811; 1812; 1813; 17; 1816
+wh-792: 1799; 1800; 1824; 1871; 1884; 1948
+wh-793: 1818; 1848; 1867; 1883
+wh-794: 29; 8; 1847; 1848; 1850; 23
 wh-795: 1827
 wh-796: 1870; 1914; 1915
 wh-797: 26; 1881; 4; 1882; 5,221; 1912

@@ -18762,7 +18762,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Factory_Acts": "1802–1847",
 "Spinning_jenny": "c. 1764 – 1770",
 "Stephenson's_Rocket": "1829",
-"Luddite": "1811 – 1813",
+"Luddite": "1811 – 1816",
 "Karl_Marx": "1818 – 1883",
 "The_Communist_Manifesto": "1848",
 "Second_Industrial_Revolution": "c. 1870 – 1914",
