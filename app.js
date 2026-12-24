@@ -1165,6 +1165,7 @@
     "us-856": ["Iron"], "us-863": ["Council", "United_Nations_Security_Council"], "us-864": ["Congo_River", "United_Nations_Security_Council"],
     "us-871": ["Dalton_(unit)", "Spartacus"], "us-872": ["Gold"], "us-875": ["Congo_River", "Pig", "United_Nations_Security_Council"],
     "us-879": ["White_movement"], "us-880": ["Gene", "New_York_City"],
+    "us-867": ["Republic_of_China_(1912–1949)"], "us-882": ["Bernard_Montgomery"], "us-885": ["Dog"], "us-888": ["Anderson_shelter"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
