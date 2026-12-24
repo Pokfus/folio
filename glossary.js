@@ -20084,7 +20084,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Xiling_Seal_Society": "1904–present",
 "Mao_Gong_ding": "c. 827 – 782 BCE",
 "Jade_burial_suit": "206 BCE – 220 CE",
-"Ding_ware": "c. 9th–14th century",
+"Ding_ware": "c. 800 – 1300 CE",
 "Longquan_celadon": "c. 1000 – 1450 CE",
 "Dingjun_Mountain_(film)": "1905",
 "Diamond_Sutra": "868 CE",
@@ -22799,7 +22799,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gilukhipa": "c. 1390–1352 BCE",
 "TT40": "c. 1347–1318 BCE",
 "Night_Revels_of_Han_Xizai": "c. 900 – 1000 CE",
-"Four_Masters_of_the_Yuan_dynasty": "c. 1600 – 1700",
+"Four_Masters_of_the_Yuan_dynasty": "1269 – 1385",
 "Prisse_Papyrus": "c. 1800 BCE",
 "Temple_of_Derr": "c. 1279–1213 BCE",
 "Palace_of_Apries": "589–570 BCE",
@@ -24774,7 +24774,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Altan_Khan": "1507 or 1508 – 1582",
 "Wang_Yuanlu": "c. 1849 – 1931",
 "Tianyi_Pavilion": "1561 – 1566",
-"Fangmatan": "c. 300 – 141 BCE"
+"Fangmatan": "c. 300 – 141 BCE",
+"Hu_Feng": "1902–1985",
+"Six_principles_of_Chinese_painting": "c. 490–519 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
