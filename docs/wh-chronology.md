@@ -767,8 +767,11 @@ Filled batch by batch, from the source each row names.
 | Enclosure (England and Wales): first recorded / main wave by act / General Act | late 12th century / 1750 – 1830 / 1801 CE | Reed; Heldring, Robinson and Vollmer; Slater (`wh-778`) |
 | Steam engine: Hero’s device / Savery’s patent / Newcomen’s engine / Watt’s patent | 1st century / 25 July 1698 / 1712 / 5 January 1769 CE | British Library; Smiles; Ashworth; Russell (`wh-779`) |
 | James Watt: born / condenser patent / partnership with Boulton / died | 19 January 1736 / 5 January 1769 / 1 June 1775 / 25 August 1819 CE | Smiles; Russell; Dick (`wh-780`) |
-| Spinning jenny: invented (Baines) / (Arkwright) / patented | c. 1764 / 1767 / 1770 CE | Baines; Arkwright (`wh-781`; `wh-782`, `wh-783`, `wh-785`, `wh-788` and `wh-789` are `undatable`) |
-| Bessemer process: patented / paper read (11 August in Turner) / basic lining | 17 October 1855 / 13 August 1856 / spring 1878 CE | Bishop; Bessemer; Turner (`wh-784`) |
+| Spinning jenny: invented (Baines) / (Arkwright) / patented | c. 1764 / 1767 / July 1770 CE | Baines; Allen; Monaghan (`wh-781`) |
+| Factory system: Derby silk mill built / Cromford mill begun / Factory Act with inspectors | c. 1717 – 1721 / August 1771 / 1833 CE | Derbyshire HER; Derwent Valley Mills; Burns (`wh-782`, `undatable`) |
+| Coal mining: regular fuel in Xinjiang / Mines Act / British peak / world output over 9 billion tonnes | about 3,600 years ago / 1842 / 1913 / 2024 CE | Qiu et al.; National Coal Mining Museum; Ritchie; Dawn (`wh-783`, `undatable`) |
+| Bessemer process: patented / announced (13 August in Bishop, 11 August in Holappa) / first steady success in Sweden / basic lining (ready for industry 1879) | 17 October 1855 / 11 or 13 August 1856 / summer 1858 / 1878 CE | Bishop; Holappa; Torén et al. (`wh-784`) |
+| Railway: guided mine trucks described / Trevithick’s trial at Penydarren / Stockton and Darlington opened / Liverpool and Manchester opened | 1556 / 1804 / 27 September 1825 / 15 September 1830 CE | Agricola; Lewis; Stockton Heritage; Science and Industry Museum (`wh-785`, `undatable`) |
 | Stephenson's Rocket: built / trials / preserved | 1829 / 6 – 14 October 1829 / 1862 CE | ASME; Smiles; Science Museum Group (`wh-786`) |
 | Bridgewater Canal: first Act / first coal boat / Mersey Act | 23 March 1759 / 17 July 1761 / March 1762 CE | the Company; Smiles (`wh-787`) |
 | Factory Acts: first act / inspectors / Ten Hours Act / in force | 22 June 1802 / 29 August 1833 / 1847 / 1 May 1848 CE | the statutes (`wh-790`) |
@@ -1719,11 +1722,11 @@ wh-777: 1560; 1767; 1750; 1850; 5.7; 16.6; 22
 wh-778: 12; 1750; 1830; 1801; 3.6
 wh-779: 1; 25; 1698; 1712; 5; 1769
 wh-780: 19; 1736; 5; 1769; 1; 1775; 25; 1819
-wh-781: 1764; 1767; 1770; 8; 120
-wh-782: 1715; 1721; 1771; 1835
-wh-783: 10.2; 1800; 1842; 87.7; 1863; 18; 2015
-wh-784: 17; 1855; 11; 13; 1856; 1878
-wh-785: 1603; 1604; 27; 1825; 1827; 15; 1830
+wh-781: 1764; 1770; 8; 120
+wh-782: 1717; 1721; 1771; 1833
+wh-783: 1842; 292; 1913; 2024
+wh-784: 17; 1855; 11; 13; 1856; 1858; 1878
+wh-785: 1556; 1804; 27; 1825; 15; 1830
 wh-786: 1829; 14; 48
 wh-787: 23; 1759; 17; 1761; 180
 wh-788: 1851; 30; 1950; 55; 2018; 5,000; 2025

@@ -18760,7 +18760,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bessemer_process": "patented 1855, announced 1856",
 "Bridgewater_Canal": "opened 1761",
 "Factory_Acts": "1802–1847",
-"Spinning_jenny": "c. 1764–1770",
+"Spinning_jenny": "c. 1764 – 1770",
 "Stephenson's_Rocket": "1829",
 "Luddite": "1811 – 1813",
 "Karl_Marx": "1818 – 1883",
