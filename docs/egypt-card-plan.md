@@ -1431,7 +1431,7 @@ safe.
     eg-691  Barque shrine
     eg-692  Oracle
     eg-693  Offering formula
-    eg-694  Ear stela
+    eg-694  Votive offering
     eg-695  Sacred ibis
     eg-696  Sacred bull
     eg-697  Djed

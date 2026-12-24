@@ -5452,6 +5452,8 @@ window.TIMELINE_CLUES = {
   "eg-690": "noisy pilgrims in boats",
   "eg-691": "where sacred boats rested",
   "eg-692": "asking a god’s image",
+  "eg-693": "prayer for tomb offerings",
+  "eg-694": "gift left for a god",
   "rm-801": "Roman rhetorical exercise",
   "rm-802": "Roman slave",
   "rm-803": "Roman sale of war captives",

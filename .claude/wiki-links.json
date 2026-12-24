@@ -84771,12 +84771,12 @@
    "suggestions": []
   },
   "eg-694": {
-   "answer": "ear stela",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": []
+   "answer": "votive offering",
+   "title": "Votive offering",
+   "url": "https://en.wikipedia.org/wiki/Votive_offering",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-695": {
    "answer": "sacred ibis",
