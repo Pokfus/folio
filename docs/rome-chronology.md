@@ -317,7 +317,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Roman–Seleucid War: fought / driven out of Greece / peace | 192 – 188 BCE / 191 BCE / 188 BCE | `rm-245`, `rm-246`, `rm-248` |
 | the Battle of Magnesia | 190 BCE (Shuckburgh) or 189 BCE (Holleaux: probably January) | `rm-247` |
 | the Third Macedonian War | 171 – 168 BCE | `rm-249` |
-| Perseus of Macedon: reigned | 179 – 168 BCE | `rm-250` |
+| Perseus of Macedon: reigned | 179 – 168 BCE; died c. 165 BCE or later (as `gr-860`) | `rm-250` |
 | the Battle of Pydna (about 35,000 Romans against at least 33,000, by a modern estimate) | 22 June 168 BCE (a modern conversion via the eclipse the night before; Livy gives the Roman date) | `rm-251` |
 | Aemilius Paullus: Further Spain / consul / Ligurian triumph / triumph / censor / died | from 191 BCE / 182 BCE and 168 BCE / 181 BCE / 167 BCE / 164 BCE / 160 BCE (the last two from Smith's Dictionary) | `rm-252` |
 | the settlement of Macedonia / the mines reopened | 167 BCE (the modern year; no ancient source prints one) / 158 BCE; the four districts survived in some form after 148 BCE (Kallet-Marx 14) | `rm-253` |
@@ -1331,7 +1331,7 @@ rm-246: 191
 rm-247: 190; 189
 rm-248: 188
 rm-249: 171; 168
-rm-250: 212; 179; 168; 165; 162
+rm-250: 212; 179; 168; 165
 rm-251: 168
 rm-252: 230; 229; 182; 168; 167; 160
 rm-253: 167
