@@ -19748,7 +19748,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Eight_Thousand_Sacks_incident": "1921",
 "History_of_Qing_(People's_Republic)": "2002–2023",
 "Landed_gentry_in_China": "1368 – 1911",
-"One_field,_two_masters": "c. 1500 – 1949",
+"One_field,_two_masters": "16th century – early 1950s",
 "Booi_Aha": "1644–1912",
 "New_Marriage_Law": "1950–1981",
 "Foot_binding": "c. 900 – 1950",
