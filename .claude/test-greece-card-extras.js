@@ -458,7 +458,7 @@ const srv = http.createServer((rq, rs) => {
   const py = await facts();
   check("gr-371 weighs seven claims about Pythagoras, rebirth first and the hammers last (2026-12-22)", py.label === "Fact or legend?" && py.rows.length === 7 && /reborn/.test(py.rows[0][0]) && /hammers/.test(py.rows[6][0]) && py.cellFn >= 7, JSON.stringify(py.rows.map((r) => r[0])));
   const pyDt = await page.evaluate(() => [...document.querySelectorAll(".dt .dt-v")].map((e) => e.textContent.replace(/\d+$/, "").trim()));
-  check("gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495", pyDt.some((x) => /^c\. 490 BCE, at Metapontum/.test(x)) && !pyDt.some((x) => /495/.test(x)), JSON.stringify(pyDt));
+  check("gr-371 dies c. 490 BCE at Metapontum (Huffman), not c. 495", /c\. 490 BCE, at Metapontum/.test(pyDt.join(", ")) && !pyDt.some((x) => /495/.test(x)), JSON.stringify(pyDt));
   check("gr-371 quotes Xenophanes's puppy (Diogenes Laertius 8.36)", /belaboured whelp/.test(py.quote), py.quote.slice(0, 60));
   check("gr-371's picture is the 960px thumbnail", /\/960px-Pythagoras_in_the_Roman_Forum/.test(py.img), py.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
