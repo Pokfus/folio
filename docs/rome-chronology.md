@@ -689,7 +689,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Nerva: born / reigned / adopted Trajan / died | 8 November, probably 30 CE (Longden; Livius: 30 November; Dio's age gives 32) / 96 – 98 CE / October 97 CE / January 98 CE | `rm-492` |
 | Plotina: empress / the Epicurean letter / died | 98 – 117 CE / 121 CE / 122 CE (Henderson) or 123 CE or later (Livius) | `rm-493` |
 | Trajan: born / reigned / Optimus in the official name / died | 18 September, probably 53 CE / 28 January 98 – August 117 CE / 114 CE / August 117 CE (8 or 9 August) | `rm-494` |
-| Trajan's Dacian Wars: first / second / the province / abandoned | 101 – 102 CE / 105 – 106 CE / 106 CE / c. 271 CE | `rm-495` |
+| Trajan's Dacian Wars: first / second / the province / abandoned | 101 – 102 CE / 105 – 106 CE / 106 CE / c. 271 CE (some date it as late as 275: `rm-777`) | `rm-495` |
 | Decebalus: king by / died | c. 86 CE / 106 CE | `rm-496` |
 | Trajan's Column: dedicated / Saint Peter set on it | 12 May 113 CE / 1588 | `rm-497` |
 | the Forum of Trajan dedicated | January 112 CE | `rm-498`, `rm-499` |
@@ -820,8 +820,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Parthian Empire ends | 224 CE | `rm-773` |
 | Bithynia and Pontus: Pliny's special mission | c. 109 – 111 CE | `rm-774` |
 | Achaea: created / under the emperor / freed by Nero / the Heruli | 27 BCE / 15 – 44 CE / 66 or 67 CE / 267 CE | `rm-775` |
-| Pannonia: the first war / the revolt | 12 – 10 BCE / 6 – 9 CE | `rm-776` |
-| Roman Dacia: made a province / given up | 106 CE / c. 271 – 275 CE | `rm-777` |
+| Pannonia: Tiberius's war / the revolt / divided by Trajan | 12 – 9 BCE / 6 – 9 CE / 102 or 106 CE | `rm-776` |
+| Roman Dacia: made a province / three provinces / one governor again / given up | 106 CE / by 123 CE / 168 CE / c. 271 – 275 CE | `rm-777` |
+| the provincial councils: Asia and Bithynia / the three Gauls / Tarraco | 29 BCE / 12 BCE / 15 CE | `rm-779` |
 | Calleva: founded / the street grid / the stone wall | c. 20 – 10 BCE / c. 70 – 80 CE / c. 270 CE | `rm-781` |
 | Tacfarinas's revolt | 17 – 24 CE | `rm-783` |
 | the Seres: the Han envoy sent / the Da Qin envoys (Chinese records) | 97 CE / 166 CE | `rm-785` |
@@ -1755,9 +1756,9 @@ rm-772: 54; 20; 218
 rm-773: 247; 224
 rm-774: 74; 64; 109; 111
 rm-775: 27; 15; 44
-rm-776: 12; 10; 6; 9
+rm-776: 12; 9; 6
 rm-777: 106; 271; 275
-rm-778: 240
+rm-778: 240; 210
 rm-781: 20; 10; 70; 80; 270; 550; 650
 rm-782: 1885; 1905
 rm-783: 17; 24
