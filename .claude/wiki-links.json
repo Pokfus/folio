@@ -85378,11 +85378,12 @@
    ]
   },
   "eg-764": {
-   "answer": "Papyrus of Ani",
-   "title": "Papyrus of Ani",
-   "url": "https://en.wikipedia.org/wiki/Papyrus_of_Ani",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Book of the Dead",
+   "title": "Book of the Dead",
+   "url": "https://en.wikipedia.org/wiki/Book_of_the_Dead",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-765": {
    "answer": "heart scarab",
