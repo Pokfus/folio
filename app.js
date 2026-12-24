@@ -963,8 +963,8 @@
     "gr-868": ["Marcus_Licinius_Crassus", "Licinius"],
     "gr-869": ["Battle_of_Chaeronea", "Achaea_(Roman_province)", "Social_War_(91–87_BCE)", "Licinius", "Marius_and_Sulla"],
     "gr-870": ["Philo_of_Byzantium", "Philo_of_Alexandria", "Siege_of_Athens_(404_BCE)", "Battle_of_Chaeronea", "Archelaus_of_Macedon", "Philodemus", "Marius_and_Sulla"],
-    "gr-891": ["Earth", "God", "Gold", "Ivory", "Titan_(moon)", "Rhea_(moon)"],
-    "gr-893": ["Earth", "God", "Water", "Wheat", "Rhea_(moon)", "Horse", "Cattle"],
+    "gr-891": ["Earth", "God", "Gold", "Ivory", "Titan_(moon)", "Rhea_(moon)", "Somatosensory_system"],
+    "gr-893": ["Earth", "God", "Water", "Wheat", "Rhea_(moon)", "Horse", "Cattle", "Gaia"],
     "gr-894": ["Earth", "God", "Rhea_(moon)", "4_Vesta"],
     "gr-895": ["Earth", "God", "Rhea_(moon)", "Pluto", "Gold"],
   };
