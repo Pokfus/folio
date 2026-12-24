@@ -269,13 +269,13 @@ window.FAMILIES = {
     "nut": {"n":"Nut","k":"Nut_(goddess)","parents":["shu","tefnut"],"note":"goddess of the sky","src":[0,1,2]},
     "osiris": {"n":"Osiris","k":"Osiris","parents":["geb","nut"],"note":"god of the dead","src":[0,1,2]},
     "isis": {"n":"Isis","k":"Isis","parents":["geb","nut"],"src":[0,1,2]},
-    "set": {"n":"Set","k":"Set_(deity)","parents":["geb","nut"],"src":[0,1,2]},
+    "set": {"n":"Seth","k":"Set_(deity)","parents":["geb","nut"],"src":[0,1,2]},
     "nephthys": {"n":"Nephthys","k":"Nephthys","parents":["geb","nut"],"src":[0,1,2]},
     "horus": {"n":"Horus","k":"Horus","parents":["osiris","isis"],"src":[0]},
     "anubis": {"n":"Anubis","k":"Anubis","parents":["osiris","nephthys"],"full":true,"note":"in Plutarch's account","src":[0]}
   },
   "unions": [{"a":"geb","b":"nut","kind":"married","note":"brother and sister"},{"a":"osiris","b":"isis","kind":"married"},{"a":"set","b":"nephthys","kind":"married"}],
-  "notes": [{"about":["anubis","osiris","nephthys"],"text":"Plutarch makes Anubis the son of Nephthys by Osiris, who took her for Isis; Nephthys, the wife of Set, exposed the child for fear of him, and Isis found him with the help of dogs. Plutarch also gives the five children of Rhea (Nut) different fathers, where the Heliopolitan genealogy makes Geb the father of all four."}],
+  "notes": [{"about":["anubis","osiris","nephthys"],"text":"Plutarch makes Anubis the son of Nephthys by Osiris, who took her for Isis; Nephthys, the wife of Seth, exposed the child for fear of him, and Isis found him with the help of dogs. Plutarch also gives the five children of Rhea (Nut) different fathers, where the Heliopolitan genealogy makes Geb the father of all four."}],
   "sources": [
     "Plutarch, <i>Isis and Osiris</i> 12, 14, in <i>Moralia</i>, vol. 5, trans. Frank Cole Babbitt, Loeb Classical Library 306 (Cambridge, MA: Harvard University Press, 1936), 31–39, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/A.html. [Open access]",
     "W. Max Müller, <i>Egyptian Mythology</i>, in <i>The Mythology of All Races</i>, vol. 12, ed. Louis Herbert Gray (Boston: Marshall Jones, 1918), 215–16, https://archive.org/details/mythologyofallra12gray. [Open access]",

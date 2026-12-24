@@ -1682,6 +1682,9 @@
  "wh-653": {
   "Stukeley": "PRE1800: born in or before 1800"
  },
+ "wh-669": {
+  "Crosby": "ORIGINATOR: coined the term Columbian exchange (1972)"
+ },
  "wh-679": {
   "Percy": "PRE1800: born in or before 1800"
  },
@@ -2327,5 +2330,8 @@
  },
  "us-753": {
   "García": "ACTOR: Calixto García, the commander of the Cuban rebels at Santiago in 1898"
+  },
+ "wh-624": {
+  "Prato": "NOMATCH: the town near Florence, sacked in 1512"
  }
 }
