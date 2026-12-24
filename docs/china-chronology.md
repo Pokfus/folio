@@ -1032,18 +1032,18 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | the Hundred Regiments Offensive | 20 August – 5 December 1940 (Japanese record: to 3 December) | Van Slyke; Li Jun; Japanese Monograph 70 (`cnh-644`) |
 | Jin-Cha-Ji Border Region (its data section) | Fuping reached: 18 November 1937; Government: 10 January 1938; Assembly met: 1943 | the card’s sources (`cnh-645`) |
 | the Jin-Cha-Ji base begun / Fuping reached / its first government / its assembly | October 1937 / 18 November 1937 / 10 January 1938 / 1943 | Mao’s editors; 12371.cn; Opper (`cnh-645`) |
-| New Fourth Army incident (its data section) | Attacked: 6 January 1941; Army abolished: 17 January 1941; Army rebuilt: 20 January 1941 | the card’s sources (`cnh-646`) |
+| New Fourth Army incident (its data section) | Attacked: 6 January 1941; Army abolished: 17 January 1941; Army rebuilt: 20 January 1941; Forces: 9,000 Communists, 80,000 Nationalists, by the Communist account | the card’s sources (`cnh-646`) |
 | Attack | 6 January 1941 | China Daily; FRUS 1941 v5 d513 (`cnh-646`) |
 | Army abolished | 17 January 1941 | Mao, statement of 22 January (`cnh-646`) |
 | Army rebuilt | 20 January 1941 | Mao, order of 20 January (`cnh-646`) |
-| Burma Road (its data section) | Built: 1937 – 1938; Closed: July – October 1940; Cut: 1942; First convoy: 4 February 1945 | the card’s sources (`cnh-647`) |
+| Burma Road (its data section) | Built: December 1937 – 1938; Closed: 18 July – 18 October 1940; Cut: 29 April 1942; First convoy: 4 February 1945 | the card’s sources (`cnh-647`) |
 | Burma Road closed | 18 July – 18 October 1940 | Khin; Hansard 18 July 1940 (`cnh-647`) |
 | Burma Road cut | 29 April 1942 | Romanus and Sunderland 1953, 134 (`cnh-647`) |
-| Joseph Stilwell (its data section) | Birth: 19 March 1883; Commanded CBI: 1942 – 1944; Recalled: October 1944 (age 61); Death: 12 October 1946 (age 63) | the card’s sources (`cnh-648`) |
+| Joseph Stilwell (its data section) | Birth: 19 March 1883; Commanded CBI: 1942 – 1944; Recalled: 18 October 1944 (age 61); Death: 12 October 1946 (age 63) | the card’s sources (`cnh-648`) |
 | Stilwell recalled | 18 October 1944 | Romanus and Sunderland 1956, 468 (`cnh-648`) |
-| Operation Ichi-Go (its data section) | Began: 17 April 1944; Ended: 10 December 1944 | the card’s sources (`cnh-649`) |
+| Operation Ichi-Go (its data section) | Began: 17 April 1944; Ended: 10 December 1944; Japanese force: About 510,000, by a Chinese study | the card’s sources (`cnh-649`) |
 | Operation Ichi-Go | 17 April – 10 December 1944 | JM-72, 47, 130 (`cnh-649`) |
-| Unit 731 (its data section) | Experiments: 1933 – 1945; Established: 1936 | the card’s sources (`cnh-650`) |
+| Unit 731 (its data section) | Experiments: 1933 – 1945; Established: 1936; Killed: At least 3,000, by a defendant’s testimony | the card’s sources (`cnh-650`) |
 | Unit 731 established | 1936; experiments from 1933; Pingfang from 1939 | Tsuneishi 2005 (`cnh-650`) |
 | the Henan famine / the press report / relief by rail | autumn 1942 – spring 1943 / 1 February 1943 / April 1943 | Baker; FRUS (`cnh-651`) |
 | the refugee flight began / the relief body / the postwar count | 13 August 1937 / 27 April 1938 / end of 1946 | Polit; the *China Handbook*; Fu (`cnh-652`) |
