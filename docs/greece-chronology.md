@@ -268,7 +268,7 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 |---|---|---|
 | Dreros | temple of Apollo early 8th century BCE; its hammered bronzes c. 700 BCE; the law on the kosmos c. 650 – 600 BCE; destroyed by Lyttos c. 200 BCE; its agora is Hellenistic | Youni; Diener 2016; Kotsonas 2022; Morgan 2024 (`gr-171`) |
 | Chora, land divided by plan | Metapontum c. 450 BCE; Chersonesos c. 350 – 300 BCE | Attema 2025; Stolba and Andresen 2015 (`gr-172`) |
-| Agoras | Megara Hyblaia, public ground from the 8th century BCE; the famous square at Athens c. 600 – 500 BCE, by some after 500 (disputed) | Papadopoulos 1996; the sources of `gr-174` |
+| Agoras | Megara Hyblaea, public ground from the 8th century BCE; the famous square at Athens c. 600 – 500 BCE, by some after 500 (disputed) | Papadopoulos 1996; the sources of `gr-174` |
 | Citizen numbers | Athens c. 60,000 in 431 BCE and c. 30,000 in the later 4th century BCE, both estimates; Spartan homoioi about 8,000 in 480 BCE | van Wees 2018 and Lape 2000, for Hansen; Doran 2011 (`gr-175`) |
 | Hoplite panoply | bell cuirass from c. 725 BCE (Argos); the kit widespread by c. 650 BCE; the load perhaps 18 – 22 kg, not 32 kg or more; Lechaeum 390 BCE | Howe's review of Snodgrass; Krentz through Webb 2018; Sears 2010 (`gr-180`) |
 | Phylai, phratries and gene at Athens | ten tribes from 508/507 BCE, 12 from 307/306, 13 from c. 224 BCE; Draco's law 621/620 BCE; the Dekeleia decrees 396/395 BCE; the Salaminioi 363/362 BCE | Lambert; Attic Inscriptions Online, RO 5 and RO 37 (`gr-176` – `gr-178`) |

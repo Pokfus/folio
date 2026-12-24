@@ -168,14 +168,14 @@
         Pisa is not the Tuscan city; Olympia with Elis and Pisa on the map; the 960px picture.
      gr-164 (Delphi): the sanctuary monument by monument as a table; the hymn is the Homeric Hymn and the Tholos no tomb;
         Delphi with Knossos, Sicyon, Athens and Siphnos on the map; the 960px picture.
-     gr-174 (agora): the agora from Homer to Rome as a table; Megara Hyblaia is not Megara and Homer's elders neither monks nor
-        the gerousia; a first map, plain red dots at Athens, Megara Hyblaia, Sparta, Gortyn and Thasos; the 960px picture.
+     gr-174 (agora): the agora from Homer to Rome as a table; Megara Hyblaea is not Megara and Homer's elders neither monks nor
+        the gerousia; a first map, plain red dots at Athens, Megara Hyblaea, Sparta, Gortyn and Thasos; the 960px picture.
      gr-181 (phalanx): the formation from its rise to Raphia as a table; Mantinea in 418 BCE is the battle; a first map, plain
         red dots at Mantinea, Leuctra, Sparta and Thebes; the 960px picture.
      gr-189 (Corinth): the city from its harbours to Rome as a table; a data section of dates in the background instead of
         a peak and a population; the Greeks are not today's Greece; Corinth with its harbours, Isthmia and Cape Maleae; the 960px picture.
      gr-208 (Syracuse): the city from Archias to Rome as a table; its Naxos is the Sicilian colony; Syracuse with Megara
-        Hyblaia, Leontini and Catana on the map; the 960px picture.
+        Hyblaea, Leontini and Catana on the map; the 960px picture.
      gr-219 (Byzantium): the city from Megara to Constantine as a table; a data section of the revolt, the Rhodian war and
         Constantine's bounds instead of a traditional date the background never gave; Chalcedon, Chrysopolis and Hieron on the map; the 960px coin.
      gr-224 (coinage): coinage from electrum to the owl as a table; a plain map, Sardis with Ephesus, Gordion, Clazomenae,
@@ -950,7 +950,7 @@ const srv = http.createServer((rq, rs) => {
   for (const w of LAST) {
     await open(w.id);
     const f = await facts();
-    check(w.id + " has its table, " + w.label, f.label === w.label && f.rows.length === w.n && f.rows[0][0] === w.first && f.rows[w.n - 1][0] === w.last && f.cellFn >= w.n, JSON.stringify([f.label, f.rows.map((r) => r[0]), f.cellFn]));
+    check(w.id + " has its table, " + w.label, f.label.replace(/<[^>]+>/g, "") === w.label && f.rows.length === w.n && f.rows[0][0] === w.first && f.rows[w.n - 1][0] === w.last && f.cellFn >= w.n, JSON.stringify([f.label, f.rows.map((r) => r[0]), f.cellFn]));
     check(w.id + "'s data section is " + w.dt.split("|").join(", "), await page.evaluate((dt) => [...document.querySelectorAll("#cpgBack .dt .dt-k")].map((e) => e.textContent.trim()).filter(Boolean).join("|") === dt, w.dt));
     if (w.links) check(w.id + "'s hand-made links open their terms", w.links.every((k) => f.links.includes(k)), JSON.stringify(f.links));
     if (w.never) check(w.id + " never links " + w.never.join(", "), !f.links.concat(f.cellLinks).some((x) => w.never.includes(x.split("=").pop())), JSON.stringify(f.links.concat(f.cellLinks)));
@@ -1072,13 +1072,13 @@ const srv = http.createServer((rq, rs) => {
   await open("gr-174");
   const agra = await facts();
   check("gr-174 has the agora from Homer to Rome, Homer's gathering first and Roman Athens last", agra.label === "The agora, from Homer to Rome" && agra.rows.length === 9 && agra.rows[0][0] === "Homer’s gathering" && agra.rows[8][0] === "Roman Athens" && agra.cellFn >= 9 && !agra.rows.some((r) => r.some((x) => x.includes("<span"))), JSON.stringify(agra.rows.map((r) => r[0])));
-  check("…with the Phaeacians, Megara Hyblaia, the Kerameikos, Cyrus, Gortyn and Thasos linked in its cells", ["Phaeacians", "Megara_Hyblaea", "Kerameikos", "Cyrus_the_Great", "Gortyn", "Thasos"].every((k) => agra.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(agra.cellLinks));
-  check("gr-174's Megara Hyblaia is not Megara, its elders are not monks or the Spartan gerousia, and Greece is not today's", agra.links.includes("Megara Hyblaia=Megara_Hyblaea") && !agra.links.concat(agra.cellLinks).some((x) => /=(Megara|Starets|Gerousia|Greece|Council)$/.test(x)), JSON.stringify(agra.links));
+  check("…with the Phaeacians, Megara Hyblaea, the Kerameikos, Cyrus, Gortyn and Thasos linked in its cells", ["Phaeacians", "Megara_Hyblaea", "Kerameikos", "Cyrus_the_Great", "Gortyn", "Thasos"].every((k) => agra.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(agra.cellLinks));
+  check("gr-174's Megara Hyblaea is not Megara, its elders are not monks or the Spartan gerousia, and Greece is not today's", agra.links.includes("Megara Hyblaea=Megara_Hyblaea") && !agra.links.concat(agra.cellLinks).some((x) => /=(Megara|Starets|Gerousia|Greece|Council)$/.test(x)), JSON.stringify(agra.links));
   check("gr-174's picture is the 960px thumbnail of the agora of Thasos", /upload\.wikimedia\.org\/.*\/960px-Thasos%2C_S%C3%BCdostseite_der_Agora_3\.jpg/.test(agra.img), agra.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
   const agraMap = await page.evaluate(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap ? m._folioMap.boxes().names.map((x) => x.text) : []; });
-  check("gr-174's first map names Athens, Megara Hyblaia, Sparta, Gortyn and Thasos", ["Athens", "Megara Hyblaia", "Sparta", "Gortyn", "Thasos"].every((x) => agraMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(agraMap));
+  check("gr-174's first map names Athens, Megara Hyblaea, Sparta, Gortyn and Thasos", ["Athens", "Megara Hyblaea", "Sparta", "Gortyn", "Thasos"].every((x) => agraMap.some((y) => y.toLowerCase() === x.toLowerCase())), JSON.stringify(agraMap));
   const agraLoc = await page.evaluate(() => { const c = window.CARD_DATA.find((x) => x.id === "gr-174"); return c && c.locator; });
   check("…all plain red dots: an institution has no subject in gold", agraLoc && agraLoc.plain === true && agraLoc.also.every((a) => !a.role), JSON.stringify(agraLoc));
   await open("gr-181");
