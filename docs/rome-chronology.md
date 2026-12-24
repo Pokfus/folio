@@ -991,7 +991,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Carthage taken by the Vandals | 439 CE | `rm-763` |
 | Leptis Magna taken by the Vandals | 455 CE | `rm-764` |
 | Roman Egypt and Alexandria: the end of Roman rule | treaty of 8 November 641 CE; Alexandria evacuated September 642 CE | `rm-765`, `rm-766` |
-| Calleva abandoned | c. 550 – 650 CE | `rm-781` |
+| Calleva abandoned | between the 5th and 7th centuries CE; disputed (excavators: c. 550 – 650 CE) | `rm-781` |
+| silkworm eggs brought to Justinian | c. 550 CE (Procopius gives no year) | `rm-785` |
 | tutela mulierum: still in force / likely abolished (one argument) | c. 318 CE / c. 320 – 325 CE | `rm-795` |
 | the grammaticus: the salary law (CTh 13.3.11) | 376 CE | `rm-800` |
 | the Regionary Catalogues compiled / one study's bracket | c. 300 – 400 CE / 334 – 357 CE | `rm-827` |
@@ -1759,8 +1760,8 @@ rm-775: 27; 15; 44
 rm-776: 12; 9; 6
 rm-777: 106; 271; 275
 rm-778: 240; 210
-rm-781: 20; 10; 70; 80; 270; 550; 650
-rm-782: 1885; 1905
+rm-781: 20; 10; 70; 80; 270
+rm-782: 1885
 rm-783: 17; 24
 rm-793: 235; 231
 rm-795: 451; 450; 318; 320; 325
