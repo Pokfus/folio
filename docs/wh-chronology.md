@@ -640,13 +640,15 @@ Filled batch by batch, from the source each row names.
 | Kepler: lived / imperial mathematician / *Astronomia nova* / *Harmonice mundi* / Rudolphine Tables | 27 December 1571 – 15 November 1630 / October 1601 / 1609 / 1619 / 1627 CE | Stanford Encyclopedia; Kepler Commission (`wh-652`) |
 | Newton: born / Lucasian chair / *Principia* / president of the Royal Society / died (Old Style / New Style) | 25 December 1642 / 4 January 1643; October 1669 – 1701; July 1687; 1703 – 1727; 20 March / 31 March 1727 CE | Smith (Stanford Encyclopedia); the Newton Project; Westminster Abbey (`wh-653`; `wh-654`, `wh-656`, `wh-658` are `undatable`) |
 | Royal Society: first meeting / first charter / second charter / *Philosophical Transactions* | 28 November 1660 / 15 July 1662 / 23 April 1663 / March 1665 CE | Royal Society; MacTutor; Dixon and Eaton (`wh-655`) |
-| Henry the Navigator: lived / Ceuta / Bojador passed / Lagos captives | 1394 – 1460 / 1415 / 1434 / 1444 CE | Zurara; Polónia; Donovan (`wh-657`) |
-| Cape Route: Dias at Mossel Bay / Gama at the Cape / off Calicut | 3 February 1488 / 22 November 1497 (Castanheda and Barros: the 20th) / 20 May 1498 CE | Journal of the first voyage; Arbel (`wh-659`) |
-| Vasco da Gama: born / sailed / off Calicut / died | c. 1460 or c. 1469 / 8 July 1497 / 20 May 1498 / 24 December 1524 CE | Ravenstein (`wh-660`) |
-| Columbus: born / contract / first landfall / died | 1451 / 17 April 1492 / 12 October 1492 / May 1506 CE | Dizionario biografico degli Italiani; Young (`wh-661`) |
-| Treaty of Tordesillas: signed / ratified by Castile / ratified by Portugal | 7 June 1494 / 2 July 1494 / 5 September 1494 CE | the treaty text; Payne (`wh-662`) |
-| Magellan expedition: left Seville / left Sanlúcar / Magellan killed / back at Sanlúcar | 10 August 1519 / 20 September 1519 / 27 April 1521 / 6 September 1522 CE | Pigafetta; Carballo (`wh-663`; `wh-664` is `undatable`) |
-| Cortés: born / city taken / died | c. 1485 / 13 August 1521 / 2 December 1547 CE | MacNutt (`wh-665`) |
+| Age of Discovery: conventional span / Ceuta taken / Goa / Malacca | c. 1415 – 1600 / 21 August 1415 / 1510 / 1511 CE | Parker; Bethencourt and Curto; Ferreira (`wh-656`) |
+| Henry the Navigator: lived / Ceuta / Bojador passed / Tangier / Lagos captives | 4 March 1394 – 13 November 1460 / 21 August 1415 / 1434 / 1437 / 8 August 1444 CE | Zurara; Costa; Polónia (`wh-657`) |
+| Caravel: word first recorded / on the African voyages / larger ships advised for India | 1255 / by the late 1430s / after December 1488 CE | Domingues; Castro; Axelson (`wh-658`) |
+| Cape Route: Dias at Mossel Bay / Gama sails / at the Cape / off Calicut / Dutch station | 3 February 1488 / 8 July 1497 / 22 November 1497 (Castanheda and Barros: the 20th) / 20 May 1498 / 1652 CE | Journal; Axelson; Ames (`wh-659`) |
+| Vasco da Gama: born / sailed / off Calicut / second voyage / died | c. 1460 or c. 1469 / 8 July 1497 / 20 May 1498 / 1502 – 1503 / 24 December 1524 CE | Journal; Ames; Direção Cultural da Marinha (`wh-660`) |
+| Columbus: born / contract / sailed / first landfall / arrested / died | 1451 / 17 April 1492 / 3 August 1492 / 12 October 1492 / 1500 / 19 May (Mahn-Lot) or 20 May (Keegan) 1506 CE | Mahn-Lot (Dizionario biografico degli Italiani); Keegan; Szászdi (`wh-661`) |
+| Treaty of Tordesillas: signed / ratified by Castile (Arévalo) / ratified by Portugal (Setúbal) / confirmed by Julius II / Zaragoza | 7 June 1494 / 2 July 1494 / 5 September 1494 / 24 January 1506 / 22 April 1529 CE | Davenport (treaty texts); Spate; Princeton University Library (`wh-662`) |
+| Magellan expedition: left Seville / left Sanlúcar / entered the Pacific / Magellan killed / back at Sanlúcar | 10 August 1519 / 20 September 1519 / 28 November 1520 / 27 April 1521 / 6 September 1522 CE | Pigafetta; Fundación Elkano; Spate (`wh-663`; `wh-664` is `undatable`) |
+| Cortés: born / to the Indies / city taken (Julian) / marquis / died | c. 1485 / 1504 / 13 August 1521 / 6 July 1529 / 2 December 1547 CE | MacNutt; Cortés’s third letter; Riley (`wh-665`) |
 | Fall of Tenochtitlan: siege began (Cortés's count) / city taken | 30 May / 13 August 1521 CE | Cortés's third letter; Sahagún (`wh-666`) |
 | Pizarro: capitulation / Atahualpa seized (Spaniards entered on the 15th) / killed (Atahualpa's execution: 26 July 1533 Kolata, 29 August Prescott) | 26 July 1529 / 16 November 1532 / 26 June 1541 CE | Xerez; Prescott; Kolata (`wh-667`) |
 | Spanish conquest of the Inca Empire: convention / Manco's rising / Pizarro killed / Vilcabamba fell | 1532 – 1572 / 1536 / 26 June 1541 / June 1572 CE | Bauer et al.; Kolata (`wh-668`) |
@@ -1567,14 +1569,14 @@ wh-653: 1643; 1642; 1669; 1701; 1687; 1703; 1727
 wh-654: 1620; 1637; 1910
 wh-655: 1660; 1662; 1663; 1665
 wh-656: 1415; 1492; 1497; 1499; 1519; 1522
-wh-657: 1394; 1415; 1434; 1460
-wh-658: 1500
-wh-659: 1497; 1498
-wh-660: 1460; 1497; 1498; 1502; 1524
+wh-657: 1394; 1415; 1434; 1444; 1460
+wh-658: 1255; 1500
+wh-659: 1488; 1497; 1498; 1652
+wh-660: 1460; 1469; 1497; 1498; 1502; 1503; 1524
 wh-661: 1451; 1492; 1506
 wh-662: 1494; 1506; 370
 wh-663: 1519; 1521; 1522
-wh-664: 1500; 1513; 1570
+wh-664: 1500; 1513; 1542; 1570
 wh-665: 1485; 1504; 1521; 1529; 1547
 wh-666: 1521; 50,000
 wh-667: 1475; 1532; 1533; 1541
