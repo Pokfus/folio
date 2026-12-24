@@ -17762,7 +17762,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "1930_German_federal_election": "14 September 1930",
 "Enabling_Act_of_1933": "23 March 1933",
 "German_Labour_Front": "1933–1945",
-"Machtergreifung": "30 January 1933",
+"Machtergreifung": "1933–1934",
 "Night_of_the_Long_Knives": "30 June – 2 July 1934",
 "Preußenschlag": "20 July 1932",
 "Reichstag_fire": "27 February 1933",
