@@ -24885,7 +24885,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Environmental_movement_in_the_United_States": "1960s–present",
 "Silent_Spring": "1962",
 "Earth_Day": "22 April 1970",
-"Stagflation": "1965"
+"Stagflation": "1965",
+"New_Right": "1970s–1980s",
+"Christian_right": "1970s–present",
+"Culture_war": "1991–present",
+"Incorporation_of_the_Bill_of_Rights": "1897–present"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47996,10 +48000,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Silent_Spring": ["text","history","environment","science","literature"],
 "Earth_Day": ["event","history","environment","politics"],
 "Ralph_Nader": ["person","history","law","politics","united states"],
-"New_Right": ["concept","history","politics","conservatism","united states"],
-"Christian_right": ["concept","history","religion","politics","conservatism"],
-"Culture_war": ["concept","history","politics","religion","culture"],
-"Incorporation_of_the_Bill_of_Rights": ["concept","history","law","supreme court","united states"],
+"New_Right": ["politics","history","conservatism","concept","united states"],
+"Christian_right": ["politics","history","religion","conservatism","concept"],
+"Culture_war": ["politics","history","religion","culture","concept"],
+"Incorporation_of_the_Bill_of_Rights": ["law","history","supreme court","concept","united states"],
 "Watergate_scandal": ["event","politics","history","united states","law"],
 "Richard_Nixon's_resignation_speech": ["text","politics","history","united states","presidency"],
 "Presidency_of_Gerald_Ford": ["era","politics","history","united states","presidency"],
