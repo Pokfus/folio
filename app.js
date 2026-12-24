@@ -1046,6 +1046,7 @@
     "us-656": ["Horse"], "us-657": ["Arthur_Evans", "Lyon", "Antelope", "John_Smith_(explorer)"], "us-658": ["Horse"],
     "us-659": ["Treaty_of_Fort_Laramie_(1851)"], "us-660": ["Bird", "Wolf"], "us-663": ["Shawnee", "Isaac_Newton"],
     "us-664": ["Chōnin"],
+    "us-666": ["Pathogen"], "us-669": ["Soknopaiou_Nesos"], "us-670": ["Santa_Fe"], "us-673": ["Henry_Adams", "Council"], "us-674": ["Chōnin"], "us-675": ["Mongolia"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
