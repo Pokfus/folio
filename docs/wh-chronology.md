@@ -767,11 +767,11 @@ Filled batch by batch, from the source each row names.
 | Enclosure (England and Wales): first recorded / main wave by act / General Act | late 12th century / 1750 – 1830 / 1801 CE | Reed; Heldring, Robinson and Vollmer; Slater (`wh-778`) |
 | Steam engine: Hero’s device / Savery’s patent / Newcomen’s engine / Watt’s patent | 1st century / 25 July 1698 / 1712 / 5 January 1769 CE | British Library; Smiles; Ashworth; Russell (`wh-779`) |
 | James Watt: born / condenser patent / partnership with Boulton / died | 19 January 1736 (Old Style) / 5 January 1769 / 1 June 1775 / 25 August 1819 CE | Tann; Russell; Smiles (`wh-780`) |
-| Spinning jenny: invented (Baines) / (Arkwright) / patented | c. 1764 / 1767 / July 1770 CE | Baines; Allen; Monaghan (`wh-781`) |
+| Spinning jenny: invented (Baines) / (Styles) / (Arkwright) / patented | c. 1764 / c. 1766 / 1767 / July 1770 CE | Baines; Allen; Styles; Monaghan (`wh-781`) |
 | Factory system: Derby silk mill built / Cromford mill begun / Factory Act with inspectors | c. 1717 – 1721 / August 1771 / 1833 CE | Derbyshire HER; Derwent Valley Mills; Burns (`wh-782`, `undatable`) |
 | Coal mining: regular fuel in Xinjiang / Mines Act / British peak / world output over 9 billion tonnes | about 3,600 years ago / 1842 / 1913 / 2024 CE | Qiu et al.; National Coal Mining Museum; Ritchie; Dawn (`wh-783`, `undatable`) |
-| Bessemer process: patented / announced (13 August in Bishop, 11 August in Holappa) / first steady success in Sweden / basic lining (ready for industry 1879) | 17 October 1855 / 11 or 13 August 1856 / summer 1858 / 1878 CE | Bishop; Holappa; Torén et al. (`wh-784`) |
-| Railway: guided mine trucks described / Trevithick’s trial at Penydarren / Stockton and Darlington opened / Liverpool and Manchester opened | 1556 / 1804 / 27 September 1825 / 15 September 1830 CE | Agricola; Lewis; Stockton Heritage; Science and Industry Museum (`wh-785`, `undatable`) |
+| Bessemer process: patented / announced (13 August in Bishop, 11 August in Holappa and Carlberg) / steady success in Sweden / basic lining (ready for industry 1879) | 17 October 1855 / 11 or 13 August 1856 / July 1858 / 1878 CE | Bishop; Holappa; Carlberg; Torén et al. (`wh-784`) |
+| Railway: guided mine trucks described / Trevithick’s run at Penydarren / Middleton / Stockton and Darlington opened / Liverpool and Manchester opened | 1556 / 21 February 1804 / 1812 / 27 September 1825 / 15 September 1830 CE | Agricola; Lewis; Grace’s Guide; Stockton Heritage; Science and Industry Museum (`wh-785`, `undatable`) |
 | Stephenson's Rocket: built / trials / Huskisson killed / to museum | 1829 / 6 – 14 October 1829 / 15 September 1830 / 1862 CE | NRM; Lee; Fyfe; Hopkins (`wh-786`) |
 | Bridgewater Canal: first Act / first coal boat / reached Runcorn | 23 March 1759 / 17 July 1761 / spring 1776 CE | the Company; Smiles (`wh-787`) |
 | Urbanisation: Britain mostly urban / world city share | by 1851 / 20% in 1950, 45% in 2025 | Davenport; UN 2025 (`wh-788`) |
@@ -1732,7 +1732,7 @@ wh-781: 1764; 1770; 8; 120
 wh-782: 1717; 1721; 1771; 1833
 wh-783: 1842; 292; 1913; 2024
 wh-784: 17; 1855; 11; 13; 1856; 1858; 1878
-wh-785: 1556; 1804; 27; 1825; 15; 1830
+wh-785: 1556; 21; 1804; 27; 1825; 15; 1830
 wh-786: 1829; 14; 1862
 wh-787: 23; 1759; 17; 1761; 1776
 wh-788: 1851; 1950; 45; 2025; 5,000
