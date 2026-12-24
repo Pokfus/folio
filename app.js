@@ -830,6 +830,44 @@
     "gr-589": ["Cleisthenes_of_Athens"],
     "gr-592": ["Libation"],
     "gr-600": ["Archelaus_(general)"],
+    "gr-604": ["Amazon_River", "Truth"],
+    "gr-619": ["Cyrus_the_Great"],
+    "gr-611": ["Bird"],
+    "gr-606": ["Acharnae"],
+    "gr-607": ["Acharnae"],
+    "gr-608": ["Pheidippides"],
+    "gr-610": ["Frog", "Phrynichus_(tragic_poet)", "Plato"],
+    "gr-621": ["Cyrus_the_Great"],
+    "gr-637": ["Compass"],
+    "gr-638": ["Thucydides", "Battle_of_Aegospotami"],
+    "gr-622": ["Hippias_(tyrant)"],
+    "gr-628": ["Somatosensory_system", "Truth"],
+    "gr-633": ["Epidemic", "Water"],
+    "gr-634": ["Epidemic"],
+    "gr-635": ["Timaeus_(historian)"],
+    "gr-641": ["Dalton_(unit)"],
+    "gr-646": ["Pythagoras"],
+    "gr-649": ["Amazon_River"],
+    "gr-658": ["Wheel"],
+    "gr-652": ["Somatosensory_system"],
+    "gr-653": ["Water"],
+    "gr-666": ["Melon", "Council"],
+    "gr-667": ["Council"],
+    "gr-680": ["Symposium", "Republic", "Parmenides", "Metaphysics", "Water", "Somatosensory_system"],
+    "gr-676": ["Water"],
+    "gr-678": ["Water", "Marius_and_Sulla"],
+    "gr-683": ["Wolf", "Marius_and_Sulla"],
+    "gr-686": ["Frog"],
+    "gr-687": ["Bird"],
+    "gr-688": ["Heraclius"],
+    "gr-689": ["Salamis"],
+    "gr-690": ["Truth"],
+    "gr-691": ["Eratosthenes"],
+    "gr-694": ["Embassy", "Council"],
+    "gr-696": ["Historiē"],
+    "gr-697": ["Metacom"],
+    "gr-698": ["Council"],
+    "gr-700": ["Hegemon_system", "Council"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
@@ -1037,6 +1075,21 @@
     "us-590": ["Savanna"], "us-592": ["Hartford", "Metacom", "Tecumseh", "USS_Monitor"], "us-593": ["Croatan"],
     "us-594": ["Minnesota", "Newport,_Rhode_Island"], "us-595": ["Croatan"],
     "us-597": ["United_States_House_of_Representatives"],
+    "us-601": ["Somatosensory_system"], "us-604": ["Somatosensory_system"], "us-605": ["Emery"],
+    "us-610": ["William_Bradford_(governor)", "Achilles", "White_movement"], "us-613": ["Minerva", "Savanna"], "us-617": ["Abraham", "York"],
+    "us-618": ["Wheel"], "us-622": ["White_movement"], "us-626": ["Savanna", "Houston"],
+    "us-627": ["Savanna", "Second_Department_of_Polish_General_Staff"], "us-631": ["Myth"], "us-632": ["Lydia"],
+    "us-634": ["Salmon"], "us-638": ["Alexandria", "Saint_Helena"], "us-639": ["Bernard_Montgomery"],
+    "us-640": ["Abraham", "James_Oglethorpe"], "us-650": ["Saint_Helena", "Warren_Hastings"], "us-654": ["Santa_Fe"], "us-655": ["Overseer"],
+    "us-656": ["Horse"], "us-657": ["Arthur_Evans", "Lyon", "Antelope", "John_Smith_(explorer)"], "us-658": ["Horse"],
+    "us-659": ["Treaty_of_Fort_Laramie_(1851)"], "us-660": ["Bird", "Wolf"], "us-663": ["Shawnee", "Isaac_Newton"],
+    "us-664": ["Chōnin"],
+    "us-666": ["Pathogen"], "us-669": ["Soknopaiou_Nesos"], "us-670": ["Santa_Fe"], "us-673": ["Henry_Adams", "Council"], "us-674": ["Chōnin"], "us-675": ["Mongolia"],
+    "us-677": ["Boston"], "us-679": ["Horse"], "us-680": ["Athens", "Chōnin"],
+    "us-682": ["Pacific_Ocean"], "us-683": ["Henry_Clay"], "us-684": ["Henry_Clay"], "us-685": ["Mount_Ida"], "us-686": ["New_York_City"], "us-690": ["Milan"],
+    "us-691": ["Crop"],
+    "us-695": ["Bernard_Montgomery"],
+    "us-696": ["Helen_of_Troy"], "us-697": ["Federation"], "us-698": ["Florence"], "us-699": ["Malta"], "us-700": ["Terence"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
@@ -1080,6 +1133,17 @@
     "cnh-573": ["New_Policies_(Song_dynasty)"], "cnh-574": ["Yuan_dynasty"], "cnh-579": ["Yuan_dynasty"], "cnh-580": ["Republic"],
     "cnh-581": ["Yuan_dynasty"], "cnh-583": ["Yuan_dynasty"], "cnh-584": ["Wellington"], "cnh-595": ["Council"],
     "cnh-597": ["Yuan_dynasty"], "cnh-598": ["Yuan_dynasty"], "cnh-599": ["Council"], "cnh-600": ["Council"],
+    "cnh-601": ["Overseer"], "cnh-602": ["Tao"], "cnh-605": ["Academy"], "cnh-606": ["Red_Army", "Republic"], "cnh-608": ["Republic"],
+    "cnh-609": ["Red_Army"], "cnh-611": ["Red_Army"], "cnh-612": ["Red_Army"], "cnh-616": ["Red_Army", "Academy"], "cnh-618": ["Red_Army"],
+    "cnh-622": ["Yuan_dynasty"], "cnh-626": ["Hukou"], "cnh-631": ["Marco_Polo"], "cnh-632": ["Kanji"], "cnh-635": ["Marco_Polo"],
+    "cnh-638": ["Council"], "cnh-642": ["Yuan_dynasty"], "cnh-643": ["Council"], "cnh-646": ["Council"], "cnh-652": ["Enclave", "Colony"],
+    "cnh-653": ["Academy"], "cnh-654": ["Council"], "cnh-656": ["State_Council_of_Joseon", "Republic"], "cnh-657": ["Chōnin", "Cambridge"],
+    "cnh-660": ["Yuan_dynasty", "Water", "Five-year_plans_of_the_Soviet_Union"], "cnh-663": ["Zhongshu_Sheng"],
+    "cnh-670": ["Chōnin", "Republic"], "cnh-671": ["Yuan_dynasty", "Red_Guards_(Russia)"], "cnh-675": ["Yao"],
+    "cnh-678": ["Zhongshu_Sheng"], "cnh-682": ["Sekisho"], "cnh-684": ["Roman_censor"], "cnh-685": ["Colony", "Bird", "Telephone"],
+    "cnh-688": ["State_Council_of_Joseon", "Republic"], "cnh-692": ["Council", "Republic"], "cnh-693": ["Tao"],
+    "cnh-694": ["Yuan_dynasty", "White_Terror_(Russia)"], "cnh-695": ["National_Security_Act_(South_Korea)", "The_Emergency_(India)"],
+    "cnh-697": ["Memorial_(society)"], "cnh-698": ["Common_sunflower"], "cnh-700": ["Republic"],
     "cnh-484": ["Impressment"], "cnh-486": ["Impressment"], "cnh-490": ["Sangmin", "Tao"],
     "cnh-427": ["Academy"], "cnh-459": ["Academy"], "cnh-483": ["Overseer"], "cnh-429": ["Kunlun"], "cnh-495": ["Prologue"],
     "cnh-474": ["Water"],
@@ -34206,13 +34270,25 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "geo-asia", "geo-africa", "geo-north-america", "geo-south-america", "geo-oceania", "geo-states",
     "psych", "bio", "paleo", "astro", "econ",
   ]);
-  const sparkStudyPath = (id) => "spark/study/" + (SPARK_STUDY_ART.has(id) ? id : "book") + ".webp";
+  function sparkStudyPaths(id) {
+    const file = (SPARK_STUDY_ART.has(id) ? id : "book") + ".webp";
+    const path = (layer) => "spark/study/" + layer + "/" + file;
+    return { phone: path("phone"), tablet: path("tablet"), desktop: path("desktop"), subject: path("subject") };
+  }
   function sparkStudyArt(pile) {
     // A subdeck belongs to its collection. A folded personal group can contain several.
     const collection = isGroupId(pile.firstEntry)
       ? cardCollectionRoot(pile.ids[0])
       : rootCollectionOf(NODE_BY_ID[pile.firstEntry]);
-    return "url(" + sparkStudyPath(collection && collection.id) + ")";
+    // Let the browser switch scenery on rotation. The subject fits independently
+    // so the title or the extra lines on an empty day can never crop it.
+    const art = sparkStudyPaths(collection && collection.id);
+    return `<picture class="study-scene" aria-hidden="true">
+        <source media="(max-width:640px)" srcset="${art.phone}">
+        <source media="(max-width:980px)" srcset="${art.tablet}">
+        <img src="${art.desktop}" alt="">
+      </picture>
+      <img class="study-subject" src="${art.subject}" alt="">`;
   }
   // Spark's first visit offers the same no-progress samples as Try ten in Collections.
   // Read names and sizes from the live tree, including any edits made on this device.
@@ -35250,7 +35326,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          limits, Skip today, colour), but the banner starts no session since the Start button went and no
          other control reaches the pooled review, so the sheet set options nothing could use. With nothing
          to open, the tab stop went too; the role and label stay so the group still names itself. */
-      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())}${spark ? ";--illustration:" + sparkStudyArt(pile) : ""}">${rvBannerInner(pile)}</div>`;
+      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())}">${rvBannerInner(pile)}</div>`;
     /* THE BANNER REDRAWS WHEN A ROW IS FOLDED (Oct 2026, on request): its figures are the figures on screen
        (listPiles), and a fold changes which those are without rebuilding the page. The element itself is
        kept — the tour points at it — and only what is inside is replaced.
@@ -35260,7 +35336,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const rb = root.querySelector("#b-review"), rg = root.querySelector(".review-group");
       if (!rb || rb.classList.contains("hero")) return;
       const p = listPiles(), st = rvState(p);
-      if (spark) rb.style.setProperty("--illustration", sparkStudyArt(p));
       rb.innerHTML = rvBannerInner(p);
       rb.querySelectorAll(".xp[data-pct]").forEach((x) => { const f = x.querySelector(".xp-fill"); if (f) f.style.width = x.dataset.pct + "%"; });
       rb.classList.toggle("done", st.done); rb.classList.toggle("won", st.won);
@@ -35268,7 +35343,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     function rvBannerInner(pile) {
       const pileN = pile.nw + pile.lr + pile.rv, st = rvState(pile);
-      return `${doneMarkHTML(st.done, st.won)}
+      return `${spark ? sparkStudyArt(pile) : ""}${doneMarkHTML(st.done, st.won)}
           ${/* The big gold numeral is GONE (Aug 2026, on request), and `pileBadgeMarkup` with it. It
                 carried the day's whole pile and nothing on the banner said so — the three counts below it
                 already break the same total into New / Learning / Review, which is the answer a reader is
@@ -38444,7 +38519,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const shell = await offlineShellFiles();
       await ensureCardExtra(ids);                    // the pictures are named in the heavy half
       const list = [...new Set([...extras, offlineUrl("glossary-extra.js"), offlineUrl("glossary-sources.js"),
-        ...shell, offlineUrl(sparkStudyPath(c.id)), ...offlineImages(ids)])];
+        ...shell, ...Object.values(sparkStudyPaths(c.id)).map(offlineUrl), ...offlineImages(ids)])];
       st.total = list.length;
       onStep();
       const cache = await caches.open(OFFLINE_CACHE);

@@ -466,17 +466,15 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the cohort in use (Polybius at Ilipa) | 206 BCE | `rm-643` |
 | the cohortal legion (a modern name): cohorts in use | 206 BCE | `rm-645` |
 | the sacramentum: the tribunes' oath before Cannae (Livy) | 216 BCE | `rm-648` |
-| the auxilia: a levy of allied troops recorded by Livy | 171 BCE | `rm-651` |
-| the ala: the grant at Asculum to the turma Salluitana | 89 BCE | `rm-652` |
-| the gladius: adopted (one modern view) / the oldest finds | c. 216 – 209 BCE / c. 175 BCE | `rm-657` |
-| the pilum: adopted (one reconstruction) / Marius's pin | c. 390 – 360 BCE / 101 BCE | `rm-658` |
-| the aquila the legions' sole standard (Pliny; the year from a modern edition) | 104 BCE | `rm-664` |
-| the marching camp: the lesson from Pyrrhus's camp (Frontinus's claim) | 275 BCE | `rm-666` |
-| circumvallation first attested (Agrigentum) | 262 BCE | `rm-671` |
-| triplex acies: Caesar's phrase | 58 BCE | `rm-673` |
+| the auxilia: a levy listed by Livy / the Batavian revolt / the Constitutio Antoniniana | 171 BCE / 69–70 CE / 212 CE | `rm-651` |
+| the ala: the grant to the turma Salluitana at Asculum | 89 BCE | `rm-652` |
+| the gladius: adopted (span of modern estimates) / the oldest finds | c. 216 – 200 BCE / c. 175 BCE | `rm-657` |
+| the pilum: adopted (one reconstruction) / the oldest finds / Marius's pin | c. 390 – 360 BCE / c. 225 – 200 BCE / 101 BCE | `rm-658` |
+| the marching camp: said by Frontinus to copy Pyrrhus’s camp | taken 275 BCE | `rm-666` |
+| circumvallation: Agrigentum / Numantia / Alesia / Jerusalem / Masada | 262 BCE / 133 BCE / 52 BCE / 70 CE / 73 or 74 CE | `rm-671` |
+| triplex acies: Caesar against the Helvetii / Pharsalus, a fourth line / Arrian’s phalanx | 58 BCE / 48 BCE / 135 CE (Parker: 136) | `rm-673` |
 | Caesar's Rhine bridges: the first / the second | 55 BCE / 53 BCE | `rm-675` |
-| decimation: Livy's first case (tradition) / Crassus revives it | 471 BCE / 72 – 71 BCE | `rm-677` |
-| ovations: Marcellus / Antony and Octavian / Octavian after Naulochus | 211 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
+| decimation: Livy's first case (tradition) / Crassus revives it / Caesar's 12 of 120 at Placentia / Antony, Octavian | 471 BCE / 72 – 71 BCE / 49 BCE / 36 BCE, 34 BCE | `rm-677` |
 | the Roman constitution (a modern name): the moment Polybius describes | 216 BCE | `rm-696` |
 | senatus consulta: the Bacchanalian decree | 7 October 186 BCE | `rm-698` |
 | the senatorial order: the ship law | 218 BCE | `rm-699` |
@@ -755,30 +753,29 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Aurelian: born / reigned / killed | c. 214 CE (or 215 CE) / 270 – 275 CE / 275 CE | `rm-563` |
 | the Aurelian Walls: begun / raised by Honorius | 271 CE / 401 – 403 CE | `rm-564` |
 | Probus: born / reigned / killed | 232 CE / 276 – 282 CE / 282 CE | `rm-565` |
-| the Altar of Victory: Augustus's statue in the Curia Julia | 29 BCE (Dio dates it by Augustus's fifth consulship) | `rm-607` |
-| the legionary: service terms fixed / rewards revised | 13 BCE / 5 CE | `rm-646` |
-| the sacramentum: the Upper German legions refuse Galba | 1 January 69 CE | `rm-648` |
-| legionary pay: the mutineers' rate | 14 CE | `rm-649` |
-| military diplomas: the Malpas diploma / the Chesters diploma / the last auxiliary diplomas | 19 January 103 CE / 145 or 146 CE / 203 CE | `rm-650` |
-| the vigiles: founded / still attested | 6 CE / 362 CE | `rm-654` |
-| the standing fleets (Starr's frame) | 31 BCE – 324 CE | `rm-655` |
-| the fleet at Misenum: founded (an assumption) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
-| the lorica segmentata: the earliest finds / the Corbridge hoard | 9 CE / c. 122 – 138 CE | `rm-660` |
+| the legionary: service fixed at 16 years / 12,000 sesterces after 20 years | 13 BCE / 5 CE (both Cassius Dio; 25 years or more in practice) | `rm-646` |
+| the sacramentum: two Upper Rhine legions (the Fourth and Twenty-second) refuse it to Galba / go over to Vitellius | 1 January / 3 January 69 CE | `rm-648` |
+| legionary pay: first paid (tradition) / the mutineers' rate / Domitian's fourth instalment / Severus's rise | 406 BCE / 14 CE / 84 CE (after the Chatti victory of 83) / 197 CE | `rm-649` |
+| military diplomas: earliest known (fleet) / the Malpas diploma / auxiliaries' children excluded / last auxiliary / last of all (praetorian) | 52 CE / 19 January 103 CE / c. 140 CE / 203 CE / 306 CE | `rm-650` |
+| the vigiles: founded / at the arrest of Sejanus / doubled | 6 CE / 31 CE / 205 CE | `rm-654` |
+| the Roman navy: first large fleet / Aegates Islands / Actium | 261 BCE / 241 BCE / 31 BCE | `rm-655` |
+| the fleet at Misenum: founded (one estimate; no firm evidence) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
+| the lorica segmentata: the oldest fittings (Dangstetten) / the oldest near-complete suit (Kalkriese) / the Corbridge hoard | c. 15 – 9 BCE / 9 CE / c. 122 – 138 CE | `rm-660` |
 | the standards returned by Parthia / the temple of Mars Ultor dedicated | 20 BCE / 2 BCE | `rm-663` |
-| the aquila: three lost with Varus / the first recovered | 9 CE / 15 CE | `rm-664` |
-| legionary fortresses: Vetera besieged / rebuilt in stone in Britain | 69 CE / 99 – 108 CE | `rm-667` |
-| Roman military engineering: Corbulo's canal | 47 CE | `rm-674` |
-| the corona civica over Augustus's door | 27 BCE | `rm-679` |
+| legionary fortresses: Vetera besieged / the ban on two legions in one camp / rebuilt in stone in Britain | 69 CE (surrendered early in 70 CE) / after the revolt of 89 CE / 99 – 108 CE | `rm-667` |
+| Roman military engineering: Corbulo’s canal / Hadrian’s Wall begun / the Carthage–Theveste road paved | 47 CE / c. 122 CE / c. 123 CE (milestones, trib. pot. VII) | `rm-674` |
+| the *corona civica*: over Augustus's door / Rufus Helvius receives it in Africa / the last known holder, C. Didius Saturninus | 27 BCE / 18 CE / c. 200 CE (Severan) | `rm-679` |
 | the ovation of Aulus Plautius | 47 CE | `rm-680` |
-| Augusta Emerita founded | 25 BCE (the year Dio tells it under) | `rm-682` |
-| canabae: Severus's towns at Apulum and Potaissa / canabenses still at Mainz | c. 197 CE / 255 CE | `rm-683` |
-| adlocutio: Caligula's coin / Galba's speech / Hadrian at Lambaesis | 37 – 38 CE / 10 January 69 CE / 128 CE | `rm-684` |
-| valetudinarium: the Vindolanda sick list / the hospital builders | c. 92 – 97 CE / 97 – 105 CE | `rm-687` |
-| horreum: South Shields rebuilt as a depot | 205 – 207 CE | `rm-688` |
-| the Vindolanda tablets: written / the birthday letter / first found | c. 85 – 130 CE / c. 97 – 105 CE / 1973 | `rm-689` |
+| Augusta Emerita: founded (accepted date; 24 or 20 BCE also proposed) / theatre opened / amphitheatre | 25 BCE / 16 or 15 BCE / 8 BCE | `rm-682` |
+| canabae: Vetera’s destroyed / Severus’s towns at Apulum and Potaissa / canabenses still at Mainz / Carnuntum’s largely deserted | 69 CE / probably 197 CE / 255 CE / c. 250 – 300 CE | `rm-683` |
+| adlocutio: Nero’s to the guard / Caligula’s coin / Galba’s speech / Hadrian at Lambaesis / Valentinian I interrupted / Leo I, the last in the old setting | 54 CE / 37 – 38 CE / 10 January 69 CE / 128 CE / 364 CE / 457 CE | `rm-684` |
+| valetudinarium: Haltern, the oldest known / the Vindolanda sick list | c. 1 – 9 CE / c. 92 – 97 CE | `rm-687` |
+| horreum: the Birdoswald granary (RIB 1909) / South Shields rebuilt as a depot | c. 205 – 208 CE / c. 205 – 207 CE | `rm-688` |
+| the Vindolanda tablets: written / the birthday letter / first found | c. 85 – 130 CE (most c. 92 – 103 CE) / c. 97 – 105 CE / March 1973 | `rm-689` |
 | the Strategemata written (a modern argument) | 84 – 96 CE | `rm-693` |
 | the Roman constitution: Augustus's claim to have handed back the state | 28 – 27 BCE | `rm-696` |
-| the Senate purged | 18 BCE | `rm-697` |
+| the Senate raised to 900 members by Caesar | 45 BCE | `rm-697` |
+| the Senate purged by Augustus: 600 members | 18 BCE | `rm-697` |
 | senatus consulta: the decree on Piso | 10 December 20 CE | `rm-698` |
 | the senatorial order reshaped | 18 BCE | `rm-699` |
 | the comitia: elections moved to the Senate | 14 CE | `rm-700` |
@@ -915,48 +912,64 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the School Edict: the law / reversed | 17 June 362 CE / 364 CE | `rm-598` |
 | Julian's Persian expedition: set out / Julian died / the peace | 5 March 363 CE / 26 June 363 CE / 363 CE | `rm-599` |
 | Valentinian I: born / proclaimed / named Valens co-ruler / died | 321 CE / 25 February 364 CE / 28 March 364 CE / 17 November 375 CE | `rm-600` |
-| the Tervingi: Constantine's treaty (one reconstruction) / peace with Valens / crossed the Danube | 332 CE / 369 CE / 376 CE | `rm-601` |
-| the Battle of Adrianople | 9 August 378 CE | `rm-602` |
-| Theodosius I: born / proclaimed / died | 347 CE (Livius; the Epitome's and Socrates's ages differ) / 19 January 379 CE (Socrates: 16 January) / 17 January 395 CE | `rm-603` |
-| the Gothic treaty (foederati, a modern category) | 382 CE | `rm-604` |
-| the Edict of Thessalonica (a modern name): dated | 27 February 380 CE | `rm-605` |
-| the "Theodosian decrees" (a modern label): CTh 16.10.10 / 16.10.11 / 16.10.12 | 24 February 391 CE / 16 June 391 CE / 8 November 392 CE | `rm-606` |
-| the Altar of Victory: removed by Gratian / Symmachus's plea / restored under Eugenius | 382 CE / 384 CE / 393 CE (one modern reckoning) | `rm-607` |
-| Ambrose: born / bishop / died | c. 340 CE / 374 CE / 4 April 397 CE | `rm-608` |
-| the Massacre of Thessalonica | 390 CE (391 CE in one review) | `rm-609` |
-| Arcadius: born / Augustus / ruled the East / died | 377 CE / January 383 CE / 395 – 408 CE / 1 May 408 CE | `rm-610` |
-| the Christianisation of the Roman Empire (a modern name): Pliny's report | c. 109 – 111 CE (Livius's dates for the governorship) | `rm-611` |
-| the metropolitan bishop: the Nicaea canons / the Antioch canons / the Chalcedon canons | 325 CE / 341 CE / 451 CE | `rm-612` |
-| the Desert Fathers (a modern label): Scetis founded, by tradition / the Lausiac History | c. 330 CE / 419 – 420 CE | `rm-613` |
-| the Vulgate (the name is later): the Gospels revised / from the Hebrew / declared authentic at Trent | c. 382 – 385 CE / c. 390 – 405 CE / 1546 | `rm-614` |
-| Augustine of Hippo: born / baptised / bishop / died | 13 November 354 CE / Easter 387 CE / c. 395 – 396 CE (395 Livius, c. 396 the Stanford Encyclopedia) / 28 August 430 CE | `rm-615` |
+| Tervingi | peace with Constantine 332; peace with Valens 369; crossed the Danube 376; treaty 382 CE | `rm-601` |
+| Battle of Adrianople | 9 August 378 CE | `rm-602` |
+| Theodosius I | born c. 347; emperor 19 January 379; Frigidus 6 September 394; died 17 January 395 CE | `rm-603` |
+| foederati | Gothic treaty 3 October 382; first in a law 406; Spain 411; Aquitaine 418 CE | `rm-604` |
+| Edict of Thessalonica | 27 February 380 CE | `rm-605` |
+| the Theodosian decrees against pagan worship | 24 February 391, 16 June 391 and 8 November 392 CE; confirmed 7 August 395 | `rm-606` |
+| Ambrose: born / bishop of Milan / baptised Augustine / died | c. 340 CE / 7 December 374 CE / Easter 387 CE / 4 April 397 CE | `rm-608` |
+| the Massacre of Thessalonica | 390 CE, probably in spring | `rm-609` |
+| Arcadius: born / Augustus / ruled the East / died | c. 377 CE / January 383 CE (16 January in Socrates, 19 January in modern chronologies) / from 17 January 395 CE / 1 May 408 CE | `rm-610` |
+| the Christianisation of the Roman Empire (a modern name): Constantine’s conversion / worship freed / Nicene law / sacrifice banned; Pliny’s report | 312 CE / 313 CE / 380 CE / 391 – 392 CE; c. 109 – 111 CE (Livius’s dates for the governorship) | `rm-611` |
+| the metropolitan bishop: the Nicaea canons / the Antioch canons / the Chalcedon canons | 325 CE / 328, 338 or 341 CE (341 is the traditional date, now doubted) / 451 CE | `rm-612` |
+| the Desert Fathers (a modern label): Anthony withdrew / died; Scetis founded, by tradition; the Lausiac History | c. 270 / c. 356 CE; c. 330 CE; 419 – 420 CE | `rm-613` |
+| the Vulgate: Gospels revised / Old Testament from the Hebrew / first printed / declared authentic at Trent | c. 382 – 385 / c. 390 – 405 / c. 1455 / 8 April 1546 CE | `rm-614` |
+| Augustine: born / baptised / bishop from / fell ill in the siege’s third month and died | 13 November 354 / Easter 387 / c. 395 – 396 / 28 August 430 CE (age 75; Possidius counts 76) | `rm-615` |
 | the City of God: begun / completed | c. 412 – 413 CE / 426 CE | `rm-616` |
-| Donatism (its opponents' name): began / the synod at Rome / Arles / the Carthage conference | c. 311 CE / 2 October 313 CE / 1 August 314 CE / June 411 CE | `rm-617` |
-| the Council of Chalcedon: met / the Ephesus synod it undid | 8 October – 1 November 451 CE / 449 CE | `rm-618` |
-| the papacy in late antiquity: the Serdica appeals canon / the rival elections of Damasus and Ursinus / the first surviving decretal (Siricius) / Gelasius's two powers | 343 CE / 366 CE / 385 CE / 494 CE | `rm-619` |
-| Leo I, bishop of Rome: consecrated / died | 29 September 440 CE / 10 November 461 CE | `rm-620` |
-| the fall of the Western Roman Empire (a modern label): the provinces lost / Rome sacked / Carthage taken / the usual end | 395 – 476 CE (one recent outline) / 410 CE / 439 CE / 476 CE (a convention) | `rm-621` |
-| Stilicho: in power / executed | 395 – 408 CE / 22 August 408 CE | `rm-622` |
-| Alaric I: led the Goths / Pollentia / besieged Rome / died | 395 – 410 CE / 402 CE / 408 – 410 CE / 410 CE | `rm-623` |
-| the Gothic sack of Rome: the Goths entered | 24 August 410 CE (one manuscript of Prosper) | `rm-624` |
-| the crossing of the Rhine / into Spain | 31 December 406 CE (405 CE argued, then conceded) / autumn 409 CE | `rm-625` |
-| the Visigothic Kingdom: settled in Aquitaine / Vouillé / the Islamic invasion | 418 CE (419 CE argued) / 507 CE / 711 CE | `rm-626` |
-| the Vandal Kingdom: the crossing / first treaty / Carthage taken / second treaty | May 429 CE / 435 CE / 19 October 439 CE / 442 CE | `rm-627` |
-| Genseric: reigned / the eastern armada burned / died | 428 – 477 CE / 468 CE / January 477 CE | `rm-628` |
-| Flavius Aetius: first consulship / patrician / third consulship / killed | 432 CE / 434 CE / 446 CE / 21 September 454 CE | `rm-629` |
-| Attila: born / joint rule / Gaul / Italy / died | by c. 400 CE (a grey beard in 449) / c. 434 – 445 CE / 451 CE / 452 CE / 453 CE | `rm-630` |
-| the Battle of the Catalaunian Plains | 451 CE (no day in any source read; the site disputed) | `rm-631` |
-| the Vandal sack of Rome | 455 CE (fourteen days, Prosper) | `rm-632` |
-| Ricimer: led the army / consul / died | 456 – 472 CE / 459 CE / 18 August 472 CE | `rm-633` |
-| Romulus Augustulus: proclaimed / deposed | 31 October 475 CE / 476 CE | `rm-634` |
-| Odoacer: king in Italy / killed | 476 – 493 CE / 15 March 493 CE | `rm-635` |
-| the Ostrogothic Kingdom: began / Theoderic died / the last king fell / the last towns taken | 493 CE / 30 August 526 CE / 552 CE / 562 CE | `rm-636` |
-| the Eastern Roman Empire (a modern name): two courts / Constantinople taken | 395 CE (330 CE in other reckonings) / 1453 | `rm-637` |
-| the Gothic War: began / Ravenna taken / Totila defeated / the settlement law | 535 CE / 540 CE / 552 CE / 554 CE | `rm-638` |
-| the annona militaris: three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
-| the limitanei: the frontier lands law (CTh 7.15.1) | 29 April 409 CE | `rm-690` |
-| the laeti: first attested / the land law / the levy law | 296 CE or 297 CE / 5 April 399 CE / 30 January 400 CE | `rm-691` |
-| the clibanarii: Nazarius's panegyric / in Constantius II's procession at Rome | 1 March 321 CE / 357 CE | `rm-692` |
+| Donatism (its opponents' name): began / condemned at Arles / lost the Carthage conference / banned (the synod at Rome, 2 October 313 CE, is in the prose) | c. 311 CE / 1 August 314 CE / June 411 CE / 30 January 412 CE | `rm-617` |
+| the Council of Chalcedon: met / bishops / Leo approves its teaching on faith / the Ephesus synod it undid | 8 October – 1 November 451 CE / 350 or 360 in one modern count, 520 or 600 in the letters / 21 March 453 CE / 449 CE | `rm-618` |
+| the papacy in late antiquity: the Serdica appeals canon (prose) / Damasus against Ursinus (prose) / the first complete decretal (Siricius) / Leo the Great / Gelasius's two powers | 343 CE / 366 CE / 385 CE / 440 – 461 CE / 494 CE | `rm-619` |
+| Leo I, bishop of Rome: born / consecrated / met Attila / died | c. 400 CE / 29 September 440 CE / 452 CE / 10 November 461 CE | `rm-620` |
+| the fall of the Western Empire: empire divided / Rome sacked / Carthage lost / usual end / Julius Nepos killed / the East fell | 395 CE / 410 CE / 439 CE / 476 CE / 480 CE / 1453 CE | `rm-621` |
+| Stilicho: in power / Gildo beaten / Pollentia / Verona / Radagaisus beaten / executed | 395 – 408 CE / 398 CE / 6 April 402 CE / 403 CE / August 406 CE (405 CE in Prosper) / 22 August 408 CE | `rm-622` |
+| Alaric I: led a Gothic army / ravaged Greece / Pollentia / Verona / besieged Rome / died | 395 – 410 CE / 395 – 397 CE / 402 CE / 403 CE / 408 – 410 CE (three sieges) / 410 CE | `rm-623` |
+| the Gothic sack of Rome: the Goths entered / left | 24 August 410 CE (one manuscript of Prosper, supported by two later lists) / the 3rd day (Orosius) or the 6th (Marcellinus) | `rm-624` |
+| the crossing of the Rhine / into Spain | 31 December 406 CE (405 CE argued by some) / autumn 409 CE | `rm-625` |
+| Visigothic Kingdom | settled in Aquitaine 418; Alaric II killed at Vouillé 507; Third Council of Toledo May 589; Muslim conquest from 711 | `rm-626` |
+| Vandal Kingdom | crossed to Africa May 429; treaty 435; Carthage 19 October 439; treaty 442; Rome sacked June 455; Gelimer surrendered March 534 | `rm-627` |
+| Genseric (Gaiseric) | king 428; crossed to Africa May 429; Carthage 19 October 439; sacked Rome June 455; beat the eastern fleet 468; died 25 January 477 | `rm-628` |
+| Flavius Aetius | brought Huns to Italy 425; beaten by Boniface 432; back in power 433, patrician 434; Catalaunian Plains 451; killed 21 September 454 | `rm-629` |
+| Attila | joint rule with Bleda c. 434; sole king c. 445; peace of Anatolius 443; Gaul 451; Italy 452; died 453; sons beaten at the Nedao 454 | `rm-630` |
+| the Battle of the Catalaunian Plains; Attila in Italy; Attila’s death | 451 CE (about 20 June by Bury’s guess, not on the card; near Troyes, exact site disputed) / 452 CE / 453 CE | `rm-631` |
+| the Vandal sack of Rome: Valentinian III murdered / Maximus killed / the sack | 16 March 455 CE / 31 May 455 CE / June 455 CE (fourteen days, Prosper; from about 2 June by Bury’s ‘three days later’) | `rm-632` |
+| Ricimer: master of soldiers / consul / Majorian killed / took Rome / died | 456 CE / 459 CE / August 461 CE (deposed 2 August, killed 7 August in the Fasti) / July 472 CE / 18 August 472 CE | `rm-633` |
+| Romulus Augustulus: proclaimed / Orestes killed / deposed; Nepos murdered | 31 October 475 CE / 28 August 476 CE / early September 476 CE (4 September in several modern accounts; one chronicle’s margin implies 31 August) / May 480 CE | `rm-634` |
+| Odoacer: made king / beaten on the Isonzo and at Verona / on the Adda / pact with Theoderic / killed | 23 August 476 CE / 28 August and late September 489 CE / 11 August 490 CE / late February 493 CE (25 – 27 February) / 15 March 493 CE | `rm-635` |
+| the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
+| the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
+| the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| the comitia: the last known law of the people, under Nerva | 96–98 CE | `rm-700` |
+| the senatorial order: separate seats at the games | 194 BCE | `rm-699` |
+| virtus: the temple vowed at Clastidium / the temple of Virtus dedicated / Augustus's golden shield | 222 BCE / 205 BCE / 27 BCE | `rm-695` |
+| land given to tribesmen for guarding the frontier (CTh 7.15.1), not a law on the limitanei | 29 April 409 CE | `rm-690` (table) |
+| the limitanei: cash prices in Palestine (CTh 7.4.30) / Justinian's order for Africa (CJ 1.27.2) | 23 March 409 CE / 13 April 534 CE | `rm-690` |
+| donative: Caesar’s triumph / the first accession gift, Claudius / Julian’s promise / Leo I’s | 46 BCE / 41 CE / 360 CE / 457 CE | `rm-685` |
+| ovations: Postumius (tradition) / Marcellus / Crassus / Caesar, without a war / Antony and Octavian / Octavian after Naulochus | 503 BCE / 211 BCE / 71 BCE / 44 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
+| *dona militaria*: described by Polybius / Marcus Caelius's monument / the system largely ends | 2nd century BCE / after 9 CE / early 3rd century CE (one thesis) | `rm-678` |
+| *disciplina militaris*: Manlius Torquatus executes his son (tradition) / Discipline becomes a divine power under Hadrian (coins late in the reign; altar at Chesters, RIB 3298) | 340 BCE / 117 – 138 CE | `rm-676` |
+| the testudo: Heracleum / Antony’s retreat / Cremona / Issus | 169 BCE / 36 BCE / 69 CE / 194 CE | `rm-672` |
+| the Bridgeness slab showing the Second Legion’s vexillum | c. 142 – 143 CE (RIB) | `rm-665` |
+| the aquila: three lost with Varus / the first recovered / the last recovered | 9 CE / 15 CE / 41 CE | `rm-664` |
+| the aquila the legions’ sole standard (Pliny gives Marius’s second consulship; the year is Smith’s and Grout’s) | 104 BCE | `rm-664` |
+| the urban cohorts: hold the Forum and Capitol / besieged on the Capitol / the 13th in Mauretania | 41 CE / 69 CE / before 85 CE | `rm-653` |
+| the dilectus: forced levy after the Varus disaster (Cassius Dio) | 9 CE | `rm-647` |
+| the scutum: adopted (one reconstruction) / the Dura-Europos shield | by c. 400 BCE / c. 256 CE | `rm-659` |
+| the legions: 28 under Augustus, 25 after the loss of three with Varus | 9 CE | `rm-641`, `rm-642` |
+| the Altar of Victory: statue set up / first removed / removed by Gratian / Symmachus’ plea | 29 BCE / 357 CE / 382 CE / 384 CE (Eugenius’ restoration, 393, is disputed) | `rm-607` |
+| the annona militaris: made regular / three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 284 – 305 CE (Diocletian) / 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
+| the laeti: first attested / the raid on Lyon / the land law / the levy law | 296 CE or 297 CE / 357 CE / 5 April 399 CE / 30 January 400 CE | `rm-691` |
+| the clibanarii: beaten near Turin / Nazarius's panegyric / at Mursa / in Constantius II's procession at Rome and at Strasbourg | 312 CE / 1 March 321 CE / 351 CE / 357 CE | `rm-692` |
 | Vegetius's Epitoma written (a modern bracket) | 383 – 450 CE | `rm-694` |
 | the formulas banned | 342 CE | `rm-724` |
 | Papinian: the notes annulled / the Law of Citations | 321 CE (possibly 324) / 426 CE | `rm-728` |
@@ -1599,66 +1612,89 @@ rm-603: 347; 379; 395
 rm-604: 382
 rm-605: 380
 rm-606: 391; 392
-rm-607: 29; 382; 384; 393
+rm-607: 29; 357; 382; 384; 393
 rm-608: 340; 374; 397
 rm-609: 390
 rm-610: 377; 383; 395; 408
-rm-611: 109; 111; 300
+rm-611: 300; 312; 313; 337; 391; 392
 rm-612: 325; 341; 451
-rm-613: 330; 419; 420
-rm-614: 382; 385; 390; 405; 1546
+rm-613: 270; 356; 330; 419; 420
+rm-614: 382; 385; 390; 405; 1455; 1546
 rm-615: 354; 387; 395; 430
 rm-616: 412; 413; 426
-rm-617: 311; 313; 314; 411
+rm-617: 311; 314; 411; 412
 rm-618: 451
-rm-619: 343; 366; 385; 494
-rm-620: 440; 461
+rm-619: 385; 440; 461; 494
+rm-620: 440; 452; 461
 rm-621: 395; 476; 410; 439
 rm-622: 395; 408
 rm-623: 395; 410; 408
 rm-624: 410
 rm-625: 406; 409
-rm-626: 418; 507; 711
-rm-627: 429; 439; 442
-rm-628: 428; 477
-rm-629: 432; 434; 454; 446
-rm-630: 400; 434; 445; 451; 453
-rm-631: 451
+rm-626: 418; 507; 589; 711
+rm-627: 429; 439; 455; 534
+rm-628: 428; 439; 455; 477
+rm-629: 434; 451; 454
+rm-630: 434; 445; 451; 452; 453
+rm-631: 451; 452
 rm-632: 455
-rm-633: 456; 472; 459
-rm-634: 475; 476
-rm-635: 476; 493
+rm-633: 456; 459; 472
+rm-634: 475; 476; 6,000
+rm-635: 476; 489; 493
 rm-636: 493; 526; 552; 562
 rm-637: 395; 1453
 rm-638: 535; 540; 552; 554
+rm-641: 107; 9 CE
+rm-642: 23
 rm-643: 206
 rm-645: 206
 rm-646: 13; 5
+rm-647: 9
 rm-648: 216; 69
-rm-649: 14
-rm-650: 103; 145; 146; 203
-rm-651: 171; 212
+rm-649: 406; 84
+rm-650: 52; 140; 203
+rm-651: 69–70; 212
 rm-652: 89
-rm-654: 6; 205; 362
-rm-655: 31; 324
+rm-653: 41; 69; 85
+rm-654: 6; 31; 205
+rm-655: 261; 241; 31
 rm-656: 27; 15; 69; 79
-rm-657: 216; 209; 175
-rm-658: 390; 360; 101
-rm-660: 9; 122; 138
-rm-664: 104; 9; 15
+rm-657: 216; 200
+rm-658: 390; 360; 225; 200; 101
+rm-659: 400; 256
+rm-660: 15; 9; 122; 138
+rm-663: 20
+rm-664: 104; 9; 15; 41
 rm-666: 275
-rm-671: 262; 133
-rm-673: 58
+rm-667: 89; 99
+rm-671: 262; 133; 52; 73
+rm-672: 169; 36; 69
+rm-673: 58; 48
+rm-674: 47; 122; 123
 rm-675: 55; 53
-rm-677: 471; 71
-rm-682: 25; 1993
+rm-676: 340; 117; 138
+rm-677: 471; 72; 71
+rm-679: 27
+rm-680: 503; 47
+rm-682: 25; 16; 15
+rm-683: 197; 250; 300
+rm-684: 37; 38; 69; 128; 457
+rm-685: 46; 41; 360
+rm-686: 284; 305; 325; 360; 409
+rm-687: 9; 92; 97
+rm-688: 205; 208; 207
 rm-689: 85; 130; 97; 105; 1973
-rm-690: 337; 378; 409
-rm-691: 296; 297; 399; 400
-rm-692: 321; 357
+rm-690: 409; 534
+rm-691: 296; 297; 357; 399; 400
+rm-692: 312; 357
 rm-693: 84; 96
 rm-694: 383; 450
+rm-695: 222; 205; 27
+rm-696: 216; 28; 27
+rm-697: 45; 18
 rm-698: 186; 20
+rm-699: 218; 194; 18
+rm-700: 145; 14; 96; 98
 rm-701: 447; 241
 rm-702: 139; 131; 107
 rm-703: 64

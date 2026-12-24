@@ -64,7 +64,11 @@ const SHELL = [
   "./spark/horizon.svg",
   "./spark/flight.svg",
   "./spark/greeting.webp",
-  "./spark/study/book.webp",   // collection illustrations are cached on use or with a saved collection
+  // Only the fallback enters the shell. Collection art is cached on use or with a saved collection.
+  "./spark/study/phone/book.webp",
+  "./spark/study/tablet/book.webp",
+  "./spark/study/desktop/book.webp",
+  "./spark/study/subject/book.webp",
   "./spark/telescope.webp",
   "./spark/book.webp",
   "./spark/potion.webp",
@@ -185,9 +189,20 @@ self.addEventListener("fetch", (e) => {
             }
             return res;
           })
-          .catch(() => {
-            // A first visit to an unsaved collection offline can still show the study book.
-            if (!hit && url.pathname.includes("/spark/study/")) return c.match("./spark/study/book.webp");
+          .catch(async () => {
+            // On rotation offline, keep the same scenery if another size was cached.
+            // First visits to unsaved collections get the matching library layer.
+            const study = url.pathname.match(/\/spark\/study\/(phone|tablet|desktop|subject)\/([\w-]+\.webp)$/);
+            if (!hit && study) {
+              if (study[1] !== "subject") {
+                for (const size of ["tablet", "desktop", "phone"]) {
+                  if (size === study[1]) continue;
+                  const scene = await c.match(new URL("../" + size + "/" + study[2], url).href);
+                  if (scene) return scene;
+                }
+              }
+              return c.match(new URL("book.webp", url).href);
+            }
             return hit;
           });
         return hit || net;              // cached copy now, fresh copy for next time

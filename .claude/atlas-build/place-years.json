@@ -44,6 +44,7 @@
   "Q237": { "name": "Vatican City", "drop": true, "note": "1929 is the state; its places (St Peter's, the Sistine Chapel) stand in one stack under its name in earlier years too." },
   "Q18125": { "name": "Manchester", "drop": true, "note": "1301 is a charter, not the town's beginning." },
   "Q81788": { "name": "Giza", "second": true, "pleiades": "442962448", "source": "https://pleiades.stoa.org/places/442962448", "checked": "2026-12-06", "note": "Wikidata's 642 CE is the Arab-period town, set aside. Linked by hand to Pleiades 442962448, Giza — \"The site of Giza encompasses the Giza Necropolis\" — earliest attested period the Old Kingdom (minDate -2670): attested from, not founded. Its stack names the pyramids' plateau from then on." },
+  "Q19283711": { "name": "Akadimia, Athens", "from": -387, "source": "https://iep.utm.edu/plato-academy/", "checked": "2026-12-24", "note": "Wikidata states no inception. The usual estimate for Plato's school is 387 BCE, some prefer 383; card gr-678's date line says the 380s BCE." },
   "Q160506": { "name": "Saint-Denis", "drop": true, "note": "the only statement is an end in 2024, an administrative change." }
  }
 }
