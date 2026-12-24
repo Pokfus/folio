@@ -86518,11 +86518,12 @@
    "status": "ok"
   },
   "eg-906": {
-   "answer": "Immortality of Writers",
-   "title": "The Immortality of Writers",
-   "url": "https://en.wikipedia.org/wiki/The_Immortality_of_Writers",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian literature",
+   "title": "Ancient Egyptian literature",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_literature",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-907": {
    "answer": "wisdom literature",

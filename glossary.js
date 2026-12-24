@@ -16692,7 +16692,8 @@ window.GLOSSARY = {
 "Linen": "",
 "Ancient_Egyptian_pottery": "",
 "Ancient_Egyptian_quarry": "",
-"Mining_expedition": ""
+"Mining_expedition": "",
+"Ancient_Egyptian_literature": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33023,13 +33024,13 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Harvest_scene": ["harvest scenes"],
 "Overseer_of_craftsmen": ["imy-r hemut","overseer of artisans"],
 "Meret_people": ["meret","mrt workers","meret workers","meret people"],
-"Prisse_Papyrus": ["Papyrus Prisse"],
-"Ostracon": ["ostraca","ostracon"],
-"Scribe": ["scribes"],
-"Sebayt": ["sebayt","sbꜣyt"],
+"Prisse_Papyrus": ["Papyrus Prisse","Prisse papyrus"],
+"Ostracon": ["ostraca","ostracon","ostrakon","ostraka"],
+"Scribe": ["scribes","Egyptian scribe"],
+"Sebayt": ["sebayt","sbꜣyt","seboyet","Egyptian instructions"],
 "The_Immortality_of_Writers": ["Immortality of Writers"],
 "The_Maxims_of_Ptahhotep": ["Maxims of Ptahhotep","Instruction of Ptahhotep","Teaching of Ptahhotep"],
-"Instruction_of_Any": ["Instruction of Ani","Wisdom of Anii","Maxims of Ani"],
+"Instruction_of_Any": ["Instruction of Ani","Wisdom of Anii","Maxims of Ani","Teaching of Ani"],
 "Instruction_of_Amenemope": ["Teaching of Amenemope","Wisdom of Amenemope","Teaching of Amenophis","Instruction of Amenemopet"],
 "The_Taking_of_Joppa": ["Taking of Joppa","Capture of Joppa","The Capture of Joppa"],
 "Tale_of_the_Doomed_Prince": ["Doomed Prince","The Doomed Prince","Foredoomed Prince","Enchanted Prince","Tale of the Foredoomed Prince"],
@@ -36408,7 +36409,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Linen": ["linen cloth","linens"],
 "Ancient_Egyptian_pottery": ["pottery of ancient Egypt","ancient Egyptian ceramics","Egyptian pottery"],
 "Ancient_Egyptian_quarry": ["stone quarries of ancient Egypt","Egyptian quarry","ancient Egyptian quarries"],
-"Mining_expedition": ["Egyptian mining expedition","mining expeditions"]
+"Mining_expedition": ["Egyptian mining expedition","mining expeditions"],
+"Literacy": ["literacy","literate"],
+"Ancient_Egyptian_literature": ["ancient Egyptian literature","Egyptian literature"],
+"Wisdom_literature": ["wisdom literature","wisdom text","wisdom texts"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49214,15 +49218,15 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Overseer_of_craftsmen": ["title","history","art","egypt"],
 "Meret_people": ["people","history","society","egypt"],
 "Prisse_Papyrus": ["object","writing","literature","egypt","middle kingdom"],
-"Ostracon": ["object","writing","education","egypt"],
-"Scribe": ["title","writing","administration","egypt"],
-"Sebayt": ["concept","education","literature","egypt"],
+"Ostracon": ["object","writing","education","greece","egypt"],
+"Scribe": ["title","writing","administration","egypt","mesopotamia"],
+"Sebayt": ["text","literature","education","egypt"],
 "Literacy": ["concept","education","writing","society"],
 "The_Immortality_of_Writers": ["text","literature","writing","egypt"],
-"Wisdom_literature": ["concept","literature","philosophy","religion"],
-"The_Maxims_of_Ptahhotep": ["text","literature","philosophy","egypt","old kingdom"],
-"Instruction_of_Any": ["text","literature","philosophy","egypt","new kingdom"],
-"Instruction_of_Amenemope": ["text","literature","religion","philosophy","egypt"],
+"Wisdom_literature": ["literature","philosophy","religion"],
+"The_Maxims_of_Ptahhotep": ["text","literature","philosophy","egypt"],
+"Instruction_of_Any": ["text","literature","philosophy","egypt"],
+"Instruction_of_Amenemope": ["text","literature","philosophy","religion","egypt"],
 "The_Taking_of_Joppa": ["text","literature","history","egypt","new kingdom"],
 "Tale_of_the_Doomed_Prince": ["text","literature","egypt","new kingdom"],
 "Punt_reliefs": ["object","art","history","trade","egypt"],
@@ -53462,7 +53466,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Linen": ["textile","material","daily life","egypt"],
 "Ancient_Egyptian_pottery": ["object","craft","technology","egypt","history"],
 "Ancient_Egyptian_quarry": ["place","technology","building","egypt","history"],
-"Mining_expedition": ["concept","mining","economy","egypt","history"]
+"Mining_expedition": ["concept","mining","economy","egypt","history"],
+"Ancient_Egyptian_literature": ["literature","writing","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

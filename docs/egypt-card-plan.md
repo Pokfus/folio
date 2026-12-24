@@ -1674,11 +1674,11 @@ safe.
     eg-899  The decipherment of Egyptian hieroglyphs
     eg-900  Scribal palette
     eg-901  Prisse Papyrus
-    eg-902  Ostracon
+    eg-902  ostracon
     eg-903  scribe
     eg-904  sebayt
     eg-905  literacy
-    eg-906  Immortality of Writers
+    eg-906  ancient Egyptian literature
     eg-907  wisdom literature
     eg-908  Maxims of Ptahhotep
     eg-909  Instruction of Any
