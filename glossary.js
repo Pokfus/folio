@@ -16642,7 +16642,8 @@ window.GLOSSARY = {
 "Tomb_model": "",
 "Tomb_robbery": "",
 "Tuberculosis": "",
-"Mourning": ""
+"Mourning": "",
+"Ancestor_cult": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22782,7 +22783,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tomb_of_Perneb": "c. 2381–2323 BCE",
 "Papyrus_Leopold_II": "c. 1100 BCE",
 "Coffin_reuse": "c. 1069 – 900 BCE",
-"Letters_to_the_dead": "c. 2400 – 600 BCE",
+"Letters_to_the_dead": "c. 2345–600 BCE",
 "Books_of_Breathing": "late 4th century BCE – 2nd century CE",
 "Slab_stela": "c. 2589–2566 BCE",
 "Djefaihapi": "fl. c. 1956–1911 BCE",
@@ -36245,7 +36246,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Tomb_model": ["tomb models","funerary model","funerary models","wooden tomb model","wooden tomb models"],
 "Tomb_robbery": ["tomb robbery","tomb robberies","tomb robbers","tomb robber","grave robbery","grave robbers"],
 "Tuberculosis": ["tuberculosis","TB","tubercular","tuberculous"],
-"Mourning": ["mourning","mourner","mourners","professional mourners","hired mourners","mourning women"]
+"Mourning": ["mourning","mourner","mourners","professional mourners","hired mourners","mourning women"],
+"Ancestor_cult": ["ancestor cult","ancestor cults","ancestor worship","ancestor veneration"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53249,7 +53251,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Tomb_model": ["object","religion","art","egypt","china"],
 "Tomb_robbery": ["practice","crime","history","egypt","death"],
 "Tuberculosis": ["concept","medicine","science","history"],
-"Mourning": ["practice","religion","history","death"]
+"Mourning": ["practice","religion","history","death"],
+"Ancestor_cult": ["practice","religion","history","concept","family"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

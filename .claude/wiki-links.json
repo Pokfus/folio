@@ -85495,12 +85495,12 @@
    "status": "ok"
   },
   "eg-787": {
-   "answer": "akh iqer en Ra",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": []
+   "answer": "ancestor cult",
+   "title": "Veneration of the dead",
+   "url": "https://en.wikipedia.org/wiki/Veneration_of_the_dead",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-788": {
    "answer": "ancestor bust",
