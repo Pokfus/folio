@@ -687,23 +687,24 @@ Filled batch by batch, from the source each row names.
 | Twelver Shia Islam: eleventh Imam dies / longer absence begins / state religion of Iran | 874 / 941 / 1501 CE | Hayes; Ghobadzadeh; OpenStax (`wh-698`, `undatable`) |
 | Mughal Empire: founded / Akbar reigned / Chittor taken / poll tax revived / largest extent / Delhi sacked / last emperor exiled | 1526 / 1556 – 1605 / 1568 / 1679 / about 1700 / 1739 / 1858 CE | Richards; Library of Congress study; OSU Origins; Asia Society (`wh-699`) |
 | Babur: born / ruler of Ferghana / Kabul taken / Panipat (20 April in Beveridge) / Khanwa / died | 14 February 1483 / June 1494 / 1504 / 21 April 1526 / 16 March 1527 / 26 December 1530 CE | Beveridge; Dale; Cambridge History of India (`wh-700`) |
-| Akbar: born (official) / enthroned / jizya ended / died | 15 October 1542 / 14 February 1556 / 1564 (Abu'l-Fazl) or 1579 (Badauni) / 25 – 27 October 1605 CE (accounts differ) | Smith; Haig; Lane-Poole (`wh-701`) |
-| Shah Jahan: born / enthroned / confined / died | 6 January 1592 / 6 February 1628 / 8 June 1658 (18 June in Lane-Poole) / 22 January 1666 (1 February in Sarkar's other chapter) CE | Beveridge's note to the *Akbarnama*; Lahori; Sarkar (`wh-702`) |
-| Taj Mahal: built | 1632 – 1653 CE (a university teaching text; completion dated 1643, 1648 and 1653 by other sources) | Sarkar; Uttar Pradesh tourism department (`wh-703`) |
-| Aurangzeb: born / reigned | 1618 / 1658 – 1707 CE (death 20 February in Sarkar, 4 March in Lane-Poole) | Sarkar; Lane-Poole (`wh-704`; `wh-705` is `undatable`) |
+| Akbar: born (official) / enthroned / Chittor taken / jizya ended / died | 15 October 1542 / 14 February 1556 / February 1568 / 1564 (Abu’l-Fazl) or 1579 (Badauni; Richards) / 25 – 27 October 1605 CE (accounts differ) | Richards; Smith; Embree (`wh-701`) |
+| Shah Jahan: born / proclaimed / entered Delhi / deposed / died, all but Delhi in old style | 5 January 1592 (6 January in Beveridge) / 4 February 1628 (6 February in Dowson) / April 1648 / 8 June 1658 (18 June new style) / 22 January 1666 (1 February new style) CE | Encyclopedia of World Biography; Richards; Sarkar; EBSCO (`wh-702`) |
+| Taj Mahal: begun / tomb finished / complex done | 1632 / 1643 or 1648 / by 1653 CE | Sarkar from the chronicles; Myers; Uttar Pradesh tourism department (`wh-703`) |
+| Aurangzeb: born / crowned / jizya / Golconda / died, new style | 3 November 1618 (24 October old style) / 31 July 1658 (21 July) / 1679 / 1687 / 3 March 1707 (20 February) CE | Encyclopedia of World Biography; Sarkar; Richards (`wh-704`) |
+| Mansabdars: grades fixed / number in 1595 (`undatable`) | 1573 – 1574 / 1,823 | Ikram; Smith; Richards (`wh-705`) |
 | Sikhism: Nanak lived (Sikh tradition) | 1469 – 1539 CE | Macauliffe; Mann (`wh-706`; `wh-708` and `wh-709` are `undatable`) |
 | Maratha Empire: Shivaji crowned / dues granted (per Duff) / Panipat / Peshwa removed | 6 June 1674 / 1719 / 14 January 1761 / February 1818 CE | Sarkar; Duff; Gordon (`wh-707`) |
 | Crimean Khanate: span / Ottoman vassal / Moscow raid / annexed | 1441 – 1783 / after 1475 / 1571 / April 1783 CE | Başer; Fletcher; Horsey; Fisher (`wh-710`) |
-| Ming dynasty: founded (Hongwu reign name begins) / capital moved / fell (Beijing) | 1368 / 1421 / 1644 CE | Wade; Shao; Theobald (`wh-711`) |
-| Zheng He: first order / seventh order / voyages | 11 July 1405 / 29 June 1430 / 1405 – 1433 CE | the Ming Veritable Records via Wade; Columbia (`wh-712`) |
-| Forbidden City: built (official records) / court moved / Puyi expelled / museum opened | 1406 – 1420 (1416 – 1420) / 1421 / 5 November 1924 / 10 October 1925 CE | Palace Museum and Durham; Campbell; Xu (`wh-713`) |
-| Haijin: first ordered (1368 in one study) / partly lifted / coast cleared / lifted | 1371 / 1567 / 1661 / 1684 CE | Zurndorfer; Kung and Ma; Lin; Holroyd (`wh-714`) |
-| Fall of the Ming: Beijing taken (emperor's death the same day) / Wu met Dorgon / Qing entered / last claimant died | 25 April / 27 May / 6 June 1644 / June 1662 CE | Tu; Fang; Yang in Hummel (`wh-715`) |
-| Qing dynasty: named Qing / Beijing taken / abdicated | 14 May 1636 / 6 June 1644 / 12 February 1912 CE | Fang in Hummel; the abdication edict item (`wh-716`) |
-| Kangxi Emperor: born / reigned / died | 4 May 1654 / 1661 – 1722 / 20 December 1722 CE (the era name from 1662) | Fang in Hummel (`wh-717`) |
-| Qianlong Emperor: born / reigned / died | 25 September 1711 / 1735 – 1796 / 7 February 1799 CE (the era name from 1736) | Fang in Hummel (`wh-718`) |
-| Canton System: edict (Morse) / rules (Grant) / ended | 1757 / 1760 / 1842 CE | Morse; Grant; Liu Yong (`wh-719`) |
-| Macartney Embassy: reached Taku / audience / reply given / left Peking | 5 August / 14 September / 3 October / 7 October 1793 CE | Staunton; Macartney's journal; Fang in Hummel (`wh-720`) |
+| Ming dynasty: founder enthroned / capital moved / Beijing lost | 23 January 1368 / 1421 / 25 April 1644 CE | China Heritage; Campbell; Tu in Hummel (`wh-711`) |
+| Zheng He: born / first order / Palembang / last voyage / died | about 1371 / 11 July 1405 / 1407 / 1431 – 1433 / 1433 or 1435 CE | the Ming Veritable Records via Wade; Siu; Theobald (`wh-712`) |
+| Forbidden City: ordered / main work / Puyi expelled / museum opened | 1406 / 1416 – 1420 / 5 November 1924 / 10 October 1925 CE | Campbell; Durham; Xu (`wh-713`) |
+| Haijin: first known order (by the Chinese calendar, early 1372 by the Western one) / partly lifted / coast cleared / ended | 1371 / 1567 / 1661 / 1684 CE | Siu; von Glahn; Lin; Holroyd (`wh-714`) |
+| Fall of the Ming: Beijing taken (emperor’s death the same day) / Li defeated / Qing entered / last claimant strangled | 25 April / late May / 6 June 1644 / June 1662 CE | Tu; Fang; Yang in Hummel (`wh-715`) |
+| Qing dynasty: named Qing (sources differ) / Beijing taken / Taiwan taken / abdicated | 14 May 1636 (Hummel) or 15 May 1636 (day *yiyou* of the 4th month, Draft History) / 6 June 1644 / 1683 / 12 February 1912 CE | Fang in Hummel; Qingshi gao 3; Moll-Murata; FRUS (`wh-716`) |
+| Kangxi Emperor: born / acceded (his father’s death) / Oboi arrested / Taiwan / Nerchinsk / died | 4 May 1654 / 5 February 1661 / June 1669 / 1683 / 1689 / 20 December 1722 CE (the era name from 1662; the enthronement ceremony is dated 17 February 1661 by Hummel) | Fang in Hummel; Qingshi gao 6 (`wh-717`) |
+| Qianlong Emperor: born / enthroned / Xinjiang / library ordered / abdicated / died | 25 September 1711 / 18 October 1735 / 1755 – 1759 / 1772 / 9 February 1796 / 7 February 1799 CE (the era name from 1736) | Fang in Hummel; Dai (`wh-718`) |
+| Canton System: Ningbo closed / five rules / Cohong / shared debts / end | December 1757 / 28 March 1760 / 1760 – 1771 (a first guild 1720 – 1721) / 1780 / August 1842 CE | Grant; Liu; treaty text (`wh-719`) |
+| Macartney Embassy: sailed / landed at Taku / audience / first reply / left Beijing / home | 26 September 1792 / 5 August / 14 September / 3 October / 7 October 1793 / September 1794 CE | Macartney’s journal; Fang in Hummel; Platt; Anderson (`wh-720`) |
 | Sengoku period: spans and start (by source) | 1467 – 1573 (Segal) / 1467 – 1568 (JAANUS) / 1493 (Conlan) / 1477 – 1600 (Smolucha) CE | Segal; JAANUS; Conlan; Smolucha (`wh-721`) |
 | Unification of Japan: Nobunaga / Hideyoshi | 1568 – 1582 / 1582 – 1590 CE | Kawai; Wang et al. (`wh-722`) |
 | Tokugawa shogunate: Ieyasu shogun / power returned / office abolished | 1603 / 1867 / 3 January 1868 CE | Library of Congress; Japan Search; Kyoto City (`wh-723`) |
@@ -1619,26 +1620,26 @@ wh-697: 1598; 1600; 1611; 1722
 wh-698: 874; 941; 1501
 wh-699: 1526; 1700; 1739; 1858
 wh-700: 1483; 1494; 1504; 1526; 1530
-wh-701: 1542; 1556; 1564; 1582; 1605
-wh-702: 1592; 1628; 1639; 1658; 1666
+wh-701: 1542; 1556; 1568; 1564; 1579; 1605
+wh-702: 1592; 1628; 1648; 1658; 1666
 wh-703: 1632; 1643; 1648; 1653
 wh-704: 1618; 1658; 1679; 1687; 1707
-wh-705: 1573; 1575; 1605; 10,000
+wh-705: 1573; 1574; 1595; 1,823; 10,000
 wh-706: 1469; 1604; 1699; 1708
 wh-707: 1674; 1719; 1761; 1818
 wh-708: 1500; 1800; 1560; 1660; 1759; 1955; 1956
 wh-709: 1530; 1543; 1607; 18.5
 wh-710: 1441; 1475; 1571; 1783
-wh-711: 1368; 1421; 1625; 1644
-wh-712: 1371; 1405; 1431; 1433; 1435
+wh-711: 1368; 1421; 1644
+wh-712: 1371; 1405; 1407; 1431; 1433; 1435
 wh-713: 1406; 1416; 1420; 1925; 961; 753
 wh-714: 1371; 1567; 1661; 1684
 wh-715: 1644; 1662
-wh-716: 1636; 1644; 1681; 1912
-wh-717: 1654; 1661; 1669; 1689; 1722
-wh-718: 1711; 1735; 1772; 1796; 1799
+wh-716: 1636; 1644; 1683; 1912
+wh-717: 1654; 1661; 1669; 1683; 1689; 1722
+wh-718: 1711; 1735; 1755; 1759; 1772; 1796; 1799
 wh-719: 1757; 1760; 1771; 1842
-wh-720: 1793
+wh-720: 1792; 1793; 1794
 wh-721: 1467; 1543; 1575; 1590
 wh-722: 1568; 1582; 1588; 1590
 wh-723: 1600; 1603; 1867; 1868
