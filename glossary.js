@@ -47164,7 +47164,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Overthrow_of_the_Hawaiian_Kingdom": ["event","politics","hawaii","imperialism","united states"],
 "Land_Rush_of_1889": ["event","settlement","oklahoma","united states"],
 "Yellowstone_National_Park": ["place","conservation","national parks","wyoming","united states"],
-"John_Muir": ["person","conservation","national parks","united states"],
+"John_Muir": ["person","writer","conservation","national parks","united states"],
 "Rural_Electrification_Act": ["text","history","politics","technology","united states"],
 "Western_Union": ["institution","history","technology","industry","united states"],
 "Assembly_line": ["technology","industry","economics","history"],
