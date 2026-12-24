@@ -20101,7 +20101,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Zhu_Shijie": "fl. 1299–1303",
 "Ma_Jun_(mechanical_engineer)": "fl. c. 220–265 CE",
 "Zhaozhou_Bridge": "c. 595–605 CE",
-"Ximen_Bao": "fl. 5th–4th century BCE",
+"Ximen_Bao": "fl. 5th century BCE",
 "Dujiangyan": "from c. 256 BCE",
 "Du_Shi": "fl. 31 CE",
 "Fan_Shengzhi_shu": "1st century BCE",
