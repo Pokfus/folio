@@ -362,7 +362,7 @@
   "Q17051264": {"name":"Mevania","id":"pl:q17051264","pleiades":[-330,"413200"],"use":"pleiades","from":-330},
   "Q17276497": {"name":"Marathon tumuli","id":"pl:q17276497","pleiades":[-550,"580106"],"use":"pleiades","from":-550},
   "Q19283711": {"name":"Akadimia, Athens","id":"pl:q19283711","card":[-388,"gr-678","Founded"],"use":"card","from":-388},
-  "Q19900818": {"name":"Misenum","id":"pl:q19900818","pleiades":[-30,"432941"],"guard":["rm-417",-42]},
+  "Q19900818": {"name":"Misenum","id":"pl:q19900818","pleiades":[-30,"432941"],"guard":["rm-655",-261]},
   "Q20108952": {"name":"Sulmo","id":"pl:q20108952","pleiades":[-750,"438842"],"use":"pleiades","from":-750},
   "Q36024972": {"name":"Megalopolis","id":"pl:q36024972","card":[-371,"gr-674","Founding"],"pleiades":[-550,"570467"]},
   "Q56427665": {"name":"Cranon","id":"pl:q56427665","pleiades":[-750,"540886"],"use":"pleiades","from":-750},
