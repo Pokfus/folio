@@ -21949,7 +21949,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Central_Intelligence_Agency": "1947–present",
 "NSC_68": "1950",
 "Loss_of_China": "1949",
-"McCarthyism": "c. 1950–1954",
+"McCarthyism": "c. 1947–1954",
 "Joseph_McCarthy": "1908–1957",
 "House_Un-American_Activities_Committee": "1938–1975",
 "Hollywood_blacklist": "1947–1960",
