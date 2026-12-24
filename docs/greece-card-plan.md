@@ -410,7 +410,7 @@ the alias are the same string.
     gr-164  Early Delphi
     gr-165  Heraion of Samos
     gr-166  Perachora
-    gr-167  Votive dedication
+    gr-167  Early Greek votive dedication
     gr-168  Bronze tripod cauldrons
     gr-169  Warrior burials
     gr-170  The eighth-century revival
