@@ -589,11 +589,11 @@ Filled batch by batch, from the source each row names.
 | Golden Horde: state / Özbeg Khan / civil war begins / Terek defeat / last remnant beaten | 1260s – 1502 / 1313 – 1341 / 1359 / 1395 / 1502 CE (`ru-100` counts Mongol rule over Rus’ from 1242) | Favereau and Pochekaev; Hautala; Schamiloglu; Landa; Bityukov (`wh-598`) |
 | Timur: born / ruled / Isfahan / Delhi / Baghdad / Ankara / died | 1336 / 1370 – 1405 / 1387 / December 1398 / 1401 / 1402 / February 1405 CE | Clavijo (ed. Markham); Browne; Ibn Arabshah; Allworth (`wh-599`) |
 | Chinggisids: title / Mongol great khans end / Crimean Khanate / Kazakh Middle Horde | 1206 / 1634 / 1441 – 1783 / 1822 CE | Munkh-Erdene; Başer; Beisembayeva (`wh-600`) |
-| Tikal: Classic era (one team's) / recorded arrival / war with Caracol / victory over Calakmul / last monument | 250 – 900 / 378 / 562 / 5 August 695 / 869 CE | Lentz et al. 2021; Houston et al.; Roberts; Lentz et al. 2014 (`wh-601`) |
-| Classic Maya collapse: decline begins / fastest decline / Terminal Classic / 13-year drought / stelae end | c. 750 / 750 – 850 / 800 – 1000 / 929 – 942 / by 998 CE | McCool et al.; James et al.; Cartier (`wh-602`) |
-| Chichen Itza: prominent / Caracol tower / Osario date / end (estimate) | c. 600 – 1000 / 890 / 998 / c. 1025 – 1050 CE | Barquera et al. 2024; Bíró and Pérez de Heredia 2016; James et al. 2025 (`wh-603`) |
+| Tikal: Classic era (one team's) / recorded arrival / defeat by Caracol and the Snake kings / victory over Calakmul / Jasaw's death / last monument | 250 – 900 / 378 / 562 / 5 August 695 / c. 734 / 869 CE | Lentz et al. 2021; Houston et al.; Estrada-Belli and Tokovinine; Roberts; O’Neil; Lentz et al. 2014 (`wh-601`) |
+| Classic Maya collapse: decline begins / fastest decline / Terminal Classic / last Long Count date (Toniná) / 13-year drought / dated monuments end | c. 750 / 750 – 850 / 800 – 1000 / 909 / 929 – 942 / by 998 CE | McCool et al.; James et al.; Archaeology 2012; Cartier (`wh-602`) |
+| Chichen Itza: height of power / Caracol tower / Osario date / end (estimate) | c. 800 – 1000 / 890 / 998 / c. 1025 – 1050 CE | Max Planck Society 2024; Bíró and Pérez de Heredia 2016; James et al. 2025 (`wh-603`) |
 | Toltecs (Tula): settled / first monuments / Tollan phase | c. 400 / c. 600 – 650 / c. 900 – 1150 CE | Healan, Cobean and Bowsher 2021 (`wh-604`) |
-| Aztec Empire: imperial years (alliance formed 1428) / widest growth / Tenochtitlan taken | c. 1430 – 1521 / before 1502 / 13 August 1521 CE | De Rojas; Rodríguez-Alegría et al.; Cortés (`wh-605`) |
+| Aztec Empire: alliance formed / reign of Ahuitzotl / Tenochtitlan taken | 1428 / 1486 – 1502 / 13 August 1521 CE | De Rojas; Garlinghouse; Rodríguez-Alegría et al.; Cortés (`wh-605`) |
 | Tenochtitlan: founded (tradition) / captured | c. 1325 / 13 August 1521 CE | De Rojas; Paul et al.; Cortés, Third Letter (`wh-606`; `wh-607`, `wh-608`, `wh-609` are `undatable`) |
 | Wari: Middle Horizon / state sites by radiocarbon | c. 600 – 1000 / c. 670 – 1050 CE | Conlee et al. 2021; Williams et al. 2024 (`wh-610`) |
 | Tiwanaku: modelled start / peak influence / residents left | c. 180 / c. 500 – 1000 / c. 1010 CE | Marsh et al. 2023; Popović et al. 2021 (`wh-611`) |
@@ -1523,10 +1523,10 @@ wh-598: 1313; 1341; 1380; 1502
 wh-599: 1336; 1370; 1387; 70,000; 1398; 1402; 1405
 wh-600: 1206; 1441; 1783; 1822
 wh-601: 250; 900; 378; 869; 40,000; 80,000
-wh-602: 750; 850; 998
-wh-603: 600; 1000; 890; 1025; 1050
+wh-602: 750; 850; 909
+wh-603: 800; 1000; 890; 1025; 1050
 wh-604: 400; 600; 650; 900; 1150
-wh-605: 1428; 1502; 13 August 1521
+wh-605: 1428; 1486; 1502; 13 August 1521
 wh-606: 1325; 1521; 200,000
 wh-607: 1375; 365; 260
 wh-609: 1987; 2017; 1.5; 120
