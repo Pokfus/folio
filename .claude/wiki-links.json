@@ -85684,25 +85684,28 @@
    "status": "ok"
   },
   "eg-801": {
-   "answer": "Nitocris",
-   "title": "Nitocris",
-   "url": "https://en.wikipedia.org/wiki/Nitocris",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "female pharaoh",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-802": {
-   "answer": "iry-pat",
-   "title": "Iry-pat",
-   "url": "https://en.wikipedia.org/wiki/Iry-pat",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "royal succession",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-803": {
    "answer": "coregency",
    "title": "Coregency",
    "url": "https://en.wikipedia.org/wiki/Coregency",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-804": {
    "answer": "royal harem",
@@ -85710,63 +85713,55 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Harem",
-    "Conspiracies in ancient Egypt",
-    "Harem of the Muhammad Ali dynasty",
-    "Harem conspiracy",
-    "Slavery in Egypt"
-   ]
+   "manual": true
   },
   "eg-805": {
    "answer": "vizier",
    "title": "Vizier (Ancient Egypt)",
    "url": "https://en.wikipedia.org/wiki/Vizier_(Ancient_Egypt)",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-806": {
    "answer": "Overseer of the Treasury",
    "title": "Overseer of the treasuries",
    "url": "https://en.wikipedia.org/wiki/Overseer_of_the_treasuries",
-   "via": "search",
-   "status": "search-match"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-807": {
-   "answer": "Papyrus Lansing",
-   "title": "Papyrus Lansing",
-   "url": "https://en.wikipedia.org/wiki/Papyrus_Lansing",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "bureaucracy",
+   "title": "Bureaucracy",
+   "url": "https://en.wikipedia.org/wiki/Bureaucracy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-808": {
-   "answer": "Overseer of the Granaries",
+   "answer": "granary",
+   "title": "Granary",
+   "url": "https://en.wikipedia.org/wiki/Granary",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "eg-809": {
+   "answer": "taxation",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Minmose (overseer of granaries)",
-    "Sobekemsaf (13th Dynasty)",
-    "Joseph's granaries",
-    "Ancient Egypt",
-    "Khnumhotep and Niankhkhnum"
-   ]
-  },
-  "eg-809": {
-   "answer": "Tomb of Menna",
-   "title": "TT69",
-   "url": "https://en.wikipedia.org/wiki/TT69",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Tomb of Menna"
+   "manual": true
   },
   "eg-810": {
-   "answer": "Wilbour Papyrus",
-   "title": "Wilbour Papyrus",
-   "url": "https://en.wikipedia.org/wiki/Wilbour_Papyrus",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "corvée",
+   "title": "Corvée",
+   "url": "https://en.wikipedia.org/wiki/Corv%C3%A9e",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-811": {
    "answer": "Legal Code of Hermopolis",
@@ -85774,358 +85769,295 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Slavery in ancient Egypt",
-    "Moses",
-    "Border control",
-    "Passport",
-    "Nabataean inscriptions"
-   ]
+   "manual": true
   },
   "eg-812": {
    "answer": "kenbet",
-   "title": "Kerma",
-   "url": "https://en.wikipedia.org/wiki/Kerma",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Kenbet"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-813": {
-   "answer": "Rhinocolura",
-   "title": "Rhinocorura",
-   "url": "https://en.wikipedia.org/wiki/Rhinocorura",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Rhinocolura"
+   "answer": "punishment in ancient Egypt",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-814": {
    "answer": "Metjen",
    "title": "Metjen",
    "url": "https://en.wikipedia.org/wiki/Metjen",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-815": {
    "answer": "haty-a",
    "title": "Haty-a",
    "url": "https://en.wikipedia.org/wiki/Haty-a",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-816": {
-   "answer": "Walls of the Ruler",
-   "title": "Walls of the Ruler",
-   "url": "https://en.wikipedia.org/wiki/Walls_of_the_Ruler",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "border control",
+   "title": "Border control",
+   "url": "https://en.wikipedia.org/wiki/Border_control",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-817": {
-   "answer": "Uronarti",
-   "title": "Uronarti",
-   "url": "https://en.wikipedia.org/wiki/Uronarti",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian fortress",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-818": {
-   "answer": "Sherden",
-   "title": "Sherden",
-   "url": "https://en.wikipedia.org/wiki/Sherden",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian army",
+   "title": "Military of ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Military_of_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-819": {
    "answer": "mace",
    "title": "Mace (bludgeon)",
    "url": "https://en.wikipedia.org/wiki/Mace_(bludgeon)",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-820": {
    "answer": "Battle of the Delta",
    "title": "Battle of the Delta",
    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Delta",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-831": {
-   "answer": "Adoption Papyrus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Rylands Library Papyrus P52",
-    "Ancient Egyptian literature",
-    "Thebes, Egypt",
-    "Textbook of Aramaic Documents from Ancient Egypt",
-    "Ancient Egypt"
-   ]
+   "answer": "slavery",
+   "title": "Slavery in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-832": {
-   "answer": "nebet per",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Gynaecopolis",
-    "Women in Egypt",
-    "Index of ancient Egypt–related articles",
-    "Feminism in Egypt",
-    "Atfih"
-   ]
+   "answer": "women in ancient Egypt",
+   "title": "Women in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Women_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-833": {
-   "answer": "brother–sister marriage",
+   "answer": "ancient Egyptian marriage",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Incest in ancient Egypt",
-    "Fawzia of Egypt",
-    "Brothers of Jesus",
-    "Cousin marriage in the Middle East",
-    "Marriage of convenience"
-   ]
+   "manual": true
   },
   "eg-834": {
-   "answer": "Papyrus Turin 2021",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Museo Egizio",
-    "List of Egyptian inventions and discoveries",
-    "List of pharaohs",
-    "List of papyri from ancient Egypt",
-    "Elephantine papyri and ostraca"
-   ]
+   "answer": "divorce",
+   "title": "Divorce",
+   "url": "https://en.wikipedia.org/wiki/Divorce",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-835": {
    "answer": "sidelock of youth",
    "title": "Sidelock of youth",
    "url": "https://en.wikipedia.org/wiki/Sidelock_of_youth",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-836": {
-   "answer": "Kemit",
+   "answer": "ancient Egyptian education",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Ancient Egyptian literature",
-    "Epistle",
-    "Mysteries of Osiris",
-    "François-Bernard Mâche"
-   ]
+   "manual": true
   },
   "eg-837": {
-   "answer": "beautiful name",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Egyptian hieroglyphs",
-    "Nofret",
-    "Cleopatra",
-    "Al Ahly SC",
-    "Nefermaat"
-   ]
+   "answer": "personal name",
+   "title": "Personal name",
+   "url": "https://en.wikipedia.org/wiki/Personal_name",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-838": {
-   "answer": "lit clos",
+   "answer": "ancient Egyptian house",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Louis de Paor",
-    "Observance of Christmas by country",
-    "Neymar",
-    "List of international airports by country",
-    "Galley"
-   ]
+   "manual": true
   },
   "eg-839": {
-   "answer": "niwt",
+   "answer": "ancient Egyptian town",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Thebes, Egypt",
-    "Outline of ancient Egypt",
-    "Upper Egypt",
-    "Townsite-city-region (hieroglyph)",
-    "Inebu-hedj"
-   ]
+   "manual": true
   },
   "eg-840": {
    "answer": "headrest",
-   "title": "Head restraint",
-   "url": "https://en.wikipedia.org/wiki/Head_restraint",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Headrest"
-  },
-  "eg-841": {
-   "answer": "onion",
-   "title": "Onion",
-   "url": "https://en.wikipedia.org/wiki/Onion",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-842": {
-   "answer": "pefsu",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egyptian algebra",
-    "Moscow Mathematical Papyrus",
-    "List of Egyptian inventions and discoveries",
-    "Rhind Mathematical Papyrus"
-   ]
+   "manual": true
+  },
+  "eg-841": {
+   "answer": "ancient Egyptian cuisine",
+   "title": "Ancient Egyptian cuisine",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_cuisine",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
+  },
+  "eg-842": {
+   "answer": "ancient Egyptian bread",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-843": {
-   "answer": "zythos",
-   "title": "Zythos",
-   "url": "https://en.wikipedia.org/wiki/Zythos",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian beer",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-844": {
-   "answer": "shendyt",
-   "title": "Shendyt",
-   "url": "https://en.wikipedia.org/wiki/Shendyt",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian clothing",
+   "title": "Clothing in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-845": {
    "answer": "wig",
    "title": "Wig",
    "url": "https://en.wikipedia.org/wiki/Wig",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-846": {
-   "answer": "kohl",
-   "title": "Kohl (cosmetics)",
-   "url": "https://en.wikipedia.org/wiki/Kohl_(cosmetics)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "cosmetics",
+   "title": "Beauty and cosmetics in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Beauty_and_cosmetics_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-847": {
-   "answer": "broad collar",
+   "answer": "ancient Egyptian jewellery",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Usekh collar",
-    "Pectoral (Ancient Egypt)",
-    "Farouk of Egypt",
-    "Copts",
-    "Vicia faba"
-   ]
+   "manual": true
   },
   "eg-848": {
    "answer": "sistrum",
    "title": "Sistrum",
    "url": "https://en.wikipedia.org/wiki/Sistrum",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-849": {
-   "answer": "muu dancers",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Dance in ancient Egypt",
-    "List of PlayStation (console) games (M–Z)",
-    "Index of fashion articles",
-    "3 Words (song)",
-    "Criticism of Human Rights Watch"
-   ]
+   "answer": "dance in ancient Egypt",
+   "title": "Dance in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Dance_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-850": {
    "answer": "hounds and jackals",
    "title": "Hounds and jackals",
    "url": "https://en.wikipedia.org/wiki/Hounds_and_jackals",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-851": {
    "answer": "senet",
    "title": "Senet",
    "url": "https://en.wikipedia.org/wiki/Senet",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-852": {
-   "answer": "throwstick",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Egyptian faience",
-    "Djsr (arm with powerstick)",
-    "Throw stick (hieroglyph)",
-    "Department of Egyptian Antiquities of the Louvre",
-    "Hyksos"
-   ]
+   "answer": "hunting and fishing",
+   "title": "Hunting, fishing and animals in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Hunting,_fishing_and_animals_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-853": {
    "answer": "hippopotamus",
    "title": "Hippopotamus",
    "url": "https://en.wikipedia.org/wiki/Hippopotamus",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-854": {
    "answer": "cat",
-   "title": "Cat",
-   "url": "https://en.wikipedia.org/wiki/Cat",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Cats in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Cats_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-855": {
-   "answer": "sycamore fig",
-   "title": "Ficus sycomorus",
-   "url": "https://en.wikipedia.org/wiki/Ficus_sycomorus",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Sycamore fig"
+   "answer": "ancient Egyptian garden",
+   "title": "Gardens of ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Gardens_of_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-856": {
-   "answer": "baris",
-   "title": "Baris (ship)",
-   "url": "https://en.wikipedia.org/wiki/Baris_(ship)",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-857": {
-   "answer": "Abu Ballas Trail",
+   "answer": "Nile boat",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Abu Ballas",
-    "Cave of Swimmers",
-    "Cave of Beasts",
-    "Deaths in October 2023",
-    "List of Stone Age art"
-   ]
+   "manual": true
+  },
+  "eg-857": {
+   "answer": "desert road",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-858": {
    "answer": "Wag festival",
@@ -86133,38 +86065,31 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Festival of the Dead",
-    "Amazon (company)",
-    "Joann Fletcher",
-    "18th Venice International Film Festival",
-    "2014 Cannes Film Festival"
-   ]
+   "manual": true
   },
   "eg-859": {
    "answer": "head cone",
    "title": "Head cone",
    "url": "https://en.wikipedia.org/wiki/Head_cone",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-860": {
-   "answer": "Turin Satirical-Erotic Papyrus",
+   "answer": "ancient Egyptian humour",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Turin Erotic Papyrus",
-    "List of papyri from ancient Egypt"
-   ]
+   "manual": true
   },
   "eg-861": {
    "answer": "Heqanakht papyri",
    "title": "Heqanakht Papyri",
    "url": "https://en.wikipedia.org/wiki/Heqanakht_Papyri",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-862": {
    "answer": "oracle of Amenhotep I",
@@ -86172,245 +86097,239 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Amenhotep I",
-    "Memphis, Egypt",
-    "Ancient Egypt",
-    "Amenhotep (20th dynasty High Priest of Amun)",
-    "Aten"
-   ]
+   "manual": true
   },
   "eg-863": {
-   "answer": "Caromemphites",
+   "answer": "foreigners in ancient Egypt",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Carian language"
-   ]
+   "manual": true
   },
   "eg-864": {
-   "answer": "whyt",
+   "answer": "population of ancient Egypt",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Wardrobe of Mary, Queen of Scots",
-    "The Thumb"
-   ]
+   "manual": true
   },
   "eg-865": {
    "answer": "life expectancy",
    "title": "Life expectancy",
    "url": "https://en.wikipedia.org/wiki/Life_expectancy",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-866": {
-   "answer": "redistribution",
-   "title": "Redistribution (cultural anthropology)",
-   "url": "https://en.wikipedia.org/wiki/Redistribution_(cultural_anthropology)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian economy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-867": {
-   "answer": "ard",
-   "title": "Ard (plough)",
-   "url": "https://en.wikipedia.org/wiki/Ard_(plough)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian agriculture",
+   "title": "Ancient Egyptian agriculture",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_agriculture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-868": {
    "answer": "basin irrigation",
-   "title": "Surface irrigation",
-   "url": "https://en.wikipedia.org/wiki/Surface_irrigation",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Basin irrigation"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-869": {
-   "answer": "peret",
-   "title": "Peret",
-   "url": "https://en.wikipedia.org/wiki/Peret",
-   "via": "answer",
-   "status": "ok"
+   "answer": "farming year",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-870": {
    "answer": "shaduf",
    "title": "Shadoof",
    "url": "https://en.wikipedia.org/wiki/Shadoof",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Shaduf"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-871": {
-   "answer": "basilike ge",
+   "answer": "land tenure",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Roman Egypt",
-    "Monarchism"
-   ]
+   "manual": true
   },
   "eg-872": {
-   "answer": "Satrap Stela",
+   "answer": "temple estate",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Late Period of Egypt",
-    "Ancient Egypt",
-    "Index of ancient Egypt–related articles",
-    "List of pharaohs",
-    "Khabash"
-   ]
+   "manual": true
   },
   "eg-873": {
    "answer": "emmer",
    "title": "Emmer",
    "url": "https://en.wikipedia.org/wiki/Emmer",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-874": {
-   "answer": "hekat",
-   "title": "Hekat",
-   "url": "https://en.wikipedia.org/wiki/Hekat",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "grain ration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-875": {
-   "answer": "kite",
-   "title": "Kite",
-   "url": "https://en.wikipedia.org/wiki/Kite",
-   "via": "answer",
-   "status": "ok"
+   "answer": "balance weight",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-876": {
    "answer": "deben",
    "title": "Deben (unit)",
    "url": "https://en.wikipedia.org/wiki/Deben_(unit)",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-877": {
    "answer": "hacksilver",
    "title": "Hacksilver",
    "url": "https://en.wikipedia.org/wiki/Hacksilver",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-878": {
-   "answer": "shuty",
+   "answer": "ancient Egyptian market",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "List of Egyptian hieroglyphs",
-    "Shuti hieroglyph (two-feather adornment)"
-   ]
+   "manual": true
   },
   "eg-879": {
-   "answer": "Tomb of Nebamun and Ipuky",
+   "answer": "ancient Egyptian workshop",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Usekh collar"
-   ]
+   "manual": true
   },
   "eg-880": {
-   "answer": "flax",
-   "title": "Flax",
-   "url": "https://en.wikipedia.org/wiki/Flax",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "linen",
+   "title": "Linen",
+   "url": "https://en.wikipedia.org/wiki/Linen",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-881": {
    "answer": "Cyperus papyrus",
    "title": "Cyperus papyrus",
    "url": "https://en.wikipedia.org/wiki/Cyperus_papyrus",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-882": {
-   "answer": "potter’s wheel",
-   "title": "Potter's wheel",
-   "url": "https://en.wikipedia.org/wiki/Potter's_wheel",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian pottery",
+   "title": "Ancient Egyptian pottery",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_pottery",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-883": {
-   "answer": "Tura",
-   "title": "Tura, Egypt",
-   "url": "https://en.wikipedia.org/wiki/Tura,_Egypt",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Tura"
+   "answer": "ancient Egyptian quarry",
+   "title": "Stone quarries of ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Stone_quarries_of_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-884": {
-   "answer": "Wadi el-Hudi",
-   "title": "Wadi el-Hudi",
-   "url": "https://en.wikipedia.org/wiki/Wadi_el-Hudi",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "mining expedition",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-885": {
-   "answer": "Wadi Allaqi",
-   "title": "Wadi Allaqi",
-   "url": "https://en.wikipedia.org/wiki/Wadi_Allaqi",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "gold",
+   "title": "Gold",
+   "url": "https://en.wikipedia.org/wiki/Gold",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-886": {
-   "answer": "Timna Valley",
-   "title": "Timna Valley",
-   "url": "https://en.wikipedia.org/wiki/Timna_Valley",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "copper",
+   "title": "Copper",
+   "url": "https://en.wikipedia.org/wiki/Copper",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-887": {
    "answer": "cedar of Lebanon",
    "title": "Cedrus libani",
    "url": "https://en.wikipedia.org/wiki/Cedrus_libani",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Cedar of Lebanon"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-888": {
    "answer": "Mersa Gawasis",
    "title": "Mersa Gawasis",
    "url": "https://en.wikipedia.org/wiki/Mersa_Gawasis",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-889": {
    "answer": "Elephantine",
    "title": "Elephantine",
    "url": "https://en.wikipedia.org/wiki/Elephantine",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-890": {
    "answer": "oxhide ingot",
    "title": "Oxhide ingot",
    "url": "https://en.wikipedia.org/wiki/Oxhide_ingot",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-891": {
    "answer": "Egyptian language",
    "title": "Egyptian language",
    "url": "https://en.wikipedia.org/wiki/Egyptian_language",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-892": {
    "answer": "Ptolemaic hieroglyphs",
@@ -86418,36 +86337,31 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "List of Egyptian hieroglyphs",
-    "Ptolemaic Kingdom",
-    "Egyptian Hieroglyphs Extended-A",
-    "Egyptian hieroglyphs",
-    "Demotic Egyptian script"
-   ]
+   "manual": true
   },
   "eg-895": {
    "answer": "hieratic",
    "title": "Hieratic",
    "url": "https://en.wikipedia.org/wiki/Hieratic",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-896": {
    "answer": "Old Coptic",
    "title": "Old Coptic",
    "url": "https://en.wikipedia.org/wiki/Old_Coptic",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-898": {
    "answer": "Late Egyptian",
    "title": null,
    "url": null,
    "via": null,
-   "status": "section-redirect",
-   "from": "Late Egyptian",
-   "target": "Egyptian language#Late Egyptian"
+   "status": "none",
+   "manual": true
   },
   "eg-900": {
    "answer": "scribal palette",
@@ -86455,27 +86369,23 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Scribe equipment (hieroglyph)",
-    "Scribe",
-    "List of ancient Egyptian scribes",
-    "Ancient Egyptian literature",
-    "Maat"
-   ]
+   "manual": true
   },
   "eg-821": {
-   "answer": "Gilukhipa",
-   "title": "Gilukhipa",
-   "url": "https://en.wikipedia.org/wiki/Gilukhipa",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "diplomacy",
+   "title": "Diplomacy",
+   "url": "https://en.wikipedia.org/wiki/Diplomacy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-822": {
-   "answer": "TT40",
-   "title": "TT40",
-   "url": "https://en.wikipedia.org/wiki/TT40",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "tribute",
+   "title": "Tribute",
+   "url": "https://en.wikipedia.org/wiki/Tribute",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-823": {
    "answer": "usurpation of monuments",
@@ -86483,27 +86393,15 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Nineteenth Dynasty of Egypt",
-    "Twentieth Dynasty of Egypt",
-    "Art of ancient Egypt",
-    "Giza pyramid complex",
-    "New Kingdom of Egypt"
-   ]
+   "manual": true
   },
   "eg-824": {
-   "answer": "topographical list",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "List of Egyptian deities",
-    "List of Theban tombs",
-    "List of ultras of Africa",
-    "TT34",
-    "List of ancient Egyptian royal consorts"
-   ]
+   "answer": "propaganda",
+   "title": "Propaganda",
+   "url": "https://en.wikipedia.org/wiki/Propaganda",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-825": {
    "answer": "netjer nefer",
@@ -86511,27 +86409,15 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Nome (Egypt)",
-    "Kemetism",
-    "Akhenaten",
-    "Nynetjer",
-    "Neferhetepes"
-   ]
+   "manual": true
   },
   "eg-826": {
-   "answer": "Egyptian kinship system",
+   "answer": "ancient Egyptian society",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Upper Egypt",
-    "Genetic history of Egypt",
-    "Ancient Egyptian race controversy",
-    "Ancient Egyptian religion",
-    "Mamluk Sultanate"
-   ]
+   "manual": true
   },
   "eg-827": {
    "answer": "gold of honour",
@@ -86539,54 +86425,37 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egypt",
-    "Mask of Tutankhamun",
-    "Guard of honour",
-    "Joseph (Genesis)",
-    "Order of the Virtues (Egypt)"
-   ]
+   "manual": true
   },
   "eg-828": {
-   "answer": "harvest scene",
+   "answer": "ancient Egyptian peasant",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Harvest festival",
-    "Egypt",
-    "Renenutet",
-    "Ancient Egypt",
-    "Ptolemaic Kingdom"
-   ]
+   "manual": true
   },
   "eg-829": {
-   "answer": "overseer of craftsmen",
+   "answer": "ancient Egyptian craftsman",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Ancient Egypt",
-    "Memphis, Egypt",
-    "Pepyankh the Middle",
-    "Ankhu",
-    "Meir, Egypt"
-   ]
+   "manual": true
   },
   "eg-830": {
    "answer": "meret",
-   "title": "Meret",
-   "url": "https://en.wikipedia.org/wiki/Meret",
-   "via": "answer",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-893": {
    "answer": "phonetic complement",
    "title": "Phonetic complement",
    "url": "https://en.wikipedia.org/wiki/Phonetic_complement",
-   "via": "glossary",
+   "via": "manual",
    "status": "ok",
    "manual": true
   },
@@ -86594,7 +86463,7 @@
    "answer": "determinative",
    "title": "Determinative",
    "url": "https://en.wikipedia.org/wiki/Determinative",
-   "via": "glossary",
+   "via": "manual",
    "status": "ok",
    "manual": true
   },
@@ -86602,18 +86471,16 @@
    "answer": "Coptic alphabet",
    "title": "Coptic script",
    "url": "https://en.wikipedia.org/wiki/Coptic_script",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Coptic alphabet",
+   "via": "manual",
+   "status": "ok",
    "manual": true
   },
   "eg-899": {
    "answer": "decipherment of Egyptian hieroglyphs",
    "title": "Decipherment of ancient Egyptian scripts",
    "url": "https://en.wikipedia.org/wiki/Decipherment_of_ancient_Egyptian_scripts",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Decipherment of Egyptian hieroglyphs",
+   "via": "manual",
+   "status": "ok",
    "manual": true
   },
   "eg-901": {

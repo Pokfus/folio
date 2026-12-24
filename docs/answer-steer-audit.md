@@ -303,6 +303,7 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-753 mummification → per-nefer (wh-214) — **decided Dec 2026: rewritten to mummification** (`docs/full-audits/eg-701-800.md`)
 - eg-764 Book of the Dead → Papyrus of Ani (wh-215) — **decided Dec 2026: rewritten to the Book of the Dead** (this line names it; eg-465 keeps the Greenfield Papyrus, its own subject; `docs/full-audits/eg-401-500.md`)
 - eg-791, eg-825 pharaoh → prenomen, netjer nefer (wh-209) — one of — **decided Dec 2026: eg-791 rewritten to pharaoh**; eg-825 keeps netjer nefer (`docs/full-audits/eg-701-800.md`)
+- eg-801–eg-900 (not on the first list): 53 lines steered to a narrow example — **rewritten to the plain term, Dec 2026**; every line, before and now, is in the table of `docs/full-audits/eg-801-900.md`
 - eg-901 papyrus → Prisse Papyrus (wh-208)
 
 ## C — unclear (reason undocumented, the line broad, or the cause mixed)

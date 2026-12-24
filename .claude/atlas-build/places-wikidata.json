@@ -89746,11 +89746,12 @@
     34.2198
    ],
    "classes": [
-    "Q6838244",
+    "Q199451",
     "Q797765",
-    "Q199451"
+    "Q6838244",
+    "Q10300916"
    ],
-   "label": "",
+   "label": "Giant Wild Goose Pagoda",
    "title": "Giant Wild Goose Pagoda"
   },
   "Q1159662": {
@@ -97945,7 +97946,7 @@
    ],
    "label": "Ipsos",
    "title": "Ipsus"
-   },
+  },
   "Q170062": {
    "coord": [
     19.02,
@@ -97969,6 +97970,22 @@
    ],
    "label": "Temple of Confucius, Qufu",
    "title": "Temple of Confucius, Qufu"
+  },
+  "Q43286": {
+   "coord": [
+    94.8042,
+    40.0372
+   ],
+   "classes": [
+    "Q9259",
+    "Q35509",
+    "Q839954",
+    "Q1497364",
+    "Q1497375",
+    "Q10300916"
+   ],
+   "label": "Mogao Caves",
+   "title": "Mogao Caves"
   }
  },
  "links": {
