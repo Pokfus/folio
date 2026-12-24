@@ -823,7 +823,7 @@ function scrimCheck() {
     check("the settings column fills the stage under its heading",
       near(s.grid.l, s.head.l, 2) && near(s.grid.r, s.head.r, 2), JSON.stringify(s));
     check("...pairing the cards into two columns when there is room", s.paired);
-    check("...with the theme picker and the danger zone spanning both", s.wideSpan);
+    check("...with Appearance and the danger zone spanning both", s.wideSpan);
     await page.close();
   }
   {
