@@ -20007,7 +20007,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Mozi": "c. 430 BCE",
 "Shen_Buhai": "d. 337 BCE",
 "Hui_Shi": "c. 313 BCE",
-"Xiping_Stone_Classics": "c. 175 – 183 CE",
+"Xiping_Stone_Classics": "175 – 183 CE",
 "Bai_Hu_Tong": "79 CE",
 "Wang_Bi": "226 – 249 CE",
 "Li_Ao": "c. 772 – 836 CE",
