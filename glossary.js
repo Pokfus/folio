@@ -24709,7 +24709,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Fayum_mummy_portraits": "c. 25–250 CE",
 "Soknopaiou_Nesos": "abandoned mid-3rd century CE",
 "Theophilus_I_of_Alexandria": "bishop 385–412 CE",
-"Byzantine_Egypt": "395–642 CE"
+"Byzantine_Egypt": "395–642 CE",
+"Birth_tusk": "c. 2150–1650 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -48766,8 +48767,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sacred_bull": ["religion","egypt","animal"],
 "Djed": ["religion","egypt","symbol","object"],
 "Scarab_(artifact)": ["religion","egypt","object","seal"],
-"Birth_tusk": ["object","magic","egypt","middle kingdom"],
-"Heka_(god)": ["deity","religion","magic","egypt"],
+"Birth_tusk": ["religion","egypt","object","magic"],
+"Heka_(god)": ["religion","egypt","deity","magic"],
 "Cippus_of_Horus": ["object","religion","magic","egypt"],
 "Papyrus_Chester_Beatty_III": ["text","religion","magic","egypt"],
 "Personal_piety": ["concept","religion","egypt","new kingdom"],

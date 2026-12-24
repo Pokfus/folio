@@ -5458,6 +5458,8 @@ window.TIMELINE_CLUES = {
   "eg-696": "a living home for gods",
   "eg-697": "pillar of stability",
   "eg-698": "beetle of the rising sun",
+  "eg-699": "ivory guard for mothers",
+  "eg-700": "magic as a god",
   "rm-801": "Roman rhetorical exercise",
   "rm-802": "Roman slave",
   "rm-803": "Roman sale of war captives",
