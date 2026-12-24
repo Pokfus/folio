@@ -23308,10 +23308,11 @@
   },
   "gr-674": {
    "answer": "Megalopolis",
-   "title": "Megalopolis",
-   "url": "https://en.wikipedia.org/wiki/Megalopolis",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Megalopolis, Greece",
+   "url": "https://en.wikipedia.org/wiki/Megalopolis,_Greece",
+   "via": "hand",
+   "status": "ok",
+   "manual": true
   },
   "gr-675": {
    "answer": "second battle of Mantinea",
