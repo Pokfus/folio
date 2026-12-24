@@ -841,8 +841,11 @@ Filled batch by batch, from the source each row names.
 | Uganda Railway: construction / Nairobi depot / reached the lake / Maasai moved / Koitalel killed | 1896 – 1901 / 1899 / 20 December 1901 / 1904 – 1905 / October 1905 CE | Jedwab; the Memoranda of 1902; Hughes; Ashly (`wh-850`) |
 | First Fleet: sailed / arrived / flag raised | 13 May 1787 / 18 – 20 January 1788 (Botany Bay) / 26 January 1788 (Sydney Cove) CE | Sturgess; Phillip's *Voyage* (`wh-853`; `wh-851`, `wh-852`, `wh-855`, `wh-856`, `wh-857` and `wh-860` are `undatable`) |
 | Treaty of Waitangi: signed / proclaimed (South Island) | 6 February 1840 / 21 May 1840 CE | the Waitangi Tribunal; Buick (`wh-854`) |
-| Immigration to Argentina: mass migration (by one study) | 1850 – 1913 CE | Droller and others (`wh-858`) |
-| War of the Pacific: fought / Chile lands / Treaty of Ancón / Bolivian truce | 1879 – 1884 / 14 February 1879 / 20 October 1883 / 4 April 1884 CE | Library of Congress; FRUS (`wh-859`) |
+| European emigration: estimate / recorded departures / Irish famine flight / US literacy test, quotas | 1860 – 1914 / 1846 – 1924 / 1845 – 1855 / 1917, 1921, 1924 CE | Strikwerda; Ferenczi; Ó Murchadha; Office of the Historian (`wh-856`) |
+| Overseas Chinese: Batavia massacre / Convention of Peking / US Exclusion Act / Qing ban ends | October 1740 / 24 October 1860 / 6 May 1882 / 1893 CE | Blussé (Leiden); treaty text; National Archives; Han (`wh-857`) |
+| Immigration to Argentina: Age of Mass Migration (convention of economic historians) / constitution / about 6 million Europeans | 1850 – 1913 / 1 May 1853 / roughly 1870 – 1930 CE | Pérez; Wallace; Maier (`wh-858`) |
+| War of the Pacific: Antofagasta seized / war declared / Lima entered / Treaty of Ancón / Bolivian truce / peace with Bolivia | 14 February 1879 / 5 April 1879 / 17 January 1881 / 20 October 1883 / 4 April 1884 / 1904 CE | Marini; Markham; Tacna-Arica award; FRUS (`wh-859`) |
+| Caudillo: Rosas first governor / fell; Páez leaves Gran Colombia; Santa Anna overthrown; Franco’s title ends with his death | 1829 / 1852; 1830; 1855; 1975 CE | Wallace; Roithmann; García Calderón; Lincoln Papers; SNL (`wh-860`) |
 | Mexican Revolution: rising called / Constitution / end (Library of Congress timeline) | 20 November 1910 / 5 February 1917 / 30 November 1920 CE | the Library of Congress; the Constitution (`wh-861`) |
 | Lei Áurea: signed | 13 May 1888 CE | the Senate's news agency; Fischer and Grinberg (`wh-862`) |
 | Qajar Iran: dynasty began (Bakhash) / crowned (Sykes) / constitution signed / deposed | 1794 / 1796 / 30 December 1906 / 31 October 1925 CE | Bakhash; Sykes (`wh-863`) |
@@ -1812,10 +1815,10 @@ wh-852: 5; 1830; 1913; 1999
 wh-853: 13; 1787; 18; 20; 1788; 26; 11
 wh-854: 6; 1840; 21; 500; 1975
 wh-855: 1775; 1883; 1950
-wh-856: 50; 1846; 1924; 1917; 1921
+wh-856: 1845; 1855; 50; 1846; 1924; 52; 1860; 1914; 1917; 1921
 wh-857: 1860; 6; 1882; 1893; 45
-wh-858: 1850; 1913; 1853; 25; 6
-wh-859: 14; 1879; 20; 1883; 4; 1884
+wh-858: 1850; 1913; 1853; 25; 6; 1870; 1930
+wh-859: 14; 1879; 17; 1881; 20; 1883; 4; 1884
 wh-860: 1829; 1852; 1975
 wh-861: 20; 1910; 5; 1917; 30; 1920; 1.9; 3.5
 wh-862: 13; 1888; 600,000
