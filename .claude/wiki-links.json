@@ -85531,11 +85531,12 @@
    "status": "ok"
   },
   "eg-791": {
-   "answer": "prenomen",
-   "title": "Prenomen (Ancient Egypt)",
-   "url": "https://en.wikipedia.org/wiki/Prenomen_(Ancient_Egypt)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "pharaoh",
+   "title": "Pharaoh",
+   "url": "https://en.wikipedia.org/wiki/Pharaoh",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-792": {
    "answer": "Window of Appearance",
