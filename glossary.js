@@ -21917,8 +21917,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "American_Anti-Imperialist_League": "1898–1920",
 "Roosevelt_Corollary": "1904",
 "Okie": "1930s",
-"1932_United_States_presidential_election": "1932",
-"First_100_days_of_Franklin_D._Roosevelt's_presidency": "1933",
+"1932_United_States_presidential_election": "8 November 1932",
+"First_100_days_of_Franklin_D._Roosevelt's_presidency": "9 March – 16 June 1933",
 "Emergency_Banking_Act_of_1933": "1933",
 "Fireside_chats": "1933–1944",
 "Civilian_Conservation_Corps": "1933–1942",
@@ -21931,7 +21931,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "National_Labor_Relations_Act_of_1935": "1935",
 "Congress_of_Industrial_Organizations": "1935–1955",
 "Flint_sit-down_strike": "1936–1937",
-"Second_New_Deal": "1935–1936",
+"Second_New_Deal": "1935–1938",
 "A.L.A._Schechter_Poultry_Corp._v._United_States": "1935",
 "Judicial_Procedures_Reform_Bill_of_1937": "1937",
 "Korematsu_v._United_States": "1944",
@@ -24752,7 +24752,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Murder_of_Parmenion": "330 BCE",
 "Achaean_League": "281/280 – 146 BCE",
 "Hall_of_Supreme_Harmony": "1420",
-"Altan_Khan": "1507 or 1508 – 1582"
+"Altan_Khan": "1507 or 1508 – 1582",
+"New_Deal": "1933–1938"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -31911,7 +31912,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Philippine–American_War": ["Philippine-American War"],
 "American_Anti-Imperialist_League": ["Anti-Imperialist League"],
 "Okie": ["Okies"],
-"First_100_days_of_Franklin_D._Roosevelt's_presidency": ["First Hundred Days"],
+"First_100_days_of_Franklin_D._Roosevelt's_presidency": ["First Hundred Days","Hundred Days of 1933"],
 "Emergency_Banking_Act_of_1933": ["Emergency Banking Act","Emergency Banking Relief Act"],
 "Fireside_chats": ["fireside chat","fireside chats","Fireside chat"],
 "National_Industrial_Recovery_Act_of_1933": ["National Industrial Recovery Act"],
@@ -36234,7 +36235,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "League_of_Corinth": ["Hellenic League of Philip II","Corinthian League"],
 "Cultural_Revolution": ["Great Proletarian Cultural Revolution"],
 "Murder_of_Parmenion": ["murder of Parmenion","killing of Parmenion","assassination of Parmenion","death of Parmenion"],
-"Philotas": ["Philotas son of Parmenion"]
+"Philotas": ["Philotas son of Parmenion"],
+"1932_United_States_presidential_election": ["Election of 1932","1932 election"],
+"Franklin_D._Roosevelt": ["FDR","Franklin Delano Roosevelt","Franklin Roosevelt"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -47635,7 +47638,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Panama_Canal": ["building","geography","history","engineering","panama"],
 "Roosevelt_Corollary": ["text","history","politics","diplomacy","imperialism"],
 "Okie": ["people","history","migration","great depression","united states"],
-"1932_United_States_presidential_election": ["event","history","politics","elections","united states"],
+"1932_United_States_presidential_election": ["event","history","politics","great depression","united states"],
 "First_100_days_of_Franklin_D._Roosevelt's_presidency": ["event","history","politics","new deal","united states"],
 "Emergency_Banking_Act_of_1933": ["text","law","history","banking","united states"],
 "Fireside_chats": ["text","history","politics","radio","united states"],
