@@ -834,10 +834,11 @@ Filled batch by batch, from the source each row names.
 | Boxer Rebellion: rising spreads / legations siege / Protocol signed | 1899 (first attacks 1898 by Perdue and Sebring) / 20 June – 14 August 1900 / 7 September 1901 | Klein; Perdue and Sebring; the Protocol (`wh-843`) |
 | Meiji Restoration: palace coup / Boshin War ended / domains ended | 3 January 1868 / June 1869 / 29 August 1871 | Wachutka; Nippon.com (`wh-844`) |
 | Zaibatsu: Mitsubishi’s first firm / Mitsui’s holding company / break-up plan approved | 1870 / 1909 / 6 November 1945 | Mitsubishi Electric; Okazaki; SCAPIN-244 (`wh-845`) |
-| First Sino-Japanese War: naval clash / war declared / treaty signed / powers' note | 25 July 1894 / 1 August 1894 / 17 April 1895 / 23 April 1895 CE | Morse; Zachmann (`wh-846`) |
-| Russo-Japanese War: fighting began / Tsushima / treaty signed | 8 February 1904 / 27 – 28 May 1905 / 5 September 1905 CE | Semenoff; the treaty text (`wh-847`; `wh-848` is `undatable`) |
-| Indian indenture system: first colony / abolished / Fiji cancelled | 1834 (Mauritius) / 12 March 1917 / 2 January 1920 CE | Lal; Hansard (`wh-849`) |
-| Uganda Railway: construction / reached the lake | 1896 – 1901 / 20 December 1901 CE | Jedwab; the Memoranda of 1902 (`wh-850`) |
+| First Sino-Japanese War: naval clash / war declared / Port Arthur taken / treaty signed / powers’ note | 25 July 1894 / 1 August 1894 / 21 November 1894 / 17 April 1895 / 23 April 1895 CE | JACAR; Morse; the treaty text; Zachmann (`wh-846`) |
+| Russo-Japanese War: fighting began / war declared / Port Arthur surrendered / Tsushima / treaty signed | 8 February 1904 (26 January Old Style) / 10 February 1904 / 2 January 1905 / 27 – 28 May 1905 / 5 September 1905 CE | Dower; Raichurkar; Kowner; the treaty text (`wh-847`) |
+| Cash crops: Virginia tobacco / Java’s forced system / Gold Coast leads in cocoa / cocoa hold-up | 1612 / 1830s – 1870s / 1911 / November 1937 – April 1938 CE | NPS; de Zwart and others; Amoah-Boampong (`wh-848`) |
+| Indian indenture system: first colony / banned / reopened / abolished / Fiji cancelled | 1834 (Mauritius) / 1838 / 1842 / 12 March 1917 / 2 January 1920 CE | Lal; National Archives; Hansard (`wh-849`) |
+| Uganda Railway: construction / Nairobi depot / reached the lake / Maasai moved / Koitalel killed | 1896 – 1901 / 1899 / 20 December 1901 / 1904 – 1905 / October 1905 CE | Jedwab; the Memoranda of 1902; Hughes; Ashly (`wh-850`) |
 | First Fleet: sailed / arrived / flag raised | 13 May 1787 / 18 – 20 January 1788 (Botany Bay) / 26 January 1788 (Sydney Cove) CE | Sturgess; Phillip's *Voyage* (`wh-853`; `wh-851`, `wh-852`, `wh-855`, `wh-856`, `wh-857` and `wh-860` are `undatable`) |
 | Treaty of Waitangi: signed / proclaimed (South Island) | 6 February 1840 / 21 May 1840 CE | the Waitangi Tribunal; Buick (`wh-854`) |
 | Immigration to Argentina: mass migration (by one study) | 1850 – 1913 CE | Droller and others (`wh-858`) |
@@ -1801,9 +1802,9 @@ wh-842: 11 January 1851; 19 March 1853; 19 July 1864; 20 to 30 million
 wh-843: 1898; 1899; 20 June – 14 August 1900; 7 September 1901; 450 million
 wh-844: 3 January 1868; June 1869; 29 August 1871; 261
 wh-845: 1870; 6 November 1945
-wh-846: 25; 1894; 16; 17; 1895
-wh-847: 8; 1904; 27; 28; 1905; 5
-wh-848: 1911; 1937; 1938
+wh-846: 25 July 1894; 16 September 1894; 17 April 1895
+wh-847: 8 February 1904; 27 – 28 May 1905; 5 September 1905
+wh-848: 1612; 1911; 1937; 1938
 wh-849: 1834; 12; 1917; 2; 1920; 1
 wh-850: 1896; 1901; 20; 940; 32,000
 wh-851: 1795; 1799; 29; 1864; 9; 1910; 63; 2010
