@@ -1616,10 +1616,10 @@ safe.
     eg-849  Dance in ancient Egypt
     eg-850  Hounds and jackals
     eg-851  Senet
-    eg-852  Throwstick
+    eg-852  Hunting and fishing
     eg-853  Hippopotamus
     eg-854  Cat
-    eg-855  Sycamore fig
+    eg-855  Ancient Egyptian garden
     eg-856  Nile boat
     eg-857  Desert road
     eg-858  Wag festival

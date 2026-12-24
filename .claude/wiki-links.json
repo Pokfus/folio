@@ -86020,44 +86020,41 @@
    "answer": "senet",
    "title": "Senet",
    "url": "https://en.wikipedia.org/wiki/Senet",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-852": {
-   "answer": "throwstick",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Egyptian faience",
-    "Djsr (arm with powerstick)",
-    "Throw stick (hieroglyph)",
-    "Department of Egyptian Antiquities of the Louvre",
-    "Hyksos"
-   ]
+   "answer": "hunting and fishing",
+   "title": "Hunting, fishing and animals in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Hunting,_fishing_and_animals_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-853": {
    "answer": "hippopotamus",
    "title": "Hippopotamus",
    "url": "https://en.wikipedia.org/wiki/Hippopotamus",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-854": {
    "answer": "cat",
-   "title": "Cat",
-   "url": "https://en.wikipedia.org/wiki/Cat",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Cats in ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Cats_in_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-855": {
-   "answer": "sycamore fig",
-   "title": "Ficus sycomorus",
-   "url": "https://en.wikipedia.org/wiki/Ficus_sycomorus",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Sycamore fig"
+   "answer": "ancient Egyptian garden",
+   "title": "Gardens of ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Gardens_of_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-856": {
    "answer": "Nile boat",

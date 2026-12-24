@@ -16676,7 +16676,9 @@ window.GLOSSARY = {
 "Dance_in_ancient_Egypt": "",
 "Nile_boat": "",
 "Desert_road": "",
-"Ancient_Egyptian_humour": ""
+"Ancient_Egyptian_humour": "",
+"Hunting_and_fishing": "",
+"Ancient_Egyptian_garden": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36333,7 +36335,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Dance_in_ancient_Egypt": ["ancient Egyptian dance","ancient Egyptian dancers"],
 "Nile_boat": ["Nile boats","ancient Egyptian boat","ancient Egyptian boats"],
 "Desert_road": ["desert roads","desert track","desert tracks","caravan road"],
-"Ancient_Egyptian_humour": ["ancient Egyptian humor","Egyptian humour","humour in ancient Egypt"]
+"Ancient_Egyptian_humour": ["ancient Egyptian humor","Egyptian humour","humour in ancient Egypt"],
+"Hunting_and_fishing": ["fishing and hunting","hunting and fishing in ancient Egypt"],
+"Ancient_Egyptian_garden": ["Egyptian garden in antiquity","ancient Egyptian gardens","gardens of ancient Egypt"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53371,7 +53375,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Dance_in_ancient_Egypt": ["practice","performance","religion","egypt"],
 "Nile_boat": ["object","transport","nile","egypt"],
 "Desert_road": ["place","transport","trade","egypt"],
-"Ancient_Egyptian_humour": ["concept","humour","art","egypt"]
+"Ancient_Egyptian_humour": ["concept","humour","art","egypt"],
+"Hunting_and_fishing": ["practice","food","animals","history","egypt"],
+"Ancient_Egyptian_garden": ["place","gardens","plants","history","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
