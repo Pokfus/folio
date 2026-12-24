@@ -147,6 +147,9 @@ const imgKey = (src) => {
     const figure = new URL(src).searchParams.get("id");
     if (figure) return figure.toLowerCase();
   }
+  // The Berlin coin cabinet serves every coin as vs_org.jpg / rs_org.jpg: the image number and side are the name.
+  const mk = /^https:\/\/ikmk\.smb\.museum\/mk-edit\/images\/(.+?)(?:\?|$)/.exec(src);
+  if (mk) return "ikmk/" + mk[1].toLowerCase();
   const seg = String(src).split("?")[0].split("/");
   if (seg.length > 5 && /^default\.\w+$/.test(seg[seg.length - 1])) return seg[seg.length - 5].toLowerCase();
   const name = /\/thumb\//.test(src) && seg.length > 1 ? seg[seg.length - 2] : seg[seg.length - 1];
