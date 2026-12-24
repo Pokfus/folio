@@ -1764,10 +1764,10 @@ safe.
     eg-979  ancient Egyptian astronomy
     eg-980  Egyptian civil calendar
     eg-981  Sothic cycle
-    eg-982  Decan
+    eg-982  decan
     eg-983  water clock
-    eg-984  unequal hours
-    eg-985  Ancient Egyptian medicine
+    eg-984  ancient Egyptian timekeeping
+    eg-985  ancient Egyptian medicine
     eg-986  swnw
     eg-987  Edwin Smith Papyrus
     eg-988  Ebers Papyrus

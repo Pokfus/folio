@@ -16715,7 +16715,8 @@ window.GLOSSARY = {
 "Ancient_Egyptian_column": "",
 "Rock-cut_temple": "",
 "Ancient_Egyptian_palace": "",
-"Ancient_Egyptian_geometry": ""
+"Ancient_Egyptian_geometry": "",
+"Ancient_Egyptian_timekeeping": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33127,11 +33128,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cubit": ["cubit","royal cubit","cubits"],
 "Egyptian_astronomy": ["ancient Egyptian astronomy","Egyptian astronomy"],
 "Ancient_Egyptian_calendar": ["Egyptian civil calendar","Egyptian calendar","ancient Egyptian calendar"],
-"Sothic_cycle": ["Sothic period","canicular year"],
-"Decan": ["decans"],
-"Water_clock": ["clepsydra","clepsydrae"],
+"Sothic_cycle": ["Sothic period","Canicular period","Sothic year cycle"],
+"Decan": ["decans","Egyptian decans","decanal star"],
+"Water_clock": ["clepsydra","water clocks","clepsydrae"],
 "Unequal_hours": ["seasonal hours","temporal hours","seasonal hour"],
-"Ancient_Egyptian_medicine": ["Egyptian medicine"],
+"Ancient_Egyptian_medicine": ["Egyptian medicine","medicine in ancient Egypt","pharaonic medicine"],
 "Edwin_Smith_Papyrus": ["Edwin Smith Surgical Papyrus","Smith Papyrus"],
 "Ebers_Papyrus": ["Papyrus Ebers"],
 "Splint_(medicine)": ["splints"],
@@ -36481,7 +36482,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_palace": ["Egyptian palace","royal palace of Egypt","per-aa"],
 "Lapis_lazuli": ["lapis lazuli","lapis"],
 "Bek_(sculptor)": ["Bek","Bak"],
-"Ancient_Egyptian_geometry": ["ancient Egyptian geometry","Egyptian geometry"]
+"Ancient_Egyptian_geometry": ["ancient Egyptian geometry","Egyptian geometry"],
+"Ancient_Egyptian_timekeeping": ["Egyptian timekeeping","Egyptian hours","timekeeping in ancient Egypt"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49351,11 +49353,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Cubit": ["measurement","mathematics","architecture"],
 "Egyptian_astronomy": ["egypt","astronomy","science"],
 "Ancient_Egyptian_calendar": ["egypt","calendar","time"],
-"Sothic_cycle": ["concept","astronomy","calendar","egypt"],
-"Decan": ["concept","astronomy","egypt","time"],
-"Water_clock": ["technology","science","time"],
+"Sothic_cycle": ["concept","astronomy","calendar","science","egypt"],
+"Decan": ["concept","astronomy","religion","science","egypt"],
+"Water_clock": ["technology","science","time","astronomy","history","egypt"],
 "Unequal_hours": ["concept","time","science"],
-"Ancient_Egyptian_medicine": ["practice","medicine","egypt"],
+"Ancient_Egyptian_medicine": ["practice","medicine","science","religion","society","egypt"],
 "Swnw": ["title","medicine","egypt"],
 "Edwin_Smith_Papyrus": ["text","medicine","egypt"],
 "Ebers_Papyrus": ["text","medicine","egypt"],
@@ -53558,7 +53560,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_column": ["egypt","architecture","object","temple"],
 "Rock-cut_temple": ["building","architecture","religion","egypt"],
 "Ancient_Egyptian_palace": ["building","architecture","government","egypt"],
-"Ancient_Egyptian_geometry": ["egypt","mathematics","science"]
+"Ancient_Egyptian_geometry": ["egypt","mathematics","science"],
+"Ancient_Egyptian_timekeeping": ["practice","time","science","astronomy","religion","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

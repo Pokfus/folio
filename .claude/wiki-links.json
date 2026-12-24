@@ -87063,11 +87063,12 @@
    "status": "ok"
   },
   "eg-984": {
-   "answer": "unequal hours",
-   "title": "Unequal hours",
-   "url": "https://en.wikipedia.org/wiki/Unequal_hours",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian timekeeping",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-985": {
    "answer": "ancient Egyptian medicine",
