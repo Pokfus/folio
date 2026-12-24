@@ -86642,18 +86642,12 @@
    "manual": true
   },
   "eg-921": {
-   "answer": "model letter",
+   "answer": "ancient Egyptian letter",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "K",
-    "Tau cross",
-    "Gimel",
-    "Amarna letter EA 10",
-    "Ancient Egypt"
-   ]
+   "manual": true
   },
   "eg-922": {
    "answer": "Calendar of Lucky and Unlucky Days",
@@ -86670,25 +86664,20 @@
    ]
   },
   "eg-923": {
-   "answer": "Onomasticon of Amenope",
-   "title": "Onomasticon of Amenope",
-   "url": "https://en.wikipedia.org/wiki/Onomasticon_of_Amenope",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-924": {
-   "answer": "House of Books",
+   "answer": "onomasticon",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "House of Knowledge",
-    "List of presidents of Egypt",
-    "Egypt",
-    "Freedom House",
-    "Ancient Egyptian architecture"
-   ]
+   "manual": true
+  },
+  "eg-924": {
+   "answer": "temple library",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-925": {
    "answer": "colophon",

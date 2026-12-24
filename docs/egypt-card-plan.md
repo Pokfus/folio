@@ -1693,10 +1693,10 @@ safe.
     eg-918  Lamentations of Isis and Nephthys
     eg-919  ancient Egyptian autobiography
     eg-920  ancient Egyptian royal inscription
-    eg-921  model letter
+    eg-921  ancient Egyptian letter
     eg-922  Calendar of Lucky and Unlucky Days
-    eg-923  Onomasticon of Amenope
-    eg-924  House of Books
+    eg-923  onomasticon
+    eg-924  temple library
     eg-925  colophon
     eg-926  papyrus roll
     eg-927  Demotic literature

@@ -16699,7 +16699,10 @@ window.GLOSSARY = {
 "Ancient_Egyptian_royal_inscription": "",
 "Ancient_Egyptian_hymn": "",
 "Papyrus_roll": "",
-"Demotic_literature": ""
+"Demotic_literature": "",
+"Ancient_Egyptian_letter": "",
+"Onomasticon": "",
+"Temple_library": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -33059,10 +33062,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Bakenkhonsu": ["Bakenkhons","Bekenkhons","Beknekhonsu","Bekenchons"],
 "Königsnovelle": ["king’s novel","royal novel","Konigsnovelle"],
 "Model_letter": ["model letters","epistolary teaching"],
-"Calendar_of_Lucky_and_Unlucky_Days": ["calendar of lucky and unlucky days","Papyrus Sallier IV"],
+"Calendar_of_Lucky_and_Unlucky_Days": ["calendar of lucky and unlucky days","calendars of lucky and unlucky days","Papyrus Sallier IV","hemerology","hemerologies"],
 "Onomasticon_of_Amenope": ["Onomasticon of Amenemope","Golénischeff Onomasticon"],
 "House_of_Books": ["Edfu library","library of Edfu"],
-"Colophon_(publishing)": ["colophons"],
+"Colophon_(publishing)": ["colophon","colophons"],
 "Inaros–Petubastis_cycle": ["Petubastis cycle","Inaros cycle","Inaros-Petubastis cycle","Struggle for the Armour of Inaros"],
 "Setne_Khamwas_and_Si-Osire": ["Second Tale of Setne Khamwas","Setne II","Si-Osire","Si-Osiri","Senosiris"],
 "Oracle_of_the_Potter": ["Potter’s Oracle","Potter's Oracle"],
@@ -36434,7 +36437,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_royal_inscription": ["ancient Egyptian royal inscription","ancient Egyptian royal inscriptions","Egyptian royal inscriptions","Egyptian royal inscription"],
 "Ancient_Egyptian_hymn": ["ancient Egyptian hymn","ancient Egyptian hymns","Egyptian hymn","Egyptian hymns"],
 "Papyrus_roll": ["papyrus roll","papyrus rolls","papyrus scroll","papyrus scrolls"],
-"Demotic_literature": ["Demotic literature","Demotic literary texts"]
+"Demotic_literature": ["Demotic literature","Demotic literary texts"],
+"Ancient_Egyptian_letter": ["ancient Egyptian letter","ancient Egyptian letters","Egyptian letter","Egyptian letters","model letter","model letters"],
+"Onomasticon": ["onomasticon","onomastica","Onomasticon of Amenope"],
+"Temple_library": ["temple library","temple libraries","House of Books","house of books"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49260,7 +49266,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Bakenkhonsu": ["person","religion","history","egypt","new kingdom"],
 "Königsnovelle": ["concept","literature","history","egypt"],
 "Model_letter": ["practice","writing","education","egypt"],
-"Calendar_of_Lucky_and_Unlucky_Days": ["text","religion","magic","egypt"],
+"Calendar_of_Lucky_and_Unlucky_Days": ["text","religion","magic","calendar","egypt"],
 "Onomasticon_of_Amenope": ["text","language","education","egypt"],
 "House_of_Books": ["building","religion","literature","egypt"],
 "Colophon_(publishing)": ["practice","writing","literature"],
@@ -53495,7 +53501,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_royal_inscription": ["text","history","politics","egypt"],
 "Ancient_Egyptian_hymn": ["text","literature","religion","egypt"],
 "Papyrus_roll": ["object","writing","technology","egypt"],
-"Demotic_literature": ["text","literature","culture","egypt"]
+"Demotic_literature": ["text","literature","culture","egypt"],
+"Ancient_Egyptian_letter": ["text","writing","communication","egypt"],
+"Onomasticon": ["text","language","education","writing"],
+"Temple_library": ["building","religion","writing","literature"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
