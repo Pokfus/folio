@@ -17400,31 +17400,6 @@
     "via": "add-place"
    }
   },
-  "pl:q430309": {
-   "name": "Đại Việt",
-   "kind": "region",
-   "sub": "",
-   "qid": "Q430309",
-   "at": [
-    105.84,
-    21.0375
-   ],
-   "within": "",
-   "aliases": [
-    "Dai Viet"
-   ],
-   "wiki": "Đại Việt",
-   "by": "migration",
-   "evidence": {
-    "classes": [
-     "Q417175",
-     "Q3024240"
-    ],
-    "via": "label",
-    "km": 4.3
-   },
-   "cards": 1
-  },
   "pl:q43105": {
    "name": "Mount Elbrus",
    "kind": "mountain",
@@ -26048,6 +26023,10 @@
   "pl:q751907": {
    "into": "city:1159149967",
    "reason": "Heian-kyō is the Heian-period name of Kyoto: one place, one set of cards (owner's decision e, 2026-10-17)"
+  },
+  "pl:q430309": {
+   "into": "pol:dai_viet_1800",
+   "reason": "The former region and the linked polity both identify Đại Việt (Q430309). Keep one registry entry for the same item, 1800 audit."
   }
  },
  "glossary": {

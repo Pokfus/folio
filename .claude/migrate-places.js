@@ -748,7 +748,7 @@ function run() {
     // now resolves to THROUGH THE REGISTRY (step 1, `via: places`) is still needed — without this the second run dropped every
     // row the first had written and the file oscillated (measured 2026-10-11: idempotence is this line)
     const needed = new Set([...topoById.keys()].concat(glossRes.filter((g) => g.r.id).map((g) => g.r.id)));
-    if (argv.includes("--keep-existing")) for (const id of Object.keys(rows)) needed.add(id);
+    if (argv.includes("--keep-existing")) for (const id of Object.keys(rows)) if (!X.into.has(id)) needed.add(id);
     for (const id of Object.keys(rows)) if (!rows[id].manual && !newRows[id] && !needed.has(id)) delete rows[id];
     /* 3b, decision 2 and the polis rule: a row's kind is what its classes give, recomputed every run — a row written by 3a from
        the first-match rule (an island that is also a tourist destination was a `site`) is corrected, and the old kind is kept as
@@ -768,6 +768,7 @@ function run() {
     const overlay = {};
     for (const [id, o] of Object.entries(spec.overlay || {})) if (needed.has(id)) overlay[id] = o;
     for (const [id, names] of X.aliases) {
+      if (id.startsWith("pol:")) continue;   // a region promoted to its polity already has the name in history.bin. The overlay can only name gazetteer rows.
       const row = rows[id];
       if (row) { row.aliases = unionNames(row.aliases, names.filter((n) => fold(n) !== fold(row.name))); if (foldedItems.get(id)) row.merged = unionItems(row.merged, foldedItems.get(id)); }
       else { const o = overlay[id] || (overlay[id] = { aliases: [], merged: [] }); o.aliases = unionNames(o.aliases, names.filter((n) => fold(n) !== fold(((reg.rows.get(id) || {}).name) || ""))); o.merged = unionItems(o.merged, foldedItems.get(id)); }

@@ -688,7 +688,7 @@ window.ATLAS_CARD_NEIGHBOURS = {"format":1,"layers":{"us-states":{"Alabama":["Fl
 "Kingdom of Portugal":["Kingdom of Spain"],
 "Portuguese possessions in Asia":["British Empire","Maratha Empire","Qing Dynasty"],
 "Portuguese possessions in America and Africa":["French Louisiana","Spanish colonies"],
-"Qajar Iran":["Durrani Empire","Emirate of Bukhara","Kingdom of Georgia","Ottoman Empire"],
+"Qajar Iran":["Durrani Empire","Emirate of Bukhara","Kingdom of Kartli-Kakheti","Ottoman Empire"],
 "Saint-Domingue":["Spanish colonies"],
 "Septinsular Republic":[],
 "Sikh Confederacy":["Durrani Empire","Mughal Empire","Sikh Empire"],
