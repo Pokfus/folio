@@ -23308,10 +23308,11 @@
   },
   "gr-674": {
    "answer": "Megalopolis",
-   "title": "Megalopolis",
-   "url": "https://en.wikipedia.org/wiki/Megalopolis",
-   "via": "glossary",
-   "status": "ok"
+   "title": "Megalopolis, Greece",
+   "url": "https://en.wikipedia.org/wiki/Megalopolis,_Greece",
+   "via": "hand",
+   "status": "ok",
+   "manual": true
   },
   "gr-675": {
    "answer": "second battle of Mantinea",
@@ -77246,11 +77247,11 @@
   },
   "us-663": {
    "answer": "cattle drive",
-   "title": "Droving",
-   "url": "https://en.wikipedia.org/wiki/Droving",
+   "title": "Cattle drives in the United States",
+   "url": "https://en.wikipedia.org/wiki/Cattle_drives_in_the_United_States",
    "via": "answer",
-   "status": "redirect-broader",
-   "from": "Cattle drive"
+   "status": "ok",
+   "manual": true
   },
   "us-664": {
    "answer": "cowboy",
