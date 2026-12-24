@@ -85882,10 +85882,10 @@
   },
   "eg-834": {
    "answer": "divorce",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
+   "title": "Divorce",
+   "url": "https://en.wikipedia.org/wiki/Divorce",
+   "via": "manual",
+   "status": "ok",
    "manual": true
   },
   "eg-835": {
@@ -85897,67 +85897,44 @@
    "manual": true
   },
   "eg-836": {
-   "answer": "Kemit",
+   "answer": "ancient Egyptian education",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Ancient Egyptian literature",
-    "Epistle",
-    "Mysteries of Osiris",
-    "François-Bernard Mâche"
-   ]
+   "manual": true
   },
   "eg-837": {
-   "answer": "beautiful name",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Egyptian hieroglyphs",
-    "Nofret",
-    "Cleopatra",
-    "Al Ahly SC",
-    "Nefermaat"
-   ]
+   "answer": "personal name",
+   "title": "Personal name",
+   "url": "https://en.wikipedia.org/wiki/Personal_name",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-838": {
-   "answer": "lit clos",
+   "answer": "ancient Egyptian house",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Louis de Paor",
-    "Observance of Christmas by country",
-    "Neymar",
-    "List of international airports by country",
-    "Galley"
-   ]
+   "manual": true
   },
   "eg-839": {
-   "answer": "niwt",
+   "answer": "ancient Egyptian town",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Thebes, Egypt",
-    "Outline of ancient Egypt",
-    "Upper Egypt",
-    "Townsite-city-region (hieroglyph)",
-    "Inebu-hedj"
-   ]
+   "manual": true
   },
   "eg-840": {
    "answer": "headrest",
-   "title": "Head restraint",
-   "url": "https://en.wikipedia.org/wiki/Head_restraint",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Headrest"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-841": {
    "answer": "ancient Egyptian cuisine",

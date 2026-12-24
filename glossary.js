@@ -16666,7 +16666,11 @@ window.GLOSSARY = {
 "Ancient_Egyptian_clothing": "",
 "Women_in_ancient_Egypt": "",
 "Ancient_Egyptian_marriage": "",
-"Divorce": ""
+"Divorce": "",
+"Ancient_Egyptian_education": "",
+"Personal_name": "",
+"Ancient_Egyptian_house": "",
+"Ancient_Egyptian_town": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36313,7 +36317,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_clothing": ["Egyptian clothing in antiquity","clothing in ancient Egypt","ancient Egyptian dress","ancient Egyptian costume"],
 "Women_in_ancient_Egypt": ["ancient Egyptian women","ancient Egyptian woman"],
 "Ancient_Egyptian_marriage": ["marriage in ancient Egypt","ancient Egyptian marriages","Egyptian marriage"],
-"Divorce": ["divorces","divorced"]
+"Divorce": ["divorces","divorced"],
+"Ancient_Egyptian_education": ["education in ancient Egypt","ancient Egyptian schooling"],
+"Personal_name": ["personal names"],
+"Ancient_Egyptian_house": ["ancient Egyptian houses"],
+"Ancient_Egyptian_town": ["ancient Egyptian towns"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53341,7 +53349,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_clothing": ["object","clothing","society","egypt","history"],
 "Women_in_ancient_Egypt": ["people","society","history","egypt","women"],
 "Ancient_Egyptian_marriage": ["practice","society","history","egypt","marriage"],
-"Divorce": ["practice","law","history","society","marriage"]
+"Divorce": ["practice","law","history","society","marriage"],
+"Ancient_Egyptian_education": ["concept","society","writing","history","egypt"],
+"Personal_name": ["concept","language","society","history","egypt"],
+"Ancient_Egyptian_house": ["building","architecture","society","history","egypt"],
+"Ancient_Egyptian_town": ["place","society","architecture","history","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

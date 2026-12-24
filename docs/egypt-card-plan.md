@@ -1600,10 +1600,10 @@ safe.
     eg-833  Ancient Egyptian marriage
     eg-834  Divorce
     eg-835  Sidelock of youth
-    eg-836  Kemit
-    eg-837  Beautiful name
-    eg-838  Lit clos
-    eg-839  Niwt
+    eg-836  Ancient Egyptian education
+    eg-837  Personal name
+    eg-838  Ancient Egyptian house
+    eg-839  Ancient Egyptian town
     eg-840  Headrest
     eg-841  Ancient Egyptian cuisine
     eg-842  Ancient Egyptian bread
