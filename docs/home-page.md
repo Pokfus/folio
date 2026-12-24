@@ -323,7 +323,7 @@ reading from "Tabular", the This week box and the active-deck rows from "Keys". 
   `SPARK_STUDY_ART` and a full-bleed 4:1 panorama at `spark/study/<id>.webp`. Match the rounded shapes
   and simple shading of Spark's chest and the layered scenery in `spark/history.svg`. Centre the
   subject about three quarters of the way across the scene and leave room around it for the phone
-  crop. Give each scene its own palette. The full scene stays visible without a horizontal fade.
+  crop. Give each scene its own palette. The scene darkens toward the left behind the title and counts.
   Text shadows and a shaded lower edge behind the phone counts keep the words legible. `test-review-decks.js` covers both layouts.
 - **The streak ribbon** (`streakRibbonHTML`) sits under the banner on every non-fresh page: a 3-column
   grid at every width (a flex row wrapped at desktop and looked broken), drawing **the current week
