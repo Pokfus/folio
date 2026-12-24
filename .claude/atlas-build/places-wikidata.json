@@ -97944,6 +97944,19 @@
    ],
    "label": "",
    "title": "Pannonia"
+  },
+  "Q339822": {
+   "coord": [
+    116.984,
+    35.5967
+   ],
+   "classes": [
+    "Q618618",
+    "Q1497364",
+    "Q10300916"
+   ],
+   "label": "Temple of Confucius, Qufu",
+   "title": "Temple of Confucius, Qufu"
   }
  },
  "links": {
