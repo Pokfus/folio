@@ -86100,8 +86100,9 @@
    "answer": "Heqanakht papyri",
    "title": "Heqanakht Papyri",
    "url": "https://en.wikipedia.org/wiki/Heqanakht_Papyri",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-862": {
    "answer": "oracle of Amenhotep I",
@@ -86109,78 +86110,71 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Amenhotep I",
-    "Memphis, Egypt",
-    "Ancient Egypt",
-    "Amenhotep (20th dynasty High Priest of Amun)",
-    "Aten"
-   ]
+   "manual": true
   },
   "eg-863": {
-   "answer": "Caromemphites",
+   "answer": "foreigners in ancient Egypt",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Carian language"
-   ]
+   "manual": true
   },
   "eg-864": {
-   "answer": "whyt",
+   "answer": "population of ancient Egypt",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Wardrobe of Mary, Queen of Scots",
-    "The Thumb"
-   ]
+   "manual": true
   },
   "eg-865": {
    "answer": "life expectancy",
    "title": "Life expectancy",
    "url": "https://en.wikipedia.org/wiki/Life_expectancy",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-866": {
-   "answer": "redistribution",
-   "title": "Redistribution (cultural anthropology)",
-   "url": "https://en.wikipedia.org/wiki/Redistribution_(cultural_anthropology)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian economy",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-867": {
-   "answer": "ard",
-   "title": "Ard (plough)",
-   "url": "https://en.wikipedia.org/wiki/Ard_(plough)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian agriculture",
+   "title": "Ancient Egyptian agriculture",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_agriculture",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-868": {
    "answer": "basin irrigation",
-   "title": "Surface irrigation",
-   "url": "https://en.wikipedia.org/wiki/Surface_irrigation",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Basin irrigation"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-869": {
-   "answer": "peret",
-   "title": "Peret",
-   "url": "https://en.wikipedia.org/wiki/Peret",
-   "via": "answer",
-   "status": "ok"
+   "answer": "farming year",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-870": {
    "answer": "shaduf",
    "title": "Shadoof",
    "url": "https://en.wikipedia.org/wiki/Shadoof",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Shaduf"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-871": {
    "answer": "basilike ge",

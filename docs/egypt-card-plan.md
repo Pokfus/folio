@@ -1627,16 +1627,16 @@ safe.
     eg-860  Ancient Egyptian humour
     eg-861  Heqanakht papyri
     eg-862  Oracle of Amenhotep I
-    eg-863  Caromemphites
-    eg-864  Whyt
+    eg-863  Foreigners in ancient Egypt
+    eg-864  Population of ancient Egypt
     eg-865  Life expectancy
 
 ### Land, trade and the economy — `eg-economy`
 
-    eg-866  Redistribution
-    eg-867  Ard
+    eg-866  Ancient Egyptian economy
+    eg-867  Ancient Egyptian agriculture
     eg-868  Basin irrigation
-    eg-869  Peret
+    eg-869  Farming year
     eg-870  Shaduf
     eg-871  Basilike ge
     eg-872  Satrap Stela

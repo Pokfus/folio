@@ -16678,7 +16678,11 @@ window.GLOSSARY = {
 "Desert_road": "",
 "Ancient_Egyptian_humour": "",
 "Hunting_and_fishing": "",
-"Ancient_Egyptian_garden": ""
+"Ancient_Egyptian_garden": "",
+"Foreigners_in_ancient_Egypt": "",
+"Population_of_ancient_Egypt": "",
+"Ancient_Egyptian_economy": "",
+"Ancient_Egyptian_farming_year": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22825,8 +22829,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Servant_statue": "c. 2500–1850 BCE",
 "Abutiu": "c. 2490–2180 BCE",
 "Soul_house": "c. 1950–1750 BCE",
-"Heqanakht_Papyri": "c. 1961–1917 BCE",
-"Oracle_of_Amenhotep_I": "c. 1295–1069 BCE",
+"Heqanakht_Papyri": "c. 1956–1911 BCE",
+"Oracle_of_Amenhotep_I": "first dated text c. 1194–1188 BCE",
 "Satrap_Stela": "311 BCE",
 "Tomb_of_Nebamun_and_Ipuky": "c. 1386 – 1330 BCE",
 "Gilukhipa": "c. 1390–1352 BCE",
@@ -32941,7 +32945,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Life_expectancy": ["life expectancy at birth"],
 "Redistribution_(cultural_anthropology)": ["redistribution","redistributive economy"],
 "Ard_(plough)": ["ard","scratch plough","scratch plow"],
-"Basin_irrigation": ["basin irrigation","flood-basin irrigation"],
+"Basin_irrigation": ["flood-basin irrigation"],
 "Season_of_the_Emergence": ["Peret","prt","Proyet"],
 "Shadoof": ["shaduf","shadouf","swape"],
 "Basilike_ge": ["basiliké gé"],
@@ -36337,7 +36341,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Desert_road": ["desert roads","desert track","desert tracks","caravan road"],
 "Ancient_Egyptian_humour": ["ancient Egyptian humor","Egyptian humour","humour in ancient Egypt"],
 "Hunting_and_fishing": ["fishing and hunting","hunting and fishing in ancient Egypt"],
-"Ancient_Egyptian_garden": ["Egyptian garden in antiquity","ancient Egyptian gardens","gardens of ancient Egypt"]
+"Ancient_Egyptian_garden": ["Egyptian garden in antiquity","ancient Egyptian gardens","gardens of ancient Egypt"],
+"Foreigners_in_ancient_Egypt": ["foreigners in Egypt","immigrants in ancient Egypt","resident foreigners in ancient Egypt"],
+"Population_of_ancient_Egypt": ["ancient Egypt’s population","ancient Egyptian population","population of Egypt in antiquity"],
+"Ancient_Egyptian_economy": ["Economy of ancient Egypt","Egyptian economy in antiquity","pharaonic economy"],
+"Ancient_Egyptian_farming_year": ["Egyptian farming year","Egyptian agricultural year","agricultural year of ancient Egypt"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49099,8 +49107,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Wag_festival": ["event","religion","festival","egypt"],
 "Head_cone": ["object","art","religion","egypt"],
 "Turin_Erotic_Papyrus": ["text","art","humour","egypt"],
-"Heqanakht_Papyri": ["text","history","society","economy","egypt"],
-"Oracle_of_Amenhotep_I": ["practice","religion","law","egypt"],
+"Heqanakht_Papyri": ["egypt","texts","letters","middle kingdom"],
+"Oracle_of_Amenhotep_I": ["egypt","religion","law","deir el-medina"],
 "Caromemphites": ["people","history","egypt","migration"],
 "Whyt": ["concept","society","geography","egypt"],
 "Life_expectancy": ["concept","demography","science","history"],
@@ -53377,7 +53385,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Desert_road": ["place","transport","trade","egypt"],
 "Ancient_Egyptian_humour": ["concept","humour","art","egypt"],
 "Hunting_and_fishing": ["practice","food","animals","history","egypt"],
-"Ancient_Egyptian_garden": ["place","gardens","plants","history","egypt"]
+"Ancient_Egyptian_garden": ["place","gardens","plants","history","egypt"],
+"Foreigners_in_ancient_Egypt": ["egypt","society","migration"],
+"Population_of_ancient_Egypt": ["egypt","population","society"],
+"Ancient_Egyptian_economy": ["concept","economy","history","egypt"],
+"Ancient_Egyptian_farming_year": ["concept","agriculture","calendar","egypt","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
