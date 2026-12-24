@@ -1089,15 +1089,15 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Seven Thousand Cadres Conference | 11 January – 7 February 1962; Liu 27 January; Mao 30 January; Deng 6 February | Liu Shaoqi, Selected Works 2, n. 189; marxists.org texts (`cnh-669`) |
 | Cultural Revolution (its data section) | Launched: 16 May 1966; Ended: October 1976; Party’s verdict: 27 June 1981; Deaths (est.): 500,000 to 8 million, estimates differ | the card’s sources (`cnh-670`) |
 | Cultural Revolution | 16 May 1966 (circular) – October 1976; Sixteen Points adopted 8 August 1966 | Circular; Peking Review; 1981 resolution (`cnh-670`) |
-| Red Guards (its data section) | Appeared: June 1966; First review: 18 August 1966; Last review: 26 November 1966 | the card’s sources (`cnh-671`) |
+| Red Guards (its data section) | Name adopted: 29 May 1966, by one member’s account; First rally: 18 August 1966; Last rally: 25 – 26 November 1966; Crowds: 11 million at eight rallies, official press count | the card’s sources (`cnh-671`) |
 | Red Guards: name adopted | 29 May 1966 (memoir); posters signed so by 2 June 1966 | Luo Xiaohai (`cnh-671`) |
 | First and last rallies | 18 August / 25–26 November 1966 | Peking Review 1966 no. 49 (`cnh-671`) |
-| Quotations from Chairman Mao Tse-tung (its data section) | First edition: 1 May 1964; Revised: 1 August 1965; Foreword: 16 December 1966; Withdrawn: 12 February 1979 | the card’s sources (`cnh-672`) |
+| Quotations from Chairman Mao Tse-tung (its data section) | First issued: 1 May 1964; Revised: 1 August 1965, with 427 extracts in 33 chapters; Copies: Just over 1 billion official volumes, 1966 – 1969, estimated; Withdrawn: 12 February 1979 | the card’s sources (`cnh-672`) |
 | Quotations: first edition / revised / foreword / withdrawn | 1 May 1964 / 1 August 1965 / 16 December 1966 / 12 February 1979 | agree with the table in china-chronology.md (`cnh-672`) |
-| Down to the Countryside Movement (its data section) | Mass phase: 1968 – 1980; Directive: 22 December 1968 | the card’s sources (`cnh-673`) |
+| Down to the Countryside Movement (its data section) | Mass phase: 1968 – 1980; Mao’s call: 22 December 1968; Sent: About 17 million; most estimates 17 – 20 million | the card’s sources (`cnh-673`) |
 | Down to the Countryside Movement | mass phase 1968–1980; directive printed 22 December 1968 | Xu, Fiskesjö (`cnh-673`) |
 | Entrance examinations restored | 1977 | Fiskesjö (`cnh-673`) |
-| Lin Biao (its data section) | Birth: 5 December 1907; Defence minister: 17 September 1959 – 13 September 1971; Named successor: 14 April 1969 (age 61); Death: 13 September 1971 (age 63) | the card’s sources (`cnh-674`) |
+| Lin Biao (its data section) | Birth: 5 December 1907; Defence minister: 17 September 1959 (age 51); Named successor: 14 April 1969 (age 61); Death: 13 September 1971 (age 63) | the card’s sources (`cnh-674`) |
 | Lin Biao: defence minister | 17 September 1959 | Peking Review 1959 no. 38 (also the Party chronicle) (`cnh-674`) |
 | Lin Biao named successor | 14 April 1969 | party constitution (`cnh-674`) |
 | Death | 13 September 1971, near Öndörkhaan | Party biography; SCMP (`cnh-674`) |
@@ -1113,7 +1113,7 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Boluan Fanzheng (its data section) | Began: October 1976; Debate opened: 11 May 1978; Third plenum: December 1978; Resolution: 27 June 1981 | the card’s sources (`cnh-679`) |
 | Boluan Fanzheng | October 1976 – 27 June 1981; truth article 11 May 1978; plenum 18 – 22 December 1978 | Teiwes and Sun; ANU Press 2018; the resolution (`cnh-679`) |
 | Chinese economic reform (its data section) | Third plenum: December 1978; Urban reform: October 1984; Market economy: November 1993 | the card’s sources (`cnh-680`) |
-| Reform and opening up | begins 18 – 22 December 1978; decision of 20 October 1984; plenum of 11 – 14 November 1993; no agreed end | ANU Press 2018; Deng 1984; communiqué 1993 (`cnh-680`) |
+| Reform and opening up | begins 18 – 22 December 1978; decision of 20 October 1984; plenum of 11 – 14 November 1993; no end date set in the sources read | ANU Press 2018; Deng 1984; communiqué 1993 (`cnh-680`) |
 | the Xiaogang pact / endorsed / terms lengthened / extended | December 1978 / 1982 / 1984 / 1993 | Deakin and Meng (`cnh-681`) |
 | the zones decided / the first four / Hainan | July 1979 / August – October 1980 / 1988 | Zeng (`cnh-682`) |
 | the open letter / abortions peaked / two children | 25 September 1980 / 1983 / 1 January 2016 | Xinhua; Mei and Jiang; Wang (`cnh-683`) |
@@ -1598,7 +1598,7 @@ cnh-616: 1886; 1928; 1949; 1976
 cnh-648: 1883; 1942; 1944; 1946
 cnh-674: 1907; 1959; 1969; 1971
 cnh-677: 1921; 1976; 1981; 2008
-cnh-678: 1904; 1920; 1926; 1978; 1997
+cnh-678: 1904; 1978; 1981; 1989; 1997
 cnh-733: 442; 466; 476; 490
 cnh-781: 1550; 1571; 1578
 cnh-805: 1521; 1578; 1595
