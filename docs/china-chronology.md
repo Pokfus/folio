@@ -1114,26 +1114,68 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Boluan Fanzheng | October 1976 – 27 June 1981; truth article 11 May 1978; plenum 18 – 22 December 1978 | Teiwes and Sun; ANU Press 2018; the resolution (`cnh-679`) |
 | Chinese economic reform (its data section) | Third plenum: 18 – 22 December 1978; Wider reform: 20 October 1984; Market economy: 14 November 1993; Growth: Over 9% a year on average (World Bank) | the card’s sources (`cnh-680`) |
 | Reform and opening up | begins 18 – 22 December 1978; decision of 20 October 1984; plenum of 11 – 14 November 1993; no end date set in the sources read | ANU Press 2018; Deng 1984; communiqué 1993 (`cnh-680`) |
-| the Xiaogang pact / endorsed / terms lengthened / extended | December 1978 / 1982 / 1984 / 1993 | Deakin and Meng (`cnh-681`) |
-| the zones decided / the first four / Hainan | July 1979 / August – October 1980 / 1988 | Zeng (`cnh-682`) |
-| the open letter / abortions peaked / two children | 25 September 1980 / 1983 / 1 January 2016 | Xinhua; Mei and Jiang; Wang (`cnh-683`) |
-| the 1989 protests began / martial law / the crackdown | 15 April / 20 May / 3 – 4 June 1989 | the Office of the Historian (`cnh-684`) |
-| the southern talks / circulated | 18 January – 21 February 1992 / 28 February 1992 | Deng; the party (`cnh-685`) |
-| the accession approved / joined | 10 November 2001 / 11 December 2001 | the WTO; the USTR (`cnh-686`) |
-| the towns opened / custody ended / the census day | 1984 / 1 August 2003 / 1 November 2020 | Chan; Amnesty; the NBS (`cnh-687`) |
-| the hukou: urban rules / national rules / reformed | 1951 / January 1958 / 24 July 2014 | Chan; the State Council (`cnh-688`) |
-| the Joint Declaration / the handover | 19 December 1984 / 1 July 1997 | the Joint Declaration (`cnh-689`) |
-| the Belt and Road announced / the official plan | September – October 2013 / 28 March 2015 | the NDRC (`cnh-690`) |
-| Taiwan ceded / the decree powers / the first civilian governor-general / Japanese rule ended | 17 April 1895 / March 1896 / October 1919 / 1945 | the NDL; Takekoshi; Goto (`cnh-691`) |
-| the surrender at Taipei / Retrocession Day restored | 25 October 1945 / 28 May 2025 | Yang; the Ministry of Justice (`cnh-692`) |
-| February 28: the spark / the rising / troops landed / the purge ended | 27 February / 28 February / 8 March / 16 May 1947 | the 228 Foundation (`cnh-693`) |
-| the White Terror (two countings) / the rebellion act / the compensation act | 1949 – 1987, or 1949 – 1992 / 21 June 1949 / 17 June 1998 | Li; the National Human Rights Museum (`cnh-694`) |
-| martial law declared / lifted | 20 May 1949 / 15 July 1987 | CNA (`cnh-695`) |
-| land reform / American aid | 1949 – 1953 / 1951 – 1965 | Duan; Jacoby (`cnh-696`) |
-| the Wild Lily sit-in / the conference / the seniors retired / the direct vote | 16 – 22 March 1990 / 28 June – 4 July 1990 / 31 December 1991 / March 1996 | the ICFT; Kuo and Chen; the CRS (`cnh-697`) |
-| cross-Strait: divided / the first summit / talks resumed / links cut | December 1949 / April 1993 / June 2008 / June 2016 | the CRS; the Taiwan Affairs Office (`cnh-698`) |
-| the identity survey began / the latest reading | 1992 / June 2026 | the Election Study Center (`cnh-699`) |
-| the Cairo declaration / the peace treaty signed / in force / the UN seat | 1943 / 8 September 1951 / 28 April 1952 / 25 October 1971 | the Cairo text; the treaty; the CRS (`cnh-700`) |
+| household responsibility system (its data section) | Secret pact: December 1978; Endorsed: 1 January 1982; 15-year terms: January 1984; 30 more years: 5 November 1993 | the card’s sources (`cnh-681`) |
+| Household contracts accepted by Document No. 1 | 1 January 1982 | Beijing Review 2007 no. 10; party chronicle 1982 (`cnh-681`) |
+| Contract term 15 years or more | January 1984 (party chronicle: 1 January 1984) | Davis et al. 1997 (`cnh-681`) |
+| Term extended a further 30 years | 5 November 1993 | party chronicle 1993 (`cnh-681`) |
+| special economic zone (its data section) | Decided: 15 July 1979; Zone law: 26 August 1980; Hainan added: 13 April 1988; Tax rate: 15%, against 30% for Chinese firms | the card’s sources (`cnh-682`) |
+| Decision to try special zones | 15 July 1979 | party chronicle 1979 (`cnh-682`) |
+| Name ‘special economic zone’ | 16 May 1980 | party chronicle 1980; CGTN (`cnh-682`) |
+| Guangdong zone regulations | 26 August 1980 | text of the regulations (`cnh-682`) |
+| Hainan province and zone | 13 April 1988 | Beijing Review 1988 no. 18 (`cnh-682`) |
+| one-child policy (its data section) | Open letter: 25 September 1980; Harshest year: 1983, with 14.4 million abortions; Two children: 1 January 2016; Births averted: 400 million, an official claim still disputed | the card’s sources (`cnh-683`) |
+| National Population and Family Planning Law | adopted 29 December 2001, in force 1 September 2002 | text at CECC (`cnh-683`) |
+| Three-child policy announced | 31 May 2021 | CECC 2022 (`cnh-683`) |
+| Tiananmen Square protests of 1989 (its data section) | Began: 15 April 1989; Martial law: 20 May 1989; Crackdown: 3 – 4 June 1989; Deaths: Hundreds to thousands; officially over 200 people | the card’s sources (`cnh-684`) |
+| Troops open fire on the way to the square | after 10 p.m., 3 June 1989 | Brown 2021, xxiii (`cnh-684`) |
+| southern tour (its data section) | Talks: 18 January – 21 February 1992; Circulated: 28 February 1992; Congress backing: 12 October 1992 | the card’s sources (`cnh-685`) |
+| Deng leaves Beijing | 17 January 1992 | Carter 2021 (`cnh-685`) |
+| Talks endorsed by the Politburo | 9–10 March 1992 | party chronicle 1992 (`cnh-685`) |
+| 14th Party Congress opens, socialist market economy | 12 October 1992 | party chronicle 1992 (`cnh-685`) |
+| Protocol on the Accession of the People's Republic of China (its data section) | Bid opened: 10 July 1986; Approved: 10 November 2001; Joined: 11 December 2001; Key promise: Trading rights for all enterprises within 3 years | the card’s sources (`cnh-686`) |
+| China and the WTO | applied to GATT 10 July 1986; US agreement 15 November 1999; approved 10 November 2001; signed 11 November; member 11 December 2001 | Lai; USTR; WTO (`cnh-686`) |
+| Chinese Taipei in the WTO | member 1 January 2002 | WTO (`cnh-686`) |
+| floating population (its data section) | Towns opened: 1984; Custody ended: 1 August 2003; 2020 census: 375.8 million people | the card’s sources (`cnh-687`) |
+| Floating population | 1984 town registration; 1985 temporary residence; census 1 November 2020: 375.8 million | Chan; NBS (`cnh-687`) |
+| Custody and repatriation | Sun Zhigang died 20 March 2003; rules adopted 18 June; in force 1 August 2003 | Amnesty; CECC (`cnh-687`) |
+| hukou (its data section) | Urban rules: 1951; National rules: 9 January 1958; Types abolished: 24 July 2014 | the card’s sources (`cnh-688`) |
+| Hukou | cities 1951; countryside 1955; national regulation 9 January 1958; opinion dated 24 July 2014, published 30 July 2014 | Chan; Chan and Zhang; State Council (`cnh-688`) |
+| handover of Hong Kong (its data section) | Agreement signed: 19 December 1984; Basic Law: 4 April 1990; Handover: 1 July 1997; Promise: Way of life unchanged for 50 years | the card’s sources (`cnh-689`) |
+| Joint Declaration | signed 19 December 1984; in force 27 May 1985; registered at the UN 12 June 1985 | CMAB (`cnh-689`) |
+| Handover | 1 July 1997 | Joint Declaration (`cnh-689`) |
+| Basic Law | adopted 4 April 1990 | 2014 white paper (`cnh-689`) |
+| National security law | passed 30 June 2020 | CRS (`cnh-689`) |
+| Belt and Road Initiative (its data section) | Land route: 7 September 2013; Sea route: 3 October 2013; Action plan: 28 March 2015; Members: Over 150 countries by June 2023, Beijing says | the card’s sources (`cnh-690`) |
+| Belt and Road | belt 7 September 2013, Astana; road 3 October 2013, Jakarta; plan 28 March 2015; Party constitution 24 October 2017 | speeches; NDRC; ANU Press (`cnh-690`) |
+| Government-General of Taiwan (its data section) | Ceded: 17 April 1895; Decree powers: March 1896; Civilian head: October 1919; Ended: 1945 | the card’s sources (`cnh-691`) |
+| Taiwan transferred to Japan | 2 June 1895 by document off Keelung | Takekoshi 12–14 (`cnh-691`) |
+| Den Kenjirō takes office | 29 October 1919 | Goto 2012, 530 (`cnh-691`) |
+| Musha | 27 October 1930 | Barclay 2021 (`cnh-691`) |
+| Retrocession Day (its data section) | Surrender: 25 October 1945; Holiday restored: 28 May 2025 | the card’s sources (`cnh-692`) |
+| Retrocession Day named | 1946 by the ROC government | Office of the President 2011 (`cnh-692`) |
+| Commemoration Day of Taiwan’s Restoration | voted 24 October 2025 | Xinhua (`cnh-692`) |
+| February 28 incident (its data section) | Spark: 27 February 1947; Uprising: 28 February 1947; Troops landed: 8 March 1947; Purge ended: 16 May 1947 | the card’s sources (`cnh-693`) |
+| February 28 incident | spark 27 February, landing 8 March, purge ended 16 May 1947 | Memorial Foundation of 228 (`cnh-693`) |
+| Lee Teng-hui’s apology | 1995 | Shih 2014 (President Lai’s 2026 speech puts a first apology in 1996) (`cnh-693`) |
+| White Terror (its data section) | Dated: 1949 – 1987; Also dated: 1949 – 1992; Rebellion act: 21 June 1949; Compensation act: 17 June 1998 | the card’s sources (`cnh-694`) |
+| White Terror | 1949–1987; to 1992 by the National Human Rights Museum; 1948–1991 on the government’s portal | Li; NHRM; taiwan.gov.tw (`cnh-694`) |
+| Statutes for the Punishment of Rebellion | passed 24 May, in force 21 June 1949, ended 22 May 1991 | NHRM (`cnh-694`) |
+| Martial law in Taiwan (its data section) | Declared: 20 May 1949; Lifted: 15 July 1987 | the card’s sources (`cnh-695`) |
+| Martial law in Taiwan | promulgated 19 May, in force 20 May 1949; proclaimed ended 14 July, lifted 15 July 1987 | NHRM; Taiwan Communiqué 31 (`cnh-695`) |
+| Kinmen and Matsu | last day 6 November 1992, so free of it from 7 November | redress Act (`cnh-695`) |
+| Taiwan Miracle (its data section) | Land reform: 1949 – 1953; Aid: 1951 – 1965 | the card’s sources (`cnh-696`) |
+| Taiwan aid | obligations ended 30 June 1965 | Jacoby evaluation (`cnh-696`) |
+| Kaohsiung Export Processing Zone | opened 3 December 1966 | UNIDO paper (`cnh-696`) |
+| Wild Lily student movement (its data section) | Sit-in: 16 – 22 March 1990; Conference: 28 June – 4 July 1990; Seniors retired: 31 December 1991; Direct vote: March 1996 | the card’s sources (`cnh-697`) |
+| J.Y. Interpretation No. 261 | 21 June 1990 | Kuo and Chen (`cnh-697`) |
+| National Affairs Conference | 28 June – 4 July 1990 | Taiwan Communiqué 45 (`cnh-697`) |
+| Cross-Strait relations (its data section) | Divided: December 1949; First summit: April 1993; Talks resumed: June 2008; Links cut: June 2016 | the card’s sources (`cnh-698`) |
+| Koo–Wang talks | 27 – 29 April 1993, Singapore | Ma Ying-jeou, 2012 (`cnh-698`) |
+| Ma–Xi meeting | 7 November 2015, Singapore | Office of the President (`cnh-698`) |
+| Taiwanese identity (its data section) | Series begins: 1992; Latest reading: June 2026 | the card’s sources (`cnh-699`) |
+| Taiwan identity survey (NCCU) | June 2026: 63.1 / 30.7 / 2.5 | Election Study Center (`cnh-699`) |
+| political status of Taiwan (its data section) | Declared: 1943; Peace signed: 8 September 1951; Peace in force: 28 April 1952; Seat changed: 25 October 1971 | the card’s sources (`cnh-700`) |
+| Cairo Declaration | text 26 November, released 1 December 1943 | FRUS d343 (`cnh-700`) |
 
 ## The imperial state, society and the peoples (the eighth hundred)
 
