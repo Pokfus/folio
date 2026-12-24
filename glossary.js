@@ -19327,7 +19327,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Chulalongkorn": "1868–1910",
 "Young_Turk_Revolution": "1908",
 "Transatlantic_telegraph_cable": "1858–1866",
-"American_entry_into_World_War_I": "1917",
+"American_entry_into_World_War_I": "6 April 1917",
 "Spanish_flu": "1918–1919",
 "Russian_Revolution": "1917",
 "Vladimir_Lenin": "1870–1924",

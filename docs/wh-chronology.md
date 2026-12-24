@@ -881,11 +881,12 @@ Filled batch by batch, from the source each row names.
 | Arab Revolt: began at Medina / at Mecca / Aqaba / Damascus | 5 June 1916 / 10 June 1916 / 6 July 1917 / 1 October 1918 CE | Hamm; the Library of Congress; Erickson; the Australian War Memorial (`wh-888`) |
 | Sykes–Picot Agreement: letters / made public in Britain / San Remo | 9 and 16 May 1916 / 26 November 1917 / April 1920 CE | Grey to Cambon; Donaldson; Loevy; the Library of Congress (`wh-889`) |
 | Balfour Declaration: approved / issued / in the mandate | 31 October 1917 / 2 November 1917 / 24 July 1922 CE | the letter; the Palestine Mandate; the Palestine Royal Commission (`wh-890`) |
-| American entry into the First World War: war message / war declared / draft law | 2 April 1917 / 6 April 1917 / 18 May 1917 CE | the National Archives; Wilson's address (`wh-891`) |
-| Armistice of 11 November 1918: talks began / signed (text) / signed (UK blog) / ceasefire | 8 November 1918 / 11 November 1918, 5 a.m. / 11 November 1918, 5:10 a.m. / 11 November 1918, 11 a.m. CE | FRUS; House of Commons; Finn (`wh-892`) |
-| Treaty of Versailles: signed / in force | 28 June 1919 / 10 January 1920 CE | the German Historical Museum (`wh-893`) |
-| League of Nations: came into being / dissolved | 10 January 1920 / 19 April 1946 CE | the UN Office at Geneva; the National WWII Museum (`wh-894`) |
-| Spanish flu: pandemic / deadliest wave | 1918 – 1919 / September – November 1918 CE | Taubenberger and Morens (`wh-895`) |
+| American entry into the First World War: war message / war declared / draft law | 2 April 1917 / 6 April 1917 / 18 May 1917 CE | Office of the Historian; Army Center of Military History (`wh-891`) |
+| Armistice of 11 November 1918: talks began / signed (text) / signed (Foreign Office Historians) / ceasefire | 8 November 1918 / 11 November 1918, 5:00 AM / 11 November 1918, 5:10 AM / 11 November 1918, 11:00 AM CE | FRUS; Finn (`wh-892`) |
+| Treaty of Versailles: signed / in force / reparations set | 28 June 1919 / 10 January 1920 / 27 April 1921 CE | the German Historical Museum; Luebke (`wh-893`) |
+| League of Nations: came into being / first Assembly / dissolution voted / dissolved | 10 January 1920 / 15 November 1920 / 18 April 1946 / 19 April 1946 CE | the UN Office at Geneva; FRUS, annotated Covenant (`wh-894`) |
+| Spanish flu: first wave / deadliest wave / third wave | from March 1918 / September–November 1918 / early 1919 CE | Taubenberger and Morens 2006 (`wh-895`) |
+| Spanish flu: deaths | about 17.4 million; at least 50, perhaps 100 million | Spreeuwenberg et al. 2018; Johnson and Mueller 2002, both through Roser (`wh-895`) |
 | Russian Revolution: began / tsar abdicated / Bolsheviks took power / Assembly closed | 23 February (Old Style) = 8 March / 2 March (Old Style) = 15 March / 25 October (Old Style) = 7 November 1917 / 6 January (Old Style) = 19 January 1918 CE | Wade; Rabinowitch; Nicholas II’s manifesto; Lenin’s decree (`wh-896`) |
 | Vladimir Lenin: born / head of government / Red Terror / died | 10 April (Old Style) = 22 April 1870 / 26 October (Old Style) = 8 November 1917 / 5 September 1918 / 21 January 1924 CE | Read; Reed; Frame; von Geldern (`wh-897`) |
 | Bolsheviks: split / Prague conference / took power / renamed | July – August 1903 / January 1912 / 25 October (Old Style) = 7 November 1917 / 8 March 1918 CE | Koenker; Coombs; Rabinowitch; the Seventh Congress (`wh-898`) |
@@ -1861,11 +1862,11 @@ wh-887: 24; April 1915; 27; May 1915; 1916; 664,000; 1.5
 wh-888: 5; June 1916; 10; 6; July 1917; 1; October 1918
 wh-889: 9; 16; May 1916; 26; November 1917; April 1920
 wh-890: 31; October 1917; 2; November 1917; 24; July 1922
-wh-891: 2; 1917; 4; 82; 6; 18
-wh-892: 8; 1918; 11; 5; 10; 00
+wh-891: 2; 1917; 4; 82; 6; 18; 116,516
+wh-892: 8; 1918; 11; 5; 10; 00; 11,000
 wh-893: 28; 1919; 10; 1920; 132; 1921; 100,000
-wh-894: 10; 1920; 19; 1946; 63
-wh-895: 1918; 1919; 500; 50
+wh-894: 10; 1920; 15; 19; 1946; 63; 60
+wh-895: 1918; 1919; 500; 17; 100; 50
 wh-896: 8 March 1917; 23 February; 15 March 1917; 2 March; 7 November 1917; 25 October; 19 January 1918; 6 January
 wh-897: 22 April 1870; 10 April; 8 November 1917; 5 September 1918; March 1921; 21 January 1924
 wh-898: 1903; January 1912; 7 November 1917; 25 October; 8 March 1918
