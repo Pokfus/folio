@@ -755,10 +755,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Aurelian: born / reigned / killed | c. 214 CE (or 215 CE) / 270 – 275 CE / 275 CE | `rm-563` |
 | the Aurelian Walls: begun / raised by Honorius | 271 CE / 401 – 403 CE | `rm-564` |
 | Probus: born / reigned / killed | 232 CE / 276 – 282 CE / 282 CE | `rm-565` |
-| the legionary: service terms fixed / rewards revised | 13 BCE / 5 CE | `rm-646` |
+| the legionary: service fixed at 16 years / 12,000 sesterces after 20 years | 13 BCE / 5 CE (both Cassius Dio; 25 years or more in practice) | `rm-646` |
 | the sacramentum: the Upper German legions refuse Galba | 1 January 69 CE | `rm-648` |
-| legionary pay: the mutineers' rate | 14 CE | `rm-649` |
-| military diplomas: the Malpas diploma / the Chesters diploma / the last auxiliary diplomas | 19 January 103 CE / 145 or 146 CE / 203 CE | `rm-650` |
+| legionary pay: first paid (tradition) / the mutineers' rate / Domitian's fourth instalment / Severus's rise | 406 BCE / 14 CE / 84 CE (after the Chatti victory of 83) / 197 CE | `rm-649` |
+| military diplomas: earliest known (fleet) / the Malpas diploma / auxiliaries' children excluded / last auxiliary / last of all (praetorian) | 52 CE / 19 January 103 CE / c. 140 CE / 203 CE / 306 CE | `rm-650` |
 | the vigiles: founded / still attested | 6 CE / 362 CE | `rm-654` |
 | the standing fleets (Starr's frame) | 31 BCE – 324 CE | `rm-655` |
 | the fleet at Misenum: founded (one estimate; no firm evidence) / defected / the rescue voyage | c. 27 – 15 BCE / 69 CE / 79 CE | `rm-656` |
@@ -951,6 +951,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
 | the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| the sacramentum: two Upper Rhine legions (the Fourth and Twenty-second) refuse it to Galba / go over to Vitellius | 1 January / 3 January 69 CE | `rm-648` |
+| the dilectus: forced levy after the Varus disaster (Cassius Dio) | 9 CE | `rm-647` |
 | the scutum: adopted (one reconstruction) / the Dura-Europos shield | by c. 400 BCE / c. 256 CE | `rm-659` |
 | the legions: 28 under Augustus, 25 after the loss of three with Varus | 9 CE | `rm-641`, `rm-642` |
 | the Altar of Victory: statue set up / first removed / removed by Gratian / Symmachus’ plea | 29 BCE / 357 CE / 382 CE / 384 CE (Eugenius’ restoration, 393, is disputed) | `rm-607` |
@@ -1637,9 +1639,10 @@ rm-642: 23
 rm-643: 206
 rm-645: 206
 rm-646: 13; 5
+rm-647: 9
 rm-648: 216; 69
-rm-649: 14
-rm-650: 103; 145; 146; 203
+rm-649: 406; 84
+rm-650: 52; 140; 203
 rm-651: 171; 212
 rm-652: 89
 rm-654: 6; 205; 362
