@@ -16673,7 +16673,10 @@ window.GLOSSARY = {
 "Ancient_Egyptian_town": "",
 "Cosmetics": "",
 "Ancient_Egyptian_jewellery": "",
-"Dance_in_ancient_Egypt": ""
+"Dance_in_ancient_Egypt": "",
+"Nile_boat": "",
+"Desert_road": "",
+"Ancient_Egyptian_humour": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36327,7 +36330,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_town": ["ancient Egyptian towns"],
 "Cosmetics": ["ancient Egyptian cosmetics"],
 "Ancient_Egyptian_jewellery": ["ancient Egyptian jewelry","Egyptian jewellery","Egyptian jewelry"],
-"Dance_in_ancient_Egypt": ["ancient Egyptian dance","ancient Egyptian dancers"]
+"Dance_in_ancient_Egypt": ["ancient Egyptian dance","ancient Egyptian dancers"],
+"Nile_boat": ["Nile boats","ancient Egyptian boat","ancient Egyptian boats"],
+"Desert_road": ["desert roads","desert track","desert tracks","caravan road"],
+"Ancient_Egyptian_humour": ["ancient Egyptian humor","Egyptian humour","humour in ancient Egypt"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53362,7 +53368,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_town": ["place","society","architecture","history","egypt"],
 "Cosmetics": ["object","daily life","science","history"],
 "Ancient_Egyptian_jewellery": ["object","art","craft","egypt"],
-"Dance_in_ancient_Egypt": ["practice","performance","religion","egypt"]
+"Dance_in_ancient_Egypt": ["practice","performance","religion","egypt"],
+"Nile_boat": ["object","transport","nile","egypt"],
+"Desert_road": ["place","transport","trade","egypt"],
+"Ancient_Egyptian_humour": ["concept","humour","art","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

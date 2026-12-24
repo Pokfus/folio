@@ -86060,25 +86060,20 @@
    "from": "Sycamore fig"
   },
   "eg-856": {
-   "answer": "baris",
-   "title": "Baris (ship)",
-   "url": "https://en.wikipedia.org/wiki/Baris_(ship)",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-857": {
-   "answer": "Abu Ballas Trail",
+   "answer": "Nile boat",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Abu Ballas",
-    "Cave of Swimmers",
-    "Cave of Beasts",
-    "Deaths in October 2023",
-    "List of Stone Age art"
-   ]
+   "manual": true
+  },
+  "eg-857": {
+   "answer": "desert road",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-858": {
    "answer": "Wag festival",
@@ -86086,31 +86081,23 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Festival of the Dead",
-    "Amazon (company)",
-    "Joann Fletcher",
-    "18th Venice International Film Festival",
-    "2014 Cannes Film Festival"
-   ]
+   "manual": true
   },
   "eg-859": {
    "answer": "head cone",
    "title": "Head cone",
    "url": "https://en.wikipedia.org/wiki/Head_cone",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-860": {
-   "answer": "Turin Satirical-Erotic Papyrus",
+   "answer": "ancient Egyptian humour",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Turin Erotic Papyrus",
-    "List of papyri from ancient Egypt"
-   ]
+   "manual": true
   },
   "eg-861": {
    "answer": "Heqanakht papyri",

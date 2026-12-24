@@ -1620,11 +1620,11 @@ safe.
     eg-853  Hippopotamus
     eg-854  Cat
     eg-855  Sycamore fig
-    eg-856  Baris
-    eg-857  Abu Ballas Trail
+    eg-856  Nile boat
+    eg-857  Desert road
     eg-858  Wag festival
     eg-859  Head cone
-    eg-860  Turin Satirical-Erotic Papyrus
+    eg-860  Ancient Egyptian humour
     eg-861  Heqanakht papyri
     eg-862  Oracle of Amenhotep I
     eg-863  Caromemphites
