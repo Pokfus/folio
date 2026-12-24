@@ -85443,18 +85443,12 @@
    "manual": true
   },
   "eg-781": {
-   "answer": "Leopold-Amherst Papyrus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Papyrus Leopold II",
-    "Amherst papyri",
-    "List of papyri from ancient Egypt",
-    "Elephantine papyri and ostraca",
-    "William Tyssen-Amherst, 1st Baron Amherst of Hackney"
-   ]
+   "answer": "tomb robbery",
+   "title": "Grave robbery",
+   "url": "https://en.wikipedia.org/wiki/Grave_robbery",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-782": {
    "answer": "coffin reuse",
@@ -85478,22 +85472,20 @@
    "status": "ok"
   },
   "eg-784": {
-   "answer": "Pott's disease",
-   "title": "Pott's disease",
-   "url": "https://en.wikipedia.org/wiki/Pott's_disease",
-   "via": "answer",
-   "status": "ok"
+   "answer": "tuberculosis",
+   "title": "Tuberculosis",
+   "url": "https://en.wikipedia.org/wiki/Tuberculosis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-785": {
-   "answer": "djeret",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Pabasa",
-    "Arqamani"
-   ]
+   "answer": "mourning",
+   "title": "Mourning",
+   "url": "https://en.wikipedia.org/wiki/Mourning",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-786": {
    "answer": "letters to the dead",

@@ -16639,7 +16639,10 @@ window.GLOSSARY = {
 "Mortuary_cult": "",
 "Scenes_of_daily_life": "",
 "Grave_goods": "",
-"Tomb_model": ""
+"Tomb_model": "",
+"Tomb_robbery": "",
+"Tuberculosis": "",
+"Mourning": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36239,7 +36242,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mortuary_cult": ["mortuary cult","mortuary cults","funerary cult","funerary cults"],
 "Scenes_of_daily_life": ["scenes of daily life","daily life scenes","daily-life scenes","scene of daily life"],
 "Grave_goods": ["grave goods","burial goods","funerary goods"],
-"Tomb_model": ["tomb models","funerary model","funerary models","wooden tomb model","wooden tomb models"]
+"Tomb_model": ["tomb models","funerary model","funerary models","wooden tomb model","wooden tomb models"],
+"Tomb_robbery": ["tomb robbery","tomb robberies","tomb robbers","tomb robber","grave robbery","grave robbers"],
+"Tuberculosis": ["tuberculosis","TB","tubercular","tuberculous"],
+"Mourning": ["mourning","mourner","mourners","professional mourners","hired mourners","mourning women"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53240,7 +53246,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Mortuary_cult": ["religion","history","egypt","death"],
 "Scenes_of_daily_life": ["art","history","egypt","religion"],
 "Grave_goods": ["object","history","religion","death"],
-"Tomb_model": ["object","religion","art","egypt","china"]
+"Tomb_model": ["object","religion","art","egypt","china"],
+"Tomb_robbery": ["practice","crime","history","egypt","death"],
+"Tuberculosis": ["concept","medicine","science","history"],
+"Mourning": ["practice","religion","history","death"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
