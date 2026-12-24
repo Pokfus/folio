@@ -749,29 +749,34 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Medea: Staged | 431 BCE (archon Pythodorus; third prize) | Markus Dubischar, review of Euripides: Medea, by William Allan, Bryn Mawr Classical… (`gr-601`) |
-| Bacchae: Staged | c. 405 BCE (posthumous; Euripides died 406 BCE) | Michael R. Halleran, review of Euripides: Bacchae, by William Allan and Laura Swift, Bryn… (`gr-602`) |
-| Trojan Women: Staged | 415 BCE (City Dionysia of 416/5; Melos winter 416/415; Sicilian expedition sailed 415 BCE) | Melissa Funke, review of Euripides: Troades, by David Kovacs, Bryn Mawr Classical Review… (`gr-603`) |
-| Hippolytus: Produced | 428 BCE (archon Epameinon 429/428; first prize) | Gilbert Norwood, Greek Tragedy (London: Methuen, 1920), 205–8 and 214–15, Project… (`gr-604`) |
-| satyr play: Pratinas (Suda) | 500 – 497 BCE (70th Olympiad) | Suda pi 2230, s.v. “Pratinas,” trans. Elizabeth Vandiver, Suda On Line (`gr-605`) |
-| Old Comedy: Flourished | 458 – 404 BCE | Charles Peter Mason, “Comoedia,” in A Dictionary of Greek and Roman Antiquities, ed.… (`gr-606`) |
-| Old Comedy: Oldest surviving | 425 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897),… (`gr-606`) |
-| Aristophanes: First play | 427 BCE | [G. E. L. C.], “Aristophanes,” in A Dictionary of Greek and Roman Biography and… (`gr-607`) |
-| Aristophanes: Last surviving | 388 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897),… (`gr-607`) |
-| Aristophanes: Plays | Banqueters 427, Babylonians 426, Acharnians 425, Knights 424, Clouds 423, Wasps 422, Peace 421, Birds 414, Lysistrata and Thesmophoriazusae 411, Frogs 405, Ecclesiazusae 392, Wealth 388 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897), chronological table (`gr-607`) |
-| Clouds: Staged | 423 BCE | Alan H. Sommerstein, review of Aristophanes and the Cloak of Comedy: Affect, Aesthetics,… (`gr-608`) |
-| Lysistrata: Staged | 411 BCE | Peter Thonemann, “Lysimache and Lysistrata,” Journal of Hellenic Studies 140 (2020):… (`gr-609`) |
-| Frogs: Staged | 405 BCE | Carlo Ferdinando Russo, “The Revision of Aristophanes’ Frogs,” Greece & Rome 13, no. 1… (`gr-610`) |
-| Birds: Produced | 414 BCE | Benjamin Bickley Rogers, The Birds of Aristophanes (London: George Bell and Sons, 1906),… (`gr-611`) |
-| Theatre of Dionysus: Earth banks | c. 499 BCE | Roy C. Flickinger, The Greek Theater and Its Drama, 2nd ed. (Chicago: University of… (`gr-612`) |
-| Theatre of Dionysus: Lycurgus’ term | 338 – 326 BCE | A. E. Haigh, The Attic Theatre: A Description of the Stage and Theatre of the Athenians,… (`gr-612`) |
-| choregos: Tripod prizes | from c. 508 BCE (Csapo) | Eric Csapo, “Choregic Dedications and What They Tell Us about Comic Performance in the… (`gr-616`) |
-| choregos: Earliest record | the Fasti's first preserved entry 473/472 BCE | Stephen D. Lambert, review of Inscriptional Records for the Dramatic Festivals in Athens:… (`gr-616`) |
-| choregos: Agonothesia | first attested 307/306 BCE; liturgical choregia gone by then (Csapo); about 316 BCE (Ackermann and Sarrazanas) | Delphine Ackermann and Clément Sarrazanas, “The Abolition of the Liturgical Chorēgia and… (`gr-616`) |
-| Xenophon | Born 430 BCE (IEP); c. 427 BCE (Lee 2005) (prose only) | Eve A. Browning, “Xenophon,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-619`) |
-| Xenophon: Cunaxa | 401 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-619`) |
-| Xenophon | Died 354 BCE (IEP); around 355 BCE (Lee 2005) (prose only) | Eve A. Browning, “Xenophon,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-619`) |
-| Hellenica | Covers 411 – 362 BCE | Eve A. Browning, “Xenophon,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-620`) |
+| Medea: Staged | 431 BCE (archon Pythodorus; third behind Euphorion and Sophocles) | Meccariello 2026, n. 6 (hypothesis); Norwood 1920 (`gr-601`) |
+| Bacchae: Staged | c. 405 BCE (probably 405, City Dionysia; Euripides died 406 BCE; first prize) | Perris and Mac Góráin 2020; Norwood 1920 (`gr-602`) |
+| Trojan Women: Staged | 415 BCE (City Dionysia; second prize behind Xenocles; Melos fell in winter 416/415 BCE) | Norwood 1920; Funke 2020 (`gr-603`) |
+| Hippolytus: Staged | 428 BCE (first prize; the second version) | Norwood 1920; Bierl 2020 (`gr-604`) |
+| Satyr play: Pratinas competes, in the Suda | 500 – 497 BCE (70th Olympiad; not a proven date for the first satyr play) | Suda pi 2230; Coo and Uhlig 2019 (`gr-605`) |
+| Old Comedy | first contest for comic poets 486 BCE; oldest surviving play Acharnians, Lenaea 425 BCE; last surviving play of Aristophanes Wealth, 388 BCE | Scott; Heath 1990; Zagari 2018 (`gr-606`) |
+| Aristophanes | born c. 450 – 444 BCE and died c. 386 BCE, both estimates; first play Banqueters 427 BCE; Acharnians 425, Knights 424, Clouds 423, Wasps 422, Peace 421, Birds 414, Lysistrata and Thesmophoriazusae 411, Frogs 405, Ecclesiazusae 390s, Wealth 388 BCE | Hall 2018; Nails and Monoson 2022; Heath 1990; Hunt 2024; Walin 2012 (`gr-607`) |
+| Clouds (play) | first staged at the City Dionysia of 423 BCE; revised a few years later, year uncertain, and not staged again as far as is known | Hunt 2024; Heath 1990; Nails and Monoson 2022 (`gr-608`) |
+| Lysistrata (play) | staged 411 BCE, probably at the Lenaea in late winter; a minority prefer the City Dionysia | Thonemann 2020; Hunt 2024 (`gr-609`) |
+| Frogs (play) | staged at the Lenaea early in 405 BCE, first prize; staged again at an uncertain date | Agócs 2009; Lewis 2023; Schmitz 2023 (`gr-610`) |
+| Birds (Aristophanes) | 414 BCE, City Dionysia, second prize | Rogers 1906; Dunbar 1996 (`gr-611`) |
+| Theatre of Dionysus | wooden benches early 5th c. BCE or before; stone c. 350–320 BCE | Pöhlmann 2020; Papastamati-von Moock 2020 (`gr-612`) |
+| Collapse of the benches | 70th Olympiad, 500–496 BCE | Suda pi 2230 (`gr-612`) |
+| Theatre of Epidaurus | probably early 3rd century BCE; upper tier c. 170 BCE | Frederiksen 2000 (`gr-613`) |
+| Skene | certain by 458 BCE (Oresteia); stone from c. 350 BCE | McNamara 2017; Paga 2026 (`gr-614`) |
+| Thespis’ linen masks | 61st Olympiad, 536/5–533/2 BCE, by tradition | Suda theta 282 (`gr-615`) |
+| Choregos: tripod prize | c. 508 BCE | Csapo 2016, 252 (`gr-616`) |
+| Choregos: speaker's tragic chorus | 411/410 BCE, 3,000 drachmas | Lysias 21.1 (`gr-616`) |
+| Monument of Lysicrates | 335/334 BCE | IG II³ 4, 460, Attic Inscriptions Online (`gr-616`) |
+| Choregos: abolished | c. 316 BCE (one study); agonothesia first attested 307/306 BCE | Ackermann and Sarrazanas 2020 (`gr-616`) |
+| Historiē | undated; 5th century BCE in Herodotus, 4th century BCE in Aristotle | Herodotus 1.1; Aristotle, Poetics 1451b (`gr-617`) |
+| Ktēma es aei | undated; late 5th century BCE at the earliest, the year of writing unknown | Thucydides 1.22 (`gr-618`) |
+| Xenophon: born | c. 430 – 425 BCE, a modern estimate (no age given) | Sanders 2025, 978 n. 14; Lee 2005 has c. 427 (`gr-619`) |
+| Xenophon: march with Cyrus’ Greeks | 401 – 399 BCE | Lee 2005 (`gr-619`) |
+| Xenophon: exile | in the 390s BCE, 399 or 394 on the usual views | Stanke, BMCR 2006.05.46; Lee 2005 (`gr-619`) |
+| Xenophon: died | c. 355 BCE or later, year unknown; Diogenes Laertius 2.56 implies 360/359 BCE, too early for his work on revenues | Lee 2005; Flower 2017 (`gr-619`) |
+| Hellenica: covers | 411 – 362 BCE | Xenophon, Hellenica 1.1.1, 7.5.27; Diodorus 13.42, 15.89 (`gr-620`) |
+| Hellenica: 6.4.37 written | after 358 BCE (Tisiphonus ruling at Pherae) | Xenophon, Hellenica 6.4.37 with Brownson’s note (`gr-620`) |
 | Anabasis: Marched | 401 – 399 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-621`) |
 | Anabasis: Cunaxa | 401 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-621`) |
 | Anabasis: Reached the sea | 400 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-621`) |
@@ -1999,17 +2004,18 @@ gr-601: 431
 gr-602: 405
 gr-603: 415
 gr-604: 428
-gr-605: 500; 497
-gr-606: 458; 404; 425
-gr-607: 427; 388
+gr-605: 500
+gr-606: 486; 425
+gr-607: 427
 gr-608: 423
 gr-609: 411
 gr-610: 405
 gr-611: 414
-gr-612: 499; 338; 326
-gr-616: 508; 473; 307
-gr-619: 401
-gr-620: 411; 362
+gr-612: 500; 350
+gr-614: 458; 350
+gr-616: 508; 411; 316; 307
+gr-619: 430; 401; 355
+gr-620: 411; 358
 gr-621: 401; 399; 400
 gr-623: 490; 444; 420
 gr-624: 483; 427; 375
