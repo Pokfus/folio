@@ -1254,6 +1254,17 @@
     "us-773": ["Savanna"], "us-775": ["Savanna"], "us-778": ["United_States_House_of_Representatives"], "us-779": ["United_States_Congress"],
     "us-780": ["Indian_reservation"], "us-782": ["Anderson_shelter"], "us-784": ["Wall_Street"], "us-788": ["Hostis", "Untouchability"],
     "us-791": ["Chōnin"], "us-792": ["Plough"], "us-797": ["Colony"], "us-799": ["Water"],
+    "us-802": ["New_York_City"], "us-803": ["New_York_City"], "us-804": ["The_Emergency_(India)"], "us-808": ["Gustav_Fechner", "The_Emergency_(India)"],
+    "us-814": ["Houston", "Mount_Ida"], "us-815": ["Houston", "New_York_City", "Federation"], "us-816": ["Federation"], "us-817": ["The_Emergency_(India)"],
+    "us-818": ["The_Emergency_(India)"], "us-819": ["Arthur_Evans"], "us-820": ["Arthur_Evans", "Senate"], "us-822": ["The_Emergency_(India)"], "us-827": ["Latin", "Senate"],
+    "us-830": ["New_York_City", "Senate"], "us-832": ["Arthur_Evans"], "us-837": ["Council"], "us-838": ["Latin"], "us-846": ["Simón_Bolívar", "United_States_Pacific_Fleet"],
+    "us-849": ["Memorial_(society)", "Utah", "Gold", "Omaha"], "us-851": ["Diffusion"], "us-854": ["Ebony", "Roman_legion"], "us-855": ["Economic_problem"],
+    "us-856": ["Iron"], "us-863": ["Council", "United_Nations_Security_Council", "Senate"], "us-864": ["Congo_River", "United_Nations_Security_Council", "Senate", "Water"],
+    "us-871": ["Dalton_(unit)", "Spartacus"], "us-872": ["Gold"], "us-875": ["Congo_River", "Pig", "United_Nations_Security_Council", "Senate"],
+    "us-879": ["White_movement"], "us-880": ["Gene", "New_York_City"],
+    "us-867": ["Republic_of_China_(1912–1949)", "Senate", "Republic"], "us-882": ["Bernard_Montgomery"], "us-885": ["Dog"], "us-888": ["Anderson_shelter"],
+    "us-886": ["New_York_City"], "us-891": ["Rice", "Savanna", "Mongolia"], "us-892": ["Homer", "White_movement"], "us-894": ["Leonidas_I", "Border_states_(American_Civil_War)", "Senate"], "us-895": ["John_Calvin"],
+    "us-806": ["Senate"], "us-826": ["Senate"], "us-829": ["Senate"], "us-862": ["Senate"], "us-868": ["Senate"], "us-869": ["Senate"], "us-898": ["Senate"]
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */

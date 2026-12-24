@@ -78234,10 +78234,11 @@
   },
   "us-804": {
    "answer": "Hundred Days",
-   "title": "Hundred Days",
-   "url": "https://en.wikipedia.org/wiki/Hundred_Days",
-   "via": "answer",
-   "status": "ok"
+   "title": "First 100 days of Franklin D. Roosevelt's presidency",
+   "url": "https://en.wikipedia.org/wiki/First_100_days_of_Franklin_D._Roosevelt%27s_presidency",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "us-805": {
    "answer": "New Deal",
