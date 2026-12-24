@@ -1296,7 +1296,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Second Sophistic: Named | 230 – 238 CE, by Philostratus | Philostratus, Lives of the Sophists, trans. Wilmer Cave Wright, Loeb Classical Library… (`gr-879`) |
 | mixed constitution: Key text | Polybius’s Histories, Book 6 | Frank W. Walbank, “A Greek Looks at Rome: Polybius VI Revisited,” Scripta Classica… (`gr-866`) |
 | Pyrrhus of Epirus: Birth | 319 or 318 BCE | Matthew D. Turner, Michael J. Lawson and Kevin D. Smith, “‘The Terrors of Kingly Power’:… (`gr-846`) |
-| Pyrrhus of Epirus: King of Epirus | c. 306 – 302 BCE, again from c. 297 BCE | William Smith, ed., “Pyrrhus,” in Dictionary of Greek and Roman Biography and Mythology,… (`gr-846`) |
+| Pyrrhus of Epirus: King of Epirus | c. 306 – 302 BCE, again from c. 297 BCE | W. W. Tarn, “The New Hellenistic Kingdoms” and “Macedonia and Greece,” in The Cambridge… (`gr-846`) |
 | Pyrrhus of Epirus: Held Macedonia | 288 BCE and 274 BCE, each time briefly | Yuri N. Kuzmin, “After Pyrrhos: The Antigonids and the Last Aiakids (272–230s BC),”… (`gr-846`) |
 | Pyrrhus of Epirus: War in the west | 280 – 275 BCE | Gary Forsythe, A Critical History of Early Rome: From Prehistory to the First Punic War… (`gr-846`) |
 | Pyrrhus of Epirus: Death | 272 BCE, Argos, Peloponnese | Matthew D. Turner, Michael J. Lawson and Kevin D. Smith, “‘The Terrors of Kingly Power’:… (`gr-846`) |
