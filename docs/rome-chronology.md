@@ -313,7 +313,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Battle of Cynoscephalae | 197 BCE (modern reckoning; Polybius prints none) | `rm-241` |
 | Flamininus: born / consul / beat Philip / freed the Greeks, gold stater / censor | c. 229 BCE (Livy 33.33: about 33 in 196; Plutarch: not yet 30 when elected) / 198 BCE / 197 BCE / 196 BCE / 189 BCE | `rm-242` |
 | the freedom of the Greeks: proclaimed / the last garrisons out | 196 BCE / 194 BCE (Polybius, Eckstein and Holleaux have Roman troops in the Acrocorinth, Demetrias and Chalcis until then; Plutarch says otherwise) | `rm-243` |
-| Antiochus III: reigned / Raphia / the eastern march / Panion / landed in Greece | 223 – 187 BCE (Livius.org says 222) / 217 BCE / 212 – 205 BCE / about 200 BCE / 192 BCE | `rm-244` |
+| Antiochus III: reigned / Raphia / the eastern march / Panion / landed in Greece | 223 or 222 – 3 July 187 BCE (Heller, ISIMU 20–21; `gr-792`) / 217 BCE / 212 – 205 BCE / about 200 BCE / 192 BCE | `rm-244` |
 | the Roman–Seleucid War: fought / driven out of Greece / peace | 192 – 188 BCE / 191 BCE / 188 BCE | `rm-245`, `rm-246`, `rm-248` |
 | the Battle of Magnesia | 190 BCE (Shuckburgh) or 189 BCE (Holleaux: probably January) | `rm-247` |
 | the Third Macedonian War | 171 – 168 BCE | `rm-249` |
