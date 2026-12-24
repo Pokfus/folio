@@ -1357,7 +1357,7 @@ already shipped before adding it.
 
 ### Religion and ritual — `cn-religion`
 
-    cnh-868  Wenchang Wang
+    cnh-868  Wenchang Dijun
     cnh-869  Qingming Festival
     cnh-870  Dongyue Dadi
     cnh-871  City God

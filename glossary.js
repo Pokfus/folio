@@ -28793,7 +28793,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Lu_Jiuyuan": ["Lu Xiangshan"],
 "Investigation_of_things": ["Gewu"],
 "Huang_Zongxi": ["Huang Lizhou"],
-"Quanxue_pian": ["Exhortation to Study","Exhortation to Learn"],
+"Quanxue_pian": ["Exhortation to Study","Exhortation to Learn","Exhortation to Learning"],
 "Science_and_Metaphysics_debate": ["Debate on Science and the View of Life","Kexue yu rensheng guan","Kexue yu xuanxue lunzhan"],
 "Wenchang_Wang": ["Wenchang Dijun"],
 "Qingming_Festival": ["Tomb-Sweeping Day","Qingming Jie"],
