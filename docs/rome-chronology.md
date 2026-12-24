@@ -229,10 +229,18 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the battle of Lautulae | 315 BCE (conventional; a defeat in Diodorus 19.72, undecided in Livy 9.23) | `rm-153` |
 | the maniple: in use / Livy's setting | c. 350 – 100 BCE (Taylor, 2020; others late 5th century to c. 311 BCE) / described in the Latin War of 340 BCE, but Livy 8.8 does not date the change | `rm-155`, `rm-119`, `wh-344` |
 | the Battle of Sentinum / Aquilonia / the colony at Venusia | 295 BCE (conventional) / 293 BCE / 291 BCE | `rm-157`, `rm-156` |
-| Jupiter's temples: the Capitol dedicated / Stator vowed and built / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
+| Jupiter's temples: the Capitol dedicated / Stator vowed and built / Feretrius receives Marcellus's spoils / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 222 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
+| Juno's temples at Rome: Moneta dedicated / Sospita dedicated | 344 BCE / 194 BCE | `rm-905` |
+| Minerva: her Aventine temple given to the writers and actors / Domitian’s temple dedicated by Nerva | 207 BCE / 97 CE | `rm-906` |
 | Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | c. 500 BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
+| Mars: the temple of Mars Ultor vowed at Philippi / dedicated | 42 BCE / 1 August 2 BCE (Dio, Velleius; Ovid seems to give 12 May) | `rm-908`, `rm-402`, `rm-663` |
 | Venus's temples: Obsequens begun (her earliest attested worship at Rome, and since 2026-12-17, on request, the only row of the data section); Erycina vowed / dedicated; the Colline Erycina vowed / dedicated; Verticordia; Victrix with Pompey's theatre; Genetrix dedicated at Caesar's triumph | 295 BCE (Platner and Ashby, “Venus Obsequens”; Livy's page prints no year); 217 / 215 BCE; 184 / 181 BCE; 114 BCE; 55 BCE; 46 BCE | `rm-909` |
-| Saturn's temple: dedicated / portico to the Capitol / rebuilt by Plancus / restored after a fire; a shrine of Saturn at Thugga (ILAfr 558) | 498 BCE (Dionysius, Hülsen) or 497 BCE (Livy; the card's date) / 174 BCE / 42 BCE / the 4th century CE; 36 – 37 CE | `rm-912` |
+| Vesta: her temple in the Forum, first sure trace / fires / closed; Augustus’s shrine on the Palatine | mid-6th century BCE (sherd) / 390 (tradition), 241 BCE, 64, 191 CE / 394 CE (Platner and Ashby, year unsourced) ; 28 April 12 BCE | `rm-910` |
+| the doors of Janus shut: legend / after the First Punic War / Augustus’s first / second / third / Nero | Numa’s reign / 235 BCE / January 29 BCE / 25 BCE / year unknown / c. 66 CE | `rm-911` |
+| Saturn's temple: dedicated / portico to the Capitol / rebuilt by Plancus / restored after a fire | 498 BCE (Dionysius, Hülsen) or 497 BCE (Livy; the card's date) / 174 BCE / 42 BCE / the 4th century CE | `rm-912` |
+| the Lares: Augustus's crossroads reform / household worship forbidden (Codex Theodosianus 16.10.12) | 7 BCE / 8 November 392 CE | `rm-913`, `rm-914`, `rm-915` |
+| household shrines at Pompeii end / lamps, incense and garlands for household gods banned (Codex Theodosianus 16.10.12) | 79 CE / 392 CE | `rm-915` |
+| the Genius of the Roman people honoured (Livy) / the Genius forbidden wine (Codex Theodosianus 16.10.12) | 218 BCE / 392 CE | `rm-914` |
 | the conquest of Etruria: Veii / the Ciminian forest / the 40-year truces / Lake Vadimon / Volsinii | 396 BCE (tradition) / 310 BCE / 294 BCE / 283 BCE / 264 BCE | `rm-158` |
 | Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Sarsina, the last triumphs / Firmum | 308 BCE (tradition) / 299 BCE / 268 BCE / 266 BCE (Fasti) / 264 BCE | `rm-159` |
 | the Senones: Rome taken / Arretium / final defeat / the land shared | 390 BCE (Roman tradition) / 284 BCE (one reckoning; the battle perhaps early 283) / 283 BCE / 232 BCE; Sena Gallica about 290 – 288 BCE in the summary of Livy, after the victory in Polybius | `rm-160` |
@@ -558,8 +566,11 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the horti Lucullani laid out, before the triumph of 63 BCE | from about 66 BCE | `rm-833` |
 | columbaria: one of the first at Rome | c. 55 – 35 BCE | `rm-825` |
 | Spurinna's warning to Caesar (probably mid-February; the Ides exchange first in Valerius Maximus) | 44 BCE | `rm-900` |
-| the Saturnalia reorganised: the public banquet and the cry (Livy) | 217 BCE | `rm-917` |
-| the Lupercalia at which Antony offered Caesar the diadem | 44 BCE | `rm-918` |
+| Vestal Virgins: Opimia and Floronia condemned / Cornelia buried alive / Temple of Vesta closed | 216 BCE / c. 90 CE (89–91) / 394 CE | `rm-901` |
+| flamen Dialis: Flaccus praetor / Merula's suicide / post refilled | 183 BCE / 87 BCE / 11 BCE (14 BCE proposed, not widely accepted) | `rm-902` |
+| the Saturnalia’s public banquet and cry, the day to be kept for ever (Livy 22.1) | 217 BCE | `rm-917` |
+| Polemius Silvius’s calendar marks 17 December as feriae servorum | 448 CE | `rm-917` |
+| the Lupercalia at which Antony offered Caesar the diadem (15 February) | 44 BCE | `rm-918` |
 | Magna Mater: arrived / her Palatine temple dedicated (Livy) | 204 BCE / 191 BCE | `rm-922` |
 | Latin literature: the conventional Golden Age (Duff) / Teuffel's span | 70 BCE – 14 CE / 83 BCE – 17 CE | `rm-931` |
 | Old Latin: one modern convention (Clackson and Horrocks) | c. 400 – 150 BCE | `rm-932` |
@@ -883,7 +894,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | height limits at Rome: Augustus 70 Roman feet (Strabo) / Trajan 60 (Epitome de Caesaribus 13.13) | by about 18 CE / 98 – 117 CE | `rm-829` |
 | new houses hardly ever built with an atrium | by about 100 CE | `rm-831` |
 | Valerius Asiaticus forced to kill himself for the gardens of Lucullus | 47 CE | `rm-833` |
-| the Arval Brethren: their inscribed acts run (Scheid's corpus) | 21 BCE – 304 CE | `rm-903` |
+| the Arval Brethren: restored by the future Augustus / their inscribed acts run | c. 28 BCE / 21 BCE – 241 CE, last trace 304 CE | `rm-903` |
 | the Iseum Campense burned in the fire under Titus | 80 CE | `rm-923` |
 | the Mithraic cult: first evidence (a reviewed study) | c. 90 CE | `rm-924` |
 | the Dura-Europos church: house converted (White) / buried under the earth bank / found | c. 240 CE / c. 256 CE / 1932 | `rm-928` |
@@ -1058,7 +1069,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Las Médulas worked | 1st century CE – late 2nd or early 3rd century CE | `rm-864` |
 | election notices at Pompeii (more than 2,600 known) | 1st century BCE – 79 CE | `rm-855` |
 | the villa system breaks down in the West | 3rd – 6th century CE | `rm-832` |
-| the Lupercalia abolished at Rome under Gelasius (Fowler's year) | 494 CE | `rm-918` |
+| the Lupercalia condemned and ended at Rome by Pope Gelasius I (pope 492–496; the exact year is not known) | by 496 CE | `rm-918` |
+| Polemius Silvius’s calendar still marks 13 February as the start of rites at tombs | 448 CE | `rm-919` |
+| prodigies of the winter after the Trebia, with nine days of rites for a rain of stones (Livy 21.62) | 218 BCE | `rm-920` |
+| the child of Frusino thrown into the sea (Livy 27.37) | 207 BCE | `rm-920` |
 | Ammianus Marcellinus: born / last attested | c. 330 CE / 391 CE | `rm-969` |
 | Poggio Bracciolini: born / Cicero's speeches found / Lucretius found / died | 1380 / 1415 / 1417 / 1459 | `rm-970` |
 | the Villa Romana del Casale: main phase / later phase / also dated (a review) / excavated | c. 320 – 330 CE / c. 370 – 395 CE / c. 370 – 380 CE / 1950 – 1954 | `rm-978` |
