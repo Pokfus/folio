@@ -1714,7 +1714,7 @@ safe.
     eg-936  Meidum Geese
     eg-937  Egyptian blue
     eg-938  Rahotep and Nofret
-    eg-939  copper statues of Pepi I
+    eg-939  ancient Egyptian statue
     eg-940  Kaaper
     eg-941  Colossi of Biahmu
     eg-942  androsphinx

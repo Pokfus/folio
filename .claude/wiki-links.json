@@ -86794,18 +86794,12 @@
    ]
   },
   "eg-939": {
-   "answer": "copper statues of Pepi I",
+   "answer": "ancient Egyptian statue",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Pepi I Meryre",
-    "Pepi II Neferkare",
-    "Sixth Dynasty of Egypt",
-    "Pyramid of Pepi I",
-    "Merenre Nemtyemsaf I"
-   ]
+   "manual": true
   },
   "eg-940": {
    "answer": "Kaaper",

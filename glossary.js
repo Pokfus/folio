@@ -16702,7 +16702,8 @@ window.GLOSSARY = {
 "Demotic_literature": "",
 "Ancient_Egyptian_letter": "",
 "Onomasticon": "",
-"Temple_library": ""
+"Temple_library": "",
+"Ancient_Egyptian_statue": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24871,7 +24872,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Setne_Khamwas_and_Si-Osire": "1st century CE (copy)",
 "Oracle_of_the_Potter": "2nd–3rd centuries CE (copies)",
 "Ramesseum_papyri": "c. 1700 BCE",
-"Mastaba_of_Ti": "c. 2445 – 2421 BCE"
+"Mastaba_of_Ti": "c. 2445 – 2421 BCE",
+"Meidum_Geese": "c. 2613 – 2589 BCE",
+"Egyptian_blue": "from c. 3100 BCE",
+"Seated_statues_of_Rahotep_and_Nofret": "c. 2613 – 2589 BCE",
+"Kaaper": "c. 2558 – 2487 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33075,11 +33080,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Artistic_canons_of_body_proportions": ["canon of proportions","canon of proportion","Egyptian canon of proportions"],
 "Mastaba_of_Ti": ["Tomb of Ti","mastaba of Ti","Mastaba of Ty"],
 "Sunk_relief": ["sunk relief","sunken relief","incised relief"],
-"Meidum_Geese": ["Geese of Meidum","Medum Geese","Meidum geese"],
+"Meidum_Geese": ["Meidum geese","Geese of Meidum","Medum Geese"],
 "Egyptian_blue": ["blue frit","calcium copper silicate","caeruleum"],
 "Seated_statues_of_Rahotep_and_Nofret": ["Rahotep and Nofret","statues of Rahotep and Nofret","Rahotep and Nofert"],
 "Copper_statues_of_Pepi_I": ["copper statue of Pepi I","copper statues of Pepy I","statue of Pepi I and Merenre"],
-"Kaaper": ["Ka-aper","Sheikh el-Beled","Kaapiru"],
+"Kaaper": ["Ka-aper","Sheikh el-Beled","Sheikh el-Balad","Kaapiru"],
 "Cavetto": ["cavetto cornice","cavetto cornices","cavetto moulding","cavetto molding"],
 "Pylon_(architecture)": ["temple pylon","pylon gateway"],
 "Hathor_column": ["Hathoric column","Hathor capital","Hathor-headed column","sistrum column","Hathor columns"],
@@ -36440,7 +36445,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Demotic_literature": ["Demotic literature","Demotic literary texts"],
 "Ancient_Egyptian_letter": ["ancient Egyptian letter","ancient Egyptian letters","Egyptian letter","Egyptian letters","model letter","model letters"],
 "Onomasticon": ["onomasticon","onomastica","Onomasticon of Amenope"],
-"Temple_library": ["temple library","temple libraries","House of Books","house of books"]
+"Temple_library": ["temple library","temple libraries","House of Books","house of books"],
+"Ancient_Egyptian_statue": ["ancient Egyptian statue","ancient Egyptian statues","Egyptian statue","Egyptian statues","ancient Egyptian statuary","Egyptian royal statuary"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49279,11 +49285,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Artistic_canons_of_body_proportions": ["concept","art","history","mathematics"],
 "Mastaba_of_Ti": ["building","art","egypt","history"],
 "Sunk_relief": ["technology","art","egypt"],
-"Meidum_Geese": ["object","art","egypt","history"],
+"Meidum_Geese": ["object","art","animals","egypt"],
 "Egyptian_blue": ["technology","art","science","egypt"],
-"Seated_statues_of_Rahotep_and_Nofret": ["object","art","egypt","history"],
+"Seated_statues_of_Rahotep_and_Nofret": ["object","art","egypt","old kingdom"],
 "Copper_statues_of_Pepi_I": ["object","art","egypt","history"],
-"Kaaper": ["object","art","egypt","history"],
+"Kaaper": ["object","person","art","egypt"],
 "Cavetto": ["building","architecture","art","egypt"],
 "Pylon_(architecture)": ["building","architecture","religion","egypt"],
 "Hathor_column": ["building","architecture","religion","art","egypt"],
@@ -53504,7 +53510,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Demotic_literature": ["text","literature","culture","egypt"],
 "Ancient_Egyptian_letter": ["text","writing","communication","egypt"],
 "Onomasticon": ["text","language","education","writing"],
-"Temple_library": ["building","religion","writing","literature"]
+"Temple_library": ["building","religion","writing","literature"],
+"Ancient_Egyptian_statue": ["object","art","religion","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
