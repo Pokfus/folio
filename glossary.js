@@ -19762,7 +19762,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "1953_Chinese_census": "1953 – 1954",
 "Huguang_fills_Sichuan": "1649 – 1776",
 "Ethnic_Classification_Project": "1953 – 1979",
-"Rouran_Khaganate": "c. 402–555 CE",
+"Rouran_Khaganate": "402–555 CE",
 "Manchu_people": "named 1635",
 "Golden_Urn": "1792",
 "Xinjiang_Production_and_Construction_Corps": "1954–1975, 1981–",
