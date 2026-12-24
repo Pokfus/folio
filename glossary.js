@@ -19216,7 +19216,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Constantine_II_(emperor)": "c. 316 – 340 CE",
 "Thervingi": "4th century CE",
 "Battle_of_Adrianople": "378 CE",
-"Theodosius_I": "347–395 CE",
+"Theodosius_I": "c. 347–395 CE",
 "Edict_of_Thessalonica": "380 CE",
 "Persecution_of_pagans_under_Theodosius_I": "391–392 CE",
 "Ambrose": "c. 340–397 CE",

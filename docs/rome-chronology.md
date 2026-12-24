@@ -755,7 +755,6 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Aurelian: born / reigned / killed | c. 214 CE (or 215 CE) / 270 – 275 CE / 275 CE | `rm-563` |
 | the Aurelian Walls: begun / raised by Honorius | 271 CE / 401 – 403 CE | `rm-564` |
 | Probus: born / reigned / killed | 232 CE / 276 – 282 CE / 282 CE | `rm-565` |
-| the Altar of Victory: Augustus's statue in the Curia Julia | 29 BCE (Dio dates it by Augustus's fifth consulship) | `rm-607` |
 | the legionary: service terms fixed / rewards revised | 13 BCE / 5 CE | `rm-646` |
 | the sacramentum: the Upper German legions refuse Galba | 1 January 69 CE | `rm-648` |
 | legionary pay: the mutineers' rate | 14 CE | `rm-649` |
@@ -915,13 +914,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the School Edict: the law / reversed | 17 June 362 CE / 364 CE | `rm-598` |
 | Julian's Persian expedition: set out / Julian died / the peace | 5 March 363 CE / 26 June 363 CE / 363 CE | `rm-599` |
 | Valentinian I: born / proclaimed / named Valens co-ruler / died | 321 CE / 25 February 364 CE / 28 March 364 CE / 17 November 375 CE | `rm-600` |
-| the Tervingi: Constantine's treaty (one reconstruction) / peace with Valens / crossed the Danube | 332 CE / 369 CE / 376 CE | `rm-601` |
-| the Battle of Adrianople | 9 August 378 CE | `rm-602` |
-| Theodosius I: born / proclaimed / died | 347 CE (Livius; the Epitome's and Socrates's ages differ) / 19 January 379 CE (Socrates: 16 January) / 17 January 395 CE | `rm-603` |
-| the Gothic treaty (foederati, a modern category) | 382 CE | `rm-604` |
-| the Edict of Thessalonica (a modern name): dated | 27 February 380 CE | `rm-605` |
+| Tervingi | peace with Constantine 332; peace with Valens 369; crossed the Danube 376; treaty 382 CE | `rm-601` |
+| Battle of Adrianople | 9 August 378 CE | `rm-602` |
+| Theodosius I | born c. 347; emperor 19 January 379; Frigidus 6 September 394; died 17 January 395 CE | `rm-603` |
+| foederati | Gothic treaty 3 October 382; first in a law 406; Spain 411; Aquitaine 418 CE | `rm-604` |
+| Edict of Thessalonica | 27 February 380 CE | `rm-605` |
 | the Theodosian decrees against pagan worship | 24 February 391, 16 June 391 and 8 November 392 CE; confirmed 7 August 395 | `rm-606` |
-| the Altar of Victory: removed by Gratian / Symmachus's plea / restored under Eugenius | 382 CE / 384 CE / 393 CE (one modern reckoning) | `rm-607` |
 | Ambrose: born / bishop of Milan / baptised Augustine / died | c. 340 CE / 7 December 374 CE / Easter 387 CE / 4 April 397 CE | `rm-608` |
 | the Massacre of Thessalonica | 390 CE, probably in spring | `rm-609` |
 | Arcadius: born / Augustus / ruled the East / died | c. 377 CE / January 383 CE (16 January in Socrates, 19 January in modern chronologies) / from 17 January 395 CE / 1 May 408 CE | `rm-610` |
