@@ -20033,7 +20033,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Daoxuan": "596–667 CE",
 "Zhiyi": "538 – 597 CE",
 "Fazang": "643 – 712 CE",
-"Lushan_Huiyuan": "died 416 CE",
+"Lushan_Huiyuan": "334 – 416 CE",
 "Platform_Sutra": "c. 780 CE",
 "Baizhang_Huaihai": "died 814 CE",
 "Dazu_Rock_Carvings": "from c. 650 CE",
