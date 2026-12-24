@@ -1008,38 +1008,51 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Hephaestion: Wedding at Susa | 324 BCE, to Drypetis, daughter of Darius III | Arrian, The Anabasis of Alexander 1.12, 3.15, 3.27, 4.22, 6.28, 7.4–5, 7.14–15 and… (`gr-746`) |
 | Hephaestion: Death | Autumn 324 BCE, probably October | Arrian, The Anabasis of Alexander 1.12, 3.15, 3.27, 4.22, 6.28, 7.4–5, 7.14–15 and… (`gr-746`) |
 | death of Alexander: Date | 10 or 11 June 323 BCE (age 32) | Wayne Horowitz, “The Juniper Garden of Babylon and the Funeral of Alexander the… (`gr-747`) |
-| Alexandria Eschate | 329 BCE | Jona Lendering, “Alexander 2.12: Sogdia,” Livius.org, last modified 2020, (`gr-748`) |
+| Alexandria Eschate: Founding | Summer or early autumn 329 BCE | Francesca Fariello, “Mesogeios Thalassa in the Reflection of Dizhonghai: Routes and… (`gr-748`) |
+| Alexander historians: Lost books | c. 329 – 300 BCE, by the eyewitnesses | Joan Hill, “Ancient and Modern Treatment of Alexander the Great” (Master’s thesis,… (`gr-749`) |
+| Hellenisation: Modern idea | J. G. Droysen’s, from 1833 | A. B. Bosworth, “Alexander the Great and the Creation of the Hellenistic Age,” in… (`gr-750`) |
 
 ## The Successors, the Partition of Babylon to the Spartan revolution (confirmed by B79 – B83, `gr-751` – `gr-800`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Diadochi | 323 – 281 BCE | Jeffrey D. Lerner, review of After Alexander: The Time of the Diadochi (323–281 BC),… (`gr-751`) |
-| Partition of Babylon | 323 BCE | Jona Lendering, “Diadochi 1: The Babylon Settlement,” Livius.org, last modified 2… (`gr-752`) |
-| Perdiccas | 323 – 320 BCE | Edward M. Anson, “The Dating of Perdiccas’ Death and the Assembly at Triparadeisus,”… (`gr-753`) |
-| Antipater: Put in charge | 334 BCE | Jona Lendering, “Antipater,” Livius.org, last modified 2 October 2020, (`gr-754`) |
-| Antipater: Died | 319 BCE | Jona Lendering, “Antipater,” Livius.org, last modified 2 October 2020, (`gr-754`) |
-| Lamian War | 323 – 322 BCE | Lara O’Sullivan, “The Athenian Naval Campaign and the Failure of the Lamian War: A… (`gr-755`) |
-| battle of Crannon | 322 BCE | Jona Lendering, “Lamian War,” Livius.org, last modified 12 October 2020, (`gr-756`) |
-| Calauria: Site active | c. 750 BCE – 100 CE | Swedish Institute at Athens, “Kalaureia, Poros (1894 and 1997– ongoing),” published… (`gr-757`) |
-| Calauria: Orator died | 322 BCE | Jona Lendering, “Lamian War,” Livius.org, last modified 12 October 2020, (`gr-757`) |
-| Eumenes of Cardia: Satrapy given | 323 BCE | E. Edward Garvin, review of Eumenes of Cardia: A Greek among Macedonians, by Edward… (`gr-758`) |
-| Eumenes of Cardia: Died | 316 – 315 BCE | Diodorus Siculus, Library of History 19.43–44, Loeb Classical Library, vol. 9… (`gr-758`) |
-| Triparadisus: Low chronology | 320 BCE | Edward M. Anson, “The Dating of Perdiccas’ Death and the Assembly at Triparadeisus,”… (`gr-759`) |
-| Triparadisus: High chronology | 321 BCE | Edward M. Anson, “The Dating of Perdiccas’ Death and the Assembly at Triparadeisus,”… (`gr-759`) |
-| Cassander | 306 – 298 BCE | Jona Lendering, “Cassander,” Livius.org, last modified 12 October 2020, (`gr-760`) |
-| Antigonus Monophthalmus: Antigonus satrap of Phrygia | from 333 BCE | Jona Lendering, “Antigonus Monophthalmus,” Livius.org, last modified 23 September… (`gr-761`) |
-| Antigonus Monophthalmus: Triparadisus command in Asia | 320 BCE | Jona Lendering, “Antigonus Monophthalmus,” Livius.org, last modified 23 September… (`gr-761`) |
-| Antigonus Monophthalmus: Antigonus takes the royal title | 306 BCE | Jona Lendering, “Antigonus Monophthalmus,” Livius.org, last modified 23 September… (`gr-761`) |
-| Antigonus Monophthalmus: Ipsus | 301 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-761`) |
-| Demetrius Poliorcetes: Demetrius liberates Athens | 307 BCE | Jona Lendering, “Demetrius Poliorcetes,” Livius.org, last modified 23 September 2020, (`gr-762`) |
-| Demetrius Poliorcetes: Siege of Rhodes | 305 – 304 BCE | Jona Lendering, “Demetrius Poliorcetes,” Livius.org, last modified 23 September 2020, (`gr-762`) |
-| Demetrius Poliorcetes: Ipsus | 301 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-762`) |
-| Demetrius Poliorcetes: King of Macedon | 294 – 288 BCE | Jona Lendering, “Demetrius Poliorcetes,” Livius.org, last modified 23 September 2020, (`gr-762`) |
-| siege of Rhodes | 305 – 304 BCE | Jona Lendering, “Rhodes,” Livius.org, last modified 23 September 2020, (`gr-763`) |
-| Colossus of Rhodes: Colossus built | c. 292 – 280 BCE | Herbert Maryon, “The Colossus of Rhodes,” Journal of Hellenic Studies 76 (1956):… (`gr-764`) |
-| Colossus of Rhodes: Colossus felled by earthquake | c. 226 BCE | Robert B. Kebric, “The Colossus of Rhodes: Some Observations about Its Location,”… (`gr-764`) |
-| battle of Ipsus | 301 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-765`) |
+| Diadochi: Wars begin | After Alexander’s death, June 323 BCE | Diodorus Siculus, Library of History 18.1–4, 18.36 and 18.48, trans. Charles Henry… (`gr-751`) |
+| Diadochi: Regent murdered | Perdiccas, 321 or 320 BCE | Diodorus Siculus, Library of History 18.1–4, 18.36 and 18.48, trans. Charles Henry… (`gr-751`) |
+| Diadochi: First new king | Antigonus, 306 BCE | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-751`) |
+| Diadochi: Last battle | Corupedium, February 281 BCE | Justin, Epitome of the Philippic History of Pompeius Trogus 17.1–2, trans. J. S.… (`gr-751`) |
+| Partition of Babylon: Date | Summer 323 BCE, after Alexander’s death in June | Diodorus Siculus, Library of History 18.2–4, trans. Charles Henry Oldfather,… (`gr-752`) |
+| Perdiccas: Made regent | Summer 323 BCE | Diodorus Siculus, Library of History 17.117, 18.2–4, 18.16 and 18.22–36, trans.… (`gr-753`) |
+| Perdiccas: Death | Summer 321 or 320 BCE | Diodorus Siculus, Library of History 17.117, 18.2–4, 18.16 and 18.22–36, trans.… (`gr-753`) |
+| Antipater: Birth | Perhaps 399 BCE; not securely known | “Antipater,” Suda On Line, alpha 2703,… (`gr-754`) |
+| Antipater: Put in charge | 334 BCE, of Macedonia and Greece | Arrian, The Anabasis of Alexander 1.11, 7.12 and 7.27, trans. E. J. Chinnock… (`gr-754`) |
+| Antipater: Beat Sparta | 331 or 330 BCE | Arrian, The Anabasis of Alexander 1.11, 7.12 and 7.27, trans. E. J. Chinnock… (`gr-754`) |
+| Antipater: Royal guardian | 321 or 320 BCE | Diodorus Siculus, Library of History 17.62–63, 18.12–18, 18.39 and 18.48, trans.… (`gr-754`) |
+| Antipater: Death | 319 BCE, of illness | Diodorus Siculus, Library of History 17.62–63, 18.12–18, 18.39 and 18.48, trans.… (`gr-754`) |
+| Lamian War: War begins | 323 BCE, for about 1 year | Diodorus Siculus, Library of History 17.108 and 18.8–18, trans. Charles Henry… (`gr-755`) |
+| Lamian War: Last battle | c. 6 August 322 BCE | Diodorus Siculus, Library of History 17.108 and 18.8–18, trans. Charles Henry… (`gr-755`) |
+| battle of Crannon: Date | c. 6 August 322 BCE, or 7 Metageitnion | Steven Hughes, “After the Democracy: Athens under Phocion (322/1–319/8 B.C.)” (PhD… (`gr-756`) |
+| Calauria: Site in use | c. 750 BCE – 100 CE, mainly as a sanctuary | Petra Pakkanen, “From Polis to Borders: Demarcation of Social and Ritual Space in… (`gr-757`) |
+| Calauria: Demosthenes | Died here in October 322 BCE, by poison | Plutarch, Life of Demosthenes 29, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-757`) |
+| Eumenes of Cardia: Birth | c. 361 BCE, by Nepos’ count of his age | Cornelius Nepos, Lives of Eminent Commanders 18.1–13, trans. John Selby Watson… (`gr-758`) |
+| Eumenes of Cardia: Satrapy | 323 BCE, Cappadocia and Paphlagonia | Plutarch, Life of Eumenes 1–3, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-758`) |
+| Eumenes of Cardia: Death | Early 316 BCE, or early 315 BCE | Diodorus Siculus, Library of History 18.29–62 and 19.12–44, trans. Charles Henry… (`gr-758`) |
+| Triparadisus: Date | 321 or 320 BCE, by rival chronologies | Edward M. Anson, “The Dating of Perdiccas’ Death and the Assembly at… (`gr-759`) |
+| Cassander: Won Macedonia | c. 316 BCE, after starving out Olympias | Diodorus Siculus, Library of History 18.48–19.105 and 20.53–112, trans. Charles… (`gr-760`) |
+| Cassander: Killed Roxana | c. 311 – 309 BCE, disputed; with Alexander IV | Diodorus Siculus, Library of History 18.48–19.105 and 20.53–112, trans. Charles… (`gr-760`) |
+| Cassander: Became king | c. 305 BCE, after Antigonus did in 306 BCE | Ben Raynor, “Kassandros and Epeiros,” Karanos Supplement 1 (2024): 43–57,… (`gr-760`) |
+| Cassander: Death | May 297 BCE, or 298 BCE by some | Pausanias, Description of Greece 9.7, trans. W. H. S. Jones and H. A. Ormerod, Loeb… (`gr-760`) |
+| Antigonus Monophthalmus: Birth | 382 BCE | Jona Lendering, “Antigonus Monophthalmus,” Livius.org, last modified 23 September… (`gr-761`) |
+| Antigonus Monophthalmus: Asia command | 320 BCE (age 61–62) | Jona Lendering, “Antigonus Monophthalmus,” Livius.org, last modified 23 September… (`gr-761`) |
+| Antigonus Monophthalmus: King | 306 – 301 BCE | Diodorus Siculus, Library of History 20.53, trans. Russel M. Geer, Loeb Classical… (`gr-761`) |
+| Antigonus Monophthalmus: Death | 301 BCE (age 80–81) | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-761`) |
+| Demetrius Poliorcetes: Birth | 337 BCE | Jona Lendering, “Demetrius Poliorcetes,” Livius.org, last modified 23 September… (`gr-762`) |
+| Demetrius Poliorcetes: Freed Athens | 307 BCE (age 29–30) | Jona Lendering, “Demetrius Poliorcetes,” Livius.org, last modified 23 September… (`gr-762`) |
+| Demetrius Poliorcetes: King of Macedon | 294 – 288 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-762`) |
+| Demetrius Poliorcetes: Death | 283 BCE (age 53–54) | Plutarch, Life of Demetrius 52, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-762`) |
+| siege of Rhodes: Date | 305 – 304 BCE | Jona Lendering, “Rhodes,” Livius.org, last modified 23 September 2020,… (`gr-763`) |
+| Colossus of Rhodes: Built | c. 292 – 280 BCE | Herbert Maryon, “The Colossus of Rhodes,” Journal of Hellenic Studies 76 (1956):… (`gr-764`) |
+| Colossus of Rhodes: Fell | c. 226 BCE | Pliny the Elder, Natural History 34.18, trans. John Bostock and H. T. Riley… (`gr-764`) |
+| battle of Ipsus: Date | 301 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-765`) |
 | Ptolemy I Soter: Satrap | 323 BCE | Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020, (`gr-766`) |
 | Ptolemy I Soter: Royal title | literary accounts 306 BCE, Egyptian regnal years from 305 BCE | Bevan, A History of Egypt under the Ptolemaic Dynasty, chapter II and Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020, (`gr-766`) |
 | Ptolemy I Soter: Heir crowned | 285 BCE | Edwyn Bevan, A History of Egypt under the Ptolemaic Dynasty (London: Methuen, 1927),… (`gr-766`) |
@@ -2188,16 +2201,18 @@ gr-745: 324
 gr-746: 330; 324
 gr-747: 323
 gr-748: 329
-gr-751: 323; 281
+gr-749: 329; 300
+gr-750: 1833
+gr-751: 323; 321; 320; 306; 281
 gr-752: 323
-gr-753: 323; 320
-gr-754: 334; 330; 319
-gr-755: 323; 322; 1
+gr-753: 323; 321; 320
+gr-754: 399; 334; 331; 330; 321; 320; 319
+gr-755: 323; 322
 gr-756: 322
 gr-757: 750; 100; 322
-gr-758: 323; 316; 315
+gr-758: 361; 323; 316; 315
 gr-759: 321; 320
-gr-760: 311; 309; 306; 298; 297
+gr-760: 316; 311; 309; 305; 306; 297; 298
 gr-761: 382; 320; 306; 301
 gr-762: 337; 307; 294; 288; 283
 gr-763: 305; 304

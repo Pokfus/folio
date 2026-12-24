@@ -885,7 +885,10 @@
     "gr-726": ["Thailand", "Oiran"],
     "gr-729": ["Scale_(zoology)"],
     "gr-743": ["Ring_shout"],
-    "gr-744": ["Starets"]
+    "gr-744": ["Starets"],
+    "gr-753": ["Cleopatra_VII"],
+    "gr-749": ["Historiē"],
+    "gr-755": ["Battle_of_Heraclea"]
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
