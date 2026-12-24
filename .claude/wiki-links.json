@@ -84871,13 +84871,12 @@
    "status": "ok"
   },
   "eg-707": {
-   "answer": "Ra-Horakhty",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Ra-Horakhty",
-   "target": "Ra#Gods merged with Ra"
+   "answer": "syncretism",
+   "title": "Syncretism",
+   "url": "https://en.wikipedia.org/wiki/Syncretism",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-708": {
    "answer": "daily temple ritual",
@@ -84894,12 +84893,12 @@
    ]
   },
   "eg-709": {
-   "answer": "Reshep",
-   "title": "Resheph",
-   "url": "https://en.wikipedia.org/wiki/Resheph",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Reshep"
+   "answer": "Astarte",
+   "title": "Astarte",
+   "url": "https://en.wikipedia.org/wiki/Astarte",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-710": {
    "answer": "democratisation of the afterlife",
@@ -84916,18 +84915,12 @@
    ]
   },
   "eg-711": {
-   "answer": "Bremner-Rhind Papyrus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "List of papyri from ancient Egypt",
-    "Autofellatio",
-    "Eye of Ra",
-    "Raymond O. Faulkner",
-    "Egyptien de tradition"
-   ]
+   "answer": "Ancient Egyptian creation myths",
+   "title": "Ancient Egyptian creation myths",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_creation_myths",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-712": {
    "answer": "Nun",
@@ -84988,11 +84981,12 @@
    "status": "ok"
   },
   "eg-720": {
-   "answer": "Byblos",
-   "title": "Byblos",
-   "url": "https://en.wikipedia.org/wiki/Byblos",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "murder of Osiris",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-721": {
    "answer": "Great Hymn to Osiris",

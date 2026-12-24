@@ -16624,7 +16624,11 @@ window.GLOSSARY = {
 "Poll_tax": "",
 "Gnosticism": "",
 "Byzantine_Egypt": "",
-"Clergy_of_ancient_Egypt": ""
+"Clergy_of_ancient_Egypt": "",
+"Ancient_Egyptian_creation_myths": "",
+"Murder_of_Osiris": "",
+"Astarte": "",
+"Syncretism": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36209,7 +36213,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Third_Sacred_War": ["Phocian War"],
 "Battle_of_Chaeronea": ["Battle of Chaironeia","Chaeronea"],
 "League_of_Corinth": ["Hellenic League of Philip II","Corinthian League"],
-"Cultural_Revolution": ["Great Proletarian Cultural Revolution"]
+"Cultural_Revolution": ["Great Proletarian Cultural Revolution"],
+"Ancient_Egyptian_creation_myths": ["Egyptian creation myths","Egyptian creation myth","ancient Egyptian creation myth","Egyptian cosmogony"],
+"Murder_of_Osiris": ["murder of Osiris","death of Osiris","killing of Osiris"],
+"Astarte": ["Astarte","Ashtart","Athtart","Ashtoret"],
+"Syncretism": ["syncretism","syncretic","syncretistic","religious syncretism"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53195,7 +53203,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Poll_tax": ["concept","economy","politics","history"],
 "Gnosticism": ["concept","religion","philosophy","christianity","egypt","history"],
 "Byzantine_Egypt": ["period","history","egypt","byzantine","christianity"],
-"Clergy_of_ancient_Egypt": ["institution","religion","priesthood","egypt"]
+"Clergy_of_ancient_Egypt": ["institution","religion","priesthood","egypt"],
+"Ancient_Egyptian_creation_myths": ["myth","religion","mythology","egypt"],
+"Murder_of_Osiris": ["event","mythology","religion","egypt","osiris"],
+"Astarte": ["deity","religion","near east","egypt"],
+"Syncretism": ["concept","religion","history","deity","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
