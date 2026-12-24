@@ -958,7 +958,7 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Yan'an Rectification Movement (its data section) | Usual dates: 1 February 1942 – 1944; Spy hunt: 15 July – 8 August 1943, the ‘rescue’ campaign | the card’s sources (`cnh-613`) |
 | Wang Shiwei executed | 1 July 1947 | Independent Chinese PEN Center; Cambridge University Press summary (1947) (`cnh-613`) |
 | rescue campaign halted | 8 August 1943, announced by the study committee; Mao's instruction is dated 30 July 1943 in the party chronology | Yu 2013; cpc.people.com.cn 4415996 (`cnh-613`) |
-| Mao Zedong Thought (its data section) | Starting point: October 1938, Mao’s call for a Chinese Marxism; Adopted: 23 April – 11 June 1945; Dropped: 26 September 1956; restored 14 April 1969; Redefined: 27 June 1981 | the card’s sources (`cnh-614`) |
+| Mao Zedong Thought (its data section) | Early statement: October 1938, Mao’s call for a Chinese Marxism; Adopted: 23 April – 11 June 1945; Dropped: 26 September 1956; restored 14 April 1969; Redefined: 27 June 1981 | the card’s sources (`cnh-614`) |
 | Mao Zedong Thought: term | Wang Jiaxiang's article, dated 5 July and printed 8 July 1943; some say Deng Tuo, 1942 | Zhou Yongkun; Kampen 1989, note 79 (`cnh-614`) |
 | Mao Zedong Thought: restored to the constitution | 14 April 1969 | text of the Ninth Congress constitution (`cnh-614`) |
 | Zhou Enlai (its data section) | Birth: 5 March 1898; Ceasefire: 10 January 1946, signed for the Communists; Premier: From 1 October 1949 (age 51); Death: 8 January 1976 (age 77) | the card’s sources (`cnh-615`) |
