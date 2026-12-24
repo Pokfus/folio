@@ -41626,7 +41626,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Lei_Áurea": ["law","history","society","slavery","brazil","19th century"],
 "Qajar_Iran": ["state","history","politics","iran","19th century"],
 "Chulalongkorn": ["ruler","history","politics","thailand","19th century"],
-"Young_Turk_Revolution": ["event","history","politics","ottoman empire","20th century"],
+"Young_Turk_Revolution": ["event","history","politics","ottoman empire","turkey","20th century"],
 "Zionism": ["concept","history","politics","nationalism"],
 "Transatlantic_telegraph_cable": ["technology","history","engineering","19th century"],
 "World's_fair": ["event","history","technology","economics"],

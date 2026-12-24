@@ -839,18 +839,21 @@ Filled batch by batch, from the source each row names.
 | Cash crops: Virginia tobacco / Java’s forced system / Gold Coast leads in cocoa / cocoa hold-up | 1612 / 1830s – 1870s / 1911 / November 1937 – April 1938 CE | NPS; de Zwart and others; Amoah-Boampong (`wh-848`) |
 | Indian indenture system: first colony / banned / reopened / abolished / Fiji cancelled | 1834 (Mauritius) / 1838 / 1842 / 12 March 1917 / 2 January 1920 CE | Lal; National Archives; Hansard (`wh-849`) |
 | Uganda Railway: construction / Nairobi depot / reached the lake / Maasai moved / Koitalel killed | 1896 – 1901 / 1899 / 20 December 1901 / 1904 – 1905 / October 1905 CE | Jedwab; the Memoranda of 1902; Hughes; Ashly (`wh-850`) |
-| First Fleet: sailed / arrived / flag raised | 13 May 1787 / 18 – 20 January 1788 (Botany Bay) / 26 January 1788 (Sydney Cove) CE | Sturgess; Phillip's *Voyage* (`wh-853`; `wh-851`, `wh-852`, `wh-855`, `wh-856`, `wh-857` and `wh-860` are `undatable`) |
-| Treaty of Waitangi: signed / proclaimed (South Island) | 6 February 1840 / 21 May 1840 CE | the Waitangi Tribunal; Buick (`wh-854`) |
+| Christian mission: Church of the East in China / London Missionary Society / Crowther consecrated | 635 / 1795 / 29 June 1864 CE | Sun; Karmawan; Page (`wh-851`) |
+| Settler colonialism: Algiers taken / Natives Land Act / Wolfe’s book | 5 July 1830 / 19 June 1913 / 1999 CE | Bennoune; SAHO; Kohn and Reddy (`wh-852`) |
+| First Fleet: sailed / arrived / flag raised / smallpox | 13 May 1787 / 18 – 20 January 1788 (Botany Bay) / 26 January 1788 (Sydney Cove) / April 1789 CE | Phillip’s Voyage; HRNSW (`wh-853`) |
+| Treaty of Waitangi: signed / proclaimed | 6 February 1840 / 21 May 1840 CE | the Waitangi Tribunal; Buick (`wh-854`) |
+| Scientific racism: Blumenbach / eugenics named / Nazi sterilisation law / UNESCO statement | 1775 / 1883 / 14 July 1933 / July 1950 CE | SEP; Mohsen; USHMM; UNESCO (`wh-855`) |
 | European emigration: estimate / recorded departures / Irish famine flight / US literacy test, quotas | 1860 – 1914 / 1846 – 1924 / 1845 – 1855 / 1917, 1921, 1924 CE | Strikwerda; Ferenczi; Ó Murchadha; Office of the Historian (`wh-856`) |
 | Overseas Chinese: Batavia massacre / Convention of Peking / US Exclusion Act / Qing ban ends | October 1740 / 24 October 1860 / 6 May 1882 / 1893 CE | Blussé (Leiden); treaty text; National Archives; Han (`wh-857`) |
 | Immigration to Argentina: Age of Mass Migration (convention of economic historians) / constitution / about 6 million Europeans | 1850 – 1913 / 1 May 1853 / roughly 1870 – 1930 CE | Pérez; Wallace; Maier (`wh-858`) |
 | War of the Pacific: Antofagasta seized / war declared / Lima entered / Treaty of Ancón / Bolivian truce / peace with Bolivia | 14 February 1879 / 5 April 1879 / 17 January 1881 / 20 October 1883 / 4 April 1884 / 1904 CE | Marini; Markham; Tacna-Arica award; FRUS (`wh-859`) |
 | Caudillo: Rosas first governor / fell; Páez leaves Gran Colombia; Santa Anna overthrown; Franco’s title ends with his death | 1829 / 1852; 1830; 1855; 1975 CE | Wallace; Roithmann; García Calderón; Lincoln Papers; SNL (`wh-860`) |
-| Mexican Revolution: rising called / Constitution / end (Library of Congress timeline) | 20 November 1910 / 5 February 1917 / 30 November 1920 CE | the Library of Congress; the Constitution (`wh-861`) |
-| Lei Áurea: signed | 13 May 1888 CE | the Senate's news agency; Fischer and Grinberg (`wh-862`) |
-| Qajar Iran: dynasty began (Bakhash) / crowned (Sykes) / constitution signed / deposed | 1794 / 1796 / 30 December 1906 / 31 October 1925 CE | Bakhash; Sykes (`wh-863`) |
-| Chulalongkorn: born / reigned / crowned / died | 20 September 1853 / 1868 – 1910 / 1873 / 23 October 1910 CE (24 October in Wood) | *Twentieth Century Impressions of Siam*; Frankfurter; Wood (`wh-864`) |
-| Young Turk Revolution: constitution restored / parliament met | 23 – 24 July 1908 / 17 December 1908 CE | Doygun; Buxton; FRUS (`wh-865`; `wh-866`, `wh-867` and `wh-870` are `undatable`) |
+| Mexican Revolution: rising called / Constitution / end by convention (Obregón sworn in at midnight, term from 1 December) | 20 November 1910 / 5 February 1917 / 30 November 1920 CE | Haggerty, *Mexico: A Country Study*; Archontology (`wh-861`) |
+| Lei Áurea: Free Womb Law / signed | 28 September 1871 / 13 May 1888 CE | Jarvis to Bayard, FRUS 1888; Fischer and Grinberg (`wh-862`) |
+| Qajar Iran: Zand ruler beaten / founder crowned / constitution signed / dynasty abolished | 1794 / 1796 / 30 December 1906 / 31 October 1925 CE | Bakhash; Sykes; FRUS 1925 (`wh-863`) |
+| Chulalongkorn: born / king / crowned in his own right / Laos ceded / died | 20 September 1853 / 1 October 1868 / 16 November 1873 / 3 October 1893 / 23 October 1910 CE (24 October in Wood) | *Encyclopedia of World Biography*; Nguyen and Bui; FRUS 1893 (`wh-864`) |
+| Young Turk Revolution: Niyazi’s revolt / ultimatum / constitution restored / parliament / mutiny / sultan deposed / coup | 4 July / 23 July / 24 July / 17 December 1908 / 13 April / 27 April 1909 / 23 January 1913 CE | Buxton; Akşin; Ahmetoğlu; FRUS 1908–1909 (`wh-865`) |
 | Transatlantic telegraph cable: first completed / lasting link | 5 August 1858 / 27 July 1866 CE | Bright; Field (`wh-868`) |
 | World's fair: Great Exhibition | 1 May – 11 October 1851 CE | the Commissioners' report; the V&A (`wh-869`) |
 | First World War: first declared / armistice / treaty signed | 28 July 1914 / 11 November 1918 / 28 June 1919 CE | the Library of Congress; Powell (`wh-871`) |
@@ -1810,20 +1813,20 @@ wh-847: 8 February 1904; 27 – 28 May 1905; 5 September 1905
 wh-848: 1612; 1911; 1937; 1938
 wh-849: 1834; 12; 1917; 2; 1920; 1
 wh-850: 1896; 1901; 20; 940; 32,000
-wh-851: 1795; 1799; 29; 1864; 9; 1910; 63; 2010
-wh-852: 5; 1830; 1913; 1999
-wh-853: 13; 1787; 18; 20; 1788; 26; 11
-wh-854: 6; 1840; 21; 500; 1975
-wh-855: 1775; 1883; 1950
+wh-851: 635; 1795; 1799; 29; 1864; 9; 1910; 63; 2010
+wh-852: 5; 1830; 19; 1913; 1999
+wh-853: 13; 1787; 18; 20; 1788; 26; 11; 732
+wh-854: 6; 1840; 21; 500; 39; 1975
+wh-855: 1775; 1883; 14; 1933; 1950
 wh-856: 1845; 1855; 50; 1846; 1924; 52; 1860; 1914; 1917; 1921
 wh-857: 1860; 6; 1882; 1893; 45
 wh-858: 1850; 1913; 1853; 25; 6; 1870; 1930
 wh-859: 14; 1879; 17; 1881; 20; 1883; 4; 1884
 wh-860: 1829; 1852; 1975
 wh-861: 20; 1910; 5; 1917; 30; 1920; 1.9; 3.5
-wh-862: 13; 1888; 600,000
-wh-863: 1794; 1796; 30; 1906; 31; 1925
-wh-864: 20; 1853; 1; 1868; 23; 1910; 1874; 1905
+wh-862: 28; 1871; 13; 1888; 600,000
+wh-863: 1794; 1796; 1813; 1828; 30; 1906; 31; 1925
+wh-864: 20; 1853; 1; 1868; 1874; 1905; 3; 1893; 23; 1910
 wh-865: 24; 1908; 17; 27; 1909; 281
 wh-866: 1882; 1896; 29; 31; 1897; 14; 1948
 wh-867: 1821; 1871; 1931
