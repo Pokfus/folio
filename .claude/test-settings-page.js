@@ -54,19 +54,24 @@ function seed() {
   const base = "http://127.0.0.1:" + server.address().port + "/";
   const browser = await chromium.launch(LAUNCH);
   const errs = [];
-  const open = async (viewport) => {
+  const open = async (viewport, state = seed()) => {
     const ctx = await browser.newContext({ viewport, hasTouch: viewport.width < 500 });
     const page = await ctx.newPage();
     page.on("console", (m) => { const t = m.text(); if (m.type() === "error" && !isNoise(t)) errs.push(t); });
     page.on("pageerror", (e) => errs.push(String(e)));
     await page.route(/supabase\.co/, (route) => route.fulfill({ status: 200, contentType: "application/json", body: "[]" }));
-    await page.addInitScript((s) => { if (!localStorage.getItem("__seeded")) { localStorage.setItem("__seeded", "1"); localStorage.setItem("folio_v1", JSON.stringify(s)); } }, seed());
+    if (state) await page.addInitScript((s) => { if (!localStorage.getItem("__seeded")) { localStorage.setItem("__seeded", "1"); localStorage.setItem("folio_v1", JSON.stringify(s)); } }, state);
     await page.goto(base + "#settings", { waitUntil: "load" });
     await page.waitForSelector("#sw-night", { timeout: 30000 });
     await page.waitForTimeout(600);
     return page;
   };
   const st = (page) => page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")));
+
+  const fresh = await open({ width: 1280, height: 900 }, null);
+  check("new visitors start with Spark selected", await fresh.getAttribute("body", "data-theme") === "spark" &&
+    await fresh.getAttribute('.theme-opt[data-theme="spark"]', "aria-pressed") === "true");
+  await fresh.context().close();
 
   /* ================= desktop ================= */
   const page = await open({ width: 1440, height: 950 });

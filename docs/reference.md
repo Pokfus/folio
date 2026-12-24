@@ -6334,7 +6334,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   **Collection banners and all theme decorations are STATIC — no animated patterns** (removed on request).
   Themes register in `THEMES` plus the `THEME_OPTS` picker table, **both at module scope beside each other**
   since the chest overlay, the friends list and the admin tab all draw a theme. **`FREE_THEMES` includes
-  Folio (default) and Spark.** All other choices are collectible (see `docs/reliquary.md`). **The one a reader
+  Spark (default) and Folio.** All other choices are collectible (see `docs/reliquary.md`). **The one a reader
   wears is SYNCED, on `profiles` rather than in the progress blob** (`S.theme`, `themePushSoon`, schema
   section 14): `progress` is RLS-scoped to its owner, so a friends list would have to pull every friend's
   whole blob to read one string, where `profiles` is readable by any signed-in user. `themeSyncMissing`
