@@ -16657,7 +16657,9 @@ window.GLOSSARY = {
 "Ancient_Egyptian_army": "",
 "Ancient_Egyptian_society": "",
 "Ancient_Egyptian_peasant": "",
-"Ancient_Egyptian_craftsman": ""
+"Ancient_Egyptian_craftsman": "",
+"Diplomacy": "",
+"Tribute": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36296,7 +36298,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_army": ["Egyptian army of the pharaohs","ancient Egyptian armies","pharaonic army","military of ancient Egypt","ancient Egyptian military"],
 "Ancient_Egyptian_society": ["Egyptian society","society of ancient Egypt","ancient Egyptian social classes"],
 "Ancient_Egyptian_peasant": ["Egyptian peasant","Egyptian peasants","Egyptian peasantry","ancient Egyptian farmer"],
-"Ancient_Egyptian_craftsman": ["Egyptian craftsman","Egyptian craftsmen","ancient Egyptian artisan","Egyptian artisans"]
+"Ancient_Egyptian_craftsman": ["Egyptian craftsman","Egyptian craftsmen","ancient Egyptian artisan","Egyptian artisans"],
+"Tribute": ["tributes"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53315,7 +53318,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_army": ["institution","warfare","military","history","egypt"],
 "Ancient_Egyptian_society": ["concept","society","history","egypt"],
 "Ancient_Egyptian_peasant": ["people","agriculture","society","history","egypt"],
-"Ancient_Egyptian_craftsman": ["people","art","society","history","egypt"]
+"Ancient_Egyptian_craftsman": ["people","art","society","history","egypt"],
+"Diplomacy": ["concept","politics","history","foreign relations"],
+"Tribute": ["concept","economy","politics","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

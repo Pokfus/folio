@@ -1582,10 +1582,10 @@ safe.
     eg-818  Ancient Egyptian army
     eg-819  Mace
     eg-820  Battle of the Delta
-    eg-821  Gilukhipa
-    eg-822  TT40
+    eg-821  Diplomacy
+    eg-822  Tribute
     eg-823  Usurpation of monuments
-    eg-824  Topographical list
+    eg-824  Propaganda
     eg-825  Netjer nefer
 
 ### Society and everyday life — `eg-society`

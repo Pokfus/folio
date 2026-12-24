@@ -86473,18 +86473,20 @@
    ]
   },
   "eg-821": {
-   "answer": "Gilukhipa",
-   "title": "Gilukhipa",
-   "url": "https://en.wikipedia.org/wiki/Gilukhipa",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "diplomacy",
+   "title": "Diplomacy",
+   "url": "https://en.wikipedia.org/wiki/Diplomacy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-822": {
-   "answer": "TT40",
-   "title": "TT40",
-   "url": "https://en.wikipedia.org/wiki/TT40",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "tribute",
+   "title": "Tribute",
+   "url": "https://en.wikipedia.org/wiki/Tribute",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-823": {
    "answer": "usurpation of monuments",
@@ -86492,27 +86494,15 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Nineteenth Dynasty of Egypt",
-    "Twentieth Dynasty of Egypt",
-    "Art of ancient Egypt",
-    "Giza pyramid complex",
-    "New Kingdom of Egypt"
-   ]
+   "manual": true
   },
   "eg-824": {
-   "answer": "topographical list",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "List of Egyptian deities",
-    "List of Theban tombs",
-    "List of ultras of Africa",
-    "TT34",
-    "List of ancient Egyptian royal consorts"
-   ]
+   "answer": "propaganda",
+   "title": "Propaganda",
+   "url": "https://en.wikipedia.org/wiki/Propaganda",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-825": {
    "answer": "netjer nefer",
@@ -86520,13 +86510,7 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Nome (Egypt)",
-    "Kemetism",
-    "Akhenaten",
-    "Nynetjer",
-    "Neferhetepes"
-   ]
+   "manual": true
   },
   "eg-826": {
    "answer": "ancient Egyptian society",
