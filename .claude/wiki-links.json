@@ -86336,8 +86336,9 @@
    "answer": "Egyptian language",
    "title": "Egyptian language",
    "url": "https://en.wikipedia.org/wiki/Egyptian_language",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-892": {
    "answer": "Ptolemaic hieroglyphs",
@@ -86345,20 +86346,15 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "List of Egyptian hieroglyphs",
-    "Ptolemaic Kingdom",
-    "Egyptian Hieroglyphs Extended-A",
-    "Egyptian hieroglyphs",
-    "Demotic Egyptian script"
-   ]
+   "manual": true
   },
   "eg-895": {
    "answer": "hieratic",
    "title": "Hieratic",
    "url": "https://en.wikipedia.org/wiki/Hieratic",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-896": {
    "answer": "Old Coptic",
@@ -86474,7 +86470,7 @@
    "answer": "phonetic complement",
    "title": "Phonetic complement",
    "url": "https://en.wikipedia.org/wiki/Phonetic_complement",
-   "via": "glossary",
+   "via": "manual",
    "status": "ok",
    "manual": true
   },
@@ -86482,7 +86478,7 @@
    "answer": "determinative",
    "title": "Determinative",
    "url": "https://en.wikipedia.org/wiki/Determinative",
-   "via": "glossary",
+   "via": "manual",
    "status": "ok",
    "manual": true
   },

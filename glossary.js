@@ -32973,7 +32973,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cedrus_libani": ["cedar of Lebanon","Lebanon cedar"],
 "Mersa_Gawasis": ["Wadi Gawasis","Mersa/Wadi Gawasis","Sewew"],
 "Egyptian_language": ["Egyptian language","ancient Egyptian language"],
-"Ptolemaic_hieroglyphs": ["Ptolemaic hieroglyphs","Ptolemaic script"],
+"Ptolemaic_hieroglyphs": ["Ptolemaic hieroglyphs","Ptolemaic script","Ptolemaic writing"],
 "Phonetic_complement": ["phonetic complement","phonetic complements"],
 "Hieratic": ["hieratic","hieratic script"],
 "Old_Coptic": ["Old Coptic"],
