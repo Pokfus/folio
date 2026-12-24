@@ -727,8 +727,11 @@ Filled batch by batch, from the source each row names.
 | Ashanti Empire: Feyiase / MacCarthy killed / Kumasi burned / annexed / Asantehene restored | 1701 / 1824 / February 1874 / 1901 / 1935 CE | McCaskie; Nyarko; V&A (`wh-738`) |
 | Indian Ocean slave trade: estimates begin / sea export banned / slavery abolished on Zanzibar | by 800 CE / 5 June 1873 / 1897 CE | Boston University tables; treaty text; Liebst (`wh-739`; `undatable`) |
 | Trans-Saharan slave trade: under way / Ottoman ban / last traffic to Libya | by 800 CE / 1857 / late 1920s CE | Boston University tables; Montalbano (`wh-740`; `undatable`) |
-| Olaudah Equiano: born (his account) / freed / Narrative / died | 1745 / 10 July 1766 / 1789 / 31 March 1797 CE (baptised 9 February 1759 as from Carolina) | the *Narrative*; Hoare; Matiu; Carey (`wh-742`; `wh-741`, `wh-744`, `wh-745`, `wh-746` are `undatable`) |
-| Slave Trade Act 1807: royal assent / in force / Commons vote | 25 March / 1 May / 23 February 1807 CE | the Act; Hansard (`wh-743`) |
+| Abolitionism: Germantown protest / London committee / British trade ban / British colonies Act / France / United States / Brazil | 1688 / 22 May 1787 / 25 March 1807 / 28 August 1833 / 27 April 1848 / 6 December 1865 / 13 May 1888 CE | NPS; Clarkson; the Act; Bank of England; Pluskota; National Archives; FAPESP (`wh-741`) |
+| Olaudah Equiano: born (his account) / freed / Narrative / died | 1745 / 10 July 1766 / 1789 / 31 March 1797 CE (baptised 9 February 1759 as from Carolina) | the *Narrative*; Carey; Shillington; Westminster Abbey (`wh-742`) |
+| Slave Trade Act 1807: Commons vote / royal assent / in force / last lawful landing / felony | 23 February 1807 / 25 March 1807 / 1 May 1807 / 1 March 1808 / 14 May 1811 CE | the Act; Hansard; pdavis.nl (`wh-743`) |
+| Creolisation: the word creole / the term itself | in use by the late 1500s / by 1850 CE | Kabir 2023; Mufwene 2002 (`wh-744`) |
+| African diaspora: the phrase / African-born people outside Africa / Atlantic captives embarked / landed | in wide use from the 1950s and 1960s / about 21 million in 2024 / about 12.5 million, 1501–1866 / about 10.7 million | New Dictionary of the History of Ideas; Muenz and Yaryyeva 2025; SlaveVoyages; Eltis 2007 (`wh-745`) |
 | John Locke: lived / *Two Treatises* / *Essay* | 1632 – 1704 / 1689 (title page 1690) / 1689 CE | Uzgalis and Tuckness (SEP); Laslett (`wh-747`) |
 | Montesquieu: lived / *Persian Letters* / *Spirit of Laws* | 1689 – 1755 / 1721 / 1748 CE | SEP; Stewart (`wh-748`) |
 | Voltaire: lived / *English Letters* / Calas executed (museum; 9 March in his treatise) / Calas cleared | 21 November 1694 – 30 May 1778 / 1733 / 10 March 1762 / 1765 CE | Tallentyre; Musée protestant (`wh-749`) |
@@ -1670,11 +1673,11 @@ wh-737: 1600; 1650; 1724; 1727; 1892
 wh-738: 1701; 1824; 1874; 1901
 wh-739: 800; 1873; 1897
 wh-740: 800; 1857; 1920
-wh-741: 1688; 1787; 1807; 1888
+wh-741: 1787; 1807; 1833; 1888
 wh-742: 1745; 1766; 1789; 1797
 wh-743: 1807; 100; 283
-wh-744: 1500; 1600; 1774
-wh-745: 12.5; 1515; 1865; 10.5
+wh-744: 1500; 1850
+wh-745: 12.5; 1950; 1960; 21; 2024
 wh-746: 1690; 1748; 1784; 1790
 wh-747: 1632; 1683; 1689; 1690; 1704
 wh-748: 1689; 1721; 1748; 1751; 1755
