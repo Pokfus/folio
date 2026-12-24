@@ -2972,6 +2972,32 @@
    },
    "cards": 1
   },
+  "pl:q1232473": {
+   "name": "Ludus Magnus",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q1232473",
+   "at": [
+    12.495,
+    41.89
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Ludus Magnus",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q14752696",
+     "Q7362268",
+     "Q6699052",
+     "Q839954",
+     "Q641226"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q1234240": {
    "name": "Lake Copais",
    "kind": "lake",
@@ -10147,6 +10173,29 @@
     "via": "add-place"
    }
   },
+  "pl:q207808": {
+   "name": "Circus Maximus",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q207808",
+   "at": [
+    12.4857,
+    41.8859
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Circus Maximus",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q477396"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q207896": {
    "name": "Quirinal Hill",
    "kind": "hill",
@@ -16345,6 +16394,29 @@
     "classes": [
      "Q690840",
      "Q515"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
+  "pl:q380530": {
+   "name": "Temple of Castor and Pollux",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q380530",
+   "at": [
+    12.4856,
+    41.8917
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Temple of Castor and Pollux",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q867143",
+     "Q109607"
     ],
     "via": "title",
     "km": 0
@@ -24146,6 +24218,29 @@
     ],
     "via": "add-place"
    }
+  },
+  "pl:q836108": {
+   "name": "Baths of Diocletian",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q836108",
+   "at": [
+    12.4983,
+    41.9028
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Baths of Diocletian",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q6581615",
+     "Q839954"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
   },
   "pl:q83628": {
    "name": "Erhai Lake",
