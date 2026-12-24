@@ -951,6 +951,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
 | the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| the Bridgeness slab showing the Second Legion’s vexillum | c. 142 – 143 CE (RIB) | `rm-665` |
+| the aquila: three lost with Varus / the first recovered / the last recovered | 9 CE / 15 CE / 41 CE | `rm-664` |
+| the aquila the legions’ sole standard (Pliny gives Marius’s second consulship; the year is Smith’s and Grout’s) | 104 BCE | `rm-664` |
 | the urban cohorts: hold the Forum and Capitol / besieged on the Capitol / the 13th in Mauretania | 41 CE / 69 CE / before 85 CE | `rm-653` |
 | the dilectus: forced levy after the Varus disaster (Cassius Dio) | 9 CE | `rm-647` |
 | the scutum: adopted (one reconstruction) / the Dura-Europos shield | by c. 400 BCE / c. 256 CE | `rm-659` |
@@ -1653,7 +1656,8 @@ rm-657: 216; 200
 rm-658: 390; 360; 225; 200; 101
 rm-659: 400; 256
 rm-660: 15; 9; 122; 138
-rm-664: 104; 9; 15
+rm-663: 20
+rm-664: 104; 9; 15; 41
 rm-666: 275
 rm-671: 262; 133
 rm-673: 58
