@@ -396,7 +396,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Saturnalia instituted with the temple (tradition, Livy) | 497 BCE | `rm-917` |
 | the cult of Aesculapius arrives on the Tiber Island / also dated (Platner and Ashby give both) | 291 BCE / 292 BCE | `rm-921` |
 | Tiber Island: plague at Rome / sacred snake of Aesculapius arrives (traditional; one entry of Platner and Ashby says 292) / temple dedicated, perhaps | 293 BCE / 291 BCE / 289 BCE | `rm-921` |
-| the Capitoline Brutus: the museum's dating / also dated (a review) / donated | c. 400 – 200 BCE / c. 125 – 75 BCE / 1564 | `rm-972` |
+| the Capitoline Brutus: the museum's dating / also dated (a review) / donated / demanded by Napoleon's truce with the pope | c. 400 – 200 BCE / c. 125 – 75 BCE / 1564 / 1796 | `rm-972` |
 
 ## The middle and late Republic
 
@@ -598,7 +598,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the *Georgics* finished and read to Octavian (begun about 7 years earlier, c. 36; an 1898 handbook has 37 – 30) | 29 BCE | `rm-951` |
 | Propertius born (a guess) | c. 50 BCE | `rm-957` |
 | Propertius: first book published (estimate) | c. 26 – 25 BCE | `rm-957` |
-| the Tomb of Eurysaces built (the Capitoline Museums) / found | c. 40 – 30 BCE / 1838 | `rm-971` |
+| the Tomb of Eurysaces built (the Capitoline Museums 40 – 30 BCE; Turismo Roma 30 – 20 BCE) / enclosed by Honorius / uncovered | c. 40 – 20 BCE / early 5th century CE / 1838 | `rm-971` |
 | the Pompeian styles (Mau): the first / the second begins / the fourth / the scheme published | c. 200 – 90 BCE / c. 80 BCE / c. 50 – 79 CE / 1882 | `rm-977` |
 | the Basilica Aemilia: contracted / rebuilt by Paullus / burned | 179 BCE / 55 – 34 BCE / 14 BCE | `rm-984` |
 | Roman aqueducts: the first at Rome (Aqua Appia) / Agrippa's water board / the last at Rome (Aqua Alexandrina) / cut by the Goths | 312 BCE / 11 BCE / 226 CE / 537 CE | `rm-988` |
@@ -927,10 +927,11 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Trimalchio’s dinner found at Trogir | c. 1645 (Pace) or c. 1653 (Lučin) | `rm-962` |
 | Martial: born / in Rome / dead by (Ker) | c. 38 – 41 CE / c. 63 – 100 CE / 104 CE | `rm-963` |
 | Martial: On the Spectacles / Epigrams 7 / Epigrams 10, second edition / 12 | 80 CE (usual view) / December 92 CE / 98 CE / c. 103 CE | `rm-963` |
-| Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / c. 127 CE | `rm-964` |
+| Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / 127 CE or soon after | `rm-964` |
 | the Institutio Oratoria published (Gwynn) | c. 93 – 95 CE | `rm-965` |
-| Tacitus: born / consul / governor of Asia / died (Livius) | c. 55 CE / 97 CE / 113 CE / c. 120 CE | `rm-966` |
-| the Lives of the Caesars published (Rolfe) | 120 CE | `rm-967` |
+| Tacitus: born / consul / governor of Asia / last evidence; died | c. 55 CE / 97 CE / c. 112 – 113 CE / 116 CE | `rm-966` |
+| the Lives of the Caesars dedicated to Septicius Clarus as prefect (119 – 122 CE) | c. 120 CE | `rm-967` |
+| the Golden Ass written (estimates run from the 150s to the 180s) | c. 150 – 190 CE | `rm-968` |
 | the Cancelleria Reliefs carved / also dated (Freyberger) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
 | the Farnese Hercules: the Greek type / the copy carved / the Farnese dig began / the legs replaced | c. 400 – 300 BCE / c. 200 – 300 CE / 1545 / 1787 | `rm-975` |
 | the House of the Vettii: buried / excavated / also dated / reopened | 79 CE / 1894 – 1895 / 1894 – 1896 / 2023 | `rm-976` |
@@ -1941,11 +1942,12 @@ rm-962: 60; 70
 rm-963: 38; 41; 63; 100; 80; 104
 rm-964: 100; 110; 127
 rm-965: 93; 95
-rm-966: 55; 97; 113; 120
+rm-966: 55; 97; 112; 113; 116; 120
 rm-967: 120
+rm-968: 150; 190
 rm-969: 330; 353; 391
 rm-970: 1380; 1417; 1459
-rm-971: 40; 30
+rm-971: 40; 20; 1838
 rm-972: 400; 200; 1564
 rm-974: 81; 96; 1937; 1939
 rm-975: 200; 300; 1545
