@@ -749,7 +749,7 @@ Filled batch by batch, from the source each row names.
 | Reign of Terror: Tribunal / Committee / Law of Suspects / Prairial law / 9 Thermidor / Robespierre executed | 10 March 1793 / 6 April 1793 / 17 September 1793 / 10 June 1794 / 27 July 1794 / 28 July 1794 CE | Parcours Révolution; the Convention’s decrees; EBSCO (`wh-760`) |
 | Maximilien Robespierre: born / joined the Committee / Terror speech / Supreme Being festival / Prairial law / died | 6 May 1758 / 27 July 1793 / 5 February 1794 / 8 June 1794 / 10 June 1794 / 28 July 1794 CE | Jones and Macdonald; Archontology; Parcours Révolution (`wh-761`) |
 | Napoleon: born / Brumaire / empire proclaimed / abdications / died | 15 August 1769 / 9 – 10 November 1799 / 18 May 1804 / 6 April 1814 and 22 June 1815 / 5 May 1821 CE | Encyclopedia of World Biography; Château de Fontainebleau; Lugli et al. (`wh-762`) |
-| Napoleonic Wars: Britain declares war / Austerlitz / Leipzig / Waterloo / Second Treaty of Paris | May 1803 / 2 December 1805 / 16 – 19 October 1813 / 18 June 1815 / 20 November 1815 CE | International Encyclopedia of the Social Sciences; National Army Museum; Encyclopedia.com, Treaties of Paris (`wh-763`) |
+| Napoleonic Wars: Britain declares war / Austerlitz / Leipzig / Waterloo / Second Treaty of Paris | 18 May 1803 / 2 December 1805 / 16 – 19 October 1813 / 18 June 1815 / 20 November 1815 CE | International Encyclopedia of the Social Sciences; National Army Museum; Esdaile; Encyclopedia.com, Treaties of Paris (`wh-763`) |
 | Napoleonic Code: drafted / promulgated / rule on employers’ word dropped / slavery beside it ends / marital power ends | August 1800 – January 1801 / 21 March 1804 / 1868 / 1848 / 1938 CE (2,281 articles) | Department of Justice Canada; Halpérin; Scalise (`wh-764`) |
 | Battle of Waterloo: Ligny / battle / Napoleon abdicates | 16 June / 18 June / 22 June 1815 CE (first attack about 11:30 AM, Prussians about 4:30 PM) | National Army Museum; Siborne; Encyclopedia of World Biography (`wh-765`) |
 | Congress of Vienna: met / secret treaty / slave trade declaration / Final Act | September 1814 – June 1815 / 3 January 1815 / 8 February 1815 / 9 June 1815 CE | Sluga; Webster; Lesaffer (`wh-766`) |
@@ -1712,7 +1712,7 @@ wh-761: 1758; 27; 1793; 5; 1794; 28
 wh-762: 15; 1769; 9; 10; 1799; 18; 1804; 22; 1815; 5; 1821
 wh-763: 1803; 2; 1805; 16; 19; 1813; 18; 20; 1815; 800,000; 1 million
 wh-764: 1800; 1801; 21; 1804; 2,281
-wh-765: 18; 1815; 4; 30; 22,000; 40,000
+wh-765: 18; 1815; 4; 30; 22,000; 24,000; 34,000; 40,000
 wh-766: 1814; 1815
 wh-767: 1791; 1793; 1803; 1804
 wh-768: 1743; 1794; 1801; 1803

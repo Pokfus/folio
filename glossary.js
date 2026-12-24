@@ -18746,7 +18746,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Maximilien_Robespierre": "1758 – 1794",
 "Napoleon": "1769 – 1821",
 "Napoleonic_Code": "promulgated 21 March 1804",
-"Napoleonic_Wars": "May 1803 – 20 November 1815",
+"Napoleonic_Wars": "18 May 1803 – 20 November 1815",
 "Simón_Bolívar": "1783 – 1830",
 "Spanish_American_wars_of_independence": "1808 – 1826",
 "Toussaint_Louverture": "c. 1743 – 1803",
