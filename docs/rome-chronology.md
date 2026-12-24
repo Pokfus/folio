@@ -584,7 +584,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Fabius Pictor's embassy to Delphi after Cannae | 216 BCE | `rm-940` |
 | Fabius Pictor's date for the founding of Rome (first year of the 8th Olympiad) | 748 – 747 BCE; the card prints 747 BCE, as the Loeb note does | `rm-940` |
 | the Philippics: the first / the last surviving | 2 September 44 BCE / 21 April 43 BCE | `rm-941` |
-| the letters to Atticus: the first / the last | 68 BCE / 44 BCE | `rm-942` |
+| the letters to Atticus: the first / the last / found by Petrarch | 68 BCE / 44 BCE / 1345 | `rm-942` |
 | De officiis written | 44 BCE | `rm-943` |
 | the Rhetorica ad Herennium probably written (Caplan; Calboli) | c. 86 – 82 BCE | `rm-944` |
 | De rerum natura: first mentioned (Cicero to Quintus) | 54 BCE | `rm-945` |
@@ -911,7 +911,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Ovid: born / banished / died / also dated (Peck) | 43 BCE / 8 CE / 17 CE / 18 CE | `rm-953` |
 | the Metamorphoses nearly finished at the banishment (Ovid's claim) | 8 CE | `rm-954` |
 | the Tristia written | 9 – 13 CE | `rm-955` |
-| Livy: born / died | 59 BCE / 17 CE | `rm-956` |
+| Livy: born / died (Jerome) | 59 BCE / 17 CE; perhaps 64 BCE / 12 CE | `rm-956` |
+| Livy: books 1–5 published | 27 – 25 BCE | `rm-956` |
 | Propertius still alive (the poem for Apollo's games, per Duff) | 16 BCE | `rm-957` |
 | Cornelius Gallus: the Philae stele / prefect renewed / died / Dio's year | 16 April 29 BCE / 27 BCE / 27 BCE / 26 BCE | `rm-958` |
 | Seneca the Younger: born / exiled / died | c. 4 BCE / 41 – 49 CE / 65 CE | `rm-959` |
@@ -1921,7 +1922,7 @@ rm-951: 37; 30
 rm-952: 65; 17; 8
 rm-953: 43; 8; 17; 18
 rm-955: 9; 13
-rm-956: 59; 31; 17
+rm-956: 59; 64; 27; 25; 17; 12
 rm-957: 50; 41; 16
 rm-958: 70; 29; 27; 26
 rm-959: 4; 41; 49; 65
