@@ -85630,18 +85630,20 @@
    "status": "ok"
   },
   "eg-771": {
-   "answer": "slab stela",
-   "title": "Slab stela",
-   "url": "https://en.wikipedia.org/wiki/Slab_stela",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "funerary stela",
+   "title": "Stele",
+   "url": "https://en.wikipedia.org/wiki/Stele",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-772": {
-   "answer": "Djefaihapi",
-   "title": "Djefaihapi",
-   "url": "https://en.wikipedia.org/wiki/Djefaihapi",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "mortuary cult",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-773": {
    "answer": "offering list",
@@ -85658,22 +85660,20 @@
    ]
   },
   "eg-774": {
-   "answer": "Raemkai",
+   "answer": "scenes of daily life",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Raemka",
-    "Djedkare Isesi"
-   ]
+   "manual": true
   },
   "eg-775": {
-   "answer": "Senebtisi",
-   "title": "Senebtisi",
-   "url": "https://en.wikipedia.org/wiki/Senebtisi",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "grave goods",
+   "title": "Grave goods",
+   "url": "https://en.wikipedia.org/wiki/Grave_goods",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-776": {
    "answer": "overseer shabti",

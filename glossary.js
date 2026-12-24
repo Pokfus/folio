@@ -16634,7 +16634,11 @@ window.GLOSSARY = {
 "Embalmer": "",
 "Funeral_procession": "",
 "Coffin": "",
-"Tomb_chapel": ""
+"Tomb_chapel": "",
+"Funerary_stela": "",
+"Mortuary_cult": "",
+"Scenes_of_daily_life": "",
+"Grave_goods": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22777,7 +22781,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Letters_to_the_dead": "c. 2400 – 600 BCE",
 "Books_of_Breathing": "late 4th century BCE – 2nd century CE",
 "Slab_stela": "c. 2589–2566 BCE",
-"Djefaihapi": "fl. c. 1956–1910 BCE",
+"Djefaihapi": "fl. c. 1956–1911 BCE",
 "Raemkai": "fl. c. 2400 BCE",
 "Senebtisi": "c. 1850–1775 BCE",
 "Overseer_shabti": "c. 1290–700 BCE",
@@ -36229,7 +36233,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Embalmer": ["embalmer","embalmers"],
 "Funeral_procession": ["funeral procession","funeral processions","funerary procession","funerary processions"],
 "Coffin": ["coffin","coffins"],
-"Tomb_chapel": ["tomb chapels","tomb-chapel","offering chapel"]
+"Tomb_chapel": ["tomb chapels","tomb-chapel","offering chapel"],
+"Funerary_stela": ["funerary stela","funerary stelae","funeral stela","grave stela"],
+"Mortuary_cult": ["mortuary cult","mortuary cults","funerary cult","funerary cults"],
+"Scenes_of_daily_life": ["scenes of daily life","daily life scenes","daily-life scenes","scene of daily life"],
+"Grave_goods": ["grave goods","burial goods","funerary goods"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53225,7 +53233,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Embalmer": ["occupation","society","history","death"],
 "Funeral_procession": ["practice","history","religion","death"],
 "Coffin": ["object","history","religion","death"],
-"Tomb_chapel": ["building","architecture","religion","history","egypt","death"]
+"Tomb_chapel": ["building","architecture","religion","history","egypt","death"],
+"Funerary_stela": ["object","art","religion","egypt","death"],
+"Mortuary_cult": ["religion","history","egypt","death"],
+"Scenes_of_daily_life": ["art","history","egypt","religion"],
+"Grave_goods": ["object","history","religion","death"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
