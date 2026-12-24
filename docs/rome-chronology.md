@@ -922,7 +922,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Cornelius Gallus: born (Jerome) / prefect of Egypt / the Philae stele / died (Jerome; Dio) | 70 BCE / 30 BCE / 16 April 29 BCE / 27 BCE; 26 BCE | `rm-958` |
 | Seneca the Younger: born (estimate) / exiled / Nero’s adviser / died | c. 4 BCE / 41 – 49 CE / 54 – 62 CE / 65 CE | `rm-959` |
 | Musonius Rufus: exiled by Nero / returned / second exile | 65 CE / 68 CE / under Vespasian, recalled by Titus (no year given) | `rm-960` |
-| Lucan's Civil War: writing ended with his death | 65 CE | `rm-961` |
+| Lucan's Civil War: the war told / written under Nero, ended by the poet's death (born 3 Nov 39, died 30 April 65, aged 25) | 49 – 48 BCE / by 65 CE | `rm-961` |
 | Martial: born / in Rome / dead by (Ker) | c. 38 – 41 CE / c. 63 – 100 CE / 104 CE | `rm-963` |
 | Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / c. 127 CE | `rm-964` |
 | the Institutio Oratoria published (Gwynn) | c. 93 – 95 CE | `rm-965` |
@@ -1933,6 +1933,7 @@ rm-957: 50; 41; 26; 25; 16
 rm-958: 70; 30; 29; 27; 26
 rm-959: 4; 41; 49; 54; 62; 65
 rm-960: 30; 65; 68
+rm-961: 65
 rm-963: 38; 41; 63; 100; 104
 rm-964: 100; 110; 127
 rm-965: 93; 95
