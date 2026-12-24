@@ -18623,7 +18623,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Linear_perspective": "from c. 1413",
 "Printing_press": "from c. 1450",
 "Johannes_Gutenberg": "died 1468",
-"Northern_Renaissance": "from the later 15th century",
+"Northern_Renaissance": "c. 1380 – 1580, by one view",
 "Erasmus": "c. 1466 – 1536",
 "Niccolò_Machiavelli": "1469 – 1527",
 "Reformation": "16th century",

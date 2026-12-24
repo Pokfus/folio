@@ -605,18 +605,21 @@ Filled batch by batch, from the source each row names.
 | Cahokia: becomes a city / decline begins / abandoned | c. 1050 / before 1200 / c. 1350 – 1400 CE | Kessler et al.; Pompeani et al. (`wh-618`) |
 | Ancestral Puebloans: farming life / Chaco era / cliff dwellings / northern area left | from c. 300 BCE / c. 850 – 1150 / from c. 1180 / by c. 1280 – 1300 CE | Hurst and Till; Pinotti et al.; National Park Service; Kohler et al. (`wh-619`) |
 | Chaco Canyon: great houses built / regional centre / largely empty | c. 850 – 1150 / by c. 1050 / c. 1150 CE | Pinotti et al.; National Park Service; Lentz et al. (`wh-620`) |
-| Italian city-states: communes began | c. 1100 CE | Wickham (`wh-622`; `wh-621`, `wh-625` are `undatable`) |
-| Florence: florin / priors / republic ended (1530 is the siege) | from 1252 / from 1282 / 1532 CE | Einaudi; Machiavelli; Byatt (`wh-623`) |
-| House of Medici: rule / bank / Pazzi plot / dukes | 1434 – 1737 / from 1397 / 26 April 1478 / from 1532 CE | Historisches Lexikon der Schweiz; EBSCO; Byatt (`wh-624`) |
-| Petrarch: lived / crowned / Ventoux letter | 1304 – 1374 / 8 April 1341 / dated 26 April, read as 1336 CE | Università di Bologna; Nicholl; Mann (`wh-626`) |
-| Leonardo: lived / Mona Lisa | 15 April 1452 – 2 May 1519 / 1503 – 1519 CE | Louvre (`wh-627`) |
-| Michelangelo: lived (1474 in his father's notebook) / ceiling / Last Judgement | 6 March 1475 – 18 February 1564 / 1508 – 1512 / 1536 – 1541 CE | Condivi; Symonds; Vatican (`wh-628`) |
-| Linear perspective: reported start / Alberti's treatise | c. 1413 / 1435 – 1436 CE | Hertzmann citing Kemp; Sinisgalli; Horton (`wh-629`) |
-| Printing press: press at Mainz / 42-line Bible / Subiaco book | c. 1450 / c. 1454 – 1455 / 1465 CE | Mainz city site; Library of Congress (`wh-630`) |
-| Gutenberg: born (Mainz / another summary) / Strasbourg suit / 42-line Bible / died | c. 1397 – 1406 (1394 – 1399) / 1439 / c. 1455 / early February 1468 CE | Mainz city site; Gould (`wh-631`; `wh-632` is `undatable`) |
-| Erasmus: born (disputed) / ordained / Greek New Testament / died | c. 1466 – 1469 / 1492 / 1516 / 11 or 12 July 1536 CE | Stanford Encyclopedia; Historisches Lexikon der Schweiz (`wh-633`) |
-| Machiavelli: born / Chancery / *The Prince* drafted (printed 1532) / died | 3 May 1469 / 1498 – 1512 / 1513 / 21 June 1527 CE | Black; Stanford Encyclopedia; the letter of 10 December 1513 (`wh-634`) |
-| Reformation: usual start / Zwingli at Zurich / Augsburg peace / usual end | 1517 / 1519 / 25 September 1555 / 1648 CE | Schaff (`wh-635`) |
+| Renaissance (by a common dating; both limits disputed) | c. 1300 – c. 1600 CE | Duke; Cox (`wh-621`) |
+| Italian city-states: communes form / Peace of Lodi / French invasion | from c. 1100 / 9 April 1454 / 1494 CE | Wickham; Zenobi; Shaw (`wh-622`; `wh-621`, `wh-625` are `undatable`) |
+| Florence: florin / guild priors / Ciompi / republic ended | 1252 / from 1282 / summer 1378 / 1530 (siege), April 1532 (duchy) CE | Einaudi; Machiavelli; Fochesato and Bettarini; Byatt (`wh-623`) |
+| House of Medici: bank / dominance and rule / Pazzi plot / dukes / grand duchy | 1397 – 1494 / 1434 – 1737 (broken 1494 – 1512, 1527 – 1530) / 26 April 1478 / from April 1532 / from 1569 CE | Cassandro; Byatt; Giannini and Baratta (`wh-624`) |
+| Renaissance humanism (usual dating) / Chrysoloras in Florence / school at Mantua | c. 1300 – c. 1600 / 1397 – 1400 / 1423 CE | Duke; Gazzini; Vittorino da Feltre entry (`wh-625`) |
+| Petrarch: lived / left the law / crowned / Ventoux letter | 20 July 1304 – 18 or 19 July 1374 / 1326 / 8 April 1341 / dated 26 April, read as 1336, written up in the 1350s CE | Università di Bologna; Robinson; Marcozzi; Mann; Silvano (`wh-626`) |
+| Leonardo: lived / Last Supper / Mona Lisa begun / to France | 15 April 1452 – 2 May 1519 / 1494 – 1498 / by October 1503 / 1516 CE | Carroll; Cenacolo Vinciano; Louvre (`wh-627`) |
+| Michelangelo: lived (1474 in his father's notebook) / David / ceiling / Last Judgement | 6 March 1475 – 18 February 1564 / 16 August 1501 – 8 September 1504 / 1508 – 1512 / 1536 – 1541 CE | Symonds; Holroyd; Accademia; National Gallery; Vatican (`wh-628`) |
+| Linear perspective: reported start / Alberti's treatise / Uccello's battle / Piero's treatise | perhaps c. 1413 / 1435 – 1436 / c. 1438 – 1440 / c. 1474 – 1475 CE | Hertzmann; Sinisgalli; National Gallery; Museo Galileo (`wh-629`) |
+| Printing press: workshop at Mainz / 42-line Bible / Subiaco book | by 1450 / c. 1454 – 1455 / 1465 CE | Library of Congress; Princeton; Mainz city site (`wh-630`) |
+| Gutenberg: born / at Strasbourg / 42-line Bible / pension / dead by | c. 1397 – 1406 / 1434 – 1444 / c. 1455 / January 1465 / 26 February 1468 CE | City of Mainz; Gutenberg Society; Smyth (`wh-631`; `wh-632` is `undatable`) |
+| Northern Renaissance: one span / Ghent altarpiece / Greek New Testament | late 1300s – c. 1580 / 6 May 1432 / 1516 CE | Hart and Verweij; KIK-IRPA; Rummel and MacPhail (`wh-632`) |
+| Erasmus: born / ordained / Greek New Testament / left Basel / died | 28 October 1466, 1467 or 1469 / 1492 / 1516 / 1529 / 11 or 12 July 1536 CE | Rummel and MacPhail; Bietenholz; Waterbolk (`wh-633`) |
+| Machiavelli: born / chancery / <i>The Prince</i> drafted / died / printed | 3 May 1469 / 19 June 1498 – 7 November 1512 / late 1513 / 21 June 1527 / 1532 CE | Nederman; Black; Inglese (`wh-634`) |
+| Reformation: usual start / Zwingli at Zurich / Peasants’ War / Augsburg peace / usual end | 1517 / 1519 / 1524 – 1525 / 25 September 1555 / 1648 CE | Schaff; Historisches Lexikon der Schweiz; Marshall; German History in Documents (`wh-635`) |
 | Luther: born / entered the Erfurt friary / Worms / died | 10 November 1483 / 1505 / 1521 / 18 February 1546 CE | Melanchthon via the Stanford Encyclopedia (`wh-636`) |
 | Ninety-five Theses: letter to Albrecht dated | 31 October 1517 CE (the door story is Melanchthon's of 1546) | Jacobs; Leppin and Wengert (`wh-637`) |
 | Protestantism: name arose (Protestation at Speyer) | 19 – 25 April 1529 CE | Pollard; Helmer (`wh-638`) |
@@ -1527,20 +1530,20 @@ wh-618: 1050; 1200; 1350; 1400; 10,000; 20,000
 wh-619: 300; 850; 1150; 1180; 1280; 1300
 wh-620: 850; 1050; 1150; 650; 800
 wh-621: 1300; 1455; 1600
-wh-622: 1100; 1454; 1494
+wh-622: 1100; 1200; 1454; 1494
 wh-623: 1252; 1282; 1378; 1532
 wh-624: 1397; 1434; 1478; 1737
-wh-625: 1300; 1397; 1400; 1425; 1600
+wh-625: 1300; 1397; 1400; 1423; 1600
 wh-626: 1304; 1326; 1341; 1374
-wh-627: 1452; 1478; 1503; 1516; 1519
+wh-627: 1452; 1494; 1498; 1503; 1516; 1519
 wh-628: 1475; 1501; 1504; 1508; 1512; 1536; 1541; 1564
-wh-629: 1413; 1435; 1436; 1438; 1440
+wh-629: 1413; 1435; 1436; 1474; 1475
 wh-630: 1450; 1454; 1455; 1465
-wh-631: 1397; 1406; 1434; 1444; 1455; 1468
-wh-632: 1300; 1432; 1516
-wh-633: 1466; 1467; 1469; 1492; 1516; 1536
-wh-634: 1469; 1498; 1512; 1513; 1527
-wh-635: 1517; 1519; 1555; 1648
+wh-631: 1397; 1406; 1434; 1444; 1455; 1465; 1468
+wh-632: 1300; 1432; 1516; 1580
+wh-633: 1466; 1467; 1469; 1492; 1516; 1529; 1536
+wh-634: 1469; 1498; 1512; 1513; 1527; 1532
+wh-635: 1517; 1524; 1525; 1555; 1648
 wh-636: 1483; 1505; 1512; 1521; 1546
 wh-637: 1517; 1546
 wh-638: 1529; 1530
