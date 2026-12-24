@@ -16651,7 +16651,10 @@ window.GLOSSARY = {
 "Taxation": "",
 "Female_pharaoh": "",
 "Royal_succession": "",
-"Punishment_in_ancient_Egypt": ""
+"Punishment_in_ancient_Egypt": "",
+"Border_control": "",
+"Ancient_Egyptian_fortress": "",
+"Ancient_Egyptian_army": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24777,7 +24780,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Murder_of_Parmenion": "330 BCE",
 "Achaean_League": "281/280 – 146 BCE",
 "Hall_of_Supreme_Harmony": "1420",
-"Altan_Khan": "1507 or 1508 – 1582"
+"Altan_Khan": "1507 or 1508 – 1582",
+"Battle_of_the_Delta": "c. 1177 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36283,7 +36287,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Granary": ["granaries"],
 "Female_pharaoh": ["female pharaohs","female king of Egypt","female kings of Egypt"],
 "Royal_succession": ["succession to the throne","royal successions"],
-"Punishment_in_ancient_Egypt": ["ancient Egyptian punishment","punishments in ancient Egypt","Egyptian punishments"]
+"Punishment_in_ancient_Egypt": ["ancient Egyptian punishment","punishments in ancient Egypt","Egyptian punishments"],
+"Border_control": ["border controls","frontier control"],
+"Ancient_Egyptian_fortress": ["ancient Egyptian fortresses","Egyptian fortress","Egyptian fortresses","ancient Egyptian fort","ancient Egyptian forts"],
+"Ancient_Egyptian_army": ["Egyptian army of the pharaohs","ancient Egyptian armies","pharaonic army","military of ancient Egypt","ancient Egyptian military"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53296,7 +53303,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Taxation": ["economy","politics","practice","history","egypt"],
 "Female_pharaoh": ["ruler","women","egypt","kingship"],
 "Royal_succession": ["politics","kingship","concept","egypt"],
-"Punishment_in_ancient_Egypt": ["law","society","history","egypt"]
+"Punishment_in_ancient_Egypt": ["law","society","history","egypt"],
+"Border_control": ["practice","politics","trade","history"],
+"Ancient_Egyptian_fortress": ["building","warfare","architecture","history","egypt"],
+"Ancient_Egyptian_army": ["institution","warfare","military","history","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

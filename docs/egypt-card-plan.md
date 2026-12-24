@@ -1572,9 +1572,9 @@ safe.
     eg-813  Punishment in ancient Egypt
     eg-814  Metjen
     eg-815  Haty-a
-    eg-816  Walls of the Ruler
-    eg-817  Uronarti
-    eg-818  Sherden
+    eg-816  Border control
+    eg-817  Ancient Egyptian fortress
+    eg-818  Ancient Egyptian army
     eg-819  Mace
     eg-820  Battle of the Delta
     eg-821  Gilukhipa
