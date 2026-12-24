@@ -757,9 +757,11 @@ Filled batch by batch, from the source each row names.
 | Toussaint Louverture: born / joined France / constitution / seized / died | c. 1743 (sources 1737 – 1756) / May or June 1794 / July 1801 / June 1802 / 7 April 1803 CE | Girard; Hazareesingh; Fick (`wh-768`) |
 | Spanish American wars of independence: Bayonne / Caracas junta / war to the death / Ayacucho / Callao fell | May 1808 / 19 April 1810 / 15 June 1813 / 9 December 1824 / January 1826 CE | OpenStax; Robertson; Fisher (`wh-769`) |
 | Simón Bolívar: born / Boyacá / president of Colombia / dictatorship decree / left office / died | 24 July 1783 / 7 August 1819 / 17 December 1819 / 27 August 1828 / 4 May 1830 / 17 December 1830 CE | Encyclopedia of World Biography; Robertson; Acevedo and Villamizar (`wh-770`) |
-| José de San Martín: born / crossed the Andes / Peru proclaimed / died | 25 February 1778 / January – February 1817 / 28 July 1821 / 17 August 1850 CE | Robertson; Mitre; Criscenti (`wh-771`) |
-| Mexican War of Independence: Grito / Plan of Iguala / Córdoba treaty / capital entered | 16 September 1810 / 24 February 1821 / 24 August 1821 / 27 September 1821 CE (Hidalgo shot 30 July 1811; 31 July in two sources) | Robertson; Tenenbaum; Priestley (`wh-772`) |
-| Revolutions of 1848: Palermo / provisional government in Paris / crown refused / Hungary defeated | 12 January 1848 / 24 February 1848 / 28 April 1849 / 13 August 1849 CE (the king's first answer 3 April) | Maurice; GHDI; Library of Congress (`wh-773`; `wh-774` and `wh-775` are `undatable`) |
+| José de San Martín: born / Chacabuco / Peru proclaimed / resigned / died | 25 February 1778 / 12 February 1817 / 28 July 1821 / 20 September 1822 / 17 August 1850 CE | Criscenti; Robertson; Hall (`wh-771`) |
+| Mexican War of Independence: Grito / Plan of Iguala / Córdoba treaty / capital entered | 16 September 1810 / 24 February 1821 / 24 August 1821 / 27 September 1821 CE (Hidalgo shot 30 July 1811; 31 July in two sources) | Tenenbaum; Robertson; Priestley (`wh-772`) |
+| Revolutions of 1848: Palermo / French republic / slavery abolished in the French colonies / Hungarian army surrenders | 12 January 1848 / 24 February 1848 / 27 April 1848 / 13 August 1849 CE (Prussian king refuses the crown April 1849; Venice surrenders 22 – 27 August 1849) | Cook; Sperber; Jennings (`wh-773`) |
+| Liberalism (concept, undatable): Locke’s <i>Two Treatises</i> printed / ‘liberal’ as a political name in Spain / Mill’s <i>On Liberty</i> | 1689 / by 1812 / 1859 CE | Uzgalis; Shubert; Mill (`wh-774`) |
+| Nationalism (concept, undatable): takes shape in Europe / Italy united / Germany united / Wilson’s Fourteen Points | by the 1790s / 1861 / 1871 / 8 January 1918 CE | Ford; Baycroft; Wilson (`wh-775`) |
 | Industrial Revolution: Toynbee's course / Ashton's title / Toynbee's lectures | 1760 – 1840 / 1760 – 1830 / October 1881 – May 1882 CE | Toynbee's widow's note; Crafts (`wh-776`) |
 | British Agricultural Revolution: Overton's dating / Kerridge's dating | c. 1750 – 1850 / 1560 – 1767 CE | Overton (`wh-777`; `wh-778` and `wh-779` are `undatable`) |
 | James Watt: born / patent / died | 19 January 1736 / 5 January 1769 / 25 August 1819 CE | Science Museum Group; University of Birmingham (`wh-780`) |
@@ -1706,10 +1708,10 @@ wh-768: 1743; 1794; 1801; 1803
 wh-769: 1808; 1810; 1824; 1826
 wh-770: 1783; 1819; 1830
 wh-771: 25; 1778; 12; 1817; 28; 1821; 17; 1850
-wh-772: 16; 1810; 15,000; 1811; 1815; 27; 1821
-wh-773: 12; 1848; 24; 13; 1849
-wh-774: 1799; 1859
-wh-775: 1852
+wh-772: 16; 1810; 24; 27; 1821
+wh-773: 12; 1848; 24; 27; 13; 1849
+wh-774: 1689; 1812; 1859
+wh-775: 1790s; 1861; 1871; 1918
 wh-776: 1760; 1840
 wh-777: 1560; 1767; 1750; 1850
 wh-778: 1200; 1801; 2.75; 3.6
