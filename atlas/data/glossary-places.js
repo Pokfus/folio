@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"67be4c1be393d757","counts":{"terms":1831,"points":1595,"countries":236,"windows":2936,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"bde706a3bf31a684","counts":{"terms":1831,"points":1595,"countries":236,"windows":2938,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1870,6 +1870,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"67be4c1be393d757","counts":
 "Aelia_Capitolina":[35.231,31.776,"coord",0,0,0],
 "Afar_Region":[41.417,11.817,"region",0,0,0],
 "Afghanistan":[66.5,34.16,"country","adm0:afg",0,5.73,60.49,29.39,74.89,38.47],
+"Africa_(Roman_province)":[9.8,36,"coord",0,0,0],
 "Ageo":[139.593,35.977,"coord",0,0,0],
 "Agora":[23.722,37.972,"coord",0,0,0],
 "Agra":[78.013,27.172,"city",0,0,0],
@@ -3780,7 +3781,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"67be4c1be393d757","counts":
 "Pancha_Rathas":[80.194,12.62,"coord",0,0,0],
 "Pandya_dynasty":[77.837,9.694,"polity","pol:pandya",592,19.1,76.244,8.078,79.881,10.952],
 "Panlongcheng":[114.266,30.694,"coord",0,0,0],
-"Pannonia":[19.611,44.966,"coord",0,0,0],
+"Pannonia":[17.6,46.7,"coord",0,0,0],
 "Pannonian_Avars":[24.877,47.493,"people","pol:avars",617,3.91,13.656,42.496,39.305,51.38],
 "Pantheon,_Rome":[12.477,41.899,"site",0,0,0],
 "Papeete":[-149.567,-17.533,"town",0,0,0],
@@ -3987,6 +3988,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"67be4c1be393d757","counts":
 "Rocky_Mountains":[-108.688,41.985,"range",0,0,0],
 "Rokumeikan":[139.758,35.672,"coord",0,0,0],
 "Roman_Britain":[-0.57,52.22,"region",0,0,0],
+"Roman_Carthage":[10.324,36.852,"coord",0,0,0],
 "Roman_Dacia":[22.783,45.517,"coord",0,0,0],
 "Roman_Egypt":[32.1,28,"region",0,0,0],
 "Roman_Syria":[36.15,36.2,"region",0,0,0],
