@@ -1055,48 +1055,53 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Colossus of Rhodes: Built | c. 292 – 280 BCE | Pliny the Elder, Natural History 34.18, trans. John Bostock and H. T. Riley… (`gr-764`) |
 | Colossus of Rhodes: Fell | About 227 or 226 BCE, in an earthquake | Nathan Badoud, “The Kolossós of Rhodes,” in The Colossus of Rhodes: Archaeology of… (`gr-764`) |
 | battle of Ipsus: Date | 301 BCE, probably in late summer | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-765`) |
-| Ptolemy I Soter: Took Egypt | 323 BCE | Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020,… (`gr-766`) |
-| Ptolemy I Soter: King in Egypt | 305 BCE, after the defeat of 306 BCE | Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020,… (`gr-766`) |
-| Ptolemy I Soter: Death | 283 BCE, or 282 BCE | Edwyn Bevan, A History of Egypt under the Ptolemaic Dynasty (London: Methuen,… (`gr-766`) |
-| Ptolemaic Egypt: Ptolemaic rule | 323 – 30 BCE | Arienne King, “Ptolemaic Egypt,” World History Encyclopedia, accessed 22 October… (`gr-767`) |
-| Ptolemaic Egypt: First king | 306 BCE | Arienne King, “Ptolemaic Dynasty,” World History Encyclopedia, accessed 22 October… (`gr-767`) |
-| Ptolemaic Egypt: Raphia | 217 BCE | Arienne King, “Ptolemaic Egypt,” World History Encyclopedia, accessed 22 October… (`gr-767`) |
-| Seleucus I Nicator: Babylon retaken | 311 BCE | Jona Lendering, “Seleucus I Nicator,” Livius.org, last modified 2020, (`gr-768`) |
-| Seleucus I Nicator: Royal title | 305 BCE | Donald L. Wasson, “Seleucus I Nicator,” World History Encyclopedia, accessed 22… (`gr-768`) |
-| Seleucus I Nicator: Ipsus | 301 BCE | Jona Lendering, “Seleucus I Nicator,” Livius.org, last modified 2020, (`gr-768`) |
-| Seleucus I Nicator: Murdered | 281 BCE | Jona Lendering, “Seleucus I Nicator,” Livius.org, last modified 2020, (`gr-768`) |
-| Seleucid Empire: Seleucid rule | 312 – 63 BCE | Joshua J. Mark, “Seleucid Empire,” World History Encyclopedia, accessed 22 October… (`gr-769`) |
-| Seleucid Empire: Capitals | c. 300 BCE | Jona Lendering, “Seleucids,” Livius.org, last modified 10 August 2020, (`gr-769`) |
-| Seleucid Empire: Magnesia | 190 BCE | Joshua J. Mark, “Seleucid Empire,” World History Encyclopedia, accessed 22 October… (`gr-769`) |
-| Seleucid Empire: Babylonia lost | 141 BCE | Jona Lendering, “Seleucids,” Livius.org, last modified 10 August 2020, (`gr-769`) |
-| Antigonid dynasty: Diadem taken | 306 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-770`) |
-| Antigonid dynasty: Kings of Macedon | 294 – 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-770`) |
-| Antigonid dynasty: Galatians beaten | 277 BCE | Jona Lendering, “Antigonus II Gonatas,” Livius.org, last modified 8 September 2020, (`gr-770`) |
-| Antigonid dynasty: Pydna | 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-770`) |
-| Lysimachus: Took Thrace | 323 BCE | Jona Lendering, “Lysimachus,” Livius.org, last modified 23 September 2020,… (`gr-771`) |
-| Lysimachus: King | 305 – 281 BCE | Jona Lendering, “Lysimachus,” Livius.org, last modified 23 September 2020,… (`gr-771`) |
-| Lysimachus: Took Macedonia | 288 BCE, with Pyrrhus | J. Rickard, “Lysimachus (c.360-281 BC),” History of War, 4 July 2007,… (`gr-771`) |
-| Lysimachus: Death | 281 BCE, Corupedium, aged 74 by Justin | Justin, Epitome of the Philippic History of Pompeius Trogus 17.1–2, trans. John… (`gr-771`) |
-| battle of Corupedium | 281 BCE | Jona Lendering, “Corupedium (281 BCE),” Livius.org, last modified 10 August 2020, (`gr-772`) |
-| Arsinoe II: First marriage | 300 – 298 BCE | E. R. Bevan, The House of Ptolemy (London: Methuen, 1927), chap. 2, LacusCurtius, (`gr-776`) |
-| Arsinoe II: Lysimachus dies | 281 BCE | E. R. Bevan, The House of Ptolemy (London: Methuen, 1927), chap. 3, LacusCurtius, (`gr-776`) |
-| Arsinoe II: Death, Mendes | 270 BCE | Adalberto Magnelli and Giulia Senesi, “On a Spring Full Moon, Observations on the… (`gr-776`) |
-| Arsinoe II: Death, Pithom | 268 BCE | Adalberto Magnelli and Giulia Senesi, “On a Spring Full Moon, Observations on the… (`gr-776`) |
-| Berenice II: Lock dedicated | 246 BCE | Jona Lendering, “Berenice II,” Livius.org, last modified 10 August 2020, (`gr-777`) |
-| Berenice II: Nemean victory | 245 BCE | Jona Lendering, “Berenice II,” Livius.org, last modified 10 August 2020, (`gr-777`) |
-| Berenice II: Death ordered | 221 BCE | Jona Lendering, “Berenice II,” Livius.org, last modified 10 August 2020, (`gr-777`) |
+| Ptolemy I Soter: Birth | c. 367 BCE | Stefano G. Caneva, “Ptolemy I: Politics, Religion and the Transition to Hellenistic… (`gr-766`) |
+| Ptolemy I Soter: Took Egypt | 323 BCE, as satrap after Alexander’s death | Stefano G. Caneva, “Ptolemy I: Politics, Religion and the Transition to Hellenistic… (`gr-766`) |
+| Ptolemy I Soter: King | 305 or 304 BCE; 306 BCE in Greek writers | Diodorus Siculus, Library of History 18.14, 18.28, 18.33–36 and 20.53, trans.… (`gr-766`) |
+| Ptolemy I Soter: Death | 283 or 282 BCE | Brian Muhs, “The Ptolemaic Period (332–30 BCE),” in The Ancient Egyptian Economy:… (`gr-766`) |
+| Ptolemaic Egypt: Ptolemaic rule | 323 – 30 BCE | Brian Muhs, “The Ptolemaic Period (332–30 BCE),” in The Ancient Egyptian Economy:… (`gr-767`) |
+| Ptolemaic Egypt: Raphia | 217 BCE, won with 20,000 Egyptian troops | Polybius, The Histories 5.34, 5.65, 5.107 and 29.27, trans. Evelyn S. Shuckburgh… (`gr-767`) |
+| Ptolemaic Egypt: Last ruler | Cleopatra VII, died 30 BCE | Brian Muhs, “The Ptolemaic Period (332–30 BCE),” in The Ancient Egyptian Economy:… (`gr-767`) |
+| Seleucus I Nicator: Birth | c. 358 – 354 BCE | Appian, The Syrian Wars 53–64, in The Foreign Wars, trans. Horace White (New York:… (`gr-768`) |
+| Seleucus I Nicator: Retook Babylon | 312 or spring 311 BCE; in control by May 311 | Boris Chrubasik and Kathryn Stevens, “The Seleucid Era and Early Hellenistic… (`gr-768`) |
+| Seleucus I Nicator: King | c. 305 BCE | Boris Chrubasik and Kathryn Stevens, “The Seleucid Era and Early Hellenistic… (`gr-768`) |
+| Seleucus I Nicator: Ipsus | 301 BCE, won all Syria | Bram Fauconnier, “Ex Occidente Imperium: Alexander the Great and the Rise of the… (`gr-768`) |
+| Seleucus I Nicator: Death | c. September 281 BCE | Appian, The Syrian Wars 53–64, in The Foreign Wars, trans. Horace White (New York:… (`gr-768`) |
+| Seleucid Empire: Founded | 312 or 311 BCE, by its own calendar | Boris Chrubasik and Kathryn Stevens, “The Seleucid Era and Early Hellenistic… (`gr-769`) |
+| Seleucid Empire: Chief cities | Seleucia, and Antioch from about 300 BCE | Rolf Strootman, “Seleucid Empire,” Encyclopaedia Iranica, published 16 April 2015,… (`gr-769`) |
+| Seleucid Empire: Great losses | Asia Minor after 190, Babylonia in 141 BCE | Rolf Strootman, “Seleucid Empire,” Encyclopaedia Iranica, published 16 April 2015,… (`gr-769`) |
+| Seleucid Empire: End | 64 or 63 BCE, by Pompey of Rome | Appian, The Syrian Wars 48–70, in The Foreign Wars, trans. Horace White (New York:… (`gr-769`) |
+| Antigonid dynasty: Royal title | 306 BCE, for Antigonus and Demetrius | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-770`) |
+| Antigonid dynasty: Won Macedonia | 294 BCE, lost in 288 BCE | Benjamin Raynor, “King, Cities, and Elites in Macedonia c. 360–168 BC” (DPhil… (`gr-770`) |
+| Antigonid dynasty: Long rule | From 277 or 276 BCE, under Gonatas | D. Graham J. Shipley, “Warfare and Control (II),” in The Early Hellenistic… (`gr-770`) |
+| Antigonid dynasty: End | 168 BCE, defeat of Perseus at Pydna | Plutarch, Life of Aemilius Paulus 8, trans. Bernadotte Perrin, Loeb Classical… (`gr-770`) |
+| Lysimachus: Birth | c. 361 – 351 BCE, year disputed | Helen S. Lund, “Bridging the Hellespont: The Successor Lysimachus – a Study in… (`gr-771`) |
+| Lysimachus: Thrace | 323 BCE, as governor | Branko F. van Oppen de Ruiter, “The Agathocles Affair or, The Fall of the House of… (`gr-771`) |
+| Lysimachus: King | c. 305 BCE | Branko F. van Oppen de Ruiter, “The Agathocles Affair or, The Fall of the House of… (`gr-771`) |
+| Lysimachus: Macedonia | shared 288 or 287 BCE; all in 285 BCE | Branko F. van Oppen de Ruiter, “The Agathocles Affair or, The Fall of the House of… (`gr-771`) |
+| Lysimachus: Death | February 281 BCE (age 74 by Justin) | Justin, Epitome of the Philippic History of Pompeius Trogus 17.1–2, trans. J. S.… (`gr-771`) |
+| battle of Corupedium: Date | February 281 BCE, probably | Nemanja Vujčić, “The Army of Lysimachus after Corupedium,” Živa Antika 69 (2019):… (`gr-772`) |
+| Hellenistic kingship: Began | 306 BCE | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-773`) |
+| Hellenistic kingship: Ended | 30 BCE | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-773`) |
+| ruler cult: Forerunner | 404 BCE | Stefano G. Caneva, “Ptolemy I: Politics, Religion and the Transition to Hellenistic… (`gr-774`) |
+| ruler cult: At Athens | 307/306 BCE | Franca Landucci, “The Antigonids and the Ruler Cult: Global and Local… (`gr-774`) |
+| ruler cult: In Egypt | 272/271 BCE | Stefano G. Caneva, “Ptolemy I: Politics, Religion and the Transition to Hellenistic… (`gr-774`) |
+| basilissa: First known | c. 306 BCE | Branko F. van Oppen de Ruiter, “Amastris: The First Hellenistic Queen,” Historia… (`gr-775`) |
+| basilissa: First coins | c. 295 – 285 BCE | Branko F. van Oppen de Ruiter, “Amastris: The First Hellenistic Queen,” Historia… (`gr-775`) |
+| Arsinoe II: Wed Lysimachus | 300 – 298 BCE | E. R. Bevan, The House of Ptolemy (London: Methuen, 1927), chap. 2, LacusCurtius,… (`gr-776`) |
+| Arsinoe II: Reached Egypt | between 279 and 274 BCE | Justin, Epitome of the Philippic History of Pompeius Trogus 24.2–3, trans. John… (`gr-776`) |
+| Arsinoe II: Death | 270 BCE, or 268 BCE | Adalberto Magnelli and Giulia Senesi, “On a Spring Full Moon, Observations on the… (`gr-776`) |
+| Berenice II: Lock dedicated | summer 246 BCE | E. R. Bevan, The House of Ptolemy (London: Methuen, 1927), chap. 6, LacusCurtius,… (`gr-777`) |
+| Berenice II: Nemean victory | 245 BCE, chariot race | Alexandros Kampakoglou, “Melampus in Callimachus and Hesiod,” Classical Journal… (`gr-777`) |
+| Berenice II: Death | 221 BCE, on Ptolemy IV's orders | Jona Lendering, “Berenice II,” Livius.org, last modified 10 August 2020,… (`gr-777`) |
 | Antioch: Founded | after 301 BCE | Jona Lendering, “Antioch (Antakya),” Livius.org, last modified 24 September 2020, (`gr-780`) |
 | Antioch: Taken by Egypt | 246 – 241 BCE | Jona Lendering, “Antioch (Antakya),” Livius.org, last modified 24 September 2020, (`gr-780`) |
 | Antioch: Roman rule | from 64 BCE | Jona Lendering, “Antioch (Antakya),” Livius.org, last modified 24 September 2020, (`gr-780`) |
-| Seleucia on the Tigris: Founded | c. 309 – 301 BCE | Jona Lendering, “Seleucia on the Tigris,” Livius.org, last modified 14 August 2020, (`gr-781`) |
-| Seleucia on the Tigris: Parthian rule | from 141 BCE | Neilson C. Debevoise, A Political History of Parthia (Chicago: University of Chicago… (`gr-781`) |
-| Seleucia on the Tigris: Excavated | 1927 – 1937 CE | Kelsey Museum of Archaeology, “Seleucia-on-the-Tigris, Iraq,” University of… (`gr-781`) |
-| Seleucia on the Tigris: Abandoned | from c. 150 CE | Enrico Foietta, “Seleucia on the Tigris and Its Landscape: Seleucid Water Management… (`gr-781`) |
-| Ai-Khanoum: Founded | 281 – 261 BCE | Laurianne Martinez-Sève, “The Spatial Organization of Ai Khanoum, a Greek City in… (`gr-782`) |
-| Ai-Khanoum: Eucratides ruled | c. 170 – 145 BCE | Laurianne Martinez-Sève, “The Spatial Organization of Ai Khanoum, a Greek City in… (`gr-782`) |
-| Ai-Khanoum: Greek city ends | c. 145 BCE | Milinda Hoo, “Western, Eastern, Both, or Neither? Translocalism as Alternative… (`gr-782`) |
+| Seleucia on the Tigris: Founding | c. 309 – 301 BCE | Jona Lendering, “Seleucia on the Tigris,” Livius.org, last modified 14 August 2020,… (`gr-781`) |
+| Ai-Khanoum: Founding | 281 – 261 BCE | Laurianne Martinez-Sève, “The Spatial Organization of Ai Khanoum, a Greek City in… (`gr-782`) |
+| Ai-Khanoum: Peak | c. 170 – 145 BCE | Laurianne Martinez-Sève, “The Spatial Organization of Ai Khanoum, a Greek City in… (`gr-782`) |
 | Greco-Bactrian Kingdom: Independent | c. 250 BCE | George Macdonald, “The Hellenic Kingdoms of Syria, Bactria, and Parthia,” in The… (`gr-783`) |
-| Greco-Bactrian Kingdom: Peace with Syria | c. 206 BCE | W. W. Tarn, The Greeks in Bactria and India (Cambridge: Cambridge University Press,… (`gr-783`) |
+| Greco-Bactrian Kingdom: Peace with Syria | c. 206 BCE | Polybius, The Histories 11.34, trans. Evelyn S. Shuckburgh (London: Macmillan,… (`gr-783`) |
 | Greco-Bactrian Kingdom: Lost to nomads | by 135 BCE | George Macdonald, “The Hellenic Kingdoms of Syria, Bactria, and Parthia,” in The… (`gr-783`) |
 | Indo-Greek Kingdom: Founded | c. 190 BCE | Antoine Simonin, “Indo-Greek,” World History Encyclopedia, 28 April 2011, accessed… (`gr-784`) |
 | Indo-Greek Kingdom: Rival houses | from c. 162 BCE | E. J. Rapson, “The Successors of Alexander the Great,” in The Cambridge History of… (`gr-784`) |
@@ -2220,13 +2225,16 @@ gr-762: 337; 336; 307; 306; 294; 288; 283; 282
 gr-763: 305; 304
 gr-764: 292; 280; 227; 226
 gr-765: 301
-gr-766: 323; 305; 306; 283; 282
-gr-767: 323; 30; 306; 217
-gr-768: 311; 305; 281; 301
-gr-769: 312; 63; 300; 190; 141
-gr-770: 306; 294; 168; 277
-gr-771: 323; 305; 281; 288; 74
+gr-766: 367; 323; 305; 304; 306; 283; 282
+gr-767: 323; 30; 217
+gr-768: 358; 354; 312; 311; 305; 301; 281
+gr-769: 312; 311; 300; 190; 141; 64; 63
+gr-770: 306; 294; 288; 277; 276; 168
+gr-771: 361; 351; 323; 305; 288; 287; 285; 281
 gr-772: 281
+gr-773: 306; 30
+gr-774: 404; 307; 306; 272; 271
+gr-775: 306; 295; 285
 gr-776: 300; 298; 279; 274; 270; 268
 gr-777: 246; 245; 221
 gr-781: 309; 301

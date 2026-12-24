@@ -24294,17 +24294,11 @@
   },
   "gr-738": {
    "answer": "Indian campaign",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "German invasion of Greece",
-    "Indian campaign of Alexander the Great",
-    "Indo-Greek Kingdom",
-    "Balkans campaign (World War II)",
-    "Wars of Alexander the Great"
-   ]
+   "title": "Indian campaign of Alexander the Great",
+   "url": "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-739": {
    "answer": "Battle of the Hydaspes",
@@ -26167,11 +26161,11 @@
   },
   "gr-775": {
    "answer": "basilissa",
-   "title": "Basileus",
-   "url": "https://en.wikipedia.org/wiki/Basileus",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Basilissa"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "gr-776": {
    "answer": "Arsinoe II",
@@ -26261,12 +26255,11 @@
   },
   "gr-787": {
    "answer": "Gallic invasion of Greece",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Gallic invasion of Greece",
-   "target": "Celtic settlement of Southeast Europe#Great expedition in Greece"
+   "title": "Gallic invasion of the Balkans",
+   "url": "https://en.wikipedia.org/wiki/Gallic_invasion_of_the_Balkans",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-788": {
    "answer": "Galatians",
