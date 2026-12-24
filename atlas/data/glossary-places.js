@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d0bac7cddfec4d55","counts":{"terms":1831,"points":1595,"countries":236,"windows":2940,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fe001f0c6b8ee77b","counts":{"terms":1831,"points":1595,"countries":236,"windows":2940,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2802,7 +2802,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"d0bac7cddfec4d55","counts":
 "Hohle_Fels":[9.756,48.379,"site",0,0,0],
 "Hohlenstein-Stadel":[10.173,48.549,"coord",0,0,0],
 "Hokkaido":[142.756,43.385,"admin1","adm1:jpn:jp-01",0,14.55,139.337,41.401,145.825,45.521],
-"Home_Insurance_Building":[-87.752,41.832,"coord",0,0,0],
+"Home_Insurance_Building":[-87.632,41.88,"coord",0,0,0],
 "Honduras":[-86.89,14.79,"country","adm0:hnd",0,11.37,-89.36,12.98,-83.13,16.52],
 "Hong_Kong":[114.183,22.307,"city",0,0,0],
 "Hongze_Lake":[118.585,33.286,"lake",0,0,0],
