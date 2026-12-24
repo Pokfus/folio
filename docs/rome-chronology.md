@@ -537,7 +537,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the hora: the first sundial at Rome (Pliny’s two accounts) / a correct one / Nasica’s water clock | 293 or 263 BCE / 164 BCE / 159 BCE | `rm-840` |
 | villa rustica: large farms most numerous in central Italy / Villa Regina at Boscoreale buried | 1st century BCE / 79 CE | `rm-861` |
 | Falernian: the vintage of Opimius / the earliest known label / exports last | 121 BCE / 102 BCE / until at least c. 300 CE | `rm-862` |
-| trapetum: the oldest known, at Olynthus | 4th century BCE | `rm-863` |
+| trapetum: early examples at Olynthus (older rotary olive mills are reported) | 4th century BCE | `rm-863` |
 | tegula: tiled roofs in Greece / in Italy / in Rome | 7th century BCE / c. 650 – 625 BCE / 580s BCE | `rm-865` |
 | the first venatio on record: lions and panthers hunted at Fulvius's games | 186 BCE | `rm-873` |
 | Paullus has deserters trampled by elephants | 167 BCE | `rm-874` |
