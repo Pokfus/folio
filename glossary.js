@@ -22087,7 +22087,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Asian_American_movement": "1968–1970s",
 "Stonewall_riots": "1969",
 "Watergate_scandal": "1972–1974",
-"Richard_Nixon's_resignation_speech": "1974",
+"Richard_Nixon's_resignation_speech": "8 August 1974",
 "Presidency_of_Gerald_Ford": "1974–1977",
 "1970s_energy_crisis": "1973–1980",
 "Presidency_of_Jimmy_Carter": "1977–1981",
@@ -24884,7 +24884,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Disability_rights_movement": "1960s–present",
 "Environmental_movement_in_the_United_States": "1960s–present",
 "Silent_Spring": "1962",
-"Earth_Day": "22 April 1970"
+"Earth_Day": "22 April 1970",
+"Stagflation": "1965"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -48002,8 +48003,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Watergate_scandal": ["event","politics","history","united states","law"],
 "Richard_Nixon's_resignation_speech": ["text","politics","history","united states","presidency"],
 "Presidency_of_Gerald_Ford": ["era","politics","history","united states","presidency"],
-"Stagflation": ["concept","economics","history","politics","inflation"],
-"1970s_energy_crisis": ["event","economics","history","diplomacy","politics"],
+"Stagflation": ["economics","concept","history","politics","inflation"],
+"1970s_energy_crisis": ["event","economics","history","united states","diplomacy","politics"],
 "Presidency_of_Jimmy_Carter": ["era","politics","history","united states","presidency"],
 "Iran_hostage_crisis": ["event","diplomacy","politics","history","iran"],
 "Presidency_of_Ronald_Reagan": ["era","politics","history","united states","presidency"],
