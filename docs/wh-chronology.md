@@ -661,19 +661,21 @@ Filled batch by batch, from the source each row names.
 | Encomienda: first allotments on Hispaniola / royal decree / Laws of Burgos / New Laws / inheritance rule withdrawn / abolished in Paraguay | 1499 (Roldán’s revolt began in 1497); 20 December 1503; 27 December 1512; 1542; 20 October 1545; 1770s | Sherman; Woodward 2022; Burkholder; New Laws; Helps; Saeger 1981 (`wh-673`; `us-108` agrees on 1499, 1512 and 1542) |
 | Spanish Empire: Americas from / Council of the Indies / viceroys / Manila / mainland lost / treaty with the United States / last colony in Africa south of the Sahara | 1492; 1524; from 1535; 24 June 1571; by 1824; 10 December 1898; 1968 | *Encyclopedia of Western Colonialism*; Beninato; Kueh 2021; Treaty of Paris; Campos 2003 (`wh-674`; agrees with `hs-602`) |
 | Portuguese Empire: Ceuta / Brazil reached / viceroy in Asia / Goa / Malacca lost / Brazil independent / Goa lost / coup in Lisbon / Angola independent / Macau returned | 21 August 1415; 22 April 1500; 1505; 1510; 1641; 7 September 1822; 1961; 25 April 1974; 11 November 1975; 1999 | Ferreira 2009; Disney 2009; Biedermann 2020; OpenStax; Office of the Historian (`wh-675`) |
-| Dutch East India Company: chartered / directors out / charter revoked | 20 March 1602 / 1 March 1796 / 1 January 1800 CE | Dutch National Archives; Gaastra (`wh-676`) |
-| East India Company: chartered (Old Style) / first voyage / Crown took over / dissolved | 31 December 1600 / 1601 / 1858 / 1874 CE | Smith; a 19th-century history of India (`wh-677`) |
-| Manila galleon: return route / Manila founded / Cortes decree / last to Manila | 1565 / 1571 / 14 September 1813 / 1815 CE | Library of Congress (`wh-678`) |
-| Jamestown: chartered / landed / first assembly / first Africans | 10 April 1606 / 13 – 14 May 1607 / 30 July 1619 / August 1619 CE | Jamestown Rediscovery Foundation; Percy (`wh-679`) |
-| New England: named / colonised | 1616 / from 1620 CE | Smith 1616 (`wh-680`) |
-| New France: Quebec begun / crown took over / Montreal fell / ceded | 3 July 1608 / 1663 / 8 September 1760 / 10 February 1763 CE (Acadia 1713) | Dictionary of Canadian Biography; Vachon (`wh-681`) |
-| Russian conquest of Siberia: Kuchum beaten / Tobolsk / Pacific reached / Nerchinsk | 1582 / 1587 / 1639 / 1689 CE (Yermak's march 1581 or 1582) | Perrie; Richards; Trekhsviatskyi (`wh-682`) |
-| James Cook: lived / Endeavour sails / transit observed | 27 October 1728 – 14 February 1779 / 26 August 1768 / 3 June 1769 CE | Royal Museums Greenwich (`wh-683`; `wh-684` is `undatable`) |
-| Mercator projection: map published / Wright's tables | 1569 / 1599 CE | Snyder (USGS) (`wh-685`; `wh-686` is `undatable`) |
-| Ottoman Empire: reckoned from (tradition) / sultanate ended | 1299 / 1 November 1922 CE | İnalcık (`wh-687`) |
-| Mehmed II: lived / reigns / took the city | 30 March 1432 – 3 May 1481 / 1444 – 1446 and 1451 – 1481 / 29 May 1453 CE | İnalcık (`wh-688`) |
-| Janissaries: founded / abolished | c. 1350 – 1400 / 17 June 1826 CE (18 June for the shelling) | Veinstein; Gül (`wh-689`) |
-| Suleiman: lived / reigned | 1494 – 1566 / 1520 – 1566 CE (1496 in another source) | Emecen (`wh-690`) |
+| Dutch East India Company: chartered / Batavia founded / Banda conquered / directors out / charter revoked | 20 March 1602 / 1619 / 1621 / 1 March 1796 / 1 January 1800 CE | Dutch National Archives; Gaastra; Vink; Dhont (`wh-676`) |
+| East India Company: chartered (Old Style) / first voyage / Plassey / Bengal’s taxes / famine / Crown took over / dissolved | 31 December 1600 / 1601 / 23 June 1757 / 1765 / 1770 / 1858 / 1874 CE | Foster, Cambridge History of India; National Army Museum; Oxford case study (`wh-677`) |
+| Manila galleon: return route / Manila a Spanish city / enslaved Asians free / Cortes decree / last from Acapulco | 1565 / 1571 / after 1672 / 14 September 1813 / 1815 CE | Spate, The Spanish Lake; Kueh; Seijas; Blair and Robertson vol. 51; Naholowa’a (`wh-678`) |
+| Jamestown: chartered / landed (Old Style) / Starving Time / first assembly / first Africans / burned / capital moved | 10 April 1606 / 13 – 14 May 1607 / 1609 – 1610 / 30 July 1619 / August 1619 / 1676 / 1699 CE | Percy; Jamestown Rediscovery Foundation; National Park Service (`wh-679`) |
+| New England: named / Plymouth / Massachusetts Bay charter / Great Migration / Pequot War / King Philip’s War | 1616 / 1620 / 1629 / 1630 – 1640 / 1636 – 1638 / 1675 – 1676 CE | John Smith; Plimoth Patuxet Museums; Avalon Project; The American Yawp; Mashantucket Pequot Museum (`wh-680`) |
+| New France: Cartier’s cross / Quebec begun / crown took over / Montreal fell / ceded | 24 July 1534 / 3 July 1608 / 1663 / 8 September 1760 / 10 February 1763 CE (Acadia 1713) | Trudel; Litalien; Vachon; Eccles; Treaty of Paris (`wh-681`) |
+| Russian conquest of Siberia: Kuchum beaten / Tobolsk / Pacific reached / Nerchinsk | October 1582 / 1587 / 1639 / 7 September 1689 CE (27 August Old Style; Yermak’s march 1581 or 1582, his death 1585 or 1584) | Perrie; Richards; <i>Encyclopedia of Russian History</i>; Chia Ning (`wh-682`) |
+| James Cook: lived / <i>Endeavour</i> sails / transit observed / Antarctic Circle crossed | 27 October 1728 – 14 February 1779 / 26 August 1768 / 3 June 1769 / 17 January 1773 CE | Captain Cook Society; Royal Museums Greenwich; Cook’s journals (`wh-683`; `wh-684` is `undatable`) |
+| Mercantilism: Navigation Act / Mun’s book printed / ‘mercantile system’ named | 9 October 1651 / 1664 / 1776 CE (`undatable`) | <i>Acts and Ordinances of the Interregnum</i>; Mun; Smith (`wh-684`) |
+| Mercator projection: map published / Wright’s tables / African Union backs a replacement | August 1569 / 1599 / August 2025 CE | Pöhling; Rickey and Tuchinsky; Archie (`wh-685`; `wh-686` is `undatable`) |
+| Bombards: Griette at Bourges / Orban’s gun / Mons Meg given to James II | 1412 / 1453 / 1457 CE | French; Kakaliagos and Ninis; Edinburgh Castle (`wh-686`, `undatable`) |
+| Ottoman Empire: reckoned from (tradition) / Constantinople / Mamluks beaten / Carlowitz / sultanate ended | 1299 / 29 May 1453 / 1517 / 1699 / 1 November 1922 CE | Howard; <i>Europe, 1450 to 1789</i>; İnalcık (`wh-687`) |
+| Mehmed II: lived / reigns / took the city / patriarch installed | 30 March 1432 – 3 May 1481 / 1444 – 1446 and February 1451 – 1481 / 29 May 1453 / January 1454 CE | Peksevgen; Uzunçarşılı; Fleet; Nicol (`wh-688`) |
+| Janissaries: founded / last revolt crushed / abolished | c. 1350 – 1400 / 15 June 1826 / 17 June 1826 CE (one study dates the shelling to 18 June) | Veinstein; Sunar; Gül (`wh-689`) |
+| Suleiman: born / accession / Rhodes / Mohács / Mustafa killed / died | 6 November 1494 (day not in the chronicles) / 30 September 1520 / December 1522 / 29 August 1526 / 6 October 1553 / 7 September 1566 CE | Peksevgen; Yelçe; Merriman; Atçıl; Pap and Kitanics (`wh-690`) |
 | Siege of Vienna (1529): besieged / also dated / second campaign turned back at Kőszeg | 27 September – 14 October / 27 September – 15 October 1529 / 1532 CE | Ágoston; Opll and Scheutz; Schimmer; Tracy (`wh-691`) |
 | Battle of Lepanto: Famagusta fell / League formed (signed 20 May) / fought / Venice’s peace | 1 August 1571 / 25 May 1571 / 7 October 1571 / 18 March 1573 CE | Ágoston; Korpás; Tucker (`wh-692`; `wh-693` is `undatable`) |
 | Millet system: Gennadius made patriarch / first chief rabbi / Armenian constitution / Jewish regulations | 6 January 1454 / 1835 / 1863 / 1865 CE; the system itself is `undatable` | Philippides; Arslantaş; Derderian (`wh-693`) |
@@ -1592,20 +1594,20 @@ wh-672: 27.5; 1857
 wh-673: 1499; 1503; 1512; 1542
 wh-674: 1492; 1524; 1824; 1898
 wh-675: 1415; 1500; 1510; 1999
-wh-676: 1602; 1603; 1621; 1800
-wh-677: 1600; 1601; 1757; 1874
+wh-676: 1602; 1619; 1621; 1800
+wh-677: 1600; 1757; 1858; 1874
 wh-678: 1565; 1813; 1815
 wh-679: 1607; 1609; 1610; 1619
-wh-680: 1616; 1620; 1629; 1630
+wh-680: 1616; 1620; 1630; 1640; 1675; 1676
 wh-681: 1534; 1608; 1663; 1763
 wh-682: 1582; 1587; 1639; 1689
-wh-683: 1728; 1768; 1771; 1772; 1775; 1776; 1779
-wh-684: 1500; 1651; 1664; 1776
-wh-685: 1569; 1599; 2.1; 1.3
-wh-686: 1400; 1453; 600
+wh-683: 1728; 1768; 1771; 1773; 1779
+wh-684: 1651; 1664; 1776
+wh-685: 1569; 1599; 2025; 2.1
+wh-686: 1412; 1453; 600; 1457
 wh-687: 1299; 1453; 1517; 1922
-wh-688: 1432; 1444; 1446; 1451; 1453; 1481
-wh-689: 1350; 1400; 1826; 13,000
+wh-688: 1432; 1444; 1451; 1453; 1454; 1481
+wh-689: 1350; 1400; 13,600; 37,600; 1826
 wh-690: 1494; 1520; 1522; 1526; 1566
 wh-691: 1529
 wh-692: 1571; 12,000
