@@ -1253,7 +1253,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Athena: Itonia at Coronea | Agorakritos’ statue for the temple after 447 BCE | Tufano on Lalonde, BMCR 2020.06.06 (`gr-896`) |
 | Artemis: Ephesus | the rebuilt temple admired until 263 CE; the mysteries mid-4th century BCE to mid-3rd century CE | Santi on Léger, BMCR 2019.07.33; Wendt on Rogers, BMCR 2013.10.05 (`gr-898`) |
 | Pharos of Alexandria: Built | c. 300 – 280 BCE | Isabelle Hairy, “The Qaitbay Underwater Site at Alexandria, Egypt: The Evolution of… (`gr-804`) |
-| Pharos of Alexandria: Final collapse | 1375 CE, in an earthquake | Altan Çetin and Alyagout Yousif Hassan Ahmed, “Memlûkler Döneminde Yıkılışına Kadar Orta… (`gr-804`) |
+| Pharos of Alexandria: Final collapse | 1375 CE, by one Arab chronicler | Altan Çetin and Alyagout Yousif Hassan Ahmed, “Memlûkler Döneminde Yıkılışına Kadar Orta… (`gr-804`) |
 | Pharos of Alexandria: Ruins last seen | 1420 CE | Honor Frost Foundation, “Qaitbay,” Centre d’Études Alexandrines small grant, accessed 24… (`gr-804`) |
 | Pharos of Alexandria: Dive survey | from 1994 CE | Centre d’Études Alexandrines, “Harbours: Antiquity,” The Harbours of Alexandria,… (`gr-804`) |
 | Demetrius of Phalerum: Governed Athens | 317 – 307 BCE | Michele Faraguna, “Demetrius of Phalerum and Late Fourth-Century Athenian Society:… (`gr-805`) |
