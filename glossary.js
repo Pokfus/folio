@@ -19555,7 +19555,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lex_Claudia_(218_BC)": "218 BCE",
 "Terra_sigillata": "c. 40 – 30 BCE",
 "Circus_of_Maxentius": "c. 306–312 CE",
-"Decimus_Laberius": "died 43 BCE",
+"Decimus_Laberius": "c. 107 – 43 BCE",
 "Baths_of_Diocletian": "298–306 CE",
 "Epistulae_Morales_ad_Lucilium": "c. 62–65 CE",
 "Golden_Age_of_Latin_literature": "70 BCE–14 CE",
@@ -24759,7 +24759,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Lex_Roscia_theatralis": "67 BCE",
 "Gladiator": "264 BCE – c. 435 CE",
 "Ludus_Magnus": "c. 81 – 96 CE",
-"Retiarius": "from the mid-1st century CE"
+"Retiarius": "from the mid-1st century CE",
+"Gaius_Appuleius_Diocles": "c. 104 CE – after 146 CE",
+"Pantomimus": "from 22 BCE, by tradition",
+"Thermae": "from the late 1st century BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

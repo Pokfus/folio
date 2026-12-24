@@ -380,7 +380,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the ludi Romani: repeated after Latinius's dream (tradition) / Varro's year for it | 491 BCE / 280 BCE | `rm-867` |
 | gladiators: the first show at Rome | 264 BCE | `rm-868` |
 | the munus: the first show at Rome | 264 BCE | `rm-871` |
-| venatio: elephants slain in the Circus (Pliny's year 502 from the founding) | 252 BCE | `rm-873` |
+| elephants captured from Carthage shown in the Circus (Pliny's year 502 from the founding); not yet a true hunt | 252 BCE | `rm-873` |
 | the Temple of Castor and Pollux: vowed / dedicated (tradition) | 499 BCE / 484 BCE | `rm-894` |
 | the quindecimviri: raised to ten (by tradition) | 367 BCE | `rm-895` |
 | the pontifex maximus: the first plebeian | 254 BCE | `rm-896` |
@@ -539,11 +539,13 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Falernian: the vintage of Opimius / the earliest known label / exports last | 121 BCE / 102 BCE / until at least c. 300 CE | `rm-862` |
 | trapetum: the oldest known, at Olynthus | 4th century BCE | `rm-863` |
 | tegula: tiled roofs in Greece / in Italy / in Rome | 7th century BCE / c. 650 – 625 BCE / 580s BCE | `rm-865` |
-| venatio: lions and panthers hunted at Fulvius's games | 186 BCE | `rm-873` |
+| the first venatio on record: lions and panthers hunted at Fulvius's games | 186 BCE | `rm-873` |
+| Paullus has deserters trampled by elephants | 167 BCE | `rm-874` |
 | damnatio ad bestias: deserters thrown to the beasts after Carthage fell | 146 BCE | `rm-874` |
 | the naumachia: the first large show | 46 BCE | `rm-875` |
 | the Theatre of Pompey: dedicated / the temple inscribed | 55 BCE / 52 BCE | `rm-880` |
-| Decimus Laberius died (Smith after Jerome) | 43 BCE | `rm-882` |
+| Decimus Laberius acts at Caesar’s games (47/46 in modern work, 45 in old handbooks) | 46 BCE, probably | `rm-882` |
+| Decimus Laberius died, in the tenth month after Caesar’s murder (Jerome) | c. January 43 BCE | `rm-882` |
 | the Temple of Castor and Pollux restored | 117 BCE | `rm-894` |
 | the College of Pontiffs enlarged to fifteen (a dictionary's year) | 81 BCE | `rm-897` |
 | captives sold sub corona: Veii (tradition) / the Veneti | 396 BCE / 56 BCE | `rm-803` |
@@ -860,10 +862,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | terra sigillata first made at Arezzo | c. 40 – 30 BCE | `rm-850` |
 | glassblowing: invented (waste in Jerusalem) / mould-blowing (the Getty) / certain from dated finds | c. 50 BCE / c. 25 BCE / c. 25 CE | `rm-851` |
 | the Ludus Magnus built (Domitian's reign) / rediscovered | c. 81 – 96 CE / 1937 | `rm-869` |
-| the naumachia: the permanent basin | 2 BCE | `rm-875` |
+| the naumachia: the lasting basin across the Tiber / the largest, on the Fucine Lake / the last on record | 2 BCE / 52 CE / 247 or 248 CE | `rm-875` |
 | Diocles: first drove / his monument (the inscription's consulships) | 122 CE / 146 CE | `rm-879` |
+| Diocles joins the Greens / first wins for the Reds | 128 CE / 131 CE | `rm-879` |
 | the Theatre of Pompey: restored (Platner's year) | 32 BCE | `rm-880` |
-| pantomime becomes a separate art (Friedländer) | c. 22 BCE | `rm-881` |
+| the Theatre of Pompey: burned / its last recorded repairs / a ruin | 21, 80 and 247 CE / 507 – 511 CE / by the early 12th century | `rm-880` |
+| pantomime reaches Rome, by the ancient writers’ date (Jerome); simpler dances are older | 22 BCE | `rm-881` |
 | the Fasti Praenestini set up (one view) / found | c. 10 CE / 1770 | `rm-887` |
 | Seneca's Epistulae Morales written | c. 62 – 65 CE | `rm-890` |
 | the Temple of Castor and Pollux rebuilt | 6 CE | `rm-894` |
@@ -1032,10 +1036,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Regionary Catalogues compiled / one study's bracket | c. 300 – 400 CE / 334 – 357 CE | `rm-827` |
 | the cursus publicus: the name first attested / first in a law | 310 CE / 315 CE | `rm-858` |
 | gladiators: the last combats reported | 434 CE or 435 CE | `rm-868` |
-| the munus: last recorded | c. 430 CE | `rm-871` |
-| venatio: last recorded | 537 CE | `rm-873` |
+| the munus: price limits / Constantine’s law / last recorded, by differing accounts | 177 CE / 325 CE / c. 430 – 435 CE | `rm-871` |
+| venatio: the last known at Rome / still named in a law of Justinian | 523 CE / c. 537 CE | `rm-873` |
 | the Circus of Maxentius built (Maxentius's reign) | c. 306 – 312 CE | `rm-877` |
-| the Baths of Diocletian: ordered / dedicated / made a church | 298 CE / 305 – 306 CE / 1563 – 1566 | `rm-884` |
+| the Circus of Maxentius, by one modern study (Marsicano and others, 2017) | 310 – 311 CE | `rm-877` |
+| the Baths of Diocletian: ordered / dedicated / given to the Carthusians for a church | 298 CE / 305 – 306 CE / 1561 | `rm-884` |
+| the Baths of Agrippa: begun / the Aqua Virgo arrives / left to the people | 25 BCE / 19 BCE / 12 BCE | `rm-883` |
 | the pontifex maximus: renounced by the emperor / also dated | 376 CE / 375 CE | `rm-896` |
 | the prefect of Egypt becomes praefectus Augustalis (old title in CTh 12.1.80, new in 8.5.37) | between 380 and 382 CE | `rm-811` |
 | garum: first named, in Greek comedy / fish sauce declines in the West | 5th century BCE / after the 5th century CE | `rm-819` |
@@ -1846,7 +1852,7 @@ rm-877: 306; 312; 1825
 rm-879: 104; 122; 146
 rm-880: 55; 32; 507; 511
 rm-881: 22
-rm-882: 107; 43
+rm-882: 107; 46; 43
 rm-884: 298; 305; 306
 rm-887: 10; 1770
 rm-890: 62; 65
