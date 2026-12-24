@@ -867,22 +867,25 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Epaminondas | birth year unknown; Leuctra 371; first invasion of the Peloponnese winter 370/369; first named by Xenophon under 366; died at Mantinea 362 BCE, no day given | Westlake 1975, 23–29; Bellshaw 2018; Diodorus 15.55, 15.66, 15.87–88 (`gr-668`) |
 | Pelopidas | birth year unknown; returned winter 379/378; Tegyra 375; Leuctra 371; died at Cynoscephalae 364 BCE, after the eclipse of 13 July 364 | Furman 2017, 46–50, 246; Diodorus 15.80–81; Plutarch, Pelopidas 8–34 (`gr-669`) |
 | Sacred Band of Thebes | formed about 379 (founding date inferred from the freeing of Thebes); Tegyra 375; Leuctra 371; destroyed 338 BCE | Plutarch, Pelopidas 17–19; Bellshaw 2018, 56–57; Papazarkadas 2022, 298, 312 (`gr-670`) |
-| battle of Leuctra: Leuctra | 371 BCE | Mark Cartwright, “Battle of Leuctra,” World History Encyclopedia, published 26 June 2013,… (`gr-671`) |
-| Theban hegemony: Leuctra | 371 BCE | J. Rickard, “War of the Theban Hegemony, 371-362 BC,” HistoryofWar.org, 20 May 2016 (`gr-672`) |
-| Theban hegemony: Mantinea, death of Epaminondas | 362 BCE | J. Rickard, “War of the Theban Hegemony, 371-362 BC,” HistoryofWar.org, 20 May 2016 (`gr-672`) |
-| Theban hegemony: Death of Pelopidas | 364 BCE | J. Rickard, “War of the Theban Hegemony, 371-362 BC,” HistoryofWar.org, 20 May 2016 (`gr-672`) |
-| liberation of Messenia: Messenia freed | 370 – 369 BCE | James Roy, review of The Ancient Messenians: Constructions of Ethnicity and Memory, by… (`gr-673`) |
-| Megalopolis | 371 BCE | Simon Hornblower, “When Was Megalopolis Founded?,” Annual of the British School at Athens… (`gr-674`) |
-| Mantinea (second battle) | 362 BCE | Donald Kagan, “Lecture 23: Twilight of the Polis,” Introduction to Ancient Greek History… (`gr-675`) |
+| Battle of Leuctra | summer 371 BCE, no exact day | Kulesza 2022, 276–277; Plutarch, Agesilaus 28 gives only 5 Hecatombaeon (`gr-671`) |
+| Theban hegemony | 371 – 362 BCE, a modern label | Cross 2017; Furman 2017 (`gr-672`) |
+| Pelopidas at the Persian court | 367 BCE | Kulesza 2022, 283–284 (`gr-672`) |
+| Liberation of Messenia | invasion winter 370/369 BCE; city begun early spring 369 BCE | Luraghi 2009; Kulesza 2022, 282 (`gr-673`) |
+| Messene | first called Ithome; renamed c. 280 BCE | Müth 2014, 105 (`gr-673`) |
+| Megalopolis | founded between 371 and 367 BCE: 371/370 Pausanias, 368/367 Diodorus | Pausanias 8.27.8; Diodorus 15.72; Hornblower 1990 (`gr-674`) |
+| Second battle of Mantinea | early summer 362 BCE, end of the Athenian year 363/2, no exact day | AIO 811; Xenophon, Hellenica 7.5.14 (`gr-675`) |
+| Arcadian league | split in 363 BCE | Boškov 2026; Nielsen 2015 (`gr-675`) |
 
 ## Fourth-century thinkers, orators and Macedon (confirmed by B71–B73, `gr-676` – `gr-700`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Social War | 357 – 355 BCE | J. Rickard, “Social War 357–55 BC (Greece),” History of War, 17 November 2016 (`gr-676`) |
-| Plato | Born (tradition) 428/427 BCE; Died 348/347 BCE (Hermippus) (prose only) | Thomas Brickhouse and Nicholas D. Smith, “Plato,” Internet Encyclopedia of Philosophy,… (`gr-677`) |
-| Plato: life table | left Athens for Megara after 399 BCE; second Sicilian voyage 367 BCE (Dionysius I dead); third 361 BCE; home 360 BCE (Archytas); Dion sails 357 BCE | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap. 12; Brickhouse and Smith, IEP (`gr-677`) |
-| Academy | founded c. 388 – 387 BCE; Plato died 348/347 BCE; Sulla's siege 86 BCE | Rafael Ferber, review of Carl Séan O’Brien, Plato’s Unwritten Doctrines (Cambridge:… (`gr-678`) |
+| Social War | 357 – 355 BCE (usual dates; Diodorus says 3 years once, 4 years elsewhere); Embata 356 BCE | Sebők 2023; Rutishauser 1998; Diodorus 16.7, 16.21–22 (`gr-676`) |
+| Plato | born 428/427 (Eratosthenes’ reckoning) or 424/423 BCE (Nails); died 348/347 BCE; no age given | IEP; SEP “Socrates” (`gr-677`) |
+| Plato in Sicily | first visit at about 40; second from c. 367; rescued by Archytas 361; back in Greece 360 BCE | Letter 7; SEP “Archytas” (`gr-677`) |
+| Academy | founded in the 380s BCE (387 or 383, both estimates); last known head leaves 89/88 BCE; Sulla 86 BCE; Justinian’s ban of 529 CE is on a later school | IEP; SEP “Philo of Larissa”; Caruso 2012 (`gr-678`) |
+| Plato, Republic | written c. 380 – 370 BCE (McAleer ‘around 380’, Sansone ‘the 370s’); set decades earlier, 429, 421 or 411 BCE all argued | Sansone; McAleer 2020; Verlinsky 2014 (`gr-679`) |
+| Theory of Forms | no year given; the order of the dialogues is a modern estimate | Kraut; Silverman (`gr-680`) |
 | Aristotle | born 384 BCE; school founded 335 BCE; died 322 BCE | Christopher Shields, “Aristotle,” The Stanford Encyclopedia of Philosophy, first… (`gr-682`) |
 | Aristotle: life table | Academy from about age 17; Assos 347 BCE; Lesbos about 3 years later; Pella 343 BCE; Lyceum 335 BCE; Chalcis after 323 BCE; died 322 BCE | Christopher Shields, “Aristotle,” Stanford Encyclopedia of Philosophy (`gr-682`) |
 | Lyceum | Aristotle begins 335 BCE; leaves 323 BCE; Sulla's sack 86 BCE | William Morison, “The Lyceum,” Internet Encyclopedia of Philosophy (`gr-683`) |
@@ -2077,13 +2080,13 @@ gr-668: 371; 369; 362
 gr-669: 379; 375; 364
 gr-670: 379; 375; 338
 gr-671: 371
-gr-672: 371; 362; 364
-gr-673: 370
-gr-674: 371; 368
+gr-672: 371; 369; 367; 364
+gr-673: 370; 369
+gr-674: 371; 367
 gr-675: 362
 gr-676: 357; 355
-gr-677: 428; 427; 348; 347
-gr-678: 388; 387; 348; 347; 86
+gr-677: 428; 427; 424; 423; 380; 348; 347
+gr-678: 380; 86
 gr-679: 380; 370
 gr-682: 384; 335; 322
 gr-683: 335; 323; 86
