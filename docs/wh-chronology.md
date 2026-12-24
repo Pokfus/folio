@@ -875,8 +875,8 @@ Filled batch by batch, from the source each row names.
 | Eastern Front: Russian army crosses into East Prussia / Gorlice-Tarnów / Brusilov offensive / Treaty of Brest-Litovsk signed | 17 August 1914 / May 1915 / 4 June 1916 / 3 March 1918 CE | Walsh; LeMO; Jones; the treaty text (`wh-882`) |
 | Unrestricted submarine warfare: war zone proclaimed / <i>Sussex</i> pledge / resumption | 4 February 1915 (effective 18 February) / 4 May 1916 / 1 February 1917 (announced 31 January) CE | FRUS; the Office of the Historian (`wh-883`) |
 | Chemical warfare: Hague Declaration / first large gas attack / Geneva Protocol | 29 July 1899 / 22 April 1915 / 17 June 1925 CE | Avalon Project; the OPCW; the Canadian War Museum (`wh-884`) |
-| Home front: Defence of the Realm Act becomes law / turnip winter / British national rationing | 8 August 1914 (Bill introduced 7 August) / 1916–1917 / 14 July 1918 CE | <i>Hansard</i>; More et al.; Gazeley and Newell (`wh-885`) |
-| Munitionettes: Treasury Agreement / Silvertown / Chilwell | 19 March 1915 / 19 January 1917 / 1 July 1918 CE | War Cabinet Committee 1919; Historic England (`wh-886`) |
+| Home front: Defence of the Realm Act becomes law / turnip winter / British national rationing | 8 August 1914 (Bill introduced 7 August) / 1916–1917 / 14 July 1918 CE | <i>Hansard</i>; More et al.; Gazeley and Newell (`wh-885`; `undatable`) |
+| Munitionettes: Treasury Agreement / Silvertown / Chilwell | 19 March 1915 / 19 January 1917 / 1 July 1918 CE | War Cabinet Committee 1919; Historic England (`wh-886`; `undatable`) |
 | Armenian genocide: arrests / deportation law announced / main killings | 24 April 1915 / 27 May 1915 / spring 1915 – autumn 1916 CE | the US Holocaust Memorial Museum; Kévorkian (`wh-887`) |
 | Arab Revolt: began at Medina / at Mecca / Aqaba / Damascus | 5 June 1916 / 10 June 1916 / 6 July 1917 / 1 October 1918 CE | Hamm; the Library of Congress; Erickson; the Australian War Memorial (`wh-888`) |
 | Sykes–Picot Agreement: letters / made public in Britain / San Remo | 9 and 16 May 1916 / 26 November 1917 / April 1920 CE | Grey to Cambon; Donaldson; Loevy; the Library of Congress (`wh-889`) |
