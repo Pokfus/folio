@@ -45,7 +45,7 @@ async function main() {
     let rows = [];
     for (let attempt = 0; attempt < 4; attempt++) {
       try {
-        const r = await fetch("https://query.wikidata.org/sparql?query=" + encodeURIComponent(q), { headers: { Accept: "application/sparql-results+json", "User-Agent": "folio-content-check/1.0" } });
+        const r = await fetch("https://query.wikidata.org/sparql?query=" + encodeURIComponent(q), { headers: { Accept: "application/sparql-results+json", "User-Agent": "research-reader/1.0" } });
         if (r.status === 429 || r.status >= 500) { await new Promise((s) => setTimeout(s, 5000 * (attempt + 1))); continue; }
         rows = (await r.json()).results.bindings; break;
       } catch (e) { await new Promise((s) => setTimeout(s, 3000)); }

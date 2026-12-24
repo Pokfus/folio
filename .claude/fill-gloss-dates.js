@@ -83,7 +83,7 @@ function kindOf(cls) {
 }
 
 const SPARQL = "https://query.wikidata.org/sparql";
-const UA = "FolioGlossaryDates/1.0 (offline data tool)";
+const UA = "research-reader/1.0";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function sparql(q, cacheName) {
   const f = path.join(CACHE, cacheName);

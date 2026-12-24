@@ -84062,11 +84062,12 @@
    "status": "ok"
   },
   "eg-604": {
-   "answer": "Papyrus Bingen 45",
-   "title": "Papyrus Bingen 45",
-   "url": "https://en.wikipedia.org/wiki/Papyrus_Bingen_45",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Cleopatra VII",
+   "title": "Cleopatra",
+   "url": "https://en.wikipedia.org/wiki/Cleopatra",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-605": {
    "answer": "death of Cleopatra",
@@ -84076,18 +84077,20 @@
    "status": "ok"
   },
   "eg-606": {
-   "answer": "epistrategos",
-   "title": "Epistrategos",
-   "url": "https://en.wikipedia.org/wiki/Epistrategos",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Roman Egypt",
+   "title": "Roman Egypt",
+   "url": "https://en.wikipedia.org/wiki/Roman_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-607": {
-   "answer": "Battle of Alexandria",
-   "title": "Battle of Alexandria (30 BC)",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_Alexandria_(30_BC)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "annexation of Egypt",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-608": {
    "answer": "Tiberius Julius Alexander",
@@ -84097,49 +84100,36 @@
    "status": "ok"
   },
   "eg-609": {
-   "answer": "Aelius Gallus",
-   "title": "Aelius Gallus",
-   "url": "https://en.wikipedia.org/wiki/Aelius_Gallus",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "prefect of Egypt",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-610": {
-   "answer": "embole",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Democratic Republic of the Congo at the 2010 Summer Youth Olympics"
-   ]
+   "answer": "grain supply of Rome",
+   "title": "Cura annonae",
+   "url": "https://en.wikipedia.org/wiki/Cura_annonae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-611": {
-   "answer": "laographia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Fustanella",
-    "3 Maccabees",
-    "Animal as Bridegroom",
-    "Richard MacGillivray Dawkins",
-    "History of anthropology"
-   ]
+   "answer": "poll tax",
+   "title": "Poll tax",
+   "url": "https://en.wikipedia.org/wiki/Poll_tax",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-612": {
-   "answer": "house-by-house census",
+   "answer": "Roman census",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egypt, Pennsylvania",
-    "Incest in ancient Egypt",
-    "Nubians",
-    "Census",
-    "House of Representatives (Japan)"
-   ]
+   "manual": true
   },
   "eg-613": {
    "answer": "Gnomon of the Idios Logos",
@@ -84188,11 +84178,12 @@
    ]
   },
   "eg-617": {
-   "answer": "Kitos War",
-   "title": "Kitos War",
-   "url": "https://en.wikipedia.org/wiki/Kitos_War",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Diaspora Revolt",
+   "title": "Diaspora Revolt",
+   "url": "https://en.wikipedia.org/wiki/Diaspora_Revolt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-618": {
    "answer": "Periplus of the Erythraean Sea",
@@ -84223,11 +84214,12 @@
    "status": "ok"
   },
   "eg-622": {
-   "answer": "Legio XXII Deiotariana",
-   "title": "Legio XXII Deiotariana",
-   "url": "https://en.wikipedia.org/wiki/Legio_XXII_Deiotariana",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Roman army",
+   "title": "Roman army",
+   "url": "https://en.wikipedia.org/wiki/Roman_army",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-623": {
    "answer": "Temple of Esna",
@@ -84259,17 +84251,11 @@
   },
   "eg-627": {
    "answer": "Kom el-Shoqafa",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Catacombs of Kom El Shoqafa",
-    "Ancient Egyptian architecture",
-    "Roman Egypt",
-    "Alexandria",
-    "Wonders of the World"
-   ]
+   "title": "Catacombs of Kom El Shoqafa",
+   "url": "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-628": {
    "answer": "Oxyrhynchus",
@@ -84293,11 +84279,12 @@
    "status": "ok"
   },
   "eg-631": {
-   "answer": "Arnouphis",
-   "title": "Arnouphis",
-   "url": "https://en.wikipedia.org/wiki/Arnouphis",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "curse tablet",
+   "title": "Curse tablet",
+   "url": "https://en.wikipedia.org/wiki/Curse_tablet",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-632": {
    "answer": "Greek Magical Papyri",
@@ -84336,33 +84323,36 @@
    "status": "ok"
   },
   "eg-637": {
-   "answer": "Plague of Cyprian",
-   "title": "Plague of Cyprian",
-   "url": "https://en.wikipedia.org/wiki/Plague_of_Cyprian",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Antonine Plague",
+   "title": "Antonine Plague",
+   "url": "https://en.wikipedia.org/wiki/Antonine_Plague",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-638": {
-   "answer": "Mussius Aemilianus",
-   "title": "Lucius Mussius Aemilianus",
-   "url": "https://en.wikipedia.org/wiki/Lucius_Mussius_Aemilianus",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Mussius Aemilianus"
+   "answer": "Crisis of the Third Century",
+   "title": "Crisis of the Third Century",
+   "url": "https://en.wikipedia.org/wiki/Crisis_of_the_Third_Century",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-639": {
-   "answer": "Palmyrene invasion of Egypt",
-   "title": "Palmyrene invasion of Egypt",
-   "url": "https://en.wikipedia.org/wiki/Palmyrene_invasion_of_Egypt",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Zenobia",
+   "title": "Zenobia",
+   "url": "https://en.wikipedia.org/wiki/Zenobia",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-640": {
-   "answer": "Pompey's Pillar",
-   "title": "Pompey's Pillar",
-   "url": "https://en.wikipedia.org/wiki/Pompey's_Pillar",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Diocletian",
+   "title": "Diocletian",
+   "url": "https://en.wikipedia.org/wiki/Diocletian",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-641": {
    "answer": "Rylands Library Papyrus P52",
@@ -84379,11 +84369,12 @@
    "status": "ok"
   },
   "eg-643": {
-   "answer": "Era of the Martyrs",
-   "title": "Era of the Martyrs",
-   "url": "https://en.wikipedia.org/wiki/Era_of_the_Martyrs",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Diocletianic Persecution",
+   "title": "Diocletianic Persecution",
+   "url": "https://en.wikipedia.org/wiki/Diocletianic_Persecution",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-644": {
    "answer": "Coptic language",
@@ -84407,18 +84398,20 @@
    "status": "ok"
   },
   "eg-647": {
-   "answer": "Basilides",
-   "title": "Basilides",
-   "url": "https://en.wikipedia.org/wiki/Basilides",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Gnosticism",
+   "title": "Gnosticism",
+   "url": "https://en.wikipedia.org/wiki/Gnosticism",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-648": {
-   "answer": "Kellia",
-   "title": "Kellia",
-   "url": "https://en.wikipedia.org/wiki/Kellia",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Christian monasticism",
+   "title": "Christian monasticism",
+   "url": "https://en.wikipedia.org/wiki/Christian_monasticism",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-649": {
    "answer": "Anthony the Great",
@@ -84436,12 +84429,12 @@
    "from": "Pachomius"
   },
   "eg-651": {
-   "answer": "Apophthegmata Patrum",
-   "title": "Sayings of the Desert Fathers",
-   "url": "https://en.wikipedia.org/wiki/Sayings_of_the_Desert_Fathers",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Apophthegmata Patrum"
+   "answer": "Desert Fathers",
+   "title": "Desert Fathers",
+   "url": "https://en.wikipedia.org/wiki/Desert_Fathers",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-652": {
    "answer": "Athanasius of Alexandria",
@@ -84491,11 +84484,12 @@
    "status": "ok"
   },
   "eg-658": {
-   "answer": "Apion family",
-   "title": "Apion family",
-   "url": "https://en.wikipedia.org/wiki/Apion_family",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Byzantine Egypt",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-659": {
    "answer": "Muslim conquest of Egypt",
@@ -84514,11 +84508,12 @@
    "from": "Hieroglyphica"
   },
   "eg-661": {
-   "answer": "interpretatio graeca",
-   "title": "Interpretatio graeca",
-   "url": "https://en.wikipedia.org/wiki/Interpretatio_graeca",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian religion",
+   "title": "Ancient Egyptian religion",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_religion",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-662": {
    "answer": "ancient Egyptian deities",
@@ -84682,16 +84677,12 @@
    "status": "ok"
   },
   "eg-685": {
-   "answer": "naos",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Naos",
-   "suggestions": [
-    "NAOS (satellite)",
-    "Naos (hieroglyph)"
-   ]
+   "answer": "cult image",
+   "title": "Cult image",
+   "url": "https://en.wikipedia.org/wiki/Cult_image",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-686": {
    "answer": "kyphi",
@@ -84701,18 +84692,12 @@
    "status": "ok"
   },
   "eg-687": {
-   "answer": "hem-netjer",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Functions of the Pharaoh",
-    "Khufu",
-    "Akhty (deity)",
-    "Menkheperre",
-    "Netjeraperef"
-   ]
+   "answer": "ancient Egyptian priesthood",
+   "title": "Clergy of ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Clergy_of_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-688": {
    "answer": "lector priest",
@@ -84759,12 +84744,12 @@
    "target": "Barque#Barques and barque shrines in Ancient Egypt"
   },
   "eg-692": {
-   "answer": "Dakhla Stela",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": []
+   "answer": "oracle",
+   "title": "Oracle",
+   "url": "https://en.wikipedia.org/wiki/Oracle",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-693": {
    "answer": "offering formula",
@@ -84775,12 +84760,12 @@
    "suggestions": []
   },
   "eg-694": {
-   "answer": "ear stela",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": []
+   "answer": "votive offering",
+   "title": "Votive offering",
+   "url": "https://en.wikipedia.org/wiki/Votive_offering",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-695": {
    "answer": "sacred ibis",
