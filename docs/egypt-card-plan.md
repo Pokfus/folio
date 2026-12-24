@@ -1323,23 +1323,23 @@ safe.
     eg-601  Ptolemy XI Alexander II
     eg-602  Ptolemy XII Auletes
     eg-603  Ptolemy XIII Theos Philopator
-    eg-604  Papyrus Bingen 45
+    eg-604  Cleopatra VII
     eg-605  Death of Cleopatra
 
 ### Roman Egypt — `eg-roman`
 
-    eg-606  Epistrategos
-    eg-607  Battle of Alexandria
+    eg-606  Roman Egypt
+    eg-607  Annexation of Egypt
     eg-608  Tiberius Julius Alexander
-    eg-609  Aelius Gallus
-    eg-610  Embole
-    eg-611  Laographia
-    eg-612  House-by-house census
+    eg-609  Prefect of Egypt
+    eg-610  Grain supply of Rome
+    eg-611  Poll tax
+    eg-612  Roman census
     eg-613  Gnomon of the Idios Logos
     eg-614  Antinoopolis
     eg-615  Letter of Claudius to the Alexandrians
     eg-616  Alexandrian riots of 38 CE
-    eg-617  Kitos War
+    eg-617  Diaspora Revolt
     eg-618  Periplus of the Erythraean Sea
     eg-619  Berenice Troglodytica
     eg-620  Mons Porphyrites

@@ -16620,7 +16620,8 @@ window.GLOSSARY = {
 "Jnana_Yoga_(book)": "",
 "Duanmu_Ci": "",
 "Bu_Shang": "",
-"Muqaddimah": ""
+"Muqaddimah": "",
+"Poll_tax": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22516,7 +22517,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gnaeus_Pompeius_Strabo": "d. 87 BCE",
 "Hiarbas_(king)": "d. 81 BCE",
 "Julia_(wife_of_Marius)": "d. 68 BCE",
-"Ptolemy_XIII_Theos_Philopator": "61 – 47 BCE",
+"Ptolemy_XIII_Theos_Philopator": "62/61 – 47 BCE",
 "Qa'a": "acceded c. 2906 – 2886 BCE",
 "Semerkhet": "acceded c. 2912 – 2891 BCE",
 "Valley_of_the_Queens": "c. 1550–1069 BCE",
@@ -22722,12 +22723,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kronstadt_rebellion": "1921",
 "Juren": "1368–1905",
 "Ptolemy_XI_Alexander_II": "died 80 BCE",
-"Ptolemy_XII_Auletes": "c. 117 – 51 BCE",
+"Ptolemy_XII_Auletes": "died 51 BCE",
 "Papyrus_Bingen_45": "33 BCE",
-"Death_of_Cleopatra": "30 BCE",
+"Death_of_Cleopatra": "August 30 BCE",
 "Epistrategos": "145 BCE – c. 300 CE",
 "Battle_of_Alexandria_(30_BC)": "30 BCE",
-"Aelius_Gallus": "prefect c. 25 BCE",
+"Aelius_Gallus": "prefect in the 20s BCE",
 "Mons_Claudianus": "c. 100–150 CE",
 "Legio_XXII_Deiotariana": "c. 25 BCE–119 CE",
 "Temple_of_Esna": "c. 41–250 CE",
@@ -24693,7 +24694,14 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jnana_Yoga_(book)": "1907 (part II)",
 "Duanmu_Ci": "5th century BCE",
 "Bu_Shang": "5th century BCE",
-"Muqaddimah": "1377"
+"Muqaddimah": "1377",
+"Alexandrian_riots_(38_CE)": "38 CE",
+"Periplus_of_the_Erythraean_Sea": "c. 40–70 CE",
+"Berenice_Troglodytica": "3rd century BCE – before c. 550 CE",
+"Mons_Porphyrites": "worked from 18 CE or earlier",
+"Tiberius_Julius_Alexander": "1st century CE",
+"Embole": "30 BCE – 7th century CE",
+"Kitos_War": "115–117 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -27598,7 +27606,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Germania_Superior": ["Upper Germany"],
 "Gallia_Narbonensis": ["Narbonensis","Narbonese Gaul"],
 "Africa_(Roman_province)": ["Africa Proconsularis"],
-"Cura_annonae": ["prefect of the grain supply"],
+"Cura_annonae": ["prefect of the grain supply","grain supply of Rome"],
 "Judaea_(Roman_province)": ["Judaea"],
 "Roman–Parthian_Wars": ["Roman-Parthian Wars"],
 "Parthian_Empire": ["Arsacid Empire"],
@@ -32600,16 +32608,15 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Battle_of_Alexandria_(30_BC)": ["Battle of Alexandria"],
 "Tiberius_Julius_Alexander": ["Tiberius Alexander"],
 "Aelius_Gallus": ["Gaius Aelius Gallus"],
-"Embole": ["epibole"],
 "Laographia": ["Poll tax (Roman Egypt)"],
 "House-by-house_census": ["kat’ oikian apographe","Census of Roman Egypt"],
 "Gnomon_of_the_Idios_Logos": ["Gnomon of the Idiologus","BGU 1210","Gnomon of the idios logos"],
 "Antinoöpolis": ["Antinoopolis","Antinoe","Antinoupolis","Antinopolis"],
 "Letter_of_Claudius_to_the_Alexandrians": ["P. Lond. 1912","Letter of Claudius","Claudius' letter to the Alexandrians"],
 "Alexandrian_riots_(38_CE)": ["Alexandrian riots of 38 CE","Alexandrian pogrom","Alexandrian riots"],
-"Kitos_War": ["Diaspora Revolt","Jewish revolt of 115–117","Revolt of the Exile","War of Quietus"],
+"Kitos_War": ["Diaspora Revolt","Kitos War","Jewish revolt of 115–117","Revolt of the Exile","War of Quietus"],
 "Periplus_of_the_Erythraean_Sea": ["Periplus Maris Erythraei","Periplus of the Erythraean Sea","Periplus"],
-"Berenice_Troglodytica": ["Berenike","Berenice","Berenike Troglodytika"],
+"Berenice_Troglodytica": ["Berenike","Berenice","Berenike Troglodytika","Berenike Trogodytika"],
 "Mons_Porphyrites": ["Gebel Dokhan","Jabal Abu Dukhan","Porphyry Mountain"],
 "Mons_Claudianus": ["Mons Claudianus quarry"],
 "Legio_XXII_Deiotariana": ["XXII Deiotariana","Twenty-Second Legion Deiotariana","Deiotariana"],
@@ -36128,7 +36135,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Siege_of_Syracuse_(414–413_BCE)": ["Athenian siege of Syracuse"],
 "Trial_of_the_generals": ["trial of the Arginusae generals","Arginusae trial"],
 "Duanmu_Ci": ["Zigong"],
-"Bu_Shang": ["Zixia"]
+"Bu_Shang": ["Zixia"],
+"Poll_tax": ["Capitation","Capitation tax","Head tax"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -40268,7 +40276,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Donations_of_Alexandria": ["event","history","politics","egypt","hellenistic","rome"],
 "Will_of_Mark_Antony": ["text","event","history","politics","rome"],
 "Battle_of_Actium": ["event","warfare","history","politics","rome","greece"],
-"Annexation_of_Egypt": ["event","history","politics","egypt","rome","classical"],
+"Annexation_of_Egypt": ["event","history","politics","egypt","rome"],
 "First_settlement_of_27_BCE": ["event","institution","history","politics","law","rome"],
 "Clipeus_virtutis": ["object","history","politics","art","rome"],
 "Aerarium_militare": ["institution","history","politics","warfare","rome"],
@@ -48661,7 +48669,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ptolemy_XII_Auletes": ["ruler","history","politics","egypt","ptolemaic"],
 "Papyrus_Bingen_45": ["text","politics","history","egypt","ptolemaic"],
 "Death_of_Cleopatra": ["event","history","politics","egypt","ptolemaic"],
-"Epistrategos": ["title","politics","history","egypt","administration"],
+"Epistrategos": ["title","politics","history","egypt","roman"],
 "Battle_of_Alexandria_(30_BC)": ["battle","warfare","history","egypt","rome"],
 "Tiberius_Julius_Alexander": ["person","politics","history","egypt","roman"],
 "Aelius_Gallus": ["person","politics","history","egypt","roman"],
@@ -53110,7 +53118,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Jnana_Yoga_(book)": ["work","philosophy","india","hinduism"],
 "Duanmu_Ci": ["person","philosophy","china","confucianism"],
 "Bu_Shang": ["person","philosophy","china","confucianism"],
-"Muqaddimah": ["work","education","history","philosophy"]
+"Muqaddimah": ["work","education","history","philosophy"],
+"Poll_tax": ["concept","economy","politics","history"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

@@ -84073,11 +84073,12 @@
    "status": "ok"
   },
   "eg-604": {
-   "answer": "Papyrus Bingen 45",
-   "title": "Papyrus Bingen 45",
-   "url": "https://en.wikipedia.org/wiki/Papyrus_Bingen_45",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Cleopatra VII",
+   "title": "Cleopatra",
+   "url": "https://en.wikipedia.org/wiki/Cleopatra",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-605": {
    "answer": "death of Cleopatra",
@@ -84087,18 +84088,20 @@
    "status": "ok"
   },
   "eg-606": {
-   "answer": "epistrategos",
-   "title": "Epistrategos",
-   "url": "https://en.wikipedia.org/wiki/Epistrategos",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Roman Egypt",
+   "title": "Roman Egypt",
+   "url": "https://en.wikipedia.org/wiki/Roman_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-607": {
-   "answer": "Battle of Alexandria",
-   "title": "Battle of Alexandria (30 BC)",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_Alexandria_(30_BC)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "annexation of Egypt",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-608": {
    "answer": "Tiberius Julius Alexander",
@@ -84108,49 +84111,36 @@
    "status": "ok"
   },
   "eg-609": {
-   "answer": "Aelius Gallus",
-   "title": "Aelius Gallus",
-   "url": "https://en.wikipedia.org/wiki/Aelius_Gallus",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "prefect of Egypt",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-610": {
-   "answer": "embole",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Democratic Republic of the Congo at the 2010 Summer Youth Olympics"
-   ]
+   "answer": "grain supply of Rome",
+   "title": "Cura annonae",
+   "url": "https://en.wikipedia.org/wiki/Cura_annonae",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-611": {
-   "answer": "laographia",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Fustanella",
-    "3 Maccabees",
-    "Animal as Bridegroom",
-    "Richard MacGillivray Dawkins",
-    "History of anthropology"
-   ]
+   "answer": "poll tax",
+   "title": "Poll tax",
+   "url": "https://en.wikipedia.org/wiki/Poll_tax",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-612": {
-   "answer": "house-by-house census",
+   "answer": "Roman census",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egypt, Pennsylvania",
-    "Incest in ancient Egypt",
-    "Nubians",
-    "Census",
-    "House of Representatives (Japan)"
-   ]
+   "manual": true
   },
   "eg-613": {
    "answer": "Gnomon of the Idios Logos",
@@ -84199,11 +84189,12 @@
    ]
   },
   "eg-617": {
-   "answer": "Kitos War",
-   "title": "Kitos War",
-   "url": "https://en.wikipedia.org/wiki/Kitos_War",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Diaspora Revolt",
+   "title": "Diaspora Revolt",
+   "url": "https://en.wikipedia.org/wiki/Diaspora_Revolt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-618": {
    "answer": "Periplus of the Erythraean Sea",
