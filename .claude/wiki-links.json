@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T15:47Z",
+ "generated": "2026-12-24T16:33Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 10616,
   "redirect-broader": 958,
   "redirect-variant": 558,
-  "section-redirect": 205,
-  "none": 1190,
+  "section-redirect": 204,
+  "none": 1191,
   "disambig-resolved": 110,
   "disambiguation": 119,
   "list-page": 5,
@@ -24242,11 +24242,12 @@
    "status": "ok"
   },
   "gr-732": {
-   "answer": "Parmenion",
-   "title": "Parmenion",
-   "url": "https://en.wikipedia.org/wiki/Parmenion",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "murder of Parmenion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
   },
   "gr-733": {
    "answer": "Cleitus the Black",
@@ -24293,17 +24294,11 @@
   },
   "gr-738": {
    "answer": "Indian campaign",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "German invasion of Greece",
-    "Indian campaign of Alexander the Great",
-    "Indo-Greek Kingdom",
-    "Balkans campaign (World War II)",
-    "Wars of Alexander the Great"
-   ]
+   "title": "Indian campaign of Alexander the Great",
+   "url": "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-739": {
    "answer": "Battle of the Hydaspes",
@@ -26166,11 +26161,11 @@
   },
   "gr-775": {
    "answer": "basilissa",
-   "title": "Basileus",
-   "url": "https://en.wikipedia.org/wiki/Basileus",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Basilissa"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "gr-776": {
    "answer": "Arsinoe II",
@@ -26223,11 +26218,12 @@
    "from": "Seleucia on the Tigris"
   },
   "gr-782": {
-   "answer": "Ai-Khanoum",
+   "answer": "Ai Khanoum",
    "title": "Ai-Khanoum",
    "url": "https://en.wikipedia.org/wiki/Ai-Khanoum",
-   "via": "glossary",
-   "status": "ok"
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ai Khanoum"
   },
   "gr-783": {
    "answer": "Greco-Bactrian Kingdom",
@@ -26260,12 +26256,11 @@
   },
   "gr-787": {
    "answer": "Gallic invasion of Greece",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Gallic invasion of Greece",
-   "target": "Celtic settlement of Southeast Europe#Great expedition in Greece"
+   "title": "Gallic invasion of the Balkans",
+   "url": "https://en.wikipedia.org/wiki/Gallic_invasion_of_the_Balkans",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-788": {
    "answer": "Galatians",
