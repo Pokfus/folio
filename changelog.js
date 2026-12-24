@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2153", released: "2026-12-24T23:32Z" };
+window.FOLIO_VERSION = { v: "1.2154", released: "2026-12-24T23:54Z" };
 
 window.CHANGELOG = [
   {
@@ -49,8 +49,8 @@ window.CHANGELOG = [
       "Spark’s <b>Daily study</b> illustrations darken toward the left again behind the title and counts.",
       "Each <b>Daily study</b> illustration is sharper and has its own layout for phones, tablets and desktops.",
       "The scenery behind each <b>Daily study</b> illustration now adjusts to the screen so more landmarks stay in view.",
-      "Rechecked 1,400 <b>Ancient Rome</b>, <b>Ancient Greece</b>, <b>Ancient Egypt</b> and <b>World History</b> cards against their sources, correcting errors and adding tables.",
-      "Added pictures to 141 <b>Ancient Egypt</b>, 334 <b>Ancient Rome</b> and 91 <b>World History</b> cards.",
+      "Rechecked 1,500 <b>Ancient Rome</b>, <b>Ancient Greece</b>, <b>Ancient Egypt</b> and <b>World History</b> cards against their sources, correcting errors and adding tables.",
+      "Added pictures to 169 <b>Ancient Egypt</b>, 334 <b>Ancient Rome</b> and 91 <b>World History</b> cards.",
       "400 <b>China</b> cards, on modern history, society, thought, the arts and science, were checked again and rewritten, with tables, fuller dates and 88 new pictures.",
       "Rechecked 300 <b>United States</b> cards, from emancipation to the Cold War and Jim Crow, adding tables, 196 new pictures and what earlier versions left out.",
       "Tables on some <b>United States</b> cards no longer show stray code around names.",

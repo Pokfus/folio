@@ -379,6 +379,10 @@ was first meant to teach): `eg-801` female pharaoh, `eg-802` royal succession, `
 The form *ancient Egyptian house*, *Nile boat* and so on is deliberate: a bare *house* would turn every *house* on the site into a
 glossary link. The other 47 lines keep the term listed above.
 
+**The audit of Dec 2026 took the plain terms back on 31 lines** (`docs/full-audits/eg-901-1000.md`, with the subject each line
+was first meant to teach): `eg-906` ancient Egyptian literature, `eg-915` ancient Egyptian hymn, `eg-917` ancient Egyptian love songs, `eg-919` ancient Egyptian autobiography, `eg-920` ancient Egyptian royal inscription, `eg-921` ancient Egyptian letter, `eg-923` onomasticon, `eg-924` temple library, `eg-927` Demotic literature, `eg-939` ancient Egyptian statue, `eg-941` colossal statue, `eg-942` sphinx, `eg-943` figured ostracon, `eg-945` ancient Egyptian metalwork, `eg-948` ancient Egyptian furniture, `eg-949` ancient Egyptian artist, `eg-950` ka statue, `eg-951` ancient Egyptian architecture, `eg-954` ancient Egyptian column, `eg-959` rock-cut temple, `eg-960` ancient Egyptian palace, `eg-976` ancient Egyptian geometry, `eg-984` ancient Egyptian timekeeping, `eg-986` ancient Egyptian physician, `eg-989` ancient Egyptian surgery, `eg-990` ancient Egyptian pharmacology, `eg-991` ancient Egyptian dentistry, `eg-992` healing spell, `eg-994` ancient Egyptian tools, `eg-996` ancient Egyptian shipbuilding, `eg-997` glassmaking.
+The other 69 lines keep the term listed above.
+
 **`eg-901`–`eg-1000` (written together, in ten parallel batches) retitled most lines** to the term each card
 answers; the lines in the list now read as the answers. Area lines (poetry, tools, timekeeping, the column)
 took a concrete term inside them, and the ones that had to move for another reason were:
@@ -1674,11 +1678,11 @@ safe.
     eg-899  The decipherment of Egyptian hieroglyphs
     eg-900  Scribal palette
     eg-901  Prisse Papyrus
-    eg-902  Ostracon
+    eg-902  ostracon
     eg-903  scribe
     eg-904  sebayt
     eg-905  literacy
-    eg-906  Immortality of Writers
+    eg-906  ancient Egyptian literature
     eg-907  wisdom literature
     eg-908  Maxims of Ptahhotep
     eg-909  Instruction of Any
@@ -1687,26 +1691,26 @@ safe.
     eg-912  Tale of the Doomed Prince
     eg-913  Punt reliefs
     eg-914  Harper's Songs
-    eg-915  Hymns to Senusret III
+    eg-915  ancient Egyptian hymn
     eg-916  Hymn to the Nile
-    eg-917  Cairo Vase
+    eg-917  ancient Egyptian love songs
     eg-918  Lamentations of Isis and Nephthys
-    eg-919  Bakenkhonsu
-    eg-920  Königsnovelle
-    eg-921  model letter
+    eg-919  ancient Egyptian autobiography
+    eg-920  ancient Egyptian royal inscription
+    eg-921  ancient Egyptian letter
     eg-922  Calendar of Lucky and Unlucky Days
-    eg-923  Onomasticon of Amenope
-    eg-924  House of Books
+    eg-923  onomasticon
+    eg-924  temple library
     eg-925  colophon
     eg-926  papyrus roll
-    eg-927  Inaros–Petubastis cycle
+    eg-927  Demotic literature
     eg-928  Setne Khamwas and Si-Osire
     eg-929  Oracle of the Potter
     eg-930  Ramesseum Papyri
 
 ### Art and architecture — `eg-art`
 
-    eg-931  Ancient Egyptian art
+    eg-931  ancient Egyptian art
     eg-932  hierarchical proportion
     eg-933  canon of proportions
     eg-934  Mastaba of Ti
@@ -1714,28 +1718,28 @@ safe.
     eg-936  Meidum Geese
     eg-937  Egyptian blue
     eg-938  Rahotep and Nofret
-    eg-939  copper statues of Pepi I
+    eg-939  ancient Egyptian statue
     eg-940  Kaaper
-    eg-941  Colossi of Biahmu
-    eg-942  androsphinx
-    eg-943  Ostracon of Senenmut
+    eg-941  colossal statue
+    eg-942  sphinx
+    eg-943  figured ostracon
     eg-944  Tomb of Two Brothers
-    eg-945  Treasure of El Lahun
+    eg-945  ancient Egyptian metalwork
     eg-946  core-formed glass
     eg-947  William the Hippo
-    eg-948  Throne of Princess Sitamun
-    eg-949  Iuty
-    eg-950  ka statue of Awibre Hor
-    eg-951  cavetto cornice
+    eg-948  ancient Egyptian furniture
+    eg-949  ancient Egyptian artist
+    eg-950  ka statue
+    eg-951  ancient Egyptian architecture
     eg-952  mudbrick
     eg-953  sandstone
-    eg-954  Hathor column
-    eg-955  Pylon
+    eg-954  ancient Egyptian column
+    eg-955  pylon
     eg-956  primeval mound
     eg-957  obelisk
     eg-958  dromos
-    eg-959  Temple of Derr
-    eg-960  Palace of Apries
+    eg-959  rock-cut temple
+    eg-960  ancient Egyptian palace
     eg-961  Kumma
     eg-962  foundation deposit
     eg-963  Seshat
@@ -1749,33 +1753,33 @@ safe.
 
 ### Science, medicine and technology — `eg-science`
 
-    eg-971  Egyptian mathematics
+    eg-971  ancient Egyptian mathematics
     eg-972  Egyptian numerals
     eg-973  Egyptian fraction
     eg-974  Rhind Mathematical Papyrus
     eg-975  Moscow Mathematical Papyrus
-    eg-976  aroura
-    eg-977  Ancient Egyptian units of measurement
-    eg-978  Cubit
-    eg-979  Egyptian astronomy
+    eg-976  ancient Egyptian geometry
+    eg-977  ancient Egyptian units of measurement
+    eg-978  cubit
+    eg-979  ancient Egyptian astronomy
     eg-980  Egyptian civil calendar
     eg-981  Sothic cycle
-    eg-982  Decan
+    eg-982  decan
     eg-983  water clock
-    eg-984  unequal hours
-    eg-985  Ancient Egyptian medicine
-    eg-986  swnw
+    eg-984  ancient Egyptian timekeeping
+    eg-985  ancient Egyptian medicine
+    eg-986  ancient Egyptian physician
     eg-987  Edwin Smith Papyrus
     eg-988  Ebers Papyrus
-    eg-989  splint
-    eg-990  castor oil
-    eg-991  Hesy-Ra
-    eg-992  Papyrus Berlin 3027
+    eg-989  ancient Egyptian surgery
+    eg-990  ancient Egyptian pharmacology
+    eg-991  ancient Egyptian dentistry
+    eg-992  healing spell
     eg-993  bow drill
-    eg-994  adze
+    eg-994  ancient Egyptian tools
     eg-995  mortise and tenon
-    eg-996  Dahshur boats
-    eg-997  cobalt glass
+    eg-996  ancient Egyptian shipbuilding
+    eg-997  glassmaking
     eg-998  electrum
     eg-999  Chaeremon of Alexandria
     eg-1000 Book of Thoth
