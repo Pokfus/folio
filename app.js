@@ -691,7 +691,7 @@
     "gr-395": ["Artaphernes_(nephew_of_Darius_I)"], "gr-400": ["Artaphernes_(nephew_of_Darius_I)"], "gr-454": ["Artaphernes_(nephew_of_Darius_I)"],
     "gr-436": ["Bronze", "Pausanias"], "gr-484": ["Bird", "Council"], "gr-487": ["Republic", "Kantharos"], "gr-614": ["Bird"], "gr-617": ["Ionians"], "gr-623": ["Truth"], "gr-626": ["Truth"],
     "gr-746": ["Vizier_(Ancient_Egypt)"], "gr-809": ["Hymn"], "gr-853": ["Dog"],
-    "gr-993": ["Republic"], "gr-1000": ["Republic"],
+    "gr-993": ["Republic", "Memory"], "gr-1000": ["Republic"],
     "gr-114": ["Black-figure_technique"],
     "gr-106": ["Paris"],
     "gr-107": ["Great_power"],
@@ -991,6 +991,7 @@
     "gr-985": ["Greece", "Envoy"],
     "gr-986": ["Myth"], "gr-989": ["Sound"], "gr-990": ["Spoke", "Greece"],
     "gr-988": ["Megara"],
+    "gr-996": ["Tholos_tomb", "Polykleitos", "Asclepieion", "Marius_and_Sulla"], "gr-998": ["Cleisthenes_of_Athens"], "gr-999": ["Human_eye"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

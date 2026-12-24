@@ -68,7 +68,9 @@ window.FAMILIES = {
     "hermes": {"n":"Hermes","k":"Hermes","parents":["zeus","maia"],"full":true,"src":[0]},
     "dionysus": {"n":"Dionysus","k":"Dionysus","parents":["zeus","semele"],"full":true,"src":[0]},
     "heracles": {"n":"Heracles","k":"Heracles","parents":["zeus","alcmene"],"full":true,"src":[0,14,17]},
-    "coronis": {"n":"Coronis","src":[1,2]},
+    "phlegyas": {"n":"Phlegyas","note":"king of the Dotian plain in Thessaly","src":[1]},
+    "coronis": {"n":"Coronis","parents":["phlegyas"],"src":[1,2]},
+    "epione": {"n":"Epione","note":"wife of Asclepius, honoured with him at Epidaurus","src":[24]},
     "cyrene": {"n":"Cyrene","src":[3]},
     "creusa": {"n":"Creusa"},
     "calliope": {"n":"Calliope","parents":["zeus","mnemosyne"],"note":"one of the Muses","src":[6]},
@@ -230,6 +232,7 @@ window.FAMILIES = {
   "unions": [
     {"a":"zeus","b":"hera","kind":"married","note":"brother and sister"},
     {"a":"hades","b":"persephone","kind":"married"},
+    {"a":"asclepius","b":"epione","kind":"married"},
     {"a":"dionysus","b":"ariadne","kind":"married"},
     {"a":"heracles","b":"megara","kind":"married"},
     {"a":"heracles","b":"deianira","kind":"married"},
@@ -310,7 +313,8 @@ window.FAMILIES = {
     "Apollodorus, <i>Library</i> 3.15.7 and <i>Epitome</i> 2.3–16, trans. James George Frazer (1921), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Apollod.%20Epit.%20e.2.16. [Open access]",
     "Apollodorus, <i>Epitome</i> 6.24–28 and 7.34–37, trans. James George Frazer (1921), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Apollod.%20Epit.%20e.6.28. [Open access]",
     "Homer, <i>Odyssey</i> 1.51–73, 1.325–331 and 11.85, trans. A. T. Murray (1919), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0136%3Abook%3D1%3Acard%3D44. [Open access]",
-    "Homer, <i>Iliad</i> 6.153–206 and 6.394–403, trans. A. T. Murray (1924), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D6%3Acard%3D369. [Open access]"
+    "Homer, <i>Iliad</i> 6.153–206 and 6.394–403, trans. A. T. Murray (1924), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D6%3Acard%3D369. [Open access]",
+    "Pausanias, <i>Description of Greece</i> 2.29.1, trans. W. H. S. Jones (1918), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Paus.%202.29.1. [Open access]"
   ]
 },
 "thebes": {
