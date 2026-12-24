@@ -35,22 +35,22 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2142", released: "2026-12-24T19:02Z" };
+window.FOLIO_VERSION = { v: "1.2146", released: "2026-12-24T19:56Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-24",
     t: "Spark’s Daily study banner",
     items: [
-      "Tap a colour in a session’s progress bar to see what it means and how many cards it represents.",
+      "Session progress bars now show exact proportions, and you can tap the colour key to check even a single card.",
       "Spark’s language and deck update buttons now have raised edges that match their colours.",
       "The raised bottom edge of Spark’s <b>Daily study</b> banner now matches each illustration.",
       "Author names in the <b>daily quote</b> keep their usual glossary colour after you open them.",
       "Spark’s <b>Daily study</b> illustrations darken toward the left again behind the title and counts.",
       "Each <b>Daily study</b> illustration is sharper and has its own layout for phones, tablets and desktops.",
       "The scenery behind each <b>Daily study</b> illustration now adjusts to the screen so more landmarks stay in view.",
-      "Rechecked 700 <b>Ancient Rome</b>, <b>Ancient Greece</b>, <b>Ancient Egypt</b> and <b>World History</b> cards against their sources, correcting errors and adding tables.",
-      "Added pictures to 110 <b>Ancient Egypt</b> and 133 <b>Ancient Rome</b> cards.",
+      "Rechecked 1,000 <b>Ancient Rome</b>, <b>Ancient Greece</b>, <b>Ancient Egypt</b> and <b>World History</b> cards against their sources, correcting errors and adding tables.",
+      "Added pictures to 110 <b>Ancient Egypt</b>, 234 <b>Ancient Rome</b> and 4 <b>World History</b> cards.",
       "300 <b>China</b> cards, on modern history, society, trade, philosophy and religion, were checked again and rewritten, with tables, fuller dates and 51 new pictures.",
       "Rechecked 200 <b>United States</b> cards, from emancipation to the Dust Bowl, adding tables, 121 new pictures and what earlier versions left out.",
       "Tables on some <b>United States</b> cards no longer show stray code around names.",

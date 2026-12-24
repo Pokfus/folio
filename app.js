@@ -683,8 +683,8 @@
     "gr-044": ["United_States_House_of_Representatives"], "gr-047": ["Mari_people"], "gr-054": ["Spoke"], "gr-056": ["Spoke"],
     "gr-067": ["German_World_War_II_fortresses"], "gr-090": ["United_States_House_of_Representatives"], "gr-092": ["Scale_(zoology)"], "gr-094": ["Ear"],
     "gr-096": ["Hippopotamus"],
-    "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece"],
-    "gr-905": ["Ancient_Greece"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia"],
+    "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece", "Rome", "Milan", "Council", "Latins"],
+    "gr-905": ["Ancient_Greece"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia", "Earth", "God", "Water", "Rhea_(moon)", "Horse"],
     "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)", "Truth"],
     "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council", "Creon"], "gr-319": ["Bird"], "gr-350": ["Aeolians", "Melos", "Republic"],
     "gr-392": ["Artaphernes_(nephew_of_Darius_I)"], "gr-393": ["Artaphernes_(nephew_of_Darius_I)"], "gr-394": ["Artaphernes_(nephew_of_Darius_I)"],
@@ -901,7 +901,79 @@
     "gr-793": ["Berenice_Troglodytica"],
     "gr-794": ["Roman-Seleucid_War"],
     "gr-795": ["Olympic_truce", "Achaeans", "Battle_of_Thermopylae"],
-    "gr-799": ["Leonidas_I", "Agesilaus_II"]
+    "gr-799": ["Leonidas_I", "Agesilaus_II"],
+    "gr-882": ["Earth", "Song_(state)", "Nature_(journal)", "God", "Historiē"],
+    "gr-883": ["Earth", "Nature_(journal)", "God", "Life_(biology)", "Italy"],
+    "gr-884": ["Earth", "Life_(biology)"],
+    "gr-885": ["Earth", "Titan_(moon)", "God"],
+    "gr-849": ["Pharos_(island)", "Lucius_Aemilius_Paullus_Macedonicus"],
+    "gr-847": ["Historiē"],
+    "gr-848": ["Achaeans"],
+    "gr-805": ["Overseer", "Berenice_Troglodytica"],
+    "gr-803": ["Bird"],
+    "gr-875": ["Ethiopia"],
+    "gr-873": ["Asia", "Europe"],
+    "gr-886": ["Earth", "Sun", "Moon", "Iapetus_(moon)", "Power_(statistics)", "Memory", "Marcus_Antonius_Pallas", "Rhea_(moon)", "Titan_(moon)", "God"],
+    "gr-887": ["Earth", "Song_(state)", "Rhea_(moon)", "Titan_(moon)", "God", "Saturn_(planet)"],
+    "gr-888": ["Earth", "Power_(statistics)", "Theme_(Byzantine_district)", "Set_(psychology)", "Set_(deity)", "Bronze", "Titan_(moon)", "God"],
+    "gr-889": ["Earth", "Devi", "Set_(psychology)", "Set_(deity)", "Rhea_(moon)", "Titan_(moon)", "God"],
+    "gr-890": ["Earth", "Water", "Lead_(metal)", "God", "Titan_(moon)", "Gold", "Ivory", "Wheat", "Rhea_(moon)"],
+    "gr-852": ["Abydos,_Egypt", "Galba", "Achaeans"],
+    "gr-851": ["Achaeans"],
+    "gr-854": ["Titus"],
+    "gr-812": ["Pastoralism"],
+    "gr-813": ["Leonidas_I", "Palatine_Hill", "Horse"],
+    "gr-814": ["Oiran", "Chaerephon"],
+    "gr-806": ["Aratus_of_Sicyon"],
+    "gr-807": ["Berenice_Troglodytica", "Prologue"],
+    "gr-808": ["Berenice_Troglodytica", "Prologue"],
+    "gr-810": ["Medea_(play)", "Marcus_Terentius_Varro"],
+    "gr-819": ["Gelon", "Phidias"],
+    "gr-816": ["Cell_(biology)"],
+    "gr-818": ["Pyŏngjin", "Compass"],
+    "gr-860": ["Perseus_(mythology)"],
+    "gr-856": ["Battle_of_Thermopylae"],
+    "gr-859": ["Achaeans"],
+    "gr-821": ["Hippocrates", "Claudius", "Siege_of_Syracuse_(414–413_BCE)"],
+    "gr-822": ["Ptolemy_I_Soter"],
+    "gr-823": ["Apollonius_of_Rhodes", "Aristaeus"],
+    "gr-824": ["Zeno_(emperor)", "Hermes"],
+    "gr-825": ["Earth", "Cyrene", "Truth"],
+    "gr-827": ["Seleucus_I_Nicator"],
+    "gr-828": ["Aratus_of_Sicyon", "Truth"],
+    "gr-829": ["Hipparchus_(son_of_Peisistratus)", "Marcus_Atilius_Regulus"],
+    "gr-830": ["Bird"],
+    "gr-832": ["Pulse_(legume)"],
+    "gr-833": ["Pulse_(legume)", "Bird"],
+    "gr-831": ["Compass"],
+    "gr-834": ["Cosmopolitan_distribution", "Truth"],
+    "gr-836": ["Libya"],
+    "gr-837": ["Thule_people", "Hipparchus_(son_of_Peisistratus)", "Lung"],
+    "gr-839": ["Cronus", "Republic", "Diodorus_Siculus"],
+    "gr-840": ["Cronus", "Diodorus_Siculus"],
+    "gr-861": ["Perseus_(mythology)", "Titus_Annius_Milo", "North_Macedonia"],
+    "gr-862": ["Perseus_(mythology)", "North_Macedonia", "Titus_Annius_Milo", "Sextus_Pompey"],
+    "gr-863": ["Thebes,_Egypt", "Pausanias_the_regent", "Corinthia", "Perseus_(mythology)", "Orestes", "Battle_of_Heraclea", "Ring_shout", "Achaeans"],
+    "gr-864": ["Corinthia", "Pausanias_the_regent", "Gnaeus_Pompeius_Strabo", "Aristides", "Achaeans"],
+    "gr-865": ["Perseus_(mythology)", "Pausanias_the_regent", "Corinthia", "Achaeans"],
+    "gr-844": ["Pyrrhus_of_Epirus"],
+    "gr-842": ["Atom"],
+    "gr-843": ["Basilides"],
+    "gr-867": ["Achaea_(Roman_province)", "Wolf", "Marius_and_Sulla"],
+    "gr-868": ["Marcus_Licinius_Crassus", "Licinius"],
+    "gr-869": ["Battle_of_Chaeronea", "Achaea_(Roman_province)", "Social_War_(91–87_BCE)", "Licinius", "Marius_and_Sulla"],
+    "gr-870": ["Philo_of_Byzantium", "Philo_of_Alexandria", "Siege_of_Athens_(404_BCE)", "Battle_of_Chaeronea", "Archelaus_of_Macedon", "Philodemus", "Marius_and_Sulla"],
+    "gr-891": ["Earth", "God", "Gold", "Ivory", "Titan_(moon)", "Rhea_(moon)", "Somatosensory_system"],
+    "gr-893": ["Earth", "God", "Water", "Wheat", "Rhea_(moon)", "Horse", "Cattle", "Gaia"],
+    "gr-894": ["Earth", "God", "Rhea_(moon)", "4_Vesta"],
+    "gr-895": ["Earth", "God", "Rhea_(moon)", "Pluto", "Gold"],
+    "gr-876": ["Nile", "Truth"],
+    "gr-879": ["Alexandria"],
+    "gr-896": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
+    "gr-897": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
+    "gr-898": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
+    "gr-899": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
+    "gr-900": ["Earth", "God", "Titan_(moon)", "Rhea_(moon)", "Set_(psychology)", "Set_(deity)", "Song_(state)", "Power_(statistics)", "Nature_(journal)", "Bronze", "Sun", "Moon", "Ephialtes", "Oenomaus_(gladiator)", "Persians_(play)"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
@@ -940,10 +1012,19 @@
     "rm-752": ["Somatosensory_system", "Germany"], "rm-753": ["Germany"], "rm-755": ["Lime_(material)", "Germany", "Lucius_Appuleius_Saturninus"], "rm-756": ["Germany", "Augusta"],
     "rm-760": ["Romani_people"], "rm-761": ["RMS_Lusitania"], "rm-762": ["Dominion", "Juba", "Augusta"], "rm-764": ["Juba", "Chōnin"],
     "rm-768": ["State_of_Palestine"], "rm-773": ["Iran", "Great_power"], "rm-780": ["RMS_Lusitania", "State_of_Palestine"], "rm-785": ["Han_system"],
-    "rm-788": ["Sui_dynasty"], "rm-791": ["Manus_(anatomy)"], "rm-795": ["Ra"], "rm-806": ["Cell_(biology)"], "rm-810": ["Chōnin"],
-    "rm-816": ["Cell_(biology)"], "rm-838": ["Germany"], "rm-849": ["Referendum"], "rm-859": ["Fugitive_slaves_in_the_United_States"],
-    "rm-862": ["Vatican_City"], "rm-864": ["RMS_Lusitania"], "rm-878": ["White_movement", "Green_armies"],
-    "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-891": ["Separate_system"], "rm-893": ["Priscus"], "rm-915": ["Augusta"],
+    "rm-788": ["Sui_dynasty"], "rm-791": ["Manus_(anatomy)"], "rm-795": ["Ra"],
+    "rm-803": ["Veneti"], "rm-806": ["Cell_(biology)", "Slave_quarters_in_the_United_States", "Taste", "Overseer"], "rm-810": ["Chōnin"],
+    "rm-811": ["Ethiopia"], "rm-813": ["Hikeshi"], "rm-815": ["Marius_and_Sulla"], "rm-816": ["Cell_(biology)"],
+    "rm-826": ["Circus_Maximus", "Geological_epoch"], "rm-828": ["Circus_Maximus", "Hikeshi"], "rm-831": ["Corinth"], "rm-832": ["Taste"],
+    "rm-834": ["Battle_of_Heraclea", "Sawonjeon"], "rm-835": ["Lucius_Appuleius_Saturninus", "Sanobi"], "rm-838": ["Germany"],
+    "rm-842": ["Tholos_tomb"], "rm-843": ["Tholos_tomb"], "rm-845": ["Sawonjeon"], "rm-849": ["Referendum"],
+    "rm-857": ["Battle_of_Heraclea"], "rm-859": ["Fugitive_slaves_in_the_United_States"], "rm-861": ["Manorialism"],
+    "rm-862": ["Vatican_City"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
+    "rm-873": ["Marius_and_Sulla"], "rm-876": ["Green_armies", "White_movement"], "rm-877": ["Circus_Maximus"],
+    "rm-878": ["White_movement", "Green_armies"], "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-885": ["Ring_shout"],
+    "rm-887": ["Greek_altar"], "rm-891": ["Separate_system"], "rm-892": ["Germany"], "rm-893": ["Priscus"],
+    "rm-895": ["Marius_and_Sulla"], "rm-896": ["Marcus_Licinius_Crassus"], "rm-897": ["Marius_and_Sulla"], "rm-898": ["Marius_and_Sulla"],
+    "rm-915": ["Augusta"],
     "rm-917": ["State_of_Palestine"], "rm-919": ["Vatican_City"], "rm-924": ["Iran"], "rm-928": ["Roman_Syria"],
     "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain"], "rm-939": ["Libertus"], "rm-947": ["Taste"], "rm-958": ["Vatican_City"],
     "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
@@ -1024,6 +1105,22 @@
     "wh-683": ["Botany", "Myth"], "wh-684": ["United_States"], "wh-691": ["Vizier_(Ancient_Egypt)", "Palatine_Hill", "Myth"], "wh-692": ["Austria"],
     "wh-695": ["Uzbekistan", "Turkmenistan"], "wh-696": ["Uzbekistan", "Turkmenistan"], "wh-697": ["Oiran"], "wh-699": ["Chōnin"],
     "wh-700": ["Uzbekistan"],
+    "wh-701": ["Chōnin"], "wh-702": ["Dara_(Gaya)"], "wh-706": ["Rama"], "wh-707": ["Baji_Rao_I", "Pandit"], "wh-709": ["Nassau"], "wh-716": ["Northern_Pacific_Railway"],
+    "wh-719": ["Flint"], "wh-721": ["Sangmin"], "wh-726": ["Plantations_in_the_American_South"], "wh-727": ["Iron"],
+    "wh-728": ["Plantations_in_the_American_South", "Wheel"], "wh-729": ["Plantations_in_the_American_South"],
+    "wh-730": ["Plantations_in_the_American_South"], "wh-731": ["Latin"], "wh-734": ["Plantations_in_the_American_South"],
+    "wh-735": ["India", "Guinea"], "wh-736": ["York"], "wh-738": ["Plantations_in_the_American_South"],
+    "wh-739": ["Plantations_in_the_American_South", "Yao", "Great_power"], "wh-740": ["Plantations_in_the_American_South", "Consul"],
+    "wh-741": ["Plantations_in_the_American_South"], "wh-742": ["Plantations_in_the_American_South"], "wh-744": ["Congo_River"],
+    "wh-750": ["Academy"], "wh-751": ["Taste", "Plantations_in_the_American_South"], "wh-752": ["Chōnin"], "wh-754": ["Chōnin"],
+    "wh-756": ["New_York_City"], "wh-757": ["Sangmin"], "wh-758": ["Roman_censor", "Historiē", "Truth"], "wh-762": ["Talent_(measurement)", "Consul"],
+    "wh-763": ["Wellington", "Louisiana"], "wh-764": ["Council"], "wh-765": ["Somatosensory_system", "Wellington"],
+    "wh-766": ["Operation_Bagration", "Nassau"],
+    "wh-767": ["White_movement", "Jean-Baptiste_Donatien_de_Vimeur,_comte_de_Rochambeau", "Wheel", "Plantations_in_the_American_South"],
+    "wh-768": ["Cell_(biology)", "Plantations_in_the_American_South"], "wh-769": ["New_Carthage", "Sucre", "Valencia"], "wh-770": ["Sucre"],
+    "wh-771": ["Hera"], "wh-772": ["Caste_system_in_India"], "wh-780": ["Plantations_in_the_American_South"], "wh-782": ["Overseer"],
+    "wh-785": ["Congo_River", "Gnaeus_Julius_Agricola"], "wh-786": ["Wellington"], "wh-791": ["Abraham"], "wh-794": ["Helen_of_Troy"],
+    "wh-797": ["Iron"], "wh-798": ["Pulse_(legume)"], "wh-799": ["Savanna", "Sirius", "Great_Britain"], "wh-800": ["Ancient_Egypt"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
@@ -45508,13 +45605,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ["seen-new", "First studied this session", first],
         ["unseen", "Not yet studied", total - studied],
       ].filter(([, , count]) => count);
-      const key = isDeck ? "" : '<div class="sc-key" aria-hidden="true">' + parts.map(([kind, label]) =>
-        '<span class="sc-' + kind + '">' + label + '</span>').join("") + '</div>';
-      const segments = parts.map(([kind, label, count]) => {
+      // A single card can be narrower than a pixel. The key opens the same
+      // count without widening any segment of the bar.
+      const button = ([kind, label, count], inKey) => {
         const text = label + " · " + count.toLocaleString("en-GB") + (count === 1 ? " card" : " cards");
-        return '<button type="button" class="sc-seg sc-' + kind + '" style="flex-grow:' + count +
-          '" data-info="progress" aria-expanded="false" aria-label="' + esc(text) + '"></button>';
-      }).join("");
+        const attrs = inKey ? 'class="sc-' + kind + '"' : 'class="sc-seg sc-' + kind + '" style="flex-grow:' + count + '"';
+        return '<button type="button" ' + attrs + ' data-info="progress" aria-expanded="false" aria-label="' +
+          esc(text) + '">' + (inKey ? label : "") + '</button>';
+      };
+      const segments = parts.map((part) => button(part, false)).join("");
+      const key = isDeck ? "" : '<div class="sc-key">' + parts.map((part) => button(part, true)).join("") + '</div>';
       return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
         '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
           (gain ? ' <b class="sc-prog-gain">' + esc(gain) + "</b>" : "") + "</span></div>" +

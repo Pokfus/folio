@@ -22322,20 +22322,12 @@
    "status": "ok"
   },
   "gr-556": {
-   "answer": "siege of Syracuse",
+   "answer": "siege of Syracuse (414–413 BCE)",
    "title": null,
    "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Siege of Syracuse",
-   "suggestions": [
-    "Siege of Syracuse (1040)",
-    "Siege of Syracuse (1086)",
-    "Siege of Syracuse (1298)",
-    "Siege of Syracuse (1300)",
-    "Siege of Syracuse (827–828)",
-    "Siege of Syracuse (868)"
-   ]
+   "via": "answer",
+   "status": "no-article",
+   "manual": true
   },
   "gr-560": {
    "answer": "Assinarus",
@@ -22516,7 +22508,7 @@
    "status": "ok"
   },
   "gr-578": {
-   "answer": "siege of Athens",
+   "answer": "siege of Athens (405–404 BCE)",
    "title": null,
    "url": null,
    "via": "answer",
@@ -34718,11 +34710,11 @@
   },
   "gr-843": {
    "answer": "Garden of Epicurus",
-   "title": "Epicurus",
-   "url": "https://en.wikipedia.org/wiki/Epicurus",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Garden of Epicurus"
+   "title": null,
+   "url": null,
+   "via": "answer",
+   "status": "no-article",
+   "manual": true
   },
   "gr-844": {
    "answer": "Pyrrhonism",
@@ -34853,12 +34845,12 @@
    "status": "ok"
   },
   "gr-860": {
-   "answer": "Perseus",
-   "title": "Perseus",
-   "url": "https://en.wikipedia.org/wiki/Perseus",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Perseus (mythology)"
+   "answer": "Perseus of Macedon",
+   "title": "Perseus of Macedon",
+   "url": "https://en.wikipedia.org/wiki/Perseus_of_Macedon",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-861": {
    "answer": "Battle of Pydna",
@@ -34884,12 +34876,11 @@
   },
   "gr-864": {
    "answer": "sack of Corinth",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Sack of Corinth",
-   "target": "Achaean War#Sack of Corinth"
+   "title": "Battle of Corinth (146 BC)",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Corinth_(146_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-865": {
    "answer": "Polybius",
@@ -34935,11 +34926,12 @@
    "status": "ok"
   },
   "gr-870": {
-   "answer": "siege of Athens",
-   "title": "Siege of Athens",
-   "url": "https://en.wikipedia.org/wiki/Siege_of_Athens",
-   "via": "answer",
-   "status": "ok"
+   "answer": "siege of Athens (87–86 BCE)",
+   "title": "Siege of Athens and Piraeus (87–86 BC)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Athens_and_Piraeus_(87%E2%80%9386_BC)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-871": {
    "answer": "Thessalonica",
@@ -34987,17 +34979,11 @@
   },
   "gr-877": {
    "answer": "province of Achaea",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Achaia (Roman province)",
-    "Achaea",
-    "Achaea (ancient region)",
-    "Principality of Achaea",
-    "Achaea (disambiguation)"
-   ]
+   "title": "Achaia (Roman province)",
+   "url": "https://en.wikipedia.org/wiki/Achaia_(Roman_province)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-878": {
    "answer": "Carneades",
@@ -43859,11 +43845,11 @@
   },
   "rm-855": {
    "answer": "programma",
-   "title": "Programma International",
-   "url": "https://en.wikipedia.org/wiki/Programma_International",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Programma"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "rm-856": {
    "answer": "wax tablet",
