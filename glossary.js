@@ -16722,7 +16722,9 @@ window.GLOSSARY = {
 "Ancient_Egyptian_pharmacology": "",
 "Ancient_Egyptian_dentistry": "",
 "Healing_spell": "",
-"Ancient_Egyptian_tools": ""
+"Ancient_Egyptian_tools": "",
+"Ancient_Egyptian_shipbuilding": "",
+"Glassmaking": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -17124,7 +17126,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Etruscan_Campania": "c. 900 – 423 BCE",
 "Magna_Graecia": "Settled mid-8th century – 443 BCE<br>Tarentum falls to Rome 272 BCE",
 "Coinage": "First western coins c. 660 – 630 BCE<br>First Athenian silver c. 540 – 500 BCE",
-"Electrum": "Struck as coin from c. 660 – 630 BCE<br>Croesus’s reform mid-6th century BCE",
+"Electrum": "In Egyptian jewellery by c. 1900 – 1840 BCE<br>In coins from the 7th century BCE",
 "Croesus": "Reigned c. 560 – 547 BCE<br>Sardis sacked 547 or 546 BCE",
 "Olympic_Games": "Traditionally from 776 BCE<br>Held until at least 385 CE",
 "Messenian_Wars": "Conquest 8th – 7th century BCE<br>Messenia freed 370 – 369 BCE",
@@ -22887,7 +22889,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ebers_Papyrus": "c. 1550 – 1500 BCE",
 "Papyrus_Berlin_3027": "c. 1450 BCE",
 "Chaeremon_of_Alexandria": "1st century CE",
-"Book_of_Thoth": "c. 1–200 CE",
+"Book_of_Thoth": "Real text: papyri of the 1st and 2nd centuries CE",
 "Pedestals_of_Biahmu": "c. 1831–1786 BCE",
 "Ostracon_of_Senenmut": "c. 1473–1458 BCE",
 "Treasure_of_El_Lahun": "c. 1887–1813 BCE",
@@ -36495,7 +36497,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_pharmacology": ["ancient Egyptian pharmacology","Egyptian pharmacology","ancient Egyptian medicines","Egyptian pharmacy"],
 "Ancient_Egyptian_dentistry": ["ancient Egyptian dentistry","Egyptian dentistry","dentistry in ancient Egypt"],
 "Healing_spell": ["healing spell","healing spells","medical spell"],
-"Ancient_Egyptian_tools": ["ancient Egyptian tools","Egyptian tools","Egyptian tool"]
+"Ancient_Egyptian_tools": ["ancient Egyptian tools","Egyptian tools","Egyptian tool"],
+"Ancient_Egyptian_shipbuilding": ["Egyptian shipbuilding","ancient Egyptian boatbuilding","ancient Egyptian ships"],
+"Glassmaking": ["glass production","glass making"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -37650,7 +37654,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Etruscan_Campania": ["place","history","archaeology","italy","iron age","etruscan","migration","language"],
 "Magna_Graecia": ["place","region","history","greece","italy","geography"],
 "Coinage": ["practice","history","greece","archaic","anatolia","technology"],
-"Electrum": ["object","technology","geology","history","greece","anatolia"],
+"Electrum": ["object","technology","geology","history","greece","anatolia","egypt"],
 "Croesus": ["person","ruler","history","greece","archaic","anatolia"],
 "Weight_standard": ["concept","history","greece","archaic","technology"],
 "Panhellenic_sanctuary": ["place","concept","history","greece","archaic","religion"],
@@ -49383,7 +49387,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Dahshur_boats": ["object","technology","egypt"],
 "Cobalt_glass": ["technology","craft","science"],
 "Chaeremon_of_Alexandria": ["person","philosophy","religion","egypt"],
-"Book_of_Thoth": ["text","religion","philosophy","egypt"],
+"Book_of_Thoth": ["text","religion","literature","egypt"],
 "Pedestals_of_Biahmu": ["object","art","history","egypt","middle kingdom"],
 "Androsphinx": ["object","art","religion","egypt"],
 "Ostracon_of_Senenmut": ["object","art","egypt","new kingdom"],
@@ -53579,7 +53583,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_pharmacology": ["practice","medicine","plants","egypt"],
 "Ancient_Egyptian_dentistry": ["egypt","medicine","science"],
 "Healing_spell": ["religion","medicine","magic"],
-"Ancient_Egyptian_tools": ["egypt","technology","tool","craft"]
+"Ancient_Egyptian_tools": ["egypt","technology","tool","craft"],
+"Ancient_Egyptian_shipbuilding": ["practice","technology","egypt"],
+"Glassmaking": ["practice","technology","craft"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

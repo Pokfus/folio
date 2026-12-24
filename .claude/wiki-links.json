@@ -87154,18 +87154,20 @@
    "status": "ok"
   },
   "eg-996": {
-   "answer": "Dahshur boats",
-   "title": "Dahshur boats",
-   "url": "https://en.wikipedia.org/wiki/Dahshur_boats",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian shipbuilding",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-997": {
-   "answer": "cobalt glass",
-   "title": "Cobalt glass",
-   "url": "https://en.wikipedia.org/wiki/Cobalt_glass",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "glassmaking",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-998": {
    "answer": "electrum",

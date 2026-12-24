@@ -1778,8 +1778,8 @@ safe.
     eg-993  bow drill
     eg-994  ancient Egyptian tools
     eg-995  mortise and tenon
-    eg-996  Dahshur boats
-    eg-997  cobalt glass
+    eg-996  ancient Egyptian shipbuilding
+    eg-997  glassmaking
     eg-998  electrum
     eg-999  Chaeremon of Alexandria
     eg-1000 Book of Thoth
