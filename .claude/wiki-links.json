@@ -84755,12 +84755,12 @@
    "target": "Barque#Barques and barque shrines in Ancient Egypt"
   },
   "eg-692": {
-   "answer": "Dakhla Stela",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": []
+   "answer": "oracle",
+   "title": "Oracle",
+   "url": "https://en.wikipedia.org/wiki/Oracle",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-693": {
    "answer": "offering formula",

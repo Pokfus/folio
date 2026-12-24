@@ -1429,7 +1429,7 @@ safe.
     eg-689  Wab priest
     eg-690  Festival of Bubastis
     eg-691  Barque shrine
-    eg-692  Dakhla Stela
+    eg-692  Oracle
     eg-693  Offering formula
     eg-694  Ear stela
     eg-695  Sacred ibis
