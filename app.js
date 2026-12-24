@@ -1100,6 +1100,7 @@
     "cnh-752": ["Sangmin", "Republic"], "cnh-754": ["Earth"], "cnh-757": ["Greek_altar"], "cnh-758": ["Republic"],
     "cnh-760": ["Republic"], "cnh-761": ["Bird", "Cucumber"], "cnh-765": ["Roman_censor", "Silver", "Horse"],
     "cnh-770": ["Republic"], "cnh-771": ["Republic"], "cnh-773": ["Republic"], "cnh-780": ["Eastern_Han", "Zhiyi"],
+    "cnh-783": ["Republic"], "cnh-785": ["Dominion"], "cnh-786": ["Republic"], "cnh-792": ["Sangmin"], "cnh-795": ["Kaiyuan_era"],
     "cnh-484": ["Impressment"], "cnh-486": ["Impressment"], "cnh-490": ["Sangmin", "Tao"],
     "cnh-427": ["Academy"], "cnh-459": ["Academy"], "cnh-483": ["Overseer"], "cnh-429": ["Kunlun"], "cnh-495": ["Prologue"],
     "cnh-474": ["Water"],
