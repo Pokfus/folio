@@ -952,10 +952,10 @@
     "gr-839": ["Cronus", "Republic", "Diodorus_Siculus"],
     "gr-840": ["Cronus", "Diodorus_Siculus"],
     "gr-861": ["Perseus_(mythology)", "Titus_Annius_Milo", "North_Macedonia"],
-    "gr-862": ["Perseus_(mythology)", "North_Macedonia", "Titus_Annius_Milo"],
-    "gr-863": ["Thebes,_Egypt", "Pausanias_the_regent", "Corinthia", "Perseus_(mythology)"],
-    "gr-864": ["Corinthia", "Pausanias_the_regent", "Gnaeus_Pompeius_Strabo"],
-    "gr-865": ["Perseus_(mythology)", "Pausanias_the_regent", "Corinthia"],
+    "gr-862": ["Perseus_(mythology)", "North_Macedonia", "Titus_Annius_Milo", "Sextus_Pompey"],
+    "gr-863": ["Thebes,_Egypt", "Pausanias_the_regent", "Corinthia", "Perseus_(mythology)", "Orestes", "Battle_of_Heraclea", "Ring_shout", "Achaeans"],
+    "gr-864": ["Corinthia", "Pausanias_the_regent", "Gnaeus_Pompeius_Strabo", "Aristides", "Achaeans"],
+    "gr-865": ["Perseus_(mythology)", "Pausanias_the_regent", "Corinthia", "Achaeans"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
