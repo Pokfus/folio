@@ -1653,7 +1653,7 @@ safe.
     eg-883  Ancient Egyptian quarry
     eg-884  Mining expedition
     eg-885  Gold
-    eg-886  Timna Valley
+    eg-886  Copper
     eg-887  Cedar of Lebanon
     eg-888  Mersa Gawasis
     eg-889  Elephantine

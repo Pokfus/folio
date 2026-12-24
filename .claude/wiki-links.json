@@ -86297,40 +86297,44 @@
    "manual": true
   },
   "eg-886": {
-   "answer": "Timna Valley",
-   "title": "Timna Valley",
-   "url": "https://en.wikipedia.org/wiki/Timna_Valley",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "copper",
+   "title": "Copper",
+   "url": "https://en.wikipedia.org/wiki/Copper",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-887": {
    "answer": "cedar of Lebanon",
    "title": "Cedrus libani",
    "url": "https://en.wikipedia.org/wiki/Cedrus_libani",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Cedar of Lebanon"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-888": {
    "answer": "Mersa Gawasis",
    "title": "Mersa Gawasis",
    "url": "https://en.wikipedia.org/wiki/Mersa_Gawasis",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-889": {
    "answer": "Elephantine",
    "title": "Elephantine",
    "url": "https://en.wikipedia.org/wiki/Elephantine",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-890": {
    "answer": "oxhide ingot",
    "title": "Oxhide ingot",
    "url": "https://en.wikipedia.org/wiki/Oxhide_ingot",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-891": {
    "answer": "Egyptian language",
