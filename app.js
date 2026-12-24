@@ -940,10 +940,19 @@
     "rm-752": ["Somatosensory_system", "Germany"], "rm-753": ["Germany"], "rm-755": ["Lime_(material)", "Germany", "Lucius_Appuleius_Saturninus"], "rm-756": ["Germany", "Augusta"],
     "rm-760": ["Romani_people"], "rm-761": ["RMS_Lusitania"], "rm-762": ["Dominion", "Juba", "Augusta"], "rm-764": ["Juba", "Chōnin"],
     "rm-768": ["State_of_Palestine"], "rm-773": ["Iran", "Great_power"], "rm-780": ["RMS_Lusitania", "State_of_Palestine"], "rm-785": ["Han_system"],
-    "rm-788": ["Sui_dynasty"], "rm-791": ["Manus_(anatomy)"], "rm-795": ["Ra"], "rm-806": ["Cell_(biology)"], "rm-810": ["Chōnin"],
-    "rm-816": ["Cell_(biology)"], "rm-838": ["Germany"], "rm-849": ["Referendum"], "rm-859": ["Fugitive_slaves_in_the_United_States"],
-    "rm-862": ["Vatican_City"], "rm-864": ["RMS_Lusitania"], "rm-878": ["White_movement", "Green_armies"],
-    "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-891": ["Separate_system"], "rm-893": ["Priscus"], "rm-915": ["Augusta"],
+    "rm-788": ["Sui_dynasty"], "rm-791": ["Manus_(anatomy)"], "rm-795": ["Ra"],
+    "rm-803": ["Veneti"], "rm-806": ["Cell_(biology)", "Slave_quarters_in_the_United_States", "Taste", "Overseer"], "rm-810": ["Chōnin"],
+    "rm-811": ["Ethiopia"], "rm-813": ["Hikeshi"], "rm-815": ["Marius_and_Sulla"], "rm-816": ["Cell_(biology)"],
+    "rm-826": ["Circus_Maximus", "Geological_epoch"], "rm-828": ["Circus_Maximus", "Hikeshi"], "rm-831": ["Corinth"], "rm-832": ["Taste"],
+    "rm-834": ["Battle_of_Heraclea", "Sawonjeon"], "rm-835": ["Lucius_Appuleius_Saturninus", "Sanobi"], "rm-838": ["Germany"],
+    "rm-842": ["Tholos_tomb"], "rm-843": ["Tholos_tomb"], "rm-845": ["Sawonjeon"], "rm-849": ["Referendum"],
+    "rm-857": ["Battle_of_Heraclea"], "rm-859": ["Fugitive_slaves_in_the_United_States"], "rm-861": ["Manorialism"],
+    "rm-862": ["Vatican_City"], "rm-864": ["RMS_Lusitania"], "rm-866": ["Sangmin"], "rm-869": ["Cell_(biology)"],
+    "rm-873": ["Marius_and_Sulla"], "rm-876": ["Green_armies", "White_movement"], "rm-877": ["Circus_Maximus"],
+    "rm-878": ["White_movement", "Green_armies"], "rm-879": ["RMS_Lusitania", "Green_armies", "White_movement"], "rm-885": ["Ring_shout"],
+    "rm-887": ["Greek_altar"], "rm-891": ["Separate_system"], "rm-892": ["Germany"], "rm-893": ["Priscus"],
+    "rm-895": ["Marius_and_Sulla"], "rm-896": ["Marcus_Licinius_Crassus"], "rm-897": ["Marius_and_Sulla"], "rm-898": ["Marius_and_Sulla"],
+    "rm-915": ["Augusta"],
     "rm-917": ["State_of_Palestine"], "rm-919": ["Vatican_City"], "rm-924": ["Iran"], "rm-928": ["Roman_Syria"],
     "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain"], "rm-939": ["Libertus"], "rm-947": ["Taste"], "rm-958": ["Vatican_City"],
     "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
@@ -1024,6 +1033,22 @@
     "wh-683": ["Botany", "Myth"], "wh-684": ["United_States"], "wh-691": ["Vizier_(Ancient_Egypt)", "Palatine_Hill", "Myth"], "wh-692": ["Austria"],
     "wh-695": ["Uzbekistan", "Turkmenistan"], "wh-696": ["Uzbekistan", "Turkmenistan"], "wh-697": ["Oiran"], "wh-699": ["Chōnin"],
     "wh-700": ["Uzbekistan"],
+    "wh-701": ["Chōnin"], "wh-702": ["Dara_(Gaya)"], "wh-706": ["Rama"], "wh-707": ["Baji_Rao_I", "Pandit"], "wh-709": ["Nassau"], "wh-716": ["Northern_Pacific_Railway"],
+    "wh-719": ["Flint"], "wh-721": ["Sangmin"], "wh-726": ["Plantations_in_the_American_South"], "wh-727": ["Iron"],
+    "wh-728": ["Plantations_in_the_American_South", "Wheel"], "wh-729": ["Plantations_in_the_American_South"],
+    "wh-730": ["Plantations_in_the_American_South"], "wh-731": ["Latin"], "wh-734": ["Plantations_in_the_American_South"],
+    "wh-735": ["India", "Guinea"], "wh-736": ["York"], "wh-738": ["Plantations_in_the_American_South"],
+    "wh-739": ["Plantations_in_the_American_South", "Yao", "Great_power"], "wh-740": ["Plantations_in_the_American_South", "Consul"],
+    "wh-741": ["Plantations_in_the_American_South"], "wh-742": ["Plantations_in_the_American_South"], "wh-744": ["Congo_River"],
+    "wh-750": ["Academy"], "wh-751": ["Taste", "Plantations_in_the_American_South"], "wh-752": ["Chōnin"], "wh-754": ["Chōnin"],
+    "wh-756": ["New_York_City"], "wh-757": ["Sangmin"], "wh-758": ["Roman_censor", "Historiē", "Truth"], "wh-762": ["Talent_(measurement)", "Consul"],
+    "wh-763": ["Wellington", "Louisiana"], "wh-764": ["Council"], "wh-765": ["Somatosensory_system", "Wellington"],
+    "wh-766": ["Operation_Bagration", "Nassau"],
+    "wh-767": ["White_movement", "Jean-Baptiste_Donatien_de_Vimeur,_comte_de_Rochambeau", "Wheel", "Plantations_in_the_American_South"],
+    "wh-768": ["Cell_(biology)", "Plantations_in_the_American_South"], "wh-769": ["New_Carthage", "Sucre", "Valencia"], "wh-770": ["Sucre"],
+    "wh-771": ["Hera"], "wh-772": ["Caste_system_in_India"], "wh-780": ["Plantations_in_the_American_South"], "wh-782": ["Overseer"],
+    "wh-785": ["Congo_River", "Gnaeus_Julius_Agricola"], "wh-786": ["Wellington"], "wh-791": ["Abraham"], "wh-794": ["Helen_of_Troy"],
+    "wh-797": ["Iron"], "wh-798": ["Pulse_(legume)"], "wh-799": ["Savanna", "Sirius", "Great_Britain"], "wh-800": ["Ancient_Egypt"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
@@ -1224,6 +1249,18 @@
     "cnh-484": ["Impressment"], "cnh-486": ["Impressment"], "cnh-490": ["Sangmin", "Tao"],
     "cnh-427": ["Academy"], "cnh-459": ["Academy"], "cnh-483": ["Overseer"], "cnh-429": ["Kunlun"], "cnh-495": ["Prologue"],
     "cnh-474": ["Water"],
+    /* 801-900 (2026-12-24, docs/full-audits/cnh-801-900.md) */
+    "cnh-809": ["Historiē"], "cnh-812": ["Bird"], "cnh-813": ["Historiē"], "cnh-814": ["Ming_Great_Wall"],
+    "cnh-816": ["Dadu_(Beijing)"], "cnh-817": ["Batu_Khan", "Montu"], "cnh-820": ["United_States_House_of_Representatives", "World_Health_Organization"], "cnh-822": ["Tao"],
+    "cnh-824": ["Li_(Confucianism)", "Li_(unit)", "Tao"], "cnh-825": ["Chōnin"], "cnh-828": ["Zouyi"], "cnh-830": ["Ren_(Egyptian_soul)"],
+    "cnh-831": ["Li_(unit)", "Somatosensory_system"], "cnh-832": ["Li_(unit)"], "cnh-837": ["Immortals"], "cnh-844": ["Somatosensory_system"],
+    "cnh-845": ["Tao"], "cnh-846": ["Yao"], "cnh-848": ["Earth", "Spring_and_Autumn_Annals"], "cnh-849": ["Earth"],
+    "cnh-850": ["Earth"], "cnh-851": ["Earth"], "cnh-852": ["Academy"], "cnh-854": ["Four_Symbols"],
+    "cnh-861": ["Historiē"], "cnh-864": ["Yuan_dynasty"], "cnh-869": ["State_Council_of_Joseon"], "cnh-872": ["Earth"],
+    "cnh-873": ["Earth", "Huainan_Kingdom", "Shang_dynasty"], "cnh-874": ["Earth"], "cnh-875": ["Earth", "Greek_altar"], "cnh-876": ["Tao"],
+    "cnh-877": ["Historiē", "Shu_(Egyptian_god)", "Zhang_Heng"], "cnh-878": ["Immortals"], "cnh-883": ["Tao"], "cnh-885": ["Yao"],
+    "cnh-887": ["Mohe_people"], "cnh-889": ["Donglin_movement", "Jōdo-shū", "Tao"], "cnh-890": ["Ring_shout"], "cnh-893": ["Academy", "Yuan_dynasty"],
+    "cnh-895": ["Greek_altar"], "cnh-897": ["Emperor_Wu_of_Han"], "cnh-899": ["Greek_altar"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
@@ -45484,13 +45521,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         ["seen-new", "First studied this session", first],
         ["unseen", "Not yet studied", total - studied],
       ].filter(([, , count]) => count);
-      const key = isDeck ? "" : '<div class="sc-key" aria-hidden="true">' + parts.map(([kind, label]) =>
-        '<span class="sc-' + kind + '">' + label + '</span>').join("") + '</div>';
-      const segments = parts.map(([kind, label, count]) => {
+      // A single card can be narrower than a pixel. The key opens the same
+      // count without widening any segment of the bar.
+      const button = ([kind, label, count], inKey) => {
         const text = label + " · " + count.toLocaleString("en-GB") + (count === 1 ? " card" : " cards");
-        return '<button type="button" class="sc-seg sc-' + kind + '" style="flex-grow:' + count +
-          '" data-info="progress" aria-expanded="false" aria-label="' + esc(text) + '"></button>';
-      }).join("");
+        const attrs = inKey ? 'class="sc-' + kind + '"' : 'class="sc-seg sc-' + kind + '" style="flex-grow:' + count + '"';
+        return '<button type="button" ' + attrs + ' data-info="progress" aria-expanded="false" aria-label="' +
+          esc(text) + '">' + (inKey ? label : "") + '</button>';
+      };
+      const segments = parts.map((part) => button(part, false)).join("");
+      const key = isDeck ? "" : '<div class="sc-key">' + parts.map((part) => button(part, true)).join("") + '</div>';
       return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
         '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
           (gain ? ' <b class="sc-prog-gain">' + esc(gain) + "</b>" : "") + "</span></div>" +

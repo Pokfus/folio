@@ -43859,11 +43859,11 @@
   },
   "rm-855": {
    "answer": "programma",
-   "title": "Programma International",
-   "url": "https://en.wikipedia.org/wiki/Programma_International",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Programma"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "rm-856": {
    "answer": "wax tablet",
@@ -47715,7 +47715,7 @@
    "status": "ok"
   },
   "cnh-868": {
-   "answer": "Wenchang Wang",
+   "answer": "Wenchang Dijun",
    "title": "Wenchang Wang",
    "url": "https://en.wikipedia.org/wiki/Wenchang_Wang",
    "via": "glossary",

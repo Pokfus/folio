@@ -90,11 +90,18 @@ function timelineDifference(c, other) {
   return ["at", "from", "to"].some(k => c.timeline[k] && other.timeline[k] &&
     fmt(c.timeline[k]) !== fmt(other.timeline[k]));
 }
+// A day an earlier version printed that no source which opens supports. Only that exact old value may be
+// shortened, and only with the reason recorded here and in the card's audit report.
+const UNSUPPORTED_DAYS = {
+  "cnh-805": { birth: "23 April 1521" },  // Dec 2026: the Dictionary of Ming Biography prints only 1521 (and corrects the death date)
+  "cnh-887": { birth: "16 February 538 CE", death: "3 August 597 CE" }   // Dec 2026: only wikis print the days; his biography puts the death in the 11th lunar month
+};
 function lostPrecision(before, after) {
   const findings = [];
   const previous = events(before), current = events(after);
   for (const [k, d] of previous) {
     const next = current.get(k);
+    if (UNSUPPORTED_DAYS[after.id]?.[k] === d) continue;
     if (next && d.replace(/ CE$/, "").endsWith(" " + next.replace(/ CE$/, ""))) {
       findings.push(["D.precision", k + " was " + d + ", now " + next + ". Preserve the supported month and day."]);
     }
