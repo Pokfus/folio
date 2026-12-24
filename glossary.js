@@ -47157,7 +47157,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "New_York_City_draft_riots": ["american civil war","new york city","riot","racism","african american history"],
 "United_States_Sanitary_Commission": ["american civil war","medicine","women’s history","charity"],
 "Medicine_in_the_American_Civil_War": ["american civil war","medicine","surgery","public health"],
-"Andersonville_Prison": ["american civil war","prisoner of war","georgia","confederacy"],
+"Andersonville_Prison": ["building","american civil war","prisoner of war","georgia","confederacy"],
 "Barbed_wire": ["technology","agriculture","history","great plains"],
 "Women's_suffrage_in_Wyoming": ["event","politics","women","wyoming","united states"],
 "Exodusters": ["event","migration","african american history","kansas","united states"],
