@@ -18540,7 +18540,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Syrian_Wars": "274 – 168 BCE",
 "Battle_of_Raphia": "217 BCE",
 "Aetolian_League": "3rd – 2nd century BCE",
-"Aratus_of_Sicyon": "died 213 BCE",
+"Aratus_of_Sicyon": "c. 271 – 213 BCE",
 "Cleomenes_III": "reigned 235 – 222 BCE",
 "Agis_IV": "reigned 245 – 241 BCE",
 "Torsion_siege_engine": "from the mid-4th century BCE",
@@ -24696,7 +24696,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Muqaddimah": "1377",
 "Nanjing_Massacre": "13 December 1937 – February 1938",
 "Sino-Soviet_split": "1956–1989",
-"Murder_of_Parmenion": "330 BCE"
+"Murder_of_Parmenion": "330 BCE",
+"Achaean_League": "281/280 – 146 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -39539,7 +39540,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Rome": ["culture","era","history","politics","rome","classical"],
 "Punic_Wars": ["event","history","warfare","rome","carthage","classical"],
 "Roman_conquest_of_Greece": ["event","history","warfare","politics","rome","classical"],
-"Achaean_League": ["institution","history","politics","greece","classical"],
+"Achaean_League": ["institution","state","history","politics","greece","hellenistic"],
 "Gracchi_brothers": ["people","history","politics","law","rome","classical"],
 "Marius_and_Sulla": ["people","history","politics","warfare","rome","classical"],
 "Third_Servile_War": ["event","history","warfare","politics","rome","classical"],

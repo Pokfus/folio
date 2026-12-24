@@ -898,7 +898,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Attic orators | 5th – 4th century BCE; Antiphon died 411 BCE, Demosthenes died 322 BCE; list in general use 2nd century CE | de Jonge 2022 (`gr-690`) |
 | Lysias | born 459/458 BCE by tradition, perhaps after 445 BCE; back in Athens 412/411; escape 404/403; citizenship vote 403 | Ps.-Plutarch; Verlinsky 2014 (`gr-691`) |
 | Demosthenes (orator) | probably 384 – October 322 BCE (16 Pyanepsion); Crown trial 330; fined 324 or winter 324/323 | Pickard-Cambridge 1914; Plutarch, Demosthenes 28–30; Westwood 2016 (`gr-692`) |
-| Alexander the Great: reign table | Philip murdered 336 BCE; Hellespont and Granicus 334 BCE; Issus November 333 BCE; Egypt and Gaugamela 331 BCE; Persepolis sacked and Darius murdered 330 BCE; Sogdia ended and Roxana 328–327 BCE; Indus and Porus 326 BCE; Susa marriages 324 BCE; died at Babylon June 323 BCE | Lendering, Livius; Bury 1912 (`gr-701`) |
+| Alexander the Great: reign table | superseded Dec 2026: the dated rows of `gr-701` to `gr-747` in the section on the batch give each event with its source; born July 356, king from about October 336, Gaugamela 1 October 331, died 10 or 11 June 323 BCE | see those rows (`gr-701`) |
 | Philippics | First 351, Second 344, Third 341 BCE | Pickard-Cambridge 1914; Watson 2016; Westwood 2024 (`gr-693`) |
 | Aeschines | born c. 390 BCE; envoy 346; embassy trial 343; crown trial 330 BCE | Against Timarchus 49; Pickard-Cambridge 1914; Carawan 2019 (`gr-694`) |
 | Philip II of Macedon | born 383 or 382; accession 359; Chaeronea 338; murdered c. October 336 BCE | Pickard-Cambridge 1914; Hammond 1992; Diodorus 16 (`gr-695`) |
@@ -925,9 +925,9 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | assassination of Philip II: Date | c. October 336 BCE | N. G. L. Hammond, “The Regnal Years of Philip and Alexander,” Greek, Roman, and… (`gr-703`) |
 | accession of Alexander: Date | c. October 336 BCE | Arrian, The Anabasis of Alexander 1.1 and 1.25, trans. E. J. Chinnock (London:… (`gr-704`) |
 | accession of Alexander: Greek command | Given at Corinth, before the end of 336 BCE | Arrian, The Anabasis of Alexander 1.1 and 1.25, trans. E. J. Chinnock (London:… (`gr-704`) |
-| destruction of Thebes: Date | c. September 335 BCE | Diodorus Siculus, Library of History 17.8–14 and 19.54, trans. Charles Henry… (`gr-705`) |
+| destruction of Thebes: Date | c. September 335 BCE | Diodorus Siculus, Library of History 17.8–14 and 19.54, trans. C. Bradford Welles… (`gr-705`) |
 | destruction of Thebes: Afterwards | Razed; rebuilding began about 315 BCE | Evan Pitt, “An Ill-defined Rule: Cassander’s Consolidation of Power,” Karanos 2… (`gr-705`) |
-| Alexander's army: In Asia | 334 – 323 BCE | Diodorus Siculus, Library of History 17.17, trans. C. H. Oldfather, Loeb Classical… (`gr-706`) |
+| Alexander's army: In Asia | 334 – 323 BCE | Diodorus Siculus, Library of History 17.17, trans. C. Bradford Welles, Loeb… (`gr-706`) |
 | Companion cavalry: Crossed to Asia | 334 BCE, 1,800 horsemen by Diodorus | Robert Lock, “The Army of Alexander the Great” (PhD diss., University of Leeds,… (`gr-707`) |
 | Companion cavalry: At Gaugamela | 331 BCE, on the right wing with the king | Arrian, The Anabasis of Alexander 1.12, 1.14, 3.11, 3.14, 3.16, 3.27 and 7.6,… (`gr-707`) |
 | Companion cavalry: Command split | 330 BCE, between Hephaestion and Cleitus | Arrian, The Anabasis of Alexander 1.12, 1.14, 3.11, 3.14, 3.16, 3.27 and 7.6,… (`gr-707`) |
@@ -944,21 +944,21 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | siege of Halicarnassus: Date | Autumn 334 BCE | Arrian, The Anabasis of Alexander 1.20–23 and 2.5, trans. E. J. Chinnock (London:… (`gr-713`) |
 | Gordian Knot: Undone | Spring 333 BCE, by Alexander | Brendan Burke, “Anatolian Origins of the Gordian Knot Legend,” Greek, Roman, and… (`gr-714`) |
 | battle of Issus: Date | Autumn 333 BCE, about November | Arrian, The Anabasis of Alexander 2.6–14, trans. E. J. Chinnock (London: Hodder and… (`gr-715`) |
-| Darius III: Birth | c. 380 BCE | Diodorus Siculus, Library of History 17.5, trans. C. H. Oldfather, Loeb Classical… (`gr-716`) |
+| Darius III: Birth | c. 380 BCE | Diodorus Siculus, Library of History 17.5, trans. C. Bradford Welles, Loeb… (`gr-716`) |
 | Darius III: Became king | c. autumn 336 BCE, after the killing of Arses | Arrian, The Anabasis of Alexander 2.11, 2.14, 2.25, 3.21–22, trans. E. J. Chinnock… (`gr-716`) |
 | Darius III: Lost Issus | November 333 BCE, his family captured | Arrian, The Anabasis of Alexander 2.11, 2.14, 2.25, 3.21–22, trans. E. J. Chinnock… (`gr-716`) |
 | Darius III: Lost Gaugamela | 1 October 331 BCE | Arrian, The Anabasis of Alexander 2.11, 2.14, 2.25, 3.21–22, trans. E. J. Chinnock… (`gr-716`) |
 | Darius III: Death | July 330 BCE (age about 50) | Arrian, The Anabasis of Alexander 2.11, 2.14, 2.25, 3.21–22, trans. E. J. Chinnock… (`gr-716`) |
 | siege of Tyre: Date | c. January – July or August 332 BCE | Arrian, The Anabasis of Alexander 2.15–24, trans. E. J. Chinnock (London: Hodder… (`gr-717`) |
 | siege of Tyre: Turning point | Spring 332 BCE, as Persia’s Phoenician ships change sides | Arrian, The Anabasis of Alexander 2.15–24, trans. E. J. Chinnock (London: Hodder… (`gr-717`) |
-| siege of Gaza: Date | c. September – October or November 332 BCE | Diodorus Siculus, Library of History 17.48, trans. C. H. Oldfather, Loeb Classical… (`gr-718`) |
+| siege of Gaza: Date | c. September – October or November 332 BCE | Diodorus Siculus, Library of History 17.48, trans. C. Bradford Welles, Loeb… (`gr-718`) |
 | Memphis: Founded | c. 3100 BCE, by tradition, under King Menes | Herodotus, Histories 2.99, trans. A. D. Godley, Loeb Classical Library (Cambridge,… (`gr-719`) |
 | Memphis: Persian rule | 526/525 – 404 BCE, and again from 343 BCE | Damien Agut-Labordère, “The Satrapies of the Persian Empire in Egypt,” in The… (`gr-719`) |
 | Memphis: Alexander | Late 332 BCE, and again in early 331 BCE | Damien Agut-Labordère, “The Satrapies of the Persian Empire in Egypt,” in The… (`gr-719`) |
 | founding of Alexandria: Planned | Winter 332/331 BCE, by Arrian’s order of events | Arrian, The Anabasis of Alexander 3.1–2, trans. E. J. Chinnock (London: Hodder and… (`gr-720`) |
 | founding of Alexandria: Founded | 7 April 331 BCE, or 20/21 January, disputed | Arrian, The Anabasis of Alexander 3.1–2, trans. E. J. Chinnock (London: Hodder and… (`gr-720`) |
 | oracle of Ammon: Temple built | 570 – 526 BCE, under King Amasis | Klaus Peter Kuhlmann, “The ‘Oasis Bypath’ or the Issue of Desert Trade in Pharaonic… (`gr-721`) |
-| oracle of Ammon: Famous visit | early 331 BCE, by Alexander the Great | Diodorus Siculus, Library of History 17.49–51, trans. C. H. Oldfather, Loeb… (`gr-721`) |
+| oracle of Ammon: Famous visit | early 331 BCE, by Alexander the Great | Diodorus Siculus, Library of History 17.49–51, trans. C. Bradford Welles, Loeb… (`gr-721`) |
 | Battle of Gaugamela: Date | 1 October 331 BCE | Ernst Badian, “Gaugamela,” in Encyclopaedia Iranica, vol. 10, fasc. 3 (2000),… (`gr-722`) |
 | surrender of Babylon: Agreed | 18 October 331 BCE, a promise read at Sippar | Ernst Badian, “Gaugamela,” in Encyclopaedia Iranica, vol. 10, fasc. 3 (2000),… (`gr-723`) |
 | surrender of Babylon: City entered | late October 331 BCE, after the 21st | Ernst Badian, “Gaugamela,” in Encyclopaedia Iranica, vol. 10, fasc. 3 (2000),… (`gr-723`) |
@@ -989,15 +989,15 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Sogdiana: Revolt | 329 – 327 BCE, against Alexander, led by Spitamenes | Arrian, The Anabasis of Alexander 3.25, 3.29–30, 4.1–6 and 4.16–21, trans. E. J.… (`gr-736`) |
 | Roxana: Marriage | Spring 327 BCE, to Alexander the Great | Arrian, The Anabasis of Alexander 4.18–20, trans. E. J. Chinnock (London: Hodder… (`gr-737`) |
 | Roxana: Son | Alexander IV, born in 323 BCE after his father’s death | Quintus Curtius, History of Alexander 8.4.21–30, trans. John C. Rolfe, Loeb… (`gr-737`) |
-| Roxana: Prisoner | From c. 316 BCE, held by Cassander | Diodorus Siculus, Library of History 19.52 and 19.105, trans. Charles Henry… (`gr-737`) |
-| Roxana: Death | c. 311 – 309 BCE, disputed; often 310 BCE | Diodorus Siculus, Library of History 19.52 and 19.105, trans. Charles Henry… (`gr-737`) |
+| Roxana: Prisoner | From c. 316 BCE, held by Cassander | Diodorus Siculus, Library of History 19.52 and 19.105, trans. Russel M. Geer,… (`gr-737`) |
+| Roxana: Death | c. 311 – 309 BCE, disputed; often 310 BCE | Diodorus Siculus, Library of History 19.52 and 19.105, trans. Russel M. Geer,… (`gr-737`) |
 | Indian campaign: Start | Late spring 327 BCE, when the army left Bactria | Arrian, The Anabasis of Alexander 4.22–30, 5.3–29 and 6.1–21, trans. E. J. Chinnock… (`gr-738`) |
 | Indian campaign: Chief battle | The Hydaspes, against Porus, about May 326 BCE | Arrian, The Anabasis of Alexander 4.22–30, 5.3–29 and 6.1–21, trans. E. J. Chinnock… (`gr-738`) |
 | Indian campaign: Turned back | Late summer 326 BCE, at the Hyphasis (Beas) | Arrian, The Anabasis of Alexander 4.22–30, 5.3–29 and 6.1–21, trans. E. J. Chinnock… (`gr-738`) |
 | Indian campaign: End | 325 BCE, when Alexander left the Indus delta | Arrian, The Anabasis of Alexander 4.22–30, 5.3–29 and 6.1–21, trans. E. J. Chinnock… (`gr-738`) |
 | Battle of the Hydaspes: Date | About May 326 BCE; the exact month is disputed | Waldemar Heckel, “Alexander the Great at the Hyphasis,” Karanos Supplement 2… (`gr-739`) |
 | Porus: Battle | Hydaspes, about May 326 BCE; beaten by Alexander | Arrian, The Anabasis of Alexander 5.18–29, trans. E. J. Chinnock (London: Hodder… (`gr-740`) |
-| Porus: Death | c. 318 – 317 BCE, murdered by Eudemus | Diodorus Siculus, Library of History 17.88, 18.39 and 19.14, trans. Charles Henry… (`gr-740`) |
+| Porus: Death | c. 318 – 317 BCE, murdered by Eudemus | Diodorus Siculus, Library of History 17.88, 18.39 and 19.14, trans. C. Bradford… (`gr-740`) |
 | Hyphasis: Reached | Late summer 326 BCE | Waldemar Heckel, “Alexander the Great at the Hyphasis,” Karanos Supplement 2… (`gr-741`) |
 | Gedrosia: Crossed | Autumn 325 BCE, in 60 days | Bruno Genito, “Eastern Iran in the Achaemenid Period,” in The Oxford Handbook of… (`gr-742`) |
 | Nearchus: Led the fleet | Autumn 325 – early 324 BCE | Arrian, Indica 18–42, in Arrian, vol. 2, trans. E. Iliff Robson, Loeb Classical… (`gr-743`) |
@@ -1016,29 +1016,29 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Diadochi: Wars begin | After Alexander’s death, June 323 BCE | Diodorus Siculus, Library of History 18.1–4, 18.36 and 18.48, trans. Charles Henry… (`gr-751`) |
-| Diadochi: Regent murdered | Perdiccas, 321 or 320 BCE | Diodorus Siculus, Library of History 18.1–4, 18.36 and 18.48, trans. Charles Henry… (`gr-751`) |
+| Diadochi: Wars begin | After Alexander’s death, June 323 BCE | Diodorus Siculus, Library of History 18.1–4, 18.36 and 18.48, trans. Russel M.… (`gr-751`) |
+| Diadochi: Regent murdered | Perdiccas, 321 or 320 BCE | Diodorus Siculus, Library of History 18.1–4, 18.36 and 18.48, trans. Russel M.… (`gr-751`) |
 | Diadochi: First new king | Antigonus, 306 BCE | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-751`) |
 | Diadochi: Last battle | Corupedium, February 281 BCE | Justin, Epitome of the Philippic History of Pompeius Trogus 17.1–2, trans. J. S.… (`gr-751`) |
-| Partition of Babylon: Date | Summer 323 BCE, after Alexander’s death in June | Diodorus Siculus, Library of History 18.2–4, trans. Charles Henry Oldfather,… (`gr-752`) |
-| Perdiccas: Made regent | Summer 323 BCE | Diodorus Siculus, Library of History 17.117, 18.2–4, 18.16 and 18.22–36, trans.… (`gr-753`) |
-| Perdiccas: Death | Summer 321 or 320 BCE | Diodorus Siculus, Library of History 17.117, 18.2–4, 18.16 and 18.22–36, trans.… (`gr-753`) |
+| Partition of Babylon: Date | Summer 323 BCE, after Alexander’s death in June | Diodorus Siculus, Library of History 18.2–4, trans. Russel M. Geer, ToposText,… (`gr-752`) |
+| Perdiccas: Made regent | Summer 323 BCE | Diodorus Siculus, Library of History 17.117, 18.2–4, 18.16 and 18.22–36, trans. C.… (`gr-753`) |
+| Perdiccas: Death | Summer 321 or 320 BCE | Diodorus Siculus, Library of History 17.117, 18.2–4, 18.16 and 18.22–36, trans. C.… (`gr-753`) |
 | Antipater: Birth | Perhaps 399 BCE; not securely known | “Antipater,” Suda On Line, alpha 2703,… (`gr-754`) |
 | Antipater: Put in charge | 334 BCE, of Macedonia and Greece | Arrian, The Anabasis of Alexander 1.11, 7.12 and 7.27, trans. E. J. Chinnock… (`gr-754`) |
 | Antipater: Beat Sparta | 331 or 330 BCE | Arrian, The Anabasis of Alexander 1.11, 7.12 and 7.27, trans. E. J. Chinnock… (`gr-754`) |
-| Antipater: Royal guardian | 321 or 320 BCE | Diodorus Siculus, Library of History 17.62–63, 18.12–18, 18.39 and 18.48, trans.… (`gr-754`) |
-| Antipater: Death | 319 BCE, of illness | Diodorus Siculus, Library of History 17.62–63, 18.12–18, 18.39 and 18.48, trans.… (`gr-754`) |
-| Lamian War: War begins | 323 BCE, for about 1 year | Diodorus Siculus, Library of History 17.108 and 18.8–18, trans. Charles Henry… (`gr-755`) |
-| Lamian War: Last battle | c. 6 August 322 BCE | Diodorus Siculus, Library of History 17.108 and 18.8–18, trans. Charles Henry… (`gr-755`) |
+| Antipater: Royal guardian | 321 or 320 BCE | Diodorus Siculus, Library of History 17.62–63, 18.12–18, 18.39 and 18.48, trans. C.… (`gr-754`) |
+| Antipater: Death | 319 BCE, of illness | Diodorus Siculus, Library of History 17.62–63, 18.12–18, 18.39 and 18.48, trans. C.… (`gr-754`) |
+| Lamian War: War begins | 323 BCE, for about 1 year | Diodorus Siculus, Library of History 17.108 and 18.8–18, trans. C. Bradford Welles… (`gr-755`) |
+| Lamian War: Last battle | c. 6 August 322 BCE | Diodorus Siculus, Library of History 17.108 and 18.8–18, trans. C. Bradford Welles… (`gr-755`) |
 | battle of Crannon: Date | c. 6 August 322 BCE, or 7 Metageitnion | Steven Hughes, “After the Democracy: Athens under Phocion (322/1–319/8 B.C.)” (PhD… (`gr-756`) |
 | Calauria: Site in use | c. 750 BCE – 100 CE, mainly as a sanctuary | Petra Pakkanen, “From Polis to Borders: Demarcation of Social and Ritual Space in… (`gr-757`) |
 | Calauria: Demosthenes | Died here in October 322 BCE, by poison | Plutarch, Life of Demosthenes 29, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-757`) |
 | Eumenes of Cardia: Birth | c. 361 BCE, by Nepos’ count of his age | Cornelius Nepos, Lives of Eminent Commanders 18.1–13, trans. John Selby Watson… (`gr-758`) |
 | Eumenes of Cardia: Satrapy | 323 BCE, Cappadocia and Paphlagonia | Plutarch, Life of Eumenes 1–3, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-758`) |
-| Eumenes of Cardia: Death | Early 316 BCE, or early 315 BCE | Diodorus Siculus, Library of History 18.29–62 and 19.12–44, trans. Charles Henry… (`gr-758`) |
+| Eumenes of Cardia: Death | Early 316 BCE, or early 315 BCE | Diodorus Siculus, Library of History 18.29–62 and 19.12–44, trans. Russel M. Geer,… (`gr-758`) |
 | Triparadisus: Date | 321 or 320 BCE, by rival chronologies | Edward M. Anson, “The Dating of Perdiccas’ Death and the Assembly at… (`gr-759`) |
-| Cassander: Won Macedonia | c. 316 BCE, after starving out Olympias | Diodorus Siculus, Library of History 18.48–19.105 and 20.53–112, trans. Charles… (`gr-760`) |
-| Cassander: Killed Roxana | c. 311 – 309 BCE, disputed; with Alexander IV | Diodorus Siculus, Library of History 18.48–19.105 and 20.53–112, trans. Charles… (`gr-760`) |
+| Cassander: Won Macedonia | c. 316 BCE, after starving out Olympias | Diodorus Siculus, Library of History 18.48–19.105 and 20.53–112, trans. Russel M.… (`gr-760`) |
+| Cassander: Killed Roxana | c. 311 – 309 BCE, disputed; with Alexander IV | Diodorus Siculus, Library of History 18.48–19.105 and 20.53–112, trans. Russel M.… (`gr-760`) |
 | Cassander: Became king | c. 305 BCE, after Antigonus did in 306 BCE | Ben Raynor, “Kassandros and Epeiros,” Karanos Supplement 1 (2024): 43–57,… (`gr-760`) |
 | Cassander: Death | May 297 BCE, or 298 BCE by some | Pausanias, Description of Greece 9.7, trans. W. H. S. Jones and H. A. Ormerod, Loeb… (`gr-760`) |
 | Antigonus Monophthalmus: Birth | c. 382 BCE, reckoned from his age at death | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-761`) |
@@ -1143,24 +1143,26 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Syrian Wars: Fought | 274 – 168 BCE, six wars by the usual count | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
 | Syrian Wars: Fifth War | 202 – 198 BCE, Egypt lost Coele-Syria | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
 | Syrian Wars: Sixth War | 170 – 168 BCE, ended by order of Rome | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
-| battle of Raphia: Date | 22 June 217 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-794`) |
-| Aetolian League: Defended Delphi | 279 BCE | Craige Champion, review of Joseph B. Scholten, The Politics of Plunder: Aitolians… (`gr-795`) |
-| Aetolian League: Social War | 220 – 217 BCE | Craige Champion, review of Joseph B. Scholten, The Politics of Plunder: Aitolians… (`gr-795`) |
-| Aetolian League: Peace with Rome | 189 BCE | Denvy A. Bowman, “Aetolian League,” EBSCO Research Starters: History, 2022, (`gr-795`) |
-| Achaean League: Re-formed | c. 281 BCE | Polybius, Histories 2.37–44, trans. W. R. Paton, Loeb Classical Library (Cambridge,… (`gr-796`) |
-| Achaean League: Sicyon joined | 251 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020,… (`gr-796`) |
-| Achaean League: Citadel taken | 243 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020,… (`gr-796`) |
-| Achaean League: Corinth sacked | 146 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020,… (`gr-796`) |
-| Aratus of Sicyon: Freed Sicyon | 251 BCE | Polybius, Histories 2.43–48, trans. W. R. Paton, Loeb Classical Library (Cambridge,… (`gr-797`) |
-| Aratus of Sicyon: Generalships | 245 – 213 BCE | Plutarch, Life of Aratus 1–13, 52–54, trans. Bernadotte Perrin, Loeb Classical… (`gr-797`) |
-| Aratus of Sicyon: Acrocorinth | 243 BCE, taken from Macedon | Plutarch, Life of Aratus 1–13, 52–54, trans. Bernadotte Perrin, Loeb Classical… (`gr-797`) |
-| Aratus of Sicyon: Death | 213 BCE | Plutarch, Life of Aratus 1–13, 52–54, trans. Bernadotte Perrin, Loeb Classical… (`gr-797`) |
-| Cleomenes III: Reigned | 235 – 222 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-798`) |
-| Cleomenes III: War began | 229 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-798`) |
-| Cleomenes III: Coup | 227 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-798`) |
-| Cleomenes III: Sellasia | 222 BCE | Jona Lendering, “Antigonus III Doson,” Livius.org, last modified 8 September 2020, (`gr-798`) |
-| Agis IV: Reigned | 245 – 241 BCE | Benjamin Pedersen, review of Miltiadis Michalopoulos, In the Name of Lykourgos: The… (`gr-799`) |
-| Agis IV: Executed | 241 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-799`) |
+| battle of Raphia: Date | 22 June 217 BCE | Polybius, The Histories 5.65, 5.79–87 and 5.107, trans. Evelyn S. Shuckburgh… (`gr-794`) |
+| Aetolian League: Saved Delphi | winter 279/278 BCE, against the Gauls | Craige Champion, review of The Politics of Plunder: Aitolians and Their Koinon in… (`gr-795`) |
+| Aetolian League: Social War | 220 – 217 BCE, against Philip V | Craige Champion, review of The Politics of Plunder: Aitolians and Their Koinon in… (`gr-795`) |
+| Aetolian League: Allied to Rome | 212/211 BCE, against Philip V | Álvaro M. Moreno Leoni, “The Failure of the Aetolian Deditio as a Didactic Cultural… (`gr-795`) |
+| Aetolian League: Peace with Rome | 189 BCE, end of a free foreign policy | Álvaro M. Moreno Leoni, “The Failure of the Aetolian Deditio as a Didactic Cultural… (`gr-795`) |
+| Achaean League: Re-formed | 281/280 BCE, by a few small towns | Polybius, Histories 2.41–43, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-796`) |
+| Achaean League: Sicyon joined | 251 BCE, first member not from Achaea | Elke Close, “Megalopolis and the Achaian Koinon: Local Identity and the Federal… (`gr-796`) |
+| Achaean League: Corinth freed | 243 BCE, a Macedonian garrison expelled | Tomasz Grabowski, “The Ptolemies versus the Achaean and Aetolian Leagues in the… (`gr-796`) |
+| Achaean League: Defeat | 146 BCE, by Rome | Elke Close, “Megalopolis and the Achaian Koinon: Local Identity and the Federal… (`gr-796`) |
+| Aratus of Sicyon: Birth | c. 271 BCE | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-797`) |
+| Aratus of Sicyon: Freed Sicyon | 251 BCE, from the tyrant Nicocles | Plutarch, Life of Aratus 2–14, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-797`) |
+| Aratus of Sicyon: General | from 245 BCE, every second year, 17 times | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-797`) |
+| Aratus of Sicyon: Corinth taken | 243 BCE, by a night attack | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-797`) |
+| Aratus of Sicyon: Death | 213 BCE (age c. 58) | Polybius, Histories 8.14, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-797`) |
+| Cleomenes III: Reigned | 235 – 222 BCE | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-798`) |
+| Cleomenes III: Seized power | 227 BCE, four of five ephors killed | Plutarch, Life of Cleomenes 1–23, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-798`) |
+| Cleomenes III: Sellasia | summer 222 BCE, lost to Macedon | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-798`) |
+| Cleomenes III: Death | 219 BCE, by his own hand | Plutarch, Life of Cleomenes 28–38, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-798`) |
+| Agis IV: Reigned | 245 – 241 BCE | Plutarch, Life of Agis 1–21, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-799`) |
+| Agis IV: Death | 241 BCE, strangled in prison | Plutarch, Life of Agis 1–21, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-799`) |
 
 ## Alexandria and Hellenistic science (confirmed by B84 – B88, `gr-801` – `gr-845`)
 
@@ -1488,11 +1490,11 @@ sources when its batch comes round, and a disputed one given as a range.
 | Alexander III | born 356 BCE; reigned 336 – 323 BCE (confirmed by B74 – B76, `gr-701`, `gr-704`, `gr-706`) |
 | Granicus, Issus, Gaugamela | 334, 333 and 1 October 331 BCE (confirmed by B75, `gr-711`, `gr-715`, `gr-722`) |
 | Tyre and Gaza | 332 BCE (confirmed by B75, `gr-717`, `gr-718`) |
-| Death of Alexander | June 323 BCE (10 or 11 June by the sources; the cards print no day; confirmed by B78, `gr-747`) |
+| Death of Alexander | June 323 BCE (10 or 11 June: the cards print both days as disputed, Dec 2026; `gr-701`, `gr-747`) |
 | Lamian War and Crannon | 323 – 322 BCE; Crannon 322 BCE (confirmed by B79, `gr-755`, `gr-756`) |
-| Perdiccas killed, Triparadisus | 320 BCE by the low chronology, 321 BCE by the high one (the cards print both on `gr-759` and 320 elsewhere; confirmed by B79, `gr-751`, `gr-753`, `gr-759`) |
-| Raphia | 217 BCE (confirmed by B83, `gr-794`, `gr-767`) |
-| Sellasia | 222 BCE (Plutarch's Loeb note has June 221; confirmed by B83, `gr-798`) |
+| Perdiccas killed, Triparadisus | 320 BCE by the low chronology, 321 BCE by the high one (disputed; since Dec 2026 every card prints both, `gr-751`, `gr-753`, `gr-754`, `gr-759`, and `eg-565`) |
+| Raphia | 22 June 217 BCE, from 10 Pachon of year 5 in the priests’ decree (`gr-794`); the year on `gr-767` and `gr-792` |
+| Sellasia | summer 222 BCE (June or July; Plutarch's Loeb note has June 221; `gr-798`) |
 | Ipsus | 301 BCE (confirmed by B80, `gr-761`, `gr-762`, `gr-765`, `gr-768`) |
 | Sack of Corinth | 146 BCE (confirmed by B90, `gr-864`; `gr-859`, `gr-863`, `gr-865`, `gr-877` agree) |
 | Actium | 31 BCE (confirmed by B91, `gr-874`; `gr-875`, `gr-876`) |
@@ -2269,10 +2271,10 @@ gr-791: 197
 gr-792: 242; 223; 222; 217; 212; 205; 190; 189; 187
 gr-793: 274; 168; 202; 198; 170
 gr-794: 217
-gr-795: 279; 220; 217; 189
-gr-796: 281; 251; 243; 146
-gr-797: 251; 245; 213; 243
-gr-798: 235; 222; 227
+gr-795: 279; 278; 220; 217; 212; 211; 189
+gr-796: 281; 280; 251; 243; 146
+gr-797: 271; 251; 245; 243; 213
+gr-798: 235; 222; 227; 219
 gr-799: 245; 241
 gr-801: 331; 323; 30
 gr-802: 304; 282; 48; 273; 391
