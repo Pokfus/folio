@@ -18214,12 +18214,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Atomism": "from the 5th century BCE",
 "Charioteer_of_Delphi": "c. 478 – 450 BCE",
 "Classical_Greek_sculpture": "c. 480 – 323 BCE",
-"Discobolus": "c. 455 BCE",
-"Doryphoros": "c. 440 BCE",
+"Discobolus": "c. 460 – 450 BCE",
+"Doryphoros": "c. 450 – 440 BCE",
 "Kritios_Boy": "c. 485 – 470 BCE",
-"Myron": "active c. 470 BCE – 440 BCE",
-"Polykleitos": "active c. 460 BCE – 415 BCE",
-"Riace_bronzes": "c. 460 BCE – 450 BCE",
+"Myron": "active mid-5th century BCE",
+"Polykleitos": "active mid to late 5th century BCE",
+"Riace_bronzes": "5th century BCE",
 "Severe_style": "480 – 450 BCE",
 "Battle_of_Cnidus": "394 BCE",
 "Battle_of_Coronea": "394 BCE",
@@ -36149,7 +36149,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Atomism": ["Greek atomism","ancient atomism"],
 "Severe_style": ["Early Classical style","Severe Style"],
 "Kritios_Boy": ["Critius Boy","Kritian Boy"],
-"Charioteer_of_Delphi": ["Delphi Charioteer"]
+"Charioteer_of_Delphi": ["Delphi Charioteer"],
+"Riace_bronzes": ["Riace warriors","Riace bronze"],
+"Myron": ["Myron of Eleutherae"],
+"Discobolus": ["Discus Thrower","Diskobolos"],
+"Polykleitos": ["Polyclitus","Polycleitus","Polykleitos of Argos"],
+"Doryphoros": ["Spear-Bearer","Doryphorus"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

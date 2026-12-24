@@ -830,8 +830,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Riace bronzes | no date line (empty, undatable); style dates 460 – 450 BCE (A) and 440 – 430 BCE (B) in prose only, as the dates most commonly proposed | R. Jones, D. Brunelli, V. Cannavò, S. T. Levi and M. Vidale, “The Riace Bronzes: Recent… (`gr-646`) |
-| Polykleitos | Olympic victors 452 BCE (two statue bases, Pythocles and Aristion; Oxyrhynchus victor list per Gardner) | Ernest Arthur Gardner, A Handbook of Greek Sculpture, new ed. (London: Macmillan, 1915),… (`gr-649`) |
+| Riace bronzes | made c. 470 – 430 BCE by style (A 470 – 450, B 440 – 430); radiocarbon 512–398 and 511–400 BCE; found 1972 | Quarta et al. 2012; Jones et al. 2016 (`gr-646`) |
+| Myron | active mid-5th century BCE; statue of Timanthes, victor 456 BCE; son’s signed base 450–430 BCE? | Hyde 1921; AIO 1422 (`gr-647`) |
+| Discobolus | made c. 460 – 450 BCE, estimate; Lancellotti copy found 1781, sold 1938, returned 1948; Townley and Vatican copies 1791 | Tamburro 2022; Hyde 1921; ARCAblog (`gr-648`) |
+| Polykleitos | statues for Olympic victors of 452 BCE; listed by Pliny under Olympiad 90 (c. 420 BCE) | Hyde 1921; Pliny 34.19 (`gr-649`) |
+| Doryphoros | made c. 450 – 440 BCE, estimate; Pompeii copy recognised 1863 | Edinburgh cast collection; Papini 2018 (`gr-650`) |
 | Sparta | empire 404 – 371 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-656`) |
 | Spartan hegemony: Battle of Cnidus | 394 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-656`) |
 | Corinthian War | 395 – 387 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-657`) |
@@ -2049,10 +2052,11 @@ gr-642: 480
 gr-643: 480; 477
 gr-644: 485; 1865; 1888
 gr-645: 478; 1896
-gr-646: 460; 450; 440; 430; 1972
-gr-647: 450
+gr-646: 470
+gr-647: 456
+gr-648: 460; 1781
 gr-649: 452
-gr-650: 450; 440
+gr-650: 450
 gr-653: 500; 490
 gr-654: 500; 490; 455
 gr-656: 404; 371; 394
