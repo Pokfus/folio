@@ -84225,11 +84225,12 @@
    "status": "ok"
   },
   "eg-622": {
-   "answer": "Legio XXII Deiotariana",
-   "title": "Legio XXII Deiotariana",
-   "url": "https://en.wikipedia.org/wiki/Legio_XXII_Deiotariana",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Roman army",
+   "title": "Roman army",
+   "url": "https://en.wikipedia.org/wiki/Roman_army",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-623": {
    "answer": "Temple of Esna",
@@ -84261,17 +84262,11 @@
   },
   "eg-627": {
    "answer": "Kom el-Shoqafa",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Catacombs of Kom El Shoqafa",
-    "Ancient Egyptian architecture",
-    "Roman Egypt",
-    "Alexandria",
-    "Wonders of the World"
-   ]
+   "title": "Catacombs of Kom El Shoqafa",
+   "url": "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-628": {
    "answer": "Oxyrhynchus",
@@ -84295,11 +84290,12 @@
    "status": "ok"
   },
   "eg-631": {
-   "answer": "Arnouphis",
-   "title": "Arnouphis",
-   "url": "https://en.wikipedia.org/wiki/Arnouphis",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "curse tablet",
+   "title": "Curse tablet",
+   "url": "https://en.wikipedia.org/wiki/Curse_tablet",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-632": {
    "answer": "Greek Magical Papyri",

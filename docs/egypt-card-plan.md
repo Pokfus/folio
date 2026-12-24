@@ -1344,7 +1344,7 @@ safe.
     eg-619  Berenice Troglodytica
     eg-620  Mons Porphyrites
     eg-621  Mons Claudianus
-    eg-622  Legio XXII Deiotariana
+    eg-622  Roman army
     eg-623  Temple of Esna
     eg-624  Temple of Dendur
     eg-625  Soknopaiou Nesos
@@ -1353,7 +1353,7 @@ safe.
     eg-628  Oxyrhynchus
     eg-629  Oxyrhynchus Papyri
     eg-630  Papyrus Oxyrhynchus 119
-    eg-631  Arnouphis
+    eg-631  Curse tablet
     eg-632  Greek Magical Papyri
     eg-633  Hermeticism
     eg-634  Zosimos of Panopolis
