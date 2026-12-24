@@ -301,6 +301,7 @@ window.GLOSSARY_WIKI = {
 "Mausoleum_of_the_First_Qin_Emperor": "Mausoleum of Qin Shi Huang",
 "Maya_civilisation": "Maya civilization",
 "Mediterranean": "Mediterranean Sea",
+"Megalopolis": "Megalopolis, Greece",
 "Melos": "Milos",
 "Memphis_(Egypt)": "Memphis, Egypt",
 "Mesopotamian_religion": "Ancient Mesopotamian religion",

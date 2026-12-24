@@ -749,142 +749,167 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Medea: Staged | 431 BCE (archon Pythodorus; third prize) | Markus Dubischar, review of Euripides: Medea, by William Allan, Bryn Mawr Classical… (`gr-601`) |
-| Bacchae: Staged | c. 405 BCE (posthumous; Euripides died 406 BCE) | Michael R. Halleran, review of Euripides: Bacchae, by William Allan and Laura Swift, Bryn… (`gr-602`) |
-| Trojan Women: Staged | 415 BCE (City Dionysia of 416/5; Melos winter 416/415; Sicilian expedition sailed 415 BCE) | Melissa Funke, review of Euripides: Troades, by David Kovacs, Bryn Mawr Classical Review… (`gr-603`) |
-| Hippolytus: Produced | 428 BCE (archon Epameinon 429/428; first prize) | Gilbert Norwood, Greek Tragedy (London: Methuen, 1920), 205–8 and 214–15, Project… (`gr-604`) |
-| satyr play: Pratinas (Suda) | 500 – 497 BCE (70th Olympiad) | Suda pi 2230, s.v. “Pratinas,” trans. Elizabeth Vandiver, Suda On Line (`gr-605`) |
-| Old Comedy: Flourished | 458 – 404 BCE | Charles Peter Mason, “Comoedia,” in A Dictionary of Greek and Roman Antiquities, ed.… (`gr-606`) |
-| Old Comedy: Oldest surviving | 425 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897),… (`gr-606`) |
-| Aristophanes: First play | 427 BCE | [G. E. L. C.], “Aristophanes,” in A Dictionary of Greek and Roman Biography and… (`gr-607`) |
-| Aristophanes: Last surviving | 388 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897),… (`gr-607`) |
-| Aristophanes: Plays | Banqueters 427, Babylonians 426, Acharnians 425, Knights 424, Clouds 423, Wasps 422, Peace 421, Birds 414, Lysistrata and Thesmophoriazusae 411, Frogs 405, Ecclesiazusae 392, Wealth 388 BCE | Gilbert Murray, A History of Ancient Greek Literature (New York: D. Appleton, 1897), chronological table (`gr-607`) |
-| Clouds: Staged | 423 BCE | Alan H. Sommerstein, review of Aristophanes and the Cloak of Comedy: Affect, Aesthetics,… (`gr-608`) |
-| Lysistrata: Staged | 411 BCE | Peter Thonemann, “Lysimache and Lysistrata,” Journal of Hellenic Studies 140 (2020):… (`gr-609`) |
-| Frogs: Staged | 405 BCE | Carlo Ferdinando Russo, “The Revision of Aristophanes’ Frogs,” Greece & Rome 13, no. 1… (`gr-610`) |
-| Birds: Produced | 414 BCE | Benjamin Bickley Rogers, The Birds of Aristophanes (London: George Bell and Sons, 1906),… (`gr-611`) |
-| Theatre of Dionysus: Earth banks | c. 499 BCE | Roy C. Flickinger, The Greek Theater and Its Drama, 2nd ed. (Chicago: University of… (`gr-612`) |
-| Theatre of Dionysus: Lycurgus’ term | 338 – 326 BCE | A. E. Haigh, The Attic Theatre: A Description of the Stage and Theatre of the Athenians,… (`gr-612`) |
-| choregos: Tripod prizes | from c. 508 BCE (Csapo) | Eric Csapo, “Choregic Dedications and What They Tell Us about Comic Performance in the… (`gr-616`) |
-| choregos: Earliest record | the Fasti's first preserved entry 473/472 BCE | Stephen D. Lambert, review of Inscriptional Records for the Dramatic Festivals in Athens:… (`gr-616`) |
-| choregos: Agonothesia | first attested 307/306 BCE; liturgical choregia gone by then (Csapo); about 316 BCE (Ackermann and Sarrazanas) | Delphine Ackermann and Clément Sarrazanas, “The Abolition of the Liturgical Chorēgia and… (`gr-616`) |
-| Xenophon | Born 430 BCE (IEP); c. 427 BCE (Lee 2005) (prose only) | Eve A. Browning, “Xenophon,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-619`) |
-| Xenophon: Cunaxa | 401 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-619`) |
-| Xenophon | Died 354 BCE (IEP); around 355 BCE (Lee 2005) (prose only) | Eve A. Browning, “Xenophon,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-619`) |
-| Hellenica | Covers 411 – 362 BCE | Eve A. Browning, “Xenophon,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-620`) |
-| Anabasis: Marched | 401 – 399 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-621`) |
-| Anabasis: Cunaxa | 401 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-621`) |
-| Anabasis: Reached the sea | 400 BCE | John W. I. Lee, “Xenophon’s Anabasis and the Origins of Military Autobiography,” in Arms… (`gr-621`) |
-| Protagoras | Lived c. 490 – 420 BCE (SEP, Bonazzi; IEP, Poster) (prose only) | Mauro Bonazzi, “Protagoras,” Stanford Encyclopedia of Philosophy, rev. 10 September 2024 (`gr-623`) |
-| Protagoras: Thurii laws | 444/3 BCE | C. C. W. Taylor and Mi-Kyoung Lee, “The Sophists,” Stanford Encyclopedia of Philosophy,… (`gr-623`) |
-| Gorgias | Lived c. 485 – 380 BCE (SEP, Taylor and Lee) (prose only) | C. C. W. Taylor and Mi-Kyoung Lee, “The Sophists,” Stanford Encyclopedia of Philosophy,… (`gr-624`) |
-| Gorgias | Lived 483 – 375 BCE (IEP, Higgins) (prose only) | C. Francis Higgins, “Gorgias,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-624`) |
-| Gorgias: Embassy to Athens | 427 BCE | Diodorus Siculus, Library of History 12.53, trans. C. H. Oldfather, Perseus Digital… (`gr-624`) |
-| Prodicus: Socrates executed | 399 BCE (Prodicus still living, per Smith) | William Smith, ed., “Prodicus,” in A Dictionary of Greek and Roman Biography and… (`gr-625`) |
-| Antiphon: Four Hundred | 411 BCE | Michael Gagarin, review of Gerard J. Pendrick, ed., Antiphon the Sophist: The Fragments… (`gr-626`) |
-| Socrates | born 469 BCE; Potidaea 432 BCE; Delium 424 BCE; Amphipolis 422 BCE; married Xanthippe about 416 BCE; the Arginusae trial 406 BCE; Leon of Salamis 404 BCE; executed 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-627`) |
-| Socrates executed | 399 BCE | James M. Ambury, “Socrates,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-627`) |
-| trial of Socrates: Socrates executed | 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-629`) |
-| trial of Socrates: Amnesty | 403 BCE (the Thirty overthrown) | James M. Ambury, “Socrates,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-629`) |
-| Apology: Socrates executed | 399 BCE (the trial) | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-630`) |
+| Medea: Staged | 431 BCE (archon Pythodorus; third behind Euphorion and Sophocles) | Meccariello 2026, n. 6 (hypothesis); Norwood 1920 (`gr-601`) |
+| Bacchae: Staged | c. 405 BCE (probably 405, City Dionysia; Euripides died 406 BCE; first prize) | Perris and Mac Góráin 2020; Norwood 1920 (`gr-602`) |
+| Trojan Women: Staged | 415 BCE (City Dionysia; second prize behind Xenocles; Melos fell in winter 416/415 BCE) | Norwood 1920; Funke 2020 (`gr-603`) |
+| Hippolytus: Staged | 428 BCE (first prize; the second version) | Norwood 1920; Bierl 2020 (`gr-604`) |
+| Satyr play: Pratinas competes, in the Suda | 500 – 496 BCE (70th Olympiad; not a proven date for the first satyr play) | Suda pi 2230; Coo and Uhlig 2019 (`gr-605`) |
+| Old Comedy | first contest for comic poets 486 BCE; oldest surviving play Acharnians, Lenaea 425 BCE; last surviving play of Aristophanes Wealth, 388 BCE | Scott; Heath 1990; Zagari 2018 (`gr-606`) |
+| Aristophanes | born c. 450 – 444 BCE and died c. 386 BCE, both estimates; first play Banqueters 427 BCE; Acharnians 425, Knights 424, Clouds 423, Wasps 422, Peace 421, Birds 414, Lysistrata and Thesmophoriazusae 411, Frogs 405, Ecclesiazusae 390s, Wealth 388 BCE | Hall 2018; Nails and Monoson 2022; Heath 1990; Hunt 2024; Walin 2012 (`gr-607`) |
+| Clouds (play) | first staged at the City Dionysia of 423 BCE; revised a few years later, year uncertain, and not staged again as far as is known | Hunt 2024; Heath 1990; Nails and Monoson 2022 (`gr-608`) |
+| Lysistrata (play) | staged 411 BCE, probably at the Lenaea in late winter; a minority prefer the City Dionysia | Thonemann 2020; Hunt 2024 (`gr-609`) |
+| Frogs (play) | staged at the Lenaea early in 405 BCE, first prize; staged again at an uncertain date | Agócs 2009; Lewis 2023; Schmitz 2023 (`gr-610`) |
+| Birds (Aristophanes) | 414 BCE, City Dionysia, second prize | Rogers 1906; Dunbar 1996 (`gr-611`) |
+| Theatre of Dionysus | wooden benches early 5th c. BCE or before; stone c. 350–320 BCE | Pöhlmann 2020; Papastamati-von Moock 2020 (`gr-612`) |
+| Collapse of the benches | 70th Olympiad, 500–496 BCE | Suda pi 2230 (`gr-612`) |
+| Theatre of Epidaurus | probably early 3rd century BCE; upper tier c. 170 BCE | Frederiksen 2000 (`gr-613`) |
+| Skene | certain by 458 BCE (Oresteia); stone from c. 350 BCE | McNamara 2017; Paga 2026 (`gr-614`) |
+| Thespis’ linen masks | 61st Olympiad, 536/5–533/2 BCE, by tradition | Suda theta 282 (`gr-615`) |
+| Choregos: tripod prize | c. 508 BCE | Csapo 2016, 252 (`gr-616`) |
+| Choregos: speaker's tragic chorus | 411/410 BCE, 3,000 drachmas | Lysias 21.1 (`gr-616`) |
+| Monument of Lysicrates | 335/334 BCE | IG II³ 4, 460, Attic Inscriptions Online (`gr-616`) |
+| Choregos: abolished | c. 316 BCE (one study); agonothesia first attested 307/306 BCE | Ackermann and Sarrazanas 2020 (`gr-616`) |
+| Historiē | undated; 5th century BCE in Herodotus, 4th century BCE in Aristotle | Herodotus 1.1; Aristotle, Poetics 1451b (`gr-617`) |
+| Ktēma es aei | undated; late 5th century BCE at the earliest, the year of writing unknown | Thucydides 1.22 (`gr-618`) |
+| Xenophon: born | c. 430 – 425 BCE, a modern estimate (no age given) | Sanders 2025, 978 n. 14; Lee 2005 has c. 427 (`gr-619`) |
+| Xenophon: march with Cyrus’ Greeks | 401 – 399 BCE | Lee 2005 (`gr-619`) |
+| Xenophon: exile | in the 390s BCE, 399 or 394 on the usual views | Stanke, BMCR 2006.05.46; Lee 2005 (`gr-619`) |
+| Xenophon: died | c. 355 BCE or later, year unknown; Diogenes Laertius 2.56 implies 360/359 BCE, too early for his work on revenues | Lee 2005; Flower 2017 (`gr-619`) |
+| Hellenica: covers | 411 – 362 BCE | Xenophon, Hellenica 1.1.1, 7.5.27; Diodorus 13.42, 15.89 (`gr-620`) |
+| Hellenica: 6.4.37 written | after 358 BCE (Tisiphonus ruling at Pherae) | Xenophon, Hellenica 6.4.37 with Brownson’s note (`gr-620`) |
+| Anabasis (the march) | 401 – 399 BCE; Cunaxa autumn 401 (September in Lee, 19 November in Paradeisopoulos); Trapezus 400 BCE (February in Lee, 25 May in Paradeisopoulos): no month given flatly | Lee 2005; Paradeisopoulos 2014 (`gr-621`) |
+| Anabasis (the book) | perhaps early 360s BCE, disputed | Lee 2005, 44–45 (`gr-621`) |
+| Ten Thousand, numbers | 11,000 hoplites and about 2,000 peltasts at the first review; 8,600 at Cerasus | Xenophon, Anabasis 1.2.9, 5.3.3 (`gr-621`) |
+| Sophists | active in Athens from about 450 BCE into the 4th century BCE | Notomi 2022; Taylor and Lee 2025 (`gr-622`) |
+| Protagoras | c. 490 BCE – c. 420 BCE, estimates from Plato, Meno 91e and Protagoras 317c; no age given beyond Plato’s “about 70” | Bonazzi 2024 (`gr-623`) |
+| Thurii, its laws | colony 444/443 BCE; Protagoras as lawgiver only in Heraclides (Diogenes Laertius 9.50), Charondas in Diodorus 12.11 | Taylor and Lee 2025; Stadter 1991 (`gr-623`) |
+| Gorgias | born c. 485 – 483 BCE, died c. 380 – 375 BCE (estimates; 485–380 in Taylor and Lee, 483–375 in Higgins); 105 years in Pausanias 6.17.9, 108 and 109 in later writers | as named (`gr-624`) |
+| Embassy of Leontini | 427 BCE | Diodorus 12.53; Bonazzi 2023 (`gr-624`) |
+| Prodicus | born and died unknown; near contemporary of Socrates; named as teaching in Plato’s Apology, set in 399 BCE | Taylor and Lee 2025 (`gr-625`) |
+| Antiphon born | c. 480 BCE, a rough guess from ‘the time of the Persian Wars’ | [Plutarch], Lives of the Ten Orators 832 (`gr-626`) |
+| Antiphon planned the coup of the Four Hundred, tried and executed | 411 BCE | Thucydides 8.68; Phillips (`gr-626`) |
+| Socrates born | 470 or 469 BCE, from the age of 70 at the trial | Plato, Apology 17d; Diogenes Laertius 2.44 (`gr-627`) |
+| Socrates at Potidaea, Delium, Amphipolis | 432–429, 424, 422 BCE | SEP (`gr-627`) |
+| Socrates executed | 399 BCE | SEP; Filonik (`gr-627`) |
+| Elenchus | undatable; seen in Plato’s early dialogues | Woodruff, SEP (`gr-628`) |
+| Trial and execution of Socrates | 399 BCE; the month is disputed | SEP; Hansen (`gr-629`) |
+| Plato, Apology | set in 399 BCE; written after it, year unknown | SEP; de Laguna (`gr-630`) |
 
 ## Classical arts and thought, Hippocrates to the Charioteer (confirmed by B66–B68, `gr-631` – `gr-645`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Memorabilia: Socrates executed | 399 BCE | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap.… (`gr-631`) |
-| Memorabilia written | after 399 BCE (Socrates already dead; composed by the exiled Xenophon) | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap.… (`gr-631`) |
-| Hippocrates born | 460 BCE (Soranus, via Adams’ Preliminary Discourse; Aulus Gellius says older than Socrates) | Francis Adams, “Preliminary Discourse,” in The Genuine Works of Hippocrates (New York:… (`gr-632`) |
-| Hippocratic Oath: first quoted; oldest copy | 40s CE (Scribonius Largus reads its ban on abortives); P.Oxy 2547, late 3rd or early 4th century CE (about 300 CE) | Cristian Tolsa, “On the Origins of the Hippocratic Oath,” Greek, Roman, and Byzantine Studies 59 (2019) (`gr-634`) |
-| Democritus: Born | 460 – 457 BCE | Thomas Heath, A History of Greek Mathematics, vol. 1, From Thales to Euclid (Oxford:… (`gr-639`) |
-| Democritus: Born | 470/469 BCE | Thomas Heath, A History of Greek Mathematics, vol. 1, From Thales to Euclid (Oxford:… (`gr-639`) |
-| Classical period | Period 480 – 323 BCE; Early Classical 480 – 450 BCE; later phase 450 – 323 BCE | Fiona Greenland, review of Ancient Greece: Art, Architecture, and History, by Marina… (`gr-642`) |
-| Severe style: Early Classical in art history | Period 480 – 450 BCE | Fiona Greenland, review of Ancient Greece: Art, Architecture, and History, by Marina… (`gr-643`) |
-| Kritios Boy | Made after 480 BCE (the Acropolis Museum) | Acropolis Museum, “Youth statue. The ‘Kritios Boy’,” Explore Collections, accessed 15… (`gr-644`) |
-| Kritios Boy: Tyrannicides | replacement group 477/6 BCE | Catherine M. Keesling, review of Les Tyrannicides d’Athènes: vie et mort de deux statues,… (`gr-644`) |
-| Pythian chariot win at Delphi | Won (Polyzalos) 478 or 474 BCE; Won (Hieron) 470 BCE | Museum of Delphi, “Selected Exhibits: The Charioteer,” accessed 15 October 2026 (`gr-645`) |
+| Memorabilia, written | after 399 BCE; parts perhaps after 371 BCE (3.5 fits the years after Leuctra) | Marchant, Loeb introduction (`gr-631`) |
+| Hippocrates | 5th century BCE; birth 460 BCE only in a late life attributed to Soranus; death date unknown, ages 85–109 are traditions | King 2020; Adams 1886; Leith 2025 (`gr-632`) |
+| Hippocratic Corpus | mostly second half of the 5th to first half of the 4th century BCE; gathered at Alexandria by the mid-3rd century BCE on the usual view | Jouanna 2012; Hanson (`gr-633`) |
+| Hippocratic Oath | date unknown; first used by Scribonius Largus, 40s CE; papyrus P.Oxy. 2547, late 3rd or early 4th century CE | Tolsa 2019 (`gr-634`) |
+| Humoral theory | first in On the Nature of Man, c. 450–400 BCE (usually later 5th century, mid-century on one recent view); made standard by Galen, 2nd century CE; faded in the 19th century CE | Jouanna 2012; Leith 2025; Bender (`gr-635`) |
+| Incommensurability: discovered | date disputed, estimates c. 500 to c. 410 BCE | Panchenko 2017, 213 (`gr-636`) |
+| Alleged foundations crisis | c. 450 to 350 BCE, a modern idea | Knorr 2001, 127 (`gr-636`) |
+| Hippocrates of Chios: active | c. 450 – 400 BCE (second half of the 5th century) | Bulmer-Thomas, DSB; Høyrup 2020, 158 (`gr-637`) |
+| Anaxagoras: Born | c. 500 BCE (Apollodorus: 70th Olympiad) | Diogenes Laertius 2.7 (`gr-638`) |
+| Anaxagoras: Died | c. 428 BCE (Apollodorus: 88.1), Lampsacus | Diogenes Laertius 2.7 (`gr-638`) |
+| Stone at Aegospotami | 460s BCE (466 in Sisko and Curd) | SEP, “Anaxagoras” (`gr-638`) |
+| Trial of Anaxagoras | date disputed, c. 450 to 430 BCE; historicity doubted | SEP; Filonik 2013 (`gr-638`) |
+| Democritus: Born | 460 – 457 BCE (Apollodorus) or 470/469 BCE (Thrasyllus) | Heath 1921, 176 (`gr-639`) |
+| Democritus: Died | unknown; ancient ages of 90 to 109 years | Heath 1921, 176 (`gr-639`) |
+| Leucippus: active | 5th century BCE, exact dates unknown | SEP, “Leucippus” (`gr-640`) |
+| Atomism: first taught | 5th century BCE | SEP, “Ancient Atomism” (`gr-641`) |
+| Atomism: revised by Epicurus at Athens | from 307/306 BCE | SEP, “Epicurus” (`gr-641`) |
+| Classical Greek sculpture: period | c. 480 – 323 BCE, a modern convention | Greenland 2004 (review); Stewart 2008 (`gr-642`) |
+| Temple of Zeus at Olympia: built | c. 470 – 456 BCE (Stewart: 457) | Perseus building record; Stewart 2008, part 2 (`gr-642`) |
+| Severe style: usual dates | 480 – 450 BCE | Adornato 2019, 557 (`gr-643`) |
+| Severe style: Tyrannicides | 477/476 BCE | Stewart 2008, part 3 (`gr-643`) |
+| Temple of Zeus at Olympia: built | c. 470 – 456 BCE (Stewart: 457) | Perseus building record; Stewart 2008, part 2 (`gr-643`) |
+| Kritios Boy: made | c. 485 – 470 BCE, disputed (Perseus c. 480; Cambridge 485 – 480; Stewart 475 – 470) | Perseus catalogue; Stewart 2008, part 1 (`gr-644`) |
+| Kritios Boy: found | body 1865 – 1866, head 1888 | Stewart 2008, part 1, 408 (`gr-644`) |
+| Charioteer of Delphi: made | 478 – 450 BCE, disputed (478/474 the museum; 470 – 466 Mille 2023; 460s Stewart 2008; 470 – 450 Adornato 2008) | as named (`gr-645`) |
+| Charioteer of Delphi: found | 1896 | Museum of Classical Archaeology, Cambridge (`gr-645`) |
 
 ## Classical arts and the Corinthian War to Mantinea (confirmed by B68–B70, `gr-646` – `gr-675`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Riace bronzes | no date line (empty, undatable); style dates 460 – 450 BCE (A) and 440 – 430 BCE (B) in prose only, as the dates most commonly proposed | R. Jones, D. Brunelli, V. Cannavò, S. T. Levi and M. Vidale, “The Riace Bronzes: Recent… (`gr-646`) |
-| Polykleitos | Olympic victors 452 BCE (two statue bases, Pythocles and Aristion; Oxyrhynchus victor list per Gardner) | Ernest Arthur Gardner, A Handbook of Greek Sculpture, new ed. (London: Macmillan, 1915),… (`gr-649`) |
-| Sparta | empire 404 – 371 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-656`) |
-| Spartan hegemony: Battle of Cnidus | 394 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-656`) |
-| Corinthian War | 395 – 387 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-657`) |
-| Corinthian War: Battle of Haliartus | 395 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-657`) |
-| Battle of Nemea | 394 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-658`) |
-| Battle of Coronea | 394 BCE | Peter Green, review of Aegean Greece in the Fourth Century BC, by John Buckler, Bryn Mawr… (`gr-659`) |
-| Battle of Cnidus | 394 BCE | Open Yale Courses, “Week 12: The Struggle for Hegemony in Fourth-Century Greece,” Yale… (`gr-660`) |
-| Conon: Aegospotami | 405 BCE | “Conon,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William Smith… (`gr-661`) |
-| Conon: Cnidus | 394 BCE | “Conon,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William Smith… (`gr-661`) |
-| Conon: Walls rebuilt | 393 BCE | “Conon,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William Smith… (`gr-661`) |
-| Conon: Arrested | 392 BCE | David Branscome, review of Persian Interventions: The Achaemenid Empire, Athens, and… (`gr-661`) |
-| King's Peace | 387 BCE; 386 BCE on another reckoning | “Antalcidas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-662`) |
-| Agesilaus in Asia | 396 BCE | Larisa Pechatnova, “King Agesilaus and the Trial of Phoebidas,” Studia Antiqua et… (`gr-663`) |
-| Agesilaus II: Sardis | 395 BCE | Mark Cartwright, “Agesilaus II,” World History Encyclopedia, accessed 15 October 2026 (`gr-663`) |
-| Agesilaus II: Cadmea | 382 BCE | Larisa Pechatnova, “King Agesilaus and the Trial of Phoebidas,” Studia Antiqua et… (`gr-663`) |
-| Agesilaus died | 359 BCE | Mark Cartwright, “Agesilaus II,” World History Encyclopedia, accessed 15 October 2026 (`gr-663`) |
-| battle of Sardis: Sardis | 395 BCE | Xenophon, Hellenica 3.4.24, trans. Carleton L. Brownson, Perseus Digital Library (`gr-664`) |
-| battle of Sardis: Tissaphernes executed | 395 BCE | David Branscome, review of Persian Interventions: The Achaemenid Empire, Athens, and… (`gr-664`) |
-| seizure of the Cadmea: Cadmea seized | 382 BCE | Larisa Pechatnova, “King Agesilaus and the Trial of Phoebidas,” Studia Antiqua et… (`gr-665`) |
-| seizure of the Cadmea: Garrison expelled | 379 BCE | Xenophon, Hellenica 5.4.1, trans. Carleton L. Brownson, Perseus Digital Library (`gr-665`) |
-| Liberation of Thebes | winter 379/8 BCE | “Decree inviting states to join the Second Athenian League, 378/7 BC” (RO 22), trans.… (`gr-666`) |
-| Second Athenian League: Decree of Aristoteles | 378/7 BCE | “Decree inviting states to join the Second Athenian League, 378/7 BC” (RO 22), trans.… (`gr-667`) |
-| Second Athenian League: Battle of Naxos | 376 BCE | J. Rickard, “Battle of Naxos, September 376 BC,” History of War, 22 June 2016 (`gr-667`) |
-| Epaminondas: Leuctra | 371 BCE | J. Rickard, “War of the Theban Hegemony, 371-362 BC,” History of War, 20 May 2016 (`gr-668`) |
-| Epaminondas: Messene founded | 369 BCE | “Epaminondas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-668`) |
-| Epaminondas: Died at Mantinea | 362 BCE | “Epaminondas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-668`) |
-| Pelopidas: Liberation of Thebes | winter 379/8 BCE | “Pelopidas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-669`) |
-| Pelopidas: Tegyra | 375 BCE | “Pelopidas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-669`) |
-| Pelopidas: Leuctra | 371 BCE | “Pelopidas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-669`) |
-| Pelopidas: Died at Cynoscephalae | 364 BCE | “Pelopidas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-669`) |
-| Sacred Band of Thebes: Tegyra | 375 BCE | Joshua J. Mark, “Sacred Band of Thebes,” World History Encyclopedia, 17 June 2021 (`gr-670`) |
-| Sacred Band of Thebes: Leuctra | 371 BCE | Joshua J. Mark, “Sacred Band of Thebes,” World History Encyclopedia, 17 June 2021 (`gr-670`) |
-| Sacred Band of Thebes: Chaeronea | 338 BCE | Plutarch, Pelopidas 16–19, trans. Bernadotte Perrin, Perseus Digital Library (`gr-670`) |
-| battle of Leuctra: Leuctra | 371 BCE | Mark Cartwright, “Battle of Leuctra,” World History Encyclopedia, published 26 June 2013,… (`gr-671`) |
-| Theban hegemony: Leuctra | 371 BCE | J. Rickard, “War of the Theban Hegemony, 371-362 BC,” HistoryofWar.org, 20 May 2016 (`gr-672`) |
-| Theban hegemony: Mantinea, death of Epaminondas | 362 BCE | J. Rickard, “War of the Theban Hegemony, 371-362 BC,” HistoryofWar.org, 20 May 2016 (`gr-672`) |
-| Theban hegemony: Death of Pelopidas | 364 BCE | J. Rickard, “War of the Theban Hegemony, 371-362 BC,” HistoryofWar.org, 20 May 2016 (`gr-672`) |
-| liberation of Messenia: Messenia freed | 370 – 369 BCE | James Roy, review of The Ancient Messenians: Constructions of Ethnicity and Memory, by… (`gr-673`) |
-| Megalopolis | 371 BCE | Simon Hornblower, “When Was Megalopolis Founded?,” Annual of the British School at Athens… (`gr-674`) |
-| Mantinea (second battle) | 362 BCE | Donald Kagan, “Lecture 23: Twilight of the Polis,” Introduction to Ancient Greek History… (`gr-675`) |
+| Riace bronzes | made c. 470 – 430 BCE by style (A 470 – 450, B 440 – 430); radiocarbon 512–398 and 511–400 BCE; found 1972 | Quarta et al. 2012; Jones et al. 2016 (`gr-646`) |
+| Myron | active mid-5th century BCE; statue of Timanthes, victor 456 BCE; son’s signed base 450–430 BCE? | Hyde 1921; AIO 1422 (`gr-647`) |
+| Discobolus | made c. 460 – 450 BCE, estimate; Lancellotti copy found 1781, sold 1938, returned 1948; Townley and Vatican copies 1791 | Tamburro 2022; Hyde 1921; ARCAblog (`gr-648`) |
+| Polykleitos | statues for Olympic victors of 452 BCE; listed by Pliny under Olympiad 90 (c. 420 BCE) | Hyde 1921; Pliny 34.19 (`gr-649`) |
+| Doryphoros | made c. 450 – 440 BCE, estimate; Pompeii copy recognised 1863 | Edinburgh cast collection; Papini 2018 (`gr-650`) |
+| Canon of Polykleitos, treatise | mid-5th century BCE, probably | Papini 2018 (`gr-651`) |
+| Kritios Boy | c. 475 – 470 BCE, by one estimate | Stewart 2008, part 1 (`gr-652`) |
+| Euthymides, active | c. 515 – 500 BCE | Kerameikos.org (`gr-653`) |
+| Munich amphora 2307 | c. 510 BCE | Perseus (`gr-653`) |
+| Red-figure invented | c. 530 – 520 BCE | Neils, Perseus (`gr-653`) |
+| Euphronios as painter | c. 520 – 500 BCE | Rizzo 2013; Kerameikos.org (c. 520 – 505) (`gr-654`) |
+| Euphronios as potter | c. 500 – 470 BCE | Rizzo 2013 (`gr-654`) |
+| Sarpedon krater | c. 515 BCE | Trafficking Culture (`gr-654`) |
+| Acropolis base of Euphronios | c. 475 BCE? | IG I³ 824 (`gr-654`) |
+| White-ground lekythoi, many-coloured | from c. 470 BCE to the end of the 5th century BCE | Miller 2006 (review of Oakley) (`gr-655`) |
+| Spartan hegemony | 404–371 BCE | Kulesza 2022; Diodorus 14.10 (`gr-656`) |
+| Seizure of the Cadmea | 382 BCE; recovered winter 379/378 BCE | Kulesza 2022 (`gr-656`) |
+| Mantinea surrendered to Sparta | 384 BCE | Kulesza 2022 (`gr-656`) |
+| Corinthian War | 395–387 BCE | Attic Inscriptions Online; Kulesza 2022 (`gr-657`) |
+| Battle of Haliartus, death of Lysander | 395 BCE | Xenophon, Hellenica 3.5 (`gr-657`) |
+| Destruction of the Spartan regiment near Lechaeum | 390 BCE | Kulesza 2022 (`gr-657`) |
+| King’s Peace | autumn 387 BCE; Thebes yields spring 386 BCE | Kulesza 2022 (`gr-657`) |
+| Battle of Nemea | summer 394 BCE (June to late July in modern proposals) | Kulesza 2022; Fornis 2003 (`gr-658`) |
+| Battle of Coronea | August 394 BCE, after the eclipse of 14 August | Xenophon, Hellenica 4.3.10; Fornis 2003 (`gr-659`) |
+| Battle of Cnidus | August 394 BCE (often 14 August; the eclipse dates the news) | Matijašić 2026; Xenophon, Hellenica 4.3.10 (`gr-660`) |
+| Conon returns to Athens | spring 393 BCE | Matijašić 2026 (`gr-660`) |
+| Conon | escaped Aegospotami 405 BCE; given a Persian command c. 397 BCE; Cnidus 394 BCE; Athens, spring 393 BCE; arrested 392 BCE; death undated, probably on Cyprus | Xenophon, Hellenica 4.8; Matijašić 2026, 258–262; Rop 2019, 90 (`gr-661`) |
+| King’s Peace | read out autumn 387 BCE; Thebes yields spring 386 BCE; “387/6” or “386” in modern books | Xenophon, Hellenica 5.1.30–35; Kulesza 2022, 270; Wilker 2012, 113 (`gr-662`) |
+| Agesilaus II | king c. 400 BCE – winter 360/359 BCE; age 84 at death is Plutarch’s figure | Plutarch, Agesilaus 40; Unz 1986; Kulesza 2022, 285 (`gr-663`) |
+| Agesilaus in Asia | 396 – 394 BCE; Sardis 395; Coronea 394 | Kulesza 2022, 262–266 (`gr-663`) |
+| Battle of Sardis | spring 395 BCE; Persian dead about 600 (Hellenica Oxyrhynchia) or over 6,000 (Diodorus) | Xenophon, Hellenica 3.4.16–25; Diodorus 14.80; P.Oxy. 842; Rung 2013 (`gr-664`) |
+| Seizure of the Cadmea | summer 382 BCE; garrison leaves winter 379/378 BCE; the fine of 100,000 drachmas is in Plutarch only | Xenophon, Hellenica 5.2.29, 5.4.1–14; Pechatnova 2023, 12, 16; Kulesza 2022, 273 (`gr-665`) |
+| Liberation of Thebes | winter 379/378 BCE (December 379 in van Wijk and Riley); the citadel had been held since 382 BCE | Xenophon, Hellenica 5.4.1–14; Pechatnova 2021, 49; van Wijk 2024, 43–44 (`gr-666`) |
+| Second Athenian League | 378/377–338 BCE; decree of Aristoteles in the seventh prytany of 378/377, about spring 377; Naxos 376; Social War about 357–355 | RO 22 (Attic Inscriptions Online); Cawkwell 1981; Sebők 2023, 69 (`gr-667`) |
+| Epaminondas | birth year unknown; Leuctra 371; first invasion of the Peloponnese winter 370/369; first named by Xenophon under 366; died at Mantinea 362 BCE, no day given | Westlake 1975, 23–29; Bellshaw 2018; Diodorus 15.55, 15.66, 15.87–88 (`gr-668`) |
+| Pelopidas | birth year unknown; returned winter 379/378; Tegyra 375; Leuctra 371; died at Cynoscephalae 364 BCE, after the eclipse of 13 July 364 | Furman 2017, 46–50, 246; Diodorus 15.80–81; Plutarch, Pelopidas 8–34 (`gr-669`) |
+| Sacred Band of Thebes | formed about 379 (founding date inferred from the freeing of Thebes); Tegyra 375; Leuctra 371; destroyed 338 BCE | Plutarch, Pelopidas 17–19; Bellshaw 2018, 56–57; Papazarkadas 2022, 298, 312 (`gr-670`) |
+| Battle of Leuctra | summer 371 BCE, no exact day | Kulesza 2022, 276–277; Plutarch, Agesilaus 28 gives only 5 Hecatombaeon (`gr-671`) |
+| Theban hegemony | 371 – 362 BCE, a modern label | Cross 2017; Furman 2017 (`gr-672`) |
+| Pelopidas at the Persian court | 367 BCE | Kulesza 2022, 283–284 (`gr-672`) |
+| Liberation of Messenia | invasion winter 370/369 BCE; city begun early spring 369 BCE | Luraghi 2009; Kulesza 2022, 282 (`gr-673`) |
+| Messene | first called Ithome; renamed c. 280 BCE | Müth 2014, 105 (`gr-673`) |
+| Megalopolis | founded between 371 and 367 BCE: 371/370 Pausanias, 368/367 Diodorus | Pausanias 8.27.8; Diodorus 15.72; Hornblower 1990 (`gr-674`) |
+| Second battle of Mantinea | early summer 362 BCE, end of the Athenian year 363/2, no exact day | AIO 811; Xenophon, Hellenica 7.5.14 (`gr-675`) |
+| Arcadian league | split in 363 BCE | Boškov 2026; Nielsen 2015 (`gr-675`) |
 
 ## Fourth-century thinkers, orators and Macedon (confirmed by B71–B73, `gr-676` – `gr-700`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| Social War | 357 – 355 BCE | J. Rickard, “Social War 357–55 BC (Greece),” History of War, 17 November 2016 (`gr-676`) |
-| Plato | Born (tradition) 428/427 BCE; Died 348/347 BCE (Hermippus) (prose only) | Thomas Brickhouse and Nicholas D. Smith, “Plato,” Internet Encyclopedia of Philosophy,… (`gr-677`) |
-| Plato: life table | left Athens for Megara after 399 BCE; second Sicilian voyage 367 BCE (Dionysius I dead); third 361 BCE; home 360 BCE (Archytas); Dion sails 357 BCE | John Burnet, Greek Philosophy, Part I: Thales to Plato (London: Macmillan, 1914), chap. 12; Brickhouse and Smith, IEP (`gr-677`) |
-| Academy | founded c. 388 – 387 BCE; Plato died 348/347 BCE; Sulla's siege 86 BCE | Rafael Ferber, review of Carl Séan O’Brien, Plato’s Unwritten Doctrines (Cambridge:… (`gr-678`) |
-| Aristotle | born 384 BCE; school founded 335 BCE; died 322 BCE | Christopher Shields, “Aristotle,” The Stanford Encyclopedia of Philosophy, first… (`gr-682`) |
-| Aristotle: life table | Academy from about age 17; Assos 347 BCE; Lesbos about 3 years later; Pella 343 BCE; Lyceum 335 BCE; Chalcis after 323 BCE; died 322 BCE | Christopher Shields, “Aristotle,” Stanford Encyclopedia of Philosophy (`gr-682`) |
-| Lyceum | Aristotle begins 335 BCE; leaves 323 BCE; Sulla's sack 86 BCE | William Morison, “The Lyceum,” Internet Encyclopedia of Philosophy (`gr-683`) |
-| Politics | mentions Philip's murder 336 BCE; Aristotle died 322 BCE | Jona Lendering, “Philip II of Macedonia (6),” Livius.org (`gr-684`) |
-| Diogenes of Sinope: old man | 328 – 325 BCE (113th Olympiad) | D. R. Dudley, A History of Cynicism from Diogenes to the 6th Century A.D. (London:… (`gr-687`) |
-| Diogenes of Sinope: died | 323 BCE (Demetrius: the day Alexander died) | Eduard Zeller, Socrates and the Socratic Schools, trans. Oswald J. Reichel (London:… (`gr-687`) |
-| Cynicism: Diogenes an old man | 328 – 325 BCE (113th Olympiad) | D. R. Dudley, A History of Cynicism from Diogenes to the 6th Century A.D. (London:… (`gr-688`) |
-| Cynicism: Julian's orations | 361 CE | Julie Piering, “Cynics,” Internet Encyclopedia of Philosophy, accessed 15 October 2026 (`gr-688`) |
-| Isocrates: born | 436 BCE (Ol. 86.1) | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 2 (London: Macmillan, 1876),… (`gr-689`) |
-| Isocrates: To Philip | 346 BCE | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 2 (London: Macmillan, 1876),… (`gr-689`) |
-| Isocrates: died | 338 BCE (just after Chaeronea) | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 2 (London: Macmillan, 1876),… (`gr-689`) |
-| Attic orators: Antiphon: Four Hundred | 411 BCE | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 1, 2nd ed. (London:… (`gr-690`) |
-| Attic orators: Demosthenes the orator: died | 322 BCE | Casper C. de Jonge, “Challenging the Canon of the Ten Attic Orators: From kanôn to… (`gr-690`) |
-| Lysias | brother Polemarchus killed 404 BCE; citizenship vote 403 BCE | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 1 (London: Macmillan, 1876),… (`gr-691`) |
-| Demosthenes | born 384 BCE; Chaeronea 338 BCE; On the Crown 330 BCE; died 322 BCE | Johannes Engels, review of Demosthenes of Athens and the Fall of Classical Greece, by Ian… (`gr-692`) |
-| Demosthenes: life table | First Philippic 351 BCE; Olynthiacs 349 BCE; Peace of Philocrates and On the Peace 346 BCE; On the Embassy 343 BCE; Elatea seized 339 BCE; Harpalus affair 324 BCE; died October 322 BCE at Calauria | Jebb, “Demosthenes,” Encyclopaedia Britannica 1911; Bury 1912 (`gr-692`) |
+| Social War | 357 – 355 BCE (usual dates; Diodorus says 3 years once, 4 years elsewhere); Embata 356 BCE | Sebők 2023; Rutishauser 1998; Diodorus 16.7, 16.21–22 (`gr-676`) |
+| Plato | born 428/427 (Eratosthenes’ reckoning) or 424/423 BCE (Nails); died 348/347 BCE; no age given | IEP; SEP “Socrates” (`gr-677`) |
+| Plato in Sicily | first visit at about 40; second from c. 367; rescued by Archytas 361; back in Greece 360 BCE | Letter 7; SEP “Archytas” (`gr-677`) |
+| Academy | founded in the 380s BCE (387 or 383, both estimates); last known head leaves 89/88 BCE; Sulla 86 BCE; Justinian’s ban of 529 CE is on a later school | IEP; SEP “Philo of Larissa”; Caruso 2012 (`gr-678`) |
+| Plato, Republic | written c. 380 – 370 BCE (McAleer ‘around 380’, Sansone ‘the 370s’); set decades earlier, 429, 421 or 411 BCE all argued | Sansone; McAleer 2020; Verlinsky 2014 (`gr-679`) |
+| Theory of Forms | no year given; the order of the dialogues is a modern estimate | Kraut; Silverman (`gr-680`) |
+| Ladder of love | undatable; the party is set in 416 BCE | Finkelberg 2021 (`gr-681`) |
+| Aristotle | born 384 BCE; with Alexander from about 343 BCE; school c. 335 BCE; left Athens 323 BCE; died 322 BCE | Shields, SEP; Diogenes Laertius 5.9–10 (Mesquita and Mota 2026) (`gr-682`) |
+| Lyceum | school from c. 335 BCE; Aristotle leaves 323 BCE; Theophrastus dies c. 287 BCE; Sulla takes Athens 86 BCE; site found 1996 | Morison, IEP; Ierodiakonou, SEP; Plutarch, Sulla 12 (`gr-683`) |
+| Politics | worked on c. 335 – 323 BCE; mentions the murder of Philip II, 336 BCE | Miller, SEP; Politics 5.1311b (`gr-684`) |
+| Nicomachean Ethics | undatable; 4th century BCE | Kraut, SEP (`gr-685`) |
+| History of Animals | 4th century BCE; tenth book disputed | Lennox and Leunissen, SEP; Leitao, BMCR 2024.06.13 (`gr-686`) |
+| Diogenes of Sinope | born late 5th century BCE; died c. 323 BCE by tradition | Nagao 2026; Diogenes Laertius 6.79; Dudley 1937 (after 320 BCE) (`gr-687`) |
+| Cynicism | 4th century BCE – 6th century CE; little heard after c. 200 BCE; Julian’s speech 362 CE | Piering, IEP; Dudley 1937; van den Berg 2019 (`gr-688`) |
+| Isocrates | 436 – 338 BCE; school 390s BCE; Panegyricus 380 BCE; To Philip 346 BCE | Jebb 1876; [Plutarch] 836e–839d; Viidebaum 2021 (`gr-689`) |
+| Attic orators | 5th – 4th century BCE; Antiphon died 411 BCE, Demosthenes died 322 BCE; list in general use 2nd century CE | de Jonge 2022 (`gr-690`) |
+| Lysias | born 459/458 BCE by tradition, perhaps after 445 BCE; back in Athens 412/411; escape 404/403; citizenship vote 403 | Ps.-Plutarch; Verlinsky 2014 (`gr-691`) |
+| Demosthenes (orator) | probably 384 – October 322 BCE (16 Pyanepsion); Crown trial 330; fined 324 or winter 324/323 | Pickard-Cambridge 1914; Plutarch, Demosthenes 28–30; Westwood 2016 (`gr-692`) |
 | Alexander the Great: reign table | Philip murdered 336 BCE; Hellespont and Granicus 334 BCE; Issus November 333 BCE; Egypt and Gaugamela 331 BCE; Persepolis sacked and Darius murdered 330 BCE; Sogdia ended and Roxana 328–327 BCE; Indus and Porus 326 BCE; Susa marriages 324 BCE; died at Babylon June 323 BCE | Lendering, Livius; Bury 1912 (`gr-701`) |
-| Philippics | First Philippic 351 BCE; Third Philippic 341 BCE; Chaeronea 338 BCE | J. B. Bury, A History of Greece to the Death of Alexander the Great (London: Macmillan,… (`gr-693`) |
-| Aeschines | Peace of Philocrates 346 BCE; On the Embassy trial 343 BCE; Against Ctesiphon / Crown trial 330 BCE | Johannes Engels, review of Demosthenes of Athens and the Fall of Classical Greece, by Ian… (`gr-694`) |
-| Philip II | reigned 359 – 336 BCE; Chaeronea 338 BCE; assassinated 336 BCE | Donald L. Wasson, “Philip II of Macedon,” World History Encyclopedia, published 31 July… (`gr-695`) |
-| Macedonian phalanx: Philip II | 359 – 336 BCE | J. B. Bury, A History of Greece to the Death of Alexander the Great (London: Macmillan,… (`gr-696`) |
-| sarissa: Philip II | 359 – 336 BCE | Diodorus Siculus, Library of History 16.3, Loeb Classical Library, Perseus Digital… (`gr-697`) |
-| Third Sacred War | 356 – 346 BCE | Ian Worthington, review of Matthew Trundle, Greek Mercenaries: From the Late Archaic… (`gr-698`) |
-| Third Sacred War: Crocus Field | 352 BCE | Jona Lendering, “Philip II of Macedonia (3),” Livius.org, accessed 15 October 2026 (`gr-698`) |
-| battle of Chaeronea: Chaeronea | 338 BCE | Jona Lendering, “Chaeronea (338 BCE),” Livius.org, accessed 15 October 2026 (`gr-699`) |
-| League of Corinth | 337 BCE | Ian Worthington, review of Stephen Usher, Demosthenes, On the Crown (Warminster: Aris &… (`gr-700`) |
+| Philippics | First 351, Second 344, Third 341 BCE | Pickard-Cambridge 1914; Watson 2016; Westwood 2024 (`gr-693`) |
+| Aeschines | born c. 390 BCE; envoy 346; embassy trial 343; crown trial 330 BCE | Against Timarchus 49; Pickard-Cambridge 1914; Carawan 2019 (`gr-694`) |
+| Philip II of Macedon | born 383 or 382; accession 359; Chaeronea 338; murdered c. October 336 BCE | Pickard-Cambridge 1914; Hammond 1992; Diodorus 16 (`gr-695`) |
+| Macedonian phalanx | from 359 BCE, by Philip II (Diodorus 16.3); one view after 338 BCE | Diodorus; Markle 1978 (`gr-696`) |
+| Battle of Pydna | 22 June 168 BCE | Johstono and Taylor 2022 (`gr-696`) |
+| Sarissa | usually from Philip II’s reign (359–336 BCE); one view after 338 BCE | Hammond; Bellshaw; Markle 1978 (`gr-697`) |
+| Third Sacred War | 356 – 346 BCE | Efstathiou 2017; Harris 1995 (`gr-698`) |
+| Third Sacred War: battle of Neon | 354 BCE | Furman 2017 (`gr-698`) |
+| Third Sacred War: Crocus Field | 352 BCE (353 BCE in Bowden 2003) | Harris 1995 (`gr-698`) |
+| Battle of Chaeronea | August 338 BCE (perhaps 4 August, from Plutarch’s Metageitnion date) | Papazarkadas 2022; note to Diodorus 16.86 (`gr-699`) |
+| League of Corinth | 337 BCE (oaths in spring); restored 336 BCE; ended 323 BCE | Worthington 2024; Wallace 2011 (`gr-700`) |
 
 ## Alexander the Great, accession to the last years (confirmed by B74–B78, `gr-701` – `gr-750`)
 
@@ -1999,81 +2024,86 @@ gr-601: 431
 gr-602: 405
 gr-603: 415
 gr-604: 428
-gr-605: 500; 497
-gr-606: 458; 404; 425
-gr-607: 427; 388
+gr-605: 500
+gr-606: 486; 425
+gr-607: 427
 gr-608: 423
 gr-609: 411
 gr-610: 405
 gr-611: 414
-gr-612: 499; 338; 326
-gr-616: 508; 473; 307
-gr-619: 401
-gr-620: 411; 362
-gr-621: 401; 399; 400
+gr-612: 500; 350
+gr-614: 458; 350
+gr-616: 508; 411; 316; 307
+gr-619: 430; 401; 355
+gr-620: 411; 358
+gr-621: 401; 400; 360
+gr-622: 450
 gr-623: 490; 444; 420
-gr-624: 483; 427; 375
+gr-624: 485; 427; 380
 gr-625: 399
-gr-626: 480; 411
-gr-627: 469; 432; 424; 399
-gr-629: 399
-gr-630: 399
-gr-631: 399
+gr-631: 399; 371
 gr-632: 460
-gr-634: 300
-gr-637: 5; 427
+gr-636: 500
+gr-637: 450
 gr-638: 500; 428
 gr-639: 460
-gr-642: 480; 323; 450
-gr-643: 480; 450
-gr-644: 480; 1865; 1866; 1888
-gr-645: 478; 470; 1892
-gr-646: 460; 450; 440; 430; 1972
-gr-647: 450
+gr-641: 307
+gr-642: 480
+gr-643: 480; 477
+gr-644: 485; 1865; 1888
+gr-645: 478; 1896
+gr-646: 470
+gr-647: 456
+gr-648: 460; 1781
 gr-649: 452
-gr-650: 450; 440
-gr-653: 500; 490
-gr-654: 500; 490; 455
+gr-650: 450
+gr-651: 450
+gr-652: 475
+gr-653: 515; 510
+gr-654: 520; 515; 500
+gr-655: 470
 gr-656: 404; 371; 394
-gr-657: 395; 387
+gr-657: 395; 387; 394
 gr-658: 394
 gr-659: 394
 gr-660: 394
 gr-661: 405; 394; 393; 392
 gr-662: 387; 386
-gr-663: 400; 359; 396; 395
+gr-663: 400; 396; 360
 gr-664: 395
 gr-665: 382; 379
 gr-666: 379
-gr-667: 378; 376
+gr-667: 378; 373; 338
 gr-668: 371; 369; 362
-gr-669: 379; 375; 371; 300; 364
-gr-670: 375; 371; 338
+gr-669: 379; 375; 364
+gr-670: 379; 375; 338
 gr-671: 371
-gr-672: 371; 362; 364
-gr-673: 370
-gr-674: 371; 368
+gr-672: 371; 369; 367; 364
+gr-673: 370; 369
+gr-674: 371; 367
 gr-675: 362
 gr-676: 357; 355
-gr-677: 428; 427; 348; 347
-gr-678: 388; 387; 348; 347; 86
+gr-677: 428; 427; 424; 423; 380; 348; 347
+gr-678: 380; 86
 gr-679: 380; 370
 gr-682: 384; 335; 322
-gr-683: 335; 323; 86
-gr-684: 336; 322
+gr-683: 335; 86
+gr-684: 335
+gr-686: 322
 gr-687: 323
+gr-688: 330
 gr-689: 436; 346; 338
 gr-690: 411; 322
-gr-691: 459; 412; 404; 403
-gr-692: 384; 338; 330; 322
-gr-693: 351; 341; 338
-gr-694: 346; 343; 330
-gr-695: 359; 336; 338
-gr-696: 359; 336
-gr-697: 359; 336
-gr-698: 356; 346
+gr-691: 459; 404; 403
+gr-692: 384; 330; 322
+gr-693: 351; 341
+gr-694: 390; 346; 330
+gr-695: 383; 359; 338; 336
+gr-696: 359; 168
+gr-697: 359
+gr-698: 356; 352; 346
 gr-699: 338
-gr-700: 337; 334; 324
+gr-700: 337; 336; 323
 gr-701: 356; 336; 323; 331
 gr-702: 357; 316
 gr-703: 336
