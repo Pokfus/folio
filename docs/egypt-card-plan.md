@@ -374,6 +374,11 @@ everyday life, the economy — and took a concrete term inside it. The ones that
   `eg-861` and the Tomb of Nebamun and Ipuky at `eg-879`, so `eg-828` took the harvest scene and `eg-829` the
   overseer of craftsmen.
 
+**The audit of Dec 2026 took the plain terms back on 53 lines** (`docs/full-audits/eg-801-900.md`, with the subject each line
+was first meant to teach): `eg-801` female pharaoh, `eg-802` royal succession, `eg-807` bureaucracy, `eg-808` granary, `eg-809` taxation, `eg-810` corvée, `eg-813` punishment in ancient Egypt, `eg-816` border control, `eg-817` ancient Egyptian fortress, `eg-818` ancient Egyptian army, `eg-821` diplomacy, `eg-822` tribute, `eg-824` propaganda, `eg-826` ancient Egyptian society, `eg-828` ancient Egyptian peasant, `eg-829` ancient Egyptian craftsman, `eg-831` slavery, `eg-832` women in ancient Egypt, `eg-833` ancient Egyptian marriage, `eg-834` divorce, `eg-836` ancient Egyptian education, `eg-837` personal name, `eg-838` ancient Egyptian house, `eg-839` ancient Egyptian town, `eg-841` ancient Egyptian cuisine, `eg-842` ancient Egyptian bread, `eg-843` ancient Egyptian beer, `eg-844` ancient Egyptian clothing, `eg-846` cosmetics, `eg-847` ancient Egyptian jewellery, `eg-849` dance in ancient Egypt, `eg-852` hunting and fishing, `eg-855` ancient Egyptian garden, `eg-856` Nile boat, `eg-857` desert road, `eg-860` ancient Egyptian humour, `eg-863` foreigners in ancient Egypt, `eg-864` population of ancient Egypt, `eg-866` ancient Egyptian economy, `eg-867` ancient Egyptian agriculture, `eg-869` farming year, `eg-871` land tenure, `eg-872` temple estate, `eg-874` grain ration, `eg-875` balance weight, `eg-878` ancient Egyptian market, `eg-879` ancient Egyptian workshop, `eg-880` linen, `eg-882` ancient Egyptian pottery, `eg-883` ancient Egyptian quarry, `eg-884` mining expedition, `eg-885` gold, `eg-886` copper.
+The form *ancient Egyptian house*, *Nile boat* and so on is deliberate: a bare *house* would turn every *house* on the site into a
+glossary link. The other 47 lines keep the term listed above.
+
 **`eg-901`–`eg-1000` (written together, in ten parallel batches) retitled most lines** to the term each card
 answers; the lines in the list now read as the answers. Area lines (poetry, tools, timekeeping, the column)
 took a concrete term inside them, and the ones that had to move for another reason were:
@@ -1557,98 +1562,98 @@ safe.
     eg-798  Presentation of Maat
     eg-799  Smiting scene
     eg-800  Great Royal Wife
-    eg-801  Nitocris
-    eg-802  Iry-pat
+    eg-801  Female pharaoh
+    eg-802  Royal succession
     eg-803  Coregency
     eg-804  Royal harem
     eg-805  Vizier (Ancient Egypt)
     eg-806  Overseer of the Treasury
-    eg-807  Papyrus Lansing
-    eg-808  Overseer of the Granaries
-    eg-809  Tomb of Menna
-    eg-810  The Wilbour Papyrus
+    eg-807  Bureaucracy
+    eg-808  Granary
+    eg-809  Taxation
+    eg-810  Corvée
     eg-811  Legal Code of Hermopolis
     eg-812  Kenbet
-    eg-813  Rhinocolura
+    eg-813  Punishment in ancient Egypt
     eg-814  Metjen
     eg-815  Haty-a
-    eg-816  Walls of the Ruler
-    eg-817  Uronarti
-    eg-818  Sherden
+    eg-816  Border control
+    eg-817  Ancient Egyptian fortress
+    eg-818  Ancient Egyptian army
     eg-819  Mace
     eg-820  Battle of the Delta
-    eg-821  Gilukhipa
-    eg-822  TT40
+    eg-821  Diplomacy
+    eg-822  Tribute
     eg-823  Usurpation of monuments
-    eg-824  Topographical list
+    eg-824  Propaganda
     eg-825  Netjer nefer
 
 ### Society and everyday life — `eg-society`
 
-    eg-826  Egyptian kinship system
+    eg-826  Ancient Egyptian society
     eg-827  Gold of honour
-    eg-828  Harvest scene
-    eg-829  Overseer of craftsmen
+    eg-828  Ancient Egyptian peasant
+    eg-829  Ancient Egyptian craftsman
     eg-830  Meret
-    eg-831  Adoption Papyrus
-    eg-832  Nebet per
-    eg-833  Brother–sister marriage
-    eg-834  Papyrus Turin 2021
+    eg-831  Slavery
+    eg-832  Women in ancient Egypt
+    eg-833  Ancient Egyptian marriage
+    eg-834  Divorce
     eg-835  Sidelock of youth
-    eg-836  Kemit
-    eg-837  Beautiful name
-    eg-838  Lit clos
-    eg-839  Niwt
+    eg-836  Ancient Egyptian education
+    eg-837  Personal name
+    eg-838  Ancient Egyptian house
+    eg-839  Ancient Egyptian town
     eg-840  Headrest
-    eg-841  Onion
-    eg-842  Pefsu
-    eg-843  Zythos
-    eg-844  Shendyt
+    eg-841  Ancient Egyptian cuisine
+    eg-842  Ancient Egyptian bread
+    eg-843  Ancient Egyptian beer
+    eg-844  Ancient Egyptian clothing
     eg-845  Wig
-    eg-846  Kohl
-    eg-847  Broad collar
+    eg-846  Cosmetics
+    eg-847  Ancient Egyptian jewellery
     eg-848  Sistrum
-    eg-849  Muu dancers
+    eg-849  Dance in ancient Egypt
     eg-850  Hounds and jackals
     eg-851  Senet
-    eg-852  Throwstick
+    eg-852  Hunting and fishing
     eg-853  Hippopotamus
     eg-854  Cat
-    eg-855  Sycamore fig
-    eg-856  Baris
-    eg-857  Abu Ballas Trail
+    eg-855  Ancient Egyptian garden
+    eg-856  Nile boat
+    eg-857  Desert road
     eg-858  Wag festival
     eg-859  Head cone
-    eg-860  Turin Satirical-Erotic Papyrus
+    eg-860  Ancient Egyptian humour
     eg-861  Heqanakht papyri
     eg-862  Oracle of Amenhotep I
-    eg-863  Caromemphites
-    eg-864  Whyt
+    eg-863  Foreigners in ancient Egypt
+    eg-864  Population of ancient Egypt
     eg-865  Life expectancy
 
 ### Land, trade and the economy — `eg-economy`
 
-    eg-866  Redistribution
-    eg-867  Ard
+    eg-866  Ancient Egyptian economy
+    eg-867  Ancient Egyptian agriculture
     eg-868  Basin irrigation
-    eg-869  Peret
+    eg-869  Farming year
     eg-870  Shaduf
-    eg-871  Basilike ge
-    eg-872  Satrap Stela
+    eg-871  Land tenure
+    eg-872  Temple estate
     eg-873  Emmer
-    eg-874  Hekat
-    eg-875  Kite
+    eg-874  Grain ration
+    eg-875  Balance weight
     eg-876  Deben
     eg-877  Hacksilver
-    eg-878  Shuty
-    eg-879  Tomb of Nebamun and Ipuky
-    eg-880  Flax
+    eg-878  Ancient Egyptian market
+    eg-879  Ancient Egyptian workshop
+    eg-880  Linen
     eg-881  Cyperus papyrus
-    eg-882  Potter’s wheel
-    eg-883  Tura
-    eg-884  Wadi el-Hudi
-    eg-885  Wadi Allaqi
-    eg-886  Timna Valley
+    eg-882  Ancient Egyptian pottery
+    eg-883  Ancient Egyptian quarry
+    eg-884  Mining expedition
+    eg-885  Gold
+    eg-886  Copper
     eg-887  Cedar of Lebanon
     eg-888  Mersa Gawasis
     eg-889  Elephantine

@@ -1334,9 +1334,17 @@
     "cnh-887": ["Mohe_people"], "cnh-889": ["Donglin_movement", "Jōdo-shū", "Tao"], "cnh-890": ["Ring_shout"], "cnh-893": ["Academy", "Yuan_dynasty"],
     "cnh-895": ["Greek_altar"], "cnh-897": ["Emperor_Wu_of_Han"], "cnh-899": ["Greek_altar"],
   };
+  /* …and Ancient Egypt's eg-801 to eg-900 (2026-12-24, docs/full-audits/eg-801-900.md). `Overseer` is the American plantation's manager, so no
+     Egypt card may open it for an Egyptian official's title. */
+  const GLOSS_OFF_CARD_EG = {
+    "eg-806": ["Maya_civilisation"], "eg-812": ["Prophet"], "eg-815": ["Prophet"], "eg-822": ["State_of_Palestine"], "eg-828": ["Raga"],
+    "eg-833": ["Great_power"], "eg-837": ["Horus"], "eg-838": ["Greek_altar"], "eg-857": ["State_of_Palestine"], "eg-858": ["Akhet_(hieroglyph)"],
+    "eg-869": ["Akhet_(hieroglyph)"], "eg-871": ["Allotment"], "eg-877": ["Jordan"], "eg-888": ["Chōnin"], "eg-898": ["Perception"],
+    "eg-899": ["Athanasius_of_Alexandria", "Cleopatra_VII"],
+  };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
-    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id]);
+    const own = id && (GLOSS_OFF_CARD_GR[id] || GLOSS_OFF_CARD_RM[id] || GLOSS_OFF_CARD_US[id] || GLOSS_OFF_CARD_WH[id] || GLOSS_OFF_CARD_CNH[id] || (/^eg-/.test(id) ? ["Overseer"].concat(GLOSS_OFF_CARD_EG[id] || []) : null));
     const sh = (id && (own ? (GLOSS_OFF_CARD[id] || []).concat(own) : GLOSS_OFF_CARD[id])) || [];
     return sh.length ? ed.concat(sh.filter((k) => ed.indexOf(k) < 0)) : ed;
   }
