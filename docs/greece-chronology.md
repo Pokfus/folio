@@ -1339,17 +1339,19 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Perseus of Macedon: Accession | 179 BCE (age about 32) | David Golan, “Two Letters of Perseus to the Greeks,” Scripta Classica Israelica 5… (`gr-860`) |
 | Perseus of Macedon: Beaten by Rome | 168 BCE, Pydna | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-860`) |
 | Perseus of Macedon: Death | c. 165 BCE or later, in custody at Alba Fucens, Italy | P. V. M. Benecke, “The Fall of the Macedonian Monarchy,” in The Cambridge Ancient… (`gr-860`) |
-| Battle of Pydna: Date | 22 June 168 BCE | Polybius, Histories 29.15–18, trans. W. R. Paton, Loeb Classical Library, vol. 6… (`gr-861`) |
-| province of Macedonia: Four republics | 167 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
-| province of Macedonia: Andriscus revolt | 149 – 148 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
-| province of Macedonia: Province | 148 BCE | Livy, The History of Rome 45.29–30, trans. William A. McDevitte (London: Henry G. Bohn,… (`gr-862`) |
-| Achaean War: Start | 146 BCE | Polybius, Histories 38.1–3 and 38.12–16, trans. W. R. Paton, Loeb Classical Library,… (`gr-863`) |
-| Achaean War: End | 146 BCE | Polybius, Histories 38.1–3 and 38.12–16, trans. W. R. Paton, Loeb Classical Library,… (`gr-863`) |
-| sack of Corinth: Sacked | 146 BCE | Socrates Koursoumis, “Ancient Corinth: History,” Odysseus, Ministry of Culture and… (`gr-864`) |
-| sack of Corinth: Refounded | 44 BCE | Socrates Koursoumis, “Ancient Corinth: History,” Odysseus, Ministry of Culture and… (`gr-864`) |
-| Polybius: Detained, Loeb | 167 – 151 BCE | “The Life and Works of Polybius,” introduction to Polybius, The Histories, trans. W. R.… (`gr-865`) |
-| Polybius: Detained, Livius | 168 – 152 BCE | Jona Lendering, “Polybius,” Livius.org, accessed 23 October 2026, (`gr-865`) |
-| Polybius: At Carthage | 146 BCE | “The Life and Works of Polybius,” introduction to Polybius, The Histories, trans. W. R.… (`gr-865`) |
+| Battle of Pydna: Date | 22 June 168 BCE | Paul Johstono and Michael J. Taylor, “Reconstructing the Battle of Pydna,” Greek, Roman,… (`gr-861`) |
+| province of Macedonia: Four districts | 167 BCE, self-governing but taxed | Livy, History of Rome 45.29–30 and summary of book 50, trans. William A. McDevitte… (`gr-862`) |
+| province of Macedonia: Revolt | 149 – 148 BCE, led by Andriscus | Slavica Babamova, “South-Eastern Europe in the Period of the Roman Principate (I–III c.… (`gr-862`) |
+| province of Macedonia: Province from | 148 BCE, by the usual date | Slavica Babamova, “South-Eastern Europe in the Period of the Roman Principate (I–III c.… (`gr-862`) |
+| Achaean War: Start | 146 BCE, after a vote at Corinth | P. V. M. Benecke, “Rome and the Hellenistic States (188–146),” in The Cambridge Ancient… (`gr-863`) |
+| Achaean War: End | 146 BCE, with the sack of Corinth | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-863`) |
+| sack of Corinth: Date | 146 BCE | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-864`) |
+| sack of Corinth: Refounded | 44 BCE, as a Roman colony | Sarah James, “Bridging the Gap: Local Pottery Production in Corinth 146–44 BC,” in… (`gr-864`) |
+| Polybius: Birth | c. 200 BCE, Megalopolis | Álvaro M. Moreno Leoni, “Local Knowledge and Authority in Polybius’ Histories,” Letras… (`gr-865`) |
+| Polybius: Held in Italy | 167 – 150 BCE | Elke Close, “Megalopolis and the Achaian Koinon: Local Identity and the Federal State”… (`gr-865`) |
+| Polybius: At Carthage | 146 BCE, beside Scipio Aemilianus | Polybius, Histories 1.1, 12.27, 32.9–10 and 39.5–16, trans. Evelyn S. Shuckburgh… (`gr-865`) |
+| Polybius: Death | c. 118 BCE (age 82) | Robert Morstein Kallet-Marx, Hegemony to Empire: The Development of the Roman Imperium… (`gr-865`) |
+| Polybius: Main work | Histories, 40 books on the rise of Rome | F. W. Walbank, “A Greek Looks at Rome: Polybius VI Revisited,” Scripta Classica… (`gr-865`) |
 | Delos: Granted (EFA) | 167 BCE | École française d’Athènes, “8. Delos – a chronology,” accessed 23 October 2026, (`gr-867`) |
 | Delos: Granted (WHE) | 166 BCE | Mark Cartwright, “Delos,” World History Encyclopedia, accessed 23 October 2026, (`gr-867`) |
 | Delos: Sacked | 88 BCE | École française d’Athènes, “8. Delos – a chronology,” accessed 23 October 2026, (`gr-867`) |
@@ -2418,8 +2420,8 @@ gr-860: 179; 168
 gr-861: 168
 gr-862: 167; 149; 148
 gr-863: 146
-gr-864: 146
-gr-865: 167; 151; 168; 152; 146
+gr-864: 146; 44
+gr-865: 167; 150; 146
 gr-867: 167; 166; 88
 gr-868: 133; 129
 gr-869: 89; 63
