@@ -1126,7 +1126,7 @@ Wang Yangming (`cnh-528`); the Treaty of Nanking 29 August 1842 (`cnh-562`); the
 | the fish-scale registers: the survey / the later survey | 1379 / 1581 | Yee; Ray Huang (`cnh-807`) |
 | the ban liang first cast / the standard coin / the four-zhu coin / last issued | c. 340 BCE / 221 BCE / 175 BCE / 118 BCE | Thierry; Pollard and Liu (`cnh-809`; 221 with `cnh-191`) |
 | the Great Ming Treasure Note: the office / first issued / the silver tax | 1374 / 1375 / 1436 | Theobald; Horesh (`cnh-810`; 1436 with `cnh-523`) |
-| sycee: taxes paid in silver / abolished with the tael | 1581 / 1933 | Sun et al.; the cited studies (`cnh-811`; with `cnh-522`, `cnh-523`) |
+| sycee: southern tax grain in silver / silver taxes empire-wide / abolished with the tael | 1436 / 1581 / 1933 | the *Mingshi*; Sun et al.; the cited studies (`cnh-811`; with `cnh-522`, `cnh-523`) |
 | Hankou: the river shifted / the office moved / opened to trade / walled | 1465 – 1470 / 1613 / 9 March 1861 / 1864 | Ren et al.; Li and Zhang; Mayers (`cnh-812`) |
 | the caoyun: the canal rebuilt / sea transport / the late shipments | 1411 / 1826 / 1902 – 1905 | the cited studies; Morse (`cnh-813`) |
 | the Sogdian Ancient Letters written / found | c. 313 CE / 1907 | Sims-Williams; Livshits (`cnh-814`) |
@@ -1780,7 +1780,7 @@ cnh-804: 246; 95; 1932
 cnh-807: 1379; 1581
 cnh-809: 340; 221; 175; 118
 cnh-810: 1374; 1375; 1436
-cnh-811: 1581; 1933
+cnh-811: 1436; 1581; 1933
 cnh-812: 1465; 1470; 1613; 1861; 1864
 cnh-813: 1411; 1826; 1902; 1905
 cnh-814: 313; 1907
