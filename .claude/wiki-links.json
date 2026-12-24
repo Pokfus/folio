@@ -85024,18 +85024,12 @@
    "status": "ok"
   },
   "eg-725": {
-   "answer": "Festival of Drunkenness",
+   "answer": "Destruction of Mankind",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Sekhmet",
-    "Hathor",
-    "Karnak",
-    "Bastet",
-    "Beer in Egypt"
-   ]
+   "manual": true
   },
   "eg-726": {
    "answer": "Book of the Heavenly Cow",

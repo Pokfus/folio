@@ -16628,7 +16628,8 @@ window.GLOSSARY = {
 "Ancient_Egyptian_creation_myths": "",
 "Murder_of_Osiris": "",
 "Astarte": "",
-"Syncretism": ""
+"Syncretism": "",
+"Destruction_of_Mankind": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22763,7 +22764,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bremner-Rhind_Papyrus": "c. 311 BCE",
 "Memphite_Theology": "c. 716–702 BCE",
 "Great_Hymn_to_Osiris": "c. 1427–1352 BCE",
-"The_Contendings_of_Horus_and_Seth": "c. 1200–1100 BCE",
+"The_Contendings_of_Horus_and_Seth": "c. 1147 – 1143 BCE",
 "Papyrus_of_Ani": "c. 1295–1186 BCE",
 "Tomb_of_Perneb": "c. 2381–2323 BCE",
 "Papyrus_Leopold_II": "c. 1100 BCE",
@@ -32745,7 +32746,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Eye_of_Horus": ["wedjat","wedjat eye","udjat","udjat eye","uzat","Horus eye"],
 "Eye_of_Ra": ["Eye of Re","Eye of the Sun","Solar Eye"],
 "Festival_of_Drunkenness": ["festivals of drunkenness","Feast of Drunkenness","portico of drunkenness"],
-"Book_of_the_Heavenly_Cow": ["Book of the Celestial Cow","Book of the Cow of Heaven","Destruction of Mankind"],
+"Book_of_the_Heavenly_Cow": ["Book of the Celestial Cow","Book of the Cow of Heaven"],
 "Solar_barque": ["solar bark","sun barque","barque of Ra","boat of Ra","Mandjet","Mesektet"],
 "Apep": ["serpent Apep"],
 "Duat": ["Tuat","Dewat"],
@@ -36217,7 +36218,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_creation_myths": ["Egyptian creation myths","Egyptian creation myth","ancient Egyptian creation myth","Egyptian cosmogony"],
 "Murder_of_Osiris": ["murder of Osiris","death of Osiris","killing of Osiris"],
 "Astarte": ["Astarte","Ashtart","Athtart","Ashtoret"],
-"Syncretism": ["syncretism","syncretic","syncretistic","religious syncretism"]
+"Syncretism": ["syncretism","syncretic","syncretistic","religious syncretism"],
+"Destruction_of_Mankind": ["Destruction of Mankind","myth of the Destruction of Mankind"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -48861,7 +48863,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Book_of_the_Heavenly_Cow": ["text","religion","literature","egypt"],
 "Solar_barque": ["concept","religion","egypt","sun"],
 "Apep": ["creature","religion","egypt","magic"],
-"Duat": ["place","religion","egypt","afterlife"],
+"Duat": ["concept","religion","egypt","afterlife"],
 "Book_of_Nut": ["text","religion","astronomy","egypt"],
 "Akhet_(hieroglyph)": ["concept","religion","cosmology","egypt"],
 "Bigeh": ["place","religion","geography","egypt"],
@@ -53207,7 +53209,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_creation_myths": ["myth","religion","mythology","egypt"],
 "Murder_of_Osiris": ["event","mythology","religion","egypt","osiris"],
 "Astarte": ["deity","religion","near east","egypt"],
-"Syncretism": ["concept","religion","history","deity","egypt"]
+"Syncretism": ["concept","religion","history","deity","egypt"],
+"Destruction_of_Mankind": ["text","mythology","religion","egypt","hathor"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
