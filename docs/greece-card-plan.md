@@ -410,7 +410,7 @@ the alias are the same string.
     gr-164  Early Delphi
     gr-165  Heraion of Samos
     gr-166  Perachora
-    gr-167  Votive dedication
+    gr-167  Early Greek votive dedication
     gr-168  Bronze tripod cauldrons
     gr-169  Warrior burials
     gr-170  The eighth-century revival
@@ -872,7 +872,7 @@ the alias are the same string.
     gr-598  Ajax   (glossary key `Ajax_(play)`, so it cannot claim the hero's name, carded at gr-950)
     gr-599  Philoctetes
     gr-600  Euripides
-    gr-601  Medea   (the PLAY; glossary key `Medea_(play)`, leaving the bare name for gr-935)
+    gr-601  Medea (play)   (glossary key `Medea_(play)`; the bare name is gr-935, the heroine)
     gr-602  Bacchae
     gr-603  Trojan Women
     gr-604  Hippolytus
@@ -1474,13 +1474,10 @@ the alias are the same string.
              SERIPHOS, where the chest came ashore — Mycenae is `gr-058`'s, `gr-060`'s and `gr-061`'s and
              Argos is `gr-195`'s. `check-gloss-links.js` reports one link by eye on this card, "the
              Egyptian Thebaid" resolving to `Ancient_Egypt`, which is the right term for the word
-    gr-927  Medusa  — no locator: Hesiod puts the Gorgons beyond Ocean in the frontier land towards
-             Night, so there is nowhere on any map Folio draws to mark. Its term claims no `Gorgon`
+    gr-927  Medusa  — Hesiod puts the Gorgons beyond Ocean in the frontier land towards Night, which no
+             map can mark, so its dot is Corfu, whose pediment is the picture. Its term claims no `Gorgon`
              alias, the Gorgons being three and the word standing for all of them on seven other cards
-    gr-928  Theseus  — its dot is TROEZEN rather than Athens: the anchor city is drawn on every map in
-             the collection already, and Troezen is the origin one strand of the argument gives him,
-             which the card states. Its date line's second row rests on Plutarch's "after the Median
-             wars" rather than on a year he does not give
+    gr-928  Theseus  — its dot is ATHENS, the city whose hero he became
     gr-929  The Minotaur  — the plan's cross-listing line above would also file this in `gr-crete`; it
              is NOT applied, ONE DECK PER CARD having been the rule since Aug 2026. Its dot is Knossos,
              which `gr-008`, `gr-010` and `gr-051` also carry and which is still the honest place
@@ -1731,9 +1728,8 @@ neighbouring card whose prose they belong in at all, and stay omitted outright.
     gr-973  Libation — written, and **the pairing rule was ALREADY SATISFIED**: `Libation` has been a
              cited term since the prehistory passes. It was NOT re-run through `add-glossary.js`,
              which overwrites in silence; it was given the picture it lacked instead
-    gr-974  Greek priesthood — written. Its picture is a youth carrying an offering tray to an altar
-             rather than a priest, which is the card's own point: the rites were performed by
-             ordinary citizens holding an office. The paired term takes the Hegeso statue
+    gr-974  Greek priesthood — written. Its picture is the headless statue of Hegeso, priestess of
+             Demeter and Kore at Priene
     gr-975  Temenos — written, and the card is a word's history: Murray renders it "demesne" in both
              its Homeric senses, so the same English word covers Bellerophon's estate and Zeus'
              precinct on Ida, which is the whole argument in one translator's choice
