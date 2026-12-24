@@ -395,6 +395,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the College of Pontiffs opened to plebeians / the augurs raised to nine (the Ogulnian law) | 300 BCE | `rm-897`, `rm-898` |
 | the Saturnalia instituted with the temple (tradition, Livy) | 497 BCE | `rm-917` |
 | the cult of Aesculapius arrives on the Tiber Island / also dated (Platner and Ashby give both) | 291 BCE / 292 BCE | `rm-921` |
+| Tiber Island: plague at Rome / sacred snake of Aesculapius arrives (traditional; one entry of Platner and Ashby says 292) / temple dedicated, perhaps | 293 BCE / 291 BCE / 289 BCE | `rm-921` |
 | the Capitoline Brutus: the museum's dating / also dated (a review) / donated | c. 400 – 200 BCE / c. 125 – 75 BCE / 1564 | `rm-972` |
 
 ## The middle and late Republic
@@ -571,13 +572,13 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Saturnalia’s public banquet and cry, the day to be kept for ever (Livy 22.1) | 217 BCE | `rm-917` |
 | Polemius Silvius’s calendar marks 17 December as feriae servorum | 448 CE | `rm-917` |
 | the Lupercalia at which Antony offered Caesar the diadem (15 February) | 44 BCE | `rm-918` |
-| Magna Mater: arrived / her Palatine temple dedicated (Livy) | 204 BCE / 191 BCE | `rm-922` |
-| Latin literature: the conventional Golden Age (Duff) / Teuffel's span | 70 BCE – 14 CE / 83 BCE – 17 CE | `rm-931` |
+| Magna Mater: sacred stone arrives, lodged with Victory; temple contracted (Livy 29.37) / Palatine temple dedicated 11 April | 204 BCE / 191 BCE | `rm-922` |
+| Latin literature: the conventional Golden Age / a German handbook’s span | 70 BCE – 14 CE / 83 BCE – 17 CE | `rm-931` |
 | Old Latin: one modern convention (Clackson and Horrocks) | c. 400 – 150 BCE | `rm-932` |
-| Livius Andronicus: first play (Cicero's date) / the girls' hymn | 240 BCE / 207 BCE | `rm-933` |
+| Livius Andronicus: lived (modern estimate) / first play / the girls’ hymn | c. 284 – 204 BCE / 240 BCE / 207 BCE | `rm-933` |
 | Ennius: born / died | 239 BCE / 169 BCE | `rm-934` |
-| Plautus: Stichus staged / Pseudolus staged / died | 200 BCE / 191 BCE / 184 BCE | `rm-936` |
-| Terence: plays staged / died | 166 – 160 BCE / 159 BCE | `rm-937` |
+| Plautus: born (a later calculation) / Stichus staged / Pseudolus staged / died (Cicero) | c. 254 BCE / 200 BCE / 191 BCE / 184 BCE | `rm-936` |
+| Terence: born (estimate) / plays staged / died (Suetonius) | c. 195 – 185 BCE / 166 – 160 BCE / 159 BCE | `rm-937` |
 | Gaius Lucilius: born (the editors) / Jerome's year / died (Warmington) | c. 180 BCE / 148 BCE / 103 – 101 BCE | `rm-939` |
 | Fabius Pictor's embassy to Delphi after Cannae | 216 BCE | `rm-940` |
 | the Philippics: the first / the last surviving | 2 September 44 BCE / 21 April 43 BCE | `rm-941` |
@@ -897,7 +898,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Arval Brethren: restored by the future Augustus / their inscribed acts run | c. 28 BCE / 21 BCE – 241 CE, last trace 304 CE | `rm-903` |
 | the Iseum Campense burned in the fire under Titus | 80 CE | `rm-923` |
 | the Mithraic cult: first evidence (a reviewed study) | c. 90 CE | `rm-924` |
-| the Dura-Europos church: house converted (White) / buried under the earth bank / found | c. 240 CE / c. 256 CE / 1932 | `rm-928` |
+| consecratio: Julius Caesar named a god / Augustus / the word on coins from / last ruler on consecration coins | 42 BCE / 14 CE (17 September, rm-415) / 2nd century CE / Constantine, died 337 CE | `rm-926` |
+| the God-fearers' lists at Aphrodisias | c. 200 CE (first editors), or 4th century and probably 5th century CE | `rm-927` |
+| the Dura-Europos church: house built / church made / buried / found | 232 – 233 CE by a plaster inscription, disputed, perhaps earlier / c. 240 CE / c. 256 CE (use ended 254 – 256) / 1932 | `rm-928` |
 | the Decian persecution: the edict / the certificates | 249 CE / 250 CE | `rm-929` |
 | Horace: born / the Secular Hymn / died | 8 December 65 BCE / 17 BCE / 27 November 8 BCE | `rm-952` |
 | Octavian: takes the toga virilis (Feriale Cumanum; other accounts say 47 BCE) / his adoption confirmed by curiate law | 18 October 48 BCE, aged 15 / 43 BCE | `rm-797`, `rm-798` |
@@ -1883,13 +1886,15 @@ rm-908: 500; 2
 rm-909: 295
 rm-917: 497; 217
 rm-918: 44; 496
+rm-921: 291
 rm-922: 204; 191
 rm-924: 90
-rm-928: 232; 233; 240; 256; 1932
+rm-926: 42; 14; 337
+rm-928: 240; 256; 1932
 rm-929: 249; 250; 251
 rm-931: 83; 17; 70; 14
 rm-932: 400; 150
-rm-933: 284; 240; 204
+rm-933: 284; 240; 207; 204
 rm-934: 239; 204; 169
 rm-936: 254; 200; 191; 184
 rm-937: 195; 185; 166; 160; 159

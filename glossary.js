@@ -19579,7 +19579,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Baths_of_Diocletian": "298–306 CE",
 "Epistulae_Morales_ad_Lucilium": "c. 62–65 CE",
 "Golden_Age_of_Latin_literature": "70 BCE–14 CE",
-"Plautus": "died 184 BCE",
+"Plautus": "c. 254–184 BCE",
 "Terence": "c. 194–159 BCE",
 "Philippicae": "44–43 BCE",
 "Epistulae_ad_Atticum": "68–44 BCE",
@@ -24794,7 +24794,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Murder_of_Parmenion": "330 BCE",
 "Achaean_League": "281/280 – 146 BCE",
 "Hall_of_Supreme_Harmony": "1420",
-"Altan_Khan": "1507 or 1508 – 1582"
+"Altan_Khan": "1507 or 1508 – 1582",
+"Livius_Andronicus": "c. 284 – 204 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
