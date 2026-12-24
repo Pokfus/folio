@@ -908,7 +908,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | consecratio: Julius Caesar named a god / Augustus / the word on coins from / last ruler on consecration coins | 42 BCE / 14 CE (17 September, rm-415) / 2nd century CE / Constantine, died 337 CE | `rm-926` |
 | the God-fearers' lists at Aphrodisias | c. 200 CE (first editors), or 4th century and probably 5th century CE | `rm-927` |
 | the Dura-Europos church: house built / church made / buried / found | 232 – 233 CE by a plaster inscription, disputed, perhaps earlier / c. 240 CE / c. 256 CE (use ended 254 – 256) / 1932 | `rm-928` |
-| the Decian persecution: the order / the dated certificates / faded after Decius's death | late 249 or early 250 CE / 12 June – 14 July 250 CE / June 251 CE | `rm-929` |
+| the Decian persecution: the order / the dated certificates / faded by spring 251 (Cyprian home soon after Easter), ended soon after Decius’s death | late 249 or early 250 CE / 12 June – 14 July 250 CE / June 251 CE | `rm-929` |
 | the law that <i>superstitio</i> cease | 341 CE (Codex Theodosianus 16.10.2) | `rm-930` (undatable, prose only) |
 | Horace: born 8 December 65; Philippi 42; meets Maecenas c. 38; Odes 1–3 23; Secular Hymn 17; dies 27 November 8 | 65 – 8 BCE | `rm-952` |
 | Octavian: takes the toga virilis (Feriale Cumanum; other accounts say 47 BCE) / his adoption confirmed by curiate law | 18 October 48 BCE, aged 15 / 43 BCE | `rm-797`, `rm-798` |
@@ -936,7 +936,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Cancelleria Reliefs carved under Domitian / also dated (one specialist) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
 | the Farnese Hercules: the Greek model / the copy carved / the statue found / the ancient legs put back and the statue taken to Naples | c. 400 – 300 BCE / c. 200 – 300 CE / 1546 / 1787 | `rm-975` |
 | the House of the Vettii: buried / earthquake repairs / excavated / fully reopened | 79 CE / after 62 or 63 CE / 1894 – 1896 (or 1895) / 10 January 2023 | `rm-976` |
-| the Maison Carrée: one dating (Livius) / the inscription read / Jefferson's Capitol design | 20 BCE / 1758 / 1785 | `rm-979` |
+| the Maison Carrée: built / one dating (Livius) / inscription read / Jefferson’s Capitol design / museum / World Heritage | c. 10 BCE – 5 CE / 20 BCE / 1758 / 1785 / 1824 / 2023 | `rm-979` |
 | the Composite order codified (Serlio's fourth book) | 1537 | `rm-983` |
 | the Arch of Septimius Severus dedicated | 203 CE | `rm-986` |
 | the Column of Antoninus Pius: shaft quarried / dedicated / base found | 106 CE / c. 161 CE / 1703 | `rm-987` |
@@ -1955,7 +1955,7 @@ rm-975: 200; 300; 1546
 rm-976: 79; 2023
 rm-977: 200; 80; 15; 50; 79
 rm-978: 300; 350; 1950; 1954
-rm-979: 20; 1758
+rm-979: 10; 5
 rm-984: 179; 55; 34; 14
 rm-986: 203
 rm-987: 161; 1703
