@@ -1041,22 +1041,23 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Cassander: Killed Roxana | c. 311 – 309 BCE, disputed; with Alexander IV | Diodorus Siculus, Library of History 18.48–19.105 and 20.53–112, trans. Charles… (`gr-760`) |
 | Cassander: Became king | c. 305 BCE, after Antigonus did in 306 BCE | Ben Raynor, “Kassandros and Epeiros,” Karanos Supplement 1 (2024): 43–57,… (`gr-760`) |
 | Cassander: Death | May 297 BCE, or 298 BCE by some | Pausanias, Description of Greece 9.7, trans. W. H. S. Jones and H. A. Ormerod, Loeb… (`gr-760`) |
-| Antigonus Monophthalmus: Birth | 382 BCE | Jona Lendering, “Antigonus Monophthalmus,” Livius.org, last modified 23 September… (`gr-761`) |
-| Antigonus Monophthalmus: Asia command | 320 BCE (age 61–62) | Jona Lendering, “Antigonus Monophthalmus,” Livius.org, last modified 23 September… (`gr-761`) |
-| Antigonus Monophthalmus: King | 306 – 301 BCE | Diodorus Siculus, Library of History 20.53, trans. Russel M. Geer, Loeb Classical… (`gr-761`) |
-| Antigonus Monophthalmus: Death | 301 BCE (age 80–81) | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-761`) |
-| Demetrius Poliorcetes: Birth | 337 BCE | Jona Lendering, “Demetrius Poliorcetes,” Livius.org, last modified 23 September… (`gr-762`) |
-| Demetrius Poliorcetes: Freed Athens | 307 BCE (age 29–30) | Jona Lendering, “Demetrius Poliorcetes,” Livius.org, last modified 23 September… (`gr-762`) |
-| Demetrius Poliorcetes: King of Macedon | 294 – 288 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-762`) |
-| Demetrius Poliorcetes: Death | 283 BCE (age 53–54) | Plutarch, Life of Demetrius 52, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-762`) |
-| siege of Rhodes: Date | 305 – 304 BCE | Jona Lendering, “Rhodes,” Livius.org, last modified 23 September 2020,… (`gr-763`) |
-| Colossus of Rhodes: Built | c. 292 – 280 BCE | Herbert Maryon, “The Colossus of Rhodes,” Journal of Hellenic Studies 76 (1956):… (`gr-764`) |
-| Colossus of Rhodes: Fell | c. 226 BCE | Pliny the Elder, Natural History 34.18, trans. John Bostock and H. T. Riley… (`gr-764`) |
-| battle of Ipsus: Date | 301 BCE | Jona Lendering, “The Battle of Ipsus (301 BCE),” Livius.org, last modified 23… (`gr-765`) |
-| Ptolemy I Soter: Satrap | 323 BCE | Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020, (`gr-766`) |
-| Ptolemy I Soter: Royal title | literary accounts 306 BCE, Egyptian regnal years from 305 BCE | Bevan, A History of Egypt under the Ptolemaic Dynasty, chapter II and Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020, (`gr-766`) |
-| Ptolemy I Soter: Heir crowned | 285 BCE | Edwyn Bevan, A History of Egypt under the Ptolemaic Dynasty (London: Methuen, 1927),… (`gr-766`) |
-| Ptolemy I Soter: Died | 283 – 282 BCE | Edwyn Bevan, A History of Egypt under the Ptolemaic Dynasty (London: Methuen, 1927),… (`gr-766`) |
+| Antigonus Monophthalmus: Birth | c. 382 BCE, reckoned from his age at death | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-761`) |
+| Antigonus Monophthalmus: Satrap | Phrygia, from 333 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-761`) |
+| Antigonus Monophthalmus: Asia command | 321 or 320 BCE, by rival chronologies | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-761`) |
+| Antigonus Monophthalmus: King | 306 BCE, with his son Demetrius | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-761`) |
+| Antigonus Monophthalmus: Death | 301 BCE (age about 80) | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-761`) |
+| Demetrius Poliorcetes: Birth | 337 or 336 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-762`) |
+| Demetrius Poliorcetes: Freed Athens | June 307 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-762`) |
+| Demetrius Poliorcetes: Royal title | 306 BCE, with his father Antigonus | Diodorus Siculus, Library of History 20.45–53 and 20.91–99, trans. Russel M. Geer,… (`gr-762`) |
+| Demetrius Poliorcetes: King of Macedon | Autumn 294 – 288 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-762`) |
+| Demetrius Poliorcetes: Death | 283 or 282 BCE, a captive in Syria | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-762`) |
+| siege of Rhodes: Date | Summer 305 – summer 304 BCE | Pat Wheatley and Charlotte Dunn, “The Great Siege of Rhodes,” in Demetrius the… (`gr-763`) |
+| Colossus of Rhodes: Built | c. 292 – 280 BCE | Pliny the Elder, Natural History 34.18, trans. John Bostock and H. T. Riley… (`gr-764`) |
+| Colossus of Rhodes: Fell | About 227 or 226 BCE, in an earthquake | Nathan Badoud, “The Kolossós of Rhodes,” in The Colossus of Rhodes: Archaeology of… (`gr-764`) |
+| battle of Ipsus: Date | 301 BCE, probably in late summer | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-765`) |
+| Ptolemy I Soter: Took Egypt | 323 BCE | Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020,… (`gr-766`) |
+| Ptolemy I Soter: King in Egypt | 305 BCE, after the defeat of 306 BCE | Jona Lendering, “Ptolemies,” Livius.org, last modified 10 August 2020,… (`gr-766`) |
+| Ptolemy I Soter: Death | 283 BCE, or 282 BCE | Edwyn Bevan, A History of Egypt under the Ptolemaic Dynasty (London: Methuen,… (`gr-766`) |
 | Ptolemaic Egypt: Ptolemaic rule | 323 – 30 BCE | Arienne King, “Ptolemaic Egypt,” World History Encyclopedia, accessed 22 October… (`gr-767`) |
 | Ptolemaic Egypt: First king | 306 BCE | Arienne King, “Ptolemaic Dynasty,” World History Encyclopedia, accessed 22 October… (`gr-767`) |
 | Ptolemaic Egypt: Raphia | 217 BCE | Arienne King, “Ptolemaic Egypt,” World History Encyclopedia, accessed 22 October… (`gr-767`) |
@@ -1072,9 +1073,10 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Antigonid dynasty: Kings of Macedon | 294 – 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-770`) |
 | Antigonid dynasty: Galatians beaten | 277 BCE | Jona Lendering, “Antigonus II Gonatas,” Livius.org, last modified 8 September 2020, (`gr-770`) |
 | Antigonid dynasty: Pydna | 168 BCE | Jona Lendering, “Antigonids,” Livius.org, last modified 10 August 2020, (`gr-770`) |
-| Lysimachus: Ruled Thrace | 323 – 281 BCE | Jona Lendering, “Lysimachus,” Livius.org, last modified 23 September 2020, (`gr-771`) |
-| Lysimachus: King | 305 – 281 BCE | Jona Lendering, “Lysimachus,” Livius.org, last modified 23 September 2020, (`gr-771`) |
-| Lysimachus: Killed | 281 BCE | Jona Lendering, “Lysimachus,” Livius.org, last modified 23 September 2020, (`gr-771`) |
+| Lysimachus: Took Thrace | 323 BCE | Jona Lendering, “Lysimachus,” Livius.org, last modified 23 September 2020,… (`gr-771`) |
+| Lysimachus: King | 305 – 281 BCE | Jona Lendering, “Lysimachus,” Livius.org, last modified 23 September 2020,… (`gr-771`) |
+| Lysimachus: Took Macedonia | 288 BCE, with Pyrrhus | J. Rickard, “Lysimachus (c.360-281 BC),” History of War, 4 July 2007,… (`gr-771`) |
+| Lysimachus: Death | 281 BCE, Corupedium, aged 74 by Justin | Justin, Epitome of the Philippic History of Pompeius Trogus 17.1–2, trans. John… (`gr-771`) |
 | battle of Corupedium | 281 BCE | Jona Lendering, “Corupedium (281 BCE),” Livius.org, last modified 10 August 2020, (`gr-772`) |
 | Arsinoe II: First marriage | 300 – 298 BCE | E. R. Bevan, The House of Ptolemy (London: Methuen, 1927), chap. 2, LacusCurtius, (`gr-776`) |
 | Arsinoe II: Lysimachus dies | 281 BCE | E. R. Bevan, The House of Ptolemy (London: Methuen, 1927), chap. 3, LacusCurtius, (`gr-776`) |
@@ -2213,17 +2215,17 @@ gr-757: 750; 100; 322
 gr-758: 361; 323; 316; 315
 gr-759: 321; 320
 gr-760: 316; 311; 309; 305; 306; 297; 298
-gr-761: 382; 320; 306; 301
-gr-762: 337; 307; 294; 288; 283
+gr-761: 382; 333; 321; 320; 306; 301
+gr-762: 337; 336; 307; 306; 294; 288; 283; 282
 gr-763: 305; 304
-gr-764: 292; 280; 226
+gr-764: 292; 280; 227; 226
 gr-765: 301
 gr-766: 323; 305; 306; 283; 282
 gr-767: 323; 30; 306; 217
 gr-768: 311; 305; 281; 301
 gr-769: 312; 63; 300; 190; 141
 gr-770: 306; 294; 168; 277
-gr-771: 323; 305; 281; 288
+gr-771: 323; 305; 281; 288; 74
 gr-772: 281
 gr-776: 300; 298; 279; 274; 270; 268
 gr-777: 246; 245; 221
