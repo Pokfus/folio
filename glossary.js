@@ -48877,7 +48877,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "De_Iside_et_Osiride": ["text","religion","mythology","philosophy","greece","egypt"],
 "Historiola": ["concept","religion","magic","egypt"],
 "Ancient_Egyptian_funerary_practices": ["practice","religion","history","egypt","death"],
-"Ib_(Egypt)": ["concept","religion","history","egypt","death"],
+"Ib_(Egypt)": ["concept","religion","medicine","history","egypt","death"],
 "Ka_(Egyptian_soul)": ["concept","religion","history","egypt","death"],
 "Ba_(Egyptian_soul)": ["concept","religion","history","egypt","death"],
 "Akh": ["concept","religion","history","egypt","death"],

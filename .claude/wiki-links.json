@@ -85186,41 +85186,32 @@
    "title": null,
    "url": null,
    "via": null,
-   "status": "disambiguation",
-   "from": "IB",
-   "suggestions": [
-    "IB affair",
-    "Ib (cuneiform)",
-    "Ib Larsen",
-    "Ib River",
-    "Ib Holm Sørensen",
-    "Ib and Little Christina"
-   ]
+   "status": "none",
+   "manual": true
   },
   "eg-743": {
    "answer": "ka",
-   "title": "Ka (pharaoh)",
-   "url": "https://en.wikipedia.org/wiki/Ka_(pharaoh)",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Ka"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-744": {
    "answer": "ba",
-   "title": "Ba (pharaoh)",
-   "url": "https://en.wikipedia.org/wiki/Ba_(pharaoh)",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "BA"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-745": {
    "answer": "akh",
    "title": null,
    "url": null,
    "via": null,
-   "status": "section-redirect",
-   "from": "Akh",
-   "target": "Ancient Egyptian conception of the soul#Akh (intellect)"
+   "status": "none",
+   "manual": true
   },
   "eg-746": {
    "answer": "ren",
