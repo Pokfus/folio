@@ -23557,6 +23557,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        `route()` are all covered by one line. `warofages` joins `admin`: the tab is hidden for everybody
        else (applyMode), but a hidden tab is not a guard — the address is typeable. */
     if (ADMIN_ROUTES.indexOf(name) >= 0 && !isAdmin()) name = "home";
+    // Reset on navigation only. Repainting an open editor must keep its section.
+    // PAGES.admin applies any explicit card, glossary or tab target after this.
+    if (name === "admin") { adminState.tab = "dashboard"; adminState.preview = false; }
     if (DORMANT_GAMES.indexOf(name) >= 0) name = "home";   // a dormant game's address is typeable too (see DAILY_GAMES)
     if (name !== "gamearchive") GAME_DAY = null;   // leaving the games archive leaves its sandbox (PAGES.gamearchive sets it again)
     /* THE FIRST SESSION ON A DECK ASKS HOW IT SHOULD BE DEALT (see PAGES.order). One choke point rather
@@ -58521,7 +58524,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       // the CARD variant is pressed from inside a session, so the record is taken before route() clears it;
       // the plain one is pressed from the home page and has nothing to hold
       studyHold = cardId ? readStudySession() : null;
-      route("admin", cardId ? { card: cardId, tab: "cards" } : { tab: "cards" });
+      route("admin", cardId ? { card: cardId } : undefined);
     });
     document.body.appendChild(b);
   }
@@ -58574,33 +58577,26 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     return arr; // "order" keeps natural order of appearance
   }
 
-  // tab: the Dashboard is where the editor OPENS (Aug 2026, on request) — a fresh session lands on the
-  // whole-site figures rather than in the middle of a deck. A session that was interrupted mid-edit still
-  // comes back to the card it was on; see restoreAdminUI, which exists because auto-save can live-reload
-  // the page between keystrokes.
+  // A cold load of #admin starts here. Later visits enter through route().
   const adminState = { tab: "dashboard", node: null, card: null, search: "", treeCollapsed: false, glossKey: null, glossTag: null, expanded: {}, selected: new Set(), sort: "order", glossSort: "az", lastSelId: null, preview: false };
   const CARD_I18N_LANGS = ["es", "fr", "de", "it", "nl", "ru", "ar", "zh", "ja"];   // the 9 site languages a card can carry (en = the base fields)
   const CARD_I18N_FIELDS = { question: 1, answer: 1, answerDate: 1, abstract: 1, answerText: 1 };   // translated per language; everything else is shared
-  // Remember where the editor was (open card / deck / tab / search / scroll) across FULL page reloads. Auto-save-to-files can make a
-  // file-watching dev server live-reload the page after every edit; without this you'd land back at the top of the deck each time.
+  // Keep the editor's working context without letting a previous section override the dashboard.
   const ADMIN_UI_KEY = "folio_admin_ui_v1";
   function loadAdminUI() { try { return JSON.parse(localStorage.getItem(ADMIN_UI_KEY)); } catch (e) { return null; } }
   let _adminUIT = 0;
   function saveAdminUINow() {
     const s = adminState, li = document.getElementById("adminListItems");
     if (li && li.clientHeight) s._scroll = li.scrollTop;   // keep the latest admin scroll cached, so a save fired from another page still has it
-    try { localStorage.setItem(ADMIN_UI_KEY, JSON.stringify({ tab: s.tab, pane: s.pane, node: s.node, card: s.card, glossKey: s.glossKey, glossTag: s.glossTag, search: s.search, sort: s.sort, glossSort: s.glossSort, preview: !!s.preview, expanded: s.expanded, scroll: s._scroll || 0 })); } catch (e) {}
+    try { localStorage.setItem(ADMIN_UI_KEY, JSON.stringify({ pane: s.pane, node: s.node, card: s.card, glossKey: s.glossKey, glossTag: s.glossTag, search: s.search, sort: s.sort, glossSort: s.glossSort, expanded: s.expanded, scroll: s._scroll || 0 })); } catch (e) {}
   }
   function saveAdminUI() { clearTimeout(_adminUIT); _adminUIT = setTimeout(saveAdminUINow, 200); }   // debounced; also flushed on pagehide below
   (function restoreAdminUI() {   // seed adminState from the last session (card/node validity is re-checked at render, once the tree is built)
     const u = loadAdminUI(); if (!u || typeof u !== "object") return;
-    // "accounts" is a retired tab (replaced by Feedback) — a session saved before that lands on Cards
-    if (typeof u.tab === "string" && u.tab !== "accounts") adminState.tab = u.tab;
     if (u.pane === "list" || u.pane === "editor") adminState.pane = u.pane;
     if (typeof u.search === "string") adminState.search = u.search;
     if (typeof u.sort === "string") adminState.sort = u.sort;
     if (typeof u.glossSort === "string") adminState.glossSort = u.glossSort;
-    if (typeof u.preview === "boolean") adminState.preview = u.preview;
     if (u.expanded && typeof u.expanded === "object") adminState.expanded = u.expanded;
     adminState.node = u.node != null ? u.node : null;
     adminState.card = u.card || null;
@@ -62327,11 +62323,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const b = root.querySelector("#fbTabBadge");
       if (b && n) { b.textContent = String(n); b.hidden = false; }
     });
-    // after a reload, restore the list scroll and bring the previously-open card / term back into view (so you don't have to
-    // re-browse to the card you were editing), and keep the saved scroll fresh as you browse.
+    // A previous list position belongs to the editor. Always show the dashboard from the top.
     requestAnimationFrame(() => {
       const li = root.querySelector("#adminListItems");
-      if (li && adminState._scroll) li.scrollTop = adminState._scroll;
+      if (li && adminState.tab !== "dashboard" && adminState._scroll) li.scrollTop = adminState._scroll;
       const esc2 = (v) => (window.CSS && CSS.escape ? CSS.escape(v) : String(v).replace(/["\\]/g, "\\$&"));
       const activeRow = root.querySelector(".admin-card-row.active") || (adminState.glossKey ? root.querySelector('[data-gkey="' + esc2(adminState.glossKey) + '"]') : null);
       if (activeRow) activeRow.scrollIntoView({ block: "center" });
