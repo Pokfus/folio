@@ -18719,7 +18719,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Triangular_trade": "16th to 19th century",
 "Unification_of_Japan": "1568 to 1590, by one reckoning",
 "Ashanti_Empire": "c. 1701 – 1901",
-"Asiento_de_Negros": "1713–1743",
+"Asiento_de_Negros": "1518 – 1750",
 "Kingdom_of_Dahomey": "c. 1600 – 1894",
 "Royal_African_Company": "1672–1752",
 "Abolitionism": "from 1787",
@@ -24729,7 +24729,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Eight-hour_day_movement": "from the 1860s",
 "Nanjing_Massacre": "13 December 1937 – February 1938",
 "Sino-Soviet_split": "1956–1989",
-"Musket": "Spanish example, c. 1530; common until the 19th century"
+"Musket": "Spanish example, c. 1530; common until the 19th century",
+"Slave_codes": "1661 – 1865"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

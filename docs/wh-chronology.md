@@ -717,9 +717,11 @@ Filled batch by batch, from the source each row names.
 | Triangular trade: a pattern, not an event; share of known slaving voyages that began in the Americas | about 38% | Kelley 2019 (`wh-728`, `undatable`) |
 | Plantation economy: São Tomé mills / share of Atlantic trade / Indian indenture begins | 1517 / about 40% in the 1770s / 1834 CE | Cruz, Thomas and Ceita; Burnard; Lal (`wh-729`, `undatable`) |
 | Sugar plantations in the Caribbean: Barbados sugar newly begun / Saint-Domingue’s estates / British and French abolition | 1647 / nearly 800 in August 1791 / 1 August 1834 and 27 April 1848 CE | Ligon; Ferrer; Beckles et al.; Pluskota (`wh-730`, `undatable`) |
-| Slave codes: Barbados / Jamaica / South Carolina | 1661 / 1664 and 1684 / 1691 CE (Jamaica's consolidated act 2 March 1792) | Rugemer; Edwards (`wh-732`; `wh-731` and `wh-733` are `undatable`) |
-| Maroons: Jamaican treaty (1738, 1738 / 39 or 1739 by source) | 1738 – 1739 CE | Dallas; Johnson; Smithsonian (`wh-734` is `undatable`) |
-| Asiento: British contract signed at Madrid / given up | 26 March 1713 / 1748 and 1750 CE | Scelle; Smith; García de León (`wh-735` is `undatable`) |
+| Chattel slavery: Virginia rule / Brazil ends it / Slavery Convention / Mauritania bans it, makes it a crime | 1662 / 1888 / 1926 / 1981, 2007 CE | Morgan; Schmidt-Nowara; Allain; UN report of 2023 (`wh-731`) |
+| Slave codes: Barbados / Jamaica / Code Noir / South Carolina / Virginia / ended | 1661 / 1664 and 1684 / March 1685 / 1691 / 1705 / 1848 (French colonies), 1865 (South Carolina) CE | Rugemer; Niort; Jennings (`wh-732`) |
+| Slave rebellions: Spartacus / Zanj / Saint-Domingue to Haitian independence | 73 – 71 BCE / 869 – 883 CE / 1791 – 1804 CE | OpenStax; Medievalists.net; Geggus; Schmidt-Nowara (`wh-733`) |
+| Maroons: Palmares destroyed / Jamaican treaties (Leeward dated 1 March 1738 Old Style, 1739 New Style; Windward 23 June, 1739 as printed, 1740 by its order) / Ndyuka and Saramaka treaties | 1694 / 1739 – 1740 / 1760 and 1762 CE | Orlandi; treaty text; Dallas; Craig; Bilby and N’Diaye (`wh-734`) |
+| Asiento: first licences / first contract / Portuguese era / British contract signed at Madrid / given up | 1518 / 1528 / 1595 – 1640 / 26 March 1713 / 1748 – 1750 CE | Martineau; Saupin; Scelle; Wheat; García de León (`wh-735`) |
 | Royal African Company: chartered / trade opened / dissolved | 1672 / 24 June 1698 / 1752 CE | Pettigrew (`wh-736`) |
 | Kingdom of Dahomey: founded (Law's estimate) / Allada, Whydah / French conquest | c. 1600 – 1650 / 1724, 1727 / 1892 – 1894 CE | Law; Ross (`wh-737`) |
 | Ashanti Empire: Feyiase (McCaskie) / Sagrenti War / annexed | 1701 / 1873 – 1874 / 1901 CE | McCaskie; Ponsonby (`wh-738`; `wh-739` and `wh-740` are `undatable`) |
@@ -1656,11 +1658,11 @@ wh-727: 12.5; 1.8; 392; 1650; 1860
 wh-728: 38
 wh-729: 1517; 1770; 40; 1834
 wh-730: 1647; 1791; 800; 1834; 1848
-wh-731: 1661; 1662; 1668; 1926
-wh-732: 1661; 1664; 1685; 1705
-wh-733: 1739; 1760; 1761; 1791; 1804; 1833
-wh-734: 1694; 1738; 1739; 1740
-wh-735: 1595; 1640; 1713; 1748; 1750; 144,000
+wh-731: 1662; 1888; 1926; 1981; 2007
+wh-732: 1661; 1685; 1705; 1848; 1865
+wh-733: 869; 883; 1791; 1804; 100
+wh-734: 1694; 1739; 1740; 1760; 1762
+wh-735: 1595; 1640; 1713; 1750; 144,000
 wh-736: 1672; 1698; 150,000; 1720; 1752
 wh-737: 1600; 1650; 1724; 1727; 1892; 1894
 wh-738: 1701; 1807; 1816; 1873; 1874; 1901
