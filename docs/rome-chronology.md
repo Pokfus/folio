@@ -1034,6 +1034,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the prefect of Egypt becomes praefectus Augustalis (old title in CTh 12.1.80, new in 8.5.37) | between 380 and 382 CE | `rm-811` |
 | garum: first named, in Greek comedy / fish sauce declines in the West | 5th century BCE / after the 5th century CE | `rm-819` |
 | the Regionary Catalogues: 46,602 insulae and 1,790 domus are the closing totals; the Notitia’s regions add up to 44,300 insulae | — | `rm-827`, `rm-829`, `rm-830` |
+| Ostia: mostly deserted / Gregoriopolis founded nearby | by about the mid-6th century CE / 9th century CE | `rm-847` |
+| Portus: Rome’s main seaport / abandoned | 4th – 6th century CE / around the 10th or 11th century CE | `rm-848` |
+| amphorae: Dressel 20 no longer made / barrels begin to replace jars in northern Europe | after c. 260 CE / late 1st century BCE | `rm-849` |
+| red tableware: La Graufesenque leads / Lezoux / African Red Slip | 1st century CE / 2nd century CE / by the 3rd century CE | `rm-850` |
 | the villa system breaks down in the West | 3rd – 6th century CE | `rm-832` |
 | the Lupercalia abolished at Rome under Gelasius (Fowler's year) | 494 CE | `rm-918` |
 | Ammianus Marcellinus: born / last attested | c. 330 CE / 391 CE | `rm-969` |
