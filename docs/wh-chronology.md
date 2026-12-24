@@ -670,8 +670,8 @@ Filled batch by batch, from the source each row names.
 | New France: Cartier’s cross / Quebec begun / crown took over / Montreal fell / ceded | 24 July 1534 / 3 July 1608 / 1663 / 8 September 1760 / 10 February 1763 CE (Acadia 1713) | Trudel; Litalien; Vachon; Eccles; Treaty of Paris (`wh-681`) |
 | Russian conquest of Siberia: Kuchum beaten / Tobolsk / Pacific reached / Nerchinsk | October 1582 / 1587 / 1639 / 7 September 1689 CE (27 August Old Style; Yermak’s march 1581 or 1582, his death 1585 or 1584) | Perrie; Richards; <i>Encyclopedia of Russian History</i>; Chia Ning (`wh-682`) |
 | James Cook: lived / <i>Endeavour</i> sails / transit observed / Antarctic Circle crossed | 27 October 1728 – 14 February 1779 / 26 August 1768 / 3 June 1769 / 17 January 1773 CE | Captain Cook Society; Royal Museums Greenwich; Cook’s journals (`wh-683`; `wh-684` is `undatable`) |
-| Mercantilism: Navigation Act / Mun’s book printed / ‘mercantile system’ named | 9 October 1651 / 1664 / 1776 CE (`undatable`) | <i>Acts and Ordinances of the Interregnum</i>; Mun; Smith (`wh-684`) |
-| Mercator projection: map published / Wright’s tables / African Union backs a replacement | August 1569 / 1599 / August 2025 CE | Pöhling; Rickey and Tuchinsky; Archie (`wh-685`; `wh-686` is `undatable`) |
+| Mercantilism: Navigation Act / Mun’s book printed / ‘système mercantile’ in print / Smith’s attack | 9 October 1651 / 1664 / 1763 / 1776 CE (`undatable`) | <i>Acts and Ordinances of the Interregnum</i>; Mun; Menudo; Smith (`wh-684`) |
+| Mercator projection: map published / Wright’s tables / UN General Assembly vote for equal-area maps | August 1569 / 1599 / 4 September 2026 CE (African Union backs the campaign August 2025, adopts Equal Earth February 2026) | Pöhling; Rickey and Tuchinsky; UN News; Archie (`wh-685`; `wh-686` is `undatable`) |
 | Bombards: Griette at Bourges / Orban’s gun / Mons Meg given to James II | 1412 / 1453 / 1457 CE | French; Kakaliagos and Ninis; Edinburgh Castle (`wh-686`, `undatable`) |
 | Ottoman Empire: reckoned from (tradition) / Constantinople / Mamluks beaten / Carlowitz / sultanate ended | 1299 / 29 May 1453 / 1517 / 1699 / 1 November 1922 CE | Howard; <i>Europe, 1450 to 1789</i>; İnalcık (`wh-687`) |
 | Mehmed II: lived / reigns / took the city / patriarch installed | 30 March 1432 – 3 May 1481 / 1444 – 1446 and February 1451 – 1481 / 29 May 1453 / January 1454 CE | Peksevgen; Uzunçarşılı; Fleet; Nicol (`wh-688`) |
@@ -1603,7 +1603,7 @@ wh-681: 1534; 1608; 1663; 1763
 wh-682: 1582; 1587; 1639; 1689
 wh-683: 1728; 1768; 1771; 1773; 1779
 wh-684: 1651; 1664; 1776
-wh-685: 1569; 1599; 2025; 2.1
+wh-685: 1569; 1599; 2026; 2.1
 wh-686: 1412; 1453; 600; 1457
 wh-687: 1299; 1453; 1517; 1922
 wh-688: 1432; 1444; 1451; 1453; 1454; 1481
