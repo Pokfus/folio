@@ -380,13 +380,24 @@ function run() {
   {
     let epochs = 0, borderBad = 0, borderOpenBad = 0, coastBad = 0, crossBad = 0, contestedBad = 0, sameSide = 0;
     const samples = [], coastSamples = []; const crossSites = new Map(), crossByLod = [0, 0, 0];
-    /* KNOWN_CROSSINGS: a crossing at the finest level that is listed, never forced, as KNOWN_FAULTS is — matched by the one state on every side of both arcs AND by the
-       place (0.005 degrees), so any other crossing, of that state too, still fails; a listed one that is gone fails as well (take the row out). */
-    const KNOWN_CROSSINGS = [
-      { entity: "pol:greenland", at: [-53.8464, 67.1392], why: "2026-12-22, the 1900 CE audit's Greenland series: a hairpin of its inland line on the west coast, whose two sides meet one quantum (0.00025 degrees, some 10 m) past each other; no reader can see it, and mending it is a 20-minute rebuild of history.bin — drop this row at the next one if it is gone" },
-    ];
+    /* The 1800 and 1900 series reuse the SAME Greenland hairpin (arcs 67953 × 67955 on 2026-12-24).
+       Measured in 10 and 4 alive sets respectively. The two inner vertices miss by one quantum of longitude
+       at 67° N (about 11 m). Pin both complete segments in source units regardless of order or direction.
+       Any other crossing fails, even at this location, and a listed fault that disappears must be removed. */
+    const segmentKey = (p, q) => [p.join(","), q.join(",")].sort().join("/");
+    const greenland = [
+      [[-53.8865, 67.1355], [-53.84625, 67.13925]],
+      [[-53.8465, 67.13925], [-53.86275, 67.13375]],
+    ].map((pair) => segmentKey(...pair.map((p) => p.map((v) => Math.round(v / Q))))).sort().join("|");
+    const KNOWN_CROSSINGS = ["pol:greenland", "pol:greenland_1800"].map((entity) => ({
+      entity, at: [-53.8464, 67.1392], segments: greenland, why: "west Greenland coast hairpin, one quantum apart (1900 audit N10, 1800 audit N17)",
+    }));
     const knownCross = new Map();
-    const knownCrossing = (uses, s, t) => KNOWN_CROSSINGS.find((k) => [s, t].every((x) => uses.get(x[0]).every((u) => H.entities[T.faces[u.face].entity].id === k.entity)) && [s, t].every((x) => [x[1], x[2]].some((p) => Math.abs(p[0] * Q - k.at[0]) < 0.005 && Math.abs(p[1] * Q - k.at[1]) < 0.005)));
+    const knownCrossing = (uses, s, t) => {
+      const pair = [segmentKey(s[1], s[2]), segmentKey(t[1], t[2])].sort().join("|");
+      return KNOWN_CROSSINGS.find((k) => k.segments === pair && [s, t].every((x) =>
+        uses.get(x[0]).every((u) => H.entities[T.faces[u.face].entity].id === k.entity)));
+    };
     const seen = new Set();
     for (let yi = 0; yi + 1 < years.length; yi++) {
       const y = years[yi]; const faces = aliveAt(y); if (!faces.length) continue;
