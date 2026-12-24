@@ -594,6 +594,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Aeneid composed (Sellar) | c. 29 – 19 BCE | `rm-950` |
 | the Georgics written (the handbooks) | c. 37 – 30 BCE | `rm-951` |
 | Propertius born (a guess) | c. 50 BCE | `rm-957` |
+| Propertius: first book published (estimate) | c. 26 – 25 BCE | `rm-957` |
 | the Tomb of Eurysaces built (the Capitoline Museums) / found | c. 40 – 30 BCE / 1838 | `rm-971` |
 | the Pompeian styles (Mau): the first / the second begins / the fourth / the scheme published | c. 200 – 90 BCE / c. 80 BCE / c. 50 – 79 CE / 1882 | `rm-977` |
 | the Basilica Aemilia: contracted / rebuilt by Paullus / burned | 179 BCE / 55 – 34 BCE / 14 BCE | `rm-984` |
@@ -914,6 +915,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Livy: born / died (Jerome) | 59 BCE / 17 CE; perhaps 64 BCE / 12 CE | `rm-956` |
 | Livy: books 1–5 published | 27 – 25 BCE | `rm-956` |
 | Propertius still alive (the poem for Apollo's games, per Duff) | 16 BCE | `rm-957` |
+| Propertius: family land confiscated | 41 BCE | `rm-957` |
 | Cornelius Gallus: the Philae stele / prefect renewed / died / Dio's year | 16 April 29 BCE / 27 BCE / 27 BCE / 26 BCE | `rm-958` |
 | Seneca the Younger: born / exiled / died | c. 4 BCE / 41 – 49 CE / 65 CE | `rm-959` |
 | Musonius Rufus: exiled / returned | 65 CE / 68 CE | `rm-960` |
@@ -1923,7 +1925,7 @@ rm-952: 65; 17; 8
 rm-953: 43; 8; 17; 18
 rm-955: 9; 13
 rm-956: 59; 64; 27; 25; 17; 12
-rm-957: 50; 41; 16
+rm-957: 50; 41; 26; 25; 16
 rm-958: 70; 29; 27; 26
 rm-959: 4; 41; 49; 65
 rm-960: 30; 65; 68
