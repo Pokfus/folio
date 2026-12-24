@@ -1075,6 +1075,21 @@
     "us-590": ["Savanna"], "us-592": ["Hartford", "Metacom", "Tecumseh", "USS_Monitor"], "us-593": ["Croatan"],
     "us-594": ["Minnesota", "Newport,_Rhode_Island"], "us-595": ["Croatan"],
     "us-597": ["United_States_House_of_Representatives"],
+    "us-601": ["Somatosensory_system"], "us-604": ["Somatosensory_system"], "us-605": ["Emery"],
+    "us-610": ["William_Bradford_(governor)", "Achilles", "White_movement"], "us-613": ["Minerva", "Savanna"], "us-617": ["Abraham", "York"],
+    "us-618": ["Wheel"], "us-622": ["White_movement"], "us-626": ["Savanna", "Houston"],
+    "us-627": ["Savanna", "Second_Department_of_Polish_General_Staff"], "us-631": ["Myth"], "us-632": ["Lydia"],
+    "us-634": ["Salmon"], "us-638": ["Alexandria", "Saint_Helena"], "us-639": ["Bernard_Montgomery"],
+    "us-640": ["Abraham", "James_Oglethorpe"], "us-650": ["Saint_Helena", "Warren_Hastings"], "us-654": ["Santa_Fe"], "us-655": ["Overseer"],
+    "us-656": ["Horse"], "us-657": ["Arthur_Evans", "Lyon", "Antelope", "John_Smith_(explorer)"], "us-658": ["Horse"],
+    "us-659": ["Treaty_of_Fort_Laramie_(1851)"], "us-660": ["Bird", "Wolf"], "us-663": ["Shawnee", "Isaac_Newton"],
+    "us-664": ["Chōnin"],
+    "us-666": ["Pathogen"], "us-669": ["Soknopaiou_Nesos"], "us-670": ["Santa_Fe"], "us-673": ["Henry_Adams", "Council"], "us-674": ["Chōnin"], "us-675": ["Mongolia"],
+    "us-677": ["Boston"], "us-679": ["Horse"], "us-680": ["Athens", "Chōnin"],
+    "us-682": ["Pacific_Ocean"], "us-683": ["Henry_Clay"], "us-684": ["Henry_Clay"], "us-685": ["Mount_Ida"], "us-686": ["New_York_City"], "us-690": ["Milan"],
+    "us-691": ["Crop"],
+    "us-695": ["Bernard_Montgomery"],
+    "us-696": ["Helen_of_Troy"], "us-697": ["Federation"], "us-698": ["Florence"], "us-699": ["Malta"], "us-700": ["Terence"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */

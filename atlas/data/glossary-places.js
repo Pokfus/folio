@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dc294282a69410bd","counts":{"terms":1831,"points":1595,"countries":236,"windows":2936,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"f690430139760e2e","counts":{"terms":1831,"points":1595,"countries":236,"windows":2937,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -2296,6 +2296,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dc294282a69410bd","counts":
 "Cheonghaejin":[126.75,34.317,"coord",0,0,0],
 "Cherkessk":[42.06,44.29,"town",0,0,0],
 "Chesapeake_Bay":[-76.092,38.028,"gulf",0,0,0],
+"Cheyenne_(Wyoming)":[-104.79,41.121,"coord",0,0,0],
 "Chełmno_extermination_camp":[18.749,52.114,"coord",0,0,0],
 "Chhattisgarh":[82.469,22.028,"admin1","adm1:ind:in-cg",0,10.76,80.261,17.776,84.353,24.14],
 "Chiba_(city)":[140.158,35.322,"admin1","adm1:jpn:jp-12",0,40,139.753,34.9,140.88,36.08],
@@ -4718,7 +4719,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"dc294282a69410bd","counts":
 "Yekaterinburg":[60.598,56.852,"city",0,0,0],
 "Yellow_River":[119.162,37.763,"coord",0,0,0],
 "Yellow_Sea":[122.958,34.685,"sea",0,0,0],
-"Yellowstone_National_Park":[-110.5,44.6,"coord",0,0,0],
+"Yellowstone_National_Park":[-110.828,44.46,"coord",0,0,0],
 "Yellowstone_River":[-103.982,47.978,"coord",0,0,0],
 "Yemen":[45.87,15.33,"country","adm0:yem",0,5.93,42.55,12.13,54.54,19],
 "Yenisei":[82.667,71.833,"coord",0,0,0],
