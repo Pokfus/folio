@@ -1147,34 +1147,34 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | National security law | passed 30 June 2020 | CRS (`cnh-689`) |
 | Belt and Road Initiative (its data section) | Land route: 7 September 2013; Sea route: 3 October 2013; Action plan: 28 March 2015; Members: Over 150 countries by June 2023, Beijing says | the card’s sources (`cnh-690`) |
 | Belt and Road | belt 7 September 2013, Astana; road 3 October 2013, Jakarta; plan 28 March 2015; Party constitution 24 October 2017 | speeches; NDRC; ANU Press (`cnh-690`) |
-| Government-General of Taiwan (its data section) | Ceded: 17 April 1895; Decree powers: March 1896; Civilian head: October 1919; Ended: 1945 | the card’s sources (`cnh-691`) |
+| Government-General of Taiwan (its data section) | Ceded: 17 April 1895; Decree powers: March 1896; Civilian head: 29 October 1919, Den Kenjirō; Ended: 25 October 1945 | the card’s sources (`cnh-691`) |
 | Taiwan transferred to Japan | 2 June 1895 by document off Keelung | Takekoshi 12–14 (`cnh-691`) |
 | Den Kenjirō takes office | 29 October 1919 | Goto 2012, 530 (`cnh-691`) |
 | Musha | 27 October 1930 | Barclay 2021 (`cnh-691`) |
-| Retrocession Day (its data section) | Surrender: 25 October 1945; Holiday restored: 28 May 2025 | the card’s sources (`cnh-692`) |
+| Retrocession Day (its data section) | Surrender: 25 October 1945; Holiday law: 28 May 2025; Beijing’s day: voted 24 October 2025 | the card’s sources (`cnh-692`) |
 | Retrocession Day named | 1946 by the ROC government | Office of the President 2011 (`cnh-692`) |
 | Commemoration Day of Taiwan’s Restoration | voted 24 October 2025 | Xinhua (`cnh-692`) |
-| February 28 incident (its data section) | Spark: 27 February 1947; Uprising: 28 February 1947; Troops landed: 8 March 1947; Purge ended: 16 May 1947 | the card’s sources (`cnh-693`) |
+| February 28 incident (its data section) | Spark: 27 February 1947; Revolt spread: 28 February 1947; Troops landed: 8 March 1947; Death toll: 18,000 – 28,000 by one official estimate; disputed | the card’s sources (`cnh-693`) |
 | February 28 incident | spark 27 February, landing 8 March, purge ended 16 May 1947 | Memorial Foundation of 228 (`cnh-693`) |
 | Lee Teng-hui’s apology | 1995 | Shih 2014 (President Lai’s 2026 speech puts a first apology in 1996) (`cnh-693`) |
-| White Terror (its data section) | Dated: 1949 – 1987; Also dated: 1949 – 1992; Rebellion act: 21 June 1949; Compensation act: 17 June 1998 | the card’s sources (`cnh-694`) |
+| White Terror (its data section) | Period: 1949 – 1987, or to 1992 by another count; Rebellion law: in force 21 June 1949; Compensation: rules of 17 June 1998; Victims: About 20,000 to 140,000, by differing counts | the card’s sources (`cnh-694`) |
 | White Terror | 1949–1987; to 1992 by the National Human Rights Museum; 1948–1991 on the government’s portal | Li; NHRM; taiwan.gov.tw (`cnh-694`) |
 | Statutes for the Punishment of Rebellion | passed 24 May, in force 21 June 1949, ended 22 May 1991 | NHRM (`cnh-694`) |
-| Martial law in Taiwan (its data section) | Declared: 20 May 1949; Lifted: 15 July 1987 | the card’s sources (`cnh-695`) |
+| Martial law in Taiwan (its data section) | Declared: 19 May 1949; Lifted: 15 July 1987; Outlying islands: until 6 November 1992 | the card’s sources (`cnh-695`) |
 | Martial law in Taiwan | promulgated 19 May, in force 20 May 1949; proclaimed ended 14 July, lifted 15 July 1987 | NHRM; Taiwan Communiqué 31 (`cnh-695`) |
 | Kinmen and Matsu | last day 6 November 1992, so free of it from 7 November | redress Act (`cnh-695`) |
-| Taiwan Miracle (its data section) | Land reform: 1949 – 1953; Aid: 1951 – 1965 | the card’s sources (`cnh-696`) |
+| Taiwan Miracle (its data section) | Land reform: 1949 – 1953; US aid: 1951 – 1965; Growth: 8.8% a year, 1953 – 1986 | the card’s sources (`cnh-696`) |
 | Taiwan aid | obligations ended 30 June 1965 | Jacoby evaluation (`cnh-696`) |
 | Kaohsiung Export Processing Zone | opened 3 December 1966 | UNIDO paper (`cnh-696`) |
-| Wild Lily student movement (its data section) | Sit-in: 16 – 22 March 1990; Conference: 28 June – 4 July 1990; Seniors retired: 31 December 1991; Direct vote: March 1996 | the card’s sources (`cnh-697`) |
+| Wild Lily student movement (its data section) | Sit-in: 16 – 22 March 1990; Conference: 28 June – 4 July 1990; Old Assembly: Its members retired by 31 December 1991; Direct vote: March 1996 | the card’s sources (`cnh-697`) |
 | J.Y. Interpretation No. 261 | 21 June 1990 | Kuo and Chen (`cnh-697`) |
 | National Affairs Conference | 28 June – 4 July 1990 | Taiwan Communiqué 45 (`cnh-697`) |
-| Cross-Strait relations (its data section) | Divided: December 1949; First summit: April 1993; Talks resumed: June 2008; Links cut: June 2016 | the card’s sources (`cnh-698`) |
+| Cross-Strait relations (its data section) | Divided: December 1949; Koo–Wang talks: 27 – 29 April 1993; Thaw: 2008 – 2016 | the card’s sources (`cnh-698`) |
 | Koo–Wang talks | 27 – 29 April 1993, Singapore | Ma Ying-jeou, 2012 (`cnh-698`) |
 | Ma–Xi meeting | 7 November 2015, Singapore | Office of the President (`cnh-698`) |
-| Taiwanese identity (its data section) | Series begins: 1992; Latest reading: June 2026 | the card’s sources (`cnh-699`) |
+| Taiwanese identity (its data section) | Martial law ends: 1987; Taiwanese only: 17.6% in 1992, 63.1% in June 2026; Both: 46.4% in 1992, 30.7% in June 2026; Chinese only: 25.5% in 1992, 2.5% in June 2026 | the card’s sources (`cnh-699`) |
 | Taiwan identity survey (NCCU) | June 2026: 63.1 / 30.7 / 2.5 | Election Study Center (`cnh-699`) |
-| political status of Taiwan (its data section) | Declared: 1943; Peace signed: 8 September 1951; Peace in force: 28 April 1952; Seat changed: 25 October 1971 | the card’s sources (`cnh-700`) |
+| political status of Taiwan (its data section) | Cairo statement: 1 December 1943; Peace treaty: 8 September 1951, in force 28 April 1952; UN seat: 25 October 1971 | the card’s sources (`cnh-700`) |
 | Cairo Declaration | text 26 November, released 1 December 1943 | FRUS d343 (`cnh-700`) |
 
 ## The imperial state, society and the peoples (the eighth hundred)
