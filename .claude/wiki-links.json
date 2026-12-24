@@ -37961,17 +37961,11 @@
   },
   "rm-624": {
    "answer": "Gothic sack of Rome",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Sack of Rome (410)",
-    "Sack of Rome (455)",
-    "Sack of Rome (546)",
-    "Siege of Rome (537–538)",
-    "History of Rome"
-   ]
+   "title": "Sack of Rome (410)",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-625": {
    "answer": "Crossing of the Rhine",
@@ -38082,17 +38076,11 @@
   },
   "rm-649": {
    "answer": "legionary pay",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Legionary",
-    "Roman legion",
-    "Cohort (military unit)",
-    "Pay (Roman army)",
-    "Roman Empire"
-   ]
+   "title": "Pay (Roman army)",
+   "url": "https://en.wikipedia.org/wiki/Pay_(Roman_army)",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "rm-650": {
    "answer": "military diploma",

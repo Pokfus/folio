@@ -34242,13 +34242,25 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     "geo-asia", "geo-africa", "geo-north-america", "geo-south-america", "geo-oceania", "geo-states",
     "psych", "bio", "paleo", "astro", "econ",
   ]);
-  const sparkStudyPath = (id) => "spark/study/" + (SPARK_STUDY_ART.has(id) ? id : "book") + ".webp";
+  function sparkStudyPaths(id) {
+    const file = (SPARK_STUDY_ART.has(id) ? id : "book") + ".webp";
+    const path = (layer) => "spark/study/" + layer + "/" + file;
+    return { phone: path("phone"), tablet: path("tablet"), desktop: path("desktop"), subject: path("subject") };
+  }
   function sparkStudyArt(pile) {
     // A subdeck belongs to its collection. A folded personal group can contain several.
     const collection = isGroupId(pile.firstEntry)
       ? cardCollectionRoot(pile.ids[0])
       : rootCollectionOf(NODE_BY_ID[pile.firstEntry]);
-    return "url(" + sparkStudyPath(collection && collection.id) + ")";
+    // Let the browser switch scenery on rotation. The subject fits independently
+    // so the title or the extra lines on an empty day can never crop it.
+    const art = sparkStudyPaths(collection && collection.id);
+    return `<picture class="study-scene" aria-hidden="true">
+        <source media="(max-width:640px)" srcset="${art.phone}">
+        <source media="(max-width:980px)" srcset="${art.tablet}">
+        <img src="${art.desktop}" alt="">
+      </picture>
+      <img class="study-subject" src="${art.subject}" alt="">`;
   }
   // Spark's first visit offers the same no-progress samples as Try ten in Collections.
   // Read names and sizes from the live tree, including any edits made on this device.
@@ -35286,7 +35298,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
          limits, Skip today, colour), but the banner starts no session since the Start button went and no
          other control reaches the pooled review, so the sheet set options nothing could use. With nothing
          to open, the tab stop went too; the role and label stay so the group still names itself. */
-      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())}${spark ? ";--illustration:" + sparkStudyArt(pile) : ""}">${rvBannerInner(pile)}</div>`;
+      : `<div class="banner rv-banner${reviewDone ? " done" : ""}${reviewWon ? " won" : ""}" id="b-review" role="group" aria-label="${REVIEW_TITLE}" style="--tile:${esc(reviewHue())}">${rvBannerInner(pile)}</div>`;
     /* THE BANNER REDRAWS WHEN A ROW IS FOLDED (Oct 2026, on request): its figures are the figures on screen
        (listPiles), and a fold changes which those are without rebuilding the page. The element itself is
        kept — the tour points at it — and only what is inside is replaced.
@@ -35296,7 +35308,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const rb = root.querySelector("#b-review"), rg = root.querySelector(".review-group");
       if (!rb || rb.classList.contains("hero")) return;
       const p = listPiles(), st = rvState(p);
-      if (spark) rb.style.setProperty("--illustration", sparkStudyArt(p));
       rb.innerHTML = rvBannerInner(p);
       rb.querySelectorAll(".xp[data-pct]").forEach((x) => { const f = x.querySelector(".xp-fill"); if (f) f.style.width = x.dataset.pct + "%"; });
       rb.classList.toggle("done", st.done); rb.classList.toggle("won", st.won);
@@ -35304,7 +35315,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     function rvBannerInner(pile) {
       const pileN = pile.nw + pile.lr + pile.rv, st = rvState(pile);
-      return `${doneMarkHTML(st.done, st.won)}
+      return `${spark ? sparkStudyArt(pile) : ""}${doneMarkHTML(st.done, st.won)}
           ${/* The big gold numeral is GONE (Aug 2026, on request), and `pileBadgeMarkup` with it. It
                 carried the day's whole pile and nothing on the banner said so — the three counts below it
                 already break the same total into New / Learning / Review, which is the answer a reader is
@@ -38480,7 +38491,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const shell = await offlineShellFiles();
       await ensureCardExtra(ids);                    // the pictures are named in the heavy half
       const list = [...new Set([...extras, offlineUrl("glossary-extra.js"), offlineUrl("glossary-sources.js"),
-        ...shell, offlineUrl(sparkStudyPath(c.id)), ...offlineImages(ids)])];
+        ...shell, ...Object.values(sparkStudyPaths(c.id)).map(offlineUrl), ...offlineImages(ids)])];
       st.total = list.length;
       onStep();
       const cache = await caches.open(OFFLINE_CACHE);
