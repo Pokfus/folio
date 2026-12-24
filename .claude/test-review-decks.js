@@ -139,19 +139,32 @@ const SETTINGS = {
     const fold = page.locator('.active-deck[data-review="egypt"] .dk-chev');
     await fold.waitFor();
     const art = () => page.locator("#b-review").evaluate(async (banner) => {
-      const style = getComputedStyle(banner);
-      const src = style.backgroundImage.match(/url\("([^"]*\/spark\/study\/([\w-]+)\.webp)"\)/);
-      if (!src || style.backgroundImage.includes("gradient") || !style.backgroundSize.includes("cover")) return "";
-      const image = new Image();
-      image.src = src[1];
-      await image.decode();
-      return image.naturalWidth >= 3 * image.naturalHeight ? src[2] : "";
+      const scene = banner.querySelector(".study-scene img"), subject = banner.querySelector(".study-subject");
+      // A resize changes the picture's current source on the next rendering pass.
+      await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      await Promise.all([scene.decode(), subject.decode()]);
+      const phone = innerWidth <= 640, layout = phone ? "phone" : innerWidth <= 980 ? "tablet" : "desktop";
+      const src = subject.currentSrc.match(/\/spark\/study\/subject\/([\w-]+)\.webp$/);
+      if (!src || !scene.currentSrc.endsWith("/spark/study/" + layout + "/" + src[1] + ".webp")) return "";
+      const box = banner.getBoundingClientRect(), art = subject.getBoundingClientRect();
+      const title = banner.querySelector(".review-title").getBoundingClientRect();
+      const counts = banner.querySelector(".meta").getBoundingClientRect();
+      if (!getComputedStyle(scene.parentElement, "::after").backgroundImage.startsWith("linear-gradient(to right,") ||
+          getComputedStyle(scene).objectFit !== "cover" || getComputedStyle(subject).objectFit !== "contain" ||
+          scene.clientWidth !== banner.clientWidth || scene.clientHeight !== banner.clientHeight ||
+          art.left < title.right || art.right > box.right || art.top < box.top || art.bottom > box.bottom ||
+          (phone ? art.bottom > counts.top : art.left < counts.right)) return "";
+      // Cover uses the larger scale, contain the smaller. Both must supply at least two pixels per CSS pixel.
+      const scale = (img, fit) => fit(img.clientWidth / img.naturalWidth, img.clientHeight / img.naturalHeight);
+      return scale(scene, Math.max) <= .5 && scale(subject, Math.min) <= .5 ? src[1] : "";
     });
     check("Spark passes a finished collection and follows Home's order", await art() === "geo-world");
     await fold.click();
     check("a subdeck with new cards brings back its collection's illustration", await art() === "egypt");
-    await page.setViewportSize({ width: 390, height: 844 });
-    check("the same panorama fills the whole phone banner", await art() === "egypt");
+    for (const width of [981, 980, 768, 641, 640, 320, 390]) {
+      await page.setViewportSize({ width, height: 844 });
+      check("Spark fits the high-resolution scene and keeps Egypt clear of the counts at " + width, await art() === "egypt");
+    }
     await fold.click();
     check("folding the deck restores the next illustration on the phone", await art() === "geo-world");
     for (const [id, next] of [["geo-world", "astro"], ["astro", "book"]]) {
