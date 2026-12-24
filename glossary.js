@@ -21678,7 +21678,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Panic_of_1873": "1873",
 "Slaughter-House_Cases": "1873",
 "Compromise_of_1877": "1877",
-"Reconstruction_Era_National_Historical_Park": "2017",
+"Reconstruction_Era_National_Historical_Park": "Monument 2017; park 2019",
 "Gilded_Age": "c. 1870–1900",
 "Andrew_Carnegie": "1835–1919",
 "Standard_Oil": "1870–1911",
@@ -24701,7 +24701,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Sharecropping": "1865 – mid-20th century",
 "Civil_Rights_Act_of_1866": "1866",
 "Fourteenth_Amendment_to_the_United_States_Constitution": "1868",
-"White_League": "1874–1877"
+"White_League": "1874–1877",
+"Redeemers": "1869 – 1877",
+"Lost_Cause_of_the_Confederacy": "From 1866",
+"Dunning_School": "Early 20th century"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47117,8 +47120,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Compromise_of_1877": ["event","politics","history","united states"],
 "Redeemers": ["institution","politics","history","united states"],
 "Lost_Cause_of_the_Confederacy": ["concept","history","memory","civil war","united states"],
-"Dunning_School": ["concept","history","historiography","united states"],
-"Reconstruction_Era_National_Historical_Park": ["place","history","memory","south carolina","united states"],
+"Dunning_School": ["concept","history","historiography","reconstruction","united states"],
+"Reconstruction_Era_National_Historical_Park": ["place","history","reconstruction","south carolina","united states"],
 "Gilded_Age": ["era","history","economics","united states"],
 "Technological_and_industrial_history_of_the_United_States": ["era","history","economics","technology","united states"],
 "Andrew_Carnegie": ["person","history","business","philanthropy","united states"],
