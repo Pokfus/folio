@@ -1051,7 +1051,7 @@
     "us-682": ["Pacific_Ocean"], "us-683": ["Henry_Clay"], "us-684": ["Henry_Clay"], "us-685": ["Mount_Ida"], "us-686": ["New_York_City"], "us-690": ["Milan"],
     "us-691": ["Crop"],
     "us-695": ["Bernard_Montgomery"],
-    "us-697": ["Federation"], "us-698": ["Florence"], "us-699": ["Malta"], "us-700": ["Terence"],
+    "us-696": ["Helen_of_Troy"], "us-697": ["Federation"], "us-698": ["Florence"], "us-699": ["Malta"], "us-700": ["Terence"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
