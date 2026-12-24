@@ -19756,7 +19756,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Recipes_from_the_Garden_of_Contentment": "1792",
 "Champa_rice": "1012",
 "The_Classic_of_Tea": "c. 780 CE",
-"Mandarin_square": "1391–1912",
+"Mandarin_square": "1391 – 1912",
 "City_Wall_of_Nanjing": "1366",
 "Ward-and-market_system": "c. 636 CE",
 "1953_Chinese_census": "1953 – 1954",
