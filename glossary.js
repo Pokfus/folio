@@ -24695,7 +24695,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Muqaddimah": "1377",
 "Nanjing_Massacre": "13 December 1937 – February 1938",
 "Sino-Soviet_split": "1956–1989",
-"Hall_of_Supreme_Harmony": "1420"
+"Hall_of_Supreme_Harmony": "1420",
+"Altan_Khan": "1507 or 1508 – 1582"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
