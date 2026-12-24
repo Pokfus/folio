@@ -4497,24 +4497,14 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     over — so the chest count and the words announcing it cannot come apart. A reader's FIRST sweep still
     pays the Clean Sweep badge's chest on top of these three, which is right rather than a double count:
     the badge can never be earned again.
-  · **THE PLAY CHEST IS CLAIMED, NOT GRANTED** (`playChestReady` / `claimPlayChest` / `sweepRowHTML` /
-    `.sweep-row`): the other three fire from inside something the reader has just done, where the ninth
-    game may be finished several routes away from the home page. `claimPlayChest()` stamps the day BEFORE
-    calling `grantChest()`, so a double press cannot pay twice. **The order in the click handler is
-    load-bearing**: claim, then `renderInPlace()`, and THEN `openChestPop()` — a repaint after the overlay
-    is up would close it. The meter is a MINIATURE of the grid below it, nine bars in `DAILY_GAMES` order,
-    and locked it is a real `<button disabled>` wearing `LOCK_SVG` rather than a div promoted later.
+  · **The daily games chest** appears in `chestBannerHTML` when `playChestReady()` is true.
+    `wireChestBanner` calls `claimPlayChest` before repainting and opening the chest. This keeps
+    a second press from granting it twice and keeps the repaint from closing the overlay.
   · **A GAME'S "PLAYED TODAY" IS `gamePlayedToday(key)` AND NOTHING ELSE** — two tiles read a legacy field
     that is the same answer by a different route for most of the day and NOT the same answer at the seam,
     so the meter and the tiles could disagree about which of nine had been played, which is exactly the
     arithmetic a meter exists to make checkable.
-  · **A CHEST MAY ALSO HOLD A THEME**. Every tenth chest (`THEME_EVERY`) carries a collectible theme
-    while any are still locked. Folio and Spark are free. **`themeGrandfather` is the part not to remove** — a
-    theme already worn is written into the register, once, or the change would silently strip five of the
-    six from every existing reader. `setTheme` is the gate and stays one as a backstop. **BUT THE THEME
-    ROW ITSELF IS ALWAYS DRAWN**, listing only what the reader owns: hiding the whole section took the
-    feature off the page, and **the state belongs in the COPY, not in whether the row exists** — a
-    sentence can be right in every state; a hidden row is right in one.
+  · Chests award artefacts, then curator’s marks. Past theme unlocks remain in saves.
   · **THE PLATE IS ONE BUILDER** (`artefactPlateHTML` + `wireArtefactPlate`), used by the reader's overlay
     and by the admin preview alike — a preview written from a second copy of the markup drifts silently.
     **THE SHOWCASE IS FOUR** (`SHOWCASE_MAX`), filtered on the way OUT so a retired artefact leaves no slot
@@ -4674,18 +4664,6 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
     `Diwan_(poetry)`) needs a `g` hand link because such a key never claims its bare name. The gaps with no term
     (no Wikipedia article) are listed with reasons in `test-daily-quote-gloss.js`. Re-run after touching
     `wireDailyQuote`, `dqCaptionGloss` or a quote's caption: `node .claude/test-daily-quote-gloss.js`.
-  · **A PERFECT MINIGAME TURNS ITS PIP GOLD** (`sweepRowHTML`, `.sw-chip.won`). The meter's nine pips said
-    played-or-not where the tile above says played, won or neither, so the two disagreed about the day;
-    the aria-label names how many were perfect, a colour being no answer for a reader who cannot see it.
-  · **A TABLET AND A PHONE GET A RAIL, NOT THE 3×3** (`sweepRowHTML`'s `.sweep-rail`, the two `.games-sec`
-    breakpoint blocks in `styles.css`; Oct 2026, on request, chosen from six rendered designs for each in
-    `docs/mockups/chest-meter-designs/`). The miniature mirrors the DESKTOP's three-across grid; the tiles go
-    two to a row below 1024px and one to a row below 640px, so there it mirrored nothing. The rail is ONE
-    markup rendered always and swapped by CSS — glyph discs in a card on a tablet (T4), bare segments across
-    the row on a phone (P4) — so there is still one `#sweepChest` button and one click handler; the discs
-    read their hue from `GAME_HUE`, the same map the tiles are painted from. **Keep the rail's steps in
-    `DAILY_GAMES` order and keep `.sweep-rail` display:none above 1024px**: two meters on one page is the
-    arithmetic the meter exists to make checkable, twice.
   · **THE TUTORIAL NO LONGER CALLS FOLIO A HISTORY SITE** (`TOUR_STEPS[0]`, `PAGE_META.home`, and the
     three matching strings in `index.html`, which are the static baseline a link-preview crawler reads).
     **And it no longer BLURS what it is pointing at**: `.folio-tour`'s backdrop filter dimmed the whole
@@ -6324,21 +6302,7 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   the pointer-capture retargeting that made a real finger unable to fire the tap toggle at all, the video
   regexes as a security boundary, the alt-text reasoning, the dead-link treatment, the gate's four
   surfaces in full, and the profile-photo cropper's own five decisions.
-- **Themes (6):** folio, synth, arcade, academy, marble, gazette — each light + dark, tokens **hex-only**
-  (the canvas globe parses and blends them). **Seven themes were REMOVED on request** (atlas, press, bloom,
-  tide, scroll, grove, dynasty), and clay and garden with them; a saved selection of one falls back to folio
-  via the `THEMES` whitelist. **Don't reintroduce them, and read `THEMES` rather than quoting a count.**
-  **The NAME Scroll came back (2026-12-19, on request) as a NEW theme** — a medieval fantasy RPG interface (parchment
-  in gilt frames, bevelled plaque buttons, Cinzel capitals; torchlit leather at night); its block, with the reasoning, is
-  the last in styles.css. Nothing of the retired "scroll" was reused.
-  **Collection banners and all theme decorations are STATIC — no animated patterns** (removed on request).
-  Themes register in `THEMES` plus the `THEME_OPTS` picker table, **both at module scope beside each other**
-  since the chest overlay, the friends list and the admin tab all draw a theme. **`FREE_THEMES` includes
-  Spark (default) and Folio.** All other choices are collectible (see `docs/reliquary.md`). **The one a reader
-  wears is SYNCED, on `profiles` rather than in the progress blob** (`S.theme`, `themePushSoon`, schema
-  section 14): `progress` is RLS-scoped to its owner, so a friends list would have to pull every friend's
-  whole blob to read one string, where `profiles` is readable by any signed-in user. `themeSyncMissing`
-  turns a 400/404 into silence — **a later schema block is never a prerequisite.**
+- **Spark** is the only theme. `applyTheme` normalises old saves. Keep light and dark modes, high contrast and text size independent.
 - **Text size** (**Settings → Appearance → Text size**, `FONT_SIZES` / `setFontSize` /
   `S.settings.fontSize`): **very small / small / medium / large / very large**, written by `applyTheme` as
   `body[data-fs]` — so it is re-applied on every `render()` and at boot with no call site of its own — and
@@ -7877,20 +7841,6 @@ the Heightmap legend toggle / zoom, not `DATA_BUNDLES`.
   page is THIS machine's `Intl` time zone and browser language, both labelled as such and neither sent
   anywhere.
   **📖 `docs/admin-editor.md` — READ BEFORE ADDING A TAB TO THE ADMIN AREA OR A FIGURE TO THE DASHBOARD.**
-- **Admin → Themes: who wears what (Aug 2026, on request).** `adminRenderThemes` / `themeLoadUsage`, a
-  seventh tab taking the admin area over the way the Dashboard, Quotes, Artefacts, Timeline and Feedback do
-  (`themes-mode`, the same hide list, the same ≤860px panel-cap exception, and olive `#6d8f1f` for its own
-  colour pair).
-  **THE QUESTION THE DATABASE CAN ANSWER IS WHO WEARS ONE, and that is why the column is on `profiles`.**
-  `profiles.theme` is public to any signed-in user, so an editor can count it, where a reader's own
-  `S.themes` register lives in `progress` and RLS keeps it private — **so there is no figure here for how
-  many people have UNLOCKED a theme without wearing it, and the panel says so rather than leaving a gap to
-  be read as a zero.** One `count=exact` request per theme plus a total, which needs no paging.
-  **A DATABASE WITHOUT SECTION 14 SAYS SO AND NAMES THE BLOCK**, exactly as the publish path does for the
-  deck-colour column: PostgREST answers 400/404 on a column that does not exist, which the loader turns into
-  a `missing` flag rather than an error, and every account simply presents itself in the default meanwhile.
-  **The live project HAS run it** (Sep 2026), so a `missing` flag there is a fault rather than a block to ask
-  for — the degradation is for a fresh database, and that is the state to keep it working in.
 - **ONE DECK PER CARD (Aug 2026, on request).** The card editor's deck picker was checkboxes — a card could be
   cross-listed into any number of decks with one set of scheduling. Nothing shipped ever used it (all 119 cards
   sit in exactly one deck) and it made "which deck is this card in" a question with no single answer, which the
@@ -9567,7 +9517,7 @@ division-capital city tier are inert dead code.
   · `node .claude/test-artefacts.js` — **THE RELIQUARY, the collection banners, and the two colour swaps
     that went with them** (Aug 2026). **Re-run after touching the `THE RELIQUARY` block,
     `artefactPlateHTML` / `openCollectionWin` / `wireReliquary`, `rollChestItem` / `spendChest` /
-    `claimTheme` / `unlockTheme` / `themeGrandfather` / `THEME_DROP` / `THEMES` / `ACHIEVEMENTS` /
+    `claimMark` / `ACHIEVEMENTS` /
     `progStats`, `artefacts.js`, `COLLECTION_ICON` / `deckProgMarkup` / `addActive`,
     `serializeArtefacts`, `PAGES.reliquary` / `RELIQ_SORTS` / `artefactYear` / `reliquaryHTML`'s `entry`
     option, or the `--newterm` / `--rar-*` tokens.**

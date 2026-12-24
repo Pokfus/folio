@@ -44,7 +44,7 @@ before changing the thing it names.
 | `source-footnotes.md` | The citation apparatus on all four surfaces — markers, numbering, the fold. |
 | `study-records.md` | Flags, Set due date, Forget, the card browser, the per-review log and the statistics. |
 | `media.md` | Pictures and clips on cards and terms — the frame, the viewer, the source gate. |
-| `reader-settings.md` | Themes, text size, motion, contrast, units, spelling, i18n, sound, the dormant TTS; the Settings page as compacted (Nov 2026). |
+| `reader-settings.md` | Spark, text size, motion, contrast, units, spelling, i18n, sound, the dormant TTS; the Settings page as compacted (Nov 2026). |
 | `chrome-navigation.md` | Repaints, page transitions, the phone swipe, the walkthrough and coach marks. |
 | `home-page.md` | The home page's running order, the daily quote, the review banner. |
 | `study-page.md` | The study page's furniture — the grade bar and its fold, undoing a grade, the phone's gloss popup. |
@@ -53,7 +53,7 @@ before changing the thing it names.
 | `changelog-and-version.md` | The changelog's and the version line's own reasoning — the length rules, the title ceiling, what belongs in it and what does not. |
 | `collections-page.md` | The Collections page — the tab bar, the declared sections, the Planned fold, the shelf rows and their size figures. |
 | `whiteboard.md` | The floating marker — the fling, the snap home, the pass-through, the stylus split. |
-| `reliquary.md` | Artefact chests, collectible themes, the showcase, the collector's badges. |
+| `reliquary.md` | Artefact chests, the showcase, the collector's badges. |
 | `card-difficulty.md` | The 1–5 rating, the community rating, and `undatable`. |
 | `map-cards.md` | The geography format — a shape on a globe as the question. |
 | `family-trees.md` | `families.js` (one shared graph per family) and the card's `family` pointer — the Family explorer on god, hero and ruler cards (`cardFamilyHTML`, `famMount`). |

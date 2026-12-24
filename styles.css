@@ -357,30 +357,6 @@ body:not(.night)::before{
 a{color:var(--indigo-bright);}
 ::selection{background:rgba(110,127,196,.18);}
 .night ::selection{background:rgba(166,180,240,.22);}
-/* DEFAULT THEME SIGNATURE — the opal (Sep 2026, on request: "replace the default Folio theme with the
-   Opalite theme, which should be renamed to Folio"). What used to sit here was a bookbinder's ribbon, a
-   hairline of indigo → vermilion → gold under the nav, and it went with the palette it belonged to: the
-   default's signature is now the stone's, which is the iridescence below and the cabochon corners with it.
-   THE IRIDESCENCE IS THE POINT: the ground shifts through the whole opal spectrum rather than sitting on
-   one hue, which is what separated this from Amethyst when it was a gemstone theme. Static, like every
-   other theme's ambient.
-   ⚠ IT MUST STAY BELOW `body:not(.night)::before`. Both selectors are (0,1,2) — an attribute and a `:not`
-   weigh the same — so this wins on SOURCE ORDER alone, and moving it above that rule silently gives the
-   default back the four-blob gradient it is replacing. */
-body[data-theme="folio"]::before{
-  background:linear-gradient(135deg,#F4F0FB 0%, #EAF3FB 22%, #EFF8F2 44%, #FBF3F7 68%, #F2EFFC 100%);
-  opacity:1; filter:none;
-}
-body[data-theme="folio"].night::before{
-  background:linear-gradient(135deg,#181630 0%, #101C2A 24%, #0F1F1E 48%, #23142A 72%, #14122A 100%);
-}
-/* the roundest corners on the shelf — an opal is a cabochon, never faceted */
-body[data-theme="folio"] .card, body[data-theme="folio"] .collection,
-body[data-theme="folio"] .study-card, body[data-theme="folio"] .banner,
-body[data-theme="folio"] .game-tile, body[data-theme="folio"] .placard{border-radius:20px;}
-body[data-theme="folio"] .btn, body[data-theme="folio"] .grade{border-radius:999px;}
-body[data-theme="folio"] .page-head h1{font-family:var(--display); font-weight:700; letter-spacing:-.01em;}
-
 /* utility eyebrow */
 .eyebrow{
   font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.2em;
@@ -966,8 +942,6 @@ body.night .banner{
 /* the review banner is a bigger surface, so its mark is too — the ribbon's own pair of sizes, one line up */
 .review-group .banner .gt-check{top:12px; right:12px; width:25px; height:25px;}
 .review-group .banner .gt-check svg{width:14px; height:14px;}
-body[data-theme="arcade"] .gt-check{border-radius:0; box-shadow:none; border:2px solid var(--ink);}
-body[data-theme="gazette"] .gt-check{box-shadow:none;}
 /* A PERFECT SCORE IS A GOLD WAX SEAL (Aug 2026, on request), stamped in the corner the check sits in.
    THE SHAPE IS A CLIP-PATH AND NOT A BORDER-RADIUS, because what makes a wax seal read as one at 24px is
    the FLUTED RIM — the scalloped edge a seal press leaves — and a rounded rectangle cannot have one at any
@@ -1005,9 +979,6 @@ body[data-theme="gazette"] .gt-check{box-shadow:none;}
 .review-group .banner{position:relative;}
 .review-group .banner .gt-seal{top:11px; right:11px; width:29px; height:29px;}
 .review-group .banner .gt-seal-face svg{width:16px; height:16px;}
-/* arcade squares every mark off and outlines it in ink; the gazette prints flat, so the wax loses its lift */
-body[data-theme="arcade"] .gt-seal{clip-path:none; border:2px solid var(--ink); filter:none;}
-body[data-theme="gazette"] .gt-seal{filter:none;}
 /* ---------- A PLAYED TILE WEARS ITS STATE (Sep 2026, on request: "implement design 8, but make the
    colour of the card's background gradient + left bar gold or green accordingly") ----------
    Design 8 of eight rendered alternatives, chosen from images: NO BAND AND NO BADGE — one very large
@@ -1474,19 +1445,6 @@ body.night .garch-tag{color:#f0b46a;}
 /* NOTE: collection banners are deliberately STATIC — no drifting motifs, no animated pattern layers
    (a motif-drift system lived here once and was removed on request; don't reintroduce it). */
 .collection-row > .collection-main, .collection-row > .collection-actions, .collection-row > .coll-ic{position:relative; z-index:1;}
-/* Default (folio) theme — the opal: the hue SHIFTS rather than fading, the play of colour being the whole
-   of the stone. This replaced the old default's "bookplate" (a wash of the collection's hue into the card
-   under a fine inner rule) when Opalite became the default; the inner rule went with it, a cabochon having
-   no facet to draw. A theme MUST override `.collection-deco` — the base rule washes the banner in its own
-   hue at 46–76%, which leaves the quiet text on it unreadable. */
-body[data-theme="folio"] .collection-deco{
-  background:linear-gradient(100deg, color-mix(in srgb,var(--coll-bg, #888) 17%, var(--card)) 0%,
-    color-mix(in srgb,var(--coll-bg, #888) 6%, var(--card)) 38%, color-mix(in srgb,#BFD9FF 22%, var(--card)) 68%, var(--card) 100%);
-}
-body[data-theme="folio"].night .collection-deco{
-  background:linear-gradient(100deg, color-mix(in srgb,var(--coll-bg, #888) 40%, var(--card)) 0%,
-    color-mix(in srgb,var(--coll-bg, #888) 16%, var(--card)) 40%, color-mix(in srgb,#3A4980 34%, var(--card)) 70%, var(--card) 100%);
-}
 /* the studied/total count sits in a small solid box so it stays legible over the colour wash */
 .collection-row .prog .count{background:var(--coll-bg, var(--card)); color:#fff; padding:2px 9px; border-radius:6px; box-shadow:0 0 0 1px rgba(0,0,0,.08);}
 .collection.placeholder{background:var(--paper-2); box-shadow:var(--shadow-sm);}
@@ -1748,6 +1706,7 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
 .info-bubble .ib-quiet{color:rgba(255,255,255,.62); font-size:calc(11px * var(--fs));}
 /* a bubble of short rows (the week's day) takes the width of its longest row, not the paragraph width */
 .info-bubble.ib-fit{width:auto; max-width:calc(100vw - 16px); white-space:nowrap;}
+.info-bubble.ib-progress{width:max-content; max-width:calc(100vw - 16px);}
 @keyframes ibIn{from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:none;}}
 /* WHERE THIS CARD STANDS, in the three colours the study bar's own counts use (Aug 2026, on request) —
    blue for a card never studied, red for one being learned, green for one up for review. It is a mark
@@ -3781,30 +3740,6 @@ table.ci-hist tr td:first-child{color:var(--ink-soft);}
 .friend-link{flex:1; min-width:0; display:flex; align-items:center; gap:11px; background:none; border:0; padding:4px; border-radius:9px; cursor:pointer; text-align:left; color:var(--ink);}
 .friend-link:not(.static):hover{background:var(--paper-2);}
 .friend-link.static{cursor:default;}
-/* A FRIEND'S BANNER IN THE THEME THEY WEAR (Aug 2026, on request — a theme is how an account presents
-   itself, not only a preference for its owner's own screen). It borrows the theme's own paper as a wash
-   and its accent as a left bar, and NOTHING ELSE: a nested `data-theme` would put that theme's whole
-   stylesheet — its fonts, its ornament, its chrome — onto a row inside a page drawn in the reader's own,
-   which is why the colours arrive as `--ft-*` custom properties instead.
-   The wash is a MIX toward the card rather than the paper colour flat, so a light theme worn by a friend
-   is still legible on a dark one and the row never fights `--ink`. `folio` is skipped outright: it is the
-   default everyone starts on, and washing every unthemed friend would say something the row does not
-   mean. */
-.friend-link[data-ftheme]:not([data-ftheme="folio"]){
-  background:color-mix(in srgb, var(--ft-p) 16%, var(--card));
-  box-shadow:inset 3px 0 0 var(--ft-a);
-  padding-inline-start:9px;
-}
-body.night .friend-link[data-ftheme]:not([data-ftheme="folio"]){background:color-mix(in srgb, var(--ft-a) 15%, var(--card));}
-.friend-link[data-ftheme]:not([data-ftheme="folio"]):not(.static):hover{background:color-mix(in srgb, var(--ft-p) 26%, var(--card));}
-body.night .friend-link[data-ftheme]:not([data-ftheme="folio"]):not(.static):hover{background:color-mix(in srgb, var(--ft-a) 24%, var(--card));}
-/* the same treatment one size up, on the profile box a friend's page opens with */
-.profile.friend-profile[data-ftheme]:not([data-ftheme="folio"]){
-  background:color-mix(in srgb, var(--ft-p) 20%, var(--card));
-  border-inline-start:5px solid var(--ft-a);
-}
-body.night .profile.friend-profile[data-ftheme]:not([data-ftheme="folio"]){background:color-mix(in srgb, var(--ft-a) 16%, var(--card));}
-.ft-wearing{color:var(--ink-faint);}
 .monogram.sm{width:38px; height:38px; border-radius:11px; font-size:calc(16px * var(--fs));}
 /* profile photo variant of the monogram + the change-photo button on the account page */
 .monogram.has-img{background:var(--paper-2); overflow:hidden; padding:0;}
@@ -3839,10 +3774,7 @@ body.night .profile.friend-profile[data-ftheme]:not([data-ftheme="folio"]){backg
 /* artefacts-mode: the chest pool takes over the admin area, exactly as the four above do */
 .admin.artefacts-mode .admin-tree,.admin.artefacts-mode .admin-side-foot,.admin.artefacts-mode .admin-collapse,.admin.artefacts-mode .admin-editor,.admin.artefacts-mode .admin-search,.admin.artefacts-mode .alt-right,.admin.artefacts-mode .alt-right-gloss,.admin.artefacts-mode .admin-sel-bar,.admin.artefacts-mode .admin-resizer{display:none;}
 .admin.artefacts-mode .admin-list{width:auto; flex:1; border-right:0;}
-/* themes-mode: the theme collection takes over the admin area, exactly as the five above do */
-.admin.themes-mode .admin-tree,.admin.themes-mode .admin-side-foot,.admin.themes-mode .admin-collapse,.admin.themes-mode .admin-editor,.admin.themes-mode .admin-search,.admin.themes-mode .alt-right,.admin.themes-mode .alt-right-gloss,.admin.themes-mode .admin-sel-bar,.admin.themes-mode .admin-resizer{display:none;}
-.admin.themes-mode .admin-list{width:auto; flex:1; border-right:0;}
-.admin.feedback-mode .admin-side,.admin.timeline-mode .admin-side,.admin.dash-mode .admin-side,.admin.quotes-mode .admin-side,.admin.artefacts-mode .admin-side,.admin.themes-mode .admin-side{background:transparent; border-right:0;}
+.admin.feedback-mode .admin-side,.admin.timeline-mode .admin-side,.admin.dash-mode .admin-side,.admin.quotes-mode .admin-side,.admin.artefacts-mode .admin-side{background:transparent; border-right:0;}
 
 /* ---------- Admin → Quotes: the home page's daily quote (Aug 2026, on request) ----------
    A list in RUNNING ORDER rather than array order — the order is solved from the pool, so where a quote
@@ -3944,15 +3876,6 @@ body.night .profile.friend-profile[data-ftheme]:not([data-ftheme="folio"]){backg
 .df-n{overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-family:var(--mono); font-size:calc(10.5px * var(--fs)); color:var(--ink);}
 .df-b,.df-t,.df-ms{font-family:var(--mono); font-size:calc(10.5px * var(--fs)); color:var(--ink-faint); white-space:nowrap;}
 .df-b{color:var(--ink-soft);}
-.thr-list{display:flex; flex-direction:column; gap:12px;}
-.thr{display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:12px;}
-.thr-mock{width:74px; flex:none;}
-.thr-mock .theme-mock{width:100%; height:auto; aspect-ratio:16/10;}
-.thr-locked .thr-mock{opacity:.55; filter:saturate(.55);}
-.thr-name{font-family:var(--display); font-size:calc(14px * var(--fs)); color:var(--ink); display:flex; align-items:baseline; gap:8px; flex-wrap:wrap;}
-.thr-kind{font-family:var(--sans); font-size:calc(10px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint);}
-.thr-tag{font-family:var(--sans); font-size:calc(11.5px * var(--fs)); color:var(--ink-faint); margin:2px 0 6px;}
-.thr-n{font-family:var(--mono); font-size:calc(11px * var(--fs)); color:var(--ink-soft); white-space:nowrap;}
 .tl-intro{font-family:var(--serif); font-size:calc(14px * var(--fs)); line-height:1.6; color:var(--ink-soft); margin-bottom:20px;}
 .tl-file{display:inline-flex; align-items:center; gap:12px; cursor:pointer;}
 .tl-file-btn{font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.05em; text-transform:uppercase; color:var(--ink); background:var(--card); border:1px solid var(--rule); border-radius:8px; padding:9px 14px; transition:border-color .15s var(--ease);}
@@ -4183,7 +4106,7 @@ body.night .sc-pip.on{background:var(--gold-n); border-color:var(--gold-n);}
 /* The cards used to be a 620px column hard-left inside the 800px stage, so a heading that spanned the whole
    width sat over content that stopped 180px short and the page read as half-drawn. They now FILL the stage —
    which keeps their left edge under the heading's, where centring the column would not have — and pair up
-   into two columns once there is room for two. The wide ones (the theme picker, and the danger zone, which
+   into two columns once there is room for two. The wide ones (Appearance and the danger zone, which
    should never sit quietly beside something else) span both. */
 .settings{display:grid; grid-template-columns:1fr; gap:14px; align-items:start;}
 /* THE TWO COLUMNS ARE EXPLICIT STACKS (Oct 2026, on a report: "on desktop the Settings page is formatted
@@ -5332,13 +5255,7 @@ canvas{-webkit-tap-highlight-color:transparent;}
   display:flex; align-items:center; gap:11px;
   /* the row wears its COLLECTION's identity hue (--coll-bg, set per row by PAGES.home from COLL_THEME —
      the same colour the Library banner uses), falling back to the review's bronze for a community deck or
-     the Card-of-the-day list, which belong to no collection.
-     THE MIX IS THE COLLECTION BANNER'S OWN (Aug 2026, on request): the same 105deg wash at the same 30%
-     (22% at night), fading into the card at the same 64%, so a deck's row on the home page states its
-     collection's colour exactly as strongly as that collection's banner does one page over. It was 14%
-     and 9% — the right HUE at half the strength, which read as a different, washed-out colour rather
-     than as the same one. Keep these four figures in step with `body[data-theme="folio"]
-     .collection-deco` and its `.night` pair; the two rules exist to say the same thing. */
+     the Card-of-the-day list, which belong to no collection. */
   --dk-accent:var(--coll-bg, var(--tile, #9A6634));
   background:linear-gradient(105deg, color-mix(in srgb, var(--dk-accent) 30%, transparent), transparent 64%) var(--card);
   border:1px solid var(--rule); border-top:0; border-left:4px solid var(--dk-accent);
@@ -6637,28 +6554,16 @@ body.no-anim .data-loading .dl-globe,body.no-anim .data-loading .dl-globe::befor
 /* A term already READ is a visited link (Oct 2026, on request): --seenterm, a purple, like a followed link on Wikipedia. An
    UNDISCOVERED term — and any deck term, which never counts as read — keeps the ordinary glossary blue above (it wore a teal,
    --newterm, from Aug 2026 until this swap). `markTtipNew` sets data-seen on a curated term the reader has opened and
-   data-new on one they have not. */
-.ttip[data-seen]{
+   data-new on one they have not. Daily quote authors keep their normal glossary colour. */
+.ttip[data-seen]:not(:where(.daily-quote figcaption > .dq-live *)){
   color:var(--seenterm);
   text-decoration-color:color-mix(in srgb,var(--seenterm) 55%,transparent);
 }
-.ttip[data-seen]:hover,.ttip[data-seen]:focus-visible,.night .ttip[data-seen]:hover,.night .ttip[data-seen]:focus-visible{
+.ttip[data-seen]:not(:where(.daily-quote figcaption > .dq-live *)):is(:hover,:focus-visible){
   color:var(--seenterm); text-decoration-color:var(--seenterm);
   background:color-mix(in srgb,var(--seenterm) 14%,transparent); outline:none;
 }
 .ttip b,.ttip i,.ttip strong{ color:inherit; }
-/* BLOODSTONE'S GLOSSARY LINKS ARE BLUE (Oct 2026, on request: "almost indistinguishable from normal text"). The theme's --indigo is
-   a green (#2A5741 by day, #5FA582 by night) beside an ink that is itself a green-black, so a term was a hair's breadth from the
-   words round it. An unread term takes a clear blue instead — 5.1:1 on the paper by day, 7.9:1 on the card by night — and a READ one
-   keeps --seenterm's purple, hence :not([data-seen]). */
-body[data-theme="bloodstone"] .ttip:not([data-seen]){ color:#1B6AA5; text-decoration-color:color-mix(in srgb,#1B6AA5 55%,transparent); }
-body[data-theme="bloodstone"] .ttip:not([data-seen]):hover,body[data-theme="bloodstone"] .ttip:not([data-seen]):focus-visible{ color:#14507F; text-decoration-color:#14507F; background:color-mix(in srgb,#1B6AA5 13%,transparent); }
-body[data-theme="bloodstone"].night .ttip:not([data-seen]){ color:#6CB6EB; text-decoration-color:color-mix(in srgb,#6CB6EB 55%,transparent); }
-body[data-theme="bloodstone"].night .ttip:not([data-seen]):hover,body[data-theme="bloodstone"].night .ttip:not([data-seen]):focus-visible{ color:#9ACEF2; text-decoration-color:#9ACEF2; background:color-mix(in srgb,#6CB6EB 16%,transparent); }
-/* CONTRAST'S GLOSSARY LINKS (2026-12-19). Its --indigo is the ink itself, so an unread term would be invisible among the words
-   round it; it keeps the ink and takes a SOLID red underline instead — the red is spent on marks, never on running text. */
-body[data-theme="contrast"] .ttip:not([data-seen]){ color:var(--ink); text-decoration-style:solid; text-decoration-thickness:2px; text-decoration-color:var(--zh); }
-body[data-theme="contrast"] .ttip:not([data-seen]):hover,body[data-theme="contrast"] .ttip:not([data-seen]):focus-visible{ color:var(--ink); text-decoration-color:var(--zh); background:var(--zh-wash); }
 /* THE DAILY QUOTE'S AUTHOR AND WORK ARE LINKED WITHOUT AN UNDERLINE (Sep 2026, on request). The caption
    is a set line of small capitals under a quotation, and a dotted rule under the speaker's name reads as
    decoration on a signature rather than as a link; the colour alone says it can be pressed, and the
@@ -6935,8 +6840,6 @@ body.admin-mode .page{animation:none;}
 .admin-tab[data-atab="games"]{color:#8a3fb0; background:rgba(138,63,176,.13); border-color:rgba(138,63,176,.32);}
 .admin-tab[data-atab="games"].active{color:#fff; background:#8a3fb0; border-color:#8a3fb0; box-shadow:0 5px 15px -7px rgba(138,63,176,.9);}
 .admin-tab[data-atab="feedback"]{grid-column:1 / -1;}
-.admin-tab[data-atab="themes"]{color:#6d8f1f; background:rgba(109,143,31,.14); border-color:rgba(109,143,31,.33);}
-.admin-tab[data-atab="themes"].active{color:#fff; background:#6d8f1f; border-color:#6d8f1f; box-shadow:0 5px 15px -7px rgba(109,143,31,.9);}
 .admin-tab[data-atab="timeline"]{color:#bd831f; background:rgba(201,138,43,.14); border-color:rgba(201,138,43,.33);}
 .admin-tab[data-atab="timeline"].active{color:#fff; background:#c98a2b; border-color:#c98a2b; box-shadow:0 5px 15px -7px rgba(201,138,43,.9);}
 .admin-tab[data-atab="feedback"]{color:#c0463a; background:rgba(192,70,58,.13); border-color:rgba(192,70,58,.32);}
@@ -7443,7 +7346,7 @@ body.grading .admin-edit-fab{bottom:108px;}
      `*-mode` classes adminRefresh() sets, or the next one added will look broken the same way. */
   .admin.timeline-mode .admin-list-items,.admin.feedback-mode .admin-list-items,
   .admin.dash-mode .admin-list-items,.admin.quotes-mode .admin-list-items,
-  .admin.artefacts-mode .admin-list-items,.admin.themes-mode .admin-list-items{max-height:none;}
+  .admin.artefacts-mode .admin-list-items{max-height:none;}
   /* ---- Admin → Artefacts on a phone (Sep 2026, on a bug report: "on mobile, the artefact list on the
      admin page isn't formatted very well"). The row is a flex line of a rarity bar, the name and FIVE
      meta pills — the rarity, whether it has a picture, its word and sentence count, its citation count
@@ -7488,439 +7391,23 @@ body.grading .admin-edit-fab{bottom:108px;}
 .susp-restore{flex:none; appearance:none; border:1px solid var(--rule); background:var(--paper); color:var(--ink-soft); font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; font-weight:600; padding:7px 12px; border-radius:7px; cursor:pointer; transition:color .15s, border-color .15s, background .15s;}
 .susp-restore:hover{color:var(--good); border-color:color-mix(in srgb,var(--good) 45%,var(--rule)); background:color-mix(in srgb,var(--good) 10%,transparent);}
 
-/* ---- SYNTH — neon synthwave, magenta + cyan + purple ---- */
-body[data-theme="synth"]{
-  --paper:#F2EEFB; --paper-2:#E6DEF7; --card:#FFFFFF;
-  --ink:#1A1230; --ink-soft:#3E3060; --ink-faint:#8576B0; --rule:#DFD3F2;
-  --indigo:#7C2DFF; --indigo-bright:#9A5BFF; --indigo-wash:#EAE0FF; --ochre:#FF3DAE;
-  --zh:#FF2D7A; --zh-wash:#FFE0EE; --geo:#00C8DC; --good:#14C8A0;
-  --serif:"Folio Script Sans","Sora", ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --display:"Folio Script Sans","Sora", ui-sans-serif, sans-serif;
-  --mono:"JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
-  --sans:"Sora", ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
-}
-body[data-theme="synth"].night{
-  --paper:#0B0716; --paper-2:#130C24; --card:#1A1132;
-  --ink:#ECE4FF; --ink-soft:#C2B0F0; --ink-faint:#8A78C0; --rule:#2E2050;
-  --indigo:#B07BFF; --indigo-bright:#CDA8FF; --indigo-wash:#241646; --ochre:#FF6FC8;
-  --zh:#FF5C9A; --zh-wash:#2E1428; --geo:#3DE0F0; --good:#3DE0B8;
-}
-
-/* —— SYNTH · synthwave neon: glow, grid, gradient nameplate —— */
-body[data-theme="synth"]::before{
-  background:
-    linear-gradient(color-mix(in srgb,var(--indigo) 16%, transparent) 1px, transparent 1px) 0 0/36px 36px,
-    linear-gradient(90deg, color-mix(in srgb,var(--zh) 13%, transparent) 1px, transparent 1px) 0 0/36px 36px,
-    radial-gradient(70% 55% at 50% 120%, color-mix(in srgb,var(--ochre) 34%, transparent), transparent 66%),
-    radial-gradient(50% 50% at 6% 4%, color-mix(in srgb,var(--geo) 24%, transparent), transparent 70%);
-  filter:none; opacity:.6;
-}
-body[data-theme="synth"] .topbar{ backdrop-filter:none; -webkit-backdrop-filter:none; background:color-mix(in srgb,var(--card) 88%, transparent); border-bottom:1px solid color-mix(in srgb,var(--indigo) 55%, var(--rule)); box-shadow:0 3px 30px color-mix(in srgb,var(--ochre) 26%, transparent); }
-body[data-theme="synth"] .brand .mark{ font-family:"Orbitron",var(--display); font-weight:700; font-size:calc(18px * var(--fs)); letter-spacing:.04em; background:linear-gradient(90deg,var(--ochre),var(--geo)); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent; }
-body[data-theme="synth"] .brand .dot{ color:var(--geo); -webkit-text-fill-color:var(--geo); }
-body[data-theme="synth"] .page-head h1{ font-family:"Orbitron",var(--display); font-weight:700; letter-spacing:.01em; font-size:calc(clamp(23px,4.4vw,33px) * var(--fs)); text-shadow:0 0 26px color-mix(in srgb,var(--indigo) 55%, transparent); }
-body[data-theme="synth"] .collection, body[data-theme="synth"] .study-card, body[data-theme="synth"] .card,
-body[data-theme="synth"] .placard{ border-radius:5px; border:1px solid color-mix(in srgb,var(--indigo) 42%, var(--rule)); box-shadow:0 0 0 1px color-mix(in srgb,var(--indigo) 12%, transparent), 0 10px 34px color-mix(in srgb,var(--indigo) 24%, transparent); }
-body[data-theme="synth"] .btn, body[data-theme="synth"] .grade{ border-radius:4px; box-shadow:0 0 22px color-mix(in srgb,var(--indigo) 48%, transparent); }
-body[data-theme="synth"] .btn.zh{ box-shadow:0 0 22px color-mix(in srgb,var(--zh) 52%, transparent); }
-body[data-theme="synth"] .tab{ border-radius:4px; }
-body[data-theme="synth"] a{ text-shadow:0 0 12px color-mix(in srgb,var(--indigo-bright) 45%, transparent); }
-
-/* —— SYNTH · neon panels: glow frame, glowing glyph + title —— */
-body[data-theme="synth"] .game-tile{ border-radius:5px; border:1px solid color-mix(in srgb,var(--gt-accent) 48%, var(--rule)); border-left:3px solid var(--gt-accent); box-shadow:0 0 22px color-mix(in srgb,var(--gt-accent) 24%, transparent), inset 0 0 20px color-mix(in srgb,var(--gt-accent) 8%, transparent); }
-body[data-theme="synth"] button.game-tile:hover{ box-shadow:0 0 34px color-mix(in srgb,var(--gt-accent) 40%, transparent); }
-body[data-theme="synth"] .gt-glyph{ opacity:.22; text-shadow:0 0 18px color-mix(in srgb,var(--tile, var(--indigo)) 55%, transparent); }
-body[data-theme="synth"] .gt-title{ text-shadow:0 0 16px color-mix(in srgb,var(--gt-accent) 38%, transparent); }
-body[data-theme="synth"] .banner{ border-radius:5px; border:1px solid color-mix(in srgb,var(--indigo) 42%, var(--rule)); box-shadow:0 0 0 1px color-mix(in srgb,var(--indigo) 12%, transparent), 0 10px 34px color-mix(in srgb,var(--indigo) 26%, transparent); }
-body[data-theme="synth"] .banner h2.review-title{ text-shadow:0 0 24px color-mix(in srgb,var(--indigo) 48%, transparent); }
-body[data-theme="synth"] .banner .glyph{ text-shadow:0 0 30px color-mix(in srgb,var(--indigo) 45%, transparent); }
-
-/* ============================================================
-   THEME BANNER ART — a unique, invented, animated treatment for
-   each non-default theme's library banner (.collection-deco), the
-   home review banner (.banner) and the home tiles (.game-tile).
-   The accent hue comes from --coll-bg / --tile / theme tokens; the
-   *look* is the theme's own. Default (folio) is left untouched.
-   ============================================================ */
-
 /* plumbing: art layer behind, content above (home banner + tiles) */
-body:not([data-theme="folio"]) .banner::before,
-body:not([data-theme="folio"]) .game-tile::before{
+body[data-theme="spark"] .banner::before,
+body[data-theme="spark"] .game-tile::before{
   content:""; position:absolute; inset:0; z-index:0; pointer-events:none; opacity:.5;
   -webkit-mask:linear-gradient(to left, #000 50%, transparent 94%); mask:linear-gradient(to left, #000 50%, transparent 94%);
 }
-body:not([data-theme="folio"]) .banner > .body,
-body:not([data-theme="folio"]) .banner .cta{ position:relative; z-index:1; }
+body[data-theme="spark"] .banner > .body,
+body[data-theme="spark"] .banner .cta{ position:relative; z-index:1; }
 /* the `>` used to be on the tile itself; `.gt-face` came between them when the tile learned to turn
    over, and the unwrapped `blankTile` still puts them directly on the tile — so BOTH are matched, or a
    spare slot would silently lose its stacking order the day a seventh game leaves one empty again */
-body:not([data-theme="folio"]) .game-tile > .gt-body,
-body:not([data-theme="folio"]) .game-tile .gt-face > .gt-body{ position:relative; z-index:2; }
-body:not([data-theme="folio"]) .game-tile > .gt-glyph,
-body:not([data-theme="folio"]) .game-tile .gt-face > .gt-glyph{ z-index:1; }
+body[data-theme="spark"] .game-tile > .gt-body,
+body[data-theme="spark"] .game-tile .gt-face > .gt-body{ position:relative; z-index:2; }
+body[data-theme="spark"] .game-tile > .gt-glyph,
+body[data-theme="spark"] .game-tile .gt-face > .gt-glyph{ z-index:1; }
 
-/* ===== SYNTH — synthwave: a neon perspective grid racing to a glowing horizon ===== */
-body[data-theme="synth"] .collection-deco{
-  background:linear-gradient(180deg, color-mix(in srgb,var(--coll-bg) 8%, var(--card)), color-mix(in srgb,var(--coll-bg) 24%, var(--card)));
-}
-body[data-theme="synth"] .collection-deco::before{
-  content:""; position:absolute; inset:auto; left:-25%; right:-25%; bottom:-45%; height:150%; background-image:none; opacity:.8;
-  background:
-    repeating-linear-gradient(0deg, color-mix(in srgb,var(--coll-bg) 75%, transparent) 0 1.5px, transparent 1.5px 28px),
-    repeating-linear-gradient(90deg, color-mix(in srgb,var(--coll-bg) 75%, transparent) 0 1.5px, transparent 1.5px 28px);
-  transform:perspective(150px) rotateX(64deg); transform-origin:bottom;
-  -webkit-mask:linear-gradient(to top, #000 25%, transparent 92%); mask:linear-gradient(to top, #000 25%, transparent 92%);
-}
-body[data-theme="synth"] .collection-deco::after{
-  content:""; position:absolute; left:0; right:0; bottom:40%; height:2px; opacity:.85;
-  background:color-mix(in srgb,var(--coll-bg) 92%, white);
-  box-shadow:0 0 18px 3px color-mix(in srgb,var(--coll-bg) 70%, transparent);
-}
-body[data-theme="synth"] .banner::before{
-  opacity:.6; -webkit-mask:none; mask:none;
-  background:
-    repeating-linear-gradient(0deg, color-mix(in srgb,var(--indigo) 30%, transparent) 0 1.5px, transparent 1.5px 30px),
-    repeating-linear-gradient(90deg, color-mix(in srgb,var(--indigo) 22%, transparent) 0 1.5px, transparent 1.5px 30px);
-}
-body[data-theme="synth"] .game-tile::before{
-  opacity:.45;
-  background:repeating-linear-gradient(0deg, color-mix(in srgb,var(--tile) 30%, transparent) 0 1.5px, transparent 1.5px 22px),
-            repeating-linear-gradient(90deg, color-mix(in srgb,var(--tile) 22%, transparent) 0 1.5px, transparent 1.5px 22px);
-}
-
-/* (the banner-art pattern layers are STATIC by design — the old drift/sweep keyframes were removed on request) */
-
-
-/* ============================================================
-   SEVEN MORE THEMES — arcade, academy, scroll, marble, dynasty,
-   grove, gazette. Authored as full overhauls: tokens (hex-only,
-   light + night), ambient field, chrome, surfaces, ornament.
-   Collection banners stay STATIC (no animated patterns).
-   ============================================================ */
-
-/* ================= ARCADE — a loving 16-bit game interface ================= */
-/* tokens (light: bright sky-blue console, coin gold, hero red) */
-body[data-theme="arcade"]{
-  --paper:#EDF3F7; --paper-2:#DCE7EF; --card:#FFFFFF;
-  --ink:#182430; --ink-soft:#43596D; --ink-faint:#7A8FA0; --rule:#C3D3DE;
-  --indigo:#0968C4; --indigo-bright:#2B93EA; --indigo-wash:#D7EAFB; --ochre:#C98E06;
-  --zh:#D8342C; --zh-wash:#F9DFDB; --geo:#1E9478; --good:#27A24A;
-  --hard:#A9BCCA; /* hard-offset shadow tone */
-  --serif:"Folio Script Sans","Nunito Sans","Inter",sans-serif; --display:"Folio Script Sans","Space Grotesk","Nunito Sans",sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Nunito Sans","Inter",sans-serif;
-  --px:"Press Start 2P","IBM Plex Mono",monospace;
-}
-/* night: deep CRT navy, brighter neons */
-body[data-theme="arcade"].night{
-  --paper:#0A1424; --paper-2:#060E1B; --card:#101E33;
-  --ink:#E7F1FB; --ink-soft:#ADC3D8; --ink-faint:#6C849B; --rule:#263F5B;
-  --indigo:#3FB0FF; --indigo-bright:#78CBFF; --indigo-wash:#0E3151; --ochre:#FFC53D;
-  --zh:#FF6055; --zh-wash:#421719; --geo:#35C295; --good:#3CDC82;
-  --hard:#02070D;
-}
-/* ambient: faint static CRT scanlines */
-body[data-theme="arcade"]::before{ background:repeating-linear-gradient(0deg, color-mix(in srgb,var(--ink) 5%, transparent) 0 1px, transparent 1px 3px); opacity:.5; filter:none; }
-/* pixel geometry: zero rounded corners (the gold seal alone stays a coin) */
-body[data-theme="arcade"] *{ border-radius:0 !important; }
-/* top bar = console chrome */
-body[data-theme="arcade"] .topbar{ background:var(--paper); backdrop-filter:none; -webkit-backdrop-filter:none; border-bottom:3px solid var(--ink); box-shadow:0 3px 0 var(--hard); }
-body[data-theme="arcade"] .brand .mark{ font-family:var(--px); font-weight:400; font-size:calc(14px * var(--fs)); letter-spacing:0; }
-body[data-theme="arcade"] .brand .tag{ font-family:"VT323",var(--mono); font-size:calc(13px * var(--fs)); letter-spacing:.2em; }
-body[data-theme="arcade"] .tab{ font-family:var(--px); font-size:calc(9px * var(--fs)); font-weight:400; letter-spacing:.04em; line-height:1.5; padding:12px 11px; }
-body[data-theme="arcade"] .tab .ink{ height:3px; bottom:3px; }
-/* page head = level title card */
-body[data-theme="arcade"] .page-head h1{ font-family:var(--px); font-weight:400; font-size:calc(clamp(16px,2.8vw,21px) * var(--fs)); letter-spacing:.02em; line-height:1.55; text-transform:uppercase; }
-body[data-theme="arcade"] .eyebrow{ font-family:"VT323",var(--mono); font-size:calc(15px * var(--fs)); font-weight:400; letter-spacing:.18em; }
-body[data-theme="arcade"] .eyebrow::before{ content:"\25B6 "; color:var(--zh); }
-body[data-theme="arcade"] .page-head::after{ height:5px; background:repeating-linear-gradient(90deg, var(--indigo) 0 12px, transparent 12px 18px); }
-/* buttons depress like pad buttons */
-body[data-theme="arcade"] .btn{ font-weight:800; text-transform:uppercase; letter-spacing:.08em; border:2px solid var(--ink); box-shadow:3px 3px 0 var(--hard); }
-body[data-theme="arcade"] .btn:hover{ transform:translate(-1px,-1px); box-shadow:4px 4px 0 var(--hard); }
-body[data-theme="arcade"] .btn:active{ transform:translate(3px,3px); box-shadow:0 0 0 var(--hard); }
-body[data-theme="arcade"] .btn.ghost{ background:var(--card); }
-body[data-theme="arcade"] .grades .grade{ border:2px solid var(--ink); box-shadow:0 4px 0 var(--hard); }
-body[data-theme="arcade"] .grades .grade:hover{ transform:translateY(-1px); box-shadow:0 5px 0 var(--hard); }
-body[data-theme="arcade"] .grades .grade:active{ transform:translateY(4px); box-shadow:0 0 0 var(--hard); }
-/* surfaces: chunky ink borders + hard offset shadows */
-body[data-theme="arcade"] .study-card{ border:2px solid var(--ink); box-shadow:8px 8px 0 var(--hard); }
-body[data-theme="arcade"] .placard{ border:2px solid var(--ink); box-shadow:3px 3px 0 var(--hard); }
-body[data-theme="arcade"] .gloss-win{ border:2px solid var(--ink); box-shadow:8px 8px 0 var(--hard); }
-body[data-theme="arcade"] .gloss-bar{ background:var(--indigo-wash); border-bottom:2px solid var(--ink); }
-body[data-theme="arcade"] .msn-card{ border:2px solid var(--ink); box-shadow:5px 5px 0 var(--hard); }
-/* home epigraph = RPG dialog box (static continue-arrow) */
-body[data-theme="arcade"] .daily-quote{ position:relative; border:2px solid var(--ink); background:var(--card); box-shadow:4px 4px 0 var(--hard); padding:16px 20px; }
-body[data-theme="arcade"] .daily-quote::after{ content:"\25BC"; position:absolute; right:11px; bottom:7px; font-size:calc(9px * var(--fs)); color:var(--ink-faint); }
-/* XP = chunky segmented HP bar; level numeral = score */
-body[data-theme="arcade"] .xp-track{ height:14px; border:2px solid var(--ink); background:var(--paper-2); }
-body[data-theme="arcade"] .xp-fill{ background:repeating-linear-gradient(90deg, var(--good) 0 8px, color-mix(in srgb,var(--good) 62%, #000) 8px 10px); }
-body[data-theme="arcade"] .banner .stat b{ font-family:var(--px); font-weight:400; font-size:calc(14px * var(--fs)); line-height:1.3; }
-/* daily banner = title screen */
-body[data-theme="arcade"] .banner, body[data-theme="arcade"] .banner:hover{ border:2px solid var(--ink); border-left:8px solid var(--tile); }
-body[data-theme="arcade"] .banner{ box-shadow:6px 6px 0 var(--hard); }
-body[data-theme="arcade"] .banner:hover{ transform:translate(-2px,-2px); box-shadow:8px 8px 0 var(--hard); }
-body[data-theme="arcade"] .banner::before{ background:repeating-conic-gradient(color-mix(in srgb,var(--indigo) 30%, transparent) 0 25%, transparent 0 50%) 0 0/12px 12px; opacity:.25; }
-/* game tiles = menu cartridges (grip ridges along the top; unplayed stays quiet) */
-body[data-theme="arcade"] .game-tile{ border:2px solid var(--ink); box-shadow:4px 4px 0 var(--hard); }
-body[data-theme="arcade"] button.game-tile:hover{ transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--hard); border-color:var(--ink); }
-body[data-theme="arcade"] button.game-tile:active{ transform:translate(2px,2px); box-shadow:0 0 0 var(--hard); }
-body[data-theme="arcade"] .game-tile::before{ background:repeating-linear-gradient(90deg, color-mix(in srgb,var(--gt-accent) 55%, transparent) 0 5px, transparent 5px 10px) 0 0/100% 7px no-repeat; -webkit-mask:none; mask:none; opacity:.55; }
-body[data-theme="arcade"] .gt-title{ font-family:var(--px); font-weight:400; font-size:calc(11px * var(--fs)); line-height:1.5; letter-spacing:.02em; }
-/* library = level select; deco = static pixel-dither checker of the collection hue */
-body[data-theme="arcade"] .collection{ border:2px solid var(--ink); box-shadow:6px 6px 0 var(--hard); }
-body[data-theme="arcade"] .collection-deco{
-  background:
-    repeating-conic-gradient(color-mix(in srgb,var(--coll-bg,#888) 55%, transparent) 0 25%, transparent 0 50%) 0 0/10px 10px,
-    linear-gradient(90deg, color-mix(in srgb,var(--coll-bg,#888) 26%, var(--card)), var(--card) 68%);
-  -webkit-mask:linear-gradient(to left,#000 46%, transparent 94%); mask:linear-gradient(to left,#000 46%, transparent 94%);
-}
-body[data-theme="arcade"] .chev{ border:2px solid var(--ink); background:var(--card); box-shadow:0 3px 0 var(--hard); }
-body[data-theme="arcade"] .node{ border-left-width:6px; }
-/* small coins */
-body[data-theme="arcade"] .hi-num{ font-family:var(--px); font-size:calc(10px * var(--fs)); border:2px solid var(--indigo); background:var(--indigo-wash); }
-body[data-theme="arcade"] .theme-opt{ border:2px solid var(--rule); }
-
-/* ============ ACADEMY — tokens ============ */
-body[data-theme="academy"]{
-  --paper:#F5F0E4; --paper-2:#EBE4D1; --card:#FCF9F0;
-  --ink:#262218; --ink-soft:#564E3B; --ink-faint:#99906F; --rule:#DFD6BC;
-  --indigo:#16305B; --indigo-bright:#24457E; --indigo-wash:#DEE4F0; --ochre:#A9822F;
-  --zh:#8E2233; --zh-wash:#F2DEDA; --geo:#557C5B; --good:#3E7A46;
-  --serif:"Folio Script Sans","EB Garamond", Georgia, serif; --display:"Folio Script Sans","EB Garamond", Georgia, serif;
-  --mono:"IBM Plex Mono", ui-monospace, monospace; --sans:"Inter", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
-}
-/* night: past-midnight library — blue-black paper, lamp-lit warm text, brass */
-body[data-theme="academy"].night{
-  --paper:#0B101E; --paper-2:#070B15; --card:#121A2E;
-  --ink:#EAE0C6; --ink-soft:#C0B394; --ink-faint:#847E66; --rule:#273250;
-  --indigo:#8AA9D8; --indigo-bright:#A5BFE8; --indigo-wash:#1A2439; --ochre:#C9A25A;
-  --zh:#CD5F6A; --zh-wash:#2E1B24; --geo:#7FA98B; --good:#74AE78;
-}
-
-/* ambient: faint laid-paper lines (horizontal wires + sparse chain lines) */
-body[data-theme="academy"]::before{
-  background:
-    repeating-linear-gradient(180deg, color-mix(in srgb,var(--ink) 6%, transparent) 0 1px, transparent 1px 8px),
-    repeating-linear-gradient(90deg, color-mix(in srgb,var(--ink) 4%, transparent) 0 1px, transparent 1px 120px);
-  opacity:.55;
-}
-body[data-theme="academy"].night::before{ opacity:.3; }
-
-/* topbar: flat masthead under a double rule */
-body[data-theme="academy"] .topbar{ backdrop-filter:none; background:var(--paper); box-shadow:none; border-bottom:3px double color-mix(in srgb,var(--ink) 65%, transparent); }
-body[data-theme="academy"] .brand .mark{ font-family:var(--display); font-variant:small-caps; letter-spacing:.06em; }
-body[data-theme="academy"] .brand .tag{ font-family:var(--serif); font-style:italic; }
-body[data-theme="academy"] .tab{ font-family:var(--display); font-variant:small-caps; letter-spacing:.12em; font-size:calc(14px * var(--fs)); font-weight:600; border-radius:0; }
-body[data-theme="academy"] .tab .ink{ background:var(--zh); height:2px; border-radius:0; }
-body[data-theme="academy"] .tab.active{ color:var(--indigo); }
-
-/* page head: centred, double-rule, fleuron ornament */
-body[data-theme="academy"] .page-head{ text-align:center; }
-body[data-theme="academy"] .page-head h1{ font-family:var(--display); font-variant:small-caps; font-weight:600; letter-spacing:.03em; padding-bottom:10px; border-bottom:3px double color-mix(in srgb,var(--ink) 70%, transparent); }
-body[data-theme="academy"] .page-head p{ font-family:var(--serif); font-style:italic; font-size:calc(15px * var(--fs)); }
-body[data-theme="academy"] .page-head::after{ content:"\2766"; width:auto; max-width:none; height:auto; margin:9px auto 0; background:none; border-radius:0; color:var(--ochre); font-size:calc(15px * var(--fs)); line-height:1; }
-body[data-theme="academy"] .eyebrow{ color:var(--zh); letter-spacing:.26em; }
-
-/* buttons: rectangular, engraved (inset top highlight) */
-body[data-theme="academy"] .btn{ border-radius:2px; font-family:var(--display); font-variant:small-caps; letter-spacing:.09em; font-weight:600; box-shadow:inset 0 1px 0 color-mix(in srgb,#FFFFFF 28%, transparent), 0 1px 2px color-mix(in srgb,var(--ink) 24%, transparent); }
-body[data-theme="academy"] .btn.ghost{ box-shadow:none; }
-body[data-theme="academy"] .grades .grade{ border-radius:2px; font-family:var(--display); box-shadow:inset 0 1px 0 color-mix(in srgb,#FFFFFF 22%, transparent), 0 1px 2px color-mix(in srgb,var(--ink) 20%, transparent); }
-
-/* letterheads: thin ink frame + inner hairline ring */
-body[data-theme="academy"] .card,
-body[data-theme="academy"] .study-card,
-body[data-theme="academy"] .banner,
-body[data-theme="academy"] .msn-card{
-  border-radius:3px; border:1px solid color-mix(in srgb,var(--ink) 48%, transparent);
-  box-shadow:inset 0 0 0 4px var(--card), inset 0 0 0 5px color-mix(in srgb,var(--ink) 28%, transparent), 0 2px 6px color-mix(in srgb,var(--ink) 10%, transparent);
-}
-
-/* banner: embossed stationery head */
-body[data-theme="academy"] .banner{ border-left:4px solid var(--tile); }
-body[data-theme="academy"] .banner .review-title h2{ font-family:var(--display); font-variant:small-caps; letter-spacing:.03em; }
-body[data-theme="academy"] .banner .meta{ letter-spacing:.04em; }
-body[data-theme="academy"] .xp .xp-track{ border-radius:2px; border:1px solid var(--rule); }
-body[data-theme="academy"] .xp .xp-fill{ border-radius:1px; }
-
-/* game tiles: quiet until earned, square-cut, small-caps titles */
-body[data-theme="academy"] .game-tile{ border-radius:3px; }
-body[data-theme="academy"] .game-tile:not(.done):not(.won){ background:var(--card); }
-body[data-theme="academy"] .gt-title{ font-family:var(--display); font-variant:small-caps; letter-spacing:.04em; }
-body[data-theme="academy"] .gt-sub{ font-family:var(--serif); font-style:italic; }
-
-/* collections: framed, heraldic side-band deco (STATIC) */
-body[data-theme="academy"] .collection{ border-radius:3px; border:1px solid color-mix(in srgb,var(--ink) 48%, transparent); box-shadow:0 2px 6px color-mix(in srgb,var(--ink) 10%, transparent); }
-body[data-theme="academy"] .collection-deco,
-body[data-theme="academy"].night .collection-deco{
-  background:linear-gradient(to left, color-mix(in srgb,var(--coll-bg,#888) 94%, #000000) 0 62px, transparent 62px);
-}
-body[data-theme="academy"] .collection-deco::after{
-  content:""; position:absolute; top:7px; bottom:7px; right:7px; width:47px; pointer-events:none;
-  border:1px solid color-mix(in srgb,#FFFFFF 55%, transparent);
-}
-body[data-theme="academy"].night .collection-deco::after{ border-color:color-mix(in srgb,#FFFFFF 32%, transparent); }
-body[data-theme="academy"] .collection-title{ font-family:var(--display); font-variant:small-caps; letter-spacing:.02em; }
-body[data-theme="academy"] .pill.soon{ border-radius:2px; letter-spacing:.08em; }
-body[data-theme="academy"] .node{ border-radius:0; }
-
-/* daily quote: formal epigraph between hairlines */
-body[data-theme="academy"] .daily-quote{ border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:30px 12px; }
-body[data-theme="academy"] .daily-quote blockquote{ font-family:var(--serif); font-size:calc(19px * var(--fs)); line-height:1.55; }
-body[data-theme="academy"] .daily-quote figcaption{ letter-spacing:.14em; color:var(--ink-soft); }
-
-/* glossary popups: navy title bar, framed body */
-body[data-theme="academy"] .gloss-win{ border-radius:3px; border:1px solid color-mix(in srgb,var(--ink) 55%, transparent); box-shadow:0 10px 30px color-mix(in srgb,var(--ink) 25%, transparent); }
-body[data-theme="academy"] .gloss-bar{ background:var(--indigo); color:#F2ECDA; font-family:var(--display); font-variant:small-caps; letter-spacing:.07em; }
-body[data-theme="academy"].night .gloss-bar{ background:#16233C; color:#E8DFC6; }
-body[data-theme="academy"] .gloss-body{ font-family:var(--serif); font-size:calc(15px * var(--fs)); }
-
-/* study extras */
-body[data-theme="academy"] .placard{ border-radius:2px; font-family:var(--display); font-variant:small-caps; letter-spacing:.08em; }
-body[data-theme="academy"] .msn-chip{ border-radius:2px; }
-body[data-theme="academy"] .faq-q{ font-family:var(--display); font-variant:small-caps; letter-spacing:.02em; }
-
-/* ---- GAZETTE — 1940s newspaper press: black on newsprint grey, one rubber-stamp red ---- */
-body[data-theme="gazette"]{
-  --paper:#DAD8CF; --paper-2:#CBC9BF; --card:#E8E6DE;
-  --ink:#191917; --ink-soft:#45443E; --ink-faint:#807E75; --rule:#B7B5AA;
-  --indigo:#1D1C1A; --indigo-bright:#B5271D; --indigo-wash:#CFCDC2; --ochre:#8E2B1F;
-  --zh:#B5271D; --zh-wash:#E6D0CA; --geo:#5E6B4F; --good:#3E6B41;
-  --serif:"Folio Script Sans","PT Serif", Georgia, serif; --display:"Folio Script Sans","Oswald", "Arial Narrow", Arial, sans-serif;
-  --mono:"Special Elite", "IBM Plex Mono", ui-monospace, monospace; --sans:"Inter", Arial, sans-serif;
-}
-body[data-theme="gazette"].night{ /* late edition */
-  --paper:#151412; --paper-2:#0F0E0D; --card:#1D1C19;
-  --ink:#E9E6DB; --ink-soft:#C3C0B4; --ink-faint:#8A877D; --rule:#3B3933;
-  --indigo:#CE4231; --indigo-bright:#E4604B; --indigo-wash:#331E19; --ochre:#D97B45;
-  --zh:#E05A47; --zh-wash:#39201B; --geo:#93A37F; --good:#7CB374;
-}
-/* flat press shadows — hard offset or none (kept out of the token blocks: not globe colours) */
-body[data-theme="gazette"]{ --shadow-sm:none; --shadow-md:3px 3px 0 color-mix(in srgb,var(--ink) 22%, transparent); --shadow-lg:5px 5px 0 color-mix(in srgb,var(--ink) 22%, transparent); }
-body[data-theme="gazette"].night{ --shadow-md:3px 3px 0 color-mix(in srgb,#000 60%, transparent); --shadow-lg:5px 5px 0 color-mix(in srgb,#000 60%, transparent); }
-
-/* ambient — static halftone dot screen on newsprint */
-body[data-theme="gazette"]::before{
-  background:radial-gradient(color-mix(in srgb,var(--ink) 7%, transparent) 1px, transparent 1.4px) 0 0/7px 7px,
-             radial-gradient(color-mix(in srgb,var(--ink) 5%, transparent) 1px, transparent 1.4px) 3.5px 3.5px/7px 7px;
-  opacity:1; filter:none;
-}
-body[data-theme="gazette"].night::before{ opacity:.45; }
-
-/* topbar — masthead bar with double rule */
-body[data-theme="gazette"] .topbar{ backdrop-filter:none; background:var(--paper); border-bottom:2px solid var(--ink); box-shadow:0 4px 0 -3px var(--ink); }
-body[data-theme="gazette"] .brand .mark{ font-family:var(--display); text-transform:uppercase; letter-spacing:.06em; font-weight:600; }
-body[data-theme="gazette"] .brand .tag{ font-family:var(--mono); }
-body[data-theme="gazette"] .tab{ font-family:var(--display); text-transform:uppercase; letter-spacing:.12em; font-size:calc(12px * var(--fs)); font-weight:500; border-radius:0; }
-body[data-theme="gazette"].night .tab.active{ text-shadow:0 0 12px color-mix(in srgb,var(--indigo) 45%, transparent); }
-
-/* page-head — the MASTHEAD: 3px rule above, 1px below, typewriter dateline */
-body[data-theme="gazette"] .page-head{ border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); padding:12px 0 14px; }
-body[data-theme="gazette"] .page-head h1{ font-family:var(--display); text-transform:uppercase; font-weight:700; letter-spacing:.015em; font-size:calc(clamp(32px,5.4vw,46px) * var(--fs)); line-height:1.04; }
-body[data-theme="gazette"] .page-head p{ font-family:var(--serif); color:var(--ink-soft); }
-body[data-theme="gazette"] .eyebrow{ color:var(--ink); letter-spacing:.2em; }
-body[data-theme="gazette"] .page-head::after{ display:none; }
-
-/* square everything — column-rule geometry, no soft corners */
-body[data-theme="gazette"] .btn, body[data-theme="gazette"] .grade, body[data-theme="gazette"] .card,
-body[data-theme="gazette"] .placard, body[data-theme="gazette"] .banner, body[data-theme="gazette"] .collection,
-body[data-theme="gazette"] .game-tile, body[data-theme="gazette"] .study-card, body[data-theme="gazette"] .gloss-win,
-body[data-theme="gazette"] .msn-card, body[data-theme="gazette"] .msn-curve, body[data-theme="gazette"] .msn-chip,
-body[data-theme="gazette"] .faq-q, body[data-theme="gazette"] .chev, body[data-theme="gazette"] .xp-track,
-body[data-theme="gazette"] .xp-fill, body[data-theme="gazette"] .prog, body[data-theme="gazette"] .prog .fill,
-body[data-theme="gazette"] .active-deck, body[data-theme="gazette"] .node, body[data-theme="gazette"] .pill,
-body[data-theme="gazette"] .daily-quote, body[data-theme="gazette"] .theme-opt,
-body[data-theme="gazette"] .lang-opt{ border-radius:0; }
-
-/* ink frames + hard offsets */
-body[data-theme="gazette"] .banner{ border-color:var(--ink); box-shadow:var(--shadow-md); }
-body[data-theme="gazette"] .collection{ border:1px solid var(--ink); box-shadow:var(--shadow-md); }
-body[data-theme="gazette"] .study-card, body[data-theme="gazette"] .placard{ border:1px solid var(--ink); box-shadow:var(--shadow-md); }
-body[data-theme="gazette"] .gloss-win{ border:1px solid var(--ink); box-shadow:var(--shadow-lg); }
-body[data-theme="gazette"] .gloss-bar{ background:var(--paper-2); border-bottom:1px solid var(--ink); font-family:var(--display); text-transform:uppercase; letter-spacing:.06em; }
-
-/* buttons — condensed caps, stamped flat */
-body[data-theme="gazette"] .btn{ font-family:var(--display); text-transform:uppercase; letter-spacing:.1em; font-weight:500; }
-body[data-theme="gazette"] .btn.ghost{ border-color:var(--ink); color:var(--ink); }
-body[data-theme="gazette"].night .btn:not(.ghost){ box-shadow:0 0 18px color-mix(in srgb,var(--indigo) 35%, transparent); }
-
-/* game tiles — classified-ad boxes; tile colour only as a corner tag */
-body[data-theme="gazette"] .game-tile{ background:var(--card); border:1px solid var(--ink); }
-body[data-theme="gazette"] .game-tile:not(.done):not(.won){ box-shadow:inset 0 0 0 3px var(--card), inset 0 0 0 4px var(--rule); }
-body[data-theme="gazette"] .game-tile::after{ content:""; position:absolute; top:0; left:0; width:0; height:0; border-top:16px solid var(--gt-accent, var(--rule)); border-right:16px solid transparent; pointer-events:none; }
-body[data-theme="gazette"] .gt-title{ font-family:var(--display); text-transform:uppercase; letter-spacing:.05em; }
-body[data-theme="gazette"] .gt-glyph{ opacity:.08; }
-/* the played check as a red rubber stamp */
-
-/* collections — engraved hatching in the collection hue (static) */
-body[data-theme="gazette"] .collection-deco{
-  background:repeating-linear-gradient(-45deg, color-mix(in srgb,var(--coll-bg) 50%, transparent) 0 1px, transparent 1px 6px);
-  -webkit-mask:linear-gradient(to left,#000 55%, transparent 95%); mask:linear-gradient(to left,#000 55%, transparent 95%);
-}
-body[data-theme="gazette"] .collection-title{ font-family:var(--display); text-transform:uppercase; letter-spacing:.04em; }
-body[data-theme="gazette"] .pill.soon{ font-family:var(--mono); border:1px solid var(--ink); }
-
-/* About prose — two newspaper columns on desktop */
-@media (min-width:900px){
-  body[data-theme="gazette"] .msn-prose{ column-count:2; column-gap:28px; column-rule:1px solid var(--rule); }
-}
-
-/* daily quote — boxed pull-quote with a big quotation mark */
-body[data-theme="gazette"] .daily-quote{ position:relative; background:var(--card); border:1px solid var(--ink); border-top-width:3px; border-bottom-width:3px; padding:30px 30px 24px; }
-body[data-theme="gazette"] .daily-quote::before{ content:"\201C"; position:absolute; top:0; left:12px; font-family:var(--display); font-weight:700; font-size:calc(76px * var(--fs)); line-height:1; color:var(--zh); opacity:.5; pointer-events:none; }
-
-/* xp — solid ink column-inch bars; level numeral in stark ink, not gold */
-body[data-theme="gazette"] .xp-track{ border:1px solid var(--ink); background:var(--paper-2); }
-body[data-theme="gazette"] .xp-fill, body[data-theme="gazette"] .prog .fill{ background:var(--ink); }
-body[data-theme="gazette"] .coll-ic{ color:var(--ink); }
-
-/* ---- theme picker (settings) ---- */
 .set-row-block{flex-direction:column; align-items:stretch; gap:10px;}
-.theme-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:12px;}
-@media (min-width:1200px){ .theme-grid{grid-template-columns:repeat(auto-fill,minmax(128px,1fr));} }   /* seven across in the wider stage */
-.theme-opt{display:flex; flex-direction:column; align-items:flex-start; gap:9px; appearance:none; cursor:pointer; text-align:left; padding:14px; border:1.5px solid var(--rule); border-radius:12px; background:var(--card); transition:border-color .15s, box-shadow .15s, transform .12s;}
-.theme-opt:hover{border-color:var(--ink-faint); transform:translateY(-1px);}
-/* A LOCKED TILE, WHICH ONLY AN EDITOR EVER SEES (Sep 2026, on request: "on an Admin account, allow me to
-   see and select locked themes"). It is dimmed and its name is set in the quiet ink, so the row still
-   reads at a glance as "these are yours, those are not" — but it is NOT `pointer-events:none` and carries
-   no padlock, because unlike the pre-Aug-2026 picker this tile is one the reader pressing it CAN have.
-   A control that looks disabled and works is worse than either, so the dimming is light and the tag line
-   under the name says which state it is in outright. */
-.theme-opt.theme-locked{opacity:.62;}
-.theme-opt.theme-locked .theme-tag{color:var(--ochre); font-style:italic;}
-.theme-opt.theme-locked:hover, .theme-opt.theme-locked.active{opacity:1;}
-.theme-opt.active{border-color:var(--indigo); box-shadow:0 0 0 3px var(--indigo-wash);}
-.theme-opt:focus-visible{outline:2px solid var(--indigo-bright); outline-offset:2px;}
-/* A LOCKED THEME (Aug 2026) — shown rather than hidden, since a collectible nobody can see is one nobody
-   knows to want, and still PRESSABLE, since a disabled button fires no mouse events in Chrome and the
-   hover try-on is the best advertisement a theme has. What marks it is a dashed rim and a quieted
-   specimen; the name and the padlock stay at full strength, or the row reads as failed rather than
-   locked. `setTheme` is what actually refuses it. */
-.theme-opt.theme-locked{border-style:dashed; cursor:pointer;}
-.theme-opt.theme-locked .theme-mock{opacity:.5; filter:saturate(.55);}
-.theme-opt.theme-locked:hover .theme-mock{opacity:1; filter:none;}
-.theme-opt .theme-lock{font-size:calc(10px * var(--fs)); opacity:.75;}
-/* the chest's theme reveal: the same specimen the picker draws, at the size an artefact's plate gets */
-.chest-art.chest-theme{width:min(210px,58vw);}
-.chest-art.chest-theme .theme-mock{width:100%; height:auto; aspect-ratio:16/10;}
-.theme-swatches{display:flex; gap:5px;}
-.theme-swatches i{width:26px; height:26px; border-radius:6px; border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);}
-.theme-name{font-family:var(--display); font-size:calc(16px * var(--fs)); font-weight:600; color:var(--ink); line-height:1;}
-.theme-opt[data-theme="folio"] .theme-name{font-family:"Nunito Sans",system-ui,sans-serif; font-weight:700; letter-spacing:-.01em;}
-.theme-opt[data-theme="synth"] .theme-name{font-family:"Sora",sans-serif;}
-.theme-opt[data-theme="arcade"] .theme-name{font-family:"Press Start 2P",monospace; font-size:calc(10px * var(--fs)); font-weight:400; line-height:1.4;}
-.theme-opt[data-theme="academy"] .theme-name{font-family:"EB Garamond",Georgia,serif; font-variant:small-caps;}
-.theme-opt[data-theme="gazette"] .theme-name{font-family:"Oswald","Arial Narrow",sans-serif; text-transform:uppercase; letter-spacing:.04em;}
-.theme-opt[data-theme="contrast"] .theme-name{font-family:"Space Grotesk",sans-serif; font-weight:700; letter-spacing:-.02em;}
-.theme-opt[data-theme="scroll"] .theme-name{font-family:"Cinzel",Georgia,serif; font-weight:700; letter-spacing:.04em;}
-.theme-tag{font-family:var(--mono); font-size:calc(9.5px * var(--fs)); letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint);}
-/* mini mockup: the theme's paper with a title bar, two text lines and an accent dot */
-.theme-mock{position:relative; display:block; width:100%; height:46px; border-radius:7px; background:var(--tm-p); border:1px solid color-mix(in srgb,var(--ink) 14%, transparent); overflow:hidden;}
-.theme-mock i{position:absolute; display:block; border-radius:2px;}
-.theme-mock .tm-bar{left:8px; top:8px; width:46%; height:7px; background:var(--tm-a);}
-.theme-mock .tm-line{left:8px; top:22px; width:72%; height:3.5px; background:color-mix(in srgb,var(--tm-a) 32%, var(--tm-p));}
-.theme-mock .tm-line.short{top:30px; width:52%;}
-.theme-mock .tm-dot{right:8px; top:8px; width:12px; height:12px; border-radius:50%; background:var(--tm-b);}
-.theme-group-label{font-family:var(--mono); font-size:calc(10px * var(--fs)); letter-spacing:.2em; text-transform:uppercase; color:var(--ink-faint); margin:14px 0 8px;}
-#themeGrid > .theme-group-label:first-child{margin-top:0;}
 /* settings section heads (reuse the About page's chip language) */
 .set-head{display:flex; align-items:center; gap:12px; padding:12px 0 2px;}
 .set-head h2{margin:0; font-family:var(--display); font-weight:600; font-size:calc(19px * var(--fs)); letter-spacing:-.01em; color:var(--ink);}
@@ -7938,17 +7425,7 @@ body[data-theme="gazette"] .coll-ic{ color:var(--ink); }
 .set-card.danger .set-head h2{color:var(--zh);}
 .danger-btn{border-color:color-mix(in srgb,var(--zh) 55%, var(--rule)); color:var(--zh);}
 .danger-btn:hover{background:var(--zh-wash);}
-/* ON A PHONE THE PICKER IS THREE ACROSS, A SWATCH AND A NAME (Nov 2026, out of the Settings audit: seven tiles
-   in two columns were 770px, and fifteen would be 1,200). The line under the name — the day it was unlocked —
-   is in the tile's tooltip already and is what gives way; the name is set smaller so "Aquamarine" fits. */
 @media (max-width: 640px){
-  .theme-grid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px;}
-  .theme-opt{padding:8px; gap:7px; min-width:0;}
-  .theme-opt .theme-mock{height:38px;}
-  .theme-opt .theme-name{font-size:calc(12.5px * var(--fs)); max-width:100%; overflow-wrap:anywhere;}
-  .theme-opt[data-theme="arcade"] .theme-name{font-size:calc(8.5px * var(--fs));}
-  .theme-opt .theme-tag{display:none;}
-  .theme-opt.theme-locked .theme-tag{display:block; font-size:calc(8px * var(--fs));}
   .narr-grid{grid-template-columns:1fr;}
 }
 
@@ -9001,295 +8478,6 @@ body.night .bk-prose .bk-fig img{filter:brightness(.86); background:#f6f2ea;} /*
 .ed-day.off{background:color-mix(in srgb,var(--zh) 12%,var(--card)); border-color:color-mix(in srgb,var(--zh) 45%,transparent); color:var(--zh);}
 .ed-day.off span{text-decoration:line-through; text-decoration-thickness:1px;}
 
-/* ============================================================
-   GEMSTONE THEMES (Sep 2026, on request)
-   ============================================================
-   "Create a number of new themes: Diamond, Ruby, Opalite, Jade, Emerald, Amber, Amethyst, Aquamarine,
-   Bloodstone, Carnelian, all inspired by the look and feel of their gemstones. Make each theme feel
-   unique in colors, shapes, etc."
-
-   FIVE OF THE STONES ARE GONE (2026-12-18, on request): Ruby, Jade, Amethyst, Aquamarine and Carnelian were
-   removed, with Marble from the block above. Their readings are kept below as history; a reader who wore
-   one falls through the `THEMES` whitelist in `applyTheme` to `folio`. Do not reintroduce them.
-
-   WHAT A THEME IS HERE is settled by the six above and is not re-argued: a full set of custom properties
-   for light and for night, ALL OF THEM HEX (the canvas globe parses and blends them — see the golden rule
-   in CLAUDE.md), plus whatever type, corner and ambient rules give it a character. So each stone below is
-   a palette, a font pairing drawn from the faces the stylesheet ALREADY imports, a corner radius, and one
-   signature treatment. Nothing here adds a webfont: there is one `@import` for the whole site and every
-   visitor pays for it whatever theme they wear.
-
-   HOW EACH STONE WAS READ, since "inspired by the gemstone" is a judgement and the next session should
-   not have to re-make it:
-     Diamond     colourless and faceted — near-white papers, cool steel ink, a CLIPPED corner rather than
-                 a rounded one (a brilliant has facets, not fillets), hairline rules, the highest contrast
-                 of the ten.
-     Ruby        pigeon's blood on warm ivory, garnet-dark night; a soft corner and a heavy serif, the
-                 stone being the one people call rich.
-     Opalite     milky and iridescent — the accent SHIFTS across a gradient rather than sitting still, and
-                 the corners are the roundest here. PROMOTED later the same month, on request, to be the
-                 site's DEFAULT and renamed Folio, so it is no longer one of the ten: read it at the top
-                 of this file, in `:root` / `body.night` and the `body[data-theme="folio"]` rules beside
-                 them. The one thing that changed in the move is the red — the stone's own milky pink was
-                 2.98:1 on its card, which is fine for a collectible and not for the answer term on every
-                 card the site deals.
-     Jade        carved nephrite: cool green over cream, a stepped inner rule on cards standing for the
-                 relief a carver leaves, and the site's own Chinese ink beside it.
-     Emerald     the STEP CUT — an emerald is cut in rectangular steps, so its cards are square-cornered
-                 with a doubled border, and its green is deeper and bluer than jade's.
-     Amber       fossil resin: everything warm and slightly translucent, a golden wash on the papers, and
-                 the softest, roundest cards of the warm three.
-     Amethyst    violet quartz, banded light to dark; a crystalline corner (one facet clipped) and a
-                 lighter, airier type than Ruby's.
-     Aquamarine  sea-pale beryl — the lightest and coolest of the ten, thin type, wide tracking, and a
-                 horizon gradient on the page ground.
-     Bloodstone  dark green heliotrope FLECKED WITH RED, which is the whole of the stone: a green so dark
-                 it reads near-black, with the red used only in small marks, and hard corners.
-     Carnelian   banded orange-red chalcedony: warm, opaque, a banded ambient, and a condensed display
-                 face where Amber takes a round one.
-
-   CONTRAST. `--ink` clears 12:1 on every paper below and `--ink-soft` 6:1, measured the same way the
-   CONTRAST block near the top of this file measures the originals. The quiet tokens (`--ink-faint`,
-   `--ochre`, `--geo`) are deliberately quiet here as they are there, and `body.hc` re-tones them to its
-   own solved values for every theme at once, so the mode covers these without a rule apiece.
-   ============================================================ */
-
-/* ---------- DIAMOND ---------- */
-body[data-theme="diamond"]{
-  --paper:#FBFCFD; --paper-2:#EEF1F5; --card:#FFFFFF;
-  --ink:#14181D; --ink-soft:#4A545F; --ink-faint:#8B959F; --rule:#DCE2E9;
-  --indigo:#2C6E9B; --indigo-bright:#3E8ABF; --indigo-wash:#E7F0F7; --ochre:#8A7B4E;
-  --zh:#A83A34; --zh-wash:#F6E7E6; --geo:#4E7C8A; --good:#2F7A5E;
-  --serif:"Folio Script Sans","Spectral",Georgia,serif; --display:"Folio Script Sans","Sora",system-ui,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-}
-body[data-theme="diamond"].night{
-  --paper:#0E1216; --paper-2:#080B0E; --card:#161C22;
-  --ink:#EDF2F7; --ink-soft:#AAB6C2; --ink-faint:#75818D; --rule:#2A333C;
-  --indigo:#7FC0E8; --indigo-bright:#A2D5F5; --indigo-wash:#152430; --ochre:#C0AE78;
-  --zh:#E0736A; --zh-wash:#31201F; --geo:#7FB3C2; --good:#66B58F;
-}
-/* a brilliant has FACETS, not fillets: every panel loses its top-left and bottom-right corner to a
-   45-degree cut, which is one clip-path rather than a radius and reads as a cut stone at any size */
-body[data-theme="diamond"] .card, body[data-theme="diamond"] .collection,
-body[data-theme="diamond"] .study-card, body[data-theme="diamond"] .banner,
-body[data-theme="diamond"] .game-tile, body[data-theme="diamond"] .placard{
-  border-radius:0; clip-path:polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
-}
-body[data-theme="diamond"] .btn, body[data-theme="diamond"] .grade{border-radius:2px;}
-body[data-theme="diamond"] .page-head h1, body[data-theme="diamond"] .brand .mark{
-  font-family:var(--display); font-weight:600; letter-spacing:.01em;
-}
-/* the ground: a faint radial glint, as light caught in a table facet */
-body[data-theme="diamond"]::before{
-  background:radial-gradient(120% 90% at 50% -10%, #FFFFFF 0%, #F3F6FA 45%, #EAEFF5 100%);
-  opacity:1; filter:none;
-}
-body[data-theme="diamond"].night::before{
-  background:radial-gradient(120% 90% at 50% -10%, #18202A 0%, #10161C 48%, #0B0F13 100%);
-}
-
-/* ---------- OPALITE — RETIRED Sep 2026: IT IS THE DEFAULT NOW ----------
-   On request, the Opalite theme replaced the default and took its name, so its tokens live in `:root` /
-   `body.night` at the top of this file and its signature treatments sit beside them under
-   `body[data-theme="folio"]`. There is no `opalite` id left in `THEMES`, so a reader who was wearing it
-   falls through the whitelist in `applyTheme` to `folio` and sees the same thing they always did.
-   Do NOT re-add a gemstone block here under that name: two blocks would then define one palette. */
-
-/* ---------- EMERALD ---------- */
-body[data-theme="emerald"]{
-  --paper:#F2F7F3; --paper-2:#E0EBE3; --card:#F9FCFA;
-  --ink:#0F1A14; --ink-soft:#3A5245; --ink-faint:#788D80; --rule:#CBDCD1;
-  --indigo:#0F6B4B; --indigo-bright:#158A61; --indigo-wash:#DDEFE5; --ochre:#B08A2E;
-  --zh:#9C3B33; --zh-wash:#F1DFDC; --geo:#3F7D69; --good:#2F7B52;
-  --serif:"Folio Script Sans","EB Garamond",Georgia,serif; --display:"Folio Script Sans","Cinzel",Georgia,serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-}
-body[data-theme="emerald"].night{
-  --paper:#0A1410; --paper-2:#050C09; --card:#101F18;
-  --ink:#E3F2E9; --ink-soft:#A0BCAD; --ink-faint:#6E8A7B; --rule:#20362B;
-  --indigo:#4FC792; --indigo-bright:#72E0AF; --indigo-wash:#0F2A1E; --ochre:#D0A93F;
-  --zh:#D9736A; --zh-wash:#2B1917; --geo:#6FB295; --good:#66BC8B;
-}
-/* THE STEP CUT. An emerald is cut in rectangular steps, so the corners are square and the border is
-   DOUBLED — an outer hairline and an inner one with the card's own paper between them. */
-body[data-theme="emerald"] .card, body[data-theme="emerald"] .collection,
-body[data-theme="emerald"] .study-card, body[data-theme="emerald"] .banner,
-body[data-theme="emerald"] .game-tile, body[data-theme="emerald"] .placard{
-  border-radius:0;
-  box-shadow:inset 0 0 0 3px var(--card), inset 0 0 0 4px color-mix(in srgb,var(--indigo) 30%, transparent);
-}
-body[data-theme="emerald"] .btn, body[data-theme="emerald"] .grade{border-radius:0;}
-body[data-theme="emerald"] .page-head h1, body[data-theme="emerald"] .brand .mark,
-body[data-theme="emerald"] .collection-title{
-  font-family:var(--display); font-weight:600; text-transform:uppercase; letter-spacing:.08em;
-}
-body[data-theme="emerald"]::before{
-  background:linear-gradient(160deg,#F5F9F5 0%, #EAF3EC 55%, #DFEBE3 100%);
-  opacity:1; filter:none;
-}
-body[data-theme="emerald"].night::before{
-  background:linear-gradient(160deg,#0D1A14 0%, #08120D 60%, #050A07 100%);
-}
-
-/* ---------- AMBER ---------- */
-body[data-theme="amber"]{
-  --paper:#FBF4E7; --paper-2:#F2E5CE; --card:#FFFBF2;
-  --ink:#241A0C; --ink-soft:#5A4525; --ink-faint:#9C8560; --rule:#E6D5B6;
-  --indigo:#A9691A; --indigo-bright:#C8822B; --indigo-wash:#F7E9D3; --ochre:#9A7220;
-  --zh:#9E3F22; --zh-wash:#F5E0D6; --geo:#7C6A2E; --good:#6B7A2C;
-  --serif:"Folio Script Sans","Lora",Georgia,serif; --display:"Folio Script Sans","Fraunces",Georgia,serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-}
-body[data-theme="amber"].night{
-  --paper:#171003; --paper-2:#0F0A02; --card:#221808;
-  --ink:#F8EDD8; --ink-soft:#C9AF83; --ink-faint:#94805B; --rule:#3B2D14;
-  --indigo:#E0A94A; --indigo-bright:#F5C46A; --indigo-wash:#33240C; --ochre:#D6A63C;
-  --zh:#E08050; --zh-wash:#331C10; --geo:#B5A253; --good:#A8B45A;
-}
-/* resin: everything soft-cornered and warm, with a honeyed glow rather than a hard shadow */
-body[data-theme="amber"] .card, body[data-theme="amber"] .collection,
-body[data-theme="amber"] .study-card, body[data-theme="amber"] .banner,
-body[data-theme="amber"] .game-tile, body[data-theme="amber"] .placard{
-  border-radius:16px; box-shadow:0 8px 26px color-mix(in srgb,#A9691A 14%, transparent);
-}
-body[data-theme="amber"] .page-head h1, body[data-theme="amber"] .brand .mark{
-  font-family:var(--display); font-weight:600; letter-spacing:-.005em;
-}
-body[data-theme="amber"]::before{
-  background:radial-gradient(120% 100% at 50% 0%, #FFF8EA 0%, #F8EDD8 50%, #EFE0C4 100%);
-  opacity:1; filter:none;
-}
-body[data-theme="amber"].night::before{
-  background:radial-gradient(120% 100% at 50% 0%, #2A1D07 0%, #170F03 55%, #0D0902 100%);
-}
-
-/* ---------- BLOODSTONE ---------- */
-body[data-theme="bloodstone"]{
-  --paper:#EFF3EE; --paper-2:#DDE5DC; --card:#F7FAF6;
-  --ink:#121A14; --ink-soft:#3D4C41; --ink-faint:#7A8A7D; --rule:#C9D5C7;
-  --indigo:#2A5741; --indigo-bright:#376F53; --indigo-wash:#DEE9E1; --ochre:#8E6B2A;
-  --zh:#A62B22; --zh-wash:#F3DEDB; --geo:#4A6B55; --good:#3D7A4E;
-  --serif:"Folio Script Sans","PT Serif",Georgia,serif; --display:"Folio Script Sans","Oswald",system-ui,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-}
-body[data-theme="bloodstone"].night{
-  --paper:#0B110D; --paper-2:#060A07; --card:#121C15;
-  --ink:#E4EDE5; --ink-soft:#A3B5A7; --ink-faint:#728478; --rule:#223028;
-  --indigo:#5FA582; --indigo-bright:#7CC4A0; --indigo-wash:#132419; --ochre:#C09A48;
-  --zh:#E05B4E; --zh-wash:#2C1512; --geo:#7BA88C; --good:#6FB07E;
-}
-/* HARD CORNERS AND A FLECK. The stone is a dark green so deep it reads near-black, and the red appears
-   only in small marks — so the red is spent on the ONE thing that has to be found at a glance rather than
-   on any surface: the marks that say something is due, wrong, or waiting. */
-body[data-theme="bloodstone"] .card, body[data-theme="bloodstone"] .collection,
-body[data-theme="bloodstone"] .study-card, body[data-theme="bloodstone"] .banner,
-body[data-theme="bloodstone"] .game-tile, body[data-theme="bloodstone"] .placard{border-radius:3px;}
-body[data-theme="bloodstone"] .btn, body[data-theme="bloodstone"] .grade{border-radius:2px;}
-body[data-theme="bloodstone"] .page-head h1, body[data-theme="bloodstone"] .brand .mark,
-body[data-theme="bloodstone"] .collection-title{
-  font-family:var(--display); font-weight:600; text-transform:uppercase; letter-spacing:.06em;
-}
-body[data-theme="bloodstone"]::before{
-  background:linear-gradient(150deg,#EDF2EC 0%, #E6EEE5 60%, #DCE6DA 100%);
-  opacity:1; filter:none;
-}
-body[data-theme="bloodstone"].night::before{
-  background:linear-gradient(150deg,#0E150F 0%, #0A0F0B 60%, #060907 100%);
-}
-
-/* ---------- CONTRAST (2026-12-19, on request) ----------
-   "A mostly deep black / bright white look, with minor accents in a vibrant red." So the accent token
-   (--indigo — buttons, the active tab, links) IS the ink: black by day, white at night, and the red is
-   kept to --zh (the answer term, footnote and citation marks), the rewards and two rules of chrome — the
-   top bar's underline and a page title's bar. Every foreground clears 4.6:1 on all three papers by day
-   (the red #D9001B: 5.3 on white, 4.65 on --paper-2) and 5.1:1 at night. Panels are square, drawn with a
-   black rule and no shadow; the ground is flat paper. */
-body[data-theme="contrast"]{
-  --paper:#FFFFFF; --paper-2:#F0F0F0; --card:#FFFFFF;
-  --ink:#000000; --ink-soft:#2B2B2B; --ink-faint:#666666; --rule:#CFCFCF;
-  --indigo:#000000; --indigo-bright:#333333; --indigo-wash:#EDEDED; --ochre:#B00016;
-  --zh:#D9001B; --zh-wash:#FFE3E6; --geo:#4D4D4D; --good:#0B7A3B;
-  --serif:"Folio Script Sans","Inter",system-ui,sans-serif; --display:"Folio Script Sans","Space Grotesk","Inter",sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-}
-body[data-theme="contrast"].night{
-  --paper:#050505; --paper-2:#000000; --card:#121212;
-  --ink:#FFFFFF; --ink-soft:#D4D4D4; --ink-faint:#9A9A9A; --rule:#333333;
-  --indigo:#FFFFFF; --indigo-bright:#CCCCCC; --indigo-wash:#1F1F1F; --ochre:#FF5A5F;
-  --zh:#FF3341; --zh-wash:#2E0A0E; --geo:#B0B0B0; --good:#4CD07D;
-}
-body[data-theme="contrast"] .card, body[data-theme="contrast"] .collection,
-body[data-theme="contrast"] .study-card, body[data-theme="contrast"] .banner,
-body[data-theme="contrast"] .game-tile, body[data-theme="contrast"] .placard{
-  border-radius:0; border-color:var(--ink); box-shadow:none;
-}
-body[data-theme="contrast"] .btn, body[data-theme="contrast"] .grade{border-radius:0;}
-body[data-theme="contrast"] .page-head h1, body[data-theme="contrast"] .brand .mark,
-body[data-theme="contrast"] .collection-title{
-  font-family:var(--display); font-weight:700; letter-spacing:-.02em;
-}
-/* the two red rules: under the top bar, and a short bar under a page's title */
-body[data-theme="contrast"] .topbar{ border-bottom:3px solid var(--zh); }
-body[data-theme="contrast"] .page-head::after{ width:56px; height:4px; border-radius:0; background:var(--zh); }
-body[data-theme="contrast"]::before{ background:var(--paper); opacity:1; filter:none; }
-
-/* ---------- EACH STONE'S COLLECTION BANNER ----------
-   THE BASE `.collection-deco` IS A STRONG WASH — the collection's hue at 46% to 76% — and every theme on
-   the site overrides it, which is not decoration but a legibility requirement: the row's own quiet text
-   (`STUDIED`, the card count, the progress bar) is `--ink-faint` over whatever this paints, and at 46% of
-   a saturated hue it is unreadable. The ten below fell through to that base for an hour and Emerald was
-   the one that showed it — deep salmon banners with the count barely visible on them.
-   So each stone gets a treatment of its own, in the register the stone suggests, and none of them mixes
-   the hue past about a fifth: the hue is there to SAY WHICH COLLECTION, and the words on top of it are
-   what the reader is actually reading. `.night` flips each so the light text keeps the darker end,
-   exactly as the base rule does. */
-body[data-theme="diamond"] .collection-deco{
-  background:linear-gradient(112deg, color-mix(in srgb,var(--coll-bg) 15%, var(--card)) 0%, var(--card) 46%),
-             linear-gradient(112deg, transparent 54%, color-mix(in srgb,#FFFFFF 70%, transparent) 56%, transparent 60%);
-}
-body[data-theme="diamond"].night .collection-deco{
-  background:linear-gradient(112deg, color-mix(in srgb,var(--coll-bg) 34%, var(--card)) 0%, var(--card) 50%),
-             linear-gradient(112deg, transparent 54%, color-mix(in srgb,#FFFFFF 14%, transparent) 56%, transparent 60%);
-}
-/* Emerald: the STEP CUT again — the hue in flat rectangular steps down the leading edge rather than a
-   gradient, since a step cut has no curved facets anywhere on it */
-body[data-theme="emerald"] .collection-deco{
-  background:linear-gradient(90deg,
-    color-mix(in srgb,var(--coll-bg) 32%, var(--card)) 0 10px,
-    color-mix(in srgb,var(--coll-bg) 18%, var(--card)) 10px 22px,
-    color-mix(in srgb,var(--coll-bg) 9%, var(--card)) 22px 38px,
-    var(--card) 38px 100%);
-}
-body[data-theme="emerald"].night .collection-deco{
-  background:linear-gradient(90deg,
-    color-mix(in srgb,var(--coll-bg) 62%, var(--card)) 0 10px,
-    color-mix(in srgb,var(--coll-bg) 38%, var(--card)) 10px 22px,
-    color-mix(in srgb,var(--coll-bg) 20%, var(--card)) 22px 38px,
-    var(--card) 38px 100%);
-}
-/* Amber: the hue suspended in resin — a soft warm glow with no edge to it at all */
-body[data-theme="amber"] .collection-deco{
-  background:radial-gradient(140% 200% at 12% 0%, color-mix(in srgb,var(--coll-bg) 19%, var(--card)) 0%, var(--card) 70%);
-}
-body[data-theme="amber"].night .collection-deco{
-  background:radial-gradient(140% 200% at 12% 0%, color-mix(in srgb,var(--coll-bg) 42%, var(--card)) 0%, var(--card) 74%);
-}
-/* Bloodstone: FLECKED, not washed. The stone is dark green with the colour in specks, so the hue appears
-   as one small mark at the trailing edge and nowhere else — the most restrained of the ten by design. */
-body[data-theme="bloodstone"] .collection-deco{
-  background:linear-gradient(90deg, var(--card) 0 calc(100% - 54px), color-mix(in srgb,var(--coll-bg) 26%, var(--card)) calc(100% - 54px) 100%);
-}
-body[data-theme="bloodstone"].night .collection-deco{
-  background:linear-gradient(90deg, var(--card) 0 calc(100% - 54px), color-mix(in srgb,var(--coll-bg) 52%, var(--card)) calc(100% - 54px) 100%);
-}
-/* Contrast: no wash at all — the card's own white or black, with the collection's hue as one solid
-   6px edge, so the banner's quiet text sits on plain paper. */
-body[data-theme="contrast"] .collection-deco,
-body[data-theme="contrast"].night .collection-deco{
-  background:linear-gradient(90deg, var(--coll-bg) 0 6px, var(--card) 6px 100%);
-}
-
 /* THE FIRST-SESSION PAGE AS AN INTRODUCTION (Dec 2026, on request — see PAGES.order). One column, phone
    first; every section title is `.oi-h`, one font and size, on request. The difficulty scale is one hue,
    light to dark; the kinds of card are six hues checked for colour-blind separation (the dataviz
@@ -9903,30 +9091,6 @@ button.tl-lab:focus-visible{outline:2px solid var(--indigo); outline-offset:2px;
 }
 body.night .page .rv-banner, body.night .page .rv-banner:hover{--sky:#1A1F4D; --sky-2:#0F1230; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
 .page .rv-banner.done, .page .rv-banner.won{background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-/* EACH THEME DRESSES THE STUDY BANNER IN ITS OWN COLOURS (Nov 2026, on request: "the banner … looks identical
-   in each one"). The deep indigo above is Folio's; every other theme sets the same five tokens to a deep version
-   of its own signature hue (and a night pair darker still), so the white title, the three piles and the white
-   button keep the contrast the indigo measured. Marble's stone-slab background for `.banner` outranked the
-   indigo outright and drew white text on pale stone; these rules outrank it in turn. */
-body[data-theme="synth"] .page .rv-banner, body[data-theme="synth"] .page .rv-banner:hover{--sky:#43197A; --sky-2:#1F0A40; --sky-rose:#FF9AD0; --sky-blue:#CDB0FF; --sky-green:#6FF0CF; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="synth"].night .page .rv-banner, body[data-theme="synth"].night .page .rv-banner:hover{--sky:#2C0F56; --sky-2:#120620; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="arcade"] .page .rv-banner, body[data-theme="arcade"] .page .rv-banner:hover{--sky:#0B5299; --sky-2:#062C57; --sky-rose:#FF9C8F; --sky-blue:#8FD3FF; --sky-green:#8FE0A0; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="arcade"].night .page .rv-banner, body[data-theme="arcade"].night .page .rv-banner:hover{--sky:#093C72; --sky-2:#04182E; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="academy"] .page .rv-banner, body[data-theme="academy"] .page .rv-banner:hover{--sky:#6A1E2D; --sky-2:#16305B; --sky-rose:#F2B8C2; --sky-blue:#A9C2EE; --sky-green:#9CD3A2; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="academy"].night .page .rv-banner, body[data-theme="academy"].night .page .rv-banner:hover{--sky:#4A1520; --sky-2:#0E1B33; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="gazette"] .page .rv-banner, body[data-theme="gazette"] .page .rv-banner:hover{--sky:#2B2A26; --sky-2:#121210; --sky-rose:#FF9483; --sky-blue:#B4C6F0; --sky-green:#9CD49E; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="gazette"].night .page .rv-banner, body[data-theme="gazette"].night .page .rv-banner:hover{--sky:#22211E; --sky-2:#0B0B0A; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="diamond"] .page .rv-banner, body[data-theme="diamond"] .page .rv-banner:hover{--sky:#22557A; --sky-2:#0F2A3F; --sky-rose:#F6B5B0; --sky-blue:#A8D8F7; --sky-green:#93DDB8; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="diamond"].night .page .rv-banner, body[data-theme="diamond"].night .page .rv-banner:hover{--sky:#183E5B; --sky-2:#091A28; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="emerald"] .page .rv-banner, body[data-theme="emerald"] .page .rv-banner:hover{--sky:#0C5E40; --sky-2:#04301F; --sky-rose:#F7B3A9; --sky-blue:#A9C8FF; --sky-green:#A7E8B5; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="emerald"].night .page .rv-banner, body[data-theme="emerald"].night .page .rv-banner:hover{--sky:#084731; --sky-2:#021A11; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="amber"] .page .rv-banner, body[data-theme="amber"] .page .rv-banner:hover{--sky:#7C4B10; --sky-2:#3D2406; --sky-rose:#FFB89A; --sky-blue:#B9CCFF; --sky-green:#C9DC8C; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="amber"].night .page .rv-banner, body[data-theme="amber"].night .page .rv-banner:hover{--sky:#5C380C; --sky-2:#231503; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="bloodstone"] .page .rv-banner, body[data-theme="bloodstone"] .page .rv-banner:hover{--sky:#25503E; --sky-2:#10261C; --sky-rose:#FF9C91; --sky-blue:#A9C4FF; --sky-green:#A9DF9A; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="bloodstone"].night .page .rv-banner, body[data-theme="bloodstone"].night .page .rv-banner:hover{--sky:#1B3B2D; --sky-2:#09150F; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="contrast"] .page .rv-banner, body[data-theme="contrast"] .page .rv-banner:hover{--sky:#1A1A1A; --sky-2:#000000; --sky-rose:#FF6670; --sky-blue:#E6E6E6; --sky-green:#7BE0A0; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%); border-left:6px solid #D9001B;}
-body[data-theme="contrast"].night .page .rv-banner, body[data-theme="contrast"].night .page .rv-banner:hover{--sky:#1C1C1C; --sky-2:#0A0A0A; box-shadow:inset 0 0 0 1px #3A3A3A;}
-body[data-theme="contrast"] .page .rv-banner .cta .btn{border-radius:0;}
 .rv-banner .body{flex:1; min-width:0;}
 /* the eyebrow is GREY (Oct 2026, on request) — at .62 it still clears 4.5:1 on the gradient's lighter end */
 .rv-banner .hero-eyebrow{display:block; font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.16em; text-transform:uppercase; font-weight:600; color:rgba(242,243,255,.62);}
@@ -11758,22 +10922,33 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 /* eight tiles fit one row of the page's width rather than seven and one */
 .ex-tiles{grid-template-columns:repeat(auto-fit, minmax(88px, 1fr));}
 
-/* THE STUDIED DECK'S BAR ON THE COMPLETION SCREEN (2026-11-26, on request) — the home row's two progresses (met: the
-   light teal, learned: the indigo over it) with today's share of each picked out in gold. */
+/* Session progress. Greens are learned, blue is in progress, and gold
+   marks the first encounter. Give even a single new card a tappable edge. */
 .sc-progress{margin:20px auto 22px; max-width:520px; text-align:left;}
 .sc-decks{display:grid; gap:14px; margin:14px 0 0 4px; padding-left:16px; border-left:2px solid var(--rule);}
 .sc-decks .sc-prog-t{font-size:calc(13px * var(--fs)); color:var(--ink-soft);}
-.sc-decks .sc-prog-track{height:6px;}
 .sc-prog-h{display:flex; flex-wrap:wrap; justify-content:space-between; gap:3px 12px; align-items:baseline; margin-bottom:6px;}
 .sc-prog-t{font-weight:600; overflow-wrap:anywhere;}
 .sc-prog-n{font-family:var(--mono); font-size:calc(11.5px * var(--fs)); color:var(--ink-faint);}
 .sc-prog-gain{color:var(--ochre); font-weight:600;}
-.sc-prog-track{position:relative; height:10px; border-radius:6px; background:var(--rule); overflow:hidden;}
-.sc-seg{position:absolute; top:0; bottom:0; left:0;}
-.sc-seen{background:var(--newterm);}
-.sc-learn{background:var(--indigo);}
-.sc-seen-new{background:var(--ochre);}
-.sc-learn-new{background:var(--ochre); filter:brightness(.72);}
+.sc-key{display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:10px; font-size:calc(12px * var(--fs)); color:var(--ink-soft);}
+.sc-key span{display:inline-flex; align-items:center; gap:5px;}
+.sc-key span::before{content:""; width:10px; height:10px; background:var(--segment); border-radius:3px;}
+.sc-prog-track{display:flex; gap:2px; align-items:center;}
+.sc-seg{
+  appearance:none; flex:0 1 0; min-width:14px; height:16px; padding:0; border:0;
+  position:relative; border-radius:3px; background:var(--segment);
+}
+.sc-seg:first-child{border-top-left-radius:9px; border-bottom-left-radius:9px;}
+.sc-seg:last-child{border-top-right-radius:9px; border-bottom-right-radius:9px;}
+.sc-seg::before{content:""; position:absolute; inset:-8px 0;}
+.sc-seg:hover,.sc-seg[aria-expanded="true"]{outline:2px solid var(--ink); outline-offset:1px;}
+.sc-learn{--segment:#0BA781;}
+.sc-learn-new{--segment:#90D839;}
+.sc-seen{--segment:#4299F5;}
+.sc-seen-new{--segment:#FFB52E;}
+.sc-unseen{--segment:#DCE3EF;}
+.night .sc-unseen{--segment:#52637C;}
 
 /* ============================================================
    THE READ-ALOUD PLAYER (Dec 2026, listen/listen.js; docs/library-feature.md "The read-aloud player").
@@ -11935,333 +11110,13 @@ circle.cg-c1[fill="none"]{stroke:var(--cg1);}
 .cg-tip{position:absolute; z-index:5; pointer-events:none; padding:6px 9px; border-radius:7px; background:var(--ink); color:var(--card); font-size:calc(12px * var(--fs)); line-height:1.4; white-space:nowrap; box-shadow:0 4px 14px rgba(0,0,0,.18);}
 .cg-tip b{font-weight:600;}
 
-/* ============================================================
-   THEMES ACROSS EVERYTHING (2026-12-18, on request)
-   ============================================================
-   "Since adding the other themes, we've made several visual changes to the default theme which
-   automatically also applied to the other themes, such as the color of already discovered gloss links,
-   the gradient/checkmarks in completed minigames, and new elements on the Library page etc. … ensure all
-   themes have their own themes applied across everything and nothing looks out of place."
-
-   WHAT HAD LEAKED, and the one fix for each:
-   1. TOKENS ADDED AFTER THE THEMES were declared in `:root` / `body.night` alone, so every theme wore the
-      opal's: `--ink-quiet` (a lavender grey on Amber's honey), `--seenterm` (the read-term purple),
-      `--newterm`, `--admin`. Each theme now declares its own, light and night, solved the way `:root`
-      solved its own: the theme's hue walked toward its ink until it clears 4.6:1 on all three papers.
-   2. THE REWARD GOLD AND THE PERFECT-SCORE SEAL were literals (see `--gold` at the top of the file, now
-      tokens). Each theme re-points them below — mostly a gold of its own, and where the theme has a truer
-      "perfect" than gold (Academy's claret wax, Gazette's stamp red, Bloodstone's red fleck, Diamond's
-      platinum) the seal and a played tile's wash take that instead. `--gt-gold` is the played tile's.
-   3. THE NEWER SURFACES — the Library's Reading room and Desk, the home boxes, the review week, the
-      listen strip, the settings and account cards — were written with the default's 12–22px fillets and
-      never joined any theme's list of panels, so a square-cut Emerald page held rounded Library panels.
-      Each theme now gives them its own corner and frame (`:is()` lists below); a DISPLAY panel also takes
-      the theme's signature (Diamond's facet, Emerald's step-cut rule, Amber's glow, Arcade's hard offset,
-      Synth's neon), a dense or interactive one only the corner, so focus rings are never clipped.
-   NOTHING HERE TOUCHES THE DEFAULT: every rule is scoped to a named theme. A new surface joins the lists
-   in `shapes` below; a new colour token gets a row per theme here, or it leaks again.
-   ============================================================ */
-/* ---------- tokens ---------- */
-/* SYNTH: neon amber, the arcade-cabinet marquee rather than leaf */
-body[data-theme="synth"]{ --ink-quiet:#675A8C; --seenterm:#A8128F; --newterm:#056C7C; --admin:#B0127A;
-  --gold:#E09A00; --gold-2:#FFD36B; --gold-ink:#8D6114; --gold-deep:#895E15; --gold-pale:#F3D99E;
-  --gold-n:#FFC94D; --gold-n0:#E4B34A; --gold-n2:#FFE19D; --gold-n3:#FFEABB; --gold-nbg:#533F39;
-  --seal-hi:#FFF1B8; --seal:#FFC94D; --seal-lo:#E08A00; --seal-mid:#F2A900; --seal-ink:#5A3300; }
-body[data-theme="synth"].night{ --ink-quiet:#8A78C0; --seenterm:#FF8AE0; --newterm:#3DE0F0; --admin:#FF8AD0; }
-body[data-theme="synth"] .game-tile, body[data-theme="synth"] .active-deck{ --gt-gold:#D98E00; }
-body[data-theme="synth"].night .game-tile, body[data-theme="synth"].night .active-deck{ --gt-gold:#FFC94D; }
-/* ARCADE: the coin gold the theme already names --ochre */
-body[data-theme="arcade"]{ --ink-quiet:#556675; --seenterm:#7A3DC8; --newterm:#0F707A; --admin:#A0288E;
-  --gold:#C98E06; --gold-2:#F5C542; --gold-ink:#896815; --gold-deep:#7F6118; --gold-pale:#EAD4A0;
-  --gold-n:#FFC53D; --gold-n0:#E2B13C; --gold-n2:#FFDF94; --gold-n3:#FFE9B5; --gold-nbg:#4C4836;
-  --seal-hi:#FFF0A8; --seal:#FFC53D; --seal-lo:#C98E06; --seal-mid:#E6A800; --seal-ink:#4A3200; }
-body[data-theme="arcade"].night{ --ink-quiet:#738BA1; --seenterm:#C59BFF; --newterm:#4FD8E0; --admin:#F08AE0; }
-body[data-theme="arcade"] .game-tile, body[data-theme="arcade"] .active-deck{ --gt-gold:#C98E06; }
-body[data-theme="arcade"].night .game-tile, body[data-theme="arcade"].night .active-deck{ --gt-gold:#FFC53D; }
-/* ACADEMY: gold leaf for rewards; a perfect score is a CLARET WAX SEAL, the faculty's own */
-body[data-theme="academy"]{ --ink-quiet:#6B644C; --seenterm:#6B2F6B; --newterm:#2F6E6A; --admin:#7A2659;
-  --gold:#A9822F; --gold-2:#D9BC72; --gold-ink:#846729; --gold-deep:#775E26; --gold-pale:#DCCCA7;
-  --gold-n:#C9A25A; --gold-n0:#B39255; --gold-n2:#E1CCA4; --gold-n3:#EADCC0; --gold-nbg:#403C39;
-  --seal-hi:#E89AA5; --seal:#B4384A; --seal-lo:#7A1B2A; --seal-mid:#9A2A3A; --seal-ink:#FFF1F2; }
-body[data-theme="academy"].night{ --ink-quiet:#8A846C; --seenterm:#D3A2D3; --newterm:#8CC6C0; --admin:#DDA0C4; }
-body[data-theme="academy"] .game-tile, body[data-theme="academy"] .active-deck{ --gt-gold:#8E2233; }
-body[data-theme="academy"].night .game-tile, body[data-theme="academy"].night .active-deck{ --gt-gold:#CD5F6A; }
-/* GAZETTE: a sepia for rewards; a perfect score is the RUBBER-STAMP RED, the one colour the paper prints */
-body[data-theme="gazette"]{ --ink-quiet:#53524C; --seenterm:#664F34; --newterm:#39585B; --admin:#7A2A50;
-  --gold:#8E6A2A; --gold-2:#C2A565; --gold-ink:#745826; --gold-deep:#695024; --gold-pale:#C6B79A;
-  --gold-n:#C9A45E; --gold-n0:#B49456; --gold-n2:#E1CDA6; --gold-n3:#EADCC2; --gold-nbg:#483E2A;
-  --seal-hi:#E8867C; --seal:#C23A2E; --seal-lo:#8A1C14; --seal-mid:#A92B21; --seal-ink:#FFF1EF; }
-body[data-theme="gazette"].night{ --ink-quiet:#8A877D; --seenterm:#C2A882; --newterm:#9DBFC2; --admin:#D9A0BC; }
-body[data-theme="gazette"] .game-tile, body[data-theme="gazette"] .active-deck{ --gt-gold:#B5271D; }
-body[data-theme="gazette"].night .game-tile, body[data-theme="gazette"].night .active-deck{ --gt-gold:#E0675C; }
-/* DIAMOND: champagne for rewards; a perfect score is PLATINUM, a colourless stone's setting */
-body[data-theme="diamond"]{ --ink-quiet:#656D75; --seenterm:#6A4FA0; --newterm:#1F7480; --admin:#8A3A7C;
-  --gold:#9C8A55; --gold-2:#D6CBA6; --gold-ink:#7E7149; --gold-deep:#6E6342; --gold-pale:#D9D3BE;
-  --gold-n:#D6C48E; --gold-n0:#BFB081; --gold-n2:#E8DFC1; --gold-n3:#EFE9D4; --gold-nbg:#46463D;
-  --seal-hi:#F2F5F8; --seal:#B4C0CC; --seal-lo:#5F6E7D; --seal-mid:#8695A4; --seal-ink:#1F2A35; }
-body[data-theme="diamond"].night{ --ink-quiet:#7A8691; --seenterm:#B9A6E8; --newterm:#7FD0D8; --admin:#D9A0D0; }
-body[data-theme="diamond"] .game-tile, body[data-theme="diamond"] .active-deck{ --gt-gold:#6E7F92; }
-body[data-theme="diamond"].night .game-tile, body[data-theme="diamond"].night .active-deck{ --gt-gold:#B9C4CF; }
-/* EMERALD: the yellow gold an emerald is set in, its own --ochre */
-body[data-theme="emerald"]{ --ink-quiet:#586A60; --seenterm:#6E3F86; --newterm:#1B6E80; --admin:#8A2F6E;
-  --gold:#B08A2E; --gold-2:#DCC27A; --gold-ink:#836B27; --gold-deep:#766225; --gold-pale:#DDD1AC;
-  --gold-n:#D0A93F; --gold-n0:#B9983A; --gold-n2:#E5D095; --gold-n3:#EDDEB6; --gold-nbg:#404222;
-  --seal-hi:#F4E7B5; --seal:#DCC06A; --seal-lo:#A8842A; --seal-mid:#C6A548; --seal-ink:#3E2E06; }
-body[data-theme="emerald"].night{ --ink-quiet:#708C7D; --seenterm:#C9A3DE; --newterm:#7CCFDD; --admin:#DE9EC8; }
-body[data-theme="emerald"] .game-tile, body[data-theme="emerald"] .active-deck{ --gt-gold:#B08A2E; }
-body[data-theme="emerald"].night .game-tile, body[data-theme="emerald"].night .active-deck{ --gt-gold:#D0A93F; }
-/* AMBER: honeyed resin, a shade redder than the accent so a reward still reads against it */
-body[data-theme="amber"]{ --ink-quiet:#766345; --seenterm:#7A3B6E; --newterm:#2B6E70; --admin:#8E2F5E;
-  --gold:#B8741F; --gold-2:#EBC27A; --gold-ink:#9A621B; --gold-deep:#865519; --gold-pale:#E4C8A2;
-  --gold-n:#F5C46A; --gold-n0:#DCAF5E; --gold-n2:#FADFAD; --gold-n3:#FBE9C6; --gold-nbg:#574320;
-  --seal-hi:#FFE9B8; --seal:#F0B85A; --seal-lo:#B06A16; --seal-mid:#D8902E; --seal-ink:#4A2A04; }
-body[data-theme="amber"].night{ --ink-quiet:#96825E; --seenterm:#D9A0C8; --newterm:#8CCFC8; --admin:#E8A0BE; }
-body[data-theme="amber"] .game-tile, body[data-theme="amber"] .active-deck{ --gt-gold:#B8741F; }
-body[data-theme="amber"].night .game-tile, body[data-theme="amber"].night .active-deck{ --gt-gold:#F5C46A; }
-/* BLOODSTONE: a dull gold for rewards; a perfect score is the RED FLECK the stone is named for */
-body[data-theme="bloodstone"]{ --ink-quiet:#59665B; --seenterm:#6A3C8F; --newterm:#1E6A80; --admin:#7E2C6A;
-  --gold:#8E6B2A; --gold-2:#C9A962; --gold-ink:#876629; --gold-deep:#755B26; --gold-pale:#CFC4A8;
-  --gold-n:#C09A48; --gold-n0:#AB8B42; --gold-n2:#DCC79A; --gold-n3:#E7D9B9; --gold-nbg:#3E3C22;
-  --seal-hi:#F08A80; --seal:#C2372C; --seal-lo:#7E1A14; --seal-mid:#A62B22; --seal-ink:#FFF0EE; }
-body[data-theme="bloodstone"].night{ --ink-quiet:#77887C; --seenterm:#C4A6F0; --newterm:#7FCAD8; --admin:#D49ACB; }
-body[data-theme="bloodstone"] .game-tile, body[data-theme="bloodstone"] .active-deck{ --gt-gold:#A62B22; }
-body[data-theme="bloodstone"].night .game-tile, body[data-theme="bloodstone"].night .active-deck{ --gt-gold:#E05B4E; }
-/* CONTRAST: no gold anywhere — every reward and the perfect-score seal are the theme's one red */
-body[data-theme="contrast"]{ --ink-quiet:#5C5C5C; --seenterm:#6B6B6B; --newterm:#3A3A3A; --admin:#B0005A;
-  --gold:#D9001B; --gold-2:#FF7A84; --gold-ink:#B00016; --gold-deep:#8F0012; --gold-pale:#FFC9CE;
-  --gold-n:#FF3341; --gold-n0:#E8333E; --gold-n2:#FF9CA3; --gold-n3:#FFC2C7; --gold-nbg:#3A0A0E;
-  --seal-hi:#FF8A92; --seal:#D9001B; --seal-lo:#8F0012; --seal-mid:#B80017; --seal-ink:#FFFFFF;
-  --shadow-sm:none; --shadow-md:none; --shadow-lg:none; }
-body[data-theme="contrast"].night{ --ink-quiet:#A3A3A3; --seenterm:#A0A0A0; --newterm:#C8C8C8; --admin:#FF7AB8;
-  --shadow-sm:none; --shadow-md:none; --shadow-lg:none; }
-body[data-theme="contrast"] .game-tile, body[data-theme="contrast"] .active-deck{ --gt-gold:#D9001B; }
-body[data-theme="contrast"].night .game-tile, body[data-theme="contrast"].night .active-deck{ --gt-gold:#FF3341; }
-
-/* ---------- shapes: the newer surfaces in each theme's corner and frame ---------- */
-body[data-theme="synth"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
-body[data-theme="synth"] .games-sec .sweep-row,
-body[data-theme="synth"] .page .community-group .studio-list{ border-radius:5px; border-color:color-mix(in srgb,var(--indigo) 34%, var(--rule)); }
-body[data-theme="synth"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ box-shadow:0 0 0 1px color-mix(in srgb,var(--indigo) 10%, transparent), 0 10px 30px color-mix(in srgb,var(--indigo) 18%, transparent); }
-body[data-theme="arcade"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ border-width:2px; border-color:var(--ink); box-shadow:5px 5px 0 var(--hard); }
-body[data-theme="arcade"] :is(.lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
-body[data-theme="arcade"] .games-sec .sweep-row,
-body[data-theme="arcade"] .page .community-group .studio-list{ border-color:color-mix(in srgb,var(--ink) 55%, var(--rule)); }
-body[data-theme="academy"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
-body[data-theme="academy"] .games-sec .sweep-row,
-body[data-theme="academy"] .page .community-group .studio-list{ border-radius:3px; border-color:color-mix(in srgb,var(--ink) 40%, transparent); }
-body[data-theme="academy"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ box-shadow:0 2px 6px color-mix(in srgb,var(--ink) 10%, transparent); }
-body[data-theme="gazette"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
-body[data-theme="gazette"] .games-sec .sweep-row,
-body[data-theme="gazette"] .page .community-group .studio-list{ border-radius:0; border-color:var(--ink); }
-body[data-theme="gazette"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ box-shadow:var(--shadow-md); }
-body[data-theme="diamond"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ border-radius:0; clip-path:polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px); }
-body[data-theme="diamond"] :is(.lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
-body[data-theme="diamond"] .games-sec .sweep-row,
-body[data-theme="diamond"] .page .community-group .studio-list{ border-radius:2px; }
-body[data-theme="emerald"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
-body[data-theme="emerald"] .games-sec .sweep-row,
-body[data-theme="emerald"] .page .community-group .studio-list{ border-radius:0; }
-body[data-theme="emerald"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ box-shadow:inset 0 0 0 3px var(--card), inset 0 0 0 4px color-mix(in srgb,var(--indigo) 30%, transparent); }
-body[data-theme="amber"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
-body[data-theme="amber"] .games-sec .sweep-row,
-body[data-theme="amber"] .page .community-group .studio-list{ border-radius:16px; }
-body[data-theme="amber"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ box-shadow:0 8px 26px color-mix(in srgb,var(--indigo) 14%, transparent); }
-body[data-theme="bloodstone"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
-body[data-theme="bloodstone"] .games-sec .sweep-row,
-body[data-theme="bloodstone"] .page .community-group .studio-list{ border-radius:3px; }
-body[data-theme="contrast"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q, .lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
-body[data-theme="contrast"] .games-sec .sweep-row,
-body[data-theme="contrast"] .page .community-group .studio-list{ border-radius:0; box-shadow:none; }
-body[data-theme="contrast"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){ border-color:var(--ink); }
-
-/* the pane's coloured head follows the pane's own corner, and the pane's button the theme's button */
-body[data-theme="synth"] .lr-det-top{border-radius:5px 5px 0 0;}
-body[data-theme="academy"] .lr-det-top, body[data-theme="bloodstone"] .lr-det-top{border-radius:3px 3px 0 0;}
-body[data-theme="gazette"] .lr-det-top, body[data-theme="diamond"] .lr-det-top, body[data-theme="emerald"] .lr-det-top{border-radius:0;}
-body[data-theme="amber"] .lr-det-top{border-radius:16px 16px 0 0;}
-body[data-theme="synth"] :is(.lr-open, .ld-go){border-radius:4px; box-shadow:0 0 22px color-mix(in srgb,var(--bk-accent) 45%, transparent);}
-body[data-theme="academy"] :is(.lr-open, .ld-go){border-radius:2px; font-family:var(--display); font-variant:small-caps; letter-spacing:.06em;}
-body[data-theme="gazette"] :is(.lr-open, .ld-go){border-radius:0; font-family:var(--display); text-transform:uppercase; letter-spacing:.1em; font-weight:500;}
-body[data-theme="diamond"] :is(.lr-open, .ld-go), body[data-theme="bloodstone"] :is(.lr-open, .ld-go){border-radius:2px;}
-body[data-theme="emerald"] :is(.lr-open, .ld-go){border-radius:0;}
-body[data-theme="contrast"] .lr-det-top{border-radius:0;}
-body[data-theme="contrast"] :is(.lr-open, .ld-go){border-radius:0; font-family:var(--display); font-weight:700;}
-body[data-theme="amber"] :is(.lr-open, .ld-go){border-radius:9px;}
-body[data-theme="arcade"] :is(.lr-open, .ld-go){font-family:var(--px); font-size:calc(11px * var(--fs)); font-weight:400; box-shadow:4px 4px 0 var(--hard);}
-
-/* SHADOWS IN THE THEME'S OWN INK. `--shadow-*` were the opal's violet-black; a theme with no shadow of its
-   own (Gazette and Arcade draw hard offsets) takes the same weights in its own ink by day. Night keeps
-   `body.night`'s plain black, which is neutral on every dark paper. */
-body:is([data-theme="synth"],[data-theme="academy"],[data-theme="diamond"],[data-theme="emerald"],[data-theme="amber"],[data-theme="bloodstone"]):not(.night){
-  --shadow-sm:0 1px 2px color-mix(in srgb,var(--ink) 5%, transparent);
-  --shadow-md:0 1px 2px color-mix(in srgb,var(--ink) 5%, transparent), 0 8px 28px color-mix(in srgb,var(--ink) 7%, transparent);
-  --shadow-lg:0 2px 4px color-mix(in srgb,var(--ink) 6%, transparent), 0 18px 50px color-mix(in srgb,var(--ink) 11%, transparent);
-}
-
-/* THE FIRST-SESSION PAGE'S DIFFICULTY SCALE (`.oi`) was the opal's periwinkle ramp in literals. In a theme it
-   is the theme's accent, light to dark (night: dark to light), and its first kind of card the accent too. */
-body:not([data-theme="folio"]) .oi{
+/* Spark difficulty scale */
+body[data-theme="spark"] .oi{
   --oi-d1:color-mix(in srgb,var(--indigo) 28%, var(--card)); --oi-d2:color-mix(in srgb,var(--indigo) 50%, var(--card));
   --oi-d3:color-mix(in srgb,var(--indigo) 75%, var(--card)); --oi-d4:var(--indigo); --oi-d5:color-mix(in srgb,var(--indigo) 60%, var(--ink));
   --oi-k1:var(--indigo); --oi-lo:color-mix(in srgb,var(--indigo) 40%, var(--card)); --oi-hi:var(--indigo);
 }
 
-/* ============================================================
-   SCROLL (2026-12-19, on request: "design a new theme titled Scroll, based on making the website look like
-   a medieval fantasy RPG UI")
-   =====================================================
-/* ============================================================
-   A NEW THEME THAT SHARES ITS NAME WITH ONE REMOVED EARLIER (the old warm-paper "scroll" in reference.md's
-   list of retired themes). It was brought back by name, on request, as a different design; nothing of the old
-   one is reused and nothing migrates.
-   HOW IT WAS READ: the inventory and quest-log screens of a fantasy role-playing game. Every panel is a sheet of
-   PARCHMENT IN A GILT FRAME (an outer bronze line, a strip of the sheet, an inner gold line); a button is a
-   BEVELLED PLAQUE, lit from above, set in a gold rim, its label in carved Roman capitals (Cinzel); headings
-   are inscriptions with a fleuron each side. The colours are an illuminator's: lapis blue for the actions,
-   rubric red for the answer term, gold leaf for rewards. At night the sheet becomes a TORCHLIT DUNGEON: dark
-   tooled leather, the accent turned to torch-gold.
-   The usual rules hold: every colour token is hex (the canvas globe parses them), no webfont is added (Cinzel
-   and EB Garamond are already loaded), the banner `.collection-deco` is overridden, and nothing moves.
-   Measured: --zh 7.01 on --card and 5.28 on --paper-2 by day, 5.72 / 6.59 at night; the button's label 8.57
-   by day and 9.13 at night. */
-body[data-theme="scroll"]{
-  --paper:#EEDFBC; --paper-2:#E2CC9C; --card:#F6EBCF;
-  --ink:#2B1C0E; --ink-soft:#5C4326; --ink-faint:#80653F; --rule:#D4BC8C;
-  --indigo:#2F4F6B; --indigo-bright:#3D6589; --indigo-wash:#E4DDC8; --ochre:#A0741C;
-  --zh:#952312; --zh-wash:#F0D6C4; --geo:#5E6B2C; --good:#4F6B22;
-  --serif:"Folio Script Sans","EB Garamond",Georgia,serif; --display:"Folio Script Sans","Cinzel",Georgia,serif;
-  --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Inter",system-ui,sans-serif;
-  --ink-quiet:#6E5636; --seenterm:#6B2F6E; --newterm:#1F5E66; --admin:#7E2C55;
-  --gold:#B07D1E; --gold-2:#E2C273; --gold-ink:#8A6216; --gold-deep:#74520F; --gold-pale:#DCC89A;
-  --gold-n:#E5B550; --gold-n0:#CFA24A; --gold-n2:#F2D894; --gold-n3:#F6E6B8; --gold-nbg:#4E3B18;
-  --seal-hi:#E8786A; --seal:#A8281A; --seal-lo:#6A140A; --seal-mid:#8C2014; --seal-ink:#FCEBD6;
-  --sc-gilt:#B08A3E; --sc-bronze:#6E4E24; --sc-shade:#3A2510;
-  --shadow-sm:0 1px 2px color-mix(in srgb,#3A2510 14%, transparent);
-  --shadow-md:0 1px 2px color-mix(in srgb,#3A2510 12%, transparent), 0 8px 22px color-mix(in srgb,#3A2510 16%, transparent);
-  --shadow-lg:0 2px 4px color-mix(in srgb,#3A2510 14%, transparent), 0 18px 44px color-mix(in srgb,#3A2510 22%, transparent);
-  scrollbar-color:#A88650 #E2CC9C;
-}
-body[data-theme="scroll"].night{
-  --paper:#16100A; --paper-2:#0E0A06; --card:#231A10;
-  --ink:#EFE1C0; --ink-soft:#C4AC82; --ink-faint:#8F7A58; --rule:#3D2E1A;
-  --indigo:#D9AE5C; --indigo-bright:#EDC777; --indigo-wash:#33260F; --ochre:#C99A3E;
-  --zh:#E2775A; --zh-wash:#351A10; --geo:#A9B060; --good:#9DB45E;
-  --ink-quiet:#9C8662; --seenterm:#D6A3D0; --newterm:#86CBC6; --admin:#E39DBD;
-  --sc-gilt:#8E6A2C; --sc-bronze:#4A3418; --sc-shade:#000000;
-  scrollbar-color:#6E5428 #0E0A06;
-}
-body[data-theme="scroll"] .game-tile, body[data-theme="scroll"] .active-deck{ --gt-gold:#B07D1E; }
-body[data-theme="scroll"].night .game-tile, body[data-theme="scroll"].night .active-deck{ --gt-gold:#E5B550; }
-
-/* the ground: a sheet of vellum whose edges have browned, or a dungeon wall with a torch above it */
-body[data-theme="scroll"]::before{
-  background:
-    radial-gradient(130% 95% at 50% 40%, transparent 55%, color-mix(in srgb,#7A5226 32%, transparent) 100%),
-    radial-gradient(60% 40% at 30% 20%, color-mix(in srgb,#FFF6DE 70%, transparent), transparent 70%),
-    linear-gradient(170deg,#F2E5C6 0%, #EADAB2 55%, #DFC999 100%);
-  opacity:1; filter:none;
-}
-body[data-theme="scroll"].night::before{
-  background:
-    radial-gradient(70% 45% at 50% 0%, color-mix(in srgb,#C27A2A 20%, transparent), transparent 70%),
-    radial-gradient(130% 95% at 50% 40%, transparent 50%, #050302 100%),
-    linear-gradient(170deg,#1C140C 0%, #140E08 60%, #0B0805 100%);
-}
-
-/* the top bar: a carved lintel — a darker strip of the sheet over a doubled gold rule */
-body[data-theme="scroll"] .topbar{
-  background:color-mix(in srgb,var(--paper-2) 92%, transparent);
-  border-bottom:3px double var(--sc-gilt);
-  box-shadow:0 4px 14px color-mix(in srgb,var(--sc-shade) 18%, transparent);
-}
-
-/* THE GILT FRAME — outer bronze line, a strip of the sheet, inner gold line, and a drop shadow */
-body[data-theme="scroll"] .card, body[data-theme="scroll"] .collection,
-body[data-theme="scroll"] .study-card, body[data-theme="scroll"] .banner,
-body[data-theme="scroll"] .game-tile, body[data-theme="scroll"] .placard,
-body[data-theme="scroll"] :is(.home-box, .lr-det, .lib-new, .ld-hero, .ld-also, .rv-week, .streak-ribbon, .yr-fig, .statcard, .dsh-card, .ls-strip, .ls-desk, .profile, .mg-card, .ah-card, .oi-panel, .ks-card, .rs-card, .race, .dc-q){
-  border-radius:4px; border-color:var(--sc-bronze);
-  box-shadow:inset 0 0 0 3px var(--card), inset 0 0 0 4px var(--sc-gilt),
-             0 2px 0 color-mix(in srgb,var(--sc-shade) 22%, transparent), 0 10px 24px color-mix(in srgb,var(--sc-shade) 16%, transparent);
-}
-body[data-theme="scroll"] :is(.lr-list, .gf-list, .wk-row, .set-card, .bk-page, .bk-toc, .bk-bar, .bk-rights, .cl-row, .acct-panel, .friends-box, .badges-box, .auth-card, .gl-list, .gl-meter, .ds-panel, .ds-empty, .oi-bar, .oi-preset, .wb-panel, .ip-box, .avc-box, .dm-box, .tour-card, .tour-offer, .rv-form, .prow, .ex-games, .deckprog, .ph-stat, .streak-chest, .map-wrap, .ar-collwin, .card-langpromo, .bw-wrap, .bw-helpbox, .suspbox, .studio-settings, .studio-cardlist, .sd-wrap, .cdeck-list, .studio-publish, .wy-rail, .ls-pop, .chest-banner, .ach-stage, .chest-stage, .ut-preset, .orphan-deck, .ln-book, .book-tile, .gloss-book, .garch-game, .lu-card),
-body[data-theme="scroll"] .games-sec .sweep-row,
-body[data-theme="scroll"] .page .community-group .studio-list{ border-radius:4px; border-color:color-mix(in srgb,var(--sc-gilt) 60%, var(--rule)); }
-body[data-theme="scroll"] .lr-det-top{border-radius:4px 4px 0 0;}
-
-/* THE PLAQUE — a bevelled button in a gold rim, lit from above, its label carved */
-body[data-theme="scroll"] .btn, body[data-theme="scroll"] :is(.lr-open, .ld-go){
-  font-family:var(--display); font-weight:700; letter-spacing:.1em;
-  border-radius:3px; border-color:var(--sc-gilt);
-  background-image:linear-gradient(180deg, color-mix(in srgb,#FFFFFF 16%, transparent) 0%, transparent 48%, color-mix(in srgb,#000000 18%, transparent) 100%);
-  box-shadow:inset 0 1px 0 color-mix(in srgb,#FFFFFF 30%, transparent), inset 0 -2px 0 color-mix(in srgb,#000000 22%, transparent),
-             0 2px 0 var(--sc-bronze), 0 4px 10px color-mix(in srgb,var(--sc-shade) 22%, transparent);
-  text-shadow:0 1px 0 color-mix(in srgb,#000000 30%, transparent);
-}
-body[data-theme="scroll"].night .btn:not(.ghost){ text-shadow:0 1px 0 color-mix(in srgb,#FFFFFF 25%, transparent); }
-body[data-theme="scroll"] .btn:active{ box-shadow:inset 0 2px 4px color-mix(in srgb,#000000 30%, transparent); }
-body[data-theme="scroll"] .btn.ghost, body[data-theme="scroll"] .btn.danger{
-  background-image:none; text-shadow:none;
-  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--sc-gilt) 35%, transparent);
-}
-body[data-theme="scroll"] .btn.ghost{ border-color:var(--sc-gilt); }
-body[data-theme="scroll"] .btn.tiny{ box-shadow:inset 0 1px 0 color-mix(in srgb,#FFFFFF 24%, transparent), 0 1px 0 var(--sc-bronze); }
-body[data-theme="scroll"] .grade{
-  border-radius:3px; border-color:color-mix(in srgb,var(--sc-gilt) 80%, #000000);
-  box-shadow:inset 0 1px 0 color-mix(in srgb,#FFFFFF 28%, transparent), inset 0 -3px 0 color-mix(in srgb,#000000 22%, transparent), 0 2px 0 var(--sc-bronze);
-}
-body[data-theme="scroll"] .grade .gl{ font-family:var(--display); font-weight:700; letter-spacing:.08em; }
-body[data-theme="scroll"] .tab{ border-radius:3px; font-family:var(--display); font-weight:700; letter-spacing:.1em; }
-body[data-theme="scroll"] .eyebrow{ font-family:var(--display); font-weight:700; letter-spacing:.14em; }
-
-/* THE INSCRIPTIONS — carved capitals, the page title between two fleurons */
-body[data-theme="scroll"] .page-head h1, body[data-theme="scroll"] .brand .mark,
-body[data-theme="scroll"] .collection-title{
-  font-family:var(--display); font-weight:700; letter-spacing:.05em;
-  text-shadow:0 1px 0 color-mix(in srgb,#FFFFFF 45%, transparent);
-}
-body[data-theme="scroll"].night :is(.page-head h1, .brand .mark, .collection-title){
-  text-shadow:0 1px 0 #000000, 0 0 18px color-mix(in srgb,#E0A040 22%, transparent);
-}
-body[data-theme="scroll"] .page-head h1::before,
-body[data-theme="scroll"] .page-head h1::after{
-  content:"\2766"; color:var(--ochre); font-size:.62em; vertical-align:.18em; text-shadow:none;
-}
-body[data-theme="scroll"] .page-head h1::before{ margin-right:.45em; display:inline-block; transform:scaleX(-1); }
-body[data-theme="scroll"] .page-head h1::after{ margin-left:.45em; }
-
-/* a collection's banner is a HERALDIC PENNANT: its hue as a band at the leading edge, edged in gold, the
-   rest of the sheet left plain so the row's quiet text is read on parchment */
-body[data-theme="scroll"] .collection-deco{
-  background:linear-gradient(90deg,
-    color-mix(in srgb,var(--coll-bg) 55%, var(--card)) 0 12px,
-    var(--sc-gilt) 12px 14px,
-    color-mix(in srgb,var(--coll-bg) 14%, var(--card)) 14px 18px,
-    color-mix(in srgb,var(--coll-bg) 8%, var(--card)) 18px 42%,
-    var(--card) 70%);
-}
-body[data-theme="scroll"].night .collection-deco{
-  background:linear-gradient(90deg,
-    color-mix(in srgb,var(--coll-bg) 70%, var(--card)) 0 12px,
-    var(--sc-gilt) 12px 14px,
-    color-mix(in srgb,var(--coll-bg) 30%, var(--card)) 14px 18px,
-    color-mix(in srgb,var(--coll-bg) 16%, var(--card)) 18px 42%,
-    var(--card) 72%);
-}
-body[data-theme="scroll"] .page .rv-banner, body[data-theme="scroll"] .page .rv-banner:hover{--sky:#3A2A16; --sky-2:#1C130A; --sky-rose:#F2A08A; --sky-blue:#AFC6E6; --sky-green:#C6D68E; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-body[data-theme="scroll"].night .page .rv-banner, body[data-theme="scroll"].night .page .rv-banner:hover{--sky:#2E2112; --sky-2:#0E0905; background:var(--sky-2) linear-gradient(135deg, var(--sky) 0%, var(--sky-2) 100%);}
-=======
-   PHONE GAME TILES (2026-12-19, on request: "redesign the mobile minigame grid tiles to look more colorful,
-   better organised in their boxes, and theme-specific looks"). The phone's 2×2 grid (see the max-width:640px
-   block by `.games-sec .game-grid`) gives each tile a box of its own, so each is laid out as one: a solid disc
-   in the game's hue with its glyph in white at the centre, the name under it, and the box washed in the same hue
-   so the four read as four colours rather than four white cards with a coloured edge. A finished game keeps the
-   finished-deck language (green, gold when perfect — `--gt-accent` is already re-set by `.done` / `.won`), told
-   now by a small round badge in the top right corner rather than a watermark across the name.
-   Then each theme dresses the same layout in its own material. Phone only: wider, the tiles stay rows.
-   Specificity: `body.night .games-sec button.game-tile` is (0,3,2); the theme rules below are written at
-   (0,3,2) too and win by coming later.
-   ============================================================ */
 @media (max-width:640px){
   .games-sec .game-grid{grid-auto-rows:1fr; gap:10px;}
   .games-sec button.game-tile, .games-sec .game-tile, body.night .games-sec button.game-tile, body.night .games-sec .game-tile,
@@ -12296,113 +11151,6 @@ body[data-theme="scroll"].night .page .rv-banner, body[data-theme="scroll"].nigh
   body.night .games-sec .game-tile.done .gt-check, body.night .games-sec .game-tile.won .gt-seal{color:var(--paper);}
   .games-sec .game-tile .gt-check svg, .games-sec .game-tile .gt-seal-face svg{width:calc(11px * var(--fs)); height:calc(11px * var(--fs));}
   .games-sec .game-tile.won .gt-seal{background:linear-gradient(135deg, var(--seal) 0%, var(--seal-lo) 100%);}
-
-  /* --- SYNTH: neon tubes on a dark grid — a glowing hue-coloured frame and a ringed, lit disc --- */
-  body[data-theme="synth"] .games-sec button.game-tile, body[data-theme="synth"] .games-sec .game-tile.done, body[data-theme="synth"] .games-sec .game-tile.won{
-    border-radius:6px; border:1px solid color-mix(in srgb, var(--gt-accent) 80%, transparent);
-    background:linear-gradient(180deg, color-mix(in srgb, var(--gt-accent) 6%, var(--card)), color-mix(in srgb, var(--gt-accent) 22%, var(--card)));
-    box-shadow:0 0 18px -2px color-mix(in srgb, var(--gt-accent) 45%, transparent), inset 0 0 16px color-mix(in srgb, var(--gt-accent) 14%, transparent);
-  }
-  body[data-theme="synth"] .games-sec button.game-tile .gt-glyph{
-    background:color-mix(in srgb, var(--gt-accent) 10%, var(--card)); color:var(--gt-accent); border:2px solid var(--gt-accent);
-    box-shadow:0 0 12px color-mix(in srgb, var(--gt-accent) 60%, transparent), inset 0 0 8px color-mix(in srgb, var(--gt-accent) 40%, transparent);
-  }
-  body[data-theme="synth"] .games-sec button.game-tile .gt-title{text-shadow:0 0 10px color-mix(in srgb, var(--gt-accent) 45%, transparent);}
-
-  /* --- ARCADE: a chunky cartridge — ink outline, hard offset shadow, a square button of solid colour --- */
-  body[data-theme="arcade"] .games-sec button.game-tile, body[data-theme="arcade"] .games-sec .game-tile.done, body[data-theme="arcade"] .games-sec .game-tile.won{
-    border-radius:4px; border:2px solid var(--ink); background:color-mix(in srgb, var(--gt-accent) 22%, var(--card)); box-shadow:4px 4px 0 var(--hard);
-  }
-  body[data-theme="arcade"] .games-sec button.game-tile:active{transform:translate(2px,2px); box-shadow:2px 2px 0 var(--hard);}
-  body[data-theme="arcade"] .games-sec button.game-tile .gt-glyph{border-radius:6px; border:2px solid var(--ink); box-shadow:2px 2px 0 var(--hard);}
-  body[data-theme="arcade"] .games-sec button.game-tile .gt-title{color:var(--ink); font-size:calc(13px * var(--fs));}
-  body[data-theme="arcade"] .games-sec .game-tile.done .gt-check, body[data-theme="arcade"] .games-sec .game-tile.won .gt-seal{border-radius:4px; border-color:var(--ink);}
-
-  /* --- ACADEMY: a bookplate — cream ground, a ruled inner frame in the hue, a medallion disc --- */
-  body[data-theme="academy"] .games-sec button.game-tile, body[data-theme="academy"] .games-sec .game-tile.done, body[data-theme="academy"] .games-sec .game-tile.won{
-    border-radius:3px; border:1px solid color-mix(in srgb, var(--ink) 30%, transparent);
-    background:linear-gradient(180deg, color-mix(in srgb, var(--gt-accent) 12%, var(--card)), var(--card));
-    outline:1px solid color-mix(in srgb, var(--gt-accent) 55%, transparent); outline-offset:-6px;
-    box-shadow:0 2px 6px color-mix(in srgb, var(--ink) 10%, transparent);
-  }
-  body[data-theme="academy"] .games-sec button.game-tile .gt-glyph{
-    background:color-mix(in srgb, var(--gt-accent) 14%, var(--card)); color:var(--gt-accent);
-    border:1.5px solid var(--gt-accent); box-shadow:0 0 0 3px var(--card), 0 0 0 4px color-mix(in srgb, var(--gt-accent) 45%, transparent);
-  }
-
-  /* --- GAZETTE: newsprint — square ink box, a thick band of the hue across the top, a black-and-colour block --- */
-  body[data-theme="gazette"] .games-sec button.game-tile, body[data-theme="gazette"] .games-sec .game-tile.done, body[data-theme="gazette"] .games-sec .game-tile.won{
-    border-radius:0; border:1px solid var(--ink); border-top:7px solid var(--gt-accent); background:var(--card);
-    box-shadow:3px 3px 0 color-mix(in srgb, var(--ink) 18%, transparent);
-  }
-  body[data-theme="gazette"] .games-sec button.game-tile .gt-glyph{border-radius:0; box-shadow:3px 3px 0 var(--ink);}
-  body[data-theme="gazette"] .games-sec button.game-tile .gt-title{color:var(--ink);}
-  body[data-theme="gazette"] .games-sec .game-tile.done .gt-check, body[data-theme="gazette"] .games-sec .game-tile.won .gt-seal{top:14px; border-radius:0;}
-
-  /* --- DIAMOND: a cut stone — chamfered corners, light falling across facets, the disc a turned square --- */
-  body[data-theme="diamond"] .games-sec button.game-tile, body[data-theme="diamond"] .games-sec .game-tile.done, body[data-theme="diamond"] .games-sec .game-tile.won{
-    border-radius:0; clip-path:polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px);
-    border-color:color-mix(in srgb, var(--gt-accent) 45%, var(--rule));
-    background:linear-gradient(135deg, color-mix(in srgb, var(--gt-accent) 26%, var(--card)) 0 32%, color-mix(in srgb, var(--gt-accent) 10%, var(--card)) 32% 58%, color-mix(in srgb, var(--gt-accent) 18%, var(--card)) 58% 100%);
-    box-shadow:none;
-  }
-  body[data-theme="diamond"] .games-sec button.game-tile .gt-glyph{border-radius:6px; transform:rotate(45deg); width:calc(44px * var(--fs)); height:calc(44px * var(--fs)); margin:4px 0;}
-  body[data-theme="diamond"] .games-sec button.game-tile .gt-glyph svg{transform:rotate(-45deg);}
-  body[data-theme="diamond"] .games-sec .game-tile.done .gt-check, body[data-theme="diamond"] .games-sec .game-tile.won .gt-seal{top:12px; right:12px;}
-
-  /* --- EMERALD: a step-cut gem — clipped corners, a bevelled rim, an octagonal disc --- */
-  body[data-theme="emerald"] .games-sec button.game-tile, body[data-theme="emerald"] .games-sec .game-tile.done, body[data-theme="emerald"] .games-sec .game-tile.won{
-    border-radius:0; clip-path:polygon(10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px);
-    background:linear-gradient(180deg, color-mix(in srgb, var(--gt-accent) 24%, var(--card)), color-mix(in srgb, var(--gt-accent) 8%, var(--card)));
-    box-shadow:inset 0 0 0 4px color-mix(in srgb, var(--gt-accent) 16%, transparent), inset 0 1px 0 5px color-mix(in srgb, #fff 30%, transparent);
-  }
-  body[data-theme="emerald"].night .games-sec button.game-tile{box-shadow:inset 0 0 0 4px color-mix(in srgb, var(--gt-accent) 22%, transparent);}
-  body[data-theme="emerald"] .games-sec button.game-tile .gt-glyph{border-radius:0; clip-path:polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); box-shadow:none;}
-  body[data-theme="emerald"] .games-sec .game-tile.done .gt-check, body[data-theme="emerald"] .games-sec .game-tile.won .gt-seal{top:10px; right:10px;}
-
-  /* --- AMBER: resin with the light behind it — a warm glow pooling round a glossy drop --- */
-  body[data-theme="amber"] .games-sec button.game-tile, body[data-theme="amber"] .games-sec .game-tile.done, body[data-theme="amber"] .games-sec .game-tile.won{
-    border-radius:22px;
-    background:radial-gradient(circle at 50% 38%, color-mix(in srgb, var(--gt-accent) 30%, var(--card)) 0, color-mix(in srgb, var(--gt-accent) 8%, var(--card)) 70%);
-    box-shadow:inset 0 0 0 1px color-mix(in srgb, #fff 45%, transparent), 0 8px 18px -10px color-mix(in srgb, var(--gt-accent) 80%, transparent);
-  }
-  body[data-theme="amber"].night .games-sec button.game-tile{box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--gt-accent) 30%, transparent), 0 8px 18px -10px color-mix(in srgb, var(--gt-accent) 60%, transparent);}
-  body[data-theme="amber"] .games-sec button.game-tile .gt-glyph{
-    background:radial-gradient(circle at 35% 30%, color-mix(in srgb, #fff 45%, var(--gt-accent)) 0, var(--gt-accent) 55%, color-mix(in srgb, var(--gt-accent) 75%, #000) 100%);
-  }
-
-  /* --- CONTRAST: ink on paper — a firm ink outline round a flat, light wash, nothing soft --- */
-  body[data-theme="contrast"] .games-sec button.game-tile, body[data-theme="contrast"] .games-sec .game-tile.done, body[data-theme="contrast"] .games-sec .game-tile.won{
-    border:2px solid var(--ink); background:color-mix(in srgb, var(--gt-accent) 12%, var(--card)); box-shadow:none;
-  }
-  body[data-theme="contrast"] .games-sec button.game-tile .gt-glyph{box-shadow:none;}
-  body[data-theme="contrast"] .games-sec button.game-tile .gt-title{color:var(--ink);}
-
-  /* --- BLOODSTONE: dark green stone flecked with red — speckles over the wash, a polished cabochon --- */
-  body[data-theme="bloodstone"] .games-sec button.game-tile, body[data-theme="bloodstone"] .games-sec .game-tile.done, body[data-theme="bloodstone"] .games-sec .game-tile.won{
-    border-radius:8px;
-    background:
-      radial-gradient(circle at 18% 78%, color-mix(in srgb, var(--seal) 40%, transparent) 0 1.5px, transparent 2.5px),
-      radial-gradient(circle at 84% 22%, color-mix(in srgb, var(--seal) 40%, transparent) 0 1.5px, transparent 2.5px),
-      radial-gradient(circle at 70% 86%, color-mix(in srgb, var(--seal) 30%, transparent) 0 1px, transparent 2px),
-      radial-gradient(circle at 12% 18%, color-mix(in srgb, var(--seal) 30%, transparent) 0 1px, transparent 2px),
-      linear-gradient(160deg, color-mix(in srgb, var(--gt-accent) 20%, var(--card)), color-mix(in srgb, var(--gt-accent) 6%, var(--card)));
-  }
-  body[data-theme="bloodstone"] .games-sec button.game-tile .gt-glyph{
-    background:radial-gradient(circle at 35% 30%, color-mix(in srgb, #fff 30%, var(--gt-accent)) 0, var(--gt-accent) 60%);
-    box-shadow:inset 0 -3px 6px color-mix(in srgb, #000 25%, transparent), 0 3px 8px -3px color-mix(in srgb, var(--gt-accent) 70%, transparent);
-  }
-  /* --- SCROLL: a parchment card in a gilt frame, the game's disc a wax seal --- */
-  body[data-theme="scroll"] .games-sec button.game-tile, body[data-theme="scroll"] .games-sec .game-tile.done, body[data-theme="scroll"] .games-sec .game-tile.won{
-    border-radius:4px; border-color:var(--sc-bronze);
-    background:linear-gradient(170deg, color-mix(in srgb, var(--gt-accent) 16%, var(--card)), color-mix(in srgb, var(--gt-accent) 5%, var(--card)));
-    box-shadow:inset 0 0 0 3px var(--card), inset 0 0 0 4px var(--sc-gilt), 0 2px 0 color-mix(in srgb, var(--sc-shade) 22%, transparent);
-  }
-  body[data-theme="scroll"] .games-sec button.game-tile .gt-glyph{
-    background:radial-gradient(circle at 38% 32%, color-mix(in srgb, #fff 22%, var(--gt-accent)) 0, var(--gt-accent) 62%, color-mix(in srgb, #000 25%, var(--gt-accent)) 100%);
-    box-shadow:0 0 0 2px var(--sc-gilt), inset 0 -3px 5px color-mix(in srgb, #000 28%, transparent);
-  }
-  body[data-theme="scroll"] .games-sec button.game-tile .gt-title{font-family:var(--display); font-weight:700; letter-spacing:.04em;}
 }
 
 /* ============================================================
@@ -12460,12 +11208,6 @@ body[data-theme="spark"].night :is(.game-tile,.active-deck){
   --gt-gold:#FFD54A; --mastered:linear-gradient(110deg,#835203,#72510B); --done-bg:#06452A;
 }
 body[data-theme="spark"]::before{display:none;}
-.theme-opt[data-theme="spark"] .theme-name{font-family:"Sora",system-ui,sans-serif; font-weight:700;}
-.theme-opt[data-theme="spark"] .theme-mock{background:#1671EC url("spark/greeting.webp") center right 7% / auto 95% no-repeat;}
-.theme-opt[data-theme="spark"] .tm-line{background:#fff; width:33%;}
-.theme-opt[data-theme="spark"] .tm-line.short{width:24%;}
-.theme-opt[data-theme="spark"] .tm-bar{width:40%; background:#FFDC36;}
-.theme-opt[data-theme="spark"] .tm-dot{display:none;}
 
 /* Navigation. Keep the two existing navs and the phone swipe destinations. */
 body[data-theme="spark"] :is(.topbar,.tabbar){
@@ -12534,13 +11276,21 @@ body[data-theme="spark"] .tab[data-route="home"].active .tab-ic path:first-child
 
 /* Common surfaces and tactile actions */
 body[data-theme="spark"] .page-head h1{font-weight:700; letter-spacing:-.035em;}
-body[data-theme="spark"] .page-head::after, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings)::after{display:none;}
+body[data-theme="spark"] .page-head::after{display:none;}
 body[data-theme="spark"] :is(.eyebrow,.label,.hb-k,.group-label,.dk-sec-label){letter-spacing:.08em; font-weight:800;}
 body[data-theme="spark"] :is(.btn,.lr-open,.ld-go){
   border-radius:13px; font-family:var(--sans); font-weight:800; letter-spacing:.005em; text-transform:none;
-  -webkit-text-stroke:.018em; box-shadow:0 4px 0 var(--spark-depth);
+  -webkit-text-stroke:.018em;
 }
-body[data-theme="spark"].night .btn:not(.ghost):not(.zh):not(.danger){box-shadow:0 4px 0 #4182E5;}
+body[data-theme="spark"] .btn{box-shadow:0 4px 0 var(--button-depth,var(--spark-depth));}
+body[data-theme="spark"].night .btn{--button-depth:#4182E5;}
+/* Match the edge to the language badge or the ochre update tint in both modes. */
+body[data-theme="spark"] .btn.lp-add:not(.on){
+  --button-depth:color-mix(in srgb,var(--lp-bg,var(--indigo)) 75%,black);
+  color:#fff;
+}
+body[data-theme="spark"] .btn.lp-add.on{box-shadow:var(--shadow-sm); color:var(--ink);}
+body[data-theme="spark"] .btn.dk-up{--button-depth:color-mix(in srgb,var(--ochre) 55%,var(--rule));}
 body[data-theme="spark"] .auth-btn:not(.danger){
   background:var(--spark-blue); color:#FFF; box-shadow:0 3px 0 var(--spark-depth);
   border-radius:13px; font-weight:800; letter-spacing:0; text-transform:none;
@@ -12564,9 +11314,7 @@ body[data-theme="spark"] :is(.srch-input,.lib-search input,.auth-card input){
   border-radius:14px; border-width:2px;
 }
 body[data-theme="spark"] .srch-input:not(:focus){box-shadow:var(--shadow-sm);}
-body[data-theme="spark"] :is(.set-card h2,.set-title,.theme-name,.study-card .question,.card h2){font-weight:700;}
-body[data-theme="spark"] .theme-opt{border-radius:14px;}
-body[data-theme="spark"] .theme-opt[aria-pressed="true"]{background:var(--indigo-wash); box-shadow:0 0 0 2px var(--indigo);}
+body[data-theme="spark"] :is(.set-card h2,.set-title,.study-card .question,.card h2){font-weight:700;}
 body[data-theme="spark"] .switch.on{background:var(--spark-blue);}
 body[data-theme="spark"] .xp-fill{background:var(--spark-blue);}
 
@@ -12602,7 +11350,7 @@ body[data-theme="spark"] .spark-stats .spark-level::before{
 body[data-theme="spark"] .banners{gap:30px;}
 body[data-theme="spark"] .page .review-group > #b-review.rv-banner{
   --sky:#0A42B5; --sky-2:var(--daily-blue); --sky-rose:#FFB4CC; --sky-blue:#85EBFF; --sky-green:#89FFBB;
-  border:0; box-shadow:0 5px 0 var(--spark-depth); color:#FFF;
+  border:0; box-shadow:0 5px 0 var(--study-edge,var(--spark-depth)); color:#FFF;
   padding:28px 3.7% 32px; border-radius:26px; min-height:256px;
   align-items:center; overflow:hidden; transform:none;
 }
@@ -13117,12 +11865,12 @@ body[data-theme="spark"] .daily-quote .dq-src{display:none;}   /* the author alo
 
 /* Let the distant hills stretch edge to edge, but keep the sky and the
    illustration in proportion. The foreground is cropped on phones. */
-body[data-theme="spark"] #b-review.hero, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){
+body[data-theme="spark"] #b-review.hero, body[data-theme="spark"] .page-head{
   --scene-width:520;
   --landscape:url("spark/sky.svg") left center / auto min(100%,255px) repeat-x,
     url("spark/horizon.svg") center / 100% 100% no-repeat;
 }
-body[data-theme="spark"] #b-review.hero::before, :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{
+body[data-theme="spark"] #b-review.hero::before, body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)::before{
   /* The illustration spans x=194 to 375 in the 520 × 216 foreground. On a
      phone, crop the far edge of the view without enlarging the page. */
   content:""; position:absolute; right:0; bottom:0; pointer-events:none;
@@ -13142,21 +11890,20 @@ body[data-theme="spark"] .page-head:has(~ .lib-desk,~ .lr-list){
   --illustration:url("spark/book.webp"); --scene:url("spark/starlight.svg");
   --horizon:linear-gradient(112deg,#392391,#6332BC 50%,#C278FF); --ridge:#331876;
 }
-body[data-theme="spark"] .page-head:has(~ .auth-split), body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){
+body[data-theme="spark"] .page-head:has(~ .auth-split), body[data-theme="spark"] .page-head:has(~ .settings){
   --illustration:url("spark/potion.webp"); --scene:url("spark/marsh.svg");
   --horizon:linear-gradient(112deg,#004D6B,#007969 55%,#22CA93); --ridge:#005360;
 }
-/* Settings stays in place during hover previews of the theme picker. */
-:is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)){
+body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split){
   position:relative; isolation:isolate; overflow:hidden; min-height:192px; padding:24px min(39%,360px) 25px 28px;
   display:flex; flex-direction:column; justify-content:center; align-items:flex-start;
   background:var(--landscape), var(--horizon); color:white; box-shadow:0 5px 0 var(--ridge); border-radius:24px;
 }
-:is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{width:min(54%,462px); z-index:-1;}
-:is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) :is(h1,p,.sa-link){color:white; text-align:left;}
-:is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) p{margin:8px 0 0; max-width:42ch; font-weight:600; line-height:1.42;}
-:is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) .eyebrow{color:#FFEE98; margin:0;}
-:is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) h1{line-height:1.2; margin:5px 0 0;}
+body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)::before{width:min(54%,462px); z-index:-1;}
+body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split) :is(h1,p,.sa-link){color:white; text-align:left;}
+body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split) p{margin:8px 0 0; max-width:42ch; font-weight:600; line-height:1.42;}
+body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split) .eyebrow{color:#FFEE98; margin:0;}
+body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split) h1{line-height:1.2; margin:5px 0 0;}
 body[data-theme="spark"] .page-head .coll-own{font-weight:800; text-underline-offset:3px;}
 body[data-theme="spark"] .srch-open{background:var(--card); border-color:var(--rule);}
 body[data-theme="spark"] .coll-tabrow .coll-tabs{display:flex; flex-wrap:wrap; gap:9px; overflow:visible; mask-image:none; -webkit-mask-image:none;}
@@ -13270,35 +12017,21 @@ body[data-theme="spark"] .lr-go .lr-open,body[data-theme="spark"] .ld-hero .ld-g
   background:var(--mint); color:#103C32; box-shadow:0 4px 0 #16B877;
 }
 
-/* The preview can change fonts on hover. Keep the text above the tiles
-   in the saved face so a line wrap cannot move a tile during a click. */
-body:has(.theme-opt.active[data-theme="spark"]) :is(.page-head:has(~ .settings),.set-wide:has(#themeGrid) .info){
-  font-family:"Nunito Sans",system-ui,sans-serif;
-}
 /* Settings and account */
-body:has(.theme-opt.active[data-theme="spark"]) .settings .set-card{padding:0 18px 8px; min-width:0;}
-body:has(.theme-opt.active[data-theme="spark"]) .settings .set-head{
+body[data-theme="spark"] .settings .set-card{padding:0 18px 8px; min-width:0;}
+body[data-theme="spark"] .settings .set-head{
   color:var(--ocean,var(--ink)); margin:0 -18px 4px; padding:12px 18px; border-radius:18px 18px 0 0; background:var(--ice);
 }
-body:has(.theme-opt.active[data-theme="spark"]) .settings .set-col:nth-child(even) .set-card:nth-child(odd) .set-head,
-body:has(.theme-opt.active[data-theme="spark"]) .settings .set-col:nth-child(odd) .set-card:nth-child(even) .set-head,
-body:has(.theme-opt.active[data-theme="spark"]) .settings .set-card:first-child.set-wide .set-head{color:var(--fern); background:var(--meadow);}
-body:has(.theme-opt.active[data-theme="spark"]) .settings .set-col .set-card:nth-child(3n) .set-head{color:var(--iris); background:var(--lilac);}
-body:has(.theme-opt.active[data-theme="spark"]) .settings .set-col .set-card:nth-child(4n) .set-head{color:var(--honey-ink); background:var(--honey);}
+body[data-theme="spark"] .settings .set-col:nth-child(even) .set-card:nth-child(odd) .set-head,
+body[data-theme="spark"] .settings .set-col:nth-child(odd) .set-card:nth-child(even) .set-head,
+body[data-theme="spark"] .settings .set-card:first-child.set-wide .set-head{color:var(--fern); background:var(--meadow);}
+body[data-theme="spark"] .settings .set-col .set-card:nth-child(3n) .set-head{color:var(--iris); background:var(--lilac);}
+body[data-theme="spark"] .settings .set-col .set-card:nth-child(4n) .set-head{color:var(--honey-ink); background:var(--honey);}
 body[data-theme="spark"] .settings .set-head h2{color:inherit;}
 body[data-theme="spark"] .settings .set-head .msn-chip{background:var(--card); color:inherit;}
 body[data-theme="spark"] .settings .set-card.danger .set-head{background:var(--zh-wash); color:var(--zh);}
 body[data-theme="spark"] .settings .set-row h3{font-weight:750;}
-body:has(.theme-opt.active[data-theme="spark"]) .settings .theme-grid:has(> :last-child:nth-child(2)){grid-template-columns:repeat(2,minmax(0,1fr));}
-body[data-theme="spark"] .theme-opt[aria-pressed=true]{border-color:var(--indigo);}
 @media(min-width:950px){
-  body:has(.theme-opt.active[data-theme="spark"]) .settings .set-wide:has(#themeGrid){
-    display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); column-gap:30px; align-items:start;
-  }
-  body:has(.theme-opt.active[data-theme="spark"]) .settings .set-wide:has(#themeGrid) .set-head{grid-column:1/-1;}
-  body:has(.theme-opt.active[data-theme="spark"]) .settings .set-wide .set-row:has(#themeGrid){grid-row:2/4; min-width:0;}
-  body:has(.theme-opt.active[data-theme="spark"]) .settings .set-wide:has(#themeGrid) .set-row-block + .set-row{border:0;}
-  body:has(.theme-opt.active[data-theme="spark"]) .theme-grid:has(> :nth-child(3)){grid-template-columns:repeat(auto-fill,minmax(108px,1fr));}
   body[data-theme="spark"] .auth-split{gap:22px;}
 }
 body[data-theme="spark"] .auth-split .auth-perks{padding:12px; background:var(--meadow); border-radius:20px;}
@@ -13343,16 +12076,16 @@ body[data-theme="spark"] .th-tile.on{background:#087550; border-color:#065036; c
 body[data-theme="spark"] .th-dot:not(.gone){background:var(--leaf);}
 
 @media(max-width:640px){
-  body[data-theme="spark"] #b-review.hero, body[data-theme="spark"] .page-head, body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings){--scene-width:450;}
-  :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)){
+  body[data-theme="spark"] #b-review.hero, body[data-theme="spark"] .page-head{--scene-width:450;}
+  body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split){
     padding:17px min(45%,224px) 18px 17px; min-height:clamp(128px,36vw,162px); text-align:left; border-radius:19px;
   }
-  :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split))::before{
+  body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)::before{
     width:min(64%,318px);
     mask-image:linear-gradient(75deg,transparent 14%,rgb(0 0 0 / .15) 23%,rgb(0 0 0 / .85) 35%,black 43%);
   }
-  :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) h1{font-size:calc(24px * var(--fs)); letter-spacing:-.04em;}
-  :is(body:has(.theme-opt.active[data-theme="spark"]) .page-head:has(~ .settings), body[data-theme="spark"] .page-head:has(~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split)) p{font-size:calc(13px * var(--fs));}
+  body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split) h1{font-size:calc(24px * var(--fs)); letter-spacing:-.04em;}
+  body[data-theme="spark"] .page-head:has(~ .settings,~ .coll-tabrow,~ .lib-desk,~ .lr-list,~ .srch-bar,~ .auth-split) p{font-size:calc(13px * var(--fs));}
   body[data-theme="spark"] .page-head:has(~ .coll-tabrow) .coll-own{display:block;}
   body[data-theme="spark"] .page-head:has(~ .coll-tabrow) h1{font-size:min(7vw,calc(26px * var(--fs)));}
   body[data-theme="spark"] .coll-tabrow .coll-tabs{

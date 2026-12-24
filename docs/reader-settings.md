@@ -1,6 +1,6 @@
 # The reader's own settings — appearance, language, units, spelling and sound
 
-**Read this before touching `THEMES` / `THEME_OPTS` / `applyTheme` / `setTheme`, `FONT_SIZES` /
+**Read this before touching `applyTheme`, `FONT_SIZES` /
 `setFontSize` / `var(--fs)`, `motionOff` / `prefersReducedMotion`, `body.hc`, `setNight` /
 `setThemeAuto`, `unitizeText` / `unitizeTree` / `applyUnits`, `SPELL_PAIRS` / `spellText` / `spellTree`,
 `MULTILANG` / `LANGS` / `setLang` / `loadLangData` / the i18n engine, `sfx()`, or the dormant TTS block.**
@@ -13,7 +13,7 @@ it took to cover them, the whole i18n engine, and the shipped-but-dormant text-t
 
 Ten bullets, in the order they appeared in CLAUDE.md:
 
-1. **Themes** — the eight, the removed seven, and the sync on `profiles`.
+1. **Spark** and older theme choices.
 2. **Text size** — the five stops, why the steps are uneven, the 519 rewritten px values, the one
    declared exception, and the slider.
 3. **Animations off** — one switch driving both the CSS killswitch and `prefersReducedMotion`.
@@ -28,34 +28,10 @@ Ten bullets, in the order they appeared in CLAUDE.md:
 10. **UI sound effects** and **Read-aloud TTS (set aside)** — the tap's two corrections, and the whole
     dormant narration system including the baked Piper voices.
 
-- **Themes (8):** folio, clay, garden, synth + four full-overhaul themes: arcade (16-bit), academy (formal faculty),
-  marble (antiquity inscriptions), gazette (1940s newsprint, two-column About prose) — each light + dark, tokens
-  hex-only. The overhaul themes change layout/chrome/ornament per theme (scoped `body[data-theme="…"]` blocks in
-  styles.css; fonts in the single @import). **Seven themes — atlas, press, bloom, tide, scroll, grove, dynasty — were
-  REMOVED on request** (a saved selection of one falls back to folio via the `THEMES` whitelist); don't reintroduce
-  them. **Six more — marble, ruby, jade, amethyst, aquamarine, carnelian — were REMOVED on 2026-12-18, on request**, leaving
-  nine: folio, synth, arcade, academy, gazette, diamond, emerald, amber, bloodstone. **Every token and surface added after a
-  theme was written must get that theme's own value** (2026-12-18, on request — the read-term colour, the reward gold, the
-  played tile's wash and the Library panels had all leaked the default's): the reward gold and the perfect-score seal are
-  tokens (`--gold*`, `--seal*`, `--gt-gold`), and styles.css's last block, THEMES ACROSS EVERYTHING, holds each theme's row
-  and the `:is()` lists of newer panels — add a new token's row and a new panel's class there.
-  **Collection banners and all theme decorations are STATIC — no animated/moving patterns (removed on request).**
-  Themes register in `THEMES` (app.js) + the `THEME_OPTS` settings-picker table (mini-mockup previews, hover try-on),
-  **both at module scope beside each other since Aug 2026** — `THEME_OPTS` lived inside `PAGES.settings` until the
-  chest overlay, the friends list and the admin tab all needed to draw a theme too. **Spark (default) and Folio are
-  available to everyone** through `FREE_THEMES`. Spark's home page offers three illustrated Try ten samples before
-  the first collection. Once a reader starts studying it shows the usual review queue. The artwork lives in
-  `spark/` and is cached by `sw.js`. All other themes are collectible.
-  See the theme bullet under THE RELIQUARY (and `docs/reliquary.md`) for the drop, the grandfathering and why a locked
-  theme's button stays pressable. **AND THE ONE A READER WEARS IS SYNCED, on `profiles` rather than in the progress
-  blob** (`S.theme`, `themePushSoon`, schema section 14) — a friend's row on the Account page is drawn in that
-  friend's own theme, which is what makes it "how your account is presented to others" rather than a private
-  preference. The column choice is the whole of the design and is argued in the schema: `progress` is RLS-scoped to
-  its owner and their accepted friends, so a friends list would have to pull every friend's whole blob to read one
-  string and an editor counting themes could not read it at all, where `profiles` is readable by any signed-in user
-  and its column-level grant makes adding one column the entire permission change. `themeSyncMissing` turns
-  PostgREST's 400/404 into silence, so a database that has not run section 14 simply presents every account in the
-  default — **a later schema block is never a prerequisite.**
+- **Spark is the only website theme.** `applyTheme` normalises old theme choices to Spark.
+  Night mode, Match my device and High contrast remain independent settings.
+  The home page offers three illustrated Try ten samples before the first collection.
+  The artwork lives in `spark/` and is cached by `sw.js`.
 - **Text size** (**Settings → Appearance → Text size**, `FONT_SIZES` / `setFontSize` / `S.settings.fontSize`, Aug
   2026, on request): **very small / small / medium / large / very large**, written by `applyTheme` as
   `body[data-fs]` — so it is re-applied on

@@ -35,21 +35,25 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2131", released: "2026-12-24T15:43Z" };
+window.FOLIO_VERSION = { v: "1.2137", released: "2026-12-24T16:58Z" };
 
 window.CHANGELOG = [
   {
     d: "2026-12-24",
     t: "Spark’s Daily study banner",
     items: [
+      "Tap a colour in a session’s progress bar to see what it means and how many cards it represents.",
+      "Spark’s language and deck update buttons now have raised edges that match their colours.",
+      "The raised bottom edge of Spark’s <b>Daily study</b> banner now matches each illustration.",
+      "Author names in the <b>daily quote</b> keep their usual glossary colour after you open them.",
       "Spark’s <b>Daily study</b> illustrations darken toward the left again behind the title and counts.",
       "Each <b>Daily study</b> illustration is sharper and has its own layout for phones, tablets and desktops.",
       "The scenery behind each <b>Daily study</b> illustration now adjusts to the screen so more landmarks stay in view.",
-      "Rechecked 300 <b>Ancient Rome</b>, <b>Ancient Greece</b> and <b>Ancient Egypt</b> cards against their sources, correcting errors and adding tables.",
-      "Added pictures to 59 <b>Ancient Egypt</b> cards.",
+      "Rechecked 500 <b>Ancient Rome</b>, <b>Ancient Greece</b>, <b>Ancient Egypt</b> and <b>World History</b> cards against their sources, correcting errors and adding tables.",
+      "Added pictures to 59 <b>Ancient Egypt</b> and 133 <b>Ancient Rome</b> cards.",
       "100 cards on modern <b>China</b> were checked again and rewritten, each now with a comparison table, fuller dates and disputed death tolls given as ranges.",
       "Rechecked 100 <b>United States</b> cards, from emancipation to the 1900s, adding tables, 59 new pictures and what earlier versions left out.",
-      "<b>Spark</b> is now the default theme for new visitors, and your saved theme stays the same.",
+      "<b>Spark</b> is now the only theme, and chests still award artefacts until your collection is complete.",
     ],
   },
   {
