@@ -914,7 +914,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Octavian: takes the toga virilis (Feriale Cumanum; other accounts say 47 BCE) / his adoption confirmed by curiate law | 18 October 48 BCE, aged 15 / 43 BCE | `rm-797`, `rm-798` |
 | Ovid: born 20 March 43 BCE; banished 8 CE; dies 17 CE (Jerome) or 18 CE | 43 BCE – 17 / 18 CE | `rm-953` |
 | the *Metamorphoses* almost finished when Ovid is banished | 8 CE | `rm-954` |
-| the Tristia written | 9 – 13 CE | `rm-955` |
+| the *Tristia* written, five books (Harper's 1898 has 9 – 13) | c. 9 – 12 CE | `rm-955` |
 | Livy: born / died (Jerome) | 59 BCE / 17 CE; perhaps 64 BCE / 12 CE | `rm-956` |
 | Livy: books 1–5 published | 27 – 25 BCE | `rm-956` |
 | Propertius still alive (the poem for Apollo's games, per Duff) | 16 BCE | `rm-957` |
@@ -1927,7 +1927,7 @@ rm-951: 29
 rm-952: 65; 42; 17; 8
 rm-953: 43; 8; 17; 18
 rm-954: 8
-rm-955: 9; 13
+rm-955: 9; 12
 rm-956: 59; 64; 27; 25; 17; 12
 rm-957: 50; 41; 26; 25; 16
 rm-958: 70; 30; 29; 27; 26
