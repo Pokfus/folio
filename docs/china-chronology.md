@@ -1045,16 +1045,27 @@ and is audited as an ordinary card. Dates already set elsewhere that this hundre
 | Operation Ichi-Go | 17 April – 10 December 1944 | JM-72, 47, 130 (`cnh-649`) |
 | Unit 731 (its data section) | Experiments: 1933 – 1945; Established: 1936; Killed: At least 3,000, by a defendant’s testimony | the card’s sources (`cnh-650`) |
 | Unit 731 established | 1936; experiments from 1933; Pingfang from 1939 | Tsuneishi 2005 (`cnh-650`) |
-| the Henan famine / the press report / relief by rail | autumn 1942 – spring 1943 / 1 February 1943 / April 1943 | Baker; FRUS (`cnh-651`) |
-| the refugee flight began / the relief body / the postwar count | 13 August 1937 / 27 April 1938 / end of 1946 | Polit; the *China Handbook*; Fu (`cnh-652`) |
-| the terms handed at Zhijiang / the Nanjing surrender signed | 21 – 23 August 1945 / 9 September 1945 | the *China Handbook* (`cnh-653`) |
-| the Four Policemen proposed / set out / the Chinese talks / the Charter in force | 29 May 1942 / 29 November 1943 / 29 September 1944 / 24 October 1945 | FRUS; the Office of the Historian (`cnh-654`) |
-| the Memorial Hall opened / rebuilt / the first state rite | 15 August 1985 / 13 December 2007 / 13 December 2014 | the Memorial Hall (`cnh-655`) |
-| the People's Republic proclaimed / its constitution / amended | 1 October 1949 / 4 December 1982 / 11 March 2018 | the Office of the Historian; the constitution (`cnh-656`) |
-| the Agrarian Reform Law / the campaign | 30 June 1950 / 1950 – 1952 | Liu Shaoqi (`cnh-657`) |
-| the Double Ten Directive / the campaign against counter-revolutionaries | 10 October 1950 / 1950 – 1953 | Yang Kuisong (`cnh-658`) |
-| the Volunteers ordered in / the armistice / withdrawn | 8 October 1950 / 27 July 1953 / October 1958 | Mao; Shen and Xia (`cnh-659`) |
-| the First Five-Year Plan / adopted | 1953 – 1957 / 30 July 1955 | the plan (`cnh-660`) |
+| Chinese famine of 1942–1943 (its data section) | Famine: Autumn 1942 – spring 1943; Press report: 1 February 1943; Relief by rail: April 1943; Deaths: Under 1 million to 5 million, estimates differ | the card’s sources (`cnh-651`) |
+| Chinese famine of 1942–1943 | worst autumn 1942 – spring 1943 (wheat ready late May 1943); report 1 February 1943; suspension after the 2 February editorial; relief by rail reported 10 April 1943 | Baker; FRUS 1943 China docs 162, 178 (`cnh-651`) |
+| refugee crisis (its data section) | Flight begins: 13 August 1937; Relief body: 27 April 1938; Postwar report: End of 1946; Uprooted: 20 million to nearly 100 million, estimates differ | the card’s sources (`cnh-652`) |
+| Refugee crisis | flight from 13 August 1937; National Relief Commission 27 April 1938; report of 82,210,158 at end of 1946 | Polit; China Handbook 1937–1945; Fu 2024 (`cnh-652`) |
+| Nanjing surrender ceremony (its data section) | Terms handed: 21 – 23 August 1945; Signed: 9 September 1945, 9 a.m.; Troops covered: More than 1.28 million | the card’s sources (`cnh-653`) |
+| Nanjing surrender ceremony | 9 September 1945, 9 a.m.; Zhijiang talks 21–23 August 1945; Taiwan 25 October 1945 | China Handbook; Beijing Review; Fujii; ROC foreign ministry (`cnh-653`) |
+| Four Policemen (its data section) | Proposed: 29 May 1942; Set out: 29 November 1943; Chinese talks: 29 September – 7 October 1944; Charter in force: 24 October 1945 | the card’s sources (`cnh-654`) |
+| Four Policemen | 29 May 1942; 29 November 1943; Chinese phase 29 September – 7 October 1944; Charter in force 24 October 1945 | FRUS; UN (`cnh-654`) |
+| Nanjing Massacre Memorial Hall (its data section) | Opened: 15 August 1985; Rebuilt: 13 December 2007; First state rite: 13 December 2014 | the card’s sources (`cnh-655`) |
+| Nanjing Massacre Memorial Hall | opened 15 August 1985; second phase 15 August 1995; third 13 December 2007; memorial day decided 27 February 2014; first state rite 13 December 2014; victory hall 7 December 2015 | the hall’s history; Chinese embassy; Matson (`cnh-655`) |
+| People's Republic of China (its data section) | Proclaimed: 1 October 1949; Constitution: 4 December 1982, the fourth; Last amended: 11 March 2018; Population: About 1.405 billion on the mainland, end of 2025 | the card’s sources (`cnh-656`) |
+| First constitution of the PRC | 20 September 1954 | Steiner, APSR 1955 (cnh-656 source 6) (`cnh-656`) |
+| Present constitution of the PRC | 4 December 1982; last amended 11 March 2018 | cnh-656 source 1 (`cnh-656`) |
+| Land Reform Movement (its data section) | Law: Adopted 28 June 1950, promulgated 30 June; Completed: Mostly by winter 1952; Land given out: About 47 million ha (115 million acres) | the card’s sources (`cnh-657`) |
+| Agrarian Reform Law | adopted 28 June 1950, promulgated 30 June 1950; reform basically complete by winter 1952 | cnh-657 source 1 (`cnh-657`) |
+| Campaign to Suppress Counterrevolutionaries (its data section) | Directive: 10 October 1950; Campaign: 1950 – 1953; Executed: Over 712,000, by a 1954 official report; Target: About 1 person in every 1,000 | the card’s sources (`cnh-658`) |
+| Campaign to Suppress Counterrevolutionaries | directive 10 October 1950; 1950 – 1953 | cnh-658 source 2, source 3 (`cnh-658`) |
+| People's Volunteer Army (its data section) | Crossed Yalu: 19 October 1950; Armistice: 27 July 1953; Last to leave: 26 October 1958; Dead: 197,653 in China’s count; American estimates higher | the card’s sources (`cnh-659`) |
+| People’s Volunteer Army | ordered 8 October 1950; crossed the Yalu 19 October 1950; first battle 25 October 1950; last troops home 26 October 1958 (the farewell in Pyongyang was on 25 October) | cnh-659 source 1, source 2, source 7 (`cnh-659`) |
+| First Five-Year Plan (its data section) | Years covered: 1953 – 1957; Adopted: 30 July 1955; Soviet projects: 156 agreed, 150 completed; Industry growth: 18% a year officially; 14.4% by another estimate | the card’s sources (`cnh-660`) |
+| First Five-Year Plan (China) | 1953 – 1957, adopted 30 July 1955 | cnh-660 source 1 (`cnh-660`) |
 | the general line / the upsurge / the fixed interest ended | 1953 / 1955 – 1956 / September 1966 | Saitō; Walker (`cnh-661`) |
 | "a hundred flowers" proposed / the contradictions speech / the views aired | 28 April 1956 / 27 February 1957 / 8 May – 7 June 1957 | the party; Mao (`cnh-662`) |
 | the Anti-Rightist Campaign began / labels removed / review completed | 8 June 1957 / 1978 / 1981 | Mao; the party history office (`cnh-663`) |

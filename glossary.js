@@ -19689,7 +19689,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Unit_731": "1933–1945",
 "Chinese_famine_of_1942–1943": "1942–1943",
 "Surrender_ceremony_of_the_Second_Sino-Japanese_War": "9 September 1945",
-"Four_Policemen": "1943–1945",
+"Four_Policemen": "1942–1945",
 "Memorial_Hall_of_the_Victims_in_Nanjing_Massacre_by_Japanese_Invaders": "1985",
 "Land_Reform_Movement": "1950–1952",
 "Campaign_to_Suppress_Counterrevolutionaries": "1950–1953",
