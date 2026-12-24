@@ -824,7 +824,7 @@ the alias are the same string.
     gr-553  Segesta   (Egesta in Thucydides)
     gr-554  The mutilation of the Herms
     gr-555  The recall of Alcibiades   (carded on the `Salaminia`, the ship sent to fetch him)
-    gr-556  The siege of Syracuse
+    gr-556  The siege of Syracuse (414–413 BCE)   (dated in Dec 2026, so that it is not taken for gr-821)
     gr-557  Gylippus
     gr-558  Battle of the Great Harbour
     gr-559  Demosthenes the general   (glossary key `Demosthenes_(general)`, so it cannot auto-link the orator)
@@ -846,7 +846,7 @@ the alias are the same string.
     gr-575  The trial of the generals   (carded on it since Dec 2026; the decree of Cannonus, once the answer, is one part)
     gr-576  Lysander
     gr-577  Battle of Aegospotami
-    gr-578  The siege of Athens
+    gr-578  The siege of Athens (405–404 BCE)   (dated in Dec 2026, so that it is not taken for gr-870)
     gr-579  The surrender of Athens
     gr-580  The demolition of the Long Walls   (`Long Walls` is carded at gr-488, so this answers the demolition itself)
     gr-581  The Thirty Tyrants
@@ -1146,10 +1146,8 @@ the alias are the same string.
     gr-818  Euclid's Elements
     gr-819  Archimedes
     gr-820  Archimedes' principle
-    gr-821  Claw of Archimedes  — retitled from "Archimedes at the siege of Syracuse" when the card
-             was written: the siege itself is already carded in Ancient Rome as rm-222, with the
-             engines in it, so the line had no term of its own left to teach; the iron hand that
-             Polybius and Plutarch both describe is the thing a reader will meet again
+    gr-821  The siege of Syracuse (213–212 BCE)  — Archimedes' engines and the iron hand included; dated,
+             because gr-556 is the Athenian siege of the same city. Rome has the event too, as rm-222
     gr-822  Apollonius of Perga
     gr-823  Conic sections
     gr-824  Eratosthenes
@@ -1245,7 +1243,7 @@ the alias are the same string.
              is the Achaean embassy of 180 BCE that taught the senate to govern Greece through its
              own partisans. The key is qualified — `Ictinus_and_Callicrates` holds the architect,
              so `Callicrates_of_Leontium` claims no bare "Callicrates" surface
-    gr-860  Perseus of Macedon  — written as a DELIBERATE PAIR with rm-250, on gr-851's reasoning:
+    gr-860  Perseus of Macedon  — the full name since Dec 2026, since gr-926 is the hero Perseus; written as a DELIBERATE PAIR with rm-250, on gr-851's reasoning:
              a king's line has no other answer, so the glossary term is REUSED and this card is the
              last Antigonid as Greek opinion saw him — the amnesty posted at Delos and Delphi, the
              states that wished him well, the nerve that failed at Pydna and the flight to Samothrace
@@ -1285,7 +1283,7 @@ the alias are the same string.
              general who took the Aegean, held Athens and then asked Sulla for terms at Delium. The
              key is qualified, `Archelaus_(general)`, and carries the bare alias, the corpus's one
              other mention of the name being this same man
-    gr-870  Sulla at Athens  — answered by "siege of Athens" when the card was written: the Roman
+    gr-870  The siege of Athens (87–86 BCE)  — dated in Dec 2026, since gr-578 had the same answer; answered by "siege of Athens" when the card was written: the Roman
              is rm-309's answer term, so this card is the siege — the famine, the abuse from the
              walls, the unguarded stretch at the Heptachalcum and the blood in the Cerameicus. The
              key is dated, `Siege_of_Athens_(87-86_BCE)`, and like `Siege_of_Athens_(404_BCE)` it

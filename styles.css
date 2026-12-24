@@ -10923,7 +10923,7 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .ex-tiles{grid-template-columns:repeat(auto-fit, minmax(88px, 1fr));}
 
 /* Session progress. Greens are learned, blue is in progress, and gold
-   marks the first encounter. Give even a single new card a tappable edge. */
+   marks the first encounter. Keep the full track proportional, even for one card. */
 .sc-progress{margin:20px auto 22px; max-width:520px; text-align:left;}
 .sc-decks{display:grid; gap:14px; margin:14px 0 0 4px; padding-left:16px; border-left:2px solid var(--rule);}
 .sc-decks .sc-prog-t{font-size:calc(13px * var(--fs)); color:var(--ink-soft);}
@@ -10932,12 +10932,12 @@ body.night .bk-tint{--bk-accent:color-mix(in srgb, var(--tile, var(--indigo)) 45
 .sc-prog-n{font-family:var(--mono); font-size:calc(11.5px * var(--fs)); color:var(--ink-faint);}
 .sc-prog-gain{color:var(--ochre); font-weight:600;}
 .sc-key{display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:10px; font-size:calc(12px * var(--fs)); color:var(--ink-soft);}
-.sc-key span{display:inline-flex; align-items:center; gap:5px;}
-.sc-key span::before{content:""; width:10px; height:10px; background:var(--segment); border-radius:3px;}
-.sc-prog-track{display:flex; gap:2px; align-items:center;}
+.sc-key button{padding:0; border:0; background:none; color:inherit; font:inherit; display:inline-flex; align-items:center; gap:5px;}
+.sc-key button::before{content:""; width:10px; height:10px; background:var(--segment); border-radius:3px;}
+.sc-prog-track{display:flex; align-items:center;}
 .sc-seg{
-  appearance:none; flex:0 1 0; min-width:14px; height:16px; padding:0; border:0;
-  position:relative; border-radius:3px; background:var(--segment);
+  appearance:none; flex:0 1 0; min-width:0; height:16px; padding:0; border:0;
+  position:relative; border-radius:0; background:var(--segment);
 }
 .sc-seg:first-child{border-top-left-radius:9px; border-bottom-left-radius:9px;}
 .sc-seg:last-child{border-top-right-radius:9px; border-bottom-right-radius:9px;}
