@@ -6553,12 +6553,12 @@ body.no-anim .data-loading .dl-globe,body.no-anim .data-loading .dl-globe::befor
 /* A term already READ is a visited link (Oct 2026, on request): --seenterm, a purple, like a followed link on Wikipedia. An
    UNDISCOVERED term — and any deck term, which never counts as read — keeps the ordinary glossary blue above (it wore a teal,
    --newterm, from Aug 2026 until this swap). `markTtipNew` sets data-seen on a curated term the reader has opened and
-   data-new on one they have not. */
-.ttip[data-seen]{
+   data-new on one they have not. Daily quote authors keep their normal glossary colour. */
+.ttip[data-seen]:not(:where(.daily-quote figcaption > .dq-live *)){
   color:var(--seenterm);
   text-decoration-color:color-mix(in srgb,var(--seenterm) 55%,transparent);
 }
-.ttip[data-seen]:hover,.ttip[data-seen]:focus-visible,.night .ttip[data-seen]:hover,.night .ttip[data-seen]:focus-visible{
+.ttip[data-seen]:not(:where(.daily-quote figcaption > .dq-live *)):is(:hover,:focus-visible){
   color:var(--seenterm); text-decoration-color:var(--seenterm);
   background:color-mix(in srgb,var(--seenterm) 14%,transparent); outline:none;
 }
