@@ -36224,7 +36224,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "League_of_Corinth": ["Hellenic League of Philip II","Corinthian League"],
 "Cultural_Revolution": ["Great Proletarian Cultural Revolution"],
 "Puticuli": ["puticuli"],
-"Toga": ["togas"]
+"Toga": ["togas"],
+"Garum": ["garum sociorum","liquamen"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
