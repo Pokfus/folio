@@ -24899,7 +24899,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Seated_statues_of_Rahotep_and_Nofret": "c. 2613 – 2589 BCE",
 "Kaaper": "c. 2558 – 2487 BCE",
 "Tomb_of_Two_Brothers": "c. 1900–1800 BCE",
-"Obelisk": "c. 2345 BCE onwards",
+"Obelisk": "3rd millennium BCE onwards",
 "Ancient_Egyptian_mathematics": "late 4th millennium BCE onwards",
 "Egyptian_numerals": "c. 3320 BCE onwards",
 "Rhind_Mathematical_Papyrus": "c. 1650 – 1550 BCE",
