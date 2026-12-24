@@ -4561,7 +4561,8 @@
   {"ch":12,"in":"note","from":"both of men and hotses.","to":"both of men and horses.","kind":"scan misreading","why":"t for r"},
   {"ch":12,"in":"note","from":"A street. in the sixth","to":"A street in the sixth","kind":"scan misreading","why":"stray full stop mid-sentence"},
   {"ch":4,"in":"text","from":"the wife of Marco, at that time","to":"the wife of Macro, at that time","kind":"scan misreading","why":"the prefect is Naevius Sutorius Macro; Latin: Enniam Naeviam, Macronis uxorem"},
-  {"ch":4,"in":"text","from":"insinuated himself into Marco's favour","to":"insinuated himself into Macro's favour","kind":"scan misreading","why":"the same prefect, Macro; Latin: insinuatus Macroni"}
+  {"ch":4,"in":"text","from":"insinuated himself into Marco's favour","to":"insinuated himself into Macro's favour","kind":"scan misreading","why":"the same prefect, Macro; Latin: insinuatus Macroni"},
+  {"ch":10,"in":"text","from":"I say, was a republican, and received","to":"I say, was a publican, and received","kind":"scan misreading","why":"Sabinus farmed the tax of the fortieth penny in Asia, and Gutenberg's own text (no. 6400) reads 'publican'"}
  ],
  "summa-theologica": [
   {"ch":77,"in":"title","from":"IN GENERAL (EIGHT ARTICL","to":"IN GENERAL","kind":"stray apparatus","why":"truncated article-count '(EIGHT ARTICL' left in the title"},
