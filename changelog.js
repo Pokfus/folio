@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2149", released: "2026-12-24T22:25Z" };
+window.FOLIO_VERSION = { v: "1.2150", released: "2026-12-24T22:28Z" };
 
 window.CHANGELOG = [
   {
@@ -52,7 +52,7 @@ window.CHANGELOG = [
       "Rechecked 1,200 <b>Ancient Rome</b>, <b>Ancient Greece</b>, <b>Ancient Egypt</b> and <b>World History</b> cards against their sources, correcting errors and adding tables.",
       "Added pictures to 141 <b>Ancient Egypt</b>, 234 <b>Ancient Rome</b> and 4 <b>World History</b> cards.",
       "400 <b>China</b> cards, on modern history, society, thought, the arts and science, were checked again and rewritten, with tables, fuller dates and 88 new pictures.",
-      "Rechecked 200 <b>United States</b> cards, from emancipation to the Dust Bowl, adding tables, 121 new pictures and what earlier versions left out.",
+      "Rechecked 300 <b>United States</b> cards, from emancipation to the Cold War and Jim Crow, adding tables, 196 new pictures and what earlier versions left out.",
       "Tables on some <b>United States</b> cards no longer show stray code around names.",
       "<b>Spark</b> is now the only theme, and chests still award artefacts until your collection is complete.",
     ],
