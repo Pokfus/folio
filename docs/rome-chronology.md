@@ -786,8 +786,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the comitia: elections moved to the Senate | 14 CE | `rm-700` |
 | the censorship: the last Republican censors | 22 BCE | `rm-710` |
 | the formulary procedure: the Julian law ending most old actions | 17 BCE | `rm-724` |
-| the Institutes of Gaius written | c. 161 CE (begun under Antoninus Pius, finished under Marcus Aurelius) | `rm-726` |
-| Ulpian: chief adviser / killed | 222 CE / 223 CE (228 CE in a 19th-century dictionary) | `rm-727` |
+| the Institutes of Gaius: written / found again at Verona | c. 160 – 161 CE (begun under Antoninus Pius, finished after his death) / 1816 | `rm-726` |
+| Ulpian: born (estimates) / grain prefect / praetorian prefect / killed | c. 165 – 170 CE / by 31 March 222 CE / by 1 December 222 CE / 223 CE (most scholars, from a papyrus; 224 CE in one study; 228 CE is superseded) | `rm-727` |
+| Papinian: praetorian prefect / killed / his notes annulled / the Law of Citations | by 205 CE / December 211 or 212 CE / 321 CE / 426 CE | `rm-728` |
+| Rome's private law: Quintus Mucius Scaevola consul / Augustus's law on lawsuits / the praetors' edict fixed (Jerome's year) / the formulas banned | 95 BCE / 17 BCE / c. 131 CE / 23 January 342 CE | `rm-721`, `rm-723`, `rm-724` |
+| the stipulatio: Leo's law / Justinian's / res mancipi abolished | 472 CE / 531 CE / 531 CE | `rm-732`, `rm-731` |
+| the Roman will: the lex Falcidia / the seven-witness will | 40 BCE / 439 CE | `rm-733` |
 | Papinian killed | 212 CE | `rm-728` |
 | appellatio: the senate's grant to Octavian | 30 BCE | `rm-739` |
 | the customs law of Asia copied | 9 July 62 CE | `rm-742` |
@@ -1713,8 +1717,8 @@ rm-711: 326; 146
 rm-717: 509; 449; 300; 110; 109
 rm-718: 89
 rm-724: 17; 342
-rm-726: 161; 1816; 1927
-rm-727: 222; 223; 228
+rm-726: 161; 1816
+rm-727: 222; 223
 rm-728: 212; 321
 rm-729: 530; 533; 1406
 rm-730: 528; 529; 534

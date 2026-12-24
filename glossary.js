@@ -22224,7 +22224,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "1989_Tiananmen_Square_protests_and_massacre": "1989",
 "German_reunification": "1989–1990",
 "Arab_Spring": "2010–2012",
-"Ulpian": "c. 170 – 228 CE",
+"Ulpian": "c. 165 – 223 CE",
 "Africa_(Roman_province)": "c. 146 BCE – 439 CE",
 "Roman_Syria": "c. 64 BCE – 198 CE",
 "Judaea_(Roman_province)": "6 – 135 CE",
@@ -24693,7 +24693,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Jnana_Yoga_(book)": "1907 (part II)",
 "Duanmu_Ci": "5th century BCE",
 "Bu_Shang": "5th century BCE",
-"Muqaddimah": "1377"
+"Muqaddimah": "1377",
+"Institutes_(Gaius)": "c. 160 CE",
+"Lex_Cornelia_de_sicariis_et_veneficis": "81 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
