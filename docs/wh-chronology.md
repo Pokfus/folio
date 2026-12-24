@@ -737,10 +737,11 @@ Filled batch by batch, from the source each row names.
 | Montesquieu: born / *Persian Letters* / *Spirit of the Laws* / died | 18 January 1689 / 1721 / 1748 / 10 February 1755 CE | Cadilhon; Bok (`wh-748`) |
 | Voltaire: born / *Candide* / *Treatise on Toleration* / died | 21 November 1694 / 1759 / 1763 / 30 May 1778 CE | Shank; Cronk; Tallentyre (`wh-749`) |
 | Jean-Jacques Rousseau: born / Dijon prize / *Discourse on Inequality* / *Social Contract* / died | 28 June 1712 / 1750 / 1755 / 1762 / 2 July 1778 CE | Delaney; Bertram; Morley (`wh-750`) |
-| Encyclopédie: prospectus / text volumes / plates | November 1750 / 1751 – 1765 / completed 1772 CE | Chartier; ARTFL; Brandeis (`wh-751`; `wh-752` is `undatable`) |
-| American Revolution: Stamp Act passed / Tea Party / Declaration / Treaty of Paris | 22 March 1765 / 16 December 1773 / 4 July 1776 / 3 September 1783 CE | National Archives; Library of Congress (`wh-753`) |
-| Declaration of Independence: adopted / Lee motion / vote carried / mostly signed | 4 July / 7 June / 2 July / 2 August 1776 CE | National Archives; National Park Service (`wh-754`) |
-| American Revolutionary War: began / alliance signed / Yorktown fell / treaty signed | 19 April 1775 / 6 February 1778 / 19 October 1781 / 3 September 1783 CE (Yorktown siege from 28 September) | National Park Service; State Department historian; American Battlefield Trust (`wh-755`) |
+| Encyclopédie: text volumes / plates | June 1751 – December 1765 / 1762 – 1772 CE | ARTFL after Kafker; Leca-Tsiomis (`wh-751`) |
+| Enlightened absolutism: main rulers / French phrase / scholarly term | 1740 – 1796 / c. 1760 / 1847 CE | Encyclopedia of the Early Modern World; Hartung (`wh-752`) |
+| American Revolution: Stamp Act passed / Tea Party / Declaration / Treaty of Paris | 22 March 1765 / 16 December 1773 / 4 July 1776 / 3 September 1783 CE | Avalon Project; Countryman; National Archives (`wh-753`) |
+| Declaration of Independence: Lee motion / vote carried / adopted / mostly signed | 7 June / 2 July / 4 July / 2 August 1776 CE | National Archives; National Park Service (`wh-754`) |
+| American Revolutionary War: began / French alliance signed / Yorktown fell / treaty signed | 19 April 1775 / 6 February 1778 / 19 October 1781 / 3 September 1783 CE (Yorktown siege from 28 September) | Anderson; State Department historian; American Battlefield Trust; Avalon Project (`wh-755`) |
 | US Constitution: signed / ninth state / legal start / Bill of Rights | 17 September 1787 / 21 June 1788 / 4 March 1789 / 15 December 1791 CE (quorums 6 April 1789) | National Archives (`wh-756`) |
 | French Revolution: Estates opened / monarchy ended / Directory fell | 5 May 1789 / 21 September 1792 / 9 November 1799 CE | Versailles; Lentz (`wh-757`) |
 | Storming of the Bastille: stormed / anniversary fête / holiday law | 14 July 1789 / 14 July 1790 / 6 July 1880 CE | Funck-Brentano; the Swiss officer's account (`wh-758`) |
@@ -1684,11 +1685,11 @@ wh-747: 1632; 1683; 1689; 1690; 1704
 wh-748: 1689; 1721; 1748; 1755
 wh-749: 1694; 1759; 1763; 1778
 wh-750: 1712; 1750; 1762; 1778
-wh-751: 1751; 1772; 17; 11; 74,000
-wh-752: 1760; 1847
+wh-751: 1751; 1765; 1762; 1772; 17; 11
+wh-752: 1740; 1796; 1760; 1847
 wh-753: 22; 1765; 4; 1776; 3; 1783; 13
 wh-754: 4; 1776; 2
-wh-755: 19; 1775; 1781; 3; 1783
+wh-755: 19; 1775; 6; 1778; 1781; 3; 1783
 wh-756: 17; 1787; 21; 1788; 4; 1789; 15; 1791
 wh-757: 5; 1789; 14; 21; 1792; 9; 1799
 wh-758: 14; 1789; 98

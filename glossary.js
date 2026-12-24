@@ -18735,7 +18735,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Constitution_of_the_United_States": "signed 17 September 1787",
 "Declaration_of_the_Rights_of_Man_and_of_the_Citizen": "26 August 1789",
 "Encyclopédie": "1751 – 1772",
-"Enlightened_absolutism": "c. 1740 – 1790",
+"Enlightened_absolutism": "1740 – 1796",
 "French_Revolution": "1789 – 1799",
 "Reign_of_Terror": "1793 – 1794",
 "Storming_of_the_Bastille": "14 July 1789",
