@@ -27,13 +27,29 @@ window.FAMILIES = {
 "greek-gods": {
   "title": "The Greek gods",
   "people": {
-    "cronus": {"n":"Cronus","k":"Cronus","src":[0]},
-    "rhea": {"n":"Rhea","k":"Rhea_(mythology)","src":[0]},
-    "coeus": {"n":"Coeus","k":"Coeus","src":[0]},
-    "phoebe": {"n":"Phoebe","k":"Phoebe_(Titaness)","src":[0]},
+    "gaia": {"n":"Gaia","k":"Gaia","note":"the earth","src":[0]},
+    "uranus": {"n":"Uranus","k":"Uranus_(mythology)","parents":["gaia"],"note":"the sky, born of Gaia alone","src":[0]},
+    "oceanus": {"n":"Oceanus","parents":["gaia","uranus"],"src":[0]},
+    "coeus": {"n":"Coeus","k":"Coeus","parents":["gaia","uranus"],"src":[0]},
+    "crius": {"n":"Crius","parents":["gaia","uranus"],"src":[0]},
+    "hyperion": {"n":"Hyperion","parents":["gaia","uranus"],"src":[0]},
+    "iapetus": {"n":"Iapetus","parents":["gaia","uranus"],"src":[0]},
+    "theia": {"n":"Theia","parents":["gaia","uranus"],"src":[0]},
+    "rhea": {"n":"Rhea","k":"Rhea_(mythology)","parents":["gaia","uranus"],"src":[0]},
+    "themis": {"n":"Themis","parents":["gaia","uranus"],"src":[0]},
+    "mnemosyne": {"n":"Mnemosyne","parents":["gaia","uranus"],"src":[0]},
+    "phoebe": {"n":"Phoebe","k":"Phoebe_(Titaness)","parents":["gaia","uranus"],"src":[0]},
+    "tethys": {"n":"Tethys","parents":["gaia","uranus"],"src":[0]},
+    "cronus": {"n":"Cronus","k":"Cronus","parents":["gaia","uranus"],"src":[0]},
+    "hestia": {"n":"Hestia","k":"Hestia","parents":["cronus","rhea"],"src":[0]},
+    "demeter": {"n":"Demeter","k":"Demeter","parents":["cronus","rhea"],"src":[0]},
     "zeus": {"n":"Zeus","k":"Zeus","parents":["cronus","rhea"],"src":[0]},
+    "hades": {"n":"Hades","k":"Hades","parents":["cronus","rhea"],"src":[0]},
+    "poseidon": {"n":"Poseidon","k":"Poseidon","parents":["cronus","rhea"],"note":"the Earth-Shaker","src":[0]},
     "leto": {"n":"Leto","k":"Leto","parents":["coeus","phoebe"],"src":[0]},
-    "hera": {"n":"Hera","k":"Hera","src":[0]},
+    "hera": {"n":"Hera","k":"Hera","parents":["cronus","rhea"],"src":[0]},
+    "aphrodite": {"n":"Aphrodite","k":"Aphrodite","parents":["uranus"],"note":"from the sea foam, in Hesiod","src":[0,11]},
+    "amphitrite": {"n":"Amphitrite","src":[0]},
     "maia": {"n":"Maia","src":[0]},
     "semele": {"n":"Semele","src":[0]},
     "alcmene": {"n":"Alcmene","src":[0]},
@@ -41,6 +57,14 @@ window.FAMILIES = {
     "artemis": {"n":"Artemis","k":"Artemis","parents":["zeus","leto"],"note":"Apollo's twin","src":[0]},
     "athena": {"n":"Athena","k":"Athena","parents":["zeus"],"note":"born from Zeus's head","src":[0]},
     "ares": {"n":"Ares","k":"Ares","parents":["zeus","hera"],"src":[0]},
+    "hebe": {"n":"Hebe","k":"Hebe_(mythology)","parents":["zeus","hera"],"src":[0]},
+    "eileithyia": {"n":"Eileithyia","k":"Eileithyia","parents":["zeus","hera"],"src":[0]},
+    "hephaestus": {"n":"Hephaestus","k":"Hephaestus","parents":["hera"],"note":"born of Hera alone, in Hesiod","src":[0,12]},
+    "persephone": {"n":"Persephone","k":"Persephone","parents":["zeus","demeter"],"src":[0]},
+    "triton": {"n":"Triton","parents":["poseidon","amphitrite"],"src":[0]},
+    "phobos": {"n":"Phobos","k":"Phobos_(mythology)","parents":["ares","aphrodite"],"note":"Panic","src":[0]},
+    "deimos": {"n":"Deimos","parents":["ares","aphrodite"],"note":"Fear","src":[0]},
+    "harmonia": {"n":"Harmonia","parents":["ares","aphrodite"],"src":[0]},
     "hermes": {"n":"Hermes","k":"Hermes","parents":["zeus","maia"],"src":[0]},
     "dionysus": {"n":"Dionysus","k":"Dionysus","parents":["zeus","semele"],"src":[0]},
     "heracles": {"n":"Heracles","k":"Heracles","parents":["zeus","alcmene"],"src":[0]},
@@ -63,12 +87,17 @@ window.FAMILIES = {
     "geleon": {"n":"Geleon","parents":["ion"],"src":[10]},
     "aegicores": {"n":"Aegicores","parents":["ion"],"src":[10]}
   },
-  "unions": [],
+  "unions": [
+    {"a":"zeus","b":"hera","kind":"married","note":"brother and sister"},
+    {"a":"hades","b":"persephone","kind":"married"}
+  ],
   "notes": [
+    {"about":["aphrodite"],"text":"In the Iliad Aphrodite is instead the daughter of Zeus and Dione."},
+    {"about":["hephaestus"],"text":"In the Iliad Hephaestus is the son of Zeus and Hera."},
     {"about":["apollo","orpheus","linus","asclepius","ion"],"text":"Apollo has no attested wife; Orpheus and Linus are usually sons of Oeagrus, Asclepius's mother is Arsinoe in a Messenian version, and Ion is the son of Xuthus outside Euripides."}
   ],
   "sources": [
-    "Hesiod, <i>Theogony</i> 404–408, 453–458, 918–929, 938–944, trans. Hugh G. Evelyn-White (1914), Theoi Classical Texts Library, https://www.theoi.com/Text/HesiodTheogony.html. [Open access]",
+    "Hesiod, <i>Theogony</i> 126–138, 188–206, 404–408, 453–458, 912–944, trans. Hugh G. Evelyn-White (1914), Theoi Classical Texts Library, https://www.theoi.com/Text/HesiodTheogony.html. [Open access]",
     "<i>Homeric Hymn</i> 16, <i>To Asclepius</i> 1–4, trans. Hugh G. Evelyn-White (1914), Theoi Classical Texts Library, https://www.theoi.com/Text/HomericHymns3.html. [Open access]",
     "Apollodorus, <i>Library</i> 3.10.3, trans. James G. Frazer (1921), Theoi Classical Texts Library, https://www.theoi.com/Text/Apollodorus3.html. [Open access]",
     "Apollonius Rhodius, <i>Argonautica</i> 2.500–510, trans. R. C. Seaton (1912), Theoi Classical Texts Library, https://www.theoi.com/Text/ApolloniusRhodius2.html. [Open access]",
@@ -78,7 +107,9 @@ window.FAMILIES = {
     "Apollodorus, <i>Library</i> 3.12.5 and 3.4.4, trans. James G. Frazer (1921), Theoi Classical Texts Library, https://www.theoi.com/Text/Apollodorus3.html. [Open access]",
     "Homer, <i>Iliad</i> 2.729–732, trans. A. T. Murray (1924), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=729. [Open access]",
     "Pausanias, <i>Description of Greece</i> 1.23.4, trans. W. H. S. Jones (1918), Theoi Classical Texts Library, https://www.theoi.com/Text/Pausanias1B.html. [Open access]",
-    "Herodotus, <i>Histories</i> 5.66, trans. A. D. Godley (1920), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=5:chapter=66. [Open access]"
+    "Herodotus, <i>Histories</i> 5.66, trans. A. D. Godley (1920), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=5:chapter=66. [Open access]",
+    "Homer, <i>Iliad</i> 5.370–374, trans. A. T. Murray (1924), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=5:card=370. [Open access]",
+    "Homer, <i>Iliad</i> 1.571–579, trans. A. T. Murray (1924), Perseus Digital Library, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=1:card=568. [Open access]"
   ]
 },
 "thebes": {
