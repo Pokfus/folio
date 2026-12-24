@@ -955,7 +955,7 @@
     "rm-915": ["Augusta", "Greek_altar"],
     "rm-917": ["State_of_Palestine", "Ring_shout"], "rm-919": ["Vatican_City", "Greek_altar"], "rm-924": ["Iran", "Phrygian_language"], "rm-928": ["Roman_Syria", "Greek_altar"],
     "rm-931": ["Silver_Age_of_Russian_Poetry", "Roman_Britain", "Classic_of_Poetry"], "rm-939": ["Libertus", "Council"], "rm-947": ["Taste", "Lucius_Cornelius_Cinna", "Licinius", "Lydia"], "rm-958": ["Vatican_City"],
-    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
+    "rm-962": ["Taste"], "rm-964": ["Chōnin"], "rm-969": ["Amitābha", "Achaemenid_army"], "rm-973": ["Taste"], "rm-974": ["Romani_people"], "rm-976": ["Taste"],
     "rm-979": ["Romani_people"], "rm-987": ["Romani_people"], "rm-997": ["Hikeshi"], "rm-1000": ["Hispania"],
     // rm-701 to 800 (docs/full-audits/rm-701-800.md)
     "rm-703": ["Taste"], "rm-706": ["Quintus_Fabius_Maximus"], "rm-716": ["Somatosensory_system"], "rm-717": ["Valerian_(emperor)"], "rm-718": ["Montu", "Battle_of_Heraclea"],
@@ -967,6 +967,7 @@
     "rm-914": ["Greek_altar"], "rm-920": ["Marius_and_Sulla"], "rm-922": ["Phrygian_language", "Vatican_City", "Greek_altar"], "rm-923": ["Vatican_City"], "rm-925": ["Council"],
     "rm-929": ["Greek_altar"], "rm-935": ["Truth"], "rm-940": ["Historiē"], "rm-941": ["Metacom"], "rm-942": ["Roman_Italy"],
     "rm-944": ["Marius_and_Sulla"], "rm-945": ["Terra_(mythology)"], "rm-946": ["Lucius_Cornelius_Cinna"], "rm-948": ["Historiē"], "rm-956": ["Marius_and_Sulla"],
+    "rm-963": ["Xenia"], "rm-966": ["Historiē"], "rm-967": ["Hippopotamus", "Claros"], "rm-970": ["Council"],
   };
   /* …and World History's (2026-12-22, docs/full-audits/wh-101-200.md "Glossary links"): an ordinary word read as another collection's term
      (bast fibres → the goddess Bastet, rebus → Libu, midway → the battle, grain steamers → Steamship, commoners → Korea's Sangmin) */
