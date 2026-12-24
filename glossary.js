@@ -24409,7 +24409,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Theogony": "c. 700 – 650 BCE",
 "Works_and_Days": "c. 700 – 650 BCE",
 "Perachora": "c. 800–146 BCE",
-"Votive_dedication": "in Egypt from c. 2890 – 2686 BCE; in Greece especially from c. 800 BCE",
+"Votive_dedication": "in Egypt by c. 2890 – 2686 BCE; in Greece especially from c. 800 BCE",
 "Bronze_tripod_cauldron": "especially c. 900–600 BCE",
 "Warrior_burial": "c. 1100–700 BCE in Greece",
 "Eighth-century_revival": "c. 800–700 BCE",
