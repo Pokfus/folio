@@ -1240,6 +1240,18 @@
     "cnh-484": ["Impressment"], "cnh-486": ["Impressment"], "cnh-490": ["Sangmin", "Tao"],
     "cnh-427": ["Academy"], "cnh-459": ["Academy"], "cnh-483": ["Overseer"], "cnh-429": ["Kunlun"], "cnh-495": ["Prologue"],
     "cnh-474": ["Water"],
+    /* 801-900 (2026-12-24, docs/full-audits/cnh-801-900.md) */
+    "cnh-809": ["Historiē"], "cnh-812": ["Bird"], "cnh-813": ["Historiē"], "cnh-814": ["Ming_Great_Wall"],
+    "cnh-816": ["Dadu_(Beijing)"], "cnh-817": ["Batu_Khan", "Montu"], "cnh-820": ["United_States_House_of_Representatives", "World_Health_Organization"], "cnh-822": ["Tao"],
+    "cnh-824": ["Li_(Confucianism)", "Li_(unit)", "Tao"], "cnh-825": ["Chōnin"], "cnh-828": ["Zouyi"], "cnh-830": ["Ren_(Egyptian_soul)"],
+    "cnh-831": ["Li_(unit)", "Somatosensory_system"], "cnh-832": ["Li_(unit)"], "cnh-837": ["Immortals"], "cnh-844": ["Somatosensory_system"],
+    "cnh-845": ["Tao"], "cnh-846": ["Yao"], "cnh-848": ["Earth", "Spring_and_Autumn_Annals"], "cnh-849": ["Earth"],
+    "cnh-850": ["Earth"], "cnh-851": ["Earth"], "cnh-852": ["Academy"], "cnh-854": ["Four_Symbols"],
+    "cnh-861": ["Historiē"], "cnh-864": ["Yuan_dynasty"], "cnh-869": ["State_Council_of_Joseon"], "cnh-872": ["Earth"],
+    "cnh-873": ["Earth", "Huainan_Kingdom", "Shang_dynasty"], "cnh-874": ["Earth"], "cnh-875": ["Earth", "Greek_altar"], "cnh-876": ["Tao"],
+    "cnh-877": ["Historiē", "Shu_(Egyptian_god)", "Zhang_Heng"], "cnh-878": ["Immortals"], "cnh-883": ["Tao"], "cnh-885": ["Yao"],
+    "cnh-887": ["Mohe_people"], "cnh-889": ["Donglin_movement", "Jōdo-shū", "Tao"], "cnh-890": ["Ring_shout"], "cnh-893": ["Academy", "Yuan_dynasty"],
+    "cnh-895": ["Greek_altar"], "cnh-897": ["Emperor_Wu_of_Han"], "cnh-899": ["Greek_altar"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
