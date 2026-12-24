@@ -825,7 +825,7 @@ function crosswordForPage(cells) {
       check("[dormant] a " + hash + " link at boot lands on home", !at2.game && at2.home, JSON.stringify(at2));
       await ctx.close();
     }
-    // …and the day's count does not wait on them: six chips, and the chest unlocks on the six
+    // The daily chest unlocks without playing dormant games.
     const [ctx, page] = await fresh({ width: 1280, height: 900 });
     watch(page, "[dormant]");
     await page.addInitScript((keys) => {
@@ -837,12 +837,12 @@ function crosswordForPage(cells) {
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1400);
     const sw = await page.evaluate(() => ({
-      chips: document.querySelectorAll(".sweep-chips .sw-chip").length,
-      on: document.querySelectorAll(".sweep-chips .sw-chip.on").length,
-      ready: !!document.querySelector("#sweepChest.ready"),
-      title: (document.querySelector("#sweepChest") || {}).title || "",
+      played: document.querySelectorAll(".game-grid .game-tile.done, .game-grid .game-tile.won").length,
+      ready: !!document.querySelector("#chestSlot #cbOpen")
     }));
-    check("[dormant] the sweep counts only the games in play, and unlocks on them", sw.chips === r.daily.length && sw.on === r.daily.length && sw.ready && sw.title.indexOf(String(r.daily.length)) >= 0, JSON.stringify(sw));
+    check("[dormant] completing the active games unlocks the daily chest", sw.played === r.daily.length && sw.ready, JSON.stringify(sw));
+    await page.click("#cbOpen");
+    check("[dormant] the banner claims the play reward", await page.evaluate(() => !!JSON.parse(localStorage.folio_v1).playChest));
     await ctx.close();
   }
 

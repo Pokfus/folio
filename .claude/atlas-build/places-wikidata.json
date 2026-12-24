@@ -97945,6 +97945,17 @@
    ],
    "label": "Ipsos",
    "title": "Ipsus"
+   },
+  "Q170062": {
+   "coord": [
+    19.02,
+    44.9
+   ],
+   "classes": [
+    "Q182547"
+   ],
+   "label": "",
+   "title": "Pannonia"
   }
  },
  "links": {

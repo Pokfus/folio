@@ -43,7 +43,7 @@ const path = require("path");
 
 const ROOT = path.join(__dirname, "..");
 const CACHE = path.join(__dirname, "image-cache");
-const UA = "folio-dev/1.0 (geography card pictures; contact via repo)";
+const UA = "research-reader/1.0";
 const MIN_W = 900;
 const SKYLINE_RX = /skyline|aerial|panorama|cityscape|downtown|from above|seen from|bird'?s.?eye|overlook|from the air/i;
 /* A licence is judged by its own short name. Anything carrying NC or ND is refused outright rather than

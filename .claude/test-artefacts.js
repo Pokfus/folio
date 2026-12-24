@@ -41,20 +41,6 @@ const path = require("path"), http = require("http"), fs = require("fs");
 const { chromium } = require("playwright");
 const { isNoise } = require("./test-noise.js");
 const ROOT = path.join(__dirname, "..");
-/* THE COLLECTIBLE THEMES, READ OUT OF app.js RATHER THAN NAMED (Sep 2026). `THEMES` lives inside the
-   IIFE, so it is sliced by text — the shape this file already uses for ARTEFACT_SRC_TARGET. The
-   fixtures below used to seed the five by name, and the comment beside them said in as many words that
-   "a seventh theme added later would silently stop them being the whole collectible set". Ten gemstone
-   themes arrived and it did exactly that: three assertions failed on a chest that still had themes to
-   give. Derived, the fixture owns whatever the set currently is and cannot go stale again. */
-function themeIds(source, pattern) {
-  return ((source.match(pattern) || [])[1] || "").split(",").map((x) => x.trim().replace(/^["']|["']$/g, "")).filter(Boolean);
-}
-const themeSource = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
-const THEME_LIST = themeIds(themeSource, /const\s+THEMES\s*=\s*\[([\s\S]*?)\]/);
-const FREE_THEMES = themeIds(themeSource, /const\s+FREE_THEMES\s*=\s*\[([\s\S]*?)\]/);
-const COLLECTIBLE = THEME_LIST.filter((t) => !FREE_THEMES.includes(t));
-const ALL_THEMES_OWNED = Object.fromEntries(COLLECTIBLE.map((t) => [t, 1]));
 const LAUNCH = process.env.FOLIO_CHROMIUM ? { executablePath: process.env.FOLIO_CHROMIUM } : {};
 const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml" };
 let pass = 0, fail = 0;
@@ -266,7 +252,7 @@ function syntheticPool() {
   /* ================= 3. the roll ================= */
   {
     // one argument only — `page.evaluate` refuses a second, so the pair travels as an object
-    await page.evaluate(({ pool, owned }) => {
+    await page.evaluate((pool) => {
       const ov = JSON.parse(localStorage.getItem("folio_admin_v1") || "{}");
       ov.artefacts = pool;
       localStorage.setItem("folio_admin_v1", JSON.stringify(ov));
@@ -275,22 +261,14 @@ function syntheticPool() {
       localStorage.setItem("folio_admin_v1", JSON.stringify(ov));
       const s = JSON.parse(localStorage.getItem("folio_v1") || "{}");
       s.chests = 40; s.artefacts = {}; s.showcase = [];
-      /* Every collectible theme is already owned, so `rollChestItem` has nothing but artefacts left to
-         hand back and this sweep measures exactly what it measured before themes were collectible. The
-         theme drop is asserted on its own in 3b, where it can be made deterministic; left locked here it
-         would take a random ~14% of these 32 openings and the run would fail on a coin toss. */
-      s.themes = owned;
       localStorage.setItem("folio_v1", JSON.stringify(s));
-    }, { pool: syntheticPool(), owned: ALL_THEMES_OWNED });
+    }, syntheticPool());
     await page.reload({ waitUntil: "domcontentloaded" });
     await page.waitForTimeout(700);
     await page.evaluate(() => { location.hash = "account"; });
     await page.waitForTimeout(600);
 
     const badgesBefore = await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("folio_v1")).achievements || {}).length);
-    /* READ THE BALANCE AFTER BOOT rather than assuming the seeded 40: the boot backfill unlocks any badge
-       the seeded state already earns, and each pays a chest — owning every theme earns "Dressed for the
-       Occasion" (Sep 2026), so the sweep starts on 41. */
     const chestsBefore = await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")).chests | 0);
     const seen = [], rarSeen = {};
     let exhausted = null;
@@ -335,53 +313,13 @@ function syntheticPool() {
     check("…and the inventory holds all 32", Object.keys(st.artefacts).length === 32);
   }
 
-  /* ================= 3b. a chest may hand back a THEME =================
-     Made deterministic rather than sampled: with the artefact pool exhausted, `rollChestItem` has only
-     themes left, so a locked theme MUST come out and an all-owned reader must be told the pool is empty.
-     Both halves are needed — a drop that never fires and a drop that fires when nothing is left look
-     identical from one side, and neither throws. */
+  /* 3b. An exhausted pool pays a curator’s mark even on the tenth chest. */
   {
     await page.evaluate(() => {
       const s = JSON.parse(localStorage.getItem("folio_v1") || "{}");
-      s.chests = 2; s.themes = {};                       // every collectible theme locked again
+      s.chests = 2; s.chestsOpened = 9; s.themes = {};
       localStorage.setItem("folio_v1", JSON.stringify(s));
     });
-    /* The set is DERIVED now (see THEME_LIST at the top), so what is left to assert is that the slice
-       actually found something and that `folio` is not in the collectible set — a regex that silently
-       matched nothing would make every "owns the lot" fixture own nothing, and every assertion resting
-       on an exhausted pool would fail for a reason nowhere near the theme it was really about. */
-    check("the collectible themes exclude both built-in choices",
-      COLLECTIBLE.length >= 5 && ["folio", "spark"].every((t) => THEME_LIST.includes(t) && !COLLECTIBLE.includes(t)),
-      COLLECTIBLE.length + " collectible: " + COLLECTIBLE.join(","));
-    await page.reload({ waitUntil: "domcontentloaded" });
-    await page.waitForTimeout(700);
-    await page.evaluate(() => { location.hash = "account"; });
-    await page.waitForTimeout(600);
-    await page.locator("#arOpen").click();
-    await page.waitForTimeout(150);
-    const hint1 = await page.locator("#chestHint").textContent();
-    check("with artefacts exhausted but themes locked, the chest still opens", !/every artefact/i.test(hint1), hint1.slice(0, 60));
-    await page.locator("#chestBtn").click();
-    await page.waitForSelector("#chestReveal .chest-name", { timeout: 20000 });
-    const rev = await page.evaluate(() => {
-      const r = document.querySelector("#chestReveal");
-      return { chip: (r.querySelector(".ar-chip") || {}).textContent || "", mock: !!r.querySelector(".theme-mock"), name: (r.querySelector(".chest-name") || {}).textContent || "" };
-    });
-    check("…and what comes out is a theme", rev.chip === "Theme" && rev.mock, rev.chip + " / mock:" + rev.mock);
-    check("…named, so it is not an unlabelled swatch", !!rev.name.trim(), rev.name);
-    await page.evaluate(() => { const b = document.querySelectorAll("#chestActs button"); b[b.length - 1].click(); });
-    await page.waitForTimeout(200);
-    const afterTheme = await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")));
-    check("…written into the reader's own themes", Object.keys(afterTheme.themes || {}).length === 1, JSON.stringify(afterTheme.themes));
-    check("…and the chest was spent", afterTheme.chests === 1, String(afterTheme.chests));
-    check("…and counted as opened", (afterTheme.chestsOpened | 0) > 0, String(afterTheme.chestsOpened));
-
-    // now own the lot: nothing left of either kind, so the chest says so instead of opening
-    await page.evaluate((owned) => {
-      const s = JSON.parse(localStorage.getItem("folio_v1") || "{}");
-      s.themes = owned;
-      localStorage.setItem("folio_v1", JSON.stringify(s));
-    }, ALL_THEMES_OWNED);
     await page.reload({ waitUntil: "domcontentloaded" });
     await page.waitForTimeout(700);
     await page.evaluate(() => { location.hash = "account"; });
@@ -389,7 +327,7 @@ function syntheticPool() {
     await page.locator("#arOpen").click();
     await page.waitForTimeout(150);
     const hint2 = await page.locator("#chestHint").textContent();
-    check("with both pools exhausted the chest says so", /every artefact/i.test(hint2), hint2.slice(0, 60));
+    check("the chest reports the completed artefact collection", /every artefact/i.test(hint2), hint2.slice(0, 60));
     /* …AND STILL OPENS, ON A CURATOR'S MARK (Nov 2026): an exhausted pool used to leave the chest shut for
        ever. The lid is live, the reveal names the mark, the tally rises and the chest is spent. */
     const marksBefore = await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")).curatorMarks | 0);
@@ -399,6 +337,7 @@ function syntheticPool() {
     const markChip = await page.locator("#chestReveal .ar-chip").textContent();
     check("…and opens on a curator's mark", /curator/i.test(markChip), markChip);
     const afterMark = await page.evaluate(() => JSON.parse(localStorage.getItem("folio_v1")));
+    check("the tenth chest grants no theme", afterMark.chestsOpened === 10 && !Object.keys(afterMark.themes).length);
     check("…counted on the reader's tally", (afterMark.curatorMarks | 0) === marksBefore + 1, String(afterMark.curatorMarks));
     // a badge the opening earns may pay a chest back, so the balance is at most what it was — never more
     check("…and the chest was spent", (afterMark.chests | 0) <= chestsBeforeMark, chestsBeforeMark + " → " + afterMark.chests);
@@ -724,14 +663,14 @@ function syntheticPool() {
          synthetic one, where only the artefact given an https picture there goes through the held route — so
          a roll that landed on any other revealed at once and failed (a) most of the time, on main as well.
          Every other artefact is owned before the chest opens, so the chest can only draw a held picture. */
-      await page.evaluate((owned) => {
-        const s = JSON.parse(localStorage.getItem("folio_v1")) || {}; s.chests = 3; s.artefacts = {}; s.themes = owned;
+      await page.evaluate(() => {
+        const s = JSON.parse(localStorage.getItem("folio_v1")) || {}; s.chests = 3; s.artefacts = {};
         const ov = (JSON.parse(localStorage.getItem("folio_admin_v1") || "{}").artefacts) || {};
         const pool = Object.values(ov).filter(Boolean);
         const ext = pool.filter((a) => a.image && /^https?:/.test(a.image.src || ""));
         if (ext.length) pool.forEach((a) => { if (ext.indexOf(a) < 0) s.artefacts[a.id] = 1; });
         localStorage.setItem("folio_v1", JSON.stringify(s));
-      }, ALL_THEMES_OWNED);
+      });
       await page.reload({ waitUntil: "domcontentloaded" });
       await page.waitForTimeout(700);
       await page.evaluate(() => { location.hash = "account"; });

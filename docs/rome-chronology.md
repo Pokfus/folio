@@ -361,7 +361,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Cimbri and Teutones: set out / first clash / last battles | c. 120 BCE (the usual estimate; Martens 2025 argues for much earlier) / 113 BCE / 102 BCE (Teutones) and 101 BCE (Cimbri) | `rm-297` |
 | the Battle of Arausio / Aquae Sextiae / Vercellae | 6 October 105 BCE (the day is Plutarch, Lucullus 27; the year is Last) / 102 BCE / 101 BCE, 30 July in the Roman calendar (Plutarch, Marius 26) | `rm-298`, `rm-299`, `rm-300` |
 | the comitia tributa: quaestors first elected by the tribes (tradition) | 447 BCE | `rm-701` |
-| ambitus: Livy's first law (tradition) | 432 BCE | `rm-704` |
+| ambitus: Livy's first law (tradition, and doubted) | 432 BCE | `rm-704` |
 | the praetorship created (tradition) | 366 BCE | `rm-707` |
 | the aediles: the plebeian pair (tradition) / the curule pair | 494 BCE / 366 BCE | `rm-708` |
 | the quaestorship: elected by the people (tradition) / opened to the plebs | 447 BCE / 421 BCE | `rm-709` |
@@ -369,8 +369,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | prorogation: the first extended command | 326 BCE (a modern review; Livy's vote falls in the consular year Varro's count makes 327) | `rm-711` |
 | provocatio: the first Valerian law (tradition) / the second (tradition) / the third | 509 BCE / 449 BCE / 300 BCE | `rm-717` |
 | mancipatio: in the Twelve Tables (tradition) | 451 – 450 BCE | `rm-731` |
-| the first proconsul | 326 BCE (as `rm-711`; the vote in Livy's consular year, 327 BCE) | `rm-740` |
-| the aerarium: the manumission tax (Livy; a modern reckoning) | 357 BCE | `rm-745` |
+| the first proconsul | 326 BCE (as `rm-711`; the vote in Livy's consular year, 327 BCE) | `rm-711`, `rm-740` |
+| the aerarium: the manumission tax (Livy; a modern reckoning) | 357 BCE | Livy 7.16 (no longer on `rm-745`) |
 | the denarius: Pliny's year, as one modern history converts it | 269 BCE | `rm-748` |
 | the Parthian Empire: the Arsacid era begins | 247 BCE | `rm-773` |
 | tutela mulierum: in the Twelve Tables (tradition) | 451 – 450 BCE | `rm-795` |
@@ -480,12 +480,17 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the senatorial order: the ship law | 218 BCE | `rm-699` |
 | the comitia: lawmaking moves from the Comitium to the Forum | 145 BCE | `rm-700` |
 | the comitia tributa: the last two tribes created | 241 BCE (a modern handbook's year; the Periochae print none) | `rm-701` |
-| the ballot laws: Gabinian / Cassian / Papirian / Coelian | 139 BCE / 137 BCE / 131 BCE / 107 BCE | `rm-702` |
+| the ballot laws: Gabinian / Cassian / Papirian / Coelian | 139 BCE / 137 BCE / 131 BCE (Keyes) or 130 BCE (Rafferty 2023) / 107 BCE | `rm-702` |
 | the Commentariolum Petitionis: the campaign it belongs to, if genuine | 64 BCE | `rm-703` |
-| ambitus: the consular law / ten years' exile added | 67 BCE / 63 BCE | `rm-704` |
+| ambitus: a standing court by / Sulla's law / the consular law / ten years' exile added / Pompey's law / Augustus's law | 116 BCE / c. 81 BCE / 67 BCE / 63 BCE / 52 BCE / 18 BCE | `rm-704` |
 | the suffect consul: the one-day consulship | 31 December 45 BCE | `rm-706` |
 | the praetors: the provincial pair / six a year | 227 BCE / 197 BCE | `rm-707` |
-| the aediles of Ceres (a modern bracket in Pomponius) | 44 BCE | `rm-708` |
+| the aediles of Ceres (Dio 43.51) / the office last mentioned | 44 BCE / mid-3rd century CE | `rm-708` |
+| the suffect consulship: Caninius's one day / dropped by Augustus / regular again / a minor post | 31 December 45 BCE / 28 BCE / 5 BCE / between 313 and 324 CE (disputed) | `rm-706` |
+| the praetorship: minimum age set (39) / Sulla's eight / Caesar's 16 | 180 BCE / 81 BCE / 44 BCE | `rm-707` |
+| the quaestorship: doubled / first plebeians elected / 40 under Caesar / loses the treasury | 421 BCE / 409 BCE / 45 BCE / 56 CE | `rm-709` |
+| the censorship: revived after a gap / Claudius / Vespasian and Titus | 70 BCE / 47 CE / 73 – 74 CE | `rm-710` |
+| the comitia tributa: magistrates' elections pass to the Senate (Tacitus) | 14 CE | `rm-701` |
 | prorogation routine (one modern view) | 146 BCE | `rm-711` |
 | provocatio: the PROVOCO denarius of Porcius Laeca | 110 – 109 BCE | `rm-717` |
 | the lex Plautia Papiria | 89 BCE | `rm-718` |
@@ -503,16 +508,16 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Lugdunum founded | 43 BCE | `rm-760` |
 | Hispania: two provinces | 197 BCE | `rm-761` |
 | Africa: the province formed | 146 BCE | `rm-762` |
-| Carthage: founded (tradition) / destroyed / the Roman colony attempted / planned | 814 – 813 BCE / 146 BCE / 122 BCE / 44 BCE | `rm-763` |
+| Roman Carthage: the failed colony / Caesar's colony / lost to the Vandals / recovered / Arab conquest | 122 BCE / planned by Caesar, settled from 44 BCE (29 BCE in some accounts) / 19 October 439 CE / 533 CE / 698 CE | `rm-763`; the Punic city's dates are `rm-181`'s |
 | the cura annonae: Pompey's grain command | 57 BCE | `rm-767` |
 | Roman Syria annexed | 64 BCE | `rm-768` |
 | Palmyra: the cavalry raid | 41 BCE | `rm-769` |
 | Judaea taken by Rome | 63 BCE | `rm-770` |
-| Herod: made king / reigned | 40 BCE / 37 – 4 BCE (a minority: died 1 BCE) | `rm-771` |
-| the Roman–Parthian Wars (a modern name): Rome's first defeat | 53 BCE | `rm-772` |
-| Bithynia: bequeathed / joined to Pontus | 74 BCE / 64 BCE | `rm-774` |
+| Herod: born / made king / reigned / the Temple begun | c. 73 BCE / 40 BCE / 37 – 4 BCE (a minority: died 1 BCE or later) / c. 20 BCE | `rm-771` |
+| the Roman–Parthian Wars (a modern name): begun / Rome's first defeat | 54 BCE (Crassus crosses the Euphrates) / 53 BCE | `rm-772` |
+| Bithynia: bequeathed / joined to Pontus | 74 BCE / 64 or 63 BCE | `rm-774` |
 | Muziris: the port flourished | c. 100 BCE – 300 CE | `rm-784` |
-| divortium: Carvilius's first divorce (tradition; Gellius's years on Varro's epoch) | 231 BCE / also 235 BCE | `rm-793` |
+| divortium: Carvilius's 'first' divorce (tradition; Gellius's translator converts the years; the Twelve Tables and a case of 307/6 BCE are earlier) | 231 BCE / also 235 BCE | `rm-793` |
 | the grammaticus: Crates's first lectures (Suetonius: about the time Ennius died) | 168 BCE | `rm-800` |
 | collegia: senate decree suppressing them / Clodius's law restoring them | 64 BCE / 58 BCE | `rm-813` |
 | the frumentatio: cheap sales / made free / the roll cut | 123 BCE / 58 BCE / 46 BCE | `rm-815` |
@@ -684,7 +689,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Nerva: born / reigned / adopted Trajan / died | 8 November, probably 30 CE (Longden; Livius: 30 November; Dio's age gives 32) / 96 – 98 CE / October 97 CE / January 98 CE | `rm-492` |
 | Plotina: empress / the Epicurean letter / died | 98 – 117 CE / 121 CE / 122 CE (Henderson) or 123 CE or later (Livius) | `rm-493` |
 | Trajan: born / reigned / Optimus in the official name / died | 18 September, probably 53 CE / 28 January 98 – August 117 CE / 114 CE / August 117 CE (8 or 9 August) | `rm-494` |
-| Trajan's Dacian Wars: first / second / the province / abandoned | 101 – 102 CE / 105 – 106 CE / 106 CE / c. 271 CE | `rm-495` |
+| Trajan's Dacian Wars: first / second / the province / abandoned | 101 – 102 CE / 105 – 106 CE / 106 CE / c. 271 CE (some date it as late as 275: `rm-777`) | `rm-495` |
 | Decebalus: king by / died | c. 86 CE / 106 CE | `rm-496` |
 | Trajan's Column: dedicated / Saint Peter set on it | 12 May 113 CE / 1588 | `rm-497` |
 | the Forum of Trajan dedicated | January 112 CE | `rm-498`, `rm-499` |
@@ -781,14 +786,18 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the comitia: elections moved to the Senate | 14 CE | `rm-700` |
 | the censorship: the last Republican censors | 22 BCE | `rm-710` |
 | the formulary procedure: the Julian law ending most old actions | 17 BCE | `rm-724` |
-| the Institutes of Gaius written | c. 161 CE (begun under Antoninus Pius, finished under Marcus Aurelius) | `rm-726` |
-| Ulpian: chief adviser / killed | 222 CE / 223 CE (228 CE in a 19th-century dictionary) | `rm-727` |
-| Papinian killed | 212 CE | `rm-728` |
+| the Institutes of Gaius: written / found again at Verona | c. 160 – 161 CE (begun under Antoninus Pius, finished after his death) / 1816 | `rm-726` |
+| Ulpian: born (estimates) / grain prefect / praetorian prefect / killed | c. 165 – 170 CE / by 31 March 222 CE / by 1 December 222 CE / 223 CE (most scholars, from a papyrus; 224 CE in one study; 228 CE is superseded) | `rm-727` |
+| Papinian: praetorian prefect / killed / his notes annulled / the Law of Citations | by 28 May 205 CE / soon after Geta's murder in December 211 CE / 321 or 324 CE / 426 CE | `rm-728` |
+| Rome's private law: Quintus Mucius Scaevola consul / Augustus's law on lawsuits / the praetors' edict fixed (Jerome's year) / the formulas banned | 95 BCE / 17 BCE / c. 131 CE / 23 January 342 CE | `rm-721`, `rm-723`, `rm-724` |
+| the stipulatio: Leo's law / Justinian's / res mancipi abolished | 472 CE / 531 CE / 531 CE | `rm-732`, `rm-731` |
+| the Roman will: the lex Falcidia / the seven-witness will | 40 BCE / 439 CE | `rm-733` |
+| Papinian killed | December 211 or January 212 CE, soon after Geta | `rm-728` |
 | appellatio: the senate's grant to Octavian | 30 BCE | `rm-739` |
 | the customs law of Asia copied | 9 July 62 CE | `rm-742` |
-| the Census of Quirinius | 6 CE (Josephus; Matthew's Herod died c. 4 BCE) | `rm-744` |
-| the aerarium: the prefects created / settled under Nero | 28 BCE / 56 CE | `rm-745` |
-| the sestertius: the brass reform | 23 BCE | `rm-747` |
+| the Census of Quirinius | 6 CE, finished in 6 or 7 CE (Josephus, the 37th year after Actium; Matthew's Herod died c. 4 BCE) | `rm-744` |
+| the aerarium: two former praetors / two serving praetors / quaestors again / prefects under Nero | 28 BCE / 23 BCE / 44 CE / 56 CE; praetors again about 70 CE, prefects by Trajan | `rm-745` |
+| the sestertius: the brass reform | 23 BCE (the Berlin museum: 18 BCE) | `rm-747` |
 | vectigalia: Nero's proposed repeal | 58 CE | `rm-749` |
 | the senatorial provinces divided | January 27 BCE | `rm-751` |
 | the Lower Germanic Limes: the first legions / the Alphen timbers felled | c. 19 BCE / winter 40 – 41 CE | `rm-753` |
@@ -804,15 +813,16 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Roman Egypt and Roman Alexandria: Roman rule begins | 30 BCE | `rm-765`, `rm-766` |
 | Alexandria: founded / the riots / Claudius's letter to the Alexandrians | 331 BCE (as `gr-801`) / 38 CE / 41 CE | `rm-766` |
 | the cura annonae: taken up / the prefect created | 22 BCE / 8 – 14 CE | `rm-767` |
-| Roman Syria divided | c. 198 CE | `rm-768` |
+| Roman Syria divided into Coele and Phoenice | c. 194 CE (Gracey: late 194 or early 195) | `rm-768` |
 | Palmyra: the tax law / sacked | 137 CE / 273 CE | `rm-769` |
 | Judaea: a province / again | 6 CE / 44 CE | `rm-770` |
-| the Roman–Parthian Wars: the standards returned / the Arsacids fall | 20 BCE / 224 CE | `rm-772` |
+| the Roman–Parthian Wars: the standards returned / the last peace / the Arsacids fall | 20 BCE / 218 CE / 224 CE | `rm-772` |
 | the Parthian Empire ends | 224 CE | `rm-773` |
 | Bithynia and Pontus: Pliny's special mission | c. 109 – 111 CE | `rm-774` |
-| Achaea: created / under the emperor | 27 BCE / 15 – 44 CE | `rm-775` |
-| Pannonia: the first war / the revolt | 12 – 10 BCE / 6 – 9 CE | `rm-776` |
-| Roman Dacia: made a province / given up | 106 CE / c. 271 – 275 CE | `rm-777` |
+| Achaea: created / under the emperor / freed by Nero / the Heruli | 27 BCE / 15 – 44 CE / 66 or 67 CE / 267 CE | `rm-775` |
+| Pannonia: Tiberius's war / the revolt / divided by Trajan | 12 – 9 BCE / 6 – 9 CE / 102 or 106 CE | `rm-776` |
+| Roman Dacia: made a province / three provinces / one governor again / given up | 106 CE / by 123 CE / 168 CE / c. 271 – 275 CE | `rm-777` |
+| the provincial councils: Asia and Bithynia / the three Gauls / Tarraco | 29 BCE / 12 BCE / 15 CE | `rm-779` |
 | Calleva: founded / the street grid / the stone wall | c. 20 – 10 BCE / c. 70 – 80 CE / c. 270 CE | `rm-781` |
 | Tacfarinas's revolt | 17 – 24 CE | `rm-783` |
 | the Seres: the Han envoy sent / the Da Qin envoys (Chinese records) | 97 CE / 166 CE | `rm-785` |
@@ -843,6 +853,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Dura-Europos church: house converted (White) / buried under the earth bank / found | c. 240 CE / c. 256 CE / 1932 | `rm-928` |
 | the Decian persecution: the edict / the certificates | 249 CE / 250 CE | `rm-929` |
 | Horace: born / the Secular Hymn / died | 8 December 65 BCE / 17 BCE / 27 November 8 BCE | `rm-952` |
+| Octavian: takes the toga virilis (Feriale Cumanum; other accounts say 47 BCE) / his adoption confirmed by curiate law | 18 October 48 BCE, aged 15 / 43 BCE | `rm-797`, `rm-798` |
 | Ovid: born / banished / died / also dated (Peck) | 43 BCE / 8 CE / 17 CE / 18 CE | `rm-953` |
 | the Metamorphoses nearly finished at the banishment (Ovid's claim) | 8 CE | `rm-954` |
 | the Tristia written | 9 – 13 CE | `rm-955` |
@@ -980,9 +991,12 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Roman Britain: the traditional end | 410 CE (409 CE in one recent history) | `rm-757` |
 | Carthage taken by the Vandals | 439 CE | `rm-763` |
 | Leptis Magna taken by the Vandals | 455 CE | `rm-764` |
-| Roman Egypt and Alexandria: the end of Roman rule | 641 CE | `rm-765`, `rm-766` |
-| Calleva abandoned | c. 550 – 650 CE | `rm-781` |
-| tutela mulierum: still in force / likely abolished (one argument) | c. 318 CE / c. 320 – 325 CE | `rm-795` |
+| Roman Egypt and Alexandria: the end of Roman rule | treaty of 8 November 641 CE; Alexandria evacuated September 642 CE | `rm-765`, `rm-766` |
+| Calleva abandoned | between the 5th and 7th centuries CE; disputed (excavators: c. 550 – 650 CE) | `rm-781` |
+| silkworm eggs brought to Justinian | c. 550 CE (Procopius gives no year) | `rm-785` |
+| the law of divorce: Constantine's limits / Theodosius II / Justinian bans consent / allowed again | 331 CE / 439 and 449 CE / 542 CE / 566 CE | `rm-793` |
+| the old dowry suit abolished by Justinian | 530 CE | `rm-792` |
+| tutela mulierum: still in force / likely abolished (one argument; others from the late 3rd to the 5th century) | c. 318 CE / c. 320 – 325 CE | `rm-795` |
 | the grammaticus: the salary law (CTh 13.3.11) | 376 CE | `rm-800` |
 | the Regionary Catalogues compiled / one study's bracket | c. 300 – 400 CE / 334 – 357 CE | `rm-827` |
 | the cursus publicus: the name first attested / first in a law | 310 CE / 315 CE | `rm-858` |
@@ -1708,10 +1722,10 @@ rm-711: 326; 146
 rm-717: 509; 449; 300; 110; 109
 rm-718: 89
 rm-724: 17; 342
-rm-726: 161; 1816; 1927
-rm-727: 222; 223; 228
-rm-728: 212; 321
-rm-729: 530; 533; 1406
+rm-726: 161; 1816
+rm-727: 222; 223
+rm-728: 212
+rm-729: 530; 533
 rm-730: 528; 529; 534
 rm-731: 451; 450; 531
 rm-734: 81
@@ -1733,26 +1747,26 @@ rm-759: 121; 118; 27; 22
 rm-760: 43; 12; 10
 rm-761: 197; 27; 19
 rm-762: 146; 27; 25; 430
-rm-763: 814; 813; 146; 44; 439
-rm-764: 109; 110; 146; 202; 455
+rm-763: 122; 44; 439; 698
+rm-764: 109; 110; 146; 203; 455
 rm-765: 30; 641
 rm-766: 331; 30; 641
 rm-767: 57; 22; 8; 14
-rm-768: 64; 198
+rm-768: 64; 194
 rm-769: 41; 137; 212; 273
 rm-770: 63; 6; 41; 44
-rm-771: 40; 37; 4; 1
-rm-772: 55; 50; 20; 224
+rm-771: 73; 40; 20; 4
+rm-772: 54; 20; 218
 rm-773: 247; 224
 rm-774: 74; 64; 109; 111
 rm-775: 27; 15; 44
-rm-776: 12; 10; 6; 9
+rm-776: 12; 9; 6
 rm-777: 106; 271; 275
-rm-778: 240
-rm-781: 20; 10; 70; 80; 270; 550; 650
-rm-782: 1885; 1905
+rm-778: 240; 210
+rm-781: 20; 10; 70; 80; 270
+rm-782: 1885
 rm-783: 17; 24
-rm-793: 235; 231
+rm-793: 235; 231; 331; 542
 rm-795: 451; 450; 318; 320; 325
 rm-800: 168; 301; 376
 rm-807: 509; 4

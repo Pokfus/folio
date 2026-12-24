@@ -1412,6 +1412,40 @@
  "us-618": {
   "Bellows": "ACTOR: participant or witness, not scholar"
  },
+ "us-619": {
+  "Letterman": "ACTOR: participant or witness, not scholar"
+ },
+ "us-620": {
+  "Atwater": "ACTOR: participant or witness, not scholar"
+ },
+ "us-642": {
+  "Nelson": "ACTOR: participant or witness, not scholar"
+ },
+ "us-648": {
+  "Pollard": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "us-659": {
+  "McLaughlin": "ACTOR: participant or witness, not scholar"
+ },
+ "us-660": {
+  "Howard": "ACTOR: participant or witness, not scholar",
+  "Wolf": "ACTOR: participant or witness, not scholar"
+ },
+ "us-663": {
+  "McCoy": "ACTOR: participant or witness, not scholar"
+ },
+ "us-671": {
+  "Glidden": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "us-688": {
+  "Schurz": "ORIGINATOR: coined, wrote or devised the answer term"
+ },
+ "us-699": {
+  "Schneiderman": "ACTOR: participant or witness, not scholar"
+ },
+ "us-700": {
+  "Powderly": "ACTOR: participant or witness, not scholar"
+ },
  "us-665": {
   "Turner": "ORIGINATOR: coined, wrote or devised the answer term"
  },
@@ -1647,6 +1681,9 @@
  },
  "wh-653": {
   "Stukeley": "PRE1800: born in or before 1800"
+ },
+ "wh-669": {
+  "Crosby": "ORIGINATOR: coined the term Columbian exchange (1972)"
  },
  "wh-679": {
   "Percy": "PRE1800: born in or before 1800"
@@ -2290,5 +2327,8 @@
  },
  "rm-509": {
   "Victor": "PRE1800: Aurelius Victor, a historian of the 4th century"
+ },
+ "wh-624": {
+  "Prato": "NOMATCH: the town near Florence, sacked in 1512"
  }
 }

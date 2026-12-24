@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # c.py search "query" [n]   |  c.py info "File:A.jpg|File:B.jpg"  | c.py get URL out
 import sys, time, json, subprocess, urllib.parse, re, html
-UA="Mozilla/5.0 (compatible; FolioStudyResearch/1.0)"
+UA="research-reader/1.0"
 API="https://commons.wikimedia.org/w/api.php"
 def curl(url, out=None):
     for attempt in range(2):
