@@ -620,15 +620,16 @@ Filled batch by batch, from the source each row names.
 | Erasmus: born / ordained / Greek New Testament / left Basel / died | 28 October 1466, 1467 or 1469 / 1492 / 1516 / 1529 / 11 or 12 July 1536 CE | Rummel and MacPhail; Bietenholz; Waterbolk (`wh-633`) |
 | Machiavelli: born / chancery / <i>The Prince</i> drafted / died / printed | 3 May 1469 / 19 June 1498 – 7 November 1512 / late 1513 / 21 June 1527 / 1532 CE | Nederman; Black; Inglese (`wh-634`) |
 | Reformation: usual start / Zwingli at Zurich / Peasants’ War / Augsburg peace / usual end | 1517 / 1519 / 1524 – 1525 / 25 September 1555 / 1648 CE | Schaff; Historisches Lexikon der Schweiz; Marshall; German History in Documents (`wh-635`) |
-| Luther: born / entered the Erfurt friary / Worms / died | 10 November 1483 / 1505 / 1521 / 18 February 1546 CE | Melanchthon via the Stanford Encyclopedia (`wh-636`) |
-| Ninety-five Theses: letter to Albrecht dated | 31 October 1517 CE (the door story is Melanchthon's of 1546) | Jacobs; Leppin and Wengert (`wh-637`) |
-| Protestantism: name arose (Protestation at Speyer) | 19 – 25 April 1529 CE | Pollard; Helmer (`wh-638`) |
-| Calvin: born / *Institutes* / returned to Geneva / died | 10 July 1509 / 1536 / 1541 / 27 May 1564 CE | Walker; Calvin's own preface (`wh-639`) |
-| English Reformation: Appeals Act / Supremacy Act / first Prayer Book / settlement | 1533 / 1534 / 1549 / 1559 CE | Gee and Hardy; Maitland (`wh-640`) |
-| Henry VIII: born / reigned / died | 28 June 1491 / 1509 – 1547 / 28 January 1547 CE | royal.uk; British Library (`wh-641`) |
-| Jesuits: Montmartre vow / papal approval / suppressed / restored | 15 August 1534 / 27 September 1540 / 1773 / 1814 CE | Jesuits Global; Formula of the Institute (`wh-643`; `wh-642` is `undatable`) |
-| Wars of religion: Germany / France / Netherlands (conventions) | 1546 – 1555 / 1562 – 1598 / 1568 – 1648 CE | Benedict; Leiden (`wh-644`) |
-| St Bartholomew's Day massacre: Coligny shot / massacre | 22 / 24 August 1572 CE | Thompson; EBSCO (`wh-645`) |
+| Luther: born / entered the Erfurt friary / theses sent / refused at Worms / Peasants’ War tract and marriage / died | 10 November 1483 (year uncertain to his mother) / 1505 / 31 October 1517 / 18 April 1521 (edict dated 8 May, signed 26 May) / 1525 (married 13 June) / 18 February 1546 CE | Stern and Leppin; Melanchthon; Dieter; Bowers (`wh-636`) |
+| Ninety-five Theses: letter to Albrecht dated / door story reported | 31 October 1517 / Rörer’s note, 1540 at earliest, and Melanchthon’s preface, 1546 CE | Jacobs; Luebke; Gotthard; Marshall (`wh-637`) |
+| Protestantism: protest at Speyer / written protest handed over / appeal / Marburg talks / Augsburg Confession | 19 – 25 April 1529 / 20 April / 25 April / October 1529 (ended by 4 October) / 1530 CE | Gotthard; Tait; German History in Documents (`wh-638`) |
+| Calvin: born / <i>Institutes</i> / reached Geneva / banished / returned / Servetus burned / died | 10 July 1509 / March 1536 / July 1536 / Easter 1538 / 13 September 1541 (“apparently”) / 27 October 1553 (sentenced 26 October) / 27 May 1564 CE | Higman; Walker; Meeter Center (`wh-639`) |
+| English Reformation: Appeals Act / Supremacy Act / monasteries closed / Prayer Books / Western Rising / Mary’s restoration / settlement | 1533 / 1534 / from 1536 / 1549 and 1552 / 1549 / 1553 – 1558 / 1559 CE | Gee and Hardy; Peyton; Stoyle; Duffy; Owen (`wh-640`) |
+| Henry VIII: born / reigned / Defender of the Faith / supreme head / died | 28 June 1491 / April 1509 – 28 January 1547 / 11 October 1521 / 1534 / 28 January 1547 CE (Julian) | royal.uk; Westminster Abbey; British Library (`wh-641`) |
+| Counter-Reformation: Cisneros’s reforms / Roman Inquisition / Council of Trent / first Roman Index | from 1495 / July 1542 / 13 December 1545 – 4 December 1563 / 1559 CE | Cesareo; Tedeschi; Minnich; De Bujanda (`wh-642`, `undatable`) |
+| Jesuits: Montmartre vow / papal approval / suppressed / restored | 15 August 1534 / 27 September 1540 / 21 July 1773 / 7 August 1814 CE | New Catholic Encyclopedia; Boston College; Formula of the Institute (`wh-643`; `wh-642` is `undatable`) |
+| Wars of religion: Germany / France / Netherlands (conventions) | 1546 – 1555 / 1562 – 1598 / 1568 – 1648 CE | Ridenhour; Holt; Harreld (`wh-644`) |
+| St Bartholomew’s Day massacre: royal wedding / Coligny shot / massacre begins | 18 / 22 / 24 August 1572 CE | Diefendorf; Holt; Fernandez (`wh-645`) |
 | Thirty Years' War: began / White Mountain / treaties signed | 23 May 1618 / 8 November 1620 / 24 October 1648 CE | GHDI; Wilson (`wh-646`) |
 | Peace of Westphalia: signed | 24 October 1648 CE | GHDI; Gardiner (`wh-647`) |
 | Witch trials: whole period (one historian's) / Great Hunt | c. 1450 – 1750 / 1560 – 1630 CE | Leeson and Russ (`wh-648`) |
@@ -1544,16 +1545,16 @@ wh-632: 1300; 1432; 1516; 1580
 wh-633: 1466; 1467; 1469; 1492; 1516; 1529; 1536
 wh-634: 1469; 1498; 1512; 1513; 1527; 1532
 wh-635: 1517; 1524; 1525; 1555; 1648
-wh-636: 1483; 1505; 1512; 1521; 1546
-wh-637: 1517; 1546
-wh-638: 1529; 1530
-wh-639: 1509; 1536; 1541; 1564
-wh-640: 1533; 1534; 1549; 1559
+wh-636: 1483; 1505; 1512; 1517; 1520; 1521; 1525; 1543; 1546
+wh-637: 1517; 1515; 1540; 1546
+wh-638: 1529; 1530; 2010
+wh-639: 1509; 1533; 1536; 1538; 1541; 1553; 1559; 1564
+wh-640: 1533; 1534; 1536; 1549; 1552; 1553; 1558; 1559
 wh-641: 1491; 1509; 1521; 1534; 1547
-wh-642: 1495; 1542; 1545; 1563
+wh-642: 1495; 1542; 1545; 1563; 1559
 wh-643: 1534; 1540; 1773; 1814
 wh-644: 1546; 1555; 1562; 1598; 1568; 1648
-wh-645: 1572; 2,000; 100,000
+wh-645: 1572; 5,000; 10,000
 wh-646: 1618; 1648
 wh-647: 1648
 wh-648: 1450; 1560; 1630; 1750; 60,000
