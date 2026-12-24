@@ -524,11 +524,15 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Archagathus, the first Greek physician at Rome (Pliny after Cassius Hemina; the year 535 from the founding on Varro's epoch) | 219 BCE | `rm-821` |
 | the Tabula Heracleensis's Latin law (Crawford's range) | 80 – 43 BCE | `rm-834` |
 | the Tabula Heracleensis: its rules for towns, also dated / its older Greek face | 86 or 85 BCE / c. 300 BCE | `rm-834` |
-| the macellum: the first market at Rome burned | 210 BCE | `rm-842` |
+| the fish market at Rome burned / rebuilt, when Livy names a macellum | 210 BCE / 209 BCE | `rm-842` |
 | the lex Claudia: dated (Livy's narrative) / also dated (one modern view) | 218 BCE / 219 BCE | `rm-845` |
 | the as: the struck as of the denarius system | 211 BCE | `rm-852` |
 | De agri cultura written (one modern dating) | c. 160 BCE | `rm-860` |
 | the lex Roscia theatralis carried | 67 BCE | `rm-866` |
+| the shrine of Cloacina on a denarius of Mussidius Longus (Berlin; an older reckoning 43) | 42 BCE | `rm-837` |
+| the forica: latrines with many seats at Rome / the building boom / its end | from at least the 2nd century BCE / c. 100 CE / late 4th century CE | `rm-838` |
+| the castellum aquae: the Senate’s decree on drawing water / the tank at Nîmes | 11 BCE / first half of the 1st century CE | `rm-839` |
+| the hora: the first sundial at Rome (Pliny’s two accounts) / a correct one / Nasica’s water clock | 293 or 263 BCE / 164 BCE / 159 BCE | `rm-840` |
 | venatio: lions and panthers hunted at Fulvius's games | 186 BCE | `rm-873` |
 | damnatio ad bestias: deserters thrown to the beasts after Carthage fell | 146 BCE | `rm-874` |
 | the naumachia: the first large show | 46 BCE | `rm-875` |
@@ -843,8 +847,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Galen: born / first came to Rome / left / his books burnt / died (traditional) / also dated; the place of death is unknown | 129 CE / early 160s CE / 166 CE / 192 CE / c. 200 CE / after 210 CE | `rm-822` |
 | the fourteen regions: created / out of use, after the Gothic wars | 7 BCE / mid-6th century CE | `rm-828` |
 | Marcus Egnatius Rufus: aedile (where Dio tells it) / also dated (modern studies) / barred from the consulship and executed | 26 BCE / 21 or 20 BCE / 19 BCE | `rm-835` |
-| curatores alvei Tiberis: the first standing board | 15 CE | `rm-836` |
-| the Horologium Augusti: the obelisk set up / the meridian found | 10 BCE / 1980 | `rm-841` |
+| curatores alvei Tiberis: the first standing board (Suetonius credits Augustus) / a single curator / the drains added | 15 CE / by 73 – 74 CE / 101 CE | `rm-836` |
+| navicularii: the shippers of Arles protest / bound to the service with heirs and lands | c. 198 – 203 CE / 412 CE | `rm-846` |
+| the Horologium Augusti: the obelisk dedicated (26 June 10 – 25 June 9 BCE) / the meridian found | 10 – 9 BCE / 1979 – 1980 | `rm-841` |
 | Portus begun / Trajan's hexagon built | 42 CE / 100 – 112 CE | `rm-848` |
 | terra sigillata first made at Arezzo | c. 40 – 30 BCE | `rm-850` |
 | glassblowing: invented (the Getty's dating) / mould-blowing | c. 50 BCE / c. 25 BCE | `rm-851` |
@@ -1804,8 +1809,8 @@ rm-828: 7
 rm-834: 80; 43; 1732
 rm-835: 26; 21; 19
 rm-836: 15
-rm-841: 10; 1789; 1980
-rm-842: 210; 179; 59
+rm-841: 10
+rm-842: 209; 59
 rm-845: 218; 219
 rm-847: 620; 400; 200; 100; 175
 rm-848: 42; 62; 100; 112

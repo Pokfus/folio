@@ -19551,7 +19551,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Thirteenth_Dynasty_of_Egypt": "c. 1773 – 1650 BCE",
 "Galen": "129 – c. 200 CE",
 "Marcus_Egnatius_Rufus": "died 19 BCE",
-"Solarium_Augusti": "10 BCE",
+"Solarium_Augusti": "10–9 BCE",
 "Lex_Claudia_(218_BC)": "218 BCE",
 "Terra_sigillata": "c. 40 – 30 BCE",
 "Circus_of_Maxentius": "c. 306–312 CE",
@@ -24748,7 +24748,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Heraclean_Tablets": "c. 300 – 43 BCE",
 "14_regions_of_Augustan_Rome": "7 BCE",
 "Insula_(building)": "best known 1st century BCE – 4th century CE",
-"Domus": "best known 2nd century BCE – 4th century CE"
+"Domus": "best known 2nd century BCE – 4th century CE",
+"Macellum": "known at Rome from 209 BCE",
+"Curatores_alvei_Tiberis": "15 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -28017,8 +28019,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Roman_gardens": ["hortus","horti","Roman garden"],
 "Heraclean_Tablets": ["Tabula Heracleensis","Table of Heraclea","Lex Julia Municipalis"],
 "Marcus_Egnatius_Rufus": ["Egnatius Rufus"],
-"Curatores_alvei_Tiberis": ["curatores alvei Tiberis","curator alvei Tiberis","curatores alvei et riparum"],
-"Cloacina": ["Venus Cloacina"],
+"Curatores_alvei_Tiberis": ["curatores alvei Tiberis","curator alvei Tiberis","curatores alvei et riparum","curatores riparum et alvei Tiberis"],
+"Cloacina": ["Venus Cloacina","Cluacina"],
 "Forica": ["forica","foricae"],
 "Castellum_aquae": ["castellum aquae","castella aquae"],
 "Roman_timekeeping": ["hora","horae","Roman hour","Roman hours"],
