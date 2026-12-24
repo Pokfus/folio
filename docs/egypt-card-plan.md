@@ -1424,7 +1424,7 @@ safe.
     eg-684  Egyptian temple
     eg-685  Naos
     eg-686  Kyphi
-    eg-687  Hem-netjer
+    eg-687  Ancient Egyptian priesthood
     eg-688  Lector priest
     eg-689  Wab priest
     eg-690  Festival of Bubastis

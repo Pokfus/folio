@@ -16623,7 +16623,8 @@ window.GLOSSARY = {
 "Muqaddimah": "",
 "Poll_tax": "",
 "Gnosticism": "",
-"Byzantine_Egypt": ""
+"Byzantine_Egypt": "",
+"Clergy_of_ancient_Egypt": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -32678,8 +32679,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Bes": ["Besa"],
 "Egyptian_temple": ["Ancient Egyptian temple"],
 "Naos": ["naoi"],
-"Kyphi": ["cyphi","kuphi"],
-"Hem-netjer": ["hem netjer","hm-ntr"],
+"Kyphi": ["cyphi","kuphi","kapet"],
+"Hem-netjer": ["hem netjer","hm-ntr","hemet-netjer"],
 "Lector_priest": ["chief lector priest","lector-priest","kheri-heb"],
 "Wab_priest": ["wab-priest","we’eb priest"],
 "Festival_of_Bubastis": ["festival of Bastet at Bubastis"],
@@ -36148,7 +36149,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Byzantine_Egypt": ["late antique Egypt","Egypt in late antiquity"],
 "Ptah": ["Ptah-Sokar-Osiris"],
 "Osiris": ["Wennefer"],
-"Horus": ["Haroeris","Harsiese"]
+"Horus": ["Haroeris","Harsiese"],
+"Clergy_of_ancient_Egypt": ["ancient Egyptian priesthood","ancient Egyptian priest","ancient Egyptian priests","Egyptian priesthood","Egyptian priest","Egyptian priests"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53133,7 +53135,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Muqaddimah": ["work","education","history","philosophy"],
 "Poll_tax": ["concept","economy","politics","history"],
 "Gnosticism": ["concept","religion","philosophy","christianity","egypt","history"],
-"Byzantine_Egypt": ["period","history","egypt","byzantine","christianity"]
+"Byzantine_Egypt": ["period","history","egypt","byzantine","christianity"],
+"Clergy_of_ancient_Egypt": ["institution","religion","priesthood","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

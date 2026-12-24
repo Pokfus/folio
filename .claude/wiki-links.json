@@ -84707,18 +84707,12 @@
    "status": "ok"
   },
   "eg-687": {
-   "answer": "hem-netjer",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Functions of the Pharaoh",
-    "Khufu",
-    "Akhty (deity)",
-    "Menkheperre",
-    "Netjeraperef"
-   ]
+   "answer": "ancient Egyptian priesthood",
+   "title": "Clergy of ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Clergy_of_ancient_Egypt",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-688": {
    "answer": "lector priest",
