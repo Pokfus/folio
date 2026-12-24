@@ -19380,9 +19380,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Roman_Britain": "43 – 410 CE",
 "Lugdunum": "founded 43 BCE",
 "Roman_Egypt": "30 BCE – 641 CE",
-"Herod_the_Great": "ruled 37–4 BCE",
+"Herod_the_Great": "c. 73–4 BCE",
 "Parthian_Empire": "247 BCE–224 CE",
-"Bithynia_and_Pontus": "64 BCE onwards",
+"Bithynia_and_Pontus": "64 or 63 BCE onwards",
 "Roman_Dacia": "106–c. 271 CE",
 "Tacfarinas": "17–24 CE",
 "Shen_Yue": "441 – 513 CE",
@@ -24704,7 +24704,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Gallia_Narbonensis": "121 BCE – 5th century CE",
 "Hispania": "218 BCE – c. 484 CE",
 "Roman_Carthage": "44 BCE – 698 CE",
-"Cura_annonae": "57 BCE – 5th century CE"
+"Cura_annonae": "57 BCE – 5th century CE",
+"Roman–Parthian_Wars": "54 BCE–218 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

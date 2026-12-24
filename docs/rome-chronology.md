@@ -513,9 +513,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Roman Syria annexed | 64 BCE | `rm-768` |
 | Palmyra: the cavalry raid | 41 BCE | `rm-769` |
 | Judaea taken by Rome | 63 BCE | `rm-770` |
-| Herod: made king / reigned | 40 BCE / 37 – 4 BCE (a minority: died 1 BCE) | `rm-771` |
-| the Roman–Parthian Wars (a modern name): Rome's first defeat | 53 BCE | `rm-772` |
-| Bithynia: bequeathed / joined to Pontus | 74 BCE / 64 BCE | `rm-774` |
+| Herod: born / made king / reigned / the Temple begun | c. 73 BCE / 40 BCE / 37 – 4 BCE (a minority: died 1 BCE or later) / c. 20 BCE | `rm-771` |
+| the Roman–Parthian Wars (a modern name): begun / Rome's first defeat | 54 BCE (Crassus crosses the Euphrates) / 53 BCE | `rm-772` |
+| Bithynia: bequeathed / joined to Pontus | 74 BCE / 64 or 63 BCE | `rm-774` |
 | Muziris: the port flourished | c. 100 BCE – 300 CE | `rm-784` |
 | divortium: Carvilius's first divorce (tradition; Gellius's years on Varro's epoch) | 231 BCE / also 235 BCE | `rm-793` |
 | the grammaticus: Crates's first lectures (Suetonius: about the time Ennius died) | 168 BCE | `rm-800` |
@@ -796,8 +796,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | appellatio: the senate's grant to Octavian | 30 BCE | `rm-739` |
 | the customs law of Asia copied | 9 July 62 CE | `rm-742` |
 | the Census of Quirinius | 6 CE, finished in 6 or 7 CE (Josephus, the 37th year after Actium; Matthew's Herod died c. 4 BCE) | `rm-744` |
-| the aerarium: two former praetors / two serving praetors / quaestors again / prefects under Nero | 28 BCE / 23 BCE / 44 CE / 56 CE | `rm-745` |
-| the sestertius: the brass reform | 23 BCE | `rm-747` |
+| the aerarium: two former praetors / two serving praetors / quaestors again / prefects under Nero | 28 BCE / 23 BCE / 44 CE / 56 CE; praetors again about 70 CE, prefects by Trajan | `rm-745` |
+| the sestertius: the brass reform | 23 BCE (the Berlin museum: 18 BCE) | `rm-747` |
 | vectigalia: Nero's proposed repeal | 58 CE | `rm-749` |
 | the senatorial provinces divided | January 27 BCE | `rm-751` |
 | the Lower Germanic Limes: the first legions / the Alphen timbers felled | c. 19 BCE / winter 40 – 41 CE | `rm-753` |
@@ -816,10 +816,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Roman Syria divided into Coele and Phoenice | c. 194 CE (Gracey: late 194 or early 195) | `rm-768` |
 | Palmyra: the tax law / sacked | 137 CE / 273 CE | `rm-769` |
 | Judaea: a province / again | 6 CE / 44 CE | `rm-770` |
-| the Roman–Parthian Wars: the standards returned / the Arsacids fall | 20 BCE / 224 CE | `rm-772` |
+| the Roman–Parthian Wars: the standards returned / the last peace / the Arsacids fall | 20 BCE / 218 CE / 224 CE | `rm-772` |
 | the Parthian Empire ends | 224 CE | `rm-773` |
 | Bithynia and Pontus: Pliny's special mission | c. 109 – 111 CE | `rm-774` |
-| Achaea: created / under the emperor | 27 BCE / 15 – 44 CE | `rm-775` |
+| Achaea: created / under the emperor / freed by Nero / the Heruli | 27 BCE / 15 – 44 CE / 66 or 67 CE / 267 CE | `rm-775` |
 | Pannonia: the first war / the revolt | 12 – 10 BCE / 6 – 9 CE | `rm-776` |
 | Roman Dacia: made a province / given up | 106 CE / c. 271 – 275 CE | `rm-777` |
 | Calleva: founded / the street grid / the stone wall | c. 20 – 10 BCE / c. 70 – 80 CE / c. 270 CE | `rm-781` |
@@ -1750,8 +1750,8 @@ rm-767: 57; 22; 8; 14
 rm-768: 64; 194
 rm-769: 41; 137; 212; 273
 rm-770: 63; 6; 41; 44
-rm-771: 40; 37; 4; 1
-rm-772: 55; 50; 20; 224
+rm-771: 73; 40; 20; 4
+rm-772: 54; 20; 218
 rm-773: 247; 224
 rm-774: 74; 64; 109; 111
 rm-775: 27; 15; 44
