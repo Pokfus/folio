@@ -20077,7 +20077,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Strange_Tales_from_a_Chinese_Studio": "1679–1766",
 "The_Peony_Pavilion": "1598",
 "Wenxin_Diaolong": "c. 500 CE",
-"Bamboo_and_wooden_slips": "c. 500 – 400 BCE",
+"Bamboo_and_wooden_slips": "c. 450 BCE",
 "Arthur_Waley": "1889–1966",
 "Lantingji_Xu": "353 CE",
 "Mustard_Seed_Garden_Manual_of_Painting": "1679–1701",
@@ -24771,7 +24771,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Murder_of_Parmenion": "330 BCE",
 "Achaean_League": "281/280 – 146 BCE",
 "Hall_of_Supreme_Harmony": "1420",
-"Altan_Khan": "1507 or 1508 – 1582"
+"Altan_Khan": "1507 or 1508 – 1582",
+"Wang_Yuanlu": "c. 1849 – 1931",
+"Tianyi_Pavilion": "1561 – 1566"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
