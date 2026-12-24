@@ -1171,6 +1171,9 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
+| Pytheas: Voyage | probably c. 325 BCE | Cameron McPhail, “Reconstructing Eratosthenes’ Map of the World: A Study in Source… (`gr-837`) |
+| Pytheas: Lost book | On the Ocean, written before 300 BCE | Cameron McPhail, “Reconstructing Eratosthenes’ Map of the World: A Study in Source… (`gr-837`) |
+| oikoumene: Strabo’s size | 70,000 by under 30,000 stadia | Strabo, Geography 1.4.2–7, 2.5.6–14, trans. H. C. Hamilton and W. Falconer (London:… (`gr-836`) |
 | human dissection: Practised | c. 300 – 250 BCE, Alexandria | Heinrich von Staden, “The Discovery of the Body: Human Dissection and Its Cultural… (`gr-834`) |
 | human dissection: Revived | 1315 CE, Bologna | Sanjib Kumar Ghosh, “Human Cadaveric Dissection: A Historical Account from Ancient… (`gr-834`) |
 | Erasistratus: Lived | c. 305 – 250 BCE | Ryan C. Fowler, “On the Heart of the Hippocratic Corpus: Its Meaning, Context and… (`gr-833`) |
@@ -1230,7 +1233,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Library of Alexandria: Serapeum | destroyed in 391 or 392 CE | Jitse H. F. Dijkstra, “Religious Violence in Late Antique Egypt Reconsidered: The Cases… (`gr-802`) |
 | Archimedes: Birth | c. 287 BCE, from a Byzantine report of his age, Syracuse, Sicily | Thomas L. Heath, The Works of Archimedes (Cambridge: Cambridge University Press, 1897),… (`gr-819`) |
 | Archimedes: Death | 212 BCE, killed when Rome took the city, Syracuse, Sicily | Marshall Clagett, “Archimedes,” in Complete Dictionary of Scientific Biography (Charles… (`gr-819`) |
-| Stoicism: its heads and teachers | founded c. 300 BCE; Cleanthes c. 331 – c. 232 BCE (Loeb heading of Diogenes Laertius 7.168); Chrysippus head c. 230 – 206 BCE; Diogenes of Babylon at Rome 155 BCE; Epictetus expelled from Rome 93 CE; Marcus Aurelius emperor 161 – 180 CE | Durand, Shogry and Baltzly, SEP “Stoicism”; Pigliucci, IEP “Stoicism” (`gr-838`) |
+| Stoicism: Founded | c. 300 BCE, by Zeno of Citium | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia… (`gr-838`) |
 | Epicurus and his school | born 341 BCE; to Athens 323 BCE; Colophon 321 BCE; Mytilene and Lampsacus c. 311 BCE; the Garden 307/06 BCE; died 270 BCE (the Loeb heading prints 271); Philodemus c. 110 – c. 30 BCE; Herculaneum buried 79 CE; Diogenes of Oenoanda 2nd century CE | Konstan, SEP “Epicurus”; Blank, SEP “Philodemus” (`gr-841`) |
 | Epicurus: data section | born February 341 BCE; back at Athens 307/06 BCE (age 34–35); died 270 BCE, or 271 BCE | Konstan, SEP “Epicurus”; Diogenes Laertius 10.1–16 (`gr-842`) |
 | Battle of Actium: Date | 2 September 31 BCE | Attalus, “Fasti from the Reigns of Augustus and Tiberius,” accessed 24 December 2026 (`gr-874`) |
@@ -1265,9 +1268,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Antikythera mechanism: Made | disputed: c. 225 – 60 BCE at the widest | Alexander Jones, “The Epoch Dates of the Antikythera Mechanism (With an Appendix on Its… (`gr-835`) |
 | Antikythera mechanism: Wrecked | c. 70 – 50 BCE | Alexander Jones, “The Epoch Dates of the Antikythera Mechanism (With an Appendix on Its… (`gr-835`) |
 | Antikythera mechanism: Raised | 1901 CE, off the island of Antikythera | Alexander Jones, “The Epoch Dates of the Antikythera Mechanism (With an Appendix on Its… (`gr-835`) |
-| Stoicism | c. 300 BCE | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia of… (`gr-838`) |
-| Zeno of Citium: Founded the Stoa | c. 300 BCE | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia of… (`gr-839`) |
-| Chrysippus: Headed the Stoa | c. 230 – 206 BCE | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia of… (`gr-840`) |
+| Zeno of Citium: Birth | c. 334 BCE, Citium, Cyprus | Christian Vassallo, Emanuele Zimbardi and Fabian Ruge, eds., Fragments of the Early… (`gr-839`) |
+| Zeno of Citium: Founded school | c. 300 BCE, Athens | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia… (`gr-839`) |
+| Zeno of Citium: Death | 262 or 261 BCE (age 72 or 98) | Christian Vassallo, Emanuele Zimbardi and Fabian Ruge, eds., Fragments of the Early… (`gr-839`) |
+| Chrysippus: Birth | c. 280 BCE, Soli or Tarsus, Cilicia | Susanne Bobzien, “Ancient Logic,” in The Stanford Encyclopedia of Philosophy, ed. Edward… (`gr-840`) |
+| Chrysippus: Headed the Stoa | from c. 230 BCE | Marion Durand, Simon Shogry and Dirk Baltzly, “Stoicism,” in The Stanford Encyclopedia… (`gr-840`) |
+| Chrysippus: Death | 207 or 206 BCE (age 73) | Susanne Bobzien, “Ancient Logic,” in The Stanford Encyclopedia of Philosophy, ed. Edward… (`gr-840`) |
+| Chrysippus: Books | more than 705, says Diogenes Laertius | Diogenes Laertius, Lives of Eminent Philosophers 7.179–86, trans. R. D. Hicks, Loeb… (`gr-840`) |
 | Epicureanism | 307/06 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-841`) |
 | Epicurus: Born | 341 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-842`) |
 | Epicurus: Back at Athens | 307/06 BCE | David Konstan, “Epicurus,” in The Stanford Encyclopedia of Philosophy, first published 10… (`gr-842`) |
@@ -2387,8 +2394,8 @@ gr-834: 300; 250
 gr-835: 225; 60; 70; 50
 gr-837: 325; 300
 gr-838: 300
-gr-839: 300
-gr-840: 230; 206; 207
+gr-839: 334; 300; 262
+gr-840: 280; 230; 207; 206
 gr-841: 307
 gr-842: 341; 307; 270; 271
 gr-843: 307; 270
