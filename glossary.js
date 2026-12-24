@@ -24773,7 +24773,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hall_of_Supreme_Harmony": "1420",
 "Altan_Khan": "1507 or 1508 – 1582",
 "Wang_Yuanlu": "c. 1849 – 1931",
-"Tianyi_Pavilion": "1561 – 1566"
+"Tianyi_Pavilion": "1561 – 1566",
+"Fangmatan": "c. 300 – 141 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
