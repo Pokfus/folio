@@ -5440,6 +5440,7 @@ window.TIMELINE_CLUES = {
   "eg-678": "ram-headed divine potter",
   "eg-679": "mother arching above the earth",
   "eg-680": "runaway lioness daughter",
+  "eg-681": "feather against the heart",
   "rm-801": "Roman rhetorical exercise",
   "rm-802": "Roman slave",
   "rm-803": "Roman sale of war captives",

@@ -48746,7 +48746,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Sobek": ["deity","religion","mythology","egypt","faiyum"],
 "Nut_(goddess)": ["deity","religion","mythology","egypt"],
 "Tefnut": ["deity","religion","mythology","egypt"],
-"Maat": ["concept","religion","law","egypt"],
+"Maat": ["concept","deity","religion","egypt"],
 "Taweret": ["deity","religion","childbirth","egypt"],
 "Bes": ["deity","religion","household","egypt"],
 "Egyptian_temple": ["building","religion","architecture","egypt"],
