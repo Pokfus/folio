@@ -58546,7 +58546,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      `.claude/mark-sources-blocked.js`) so the list can say WHY rather than merely that.
      A flagged card that later reaches the bar reads as met — the count is the truth, the flag is a note. */
   function cardSourceState(id) {
-    const c = CARD_BY_ID[id]; if (!c) return null;
+    const c = CARD_BY_ID[id]; if (!c || (BASE_CARD_IDS.has(id) && !_cardExtraIn.has(cardExtraPrefix(id)))) return null;
     const n = cardSources(c).length, bar = srcTargetFor(c);
     if (n >= bar) return { n, bar, cls: "ok", why: "" };
     return { n, bar, cls: typeof c.sourcesBlocked === "string" && c.sourcesBlocked.trim() ? "blocked" : "short", why: String(c.sourcesBlocked || "").trim() };
@@ -58562,7 +58562,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
      that genuinely cannot reach the bar belongs in the batch log, in prose. Deck terms are skipped: the
      bar is Folio's editorial standard for its own glossary, and a stranger's deck is not held to it. */
   function glossSourceChip(k) {
-    if (uGlossParse(k)) return "";
+    if (uGlossParse(k) || !dataReady("glossExtra")) return "";
     const n = glossSources(k).length;
     if (n >= GLOSS_SRC_TARGET) return "";
     return '<span class="acr-src short" title="' + esc("Sources: " + n + " of " + GLOSS_SRC_TARGET + " — needs " + (GLOSS_SRC_TARGET - n) + " more.") + '">' + n + "/" + GLOSS_SRC_TARGET + "</span>";
@@ -58575,7 +58575,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     else if (mode === "modified") arr.sort((a, b) => cardModifiedAt(b) - cardModifiedAt(a));
     else if (mode === "chronological") arr.sort((a, b) => cardStartYear(CARD_BY_ID[a]) - cardStartYear(CARD_BY_ID[b]));
     // fewest sources first, so the citation pass can be worked straight down the list
-    else if (mode === "sources") arr.sort((a, b) => { const x = cardSourceState(a), y = cardSourceState(b); return (x ? x.n : 0) - (y ? y.n : 0) || a.localeCompare(b); });
+    else if (mode === "sources") arr.sort((a, b) => { const x = cardSourceState(a), y = cardSourceState(b); return (x ? x.n : Infinity) - (y ? y.n : Infinity) || a.localeCompare(b); });
     return arr; // "order" keeps natural order of appearance
   }
 
@@ -58593,14 +58593,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   let _adminUIT = 0;
   function saveAdminUINow() {
     const s = adminState, li = document.getElementById("adminListItems");
-    if (li) s._scroll = li.scrollTop;   // keep the latest admin scroll cached, so a save fired from another page still has it
-    try { localStorage.setItem(ADMIN_UI_KEY, JSON.stringify({ tab: s.tab, node: s.node, card: s.card, glossKey: s.glossKey, glossTag: s.glossTag, search: s.search, sort: s.sort, glossSort: s.glossSort, preview: !!s.preview, expanded: s.expanded, scroll: s._scroll || 0 })); } catch (e) {}
+    if (li && li.clientHeight) s._scroll = li.scrollTop;   // keep the latest admin scroll cached, so a save fired from another page still has it
+    try { localStorage.setItem(ADMIN_UI_KEY, JSON.stringify({ tab: s.tab, pane: s.pane, node: s.node, card: s.card, glossKey: s.glossKey, glossTag: s.glossTag, search: s.search, sort: s.sort, glossSort: s.glossSort, preview: !!s.preview, expanded: s.expanded, scroll: s._scroll || 0 })); } catch (e) {}
   }
   function saveAdminUI() { clearTimeout(_adminUIT); _adminUIT = setTimeout(saveAdminUINow, 200); }   // debounced; also flushed on pagehide below
   (function restoreAdminUI() {   // seed adminState from the last session (card/node validity is re-checked at render, once the tree is built)
     const u = loadAdminUI(); if (!u || typeof u !== "object") return;
     // "accounts" is a retired tab (replaced by Feedback) — a session saved before that lands on Cards
     if (typeof u.tab === "string" && u.tab !== "accounts") adminState.tab = u.tab;
+    if (u.pane === "list" || u.pane === "editor") adminState.pane = u.pane;
     if (typeof u.search === "string") adminState.search = u.search;
     if (typeof u.sort === "string") adminState.sort = u.sort;
     if (typeof u.glossSort === "string") adminState.glossSort = u.glossSort;
@@ -59056,7 +59057,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     clearTimeout(adminFlashSaved._t); adminFlashSaved._t = setTimeout(() => s.classList.remove("show"), 1000);
   }
   function adminUpdateCount() { const el = document.getElementById("adminEditCount"); if (el) { const n = adminEditCount(); el.textContent = n ? n + (n === 1 ? " edit" : " edits") : "No edits"; } }
-  function adminSetListCount(n, noun) { const el = document.getElementById("adminListCount"); if (el) el.textContent = n + " " + noun + (n === 1 ? "" : "s"); }
+  function adminSetListCount(n, noun) { const el = document.getElementById("adminListCount"); if (el) el.textContent = n.toLocaleString("en") + " " + noun + (n === 1 ? "" : "s"); }
   // serialize the live (delta-applied) in-memory data back into data.js / glossary.js source text
   function serializeCardData() {
     const cards = CARDS.map((c) => { const o = { id: c.id }; CARD_FIELDS.forEach((f) => { o[f] = c[f] == null ? "" : c[f]; }); if (Array.isArray(c.questions) && c.questions.length) o.questions = c.questions; if (Array.isArray(c.tags) && c.tags.length) o.tags = c.tags; if (Array.isArray(c.sources) && c.sources.length) o.sources = c.sources; if (cardDifficulty(c)) o.difficulty = cardDifficulty(c); if (cardUndatable(c)) o.undatable = true; if (cardTimelineField(c)) o.timeline = cardTimelineField(c); if (dateCitesOf(c) && dateCitesOf(c).some((x) => Array.isArray(x))) o.dateCites = c.dateCites; if (typeof c.sourcesBlocked === "string" && c.sourcesBlocked.trim()) o.sourcesBlocked = c.sourcesBlocked; if (cardMapSpec(c)) o.map = c.map; if (c.artwork === true) o.artwork = true; if (c.flagCard === true) o.flagCard = true; if (c.drawCard === true) o.drawCard = true; if (cardFacts(c).length) o.facts = c.facts; if (answerFlag(c)) o.answerFlag = c.answerFlag; if (cardLocator(c)) o.locator = c.locator; if (cardWar(c)) o.war = c.war; if (cardMembers(c)) o.members = c.members; if (cardQuote(c)) o.quote = c.quote; if (cardWhy(c).length) o.why = c.why; if (cardLeadsTo(c).length) o.leadsTo = c.leadsTo; if (c.example && typeof c.example === "object") o.example = c.example; if (c.i18n) o.i18n = c.i18n; if (c.image && c.image.src) o.image = c.image; else if (c.video && c.video.src) o.video = c.video; return o; });   // extra question phrasings, categorising tags, source footnotes + i18n translations ride along untouched; the card's ONE frame is its image or its video
@@ -59382,7 +59383,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       h += '<span class="an-twisty-spacer"></span>';
     }
     h += '<button class="admin-node ' + (isBranch ? "branch" : "leaf") + (active ? " active" : "") + (nodeIsEdited(node.id) ? " node-edited" : "") + '" type="button" draggable="true" data-node="' + esc(node.id) + '" data-drag="' + esc(node.id) + '"><span class="an-label">' + esc(node.title) + '</span><span class="an-count">' + count + '</span></button>';
-    h += '<span class="node-actions">';
+    h += '<button type="button" class="node-more" aria-label="Actions for ' + esc(node.title) + '" aria-expanded="false">' + adminIcon("more") + '</button><span class="node-actions">';
     if (canAddChild) h += '<button class="na-btn" type="button" data-addchild="' + esc(node.id) + '" title="Add a subdeck inside this">' + ICON_ADD + '</button>';
     h += '<button class="na-btn' + (nodeDateOverride(node.id) != null ? " on" : "") + '" type="button" data-datenode="' + esc(node.id) + '" title="Set the dates shown behind the title">' + ICON_DATE + '</button>';
     h += '<button class="na-btn" type="button" data-rename="' + esc(node.id) + '" title="Rename">' + ICON_REN + '</button>';
@@ -59390,6 +59391,15 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     h += '</span></div>';
     if (isBranch && expanded) nodeChildren(node).forEach((ch) => { h += adminTreeNodeHtml(ch, depth + 1); });
     return h;
+  }
+  // Narrow screens show one of the same three panes. Keep the others mounted so that
+  // switching back preserves the list position, checks, filters and open disclosure panels.
+  function adminPane(pane) {
+    const el = document.querySelector(".admin");
+    if (!el) return;
+    el.dataset.pane = pane;
+    adminState.pane = pane;
+    saveAdminUI();
   }
   function adminRenderTree() {
     const host = document.getElementById("adminTree"); if (!host) return;
@@ -59402,7 +59412,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const tags = Object.keys(counts).sort((a, b) => a.localeCompare(b));
       const untagged = allKeys.filter((k) => !glossTags(k).length).length;
       if (adminState.glossTag && adminState.glossTag !== "__untagged__" && !counts[adminState.glossTag]) adminState.glossTag = null;   // stale filter (tag no longer exists)
-      let h = '<div class="admin-tree-note">You are editing the <b>glossary</b> — pick a term from the list, or narrow it by tag.</div>';
+      let h = "";
       h += '<div class="admin-tag-list">';
       h += '<button class="admin-node admin-tag' + (!adminState.glossTag ? " active" : "") + '" type="button" data-gtag=""><span class="an-label">All terms</span><span class="an-count">' + allKeys.length + '</span></button>';
       tags.forEach((t) => { h += '<button class="admin-node admin-tag' + (adminState.glossTag === t ? " active" : "") + '" type="button" data-gtag="' + esc(t) + '"><span class="an-label">' + esc(t) + '</span><span class="an-count">' + counts[t] + '</span></button>'; });
@@ -59411,6 +59421,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       host.innerHTML = h;
       host.querySelectorAll("[data-gtag]").forEach((el) => el.addEventListener("click", () => {
         adminState.glossTag = el.dataset.gtag || null;
+        adminPane("list");
         adminRenderTree(); adminRenderList();
       }));
       return;
@@ -59420,6 +59431,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     TREE.collections.forEach((col) => { html += adminTreeNodeHtml(col, 0); });
     html += '<button class="admin-newcol" id="adminNewCol" type="button">+ New collection</button>';
     host.innerHTML = html;
+    host.querySelectorAll(".node-more").forEach((b) => b.addEventListener("click", () => {
+      b.setAttribute("aria-expanded", String(b.getAttribute("aria-expanded") !== "true"));
+    }));
     host.querySelectorAll("[data-twisty]").forEach((el) => el.addEventListener("click", (e) => {
       e.stopPropagation();
       const id = el.dataset.twisty; adminState.expanded[id] = !adminState.expanded[id]; adminRenderTree();
@@ -59427,6 +59441,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     host.querySelectorAll("[data-node]").forEach((el) => el.addEventListener("click", () => {
       const nid = el.dataset.node || null;
       adminState.node = nid;
+      adminPane("list");
       if (nid) { const node = NODE_BY_ID[nid]; if (node && nodeIsBranch(node)) adminState.expanded[nid] = true; }
       adminRenderTree(); adminRenderList();
     }));
@@ -59558,7 +59573,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   // Up/Down arrow keys browse the admin edit list (cards or glossary) when not typing in a field
   function adminListKeyNav(e) {
     if ((e.key !== "ArrowDown" && e.key !== "ArrowUp") || e.ctrlKey || e.metaKey || e.altKey) return;
-    if (!document.querySelector(".admin")) return;                                              // admin page only
+    if (!document.querySelector(".admin.split-mode:not(.menu-open)")) return;
+    if (adminState.pane === "tree" && !document.getElementById("adminListItems").clientHeight) return;
     const ae = document.activeElement;
     if (ae && (ae.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName))) return;   // let focused fields keep their arrow keys
     if (document.querySelector(".gloss-picker,.rt-colormenu,.admin-colormenu,.gloss-bubble")) return; // a menu/picker owns the keys
@@ -59569,9 +59585,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     let i = rows.findIndex((r) => r.dataset[key] === cur);
     i = i < 0 ? (dir > 0 ? 0 : rows.length - 1) : Math.max(0, Math.min(rows.length - 1, i + dir));
     e.preventDefault();
-    if (gloss) { adminState.glossKey = rows[i].dataset.gkey; adminRenderList(); adminRenderEditor(); }
-    else { adminState.card = rows[i].dataset.open; adminRenderList(); if (adminState.preview) previewCard(adminState.card); else adminRenderEditor(); }
-    const active = document.querySelector("#adminListItems .admin-card-row.active"); if (active) active.scrollIntoView({ block: "nearest" });
+    rows[i].click();
+    rows[i].scrollIntoView({ block: "nearest" });
   }
   document.addEventListener("keydown", adminListKeyNav);
 
@@ -59579,6 +59594,18 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const host = document.getElementById("adminListItems"); if (!host) return;
     saveAdminUI();
     const al = document.querySelector(".admin-list"); if (al) al.classList.toggle("gloss-cols", adminState.tab === "glossary");   // two-column glossary rows only on the glossary tab
+    const scope = document.querySelector("#adminScope span"), selected = document.querySelector("#adminTree .active .an-label");
+    if (scope) scope.textContent = selected ? selected.textContent : (adminState.tab === "cards" ? "All cards" : "All terms");
+    function openRow(el) {
+      // Only the highlight changes. Rebuilding thousands of buttons on every tap loses the scroll anchor.
+      const prev = host.querySelector(".admin-card-row.active");
+      if (prev) prev.classList.remove("active");
+      el.closest(".admin-card-row").classList.add("active");
+      document.getElementById("adminEditor").scrollTop = 0;
+      adminPane("editor");
+      if (adminState.preview && adminState.tab === "cards") previewCard(adminState.card);
+      else adminRenderEditor();
+    }
     const raw = adminState.search.trim();
     const q = raw.toLowerCase();
     if (adminState.tab === "glossary") {
@@ -59596,7 +59623,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const gcol = glossColor(k), colHex = COLOR_HEX[gcol] || "";
         return '<button class="admin-card-row gloss-row' + (adminState.glossKey === k ? " active" : "") + (glossIsEdited(k) ? " edited" : "") + (colHex ? " colored" : "") + '" type="button" data-gkey="' + esc(k) + '"' + (colHex ? ' style="--acr-col:' + colHex + '"' : '') + '>' + (colHex ? '<span class="acr-colortag" title="' + esc(gColorCount[gcol] + "/" + keys.length + " terms marked " + gcol) + '"></span>' : '') + '<span class="acr-title">' + esc(glossTitle(k)) + '</span><span class="acr-sub acr-tags">' + glossSourceChip(k) + esc(glossTags(k).join(", ")) + '</span></button>';
       }).join("") : '<div class="admin-empty">No glossary terms match “' + esc(raw) + '”.</div>';
-      host.querySelectorAll("[data-gkey]").forEach((el) => el.addEventListener("click", () => { adminState.glossKey = el.dataset.gkey; adminRenderList(); adminRenderEditor(); }));
+      host.querySelectorAll("[data-gkey]").forEach((el) => el.addEventListener("click", () => { adminState.glossKey = el.dataset.gkey; openRow(el); }));
       // right-click a glossary term → pick one of six admin-only colour marks (or clear)
       host.querySelectorAll("[data-gkey]").forEach((el) => el.addEventListener("contextmenu", (e) => {
         e.preventDefault(); const gk = el.dataset.gkey;
@@ -59618,26 +59645,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // drag-reorder is only meaningful on a single deck shown in "Card order", unfiltered (otherwise the order is ambiguous)
     const reorderable = !!(leafNode && !nodeIsBranch(leafNode) && adminState.sort === "order" && !q);
     const colorCount = {}; ids.forEach((id) => { const cc = cardColor(id); if (cc) colorCount[cc] = (colorCount[cc] || 0) + 1; });
+    let checked = 0, under = 0, blocked = 0;
     host.innerHTML = ids.length ? ids.map((id) => {
       const c = CARD_BY_ID[id];
       const sel = adminState.selected.has(id);
       const col = cardColor(id), colHex = col ? COLOR_HEX[col] : "";
       const ss = cardSourceState(id);
+      if (ss) {
+        checked++;
+        if (ss.cls !== "ok") under++;
+        if (ss.cls === "blocked") blocked++;
+      }
       // the source chip rides on the id line, which is short and has room — never at the row's right edge,
       // where the "edited" dot and the drag grip already sit (and move about between row states)
       const srcChip = ss && ss.cls !== "ok" ? '<span class="acr-src ' + ss.cls + '" title="' + esc(srcChipTitle(ss)) + '">' + ss.n + "/" + ss.bar + '</span>' : "";
       return '<div class="admin-card-row' + (adminState.card === id ? " active" : "") + (cardIsEdited(id) ? " edited" : "") + (sel ? " selected" : "") + (reorderable ? " reorderable" : "") + (colHex ? " colored" : "") + '" data-card="' + esc(id) + '"' + (colHex ? ' style="--acr-col:' + colHex + '"' : '') + '>' +
         (colHex ? '<span class="acr-colortag" title="' + esc(colorCount[col] + "/" + ids.length + " cards marked " + col) + '"></span>' : '') +
-        '<label class="acr-check" title="Select card"><input type="checkbox" data-check="' + esc(id) + '"' + (sel ? " checked" : "") + ' /><span class="acr-box"></span></label>' +
+        '<label class="acr-check" title="Select card"><input type="checkbox" aria-label="Select ' + esc(id) + '" data-check="' + esc(id) + '"' + (sel ? " checked" : "") + ' /><span class="acr-box"></span></label>' +
         '<button class="acr-open" type="button" data-open="' + esc(id) + '"><span class="acr-id">' + esc(id) + (srcChip ? ' ' + srcChip : '') + '</span><span class="acr-title">' + esc(c.answer || "(untitled)") + '</span><span class="acr-sub">' + esc(fmtYear(c)) + '</span></button>' +
         (reorderable ? '<span class="acr-grip acr-grip-r" draggable="true" title="Drag to reorder cards in this deck (the home “Chrono” order)" aria-hidden="true">⠿</span>' : '') +
         '</div>';
     }).join("") : '<div class="admin-empty">No cards match “' + esc(raw) + '”.</div>';
     host.querySelectorAll("[data-open]").forEach((el) => el.addEventListener("click", () => {
       adminState.card = el.dataset.open;
-      adminRenderList();
-      // stay in preview mode when one is open, so picking another card previews it too
-      if (adminState.preview) previewCard(adminState.card); else adminRenderEditor();
+      openRow(el);
     }));
     // right-click a card row → pick one of six admin-only colour marks (or clear)
     host.querySelectorAll(".admin-card-row").forEach((row) => row.addEventListener("contextmenu", (e) => {
@@ -59647,9 +59678,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // Handle selection on the LABEL (not the hidden input): a browser's forwarded click to a
     // label's control drops the Shift modifier, so Shift-range only works if we read the real click.
     host.querySelectorAll(".acr-check").forEach((label) => label.addEventListener("click", (e) => {
-      e.preventDefault();   // we own the checkbox state (re-render reflects adminState.selected)
-      e.stopPropagation();
       const input = label.querySelector("input[data-check]"); if (!input) return;
+      if (e.target !== input) e.preventDefault();   // suppress the forwarded click, keep keyboard activation
+      e.stopPropagation();
       const cid = input.dataset.check;
       const idx = ids.indexOf(cid);
       const lastIdx = adminState.lastSelId != null ? ids.indexOf(adminState.lastSelId) : -1;
@@ -59661,7 +59692,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (adminState.selected.has(cid)) adminState.selected.delete(cid); else adminState.selected.add(cid);
         adminState.lastSelId = cid; // a plain click (re)sets the anchor
       }
-      adminRenderList();
+      adminSyncChecks(e.shiftKey ? null : [input]);
     }));
     if (reorderable) {
       let dragId = null;
@@ -59704,10 +59735,20 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const act = host.querySelector(".admin-card-row.active"); if (act) act.scrollIntoView({ block: "nearest" });
     adminSetListCount(ids.length, "card");
     // how much of the visible list is still under the citation bar — the one number the pass is tracked by
-    const under = ids.filter((id) => { const s = cardSourceState(id); return s && s.cls !== "ok"; }).length;
-    const blocked = ids.filter((id) => { const s = cardSourceState(id); return s && s.cls === "blocked"; }).length;
     const cntEl = document.getElementById("adminListCount");
-    if (cntEl && under) cntEl.innerHTML = esc(cntEl.textContent) + ' <span class="alc-src" title="' + esc(under + " of these " + ids.length + " cards carry fewer sources than their difficulty's bar" + (blocked ? "; " + blocked + " of them have been researched and could not be brought to the bar" : "")) + '">· ' + under + " under-cited" + (blocked ? ", " + blocked + " blocked" : "") + "</span>";
+    if (cntEl && under) cntEl.innerHTML = esc(cntEl.textContent) + ' <span class="alc-src" title="' + esc(under + " of " + checked + " checked cards carry fewer sources than their difficulty's bar" + (blocked ? "; " + blocked + " of them have been researched and could not be brought to the bar" : "")) + '">· ' + under + " under-cited" + (checked < ids.length ? " of " + checked + " checked" : "") + (blocked ? ", " + blocked + " blocked" : "") + "</span>";
+    adminRenderSelectionBar();
+  }
+
+  // Checking a row should not rebuild thousands of rows or jump back to the last card edited.
+  function adminSyncChecks(changed) {
+    const checks = document.querySelectorAll("#adminListItems [data-check]");
+    (changed || checks).forEach((input) => {
+      input.checked = adminState.selected.has(input.dataset.check);
+      input.closest(".admin-card-row").classList.toggle("selected", input.checked);
+    });
+    const all = checks.length && adminState.selected.size >= checks.length && [...checks].every((c) => c.checked);
+    document.getElementById("adminSelectAll").textContent = all ? "Deselect all" : "Select all";
     adminRenderSelectionBar();
   }
 
@@ -59726,7 +59767,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         '<button class="asb-btn danger" id="adminDelBtn" type="button">Delete</button>' +
         '<button class="asb-btn ghost" id="adminClearSel" type="button">Clear</button>' +
       '</div>';
-    bar.querySelector("#adminClearSel").addEventListener("click", () => { adminState.selected.clear(); adminRenderList(); });
+    bar.querySelector("#adminClearSel").addEventListener("click", () => { adminState.selected.clear(); adminSyncChecks(); });
     bar.querySelector("#adminMoveBtn").addEventListener("click", () => {
       const target = bar.querySelector("#adminMoveTarget").value;
       if (!target) { toast("Pick a deck to move into"); return; }
@@ -59878,14 +59919,41 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     };
     host.querySelectorAll(".ces-field").forEach((el) => {
       el.addEventListener("dblclick", () => { enterEdit(el); });
+      if (!o.tapEdit && host.id === "adminEditor") {
+        // A touch user can edit in place without double-tapping. Keep links and footnotes
+        // working, and keep the Studio's separate single-line Enter behaviour below.
+        el.tabIndex = 0;
+        el.title = "Tap or double-click to edit";
+        el.dataset.ph = el.dataset.ph.replace("Double-click to ", "Tap or double-click to ");
+        el.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" && e.target === el && !el.isContentEditable) { e.preventDefault(); enterEdit(el); }
+        });
+        el.addEventListener("click", (e) => {
+          if (!matchMedia("(max-width: 960px), (pointer: coarse)").matches || e.target.closest(".ttip,a,sup.fn")) return;
+          if (enterEdit(el)) placeCaret(el, e);
+        });
+      }
       el.addEventListener("blur", () => { el.contentEditable = "false"; el.classList.remove("editing"); });
     });
     /* ONE TAP EDITS (the Studio's `tapEdit`, Nov 2026). Double-click was the only way in: a phone does not
        reliably fire one (see the pointer-event note on the study card's double-tap), and with no tabindex
        a keyboard could not reach the fields at all. So here a click enters editing with the caret where
        the click was, the fields are tab stops that open when focus lands on them, and Enter walks
-       question → answer → the next field instead of adding blank lines to a one-line answer. The admin's
-       editor keeps double-click: its fields hold glossary links that a single click must still open. */
+       question → answer → the next field instead of adding blank lines to a one-line answer. */
+    function placeCaret(el, e) {
+      const cur = window.getSelection();
+      if (cur && !cur.isCollapsed && el.contains(cur.anchorNode)) return;   // a swept selection stands
+      let rg = null;
+      try {
+        if (document.caretRangeFromPoint) rg = document.caretRangeFromPoint(e.clientX, e.clientY);
+        else if (document.caretPositionFromPoint) {
+          const cp = document.caretPositionFromPoint(e.clientX, e.clientY);
+          if (cp) { rg = document.createRange(); rg.setStart(cp.offsetNode, cp.offset); rg.collapse(true); }
+        }
+      } catch (err) { rg = null; }
+      if (rg && el.contains(rg.startContainer)) { const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(rg); }
+      else caretToEnd(el);
+    }
     if (o.tapEdit) {
       const fields = () => [...host.querySelectorAll(".ces-field")].filter((x) => x.offsetParent !== null);
       host.querySelectorAll(".ces-field").forEach((el) => {
@@ -59896,18 +59964,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const entered = enterEdit(el) || fresh;
           fresh = false;
           if (!entered) return;
-          const cur = window.getSelection();
-          if (cur && !cur.isCollapsed && el.contains(cur.anchorNode)) return;   // a swept selection stands
-          let rg = null;
-          try {
-            if (document.caretRangeFromPoint) rg = document.caretRangeFromPoint(e.clientX, e.clientY);
-            else if (document.caretPositionFromPoint) {
-              const cp = document.caretPositionFromPoint(e.clientX, e.clientY);
-              if (cp) { rg = document.createRange(); rg.setStart(cp.offsetNode, cp.offset); rg.collapse(true); }
-            }
-          } catch (err) { rg = null; }
-          if (rg && el.contains(rg.startContainer)) { const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(rg); }
-          else caretToEnd(el);
+          placeCaret(el, e);
         });
         el.addEventListener("focus", () => { if (enterEdit(el)) { fresh = true; caretToEnd(el); } });
         el.addEventListener("keydown", (e) => {
@@ -60343,7 +60400,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        is the one surface where rendering early is not merely wrong to look at but destructive. */
     if (adminState.tab === "cards" && adminState.card && !cardExtraLoaded(adminState.card)) {
       host.innerHTML = '<div class="admin-editor-empty">Loading this card…</div>';
-      ensureCardExtra(adminState.card).then(() => { if (current && current.name === "admin") adminRenderEditor(); });
+      const id = adminState.card;
+      ensureCardExtra(id).then(() => {
+        if (host.isConnected && adminState.tab === "cards" && adminState.card === id) adminRenderEditor();
+      });
       return;
     }
     /* …AND A TERM'S TEXT, for the same reason (Oct 2026): the definitions are lazy, the description box
@@ -60352,11 +60412,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        `ok` guard is what keeps a file that will not load from looping render → fetch → render. */
     if (adminState.tab === "glossary" && adminState.glossKey && !isDeckGlossKey(adminState.glossKey) && !dataReady("glossExtra")) {
       host.innerHTML = '<div class="admin-editor-empty">Loading this term…</div>';
+      const key = adminState.glossKey;
       ensureData("glossExtra").then((ok) => {
-        if (!(current && current.name === "admin")) return;
+        if (!host.isConnected || adminState.tab !== "glossary" || adminState.glossKey !== key) return;
         if (ok) adminRenderEditor(); else host.innerHTML = '<div class="admin-editor-empty">The glossary file could not be loaded — reload to try again.</div>';
       });
       return;
+    }
+    function emptyEditor(message) {
+      if (adminState.pane === "editor") adminPane("list");
+      host.innerHTML = '<div class="admin-editor-empty">' + adminIcon(adminState.tab) + '<span>' + esc(message) + '</span></div>';
     }
     saveAdminUI();   // remember the open card/deck/tab across reloads
     closeGlossPicker();   // a term picker from a previous field can't outlive the editor it was opened from
@@ -60364,7 +60429,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     adminState.preview = false; // rendering the edit form always leaves preview mode
     if (adminState.tab === "glossary") {
       const k = adminState.glossKey;
-      if (!k || !window.GLOSSARY || !(k in window.GLOSSARY)) { host.innerHTML = '<div class="admin-editor-empty">Select a glossary term from the list to edit it.</div>'; return; }
+      if (!k || !window.GLOSSARY || !(k in window.GLOSSARY)) return emptyEditor("Select a glossary term to edit its definition and preview the popup.");
       const closeSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>';
       // the editing language IS the site language (top-right switcher): EN edits the base description,
       // any other language edits that language's translation (i18n/gloss-<lang>.js); title/dates/aliases/tags are shared
@@ -60516,7 +60581,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       return;
     }
     const id = adminState.card;
-    if (!id || !CARD_BY_ID[id]) { host.innerHTML = '<div class="admin-editor-empty">Select a card from the list to edit its fields, or create a new one.</div>'; return; }
+    if (!id || !CARD_BY_ID[id]) return emptyEditor("Select a card to edit or preview it, or create a new card.");
     const c = CARD_BY_ID[id];
     const node = CARD_TO_NODE[id];
     const memberLeaves = new Set(cardLeaves(id).map((l) => l.id));
@@ -60558,7 +60623,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // ---- single-surface editor: the card preview IS the editor; double-click a section to edit it in place ----
     const fieldOf = (f) => (isEnLang ? (c[f] == null ? "" : String(c[f])) : ((c.i18n && c.i18n[cardLang] && c.i18n[cardLang][f]) || ""));
     const metaRow = isEnLang
-      ? '<div class="ces-meta">' +
+      ? '<details class="admin-details"' + (matchMedia("(max-width: 960px)").matches ? "" : " open") + '><summary>Card details <span>Difficulty, dates and answer text</span></summary><div class="ces-meta">' +
           '<label class="ces-m"><span>id</span><input class="af-input af-readonly" type="text" value="' + esc(id) + '" readonly /></label>' +
           '<label class="ces-m"><span>chronology</span><input class="af-input" id="adminChrono" type="text" spellcheck="false" placeholder="' + esc("auto: " + (chronoLabel(autoYear) || "—")) + '" title="Sort / timeline year — overrides the date for ordering, e.g. 200 BCE, 618, 12 kya, 3.3 Mya, 2.5 million BCE, 780,000 years ago. Blank = automatic; type none for no year." /></label>' +
           /* How obscure the ANSWER TERM is, 1–5 (see cardDifficulty). The select offers the five ratings and
@@ -60586,7 +60651,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<label class="ces-m" id="adminTlAtRow"><span>date</span><input class="af-input" id="adminTlAt" type="text" spellcheck="false" placeholder="1919-06-28" title="YYYY, YYYY-MM or YYYY-MM-DD; a leading - for BCE (-0218). The precision is kept: 1925 runs to the end of 1925." /></label>' +
           '<label class="ces-m" id="adminTlToRow"><span>to</span><input class="af-input" id="adminTlTo" type="text" spellcheck="false" placeholder="1945-09-02" title="The period\'s last date, in the same form." /></label>' +
           '<label class="ces-m ces-m-wide"><span>answer text — plain, used by the games</span><input class="af-input" id="cesAnswerText" type="text" spellcheck="false" /></label>' +
-        '</div>' +
+        '</div></details>' +
         '<div class="ces-decks"><button class="ces-decks-head" id="cesDecksHead" type="button" aria-expanded="false"><span class="afs-chev">&#9656;</span> Deck: <b id="cesDeckName">' + esc(node ? node.title : "not in a deck") + '</b></button><div class="ces-decks-body" id="cesDecksBody" hidden>' + deckHtml + '</div></div>'
       : trNote + '<div class="ces-meta"><label class="ces-m ces-m-wide"><span>answer text (' + cardLang + ') — plain, used by the games</span><input class="af-input" id="cesAnswerText" type="text"' + dirAttr + ' /></label></div>';
     const whereTxt = node ? nodeWhere(node) : (memberLeaves.size ? "" : "no deck");
@@ -60808,6 +60873,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
 
 
+  const ADMIN_SECTIONS = [
+    ["dashboard", "Dashboard"], ["cards", "Cards", "Content"], ["glossary", "Glossary"],
+    ["quotes", "Quotes"], ["artefacts", "Artefacts"], ["truefalse", "True or False", "Games"],
+    ["whosaid", "Who said it?"], ["games", "Minigames"], ["feedback", "Feedback", "Community"]
+  ];
+  function adminIcon(name) {
+    const paths = {
+      admin: "M12 2 3.5 5.5V11c0 5 3.3 8.7 8.5 11 5.2-2.3 8.5-6 8.5-11V5.5Z M8.5 11.5l2.4 2.4 4.8-5",
+      dashboard: "M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z",
+      cards: "M3 10h16v11H3z M6 6h15v11 M9 2h10",
+      glossary: "M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15",
+      quotes: "M4 6h6v7q0 5-6 6l-1-3q3-1 3-3H3V7z M15 6h6v7q0 5-6 6l-1-3q3-1 3-3h-3V7z",
+      artefacts: "M3 8h18L12 3z M5 11v7m5-7v7m4-7v7m5-7v7M3 21h18",
+      truefalse: "m2 8 3 3 5-6m4 8 7 7m0-7-7 7M4 20 20 4",
+      whosaid: "M20 14a9 9 0 1 0-15 3l-1 4 5-1a9 9 0 0 0 11-6ZM9 9a3 3 0 1 1 5 2l-2 2m0 3h.01",
+      games: "M8 6h8c4 0 5 4 6 11 0 3-3 3-6-1H8c-3 4-6 4-6 1C3 10 4 6 8 6ZM6 11h4m-2-2v4m7-1h.1m2.8-2h.1",
+      feedback: "M3 4h18v13H9l-6 4z M7 9h10M7 13h6",
+      back: "m14 5-7 7 7 7", next: "m9 5 7 7-7 7", down: "m5 9 7 7 7-7",
+      folder: "M3 5h7l2 3h9v12H3z", search: "M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6",
+      menu: "M3 6h18M3 12h18M3 18h18", more: "M5 12h.2M12 12h.2M19 12h.2"
+    };
+    return '<svg class="admin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="' + (name === "more" ? 4 : 1.9) + '" stroke-linecap="round" stroke-linejoin="round"><path d="' + paths[name] + '"/></svg>';
+  }
+
   PAGES.admin = function (root, params) {
     if (params && params.card && CARD_BY_ID[params.card]) {
       adminState.tab = "cards";
@@ -60824,28 +60913,35 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (adminState.node && adminState.node !== DECKLESS_ID && !NODE_BY_ID[adminState.node]) adminState.node = null;
     if (adminState.glossKey && window.GLOSSARY && !(adminState.glossKey in window.GLOSSARY)) adminState.glossKey = null;
 
+    if (!ADMIN_SECTIONS.some(([key]) => key === adminState.tab)) adminState.tab = "dashboard";
+    const tabs = ADMIN_SECTIONS.map(([key, title, group]) =>
+      (group ? '<div class="admin-group">' + group + '</div>' : "") +
+      '<button class="admin-tab" type="button" data-atab="' + key + '" title="' + title + '">' +
+        adminIcon(key) + '<span>' + title + '</span>' +
+        (key === "feedback" ? '<span class="admin-tab-badge" id="fbTabBadge" hidden></span>' : "") +
+      '</button>').join("");
     root.innerHTML =
       '<div class="admin">' +
-        '<aside class="admin-side' + (adminState.treeCollapsed ? " collapsed" : "") + '" id="adminSide">' +
-          '<div class="admin-tabs">' +
-            '<button class="admin-tab" type="button" data-atab="dashboard">Dashboard</button>' +
-            '<button class="admin-tab" type="button" data-atab="cards">Cards</button>' +
-            '<button class="admin-tab" type="button" data-atab="glossary">Glossary</button>' +
-            '<button class="admin-tab" type="button" data-atab="quotes">Quotes</button>' +
-            '<button class="admin-tab" type="button" data-atab="truefalse">True or False</button>' +
-            '<button class="admin-tab" type="button" data-atab="whosaid">Who said it?</button>' +
-            '<button class="admin-tab" type="button" data-atab="games">Minigames</button>' +
-            '<button class="admin-tab" type="button" data-atab="artefacts">Artefacts</button>' +
-            '<button class="admin-tab" type="button" data-atab="feedback">Feedback<span class="admin-tab-badge" id="fbTabBadge" hidden></span></button>' +
+        '<nav class="admin-nav" aria-label="Admin">' +
+          '<div class="admin-bar">' +
+            '<button type="button" id="adminBack">' + adminIcon("back") + '<span></span></button>' +
+            '<div class="admin-brand">' + adminIcon("admin") + '<span>Admin</span></div>' +
+            '<button type="button" id="adminMenu" aria-expanded="false" aria-controls="adminTabs">' + adminIcon("menu") + 'Sections</button>' +
           '</div>' +
+          '<div class="admin-tabs" id="adminTabs">' + tabs + '</div>' +
+        '</nav>' +
+        '<aside class="admin-side' + (adminState.treeCollapsed ? " collapsed" : "") + '" id="adminSide">' +
+          '<h2 class="admin-tree-title"></h2>' +
           '<div class="admin-tree" id="adminTree"></div>' +
           '<div class="admin-side-foot"><span class="admin-edit-count" id="adminEditCount"></span><button class="admin-autosave" id="adminAutosave" type="button" title="Automatically write every edit into the project files (Chrome, served over http://localhost). Click to turn on / off.">Auto-save: off</button><button class="admin-export" id="adminExport" type="button" title="Write data.js + glossary.js in the project folder">Save to project</button></div>' +
         '</aside>' +
         '<button class="admin-collapse" id="adminCollapse" type="button" aria-label="Collapse the sidebar"></button>' +
         '<div class="admin-resizer" data-rs="side" title="Drag to resize the decks panel"></div>' +
         '<section class="admin-list">' +
-          '<div class="admin-search"><svg class="as-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="adminSearch" type="search" autocomplete="off" /></div>' +
+          '<button type="button" id="adminScope" aria-controls="adminSide">' + adminIcon("folder") + '<span></span>' + adminIcon("down") + '</button>' +
+          '<div class="admin-search">' + adminIcon("search") + '<input id="adminSearch" type="search" autocomplete="off" /></div>' +
           '<div class="admin-list-tools">' +
+            '<h1 class="admin-section-title"></h1>' +
             '<div class="admin-list-count" id="adminListCount"></div>' +
             '<div class="alt-right">' +
               '<button class="admin-new ghost" id="adminSelectAll" type="button" title="Select every card in the list (Shift-click a checkbox to select a range)">Select all</button>' +
@@ -60889,6 +60985,33 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
 
     // ---- draggable dividers: resize the side / list panels and the glossary title column (persisted) ----
     const adminEl = root.querySelector(".admin");
+    const menu = root.querySelector("#adminMenu"), back = root.querySelector("#adminBack");
+    const items = root.querySelector("#adminListItems");
+    const setMenu = (open) => {
+      adminEl.classList.toggle("menu-open", open);
+      menu.setAttribute("aria-expanded", String(open));
+    };
+    menu.addEventListener("click", () => setMenu(!adminEl.classList.contains("menu-open")));
+    adminEl.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && adminEl.classList.contains("menu-open")) { setMenu(false); menu.focus(); }
+    });
+    adminEl.addEventListener("focusin", (e) => { if (!e.target.closest(".admin-nav")) setMenu(false); });
+    adminEl.addEventListener("click", (e) => { if (!e.target.closest(".admin-nav")) setMenu(false); });
+    back.addEventListener("click", () => {
+      setMenu(false);
+      if (adminState.preview) { detachKeys(); adminState.preview = false; adminRenderEditor(); }
+      adminPane("list");
+      const row = items.querySelector(".active [data-open], .active[data-gkey]");
+      if (row) { row.scrollIntoView({ block: "nearest" }); row.focus({ preventScroll: true }); }
+    });
+    root.querySelector("#adminScope").addEventListener("click", () => {
+      adminPane("tree");
+      const active = root.querySelector("#adminTree .active");
+      if (active) active.scrollIntoView({ block: "nearest" });
+    });
+    const direct = params && (params.card || params.gloss);
+    const selection = adminState.tab === "cards" ? adminState.card : adminState.tab === "glossary" && adminState.glossKey;
+    adminPane(selection && (direct || adminState.pane !== "list") ? "editor" : "list");
     const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
     const lay = loadAdminLayout();
     if (lay.side) adminEl.style.setProperty("--side-w", lay.side + "px");
@@ -60938,24 +61061,34 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (!checks.length) return;
       const allSel = checks.every((c) => adminState.selected.has(c.dataset.check));
       checks.forEach((c) => { if (allSel) adminState.selected.delete(c.dataset.check); else adminState.selected.add(c.dataset.check); });
-      adminRenderList();
+      adminSyncChecks(checks);
     });
     const newBtn = root.querySelector("#adminNew");
     if (newBtn) newBtn.addEventListener("click", () => {
       const into = adminState.node && NODE_BY_ID[adminState.node] && !nodeIsBranch(NODE_BY_ID[adminState.node]) ? adminState.node : null;
       const id = createCard(into);
+      adminPane("editor");
       adminState.card = id; adminState.sort = "order"; if (sortSel) sortSel.value = "order";
       adminUpdateCount(); adminRenderTree(); adminRenderList(); adminRenderEditor();
       const fld = root.querySelector('#adminEditor [data-field="answer"]'); if (fld) fld.focus();
       toast("New card created" + (into ? " in " + nodeWhere(NODE_BY_ID[into]) : ""));
     });
 
-    root.querySelectorAll(".admin-tab").forEach((t) => t.addEventListener("click", () => {
-      if (adminState.tab === t.dataset.atab) return;
-      adminState.tab = t.dataset.atab;
-      adminState.search = ""; search.value = "";
+    function openSection(tab, query, id) {
+      setMenu(false);
+      if (adminState.tab === tab && !id) return;
+      if (adminState.preview) { detachKeys(); adminState.preview = false; }
+      adminState.tab = tab;
+      poolFilter = "";
+      adminState.search = search.value = query || "";
+      if (id && tab === "cards") { adminState.node = null; adminState.card = id; }
+      if (id && tab === "glossary") { adminState.glossTag = null; adminState.glossKey = id; }
+      adminPane(id ? "editor" : "list");
+      items.scrollTop = 0;
+      root.querySelector("#adminEditor").scrollTop = 0;
       adminRefresh();
-    }));
+    }
+    root.querySelectorAll(".admin-tab").forEach((t) => t.addEventListener("click", () => openSection(t.dataset.atab)));
 
     /* ---- Feedback: the readers' messages, and the one decision each one needs ----
        The queue replaced the old Accounts tab, which managed the legacy device-local accounts and has had
@@ -60985,7 +61118,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        and none is invented; the panel says so rather than leaving a reader to assume the number is zero.
        Counts come from PostgREST's `Prefer: count=exact`, which returns the total in a header, so none of
        this downloads the rows it is counting. */
-    let _dashRemote = null, _dashErr = "", _dashLoading = false;
+    let _dashRemote = null, _dashErr = "", _dashLoading = false, detailsLoading = false;
     function dashContentStats() {
       const cards = CARDS.slice();
       const leaves = LEAF_NODES.slice();
@@ -60995,17 +61128,22 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const gKeys = Object.keys(G);
       const words = (s) => String(s || "").replace(/<[^>]*>/g, " ").trim().split(/\s+/).filter(Boolean).length;
 
+      const levels = [0, 0, 0, 0, 0, 0];
+      let loaded = 0;
       let srcCards = 0, srcAtBar = 0, srcBlocked = 0, srcTotal = 0, media = 0, phrasings = 0, abstractWords = 0, tagged = 0;
       cards.forEach((c) => {
+        levels[cardDifficulty(c)]++;
+        if ((c.tags || []).length) tagged++;
+        phrasings += cardQuestions(c).length;
+        if (BASE_CARD_IDS.has(c.id) && !_cardExtraIn.has(cardExtraPrefix(c.id))) return;
+        loaded++;
         const n = (c.sources || []).length;
         srcTotal += n;
         if (n) srcCards++;
         if (n >= srcTargetFor(c)) srcAtBar++;
         if (c.sourcesBlocked) srcBlocked++;
         if ((c.image && c.image.src) || (c.video && c.video.src)) media++;
-        phrasings += cardQuestions(c).length;
         abstractWords += words(c.abstract);
-        if ((c.tags || []).length) tagged++;
       });
       let gAtBar = 0, gSrcTotal = 0, gMedia = 0, gTagged = 0, gDated = 0;
       gKeys.forEach((k) => {
@@ -61028,9 +61166,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         decks: leaves.length, cards: cards.length,
         cardsPerDeck: leaves.length ? Math.round((cards.length / leaves.length) * 10) / 10 : 0,
         srcCards, srcAtBar, srcBlocked, srcTotal, media, phrasings, tagged,
-        abstractWords, avgAbstract: cards.length ? Math.round(abstractWords / cards.length) : 0,
+        levels, loaded, abstractWords, avgAbstract: loaded ? Math.round(abstractWords / loaded) : 0,
         gloss: gKeys.length, gAtBar, gSrcTotal, gMedia, gTagged, gDated,
-        places: Object.keys(window.COUNTRY_INFO || {}).length,
+        places: window.COUNTRY_INFO ? Object.keys(window.COUNTRY_INFO).length : null,
         tfPool: truefalsePool().length, quotePool: whoSaidPool().length,
         localDecks: Object.keys(UDECKS || {}).length,
         overlay: adminEditCount(),
@@ -61119,16 +61257,63 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (n >= 1024) return Math.round(n / 1024) + " KB";
       return n + " B";
     }
+    // Search only the light fields. The selected editor waits for its own full record as usual.
+    function dashSearch(wrap) {
+      const field = wrap.querySelector("#dashSearch"), results = wrap.querySelector(".dsh-results");
+      const entries = [
+        ...CARDS.map((c) => ["cards", c.id, c.answer || "(untitled)"]),
+        ...Object.keys(window.GLOSSARY || {}).map((k) => ["glossary", k, glossTitle(k)])
+      ];
+      const find = () => {
+        const q = field.value.trim().toLowerCase();
+        if (!q) { results.innerHTML = ""; return; }
+        const groups = [[], [], []]; // exact, starts with, contains
+        for (const [tab, id, label] of entries) {
+          const key = id.toLowerCase(), text = label.toLowerCase();
+          if (!text.includes(q) && !key.includes(q)) continue;
+          const rank = text === q || key === q ? 0 : text.startsWith(q) || key.startsWith(q) ? 1 : 2;
+          groups[rank].push([tab, id, label]);
+        }
+        // Reserve room for both kinds when a broad query matches many cards.
+        let cards = 0, terms = 0;
+        const hits = groups.flat().filter(([tab]) => tab === "cards" ? ++cards <= 4 : ++terms <= 4);
+        results.innerHTML = hits.map(([tab, id, label]) =>
+          '<button type="button" data-result="' + esc(id) + '" data-section="' + tab + '">' + adminIcon(tab) +
+            '<span>' + esc(label) + '</span><small>' + (tab === "cards" ? esc(id) : "Glossary") + '</small></button>'
+        ).join("") || '<p role="status">No cards or terms found.</p>';
+      };
+      // Keep focus in the search through the click, including browsers that don't focus buttons.
+      results.addEventListener("mousedown", (e) => e.preventDefault());
+      field.addEventListener("input", find);
+      field.addEventListener("focus", find);
+      wrap.querySelector(".dsh-search").addEventListener("keydown", (e) => {
+        if (e.key === "Escape") { field.focus(); results.innerHTML = ""; return; }
+        if (e.key === "Enter" && e.target === field) {
+          const first = results.querySelector("button");
+          if (first) first.click();
+        }
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          const buttons = [field, ...results.querySelectorAll("button")];
+          const next = buttons[buttons.indexOf(e.target) + (e.key === "ArrowDown" ? 1 : -1)];
+          if (next) { e.preventDefault(); next.focus(); }
+        }
+      });
+      wrap.addEventListener("click", (e) => {
+        const b = e.target.closest("button[data-section]");
+        if (b) openSection(b.dataset.section, b.dataset.result ? field.value.trim() : "", b.dataset.result);
+      });
+    }
+
     function adminRenderDashboard() {
-      const items = root.querySelector("#adminListItems"), countEl = root.querySelector("#adminListCount");
       const s = dashContentStats(), d = dashDelivery();
-      if (countEl) countEl.textContent = s.cards + " cards · " + s.gloss + " glossary terms";
-      const tile = (v, label, hint) => '<div class="dsh-tile"' + (hint ? ' title="' + esc(hint) + '"' : "") + "><b>" + esc(String(v)) + "</b><span>" + esc(label) + "</span></div>";
-      const bar = (n, total, label, note) => {
-        const pct = total ? Math.min(100, Math.round((n / total) * 100)) : 0;
-        return '<div class="dsh-bar"><div class="dsh-bar-head"><span>' + esc(label) + "</span><b>" + n + " / " + total + " · " + pct + "%</b></div>" +
-          '<div class="ds-bar"><i style="width:' + pct + '%"></i></div>' +
-          (note ? '<small>' + esc(note) + "</small>" : "") + "</div>";
+      const fmt = (n) => typeof n === "number" ? n.toLocaleString("en") : String(n);
+      const tile = (v, label, hint) => '<div class="dsh-tile"' + (hint ? ' title="' + esc(hint) + '"' : "") + "><b>" + esc(fmt(v)) + "</b><span>" + esc(label) + "</span></div>";
+      const shortcut = (tab, n, label) => '<button type="button" class="dsh-shortcut" data-section="' + tab + '">' +
+        adminIcon(tab) + '<span><b>' + fmt(n) + '</b>' + label + '</span>' + adminIcon("next") + '</button>';
+      const bar = (n, total, label, colour) => {
+        const pct = total ? Math.min(100, n / total * 100) : 0;
+        return '<div class="dsh-bar"><div class="dsh-bar-head"><span>' + esc(label) + "</span><b>" + fmt(n) + " <small> · " + fmt(Math.floor(pct * 10) / 10) + "%</small></b></div>" +
+          '<div class="ds-bar"><i style="width:' + pct + '%;background:' + colour + '"></i></div></div>';
       };
       const card = (title, sub, body) => '<section class="dsh-card"><div class="dsh-head"><h3>' + esc(title) + "</h3>" +
         (sub ? '<span class="dsh-sub">' + esc(sub) + "</span>" : "") + "</div>" + body + "</section>";
@@ -61152,7 +61337,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             tile(num(r.feedback), "Messages received", "Everything in the Feedback queue, all time") +
             tile(num(r.reports), "Decks reported", "Moderation reports filed") +
           "</div>" +
-          '<div class="dsh-note">A reader\'s study progress is readable only by that reader and their accepted friends — the row-level security is what makes an account private, and it applies to an editor too. There is no site-wide figure for cards studied, and none is guessed at here.</div>';
+          '<div class="dsh-note">Study progress is readable only by that reader and their accepted friends. A site-wide study count is unavailable.</div>';
       }
       if (_dashRemote === null && !_dashErr && !_dashLoading) {
         _dashLoading = true;
@@ -61163,44 +61348,68 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         });
       }
 
-      items.innerHTML =
-        '<div class="dsh-wrap">' +
-          '<div class="dsh-lede">Everything Folio ships, and everything the account database will say. The content figures are read from the data files and the live overlay, so they are exact and need no network.</div>' +
+      // Keep the search and its focus intact while account and pool requests complete.
+      if (!items.querySelector(".dsh-wrap")) {
+        items.innerHTML = '<div class="dsh-wrap">' +
+          '<header class="dsh-hero"><h1>Dashboard</h1><p>' + s.live + ' live collections <span>·</span> ' + s.soon + ' coming soon</p>' +
+            '<div class="dsh-search">' + adminIcon("search") +
+              '<input type="search" autocomplete="off" id="dashSearch" placeholder="Search cards and terms" aria-label="Find a card or glossary term" />' +
+              '<div class="dsh-results"></div></div></header>' +
+          '<div class="dsh-stats"></div></div>';
+        dashSearch(items.querySelector(".dsh-wrap"));
+      }
+      const colours = ["#8798af", "#3b82f6", "#14b8a6", "#f7b938", "#fb7d62", "#9164df"];
+      let end = 0;
+      const arcs = [], legend = [];
+      [1, 2, 3, 4, 5, 0].forEach((level) => {
+        const n = s.levels[level];
+        if (!n && !level) return;
+        const start = end;
+        end += s.cards ? n / s.cards * 100 : 0;
+        arcs.push(colours[level] + " " + start + "% " + end + "%");
+        legend.push('<li><i style="background:' + colours[level] + '"></i><span>' +
+          esc(CARD_DIFFICULTY_LABELS[level] || "Unrated") + '</span><b>' + fmt(n) + '</b></li>');
+      });
+      const termsReady = dataReady("glossExtra");
+      const complete = s.loaded === s.cards && termsReady && s.places !== null;
+      const more = complete ? "" : '<button type="button" class="mini-btn" id="dshLoad"' +
+        (detailsLoading ? ' disabled>Loading…' : '>Load full statistics') + '</button>';
+      items.querySelector(".dsh-stats").innerHTML =
+          '<div class="dsh-shortcuts">' + shortcut("cards", s.cards, "Cards") + shortcut("glossary", s.gloss, "Glossary terms") +
+            shortcut("quotes", QUOTES.length, "Daily quotes") + shortcut("artefacts", ARTEFACTS.length, "Artefacts") + '</div>' +
           '<div class="dsh-grid">' +
-            card("Content", s.live + " live · " + s.soon + " coming soon",
+            card("Content", "Cards by difficulty",
+              '<div class="dsh-breakdown"><div class="dsh-ring" style="background:conic-gradient(' + arcs.join(",") + ')">' +
+                '<div class="dsh-tile"><b>' + fmt(s.cards) + '</b><span>Cards</span></div></div>' +
+                '<ul>' + legend.join("") + '</ul></div>' +
+              '<div class="dsh-tiles">' + tile(s.collections, "Collections") + tile(s.decks, "Decks") + tile(s.cardsPerDeck, "Cards per deck") + '</div>') +
+            card("Glossary", fmt(s.gloss) + " terms",
+              bar(s.gTagged, s.gloss, "Tagged", colours[1]) +
+              bar(s.gDated, s.gloss, "With dates", colours[2]) +
+              (termsReady ? bar(s.gMedia, s.gloss, "With an image or video", colours[3]) +
+                bar(s.gAtBar, s.gloss, "With at least " + GLOSS_SRC_TARGET + " sources", colours[5]) +
+                '<div class="dsh-note">' + fmt(s.gSrcTotal) + ' citations across all terms</div>'
+                : '<div class="dsh-note">Load full statistics for media and source counts.</div>')) +
+            card("Citations", fmt(s.loaded) + " of " + fmt(s.cards) + " cards loaded",
+              (s.loaded ? bar(s.srcAtBar, s.loaded, "Meeting the source target", colours[2]) +
+                '<div class="dsh-note">' + fmt(s.srcTotal) + ' citations on ' + fmt(s.srcCards) + ' loaded cards' +
+                (s.srcBlocked ? ' · ' + fmt(s.srcBlocked) + ' blocked' : '') + '</div>' +
+                '<div class="dsh-tiles">' + tile(s.media, "With media") + tile(s.abstractWords, "Background words") + tile(s.avgAbstract, "Words per card") + '</div>'
+                : '<div class="dsh-note">Load card backgrounds and sources to check citation coverage.</div>') + more) +
+            card("Atlas & games", "",
               '<div class="dsh-tiles">' +
-                tile(s.cards, "Cards", "Every card in the collection tree") +
-                tile(s.decks, "Decks", "Leaf decks that can hold cards") +
-                tile(s.collections, "Collections") +
-                tile(s.cardsPerDeck, "Cards per deck", "Average across every leaf deck") +
-                tile(s.phrasings, "Question phrasings", "Every way a card can be asked") +
-                tile(s.abstractWords.toLocaleString(), "Words of background", "Across every card's abstract") +
-                tile(s.avgAbstract, "Words per card", "The house target is about 300") +
-                tile(s.media, "Cards with a picture or clip") +
+                tile(s.places === null ? "—" : s.places, "Places described") +
+                tile(dataReady("truefalse") ? s.tfPool : "—", "True or False") +
+                tile(dataReady("quotegame") ? s.quotePool : "—", "Who said it?") +
+                tile(s.phrasings, "Questions") +
+              "</div>" + bar(s.tagged, s.cards, "Cards with tags", colours[1])) +
+            card("People & sharing", "Account database", remoteBody) +
+            card("This device", "",
+              '<div class="dsh-tiles">' +
+                tile(s.overlay, "Local edits") + tile(s.localDecks, "Community decks") +
+                tile(d.tz || "—", "Time zone") + tile(d.locale || "—", "Browser language") +
               "</div>") +
-            card("Glossary", s.gloss + " terms",
-              '<div class="dsh-tiles">' +
-                tile(s.gloss, "Terms") +
-                tile(s.gDated, "With a date line") +
-                tile(s.gTagged, "Tagged") +
-                tile(s.gMedia, "With a picture or clip") +
-              "</div>" +
-              bar(s.gAtBar, s.gloss, "Terms at the " + GLOSS_SRC_TARGET + "-source bar", s.gSrcTotal + " citations in all")) +
-            card("Citations", s.srcTotal + " on cards, " + s.gSrcTotal + " on terms",
-              bar(s.srcAtBar, s.cards, "Cards at their source bar (5–9, by difficulty)",
-                s.srcCards + " cards carry at least one source" + (s.srcBlocked ? " · " + s.srcBlocked + " marked blocked" : "")) +
-              bar(s.tagged, s.cards, "Cards with categorising tags", "Tags are what Multiple Choice draws its wrong answers from")) +
-            card("Atlas & games", s.places + " places described",
-              '<div class="dsh-tiles">' +
-                tile(s.places, "Places described", "Entries in countries.js — present-day and historical") +
-                tile(s.tfPool, "True-or-False statements") +
-                tile(s.quotePool, "Quotations") +
-              "</div>") +
-            card("Translations", MULTILANG ? "Live" : "Held — the site ships in English",
-              '<div class="dsh-langs">' + langRows + "</div>" +
-              '<div class="dsh-note">Counted against ' + s.cards + " cards and " + s.gloss + " terms. Everything written since the English-only gate went up is English alone, so the nine move together and none is behind the others.</div>") +
-            card("People & sharing", "From the account database", remoteBody) +
-            card("Delivery", d.entries + " files fetched on this page",
+            card("Delivery", d.entries + (d.entries === 1 ? " file" : " files") + " requested",
               '<div class="dsh-tiles">' +
                 tile(fmtBytes(d.encoded), "Sent over the wire", "Compressed size of everything this page asked for") +
                 tile(fmtBytes(d.transfer), "Actually transferred", "0 for a file the browser or the service worker already had") +
@@ -61214,16 +61423,19 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                 '<span class="df-b">' + esc(fmtBytes(f.b)) + "</span>" +
                 '<span class="df-t">' + (f.t ? esc(fmtBytes(f.t)) : "cached") + "</span>" +
                 '<span class="df-ms">' + f.ms + " ms</span></div>").join("") + "</div>" : "") +
-              '<div class="dsh-note">Measured on this page load through the browser\'s own Resource Timing, so it is what a reader on this machine really paid rather than what the files weigh on disk. A row reading <b>cached</b> cost nothing this time. Where readers connect FROM is deliberately not collected and is not guessed at.</div>') +
-            card("This device", s.overlay + " edits not yet in the files",
-              '<div class="dsh-tiles">' +
-                tile(s.overlay, "Live edits", "Card, glossary and tree changes readers already see, but not yet baked into the data files") +
-                tile(s.localDecks, "Community decks here", "Decks written or installed on this device") +
-                tile(d.tz || "—", "This machine's time zone", "Used for the day boundary; never sent anywhere") +
-                tile(d.locale || "—", "Browser language") +
-              "</div>") +
-          "</div>" +
-        "</div>";
+              '<div class="dsh-note">Measured by this browser. Cached files required no transfer.</div>') +
+            card("Translations", MULTILANG ? "Live" : "English only", '<div class="dsh-langs">' + langRows + "</div>") +
+          "</div>";
+      const load = items.querySelector("#dshLoad");
+      if (load) load.addEventListener("click", async () => {
+        detailsLoading = load.disabled = true;
+        load.textContent = "Loading…";
+        const ok = await Promise.all([ensureCardExtra([...BASE_CARD_IDS]), ensureData("glossExtra"), ensureData("atlas2prose")]);
+        detailsLoading = false;
+        if (!root.isConnected || adminState.tab !== "dashboard") return;
+        adminRenderDashboard();
+        if (!ok.every(Boolean)) toast("Some statistics are unavailable. Try again when online.");
+      });
       const retry = items.querySelector("#dshRetry");
       if (retry) retry.addEventListener("click", () => { _dashErr = ""; adminRenderDashboard(); });
     }
@@ -61387,6 +61599,44 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       saveAdminEdits();
       return null;
     }
+    // Keep filters through each pool's edit/revert redraws. The filter only hides rows,
+    // leaving their original keys, order, counts and in-progress forms intact.
+    let poolFilter = "";
+    function adminPoolTools(items, label, help) {
+      const list = items.querySelector(".q-list");
+      if (!list) return;
+      const intro = items.querySelector(".tl-intro");
+      const details = document.createElement("details");
+      details.className = "pool-help";
+      details.innerHTML = "<summary>" + esc(help) + "</summary>";
+      intro.replaceWith(details);
+      details.appendChild(intro);
+      const filter = document.createElement("div");
+      filter.className = "admin-search pool-search";
+      filter.innerHTML = adminIcon("search") + '<input type="search" autocomplete="off" aria-label="Search ' + label + '" placeholder="Search ' + label + '">';
+      const field = filter.querySelector("input");
+      const empty = document.createElement("p");
+      empty.className = "admin-empty";
+      empty.setAttribute("role", "status");
+      list.before(filter, empty);
+      const rows = [...list.querySelectorAll(".q-row, .a-row")];
+      function apply() {
+        poolFilter = field.value;
+        const q = poolFilter.trim().toLowerCase();
+        let count = 0;
+        rows.forEach((row) => {
+          row.hidden = !!q && !row.querySelector(".q-main, .a-main").textContent.toLowerCase().includes(q);
+          if (!row.hidden) count++;
+        });
+        empty.hidden = !q || count > 0 || !!list.querySelector(".q-form");
+        empty.textContent = empty.hidden ? "" : "No matching " + label + ".";
+      }
+      field.value = poolFilter;
+      field.addEventListener("input", apply);
+      apply();
+      const form = items.querySelector("#qForm, #aForm");
+      if (form) form.scrollIntoView({ block: "start" });
+    }
     function whoSaidAdminHTML() {
       const all = window.QUOTEGAME || [], off = (ADMIN_EDITS && ADMIN_EDITS.whosaidOff) || {}, ed = (ADMIN_EDITS && ADMIN_EDITS.whosaid) || {};
       const live = all.filter((x) => !off[x.q]).length;
@@ -61415,6 +61665,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (countEl) countEl.textContent = n + (n === 1 ? " quotation" : " quotations") + " in play";
       if (!items) return;
       items.innerHTML = '<div class="q-page">' + whoSaidAdminHTML() + "</div>";
+      adminPoolTools(items, "quotations", "How the game uses these quotations");
       items.querySelectorAll("[data-wsoff]").forEach((b) => b.addEventListener("click", () => {
         const q = b.dataset.wsoff, off = ADMIN_EDITS.whosaidOff || (ADMIN_EDITS.whosaidOff = {});
         if (off[q]) delete off[q]; else off[q] = true;
@@ -61503,6 +61754,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (countEl) countEl.textContent = n + (n === 1 ? " statement" : " statements") + " in play";
       if (!items) return;
       items.innerHTML = '<div class="q-page">' + tfAdminHTML() + "</div>";
+      adminPoolTools(items, "statements", "How the game uses these statements");
       wireTfAdmin(items);
     }
     /* ADMIN → MINIGAMES (2026-11-28, on request: "each minigame's questions and answers should be editable in the Admin edit
@@ -61579,7 +61831,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const keys = Object.keys(GAME_NAMES);
       if (keys.indexOf(_gmPick) < 0) _gmPick = keys[0];
       const g = _gmPick, spec = GAME_EDIT_SPECS[g], name = GAME_NAMES[g][0];
-      const picker = '<div class="gm-pick" role="tablist" aria-label="Choose a minigame">' + keys.map((k) =>
+      const picker = '<select class="gm-select af-input af-sel" aria-label="Choose a minigame">' + keys.map((k) =>
+        '<option value="' + k + '"' + (k === g ? " selected" : "") + '>' + esc(GAME_NAMES[k][0]) + (gameDormant(k) ? " (dormant)" : "") + '</option>'
+      ).join("") + '</select><div class="gm-pick" role="group" aria-label="Choose a minigame">' + keys.map((k) =>
         '<button type="button" class="mini-btn gm-pick-btn' + (k === g ? " on" : "") + '" data-gmpick="' + k + '" aria-pressed="' + (k === g) + '">' +
           esc(GAME_NAMES[k][0]) + (gameDormant(k) ? ' <span class="q-pill q-noorig">dormant</span>' : "") + "</button>").join("") + "</div>";
       let body;
@@ -61615,8 +61869,11 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           }).join("") + "</div>";
       }
       items.innerHTML = '<div class="q-page"><div class="ws-admin gm-admin">' + picker + body + "</div></div>";
-      items.querySelectorAll("[data-gmpick]").forEach((b) => b.addEventListener("click", () => { _gmPick = b.dataset.gmpick; _gmEditing = null; adminRenderGames(); }));
-      items.querySelectorAll("[data-gmgo]").forEach((b) => b.addEventListener("click", () => { adminState.tab = b.dataset.gmgo; saveAdminUI(); adminRefresh(); }));
+      const pick = (key) => { _gmPick = key; _gmEditing = null; poolFilter = ""; adminRenderGames(); };
+      items.querySelector(".gm-select").addEventListener("change", (e) => pick(e.target.value));
+      items.querySelectorAll("[data-gmpick]").forEach((b) => b.addEventListener("click", () => pick(b.dataset.gmpick)));
+      adminPoolTools(items, "questions or answers", "How changes affect this game");
+      items.querySelectorAll("[data-gmgo]").forEach((b) => b.addEventListener("click", () => { openSection(b.dataset.gmgo); }));
       if (!spec) return;
       items.querySelectorAll("[data-gmadd]").forEach((b) => b.addEventListener("click", () => { _gmEditing = "+new"; adminRenderGames(); }));
       items.querySelectorAll("[data-gmedit]").forEach((b) => b.addEventListener("click", () => {
@@ -61734,6 +61991,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<div class="q-list">' + (rows.length ? rows.map(row).join("") : '<div class="tl-empty">No quotes in the pool.</div>') + "</div>" +
         "</div>";
 
+      adminPoolTools(items, "quotes or authors", "How daily quotes are scheduled");
       items.querySelectorAll("[data-qopen]").forEach((b) => b.addEventListener("click", () => {
         _qEditing = _qEditing === b.dataset.qopen ? null : b.dataset.qopen;
         adminRenderQuotes();
@@ -61907,6 +62165,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           '<div class="q-list a-list">' + (rows.length ? rows.map(row).join("") : '<div class="tl-empty">No artefacts yet — a chest will say so rather than opening on nothing.</div>') + "</div>" +
         "</div>";
 
+      adminPoolTools(items, "artefacts", "How chests award artefacts");
       items.querySelectorAll("[data-aopen]").forEach((b) => b.addEventListener("click", () => {
         _aEditing = _aEditing === b.dataset.aopen ? null : b.dataset.aopen;
         adminRenderArtefacts();
@@ -62015,9 +62274,25 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
 
     function adminRefresh() {
-      root.querySelectorAll(".admin-tab").forEach((t) => t.classList.toggle("active", t.dataset.atab === adminState.tab));
+      root.querySelectorAll(".admin-tab").forEach((t) => {
+        const active = t.dataset.atab === adminState.tab;
+        t.classList.toggle("active", active);
+        if (active) t.setAttribute("aria-current", "page"); else t.removeAttribute("aria-current");
+      });
+      const title = root.querySelector(".admin-tab.active").title;
+      root.querySelector(".admin-section-title").textContent = title;
+      root.querySelector(".admin-brand span").textContent = adminState.tab === "dashboard" ? "Admin" : title;
+      back.querySelector("span").textContent = title;
+      adminEl.dataset.section = adminState.tab;
+      adminEl.classList.toggle("split-mode", adminState.tab === "cards" || adminState.tab === "glossary");
+      root.querySelector(".admin-tree-title").textContent = adminState.tab === "cards" ? "Decks" : "Tags";
+      if (adminState.tab !== "cards") { adminState.selected.clear(); adminRenderSelectionBar(); }
+      saveAdminUI();
       const feedback = adminState.tab === "feedback", cards = adminState.tab === "cards", dash = adminState.tab === "dashboard", tfTab = adminState.tab === "truefalse", wsTab = adminState.tab === "whosaid", gmTab = adminState.tab === "games", quotes = adminState.tab === "quotes" || tfTab || wsTab || gmTab, artefacts = adminState.tab === "artefacts";
-      const admEl = root.querySelector(".admin"); if (admEl) { admEl.classList.toggle("feedback-mode", feedback); admEl.classList.toggle("dash-mode", dash); admEl.classList.toggle("quotes-mode", quotes); admEl.classList.toggle("artefacts-mode", artefacts); }
+      adminEl.classList.toggle("feedback-mode", feedback);
+      adminEl.classList.toggle("dash-mode", dash);
+      adminEl.classList.toggle("quotes-mode", quotes);
+      adminEl.classList.toggle("artefacts-mode", artefacts);
       // the feedback branch returns before adminRenderList(), which owns this class — clear it here or the
       // glossary tab's column divider lingers as a stray vertical line over those pages
       { const al = root.querySelector(".admin-list"); if (al) al.classList.toggle("gloss-cols", adminState.tab === "glossary"); }
@@ -62028,24 +62303,23 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           if (r.every(Boolean) && root.isConnected && current.name === "admin" && ["dashboard", "truefalse", "whosaid"].includes(adminState.tab)) adminRefresh();
         });
         if (tfTab || wsTab) {
-          adminState.selected.clear();
           const li = root.querySelector("#adminListItems"), ce = root.querySelector("#adminListCount");
           if (ce) ce.textContent = "";
           if (li) li.innerHTML = '<div class="data-loading" role="status" aria-live="polite"><span class="dl-globe" aria-hidden="true"></span><strong>Loading the pool</strong></div>';
           return;
         }
       }
-      if (dash) { adminState.selected.clear(); adminRenderDashboard(); return; }
-      if (tfTab) { adminState.selected.clear(); adminRenderTrueFalse(); return; }
-      if (wsTab) { adminState.selected.clear(); adminRenderWhoSaid(); return; }
-      if (gmTab) { adminState.selected.clear(); adminRenderGames(); return; }
-      if (quotes) { adminState.selected.clear(); adminRenderQuotes(); return; }
-      if (artefacts) { adminState.selected.clear(); adminRenderArtefacts(); return; }
-      if (feedback) { adminState.selected.clear(); adminRenderFeedback(); return; }
-      search.placeholder = cards ? "Search cards by title, id, hanzi…" : "Search glossary terms…";
+      if (dash) { adminRenderDashboard(); return; }
+      if (tfTab) { adminRenderTrueFalse(); return; }
+      if (wsTab) { adminRenderWhoSaid(); return; }
+      if (gmTab) { adminRenderGames(); return; }
+      if (quotes) { adminRenderQuotes(); return; }
+      if (artefacts) { adminRenderArtefacts(); return; }
+      if (feedback) { adminRenderFeedback(); return; }
+      search.placeholder = cards ? "Search cards or IDs" : "Search glossary terms";
+      search.setAttribute("aria-label", search.placeholder);
       const tools = root.querySelector(".alt-right:not(.alt-right-gloss)"); if (tools) tools.style.display = cards ? "" : "none";
       const gtools = root.querySelector(".alt-right-gloss"); if (gtools) gtools.style.display = adminState.tab === "glossary" ? "" : "none";
-      if (!cards) adminState.selected.clear();
       adminUpdateCount();
       adminRenderTree();
       adminRenderList();
