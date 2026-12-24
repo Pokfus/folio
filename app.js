@@ -1245,7 +1245,9 @@
     "cnh-940": ["Republic"], "cnh-947": ["Li_Yu_(Southern_Tang)", "Taiga"], "cnh-948": ["Water"], "cnh-950": ["Taste"],
     "cnh-951": ["Colophon_(publishing)"], "cnh-954": ["Book_of_Han"], "cnh-955": ["Jin_dynasty_(266–420)"],
     "cnh-957": ["Greek_altar"], "cnh-959": ["Embassy"], "cnh-965": ["Taste"], "cnh-966": ["Order_of_Assassins"],
-    "cnh-969": ["Somatosensory_system"], "cnh-970": ["Silk", "Coinage"], "cnh-975": ["KV5"],
+    "cnh-969": ["Somatosensory_system"], "cnh-970": ["Silk", "Coinage"], "cnh-971": ["Impressment"],
+    "cnh-972": ["Historiē", "Water"], "cnh-975": ["KV5"], "cnh-977": ["Historiē"], "cnh-978": ["Liber"],
+    "cnh-986": ["Shang_dynasty"], "cnh-988": ["Earth", "Jade"], "cnh-996": ["Oracle"], "cnh-997": ["Academy"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];

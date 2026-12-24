@@ -1389,82 +1389,106 @@ January 1917 (`cnh-586`, `cnh-588`); Lu Xun's "Diary of a Madman" 1918 (`cnh-589
 
 | event | the collection says | source |
 |---|---|---|
-| the Three-Self manifesto / the preparatory committee / renamed | July 1950 / April 1951 / 1954 | the CUHK introduction to Wu Yaozong's works (`cnh-901`) |
-| folk religion's public revival / the heritage programme | 1978 / 2004 | You 2020 (`cnh-902`) |
-| the four tones: the language of the rhyme books / the Sui rhyme books | c. 500 – 600 CE / 581 – 618 CE | Karlgren 1923; a PLOS study (`cnh-903`) |
-| the six categories defined | c. 100 CE | Bottéro and Harbsmeier (`cnh-904`) |
-| the Stone Drums: dated / found / first attested / taken north | c. 500 – 400 BCE / c. 600 CE / c. 627 – 649 CE / 1126 | Wagner; Bushell (`cnh-905`) |
-| small seal script standardised / the stones set up | 221 BCE / 219 BCE | Chavannes (`cnh-906`) |
-| clerical script in office use / dominant | 221 – 206 BCE / 206 BCE – 220 CE | the card's sources (`cnh-907`) |
-| regular script in common use / matured | 220 – 420 CE / 618 – 907 CE | the Li, Han and Becker chapter (`cnh-908`) |
-| Classical Chinese fully formed / reform urged / schools switch | c. 600 – 500 BCE / 1917 / 1920 | Giles 1901 (his judgement); Wang 1927 (`cnh-909`) |
-| the *Fangyan* compiled | c. 1 – 100 CE | Chung and Han 2022 (`cnh-910`) |
-| the *Zhongyuan yinyun* completed | 1324 | Nagashima 1941 (`cnh-911`) |
-| the *Qieyun* compiled / revised / enlarged as the *Guangyun* | 601 CE / 751 CE / 1007 – 1011 | Carr (`cnh-912`) |
-| the Kangxi Dictionary ordered / completed | 1710 / 1716 | Vedal; Couling (`cnh-913`) |
-| the *Shuowen jiezi* completed / presented | c. 100 CE / 121 CE | Wylie; Couling (`cnh-914`) |
-| Latinxua: work begun / adopted / the Border Region's trials | 1928 / September 1931 / October 1940 – 1943 | the Soviet commission; Wang 2022 (`cnh-915`) |
-| simplified characters: the first table / the scheme / the second draft / withdrawn | August 1935 / January 1956 / 20 December 1977 / 24 June 1986 | the card's sources (`cnh-916`) |
-| Pinyin approved / recommended by the UN conference / the US library standard | 11 February 1958 / 1977 / 1 October 2000 | the card's sources (`cnh-917`) |
-| the *Yiwenzhi*: the Han history compiled / the collation begun | c. 54 – 92 CE / 26 BCE | Mayers; Hunter 2018 (`cnh-918`) |
-| *Three Hundred Tang Poems* compiled / first printed | c. 1763 / 1764 | Jiang Yin (`cnh-919`) |
-| the Nineteen Old Poems collected in the *Wen xuan* | c. 530 CE | the card's sources (`cnh-920`) |
-| cipai: tunes attested / the Qing handbook | 906 – 940 CE / 1715 | Jao Tsung-i; the *Yuding cipu* (`cnh-922`) |
-| the Eight Masters: their lives / Mao Kun's anthology's preface | 768 CE – 1112 / 1579 | the card's sources (`cnh-924`) |
-| the *Lienü zhuan* compiled | c. 100 – 1 BCE | Wylie (`cnh-926`) |
-| the *Soushen ji* compiled / the rebuilt text first printed | c. 300 – 350 CE / 1603 | Campany; Puglia (`cnh-927`) |
-| "the Four Great Classical Novels" attested in today's sense | 1981 | Guo 2023 (`cnh-928`) |
-| the *Water Margin* first printed / banned | c. 1500 – 1550 / 1642 | Gregory 2023 (`cnh-929`) |
-| the *Journey to the West* first printed | 1592 | the card's sources (`cnh-930`) |
-| the *Jin Ping Mei* attested / printed / preface dated | 1596 / 1610 / 1617 | Lu Xun; Tanaka (`cnh-931`) |
-| the *Dream of the Red Chamber* circulating / printed | 1759 / 1791, also dated 1792 | Lu Xun; the card's sources (`cnh-932`) |
-| the *Strange Tales*: preface / first printed | 1679 / 1766 | the Library of Congress; Lu Xun (`cnh-933`) |
-| the *Peony Pavilion* completed | 1598 | the card's sources (`cnh-934`) |
-| the *Wenxin diaolong* completed | c. 500 CE | the card's sources (`cnh-935`) |
-| bamboo and wooden slips' main use began | c. 500 – 400 BCE | Liu et al. (`cnh-936`) |
-| the Tianyi Pavilion built / made a museum | 1561 – 1566 / 1994 | Situ 2007 (`cnh-938`) |
-| "Diary of a Madman" written / printed | April 1918 / May 1918 | the card's sources (`cnh-939`) |
-| scar literature's high tide / "Scar" printed | 1977 – 1984 / 11 August 1978 | Huang 2001; the Academy of Chinese Studies (`cnh-940`) |
-| the six principles: dated / also dated | c. 400 – 500 CE / c. 500 – 600 CE | Hirth; Sernelj 2025 (`cnh-943`) |
-| the Orchid Pavilion preface written | 353 CE | the card's sources (`cnh-944`) |
-| the Four Treasures attested as a set | 986 CE | Wylie (`cnh-945`) |
-| the *Mustard Seed Garden Manual*: part 1 / parts 2 and 3 | 1679 / 1701, also dated 1687 | the card's sources (`cnh-947`) |
-| the *Night Revels*: painted / the surviving copy | c. 900 – 1000 CE / c. 1127 – 1279 | the card's sources (`cnh-949`) |
-| the Four Masters grouped | c. 1600 – 1700 | the Rijksmuseum Bulletin (`cnh-950`) |
-| the handscroll attested | c. 300 – 400 CE | the card's sources (`cnh-951`) |
-| the Xiling Seal Society founded | 1904 | the card's sources (`cnh-952`) |
-| the Mao Gong ding cast / found | c. 827 – 782 BCE / c. 1850 | the National Palace Museum; Nipponica (`cnh-953`) |
-| jade suits in use / banned / first found intact | c. 206 BCE – 220 CE / 222 CE / 1968 | the card's sources (`cnh-954`) |
-| Ding ware attested / at its best | c. 650 CE / 1111 – 1125 CE | Bushell (`cnh-955`) |
-| Longquan celadon made (dated pieces) | c. 1000 – 1450 CE | museum records (`cnh-956`) |
-| blue and white: earliest dated / the gap / kiln ban / repeated | 1351 / 1354 – 1436 / 1439 / 1448 | Tai (`cnh-957`) |
-| carved lacquer: early piece / described / dated piece | c. 1300 / 1387 / 1585 | the card's sources (`cnh-959`) |
-| huanghuali described | 1387, also dated 1388 | the Ricci Library (`cnh-961`) |
-| the Fujian tulou: first built / peak / inscribed | c. 1000 – 1300 / c. 1600 – 1950 / 2008 | the card's sources (`cnh-962`) |
-| dougong: the earliest image / the term attested / codified / the rules revised | c. 310 BCE / 616 CE / 1103 / 1734 | the card's sources (`cnh-963`) |
-| the Giant Wild Goose Pagoda: founded / rebuilt / brick casing | 652 CE / 701 – 704 CE / 1573 – 1620 | the card's sources (`cnh-964`) |
-| the *Yuanye* written / printed | 1631 / 1634 | Kotobank (`cnh-965`) |
-| the Wu Liang Shrine carved / excavated | c. 150 CE / 1786 | the card's sources (`cnh-966`) |
-| bianzhong first made / the Zeng set buried | c. 1046 – 771 BCE / c. 433 BCE | the card's sources (`cnh-967`) |
-| the pipa's name attested / music printed | c. 25 – 220 CE / 1818 | the card's sources (`cnh-968`) |
-| an early surviving qin / proclaimed / inscribed | 756 CE / 2003 / 2008 | the card's sources (`cnh-969`) |
-| Kunqu emerged / proclaimed / inscribed | c. 1300 – 1400 / 2001 / 2008 | Fu Jin (`cnh-970`) |
-| *Dingjun Mountain* filmed | 1905 | the card's sources (`cnh-972`) |
-| the Needham Question first noticed / posed in public | c. 1938 / 1944 | the Needham Research Institute; Sivin (`cnh-974`) |
-| Fangmatan: Tomb 1 / Tomb 5 / found | c. 300 – 200 BCE / 179 – 141 BCE / 1986 | the card's sources (`cnh-975`) |
-| the Mao Kun map drawn / preface / presented | c. 1425 – 1430 / 1621 / 1628 | Liang 2016 (`cnh-981`) |
-| the Dunhuang star chart dated / also dated | c. 649 – 684 CE / c. 940 CE | Bonnet-Bidaud (`cnh-982`) |
-| the Beijing observatory refitted / its instruments / removed | c. 1670 / 1673 / 1900 – 1901 | the card's sources (`cnh-983`) |
-| SN 185 appeared / last seen | 7 December 185 CE / 187 CE, also dated 186 CE | the card's sources (`cnh-984`) |
-| the Taichu calendar adopted / replaced | 104 BCE / 85 CE | the card's sources (`cnh-985`) |
-| the *Zhoubi* compiled | c. 100 BCE – 100 CE | the card's sources (`cnh-986`) |
-| the *Nine Chapters* compiled / commentary / annotated | c. 200 BCE – 50 CE / 263 CE / c. 640 CE | the card's sources (`cnh-987`) |
-| the Zhaozhou Bridge built / restored | c. 595 – 605 CE / 1952 – 1958 | the card's sources (`cnh-990`) |
-| Dujiangyan begun / inscribed | c. 256 BCE / 2000 | the card's sources (`cnh-992`) |
-| the drawloom depicted / described | 960 – 1279 CE / 1637 CE | Becker and Wagner (`cnh-994`) |
-| the *Fan Shengzhi shu* written / quoted | c. 100 – 1 BCE / c. 544 CE | the card's sources (`cnh-995`) |
-| the *Bencao gangmu* completed / printed | 1578 / 1596 | the card's sources (`cnh-998`) |
-| the *Huangdi neijing* compiled | c. 100 – 1 BCE | the card's sources (`cnh-999`) |
+| Three-Self Patriotic Movement: manifesto / founded / partner body | 28 July 1950 / 22 July – 6 August 1954, at a Beijing conference / China Christian Council, from 1980 | the card’s sources (`cnh-901`) |
+| Chinese folk religion: revival began / unesco listing | 1978, as China began its reforms / 2009, for the worship of Mazu | the card’s sources (`cnh-902`) |
+| four tones of Middle Chinese: described / in a rhyme book | Yongming era, 483 – 493 CE / the Qieyun, 601 CE | the card’s sources (`cnh-903`) |
+| Chinese character classification: best-known list | 29 January 100 CE, in the Shuowen Jiezi | the card’s sources (`cnh-904`) |
+| Stone Drums: dated / found / taken north | c. 500 – 400 BCE, by one study / c. 600 CE / after the Northern Song fell in 1127 | the card’s sources (`cnh-905`) |
+| small seal script: made official / stones set up / later record | 221 BCE, by the First Emperor / 219 BCE, on Mount Yi and Mount Tai / 9,353 entries in the Shuowen Jiezi | the card’s sources (`cnh-906`) |
+| Clerical script: in office use / dominant / famous example | 221 – 206 BCE, under the Qin / 206 BCE – 220 CE, under the Han / 148 CE, the Stone Gate Eulogy | the card’s sources (`cnh-907`) |
+| Regular script: in common use / matured | 220 – 420 CE, under the Wei and Jin / 618 – 907 CE, under the Tang | the card’s sources (`cnh-908`) |
+| Classical Chinese: model period / reform urged / schools switch | Warring States, 475 – 221 BCE / January – February 1917 / ordered 12 January 1920, from that autumn | the card’s sources (`cnh-909`) |
+| Fangyan: credited to / compiled / size | Yang Xiong (53 BCE – 18 CE) / 27 years’ work, unfinished c. 14 – 18 CE / 13 books, 675 entries | the card’s sources (`cnh-910`) |
+| Zhongyuan Yinyun: completed / rhyme groups | 1324 / 19, named in pairs of characters | the card’s sources (`cnh-911`) |
+| Qieyun: compiled / enlarged | 601 CE / as the Guangyun, 1008 or 1007 – 1011 | the card’s sources (`cnh-912`) |
+| Kangxi Dictionary: ordered / completed / arranged by / size | 7 April 1710, by the Kangxi Emperor / 1716, with a preface dated 10 May / 214 radicals, then number of strokes / 47,035 to about 49,000 characters | the card’s sources (`cnh-913`) |
+| Shuowen Jiezi: postface dated / presented / contents / arrangement | 29 January 100 CE / 19 October 121 CE, by the author’s son / 9,353 characters and 1,163 variants / 540 headings | the card’s sources (`cnh-914`) |
+| Latinxua Sin Wenz: work begun / adopted / yan’an trials | 1928, in the Soviet Union / September 1931, at Vladivostok / October 1940 – 1943, in winter schools | the card’s sources (`cnh-915`) |
+| Simplified Chinese characters: first table / scheme approved / second draft | August 1935, halted in February 1936 / 28 January 1956 / 20 December 1977, withdrawn 24 June 1986 | the card’s sources (`cnh-916`) |
+| Pinyin: approved / un approval / us libraries / made up of | 11 February 1958, by the National People’s Congress / 1977, for writing Chinese place names / 1 October 2000, in place of Wade-Giles / 26 letters and marks for four tones | the card’s sources (`cnh-917`) |
+| Yiwenzhi: collation begun / seven summaries / abridged by / totals | 26 BCE, under Liu Xiang / 7 – 1 BCE, by Liu Xin / Ban Gu, 32 – 92 CE / 38 categories, 596 authors or lineages, 13,269 rolls | the card’s sources (`cnh-918`) |
+| Three Hundred Tang Poems: compiled / first printed / contents | c. 1763, as a family school reader / 1764 / 310 poems by 77 poets | the card’s sources (`cnh-919`) |
+| Nineteen Old Poems: collected / form | c. 530 CE, in the Wen Xuan / five-character lines, 1,270 characters in all | the card’s sources (`cnh-920`) |
+| Sima Xiangru: birth / called to court / envoy missions / death | c. 179 BCE / c. 137 BCE (age c. 41–42) / c. 133 – 132 BCE, to the south-west / 117 BCE (age c. 61–62), or 118 BCE | the card’s sources (`cnh-921`) |
+| Cipai: early evidence / handbook / example | 906 – 940 CE, lyrics found at Dunhuang / 1715, with 826 tunes in 2,306 forms / ‘Like a Dream’: 33 syllables in seven lines | the card’s sources (`cnh-922`) |
+| Ma Zhiyuan: birth / famous play / death / plays | c. 1250, or c. 1260 / Late 13th century, Autumn in the Han Palace / c. 1321 (age c. 61–71), certainly by 1324 / 15 written, seven surviving | the card’s sources (`cnh-923`) |
+| Eight Masters of the Tang and Song: members lived / anthology | 768 CE – 1112 / 1579, preface to Mao Kun’s selection | the card’s sources (`cnh-924`) |
+| Peach Blossom Spring: set in / written | 376 – 396 CE, the Taiyuan reign / c. 421 CE, a modern estimate | the card’s sources (`cnh-925`) |
+| Lienü zhuan: compiled / first printed | 1st century BCE, by tradition for Emperor Cheng / with a preface of 1036 or 1063 | the card’s sources (`cnh-926`) |
+| Soushen ji: compiled / present text / size | c. 317 – 336 CE, by one study / printed in 1603, after a late Ming rebuilding / 30 scrolls at first, 464 items in 20 now | the card’s sources (`cnh-927`) |
+| Four Great Classical Novels: name first found / state editions / in today’s sense | 14 February 1919, for four other books / 1952 – 1954 / By 1981, in a scholar’s book | the card’s sources (`cnh-928`) |
+| Water Margin: first printed / banned / heroes | c. 1500 – 1550, for readers near the court / 1642, as a manual for bandits / 108 outlaws led by Song Jiang | the card’s sources (`cnh-929`) |
+| Journey to the West: real journey / whole novel out | 629 – 645 CE / 1592, Nanjing, in 100 chapters | the card’s sources (`cnh-930`) |
+| Jin Ping Mei: in manuscript / preface dated | Perhaps by 24 September 1596 / 28 December 1617 – 25 January 1618 | the card’s sources (`cnh-931`) |
+| Dream of the Red Chamber: in manuscript / author’s death / first printed | From 1754, about 80 chapters / 1763 or 1764, unfinished / 27 December 1791 preface; 120 chapters | the card’s sources (`cnh-932`) |
+| Strange Tales from a Chinese Studio: preface dated / author’s death / first printed / full count | Spring 1679 / 25 February 1715, before it was printed / 1766, with 431 stories / 491 stories by one count, 499 by another | the card’s sources (`cnh-933`) |
+| Peony Pavilion: author / preface dated | Tang Xianzu, 1550–1616 / Autumn 1598 | the card’s sources (`cnh-934`) |
+| Wenxin Diaolong: completed / oldest print / length | c. 500 CE, by one estimate / 1355 / 50 chapters | the card’s sources (`cnh-935`) |
+| Bamboo and wooden slips: main use began / oldest yet found / paper at court / usual length | c. 450 BCE / c. 433 BCE, in a marquis’s tomb / 105 CE, offered by Cai Lun / 23 – 24 cm (9 – 9.5 in) near Dunhuang | the card’s sources (`cnh-936`) |
+| Wang Yuanlu: birth / found cave / sold scrolls / death | c. 1849 / 22 June 1900 (age c. 50–51) / 29 May 1907 to Stein, 1908 to Pelliot / 3 June 1931 (age c. 81–82) | the card’s sources (`cnh-937`) |
+| Tianyi Pavilion: built / worst theft / made a museum | 1561 – 1566 / 1914, almost half its best titles / 1994 | the card’s sources (`cnh-938`) |
+| Diary of a Madman: written / printed | April 1918, the date at its close / 15 May 1918 | the card’s sources (`cnh-939`) |
+| Scar literature: early story / name story / term first used / gave way to | November 1977, The Class Teacher / 11 August 1978, The Scar / 2 September 1978, at a magazine’s seminar / ‘Reflective literature’, by the early 1980s | the card’s sources (`cnh-940`) |
+| Hu Feng: birth / report / arrest / death | 2 November 1902 / July 1954 (age 51) / 18 May 1955 (age 52), freed 1978 or 1979 / 8 June 1985 (age 82) | the card’s sources (`cnh-941`) |
+| Arthur Waley: birth / british museum / first big book / death | 19 August 1889 (16 August in his obituary) / 1913 – 1929 / 1918 (age 28–29) / 27 June 1966 (age 76) | the card’s sources (`cnh-942`) |
+| Six principles of Chinese painting: earlier dating / later dating / ranking | c. 490 – 500 CE, under the Southern Qi / c. 502 – 519 CE, under the Liang / 27 painters in six classes | the card’s sources (`cnh-943`) |
+| Lantingji Xu: gathering / poems | 22 April 353 CE / 37 or 41, by 26 poets | the card’s sources (`cnh-944`) |
+| Four Treasures of the Study: first book / name first found | Ninth month of 986 CE / A poem by Mei Yaochen, d. 1060 | the card’s sources (`cnh-945`) |
+| Wu Daozi: birth / at court / jialing mural / death | c. 685 – 690 CE / c. 720 – 750 CE / c. 750 CE (age c. 60–65) / c. 758 – 760 CE (age c. 68–75) | the card’s sources (`cnh-946`) |
+| Mustard Seed Garden Manual of Painting: part 1 / parts 2 and 3 | 1679, on landscape / 1701, or 1687 in one account | the card’s sources (`cnh-947`) |
+| Huang Quan: birth / six cranes mural / at court / death | c. 900 CE, or 903 CE / 944 CE (age c. 40–44) / To 965 CE, for the rulers of Shu / 965 CE (age c. 61–65) | the card’s sources (`cnh-948`) |
+| Night Revels of Han Xizai: original / surviving copy | c. 900 – 1000 CE, by Gu Hongzhong / c. 1127 – 1279, by one curator’s view | the card’s sources (`cnh-949`) |
+| Four Masters of the Yuan dynasty: lives / famous scroll | 1269 – 1385, first birth to last death / Huang’s Fuchun Mountains, c. 1347 – 1350 | the card’s sources (`cnh-950`) |
+| Handscroll: painted since / usual height | At least c. 300 – 400 CE / 23 – 36 cm (9 – 14 in) | the card’s sources (`cnh-951`) |
+| Xiling Seal Society: founded / first president | 1904, in late autumn by its own story / Wu Changshuo, elected in 1913 | the card’s sources (`cnh-952`) |
+| Mao Gong ding: cast / found / size / inscription | c. 827 – 782 BCE, under King Xuan / c. 1850, known by 1852 / 53.8 cm (21.2 in) high, 34.7 kg (76.5 lb) / 497 characters by one count, 499 by another | the card’s sources (`cnh-953`) |
+| Jade burial suit: in use / forbidden / found intact | 206 BCE – 220 CE, in the Han dynasty / 24 November 222 CE, for the Wei emperor’s own tomb / 22 May 1968, by one account | the card’s sources (`cnh-954`) |
+| Ding ware: made / most admired | c. 800 – 1300 CE, late Tang to Yuan / 1111 – 1125 CE, by a guide of 1387 | the card’s sources (`cnh-955`) |
+| Longquan celadon: dated pieces / shipwreck / unesco listing | c. 1000 – 1450, Northern Song to early Ming / 1323, over 12,000 pieces aboard, by one count / 28 September – 2 October 2009 session | the card’s sources (`cnh-956`) |
+| Blue and white pottery: early trial / dated vases / private kiln ban | c. 825 – 850 CE, stoneware from Henan / 26 April 1351, by one reading / 1 January 1439, repeated 22 January 1448 | the card’s sources (`cnh-957`) |
+| François Xavier d'Entrecolles: birth / in china / two letters / death | 25 February 1663, or 1664 / from 24 June 1699 / 1 September 1712 (age 47–49); 25 January 1722 / 2 July 1741 (age 76–78) | the card’s sources (`cnh-958`) |
+| Carved lacquer: forerunner / gifts to japan | c. 700 – 900 CE, scraped designs on leather armour / 1403, 1406 and 1407, from the Yongle emperor | the card’s sources (`cnh-959`) |
+| Chinese embroidery: early finds / tang giant / heritage list | before 221 BCE, silks in a Chu tomb / c. 700 – 800 CE, Buddhist hanging 2.41 metres high / 20 May 2006, with the four famous styles | the card’s sources (`cnh-960`) |
+| Huanghuali: early account / full name / in the wild | 3 April 1387, as huali, in a collectors’ guide / 1735, in the records of the Qing court / 2025, about 30 mature trees left on Hainan | the card’s sources (`cnh-961`) |
+| Fujian tulou: first built / earliest record / world heritage | c. 1000 – 1300, by the official claim / 1558, according to one architect / 6 July 2008, for 46 buildings | the card’s sources (`cnh-962`) |
+| dougong: earliest image / first written / song rules / qing rules | c. 310 BCE, on a bronze table base / 616 CE, in a Buddhist scripture / 1103, in the Yingzao fashi / 1734, in a new building manual | the card’s sources (`cnh-963`) |
+| Giant Wild Goose Pagoda: founded / rebuilt / brick casing / size | 652 CE, planned in the third lunar month / 701 – 704 CE / 1573 – 1620 / Seven storeys, c. 64.5 m (212 ft) | the card’s sources (`cnh-964`) |
+| Yuanye: written / printed | 1631, the year of the author’s preface / 1634, or 1635 by some accounts | the card’s sources (`cnh-965`) |
+| Wu Liang Shrine: carved / honours / dug out | c. 150 CE, the traditional date / Wu Liang, who died on 4 July 151 CE / autumn 1786, by Huang Yi | the card’s sources (`cnh-966`) |
+| Bianzhong: first made / great set buried / great set dug up | c. 1046 – 771 BCE, the Western Zhou / in or soon after 433 BCE / from 11 May 1978, 65 bells | the card’s sources (`cnh-967`) |
+| Pipa: name explained / famous poem / music printed | 25 – 220 CE, in an Eastern Han dictionary / autumn 816 CE, by Bai Juyi / 1818, the first pipa anthology | the card’s sources (`cnh-968`) |
+| Guqin: early form / proclaimed / on unesco’s list / strings | c. 433 BCE, short, with ten strings / 7 November 2003, by UNESCO / 4 November 2008 / Seven, over 13 small studs | the card’s sources (`cnh-969`) |
+| Kunqu: new style / proclaimed / on unesco’s list | 1500s, shaped by Wei Liangfu / 18 May 2001, by UNESCO / 4 November 2008 | the card’s sources (`cnh-970`) |
+| Mei Lanfang: birth / stage debut / new york opening / death | 22 October 1894 / 17 August 1904 (age 9) / 17 February 1930 (age 35) / 8 August 1961 (age 66) | the card’s sources (`cnh-971`) |
+| Dingjun Mountain: filmed / first showing | 1905, three scenes of an opera / 28 December 1905, by one account | the card’s sources (`cnh-972`) |
+| Four Great Inventions: list of three / paper added / chinese name | October 1620, by Francis Bacon / 1893, by Joseph Edkins / 1930, coined by Xiang Da | the card’s sources (`cnh-973`) |
+| Needham Question: first noticed / wartime talk / classic wording | c. 1938, by one account / At a meeting of 24 – 25 October 1944 / 1964, in an essay | the card’s sources (`cnh-974`) |
+| Fangmatan: tomb 1 / tomb 5 / found | c. 300 BCE or 239 BCE, disputed / 179 – 141 BCE / April 1986, by forestry workers | the card’s sources (`cnh-975`) |
+| woodblock printing: likely began / oldest dated / classics printed | c. 600 – 700 CE / 11 May 868 CE, the Diamond Sutra / 932 – 953 CE, under Feng Dao | the card’s sources (`cnh-976`) |
+| Hua Sui: birth / first book / death | 1439 / 1490 (age 50–51) / 1513 (age 73–74) | the card’s sources (`cnh-977`) |
+| gunpowder: early warning / fire arrows / oldest recipes | c. 800 – 900 CE, in a Daoist book / Shown at court in 969 CE, by later accounts / 1044, in a Song war manual | the card’s sources (`cnh-978`) |
+| Heilongjiang hand cannon: likely made / found / size | c. 1288 / July 1970 / 34 cm long, 3.5 kg, bore 2.6 cm | the card’s sources (`cnh-979`) |
+| compass: grave manual / iron fish / needle on silk / at sea | 1041, gives the needle’s bearing / 1044, floats with its head to the south / c. 1088, described by Shen Kuo / 1119, in a book by Zhu Yu | the card’s sources (`cnh-980`) |
+| Mao Kun map: original drawn / book’s preface / to the throne | c. 1425 – 1430, by one estimate / 1621 / 1628, as part of the Wubei zhi | the card’s sources (`cnh-981`) |
+| Dunhuang Star Chart: made / also dated / taken away / stars | c. 649 – 684 CE, by one study / c. 705 – 710 CE or c. 940 CE / 1907, by Aurel Stein / 1,339 in 257 groups, by one count | the card’s sources (`cnh-982`) |
+| Beijing Ancient Observatory: platform / six instruments / looted / returned | 1442, brick, 14 metres (46 ft) high / 1669 – 1673, under Ferdinand Verbiest / 1900, by French and German troops / 1902 from France, 14 April 1921 from Germany | the card’s sources (`cnh-983`) |
+| SN 185: appeared / vanished / likely remains | 7 December 185 CE / Probably 24 July – 23 August 187 CE / The gas shell RCW 86 | the card’s sources (`cnh-984`) |
+| Taichu calendar: counts from / adopted / replaced / average month | 25 December 105 BCE, new moon and winter solstice / 21 June – 20 July 104 BCE, the fifth month / 85 CE, by the Sifen calendar / 29 43/81 days, about 29.53 | the card’s sources (`cnh-985`) |
+| Zhoubi Suanjing: compiled / oldest notes / known for | c. 100 BCE – 100 CE, by one estimate / c. 200 – 300 CE, by Zhao Shuang / A right triangle with sides 3, 4 and 5 | the card’s sources (`cnh-986`) |
+| Nine Chapters on the Mathematical Art: compiled / liu hui’s notes / contents | c. 200 BCE – 50 CE, date disputed / 263 CE, by a later history / 246 problems, with answers and rules | the card’s sources (`cnh-987`) |
+| Zhu Shijie: life / first book / masterpiece | Dates unrecorded; one estimate is 1249 – 1314 / 1299, an introduction for beginners / 1303, Jade Mirror of the Four Unknowns | the card’s sources (`cnh-988`) |
+| Ma Jun: active / famous chariot | Under Wei, 220 – 265 CE; life dates unrecorded / 235 CE, or within 233 – 237 CE | the card’s sources (`cnh-989`) |
+| Zhaozhou Bridge: built / restored / main span | c. 595 – 605 CE / 1952 – 1958 / c. 37 m (121 ft), rising only c. 7.2 m | the card’s sources (`cnh-990`) |
+| Ximen Bao: marquis served / credited with | Wen of Wei, reigned 445–396 or 424–387 BCE / 12 canals, though some credit Shi Qi | the card’s sources (`cnh-991`) |
+| Dujiangyan: built / world heritage / land watered | c. 256 BCE, credited to Li Bing / Listed 29 November 2000, with Mount Qingcheng / 756,000 hectares, in a study of 2022 | the card’s sources (`cnh-992`) |
+| Du Shi: governor / death | 31 – 38 CE, of Nanyang / 38 CE, in poverty | the card’s sources (`cnh-993`) |
+| Drawloom: pattern looms / described / replaced | c. 150 – 100 BCE, oldest models, from a tomb / Early summer 1637, in a book on crafts / Early 1900s, by Jacquard looms | the card’s sources (`cnh-994`) |
+| Fan Shengzhi shu: written / quoted / length | Late 1st century BCE / c. 533 – 544 CE, in the Qimin yaoshu / 18 sections, now lost | the card’s sources (`cnh-995`) |
+| Traditional Chinese medicine: name in english / state colleges / who chapter | ‘Traditional Chinese Medicine’ first appeared in 1955 / First four opened in 1956 / Adopted 25 May 2019, in force 1 January 2022 | the card’s sources (`cnh-996`) |
+| Acupuncture: early texts / bronze figures / unesco heritage | Buried in 168 BCE, moxibustion without needling / Cast in 1027 by Wang Weiyi / Listed on 16 November 2010 | the card’s sources (`cnh-997`) |
+| Bencao Gangmu: finished / first printing / world register / contents | First draft in 1578 / Nanjing, 1590, 1593 or 1596; sources differ / UNESCO Memory of the World, 25 May 2011 / 52 scrolls, 1,892 drugs, 11,096 prescriptions | the card’s sources (`cnh-998`) |
+| Huangdi Neijing: compiled / key edition / world register | c. 100 – 1 BCE, probably, from older texts / Wang Bing’s, 762 CE / UNESCO Memory of the World, 25 May 2011 | the card’s sources (`cnh-999`) |
+| Tu Youyou: birth / malaria project / sample 191 / nobel prize | 30 December 1930 / Headed her institute’s group from January 1969 / 4 October 1971 (age 40) / 10 December 2015 (age 84) | the card’s sources (`cnh-1000`) |
 
 ## Chronology pins
 

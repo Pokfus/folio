@@ -24781,7 +24781,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Yuanye": "written 1631, printed 1634",
 "Wu_Liang_Shrine": "c. 150 CE",
 "Bianzhong": "c. 1046 BCE – present",
-"Pipa": "25 – 220 CE (name attested) – present"
+"Pipa": "25 – 220 CE (name attested) – present",
+"Giant_Wild_Goose_Pagoda": "652 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
