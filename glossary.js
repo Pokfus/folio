@@ -21893,13 +21893,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "City_Beautiful_movement": "1890s–1920s",
 "How_the_Other_Half_Lives": "1890",
 "Jacob_Riis": "1849–1914",
-"Metropolitan_Board_of_Health": "1866",
+"Metropolitan_Board_of_Health": "1866–1870",
 "Home_Insurance_Building": "1885–1931",
 "Chinese_Exclusion_Act": "1882–1943",
 "Los_Angeles_Chinese_massacre_of_1871": "1871",
 "American_Protective_Association": "1887–1911",
 "The_Forward": "from 1897",
-"Farmers'_Alliance": "1877–1890s",
+"Farmers'_Alliance": "1870s–1890s",
 "Populist_Party_(United_States)": "1891–1908",
 "Free_silver": "1870s–1900",
 "William_Jennings_Bryan": "1860–1925",
@@ -24714,7 +24714,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Nanjing_Massacre": "13 December 1937 – February 1938",
 "Sino-Soviet_split": "1956–1989",
 "Italian_Americans": "from the 1880s",
-"American_Federation_of_Labor": "1886–1955"
+"American_Federation_of_Labor": "1886–1955",
+"Streetcar_suburb": "1888–1928",
+"Populism_in_the_United_States": "1880s–1890s"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
