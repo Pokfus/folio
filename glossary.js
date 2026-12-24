@@ -24875,7 +24875,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Old_Coptic": "1st–4th century CE",
 "Coptic_alphabet": "from the 2nd–3rd century CE",
 "Late_Egyptian": "c. 1450 – 600 BCE",
-"Decipherment_of_ancient_Egyptian_scripts": "1799 – 1824 CE"
+"Decipherment_of_ancient_Egyptian_scripts": "1799 – 1824 CE",
+"Presidency_of_Richard_Nixon": "1969–1974",
+"Vietnamization": "1969–1973"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47963,7 +47965,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Long,_hot_summer_of_1967": ["event","history","civil rights","united states"],
 "Kerner_Commission": ["institution","history","civil rights","united states"],
 "Presidency_of_Richard_Nixon": ["era","history","politics","united states"],
-"Vietnamization": ["concept","history","vietnam war","united states"],
+"Vietnamization": ["history","vietnam war","united states","concept"],
 "My_Lai_massacre": ["event","history","vietnam war","united states"],
 "Kent_State_shootings": ["event","history","vietnam war","united states"],
 "Pentagon_Papers": ["text","history","vietnam war","united states"],
