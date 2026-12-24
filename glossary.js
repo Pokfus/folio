@@ -16716,7 +16716,10 @@ window.GLOSSARY = {
 "Rock-cut_temple": "",
 "Ancient_Egyptian_palace": "",
 "Ancient_Egyptian_geometry": "",
-"Ancient_Egyptian_timekeeping": ""
+"Ancient_Egyptian_timekeeping": "",
+"Ancient_Egyptian_physician": "",
+"Ancient_Egyptian_surgery": "",
+"Ancient_Egyptian_pharmacology": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -22877,8 +22880,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Kumma": "c. 1870–1831 BCE",
 "Bek_(sculptor)": "c. 1352 – 1336 BCE",
 "Pyramid_of_Cestius": "before 12 BCE",
-"Edwin_Smith_Papyrus": "c. 1700–1600 BCE",
-"Ebers_Papyrus": "c. 1550 BCE",
+"Edwin_Smith_Papyrus": "c. 1600 BCE",
+"Ebers_Papyrus": "c. 1550 – 1500 BCE",
 "Papyrus_Berlin_3027": "c. 1450 BCE",
 "Chaeremon_of_Alexandria": "1st century CE",
 "Book_of_Thoth": "c. 1–200 CE",
@@ -33133,8 +33136,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Water_clock": ["clepsydra","water clocks","clepsydrae"],
 "Unequal_hours": ["seasonal hours","temporal hours","seasonal hour"],
 "Ancient_Egyptian_medicine": ["Egyptian medicine","medicine in ancient Egypt","pharaonic medicine"],
-"Edwin_Smith_Papyrus": ["Edwin Smith Surgical Papyrus","Smith Papyrus"],
-"Ebers_Papyrus": ["Papyrus Ebers"],
+"Edwin_Smith_Papyrus": ["Edwin Smith Papyrus","Smith Papyrus","Edwin Smith Surgical Papyrus","Papyrus Edwin Smith"],
+"Ebers_Papyrus": ["Ebers Papyrus","Papyrus Ebers","Ebers Medical Papyrus"],
 "Splint_(medicine)": ["splints"],
 "Castor_oil": ["oil of ricinus","kiki oil"],
 "Hesy-Ra": ["Hesy-Re","Hesire","Hesy"],
@@ -36483,7 +36486,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Lapis_lazuli": ["lapis lazuli","lapis"],
 "Bek_(sculptor)": ["Bek","Bak"],
 "Ancient_Egyptian_geometry": ["ancient Egyptian geometry","Egyptian geometry"],
-"Ancient_Egyptian_timekeeping": ["Egyptian timekeeping","Egyptian hours","timekeeping in ancient Egypt"]
+"Ancient_Egyptian_timekeeping": ["Egyptian timekeeping","Egyptian hours","timekeeping in ancient Egypt"],
+"Ancient_Egyptian_physician": ["ancient Egyptian physician","Egyptian physician","swnw","sunu"],
+"Ancient_Egyptian_surgery": ["ancient Egyptian surgery","Egyptian surgery","surgery in ancient Egypt"],
+"Ancient_Egyptian_pharmacology": ["ancient Egyptian pharmacology","Egyptian pharmacology","ancient Egyptian medicines","Egyptian pharmacy"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49359,8 +49365,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Unequal_hours": ["concept","time","science"],
 "Ancient_Egyptian_medicine": ["practice","medicine","science","religion","society","egypt"],
 "Swnw": ["title","medicine","egypt"],
-"Edwin_Smith_Papyrus": ["text","medicine","egypt"],
-"Ebers_Papyrus": ["text","medicine","egypt"],
+"Edwin_Smith_Papyrus": ["text","medicine","papyrus","egypt"],
+"Ebers_Papyrus": ["text","medicine","papyrus","egypt"],
 "Splint_(medicine)": ["technology","medicine","surgery"],
 "Castor_oil": ["object","medicine","plant"],
 "Hesy-Ra": ["person","medicine","history","egypt"],
@@ -53561,7 +53567,10 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Rock-cut_temple": ["building","architecture","religion","egypt"],
 "Ancient_Egyptian_palace": ["building","architecture","government","egypt"],
 "Ancient_Egyptian_geometry": ["egypt","mathematics","science"],
-"Ancient_Egyptian_timekeeping": ["practice","time","science","astronomy","religion","egypt"]
+"Ancient_Egyptian_timekeeping": ["practice","time","science","astronomy","religion","egypt"],
+"Ancient_Egyptian_physician": ["person","medicine","profession","egypt"],
+"Ancient_Egyptian_surgery": ["practice","medicine","surgery","egypt"],
+"Ancient_Egyptian_pharmacology": ["practice","medicine","plants","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

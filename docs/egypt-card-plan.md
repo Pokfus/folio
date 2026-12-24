@@ -1768,11 +1768,11 @@ safe.
     eg-983  water clock
     eg-984  ancient Egyptian timekeeping
     eg-985  ancient Egyptian medicine
-    eg-986  swnw
+    eg-986  ancient Egyptian physician
     eg-987  Edwin Smith Papyrus
     eg-988  Ebers Papyrus
-    eg-989  splint
-    eg-990  castor oil
+    eg-989  ancient Egyptian surgery
+    eg-990  ancient Egyptian pharmacology
     eg-991  Hesy-Ra
     eg-992  Papyrus Berlin 3027
     eg-993  bow drill

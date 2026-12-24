@@ -87078,12 +87078,12 @@
    "status": "ok"
   },
   "eg-986": {
-   "answer": "swnw",
-   "title": "Ancient Egyptian medicine",
-   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_medicine",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Swnw"
+   "answer": "ancient Egyptian physician",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-987": {
    "answer": "Edwin Smith Papyrus",
@@ -87100,18 +87100,20 @@
    "status": "ok"
   },
   "eg-989": {
-   "answer": "splint",
-   "title": "Splint (medicine)",
-   "url": "https://en.wikipedia.org/wiki/Splint_(medicine)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian surgery",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-990": {
-   "answer": "castor oil",
-   "title": "Castor oil",
-   "url": "https://en.wikipedia.org/wiki/Castor_oil",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian pharmacology",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-991": {
    "answer": "Hesy-Ra",
