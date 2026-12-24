@@ -232,7 +232,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Jupiter's temples: the Capitol dedicated / Stator vowed and built / Feretrius receives Marcellus's spoils / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 222 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
 | Juno's temples at Rome: Moneta dedicated / Sospita dedicated | 344 BCE / 194 BCE | `rm-905` |
 | Minerva: her Aventine temple given to the writers and actors / Domitian’s temple dedicated by Nerva | 207 BCE / 97 CE | `rm-906` |
-| Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | c. 500 BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
+| Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | late 6th century BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
 | Mars: the temple of Mars Ultor vowed at Philippi / dedicated | 42 BCE / 1 August 2 BCE (Dio, Velleius; Ovid seems to give 12 May) | `rm-908`, `rm-402`, `rm-663` |
 | Venus's temples: Obsequens begun (her earliest attested worship at Rome, and since 2026-12-17, on request, the only row of the data section); Erycina vowed / dedicated; the Colline Erycina vowed / dedicated; Verticordia; Victrix with Pompey's theatre; Genetrix dedicated at Caesar's triumph | 295 BCE (Platner and Ashby, “Venus Obsequens”; Livy's page prints no year); 217 / 215 BCE; 184 / 181 BCE; 114 BCE; 55 BCE; 46 BCE | `rm-909` |
 | Vesta: her temple in the Forum, first sure trace / fires / closed; Augustus’s shrine on the Palatine | mid-6th century BCE (sherd) / 390 (tradition), 241 BCE, 64, 191 CE / 394 CE (Platner and Ashby, year unsourced) ; 28 April 12 BCE | `rm-910` |
@@ -923,7 +923,10 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Seneca the Younger: born (estimate) / exiled / Nero’s adviser / died | c. 4 BCE / 41 – 49 CE / 54 – 62 CE / 65 CE | `rm-959` |
 | Musonius Rufus: exiled by Nero / returned / second exile | 65 CE / 68 CE / under Vespasian, recalled by Titus (no year given) | `rm-960` |
 | Lucan's Civil War: the war told / written under Nero, ended by the poet's death (born 3 Nov 39, died 30 April 65, aged 25) | 49 – 48 BCE / by 65 CE | `rm-961` |
+| the Satyricon written: usual view / some scholars | c. 60 – 70 CE / 2nd century CE | `rm-962` |
+| Trimalchio’s dinner found at Trogir | c. 1645 (Pace) or c. 1653 (Lučin) | `rm-962` |
 | Martial: born / in Rome / dead by (Ker) | c. 38 – 41 CE / c. 63 – 100 CE / 104 CE | `rm-963` |
+| Martial: On the Spectacles / Epigrams 7 / Epigrams 10, second edition / 12 | 80 CE (usual view) / December 92 CE / 98 CE / c. 103 CE | `rm-963` |
 | Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / c. 127 CE | `rm-964` |
 | the Institutio Oratoria published (Gwynn) | c. 93 – 95 CE | `rm-965` |
 | Tacitus: born / consul / governor of Asia / died (Livius) | c. 55 CE / 97 CE / 113 CE / c. 120 CE | `rm-966` |
@@ -1892,7 +1895,7 @@ rm-899: 249
 rm-900: 44
 rm-903: 28; 21; 304
 rm-907: 509
-rm-908: 500; 2
+rm-908: 2
 rm-909: 295
 rm-917: 497; 217
 rm-918: 44; 496
@@ -1934,7 +1937,8 @@ rm-958: 70; 30; 29; 27; 26
 rm-959: 4; 41; 49; 54; 62; 65
 rm-960: 30; 65; 68
 rm-961: 65
-rm-963: 38; 41; 63; 100; 104
+rm-962: 60; 70
+rm-963: 38; 41; 63; 100; 80; 104
 rm-964: 100; 110; 127
 rm-965: 93; 95
 rm-966: 55; 97; 113; 120
