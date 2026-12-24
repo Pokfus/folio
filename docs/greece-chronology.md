@@ -333,11 +333,11 @@ the century stays in prose (`gr-220`, `gr-251`, `gr-259`).
 | Perioikoi | 5,000 hoplites at Plataea 479 BCE; some towns defected 370 – 369 BCE; most coastal towns lost 195 BCE | Herodotus 9.11; Figueira 2003, 195; Hawkins 2011; Cartledge 1975; Shipley 2000 (`gr-240`) |
 | Spartiates | about 8,000 in 480 BCE; some 700 at Leuctra, 371 BCE; fewer than 1,000 in Aristotle's day; great earthquake in the 460s BCE (usually 464); Cinadon's plot c. 399 BCE | Doran 2011; Aristotle, Politics 2.1270a (`gr-241`) |
 | Krypteia | first described in the 4th century BCE (Plato, Laws 633); possible reform after Messenia was lost, 369 BCE; an army unit at Sellasia, 222 BCE | Psoma 2024; Nafissi 2025 (`gr-242`) |
-| Lycurgus | no historical date; first named early 5th century BCE (Simonides); Aristotle c. 776 BCE, Ephorus about a century earlier; invoked by Agis IV, Cleomenes III and Nabis, 245 – 192 BCE | Kõiv 2000, 5–6; Pedersen (`gr-243`) |
+| Lycurgus | no historical date; first named early 5th century BCE (Simonides); Aristotle c. 776 BCE, Ephorus about a century earlier; invoked by Agis IV, Cleomenes III and Nabis, c. 244 – 192 BCE | Kõiv 2000, 5–6; Pedersen (`gr-243`) |
 | Great Rhetra | 7th century BCE; c. 650 BCE on one reading | Fragkaki 2015 (`gr-244`, `gr-245`, `gr-247`, `gr-249`) |
 | Great Rhetra | usually first half or middle of the 7th century BCE; c. 650 BCE on one reading | Kõiv 2000, 4; Fragkaki 2015, 35 and 49 (`gr-244`, `gr-247`, `gr-249`) |
 | Gerousia | already in the Great Rhetra, c. 650 BCE on one dating; its power broken after the coup of 227 BCE, by Pausanias's account | Fragkaki 2015; Kulesza 2022 (`gr-247`) |
-| Spartan kingship | abolished under Nabis, 207 – 192 BCE; Agis IV 245 – 241 BCE; Cleomenes III 235 – 222 BCE | Pedersen's review of Michalopoulos (`gr-245`, `gr-246`, `gr-252`) |
+| Spartan kingship | abolished under Nabis, 207 – 192 BCE; Agis IV c. 244 – 241 BCE; Cleomenes III 235 – 222 BCE | Pedersen's review of Michalopoulos (`gr-245`, `gr-246`, `gr-252`) |
 | Kleros | Agis IV's bill of 4,500 lots c. 243 BCE (ephor year 243/242); Cleomenes III's redistribution 227 BCE; the equal lots themselves undated and disputed | Kulesza 2022 (`gr-252`) |
 | Spartan kingship | law of one king per army after Eleusis, 506 BCE; no kings after Sellasia, 222 BCE; briefly two again from 219 BCE; Nabis sole ruler, 207 – 192 BCE | Domínguez; Kennell 2003, 88–89; Lendering 2019 (`gr-245`) |
 | Agiads and Eurypontids | reigns datable from the mid-6th century BCE; Leonidas 490 – 480 BCE; Agesilaus II c. 400 – 360 BCE; Agis IV executed 241 BCE; both thrones held by Agiads 227 – 222 BCE; kingship abolished under Nabis, 207 – 192 BCE | Lendering, Livius; Kulesza 2022; Pedersen (`gr-246`) |
@@ -1161,8 +1161,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Cleomenes III: Seized power | 227 BCE, four of five ephors killed | Plutarch, Life of Cleomenes 1–23, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-798`) |
 | Cleomenes III: Sellasia | summer 222 BCE, lost to Macedon | D. Graham J. Shipley, “Warfare and Control,” in The Early Hellenistic Peloponnese:… (`gr-798`) |
 | Cleomenes III: Death | 219 BCE, by his own hand | Plutarch, Life of Cleomenes 28–38, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-798`) |
-| Agis IV: Reigned | 245 – 241 BCE | Plutarch, Life of Agis 1–21, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-799`) |
-| Agis IV: Death | 241 BCE, strangled in prison | Plutarch, Life of Agis 1–21, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-799`) |
+| Agis IV: Reigned | c. 244 – 241 BCE | Plutarch, Life of Agis 3–15, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-799`) |
+| Agis IV: First bill | 243/242 BCE, rejected by the council | Plutarch, Life of Agis 3–15, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-799`) |
+| Agis IV: Death | 241 BCE, executed by the ephors | Plutarch, Life of Agis 16–21, trans. Bernadotte Perrin, Loeb Classical Library… (`gr-799`) |
+| torsion catapult: Invented | c. 350 BCE, by whom is unknown | Thierry Lucas, “Early Greek Catapults and ‘First-Generation Artillery Towers’,”… (`gr-800`) |
+| torsion catapult: First record | 330/329 BCE, in a list of naval stores | Thierry Lucas, “Early Greek Catapults and ‘First-Generation Artillery Towers’,”… (`gr-800`) |
 
 ## Alexandria and Hellenistic science (confirmed by B84 – B88, `gr-801` – `gr-845`)
 
@@ -2275,7 +2278,8 @@ gr-795: 279; 278; 220; 217; 212; 211; 189
 gr-796: 281; 280; 251; 243; 146
 gr-797: 271; 251; 245; 243; 213
 gr-798: 235; 222; 227; 219
-gr-799: 245; 241
+gr-799: 244; 241; 243; 242
+gr-800: 350; 330; 329
 gr-801: 331; 323; 30
 gr-802: 304; 282; 48; 273; 391
 gr-804: 300; 280; 1420; 1994
