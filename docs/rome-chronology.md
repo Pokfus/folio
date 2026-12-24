@@ -582,6 +582,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Terence: born (estimate) / plays staged / died (Suetonius) | c. 195 – 185 BCE / 166 – 160 BCE / 159 BCE | `rm-937` |
 | Gaius Lucilius: born (usual reckoning / alternative / Jerome) / began the satires / died (Jerome / others) | c. 180 BCE / 168 BCE / 148 BCE / c. 130 BCE / 103 BCE / 102 or 101 BCE | `rm-939` |
 | Fabius Pictor's embassy to Delphi after Cannae | 216 BCE | `rm-940` |
+| Fabius Pictor's date for the founding of Rome (first year of the 8th Olympiad) | 748 – 747 BCE; the card prints 747 BCE, as the Loeb note does | `rm-940` |
 | the Philippics: the first / the last surviving | 2 September 44 BCE / 21 April 43 BCE | `rm-941` |
 | the letters to Atticus: the first / the last | 68 BCE / 44 BCE | `rm-942` |
 | De officiis written | 44 BCE | `rm-943` |

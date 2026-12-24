@@ -24795,7 +24795,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Achaean_League": "281/280 – 146 BCE",
 "Hall_of_Supreme_Harmony": "1420",
 "Altan_Khan": "1507 or 1508 – 1582",
-"Livius_Andronicus": "c. 284 – 204 BCE"
+"Livius_Andronicus": "c. 284 – 204 BCE",
+"Gaius_Lucilius": "c. 180–102 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -42274,7 +42275,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Decian_persecution": ["event","religion","history","rome","christianity"],
 "Superstitio": ["concept","religion","history","rome","philosophy"],
 "Golden_Age_of_Latin_literature": ["era","literature","history","rome","classical"],
-"Old_Latin": ["concept","language","history","rome","republic"],
+"Old_Latin": ["concept","language","history","rome"],
 "Livius_Andronicus": ["person","literature","theatre","history","rome"],
 "Ennius": ["person","literature","poetry","history","rome"],
 "Fabula_palliata": ["concept","literature","theatre","history","rome"],
