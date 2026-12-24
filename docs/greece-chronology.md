@@ -817,10 +817,10 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Atomism: first taught | 5th century BCE | SEP, “Ancient Atomism” (`gr-641`) |
 | Atomism: revised by Epicurus at Athens | from 307/306 BCE | SEP, “Epicurus” (`gr-641`) |
 | Classical Greek sculpture: period | c. 480 – 323 BCE, a modern convention | Greenland 2004 (review); Stewart 2008 (`gr-642`) |
-| Temple of Zeus at Olympia: built | c. 470 – 457 BCE | Stewart 2008, part 2 (`gr-642`) |
+| Temple of Zeus at Olympia: built | c. 470 – 456 BCE (Stewart: 457) | Perseus building record; Stewart 2008, part 2 (`gr-642`) |
 | Severe style: usual dates | 480 – 450 BCE | Adornato 2019, 557 (`gr-643`) |
 | Severe style: Tyrannicides | 477/476 BCE | Stewart 2008, part 3 (`gr-643`) |
-| Temple of Zeus at Olympia: built | c. 470 – 457 BCE | Stewart 2008, part 2 (`gr-643`) |
+| Temple of Zeus at Olympia: built | c. 470 – 456 BCE (Stewart: 457) | Perseus building record; Stewart 2008, part 2 (`gr-643`) |
 | Kritios Boy: made | c. 485 – 470 BCE, disputed (Perseus c. 480; Cambridge 485 – 480; Stewart 475 – 470) | Perseus catalogue; Stewart 2008, part 1 (`gr-644`) |
 | Kritios Boy: found | body 1865 – 1866, head 1888 | Stewart 2008, part 1, 408 (`gr-644`) |
 | Charioteer of Delphi: made | 478 – 450 BCE, disputed (478/474 the museum; 470 – 466 Mille 2023; 460s Stewart 2008; 470 – 450 Adornato 2008) | as named (`gr-645`) |
@@ -862,19 +862,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Agesilaus in Asia | 396 – 394 BCE; Sardis 395; Coronea 394 | Kulesza 2022, 262–266 (`gr-663`) |
 | Battle of Sardis | spring 395 BCE; Persian dead about 600 (Hellenica Oxyrhynchia) or over 6,000 (Diodorus) | Xenophon, Hellenica 3.4.16–25; Diodorus 14.80; P.Oxy. 842; Rung 2013 (`gr-664`) |
 | Seizure of the Cadmea | summer 382 BCE; garrison leaves winter 379/378 BCE; the fine of 100,000 drachmas is in Plutarch only | Xenophon, Hellenica 5.2.29, 5.4.1–14; Pechatnova 2023, 12, 16; Kulesza 2022, 273 (`gr-665`) |
-| Liberation of Thebes | winter 379/8 BCE | “Decree inviting states to join the Second Athenian League, 378/7 BC” (RO 22), trans.… (`gr-666`) |
-| Second Athenian League: Decree of Aristoteles | 378/7 BCE | “Decree inviting states to join the Second Athenian League, 378/7 BC” (RO 22), trans.… (`gr-667`) |
-| Second Athenian League: Battle of Naxos | 376 BCE | J. Rickard, “Battle of Naxos, September 376 BC,” History of War, 22 June 2016 (`gr-667`) |
-| Epaminondas: Leuctra | 371 BCE | J. Rickard, “War of the Theban Hegemony, 371-362 BC,” History of War, 20 May 2016 (`gr-668`) |
-| Epaminondas: Messene founded | 369 BCE | “Epaminondas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-668`) |
-| Epaminondas: Died at Mantinea | 362 BCE | “Epaminondas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-668`) |
-| Pelopidas: Liberation of Thebes | winter 379/8 BCE | “Pelopidas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-669`) |
-| Pelopidas: Tegyra | 375 BCE | “Pelopidas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-669`) |
-| Pelopidas: Leuctra | 371 BCE | “Pelopidas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-669`) |
-| Pelopidas: Died at Cynoscephalae | 364 BCE | “Pelopidas,” in A Dictionary of Greek and Roman Biography and Mythology, ed. William… (`gr-669`) |
-| Sacred Band of Thebes: Tegyra | 375 BCE | Joshua J. Mark, “Sacred Band of Thebes,” World History Encyclopedia, 17 June 2021 (`gr-670`) |
-| Sacred Band of Thebes: Leuctra | 371 BCE | Joshua J. Mark, “Sacred Band of Thebes,” World History Encyclopedia, 17 June 2021 (`gr-670`) |
-| Sacred Band of Thebes: Chaeronea | 338 BCE | Plutarch, Pelopidas 16–19, trans. Bernadotte Perrin, Perseus Digital Library (`gr-670`) |
+| Liberation of Thebes | winter 379/378 BCE (December 379 in van Wijk and Riley); the citadel had been held since 382 BCE | Xenophon, Hellenica 5.4.1–14; Pechatnova 2021, 49; van Wijk 2024, 43–44 (`gr-666`) |
+| Second Athenian League | 378/377–338 BCE; decree of Aristoteles in the seventh prytany of 378/377, about spring 377; Naxos 376; Social War about 357–355 | RO 22 (Attic Inscriptions Online); Cawkwell 1981; Sebők 2023, 69 (`gr-667`) |
+| Epaminondas | birth year unknown; Leuctra 371; first invasion of the Peloponnese winter 370/369; first named by Xenophon under 366; died at Mantinea 362 BCE, no day given | Westlake 1975, 23–29; Bellshaw 2018; Diodorus 15.55, 15.66, 15.87–88 (`gr-668`) |
+| Pelopidas | birth year unknown; returned winter 379/378; Tegyra 375; Leuctra 371; died at Cynoscephalae 364 BCE, after the eclipse of 13 July 364 | Furman 2017, 46–50, 246; Diodorus 15.80–81; Plutarch, Pelopidas 8–34 (`gr-669`) |
+| Sacred Band of Thebes | formed about 379 (founding date inferred from the freeing of Thebes); Tegyra 375; Leuctra 371; destroyed 338 BCE | Plutarch, Pelopidas 17–19; Bellshaw 2018, 56–57; Papazarkadas 2022, 298, 312 (`gr-670`) |
 | battle of Leuctra: Leuctra | 371 BCE | Mark Cartwright, “Battle of Leuctra,” World History Encyclopedia, published 26 June 2013,… (`gr-671`) |
 | Theban hegemony: Leuctra | 371 BCE | J. Rickard, “War of the Theban Hegemony, 371-362 BC,” HistoryofWar.org, 20 May 2016 (`gr-672`) |
 | Theban hegemony: Mantinea, death of Epaminondas | 362 BCE | J. Rickard, “War of the Theban Hegemony, 371-362 BC,” HistoryofWar.org, 20 May 2016 (`gr-672`) |
@@ -2080,10 +2072,10 @@ gr-663: 400; 396; 360
 gr-664: 395
 gr-665: 382; 379
 gr-666: 379
-gr-667: 378; 376
+gr-667: 378; 373; 338
 gr-668: 371; 369; 362
-gr-669: 379; 375; 371; 300; 364
-gr-670: 375; 371; 338
+gr-669: 379; 375; 364
+gr-670: 379; 375; 338
 gr-671: 371
 gr-672: 371; 362; 364
 gr-673: 370

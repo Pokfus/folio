@@ -17916,7 +17916,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Classical_Athens": "480 – 323 BCE",
 "Greco-Persian_Wars": "499 – 479 BCE",
 "Greek_theatre": "from the 6th century BCE",
-"Socrates": "c. 469 – 399 BCE",
+"Socrates": "470 or 469 – 399 BCE",
 "Peloponnesian_War": "431 – 404 BCE",
 "Philip_II_of_Macedon": "c. 382 – 336 BCE",
 "Alexander_the_Great": "356 – 323 BCE",
@@ -18206,7 +18206,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Hippocrates": "5th century BCE; birth put in 460 BCE by a late life",
 "Hippocrates_of_Chios": "active c. 450 BCE – 400 BCE",
 "Hippocratic_Corpus": "mostly 5th – 4th centuries BCE",
-"Hippocratic_Oath": "date disputed; first quoted 40s CE",
+"Hippocratic_Oath": "date disputed; first cited 40s CE",
 "Humoral_theory": "from the 5th century BCE",
 "Incommensurability": "perhaps 5th century BCE",
 "Leucippus": "active 5th century BCE",
@@ -18236,10 +18236,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Conon": "active 413 – 392 BCE",
 "Epaminondas": "c. 418 BCE – 362 BCE",
 "King's_Peace": "387/386 BCE",
-"Liberation_of_Thebes": "379 BCE",
-"Pelopidas": "c. 410 BCE – 364 BCE",
-"Sacred_Band_of_Thebes": "379 BCE – 338 BCE",
-"Second_Athenian_League": "378 BCE – 355 BCE",
+"Liberation_of_Thebes": "379/378 BCE",
+"Pelopidas": "died 364 BCE",
+"Sacred_Band_of_Thebes": "c. 379 – 338 BCE",
+"Second_Athenian_League": "378/377 – 338 BCE",
 "Seizure_of_the_Cadmea": "382 BCE",
 "Academy": "c. 387 BCE",
 "Battle_of_Leuctra": "371 BCE",
@@ -26688,7 +26688,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "White-ground_lekythos": ["white-ground lekythoi","white ground lekythos"],
 "Agesilaus_II": ["Agesilaus"],
 "King's_Peace": ["Peace of Antalcidas"],
-"Sacred_Band_of_Thebes": ["Sacred Band"],
+"Sacred_Band_of_Thebes": ["Sacred Band","Theban Sacred Band"],
 "Academy": ["Platonic Academy"],
 "Liberation_of_Messenia": ["refoundation of Messene"],
 "Second_Battle_of_Mantinea": ["battle of Mantinea, 362 BCE"],
@@ -36157,7 +36157,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Doryphoros": ["Spear-Bearer","Doryphorus"],
 "Euthymides": ["Euthymides"],
 "Euphronios": ["Euphronios"],
-"Seizure_of_the_Cadmea": ["Occupation of the Cadmea"]
+"Seizure_of_the_Cadmea": ["Occupation of the Cadmea"],
+"Liberation_of_Thebes": ["Recovery of the Cadmea"],
+"Second_Athenian_League": ["Second Athenian Confederacy","Second Athenian Empire"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
