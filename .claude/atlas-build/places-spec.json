@@ -543,6 +543,30 @@
     "via": "add-place"
    }
   },
+  "pl:q1047061": {
+   "name": "Giant Wild Goose Pagoda",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q1047061",
+   "at": [
+    108.9593,
+    34.2198
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Giant Wild Goose Pagoda",
+   "manual": true,
+   "reason": "The pagoda of cnh-964",
+   "evidence": {
+    "classes": [
+     "Q199451",
+     "Q797765",
+     "Q6838244",
+     "Q10300916"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q1047144": {
    "name": "Echizen Province",
    "kind": "region",
@@ -7651,6 +7675,33 @@
    "evidence": {
     "classes": [
      "Q747074"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
+  "pl:q180212": {
+   "name": "Roman Forum",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q180212",
+   "at": [
+    12.4852,
+    41.8922
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Roman Forum",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q133444874",
+     "Q1200957",
+     "Q1062780",
+     "Q839954",
+     "Q684740",
+     "Q174782"
     ],
     "via": "title",
     "km": 0
@@ -15110,6 +15161,31 @@
    },
    "cards": 1
   },
+  "pl:q333906": {
+   "name": "Capitoline Museums",
+   "kind": "site",
+   "sub": "building",
+   "qid": "Q333906",
+   "at": [
+    12.4828,
+    41.8931
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Capitoline Museums",
+   "by": "migration",
+   "evidence": {
+    "classes": [
+     "Q124830213",
+     "Q3329412",
+     "Q207694",
+     "Q33506"
+    ],
+    "via": "title",
+    "km": 0
+   },
+   "cards": 1
+  },
   "pl:q334225": {
    "name": "Li River",
    "kind": "river",
@@ -17488,6 +17564,32 @@
      "Q82794",
      "Q1620908",
      "Q10860585"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q43286": {
+   "name": "Mogao Caves",
+   "kind": "site",
+   "sub": "cave",
+   "qid": "Q43286",
+   "at": [
+    94.8042,
+    40.0372
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Mogao Caves",
+   "manual": true,
+   "reason": "The caves of cnh-893, cnh-937 and cnh-982",
+   "evidence": {
+    "classes": [
+     "Q9259",
+     "Q35509",
+     "Q839954",
+     "Q1497364",
+     "Q1497375",
+     "Q10300916"
     ],
     "via": "add-place"
    }

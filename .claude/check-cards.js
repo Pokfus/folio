@@ -514,6 +514,9 @@ const LANGS = [
    CROSSREF_WRONG rule — so adding a third French source to rm-033 reports again rather than
    riding in on a judgement made about two. */
 const SAME_LANGUAGE_OK = new Map([
+  /* Not Spanish at all: Kechagias (2025) and Gómez Segura (2023) are English articles in two journals of the
+     Universidad Complutense, whose Spanish titles the language test reads. Read Dec 2026. */
+  ["gr-925|Spanish|2", "English articles in Cuadernos de Filología Clásica and ’Ilu"],
   /* The Gallic emperors' chronology is built from their coinage, and the work that fixed it is French
      numismatics in the Revue numismatique: Lafaurie's 1964 chronology beside Christol's work on Postumus's
      coinage and his review of the one English monograph. Read Sep 2026. */

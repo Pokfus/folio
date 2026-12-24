@@ -35,7 +35,7 @@
    noon reads as an afternoon (Aug 2026, on a report). Writing an explicit offset instead of `Z` is equally
    correct and equally safe: `2026-08-10T11:24+02:00`. What is never safe is typing the hour you see on
    your own clock and calling it UTC. */
-window.FOLIO_VERSION = { v: "1.2147", released: "2026-12-24T20:44Z" };
+window.FOLIO_VERSION = { v: "1.2151", released: "2026-12-24T22:37Z" };
 
 window.CHANGELOG = [
   {
@@ -49,10 +49,10 @@ window.CHANGELOG = [
       "Spark’s <b>Daily study</b> illustrations darken toward the left again behind the title and counts.",
       "Each <b>Daily study</b> illustration is sharper and has its own layout for phones, tablets and desktops.",
       "The scenery behind each <b>Daily study</b> illustration now adjusts to the screen so more landmarks stay in view.",
-      "Rechecked 1,100 <b>Ancient Rome</b>, <b>Ancient Greece</b>, <b>Ancient Egypt</b> and <b>World History</b> cards against their sources, correcting errors and adding tables.",
-      "Added pictures to 141 <b>Ancient Egypt</b>, 234 <b>Ancient Rome</b> and 4 <b>World History</b> cards.",
-      "300 <b>China</b> cards, on modern history, society, trade, philosophy and religion, were checked again and rewritten, with tables, fuller dates and 51 new pictures.",
-      "Rechecked 200 <b>United States</b> cards, from emancipation to the Dust Bowl, adding tables, 121 new pictures and what earlier versions left out.",
+      "Rechecked 1,300 <b>Ancient Rome</b>, <b>Ancient Greece</b>, <b>Ancient Egypt</b> and <b>World History</b> cards against their sources, correcting errors and adding tables.",
+      "Added pictures to 141 <b>Ancient Egypt</b>, 334 <b>Ancient Rome</b> and 4 <b>World History</b> cards.",
+      "400 <b>China</b> cards, on modern history, society, thought, the arts and science, were checked again and rewritten, with tables, fuller dates and 88 new pictures.",
+      "Rechecked 300 <b>United States</b> cards, from emancipation to the Cold War and Jim Crow, adding tables, 196 new pictures and what earlier versions left out.",
       "Tables on some <b>United States</b> cards no longer show stray code around names.",
       "<b>Spark</b> is now the only theme, and chests still award artefacts until your collection is complete.",
     ],
