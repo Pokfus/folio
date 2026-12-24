@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-24T15:54Z",
+ "generated": "2026-12-24T16:33Z",
  "source": "en.wikipedia.org",
  "counts": {
-  "ok": 10615,
+  "ok": 10616,
   "redirect-broader": 958,
   "redirect-variant": 558,
-  "section-redirect": 205,
+  "section-redirect": 204,
   "none": 1191,
   "disambig-resolved": 110,
   "disambiguation": 119,
@@ -26218,11 +26218,12 @@
    "from": "Seleucia on the Tigris"
   },
   "gr-782": {
-   "answer": "Ai-Khanoum",
+   "answer": "Ai Khanoum",
    "title": "Ai-Khanoum",
    "url": "https://en.wikipedia.org/wiki/Ai-Khanoum",
-   "via": "glossary",
-   "status": "ok"
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ai Khanoum"
   },
   "gr-783": {
    "answer": "Greco-Bactrian Kingdom",

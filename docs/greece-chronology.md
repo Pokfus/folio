@@ -1102,21 +1102,26 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Antioch: Founding | 300 BCE | Thomas Caldwell Rose, “A Historical Commentary on Plutarch’s Life of Demetrius”… (`gr-780`) |
 | Antioch: Capital | of the Seleucid empire by c. 150 BCE | Boris Chrubasik, “Power, Agents and Traders in the Late Seleucid Empire (ca. 125–64… (`gr-780`) |
 | Antioch: Roman rule | from 64 BCE, as capital of Syria | Marie Louise Chaumont, “Antioch (1),” Encyclopaedia Iranica 2, no. 2 (1986):… (`gr-780`) |
-| Seleucia on the Tigris: Founding | c. 309 – 301 BCE | Jona Lendering, “Seleucia on the Tigris,” Livius.org, last modified 14 August 2020,… (`gr-781`) |
-| Ai-Khanoum: Founding | 281 – 261 BCE | Laurianne Martinez-Sève, “The Spatial Organization of Ai Khanoum, a Greek City in… (`gr-782`) |
-| Ai-Khanoum: Peak | c. 170 – 145 BCE | Laurianne Martinez-Sève, “The Spatial Organization of Ai Khanoum, a Greek City in… (`gr-782`) |
-| Greco-Bactrian Kingdom: Independent | c. 250 BCE | George Macdonald, “The Hellenic Kingdoms of Syria, Bactria, and Parthia,” in The… (`gr-783`) |
-| Greco-Bactrian Kingdom: Peace with Syria | c. 206 BCE | Polybius, The Histories 11.34, trans. Evelyn S. Shuckburgh (London: Macmillan,… (`gr-783`) |
-| Greco-Bactrian Kingdom: Lost to nomads | by 135 BCE | George Macdonald, “The Hellenic Kingdoms of Syria, Bactria, and Parthia,” in The… (`gr-783`) |
-| Indo-Greek Kingdom: Founded | c. 190 BCE | Antoine Simonin, “Indo-Greek,” World History Encyclopedia, 28 April 2011, accessed… (`gr-784`) |
-| Indo-Greek Kingdom: Rival houses | from c. 162 BCE | Prologue to book 41 of Pompeius Trogus, in Justin, Epitome of the Philippic History… (`gr-784`) |
-| Indo-Greek Kingdom: Ended | c. 10 BCE | Antoine Simonin, “Indo-Greek,” World History Encyclopedia, 28 April 2011, accessed… (`gr-784`) |
-| Menander I: Reigned | 155 – 130 BCE, or 140 – 115 BCE | American Numismatic Society, “Menander I 23.1,” in Bactrian and Indo-Greek Coinage… (`gr-785`) |
+| Seleucia on the Tigris: Founding | c. 311 – 300 BCE, exact year unknown | Raphaël Weyland, “La cité de Séleucie-sur-le-Tigre aux époques séleucide et… (`gr-781`) |
+| Seleucia on the Tigris: Parthian rule | from summer 141 BCE | Jennifer Rose Hicks, “Hollow Archives: Bullae as a Source for Understanding… (`gr-781`) |
+| Seleucia on the Tigris: Roman sack | 165 CE, by troops of Avidius Cassius | Raphaël Weyland, “La cité de Séleucie-sur-le-Tigre aux époques séleucide et… (`gr-781`) |
+| Ai Khanoum: Founding | 281 – 261 BCE, probably, under Antiochus I | Laurianne Martinez-Sève, “Ai Khanoum and Greek Domination in Central Asia,”… (`gr-782`) |
+| Ai Khanoum: Rebuilt | c. 170 – 145 BCE, under Eucratides | Laurianne Martinez-Sève, “Ai Khanoum and Greek Domination in Central Asia,”… (`gr-782`) |
+| Ai Khanoum: Greek rule ends | c. 145 BCE, after an attack | Laurianne Martinez-Sève, “Ai Khanoum and Greek Domination in Central Asia,”… (`gr-782`) |
+| Greco-Bactrian Kingdom: Broke away | c. 250 – 235 BCE, the exact year is disputed | Laurianne Martinez-Sève, “Ai Khanoum and Greek Domination in Central Asia,”… (`gr-783`) |
+| Greco-Bactrian Kingdom: Siege of Bactra | c. 208 – 206 BCE, ended by a treaty | Polybius, Histories 11.34, trans. Evelyn S. Shuckburgh (London: Macmillan, 1889),… (`gr-783`) |
+| Greco-Bactrian Kingdom: Fell to nomads | c. 145 – 130 BCE | Strabo, Geography 11.8.2, trans. H. C. Hamilton and W. Falconer (London: George… (`gr-783`) |
+| Indo-Greek Kingdom: First conquests | c. 190 – 180 BCE, under Demetrius I | Laurianne Martinez-Sève, “Ai Khanoum and Greek Domination in Central Asia,”… (`gr-784`) |
+| Indo-Greek Kingdom: Greatest king | Menander, c. 165 – 130 BCE | Osmund Bopearachchi, “Indo-Greek Dynasty,” Encyclopaedia Iranica, vol. 13, fasc. 1… (`gr-784`) |
+| Indo-Greek Kingdom: Last Greek king | until c. 10 CE, on one reckoning | Osmund Bopearachchi, “Indo-Greek Dynasty,” Encyclopaedia Iranica, vol. 13, fasc. 1… (`gr-784`) |
+| Menander I: Reign | 165 – 130 BCE, or 140 – 115 BCE | Osmund Bopearachchi, “Indo-Greek Dynasty,” Encyclopaedia Iranica, vol. 13, fasc. 1… (`gr-785`) |
+| Menander I: Regained lands | after c. 145 BCE, when Eucratides died | Omar Coloru et al., “The Indo-Greek Fortified City of Barikot (Swat): The Beginning… (`gr-785`) |
+| Menander I: Death | c. 130 BCE by the usual dating, in camp | Osmund Bopearachchi, “Indo-Greek Dynasty,” Encyclopaedia Iranica, vol. 13, fasc. 1… (`gr-785`) |
 | Gallic invasion of Greece: Invasion | 280 – 279 BCE | Jeffrey King, “The Celtic Invasion of Greece,” World History Encyclopedia,… (`gr-787`) |
 | Gallic invasion of Greece: Crossed to Asia | 278 BCE | Pausanias, Description of Greece 10.23.1–14, trans. W. H. S. Jones and H. A.… (`gr-787`) |
 | Galatians: Crossed to Asia | 278 BCE | The Herodotos Project, “Γαλάται (Galatians),” Ethnohistory of the Ancient World,… (`gr-788`) |
 | Galatians: Beaten by Rome | 189 BCE | Jeffrey King, “Conflict & Celts: The Creation of Ancient Galatia,” World History… (`gr-788`) |
-| Galatians: Roman province | 25 BCE | The Herodotos Project, “Γαλάται (Galatians),” Ethnohistory of the Ancient World,… (`gr-788`) |
+| Galatians: Roman province | 25 BCE | Jeffrey King, “Conflict & Celts: The Creation of Ancient Galatia,” World History… (`gr-788`) |
 | Attalid dynasty: Founded | 282 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-789`) |
 | Attalid dynasty: Peace of Apamea | 188 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-789`) |
 | Attalid dynasty: Left to Rome | 133 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-789`) |
@@ -1125,9 +1130,9 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Library of Pergamon: Founder reigned | from 197 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-791`) |
 | Library of Pergamon: Athena found | 1880 | Gregory Nagy, “The Libraries of Alexandria and Pergamon as Classical Models,”… (`gr-791`) |
 | Antiochus III: Reigned | 223 – 187 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-792`) |
-| Antiochus III: Eastern march | 212 – 205 BCE | Jona Lendering, “Antiochus III the Great,” Livius.org, last modified 10 August 2020, (`gr-792`) |
-| Antiochus III: Magnesia | 190 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-792`) |
-| Antiochus III: Killed | 187 BCE | Filippo Canali De Rossi, review of Michael J. Taylor, Antiochus the Great, Bryn Mawr… (`gr-792`) |
+| Antiochus III: Raphia | 217 BCE, lost to Ptolemy IV | Jona Lendering, “Antiochus III the Great,” Livius.org, last modified 10 August… (`gr-792`) |
+| Antiochus III: Eastern march | 212 – 205 BCE | Jona Lendering, “Antiochus III the Great,” Livius.org, last modified 10 August… (`gr-792`) |
+| Antiochus III: Magnesia | 190 BCE, beaten by Rome | Filippo Canali De Rossi, review of Michael J. Taylor, Antiochus the Great, Bryn… (`gr-792`) |
 | Syrian Wars: Fought | 274 – 168 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
 | Syrian Wars: Fourth | 221 – 217 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
 | Syrian Wars: Fifth | 202 – 198 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
@@ -2244,11 +2249,11 @@ gr-777: 267; 266; 246; 245; 221
 gr-778: 261; 246
 gr-779: 301
 gr-780: 300; 150; 64
-gr-781: 309; 301
+gr-781: 311; 300; 141; 165
 gr-782: 281; 261; 170; 145
-gr-783: 250; 206; 135
-gr-784: 190; 162; 10
-gr-785: 155; 130; 140; 115
+gr-783: 250; 235; 208; 206; 145; 130
+gr-784: 190; 180; 165; 130; 10
+gr-785: 165; 130; 140; 115; 145
 gr-787: 280; 279; 278
 gr-788: 278; 189; 25
 gr-789: 282; 188; 133
