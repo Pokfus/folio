@@ -22786,7 +22786,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "TT40": "c. 1347–1318 BCE",
 "Night_Revels_of_Han_Xizai": "c. 900 – 1000 CE",
 "Four_Masters_of_the_Yuan_dynasty": "c. 1600 – 1700",
-"Prisse_Papyrus": "c. 2000 BCE",
+"Prisse_Papyrus": "c. 1800 BCE",
 "Temple_of_Derr": "c. 1279–1213 BCE",
 "Palace_of_Apries": "589–570 BCE",
 "Kumma": "c. 1870–1831 BCE",
