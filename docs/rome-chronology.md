@@ -853,6 +853,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Dura-Europos church: house converted (White) / buried under the earth bank / found | c. 240 CE / c. 256 CE / 1932 | `rm-928` |
 | the Decian persecution: the edict / the certificates | 249 CE / 250 CE | `rm-929` |
 | Horace: born / the Secular Hymn / died | 8 December 65 BCE / 17 BCE / 27 November 8 BCE | `rm-952` |
+| Octavian: takes the toga virilis (Feriale Cumanum; other accounts say 47 BCE) / his adoption confirmed by curiate law | 18 October 48 BCE, aged 15 / 43 BCE | `rm-797`, `rm-798` |
 | Ovid: born / banished / died / also dated (Peck) | 43 BCE / 8 CE / 17 CE / 18 CE | `rm-953` |
 | the Metamorphoses nearly finished at the banishment (Ovid's claim) | 8 CE | `rm-954` |
 | the Tristia written | 9 – 13 CE | `rm-955` |
