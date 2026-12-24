@@ -24695,7 +24695,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bu_Shang": "5th century BCE",
 "Muqaddimah": "1377",
 "Institutes_(Gaius)": "c. 160 CE",
-"Lex_Cornelia_de_sicariis_et_veneficis": "81 BCE"
+"Lex_Cornelia_de_sicariis_et_veneficis": "81 BCE",
+"Papinian": "died 211 or 212 CE",
+"Digest_(Roman_law)": "530 – 533 CE",
+"Code_of_Justinian": "529 CE; revised 534 CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
