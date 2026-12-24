@@ -1049,6 +1049,14 @@
     "wh-771": ["Hera"], "wh-772": ["Caste_system_in_India"], "wh-780": ["Plantations_in_the_American_South"], "wh-782": ["Overseer"],
     "wh-785": ["Congo_River", "Gnaeus_Julius_Agricola"], "wh-786": ["Wellington"], "wh-791": ["Abraham"], "wh-794": ["Helen_of_Troy"],
     "wh-797": ["Iron"], "wh-798": ["Pulse_(legume)"], "wh-799": ["Savanna", "Sirius", "Great_Britain"], "wh-800": ["Ancient_Egypt"],
+    "wh-802": ["Napoleon"], "wh-803": ["Chōnin", "Roman_Republic", "Roman_legion", "Sulla's_march_on_Rome"], "wh-806": ["Napoleon"], "wh-807": ["Historiē"],
+    "wh-808": ["Historiē", "Concilium_provinciae"], "wh-809": ["State_of_Palestine"], "wh-813": ["Somatosensory_system"], "wh-815": ["Historiē"],
+    "wh-820": ["Chōnin"], "wh-825": ["Rama", "History_of_slavery_in_New_York_(state)"], "wh-826": ["Indirect_rule"], "wh-828": ["Stanley,_Falkland_Islands"],
+    "wh-829": ["Consul", "George_Washington"], "wh-830": ["Rhodes"], "wh-833": ["Ra", "Somatosensory_system"], "wh-834": ["Nazi_concentration_camps", "Extermination_camp"],
+    "wh-835": ["Shinden_kaihatsu"], "wh-836": ["Cell_(biology)", "Obshchina"], "wh-839": ["David_Hume"], "wh-841": ["Consul", "Persia"],
+    "wh-842": ["Historiē", "Pax_Tokugawa"], "wh-843": ["Chōnin"], "wh-845": ["Fujiwara_no_Sumitomo"], "wh-848": ["Plantations_in_the_American_South"],
+    "wh-849": ["Plantations_in_the_American_South"], "wh-852": ["Historiē", "State_of_Palestine"], "wh-853": ["Botany"], "wh-854": ["Heka_(god)"],
+    "wh-860": ["Barbarian"], "wh-864": ["Impressment"], "wh-869": ["Crystal", "Historiē"], "wh-872": ["Aztec_Empire", "Persia"]
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
