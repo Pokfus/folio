@@ -683,7 +683,7 @@
     "gr-044": ["United_States_House_of_Representatives"], "gr-047": ["Mari_people"], "gr-054": ["Spoke"], "gr-056": ["Spoke"],
     "gr-067": ["German_World_War_II_fortresses"], "gr-090": ["United_States_House_of_Representatives"], "gr-092": ["Scale_(zoology)"], "gr-094": ["Ear"],
     "gr-096": ["Hippopotamus"],
-    "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece"],
+    "gr-013": ["Ancient_Greece"], "gr-057": ["Ancient_Greece"], "gr-061": ["Ancient_Greece"], "gr-062": ["Ancient_Greece", "Ear"], "gr-880": ["Ancient_Greece", "Rome", "Milan", "Council"],
     "gr-905": ["Ancient_Greece"], "gr-043": ["Gaia"], "gr-278": ["Gaia"], "gr-892": ["Gaia", "Earth", "God", "Water", "Rhea_(moon)", "Horse"],
     "gr-030": ["Sanctuary"], "gr-086": ["Horse", "Asia"], "gr-098": ["Wolf"], "gr-127": ["Horse"], "gr-129": ["Wolf"], "gr-153": ["Archelaus_(general)", "Truth"],
     "gr-156": ["Aeolians"], "gr-217": ["Ionians"], "gr-279": ["Council", "Creon"], "gr-319": ["Bird"], "gr-350": ["Aeolians", "Melos", "Republic"],
@@ -967,6 +967,8 @@
     "gr-893": ["Earth", "God", "Water", "Wheat", "Rhea_(moon)", "Horse", "Cattle", "Gaia"],
     "gr-894": ["Earth", "God", "Rhea_(moon)", "4_Vesta"],
     "gr-895": ["Earth", "God", "Rhea_(moon)", "Pluto", "Gold"],
+    "gr-876": ["Nile"],
+    "gr-879": ["Alexandria"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

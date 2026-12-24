@@ -1291,6 +1291,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
+| Second Sophistic: Period | late 1st to early 3rd century CE | Martin Korenjak, review of The Oxford Handbook of the Second Sophistic, ed. Daniel S.… (`gr-879`) |
+| Second Sophistic: Named | 230 – 238 CE, by Philostratus | Philostratus, Lives of the Sophists, trans. Wilmer Cave Wright, Loeb Classical Library… (`gr-879`) |
 | mixed constitution: Key text | Polybius’s Histories, Book 6 | Frank W. Walbank, “A Greek Looks at Rome: Polybius VI Revisited,” Scripta Classica… (`gr-866`) |
 | Pyrrhus of Epirus: Birth | 319 or 318 BCE | Matthew D. Turner, Michael J. Lawson and Kevin D. Smith, “‘The Terrors of Kingly Power’:… (`gr-846`) |
 | Pyrrhus of Epirus: King of Epirus | c. 306 – 302 BCE, again from c. 297 BCE | William Smith, ed., “Pyrrhus,” in Dictionary of Greek and Roman Biography and Mythology,… (`gr-846`) |
@@ -1376,16 +1378,21 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Caesarion: Co-ruler | probably from 2 September 44 BCE | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
 | Caesarion: King of Kings | 34 BCE (age 13) | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
 | Caesarion: Death | probably late August 30 BCE (age 17) | Chris Bennett, “Ptolemy XV,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-875`) |
-| Cleopatra VII: Reigned | 51 – 30 BCE | Jona Lendering, “Cleopatra VII Philopator,” Livius.org, last modified 10 August 2020, (`gr-876`) |
-| Cleopatra VII: Actium | 31 BCE | Joseph G. Manning, Francis Ludlow, Alexander R. Stine, William R. Boos, Michael Sigl and… (`gr-876`) |
-| Cleopatra VII: Died | 30 BCE | Jona Lendering, “Cleopatra VII Philopator,” Livius.org, last modified 10 August 2020, (`gr-876`) |
-| province of Achaea: Created | 27 BCE | Tacitus, Annals 1.76 with the Loeb editor’s notes, trans. John Jackson, Loeb Classical… (`gr-877`) |
-| province of Achaea: Corinth colony | 44 BCE | Mark Cartwright, “Corinth,” World History Encyclopedia, published 2 September 2009, (`gr-877`) |
-| Carneades: Embassy to Rome | 155 BCE | Aulus Gellius, Attic Nights 6.14, trans. J. C. Rolfe, Loeb Classical Library (Cambridge,… (`gr-878`) |
-| Carneades: Died | 129/8 BCE | James Allen, “Carneades,” in The Stanford Encyclopedia of Philosophy, first published 11… (`gr-878`) |
-| Manuel Chrysoloras: Taught Greek | 1397 – 1400 | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
-| Manuel Chrysoloras: Letter on Rome | 1411 | Aslıhan Akışık Karakullukçu, “Manuēl Khrysolōras’ın Roma ve Konstantinopolis… (`gr-880`) |
-| Manuel Chrysoloras: Died | 15 April 1415 | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
+| Cleopatra VII: Birth | probably December 70 or January 69 BCE | Chris Bennett, “Cleopatra VII,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-876`) |
+| Cleopatra VII: Accession | 51 BCE (age 18) | Chris Bennett, “Cleopatra VII,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-876`) |
+| Cleopatra VII: Actium | 2 September 31 BCE (age 38) | Cassius Dio, Roman History 51.1–17, trans. Earnest Cary, Loeb Classical Library, vol. 6… (`gr-876`) |
+| Cleopatra VII: Death | probably 12 August 30 BCE (age 39), Alexandria | Chris Bennett, “Cleopatra VII,” Egyptian Royal Genealogy, 2001–2007, archived by Tyndale… (`gr-876`) |
+| province of Achaea: Created | 27 BCE | Aleksandar Simić, “Cities of Province Achaea in Roman Period,” Rostra 11, no. 11 (2021):… (`gr-877`) |
+| province of Achaea: Emperor’s rule | 15 – 44 CE | Henry Furneaux, ed., The Annals of Tacitus, vol. 1, 2nd ed. (Oxford: Clarendon Press,… (`gr-877`) |
+| province of Achaea: Freed by Nero | 67 CE (some say 66) | “Edict of Nero on Greek Freedom,” in Allan Chester Johnson, Paul Robinson Coleman-Norton… (`gr-877`) |
+| Carneades: Birth | 214 BCE, Cyrene | James Allen, “Carneades,” in The Stanford Encyclopedia of Philosophy, first published 11… (`gr-878`) |
+| Carneades: Embassy to Rome | 155 BCE (about age 59) | Aulus Gellius, Attic Nights 6.14, trans. J. C. Rolfe, Loeb Classical Library (Cambridge,… (`gr-878`) |
+| Carneades: Death | 129/128 BCE (age 85) | James Allen, “Carneades,” in The Stanford Encyclopedia of Philosophy, first published 11… (`gr-878`) |
+| Manuel Chrysoloras: Birth | about 1350, Constantinople | Aslıhan Akışık Karakullukçu, “Manuēl Khrysolōras’ın Roma ve Konstantinopolis… (`gr-880`) |
+| Manuel Chrysoloras: Taught Greek | 1397 – 1400, Florence | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
+| Manuel Chrysoloras: Embassies | 1407 – 1410, Paris and London | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
+| Manuel Chrysoloras: Death | 15 April 1415 (about age 65), at or near Constance | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
+| Manuel Chrysoloras: Grammar | Erotemata, printed at Venice in 1484 | Ian Thomson, “Manuel Chrysoloras and the Early Italian Renaissance,” Greek, Roman, and… (`gr-880`) |
 
 
 ## The Olympians and cosmogony (confirmed by B93 – B94, `gr-881` – `gr-900`)
@@ -2436,10 +2443,11 @@ gr-872: 48
 gr-873: 42
 gr-874: 31
 gr-875: 47; 44; 34; 30
-gr-876: 70; 69; 51; 30; 31
-gr-877: 44; 27
-gr-878: 155; 129
-gr-880: 1397; 1400; 1407; 1410; 1415; 1484
+gr-876: 51; 31; 30
+gr-877: 27; 15; 44; 67
+gr-878: 155; 214
+gr-879: 230; 238
+gr-880: 1397; 1400; 1415; 1484
 gr-886: 700
 gr-887: 700
 gr-888: 700
