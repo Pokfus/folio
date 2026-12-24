@@ -24879,7 +24879,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Presidency_of_Richard_Nixon": "1969–1974",
 "Vietnamization": "1969–1973",
 "Pentagon_Papers": "1967–1971",
-"Vietnam_War_casualties": "1955–1975"
+"Vietnam_War_casualties": "1955–1975",
+"LGBTQ_movements_in_the_United_States": "1950–present",
+"Disability_rights_movement": "1960s–present",
+"Environmental_movement_in_the_United_States": "1960s–present",
+"Silent_Spring": "1962",
+"Earth_Day": "22 April 1970"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47984,9 +47989,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Red_Power_movement": ["event","history","politics","activism","united states"],
 "Asian_American_movement": ["event","history","politics","activism","united states"],
 "Stonewall_riots": ["event","history","politics","activism","civil rights","united states"],
-"LGBTQ_movements_in_the_United_States": ["concept","history","civil rights","united states","lgbtq"],
-"Disability_rights_movement": ["concept","history","civil rights","politics","disability"],
-"Environmental_movement_in_the_United_States": ["concept","history","environment","united states"],
+"LGBTQ_movements_in_the_United_States": ["movement","history","civil rights","united states","lgbtq"],
+"Disability_rights_movement": ["movement","history","civil rights","politics","disability"],
+"Environmental_movement_in_the_United_States": ["movement","history","environment","united states"],
 "Silent_Spring": ["text","history","environment","science","literature"],
 "Earth_Day": ["event","history","environment","politics"],
 "Ralph_Nader": ["person","history","law","politics","united states"],
