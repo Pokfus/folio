@@ -47945,7 +47945,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Selma_to_Montgomery_marches": ["event","history","civil rights","united states","alabama"],
 "Voting_Rights_Act_of_1965": ["text","law","history","civil rights","voting rights","united states"],
 "Malcolm_X": ["person","history","civil rights","religion","united states"],
-"Black_power": ["concept","history","civil rights","politics","united states"],
+"Black_power": ["event","history","civil rights","politics","united states"],
 "Presidency_of_Lyndon_B._Johnson": ["era","politics","history","united states"],
 "Great_Society": ["era","politics","history","united states"],
 "War_on_poverty": ["event","politics","history","united states"],
