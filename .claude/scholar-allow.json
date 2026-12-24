@@ -1418,6 +1418,13 @@
  "us-648": {
   "Pollard": "ORIGINATOR: coined, wrote or devised the answer term"
  },
+ "us-659": {
+  "McLaughlin": "ACTOR: participant or witness, not scholar"
+ },
+ "us-660": {
+  "Howard": "ACTOR: participant or witness, not scholar",
+  "Wolf": "ACTOR: participant or witness, not scholar"
+ },
  "us-665": {
   "Turner": "ORIGINATOR: coined, wrote or devised the answer term"
  },
