@@ -87196,27 +87196,28 @@
    "status": "ok"
   },
   "eg-941": {
-   "answer": "Colossi of Biahmu",
-   "title": "Pedestals of Biahmu",
-   "url": "https://en.wikipedia.org/wiki/Pedestals_of_Biahmu",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Colossi of Biahmu"
+   "answer": "colossal statue",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-942": {
-   "answer": "androsphinx",
+   "answer": "sphinx",
    "title": "Sphinx",
    "url": "https://en.wikipedia.org/wiki/Sphinx",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Androsphinx"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-943": {
-   "answer": "Ostracon of Senenmut",
-   "title": "Ostracon of Senenmut",
-   "url": "https://en.wikipedia.org/wiki/Ostracon_of_Senenmut",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "figured ostracon",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-944": {
    "answer": "Tomb of Two Brothers",
@@ -87226,11 +87227,12 @@
    "status": "ok"
   },
   "eg-945": {
-   "answer": "Treasure of El Lahun",
-   "title": "Treasure of El Lahun",
-   "url": "https://en.wikipedia.org/wiki/Treasure_of_El_Lahun",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "ancient Egyptian metalwork",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-946": {
    "answer": "core-formed glass",
@@ -87255,32 +87257,28 @@
    "from": "William the Hippo"
   },
   "eg-948": {
-   "answer": "Throne of Princess Sitamun",
-   "title": "Throne of Princess Sitamun",
-   "url": "https://en.wikipedia.org/wiki/Throne_of_Princess_Sitamun",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-949": {
-   "answer": "Iuty",
-   "title": "Iuty",
-   "url": "https://en.wikipedia.org/wiki/Iuty",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-950": {
-   "answer": "ka statue of Awibre Hor",
+   "answer": "ancient Egyptian furniture",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Hor Awibre",
-    "Ka statue",
-    "Art of ancient Egypt",
-    "Hatshepsut",
-    "Ramesses II"
-   ]
+   "manual": true
+  },
+  "eg-949": {
+   "answer": "ancient Egyptian artist",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
+  },
+  "eg-950": {
+   "answer": "ka statue",
+   "title": "Ka statue",
+   "url": "https://en.wikipedia.org/wiki/Ka_statue",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "ru-701": {
    "answer": "Hungarian Revolution of 1956",

@@ -1716,16 +1716,16 @@ safe.
     eg-938  Rahotep and Nofret
     eg-939  ancient Egyptian statue
     eg-940  Kaaper
-    eg-941  Colossi of Biahmu
-    eg-942  androsphinx
-    eg-943  Ostracon of Senenmut
+    eg-941  colossal statue
+    eg-942  sphinx
+    eg-943  figured ostracon
     eg-944  Tomb of Two Brothers
-    eg-945  Treasure of El Lahun
+    eg-945  ancient Egyptian metalwork
     eg-946  core-formed glass
     eg-947  William the Hippo
-    eg-948  Throne of Princess Sitamun
-    eg-949  Iuty
-    eg-950  ka statue of Awibre Hor
+    eg-948  ancient Egyptian furniture
+    eg-949  ancient Egyptian artist
+    eg-950  ka statue
     eg-951  cavetto cornice
     eg-952  mudbrick
     eg-953  sandstone

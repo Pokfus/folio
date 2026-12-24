@@ -16703,7 +16703,14 @@ window.GLOSSARY = {
 "Ancient_Egyptian_letter": "",
 "Onomasticon": "",
 "Temple_library": "",
-"Ancient_Egyptian_statue": ""
+"Ancient_Egyptian_statue": "",
+"Colossal_statue": "",
+"Sphinx": "",
+"Figured_ostracon": "",
+"Ancient_Egyptian_metalwork": "",
+"Ancient_Egyptian_furniture": "",
+"Ancient_Egyptian_artist": "",
+"Ka_statue": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24876,7 +24883,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Meidum_Geese": "c. 2613 – 2589 BCE",
 "Egyptian_blue": "from c. 3100 BCE",
 "Seated_statues_of_Rahotep_and_Nofret": "c. 2613 – 2589 BCE",
-"Kaaper": "c. 2558 – 2487 BCE"
+"Kaaper": "c. 2558 – 2487 BCE",
+"Tomb_of_Two_Brothers": "c. 1900–1800 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33130,10 +33138,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Pedestals_of_Biahmu": ["Colossi of Biahmu","Biahmu colossi","Pyramids of Biahmu"],
 "Androsphinx": ["androsphinxes","man-headed sphinx","human-headed sphinx"],
 "Ostracon_of_Senenmut": ["Senenmut ostracon","gridded sketch of Senenmut"],
-"Tomb_of_Two_Brothers": ["tomb of Nakhtankh and Khnumnakht","Tomb of the Two Brothers"],
+"Tomb_of_Two_Brothers": ["Tomb of Two Brothers","Tomb of the Two Brothers","Two Brothers of Manchester","Khnum-nakht and Nakht-ankh"],
 "Treasure_of_El_Lahun": ["Lahun treasure","Treasure of Lahun","El Lahun treasure"],
-"Core-formed_glass": ["core-formed glass","core-formed vessel","core-formed vessels"],
-"William_(hippopotamus_figurine)": ["William the Hippo","William the faience hippopotamus"],
+"Core-formed_glass": ["core-formed glass","core-formed vessel","core forming"],
+"William_(hippopotamus_figurine)": ["William the Hippo","William the Hippopotamus","William (hippopotamus figurine)"],
 "Throne_of_Princess_Sitamun": ["Chair of Sitamun","Chair of Princess Sitamun","Throne of Sitamun"],
 "Iuty": ["Auta","Iuty (sculptor)"],
 "Hor_Awibre": ["ka statue of Awibre Hor","Awibre Hor","Auibre Hor"],
@@ -36446,7 +36454,14 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_letter": ["ancient Egyptian letter","ancient Egyptian letters","Egyptian letter","Egyptian letters","model letter","model letters"],
 "Onomasticon": ["onomasticon","onomastica","Onomasticon of Amenope"],
 "Temple_library": ["temple library","temple libraries","House of Books","house of books"],
-"Ancient_Egyptian_statue": ["ancient Egyptian statue","ancient Egyptian statues","Egyptian statue","Egyptian statues","ancient Egyptian statuary","Egyptian royal statuary"]
+"Ancient_Egyptian_statue": ["ancient Egyptian statue","ancient Egyptian statues","Egyptian statue","Egyptian statues","ancient Egyptian statuary","Egyptian royal statuary"],
+"Colossal_statue": ["colossal statue","colossal statues","colossus statue","colossi"],
+"Sphinx": ["sphinx","sphinxes","Egyptian sphinx"],
+"Figured_ostracon": ["figured ostracon","figured ostraca","pictorial ostracon","pictorial ostraca"],
+"Ancient_Egyptian_metalwork": ["ancient Egyptian metalwork","Egyptian metalwork","Egyptian metalworking","ancient Egyptian metalworking"],
+"Ancient_Egyptian_furniture": ["ancient Egyptian furniture","Egyptian furniture"],
+"Ancient_Egyptian_artist": ["ancient Egyptian artist","ancient Egyptian artists","Egyptian artist","scribe of forms","scribe of outlines"],
+"Ka_statue": ["ka statue","ka statues","ka-statue"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -49338,9 +49353,9 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Pedestals_of_Biahmu": ["object","art","history","egypt","middle kingdom"],
 "Androsphinx": ["object","art","religion","egypt"],
 "Ostracon_of_Senenmut": ["object","art","egypt","new kingdom"],
-"Tomb_of_Two_Brothers": ["building","art","egypt","middle kingdom"],
+"Tomb_of_Two_Brothers": ["place","tomb","burial","egypt","middle kingdom"],
 "Treasure_of_El_Lahun": ["object","art","egypt","middle kingdom"],
-"Core-formed_glass": ["technology","art","egypt","new kingdom"],
+"Core-formed_glass": ["object","art","technology","egypt"],
 "William_(hippopotamus_figurine)": ["object","art","egypt","middle kingdom"],
 "Throne_of_Princess_Sitamun": ["object","art","egypt","new kingdom"],
 "Iuty": ["person","art","egypt","new kingdom"],
@@ -53511,7 +53526,14 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_letter": ["text","writing","communication","egypt"],
 "Onomasticon": ["text","language","education","writing"],
 "Temple_library": ["building","religion","writing","literature"],
-"Ancient_Egyptian_statue": ["object","art","religion","egypt"]
+"Ancient_Egyptian_statue": ["object","art","religion","egypt"],
+"Colossal_statue": ["object","art","sculpture","egypt","ancient greece"],
+"Sphinx": ["concept","mythology","art","egypt","ancient greece"],
+"Figured_ostracon": ["object","art","egypt","new kingdom"],
+"Ancient_Egyptian_metalwork": ["technology","metalwork","crafts","egypt"],
+"Ancient_Egyptian_furniture": ["object","art","egypt","work"],
+"Ancient_Egyptian_artist": ["people","art","work","egypt"],
+"Ka_statue": ["object","art","religion","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
