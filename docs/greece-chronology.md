@@ -846,7 +846,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Acropolis base of Euphronios | c. 475 BCE? | IG I³ 824 (`gr-654`) |
 | White-ground lekythoi, many-coloured | from c. 470 BCE to the end of the 5th century BCE | Miller 2006 (review of Oakley) (`gr-655`) |
 | Spartan hegemony | 404–371 BCE | Kulesza 2022; Diodorus 14.10 (`gr-656`) |
-| Seizure of the Cadmea | 382 BCE; recovered late 379 BCE | Kulesza 2022 (`gr-656`) |
+| Seizure of the Cadmea | 382 BCE; recovered winter 379/378 BCE | Kulesza 2022 (`gr-656`) |
 | Mantinea surrendered to Sparta | 384 BCE | Kulesza 2022 (`gr-656`) |
 | Corinthian War | 395–387 BCE | Attic Inscriptions Online; Kulesza 2022 (`gr-657`) |
 | Battle of Haliartus, death of Lysander | 395 BCE | Xenophon, Hellenica 3.5 (`gr-657`) |
@@ -886,10 +886,11 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Academy | founded in the 380s BCE (387 or 383, both estimates); last known head leaves 89/88 BCE; Sulla 86 BCE; Justinian’s ban of 529 CE is on a later school | IEP; SEP “Philo of Larissa”; Caruso 2012 (`gr-678`) |
 | Plato, Republic | written c. 380 – 370 BCE (McAleer ‘around 380’, Sansone ‘the 370s’); set decades earlier, 429, 421 or 411 BCE all argued | Sansone; McAleer 2020; Verlinsky 2014 (`gr-679`) |
 | Theory of Forms | no year given; the order of the dialogues is a modern estimate | Kraut; Silverman (`gr-680`) |
-| Aristotle | born 384 BCE; school founded 335 BCE; died 322 BCE | Christopher Shields, “Aristotle,” The Stanford Encyclopedia of Philosophy, first… (`gr-682`) |
-| Aristotle: life table | Academy from about age 17; Assos 347 BCE; Lesbos about 3 years later; Pella 343 BCE; Lyceum 335 BCE; Chalcis after 323 BCE; died 322 BCE | Christopher Shields, “Aristotle,” Stanford Encyclopedia of Philosophy (`gr-682`) |
-| Lyceum | Aristotle begins 335 BCE; leaves 323 BCE; Sulla's sack 86 BCE | William Morison, “The Lyceum,” Internet Encyclopedia of Philosophy (`gr-683`) |
-| Politics | mentions Philip's murder 336 BCE; Aristotle died 322 BCE | Jona Lendering, “Philip II of Macedonia (6),” Livius.org (`gr-684`) |
+| Ladder of love | undatable; the party is set in 416 BCE | Finkelberg 2021 (`gr-681`) |
+| Aristotle | born 384 BCE; with Alexander from about 343 BCE; school c. 335 BCE; left Athens 323 BCE; died 322 BCE | Shields, SEP; Diogenes Laertius 5.9–10 (Mesquita and Mota 2026) (`gr-682`) |
+| Lyceum | school from c. 335 BCE; Aristotle leaves 323 BCE; Theophrastus dies c. 287 BCE; Sulla takes Athens 86 BCE; site found 1996 | Morison, IEP; Ierodiakonou, SEP; Plutarch, Sulla 12 (`gr-683`) |
+| Politics | worked on c. 335 – 323 BCE; mentions the murder of Philip II, 336 BCE | Miller, SEP; Politics 5.1311b (`gr-684`) |
+| Nicomachean Ethics | undatable; 4th century BCE | Kraut, SEP (`gr-685`) |
 | Diogenes of Sinope: old man | 328 – 325 BCE (113th Olympiad) | D. R. Dudley, A History of Cynicism from Diogenes to the 6th Century A.D. (London:… (`gr-687`) |
 | Diogenes of Sinope: died | 323 BCE (Demetrius: the day Alexander died) | Eduard Zeller, Socrates and the Socratic Schools, trans. Oswald J. Reichel (London:… (`gr-687`) |
 | Cynicism: Diogenes an old man | 328 – 325 BCE (113th Olympiad) | D. R. Dudley, A History of Cynicism from Diogenes to the 6th Century A.D. (London:… (`gr-688`) |
@@ -2089,8 +2090,8 @@ gr-677: 428; 427; 424; 423; 380; 348; 347
 gr-678: 380; 86
 gr-679: 380; 370
 gr-682: 384; 335; 322
-gr-683: 335; 323; 86
-gr-684: 336; 322
+gr-683: 335; 86
+gr-684: 335
 gr-687: 323
 gr-689: 436; 346; 338
 gr-690: 411; 322
