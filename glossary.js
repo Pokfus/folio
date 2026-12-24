@@ -18194,8 +18194,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Tragic_mask": "from the late 6th century BCE, by tradition",
 "Anabasis": "401 – 399 BCE",
 "Antiphon": "c. 480 BCE – 411 BCE",
-"Apology_(Plato)": "399 BCE",
-"Elenchus": "c. 470 BCE – 399 BCE",
+"Apology_(Plato)": "after 399 BCE",
+"Elenchus": "5th – 4th century BCE",
 "Gorgias": "c. 485 – c. 375 BCE",
 "Prodicus": "5th century BCE; still teaching in 399 BCE, as Plato tells it",
 "Protagoras": "c. 490 BCE – c. 420 BCE",
@@ -36144,7 +36144,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Anabasis": ["Anabasis of Xenophon"],
 "Protagoras": ["Protagoras of Abdera"],
 "Gorgias": ["Gorgias of Leontini"],
-"Prodicus": ["Prodicus of Ceos"]
+"Prodicus": ["Prodicus of Ceos"],
+"Antiphon": ["Antiphon of Rhamnous"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

@@ -786,12 +786,14 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Gorgias | born c. 485 – 483 BCE, died c. 380 – 375 BCE (estimates; 485–380 in Taylor and Lee, 483–375 in Higgins); 105 years in Pausanias 6.17.9, 108 and 109 in later writers | as named (`gr-624`) |
 | Embassy of Leontini | 427 BCE | Diodorus 12.53; Bonazzi 2023 (`gr-624`) |
 | Prodicus | born and died unknown; near contemporary of Socrates; named as teaching in Plato’s Apology, set in 399 BCE | Taylor and Lee 2025 (`gr-625`) |
-| Antiphon: Four Hundred | 411 BCE | Michael Gagarin, review of Gerard J. Pendrick, ed., Antiphon the Sophist: The Fragments… (`gr-626`) |
-| Socrates | born 469 BCE; Potidaea 432 BCE; Delium 424 BCE; Amphipolis 422 BCE; married Xanthippe about 416 BCE; the Arginusae trial 406 BCE; Leon of Salamis 404 BCE; executed 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-627`) |
-| Socrates executed | 399 BCE | James M. Ambury, “Socrates,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-627`) |
-| trial of Socrates: Socrates executed | 399 BCE | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-629`) |
-| trial of Socrates: Amnesty | 403 BCE (the Thirty overthrown) | James M. Ambury, “Socrates,” Internet Encyclopedia of Philosophy, accessed 15 October… (`gr-629`) |
-| Apology: Socrates executed | 399 BCE (the trial) | Debra Nails and S. Sara Monoson, “Socrates,” Stanford Encyclopedia of Philosophy, first… (`gr-630`) |
+| Antiphon born | c. 480 BCE, a rough guess from ‘the time of the Persian Wars’ | [Plutarch], Lives of the Ten Orators 832 (`gr-626`) |
+| Antiphon planned the coup of the Four Hundred, tried and executed | 411 BCE | Thucydides 8.68; Phillips (`gr-626`) |
+| Socrates born | 470 or 469 BCE, from the age of 70 at the trial | Plato, Apology 17d; Diogenes Laertius 2.44 (`gr-627`) |
+| Socrates at Potidaea, Delium, Amphipolis | 432–429, 424, 422 BCE | SEP (`gr-627`) |
+| Socrates executed | 399 BCE | SEP; Filonik (`gr-627`) |
+| Elenchus | undatable; seen in Plato’s early dialogues | Woodruff, SEP (`gr-628`) |
+| Trial and execution of Socrates | 399 BCE; the month is disputed | SEP; Hansen (`gr-629`) |
+| Plato, Apology | set in 399 BCE; written after it, year unknown | SEP; de Laguna (`gr-630`) |
 
 ## Classical arts and thought, Hippocrates to the Charioteer (confirmed by B66–B68, `gr-631` – `gr-645`)
 
@@ -2029,10 +2031,6 @@ gr-622: 450
 gr-623: 490; 444; 420
 gr-624: 485; 427; 380
 gr-625: 399
-gr-626: 480; 411
-gr-627: 469; 432; 424; 399
-gr-629: 399
-gr-630: 399
 gr-631: 399
 gr-632: 460
 gr-634: 300
