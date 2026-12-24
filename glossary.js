@@ -18211,16 +18211,16 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Incommensurability": "perhaps 5th century BCE",
 "Leucippus": "active 5th century BCE",
 "Memorabilia": "after 399 BCE",
-"Atomism": "from c. 450 BCE",
-"Charioteer_of_Delphi": "c. 475 BCE",
-"Classical_Greek_sculpture": "c. 480 BCE – 323 BCE",
+"Atomism": "from the 5th century BCE",
+"Charioteer_of_Delphi": "c. 478 – 450 BCE",
+"Classical_Greek_sculpture": "c. 480 – 323 BCE",
 "Discobolus": "c. 455 BCE",
 "Doryphoros": "c. 440 BCE",
-"Kritios_Boy": "c. 480 BCE",
+"Kritios_Boy": "c. 485 – 470 BCE",
 "Myron": "active c. 470 BCE – 440 BCE",
 "Polykleitos": "active c. 460 BCE – 415 BCE",
 "Riace_bronzes": "c. 460 BCE – 450 BCE",
-"Severe_style": "c. 480 BCE – 450 BCE",
+"Severe_style": "480 – 450 BCE",
 "Battle_of_Cnidus": "394 BCE",
 "Battle_of_Coronea": "394 BCE",
 "Battle_of_Nemea": "394 BCE",
@@ -36145,7 +36145,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Protagoras": ["Protagoras of Abdera"],
 "Gorgias": ["Gorgias of Leontini"],
 "Prodicus": ["Prodicus of Ceos"],
-"Antiphon": ["Antiphon of Rhamnous"]
+"Antiphon": ["Antiphon of Rhamnous"],
+"Atomism": ["Greek atomism","ancient atomism"],
+"Severe_style": ["Early Classical style","Severe Style"],
+"Kritios_Boy": ["Critius Boy","Kritian Boy"],
+"Charioteer_of_Delphi": ["Delphi Charioteer"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

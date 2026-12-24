@@ -814,11 +814,17 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Democritus: Born | 460 – 457 BCE (Apollodorus) or 470/469 BCE (Thrasyllus) | Heath 1921, 176 (`gr-639`) |
 | Democritus: Died | unknown; ancient ages of 90 to 109 years | Heath 1921, 176 (`gr-639`) |
 | Leucippus: active | 5th century BCE, exact dates unknown | SEP, “Leucippus” (`gr-640`) |
-| Classical period | Period 480 – 323 BCE; Early Classical 480 – 450 BCE; later phase 450 – 323 BCE | Fiona Greenland, review of Ancient Greece: Art, Architecture, and History, by Marina… (`gr-642`) |
-| Severe style: Early Classical in art history | Period 480 – 450 BCE | Fiona Greenland, review of Ancient Greece: Art, Architecture, and History, by Marina… (`gr-643`) |
-| Kritios Boy | Made after 480 BCE (the Acropolis Museum) | Acropolis Museum, “Youth statue. The ‘Kritios Boy’,” Explore Collections, accessed 15… (`gr-644`) |
-| Kritios Boy: Tyrannicides | replacement group 477/6 BCE | Catherine M. Keesling, review of Les Tyrannicides d’Athènes: vie et mort de deux statues,… (`gr-644`) |
-| Pythian chariot win at Delphi | Won (Polyzalos) 478 or 474 BCE; Won (Hieron) 470 BCE | Museum of Delphi, “Selected Exhibits: The Charioteer,” accessed 15 October 2026 (`gr-645`) |
+| Atomism: first taught | 5th century BCE | SEP, “Ancient Atomism” (`gr-641`) |
+| Atomism: revised by Epicurus at Athens | from 307/306 BCE | SEP, “Epicurus” (`gr-641`) |
+| Classical Greek sculpture: period | c. 480 – 323 BCE, a modern convention | Greenland 2004 (review); Stewart 2008 (`gr-642`) |
+| Temple of Zeus at Olympia: built | c. 470 – 457 BCE | Stewart 2008, part 2 (`gr-642`) |
+| Severe style: usual dates | 480 – 450 BCE | Adornato 2019, 557 (`gr-643`) |
+| Severe style: Tyrannicides | 477/476 BCE | Stewart 2008, part 3 (`gr-643`) |
+| Temple of Zeus at Olympia: built | c. 470 – 457 BCE | Stewart 2008, part 2 (`gr-643`) |
+| Kritios Boy: made | c. 485 – 470 BCE, disputed (Perseus c. 480; Cambridge 485 – 480; Stewart 475 – 470) | Perseus catalogue; Stewart 2008, part 1 (`gr-644`) |
+| Kritios Boy: found | body 1865 – 1866, head 1888 | Stewart 2008, part 1, 408 (`gr-644`) |
+| Charioteer of Delphi: made | 478 – 450 BCE, disputed (478/474 the museum; 470 – 466 Mille 2023; 460s Stewart 2008; 470 – 450 Adornato 2008) | as named (`gr-645`) |
+| Charioteer of Delphi: found | 1896 | Museum of Classical Archaeology, Cambridge (`gr-645`) |
 
 ## Classical arts and the Corinthian War to Mantinea (confirmed by B68–B70, `gr-646` – `gr-675`)
 
@@ -2038,10 +2044,11 @@ gr-636: 500
 gr-637: 450
 gr-638: 500; 428
 gr-639: 460
-gr-642: 480; 323; 450
-gr-643: 480; 450
-gr-644: 480; 1865; 1866; 1888
-gr-645: 478; 470; 1892
+gr-641: 307
+gr-642: 480
+gr-643: 480; 477
+gr-644: 485; 1865; 1888
+gr-645: 478; 1896
 gr-646: 460; 450; 440; 430; 1972
 gr-647: 450
 gr-649: 452
