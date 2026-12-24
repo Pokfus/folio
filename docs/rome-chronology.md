@@ -599,7 +599,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Propertius born (a guess) | c. 50 BCE | `rm-957` |
 | Propertius: first book published (estimate) | c. 26 – 25 BCE | `rm-957` |
 | the Tomb of Eurysaces built (the Capitoline Museums 40 – 30 BCE; Turismo Roma 30 – 20 BCE) / enclosed by Honorius / uncovered | c. 40 – 20 BCE / early 5th century CE / 1838 | `rm-971` |
-| the Pompeian styles (Mau): the first / the second begins / the fourth / the scheme published | c. 200 – 90 BCE / c. 80 BCE / c. 50 – 79 CE / 1882 | `rm-977` |
+| the Pompeian styles: first / second / third / fourth / the scheme published | c. 200 – 80 BCE / c. 80 – 15 BCE / c. 15 BCE – 50 CE / c. 50 – 79 CE / 1882 | `rm-977` |
 | the Basilica Aemilia: contracted / rebuilt by Paullus / burned | 179 BCE / 55 – 34 BCE / 14 BCE | `rm-984` |
 | Roman aqueducts: the first at Rome (Aqua Appia) / Agrippa's water board / the last at Rome (Aqua Alexandrina) / cut by the Goths | 312 BCE / 11 BCE / 226 CE / 537 CE | `rm-988` |
 | Rome's 11 aqueducts (the table of `rm-988`): Appia / Old Anio / Marcia / Tepula / Julia / Virgo / Alsietina / Claudia and Anio Novus / Traiana / Alexandrina | 312 BCE / 273 BCE (Bennett's note to Frontinus 1.6) / 144 – 140 BCE / 125 BCE / 33 BCE / 19 BCE / 2 BCE (Deming) / 38 – 52 CE / 109 CE / 226 CE | `rm-988` |
@@ -935,7 +935,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Golden Ass written (estimates run from the 150s to the 180s) | c. 150 – 190 CE | `rm-968` |
 | the Cancelleria Reliefs carved under Domitian / also dated (one specialist) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
 | the Farnese Hercules: the Greek model / the copy carved / the statue found / the ancient legs put back and the statue taken to Naples | c. 400 – 300 BCE / c. 200 – 300 CE / 1546 / 1787 | `rm-975` |
-| the House of the Vettii: buried / excavated / also dated / reopened | 79 CE / 1894 – 1895 / 1894 – 1896 / 2023 | `rm-976` |
+| the House of the Vettii: buried / earthquake repairs / excavated / fully reopened | 79 CE / after 62 or 63 CE / 1894 – 1896 (or 1895) / 10 January 2023 | `rm-976` |
 | the Maison Carrée: one dating (Livius) / the inscription read / Jefferson's Capitol design | 20 BCE / 1758 / 1785 | `rm-979` |
 | the Composite order codified (Serlio's fourth book) | 1537 | `rm-983` |
 | the Arch of Septimius Severus dedicated | 203 CE | `rm-986` |
@@ -1093,7 +1093,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the child of Frusino thrown into the sea (Livy 27.37) | 207 BCE | `rm-920` |
 | Ammianus Marcellinus: born / joins Ursicinus / escapes from Amida / last attested | c. 330 CE / 353 CE / 359 CE / 391 CE | `rm-969` |
 | Poggio Bracciolini: born / Cicero's speeches found / Quintilian found / Lucretius found / died | 11 February 1380 / 1415 / 1416 / 1417 / 30 October 1459 | `rm-970` |
-| the Villa Romana del Casale: main phase / later phase / also dated (a review) / excavated | c. 320 – 330 CE / c. 370 – 395 CE / c. 370 – 380 CE / 1950 – 1954 | `rm-978` |
+| the Villa Romana del Casale: built / one late dating / medieval village / excavated / World Heritage | c. 300 – 350 CE / c. 370 – 380 CE / 10th – 12th centuries / 1950 – 1954 | `rm-978` |
 | the Saepinum inscription on the imperial drove road | 169 – 172 CE | `rm-002` |
 | the earthquakes of Amatrice and Norcia (central Apennines) | 2016 | `rm-002` |
 | the Tiber's floods: first and last recorded by ancient writers | 414 BCE / 398 CE | `rm-003` |
@@ -1952,8 +1952,9 @@ rm-971: 40; 20; 1838
 rm-972: 400; 200; 1564
 rm-974: 81; 96; 1937; 1939
 rm-975: 200; 300; 1546
-rm-977: 200; 90; 80; 50; 79; 1882
-rm-978: 320; 330; 370; 395; 1950; 1954
+rm-976: 79; 2023
+rm-977: 200; 80; 15; 50; 79
+rm-978: 300; 350; 1950; 1954
 rm-979: 20; 1758
 rm-984: 179; 55; 34; 14
 rm-986: 203
