@@ -97934,6 +97934,18 @@
    "label": "Luxor Temple",
    "title": "Luxor Temple"
   },
+  "Q2732880": {
+   "coord": [
+    30.5492,
+    38.8562
+   ],
+   "classes": [
+    "Q839954",
+    "Q15661340"
+   ],
+   "label": "Ipsos",
+   "title": "Ipsus"
+   },
   "Q170062": {
    "coord": [
     19.02,

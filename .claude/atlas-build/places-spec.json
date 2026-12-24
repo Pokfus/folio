@@ -13279,6 +13279,30 @@
     "via": "add-place"
    }
   },
+  "pl:q2732880": {
+   "name": "Ipsus",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q2732880",
+   "at": [
+    30.5492,
+    38.8562
+   ],
+   "within": "",
+   "aliases": [
+    "Ipsos"
+   ],
+   "wiki": "Ipsus",
+   "manual": true,
+   "reason": "gr-765, gr-761: the battlefield of 301 BCE",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q15661340"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q2735583": {
    "name": "Stone Forest",
    "kind": "region",

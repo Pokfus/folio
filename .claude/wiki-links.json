@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T15:47Z",
+ "generated": "2026-12-24T16:33Z",
  "source": "en.wikipedia.org",
  "counts": {
   "ok": 10616,
   "redirect-broader": 958,
   "redirect-variant": 558,
-  "section-redirect": 205,
-  "none": 1190,
+  "section-redirect": 204,
+  "none": 1191,
   "disambig-resolved": 110,
   "disambiguation": 119,
   "list-page": 5,
@@ -24242,11 +24242,12 @@
    "status": "ok"
   },
   "gr-732": {
-   "answer": "Parmenion",
-   "title": "Parmenion",
-   "url": "https://en.wikipedia.org/wiki/Parmenion",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "murder of Parmenion",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "suggestions": []
   },
   "gr-733": {
    "answer": "Cleitus the Black",
@@ -24293,17 +24294,11 @@
   },
   "gr-738": {
    "answer": "Indian campaign",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "German invasion of Greece",
-    "Indian campaign of Alexander the Great",
-    "Indo-Greek Kingdom",
-    "Balkans campaign (World War II)",
-    "Wars of Alexander the Great"
-   ]
+   "title": "Indian campaign of Alexander the Great",
+   "url": "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-739": {
    "answer": "Battle of the Hydaspes",
@@ -26166,11 +26161,11 @@
   },
   "gr-775": {
    "answer": "basilissa",
-   "title": "Basileus",
-   "url": "https://en.wikipedia.org/wiki/Basileus",
-   "via": "glossary",
-   "status": "redirect-broader",
-   "from": "Basilissa"
+   "title": null,
+   "url": null,
+   "via": "manual",
+   "status": "none",
+   "manual": true
   },
   "gr-776": {
    "answer": "Arsinoe II",
@@ -26223,11 +26218,12 @@
    "from": "Seleucia on the Tigris"
   },
   "gr-782": {
-   "answer": "Ai-Khanoum",
+   "answer": "Ai Khanoum",
    "title": "Ai-Khanoum",
    "url": "https://en.wikipedia.org/wiki/Ai-Khanoum",
-   "via": "glossary",
-   "status": "ok"
+   "via": "answer",
+   "status": "redirect-broader",
+   "from": "Ai Khanoum"
   },
   "gr-783": {
    "answer": "Greco-Bactrian Kingdom",
@@ -26260,12 +26256,11 @@
   },
   "gr-787": {
    "answer": "Gallic invasion of Greece",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Gallic invasion of Greece",
-   "target": "Celtic settlement of Southeast Europe#Great expedition in Greece"
+   "title": "Gallic invasion of the Balkans",
+   "url": "https://en.wikipedia.org/wiki/Gallic_invasion_of_the_Balkans",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "gr-788": {
    "answer": "Galatians",
@@ -84860,13 +84855,12 @@
    "status": "ok"
   },
   "eg-707": {
-   "answer": "Ra-Horakhty",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "section-redirect",
-   "from": "Ra-Horakhty",
-   "target": "Ra#Gods merged with Ra"
+   "answer": "syncretism",
+   "title": "Syncretism",
+   "url": "https://en.wikipedia.org/wiki/Syncretism",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-708": {
    "answer": "daily temple ritual",
@@ -84883,12 +84877,12 @@
    ]
   },
   "eg-709": {
-   "answer": "Reshep",
-   "title": "Resheph",
-   "url": "https://en.wikipedia.org/wiki/Resheph",
-   "via": "answer",
-   "status": "redirect-broader",
-   "from": "Reshep"
+   "answer": "Astarte",
+   "title": "Astarte",
+   "url": "https://en.wikipedia.org/wiki/Astarte",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-710": {
    "answer": "democratisation of the afterlife",
@@ -84905,18 +84899,12 @@
    ]
   },
   "eg-711": {
-   "answer": "Bremner-Rhind Papyrus",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "List of papyri from ancient Egypt",
-    "Autofellatio",
-    "Eye of Ra",
-    "Raymond O. Faulkner",
-    "Egyptien de tradition"
-   ]
+   "answer": "Ancient Egyptian creation myths",
+   "title": "Ancient Egyptian creation myths",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_creation_myths",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-712": {
    "answer": "Nun",
@@ -84977,11 +84965,12 @@
    "status": "ok"
   },
   "eg-720": {
-   "answer": "Byblos",
-   "title": "Byblos",
-   "url": "https://en.wikipedia.org/wiki/Byblos",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "murder of Osiris",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-721": {
    "answer": "Great Hymn to Osiris",
@@ -85019,18 +85008,12 @@
    "status": "ok"
   },
   "eg-725": {
-   "answer": "Festival of Drunkenness",
+   "answer": "Destruction of Mankind",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Sekhmet",
-    "Hathor",
-    "Karnak",
-    "Bastet",
-    "Beer in Egypt"
-   ]
+   "manual": true
   },
   "eg-726": {
    "answer": "Book of the Heavenly Cow",
@@ -85168,11 +85151,12 @@
    "from": "On Isis and Osiris"
   },
   "eg-740": {
-   "answer": "historiola",
-   "title": "Historiola",
-   "url": "https://en.wikipedia.org/wiki/Historiola",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Egyptian mythology",
+   "title": "Egyptian mythology",
+   "url": "https://en.wikipedia.org/wiki/Egyptian_mythology",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-741": {
    "answer": "Ancient Egyptian funerary practices",
@@ -85186,48 +85170,40 @@
    "title": null,
    "url": null,
    "via": null,
-   "status": "disambiguation",
-   "from": "IB",
-   "suggestions": [
-    "IB affair",
-    "Ib (cuneiform)",
-    "Ib Larsen",
-    "Ib River",
-    "Ib Holm Sørensen",
-    "Ib and Little Christina"
-   ]
+   "status": "none",
+   "manual": true
   },
   "eg-743": {
    "answer": "ka",
-   "title": "Ka (pharaoh)",
-   "url": "https://en.wikipedia.org/wiki/Ka_(pharaoh)",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "Ka"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-744": {
    "answer": "ba",
-   "title": "Ba (pharaoh)",
-   "url": "https://en.wikipedia.org/wiki/Ba_(pharaoh)",
-   "via": "disambiguation",
-   "status": "disambig-resolved",
-   "from": "BA"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-745": {
    "answer": "akh",
    "title": null,
    "url": null,
    "via": null,
-   "status": "section-redirect",
-   "from": "Akh",
-   "target": "Ancient Egyptian conception of the soul#Akh (intellect)"
+   "status": "none",
+   "manual": true
   },
   "eg-746": {
    "answer": "ren",
-   "title": "Ren (philosophy)",
-   "url": "https://en.wikipedia.org/wiki/Ren_(philosophy)",
-   "via": "glossary",
-   "status": "ok"
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-747": {
    "answer": "imperishable stars",
@@ -85235,20 +85211,15 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egyptian astronomy",
-    "Ikhemu-sek",
-    "The Indestructibles",
-    "Howard Carter",
-    "Pyramid Texts"
-   ]
+   "manual": true
   },
   "eg-748": {
-   "answer": "Aaru",
+   "answer": "Field of Reeds",
    "title": "Aaru",
    "url": "https://en.wikipedia.org/wiki/Aaru",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-749": {
    "answer": "weighing of the heart",
@@ -85288,18 +85259,12 @@
    "status": "ok"
   },
   "eg-753": {
-   "answer": "per-nefer",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Memphis, Egypt",
-    "Egyptian hieroglyphs",
-    "Nome (Egypt)",
-    "Giza",
-    "List of Egyptian deities"
-   ]
+   "answer": "mummification",
+   "title": "Mummy",
+   "url": "https://en.wikipedia.org/wiki/Mummy",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-754": {
    "answer": "Ritual of Embalming",
@@ -85323,12 +85288,12 @@
    "status": "ok"
   },
   "eg-756": {
-   "answer": "paraschistes",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": []
+   "answer": "embalmer",
+   "title": "Embalming",
+   "url": "https://en.wikipedia.org/wiki/Embalming",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-757": {
    "answer": "canopic jar",
@@ -85346,28 +85311,20 @@
    "from": "Opening of the Mouth"
   },
   "eg-759": {
-   "answer": "tekenu",
+   "answer": "funeral procession",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Leopard skin (clothing in Ancient Egypt)"
-   ]
+   "manual": true
   },
   "eg-760": {
-   "answer": "mummy board",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Unlucky Mummy",
-    "The Mummy Returns",
-    "The Mummy (2017 film)",
-    "The Mummy (1932 film)",
-    "Revenge of the Mummy"
-   ]
+   "answer": "coffin",
+   "title": "Coffin",
+   "url": "https://en.wikipedia.org/wiki/Coffin",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-761": {
    "answer": "anthropoid coffin",
@@ -85405,11 +85362,12 @@
    ]
   },
   "eg-764": {
-   "answer": "Papyrus of Ani",
-   "title": "Papyrus of Ani",
-   "url": "https://en.wikipedia.org/wiki/Papyrus_of_Ani",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "Book of the Dead",
+   "title": "Book of the Dead",
+   "url": "https://en.wikipedia.org/wiki/Book_of_the_Dead",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-765": {
    "answer": "heart scarab",
@@ -85461,25 +85419,20 @@
    "status": "ok"
   },
   "eg-770": {
-   "answer": "Tomb of Perneb",
-   "title": "Tomb of Perneb",
-   "url": "https://en.wikipedia.org/wiki/Tomb_of_Perneb",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-781": {
-   "answer": "Leopold-Amherst Papyrus",
+   "answer": "tomb chapel",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Papyrus Leopold II",
-    "Amherst papyri",
-    "List of papyri from ancient Egypt",
-    "Elephantine papyri and ostraca",
-    "William Tyssen-Amherst, 1st Baron Amherst of Hackney"
-   ]
+   "manual": true
+  },
+  "eg-781": {
+   "answer": "tomb robbery",
+   "title": "Grave robbery",
+   "url": "https://en.wikipedia.org/wiki/Grave_robbery",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-782": {
    "answer": "coffin reuse",
@@ -85503,22 +85456,20 @@
    "status": "ok"
   },
   "eg-784": {
-   "answer": "Pott's disease",
-   "title": "Pott's disease",
-   "url": "https://en.wikipedia.org/wiki/Pott's_disease",
-   "via": "answer",
-   "status": "ok"
+   "answer": "tuberculosis",
+   "title": "Tuberculosis",
+   "url": "https://en.wikipedia.org/wiki/Tuberculosis",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-785": {
-   "answer": "djeret",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": [
-    "Pabasa",
-    "Arqamani"
-   ]
+   "answer": "mourning",
+   "title": "Mourning",
+   "url": "https://en.wikipedia.org/wiki/Mourning",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-786": {
    "answer": "letters to the dead",
@@ -85528,12 +85479,12 @@
    "status": "ok"
   },
   "eg-787": {
-   "answer": "akh iqer en Ra",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "none",
-   "suggestions": []
+   "answer": "ancestor cult",
+   "title": "Veneration of the dead",
+   "url": "https://en.wikipedia.org/wiki/Veneration_of_the_dead",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-788": {
    "answer": "ancestor bust",
@@ -85564,11 +85515,12 @@
    "status": "ok"
   },
   "eg-791": {
-   "answer": "prenomen",
-   "title": "Prenomen (Ancient Egypt)",
-   "url": "https://en.wikipedia.org/wiki/Prenomen_(Ancient_Egypt)",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "pharaoh",
+   "title": "Pharaoh",
+   "url": "https://en.wikipedia.org/wiki/Pharaoh",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-792": {
    "answer": "Window of Appearance",
@@ -85655,18 +85607,20 @@
    "status": "ok"
   },
   "eg-771": {
-   "answer": "slab stela",
-   "title": "Slab stela",
-   "url": "https://en.wikipedia.org/wiki/Slab_stela",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "funerary stela",
+   "title": "Stele",
+   "url": "https://en.wikipedia.org/wiki/Stele",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-772": {
-   "answer": "Djefaihapi",
-   "title": "Djefaihapi",
-   "url": "https://en.wikipedia.org/wiki/Djefaihapi",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "mortuary cult",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-773": {
    "answer": "offering list",
@@ -85683,22 +85637,20 @@
    ]
   },
   "eg-774": {
-   "answer": "Raemkai",
+   "answer": "scenes of daily life",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Raemka",
-    "Djedkare Isesi"
-   ]
+   "manual": true
   },
   "eg-775": {
-   "answer": "Senebtisi",
-   "title": "Senebtisi",
-   "url": "https://en.wikipedia.org/wiki/Senebtisi",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "grave goods",
+   "title": "Grave goods",
+   "url": "https://en.wikipedia.org/wiki/Grave_goods",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-776": {
    "answer": "overseer shabti",
@@ -85715,25 +85667,20 @@
    ]
   },
   "eg-777": {
-   "answer": "servant statue",
+   "answer": "tomb model",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Colossal statue of Amenhotep III and Tiye",
-    "Abu Simbel",
-    "List of ancient Egyptian statuary with amulet necklaces",
-    "Cleopatra",
-    "Department of Egyptian Antiquities of the Louvre"
-   ]
+   "manual": true
   },
   "eg-778": {
-   "answer": "Abutiu",
-   "title": "Abutiu",
-   "url": "https://en.wikipedia.org/wiki/Abutiu",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "dog",
+   "title": "Dog",
+   "url": "https://en.wikipedia.org/wiki/Dog",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-779": {
    "answer": "soul house",

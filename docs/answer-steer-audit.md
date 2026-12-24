@@ -300,9 +300,9 @@ Steered off World History, Greece, Rome and Visual Art cards, from the "already 
 - eg-687 ancient Egyptian priesthood → hem-netjer (not on the first list) — **rewritten to ancient Egyptian priesthood, Dec 2026** (`docs/full-audits/eg-601-700.md`)
 - eg-692 oracle → Dakhla Stela (gr-977) — **rewritten to oracle, Dec 2026** (`docs/full-audits/eg-601-700.md`)
 - eg-694 votive offering → ear stela (gr-976) — **rewritten to votive offering, Dec 2026** (`docs/full-audits/eg-601-700.md`)
-- eg-753 mummification → per-nefer (wh-214)
-- eg-764 Book of the Dead → Papyrus of Ani (wh-215) — **decided Dec 2026: the Book of the Dead goes here, still to be rewritten** (this line names it; eg-465 keeps the Greenfield Papyrus, its own subject; `docs/full-audits/eg-401-500.md`)
-- eg-791, eg-825 pharaoh → prenomen, netjer nefer (wh-209) — one of
+- eg-753 mummification → per-nefer (wh-214) — **decided Dec 2026: rewritten to mummification** (`docs/full-audits/eg-701-800.md`)
+- eg-764 Book of the Dead → Papyrus of Ani (wh-215) — **decided Dec 2026: rewritten to the Book of the Dead** (this line names it; eg-465 keeps the Greenfield Papyrus, its own subject; `docs/full-audits/eg-401-500.md`)
+- eg-791, eg-825 pharaoh → prenomen, netjer nefer (wh-209) — one of — **decided Dec 2026: eg-791 rewritten to pharaoh**; eg-825 keeps netjer nefer (`docs/full-audits/eg-701-800.md`)
 - eg-901 papyrus → Prisse Papyrus (wh-208)
 
 ## C — unclear (reason undocumented, the line broad, or the cause mixed)

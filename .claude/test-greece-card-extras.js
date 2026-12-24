@@ -753,7 +753,7 @@ const srv = http.createServer((rq, rs) => {
   const alxa = await facts();
   check("gr-720 sets the three ancient accounts side by side", alxa.label === "Three ancient accounts" && alxa.rows.length === 5 && alxa.rows[4][3].startsWith("Before the founding") && alxa.cellFn >= 14, JSON.stringify(alxa.rows.map((r) => r[0])));
   check("…its cells link Pharos, the oracle of Ammon, Aristander and the chlamys", ["Pharos_(island)", "Oracle_of_Ammon", "Aristander", "Chlamys"].every((k) => alxa.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(alxa.cellLinks));
-  check("gr-720's data section holds dates only", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt-k")].map((e) => e.textContent).join("|")) === "Planned|Founded");
+  check("gr-720's data section has its four rows", await page.evaluate(() => [...document.querySelectorAll("#cpgBack .dt-k")].map((e) => e.textContent).join("|")) === "Planned|Founded|Capital|City plan");
   check("gr-720's picture is the 960px thumbnail", /upload\.wikimedia\.org\/.*\/960px-Deeper_sunset/.test(alxa.img), alxa.img);
   await page.waitForFunction(() => { const m = document.querySelector(".card-loc .map-card"); return m && m._folioMap && m._folioMap.ready && m._folioMap.ready(); }, null, { timeout: 120000 }).catch(() => {});
   await page.waitForTimeout(2500);
@@ -849,7 +849,7 @@ const srv = http.createServer((rq, rs) => {
   check("gr-874's map names Nicopolis, Leucas, Patrae, Methone, Anticyra and Athens", ["Nicopolis", "Leucas", "Patrae", "Methone", "Anticyra", "Athens"].every((x) => actMap.includes(x)), JSON.stringify(actMap));
   await open("gr-876");
   const cle = await facts();
-  check("gr-876 has her life, the birth first and her death last", cle.label === "Her life" && cle.rows.length === 11 && cle.rows[0][0] === "December 70 or January 69 BCE" && cle.rows[10][0] === "12 August 30 BCE" && cle.cellFn >= 11, JSON.stringify(cle.rows.map((r) => r[0])));
+  check("gr-876 has her life, the birth first and her death last", cle.label === "Her life" && cle.rows.length === 11 && cle.rows[0][0] === "December 70 or January 69 BCE" && cle.rows[10][0] === "August 30 BCE" && cle.cellFn >= 11, JSON.stringify(cle.rows.map((r) => r[0])));
   check("…with Caesarion born on 23 June 47 BCE", cle.rows[3][0] === "47 BCE" && cle.rows[3][1].includes("Caesarion was born on 23 June"), cle.rows[3][1]);
   check("…its cells link Ptolemy XII, Pelusium, Pharsalus, Tarsus, Alexander Helios and Cleopatra Selene", ["Ptolemy_XII_Auletes", "Pelusium", "Battle_of_Pharsalus", "Tarsus,_Mersin", "Alexander_Helios", "Cleopatra_Selene_II"].every((k) => cle.cellLinks.some((x) => x.endsWith("=" + k))), JSON.stringify(cle.cellLinks));
   check("gr-876's background links Actium the battle and Alexander Helios", ["Actium=Battle_of_Actium", "Alexander=Alexander_Helios"].every((k) => cle.links.includes(k)), JSON.stringify(cle.links));

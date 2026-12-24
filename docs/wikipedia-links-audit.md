@@ -32,9 +32,9 @@ accepted only when the title IS the answer. Nothing is guessed.
 | `search-match` | 11 | a search hit with the answer's words in another order — listed below |
 | `redirect-broader` | 958 | redirected to a differently named article — listed below, a glance each |
 | `list-page` | 5 | only a list / timeline / index page matched: no dedicated article, no link |
-| `section-redirect` | 205 | only a redirect into a section exists: no dedicated page, no link |
+| `section-redirect` | 204 | only a redirect into a section exists: no dedicated page, no link |
 | `disambiguation` | 119 | only a disambiguation page; no link could be chosen |
-| `none` | 1190 | nothing matched; no link |
+| `none` | 1191 | nothing matched; no link |
 
 **12263 of 13782 cards get a link.** The three "no link" rows are the honest state: a card whose
 answer is a descriptive phrase ("Palace storerooms and pithoi") has no dedicated article, and the box
@@ -292,7 +292,7 @@ The answer redirects to an article with another name. Most are the same subject 
 - `gr-741` **Hyphasis** → [Beas River](https://en.wikipedia.org/wiki/Beas_River) (from `Hyphasis`)
 - `gr-747` **death of Alexander** → [Death of Alexander the Great](https://en.wikipedia.org/wiki/Death_of_Alexander_the_Great) (from `Death of Alexander`)
 - `gr-767` **Ptolemaic Egypt** → [Ptolemaic Kingdom](https://en.wikipedia.org/wiki/Ptolemaic_Kingdom) (from `Ptolemaic Egypt`)
-- `gr-775` **basilissa** → [Basileus](https://en.wikipedia.org/wiki/Basileus) (from `Basilissa`)
+- `gr-782` **Ai Khanoum** → [Ai-Khanoum](https://en.wikipedia.org/wiki/Ai-Khanoum) (from `Ai Khanoum`)
 - `gr-786` **Milindapanha** → [Milinda Panha](https://en.wikipedia.org/wiki/Milinda_Panha) (from `Milindapanha`)
 - `gr-789` **Attalid dynasty** → [Kingdom of Pergamon](https://en.wikipedia.org/wiki/Kingdom_of_Pergamon) (from `Attalid dynasty`)
 - `gr-791` **Library of Pergamon** → [Library of Pergamum](https://en.wikipedia.org/wiki/Library_of_Pergamum) (from `Library of Pergamon`)
@@ -1268,7 +1268,7 @@ The only match is a list, timeline or index page. Not a dedicated article, so no
 - `wh-179` **Sumerian city-state** — only an index page matched: `List of cities of the ancient Near East`
 - `wh-517` **peasant revolt** — only an index page matched: `List of peasant revolts`
 
-## Section redirects — no dedicated page (205)
+## Section redirects — no dedicated page (204)
 
 Wikipedia treats these as part of another article. No link.
 
@@ -1341,7 +1341,6 @@ Wikipedia treats these as part of another article. No link.
 - `gr-651` **symmetria** — `Symmetria` only redirects into `Meanings of minor-planet names: 9001–10000#m669`
 - `gr-721` **oracle of Ammon** — `Oracle of Ammon` only redirects into `Siwa Oasis#History`
 - `gr-774` **ruler cult** — `Ruler cult` only redirects into `Hellenistic religion#Ruler cults`
-- `gr-787` **Gallic invasion of Greece** — `Gallic invasion of Greece` only redirects into `Celtic settlement of Southeast Europe#Great expedition in Greece`
 - `gr-864` **sack of Corinth** — `Sack of Corinth` only redirects into `Achaean War#Sack of Corinth`
 - `gr-913` **Gigantomachy** — `Gigantomachy` only redirects into `Giants (Greek mythology)#The Gigantomachy`
 - `gru-934` **Mashuk** — `Mashuk` only redirects into `Pyatigorsk#Geography`
@@ -1478,7 +1477,7 @@ Wikipedia treats these as part of another article. No link.
 - `ww2-937` **Target Committee** — `Target Committee` only redirects into `Military Policy Committee#Target Committee`
 - `ww2-971` **London Charter** — `London Charter` only redirects into `Nuremberg trials#Nuremberg charter`
 
-## No article found (1190)
+## No article found (1191)
 
 Search suggestions are listed where Wikipedia returned any; none was accepted automatically because none has the answer as its title.
 
@@ -1967,11 +1966,12 @@ Search suggestions are listed where Wikipedia returned any; none was accepted au
 - `gr-726` **burning of Persepolis** — search suggests `Persepolis`, `Thaïs`, `Persepolis Administrative Archives`, `Xerxes I`, `Battle of the Persian Gate`
 - `gr-727` **death of Darius III** — search suggests `Darius III`, `Stateira (wife of Darius III)`, `Darius the Great`, `Stateira (wife of Alexander the Great)`, `Alexander the Great`
 - `gr-729` **Persian dress** — search suggests `Greek dress`, `Greco-Persian Wars`, `Clothing in ancient Greece`, `Ependytes`, `The Persians`
+- `gr-732` **murder of Parmenion**
 - `gr-734` **Pages' Conspiracy** — search suggests `Tartarian Empire`, `Conspiracy of Fire Nuclei`, `List of conspiracy theories`, `Reptilian conspiracy theory`, `QAnon`
-- `gr-738` **Indian campaign** — search suggests `German invasion of Greece`, `Indian campaign of Alexander the Great`, `Indo-Greek Kingdom`, `Balkans campaign (World War II)`, `Wars of Alexander the Great`
 - `gr-745` **mutiny at Opis** — search suggests `Opis`, `Macedonia (ancient kingdom)`, `Companion cavalry`, `William Woodthorpe Tarn`, `Alexander the Great`
 - `gr-749` **Alexander historians** — search suggests `List of ancient Greek historians`, `Callisthenes`, `Alexander the Great`, `Macedonia (ancient kingdom)`, `Personal relationships of Alexander the Great`
 - `gr-773` **Hellenistic kingship** — search suggests `Hellenistic period`, `Greece in the Hellenistic period`, `Ancient Greece`, `Diadochi`, `Macedonia (ancient kingdom)`
+- `gr-775` **basilissa**
 - `gr-779` **Seleucid colonisation** — search suggests `Seleucid Empire`, `Greece in the Hellenistic period`, `List of wars involving Greece`, `Ancient Greece`, `Greece in the Roman era`
 - `gr-813` **Hellenistic epigram** — search suggests `Epigram`, `Hellenistic period`, `Ancient Greek mathematics`, `Bianor (poet)`, `Macedonia (ancient kingdom)`
 - `gr-848` **symploke** — search suggests `Polybius`, `Ultraconservatism`, `François Dosse`, `Poetry`, `Crouching Tiger, Hidden Dragon`
