@@ -259,6 +259,7 @@ window.FAMILIES = {
     {"a":"medea","b":"aegeus","kind":"partner"},
     {"a":"odysseus","b":"circe","kind":"partner"},
     {"a":"odysseus","b":"calypso","kind":"partner"},
+    {"a":"telemachus","b":"circe","kind":"married","note":"in the lost Telegony"},
     {"a":"theseus","b":"ariadne","kind":"partner"},
     {"a":"typhon","b":"echidna","kind":"partner"},
     {"a":"telegonus","b":"penelope","kind":"married","note":"after the death of Odysseus, in later stories"}

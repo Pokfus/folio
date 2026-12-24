@@ -1422,88 +1422,52 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Hephaestus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-901`) |
-| Hermes: Linear B | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth: Pri… (`gr-902`) |
-| Hermes: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-902`) |
-| Hermes: the herms mutilated; the Hymn to Hermes | 415 BCE; the hymn before 500 BCE (Richardson) or about 450 BCE (Thomas) | Thucydides 6.27; James on Richardson, BMCR 2011.04.02; Epstein on Thomas, BMCR 2023.10.42 (`gr-902`) |
-| Dionysus: Linear B | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth: Pri… (`gr-903`) |
-| Dionysus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-903`) |
-| Mount Olympus: national park | 1938 CE | Tzortzaki, Vokou and Halley, “Campanula lingulata Populations on Mt. Olympus,” 2017 (`gr-905`) |
-| Twelve Olympians: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-904`) |
-| Persephone: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-906`) |
-| Persephone: YA novels; Locri plaques; her shrines | since 1980 CE more than 100 YA novels; the Locri plaques first half of the 5th century BCE | Neal on Salcedo González, BMCR 2025.12.25; Barringer on Sourvinou-Inwood, BMCR 1992.04.14; Pausanias 3.13.2, 8.9.2, 8.31.1 (`gr-906`) |
-| Prometheus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-908`) |
-| narthex: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-909`) |
-| Pandora: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-910`) |
-| Ages of Man: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-911`) |
-| Deucalion: Olympian 9 | 466 BCE | Pindar, Olympian 9.41–53, trans. Diane Arnson Svarlien (1990), Perseus Digital Library (`gr-912`) |
-| Gigantomachy: Giants in Hesiod | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-913`) |
-| Typhon: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-914`) |
-| Typhon: Pythian 1 | 470 BCE | Pindar, Pythian 1.15–28, trans. Diane Arnson Svarlien (1990), Perseus Digital Library (`gr-914`) |
-| Muses: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-915`) |
-| Moirai: In Hesiod | c. 700 BCE | Liana Miate, “Fates,” World History Encyclopedia, published 16 December 2022 (`gr-916`) |
-| Erinyes: In Hesiod | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-917`) |
-| Erinyes: Eumenides | 458 BCE | Z. Ambrose, review of Die “Eumeniden” des Aischylos und der Areopag , by Maximilian Brau… (`gr-917`) |
-| nymph: In the Odyssey | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-918`) |
-| centaur: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-919`) |
-| Greek underworld: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-920`) |
+| Hephaestus: bronze cult statues of Hephaestus and Athena at Athens | 421 – 415 BCE (as gr-505) | Thompson and Wycherley, Agora XIV, 145–146 (`gr-901`) |
+| Hermes: the herms damaged at Athens | 415 BCE | Thucydides 6.27; Swan, BMCR 2012.12.40 (`gr-902`) |
+| Dionysus: named on Linear B tablets | c. 1400 – 1200 BCE | Palaima 2004 (`gr-903`) |
+| Twelve Olympians: altar of the Twelve Gods at Athens | Probably 522/521 BCE (as gr-299, gr-316) | Gadbery 1992, 451–452; Arnush 1995 (`gr-904`) |
+| Mount Olympus: first recorded climb of the highest peak | 2 August 1913 | Wills 2023–24; Anavasi (`gr-905`) |
+| Persephone: clay plaques at Locri | mostly c. 490 – 450 BCE (first half of the 5th century BCE in Sourvinou-Inwood) | Ferruzza, Getty terracottas cat. 60; Barringer, BMCR 1992.04.14 (`gr-906`) |
+| Homeric Hymn to Demeter: composed | c. 650 – 550 BCE, exact date disputed (one survey: late 7th or early 6th century BCE; the 1914 Loeb: probably 7th century BCE) | Warren 2017; Faulkner 2011, 10; Evelyn-White 1914, xxxvi (`gr-907`) |
+| Homeric Hymn to Demeter: manuscript found | 1777, Moscow, by C. F. Matthaei; later sold to Leiden | Faulkner 2011, 2 (`gr-907`) |
+| Ages of Man: Works and Days | c. 700 – 650 BCE, Hesiod’s poem | Gainsford, Early Greek Hexameter Poetry (replaces “Hesiod writing c. 700 BCE”) (`gr-911`) |
+| Gigantomachy: Athenian vases | from c. 560 BCE | Meyer, BMCR 2021.06.42 (`gr-913`) |
+| Gigantomachy: Pergamon Altar | c. 175 – 150 BCE | Kaye 2022, 26, with gr-790 (`gr-913`) |
+| Typhon: Pythian 1 | 470 BCE, in an ode of Pindar | Pindar, Pythian 1.15–28 (Perseus) (`gr-914`) |
+| Erinyes: Eumenides | 458 BCE, performed as part of the Oresteia | Amit Shilo, Beyond Death in the Oresteia (2022), p. 5 (`gr-917`) |
+| centaur: Lefkandi figure | c. 900 BCE | Lefkandi excavation, Toumba page (as gr-111) (`gr-919`) |
+| Greek underworld: Charon in art | from c. 470 BCE (decade 470 – 460), Athenian white-ground lekythoi | Margaret C. Miller, review of Oakley, Picturing Death in Classical Athens, BMCR 2006.06.37 (`gr-920`) |
 
 ## Heroes and the epic cycle (confirmed by B97 – B101, `gr-921` – `gr-965`)
 
 | event or person | the collection says | source |
 |---|---|---|
-| hero: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-921`) |
-| Heracles: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-922`) |
-| Labours of Heracles: Temple built | 470 – 456 BCE | Museum of Classical Archaeology, University of Cambridge, “Temple of Zeus at Olympia, me… (`gr-923`) |
-| Nemean lion: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-924`) |
-| Lernaean Hydra: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-925`) |
-| Perseus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-926`) |
-| Perseus: Pindar’s ode | 490 BCE | Chris Eckerman, review of Pindar’s Pythian Twelve: A Linguistic Commentary and a Compara… (`gr-926`) |
-| Medusa: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-927`) |
-| Medusa: Corinthian bowl | c. 625 BCE | Kathryn Topper, review of Medusa: In the Mirror of Time , by David Leeming, Bryn Mawr Cl… (`gr-927`) |
-| Medusa: Corfu pediment | c. 580 BCE | Museum of Classical Archaeology, Cambridge, “Corcyra, Temple of Artemis, West Pediment,” cast no. 12 (`gr-927`) |
-| Medusa: Pindar’s ode | 490 BCE | Chris Eckerman, review of Pindar’s Pythian Twelve: A Linguistic Commentary and a Compara… (`gr-927`) |
-| Theseus: Delphi’s order | 476 – 475 BCE | Plutarch, Life of Theseus 36, trans. Bernadotte Perrin, Loeb Classical Library (Cambridg… (`gr-928`) |
-| Ariadne: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-930`) |
-| Jason: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-932`) |
-| Jason: Pythian 4 race | 462 BCE | Pindar, Pythian 4, trans. Diane Arnson Svarlien (1990), Perseus Digital Library (`gr-932`) |
-| Argonauts: Odyssey composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-933`) |
-| Argonauts: Pythian 4 race | 462 BCE | Pindar, Pythian 4, trans. Diane Arnson Svarlien (1990), Perseus Digital Library (`gr-933`) |
-| Golden Fleece: Pythian 4 race | 462 BCE | Pindar, Pythian 4, trans. Diane Arnson Svarlien (1990), Perseus Digital Library (`gr-934`) |
-| Medea: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-935`) |
-| Medea: Pythian 4 race | 462 BCE | Pindar, Pythian 4, trans. Diane Arnson Svarlien (1990), Perseus Digital Library (`gr-935`) |
-| Medea: Euripides’ play | 431 BCE | Markus Dubischar, review of Euripides: Medea , by William Allan, Bryn Mawr Classical Rev… (`gr-935`) |
-| Bellerophon: Iliad composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-936`) |
-| Pegasus: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-937`) |
-| Pegasus: Early stater | c. 540 BCE | Paul and Alexandra Canellopoulos Museum, “Corinthian Silver Stater,” (`gr-937`) |
-| Oedipus: Odyssey composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-938`) |
-| Sphinx: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra , by Anthony T. Edwards, Bryn Mawr Classical Revi… (`gr-939`) |
-| Amphiaraus: Cult introduced | 424 – 414 BCE | Maria Elena Gorrini, review of Amphiaraos: guerrier, devin et guérisseur , by Pierre Sin… (`gr-940`) |
-| Epigoni: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-941`) |
-| Judgement of Paris: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-942`) |
-| Judgement of Paris: Chigi Vase | c. 650 BCE | Barry B. Powell, review of Image and Myth: A History of Pictorial Narration in Greek Art… (`gr-942`) |
-| Helen: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-943`) |
-| Trojan War: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-944`) |
-| Agamemnon: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-945`) |
-| Achilles: Iliad composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-946`) |
-| mēnis: Iliad composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-947`) |
-| Patroclus: Iliad composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-948`) |
-| Hector: Iliad composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-949`) |
-| Ajax the Great: Iliad composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-950`) |
-| Odysseus: Odyssey composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-951`) |
-| Trojan Horse: Odyssey composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-952`) |
-| Trojan Horse: Mykonos pithos | c. 670 BCE | Barry B. Powell, review of Image and Myth: A History of Pictorial Narration in Greek Art… (`gr-952`) |
-| Clytemnestra: Odyssey composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-955`) |
-| Clytemnestra: Oresteia staged | 458 BCE | Michael Halleran, review of Aeschylus, the Oresteia , by Simon Goldhill, Bryn Mawr Class… (`gr-955`) |
-| Orestes: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-956`) |
-| Apologoi: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-957`) |
-| Polyphemus: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-958`) |
-| Circe: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-959`) |
-| Siren: In Homer | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-960`) |
-| Scylla: Odyssey composed | 750 – 700 BCE | Mary Lefkowitz, review of The Distaff Side: Representing the Female in Homer’s Odyssey ,… (`gr-961`) |
-| Calypso: Odyssey composed | 750 – 700 BCE | Mary Lefkowitz, review of The Distaff Side: Representing the Female in Homer’s Odyssey ,… (`gr-962`) |
-| Penelope: Odyssey composed | 750 – 700 BCE | Mary Lefkowitz, review of The Distaff Side: Representing the Female in Homer’s Odyssey ,… (`gr-963`) |
-| Telemachus: Odyssey composed | 750 – 700 BCE | Mary Lefkowitz, review of The Distaff Side: Representing the Female in Homer’s Odyssey ,… (`gr-964`) |
+| Heracles: images of his entry to Olympus / of the pyre | by c. 560 BCE / from c. 470 BCE, on Athenian vases | Burton 1996, 141–42 (`gr-922`) |
+| Labours of Heracles: metopes of the temple of Zeus at Olympia | c. 470 – 456 BCE (as on gr-163, gr-642) | Perseus Art and Archaeology Collection, Temple of Zeus (c. 470 – c. 456 BCE) and Olympia Metopes (c. 470 – c. 457 BCE) (`gr-923`) |
+| Lernaean Hydra: Boeotian brooch (British Museum 1898,1118.1) | c. 700 BCE | Venit 1989, 100 (opening decade of the 7th century BCE); Kechagias 2025, 68 (late 8th to early 7th century BCE) (`gr-925`) |
+| Medusa: Corfu pediment | c. 580 BCE (as gr-343) | Museum of Classical Archaeology, Cambridge, cast no. 12 (`gr-927`) |
+| Theseus: oracle on his bones | 476/475 BCE, Plutarch’s date for the oracle only (as gr-457) | Plutarch, Theseus 36; Zaccarini 2015 (`gr-928`) |
+| Argonauts: First full tale | Pindar, Pythian 4, for a victory of 462 BCE | Andromache Karanika, GRBS 50 (2010), 391 with n. 2 (`gr-933`) |
+| Argonauts: Main epic | Apollonius’ Argonautica, 3rd century BCE | Jacqueline Klooster, “Argo Was Here” (2013), 159; agrees with gr-809 and gr-810 (`gr-933`) |
+| Medea (myth): Famous play | Euripides’ Medea, 431 BCE | Adrian Kelly, “Medea,” in Brill’s Companion to Euripides (2020); agrees with gr-601 (`gr-935`) |
+| Pegasus: on the coins of Corinth | early silver stater c. 540 BCE; coinage from the 6th century BCE (first coins c. 580 – 540 BCE, disputed; an early stater c. 540 BCE) | Coupar 2000, 40 and 184–88; Canellopoulos Museum (`gr-937`) |
+| Oedipus: Sophocles’ Oedipus Tyrannus | c. 440 – 420 BCE, exact year not recorded | Mahoney 2021 (420s); Wallace 2020 (430s); as gr-596 (`gr-938`) |
+| Naxian Sphinx, Delphi | c. 570 – 560 BCE | Bakker 1999; McGowan 1997 (second quarter of the 6th century BCE); as gr-340 and gr-976 (`gr-939`) |
+| Amphiaraus: sanctuary at Oropus founded | later 5th century BCE, perhaps c. 420 – 414 BCE (usual range 431 – 414; others 424 – 414) | Petropoulou 1981, 57–58; Gorrini 2008; Thonemann 2016 (`gr-940`) |
+| Judgement of Paris: early picture on the Chigi vase | c. 650 – 640 BCE | Rasmussen 2013 (c. 640); Powell’s review (c. 650); agrees with gr-185 (`gr-942`) |
+| Helen: worshipped at Therapne | from c. 700 BCE | Pavlides 2011 (late 8th or early 7th century BCE); agrees with gr-260 (`gr-943`) |
+| Trojan War: traditional fall of Troy | 1184/1183 BCE by Eratosthenes’ reckoning; other ancient dates run from 1334 to 910 BCE | Möller 2005, 249–50 (`gr-944`) |
+| Agamemnon: worship with Alexandra/Cassandra at Amyclae | from the early 7th century BCE; inscriptions from the 6th century BCE | Pavlides 2011, 28 (`gr-945`) |
+| Aeschylus, Oresteia | 458 BCE | Simas 2020; agrees with gr-592 (`gr-945`) |
+| Trojan Horse: on a Boeotian brooch | c. 700 BCE | Powell, BMCR 2014.04.35 (`gr-952`) |
+| Trojan Horse: on the Mykonos relief jar | c. 670 BCE | Powell, BMCR 2014.04.35 (Brouwers c. 675; Kelly second quarter of the 7th century) (`gr-952`) |
+| Epic Cycle: the poems composed | c. 800 – 500 BCE, disputed | Thompson, Oxford thesis 2021 (summary of the majority view; “safe bet” 7th century) (`gr-953`) |
+| Nostoi: the epic composed | perhaps c. 700 – 600 BCE, disputed | O’Sullivan, BMCR 2014.10.06; Kelly 2025 (“uncertain date and authorship”) (`gr-954`) |
+| Clytemnestra: on stage in Aeschylus’ Agamemnon | 458 BCE | Föllinger 2026 (`gr-955`) |
+| Orestes: Oresteia staged | 458 BCE | Amit Shilo, Beyond Death in the Oresteia (2022); agrees with gr-592 and gr-917 (`gr-956`) |
+| Orestes: Bones brought to Sparta | mid-6th century BCE | George Huxley, GRBS 20 (1979), 146; agrees with gr-271 (`gr-956`) |
+| Polyphemus: Blinding in art | from c. 670 BCE | Barry B. Powell, BMCR 2014.04.35 (review of Giuliani); the Eleusis Amphora glossary entry has c. 670 – 650 BCE (`gr-958`) |
+| Scylla: earliest Greek pictures as a woman with fish tail and dogs | c. 450 BCE | Aguirre Castro 2002, 322 (“mid-fifth century BC”) (`gr-961`) |
 | Aeneas: Iliad composed | c. 700 BCE | Carmine Pisano, review of Homer , by Barbara Graziosi, Bryn Mawr Classical Review 2017.1… (`gr-965`) |
 | Aeneas: Aphrodite hymn | c. 675 BCE | Ingrid Holmberg, review of The Homeric Hymns , by Susan C. Shelmerdine, Bryn Mawr Classi… (`gr-965`) |
 
@@ -2465,4 +2429,37 @@ gr-896: 566; 447; 432
 gr-897: 700; 675; 600; 548; 431
 gr-898: 356
 gr-899: 335; 325
+gr-901: 421; 415
+gr-902: 415
+gr-903: 1400; 1200
+gr-904: 522; 521
+gr-906: 490; 450
+gr-907: 650; 550
+gr-911: 700; 650
+gr-913: 560; 175; 150
+gr-914: 470
+gr-917: 458
+gr-919: 900
+gr-920: 470
+gr-923: 470; 456
+gr-925: 700
+gr-927: 580
+gr-928: 476; 475
+gr-933: 462
+gr-935: 431
+gr-937: 540
+gr-938: 440; 420
+gr-939: 570; 560
+gr-940: 420; 414
+gr-942: 650; 640
+gr-943: 700
+gr-944: 1184; 1183
+gr-945: 458
+gr-952: 700; 670
+gr-953: 800; 500
+gr-954: 700; 600
+gr-955: 458
+gr-956: 458
+gr-958: 670
+gr-961: 450
 ```
