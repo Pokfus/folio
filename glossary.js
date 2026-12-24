@@ -18755,7 +18755,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Industrial_Revolution": "c. 1760 – 1840",
 "James_Watt": "1736 – 1819",
 "José_de_San_Martín": "1778 – 1850",
-"Revolutions_of_1848": "1848–1849",
+"Revolutions_of_1848": "1848 – 1849",
 "Mexican_War_of_Independence": "1810 – 1821",
 "Bessemer_process": "patented 1855, announced 1856",
 "Bridgewater_Canal": "opened 1761",
