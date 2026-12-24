@@ -24802,7 +24802,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Aeneid": "c. 29–19 BCE",
 "Metamorphoses": "8 CE",
 "Ammianus_Marcellinus": "c. 330 – after 391 CE",
-"Cancelleria_Reliefs": "81–96 CE"
+"Cancelleria_Reliefs": "81–96 CE",
+"Barbegal_aqueduct_and_mills": "2nd century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

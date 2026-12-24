@@ -949,7 +949,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Via Domitiana completed / extended by Trajan to Naples | 95 CE / 102 CE | `rm-992` |
 | the fabri tignarii: Rome’s guild reorganised / Ostia’s guild founded / its hall built / the member list | 7 BCE / c. 60 CE / c. 120 CE / 198 CE | `rm-997` |
 | the Barbegal mills built (the aqueduct diverted to them) | c. 120 – 130 CE | `rm-998` |
-| Portus Julius built | 37 BCE | `rm-999` |
+| Portus Julius built / turned over to trade | 37 BCE / by about 12 BCE | `rm-999` |
 | the Four Books of Architecture: published / the first English edition | 1570 / 1715 – 1720 | `rm-1000` |
 
 ## Late Antiquity
@@ -1970,9 +1970,10 @@ rm-990: 35; 70; 74; 78; 97; 98; 103; 104
 rm-991: 20
 rm-992: 95
 rm-993: 62; 21
+rm-995: 1912
 rm-996: 31
 rm-997: 7; 60; 198
 rm-998: 120; 130
-rm-999: 37
+rm-999: 37; 12
 rm-1000: 1570; 1650
 ```
