@@ -1171,6 +1171,18 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
+| Archimedes' principle: Worked out | before 212 BCE, by Archimedes of Syracuse | Marshall Clagett, “Archimedes,” in Complete Dictionary of Scientific Biography (Charles… (`gr-820`) |
+| Archimedes' principle: Greek text found | 1906 CE, under the writing of a prayer book | William Noel, “Archimedes and Company,” British Academy Review 10 (2007): 46–48 (`gr-820`) |
+| Archimedes' principle: Written in | On Floating Bodies, Book 1 | Marshall Clagett, “Archimedes,” in Complete Dictionary of Scientific Biography (Charles… (`gr-820`) |
+| Euclid's Elements: Compiled | c. 300 BCE, probably at Alexandria | Ivor Bulmer-Thomas, “Euclid: Life and Works,” in Complete Dictionary of Scientific… (`gr-818`) |
+| Euclid's Elements: First printed | 1482 CE, at Venice, in Latin | Thomas L. Heath, trans., The Thirteen Books of Euclid’s Elements, vol. 1, 2nd ed.… (`gr-818`) |
+| Euclid's Elements: Contents | 13 books on plane figures, numbers and solids | J. J. O’Connor and E. F. Robertson, “Euclid of Alexandria,” MacTutor History of… (`gr-818`) |
+| Euclid's Elements: Starts from | definitions, 5 postulates, 5 common notions | Euclid, Elements 1, definitions, postulates and common notions, in Euclid’s Elements,… (`gr-818`) |
+| Euclid: Floruit | c. 300 BCE, birth and death dates unknown | Ivor Bulmer-Thomas, “Euclid: Life and Works,” in Complete Dictionary of Scientific… (`gr-817`) |
+| Euclid: Chief work | the Elements, a textbook in 13 books | J. J. O’Connor and E. F. Robertson, “Euclid of Alexandria,” MacTutor History of… (`gr-817`) |
+| Septuagint: Begun | c. 280 – 250 BCE, most likely at Alexandria | Aleksander Gomola, “The Septuagint – An Ancient Translation with an Impact Spanning over… (`gr-816`) |
+| Septuagint: Finished | by the 2nd century CE, after about four centuries | Johann Cook, “The Septuagint as a Holy Text – The First ‘Bible’ of the Early Church,”… (`gr-816`) |
+| Septuagint: Named after | the 72 translators of a legend | Alison G. Salvesen and Timothy Michael Law, “Preface,” in The Oxford Handbook of the… (`gr-816`) |
 | Argonautica: Written | 3rd century BCE, perhaps 238 BCE | Peter Hulse, “A Commentary on the Argonautica of Apollonius Rhodius, Book 4, 1–481” (PhD… (`gr-810`) |
 | Argonautica: Form | 4 books of hexameter verse | Manos Tsakiris, “From Troy to Colchis: The ‘Argonautic Cycle’ of Apollonius Rhodius,”… (`gr-810`) |
 | Apollonius of Rhodes: Lived under | Ptolemy III, king from 246 BCE | “Lives of the Hellenistic Poets,” with the list of scholars in Oxyrhynchus Papyri… (`gr-809`) |
@@ -1200,7 +1212,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Library of Alexandria: Caesar's fire | 48 BCE | Julia Haig Gaisser, review of The Vanished Library, by Luciano Canfora, Bryn Mawr… (`gr-802`) |
 | Library of Alexandria: Aurelian | Bruchion quarter besieged, 273 CE | MER–RIC Programme, “History,” RIC V/1 Online, accessed 24 December 2026 (`gr-802`) |
 | Library of Alexandria: Serapeum | destroyed in 391 or 392 CE | Jitse H. F. Dijkstra, “Religious Violence in Late Antique Egypt Reconsidered: The Cases… (`gr-802`) |
-| Archimedes: The Method found; Conon of Samos | The Method found in a 10th century palimpsest, summer 1906; Conon of Samos born c. 280 BCE, died c. 220 BCE | O’Connor and Robertson, MacTutor “Archimedes of Syracuse” and “Conon of Samos” (`gr-819`) |
+| Archimedes: Birth | c. 287 BCE, from a Byzantine report of his age, Syracuse, Sicily | Thomas L. Heath, The Works of Archimedes (Cambridge: Cambridge University Press, 1897),… (`gr-819`) |
+| Archimedes: Death | 212 BCE, killed when Rome took the city, Syracuse, Sicily | Marshall Clagett, “Archimedes,” in Complete Dictionary of Scientific Biography (Charles… (`gr-819`) |
 | Stoicism: its heads and teachers | founded c. 300 BCE; Cleanthes c. 331 – c. 232 BCE (Loeb heading of Diogenes Laertius 7.168); Chrysippus head c. 230 – 206 BCE; Diogenes of Babylon at Rome 155 BCE; Epictetus expelled from Rome 93 CE; Marcus Aurelius emperor 161 – 180 CE | Durand, Shogry and Baltzly, SEP “Stoicism”; Pigliucci, IEP “Stoicism” (`gr-838`) |
 | Epicurus and his school | born 341 BCE; to Athens 323 BCE; Colophon 321 BCE; Mytilene and Lampsacus c. 311 BCE; the Garden 307/06 BCE; died 270 BCE (the Loeb heading prints 271); Philodemus c. 110 – c. 30 BCE; Herculaneum buried 79 CE; Diogenes of Oenoanda 2nd century CE | Konstan, SEP “Epicurus”; Blank, SEP “Philodemus” (`gr-841`) |
 | Epicurus: data section | born February 341 BCE; back at Athens 307/06 BCE (age 34–35); died 270 BCE, or 271 BCE | Konstan, SEP “Epicurus”; Diogenes Laertius 10.1–16 (`gr-842`) |
@@ -1223,8 +1236,6 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Aetia: Books 1–2 | c. 270 BCE, by the usual dating | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
 | Aetia: Books 3–4 | from 245 BCE at the earliest | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
 | Aetia: Length | 4 books, about 4,000 to 6,000 lines | Susan Stephens, introduction to Callimachus, Aetia, Dickinson College Commentaries (`gr-808`) |
-| Archimedes: Died | 212 BCE | Thomas L. Heath, The Works of Archimedes (Cambridge: Cambridge University Press, 1897),… (`gr-819`) |
-| Archimedes: Palimpsest found | 1906 | Exploratorium, “Ancient Writings Revealed! About,” accessed 23 October 2026, (`gr-819`) |
 | siege of Syracuse (213–212 BCE): Date | 213 – 212 BCE | Polybius, The Histories 7.2–8, trans. W. R. Paton, Loeb Classical Library, vol. 3… (`gr-821`) |
 | conic section: Credited | c. 360 – 350 BCE | Thomas Heath, A History of Greek Mathematics, vol. 2 (Oxford: Clarendon Press, 1921),… (`gr-823`) |
 | Aristarchus of Samos: Ptolemy’s date | 281 – 280 BCE | Ptolemy, Almagest 3.1, trans. Karl Manitius, Des Claudius Ptolemäus Handbuch der… (`gr-826`) |
@@ -2331,8 +2342,11 @@ gr-810: 238
 gr-811: 273
 gr-813: 100
 gr-815: 216; 150; 145; 144
+gr-816: 280; 250
 gr-817: 300
+gr-818: 300; 1482
 gr-819: 287; 212
+gr-820: 212; 1906
 gr-821: 213; 212
 gr-822: 246; 221
 gr-823: 360; 350
