@@ -769,9 +769,9 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Augusta Emerita: founded (accepted date; 24 or 20 BCE also proposed) / theatre opened / amphitheatre | 25 BCE / 16 or 15 BCE / 8 BCE | `rm-682` |
 | canabae: Vetera’s destroyed / Severus’s towns at Apulum and Potaissa / canabenses still at Mainz / Carnuntum’s largely deserted | 69 CE / probably 197 CE / 255 CE / c. 250 – 300 CE | `rm-683` |
 | adlocutio: Nero’s to the guard / Caligula’s coin / Galba’s speech / Hadrian at Lambaesis / Valentinian I interrupted / Leo I, the last in the old setting | 54 CE / 37 – 38 CE / 10 January 69 CE / 128 CE / 364 CE / 457 CE | `rm-684` |
-| valetudinarium: the Vindolanda sick list / the hospital builders | c. 92 – 97 CE / 97 – 105 CE | `rm-687` |
-| horreum: South Shields rebuilt as a depot | 205 – 207 CE | `rm-688` |
-| the Vindolanda tablets: written / the birthday letter / first found | c. 85 – 130 CE / c. 97 – 105 CE / 1973 | `rm-689` |
+| valetudinarium: Haltern, the oldest known / the Vindolanda sick list | c. 1 – 9 CE / c. 92 – 97 CE | `rm-687` |
+| horreum: the Birdoswald granary (RIB 1909) / South Shields rebuilt as a depot | c. 205 – 208 CE / c. 205 – 207 CE | `rm-688` |
+| the Vindolanda tablets: written / the birthday letter / first found | c. 85 – 130 CE (most c. 92 – 103 CE) / c. 97 – 105 CE / March 1973 | `rm-689` |
 | the Strategemata written (a modern argument) | 84 – 96 CE | `rm-693` |
 | the Roman constitution: Augustus's claim to have handed back the state | 28 – 27 BCE | `rm-696` |
 | the Senate purged | 18 BCE | `rm-697` |
@@ -948,6 +948,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Ostrogothic Kingdom: entered Italy / began / recognised / Theoderic died / the last king fell / the last towns taken | 489 CE / 493 CE / 498 CE / 30 August 526 CE / 552 CE (Teia) / 561 or 562 CE | `rm-636` |
 | the Eastern Roman Empire (a modern name): two courts / Arab siege of Constantinople / Basil II / Mantzikert / crusaders take Constantinople / recovered / Ottomans take it | 395 CE (330 CE in other reckonings) / 717–718 / 976–1025 / 1071 / 1204 / 1261 / 1453 | `rm-637` |
 | the Gothic War: began / Rome entered / Ravenna taken / Totila king / Totila and Teia killed / the settlement law | 535 CE / 9 December 536 CE / 540 CE / 541 CE / 552 CE / 554 CE | `rm-638` |
+| land given to tribesmen for guarding the frontier (CTh 7.15.1), not a law on the limitanei | 29 April 409 CE | `rm-690` (table) |
+| the limitanei: cash prices in Palestine (CTh 7.4.30) / Justinian's order for Africa (CJ 1.27.2) | 23 March 409 CE / 13 April 534 CE | `rm-690` |
 | donative: Caesar’s triumph / the first accession gift, Claudius / Julian’s promise / Leo I’s | 46 BCE / 41 CE / 360 CE / 457 CE | `rm-685` |
 | ovations: Postumius (tradition) / Marcellus / Crassus / Caesar, without a war / Antony and Octavian / Octavian after Naulochus | 503 BCE / 211 BCE / 71 BCE / 44 BCE / 40 BCE / 13 November 36 BCE | `rm-680` |
 | *dona militaria*: described by Polybius / Marcus Caelius's monument / the system largely ends | 2nd century BCE / after 9 CE / early 3rd century CE (one thesis) | `rm-678` |
@@ -961,8 +963,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the scutum: adopted (one reconstruction) / the Dura-Europos shield | by c. 400 BCE / c. 256 CE | `rm-659` |
 | the legions: 28 under Augustus, 25 after the loss of three with Varus | 9 CE | `rm-641`, `rm-642` |
 | the Altar of Victory: statue set up / first removed / removed by Gratian / Symmachus’ plea | 29 BCE / 357 CE / 382 CE / 384 CE (Eugenius’ restoration, 393, is disputed) | `rm-607` |
-| the annona militaris: three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
-| the limitanei: the frontier lands law (CTh 7.15.1) | 29 April 409 CE | `rm-690` |
+| the annona militaris: made regular / three laws (CTh 7.4.1, 7.4.6, 7.4.30) | 284 – 305 CE (Diocletian) / 19 October 325 CE / 17 May 360 CE / 23 March 409 CE | `rm-686` |
 | the laeti: first attested / the land law / the levy law | 296 CE or 297 CE / 5 April 399 CE / 30 January 400 CE | `rm-691` |
 | the clibanarii: Nazarius's panegyric / in Constantius II's procession at Rome | 1 March 321 CE / 357 CE | `rm-692` |
 | Vegetius's Epitoma written (a modern bracket) | 383 – 450 CE | `rm-694` |
@@ -1675,8 +1676,11 @@ rm-682: 25; 16; 15
 rm-683: 197; 250; 300
 rm-684: 37; 38; 69; 128; 457
 rm-685: 46; 41; 360
+rm-686: 284; 305; 325; 360; 409
+rm-687: 9; 92; 97
+rm-688: 205; 208; 207
 rm-689: 85; 130; 97; 105; 1973
-rm-690: 337; 378; 409
+rm-690: 409; 534
 rm-691: 296; 297; 399; 400
 rm-692: 321; 357
 rm-693: 84; 96
