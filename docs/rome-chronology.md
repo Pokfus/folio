@@ -370,7 +370,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | provocatio: the first Valerian law (tradition) / the second (tradition) / the third | 509 BCE / 449 BCE / 300 BCE | `rm-717` |
 | mancipatio: in the Twelve Tables (tradition) | 451 – 450 BCE | `rm-731` |
 | the first proconsul | 326 BCE (as `rm-711`; the vote in Livy's consular year, 327 BCE) | `rm-711`, `rm-740` |
-| the aerarium: the manumission tax (Livy; a modern reckoning) | 357 BCE | `rm-745` |
+| the aerarium: the manumission tax (Livy; a modern reckoning) | 357 BCE | Livy 7.16 (no longer on `rm-745`) |
 | the denarius: Pliny's year, as one modern history converts it | 269 BCE | `rm-748` |
 | the Parthian Empire: the Arsacid era begins | 247 BCE | `rm-773` |
 | tutela mulierum: in the Twelve Tables (tradition) | 451 – 450 BCE | `rm-795` |
@@ -788,15 +788,15 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the formulary procedure: the Julian law ending most old actions | 17 BCE | `rm-724` |
 | the Institutes of Gaius: written / found again at Verona | c. 160 – 161 CE (begun under Antoninus Pius, finished after his death) / 1816 | `rm-726` |
 | Ulpian: born (estimates) / grain prefect / praetorian prefect / killed | c. 165 – 170 CE / by 31 March 222 CE / by 1 December 222 CE / 223 CE (most scholars, from a papyrus; 224 CE in one study; 228 CE is superseded) | `rm-727` |
-| Papinian: praetorian prefect / killed / his notes annulled / the Law of Citations | by 205 CE / December 211 or 212 CE / 321 CE / 426 CE | `rm-728` |
+| Papinian: praetorian prefect / killed / his notes annulled / the Law of Citations | by 28 May 205 CE / December 211 or January 212 CE / 321 or 324 CE / 426 CE | `rm-728` |
 | Rome's private law: Quintus Mucius Scaevola consul / Augustus's law on lawsuits / the praetors' edict fixed (Jerome's year) / the formulas banned | 95 BCE / 17 BCE / c. 131 CE / 23 January 342 CE | `rm-721`, `rm-723`, `rm-724` |
 | the stipulatio: Leo's law / Justinian's / res mancipi abolished | 472 CE / 531 CE / 531 CE | `rm-732`, `rm-731` |
 | the Roman will: the lex Falcidia / the seven-witness will | 40 BCE / 439 CE | `rm-733` |
-| Papinian killed | 212 CE | `rm-728` |
+| Papinian killed | December 211 or January 212 CE, soon after Geta | `rm-728` |
 | appellatio: the senate's grant to Octavian | 30 BCE | `rm-739` |
 | the customs law of Asia copied | 9 July 62 CE | `rm-742` |
-| the Census of Quirinius | 6 CE (Josephus; Matthew's Herod died c. 4 BCE) | `rm-744` |
-| the aerarium: the prefects created / settled under Nero | 28 BCE / 56 CE | `rm-745` |
+| the Census of Quirinius | 6 CE, finished in 6 or 7 CE (Josephus, the 37th year after Actium; Matthew's Herod died c. 4 BCE) | `rm-744` |
+| the aerarium: two former praetors / two serving praetors / quaestors again / prefects under Nero | 28 BCE / 23 BCE / 44 CE / 56 CE | `rm-745` |
 | the sestertius: the brass reform | 23 BCE | `rm-747` |
 | vectigalia: Nero's proposed repeal | 58 CE | `rm-749` |
 | the senatorial provinces divided | January 27 BCE | `rm-751` |
