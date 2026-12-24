@@ -1117,38 +1117,44 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Menander I: Reign | 165 – 130 BCE, or 140 – 115 BCE | Osmund Bopearachchi, “Indo-Greek Dynasty,” Encyclopaedia Iranica, vol. 13, fasc. 1… (`gr-785`) |
 | Menander I: Regained lands | after c. 145 BCE, when Eucratides died | Omar Coloru et al., “The Indo-Greek Fortified City of Barikot (Swat): The Beginning… (`gr-785`) |
 | Menander I: Death | c. 130 BCE by the usual dating, in camp | Osmund Bopearachchi, “Indo-Greek Dynasty,” Encyclopaedia Iranica, vol. 13, fasc. 1… (`gr-785`) |
-| Gallic invasion of Greece: Invasion | 280 – 279 BCE | Jeffrey King, “The Celtic Invasion of Greece,” World History Encyclopedia,… (`gr-787`) |
-| Gallic invasion of Greece: Crossed to Asia | 278 BCE | Pausanias, Description of Greece 10.23.1–14, trans. W. H. S. Jones and H. A.… (`gr-787`) |
-| Galatians: Crossed to Asia | 278 BCE | The Herodotos Project, “Γαλάται (Galatians),” Ethnohistory of the Ancient World,… (`gr-788`) |
-| Galatians: Beaten by Rome | 189 BCE | Jeffrey King, “Conflict & Celts: The Creation of Ancient Galatia,” World History… (`gr-788`) |
-| Galatians: Roman province | 25 BCE | Jeffrey King, “Conflict & Celts: The Creation of Ancient Galatia,” World History… (`gr-788`) |
-| Attalid dynasty: Founded | 282 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-789`) |
-| Attalid dynasty: Peace of Apamea | 188 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-789`) |
-| Attalid dynasty: Left to Rome | 133 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-789`) |
-| Pergamon Altar: Built | c. 175 – 150 BCE | Volker Kästner, “Pergamon and the Attalids,” in Pergamon and the Hellenistic… (`gr-790`) |
-| Pergamon Altar: Excavated | 1878 – 1886 | Ursula Kästner, “The German Excavations at Pergamon: A Chronology,” in Pergamon and… (`gr-790`) |
-| Library of Pergamon: Founder reigned | from 197 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-791`) |
-| Library of Pergamon: Athena found | 1880 | Gregory Nagy, “The Libraries of Alexandria and Pergamon as Classical Models,”… (`gr-791`) |
-| Antiochus III: Reigned | 223 – 187 BCE | Carlos A. Picón and Seán Hemingway, eds., Pergamon and the Hellenistic Kingdoms of… (`gr-792`) |
-| Antiochus III: Raphia | 217 BCE, lost to Ptolemy IV | Jona Lendering, “Antiochus III the Great,” Livius.org, last modified 10 August… (`gr-792`) |
-| Antiochus III: Eastern march | 212 – 205 BCE | Jona Lendering, “Antiochus III the Great,” Livius.org, last modified 10 August… (`gr-792`) |
-| Antiochus III: Magnesia | 190 BCE, beaten by Rome | Filippo Canali De Rossi, review of Michael J. Taylor, Antiochus the Great, Bryn… (`gr-792`) |
-| Syrian Wars: Fought | 274 – 168 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
-| Syrian Wars: Fourth | 221 – 217 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
-| Syrian Wars: Fifth | 202 – 198 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
-| Syrian Wars: Sixth | 170 – 168 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
-| battle of Raphia: Fought | 217 BCE | “Raphia Decree” (Cairo CG 31088), trans. E. R. Bevan, Translations of Hellenistic… (`gr-794`) |
-| battle of Raphia: The war | 221 – 217 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-794`) |
+| Milindapanha: Oldest part | c. 100 BCE – 200 CE, by one estimate | T. W. Rhys Davids, trans., The Questions of King Milinda, Part I, Sacred Books of… (`gr-786`) |
+| Milindapanha: In Chinese | 317 – 420 CE, or perhaps earlier | Bryan De Notariis, “The Buddhist Text Known in Pāli as Milindapañha and in Chinese… (`gr-786`) |
+| Milindapanha: Quoted | c. 430 CE, by the scholar Buddhaghosa | T. W. Rhys Davids, trans., The Questions of King Milinda, Part I, Sacred Books of… (`gr-786`) |
+| Gallic invasion of Greece: Invasion | 280 – 279 BCE | Rolf Strootman, “Kings against Celts: Deliverance from Barbarians as a Theme in… (`gr-787`) |
+| Gallic invasion of Greece: First victim | King Ptolemy Ceraunus, probably early 279 BCE | Rolf Strootman, “Kings against Celts: Deliverance from Barbarians as a Theme in… (`gr-787`) |
+| Gallic invasion of Greece: Turning point | Delphi, winter 279/278 BCE; Brennus beaten | Rolf Strootman, “Kings against Celts: Deliverance from Barbarians as a Theme in… (`gr-787`) |
+| Gallic invasion of Greece: Aftermath | other bands crossed to Asia, 278 BCE | Pausanias, Description of Greece 10.19–23, trans. W. H. S. Jones and H. A. Ormerod,… (`gr-787`) |
+| Galatians: Crossed to Asia | 278 BCE, with help from Nicomedes of Bithynia | Livy, History of Rome 38.16 and 38.27, trans. Evan T. Sage, Loeb Classical Library… (`gr-788`) |
+| Galatians: Beaten by Rome | autumn 189 BCE, by Manlius Vulso | Livy, History of Rome 38.16 and 38.27, trans. Evan T. Sage, Loeb Classical Library… (`gr-788`) |
+| Galatians: Roman province | 25 BCE, after King Amyntas died | Strabo, Geography 12.5.1, trans. H. C. Hamilton and W. Falconer (London: George… (`gr-788`) |
+| Attalid dynasty: Founded | 282 BCE, by Philetaerus at Pergamon | Strabo, Geography 13.4.1–2, trans. H. C. Hamilton and W. Falconer (London: George… (`gr-789`) |
+| Attalid dynasty: First king | Attalus I, who ruled 241 – 197 BCE | Strabo, Geography 13.4.1–2, trans. H. C. Hamilton and W. Falconer (London: George… (`gr-789`) |
+| Attalid dynasty: Peace of Apamea | 188 BCE, Rome enlarges the kingdom | Livy, History of Rome 38.16 and 38.39, trans. Evan T. Sage, Loeb Classical Library… (`gr-789`) |
+| Attalid dynasty: Left to Rome | 133 BCE, by the will of Attalus III | Strabo, Geography 13.4.1–2, trans. H. C. Hamilton and W. Falconer (London: George… (`gr-789`) |
+| Pergamon Altar: Built | c. 175 – 150 BCE, exact years disputed | Andreas Scholl, “The Pergamon Altar: Architecture, Sculpture, and Meaning,” in… (`gr-790`) |
+| Pergamon Altar: Excavated | 1878 – 1886, led on site by Carl Humann | Andreas Scholl, “The Pergamon Altar: Architecture, Sculpture, and Meaning,” in… (`gr-790`) |
+| Library of Pergamon: Founder | Eumenes II, by Strabo; king from 197 BCE | Strabo, Geography 13.1.54 and 13.4.2, trans. H. C. Hamilton and W. Falconer… (`gr-791`) |
+| Antiochus III: Birth | c. 242 BCE, by the age Polybius gives him | Polybius, The Histories 5.40–54, 5.79–87, 11.34, 20.8 and 21.17, trans. Evelyn S.… (`gr-792`) |
+| Antiochus III: Accession | 223 or 222 BCE, after his brother’s murder | Polybius, The Histories 5.40–54, 5.79–87, 11.34, 20.8 and 21.17, trans. Evelyn S.… (`gr-792`) |
+| Antiochus III: Lost at Raphia | 217 BCE, to Ptolemy IV of Egypt | Polybius, The Histories 5.40–54, 5.79–87, 11.34, 20.8 and 21.17, trans. Evelyn S.… (`gr-792`) |
+| Antiochus III: Eastern march | 212 – 205 BCE, to Bactria and India | André Heller, “„Es war ein König Antiochos der Große“ – Überlegungen zur Korrektur… (`gr-792`) |
+| Antiochus III: Beaten by Rome | 190 or 189 BCE | André Heller, “„Es war ein König Antiochos der Große“ – Überlegungen zur Korrektur… (`gr-792`) |
+| Antiochus III: Death | 3 July 187 BCE | André Heller, “„Es war ein König Antiochos der Große“ – Überlegungen zur Korrektur… (`gr-792`) |
+| Syrian Wars: Fought | 274 – 168 BCE, six wars by the usual count | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
+| Syrian Wars: Fifth War | 202 – 198 BCE, Egypt lost Coele-Syria | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
+| Syrian Wars: Sixth War | 170 – 168 BCE, ended by order of Rome | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-793`) |
+| battle of Raphia: Date | 22 June 217 BCE | Athanasia Sofou, “Syrian Wars,” trans. Georgios Velentzas, Encyclopaedia of the… (`gr-794`) |
 | Aetolian League: Defended Delphi | 279 BCE | Craige Champion, review of Joseph B. Scholten, The Politics of Plunder: Aitolians… (`gr-795`) |
 | Aetolian League: Social War | 220 – 217 BCE | Craige Champion, review of Joseph B. Scholten, The Politics of Plunder: Aitolians… (`gr-795`) |
 | Aetolian League: Peace with Rome | 189 BCE | Denvy A. Bowman, “Aetolian League,” EBSCO Research Starters: History, 2022, (`gr-795`) |
-| Achaean League: Re-formed | c. 281 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-796`) |
-| Achaean League: Sicyon joined | 251 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-796`) |
-| Achaean League: Citadel taken | 243 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-796`) |
-| Achaean League: Corinth sacked | 146 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-796`) |
-| Aratus of Sicyon: Freed Sicyon | 251 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-797`) |
-| Aratus of Sicyon: Citadel taken | 243 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-797`) |
-| Aratus of Sicyon: Generalships | 245 – 213 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020, (`gr-797`) |
+| Achaean League: Re-formed | c. 281 BCE | Polybius, Histories 2.37–44, trans. W. R. Paton, Loeb Classical Library (Cambridge,… (`gr-796`) |
+| Achaean League: Sicyon joined | 251 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020,… (`gr-796`) |
+| Achaean League: Citadel taken | 243 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020,… (`gr-796`) |
+| Achaean League: Corinth sacked | 146 BCE | Jona Lendering, “Achaean League,” Livius.org, last modified 12 October 2020,… (`gr-796`) |
+| Aratus of Sicyon: Freed Sicyon | 251 BCE | Polybius, Histories 2.43–48, trans. W. R. Paton, Loeb Classical Library (Cambridge,… (`gr-797`) |
+| Aratus of Sicyon: Generalships | 245 – 213 BCE | Plutarch, Life of Aratus 1–13, 52–54, trans. Bernadotte Perrin, Loeb Classical… (`gr-797`) |
+| Aratus of Sicyon: Acrocorinth | 243 BCE, taken from Macedon | Plutarch, Life of Aratus 1–13, 52–54, trans. Bernadotte Perrin, Loeb Classical… (`gr-797`) |
+| Aratus of Sicyon: Death | 213 BCE | Plutarch, Life of Aratus 1–13, 52–54, trans. Bernadotte Perrin, Loeb Classical… (`gr-797`) |
 | Cleomenes III: Reigned | 235 – 222 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-798`) |
 | Cleomenes III: War began | 229 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-798`) |
 | Cleomenes III: Coup | 227 BCE | César Fornis, “Bajo el signo de Licurgo: el reformismo atávico de Agis IV y… (`gr-798`) |
@@ -2254,12 +2260,13 @@ gr-782: 281; 261; 170; 145
 gr-783: 250; 235; 208; 206; 145; 130
 gr-784: 190; 180; 165; 130; 10
 gr-785: 165; 130; 140; 115; 145
+gr-786: 100; 200; 317; 420; 430
 gr-787: 280; 279; 278
 gr-788: 278; 189; 25
-gr-789: 282; 188; 133
+gr-789: 282; 241; 197; 188; 133
 gr-790: 175; 150; 1878; 1886
-gr-791: 197; 1880
-gr-792: 223; 187; 217; 212; 205; 190
+gr-791: 197
+gr-792: 242; 223; 222; 217; 212; 205; 190; 189; 187
 gr-793: 274; 168; 202; 198; 170
 gr-794: 217
 gr-795: 279; 220; 217; 189

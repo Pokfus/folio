@@ -894,7 +894,11 @@
     "gr-770": ["Gaul"],
     "gr-776": ["Battle_of_Heraclea"],
     "gr-777": ["Order_of_Assassins", "Berenice_Troglodytica"],
-    "gr-784": ["Demetrius_I_Poliorcetes"]
+    "gr-784": ["Demetrius_I_Poliorcetes"],
+    "gr-787": ["Brennus_(leader_of_the_Senones)", "Battle_of_Thermopylae"],
+    "gr-788": ["Brennus_(leader_of_the_Senones)"],
+    "gr-792": ["Starets", "State_of_Palestine"],
+    "gr-793": ["Berenice_Troglodytica"]
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
