@@ -18733,7 +18733,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "American_Revolution": "1765 – 1783",
 "American_Revolutionary_War": "1775 – 1783",
 "Constitution_of_the_United_States": "signed 17 September 1787",
-"Declaration_of_the_Rights_of_Man_and_of_the_Citizen": "26 August 1789",
+"Declaration_of_the_Rights_of_Man_and_of_the_Citizen": "20 – 26 August 1789",
 "Encyclopédie": "1751 – 1772",
 "Enlightened_absolutism": "1740 – 1796",
 "French_Revolution": "1789 – 1799",
