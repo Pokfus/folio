@@ -712,7 +712,11 @@ Filled batch by batch, from the source each row names.
 | Tokugawa shogunate: Ieyasu shogun / power returned / office abolished | 1603 / 1867 / 3 January 1868 CE | Library of Congress; Japan Search; Kyoto City (`wh-723`) |
 | Sakoku: measures / Dutch to Dejima / term coined / US treaty | 1633 – 1639 / 1641 / 1801 / 1854 CE | Hiraishi; Peng (`wh-724`) |
 | Hangul: announced (lunar calendar) / treatise / Haerye found / name in print | December 1443 / 1446 / 1940 / March 1913 CE | Ryu (`wh-725`) |
-| Atlantic slave trade: recorded voyages / suppression | 1514 – 1866 / 1867 CE | NEH on the Voyages database; Domingues da Silva et al. (`wh-726`; `wh-727`–`wh-730` are `undatable`) |
+| Atlantic slave trade: span of the Slave Voyages estimates / first known direct voyages / British ban in force / last known voyage | 1501 – 1866 / 1519 – 1521 / 1 May 1807 / 1867 CE | SlaveVoyages; Wheat; the Act; Eltis (`wh-726`) |
+| Middle Passage: people aboard / dead at sea (Slave Voyages) / average crossing / known revolts | 12.5 million / 1.8 million / just over 2 months / 392, c. 1650 – 1860 CE | SlaveVoyages; Eltis; Richardson (`wh-727`, `undatable`) |
+| Triangular trade: a pattern, not an event; share of known slaving voyages that began in the Americas | about 38% | Kelley 2019 (`wh-728`, `undatable`) |
+| Plantation economy: São Tomé mills / share of Atlantic trade / Indian indenture begins | 1517 / about 40% in the 1770s / 1834 CE | Cruz, Thomas and Ceita; Burnard; Lal (`wh-729`, `undatable`) |
+| Sugar plantations in the Caribbean: Barbados sugar newly begun / Saint-Domingue’s estates / British and French abolition | 1647 / nearly 800 in August 1791 / 1 August 1834 and 27 April 1848 CE | Ligon; Ferrer; Beckles et al.; Pluskota (`wh-730`, `undatable`) |
 | Slave codes: Barbados / Jamaica / South Carolina | 1661 / 1664 and 1684 / 1691 CE (Jamaica's consolidated act 2 March 1792) | Rugemer; Edwards (`wh-732`; `wh-731` and `wh-733` are `undatable`) |
 | Maroons: Jamaican treaty (1738, 1738 / 39 or 1739 by source) | 1738 – 1739 CE | Dallas; Johnson; Smithsonian (`wh-734` is `undatable`) |
 | Asiento: British contract signed at Madrid / given up | 26 March 1713 / 1748 and 1750 CE | Scelle; Smith; García de León (`wh-735` is `undatable`) |
@@ -1647,10 +1651,11 @@ wh-722: 1568; 1582; 1588; 1590
 wh-723: 1600; 1603; 1867; 1868
 wh-724: 1624; 1639; 1641; 1854
 wh-725: 1443; 1446; 1913; 1940
-wh-726: 1514; 1807; 1867; 12.5
-wh-727: 12.5; 10.7; 34,948
-wh-729: 30,000
-wh-730: 1647; 1834; 1848; 1886
+wh-726: 1501; 1866; 1807; 12.5; 10.7
+wh-727: 12.5; 1.8; 392; 1650; 1860
+wh-728: 38
+wh-729: 1517; 1770; 40; 1834
+wh-730: 1647; 1791; 800; 1834; 1848
 wh-731: 1661; 1662; 1668; 1926
 wh-732: 1661; 1664; 1685; 1705
 wh-733: 1739; 1760; 1761; 1791; 1804; 1833
