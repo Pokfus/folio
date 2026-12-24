@@ -339,6 +339,40 @@ Egypt went on dating by him to 305. (4) Whether the accession of Ptolemy IV is p
 the reckoning; the house keeps 221 and 205. (5) Khabash, a rebel king of the 330s, and Horwennefer and Ankhwennefer, 205 – 186, stand in no king list.
 (6) The kings of Kush after the 25th Dynasty (`eg-503`–`eg-505`) have estimated dates only: always `c.`, and said to be estimates.
 
+## The last Ptolemies, Roman and Christian Egypt, and the Arab conquest
+
+Added in Dec 2026 for `eg-601`–`eg-700`, before any card was written. The kings and emperors are those of the second list above (its
+Roman section runs from 30 BCE to 395 CE); the joint rules are from Livius's pages on Ptolemy XI, XII and XIV; the conquest from A. J. Butler,
+*The Arab Conquest of Egypt* (1902), whose chronological table was read (https://archive.org/details/arabconquestofeg00butl). A row marked
+*card* rests on the sources of the card named.
+
+| subject | date | note |
+|---|---|---|
+| Ptolemy XI Alexander II | 80 BCE | king for 18 or 19 days beside Berenice III; killed by the Alexandrians |
+| Ptolemy XII Auletes | 80 – 58 and 55 – 51 BCE | in exile while his daughter Berenice IV ruled, 58 – 55; restored by Gabinius |
+| Cleopatra VII | 51 – 30 BCE | with Ptolemy XIII (51 – 47, drowned January 47), Ptolemy XIV (47 – 44) and Caesarion (44 – 30) |
+| Arsinoe IV | rival queen, 48 – 47 BCE | |
+| fall of Alexandria | 1 August 30 BCE | Cleopatra died some days later, 10 or 12 August; Roman rule from 30 BCE |
+| first prefects | Cornelius Gallus from 30 BCE; Aelius Gallus and Petronius in the 20s | the order and years of Aelius Gallus and Petronius are disputed: give a range (*card* `eg-609`) |
+| riots at Alexandria | 38 CE; Claudius's letter 41 CE | |
+| Tiberius Julius Alexander | swore the legions to Vespasian 1 July 69 CE | prefect from 66 |
+| Diaspora Revolt | 115 – 117 CE | the ‘Kitos War’ proper is the fighting in Judaea under Lusius Quietus |
+| Antonine Plague | from c. 165 CE | in Egypt the papyri show its marks from the later 160s; how many died is disputed |
+| Palmyrene rule in Egypt | c. 270 – 272 CE | |
+| Domitius Domitianus | 297 – 298 CE | Diocletian took Alexandria after a siege in 298; he was in Egypt again in 302 |
+| persecutions | Decius 249 – 251; Valerian 257 – 260; Great Persecution 303 – 313 CE | |
+| bishops of Alexandria | Demetrius 189 – c. 231; Dionysius c. 247 – 264; Peter I 300 – 311; Alexander 313 – 328; Athanasius 328 – 373; Theophilus 385 – 412; Cyril 412 – 444; Dioscorus 444 – 451 | years before Demetrius are Eusebius's scheme, not record |
+| monks | Antony c. 251 – 356; Pachomius c. 292 – 346; Shenoute d. c. 465 CE | the Lives are partisan; the first community at Tabennisi c. 320 – 325 |
+| Serapeum of Alexandria | worship ended 391 – 392 CE | as `eg-570` |
+| last dated hieroglyphs | 24 August 394 CE | as `eg-595` |
+| Philae closed | 535 – 537 CE | probably a symbolic closing, as `eg-595` |
+| Roman Egypt | 30 BCE – 395 CE | Byzantine Egypt follows, to the Arab conquest; some scholars begin it with Diocletian in 284 |
+| Arab conquest | 639 – 642 CE | Amr at el-Arish 12 December 639; Babylon surrendered 9 April 641; **Alexandria surrendered by treaty 8 November 641**; the **last Roman troops left 17 September 642** (Butler's dates; other studies differ by weeks) |
+
+**Settled: 641 and 642 are both right, for different events.** Alexandria capitulated by the treaty of November 641 (`eg-571`, `rm-765`, `rm-766`);
+the Roman army left, and the Arabs took possession, in September 642 (`gr-802`, `wh-335`, `wh-463`). A card says which it means. The burning of the
+Library by the Arabs is a tale of the 13th century, not believed today.
+
 ## Chronology pins
 
 The figures each refined card's date line must carry. One line per card, `eg-NNN: figure; figure`. Only a
@@ -780,46 +814,96 @@ eg-596: 180; 145; 80; 51
 eg-597: 519
 eg-599: 152
 eg-600: 170; 163; 145; 116; 118
+eg-601: 80
+eg-602: 80; 58; 55; 51
+eg-603: 62; 61; 51; 47
+eg-604: 70; 69; 51; 30
+eg-605: 30
+eg-606: 30; 395
+eg-607: 30
+eg-608: 46; 48; 66; 69
+eg-609: 30; 380
+eg-610: 30; 330
+eg-611: 25; 248
+eg-612: 28; 33; 257
+eg-613: 149
+eg-614: 130
+eg-615: 41
+eg-616: 38; 40
+eg-617: 115; 117
+eg-618: 40; 70
+eg-619: 20; 550
+eg-620: 18
+eg-621: 222; 235
+eg-622: 30
+eg-623: 41; 54; 249; 251
+eg-624: 10
+eg-625: 24
+eg-626: 25; 250
+eg-627: 50; 100
+eg-629: 1907
+eg-630: 100; 300
+eg-631: 500
+eg-632: 200; 400
+eg-634: 300
+eg-635: 105; 1766
+eg-636: 354
+eg-637: 165; 168; 180
+eg-638: 235; 284; 260; 270; 272; 274
+eg-639: 267; 272; 270
+eg-640: 245; 305; 298; 313
+eg-641: 125
+eg-642: 325; 451
+eg-643: 303; 311; 313
+eg-644: 641
+eg-645: 385; 465
+eg-646: 348; 1945
+eg-647: 180; 1945
+eg-648: 292; 346; 324
+eg-649: 251; 305; 356
+eg-650: 292; 318; 329; 346
+eg-651: 330
+eg-652: 296; 298; 328; 373
+eg-653: 412; 431; 444
+eg-654: 451; 575
+eg-655: 385; 391; 392; 403; 412
+eg-656: 394
+eg-657: 280; 452; 453
+eg-658: 395; 451; 619; 629; 641; 642
+eg-659: 639; 641; 642
+eg-660: 1505
+eg-661: 2350; 535; 537
+eg-662: 3300
+eg-663: 2494; 2345
+eg-664: 2112; 2063
+eg-665: 1473; 1458
+eg-667: 2494; 2345
+eg-668: 2494; 2345; 535; 537
+eg-669: 237; 57
+eg-670: 3100; 3000
+eg-675: 1390; 1352
+eg-676: 2800
+eg-682: 1985; 1773; 1550; 1295
+eg-683: 700
+eg-684: 237; 57
+eg-686: 1550; 1500
+eg-687: 456; 457
+eg-690: 450; 238
+eg-691: 1525; 1504; 323; 316
+eg-692: 1473; 1458
+eg-694: 2890; 2686; 1400; 1350
+eg-695: 664; 450; 250
+eg-696: 3000; 2890; 1390; 1352
+eg-697: 2686; 2613; 1390; 1352
+eg-698: 2686; 2160; 2055; 1650
+eg-699: 2150; 1650
+eg-700: 2487; 2475
 eg-574: 203; 202
 eg-575: 217; 118
 eg-576: 120; 111; 112
 eg-577: 259
 eg-579: 257
 eg-580: 263; 229
-eg-606: 145
-eg-614: 130
-eg-617: 115; 117
-eg-622: 119
-eg-623: 249; 251
-eg-627: 100
-eg-629: 100; 300; 1896; 1907
-eg-634: 300
-eg-635: 105; 1764
-eg-636: 354
-eg-638: 259; 262
-eg-639: 270
-eg-640: 302
-eg-641: 125; 200
-eg-642: 325; 451
-eg-643: 284
-eg-645: 383; 395; 464; 466
-eg-646: 348; 1945
-eg-647: 117; 161
-eg-649: 305; 356; 105
-eg-650: 318; 329; 346
-eg-652: 296; 298; 328; 373; 336
-eg-653: 412; 444; 431
-eg-654: 451
-eg-655: 385; 412; 390
-eg-656: 394
-eg-657: 451; 535; 537
-eg-659: 639; 641; 642
-eg-663: 2650
-eg-676: 2800
-eg-692: 945; 924
-eg-694: 1473; 1200
-eg-695: 664; 450; 250
-eg-699: 1981; 1550
 eg-701: 1550; 1295
 eg-702: 1279; 1213
 eg-704: 1985; 1773
@@ -926,7 +1010,7 @@ eg-964: 664; 525
 eg-967: 1352; 1336
 eg-974: 1581; 1541
 eg-979: 1473; 1458; 700; 525
-eg-981: 237
+eg-981: 238
 eg-983: 1525; 1504; 1390; 1352
 eg-984: 1300
 eg-986: 2494; 2345

@@ -77,14 +77,14 @@ if (FROM) filters.push("from_publication_date:" + FROM + "-01-01");
 const url = "https://api.openalex.org/works?search=" + encodeURIComponent(query) +
   "&filter=" + encodeURIComponent(filters.join(",")) +
   (CITED ? "&sort=cited_by_count:desc" : "") +
-  "&per_page=" + N + "&mailto=folio@example.com";
+  "&per_page=" + N + "";
 
 /* OpenAlex answers 429 when a burst of lookups arrives from one address, which a card needing five
    citations reaches quickly. Back off and try again rather than failing the run, since the alternative
    is a half-researched card and a person tempted to fill the gap from memory. */
 function getJSON(u, tries) {
   return new Promise((resolve, reject) => {
-    https.get(u, { headers: { "User-Agent": "folio-find-sources/1.0" } }, (res) => {
+    https.get(u, { headers: { "User-Agent": "research-reader/1.0" } }, (res) => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
         res.resume();
         return getJSON(res.headers.location, tries).then(resolve, reject);
@@ -112,7 +112,7 @@ function head(u, depth) {
     const finish = (v) => { if (!done) { done = true; resolve(v); } };
     let lib;
     try { lib = new URL(u).protocol === "http:" ? http : https; } catch (e) { return finish("bad url"); }
-    const req = lib.get(u, { headers: { "User-Agent": "Mozilla/5.0 (folio-find-sources)" } }, (res) => {
+    const req = lib.get(u, { headers: { "User-Agent": "research-reader/1.0" } }, (res) => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
         res.resume();
         let next;
