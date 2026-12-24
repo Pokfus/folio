@@ -22227,7 +22227,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Arab_Spring": "2010–2012",
 "Ulpian": "c. 165 – 223 CE",
 "Africa_(Roman_province)": "146 BCE – 439 CE",
-"Roman_Syria": "c. 64 BCE – 198 CE",
+"Roman_Syria": "64 BCE – 638 CE",
 "Judaea_(Roman_province)": "6 – 135 CE",
 "Emperor_Tianzuo_of_Liao": "1075–1128",
 "Shi_Shouxin": "928 – 984 CE",
@@ -24703,7 +24703,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Londinium": "c. 50 – 450 CE",
 "Gallia_Narbonensis": "121 BCE – 5th century CE",
 "Hispania": "218 BCE – c. 484 CE",
-"Roman_Carthage": "44 BCE – 698 CE"
+"Roman_Carthage": "44 BCE – 698 CE",
+"Cura_annonae": "57 BCE – 5th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */

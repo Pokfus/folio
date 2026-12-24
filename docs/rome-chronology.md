@@ -788,7 +788,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the formulary procedure: the Julian law ending most old actions | 17 BCE | `rm-724` |
 | the Institutes of Gaius: written / found again at Verona | c. 160 – 161 CE (begun under Antoninus Pius, finished after his death) / 1816 | `rm-726` |
 | Ulpian: born (estimates) / grain prefect / praetorian prefect / killed | c. 165 – 170 CE / by 31 March 222 CE / by 1 December 222 CE / 223 CE (most scholars, from a papyrus; 224 CE in one study; 228 CE is superseded) | `rm-727` |
-| Papinian: praetorian prefect / killed / his notes annulled / the Law of Citations | by 28 May 205 CE / December 211 or January 212 CE / 321 or 324 CE / 426 CE | `rm-728` |
+| Papinian: praetorian prefect / killed / his notes annulled / the Law of Citations | by 28 May 205 CE / soon after Geta's murder in December 211 CE / 321 or 324 CE / 426 CE | `rm-728` |
 | Rome's private law: Quintus Mucius Scaevola consul / Augustus's law on lawsuits / the praetors' edict fixed (Jerome's year) / the formulas banned | 95 BCE / 17 BCE / c. 131 CE / 23 January 342 CE | `rm-721`, `rm-723`, `rm-724` |
 | the stipulatio: Leo's law / Justinian's / res mancipi abolished | 472 CE / 531 CE / 531 CE | `rm-732`, `rm-731` |
 | the Roman will: the lex Falcidia / the seven-witness will | 40 BCE / 439 CE | `rm-733` |
@@ -813,7 +813,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Roman Egypt and Roman Alexandria: Roman rule begins | 30 BCE | `rm-765`, `rm-766` |
 | Alexandria: founded / the riots / Claudius's letter to the Alexandrians | 331 BCE (as `gr-801`) / 38 CE / 41 CE | `rm-766` |
 | the cura annonae: taken up / the prefect created | 22 BCE / 8 – 14 CE | `rm-767` |
-| Roman Syria divided | c. 198 CE | `rm-768` |
+| Roman Syria divided into Coele and Phoenice | c. 194 CE (Gracey: late 194 or early 195) | `rm-768` |
 | Palmyra: the tax law / sacked | 137 CE / 273 CE | `rm-769` |
 | Judaea: a province / again | 6 CE / 44 CE | `rm-770` |
 | the Roman–Parthian Wars: the standards returned / the Arsacids fall | 20 BCE / 224 CE | `rm-772` |
@@ -989,7 +989,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Roman Britain: the traditional end | 410 CE (409 CE in one recent history) | `rm-757` |
 | Carthage taken by the Vandals | 439 CE | `rm-763` |
 | Leptis Magna taken by the Vandals | 455 CE | `rm-764` |
-| Roman Egypt and Alexandria: the end of Roman rule | 641 CE | `rm-765`, `rm-766` |
+| Roman Egypt and Alexandria: the end of Roman rule | treaty of 8 November 641 CE; Alexandria evacuated September 642 CE | `rm-765`, `rm-766` |
 | Calleva abandoned | c. 550 – 650 CE | `rm-781` |
 | tutela mulierum: still in force / likely abolished (one argument) | c. 318 CE / c. 320 – 325 CE | `rm-795` |
 | the grammaticus: the salary law (CTh 13.3.11) | 376 CE | `rm-800` |
@@ -1747,7 +1747,7 @@ rm-764: 109; 110; 146; 203; 455
 rm-765: 30; 641
 rm-766: 331; 30; 641
 rm-767: 57; 22; 8; 14
-rm-768: 64; 198
+rm-768: 64; 194
 rm-769: 41; 137; 212; 273
 rm-770: 63; 6; 41; 44
 rm-771: 40; 37; 4; 1
