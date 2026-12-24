@@ -84688,16 +84688,12 @@
    "status": "ok"
   },
   "eg-685": {
-   "answer": "naos",
-   "title": null,
-   "url": null,
-   "via": null,
-   "status": "disambiguation",
-   "from": "Naos",
-   "suggestions": [
-    "NAOS (satellite)",
-    "Naos (hieroglyph)"
-   ]
+   "answer": "cult image",
+   "title": "Cult image",
+   "url": "https://en.wikipedia.org/wiki/Cult_image",
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-686": {
    "answer": "kyphi",

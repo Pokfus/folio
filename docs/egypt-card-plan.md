@@ -1422,7 +1422,7 @@ safe.
     eg-682  Taweret
     eg-683  Bes
     eg-684  Egyptian temple
-    eg-685  Naos
+    eg-685  Cult image
     eg-686  Kyphi
     eg-687  Ancient Egyptian priesthood
     eg-688  Lector priest
