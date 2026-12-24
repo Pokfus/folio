@@ -594,13 +594,14 @@ Filled batch by batch, from the source each row names.
 | Chichen Itza: height of power / Caracol tower / Osario date / end (estimate) | c. 800 – 1000 / 890 / 998 / c. 1025 – 1050 CE | Max Planck Society 2024; Bíró and Pérez de Heredia 2016; James et al. 2025 (`wh-603`) |
 | Toltecs (Tula): settled / first monuments / Tollan phase | c. 400 / c. 600 – 650 / c. 900 – 1150 CE | Healan, Cobean and Bowsher 2021 (`wh-604`) |
 | Aztec Empire: alliance formed / reign of Ahuitzotl / Tenochtitlan taken | 1428 / 1486 – 1502 / 13 August 1521 CE | De Rojas; Garlinghouse; Rodríguez-Alegría et al.; Cortés (`wh-605`) |
-| Tenochtitlan: founded (tradition) / captured | c. 1325 / 13 August 1521 CE | De Rojas; Paul et al.; Cortés, Third Letter (`wh-606`; `wh-607`, `wh-608`, `wh-609` are `undatable`) |
+| Tenochtitlan: founded (tradition) / captured | c. 1325 / 13 August 1521 CE | De Rojas; Paul et al.; Cortés, Third Letter (`wh-606`; `wh-607`, `wh-608` are `undatable`) |
+| Chinampas: earliest found in the Basin of Mexico, at Xaltocan | c. 900 – 1200 CE | INAH, Boletín 8, 2024 (`wh-609`) |
 | Wari: Middle Horizon / state sites by radiocarbon | c. 600 – 1000 / c. 670 – 1050 CE | Conlee et al. 2021; Williams et al. 2024 (`wh-610`) |
 | Tiwanaku: modelled start / peak influence / residents left | c. 180 / c. 500 – 1000 / c. 1010 CE | Marsh et al. 2023; Popović et al. 2021 (`wh-611`) |
 | Inca Empire: traditional span / Cajamarca / Túpac Amaru executed (radiocarbon now points to expansion from c. 1400: Upper Loa, Chile, 1401 – 1437) | 1438 – 1533 / 16 November 1532 / 24 September 1572 CE | Rowe 1945 via Ziółkowski et al. and Murphy et al. 2024; Covey; Kolata (`wh-612`; `wh-613`, `wh-615`, `wh-616` are `undatable`) |
 | Cusco: Spaniards arrive / Manco Inca’s siege (the card stays `undatable`) | 1533 / 1536 CE | Covey et al. 2025; Kolata (`wh-613`) |
 | Machu Picchu: in use / Bingham guided there | c. 1420 – 1532 (reanalysis: start 1400 – 1435, end 1470 – 1520) / 24 July 1911 CE | Burger et al. 2021; Salazar et al. 2023; Bingham (`wh-614`) |
-| Quipu: Wari examples / Caral strings (claim only) / last ritual use at San Pedro de Casta | c. 600 – 1000 CE / c. 3000 BCE / until the 1950s | Urton 2014; Reuters 2005; Hyland et al. 2021 (`wh-615`) |
+| Quipu: oldest accepted (Wari) examples / Caral strings (claim only) / Church order against idolatrous quipus / last ritual use at San Pedro de Casta | c. 850 – 1000 CE / c. 3000 BCE / 1583 / until the 1950s | Urton 2014 and Hyland et al. 2021; Reuters 2005; Dumbarton Oaks; Hyland et al. 2021 (`wh-615`) |
 | Mississippian culture: flourished / Cahokia grows / Midwestern towns emptied | c. 1000 – 1600 / from c. 1050 / c. 1350 – 1450 CE | Payne; Sullivan et al.; Pompeani et al. (`wh-617`) |
 | Cahokia: becomes a city / decline begins / abandoned | c. 1050 / before 1200 / c. 1350 – 1400 CE | Kessler et al.; Pompeani et al. (`wh-618`) |
 | Ancestral Puebloans: farming life / Chaco era / cliff dwellings / northern area left | from c. 300 BCE / c. 850 – 1150 / from c. 1180 / by c. 1280 – 1300 CE | Hurst and Till; Pinotti et al.; National Park Service; Kohler et al. (`wh-619`) |
@@ -1529,13 +1530,13 @@ wh-604: 400; 600; 650; 900; 1150
 wh-605: 1428; 1486; 1502; 13 August 1521
 wh-606: 1325; 1521; 200,000
 wh-607: 1375; 365; 260
-wh-609: 1987; 2017; 1.5; 120
+wh-609: 900; 1200; 1987; 2017; 120
 wh-610: 600; 1000; 670; 1050; 40,000; 15
 wh-611: 180; 500; 1000; 1010; 3,850
 wh-612: 1438; 1532; 1572
 wh-613: 1533; 1536
 wh-614: 1420; 1532; 1911
-wh-615: 600; 1000; 1,400
+wh-615: 850; 1000; 1,700
 wh-616: 1438; 1533; 30,000; 40,000
 wh-617: 1000; 1600; 1050; 1350; 1450
 wh-618: 1050; 1200; 1350; 1400; 10,000; 20,000
