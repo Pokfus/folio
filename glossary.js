@@ -19580,7 +19580,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Epistulae_Morales_ad_Lucilium": "c. 62–65 CE",
 "Golden_Age_of_Latin_literature": "70 BCE–14 CE",
 "Plautus": "c. 254–184 BCE",
-"Terence": "c. 194–159 BCE",
+"Terence": "c. 195–159 BCE",
 "Philippicae": "44–43 BCE",
 "Epistulae_ad_Atticum": "68–44 BCE",
 "De_Officiis": "44 BCE",
@@ -22263,7 +22263,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Eleventh_Dynasty_of_Egypt": "c. 2125 – 1985 BCE",
 "Twelfth_Dynasty_of_Egypt": "c. 1985 – 1773 BCE",
 "Theatre_of_Pompey": "built 55 BCE",
-"Ennius": "c. 239 – 169 BCE",
+"Ennius": "239 – 169 BCE",
 "Catullus": "c. 84 – c. 54 BCE",
 "Poggio_Bracciolini": "1380–1459",
 "Dzungar_Khanate": "1635–1758",
@@ -36307,7 +36307,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mourning": ["mourning","mourner","mourners","professional mourners","hired mourners","mourning women"],
 "Ancestor_cult": ["ancestor cult","ancestor cults","ancestor worship","ancestor veneration"],
 "Murder_of_Parmenion": ["murder of Parmenion","killing of Parmenion","assassination of Parmenion","death of Parmenion"],
-"Philotas": ["Philotas son of Parmenion"]
+"Philotas": ["Philotas son of Parmenion"],
+"Satura": ["Roman satire"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
