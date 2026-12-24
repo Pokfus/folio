@@ -868,10 +868,11 @@ Filled batch by batch, from the source each row names.
 | First Battle of the Marne: National Army Museum / Musée de l'Armée | 5 – 12 September 1914 / 6 – 11 September 1914 CE | the two museums (`wh-878`) |
 | Battle of Verdun: fought | 21 February – 18 December 1916 CE | the Mémorial de Verdun (`wh-879`) |
 | Battle of the Somme: fought | 1 July – 18 November 1916 CE | Canadian War Museum (`wh-880`) |
-| Gallipoli campaign: naval attack / landings / evacuation | 18 March 1915 / 25 April 1915 / 19 December 1915 – 9 January 1916 CE | National Army Museum; the Gallipoli Association (`wh-881`) |
-| Eastern Front: began / Treaty of Brest-Litovsk signed | August 1914 / 3 March 1918 CE | Walsh; the treaty text (`wh-882`) |
-| Unrestricted submarine warfare: war zone proclaimed / resumption | 4 February 1915 (effective 18 February) / 1 February 1917 (announced 31 January) CE | FRUS; the Bernstorff note (`wh-883`) |
-| Chemical warfare: first large gas attack | 22 April 1915 CE | the OPCW; the Canadian War Museum (`wh-884`; `wh-885` and `wh-886` are `undatable`) |
+| Gallipoli campaign: first naval bombardment / attempt on the strait / landings / evacuation | 19 February 1915 / 18 March 1915 / 25 April 1915 / 19 December 1915 – 9 January 1916 CE | the Gallipoli Association; the National Army Museum; Winter (`wh-881`) |
+| Eastern Front: Russian army crosses into East Prussia / Gorlice-Tarnów / Brusilov offensive / Treaty of Brest-Litovsk signed | 17 August 1914 / May 1915 / 4 June 1916 / 3 March 1918 CE | Walsh; LeMO; Jones; the treaty text (`wh-882`) |
+| Unrestricted submarine warfare: war zone proclaimed / <i>Sussex</i> pledge / resumption | 4 February 1915 (effective 18 February) / 4 May 1916 / 1 February 1917 (announced 31 January) CE | FRUS; the Office of the Historian (`wh-883`) |
+| Chemical warfare: Hague Declaration / first large gas attack / Geneva Protocol | 29 July 1899 / 22 April 1915 / 17 June 1925 CE | Avalon Project; the OPCW; the Canadian War Museum (`wh-884`) |
+| Home front: Defence of the Realm Bill / turnip winter / British national rationing | 7 August 1914 / 1916–1917 / 14 July 1918 CE | <i>Hansard</i>; More et al.; Gazeley and Newell (`wh-885`) |
 | Armenian genocide: arrests / deportations | 24 April 1915 / 1915 – 1916 CE | the US Holocaust Memorial Museum; Kévorkian (`wh-887`) |
 | Arab Revolt: began (Erickson) / began (Library of Congress) / Aqaba / Damascus | 10 June 1916 / 5 June 1916 / 6 July 1917 / 1 October 1918 CE | Erickson; the Library of Congress; the Australian War Memorial (`wh-888`) |
 | Sykes–Picot Agreement: concluded / made public | 16 May 1916 / November 1917 CE | Loevy (`wh-889`) |
@@ -1846,11 +1847,11 @@ wh-877: 1864; 1914; 4; 6
 wh-878: 5; 12; 1914
 wh-879: 21; 18; 1916; 700,000
 wh-880: 1; 18; 1916; 57,470; 12
-wh-881: 18; 1915; 25; 9; 1916
-wh-882: 1914; 1916; 3; 1918
-wh-883: 4; 1915; 7; 1,198; 1; 1917
-wh-884: 1899; 22; 1915; 17; 1925; 1; 1.3
-wh-885: 7; 1914; 1916; 1917
+wh-881: 19; 18; 1915; 25; 9; 1916; 58,000; 78,000; 87,000
+wh-882: 17; 1914; 1915; 4; 1916; 3; 1918
+wh-883: 4; 1915; 7; 1,198; 1916; 1; 1917
+wh-884: 29; 1899; 22; 1915; 17; 1925; 1; 1.3
+wh-885: 7; 1914; 1916; 1917; 14; 1918
 wh-886: 1915; 19; 1917; 73; 1; 1918; 134; 700,000
 wh-887: 1915; 1916; 24; 664,000; 1.5
 wh-888: 10; 1916; 6; 1917; 1; 1918
