@@ -1186,7 +1186,8 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Epicurus: data section | born February 341 BCE; back at Athens 307/06 BCE (age 34–35); died 270 BCE, or 271 BCE | Konstan, SEP “Epicurus”; Diogenes Laertius 10.1–16 (`gr-842`) |
 | Battle of Actium: Date | 2 September 31 BCE | Attalus, “Fasti from the Reigns of Augustus and Tiberius,” accessed 24 December 2026 (`gr-874`) |
 | Cleopatra VII: her life | born December 70 or January 69 BCE; came to the throne 51 BCE; beaten near Pelusium 48 BCE; sole ruler and Caesarion born 47 BCE, probably in summer (the stone behind 23 June has been re-read, `gr-875`); in Rome 46 BCE; back in Egypt 44 BCE; met Antony at Tarsus 41 BCE; the twins born 40 BCE; "new Isis" 34 BCE; Actium 31 BCE; death reported 12 August 30 BCE | Lendering, Livius “Cleopatra VII Philopator” (`gr-876`) |
-| Zeus in the Linear B tablets | Knossos and Pylos palace period c. 1400 – 1200 BCE; the Khania honey tablet 13th century BCE | Palaima, “Appendix One: Linear B Sources” (`gr-890`) |
+| Zeus: Linear B tablets | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth:… (`gr-890`) |
+| Zeus: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-890`) |
 | Hera: data section and sanctuaries | Hesiod’s Theogony c. 700 BCE; the large Samian sanctuary 7th century BCE | Hesiod, Theogony 921–929; Holmberg on O’Brien, BMCR 1995.02.04 (`gr-891`) |
 | Demeter: data section and the hymn | Hesiod’s Theogony c. 700 BCE; the Homeric Hymn to Demeter, lines 1–495 | Hesiod, Theogony 912–914; Homeric Hymn to Demeter 1–495, trans. Evelyn-White (`gr-893`) |
 | Hades: data section | Hesiod’s Theogony c. 700 BCE | Hesiod, Theogony 453–458; Howe on Edwards, BMCR 2005.09.13 (`gr-895`) |
@@ -1313,12 +1314,13 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
-| Titans: Theogony | c. 700 BCE | Mark Cartwright, “Titan: The Gods Defeated by the Greek Olympians,” World History… (`gr-886`) |
-| Cronus: Theogony | c. 700 BCE | Liana Miate, “Cronus,” World History Encyclopedia, published 25 October 2022, accessed 23… (`gr-887`) |
-| Titanomachy: Theogony | c. 700 BCE | Mark Cartwright, “Titan: The Gods Defeated by the Greek Olympians,” World History… (`gr-888`) |
-| Rhea: Theogony | c. 700 BCE | Liana Miate, “Rhea,” World History Encyclopedia, published 22 December 2022, accessed 23… (`gr-889`) |
-| Zeus: Linear B | c. 1400 – 1200 BCE | Thomas G. Palaima, “Appendix One: Linear B Sources,” in Anthology of Classical Myth:… (`gr-890`) |
-| Zeus: Theogony | c. 700 BCE | Mark Cartwright, “Zeus,” World History Encyclopedia, published 25 May 2013, accessed 23… (`gr-890`) |
+| Titans: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-886`) |
+| Titans: Number | 12 in Hesiod, with Cronus the youngest | Hesiod, Theogony 132–210, 371–410, 507–511, 617–735 and 901–917, trans. Hugh G.… (`gr-886`) |
+| Cronus: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-887`) |
+| Titanomachy: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-888`) |
+| Titanomachy: Length | 10 years, in Hesiod | Hesiod, Theogony 383–403, 501–506, 617–735 and 881–885, trans. Hugh G. Evelyn-White,… (`gr-888`) |
+| Titanomachy: Turning point | Zeus frees three brothers with 100 arms each | Hesiod, Theogony 383–403, 501–506, 617–735 and 881–885, trans. Hugh G. Evelyn-White,… (`gr-888`) |
+| Rhea: Theogony | c. 700 – 650 BCE, Hesiod’s poem | Jenny Strauss Clay and Athanassios Vergados, eds., Hesiod: Theogony, Cambridge Greek and… (`gr-889`) |
 | Hera: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-891`) |
 | Poseidon: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-892`) |
 | Demeter: Hesiod writing | c. 700 BCE | Timothy Howe, review of Hesiod’s Ascra, by Anthony T. Edwards, Bryn Mawr Classical Review… (`gr-893`) |

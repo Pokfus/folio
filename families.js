@@ -28,7 +28,7 @@ window.FAMILIES = {
   "title": "The Greek gods",
   "people": {
     "gaia": {"n":"Gaia","k":"Gaia","note":"the earth","src":[0]},
-    "uranus": {"n":"Uranus","k":"Uranus_(mythology)","parents":["gaia"],"note":"the sky, born of Gaia alone","src":[0]},
+    "uranus": {"n":"Uranus","k":"Uranus_(mythology)","note":"the sky, born of Gaia alone","src":[0]},
     "oceanus": {"n":"Oceanus","parents":["gaia","uranus"],"src":[0]},
     "coeus": {"n":"Coeus","k":"Coeus","parents":["gaia","uranus"],"src":[0]},
     "crius": {"n":"Crius","parents":["gaia","uranus"],"src":[0]},
@@ -92,6 +92,7 @@ window.FAMILIES = {
     {"a":"hades","b":"persephone","kind":"married"}
   ],
   "notes": [
+    {"about":["uranus","gaia"],"text":"In Hesiod Earth bears Heaven, her own partner, without a father."},
     {"about":["aphrodite"],"text":"In the Iliad Aphrodite is instead the daughter of Zeus and Dione."},
     {"about":["hephaestus"],"text":"In the Iliad Hephaestus is the son of Zeus and Hera."},
     {"about":["apollo","orpheus","linus","asclepius","ion"],"text":"Apollo has no attested wife; Orpheus and Linus are usually sons of Oeagrus, Asclepius's mother is Arsinoe in a Messenian version, and Ion is the son of Xuthus outside Euripides."}
