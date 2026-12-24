@@ -1218,6 +1218,17 @@
     "us-691": ["Crop"],
     "us-695": ["Bernard_Montgomery"],
     "us-696": ["Helen_of_Troy"], "us-697": ["Federation"], "us-698": ["Florence"], "us-699": ["Malta"], "us-700": ["Terence"],
+    "us-701": ["Federation"], "us-702": ["Council"], "us-704": ["Cell_(biology)"], "us-705": ["Henry_Clay"],
+    "us-707": ["Guangzhou", "Democratic_Party_(United_States)"], "us-708": ["Continental_Congress"], "us-710": ["Federation"], "us-711": ["Latin"],
+    "us-712": ["Argument_(logic)"], "us-713": ["Myth"], "us-716": ["Bird"], "us-719": ["African_Union"], "us-720": ["Leonidas_I"],
+    "us-721": ["George_Washington", "Kansas_(state)"], "us-722": ["White_movement"], "us-728": ["Skeleton"], "us-729": ["Jamaica"],
+    "us-733": ["Abraham"], "us-734": ["Hector", "Israel", "Horace"], "us-735": ["France"], "us-737": ["Wheel"], "us-740": ["Salem", "Chile"],
+    "us-741": ["Guangzhou"], "us-743": ["Mount_Ida"], "us-748": ["Delos", "House_of_Commons_of_the_United_Kingdom"], "us-750": ["Council"],
+    "us-751": ["John_Marshall"], "us-752": ["Mahan", "Indirect_rule"], "us-753": ["San_Juan", "Santiago", "Maine"], "us-754": ["Maine"],
+    "us-760": ["Latin", "Indian_reservation"], "us-767": ["San_Juan"], "us-769": ["York"], "us-770": ["Huns"], "us-771": ["Guangzhou"],
+    "us-773": ["Savanna"], "us-775": ["Savanna"], "us-778": ["United_States_House_of_Representatives"], "us-779": ["United_States_Congress"],
+    "us-780": ["Indian_reservation"], "us-782": ["Anderson_shelter"], "us-784": ["Wall_Street"], "us-788": ["Hostis", "Untouchability"],
+    "us-791": ["Chōnin"], "us-792": ["Plough"], "us-797": ["Colony"], "us-799": ["Water"],
   };
   /* …and the China audit's (2026-12-22, on request; docs/full-audits/cnh-201-300.md): a word that belongs to another person, place or age
      (Zhang Liang the Han strategist → the Yellow Turban of the same name, the general Tu Sui → the Sui dynasty). */
@@ -50024,7 +50035,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const cell = (x) => esc(x).replace(/&lt;(\/?)(b|i)&gt;/g, "<$1$2>").replace(/&lt;br ?\/?&gt;/g, "<br>")
       .replace(/&lt;sup class="fn" data-fn="(\d+)"&gt;&lt;\/sup&gt;/g, '<sup class="fn" data-fn="$1"></sup>')
       /* and a hand-made glossary link (2026-12-13, rm-360: "Spain" in a table of 49 BCE is Hispania, not the modern state) */
-      .replace(/&lt;span class="ttip" data-k="([^"&<>]+)"&gt;([^&<]*)&lt;\/span&gt;/g, '<span class="ttip" data-k="$1">$2</span>');
+      .replace(/&lt;span class="ttip" data-k="([^"&<>]+)"&gt;([^&<]*)&lt;\/span&gt;/g, '<span class="ttip" data-k="$1">$2</span>')
+      /* and a name or quotation the spelling pass must leave alone (2026-12-24: a cell showed the tag as text on nine us- cards) */
+      .replace(/&lt;span class="keep-name"&gt;((?:(?!&lt;).)*)&lt;\/span&gt;/g, '<span class="keep-name">$1</span>');
     let h = '<div class="card-example"><span class="label">' + esc(label) + "</span>";
     if (ex.intro) h += prose(ex.intro);
     if (t) {
