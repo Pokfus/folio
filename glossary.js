@@ -24755,7 +24755,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "As_(Roman_coin)": "from c. 280 – 264 BCE",
 "Banking_in_ancient_Rome": "from c. 310 BCE",
 "Roman_cursive": "1st century BCE – early Middle Ages",
-"Electoral_programma": "1st century BCE – 79 CE at Pompeii"
+"Electoral_programma": "1st century BCE – 79 CE at Pompeii",
+"Lex_Roscia_theatralis": "67 BCE",
+"Gladiator": "264 BCE – c. 435 CE",
+"Ludus_Magnus": "c. 81 – 96 CE",
+"Retiarius": "from the mid-1st century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36243,7 +36247,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Campus_Martius": ["Field of Mars"],
 "Domus": ["Roman town house"],
 "As_(Roman_coin)": ["asses (Roman coins)"],
-"Cursus_publicus": ["vehiculatio"]
+"Cursus_publicus": ["vehiculatio"],
+"Lex_Roscia_theatralis": ["lex Roscia","Roscian law"],
+"Gladiator": ["gladiators"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */

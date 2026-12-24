@@ -529,6 +529,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the as: struck at 2 ounces, ten to a denarius / 16 to a denarius | c. 211 BCE / c. 141 BCE | `rm-852` |
 | De agri cultura written (one modern dating) | c. 160 BCE | `rm-860` |
 | the lex Roscia theatralis carried | 67 BCE | `rm-866` |
+| the lex Roscia hissed in the theatre, until Cicero calmed the people | 63 BCE | `rm-866` |
+| the first plays with plots, by Livius Andronicus / the curule aediles created | 240 BCE / 367 or 366 BCE | `rm-867` |
 | the shrine of Cloacina on a denarius of Mussidius Longus (Berlin; an older reckoning 43) | 42 BCE | `rm-837` |
 | the forica: latrines with many seats at Rome / the building boom / its end | from at least the 2nd century BCE / c. 100 CE / late 4th century CE | `rm-838` |
 | the castellum aquae: the Senate’s decree on drawing water / the tank at Nîmes | 11 BCE / first half of the 1st century CE | `rm-839` |
@@ -1834,7 +1836,7 @@ rm-852: 280; 264; 211; 141
 rm-853: 310; 52; 62; 204
 rm-858: 310; 315
 rm-860: 160
-rm-866: 67; 68
+rm-866: 67
 rm-868: 264; 434; 435
 rm-869: 81; 96; 1937
 rm-871: 264; 430
