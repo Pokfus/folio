@@ -24742,7 +24742,13 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Eight-hour_day_movement": "from the 1860s",
 "Nanjing_Massacre": "13 December 1937 – February 1938",
 "Sino-Soviet_split": "1956–1989",
-"Puticuli": "c. 300 – 100 BCE"
+"Puticuli": "c. 300 – 100 BCE",
+"Campus_Martius": "by tradition public from 509 BCE",
+"Regionary_Catalogues": "4th century CE",
+"Heraclean_Tablets": "c. 300 – 43 BCE",
+"14_regions_of_Augustan_Rome": "7 BCE",
+"Insula_(building)": "best known 1st century BCE – 4th century CE",
+"Domus": "best known 2nd century BCE – 4th century CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36225,7 +36231,10 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Cultural_Revolution": ["Great Proletarian Cultural Revolution"],
 "Puticuli": ["puticuli"],
 "Toga": ["togas"],
-"Garum": ["garum sociorum","liquamen"]
+"Garum": ["garum sociorum","liquamen"],
+"Sub_corona": ["under a crown","sub corona vendere"],
+"Campus_Martius": ["Field of Mars"],
+"Domus": ["Roman town house"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -42086,7 +42095,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Convivium": ["practice","food","society","history","italy"],
 "Medicine_in_ancient_Rome": ["practice","medicine","history","italy","science"],
 "Galen": ["person","medicine","science","italy","philosophy"],
-"Ulpian's_life_table": ["text","law","history","italy","demography"],
+"Ulpian's_life_table": ["text","law","population","italy","rome"],
 "Imagines_maiorum": ["object","religion","history","italy","politics"],
 "Columbarium": ["building","archaeology","history","italy","death"],
 "Regionary_Catalogues": ["text","history","italy","city","late antiquity"],
