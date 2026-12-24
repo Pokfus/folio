@@ -22067,7 +22067,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "War_on_poverty": "1964",
 "Social_Security_Amendments_of_1965": "1965",
 "Immigration_and_Nationality_Act_of_1965": "1965",
-"Domino_theory": "1954",
+"Domino_theory": "1950–1975",
 "Gulf_of_Tonkin_incident": "1964",
 "Selective_Service_System": "1940–present",
 "Tet_Offensive": "1968",
