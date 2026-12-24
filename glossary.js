@@ -16693,7 +16693,11 @@ window.GLOSSARY = {
 "Ancient_Egyptian_pottery": "",
 "Ancient_Egyptian_quarry": "",
 "Mining_expedition": "",
-"Ancient_Egyptian_literature": ""
+"Ancient_Egyptian_literature": "",
+"Ancient_Egyptian_love_songs": "",
+"Ancient_Egyptian_autobiography": "",
+"Ancient_Egyptian_royal_inscription": "",
+"Ancient_Egyptian_hymn": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -24852,7 +24856,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Old_Coptic": "1st–4th century CE",
 "Coptic_alphabet": "from the 2nd–3rd century CE",
 "Late_Egyptian": "c. 1450 – 600 BCE",
-"Decipherment_of_ancient_Egyptian_scripts": "1799 – 1824 CE"
+"Decipherment_of_ancient_Egyptian_scripts": "1799 – 1824 CE",
+"Hymn_to_the_Nile": "probably c. 2055 – 1650 BCE",
+"Ancient_Egyptian_love_songs": "copies c. 1295 – 1069 BCE",
+"Lamentations_of_Isis_and_Nephthys": "copy of 332 – 30 BCE",
+"Ancient_Egyptian_autobiography": "from the 5th Dynasty to early Roman times",
+"Ancient_Egyptian_royal_inscription": "peak c. 1550 – 1069 BCE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -33032,12 +33041,12 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "The_Maxims_of_Ptahhotep": ["Maxims of Ptahhotep","Instruction of Ptahhotep","Teaching of Ptahhotep"],
 "Instruction_of_Any": ["Instruction of Ani","Wisdom of Anii","Maxims of Ani","Teaching of Ani"],
 "Instruction_of_Amenemope": ["Teaching of Amenemope","Wisdom of Amenemope","Teaching of Amenophis","Instruction of Amenemopet"],
-"The_Taking_of_Joppa": ["Taking of Joppa","Capture of Joppa","The Capture of Joppa"],
+"The_Taking_of_Joppa": ["Taking of Joppa","Capture of Joppa","The Capture of Joppa","Capture of Jaffa"],
 "Tale_of_the_Doomed_Prince": ["Doomed Prince","The Doomed Prince","Foredoomed Prince","Enchanted Prince","Tale of the Foredoomed Prince"],
 "Punt_reliefs": ["Punt reliefs of Hatshepsut","Hatshepsut’s expedition to Punt","Punt expedition of Hatshepsut"],
-"Harper's_Songs": ["Harper's Song","Song of the Harper","Songs of the Harpers","Harpers' Songs","Song of King Intef"],
+"Harper's_Songs": ["Harper's Songs","Harper's Song","Harpers' Songs","Harpist's Song","Song of the Harper","Songs of the Harpers","Song of King Intef"],
 "Hymns_to_Senusret_III": ["Hymns to Sesostris III","Hymn to Usertesen III","Cycle of Hymns to Senusret III"],
-"Hymn_to_the_Nile": ["Hymn to Hapi","Adoration of the Nile","Hymn to the Inundation"],
+"Hymn_to_the_Nile": ["Hymn to Hapy","Hymn to Hapi","Adoration of the Nile","Hymn to the Inundation"],
 "Cairo_Vase": ["Deir el-Medina Vessel","Deir el-Medina love-song vessel"],
 "Lamentations_of_Isis_and_Nephthys": ["The Lamentations of Isis and Nephthys","Lamentations of Isis"],
 "Bakenkhonsu": ["Bakenkhons","Bekenkhons","Beknekhonsu","Bekenchons"],
@@ -36412,7 +36421,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Mining_expedition": ["Egyptian mining expedition","mining expeditions"],
 "Literacy": ["literacy","literate"],
 "Ancient_Egyptian_literature": ["ancient Egyptian literature","Egyptian literature"],
-"Wisdom_literature": ["wisdom literature","wisdom text","wisdom texts"]
+"Wisdom_literature": ["wisdom literature","wisdom text","wisdom texts"],
+"Ancient_Egyptian_love_songs": ["ancient Egyptian love songs","Egyptian love songs","Egyptian love poetry","ancient Egyptian love poetry"],
+"Ancient_Egyptian_autobiography": ["ancient Egyptian autobiography","ancient Egyptian autobiographies","Egyptian autobiography","ancient Egyptian biography","tomb autobiography"],
+"Ancient_Egyptian_royal_inscription": ["ancient Egyptian royal inscription","ancient Egyptian royal inscriptions","Egyptian royal inscriptions","Egyptian royal inscription"],
+"Ancient_Egyptian_hymn": ["ancient Egyptian hymn","ancient Egyptian hymns","Egyptian hymn","Egyptian hymns"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53467,7 +53480,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_pottery": ["object","craft","technology","egypt","history"],
 "Ancient_Egyptian_quarry": ["place","technology","building","egypt","history"],
 "Mining_expedition": ["concept","mining","economy","egypt","history"],
-"Ancient_Egyptian_literature": ["literature","writing","egypt"]
+"Ancient_Egyptian_literature": ["literature","writing","egypt"],
+"Ancient_Egyptian_love_songs": ["text","literature","egypt","new kingdom"],
+"Ancient_Egyptian_autobiography": ["text","literature","history","egypt"],
+"Ancient_Egyptian_royal_inscription": ["text","history","politics","egypt"],
+"Ancient_Egyptian_hymn": ["text","literature","religion","egypt"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

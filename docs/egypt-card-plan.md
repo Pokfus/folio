@@ -1687,12 +1687,12 @@ safe.
     eg-912  Tale of the Doomed Prince
     eg-913  Punt reliefs
     eg-914  Harper's Songs
-    eg-915  Hymns to Senusret III
+    eg-915  ancient Egyptian hymn
     eg-916  Hymn to the Nile
-    eg-917  Cairo Vase
+    eg-917  ancient Egyptian love songs
     eg-918  Lamentations of Isis and Nephthys
-    eg-919  Bakenkhonsu
-    eg-920  Königsnovelle
+    eg-919  ancient Egyptian autobiography
+    eg-920  ancient Egyptian royal inscription
     eg-921  model letter
     eg-922  Calendar of Lucky and Unlucky Days
     eg-923  Onomasticon of Amenope

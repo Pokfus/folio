@@ -86589,18 +86589,12 @@
    "status": "ok"
   },
   "eg-915": {
-   "answer": "Hymns to Senusret III",
+   "answer": "ancient Egyptian hymn",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Senusret III",
-    "List of pharaohs deified during lifetime",
-    "Ramesses II",
-    "Isis",
-    "Ancient Egyptian literature"
-   ]
+   "manual": true
   },
   "eg-916": {
    "answer": "Hymn to the Nile",
@@ -86610,18 +86604,12 @@
    "status": "ok"
   },
   "eg-917": {
-   "answer": "Cairo Vase",
+   "answer": "ancient Egyptian love songs",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egypt",
-    "Egyptian Museum",
-    "Fawzia of Egypt",
-    "Poppy Flowers",
-    "Cleopatra"
-   ]
+   "manual": true
   },
   "eg-918": {
    "answer": "Lamentations of Isis and Nephthys",
@@ -86638,25 +86626,20 @@
    ]
   },
   "eg-919": {
-   "answer": "Bakenkhonsu",
-   "title": "Bakenkhonsu",
-   "url": "https://en.wikipedia.org/wiki/Bakenkhonsu",
-   "via": "glossary",
-   "status": "ok"
-  },
-  "eg-920": {
-   "answer": "Königsnovelle",
+   "answer": "ancient Egyptian autobiography",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Egyptian nationalism",
-    "Solomon",
-    "Kingdom of Israel (united monarchy)",
-    "Abgig obelisk",
-    "2 Samuel 7"
-   ]
+   "manual": true
+  },
+  "eg-920": {
+   "answer": "ancient Egyptian royal inscription",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-921": {
    "answer": "model letter",
