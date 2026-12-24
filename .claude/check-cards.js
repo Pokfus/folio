@@ -547,6 +547,9 @@ const SAME_LANGUAGE_OK = new Map([
   ["gc-916|French|3", "Andersen, Hahn and Robson write in English in Cahiers d'Extrême-Asie; Chavannes is the one French work"],
   ["gc-925|French|2", "Chavannes's Le T'ai chan and Lycas's review of Robson in Études chinoises — French sinology on the Southern Peak"],
   ["wh-416|French|3",  "CRAI: Rilly on Meroitic and the Swiss-French mission's reports from Kerma and El-Hassa"],
+  /* Bíró and Pérez de Heredia (2016) is an English article in Estudios de Cultura Maya, whose Spanish title the language
+     test reads; the INAH bulletin is the card's one Spanish source. Read Dec 2026, the World History audit. */
+  ["wh-603|Spanish|2", "Estudios de Cultura Maya: Bíró and Pérez de Heredia 2016 (English) and the INAH bulletin (the one Spanish source)"],
   ["wh-429|Spanish|2", "Estudios de Cultura Maya, where Maya epigraphy is published"],
   ["wh-481|Italian|2", "Two English-language articles in Italian-titled journals (Rivista degli Studi Orientali; Quaderni di Linguistica e Studi Orientali), read on the page Oct 2026"],
   ["wh-489|French|2", "Wood and Hen are English-language articles in the Revue belge de philologie et d'histoire (the checker reads the journal name as French); Renard is the one French source, tagged, read Oct 2026"],
