@@ -379,6 +379,10 @@ was first meant to teach): `eg-801` female pharaoh, `eg-802` royal succession, `
 The form *ancient Egyptian house*, *Nile boat* and so on is deliberate: a bare *house* would turn every *house* on the site into a
 glossary link. The other 47 lines keep the term listed above.
 
+**The audit of Dec 2026 took the plain terms back on 31 lines** (`docs/full-audits/eg-901-1000.md`, with the subject each line
+was first meant to teach): `eg-906` ancient Egyptian literature, `eg-915` ancient Egyptian hymn, `eg-917` ancient Egyptian love songs, `eg-919` ancient Egyptian autobiography, `eg-920` ancient Egyptian royal inscription, `eg-921` ancient Egyptian letter, `eg-923` onomasticon, `eg-924` temple library, `eg-927` Demotic literature, `eg-939` ancient Egyptian statue, `eg-941` colossal statue, `eg-942` sphinx, `eg-943` figured ostracon, `eg-945` ancient Egyptian metalwork, `eg-948` ancient Egyptian furniture, `eg-949` ancient Egyptian artist, `eg-950` ka statue, `eg-951` ancient Egyptian architecture, `eg-954` ancient Egyptian column, `eg-959` rock-cut temple, `eg-960` ancient Egyptian palace, `eg-976` ancient Egyptian geometry, `eg-984` ancient Egyptian timekeeping, `eg-986` ancient Egyptian physician, `eg-989` ancient Egyptian surgery, `eg-990` ancient Egyptian pharmacology, `eg-991` ancient Egyptian dentistry, `eg-992` healing spell, `eg-994` ancient Egyptian tools, `eg-996` ancient Egyptian shipbuilding, `eg-997` glassmaking.
+The other 69 lines keep the term listed above.
+
 **`eg-901`–`eg-1000` (written together, in ten parallel batches) retitled most lines** to the term each card
 answers; the lines in the list now read as the answers. Area lines (poetry, tools, timekeeping, the column)
 took a concrete term inside them, and the ones that had to move for another reason were:
@@ -1749,7 +1753,7 @@ safe.
 
 ### Science, medicine and technology — `eg-science`
 
-    eg-971  Egyptian mathematics
+    eg-971  ancient Egyptian mathematics
     eg-972  Egyptian numerals
     eg-973  Egyptian fraction
     eg-974  Rhind Mathematical Papyrus

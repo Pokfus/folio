@@ -86966,12 +86966,12 @@
    ]
   },
   "eg-971": {
-   "answer": "Egyptian mathematics",
+   "answer": "ancient Egyptian mathematics",
    "title": "Ancient Egyptian mathematics",
    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_mathematics",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Egyptian mathematics"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-972": {
    "answer": "Egyptian numerals",
