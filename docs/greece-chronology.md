@@ -1171,6 +1171,17 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 
 | event or person | the collection says | source |
 |---|---|---|
+| Aristarchus of Samothrace: Birth | c. 216 BCE, Samothrace, northern Aegean | Francesca Schironi, “Textual Scholarship in Alexandria – and Beyond,” in The Forerunners… (`gr-815`) |
+| Aristarchus of Samothrace: Head of Library | From c. 153 BCE | Kathleen McNamee, “Aristarchus and ‘Everyman’s’ Homer,” Greek, Roman, and Byzantine… (`gr-815`) |
+| Aristarchus of Samothrace: Homer’s text | c. 150 BCE, copies grow uniform | Francesca Schironi, “Textual Scholarship in Alexandria – and Beyond,” in The Forerunners… (`gr-815`) |
+| Aristarchus of Samothrace: Left Alexandria | After 145 BCE, probably exiled | Ivan Matijašić, “Anatomia del cambiamento: Tolemeo VIII Evergete II, Aristarco di… (`gr-815`) |
+| Aristarchus of Samothrace: Death | c. 144 BCE (age 72), Cyprus | Francesca Schironi, “Textual Scholarship in Alexandria – and Beyond,” in The Forerunners… (`gr-815`) |
+| Pinakes: Length | 120 books, by the Suda | Suda kappa 227, trans. Malcolm Heath, Suda On Line (`gr-814`) |
+| Pinakes: Survives | About 25 fragments, few of them quotations | Monica Berti and Virgilio Costa, “The Ancient Library of Alexandria: A Model for… (`gr-814`) |
+| Hellenistic epigram: Period | 3rd – 1st century BCE | Alan Cameron, “The Garlands of Meleager and Philip,” Greek, Roman, and Byzantine Studies… (`gr-813`) |
+| Hellenistic epigram: The Garland | c. 100 BCE, Meleager’s collection of many poets | Alan Cameron, “The Garlands of Meleager and Philip,” Greek, Roman, and Byzantine Studies… (`gr-813`) |
+| Theocritus: Active | 3rd century BCE | Joan B. Burton, Theocritus’s Urban Mimes: Mobility, Gender, and Patronage (Berkeley:… (`gr-811`) |
+| Theocritus: Praise poem | c. 273 BCE, to Ptolemy II of Egypt | Theocritus, Idylls 15, 16 and 17, trans. J. M. Edmonds, Loeb Classical Library (London:… (`gr-811`) |
 | Mouseion: Founded under | Ptolemy I (304 – 282 BCE), probably | Monica Berti and Virgilio Costa, “The Ancient Library of Alexandria: A Model for… (`gr-803`) |
 | Mouseion: Expulsion | many scholars driven out, 145 BCE | Ivan Matijašić, “Anatomia del cambiamento: Tolemeo VIII Evergete II, Aristarco di… (`gr-803`) |
 | Alexandria: Founding | 331 BCE, on 7 April or in January, disputed | Amelia Carolina Sparavigna, “Alexandria of Egypt and the Archaeoastronomy,” SSRN… (`gr-801`) |
@@ -2304,7 +2315,8 @@ gr-804: 300; 280; 1375; 1420
 gr-805: 317; 307; 297
 gr-808: 270; 245
 gr-811: 273
-gr-815: 150
+gr-813: 100
+gr-815: 216; 150; 145; 144
 gr-817: 300
 gr-819: 287; 212
 gr-821: 213; 212
