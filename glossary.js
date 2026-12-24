@@ -24695,7 +24695,12 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Bu_Shang": "5th century BCE",
 "Muqaddimah": "1377",
 "Presidential_Reconstruction": "1865–1867",
-"Black_Codes_(United_States)": "1865–1866"
+"Black_Codes_(United_States)": "1865–1866",
+"Garrison_Frazier": "c. 1797 – 1873",
+"Forty_acres_and_a_mule": "1865",
+"Sharecropping": "1865 – mid-20th century",
+"Civil_Rights_Act_of_1866": "1866",
+"Fourteenth_Amendment_to_the_United_States_Constitution": "1868"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47078,11 +47083,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Presidential_Reconstruction": ["american history","civil war and reconstruction","politics","presidency"],
 "Black_Codes_(United_States)": ["american history","civil war and reconstruction","law","african american history"],
 "Freedmen's_Bureau": ["american history","civil war and reconstruction","african american history","education"],
-"Garrison_Frazier": ["person","religion","history","united states","reconstruction"],
-"Forty_acres_and_a_mule": ["event","history","politics","united states","reconstruction"],
-"Sharecropping": ["practice","history","economics","agriculture"],
-"Civil_Rights_Act_of_1866": ["text","law","history","united states","reconstruction"],
-"Fourteenth_Amendment_to_the_United_States_Constitution": ["text","law","history","united states","reconstruction"],
+"Garrison_Frazier": ["person","religion","slavery","united states"],
+"Forty_acres_and_a_mule": ["event","law","slavery","agriculture","united states"],
+"Sharecropping": ["agriculture","economics","slavery","united states"],
+"Civil_Rights_Act_of_1866": ["text","law","politics","united states"],
+"Fourteenth_Amendment_to_the_United_States_Constitution": ["text","law","politics","united states"],
 "American_frontier": ["concept","history","geography","united states"],
 "Homestead_Acts": ["text","history","law","united states"],
 "First_transcontinental_railroad": ["technology","history","industry","united states"],
