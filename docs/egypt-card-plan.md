@@ -1638,11 +1638,11 @@ safe.
     eg-868  Basin irrigation
     eg-869  Farming year
     eg-870  Shaduf
-    eg-871  Basilike ge
-    eg-872  Satrap Stela
+    eg-871  Land tenure
+    eg-872  Temple estate
     eg-873  Emmer
-    eg-874  Hekat
-    eg-875  Kite
+    eg-874  Grain ration
+    eg-875  Balance weight
     eg-876  Deben
     eg-877  Hacksilver
     eg-878  Shuty

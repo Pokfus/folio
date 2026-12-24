@@ -16682,7 +16682,11 @@ window.GLOSSARY = {
 "Foreigners_in_ancient_Egypt": "",
 "Population_of_ancient_Egypt": "",
 "Ancient_Egyptian_economy": "",
-"Ancient_Egyptian_farming_year": ""
+"Ancient_Egyptian_farming_year": "",
+"Land_tenure": "",
+"Temple_estate": "",
+"Grain_ration": "",
+"Balance_weight": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -36345,7 +36349,11 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Foreigners_in_ancient_Egypt": ["foreigners in Egypt","immigrants in ancient Egypt","resident foreigners in ancient Egypt"],
 "Population_of_ancient_Egypt": ["ancient Egypt’s population","ancient Egyptian population","population of Egypt in antiquity"],
 "Ancient_Egyptian_economy": ["Economy of ancient Egypt","Egyptian economy in antiquity","pharaonic economy"],
-"Ancient_Egyptian_farming_year": ["Egyptian farming year","Egyptian agricultural year","agricultural year of ancient Egypt"]
+"Ancient_Egyptian_farming_year": ["Egyptian farming year","Egyptian agricultural year","agricultural year of ancient Egypt"],
+"Land_tenure": ["landholding","land holding","systems of land tenure"],
+"Temple_estate": ["temple estates","temple domain","hetep-netjer"],
+"Grain_ration": ["grain rations","rations in ancient Egypt","ration of grain"],
+"Balance_weight": ["balance weights","scale weight","weights and measures of mass"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53389,7 +53397,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Foreigners_in_ancient_Egypt": ["egypt","society","migration"],
 "Population_of_ancient_Egypt": ["egypt","population","society"],
 "Ancient_Egyptian_economy": ["concept","economy","history","egypt"],
-"Ancient_Egyptian_farming_year": ["concept","agriculture","calendar","egypt","history"]
+"Ancient_Egyptian_farming_year": ["concept","agriculture","calendar","egypt","history"],
+"Land_tenure": ["practice","economy","agriculture","law"],
+"Temple_estate": ["institution","economy","religion","temple"],
+"Grain_ration": ["practice","economy","food"],
+"Balance_weight": ["object","economy","trade","measurement"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */

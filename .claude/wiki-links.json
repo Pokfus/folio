@@ -86177,50 +86177,44 @@
    "manual": true
   },
   "eg-871": {
-   "answer": "basilike ge",
+   "answer": "land tenure",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Roman Egypt",
-    "Monarchism"
-   ]
+   "manual": true
   },
   "eg-872": {
-   "answer": "Satrap Stela",
+   "answer": "temple estate",
    "title": null,
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Late Period of Egypt",
-    "Ancient Egypt",
-    "Index of ancient Egypt–related articles",
-    "List of pharaohs",
-    "Khabash"
-   ]
+   "manual": true
   },
   "eg-873": {
    "answer": "emmer",
    "title": "Emmer",
    "url": "https://en.wikipedia.org/wiki/Emmer",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-874": {
-   "answer": "hekat",
-   "title": "Hekat",
-   "url": "https://en.wikipedia.org/wiki/Hekat",
-   "via": "glossary",
-   "status": "ok"
+   "answer": "grain ration",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-875": {
-   "answer": "kite",
-   "title": "Kite",
-   "url": "https://en.wikipedia.org/wiki/Kite",
-   "via": "answer",
-   "status": "ok"
+   "answer": "balance weight",
+   "title": null,
+   "url": null,
+   "via": null,
+   "status": "none",
+   "manual": true
   },
   "eg-876": {
    "answer": "deben",
