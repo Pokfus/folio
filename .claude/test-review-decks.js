@@ -159,14 +159,18 @@ const SETTINGS = {
       return scale(scene, Math.max) <= .5 && scale(subject, Math.min) <= .5 ? src[1] : "";
     });
     check("Spark passes a finished collection and follows Home's order", await art() === "geo-world");
+    const edge = () => page.locator("#b-review").evaluate((el) => getComputedStyle(el).boxShadow);
+    const worldEdge = await edge();
     await fold.click();
     check("a subdeck with new cards brings back its collection's illustration", await art() === "egypt");
+    check("Egypt has its own banner edge", await edge() !== worldEdge);
     for (const width of [981, 980, 768, 641, 640, 320, 390]) {
       await page.setViewportSize({ width, height: 844 });
       check("Spark fits the high-resolution scene and keeps Egypt clear of the counts at " + width, await art() === "egypt");
     }
     await fold.click();
     check("folding the deck restores the next illustration on the phone", await art() === "geo-world");
+    check("folding restores the world banner edge", await edge() === worldEdge);
     for (const [id, next] of [["geo-world", "astro"], ["astro", "book"]]) {
       await page.locator('.active-deck[data-review="' + id + '"]').dispatchEvent("contextmenu");
       await page.locator('.dm-item[data-act="skip"]').dispatchEvent("click");
@@ -1761,6 +1765,16 @@ const SETTINGS = {
     check("only decks with gains appear beneath the collection, including a learned-only gain",
       JSON.stringify(rows) === JSON.stringify(group.titles.map((title, i) => [title, i === 2 ? "+1 learned" : "+1 studied"])),
       JSON.stringify(rows));
+    const bar = page.locator(".sc-progress > .sc-prog");
+    const labels = await bar.locator(".sc-seg").evaluateAll((buttons) => buttons.map((b) => b.getAttribute("aria-label")));
+    check("progress splits learned, first studied and untouched cards without double counting",
+      labels.includes("Learned this session · 1 card") && labels.includes("First studied this session · 2 cards") &&
+      labels.includes("Not yet studied · " + (group.all.length - 3).toLocaleString("en-GB") + " cards"), JSON.stringify(labels));
+    const first = bar.locator("button.sc-seen-new");
+    await first.evaluate((el) => el.click());
+    check("a progress segment explains its count", await page.locator(".info-bubble").textContent() === "First studied this session · 2 cards");
+    await page.keyboard.press("Escape");
+    check("Escape closes the progress bubble", await first.getAttribute("aria-expanded") === "false");
     if (SHOT) {
       // the first-card badges are celebrated over the screen; put them away before the picture
       await page.evaluate(() => { const b = [...document.querySelectorAll("button")].find((x) => /keep the chests/i.test(x.textContent)); if (b) b.click(); });
