@@ -41201,7 +41201,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Omphalos": ["object","religion","archaeology","greece"],
 "Dodona": ["place","religion","archaeology","greece","epirus"],
 "Delphic_amphictyony": ["institution","religion","history","greece","delphi"],
-"Divination": ["practice","religion","history","greece"],
+"Divination": ["practice","religion","greece"],
 "Panhellenic_Games": ["event","religion","history","greece","sport"],
 "Panathenaia": ["event","religion","history","greece","athens"],
 "Ancient_Greek_calendars": ["concept","religion","history","greece"],
