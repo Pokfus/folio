@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7f3b6fa51bddb276","counts":{"terms":1835,"points":1599,"countries":236,"windows":2941,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"fceffd9f4103179c","counts":{"terms":1836,"points":1600,"countries":236,"windows":2942,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -1642,6 +1642,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7f3b6fa51bddb276","counts":
 "Tomb_U-j":"pl:q853955",
 "Tomb_of_Aegisthus":"pl:q16611485",
 "Tomb_of_Clytemnestra":"pl:q16831618",
+"Tomb_of_Perneb":"pl:q192134",
 "Tomsk":"city:1159150685",
 "Tomsk_Oblast":"adm1:rus:ru-tom",
 "Tonga":"adm0:ton",
@@ -3402,6 +3403,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7f3b6fa51bddb276","counts":
 "Melos":[24.42,36.74,"coord",0,0,0],
 "Memorial_Hall_of_the_Victims_in_Nanjing_Massacre_by_Japanese_Invaders":[118.744,32.036,"coord",0,0,0],
 "Memphis_(Egypt)":[31.251,29.845,"site",0,0,0],
+"Memphite_Necropolis":[31.216,29.871,"coord",0,0,0],
 "Menelaion":[22.454,37.066,"site",0,0,0],
 "Merimde_Beni_Salama":[30.85,30.316,"coord",0,0,0],
 "Meroë":[33.726,16.933,"coord",0,0,0],
@@ -4469,7 +4471,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"7f3b6fa51bddb276","counts":
 "Tomb_of_King_Muryeong":[127.117,36.45,"coord",0,0,0],
 "Tomb_of_King_Tongmyong":[125.753,39.021,"coord",0,0,0],
 "Tomb_of_Nefertari":[32.593,25.728,"coord",0,0,0],
-"Tomb_of_Perneb":[31.216,29.871,"coord",0,0,0],
+"Tomb_of_Perneb":[31.233,29.85,"site",0,0,0],
 "Tomb_of_Seti_I":[32.602,25.74,"coord",0,0,0],
 "Tomb_of_Tutankhamun":[32.602,25.74,"coord",0,0,0],
 "Tombos_(Nubia)":[30.389,19.712,"coord",0,0,0],
