@@ -862,6 +862,12 @@
     "gr-688": ["Heraclius"],
     "gr-689": ["Salamis"],
     "gr-690": ["Truth"],
+    "gr-691": ["Eratosthenes"],
+    "gr-694": ["Embassy", "Council"],
+    "gr-696": ["Historiē"],
+    "gr-697": ["Metacom"],
+    "gr-698": ["Council"],
+    "gr-700": ["Hegemon_system", "Council"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →

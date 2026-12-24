@@ -896,19 +896,20 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Cynicism | 4th century BCE – 6th century CE; little heard after c. 200 BCE; Julian’s speech 362 CE | Piering, IEP; Dudley 1937; van den Berg 2019 (`gr-688`) |
 | Isocrates | 436 – 338 BCE; school 390s BCE; Panegyricus 380 BCE; To Philip 346 BCE | Jebb 1876; [Plutarch] 836e–839d; Viidebaum 2021 (`gr-689`) |
 | Attic orators | 5th – 4th century BCE; Antiphon died 411 BCE, Demosthenes died 322 BCE; list in general use 2nd century CE | de Jonge 2022 (`gr-690`) |
-| Lysias | brother Polemarchus killed 404 BCE; citizenship vote 403 BCE | R. C. Jebb, The Attic Orators from Antiphon to Isaeos, vol. 1 (London: Macmillan, 1876),… (`gr-691`) |
-| Demosthenes | born 384 BCE; Chaeronea 338 BCE; On the Crown 330 BCE; died 322 BCE | Johannes Engels, review of Demosthenes of Athens and the Fall of Classical Greece, by Ian… (`gr-692`) |
-| Demosthenes: life table | First Philippic 351 BCE; Olynthiacs 349 BCE; Peace of Philocrates and On the Peace 346 BCE; On the Embassy 343 BCE; Elatea seized 339 BCE; Harpalus affair 324 BCE; died October 322 BCE at Calauria | Jebb, “Demosthenes,” Encyclopaedia Britannica 1911; Bury 1912 (`gr-692`) |
+| Lysias | born 459/458 BCE by tradition, perhaps after 445 BCE; back in Athens 412/411; escape 404/403; citizenship vote 403 | Ps.-Plutarch; Verlinsky 2014 (`gr-691`) |
+| Demosthenes (orator) | probably 384 – October 322 BCE (16 Pyanepsion); Crown trial 330; fined 324 or winter 324/323 | Pickard-Cambridge 1914; Plutarch, Demosthenes 28–30; Westwood 2016 (`gr-692`) |
 | Alexander the Great: reign table | Philip murdered 336 BCE; Hellespont and Granicus 334 BCE; Issus November 333 BCE; Egypt and Gaugamela 331 BCE; Persepolis sacked and Darius murdered 330 BCE; Sogdia ended and Roxana 328–327 BCE; Indus and Porus 326 BCE; Susa marriages 324 BCE; died at Babylon June 323 BCE | Lendering, Livius; Bury 1912 (`gr-701`) |
-| Philippics | First Philippic 351 BCE; Third Philippic 341 BCE; Chaeronea 338 BCE | J. B. Bury, A History of Greece to the Death of Alexander the Great (London: Macmillan,… (`gr-693`) |
-| Aeschines | Peace of Philocrates 346 BCE; On the Embassy trial 343 BCE; Against Ctesiphon / Crown trial 330 BCE | Johannes Engels, review of Demosthenes of Athens and the Fall of Classical Greece, by Ian… (`gr-694`) |
-| Philip II | reigned 359 – 336 BCE; Chaeronea 338 BCE; assassinated 336 BCE | Donald L. Wasson, “Philip II of Macedon,” World History Encyclopedia, published 31 July… (`gr-695`) |
-| Macedonian phalanx: Philip II | 359 – 336 BCE | J. B. Bury, A History of Greece to the Death of Alexander the Great (London: Macmillan,… (`gr-696`) |
-| sarissa: Philip II | 359 – 336 BCE | Diodorus Siculus, Library of History 16.3, Loeb Classical Library, Perseus Digital… (`gr-697`) |
-| Third Sacred War | 356 – 346 BCE | Ian Worthington, review of Matthew Trundle, Greek Mercenaries: From the Late Archaic… (`gr-698`) |
-| Third Sacred War: Crocus Field | 352 BCE | Jona Lendering, “Philip II of Macedonia (3),” Livius.org, accessed 15 October 2026 (`gr-698`) |
-| battle of Chaeronea: Chaeronea | 338 BCE | Jona Lendering, “Chaeronea (338 BCE),” Livius.org, accessed 15 October 2026 (`gr-699`) |
-| League of Corinth | 337 BCE | Ian Worthington, review of Stephen Usher, Demosthenes, On the Crown (Warminster: Aris &… (`gr-700`) |
+| Philippics | First 351, Second 344, Third 341 BCE | Pickard-Cambridge 1914; Watson 2016; Westwood 2024 (`gr-693`) |
+| Aeschines | born c. 390 BCE; envoy 346; embassy trial 343; crown trial 330 BCE | Against Timarchus 49; Pickard-Cambridge 1914; Carawan 2019 (`gr-694`) |
+| Philip II of Macedon | born 383 or 382; accession 359; Chaeronea 338; murdered c. October 336 BCE | Pickard-Cambridge 1914; Hammond 1992; Diodorus 16 (`gr-695`) |
+| Macedonian phalanx | from 359 BCE, by Philip II (Diodorus 16.3); one view after 338 BCE | Diodorus; Markle 1978 (`gr-696`) |
+| Battle of Pydna | 22 June 168 BCE | Johstono and Taylor 2022 (`gr-696`) |
+| Sarissa | usually from Philip II’s reign (359–336 BCE); one view after 338 BCE | Hammond; Bellshaw; Markle 1978 (`gr-697`) |
+| Third Sacred War | 356 – 346 BCE | Efstathiou 2017; Harris 1995 (`gr-698`) |
+| Third Sacred War: battle of Neon | 354 BCE | Furman 2017 (`gr-698`) |
+| Third Sacred War: Crocus Field | 352 BCE (353 BCE in Bowden 2003) | Harris 1995 (`gr-698`) |
+| Battle of Chaeronea | August 338 BCE (perhaps 4 August, from Plutarch’s Metageitnion date) | Papazarkadas 2022; note to Diodorus 16.86 (`gr-699`) |
+| League of Corinth | 337 BCE (oaths in spring); restored 336 BCE; ended 323 BCE | Worthington 2024; Wallace 2011 (`gr-700`) |
 
 ## Alexander the Great, accession to the last years (confirmed by B74–B78, `gr-701` – `gr-750`)
 
@@ -2093,16 +2094,16 @@ gr-687: 323
 gr-688: 330
 gr-689: 436; 346; 338
 gr-690: 411; 322
-gr-691: 459; 412; 404; 403
-gr-692: 384; 338; 330; 322
-gr-693: 351; 341; 338
-gr-694: 346; 343; 330
-gr-695: 359; 336; 338
-gr-696: 359; 336
-gr-697: 359; 336
-gr-698: 356; 346
+gr-691: 459; 404; 403
+gr-692: 384; 330; 322
+gr-693: 351; 341
+gr-694: 390; 346; 330
+gr-695: 383; 359; 338; 336
+gr-696: 359; 168
+gr-697: 359
+gr-698: 356; 352; 346
 gr-699: 338
-gr-700: 337; 334; 324
+gr-700: 337; 336; 323
 gr-701: 356; 336; 323; 331
 gr-702: 357; 316
 gr-703: 336
