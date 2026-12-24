@@ -762,9 +762,11 @@ Filled batch by batch, from the source each row names.
 | Revolutions of 1848: Palermo / French republic / slavery abolished in the French colonies / Hungarian army surrenders | 12 January 1848 / 24 February 1848 / 27 April 1848 / 13 August 1849 CE (Prussian king refuses the crown April 1849; Venice surrenders 22 – 27 August 1849) | Cook; Sperber; Jennings (`wh-773`) |
 | Liberalism (concept, undatable): Locke’s <i>Two Treatises</i> printed / ‘liberal’ as a political name in Spain / Mill’s <i>On Liberty</i> | 1689 / by 1812 / 1859 CE | Uzgalis; Shubert; Mill (`wh-774`) |
 | Nationalism (concept, undatable): takes shape in Europe / Italy united / Germany united / Wilson’s Fourteen Points | by the 1790s / 1861 / 1871 / 8 January 1918 CE | Ford; Baycroft; Wilson (`wh-775`) |
-| Industrial Revolution: Toynbee's course / Ashton's title / Toynbee's lectures | 1760 – 1840 / 1760 – 1830 / October 1881 – May 1882 CE | Toynbee's widow's note; Crafts (`wh-776`) |
-| British Agricultural Revolution: Overton's dating / Kerridge's dating | c. 1750 – 1850 / 1560 – 1767 CE | Overton (`wh-777`; `wh-778` and `wh-779` are `undatable`) |
-| James Watt: born / patent / died | 19 January 1736 / 5 January 1769 / 25 August 1819 CE | Science Museum Group; University of Birmingham (`wh-780`) |
+| Industrial Revolution: usual span (a convention) / Ashton's title / Toynbee's lectures | 1760 – 1840 / 1760 – 1830 / October 1881 – May 1882 CE | Toynbee; Schrumpf (`wh-776`) |
+| British Agricultural Revolution: Kerridge's dating / Overton's dating | 1560 – 1767 / c. 1750 – 1850 CE | Overton (`wh-777`) |
+| Enclosure (England and Wales): first recorded / main wave by act / General Act | late 12th century / 1750 – 1830 / 1801 CE | Reed; Heldring, Robinson and Vollmer; Slater (`wh-778`) |
+| Steam engine: Hero’s device / Savery’s patent / Newcomen’s engine / Watt’s patent | 1st century / 25 July 1698 / 1712 / 5 January 1769 CE | British Library; Smiles; Ashworth; Russell (`wh-779`) |
+| James Watt: born / condenser patent / partnership with Boulton / died | 19 January 1736 / 5 January 1769 / 1 June 1775 / 25 August 1819 CE | Smiles; Russell; Dick (`wh-780`) |
 | Spinning jenny: invented (Baines) / (Arkwright) / patented | c. 1764 / 1767 / 1770 CE | Baines; Arkwright (`wh-781`; `wh-782`, `wh-783`, `wh-785`, `wh-788` and `wh-789` are `undatable`) |
 | Bessemer process: patented / paper read (11 August in Turner) / basic lining | 17 October 1855 / 13 August 1856 / spring 1878 CE | Bishop; Bessemer; Turner (`wh-784`) |
 | Stephenson's Rocket: built / trials / preserved | 1829 / 6 – 14 October 1829 / 1862 CE | ASME; Smiles; Science Museum Group (`wh-786`) |
@@ -1712,10 +1714,10 @@ wh-772: 16; 1810; 24; 27; 1821
 wh-773: 12; 1848; 24; 27; 13; 1849
 wh-774: 1689; 1812; 1859
 wh-775: 1790s; 1861; 1871; 1918
-wh-776: 1760; 1840
-wh-777: 1560; 1767; 1750; 1850
-wh-778: 1200; 1801; 2.75; 3.6
-wh-779: 25; 1698; 1712; 5; 1769
+wh-776: 1760; 1840; 46; 12; 1780
+wh-777: 1560; 1767; 1750; 1850; 5.7; 16.6; 22
+wh-778: 12; 1750; 1830; 1801; 3.6
+wh-779: 1; 25; 1698; 1712; 5; 1769
 wh-780: 19; 1736; 5; 1769; 1; 1775; 25; 1819
 wh-781: 1764; 1767; 1770; 8; 120
 wh-782: 1715; 1721; 1771; 1835

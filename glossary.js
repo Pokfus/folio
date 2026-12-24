@@ -18750,10 +18750,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Simón_Bolívar": "1783 – 1830",
 "Spanish_American_wars_of_independence": "1808 – 1826",
 "Toussaint_Louverture": "c. 1743 – 1803",
-"British_Agricultural_Revolution": "c. 1700 – 1850",
-"Enclosure_(England)": "c. 1200 – 1850",
+"British_Agricultural_Revolution": "c. 1750 – 1850",
+"Enclosure_(England)": "late 12th – 19th century",
 "Industrial_Revolution": "c. 1760 – 1840",
-"James_Watt": "1736–1819",
+"James_Watt": "1736 – 1819",
 "José_de_San_Martín": "1778 – 1850",
 "Revolutions_of_1848": "1848–1849",
 "Mexican_War_of_Independence": "1810 – 1821",
@@ -24732,7 +24732,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Musket": "Spanish example, c. 1530; common until the 19th century",
 "Slave_codes": "1661 – 1865",
 "Indian_Ocean_slave_trade": "by 800 – 1873 CE",
-"Trans-Saharan_slave_trade": "by 800 – 1920s CE"
+"Trans-Saharan_slave_trade": "by 800 – 1920s CE",
+"Steam_engine": "1712"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
