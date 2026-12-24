@@ -229,10 +229,18 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the battle of Lautulae | 315 BCE (conventional; a defeat in Diodorus 19.72, undecided in Livy 9.23) | `rm-153` |
 | the maniple: in use / Livy's setting | c. 350 – 100 BCE (Taylor, 2020; others late 5th century to c. 311 BCE) / described in the Latin War of 340 BCE, but Livy 8.8 does not date the change | `rm-155`, `rm-119`, `wh-344` |
 | the Battle of Sentinum / Aquilonia / the colony at Venusia | 295 BCE (conventional) / 293 BCE / 291 BCE | `rm-157`, `rm-156` |
-| Jupiter's temples: the Capitol dedicated / Stator vowed and built / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
-| Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | c. 500 BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
+| Jupiter's temples: the Capitol dedicated / Stator vowed and built / Feretrius receives Marcellus's spoils / Tonans vowed / Tonans dedicated | 509 BCE (tradition) / 294 BCE / 222 BCE / 26 BCE / 1 September 22 BCE | `rm-904` |
+| Juno's temples at Rome: Moneta dedicated / Sospita dedicated | 344 BCE / 194 BCE | `rm-905` |
+| Minerva: her Aventine temple given to the writers and actors / Domitian’s temple dedicated by Nerva | 207 BCE / 97 CE | `rm-906` |
+| Mars: the Satricum stone (Lapis Satricanus), the earliest dated record of his cult, a dedication to Mamars by the companions of Poplios Valesios | late 6th century BCE (EDH: 530 – 503 BCE; Satricum Project: the last quarter of the 6th century) | `rm-908` |
+| Mars: the temple of Mars Ultor vowed at Philippi / dedicated | 42 BCE / 1 August 2 BCE (Dio, Velleius; Ovid seems to give 12 May) | `rm-908`, `rm-402`, `rm-663` |
 | Venus's temples: Obsequens begun (her earliest attested worship at Rome, and since 2026-12-17, on request, the only row of the data section); Erycina vowed / dedicated; the Colline Erycina vowed / dedicated; Verticordia; Victrix with Pompey's theatre; Genetrix dedicated at Caesar's triumph | 295 BCE (Platner and Ashby, “Venus Obsequens”; Livy's page prints no year); 217 / 215 BCE; 184 / 181 BCE; 114 BCE; 55 BCE; 46 BCE | `rm-909` |
-| Saturn's temple: dedicated / portico to the Capitol / rebuilt by Plancus / restored after a fire; a shrine of Saturn at Thugga (ILAfr 558) | 498 BCE (Dionysius, Hülsen) or 497 BCE (Livy; the card's date) / 174 BCE / 42 BCE / the 4th century CE; 36 – 37 CE | `rm-912` |
+| Vesta: her temple in the Forum, first sure trace / fires / closed; Augustus’s shrine on the Palatine | mid-6th century BCE (sherd) / 390 (tradition), 241 BCE, 64, 191 CE / 394 CE (Platner and Ashby, year unsourced) ; 28 April 12 BCE | `rm-910` |
+| the doors of Janus shut: legend / after the First Punic War / Augustus’s first / second / third / Nero | Numa’s reign / 235 BCE / January 29 BCE / 25 BCE / year unknown / c. 66 CE | `rm-911` |
+| Saturn's temple: dedicated / portico to the Capitol / rebuilt by Plancus / restored after a fire | 498 BCE (Dionysius, Hülsen) or 497 BCE (Livy; the card's date) / 174 BCE / 42 BCE / the 4th century CE | `rm-912` |
+| the Lares: Augustus's crossroads reform / household worship forbidden (Codex Theodosianus 16.10.12) | 7 BCE / 8 November 392 CE | `rm-913`, `rm-914`, `rm-915` |
+| household shrines at Pompeii end / lamps, incense and garlands for household gods banned (Codex Theodosianus 16.10.12) | 79 CE / 392 CE | `rm-915` |
+| the Genius of the Roman people honoured (Livy) / the Genius forbidden wine (Codex Theodosianus 16.10.12) | 218 BCE / 392 CE | `rm-914` |
 | the conquest of Etruria: Veii / the Ciminian forest / the 40-year truces / Lake Vadimon / Volsinii | 396 BCE (tradition) / 310 BCE / 294 BCE / 283 BCE / 264 BCE | `rm-158` |
 | Umbria and Picenum: Mevania / the Picene treaty / the Picene war / Sarsina, the last triumphs / Firmum | 308 BCE (tradition) / 299 BCE / 268 BCE / 266 BCE (Fasti) / 264 BCE | `rm-159` |
 | the Senones: Rome taken / Arretium / final defeat / the land shared | 390 BCE (Roman tradition) / 284 BCE (one reckoning; the battle perhaps early 283) / 283 BCE / 232 BCE; Sena Gallica about 290 – 288 BCE in the summary of Livy, after the victory in Polybius | `rm-160` |
@@ -317,7 +325,7 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the Roman–Seleucid War: fought / driven out of Greece / peace | 192 – 188 BCE / 191 BCE / 188 BCE | `rm-245`, `rm-246`, `rm-248` |
 | the Battle of Magnesia | 190 BCE (Shuckburgh) or 189 BCE (Holleaux: probably January) | `rm-247` |
 | the Third Macedonian War | 171 – 168 BCE | `rm-249` |
-| Perseus of Macedon: reigned | 179 – 168 BCE | `rm-250` |
+| Perseus of Macedon: reigned | 179 – 168 BCE; died c. 165 BCE or later (as `gr-860`) | `rm-250` |
 | the Battle of Pydna (about 35,000 Romans against at least 33,000, by a modern estimate) | 22 June 168 BCE (a modern conversion via the eclipse the night before; Livy gives the Roman date) | `rm-251` |
 | Aemilius Paullus: Further Spain / consul / Ligurian triumph / triumph / censor / died | from 191 BCE / 182 BCE and 168 BCE / 181 BCE / 167 BCE / 164 BCE / 160 BCE (the last two from Smith's Dictionary) | `rm-252` |
 | the settlement of Macedonia / the mines reopened | 167 BCE (the modern year; no ancient source prints one) / 158 BCE; the four districts survived in some form after 148 BCE (Kallet-Marx 14) | `rm-253` |
@@ -387,7 +395,8 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the College of Pontiffs opened to plebeians / the augurs raised to nine (the Ogulnian law) | 300 BCE | `rm-897`, `rm-898` |
 | the Saturnalia instituted with the temple (tradition, Livy) | 497 BCE | `rm-917` |
 | the cult of Aesculapius arrives on the Tiber Island / also dated (Platner and Ashby give both) | 291 BCE / 292 BCE | `rm-921` |
-| the Capitoline Brutus: the museum's dating / also dated (a review) / donated | c. 400 – 200 BCE / c. 125 – 75 BCE / 1564 | `rm-972` |
+| Tiber Island: plague at Rome / sacred snake of Aesculapius arrives (traditional; one entry of Platner and Ashby says 292) / temple dedicated, perhaps | 293 BCE / 291 BCE / 289 BCE | `rm-921` |
+| the Capitoline Brutus: the museum's dating / also dated (a review) / donated / demanded by Napoleon's truce with the pope | c. 400 – 200 BCE / c. 125 – 75 BCE / 1564 / 1796 | `rm-972` |
 
 ## The middle and late Republic
 
@@ -558,34 +567,44 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | the horti Lucullani laid out, before the triumph of 63 BCE | from about 66 BCE | `rm-833` |
 | columbaria: one of the first at Rome | c. 55 – 35 BCE | `rm-825` |
 | Spurinna's warning to Caesar (probably mid-February; the Ides exchange first in Valerius Maximus) | 44 BCE | `rm-900` |
-| the Saturnalia reorganised: the public banquet and the cry (Livy) | 217 BCE | `rm-917` |
-| the Lupercalia at which Antony offered Caesar the diadem | 44 BCE | `rm-918` |
-| Magna Mater: arrived / her Palatine temple dedicated (Livy) | 204 BCE / 191 BCE | `rm-922` |
-| Latin literature: the conventional Golden Age (Duff) / Teuffel's span | 70 BCE – 14 CE / 83 BCE – 17 CE | `rm-931` |
+| Vestal Virgins: Opimia and Floronia condemned / Cornelia buried alive / Temple of Vesta closed | 216 BCE / c. 90 CE (89–91) / 394 CE | `rm-901` |
+| flamen Dialis: Flaccus praetor / Merula's suicide / post refilled | 183 BCE / 87 BCE / 11 BCE (14 BCE proposed, not widely accepted) | `rm-902` |
+| the Saturnalia’s public banquet and cry, the day to be kept for ever (Livy 22.1) | 217 BCE | `rm-917` |
+| Polemius Silvius’s calendar marks 17 December as feriae servorum | 448 CE | `rm-917` |
+| the Lupercalia at which Antony offered Caesar the diadem (15 February) | 44 BCE | `rm-918` |
+| Magna Mater: sacred stone arrives, lodged with Victory; temple contracted (Livy 29.37) / Palatine temple dedicated 11 April | 204 BCE / 191 BCE | `rm-922` |
+| Latin literature: the conventional Golden Age / a German handbook’s span | 70 BCE – 14 CE / 83 BCE – 17 CE | `rm-931` |
 | Old Latin: one modern convention (Clackson and Horrocks) | c. 400 – 150 BCE | `rm-932` |
-| Livius Andronicus: first play (Cicero's date) / the girls' hymn | 240 BCE / 207 BCE | `rm-933` |
-| Ennius: born / died | 239 BCE / 169 BCE | `rm-934` |
-| Plautus: Stichus staged / Pseudolus staged / died | 200 BCE / 191 BCE / 184 BCE | `rm-936` |
-| Terence: plays staged / died | 166 – 160 BCE / 159 BCE | `rm-937` |
-| Gaius Lucilius: born (the editors) / Jerome's year / died (Warmington) | c. 180 BCE / 148 BCE / 103 – 101 BCE | `rm-939` |
+| Livius Andronicus: lived (modern estimate) / first play / the girls’ hymn | c. 284 – 204 BCE / 240 BCE / 207 BCE | `rm-933` |
+| Ennius: born / brought to Rome by Cato (year inferred) / died | 239 BCE / c. 204 BCE / 169 BCE | `rm-934` |
+| Fabula palliata: first staged by Roman tradition | c. 240 BCE | `rm-935` |
+| Plautus: born (a later calculation) / Stichus staged / Pseudolus staged / died (Cicero) | c. 254 BCE / 200 BCE / 191 BCE / 184 BCE | `rm-936` |
+| Terence: born (estimate) / plays staged / died (Suetonius) | c. 195 – 185 BCE / 166 – 160 BCE / 159 BCE | `rm-937` |
+| Gaius Lucilius: born (usual reckoning / alternative / Jerome) / began the satires / died (Jerome / others) | c. 180 BCE / 168 BCE / 148 BCE / c. 130 BCE / 103 BCE / 102 or 101 BCE | `rm-939` |
 | Fabius Pictor's embassy to Delphi after Cannae | 216 BCE | `rm-940` |
+| Fabius Pictor's date for the founding of Rome (first year of the 8th Olympiad) | 748 – 747 BCE; the card prints 747 BCE, as the Loeb note does | `rm-940` |
 | the Philippics: the first / the last surviving | 2 September 44 BCE / 21 April 43 BCE | `rm-941` |
-| the letters to Atticus: the first / the last | 68 BCE / 44 BCE | `rm-942` |
+| the letters to Atticus: the first / the last / found by Petrarch | 68 BCE / 44 BCE / 1345 | `rm-942` |
 | De officiis written | 44 BCE | `rm-943` |
-| the Rhetorica ad Herennium probably written (Caplan; Calboli) | c. 86 – 82 BCE | `rm-944` |
-| De rerum natura: first mentioned (Cicero to Quintus) | 54 BCE | `rm-945` |
-| Catullus lived | c. 84 – 54 BCE | `rm-946` |
-| Sallust: born / governor of Africa Nova / died (Rolfe) | 86 BCE / 46 BCE / 35 – 34 BCE | `rm-948` |
-| Virgil: born (the Life) / died | 15 October 70 BCE / 19 BCE | `rm-949` |
-| the Aeneid composed (Sellar) | c. 29 – 19 BCE | `rm-950` |
-| the Georgics written (the handbooks) | c. 37 – 30 BCE | `rm-951` |
+| the Rhetorica ad Herennium probably written | c. 86 – 82 BCE | `rm-944` |
+| De rerum natura: first mentioned (Cicero to Quintus) / found by Poggio | 54 BCE / 1417 | `rm-945` |
+| Catullus lived (the poems with Jerome’s ‘30th year’; Jerome himself: born 87, died 58/57 BCE) | c. 84 – 54 BCE | `rm-946` |
+| Catullus in Bithynia with Memmius | 57 – 56 BCE | `rm-946` |
+| Cicero’s joke about the ‘newer’ poets (Att. 7.2.1) | 26 November 50 BCE | `rm-947` |
+| Sallust: born / tribune / expelled from the Senate / governor of the new African province / died | c. 86 / 52 / 50 / 46 / c. 35 BCE | `rm-948` |
+| Virgil: born / died (the Life) | 15 October 70 BCE / 21 September 19 BCE | `rm-949` |
+| Eclogues / Georgics / Aeneid composed | c. 42 – 39 / c. 36 – 29 / c. 29 – 19 BCE | `rm-949` |
+| the Aeneid composed | c. 29 – 19 BCE | `rm-950` |
+| the *Georgics* finished and read to Octavian (begun about 7 years earlier, c. 36; an 1898 handbook has 37 – 30) | 29 BCE | `rm-951` |
 | Propertius born (a guess) | c. 50 BCE | `rm-957` |
-| the Tomb of Eurysaces built (the Capitoline Museums) / found | c. 40 – 30 BCE / 1838 | `rm-971` |
-| the Pompeian styles (Mau): the first / the second begins / the fourth / the scheme published | c. 200 – 90 BCE / c. 80 BCE / c. 50 – 79 CE / 1882 | `rm-977` |
-| the Basilica Aemilia: contracted / rebuilt by Paullus / burned | 179 BCE / 55 – 34 BCE / 14 BCE | `rm-984` |
+| Propertius: first book published (estimate) | c. 26 – 25 BCE | `rm-957` |
+| the Tomb of Eurysaces built (the Capitoline Museums 40 – 30 BCE; Turismo Roma 30 – 20 BCE) / enclosed by Honorius / uncovered | c. 40 – 20 BCE / early 5th century CE / 1838 | `rm-971` |
+| the Pompeian styles: first / second / third / fourth / the scheme published | c. 200 – 80 BCE / c. 80 – 15 BCE / c. 15 BCE – 50 CE / c. 50 – 79 CE / 1882 | `rm-977` |
+| the Basilica Aemilia: contracted / water clock / shields / rebuilt by Paullus / burned / restored again / fire under Carinus / roof burned | 179 BCE / 159 BCE / 78 BCE / 55 – 34 BCE / 14 BCE / 22 CE / 283 CE / early 5th century CE | `rm-984` |
 | Roman aqueducts: the first at Rome (Aqua Appia) / Agrippa's water board / the last at Rome (Aqua Alexandrina) / cut by the Goths | 312 BCE / 11 BCE / 226 CE / 537 CE | `rm-988` |
-| Rome's 11 aqueducts (the table of `rm-988`): Appia / Old Anio / Marcia / Tepula / Julia / Virgo / Alsietina / Claudia and Anio Novus / Traiana / Alexandrina | 312 BCE / 273 BCE (Bennett's note to Frontinus 1.6) / 144 – 140 BCE / 125 BCE / 33 BCE / 19 BCE / 2 BCE (Deming) / 38 – 52 CE / 109 CE / 226 CE | `rm-988` |
-| the Pons Fabricius: built / the consuls' inscription (read as a restoration or as an approval) | 62 BCE / 21 BCE | `rm-993` |
+| Rome's 11 aqueducts (the table of `rm-988`): Appia / Old Anio / Marcia / Tepula / Julia / Virgo / Alsietina / Claudia and Anio Novus / Traiana / Alexandrina | 312 BCE / 272 – 269 BCE / 144 – 140 BCE / 126 – 125 BCE / 33 BCE / 19 BCE / 2 BCE / 38 – 52 CE / 109 CE / 226 CE | `rm-988` |
+| the Pons Fabricius: built / the consuls' repairs, probably after the floods of 23 and 22 BCE | 62 BCE / 21 BCE | `rm-993` |
+| Vitruvius writes <i>De architectura</i> | after 31 BCE, probably early 20s BCE | `rm-996` |
 
 ## The Principate
 
@@ -883,41 +902,54 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | height limits at Rome: Augustus 70 Roman feet (Strabo) / Trajan 60 (Epitome de Caesaribus 13.13) | by about 18 CE / 98 – 117 CE | `rm-829` |
 | new houses hardly ever built with an atrium | by about 100 CE | `rm-831` |
 | Valerius Asiaticus forced to kill himself for the gardens of Lucullus | 47 CE | `rm-833` |
-| the Arval Brethren: their inscribed acts run (Scheid's corpus) | 21 BCE – 304 CE | `rm-903` |
-| the Iseum Campense burned in the fire under Titus | 80 CE | `rm-923` |
-| the Mithraic cult: first evidence (a reviewed study) | c. 90 CE | `rm-924` |
-| the Dura-Europos church: house converted (White) / buried under the earth bank / found | c. 240 CE / c. 256 CE / 1932 | `rm-928` |
-| the Decian persecution: the edict / the certificates | 249 CE / 250 CE | `rm-929` |
-| Horace: born / the Secular Hymn / died | 8 December 65 BCE / 17 BCE / 27 November 8 BCE | `rm-952` |
+| the Arval Brethren: restored by the future Augustus / their inscribed acts run | c. 28 BCE / 21 BCE – 241 CE, last trace 304 CE | `rm-903` |
+| the Iseum Campense: temple standing by the Jewish triumph / burned in the fire under Titus, then rebuilt by Domitian | 71 CE / 80 CE | `rm-923` |
+| Mithraism: first firm evidence / most shrines abandoned by | c. 90 CE / c. 400 CE | `rm-924` |
+| the town Augustales first recorded (<i>sodales</i> Augustales at Rome: 14 CE, Tacitus) / freedmen barred from town councils, lex Visellia | from 12 BCE / 24 CE | `rm-925` |
+| consecratio: Julius Caesar named a god / Augustus / the word on coins from / last ruler on consecration coins | 42 BCE / 14 CE (17 September, rm-415) / 2nd century CE / Constantine, died 337 CE | `rm-926` |
+| the God-fearers' lists at Aphrodisias | c. 200 CE (first editors), or 4th century and probably 5th century CE | `rm-927` |
+| the Dura-Europos church: house built / church made / buried / found | 232 – 233 CE by a plaster inscription, disputed, perhaps earlier / c. 240 CE / c. 256 CE (use ended 254 – 256) / 1932 | `rm-928` |
+| the Decian persecution: the order / the dated certificates / faded by spring 251 (Cyprian home soon after Easter), ended soon after Decius’s death | late 249 or early 250 CE / 12 June – 14 July 250 CE / June 251 CE | `rm-929` |
+| the law that <i>superstitio</i> cease | 341 CE (Codex Theodosianus 16.10.2) | `rm-930` (undatable, prose only) |
+| Horace: born 8 December 65; Philippi 42; meets Maecenas c. 38; Odes 1–3 23; Secular Hymn 17; dies 27 November 8 | 65 – 8 BCE | `rm-952` |
 | Octavian: takes the toga virilis (Feriale Cumanum; other accounts say 47 BCE) / his adoption confirmed by curiate law | 18 October 48 BCE, aged 15 / 43 BCE | `rm-797`, `rm-798` |
-| Ovid: born / banished / died / also dated (Peck) | 43 BCE / 8 CE / 17 CE / 18 CE | `rm-953` |
-| the Metamorphoses nearly finished at the banishment (Ovid's claim) | 8 CE | `rm-954` |
-| the Tristia written | 9 – 13 CE | `rm-955` |
-| Livy: born / died | 59 BCE / 17 CE | `rm-956` |
+| Ovid: born 20 March 43 BCE; banished 8 CE; dies 17 CE (Jerome) or 18 CE | 43 BCE – 17 / 18 CE | `rm-953` |
+| the *Metamorphoses* almost finished when Ovid is banished | 8 CE | `rm-954` |
+| the *Tristia* written, five books (Harper's 1898 has 9 – 13) | c. 9 – 12 CE | `rm-955` |
+| Livy: born / died (Jerome) | 59 BCE / 17 CE; perhaps 64 BCE / 12 CE | `rm-956` |
+| Livy: books 1–5 published | 27 – 25 BCE | `rm-956` |
 | Propertius still alive (the poem for Apollo's games, per Duff) | 16 BCE | `rm-957` |
-| Cornelius Gallus: the Philae stele / prefect renewed / died / Dio's year | 16 April 29 BCE / 27 BCE / 27 BCE / 26 BCE | `rm-958` |
-| Seneca the Younger: born / exiled / died | c. 4 BCE / 41 – 49 CE / 65 CE | `rm-959` |
-| Musonius Rufus: exiled / returned | 65 CE / 68 CE | `rm-960` |
-| Lucan's Civil War: writing ended with his death | 65 CE | `rm-961` |
-| Martial: born / in Rome / dead by (Ker) | c. 38 – 41 CE / c. 63 – 100 CE / 104 CE | `rm-963` |
-| Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / c. 127 CE | `rm-964` |
+| Propertius: family land confiscated | 41 BCE | `rm-957` |
+| Cornelius Gallus: born (Jerome) / prefect of Egypt / the Philae stele / died (Jerome; Dio) | 70 BCE / 30 BCE / 16 April 29 BCE / 27 BCE; 26 BCE | `rm-958` |
+| Seneca the Younger: born (estimate) / exiled / Nero’s adviser / died | c. 4 BCE / 41 – 49 CE / 54 – 62 CE / 65 CE | `rm-959` |
+| Musonius Rufus: exiled by Nero / returned / second exile | 65 CE / 68 CE / under Vespasian, recalled by Titus (no year given) | `rm-960` |
+| Lucan's Civil War: the war told / written under Nero, ended by the poet's death (born 3 Nov 39, died 30 April 65, aged 25) | 49 – 48 BCE / by 65 CE | `rm-961` |
+| the Satyricon written: usual view / some scholars | c. 60 – 70 CE / 2nd century CE | `rm-962` |
+| Trimalchio’s dinner found at Trogir | c. 1645 (Pace) or c. 1653 (Lučin) | `rm-962` |
+| Martial: born / in Rome / dead by (Ker) | c. 38 – 41 CE / c. 63 – 98 or 100 CE / 104 CE | `rm-963` |
+| Martial: On the Spectacles / Epigrams 7 / Epigrams 10, second edition / 12 | 80 CE (usual view) / December 92 CE / 98 CE / c. 101 – 103 CE | `rm-963` |
+| Juvenal: Book 1 / Satire 15 | c. 100 – 110 CE / 127 CE or soon after | `rm-964` |
 | the Institutio Oratoria published (Gwynn) | c. 93 – 95 CE | `rm-965` |
-| Tacitus: born / consul / governor of Asia / died (Livius) | c. 55 CE / 97 CE / 113 CE / c. 120 CE | `rm-966` |
-| the Lives of the Caesars published (Rolfe) | 120 CE | `rm-967` |
-| the Cancelleria Reliefs carved / also dated (Freyberger) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
-| the Farnese Hercules: the Greek type / the copy carved / the Farnese dig began / the legs replaced | c. 400 – 300 BCE / c. 200 – 300 CE / 1545 / 1787 | `rm-975` |
-| the House of the Vettii: buried / excavated / also dated / reopened | 79 CE / 1894 – 1895 / 1894 – 1896 / 2023 | `rm-976` |
-| the Maison Carrée: one dating (Livius) / the inscription read / Jefferson's Capitol design | 20 BCE / 1758 / 1785 | `rm-979` |
-| the Composite order codified (Serlio's fourth book) | 1537 | `rm-983` |
+| Quintilian’s Institutio: complete text found at St Gall | 1416 CE | `rm-965` |
+| Tacitus: born / consul / governor of Asia / last evidence; died | c. 55 CE / 97 CE / c. 112 – 113 CE / 116 CE | `rm-966` |
+| the Lives of the Caesars dedicated to Septicius Clarus as prefect (119 – 122 CE) | c. 120 CE | `rm-967` |
+| the Golden Ass written (estimates run from the 150s to the 180s) | c. 150 – 190 CE | `rm-968` |
+| the Cancelleria Reliefs carved under Domitian / also dated (one specialist) / found | 81 – 96 CE / c. 90 CE / 1937 – 1939 | `rm-974` |
+| the Farnese Hercules: the Greek model / the copy carved / the statue found / the ancient legs put back and the statue taken to Naples | c. 400 – 300 BCE / c. 200 – 300 CE / 1546 / 1787 | `rm-975` |
+| the House of the Vettii: buried / earthquake repairs / excavated / fully reopened | 79 CE / after 62 or 63 CE / 1894 – 1896 (or 1895) / 10 January 2023 | `rm-976` |
+| the Maison Carrée: built / one dating (Livius) / inscription read / Jefferson’s Capitol design / museum / World Heritage | c. 10 BCE – 5 CE / 20 BCE / 1758 / 1785 / 1824 / 2023 | `rm-979` |
+| Roman concrete: in use at Rome (one study) / the Pompeii building site | c. 175 – 150 BCE / 79 CE | `rm-980` |
+| the Composite capital: invented / first firmly dated, Colosseum / Serlio’s five orders / Palladio | probably under Augustus / 80 CE / 1537 / 1570 | `rm-983` |
 | the Arch of Septimius Severus dedicated | 203 CE | `rm-986` |
 | the Column of Antoninus Pius: shaft quarried / dedicated / base found | 106 CE / c. 161 CE / 1703 | `rm-987` |
-| the Pont du Gard: built (the 1984–90 research) / World Heritage | c. 40 – 80 CE / 1985 | `rm-989` |
-| Frontinus: urban praetor / water commissioner / died / also dated | 70 CE / 97 CE / 103 CE / 104 CE | `rm-990` |
+| the Pont du Gard: built / World Heritage | c. 40 – 80 CE, most probably about 50 CE / 1985 | `rm-989` |
+| Frontinus: born / governor of Britain / water commissioner / died | c. 35 CE / c. 74 – 78 CE / 97 CE / 103 CE or 104 CE | `rm-990` |
 | the Milliarium Aureum set up (Dio) | 20 BCE | `rm-991` |
-| the Via Domitiana completed | 95 CE | `rm-992` |
-| the fabri tignarii at Ostia: their hall built / the member list | c. 120 CE / 198 CE | `rm-997` |
+| Otho hailed at the Milliarium Aureum; Galba killed | 15 January 69 CE | `rm-991` |
+| the Via Domitiana completed / extended by Trajan to Naples | 95 CE / 102 CE | `rm-992` |
+| the fabri tignarii: Rome’s guild reorganised / Ostia’s guild founded / its hall built / the member list | 7 BCE / c. 60 CE / c. 120 CE / 198 CE | `rm-997` |
 | the Barbegal mills built (the aqueduct diverted to them) | c. 120 – 130 CE | `rm-998` |
-| Portus Julius built | 37 BCE | `rm-999` |
+| Portus Julius built / turned over to trade | 37 BCE / by about 12 BCE | `rm-999` |
 | the Four Books of Architecture: published / the first English edition | 1570 / 1715 – 1720 | `rm-1000` |
 
 ## Late Antiquity
@@ -1058,10 +1090,13 @@ Filled batch by batch, from the source each row names. The legendary dates are g
 | Las Médulas worked | 1st century CE – late 2nd or early 3rd century CE | `rm-864` |
 | election notices at Pompeii (more than 2,600 known) | 1st century BCE – 79 CE | `rm-855` |
 | the villa system breaks down in the West | 3rd – 6th century CE | `rm-832` |
-| the Lupercalia abolished at Rome under Gelasius (Fowler's year) | 494 CE | `rm-918` |
-| Ammianus Marcellinus: born / last attested | c. 330 CE / 391 CE | `rm-969` |
-| Poggio Bracciolini: born / Cicero's speeches found / Lucretius found / died | 1380 / 1415 / 1417 / 1459 | `rm-970` |
-| the Villa Romana del Casale: main phase / later phase / also dated (a review) / excavated | c. 320 – 330 CE / c. 370 – 395 CE / c. 370 – 380 CE / 1950 – 1954 | `rm-978` |
+| the Lupercalia condemned and ended at Rome by Pope Gelasius I (pope 492–496; the exact year is not known) | by 496 CE | `rm-918` |
+| Polemius Silvius’s calendar still marks 13 February as the start of rites at tombs | 448 CE | `rm-919` |
+| prodigies of the winter after the Trebia, with nine days of rites for a rain of stones (Livy 21.62) | 218 BCE | `rm-920` |
+| the child of Frusino thrown into the sea (Livy 27.37) | 207 BCE | `rm-920` |
+| Ammianus Marcellinus: born / joins Ursicinus / escapes from Amida / last attested | c. 330 CE / 353 CE / 359 CE / 391 CE | `rm-969` |
+| Poggio Bracciolini: born / Cicero's speeches found / Quintilian found / Lucretius found / died | 11 February 1380 / 1415 / 1416 / 1417 / 30 October 1459 | `rm-970` |
+| the Villa Romana del Casale: built / one late dating / medieval village / excavated / World Heritage | c. 300 – 350 CE / c. 370 – 380 CE / 10th – 12th centuries / 1950 – 1954 | `rm-978` |
 | the Saepinum inscription on the imperial drove road | 169 – 172 CE | `rm-002` |
 | the earthquakes of Amatrice and Norcia (central Apennines) | 2016 | `rm-002` |
 | the Tiber's floods: first and last recorded by ancient writers | 414 BCE / 398 CE | `rm-003` |
@@ -1331,7 +1366,7 @@ rm-246: 191
 rm-247: 190; 189
 rm-248: 188
 rm-249: 171; 168
-rm-250: 212; 179; 168; 165; 162
+rm-250: 212; 179; 168; 165
 rm-251: 168
 rm-252: 230; 229; 182; 168; 167; 160
 rm-253: 167
@@ -1863,67 +1898,82 @@ rm-897: 300; 81
 rm-898: 300; 81
 rm-899: 249
 rm-900: 44
-rm-903: 21; 304
+rm-903: 28; 21; 304
 rm-907: 509
-rm-908: 500
+rm-908: 2
 rm-909: 295
 rm-917: 497; 217
+rm-918: 44; 496
+rm-921: 291
 rm-922: 204; 191
-rm-924: 90
-rm-928: 232; 233; 240; 256; 1932
-rm-929: 249; 250; 251
+rm-923: 80
+rm-924: 90; 400
+rm-925: 12
+rm-926: 42; 14; 337
+rm-928: 240; 256; 1932
+rm-929: 250; 251
 rm-931: 83; 17; 70; 14
 rm-932: 400; 150
-rm-933: 284; 240; 204
+rm-933: 284; 240; 207; 204
 rm-934: 239; 204; 169
+rm-935: 240
 rm-936: 254; 200; 191; 184
 rm-937: 195; 185; 166; 160; 159
-rm-939: 180; 103; 101
+rm-939: 180; 168; 130; 103; 101
 rm-940: 216
 rm-941: 44; 43
 rm-942: 68; 44; 1345
 rm-943: 44
 rm-944: 86; 82
 rm-945: 54; 1417
-rm-946: 84; 57; 54
+rm-946: 84; 57; 56; 54
 rm-947: 50
-rm-948: 86; 52; 46; 35; 34
-rm-949: 70; 19
+rm-948: 86; 52; 46; 35
+rm-949: 70; 42; 39; 36; 29; 19
 rm-950: 29; 19
-rm-951: 37; 30
-rm-952: 65; 17; 8
+rm-951: 29
+rm-952: 65; 42; 17; 8
 rm-953: 43; 8; 17; 18
-rm-955: 9; 13
-rm-956: 59; 31; 17
-rm-957: 50; 41; 16
-rm-958: 70; 29; 27; 26
-rm-959: 4; 41; 49; 65
+rm-954: 8
+rm-955: 9; 12
+rm-956: 59; 64; 27; 25; 17; 12
+rm-957: 50; 41; 26; 25; 16
+rm-958: 70; 30; 29; 27; 26
+rm-959: 4; 41; 49; 54; 62; 65
 rm-960: 30; 65; 68
-rm-963: 38; 41; 63; 100; 104
+rm-961: 65
+rm-962: 60; 70
+rm-963: 38; 41; 63; 98; 100; 80; 104
 rm-964: 100; 110; 127
-rm-965: 93; 95
-rm-966: 55; 97; 113; 120
+rm-965: 93; 95; 1416
+rm-966: 55; 97; 112; 113; 116; 120
 rm-967: 120
-rm-969: 330; 353; 391
-rm-970: 1380; 1417; 1459
-rm-971: 40; 30
+rm-968: 150; 190
+rm-969: 330; 353; 359; 391
+rm-970: 1380; 1416; 1417; 1459
+rm-971: 40; 20; 1838
 rm-972: 400; 200; 1564
 rm-974: 81; 96; 1937; 1939
-rm-975: 200; 300; 1545
-rm-977: 200; 90; 80; 50; 79; 1882
-rm-978: 320; 330; 370; 395; 1950; 1954
-rm-979: 20; 1758
+rm-975: 200; 300; 1546
+rm-976: 79; 2023
+rm-977: 200; 80; 15; 50; 79
+rm-978: 300; 350; 1950; 1954
+rm-979: 10; 5
+rm-980: 175; 150
+rm-983: 80
 rm-984: 179; 55; 34; 14
 rm-986: 203
 rm-987: 161; 1703
 rm-988: 312; 226; 537
 rm-989: 40; 80; 1985
-rm-990: 35; 70; 97; 103; 104
+rm-990: 35; 70; 74; 78; 97; 98; 103; 104
 rm-991: 20
 rm-992: 95
 rm-993: 62; 21
-rm-996: 20; 31
+rm-995: 1912
+rm-996: 31
+rm-997: 7; 60; 198
 rm-998: 120; 130
-rm-999: 37
-rm-1000: 1570; 1650
+rm-999: 37; 12
+rm-1000: 1570; 1650; 1715; 1720
 ```
