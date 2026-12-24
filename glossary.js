@@ -32683,7 +32683,7 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Hem-netjer": ["hem netjer","hm-ntr","hemet-netjer"],
 "Lector_priest": ["chief lector priest","lector-priest","kheri-heb"],
 "Wab_priest": ["wab-priest","we’eb priest"],
-"Festival_of_Bubastis": ["festival of Bastet at Bubastis"],
+"Festival_of_Bubastis": ["festival of Bastet at Bubastis","Boubastia"],
 "Barque_shrine": ["barque shrine","barque shrines","sacred barque","portable barque","divine barque","bark shrine"],
 "Dakhla_Stela": ["Dakhla Stela","Dakhleh Stela","Large Dakhla Stela","Dakhla stela"],
 "Offering_formula": ["offering formula","hetep-di-nesu","hotep-di-nesu","htp-di-nsw","an offering which the king gives"],

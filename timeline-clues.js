@@ -5449,6 +5449,7 @@ window.TIMELINE_CLUES = {
   "eg-687": "servants of the temple gods",
   "eg-688": "reader of the sacred scroll",
   "eg-689": "purity in linen and papyrus",
+  "eg-690": "river pilgrims for a cat goddess",
   "rm-801": "Roman rhetorical exercise",
   "rm-802": "Roman slave",
   "rm-803": "Roman sale of war captives",
