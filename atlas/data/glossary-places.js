@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"52c4e05a6283ffa2","counts":{"terms":1839,"points":1603,"countries":236,"windows":2936,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"36e1a618ea5f9a08","counts":{"terms":1840,"points":1604,"countries":236,"windows":2936,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -487,6 +487,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"52c4e05a6283ffa2","counts":
 "Forbidden_City":"pl:q80290",
 "Fort_Independence_(Massachusetts)":"pl:q1438579",
 "Fort_Wayne,_Indiana":"pl:q49268",
+"Forum_Romanum":"pl:q180212",
 "Forum_of_Constantine":"pl:q1231380",
 "France":"adm0:fra",
 "Frankfurt":"city:1159151351",
@@ -2094,7 +2095,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"52c4e05a6283ffa2","counts":
 "Barents_Sea":[40,75,"coord",0,0,0],
 "Barnaul":[83.745,53.355,"town",0,0,0],
 "Bashkortostan":[56.558,54.209,"admin1","adm1:rus:ru-ba",0,13.79,53.141,51.572,59.975,56.538],
-"Basilica_Aemilia":[12.481,41.898,"coord",0,0,0],
+"Basilica_Aemilia":[12.486,41.893,"coord",0,0,0],
 "Basseterre":[-62.717,17.302,"capital",0,0,0],
 "Batagaika_crater":[134.771,67.58,"coord",0,0,0],
 "Baths_of_Caracalla":[12.493,41.879,"coord",0,0,0],
@@ -2579,7 +2580,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"52c4e05a6283ffa2","counts":
 "Fort_Independence_(Massachusetts)":[-71.012,42.338,"site",0,0,0],
 "Fort_Wayne,_Indiana":[-85.139,41.081,"city",0,0,0],
 "Forum_Boarium":[12.481,41.898,"coord",0,0,0],
-"Forum_Romanum":[12.481,41.898,"coord",0,0,0],
+"Forum_Romanum":[12.485,41.892,"site",0,0,0],
 "Forum_of_Augustus":[12.481,41.898,"coord",0,0,0],
 "Forum_of_Constantine":[28.971,41.009,"site",0,0,0],
 "Four_Commanderies_of_Han":[125.748,39.017,"coord",0,0,0],
@@ -3428,7 +3429,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"52c4e05a6283ffa2","counts":
 "Milan":[9.203,45.472,"city",0,0,0],
 "Miletus":[27.276,37.531,"site",0,0,0],
 "Military_Gallery_of_the_Winter_Palace":[30.314,59.941,"coord",0,0,0],
-"Milliarium_Aureum":[12.481,41.898,"coord",0,0,0],
+"Milliarium_Aureum":[12.485,41.892,"coord",0,0,0],
 "Milwaukee":[-87.922,43.055,"city",0,0,0],
 "Mimizuka":[135.77,34.992,"coord",0,0,0],
 "Min_River_(Sichuan)":[103.605,31.002,"coord",0,0,0],
@@ -4465,7 +4466,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"52c4e05a6283ffa2","counts":
 "Tomb_of_Alexander_the_Great":[29.893,31.198,"coord",0,0,0],
 "Tomb_of_Amenhotep_II":[32.602,25.74,"coord",0,0,0],
 "Tomb_of_Clytemnestra":[22.755,37.731,"site",0,0,0],
-"Tomb_of_Eurysaces_the_Baker":[12.481,41.898,"coord",0,0,0],
+"Tomb_of_Eurysaces_the_Baker":[12.515,41.891,"coord",0,0,0],
 "Tomb_of_Fu_Hao":[114.316,36.121,"coord",0,0,0],
 "Tomb_of_Kha_and_Merit":[32.601,25.729,"coord",0,0,0],
 "Tomb_of_King_Muryeong":[127.117,36.45,"coord",0,0,0],
