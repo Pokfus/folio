@@ -86364,17 +86364,17 @@
    "answer": "Old Coptic",
    "title": "Old Coptic",
    "url": "https://en.wikipedia.org/wiki/Old_Coptic",
-   "via": "glossary",
-   "status": "ok"
+   "via": "manual",
+   "status": "ok",
+   "manual": true
   },
   "eg-898": {
    "answer": "Late Egyptian",
    "title": null,
    "url": null,
    "via": null,
-   "status": "section-redirect",
-   "from": "Late Egyptian",
-   "target": "Egyptian language#Late Egyptian"
+   "status": "none",
+   "manual": true
   },
   "eg-900": {
    "answer": "scribal palette",
@@ -86382,13 +86382,7 @@
    "url": null,
    "via": null,
    "status": "none",
-   "suggestions": [
-    "Scribe equipment (hieroglyph)",
-    "Scribe",
-    "List of ancient Egyptian scribes",
-    "Ancient Egyptian literature",
-    "Maat"
-   ]
+   "manual": true
   },
   "eg-821": {
    "answer": "diplomacy",
@@ -86490,18 +86484,16 @@
    "answer": "Coptic alphabet",
    "title": "Coptic script",
    "url": "https://en.wikipedia.org/wiki/Coptic_script",
-   "via": "answer",
-   "status": "redirect-variant",
-   "from": "Coptic alphabet",
+   "via": "manual",
+   "status": "ok",
    "manual": true
   },
   "eg-899": {
    "answer": "decipherment of Egyptian hieroglyphs",
    "title": "Decipherment of ancient Egyptian scripts",
    "url": "https://en.wikipedia.org/wiki/Decipherment_of_ancient_Egyptian_scripts",
-   "via": "glossary",
-   "status": "redirect-variant",
-   "from": "Decipherment of Egyptian hieroglyphs",
+   "via": "manual",
+   "status": "ok",
    "manual": true
   },
   "eg-901": {
