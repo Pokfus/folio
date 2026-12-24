@@ -985,6 +985,21 @@
     "wh-683": ["Botany", "Myth"], "wh-684": ["United_States"], "wh-691": ["Vizier_(Ancient_Egypt)", "Palatine_Hill", "Myth"], "wh-692": ["Austria"],
     "wh-695": ["Uzbekistan", "Turkmenistan"], "wh-696": ["Uzbekistan", "Turkmenistan"], "wh-697": ["Oiran"], "wh-699": ["Chōnin"],
     "wh-700": ["Uzbekistan"],
+    "wh-701": ["Chōnin"], "wh-702": ["Dara_(Gaya)"], "wh-707": ["Baji_Rao_I", "Pandit"], "wh-709": ["Nassau"], "wh-716": ["Northern_Pacific_Railway"],
+    "wh-719": ["Flint"], "wh-721": ["Sangmin"], "wh-726": ["Plantations_in_the_American_South"], "wh-727": ["Iron"],
+    "wh-728": ["Plantations_in_the_American_South", "Wheel"], "wh-729": ["Plantations_in_the_American_South"],
+    "wh-730": ["Plantations_in_the_American_South"], "wh-731": ["Latin"], "wh-734": ["Plantations_in_the_American_South"],
+    "wh-735": ["India", "Guinea"], "wh-736": ["York"], "wh-738": ["Plantations_in_the_American_South"],
+    "wh-739": ["Plantations_in_the_American_South", "Yao", "Great_power"], "wh-740": ["Plantations_in_the_American_South"],
+    "wh-741": ["Plantations_in_the_American_South"], "wh-742": ["Plantations_in_the_American_South"], "wh-744": ["Congo_River"],
+    "wh-750": ["Academy"], "wh-751": ["Taste", "Plantations_in_the_American_South"], "wh-752": ["Chōnin"], "wh-754": ["Chōnin"],
+    "wh-756": ["New_York_City"], "wh-757": ["Sangmin"], "wh-758": ["Roman_censor", "Historiē", "Truth"], "wh-762": ["Talent_(measurement)", "Consul"],
+    "wh-763": ["Wellington", "Louisiana"], "wh-764": ["Council"], "wh-765": ["Somatosensory_system", "Wellington"],
+    "wh-766": ["Operation_Bagration", "Nassau"],
+    "wh-767": ["White_movement", "Jean-Baptiste_Donatien_de_Vimeur,_comte_de_Rochambeau", "Wheel", "Plantations_in_the_American_South"],
+    "wh-768": ["Cell_(biology)", "Plantations_in_the_American_South"], "wh-769": ["New_Carthage", "Sucre", "Valencia"], "wh-770": ["Sucre"],
+    "wh-771": ["Hera"], "wh-772": ["Caste_system_in_India"], "wh-780": ["Plantations_in_the_American_South"], "wh-782": ["Overseer"],
+    "wh-785": ["Congo_River", "Gnaeus_Julius_Agricola"], "wh-786": ["Wellington"], "wh-791": ["Abraham"], "wh-794": ["Helen_of_Troy"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
