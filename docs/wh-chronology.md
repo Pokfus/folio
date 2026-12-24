@@ -524,7 +524,7 @@ Filled batch by batch, from the source each row names.
 | Song dynasty: ruled / Northern Song / Kaifeng fell / Southern Song / Hangzhou taken | 960 – 1279 / 960 – 1127 / winter of 1126 – 1127 / 1127 – 1279 / 1276 CE | Lorge; Theobald (`wh-528`) |
 | paper money: private notes / state office / huizi / Yuan notes issued / sole legal money / Stockholm | 990s / 1023 – 1024 / 1161 / 1260 / 1271 / 1661 CE | von Glahn 2026 (1024); Theobald; Guan, Palma and Wu; Riksbank (`wh-529`) |
 | gunpowder: earliest warning / recipes / fire lance / iron bombs / oldest dated gun | c. 800 – 900 / 1044 / 1132 / 1231 / 1298 CE | Lorge; Andrade (`wh-530`) |
-| Compass: iron fish (Wujing zongyao) / Shen Kuo’s needle / at sea (Zhu Yu) / Neckam | 1044 / c. 1088 / 1119 / c. 1187 CE | IEEE; Schmidl 1996–97; Price 1959 (`wh-531`) |
+| Compass: needle in a grave-siting manual (Yang Weide) / iron fish (Wujing zongyao) / Shen Kuo’s needle / at sea (Zhu Yu) / Neckam | 1041 / 1044 / c. 1088 / 1119 / c. 1187 CE | IEEE; Schmidl 1996–97; Price 1959 (`wh-531`) |
 | movable type: Bi Sheng / Zhou Bida / Wang Zhen / Gutenberg Bible | 1041 – 1048 / 1193 / c. 1297 / c. 1455 | Cheng 2023; Asia for Educators; BnF (`wh-532`) |
 | Neo-Confucianism: masters lived / ban / Zhu Xi in the temple / exam text | 1017 – 1200 / 1196 – 1202 / 1241 / 1313 – 1905 | Berthrong; De Weerdt et al.; Tillman (`wh-533`) |
 | Porcelain: proto-porcelain / Eastern Han celadon / blue-and-white / Arita / Dresden and Meissen | by c. 1600 BCE / 25 – 220 CE / from about 1300 / 1610s / 1708 – 1710 CE | Li et al. 2015; Chen and Yang 2026; Warwick; Japan Tourism Agency; Heimann 2025; SFO Museum (`wh-534`) |
@@ -1482,7 +1482,7 @@ wh-527: 755; 756; 757; 763
 wh-528: 960; 1100; 1126; 1127; 1279
 wh-529: 990; 1023; 1024; 1271; 1661
 wh-530: 800; 900; 1044; 1298
-wh-531: 1044; 1088; 1119; 1187
+wh-531: 1041; 1044; 1088; 1119; 1187
 wh-532: 1041; 1048; 1230; 1297; 1455
 wh-533: 1130; 1200; 1196; 1202; 1313; 1905
 wh-534: 25; 220; 1300; 1708; 1710
