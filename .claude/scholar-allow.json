@@ -1425,6 +1425,9 @@
   "Howard": "ACTOR: participant or witness, not scholar",
   "Wolf": "ACTOR: participant or witness, not scholar"
  },
+ "us-663": {
+  "McCoy": "ACTOR: participant or witness, not scholar"
+ },
  "us-665": {
   "Turner": "ORIGINATOR: coined, wrote or devised the answer term"
  },

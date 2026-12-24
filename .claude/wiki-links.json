@@ -77258,11 +77258,11 @@
   },
   "us-663": {
    "answer": "cattle drive",
-   "title": "Droving",
-   "url": "https://en.wikipedia.org/wiki/Droving",
+   "title": "Cattle drives in the United States",
+   "url": "https://en.wikipedia.org/wiki/Cattle_drives_in_the_United_States",
    "via": "answer",
-   "status": "redirect-broader",
-   "from": "Cattle drive"
+   "status": "ok",
+   "manual": true
   },
   "us-664": {
    "answer": "cowboy",

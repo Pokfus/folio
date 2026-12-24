@@ -24704,7 +24704,11 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "White_League": "1874–1877",
 "Redeemers": "1869 – 1877",
 "Lost_Cause_of_the_Confederacy": "From 1866",
-"Dunning_School": "Early 20th century"
+"Dunning_School": "Early 20th century",
+"Destruction_of_the_bison": "1871 – 1883",
+"Cattle_kingdom": "c. 1866 – 1887",
+"Cattle_drives_in_the_United_States": "1866 – 1885",
+"Frontier_Thesis": "12 July 1893"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -47132,11 +47136,11 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Robber_baron_(industrialist)": ["concept","history","economics","business"],
 "Sherman_Antitrust_Act": ["text","law","history","economics","united states"],
 "Thomas_Edison": ["person","history","technology","science","united states"],
-"Destruction_of_the_bison": ["event","history","environment","great plains","united states"],
-"Cattle_kingdom": ["industry","history","economics","great plains","united states"],
-"Cattle_drives_in_the_United_States": ["practice","history","economics","great plains","united states"],
-"Cowboy": ["people","history","ranching","united states"],
-"Frontier_Thesis": ["theory","history","historiography","united states"],
+"Destruction_of_the_bison": ["event","history","environment","great plains","native american","united states"],
+"Cattle_kingdom": ["industry","history","economics","great plains","ranching","united states"],
+"Cattle_drives_in_the_United_States": ["practice","history","economics","great plains","ranching","united states"],
+"Cowboy": ["people","history","ranching","west","united states"],
+"Frontier_Thesis": ["theory","history","historiography","west","united states"],
 "Frederick_Jackson_Turner": ["person","history","historiography","united states"],
 "Comstock_Lode": ["place","history","mining","nevada","united states"],
 "Frontier_myth": ["concept","history","culture","united states"],
