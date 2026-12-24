@@ -968,6 +968,23 @@
     "wh-578": ["Plantations_in_the_American_South", "Ancient_Egypt"], "wh-579": ["Gisr_el-Mudir"], "wh-580": ["Plantations_in_the_American_South"],
     "wh-581": ["Ancient_Egypt", "Prenomen_(Ancient_Egypt)"], "wh-582": ["Ancient_Egypt", "Greek_altar"], "wh-583": ["Caste_system_in_India", "Niger"],
     "wh-585": ["Ancient_Egypt"], "wh-590": ["Battle_of_Thermopylae"], "wh-592": ["Meshwesh"], "wh-597": ["Rashid"],
+    // wh-601 to 700 (docs/full-audits/wh-601-700.md)
+    "wh-601": ["Greek_altar"], "wh-604": ["Greek_altar", "First_settlement_of_27_BCE", "Great_power"], "wh-608": ["Sangmin", "Council"],
+    "wh-611": ["San_Pedro,_Los_Angeles"], "wh-613": ["City-state"], "wh-614": ["Historiē"], "wh-615": ["Council"], "wh-620": ["San_Juan", "California"],
+    "wh-622": ["Consul", "Chōnin", "Council"], "wh-623": ["Latin"], "wh-624": ["Grand_Duchy_of_Lithuania"], "wh-626": ["St._Augustine,_Florida"],
+    "wh-628": ["Council"], "wh-629": ["Pyŏngjin"], "wh-630": ["Myth"], "wh-631": ["Patrician"], "wh-634": ["The_Art_of_War"], "wh-635": ["Council"],
+    "wh-636": ["Czech_Republic", "Myth"], "wh-637": ["Declaration_of_war"], "wh-638": ["Council"], "wh-639": ["Roman_censor", "Council"],
+    "wh-642": ["Council", "Truth"], "wh-644": ["Time_of_Troubles", "Council"], "wh-645": ["Council"], "wh-646": ["Palatine_Hill", "Christianity"],
+    "wh-648": ["Malleus", "Peredvizhniki"], "wh-650": ["Tusi"], "wh-652": ["The_Pentagon"], "wh-654": ["Myth"], "wh-655": ["Academy"],
+    "wh-656": ["Guinea", "United_States"], "wh-657": ["Berber_languages", "Cape_Verde"], "wh-660": ["Truth"], "wh-661": ["The_Crown", "San_Salvador"],
+    "wh-662": ["Guinea", "Truth"], "wh-663": ["San_Antonio", "Santiago", "Trinidad_and_Tobago", "Iron"], "wh-664": ["New_Policies_(Song_dynasty)"],
+    "wh-665": ["Myth"], "wh-666": ["Hippolytus"], "wh-668": ["United_States"],
+    "wh-669": ["Black_pepper", "Plantations_in_the_American_South", "United_States"], "wh-672": ["United_States"], "wh-673": ["Allotment", "Council"],
+    "wh-674": ["United_States", "Council"], "wh-676": ["Mace_(bludgeon)", "Plantations_in_the_American_South"],
+    "wh-678": ["San_Pedro,_Los_Angeles", "East_Asia", "United_States"], "wh-679": ["Powhatan_(Native_American_leader)"], "wh-681": ["Louisiana"],
+    "wh-683": ["Botany", "Myth"], "wh-684": ["United_States"], "wh-691": ["Vizier_(Ancient_Egypt)", "Palatine_Hill", "Myth"], "wh-692": ["Austria"],
+    "wh-695": ["Uzbekistan", "Turkmenistan"], "wh-696": ["Uzbekistan", "Turkmenistan"], "wh-697": ["Oiran"], "wh-699": ["Chōnin"],
+    "wh-700": ["Uzbekistan"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the

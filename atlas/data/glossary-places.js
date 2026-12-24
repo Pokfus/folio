@@ -6,7 +6,7 @@
    the year of a state's or people's greatest extent (0 = today), the zoom (0 = the locator's default), and for a face its frame [west, south, east, north],
    which the window fits (2026-12-10; the zoom is then only a fallback). Terms do not contribute to the Personal Atlas
    (Q-P3 c); every number is read off a registry row or history.bin, whose headers carry the sources, so `sources` above is empty. */
-window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"866cb17778dfa886","counts":{"terms":1831,"points":1595,"countries":236,"windows":2935,"faces":463,"years":121},"ids":{
+window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"67be4c1be393d757","counts":{"terms":1831,"points":1595,"countries":236,"windows":2936,"faces":463,"years":121},"ids":{
 "Abae":"pl:q304823",
 "Abidjan":"city:1159151439",
 "Abu_Dhabi":"city:1159150565",
@@ -4390,6 +4390,7 @@ window.ATLAS_GLOSSARY_PLACES = {"format":2,"digest":"866cb17778dfa886","counts":
 "Temple_of_Kom_Ombo":[32.95,24.467,"coord",0,0,0],
 "Temple_of_Seti_I_(Abydos)":[31.919,26.185,"coord",0,0,0],
 "Temples_of_Wadi_es-Sebua":[32.545,22.793,"coord",0,0,0],
+"Templo_Mayor":[-99.133,19.433,"coord",0,0,0],
 "Tennessee":[-86.341,35.751,"admin1","adm1:usa:us-tn",0,9.76,-90.313,34.984,-81.659,36.69],
 "Tennessee_River":[-88.565,37.067,"coord",0,0,0],
 "Tenochtitlan":[-99.131,19.435,"city",0,0,0],
