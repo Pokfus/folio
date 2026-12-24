@@ -906,7 +906,9 @@
     "gr-883": ["Earth", "Nature_(journal)", "God", "Life_(biology)", "Italy"],
     "gr-884": ["Earth", "Life_(biology)"],
     "gr-885": ["Earth", "Titan_(moon)", "God"],
-    "gr-849": ["Pharos_(island)"],
+    "gr-849": ["Pharos_(island)", "Lucius_Aemilius_Paullus_Macedonicus"],
+    "gr-847": ["Historiē"],
+    "gr-848": ["Achaeans"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
