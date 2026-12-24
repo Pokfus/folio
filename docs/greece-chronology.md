@@ -981,7 +981,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | murder of Parmenion: Killers’ fate | 325 BCE, Cleander and Sitalces executed for misrule | Arrian, The Anabasis of Alexander 3.26 and 6.27, trans. E. J. Chinnock (London:… (`gr-732`) |
 | Cleitus the Black: Promoted | 330 BCE, to share command of the Companion cavalry | Arrian, The Anabasis of Alexander 1.15, 3.27 and 4.8–9, trans. E. J. Chinnock… (`gr-733`) |
 | Cleitus the Black: Death | Autumn 328 BCE, killed by Alexander | Quintus Curtius, History of Alexander 8.1–2, trans. John C. Rolfe, Loeb Classical… (`gr-733`) |
-| Pages' Conspiracy: Date | 327 BCE, probably in late spring | Lara O’Sullivan, “Court Intrigue and the Death of Callisthenes,” Greek, Roman, and… (`gr-734`) |
+| Pages' Conspiracy: Date | 327 BCE, probably in spring | Lara O’Sullivan, “Court Intrigue and the Death of Callisthenes,” Greek, Roman, and… (`gr-734`) |
 | Callisthenes: Birth | Date unknown, perhaps about 370 BCE | Marie Louise Chaumont, “Callisthenes,” Encyclopaedia Iranica IV, no. 7 (1990):… (`gr-735`) |
 | Callisthenes: Went east | 334 BCE, to write the history of the campaign | Marie Louise Chaumont, “Callisthenes,” Encyclopaedia Iranica IV, no. 7 (1990):… (`gr-735`) |
 | Callisthenes: Arrest | 327 BCE, after the Pages’ Conspiracy | Lara O’Sullivan, “Court Intrigue and the Death of Callisthenes,” Greek, Roman, and… (`gr-735`) |
@@ -1020,7 +1020,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Diadochi: Regent murdered | Perdiccas, 321 or 320 BCE | Diodorus Siculus, Library of History 18.1–4, 18.36 and 18.48, trans. Russel M.… (`gr-751`) |
 | Diadochi: First new king | Antigonus, 306 BCE | Erich S. Gruen, “The Coronation of the Diadochi,” Karanos 1 (2018): 109–119,… (`gr-751`) |
 | Diadochi: Last battle | Corupedium, February 281 BCE | Justin, Epitome of the Philippic History of Pompeius Trogus 17.1–2, trans. J. S.… (`gr-751`) |
-| Partition of Babylon: Date | Summer 323 BCE, after Alexander’s death in June | Diodorus Siculus, Library of History 18.2–4, trans. Russel M. Geer, ToposText,… (`gr-752`) |
+| Partition of Babylon: Date | Summer 323 BCE, after Alexander’s death in June | Diodorus Siculus, Library of History 18.2–4 and 18.16, trans. Russel M. Geer,… (`gr-752`) |
 | Perdiccas: Made regent | Summer 323 BCE | Diodorus Siculus, Library of History 17.117, 18.2–4, 18.16 and 18.22–36, trans. C.… (`gr-753`) |
 | Perdiccas: Death | Summer 321 or 320 BCE | Diodorus Siculus, Library of History 17.117, 18.2–4, 18.16 and 18.22–36, trans. C.… (`gr-753`) |
 | Antipater: Birth | Perhaps 399 BCE; not securely known | “Antipater,” Suda On Line, alpha 2703,… (`gr-754`) |
@@ -1065,7 +1065,7 @@ means the same year, and the cards that cite such a source keep its form (`gr-28
 | Seleucus I Nicator: Birth | c. 358 – 354 BCE | Appian, The Syrian Wars 53–64, in The Foreign Wars, trans. Horace White (New York:… (`gr-768`) |
 | Seleucus I Nicator: Retook Babylon | 312 or spring 311 BCE; in control by May 311 | Boris Chrubasik and Kathryn Stevens, “The Seleucid Era and Early Hellenistic… (`gr-768`) |
 | Seleucus I Nicator: King | c. 305 BCE | Boris Chrubasik and Kathryn Stevens, “The Seleucid Era and Early Hellenistic… (`gr-768`) |
-| Seleucus I Nicator: Ipsus | 301 BCE, won all Syria | Bram Fauconnier, “Ex Occidente Imperium: Alexander the Great and the Rise of the… (`gr-768`) |
+| Seleucus I Nicator: Ipsus | 301 BCE, won northern Syria | Bram Fauconnier, “Ex Occidente Imperium: Alexander the Great and the Rise of the… (`gr-768`) |
 | Seleucus I Nicator: Death | c. September 281 BCE | Appian, The Syrian Wars 53–64, in The Foreign Wars, trans. Horace White (New York:… (`gr-768`) |
 | Seleucid Empire: Founded | 312 or 311 BCE, by its own calendar | Boris Chrubasik and Kathryn Stevens, “The Seleucid Era and Early Hellenistic… (`gr-769`) |
 | Seleucid Empire: Chief cities | Seleucia, and Antioch from about 300 BCE | Rolf Strootman, “Seleucid Empire,” Encyclopaedia Iranica, published 16 April 2015,… (`gr-769`) |
