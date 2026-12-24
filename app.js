@@ -979,6 +979,8 @@
     "gr-919": ["Ear"], "gr-920": ["Spoke", "Battle_of_Heraclea"],
     "gr-922": ["Megara"], "gr-928": ["Council", "Fugitive_slaves_in_the_United_States"], "gr-930": ["Pain"],
     "gr-937": ["Aratus_of_Sicyon"], "gr-938": ["Truth", "Human_eye"],
+    "gr-941": ["Alcmaeon_of_Croton"], "gr-942": ["Paris"], "gr-943": ["Starets"], "gr-944": ["Sound"],
+    "gr-948": ["Symposium"], "gr-950": ["Battle_of_Telamon", "Sense"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
