@@ -819,11 +819,11 @@ Filled batch by batch, from the source each row names.
 | Berlin Conference: opened / Act signed | 15 November 1884 / 26 February 1885 CE | Long and Schulz; Hertslet (`wh-828`) |
 | Congo Free State: existed | 1 July 1885 – 15 November 1908 CE | Keith (`wh-829`) |
 | Cecil Rhodes: born / Cape premier / died | 5 July 1853 / 17 July 1890 – January 1896 / 26 March 1902 CE | Williams; Stead (`wh-830`) |
-| Anglo-Zulu War: main fighting / ultimatum / partition | 11 January – 4 July 1879 / 11 December 1878 / September 1879 CE | Colenso; South African History Online (`wh-831`) |
-| Second Boer War: fought | 11 October 1899 – 31 May 1902 CE | Pretorius (`wh-832`) |
-| Battle of Adwa: fought / Ethiopian date | 1 March 1896 / 23 Yekatit 1888 CE | Sohier (Geneva museum text) (`wh-833`) |
-| Herero and Nama genocide: committed / German statement | 1904 – 1908 / 28 May 2021 CE (the order 2 October, withdrawn 9 December 1904) | the German Foreign Office; the Bundestag research service (`wh-834`) |
-| Maji Maji Rebellion: fought | July 1905 – August 1907 CE | Wright (`wh-835`) |
+| Anglo-Zulu War: ultimatum / invasion to Ulundi / king captured | 11 December 1878 / 11 January – 4 July 1879 / 28 August 1879 CE | Colenso; National Army Museum; South African History Online (`wh-831`) |
+| Second Boer War: fought / Pretoria taken | 11 October 1899 – 31 May 1902 / 5 June 1900 CE | Pretorius; the peace treaty (`wh-832`) |
+| Battle of Adwa: treaty of Wuchale / battle / peace | 2 May 1889 / 1 March 1896 / 26 October 1896 CE | Hertslet; Davis (`wh-833`) |
+| Herero and Nama genocide: years / rising / Waterberg / order / Nama rise / order withdrawn / war declared over / German statement | 1904–1908 / 12 January 1904 / 11 August 1904 / 2 October 1904 / 3 October 1904 / 9 December 1904 / 31 March 1907 / 28 May 2021 CE | Gewald; Graf; Bundestag WD; South African History Online (`wh-834`) |
+| Maji Maji Rebellion: outbreak / Kinjikitile hanged / Mahenge / end | late July 1905 / 4 August 1905 / 30 August 1905 / August 1907 CE | Wright; Götzen (`wh-835`) |
 | Battle of Plassey: fought | 23 June 1757 CE | National Army Museum (`wh-836`) |
 | British Raj: proclamation / Empress of India / dominions | 1 November 1858 / 1 January 1877 / 15 August 1947 CE | Keith; Library of Congress (`wh-837`) |
 | Indian Rebellion of 1857: began / Delhi retaken / Gwalior retaken | 10 May 1857 / 14 – 21 September 1857 / 19 June 1858 CE | National Army Museum (`wh-838`) |
@@ -1784,9 +1784,9 @@ wh-827: 10.8; 1876; 90.4; 1900; 1880; 1914; 15; 1884; 26; 1885; 1; 1896
 wh-828: 15; 1884; 26; 1885
 wh-829: 1; 1885; 15; 1908
 wh-830: 5; 1853; 1888; 17; 1890; 1896; 26; 1902
-wh-831: 11; 1879; 22; 1,300; 4
-wh-832: 11; 1899; 31; 1902; 22,000
-wh-833: 1; 1896; 100,000; 18,000; 20,000
+wh-831: 11; 1878; 22; 1879; 1,300; 4
+wh-832: 11; 1899; 31; 1902; 22,000; 28,000; 20,000
+wh-833: 2; 1889; 1; 1896; 26; 4,000 – 6,000; 5,600
 wh-834: 1904; 1908; 2; 28; 2021; 80; 50
 wh-835: 1905; 1907; 75,000; 300,000
 wh-836: 23; 1757; 3,000; 50,000
