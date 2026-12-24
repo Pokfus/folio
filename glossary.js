@@ -24890,7 +24890,9 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Christian_right": "1970s–present",
 "Culture_war": "1991–present",
 "Incorporation_of_the_Bill_of_Rights": "1897–present",
-"Reaganomics": "1981–1989"
+"Reaganomics": "1981–1989",
+"Rust_Belt": "1982",
+"War_on_drugs": "1971–present"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
