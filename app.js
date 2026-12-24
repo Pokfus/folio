@@ -959,10 +959,10 @@
     "gr-844": ["Pyrrhus_of_Epirus"],
     "gr-842": ["Atom"],
     "gr-843": ["Basilides"],
-    "gr-867": ["Achaea_(Roman_province)"],
-    "gr-868": ["Marcus_Licinius_Crassus"],
-    "gr-869": ["Battle_of_Chaeronea", "Achaea_(Roman_province)", "Social_War_(91–87_BCE)"],
-    "gr-870": ["Philo_of_Byzantium", "Philo_of_Alexandria", "Siege_of_Athens_(404_BCE)", "Battle_of_Chaeronea", "Archelaus_of_Macedon", "Philodemus"],
+    "gr-867": ["Achaea_(Roman_province)", "Wolf", "Marius_and_Sulla"],
+    "gr-868": ["Marcus_Licinius_Crassus", "Licinius"],
+    "gr-869": ["Battle_of_Chaeronea", "Achaea_(Roman_province)", "Social_War_(91–87_BCE)", "Licinius", "Marius_and_Sulla"],
+    "gr-870": ["Philo_of_Byzantium", "Philo_of_Alexandria", "Siege_of_Athens_(404_BCE)", "Battle_of_Chaeronea", "Archelaus_of_Macedon", "Philodemus", "Marius_and_Sulla"],
   };
   /* …and the Ancient Rome full audit's wrong senses (2026-12-20, on request; docs/full-audits/rm-full-audit.md §3), in a table of their own for
      the same reason. Each entry names the key the card must not open: another collection's term matched by an ordinary word (townspeople →
