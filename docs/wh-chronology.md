@@ -629,7 +629,7 @@ Filled batch by batch, from the source each row names.
 | Henry VIII: born / reigned / Defender of the Faith / supreme head / died | 28 June 1491 / April 1509 – 28 January 1547 / 11 October 1521 / 1534 / 28 January 1547 CE (Julian) | royal.uk; Westminster Abbey; British Library (`wh-641`) |
 | Counter-Reformation: Cisneros’s reforms / Roman Inquisition / Council of Trent / first Roman Index | from 1495 / July 1542 / 13 December 1545 – 4 December 1563 / 1559 CE | Cesareo; Tedeschi; Minnich; De Bujanda (`wh-642`, `undatable`) |
 | Jesuits: Montmartre vow / papal approval / suppressed / restored | 15 August 1534 / 27 September 1540 / 21 July 1773 / 7 August 1814 CE | New Catholic Encyclopedia; Boston College; Formula of the Institute (`wh-643`; `wh-642` is `undatable`) |
-| Wars of religion: Germany / France / Netherlands (conventions) | 1546 – 1555 / 1562 – 1598 / 1568 – 1648 CE | Ridenhour; Holt; Harreld (`wh-644`) |
+| Wars of religion: Germany / France / Netherlands / Thirty Years’ War (conventions) | 1546 – 1555 / 1562 – 1598 / 1568 – 1648 / 1618 – 1648 CE | Ridenhour; Holt; Harreld; Asch (`wh-644`) |
 | St Bartholomew’s Day massacre: royal wedding / Coligny shot / massacre begins | 18 / 22 / 24 August 1572 CE | Diefendorf; Holt; Fernandez (`wh-645`) |
 | Thirty Years’ War: began / White Mountain / Edict of Restitution / Sweden lands / Magdeburg / Lützen / treaties signed | 23 May 1618 / 8 November 1620 / 6 March 1629 / July 1630 / May 1631 / 16 November 1632 / 24 October 1648 CE | Wilson; German History in Documents; Gale Encyclopedia (`wh-646`) |
 | Peace of Westphalia: talks set for / Spanish–Dutch peace sworn / benchmark date for religion / signed | 1 (O.S.) or 11 (N.S.) July 1643 / 15 May 1648 / 1 January 1624 / 14 (O.S.) or 24 (N.S.) October 1648 CE | German History in Documents; Rijksmuseum (`wh-647`) |
@@ -1562,7 +1562,7 @@ wh-640: 1533; 1534; 1536; 1549; 1552; 1553; 1558; 1559
 wh-641: 1491; 1509; 1521; 1534; 1547
 wh-642: 1495; 1542; 1545; 1563; 1559
 wh-643: 1534; 1540; 1773; 1814
-wh-644: 1546; 1555; 1562; 1598; 1568; 1648
+wh-644: 1546; 1555; 1562; 1598; 1568; 1648; 1618
 wh-645: 1572; 5,000; 10,000
 wh-646: 1618; 1620; 1629; 1630; 1631; 1632; 1634; 1648
 wh-647: 1624; 1643; 1648
