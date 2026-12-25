@@ -150,6 +150,9 @@ const imgKey = (src) => {
   // The Berlin coin cabinet serves every coin as vs_org.jpg / rs_org.jpg: the image number and side are the name.
   const mk = /^https:\/\/ikmk\.smb\.museum\/mk-edit\/images\/(.+?)(?:\?|$)/.exec(src);
   if (mk) return "ikmk/" + mk[1].toLowerCase();
+  // Europeana thumbnails and the Berlin Wall collection keep the picture's name in the query.
+  const qk = /^https:\/\/(?:api\.europeana\.eu|sammlung\.stiftung-berliner-mauer\.de)\/[^?]*\?(?:.*&)?(?:uri|id)=([^&]+)/.exec(src);
+  if (qk) return qk[1].toLowerCase();
   const seg = String(src).split("?")[0].split("/");
   if (seg.length > 5 && /^default\.\w+$/.test(seg[seg.length - 1])) return seg[seg.length - 5].toLowerCase();
   const name = /wikimedia\.org\/.*\/thumb\//.test(src) && seg.length > 1 ? seg[seg.length - 2] : seg[seg.length - 1];
