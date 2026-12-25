@@ -1904,7 +1904,7 @@ wh-918: 1 September; 6 October 1939; 17 September 1939; 10,600; 70,000
 wh-919: October 1938; 1940; December 1941
 wh-920: 10 May; 25 June 1940; 22 June 1940; 27,000; 50,000; 92,000; 100,000
 wh-921: 26 May; 4 June 1940; 338,226
-wh-922: 10 July; 31 October 1940; 449; 1,636
+wh-922: 10 July; 31 October 1940; 449; 1,733; 915
 wh-923: 7 September 1940; 14; 10; 11 May 1941; 43,685
 wh-924: 22 June 1941; 5 December
 wh-925: 8 September 1941; 27 January 1944; 872; 632,253; 1 million
