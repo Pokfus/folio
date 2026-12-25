@@ -1472,13 +1472,15 @@
     "ru-005": ["State_of_Palestine"], "ru-013": ["Achaemenid_army"], "ru-015": ["Chōnin"], "ru-017": ["Rashid"], "ru-023": ["Slovenia"],
     "ru-024": ["Starets"], "ru-025": ["Greek_altar"], "ru-027": ["Water"], "ru-029": ["Chōnin", "Water"], "ru-030": ["Water"],
     "ru-031": ["Academy"], "ru-032": ["Chōnin"], "ru-039": ["Slovenia"], "ru-040": ["Chōnin"], "ru-046": ["Chōnin", "Siege_of_Kiev_(1240)"],
-    "ru-055": ["Water"], "ru-056": ["Starets"], "ru-057": ["Sviatoslav_I", "Council"], "ru-058": ["Water"], "ru-059": ["Greek_altar"],
-    "ru-061": ["Cell_(biology)"], "ru-062": ["Water"], "ru-064": ["Hadrian"], "ru-066": ["Starets", "Council"],
+    "ru-055": ["Water"], "ru-056": ["Starets"], "ru-057": ["Sviatoslav_I", "Council", "Igor_of_Kiev"], "ru-058": ["Water"],
+    "ru-059": ["Greek_altar"], "ru-061": ["Cell_(biology)"], "ru-062": ["Water"], "ru-064": ["Hadrian"], "ru-066": ["Starets", "Council"],
     "ru-070": ["Starets", "Igor_of_Kiev", "Sviatoslav_I"],
     "ru-071": ["Igor_of_Kiev", "Oleg_the_Wise", "Sviatoslav_I", "Yaroslav_the_Wise", "Council"], "ru-072": ["American_bison", "Warren_Hastings"],
     "ru-075": ["Oleg_the_Wise", "Sviatoslav_I"], "ru-076": ["Chōnin"], "ru-077": ["Chōnin", "Council"], "ru-079": ["Yaroslav_the_Wise"],
     "ru-081": ["Chōnin"], "ru-082": ["Starets"], "ru-083": ["Yaroslav_the_Wise"], "ru-084": ["Chōnin"],
-    "ru-085": ["Igor_of_Kiev", "Oleg_the_Wise", "Sviatoslav_I"],
+    "ru-085": ["Igor_of_Kiev", "Oleg_the_Wise", "Sviatoslav_I"], "ru-086": ["Yaroslav_the_Wise", "Igor_of_Kiev"],
+    "ru-089": ["Battle_of_Dyrrhachium"], "ru-093": ["Rashid"], "ru-094": ["Yaroslav_the_Wise"], "ru-096": ["Rashid", "Historiē"],
+    "ru-097": ["Yaroslav_the_Wise", "Chōnin"], "ru-098": ["Rashid"], "ru-100": ["Chōnin"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
