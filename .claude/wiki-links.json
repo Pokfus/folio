@@ -31048,52 +31048,58 @@
    "status": "ok"
   },
   "ru-021": {
-   "answer": "Proto-Slavic",
-   "title": "Proto-Slavic language",
-   "url": "https://en.wikipedia.org/wiki/Proto-Slavic_language",
+   "answer": "Slavs",
+   "title": "Slavs",
+   "url": "https://en.wikipedia.org/wiki/Slavs",
    "via": "glossary",
    "status": "redirect-variant",
-   "from": "Proto-Slavic"
+   "from": "Proto-Slavic",
+   "manual": true
   },
   "ru-022": {
-   "answer": "Sclaveni",
-   "title": "Sclaveni",
-   "url": "https://en.wikipedia.org/wiki/Sclaveni",
+   "answer": "Slavic migrations",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-023": {
    "answer": "East Slavs",
    "title": "East Slavs",
    "url": "https://en.wikipedia.org/wiki/East_Slavs",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-024": {
    "answer": "Vyatichi",
    "title": "Vyatichi",
    "url": "https://en.wikipedia.org/wiki/Vyatichi",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-025": {
    "answer": "Slavic paganism",
    "title": "Slavic paganism",
    "url": "https://en.wikipedia.org/wiki/Slavic_paganism",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-026": {
    "answer": "Perun",
    "title": "Perun",
    "url": "https://en.wikipedia.org/wiki/Perun",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-027": {
    "answer": "Merya",
-   "title": null,
-   "url": null,
+   "title": "Merya people",
+   "url": "https://en.wikipedia.org/wiki/Merya_people",
    "via": null,
    "status": "disambiguation",
    "from": "Merya",
@@ -31101,28 +31107,32 @@
     "Merya people",
     "Merya language",
     "Merya (Tanzanian ward)"
-   ]
+   ],
+   "manual": true
   },
   "ru-028": {
    "answer": "Balts",
    "title": "Balts",
    "url": "https://en.wikipedia.org/wiki/Balts",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-029": {
    "answer": "Varangians",
    "title": "Varangians",
    "url": "https://en.wikipedia.org/wiki/Varangians",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-030": {
    "answer": "Rus' people",
    "title": "Rus' people",
    "url": "https://en.wikipedia.org/wiki/Rus'_people",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-031": {
    "answer": "Normanist controversy",

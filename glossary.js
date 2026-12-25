@@ -16725,7 +16725,8 @@ window.GLOSSARY = {
 "Ancient_Egyptian_tools": "",
 "Ancient_Egyptian_shipbuilding": "",
 "Glassmaking": "",
-"Khazar_conversion_to_Judaism": ""
+"Khazar_conversion_to_Judaism": "",
+"Slavic_migrations": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -18984,24 +18985,24 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Atil": "8th – 10th centuries CE",
 "Pechenegs": "9th – 11th centuries CE",
 "Balts": "from the 1st century CE",
-"East_Slavs": "from the 6th century CE",
-"Merya": "4th – 12th centuries CE",
+"East_Slavs": "from the 7th century CE",
+"Merya": "attested 859 – 907 CE",
 "Perun": "attested 907 – 988 CE",
 "Proto-Slavic": "to c. 500 – 600 CE",
-"Rus'_people": "9th – 11th centuries CE",
+"Rus'_people": "9th – 11th centuries",
 "Sclaveni": "6th – 7th centuries CE",
-"Slavic_paganism": "to c. 1000 CE",
-"Varangians": "9th – 11th centuries CE",
-"Vyatichi": "9th – 12th centuries CE",
+"Slavic_paganism": "to 1168",
+"Varangians": "9th – 11th centuries",
+"Vyatichi": "8th – 12th centuries",
 "Calling_of_the_Varangians": "862 CE, by the chronicle",
 "Gnyozdovo": "9th – 11th century CE",
 "Normanist_controversy": "18th – 21st century CE",
 "Primary_Chronicle": "1110s",
-"Route_from_the_Varangians_to_the_Greeks": "9th – 11th century CE",
+"Route_from_the_Varangians_to_the_Greeks": "9th – early 13th century CE",
 "Rurik": "d. 879 CE, by the chronicle",
-"Staraya_Ladoga": "8th – 11th century CE",
+"Staraya_Ladoga": "8th century CE – present",
 "Veliky_Novgorod": "9th century CE onwards",
-"Volga_trade_route": "9th – 10th century CE",
+"Volga_trade_route": "c. 800 – 12th century CE",
 "Askold_and_Dir": "c. 862 – 882 CE",
 "De_Ceremoniis": "mid-10th century CE",
 "Igor_of_Kiev": "c. 913 – 945 CE",
@@ -24923,7 +24924,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Moscow_Mathematical_Papyrus": "c. 1850 BCE",
 "Bosporan_Kingdom": "c. 480 BCE – 4th century CE",
 "Kurgan": "c. 4500 BCE – 13th century CE",
-"Khazar_conversion_to_Judaism": "c. 740 – 861 CE, disputed"
+"Khazar_conversion_to_Judaism": "c. 740 – 861 CE, disputed",
+"Slavic_migrations": "6th – 8th centuries CE"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -27389,23 +27391,23 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Magyars": ["Magyar"],
 "Pechenegs": ["Pecheneg","Patzinaks","Patzinak"],
 "Balts": ["Baltic peoples","Balt"],
-"East_Slavs": ["East Slavic","East Slav"],
+"East_Slavs": ["East Slavic","East Slav","Eastern Slavs","East Slavic tribes"],
 "Merya": ["Merens","Merya people"],
 "Perun": ["Perunu"],
 "Proto-Slavic": ["Common Slavic"],
 "Rus'_people": ["Rhos"],
 "Sclaveni": ["Sclavenes","Sklaveni","Sclavene"],
-"Slavic_paganism": ["Slavic religion","Slavic pagan"],
+"Slavic_paganism": ["Slavic religion","Slavic pagan","Slavic mythology","Slavic gods"],
 "Varangians": ["Varangian"],
-"Vyatichi": ["Viatichi","Vyatich"],
+"Vyatichi": ["Viatichi","Vyatich","Vyatichians"],
 "Calling_of_the_Varangians": ["invitation of the Varangians"],
-"Gnyozdovo": ["Gnezdovo"],
-"Normanist_controversy": ["Normanist theory","Normanism","anti-Normanism","Norman theory"],
+"Gnyozdovo": ["Gnezdovo","Gnyozdovo"],
+"Normanist_controversy": ["Normanist theory","Normanism","anti-Normanism","Norman theory","Normanist controversy"],
 "Primary_Chronicle": ["Tale of Bygone Years","Povest' vremennykh let"],
-"Route_from_the_Varangians_to_the_Greeks": ["trade route from the Varangians to the Greeks","Varangian route to the Greeks"],
-"Staraya_Ladoga": ["Aldeigjuborg","Aldeigja","Old Ladoga"],
+"Route_from_the_Varangians_to_the_Greeks": ["trade route from the Varangians to the Greeks","Varangian route to the Greeks","Varangian route","Route from the Varangians to the Greeks"],
+"Staraya_Ladoga": ["Aldeigjuborg","Aldeigja","Old Ladoga","Staraya Ladoga"],
 "Veliky_Novgorod": ["Novgorod","Novgorod the Great","Hólmgarðr","Holmgard"],
-"Volga_trade_route": ["Volga route"],
+"Volga_trade_route": ["Volga route","Volga trade route"],
 "Askold_and_Dir": ["Askold"],
 "De_Ceremoniis": ["De cerimoniis","Book of Ceremonies","De cerimoniis aulae Byzantinae"],
 "Igor_of_Kiev": ["Igor","Igor of Kyiv","Ingor"],
@@ -36539,7 +36541,9 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Ancient_Egyptian_tools": ["ancient Egyptian tools","Egyptian tools","Egyptian tool"],
 "Ancient_Egyptian_shipbuilding": ["Egyptian shipbuilding","ancient Egyptian boatbuilding","ancient Egyptian ships"],
 "Glassmaking": ["glass production","glass making"],
-"Khazar_conversion_to_Judaism": ["Khazar conversion to Judaism","Conversion of the Khazars"]
+"Khazar_conversion_to_Judaism": ["Khazar conversion to Judaism","Conversion of the Khazars"],
+"Slavs": ["Slav","Slavic peoples","early Slavs"],
+"Slavic_migrations": ["Slavic migration","migrations of the Slavs","Slavic expansion"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -53626,7 +53630,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Ancient_Egyptian_tools": ["egypt","technology","tool","craft"],
 "Ancient_Egyptian_shipbuilding": ["practice","technology","egypt"],
 "Glassmaking": ["practice","technology","craft"],
-"Khazar_conversion_to_Judaism": ["event","history","religion","judaism"]
+"Khazar_conversion_to_Judaism": ["event","history","religion","judaism"],
+"Slavic_migrations": ["event","history","migration","genetics","europe"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
