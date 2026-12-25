@@ -937,10 +937,11 @@ Filled batch by batch, from the source each row names.
 | Displaced persons: estimate / returned / International Refugee Organization / emigrated | May 1945 / September 1945 / July 1947 / end of 1951 CE | the Arolsen Archives (`wh-943`) |
 | United Nations: Charter signed / in force / 193rd member | 26 June 1945 / 24 October 1945 / 2011 CE | the UN San Francisco and membership pages (`wh-944`) |
 | Universal Declaration of Human Rights: adopted / two covenants adopted / in force | 10 December 1948 / 1966 / 1976 CE | the General Assembly record A/PV.183; Harvard working paper RWP09-024 (`wh-945`) |
-| Cold War: State Department span / Orwell's essay / Bush's declaration | 1947 – 1989 / 19 October 1945 / 25 December 1991 CE | the State Department; Orwell Foundation; American Presidency Project (`wh-946`); the card says historians date it differently |
-| Truman Doctrine: announced / Senate vote / House vote / signed | 12 March 1947 / 22 April 1947 / 9 May 1947 / 22 May 1947 CE | Truman's address; FRUS (`wh-948`) |
-| Marshall Plan: proposed / Act signed | 5 June 1947 / 3 April 1948 CE | the Marshall Foundation (`wh-949`) |
-| Berlin Blockade: blockade / airlift / Western currency | 24 June 1948 – 12 May 1949 / 26 June 1948 – 30 September 1949 / 20 June 1948 CE | Miller; the four-power communiqué, FRUS (`wh-950`) |
+| Cold War: phrase in Orwell / customary start / customary end / Bush’s declaration | 19 October 1945 / 1947 / 1991 / 25 December 1991 CE | Orwell Foundation; Menand 2023; American Presidency Project (`wh-946`); other spans start in 1917 or 1945 or end in 1989 |
+| Iron Curtain: Snowden’s use / Churchill’s telegram / Fulton speech / Hungary opens its border | 1920 / 12 May 1945 / 5 March 1946 / 11 September 1989 CE | Haerpfer; <i>FRUS</i>; Churchill Society; National Security Archive (`wh-947`) |
+| Truman Doctrine: announced / law signed / Stalin tells the Yugoslavs to end the Greek rising | 12 March 1947 / 22 May 1947 / February 1948 CE | Truman’s address; Public Law 75; Horncastle 2016 (`wh-948`) |
+| Marshall Plan: proposed / Act signed / agency closed / last funds | 5 June 1947 / 3 April 1948 / end of 1951 / 30 June 1952 CE | Marshall’s speech; Public Law 472; CRS R45079 (`wh-949`) |
+| Berlin Blockade: blockade / airlift / Western currency | 24 June 1948 – 12 May 1949 / 26 June 1948 – 30 September 1949 / 20 June 1948 CE | Miller 1998; the four-power communiqué, FRUS (`wh-950`) |
 | NATO: signed / in force | 4 April 1949 / 24 August 1949 CE | the North Atlantic Treaty; Truman's address (`wh-951`) |
 | Warsaw Pact: signed / military cooperation ended / protocol signed | 14 May 1955 / 25 February 1991 / 1 July 1991 CE | the treaty; Czarnecka; the protocol (`wh-952`); the protocol took effect in 1993 by one page |
 | Chinese Communist Revolution (the party's account) | 1921 – 1949 CE | the 1981 resolution (`wh-953`) |
@@ -1921,11 +1922,11 @@ wh-942: 8 August 1945; 20 November 1945 – 1 October 1946; 16 October 1946; 11 
 wh-943: May 1945; September 1945; February 1946; July 1947; 1948; 1951
 wh-944: 26 June 1945; 24 October 1945; 1960; 1971; 1994; 1995; 2011
 wh-945: 10 December 1948; 1966; 1976
-wh-946: 19; 1945; 1947; 1989; 25; 1991
-wh-947: 1920; 5; 1946; 13; 1961; 11; 1989
-wh-948: 12; 1947; 22; 400
-wh-949: 5; 1947; 3; 1948; 12; 13.3; 16
-wh-950: 24; 1948; 12; 1949; 26; 30; 2.3; 45
+wh-946: 19 October 1945; 1947; 1991; 25 December 1991
+wh-947: 1920; 5 March 1946; 11 September 1989
+wh-948: 12 March 1947; 22 May 1947
+wh-949: 5 June 1947; 3 April 1948; end of 1951; 1952
+wh-950: 24 June 1948; 12 May 1949; 26 June 1948; 30 September 1949
 wh-951: 4; 1949; 24; 2001; 12
 wh-952: 14; 1955; 25; 1991; 1
 wh-953: 1921; 1949; 1935; 1
