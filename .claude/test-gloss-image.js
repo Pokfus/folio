@@ -103,27 +103,33 @@ async function openGlossEditor(page, base, key) {
      term look as though it ships no picture. */
   await page.goto(base + "#admin", { waitUntil: "load" });
   await page.reload({ waitUntil: "load" });
-  await page.waitForFunction(() => !!window.GLOSSARY);
-  await page.waitForTimeout(700);
-  await page.evaluate(() => {
-    const b = [...document.querySelectorAll("button")].find((x) => /^glossary$/i.test(x.textContent.trim()));
-    if (b) b.click();
-  });
-  await page.waitForTimeout(400);
+  const tab = page.locator('button[data-atab="glossary"]');
+  await tab.waitFor({ state: "attached", timeout: 120000 });
+  await tab.evaluate((b) => b.click());
+  await page.waitForFunction(() => !!document.querySelector("[data-gkey]"), null, { timeout: 120000 });
   /* A TERM THAT SHIPS NO PICTURE, deliberately.  Section 4 ends by asserting that clearing the URL
      drops the overlay delta ENTIRELY — which is what happens on a term with nothing shipped.  On a
      term that HAS a shipped picture the same gesture correctly writes a null tombstone instead (see
      `setGlossImageEdit`), so opening the first row in the list made the test's meaning depend on
      whether that row happened to have been illustrated yet. */
+  // On a cold load the eager keys arrive before the picture table. Opening a row requests
+  // glossExtra even when the idle preload has yet to start. An empty table cannot guide selection.
+  if (!key) {
+    await page.evaluate(() => {
+      if (!Object.keys(window.GLOSSARY_IMAGES || {}).length) document.querySelector("[data-gkey]").click();
+    });
+    await page.waitForFunction(() => Object.keys(window.GLOSSARY_IMAGES || {}).length > 0, null, { timeout: 120000 });
+  }
   await page.evaluate((want) => {
     const rows = [...document.querySelectorAll("[data-gkey]")];
     /* Reopening a NAMED term matters on the second call: by then the first call's edit is in
        GLOSSARY_IMAGES, so "the first term with no picture" is a different term. */
     const pick = want ? rows.find((r) => r.getAttribute("data-gkey") === want)
       : rows.find((r) => !(window.GLOSSARY_IMAGES || {})[r.getAttribute("data-gkey")]);
-    (pick || rows[0]).click();
+    if (!pick) throw new Error(want ? "Missing glossary row: " + want : "No unillustrated glossary row");
+    pick.click();
   }, key || null);
-  await page.waitForTimeout(400);
+  await page.locator('[data-gimgfield="src"]').waitFor({ state: "attached", timeout: 120000 });
 }
 
 (async () => {

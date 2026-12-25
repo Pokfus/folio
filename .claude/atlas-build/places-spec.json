@@ -10096,6 +10096,28 @@
     "via": "add-place"
    }
   },
+  "pl:q2037692": {
+   "name": "Shivta",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q2037692",
+   "at": [
+    34.63,
+    30.88
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Shivta",
+   "manual": true,
+   "reason": "The glossary term Shivta in the Negev.",
+   "evidence": {
+    "classes": [
+     "Q839954",
+     "Q1814183"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q2038886": {
    "name": "Abu Gorab",
    "kind": "site",
@@ -14650,6 +14672,30 @@
     "via": "add-place"
    }
   },
+  "pl:q3117102": {
+   "name": "Grotte Mandrin",
+   "kind": "site",
+   "sub": "cave",
+   "qid": "Q3117102",
+   "at": [
+    4.7714,
+    44.4696
+   ],
+   "within": "",
+   "aliases": [
+    "Mandrin cave"
+   ],
+   "wiki": "Mandrin Cave",
+   "manual": true,
+   "reason": "The glossary term Grotte Mandrin.",
+   "evidence": {
+    "classes": [
+     "Q35509",
+     "Q1149405"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q3117121": {
    "name": "Bruniquel Cave",
    "kind": "site",
@@ -16136,6 +16182,29 @@
    },
    "cards": 1
   },
+  "pl:q3708916": {
+   "name": "Dipylon Gate",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q3708916",
+   "at": [
+    23.719,
+    37.9786
+   ],
+   "within": "",
+   "aliases": [
+    "Dipylon"
+   ],
+   "wiki": "Dipylon",
+   "manual": true,
+   "reason": "The glossary term Dipylon Gate in the Kerameikos, Athens.",
+   "evidence": {
+    "classes": [
+     "Q839954"
+    ],
+    "via": "add-place"
+   }
+  },
   "pl:q371818": {
    "name": "Thirteen Factories",
    "kind": "town",
@@ -16540,6 +16609,27 @@
    "evidence": {
     "classes": [
      "Q35509"
+    ],
+    "via": "add-place"
+   }
+  },
+  "pl:q3820171": {
+   "name": "Choga Mami",
+   "kind": "site",
+   "sub": "site",
+   "qid": "Q3820171",
+   "at": [
+    45.45,
+    33.8833
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Choga Mami",
+   "manual": true,
+   "reason": "The glossary term Choga Mami.",
+   "evidence": {
+    "classes": [
+     "Q839954"
     ],
     "via": "add-place"
    }
@@ -21580,6 +21670,27 @@
     "km": 0
    },
    "cards": 1
+  },
+  "pl:q638763": {
+   "name": "Preseli Hills",
+   "kind": "range",
+   "sub": "",
+   "qid": "Q638763",
+   "at": [
+    -4.7736,
+    51.9467
+   ],
+   "within": "",
+   "aliases": [],
+   "wiki": "Preseli Mountains",
+   "manual": true,
+   "reason": "The glossary term Preseli Hills in Pembrokeshire.",
+   "evidence": {
+    "classes": [
+     "Q46831"
+    ],
+    "via": "add-place"
+   }
   },
   "pl:q6414": {
    "name": "Lake Garda",
