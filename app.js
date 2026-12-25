@@ -1474,8 +1474,8 @@
     "in-032": ["Red_Fort"], "in-037": ["Battle_of_Munda"], "in-044": ["Battle_of_Munda"], "in-045": ["Ghana"], "in-048": ["Porus", "Suda"],
     "in-049": ["Porus", "Suda", "Kabul"], "in-050": ["Princely_state", "Kabul"], "in-063": ["Taste"], "in-066": ["Princely_state", "Porus"],
     "in-070": ["Council"], "in-073": ["Greek_altar"], "in-075": ["Taste"], "in-076": ["Taste"], "in-083": ["Princely_state"],
-    "in-084": ["Princely_state", "Council"], "in-085": ["Princely_state"], "in-088": ["Council", "Sangha"], "in-091": ["Battle_of_Munda"],
-    "in-093": ["Wari_Empire"], "in-094": ["Wari_Empire"], "in-097": ["Symposium", "Jain_literature"], "in-098": ["Maya_civilisation"],
+    "in-084": ["Princely_state", "Council"], "in-085": ["Princely_state"], "in-088": ["Council", "Sangha"], "in-091": ["Battle_of_Munda", "Council", "Wooden_wall_oracle"], "in-092": ["Oiran"],
+    "in-093": ["Wari_Empire"], "in-094": ["Wari_Empire"], "in-096": ["Puranas"], "in-097": ["Symposium", "Jain_literature", "Historiē"], "in-098": ["Maya_civilisation"],
   };
   function glossOffList(id) {
     const ed = (id && ADMIN_EDITS.glossOff && ADMIN_EDITS.glossOff[id]) || [];
