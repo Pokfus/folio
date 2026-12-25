@@ -947,10 +947,11 @@ Filled batch by batch, from the source each row names.
 | Chinese Communist Revolution: party founded / Nanchang rising / all-out civil war / People’s Republic proclaimed | 1921 / 1 August 1927 / summer 1946 / 1 October 1949 CE | the 1981 resolution; Hsu 2012; Bjorge 2003; the proclamation (`wh-953`) |
 | Mao Zedong: born / party leader / People’s Republic proclaimed / died | 26 December 1893 / January 1935 / 1 October 1949 / 9 September 1976 CE | Wylie; the 1981 resolution; *Peking Review* 1976 (`wh-954`) |
 | Korean War: began / China enters / armistice | 25 June 1950 / 19 October 1950 / 27 July 1953 CE | Matray 2012; Li in Blaxland and others 2020; the Armistice Agreement (`wh-955`); 24 June in Washington |
-| Nuclear arms race: Soviet A-bomb / US thermonuclear test / FAS peak / INF signed | 29 August 1949 / 1 November 1952 / 1986 / 8 December 1987 CE | the Department of Energy history; FAS (`wh-956`) |
-| Hungarian Revolution: began / neutrality declared / Soviet attack | 23 October 1956 / 1 November 1956 / 4 November 1956 CE | the UN Special Committee; the cabinet minutes (`wh-958`) |
-| Berlin Wall: ordered / stood | 12 August 1961 / 13 August 1961 – 9 November 1989 CE | the Council of Ministers' resolution; the Berlin Wall Foundation (`wh-959`) |
-| Cuban Revolution: Moncada / landing / Batista fled / socialism (in Castro's speech) | 26 July 1953 / 2 December 1956 / 1 January 1959 / 1 May 1961 CE | Castro; Guevara; FRUS (`wh-960`) |
+| Nuclear arms race: Soviet A-bomb / US hydrogen bomb test / world peak / START I signed | 29 August 1949 / 1 November 1952 (local time; 31 October in Washington) / 1986 / 31 July 1991 CE | Grosche et al.; Carr, Los Alamos; FAS; FRUS 1989–92 (`wh-956`) |
+| Mutual assured destruction: “assured destruction” in McNamara’s memorandum / ABM Treaty | December 1963 / 26 May 1972 CE | Kunsman and Lawson, Sandia; Office of the Historian (`wh-957`) |
+| Hungarian Revolution: began / neutrality declared / Soviet attack / general fighting ended | 23 October 1956 / 1 November 1956 / 4 November 1956 / 11 November 1956 CE | the UN Special Committee; the cabinet minutes; Kramer (`wh-958`) |
+| Berlin Wall: stood | 13 August 1961 – 9 November 1989 CE | Haubold-Stolle and Klausmeier; Hertle (`wh-959`) |
+| Cuban Revolution: Moncada / landing / Batista fled | 26 July 1953 / 2 December 1956 / 1 January 1959 CE | FIU chronology; Guevara; FRUS (`wh-960`) |
 | Cuban Missile Crisis: Soviet warheads (National Security Archive) / photographed / US "thirteen days" / quarantine ended | 4 October – 1 December 1962 CE / 14 October 1962 CE / 16 – 28 October 1962 CE / 20 November 1962 CE | the Archive; FRUS; the Kennedy Library (`wh-961`); the Washington count, Moscow seven hours ahead |
 | Space Race (usual start) | 4 October 1957 CE | the State Department's Office of the Historian (`wh-962`) |
 | Apollo 11: launched / landed / first step / splashdown | 16 July 1969, 13:32 UTC / 20 July 1969, 20:17 UTC / 21 July 1969, 02:56 UTC / 24 July 1969, 16:50 UTC | the Mission Report; NASA (`wh-963`); 20 July on the report's Eastern clock |
@@ -1932,11 +1933,11 @@ wh-952: 14 May 1955; 20 – 21 August 1968; 1 July 1991; 8
 wh-953: 1 August 1927; 1946; 1 October 1949; 1.2 million
 wh-954: 26 December 1893; January 1935; 1 October 1949; 9 September 1976
 wh-955: 25 June 1950; 19 October 1950; 27 July 1953; 3 million
-wh-956: 29; 1949; 1; 1952; 70,300; 1986; 8; 1987
-wh-957: 1963; 1969; 26; 1972
-wh-958: 23; 1956; 1; 4; 2,500; 3,000
-wh-959: 13; 1961; 9; 1989; 155; 96; 140; 91
-wh-960: 26; 1953; 2; 1956; 1; 1959; 1961
+wh-956: 29 August 1949; 1 November 1952; 1986; 31 July 1991
+wh-957: December 1963; 26 May 1972
+wh-958: 23 October 1956; 1 November 1956; 4 November 1956; 11 November 1956
+wh-959: 13 August 1961; 9 November 1989
+wh-960: 26 July 1953; 2 December 1956; 1 January 1959
 wh-961: 4; 1; 1962; 16; 28; 22; 20
 wh-962: 4; 1957; 12; 1961; 20; 1969; 17; 1975
 wh-963: 16; 1969; 20; 24

@@ -19407,7 +19407,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Battle_of_Berlin": "1945",
 "Atomic_bombings_of_Hiroshima_and_Nagasaki": "1945",
 "Nuclear_arms_race": "1949–1991",
-"Mutual_assured_destruction": "1965–1991",
+"Mutual_assured_destruction": "December 1963",
 "Hungarian_Revolution_of_1956": "October – November 1956",
 "Berlin_Wall": "1961–1989",
 "Cuban_Revolution": "1953–1959",
