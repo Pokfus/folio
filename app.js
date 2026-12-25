@@ -1156,7 +1156,10 @@
     "wh-849": ["Plantations_in_the_American_South"], "wh-852": ["Historiē", "State_of_Palestine"], "wh-853": ["Botany"], "wh-854": ["Heka_(god)"],
     "wh-860": ["Barbarian"], "wh-864": ["Impressment"], "wh-869": ["Crystal", "Historiē"], "wh-872": ["Aztec_Empire", "Persia"],
     "wh-873": ["Apis_(deity)"], "wh-876": ["Tide"], "wh-879": ["Via_Sacra"], "wh-886": ["Georgetown,_Guyana"],
-    "wh-887": ["Consul"], "wh-888": ["Historiē"], "wh-890": ["Christian_right", "Federation"], "wh-899": ["Wrangel_Island"]
+    "wh-887": ["Consul"], "wh-888": ["Historiē"], "wh-890": ["Christian_right", "Federation"], "wh-899": ["Wrangel_Island"],
+    "wh-906": ["Montu"], "wh-908": ["Hyakushō_ikki"], "wh-911": ["Mixed_government"], "wh-914": ["Marriage_bar"], "wh-916": ["Eastern_Front_(World_War_I)", "Historiē", "Marco_Polo"],
+    "wh-920": ["Historiē"], "wh-922": ["Historiē", "Tide"], "wh-924": ["Montu"], "wh-925": ["Roman_censor"], "wh-927": ["Jingwei", "Marco_Polo"],
+    "wh-933": ["Tide", "Armour"], "wh-935": ["Tin"],
   };
   /* …and the United States audit's wrong senses (2026-12-21, on request; docs/full-audits/us-001-100.md), in a table of their own for the same
      reason: a place or thing that shares a word with another entry (Rabbit → European_rabbit in "Dancing Rabbit Creek", New Bern → Bern, the
