@@ -1917,15 +1917,15 @@ wh-937: 6 June 1944; 4,436
 wh-938: 16 December 1944; 28 January 1945; 19,276
 wh-939: 16 April; 2 May 1945; 30 April 1945; 350,000
 wh-940: 6 August 1945; 9 August 1945; 110,000; 210,000
-wh-941: 26 July 1945; 10 August 1945; 14 August 1945; 15 August 1945; 2 September 1945
-wh-942: 8 August 1945; 20 November 1945 – 1 October 1946; 16 October 1946; 11 December 1946; 1946 – 1949
-wh-943: May 1945; September 1945; February 1946; July 1947; 1948; 1951
-wh-944: 26 June 1945; 24 October 1945; 1960; 1971; 1994; 1995; 2011
+wh-941: 26 July 1945; 14 August 1945; 15 August 1945; 2 September 1945
+wh-942: 8 August 1945; 20 November 1945 – 1 October 1946; 1946 – 1949
+wh-943: May 1945; September 1945; July 1947; 1951
+wh-944: 26 June 1945; 24 October 1945; 2011
 wh-945: 10 December 1948; 1966; 1976
-wh-946: 19 October 1945; 1947; 1991; 25 December 1991
-wh-947: 1920; 5 March 1946; 11 September 1989
+wh-946: 19 October 1945; 1947; 1991
+wh-947: 5 March 1946; 11 September 1989
 wh-948: 12 March 1947; 22 May 1947
-wh-949: 5 June 1947; 3 April 1948; end of 1951; 1952
+wh-949: 5 June 1947; 3 April 1948; 1952
 wh-950: 24 June 1948; 12 May 1949; 26 June 1948; 30 September 1949
 wh-951: 4; 1949; 24; 2001; 12
 wh-952: 14; 1955; 25; 1991; 1
