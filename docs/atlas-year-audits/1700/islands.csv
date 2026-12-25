@@ -96,3 +96,210 @@ before,British Isles,-6.686,56.57175,73.06,england,pol:england
 before,Caribbean,-65.5585,18.08675,134.19,spanish_empire,pol:spanish_empire
 before,East Indies,119.00625,-8.2355,154.01,sultanate_of_bima,pol:sultanate_of_bima
 before,East Indies,123.6975,11.22925,113.61,spanish_empire,pol:spanish_empire
+after,British Isles,-6.07875,57.3615,62.08,scotland,pol:scotland
+after,British Isles,-6.1405,56.89225,30.26,scotland,pol:scotland
+after,Baltic,10.224,54.96075,86.29,denmark_norway,pol:denmark_norway
+after,Baltic,10.8935,57.25075,113.55,denmark_norway,pol:denmark_norway
+after,Baltic,11.07525,64.85875,75.3,denmark_norway,pol:denmark_norway
+after,East Indies,120.9065,5.72925,32.1,sultanate_of_sulu,pol:sultanate_of_sulu
+after,East Indies,120.28175,5.21325,30.88,sultanate_of_sulu,pol:sultanate_of_sulu
+after,East Indies,122.10475,14.822,92.73,spanish_overseas,pol:spanish_overseas
+after,Mediterranean,27.774,36.597,56.97,ottoman,pol:ottoman
+after,Mediterranean,27.302,36.42175,61.45,ottoman,pol:ottoman
+after,Mediterranean,26.0215,39.8395,37.4,ottoman,pol:ottoman
+after,Mediterranean,25.4655,40.459,181.11,ottoman,pol:ottoman
+after,Baltic,19.05675,57.91025,113.8,swedish_empire,pol:swedish_empire
+after,Baltic,21.343,63.32175,45.38,swedish_empire,pol:swedish_empire
+after,Baltic,21.1075,63.2905,162.26,swedish_empire,pol:swedish_empire
+after,British Isles,-2.89175,59.2755,47.76,scotland,pol:scotland
+after,British Isles,-2.99575,59.1335,47.5,scotland,pol:scotland
+after,Baltic,28.5655,60.311,47.11,swedish_empire,pol:swedish_empire
+after,Baltic,18.0065,62.689,53.5,swedish_empire,pol:swedish_empire
+after,Mediterranean,23.43175,39.147,47.97,ottoman,pol:ottoman
+after,Mediterranean,23.3345,40.1065,352.14,ottoman,pol:ottoman
+after,Mediterranean,25.11025,37.008,197.19,ottoman,pol:ottoman
+after,Mediterranean,24.36975,37.31075,99.1,ottoman,pol:ottoman
+after,Mediterranean,25.56975,38.58625,38.36,ottoman,pol:ottoman
+after,East Indies,103.7755,10.47475,39.3,post_angkor,pol:post_angkor
+after,Mediterranean,25.0185,39.51975,41.58,ottoman,pol:ottoman
+after,Ceylon,79.70775,9.5085,47.44,dutch_republic,pol:dutch_republic
+after,Caribbean,-82.32625,9.40625,62.35,spanish_overseas,pol:spanish_overseas
+after,British Isles,-6.93125,61.904,111.01,denmark_norway,pol:denmark_norway
+after,Caribbean,-87.9345,17.23875,368.63,english_colonies,pol:english_colonies
+after,Caribbean,-74.94075,23.6595,78.27,english_colonies,pol:english_colonies
+after,Caribbean,-68.772,18.16925,108.73,spanish_overseas,pol:spanish_overseas
+after,British Isles,-6.1485,56.12125,41.62,scotland,pol:scotland
+after,East Indies,98.59625,8.12625,37.36,ayutthaya,pol:ayutthaya
+after,East Indies,98.5415,8.06775,88.12,ayutthaya,pol:ayutthaya
+after,Baltic,11.763,65.6105,110.89,denmark_norway,pol:denmark_norway
+after,East Indies,99.39575,7.23375,32.95,ayutthaya,pol:ayutthaya
+after,East Indies,113.274,-8.49775,79.62,blambangan,pol:blambangan
+after,Baltic,20.242,60.1095,33.37,swedish_empire,pol:swedish_empire
+after,Baltic,22.249,60.22625,37.78,swedish_empire,pol:swedish_empire
+after,Baltic,22.05025,60.18225,38.79,swedish_empire,pol:swedish_empire
+after,East Indies,114.03425,-7.10625,49.83,mataram_sultanate,pol:mataram_sultanate
+after,East Indies,114.27975,-7.1105,126.44,mataram_sultanate,pol:mataram_sultanate
+after,Baltic,21.37175,60.182,32.65,swedish_empire,pol:swedish_empire
+after,East Indies,129.92025,-8.1045,46.37,dutch_republic,pol:dutch_republic
+after,East Indies,127.78475,-8.133,361.94,dutch_republic,pol:dutch_republic
+after,East Indies,127.1435,-8.06575,81.08,portuguese_colonies_1800,pol:portuguese_colonies_1800
+after,Caribbean,-61.49175,12.4465,32.39,new_france,pol:new_france
+after,Caribbean,-72.03825,21.909,206.6,english_colonies,pol:english_colonies
+after,Caribbean,-71.89625,21.7875,285.13,english_colonies,pol:english_colonies
+after,East Indies,116.024,-3.7,2098.09,sultanate_of_banjar,pol:sultanate_of_banjar
+after,East Indies,122.95725,-4.1365,694.05,dutch_republic,pol:dutch_republic
+after,East Indies,127.1485,-3.85475,70.34,dutch_republic,pol:dutch_republic
+after,East Indies,127.28875,-1.4155,64.75,dutch_republic,pol:dutch_republic
+after,East Indies,127.48,-1.2545,172.35,dutch_republic,pol:dutch_republic
+after,East Indies,128.3355,-1.62625,38.29,dutch_republic,pol:dutch_republic
+after,East Indies,128.41,-3.627,175,dutch_republic,pol:dutch_republic
+after,East Indies,128.566,-3.5365,160.49,dutch_republic,pol:dutch_republic
+after,East Indies,103.319,1.0535,127.19,sultanate_of_johor,pol:sultanate_of_johor
+after,East Indies,103.148,0.53775,307.96,sultanate_of_johor,pol:sultanate_of_johor
+after,East Indies,107.36625,-2.90425,119.72,sultanate_of_palembang,pol:sultanate_of_palembang
+after,East Indies,106.7215,-2.973,213.61,sultanate_of_palembang,pol:sultanate_of_palembang
+after,East Indies,107.05875,-2.86775,48.44,sultanate_of_palembang,pol:sultanate_of_palembang
+after,East Indies,118.64975,4.42075,52.55,sultanate_of_sulu,pol:sultanate_of_sulu
+after,East Indies,117.599,4.046,236.41,sultanate_of_sulu,pol:sultanate_of_sulu
+after,East Indies,117.337,6.66225,168.9,sultanate_of_sulu,pol:sultanate_of_sulu
+after,East Indies,117.3,7.03925,37.43,sultanate_of_sulu,pol:sultanate_of_sulu
+after,Ceylon,79.8505,9.67475,65.67,dutch_republic,pol:dutch_republic
+after,East Indies,134.80325,-6.4405,138.91,dutch_republic,pol:dutch_republic
+after,East Indies,134.77875,-6.522,37.61,dutch_republic,pol:dutch_republic
+after,East Indies,134.648,-6.4955,109.09,dutch_republic,pol:dutch_republic
+after,East Indies,123.61875,13.915,31.62,spanish_overseas,pol:spanish_overseas
+after,Mediterranean,25.055,36.969,34.76,ottoman,pol:ottoman
+after,Caribbean,-79.613,22.79725,88.4,spanish_overseas,pol:spanish_overseas
+after,Caribbean,-80.91,23.24,40.24,spanish_overseas,pol:spanish_overseas
+after,Caribbean,-80.31925,23.12375,79.89,spanish_overseas,pol:spanish_overseas
+after,East Indies,134.5045,-5.46775,288.94,dutch_republic,pol:dutch_republic
+after,East Indies,104.08975,0.95,157.03,sultanate_of_johor,pol:sultanate_of_johor
+after,East Indies,104.25925,0.67475,32.15,sultanate_of_johor,pol:sultanate_of_johor
+after,East Indies,119.837,4.91075,38.96,sultanate_of_sulu,pol:sultanate_of_sulu
+after,East Indies,132.74625,-5.6435,93.95,dutch_republic,pol:dutch_republic
+after,East Indies,132.86475,-5.961,546.34,dutch_republic,pol:dutch_republic
+after,Baltic,23.13425,59.0085,92.79,swedish_empire,pol:swedish_empire
+after,East Indies,130.98175,-7.487,158.5,dutch_republic,pol:dutch_republic
+after,East Indies,131.73075,-7.169,213.7,dutch_republic,pol:dutch_republic
+after,East Indies,131.99075,-6.992,32.22,dutch_republic,pol:dutch_republic
+after,Caribbean,-73.70425,18.1045,46.24,new_france,pol:new_france
+after,East Indies,99.03,7.6175,78.04,ayutthaya,pol:ayutthaya
+after,Baltic,12.135,54.89,217.63,denmark_norway,pol:denmark_norway
+after,Mediterranean,26.5975,37.69175,477.41,ottoman,pol:ottoman
+after,East Indies,121.28775,18.85225,95.95,spanish_overseas,pol:spanish_overseas
+after,East Indies,125.33475,5.3875,53.64,spanish_overseas,pol:spanish_overseas
+after,Mediterranean,26.89175,37.0705,109.95,ottoman,pol:ottoman
+after,East Indies,103.4535,0.86825,45.09,sultanate_of_johor,pol:sultanate_of_johor
+after,East Indies,103.35425,0.74875,314.8,sultanate_of_johor,pol:sultanate_of_johor
+after,East Indies,103.44575,0.85775,45.26,sultanate_of_johor,pol:sultanate_of_johor
+after,East Indies,103.72475,0.86075,92.54,sultanate_of_johor,pol:sultanate_of_johor
+after,East Indies,104.38525,0.116,71.02,sultanate_of_johor,pol:sultanate_of_johor
+after,East Indies,104.49125,0.23325,137.61,sultanate_of_johor,pol:sultanate_of_johor
+after,British Isles,-6.443,57.0055,106.27,scotland,pol:scotland
+after,East Indies,125.669,10.76425,103.81,spanish_overseas,pol:spanish_overseas
+after,East Indies,117.242,8.29725,38.22,sultanate_of_brunei,pol:sultanate_of_brunei
+after,Caribbean,-74.32825,22.78225,264.06,english_colonies,pol:english_colonies
+after,East Indies,120.85075,5.676,36.32,sultanate_of_sulu,pol:sultanate_of_sulu
+after,East Indies,105.1105,-6.6105,123.18,sultanate_of_banten,pol:sultanate_of_banten
+after,East Indies,122.3145,14.67925,51.41,spanish_overseas,pol:spanish_overseas
+after,East Indies,125.1275,10.08325,203.12,spanish_overseas,pol:spanish_overseas
+after,Caribbean,-61.328,15.90925,159.34,new_france,pol:new_france
+after,Mediterranean,27.1775,36.59125,41.01,ottoman,pol:ottoman
+after,Mediterranean,1.393,38.64825,80.19,spain_1800,pol:spain_1800
+after,Mediterranean,8.2255,39.14625,51.31,spain_1800,pol:spain_1800
+after,British Isles,-6.96975,56.46225,78.26,scotland,pol:scotland
+after,East Indies,107.40425,20.90275,72.06,trinh_lords,pol:trinh_lords
+after,East Indies,117.6455,4.2205,438.42,sultanate_of_sulu,pol:sultanate_of_sulu
+after,Baltic,11.519,58.0125,138.82,swedish_empire,pol:swedish_empire
+after,East Indies,103.19,10.739,78.02,post_angkor,pol:post_angkor
+after,East Indies,102.97475,11.38825,103.47,post_angkor,pol:post_angkor
+after,East Indies,122.4625,-5.6855,52.24,dutch_republic,pol:dutch_republic
+after,Mediterranean,16.21275,43.387,56.44,venice,pol:venice
+after,Caribbean,-71.52075,17.58675,41.2,spanish_overseas,pol:spanish_overseas
+after,Mediterranean,11.134,34.67325,100.95,ottoman,pol:ottoman
+after,Mediterranean,11.07025,34.64925,47.89,ottoman,pol:ottoman
+after,Baltic,24.5875,65.0095,201.43,swedish_empire,pol:swedish_empire
+after,Caribbean,-63.993,10.7815,54.98,spanish_overseas,pol:spanish_overseas
+after,Mediterranean,10.74825,33.72125,512.53,ottoman,pol:ottoman
+after,Caribbean,-82.1555,9.162,50.9,spanish_overseas,pol:spanish_overseas
+after,East Indies,115.458,-8.7365,196.55,bali_kingdom,pol:bali_kingdom
+after,British Isles,-9.6695,53.129,31.56,ireland_1800,pol:ireland_1800
+after,Caribbean,-62.30075,9.9645,51.96,spanish_overseas,pol:spanish_overseas
+after,Baltic,22.10125,60.28775,74.26,swedish_empire,pol:swedish_empire
+after,Mediterranean,13.8905,40.722,46.27,spain_1800,pol:spain_1800
+after,Caribbean,-60.68975,9.12625,45.73,spanish_overseas,pol:spanish_overseas
+after,East Indies,134.53325,-5.3855,47.69,dutch_republic,pol:dutch_republic
+after,Mediterranean,23.60175,39.20225,95.75,ottoman,pol:ottoman
+after,Baltic,10.76125,64.85825,84.85,denmark_norway,pol:denmark_norway
+after,East Indies,126.474,-1.8295,31.42,dutch_republic,pol:dutch_republic
+after,East Indies,127.498,-3.31025,112.81,dutch_republic,pol:dutch_republic
+after,East Indies,116.885,7.2445,102.62,sultanate_of_sulu,pol:sultanate_of_sulu
+after,Mediterranean,25.265,36.72725,108.61,ottoman,pol:ottoman
+after,East Indies,110.598,20.86925,49.85,qing,pol:qing
+after,Caribbean,-78.31325,22.40225,296.03,spanish_overseas,pol:spanish_overseas
+after,Baltic,21.34225,60.54475,63.9,swedish_empire,pol:swedish_empire
+after,British Isles,-10.2375,53.9815,148.86,ireland_1800,pol:ireland_1800
+after,Mediterranean,25.76275,36.77825,121.2,ottoman,pol:ottoman
+after,East Indies,124.28025,10.59375,97.07,spanish_overseas,pol:spanish_overseas
+after,Mediterranean,14.9495,38.4765,37.2,spain_1800,pol:spain_1800
+after,Mediterranean,15.311,43.81425,32.2,venice,pol:venice
+after,Baltic,18.116,58.99325,31.51,swedish_empire,pol:swedish_empire
+after,East Indies,117.269,8.20525,121.84,sultanate_of_brunei,pol:sultanate_of_brunei
+after,Caribbean,-62.33925,9.84575,47.23,spanish_overseas,pol:spanish_overseas
+after,East Indies,99.926,9.4895,236.86,ayutthaya,pol:ayutthaya
+after,East Indies,95.2255,5.882,121.9,sultanate_of_aceh,pol:sultanate_of_aceh
+after,East Indies,98.23925,13.199,96.23,ayutthaya,pol:ayutthaya
+after,East Indies,98.17,11.4505,254.9,ayutthaya,pol:ayutthaya
+after,East Indies,98.3765,11.68125,418.99,ayutthaya,pol:ayutthaya
+after,East Indies,98.09275,10.89575,187.92,ayutthaya,pol:ayutthaya
+after,East Indies,98.47375,10.988,64.67,ayutthaya,pol:ayutthaya
+after,East Indies,98.495,10.7975,58,ayutthaya,pol:ayutthaya
+after,East Indies,98.21225,10.159,44.27,ayutthaya,pol:ayutthaya
+after,East Indies,98.12675,9.911,180.39,ayutthaya,pol:ayutthaya
+after,East Indies,98.30525,12.33575,463.77,ayutthaya,pol:ayutthaya
+after,East Indies,98.464,12.3615,35.2,ayutthaya,pol:ayutthaya
+after,East Indies,98.467,12.414,50.14,ayutthaya,pol:ayutthaya
+after,Mediterranean,16.439,43.3165,395.04,venice,pol:venice
+after,Baltic,17.9485,62.63775,41.41,swedish_empire,pol:swedish_empire
+after,British Isles,-2.239,49.1815,119.91,france,pol:france
+after,East Indies,120.43725,-6.179,650.39,dutch_republic,pol:dutch_republic
+after,East Indies,95.01975,5.73125,59.23,sultanate_of_aceh,pol:sultanate_of_aceh
+after,East Indies,120.2085,11.9295,72.43,spanish_overseas,pol:spanish_overseas
+after,Baltic,10.8565,64.846,57.28,denmark_norway,pol:denmark_norway
+after,East Indies,119.722,11.47475,98.83,spanish_overseas,pol:spanish_overseas
+after,East Indies,123.92025,13.268,89.45,spanish_overseas,pol:spanish_overseas
+after,East Indies,124.06825,13.20625,63.89,spanish_overseas,pol:spanish_overseas
+after,Caribbean,-82.1985,9.34525,49.38,spanish_overseas,pol:spanish_overseas
+after,East Indies,109.30025,12.216,34.76,nguyen_lords,pol:nguyen_lords
+after,East Indies,119.591,11.0635,42.15,spanish_overseas,pol:spanish_overseas
+after,East Indies,125.13575,1.8275,42.47,dutch_republic,pol:dutch_republic
+after,East Indies,121.0395,12.2345,74.57,spanish_overseas,pol:spanish_overseas
+after,Mediterranean,14.99675,44.0775,111.51,venice,pol:venice
+after,East Indies,124.5245,10.75,33.52,spanish_overseas,pol:spanish_overseas
+after,Baltic,21.29625,60.55325,33.09,swedish_empire,pol:swedish_empire
+after,Baltic,11.29825,64.8585,56.06,denmark_norway,pol:denmark_norway
+after,East Indies,122.843,-10.91,1210.52,dutch_republic,pol:dutch_republic
+after,East Indies,124.7335,11.66775,94.7,spanish_overseas,pol:spanish_overseas
+after,East Indies,121.3505,12.091,76.53,spanish_overseas,pol:spanish_overseas
+after,East Indies,104.17975,0.76775,84.64,sultanate_of_johor,pol:sultanate_of_johor
+after,East Indies,123.84575,13.3465,68.17,spanish_overseas,pol:spanish_overseas
+after,Mediterranean,8.21925,40.99225,51.22,spain_1800,pol:spain_1800
+after,East Indies,125.46925,5.39975,34.83,spanish_overseas,pol:spanish_overseas
+after,East Indies,124.40325,10.632,96.39,spanish_overseas,pol:spanish_overseas
+after,Baltic,19.99075,60.08325,92.29,swedish_empire,pol:swedish_empire
+after,East Indies,120.86775,13.65325,32.72,spanish_overseas,pol:spanish_overseas
+after,British Isles,-5.20175,55.88825,121.71,scotland,pol:scotland
+after,Baltic,21.705,60.13125,71.66,swedish_empire,pol:swedish_empire
+after,Baltic,21.51075,60.123,64.86,swedish_empire,pol:swedish_empire
+after,East Indies,121.1645,5.81425,44.99,sultanate_of_sulu,pol:sultanate_of_sulu
+after,East Indies,125.65725,9.8375,46.29,spanish_overseas,pol:spanish_overseas
+after,Mediterranean,27.53825,40.6035,114.66,ottoman,pol:ottoman
+after,British Isles,-6.686,56.57175,73.06,scotland,pol:scotland
+after,Caribbean,-73.066,21.4835,130.9,english_colonies,pol:english_colonies
+after,East Indies,125.17675,1.40375,54.8,dutch_republic,pol:dutch_republic
+after,Baltic,21.322,60.6295,31.29,swedish_empire,pol:swedish_empire
+after,East Indies,103.815,0.8935,56.24,sultanate_of_johor,pol:sultanate_of_johor
+after,Caribbean,-65.5585,18.08675,134.19,spanish_overseas,pol:spanish_overseas
+after,East Indies,106.92075,20.827,167.3,trinh_lords,pol:trinh_lords
+after,East Indies,123.6975,11.22925,113.61,spanish_overseas,pol:spanish_overseas
+after,Baltic,19.52425,60.175,88.8,swedish_empire,pol:swedish_empire
