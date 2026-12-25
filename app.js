@@ -23570,10 +23570,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   const PAGE_META = {
     home:      ["Folio — a study companion", "Spaced-repetition flashcards for history, science, art and languages, daily games and an interactive atlas."],
     search:    ["Search — Folio", "Find a card, a glossary term or a book by name, across everything Folio holds."],
-    sample:    ["Try ten cards — Folio", "Ten cards from a Folio collection, read rather than studied — nothing is scheduled."],
+    sample:    ["Preview flashcards — Folio", "Try flashcards from a subject without changing your daily study."],
     card:      ["A card — Folio", "One of Folio's cards, with its background, its dates and the works it rests on."],
     u:         ["A profile — Folio", "A Folio reader's profile. What they study is shown to their friends."],
-    decks:     ["Collections — Folio", "Browse Folio's collections and decks, and pick what to review each day."],
+    decks:     ["Subjects — Folio", "Browse flashcards by subject and choose what to study each day."],
     library:   ["Library — Folio", "Read whole works of history and philosophy in public-domain English translations."],
     book:      ["Library — Folio", "Read a public-domain English translation, with the glossary linked through it."],
     study:     ["Study — Folio", "Review the cards that are due, one at a time."],
@@ -23653,8 +23653,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     /* THE FIRST SESSION ON A DECK ASKS HOW IT SHOULD BE DEALT (see PAGES.order). One choke point rather
        than a guard in `PAGES.study`, so the home page's rows, the review banner, the Collections page and
        a pasted `#study` link are all covered by the same line — and RESUME is exempt, since a reader
-       coming back to a session already in progress is not starting one. */
-    if (name === "study" && params && params.scope && !params.resume && !params.cram) {   // a cram deals its own cards (startCram)
+       coming back to a session already in progress is not starting one. Start learning also goes
+       directly to the cards, using existing settings without recording an order preference. */
+    if (name === "study" && params && params.scope && !params.resume && !params.cram && !params.startNow) {   // a cram deals its own cards (startCram)
       const ask = orderAskEntry(params.scope);
       if (ask) { name = "order"; params = { entry: ask, scope: params.scope }; }
     }
@@ -23837,13 +23838,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const root = view.firstElementChild;
     _renderFrom = _renderLast; _renderLast = current.name;
     (PAGES[current.name] || PAGES.home)(root, current.params);
-    const welcome = root.classList.contains("welcome");
-    if (document.body.classList.contains("first-home") !== welcome) {
-      document.body.classList.toggle("first-home", welcome);
-      document.querySelectorAll('.tab[data-route="decks"] .tab-label').forEach((label) => {
-        label.textContent = welcome ? "Flashcards" : "Collections";
-      });
-    }
+    document.body.classList.toggle("first-home", root.classList.contains("welcome"));
     // one system of measurement, the reader's — see the units block above
     unitizeTree(root);
     // …and one system of spelling, likewise. Deliberately AFTER the units pass: `kilometres` becomes
@@ -26928,7 +26923,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       route: "home",
       title: "Nothing is scheduled until you choose it",
       body: "Folio does not pick your subjects. You add decks, and only those decks are dealt.<p>The " +
-        "<b>Collections</b> tab in the bar is the way to them: the top bar on a wide screen, the bar " +
+        "<b>Subjects</b> tab in the bar is the way to them: the top bar on a wide screen, the bar " +
         "along the bottom on a phone.</p>",
       target: [".topbar .tab[data-route='decks']", ".tabbar .tab[data-route='decks']", ".rv-sec-h"],
     },
@@ -27142,9 +27137,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (_achPending.length) setTimeout(() => { if (!tourEl && _achPending.length) openAchPop(_achPending.splice(0)); }, 0);
     if (remember) {
       setTourSeen();
-      // the offer card is first-run markup on the home page — drop it now rather than leave it standing
-      // behind a tour the reader has just finished
-      if (current && current.name === "home" && document.querySelector(".tour-offer")) render();
+      // Restore the subject chooser if the walkthrough ended before a deck was added.
+      if (current && current.name === "home" && document.querySelector(".tour-offer, .banner.hero")) render();
     }
   }
   /* THE LAST STEP HANDS OVER TO THE HOME PAGE (Sep 2026, on request). The walkthrough ends on the study
@@ -34480,9 +34474,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   document.addEventListener("focusin", dismissSparkProgress);
   document.addEventListener("keydown", dismissSparkProgress);
 
-  // This is a practice example of eg-002, separate from the study queue. Only the
-  // interval preview is shared with real study. A grade here must never call grade().
-  function firstHome(root) {
+  // Adding a subject is the explicit hand-off from practice to a real study session.
+  function startSubject(id) {
+    if (addActive(id)) route("study", { scope: entryScope(id), startNow: true });
+  }
+
+  // The example and the ten-card previews share a read-only view of the scheduler.
+  // Never call grade() here. No cards, XP or reviews are earned in a preview.
+  function practiceRatings() {
+    const choices = [
+      ["Again", "I didn’t know"], ["Hard", "I struggled"],
+      ["Good", "I remembered"], ["Easy", "I knew instantly"],
+    ];
+    return `<strong>How well did you know the answer?</strong>
+      <div class="welcome-grades">${choices.map(([name, hint]) =>
+        `<button type="button" data-demo="${name.toLowerCase()}">${name}<span>${hint}</span></button>`).join("")}</div>`;
+  }
+  function practiceInterval(id, action) {
+    const days = preview(id)[action];
+    const unit = days >= 1 ? "day" : days >= 1 / 24 ? "hour" : "minute";
+    const amount = Math.max(1, Math.round(days * (unit === "day" ? 1 : unit === "hour" ? 24 : 1440)));
+    return `In daily study, you’d see this card again in ${amount} ${unit}${amount === 1 ? "" : "s"}.`;
+  }
+
+  function firstHome(root, intro) {
     try { localStorage.setItem(HOME_SEEN_KEY, "1"); } catch (e) { /* private browsing */ }
     root.classList.add("welcome");
     const subjects = [
@@ -34493,26 +34508,30 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const node = NODE_BY_ID[id];
       if (!node || isComingSoon(node) || !nodeCardCount(id)) return "";
       const art = sparkStudyPaths(id);
-      return `<button class="welcome-subject" type="button" data-sample="${id}">
-        <span class="welcome-scene"><img src="${art.phone}" alt=""><img src="${art.subject}" alt=""></span>
-        <span class="welcome-caption"><b>${esc(nodeTitle(node))}</b><span>${description}</span>
-          <span class="welcome-action">Try 10 cards <span aria-hidden="true">→</span></span></span>
-      </button>`;
+      const title = esc(nodeTitle(node));
+      return `<article class="welcome-subject" data-subject="${id}">
+        <div class="welcome-scene"><img src="${art.phone}" alt=""><img src="${art.subject}" alt=""></div>
+        <div class="welcome-caption"><b>${title}</b><span>${description}</span>
+          <button type="button" class="welcome-action" data-start="${id}" aria-label="Start learning ${title}">Start learning <span aria-hidden="true">→</span></button>
+          <button type="button" class="welcome-link" data-sample="${id}" aria-label="Preview 10 cards from ${title}">Preview 10 cards</button>
+        </div>
+      </article>`;
     }).join("");
+    const guest = guestNow();
     const icon = (path) => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
       stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`;
-    const question = `<h2>Which river gave ancient Egypt the rich soil it needed for farming?</h2>
-      <p>Think of your answer first.</p>
+    const question = `<strong class="welcome-label">Try your first flashcard</strong><h2>Which river gave ancient Egypt the rich soil it needed for farming?</h2>
+      <p>Answer in your head, then reveal the answer.</p>
       <button class="welcome-action" type="button" data-demo="show">${icon("M2 7H14Q16 7 16 9V19Q16 21 14 21H4Q2 21 2 19ZM10 3H17Q21 3 21 7V12M18 10L21 13 24 10")} Show answer</button>`;
     root.innerHTML = `
       <div class="welcome-phone welcome-wrap">${homeBrandHTML()}
-        <a href="#account">${icon("M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7M4 21V19Q4 14 12 14T20 19V21")} Account</a>
+        ${guest ? '<span>No account needed</span>' : ""}
       </div>
-      <section class="welcome-hero"><div class="welcome-wrap">
-        <div class="welcome-copy">
+      <section class="welcome-hero${intro ? "" : " welcome-short"}"><div class="welcome-wrap">
+        ${intro ? `<div class="welcome-copy">
           <div class="welcome-label">${icon("M10 4Q10 12 2 13Q10 14 10 22Q11 14 18 13Q11 12 10 4ZM19 2V8M16 5H22")} Daily flashcards</div>
           <h1>Learn a little.<br><span>Remember more.<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffc933" d="M1 12Q126 -8 294 7Q302 10 294 13Q151 5 5 17Q-1 18 1 12Z"/></svg></span></h1>
-          <p>Study with flashcards for a few minutes a day. Folio brings tricky cards back more often.</p>
+          <p>Learn history, geography and more with daily flashcards. Folio brings tricky cards back more often.</p>
           <button type="button" class="welcome-link" data-subjects>Explore subjects <span aria-hidden="true">→</span></button>
         </div>
         <div class="welcome-stack">
@@ -34522,11 +34541,17 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             <div class="welcome-demo" aria-live="polite">${question}</div>
           </div>
         </div>
+        ` : `<div class="welcome-copy"><h1>Welcome back!</h1>
+          <p>Pick a subject to start learning with daily flashcards.</p>
+          <button class="welcome-link" type="button" data-example>Try an example card <span aria-hidden="true">→</span></button>
+        </div>`}
       </div></section>
       <section class="welcome-wrap welcome-subjects">
         <div class="welcome-row"><h2 tabindex="-1">Choose a subject</h2>
-          <a class="welcome-link" id="b-addfirst" href="#decks">View all <span aria-hidden="true">→</span></a>
+          <a class="welcome-link" id="b-addfirst" href="#decks">Browse all subjects <span aria-hidden="true">→</span></a>
         </div>
+        <p>Choose <b>Start learning</b> to add a subject to Daily study. You’ll get a few new cards each day.</p>
+        ${guest ? '<p class="welcome-save">Your progress is saved in this browser without an account. <a href="#account">Sign in to sync across devices.</a></p>' : ""}
         <div class="welcome-grid">${subjects}</div>
       </section>
       <section class="welcome-more"><div class="welcome-wrap"><h2>More ways to learn</h2>
@@ -34538,6 +34563,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       </div></section>
       <footer class="home-foot welcome-wrap">
         <a class="home-about" href="#mission" id="b-about">About Folio</a>
+        <button class="home-about" type="button" id="welcome-dashboard">Daily dashboard</button>
         <button class="home-about" id="welcome-tour" type="button">Walkthrough</button>
         <a class="home-about" href="#settings">Settings</a>
         <a class="home-about" href="#credits" id="b-credits">Credits</a>
@@ -34545,22 +34571,35 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       </footer>`;
 
     const demo = root.querySelector(".welcome-demo");
-    const grades = ["Again", "Hard", "Good", "Easy"];
     function chooseSubject() {
       const heading = root.querySelector(".welcome-subjects h2");
       heading.focus({ preventScroll: true });
-      heading.scrollIntoView({ block: "center", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+      heading.scrollIntoView({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });
     }
-    root.querySelector("[data-subjects]").addEventListener("click", chooseSubject);
+    root.querySelector("[data-subjects]")?.addEventListener("click", chooseSubject);
+    root.querySelector("[data-example]")?.addEventListener("click", () => {
+      firstHome(root, true);
+      root.querySelector('[data-demo="show"]').focus();
+    });
+    root.querySelectorAll("[data-start]").forEach((btn) => {
+      btn.addEventListener("click", () => startSubject(btn.dataset.start));
+    });
     root.querySelectorAll("[data-sample]").forEach((btn) => {
       btn.addEventListener("click", () => route("sample", { id: btn.dataset.sample }));
     });
-    root.querySelector("#welcome-tour").addEventListener("click", () => {
-      // The walkthrough points at the standard dashboard and Collections tab.
-      firstVisit = false;
+    root.querySelector("#welcome-dashboard").addEventListener("click", () => {
+      // Keep games and reading accessible even without a flashcard subject.
+      current.params.dashboard = true;
       renderInPlace();
-      tourStart(0);
+      window.scrollTo(0, 0);
     });
+    root.querySelector("#welcome-tour").addEventListener("click", () => {
+      // The optional walkthrough highlights controls on the regular dashboard.
+      tourStart(0);
+      renderInPlace();
+      window.scrollTo(0, 0);
+    });
+    if (!demo) return;
     demo.addEventListener("click", (e) => {
       const button = e.target.closest("[data-demo]");
       if (!button) return;
@@ -34570,21 +34609,16 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         demo.innerHTML = question;
       } else if (action === "show") {
         demo.innerHTML = `<h2 class="welcome-answer">The Nile</h2><p>Its floods left rich silt on the fields.</p>
-          <strong>How easily did you remember?</strong>
-          <div class="welcome-grades">${grades.map((g) =>
-            `<button type="button" data-demo="${g.toLowerCase()}">${g}</button>`).join("")}</div>
-          <small>Your choice sets the next review in daily study.</small>`;
+          ${practiceRatings()}
+          <small>In daily study, your rating sets the next review. This is just practice.</small>`;
       } else {
-        const days = preview("eg-002")[action];
-        const unit = days >= 1 ? "day" : days >= 1 / 24 ? "hour" : "minute";
-        const amount = Math.max(1, Math.round(days * (unit === "day" ? 1 : unit === "hour" ? 24 : 1440)));
-        const interval = amount + " " + unit + (amount === 1 ? "" : "s");
-        demo.innerHTML = `<h2>Next review in ${interval}</h2>
-          <p>That’s when Folio would show this card again in daily study. This example won’t affect your progress.</p>
+        demo.innerHTML = `<h2>${practiceInterval("eg-002", action)}</h2>
+          <p>This example won’t affect your progress.</p>
           <button class="welcome-action" type="button" data-demo="subjects">Choose a subject</button>
           <button class="welcome-link" type="button" data-demo="reset">Try again</button>`;
       }
       demo.querySelector("button").focus({ preventScroll: true });
+      demo.scrollIntoView({ block: "nearest" });
     });
   }
 
@@ -34611,7 +34645,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     // deck needs its Download button even before it supplies any cards.
     const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
       !(S.active || []).some((id) => entryPending(id));
-    if (firstVisit && fresh && guestNow() && !tourRunning()) return firstHome(root);
+    if (fresh && !tourRunning() && !current.params.dashboard) return firstHome(root, firstVisit && guestNow());
     firstVisit = false;
     /* THE PHONE AND THE DESKTOP NOW BUILD THE SAME PAGE, and that is the end of a long retreat: the two
        used to differ by three swiped panes, then by the discovery row, then by the lip to the collections,
@@ -36531,35 +36565,41 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const ids = node ? sampleIds(nodeId) : [];
     if (!node || !ids.length) {
       root.innerHTML = `
-        <div class="page-head"><span class="eyebrow">Try ten cards</span><h1>${esc(node ? nodeTitle(node) : "Not found")}</h1>
-        <p>${node ? "There are no unstudied cards here to sample \u2014 you have met them all." : "There is no collection at that address."}</p></div>
-        <div class="cardpg-acts"><button type="button" class="btn" id="smpBack">Back to collections</button></div>`;
+        <div class="page-head"><span class="eyebrow">Preview flashcards</span><h1>${esc(node ? nodeTitle(node) : "Not found")}</h1>
+        <p>${node ? "You’ve already studied all the cards in this subject." : "There is no subject at that address."}</p></div>
+        <div class="cardpg-acts"><button type="button" class="btn" id="smpBack">Browse subjects</button></div>`;
       const b = root.querySelector("#smpBack"); if (b) b.addEventListener("click", () => route("decks"));
       return;
     }
     let i = (params && Number.isInteger(params.i) && params.i >= 0 && params.i < ids.length) ? params.i : 0;
     const title = nodeTitle(node);
+    const start = () => startSubject(nodeId);
+    root.classList.add("sample-page");
     function draw() {
       const id = ids[i];
       if (!cardExtraLoaded(id)) {
-        root.innerHTML = '<div class="page-head"><span class="eyebrow">Try ten cards</span><h1>' + esc(title) + "</h1></div>";
-        ensureCardExtra(ids).then(() => { if (current && current.name === "sample") draw(); });
+        root.innerHTML = '<div class="page-head"><span class="eyebrow">Preview flashcards</span><h1>' + esc(title) + "</h1></div>";
+        ensureCardExtra(ids).then(() => { if (root.isConnected && current.name === "sample") draw(); });
         return;
       }
       const c = cardLocalized(cardById(id));
       root.innerHTML = `
-        <div class="page-head"><span class="eyebrow">${esc(title)} \u00b7 a taste</span><h1>Card ${i + 1} of ${ids.length}</h1>
-        <p class="smp-note">Nothing here is scheduled, counted or remembered \u2014 it is a look at the deck, not a study session.</p></div>
+        <div class="page-head"><span class="eyebrow">${esc(title)} · Preview</span><h1 tabindex="-1">Card ${i + 1} of ${ids.length}</h1>
+          <p>Answer in your head, then reveal the answer. Preview ratings won’t change your progress.</p></div>
         <div class="study-card cardpg-card">
           <span class="label">Question${ttsPlayHTML("question", true, c)}</span>
           <div class="question">${cardFrontHTML(c) || ""}</div>
-          <div class="reveal" id="smpReveal"><div class="reveal-inner" id="smpBack"></div></div>
+          <div id="smpBack"></div>
         </div>
-        <div class="cardpg-acts smp-acts">
-          <button type="button" class="btn" id="smpShow">Show the answer</button>
-          <button type="button" class="btn ghost" id="smpPrev"${i === 0 ? " disabled" : ""}>Previous</button>
-          <button type="button" class="btn ghost" id="smpNext">${i + 1 === ids.length ? "Finish" : "Next card"}</button>
+        <div class="smp-acts">
+          <button type="button" class="btn" id="smpShow">Show answer</button>
+          <div class="smp-nav">
+            <button type="button" class="btn ghost" id="smpPrev"${i === 0 ? " disabled" : ""}>Previous</button>
+            <button type="button" class="btn ghost" id="smpNext">${i + 1 === ids.length ? "Finish" : "Next card"}</button>
+            <button type="button" class="btn ghost" id="smpStart">Start learning</button>
+          </div>
         </div>`;
+      root.querySelector("#smpStart").addEventListener("click", start);
       /* AND THE QUESTION'S OWN GLOBE, for `PAGES.card`'s reason one page over: a map card's map is the
          QUESTION, so it is emitted by `cardFrontHTML` OUTSIDE `#smpBack` and `mountCardBack` cannot reach
          it — this page drew every geography card as a dead grey box until Sep 2026. Unlike that page it
@@ -36571,32 +36611,62 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         const inner = root.querySelector("#smpBack");
         if (!inner || inner.innerHTML) return;
         inner.innerHTML = buildBack(c);
-        mountCardBack(inner, c, { expand: true, elab: true });
-        cardMapReveal(root);   // the map may now name what it was shading — the shape and its name together
-        root.querySelector("#smpReveal").classList.add("show");
-        const sb = root.querySelector("#smpShow");
-        if (sb) sb.remove();
+        // Keep the answer itself in view. The complete, wired back remains
+        // available on request, without changing the learner’s fold preferences.
+        const answer = inner.querySelector(":scope > .answer");
+        if (answer) {
+          const more = document.createElement("details");
+          more.className = "smp-more";
+          more.innerHTML = "<summary>More details and sources</summary>";
+          answer.remove();
+          more.append(...inner.childNodes);
+          inner.append(answer, more);
+        }
+        mountCardBack(inner, c, { expand: true, shutSources: true, elab: true });
+        cardMapReveal(root);
+        const ratings = document.createElement("div");
+        ratings.className = "smp-ratings";
+        ratings.setAttribute("aria-live", "polite");
+        ratings.innerHTML = practiceRatings();
+        if (answer) answer.after(ratings);
+        else inner.prepend(ratings);
+        ratings.addEventListener("click", (e) => {
+          const rating = e.target.closest("[data-demo]");
+          if (!rating) return;
+          ratings.textContent = practiceInterval(id, rating.dataset.demo);
+          root.querySelector("#smpNext").focus({ preventScroll: true });
+        });
+        root.querySelector("#smpShow").remove();
+        root.querySelector("#smpNext").classList.remove("ghost");
+        ratings.querySelector("button").focus({ preventScroll: true });
+        // Account for the pinned controls when revealing a long answer.
+        const panel = root.querySelector(".smp-acts");
+        const overlap = ratings.getBoundingClientRect().bottom + 8 - panel.getBoundingClientRect().top;
+        if (overlap > 0) window.scrollBy({ top: overlap, behavior: "instant" });
       };
-      const sh = root.querySelector("#smpShow"); if (sh) sh.addEventListener("click", show);
-      root.querySelector("#smpPrev").addEventListener("click", () => { if (i > 0) { i--; draw(); } });
-      root.querySelector("#smpNext").addEventListener("click", () => {
-        if (i + 1 < ids.length) { i++; draw(); } else done();
-      });
+      root.querySelector("#smpShow").addEventListener("click", show);
+      const move = (step) => {
+        i += step;
+        if (i < ids.length) draw();
+        else done();
+        window.scrollTo({ top: 0, behavior: "instant" });
+        root.querySelector("h1, h2")?.focus({ preventScroll: true });
+      };
+      root.querySelector("#smpPrev").addEventListener("click", () => move(-1));
+      root.querySelector("#smpNext").addEventListener("click", () => move(1));
     }
     function done() {
-      const added = activeEntryIds().indexOf(nodeId) >= 0;
       root.innerHTML = `
         <div class="placard">
-          <div class="big">\u2713</div>
-          <h2>That is ${esc(title)}</h2>
-          <p>Ten of its cards, and none of them scheduled. Adding the collection puts it in your daily study, a few new cards a day, with everything you have just read waiting to be learned properly.</p>
+          <div class="big">✓</div>
+          <h2 tabindex="-1">${esc(title)} preview complete</h2>
+          <p>Your practice ratings weren’t saved. Start learning to study this subject a few cards a day.</p>
           <div class="row">
-            ${added ? "" : '<button class="btn" id="smpAdd">Add ' + esc(title) + "</button>"}
-            <button class="btn ghost" id="smpMore">Back to collections</button>
+            <button class="btn" id="smpStart">Start learning ${esc(title)}</button>
+            <button class="btn ghost" id="smpMore">Browse all subjects</button>
           </div>
         </div>`;
-      const a = root.querySelector("#smpAdd");
-      if (a) a.addEventListener("click", () => { addActive(nodeId); toast(title + " added to your daily study."); route("home"); });
+      root.querySelector("#smpStart").addEventListener("click", start);
       root.querySelector("#smpMore").addEventListener("click", () => route("decks"));
     }
     draw();
@@ -37239,8 +37309,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               titled Collections, is how a reader ends up on the wrong one; this page is the Collections
               page now, top to bottom. */""}
         <span class="eyebrow">Study</span>
-        <h1>Collections</h1>
-        <p>Browse flashcards or <button type="button" class="sa-link coll-own" id="collOwn">create your own deck.</button></p>
+        <h1>Subjects</h1>
+        <p>Use + to add a subject to Daily study, or <button type="button" class="sa-link coll-own" id="collOwn">create your own deck.</button></p>
         ${/* The `.lib-cap` line stating how many decks the reader's level allowed is gone with the cap
               itself (Aug 2026, on request) — there is no limit left to state. */""}
       </div>
@@ -38821,7 +38891,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
             ${/* TRY TEN CARDS (see PAGES.sample), offered only where there is something to sample and only
                   to a reader who has NOT added the collection — once it is in the daily study, sampling it
                   is what studying it does. It sits before the +, since it is the question the + answers. */""}
-            ${!soon && total && !isActive(d.id) ? `<button class="collection-try" data-try="${esc(d.id)}" type="button" title="Read ten of its cards without adding it">Try ten</button>` : ""}
+            ${!soon && total && !isActive(d.id) ? `<button class="collection-try" data-try="${esc(d.id)}" type="button" title="Preview 10 cards without adding this subject">Preview</button>` : ""}
             ${!soon ? `<button class="collection-add${isActive(d.id) ? " added" : ""}" data-id="${d.id}" aria-label="${isActive(d.id) ? "Remove from review" : "Add to review"}">${addIcon(isActive(d.id))}</button>` : ""}
             ${hasSubs ? `<button class="chev" aria-label="Expand children"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>` : ""}
           </div>
@@ -44782,7 +44852,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     if (!sess) {
       root.innerHTML = params.scope.type === "card"
         ? emptyPlacard("Card not found", "—", "We couldn't find that card.", () => route("home"), "Back home")
-        : emptyPlacard("Deck not found", "—", "We couldn't find that deck.", () => route("decks"), "Back to collections");
+        : emptyPlacard("Deck not found", "—", "We couldn't find that deck.", () => route("decks"), "Browse subjects");
       return;
     }
     /* A community deck's cards are stored per note and loaded when they are needed, so this session's own
@@ -44813,7 +44883,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         sd.hanzi || initialOf(sd.title),
         "This deck is coming soon. The cards are still being written — check back shortly.",
         () => route("decks"),
-        "Back to collections"
+        "Browse subjects"
       );
       return;
     }
@@ -45055,7 +45125,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         row.className = "row";
         row.innerHTML =
           '<button class="btn" id="cram">Study ' + remainingUnseen.length + " ahead</button>" +
-          '<button class="btn ghost" id="back">Back to collections</button>';
+          '<button class="btn ghost" id="back">Browse subjects</button>';
         card.appendChild(row);
         row.querySelector("#cram").addEventListener("click", () => {
           /* WARM THE PILE FIRST, exactly as the session warms its own queue above. A community deck's cards
@@ -46553,7 +46623,8 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     }
     const cs = getComputedStyle(document.documentElement);
     const bar = (v) => parseFloat(cs.getPropertyValue(v)) || 0;
-    const top = bar("--bar-h"), bottom = window.innerHeight - bar("--tabbar-h");
+    const previewBar = item.closest(".sample-page")?.querySelector(".smp-acts");
+    const top = bar("--bar-h"), bottom = window.innerHeight - bar("--tabbar-h") - (previewBar?.offsetHeight || 0);
     if (r.top >= top + pad && r.bottom <= bottom - pad) return;
     const band = bottom - top;
     const want = r.height > band - pad * 2
@@ -46563,6 +46634,9 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   }
   function openFootnote(note, item) {
     if (!item) return;
+    // Answer citations in a preview also need the outer details panel open.
+    const details = item.closest(".smp-more");
+    if (details) details.open = true;
     /* Expand the fold WITHOUT its animation before measuring anything. `.src-collapse` opens over .38s
        (grid-template-rows 0fr → 1fr), so a scroll issued in the same tick — as this did — is computed
        against a list that is still zero pixels tall, and stops short by however tall the list was about
@@ -57695,7 +57769,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
                   and has been since the deck page was renamed Collections; two pages called Library is how a
                   reader ends up on the wrong one. The collections are reached from the Collections tab,
                   in the top bar on a wide screen and the bottom bar on a phone (Oct 2026). */""}
-            ${step(1, "Pick a subject", "Open <b>Collections</b> from the bar and choose a collection. Its cards join your daily review.")}
+            ${step(1, "Pick a subject", "Open <b>Subjects</b> and choose a subject. Its cards join your daily review.")}
             ${step(2, "Study today's cards", "The Home page deals you a small stack every day: new cards, plus any that are due to come back.")}
             ${step(3, "Try to remember", "Every card is a sentence with a blank. Say the answer to yourself first — really try — then press <b>Reveal answer</b>. The trying is what builds the memory.")}
             ${step(4, "Grade yourself", "Press <b>Again</b> if you missed it, <b>Hard</b> if it was a struggle, <b>Good</b> if you got it, <b>Easy</b> if it took no effort. Be honest: the buttons are not points, they set the schedule.")}

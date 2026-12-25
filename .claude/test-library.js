@@ -1335,6 +1335,7 @@ function aeneidChecks() {
     asked.length = 0;
     const page = await browser.newPage({ viewport: SHELF });
     await watch(page);
+    await page.addInitScript(() => { if (!localStorage.folio_v1) localStorage.folio_v1 = JSON.stringify({ active: ["egypt"] }); });
     await page.goto(base, { waitUntil: "load" });
     await page.waitForTimeout(1200);
     check("no book text is fetched on boot", !asked.some((u) => u.startsWith("/books/")), asked.filter((u) => u.startsWith("/books/")).join(","));
