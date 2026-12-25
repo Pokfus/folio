@@ -1596,10 +1596,6 @@ body.night .pill.pill-offline{color:#7fcf9c; border-color:color-mix(in srgb,#7fc
   /* The floating Edit button occupies the top-right corner on editable cards. */
   body:has(.admin-edit-fab) .study-bar{padding-top:40px;}
 }
-@media(max-width:374px){
-  /* With Undo and Suspend, use two rows of three on narrow phones. */
-  body:not(.grading) .study-actions:has(.undobtn):has(.suspendbtn) .backbtn{flex-basis:26%;}
-}
 .backbtn{
   appearance:none; border:1px solid var(--rule); background:var(--card); cursor:pointer;
   font-family:var(--mono); font-size:calc(11px * var(--fs)); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft);
@@ -3550,18 +3546,6 @@ table.ci-hist tr td:first-child{color:var(--ink-soft);}
 .ci-sum{font-family:var(--sans); font-size:calc(12px * var(--fs)); color:var(--ink-soft); margin:0; padding:6px 14px 0;}
 /* the Info button in the study bar wears the same quiet chrome as Undo beside it */
 .infobtn svg{opacity:.85;}
-/* …and so does the Flag button, until the card HAS a flag, at which point the button becomes the one place
-   on the study page that says so — the flag is invisible otherwise, and a marker nobody can see mid-review
-   is a marker nobody trusts. The colour is on the mark and the label, never a fill: this bar is four small
-   controls in a row and a filled one would read as the selected tab of something. */
-/* THE TIME BOX (Sep 2026). It says "Time" at rest and counts down once set, so the bar reports how
-   long is left without being opened — which is the only reason to spend a study-bar cell on it. */
-.boxbtn svg{opacity:.85;}
-.boxbtn.on{color:var(--geo);}
-.boxbtn.on svg{opacity:1;}
-.flagbtn svg{opacity:.85;}
-.flagbtn.on{color:var(--flag);}
-.flagbtn.on svg{opacity:1; fill:color-mix(in srgb,var(--flag) 30%,transparent);}
 .ci-flag{display:inline-flex; align-items:center; gap:7px;}
 
 /* ---------- deck statistics: a picker over collections/decks and the panel it drives ---------- */

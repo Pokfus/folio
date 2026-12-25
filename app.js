@@ -35517,7 +35517,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        header"). `editActs` is built above, beside `collectionsBtn`, and `.rv-foot` is no longer drawn: the
        timer it held is a section of the This week box now, and the row had nothing else to hold.
        THE "SHORT ON TIME?" CHIPS THAT FOLLOWED THE ROW ARE GONE TOO (Oct 2026, on request, a day after
-       they arrived). The study bar's own Time button still opens the same box once a session has begun. */
+       they arrived). */
     const collectionRows = activeIds.length
         ? `<div class="active-decks">${activeHTML}</div>`
         : `<div class="rv-empty" role="note">${esc(t("No active collections yet"))}</div>
@@ -44742,41 +44742,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        for no reason a reader can see. It rides in the STUDY_KEY record so a reload keeps it. */
     let boxMs = 0, boxFrom = 0;
     const BOX_CHOICES = [5, 10, 15, 20, 30, 45];
-    function boxLeftMs() { return boxMs ? Math.max(0, boxMs - (Date.now() - boxFrom)) : 0; }
-    function boxLeftLabel() {
-      const left = boxLeftMs();
-      if (left >= 60000) return Math.ceil(left / 60000) + "m";
-      return Math.ceil(left / 1000) + "s";
-    }
     /* THE BOX IS SPENT AT THE END OF A CARD, NEVER MID-ANSWER. Checked in doGrade rather than on the tick
        for exactly that reason: a session that closed itself while the reader was reading an answer would
        be a feature that takes work away, and the whole promise here is "ten minutes and then stop". */
     function boxSpent() { return boxMs > 0 && Date.now() - boxFrom >= boxMs; }
-    function setTimeBox(min) {
-      boxMs = min > 0 ? min * 60000 : 0;
-      boxFrom = boxMs ? Date.now() : 0;
-      persistStudy();
-      renderCard();
-      toast(boxMs ? "Studying for " + min + " minutes — the session ends after the card you are on." : "No time limit.");
-    }
-    function openTimeBox(btn, ev) {
-      const r = btn.getBoundingClientRect();
-      const items = BOX_CHOICES.map((m) => ({ label: m + " minutes", act: () => setTimeBox(m) }));
-      if (boxMs) items.push({ label: "No limit", act: () => setTimeBox(0) });
-      showCtxMenu(ev && ev.clientX ? ev.clientX : r.left, r.bottom + 4, items);
-    }
-    /* One interval per RENDER, self-stopping on root.isConnected — the shape startTimeTicker uses, and for
-       its reason: render() replaces #view without telling anybody and there is no teardown hook. It only
-       ever writes the label; ending the session is the grade's business. */
-    function startBoxTick(pageRoot) {
-      if (pageRoot._boxTick) clearInterval(pageRoot._boxTick);
-      pageRoot._boxTick = setInterval(() => {
-        if (!pageRoot.isConnected) { clearInterval(pageRoot._boxTick); pageRoot._boxTick = 0; return; }
-        const lbl = pageRoot.querySelector("#boxLbl");
-        if (!lbl) return;
-        lbl.textContent = boxMs ? boxLeftLabel() : "Time";
-      }, 1000);
-    }
     /* Which of the card's phrasings is being asked. null means "not chosen yet" — renderCard picks one and
        every move to another card sets it back to null, so a phrasing belongs to the card that is on screen
        and never leaks onto the next one. A resumed session gets its saved index back, which is the half of
@@ -44795,10 +44764,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (Number.isFinite(resume.studied)) studiedThisSession = resume.studied;
       }
     }
-    /* A SESSION STARTED FROM THE HOME PAGE'S TIME CHIPS (Oct 2026) arrives with `box` in minutes — the
-       same time box the study bar's own Time button sets, started at the moment the session opens. A
-       resumed session keeps the box it was saved with and ignores this, so a reload never restarts the
-       clock. */
     if (!resume && params && params.box > 0 && BOX_CHOICES.includes(params.box)) { boxMs = params.box * 60000; boxFrom = Date.now(); }
     function persistStudy() {
       // a cram keeps its place on the params only: no reload record
@@ -45144,9 +45109,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               <button class="backbtn" id="exit"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg> ${cram ? "End cram" : "Home"}</button>
               ${canUndo() ? '<button class="backbtn undobtn" id="undoGrade" title="${esc(undoLabel())} (Ctrl+Z)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M4 9h11a5 5 0 0 1 0 10h-4"/></svg> Undo</button>' : ""}
               <button class="backbtn infobtn" id="cardInfo" type="button" title="Why is this card due now? Its state and review history (I)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.6v.6"/></svg> Info</button>
-              <button class="backbtn flagbtn${cardFlag(id) ? " on" : ""}" id="flagBtn" type="button"${cardFlag(id) ? ' data-flag="' + cardFlag(id) + '"' : ""} title="Flag this card to find it later (Ctrl+1 to Ctrl+7)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4.5"/><path d="M5 5h11l-2.2 3.4L16 12H5z"/></svg> ${cardFlag(id) ? esc(FLAG_NAME(cardFlag(id))) : "Flag"}</button>
               ${cram ? "" : '<button class="backbtn suspendbtn" id="suspendBtn" type="button" aria-label="Suspend this card so it won\'t appear again"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg>Suspend</button>'}
-              <button class="backbtn boxbtn${boxMs ? " on" : ""}" id="timeBox" type="button" title="Study for a set length of time"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9.5V13l2.2 1.6"/><path d="M9 2.5h6"/></svg> <span id="boxLbl">${boxMs ? esc(boxLeftLabel()) : "Time"}</span></button>
             </div>
             ${cram ? '<span class="cram-badge" title="Grades here change no schedule, streak or study time">Cram — not scheduled</span>' : ""}
             ${/* The pooled review names the card's OWN deck; every other scope already named itself when
@@ -45251,14 +45214,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       );
       { const ub = root.querySelector("#undoGrade"); if (ub) ub.addEventListener("click", undoGrade); }
       { const ib = root.querySelector("#cardInfo"); if (ib) ib.addEventListener("click", () => openCardInfo(id, () => renderCard())); }
-      /* The flag button repaints the CARD rather than the page: `render()` would rebuild the study page from
-         the stored session and, on a card already revealed, take the answer away — flagging a card is not a
-         reason to un-reveal it. renderCard() re-runs this same function, which redraws the bar with the new
-         colour on it and calls showAnswer() again for a card that was open. */
-      { const fb = root.querySelector("#flagBtn"); if (fb) fb.addEventListener("click", () => openFlagSheet([id], () => renderCard())); }
       root.querySelector("#suspendBtn")?.addEventListener("click", suspendCurrent);
-      { const tb = root.querySelector("#timeBox"); if (tb) tb.addEventListener("click", (e) => openTimeBox(tb, e)); }
-      startBoxTick(root);
       /* ---------- A SUSPENDED NEW CARD IS REPLACED (Aug 2026, on a bug report) ----------
          Suspending costs the reader one of the day's new cards. Not the ALLOWANCE — that is derived from
          `c.first`, the day a card was first graded, so a card set aside without ever being answered spends
@@ -45647,7 +45603,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const n = +e.key;
           const got = setCardFlag(id, n === 0 ? 0 : (cardFlag(id) === n ? 0 : n));
           toast(got ? FLAG_NAME(got) + " flag" : "Flag removed");
-          renderCard();   // repaints the bar with the colour on it; render() would un-reveal a revealed card
           return;
         }
         /* A CONTROL ON THE CARD OWNS ITS OWN Enter/Space (Aug 2026, found by test-a11y.js). Pressing Enter

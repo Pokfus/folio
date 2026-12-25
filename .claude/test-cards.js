@@ -243,44 +243,30 @@ const SETTINGS = {
     await page.evaluate(() => { const b = document.querySelector("#opSkip"); if (b) b.click(); });
     await page.waitForTimeout(1200);
     check("a study session starts", (await page.locator(".study-card").count()) > 0);
-    check("the study bar carries a Flag button", (await page.locator("#flagBtn").count()) === 1);
-    const before = await page.evaluate(() => (document.querySelector("#flagBtn") || {}).innerText || "");
-    // the study bar uppercases its labels in CSS, so innerText comes back "FLAG" — the assertion is about
-    // the word, not the casing, and matching the casing would break on a restyle that changed nothing
-    check("…reading 'Flag' while the card has none", /^\s*flag\s*$/i.test(before), JSON.stringify(before));
+    check("the study bar omits Flag and Time", (await page.locator(".study-bar :is(#flagBtn, #timeBox)").count()) === 0);
+    const flags = () => page.evaluate(() => Object.values(JSON.parse(localStorage.getItem("folio_v1") || "{}").flags || {}));
 
     await page.keyboard.press("Control+3");
     await page.waitForTimeout(500);
-    const after = await page.evaluate(() => {
-      const s = JSON.parse(localStorage.getItem("folio_v1") || "{}"), b = document.querySelector("#flagBtn");
-      const own = Object.keys(s.flags || {}).filter((k) => s.flags[k] === 3);
-      return { green: own.length, label: (b && b.innerText || "").trim(), on: !!(b && b.classList.contains("on")), col: b ? getComputedStyle(b).color : "" };
-    });
-    check("Ctrl+3 writes a green flag", after.green === 1, JSON.stringify(after.green));
-    check("…and the bar says which colour", /Green/i.test(after.label) && after.on, JSON.stringify(after.label));
-    check("…in a colour of its own", /^rgb/.test(after.col) && after.col !== "rgb(0, 0, 0)", after.col);
+    check("Ctrl+3 writes a green flag", (await flags()).filter(v => v === 3).length === 1);
     /* Pressing the SAME flag again clears it — without that, the only way back to no flag would be a
        different control, and the sheet and the shortcut would disagree about what red twice means. */
     await page.keyboard.press("Control+3");
     await page.waitForTimeout(450);
-    check("Ctrl+3 again takes it off", (await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem("folio_v1") || "{}").flags || {}).filter((v) => v === 3).length)) === 0);
+    check("Ctrl+3 again takes it off", !(await flags()).includes(3));
     await page.keyboard.press("Control+2");
     await page.waitForTimeout(400);
     await page.keyboard.press("Control+0");
     await page.waitForTimeout(400);
-    check("Ctrl+0 clears whatever was there", (await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("folio_v1") || "{}").flags || {}).length)) === 1, "the seeded card keeps its own");
+    check("Ctrl+0 clears whatever was there", (await flags()).length === 1, "the seeded card keeps its own");
 
-    /* THE FLAG MUST NOT COST THE REVEAL. Flagging repaints the card, and a repaint through render() would
-       rebuild the page from the stored session and take a revealed answer away — which is the one thing a
-       reader mid-card would never forgive. */
     await page.evaluate(() => { const b = document.querySelector("#reveal-btn"); if (b) b.click(); });
     await page.waitForTimeout(600);
     const revealed = await page.evaluate(() => !!document.querySelector("#gradebar"));
     await page.keyboard.press("Control+4");
     await page.waitForTimeout(600);
-    const still = await page.evaluate(() => ({ bar: !!document.querySelector("#gradebar"), flag: (document.querySelector("#flagBtn") || {}).innerText || "" }));
-    check("flagging a REVEALED card leaves it revealed", revealed && still.bar, JSON.stringify(still));
-    check("…and still applies the flag", /Blue/i.test(still.flag), JSON.stringify(still.flag));
+    check("flagging a REVEALED card leaves it revealed", revealed && (await page.locator("#gradebar").count()) === 1);
+    check("…and still applies the flag", (await flags()).includes(4));
     await page.close();
   }
 
