@@ -175,7 +175,8 @@
   "Q161885": "Kingdom of Great Britain",
   "Q215530": "Kingdom of Ireland",
   "Q230791": "Kingdom of Scotland",
-  "Q156199": "Electorate of Saxony"
+  "Q156199": "Electorate of Saxony",
+  "Q2301908": "Nguyễn lords"
  },
  "statements": {
   "Q17427": [
@@ -2097,6 +2098,13 @@
     "item": "Q156199",
     "inc": "1356-01-01",
     "dis": "1806-12-19"
+   }
+  ],
+  "Nguyễn lords": [
+   {
+    "item": "Q2301908",
+    "inc": "1558-01-01",
+    "dis": "1802-01-01"
    }
   ]
  }

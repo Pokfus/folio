@@ -519,6 +519,93 @@ Wikidata Q282475 (CC0) supplies the dated name from 1762 through 1800. The annex
 ([Kingdom of Kartli-Kakheti](https://en.wikipedia.org/wiki/Kingdom_of_Kartli-Kakheti), English Wikipedia contributors,
 CC BY-SA 4.0, checked 2026-12-24). The owner approved this transfer. The western Georgian rows keep their own borders.
 
+### 8.10 England excluding Ireland (1691–1706)
+
+The [1700 audit](atlas-year-audits/1700.md) uses the owner-approved component selections below. All geometries come from
+Seshat's Cliopatria v0.2.0 (CC BY 4.0). [Component checks](atlas-year-audits/1700/components.csv) give the feature indices,
+coordinate hashes, inside and outside probes and distances to the nearest edge for §§8.10–8.24. Each rule requires a unique
+containing polygon and at least 100 m clearance. The closest probe is over 4 km inside. Areas here precede the coast snap.
+A rule's optional `years` constrains the displayed step, including when a series borrows a different year's row. A straddling
+step fails the build. The rules in §§8.5, 8.6 and 8.8 are now explicitly restricted to their original windows.
+
+`england-1691` excludes the whole 90,604 km² component containing Dublin from England's 1691–1705 row and the 1706
+step of the 1706–08 row. Cardiff stays with London. Scotland takes precedence as described in §8.15.
+
+### 8.11 Ireland from the England rows (1691–1708)
+
+`ireland-1691` selects only the Dublin polygon from the two rows in §8.10. Belfast lies on the same component. The separate
+Irish crown continues through the change of mainland sovereign title in 1707. The earlier England row still groups the islands.
+
+### 8.12 Great Britain before the source changes its name (1707–08)
+
+`britain-1707` takes the complement of §8.11 on the last England row. Great Britain starts at the 1707 snapshot after the
+union on 1 May. Edinburgh and London now share this selection. The Irish selection remains distinct.
+
+### 8.13 Ireland on the first Great Britain row (1709–56)
+
+`ireland-1709` takes the one 90,622 km² component containing Dublin. The 1709 row edge changes the source title and geometry,
+not the date of the union. This window ends with the row. The later 1799–1800 window remains governed by §8.5.
+
+### 8.14 Great Britain on its first named row (1709–56)
+
+`britain-1709` uses the complement of §8.13. The Dublin check and pin must agree with the Irish selection. Neither series
+extends automatically into the 1757 row. See §8.6 for the later handover to the United Kingdom.
+
+### 8.15 Scotland before the union (1691–1706)
+
+`scotland-1691` borrows the final Scottish row (1602–08, feature 8548) in `rowsAt`. It removes the 3,518 km² component
+containing Belfast and gives the rest precedence over England. This supplies the missing land boundary and avoids a second
+claim in Ulster. The generalisation puts Berwick in Scotland in error. No modern line or hand-drawn correction was used.
+
+### 8.16 Brandenburg and its dependencies (1700–17)
+
+`brandenburg_electorate-1700` keeps the complement of the Königsberg component of Brandenburg-Prussia. The remainder includes
+Berlin, western possessions and a Gold Coast outlier. The 1702 royal row overlaps 122,601 km² of this source composite.
+Selecting both would duplicate Berlin. Neither this rule nor §8.17 uses that row.
+
+### 8.17 Prussia from the composite (1700–17)
+
+`ducal_prussia-1700` selects the 38,668 km² polygon containing Königsberg (20.50° E, 54.71° N). The 1701 royal title is
+a dated label on that component. It does not change the electoral lands. The source's next composite row in 1718 contains
+only an African remnant and is excluded.
+
+### 8.18 Electoral Saxony (1700–01)
+
+`saxony-1700` selects the 32,669.81 km² Dresden polygon. It equals the separate Saxon row of 1699. The fourth field of
+this `rowsAt` step specifies the Commonwealth source for these years alone. Adding the name to the series as a whole would
+also select the Commonwealth in 1791–93, overlapping the existing Saxon steps.
+
+### 8.19 Polish–Lithuanian Commonwealth (1700–01)
+
+`commonwealth-1700` takes the complement of §8.18. Warsaw remains in the Commonwealth. A shared ruler does not make
+Dresden part of that state. The source continues the grouping at the next row edge.
+
+### 8.20 Portugal excluding the Muscat duplicate (1700–05)
+
+`portugal-1700` removes the detached 4,585.99 km² component containing the land probe at 58.73° E, 23.32° N. It lies
+entirely in the Yarubid row. The Portuguese aggregate omits it too. Lisbon remains the home capital throughout this
+component window. At the 1706 source edge the earlier aggregate series resumes.
+
+### 8.21 Dutch Cape Colony (1700–20)
+
+`dutch_cape-1700` takes the 25,721 km² polygon around Cape Town from the six components named Dutch Cape Coast.
+The VOC settlement in southern Africa is distinct from the WIC holdings in §8.22.
+
+### 8.22 Dutch Gold Coast (1700–20)
+
+`dutch_gold_coast-1700` uses the complement of §8.21. Inland Elmina is a control. The West African remainder still
+encloses English Cape Coast Castle. There is no separate castle polygon to remove through this selector.
+
+### 8.23 Lorraine (1700–01)
+
+`lorraine-1700` checks the component at Nancy and gives the complete ducal row precedence over France. The raw overlap is
+13,631 km². The selection reflects restoration in 1697 and carries no change to other French neighbours.
+
+### 8.24 Comtat Venaissin (1700–01)
+
+`comtat-1700` checks the Carpentras area and retains the complete papal territory over the French claim (2,319 km²).
+The 1677–1701 source interval is split before 1700 so the new precedence can apply only in the two approved years.
+
 ## 9. Islands with no owner (2026-12-06)
 
 **The fault (finding A4a, systemic S3).** Cliopatria's polygons are generalised, so an island off a state's coast is often in nobody's

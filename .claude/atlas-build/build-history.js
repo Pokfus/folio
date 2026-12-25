@@ -1693,7 +1693,10 @@ if (!PACK) {   // a pack names no period capitals: its cards carry their own mar
   // capital with the original series and, in the gap, the named home component.
   for (const s of keptSeries) {
     const parent = spec.polities[s.key]?.capitalFrom;
-    if (parent) byTitle.set(spec.polities[parent].label.toLowerCase(), parent);
+    if (!parent) continue;
+    // A band entirely inside the parent's gap (e.g. 1700–01) contains only its home and overseas components.
+    const homeOnly = BAND && !keptSeries.some((x) => x.key === parent);
+    byTitle.set(spec.polities[parent].label.toLowerCase(), homeOnly ? s.key : parent);
   }
   for (const [a, k] of Object.entries(ALIAS)) if (keptSeries.find((s) => s.key === k)) byTitle.set(a, k);
   const seen = new Set();

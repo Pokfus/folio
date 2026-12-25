@@ -45,7 +45,37 @@ check("Rome: Roman Republic at 200 BCE, Roman Empire at 18 CE, Western Roman Emp
   nameIn("pol:rome", -200, "Rome") === "Roman Republic" && nameIn("pol:rome", 18, "Rome") === "Roman Empire" && nameIn("pol:rome", 400, "Rome") === "Western Roman Empire" && byId.get("pol:roman_kingdom").name === "Roman Kingdom" && !N["pol:roman_kingdom"]);
 check("Cliopatria's boundary years for Rome: the Republic's last year 32 BCE, the Empire's first 31 BCE (Actium; a boundary a year either side is the source's)", nameIn("pol:rome", -32, "Rome") === "Roman Republic" && nameIn("pol:rome", -31, "Rome") === "Roman Empire");
 
-// The source keeps one row across the Union. Check actual steps, including the unlinked kingdom.
+// 1700 year audit. Query the installed finest face, so a group name cannot hide a bad component selection.
+const map1700 = require("./atlas-build/lib/historyq.js").open();
+const holds = (year, lon, lat, id) => map1700.entityAt(lon, lat, year).map((e) => e.id).join() === "pol:" + id;
+const titled = (key, y) => nameIn("pol:" + key, y, byId.get("pol:" + key)?.name);
+check("three kingdoms before May 1707, Great Britain and Ireland after it, including the 1709 row change",
+  [1691, 1699, 1700, 1701, 1706, 1707, 1708, 1709, 1756].every((y) =>
+    holds(y, -0.13, 51.51, y < 1707 ? "england" : "great_britain") &&
+    holds(y, -3.18, 55.95, y < 1707 ? "scotland" : "great_britain") &&
+    holds(y, -6.26, 53.35, "ireland_1800") && holds(y, -5.93, 54.6, "ireland_1800")));
+check("the Prussian title changes in 1701 without transferring Berlin or doubling the royal row in 1702",
+  [1700, 1701, 1702, 1717].every((y) => holds(y, 13.4, 52.52, "brandenburg_electorate") &&
+    holds(y, 20.5, 54.71, "ducal_prussia") && titled("ducal_prussia", y) === (y === 1700 ? "Duchy of Prussia" : "Kingdom of Prussia")));
+check("the electorate at Dresden stays separate from Warsaw", [1700, 1701].every((y) =>
+  holds(y, 13.73, 51.05, "saxony_1800") && holds(y, 21.01, 52.23, "polish_lithuanian_commonwealth")));
+check("the Iberian home states have the original capitals and give way at the source edges",
+  [1700, 1701].every((y) => holds(y, -3.69, 40.41, "spain_1800") && holds(y, -99.13, 19.43, "spanish_overseas") &&
+    holds(y, -9.14, 38.71, "portugal_1800") && ["spain_1800", "portugal_1800"].every((key) =>
+      H.cities.some((c) => c.entity === "pol:" + key && c.from <= y && y <= c.to))) &&
+  holds(1702, -3.69, 40.41, "spanish_empire") && holds(1705, -9.14, 38.71, "portugal_1800") && holds(1706, -9.14, 38.71, "portuguese_empire"));
+check("1700 separate Cape and Gold Coast, Kandy inland and Dutch Colombo and Batavia",
+  holds(1700, 18.5, -33.95, "dutch_cape") && holds(1700, -1.35, 5.085, "dutch_gold_coast") &&
+  holds(1700, 80.64, 7.29, "kandy") && holds(1700, 79.86, 6.93, "dutch_republic") && holds(1700, 106.83, -6.18, "dutch_republic"));
+check("Muscat, Lorraine and the Comtat have a single owner in 1700",
+  holds(1700, 58.73, 23.32, "yarubid") && holds(1700, 6.2, 48.69, "lorraine") && holds(1700, 5, 44.07, "comtat_venaissin"));
+check("Tuscany, electoral Bavaria, the restored Taungoo and Post-Angkor Cambodia have period names",
+  titled("florence", 1700) === "Grand Duchy of Tuscany" && titled("bavaria_1800", 1700) === "Electorate of Bavaria" &&
+  titled("taungoo", 1700) === "Taungoo dynasty" && titled("post_angkor", 1700) === "Post-Angkor Cambodia");
+check("the Nguyễn lords item ending on 1 January 1802 supports the dated override only through 1801",
+  nameIn("pol:nguyen_lords", 1801, "") === "Nguyễn lords" && !nameIn("pol:nguyen_lords", 1802, ""));
+
+// The source keeps one row across the Union. Check both components on actual steps.
 const kingdoms = (y) => H.steps.filter(([, a, b]) => a <= y && y <= b)
   .map(([i]) => H.entities[i]).filter((e) => ["pol:great_britain", "pol:ireland_1800", "pol:uk_1801"].includes(e.id))
   .map((e) => nameIn(e.id, y, e.name)).sort().join(" / ");

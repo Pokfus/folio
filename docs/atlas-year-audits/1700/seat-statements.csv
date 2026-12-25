@@ -1,0 +1,116 @@
+item,label,capital_id,capital,start,end
+Q1028,Morocco,Q3551,Rabat,,
+Q1069959,Kingdom of Imereti,Q172415,Kutaisi,,
+Q10914393,Neo-Assyrian Empire,Q200200,Assur,,
+Q1132786,Ouaddai Empire,Q242587,Abéché,,
+Q1139762,Kanem-Bornu Empire,Q3342340,Njimi,,
+Q1150344,Johor Sultanate,Q231318,Johor Bahru,,
+Q1150344,Johor Sultanate,Q774859,Bintan Island,,
+Q12560,Ottoman Empire,Q406,Istanbul,,
+Q1474791,Sultanate of Darfur,Q311204,Al-Fashir,,
+Q148499,Margraviate of Brandenburg,Q64,Berlin,,
+Q148499,Margraviate of Brandenburg,Q3931,Brandenburg an der Havel,,
+Q148540,Republic of Florence,Q2044,Florence,,
+Q1514510,County of Urgell,Q673412,La Seu d'Urgell,,
+Q1530762,Kingdom of Kandy,Q203197,Kandy,,
+Q153091,Duchy of Prussia,Q4120832,Königsberg,,
+Q154849,Grand Duchy of Tuscany,Q2044,Florence,,
+Q155019,Duchy of Lorraine,Q40898,Nancy,,
+Q157367,Brandenburg-Prussia,Q4120832,Königsberg,,
+Q157367,Brandenburg-Prussia,Q64,Berlin,,
+Q160440,Crimean Khanate,Q17305931,Staroselye,,
+Q1061057,Aceh Sultanate,Q5779,Banda Aceh,,
+Q1136188,Saadi dynasty,Q80985,Fez,,
+Q153091,Duchy of Prussia,Q1829,Kaliningrad,,
+Q10791211,Kingdom of Mrauk U,Q1951490,Mrauk U,1430-01-01T00:00:00Z,1785-01-01T00:00:00Z
+Q10957559,Principality of Moldavia,Q46852,Iași,1564-01-01T00:00:00Z,1859-01-01T00:00:00Z
+Q1122980,Comtat Venaissin,Q202560,Carpentras,1320-01-01T00:00:00Z,1791-09-14T00:00:00Z
+Q12548,Holy Roman Empire,Q1741,Vienna,1497-01-01T00:00:00Z,
+Q12548,Holy Roman Empire,Q2978,Regensburg,1594-01-01T00:00:00Z,
+Q12548,Holy Roman Empire,Q4178,Wetzlar,1689-01-01T00:00:00Z,
+Q12560,Ottoman Empire,Q16869,Constantinople,1453-01-01T00:00:00Z,1922-01-01T00:00:00Z
+Q1433867,Kazakh Khanate,Q848638,Turkistan,1599-01-01T00:00:00Z,1729-01-01T00:00:00Z
+Q160440,Crimean Khanate,Q158604,Bakhchysarai,1490-01-01T00:00:00Z,1783-01-01T00:00:00Z
+Q172107,Polish–Lithuanian Commonwealth,Q270,Warsaw,1596-01-01T00:00:00Z,1795-01-01T00:00:00Z
+Q179876,Kingdom of England,Q84,London,1100-01-01T00:00:00Z,
+Q179876,Kingdom of England,Q189960,Westminster,1100-01-01T00:00:00Z,
+Q179876,Kingdom of England,Q23311,City of London,1100-01-01T00:00:00Z,
+Q186096,Tsardom of Russia,Q649,Moscow,1547-01-01T00:00:00Z,1712-01-01T00:00:00Z
+Q200464,Portuguese Empire,Q597,Lisbon,1415-01-01T00:00:00Z,1815-01-01T00:00:00Z
+Q207521,Ethiopian Empire,Q218861,Gondar,,1889-01-01T00:00:00Z
+Q161885,Kingdom of Great Britain,Q84,London,,
+Q1660566,Sultanate of Banjar,Q14182,Banjarmasin,,
+Q1660566,Sultanate of Banjar,Q4262427,North Kuin,,
+Q1660566,Sultanate of Banjar,Q2358819,Martapura,,
+Q1660566,Sultanate of Banjar,Q4257150,Pemakuan,,
+Q1679856,Jambi Sultanate,Q7578,Jambi,,
+Q170072,Dutch Republic,Q36600,The Hague,,
+Q170174,Papal States,Q220,Rome,,
+Q170604,New France,Q2145,Quebec City,,
+Q171393,Wallachia,Q736296,Câmpulung,,
+Q174306,Republic of Genoa,Q1449,Genoa,,
+Q1760473,Principality of Abkhazia,Q40811,Sukhumi,,
+Q1923401,Dzungar Khanate,Q866021,Yining,,
+Q201705,Khmer Empire,Q957050,Hariharalaya,,
+Q201705,Khmer Empire,Q2654910,Yasodharapura,,
+Q205662,Tokugawa shogunate,Q215646,Edo,,
+Q207162,Bourbon Restoration in France,Q90,Paris,,
+Q208169,Republic of Ragusa,Q1722,Dubrovnik,,
+Q210163,Astrakhan Khanate,Q2477836,Xacitarxan,,
+Q215530,Kingdom of Ireland,Q1761,Dublin,,
+Q2195101,Principality of Guria,Q317145,Ozurgeti,,
+Q215443,Swedish Empire,Q1754,Stockholm,,
+Q195972,Kingdom of Kartli,Q994,Tbilisi,,
+Q2301908,Nguyễn lords,Q36167,Huế,1558-01-01T00:00:00Z,1774-01-01T00:00:00Z
+Q33296,Mughal Empire,Q3242297,Old Delhi,1648-01-01T00:00:00Z,1857-01-01T00:00:00Z
+Q402145,Mataram Sultanate,Q3183029,Kartasura,1680-01-01T00:00:00Z,1755-01-01T00:00:00Z
+Q426025,Duchy of Savoy,Q495,Turin,1563-01-01T00:00:00Z,
+Q27306,Kingdom of Prussia,Q776965,Klaipėda,1707-01-01T00:00:00Z,1708-01-01T00:00:00Z
+Q266923,Kingdom of Mysore,Q653988,Srirangapatna,1610-01-01T00:00:00Z,1799-01-01T00:00:00Z
+Q248572,Sultanate of Maguindanao,Q726993,Cotabato City,,
+Q256961,Electorate of Bavaria,Q1726,Munich,,
+Q27306,Kingdom of Prussia,Q64,Berlin,,
+Q28405,Gojoseon,Q18808,Pyongyang,,
+Q28405,Gojoseon,Q704133,Asadal,,
+Q2907860,Principality of Mingrelia,Q185336,Zugdidi,,
+Q29,Spain,Q2807,Madrid,,
+Q3109927,Sultanate of Sambas,Q1895349,Sambas,,
+Q3125978,Bali,Q11506,Denpasar,,
+Q33296,Mughal Empire,Q1353,Delhi,,
+Q33296,Mughal Empire,Q11739,Lahore,,
+Q3446232,Tanjungpura Kingdom,Q7635708,Sukadana,,
+Q3446232,Tanjungpura Kingdom,Q13148974,Muara Pawan,,
+Q3446232,Tanjungpura Kingdom,Q12515011,Simpang Hilir,,
+Q3530610,Thanjavur Maratha kingdom,Q41496,Thanjavur,,
+Q382593,New Netherland,Q223308,New Amsterdam,,
+Q422065,Sultanate of Sulu,Q156090,Maimbung,,
+Q424,Cambodia,Q1850,Phnom Penh,,
+Q3125978,Bali,Q1013537,Singaraja,,
+Q235,Monaco,Q235,Monaco,,
+Q46652,Malacca sultanate,Q61089,Malacca City,,
+Q491106,Khanate of Khiva,Q486195,Khiva,,
+Q491106,Khanate of Khiva,Q48472,Köneürgenç,,
+Q577668,Khanate of Bukhara,Q5764,Bukhara,,
+Q62651,Denmark–Norway,Q585,Oslo,,
+Q62651,Denmark–Norway,Q1748,Copenhagen,,
+Q631210,Nogai Horde,Q2996387,Saray-Jük,,
+Q68518,Iroquois,Q7094482,Onondaga,,
+Q734867,Banten Sultanate,Q2086056,Banten,,
+Q734867,Banten Sultanate,Q10126,Serang,,
+Q770776,Dutch Gold Coast,Q504406,Fort Nassau,,
+Q770833,Danish Gold Coast,Q1752686,Osu,,
+Q80702,Spanish Empire,Q31844059,Toledo city,,
+Q80702,Spanish Empire,Q31925679,Valladolid city,,
+Q841364,Ayutthaya Kingdom,Q111905239,Historic City of Ayutthaya,,
+Q849623,Oyo Empire,Q18342086,Oyo-Ile,,
+Q887803,Bruneian Sultanate,Q2365632,Mukim Kota Batu,,
+Q45670,Kingdom of Portugal,Q597,Lisbon,1255-01-01T00:00:00Z,1808-01-01T00:00:00Z
+Q47261,Duchy of Bavaria,Q1726,Munich,1505-01-01T00:00:00Z,
+Q4948,Republic of Venice,Q641,Venice,0810-01-01T00:00:00Z,1797-01-01T00:00:00Z
+Q519718,Taungoo dynasty,Q2199759,Inwa,1635-01-01T00:00:00Z,1752-01-01T00:00:00Z
+Q646374,French India,Q639421,Pondicherry,1673-02-04T00:00:00Z,
+Q80702,Spanish Empire,Q116170766,Madrid city,1606-01-01T00:00:00Z,
+Q853477,Lan Xang,Q9326,Vientiane,1560-01-01T00:00:00Z,1707-01-01T00:00:00Z
+Q8733,Qing dynasty,Q10054424,Fengtian Fu,1644-01-01T00:00:00Z,1905-01-01T00:00:00Z
+Q8733,Qing dynasty,Q7334692,Shuntian Fu,1644-01-01T00:00:00Z,1912-01-01T00:00:00Z
+Q917,Bhutan,Q9270,Thimphu,,
