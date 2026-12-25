@@ -930,7 +930,7 @@ Filled batch by batch, from the source each row names.
 | Resistance movements: span / Kragujevac shootings / Warsaw ghetto rising | 1937–1945 / 19–21 October 1941 / April–May 1943 CE | Kochanski 2022; Esherick 2017; Tomanić 2020; USHMM (`wh-936`) |
 | Normandy landings: landings / campaign | 6 June 1944 / 6 June – 21 August 1944 CE | the National Army Museum; the Canadian War Museum (`wh-937`) |
 | Battle of the Bulge: began / Bastogne relieved / German line restored | 16 December 1944 / 26 December 1944 / 28 January 1945 CE | Cole 1965; MacDonald 1973; the US National Archives (`wh-938`) |
-| Battle of Berlin: began / city surrounded / Hitler’s suicide / city surrendered | 16 April / 25 April / 30 April / 2 May 1945 CE | Ziemke 1968; Deutsches Historisches Museum (`wh-939`) |
+| Battle of Berlin: began / city surrounded / Hitler’s suicide / city surrendered | 16 April / 25 April / 30 April / 2 May 1945 CE | Ziemke 1968; Sokolov 2023 for the official count of 81,116 killed or missing (`wh-939`) |
 | Atomic bombings: Hiroshima / Nagasaki / surrender broadcast | 6 August 1945 / 9 August 1945 / 15 August 1945 CE | US Department of Energy; Hasegawa 2007 (`wh-940`) |
 | Surrender of Japan: demanded / first offer / terms accepted / broadcast / instrument signed | 26 July 1945 / 10 August 1945 / 14 August 1945 / 15 August 1945 / 2 September 1945 CE | Potsdam Declaration; National Security Archive; Bix; Avalon (`wh-941`) |
 | Nuremberg trials: tribunal made / main trial / executions / later trials | 8 August 1945 / 20 November 1945 – 1 October 1946 / 16 October 1946 / 1946 – 1949 CE | the Charter; the Holocaust Museum (which gives April 1948 for the end of the later trials); Caldwell (`wh-942`) |
@@ -1921,7 +1921,7 @@ wh-935: 14; 1940; 1942; 27; 1945; 1.1
 wh-936: 1937–1945
 wh-937: 6 June 1944; 4,436
 wh-938: 16 December 1944; 28 January 1945; 19,276
-wh-939: 16 April; 2 May 1945; 30 April 1945; 350,000
+wh-939: 16 April; 2 May 1945; 30 April 1945; 81,116
 wh-940: 6 August 1945; 9 August 1945; 110,000; 210,000
 wh-941: 26 July 1945; 14 August 1945; 15 August 1945; 2 September 1945
 wh-942: 8 August 1945; 20 November 1945 – 1 October 1946; 1946 – 1949
