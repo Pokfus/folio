@@ -17549,10 +17549,11 @@
   },
   "ru-009": {
    "answer": "Olbia",
-   "title": "Olbia",
-   "url": "https://en.wikipedia.org/wiki/Olbia",
+   "title": "Pontic Olbia",
+   "url": "https://en.wikipedia.org/wiki/Pontic_Olbia",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-010": {
    "answer": "Bosporan Kingdom",
@@ -30973,8 +30974,8 @@
   },
   "ru-013": {
    "answer": "Avars",
-   "title": null,
-   "url": null,
+   "title": "Pannonian Avars",
+   "url": "https://en.wikipedia.org/wiki/Pannonian_Avars",
    "via": null,
    "status": "disambiguation",
    "from": "Avar",
@@ -30985,7 +30986,8 @@
     "Avar Khanate",
     "Pannonian Avars",
     "Avar Khaganate"
-   ]
+   ],
+   "manual": true
   },
   "ru-014": {
    "answer": "Bulgars",
@@ -31006,26 +31008,29 @@
    "title": "Khazars",
    "url": "https://en.wikipedia.org/wiki/Khazars",
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-017": {
-   "answer": "Khazar Correspondence",
-   "title": "Khazar Correspondence",
-   "url": "https://en.wikipedia.org/wiki/Khazar_Correspondence",
+   "answer": "Khazar conversion to Judaism",
+   "title": null,
+   "url": null,
    "via": "glossary",
-   "status": "ok"
+   "status": "ok",
+   "manual": true
   },
   "ru-018": {
    "answer": "Itil",
-   "title": null,
-   "url": null,
+   "title": "Atil",
+   "url": "https://en.wikipedia.org/wiki/Atil",
    "via": null,
    "status": "disambiguation",
    "from": "Itil",
    "suggestions": [
     "ITIL",
     "Itil (river)"
-   ]
+   ],
+   "manual": true
   },
   "ru-019": {
    "answer": "Magyars",

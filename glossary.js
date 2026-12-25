@@ -16724,7 +16724,8 @@ window.GLOSSARY = {
 "Healing_spell": "",
 "Ancient_Egyptian_tools": "",
 "Ancient_Egyptian_shipbuilding": "",
-"Glassmaking": ""
+"Glassmaking": "",
+"Khazar_conversion_to_Judaism": ""
 };
 
 /* Optional date shown next to a term (e.g. "c. 145-86 BCE", "1644-1912"). Keyed by the same slug. */
@@ -17703,8 +17704,8 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Cell_theory": "stated by 1840",
 "Micrographia": "1665",
 "Constitution_of_the_Athenians": "c. 328 – 325 BCE",
-"Animal_style": "c. 800 – 200 BCE",
-"Cimmerians": "c. 1000 – 600 BCE",
+"Animal_style": "8th – 2nd century BCE",
+"Cimmerians": "c. 720 – 600 BCE",
 "Sarmatians": "c. 300 BCE – 400 CE",
 "Scythians": "c. 700 – 300 BCE",
 "Goryeo_long_wall": "completed 1034",
@@ -18978,7 +18979,7 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Servius_Tullius": "traditionally 578 – 534 BCE",
 "Tarquinius_Superbus": "traditionally 532 – 507 BCE",
 "Pannonian_Avars": "567 – 796 CE",
-"Bulgars": "c. 450 – 800 CE",
+"Bulgars": "5th – 10th century CE",
 "Volga_Bulgaria": "c. 900 – 1236 CE",
 "Atil": "8th – 10th centuries CE",
 "Pechenegs": "9th – 11th centuries CE",
@@ -24919,7 +24920,10 @@ window.GLOSSARY_DATES = Object.assign(window.GLOSSARY_DATES || {}, {
 "Ancient_Egyptian_mathematics": "late 4th millennium BCE onwards",
 "Egyptian_numerals": "c. 3320 BCE onwards",
 "Rhind_Mathematical_Papyrus": "c. 1650 – 1550 BCE",
-"Moscow_Mathematical_Papyrus": "c. 1850 BCE"
+"Moscow_Mathematical_Papyrus": "c. 1850 BCE",
+"Bosporan_Kingdom": "c. 480 BCE – 4th century CE",
+"Kurgan": "c. 4500 BCE – 13th century CE",
+"Khazar_conversion_to_Judaism": "c. 740 – 861 CE, disputed"
 });
 
 /* Optional alternative background spellings that also open a term's popup (slug -> [forms]); plurals auto-link. */
@@ -36534,7 +36538,8 @@ window.GLOSSARY_ALIASES = Object.assign(window.GLOSSARY_ALIASES || {}, {
 "Healing_spell": ["healing spell","healing spells","medical spell"],
 "Ancient_Egyptian_tools": ["ancient Egyptian tools","Egyptian tools","Egyptian tool"],
 "Ancient_Egyptian_shipbuilding": ["Egyptian shipbuilding","ancient Egyptian boatbuilding","ancient Egyptian ships"],
-"Glassmaking": ["glass production","glass making"]
+"Glassmaking": ["glass production","glass making"],
+"Khazar_conversion_to_Judaism": ["Khazar conversion to Judaism","Conversion of the Khazars"]
 });
 
 /* Slugs that only auto-link when the surface matches the term's own capitalization (e.g. Heaven, not heaven). */
@@ -39481,7 +39486,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Bosporan_Kingdom": ["state","history","greece","geography","trade"],
 "Cimmerians": ["people","history","prehistory","warfare","migration"],
 "Eurasian_Steppe": ["place","geography","nature","history","prehistory"],
-"Kurgan": ["building","archaeology","history","prehistory","practice"],
+"Kurgan": ["practice","archaeology","history","prehistory","building"],
 "Pastoral_nomadism": ["practice","history","geography","nature","prehistory"],
 "Pontic-Caspian_steppe": ["place","geography","history","prehistory","migration"],
 "Sarmatians": ["people","history","warfare","migration","prehistory"],
@@ -41042,7 +41047,7 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Pannonian_Avars": ["people","state","history","migration","warfare","europe"],
 "Bulgars": ["people","history","migration","state","trade","europe"],
 "Volga_Bulgaria": ["state","history","islam","trade","religion","archaeology"],
-"Khazar_Correspondence": ["text","history","religion","judaism","politics"],
+"Khazar_Correspondence": ["text","history","judaism","khazaria"],
 "Atil": ["city","history","archaeology","trade","geography"],
 "Magyars": ["people","history","migration","language","hungary","genetics"],
 "Pechenegs": ["people","history","warfare","migration","politics"],
@@ -53620,7 +53625,8 @@ window.GLOSSARY_TAGS = Object.assign(window.GLOSSARY_TAGS || {}, {
 "Healing_spell": ["religion","medicine","magic"],
 "Ancient_Egyptian_tools": ["egypt","technology","tool","craft"],
 "Ancient_Egyptian_shipbuilding": ["practice","technology","egypt"],
-"Glassmaking": ["practice","technology","craft"]
+"Glassmaking": ["practice","technology","craft"],
+"Khazar_conversion_to_Judaism": ["event","history","religion","judaism"]
 });
 
 /* Optional display title per term (slug -> title) where the slug's words are not the name to show. */
