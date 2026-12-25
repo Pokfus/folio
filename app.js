@@ -45720,7 +45720,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       if (isDeck && !first && !newlyLearned) return "";
       const studied = learned + newlyLearned + learning + first;
       const title = adOwnTitle(e) || entryInfo(e).title;
-      const gain = [first ? "+" + first + " studied" : "", newlyLearned ? "+" + newlyLearned + " learned" : ""].filter(Boolean).join(" · ");
+      const gain = [
+        first ? "+" + first + " studied" : "",
+        newlyLearned ? '<span class="sc-learn-new">+' + newlyLearned + ' learned</span>' : "",
+      ].filter(Boolean).join(" · ");
       const parts = [
         ["learn", "Previously learned", learned],
         ["learn-new", "Learned this session", newlyLearned],
@@ -45740,7 +45743,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       const key = isDeck ? "" : '<div class="sc-key">' + parts.map((part) => button(part, true)).join("") + '</div>';
       return '<div class="sc-prog" role="group" aria-label="' + esc(title + ": " + studied + " of " + total + " studied, " + (learned + newlyLearned) + " learned") + '">' +
         '<div class="sc-prog-h"><span class="sc-prog-t">' + esc(title) + '</span><span class="sc-prog-n">' + studied + " / " + total +
-          (gain ? ' <b class="sc-prog-gain">' + esc(gain) + "</b>" : "") + "</span></div>" +
+          (gain ? ' <b class="sc-prog-gain">' + gain + "</b>" : "") + "</span></div>" +
         '<div class="sc-prog-track">' + segments + "</div>" + key + "</div>";
     }
 
