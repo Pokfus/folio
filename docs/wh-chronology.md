@@ -924,7 +924,7 @@ Filled batch by batch, from the source each row names.
 | Pacific War: began / Potsdam terms accepted / surrender signed | 7 December 1941 (8 December in Asia) / 14 August 1945 / 2 September 1945 CE | Morton; Frank; Avalon (`wh-930`) |
 | Battle of Midway: battle / carriers hit / Yorktown sunk | 4 – 7 June 1942 / 4 June 1942 / 7 June 1942 CE (the first contact, with the invasion transports, was on 3 June) | Nimitz’s report; Cox, H-Gram 006; Judge 2011 (`wh-931`) |
 | North African campaign: Italy declares war / invades Egypt / Alamein won / last surrender | 10 June 1940 / 13 September 1940 / 4 November 1942 / 13 May 1943 CE (dated from the invasion of Egypt, as in `ww2-569`) | Playfair 1954; Hammond 2013; Alexander’s despatch; Howe 1957 (`wh-932`) |
-| Second Battle of El Alamein | 23 October – 4 November 1942 CE (some works count the pursuit, to 11 November) | the National Army Museum; Alexander’s despatch; O’Connor 2020 (`wh-933`) |
+| Second Battle of El Alamein | 23 October – 4 November 1942 CE (some works count the pursuit, to 11 November) | Playfair 1966; Alexander’s despatch; O’Connor 2020 (`wh-933`) |
 | The Holocaust (persecution and murder; mass murder from June 1941) | 1933 – 1945 CE | the Holocaust Museum; Burzlaff 2026 on the narrower and wider spans (`wh-934`) |
 | Auschwitz: first prisoners / mass gassing at Birkenau / liberated | 14 June 1940 / March 1942 / 27 January 1945 CE | the Holocaust Museum; Dąbrowski 2020 (`wh-935`) |
 | Resistance movements: span / Kragujevac shootings / Warsaw ghetto rising | 1937–1945 / 19–21 October 1941 / April–May 1943 CE | Kochanski 2022; Esherick 2017; Tomanić 2020; USHMM (`wh-936`) |
