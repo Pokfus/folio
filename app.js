@@ -2498,6 +2498,8 @@
   /* ---------- state / persistence ---------- */
   cardDeltaPruneAndStore();   // saved edits the shipped files now carry leave the overlay (see cardDeltaPrune)
   const STORE_KEY = "folio_v1";
+  const TOUR_KEY = "folio_tour_v1";
+  const HOME_SEEN_KEY = "folio_home_seen_v1";
   const DEFAULT_THEME = "spark";
   function defaultState() {
     return {
@@ -2746,6 +2748,9 @@
       if (JSON.stringify(now) !== was) st[k] = now;
     });
   }
+  // Remember the state on arrival, before boot or a preview can save preferences.
+  // Keep the welcome page available across hash navigation during this visit.
+  let firstVisit = true;
   let S = load();
   migrateDinoIds(S);
   if (S.settings && !S.settings.home) S.settings.home = { name: "Netherlands", lon: 5.32, lat: 52.1 };   // back-fill for saves made before Home location existed (settings are shallow-merged, so an older save's settings object lacks it)
@@ -2850,6 +2855,7 @@
   function load() {
     try {
       const raw = localStorage.getItem(STORE_KEY);
+      firstVisit = !raw && !localStorage.getItem(HOME_SEEN_KEY) && !localStorage.getItem(TOUR_KEY);
       if (!raw) return defaultState();
       return Object.assign(defaultState(), JSON.parse(raw));
     } catch (e) {
@@ -23831,6 +23837,13 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
     const root = view.firstElementChild;
     _renderFrom = _renderLast; _renderLast = current.name;
     (PAGES[current.name] || PAGES.home)(root, current.params);
+    const welcome = root.classList.contains("welcome");
+    if (document.body.classList.contains("first-home") !== welcome) {
+      document.body.classList.toggle("first-home", welcome);
+      document.querySelectorAll('.tab[data-route="decks"] .tab-label').forEach((label) => {
+        label.textContent = welcome ? "Flashcards" : "Collections";
+      });
+    }
     // one system of measurement, the reader's — see the units block above
     unitizeTree(root);
     // …and one system of spelling, likewise. Deliberately AFTER the units pass: `kilometres` becomes
@@ -26840,7 +26853,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       <figcaption>Each review lands just before you would forget, and each one makes the memory last longer.</figcaption>
     </figure>`;
   }
-  const TOUR_KEY = "folio_tour_v1";
   function tourSeen() { try { return localStorage.getItem(TOUR_KEY) === "1"; } catch (e) { return true; } }
   function setTourSeen() { try { localStorage.setItem(TOUR_KEY, "1"); } catch (e) {} }
   const TOUR_PEN =
@@ -34468,6 +34480,114 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
   document.addEventListener("focusin", dismissSparkProgress);
   document.addEventListener("keydown", dismissSparkProgress);
 
+  // This is a practice example of eg-002, separate from the study queue. Only the
+  // interval preview is shared with real study. A grade here must never call grade().
+  function firstHome(root) {
+    try { localStorage.setItem(HOME_SEEN_KEY, "1"); } catch (e) { /* private browsing */ }
+    root.classList.add("welcome");
+    const subjects = [
+      ["col-8", "From pharaohs to empires"],
+      ["geo-world", "Countries and their capitals"],
+      ["astro", "Planets, moons and stars"],
+    ].map(([id, description]) => {
+      const node = NODE_BY_ID[id];
+      if (!node || isComingSoon(node) || !nodeCardCount(id)) return "";
+      const art = sparkStudyPaths(id);
+      return `<button class="welcome-subject" type="button" data-sample="${id}">
+        <span class="welcome-scene"><img src="${art.phone}" alt=""><img src="${art.subject}" alt=""></span>
+        <span class="welcome-caption"><b>${esc(nodeTitle(node))}</b><span>${description}</span>
+          <span class="welcome-action">Try 10 cards <span aria-hidden="true">→</span></span></span>
+      </button>`;
+    }).join("");
+    const icon = (path) => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`;
+    const question = `<h2>Which river gave ancient Egypt the rich soil it needed for farming?</h2>
+      <p>Think of your answer first.</p>
+      <button class="welcome-action" type="button" data-demo="show">${icon("M2 7H14Q16 7 16 9V19Q16 21 14 21H4Q2 21 2 19ZM10 3H17Q21 3 21 7V12M18 10L21 13 24 10")} Show answer</button>`;
+    root.innerHTML = `
+      <div class="welcome-phone welcome-wrap">${homeBrandHTML()}
+        <a href="#account">${icon("M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7M4 21V19Q4 14 12 14T20 19V21")} Account</a>
+      </div>
+      <section class="welcome-hero"><div class="welcome-wrap">
+        <div class="welcome-copy">
+          <div class="welcome-label">${icon("M10 4Q10 12 2 13Q10 14 10 22Q11 14 18 13Q11 12 10 4ZM19 2V8M16 5H22")} Daily flashcards</div>
+          <h1>Learn a little.<br><span>Remember more.<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffc933" d="M1 12Q126 -8 294 7Q302 10 294 13Q151 5 5 17Q-1 18 1 12Z"/></svg></span></h1>
+          <p>Study with flashcards for a few minutes a day. Folio brings tricky cards back more often.</p>
+          <button type="button" class="welcome-link" data-subjects>Explore subjects <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="welcome-stack">
+          <img class="welcome-friend" src="spark/book.webp" alt="">
+          <div class="welcome-card">
+            <div class="welcome-desert"><span class="welcome-label">${icon("M2 9V7L12 2L22 7V9ZM5 12V17M10 12V17M15 12V17M20 12V17M2 21H22")} Ancient Egypt</span></div>
+            <div class="welcome-demo" aria-live="polite">${question}</div>
+          </div>
+        </div>
+      </div></section>
+      <section class="welcome-wrap welcome-subjects">
+        <div class="welcome-row"><h2 tabindex="-1">Choose a subject</h2>
+          <a class="welcome-link" id="b-addfirst" href="#decks">View all <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="welcome-grid">${subjects}</div>
+      </section>
+      <section class="welcome-more"><div class="welcome-wrap"><h2>More ways to learn</h2>
+        <div class="welcome-grid">
+          <a href="#findit">${ICON.findit}<span><b>Play Find it</b>Locate places in a daily map game.</span></a>
+          <a href="#map">${icon("M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2C6 7 6 17 12 22C18 17 18 7 12 2")}<span><b>Explore the Atlas</b>See how borders changed over time.</span></a>
+          <a href="#library">${ICON.review}<span><b>Visit the Library</b>Read or listen to classic books.</span></a>
+        </div>
+      </div></section>
+      <footer class="home-foot welcome-wrap">
+        <a class="home-about" href="#mission" id="b-about">About Folio</a>
+        <button class="home-about" id="welcome-tour" type="button">Walkthrough</button>
+        <a class="home-about" href="#settings">Settings</a>
+        <a class="home-about" href="#credits" id="b-credits">Credits</a>
+        ${versionLineHTML()}
+      </footer>`;
+
+    const demo = root.querySelector(".welcome-demo");
+    const grades = ["Again", "Hard", "Good", "Easy"];
+    function chooseSubject() {
+      const heading = root.querySelector(".welcome-subjects h2");
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView({ block: "center", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+    }
+    root.querySelector("[data-subjects]").addEventListener("click", chooseSubject);
+    root.querySelectorAll("[data-sample]").forEach((btn) => {
+      btn.addEventListener("click", () => route("sample", { id: btn.dataset.sample }));
+    });
+    root.querySelector("#welcome-tour").addEventListener("click", () => {
+      // The walkthrough points at the standard dashboard and Collections tab.
+      firstVisit = false;
+      renderInPlace();
+      tourStart(0);
+    });
+    demo.addEventListener("click", (e) => {
+      const button = e.target.closest("[data-demo]");
+      if (!button) return;
+      const action = button.dataset.demo;
+      if (action === "subjects") return chooseSubject();
+      if (action === "reset") {
+        demo.innerHTML = question;
+      } else if (action === "show") {
+        demo.innerHTML = `<h2 class="welcome-answer">The Nile</h2><p>Its floods left rich silt on the fields.</p>
+          <strong>How easily did you remember?</strong>
+          <div class="welcome-grades">${grades.map((g) =>
+            `<button type="button" data-demo="${g.toLowerCase()}">${g}</button>`).join("")}</div>
+          <small>Your choice sets the next review in daily study.</small>`;
+      } else {
+        const days = preview("eg-002")[action];
+        const unit = days >= 1 ? "day" : days >= 1 / 24 ? "hour" : "minute";
+        const amount = Math.max(1, Math.round(days * (unit === "day" ? 1 : unit === "hour" ? 24 : 1440)));
+        const interval = amount + " " + unit + (amount === 1 ? "" : "s");
+        demo.innerHTML = `<h2>Next review in ${interval}</h2>
+          <p>That’s when Folio would show this card again in daily study. This example won’t affect your progress.</p>
+          <button class="welcome-action" type="button" data-demo="subjects">Choose a subject</button>
+          <button class="welcome-link" type="button" data-demo="reset">Try again</button>`;
+      }
+      demo.querySelector("button").focus({ preventScroll: true });
+    });
+  }
+
   PAGES.home = function (root) {
     // boot has not settled yet: a placard, not a page that will be repainted under the reader (see homeBootSettle)
     if (!_homeBootSettled) {
@@ -34487,6 +34607,12 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       requestAnimationFrame(() => setTimeout(() => { if (current === nav && root.isConnected) renderInPlace(); }, 0));
       return;
     }
+    // Resetting progress must leave the deck list visible. A pending language
+    // deck needs its Download button even before it supplies any cards.
+    const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
+      !(S.active || []).some((id) => entryPending(id));
+    if (firstVisit && fresh && guestNow() && !tourRunning()) return firstHome(root);
+    firstVisit = false;
     /* THE PHONE AND THE DESKTOP NOW BUILD THE SAME PAGE, and that is the end of a long retreat: the two
        used to differ by three swiped panes, then by the discovery row, then by the lip to the collections,
        and finally by the About line alone — each of which was brought into line on request, always in the
@@ -35258,27 +35384,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       ${tile({ id: "g-whoisthis", key: "whoisthis", cls: "g-whoisthis", color: GAME_HUE.whoisthis, glyph: ICON.whoisthis, title: "Who is this?", sub: gameSub("whoisthis"), done: playedWhoIsThisToday, won: wonToday.whoisthis })}
     </div>`;
 
-    /* A FIRST-TIME VISITOR IS ONE WITH NO HISTORY *AND* NOTHING TO STUDY (Aug 2026, on a bug report: a
-       reader who used Settings → Reset progress was handed the first-run hero and lost the list of decks
-       under it). `fresh` was `S.cards` being empty, which is true of a genuine first-timer and equally true
-       of someone who has been here for months and has just cleared their schedule on purpose — and it does
-       not merely change the wording, it HIDES the deck list below (see reviewGroup), so the one thing that
-       reader wanted back was the one thing taken away.
-       Adding `!activeCardIds().length` distinguishes them without a new flag, because a first-timer's
-       shipped `S.active` is a single deck of the coming-soon China collection, which `activeCardIds`
-       filters out through `availableCardIdSet` — so they still get the hero, exactly as before. Anyone with
-       a studiable deck in their daily review gets the ordinary banner and their decks, whether they arrived
-       there by resetting or by adding a collection before turning a single card over. That second case is
-       an improvement rather than a side effect: someone who has just pressed "+ Add decks" is better served
-       by their own pile and a Start button than by being told again what Folio is for. */
-    /* …AND A DECK THAT IS ADDED BUT NOT YET DOWNLOADED COUNTS AS "not fresh" TOO (Aug 2026, added with
-       the Add/Download split). Such an entry yields no cards — that is the whole point of it — so
-       `activeCardIds()` is legitimately empty and a reader whose only choice so far is a pending language
-       deck would meet the first-run hero, which HIDES the deck list and with it the Download button: the
-       one control that can turn that entry into cards. Being unable to reach it is the same failure the
-       clause above was written for, one step further along. */
-    const fresh = Object.keys(S.cards).length === 0 && activeCardIds().length === 0 &&
-      !(S.active || []).some((id) => entryPending(id));
     /* THE DISCOVERY ROW IS GONE — the card of the day, the gloss of the day and the Atlas teaser with it
        (Aug 2026, on request). It went from the phone first, on the grounds that a phone's home page is the
        day's work; the request a fortnight later was to bring the desktop into line with the phone rather
@@ -35517,7 +35622,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        header"). `editActs` is built above, beside `collectionsBtn`, and `.rv-foot` is no longer drawn: the
        timer it held is a section of the This week box now, and the row had nothing else to hold.
        THE "SHORT ON TIME?" CHIPS THAT FOLLOWED THE ROW ARE GONE TOO (Oct 2026, on request, a day after
-       they arrived). The study bar's own Time button still opens the same box once a session has begun. */
+       they arrived). */
     const collectionRows = activeIds.length
         ? `<div class="active-decks">${activeHTML}</div>`
         : `<div class="rv-empty" role="note">${esc(t("No active collections yet"))}</div>
@@ -44742,41 +44847,10 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
        for no reason a reader can see. It rides in the STUDY_KEY record so a reload keeps it. */
     let boxMs = 0, boxFrom = 0;
     const BOX_CHOICES = [5, 10, 15, 20, 30, 45];
-    function boxLeftMs() { return boxMs ? Math.max(0, boxMs - (Date.now() - boxFrom)) : 0; }
-    function boxLeftLabel() {
-      const left = boxLeftMs();
-      if (left >= 60000) return Math.ceil(left / 60000) + "m";
-      return Math.ceil(left / 1000) + "s";
-    }
     /* THE BOX IS SPENT AT THE END OF A CARD, NEVER MID-ANSWER. Checked in doGrade rather than on the tick
        for exactly that reason: a session that closed itself while the reader was reading an answer would
        be a feature that takes work away, and the whole promise here is "ten minutes and then stop". */
     function boxSpent() { return boxMs > 0 && Date.now() - boxFrom >= boxMs; }
-    function setTimeBox(min) {
-      boxMs = min > 0 ? min * 60000 : 0;
-      boxFrom = boxMs ? Date.now() : 0;
-      persistStudy();
-      renderCard();
-      toast(boxMs ? "Studying for " + min + " minutes — the session ends after the card you are on." : "No time limit.");
-    }
-    function openTimeBox(btn, ev) {
-      const r = btn.getBoundingClientRect();
-      const items = BOX_CHOICES.map((m) => ({ label: m + " minutes", act: () => setTimeBox(m) }));
-      if (boxMs) items.push({ label: "No limit", act: () => setTimeBox(0) });
-      showCtxMenu(ev && ev.clientX ? ev.clientX : r.left, r.bottom + 4, items);
-    }
-    /* One interval per RENDER, self-stopping on root.isConnected — the shape startTimeTicker uses, and for
-       its reason: render() replaces #view without telling anybody and there is no teardown hook. It only
-       ever writes the label; ending the session is the grade's business. */
-    function startBoxTick(pageRoot) {
-      if (pageRoot._boxTick) clearInterval(pageRoot._boxTick);
-      pageRoot._boxTick = setInterval(() => {
-        if (!pageRoot.isConnected) { clearInterval(pageRoot._boxTick); pageRoot._boxTick = 0; return; }
-        const lbl = pageRoot.querySelector("#boxLbl");
-        if (!lbl) return;
-        lbl.textContent = boxMs ? boxLeftLabel() : "Time";
-      }, 1000);
-    }
     /* Which of the card's phrasings is being asked. null means "not chosen yet" — renderCard picks one and
        every move to another card sets it back to null, so a phrasing belongs to the card that is on screen
        and never leaks onto the next one. A resumed session gets its saved index back, which is the half of
@@ -44795,10 +44869,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
         if (Number.isFinite(resume.studied)) studiedThisSession = resume.studied;
       }
     }
-    /* A SESSION STARTED FROM THE HOME PAGE'S TIME CHIPS (Oct 2026) arrives with `box` in minutes — the
-       same time box the study bar's own Time button sets, started at the moment the session opens. A
-       resumed session keeps the box it was saved with and ignores this, so a reload never restarts the
-       clock. */
     if (!resume && params && params.box > 0 && BOX_CHOICES.includes(params.box)) { boxMs = params.box * 60000; boxFrom = Date.now(); }
     function persistStudy() {
       // a cram keeps its place on the params only: no reload record
@@ -45144,9 +45214,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
               <button class="backbtn" id="exit"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg> ${cram ? "End cram" : "Home"}</button>
               ${canUndo() ? '<button class="backbtn undobtn" id="undoGrade" title="${esc(undoLabel())} (Ctrl+Z)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M4 9h11a5 5 0 0 1 0 10h-4"/></svg> Undo</button>' : ""}
               <button class="backbtn infobtn" id="cardInfo" type="button" title="Why is this card due now? Its state and review history (I)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.6v.6"/></svg> Info</button>
-              <button class="backbtn flagbtn${cardFlag(id) ? " on" : ""}" id="flagBtn" type="button"${cardFlag(id) ? ' data-flag="' + cardFlag(id) + '"' : ""} title="Flag this card to find it later (Ctrl+1 to Ctrl+7)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4.5"/><path d="M5 5h11l-2.2 3.4L16 12H5z"/></svg> ${cardFlag(id) ? esc(FLAG_NAME(cardFlag(id))) : "Flag"}</button>
               ${cram ? "" : '<button class="backbtn suspendbtn" id="suspendBtn" type="button" aria-label="Suspend this card so it won\'t appear again"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg>Suspend</button>'}
-              <button class="backbtn boxbtn${boxMs ? " on" : ""}" id="timeBox" type="button" title="Study for a set length of time"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9.5V13l2.2 1.6"/><path d="M9 2.5h6"/></svg> <span id="boxLbl">${boxMs ? esc(boxLeftLabel()) : "Time"}</span></button>
             </div>
             ${cram ? '<span class="cram-badge" title="Grades here change no schedule, streak or study time">Cram — not scheduled</span>' : ""}
             ${/* The pooled review names the card's OWN deck; every other scope already named itself when
@@ -45251,14 +45319,7 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
       );
       { const ub = root.querySelector("#undoGrade"); if (ub) ub.addEventListener("click", undoGrade); }
       { const ib = root.querySelector("#cardInfo"); if (ib) ib.addEventListener("click", () => openCardInfo(id, () => renderCard())); }
-      /* The flag button repaints the CARD rather than the page: `render()` would rebuild the study page from
-         the stored session and, on a card already revealed, take the answer away — flagging a card is not a
-         reason to un-reveal it. renderCard() re-runs this same function, which redraws the bar with the new
-         colour on it and calls showAnswer() again for a card that was open. */
-      { const fb = root.querySelector("#flagBtn"); if (fb) fb.addEventListener("click", () => openFlagSheet([id], () => renderCard())); }
       root.querySelector("#suspendBtn")?.addEventListener("click", suspendCurrent);
-      { const tb = root.querySelector("#timeBox"); if (tb) tb.addEventListener("click", (e) => openTimeBox(tb, e)); }
-      startBoxTick(root);
       /* ---------- A SUSPENDED NEW CARD IS REPLACED (Aug 2026, on a bug report) ----------
          Suspending costs the reader one of the day's new cards. Not the ALLOWANCE — that is derived from
          `c.first`, the day a card was first graded, so a card set aside without ever being answered spends
@@ -45647,7 +45708,6 @@ const UDECK_META_KEYS = ["id", "title", "subtitle", "desc", "author", "language"
           const n = +e.key;
           const got = setCardFlag(id, n === 0 ? 0 : (cardFlag(id) === n ? 0 : n));
           toast(got ? FLAG_NAME(got) + " flag" : "Flag removed");
-          renderCard();   // repaints the bar with the colour on it; render() would un-reveal a revealed card
           return;
         }
         /* A CONTROL ON THE CARD OWNS ITS OWN Enter/Space (Aug 2026, found by test-a11y.js). Pressing Enter

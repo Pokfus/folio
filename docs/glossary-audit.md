@@ -1,6 +1,6 @@
 # Glossary audit and handover
 
-**25 December 2026 · Folio 1.2167 · ongoing.** All 16,725 live terms screened. **16 fully reviewed (0.096%)** including one new term, 6 partially investigated (0.036%), 16,703 screened only (99.868%). Of the 16,709 unfinished terms, 32 belong to archaeology 001. That batch has 6 complete, 5 in research and 27 screened only.
+**25 December 2026 · Folio 1.2169 · ongoing.** All 16,725 live terms screened. **16 fully reviewed (0.096%)** including one new term, 6 partially investigated (0.036%), 16,703 screened only (99.868%). Of the 16,709 unfinished terms, 32 belong to archaeology 001. That batch has 6 complete, 5 in research and 27 screened only.
 
 ## Resume here
 
@@ -36,7 +36,7 @@ With a proxy, Node 24 supports `node --use-env-proxy .claude/check-links.js --ba
 
 The baseline is the complete data at `716a53aaa`, inventoried before editing in `bf127bf55`. The initial splitter overcounted 17 entries, including times, law numbers and punctuation inside italic titles. The baseline below remeasures the unchanged text with the corrected splitter. The first index also predates the final balancing of subject groups. Use the current index for assignments.
 
-| Measure | Baseline | After pilot and Arbon | Live · 1.2167 |
+| Measure | Baseline | After pilot and Arbon | Live · 1.2169 |
 |---|---:|---:|---:|
 | Live terms / empty descriptions | 16,724 / 0 | 16,725 / 0 | 16,725 / 0 |
 | Words in range / short / long at 100–120 | 9,586 / 7,136 / 2 | 9,593 / 7,130 / 2 | 9,602 / 7,121 / 2 |
@@ -93,7 +93,7 @@ The first place lookup rejected a living Swiss city because the broad territoria
 
 Of 80 citation URLs in the initial sweep, 58 responded normally, 10 redirected off host, six returned 403, three returned 503, two fetches failed and one Persée address returned 404. The last returned “Document n’existe pas” on a separate GET. This was the open Dipylon Gate finding at the end of the pilot.
 
-### Archaeology 001 and Pompeion · 1.2167
+### Archaeology 001 and Pompeion · 1.2169
 
 Resumed from merged PRs #1232 and #1233. The second had already added two windows. No register drift, additions, removals or renames at intake. Nine individual investigations, all nine improved, none retained unchanged. Six signed off, including Pompeion from archaeology 002. Three still need geographic research. The initial link-only record for Dipylon Gate was superseded after checking the failure and the replacement.
 
@@ -114,7 +114,7 @@ Added five pins and five windows. Four site dots use zoom 4 for regional context
 ### Archaeology validation
 
 * Confirmed the live glossary, cards and historical assignments before refreshing the nine changed rows. The earlier Dipylon link investigation was the only prior record affected. No new automatic collisions or missing answer matches. Source and length checks still flag unrelated backlog above. The place registry passed 154 checks and the study index passed 158. Run these suites sequentially because the registry test temporarily changes a card and rebuilds its index.
-* Checked glossary search, footnote activation with Enter, source counts, photo decoding, alt text, viewer captions, Escape and horizontal overflow in Chromium at 1280 and 390 pixels. Six windows loaded with the expected labels and framing, without historical overlays. Compared links from wh-167, gr-843, wh-082, wh-166, wh-139 and cnh-051. The nine desktop and mobile glossary checks preceded the mobile performance changes in #1234. Rechecked the added Yuchanyan illustration separately.
+* Checked glossary search, footnote activation with Enter, source counts, photo decoding, alt text, viewer captions, Escape and horizontal overflow in Chromium at 1280 and 390 pixels. Six windows loaded with the expected labels and framing, without historical overlays. Compared links from wh-167, gr-843, wh-082, wh-166, wh-139 and cnh-051. The nine desktop and mobile glossary checks preceded the mobile performance changes in #1234. Rechecked the added Yuchanyan illustration separately. After #1234, opened wh-166 and wh-139 links with Enter on mobile and followed the Preseli pin. At the initial scale its label covers much of the small range. Zoom in for local detail. Subsequent toolbar and first-visit changes in #1235 and #1236 did not alter glossary or card data.
 * A slow admin reload exposed a race in the image test. It could pick an already illustrated term before the lazy image table arrived. The test now waits for the table and for the selected editor. All credit and overlay assertions remain in place.
 
 ### Pilot validation
